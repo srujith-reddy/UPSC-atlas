@@ -1,0 +1,51 @@
+import { NavLink, Route, Routes, useLocation } from 'react-router-dom'
+import Home from './pages/Home.jsx'
+import Phase from './pages/Phase.jsx'
+import Essentials from './pages/Essentials.jsx'
+import Pyq from './pages/Pyq.jsx'
+import MapsPage from './maps/MapsPage.jsx'
+import CommandBar from './CommandBar.jsx'
+
+const NAV = [
+  { to: '/prelims', label: 'Prelims' },
+  { to: '/mains', label: 'Mains' },
+  { to: '/essentials', label: 'Essentials' },
+]
+
+export default function App() {
+  const { pathname } = useLocation()
+  const fullBleed = pathname.startsWith('/essentials/maps')
+  return (
+    <div className={`app ${fullBleed ? 'app--full' : ''}`}>
+      <header className="topbar">
+        <NavLink to="/" className="brand">
+          <span className="brand__mark" aria-hidden>
+            <svg viewBox="0 0 32 32" width="22" height="22"><path d="M7 24 L16 7 L25 24 Z" fill="currentColor" /></svg>
+          </span>
+          <span className="brand__name">Prepverse</span>
+          <span className="brand__tag">UPSC</span>
+        </NavLink>
+        <nav className="topnav">
+          {NAV.map((n) => (
+            <NavLink key={n.to} to={n.to} className={({ isActive }) => `topnav__link ${isActive ? 'is-active' : ''}`}>
+              {n.label}
+            </NavLink>
+          ))}
+        </nav>
+      </header>
+      <CommandBar />
+      <main className="main">
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/prelims" element={<Phase phase="prelims" />} />
+          <Route path="/prelims/pyq" element={<Pyq />} />
+          <Route path="/mains" element={<Phase phase="mains" />} />
+          <Route path="/essentials" element={<Essentials />} />
+          <Route path="/essentials/maps" element={<MapsPage />} />
+          <Route path="/essentials/maps/:region" element={<MapsPage />} />
+          <Route path="*" element={<Home />} />
+        </Routes>
+      </main>
+    </div>
+  )
+}

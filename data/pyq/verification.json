@@ -1,0 +1,42 @@
+{
+ "matched": 970,
+ "agree": 961,
+ "dropped_in_official": [
+  "2020-A-027",
+  "2021-A-080",
+  "2022-A-061",
+  "2020-A-052"
+ ],
+ "disagree": [
+  {
+   "id": "2019-A-053",
+   "official": "c",
+   "compilation": "a",
+   "question": "With reference to the Legislative Assembly of a State in India, consider the following statements :\n1. The Governor make"
+  },
+  {
+   "id": "2011-A-035",
+   "official": "b",
+   "compilation": "d",
+   "question": "With what purpose is the Government of India promoting the concept of \"Mega Food Parks\" ?\n1. To provide good infrastruct"
+  },
+  {
+   "id": "2020-A-090",
+   "official": "a",
+   "compilation": "d",
+   "question": "In the context of India, which of the following is/are considered to be practice(s) of eco-friendly agriculture?\n1. Crop"
+  },
+  {
+   "id": "2022-A-062",
+   "official": "d",
+   "compilation": "c",
+   "question": "Consider the following States :\n1. Andhra Pradesh\n2. Kerala\n3. Himachal Pradesh\n4. Tripura\nHow many of the above are gen"
+  },
+  {
+   "id": "2021-A-068",
+   "official": "c",
+   "compilation": "d",
+   "question": "In a pressure cooker, the temperature at which the food is cooked depends mainly upon which of the following?\n1. Area of"
+  }
+ ]
+}

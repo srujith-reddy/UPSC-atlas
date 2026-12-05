@@ -1,0 +1,710 @@
+import { useEffect, useMemo, useRef, useState } from 'react'
+import { Link, useNavigate, useParams } from 'react-router-dom'
+import maplibregl from 'maplibre-gl'
+import { INDIA_LAYERS, SRC_BADGE, VIEWS, WORLD_LAYERS } from './config.js'
+import { addIcons, addThematic, addTopLabels, baseStyle, highlight, interactiveIds, layerIds } from './mapLayers.js'
+import StatePanel from './StatePanel.jsx'
+import Sign from './Sign.jsx'
+import { matchFeatures } from '../CommandBar.jsx'
+
+const DATA = '/data/'
+
+function bboxOf(geom) {
+  let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity
+  const walk = (c) => {
+    if (typeof c[0] === 'number') {
+      if (c[0] < x0) x0 = c[0]
+      if (c[0] > x1) x1 = c[0]
+      if (c[1] < y0) y0 = c[1]
+      if (c[1] > y1) y1 = c[1]
+    } else c.forEach(walk)
+  }
+  walk(geom.coordinates)
+  return [x0, y0, x1, y1]
+}
+
+const cache = new Map()
+function getJSON(path) {
+  if (!cache.has(path)) {
+    cache.set(path, fetch(DATA + path).then((r) => {
+      if (!r.ok) throw new Error(`${path}: ${r.status}`)
+      return r.json()
+    }))
+  }
+  return cache.get(path)
+}
+
+// Narrow a shared file down to one feature type (one toggle per type)
+const rowKey = (p) => `${p.id ?? ''}::${p.name}`
+const groupKey = (p) => p.state || p.system || p.region || p.country || p.kind || '—'
+function groupRows(rows) {
+  const g = {}
+  for (const r of rows) (g[groupKey(r.props)] ||= []).push(r)
+  return Object.entries(g).sort(([a], [b]) => a.localeCompare(b))
+}
+
+// a world-sized polygon with the selected states cut out: dims everything except them
+function maskAround(features) {
+  const holes = []
+  for (const f of features) {
+    const g = f.geometry
+    const polys = g.type === 'Polygon' ? [g.coordinates] : g.type === 'MultiPolygon' ? g.coordinates : []
+    for (const p of polys) holes.push(p[0])
+  }
+  return { type: 'FeatureCollection', features: holes.length ? [{ type: 'Feature', properties: {},
+    geometry: { type: 'Polygon', coordinates: [[[-180, -85], [180, -85], [180, 85], [-180, 85], [-180, -85]], ...holes] } }] : [] }
+}
+
+function applyWhere(fc, where) {
+  if (!where) return fc
+  return { ...fc, features: fc.features.filter((f) => where.values.includes(f.properties?.[where.key])) }
+}
+
+function applyLayerCmd(items, v, c) {
+  const has = (id) => items.some((i) => i.id === id)
+  if (c.mode === 'reset') return Object.fromEntries(items.map((i) => [i.id, i.on]))
+  if (c.mode === 'all' || c.mode === 'none') return Object.fromEntries(items.map((i) => [i.id, i.base ? v[i.id] : c.mode === 'all']))
+  if (c.mode === 'only') return Object.fromEntries(items.map((i) => [i.id, i.base ? v[i.id] : c.on.includes(i.id)]))
+  const next = { ...v }
+  for (const id of c.on) if (has(id)) next[id] = true
+  for (const id of c.off) if (has(id)) next[id] = false
+  return next
+}
+
+export default function MapsPage() {
+  const { region: param } = useParams()
+  const region = param === 'world' ? 'world' : 'india'
+  const navigate = useNavigate()
+  const groups = region === 'india' ? INDIA_LAYERS : WORLD_LAYERS
+  const items = useMemo(() => groups.flatMap((g) => g.items), [groups])
+
+  const mapEl = useRef(null)
+  const mapRef = useRef(null)
+  const [ready, setReady] = useState(false)
+  const [data, setData] = useState({})
+  const [visible, setVisible] = useState(() => Object.fromEntries(items.map((i) => [i.id, i.on])))
+  const [hillshade, setHillshade] = useState(true)
+  const [selected, setSelected] = useState(null)
+  const [query, setQuery] = useState('')
+  const [tab, setTab] = useState('layers')
+  const [hidden, setHidden] = useState({})        // per-feature toggles: { layerId: { rowKey: {id, name} } }
+  const [openIdx, setOpenIdx] = useState({})      // expanded layers in the Index tab
+  const [panelOpen, setPanelOpen] = useState(true)
+  const [err, setErr] = useState(null)
+  const [selStates, setSelStates] = useState([])  // states / UTs picked by double-click, in order
+  const [activeState, setActiveState] = useState(null)
+  const baseFilters = useRef({})
+  const selRef = useRef([])
+  useEffect(() => { selRef.current = selStates }, [selStates])
+
+  // reset UI state when switching region
+  useEffect(() => {
+    // a layer command typed on another page (CommandBar) is applied once this map's defaults are set
+    const defaults = Object.fromEntries(items.map((i) => [i.id, i.on]))
+    const pending = window.__atlasPendingLayers
+    setVisible(pending ? applyLayerCmd(items, defaults, pending) : defaults)
+    if (pending) setTimeout(() => { if (window.__atlasPendingLayers === pending) window.__atlasPendingLayers = null }, 1000)
+    setSelected(null)
+    setQuery('')
+    setHidden({})
+    setOpenIdx({})
+    setSelStates([])
+    setActiveState(null)
+  }, [region, items])
+
+  // command bar (Ctrl+Space): /onlyriver, /river+tr-ramsar, /all, /none, /reset
+  useEffect(() => {
+    const on = (e) => {
+      setVisible((v) => applyLayerCmd(items, v, e.detail))
+      // "hillshade" / "terrain" switches the relief shading (not a layer in the list)
+      if (e.detail.on.includes('__hillshade')) setHillshade(true)
+      if (e.detail.off.includes('__hillshade')) setHillshade(false)
+    }
+    window.addEventListener('atlas:layers', on)
+    return () => window.removeEventListener('atlas:layers', on)
+  }, [items])
+
+  // load data for the region
+  useEffect(() => {
+    let cancelled = false
+    setData({})
+    const jobs = []
+    for (const it of items) {
+      for (const k of ['poly', 'pts', 'line', 'label_only', 'labels']) {
+        if (it[k]) jobs.push(getJSON(it[k]).then((j) => [it.id, k, applyWhere(j, it.where)]).catch((e) => [it.id, k, null, e]))
+      }
+    }
+    Promise.all(jobs)
+      .then((res) => {
+        if (cancelled) return
+        const d = {}
+        const failed = new Set()
+        for (const [id, k, j, e] of res) {
+          if (e) { failed.add(id); console.warn(e); continue }
+          ;(d[id] ||= {})[k] = j
+        }
+        for (const id of failed) delete d[id]
+        setData(d)
+        setErr(failed.size ? `${failed.size} layer(s) unavailable: ${[...failed].join(', ')}` : null)
+      })
+      .catch((e) => setErr(String(e)))
+    return () => { cancelled = true }
+  }, [items])
+
+  // create map
+  useEffect(() => {
+    if (!mapEl.current) return
+    setReady(false)
+    const v = VIEWS[region]
+    const map = new maplibregl.Map({
+      container: mapEl.current,
+      style: baseStyle(region),
+      center: v.center,
+      zoom: v.zoom,
+      minZoom: v.minZoom,
+      maxZoom: 13,
+      attributionControl: false,
+      renderWorldCopies: region === 'world',
+      dragRotate: false,
+      pitchWithRotate: false,
+      doubleClickZoom: region !== 'india', // India: double-click / double-tap opens the state view
+    })
+    map.touchZoomRotate.disableRotation()
+    map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'bottom-right')
+    map.addControl(new maplibregl.ScaleControl({ unit: 'metric' }), 'bottom-left')
+    map.addControl(new maplibregl.AttributionControl({ compact: true,
+      customAttribution: region === 'india'
+        ? '© OpenStreetMap contributors (ODbL) · Ramsar Sites Information Service · DataMeet / Survey of India · Natural Earth'
+        : 'Natural Earth (Indian point-of-view boundaries)' }), 'bottom-right')
+    if (region === 'india' && v.bounds) map.fitBounds([[68, 6.5], [97.5, 37.2]], { padding: 30, duration: 0 })
+    map.once('style.load', () => { addIcons(map); setReady(true) })
+    // start with the credits collapsed behind their (i) button
+    map.once('load', () => mapEl.current?.querySelector('.maplibregl-ctrl-attrib')?.classList.remove('maplibregl-compact-show'))
+    // keep the canvas matched to its container (window/pane resizes, panel toggles)
+    const ro = new ResizeObserver(() => map.resize())
+    ro.observe(mapEl.current)
+    mapRef.current = map
+    baseFilters.current = {}
+    if (import.meta.env.DEV) window.__map = map
+    return () => { ro.disconnect(); map.remove(); mapRef.current = null }
+  }, [region])
+
+  // add thematic layers once both map and data are ready
+  useEffect(() => {
+    const map = mapRef.current
+    // a freshly recreated map can be ahead of `ready`; wait until its own style has loaded
+    if (!map || !ready || !Object.keys(data).length || !map.style?._loaded) return
+    for (const it of items) {
+      if (it.base || !data[it.id] || map.getSource(`${it.id}-poly`) || map.getSource(`${it.id}-pts`) || map.getSource(`${it.id}-axis`) ||
+        map.getSource(`${it.id}-src`) || map.getSource(`${it.id}-lbl`)) continue
+      addThematic(map, { ...it, on: visible[it.id] }, data[it.id])
+    }
+    // draw order: polygons < lines < points
+    const order = ['fill', 'line', 'axis', 'line-hit', 'hl', 'hit', 'pt', 'label2', 'label']
+    for (const suffix of order) for (const it of items) if (map.getLayer(`${it.id}-${suffix}`)) map.moveLayer(`${it.id}-${suffix}`)
+    if (!map.getLayer('state-labels') && !map.getLayer('country-labels')) {
+      addTopLabels(map, region)
+      for (const it of items) if (map.getLayer(`${it.id}-pt`)) map.moveLayer(`${it.id}-pt`)
+      for (const it of items) if (map.getLayer(`${it.id}-label`)) map.moveLayer(`${it.id}-label`)
+    }
+    // label priority, lowest to highest (top-most symbol layers win collisions): land regions < seas < gulfs/bays
+    // < channels < straits < capitals < state / country names
+    for (const id of ['np-label', 'tr-label', 'rivers-label', 'w-seas-label', 'w-bays-label', 'w-gulfs-label', 'w-channels-label',
+      'w-straits-pt', 'w-straits-label', 'state-labels', 'country-labels']) if (map.getLayer(id)) map.moveLayer(id)
+
+    const clickable = items.flatMap((it) => (it.base ? [] : interactiveIds(it)))
+    // search a small box around the pointer so thin lines, small markers and text labels are easy to hit
+    const near = (pt, r = 7) => [[pt.x - r, pt.y - r], [pt.x + r, pt.y + r]]
+    const rank = (f) => (f.geometry.type === 'Point' && !f.layer.id.endsWith('-label') ? 0
+      : /Line/.test(f.geometry.type) ? 1 : f.layer.id.endsWith('-label') ? 2 : 3)
+    let clearTimer = null
+    const onClick = (e) => {
+      // a click outside the selected states clears the selection (deferred so a double-click can add a state instead)
+      if (region === 'india' && selRef.current.length) {
+        const st = map.queryRenderedFeatures(e.point, { layers: ['india-land'] })[0]
+        if (!st || !selRef.current.includes(st.properties.name)) {
+          clearTimeout(clearTimer)
+          clearTimer = setTimeout(() => { setSelStates([]); setActiveState(null) }, 320)
+        }
+      }
+      const feats = map.queryRenderedFeatures(near(e.point, region === 'world' ? 9 : 7), { layers: clickable.filter((id) => map.getLayer(id)) })
+      if (!feats.length) {
+        if (region === 'india') {
+          const st = map.queryRenderedFeatures(e.point, { layers: ['india-land'] })[0]
+          setSelected(st ? { layer: 'states', props: { name: st.properties.name, type: 'State / Union Territory', src: 'official-state' } } : null)
+        } else {
+          const c = map.queryRenderedFeatures(e.point, { layers: ['countries-fill'] })[0]
+          setSelected(c ? { layer: 'countries', props: { name: c.properties.name, type: 'Country', continent: c.properties.continent,
+            subregion: c.properties.subregion, src: 'ne' } } : null)
+        }
+        return
+      }
+      // most specific feature wins: markers, then lines, then relief labels, then the smallest area
+      const area = (f) => { const b = bboxOf(f.geometry); return (b[2] - b[0]) * (b[3] - b[1]) }
+      const f = [...feats].sort((a, b) => rank(a) - rank(b) || area(a) - area(b))[0]
+      const layer = items.find((it) => f.layer.id.startsWith(it.id + '-'))?.id
+      setSelected({ layer, props: f.properties })
+    }
+    const onMove = (e) => {
+      const ids = clickable.filter((id) => map.getLayer(id))
+      const f = ids.length && map.queryRenderedFeatures(near(e.point), { layers: ids })
+      map.getCanvas().style.cursor = f && f.length ? 'pointer' : ''
+    }
+    const onDbl = (e) => {
+      if (region !== 'india') return
+      clearTimeout(clearTimer)
+      // exact hit first; otherwise the smallest state/UT within a few pixels (tiny UTs and islands at low zoom)
+      let st = map.queryRenderedFeatures(e.point, { layers: ['india-land'] })[0]
+      if (!st) {
+        const area = (f) => { const b = bboxOf(f.geometry); return (b[2] - b[0]) * (b[3] - b[1]) }
+        st = map.queryRenderedFeatures(near(e.point, 10), { layers: ['india-land'] }).sort((a, b) => area(a) - area(b))[0]
+      }
+      if (st) { e.preventDefault(); openState(st.properties.name) }
+    }
+    map.on('click', onClick)
+    map.on('dblclick', onDbl)
+    map.on('mousemove', onMove)
+    return () => { clearTimeout(clearTimer); map.off('click', onClick); map.off('dblclick', onDbl); map.off('mousemove', onMove) }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [ready, data, items, region])
+
+  // visibility toggles
+  useEffect(() => {
+    const map = mapRef.current
+    if (!map || !ready) return
+    for (const it of items) {
+      const vis = visible[it.id] ? 'visible' : 'none'
+      if (it.id === 'states') {
+        for (const id of ['states-line', 'state-labels']) if (map.getLayer(id)) map.setLayoutProperty(id, 'visibility', vis)
+        continue
+      }
+      if (it.id === 'countries') {
+        for (const id of ['countries-line', 'country-labels']) if (map.getLayer(id)) map.setLayoutProperty(id, 'visibility', vis)
+        continue
+      }
+      for (const id of layerIds(it)) if (map.getLayer(id)) map.setLayoutProperty(id, 'visibility', vis)
+    }
+    if (map.getLayer('hillshade')) map.setLayoutProperty('hillshade', 'visibility', hillshade ? 'visible' : 'none')
+  }, [visible, hillshade, ready, data, items])
+
+  // selected states: dim everything else and give the selection a glowing outline
+  useEffect(() => {
+    const map = mapRef.current
+    if (!map || !ready || region !== 'india' || !map.getSource('states')) return
+    if (!map.getSource('sel-mask')) {
+      map.addSource('sel-mask', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } })
+      map.addLayer({ id: 'state-mask', type: 'fill', source: 'sel-mask', paint: { 'fill-color': '#04060a', 'fill-opacity': 0.66 } })
+      // one soft halo + one solid line: steady at every zoom (no blur)
+      map.addLayer({ id: 'state-glow', type: 'line', source: 'states', filter: ['==', ['get', 'name'], '__none__'],
+        layout: { 'line-join': 'round', 'line-cap': 'round' }, paint: { 'line-color': '#22d3ee', 'line-width': 5, 'line-opacity': 0.22 } })
+      map.addLayer({ id: 'state-focus', type: 'line', source: 'states', filter: ['==', ['get', 'name'], '__none__'],
+        layout: { 'line-join': 'round', 'line-cap': 'round' }, paint: { 'line-color': '#67e8f9', 'line-width': 1.8 } })
+      map.addLayer({ id: 'state-active', type: 'line', source: 'states', filter: ['==', ['get', 'name'], '__none__'],
+        layout: { 'line-join': 'round', 'line-cap': 'round' }, paint: { 'line-color': '#fde047', 'line-width': 2 } })
+    }
+    for (const id of ['state-mask', 'state-glow', 'state-focus', 'state-active']) map.moveLayer(id)
+    const inSel = ['in', ['get', 'name'], ['literal', selStates]]
+    for (const id of ['state-glow', 'state-focus']) map.setFilter(id, inSel)
+    map.setFilter('state-active', ['==', ['get', 'name'], activeState || '__none__'])
+    let cancelled = false
+    getJSON('india/states.geojson').then((fc) => {
+      if (cancelled || !map.getSource('sel-mask')) return
+      map.getSource('sel-mask').setData(maskAround(fc.features.filter((f) => selStates.includes(f.properties.name))))
+    })
+    return () => { cancelled = true }
+  }, [selStates, activeState, ready, region, data])
+
+  async function fitStates(names) {
+    const map = mapRef.current
+    if (!map || !names.length) return
+    const fc = await getJSON('india/states.geojson')
+    let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity
+    for (const f of fc.features) {
+      if (!names.includes(f.properties.name)) continue
+      const b = bboxOf(f.geometry)
+      x0 = Math.min(x0, b[0]); y0 = Math.min(y0, b[1]); x1 = Math.max(x1, b[2]); y1 = Math.max(y1, b[3])
+    }
+    if (x0 === Infinity) return
+    map.fitBounds([[x0, y0], [x1, y1]], { padding: { top: 40, bottom: 40, left: panelOpen ? 380 : 40, right: 400 }, maxZoom: 9, duration: 900 })
+  }
+
+  function openState(name) {
+    setSelected(null) // the double-click's first click may have opened a feature card
+    setActiveState(name)
+    setSelStates((cur) => {
+      const next = cur.includes(name) ? cur : [...cur, name]
+      fitStates(next)
+      return next
+    })
+  }
+
+  function removeState(name) {
+    setSelStates((cur) => {
+      const next = cur.filter((n) => n !== name)
+      setActiveState((a) => (a === name ? next[next.length - 1] ?? null : a))
+      return next
+    })
+  }
+
+  function clearStates() {
+    setSelStates([])
+    setActiveState(null)
+  }
+
+  function pickByName(name) {
+    const r = index.find((x) => x.props.name === name)
+    if (r) focus(r)
+  }
+
+  // per-feature show / hide (Index tab): exclude hidden ids and names on every layer of that type
+  useEffect(() => {
+    const map = mapRef.current
+    if (!map || !ready) return
+    for (const it of items) {
+      if (it.base) continue
+      const h = Object.values(hidden[it.id] || {})
+      const ids = h.map((x) => x.id).filter((x) => x !== undefined && x !== null)
+      const names = h.map((x) => x.name)
+      for (const lid of layerIds(it)) {
+        if (lid.endsWith('-hl') || !map.getLayer(lid)) continue
+        if (!(lid in baseFilters.current)) baseFilters.current[lid] = map.getFilter(lid) ?? null
+        const base = baseFilters.current[lid]
+        if (!h.length) { map.setFilter(lid, base); continue }
+        const ex = ['!', ['any', ['in', ['to-string', ['coalesce', ['get', 'id'], '']], ['literal', ids.map(String)]],
+          ['in', ['to-string', ['coalesce', ['get', 'name'], '']], ['literal', names]]]]
+        map.setFilter(lid, base ? ['all', base, ex] : ex)
+      }
+    }
+  }, [hidden, ready, data, items])
+
+  function toggleFeature(r, show) {
+    setHidden((h) => {
+      const cur = { ...(h[r.layer] || {}) }
+      if (show) delete cur[rowKey(r.props)]
+      else cur[rowKey(r.props)] = { id: r.props.id, name: r.props.name }
+      return { ...h, [r.layer]: cur }
+    })
+  }
+
+  function setAllFeatures(layer, rows, show) {
+    setHidden((h) => ({ ...h, [layer]: show ? {} : Object.fromEntries(rows.map((r) => [rowKey(r.props), { id: r.props.id, name: r.props.name }])) }))
+  }
+
+  // highlight selection
+  useEffect(() => {
+    const map = mapRef.current
+    if (!map || !ready) return
+    const p = selected?.props
+    highlight(map, items, p ? { layer: selected.layer, key: p.id ? 'id' : 'name', value: p.id ?? p.name } : null)
+  }, [selected, ready, items, data])
+
+  // search index across loaded features
+  const index = useMemo(() => {
+    const out = []
+    for (const it of items) {
+      const d = data[it.id]
+      if (!d) continue
+      const src = d.pts || d.line || d.label_only || d.poly
+      const polyById = new Map()
+      if (d.poly) for (const f of d.poly.features) polyById.set(f.properties.id ?? f.properties.name, f)
+      for (const f of src.features) {
+        const p = f.properties
+        if (!p?.name || !f.geometry) continue
+        const poly = polyById.get(p.id ?? p.name)
+        out.push({ layer: it.id, layerLabel: it.label, color: it.color, props: p, bbox: bboxOf((poly || f).geometry) })
+      }
+    }
+    return out.sort((a, b) => a.props.name.localeCompare(b.props.name))
+  }, [data, items])
+
+  // /show and /hide from the command bar act on individual features
+  const featCmd = useRef(null)
+  featCmd.current = (c) => {
+    const say = (tone, text) => window.dispatchEvent(new CustomEvent('commandbar:msg', { detail: { tone, text } }))
+    const found = [], missing = []
+    for (const name of c.names) {
+      const hits = matchFeatures(index, name)
+      if (!hits.length) missing.push(name)
+      else if (hits.length > 15) missing.push(`${name} (${hits.length} matches, be more specific)`)
+      else found.push(...hits)
+    }
+    if (!found.length) { say('err', `Nothing on this map matches ${missing.join(', ')}`); return }
+    const show = c.action === 'show'
+    setHidden((h) => {
+      const next = { ...h }
+      for (const r of found) {
+        const cur = { ...(next[r.layer] || {}) }
+        if (show) delete cur[rowKey(r.props)]
+        else cur[rowKey(r.props)] = { id: r.props.id, name: r.props.name }
+        next[r.layer] = cur
+      }
+      return next
+    })
+    if (show) {
+      setVisible((v) => ({ ...v, ...Object.fromEntries(found.map((r) => [r.layer, true])) }))
+      if (found.length === 1) focus(found[0])
+      else {
+        const map = mapRef.current
+        const b = found.reduce((a, r) => [Math.min(a[0], r.bbox[0]), Math.min(a[1], r.bbox[1]), Math.max(a[2], r.bbox[2]), Math.max(a[3], r.bbox[3])],
+          [Infinity, Infinity, -Infinity, -Infinity])
+        map?.fitBounds([[b[0], b[1]], [b[2], b[3]]], { padding: { top: 80, bottom: 80, left: panelOpen ? 380 : 60, right: 60 }, maxZoom: 9, duration: 900 })
+      }
+    } else if (selected && found.some((r) => r.layer === selected.layer && r.props.name === selected.props.name)) setSelected(null)
+    const names = [...new Set(found.map((r) => `${r.props.name}`))]
+    say(missing.length ? 'err' : 'ok', `${show ? 'Showing' : 'Hidden'}: ${names.slice(0, 4).join(', ')}${names.length > 4 ? ` +${names.length - 4} more` : ''}` +
+      (missing.length ? ` · not found: ${missing.join(', ')}` : ''))
+  }
+  useEffect(() => {
+    window.__atlasIndex = index
+    const on = (e) => featCmd.current(e.detail)
+    window.addEventListener('atlas:features', on)
+    // a /show or /hide typed on another page waits for this map's features to load
+    if (window.__atlasPendingFeatures && index.length) {
+      const c = window.__atlasPendingFeatures
+      window.__atlasPendingFeatures = null
+      featCmd.current(c)
+    }
+    return () => { window.removeEventListener('atlas:features', on); if (window.__atlasIndex === index) window.__atlasIndex = null }
+  }, [index, data, items])
+
+  const results = useMemo(() => {
+    const q = query.trim().toLowerCase()
+    if (q.length < 2) return []
+    return index.filter((r) => r.props.name.toLowerCase().includes(q) ||
+      (r.props.state || '').toLowerCase().includes(q) || (r.props.river || '').toLowerCase().includes(q)).slice(0, 40)
+  }, [query, index])
+
+  function focus(r) {
+    const map = mapRef.current
+    if (!map) return
+    setVisible((v) => ({ ...v, [r.layer]: true }))
+    if (hidden[r.layer]?.[rowKey(r.props)]) toggleFeature(r, true)
+    setSelected({ layer: r.layer, props: r.props })
+    const [x0, y0, x1, y1] = r.bbox
+    if (x1 - x0 < 0.02 && y1 - y0 < 0.02) map.flyTo({ center: [x0, y0], zoom: Math.max(map.getZoom(), 8), duration: 900 })
+    else map.fitBounds([[x0, y0], [x1, y1]], { padding: { top: 80, bottom: 80, left: panelOpen ? 380 : 60, right: selStates.length ? 400 : 60 }, maxZoom: 10, duration: 900 })
+  }
+
+  const counts = useMemo(() => {
+    const c = {}
+    for (const it of items) {
+      const d = data[it.id]
+      if (d) c[it.id] = (d.pts || d.line || d.label_only || d.poly).features.length
+    }
+    return c
+  }, [data, items])
+
+  const indexLayers = items.filter((it) => !it.base && visible[it.id] && counts[it.id])
+
+  return (
+    <div className={`atlas${region === 'india' && selStates.length ? ' has-states' : ''}`}>
+      <aside className={`atlas__panel ${panelOpen ? '' : 'is-collapsed'}`}>
+        <div className="atlas__head">
+          <Link to="/essentials" className="crumb">Essentials / Atlas</Link>
+          <div className="seg">
+            <button className={region === 'india' ? 'is-on' : ''} onClick={() => navigate('/essentials/maps/india')}>India</button>
+            <button className={region === 'world' ? 'is-on' : ''} onClick={() => navigate('/essentials/maps/world')}>World</button>
+          </div>
+          <div className="search">
+            <svg viewBox="0 0 20 20" width="15" height="15" aria-hidden><path fill="currentColor" d="M8.5 3a5.5 5.5 0 1 0 3.4 9.83l3.63 3.64 1.06-1.06-3.63-3.64A5.5 5.5 0 0 0 8.5 3Zm0 1.5a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z" /></svg>
+            <input value={query} onChange={(e) => setQuery(e.target.value)}
+              placeholder={region === 'india' ? 'Search parks, rivers, passes, states…' : 'Search countries, seas, ranges…'} />
+            {query && <button className="search__x" onClick={() => setQuery('')} aria-label="Clear">×</button>}
+          </div>
+        </div>
+
+        {results.length > 0 ? (
+          <div className="results">
+            {results.map((r, i) => (
+              <button key={i} className="result" onClick={() => focus(r)}>
+                <span className="dot" style={{ background: r.color }} />
+                <span className="result__name">{r.props.name}</span>
+                <span className="result__meta">{r.layerLabel}{r.props.state ? ` · ${r.props.state}` : ''}</span>
+              </button>
+            ))}
+          </div>
+        ) : query.trim().length >= 2 ? (
+          <p className="empty">No matches.</p>
+        ) : (
+          <>
+            <div className="tabs">
+              <button className={tab === 'layers' ? 'is-on' : ''} onClick={() => setTab('layers')}>Layers</button>
+              <button className={tab === 'index' ? 'is-on' : ''} onClick={() => setTab('index')}>Index</button>
+            </div>
+            {tab === 'layers' ? (
+              <div className="layers">
+                {groups.map((g) => {
+                  const onCount = g.items.filter((it) => visible[it.id]).length
+                  const all = onCount === g.items.length
+                  return (
+                  <section key={g.group} className="layer-group">
+                    <div className="layer-group__head">
+                      <h3>{g.group}</h3>
+                      <input type="checkbox" className={`group-switch${onCount && !all ? ' is-mixed' : ''}`} checked={all}
+                        aria-label={`Show all ${g.group}`} title={all ? `Hide all ${g.group.toLowerCase()}` : `Show all ${g.group.toLowerCase()}`}
+                        onChange={() => setVisible((v) => ({ ...v, ...Object.fromEntries(g.items.map((it) => [it.id, !all])) }))} />
+                    </div>
+                    {g.items.map((it) => (
+                      <label key={it.id} className="layer">
+                        <input type="checkbox" checked={!!visible[it.id]}
+                          onChange={(e) => setVisible((v) => ({ ...v, [it.id]: e.target.checked }))} />
+                        <Swatch it={it} />
+                        <span className="layer__name">{it.label}</span>
+                        <span className="layer__count">{counts[it.id] ?? ''}</span>
+                      </label>
+                    ))}
+                  </section>
+                  )
+                })}
+                <section className="layer-group">
+                  <h3>Base</h3>
+                  <label className="layer">
+                    <input type="checkbox" checked={hillshade} onChange={(e) => setHillshade(e.target.checked)} />
+                    <span className="swatch swatch--relief" />
+                    <span className="layer__name">Relief shading</span>
+                  </label>
+                </section>
+                <Legend />
+              </div>
+            ) : (
+              <div className="index">
+                {!indexLayers.length && <p className="empty">Turn on layers in the Layers tab to list their features here.</p>}
+                {indexLayers.map((it) => {
+                  const rows = index.filter((r) => r.layer === it.id)
+                  const h = hidden[it.id] || {}
+                  const nHidden = rows.filter((r) => h[rowKey(r.props)]).length
+                  const open = !!openIdx[it.id]
+                  return (
+                    <section key={it.id} className={`index__layer${open ? ' is-open' : ''}`}>
+                      <div className="index__head">
+                        <button className="index__expand" onClick={() => setOpenIdx((o) => ({ ...o, [it.id]: !open }))} aria-expanded={open}>
+                          <span className="index__caret">{open ? '▾' : '▸'}</span>
+                          <Swatch it={it} />
+                          <span className="index__label">{it.label}</span>
+                          <span className="layer__count">{rows.length - nHidden}/{rows.length}</span>
+                        </button>
+                        <input type="checkbox" className={`group-switch${nHidden && nHidden < rows.length ? ' is-mixed' : ''}`} checked={!nHidden}
+                          aria-label={`Show every ${it.label}`} title={nHidden ? 'Show all' : 'Hide all'}
+                          onChange={() => setAllFeatures(it.id, rows, !!nHidden)} />
+                      </div>
+                      {open && groupRows(rows).map(([k, rs]) => (
+                        <div key={k} className="index__group">
+                          <h4>{k}</h4>
+                          {rs.map((r, i) => {
+                            const on = !h[rowKey(r.props)]
+                            return (
+                              <div key={i} className={`index__row${on ? '' : ' is-off'}`}>
+                                <input type="checkbox" checked={on} onChange={(e) => toggleFeature(r, e.target.checked)} aria-label={`Show ${r.props.name}`} />
+                                <button className="index__name" onClick={() => focus(r)}>{r.props.name}</button>
+                                {r.props.src && SRC_BADGE[r.props.src]?.tone === 'warn' && <span className="flag" title={SRC_BADGE[r.props.src].hint}>◌</span>}
+                              </div>
+                            )
+                          })}
+                        </div>
+                      ))}
+                    </section>
+                  )
+                })}
+              </div>
+            )}
+          </>
+        )}
+        {err && <p className="error">{err}</p>}
+      </aside>
+
+      <button className="panel-toggle" onClick={() => setPanelOpen((o) => !o)} aria-label="Toggle panel">
+        {panelOpen ? '‹' : '›'}
+      </button>
+
+      <div ref={mapEl} className="atlas__map" />
+      {!ready && <div className="loading">Loading map…</div>}
+
+      {region === 'india' && selStates.length > 0 && (
+        <aside className="state-side">
+          <div className="state-side__bar">
+            <div className="state-chips">
+              {selStates.map((n) => (
+                <span key={n} className={`state-chip${n === activeState ? ' is-on' : ''}`}>
+                  <button onClick={() => { setActiveState(n); fitStates([n]) }}>{n}</button>
+                  <button className="state-chip__x" onClick={() => removeState(n)} aria-label={`Remove ${n}`}>×</button>
+                </span>
+              ))}
+            </div>
+            <button className="state-side__clear" onClick={clearStates}>Clear</button>
+          </div>
+          {activeState && <StatePanel key={activeState} name={activeState} onPick={pickByName} />}
+          <p className="state-side__hint">Double-click more states to compare; click anywhere outside them to clear. The panel shows the most recently picked one.</p>
+        </aside>
+      )}
+
+      {selected && <InfoCard sel={selected} items={items} shifted={region === 'india' && selStates.length > 0} onClose={() => setSelected(null)}
+        onState={region === 'india' && selected.layer === 'states' ? () => { openState(selected.props.name); setSelected(null) } : null} />}
+    </div>
+  )
+}
+
+const FIELDS = [
+  ['type', 'Type'], ['state', 'State / UT'], ['region', 'Region'], ['range', 'Range'], ['river', 'River'], ['rivers', 'Rivers meeting'],
+  ['system', 'River system'], ['kind', 'Kind'], ['country', 'Country'], ['continent', 'Continent'],
+  ['subregion', 'Sub-region'], ['ele_m', 'Elevation (m)'], ['ele', 'Elevation (m)'], ['area_km2', 'Mapped area (km²)'], ['notified_km2', 'Notified area (km²)'],
+  ['connects', 'Connects'], ['separates', 'Separates'], ['lat', 'Latitude'], ['lon', 'Longitude'], ['crosses', 'Passes through'],
+  ['ramsar_id', 'Ramsar site no.'], ['mab', 'UNESCO MAB network'], ['note', 'Note'], ['basis', 'Boundary drawn from'],
+  ['trimmed_at', 'Outline trimmed at'], ['coarse', 'Outline'], ['wiki', 'Wikipedia article'],
+  ['ele_high_m', 'Highest elevation (m)'], ['parent', 'Part of'],
+]
+
+function InfoCard({ sel, items, onClose, onState, shifted }) {
+  const p = sel.props
+  const it = items.find((i) => i.id === sel.layer)
+  const badge = SRC_BADGE[p.src]
+  return (
+    <div className={`info${shifted ? ' info--shifted' : ''}`}>
+      <button className="info__x" onClick={onClose} aria-label="Close">×</button>
+      <span className="info__kind" style={{ color: it?.color }}>{it?.label || p.type}</span>
+      <h2>{p.name}</h2>
+      <dl>
+        {FIELDS.map(([k, label]) => {
+          let v = p[k]
+          if (v === undefined || v === null || v === '' || k === 'type') return null
+          if (k === 'mab') v = v === true || v === 'true' ? 'Yes' : 'No'
+          if (k === 'coarse') v = 'Coarsely drawn in OpenStreetMap; edges are approximate'
+          if (k === 'trimmed_at') v = `${v} (boundary river${String(v).includes(',') ? 's' : ''})`
+          if (k === 'area_km2' || k === 'notified_km2') {
+            if (!Number(v)) return null
+            v = Number(v).toLocaleString('en-IN')
+          }
+          return (<div key={k}><dt>{label}</dt><dd>{String(v)}</dd></div>)
+        })}
+      </dl>
+      {badge && (
+        <div className={`badge badge--${badge.tone}`}>
+          <strong>{badge.label}</strong>
+          <span>{badge.hint}</span>
+        </div>
+      )}
+      {p.url && <a className="info__link" href={p.url} target="_blank" rel="noreferrer">Official site record ↗</a>}
+      {onState && <button className="btn btn--primary info__state" onClick={onState}>View state profile</button>}
+      {onState && <p className="info__hint">Tip: double-click (or double-tap) states to select one or more; their profiles open on the right.</p>}
+    </div>
+  )
+}
+
+function Swatch({ it }) {
+  const sign = it.icon || it.sign
+  if (sign) return <span className="swatch swatch--sign"><Sign name={sign} color={it.color} /></span>
+  return <span className={`swatch swatch--${it.refLine ? 'dash' : it.line ? 'line' : it.label_only ? 'text' : 'area'}`} style={{ '--c': it.color }} />
+}
+
+function Legend() {
+  return (
+    <section className="layer-group legend">
+      <h3>Reading the map</h3>
+      <div className="legend__row"><span className="lg lg--solid" /> Filled marker: feature has a mapped boundary</div>
+      <div className="legend__row"><span className="lg lg--hollow" /> Hollow marker: no open boundary (location only)</div>
+      <div className="legend__row"><span className="lg lg--dash" /> Dashed outline: Tiger / Biosphere Reserve</div>
+      <p className="legend__note">
+        International boundaries follow the official Indian position (Survey of India / Natural Earth IND edition).
+      </p>
+    </section>
+  )
+}

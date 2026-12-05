@@ -1,0 +1,74 @@
+# Prepverse: UPSC Atlas
+
+Dark-themed prep workspace for UPSC aspirants, organised as **Prelims → Mains → Essentials**.
+The first live module is the **Atlas** (Essentials → Maps), with India and World views.
+
+## Run
+
+```powershell
+npm install
+npm run dev
+```
+
+Open http://localhost:5173.
+
+## Data and accuracy
+
+Every map feature carries a `src` field that the UI shows as a badge, so you always know how
+reliable a boundary or position is.
+
+| Layer | Source | Notes |
+|---|---|---|
+| India outline | DataMeet `india-soi.geojson` (Survey of India) | Official Indian boundary incl. J&K, Ladakh, Aksai Chin, Arunachal |
+| States / UTs | DataMeet `States/Admin2` | 28 states + 8 UTs (post-2019 J&K/Ladakh, merged DNH & DD) |
+| World countries | Natural Earth 1:10m **India point-of-view** edition | Borders shown as India claims them |
+| Ramsar sites | Ramsar Sites Information Service (RSIS) WFS | Official boundaries; older sites without an RSIS polygon fall back to OSM, else the official centroid |
+| National Parks | OpenStreetMap | WDPA's India NP records are forest compartments and unusable |
+| Tiger Reserves | OpenStreetMap + curated NTCA list | If the reserve isn't mapped, its core NP/WLS is shown and labelled "Core area only" |
+| Biosphere Reserves | OpenStreetMap + curated list of 18 | Most BR boundaries are not published as open data; shown as approximate points |
+| Rivers, lakes | OpenStreetMap relations / water polygons | Matched by name + location against a curated UPSC list |
+| Passes, dams, peaks | OpenStreetMap nodes, matched to curated lists | Unmatched entries are flagged "Approximate location" |
+| Ranges, plateaus, coasts | Curated label positions | Regions without fixed boundaries, so these are labels only |
+| World physical | Natural Earth 1:10m | Rivers, lakes, regions, seas/straits, peaks |
+| Relief shading | AWS Terrain Tiles (Mapzen terrarium) | Contains no borders |
+
+Licences: OSM data © OpenStreetMap contributors (ODbL). Natural Earth is public domain. RSIS data
+© Ramsar Convention Secretariat. DataMeet state boundaries are CC BY 4.0, and `india-soi.geojson` is
+CC BY-SA 2.5 / ODbL.
+
+## Rebuilding the data
+
+```powershell
+# Geofabrik India OSM extract (1.7 GB), kept in a local cache outside OneDrive:
+#   https://download.geofabrik.de/asia/india/india-latest.osm.pbf -> %LOCALAPPDATA%/upsc-atlas-cache/
+python scripts/extract_pbf.py         # protected areas, named lakes, river lines -> data/raw/pbf_*.geojson (~13 min)
+python scripts/build_data.py          # -> public/data/**, plus data/coverage.json
+```
+
+The raw Natural Earth / DataMeet / RSIS downloads are listed in `scripts/build_data.py`.
+The Overpass scripts (`fetch_osm*.py`) remain as a fallback. Protected areas also use the EJAtlas
+"Protected Area in India" layer (WII notified areas). Wildlife sanctuaries are not a map layer; they are only
+used to build tiger- and biosphere-reserve cores.
+
+`data/coverage.json` reports, item by item, which features got a real boundary and which fell back
+to a point. Check it after every rebuild.
+
+Curated reference lists (tiger reserves, biosphere reserves, rivers, lakes, passes, dams, peaks,
+physiographic labels) live in `scripts/curated.py`. Their coordinates are only fallbacks: the build
+replaces them with OSM positions when a name match is found nearby.
+
+## Prelims PYQs (`/prelims/pyq`)
+
+- **GS Paper I 2011–2026** (1,600 questions) and **CSAT 2011–2025** (1,200 questions, with passages and figures).
+- Source: structured data from [upsckata.com](https://upsckata.com) (`scripts/pyq_build.py`), Set A numbering.
+- Answers follow UPSC's final answer keys: checked 100/100 against the official 2020 GS key, and 961 of 970 matching
+  questions agree with the user's topic-wise compilation (`data/pyq/verification.json` lists the rest).
+  2026 GS answers are provisional until UPSC publishes its final key. CSAT 2012 has no answer key.
+- The publisher's explanations from the compilation are **not** imported (copyright); only UPSC's questions and the answers.
+
+```powershell
+python scripts/pyq_parse_book.py "<path>\Prelims-GS-PYQs-English.pdf"   # optional, for verification
+python scripts/pyq_build.py
+```
+
+`scripts/pyq_ocr.py` (RapidOCR, column-aware) is kept for papers that only exist as scans, e.g. CSAT 2026.
