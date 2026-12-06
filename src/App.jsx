@@ -1,3 +1,4 @@
+import { lazy, Suspense } from 'react'
 import { NavLink, Route, Routes, useLocation } from 'react-router-dom'
 import Home from './pages/Home.jsx'
 import Phase from './pages/Phase.jsx'
@@ -5,6 +6,8 @@ import Essentials from './pages/Essentials.jsx'
 import Pyq from './pages/Pyq.jsx'
 import MapsPage from './maps/MapsPage.jsx'
 import CommandBar from './CommandBar.jsx'
+
+const TimelinePage = lazy(() => import('./timeline/TimelinePage.jsx'))
 
 const NAV = [
   { to: '/prelims', label: 'Prelims' },
@@ -14,7 +17,7 @@ const NAV = [
 
 export default function App() {
   const { pathname } = useLocation()
-  const fullBleed = pathname.startsWith('/essentials/maps')
+  const fullBleed = pathname.startsWith('/essentials/maps') || pathname.startsWith('/essentials/timeline')
   return (
     <div className={`app ${fullBleed ? 'app--full' : ''}`}>
       <header className="topbar">
@@ -43,6 +46,7 @@ export default function App() {
           <Route path="/essentials" element={<Essentials />} />
           <Route path="/essentials/maps" element={<MapsPage />} />
           <Route path="/essentials/maps/:region" element={<MapsPage />} />
+          <Route path="/essentials/timeline" element={<Suspense fallback={null}><TimelinePage /></Suspense>} />
           <Route path="*" element={<Home />} />
         </Routes>
       </main>

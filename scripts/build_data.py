@@ -1194,9 +1194,15 @@ def build_states_geo(states):
     with open(os.path.join(OUT, "india", "states_geo.json"), "w", encoding="utf8") as fh:
         json.dump(out, fh, ensure_ascii=False, separators=(",", ":"))
     print(f"  wrote india/states_geo.json ({len(out)} states/UTs)")
+    # tag every India feature with its states (`st`) so the map can show only the selected states' features
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import tag_states
+    tag_states.main()
 
 
 # ----------------------------------------------------------------------------- world
+
+
 def build_straits(w):
     """Major straits/channels missing from Natural Earth, from OSM via Nominatim (scripts/fetch_straits.py)."""
     import importlib.util

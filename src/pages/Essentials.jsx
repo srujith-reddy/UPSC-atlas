@@ -20,6 +20,16 @@ export default function Essentials() {
             <span className="pill pill--live">Open</span>
           </div>
         </Link>
+        <Link to="/essentials/timeline" className="atlas-card atlas-card--timeline">
+          <div className="atlas-card__art" aria-hidden />
+          <div className="atlas-card__body">
+            <h2>Timeline · Ancient &amp; Medieval India</h2>
+            <p>Parallel timelines of every kingdom and ruler, region by region, with arrows for invasions, wars, marriage
+              alliances, trade and embassies. Maps, 3D invasion scenes, and every period split into political, economic,
+              social, religious and cultural sections, mapped to NCERT Themes I and II.</p>
+            <span className="pill pill--live">Open</span>
+          </div>
+        </Link>
         <Link to="/essentials/maps/world" className="atlas-card atlas-card--world">
           <div className="atlas-card__art" aria-hidden />
           <div className="atlas-card__body">

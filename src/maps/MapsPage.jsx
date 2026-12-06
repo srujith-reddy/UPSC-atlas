@@ -1,11 +1,11 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import maplibregl from 'maplibre-gl'
-import { INDIA_LAYERS, SRC_BADGE, VIEWS, WORLD_LAYERS } from './config.js'
+import { INDIA_LAYERS, VIEWS, WORLD_LAYERS } from './config.js'
 import { addIcons, addThematic, addTopLabels, baseStyle, highlight, interactiveIds, layerIds } from './mapLayers.js'
 import StatePanel from './StatePanel.jsx'
 import Sign from './Sign.jsx'
-import { matchFeatures } from '../CommandBar.jsx'
+import { matchFeatures, fuzzyName } from '../CommandBar.jsx'
 
 const DATA = '/data/'
 
@@ -63,6 +63,7 @@ function applyWhere(fc, where) {
 function applyLayerCmd(items, v, c) {
   const has = (id) => items.some((i) => i.id === id)
   if (c.mode === 'reset') return Object.fromEntries(items.map((i) => [i.id, i.on]))
+  if (c.mode === 'clean') return Object.fromEntries(items.map((i) => [i.id, false]))  // boundaries too
   if (c.mode === 'all' || c.mode === 'none') return Object.fromEntries(items.map((i) => [i.id, i.base ? v[i.id] : c.mode === 'all']))
   if (c.mode === 'only') return Object.fromEntries(items.map((i) => [i.id, i.base ? v[i.id] : c.on.includes(i.id)]))
   const next = { ...v }
@@ -90,6 +91,7 @@ export default function MapsPage() {
   const [hidden, setHidden] = useState({})        // per-feature toggles: { layerId: { rowKey: {id, name} } }
   const [openIdx, setOpenIdx] = useState({})      // expanded layers in the Index tab
   const [panelOpen, setPanelOpen] = useState(true)
+  const [jump, setJump] = useState(null)          // { tab, id }: scroll to (and flash) a layer row after switching tabs
   const [err, setErr] = useState(null)
   const [selStates, setSelStates] = useState([])  // states / UTs picked by double-click, in order
   const [activeState, setActiveState] = useState(null)
@@ -103,6 +105,7 @@ export default function MapsPage() {
     const defaults = Object.fromEntries(items.map((i) => [i.id, i.on]))
     const pending = window.__atlasPendingLayers
     setVisible(pending ? applyLayerCmd(items, defaults, pending) : defaults)
+    setHillshade(pending?.mode === 'clean' ? false : true)
     if (pending) setTimeout(() => { if (window.__atlasPendingLayers === pending) window.__atlasPendingLayers = null }, 1000)
     setSelected(null)
     setQuery('')
@@ -112,11 +115,34 @@ export default function MapsPage() {
     setActiveState(null)
   }, [region, items])
 
+  // command bar: "/gujarat", "/up", "/kerala+tn" open state profiles, "/-gujarat" deselects (India map)
+  useEffect(() => {
+    if (region !== 'india') return
+    // detail: { add: [...], remove: [...] } ("/kerala+tn", "/-gujarat"); a plain list means add
+    const open = (d) => {
+      const { add = [], remove = [] } = Array.isArray(d) ? { add: d } : d
+      remove.forEach((n) => removeState(n))
+      add.forEach((n) => openState(n))
+    }
+    const on = (e) => open(e.detail)
+    window.addEventListener('atlas:states', on)
+    // typed on another page: open once this map is set up (kept for a moment so a re-run of the reset effect can't drop it)
+    const p = window.__atlasPendingStates
+    if (p) {
+      open(p)
+      setTimeout(() => { if (window.__atlasPendingStates === p) window.__atlasPendingStates = null }, 1000)
+    }
+    return () => window.removeEventListener('atlas:states', on)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [region])
+
   // command bar (Ctrl+Space): /onlyriver, /river+tr-ramsar, /all, /none, /reset
   useEffect(() => {
     const on = (e) => {
       setVisible((v) => applyLayerCmd(items, v, e.detail))
       // "hillshade" / "terrain" switches the relief shading (not a layer in the list)
+      if (e.detail.mode === 'clean') setHillshade(false)
+      if (e.detail.mode === 'reset') setHillshade(true)
       if (e.detail.on.includes('__hillshade')) setHillshade(true)
       if (e.detail.off.includes('__hillshade')) setHillshade(false)
     }
@@ -130,7 +156,7 @@ export default function MapsPage() {
     setData({})
     const jobs = []
     for (const it of items) {
-      for (const k of ['poly', 'pts', 'line', 'label_only', 'labels']) {
+      for (const k of ['poly', 'pts', 'line', 'label_only', 'labels', 'ends']) {
         if (it[k]) jobs.push(getJSON(it[k]).then((j) => [it.id, k, applyWhere(j, it.where)]).catch((e) => [it.id, k, null, e]))
       }
     }
@@ -172,14 +198,8 @@ export default function MapsPage() {
     map.touchZoomRotate.disableRotation()
     map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'bottom-right')
     map.addControl(new maplibregl.ScaleControl({ unit: 'metric' }), 'bottom-left')
-    map.addControl(new maplibregl.AttributionControl({ compact: true,
-      customAttribution: region === 'india'
-        ? '© OpenStreetMap contributors (ODbL) · Ramsar Sites Information Service · DataMeet / Survey of India · Natural Earth'
-        : 'Natural Earth (Indian point-of-view boundaries)' }), 'bottom-right')
     if (region === 'india' && v.bounds) map.fitBounds([[68, 6.5], [97.5, 37.2]], { padding: 30, duration: 0 })
     map.once('style.load', () => { addIcons(map); setReady(true) })
-    // start with the credits collapsed behind their (i) button
-    map.once('load', () => mapEl.current?.querySelector('.maplibregl-ctrl-attrib')?.classList.remove('maplibregl-compact-show'))
     // keep the canvas matched to its container (window/pane resizes, panel toggles)
     const ro = new ResizeObserver(() => map.resize())
     ro.observe(mapEl.current)
@@ -195,16 +215,16 @@ export default function MapsPage() {
     // a freshly recreated map can be ahead of `ready`; wait until its own style has loaded
     if (!map || !ready || !Object.keys(data).length || !map.style?._loaded) return
     for (const it of items) {
-      if (it.base || !data[it.id] || map.getSource(`${it.id}-poly`) || map.getSource(`${it.id}-pts`) || map.getSource(`${it.id}-axis`) ||
+      if (it.base || !data[it.id] || map.getSource(`${it.id}-poly`) || map.getSource(`${it.id}-pts`) || map.getSource(`${it.id}-axis`) || map.getSource(`${it.id}-ends`) ||
         map.getSource(`${it.id}-src`) || map.getSource(`${it.id}-lbl`)) continue
       addThematic(map, { ...it, on: visible[it.id] }, data[it.id])
     }
     // draw order: polygons < lines < points
-    const order = ['fill', 'line', 'axis', 'line-hit', 'hl', 'hit', 'pt', 'label2', 'label']
+    const order = ['fill', 'line', 'axis', 'line-hit', 'hl', 'hit', 'end', 'bg', 'pt', 'label2', 'label', 'endlbl']
     for (const suffix of order) for (const it of items) if (map.getLayer(`${it.id}-${suffix}`)) map.moveLayer(`${it.id}-${suffix}`)
     if (!map.getLayer('state-labels') && !map.getLayer('country-labels')) {
       addTopLabels(map, region)
-      for (const it of items) if (map.getLayer(`${it.id}-pt`)) map.moveLayer(`${it.id}-pt`)
+      for (const it of items) for (const sfx of ['bg', 'pt']) if (map.getLayer(`${it.id}-${sfx}`)) map.moveLayer(`${it.id}-${sfx}`)
       for (const it of items) if (map.getLayer(`${it.id}-label`)) map.moveLayer(`${it.id}-label`)
     }
     // label priority, lowest to highest (top-most symbol layers win collisions): land regions < seas < gulfs/bays
@@ -356,10 +376,14 @@ export default function MapsPage() {
     if (r) focus(r)
   }
 
-  // per-feature show / hide (Index tab): exclude hidden ids and names on every layer of that type
+  // per-feature show / hide (Index tab): exclude hidden ids and names on every layer of that type;
+  // with states selected (India), keep only features tagged with one of them (`st` = "|Gujarat|Rajasthan|", scripts/tag_states.py)
+  const stateScoped = (it) => region === 'india' && selStates.length > 0 && !it.base && !it.refLine
+  const inSelStates = (p) => selStates.some((n) => (p.st || '').includes(`|${n}|`))
   useEffect(() => {
     const map = mapRef.current
     if (!map || !ready) return
+    const stf = ['any', ...selStates.map((n) => ['in', `|${n}|`, ['to-string', ['coalesce', ['get', 'st'], '']]])]
     for (const it of items) {
       if (it.base) continue
       const h = Object.values(hidden[it.id] || {})
@@ -368,14 +392,18 @@ export default function MapsPage() {
       for (const lid of layerIds(it)) {
         if (lid.endsWith('-hl') || !map.getLayer(lid)) continue
         if (!(lid in baseFilters.current)) baseFilters.current[lid] = map.getFilter(lid) ?? null
-        const base = baseFilters.current[lid]
-        if (!h.length) { map.setFilter(lid, base); continue }
-        const ex = ['!', ['any', ['in', ['to-string', ['coalesce', ['get', 'id'], '']], ['literal', ids.map(String)]],
-          ['in', ['to-string', ['coalesce', ['get', 'name'], '']], ['literal', names]]]]
-        map.setFilter(lid, base ? ['all', base, ex] : ex)
+        const parts = [baseFilters.current[lid]]
+        if (h.length) {
+          parts.push(['!', ['any', ['in', ['to-string', ['coalesce', ['get', 'id'], '']], ['literal', ids.map(String)]],
+            ['in', ['to-string', ['coalesce', ['get', 'name'], '']], ['literal', names]]]])
+        }
+        if (stateScoped(it)) parts.push(stf)
+        const f = parts.filter(Boolean)
+        map.setFilter(lid, f.length > 1 ? ['all', ...f] : f[0] ?? null)
       }
     }
-  }, [hidden, ready, data, items])
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [hidden, ready, data, items, selStates, region])
 
   function toggleFeature(r, show) {
     setHidden((h) => {
@@ -470,8 +498,10 @@ export default function MapsPage() {
   const results = useMemo(() => {
     const q = query.trim().toLowerCase()
     if (q.length < 2) return []
-    return index.filter((r) => r.props.name.toLowerCase().includes(q) ||
-      (r.props.state || '').toLowerCase().includes(q) || (r.props.river || '').toLowerCase().includes(q)).slice(0, 40)
+    const exact = index.filter((r) => r.props.name.toLowerCase().includes(q) ||
+      (r.props.state || '').toLowerCase().includes(q) || (r.props.river || '').toLowerCase().includes(q))
+    // nothing spelled that way: allow a small typo (e.g. "thullier" finds Mount Thuillier)
+    return (exact.length ? exact : index.filter((r) => fuzzyName(r.props.name, q))).slice(0, 40)
   }, [query, index])
 
   function focus(r) {
@@ -495,6 +525,26 @@ export default function MapsPage() {
   }, [data, items])
 
   const indexLayers = items.filter((it) => !it.base && visible[it.id] && counts[it.id])
+
+  // Layers -> Index: turn the layer on, open its list in the Index tab
+  function goIndex(it) {
+    setVisible((v) => ({ ...v, [it.id]: true }))
+    setOpenIdx((o) => ({ ...o, [it.id]: true }))
+    setTab('index')
+    setJump({ tab: 'index', id: it.id, t: Date.now() })
+  }
+  // Index -> Layers: back to the layer's row in the Layers tab
+  function goLayers(it) {
+    setTab('layers')
+    setJump({ tab: 'layers', id: it.id, t: Date.now() })
+  }
+  useEffect(() => {
+    if (!jump || jump.tab !== tab) return
+    const el = document.getElementById(`${jump.tab === 'index' ? 'idx' : 'lyr'}-${jump.id}`)
+    if (!el) return
+    el.scrollIntoView({ block: jump.tab === 'index' ? 'start' : 'center', behavior: 'smooth' })
+    el.classList.remove('is-flash'); void el.offsetWidth; el.classList.add('is-flash')
+  }, [jump, tab, indexLayers.length])
 
   return (
     <div className={`atlas${region === 'india' && selStates.length ? ' has-states' : ''}`}>
@@ -545,12 +595,18 @@ export default function MapsPage() {
                         onChange={() => setVisible((v) => ({ ...v, ...Object.fromEntries(g.items.map((it) => [it.id, !all])) }))} />
                     </div>
                     {g.items.map((it) => (
-                      <label key={it.id} className="layer">
+                      <label key={it.id} id={`lyr-${it.id}`} className="layer">
                         <input type="checkbox" checked={!!visible[it.id]}
                           onChange={(e) => setVisible((v) => ({ ...v, [it.id]: e.target.checked }))} />
                         <Swatch it={it} />
                         <span className="layer__name">{it.label}</span>
                         <span className="layer__count">{counts[it.id] ?? ''}</span>
+                        {!it.base && (
+                          <button type="button" className="jump-btn" title={`Show ${it.label} in the index`} aria-label={`Show ${it.label} in the index`}
+                            onClick={(e) => { e.preventDefault(); e.stopPropagation(); goIndex(it) }}>
+                            <IndexIcon />
+                          </button>
+                        )}
                       </label>
                     ))}
                   </section>
@@ -564,18 +620,17 @@ export default function MapsPage() {
                     <span className="layer__name">Relief shading</span>
                   </label>
                 </section>
-                <Legend />
               </div>
             ) : (
               <div className="index">
                 {!indexLayers.length && <p className="empty">Turn on layers in the Layers tab to list their features here.</p>}
                 {indexLayers.map((it) => {
-                  const rows = index.filter((r) => r.layer === it.id)
+                  const rows = index.filter((r) => r.layer === it.id && (!stateScoped(it) || inSelStates(r.props)))
                   const h = hidden[it.id] || {}
                   const nHidden = rows.filter((r) => h[rowKey(r.props)]).length
                   const open = !!openIdx[it.id]
                   return (
-                    <section key={it.id} className={`index__layer${open ? ' is-open' : ''}`}>
+                    <section key={it.id} id={`idx-${it.id}`} className={`index__layer${open ? ' is-open' : ''}`}>
                       <div className="index__head">
                         <button className="index__expand" onClick={() => setOpenIdx((o) => ({ ...o, [it.id]: !open }))} aria-expanded={open}>
                           <span className="index__caret">{open ? '▾' : '▸'}</span>
@@ -586,6 +641,10 @@ export default function MapsPage() {
                         <input type="checkbox" className={`group-switch${nHidden && nHidden < rows.length ? ' is-mixed' : ''}`} checked={!nHidden}
                           aria-label={`Show every ${it.label}`} title={nHidden ? 'Show all' : 'Hide all'}
                           onChange={() => setAllFeatures(it.id, rows, !!nHidden)} />
+                        <button type="button" className="jump-btn" title={`Back to ${it.label} in Layers`} aria-label={`Back to ${it.label} in Layers`}
+                          onClick={() => goLayers(it)}>
+                          <LayersIcon />
+                        </button>
                       </div>
                       {open && groupRows(rows).map(([k, rs]) => (
                         <div key={k} className="index__group">
@@ -596,7 +655,6 @@ export default function MapsPage() {
                               <div key={i} className={`index__row${on ? '' : ' is-off'}`}>
                                 <input type="checkbox" checked={on} onChange={(e) => toggleFeature(r, e.target.checked)} aria-label={`Show ${r.props.name}`} />
                                 <button className="index__name" onClick={() => focus(r)}>{r.props.name}</button>
-                                {r.props.src && SRC_BADGE[r.props.src]?.tone === 'warn' && <span className="flag" title={SRC_BADGE[r.props.src].hint}>◌</span>}
                               </div>
                             )
                           })}
@@ -644,19 +702,22 @@ export default function MapsPage() {
 }
 
 const FIELDS = [
-  ['type', 'Type'], ['state', 'State / UT'], ['region', 'Region'], ['range', 'Range'], ['river', 'River'], ['rivers', 'Rivers meeting'],
+  ['desc', 'About'], ['type', 'Type'], ['waterway', 'Waterway'], ['crop', 'Crop'], ['mineral', 'Mineral'], ['season', 'Season'], ['grows', 'Grows best in'], ['major_states', 'Major producing states (not ranked)'], ['site', 'Part of'], ['category', 'Category'], ['year', 'Year'], ['status', 'Status'],
+  ['notified_km2', 'Notified area'], ['size_rank', 'Rank by area'],
+  ['rises', 'Rises at'], ['tributary_of', 'Tributary of'], ['mouth', 'Ends in'], ['flows_through', 'Flows through'],
+  ['capacity_mw', 'Capacity (MW)'], ['units', 'Units (MW)'], ['operator', 'Operator'], ['route', 'Route'], ['length_km', 'Length (km)'],
+  ['states', 'States'], ['activity', 'Activity'], ['sci', 'Scientific name'], ['iucn', 'IUCN status'], ['protection', 'Legal protection'],
+  ['habitat', 'Protected in'], ['protected_area', 'Placed in'], ['origin', 'Associated with'], ['form', 'Form'], ['unesco', 'UNESCO'], ['gi', 'GI tag'], ['state', 'State / UT'], ['region', 'Region'], ['range', 'Range'], ['river', 'River'], ['rivers', 'Rivers meeting'],
   ['system', 'River system'], ['kind', 'Kind'], ['country', 'Country'], ['continent', 'Continent'],
-  ['subregion', 'Sub-region'], ['ele_m', 'Elevation (m)'], ['ele', 'Elevation (m)'], ['area_km2', 'Mapped area (km²)'], ['notified_km2', 'Notified area (km²)'],
+  ['subregion', 'Sub-region'], ['ele_m', 'Elevation (m)'], ['ele', 'Elevation (m)'],
   ['connects', 'Connects'], ['separates', 'Separates'], ['lat', 'Latitude'], ['lon', 'Longitude'], ['crosses', 'Passes through'],
-  ['ramsar_id', 'Ramsar site no.'], ['mab', 'UNESCO MAB network'], ['note', 'Note'], ['basis', 'Boundary drawn from'],
-  ['trimmed_at', 'Outline trimmed at'], ['coarse', 'Outline'], ['wiki', 'Wikipedia article'],
+  ['ramsar_id', 'Ramsar site no.'], ['mab', 'UNESCO MAB network'], ['note', 'Note'],
   ['ele_high_m', 'Highest elevation (m)'], ['parent', 'Part of'],
 ]
 
 function InfoCard({ sel, items, onClose, onState, shifted }) {
   const p = sel.props
   const it = items.find((i) => i.id === sel.layer)
-  const badge = SRC_BADGE[p.src]
   return (
     <div className={`info${shifted ? ' info--shifted' : ''}`}>
       <button className="info__x" onClick={onClose} aria-label="Close">×</button>
@@ -665,46 +726,42 @@ function InfoCard({ sel, items, onClose, onState, shifted }) {
       <dl>
         {FIELDS.map(([k, label]) => {
           let v = p[k]
-          if (v === undefined || v === null || v === '' || k === 'type') return null
+          if (v === undefined || v === null || v === '' || (k === 'type' && !p.role)) return null
           if (k === 'mab') v = v === true || v === 'true' ? 'Yes' : 'No'
-          if (k === 'coarse') v = 'Coarsely drawn in OpenStreetMap; edges are approximate'
-          if (k === 'trimmed_at') v = `${v} (boundary river${String(v).includes(',') ? 's' : ''})`
-          if (k === 'area_km2' || k === 'notified_km2') {
+          if (k === 'gi') v = v ? 'Geographical Indication registered' : null
+          if (k === 'capacity_mw' || k === 'length_km') v = Number(v) ? Number(v).toLocaleString('en-IN') : null
+          if (v === null) return null
+          if (k === 'notified_km2') {
             if (!Number(v)) return null
-            v = Number(v).toLocaleString('en-IN')
+            v = `${Number(v).toLocaleString('en-IN', { maximumFractionDigits: 2 })} km²`
           }
           return (<div key={k}><dt>{label}</dt><dd>{String(v)}</dd></div>)
         })}
       </dl>
-      {badge && (
-        <div className={`badge badge--${badge.tone}`}>
-          <strong>{badge.label}</strong>
-          <span>{badge.hint}</span>
-        </div>
-      )}
-      {p.url && <a className="info__link" href={p.url} target="_blank" rel="noreferrer">Official site record ↗</a>}
       {onState && <button className="btn btn--primary info__state" onClick={onState}>View state profile</button>}
       {onState && <p className="info__hint">Tip: double-click (or double-tap) states to select one or more; their profiles open on the right.</p>}
     </div>
   )
 }
 
+function IndexIcon() {
+  return (
+    <svg viewBox="0 0 16 16" width="13" height="13" aria-hidden fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round">
+      <path d="M6 4h7M6 8h7M6 12h7" /><circle cx="3" cy="4" r=".6" fill="currentColor" /><circle cx="3" cy="8" r=".6" fill="currentColor" /><circle cx="3" cy="12" r=".6" fill="currentColor" />
+    </svg>
+  )
+}
+
+function LayersIcon() {
+  return (
+    <svg viewBox="0 0 16 16" width="13" height="13" aria-hidden fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round">
+      <path d="M8 2 14.5 5.5 8 9 1.5 5.5Z" /><path d="M1.5 8.5 8 12l6.5-3.5" /><path d="M1.5 11.3 8 14.8l6.5-3.5" opacity=".6" />
+    </svg>
+  )
+}
+
 function Swatch({ it }) {
   const sign = it.icon || it.sign
   if (sign) return <span className="swatch swatch--sign"><Sign name={sign} color={it.color} /></span>
-  return <span className={`swatch swatch--${it.refLine ? 'dash' : it.line ? 'line' : it.label_only ? 'text' : 'area'}`} style={{ '--c': it.color }} />
-}
-
-function Legend() {
-  return (
-    <section className="layer-group legend">
-      <h3>Reading the map</h3>
-      <div className="legend__row"><span className="lg lg--solid" /> Filled marker: feature has a mapped boundary</div>
-      <div className="legend__row"><span className="lg lg--hollow" /> Hollow marker: no open boundary (location only)</div>
-      <div className="legend__row"><span className="lg lg--dash" /> Dashed outline: Tiger / Biosphere Reserve</div>
-      <p className="legend__note">
-        International boundaries follow the official Indian position (Survey of India / Natural Earth IND edition).
-      </p>
-    </section>
-  )
+  return <span className={`swatch swatch--${it.refLine || it.dashLine ? 'dash' : it.line ? 'line' : it.label_only ? 'text' : 'area'}`} style={{ '--c': it.color }} />
 }

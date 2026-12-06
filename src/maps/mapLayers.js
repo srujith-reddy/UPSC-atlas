@@ -1,4 +1,5 @@
 import { DEM, FONT, GLYPHS } from './config.js'
+import { SIGN_PATHS } from './signPaths.js'
 
 const DATA = '/data/'
 const OCEAN = '#070b12'
@@ -118,14 +119,74 @@ export function addIcons(map) {
   make('sign-cape', (x) => { x.moveTo(3, 6); x.lineTo(13, 6); x.quadraticCurveTo(29, 16, 13, 26); x.lineTo(3, 26); x.closePath() })
   make('sign-island', (x) => { x.arc(10, 12, 6, 0, Math.PI * 2); x.moveTo(29, 20); x.arc(23, 20, 6, 0, Math.PI * 2); x.moveTo(14, 27); x.arc(10, 27, 3.5, 0, Math.PI * 2) })
   make('sign-region', (x) => { x.rect(5, 5, 22, 22); return 'stroke' })
+  // picture symbols defined as SVG paths (shared with the layer list)
+  for (const [name, { mode, d, w }] of Object.entries(SIGN_PATHS)) {
+    if (map.hasImage(name)) continue
+    const c = document.createElement('canvas')
+    c.width = c.height = 32
+    const ctx = c.getContext('2d')
+    ctx.fillStyle = ctx.strokeStyle = '#fff'
+    ctx.lineWidth = w || 3; ctx.lineCap = 'round'; ctx.lineJoin = 'round'
+    const path = new Path2D(d)
+    if (mode === 'stroke') ctx.stroke(path); else ctx.fill(path)
+    map.addImage(name, ctx.getImageData(0, 0, 32, 32), { sdf: true, pixelRatio: 2 })
+  }
+  // UPSC layers: energy, ports, volcanoes, species, art & culture, heritage
+  make('sign-nuclear', (x) => {  // trefoil
+    x.arc(16, 16, 3, 0, Math.PI * 2)
+    for (let i = 0; i < 3; i++) {
+      const a = -Math.PI / 2 + (i * 2 * Math.PI) / 3
+      x.moveTo(16 + 6 * Math.cos(a - 0.5), 16 + 6 * Math.sin(a - 0.5))
+      x.arc(16, 16, 14, a - 0.5, a + 0.5); x.arc(16, 16, 6, a + 0.5, a - 0.5, true); x.closePath()
+    }
+  })
+  make('sign-factory', (x) => { x.moveTo(3, 29); x.lineTo(3, 15); x.lineTo(11, 20); x.lineTo(11, 15); x.lineTo(19, 20); x.lineTo(19, 4); x.lineTo(25, 4); x.lineTo(25, 29); x.closePath() })
+  make('sign-sun', (x) => {
+    x.arc(16, 16, 6, 0, Math.PI * 2)
+    for (let i = 0; i < 8; i++) { const a = (i * Math.PI) / 4; x.moveTo(16 + 10 * Math.cos(a), 16 + 10 * Math.sin(a)); x.lineTo(16 + 14 * Math.cos(a), 16 + 14 * Math.sin(a)) }
+    return 'stroke'
+  })
+  make('sign-wind', (x) => {
+    x.moveTo(16, 16); x.lineTo(16, 30)
+    for (let i = 0; i < 3; i++) { const a = -Math.PI / 2 + (i * 2 * Math.PI) / 3; x.moveTo(16, 16); x.lineTo(16 + 13 * Math.cos(a), 16 + 13 * Math.sin(a)) }
+    return 'stroke'
+  })
+  make('sign-anchor', (x) => {
+    x.moveTo(19, 6); x.arc(16, 6, 3, 0, Math.PI * 2); x.moveTo(16, 9); x.lineTo(16, 28)
+    x.moveTo(10, 14); x.lineTo(22, 14); x.moveTo(5, 19); x.quadraticCurveTo(7, 28, 16, 28); x.quadraticCurveTo(25, 28, 27, 19)
+    return 'stroke'
+  })
+  make('sign-volcano', (x) => { x.moveTo(2, 29); x.lineTo(12, 12); x.lineTo(20, 12); x.lineTo(30, 29); x.closePath(); x.moveTo(13, 9); x.arc(13, 6, 3, 0, Math.PI * 2); x.moveTo(22, 7); x.arc(19, 6, 3, 0, Math.PI * 2) })
+  make('sign-paw', (x) => {
+    x.ellipse(16, 21, 7, 6, 0, 0, Math.PI * 2)
+    for (const [cx, cy] of [[7, 12], [13, 7], [19, 7], [25, 12]]) { x.moveTo(cx + 3, cy); x.arc(cx, cy, 3, 0, Math.PI * 2) }
+  })
+  make('star', (x) => {
+    for (let i = 0; i < 10; i++) { const r = i % 2 ? 6 : 14, a = -Math.PI / 2 + (i * Math.PI) / 5; const px = 16 + r * Math.cos(a), py = 17 + r * Math.sin(a); i ? x.lineTo(px, py) : x.moveTo(px, py) }
+    x.closePath()
+  })
+  make('star4', (x) => { x.moveTo(16, 2); x.lineTo(20, 12); x.lineTo(30, 16); x.lineTo(20, 20); x.lineTo(16, 30); x.lineTo(12, 20); x.lineTo(2, 16); x.lineTo(12, 12); x.closePath() })
+  make('sign-frame', (x) => { x.rect(4, 4, 24, 24); x.moveTo(9, 23); x.lineTo(14, 15); x.lineTo(18, 20); x.lineTo(21, 16); x.lineTo(24, 23); return 'stroke' })
+  make('sign-swords', (x) => { x.moveTo(5, 5); x.lineTo(27, 27); x.moveTo(27, 5); x.lineTo(5, 27); x.moveTo(3, 21); x.lineTo(11, 29); x.moveTo(29, 21); x.lineTo(21, 29); return 'stroke' })
+  make('sign-mask', (x) => {
+    x.moveTo(4, 6); x.quadraticCurveTo(16, 2, 28, 6); x.quadraticCurveTo(29, 26, 16, 30); x.quadraticCurveTo(3, 26, 4, 6); x.closePath()
+  })
+  make('sign-temple', (x) => { x.moveTo(16, 3); x.lineTo(29, 11); x.lineTo(3, 11); x.closePath(); x.rect(5, 13, 4, 12); x.rect(14, 13, 4, 12); x.rect(23, 13, 4, 12); x.rect(3, 26, 26, 3) })
 }
 
 // ------------------------------------------------------------------- thematic layers
+// picture-symbol layers (energy, minerals, crops, ports, culture...) sit on a dark disc with a coloured ring:
+// big enough to click, and the disc is centred exactly on the point at every zoom
+export const isBadge = (item) => !!(item.pts && item.icon && item.icon.startsWith('sign-'))
+const BADGE_R = ['interpolate', ['linear'], ['zoom'], 3, 8, 5, 10, 8, 13, 12, 15]
+
 export function layerIds(item) {
   const ids = []
+  if (isBadge(item)) ids.push(`${item.id}-bg`)
   if (item.line && item.noLineLabel) ids.push(`${item.id}-axis`)
   if (item.poly) ids.push(`${item.id}-fill`, `${item.id}-line`, `${item.id}-hl`)
   if (item.line && !item.noLineLabel) ids.push(`${item.id}-line`, `${item.id}-line-hit`, `${item.id}-hl`, `${item.id}-label`, `${item.id}-label2`)
+  if (item.ends) ids.push(`${item.id}-end`, `${item.id}-endlbl`)
   if (item.pts) ids.push(`${item.id}-pt`, `${item.id}-label`)
   if (item.pts && (item.id === 'w-straits' || item.id === 'w-channels')) ids.push(`${item.id}-hit`)
   if (item.label_only) ids.push(`${item.id}-label`)
@@ -134,9 +195,11 @@ export function layerIds(item) {
 
 export function interactiveIds(item) {
   const ids = []
+  if (isBadge(item)) ids.push(`${item.id}-bg`)
   if (item.poly) ids.push(`${item.id}-fill`)
   if (item.line && !item.noLineLabel) ids.push(`${item.id}-line-hit`)
   if (item.line && item.noLineLabel) ids.push(`${item.id}-axis`)
+  if (item.ends) ids.push(`${item.id}-end`)
   if (item.pts) ids.push(`${item.id}-pt`)
   if (item.pts && (item.id === 'w-straits' || item.id === 'w-channels')) ids.push(`${item.id}-hit`)
   if (item.label_only || item.labelStyle === 'marine') ids.push(`${item.id}-label`)
@@ -176,7 +239,9 @@ export function addThematic(map, item, data, beforeId) {
       layout: { 'line-cap': 'round', 'line-join': 'round' },
       paint: item.refLine
         ? { 'line-color': c, 'line-width': ['interpolate', ['linear'], ['zoom'], 1, 1, 8, 1.8], 'line-opacity': 0.85, 'line-dasharray': [5, 3] }
-        : { 'line-color': c, 'line-width': major, 'line-opacity': 0.9 } })
+        : item.dashLine
+          ? { 'line-color': c, 'line-width': ['interpolate', ['linear'], ['zoom'], 3, 1.6, 6, 2.6, 10, 4], 'line-opacity': 0.95, 'line-dasharray': [2, 1.2] }
+          : { 'line-color': c, 'line-width': major, 'line-opacity': 0.9 } })
     add({ id: `${item.id}-line-hit`, type: 'line', source: `${item.id}-src`,
       paint: { 'line-color': '#000', 'line-opacity': 0, 'line-width': 10 } })
     add({ id: `${item.id}-hl`, type: 'line', source: `${item.id}-src`, filter: noMatch,
@@ -191,7 +256,7 @@ export function addThematic(map, item, data, beforeId) {
           'text-rotate': ['get', 'rot'], 'text-rotation-alignment': 'map', 'text-padding': 4,
           'symbol-sort-key': ['-', 0, ['coalesce', ['get', 'lk'], 0]] }  // longer rivers win collisions
         : { 'symbol-placement': 'line', 'text-field': ['get', 'name'], 'text-font': FONT.italic, 'text-size': 11 },
-      paint: { 'text-color': item.refLine ? lighten(c) : '#93c5fd', 'text-halo-color': OCEAN, 'text-halo-width': 1.3 } })
+      paint: { 'text-color': item.refLine || item.dashLine ? lighten(c) : '#93c5fd', 'text-halo-color': OCEAN, 'text-halo-width': 1.3 } })
     if (item.id === 'w-rivers') {
       riverLabel(`${item.id}-label`, item.minzoom ?? 2.6, ['<=', ['coalesce', ['get', 'scalerank'], 9], 5])
     } else if (item.refLine) {
@@ -202,9 +267,30 @@ export function addThematic(map, item, data, beforeId) {
       riverLabel(`${item.id}-label2`, 5, ['<', ['coalesce', ['get', 'lk'], 0], 500])
     }
   }
+  if (item.ends && data.ends) {
+    // start (filled) and end (ringed) of each route, named
+    map.addSource(`${item.id}-ends`, { type: 'geojson', data: data.ends })
+    const isStart = ['==', ['get', 'role'], 'start']
+    add({ id: `${item.id}-end`, type: 'circle', source: `${item.id}-ends`,
+      paint: { 'circle-radius': ['interpolate', ['linear'], ['zoom'], 3, 4, 6, 6, 10, 8],
+        'circle-color': ['case', isStart, c, '#0b0f15'], 'circle-stroke-color': ['case', isStart, '#ffffff', c],
+        'circle-stroke-width': ['interpolate', ['linear'], ['zoom'], 3, 1.5, 8, 2.5] } })
+    add({ id: `${item.id}-endlbl`, type: 'symbol', source: `${item.id}-ends`, minzoom: 4.2,
+      layout: { 'text-field': ['concat', ['get', 'name'], ['case', isStart, ' (start)', ' (end)']], 'text-font': FONT.medium, 'text-size': 11,
+        'text-anchor': 'top', 'text-offset': [0, 0.9], 'text-max-width': 9, 'text-padding': 2 },
+      paint: { 'text-color': lighten(c), 'text-halo-color': '#05070a', 'text-halo-width': 1.3 } })
+  }
   if (item.pts) {
     map.addSource(`${item.id}-pts`, { type: 'geojson', data: data.pts })
-    if (item.icon) {
+    if (isBadge(item)) {
+      add({ id: `${item.id}-bg`, type: 'circle', source: `${item.id}-pts`,
+        paint: { 'circle-radius': BADGE_R, 'circle-color': '#0b0f15', 'circle-opacity': 0.94,
+          'circle-stroke-color': c, 'circle-stroke-width': ['interpolate', ['linear'], ['zoom'], 3, 1.2, 8, 1.8], 'circle-pitch-alignment': 'map' } })
+      add({ id: `${item.id}-pt`, type: 'symbol', source: `${item.id}-pts`,
+        layout: { 'icon-image': item.icon, 'icon-size': ['interpolate', ['linear'], ['zoom'], 3, 0.68, 5, 0.85, 8, 1.1, 12, 1.25],
+          'icon-anchor': 'center', 'icon-allow-overlap': true, 'icon-ignore-placement': true },
+        paint: { 'icon-color': c } })
+    } else if (item.icon) {
       add({ id: `${item.id}-pt`, type: 'symbol', source: `${item.id}-pts`,
         layout: { 'icon-image': item.icon, 'icon-size': ['interpolate', ['linear'], ['zoom'], 3, 0.55, 8, 0.85],
           'icon-allow-overlap': true },
@@ -254,8 +340,11 @@ export function addThematic(map, item, data, beforeId) {
         // narrow straits sit between land labels: let their names move to free space around the point
         ...(item.id === 'w-straits' || item.id === 'w-channels'
           ? { 'text-variable-anchor': ['center', 'left', 'right', 'top', 'bottom'], 'text-radial-offset': 0.7, 'text-size': 10.5 } : {}),
-        ...(item.pts && !isRegion ? { 'text-variable-anchor': ['top', 'bottom', 'left', 'right'], 'text-radial-offset': 0.8,
-          'text-optional': true } : {}),
+        // badge labels sit at a fixed place under the disc, so they never hop around as the zoom changes
+        ...(isBadge(item) ? { 'text-anchor': 'top', 'text-offset': ['interpolate', ['linear'], ['zoom'], 3, ['literal', [0, 0.85]], 5, ['literal', [0, 1.0]],
+          8, ['literal', [0, 1.3]], 12, ['literal', [0, 1.5]]] }
+          : item.pts && !isRegion ? { 'text-variable-anchor': ['top', 'bottom', 'left', 'right'], 'text-radial-offset': 0.8,
+            'text-optional': true } : {}),
         'text-padding': 2,
         ...(!isRegion && item.poly ? { 'symbol-sort-key': ['-', 0, ['coalesce', ['get', 'area_km2'], 0]] } : {}),
       },

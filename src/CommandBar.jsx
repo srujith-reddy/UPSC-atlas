@@ -41,6 +41,18 @@ function buildNames() {
   S('tropic', ['ref-tropic', 'wref-tropics'], 'Tropic lines'); S('meridian', ['ref-meridian', 'wref-meridians'], 'Meridians')
   S('equator', ['wref-equator'], 'Equator'); S('idl', ['wref-meridians'], '180° meridian / Date Line'); S('dateline', ['wref-meridians'], '180° meridian / Date Line')
   S('state', ['states'], 'State / UT boundaries'); S('border', ['states', 'countries'], 'Boundaries'); S('country', ['countries'], 'Countries')
+  S('port', ['ports-major', 'ports-minor'], 'Ports (major + non-major)'); S('harbour', ['ports-major', 'ports-minor'], 'Ports')
+  S('waterway', ['waterways'], 'National Waterways'); S('nw', ['waterways'], 'National Waterways'); S('volcano', ['volcanoes'], 'Volcanoes')
+  S('species', ['species'], 'Protected species'); S('fauna', ['species'], 'Protected species'); S('flora', ['species'], 'Protected species')
+  S('wildlife', ['species'], 'Protected species'); S('whs', ['whs'], 'UNESCO World Heritage Sites'); S('heritage', ['whs'], 'UNESCO World Heritage Sites')
+  S('unesco', ['whs'], 'UNESCO World Heritage Sites'); S('dance', ['dance-classical', 'dance-folk'], 'Dances (classical + folk)')
+  S('painting', ['paintings'], 'Painting traditions'); S('art', ['paintings'], 'Painting traditions'); S('martial', ['martial'], 'Martial arts')
+  S('theatre', ['theatre'], 'Theatre & puppetry'); S('puppet', ['theatre'], 'Theatre & puppetry'); S('coal', ['thermal'], 'Thermal (coal) power plants')
+  S('mineral', ['coalfields', 'ores', 'minerals-other', 'oil-gas'], 'Minerals & ores (all)'); S('ore', ['ores'], 'Metallic ores')
+  S('coalfield', ['coalfields'], 'Coalfields & lignite'); S('oil', ['oil-gas'], 'Oil & gas fields'); S('gas', ['oil-gas'], 'Oil & gas fields')
+  S('crop', ['crops-food', 'crops-cash', 'crops-plantation'], 'Crops (all)'); S('agri', ['crops-food', 'crops-cash', 'crops-plantation'], 'Crops (all)')
+  S('plantation', ['crops-plantation'], 'Plantation & horticulture')
+  S('power', ['nuclear', 'thermal', 'solar', 'wind'], 'Power plants (all)'); S('culture', ['whs', 'dance-classical', 'dance-folk', 'paintings', 'martial', 'theatre'], 'Art & culture (all)')
   S('hillshade', ['__hillshade'], 'Relief shading'); S('shading', ['__hillshade'], 'Relief shading'); S('terrain', ['__hillshade'], 'Relief shading')
   // every layer: its id ("w-straits" -> straits) and its full label ("Tiger Reserves", "Dams & barrages")
   for (const it of ITEMS) {
@@ -107,6 +119,43 @@ function parseLayerList(text, mode) {
   return { layers: { mode, on: [...new Set(on)], off: [...new Set(off)] }, text: cap(text2) }
 }
 
+// States / UTs (names as in india/states.geojson) and common short forms. Codes that clash with layer names
+// (TR = Tiger Reserves, BR = Biosphere Reserves) are left out.
+const STATES = ['Andaman & Nicobar', 'Andhra Pradesh', 'Arunachal Pradesh', 'Assam', 'Bihar', 'Chandigarh', 'Chhattisgarh',
+  'Dadra and Nagar Haveli and Daman and Diu', 'Delhi', 'Goa', 'Gujarat', 'Haryana', 'Himachal Pradesh', 'Jammu & Kashmir', 'Jharkhand',
+  'Karnataka', 'Kerala', 'Ladakh', 'Lakshadweep', 'Madhya Pradesh', 'Maharashtra', 'Manipur', 'Meghalaya', 'Mizoram', 'Nagaland',
+  'Odisha', 'Puducherry', 'Punjab', 'Rajasthan', 'Sikkim', 'Tamil Nadu', 'Telangana', 'Tripura', 'Uttar Pradesh', 'Uttarakhand', 'West Bengal']
+const STATE_ALIASES = {
+  up: 'Uttar Pradesh', mp: 'Madhya Pradesh', ap: 'Andhra Pradesh', hp: 'Himachal Pradesh', wb: 'West Bengal', tn: 'Tamil Nadu',
+  jk: 'Jammu & Kashmir', jandk: 'Jammu & Kashmir', jammu: 'Jammu & Kashmir', kashmir: 'Jammu & Kashmir', uk: 'Uttarakhand',
+  uttaranchal: 'Uttarakhand', orissa: 'Odisha', pondicherry: 'Puducherry', bengal: 'West Bengal', andaman: 'Andaman & Nicobar',
+  nicobar: 'Andaman & Nicobar', andamanandnicobarislands: 'Andaman & Nicobar', an: 'Andaman & Nicobar', newdelhi: 'Delhi', nct: 'Delhi',
+  dnhdd: 'Dadra and Nagar Haveli and Daman and Diu', daman: 'Dadra and Nagar Haveli and Daman and Diu', diu: 'Dadra and Nagar Haveli and Daman and Diu',
+  dadra: 'Dadra and Nagar Haveli and Daman and Diu', arunachal: 'Arunachal Pradesh', himachal: 'Himachal Pradesh', chattisgarh: 'Chhattisgarh',
+  chhatisgarh: 'Chhattisgarh', maharastra: 'Maharashtra', tamilnadu: 'Tamil Nadu',
+}
+const STATE_KEYS = new Map(STATES.map((n) => [key(n), n]))
+function resolveState(word) {
+  const k = key(word)
+  return STATE_KEYS.get(k) || STATE_ALIASES[k] || null
+}
+// "/gujarat", "/up", "/gujarat + rajasthan", "/kerala, tn"; "-name" deselects: "/-gujarat", "/+kerala-tn"
+function parseStates(text) {
+  const parts = (text.match(/[+-]?[^+\-,]+/g) || []).map((x) => x.trim()).filter((x) => x.replace(/^[+-]/, '').trim())
+  if (!parts.length) return null
+  const add = [], remove = []
+  for (const part of parts) {
+    const n = resolveState(part.replace(/^[+-]/, ''))
+    if (!n) return null
+    const list = part.startsWith('-') ? remove : add
+    if (!list.includes(n)) list.push(n)
+  }
+  const bits = []
+  if (add.length) bits.push(`Open state profile${add.length > 1 ? 's' : ''}: ${add.join(', ')}`)
+  if (remove.length) bits.push(`Deselect: ${remove.join(', ')}`)
+  return { states: { add, remove }, text: bits.join(' · ') }
+}
+
 // Words that only say what kind of feature it is: "kaziranga" finds "Kaziranga National Park" / "... Tiger Reserve"
 const KIND_WORDS = /\b(national park|tiger reserve|biosphere reserve|wildlife sanctuary|ramsar site|lake|river|glacier|pass|peak|dam|barrage|reservoir|hills?|range|plateau|ghats?|la)\b/g
 const plain = (s) => s.toLowerCase().replace(KIND_WORDS, ' ').replace(/[^a-z0-9]+/g, ' ').trim()
@@ -128,7 +177,41 @@ export function matchFeatures(index, q) {
     const hits = index.filter(tier)
     if (hits.length) return hits
   }
-  return []
+  return index.filter((r) => fuzzyName(r.props.name, t))
+}
+
+// Edit distance, capped: stops early once every path is over `max`.
+function editDist(a, b, max) {
+  if (Math.abs(a.length - b.length) > max) return max + 1
+  let prev = Array.from({ length: b.length + 1 }, (_, j) => j)
+  for (let i = 1; i <= a.length; i++) {
+    const cur = [i]
+    let best = i
+    for (let j = 1; j <= b.length; j++) {
+      cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1))
+      best = Math.min(best, cur[j])
+    }
+    if (best > max) return max + 1
+    prev = cur
+  }
+  return prev[b.length]
+}
+
+// Typo-tolerant match ("thullier" → Mount Thuillier): the query, word by word, is within a small edit distance of
+// consecutive words of the name. One slip allowed per 5 letters (so short queries must be nearly exact).
+export function fuzzyName(name, q) {
+  const words = (x) => x.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').split(/[^a-z0-9]+/).filter(Boolean)
+  const qw = words(q)
+  const nw = words(name)
+  const qs = qw.join(' ')
+  if (qs.length < 4 || !nw.length) return false
+  const max = Math.max(1, Math.floor(qs.length / 5))
+  for (let i = 0; i + qw.length <= nw.length; i++) {
+    const seg = nw.slice(i, i + qw.length).join(' ')
+    // compare whole words, and also just the start of the last word (typing in progress)
+    if (editDist(seg, qs, max) <= max || editDist(seg.slice(0, qs.length), qs, max) <= max) return true
+  }
+  return false
 }
 
 // returns { nav, text } | { layers, text } | { features, text } | { error }
@@ -138,11 +221,21 @@ export function parseCommand(raw) {
   const body = s.slice(1).trim()
   if (!body) return { error: 'Type a command after “/”' }
   const lower = body.toLowerCase()
+  // "/deselect gujarat", "/deselectgujarat", "/deselect up, tn", "/deselect" (all)
+  const dm = lower.match(/^deselect\s*(.*)$/)
+  if (dm) {
+    const rest = dm[1].trim()
+    if (!rest || ['all', 'allstates'].includes(key(rest))) return { states: { add: [], remove: [...STATES] }, text: 'Deselect every state' }
+    const st = parseStates(rest.split(/[+,-]/).map((x) => x.trim()).filter(Boolean).map((x) => `-${x}`).join(''))
+    if (st) return st
+    return { error: `“${rest}” is not a state or UT name, e.g. /deselect gujarat or /deselect up, tn`, unknown: [rest] }
+  }
   const fm = body.match(/^(show|hide)\b\s*(.*)$/i)
   if (fm) {
     const action = fm[1].toLowerCase()
     const names = fm[2].split(',').map((x) => x.trim()).filter(Boolean)
     if (!names.length) return { error: `Type what to ${action}, e.g. /${action} Kaziranga or /${action} ganga, yamuna` }
+    if (action === 'show') { const st = parseStates(fm[2]); if (st) return st }  // "/show gujarat"
     // "/show rivers", "/hide np, tr": whole layers
     if (names.every((x) => resolve(x))) {
       const r = parseLayerList(names.map((x) => `${action === 'hide' ? '-' : '+'}${x}`).join(''), 'set')
@@ -151,10 +244,13 @@ export function parseCommand(raw) {
     return { features: { action, names }, text: `${action === 'show' ? 'Show' : 'Hide'} ${names.join(', ')}` }
   }
   if (NAV[key(lower)]) return { nav: NAV[key(lower)][0], text: `Go to ${NAV[key(lower)][1]}` }
-  if (['all', 'none', 'reset'].includes(key(lower))) {
+  if (['all', 'none', 'reset', 'clean'].includes(key(lower))) {
     const m = key(lower)
-    return { layers: { mode: m, on: [], off: [] }, text: { all: 'Show every layer', none: 'Hide every layer', reset: 'Default layers' }[m] }
+    return { layers: { mode: m, on: [], off: [] },
+      text: { all: 'Show every layer', none: 'Hide every layer', reset: 'Default layers', clean: 'Clean map: every layer off (/reset brings them back)' }[m] }
   }
+  const st = parseStates(lower)
+  if (st) return st
   const only = lower.match(/^only\s*[:+]?\s*(.*)$/)
   return only ? parseLayerList(only[1], 'only') : parseLayerList(lower, 'set')
 }
@@ -165,7 +261,7 @@ const HINTS = [
   ['/river-tr', 'Show rivers, hide tiger reserves'], ['/rivers+tr+br-ramsar', '+ shows a layer, - hides it'],
   ['/onlyriver', 'Show only rivers'], ['/only water', 'Show only one section'],
   ['/show ', 'Show a feature and zoom to it: /show Kaziranga'], ['/hide ', 'Hide features: /hide ganga, yamuna'],
-  ['/all', 'Show every layer'], ['/none', 'Hide every layer'], ['/reset', 'Default layers'], ['/pyq', 'Prelims PYQs'],
+  ['/gujarat', 'Any state or UT name opens its profile (/up, /tn, /kerala+tn); /-gujarat deselects'], ['/deselect gujarat', 'Deselect a state (/deselect alone clears every state)'], ['/clean', 'Clean map: switch off every layer'], ['/all', 'Show every layer'], ['/none', 'Hide every layer'], ['/reset', 'Default layers'], ['/pyq', 'Prelims PYQs'],
 ]
 const PAGES = Object.entries(NAV).map(([k, [, label]]) => [`/${k}`, label])
 const COMMON = ['np', 'tr', 'br', 'ramsar', 'river', 'lake', 'dam', 'confluence', 'range', 'hill', 'peak', 'pass', 'glacier', 'plateau',
@@ -255,8 +351,17 @@ export default function CommandBar() {
     const q = value.trim().toLowerCase()
     if (q === '/') return HINTS.slice(0, 8)
     const pages = PAGES.filter(([c]) => c.startsWith(q) && c !== q)
+    const dsel = q.match(/^\/deselect\s*/)
+    const tail = dsel ? q.slice(dsel[0].length) : q
+    const sq = key(tail.split(/[+,-]/).pop())
+    const cut0 = Math.max(tail.lastIndexOf('+'), tail.lastIndexOf(','), tail.lastIndexOf('-'))
+    const cut = dsel ? (cut0 >= 0 ? cut0 + dsel[0].length : -1) : cut0
+    const head = cut >= 0 ? q.slice(0, cut + 1) + (dsel && q[cut] === ',' ? ' ' : '') : dsel ? '/deselect ' : '/'
+    const drop = !!dsel || (cut >= 0 && q[cut] === '-')
+    const states = sq.length >= 2
+      ? STATES.filter((n) => key(n).startsWith(sq) && key(n) !== sq).map((n) => [`${head}${n.toLowerCase()}`, `${n} · ${drop ? 'deselect' : 'state profile'}`]) : []
     const hints = HINTS.filter(([c]) => c.startsWith(q) && c !== q && !pages.some(([p]) => p === c))
-    return [...pages, ...completions(value), ...hints].slice(0, 8)
+    return [...pages, ...states, ...completions(value), ...hints].slice(0, 8)
   }, [value])
 
   function run(cmdText) {
@@ -265,6 +370,19 @@ export default function CommandBar() {
     setOpen(false)
     setValue('/')
     if (r.nav) { navigate(r.nav); setMsg({ tone: 'ok', text: r.text }); return }
+    if (r.states) {
+      if (pathname === '/essentials/maps/india' || pathname === '/essentials/maps') {
+        window.dispatchEvent(new CustomEvent('atlas:states', { detail: r.states }))
+      } else if (r.states.add.length) {
+        window.__atlasPendingStates = r.states
+        navigate('/essentials/maps/india')
+      } else {
+        setMsg({ tone: 'err', text: 'No state is selected here: open the India map first' })
+        return
+      }
+      setMsg({ tone: 'ok', text: r.text })
+      return
+    }
     // map commands act on the open map; otherwise open the India map first
     const kind = r.features ? 'features' : 'layers'
     if (pathname.startsWith('/essentials/maps')) {

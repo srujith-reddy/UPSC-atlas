@@ -1,3 +1,5 @@
+import { SIGN_PATHS } from './signPaths.js'
+
 // Small SVG versions of the map symbols (same shapes as the SDF icons in mapLayers.js), used in the layer list.
 const FILL = {
   triangle: 'M16 4 L28 26 L4 26 Z',
@@ -8,6 +10,14 @@ const FILL = {
   'sign-hills': 'M2 26 Q9 6 16 26 Z M13 26 Q21 10 30 26 Z',
   'sign-plateau': 'M2 26 L9 11 L23 11 L30 26 Z',
   'sign-cape': 'M3 6 H13 Q29 16 13 26 H3 Z',
+  'sign-factory': 'M3 29 V15 L11 20 V15 L19 20 V4 H25 V29 Z',
+  'sign-volcano': 'M2 29 L12 12 H20 L30 29 Z M13 3 a3 3 0 1 0 0.01 0 M19 3 a3 3 0 1 0 0.01 0',
+  'sign-paw': 'M9 21 a7 6 0 1 0 14 0 a7 6 0 1 0 -14 0 M4 12 a3 3 0 1 0 6 0 a3 3 0 1 0 -6 0 M10 7 a3 3 0 1 0 6 0 a3 3 0 1 0 -6 0 M16 7 a3 3 0 1 0 6 0 a3 3 0 1 0 -6 0 M22 12 a3 3 0 1 0 6 0 a3 3 0 1 0 -6 0',
+  star: 'M16 3 L19.5 12.2 L29.3 12.7 L21.7 18.9 L24.2 28.3 L16 23 L7.8 28.3 L10.3 18.9 L2.7 12.7 L12.5 12.2 Z',
+  star4: 'M16 2 L20 12 L30 16 L20 20 L16 30 L12 20 L2 16 L12 12 Z',
+  'sign-mask': 'M4 6 Q16 2 28 6 Q29 26 16 30 Q3 26 4 6 Z',
+  'sign-temple': 'M16 3 L29 11 H3 Z M5 13 h4 v12 h-4 Z M14 13 h4 v12 h-4 Z M23 13 h4 v12 h-4 Z M3 26 h26 v3 h-26 Z',
+  'sign-nuclear': 'M13 16 a3 3 0 1 0 6 0 a3 3 0 1 0 -6 0 M11 9 L16 2 L21 9 Z M8 21 L2 26 L10 30 Z M24 21 L30 26 L22 30 Z',
 }
 const STROKE = {
   ring: 'M16 5 a11 11 0 1 0 0.01 0',
@@ -20,6 +30,11 @@ const STROKE = {
   'sign-valley': 'M3 6 L16 26 L29 6',
   'sign-delta': 'M16 3 V14 L5 29 M16 14 V29 M16 14 L27 29',
   'sign-region': 'M5 5 H27 V27 H5 Z',
+  'sign-sun': 'M10 16 a6 6 0 1 0 12 0 a6 6 0 1 0 -12 0 M16 2 V6 M16 26 V30 M2 16 H6 M26 16 H30 M6 6 L9 9 M23 23 L26 26 M6 26 L9 23 M23 9 L26 6',
+  'sign-wind': 'M16 16 V30 M16 16 V3 M16 16 L27 22 M16 16 L5 22',
+  'sign-anchor': 'M16 9 V28 M10 14 H22 M5 19 Q7 28 16 28 Q25 28 27 19 M13 6 a3 3 0 1 0 6 0 a3 3 0 1 0 -6 0',
+  'sign-frame': 'M4 4 H28 V28 H4 Z M9 23 L14 15 L18 20 L21 16 L24 23',
+  'sign-swords': 'M5 5 L27 27 M27 5 L5 27 M3 21 L11 29 M29 21 L21 29',
 }
 
 export default function Sign({ name, color, size = 14 }) {
@@ -27,6 +42,16 @@ export default function Sign({ name, color, size = 14 }) {
     return (
       <svg className="sign" viewBox="0 0 32 32" width={size} height={size} aria-hidden>
         <g fill={color}><circle cx="10" cy="12" r="6" /><circle cx="23" cy="20" r="6" /><circle cx="10" cy="27" r="3.5" /></g>
+      </svg>
+    )
+  }
+  const sp = SIGN_PATHS[name]
+  if (sp) {
+    return (
+      <svg className="sign" viewBox="0 0 32 32" width={size} height={size} aria-hidden>
+        {sp.mode === 'fill'
+          ? <path d={sp.d} fill={color} />
+          : <path d={sp.d} fill="none" stroke={color} strokeWidth={(sp.w || 3) * 1.1} strokeLinecap="round" strokeLinejoin="round" />}
       </svg>
     )
   }

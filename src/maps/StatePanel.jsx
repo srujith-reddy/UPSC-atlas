@@ -61,9 +61,32 @@ function Counts({ items }) {
 
 const cover = (km2, pct) => (km2 ? `${fmt(km2)} km²${pct !== undefined && pct !== null ? ` · ${pct}% of area` : ''}` : '')
 
+// Curated layers listed per state (features tagged with the state in `st`, scripts/tag_states.py)
+const EXTRA = ['species', 'dance_classical', 'dance_folk', 'paintings', 'martial_arts', 'theatre',
+  'nuclear', 'thermal', 'solar', 'wind', 'ports_major', 'ports_minor', 'waterways', 'volcanoes',
+  'coalfields', 'ores', 'minerals_other', 'oil_gas', 'crops_food', 'crops_cash', 'crops_plantation']
+
+function useExtra(name) {
+  const [ex, setEx] = useState(null)
+  useEffect(() => {
+    let live = true
+    Promise.all(EXTRA.map((k) => getJSON(`/data/india/${k}.geojson`))).then((all) => {
+      if (!live) return
+      const out = {}
+      EXTRA.forEach((k, i) => {
+        out[k] = (all[i].features || []).map((f) => f.properties).filter((p) => (p.st || '').includes(`|${name}|`))
+      })
+      setEx(out)
+    })
+    return () => { live = false }
+  }, [name])
+  return ex || {}
+}
+
 export default function StatePanel({ name, onBack, onPick, backLabel = '← All India' }) {
   const [geo, setGeo] = useState(null)
   const [info, setInfo] = useState(null)
+  const ex = useExtra(name)
   useEffect(() => {
     getJSON('/data/india/states_geo.json').then((d) => setGeo(d[name] || {}))
     getJSON('/data/india/states_info.json').then((d) => setInfo(d[name] || {}))
@@ -119,6 +142,39 @@ export default function StatePanel({ name, onBack, onPick, backLabel = '← All 
           <Facts rows={[['Animal', s.animal], ['Bird', s.bird], ['Tree', s.tree], ['Flower', s.flower], ['State song', s.song],
             ['Classical dance', s.classical_dance]]} />
         </Section>
+        <Section title="Protected flora & fauna" count={n(ex.species)}>
+          {ex.species?.length ? <List items={ex.species} onPick={onPick}
+            detail={(it) => [it.kind, it.iucn, (it.protection || '').match(/^Schedule [IV]+/)?.[0]].filter(Boolean).join(' · ')} /> : null}
+        </Section>
+        <Section title="Art & culture" count={n(ex.dance_classical) + n(ex.dance_folk) + n(ex.paintings) + n(ex.martial_arts) + n(ex.theatre)}>
+          {[['Classical dance', ex.dance_classical], ['Folk dances', ex.dance_folk], ['Painting traditions', ex.paintings],
+            ['Martial arts', ex.martial_arts], ['Theatre & puppetry', ex.theatre]].filter(([, l]) => l?.length).map(([t, l]) => (
+            <div key={t} className="sp-sub-sec"><h4>{t}</h4><List items={l} onPick={onPick} detail={(it) => it.form || it.origin || ''} /></div>
+          ))}
+        </Section>
+        <Section title="Minerals, ores & fuels" count={n(ex.coalfields) + n(ex.ores) + n(ex.minerals_other) + n(ex.oil_gas)}>
+          {[['Coal & lignite', ex.coalfields], ['Metallic ores', ex.ores], ['Non-metallic & atomic minerals', ex.minerals_other], ['Oil & gas', ex.oil_gas]].filter(([, l]) => l?.length).map(([t, l]) => (
+            <div key={t} className="sp-sub-sec"><h4>{t}</h4><List items={l} onPick={onPick} detail={(it) => [it.mineral, it.status].filter(Boolean).join(' · ')} /></div>
+          ))}
+        </Section>
+        <Section title="Crop regions on the map" count={n(ex.crops_food) + n(ex.crops_cash) + n(ex.crops_plantation)}>
+          {[['Food crops', ex.crops_food], ['Cash crops', ex.crops_cash], ['Plantation & horticulture', ex.crops_plantation]].filter(([, l]) => l?.length).map(([t, l]) => (
+            <div key={t} className="sp-sub-sec"><h4>{t}</h4><List items={l} onPick={onPick} detail={(it) => it.season} /></div>
+          ))}
+        </Section>
+        <Section title="Power plants" count={n(ex.nuclear) + n(ex.thermal) + n(ex.solar) + n(ex.wind)}>
+          {[['Nuclear', ex.nuclear], ['Thermal (coal)', ex.thermal], ['Solar', ex.solar], ['Wind', ex.wind]].filter(([, l]) => l?.length).map(([t, l]) => (
+            <div key={t} className="sp-sub-sec"><h4>{t}</h4>
+              <List items={l} onPick={onPick} detail={(it) => [it.capacity_mw ? `${fmt(it.capacity_mw)} MW` : '', it.status && it.status !== 'Operating' ? it.status : ''].filter(Boolean).join(' · ')} />
+            </div>
+          ))}
+        </Section>
+        <Section title="Ports & national waterways on the map" count={n(ex.ports_major) + n(ex.ports_minor) + n(ex.waterways)}>
+          {[['Major ports', ex.ports_major], ['Non-major ports', ex.ports_minor], ['National Waterways', ex.waterways]].filter(([, l]) => l?.length).map(([t, l]) => (
+            <div key={t} className="sp-sub-sec"><h4>{t}</h4><List items={l} onPick={onPick} detail={(it) => it.length_km ? `${fmt(it.length_km)} km` : (it.status || '')} /></div>
+          ))}
+        </Section>
+        <Section title="Volcanoes" count={n(ex.volcanoes)}>{ex.volcanoes?.length ? <List items={ex.volcanoes} onPick={onPick} detail={(it) => it.activity} /> : null}</Section>
         <Section title="Borders, coast & ports">
           <Facts rows={[['Bordering states / UTs', g.neighbours], ['Bordering countries', g.countries],
             ['Coastline', withRank(s.coastline_km ? `${fmt(s.coastline_km)} km` : '', s.coastline_rank)],
@@ -133,12 +189,12 @@ export default function StatePanel({ name, onBack, onPick, backLabel = '← All 
                 ['Forest + tree cover', withRank(cover(s.isfr.total_km2, s.isfr.total_pct), s.isfr.total_rank)],
                 ['Mangrove cover', s.isfr.mangrove_km2 ? withRank(`${fmt(s.isfr.mangrove_km2)} km²`, s.isfr.mangrove_rank) : 'None recorded'],
                 ['Wildlife Sanctuaries', s.wls_count]]} />
-              <p className="sp-note">India State of Forest Report 2023 (FSI, released Dec 2024). Percentages are of the {s.type === 'Union Territory' ? 'UT' : 'state'}&apos;s
+              <p className="sp-note">Percentages are of the {s.type === 'Union Territory' ? 'UT' : 'state'}&apos;s
                 geographical area; forest and tree cover ranks are by that percentage, mangrove rank by area.
                 {!s.isfr.geo_area_km2 && ' ISFR gives no separate geographical area for Jammu & Kashmir and Ladakh (only the unified 2,22,236 km²), so no percentage or rank is shown.'}</p>
             </>
           ) : (
-            <Facts rows={[['Forest cover (FSI 2021)', withRank(s.forest_pct ? `${s.forest_pct}% of area` : '', s.forest_rank)],
+            <Facts rows={[['Forest cover', withRank(s.forest_pct ? `${s.forest_pct}% of area` : '', s.forest_rank)],
               ['Wildlife Sanctuaries', s.wls_count]]} />
           )}
         </Section>
@@ -170,12 +226,6 @@ export default function StatePanel({ name, onBack, onPick, backLabel = '← All 
         <Section title="UNESCO World Heritage Sites" count={n(s.whs)}>
           {s.whs?.length ? <ul className="sp-list sp-list--plain">{s.whs.map((w) => <li key={w}>{w}</li>)}</ul> : null}
         </Section>
-        <p className="sp-source">
-          Sources: Wikipedia tables (statehood, area, population, legislature, high courts, symbols, GSDP 2025, sex ratio,
-          sanctuaries, heritage sites); Survey of India (coastline, 2025); Forest Survey of India, ISFR 2023 (forest, tree and mangrove cover); Ministry of Ports
-          (major ports); Constitution (Fifth/Sixth Schedule). ULLAS full-literacy list as reported in Nov 2026. Geography from
-          this map&apos;s data. Ranks are across all 36 states/UTs with data.
-        </p>
       </div>
     </div>
   )
