@@ -114,7 +114,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .atlas-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
 .atlas-card { border-radius: var(--radius); overflow: hidden; background: var(--bg-2); border: 1px solid var(--line); transition: border-color 0.2s, transform 0.2s; }
 .atlas-card:hover { border-color: var(--line-2); transform: translateY(-2px); }
-.atlas-card__art { height: 170px; background-color: #0b1017; background-size: cover; background-position: center; position: relative; }
+.atlas-card__art { height: 110px; background-color: #0b1017; background-size: cover; background-position: center; position: relative; }
 .atlas-card--india .atlas-card__art {
   background-image:
     radial-gradient(circle at 62% 52%, rgba(52, 211, 153, 0.35) 0 2px, transparent 3px),
@@ -698,11 +698,11 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
 /* ================================================================ History timeline */
 .atlas-card--timeline { grid-column: auto; }
 .atlas-card--timeline .atlas-card__art {
-  height: 130px;
+  height: 110px;
   background:
-    linear-gradient(90deg, transparent 8%, #be185d 8% 24%, transparent 24% 30%, #ea580c 30% 46%, transparent 46% 60%, #0ea5e9 60% 78%, #16a34a 78% 96%, transparent 96%) 0 24px / 100% 16px no-repeat,
-    linear-gradient(90deg, transparent 18%, #16a34a 18% 34%, transparent 34% 44%, #0f766e 44% 62%, #dc2626 62% 74%, transparent 74% 80%, #d97706 80% 92%, transparent 92%) 0 56px / 100% 16px no-repeat,
-    linear-gradient(90deg, transparent 4%, #d97706 4% 12%, transparent 12% 40%, #2563eb 40% 50%, #7c3aed 50% 62%, transparent 62% 70%, #059669 70% 86%, #f59e0b 86% 98%) 0 88px / 100% 16px no-repeat,
+    linear-gradient(90deg, transparent 8%, #be185d 8% 24%, transparent 24% 30%, #ea580c 30% 46%, transparent 46% 60%, #0ea5e9 60% 78%, #16a34a 78% 96%, transparent 96%) 0 22px / 100% 12px no-repeat,
+    linear-gradient(90deg, transparent 18%, #16a34a 18% 34%, transparent 34% 44%, #0f766e 44% 62%, #dc2626 62% 74%, transparent 74% 80%, #d97706 80% 92%, transparent 92%) 0 49px / 100% 12px no-repeat,
+    linear-gradient(90deg, transparent 4%, #d97706 4% 12%, transparent 12% 40%, #2563eb 40% 50%, #7c3aed 50% 62%, transparent 62% 70%, #059669 70% 86%, #f59e0b 86% 98%) 0 76px / 100% 12px no-repeat,
     #0b1017;
 }
 
