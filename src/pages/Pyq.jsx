@@ -185,6 +185,18 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
     return Object.keys(SUBJECT_GROUPS[paper]).filter((subject) => available.has(subject))
   }, [all, paper])
 
+  const questionsInYears = useMemo(
+    () => years.length ? all.filter((question) => years.includes(question.year)) : all,
+    [all, years],
+  )
+  const subjectCounts = useMemo(() => {
+    const counts = new Map()
+    for (const { majorSubject } of questionsInYears) {
+      counts.set(majorSubject, (counts.get(majorSubject) ?? 0) + 1)
+    }
+    return counts
+  }, [questionsInYears])
+
   const topicGroups = useMemo(() => {
     const availableTopics = new Set(all.map((x) => x.topicId))
     return (tags?.catalog[paper] ?? [])
@@ -201,10 +213,9 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
   const hasSelection = Boolean(years.length || subjects.length || topic || microTopic || source !== 'cse')
   const filteredQuestions = useMemo(() => {
     if (!hasSelection) return NO_QUESTIONS
-    return all.filter((x) => (!years.length || years.includes(x.year)) &&
-      (!subjects.length || subjects.includes(x.majorSubject)) &&
+    return questionsInYears.filter((x) => (!subjects.length || subjects.includes(x.majorSubject)) &&
       (!topic || x.topicId === topic) && (!microTopic || x.microTopicId === microTopic))
-  }, [all, hasSelection, years, subjects, topic, microTopic])
+  }, [questionsInYears, hasSelection, subjects, topic, microTopic])
 
   const list = useMemo(() => {
     if (!showQuestions) return NO_QUESTIONS
@@ -302,7 +313,7 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
             updateFilters({ source: nextSource })
           }} />}
           <FilterGroup label="Year" values={allYears} selected={years} onToggle={(year) => updateFilters({ years: toggle(years, year) })} />
-          <FilterGroup label="Subject" values={allSubjects} selected={subjects} onToggle={(subject) => {
+          <FilterGroup label="Subject" values={allSubjects} selected={subjects} counts={countReady ? subjectCounts : undefined} onToggle={(subject) => {
             updateFilters({ subjects: toggle(subjects, subject), topic: '', microTopic: '' })
           }} />
           <div className="pyq__topic-filters">
@@ -428,7 +439,7 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
   )
 }
 
-function FilterGroup({ label, values, selected, onToggle }) {
+function FilterGroup({ label, values, selected, counts, onToggle }) {
   if (!values.length) return null
 
   return (
@@ -437,9 +448,12 @@ function FilterGroup({ label, values, selected, onToggle }) {
       <div className={`chips ${label === 'Year' ? 'chips--years' : 'chips--subjects'}`}>
         {values.map((value) => (
           <button key={value} className={`chip ${label === 'Year' ? 'chip--year' : 'chip--subject'}`}
-            aria-pressed={selected.includes(value)} onClick={() => onToggle(value)}>
+            aria-pressed={selected.includes(value)}
+            aria-label={counts ? `${value} (${counts.get(value) ?? 0} questions)` : undefined}
+            onClick={() => onToggle(value)}>
             {label === 'Subject' && <span className="chip__marker" aria-hidden="true" />}
             {value}
+            {counts && <span className="chip__count">{counts.get(value) ?? 0}</span>}
           </button>
         ))}
       </div>

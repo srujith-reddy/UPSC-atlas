@@ -366,6 +366,10 @@ button { font: inherit; color: inherit; cursor: pointer; }
 }
 .chip--year { font: 650 15px var(--mono); font-variant-numeric: tabular-nums; }
 .chip--subject { font: 600 13px/1.35 var(--sans); text-align: left; }
+.chip__count {
+  flex: none; min-width: 22px; padding: 1px 5px; border-radius: 5px;
+  background: #ffffff17; font-size: 12px; font-variant-numeric: tabular-nums; text-align: center;
+}
 .chip__marker {
   display: grid; place-items: center; flex: 0 0 13px; height: 13px;
   border: 1px solid #8191a6; border-radius: 4px;
