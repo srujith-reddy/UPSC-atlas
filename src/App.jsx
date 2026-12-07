@@ -45,6 +45,7 @@ export default function App() {
           <Route path="/prelims" element={<Phase phase="prelims" />} />
           <Route path="/prelims/pyq" element={<Pyq />} />
           <Route path="/prelims/pyq/questions" element={<Pyq showQuestions />} />
+          <Route path="/prelims/pyq/test" element={<Pyq takeTest />} />
           <Route path="/mains" element={<Phase phase="mains" />} />
           <Route path="/essentials" element={<Essentials />} />
           <Route path="/essentials/maps" element={<MapsPage />} />

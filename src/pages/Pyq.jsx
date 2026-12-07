@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import PyqAnalysis from './PyqAnalysis.jsx'
+import PyqTest from './PyqTest.jsx'
 
 const PAPERS = [
   { id: 'gs', label: 'General Studies', number: 'Paper I', file: '/data/pyq/gs.json' },
@@ -47,8 +48,8 @@ function pyqParams(paper, { years = [], subjects = [], topic = '', microTopic = 
   return params
 }
 
-function pyqUrl(paper, filters, results = false) {
-  return `${PYQ_PATH}${results ? '/questions' : ''}?${pyqParams(paper, filters)}`
+function pyqUrl(paper, filters, page = '') {
+  return `${PYQ_PATH}${page}?${pyqParams(paper, filters)}`
 }
 
 const STORE = 'pyq-progress-v1'
@@ -88,7 +89,7 @@ const ANSWER_SRC = {
   provisional: 'Provisional key (UPSC final key not yet released)',
 }
 
-export default function Pyq({ showQuestions = false }) {
+export default function Pyq({ showQuestions = false, takeTest = false }) {
   const [params, setParams] = useSearchParams()
   const paper = params.get('paper') === 'csat' ? 'csat' : 'gs'
   const filters = useMemo(() => ({
@@ -104,6 +105,7 @@ export default function Pyq({ showQuestions = false }) {
   const { years, subjects, topic, microTopic } = filters
   const [data, setData] = useState({})
   const [tags, setTags] = useState(null)
+  const [tagLoadFailed, setTagLoadFailed] = useState(false)
   const [q, setQ] = useState('')
   const [mode, setMode] = useState('list')
   const [idx, setIdx] = useState(0)
@@ -123,7 +125,7 @@ export default function Pyq({ showQuestions = false }) {
     let active = true
     loadTagData().then((result) => {
       if (active) setTags(result)
-    }).catch(() => { /* older deployments can still show imported labels */ })
+    }).catch(() => { if (active) setTagLoadFailed(true) })
     return () => { active = false }
   }, [])
 
@@ -167,26 +169,37 @@ export default function Pyq({ showQuestions = false }) {
   }, [all, topic, topicGroups])
 
   const hasSelection = Boolean(years.length || subjects.length || topic || microTopic)
-  const list = useMemo(() => {
-    if (!showQuestions || !hasSelection) return NO_QUESTIONS
-    const s = q.trim().toLowerCase()
+  const filteredQuestions = useMemo(() => {
+    if (!hasSelection) return NO_QUESTIONS
     return all.filter((x) => (!years.length || years.includes(x.year)) &&
       (!subjects.length || subjects.includes(x.majorSubject)) &&
-      (!topic || x.topicId === topic) && (!microTopic || x.microTopicId === microTopic) &&
-      (!s || x.stem.toLowerCase().includes(s) || x.options.some((o) => o.toLowerCase().includes(s)) ||
-        x.table?.rows.some((row) => row.some((cell) => cell.toLowerCase().includes(s)))))
-  }, [all, showQuestions, hasSelection, years, subjects, topic, microTopic, q])
+      (!topic || x.topicId === topic) && (!microTopic || x.microTopicId === microTopic))
+  }, [all, hasSelection, years, subjects, topic, microTopic])
+
+  const list = useMemo(() => {
+    if (!showQuestions) return NO_QUESTIONS
+    const s = q.trim().toLowerCase()
+    if (!s) return filteredQuestions
+    return filteredQuestions.filter((x) => x.stem.toLowerCase().includes(s) ||
+      x.options.some((o) => o.toLowerCase().includes(s)) ||
+      x.table?.rows.some((row) => row.some((cell) => cell.toLowerCase().includes(s))))
+  }, [filteredQuestions, showQuestions, q])
 
   useEffect(() => { setIdx(0); setLimit(40) }, [filters, q, paper])
   useEffect(() => {
     setQ('')
-    if (showQuestions) window.scrollTo(0, 0)
-  }, [showQuestions])
+    if (showQuestions || takeTest) window.scrollTo(0, 0)
+  }, [showQuestions, takeTest])
 
   const updateFilters = (changes) => {
     setParams(pyqParams(paper, { ...filters, ...changes }), { replace: true })
   }
-  const questionUrl = (selection) => pyqUrl(paper, selection, true)
+  const questionUrl = (selection) => pyqUrl(paper, selection, '/questions')
+  const testUrl = pyqUrl(paper, {
+    ...filters, years: [...new Set(years)].sort(), subjects: [...subjects].sort(),
+  }, '/test')
+  const testReady = Boolean(data[paper] && tags)
+  const showBrowse = !showQuestions && !takeTest
   const toggle = (values, value) => values.includes(value) ? values.filter((item) => item !== value) : [...values, value]
 
   const visibleSources = Object.values(data[paper]?.meta?.paper_sources ?? {}).filter(
@@ -200,12 +213,12 @@ export default function Pyq({ showQuestions = false }) {
     <div className="page pyq">
       <section className="hero hero--sm">
         <p className="eyebrow">
-          <Link to="/prelims">Prelims</Link> / {showQuestions ? (
+          <Link to="/prelims">Prelims</Link> / {!showBrowse ? (
             <Link to={pyqUrl(paper, filters)}>Previous year questions</Link>
           ) : 'Previous year questions'}
         </p>
-        <h1 className="display">{showQuestions ? 'Questions' : 'Prelims PYQs'}</h1>
-        {showQuestions && (
+        <h1 className="display">{takeTest ? 'Timed test' : showQuestions ? 'Questions' : 'Prelims PYQs'}</h1>
+        {!showBrowse && (
           <p className="lede">{[
             PAPERS.find((item) => item.id === paper).label,
             ...years, ...subjects, tags?.labels.get(topic), tags?.labels.get(microTopic),
@@ -213,7 +226,7 @@ export default function Pyq({ showQuestions = false }) {
         )}
       </section>
 
-      {!showQuestions && (<>
+      {showBrowse && (<>
         <div className="pyq__papers" role="group" aria-label="Exam paper">
           {PAPERS.map((p) => (
             <button key={p.id} className="pyq__paper" aria-pressed={paper === p.id} onClick={() => setParams({ paper: p.id }, { replace: true })}>
@@ -265,7 +278,10 @@ export default function Pyq({ showQuestions = false }) {
           </div>
           {hasSelection && (
             <div className="pyq__filter-action">
-              <Link className="btn btn--primary" to={questionUrl(filters)}>View questions</Link>
+              <Link className="btn" to={questionUrl(filters)}>View questions</Link>
+              {testReady && filteredQuestions.length > 0 ? (
+                <Link className="btn btn--primary" to={testUrl}>Take test</Link>
+              ) : <button className="btn btn--primary" disabled>Take test</button>}
             </div>
           )}
         </section>
@@ -278,6 +294,18 @@ export default function Pyq({ showQuestions = false }) {
 
       {!data[paper] && <p className="empty">Loading questions…</p>}
       {data[paper] && !all.length && <p className="empty">No questions are available for this paper.</p>}
+      {takeTest && !tags && !tagLoadFailed && data[paper] && <p className="empty">Loading test filters…</p>}
+      {takeTest && tagLoadFailed && <p className="empty">Question tags could not be loaded. Reload to try again.</p>}
+      {takeTest && testReady && !filteredQuestions.length && (
+        <p className="empty"><Link to={pyqUrl(paper, filters)}>Choose filters that match questions to take a test.</Link></p>
+      )}
+      {takeTest && testReady && filteredQuestions.length > 0 && (
+        <PyqTest key={testUrl} paper={paper} questions={filteredQuestions} selectionKey={testUrl}
+          renderQuestion={(question, chosen, choose, finished) => (
+            <QuestionCard key={question.id} q={question} passages={data[paper].passages} chosen={chosen}
+              onAnswer={choose} big testMode={finished ? 'review' : 'active'} />
+          )} />
+      )}
       {showQuestions && data[paper] && !hasSelection && (
         <p className="empty"><Link to={pyqUrl(paper)}>Choose a year, subject, or topic to browse questions.</Link></p>
       )}
@@ -355,11 +383,11 @@ function FilterGroup({ label, values, selected, onToggle }) {
   )
 }
 
-function QuestionCard({ q, passages, chosen, onAnswer, big }) {
+function QuestionCard({ q, passages, chosen, onAnswer, big, testMode }) {
   const [reveal, setReveal] = useState(false)
   useEffect(() => setReveal(false), [q.id])
   const done = !!chosen
-  const show = reveal || done
+  const show = testMode === 'review' || (!testMode && (reveal || done))
   const passageText = passages?.[q.passage]
   return (
     <article className={`qcard ${big ? 'qcard--big' : ''}`}>
@@ -383,24 +411,24 @@ function QuestionCard({ q, passages, chosen, onAnswer, big }) {
         {q.options.map((o, i) => {
           const L = LETTERS[i]
           const isAns = show && q.answer === L
-          const isWrong = done && chosen === L && q.answer && q.answer !== L
+          const isWrong = show && done && chosen === L && q.answer && q.answer !== L
           return (
             <li key={L}>
               <button className={`opt ${chosen === L ? 'is-chosen' : ''} ${isAns ? 'is-correct' : ''} ${isWrong ? 'is-wrong' : ''}`}
-                onClick={() => onAnswer(q.id, L)}>
+                disabled={testMode === 'review'} aria-pressed={chosen === L} onClick={() => onAnswer(q.id, L)}>
                 <span className="opt__l">{L}</span><span>{o}</span>
               </button>
             </li>
           )
         })}
       </ol>
-      <footer className="qcard__foot">
+      {testMode !== 'active' && <footer className="qcard__foot">
         {q.answer ? (
           show ? <span className="ans">Answer: <strong>({q.answer})</strong> · {ANSWER_SRC[q.answer_src]}</span>
             : <button className="link" onClick={() => setReveal(true)}>Show answer</button>
         ) : <span className="ans ans--none">{q.answer_note || 'Official answer key not available yet'}</span>}
         {q.answer_src === 'provisional' && show && <span className="qcard__src">Provisional</span>}
-      </footer>
+      </footer>}
     </article>
   )
 }

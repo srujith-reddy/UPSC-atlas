@@ -386,7 +386,23 @@ button { font: inherit; color: inherit; cursor: pointer; }
   width: 100%; min-width: 0; padding: 9px 10px; border: 1px solid var(--line-2);
   border-radius: 8px; background: var(--bg); color: var(--text); font: inherit;
 }
-.pyq__filter-action { display: flex; justify-content: flex-end; }
+.pyq__filter-action { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; }
+.pyq-test {
+  display: grid; grid-template-columns: minmax(0, 1fr) 200px;
+  grid-template-areas: "question sidebar"; align-items: start; gap: 16px;
+}
+.pyq-test__question { grid-area: question; min-width: 0; }
+.pyq-test__sidebar {
+  grid-area: sidebar; position: sticky; top: 72px; padding: 14px;
+  border: 1px solid var(--line-2); border-radius: var(--radius); background: var(--surface);
+}
+.pyq-test__sidebar p { margin: 0 0 10px; color: var(--text-2); font-size: 13px; }
+.pyq-test__sidebar h2 { margin: 0 0 8px; font-size: 16px; }
+.pyq-test__timer { margin: 0 0 8px; color: #a7f3d0; font: 650 27px var(--mono); font-variant-numeric: tabular-nums; }
+@media (max-width: 620px) {
+  .pyq-test { grid-template-columns: minmax(0, 1fr); grid-template-areas: "sidebar" "question"; }
+  .pyq-test__sidebar { position: static; }
+}
 .pyq__analysis { margin-top: 28px; }
 .pyq__analysis > h2 { margin: 0 0 12px; font-size: 22px; }
 .pyq__analysis-panel {
