@@ -40,10 +40,11 @@ const MAJOR_SUBJECTS = Object.fromEntries(Object.entries(SUBJECT_GROUPS).map(([p
 ]))
 const PYQ_PATH = '/prelims/pyq'
 
-function pyqParams(paper, { years = [], subjects = [], topic = '', microTopic = '' } = {}) {
+function pyqParams(paper, { years = [], subjects = [], topic = '', microTopic = '', source = '' } = {}) {
   const params = new URLSearchParams({ paper })
   for (const year of years) params.append('year', year)
   for (const subject of subjects) params.append('subject', subject)
+  if (source) params.set('source', source)
   if (topic) params.set('topic', topic)
   if (microTopic) params.set('micro', microTopic)
   return params
@@ -87,6 +88,7 @@ function saveProgress(p) {
 
 const ANSWER_SRC = {
   official: 'UPSC final answer key',
+  reviewed: 'Reviewed answer',
   provisional: 'Provisional key (UPSC final key not yet released)',
 }
 
@@ -94,6 +96,7 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
   const [params, setParams] = useSearchParams()
   const paper = params.get('paper') === 'csat' ? 'csat' : 'gs'
   const filters = useMemo(() => ({
+    source: ['cse', 'cds'].includes(params.get('source')) ? params.get('source') : '',
     years: params.getAll('year').filter((year) => /^\d{4}$/.test(year)).map(Number),
     subjects: [...new Set(params.getAll('subject').flatMap((subject) => (
       paper === 'gs' && subject === 'History & Culture'
@@ -103,8 +106,10 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
     topic: params.get('topic') ?? '',
     microTopic: params.get('micro') ?? '',
   }), [paper, params])
-  const { years, subjects, topic, microTopic } = filters
+  const { years, subjects, topic, microTopic, source } = filters
   const [data, setData] = useState({})
+  const [cds, setCds] = useState(null)
+  const [cdsLoadFailed, setCdsLoadFailed] = useState(false)
   const [tags, setTags] = useState(null)
   const [tagLoadFailed, setTagLoadFailed] = useState(false)
   const [q, setQ] = useState('')
@@ -127,6 +132,12 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
 
   useEffect(() => {
     let active = true
+    fetch('/data/pyq/cds.json').then((response) => {
+      if (!response.ok) throw new Error('Could not load CDS questions')
+      return response.json()
+    }).then((result) => {
+      if (active) setCds(result.papers)
+    }).catch(() => { if (active) setCdsLoadFailed(true) })
     loadTagData().then((result) => {
       if (active) setTags(result)
     }).catch(() => { if (active) setTagLoadFailed(true) })
@@ -139,7 +150,9 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
   const questions = data[paper]?.questions || NO_QUESTIONS
   const all = useMemo(() => {
     const assignments = tags?.assignments[paper]
-    return questions.map((question) => {
+    const supplemental = tags ? cds?.[paper] ?? NO_QUESTIONS : NO_QUESTIONS
+    const selected = source === 'cse' ? questions : source === 'cds' ? supplemental : [...questions, ...supplemental]
+    return selected.map((question) => {
       const assignment = assignments?.[question.id]
       const subject = tags?.labels.get(assignment?.subjectId) ?? question.subject
       const majorSubject = MAJOR_SUBJECTS[paper].get(subject) ?? (paper === 'gs' ? 'Miscellaneous' : subject)
@@ -153,7 +166,7 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
         topic: tags?.labels.get(assignment?.microTopicId) ?? question.topic,
       }
     })
-  }, [paper, questions, tags])
+  }, [paper, questions, tags, cds, source])
   const allYears = useMemo(() => [...new Set(all.map((x) => x.year))].sort((a, b) => b - a), [all])
   const allSubjects = useMemo(() => {
     const available = new Set(all.map((x) => x.majorSubject))
@@ -173,7 +186,7 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
     return selectedTopic?.microTopics.filter((item) => availableIds.has(item.id)) ?? []
   }, [all, topic, topicGroups])
 
-  const hasSelection = Boolean(years.length || subjects.length || topic || microTopic)
+  const hasSelection = Boolean(years.length || subjects.length || topic || microTopic || source)
   const filteredQuestions = useMemo(() => {
     if (!hasSelection) return NO_QUESTIONS
     return all.filter((x) => (!years.length || years.includes(x.year)) &&
@@ -199,19 +212,20 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
   const updateFilters = (changes) => {
     setParams(pyqParams(paper, { ...filters, ...changes }), { replace: true })
   }
-  const questionUrl = (selection) => pyqUrl(paper, selection, '/questions')
+  const questionUrl = (selection) => pyqUrl(paper, { ...selection, source }, '/questions')
   const testUrl = pyqUrl(paper, {
     ...filters, years: [...new Set(years)].sort(), subjects: [...subjects].sort(),
   }, '/test')
-  const testReady = Boolean(data[paper] && tags)
-  const countReady = testReady || Boolean(data[paper] && tagLoadFailed)
+  const dataReady = Boolean(data[paper] && (source === 'cse' || cds || cdsLoadFailed))
+  const testReady = dataReady && Boolean(tags)
+  const countReady = testReady || (dataReady && tagLoadFailed)
   const questionCount = filteredQuestions.length
   const viewLabel = countReady ? `View questions (${questionCount})` : 'View questions'
   const showBrowse = !showQuestions && !takeTest
   const toggle = (values, value) => values.includes(value) ? values.filter((item) => item !== value) : [...values, value]
 
   const visibleSources = Object.values(data[paper]?.meta?.paper_sources ?? {}).filter(
-    (source) => list.some((question) => question.year === source.year),
+    (source) => list.some((question) => question.exam !== 'cds' && question.year === source.year),
   )
   const attempted = list.filter((x) => progress[x.id])
   const correct = attempted.filter((x) => x.answer && progress[x.id] === x.answer)
@@ -266,6 +280,18 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
             <h2 id="pyq-filter-title">Filter questions</h2>
             {hasSelection && <button className="link" onClick={() => setParams({ paper }, { replace: true })}>Clear filters</button>}
           </div>
+          {(cds?.[paper]?.length > 0 || source) && <div className="pyq__topic-filters">
+            <label>
+              Exam source
+              <select value={source} onChange={(event) => updateFilters({
+                source: event.target.value, years: [], subjects: [], topic: '', microTopic: '',
+              })}>
+                <option value="">All sources</option>
+                <option value="cse">UPSC CSE</option>
+                <option value="cds">UPSC CDS</option>
+              </select>
+            </label>
+          </div>}
           <FilterGroup label="Year" values={allYears} selected={years} onToggle={(year) => updateFilters({ years: toggle(years, year) })} />
           <FilterGroup label="Subject" values={allSubjects} selected={subjects} onToggle={(subject) => {
             updateFilters({ subjects: toggle(subjects, subject), topic: '', microTopic: '' })
@@ -319,8 +345,9 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
         )}
       </>)}
 
-      {!data[paper] && <p className="empty">Loading questions…</p>}
-      {data[paper] && !all.length && <p className="empty">No questions are available for this paper.</p>}
+      {!dataReady && <p className="empty">Loading questions…</p>}
+      {dataReady && !all.length && <p className="empty">No questions are available for this paper.</p>}
+      {cdsLoadFailed && source !== 'cse' && <p className="empty">CDS questions could not be loaded. Reload to try again.</p>}
       {takeTest && !tags && !tagLoadFailed && data[paper] && <p className="empty">Loading test filters…</p>}
       {takeTest && tagLoadFailed && <p className="empty">Question tags could not be loaded. Reload to try again.</p>}
       {takeTest && testReady && !filteredQuestions.length && (
@@ -420,6 +447,9 @@ function QuestionCard({ q, passages, chosen, onAnswer, big, testMode }) {
       <header className="qcard__head">
         <span className="qcard__num">Q{q.num}</span>
         <span className="tag">{q.year}</span>
+        {q.exam === 'cds' && (testMode === 'active'
+          ? <span className="tag">CDS {q.session}</span>
+          : <a className="tag" href={q.paperUrl} target="_blank" rel="noreferrer" title="Open original CDS paper">CDS {q.session}</a>)}
         {q.subject && <span className="tag tag--subject">{q.subject}</span>}
         {q.parentTopic && <span className="tag tag--muted">{q.parentTopic}</span>}
         {q.topic && <span className="tag tag--muted">{q.topic}</span>}

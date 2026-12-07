@@ -27,6 +27,7 @@ def build_tags():
     used_overrides = set()
     catalog = {}
     assignments = {}
+    cds = read_json(PUBLIC / "cds.json")["papers"]
     for paper, subjects in taxonomy["papers"].items():
         catalog[paper] = []
         assignments[paper] = {}
@@ -110,6 +111,16 @@ def build_tags():
                 "subjectId": subject_id, "topicId": topic_id, "microTopicId": tag, "method": method
             }
             counts[method] += 1
+        for question in cds[paper]:
+            qid, tag = question["id"], question["microTopicId"]
+            if qid in assignments[paper] or tag not in tags:
+                raise ValueError(f"Duplicate CDS question or unknown tag: {qid} ({tag})")
+            subject_id, topic_id = tags[tag]
+            assignments[paper][qid] = {
+                "subjectId": subject_id, "topicId": topic_id, "microTopicId": tag, "method": "reviewed"
+            }
+            counts["reviewed"] += 1
+
         print(f"{paper}: {len(assignments[paper])} questions, {len(parent_ids)} topics, {len(tags)} micro-topics, {dict(counts)}")
 
     if unused := set(overrides) - used_overrides:

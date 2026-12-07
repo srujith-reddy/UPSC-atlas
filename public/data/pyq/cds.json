@@ -1,0 +1,458 @@
+{
+  "papers": {
+    "gs": [
+      {
+        "id": "cds-gs-2014-2-002",
+        "year": 2014,
+        "num": 2,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.adda247.com/jobs/wp-content/uploads/sites/14/2024/12/23111533/CDS-II-2014-GK.pdf",
+        "microTopicId": "gs/science-tech/physics",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "Tungsten is used for the construction of filament in an electric bulb because of its:",
+        "options": [
+          "High specific resistance",
+          "Low specific resistance",
+          "High light-emitting power",
+          "High melting point"
+        ]
+      },
+      {
+        "id": "cds-gs-2014-2-003",
+        "year": 2014,
+        "num": 3,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.adda247.com/jobs/wp-content/uploads/sites/14/2024/12/23111533/CDS-II-2014-GK.pdf",
+        "microTopicId": "gs/science-tech/physics",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Inactive nitrogen and argon gases are usually used in electric bulbs in order to:",
+        "options": [
+          "Increase the intensity of light emitted",
+          "Increase the life of the filament",
+          "Make the emitted light coloured",
+          "Make the production of the bulb economical"
+        ]
+      },
+      {
+        "id": "cds-gs-2015-2-002",
+        "year": 2015,
+        "num": 2,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.adda247.com/jobs/wp-content/uploads/sites/14/2024/12/23111535/CDS-II-2015-GK.pdf",
+        "microTopicId": "gs/geography/monsoon",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Which of the following are the major factors responsible for the monsoon type of climate in India?\n1. Location\n2. Thermal contrast\n3. Upper air circulation\n4. The Himalayan Mountains\nSelect the correct answer.",
+        "options": [
+          "1 and 4 only",
+          "1, 2, 3 and 4",
+          "2, 3 and 4 only",
+          "1, 2 and 3 only"
+        ]
+      },
+      {
+        "id": "cds-gs-2016-2-001",
+        "year": 2016,
+        "num": 1,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.adda247.com/jobs/wp-content/uploads/sites/14/2024/12/23111621/CDS-II-2016-GK.pdf",
+        "microTopicId": "gs/environment/waste-and-its-disposal",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Which one of the following gases is released mostly from landfills in urban areas?",
+        "options": [
+          "Nitrogen",
+          "Hydrogen",
+          "Methane",
+          "Oxygen"
+        ]
+      },
+      {
+        "id": "cds-gs-2016-2-002",
+        "year": 2016,
+        "num": 2,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.adda247.com/jobs/wp-content/uploads/sites/14/2024/12/23111621/CDS-II-2016-GK.pdf",
+        "microTopicId": "gs/environment/biodiversity",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "Which one of the following is most sensitive to environmental change?",
+        "options": [
+          "Amphibian",
+          "Reptile",
+          "Mammal",
+          "Insect"
+        ]
+      },
+      {
+        "id": "cds-gs-2016-2-005",
+        "year": 2016,
+        "num": 5,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.adda247.com/jobs/wp-content/uploads/sites/14/2024/12/23111621/CDS-II-2016-GK.pdf",
+        "microTopicId": "gs/environment/air-pollution",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Which one of the following air pollutants combines with the haemoglobin of human blood and reduces its oxygen-carrying capacity, leading to suffocation and possibly death?",
+        "options": [
+          "Chlorofluorocarbon",
+          "Fly ash",
+          "Carbon monoxide",
+          "Sulphur dioxide"
+        ]
+      },
+      {
+        "id": "cds-gs-2017-2-001",
+        "year": 2017,
+        "num": 1,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.adda247.com/jobs/wp-content/uploads/sites/14/2024/12/23110908/GK-2-2017.pdf",
+        "microTopicId": "gs/geography/places-in-india",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "Which one of the following tribal groups is dominantly found in the Blue Mountains?",
+        "options": [
+          "Lambadas",
+          "Gonds",
+          "Jarawas",
+          "Todas"
+        ]
+      },
+      {
+        "id": "cds-gs-2017-2-003",
+        "year": 2017,
+        "num": 3,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.adda247.com/jobs/wp-content/uploads/sites/14/2024/12/23110908/GK-2-2017.pdf",
+        "microTopicId": "gs/geography/places-in-the-world",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Which one of the following islands is the largest?",
+        "options": [
+          "Borneo",
+          "Madagascar",
+          "New Guinea",
+          "Sumatra"
+        ]
+      },
+      {
+        "id": "cds-gs-2017-2-004",
+        "year": 2017,
+        "num": 4,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.adda247.com/jobs/wp-content/uploads/sites/14/2024/12/23110908/GK-2-2017.pdf",
+        "microTopicId": "gs/environment/protected-areas",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Arrange the following tiger reserves of India from north to south.\n1. Dudhwa\n2. Panna\n3. Pench\n4. Indravati",
+        "options": [
+          "4, 3, 2, 1",
+          "2, 1, 4, 3",
+          "1, 2, 3, 4",
+          "1, 3, 2, 4"
+        ]
+      },
+      {
+        "id": "cds-gs-2018-2-001",
+        "year": 2018,
+        "num": 1,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.adda247.com/jobs/wp-content/uploads/sites/14/2024/12/23110928/CDS-II-2018-GK.pdf",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Two reactants in a flask at room temperature are producing bubbles of a gas that turns limewater milky. The reactants could be:",
+        "options": [
+          "Zinc and hydrochloric acid",
+          "Magnesium carbonate and hydrochloric acid",
+          "Methane and oxygen",
+          "Copper and dilute hydrochloric acid"
+        ]
+      },
+      {
+        "id": "cds-gs-2019-2-002",
+        "year": 2019,
+        "num": 2,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.adda247.com/jobs/wp-content/uploads/sites/14/2024/12/23110013/CDS-II-2019-GK.pdf",
+        "microTopicId": "gs/polity/prime-minister-and-union-executive",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "Which one of the following departments is not under the Ministry of Home Affairs?",
+        "options": [
+          "Department of Official Languages",
+          "Department of Border Management",
+          "Department of Jammu and Kashmir Affairs",
+          "Department of Legal Affairs"
+        ]
+      },
+      {
+        "id": "cds-gs-2019-2-003",
+        "year": 2019,
+        "num": 3,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.adda247.com/jobs/wp-content/uploads/sites/14/2024/12/23110013/CDS-II-2019-GK.pdf",
+        "microTopicId": "gs/environment/unccd",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "Which of the following statements is/are correct?\n1. India is a signatory to the United Nations Convention to Combat Desertification (UNCCD).\n2. The Ministry of Home Affairs is the nodal Ministry in the Government of India for the UNCCD.",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "cds-gs-2020-2-001",
+        "year": 2020,
+        "num": 1,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.adda247.com/jobs/wp-content/uploads/sites/14/2024/12/23110054/CDS-II-2020-GK.pdf",
+        "microTopicId": "gs/economics/taxes-and-gst",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "As per the Budget Estimates of 2019–20, the following are some of the important sources of tax receipts for the Union Government.\n1. Corporation Tax\n2. Taxes on Income other than Corporation Tax\n3. Goods and Services Tax\n4. Union Excise Duties\nWhat is the correct descending order of these receipts as a percentage of GDP?",
+        "options": [
+          "1, 2, 3, 4",
+          "1, 3, 2, 4",
+          "3, 2, 1, 4",
+          "2, 4, 3, 1"
+        ]
+      },
+      {
+        "id": "cds-gs-2021-2-002",
+        "year": 2021,
+        "num": 2,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.adda247.com/jobs/wp-content/uploads/sites/14/2024/12/23105508/QP-GK-CDS-EXAM-II-2021-161121.pdf",
+        "microTopicId": "gs/science-tech/physics",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "The magnetic field lines inside a current-carrying long solenoid are in the form of:",
+        "options": [
+          "An ellipse",
+          "A parabola",
+          "A hyperbola",
+          "Parallel straight lines"
+        ]
+      },
+      {
+        "id": "cds-gs-2021-2-003",
+        "year": 2021,
+        "num": 3,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.adda247.com/jobs/wp-content/uploads/sites/14/2024/12/23105508/QP-GK-CDS-EXAM-II-2021-161121.pdf",
+        "microTopicId": "gs/science-tech/physics",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "A ray of light travelling from a rarer medium to a denser medium:",
+        "options": [
+          "Slows down and bends away from the normal",
+          "Slows down and bends towards the normal",
+          "Speeds up and bends away from the normal",
+          "Speeds up and bends towards the normal"
+        ]
+      },
+      {
+        "id": "cds-gs-2022-1-002",
+        "year": 2022,
+        "num": 2,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.adda247.com/jobs/wp-content/uploads/sites/14/2024/12/23105536/General-Knolwedge-CDS-I-2022-PYP.pdf",
+        "microTopicId": "gs/science-tech/physics",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "What is the correct sequence of resistivity of silver, nichrome and glass at room temperature?",
+        "options": [
+          "Silver < Nichrome < Glass",
+          "Glass < Nichrome < Silver",
+          "Silver < Glass < Nichrome",
+          "Nichrome < Silver < Glass"
+        ]
+      },
+      {
+        "id": "cds-gs-2023-2-001",
+        "year": 2023,
+        "num": 1,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.adda247.com/jobs/wp-content/uploads/sites/14/2023/08/07135013/QP-CDSE-II-2023-GK-04092023.pdf",
+        "microTopicId": "gs/science-tech/physics",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "A person can see near objects clearly but cannot see distant objects clearly. What could be the reason for this defect?\n1. Excessive curvature of the eye lens\n2. The eyeball has become too small\n3. The focal length of the eye lens is too large\n4. Elongation of the eyeball",
+        "options": [
+          "1 only",
+          "2 and 4 only",
+          "1 and 4 only",
+          "1 and 3 only"
+        ]
+      },
+      {
+        "id": "cds-gs-2024-1-001",
+        "year": 2024,
+        "num": 1,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-6-1.pdf",
+        "microTopicId": "gs/ancient-history/trade-economy-and-society",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Consider the following statements about the Jorwe culture of the Deccan.\n1. It covers practically the whole of modern Maharashtra except the coastal Konkan district.\n2. The Pravara–Godavari valleys seem to have been the nuclear zone.\n3. The large sites of this culture yield evidence of shifting agriculture.\nWhich statements are correct?",
+        "options": [
+          "1 only",
+          "1 and 2 only",
+          "2 and 3 only",
+          "1, 2 and 3"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-1-002",
+        "year": 2025,
+        "num": 2,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-3-1.pdf",
+        "microTopicId": "gs/geography/rocks-and-geomorphology",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "Identify the mineral based on the following characteristics.\n1. It is usually a greenish crystal.\n2. It is often found in basaltic rocks.\n3. Magnesium, iron and silica are its major elements.",
+        "options": [
+          "Amphibolite",
+          "Feldspar",
+          "Pyroxene",
+          "Olivine"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-1-001",
+        "year": 2026,
+        "num": 1,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-CDS-I-26-GENERAL-KNOWLEDGE-130426.pdf",
+        "microTopicId": "gs/science-tech/cells-and-microorganisms",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "The central cytoplasmic region of a prokaryotic cell containing nucleic acids is called:",
+        "options": [
+          "Nucleus",
+          "Nucleoid",
+          "Nucleolus",
+          "Plastid"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-1-002",
+        "year": 2026,
+        "num": 2,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-CDS-I-26-GENERAL-KNOWLEDGE-130426.pdf",
+        "microTopicId": "gs/science-tech/cells-and-microorganisms",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "Nearly all infants benefit from milk, but most adults cannot properly digest milk. If an elderly person can still digest milk, his body is producing enough of which enzyme?",
+        "options": [
+          "Cellulase",
+          "Amylase",
+          "Pectase",
+          "Lactase"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-1-003",
+        "year": 2026,
+        "num": 3,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-CDS-I-26-GENERAL-KNOWLEDGE-130426.pdf",
+        "microTopicId": "gs/science-tech/cells-and-microorganisms",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "The antibiotic penicillin can kill invading bacteria without harming human cells because it targets the bacterial:",
+        "options": [
+          "Cell wall",
+          "Plasma membrane",
+          "Ribosome",
+          "Chromosome"
+        ]
+      }
+    ],
+    "csat": [
+      {
+        "id": "cds-csat-2015-2-002",
+        "year": 2015,
+        "num": 2,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.adda247.com/jobs/wp-content/uploads/sites/14/2024/12/23122054/ELEMENTARY_MATHEMATICS-cds-2-2015.pdf",
+        "microTopicId": "csat/basic-numeracy/simultaneous-remainder-conditions",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "What is the sum of the digits of the least multiple of 13 which, when divided by 6, 8 and 12, leaves 5, 7 and 11 respectively as the remainders?",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ]
+      },
+      {
+        "id": "cds-csat-2015-2-003",
+        "year": 2015,
+        "num": 3,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.adda247.com/jobs/wp-content/uploads/sites/14/2024/12/23122054/ELEMENTARY_MATHEMATICS-cds-2-2015.pdf",
+        "microTopicId": "csat/arithmetic/percentages",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "A milkman claims to sell milk at its cost price. He still makes a profit of 20% because he has mixed water into the milk. What is the percentage of milk in the mixture?",
+        "options": [
+          "200/3%",
+          "75%",
+          "80%",
+          "250/3%"
+        ]
+      },
+      {
+        "id": "cds-csat-2015-2-005",
+        "year": 2015,
+        "num": 5,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.adda247.com/jobs/wp-content/uploads/sites/14/2024/12/23122054/ELEMENTARY_MATHEMATICS-cds-2-2015.pdf",
+        "microTopicId": "csat/basic-numeracy/factors-and-divisors",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "What is the largest natural number that divides every number of the form (n³ − n)(n − 2), where n is a natural number greater than 2?",
+        "options": [
+          "6",
+          "12",
+          "24",
+          "48"
+        ]
+      }
+    ]
+  }
+}

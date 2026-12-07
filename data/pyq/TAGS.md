@@ -37,3 +37,15 @@ terminology and scope.
 - [ClearIAS Modern Indian History](https://www.clearias.com/modern-indian-history/)
 - [ClearIAS CSAT](https://www.clearias.com/csat/)
 - [ClearIAS Basic Numeracy](https://www.clearias.com/basic-numeracy/)
+
+## CDS supplemental practice
+
+`public/data/pyq/cds.json` contains selected CDS General Knowledge questions
+for GS and selected CDS Elementary Mathematics questions for CSAT. Each
+question links to its source paper and carries a reviewed micro-topic from
+the same taxonomy as CSE. The corresponding topic and subject are generated
+from that micro-topic. CDS answers marked `reviewed` are editorial answers.
+
+The seed covers selected General Knowledge questions from 2014–2026 and
+Elementary Mathematics questions from CDS II 2015. Run
+`python scripts/pyq_tags.py` after changing the supplemental bank.
