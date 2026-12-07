@@ -199,6 +199,9 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
     ...filters, years: [...new Set(years)].sort(), subjects: [...subjects].sort(),
   }, '/test')
   const testReady = Boolean(data[paper] && tags)
+  const countReady = testReady || Boolean(data[paper] && tagLoadFailed)
+  const questionCount = filteredQuestions.length
+  const viewLabel = countReady ? `View questions (${questionCount})` : 'View questions'
   const showBrowse = !showQuestions && !takeTest
   const toggle = (values, value) => values.includes(value) ? values.filter((item) => item !== value) : [...values, value]
 
@@ -278,8 +281,10 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
           </div>
           {hasSelection && (
             <div className="pyq__filter-action">
-              <Link className="btn" to={questionUrl(filters)}>View questions</Link>
-              {testReady && filteredQuestions.length > 0 ? (
+              {countReady && questionCount > 0 ? (
+                <Link className="btn" to={questionUrl(filters)}>{viewLabel}</Link>
+              ) : <button className="btn" disabled>{viewLabel}</button>}
+              {testReady && questionCount > 0 ? (
                 <Link className="btn btn--primary" to={testUrl}>Take test</Link>
               ) : <button className="btn btn--primary" disabled>Take test</button>}
             </div>
