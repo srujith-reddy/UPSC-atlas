@@ -1,5 +1,5 @@
-import { useEffect, useState } from 'react'
-import { Link, useParams } from 'react-router-dom'
+import { useEffect, useId, useState } from 'react'
+import { Link, NavLink, useParams } from 'react-router-dom'
 
 const BASE = '/prelims/active-recall'
 const SUBJECTS = [
@@ -39,15 +39,12 @@ export default function ActiveRecall() {
   )
 }
 
-function RecallHeader({ title, subject, chapter }) {
-  const subjectPath = subject ? `${BASE}/${subject.id}` : BASE
+function RecallHeader({ title, subject }) {
   return (
     <header className="hero hero--sm">
       <nav className="eyebrow recall__crumbs" aria-label="Active Recall breadcrumbs">
         <Link to="/prelims">Prelims</Link>
         {subject && <> / <Link to={BASE}>Active Recall</Link></>}
-        {chapter && <> / <Link to={subjectPath}>{subject.title}</Link></>}
-        {chapter && title !== chapter.title && <> / <Link to={`${subjectPath}/${chapter.id}`}>{chapter.title}</Link></>}
       </nav>
       <h1 className="display">{title}</h1>
     </header>
@@ -57,6 +54,7 @@ function RecallHeader({ title, subject, chapter }) {
 function SubjectRecall({ subject }) {
   const { chapter: chapterId, section: sectionId } = useParams()
   const [result, setResult] = useState(null)
+  const [showChapters, setShowChapters] = useState(!chapterId)
   useEffect(() => {
     if (!subject.file) return
     const controller = new AbortController()
@@ -75,32 +73,59 @@ function SubjectRecall({ subject }) {
   const chapterPath = `${subjectPath}/${chapter?.id}`
 
   return (
-    <div className="page recall">
-      <RecallHeader title={section?.title ?? chapter?.title ?? subject.title} subject={subject} chapter={chapter} />
+    <div className="page recall recall--subject">
+      <RecallHeader title={subject.title} subject={subject} />
       {!subject.file && <p className="empty">Chapters for {subject.title} are coming soon.</p>}
       {subject.file && !result && <p role="status">Loading questions…</p>}
       {result?.error && <p role="alert">Could not load questions. Reload to try again.</p>}
-      {result?.chapters && chapterId && (!chapter || (sectionId && !section)) &&
-        <p className="empty">Chapter or sub-chapter unavailable. <Link to={subjectPath}>Browse {subject.title}</Link></p>}
-      {section && <RecallPractice key={`${chapterPath}/${section.id}`} storageKey={`${chapterPath}/${section.id}`} cards={section.cards} />}
-      {chapter && !sectionId && (
-        <section className="module-list" aria-label="Sub-chapters">
-          {chapter.sections.map((item) => (
-            <Link key={item.id} className="module module--live" to={`${chapterPath}/${item.id}`}>
-              <strong>{item.title}</strong><span className="recall__count">{countQuestions(item.cards.length)}</span>
-            </Link>
-          ))}
-        </section>
-      )}
-      {!chapterId && result?.chapters && (
-        <section className="module-list" aria-label="Chapters">
-          {result.chapters.map((item) => (
-            <Link key={item.id} className="module module--live" to={`${subjectPath}/${item.id}`}>
-              <strong><span className="recall__count">Chapter {item.number} · </span>{item.title}</strong>
-              <span className="recall__count">{countQuestions(item.sections.reduce((sum, entry) => sum + entry.cards.length, 0))}</span>
-            </Link>
-          ))}
-        </section>
+      {result?.chapters && (
+        <div className={`recall__workspace ${showChapters ? 'recall__workspace--chapters' : 'recall__workspace--questions'}`}>
+          <div className="seg recall__mobile-tabs" role="group" aria-label="Active Recall view">
+            <button type="button" className={showChapters ? 'is-on' : ''} aria-pressed={showChapters}
+              onClick={() => setShowChapters(true)}>Chapters</button>
+            <button type="button" className={!showChapters ? 'is-on' : ''} aria-pressed={!showChapters}
+              onClick={() => setShowChapters(false)}>Questions</button>
+          </div>
+          <nav className="recall__sidebar" aria-label="Chapters and sub-chapters">
+            <h2>Chapters</h2>
+            {result.chapters.map((item) => {
+              const path = `${subjectPath}/${item.id}`
+              const expanded = item.id === chapterId
+              return (
+                <div key={item.id} className="recall__chapter">
+                  <NavLink end to={path} className={`recall__chapter-link${expanded ? ' is-selected' : ''}`}
+                    onClick={() => setShowChapters(false)}>
+                    <span className="recall__chapter-num">{item.number}</span>
+                    <span>{item.title}</span>
+                  </NavLink>
+                  {expanded && (
+                    <ul className="recall__subchapters">
+                      {item.sections.map((sub) => (
+                        <li key={sub.id}>
+                          <NavLink end to={`${path}/${sub.id}`} onClick={() => setShowChapters(false)}>
+                            {sub.title}
+                          </NavLink>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                </div>
+              )
+            })}
+          </nav>
+          <section className="recall__questions" aria-label="Questions">
+            <h2>{section?.title ?? chapter?.title ?? 'Questions'}</h2>
+            {!chapterId && <p className="empty">Select a chapter to see its questions.</p>}
+            {chapterId && (!chapter || (sectionId && !section)) &&
+              <p className="empty">Chapter or sub-chapter unavailable.</p>}
+            {chapter && (!sectionId || section) && (section ? [section] : chapter.sections).map((item) => (
+              <div key={`${chapterPath}/${item.id}`} className="recall__question-group">
+                {!section && <h3>{item.title}</h3>}
+                <RecallPractice storageKey={`${chapterPath}/${item.id}`} cards={item.cards} />
+              </div>
+            ))}
+          </section>
+        </div>
       )}
     </div>
   )
@@ -112,6 +137,7 @@ function RecallPractice({ storageKey, cards }) {
     try { return JSON.parse(localStorage.getItem(key)) ?? {} } catch { return {} }
   })
   const [finished, setFinished] = useState(false)
+  const scoreId = useId()
 
   useEffect(() => {
     try { localStorage.setItem(key, JSON.stringify(marks)) } catch { /* practice remains available */ }
@@ -141,8 +167,8 @@ function RecallPractice({ storageKey, cards }) {
       </div>
       <div className="recall__footer">
         <button type="button" className="btn btn--primary" onClick={() => setFinished(true)}
-          aria-expanded={finished} aria-controls="recall-score">End chapter</button>
-        <div id="recall-score" role="status">
+          aria-expanded={finished} aria-controls={scoreId}>End chapter</button>
+        <div id={scoreId} role="status">
           {finished && (
             <div className="recall__score">
               <strong>Score {correct}/{cards.length}</strong>

@@ -1391,3 +1391,44 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
 }
 .recall__score strong { color: var(--accent-2); }
 .recall__score span { color: var(--text-2); font-size: 12px; }
+
+.recall--subject { max-width: 1300px; }
+.recall__workspace {
+  display: grid; grid-template-columns: minmax(230px, 300px) minmax(0, 1fr);
+  gap: 20px; align-items: start;
+}
+.recall__sidebar {
+  position: sticky; top: 74px; max-height: calc(100dvh - 90px); overflow-y: auto;
+  padding: 10px; border: 1px solid var(--line-2); border-radius: 12px;
+  background: var(--bg-2); scrollbar-width: thin;
+}
+.recall__sidebar h2 { margin: 2px 8px 10px; font-size: 15px; }
+.recall__chapter-link {
+  display: flex; gap: 9px; align-items: baseline; padding: 9px 8px;
+  border-radius: 7px; font-size: 13.5px; font-weight: 600;
+}
+.recall__chapter-link:hover, .recall__chapter-link.is-selected { background: var(--surface-2); }
+.recall__chapter-link.is-selected { color: var(--accent-2); }
+.recall__chapter-num {
+  flex: 0 0 1.6em; color: var(--text-2); font-family: var(--numerals); font-variant-numeric: tabular-nums;
+}
+.recall__subchapters { list-style: none; margin: 3px 0 8px 15px; padding: 0 0 0 8px; border-left: 1px solid var(--line-2); }
+.recall__subchapters a { display: block; padding: 7px 8px; border-radius: 6px; color: var(--text-2); font-size: 13px; }
+.recall__subchapters a:hover, .recall__subchapters a.active { color: var(--text); background: var(--surface-2); }
+.recall__subchapters a.active { color: var(--accent-2); }
+.recall__questions h2 { margin: 0 0 12px; font-size: clamp(20px, 3vw, 28px); }
+.recall__questions h3 { margin: 0; font-size: 17px; }
+.recall__question-group + .recall__question-group { border-top: 1px solid var(--line-2); margin-top: 24px; padding-top: 20px; }
+.recall__mobile-tabs { display: none; }
+
+@media (max-width: 700px) {
+  .recall__workspace { display: block; }
+  .recall__mobile-tabs {
+    display: flex; position: sticky; top: 58px; z-index: 2; width: fit-content;
+    margin: 0 0 12px; background: var(--bg-2);
+  }
+  .recall__mobile-tabs button { min-height: 40px; }
+  .recall__sidebar { position: static; max-height: none; }
+  .recall__workspace--chapters .recall__questions,
+  .recall__workspace--questions .recall__sidebar { display: none; }
+}
