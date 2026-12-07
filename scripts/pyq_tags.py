@@ -30,7 +30,8 @@ def build_tags():
     for paper, subjects in taxonomy["papers"].items():
         catalog[paper] = []
         assignments[paper] = {}
-        tags = set()
+        tags = {}
+        parent_ids = set()
         subject_ids = {}
         source_tags = {}
         rules = []
@@ -42,19 +43,26 @@ def build_tags():
             subject_ids[label] = subject_id
             public_topics = []
             for topic in subject["topics"]:
-                tag = topic["id"]
-                if tag in tags or not tag.startswith(subject_id + "/"):
-                    raise ValueError(f"Duplicate or misplaced topic ID: {tag}")
-                tags.add(tag)
-                public_topics.append({"id": tag, "label": topic["label"]})
-                if "sourceTopic" in topic:
-                    key = (label, topic["sourceTopic"])
-                    if key in source_tags:
-                        raise ValueError(f"Duplicate source mapping: {paper}/{key}")
-                    source_tags[key] = tag
-                for rule in topic.get("rules", []):
-                    rules.append((tag, label, rule.get("sourceTopic"),
-                                  re.compile(rule["pattern"], re.IGNORECASE | re.DOTALL)))
+                topic_id = topic["id"]
+                if topic_id in parent_ids or not topic_id.startswith(subject_id + "/topic/"):
+                    raise ValueError(f"Duplicate or misplaced topic ID: {topic_id}")
+                parent_ids.add(topic_id)
+                micro_topics = []
+                for micro in topic["microTopics"]:
+                    tag = micro["id"]
+                    if tag in tags or not tag.startswith(subject_id + "/"):
+                        raise ValueError(f"Duplicate or misplaced micro-topic ID: {tag}")
+                    tags[tag] = (subject_id, topic_id)
+                    micro_topics.append({"id": tag, "label": micro["label"]})
+                    if "sourceTopic" in micro:
+                        key = (label, micro["sourceTopic"])
+                        if key in source_tags:
+                            raise ValueError(f"Duplicate source mapping: {paper}/{key}")
+                        source_tags[key] = tag
+                    for rule in micro.get("rules", []):
+                        rules.append((tag, label, rule.get("sourceTopic"),
+                                      re.compile(rule["pattern"], re.IGNORECASE | re.DOTALL)))
+                public_topics.append({"id": topic_id, "label": topic["label"], "microTopics": micro_topics})
             catalog[paper].append({"id": subject_id, "label": label, "topics": public_topics})
 
         counts = Counter()
@@ -83,13 +91,15 @@ def build_tags():
                 method = "source" if tag and not matches else "review-needed"
 
             if tag:
-                subject_id = tag.rsplit("/", 1)[0]
+                subject_id, topic_id = tags[tag]
             else:
-                subject_id = subject_ids.get(subject)
+                subject_id, topic_id = subject_ids.get(subject), None
                 method = "review-needed"
-            assignments[paper][qid] = {"subjectId": subject_id, "topicId": tag, "method": method}
+            assignments[paper][qid] = {
+                "subjectId": subject_id, "topicId": topic_id, "microTopicId": tag, "method": method
+            }
             counts[method] += 1
-        print(f"{paper}: {len(assignments[paper])} questions, {len(tags)} topics, {dict(counts)}")
+        print(f"{paper}: {len(assignments[paper])} questions, {len(parent_ids)} topics, {len(tags)} micro-topics, {dict(counts)}")
 
     if unused := set(overrides) - used_overrides:
         raise ValueError(f"Overrides refer to missing questions: {sorted(unused)}")

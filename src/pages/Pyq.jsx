@@ -38,16 +38,19 @@ async function loadTagData() {
     if (!response.ok) throw new Error(`Could not load PYQ ${file}`)
     return response.json()
   }))
-  if (catalog.version !== index.version) throw new Error('PYQ tag versions do not match')
+  if (catalog.version !== 2 || catalog.version !== index.version) throw new Error('PYQ tag versions do not match')
 
   const labels = new Map()
   for (const subjects of Object.values(catalog.papers)) {
     for (const subject of subjects) {
       labels.set(subject.id, subject.label)
-      for (const topic of subject.topics) labels.set(topic.id, topic.label)
+      for (const topic of subject.topics) {
+        labels.set(topic.id, topic.label)
+        for (const micro of topic.microTopics) labels.set(micro.id, micro.label)
+      }
     }
   }
-  return { labels, assignments: index.papers }
+  return { labels, catalog: catalog.papers, assignments: index.papers }
 }
 
 function loadProgress() {
@@ -68,6 +71,8 @@ export default function Pyq() {
   const [tags, setTags] = useState(null)
   const [years, setYears] = useState([])
   const [subjects, setSubjects] = useState([])
+  const [topic, setTopic] = useState('')
+  const [microTopic, setMicroTopic] = useState('')
   const [q, setQ] = useState('')
   const [mode, setMode] = useState('list')
   const [idx, setIdx] = useState(0)
@@ -91,7 +96,6 @@ export default function Pyq() {
     return () => { active = false }
   }, [])
 
-  useEffect(() => { setYears([]); setSubjects([]); setIdx(0) }, [paper])
   useEffect(() => saveProgress(progress), [progress])
 
   const questions = data[paper]?.questions || NO_QUESTIONS
@@ -104,7 +108,10 @@ export default function Pyq() {
       return {
         ...question,
         subject: tags.labels.get(assignment.subjectId) ?? question.subject,
-        topic: tags.labels.get(assignment.topicId) ?? question.topic,
+        topicId: assignment.topicId,
+        microTopicId: assignment.microTopicId,
+        parentTopic: tags.labels.get(assignment.topicId),
+        topic: tags.labels.get(assignment.microTopicId) ?? question.topic,
       }
     })
   }, [paper, questions, tags])
@@ -115,21 +122,49 @@ export default function Pyq() {
     return Object.keys(subjectGroups).filter((group) => subjectGroups[group].some((subject) => available.has(subject)))
   }, [all, subjectGroups])
 
+  const selectedSubjects = useMemo(
+    () => new Set(subjects.flatMap((group) => subjectGroups[group] ?? [])),
+    [subjects, subjectGroups],
+  )
+  const topicGroups = useMemo(() => {
+    const availableTopics = new Set(all.map((x) => x.topicId))
+    return (tags?.catalog[paper] ?? [])
+      .filter((subject) => !selectedSubjects.size || selectedSubjects.has(subject.label))
+      .map((subject) => ({ ...subject, topics: subject.topics.filter((item) => availableTopics.has(item.id)) }))
+      .filter((subject) => subject.topics.length)
+  }, [all, tags, paper, selectedSubjects])
+  const availableMicroTopics = useMemo(() => {
+    const selectedTopic = topicGroups.flatMap((group) => group.topics).find((item) => item.id === topic)
+    const availableIds = new Set(all.filter((x) => x.topicId === topic).map((x) => x.microTopicId))
+    return selectedTopic?.microTopics.filter((item) => availableIds.has(item.id)) ?? []
+  }, [all, topic, topicGroups])
+
+  const hasSelection = Boolean(years.length || subjects.length || topic || microTopic)
   const list = useMemo(() => {
+    if (!hasSelection) return NO_QUESTIONS
     const s = q.trim().toLowerCase()
-    const selectedSubjects = new Set(subjects.flatMap((group) => subjectGroups[group] ?? []))
     return all.filter((x) => (!years.length || years.includes(x.year)) &&
-      (!subjects.length || selectedSubjects.has(x.subject)) &&
+      (!selectedSubjects.size || selectedSubjects.has(x.subject)) &&
+      (!topic || x.topicId === topic) && (!microTopic || x.microTopicId === microTopic) &&
       (!s || x.stem.toLowerCase().includes(s) || x.options.some((o) => o.toLowerCase().includes(s))))
-  }, [all, years, subjects, subjectGroups, q])
+  }, [all, hasSelection, years, selectedSubjects, topic, microTopic, q])
 
-  useEffect(() => { setIdx(0); setLimit(40) }, [years, subjects, q, paper])
+  useEffect(() => { setIdx(0); setLimit(40) }, [years, subjects, topic, microTopic, q, paper])
 
-  const hasFilters = years.length > 0 || subjects.length > 0 || q.length > 0
+  const changeTopic = (value) => {
+    setTopic(value)
+    setMicroTopic('')
+  }
   const clearFilters = () => {
     setYears([])
     setSubjects([])
+    changeTopic('')
     setQ('')
+  }
+  const changePaper = (value) => {
+    if (paper === value) return
+    clearFilters()
+    setPaper(value)
   }
 
   const attempted = list.filter((x) => progress[x.id])
@@ -146,7 +181,7 @@ export default function Pyq() {
 
       <div className="pyq__papers" role="group" aria-label="Exam paper">
         {PAPERS.map((p) => (
-          <button key={p.id} className="pyq__paper" aria-pressed={paper === p.id} onClick={() => setPaper(p.id)}>
+          <button key={p.id} className="pyq__paper" aria-pressed={paper === p.id} onClick={() => changePaper(p.id)}>
             <span>{p.number}</span>
             <strong>{p.label}</strong>
           </button>
@@ -156,52 +191,86 @@ export default function Pyq() {
       <section className="pyq__filters" aria-labelledby="pyq-filter-title">
         <div className="pyq__filter-head">
           <h2 id="pyq-filter-title">Filter questions</h2>
-          {hasFilters && <button className="link" onClick={clearFilters}>Clear filters</button>}
-        </div>
-        <div className="search pyq__search">
-          <input type="search" aria-label="Search questions" value={q} onChange={(e) => setQ(e.target.value)}
-            placeholder="Search questions or answer choices…" />
+          {hasSelection && <button className="link" onClick={clearFilters}>Clear filters</button>}
         </div>
         <FilterGroup label="Year" values={allYears} selected={years} onToggle={(y) => toggle(years, setYears, y)} />
-        <FilterGroup label="Subject" values={allSubjects} selected={subjects} onToggle={(s) => toggle(subjects, setSubjects, s)} />
-      </section>
-
-      <section className="pyq__results" aria-label="Questions">
-        <div className="pyq__stats">
-          <span role="status"><strong>{list.length}</strong>{hasFilters && <span> of {all.length}</span>} questions</span>
-          <span><strong>{attempted.length}</strong> attempted</span>
-          <span><strong>{attempted.length ? Math.round((correct.length / attempted.length) * 100) : 0}%</strong> correct</span>
-          {attempted.length > 0 && (
-            <button className="link" onClick={() => setProgress((p) => {
-              const n = { ...p }; list.forEach((x) => delete n[x.id]); return n
-            })}>Reset attempts</button>
-          )}
-        </div>
-        <div className="seg seg--inline" role="group" aria-label="Question view">
-          <button className={mode === 'list' ? 'is-on' : ''} aria-pressed={mode === 'list'} onClick={() => setMode('list')}>List</button>
-          <button className={mode === 'practice' ? 'is-on' : ''} aria-pressed={mode === 'practice'} onClick={() => setMode('practice')}>Practice</button>
-        </div>
-      </section>
-
-      {!data[paper] ? <p className="empty">Loading…</p> : all.length === 0 ? (
-        <p className="empty">No {paper === 'csat' ? 'CSAT' : 'GS'} questions have been imported yet.</p>
-      ) : list.length === 0 ? <p className="empty">No questions match these filters.</p> : mode === 'list' ? (
-        <div className="qlist">
-          {list.slice(0, limit).map((x) => <QuestionCard key={x.id} q={x} passages={data[paper].passages} chosen={progress[x.id]} onAnswer={answer} />)}
-          {list.length > limit && (
-            <button className="btn more" onClick={() => setLimit((l) => l + 40)}>Show more ({list.length - limit} left)</button>
-          )}
-        </div>
-      ) : (
-        <div className="practice">
-          <QuestionCard q={list[Math.min(idx, list.length - 1)]} passages={data[paper].passages}
-            chosen={progress[list[Math.min(idx, list.length - 1)].id]} onAnswer={answer} big />
-          <div className="practice__nav">
-            <button className="btn" disabled={idx === 0} onClick={() => setIdx((i) => i - 1)}>Previous</button>
-            <span>{Math.min(idx, list.length - 1) + 1} / {list.length}</span>
-            <button className="btn btn--primary" disabled={idx >= list.length - 1} onClick={() => setIdx((i) => i + 1)}>Next</button>
+        <FilterGroup label="Subject" values={allSubjects} selected={subjects} onToggle={(subject) => {
+          toggle(subjects, setSubjects, subject)
+          changeTopic('')
+        }} />
+        {topicGroups.length > 0 && (
+          <div className="pyq__topic-filters">
+            <label>
+              Topic
+              <select value={topic} onChange={(event) => changeTopic(event.target.value)}>
+                <option value="">All topics</option>
+                {topicGroups.map((group) => (
+                  <optgroup key={group.id} label={group.label}>
+                    {group.topics.map((item) => <option key={item.id} value={item.id}>{item.label}</option>)}
+                  </optgroup>
+                ))}
+              </select>
+            </label>
+            {availableMicroTopics.length > 0 && (
+              <label>
+                Micro-topic
+                <select value={microTopic} onChange={(event) => setMicroTopic(event.target.value)}>
+                  <option value="">All micro-topics</option>
+                  {availableMicroTopics.map((item) => <option key={item.id} value={item.id}>{item.label}</option>)}
+                </select>
+              </label>
+            )}
           </div>
-        </div>
+        )}
+      </section>
+
+      {!data[paper] && <p className="empty">Loading questions…</p>}
+      {data[paper] && !all.length && <p className="empty">No questions are available for this paper.</p>}
+      {all.length > 0 && !hasSelection && <p className="empty">Select a year, subject, or topic to show questions.</p>}
+
+      {hasSelection && (
+        <section className="pyq__question-section" aria-labelledby="pyq-questions-title">
+          <h2 id="pyq-questions-title">Questions</h2>
+          <div className="search pyq__search">
+            <input type="search" aria-label="Search questions" value={q} onChange={(e) => setQ(e.target.value)}
+              placeholder="Search the selected questions…" />
+          </div>
+          <div className="pyq__results">
+            <div className="pyq__stats">
+              <span role="status"><strong>{list.length}</strong> of {all.length} questions</span>
+              <span><strong>{attempted.length}</strong> attempted</span>
+              <span><strong>{attempted.length ? Math.round((correct.length / attempted.length) * 100) : 0}%</strong> correct</span>
+              {attempted.length > 0 && (
+                <button className="link" onClick={() => setProgress((p) => {
+                  const n = { ...p }; list.forEach((x) => delete n[x.id]); return n
+                })}>Reset attempts</button>
+              )}
+            </div>
+            <div className="seg seg--inline" role="group" aria-label="Question view">
+              <button className={mode === 'list' ? 'is-on' : ''} aria-pressed={mode === 'list'} onClick={() => setMode('list')}>List</button>
+              <button className={mode === 'practice' ? 'is-on' : ''} aria-pressed={mode === 'practice'} onClick={() => setMode('practice')}>Practice</button>
+            </div>
+          </div>
+
+          {list.length === 0 ? <p className="empty">No questions match these filters.</p> : mode === 'list' ? (
+            <div className="qlist">
+              {list.slice(0, limit).map((x) => <QuestionCard key={x.id} q={x} passages={data[paper].passages} chosen={progress[x.id]} onAnswer={answer} />)}
+              {list.length > limit && (
+                <button className="btn more" onClick={() => setLimit((l) => l + 40)}>Show more ({list.length - limit} left)</button>
+              )}
+            </div>
+          ) : (
+            <div className="practice">
+              <QuestionCard q={list[Math.min(idx, list.length - 1)]} passages={data[paper].passages}
+                chosen={progress[list[Math.min(idx, list.length - 1)].id]} onAnswer={answer} big />
+              <div className="practice__nav">
+                <button className="btn" disabled={idx === 0} onClick={() => setIdx((i) => i - 1)}>Previous</button>
+                <span>{Math.min(idx, list.length - 1) + 1} / {list.length}</span>
+                <button className="btn btn--primary" disabled={idx >= list.length - 1} onClick={() => setIdx((i) => i + 1)}>Next</button>
+              </div>
+            </div>
+          )}
+        </section>
       )}
     </div>
   )
@@ -234,6 +303,7 @@ function QuestionCard({ q, passages, chosen, onAnswer, big }) {
         <span className="qcard__num">Q{q.num}</span>
         <span className="tag">{q.year}</span>
         {q.subject && <span className="tag tag--subject">{q.subject}</span>}
+        {q.parentTopic && <span className="tag tag--muted">{q.parentTopic}</span>}
         {q.topic && <span className="tag tag--muted">{q.topic}</span>}
       </header>
       {q.passage && passages?.[q.passage] && (

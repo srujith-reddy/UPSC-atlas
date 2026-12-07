@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "papers": {
     "gs": [
       {
@@ -7,74 +7,104 @@
         "label": "Agriculture",
         "topics": [
           {
-            "id": "gs/agriculture/animal-husbandry-and-fisheries",
-            "label": "Animal husbandry and fisheries",
-            "sourceTopic": "Animal husbandry and fisheries"
-          },
-          {
-            "id": "gs/agriculture/crops",
-            "label": "Crops",
-            "sourceTopic": "Crops"
-          },
-          {
-            "id": "gs/agriculture/farming-methods-and-irrigation",
-            "label": "Farming methods and irrigation",
-            "sourceTopic": "Farming methods and irrigation"
-          },
-          {
-            "id": "gs/agriculture/genetically-modified-cotton",
-            "label": "Genetically modified cotton",
-            "rules": [
+            "id": "gs/agriculture/topic/livestock-and-fisheries",
+            "label": "Livestock and fisheries",
+            "microTopics": [
               {
-                "pattern": "\\bBt cotton\\b",
+                "id": "gs/agriculture/animal-husbandry-and-fisheries",
+                "label": "Animal husbandry and fisheries",
+                "sourceTopic": "Animal husbandry and fisheries"
+              }
+            ]
+          },
+          {
+            "id": "gs/agriculture/topic/crop-production-and-seeds",
+            "label": "Crop production and seeds",
+            "microTopics": [
+              {
+                "id": "gs/agriculture/crops",
+                "label": "Crops",
+                "sourceTopic": "Crops"
+              },
+              {
+                "id": "gs/agriculture/genetically-modified-cotton",
+                "label": "Genetically modified cotton",
+                "rules": [
+                  {
+                    "pattern": "\\bBt cotton\\b",
+                    "sourceTopic": "GM crops and seeds"
+                  }
+                ]
+              },
+              {
+                "id": "gs/agriculture/gm-crops-and-seeds",
+                "label": "GM crops and seeds",
                 "sourceTopic": "GM crops and seeds"
               }
             ]
           },
           {
-            "id": "gs/agriculture/gm-crops-and-seeds",
-            "label": "GM crops and seeds",
-            "sourceTopic": "GM crops and seeds"
-          },
-          {
-            "id": "gs/agriculture/micro-irrigation",
-            "label": "Micro-irrigation",
-            "rules": [
+            "id": "gs/agriculture/topic/farming-and-irrigation",
+            "label": "Farming and irrigation",
+            "microTopics": [
               {
-                "pattern": "\\b(?:drip irrigation|micro.irrigation|sprinkler irrigation)\\b",
+                "id": "gs/agriculture/farming-methods-and-irrigation",
+                "label": "Farming methods and irrigation",
                 "sourceTopic": "Farming methods and irrigation"
+              },
+              {
+                "id": "gs/agriculture/micro-irrigation",
+                "label": "Micro-irrigation",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:drip irrigation|micro.irrigation|sprinkler irrigation)\\b",
+                    "sourceTopic": "Farming methods and irrigation"
+                  }
+                ]
               }
             ]
           },
           {
-            "id": "gs/agriculture/minimum-support-prices",
-            "label": "Minimum support prices",
-            "rules": [
+            "id": "gs/agriculture/topic/markets-and-farm-policy",
+            "label": "Markets and farm policy",
+            "microTopics": [
               {
-                "pattern": "\\b(?:minimum support prices?|MSP)\\b",
+                "id": "gs/agriculture/minimum-support-prices",
+                "label": "Minimum support prices",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:minimum support prices?|MSP)\\b",
+                    "sourceTopic": "Prices, subsidies and markets"
+                  }
+                ]
+              },
+              {
+                "id": "gs/agriculture/prices-subsidies-and-markets",
+                "label": "Prices, subsidies and markets",
                 "sourceTopic": "Prices, subsidies and markets"
               }
             ]
           },
           {
-            "id": "gs/agriculture/prices-subsidies-and-markets",
-            "label": "Prices, subsidies and markets",
-            "sourceTopic": "Prices, subsidies and markets"
-          },
-          {
-            "id": "gs/agriculture/soil-salinity-and-alkalinity",
-            "label": "Soil salinity and alkalinity",
-            "rules": [
+            "id": "gs/agriculture/topic/soil-science",
+            "label": "Soil science",
+            "microTopics": [
               {
-                "pattern": "\\b(?:salinity|saline|alkaline|sodic)\\b",
+                "id": "gs/agriculture/soil-salinity-and-alkalinity",
+                "label": "Soil salinity and alkalinity",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:salinity|saline|alkaline|sodic)\\b",
+                    "sourceTopic": "Soils"
+                  }
+                ]
+              },
+              {
+                "id": "gs/agriculture/soils",
+                "label": "Soils",
                 "sourceTopic": "Soils"
               }
             ]
-          },
-          {
-            "id": "gs/agriculture/soils",
-            "label": "Soils",
-            "sourceTopic": "Soils"
           }
         ]
       },
@@ -83,145 +113,211 @@
         "label": "Ancient History",
         "topics": [
           {
-            "id": "gs/ancient-history/ancient-foreign-travellers",
-            "label": "Ancient foreign travellers",
-            "sourceTopic": "Ancient foreign travellers"
-          },
-          {
-            "id": "gs/ancient-history/ashokan-edicts",
-            "label": "Ashokan edicts",
-            "rules": [
+            "id": "gs/ancient-history/topic/historical-sources",
+            "label": "Historical sources",
+            "microTopics": [
               {
-                "pattern": "\\b(?:Ashokan? (?:rock |pillar )?edicts?|edicts? of Ashoka)\\b"
+                "id": "gs/ancient-history/ancient-foreign-travellers",
+                "label": "Ancient foreign travellers",
+                "sourceTopic": "Ancient foreign travellers"
+              },
+              {
+                "id": "gs/ancient-history/inscriptions-and-literary-sources",
+                "label": "Inscriptions and literary sources",
+                "sourceTopic": "Inscriptions and literary sources"
               }
             ]
           },
           {
-            "id": "gs/ancient-history/buddhist-places-and-councils",
-            "label": "Buddhist places and councils",
-            "sourceTopic": "Buddhist places and councils"
-          },
-          {
-            "id": "gs/ancient-history/buddhist-teachings",
-            "label": "Buddhist teachings",
-            "sourceTopic": "Buddhist teachings"
-          },
-          {
-            "id": "gs/ancient-history/early-indian-coinage",
-            "label": "Early Indian coinage",
-            "rules": [
+            "id": "gs/ancient-history/topic/mauryan-empire-and-magadha",
+            "label": "Mauryan Empire and Magadha",
+            "microTopics": [
               {
-                "pattern": "\\b(?:kahapana|punch.marked coins)\\b"
+                "id": "gs/ancient-history/ashokan-edicts",
+                "label": "Ashokan edicts",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:Ashokan? (?:rock |pillar )?edicts?|edicts? of Ashoka)\\b"
+                  }
+                ]
+              },
+              {
+                "id": "gs/ancient-history/mahajanapadas-and-magadha",
+                "label": "Mahajanapadas and Magadha",
+                "sourceTopic": "Mahajanapadas and Magadha"
+              },
+              {
+                "id": "gs/ancient-history/mauryas-and-ashoka",
+                "label": "Mauryas and Ashoka",
+                "sourceTopic": "Mauryas and Ashoka"
               }
             ]
           },
           {
-            "id": "gs/ancient-history/early-tamil-kingdoms",
-            "label": "Early Tamil kingdoms",
-            "rules": [
+            "id": "gs/ancient-history/topic/buddhism",
+            "label": "Buddhism",
+            "microTopics": [
               {
-                "pattern": "\\b(?:Tamilakam|Senguttuvan)\\b"
+                "id": "gs/ancient-history/buddhist-places-and-councils",
+                "label": "Buddhist places and councils",
+                "sourceTopic": "Buddhist places and councils"
+              },
+              {
+                "id": "gs/ancient-history/buddhist-teachings",
+                "label": "Buddhist teachings",
+                "sourceTopic": "Buddhist teachings"
               }
             ]
           },
           {
-            "id": "gs/ancient-history/guptas",
-            "label": "Guptas",
-            "sourceTopic": "Guptas"
+            "id": "gs/ancient-history/topic/ancient-economy-and-society",
+            "label": "Ancient economy and society",
+            "microTopics": [
+              {
+                "id": "gs/ancient-history/early-indian-coinage",
+                "label": "Early Indian coinage",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:kahapana|punch.marked coins)\\b"
+                  }
+                ]
+              },
+              {
+                "id": "gs/ancient-history/trade-economy-and-society",
+                "label": "Trade, economy and society",
+                "sourceTopic": "Trade, economy and society"
+              }
+            ]
           },
           {
-            "id": "gs/ancient-history/harappan-crafts-and-trade",
-            "label": "Harappan crafts and trade",
-            "rules": [
+            "id": "gs/ancient-history/topic/early-south-india",
+            "label": "Early South India",
+            "microTopics": [
               {
-                "pattern": "\\b(?:spindle.whorls|beads|crafts|trade)\\b",
+                "id": "gs/ancient-history/early-tamil-kingdoms",
+                "label": "Early Tamil kingdoms",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:Tamilakam|Senguttuvan)\\b"
+                  }
+                ]
+              },
+              {
+                "id": "gs/ancient-history/sangam-age-and-the-early-south",
+                "label": "Sangam age and the early south",
+                "sourceTopic": "Sangam age and the early south"
+              }
+            ]
+          },
+          {
+            "id": "gs/ancient-history/topic/gupta-and-post-gupta-kingdoms",
+            "label": "Gupta and post-Gupta kingdoms",
+            "microTopics": [
+              {
+                "id": "gs/ancient-history/guptas",
+                "label": "Guptas",
+                "sourceTopic": "Guptas"
+              },
+              {
+                "id": "gs/ancient-history/harsha-and-after",
+                "label": "Harsha and after",
+                "sourceTopic": "Harsha and after"
+              }
+            ]
+          },
+          {
+            "id": "gs/ancient-history/topic/harappan-civilisation",
+            "label": "Harappan civilisation",
+            "microTopics": [
+              {
+                "id": "gs/ancient-history/harappan-crafts-and-trade",
+                "label": "Harappan crafts and trade",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:spindle.whorls|beads|crafts|trade)\\b",
+                    "sourceTopic": "Indus Valley Civilisation"
+                  }
+                ]
+              },
+              {
+                "id": "gs/ancient-history/harappan-town-planning",
+                "label": "Harappan town planning",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:drainage|citadel|street|town planning)\\b",
+                    "sourceTopic": "Indus Valley Civilisation"
+                  }
+                ]
+              },
+              {
+                "id": "gs/ancient-history/indus-valley-civilisation",
+                "label": "Indus Valley Civilisation",
                 "sourceTopic": "Indus Valley Civilisation"
               }
             ]
           },
           {
-            "id": "gs/ancient-history/harappan-town-planning",
-            "label": "Harappan town planning",
-            "rules": [
+            "id": "gs/ancient-history/topic/jainism",
+            "label": "Jainism",
+            "microTopics": [
               {
-                "pattern": "\\b(?:drainage|citadel|street|town planning)\\b",
-                "sourceTopic": "Indus Valley Civilisation"
+                "id": "gs/ancient-history/jain-classification-of-life",
+                "label": "Jain classification of life"
+              },
+              {
+                "id": "gs/ancient-history/jain-teachings",
+                "label": "Jain teachings",
+                "sourceTopic": "Jain teachings"
               }
             ]
           },
           {
-            "id": "gs/ancient-history/harsha-and-after",
-            "label": "Harsha and after",
-            "sourceTopic": "Harsha and after"
-          },
-          {
-            "id": "gs/ancient-history/indus-valley-civilisation",
-            "label": "Indus Valley Civilisation",
-            "sourceTopic": "Indus Valley Civilisation"
-          },
-          {
-            "id": "gs/ancient-history/inscriptions-and-literary-sources",
-            "label": "Inscriptions and literary sources",
-            "sourceTopic": "Inscriptions and literary sources"
-          },
-          {
-            "id": "gs/ancient-history/jain-classification-of-life",
-            "label": "Jain classification of life"
-          },
-          {
-            "id": "gs/ancient-history/jain-teachings",
-            "label": "Jain teachings",
-            "sourceTopic": "Jain teachings"
-          },
-          {
-            "id": "gs/ancient-history/mahajanapadas-and-magadha",
-            "label": "Mahajanapadas and Magadha",
-            "sourceTopic": "Mahajanapadas and Magadha"
-          },
-          {
-            "id": "gs/ancient-history/mauryas-and-ashoka",
-            "label": "Mauryas and Ashoka",
-            "sourceTopic": "Mauryas and Ashoka"
-          },
-          {
-            "id": "gs/ancient-history/other-schools-of-thought",
-            "label": "Other schools of thought",
-            "sourceTopic": "Other schools of thought"
-          },
-          {
-            "id": "gs/ancient-history/place-value-notation",
-            "label": "Place-value notation"
-          },
-          {
-            "id": "gs/ancient-history/rigvedic-agriculture-and-settlement",
-            "label": "Rigvedic agriculture and settlement"
-          },
-          {
-            "id": "gs/ancient-history/sangam-age-and-the-early-south",
-            "label": "Sangam age and the early south",
-            "sourceTopic": "Sangam age and the early south"
-          },
-          {
-            "id": "gs/ancient-history/science-in-ancient-india",
-            "label": "Science in ancient India",
-            "sourceTopic": "Science in ancient India"
-          },
-          {
-            "id": "gs/ancient-history/trade-economy-and-society",
-            "label": "Trade, economy and society",
-            "sourceTopic": "Trade, economy and society"
-          },
-          {
-            "id": "gs/ancient-history/vedic-age",
-            "label": "Vedic age",
-            "sourceTopic": "Vedic age"
-          },
-          {
-            "id": "gs/ancient-history/vedic-river-names",
-            "label": "Vedic river names",
-            "rules": [
+            "id": "gs/ancient-history/topic/indian-philosophy",
+            "label": "Indian philosophy",
+            "microTopics": [
               {
-                "pattern": "\\b(?:Vitasta|Asikni|Parushni)\\b"
+                "id": "gs/ancient-history/other-schools-of-thought",
+                "label": "Other schools of thought",
+                "sourceTopic": "Other schools of thought"
+              }
+            ]
+          },
+          {
+            "id": "gs/ancient-history/topic/science-and-mathematics",
+            "label": "Science and mathematics",
+            "microTopics": [
+              {
+                "id": "gs/ancient-history/place-value-notation",
+                "label": "Place-value notation"
+              },
+              {
+                "id": "gs/ancient-history/science-in-ancient-india",
+                "label": "Science in ancient India",
+                "sourceTopic": "Science in ancient India"
+              }
+            ]
+          },
+          {
+            "id": "gs/ancient-history/topic/vedic-society",
+            "label": "Vedic society",
+            "microTopics": [
+              {
+                "id": "gs/ancient-history/rigvedic-agriculture-and-settlement",
+                "label": "Rigvedic agriculture and settlement"
+              },
+              {
+                "id": "gs/ancient-history/vedic-age",
+                "label": "Vedic age",
+                "sourceTopic": "Vedic age"
+              },
+              {
+                "id": "gs/ancient-history/vedic-river-names",
+                "label": "Vedic river names",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:Vitasta|Asikni|Parushni)\\b"
+                  }
+                ]
               }
             ]
           }
@@ -232,148 +328,202 @@
         "label": "Art & Culture",
         "topics": [
           {
-            "id": "gs/art-culture/ajanta-and-bagh-murals",
-            "label": "Ajanta and Bagh murals",
-            "rules": [
+            "id": "gs/art-culture/topic/painting-traditions",
+            "label": "Painting traditions",
+            "microTopics": [
               {
-                "pattern": "\\b(?:Ajanta|Bagh Caves)\\b",
+                "id": "gs/art-culture/ajanta-and-bagh-murals",
+                "label": "Ajanta and Bagh murals",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:Ajanta|Bagh Caves)\\b",
+                    "sourceTopic": "Painting"
+                  }
+                ]
+              },
+              {
+                "id": "gs/art-culture/painting",
+                "label": "Painting",
                 "sourceTopic": "Painting"
               }
             ]
           },
           {
-            "id": "gs/art-culture/amaravati-stupa-and-sculpture",
-            "label": "Amaravati stupa and sculpture",
-            "rules": [
+            "id": "gs/art-culture/topic/buddhist-art",
+            "label": "Buddhist Art",
+            "microTopics": [
               {
-                "pattern": "\\bAmaravati Stupa\\b"
+                "id": "gs/art-culture/amaravati-stupa-and-sculpture",
+                "label": "Amaravati stupa and sculpture",
+                "rules": [
+                  {
+                    "pattern": "\\bAmaravati Stupa\\b"
+                  }
+                ]
+              },
+              {
+                "id": "gs/art-culture/buddhist-aniconism-and-symbols",
+                "label": "Buddhist aniconism and symbols",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:aniconic|empty seat|Buddhist iconography)\\b"
+                  }
+                ]
+              },
+              {
+                "id": "gs/art-culture/buddhist-art-and-sculpture",
+                "label": "Buddhist art and sculpture",
+                "sourceTopic": "Buddhist art and sculpture"
               }
             ]
           },
           {
-            "id": "gs/art-culture/buddhist-aniconism-and-symbols",
-            "label": "Buddhist aniconism and symbols",
-            "rules": [
+            "id": "gs/art-culture/topic/festivals-and-calendars",
+            "label": "Festivals and calendars",
+            "microTopics": [
               {
-                "pattern": "\\b(?:aniconic|empty seat|Buddhist iconography)\\b"
+                "id": "gs/art-culture/calendars-and-other-topics",
+                "label": "Calendars and other topics",
+                "sourceTopic": "Calendars and other topics"
+              },
+              {
+                "id": "gs/art-culture/festivals-and-traditions",
+                "label": "Festivals and traditions",
+                "sourceTopic": "Festivals and traditions"
               }
             ]
           },
           {
-            "id": "gs/art-culture/buddhist-art-and-sculpture",
-            "label": "Buddhist art and sculpture",
-            "sourceTopic": "Buddhist art and sculpture"
-          },
-          {
-            "id": "gs/art-culture/calendars-and-other-topics",
-            "label": "Calendars and other topics",
-            "sourceTopic": "Calendars and other topics"
-          },
-          {
-            "id": "gs/art-culture/carnatic-and-hindustani-ragas",
-            "label": "Carnatic and Hindustani ragas",
-            "rules": [
+            "id": "gs/art-culture/topic/indian-classical-music",
+            "label": "Indian classical music",
+            "microTopics": [
               {
-                "pattern": "\\bragas?\\b"
-              }
-            ]
-          },
-          {
-            "id": "gs/art-culture/cave-and-rock-cut-architecture",
-            "label": "Cave and rock-cut architecture",
-            "sourceTopic": "Cave and rock-cut architecture"
-          },
-          {
-            "id": "gs/art-culture/crafts-and-textiles",
-            "label": "Crafts and textiles",
-            "sourceTopic": "Crafts and textiles"
-          },
-          {
-            "id": "gs/art-culture/dance",
-            "label": "Dance",
-            "sourceTopic": "Dance"
-          },
-          {
-            "id": "gs/art-culture/dravida-temple-architecture",
-            "label": "Dravida temple architecture",
-            "rules": [
+                "id": "gs/art-culture/carnatic-and-hindustani-ragas",
+                "label": "Carnatic and Hindustani ragas",
+                "rules": [
+                  {
+                    "pattern": "\\bragas?\\b"
+                  }
+                ]
+              },
               {
-                "pattern": "\\bdravida(?:-style)?\\b",
-                "sourceTopic": "Temple architecture"
-              }
-            ]
-          },
-          {
-            "id": "gs/art-culture/festivals-and-traditions",
-            "label": "Festivals and traditions",
-            "sourceTopic": "Festivals and traditions"
-          },
-          {
-            "id": "gs/art-culture/hindustani-gharanas",
-            "label": "Hindustani gharanas",
-            "rules": [
+                "id": "gs/art-culture/hindustani-gharanas",
+                "label": "Hindustani gharanas",
+                "rules": [
+                  {
+                    "pattern": "\\bgharanas?\\b",
+                    "sourceTopic": "Music"
+                  }
+                ]
+              },
               {
-                "pattern": "\\bgharanas?\\b",
+                "id": "gs/art-culture/music",
+                "label": "Music",
                 "sourceTopic": "Music"
               }
             ]
           },
           {
-            "id": "gs/art-culture/indo-islamic-and-later-architecture",
-            "label": "Indo-Islamic and later architecture",
-            "sourceTopic": "Indo-Islamic and later architecture"
+            "id": "gs/art-culture/topic/architecture",
+            "label": "Architecture",
+            "microTopics": [
+              {
+                "id": "gs/art-culture/cave-and-rock-cut-architecture",
+                "label": "Cave and rock-cut architecture",
+                "sourceTopic": "Cave and rock-cut architecture"
+              },
+              {
+                "id": "gs/art-culture/dravida-temple-architecture",
+                "label": "Dravida temple architecture",
+                "rules": [
+                  {
+                    "pattern": "\\bdravida(?:-style)?\\b",
+                    "sourceTopic": "Temple architecture"
+                  }
+                ]
+              },
+              {
+                "id": "gs/art-culture/indo-islamic-and-later-architecture",
+                "label": "Indo-Islamic and later architecture",
+                "sourceTopic": "Indo-Islamic and later architecture"
+              },
+              {
+                "id": "gs/art-culture/nagara-temple-architecture",
+                "label": "Nagara temple architecture",
+                "rules": [
+                  {
+                    "pattern": "\\bnagara(?:-style)?\\b"
+                  }
+                ]
+              },
+              {
+                "id": "gs/art-culture/nagara-dravida-and-vesara-styles",
+                "label": "Nagara, Dravida and Vesara styles"
+              },
+              {
+                "id": "gs/art-culture/temple-architecture",
+                "label": "Temple architecture",
+                "sourceTopic": "Temple architecture"
+              }
+            ]
           },
           {
-            "id": "gs/art-culture/languages-and-literature",
+            "id": "gs/art-culture/topic/crafts-and-material-culture",
+            "label": "Crafts and material culture",
+            "microTopics": [
+              {
+                "id": "gs/art-culture/crafts-and-textiles",
+                "label": "Crafts and textiles",
+                "sourceTopic": "Crafts and textiles"
+              }
+            ]
+          },
+          {
+            "id": "gs/art-culture/topic/performing-and-martial-arts",
+            "label": "Performing and martial arts",
+            "microTopics": [
+              {
+                "id": "gs/art-culture/dance",
+                "label": "Dance",
+                "sourceTopic": "Dance"
+              },
+              {
+                "id": "gs/art-culture/martial-arts",
+                "label": "Martial arts",
+                "sourceTopic": "Martial arts"
+              }
+            ]
+          },
+          {
+            "id": "gs/art-culture/topic/languages-and-literature",
             "label": "Languages and literature",
-            "sourceTopic": "Languages and literature"
-          },
-          {
-            "id": "gs/art-culture/martial-arts",
-            "label": "Martial arts",
-            "sourceTopic": "Martial arts"
-          },
-          {
-            "id": "gs/art-culture/music",
-            "label": "Music",
-            "sourceTopic": "Music"
-          },
-          {
-            "id": "gs/art-culture/nagara-temple-architecture",
-            "label": "Nagara temple architecture",
-            "rules": [
+            "microTopics": [
               {
-                "pattern": "\\bnagara(?:-style)?\\b"
+                "id": "gs/art-culture/languages-and-literature",
+                "label": "Languages and literature",
+                "sourceTopic": "Languages and literature"
               }
             ]
           },
           {
-            "id": "gs/art-culture/nagara-dravida-and-vesara-styles",
-            "label": "Nagara, Dravida and Vesara styles"
-          },
-          {
-            "id": "gs/art-culture/painting",
-            "label": "Painting",
-            "sourceTopic": "Painting"
-          },
-          {
-            "id": "gs/art-culture/tai-ahom-moidams",
-            "label": "Tai-Ahom Moidams",
-            "rules": [
+            "id": "gs/art-culture/topic/world-heritage",
+            "label": "World heritage",
+            "microTopics": [
               {
-                "pattern": "\\bMoidams?\\b"
+                "id": "gs/art-culture/tai-ahom-moidams",
+                "label": "Tai-Ahom Moidams",
+                "rules": [
+                  {
+                    "pattern": "\\bMoidams?\\b"
+                  }
+                ]
+              },
+              {
+                "id": "gs/art-culture/unesco-heritage",
+                "label": "UNESCO heritage",
+                "sourceTopic": "UNESCO heritage"
               }
             ]
-          },
-          {
-            "id": "gs/art-culture/temple-architecture",
-            "label": "Temple architecture",
-            "sourceTopic": "Temple architecture"
-          },
-          {
-            "id": "gs/art-culture/unesco-heritage",
-            "label": "UNESCO heritage",
-            "sourceTopic": "UNESCO heritage"
           }
         ]
       },
@@ -382,195 +532,237 @@
         "label": "Economics",
         "topics": [
           {
-            "id": "gs/economics/bank-asset-quality-and-npas",
-            "label": "Bank asset quality and NPAs",
-            "rules": [
+            "id": "gs/economics/topic/banking-and-financial-inclusion",
+            "label": "Banking and financial inclusion",
+            "microTopics": [
               {
-                "pattern": "\\b(?:non.performing assets?|NPAs?)\\b",
+                "id": "gs/economics/bank-asset-quality-and-npas",
+                "label": "Bank asset quality and NPAs",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:non.performing assets?|NPAs?)\\b",
+                    "sourceTopic": "Banks and banking"
+                  }
+                ]
+              },
+              {
+                "id": "gs/economics/banks-and-banking",
+                "label": "Banks and banking",
                 "sourceTopic": "Banks and banking"
+              },
+              {
+                "id": "gs/economics/digital-payments-and-fintech",
+                "label": "Digital payments and fintech",
+                "sourceTopic": "Digital payments and fintech"
+              },
+              {
+                "id": "gs/economics/upi-and-digital-payments",
+                "label": "UPI and digital payments",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:UPI|Unified Payments Interface)\\b",
+                    "sourceTopic": "Digital payments and fintech"
+                  }
+                ]
               }
             ]
           },
           {
-            "id": "gs/economics/banks-and-banking",
-            "label": "Banks and banking",
-            "sourceTopic": "Banks and banking"
-          },
-          {
-            "id": "gs/economics/bonds-and-securities",
-            "label": "Bonds and securities",
-            "sourceTopic": "Bonds and securities"
-          },
-          {
-            "id": "gs/economics/budget-and-fiscal-policy",
-            "label": "Budget and fiscal policy",
-            "sourceTopic": "Budget and fiscal policy"
-          },
-          {
-            "id": "gs/economics/capital-markets",
-            "label": "Capital markets",
-            "sourceTopic": "Capital markets"
-          },
-          {
-            "id": "gs/economics/currency-depreciation-and-exchange-regimes",
-            "label": "Currency depreciation and exchange regimes",
-            "rules": [
+            "id": "gs/economics/topic/financial-markets",
+            "label": "Financial markets",
+            "microTopics": [
               {
-                "pattern": "\\b(?:depreciation|appreciation|floating exchange rate)\\b",
-                "sourceTopic": "Exchange rate"
+                "id": "gs/economics/bonds-and-securities",
+                "label": "Bonds and securities",
+                "sourceTopic": "Bonds and securities"
+              },
+              {
+                "id": "gs/economics/capital-markets",
+                "label": "Capital markets",
+                "sourceTopic": "Capital markets"
               }
             ]
           },
           {
-            "id": "gs/economics/current-and-capital-accounts",
-            "label": "Current and capital accounts",
-            "rules": [
+            "id": "gs/economics/topic/public-finance-and-taxation",
+            "label": "Public finance and taxation",
+            "microTopics": [
               {
-                "pattern": "\\b(?:current account|capital account)\\b",
-                "sourceTopic": "Trade and balance of payments"
-              }
-            ]
-          },
-          {
-            "id": "gs/economics/digital-payments-and-fintech",
-            "label": "Digital payments and fintech",
-            "sourceTopic": "Digital payments and fintech"
-          },
-          {
-            "id": "gs/economics/economic-concepts",
-            "label": "Economic concepts",
-            "sourceTopic": "Economic concepts"
-          },
-          {
-            "id": "gs/economics/economic-indices",
-            "label": "Economic indices",
-            "sourceTopic": "Economic indices"
-          },
-          {
-            "id": "gs/economics/exchange-rate",
-            "label": "Exchange rate",
-            "sourceTopic": "Exchange rate"
-          },
-          {
-            "id": "gs/economics/fiscal-deficit-and-public-borrowing",
-            "label": "Fiscal deficit and public borrowing",
-            "rules": [
-              {
-                "pattern": "\\b(?:fiscal deficit|primary deficit|revenue deficit)\\b",
+                "id": "gs/economics/budget-and-fiscal-policy",
+                "label": "Budget and fiscal policy",
                 "sourceTopic": "Budget and fiscal policy"
-              }
-            ]
-          },
-          {
-            "id": "gs/economics/foreign-investment",
-            "label": "Foreign investment",
-            "sourceTopic": "Foreign investment"
-          },
-          {
-            "id": "gs/economics/gdp-gnp-and-national-income-accounting",
-            "label": "GDP, GNP and national income accounting",
-            "rules": [
+              },
               {
-                "pattern": "\\b(?:GDP|GNP|gross domestic product|gross national product)\\b",
-                "sourceTopic": "Growth and national income"
-              }
-            ]
-          },
-          {
-            "id": "gs/economics/goods-and-services-tax",
-            "label": "Goods and Services Tax",
-            "rules": [
+                "id": "gs/economics/fiscal-deficit-and-public-borrowing",
+                "label": "Fiscal deficit and public borrowing",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:fiscal deficit|primary deficit|revenue deficit)\\b",
+                    "sourceTopic": "Budget and fiscal policy"
+                  }
+                ]
+              },
               {
-                "pattern": "\\b(?:GST|Goods and Services Tax)\\b",
+                "id": "gs/economics/goods-and-services-tax",
+                "label": "Goods and Services Tax",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:GST|Goods and Services Tax)\\b",
+                    "sourceTopic": "Taxes and GST"
+                  }
+                ]
+              },
+              {
+                "id": "gs/economics/taxes-and-gst",
+                "label": "Taxes and GST",
                 "sourceTopic": "Taxes and GST"
               }
             ]
           },
           {
-            "id": "gs/economics/growth-and-national-income",
-            "label": "Growth and national income",
-            "sourceTopic": "Growth and national income"
-          },
-          {
-            "id": "gs/economics/industry",
-            "label": "Industry",
-            "sourceTopic": "Industry"
-          },
-          {
-            "id": "gs/economics/inflation",
-            "label": "Inflation",
-            "sourceTopic": "Inflation"
-          },
-          {
-            "id": "gs/economics/infrastructure",
-            "label": "Infrastructure",
-            "sourceTopic": "Infrastructure"
-          },
-          {
-            "id": "gs/economics/monetary-policy-committee",
-            "label": "Monetary Policy Committee",
-            "rules": [
+            "id": "gs/economics/topic/external-sector",
+            "label": "External sector",
+            "microTopics": [
               {
-                "pattern": "\\bMonetary Policy Committee\\b"
+                "id": "gs/economics/currency-depreciation-and-exchange-regimes",
+                "label": "Currency depreciation and exchange regimes",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:depreciation|appreciation|floating exchange rate)\\b",
+                    "sourceTopic": "Exchange rate"
+                  }
+                ]
+              },
+              {
+                "id": "gs/economics/current-and-capital-accounts",
+                "label": "Current and capital accounts",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:current account|capital account)\\b",
+                    "sourceTopic": "Trade and balance of payments"
+                  }
+                ]
+              },
+              {
+                "id": "gs/economics/exchange-rate",
+                "label": "Exchange rate",
+                "sourceTopic": "Exchange rate"
+              },
+              {
+                "id": "gs/economics/foreign-investment",
+                "label": "Foreign investment",
+                "sourceTopic": "Foreign investment"
+              },
+              {
+                "id": "gs/economics/trade-and-balance-of-payments",
+                "label": "Trade and balance of payments",
+                "sourceTopic": "Trade and balance of payments"
               }
             ]
           },
           {
-            "id": "gs/economics/monetary-policy-instruments",
-            "label": "Monetary policy instruments",
-            "rules": [
+            "id": "gs/economics/topic/national-income-and-development",
+            "label": "National income and development",
+            "microTopics": [
               {
-                "pattern": "\\b(?:repo rate|reverse repo|open market operations?|cash reserve ratio)\\b",
-                "sourceTopic": "RBI and monetary policy"
+                "id": "gs/economics/economic-concepts",
+                "label": "Economic concepts",
+                "sourceTopic": "Economic concepts"
+              },
+              {
+                "id": "gs/economics/economic-indices",
+                "label": "Economic indices",
+                "sourceTopic": "Economic indices"
+              },
+              {
+                "id": "gs/economics/gdp-gnp-and-national-income-accounting",
+                "label": "GDP, GNP and national income accounting",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:GDP|GNP|gross domestic product|gross national product)\\b",
+                    "sourceTopic": "Growth and national income"
+                  }
+                ]
+              },
+              {
+                "id": "gs/economics/growth-and-national-income",
+                "label": "Growth and national income",
+                "sourceTopic": "Growth and national income"
+              },
+              {
+                "id": "gs/economics/poverty-and-employment",
+                "label": "Poverty and employment",
+                "sourceTopic": "Poverty and employment"
               }
             ]
           },
           {
-            "id": "gs/economics/port-logistics-and-transshipment",
-            "label": "Port logistics and transshipment",
-            "rules": [
+            "id": "gs/economics/topic/industry-and-infrastructure",
+            "label": "Industry and infrastructure",
+            "microTopics": [
               {
-                "pattern": "\\b(?:Vizhinjam|trans.shipment)\\b",
+                "id": "gs/economics/industry",
+                "label": "Industry",
+                "sourceTopic": "Industry"
+              },
+              {
+                "id": "gs/economics/infrastructure",
+                "label": "Infrastructure",
                 "sourceTopic": "Infrastructure"
+              },
+              {
+                "id": "gs/economics/port-logistics-and-transshipment",
+                "label": "Port logistics and transshipment",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:Vizhinjam|trans.shipment)\\b",
+                    "sourceTopic": "Infrastructure"
+                  }
+                ]
+              },
+              {
+                "id": "gs/economics/sagarmala-and-port-led-development",
+                "label": "Sagarmala and port-led development",
+                "rules": [
+                  {
+                    "pattern": "\\bSagarmala\\b"
+                  }
+                ]
               }
             ]
           },
           {
-            "id": "gs/economics/poverty-and-employment",
-            "label": "Poverty and employment",
-            "sourceTopic": "Poverty and employment"
-          },
-          {
-            "id": "gs/economics/rbi-and-monetary-policy",
-            "label": "RBI and monetary policy",
-            "sourceTopic": "RBI and monetary policy"
-          },
-          {
-            "id": "gs/economics/sagarmala-and-port-led-development",
-            "label": "Sagarmala and port-led development",
-            "rules": [
+            "id": "gs/economics/topic/inflation-and-monetary-policy",
+            "label": "Inflation and monetary policy",
+            "microTopics": [
               {
-                "pattern": "\\bSagarmala\\b"
-              }
-            ]
-          },
-          {
-            "id": "gs/economics/taxes-and-gst",
-            "label": "Taxes and GST",
-            "sourceTopic": "Taxes and GST"
-          },
-          {
-            "id": "gs/economics/trade-and-balance-of-payments",
-            "label": "Trade and balance of payments",
-            "sourceTopic": "Trade and balance of payments"
-          },
-          {
-            "id": "gs/economics/upi-and-digital-payments",
-            "label": "UPI and digital payments",
-            "rules": [
+                "id": "gs/economics/inflation",
+                "label": "Inflation",
+                "sourceTopic": "Inflation"
+              },
               {
-                "pattern": "\\b(?:UPI|Unified Payments Interface)\\b",
-                "sourceTopic": "Digital payments and fintech"
+                "id": "gs/economics/monetary-policy-committee",
+                "label": "Monetary Policy Committee",
+                "rules": [
+                  {
+                    "pattern": "\\bMonetary Policy Committee\\b"
+                  }
+                ]
+              },
+              {
+                "id": "gs/economics/monetary-policy-instruments",
+                "label": "Monetary policy instruments",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:repo rate|reverse repo|open market operations?|cash reserve ratio)\\b",
+                    "sourceTopic": "RBI and monetary policy"
+                  }
+                ]
+              },
+              {
+                "id": "gs/economics/rbi-and-monetary-policy",
+                "label": "RBI and monetary policy",
+                "sourceTopic": "RBI and monetary policy"
               }
             ]
           }
@@ -581,216 +773,252 @@
         "label": "Environment",
         "topics": [
           {
-            "id": "gs/environment/air-pollution",
-            "label": "Air pollution",
-            "sourceTopic": "Air pollution"
-          },
-          {
-            "id": "gs/environment/airborne-particulates",
-            "label": "Airborne particulates",
-            "rules": [
+            "id": "gs/environment/topic/pollution-and-waste",
+            "label": "Pollution and waste",
+            "microTopics": [
               {
-                "pattern": "\\b(?:PM2\\.5|PM10|particulate matter)\\b",
+                "id": "gs/environment/air-pollution",
+                "label": "Air pollution",
                 "sourceTopic": "Air pollution"
-              }
-            ]
-          },
-          {
-            "id": "gs/environment/amur-falcon-migration",
-            "label": "Amur falcon migration",
-            "rules": [
+              },
               {
-                "pattern": "\\bAmur Falcons?\\b"
-              }
-            ]
-          },
-          {
-            "id": "gs/environment/animals-and-their-features",
-            "label": "Animals and their features",
-            "sourceTopic": "Animals and their features"
-          },
-          {
-            "id": "gs/environment/biodiversity",
-            "label": "Biodiversity",
-            "sourceTopic": "Biodiversity"
-          },
-          {
-            "id": "gs/environment/biofuels-and-biofertilisers",
-            "label": "Biofuels and biofertilisers",
-            "sourceTopic": "Biofuels and biofertilisers"
-          },
-          {
-            "id": "gs/environment/carbon-markets-and-offsets",
-            "label": "Carbon markets and offsets",
-            "rules": [
+                "id": "gs/environment/airborne-particulates",
+                "label": "Airborne particulates",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:PM2\\.5|PM10|particulate matter)\\b",
+                    "sourceTopic": "Air pollution"
+                  }
+                ]
+              },
               {
-                "pattern": "\\b(?:carbon credits?|carbon markets?|carbon trading)\\b",
-                "sourceTopic": "Climate change"
-              }
-            ]
-          },
-          {
-            "id": "gs/environment/climate-change",
-            "label": "Climate change",
-            "sourceTopic": "Climate change"
-          },
-          {
-            "id": "gs/environment/climate-commitments-ndcs-and-long-term-strategies",
-            "label": "Climate commitments (NDCs and long-term strategies)",
-            "rules": [
+                "id": "gs/environment/eutrophication-and-algal-blooms",
+                "label": "Eutrophication and algal blooms",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:eutrophication|algal blooms?)\\b",
+                    "sourceTopic": "Water and soil pollution"
+                  }
+                ]
+              },
               {
-                "pattern": "\\b(?:LT.LEDS|net.zero|Nationally Determined Contributions?)\\b",
-                "sourceTopic": "Climate change"
-              }
-            ]
-          },
-          {
-            "id": "gs/environment/ecological-concepts",
-            "label": "Ecological concepts",
-            "sourceTopic": "Ecological concepts"
-          },
-          {
-            "id": "gs/environment/environmental-bodies",
-            "label": "Environmental bodies",
-            "sourceTopic": "Environmental bodies"
-          },
-          {
-            "id": "gs/environment/environmental-laws-and-policies",
-            "label": "Environmental laws and policies",
-            "sourceTopic": "Environmental laws and policies"
-          },
-          {
-            "id": "gs/environment/environmental-treaties-and-conventions",
-            "label": "Environmental treaties and conventions",
-            "sourceTopic": "Environmental treaties and conventions"
-          },
-          {
-            "id": "gs/environment/epiphytic-orchids",
-            "label": "Epiphytic orchids"
-          },
-          {
-            "id": "gs/environment/eutrophication-and-algal-blooms",
-            "label": "Eutrophication and algal blooms",
-            "rules": [
+                "id": "gs/environment/waste-and-its-disposal",
+                "label": "Waste and its disposal",
+                "sourceTopic": "Waste and its disposal"
+              },
               {
-                "pattern": "\\b(?:eutrophication|algal blooms?)\\b",
+                "id": "gs/environment/water-and-soil-pollution",
+                "label": "Water and soil pollution",
                 "sourceTopic": "Water and soil pollution"
               }
             ]
           },
           {
-            "id": "gs/environment/forests-and-vegetation",
-            "label": "Forests and vegetation",
-            "sourceTopic": "Forests and vegetation"
-          },
-          {
-            "id": "gs/environment/gibbons-and-primate-conservation",
-            "label": "Gibbons and primate conservation",
-            "rules": [
+            "id": "gs/environment/topic/biodiversity-and-conservation",
+            "label": "Biodiversity and conservation",
+            "microTopics": [
               {
-                "pattern": "\\b(?:hoolock gibbons?|lion.tailed macaques?)\\b",
+                "id": "gs/environment/amur-falcon-migration",
+                "label": "Amur falcon migration",
+                "rules": [
+                  {
+                    "pattern": "\\bAmur Falcons?\\b"
+                  }
+                ]
+              },
+              {
+                "id": "gs/environment/animals-and-their-features",
+                "label": "Animals and their features",
+                "sourceTopic": "Animals and their features"
+              },
+              {
+                "id": "gs/environment/biodiversity",
+                "label": "Biodiversity",
+                "sourceTopic": "Biodiversity"
+              },
+              {
+                "id": "gs/environment/epiphytic-orchids",
+                "label": "Epiphytic orchids"
+              },
+              {
+                "id": "gs/environment/gibbons-and-primate-conservation",
+                "label": "Gibbons and primate conservation",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:hoolock gibbons?|lion.tailed macaques?)\\b",
+                    "sourceTopic": "Threatened species and conservation"
+                  }
+                ]
+              },
+              {
+                "id": "gs/environment/invasive-alien-species",
+                "label": "Invasive alien species",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:invasive alien species|invasive species)\\b",
+                    "sourceTopic": "Invasive species"
+                  }
+                ]
+              },
+              {
+                "id": "gs/environment/invasive-species",
+                "label": "Invasive species",
+                "sourceTopic": "Invasive species"
+              },
+              {
+                "id": "gs/environment/plants-and-their-features",
+                "label": "Plants and their features",
+                "sourceTopic": "Plants and their features"
+              },
+              {
+                "id": "gs/environment/protected-areas",
+                "label": "Protected areas",
+                "sourceTopic": "Protected areas"
+              },
+              {
+                "id": "gs/environment/threatened-species-and-conservation",
+                "label": "Threatened species and conservation",
                 "sourceTopic": "Threatened species and conservation"
               }
             ]
           },
           {
-            "id": "gs/environment/invasive-alien-species",
-            "label": "Invasive alien species",
-            "rules": [
+            "id": "gs/environment/topic/climate-and-atmosphere",
+            "label": "Climate and atmosphere",
+            "microTopics": [
               {
-                "pattern": "\\b(?:invasive alien species|invasive species)\\b",
-                "sourceTopic": "Invasive species"
+                "id": "gs/environment/carbon-markets-and-offsets",
+                "label": "Carbon markets and offsets",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:carbon credits?|carbon markets?|carbon trading)\\b",
+                    "sourceTopic": "Climate change"
+                  }
+                ]
+              },
+              {
+                "id": "gs/environment/climate-change",
+                "label": "Climate change",
+                "sourceTopic": "Climate change"
+              },
+              {
+                "id": "gs/environment/climate-commitments-ndcs-and-long-term-strategies",
+                "label": "Climate commitments (NDCs and long-term strategies)",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:LT.LEDS|net.zero|Nationally Determined Contributions?)\\b",
+                    "sourceTopic": "Climate change"
+                  }
+                ]
+              },
+              {
+                "id": "gs/environment/ozone-depletion-and-the-montreal-protocol",
+                "label": "Ozone depletion and the Montreal Protocol",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:Montreal Protocol|Kigali Amendment|ozone depletion)\\b"
+                  }
+                ]
+              },
+              {
+                "id": "gs/environment/redd-and-forest-carbon",
+                "label": "REDD+ and forest carbon",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:REDD\\+|Reducing Emissions from Deforestation and Forest Degradation)"
+                  }
+                ]
               }
             ]
           },
           {
-            "id": "gs/environment/invasive-species",
-            "label": "Invasive species",
-            "sourceTopic": "Invasive species"
-          },
-          {
-            "id": "gs/environment/mangrove-ecology-and-coastal-protection",
-            "label": "Mangrove ecology and coastal protection",
-            "rules": [
+            "id": "gs/environment/topic/ecology-and-ecosystems",
+            "label": "Ecology and ecosystems",
+            "microTopics": [
               {
-                "pattern": "\\bmangroves?\\b",
+                "id": "gs/environment/ecological-concepts",
+                "label": "Ecological concepts",
+                "sourceTopic": "Ecological concepts"
+              },
+              {
+                "id": "gs/environment/forests-and-vegetation",
+                "label": "Forests and vegetation",
+                "sourceTopic": "Forests and vegetation"
+              },
+              {
+                "id": "gs/environment/mangrove-ecology-and-coastal-protection",
+                "label": "Mangrove ecology and coastal protection",
+                "rules": [
+                  {
+                    "pattern": "\\bmangroves?\\b",
+                    "sourceTopic": "Marine and wetland ecosystems"
+                  }
+                ]
+              },
+              {
+                "id": "gs/environment/marine-and-wetland-ecosystems",
+                "label": "Marine and wetland ecosystems",
                 "sourceTopic": "Marine and wetland ecosystems"
+              },
+              {
+                "id": "gs/environment/marine-corals-and-bleaching",
+                "label": "Marine corals and bleaching",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:coral reefs?|coral bleaching)\\b",
+                    "sourceTopic": "Marine and wetland ecosystems"
+                  }
+                ]
+              },
+              {
+                "id": "gs/environment/ramsar-wetlands",
+                "label": "Ramsar wetlands",
+                "rules": [
+                  {
+                    "pattern": "\\bRamsar\\b"
+                  }
+                ]
               }
             ]
           },
           {
-            "id": "gs/environment/marine-and-wetland-ecosystems",
-            "label": "Marine and wetland ecosystems",
-            "sourceTopic": "Marine and wetland ecosystems"
-          },
-          {
-            "id": "gs/environment/marine-corals-and-bleaching",
-            "label": "Marine corals and bleaching",
-            "rules": [
+            "id": "gs/environment/topic/environmental-institutions-and-law",
+            "label": "Environmental institutions and law",
+            "microTopics": [
               {
-                "pattern": "\\b(?:coral reefs?|coral bleaching)\\b",
-                "sourceTopic": "Marine and wetland ecosystems"
+                "id": "gs/environment/environmental-bodies",
+                "label": "Environmental bodies",
+                "sourceTopic": "Environmental bodies"
+              },
+              {
+                "id": "gs/environment/environmental-laws-and-policies",
+                "label": "Environmental laws and policies",
+                "sourceTopic": "Environmental laws and policies"
+              },
+              {
+                "id": "gs/environment/environmental-treaties-and-conventions",
+                "label": "Environmental treaties and conventions",
+                "sourceTopic": "Environmental treaties and conventions"
+              },
+              {
+                "id": "gs/environment/wildlife-trade-and-cites",
+                "label": "Wildlife trade and CITES",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:CITES|Convention on International Trade in Endangered Species)\\b"
+                  }
+                ]
               }
             ]
           },
           {
-            "id": "gs/environment/ozone-depletion-and-the-montreal-protocol",
-            "label": "Ozone depletion and the Montreal Protocol",
-            "rules": [
+            "id": "gs/environment/topic/bio-based-technologies",
+            "label": "Bio-based technologies",
+            "microTopics": [
               {
-                "pattern": "\\b(?:Montreal Protocol|Kigali Amendment|ozone depletion)\\b"
-              }
-            ]
-          },
-          {
-            "id": "gs/environment/plants-and-their-features",
-            "label": "Plants and their features",
-            "sourceTopic": "Plants and their features"
-          },
-          {
-            "id": "gs/environment/protected-areas",
-            "label": "Protected areas",
-            "sourceTopic": "Protected areas"
-          },
-          {
-            "id": "gs/environment/ramsar-wetlands",
-            "label": "Ramsar wetlands",
-            "rules": [
-              {
-                "pattern": "\\bRamsar\\b"
-              }
-            ]
-          },
-          {
-            "id": "gs/environment/redd-and-forest-carbon",
-            "label": "REDD+ and forest carbon",
-            "rules": [
-              {
-                "pattern": "\\b(?:REDD\\+|Reducing Emissions from Deforestation and Forest Degradation)"
-              }
-            ]
-          },
-          {
-            "id": "gs/environment/threatened-species-and-conservation",
-            "label": "Threatened species and conservation",
-            "sourceTopic": "Threatened species and conservation"
-          },
-          {
-            "id": "gs/environment/waste-and-its-disposal",
-            "label": "Waste and its disposal",
-            "sourceTopic": "Waste and its disposal"
-          },
-          {
-            "id": "gs/environment/water-and-soil-pollution",
-            "label": "Water and soil pollution",
-            "sourceTopic": "Water and soil pollution"
-          },
-          {
-            "id": "gs/environment/wildlife-trade-and-cites",
-            "label": "Wildlife trade and CITES",
-            "rules": [
-              {
-                "pattern": "\\b(?:CITES|Convention on International Trade in Endangered Species)\\b"
+                "id": "gs/environment/biofuels-and-biofertilisers",
+                "label": "Biofuels and biofertilisers",
+                "sourceTopic": "Biofuels and biofertilisers"
               }
             ]
           }
@@ -801,192 +1029,240 @@
         "label": "Geography",
         "topics": [
           {
-            "id": "gs/geography/andaman-and-nicobar-climate",
-            "label": "Andaman and Nicobar climate"
-          },
-          {
-            "id": "gs/geography/andean-volcanoes",
-            "label": "Andean volcanoes"
-          },
-          {
-            "id": "gs/geography/antecedent-drainage",
-            "label": "Antecedent drainage",
-            "rules": [
+            "id": "gs/geography/topic/atmosphere-and-climate",
+            "label": "Atmosphere and climate",
+            "microTopics": [
               {
-                "pattern": "\\bantecedent drainage\\b",
-                "sourceTopic": "Rivers and drainage"
-              }
-            ]
-          },
-          {
-            "id": "gs/geography/atmosphere",
-            "label": "Atmosphere",
-            "sourceTopic": "Atmosphere"
-          },
-          {
-            "id": "gs/geography/climatic-and-natural-regions",
-            "label": "Climatic and natural regions",
-            "sourceTopic": "Climatic and natural regions"
-          },
-          {
-            "id": "gs/geography/coriolis-force",
-            "label": "Coriolis force",
-            "rules": [
+                "id": "gs/geography/andaman-and-nicobar-climate",
+                "label": "Andaman and Nicobar climate"
+              },
               {
-                "pattern": "\\bCoriolis\\b"
-              }
-            ]
-          },
-          {
-            "id": "gs/geography/economic-and-human-geography",
-            "label": "Economic and human geography",
-            "sourceTopic": "Economic and human geography"
-          },
-          {
-            "id": "gs/geography/el-nino-and-la-nina",
-            "label": "El Niño and La Niña",
-            "rules": [
+                "id": "gs/geography/atmosphere",
+                "label": "Atmosphere",
+                "sourceTopic": "Atmosphere"
+              },
               {
-                "pattern": "\\b(?:El Ni[nñ]o|La Ni[nñ]a|ENSO)\\b",
+                "id": "gs/geography/climatic-and-natural-regions",
+                "label": "Climatic and natural regions",
+                "sourceTopic": "Climatic and natural regions"
+              },
+              {
+                "id": "gs/geography/coriolis-force",
+                "label": "Coriolis force",
+                "rules": [
+                  {
+                    "pattern": "\\bCoriolis\\b"
+                  }
+                ]
+              },
+              {
+                "id": "gs/geography/el-nino-and-la-nina",
+                "label": "El Niño and La Niña",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:El Ni[nñ]o|La Ni[nñ]a|ENSO)\\b",
+                    "sourceTopic": "Weather and climatology"
+                  }
+                ]
+              },
+              {
+                "id": "gs/geography/monsoon",
+                "label": "Monsoon",
+                "sourceTopic": "Monsoon"
+              },
+              {
+                "id": "gs/geography/polar-regions",
+                "label": "Polar regions",
+                "sourceTopic": "Polar regions"
+              },
+              {
+                "id": "gs/geography/weather-and-climatology",
+                "label": "Weather and climatology",
                 "sourceTopic": "Weather and climatology"
               }
             ]
           },
           {
-            "id": "gs/geography/india-s-physiography",
-            "label": "India's physiography",
-            "sourceTopic": "India's physiography"
-          },
-          {
-            "id": "gs/geography/indian-interstate-boundaries",
-            "label": "Indian interstate boundaries"
-          },
-          {
-            "id": "gs/geography/lake-turkana",
-            "label": "Lake Turkana",
-            "rules": [
+            "id": "gs/geography/topic/landforms-and-geomorphology",
+            "label": "Landforms and geomorphology",
+            "microTopics": [
               {
-                "pattern": "\\bLake Turkana\\b"
+                "id": "gs/geography/andean-volcanoes",
+                "label": "Andean volcanoes"
+              },
+              {
+                "id": "gs/geography/india-s-physiography",
+                "label": "India's physiography",
+                "sourceTopic": "India's physiography"
+              },
+              {
+                "id": "gs/geography/mountains-and-landforms",
+                "label": "Mountains and landforms",
+                "sourceTopic": "Mountains and landforms"
+              },
+              {
+                "id": "gs/geography/peninsular-block",
+                "label": "Peninsular Block"
+              },
+              {
+                "id": "gs/geography/rocks-and-geomorphology",
+                "label": "Rocks and geomorphology",
+                "sourceTopic": "Rocks and geomorphology"
               }
             ]
           },
           {
-            "id": "gs/geography/latitude-longitude-and-local-time",
-            "label": "Latitude, longitude and local time",
-            "rules": [
+            "id": "gs/geography/topic/rivers-and-drainage-systems",
+            "label": "Rivers and drainage systems",
+            "microTopics": [
               {
-                "pattern": "\\b(?:local time|date line|Greenwich)\\b",
-                "sourceTopic": "Latitudes, longitudes and time"
-              }
-            ]
-          },
-          {
-            "id": "gs/geography/latitudes-longitudes-and-time",
-            "label": "Latitudes, longitudes and time",
-            "sourceTopic": "Latitudes, longitudes and time"
-          },
-          {
-            "id": "gs/geography/minerals-and-energy-resources",
-            "label": "Minerals and energy resources",
-            "sourceTopic": "Minerals and energy resources"
-          },
-          {
-            "id": "gs/geography/monsoon",
-            "label": "Monsoon",
-            "sourceTopic": "Monsoon"
-          },
-          {
-            "id": "gs/geography/mountains-and-landforms",
-            "label": "Mountains and landforms",
-            "sourceTopic": "Mountains and landforms"
-          },
-          {
-            "id": "gs/geography/ocean-currents-and-upwelling",
-            "label": "Ocean currents and upwelling",
-            "rules": [
+                "id": "gs/geography/antecedent-drainage",
+                "label": "Antecedent drainage",
+                "rules": [
+                  {
+                    "pattern": "\\bantecedent drainage\\b",
+                    "sourceTopic": "Rivers and drainage"
+                  }
+                ]
+              },
               {
-                "pattern": "\\b(?:ocean currents?|upwelling)\\b",
-                "sourceTopic": "Oceanography"
-              }
-            ]
-          },
-          {
-            "id": "gs/geography/oceanography",
-            "label": "Oceanography",
-            "sourceTopic": "Oceanography"
-          },
-          {
-            "id": "gs/geography/peninsular-block",
-            "label": "Peninsular Block"
-          },
-          {
-            "id": "gs/geography/places-in-india",
-            "label": "Places in India",
-            "sourceTopic": "Places in India"
-          },
-          {
-            "id": "gs/geography/places-in-the-world",
-            "label": "Places in the world",
-            "sourceTopic": "Places in the world"
-          },
-          {
-            "id": "gs/geography/polar-regions",
-            "label": "Polar regions",
-            "sourceTopic": "Polar regions"
-          },
-          {
-            "id": "gs/geography/river-capture-and-palaeodrainage",
-            "label": "River capture and palaeodrainage",
-            "rules": [
+                "id": "gs/geography/river-capture-and-palaeodrainage",
+                "label": "River capture and palaeodrainage",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:Pleistocene period|river capture|palaeo.?drainage)\\b",
+                    "sourceTopic": "Rivers and drainage"
+                  }
+                ]
+              },
               {
-                "pattern": "\\b(?:Pleistocene period|river capture|palaeo.?drainage)\\b",
+                "id": "gs/geography/rivers-and-drainage",
+                "label": "Rivers and drainage",
                 "sourceTopic": "Rivers and drainage"
               }
             ]
           },
           {
-            "id": "gs/geography/rivers-and-drainage",
-            "label": "Rivers and drainage",
-            "sourceTopic": "Rivers and drainage"
-          },
-          {
-            "id": "gs/geography/rocks-and-geomorphology",
-            "label": "Rocks and geomorphology",
-            "sourceTopic": "Rocks and geomorphology"
-          },
-          {
-            "id": "gs/geography/strait-of-hormuz",
-            "label": "Strait of Hormuz",
-            "rules": [
+            "id": "gs/geography/topic/resources-and-human-geography",
+            "label": "Resources and human geography",
+            "microTopics": [
               {
-                "pattern": "\\bStrait of Hormuz\\b"
+                "id": "gs/geography/economic-and-human-geography",
+                "label": "Economic and human geography",
+                "sourceTopic": "Economic and human geography"
+              },
+              {
+                "id": "gs/geography/minerals-and-energy-resources",
+                "label": "Minerals and energy resources",
+                "sourceTopic": "Minerals and energy resources"
               }
             ]
           },
           {
-            "id": "gs/geography/tides",
-            "label": "Tides",
-            "rules": [
+            "id": "gs/geography/topic/regional-geography-and-mapping",
+            "label": "Regional geography and mapping",
+            "microTopics": [
               {
-                "pattern": "\\b(?:spring tides?|neap tides?|tidal force)\\b",
+                "id": "gs/geography/indian-interstate-boundaries",
+                "label": "Indian interstate boundaries"
+              },
+              {
+                "id": "gs/geography/lake-turkana",
+                "label": "Lake Turkana",
+                "rules": [
+                  {
+                    "pattern": "\\bLake Turkana\\b"
+                  }
+                ]
+              },
+              {
+                "id": "gs/geography/places-in-india",
+                "label": "Places in India",
+                "sourceTopic": "Places in India"
+              },
+              {
+                "id": "gs/geography/places-in-the-world",
+                "label": "Places in the world",
+                "sourceTopic": "Places in the world"
+              },
+              {
+                "id": "gs/geography/strait-of-hormuz",
+                "label": "Strait of Hormuz",
+                "rules": [
+                  {
+                    "pattern": "\\bStrait of Hormuz\\b"
+                  }
+                ]
+              },
+              {
+                "id": "gs/geography/world-water-bodies",
+                "label": "World water bodies",
+                "sourceTopic": "World water bodies"
+              }
+            ]
+          },
+          {
+            "id": "gs/geography/topic/earth-coordinates-and-time",
+            "label": "Earth coordinates and time",
+            "microTopics": [
+              {
+                "id": "gs/geography/latitude-longitude-and-local-time",
+                "label": "Latitude, longitude and local time",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:local time|date line|Greenwich)\\b",
+                    "sourceTopic": "Latitudes, longitudes and time"
+                  }
+                ]
+              },
+              {
+                "id": "gs/geography/latitudes-longitudes-and-time",
+                "label": "Latitudes, longitudes and time",
+                "sourceTopic": "Latitudes, longitudes and time"
+              }
+            ]
+          },
+          {
+            "id": "gs/geography/topic/oceans-and-coastal-processes",
+            "label": "Oceans and coastal processes",
+            "microTopics": [
+              {
+                "id": "gs/geography/ocean-currents-and-upwelling",
+                "label": "Ocean currents and upwelling",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:ocean currents?|upwelling)\\b",
+                    "sourceTopic": "Oceanography"
+                  }
+                ]
+              },
+              {
+                "id": "gs/geography/oceanography",
+                "label": "Oceanography",
                 "sourceTopic": "Oceanography"
+              },
+              {
+                "id": "gs/geography/tides",
+                "label": "Tides",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:spring tides?|neap tides?|tidal force)\\b",
+                    "sourceTopic": "Oceanography"
+                  }
+                ]
               }
             ]
           },
           {
-            "id": "gs/geography/universe-and-solar-system",
-            "label": "Universe and solar system",
-            "sourceTopic": "Universe and solar system"
-          },
-          {
-            "id": "gs/geography/weather-and-climatology",
-            "label": "Weather and climatology",
-            "sourceTopic": "Weather and climatology"
-          },
-          {
-            "id": "gs/geography/world-water-bodies",
-            "label": "World water bodies",
-            "sourceTopic": "World water bodies"
+            "id": "gs/geography/topic/earth-in-space",
+            "label": "Earth in space",
+            "microTopics": [
+              {
+                "id": "gs/geography/universe-and-solar-system",
+                "label": "Universe and solar system",
+                "sourceTopic": "Universe and solar system"
+              }
+            ]
           }
         ]
       },
@@ -995,90 +1271,114 @@
         "label": "Governance",
         "topics": [
           {
-            "id": "gs/governance/acts-and-policies",
-            "label": "Acts and policies",
-            "sourceTopic": "Acts and policies"
-          },
-          {
-            "id": "gs/governance/ayushman-bharat-and-pm-jay",
-            "label": "Ayushman Bharat and PM-JAY",
-            "rules": [
+            "id": "gs/governance/topic/public-institutions-and-accountability",
+            "label": "Public institutions and accountability",
+            "microTopics": [
               {
-                "pattern": "\\b(?:Ayushman Bharat|PM.JAY)\\b"
+                "id": "gs/governance/acts-and-policies",
+                "label": "Acts and policies",
+                "sourceTopic": "Acts and policies"
+              },
+              {
+                "id": "gs/governance/ethics-in-administration",
+                "label": "Ethics in administration",
+                "sourceTopic": "Ethics in administration"
+              },
+              {
+                "id": "gs/governance/government-bodies",
+                "label": "Government bodies",
+                "sourceTopic": "Government bodies"
+              },
+              {
+                "id": "gs/governance/right-to-information",
+                "label": "Right to Information",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:Right to Information Act|RTI Act)\\b"
+                  }
+                ]
               }
             ]
           },
           {
-            "id": "gs/governance/digital-and-other-programmes",
-            "label": "Digital and other programmes",
-            "sourceTopic": "Digital and other programmes"
-          },
-          {
-            "id": "gs/governance/education-and-skill-schemes",
-            "label": "Education and skill schemes",
-            "sourceTopic": "Education and skill schemes"
-          },
-          {
-            "id": "gs/governance/energy-schemes",
-            "label": "Energy schemes",
-            "sourceTopic": "Energy schemes"
-          },
-          {
-            "id": "gs/governance/ethics-in-administration",
-            "label": "Ethics in administration",
-            "sourceTopic": "Ethics in administration"
-          },
-          {
-            "id": "gs/governance/finance-and-insurance-schemes",
-            "label": "Finance and insurance schemes",
-            "sourceTopic": "Finance and insurance schemes"
-          },
-          {
-            "id": "gs/governance/government-bodies",
-            "label": "Government bodies",
-            "sourceTopic": "Government bodies"
-          },
-          {
-            "id": "gs/governance/health-schemes",
-            "label": "Health schemes",
-            "sourceTopic": "Health schemes"
-          },
-          {
-            "id": "gs/governance/mgnrega-and-rural-employment",
-            "label": "MGNREGA and rural employment",
-            "rules": [
+            "id": "gs/governance/topic/health-and-welfare-schemes",
+            "label": "Health and welfare schemes",
+            "microTopics": [
               {
-                "pattern": "\\b(?:MGNREGA|National Rural Employment Guarantee)\\b"
+                "id": "gs/governance/ayushman-bharat-and-pm-jay",
+                "label": "Ayushman Bharat and PM-JAY",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:Ayushman Bharat|PM.JAY)\\b"
+                  }
+                ]
+              },
+              {
+                "id": "gs/governance/health-schemes",
+                "label": "Health schemes",
+                "sourceTopic": "Health schemes"
+              },
+              {
+                "id": "gs/governance/welfare-schemes",
+                "label": "Welfare schemes",
+                "sourceTopic": "Welfare schemes"
               }
             ]
           },
           {
-            "id": "gs/governance/rainfed-area-development",
-            "label": "Rainfed Area Development",
-            "rules": [
+            "id": "gs/governance/topic/development-and-public-services",
+            "label": "Development and public services",
+            "microTopics": [
               {
-                "pattern": "\\bRainfed Area Development\\b"
+                "id": "gs/governance/digital-and-other-programmes",
+                "label": "Digital and other programmes",
+                "sourceTopic": "Digital and other programmes"
+              },
+              {
+                "id": "gs/governance/education-and-skill-schemes",
+                "label": "Education and skill schemes",
+                "sourceTopic": "Education and skill schemes"
+              },
+              {
+                "id": "gs/governance/energy-schemes",
+                "label": "Energy schemes",
+                "sourceTopic": "Energy schemes"
+              },
+              {
+                "id": "gs/governance/finance-and-insurance-schemes",
+                "label": "Finance and insurance schemes",
+                "sourceTopic": "Finance and insurance schemes"
               }
             ]
           },
           {
-            "id": "gs/governance/right-to-information",
-            "label": "Right to Information",
-            "rules": [
+            "id": "gs/governance/topic/rural-development-schemes",
+            "label": "Rural development schemes",
+            "microTopics": [
               {
-                "pattern": "\\b(?:Right to Information Act|RTI Act)\\b"
+                "id": "gs/governance/mgnrega-and-rural-employment",
+                "label": "MGNREGA and rural employment",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:MGNREGA|National Rural Employment Guarantee)\\b"
+                  }
+                ]
+              },
+              {
+                "id": "gs/governance/rainfed-area-development",
+                "label": "Rainfed Area Development",
+                "rules": [
+                  {
+                    "pattern": "\\bRainfed Area Development\\b"
+                  }
+                ]
+              },
+              {
+                "id": "gs/governance/rural-and-farm-schemes",
+                "label": "Rural and farm schemes",
+                "sourceTopic": "Rural and farm schemes"
               }
             ]
-          },
-          {
-            "id": "gs/governance/rural-and-farm-schemes",
-            "label": "Rural and farm schemes",
-            "sourceTopic": "Rural and farm schemes"
-          },
-          {
-            "id": "gs/governance/welfare-schemes",
-            "label": "Welfare schemes",
-            "sourceTopic": "Welfare schemes"
           }
         ]
       },
@@ -1087,86 +1387,110 @@
         "label": "International Relations",
         "topics": [
           {
-            "id": "gs/international-relations/asean-regional-cooperation",
-            "label": "ASEAN regional cooperation",
-            "rules": [
+            "id": "gs/international-relations/topic/regional-and-bilateral-relations",
+            "label": "Regional and bilateral relations",
+            "microTopics": [
               {
-                "pattern": "\\bASEAN\\b",
+                "id": "gs/international-relations/asean-regional-cooperation",
+                "label": "ASEAN regional cooperation",
+                "rules": [
+                  {
+                    "pattern": "\\bASEAN\\b",
+                    "sourceTopic": "Neighbourhood and regional groupings"
+                  }
+                ]
+              },
+              {
+                "id": "gs/international-relations/india-s-bilateral-relations",
+                "label": "India's bilateral relations",
+                "sourceTopic": "India's bilateral relations"
+              },
+              {
+                "id": "gs/international-relations/neighbourhood-and-regional-groupings",
+                "label": "Neighbourhood and regional groupings",
                 "sourceTopic": "Neighbourhood and regional groupings"
+              },
+              {
+                "id": "gs/international-relations/places-in-the-news",
+                "label": "Places in the news",
+                "sourceTopic": "Places in the news"
               }
             ]
           },
           {
-            "id": "gs/international-relations/economic-groupings-and-treaties",
-            "label": "Economic groupings and treaties",
-            "sourceTopic": "Economic groupings and treaties"
-          },
-          {
-            "id": "gs/international-relations/india-s-bilateral-relations",
-            "label": "India's bilateral relations",
-            "sourceTopic": "India's bilateral relations"
-          },
-          {
-            "id": "gs/international-relations/international-lenders",
-            "label": "International lenders",
-            "sourceTopic": "International lenders"
-          },
-          {
-            "id": "gs/international-relations/neighbourhood-and-regional-groupings",
-            "label": "Neighbourhood and regional groupings",
-            "sourceTopic": "Neighbourhood and regional groupings"
-          },
-          {
-            "id": "gs/international-relations/nuclear-non-proliferation",
-            "label": "Nuclear non-proliferation",
-            "rules": [
+            "id": "gs/international-relations/topic/international-trade-and-finance",
+            "label": "International trade and finance",
+            "microTopics": [
               {
-                "pattern": "\\b(?:Nuclear Non.Proliferation Treaty|non.proliferation treaty|NPT)\\b",
+                "id": "gs/international-relations/economic-groupings-and-treaties",
+                "label": "Economic groupings and treaties",
+                "sourceTopic": "Economic groupings and treaties"
+              },
+              {
+                "id": "gs/international-relations/international-lenders",
+                "label": "International lenders",
+                "sourceTopic": "International lenders"
+              },
+              {
+                "id": "gs/international-relations/world-trade-organization-and-trade-rules",
+                "label": "World Trade Organization and trade rules",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:WTO|World Trade Organization)\\b",
+                    "sourceTopic": "Economic groupings and treaties"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "gs/international-relations/topic/security-and-arms-control",
+            "label": "Security and arms control",
+            "microTopics": [
+              {
+                "id": "gs/international-relations/nuclear-non-proliferation",
+                "label": "Nuclear non-proliferation",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:Nuclear Non.Proliferation Treaty|non.proliferation treaty|NPT)\\b",
+                    "sourceTopic": "Security and arms control"
+                  }
+                ]
+              },
+              {
+                "id": "gs/international-relations/security-and-arms-control",
+                "label": "Security and arms control",
                 "sourceTopic": "Security and arms control"
               }
             ]
           },
           {
-            "id": "gs/international-relations/other-international-organisations",
-            "label": "Other international organisations",
-            "sourceTopic": "Other international organisations"
-          },
-          {
-            "id": "gs/international-relations/places-in-the-news",
-            "label": "Places in the news",
-            "sourceTopic": "Places in the news"
-          },
-          {
-            "id": "gs/international-relations/reports-indices-and-summits",
-            "label": "Reports, indices and summits",
-            "sourceTopic": "Reports, indices and summits"
-          },
-          {
-            "id": "gs/international-relations/security-and-arms-control",
-            "label": "Security and arms control",
-            "sourceTopic": "Security and arms control"
-          },
-          {
-            "id": "gs/international-relations/un-ocean-conference-and-fisheries",
-            "label": "UN Ocean Conference and fisheries",
-            "rules": [
+            "id": "gs/international-relations/topic/multilateral-institutions-and-summits",
+            "label": "Multilateral institutions and summits",
+            "microTopics": [
               {
-                "pattern": "\\bUnited Nations Ocean Conference\\b"
-              }
-            ]
-          },
-          {
-            "id": "gs/international-relations/united-nations-and-its-agencies",
-            "label": "United Nations and its agencies",
-            "sourceTopic": "United Nations and its agencies"
-          },
-          {
-            "id": "gs/international-relations/world-trade-organization-and-trade-rules",
-            "label": "World Trade Organization and trade rules",
-            "rules": [
+                "id": "gs/international-relations/other-international-organisations",
+                "label": "Other international organisations",
+                "sourceTopic": "Other international organisations"
+              },
               {
-                "pattern": "\\b(?:WTO|World Trade Organization)\\b",
-                "sourceTopic": "Economic groupings and treaties"
+                "id": "gs/international-relations/reports-indices-and-summits",
+                "label": "Reports, indices and summits",
+                "sourceTopic": "Reports, indices and summits"
+              },
+              {
+                "id": "gs/international-relations/un-ocean-conference-and-fisheries",
+                "label": "UN Ocean Conference and fisheries",
+                "rules": [
+                  {
+                    "pattern": "\\bUnited Nations Ocean Conference\\b"
+                  }
+                ]
+              },
+              {
+                "id": "gs/international-relations/united-nations-and-its-agencies",
+                "label": "United Nations and its agencies",
+                "sourceTopic": "United Nations and its agencies"
               }
             ]
           }
@@ -1177,66 +1501,90 @@
         "label": "Medieval History",
         "topics": [
           {
-            "id": "gs/medieval-history/bhakti-and-sufi",
-            "label": "Bhakti and Sufi",
-            "sourceTopic": "Bhakti and Sufi"
-          },
-          {
-            "id": "gs/medieval-history/cholas-and-the-south",
-            "label": "Cholas and the south",
-            "sourceTopic": "Cholas and the south"
-          },
-          {
-            "id": "gs/medieval-history/delhi-sultanate",
-            "label": "Delhi Sultanate",
-            "sourceTopic": "Delhi Sultanate"
-          },
-          {
-            "id": "gs/medieval-history/marathas-and-later-states",
-            "label": "Marathas and later states",
-            "sourceTopic": "Marathas and later states"
-          },
-          {
-            "id": "gs/medieval-history/medieval-economy-and-administration",
-            "label": "Medieval economy and administration",
-            "sourceTopic": "Medieval economy and administration"
-          },
-          {
-            "id": "gs/medieval-history/medieval-foreign-travellers",
-            "label": "Medieval foreign travellers",
-            "sourceTopic": "Medieval foreign travellers"
-          },
-          {
-            "id": "gs/medieval-history/mughal-mansabdari-and-jagirs",
-            "label": "Mughal mansabdari and jagirs",
-            "rules": [
+            "id": "gs/medieval-history/topic/religious-and-cultural-movements",
+            "label": "Religious and cultural movements",
+            "microTopics": [
               {
-                "pattern": "\\b(?:mansabdari|mansabdars?|jagirdars?)\\b"
+                "id": "gs/medieval-history/bhakti-and-sufi",
+                "label": "Bhakti and Sufi",
+                "sourceTopic": "Bhakti and Sufi"
               }
             ]
           },
           {
-            "id": "gs/medieval-history/mughals",
-            "label": "Mughals",
-            "sourceTopic": "Mughals"
-          },
-          {
-            "id": "gs/medieval-history/rajputs-and-regional-kingdoms",
-            "label": "Rajputs and regional kingdoms",
-            "sourceTopic": "Rajputs and regional kingdoms"
-          },
-          {
-            "id": "gs/medieval-history/vijayanagara-and-bahmani",
-            "label": "Vijayanagara and Bahmani",
-            "sourceTopic": "Vijayanagara and Bahmani"
-          },
-          {
-            "id": "gs/medieval-history/vijayanagara-state-and-society",
-            "label": "Vijayanagara state and society",
-            "rules": [
+            "id": "gs/medieval-history/topic/regional-kingdoms",
+            "label": "Regional kingdoms",
+            "microTopics": [
               {
-                "pattern": "\\bVijayanagara\\b",
+                "id": "gs/medieval-history/cholas-and-the-south",
+                "label": "Cholas and the south",
+                "sourceTopic": "Cholas and the south"
+              },
+              {
+                "id": "gs/medieval-history/marathas-and-later-states",
+                "label": "Marathas and later states",
+                "sourceTopic": "Marathas and later states"
+              },
+              {
+                "id": "gs/medieval-history/rajputs-and-regional-kingdoms",
+                "label": "Rajputs and regional kingdoms",
+                "sourceTopic": "Rajputs and regional kingdoms"
+              },
+              {
+                "id": "gs/medieval-history/vijayanagara-and-bahmani",
+                "label": "Vijayanagara and Bahmani",
                 "sourceTopic": "Vijayanagara and Bahmani"
+              },
+              {
+                "id": "gs/medieval-history/vijayanagara-state-and-society",
+                "label": "Vijayanagara state and society",
+                "rules": [
+                  {
+                    "pattern": "\\bVijayanagara\\b",
+                    "sourceTopic": "Vijayanagara and Bahmani"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "gs/medieval-history/topic/sultanate-and-mughal-administration",
+            "label": "Sultanate and Mughal administration",
+            "microTopics": [
+              {
+                "id": "gs/medieval-history/delhi-sultanate",
+                "label": "Delhi Sultanate",
+                "sourceTopic": "Delhi Sultanate"
+              },
+              {
+                "id": "gs/medieval-history/medieval-economy-and-administration",
+                "label": "Medieval economy and administration",
+                "sourceTopic": "Medieval economy and administration"
+              },
+              {
+                "id": "gs/medieval-history/mughal-mansabdari-and-jagirs",
+                "label": "Mughal mansabdari and jagirs",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:mansabdari|mansabdars?|jagirdars?)\\b"
+                  }
+                ]
+              },
+              {
+                "id": "gs/medieval-history/mughals",
+                "label": "Mughals",
+                "sourceTopic": "Mughals"
+              }
+            ]
+          },
+          {
+            "id": "gs/medieval-history/topic/historical-accounts",
+            "label": "Historical accounts",
+            "microTopics": [
+              {
+                "id": "gs/medieval-history/medieval-foreign-travellers",
+                "label": "Medieval foreign travellers",
+                "sourceTopic": "Medieval foreign travellers"
               }
             ]
           }
@@ -1247,24 +1595,36 @@
         "label": "Misc",
         "topics": [
           {
-            "id": "gs/misc/awards",
-            "label": "Awards",
-            "sourceTopic": "Awards"
+            "id": "gs/misc/topic/culture-and-public-figures",
+            "label": "Culture and public figures",
+            "microTopics": [
+              {
+                "id": "gs/misc/awards",
+                "label": "Awards",
+                "sourceTopic": "Awards"
+              },
+              {
+                "id": "gs/misc/books-and-authors",
+                "label": "Books and authors",
+                "sourceTopic": "Books and authors"
+              },
+              {
+                "id": "gs/misc/people-in-the-news",
+                "label": "People in the news",
+                "sourceTopic": "People in the news"
+              }
+            ]
           },
           {
-            "id": "gs/misc/books-and-authors",
-            "label": "Books and authors",
-            "sourceTopic": "Books and authors"
-          },
-          {
-            "id": "gs/misc/people-in-the-news",
-            "label": "People in the news",
-            "sourceTopic": "People in the news"
-          },
-          {
-            "id": "gs/misc/sports",
-            "label": "Sports",
-            "sourceTopic": "Sports"
+            "id": "gs/misc/topic/sports-and-games",
+            "label": "Sports and games",
+            "microTopics": [
+              {
+                "id": "gs/misc/sports",
+                "label": "Sports",
+                "sourceTopic": "Sports"
+              }
+            ]
           }
         ]
       },
@@ -1273,184 +1633,226 @@
         "label": "Modern History",
         "topics": [
           {
-            "id": "gs/modern-history/advent-of-europeans",
-            "label": "Advent of Europeans",
-            "sourceTopic": "Advent of Europeans"
-          },
-          {
-            "id": "gs/modern-history/annexation-of-awadh-and-the-taluqdars",
-            "label": "Annexation of Awadh and the taluqdars"
-          },
-          {
-            "id": "gs/modern-history/british-economic-policy-and-land-revenue",
-            "label": "British economic policy and land revenue",
-            "sourceTopic": "British economic policy and land revenue"
-          },
-          {
-            "id": "gs/modern-history/champaran-satyagraha",
-            "label": "Champaran Satyagraha",
-            "rules": [
+            "id": "gs/modern-history/topic/colonial-expansion-and-1857",
+            "label": "Colonial expansion and 1857",
+            "microTopics": [
               {
-                "pattern": "\\bChamparan\\b",
-                "sourceTopic": "Gandhi's early satyagrahas and Non-Cooperation"
+                "id": "gs/modern-history/advent-of-europeans",
+                "label": "Advent of Europeans",
+                "sourceTopic": "Advent of Europeans"
+              },
+              {
+                "id": "gs/modern-history/annexation-of-awadh-and-the-taluqdars",
+                "label": "Annexation of Awadh and the taluqdars"
+              },
+              {
+                "id": "gs/modern-history/expansion-of-british-rule",
+                "label": "Expansion of British rule",
+                "sourceTopic": "Expansion of British rule"
+              },
+              {
+                "id": "gs/modern-history/revolt-of-1857",
+                "label": "Revolt of 1857",
+                "sourceTopic": "Revolt of 1857"
               }
             ]
           },
           {
-            "id": "gs/modern-history/colonial-rupeesterling-exchange",
-            "label": "Colonial rupee–sterling exchange",
-            "rules": [
+            "id": "gs/modern-history/topic/colonial-economy-and-land-revenue",
+            "label": "Colonial economy and land revenue",
+            "microTopics": [
               {
-                "pattern": "\\b(?:Hilton.Young Commission|rupee.sterling)\\b"
+                "id": "gs/modern-history/british-economic-policy-and-land-revenue",
+                "label": "British economic policy and land revenue",
+                "sourceTopic": "British economic policy and land revenue"
+              },
+              {
+                "id": "gs/modern-history/colonial-rupeesterling-exchange",
+                "label": "Colonial rupee–sterling exchange",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:Hilton.Young Commission|rupee.sterling)\\b"
+                  }
+                ]
+              },
+              {
+                "id": "gs/modern-history/cornwallis-and-revenue-settlements",
+                "label": "Cornwallis and revenue settlements"
+              },
+              {
+                "id": "gs/modern-history/permanent-settlement-and-zamindari",
+                "label": "Permanent Settlement and zamindari",
+                "rules": [
+                  {
+                    "pattern": "\\bPermanent Settlement\\b",
+                    "sourceTopic": "British economic policy and land revenue"
+                  }
+                ]
+              },
+              {
+                "id": "gs/modern-history/ryotwari-settlement",
+                "label": "Ryotwari settlement",
+                "rules": [
+                  {
+                    "pattern": "\\bRyotwari\\b",
+                    "sourceTopic": "British economic policy and land revenue"
+                  }
+                ]
               }
             ]
           },
           {
-            "id": "gs/modern-history/constitutional-development",
-            "label": "Constitutional development",
-            "sourceTopic": "Constitutional development"
-          },
-          {
-            "id": "gs/modern-history/cornwallis-and-revenue-settlements",
-            "label": "Cornwallis and revenue settlements"
-          },
-          {
-            "id": "gs/modern-history/education-press-and-administration",
-            "label": "Education, press and administration",
-            "sourceTopic": "Education, press and administration"
-          },
-          {
-            "id": "gs/modern-history/eka-movement-and-bardoli-satyagraha",
-            "label": "Eka movement and Bardoli Satyagraha",
-            "rules": [
+            "id": "gs/modern-history/topic/constitutional-reforms",
+            "label": "Constitutional reforms",
+            "microTopics": [
               {
-                "pattern": "\\b(?:Eka Movement|Bardoli Satyagraha)\\b"
-              }
-            ]
-          },
-          {
-            "id": "gs/modern-history/expansion-of-british-rule",
-            "label": "Expansion of British rule",
-            "sourceTopic": "Expansion of British rule"
-          },
-          {
-            "id": "gs/modern-history/forward-bloc",
-            "label": "Forward Bloc",
-            "rules": [
-              {
-                "pattern": "\\bForward Bloc\\b",
-                "sourceTopic": "Other parties and organisations"
-              }
-            ]
-          },
-          {
-            "id": "gs/modern-history/freedom-movement-personalities",
-            "label": "Freedom movement personalities",
-            "sourceTopic": "Freedom movement personalities"
-          },
-          {
-            "id": "gs/modern-history/gandhi-s-early-satyagrahas-and-non-cooperation",
-            "label": "Gandhi's early satyagrahas and Non-Cooperation",
-            "sourceTopic": "Gandhi's early satyagrahas and Non-Cooperation"
-          },
-          {
-            "id": "gs/modern-history/government-of-india-act-1935",
-            "label": "Government of India Act, 1935",
-            "rules": [
-              {
-                "pattern": "\\bGovernment of India Act[ ,]+1935\\b",
+                "id": "gs/modern-history/constitutional-development",
+                "label": "Constitutional development",
                 "sourceTopic": "Constitutional development"
+              },
+              {
+                "id": "gs/modern-history/government-of-india-act-1935",
+                "label": "Government of India Act, 1935",
+                "rules": [
+                  {
+                    "pattern": "\\bGovernment of India Act[ ,]+1935\\b",
+                    "sourceTopic": "Constitutional development"
+                  }
+                ]
+              },
+              {
+                "id": "gs/modern-history/montaguchelmsford-reforms-and-the-1919-act",
+                "label": "Montagu–Chelmsford reforms and the 1919 Act",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:Montag(?:u|ue).Chelmsford|Government of India Act[ ,]+1919)\\b"
+                  }
+                ]
               }
             ]
           },
           {
-            "id": "gs/modern-history/india-after-1947",
-            "label": "India after 1947",
-            "sourceTopic": "India after 1947"
-          },
-          {
-            "id": "gs/modern-history/moderates-and-early-congress",
-            "label": "Moderates and early Congress",
-            "sourceTopic": "Moderates and early Congress"
-          },
-          {
-            "id": "gs/modern-history/montaguchelmsford-reforms-and-the-1919-act",
-            "label": "Montagu–Chelmsford reforms and the 1919 Act",
-            "rules": [
+            "id": "gs/modern-history/topic/colonial-institutions-and-social-reform",
+            "label": "Colonial institutions and social reform",
+            "microTopics": [
               {
-                "pattern": "\\b(?:Montag(?:u|ue).Chelmsford|Government of India Act[ ,]+1919)\\b"
+                "id": "gs/modern-history/education-press-and-administration",
+                "label": "Education, press and administration",
+                "sourceTopic": "Education, press and administration"
+              },
+              {
+                "id": "gs/modern-history/social-and-religious-reform",
+                "label": "Social and religious reform",
+                "sourceTopic": "Social and religious reform"
               }
             ]
           },
           {
-            "id": "gs/modern-history/other-parties-and-organisations",
-            "label": "Other parties and organisations",
-            "sourceTopic": "Other parties and organisations"
-          },
-          {
-            "id": "gs/modern-history/partition-of-bengal-and-swadeshi",
-            "label": "Partition of Bengal and Swadeshi",
-            "sourceTopic": "Partition of Bengal and Swadeshi"
-          },
-          {
-            "id": "gs/modern-history/permanent-settlement-and-zamindari",
-            "label": "Permanent Settlement and zamindari",
-            "rules": [
+            "id": "gs/modern-history/topic/peasant-and-tribal-resistance",
+            "label": "Peasant and tribal resistance",
+            "microTopics": [
               {
-                "pattern": "\\bPermanent Settlement\\b",
-                "sourceTopic": "British economic policy and land revenue"
+                "id": "gs/modern-history/eka-movement-and-bardoli-satyagraha",
+                "label": "Eka movement and Bardoli Satyagraha",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:Eka Movement|Bardoli Satyagraha)\\b"
+                  }
+                ]
+              },
+              {
+                "id": "gs/modern-history/tribal-and-peasant-movements",
+                "label": "Tribal and peasant movements",
+                "sourceTopic": "Tribal and peasant movements"
               }
             ]
           },
           {
-            "id": "gs/modern-history/quit-india-and-independence",
-            "label": "Quit India and independence",
-            "sourceTopic": "Quit India and independence"
-          },
-          {
-            "id": "gs/modern-history/revolt-of-1857",
-            "label": "Revolt of 1857",
-            "sourceTopic": "Revolt of 1857"
-          },
-          {
-            "id": "gs/modern-history/revolutionary-movement",
-            "label": "Revolutionary movement",
-            "sourceTopic": "Revolutionary movement"
-          },
-          {
-            "id": "gs/modern-history/ryotwari-settlement",
-            "label": "Ryotwari settlement",
-            "rules": [
+            "id": "gs/modern-history/topic/national-movement",
+            "label": "National movement",
+            "microTopics": [
               {
-                "pattern": "\\bRyotwari\\b",
-                "sourceTopic": "British economic policy and land revenue"
-              }
-            ]
-          },
-          {
-            "id": "gs/modern-history/simon-commission-to-civil-disobedience",
-            "label": "Simon Commission to Civil Disobedience",
-            "sourceTopic": "Simon Commission to Civil Disobedience"
-          },
-          {
-            "id": "gs/modern-history/social-and-religious-reform",
-            "label": "Social and religious reform",
-            "sourceTopic": "Social and religious reform"
-          },
-          {
-            "id": "gs/modern-history/swadeshi-and-the-partition-of-bengal",
-            "label": "Swadeshi and the Partition of Bengal",
-            "rules": [
+                "id": "gs/modern-history/champaran-satyagraha",
+                "label": "Champaran Satyagraha",
+                "rules": [
+                  {
+                    "pattern": "\\bChamparan\\b",
+                    "sourceTopic": "Gandhi's early satyagrahas and Non-Cooperation"
+                  }
+                ]
+              },
               {
-                "pattern": "\\b(?:Partition of Bengal|Swadeshi Movement)\\b",
+                "id": "gs/modern-history/forward-bloc",
+                "label": "Forward Bloc",
+                "rules": [
+                  {
+                    "pattern": "\\bForward Bloc\\b",
+                    "sourceTopic": "Other parties and organisations"
+                  }
+                ]
+              },
+              {
+                "id": "gs/modern-history/freedom-movement-personalities",
+                "label": "Freedom movement personalities",
+                "sourceTopic": "Freedom movement personalities"
+              },
+              {
+                "id": "gs/modern-history/gandhi-s-early-satyagrahas-and-non-cooperation",
+                "label": "Gandhi's early satyagrahas and Non-Cooperation",
+                "sourceTopic": "Gandhi's early satyagrahas and Non-Cooperation"
+              },
+              {
+                "id": "gs/modern-history/moderates-and-early-congress",
+                "label": "Moderates and early Congress",
+                "sourceTopic": "Moderates and early Congress"
+              },
+              {
+                "id": "gs/modern-history/other-parties-and-organisations",
+                "label": "Other parties and organisations",
+                "sourceTopic": "Other parties and organisations"
+              },
+              {
+                "id": "gs/modern-history/partition-of-bengal-and-swadeshi",
+                "label": "Partition of Bengal and Swadeshi",
                 "sourceTopic": "Partition of Bengal and Swadeshi"
+              },
+              {
+                "id": "gs/modern-history/quit-india-and-independence",
+                "label": "Quit India and independence",
+                "sourceTopic": "Quit India and independence"
+              },
+              {
+                "id": "gs/modern-history/revolutionary-movement",
+                "label": "Revolutionary movement",
+                "sourceTopic": "Revolutionary movement"
+              },
+              {
+                "id": "gs/modern-history/simon-commission-to-civil-disobedience",
+                "label": "Simon Commission to Civil Disobedience",
+                "sourceTopic": "Simon Commission to Civil Disobedience"
+              },
+              {
+                "id": "gs/modern-history/swadeshi-and-the-partition-of-bengal",
+                "label": "Swadeshi and the Partition of Bengal",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:Partition of Bengal|Swadeshi Movement)\\b",
+                    "sourceTopic": "Partition of Bengal and Swadeshi"
+                  }
+                ]
               }
             ]
           },
           {
-            "id": "gs/modern-history/tribal-and-peasant-movements",
-            "label": "Tribal and peasant movements",
-            "sourceTopic": "Tribal and peasant movements"
+            "id": "gs/modern-history/topic/post-independence-india",
+            "label": "Post-independence India",
+            "microTopics": [
+              {
+                "id": "gs/modern-history/india-after-1947",
+                "label": "India after 1947",
+                "sourceTopic": "India after 1947"
+              }
+            ]
           }
         ]
       },
@@ -1459,285 +1861,339 @@
         "label": "Polity",
         "topics": [
           {
-            "id": "gs/polity/amendments",
-            "label": "Amendments",
-            "sourceTopic": "Amendments"
-          },
-          {
-            "id": "gs/polity/anti-defection-law",
-            "label": "Anti-defection law",
-            "rules": [
+            "id": "gs/polity/topic/constitutional-foundations",
+            "label": "Constitutional foundations",
+            "microTopics": [
               {
-                "pattern": "\\b(?:anti.defection|Tenth Schedule)\\b"
+                "id": "gs/polity/amendments",
+                "label": "Amendments",
+                "sourceTopic": "Amendments"
+              },
+              {
+                "id": "gs/polity/citizenship",
+                "label": "Citizenship",
+                "sourceTopic": "Citizenship"
+              },
+              {
+                "id": "gs/polity/making-of-the-constitution-and-preamble",
+                "label": "Making of the Constitution and Preamble",
+                "sourceTopic": "Making of the Constitution and Preamble"
+              },
+              {
+                "id": "gs/polity/parts-and-schedules",
+                "label": "Parts and schedules",
+                "sourceTopic": "Parts and schedules"
+              },
+              {
+                "id": "gs/polity/political-theory-and-concepts",
+                "label": "Political theory and concepts",
+                "sourceTopic": "Political theory and concepts"
               }
             ]
           },
           {
-            "id": "gs/polity/article-13-and-laws-inconsistent-with-fundamental-rights",
-            "label": "Article 13 and laws inconsistent with fundamental rights",
-            "rules": [
+            "id": "gs/polity/topic/rights-duties-and-directive-principles",
+            "label": "Rights duties and directive principles",
+            "microTopics": [
               {
-                "pattern": "\\bArticle\\s+13\\b"
-              }
-            ]
-          },
-          {
-            "id": "gs/polity/attorney-general-and-law-officers",
-            "label": "Attorney General and law officers",
-            "sourceTopic": "Attorney General and law officers"
-          },
-          {
-            "id": "gs/polity/bills",
-            "label": "Bills",
-            "sourceTopic": "Bills"
-          },
-          {
-            "id": "gs/polity/budget-in-parliament",
-            "label": "Budget in Parliament",
-            "sourceTopic": "Budget in Parliament"
-          },
-          {
-            "id": "gs/polity/centre-state-relations",
-            "label": "Centre-state relations",
-            "sourceTopic": "Centre-state relations"
-          },
-          {
-            "id": "gs/polity/citizenship",
-            "label": "Citizenship",
-            "sourceTopic": "Citizenship"
-          },
-          {
-            "id": "gs/polity/comptroller-and-auditor-general",
-            "label": "Comptroller and Auditor General",
-            "rules": [
+                "id": "gs/polity/article-13-and-laws-inconsistent-with-fundamental-rights",
+                "label": "Article 13 and laws inconsistent with fundamental rights",
+                "rules": [
+                  {
+                    "pattern": "\\bArticle\\s+13\\b"
+                  }
+                ]
+              },
               {
-                "pattern": "\\b(?:Comptroller and Auditor.General|CAG)\\b",
-                "sourceTopic": "Constitutional bodies"
-              }
-            ]
-          },
-          {
-            "id": "gs/polity/constitutional-bodies",
-            "label": "Constitutional bodies",
-            "sourceTopic": "Constitutional bodies"
-          },
-          {
-            "id": "gs/polity/constitutional-writs",
-            "label": "Constitutional writs",
-            "rules": [
+                "id": "gs/polity/constitutional-writs",
+                "label": "Constitutional writs",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:habeas corpus|mandamus|quo warranto|certiorari)\\b"
+                  }
+                ]
+              },
               {
-                "pattern": "\\b(?:habeas corpus|mandamus|quo warranto|certiorari)\\b"
-              }
-            ]
-          },
-          {
-            "id": "gs/polity/criminal-justice-and-prisons",
-            "label": "Criminal justice and prisons",
-            "sourceTopic": "Criminal justice and prisons"
-          },
-          {
-            "id": "gs/polity/dpsp",
-            "label": "DPSP",
-            "sourceTopic": "DPSP"
-          },
-          {
-            "id": "gs/polity/elections-and-political-parties",
-            "label": "Elections and political parties",
-            "sourceTopic": "Elections and political parties"
-          },
-          {
-            "id": "gs/polity/emergency",
-            "label": "Emergency",
-            "sourceTopic": "Emergency"
-          },
-          {
-            "id": "gs/polity/equality-and-non-discrimination",
-            "label": "Equality and non-discrimination",
-            "rules": [
+                "id": "gs/polity/dpsp",
+                "label": "DPSP",
+                "sourceTopic": "DPSP"
+              },
               {
-                "pattern": "\\b(?:Article\\s+(?:14|15|16)\\b|equality before the law)\\b",
+                "id": "gs/polity/equality-and-non-discrimination",
+                "label": "Equality and non-discrimination",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:Article\\s+(?:14|15|16)\\b|equality before the law)\\b",
+                    "sourceTopic": "Fundamental rights and duties"
+                  }
+                ]
+              },
+              {
+                "id": "gs/polity/fundamental-duties",
+                "label": "Fundamental Duties",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:Fundamental Duties|Article\\s+51A)\\b",
+                    "sourceTopic": "Fundamental rights and duties"
+                  }
+                ]
+              },
+              {
+                "id": "gs/polity/fundamental-rights-and-duties",
+                "label": "Fundamental rights and duties",
                 "sourceTopic": "Fundamental rights and duties"
+              },
+              {
+                "id": "gs/polity/right-to-life-and-personal-liberty",
+                "label": "Right to life and personal liberty",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:Article\\s+21\\b|right to (?:life|personal liberty))\\b",
+                    "sourceTopic": "Fundamental rights and duties"
+                  }
+                ]
+              },
+              {
+                "id": "gs/polity/writs",
+                "label": "Writs",
+                "sourceTopic": "Writs"
               }
             ]
           },
           {
-            "id": "gs/polity/fifth-and-sixth-schedules",
-            "label": "Fifth and Sixth Schedules",
-            "sourceTopic": "Fifth and Sixth Schedules"
-          },
-          {
-            "id": "gs/polity/fifth-and-sixth-schedules-compared",
-            "label": "Fifth and Sixth Schedules compared"
-          },
-          {
-            "id": "gs/polity/fifth-schedule-and-scheduled-areas",
-            "label": "Fifth Schedule and Scheduled Areas",
-            "rules": [
+            "id": "gs/polity/topic/elections-and-representation",
+            "label": "Elections and representation",
+            "microTopics": [
               {
-                "pattern": "\\b(?:Fifth Schedule|Scheduled Areas)\\b",
-                "sourceTopic": "Fifth and Sixth Schedules"
+                "id": "gs/polity/anti-defection-law",
+                "label": "Anti-defection law",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:anti.defection|Tenth Schedule)\\b"
+                  }
+                ]
+              },
+              {
+                "id": "gs/polity/elections-and-political-parties",
+                "label": "Elections and political parties",
+                "sourceTopic": "Elections and political parties"
               }
             ]
           },
           {
-            "id": "gs/polity/finance-commission",
-            "label": "Finance Commission",
-            "rules": [
+            "id": "gs/polity/topic/parliament-and-state-legislatures",
+            "label": "Parliament and state legislatures",
+            "microTopics": [
               {
-                "pattern": "\\bFinance Commission\\b",
-                "sourceTopic": "Constitutional bodies"
-              }
-            ]
-          },
-          {
-            "id": "gs/polity/fundamental-duties",
-            "label": "Fundamental Duties",
-            "rules": [
-              {
-                "pattern": "\\b(?:Fundamental Duties|Article\\s+51A)\\b",
-                "sourceTopic": "Fundamental rights and duties"
-              }
-            ]
-          },
-          {
-            "id": "gs/polity/fundamental-rights-and-duties",
-            "label": "Fundamental rights and duties",
-            "sourceTopic": "Fundamental rights and duties"
-          },
-          {
-            "id": "gs/polity/governor-and-state-executive",
-            "label": "Governor and state executive",
-            "sourceTopic": "Governor and state executive"
-          },
-          {
-            "id": "gs/polity/houses-of-parliament",
-            "label": "Houses of Parliament",
-            "sourceTopic": "Houses of Parliament"
-          },
-          {
-            "id": "gs/polity/local-government",
-            "label": "Local government",
-            "sourceTopic": "Local government"
-          },
-          {
-            "id": "gs/polity/making-of-the-constitution-and-preamble",
-            "label": "Making of the Constitution and Preamble",
-            "sourceTopic": "Making of the Constitution and Preamble"
-          },
-          {
-            "id": "gs/polity/money-bills",
-            "label": "Money Bills",
-            "rules": [
-              {
-                "pattern": "\\bMoney Bills?\\b",
+                "id": "gs/polity/bills",
+                "label": "Bills",
                 "sourceTopic": "Bills"
+              },
+              {
+                "id": "gs/polity/budget-in-parliament",
+                "label": "Budget in Parliament",
+                "sourceTopic": "Budget in Parliament"
+              },
+              {
+                "id": "gs/polity/houses-of-parliament",
+                "label": "Houses of Parliament",
+                "sourceTopic": "Houses of Parliament"
+              },
+              {
+                "id": "gs/polity/money-bills",
+                "label": "Money Bills",
+                "rules": [
+                  {
+                    "pattern": "\\bMoney Bills?\\b",
+                    "sourceTopic": "Bills"
+                  }
+                ]
+              },
+              {
+                "id": "gs/polity/parliamentary-committees",
+                "label": "Parliamentary committees",
+                "sourceTopic": "Parliamentary committees"
+              },
+              {
+                "id": "gs/polity/parliamentary-procedure",
+                "label": "Parliamentary procedure",
+                "sourceTopic": "Parliamentary procedure"
+              },
+              {
+                "id": "gs/polity/speaker-and-chairman",
+                "label": "Speaker and Chairman",
+                "sourceTopic": "Speaker and Chairman"
+              },
+              {
+                "id": "gs/polity/state-legislature",
+                "label": "State legislature",
+                "sourceTopic": "State legislature"
               }
             ]
           },
           {
-            "id": "gs/polity/panchayati-raj",
-            "label": "Panchayati Raj",
-            "rules": [
+            "id": "gs/polity/topic/federalism-and-special-provisions",
+            "label": "Federalism and special provisions",
+            "microTopics": [
               {
-                "pattern": "\\b(?:Panchayat(?:i Raj|s)?|73rd Amendment)\\b",
-                "sourceTopic": "Local government"
-              }
-            ]
-          },
-          {
-            "id": "gs/polity/parliamentary-committees",
-            "label": "Parliamentary committees",
-            "sourceTopic": "Parliamentary committees"
-          },
-          {
-            "id": "gs/polity/parliamentary-procedure",
-            "label": "Parliamentary procedure",
-            "sourceTopic": "Parliamentary procedure"
-          },
-          {
-            "id": "gs/polity/parts-and-schedules",
-            "label": "Parts and schedules",
-            "sourceTopic": "Parts and schedules"
-          },
-          {
-            "id": "gs/polity/political-theory-and-concepts",
-            "label": "Political theory and concepts",
-            "sourceTopic": "Political theory and concepts"
-          },
-          {
-            "id": "gs/polity/president",
-            "label": "President",
-            "sourceTopic": "President"
-          },
-          {
-            "id": "gs/polity/prime-minister-and-union-executive",
-            "label": "Prime Minister and Union executive",
-            "sourceTopic": "Prime Minister and Union executive"
-          },
-          {
-            "id": "gs/polity/reorganisation-of-states",
-            "label": "Reorganisation of states",
-            "sourceTopic": "Reorganisation of states"
-          },
-          {
-            "id": "gs/polity/right-to-life-and-personal-liberty",
-            "label": "Right to life and personal liberty",
-            "rules": [
+                "id": "gs/polity/centre-state-relations",
+                "label": "Centre-state relations",
+                "sourceTopic": "Centre-state relations"
+              },
               {
-                "pattern": "\\b(?:Article\\s+21\\b|right to (?:life|personal liberty))\\b",
-                "sourceTopic": "Fundamental rights and duties"
-              }
-            ]
-          },
-          {
-            "id": "gs/polity/sixth-schedule-and-autonomous-councils",
-            "label": "Sixth Schedule and autonomous councils",
-            "rules": [
+                "id": "gs/polity/emergency",
+                "label": "Emergency",
+                "sourceTopic": "Emergency"
+              },
               {
-                "pattern": "\\b(?:Sixth Schedule|autonomous district councils?)\\b",
+                "id": "gs/polity/fifth-and-sixth-schedules",
+                "label": "Fifth and Sixth Schedules",
                 "sourceTopic": "Fifth and Sixth Schedules"
-              }
-            ]
-          },
-          {
-            "id": "gs/polity/speaker-and-chairman",
-            "label": "Speaker and Chairman",
-            "sourceTopic": "Speaker and Chairman"
-          },
-          {
-            "id": "gs/polity/state-legislature",
-            "label": "State legislature",
-            "sourceTopic": "State legislature"
-          },
-          {
-            "id": "gs/polity/statutory-and-other-bodies",
-            "label": "Statutory and other bodies",
-            "sourceTopic": "Statutory and other bodies"
-          },
-          {
-            "id": "gs/polity/supreme-court-and-high-courts",
-            "label": "Supreme Court and High Courts",
-            "sourceTopic": "Supreme Court and High Courts"
-          },
-          {
-            "id": "gs/polity/tribunals-and-dispute-resolution",
-            "label": "Tribunals and dispute resolution",
-            "sourceTopic": "Tribunals and dispute resolution"
-          },
-          {
-            "id": "gs/polity/urban-local-bodies",
-            "label": "Urban local bodies",
-            "rules": [
+              },
               {
-                "pattern": "\\b(?:municipalit(?:y|ies)|74th Amendment)\\b",
-                "sourceTopic": "Local government"
+                "id": "gs/polity/fifth-and-sixth-schedules-compared",
+                "label": "Fifth and Sixth Schedules compared"
+              },
+              {
+                "id": "gs/polity/fifth-schedule-and-scheduled-areas",
+                "label": "Fifth Schedule and Scheduled Areas",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:Fifth Schedule|Scheduled Areas)\\b",
+                    "sourceTopic": "Fifth and Sixth Schedules"
+                  }
+                ]
+              },
+              {
+                "id": "gs/polity/reorganisation-of-states",
+                "label": "Reorganisation of states",
+                "sourceTopic": "Reorganisation of states"
+              },
+              {
+                "id": "gs/polity/sixth-schedule-and-autonomous-councils",
+                "label": "Sixth Schedule and autonomous councils",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:Sixth Schedule|autonomous district councils?)\\b",
+                    "sourceTopic": "Fifth and Sixth Schedules"
+                  }
+                ]
               }
             ]
           },
           {
-            "id": "gs/polity/writs",
-            "label": "Writs",
-            "sourceTopic": "Writs"
+            "id": "gs/polity/topic/constitutional-and-statutory-bodies",
+            "label": "Constitutional and statutory bodies",
+            "microTopics": [
+              {
+                "id": "gs/polity/comptroller-and-auditor-general",
+                "label": "Comptroller and Auditor General",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:Comptroller and Auditor.General|CAG)\\b",
+                    "sourceTopic": "Constitutional bodies"
+                  }
+                ]
+              },
+              {
+                "id": "gs/polity/constitutional-bodies",
+                "label": "Constitutional bodies",
+                "sourceTopic": "Constitutional bodies"
+              },
+              {
+                "id": "gs/polity/finance-commission",
+                "label": "Finance Commission",
+                "rules": [
+                  {
+                    "pattern": "\\bFinance Commission\\b",
+                    "sourceTopic": "Constitutional bodies"
+                  }
+                ]
+              },
+              {
+                "id": "gs/polity/statutory-and-other-bodies",
+                "label": "Statutory and other bodies",
+                "sourceTopic": "Statutory and other bodies"
+              }
+            ]
+          },
+          {
+            "id": "gs/polity/topic/judiciary-and-justice-system",
+            "label": "Judiciary and justice system",
+            "microTopics": [
+              {
+                "id": "gs/polity/attorney-general-and-law-officers",
+                "label": "Attorney General and law officers",
+                "sourceTopic": "Attorney General and law officers"
+              },
+              {
+                "id": "gs/polity/criminal-justice-and-prisons",
+                "label": "Criminal justice and prisons",
+                "sourceTopic": "Criminal justice and prisons"
+              },
+              {
+                "id": "gs/polity/supreme-court-and-high-courts",
+                "label": "Supreme Court and High Courts",
+                "sourceTopic": "Supreme Court and High Courts"
+              },
+              {
+                "id": "gs/polity/tribunals-and-dispute-resolution",
+                "label": "Tribunals and dispute resolution",
+                "sourceTopic": "Tribunals and dispute resolution"
+              }
+            ]
+          },
+          {
+            "id": "gs/polity/topic/union-and-state-executives",
+            "label": "Union and state executives",
+            "microTopics": [
+              {
+                "id": "gs/polity/governor-and-state-executive",
+                "label": "Governor and state executive",
+                "sourceTopic": "Governor and state executive"
+              },
+              {
+                "id": "gs/polity/president",
+                "label": "President",
+                "sourceTopic": "President"
+              },
+              {
+                "id": "gs/polity/prime-minister-and-union-executive",
+                "label": "Prime Minister and Union executive",
+                "sourceTopic": "Prime Minister and Union executive"
+              }
+            ]
+          },
+          {
+            "id": "gs/polity/topic/local-self-government",
+            "label": "Local self-government",
+            "microTopics": [
+              {
+                "id": "gs/polity/local-government",
+                "label": "Local government",
+                "sourceTopic": "Local government"
+              },
+              {
+                "id": "gs/polity/panchayati-raj",
+                "label": "Panchayati Raj",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:Panchayat(?:i Raj|s)?|73rd Amendment)\\b",
+                    "sourceTopic": "Local government"
+                  }
+                ]
+              },
+              {
+                "id": "gs/polity/urban-local-bodies",
+                "label": "Urban local bodies",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:municipalit(?:y|ies)|74th Amendment)\\b",
+                    "sourceTopic": "Local government"
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -1746,223 +2202,271 @@
         "label": "Science & Tech",
         "topics": [
           {
-            "id": "gs/science-tech/aircraft-radar-signatures",
-            "label": "Aircraft radar signatures"
-          },
-          {
-            "id": "gs/science-tech/astronomy",
-            "label": "Astronomy",
-            "sourceTopic": "Astronomy"
-          },
-          {
-            "id": "gs/science-tech/blockchain-and-distributed-ledgers",
-            "label": "Blockchain and distributed ledgers",
-            "rules": [
+            "id": "gs/science-tech/topic/aviation-and-defence-technology",
+            "label": "Aviation and defence technology",
+            "microTopics": [
               {
-                "pattern": "\\b(?:blockchain|distributed ledger)\\b",
-                "sourceTopic": "Computing and IT"
+                "id": "gs/science-tech/aircraft-radar-signatures",
+                "label": "Aircraft radar signatures"
+              },
+              {
+                "id": "gs/science-tech/defence",
+                "label": "Defence",
+                "sourceTopic": "Defence"
+              },
+              {
+                "id": "gs/science-tech/drone-swarm-technology",
+                "label": "Drone swarm technology"
+              },
+              {
+                "id": "gs/science-tech/flight-data-and-cockpit-voice-recorders",
+                "label": "Flight data and cockpit voice recorders"
               }
             ]
           },
           {
-            "id": "gs/science-tech/cells-and-microorganisms",
-            "label": "Cells and microorganisms",
-            "sourceTopic": "Cells and microorganisms"
-          },
-          {
-            "id": "gs/science-tech/chemistry-and-materials",
-            "label": "Chemistry and materials",
-            "sourceTopic": "Chemistry and materials"
-          },
-          {
-            "id": "gs/science-tech/communication-tech",
-            "label": "Communication tech",
-            "sourceTopic": "Communication tech"
-          },
-          {
-            "id": "gs/science-tech/computing-and-it",
-            "label": "Computing and IT",
-            "sourceTopic": "Computing and IT"
-          },
-          {
-            "id": "gs/science-tech/crispr-and-gene-editing",
-            "label": "CRISPR and gene editing",
-            "rules": [
+            "id": "gs/science-tech/topic/space-science-and-technology",
+            "label": "Space science and technology",
+            "microTopics": [
               {
-                "pattern": "\\b(?:CRISPR|gene editing|genome editing)\\b",
-                "sourceTopic": "Genetics and biotechnology"
-              }
-            ]
-          },
-          {
-            "id": "gs/science-tech/deep-ocean-mission",
-            "label": "Deep Ocean Mission",
-            "rules": [
+                "id": "gs/science-tech/astronomy",
+                "label": "Astronomy",
+                "sourceTopic": "Astronomy"
+              },
               {
-                "pattern": "\\bDeep Ocean Mission\\b"
-              }
-            ]
-          },
-          {
-            "id": "gs/science-tech/defence",
-            "label": "Defence",
-            "sourceTopic": "Defence"
-          },
-          {
-            "id": "gs/science-tech/diseases",
-            "label": "Diseases",
-            "sourceTopic": "Diseases"
-          },
-          {
-            "id": "gs/science-tech/dna-and-rna-technologies",
-            "label": "DNA and RNA technologies",
-            "rules": [
-              {
-                "pattern": "\\b(?:DNA|RNA)\\b",
-                "sourceTopic": "Genetics and biotechnology"
-              }
-            ]
-          },
-          {
-            "id": "gs/science-tech/drone-swarm-technology",
-            "label": "Drone swarm technology"
-          },
-          {
-            "id": "gs/science-tech/electric-vehicles-and-batteries",
-            "label": "Electric vehicles and batteries",
-            "sourceTopic": "Electric vehicles and batteries"
-          },
-          {
-            "id": "gs/science-tech/flight-data-and-cockpit-voice-recorders",
-            "label": "Flight data and cockpit voice recorders"
-          },
-          {
-            "id": "gs/science-tech/genetics-and-biotechnology",
-            "label": "Genetics and biotechnology",
-            "sourceTopic": "Genetics and biotechnology"
-          },
-          {
-            "id": "gs/science-tech/genomeindia-population-genomics",
-            "label": "GenomeIndia population genomics",
-            "rules": [
-              {
-                "pattern": "\\bGenomeIndia\\b"
-              }
-            ]
-          },
-          {
-            "id": "gs/science-tech/green-hydrogen-production",
-            "label": "Green hydrogen production",
-            "rules": [
-              {
-                "pattern": "\\bgreen hydrogen\\b"
-              }
-            ]
-          },
-          {
-            "id": "gs/science-tech/india-s-space-programme",
-            "label": "India's space programme",
-            "sourceTopic": "India's space programme"
-          },
-          {
-            "id": "gs/science-tech/lagrange-points",
-            "label": "Lagrange points",
-            "rules": [
-              {
-                "pattern": "\\bLagrange points?\\b"
-              }
-            ]
-          },
-          {
-            "id": "gs/science-tech/large-language-models",
-            "label": "Large language models",
-            "rules": [
-              {
-                "pattern": "\\bLarge Language Models?\\b"
-              }
-            ]
-          },
-          {
-            "id": "gs/science-tech/lithium-ion-batteries",
-            "label": "Lithium-ion batteries",
-            "rules": [
-              {
-                "pattern": "\\blithium.ion\\b",
-                "sourceTopic": "Electric vehicles and batteries"
-              }
-            ]
-          },
-          {
-            "id": "gs/science-tech/national-quantum-mission",
-            "label": "National Quantum Mission",
-            "rules": [
-              {
-                "pattern": "\\bNational Quantum Mission\\b"
-              }
-            ]
-          },
-          {
-            "id": "gs/science-tech/new-technologies",
-            "label": "New technologies",
-            "sourceTopic": "New technologies"
-          },
-          {
-            "id": "gs/science-tech/nuclear-energy",
-            "label": "Nuclear energy",
-            "sourceTopic": "Nuclear energy"
-          },
-          {
-            "id": "gs/science-tech/other-space-missions",
-            "label": "Other space missions",
-            "sourceTopic": "Other space missions"
-          },
-          {
-            "id": "gs/science-tech/physics",
-            "label": "Physics",
-            "sourceTopic": "Physics"
-          },
-          {
-            "id": "gs/science-tech/private-participation-in-indias-space-sector",
-            "label": "Private participation in India’s space sector"
-          },
-          {
-            "id": "gs/science-tech/quantum-computing-and-communication",
-            "label": "Quantum computing and communication",
-            "rules": [
-              {
-                "pattern": "\\bquantum (?:computing|communication|cryptography|entanglement)\\b"
-              }
-            ]
-          },
-          {
-            "id": "gs/science-tech/renewable-energy",
-            "label": "Renewable energy",
-            "sourceTopic": "Renewable energy"
-          },
-          {
-            "id": "gs/science-tech/satellite-orbits",
-            "label": "Satellite orbits",
-            "rules": [
-              {
-                "pattern": "\\b(?:geostationary|geosynchronous|polar orbit|low earth orbit)\\b",
+                "id": "gs/science-tech/india-s-space-programme",
+                "label": "India's space programme",
                 "sourceTopic": "India's space programme"
-              }
-            ]
-          },
-          {
-            "id": "gs/science-tech/solar-photovoltaic-systems",
-            "label": "Solar photovoltaic systems",
-            "rules": [
+              },
               {
-                "pattern": "\\b(?:photovoltaic|solar cells?)\\b",
-                "sourceTopic": "Renewable energy"
+                "id": "gs/science-tech/lagrange-points",
+                "label": "Lagrange points",
+                "rules": [
+                  {
+                    "pattern": "\\bLagrange points?\\b"
+                  }
+                ]
+              },
+              {
+                "id": "gs/science-tech/other-space-missions",
+                "label": "Other space missions",
+                "sourceTopic": "Other space missions"
+              },
+              {
+                "id": "gs/science-tech/private-participation-in-indias-space-sector",
+                "label": "Private participation in India’s space sector"
+              },
+              {
+                "id": "gs/science-tech/satellite-orbits",
+                "label": "Satellite orbits",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:geostationary|geosynchronous|polar orbit|low earth orbit)\\b",
+                    "sourceTopic": "India's space programme"
+                  }
+                ]
               }
             ]
           },
           {
-            "id": "gs/science-tech/vaccines-and-medicine",
-            "label": "Vaccines and medicine",
-            "sourceTopic": "Vaccines and medicine"
+            "id": "gs/science-tech/topic/computing-and-communications",
+            "label": "Computing and communications",
+            "microTopics": [
+              {
+                "id": "gs/science-tech/blockchain-and-distributed-ledgers",
+                "label": "Blockchain and distributed ledgers",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:blockchain|distributed ledger)\\b",
+                    "sourceTopic": "Computing and IT"
+                  }
+                ]
+              },
+              {
+                "id": "gs/science-tech/communication-tech",
+                "label": "Communication tech",
+                "sourceTopic": "Communication tech"
+              },
+              {
+                "id": "gs/science-tech/computing-and-it",
+                "label": "Computing and IT",
+                "sourceTopic": "Computing and IT"
+              },
+              {
+                "id": "gs/science-tech/large-language-models",
+                "label": "Large language models",
+                "rules": [
+                  {
+                    "pattern": "\\bLarge Language Models?\\b"
+                  }
+                ]
+              },
+              {
+                "id": "gs/science-tech/national-quantum-mission",
+                "label": "National Quantum Mission",
+                "rules": [
+                  {
+                    "pattern": "\\bNational Quantum Mission\\b"
+                  }
+                ]
+              },
+              {
+                "id": "gs/science-tech/new-technologies",
+                "label": "New technologies",
+                "sourceTopic": "New technologies"
+              },
+              {
+                "id": "gs/science-tech/quantum-computing-and-communication",
+                "label": "Quantum computing and communication",
+                "rules": [
+                  {
+                    "pattern": "\\bquantum (?:computing|communication|cryptography|entanglement)\\b"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "gs/science-tech/topic/biology-and-biotechnology",
+            "label": "Biology and biotechnology",
+            "microTopics": [
+              {
+                "id": "gs/science-tech/cells-and-microorganisms",
+                "label": "Cells and microorganisms",
+                "sourceTopic": "Cells and microorganisms"
+              },
+              {
+                "id": "gs/science-tech/crispr-and-gene-editing",
+                "label": "CRISPR and gene editing",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:CRISPR|gene editing|genome editing)\\b",
+                    "sourceTopic": "Genetics and biotechnology"
+                  }
+                ]
+              },
+              {
+                "id": "gs/science-tech/dna-and-rna-technologies",
+                "label": "DNA and RNA technologies",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:DNA|RNA)\\b",
+                    "sourceTopic": "Genetics and biotechnology"
+                  }
+                ]
+              },
+              {
+                "id": "gs/science-tech/genetics-and-biotechnology",
+                "label": "Genetics and biotechnology",
+                "sourceTopic": "Genetics and biotechnology"
+              },
+              {
+                "id": "gs/science-tech/genomeindia-population-genomics",
+                "label": "GenomeIndia population genomics",
+                "rules": [
+                  {
+                    "pattern": "\\bGenomeIndia\\b"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "gs/science-tech/topic/physics-chemistry-and-materials",
+            "label": "Physics chemistry and materials",
+            "microTopics": [
+              {
+                "id": "gs/science-tech/chemistry-and-materials",
+                "label": "Chemistry and materials",
+                "sourceTopic": "Chemistry and materials"
+              },
+              {
+                "id": "gs/science-tech/physics",
+                "label": "Physics",
+                "sourceTopic": "Physics"
+              }
+            ]
+          },
+          {
+            "id": "gs/science-tech/topic/ocean-technology",
+            "label": "Ocean technology",
+            "microTopics": [
+              {
+                "id": "gs/science-tech/deep-ocean-mission",
+                "label": "Deep Ocean Mission",
+                "rules": [
+                  {
+                    "pattern": "\\bDeep Ocean Mission\\b"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "gs/science-tech/topic/health-and-medicine",
+            "label": "Health and medicine",
+            "microTopics": [
+              {
+                "id": "gs/science-tech/diseases",
+                "label": "Diseases",
+                "sourceTopic": "Diseases"
+              },
+              {
+                "id": "gs/science-tech/vaccines-and-medicine",
+                "label": "Vaccines and medicine",
+                "sourceTopic": "Vaccines and medicine"
+              }
+            ]
+          },
+          {
+            "id": "gs/science-tech/topic/energy-and-storage",
+            "label": "Energy and storage",
+            "microTopics": [
+              {
+                "id": "gs/science-tech/electric-vehicles-and-batteries",
+                "label": "Electric vehicles and batteries",
+                "sourceTopic": "Electric vehicles and batteries"
+              },
+              {
+                "id": "gs/science-tech/green-hydrogen-production",
+                "label": "Green hydrogen production",
+                "rules": [
+                  {
+                    "pattern": "\\bgreen hydrogen\\b"
+                  }
+                ]
+              },
+              {
+                "id": "gs/science-tech/lithium-ion-batteries",
+                "label": "Lithium-ion batteries",
+                "rules": [
+                  {
+                    "pattern": "\\blithium.ion\\b",
+                    "sourceTopic": "Electric vehicles and batteries"
+                  }
+                ]
+              },
+              {
+                "id": "gs/science-tech/nuclear-energy",
+                "label": "Nuclear energy",
+                "sourceTopic": "Nuclear energy"
+              },
+              {
+                "id": "gs/science-tech/renewable-energy",
+                "label": "Renewable energy",
+                "sourceTopic": "Renewable energy"
+              },
+              {
+                "id": "gs/science-tech/solar-photovoltaic-systems",
+                "label": "Solar photovoltaic systems",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:photovoltaic|solar cells?)\\b",
+                    "sourceTopic": "Renewable energy"
+                  }
+                ]
+              }
+            ]
           }
         ]
       }
@@ -1973,66 +2477,84 @@
         "label": "Arithmetic",
         "topics": [
           {
-            "id": "csat/arithmetic/ages",
-            "label": "Ages",
-            "sourceTopic": "Ages"
-          },
-          {
-            "id": "csat/arithmetic/averages",
-            "label": "Averages",
-            "sourceTopic": "Averages"
-          },
-          {
-            "id": "csat/arithmetic/discount-and-marked-price",
-            "label": "Discount and marked price",
-            "rules": [
+            "id": "csat/arithmetic/topic/ratios-and-applied-averages",
+            "label": "Ratios and applied averages",
+            "microTopics": [
               {
-                "pattern": "\\b(?:marked price|discount)\\b",
-                "sourceTopic": "Profit and Loss"
+                "id": "csat/arithmetic/ages",
+                "label": "Ages",
+                "sourceTopic": "Ages"
+              },
+              {
+                "id": "csat/arithmetic/averages",
+                "label": "Averages",
+                "sourceTopic": "Averages"
+              },
+              {
+                "id": "csat/arithmetic/mixtures",
+                "label": "Mixtures",
+                "sourceTopic": "Mixtures"
+              },
+              {
+                "id": "csat/arithmetic/ratio-and-proportion",
+                "label": "Ratio and Proportion",
+                "sourceTopic": "Ratio and Proportion"
               }
             ]
           },
           {
-            "id": "csat/arithmetic/interest",
-            "label": "Interest",
-            "sourceTopic": "Interest"
-          },
-          {
-            "id": "csat/arithmetic/mixtures",
-            "label": "Mixtures",
-            "sourceTopic": "Mixtures"
-          },
-          {
-            "id": "csat/arithmetic/percentages",
-            "label": "Percentages",
-            "sourceTopic": "Percentages"
-          },
-          {
-            "id": "csat/arithmetic/profit-and-loss",
-            "label": "Profit and Loss",
-            "sourceTopic": "Profit and Loss"
-          },
-          {
-            "id": "csat/arithmetic/ratio-and-proportion",
-            "label": "Ratio and Proportion",
-            "sourceTopic": "Ratio and Proportion"
-          },
-          {
-            "id": "csat/arithmetic/simple-and-compound-interest",
-            "label": "Simple and compound interest",
-            "rules": [
+            "id": "csat/arithmetic/topic/percentages-and-change",
+            "label": "Percentages and change",
+            "microTopics": [
               {
-                "pattern": "\\b(?:simple interest|compound interest|compounded annually)\\b"
-              }
-            ]
-          },
-          {
-            "id": "csat/arithmetic/successive-percentage-changes",
-            "label": "Successive percentage changes",
-            "rules": [
-              {
-                "pattern": "\\b(?:increased|decreased|reduced)\\b.{0,70}\\b(?:then|again|successively)\\b.{0,35}\\b(?:increased|decreased|reduced)\\b",
+                "id": "csat/arithmetic/percentages",
+                "label": "Percentages",
                 "sourceTopic": "Percentages"
+              },
+              {
+                "id": "csat/arithmetic/successive-percentage-changes",
+                "label": "Successive percentage changes",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:increased|decreased|reduced)\\b.{0,70}\\b(?:then|again|successively)\\b.{0,35}\\b(?:increased|decreased|reduced)\\b",
+                    "sourceTopic": "Percentages"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "csat/arithmetic/topic/commercial-arithmetic",
+            "label": "Commercial arithmetic",
+            "microTopics": [
+              {
+                "id": "csat/arithmetic/discount-and-marked-price",
+                "label": "Discount and marked price",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:marked price|discount)\\b",
+                    "sourceTopic": "Profit and Loss"
+                  }
+                ]
+              },
+              {
+                "id": "csat/arithmetic/interest",
+                "label": "Interest",
+                "sourceTopic": "Interest"
+              },
+              {
+                "id": "csat/arithmetic/profit-and-loss",
+                "label": "Profit and Loss",
+                "sourceTopic": "Profit and Loss"
+              },
+              {
+                "id": "csat/arithmetic/simple-and-compound-interest",
+                "label": "Simple and compound interest",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:simple interest|compound interest|compounded annually)\\b"
+                  }
+                ]
               }
             ]
           }
@@ -2043,87 +2565,105 @@
         "label": "Basic Numeracy",
         "topics": [
           {
-            "id": "csat/basic-numeracy/counting-with-divisibility",
-            "label": "Counting with divisibility",
-            "rules": [
+            "id": "csat/basic-numeracy/topic/factors-divisibility-and-remainders",
+            "label": "Factors divisibility and remainders",
+            "microTopics": [
               {
-                "pattern": "\\bhow many\\b.{0,130}\\b(?:are|is|not|exactly) divisible\\b",
+                "id": "csat/basic-numeracy/counting-with-divisibility",
+                "label": "Counting with divisibility",
+                "rules": [
+                  {
+                    "pattern": "\\bhow many\\b.{0,130}\\b(?:are|is|not|exactly) divisible\\b",
+                    "sourceTopic": "Divisibility and Remainders"
+                  }
+                ]
+              },
+              {
+                "id": "csat/basic-numeracy/divisibility-and-remainders",
+                "label": "Divisibility and Remainders",
                 "sourceTopic": "Divisibility and Remainders"
+              },
+              {
+                "id": "csat/basic-numeracy/factors-and-divisors",
+                "label": "Factors and divisors",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:factors?|divisors?)\\b",
+                    "sourceTopic": "Number System"
+                  }
+                ]
+              },
+              {
+                "id": "csat/basic-numeracy/hcf-and-lcm",
+                "label": "HCF and LCM",
+                "sourceTopic": "HCF and LCM",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:HCF|LCM|highest common factor|least common multiple)\\b"
+                  }
+                ]
+              },
+              {
+                "id": "csat/basic-numeracy/prime-numbers",
+                "label": "Prime numbers",
+                "rules": [
+                  {
+                    "pattern": "\\bprime numbers?\\b",
+                    "sourceTopic": "Number System"
+                  }
+                ]
+              },
+              {
+                "id": "csat/basic-numeracy/simultaneous-remainder-conditions",
+                "label": "Simultaneous remainder conditions",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:remainders?\\b.{0,80}\\brespectively|respectively\\b.{0,50}\\bremainders?)\\b",
+                    "sourceTopic": "Divisibility and Remainders"
+                  }
+                ]
               }
             ]
           },
           {
-            "id": "csat/basic-numeracy/digits",
-            "label": "Digits",
-            "sourceTopic": "Digits"
-          },
-          {
-            "id": "csat/basic-numeracy/divisibility-and-remainders",
-            "label": "Divisibility and Remainders",
-            "sourceTopic": "Divisibility and Remainders"
-          },
-          {
-            "id": "csat/basic-numeracy/equations",
-            "label": "Equations",
-            "sourceTopic": "Equations"
-          },
-          {
-            "id": "csat/basic-numeracy/factors-and-divisors",
-            "label": "Factors and divisors",
-            "rules": [
+            "id": "csat/basic-numeracy/topic/digits-and-number-properties",
+            "label": "Digits and number properties",
+            "microTopics": [
               {
-                "pattern": "\\b(?:factors?|divisors?)\\b",
+                "id": "csat/basic-numeracy/digits",
+                "label": "Digits",
+                "sourceTopic": "Digits"
+              },
+              {
+                "id": "csat/basic-numeracy/number-system",
+                "label": "Number System",
                 "sourceTopic": "Number System"
+              },
+              {
+                "id": "csat/basic-numeracy/powers-and-unit-digit",
+                "label": "Powers and Unit Digit",
+                "sourceTopic": "Powers and Unit Digit",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:unit(?:s)? digit|last digit|digit in the units? place)\\b"
+                  }
+                ]
               }
             ]
           },
           {
-            "id": "csat/basic-numeracy/hcf-and-lcm",
-            "label": "HCF and LCM",
-            "sourceTopic": "HCF and LCM",
-            "rules": [
+            "id": "csat/basic-numeracy/topic/algebra-and-calculation",
+            "label": "Algebra and calculation",
+            "microTopics": [
               {
-                "pattern": "\\b(?:HCF|LCM|highest common factor|least common multiple)\\b"
-              }
-            ]
-          },
-          {
-            "id": "csat/basic-numeracy/number-system",
-            "label": "Number System",
-            "sourceTopic": "Number System"
-          },
-          {
-            "id": "csat/basic-numeracy/powers-and-unit-digit",
-            "label": "Powers and Unit Digit",
-            "sourceTopic": "Powers and Unit Digit",
-            "rules": [
+                "id": "csat/basic-numeracy/equations",
+                "label": "Equations",
+                "sourceTopic": "Equations"
+              },
               {
-                "pattern": "\\b(?:unit(?:s)? digit|last digit|digit in the units? place)\\b"
-              }
-            ]
-          },
-          {
-            "id": "csat/basic-numeracy/prime-numbers",
-            "label": "Prime numbers",
-            "rules": [
-              {
-                "pattern": "\\bprime numbers?\\b",
-                "sourceTopic": "Number System"
-              }
-            ]
-          },
-          {
-            "id": "csat/basic-numeracy/simplification",
-            "label": "Simplification",
-            "sourceTopic": "Simplification"
-          },
-          {
-            "id": "csat/basic-numeracy/simultaneous-remainder-conditions",
-            "label": "Simultaneous remainder conditions",
-            "rules": [
-              {
-                "pattern": "\\b(?:remainders?\\b.{0,80}\\brespectively|respectively\\b.{0,50}\\bremainders?)\\b",
-                "sourceTopic": "Divisibility and Remainders"
+                "id": "csat/basic-numeracy/simplification",
+                "label": "Simplification",
+                "sourceTopic": "Simplification"
               }
             ]
           }
@@ -2134,57 +2674,90 @@
         "label": "Comprehension",
         "topics": [
           {
-            "id": "csat/comprehension/assumption",
-            "label": "Assumption",
-            "sourceTopic": "Assumption",
-            "rules": [
+            "id": "csat/comprehension/topic/arguments-and-reasoning",
+            "label": "Arguments and reasoning",
+            "microTopics": [
               {
-                "pattern": "\\bassumptions?\\b"
+                "id": "csat/comprehension/assumption",
+                "label": "Assumption",
+                "sourceTopic": "Assumption",
+                "rules": [
+                  {
+                    "pattern": "\\bassumptions?\\b"
+                  }
+                ]
+              },
+              {
+                "id": "csat/comprehension/implication",
+                "label": "Implication",
+                "sourceTopic": "Implication",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:implications?|corollary)\\b"
+                  }
+                ]
+              },
+              {
+                "id": "csat/comprehension/inference",
+                "label": "Inference",
+                "sourceTopic": "Inference",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:infer(?:red|ence|ences)?|deduced)\\b"
+                  }
+                ]
               }
             ]
           },
           {
-            "id": "csat/comprehension/author-s-view",
-            "label": "Author's View",
-            "sourceTopic": "Author's View"
-          },
-          {
-            "id": "csat/comprehension/implication",
-            "label": "Implication",
-            "sourceTopic": "Implication",
-            "rules": [
+            "id": "csat/comprehension/topic/author-perspective-and-language",
+            "label": "Author perspective and language",
+            "microTopics": [
               {
-                "pattern": "\\b(?:implications?|corollary)\\b"
+                "id": "csat/comprehension/author-s-view",
+                "label": "Author's View",
+                "sourceTopic": "Author's View"
+              },
+              {
+                "id": "csat/comprehension/meaning-and-vocabulary",
+                "label": "Meaning and Vocabulary",
+                "sourceTopic": "Meaning and Vocabulary",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:meaning of the (?:word|phrase)|(?:word|phrase).{0,40} mean)\\b"
+                  }
+                ]
               }
             ]
           },
           {
-            "id": "csat/comprehension/inference",
-            "label": "Inference",
-            "sourceTopic": "Inference",
-            "rules": [
+            "id": "csat/comprehension/topic/passage-meaning",
+            "label": "Passage meaning",
+            "microTopics": [
               {
-                "pattern": "\\b(?:infer(?:red|ence|ences)?|deduced)\\b"
-              }
-            ]
-          },
-          {
-            "id": "csat/comprehension/main-idea",
-            "label": "Main Idea",
-            "sourceTopic": "Main Idea",
-            "rules": [
+                "id": "csat/comprehension/passage-summary",
+                "label": "Passage summary",
+                "sourceTopic": "Main Idea"
+              },
               {
-                "pattern": "\\b(?:critical message|central idea|main (?:idea|message|theme)|message conveyed|crux of)\\b"
-              }
-            ]
-          },
-          {
-            "id": "csat/comprehension/meaning-and-vocabulary",
-            "label": "Meaning and Vocabulary",
-            "sourceTopic": "Meaning and Vocabulary",
-            "rules": [
+                "id": "csat/comprehension/central-theme",
+                "label": "Central theme",
+                "rules": [
+                  {
+                    "sourceTopic": "Main Idea",
+                    "pattern": "\\b(?:central (?:theme|idea|focus)|main idea|thematically centres|essentially discussed|relates to|statement refers to|attempts to describe)\\b"
+                  }
+                ]
+              },
               {
-                "pattern": "\\b(?:meaning of the (?:word|phrase)|(?:word|phrase).{0,40} mean)\\b"
+                "id": "csat/comprehension/key-message",
+                "label": "Key message",
+                "rules": [
+                  {
+                    "sourceTopic": "Main Idea",
+                    "pattern": "\\b(?:message|keynote|intends to say|argues for|sensitise the readers)\\b"
+                  }
+                ]
               }
             ]
           }
@@ -2195,34 +2768,46 @@
         "label": "Data Interpretation",
         "topics": [
           {
-            "id": "csat/data-interpretation/bar-chart-interpretation",
-            "label": "Bar chart interpretation",
-            "rules": [
+            "id": "csat/data-interpretation/topic/graphical-data",
+            "label": "Graphical data",
+            "microTopics": [
               {
-                "pattern": "\\b(?:bar chart|bar graph|bar diagram)\\b",
+                "id": "csat/data-interpretation/bar-chart-interpretation",
+                "label": "Bar chart interpretation",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:bar chart|bar graph|bar diagram)\\b",
+                    "sourceTopic": "Charts"
+                  }
+                ]
+              },
+              {
+                "id": "csat/data-interpretation/charts",
+                "label": "Charts",
                 "sourceTopic": "Charts"
+              },
+              {
+                "id": "csat/data-interpretation/pie-chart-interpretation",
+                "label": "Pie chart interpretation",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:pie chart|pie diagram)\\b",
+                    "sourceTopic": "Charts"
+                  }
+                ]
               }
             ]
           },
           {
-            "id": "csat/data-interpretation/charts",
-            "label": "Charts",
-            "sourceTopic": "Charts"
-          },
-          {
-            "id": "csat/data-interpretation/pie-chart-interpretation",
-            "label": "Pie chart interpretation",
-            "rules": [
+            "id": "csat/data-interpretation/topic/tabular-data",
+            "label": "Tabular data",
+            "microTopics": [
               {
-                "pattern": "\\b(?:pie chart|pie diagram)\\b",
-                "sourceTopic": "Charts"
+                "id": "csat/data-interpretation/tables",
+                "label": "Tables",
+                "sourceTopic": "Tables"
               }
             ]
-          },
-          {
-            "id": "csat/data-interpretation/tables",
-            "label": "Tables",
-            "sourceTopic": "Tables"
           }
         ]
       },
@@ -2231,9 +2816,15 @@
         "label": "Decision-Making and Problem-Solving",
         "topics": [
           {
-            "id": "csat/decision-making-and-problem-solving/decision-making",
-            "label": "Decision Making",
-            "sourceTopic": "Decision Making"
+            "id": "csat/decision-making-and-problem-solving/topic/situational-judgement",
+            "label": "Situational judgement",
+            "microTopics": [
+              {
+                "id": "csat/decision-making-and-problem-solving/decision-making",
+                "label": "Decision Making",
+                "sourceTopic": "Decision Making"
+              }
+            ]
           }
         ]
       },
@@ -2242,70 +2833,88 @@
         "label": "General Mental Ability",
         "topics": [
           {
-            "id": "csat/general-mental-ability/calendar-day-calculation",
-            "label": "Calendar day calculation",
-            "rules": [
+            "id": "csat/general-mental-ability/topic/time-and-calendar-reasoning",
+            "label": "Time and calendar reasoning",
+            "microTopics": [
               {
-                "pattern": "\\b(?:day of the week|what day|leap year)\\b",
+                "id": "csat/general-mental-ability/calendar-day-calculation",
+                "label": "Calendar day calculation",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:day of the week|what day|leap year)\\b",
+                    "sourceTopic": "Clocks and Calendars"
+                  }
+                ]
+              },
+              {
+                "id": "csat/general-mental-ability/clock-angles-and-hand-positions",
+                "label": "Clock angles and hand positions",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:hour hand|minute hand|hands of (?:the |a )?clock)\\b",
+                    "sourceTopic": "Clocks and Calendars"
+                  }
+                ]
+              },
+              {
+                "id": "csat/general-mental-ability/clocks-and-calendars",
+                "label": "Clocks and Calendars",
                 "sourceTopic": "Clocks and Calendars"
               }
             ]
           },
           {
-            "id": "csat/general-mental-ability/clock-angles-and-hand-positions",
-            "label": "Clock angles and hand positions",
-            "rules": [
+            "id": "csat/general-mental-ability/topic/spatial-and-figure-reasoning",
+            "label": "Spatial and figure reasoning",
+            "microTopics": [
               {
-                "pattern": "\\b(?:hour hand|minute hand|hands of (?:the |a )?clock)\\b",
-                "sourceTopic": "Clocks and Calendars"
-              }
-            ]
-          },
-          {
-            "id": "csat/general-mental-ability/clocks-and-calendars",
-            "label": "Clocks and Calendars",
-            "sourceTopic": "Clocks and Calendars"
-          },
-          {
-            "id": "csat/general-mental-ability/counting-figures",
-            "label": "Counting Figures",
-            "sourceTopic": "Counting Figures"
-          },
-          {
-            "id": "csat/general-mental-ability/cubes-and-dice",
-            "label": "Cubes and Dice",
-            "sourceTopic": "Cubes and Dice"
-          },
-          {
-            "id": "csat/general-mental-ability/figure-patterns",
-            "label": "Figure Patterns",
-            "sourceTopic": "Figure Patterns"
-          },
-          {
-            "id": "csat/general-mental-ability/letter-series",
-            "label": "Letter Series",
-            "sourceTopic": "Letter Series"
-          },
-          {
-            "id": "csat/general-mental-ability/month-sequences",
-            "label": "Month sequences"
-          },
-          {
-            "id": "csat/general-mental-ability/nonstandard-arithmetic-operators",
-            "label": "Nonstandard arithmetic operators"
-          },
-          {
-            "id": "csat/general-mental-ability/number-series",
-            "label": "Number Series",
-            "sourceTopic": "Number Series"
-          },
-          {
-            "id": "csat/general-mental-ability/painted-cube-cuts",
-            "label": "Painted cube cuts",
-            "rules": [
+                "id": "csat/general-mental-ability/counting-figures",
+                "label": "Counting Figures",
+                "sourceTopic": "Counting Figures"
+              },
               {
-                "pattern": "\\b(?:cube|cuboid)\\b.{0,100}\\bpainted\\b.{0,140}\\b(?:cuts?|cut|pieces)\\b",
+                "id": "csat/general-mental-ability/cubes-and-dice",
+                "label": "Cubes and Dice",
                 "sourceTopic": "Cubes and Dice"
+              },
+              {
+                "id": "csat/general-mental-ability/figure-patterns",
+                "label": "Figure Patterns",
+                "sourceTopic": "Figure Patterns"
+              },
+              {
+                "id": "csat/general-mental-ability/painted-cube-cuts",
+                "label": "Painted cube cuts",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:cube|cuboid)\\b.{0,100}\\bpainted\\b.{0,140}\\b(?:cuts?|cut|pieces)\\b",
+                    "sourceTopic": "Cubes and Dice"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "csat/general-mental-ability/topic/sequences-and-patterns",
+            "label": "Sequences and patterns",
+            "microTopics": [
+              {
+                "id": "csat/general-mental-ability/letter-series",
+                "label": "Letter Series",
+                "sourceTopic": "Letter Series"
+              },
+              {
+                "id": "csat/general-mental-ability/month-sequences",
+                "label": "Month sequences"
+              },
+              {
+                "id": "csat/general-mental-ability/nonstandard-arithmetic-operators",
+                "label": "Nonstandard arithmetic operators"
+              },
+              {
+                "id": "csat/general-mental-ability/number-series",
+                "label": "Number Series",
+                "sourceTopic": "Number Series"
               }
             ]
           }
@@ -2316,32 +2925,44 @@
         "label": "Geometry & Mensuration",
         "topics": [
           {
-            "id": "csat/geometry-mensuration/area-and-perimeter",
-            "label": "Area and perimeter",
-            "rules": [
+            "id": "csat/geometry-mensuration/topic/plane-geometry",
+            "label": "Plane geometry",
+            "microTopics": [
               {
-                "pattern": "\\b(?:perimeter|area)\\b",
-                "sourceTopic": "Mensuration"
+                "id": "csat/geometry-mensuration/geometry",
+                "label": "Geometry",
+                "sourceTopic": "Geometry"
               }
             ]
           },
           {
-            "id": "csat/geometry-mensuration/geometry",
-            "label": "Geometry",
-            "sourceTopic": "Geometry"
-          },
-          {
-            "id": "csat/geometry-mensuration/mensuration",
-            "label": "Mensuration",
-            "sourceTopic": "Mensuration"
-          },
-          {
-            "id": "csat/geometry-mensuration/volume-and-surface-area",
-            "label": "Volume and surface area",
-            "rules": [
+            "id": "csat/geometry-mensuration/topic/measurement-of-shapes-and-solids",
+            "label": "Measurement of shapes and solids",
+            "microTopics": [
               {
-                "pattern": "\\b(?:volume|surface area)\\b",
+                "id": "csat/geometry-mensuration/area-and-perimeter",
+                "label": "Area and perimeter",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:perimeter|area)\\b",
+                    "sourceTopic": "Mensuration"
+                  }
+                ]
+              },
+              {
+                "id": "csat/geometry-mensuration/mensuration",
+                "label": "Mensuration",
                 "sourceTopic": "Mensuration"
+              },
+              {
+                "id": "csat/geometry-mensuration/volume-and-surface-area",
+                "label": "Volume and surface area",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:volume|surface area)\\b",
+                    "sourceTopic": "Mensuration"
+                  }
+                ]
               }
             ]
           }
@@ -2352,69 +2973,87 @@
         "label": "Logical Reasoning and Analytical Ability",
         "topics": [
           {
-            "id": "csat/logical-reasoning-and-analytical-ability/blood-relations",
-            "label": "Blood Relations",
-            "sourceTopic": "Blood Relations"
-          },
-          {
-            "id": "csat/logical-reasoning-and-analytical-ability/circular-seating-arrangement",
-            "label": "Circular seating arrangement",
-            "rules": [
+            "id": "csat/logical-reasoning-and-analytical-ability/topic/arrangement-and-ordering",
+            "label": "Arrangement and ordering",
+            "microTopics": [
               {
-                "pattern": "\\b(?:around a (?:round|circular) table|sit(?:ting)? in a circle)\\b",
+                "id": "csat/logical-reasoning-and-analytical-ability/circular-seating-arrangement",
+                "label": "Circular seating arrangement",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:around a (?:round|circular) table|sit(?:ting)? in a circle)\\b",
+                    "sourceTopic": "Seating Arrangement"
+                  }
+                ]
+              },
+              {
+                "id": "csat/logical-reasoning-and-analytical-ability/puzzles",
+                "label": "Puzzles",
+                "sourceTopic": "Puzzles"
+              },
+              {
+                "id": "csat/logical-reasoning-and-analytical-ability/ranking-and-order",
+                "label": "Ranking and Order",
+                "sourceTopic": "Ranking and Order"
+              },
+              {
+                "id": "csat/logical-reasoning-and-analytical-ability/seating-arrangement",
+                "label": "Seating Arrangement",
                 "sourceTopic": "Seating Arrangement"
               }
             ]
           },
           {
-            "id": "csat/logical-reasoning-and-analytical-ability/coding-decoding",
-            "label": "Coding-Decoding",
-            "sourceTopic": "Coding-Decoding"
-          },
-          {
-            "id": "csat/logical-reasoning-and-analytical-ability/data-sufficiency",
-            "label": "Data Sufficiency",
-            "sourceTopic": "Data Sufficiency"
-          },
-          {
-            "id": "csat/logical-reasoning-and-analytical-ability/direction-sense",
-            "label": "Direction Sense",
-            "sourceTopic": "Direction Sense"
-          },
-          {
-            "id": "csat/logical-reasoning-and-analytical-ability/inequality-chains",
-            "label": "Inequality chains",
-            "rules": [
+            "id": "csat/logical-reasoning-and-analytical-ability/topic/relationships-and-directions",
+            "label": "Relationships and directions",
+            "microTopics": [
               {
-                "pattern": "[≤≥<>].{0,12}[≤≥<>]",
-                "sourceTopic": "Statements and Conclusions"
+                "id": "csat/logical-reasoning-and-analytical-ability/blood-relations",
+                "label": "Blood Relations",
+                "sourceTopic": "Blood Relations"
+              },
+              {
+                "id": "csat/logical-reasoning-and-analytical-ability/direction-sense",
+                "label": "Direction Sense",
+                "sourceTopic": "Direction Sense"
               }
             ]
           },
           {
-            "id": "csat/logical-reasoning-and-analytical-ability/puzzles",
-            "label": "Puzzles",
-            "sourceTopic": "Puzzles"
-          },
-          {
-            "id": "csat/logical-reasoning-and-analytical-ability/ranking-and-order",
-            "label": "Ranking and Order",
-            "sourceTopic": "Ranking and Order"
-          },
-          {
-            "id": "csat/logical-reasoning-and-analytical-ability/seating-arrangement",
-            "label": "Seating Arrangement",
-            "sourceTopic": "Seating Arrangement"
-          },
-          {
-            "id": "csat/logical-reasoning-and-analytical-ability/statements-and-conclusions",
-            "label": "Statements and Conclusions",
-            "sourceTopic": "Statements and Conclusions"
-          },
-          {
-            "id": "csat/logical-reasoning-and-analytical-ability/syllogism",
-            "label": "Syllogism",
-            "sourceTopic": "Syllogism"
+            "id": "csat/logical-reasoning-and-analytical-ability/topic/symbolic-and-deductive-reasoning",
+            "label": "Symbolic and deductive reasoning",
+            "microTopics": [
+              {
+                "id": "csat/logical-reasoning-and-analytical-ability/coding-decoding",
+                "label": "Coding-Decoding",
+                "sourceTopic": "Coding-Decoding"
+              },
+              {
+                "id": "csat/logical-reasoning-and-analytical-ability/data-sufficiency",
+                "label": "Data Sufficiency",
+                "sourceTopic": "Data Sufficiency"
+              },
+              {
+                "id": "csat/logical-reasoning-and-analytical-ability/inequality-chains",
+                "label": "Inequality chains",
+                "rules": [
+                  {
+                    "pattern": "[≤≥<>].{0,12}[≤≥<>]",
+                    "sourceTopic": "Statements and Conclusions"
+                  }
+                ]
+              },
+              {
+                "id": "csat/logical-reasoning-and-analytical-ability/statements-and-conclusions",
+                "label": "Statements and Conclusions",
+                "sourceTopic": "Statements and Conclusions"
+              },
+              {
+                "id": "csat/logical-reasoning-and-analytical-ability/syllogism",
+                "label": "Syllogism",
+                "sourceTopic": "Syllogism"
+              }
+            ]
           }
         ]
       },
@@ -2423,14 +3062,20 @@
         "label": "Permutation, Combination & Probability",
         "topics": [
           {
-            "id": "csat/permutation-combination-probability/permutation-and-combination",
-            "label": "Permutation and Combination",
-            "sourceTopic": "Permutation and Combination"
-          },
-          {
-            "id": "csat/permutation-combination-probability/probability",
-            "label": "Probability",
-            "sourceTopic": "Probability"
+            "id": "csat/permutation-combination-probability/topic/counting-and-chance",
+            "label": "Counting and chance",
+            "microTopics": [
+              {
+                "id": "csat/permutation-combination-probability/permutation-and-combination",
+                "label": "Permutation and Combination",
+                "sourceTopic": "Permutation and Combination"
+              },
+              {
+                "id": "csat/permutation-combination-probability/probability",
+                "label": "Probability",
+                "sourceTopic": "Probability"
+              }
+            ]
           }
         ]
       },
@@ -2439,42 +3084,54 @@
         "label": "Time and Distance & Time and Work",
         "topics": [
           {
-            "id": "csat/time-and-distance-time-and-work/boats-and-streams",
-            "label": "Boats and streams",
-            "rules": [
+            "id": "csat/time-and-distance-time-and-work/topic/motion-and-relative-speed",
+            "label": "Motion and relative speed",
+            "microTopics": [
               {
-                "pattern": "\\b(?:downstream|upstream)\\b",
+                "id": "csat/time-and-distance-time-and-work/boats-and-streams",
+                "label": "Boats and streams",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:downstream|upstream)\\b",
+                    "sourceTopic": "Speed, Time and Distance"
+                  }
+                ]
+              },
+              {
+                "id": "csat/time-and-distance-time-and-work/speed-time-and-distance",
+                "label": "Speed, Time and Distance",
                 "sourceTopic": "Speed, Time and Distance"
+              },
+              {
+                "id": "csat/time-and-distance-time-and-work/trains-and-crossing-times",
+                "label": "Trains and crossing times",
+                "rules": [
+                  {
+                    "pattern": "\\btrains?\\b",
+                    "sourceTopic": "Speed, Time and Distance"
+                  }
+                ]
               }
             ]
           },
           {
-            "id": "csat/time-and-distance-time-and-work/pipes-and-cisterns",
-            "label": "Pipes and cisterns",
-            "rules": [
+            "id": "csat/time-and-distance-time-and-work/topic/work-rates",
+            "label": "Work rates",
+            "microTopics": [
               {
-                "pattern": "\\b(?:cistern|pipes?)\\b",
+                "id": "csat/time-and-distance-time-and-work/pipes-and-cisterns",
+                "label": "Pipes and cisterns",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:cistern|pipes?)\\b",
+                    "sourceTopic": "Time and Work"
+                  }
+                ]
+              },
+              {
+                "id": "csat/time-and-distance-time-and-work/time-and-work",
+                "label": "Time and Work",
                 "sourceTopic": "Time and Work"
-              }
-            ]
-          },
-          {
-            "id": "csat/time-and-distance-time-and-work/speed-time-and-distance",
-            "label": "Speed, Time and Distance",
-            "sourceTopic": "Speed, Time and Distance"
-          },
-          {
-            "id": "csat/time-and-distance-time-and-work/time-and-work",
-            "label": "Time and Work",
-            "sourceTopic": "Time and Work"
-          },
-          {
-            "id": "csat/time-and-distance-time-and-work/trains-and-crossing-times",
-            "label": "Trains and crossing times",
-            "rules": [
-              {
-                "pattern": "\\btrains?\\b",
-                "sourceTopic": "Speed, Time and Distance"
               }
             ]
           }
@@ -2484,7 +3141,7 @@
   },
   "overrides": {
     "csat/csat-2015-A-066": "csat/comprehension/inference",
-    "csat/csat-2019-A-001": "csat/comprehension/main-idea",
+    "csat/csat-2019-A-001": "csat/comprehension/central-theme",
     "csat/csat-2025-A-008": "csat/general-mental-ability/month-sequences",
     "csat/csat-2025-A-016": "csat/general-mental-ability/nonstandard-arithmetic-operators",
     "csat/csat-2025-A-019": "csat/logical-reasoning-and-analytical-ability/inequality-chains",
