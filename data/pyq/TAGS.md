@@ -49,3 +49,10 @@ answers.
 The collection includes selected questions from both sessions in 2025 and 2026, plus
 earlier General Knowledge selections from 2014–2024. Run
 `python scripts/pyq_tags.py` after editing the supplemental bank.
+
+## CAPF (AC) supplemental practice
+
+`public/data/pyq/capf.json` contains selected questions from the 2026 General
+Ability and Intelligence paper. General Studies questions go into GS and
+aptitude questions go into CSAT. Each question links to the official paper,
+uses a reviewed taxonomy micro-topic, and carries an editorial answer.
