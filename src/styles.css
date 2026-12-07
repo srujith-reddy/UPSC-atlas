@@ -1049,7 +1049,14 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
 .tl__filters { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; padding: 5px 10px; border-bottom: 1px solid var(--line); }
 .tl__flbl { font: 600 10px var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-3); margin: 0 4px 0 8px; }
 .tl__flbl:first-child { margin-left: 0; }
-.tl__evrowlbl { font: 600 11.5px var(--sans); }
+.tl__eventrail-bg { fill: var(--bg-2); }
+.tl__eventrail-edge { stroke: var(--line-2); }
+.tl__eventrail-label rect {
+  fill: color-mix(in srgb, var(--category-color) 7%, var(--bg-2));
+  stroke: color-mix(in srgb, var(--category-color) 24%, var(--line));
+}
+.tl__eventrail-label circle { fill: var(--category-color); }
+.tl__eventrail-label text { fill: var(--text); font: 600 11px var(--sans); }
 .tl__lane--ev { fill: rgba(255, 255, 255, 0.028); }
 .tl__evbox { cursor: pointer; }
 .tl__evbox rect { fill: color-mix(in srgb, var(--c) 20%, #0a0e14); stroke: color-mix(in srgb, var(--c) 60%, transparent); stroke-width: 1; }

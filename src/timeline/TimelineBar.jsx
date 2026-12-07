@@ -530,10 +530,17 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
             {cursorX !== null && <line x1={cursorX} x2={cursorX} y1={0} y2={height} className="tl__cursor" />}
           </g>
           {evLane && (
-            <g transform={`translate(0,${evLane.top})`}>
-              <rect width={LABEL_W - 4} height={evLane.h} className="tl__lanelblbg" />
+            <g className="tl__eventrail" transform={`translate(0,${evLane.top})`}>
+              <rect width={LABEL_W} height={evLane.h} className="tl__eventrail-bg" />
+              <line x1={LABEL_W - 0.5} x2={LABEL_W - 0.5} y2={evLane.h} className="tl__eventrail-edge" />
               {evLane.rows.map(({ T, first }, ri) => first && (
-                <text key={T.id} x={10} y={S.pad + ri * S.erow + S.ebar / 2 + 3.5} className="tl__evrowlbl" style={{ fill: T.color }}>{T.icon} {T.short || T.label}</text>
+                <g key={T.id} className="tl__eventrail-label"
+                  transform={`translate(8,${S.pad + ri * S.erow + S.ebar / 2})`} style={{ '--category-color': T.color }}>
+                  <title>{T.label}</title>
+                  <rect x={0.5} y={-(S.erow - 2) / 2} width={LABEL_W - 17} height={S.erow - 2} rx={5} />
+                  <circle cx={10} r={2.75} />
+                  <text x={20} dominantBaseline="central">{T.short || T.label}</text>
+                </g>
               ))}
             </g>
           )}
