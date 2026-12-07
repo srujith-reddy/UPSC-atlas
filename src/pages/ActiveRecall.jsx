@@ -84,6 +84,7 @@ function SubjectRecall({ subject }) {
 function RecallWorkspace({ subject, chapters }) {
   const { chapter: chapterId, section: sectionId } = useParams()
   const [showChapters, setShowChapters] = useState(!chapterId)
+  const [openChapters, setOpenChapters] = useState({})
   const questionsPane = useRef(null)
   useRouteScroll('recall-questions', questionsPane)
 
@@ -104,25 +105,32 @@ function RecallWorkspace({ subject, chapters }) {
         <h2>Chapters</h2>
         {chapters.map((item) => {
           const path = `${subjectPath}/${item.id}`
-          const expanded = item.id === chapterId
+          const selected = item.id === chapterId
+          const expanded = openChapters[item.id] ?? selected
+          const subchapterListId = `recall-${subject.id}-${item.id}-subchapters`
           return (
             <div key={item.id} className="recall__chapter">
-              <NavLink end to={path} className={`recall__chapter-link${expanded ? ' is-selected' : ''}`}
-                onClick={() => setShowChapters(false)}>
-                <span className="recall__chapter-num">{item.number}</span>
-                <span>{item.title}</span>
-              </NavLink>
-              {expanded && (
-                <ul className="recall__subchapters">
-                  {item.sections.map((sub) => (
-                    <li key={sub.id}>
-                      <NavLink end to={`${path}/${sub.id}`} onClick={() => setShowChapters(false)}>
-                        {sub.title}
-                      </NavLink>
-                    </li>
-                  ))}
-                </ul>
-              )}
+              <div className={`recall__chapter-row${selected ? ' is-selected' : ''}`}>
+                <button type="button" className="recall__chapter-toggle"
+                  aria-label={`${expanded ? 'Collapse' : 'Expand'} ${item.title}`}
+                  aria-expanded={expanded} aria-controls={subchapterListId}
+                  onClick={() => setOpenChapters((current) => ({ ...current, [item.id]: !expanded }))}>
+                  <span aria-hidden="true" />
+                </button>
+                <NavLink end to={path} className="recall__chapter-link" onClick={() => {
+                  setOpenChapters((current) => ({ ...current, [item.id]: true }))
+                  setShowChapters(false)
+                }}>{item.title}</NavLink>
+              </div>
+              <ul id={subchapterListId} className="recall__subchapters" hidden={!expanded}>
+                {item.sections.map((sub) => (
+                  <li key={sub.id}>
+                    <NavLink end to={`${path}/${sub.id}`} onClick={() => setShowChapters(false)}>
+                      {sub.title}
+                    </NavLink>
+                  </li>
+                ))}
+              </ul>
             </div>
           )
         })}
