@@ -57,6 +57,20 @@ export default function PyqTestResults({ paper, questions, answers, elapsed, sub
         </div>
       </div>
 
+      <dl className="pyq-test-results__metrics pyq-test-results__counts">
+        <div>
+          <dt>Attempted</dt>
+          <dd>{answered} / {questions.length}</dd>
+        </div>
+        <div className="pyq-test-results__count--correct">
+          <dt>Correct</dt>
+          <dd>{correct}</dd>
+        </div>
+        <div className="pyq-test-results__count--incorrect">
+          <dt>Incorrect</dt>
+          <dd>{incorrect}</dd>
+        </div>
+      </dl>
       <dl className="pyq-test-results__metrics">
         <div>
           <dt>Score</dt>
@@ -66,12 +80,10 @@ export default function PyqTestResults({ paper, questions, answers, elapsed, sub
         <div>
           <dt>Accuracy</dt>
           <dd>{scored.length ? `${Math.round(100 * correct / scored.length)}%` : '—'}</dd>
-          <dd className="pyq-test-results__detail">{correct} correct · {incorrect} incorrect</dd>
         </div>
         <div>
           <dt>Attempt rate</dt>
           <dd>{questions.length ? `${Math.floor(100 * answered / questions.length)}%` : '—'}</dd>
-          <dd className="pyq-test-results__detail">{answered} of {questions.length} answered</dd>
         </div>
         <div>
           <dt>Average time per answered question</dt>
