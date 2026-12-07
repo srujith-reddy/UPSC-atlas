@@ -38,7 +38,6 @@ const LINK_ROW = { war: 'battle', invasion: 'battle', succession: 'battle', trad
 const linkTitle = (label) => label.split(/:\s|\s\(|;\s|,\s(?=[a-z])/)[0]
 const EV_ITEMS = EVENTS.map((ev) => ({ key: `e${ev.y}${ev.title}`, y: ev.y, approx: ev.approx, title: ev.title, text: ev.text, row: ev.t, ic: ETYPE[ev.t].icon, col: ETYPE[ev.t].color, kindLabel: ETYPE[ev.t].label, ev }))
 const yearLbl = (y, approx) => `${approx ? 'c. ' : ''}${fmtYear(y)}`
-const store = (k, d) => { try { return localStorage.getItem(k) || d } catch { return d } }
 
 // one chronological list for the event player: events plus the contacts between kingdoms
 function sequence(evOn, linkOn, links) {
@@ -51,15 +50,13 @@ function sequence(evOn, linkOn, links) {
   return [...a, ...b].sort((x, y) => x.y - y.y)
 }
 
-export default function TimelineBar({ tracks, links, selected, onSelect, onOpenNotes, view, setView }) {
+export default function TimelineBar({ tracks, links, selected, onSelect, onOpenNotes, mode, onModeChange, view, setView }) {
   const wrap = useRef(null)
   const body = useRef(null)
   const [width, setWidth] = useState(1000)
   const [bodyH, setBodyH] = useState(500)
   const [tip, setTip] = useState(null)
   const [cursor, setCursor] = useState(null)
-  const [mode, setModeRaw] = useState(() => (store('tl-mode', 'full') === 'compact' ? 'compact' : 'full'))
-  const setMode = (m) => { setModeRaw(m); try { localStorage.setItem('tl-mode', m) } catch { /* private mode */ } }
   const full = mode === 'full'
   const [types, setTypes] = useState(() => new Set(LINK_TYPES.map((t) => t.id)))
   const evOn = ALL_ROWS
@@ -331,7 +328,9 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
 
   const tk = ticks(v0, v1, width)
   const selEntry = selected?.entry
-  const cursorYear = cursor !== null ? uToYear(v0 + (cursor / width) * (v1 - v0)) : null
+  const showYearZero = !full && cursor === null && v0 <= yearToU(0) && yearToU(0) <= v1
+  const cursorX = showYearZero ? xy(0) : cursor
+  const cursorYear = showYearZero ? 0 : cursor === null ? null : uToYear(v0 + (cursor / width) * (v1 - v0))
 
   // contemporaries at the cursor year
   const contemporaries = useMemo(() => {
@@ -356,11 +355,11 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
     <div className={`tl tl--${mode}`} ref={wrap}>
       <div className="tl__bar">
         <div className="tl__modes" role="radiogroup" aria-label="Timeline view">
-          <button role="radio" aria-checked={full} className={full ? 'is-on' : ''} onClick={() => setMode('full')} title="Every king named, with arrows for wars, marriages, embassies and trade. Scroll down for all regions.">
+          <button role="radio" aria-checked={full} className={full ? 'is-on' : ''} onClick={() => onModeChange('full')} title="Every king named, with arrows for wars, marriages, embassies and trade. Scroll down for all regions.">
             <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden><path d="M2 4h7M2 8h5M2 12h9" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" /><path d="M11 3.5c2 1 2 4-1 5" fill="none" stroke="currentColor" strokeWidth="1.3" /><path d="M9.2 7.4l.9 1.3-1.5.4" fill="none" stroke="currentColor" strokeWidth="1.2" /></svg>
             Political
           </button>
-          <button role="radio" aria-checked={!full} className={!full ? 'is-on' : ''} onClick={() => setMode('compact')} title="Kingdoms and events in one chart, no arrows; only the rows with something in the years on screen are shown">
+          <button role="radio" aria-checked={!full} className={!full ? 'is-on' : ''} onClick={() => onModeChange('compact')} title="Kingdoms and events in one chart, no arrows; only the rows with something in the years on screen are shown">
             <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden><path d="M2 4h9M2 7h6M2 10h10M2 13h7" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" /></svg>
             Detailed
           </button>
@@ -390,7 +389,7 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
           {tk.map((t) => (
             <text key={t} x={xy(t)} y={14} className="tl__tick">{t === 0 ? '0' : fmtYear(t, { short: true }).replace(' BCE', ' BC')}</text>
           ))}
-          {cursorYear !== null && <g transform={`translate(${cursor},0)`}><rect x={-30} y={1} width={60} height={18} rx={4} className="tl__cursorlbl" /><text y={14} className="tl__cursortxt">{fmtYear(cursorYear, { short: true }).replace(' BCE', ' BC')}</text></g>}
+          {cursorYear !== null && <g transform={`translate(${cursorX},0)`}><rect x={-30} y={1} width={60} height={18} rx={4} className="tl__cursorlbl" /><text y={14} className="tl__cursortxt">{fmtYear(cursorYear, { short: true }).replace(' BCE', ' BC')}</text></g>}
         </g>
       </svg>
 
@@ -528,7 +527,7 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
               )
             })}
 
-            {cursor !== null && <line x1={cursor} x2={cursor} y1={0} y2={height} className="tl__cursor" />}
+            {cursorX !== null && <line x1={cursorX} x2={cursorX} y1={0} y2={height} className="tl__cursor" />}
           </g>
           {evLane && (
             <g transform={`translate(0,${evLane.top})`}>

@@ -317,7 +317,18 @@ export default function TimelinePage() {
   const entry = BY_ID[params.get('e')] || BY_ID.maurya
   const part = entry.parts?.find((p) => p.id === params.get('p')) || null
   const mode = params.get('v') === 'tl' ? 'tl' : 'study'
-  const [view, setView] = useState(() => [yearToU(-700), yearToU(700)])
+  const [timelineMode, setTimelineMode] = useState(() => {
+    try { return localStorage.getItem('tl-mode') === 'compact' ? 'compact' : 'full' } catch { return 'full' }
+  })
+  const [politicalView, setPoliticalView] = useState(() => [yearToU(-700), yearToU(700)])
+  const [detailedView, setDetailedView] = useState(() => [yearToU(-500), yearToU(500)])
+  const [view, setView] = timelineMode === 'compact'
+    ? [detailedView, setDetailedView]
+    : [politicalView, setPoliticalView]
+  const changeTimelineMode = (next) => {
+    setTimelineMode(next)
+    try { localStorage.setItem('tl-mode', next) } catch { /* private mode */ }
+  }
   const [drawer, setDrawer] = useState(false)
   const [finder, setFinder] = useState(false)
   const [mapOpen, setMapOpen] = useState(true) // the map beside the notes: open at first, can be closed and reopened
@@ -434,7 +445,7 @@ export default function TimelinePage() {
 
       {mode === 'tl' ? (
         <div className="tp-tl">
-          <TimelineBar tracks={TRACKS} links={LINKS} selected={{ entry: entry.id, part: part?.id }} onSelect={select} onOpenNotes={openNotes} view={view} setView={setView} />
+          <TimelineBar tracks={TRACKS} links={LINKS} selected={{ entry: entry.id, part: part?.id }} onSelect={select} onOpenNotes={openNotes} mode={timelineMode} onModeChange={changeTimelineMode} view={view} setView={setView} />
         </div>
       ) : (
         <div className={`tp-study ${mapOpen ? '' : 'is-nomap'}`} ref={scroller}>
