@@ -146,7 +146,8 @@ export default function Pyq() {
     return all.filter((x) => (!years.length || years.includes(x.year)) &&
       (!selectedSubjects.size || selectedSubjects.has(x.subject)) &&
       (!topic || x.topicId === topic) && (!microTopic || x.microTopicId === microTopic) &&
-      (!s || x.stem.toLowerCase().includes(s) || x.options.some((o) => o.toLowerCase().includes(s))))
+      (!s || x.stem.toLowerCase().includes(s) || x.options.some((o) => o.toLowerCase().includes(s)) ||
+        x.table?.rows.some((row) => row.some((cell) => cell.toLowerCase().includes(s)))))
   }, [all, hasSelection, years, selectedSubjects, topic, microTopic, q])
 
   useEffect(() => { setIdx(0); setLimit(40) }, [years, subjects, topic, microTopic, q, paper])
@@ -318,20 +319,16 @@ function QuestionCard({ q, passages, chosen, onAnswer, big }) {
         {q.parentTopic && <span className="tag tag--muted">{q.parentTopic}</span>}
         {q.topic && <span className="tag tag--muted">{q.topic}</span>}
       </header>
-      {(passageText || q.contextScans) && (
+      {passageText && (
         <details className="passage" open={big}>
-          <summary>{q.passage ? 'Passage' : 'Shared directions and answer choices'}</summary>
-          {q.contextScans ? (
-            <QuestionScans paths={q.contextScans} description={q.passage ? 'Reading passage' : 'Shared directions and answer choices'}
-              transcript={passageText} />
-          ) : <p>{passageText}</p>}
+          <summary>Passage</summary>
+          <p>{passageText}</p>
         </details>
       )}
-      {q.scans ? (
-        <QuestionScans paths={q.scans} description={`${q.year} question ${q.num}`} transcript={q.stem} />
-      ) : <p className="qcard__stem">{q.stem}</p>}
+      <p className="qcard__stem">{q.stem}</p>
+      {q.table && <QuestionTable table={q.table} />}
       {q.img && <img className="qcard__img" src={`/data/pyq/${q.img}`} alt={`Figure for ${q.year} question ${q.num}`} loading="lazy" />}
-      <ol className={q.scans ? "qcard__opts qcard__opts--letters" : "qcard__opts"}>
+      <ol className="qcard__opts">
         {q.options.map((o, i) => {
           const L = LETTERS[i]
           const isAns = show && q.answer === L
@@ -339,8 +336,8 @@ function QuestionCard({ q, passages, chosen, onAnswer, big }) {
           return (
             <li key={L}>
               <button className={`opt ${chosen === L ? 'is-chosen' : ''} ${isAns ? 'is-correct' : ''} ${isWrong ? 'is-wrong' : ''}`}
-                aria-label={o ? undefined : `Option ${L.toUpperCase()}`} onClick={() => onAnswer(q.id, L)}>
-                <span className="opt__l">{L}</span>{o && <span>{o}</span>}
+                onClick={() => onAnswer(q.id, L)}>
+                <span className="opt__l">{L}</span><span>{o}</span>
               </button>
             </li>
           )
@@ -358,13 +355,19 @@ function QuestionCard({ q, passages, chosen, onAnswer, big }) {
 }
 
 
-function QuestionScans({ paths, description, transcript }) {
+function QuestionTable({ table }) {
   return (
-    <div className="qcard__scans">
-      {paths.map((path, index) => (
-        <img key={path} src={`/data/pyq/${path}`} loading="lazy"
-          alt={index === 0 && transcript ? transcript : `${description}, part ${index + 1}`} />
-      ))}
+    <div className="qcard__table">
+      <table>
+        <thead>
+          <tr>{table.columns.map((column) => <th key={column} scope="col">{column}</th>)}</tr>
+        </thead>
+        <tbody>
+          {table.rows.map((row, index) => (
+            <tr key={index}>{row.map((cell, column) => <td key={column}>{cell}</td>)}</tr>
+          ))}
+        </tbody>
+      </table>
     </div>
   )
 }

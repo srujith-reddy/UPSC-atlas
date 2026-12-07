@@ -1,7 +1,7 @@
 """Build the site's PYQ files from upsckata.com's structured data, cross-checked against the user's compilation.
 
 Inputs : data/raw/upsckata/prelims.json, csat.json   (https://upsckata.com/data/...)
-         data/pyq/csat-2026.json (Set A scan and provisional key supplement)
+         data/pyq/csat-2026.json (Set A transcription and provisional key supplement)
          data/pyq/book_gs.json                        (scripts/pyq_parse_book.py; used for verification only)
 Outputs: public/data/pyq/gs.json, csat.json, img/*.webp, data/pyq/verification.json
 
@@ -23,7 +23,7 @@ def norm(s):
 
 
 def apply_csat_2026(data):
-    """Keep the verified Series A scan and provisional key paired on rebuild."""
+    """Keep the Series A questions and provisional key paired on rebuild."""
     path = os.path.join(ROOT, "data", "pyq", "csat-2026.json")
     with open(path, encoding="utf8") as file:
         supplement = json.load(file)
@@ -32,6 +32,7 @@ def apply_csat_2026(data):
     if [q["num"] for q in questions] != list(range(1, 81)) or any(
         q["year"] != year or q["set"] != supplement["meta"]["set"] or q["answer"] not in {"a", "b", "c", "d"}
         or q["answer_src"] != "provisional"
+        or not q["stem"].strip() or len(q["options"]) != 4 or not all(option.strip() for option in q["options"])
         for q in questions
     ):
         raise ValueError("Expected 80 Set A CSAT questions with provisional answers")

@@ -66,4 +66,4 @@ replaces them with OSM positions when a name match is found nearby.
   The 2026 papers use provisional keys. CSAT 2012 has no answer key.
 
 
-CSAT 2026 uses English question scans from the Set A booklet and the matching Series A provisional answer key. Source links appear with the paper in the app.
+CSAT 2026 uses a digital transcription of the English Set A booklet and the matching Series A provisional answer key. Source links appear with the paper in the app.

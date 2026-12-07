@@ -13,22 +13,16 @@
       "set": "A",
       "subject": "Logical Reasoning and Analytical Ability",
       "topic": "Data Sufficiency",
-      "stem": "Question : X receives three coins of different denominations : 1, 2, 5, 10 and 20. If the total amount received by X is m, does X receive a coin of denomi- nation 5? Statement I : m is not a prime number. Statement II : The sum of the digits of m is greater than 5.",
+      "stem": "X receives three coins of different denominations: 1, 2, 5, 10 and 20. If the total amount received by X is m, does X receive a coin of denomination 5?\nStatement I: m is not a prime number.\nStatement II: The sum of the digits of m is greater than 5.",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "Select this option if the question can be answered using one of these statements alone, but cannot be answered using other statement.",
+        "Select this option if the question can be answered using either statement alone.",
+        "Select this option if the question can be answered using both the statements together, but cannot be answered using either statement alone.",
+        "Select this option if the question cannot be answered even using any of the statements."
       ],
       "answer": "a",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/1-1.webp"
-      ],
-      "contextScans": [
-        "img/csat-2026/d-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-002",
@@ -37,22 +31,16 @@
       "set": "A",
       "subject": "Logical Reasoning and Analytical Ability",
       "topic": "Data Sufficiency",
-      "stem": "Question : . For two distinct real numbers x and y, which of them is bigger? Statement I : xr< y<l ; Statement II : y<v¥x<1",
+      "stem": "For two distinct real numbers x and y, which of them is bigger?\nStatement I: x² < y < 1.\nStatement II: y < √x < 1.",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "Select this option if the question can be answered using one of these statements alone, but cannot be answered using other statement.",
+        "Select this option if the question can be answered using either statement alone.",
+        "Select this option if the question can be answered using both the statements together, but cannot be answered using either statement alone.",
+        "Select this option if the question cannot be answered even using any of the statements."
       ],
       "answer": "d",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/2-1.webp"
-      ],
-      "contextScans": [
-        "img/csat-2026/d-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-003",
@@ -61,22 +49,16 @@
       "set": "A",
       "subject": "Logical Reasoning and Analytical Ability",
       "topic": "Data Sufficiency",
-      "stem": "Question : If x and y are integers, then is x even? Statement I : x2 2; y* is even. Statement II: . 1+x?+y? is odd.",
+      "stem": "If x and y are integers, then is x even?\nStatement I: x²y² is even.\nStatement II: 1 + x² + y² is odd.",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "Select this option if the question can be answered using one of these statements alone, but cannot be answered using other statement.",
+        "Select this option if the question can be answered using either statement alone.",
+        "Select this option if the question can be answered using both the statements together, but cannot be answered using either statement alone.",
+        "Select this option if the question cannot be answered even using any of the statements."
       ],
       "answer": "c",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/3-1.webp"
-      ],
-      "contextScans": [
-        "img/csat-2026/d-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-004",
@@ -85,22 +67,16 @@
       "set": "A",
       "subject": "Logical Reasoning and Analytical Ability",
       "topic": "Data Sufficiency",
-      "stem": "Question : X is a collection of certain odd numbers whereas Y is a collection of certain even numbers. T consists of the numbers all of which are either from X or from Y. Is every number of T from Y? Statement I : The sum of any two numbers belonging to T is even. Statement II : If both p and q are picked from T, then (p-—1)q is even.",
+      "stem": "X is a collection of certain odd numbers whereas Y is a collection of certain even numbers. T consists of the numbers all of which are either from X or from Y. Is every number of T from Y?\nStatement I: The sum of any two numbers belonging to T is even.\nStatement II: If both p and q are picked from T, then (p − 1)q is even.",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "Select this option if the question can be answered using one of these statements alone, but cannot be answered using other statement.",
+        "Select this option if the question can be answered using either statement alone.",
+        "Select this option if the question can be answered using both the statements together, but cannot be answered using either statement alone.",
+        "Select this option if the question cannot be answered even using any of the statements."
       ],
       "answer": "d",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/4-1.webp"
-      ],
-      "contextScans": [
-        "img/csat-2026/d-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-005",
@@ -109,22 +85,16 @@
       "set": "A",
       "subject": "Logical Reasoning and Analytical Ability",
       "topic": "Data Sufficiency",
-      "stem": "Question : If x, yand z are integers, each greater than 1, then is x a prime number? Statement I : xy? =116 Statement II : xz=261",
+      "stem": "If x, y and z are integers, each greater than 1, then is x a prime number?\nStatement I: xy² = 116.\nStatement II: xz = 261.",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "Select this option if the question can be answered using one of these statements alone, but cannot be answered using other statement.",
+        "Select this option if the question can be answered using either statement alone.",
+        "Select this option if the question can be answered using both the statements together, but cannot be answered using either statement alone.",
+        "Select this option if the question cannot be answered even using any of the statements."
       ],
       "answer": "a",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/5-1.webp"
-      ],
-      "contextScans": [
-        "img/csat-2026/d-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-006",
@@ -133,24 +103,17 @@
       "set": "A",
       "subject": "Comprehension",
       "topic": "Inference",
-      "stem": "Which of the following conclusions are valid? 1. Seven Sanskriti Angans, representing different regions of India, had been showcased in Kalagram. 2. Regional artistry was recognised via the inspiration drawn from iconic temples. 3. India’s ancient history had been crafted by the contemporary craftsmanship of 230 artisans into creations to behold. 4. Art forms from all regions of India had been showcased in these living galleries. Select the answer using the code given below. (a) 1 and 2 only (b) 2, 3 and 4 (c) 1, 2 and 4 (@) land 3",
+      "stem": "Which of the following conclusions are valid?\n1. Seven Sanskriti Angans, representing different regions of India, had been showcased in Kalagram.\n2. Regional artistry was recognised via the inspiration drawn from iconic temples.\n3. India’s ancient history had been crafted by the contemporary craftsmanship of 230 artisans into creations to behold.\n4. Art forms from all regions of India had been showcased in these living galleries.\nSelect the answer using the code given below.",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "1 and 2 only",
+        "2, 3 and 4",
+        "1, 2 and 4",
+        "1 and 3"
       ],
       "answer": "a",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/6-1.webp"
-      ],
-      "passage": "2026-P6",
-      "contextScans": [
-        "img/csat-2026/p6-1.webp",
-        "img/csat-2026/p6-2.webp"
-      ]
+      "text_src": "typed",
+      "passage": "2026-P6"
     },
     {
       "id": "csat-2026-A-007",
@@ -159,24 +122,17 @@
       "set": "A",
       "subject": "Comprehension",
       "topic": "Inference",
-      "stem": "Which one of the following statements is not correct? (a) Paintings from four States of India have been mentioned. {b) Stepping into Kalagram is likened to stepping into another world. (c) The Angans have been described as living galleries. (a) Kalagram is divided into thematic zones, inspired by well-known temples of India.",
+      "stem": "Which one of the following statements is not correct?",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "Paintings from four States of India have been mentioned.",
+        "Stepping into Kalagram is likened to stepping into another world.",
+        "The Angans have been described as living galleries.",
+        "Kalagram is divided into thematic zones, inspired by well-known temples of India."
       ],
       "answer": "a",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/7-1.webp"
-      ],
-      "passage": "2026-P6",
-      "contextScans": [
-        "img/csat-2026/p6-1.webp",
-        "img/csat-2026/p6-2.webp"
-      ]
+      "text_src": "typed",
+      "passage": "2026-P6"
     },
     {
       "id": "csat-2026-A-008",
@@ -185,19 +141,16 @@
       "set": "A",
       "subject": "Logical Reasoning and Analytical Ability",
       "topic": "Puzzles",
-      "stem": "The weight of X, in kg, is denoted by X. The weights of A, B, C, D, P,Q, Rand S are measured. Given : A+B+C+D=17 A+C=6 P+Q+S+D=15 P+Q+R+B=17 P=Rand Q=S Which one of the following statements is correct? (a) Band D together weigh less than the total weight of P and Q. (b) P and Q together weigh more than the total weight of A and C. (c) P weighs more than Q. (d) Q weighs more than P.",
+      "stem": "The weight of X, in kg, is denoted by X. The weights of A, B, C, D, P, Q, R and S are measured. Given:\nA + B + C + D = 17\nA + C = 6\nP + Q + S + D = 15\nP + Q + R + B = 17\nP = R and Q = S\nWhich one of the following statements is correct?",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "B and D together weigh less than the total weight of P and Q.",
+        "P and Q together weigh more than the total weight of A and C.",
+        "P weighs more than Q.",
+        "Q weighs more than P."
       ],
       "answer": "b",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/8-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-009",
@@ -206,19 +159,16 @@
       "set": "A",
       "subject": "Permutation, Combination & Probability",
       "topic": "Permutation and Combination",
-      "stem": "How many words can one form by shuffling the letters of the word QUEUE, if Q is always followed by U? The words thus formed need not necessarily have any meaning. (a) 6 (b) 8 (c) 10 (ad) 12",
+      "stem": "How many words can one form by shuffling the letters of the word QUEUE, if Q is always followed by U? The words thus formed need not necessarily have any meaning.",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "6",
+        "8",
+        "10",
+        "12"
       ],
       "answer": "d",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/9-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-010",
@@ -227,19 +177,16 @@
       "set": "A",
       "subject": "Time and Distance & Time and Work",
       "topic": "Speed, Time and Distance",
-      "stem": "X, Y and Z jump forward 4’, 6’ and 5’, respectively. At 8 AM, they all land on mark 199’, How many times will they all land on the same mark (need not be at the same moment) between mark 195’ and 1000’, if all of them cross mark 1000’ by 9 AM? (a) 11 (b) 12 (co) 13 (a) 14",
+      "stem": "X, Y and Z jump forward 4′, 6′ and 5′, respectively. At 8 AM, they all land on mark 199′. How many times will they all land on the same mark (need not be at the same moment) between mark 195′ and 1000′, if all of them cross mark 1000′ by 9 AM?",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "11",
+        "12",
+        "13",
+        "14"
       ],
       "answer": "d",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/10-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-011",
@@ -248,23 +195,17 @@
       "set": "A",
       "subject": "Comprehension",
       "topic": "Inference",
-      "stem": "Which of the following conclusions are valid? 1. Sport is more than just games; it is a way of life. 2. Sport can help mitigate the problems of seclusion among the young. 3. Earning laurels in sport can help one secure a job on the basis of an assigned quota. 4. Standard corporate sector skills cannot be learnt through sport. Select the answer using the code given below. (a) 1 and 3 only {b) 2 and 4 only (c) 1, 2 and 4 (d) 1,2 and 3",
+      "stem": "Which of the following conclusions are valid?\n1. Sport is more than just games; it is a way of life.\n2. Sport can help mitigate the problems of seclusion among the young.\n3. Earning laurels in sport can help one secure a job on the basis of an assigned quota.\n4. Standard corporate sector skills cannot be learnt through sport.\nSelect the answer using the code given below.",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "1 and 3 only",
+        "2 and 4 only",
+        "1, 2 and 4",
+        "1, 2 and 3"
       ],
       "answer": "d",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/11-1.webp"
-      ],
-      "passage": "2026-P11",
-      "contextScans": [
-        "img/csat-2026/p11-1.webp"
-      ]
+      "text_src": "typed",
+      "passage": "2026-P11"
     },
     {
       "id": "csat-2026-A-012",
@@ -273,23 +214,17 @@
       "set": "A",
       "subject": "Comprehension",
       "topic": "Inference",
-      "stem": "Which of the following statements is/are correct? . 1. Parents are not encouraging enough when it comes to children playing sport. 2. Participation in sporting activities can help develop life skills. 3. Sport as a way of life can help evolve the very nature of society itself. Select the answer using the code given below. (a) 1 and 3 (b) 2 and 3 {c) 2 only (a) 3 only",
+      "stem": "Which of the following statements is/are correct?\n1. Parents are not encouraging enough when it comes to children playing sport.\n2. Participation in sporting activities can help develop life skills.\n3. Sport as a way of life can help evolve the very nature of society itself.\nSelect the answer using the code given below.",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "1 and 3",
+        "2 and 3",
+        "2 only",
+        "3 only"
       ],
       "answer": "b",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/12-1.webp"
-      ],
-      "passage": "2026-P11",
-      "contextScans": [
-        "img/csat-2026/p11-1.webp"
-      ]
+      "text_src": "typed",
+      "passage": "2026-P11"
     },
     {
       "id": "csat-2026-A-013",
@@ -298,19 +233,16 @@
       "set": "A",
       "subject": "Logical Reasoning and Analytical Ability",
       "topic": "Puzzles",
-      "stem": "A toy T jumps forward or backward. In each forward jump, it moves 5’ forward whereas in each backward jump, it moves 2’ backward. If in 31 jumps, T moves exactly 15’ forward, then what is the difference of the number of forward and backward jumps? (a) 6 (b) 7 (c) 8 (ad) 9",
+      "stem": "A toy T jumps forward or backward. In each forward jump, it moves 5′ forward whereas in each backward jump, it moves 2′ backward. If in 31 jumps, T moves exactly 15′ forward, then what is the difference of the number of forward and backward jumps?",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "6",
+        "7",
+        "8",
+        "9"
       ],
       "answer": "d",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/13-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-014",
@@ -319,19 +251,16 @@
       "set": "A",
       "subject": "Logical Reasoning and Analytical Ability",
       "topic": "Circular seating arrangement",
-      "stem": "Eight persons P, Q, R, 8, T, U, Vand W sit around a round table in eight different seats placed with equal distance between any two consecutive seats. Both P and R are adjacent to Q. Both T and R are adjacent to S. Both U and Ware adjacent to V. Sand Ware on opposite chairs. If while going in the clockwise direction around the table from P, one meets R before T, then how many persons shall Q cross while moving in the clockwise direction around the table before meeting W? (a 5 (b) 4 (c) 2 (d) 1",
+      "stem": "Eight persons P, Q, R, S, T, U, V and W sit around a round table in eight different seats placed with equal distance between any two consecutive seats. Both P and R are adjacent to Q. Both T and R are adjacent to S. Both U and W are adjacent to V. S and W are on opposite chairs. If while going in the clockwise direction around the table from P, one meets R before T, then how many persons shall Q cross while moving in the clockwise direction around the table before meeting W?",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "5",
+        "4",
+        "2",
+        "1"
       ],
       "answer": "a",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/14-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-015",
@@ -340,19 +269,16 @@
       "set": "A",
       "subject": "Geometry & Mensuration",
       "topic": "Area and perimeter",
-      "stem": "The top of a table is rectangular and its dimensions are 6’ x 10’. Two rectangular portions of the table top are painted in blue colour; both these portions have dimensions 2.5’x 8’ and each of them has exactly two sides common with two edges of the table top. If the table is fixed to the ground and the remaining portion of the table top is painted in white, how many different patterns are possible when observed from above? (a) 2 (b) 4 () 6 (d) 8",
+      "stem": "The top of a table is rectangular and its dimensions are 6′ × 10′. Two rectangular portions of the table top are painted in blue colour; both these portions have dimensions 2.5′ × 8′ and each of them has exactly two sides common with two edges of the table top. If the table is fixed to the ground and the remaining portion of the table top is painted in white, how many different patterns are possible when observed from above?",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "2",
+        "4",
+        "6",
+        "8"
       ],
       "answer": "b",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/15-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-016",
@@ -361,23 +287,17 @@
       "set": "A",
       "subject": "Comprehension",
       "topic": "Inference",
-      "stem": "Which of the following statements is/are correct? 1. Real value should not change in the instance of static output cost and unchanged quantities against falling oil prices, 2. Deflators are to be used separately for inputs and outputs, and this is a practice universally adopted by all economies, Select the answer using the code given below. (a) 1 only (b) 2 only (c) Both 1 and 2 (@) Neither 1 nor 2",
+      "stem": "Which of the following statements is/are correct?\n1. Real value should not change in the instance of static output cost and unchanged quantities against falling oil prices.\n2. Deflators are to be used separately for inputs and outputs, and this is a practice universally adopted by all economies.\nSelect the answer using the code given below.",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
       ],
       "answer": "d",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/16-1.webp"
-      ],
-      "passage": "2026-P16",
-      "contextScans": [
-        "img/csat-2026/p16-1.webp"
-      ]
+      "text_src": "typed",
+      "passage": "2026-P16"
     },
     {
       "id": "csat-2026-A-017",
@@ -386,23 +306,17 @@
       "set": "A",
       "subject": "Comprehension",
       "topic": "Assumption",
-      "stem": "Which of the following assumptions is/are valid? 1. Deflation strategies can be used to make manufacturers appear to be doing better than they actually are. 2. When input and output prices are both deflated against a single input price, it is referred to as ‘double deflation’, Select the answer using thé code given below. (a) 1 only (b) 2 only (c) Both 1 and 2 (d) Neither 1 nor 2",
+      "stem": "Which of the following assumptions is/are valid?\n1. Deflation strategies can be used to make manufacturers appear to be doing better than they actually are.\n2. When input and output prices are both deflated against a single input price, it is referred to as ‘double deflation’.\nSelect the answer using the code given below.",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
       ],
       "answer": "a",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/17-1.webp"
-      ],
-      "passage": "2026-P16",
-      "contextScans": [
-        "img/csat-2026/p16-1.webp"
-      ]
+      "text_src": "typed",
+      "passage": "2026-P16"
     },
     {
       "id": "csat-2026-A-018",
@@ -411,19 +325,16 @@
       "set": "A",
       "subject": "General Mental Ability",
       "topic": "Letter Series",
-      "stem": "A pattern formed by two characters a and b is repeated more than once in the following string : x bxaxaxxaxax bab What is x x in the 7th and 8th positions from the left in the above string? (a) aa (b) ab (c) ba (a) bb",
+      "stem": "A pattern formed by two characters a and b is repeated more than once in the following string:\n× b × a × a × × a × a × b a b\nWhat is × × in the 7th and 8th positions from the left in the above string?",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "aa",
+        "ab",
+        "ba",
+        "bb"
       ],
       "answer": "d",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/18-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-019",
@@ -432,19 +343,16 @@
       "set": "A",
       "subject": "Basic Numeracy",
       "topic": "Powers and Unit Digit",
-      "stem": "If 10 x 1000xn = 75 x 2592 x 3275, where n is not divisible by 10, then the value of m is (a) 101 (b) 111 (c) 121 {q 131",
+      "stem": "If 10ᵐ × 1000 × n = 75²⁵ × 25³² × 32⁷⁵, where n is not divisible by 10, then the value of m is",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "101",
+        "111",
+        "121",
+        "131"
       ],
       "answer": "b",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/19-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-020",
@@ -453,19 +361,16 @@
       "set": "A",
       "subject": "Time and Distance & Time and Work",
       "topic": "Trains and crossing times",
-      "stem": "The speed of a train Tis 100 km per hour and the speed of a person P is 4 km per hour. T crosses P in 15 seconds, if P travels along the direction of motion of T. If P travels along the opposite direction of T, then in how much time does T cross P, in seconds, approximately? (a) 13-51. (b) 13-65 (c) 13-85 (dq) 14-05",
+      "stem": "The speed of a train T is 100 km per hour and the speed of a person P is 4 km per hour. T crosses P in 15 seconds, if P travels along the direction of motion of T. If P travels along the opposite direction of T, then in how much time does T cross P, in seconds, approximately?",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "13.51",
+        "13.65",
+        "13.85",
+        "14.05"
       ],
       "answer": "c",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/20-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-021",
@@ -474,19 +379,16 @@
       "set": "A",
       "subject": "Basic Numeracy",
       "topic": "Equations",
-      "stem": "For : <x < y<2, which of the following statements is/are always correct? Iox+ a <yt E x y IL vity? Pe M14 x? y x Select the answer using the code given below. (a) I only (b) II only (ec) Both I and II (d) Neither I nor II",
+      "stem": "For 1/3 < x < y < 2, which of the following statements is/are always correct?\nI. x + 1/x < y + 1/y\nII. √(1 + y²)/y < √(1 + x²)/x\nSelect the answer using the code given below.",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "I only",
+        "II only",
+        "Both I and II",
+        "Neither I nor II"
       ],
       "answer": "b",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/21-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-022",
@@ -495,19 +397,16 @@
       "set": "A",
       "subject": "Basic Numeracy",
       "topic": "HCF and LCM",
-      "stem": "What is the minimum number of times one needs to measure to get 298 litres of water from a tank, if the measuring cylinders have capacities 1 litre, 6 litres, 25 litres and 100 litres? (a) 4 (b) 5 () 9 (d) 13",
+      "stem": "What is the minimum number of times one needs to measure to get 298 litres of water from a tank, if the measuring cylinders have capacities 1 litre, 6 litres, 25 litres and 100 litres?",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "4",
+        "5",
+        "9",
+        "13"
       ],
       "answer": "b",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/22-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-023",
@@ -516,19 +415,16 @@
       "set": "A",
       "subject": "Logical Reasoning and Analytical Ability",
       "topic": "Puzzles",
-      "stem": "There are four types of weights, namely 1 kg, 2 kg, 5 kg and 10 kg. What is the maximum number of different ways one can measure 20 kg, if at least eight but not more than eleven weights of 1 kg are to be used while measuring? (a) 7 (b) 8 {c) 9 (d) 10",
+      "stem": "There are four types of weights, namely 1 kg, 2 kg, 5 kg and 10 kg. What is the maximum number of different ways one can measure 20 kg, if at least eight but not more than eleven weights of 1 kg are to be used while measuring?",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "7",
+        "8",
+        "9",
+        "10"
       ],
       "answer": "b",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/23-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-024",
@@ -537,20 +433,16 @@
       "set": "A",
       "subject": "Geometry & Mensuration",
       "topic": "Volume and surface area",
-      "stem": "A cut on a solid object divides the object into two parts where the new surfaces thus produced are plane. On the other hand, one single cut can be used to cut more than one object at a time. In an experiment, the total number of pieces produced by applying n cuts is denoted by x,. The experiment is performed on a solid cube where pieces remain unmoved after each cut. In this experiment, if after the third cut, the pieces are identical, then which of the ’ following is not a possible value for X4? (a) 16 (b) 12 () 8 (a) 5",
+      "stem": "A cut on a solid object divides the object into two parts where the new surfaces thus produced are plane. On the other hand, one single cut can be used to cut more than one object at a time. In an experiment, the total number of pieces produced by applying n cuts is denoted by xₙ. The experiment is performed on a solid cube where pieces remain unmoved after each cut. In this experiment, if after the third cut, the pieces are identical, then which of the following is not a possible value for x₄?",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "16",
+        "12",
+        "8",
+        "5"
       ],
       "answer": "a",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/24-1.webp",
-        "img/csat-2026/24-2.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-025",
@@ -559,19 +451,16 @@
       "set": "A",
       "subject": "Arithmetic",
       "topic": "Averages",
-      "stem": "The class average x in a test increases by 4 when the score of a student is rectified, whose corrected score is 100 instead of 0. Later, the score of another student was found to have been recorded as 81 in place of 56. If there are no other corrections and the final corrected average is y, then y-x is (a) 2 (b) 3 () 5 (a) 6",
+      "stem": "The class average x in a test increases by 4 when the score of a student is rectified, whose corrected score is 100 instead of 0. Later, the score of another student was found to have been recorded as 81 in place of 56. If there are no other corrections and the final corrected average is y, then y − x is",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "2",
+        "3",
+        "5",
+        "6"
       ],
       "answer": "b",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/25-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-026",
@@ -580,24 +469,17 @@
       "set": "A",
       "subject": "Comprehension",
       "topic": "Inference",
-      "stem": "Which of the following conclusions is /are valid? 1, Though SARS-CoV-2 and HMPV are similar viruses with somewhat different epidemiology, the former became a pandemic beéause it was novel and people had not been exposed to it in the past. 2. The two viruses have funda- mentally different impacts on human populations and should not therefore be dealt with in a similar manner, Select the answer using the code given below. (a) 1 only (b) 2 only (c) Both 1 and 2 (d) Neither 1 nor 2",
+      "stem": "Which of the following conclusions is/are valid?\n1. Though SARS-CoV-2 and HMPV are similar viruses with somewhat different epidemiology, the former became a pandemic because it was novel and people had not been exposed to it in the past.\n2. The two viruses have fundamentally different impacts on human populations and should not therefore be dealt with in a similar manner.\nSelect the answer using the code given below.",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
       ],
       "answer": "b",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/26-1.webp"
-      ],
-      "passage": "2026-P26",
-      "contextScans": [
-        "img/csat-2026/p26-1.webp",
-        "img/csat-2026/p26-2.webp"
-      ]
+      "text_src": "typed",
+      "passage": "2026-P26"
     },
     {
       "id": "csat-2026-A-027",
@@ -606,24 +488,17 @@
       "set": "A",
       "subject": "Comprehension",
       "topic": "Author's View",
-      "stem": "Which of the following reflect the intent of the writer in the above passage? 1. To evolve methodologies for objective analysis of the two viruses 2. To establish the epidemiological similarities and differences between the two viruses 3. To offer a better understanding of the remedies of HMPV when analysed in conjunction with SARS-CoV-2 : Select the answer using the code given below. (a) land2 (b) 2 and 3 (c) land 3 (d) None of the above",
+      "stem": "Which of the following reflect the intent of the writer in the above passage?\n1. To evolve methodologies for objective analysis of the two viruses\n2. To establish the epidemiological similarities and differences between the two viruses\n3. To offer a better understanding of the remedies of HMPV when analysed in conjunction with SARS-CoV-2\nSelect the answer using the code given below.",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "1 and 2",
+        "2 and 3",
+        "1 and 3",
+        "None of the above"
       ],
       "answer": "d",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/27-1.webp"
-      ],
-      "passage": "2026-P26",
-      "contextScans": [
-        "img/csat-2026/p26-1.webp",
-        "img/csat-2026/p26-2.webp"
-      ]
+      "text_src": "typed",
+      "passage": "2026-P26"
     },
     {
       "id": "csat-2026-A-028",
@@ -632,25 +507,17 @@
       "set": "A",
       "subject": "Comprehension",
       "topic": "Inference",
-      "stem": "Which of the following statements reflect the logical and rational inferences that can be drawn from the passage? 1, HMPV has, historically, had longer documentation of studies when compared with SARS-CoV-2. 2. The two viruses are different from each other and this results in markedly different outcomes amongst those affected. 3. Long-term impacts of the two viruses are dissimilar and this is an important differentiator between them. 4. One of the common factors between the two viruses is seasonal specificity. Select the answer using the code given below. (a) 1 and 2 only (b) 1, 2 and 3 (c}) 3 and4 (ad) 1 and 3 only",
+      "stem": "Which of the following statements reflect the logical and rational inferences that can be drawn from the passage?\n1. HMPV has, historically, had longer documentation of studies when compared with SARS-CoV-2.\n2. The two viruses are different from each other and this results in markedly different outcomes amongst those affected.\n3. Long-term impacts of the two viruses are dissimilar and this is an important differentiator between them.\n4. One of the common factors between the two viruses is seasonal specificity.\nSelect the answer using the code given below.",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "1 and 2 only",
+        "1, 2 and 3",
+        "3 and 4",
+        "1 and 3 only"
       ],
       "answer": "b",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/28-1.webp",
-        "img/csat-2026/28-2.webp"
-      ],
-      "passage": "2026-P26",
-      "contextScans": [
-        "img/csat-2026/p26-1.webp",
-        "img/csat-2026/p26-2.webp"
-      ]
+      "text_src": "typed",
+      "passage": "2026-P26"
     },
     {
       "id": "csat-2026-A-029",
@@ -659,19 +526,16 @@
       "set": "A",
       "subject": "Basic Numeracy",
       "topic": "Equations",
-      "stem": "Three variables x, y and z take values 2, 3, 4 or 5 such that their values are always distinct. If M and N denote the largest possible value and the smallest possible value, respectively, for the expression {(x x y+z} then M-N is (a) 11 (b) 12 (ec) 13 (ad) 14",
+      "stem": "Three variables x, y and z take values 2, 3, 4 or 5 such that their values are always distinct. If M and N denote the largest possible value and the smallest possible value, respectively, for the expression {(x × y) + z}, then M − N is",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "11",
+        "12",
+        "13",
+        "14"
       ],
       "answer": "c",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/29-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-030",
@@ -680,19 +544,16 @@
       "set": "A",
       "subject": "Basic Numeracy",
       "topic": "Number System",
-      "stem": "Suppose x, y and z are variables taking positive real numbers as their possible values. It is given that y is directly proportional to x? and x is inversely proportional to z. For z = a , the values of x and y are 5 and 50, respectively, If y= 98, what is z equal to? 1 (a) 7 1 (b) 5 5 (c) A (a) 1",
+      "stem": "Suppose x, y and z are variables taking positive real numbers as their possible values. It is given that y is directly proportional to x² and x is inversely proportional to z. For z = 7/25, the values of x and y are 5 and 50, respectively. If y = 98, what is z equal to?",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "1/7",
+        "1/5",
+        "5/7",
+        "1"
       ],
       "answer": "b",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/30-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-031",
@@ -701,23 +562,17 @@
       "set": "A",
       "subject": "Comprehension",
       "topic": "Assumption",
-      "stem": "Which of the following assumptions is/are valid? 1. Agricultural productivity has marched ahead in ‘the West because of the economies of scale facilitated by the adoption of AI tools. 2. Affordable AI tools rendered available in local languages can help Al-based solutions reach more and more small farmers. 3. Though penetration is as yet low, critical application areas deploying AI tools are already in use in India. Select the answer using the code given below. {a) 1,2 and 3 © (b) 2 only (c) 1 and 3 only (a) 2 and 3 only",
+      "stem": "Which of the following assumptions is/are valid?\n1. Agricultural productivity has marched ahead in the West because of the economies of scale facilitated by the adoption of AI tools.\n2. Affordable AI tools rendered available in local languages can help AI-based solutions reach more and more small farmers.\n3. Though penetration is as yet low, critical application areas deploying AI tools are already in use in India.\nSelect the answer using the code given below.",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "1, 2 and 3",
+        "2 only",
+        "1 and 3 only",
+        "2 and 3 only"
       ],
       "answer": "d",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/31-1.webp"
-      ],
-      "passage": "2026-P31",
-      "contextScans": [
-        "img/csat-2026/p31-1.webp"
-      ]
+      "text_src": "typed",
+      "passage": "2026-P31"
     },
     {
       "id": "csat-2026-A-032",
@@ -726,23 +581,17 @@
       "set": "A",
       "subject": "Comprehension",
       "topic": "Inference",
-      "stem": "Which of the following statements is/are not correct? 1. Tech-savvy farmers will drive the AgTech companies of the future. 2. The development of advisory services by the government programmes for the use of AI tools in agriculture would be helpful. 3. In the US and Europe, Al tools have replaced traditional agricultural practices, 4. The integration of large datasets for use in real-time agronomic analysis is already a reality. Select the answer using the code given below. (a) 1 and 3 only (b} 1, 3 and 4 (c) 2 and 4 (a) 3 only",
+      "stem": "Which of the following statements is/are not correct?\n1. Tech-savvy farmers will drive the AgTech companies of the future.\n2. The development of advisory services by the government programmes for the use of AI tools in agriculture would be helpful.\n3. In the US and Europe, AI tools have replaced traditional agricultural practices.\n4. The integration of large datasets for use in real-time agronomic analysis is already a reality.\nSelect the answer using the code given below.",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "1 and 3 only",
+        "1, 3 and 4",
+        "2 and 4",
+        "3 only"
       ],
       "answer": "a",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/32-1.webp"
-      ],
-      "passage": "2026-P31",
-      "contextScans": [
-        "img/csat-2026/p31-1.webp"
-      ]
+      "text_src": "typed",
+      "passage": "2026-P31"
     },
     {
       "id": "csat-2026-A-033",
@@ -751,19 +600,16 @@
       "set": "A",
       "subject": "Logical Reasoning and Analytical Ability",
       "topic": "Ranking and Order",
-      "stem": "P, OQ, R, Sand T are ranked 1 to 5 (not necessarily in that order). The rank of P is 4, the rank of Qis not 5, the rank of R is 1, the rank of Sis not 2, the rank of T is not 3. Then which of the following is/are correct? I, If the rank of Sis 3, then that of T is 2. . Il. If the rank of Qis 3, then that of T is 5. Select the answer using the code given below. ~ (a) 1 only (b) II only (c) Both I and II (a) Neither I nor II",
+      "stem": "P, Q, R, S and T are ranked 1 to 5 (not necessarily in that order). The rank of P is 4, the rank of Q is not 5, the rank of R is 1, the rank of S is not 2, the rank of T is not 3. Then which of the following is/are correct?\nI. If the rank of S is 3, then that of T is 2.\nII. If the rank of Q is 3, then that of T is 5.\nSelect the answer using the code given below.",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "I only",
+        "II only",
+        "Both I and II",
+        "Neither I nor II"
       ],
       "answer": "d",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/33-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-034",
@@ -772,19 +618,16 @@
       "set": "A",
       "subject": "Logical Reasoning and Analytical Ability",
       "topic": "Puzzles",
-      "stem": "Two identical straight rods are painted in five distinct colours so that each of them gets divided into five equal parts along the length. In one of them, the portions are marked Pl, P2, P3, P4 and P5 (not necessarily in that order) whereas in the other, they are marked (Q], Q2, 03, 04 and Q5 (not necessarily in that order). When the rods are kept parallel to each other side by side, Pl and Q3 match, P4 matches Q1 or Q2, and 4 matches P3 or PS. If Q3 and Q5 are adjacent, which of the following is/are possible? I. Q3is marked at the middle portion of the straight rod. Il, P2is marked at one of the extreme portions of the straight rod. Select the answer using the code given below. (a) I only (b) Il only (c) Both I and I (a) Neither I nor II",
+      "stem": "Two identical straight rods are painted in five distinct colours so that each of them gets divided into five equal parts along the length. In one of them, the portions are marked P1, P2, P3, P4 and P5 (not necessarily in that order) whereas in the other, they are marked Q1, Q2, Q3, Q4 and Q5 (not necessarily in that order). When the rods are kept parallel to each other side by side, P1 and Q3 match, P4 matches Q1 or Q2, and Q4 matches P3 or P5. If Q3 and Q5 are adjacent, which of the following is/are possible?\nI. Q3 is marked at the middle portion of the straight rod.\nII. P2 is marked at one of the extreme portions of the straight rod.\nSelect the answer using the code given below.",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "I only",
+        "II only",
+        "Both I and II",
+        "Neither I nor II"
       ],
       "answer": "c",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/34-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-035",
@@ -793,19 +636,16 @@
       "set": "A",
       "subject": "Logical Reasoning and Analytical Ability",
       "topic": "Ranking and Order",
-      "stem": "Seven persons A, B, Cc, D, E, F and G travel by three cars X, Y, Z. A and another two of them travel by X. Only E travels with GC travels by Z, but ’Bdoes not travel by Y. Besides, A and Bdo not travel by the same car. Then which of the following are correct? I. No one travels alone. i. Only D travels with F. Ill. Only C travels with B. Select the answer using the code given below. (a) I and II only (b) 1 and Il only (c) II and II only (a) All the three",
+      "stem": "Seven persons A, B, C, D, E, F and G travel by three cars X, Y, Z. A and another two of them travel by X. Only E travels with G. C travels by Z, but B does not travel by Y. Besides, A and B do not travel by the same car. Then which of the following are correct?\nI. No one travels alone.\nII. Only D travels with F.\nIII. Only C travels with B.\nSelect the answer using the code given below.",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "I and II only",
+        "I and III only",
+        "II and III only",
+        "All the three"
       ],
       "answer": "b",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/35-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-036",
@@ -814,19 +654,16 @@
       "set": "A",
       "subject": "Logical Reasoning and Analytical Ability",
       "topic": "Statements and Conclusions",
-      "stem": "There are four statements X,Y, Z and W. Their relations are as follows : _ If X is incorrect, then so is Z; if Y is incorrect, then W is correct; if W is correct, then X is incorrect. Which of the following is/are correct? I. If X is correct, then so is Y. I. If Z is correct, then it is not necessary that Y is correct. Select the answer using the code given below. {a) 1 only (b) II only (c) Both I and I (a) Neither I nor II",
+      "stem": "There are four statements X, Y, Z and W. Their relations are as follows:\nIf X is incorrect, then so is Z; if Y is incorrect, then W is correct; if W is correct, then X is incorrect.\nWhich of the following is/are correct?\nI. If X is correct, then so is Y.\nII. If Z is correct, then it is not necessary that Y is correct.\nSelect the answer using the code given below.",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "I only",
+        "II only",
+        "Both I and II",
+        "Neither I nor II"
       ],
       "answer": "a",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/36-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-037",
@@ -835,19 +672,16 @@
       "set": "A",
       "subject": "Time and Distance & Time and Work",
       "topic": "Speed, Time and Distance",
-      "stem": "X and Y are two runners who run for the same duration of time on the same circular track. They started running at the same time in the same direction with uniform speeds. When X completed 7 rounds, Y did exactly 5. After completing 5 rounds, Y changed his direction and started running in the opposite direction with speed which is double of his earlier speed. On the other hand, X continued to run with the same : speed. They stopped running when X completed exactly 21 rounds. How many times did X and Y meet after they had started and before they finally stopped? (a) 35 (b) 34 fe 31 (a) 29",
+      "stem": "X and Y are two runners who run for the same duration of time on the same circular track. They started running at the same time in the same direction with uniform speeds. When X completed 7 rounds, Y did exactly 5. After completing 5 rounds, Y changed his direction and started running in the opposite direction with speed which is double of his earlier speed. On the other hand, X continued to run with the same speed. They stopped running when X completed exactly 21 rounds. How many times did X and Y meet after they had started and before they finally stopped?",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "35",
+        "34",
+        "31",
+        "29"
       ],
       "answer": "a",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/37-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-038",
@@ -856,19 +690,16 @@
       "set": "A",
       "subject": "Basic Numeracy",
       "topic": "Equations",
-      "stem": "In an objective type question paper, 5 marks are awarded for a correct answer and 2 marks are deducted for a wrong answer. A student attempted all the questions and got a score of 69. Had he been awarded 4 marks for a correct answer and 1 mark deducted for a wrong answer, he would have scored 84. How many questions were there in the question paper? (a) 99 . (b) 81 (} 84 (a) 79",
+      "stem": "In an objective type question paper, 5 marks are awarded for a correct answer and 2 marks are deducted for a wrong answer. A student attempted all the questions and got a score of 69. Had he been awarded 4 marks for a correct answer and 1 mark deducted for a wrong answer, he would have scored 84. How many questions were there in the question paper?",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "99",
+        "81",
+        "84",
+        "79"
       ],
       "answer": "b",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/38-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-039",
@@ -877,23 +708,17 @@
       "set": "A",
       "subject": "Comprehension",
       "topic": "Inference",
-      "stem": "Which of the following conclusions is/are valid? 1. Only a_ serious offence as categorised by the revised JJ Act, justifies the transfer of a case to the adult judicial system. 2. The JJ Act, 2021, categorises an offence as a serious offence based on the maximum sentence it carries, rather than on the minimum sentence. Select the answer using the code given below. (a) 1 only (b) 2 only (c) Both 1 and 2 (d) Neither 1 nor 2",
+      "stem": "Which of the following conclusions is/are valid?\n1. Only a serious offence as categorised by the revised JJ Act, justifies the transfer of a case to the adult judicial system.\n2. The JJ Act, 2021, categorises an offence as a serious offence based on the maximum sentence it carries, rather than on the minimum sentence.\nSelect the answer using the code given below.",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
       ],
       "answer": "b",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/39-1.webp"
-      ],
-      "passage": "2026-P39",
-      "contextScans": [
-        "img/csat-2026/p39-1.webp"
-      ]
+      "text_src": "typed",
+      "passage": "2026-P39"
     },
     {
       "id": "csat-2026-A-040",
@@ -902,23 +727,17 @@
       "set": "A",
       "subject": "Comprehension",
       "topic": "Inference",
-      "stem": "Which of the following statements is/are correct? 1. If an offence has no minimum prescribed punishment, it cannot be considered heinous as per the JJ Act, 2015. 2. As per the JJ Act, 2021, an offence for which there is a provision for a maximum sentence of seven years or more, but no minimum sentence, is to be considered a serious offence. Select the answer using the code given below. {a) 1 only (b) 2 only (c) Both 1 and 2 (d) Neither 1 nor 2",
+      "stem": "Which of the following statements is/are correct?\n1. If an offence has no minimum prescribed punishment, it cannot be considered heinous as per the JJ Act, 2015.\n2. As per the JJ Act, 2021, an offence for which there is a provision for a maximum sentence of seven years or more, but no minimum sentence, is to be considered a serious offence.\nSelect the answer using the code given below.",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
       ],
       "answer": "c",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/40-1.webp"
-      ],
-      "passage": "2026-P39",
-      "contextScans": [
-        "img/csat-2026/p39-1.webp"
-      ]
+      "text_src": "typed",
+      "passage": "2026-P39"
     },
     {
       "id": "csat-2026-A-041",
@@ -927,19 +746,16 @@
       "set": "A",
       "subject": "Time and Distance & Time and Work",
       "topic": "Speed, Time and Distance",
-      "stem": "An explosion takes place at a certain distance from an army camp. As soon as the sensor in the camp receives the sound of the explosion, a drone starts flying towards the spot of explosion. The drone clicks a picture from the spot and the camp receives it at the same time. Immediately another drone starts flying to the spot and it also sends a picture as soon as it reaches the spot. The two pictures were received at 5:02 PM and 5:05 PM, respectively. If the speed of the drones is 30 m/s, at what time did the explosion take place? Assume that the speed of sound is 300 m/s. (a) 4:59:00 PM (b) 4:59:02 PM (c) 4:58:42 PM (d) 4:56:32 PM",
+      "stem": "An explosion takes place at a certain distance from an army camp. As soon as the sensor in the camp receives the sound of the explosion, a drone starts flying towards the spot of explosion. The drone clicks a picture from the spot and the camp receives it at the same time. Immediately another drone starts flying to the spot and it also sends a picture as soon as it reaches the spot. The two pictures were received at 5:02 PM and 5:05 PM, respectively. If the speed of the drones is 30 m/s, at what time did the explosion take place? Assume that the speed of sound is 300 m/s.",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "4:59:00 PM",
+        "4:59:02 PM",
+        "4:58:42 PM",
+        "4:56:32 PM"
       ],
       "answer": "c",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/41-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-042",
@@ -948,19 +764,16 @@
       "set": "A",
       "subject": "Basic Numeracy",
       "topic": "Powers and Unit Digit",
-      "stem": "The digit in the unit place of the number 6129 4.7307 jg (a) 2 (b) 4 {) 8 (dq) 6 .",
+      "stem": "The digit in the unit place of the number 6¹²⁹ × 7³⁰⁷ is",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "2",
+        "4",
+        "8",
+        "6"
       ],
       "answer": "c",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/42-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-043",
@@ -969,19 +782,16 @@
       "set": "A",
       "subject": "Arithmetic",
       "topic": "Percentages",
-      "stem": "A person saves 10% of his salary every month. If his salary increases by 12% and the expenditure increases by 10%, then what will be the change in his saving per month? (a) 20% increase (b) 30% increase (c) 03% decrease (d) 02% decrease",
+      "stem": "A person saves 10% of his salary every month. If his salary increases by 12% and the expenditure increases by 10%, then what will be the change in his saving per month?",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "20% increase",
+        "30% increase",
+        "03% decrease",
+        "02% decrease"
       ],
       "answer": "b",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/43-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-044",
@@ -990,19 +800,16 @@
       "set": "A",
       "subject": "Logical Reasoning and Analytical Ability",
       "topic": "Blood Relations",
-      "stem": "P has a son anda daughter. S is the mother of T. Sis R’s spouse. Qand R are children of P. Then how is Q related to S? (a) Qis a sister of S (b) Qis a daughter of $ (c) Q is the mother of S (a) Qis a sister of the husband of Ss",
+      "stem": "P has a son and a daughter. S is the mother of T. S is R’s spouse. Q and R are children of P. Then how is Q related to S?",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "Q is a sister of S",
+        "Q is a daughter of S",
+        "Q is the mother of S",
+        "Q is a sister of the husband of S"
       ],
       "answer": "d",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/44-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-045",
@@ -1011,19 +818,16 @@
       "set": "A",
       "subject": "Permutation, Combination & Probability",
       "topic": "Permutation and Combination",
-      "stem": "How many three-digit numbers can be expressed as an integral power of 2? (a) 1 (b) 2 () 3 (@ 4",
+      "stem": "How many three-digit numbers can be expressed as an integral power of 2?",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "1",
+        "2",
+        "3",
+        "4"
       ],
       "answer": "c",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/45-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-046",
@@ -1032,24 +836,17 @@
       "set": "A",
       "subject": "Comprehension",
       "topic": "Inference",
-      "stem": "Which of the following inferences is/are correct? 1. The source of the energy we consume is the key to the battle for cleaner air. 2. Bans are effective where the will is strong and the people are convinced that such bans are for the greater good of society. 3. There is judicial approval for a policy that intervenes fiscally to facilitate benevolent pricing for cleaner fuel. Select the answer using the code given below. (a) 1 and 2 (b) 2 and 3 (c) 1 and 3 (d) 1 only",
+      "stem": "Which of the following inferences is/are correct?\n1. The source of the energy we consume is the key to the battle for cleaner air.\n2. Bans are effective where the will is strong and the people are convinced that such bans are for the greater good of society.\n3. There is judicial approval for a policy that intervenes fiscally to facilitate benevolent pricing for cleaner fuel.\nSelect the answer using the code given below.",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "1 and 2",
+        "2 and 3",
+        "1 and 3",
+        "1 only"
       ],
       "answer": "c",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/46-1.webp"
-      ],
-      "passage": "2026-P46",
-      "contextScans": [
-        "img/csat-2026/p46-1.webp",
-        "img/csat-2026/p46-2.webp"
-      ]
+      "text_src": "typed",
+      "passage": "2026-P46"
     },
     {
       "id": "csat-2026-A-047",
@@ -1058,24 +855,17 @@
       "set": "A",
       "subject": "Comprehension",
       "topic": "Inference",
-      "stem": "Which of the following statements is/are correct? 1. Thermal power stations in Delhi were required to summarily shut down. 2. CNG supplies had to be assured once diesel vehicles were prohibited from plying. 3. The Supreme Court banned the use of coal across the National Capital Region. Select the answer using the code given below. fa) land 2 (b) 3 only (c) 2 only (a) 2 and 3",
+      "stem": "Which of the following statements is/are correct?\n1. Thermal power stations in Delhi were required to summarily shut down.\n2. CNG supplies had to be assured once diesel vehicles were prohibited from plying.\n3. The Supreme Court banned the use of coal across the National Capital Region.\nSelect the answer using the code given below.",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "1 and 2",
+        "3 only",
+        "2 only",
+        "2 and 3"
       ],
       "answer": "c",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/47-1.webp"
-      ],
-      "passage": "2026-P46",
-      "contextScans": [
-        "img/csat-2026/p46-1.webp",
-        "img/csat-2026/p46-2.webp"
-      ]
+      "text_src": "typed",
+      "passage": "2026-P46"
     },
     {
       "id": "csat-2026-A-048",
@@ -1084,19 +874,16 @@
       "set": "A",
       "subject": "Logical Reasoning and Analytical Ability",
       "topic": "Syllogism",
-      "stem": "Consider the following statements : . Every red is blue. Every blue is green, Every green is yellow. Which of the following statements denoted by P, Q and R are correct? P, Every blue is yellow. Q. Every red is green. . R. Every red is yellow. Select the answer using the code given below. (a) P and Q only (b) Q and R only . (c) P and R only (ad) P,Q andR j",
+      "stem": "Consider the following statements:\nEvery red is blue. Every blue is green. Every green is yellow.\nWhich of the following statements denoted by P, Q and R are correct?\nP. Every blue is yellow.\nQ. Every red is green.\nR. Every red is yellow.\nSelect the answer using the code given below.",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "P and Q only",
+        "Q and R only",
+        "P and R only",
+        "P, Q and R"
       ],
       "answer": "d",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/48-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-049",
@@ -1105,19 +892,16 @@
       "set": "A",
       "subject": "Basic Numeracy",
       "topic": "Digits",
-      "stem": "How many times does 5 appear in all two-digit positive integers? ; (a) 18 (b) 19 (c) 20 (d) 21",
+      "stem": "How many times does 5 appear in all two-digit positive integers?",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "18",
+        "19",
+        "20",
+        "21"
       ],
       "answer": "b",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/49-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-050",
@@ -1126,19 +910,16 @@
       "set": "A",
       "subject": "Time and Distance & Time and Work",
       "topic": "Speed, Time and Distance",
-      "stem": "X travels 6 km on a bicycle with average speeds of 5 km per hour, 10 km per hour and 4 km per hour during the first 1 km, the next 2 km and the remaining 3 km, respectively. Y travels the same distances with average speeds of 4 km per hour, 10 km per hour and 5 km per hour, respectively. How many minutes early will Y complete the journey if both X and Y start at the same time? (a) 3 (b) 4 () 5 (a) 6",
+      "stem": "X travels 6 km on a bicycle with average speeds of 5 km per hour, 10 km per hour and 4 km per hour during the first 1 km, the next 2 km and the remaining 3 km, respectively. Y travels the same distances with average speeds of 4 km per hour, 10 km per hour and 5 km per hour, respectively. How many minutes early will Y complete the journey if both X and Y start at the same time?",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "3",
+        "4",
+        "5",
+        "6"
       ],
       "answer": "d",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/50-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-051",
@@ -1147,19 +928,16 @@
       "set": "A",
       "subject": "Logical Reasoning and Analytical Ability",
       "topic": "Puzzles",
-      "stem": "Seven cubes are identical in shape. Out of these, the weight of each of the six cubes is equal and the weight of the remaining cube is less than the weight of any other cube. A balance is used to identify the lightest cube. What is the minimum number of attempts required to distinguish the odd cube with certainty? (a) 2 (b) 3 () 4 (dq) 1",
+      "stem": "Seven cubes are identical in shape. Out of these, the weight of each of the six cubes is equal and the weight of the remaining cube is less than the weight of any other cube. A balance is used to identify the lightest cube. What is the minimum number of attempts required to distinguish the odd cube with certainty?",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "2",
+        "3",
+        "4",
+        "1"
       ],
       "answer": "a",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/51-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-052",
@@ -1168,24 +946,17 @@
       "set": "A",
       "subject": "Comprehension",
       "topic": "Implication",
-      "stem": "Which one among the following statements most appropriately reflects the point of view of the given passage? (a) If Al were to take over customer service, there would be no work left ‘for human subjects to do. (b) Irritating voice menus and email could not achieve human redundancy to the extent that AI might. . (c) The value of human intervention in the workplace affected by AI might be enhanced through redirection towards more fulfilling tasks. (d) Unlike previous waves in customer- service technology, Al has raised the alarm of worker replacement.",
+      "stem": "Which one among the following statements most appropriately reflects the point of view of the given passage?",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "If AI were to take over customer service, there would be no work left for human subjects to do.",
+        "Irritating voice menus and email could not achieve human redundancy to the extent that AI might.",
+        "The value of human intervention in the workplace affected by AI might be enhanced through redirection towards more fulfilling tasks.",
+        "Unlike previous waves in customer-service technology, AI has raised the alarm of worker replacement."
       ],
       "answer": "c",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/52-1.webp",
-        "img/csat-2026/52-2.webp"
-      ],
-      "passage": "2026-P52",
-      "contextScans": [
-        "img/csat-2026/p52-1.webp"
-      ]
+      "text_src": "typed",
+      "passage": "2026-P52"
     },
     {
       "id": "csat-2026-A-053",
@@ -1194,23 +965,17 @@
       "set": "A",
       "subject": "Comprehension",
       "topic": "Inference",
-      "stem": "Which of the following conclusions, made on the basis of the given passage, is/are correct? 1. The advent of new customer-service technology had invariably sparked fears about job losses. 2. Often it is found that instead of job losses, alternative channels - for employee engagement are discovered while certain tasks are replaced by technology. 3. The advent of technology inevitably leads to stressful outcomes. Select the answer using the code given below. (a) 1 and 3 (b) 2 only {c) 3 only (ad) 1 and 2",
+      "stem": "Which of the following conclusions, made on the basis of the given passage, is/are correct?\n1. The advent of new customer-service technology had invariably sparked fears about job losses.\n2. Often it is found that instead of job losses, alternative channels for employee engagement are discovered while certain tasks are replaced by technology.\n3. The advent of technology inevitably leads to stressful outcomes.\nSelect the answer using the code given below.",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "1 and 3",
+        "2 only",
+        "3 only",
+        "1 and 2"
       ],
       "answer": "d",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/53-1.webp"
-      ],
-      "passage": "2026-P52",
-      "contextScans": [
-        "img/csat-2026/p52-1.webp"
-      ]
+      "text_src": "typed",
+      "passage": "2026-P52"
     },
     {
       "id": "csat-2026-A-054",
@@ -1219,23 +984,17 @@
       "set": "A",
       "subject": "Comprehension",
       "topic": "Inference",
-      "stem": "Which of the following conclusions is/are correct? 1. All landlords essentially have some 5 goodness trapped within them. 2. The common grazing grounds of a village are intended for use by the cattle of that village. 3. Landlords who believe in tradition tend to be more concerned about their tenants. 4. Winds later in the day tend to be cooler post the hot winds of the morning. Select the answer using the code given below. (a) land3 (b) 2 and 4 {c) 3 only (d) 2 only",
+      "stem": "Which of the following conclusions is/are correct?\n1. All landlords essentially have some goodness trapped within them.\n2. The common grazing grounds of a village are intended for use by the cattle of that village.\n3. Landlords who believe in tradition tend to be more concerned about their tenants.\n4. Winds later in the day tend to be cooler post the hot winds of the morning.\nSelect the answer using the code given below.",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "1 and 3",
+        "2 and 4",
+        "3 only",
+        "2 only"
       ],
       "answer": "c",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/54-1.webp"
-      ],
-      "passage": "2026-P54",
-      "contextScans": [
-        "img/csat-2026/p54-1.webp"
-      ]
+      "text_src": "typed",
+      "passage": "2026-P54"
     },
     {
       "id": "csat-2026-A-055",
@@ -1244,23 +1003,17 @@
       "set": "A",
       "subject": "Comprehension",
       "topic": "Inference",
-      "stem": "Which of the following statements are not correct? 1. The landholdings of Rai Sahib were currently not being used for farming. 2. Temperamentally, Rai Sahib was as greedy as other landlords. 3. It cannot be ascertained that Rai Sahib could have made some money by leasing out the grazing land. 4. It may be asserted that Rai Sahib valued his tenants and wanted to protect their livelihood. Select the answer using the code given below. (a) 1 and 2 only (b) 1 and 3 only (c) 3 and 4 (a) 1,2 and 3",
+      "stem": "Which of the following statements are not correct?\n1. The landholdings of Rai Sahib were currently not being used for farming.\n2. Temperamentally, Rai Sahib was as greedy as other landlords.\n3. It cannot be ascertained that Rai Sahib could have made some money by leasing out the grazing land.\n4. It may be asserted that Rai Sahib valued his tenants and wanted to protect their livelihood.\nSelect the answer using the code given below.",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "1 and 2 only",
+        "1 and 3 only",
+        "3 and 4",
+        "1, 2 and 3"
       ],
       "answer": "d",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/55-1.webp"
-      ],
-      "passage": "2026-P54",
-      "contextScans": [
-        "img/csat-2026/p54-1.webp"
-      ]
+      "text_src": "typed",
+      "passage": "2026-P54"
     },
     {
       "id": "csat-2026-A-056",
@@ -1269,19 +1022,16 @@
       "set": "A",
       "subject": "Logical Reasoning and Analytical Ability",
       "topic": "Direction Sense",
-      "stem": "A person facing the East travels 4 km straight and then turns right and travels 3 km, then further turns left and travels 2 km and finally turns left and travels 3 km. The minimum distance between the final point and the initial point, and the direction in which the person is facing at the final point are, respectively (a) 12 km, East (b) 6 km, East (c) 8 km, North (a) 6 km, North",
+      "stem": "A person facing the East travels 4 km straight and then turns right and travels 3 km, then further turns left and travels 2 km and finally turns left and travels 3 km. The minimum distance between the final point and the initial point, and the direction in which the person is facing at the final point are, respectively",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "12 km, East",
+        "6 km, East",
+        "8 km, North",
+        "6 km, North"
       ],
       "answer": "d",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/56-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-057",
@@ -1290,19 +1040,16 @@
       "set": "A",
       "subject": "General Mental Ability",
       "topic": "Number Series",
-      "stem": "In a sequence of numbers, each number other than the first two is the sum of the two immediately preceding numbers from it. If the first two numbers in the sequence are 4 and 7, then the sixth number is (a) 29 (b) 37 (c) 43 (a) 47",
+      "stem": "In a sequence of numbers, each number other than the first two is the sum of the two immediately preceding numbers from it. If the first two numbers in the sequence are 4 and 7, then the sixth number is",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "29",
+        "37",
+        "43",
+        "47"
       ],
       "answer": "d",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/57-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-058",
@@ -1311,19 +1058,16 @@
       "set": "A",
       "subject": "Arithmetic",
       "topic": "Ratio and Proportion",
-      "stem": "The ratio of male to female workers in two companies A and Bis 13:10 and7:5, respectively. If both-the companies have the same number of female workers, then what is the ratio of the total number of workers in A to those in B? (a) 24:23 (b) 23:24 (c) 18:17 (ad) 27:18",
+      "stem": "The ratio of male to female workers in two companies A and B is 13:10 and 7:5, respectively. If both the companies have the same number of female workers, then what is the ratio of the total number of workers in A to those in B?",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "24:23",
+        "23:24",
+        "18:17",
+        "27:18"
       ],
       "answer": "b",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/58-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-059",
@@ -1332,19 +1076,16 @@
       "set": "A",
       "subject": "Basic Numeracy",
       "topic": "HCF and LCM",
-      "stem": "If the product of the HCF and LCM of two distinct numbers is the cube of one of the numbers, then which of the following statements is/are correct? J. The difference of the numbers is an even number. Il. One of the numbers is a perfect square. Select the answer using the code given below. (a) 1 only (b) II only (c) Both I and Il (d) Neither I nor II",
+      "stem": "If the product of the HCF and LCM of two distinct numbers is the cube of one of the numbers, then which of the following statements is/are correct?\nI. The difference of the numbers is an even number.\nII. One of the numbers is a perfect square.\nSelect the answer using the code given below.",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "I only",
+        "II only",
+        "Both I and II",
+        "Neither I nor II"
       ],
       "answer": "c",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/59-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-060",
@@ -1353,19 +1094,16 @@
       "set": "A",
       "subject": "Basic Numeracy",
       "topic": "Divisibility and Remainders",
-      "stem": "If x and yare two digits and the number 4x5y790 is divisible by 11, then what is the remainder, if x+y is divided by 11? (a) 1 (b) 3 () 5 (da) 7",
+      "stem": "If x and y are two digits and the number 4x5y790 is divisible by 11, then what is the remainder, if x + y is divided by 11?",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "1",
+        "3",
+        "5",
+        "7"
       ],
       "answer": "d",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/60-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-061",
@@ -1374,24 +1112,17 @@
       "set": "A",
       "subject": "Comprehension",
       "topic": "Inference",
-      "stem": "Which of the following statements is/are correct? 1. Radical action can also be attributed to mild surrender where one acts against societal expectations. 2. Submitting to one’s limitations, given the effect of age and other factors, ought not to be conflated with laziness. 3. ‘Leading man’ usually refers to one who plays the lead role in a movie; in this instance the implication is that Hugh Grant is performing the role of not an action hero, but that of a resting one! Select the answer using the code given below. (a) 1 and 2 only {b) 2 and 3 only (c) 1, 2 and 3 (d) 3 only",
+      "stem": "Which of the following statements is/are correct?\n1. Radical action can also be attributed to mild surrender where one acts against societal expectations.\n2. Submitting to one’s limitations, given the effect of age and other factors, ought not to be conflated with laziness.\n3. ‘Leading man’ usually refers to one who plays the lead role in a movie; in this instance the implication is that Hugh Grant is performing the role of not an action hero, but that of a resting one!\nSelect the answer using the code given below.",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3",
+        "3 only"
       ],
       "answer": "c",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/61-1.webp",
-        "img/csat-2026/61-2.webp"
-      ],
-      "passage": "2026-P61",
-      "contextScans": [
-        "img/csat-2026/p61-1.webp"
-      ]
+      "text_src": "typed",
+      "passage": "2026-P61"
     },
     {
       "id": "csat-2026-A-062",
@@ -1400,23 +1131,17 @@
       "set": "A",
       "subject": "Comprehension",
       "topic": "Inference",
-      "stem": "Which of the following statements is/are correct? 1. Hugh Grant was watching, from the Royal Box, the men’s semifinal match on Centre Court between Flavio Cobolli and Novak Djokovic. 2. The phrase ‘unexpected ace’ in the context uses a term from the game of tennis to highlight Hugh Grant’s somewhat uncharacteristic act of catching ‘forty winks’; an act that is viewed with opprobrium. : 3. Grant subjects the demands of society to the wisdom of his body. Select the answer using the code given below. . (a) 1 and 2 (b) 3 only (c) 2 and 3 (d) 2 only",
+      "stem": "Which of the following statements is/are correct?\n1. Hugh Grant was watching, from the Royal Box, the men’s semifinal match on Centre Court between Flavio Cobolli and Novak Djokovic.\n2. The phrase ‘unexpected ace’ in the context uses a term from the game of tennis to highlight Hugh Grant’s somewhat uncharacteristic act of catching ‘forty winks’; an act that is viewed with opprobrium.\n3. Grant subjects the demands of society to the wisdom of his body.\nSelect the answer using the code given below.",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "1 and 2",
+        "3 only",
+        "2 and 3",
+        "2 only"
       ],
       "answer": "b",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/62-1.webp"
-      ],
-      "passage": "2026-P61",
-      "contextScans": [
-        "img/csat-2026/p61-1.webp"
-      ]
+      "text_src": "typed",
+      "passage": "2026-P61"
     },
     {
       "id": "csat-2026-A-063",
@@ -1425,24 +1150,17 @@
       "set": "A",
       "subject": "Comprehension",
       "topic": "Inference",
-      "stem": "Which of the following conclusions are correct? 1. In the breakaway phase, economic progress is slow for the technology followers. 2, In the catch-up phase, leaders stagnate and followers, therefore, - close the gap between them and the leaders. 3. In the fine-tuning phase, technology is exhausted, as it were, _ and both leaders and followers attempt to extract leftover benefits, leading to more or less similar per capita income levels. 4. Industrial technology followed scavenging, which preceded hunting, which itself was followed by farming. Select the answer using the code given below. (a) 3 and 4 only (b) 1, 2, 3 and 4 (c) 1 and 2 only (a) 2, 3 and 4 only",
+      "stem": "Which of the following conclusions are correct?\n1. In the breakaway phase, economic progress is slow for the technology followers.\n2. In the catch-up phase, leaders stagnate and followers, therefore, close the gap between them and the leaders.\n3. In the fine-tuning phase, technology is exhausted, as it were, and both leaders and followers attempt to extract leftover benefits, leading to more or less similar per capita income levels.\n4. Industrial technology followed scavenging, which preceded hunting, which itself was followed by farming.\nSelect the answer using the code given below.",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "3 and 4 only",
+        "1, 2, 3 and 4",
+        "1 and 2 only",
+        "2, 3 and 4 only"
       ],
       "answer": "a",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/63-1.webp",
-        "img/csat-2026/63-2.webp"
-      ],
-      "passage": "2026-P63",
-      "contextScans": [
-        "img/csat-2026/p63-1.webp"
-      ]
+      "text_src": "typed",
+      "passage": "2026-P63"
     },
     {
       "id": "csat-2026-A-064",
@@ -1451,23 +1169,17 @@
       "set": "A",
       "subject": "Comprehension",
       "topic": "Inference",
-      "stem": "Which of the following statements is/are correct? 1. The convergence model divides nations into three phases of economic progress. 2. At the heart of the convergence theory is the closing of the gap between labour and productivity. 3. Technology leaders typically have arrived earlier at different economic eras. 4. The time period covered by the convergence theory presented herein encompasses, as mentioned, 4012200 years. Select the answer using the code given below. (a) 2 and 4 (b) 2 and 3 (c) 3 only (ad) 1, 3 and 4",
+      "stem": "Which of the following statements is/are correct?\n1. The convergence model divides nations into three phases of economic progress.\n2. At the heart of the convergence theory is the closing of the gap between labour and productivity.\n3. Technology leaders typically have arrived earlier at different economic eras.\n4. The time period covered by the convergence theory presented herein encompasses, as mentioned, 4012200 years.\nSelect the answer using the code given below.",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "2 and 4",
+        "2 and 3",
+        "3 only",
+        "1, 3 and 4"
       ],
       "answer": "b",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/64-1.webp"
-      ],
-      "passage": "2026-P63",
-      "contextScans": [
-        "img/csat-2026/p63-1.webp"
-      ]
+      "text_src": "typed",
+      "passage": "2026-P63"
     },
     {
       "id": "csat-2026-A-065",
@@ -1476,19 +1188,16 @@
       "set": "A",
       "subject": "Arithmetic",
       "topic": "Mixtures",
-      "stem": "An alloy P contains 20% copper and 80% zinc by weight. Another alloy Q contains 60% copper and 40% zinc by weight. A third alloy R is to be prepared from P and Q so that it contains equal amount of copper and zinc. In what ratio, amounts of P and Q be mixed in order to get R? fa) 1:3 (b) 3:1 (ce) 2:3 (a) 3:2",
+      "stem": "An alloy P contains 20% copper and 80% zinc by weight. Another alloy Q contains 60% copper and 40% zinc by weight. A third alloy R is to be prepared from P and Q so that it contains equal amount of copper and zinc. In what ratio, amounts of P and Q be mixed in order to get R?",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "1:3",
+        "3:1",
+        "2:3",
+        "3:2"
       ],
       "answer": "a",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/65-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-066",
@@ -1497,19 +1206,16 @@
       "set": "A",
       "subject": "Basic Numeracy",
       "topic": "Digits",
-      "stem": "A is a 2-digit number with different digits. Bis also a 2-digit number and is obtained by reversing the digits of A. If A-Bis a multiple of 27, where A> B, how many such different A’s are possible? (a) 6 (b) 9 (c) 12 (ad) 18",
+      "stem": "A is a 2-digit number with different digits. B is also a 2-digit number and is obtained by reversing the digits of A. If A − B is a multiple of 27, where A > B, how many such different A’s are possible?",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "6",
+        "9",
+        "12",
+        "18"
       ],
       "answer": "b",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/66-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-067",
@@ -1518,19 +1224,16 @@
       "set": "A",
       "subject": "Logical Reasoning and Analytical Ability",
       "topic": "Coding-Decoding",
-      "stem": "If ZERO is encoded as ADSN, then how do you encode STOP? (a) SPOT (b) TSPO . (c) TSOP (d) POST",
+      "stem": "If ZERO is encoded as ADSN, then how do you encode STOP?",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "SPOT",
+        "TSPO",
+        "TSOP",
+        "POST"
       ],
       "answer": "b",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/67-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-068",
@@ -1539,19 +1242,16 @@
       "set": "A",
       "subject": "Geometry & Mensuration",
       "topic": "Area and perimeter",
-      "stem": "There are three types of rectangular tiles : 3’x 3’, 3’x 7’ and 3’ x11’. An area of rectangular shape of dimensions 3’x100’ is to be covered using these tiles without breaking them. If x and y are the maximum and minimum numbers of tiles of various sizes, respectively, that can be used to cover the area exactly, then x- y is (a) 20 (b) 12 (c) 10 (a) 7",
+      "stem": "There are three types of rectangular tiles : 3′ × 3′, 3′ × 7′ and 3′ × 11′. An area of rectangular shape of dimensions 3′ × 100′ is to be covered using these tiles without breaking them. If x and y are the maximum and minimum numbers of tiles of various sizes, respectively, that can be used to cover the area exactly, then x − y is",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "20",
+        "12",
+        "10",
+        "7"
       ],
       "answer": "a",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/68-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-069",
@@ -1560,19 +1260,16 @@
       "set": "A",
       "subject": "Time and Distance & Time and Work",
       "topic": "Trains and crossing times",
-      "stem": "A train has to complete a journey of 800 km. If it meets a minor accident, its speed becomes half of the existing speed. If there is a mechanical defect, the speed becomes one-fourth of the existing speed. On its way, the train meets with a minor accident after 200 km; and 400 km thereafter, it develops a mechanical defect. Had the train developed the mechanical defect after 200 km and met the minor accident 400 km thereafter, it would have taken 4 more hours to reach its destination. What was the original speed of the train in km per hour? (a) 200 (b) 190 (c) 150 (d) 100",
+      "stem": "A train has to complete a journey of 800 km. If it meets a minor accident, its speed becomes half of the existing speed. If there is a mechanical defect, the speed becomes one-fourth of the existing speed. On its way, the train meets with a minor accident after 200 km; and 400 km thereafter, it develops a mechanical defect. Had the train developed the mechanical defect after 200 km and met the minor accident 400 km thereafter, it would have taken 4 more hours to reach its destination. What was the original speed of the train in km per hour?",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "200",
+        "190",
+        "150",
+        "100"
       ],
       "answer": "a",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/69-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-070",
@@ -1581,19 +1278,56 @@
       "set": "A",
       "subject": "Data Interpretation",
       "topic": "Tables",
-      "stem": "In a recruitment process, the selection of candidates is based on _ their performance in three components. The weightages of the components 1, 2 and 3 are 0:2, 0-3 and 0-5, respectively. Use the data given below and find the cutoff score if exactly three candidates are to be selected : Candidate Score in Score in Score in component 1|component 2| component 3 Poi [| sf a Tl Po o2 | 4 [ 6 | os | ee ee ee ee ee [oa | oo fas Los [se | s | 2 | (a) 51 (b) 5:2 (c) 5:3 (d) 5-4",
+      "stem": "In a recruitment process, the selection of candidates is based on their performance in three components. The weightages of the components 1, 2 and 3 are 0.2, 0.3 and 0.5, respectively. Use the data given below and find the cutoff score if exactly three candidates are to be selected:",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "5.1",
+        "5.2",
+        "5.3",
+        "5.4"
       ],
       "answer": "a",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/70-1.webp"
-      ]
+      "text_src": "typed",
+      "table": {
+        "columns": [
+          "Candidate",
+          "Score in component 1",
+          "Score in component 2",
+          "Score in component 3"
+        ],
+        "rows": [
+          [
+            "1",
+            "5",
+            "4",
+            "6"
+          ],
+          [
+            "2",
+            "4",
+            "6",
+            "5"
+          ],
+          [
+            "3",
+            "3",
+            "2",
+            "8"
+          ],
+          [
+            "4",
+            "9",
+            "4",
+            "3"
+          ],
+          [
+            "5",
+            "8",
+            "8",
+            "2"
+          ]
+        ]
+      }
     },
     {
       "id": "csat-2026-A-071",
@@ -1602,19 +1336,16 @@
       "set": "A",
       "subject": "Logical Reasoning and Analytical Ability",
       "topic": "Statements and Conclusions",
-      "stem": "Consider the following three statements, namely S1, S2 and S3: Sl. Protecting the environment is an existential exigency for humans, given the impact of environmental degradation on climate change. $2. Scientific consensus has not been achieved with regard to the extent of the contribution of human intervention to climate change. S3. Environmental activism includes climate alarmism and _ other extremist points of view that often become the focus of climate change deniers. Which of the following relationships based on the statements given above is/are correct? i 1. S3 is a counterpoint to $1 2. $3 is unconnected to $1 and S2 3. $2 could be the reason for S3 Select the answer using the code given below. {a) 2 and 3 only (b) 1,2 and 3 (c) 1 and 2 only (d) 3 only",
+      "stem": "Consider the following three statements, namely S1, S2 and S3:\nS1. Protecting the environment is an existential exigency for humans, given the impact of environmental degradation on climate change.\nS2. Scientific consensus has not been achieved with regard to the extent of the contribution of human intervention to climate change.\nS3. Environmental activism includes climate alarmism and other extremist points of view that often become the focus of climate change deniers.\nWhich of the following relationships based on the statements given above is/are correct?\n1. S3 is a counterpoint to S1.\n2. S3 is unconnected to S1 and S2.\n3. S2 could be the reason for S3.\nSelect the answer using the code given below.",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "2 and 3 only",
+        "1, 2 and 3",
+        "1 and 2 only",
+        "3 only"
       ],
       "answer": "d",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/71-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-072",
@@ -1623,19 +1354,40 @@
       "set": "A",
       "subject": "Decision-Making and Problem-Solving",
       "topic": "Decision Making",
-      "stem": "Match List-I with List-Il and select the answer using the code given below the Lists : List-I List-IT (Relationship {Communication category) type) A. Between cricket 1. Informal and captain and team firm members B. Between judge and 2. Informal and lawyers in court - open-ended C. Between Vice 3. Formal and Chancellor and open-ended Deputy Registrar / D. Between peers and 4. Formal and coworkers - . firm. Code : (a) A B Cc D 1 3 4 2 () A B Cc D 1 4 3 2 (fc) A B c oD 2 4 3 1 (a) A B Cc D 2 3 4 1",
+      "stem": "Match List-I with List-II and select the answer using the code given below the lists:",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "A–1, B–3, C–4, D–2",
+        "A–1, B–4, C–3, D–2",
+        "A–2, B–4, C–3, D–1",
+        "A–2, B–3, C–4, D–1"
       ],
       "answer": "b",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/72-1.webp"
-      ]
+      "text_src": "typed",
+      "table": {
+        "columns": [
+          "List-I (Relationship category)",
+          "List-II (Communication type)"
+        ],
+        "rows": [
+          [
+            "A. Between cricket captain and team members",
+            "1. Informal and firm"
+          ],
+          [
+            "B. Between judge and lawyers in court",
+            "2. Informal and open-ended"
+          ],
+          [
+            "C. Between Vice Chancellor and Deputy Registrar",
+            "3. Formal and open-ended"
+          ],
+          [
+            "D. Between peers and coworkers",
+            "4. Formal and firm"
+          ]
+        ]
+      }
     },
     {
       "id": "csat-2026-A-073",
@@ -1644,19 +1396,40 @@
       "set": "A",
       "subject": "Decision-Making and Problem-Solving",
       "topic": "Decision Making",
-      "stem": "Match List-I with List-II and select the answer using the code given below the Lists : List-I List-IT (Tool of (Purpose) communication) A. Memorandum 1. To record decisions B. Flyer 2. To inform confiden- tially C. Bee 3. To intimate a directive D. Minutes 4. To disseminate non- targeted information Code : (a) A B c D 1 4 2 3 (b) A B Cc D 1 2 4 3 () A B Cc D 3 4 2 1 @MA B c D 3 2 4 1",
+      "stem": "Match List-I with List-II and select the answer using the code given below the lists:",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "A–1, B–4, C–2, D–3",
+        "A–1, B–2, C–4, D–3",
+        "A–3, B–4, C–2, D–1",
+        "A–3, B–2, C–4, D–1"
       ],
       "answer": "c",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/73-1.webp"
-      ]
+      "text_src": "typed",
+      "table": {
+        "columns": [
+          "List-I (Tool of communication)",
+          "List-II (Purpose)"
+        ],
+        "rows": [
+          [
+            "A. Memorandum",
+            "1. To record decisions"
+          ],
+          [
+            "B. Flyer",
+            "2. To inform confidentially"
+          ],
+          [
+            "C. Bcc",
+            "3. To intimate a directive"
+          ],
+          [
+            "D. Minutes",
+            "4. To disseminate non-targeted information"
+          ]
+        ]
+      }
     },
     {
       "id": "csat-2026-A-074",
@@ -1665,19 +1438,16 @@
       "set": "A",
       "subject": "Decision-Making and Problem-Solving",
       "topic": "Decision Making",
-      "stem": "Which among the following actions would constitute the most appropriate directive(s) in resolving interpersonal conflict in an office with culturally diverse personnel? 1. Direct personnel to practise activities that are the cultural markers of diverse groups 2, Allow conflicts to resolve naturally over time to set an appropriate precedent of leadership 3. Encourage personnel to seek each other’s perspectives Select the answer using the code given below. fa) land3 (b) 2 only (c) 3 only (dq) 2 and 3",
+      "stem": "Which among the following actions would constitute the most appropriate directive(s) in resolving interpersonal conflict in an office with culturally diverse personnel?\n1. Direct personnel to practise activities that are the cultural markers of diverse groups\n2. Allow conflicts to resolve naturally over time to set an appropriate precedent of leadership\n3. Encourage personnel to seek each other’s perspectives\nSelect the answer using the code given below.",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "1 and 3",
+        "2 only",
+        "3 only",
+        "2 and 3"
       ],
       "answer": "c",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/74-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-075",
@@ -1686,19 +1456,40 @@
       "set": "A",
       "subject": "Decision-Making and Problem-Solving",
       "topic": "Decision Making",
-      "stem": "Match List-I with List-Il and select the answer using the code given below the Lists : List-I List-IT (Barrier to (Example) communication) A. Semantic 1, Lack of feedback B. Cognitive 2. Misunderstanding the meaning of a word C. Organisational 3. Fear of social stigma D. Affective 4. Information overload Code: fa) A B Cc D 3 1 4 2 (b) A B c D 3 4 1 2 () A B ( D 2 1 4 3 (DA B Cc D 2 4 1 3",
+      "stem": "Match List-I with List-II and select the answer using the code given below the lists:",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "A–3, B–1, C–4, D–2",
+        "A–3, B–4, C–1, D–2",
+        "A–2, B–1, C–4, D–3",
+        "A–2, B–4, C–1, D–3"
       ],
       "answer": "d",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/75-1.webp"
-      ]
+      "text_src": "typed",
+      "table": {
+        "columns": [
+          "List-I (Barrier to communication)",
+          "List-II (Example)"
+        ],
+        "rows": [
+          [
+            "A. Semantic",
+            "1. Lack of feedback"
+          ],
+          [
+            "B. Cognitive",
+            "2. Misunderstanding the meaning of a word"
+          ],
+          [
+            "C. Organisational",
+            "3. Fear of social stigma"
+          ],
+          [
+            "D. Affective",
+            "4. Information overload"
+          ]
+        ]
+      }
     },
     {
       "id": "csat-2026-A-076",
@@ -1707,19 +1498,16 @@
       "set": "A",
       "subject": "Decision-Making and Problem-Solving",
       "topic": "Decision Making",
-      "stem": "You are required to design a ‘questionnaire’ to be filled on-location by visitors, based on the following objective while writing a report : ‘To determine the feasibility of setting up a family-oriented vacation resort in the vicinity of a lake destination in the mountains” Which of the following heads would you include in the questionnaire to make it most appropriate for your purpose? 1. Size of family 2. Budget 3. Number of earners in the family 4. Food allergies and _ dietary restrictions Select the answer using the code given below. (a) 1 and 3 (b) 1, 2 and 4, {c) 1 and 2 only (d) 2 and 3",
+      "stem": "You are required to design a ‘questionnaire’ to be filled on-location by visitors, based on the following objective while writing a report : ‘To determine the feasibility of setting up a family-oriented vacation resort in the vicinity of a lake destination in the mountains.’ Which of the following heads would you include in the questionnaire to make it most appropriate for your purpose?\n1. Size of family\n2. Budget\n3. Number of earners in the family\n4. Food allergies and dietary restrictions\nSelect the answer using the code given below.",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "1 and 3",
+        "1, 2 and 4",
+        "1 and 2 only",
+        "2 and 3"
       ],
       "answer": "c",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/76-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-077",
@@ -1728,19 +1516,16 @@
       "set": "A",
       "subject": "Decision-Making and Problem-Solving",
       "topic": "Decision Making",
-      "stem": "With reference to ‘circular letters’, which of the following statements is/are correct? 1. Circular letters - are usually addressed to a group of people. 2, Non-standard and customized content is typical of circular letters. 3. Circular letters are used to intimate appraisals and increments of employees within organisations. 4. Circular letters are less cost-effective than personalised and specific recipient-directed letters, Select the. answer using the code given below. (a) 1 and 2 (b) 2 and 4 (c) 1, 3 and 4 (d@) 1 only",
+      "stem": "With reference to ‘circular letters’, which of the following statements is/are correct?\n1. Circular letters are usually addressed to a group of people.\n2. Non-standard and customized content is typical of circular letters.\n3. Circular letters are used to intimate appraisals and increments of employees within organisations.\n4. Circular letters are less cost-effective than personalised and specific recipient-directed letters.\nSelect the answer using the code given below.",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "1 and 2",
+        "2 and 4",
+        "1, 3 and 4",
+        "1 only"
       ],
       "answer": "d",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/77-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-078",
@@ -1749,19 +1534,16 @@
       "set": "A",
       "subject": "Arithmetic",
       "topic": "Ratio and Proportion",
-      "stem": "Three partners A, B and C entered into a business. A invested one-third of the capital for one-third duration. B invested one-fourth of the capital for one-fourth duration. C invested the remaining capital for the whole duration. Out of a profit of = 17,000, how much profit will C get? (a) %12,000 (b) 10,000 (c) %12,500 (d) 710,750",
+      "stem": "Three partners A, B and C entered into a business. A invested one-third of the capital for one-third duration. B invested one-fourth of the capital for one-fourth duration. C invested the remaining capital for the whole duration. Out of a profit of ₹17,000, how much profit will C get?",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "₹12,000",
+        "₹10,000",
+        "₹12,500",
+        "₹10,750"
       ],
       "answer": "a",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/78-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-079",
@@ -1770,19 +1552,16 @@
       "set": "A",
       "subject": "Arithmetic",
       "topic": "Mixtures",
-      "stem": "There are two chemicals which do not react with each other. A container contains 10 litres of the chemical A. One litre of this chemical is removed from it and one litre of the chemical Bis poured. Then one litre of the mixture is removed from the container and one litre of Bis poured. If this process of replacing one litre of the mixture by one litre of B is performed once more, then what is the volume of B that is present in the container approximately (in percentage)? fa) 25 (b) 27 (c) 29 (da) 31",
+      "stem": "There are two chemicals which do not react with each other. A container contains 10 litres of the chemical A. One litre of this chemical is removed from it and one litre of the chemical B is poured. Then one litre of the mixture is removed from the container and one litre of B is poured. If this process of replacing one litre of the mixture by one litre of B is performed once more, then what is the volume of B that is present in the container approximately (in percentage)?",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "25",
+        "27",
+        "29",
+        "31"
       ],
       "answer": "b",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/79-1.webp"
-      ]
+      "text_src": "typed"
     },
     {
       "id": "csat-2026-A-080",
@@ -1791,32 +1570,29 @@
       "set": "A",
       "subject": "Basic Numeracy",
       "topic": "Equations",
-      "stem": "A shopkeeper employs a delivery boy and gives him a motorcycle for home delivery. For every delivery, the boy is given %5. At the end of the day, he also gets %2 for every kilometre of the distance covered in the day. The boy wants to earn more than %500 a day, but does not want to travel more than : 100 km. Which of the following numbers of deliveries would definitely meet his target? (a) 80 (b) 85 (c) 90 (d) The question cannot be answered due to insufficient data",
+      "stem": "A shopkeeper employs a delivery boy and gives him a motorcycle for home delivery. For every delivery, the boy is given ₹5. At the end of the day, he also gets ₹2 for every kilometre of the distance covered in the day. The boy wants to earn more than ₹500 a day, but does not want to travel more than 100 km. Which of the following numbers of deliveries would definitely meet his target?",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "80",
+        "85",
+        "90",
+        "The question cannot be answered due to insufficient data"
       ],
       "answer": "d",
       "answer_src": "provisional",
-      "text_src": "scan",
-      "scans": [
-        "img/csat-2026/80-1.webp"
-      ]
+      "text_src": "typed"
     }
   ],
   "passages": {
-    "2026-P6": "Directions for the next 2 (two) items : Read the following passage and answer the items that follow. Your answers should be based solely on the passage. Passage Kalagram’, the cultural village set up at the Maha Kumbh Mela, unfolded as a mosaic of India’s diverse regions, each represented by seven meticulously crafted ‘Sanskriti Angans’— stepping through the grand portal was like entering another world. These thematic zones, mspired by iconic temples like the Dakshineshwar Kali Temple and the Brahma Mandir, were treasure troves of regional artistry. Bengal’s Pattachitra paintings, /Assam’s bamboo crafts, Tamil Nadu’s Thanjavur paintings, and Madhya Pradesh’s : tribal sculpture—all were showcased in these living galleries where 230 master artisans breathed life into them using age-old techniques, their hands shaping India’s ancient history into creations to behold.",
-    "2026-P11": "Directions for the next 2 (two) items : Read the following passage and answer the items that follow. Your answers should be based solely on the passage. Passage Sport is not just about winning medals or getting jobs through a sports quota, Today’s generation is struggling with issues like depression and anxiety. Parents often say that their children are inactive and rarely leave the house. Sport can help tackle these problems. From sport you can learn time management, fitness, teamwork, coordination, and so much more. We need to develop a culture in which sport is seen as a way of life—a path to building a healthier, happier society.",
-    "2026-P16": "Directions for the next 2 (two) items : Read the following passage and answer the items that follow. Your answers should be based solely on the passage. Passage How is deflation done? Most countries use a method called ‘double deflation’, where input and output prices are deflated separately, Consider a manufacturer importing oil for use in production. If oil prices fall, output prices do not and quantities remain the same, real value added should not change. But if the same deflator is used for inputs and outputs, as in India, it would look as if the manufacturer had become more productive,",
-    "2026-P26": "Directions for the next 3 (three) items : Read the following Passage and answer the items that follow. Your answers should be based solely on the passage. Passage When SARS-CoV-2 was first detected in 2019, it was a truly novel virus for the world. At that time, no one in the world had been exposed to SARS-CoV-2 or had specific immunity against it. In contrast, people across the world have been exposed to HMPV for decades and the virus is well-studied. HMPV and SARS-CoV-2 belong to two very different virus families with fundamentally different characteristics and epidemiology, with strong seasonality seen in HMPV, unlike SARS-CoV-2. Both viruses cause different severity of symptoms, particularly over the long term, and the affected population segments do not fully overlap. In general, HMPV causes milder illness with deaths being very rare and with no long-term post-viral symptoms,",
-    "2026-P31": "Directions for the next 2 (two) items : Read the following passage and answer the items that follow. Your answers should be based solely on the passage. Passage India is starting to deploy AI for critical use cases such as weather forecasting, pest detection and control, and crop yield optimisation. However, penetration is limited to a small subset of tech-savvy farmers. In the US and in Europe, generative AI tools have started offering precision farming at scale, integrating large datasets to provide real-time agronomic insights. For  at-scale integration and accessibility of AI tools in India, it would be helpful to develop Indian Janguages-based AI tools for smallholder farmers, partner with AgTechs to create affordable AI solutions, and disseminate Al-based advisory services through government programmes.",
-    "2026-P39": "Directions for the next 2 (two) items : Read the following passage and answer the items that follow. Your answers should be based solely on the passage. Passage The Juvenile Justice (Care and Protection of Children) Act, or the JJ Act, 2015 allows for the possibility for trying adolescents above 16 as adults if they are accused of committing a heinous offence. A heinous offence is one with a minimum punishment of seven years. Offences such as culpable homicide and causing death by negligence, which are common in drunken driving cases, are not heinous offences because they do not have a prescribed minimum punishment. The JJ Act, amended in 2021, now categorises an offence that has no minimum sentence, but has a maximum sentence of seven years or more as a serious offence which nonetheless, in the opinion of activists, does not merit the transfer of a case to the adult criminal justice system.",
-    "2026-P46": "Directions for the next 2 (two) items : Read the following passage and answer the items that follow. Your answers should be based solely on the passage. Passage The key source of the battle for clean skies and clear hings is the fuel we burn—from household. Chulhas to the thermal power plants. In most cases, it is biomass or coal. The Supreme Court banned the use of pet coke—the dirtiest of such fuels. The Delhi Government banned the use of coal, which was later extended to the entire National Capital Region. It was also agreed that the thermal power plants would clean up or shut down. Action on this has been patchy to say the least. The lesson from the transition to CNG is that people need alternatives for a ban to be effective. When diesel buses were stopped, CNG supply had to be assured. It also had to be feasible in terms of cost. The Supreme Court agreed that fiscal measures were needed tna keep clean fuel cheaper than dirty fuel. Now even as coal is banned, the price of natural gas makes industry uncompetitive.",
-    "2026-P52": "Directions for the next 2 (two) items : Read the following passage and answer the items that follow. Your answers should be based solely on the passage. Passage Previous waves of customer-service technology, including email and those pesky voice menus, stoked concerns of job losses, only for them to fail to materialise. Al could yet prove different. And if it does, its effects may be salutary. Human agents could be freed up to spend more time on creative and rewarding tasks, like using feedback to make products and services better—and thereby spend less time listening to irate customers!",
-    "2026-P54": "Directions for the next 2 (two) items : Read the following passage and answer the items that follow. Your answers should be based solely on the passage. Passage Cattle from the nearby villages came to the common ground to graze, and there was still a cool freshness in the air. Hori took several deep breaths and thought of sitting down for a while, since he’d be dying of heat in the scorching ‘loo’ wind the rest of the day. A number of farmers were eager to lease this bit of land and had offered a good price, but Rai Sahib—God bless him—had plainly told them it was reserved for grazing and would not be relinquished for any price. If he’d been one of those selfish Zamindars, he’d have said the cattle could go to hell, that there was no reason for him to miss the chance to make a little money. But the Rai Sahib still held to the old values, feeling that any landlord who didn’t look after his tenants was less than human.",
-    "2026-P61": "Directions for the next 2 (two) items : Read the following passage and answer the items that follow. Your answers should be based solely on the passage. Passage Was it the sun-dappled ambience, the strawberries and cream, the frustration of Flavio Cobolli’s unforced errors against Serbian Novak Djokovic on Centre Court or simply the crushing weight of being a 64-year-old man in the third act of a very public life? Whatever the reason, Hugh Grant, the actor, deserves empathy. There he was, in the Royal Box at Wimbledon, flanked by Britain’s well-dressed and well-rested spectators, watching the men’s singles quarterfinals, when the actor did something quietly radical : head at a tilt, eyes closed, utterly unbothered, he took a nap. So praise be to Grant for serving up an unexpected ace. In that small, delicious moment, he didn’t merely catch forty winks, he made an elegant case for surrender. Not to laziness, but to limits. To the body’s quiet wisdom over society’s relentless performance metrics. Wimbledon had its tennis. The perpetually sleep-deprived discovered a leading man, not of action, but of rest.",
-    "2026-P63": "Directions for the next 2 (two) items : Read the following passage and answer the items that follow. Your answers should be based solely on the passage. Passage The process by which countries close their labour-productivity gap with the technology leader is based on convergence theory. The convergence model divides economic eras into three phases : the breakaway, the catch-up, and the fine-tuning phase. It also divides ~ economic entities into two categories : the technology leaders and the _ technology followers. The process begins with the development of a new technology, such as scavenging three million years ago (MYA), hunting—one MYA, farming—12 thousand years ago, and industrial technology—a little more than 200 years ago. During the breakaway phase, the per capita income of the technology leaders (e.g., Western Europe and North America in the industrial era) rises; but is unchanged for the technology followers. In the catch-up phase, the followers adopt the new technology and close their per capita income gap with the technology leaders. In the fine-tuning phase, where participants try to extract the remaining benefits from an increasingly exhausted technology, leaders and followers have similar per capita incomes."
+    "2026-P6": "‘Kalagram’, the cultural village set up at the Maha Kumbh Mela, unfolded as a mosaic of India’s diverse regions, each represented by seven meticulously crafted ‘Sanskriti Angans’—stepping through the grand portal was like entering another world. These thematic zones, inspired by iconic temples like the Dakshineshwar Kali Temple and the Brahma Mandir, were treasure troves of regional artistry. Bengal’s Pattachitra paintings, Assam’s bamboo crafts, Tamil Nadu’s Thanjavur paintings, and Madhya Pradesh’s tribal sculpture—all were showcased in these living galleries where 230 master artisans breathed life into them using age-old techniques, their hands shaping India’s ancient history into creations to behold.",
+    "2026-P11": "Sport is not just about winning medals or getting jobs through a sports quota. Today’s generation is struggling with issues like depression and anxiety. Parents often say that their children are inactive and rarely leave the house. Sport can help tackle these problems. From sport you can learn time management, fitness, teamwork, coordination, and so much more. We need to develop a culture in which sport is seen as a way of life—a path to building a healthier, happier society.",
+    "2026-P16": "How is deflation done? Most countries use a method called ‘double deflation’, where input and output prices are deflated separately. Consider a manufacturer importing oil for use in production. If oil prices fall, output prices do not and quantities remain the same, real value added should not change. But if the same deflator is used for inputs and outputs, as in India, it would look as if the manufacturer had become more productive.",
+    "2026-P26": "When SARS-CoV-2 was first detected in 2019, it was a truly novel virus for the world. At that time, no one in the world had been exposed to SARS-CoV-2 or had specific immunity against it. In contrast, people across the world have been exposed to HMPV for decades and the virus is well-studied. HMPV and SARS-CoV-2 belong to two very different virus families with fundamentally different characteristics and epidemiology, with strong seasonality seen in HMPV, unlike SARS-CoV-2. Both viruses cause different severity of symptoms. particularly over the long term, and the affected population segments do not fully overlap. In general, HMPV causes milder illness with deaths being very rare and with no long-term post-viral symptoms.",
+    "2026-P31": "India is starting to deploy AI for critical use cases such as weather forecasting, pest detection and control, and crop yield optimisation. However, penetration is limited to a small subset of tech-savvy farmers. In the US and in Europe, generative AI tools have started offering precision farming at scale, integrating large datasets to provide real-time agronomic insights. For at-scale integration and accessibility of AI tools in India, it would be helpful to develop Indian languages-based AI tools for smallholder farmers, partner with AgTechs to create affordable AI solutions, and disseminate AI-based advisory services through government programmes.",
+    "2026-P39": "The Juvenile Justice (Care and Protection of Children) Act, or the JJ Act, 2015 allows for the possibility for trying adolescents above 16 as adults if they are accused of committing a heinous offence. A heinous offence is one with a minimum punishment of seven years. Offences such as culpable homicide and causing death by negligence, which are common in drunken driving cases, are not heinous offences because they do not have a prescribed minimum punishment. The JJ Act, amended in 2021, now categorises an offence that has no minimum sentence, but has a maximum sentence of seven years or more as a serious offence which nonetheless, in the opinion of activists, does not merit the transfer of a case to the adult criminal justice system.",
+    "2026-P46": "The key source of the battle for clean skies and clear lungs is the fuel we burn—from household chulhas to the thermal power plants. In most cases, it is biomass or coal. The Supreme Court banned the use of pet coke—the dirtiest of such fuels. The Delhi Government banned the use of coal, which was later extended to the entire National Capital Region. It was also agreed that the thermal power plants would clean up or shut down. Action on this has been patchy to say the least. The lesson from the transition to CNG is that people need alternatives for a ban to be effective. When diesel buses were stopped, CNG supply had to be assured. It also had to be feasible in terms of cost. The Supreme Court agreed that fiscal measures were needed to keep clean fuel cheaper than dirty fuel. Now even as coal is banned, the price of natural gas makes industry uncompetitive.",
+    "2026-P52": "Previous waves of customer-service technology, including email and those pesky voice menus, stoked concerns of job losses, only for them to fail to materialise. AI could yet prove different. And if it does, its effects may be salutary. Human agents could be freed up to spend more time on creative and rewarding tasks, like using feedback to make products and services better—and thereby spend less time listening to irate customers!",
+    "2026-P54": "Cattle from the nearby villages came to the common ground to graze, and there was still a cool freshness in the air. Hori took several deep breaths and thought of sitting down for a while, since he’d be dying of heat in the scorching ‘loo’ wind the rest of the day. A number of farmers were eager to lease this bit of land and had offered a good price, but Rai Sahib—God bless him—had plainly told them it was reserved for grazing and would not be relinquished for any price. If he’d been one of those selfish Zamindars, he’d have said the cattle could go to hell, that there was no reason for him to miss the chance to make a little money. But the Rai Sahib still held to the old values, feeling that any landlord who didn’t look after his tenants was less than human.",
+    "2026-P61": "Was it the sun-dappled ambience, the strawberries and cream, the frustration of Flavio Cobolli’s unforced errors against Serbian Novak Djokovic on Centre Court or simply the crushing weight of being a 64-year-old man in the third act of a very public life? Whatever the reason, Hugh Grant, the actor, deserves empathy. There he was, in the Royal Box at Wimbledon, flanked by Britain’s well-dressed and well-rested spectators, watching the men’s singles quarterfinals, when the actor did something quietly radical : head at a tilt, eyes closed, utterly unbothered, he took a nap. So praise be to Grant for serving up an unexpected ace. In that small, delicious moment, he didn’t merely catch forty winks, he made an elegant case for surrender. Not to laziness, but to limits. To the body’s quiet wisdom over society’s relentless performance metrics. Wimbledon had its tennis. The perpetually sleep-deprived discovered a leading man, not of action, but of rest.",
+    "2026-P63": "The process by which countries close their labour-productivity gap with the technology leader is based on convergence theory. The convergence model divides economic eras into three phases : the breakaway, the catch-up, and the fine-tuning phase. It also divides economic entities into two categories : the technology leaders and the technology followers. The process begins with the development of a new technology, such as scavenging three million years ago (MYA), hunting—one MYA, farming—12 thousand years ago, and industrial technology—a little more than 200 years ago. During the breakaway phase, the per capita income of the technology leaders (e.g., Western Europe and North America in the industrial era) rises; but is unchanged for the technology followers. In the catch-up phase, the followers adopt the new technology and close their per capita income gap with the technology leaders. In the fine-tuning phase, where participants try to extract the remaining benefits from an increasingly exhausted technology, leaders and followers have similar per capita incomes."
   }
 }
