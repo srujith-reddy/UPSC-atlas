@@ -9,7 +9,10 @@ const PAPERS = [
 // The filter groups are broader than the subjects stored in the tag catalog.
 const SUBJECT_GROUPS = {
   gs: {
-    'History & Culture': ['Ancient History', 'Medieval History', 'Modern History', 'Art & Culture'],
+    'Ancient History': ['Ancient History'],
+    'Medieval History': ['Medieval History'],
+    'Modern History': ['Modern History'],
+    'Art & Culture': ['Art & Culture'],
     'Polity & Governance': ['Polity', 'Governance'],
     Geography: ['Geography'],
     'Economy & Agriculture': ['Economics', 'Agriculture'],
@@ -90,7 +93,11 @@ export default function Pyq({ showQuestions = false }) {
   const paper = params.get('paper') === 'csat' ? 'csat' : 'gs'
   const filters = useMemo(() => ({
     years: params.getAll('year').filter((year) => /^\d{4}$/.test(year)).map(Number),
-    subjects: params.getAll('subject').filter((subject) => Object.hasOwn(SUBJECT_GROUPS[paper], subject)),
+    subjects: [...new Set(params.getAll('subject').flatMap((subject) => (
+      paper === 'gs' && subject === 'History & Culture'
+        ? ['Ancient History', 'Medieval History', 'Modern History', 'Art & Culture']
+        : [subject]
+    )))].filter((subject) => Object.hasOwn(SUBJECT_GROUPS[paper], subject)),
     topic: params.get('topic') ?? '',
     microTopic: params.get('micro') ?? '',
   }), [paper, params])
@@ -225,30 +232,37 @@ export default function Pyq({ showQuestions = false }) {
           <FilterGroup label="Subject" values={allSubjects} selected={subjects} onToggle={(subject) => {
             updateFilters({ subjects: toggle(subjects, subject), topic: '', microTopic: '' })
           }} />
-          {topicGroups.length > 0 && (
-            <div className="pyq__topic-filters">
-              <label>
-                Topic
-                <select value={topic} onChange={(event) => updateFilters({ topic: event.target.value, microTopic: '' })}>
-                  <option value="">All topics</option>
-                  {topicGroups.map((group) => (
-                    <optgroup key={group.id} label={group.label}>
-                      {group.topics.map((item) => <option key={item.id} value={item.id}>{item.label}</option>)}
-                    </optgroup>
-                  ))}
-                </select>
-              </label>
-              {availableMicroTopics.length > 0 && (
-                <label>
-                  Micro-topic
-                  <select value={microTopic} onChange={(event) => updateFilters({ microTopic: event.target.value })}>
-                    <option value="">All micro-topics</option>
-                    {availableMicroTopics.map((item) => <option key={item.id} value={item.id}>{item.label}</option>)}
-                  </select>
-                </label>
-              )}
-            </div>
-          )}
+          <div className="pyq__topic-filters">
+            <label>
+              Subject
+              <select value={subjects.length > 1 ? 'multiple' : subjects[0] ?? ''}
+                onChange={(event) => updateFilters({ subjects: event.target.value ? [event.target.value] : [], topic: '', microTopic: '' })}>
+                <option value="">All subjects</option>
+                {subjects.length > 1 && <option value="multiple" disabled>Multiple subjects selected</option>}
+                {allSubjects.map((subject) => <option key={subject}>{subject}</option>)}
+              </select>
+            </label>
+            <label>
+              Topic
+              <select value={topic} disabled={!topicGroups.length}
+                onChange={(event) => updateFilters({ topic: event.target.value, microTopic: '' })}>
+                <option value="">All topics</option>
+                {topicGroups.map((group) => (
+                  <optgroup key={group.id} label={group.label}>
+                    {group.topics.map((item) => <option key={item.id} value={item.id}>{item.label}</option>)}
+                  </optgroup>
+                ))}
+              </select>
+            </label>
+            <label>
+              Sub-topic
+              <select value={microTopic} disabled={!availableMicroTopics.length}
+                onChange={(event) => updateFilters({ microTopic: event.target.value })}>
+                <option value="">All sub-topics</option>
+                {availableMicroTopics.map((item) => <option key={item.id} value={item.id}>{item.label}</option>)}
+              </select>
+            </label>
+          </div>
           {hasSelection && (
             <div className="pyq__filter-action">
               <Link className="btn btn--primary" to={questionUrl(filters)}>View questions</Link>
@@ -257,7 +271,8 @@ export default function Pyq({ showQuestions = false }) {
         </section>
 
         {all.length > 0 && (
-          <PyqAnalysis key={paper} questions={all} years={allYears} subjects={allSubjects} questionUrl={questionUrl} />
+          <PyqAnalysis key={paper} questions={all} years={allYears} subjects={allSubjects}
+            catalog={tags?.catalog[paper]} majorSubjects={MAJOR_SUBJECTS[paper]} questionUrl={questionUrl} />
         )}
       </>)}
 

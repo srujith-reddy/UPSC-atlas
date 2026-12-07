@@ -113,25 +113,123 @@
         "label": "Ancient History",
         "topics": [
           {
-            "id": "gs/ancient-history/topic/historical-sources",
-            "label": "Historical sources",
+            "id": "gs/ancient-history/topic/harappan-civilisation",
+            "label": "Indus Valley Civilisation",
             "microTopics": [
               {
-                "id": "gs/ancient-history/ancient-foreign-travellers",
-                "label": "Ancient foreign travellers",
-                "sourceTopic": "Ancient foreign travellers"
+                "id": "gs/ancient-history/indus-valley-civilisation",
+                "label": "Indus Valley Civilisation",
+                "sourceTopic": "Indus Valley Civilisation"
               },
               {
-                "id": "gs/ancient-history/inscriptions-and-literary-sources",
-                "label": "Inscriptions and literary sources",
-                "sourceTopic": "Inscriptions and literary sources"
+                "id": "gs/ancient-history/harappan-town-planning",
+                "label": "Harappan town planning",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:drainage|citadel|street|town planning)\\b",
+                    "sourceTopic": "Indus Valley Civilisation"
+                  }
+                ]
+              },
+              {
+                "id": "gs/ancient-history/dholavira-water-management",
+                "label": "Dholavira water management"
+              },
+              {
+                "id": "gs/ancient-history/harappan-crafts-and-trade",
+                "label": "Harappan crafts and trade",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:spindle.whorls|beads|crafts|trade)\\b",
+                    "sourceTopic": "Indus Valley Civilisation"
+                  }
+                ]
+              },
+              {
+                "id": "gs/ancient-history/harappan-bronze-casting",
+                "label": "Harappan bronze casting"
+              }
+            ]
+          },
+          {
+            "id": "gs/ancient-history/topic/vedic-society",
+            "label": "Vedic society",
+            "microTopics": [
+              {
+                "id": "gs/ancient-history/vedic-age",
+                "label": "Vedic age",
+                "sourceTopic": "Vedic age"
+              },
+              {
+                "id": "gs/ancient-history/vedic-river-names",
+                "label": "Vedic river names",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:Vitasta|Asikni|Parushni)\\b"
+                  }
+                ]
+              },
+              {
+                "id": "gs/ancient-history/rigvedic-agriculture-and-settlement",
+                "label": "Rigvedic agriculture and settlement"
+              },
+              {
+                "id": "gs/ancient-history/harappan-vedic-comparison",
+                "label": "Harappan and Rigvedic societies compared"
+              }
+            ]
+          },
+          {
+            "id": "gs/ancient-history/topic/mahajanapadas-and-magadha",
+            "label": "Mahajanapadas and the rise of Magadha",
+            "microTopics": [
+              {
+                "id": "gs/ancient-history/mahajanapadas-and-magadha",
+                "label": "Mahajanapadas and Magadha",
+                "sourceTopic": "Mahajanapadas and Magadha"
+              }
+            ]
+          },
+          {
+            "id": "gs/ancient-history/topic/jainism",
+            "label": "Jainism",
+            "microTopics": [
+              {
+                "id": "gs/ancient-history/jain-teachings",
+                "label": "Jain teachings",
+                "sourceTopic": "Jain teachings"
+              },
+              {
+                "id": "gs/ancient-history/jain-classification-of-life",
+                "label": "Jain classification of life"
+              }
+            ]
+          },
+          {
+            "id": "gs/ancient-history/topic/buddhism",
+            "label": "Buddhism",
+            "microTopics": [
+              {
+                "id": "gs/ancient-history/buddhist-teachings",
+                "label": "Buddhist teachings",
+                "sourceTopic": "Buddhist teachings"
+              },
+              {
+                "id": "gs/ancient-history/buddhist-places-and-councils",
+                "label": "Buddhist places and councils",
+                "sourceTopic": "Buddhist places and councils"
               }
             ]
           },
           {
             "id": "gs/ancient-history/topic/mauryan-empire-and-magadha",
-            "label": "Mauryan Empire and Magadha",
+            "label": "Mauryan Empire",
             "microTopics": [
+              {
+                "id": "gs/ancient-history/mauryas-and-ashoka",
+                "label": "Mauryas and Ashoka",
+                "sourceTopic": "Mauryas and Ashoka"
+              },
               {
                 "id": "gs/ancient-history/ashokan-edicts",
                 "label": "Ashokan edicts",
@@ -142,50 +240,8 @@
                 ]
               },
               {
-                "id": "gs/ancient-history/mahajanapadas-and-magadha",
-                "label": "Mahajanapadas and Magadha",
-                "sourceTopic": "Mahajanapadas and Magadha"
-              },
-              {
-                "id": "gs/ancient-history/mauryas-and-ashoka",
-                "label": "Mauryas and Ashoka",
-                "sourceTopic": "Mauryas and Ashoka"
-              }
-            ]
-          },
-          {
-            "id": "gs/ancient-history/topic/buddhism",
-            "label": "Buddhism",
-            "microTopics": [
-              {
-                "id": "gs/ancient-history/buddhist-places-and-councils",
-                "label": "Buddhist places and councils",
-                "sourceTopic": "Buddhist places and councils"
-              },
-              {
-                "id": "gs/ancient-history/buddhist-teachings",
-                "label": "Buddhist teachings",
-                "sourceTopic": "Buddhist teachings"
-              }
-            ]
-          },
-          {
-            "id": "gs/ancient-history/topic/ancient-economy-and-society",
-            "label": "Ancient economy and society",
-            "microTopics": [
-              {
-                "id": "gs/ancient-history/early-indian-coinage",
-                "label": "Early Indian coinage",
-                "rules": [
-                  {
-                    "pattern": "\\b(?:kahapana|punch.marked coins)\\b"
-                  }
-                ]
-              },
-              {
-                "id": "gs/ancient-history/trade-economy-and-society",
-                "label": "Trade, economy and society",
-                "sourceTopic": "Trade, economy and society"
+                "id": "gs/ancient-history/ashokan-local-administration",
+                "label": "Ashokan local administration"
               }
             ]
           },
@@ -193,6 +249,11 @@
             "id": "gs/ancient-history/topic/early-south-india",
             "label": "Early South India",
             "microTopics": [
+              {
+                "id": "gs/ancient-history/sangam-age-and-the-early-south",
+                "label": "Sangam age and the early south",
+                "sourceTopic": "Sangam age and the early south"
+              },
               {
                 "id": "gs/ancient-history/early-tamil-kingdoms",
                 "label": "Early Tamil kingdoms",
@@ -203,9 +264,8 @@
                 ]
               },
               {
-                "id": "gs/ancient-history/sangam-age-and-the-early-south",
-                "label": "Sangam age and the early south",
-                "sourceTopic": "Sangam age and the early south"
+                "id": "gs/ancient-history/pallavas-and-mahendravarman",
+                "label": "Pallavas and Mahendravarman I"
               }
             ]
           },
@@ -226,48 +286,26 @@
             ]
           },
           {
-            "id": "gs/ancient-history/topic/harappan-civilisation",
-            "label": "Harappan civilisation",
+            "id": "gs/ancient-history/topic/ancient-economy-and-society",
+            "label": "Ancient economy and society",
             "microTopics": [
               {
-                "id": "gs/ancient-history/harappan-crafts-and-trade",
-                "label": "Harappan crafts and trade",
+                "id": "gs/ancient-history/early-indian-coinage",
+                "label": "Early Indian coinage",
                 "rules": [
                   {
-                    "pattern": "\\b(?:spindle.whorls|beads|crafts|trade)\\b",
-                    "sourceTopic": "Indus Valley Civilisation"
+                    "pattern": "\\b(?:kahapana|punch.marked coins)\\b"
                   }
                 ]
               },
               {
-                "id": "gs/ancient-history/harappan-town-planning",
-                "label": "Harappan town planning",
-                "rules": [
-                  {
-                    "pattern": "\\b(?:drainage|citadel|street|town planning)\\b",
-                    "sourceTopic": "Indus Valley Civilisation"
-                  }
-                ]
+                "id": "gs/ancient-history/trade-economy-and-society",
+                "label": "Trade, economy and society",
+                "sourceTopic": "Trade, economy and society"
               },
               {
-                "id": "gs/ancient-history/indus-valley-civilisation",
-                "label": "Indus Valley Civilisation",
-                "sourceTopic": "Indus Valley Civilisation"
-              }
-            ]
-          },
-          {
-            "id": "gs/ancient-history/topic/jainism",
-            "label": "Jainism",
-            "microTopics": [
-              {
-                "id": "gs/ancient-history/jain-classification-of-life",
-                "label": "Jain classification of life"
-              },
-              {
-                "id": "gs/ancient-history/jain-teachings",
-                "label": "Jain teachings",
-                "sourceTopic": "Jain teachings"
+                "id": "gs/ancient-history/early-historic-ports-and-trade",
+                "label": "Early historic ports and overseas trade"
               }
             ]
           },
@@ -298,26 +336,18 @@
             ]
           },
           {
-            "id": "gs/ancient-history/topic/vedic-society",
-            "label": "Vedic society",
+            "id": "gs/ancient-history/topic/historical-sources",
+            "label": "Historical sources",
             "microTopics": [
               {
-                "id": "gs/ancient-history/rigvedic-agriculture-and-settlement",
-                "label": "Rigvedic agriculture and settlement"
+                "id": "gs/ancient-history/ancient-foreign-travellers",
+                "label": "Ancient foreign travellers",
+                "sourceTopic": "Ancient foreign travellers"
               },
               {
-                "id": "gs/ancient-history/vedic-age",
-                "label": "Vedic age",
-                "sourceTopic": "Vedic age"
-              },
-              {
-                "id": "gs/ancient-history/vedic-river-names",
-                "label": "Vedic river names",
-                "rules": [
-                  {
-                    "pattern": "\\b(?:Vitasta|Asikni|Parushni)\\b"
-                  }
-                ]
+                "id": "gs/ancient-history/inscriptions-and-literary-sources",
+                "label": "Inscriptions and literary sources",
+                "sourceTopic": "Inscriptions and literary sources"
               }
             ]
           }
@@ -328,38 +358,13 @@
         "label": "Art & Culture",
         "topics": [
           {
-            "id": "gs/art-culture/topic/painting-traditions",
-            "label": "Painting traditions",
-            "microTopics": [
-              {
-                "id": "gs/art-culture/ajanta-and-bagh-murals",
-                "label": "Ajanta and Bagh murals",
-                "rules": [
-                  {
-                    "pattern": "\\b(?:Ajanta|Bagh Caves)\\b",
-                    "sourceTopic": "Painting"
-                  }
-                ]
-              },
-              {
-                "id": "gs/art-culture/painting",
-                "label": "Painting",
-                "sourceTopic": "Painting"
-              }
-            ]
-          },
-          {
             "id": "gs/art-culture/topic/buddhist-art",
             "label": "Buddhist Art",
             "microTopics": [
               {
-                "id": "gs/art-culture/amaravati-stupa-and-sculpture",
-                "label": "Amaravati stupa and sculpture",
-                "rules": [
-                  {
-                    "pattern": "\\bAmaravati Stupa\\b"
-                  }
-                ]
+                "id": "gs/art-culture/buddhist-art-and-sculpture",
+                "label": "Buddhist art and sculpture",
+                "sourceTopic": "Buddhist art and sculpture"
               },
               {
                 "id": "gs/art-culture/buddhist-aniconism-and-symbols",
@@ -371,25 +376,124 @@
                 ]
               },
               {
-                "id": "gs/art-culture/buddhist-art-and-sculpture",
-                "label": "Buddhist art and sculpture",
-                "sourceTopic": "Buddhist art and sculpture"
+                "id": "gs/art-culture/bhumisparsha-mudra",
+                "label": "Bhumisparsha mudra"
+              },
+              {
+                "id": "gs/art-culture/chaityas-and-viharas",
+                "label": "Chaityas and viharas"
+              },
+              {
+                "id": "gs/art-culture/amaravati-stupa-and-sculpture",
+                "label": "Amaravati stupa and sculpture",
+                "rules": [
+                  {
+                    "pattern": "\\bAmaravati Stupa\\b"
+                  }
+                ]
+              },
+              {
+                "id": "gs/art-culture/kanganahalli-ashoka-relief",
+                "label": "Kanganahalli Ashoka relief"
               }
             ]
           },
           {
-            "id": "gs/art-culture/topic/festivals-and-calendars",
-            "label": "Festivals and calendars",
+            "id": "gs/art-culture/topic/architecture",
+            "label": "Architecture",
             "microTopics": [
               {
-                "id": "gs/art-culture/calendars-and-other-topics",
-                "label": "Calendars and other topics",
-                "sourceTopic": "Calendars and other topics"
+                "id": "gs/art-culture/cave-and-rock-cut-architecture",
+                "label": "Cave and rock-cut architecture",
+                "sourceTopic": "Cave and rock-cut architecture"
               },
               {
-                "id": "gs/art-culture/festivals-and-traditions",
-                "label": "Festivals and traditions",
-                "sourceTopic": "Festivals and traditions"
+                "id": "gs/art-culture/temple-architecture",
+                "label": "Temple architecture",
+                "sourceTopic": "Temple architecture"
+              },
+              {
+                "id": "gs/art-culture/nagara-temple-architecture",
+                "label": "Nagara temple architecture",
+                "rules": [
+                  {
+                    "pattern": "\\bnagara(?:-style)?\\b"
+                  }
+                ]
+              },
+              {
+                "id": "gs/art-culture/dravida-temple-architecture",
+                "label": "Dravida temple architecture",
+                "rules": [
+                  {
+                    "pattern": "\\bdravida(?:-style)?\\b",
+                    "sourceTopic": "Temple architecture"
+                  }
+                ]
+              },
+              {
+                "id": "gs/art-culture/nagara-dravida-and-vesara-styles",
+                "label": "Nagara, Dravida and Vesara styles"
+              },
+              {
+                "id": "gs/art-culture/vijayanagara-temple-architecture",
+                "label": "Vijayanagara temple architecture"
+              },
+              {
+                "id": "gs/art-culture/indo-islamic-and-later-architecture",
+                "label": "Indo-Islamic and later architecture",
+                "sourceTopic": "Indo-Islamic and later architecture"
+              }
+            ]
+          },
+          {
+            "id": "gs/art-culture/topic/painting-traditions",
+            "label": "Painting traditions",
+            "microTopics": [
+              {
+                "id": "gs/art-culture/painting",
+                "label": "Painting",
+                "sourceTopic": "Painting"
+              },
+              {
+                "id": "gs/art-culture/ajanta-and-bagh-murals",
+                "label": "Ajanta and Bagh murals",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:Ajanta|Bagh Caves)\\b",
+                    "sourceTopic": "Painting"
+                  }
+                ]
+              },
+              {
+                "id": "gs/art-culture/mural-sites",
+                "label": "Mural sites across periods"
+              },
+              {
+                "id": "gs/art-culture/mughal-miniatures-and-portraiture",
+                "label": "Mughal miniatures and portraiture"
+              }
+            ]
+          },
+          {
+            "id": "gs/art-culture/topic/crafts-and-material-culture",
+            "label": "Crafts and material culture",
+            "microTopics": [
+              {
+                "id": "gs/art-culture/crafts-and-textiles",
+                "label": "Crafts and textiles",
+                "sourceTopic": "Crafts and textiles"
+              }
+            ]
+          },
+          {
+            "id": "gs/art-culture/topic/languages-and-literature",
+            "label": "Languages and literature",
+            "microTopics": [
+              {
+                "id": "gs/art-culture/languages-and-literature",
+                "label": "Languages and literature",
+                "sourceTopic": "Languages and literature"
               }
             ]
           },
@@ -424,61 +528,6 @@
             ]
           },
           {
-            "id": "gs/art-culture/topic/architecture",
-            "label": "Architecture",
-            "microTopics": [
-              {
-                "id": "gs/art-culture/cave-and-rock-cut-architecture",
-                "label": "Cave and rock-cut architecture",
-                "sourceTopic": "Cave and rock-cut architecture"
-              },
-              {
-                "id": "gs/art-culture/dravida-temple-architecture",
-                "label": "Dravida temple architecture",
-                "rules": [
-                  {
-                    "pattern": "\\bdravida(?:-style)?\\b",
-                    "sourceTopic": "Temple architecture"
-                  }
-                ]
-              },
-              {
-                "id": "gs/art-culture/indo-islamic-and-later-architecture",
-                "label": "Indo-Islamic and later architecture",
-                "sourceTopic": "Indo-Islamic and later architecture"
-              },
-              {
-                "id": "gs/art-culture/nagara-temple-architecture",
-                "label": "Nagara temple architecture",
-                "rules": [
-                  {
-                    "pattern": "\\bnagara(?:-style)?\\b"
-                  }
-                ]
-              },
-              {
-                "id": "gs/art-culture/nagara-dravida-and-vesara-styles",
-                "label": "Nagara, Dravida and Vesara styles"
-              },
-              {
-                "id": "gs/art-culture/temple-architecture",
-                "label": "Temple architecture",
-                "sourceTopic": "Temple architecture"
-              }
-            ]
-          },
-          {
-            "id": "gs/art-culture/topic/crafts-and-material-culture",
-            "label": "Crafts and material culture",
-            "microTopics": [
-              {
-                "id": "gs/art-culture/crafts-and-textiles",
-                "label": "Crafts and textiles",
-                "sourceTopic": "Crafts and textiles"
-              }
-            ]
-          },
-          {
             "id": "gs/art-culture/topic/performing-and-martial-arts",
             "label": "Performing and martial arts",
             "microTopics": [
@@ -495,13 +544,18 @@
             ]
           },
           {
-            "id": "gs/art-culture/topic/languages-and-literature",
-            "label": "Languages and literature",
+            "id": "gs/art-culture/topic/festivals-and-calendars",
+            "label": "Festivals and calendars",
             "microTopics": [
               {
-                "id": "gs/art-culture/languages-and-literature",
-                "label": "Languages and literature",
-                "sourceTopic": "Languages and literature"
+                "id": "gs/art-culture/calendars-and-other-topics",
+                "label": "Calendars and other topics",
+                "sourceTopic": "Calendars and other topics"
+              },
+              {
+                "id": "gs/art-culture/festivals-and-traditions",
+                "label": "Festivals and traditions",
+                "sourceTopic": "Festivals and traditions"
               }
             ]
           },
@@ -1496,35 +1550,41 @@
         "label": "Medieval History",
         "topics": [
           {
-            "id": "gs/medieval-history/topic/religious-and-cultural-movements",
-            "label": "Religious and cultural movements",
-            "microTopics": [
-              {
-                "id": "gs/medieval-history/bhakti-and-sufi",
-                "label": "Bhakti and Sufi",
-                "sourceTopic": "Bhakti and Sufi"
-              }
-            ]
-          },
-          {
             "id": "gs/medieval-history/topic/regional-kingdoms",
-            "label": "Regional kingdoms",
+            "label": "Early medieval regional kingdoms",
             "microTopics": [
-              {
-                "id": "gs/medieval-history/cholas-and-the-south",
-                "label": "Cholas and the south",
-                "sourceTopic": "Cholas and the south"
-              },
-              {
-                "id": "gs/medieval-history/marathas-and-later-states",
-                "label": "Marathas and later states",
-                "sourceTopic": "Marathas and later states"
-              },
               {
                 "id": "gs/medieval-history/rajputs-and-regional-kingdoms",
                 "label": "Rajputs and regional kingdoms",
                 "sourceTopic": "Rajputs and regional kingdoms"
               },
+              {
+                "id": "gs/medieval-history/cholas-and-the-south",
+                "label": "Cholas and the south",
+                "sourceTopic": "Cholas and the south"
+              }
+            ]
+          },
+          {
+            "id": "gs/medieval-history/topic/sultanate-and-mughal-administration",
+            "label": "Delhi Sultanate and administration",
+            "microTopics": [
+              {
+                "id": "gs/medieval-history/delhi-sultanate",
+                "label": "Delhi Sultanate",
+                "sourceTopic": "Delhi Sultanate"
+              },
+              {
+                "id": "gs/medieval-history/medieval-economy-and-administration",
+                "label": "Medieval economy and administration",
+                "sourceTopic": "Medieval economy and administration"
+              }
+            ]
+          },
+          {
+            "id": "gs/medieval-history/topic/vijayanagara-and-bahmani",
+            "label": "Vijayanagara and Bahmani kingdoms",
+            "microTopics": [
               {
                 "id": "gs/medieval-history/vijayanagara-and-bahmani",
                 "label": "Vijayanagara and Bahmani",
@@ -1539,22 +1599,21 @@
                     "sourceTopic": "Vijayanagara and Bahmani"
                   }
                 ]
+              },
+              {
+                "id": "gs/medieval-history/vijayanagara-nuniz",
+                "label": "Vijayanagara society in Nuniz’s account"
               }
             ]
           },
           {
-            "id": "gs/medieval-history/topic/sultanate-and-mughal-administration",
-            "label": "Sultanate and Mughal administration",
+            "id": "gs/medieval-history/topic/mughal-empire",
+            "label": "Mughal Empire",
             "microTopics": [
               {
-                "id": "gs/medieval-history/delhi-sultanate",
-                "label": "Delhi Sultanate",
-                "sourceTopic": "Delhi Sultanate"
-              },
-              {
-                "id": "gs/medieval-history/medieval-economy-and-administration",
-                "label": "Medieval economy and administration",
-                "sourceTopic": "Medieval economy and administration"
+                "id": "gs/medieval-history/mughals",
+                "label": "Mughals",
+                "sourceTopic": "Mughals"
               },
               {
                 "id": "gs/medieval-history/mughal-mansabdari-and-jagirs",
@@ -1564,11 +1623,28 @@
                     "pattern": "\\b(?:mansabdari|mansabdars?|jagirdars?)\\b"
                   }
                 ]
-              },
+              }
+            ]
+          },
+          {
+            "id": "gs/medieval-history/topic/marathas-and-successor-states",
+            "label": "Marathas and successor states",
+            "microTopics": [
               {
-                "id": "gs/medieval-history/mughals",
-                "label": "Mughals",
-                "sourceTopic": "Mughals"
+                "id": "gs/medieval-history/marathas-and-later-states",
+                "label": "Marathas and later states",
+                "sourceTopic": "Marathas and later states"
+              }
+            ]
+          },
+          {
+            "id": "gs/medieval-history/topic/religious-and-cultural-movements",
+            "label": "Religious and cultural movements",
+            "microTopics": [
+              {
+                "id": "gs/medieval-history/bhakti-and-sufi",
+                "label": "Bhakti and Sufi",
+                "sourceTopic": "Bhakti and Sufi"
               }
             ]
           },
@@ -1660,13 +1736,13 @@
                 "sourceTopic": "Advent of Europeans"
               },
               {
-                "id": "gs/modern-history/annexation-of-awadh-and-the-taluqdars",
-                "label": "Annexation of Awadh and the taluqdars"
-              },
-              {
                 "id": "gs/modern-history/expansion-of-british-rule",
                 "label": "Expansion of British rule",
                 "sourceTopic": "Expansion of British rule"
+              },
+              {
+                "id": "gs/modern-history/annexation-of-awadh-and-the-taluqdars",
+                "label": "Annexation of Awadh and the taluqdars"
               },
               {
                 "id": "gs/modern-history/revolt-of-1857",
@@ -1683,15 +1759,6 @@
                 "id": "gs/modern-history/british-economic-policy-and-land-revenue",
                 "label": "British economic policy and land revenue",
                 "sourceTopic": "British economic policy and land revenue"
-              },
-              {
-                "id": "gs/modern-history/colonial-rupeesterling-exchange",
-                "label": "Colonial rupee–sterling exchange",
-                "rules": [
-                  {
-                    "pattern": "\\b(?:Hilton.Young Commission|rupee.sterling)\\b"
-                  }
-                ]
               },
               {
                 "id": "gs/modern-history/cornwallis-and-revenue-settlements",
@@ -1716,34 +1783,13 @@
                     "sourceTopic": "British economic policy and land revenue"
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "id": "gs/modern-history/topic/constitutional-reforms",
-            "label": "Constitutional reforms",
-            "microTopics": [
-              {
-                "id": "gs/modern-history/constitutional-development",
-                "label": "Constitutional development",
-                "sourceTopic": "Constitutional development"
               },
               {
-                "id": "gs/modern-history/government-of-india-act-1935",
-                "label": "Government of India Act, 1935",
+                "id": "gs/modern-history/colonial-rupeesterling-exchange",
+                "label": "Colonial rupee–sterling exchange",
                 "rules": [
                   {
-                    "pattern": "\\bGovernment of India Act[ ,]+1935\\b",
-                    "sourceTopic": "Constitutional development"
-                  }
-                ]
-              },
-              {
-                "id": "gs/modern-history/montaguchelmsford-reforms-and-the-1919-act",
-                "label": "Montagu–Chelmsford reforms and the 1919 Act",
-                "rules": [
-                  {
-                    "pattern": "\\b(?:Montag(?:u|ue).Chelmsford|Government of India Act[ ,]+1919)\\b"
+                    "pattern": "\\b(?:Hilton.Young Commission|rupee.sterling)\\b"
                   }
                 ]
               }
@@ -1790,6 +1836,31 @@
             "label": "National movement",
             "microTopics": [
               {
+                "id": "gs/modern-history/moderates-and-early-congress",
+                "label": "Moderates and early Congress",
+                "sourceTopic": "Moderates and early Congress"
+              },
+              {
+                "id": "gs/modern-history/partition-of-bengal-and-swadeshi",
+                "label": "Partition of Bengal and Swadeshi",
+                "sourceTopic": "Partition of Bengal and Swadeshi"
+              },
+              {
+                "id": "gs/modern-history/swadeshi-and-the-partition-of-bengal",
+                "label": "Swadeshi and the Partition of Bengal",
+                "rules": [
+                  {
+                    "pattern": "\\b(?:Partition of Bengal|Swadeshi Movement)\\b",
+                    "sourceTopic": "Partition of Bengal and Swadeshi"
+                  }
+                ]
+              },
+              {
+                "id": "gs/modern-history/revolutionary-movement",
+                "label": "Revolutionary movement",
+                "sourceTopic": "Revolutionary movement"
+              },
+              {
                 "id": "gs/modern-history/champaran-satyagraha",
                 "label": "Champaran Satyagraha",
                 "rules": [
@@ -1798,6 +1869,24 @@
                     "sourceTopic": "Gandhi's early satyagrahas and Non-Cooperation"
                   }
                 ]
+              },
+              {
+                "id": "gs/modern-history/kheda-satyagraha",
+                "label": "Kheda Satyagraha"
+              },
+              {
+                "id": "gs/modern-history/rowlatt-satyagraha",
+                "label": "Rowlatt Act and Satyagraha"
+              },
+              {
+                "id": "gs/modern-history/gandhi-s-early-satyagrahas-and-non-cooperation",
+                "label": "Gandhi's early satyagrahas and Non-Cooperation",
+                "sourceTopic": "Gandhi's early satyagrahas and Non-Cooperation"
+              },
+              {
+                "id": "gs/modern-history/simon-commission-to-civil-disobedience",
+                "label": "Simon Commission to Civil Disobedience",
+                "sourceTopic": "Simon Commission to Civil Disobedience"
               },
               {
                 "id": "gs/modern-history/forward-bloc",
@@ -1810,52 +1899,47 @@
                 ]
               },
               {
-                "id": "gs/modern-history/freedom-movement-personalities",
-                "label": "Freedom movement personalities",
-                "sourceTopic": "Freedom movement personalities"
-              },
-              {
-                "id": "gs/modern-history/gandhi-s-early-satyagrahas-and-non-cooperation",
-                "label": "Gandhi's early satyagrahas and Non-Cooperation",
-                "sourceTopic": "Gandhi's early satyagrahas and Non-Cooperation"
-              },
-              {
-                "id": "gs/modern-history/moderates-and-early-congress",
-                "label": "Moderates and early Congress",
-                "sourceTopic": "Moderates and early Congress"
-              },
-              {
-                "id": "gs/modern-history/other-parties-and-organisations",
-                "label": "Other parties and organisations",
-                "sourceTopic": "Other parties and organisations"
-              },
-              {
-                "id": "gs/modern-history/partition-of-bengal-and-swadeshi",
-                "label": "Partition of Bengal and Swadeshi",
-                "sourceTopic": "Partition of Bengal and Swadeshi"
-              },
-              {
                 "id": "gs/modern-history/quit-india-and-independence",
                 "label": "Quit India and independence",
                 "sourceTopic": "Quit India and independence"
               },
               {
-                "id": "gs/modern-history/revolutionary-movement",
-                "label": "Revolutionary movement",
-                "sourceTopic": "Revolutionary movement"
+                "id": "gs/modern-history/freedom-movement-personalities",
+                "label": "Freedom movement personalities",
+                "sourceTopic": "Freedom movement personalities"
               },
               {
-                "id": "gs/modern-history/simon-commission-to-civil-disobedience",
-                "label": "Simon Commission to Civil Disobedience",
-                "sourceTopic": "Simon Commission to Civil Disobedience"
+                "id": "gs/modern-history/other-parties-and-organisations",
+                "label": "Other parties and organisations",
+                "sourceTopic": "Other parties and organisations"
+              }
+            ]
+          },
+          {
+            "id": "gs/modern-history/topic/constitutional-reforms",
+            "label": "Constitutional reforms",
+            "microTopics": [
+              {
+                "id": "gs/modern-history/constitutional-development",
+                "label": "Constitutional development",
+                "sourceTopic": "Constitutional development"
               },
               {
-                "id": "gs/modern-history/swadeshi-and-the-partition-of-bengal",
-                "label": "Swadeshi and the Partition of Bengal",
+                "id": "gs/modern-history/montaguchelmsford-reforms-and-the-1919-act",
+                "label": "Montagu–Chelmsford reforms and the 1919 Act",
                 "rules": [
                   {
-                    "pattern": "\\b(?:Partition of Bengal|Swadeshi Movement)\\b",
-                    "sourceTopic": "Partition of Bengal and Swadeshi"
+                    "pattern": "\\b(?:Montag(?:u|ue).Chelmsford|Government of India Act[ ,]+1919)\\b"
+                  }
+                ]
+              },
+              {
+                "id": "gs/modern-history/government-of-india-act-1935",
+                "label": "Government of India Act, 1935",
+                "rules": [
+                  {
+                    "pattern": "\\bGovernment of India Act[ ,]+1935\\b",
+                    "sourceTopic": "Constitutional development"
                   }
                 ]
               }
@@ -3168,9 +3252,28 @@
     "csat/csat-2025-A-016": "csat/general-mental-ability/nonstandard-arithmetic-operators",
     "csat/csat-2025-A-019": "csat/logical-reasoning-and-analytical-ability/inequality-chains",
     "csat/csat-2025-A-020": "csat/basic-numeracy/powers-and-unit-digit",
+    "gs/2011-A-060": "gs/modern-history/kheda-satyagraha",
     "gs/2012-A-024": "gs/art-culture/nagara-dravida-and-vesara-styles",
+    "gs/2012-A-072": "gs/art-culture/bhumisparsha-mudra",
+    "gs/2013-A-036": "gs/art-culture/chaityas-and-viharas",
+    "gs/2013-A-057": "gs/art-culture/mural-sites",
+    "gs/2015-A-016": "gs/modern-history/rowlatt-satyagraha",
     "gs/2015-A-059": "gs/polity/fifth-and-sixth-schedules-compared",
+    "gs/2016-A-039": "gs/ancient-history/ashokan-edicts",
+    "gs/2017-A-002": "gs/ancient-history/harappan-vedic-comparison",
+    "gs/2017-A-069": "gs/art-culture/ajanta-and-bagh-murals",
+    "gs/2019-A-008": "gs/art-culture/kanganahalli-ashoka-relief",
+    "gs/2019-A-011": "gs/art-culture/vijayanagara-temple-architecture",
+    "gs/2019-A-017": "gs/art-culture/mughal-miniatures-and-portraiture",
+    "gs/2020-A-030": "gs/ancient-history/ashokan-edicts",
+    "gs/2020-A-082": "gs/ancient-history/early-historic-ports-and-trade",
+    "gs/2021-A-032": "gs/ancient-history/dholavira-water-management",
+    "gs/2021-A-035": "gs/medieval-history/vijayanagara-nuniz",
+    "gs/2022-A-091": "gs/ancient-history/ashokan-edicts",
     "gs/2024-A-057": "gs/modern-history/cornwallis-and-revenue-settlements",
+    "gs/2025-A-014": "gs/ancient-history/pallavas-and-mahendravarman",
+    "gs/2025-A-019": "gs/ancient-history/ashokan-local-administration",
+    "gs/2025-A-072": "gs/ancient-history/harappan-bronze-casting",
     "gs/2026-A-005": "gs/ancient-history/jain-classification-of-life",
     "gs/2026-A-007": "gs/ancient-history/place-value-notation",
     "gs/2026-A-010": "gs/ancient-history/rigvedic-agriculture-and-settlement",
