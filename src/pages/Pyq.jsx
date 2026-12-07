@@ -2,8 +2,8 @@ import { useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 
 const PAPERS = [
-  { id: 'gs', label: 'General Studies', file: '/data/pyq/gs.json' },
-  { id: 'csat', label: 'CSAT', file: '/data/pyq/csat.json' },
+  { id: 'gs', label: 'General Studies', number: 'Paper I', file: '/data/pyq/gs.json' },
+  { id: 'csat', label: 'CSAT', number: 'Paper II', file: '/data/pyq/csat.json' },
 ]
 const STORE = 'pyq-progress-v1'
 const LETTERS = ['a', 'b', 'c', 'd']
@@ -23,7 +23,6 @@ const ANSWER_SRC = {
 export default function Pyq() {
   const [paper, setPaper] = useState('gs')
   const [data, setData] = useState({})
-  const [err, setErr] = useState(null)
   const [years, setYears] = useState([])
   const [subjects, setSubjects] = useState([])
   const [q, setQ] = useState('')
@@ -57,6 +56,13 @@ export default function Pyq() {
 
   useEffect(() => { setIdx(0); setLimit(40) }, [years, subjects, q, paper])
 
+  const hasFilters = years.length > 0 || subjects.length > 0 || q.length > 0
+  const clearFilters = () => {
+    setYears([])
+    setSubjects([])
+    setQ('')
+  }
+
   const attempted = list.filter((x) => progress[x.id])
   const correct = attempted.filter((x) => x.answer && progress[x.id] === x.answer)
   const toggle = (arr, set, v) => set(arr.includes(v) ? arr.filter((x) => x !== v) : [...arr, v])
@@ -67,50 +73,46 @@ export default function Pyq() {
       <section className="hero hero--sm">
         <p className="eyebrow"><Link to="/prelims">Prelims</Link> / Previous year questions</p>
         <h1 className="display">Prelims PYQs</h1>
-        <p className="lede">Every General Studies paper from 2011 to 2026 and every CSAT paper from 2011 to 2025, with UPSC's
-          answer keys. Filter by year and subject, or practise one question at a time.</p>
       </section>
 
-      <div className="pyq__bar">
-        <div className="seg seg--inline">
-          {PAPERS.map((p) => (
-            <button key={p.id} className={paper === p.id ? 'is-on' : ''} onClick={() => setPaper(p.id)}>{p.label}</button>
-          ))}
-        </div>
-        <div className="seg seg--inline">
-          <button className={mode === 'list' ? 'is-on' : ''} onClick={() => setMode('list')}>List</button>
-          <button className={mode === 'practice' ? 'is-on' : ''} onClick={() => setMode('practice')}>Practice</button>
+      <div className="pyq__papers" role="group" aria-label="Exam paper">
+        {PAPERS.map((p) => (
+          <button key={p.id} className="pyq__paper" aria-pressed={paper === p.id} onClick={() => setPaper(p.id)}>
+            <span>{p.number}</span>
+            <strong>{p.label}</strong>
+          </button>
+        ))}
+      </div>
+
+      <section className="pyq__filters" aria-labelledby="pyq-filter-title">
+        <div className="pyq__filter-head">
+          <h2 id="pyq-filter-title">Filter questions</h2>
+          {hasFilters && <button className="link" onClick={clearFilters}>Clear filters</button>}
         </div>
         <div className="search pyq__search">
-          <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search question text…" />
+          <input type="search" aria-label="Search questions" value={q} onChange={(e) => setQ(e.target.value)}
+            placeholder="Search questions or answer choices…" />
         </div>
-      </div>
+        <FilterGroup label="Year" values={allYears} selected={years} onToggle={(y) => toggle(years, setYears, y)} />
+        <FilterGroup label="Subject" values={allSubjects} selected={subjects} onToggle={(s) => toggle(subjects, setSubjects, s)} />
+      </section>
 
-      <div className="pyq__filters">
-        <div className="chips">
-          {allYears.map((y) => (
-            <button key={y} className={`chip ${years.includes(y) ? 'is-on' : ''}`} onClick={() => toggle(years, setYears, y)}>{y}</button>
-          ))}
+      <section className="pyq__results" aria-label="Questions">
+        <div className="pyq__stats">
+          <span role="status"><strong>{list.length}</strong>{hasFilters && <span> of {all.length}</span>} questions</span>
+          <span><strong>{attempted.length}</strong> attempted</span>
+          <span><strong>{attempted.length ? Math.round((correct.length / attempted.length) * 100) : 0}%</strong> correct</span>
+          {attempted.length > 0 && (
+            <button className="link" onClick={() => setProgress((p) => {
+              const n = { ...p }; list.forEach((x) => delete n[x.id]); return n
+            })}>Reset attempts</button>
+          )}
         </div>
-        {allSubjects.length > 0 && (
-          <div className="chips">
-            {allSubjects.map((s) => (
-              <button key={s} className={`chip chip--subject ${subjects.includes(s) ? 'is-on' : ''}`} onClick={() => toggle(subjects, setSubjects, s)}>{s}</button>
-            ))}
-          </div>
-        )}
-      </div>
-
-      <div className="pyq__stats">
-        <span><strong>{list.length}</strong> questions</span>
-        <span><strong>{attempted.length}</strong> attempted</span>
-        <span><strong>{attempted.length ? Math.round((correct.length / attempted.length) * 100) : 0}%</strong> correct</span>
-        {attempted.length > 0 && (
-          <button className="link" onClick={() => setProgress((p) => {
-            const n = { ...p }; list.forEach((x) => delete n[x.id]); return n
-          })}>Reset these</button>
-        )}
-      </div>
+        <div className="seg seg--inline" role="group" aria-label="Question view">
+          <button className={mode === 'list' ? 'is-on' : ''} aria-pressed={mode === 'list'} onClick={() => setMode('list')}>List</button>
+          <button className={mode === 'practice' ? 'is-on' : ''} aria-pressed={mode === 'practice'} onClick={() => setMode('practice')}>Practice</button>
+        </div>
+      </section>
 
       {!data[paper] ? <p className="empty">Loading…</p> : all.length === 0 ? (
         <p className="empty">No {paper === 'csat' ? 'CSAT' : 'GS'} questions have been imported yet.</p>
@@ -133,6 +135,22 @@ export default function Pyq() {
         </div>
       )}
     </div>
+  )
+}
+
+function FilterGroup({ label, values, selected, onToggle }) {
+  if (!values.length) return null
+
+  return (
+    <fieldset className="pyq__filter-group">
+      <legend>{label}</legend>
+      <div className="chips">
+        {values.map((value) => (
+          <button key={value} className={label === 'Subject' ? 'chip chip--subject' : 'chip'}
+            aria-pressed={selected.includes(value)} onClick={() => onToggle(value)}>{value}</button>
+        ))}
+      </div>
+    </fieldset>
   )
 }
 
