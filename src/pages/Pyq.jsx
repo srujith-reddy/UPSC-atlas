@@ -439,14 +439,23 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
 }
 
 function QuestionSearch({ value, onChange, found }) {
+  const [submitted, setSubmitted] = useState(null)
+  const showStatus = found !== undefined && submitted === value
   return (
-    <div className={`search pyq__search${found === undefined ? '' : ' pyq__search--has-status'}`}>
-      <input type="search" aria-label="Search questions" value={value}
-        onChange={(event) => onChange(event.target.value)} placeholder="Search questions by keyword…" />
+    <form className={`search pyq__search${showStatus ? ' pyq__search--has-status' : ''}`}
+      onSubmit={(event) => {
+        event.preventDefault()
+        if (value.trim()) setSubmitted(value)
+      }}>
+      <input type="search" enterKeyHint="search" aria-label="Search questions" value={value}
+        onChange={(event) => {
+          setSubmitted(null)
+          onChange(event.target.value)
+        }} placeholder="Search questions by keyword…" />
       <span role="status" className={`pyq__search-status ${found ? 'is-found' : 'is-missing'}`}>
-        {found === undefined ? '' : found ? 'Found' : 'Not found'}
+        {showStatus ? found ? 'Found' : 'Not found' : ''}
       </span>
-    </div>
+    </form>
   )
 }
 
