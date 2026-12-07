@@ -145,12 +145,20 @@ function RecallWorkspace({ subject, chapters }) {
         {!chapterId && <p className="empty">Select a chapter to see its questions.</p>}
         {chapterId && (!chapter || (sectionId && !section)) &&
           <p className="empty">Chapter or sub-chapter unavailable.</p>}
-        {chapter && (!sectionId || section) && (section ? [section] : chapter.sections).map((item) => (
-          <div key={`${chapterPath}/${item.id}`} className="recall__question-group">
-            {!section && <h3>{item.title}</h3>}
-            <RecallPractice storageKey={`${chapterPath}/${item.id}`} cards={item.cards} />
-          </div>
-        ))}
+        {chapter && (!sectionId || section) && (section ? [section] : chapter.sections).map((item) => {
+          const nextInChapter = chapter.sections[chapter.sections.indexOf(item) + 1]
+          const nextChapter = nextInChapter ? chapter : chapters[chapters.indexOf(chapter) + 1]
+          const nextSection = nextInChapter ?? nextChapter?.sections[0]
+          return (
+            <div key={`${chapterPath}/${item.id}`} className="recall__question-group">
+              {!section && <h3>{item.title}</h3>}
+              <RecallPractice storageKey={`${chapterPath}/${item.id}`} cards={item.cards} next={nextSection && {
+                to: `${subjectPath}/${nextChapter.id}/${nextSection.id}`,
+                title: nextSection.title,
+              }} />
+            </div>
+          )
+        })}
       </section>
     </div>
   )
@@ -160,10 +168,14 @@ function QuestionCount({ count }) {
   return <span className="recall__nav-count" aria-label={countQuestions(count)}>{count}</span>
 }
 
-function RecallPractice({ storageKey, cards }) {
+function RecallPractice({ storageKey, cards, next }) {
   const key = `upscatlas.recall:${storageKey}`
   const [marks, setMarks] = useState(() => {
     try { return JSON.parse(localStorage.getItem(key)) ?? {} } catch { return {} }
+  })
+  const ratingKey = `${key}:ratings`
+  const [ratings, setRatings] = useState(() => {
+    try { return JSON.parse(localStorage.getItem(ratingKey)) ?? {} } catch { return {} }
   })
   const [finished, setFinished] = useState(false)
   const scoreId = useId()
@@ -171,6 +183,10 @@ function RecallPractice({ storageKey, cards }) {
   useEffect(() => {
     try { localStorage.setItem(key, JSON.stringify(marks)) } catch { /* practice remains available */ }
   }, [key, marks])
+
+  useEffect(() => {
+    try { localStorage.setItem(ratingKey, JSON.stringify(ratings)) } catch { /* ratings stay in memory */ }
+  }, [ratingKey, ratings])
 
   const correct = cards.filter(({ id }) => marks[id] === 'right').length
   const incorrect = cards.filter(({ id }) => marks[id] === 'wrong').length
@@ -184,11 +200,23 @@ function RecallPractice({ storageKey, cards }) {
             <summary>{question}</summary>
             <div className="recall__answer">
               <p>{answer}</p>
-              <div className="recall__marks" role="group" aria-label="Mark your answer">
-                <button type="button" className="btn recall__mark--right" aria-pressed={marks[id] === 'right'}
-                  onClick={() => setMarks((current) => ({ ...current, [id]: 'right' }))}>Got it right</button>
-                <button type="button" className="btn recall__mark--wrong" aria-pressed={marks[id] === 'wrong'}
-                  onClick={() => setMarks((current) => ({ ...current, [id]: 'wrong' }))}>Got it wrong</button>
+              <div className="recall__answer-actions">
+                <div className="recall__marks" role="group" aria-label="Mark your answer">
+                  <button type="button" className="btn recall__mark--right" aria-pressed={marks[id] === 'right'}
+                    onClick={() => setMarks((current) => ({ ...current, [id]: 'right' }))}>Got it right</button>
+                  <button type="button" className="btn recall__mark--wrong" aria-pressed={marks[id] === 'wrong'}
+                    onClick={() => setMarks((current) => ({ ...current, [id]: 'wrong' }))}>Got it wrong</button>
+                </div>
+                <div className="recall__rating" role="group" aria-label="Rate this question">
+                  {[1, 2, 3, 4, 5].map((star) => (
+                    <button key={star} type="button" aria-label={`Rate ${star} out of 5`}
+                      aria-pressed={ratings[id] === star}
+                      className={star <= (ratings[id] ?? 0) ? 'is-filled' : undefined}
+                      onClick={() => setRatings((current) => ({ ...current, [id]: star }))}>
+                      <span aria-hidden="true">{star <= (ratings[id] ?? 0) ? '★' : '☆'}</span>
+                    </button>
+                  ))}
+                </div>
               </div>
             </div>
           </details>
@@ -205,6 +233,7 @@ function RecallPractice({ storageKey, cards }) {
             </div>
           )}
         </div>
+        {next && <Link className="btn recall__next" to={next.to} title={next.title}>Next <span aria-hidden="true">→</span></Link>}
       </div>
     </section>
   )
