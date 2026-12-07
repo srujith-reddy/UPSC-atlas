@@ -39,11 +39,11 @@ const MAJOR_SUBJECTS = Object.fromEntries(Object.entries(SUBJECT_GROUPS).map(([p
   paper, new Map(Object.entries(groups).flatMap(([group, subjects]) => subjects.map((subject) => [subject, group]))),
 ]))
 const PYQ_PATH = '/prelims/pyq'
-const EXAMS = { cse: 'UPSC CSE', cds: 'CDS', capf: 'CAPF (AC)', nda: 'NDA & NA' }
-const SUPPLEMENTAL_EXAMS = ['cds', 'capf', 'nda']
+const EXAMS = { cse: 'UPSC CSE', cds: 'CDS', capf: 'CAPF (AC)', nda: 'NDA & NA', cisf: 'CISF LDCE' }
+const SUPPLEMENTAL_EXAMS = ['cds', 'capf', 'nda', 'cisf']
 
 function availableExams(paper) {
-  return paper === 'gs' ? Object.keys(EXAMS) : ['cse', 'capf']
+  return paper === 'gs' ? Object.keys(EXAMS) : ['cse', 'capf', 'cisf']
 }
 
 function parseSource(value, paper) {

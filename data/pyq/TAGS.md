@@ -64,3 +64,11 @@ from the General Ability Tests of both 2026 sessions. The questions retain
 their original Series A numbers and link to their source papers. Session I
 answers were checked against the [UPSC final answer key](https://www.upsc.gov.in/uploads/2026/12/AnsKey-NDANAExam-I-2026-GeneralAbilityTest-021226-1.pdf).
 Session II answers are editorial.
+
+## CISF LDCE supplemental practice
+
+`public/data/pyq/cisf.json` contains CSE-relevant questions from Part A,
+General Ability and Intelligence, of the 2026 CISF AC (EXE) LDCE paper.
+General Studies questions go into GS and aptitude questions go into CSAT.
+Each question keeps its original number and paper link, with a reviewed
+micro-topic and an editorial answer.

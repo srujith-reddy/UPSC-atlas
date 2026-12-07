@@ -1,0 +1,722 @@
+{
+  "papers": {
+    "gs": [
+      {
+        "id": "cisf-gs-2026-001",
+        "year": 2026,
+        "num": 1,
+        "exam": "cisf",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP_CISF2026_GenAbili_Intellig_ProfessSkill_09032026-1.pdf",
+        "microTopicId": "gs/science-tech/physics",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "A fast-moving carrom striker displaces only the bottom coin from a pile. Which principle explains this effect?",
+        "options": [
+          "Newton’s first law of motion",
+          "Law of equal and opposite reaction",
+          "Law of refraction",
+          "Helmholtz theorem"
+        ]
+      },
+      {
+        "id": "cisf-gs-2026-002",
+        "year": 2026,
+        "num": 2,
+        "exam": "cisf",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP_CISF2026_GenAbili_Intellig_ProfessSkill_09032026-1.pdf",
+        "microTopicId": "gs/science-tech/physics",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Which statement about sound waves is correct?",
+        "options": [
+          "Sound waves are transverse waves.",
+          "Sound waves follow the same law of reflection as light waves.",
+          "Sound waves travel faster in a less dense medium.",
+          "Sound waves can travel in a vacuum as well as in the atmosphere."
+        ]
+      },
+      {
+        "id": "cisf-gs-2026-007",
+        "year": 2026,
+        "num": 7,
+        "exam": "cisf",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP_CISF2026_GenAbili_Intellig_ProfessSkill_09032026-1.pdf",
+        "microTopicId": "gs/environment/biodiversity",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Which scientist is correctly matched with their contribution?",
+        "options": [
+          "Charles Darwin — laws of inheritance",
+          "Gregor Mendel — natural selection",
+          "Ernst Mayr — biological species concept",
+          "R. H. Whittaker — six-kingdom classification"
+        ]
+      },
+      {
+        "id": "cisf-gs-2026-008",
+        "year": 2026,
+        "num": 8,
+        "exam": "cisf",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP_CISF2026_GenAbili_Intellig_ProfessSkill_09032026-1.pdf",
+        "microTopicId": "gs/environment/animals-and-their-features",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Which pair is not an example of homologous organs?",
+        "options": [
+          "Thorn of Bougainvillea and tendril of Cucurbita",
+          "Bird wings and butterfly wings",
+          "Horse forelimbs and human hands",
+          "Bat wings and dolphin flippers"
+        ]
+      },
+      {
+        "id": "cisf-gs-2026-009",
+        "year": 2026,
+        "num": 9,
+        "exam": "cisf",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP_CISF2026_GenAbili_Intellig_ProfessSkill_09032026-1.pdf",
+        "microTopicId": "gs/environment/threatened-species-and-conservation",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "Which of the following is an example of ex situ biodiversity conservation?",
+        "options": [
+          "Sacred groves",
+          "National parks",
+          "Wildlife sanctuaries",
+          "Zoological parks and botanical parks"
+        ]
+      },
+      {
+        "id": "cisf-gs-2026-010",
+        "year": 2026,
+        "num": 10,
+        "exam": "cisf",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP_CISF2026_GenAbili_Intellig_ProfessSkill_09032026-1.pdf",
+        "microTopicId": "gs/environment/plants-and-their-features",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "Which specialised structures control the opening and closing of stomatal pores in plants?",
+        "options": [
+          "Guard cells",
+          "Chloroplasts",
+          "Vacuoles",
+          "Cell walls"
+        ]
+      },
+      {
+        "id": "cisf-gs-2026-012",
+        "year": 2026,
+        "num": 12,
+        "exam": "cisf",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP_CISF2026_GenAbili_Intellig_ProfessSkill_09032026-1.pdf",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "Which statement about noble gases is incorrect?",
+        "options": [
+          "All of them have a stable octet configuration.",
+          "They are monatomic.",
+          "They are colourless.",
+          "Xenon can be reactive."
+        ]
+      },
+      {
+        "id": "cisf-gs-2026-017",
+        "year": 2026,
+        "num": 17,
+        "exam": "cisf",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP_CISF2026_GenAbili_Intellig_ProfessSkill_09032026-1.pdf",
+        "microTopicId": "gs/environment/climate-commitments-ndcs-and-long-term-strategies",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "Consider the following statements about the National Mission on Sustainable Habitat.\n1. It promotes low-carbon urban growth to help India achieve its Nationally Determined Contribution.\n2. It aims to reduce the emissions intensity of GDP by 33–35 percent by 2035 from 2005 levels.\nWhich statements are correct?",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "cisf-gs-2026-018",
+        "year": 2026,
+        "num": 18,
+        "exam": "cisf",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP_CISF2026_GenAbili_Intellig_ProfessSkill_09032026-1.pdf",
+        "microTopicId": "gs/environment/environmental-laws-and-policies",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "Which of the following are missions under the National Action Plan on Climate Change?\n1. National Solar Mission\n2. National Water Mission\n3. National Mission on Strategic Knowledge for Climate Change",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "3 only",
+          "1, 2 and 3"
+        ]
+      },
+      {
+        "id": "cisf-gs-2026-020",
+        "year": 2026,
+        "num": 20,
+        "exam": "cisf",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP_CISF2026_GenAbili_Intellig_ProfessSkill_09032026-1.pdf",
+        "microTopicId": "gs/environment/environmental-laws-and-policies",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Which statements about Mission LiFE (Lifestyle for Environment) are correct?\n1. It promotes consumerism.\n2. It seeks to create and nurture a global network of Pro-Planet People.",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "cisf-gs-2026-036",
+        "year": 2026,
+        "num": 36,
+        "exam": "cisf",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP_CISF2026_GenAbili_Intellig_ProfessSkill_09032026-1.pdf",
+        "microTopicId": "gs/medieval-history/cholas-and-the-south",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Match the land categories in Chola inscriptions with their meanings.\nA. Shalabhoga\nB. Pallichchhandam\nC. Vellanvagai\nD. Tirunamattukkani\n1. Land gifted to temples\n2. Land donated to Jain institutions\n3. Land for maintaining a school\n4. Land of non-Brahmana peasant proprietors",
+        "options": [
+          "A–1, B–4, C–2, D–3",
+          "A–1, B–2, C–4, D–3",
+          "A–3, B–2, C–4, D–1",
+          "A–3, B–4, C–2, D–1"
+        ]
+      },
+      {
+        "id": "cisf-gs-2026-040",
+        "year": 2026,
+        "num": 40,
+        "exam": "cisf",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP_CISF2026_GenAbili_Intellig_ProfessSkill_09032026-1.pdf",
+        "microTopicId": "gs/medieval-history/bhakti-and-sufi",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "In which text did Guru Arjan Dev compile Gurbani?",
+        "options": [
+          "Guru Granth Sahib",
+          "Adi Granth Sahib",
+          "Shabad",
+          "Nam-Kirtan"
+        ]
+      },
+      {
+        "id": "cisf-gs-2026-041",
+        "year": 2026,
+        "num": 41,
+        "exam": "cisf",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP_CISF2026_GenAbili_Intellig_ProfessSkill_09032026-1.pdf",
+        "microTopicId": "gs/medieval-history/vijayanagara-state-and-society",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Which statements about the Vijayanagara Empire are correct?\n1. Its rulers called themselves Rayas.\n2. Horses were imported from China and Southeast Asia.\n3. Its markets were noted for spices, textiles and precious stones.",
+        "options": [
+          "1 and 2",
+          "1 only",
+          "1 and 3",
+          "2 and 3"
+        ]
+      },
+      {
+        "id": "cisf-gs-2026-043",
+        "year": 2026,
+        "num": 43,
+        "exam": "cisf",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP_CISF2026_GenAbili_Intellig_ProfessSkill_09032026-1.pdf",
+        "microTopicId": "gs/medieval-history/rajputs-and-regional-kingdoms",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "After her husband’s death, Rani Durgavati ruled Garha-Katanga on behalf of which five-year-old son?",
+        "options": [
+          "Sib Singh",
+          "Bir Narain",
+          "Salbahan",
+          "Sangram Shah"
+        ]
+      },
+      {
+        "id": "cisf-gs-2026-047",
+        "year": 2026,
+        "num": 47,
+        "exam": "cisf",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP_CISF2026_GenAbili_Intellig_ProfessSkill_09032026-1.pdf",
+        "microTopicId": "gs/environment/forests-and-vegetation",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "In which Indian forest type is tussocky grass found?",
+        "options": [
+          "Tropical deciduous forests",
+          "Tropical thorn forests",
+          "Montane forests",
+          "Littoral forests"
+        ]
+      },
+      {
+        "id": "cisf-gs-2026-050",
+        "year": 2026,
+        "num": 50,
+        "exam": "cisf",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP_CISF2026_GenAbili_Intellig_ProfessSkill_09032026-1.pdf",
+        "microTopicId": "gs/environment/marine-corals-and-bleaching",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Which statements about Lakshadweep are correct?\n1. India’s smallest Union Territory is an archipelago of coral islands and reefs.\n2. It has 36 islands, only six of which are inhabited.\n3. Fishing, coconut cultivation and coir twisting are main occupations.\n4. Lakshadweep coconut is branded as an organic product.",
+        "options": [
+          "1, 2 and 3",
+          "2, 3 and 4",
+          "1, 3 and 4",
+          "1, 2 and 4"
+        ]
+      },
+      {
+        "id": "cisf-gs-2026-052",
+        "year": 2026,
+        "num": 52,
+        "exam": "cisf",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP_CISF2026_GenAbili_Intellig_ProfessSkill_09032026-1.pdf",
+        "microTopicId": "gs/geography/india-s-physiography",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "Which of these international borders of India is the longest?",
+        "options": [
+          "India–Nepal",
+          "India–Bhutan",
+          "India–Myanmar",
+          "India–Bangladesh"
+        ]
+      },
+      {
+        "id": "cisf-gs-2026-055",
+        "year": 2026,
+        "num": 55,
+        "exam": "cisf",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP_CISF2026_GenAbili_Intellig_ProfessSkill_09032026-1.pdf",
+        "microTopicId": "gs/agriculture/crops",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "Which Indian state is the leading producer of coffee?",
+        "options": [
+          "Kerala",
+          "Tamil Nadu",
+          "Assam",
+          "Karnataka"
+        ]
+      },
+      {
+        "id": "cisf-gs-2026-056",
+        "year": 2026,
+        "num": 56,
+        "exam": "cisf",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP_CISF2026_GenAbili_Intellig_ProfessSkill_09032026-1.pdf",
+        "microTopicId": "gs/polity/right-to-life-and-personal-liberty",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "Which right is not covered by Article 21 of the Constitution of India?",
+        "options": [
+          "Right to livelihood",
+          "Right to reputation",
+          "Right to go abroad",
+          "Right to vote"
+        ]
+      },
+      {
+        "id": "cisf-gs-2026-057",
+        "year": 2026,
+        "num": 57,
+        "exam": "cisf",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP_CISF2026_GenAbili_Intellig_ProfessSkill_09032026-1.pdf",
+        "microTopicId": "gs/polity/right-to-life-and-personal-liberty",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Which statements about the right to privacy are incorrect?\n1. The Constitution does not explicitly mention privacy as a fundamental right.\n2. The Supreme Court recognised privacy as a fundamental right in the 2017 Puttaswamy judgment.\n3. Privacy concerns can override national security concerns.",
+        "options": [
+          "1 and 2",
+          "2 only",
+          "3 only",
+          "1 and 3"
+        ]
+      },
+      {
+        "id": "cisf-gs-2026-059",
+        "year": 2026,
+        "num": 59,
+        "exam": "cisf",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP_CISF2026_GenAbili_Intellig_ProfessSkill_09032026-1.pdf",
+        "microTopicId": "gs/polity/elections-and-political-parties",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "Which statements about delimitation of constituencies in India are correct?\n1. Electoral boundaries are drawn in accordance with Articles 82 and 170.\n2. The Delimitation Commission has been constituted eight times since independence.\n3. No delimitation has ever been carried out in Jammu and Kashmir.",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1, 2 and 3",
+          "1 only"
+        ]
+      },
+      {
+        "id": "cisf-gs-2026-060",
+        "year": 2026,
+        "num": 60,
+        "exam": "cisf",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP_CISF2026_GenAbili_Intellig_ProfessSkill_09032026-1.pdf",
+        "microTopicId": "gs/polity/making-of-the-constitution-and-preamble",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "Which statements about the Preamble are correct?\n1. The 44th Amendment amended the Preamble.\n2. Republic means the head of state is elected rather than a hereditary monarch.\n3. The amended wording is, in order, Sovereign, Secular, Socialist Democratic Republic.",
+        "options": [
+          "1, 2 and 3",
+          "1 and 2 only",
+          "1 and 3 only",
+          "2 only"
+        ]
+      },
+      {
+        "id": "cisf-gs-2026-061",
+        "year": 2026,
+        "num": 61,
+        "exam": "cisf",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP_CISF2026_GenAbili_Intellig_ProfessSkill_09032026-1.pdf",
+        "microTopicId": "gs/polity/parts-and-schedules",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Match each constitutional schedule with its provision.\nA. Fourth\nB. Sixth\nC. Seventh\nD. Tenth\n1. Disqualification on the ground of defection\n2. Allocation of Rajya Sabha seats\n3. Administration of tribal areas in Assam, Meghalaya, Tripura and Mizoram\n4. Union, State and Concurrent Lists",
+        "options": [
+          "A–1, B–4, C–3, D–2",
+          "A–2, B–3, C–4, D–1",
+          "A–1, B–3, C–4, D–2",
+          "A–2, B–4, C–3, D–1"
+        ]
+      },
+      {
+        "id": "cisf-gs-2026-065",
+        "year": 2026,
+        "num": 65,
+        "exam": "cisf",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP_CISF2026_GenAbili_Intellig_ProfessSkill_09032026-1.pdf",
+        "microTopicId": "gs/international-relations/india-s-bilateral-relations",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "In 2024, India decided to scrap the Free Movement Regime with which of the following countries?\n1. Myanmar\n2. Bangladesh\n3. Bhutan",
+        "options": [
+          "1 and 2",
+          "2 and 3",
+          "1 and 3",
+          "1 only"
+        ]
+      },
+      {
+        "id": "cisf-gs-2026-067",
+        "year": 2026,
+        "num": 67,
+        "exam": "cisf",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP_CISF2026_GenAbili_Intellig_ProfessSkill_09032026-1.pdf",
+        "microTopicId": "gs/governance/finance-and-insurance-schemes",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "Which statement about the Your Money, Your Right campaign launched in October 2025 is correct?",
+        "options": [
+          "It helps legitimate claimants recover unclaimed financial assets.",
+          "SEBI launched it to raise awareness about fraud by investment bankers.",
+          "RBI launched it to raise awareness about cyber fraud.",
+          "The Ministry of Home Affairs launched it to raise awareness about digital arrest fraud."
+        ]
+      },
+      {
+        "id": "cisf-gs-2026-069",
+        "year": 2026,
+        "num": 69,
+        "exam": "cisf",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP_CISF2026_GenAbili_Intellig_ProfessSkill_09032026-1.pdf",
+        "microTopicId": "gs/geography/places-in-the-world",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "In which city is the Adwa Victory Monument located?",
+        "options": [
+          "Addis Ababa",
+          "Aberdeen",
+          "Amman",
+          "Adelaide"
+        ]
+      },
+      {
+        "id": "cisf-gs-2026-071",
+        "year": 2026,
+        "num": 71,
+        "exam": "cisf",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP_CISF2026_GenAbili_Intellig_ProfessSkill_09032026-1.pdf",
+        "microTopicId": "gs/economics/banks-and-banking",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Which statements about India’s Regional Rural Banks are correct?\n1. The Ministry of Commerce and Industry and NABARD consolidated the banks on the principle of One State, One RRB.\n2. A common logo for all RRBs was recently unveiled.",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "cisf-gs-2026-072",
+        "year": 2026,
+        "num": 72,
+        "exam": "cisf",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP_CISF2026_GenAbili_Intellig_ProfessSkill_09032026-1.pdf",
+        "microTopicId": "gs/science-tech/india-s-space-programme",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Which statements about the LVM3-M6 mission are correct?\n1. It successfully launched in December 2025.\n2. The payload was the lightest satellite ever launched from Indian soil.\n3. The American BlueBird Block-2 spacecraft reached its intended orbit.",
+        "options": [
+          "1, 2 and 3",
+          "1 and 3 only",
+          "2 and 3 only",
+          "1 only"
+        ]
+      }
+    ],
+    "csat": [
+      {
+        "id": "cisf-csat-2026-021",
+        "year": 2026,
+        "num": 21,
+        "exam": "cisf",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP_CISF2026_GenAbili_Intellig_ProfessSkill_09032026-1.pdf",
+        "microTopicId": "csat/arithmetic/profit-and-loss",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "A shopkeeper marks an item 20 percent above cost and offers a 10 percent discount. What is the resulting profit percentage?",
+        "options": [
+          "12%",
+          "10%",
+          "8%",
+          "5%"
+        ]
+      },
+      {
+        "id": "cisf-csat-2026-022",
+        "year": 2026,
+        "num": 22,
+        "exam": "cisf",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP_CISF2026_GenAbili_Intellig_ProfessSkill_09032026-1.pdf",
+        "microTopicId": "csat/arithmetic/averages",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Ten students score 30, 95, 50, 65, 70, x, 45, 75, 60 and 40. If the mean is 60, what is x?",
+        "options": [
+          "60",
+          "70",
+          "65",
+          "75"
+        ]
+      },
+      {
+        "id": "cisf-csat-2026-023",
+        "year": 2026,
+        "num": 23,
+        "exam": "cisf",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP_CISF2026_GenAbili_Intellig_ProfessSkill_09032026-1.pdf",
+        "microTopicId": "csat/general-mental-ability/number-series",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "What comes next in the sequence 2, 8, 18, 32, 50?",
+        "options": [
+          "72",
+          "70",
+          "68",
+          "60"
+        ]
+      },
+      {
+        "id": "cisf-csat-2026-024",
+        "year": 2026,
+        "num": 24,
+        "exam": "cisf",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP_CISF2026_GenAbili_Intellig_ProfessSkill_09032026-1.pdf",
+        "microTopicId": "csat/general-mental-ability/calendar-day-calculation",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "If 1 March of a year is a Monday, which day is 17 June of the same year?",
+        "options": [
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ]
+      },
+      {
+        "id": "cisf-csat-2026-025",
+        "year": 2026,
+        "num": 25,
+        "exam": "cisf",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP_CISF2026_GenAbili_Intellig_ProfessSkill_09032026-1.pdf",
+        "microTopicId": "csat/geometry-mensuration/volume-and-surface-area",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "Ten identical silver coins are melted to make new coins with half the thickness and one-third the diameter. How many new coins are made?",
+        "options": [
+          "60",
+          "90",
+          "120",
+          "180"
+        ]
+      },
+      {
+        "id": "cisf-csat-2026-026",
+        "year": 2026,
+        "num": 26,
+        "exam": "cisf",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP_CISF2026_GenAbili_Intellig_ProfessSkill_09032026-1.pdf",
+        "microTopicId": "csat/geometry-mensuration/geometry",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "A 6-foot-tall person stands 12 feet from the base of a 30-foot lamp post. How long is the person’s shadow?",
+        "options": [
+          "3 feet",
+          "6 feet",
+          "9 feet",
+          "12 feet"
+        ]
+      },
+      {
+        "id": "cisf-csat-2026-027",
+        "year": 2026,
+        "num": 27,
+        "exam": "cisf",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP_CISF2026_GenAbili_Intellig_ProfessSkill_09032026-1.pdf",
+        "microTopicId": "csat/logical-reasoning-and-analytical-ability/ranking-and-order",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "X runs faster than Y, and Y runs slower than Z. Which athlete is the fastest?",
+        "options": [
+          "X",
+          "Y",
+          "Z",
+          "Cannot be determined"
+        ]
+      },
+      {
+        "id": "cisf-csat-2026-028",
+        "year": 2026,
+        "num": 28,
+        "exam": "cisf",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP_CISF2026_GenAbili_Intellig_ProfessSkill_09032026-1.pdf",
+        "microTopicId": "csat/basic-numeracy/simultaneous-linear-equations",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "A person spends ₹85 on pens costing ₹10 each and pencils costing ₹5 each. The number of pencils is greater than the number of pens but less than twice that number. How many pens were bought?",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ]
+      },
+      {
+        "id": "cisf-csat-2026-029",
+        "year": 2026,
+        "num": 29,
+        "exam": "cisf",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP_CISF2026_GenAbili_Intellig_ProfessSkill_09032026-1.pdf",
+        "microTopicId": "csat/permutation-combination-probability/counting-under-constraints",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "In a class of 50 students, 20 play cricket, 15 play football and 10 play both. How many play neither?",
+        "options": [
+          "5",
+          "10",
+          "20",
+          "25"
+        ]
+      },
+      {
+        "id": "cisf-csat-2026-030",
+        "year": 2026,
+        "num": 30,
+        "exam": "cisf",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP_CISF2026_GenAbili_Intellig_ProfessSkill_09032026-1.pdf",
+        "microTopicId": "csat/general-mental-ability/calendar-day-calculation",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "If 31 December of a non-leap year falls on a Sunday, which day occurs 53 times in that year?",
+        "options": [
+          "Saturday",
+          "Sunday",
+          "Monday",
+          "Tuesday"
+        ]
+      },
+      {
+        "id": "cisf-csat-2026-032",
+        "year": 2026,
+        "num": 32,
+        "exam": "cisf",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP_CISF2026_GenAbili_Intellig_ProfessSkill_09032026-1.pdf",
+        "microTopicId": "csat/arithmetic/ages",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Two brothers were born three years apart. In ten years, their ages will be in the ratio 6:5. How old will the younger brother be in fifteen years?",
+        "options": [
+          "18 years",
+          "20 years",
+          "23 years",
+          "25 years"
+        ]
+      },
+      {
+        "id": "cisf-csat-2026-033",
+        "year": 2026,
+        "num": 33,
+        "exam": "cisf",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP_CISF2026_GenAbili_Intellig_ProfessSkill_09032026-1.pdf",
+        "microTopicId": "csat/basic-numeracy/equations",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "The difference of two numbers is 5 and their product is 10. What is the sum of their squares?",
+        "options": [
+          "55",
+          "50",
+          "45",
+          "40"
+        ]
+      },
+      {
+        "id": "cisf-csat-2026-034",
+        "year": 2026,
+        "num": 34,
+        "exam": "cisf",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP_CISF2026_GenAbili_Intellig_ProfessSkill_09032026-1.pdf",
+        "microTopicId": "csat/time-and-distance-time-and-work/speed-time-and-distance",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "A can run twice as fast as B. If A runs towards B while B stands still, they meet after three minutes. How long will it take them to meet if they run towards each other?",
+        "options": [
+          "1 minute",
+          "1.5 minutes",
+          "2 minutes",
+          "2.5 minutes"
+        ]
+      },
+      {
+        "id": "cisf-csat-2026-035",
+        "year": 2026,
+        "num": 35,
+        "exam": "cisf",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP_CISF2026_GenAbili_Intellig_ProfessSkill_09032026-1.pdf",
+        "microTopicId": "csat/general-mental-ability/number-series",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "What are the next two terms of the series 2, 2, 4, 3, 6, 5, 8, 7, 10, 11, 12, 13?",
+        "options": [
+          "14, 17",
+          "14, 15",
+          "16, 17",
+          "12, 15"
+        ]
+      }
+    ]
+  }
+}
