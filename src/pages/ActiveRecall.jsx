@@ -105,6 +105,7 @@ function RecallWorkspace({ subject, chapters }) {
         <h2>Chapters</h2>
         {chapters.map((item) => {
           const path = `${subjectPath}/${item.id}`
+          const total = item.sections.reduce((sum, sub) => sum + sub.cards.length, 0)
           const selected = item.id === chapterId
           const expanded = openChapters[item.id] ?? selected
           const subchapterListId = `recall-${subject.id}-${item.id}-subchapters`
@@ -120,13 +121,17 @@ function RecallWorkspace({ subject, chapters }) {
                 <NavLink end to={path} className="recall__chapter-link" onClick={() => {
                   setOpenChapters((current) => ({ ...current, [item.id]: true }))
                   setShowChapters(false)
-                }}>{item.title}</NavLink>
+                }}>
+                  <span>{item.title}</span>
+                  <QuestionCount count={total} />
+                </NavLink>
               </div>
               <ul id={subchapterListId} className="recall__subchapters" hidden={!expanded}>
                 {item.sections.map((sub) => (
                   <li key={sub.id}>
                     <NavLink end to={`${path}/${sub.id}`} onClick={() => setShowChapters(false)}>
-                      {sub.title}
+                      <span>{sub.title}</span>
+                      <QuestionCount count={sub.cards.length} />
                     </NavLink>
                   </li>
                 ))}
@@ -149,6 +154,10 @@ function RecallWorkspace({ subject, chapters }) {
       </section>
     </div>
   )
+}
+
+function QuestionCount({ count }) {
+  return <span className="recall__nav-count" aria-label={countQuestions(count)}>{count}</span>
 }
 
 function RecallPractice({ storageKey, cards }) {
