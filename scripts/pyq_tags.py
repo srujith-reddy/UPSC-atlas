@@ -35,12 +35,15 @@ def build_tags():
         subject_ids = {}
         source_tags = {}
         rules = []
+        unclassified = taxonomy.get("unclassifiedTags", {}).get(paper)
         for subject in subjects:
             label = subject["label"]
             subject_id = subject["id"]
             if label in subject_ids or subject_id in subject_ids.values():
                 raise ValueError(f"Duplicate subject in {paper}: {label}")
             subject_ids[label] = subject_id
+            source_subject = subject.get("sourceSubject", label)
+            subject_ids[source_subject] = subject_id
             public_topics = []
             for topic in subject["topics"]:
                 topic_id = topic["id"]
@@ -55,7 +58,7 @@ def build_tags():
                     tags[tag] = (subject_id, topic_id)
                     micro_topics.append({"id": tag, "label": micro["label"]})
                     if "sourceTopic" in micro:
-                        key = (label, micro["sourceTopic"])
+                        key = (micro.get("sourceSubject", source_subject), micro["sourceTopic"])
                         if key in source_tags:
                             raise ValueError(f"Duplicate source mapping: {paper}/{key}")
                         source_tags[key] = tag
@@ -64,6 +67,9 @@ def build_tags():
                                       re.compile(rule["pattern"], re.IGNORECASE | re.DOTALL)))
                 public_topics.append({"id": topic_id, "label": topic["label"], "microTopics": micro_topics})
             catalog[paper].append({"id": subject_id, "label": label, "topics": public_topics})
+
+        if unclassified and unclassified not in tags:
+            raise ValueError(f"Unknown unclassified tag in {paper}: {unclassified}")
 
         counts = Counter()
         for question in read_json(PUBLIC / f"{paper}.json")["questions"]:
@@ -89,6 +95,11 @@ def build_tags():
             else:
                 tag = source_tags.get((subject, topic))
                 method = "source" if tag and not matches else "review-needed"
+
+            if not tag and unclassified and (
+                subject not in subject_ids or subject_ids[subject] == tags[unclassified][0]
+            ):
+                tag = unclassified
 
             if tag:
                 subject_id, topic_id = tags[tag]

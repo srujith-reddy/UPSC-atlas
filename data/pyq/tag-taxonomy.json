@@ -1280,11 +1280,6 @@
                 "sourceTopic": "Acts and policies"
               },
               {
-                "id": "gs/governance/ethics-in-administration",
-                "label": "Ethics in administration",
-                "sourceTopic": "Ethics in administration"
-              },
-              {
                 "id": "gs/governance/government-bodies",
                 "label": "Government bodies",
                 "sourceTopic": "Government bodies"
@@ -1592,7 +1587,7 @@
       },
       {
         "id": "gs/misc",
-        "label": "Misc",
+        "label": "Miscellaneous",
         "topics": [
           {
             "id": "gs/misc/topic/culture-and-public-figures",
@@ -1625,8 +1620,31 @@
                 "sourceTopic": "Sports"
               }
             ]
+          },
+          {
+            "id": "gs/misc/topic/ethics",
+            "label": "Ethics",
+            "microTopics": [
+              {
+                "id": "gs/misc/ethics-in-administration",
+                "label": "Ethics in administration",
+                "sourceSubject": "Governance",
+                "sourceTopic": "Ethics in administration"
+              }
+            ]
+          },
+          {
+            "id": "gs/misc/topic/unclassified",
+            "label": "Unclassified",
+            "microTopics": [
+              {
+                "id": "gs/misc/unclassified",
+                "label": "Unclassified questions"
+              }
+            ]
           }
-        ]
+        ],
+        "sourceSubject": "Misc"
       },
       {
         "id": "gs/modern-history",
@@ -3181,5 +3199,8 @@
     "gs/2026-A-049": "gs/science-tech/national-quantum-mission",
     "gs/2026-A-050": "gs/science-tech/deep-ocean-mission",
     "gs/2026-A-054": "gs/polity/article-13-and-laws-inconsistent-with-fundamental-rights"
+  },
+  "unclassifiedTags": {
+    "gs": "gs/misc/unclassified"
   }
 }

@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Link, useSearchParams } from 'react-router-dom'
+import PyqAnalysis from './PyqAnalysis.jsx'
 
 const PAPERS = [
   { id: 'gs', label: 'General Studies', number: 'Paper I', file: '/data/pyq/gs.json' },
@@ -15,6 +16,7 @@ const SUBJECT_GROUPS = {
     Environment: ['Environment'],
     'Science & Technology': ['Science & Tech'],
     'International Relations': ['International Relations'],
+    Miscellaneous: ['Miscellaneous'],
   },
   csat: {
     'Reading Comprehension': ['Comprehension'],
@@ -28,6 +30,24 @@ const SUBJECT_GROUPS = {
     ],
   },
 }
+const MAJOR_SUBJECTS = Object.fromEntries(Object.entries(SUBJECT_GROUPS).map(([paper, groups]) => [
+  paper, new Map(Object.entries(groups).flatMap(([group, subjects]) => subjects.map((subject) => [subject, group]))),
+]))
+const PYQ_PATH = '/prelims/pyq'
+
+function pyqParams(paper, { years = [], subjects = [], topic = '', microTopic = '' } = {}) {
+  const params = new URLSearchParams({ paper })
+  for (const year of years) params.append('year', year)
+  for (const subject of subjects) params.append('subject', subject)
+  if (topic) params.set('topic', topic)
+  if (microTopic) params.set('micro', microTopic)
+  return params
+}
+
+function pyqUrl(paper, filters, results = false) {
+  return `${PYQ_PATH}${results ? '/questions' : ''}?${pyqParams(paper, filters)}`
+}
+
 const STORE = 'pyq-progress-v1'
 const LETTERS = ['a', 'b', 'c', 'd']
 const NO_QUESTIONS = []
@@ -65,14 +85,18 @@ const ANSWER_SRC = {
   provisional: 'Provisional key (UPSC final key not yet released)',
 }
 
-export default function Pyq() {
-  const [paper, setPaper] = useState('gs')
+export default function Pyq({ showQuestions = false }) {
+  const [params, setParams] = useSearchParams()
+  const paper = params.get('paper') === 'csat' ? 'csat' : 'gs'
+  const filters = useMemo(() => ({
+    years: params.getAll('year').filter((year) => /^\d{4}$/.test(year)).map(Number),
+    subjects: params.getAll('subject').filter((subject) => Object.hasOwn(SUBJECT_GROUPS[paper], subject)),
+    topic: params.get('topic') ?? '',
+    microTopic: params.get('micro') ?? '',
+  }), [paper, params])
+  const { years, subjects, topic, microTopic } = filters
   const [data, setData] = useState({})
   const [tags, setTags] = useState(null)
-  const [years, setYears] = useState([])
-  const [subjects, setSubjects] = useState([])
-  const [topic, setTopic] = useState('')
-  const [microTopic, setMicroTopic] = useState('')
   const [q, setQ] = useState('')
   const [mode, setMode] = useState('list')
   const [idx, setIdx] = useState(0)
@@ -101,38 +125,34 @@ export default function Pyq() {
   const questions = data[paper]?.questions || NO_QUESTIONS
   const all = useMemo(() => {
     const assignments = tags?.assignments[paper]
-    if (!assignments) return questions
     return questions.map((question) => {
-      const assignment = assignments[question.id]
-      if (!assignment) return question
+      const assignment = assignments?.[question.id]
+      const subject = tags?.labels.get(assignment?.subjectId) ?? question.subject
+      const majorSubject = MAJOR_SUBJECTS[paper].get(subject) ?? (paper === 'gs' ? 'Miscellaneous' : subject)
       return {
         ...question,
-        subject: tags.labels.get(assignment.subjectId) ?? question.subject,
-        topicId: assignment.topicId,
-        microTopicId: assignment.microTopicId,
-        parentTopic: tags.labels.get(assignment.topicId),
-        topic: tags.labels.get(assignment.microTopicId) ?? question.topic,
+        majorSubject,
+        subject: majorSubject === 'Miscellaneous' ? majorSubject : subject,
+        topicId: assignment?.topicId,
+        microTopicId: assignment?.microTopicId,
+        parentTopic: tags?.labels.get(assignment?.topicId),
+        topic: tags?.labels.get(assignment?.microTopicId) ?? question.topic,
       }
     })
   }, [paper, questions, tags])
   const allYears = useMemo(() => [...new Set(all.map((x) => x.year))].sort((a, b) => b - a), [all])
-  const subjectGroups = SUBJECT_GROUPS[paper]
   const allSubjects = useMemo(() => {
-    const available = new Set(all.map((x) => x.subject))
-    return Object.keys(subjectGroups).filter((group) => subjectGroups[group].some((subject) => available.has(subject)))
-  }, [all, subjectGroups])
+    const available = new Set(all.map((x) => x.majorSubject))
+    return Object.keys(SUBJECT_GROUPS[paper]).filter((subject) => available.has(subject))
+  }, [all, paper])
 
-  const selectedSubjects = useMemo(
-    () => new Set(subjects.flatMap((group) => subjectGroups[group] ?? [])),
-    [subjects, subjectGroups],
-  )
   const topicGroups = useMemo(() => {
     const availableTopics = new Set(all.map((x) => x.topicId))
     return (tags?.catalog[paper] ?? [])
-      .filter((subject) => !selectedSubjects.size || selectedSubjects.has(subject.label))
+      .filter((subject) => !subjects.length || subjects.includes(MAJOR_SUBJECTS[paper].get(subject.label)))
       .map((subject) => ({ ...subject, topics: subject.topics.filter((item) => availableTopics.has(item.id)) }))
       .filter((subject) => subject.topics.length)
-  }, [all, tags, paper, selectedSubjects])
+  }, [all, tags, paper, subjects])
   const availableMicroTopics = useMemo(() => {
     const selectedTopic = topicGroups.flatMap((group) => group.topics).find((item) => item.id === topic)
     const availableIds = new Set(all.filter((x) => x.topicId === topic).map((x) => x.microTopicId))
@@ -141,100 +161,113 @@ export default function Pyq() {
 
   const hasSelection = Boolean(years.length || subjects.length || topic || microTopic)
   const list = useMemo(() => {
-    if (!hasSelection) return NO_QUESTIONS
+    if (!showQuestions || !hasSelection) return NO_QUESTIONS
     const s = q.trim().toLowerCase()
     return all.filter((x) => (!years.length || years.includes(x.year)) &&
-      (!selectedSubjects.size || selectedSubjects.has(x.subject)) &&
+      (!subjects.length || subjects.includes(x.majorSubject)) &&
       (!topic || x.topicId === topic) && (!microTopic || x.microTopicId === microTopic) &&
       (!s || x.stem.toLowerCase().includes(s) || x.options.some((o) => o.toLowerCase().includes(s)) ||
         x.table?.rows.some((row) => row.some((cell) => cell.toLowerCase().includes(s)))))
-  }, [all, hasSelection, years, selectedSubjects, topic, microTopic, q])
+  }, [all, showQuestions, hasSelection, years, subjects, topic, microTopic, q])
 
-  useEffect(() => { setIdx(0); setLimit(40) }, [years, subjects, topic, microTopic, q, paper])
-
-  const changeTopic = (value) => {
-    setTopic(value)
-    setMicroTopic('')
-  }
-  const clearFilters = () => {
-    setYears([])
-    setSubjects([])
-    changeTopic('')
+  useEffect(() => { setIdx(0); setLimit(40) }, [filters, q, paper])
+  useEffect(() => {
     setQ('')
+    if (showQuestions) window.scrollTo(0, 0)
+  }, [showQuestions])
+
+  const updateFilters = (changes) => {
+    setParams(pyqParams(paper, { ...filters, ...changes }), { replace: true })
   }
-  const changePaper = (value) => {
-    if (paper === value) return
-    clearFilters()
-    setPaper(value)
-  }
+  const questionUrl = (selection) => pyqUrl(paper, selection, true)
+  const toggle = (values, value) => values.includes(value) ? values.filter((item) => item !== value) : [...values, value]
 
   const visibleSources = Object.values(data[paper]?.meta?.paper_sources ?? {}).filter(
     (source) => list.some((question) => question.year === source.year),
   )
   const attempted = list.filter((x) => progress[x.id])
   const correct = attempted.filter((x) => x.answer && progress[x.id] === x.answer)
-  const toggle = (arr, set, v) => set(arr.includes(v) ? arr.filter((x) => x !== v) : [...arr, v])
   const answer = (id, letter) => setProgress((p) => ({ ...p, [id]: letter }))
 
   return (
     <div className="page pyq">
       <section className="hero hero--sm">
-        <p className="eyebrow"><Link to="/prelims">Prelims</Link> / Previous year questions</p>
-        <h1 className="display">Prelims PYQs</h1>
-      </section>
-
-      <div className="pyq__papers" role="group" aria-label="Exam paper">
-        {PAPERS.map((p) => (
-          <button key={p.id} className="pyq__paper" aria-pressed={paper === p.id} onClick={() => changePaper(p.id)}>
-            <span>{p.number}</span>
-            <strong>{p.label}</strong>
-          </button>
-        ))}
-      </div>
-
-      <section className="pyq__filters" aria-labelledby="pyq-filter-title">
-        <div className="pyq__filter-head">
-          <h2 id="pyq-filter-title">Filter questions</h2>
-          {hasSelection && <button className="link" onClick={clearFilters}>Clear filters</button>}
-        </div>
-        <FilterGroup label="Year" values={allYears} selected={years} onToggle={(y) => toggle(years, setYears, y)} />
-        <FilterGroup label="Subject" values={allSubjects} selected={subjects} onToggle={(subject) => {
-          toggle(subjects, setSubjects, subject)
-          changeTopic('')
-        }} />
-        {topicGroups.length > 0 && (
-          <div className="pyq__topic-filters">
-            <label>
-              Topic
-              <select value={topic} onChange={(event) => changeTopic(event.target.value)}>
-                <option value="">All topics</option>
-                {topicGroups.map((group) => (
-                  <optgroup key={group.id} label={group.label}>
-                    {group.topics.map((item) => <option key={item.id} value={item.id}>{item.label}</option>)}
-                  </optgroup>
-                ))}
-              </select>
-            </label>
-            {availableMicroTopics.length > 0 && (
-              <label>
-                Micro-topic
-                <select value={microTopic} onChange={(event) => setMicroTopic(event.target.value)}>
-                  <option value="">All micro-topics</option>
-                  {availableMicroTopics.map((item) => <option key={item.id} value={item.id}>{item.label}</option>)}
-                </select>
-              </label>
-            )}
-          </div>
+        <p className="eyebrow">
+          <Link to="/prelims">Prelims</Link> / {showQuestions ? (
+            <Link to={pyqUrl(paper, filters)}>Previous year questions</Link>
+          ) : 'Previous year questions'}
+        </p>
+        <h1 className="display">{showQuestions ? 'Questions' : 'Prelims PYQs'}</h1>
+        {showQuestions && (
+          <p className="lede">{[
+            PAPERS.find((item) => item.id === paper).label,
+            ...years, ...subjects, tags?.labels.get(topic), tags?.labels.get(microTopic),
+          ].filter(Boolean).join(' · ')}</p>
         )}
       </section>
 
+      {!showQuestions && (<>
+        <div className="pyq__papers" role="group" aria-label="Exam paper">
+          {PAPERS.map((p) => (
+            <button key={p.id} className="pyq__paper" aria-pressed={paper === p.id} onClick={() => setParams({ paper: p.id }, { replace: true })}>
+              <span>{p.number}</span>
+              <strong>{p.label}</strong>
+            </button>
+          ))}
+        </div>
+
+        <section className="pyq__filters" aria-labelledby="pyq-filter-title">
+          <div className="pyq__filter-head">
+            <h2 id="pyq-filter-title">Filter questions</h2>
+            {hasSelection && <button className="link" onClick={() => setParams({ paper }, { replace: true })}>Clear filters</button>}
+          </div>
+          <FilterGroup label="Year" values={allYears} selected={years} onToggle={(year) => updateFilters({ years: toggle(years, year) })} />
+          <FilterGroup label="Subject" values={allSubjects} selected={subjects} onToggle={(subject) => {
+            updateFilters({ subjects: toggle(subjects, subject), topic: '', microTopic: '' })
+          }} />
+          {topicGroups.length > 0 && (
+            <div className="pyq__topic-filters">
+              <label>
+                Topic
+                <select value={topic} onChange={(event) => updateFilters({ topic: event.target.value, microTopic: '' })}>
+                  <option value="">All topics</option>
+                  {topicGroups.map((group) => (
+                    <optgroup key={group.id} label={group.label}>
+                      {group.topics.map((item) => <option key={item.id} value={item.id}>{item.label}</option>)}
+                    </optgroup>
+                  ))}
+                </select>
+              </label>
+              {availableMicroTopics.length > 0 && (
+                <label>
+                  Micro-topic
+                  <select value={microTopic} onChange={(event) => updateFilters({ microTopic: event.target.value })}>
+                    <option value="">All micro-topics</option>
+                    {availableMicroTopics.map((item) => <option key={item.id} value={item.id}>{item.label}</option>)}
+                  </select>
+                </label>
+              )}
+            </div>
+          )}
+          {hasSelection && (
+            <div className="pyq__filter-action">
+              <Link className="btn btn--primary" to={questionUrl(filters)}>View questions</Link>
+            </div>
+          )}
+        </section>
+
+        {all.length > 0 && (
+          <PyqAnalysis key={paper} questions={all} years={allYears} subjects={allSubjects} questionUrl={questionUrl} />
+        )}
+      </>)}
+
       {!data[paper] && <p className="empty">Loading questions…</p>}
       {data[paper] && !all.length && <p className="empty">No questions are available for this paper.</p>}
-      {all.length > 0 && !hasSelection && <p className="empty">Select a year, subject, or topic to show questions.</p>}
-
-      {hasSelection && (
-        <section className="pyq__question-section" aria-labelledby="pyq-questions-title">
-          <h2 id="pyq-questions-title">Questions</h2>
+      {showQuestions && data[paper] && !hasSelection && (
+        <p className="empty"><Link to={pyqUrl(paper)}>Choose a year, subject, or topic to browse questions.</Link></p>
+      )}
+      {showQuestions && data[paper] && hasSelection && (
+        <section className="pyq__question-section" aria-label="Questions">
           <div className="search pyq__search">
             <input type="search" aria-label="Search questions" value={q} onChange={(e) => setQ(e.target.value)}
               placeholder="Search the selected questions…" />
@@ -296,7 +329,7 @@ function FilterGroup({ label, values, selected, onToggle }) {
       <legend>{label}</legend>
       <div className="chips">
         {values.map((value) => (
-          <button key={value} className={label === 'Subject' ? 'chip chip--subject' : 'chip'}
+          <button key={value} className={`chip ${label === 'Year' ? 'chip--year' : 'chip--subject'}`}
             aria-pressed={selected.includes(value)} onClick={() => onToggle(value)}>{value}</button>
         ))}
       </div>

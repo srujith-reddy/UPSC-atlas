@@ -907,10 +907,6 @@
                 "label": "Acts and policies"
               },
               {
-                "id": "gs/governance/ethics-in-administration",
-                "label": "Ethics in administration"
-              },
-              {
                 "id": "gs/governance/government-bodies",
                 "label": "Government bodies"
               },
@@ -1138,7 +1134,7 @@
       },
       {
         "id": "gs/misc",
-        "label": "Misc",
+        "label": "Miscellaneous",
         "topics": [
           {
             "id": "gs/misc/topic/culture-and-public-figures",
@@ -1165,6 +1161,26 @@
               {
                 "id": "gs/misc/sports",
                 "label": "Sports"
+              }
+            ]
+          },
+          {
+            "id": "gs/misc/topic/ethics",
+            "label": "Ethics",
+            "microTopics": [
+              {
+                "id": "gs/misc/ethics-in-administration",
+                "label": "Ethics in administration"
+              }
+            ]
+          },
+          {
+            "id": "gs/misc/topic/unclassified",
+            "label": "Unclassified",
+            "microTopics": [
+              {
+                "id": "gs/misc/unclassified",
+                "label": "Unclassified questions"
               }
             ]
           }
