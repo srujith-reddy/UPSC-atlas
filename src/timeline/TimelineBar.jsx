@@ -60,7 +60,7 @@ function ZoomTip() {
   if (!visible) return null
   return (
     <aside className="tl__zoom-tip" aria-label="Timeline zoom tip">
-      <span role="status">zoom as much as you want it , It works</span>
+      <span role="status">zoom as much as you want, It works</span>
       <button type="button" onClick={() => setVisible(false)} aria-label="Dismiss zoom tip">×</button>
     </aside>
   )
