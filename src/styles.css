@@ -419,6 +419,15 @@ button { font: inherit; color: inherit; cursor: pointer; }
 }
 .pyq-test-results__metrics dd { margin: 3px 0; }
 .pyq-test-results__metrics dd:not(.pyq-test-results__detail) { font: 650 24px var(--mono); color: #a7f3d0; }
+.pyq-test-results__areas > .pyq-test-results__area--strong {
+  --area-accent: #86efac;
+  background: #10241c; border-color: #2b684f;
+}
+.pyq-test-results__areas > .pyq-test-results__area--weak {
+  --area-accent: #fda4af;
+  background: #291a22; border-color: #83404f;
+}
+.pyq-test-results__areas h3, .pyq-test-results__area-stats { color: var(--area-accent, var(--text)); }
 .pyq-test-results__areas h3 { margin: 0; font-size: 16px; }
 .pyq-test-results__areas p { margin: 3px 0 8px; }
 .pyq-test-results__areas ul { list-style: none; padding: 0; margin: 0; }

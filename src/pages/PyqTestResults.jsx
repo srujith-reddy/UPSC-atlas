@@ -81,8 +81,8 @@ export default function PyqTestResults({ paper, questions, answers, elapsed, sub
       </dl>
       {unscored > 0 && <p className="pyq-test-results__note">{unscored} answered without an answer key.</p>}
       <div className="pyq-test-results__areas">
-        <AreaList title="Strong areas" range={`At least ${AREA_THRESHOLD}% attempted and ${AREA_THRESHOLD}% accuracy`} areas={strong} />
-        <AreaList title="Weak areas" range={`Attempt rate or accuracy below ${AREA_THRESHOLD}%`} areas={weak} />
+        <AreaList tone="strong" title="Strong areas" range={`At least ${AREA_THRESHOLD}% attempted and ${AREA_THRESHOLD}% accuracy`} areas={strong} />
+        <AreaList tone="weak" title="Weak areas" range={`Attempt rate or accuracy below ${AREA_THRESHOLD}%`} areas={weak} />
         {unranked.length > 0 && <AreaList title="Areas without a score" range="Answer key unavailable for attempted questions" areas={unranked} />}
       </div>
       <p className="pyq-test-results__note">Area accuracy uses answered questions with an answer key.</p>
@@ -91,9 +91,9 @@ export default function PyqTestResults({ paper, questions, answers, elapsed, sub
   )
 }
 
-function AreaList({ title, range, areas }) {
+function AreaList({ title, range, areas, tone }) {
   return (
-    <section>
+    <section className={tone ? `pyq-test-results__area--${tone}` : undefined}>
       <h3>{title}</h3>
       <p>{range}</p>
       {areas.length ? (
