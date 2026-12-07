@@ -314,14 +314,15 @@ function Contents({ current, onPick, onClose }) {
 
 export default function TimelinePage() {
   const [params, setParams] = useSearchParams()
-  const entry = BY_ID[params.get('e')] || BY_ID.maurya
+  const selectedEntry = BY_ID[params.get('e')]
+  const entry = selectedEntry || BY_ID.maurya
   const part = entry.parts?.find((p) => p.id === params.get('p')) || null
   const mode = params.get('v') === 'tl' ? 'tl' : 'study'
   const [timelineMode, setTimelineMode] = useState(() => {
     try { return localStorage.getItem('tl-mode') === 'compact' ? 'compact' : 'full' } catch { return 'full' }
   })
   const [politicalView, setPoliticalView] = useState(() => [yearToU(-700), yearToU(700)])
-  const [detailedView, setDetailedView] = useState(() => [yearToU(-400), yearToU(400)])
+  const [detailedView, setDetailedView] = useState(() => [yearToU(-100), yearToU(100)])
   const [view, setView] = timelineMode === 'compact'
     ? [detailedView, setDetailedView]
     : [politicalView, setPoliticalView]
@@ -337,7 +338,7 @@ export default function TimelinePage() {
 
   const go = (e, p, v = mode) => {
     const next = new URLSearchParams()
-    next.set('e', e)
+    if (e) next.set('e', e)
     if (p) next.set('p', p)
     if (v === 'tl') next.set('v', 'tl')
     setParams(next)
@@ -367,14 +368,14 @@ export default function TimelinePage() {
   // keep the selection in view on the timeline; start study pages at the top
   useEffect(() => {
     const a = yearToU(part?.start ?? entry.start), b = yearToU(part?.end ?? entry.end)
-    if (entry.lane !== 'theme') setView(([v0, v1]) => (a >= v0 && b <= v1 ? [v0, v1] : (() => {
+    if (entry.lane !== 'theme' && (timelineMode === 'full' || selectedEntry)) setView(([v0, v1]) => (a >= v0 && b <= v1 ? [v0, v1] : (() => {
       const span = Math.max(v1 - v0, (b - a) * 1.6)
       const c = (a + b) / 2
       const n0 = Math.min(Math.max(c - span / 2, 0), 1 - Math.min(span, 1))
       return [n0, n0 + Math.min(span, 1)]
     })()))
     if (mode === 'study') scroller.current?.scrollTo({ top: 0 })
-  }, [entry.id, part?.id, mode]) // eslint-disable-line react-hooks/exhaustive-deps
+  }, [selectedEntry, entry.id, part?.id, mode]) // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => {
     const onKey = (ev) => {
@@ -425,8 +426,8 @@ export default function TimelinePage() {
       <header className="tp-bar">
         <button className="tp-bar__contents" onClick={() => setDrawer(true)}>☰ Contents</button>
         <div className="tp-seg" role="tablist">
-          <button role="tab" aria-selected={mode === 'study'} className={mode === 'study' ? 'is-on' : ''} onClick={() => go(entry.id, part?.id, 'study')}>📖 Study</button>
-          <button role="tab" aria-selected={mode === 'tl'} className={mode === 'tl' ? 'is-on' : ''} onClick={() => go(entry.id, part?.id, 'tl')}>🕰 Timeline</button>
+          <button role="tab" aria-selected={mode === 'study'} className={mode === 'study' ? 'is-on' : ''} onClick={() => go(selectedEntry?.id, part?.id, 'study')}>📖 Study</button>
+          <button role="tab" aria-selected={mode === 'tl'} className={mode === 'tl' ? 'is-on' : ''} onClick={() => go(selectedEntry?.id, part?.id, 'tl')}>🕰 Timeline</button>
         </div>
         <button className="tp-bar__search" onClick={() => setFinder(true)} title="Search all of ancient and medieval history (Ctrl + /)" aria-label="Search">
           <SearchIcon /><span>Search</span><kbd>Ctrl /</kbd>
