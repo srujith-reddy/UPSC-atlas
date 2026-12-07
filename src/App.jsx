@@ -6,6 +6,7 @@ import Essentials from './pages/Essentials.jsx'
 import Pyq from './pages/Pyq.jsx'
 import MapsPage from './maps/MapsPage.jsx'
 import CommandBar from './CommandBar.jsx'
+import Timer from './Timer.jsx'
 
 const TimelinePage = lazy(() => import('./timeline/TimelinePage.jsx'))
 
@@ -37,6 +38,7 @@ export default function App() {
         </nav>
       </header>
       <CommandBar />
+      <Timer />
       <main className="main">
         <Routes>
           <Route path="/" element={<Home />} />

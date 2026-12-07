@@ -70,16 +70,26 @@ export const ANCIENT_2 = [
 
   // ------------------------------------------------------------------ SHUNGA & KANVA
   {
-    id: 'shunga', name: 'Shungas and Kanvas', short: 'Shunga–Kanva', era: 'ancient', lane: 'north', start: -185, end: -28, color: '#9333ea',
+    id: 'shunga', name: 'Shungas', short: 'Shungas', era: 'ancient', lane: 'north', start: -185, end: -73, color: '#9333ea',
     capital: 'Pataliputra; Vidisha', founder: 'Pushyamitra Shunga', ncert: ['t1c2', 't1c4'],
-    summary: 'Brahmin dynasties in the Magadha heartland after the Mauryas: a revival of Vedic sacrifice and Sanskrit, and the great Buddhist art of Bharhut and Sanchi.',
+    summary: 'Brahmin dynasty founded by Pushyamitra in the Magadha heartland after the Mauryas: a revival of Vedic sacrifice and Sanskrit, and the great Buddhist art of Bharhut and Sanchi.',
     map: { extent: [[76.5, 30.0], [80, 28.5], [85.5, 27], [87.5, 25.4], [85, 24.0], [80, 23.2], [77, 22.8], [76, 25], [76.5, 30.0]], places: [['Pataliputra', 85.14, 25.6, 'capital'], ['Vidisha', 77.81, 23.52, 'capital'], ['Besnagar (Heliodorus pillar)', 77.79, 23.54, 'site'], ['Bharhut', 80.82, 24.45, 'temple'], ['Sanchi', 77.74, 23.48, 'temple'], ['Ayodhya', 82.2, 26.8, 'site']] },
     dims: {
-      political: { 'Shungas (c. 185–73 BCE)': ['Pushyamitra Shunga: performed two Ashvamedhas (Ayodhya inscription of Dhanadeva); fought the Indo-Greeks (Menander?) and Kharavela; Buddhist texts call him a persecutor (Divyavadana).', 'Agnimitra: hero of Kalidasa’s Malavikagnimitram; viceroy at Vidisha.', 'Bhagabhadra (Kashiputra Bhagabhadra): the Greek ambassador Heliodorus, sent by Antialcidas of Taxila, erected the Garuda pillar at Besnagar in honour of Vasudeva: the earliest evidence of a Greek converting to Bhagavatism.', 'Devabhuti, the last, was killed by his minister Vasudeva Kanva.'], 'Kanvas (c. 73–28 BCE)': ['Four rulers: Vasudeva, Bhumimitra, Narayana, Susharman. Overthrown by the Satavahanas.'] },
+      political: { 'Shungas (c. 185–73 BCE)': ['Pushyamitra Shunga: performed two Ashvamedhas (Ayodhya inscription of Dhanadeva); fought the Indo-Greeks (Menander?) and Kharavela; Buddhist texts call him a persecutor (Divyavadana).', 'Agnimitra: hero of Kalidasa’s Malavikagnimitram; viceroy at Vidisha.', 'Bhagabhadra (Kashiputra Bhagabhadra): the Greek ambassador Heliodorus, sent by Antialcidas of Taxila, erected the Garuda pillar at Besnagar in honour of Vasudeva: the earliest evidence of a Greek converting to Bhagavatism.', 'Devabhuti, the last, was killed by his minister Vasudeva Kanva.'] },
       religion: { 'Brahmanical revival': ['Revival of Vedic sacrifice; rise of Bhagavatism (Vasudeva-Krishna worship).', 'Patanjali, author of the Mahabhashya on Panini’s grammar, was a priest of Pushyamitra.', 'Manusmriti probably compiled in this period (c. 200 BCE–200 CE).'] },
       art: { 'Art': ['Bharhut stupa railings and gateways (carved with Jataka stories and inscribed labels; yakshas and yakshis like Chulakoka Devata). Now largely in the Indian Museum, Kolkata.', 'Enlargement of Sanchi Stupa 1 with stone casing and railings (gateways later by the Satavahanas).', 'Heliodorus pillar at Besnagar.'] },
       literature: { 'Literature': ['Patanjali’s Mahabhashya; Manusmriti; parts of the epics.'] },
       exam: { 'Pointers': ['Heliodorus pillar (Besnagar, near Vidisha): Greek convert, Garuda, Vasudeva.', 'Malavikagnimitram is about the Shunga Agnimitra.'] },
+    },
+  },  {
+    id: 'kanva', name: 'Kanvas', short: 'Kanvas', era: 'ancient', lane: 'north', start: -73, end: -28, color: '#7c3aed',
+    capital: 'Pataliputra', founder: 'Vasudeva Kanva', ncert: ['t1c2'],
+    summary: 'A short-lived Brahmin dynasty: Vasudeva Kanva, minister of the last Shunga king Devabhuti, killed his master and seized the throne of Magadha. Four kings ruled for about 45 years before the Satavahanas ended the line.',
+    map: { extent: [[80.5, 27.6], [85.5, 27], [87.5, 25.4], [85, 24.0], [82, 24.2], [80.5, 25.5], [80.5, 27.6]], places: [['Pataliputra', 85.14, 25.6, 'capital']] },
+    dims: {
+      political: { 'Kanvas (c. 73–28 BCE)': ['Vasudeva Kanva, minister of Devabhuti, killed the last Shunga king and founded the dynasty (Harshacharita and the Puranas).', 'Four rulers: Vasudeva, Bhumimitra, Narayana, Susharman.', 'Their power shrank to Magadha alone while the Shungas may have lingered at Vidisha.', 'Overthrown by the Satavahanas.'] },
+      sources: { 'Sources': ['The Puranas give the Kanvas four kings and 45 years.', 'Coins bearing the name Bhumimitra are found in Panchala (Uttar Pradesh).'] },
+      exam: { 'Pointers': ['Sequence in Magadha: Mauryas → Shungas → Kanvas → (Satavahanas end the Kanvas).'] },
     },
   },
 
@@ -197,9 +207,10 @@ export const ANCIENT_2 = [
       places: [['Pataliputra', 85.14, 25.6, 'capital'], ['Ujjayini', 75.78, 23.18, 'capital'], ['Prayag (Allahabad pillar)', 81.88, 25.43, 'site'], ['Mehrauli iron pillar', 77.18, 28.52, 'site'], ['Udayagiri caves', 77.77, 23.54, 'temple'], ['Deogarh', 78.24, 24.53, 'temple'], ['Bhitargaon', 80.27, 26.24, 'temple'], ['Sanchi temple 17', 77.74, 23.48, 'temple'], ['Nalanda', 85.44, 25.14, 'site'], ['Eran', 78.2, 24.09, 'site'], ['Bhitari', 83.57, 25.56, 'site'], ['Junagadh', 70.46, 21.52, 'site'], ['Sarnath', 83.02, 25.38, 'temple'], ['Tamralipti', 87.92, 22.3, 'port']],
     },
     dims: {
-      admin: { 'Military officers (Gupta)': ['Mahabaladhikrita (commander-in-chief), Pilupati (head of elephants), Ashvapati (head of cavalry), Narapati (head of infantry), Ranabhandagarika (in charge of military stores).'],
+      admin: {
         'Structure': ['Kings took grand titles: maharajadhiraja, parameshvara, parama-bhattaraka; divinity claimed (compared with gods). Hereditary but not strictly by primogeniture.', 'Council of ministers (mantri-parishad); offices often hereditary: kumaramatya (key officers), sandhivigrahika (minister of peace and war; Harishena under Samudragupta), mahadandanayaka (chief justice/general), mahabaladhikrita (commander-in-chief), mahapratihara (chief of the palace guard).', 'Provinces (bhukti) under uparika; districts (vishaya) under vishayapati; village under gramika / gramadhyaksha. Town councils with a nagarashreshthi (guild head), sarthavaha (caravan leader), prathama-kulika (chief artisan) and prathama-kayastha (chief scribe) at Kotivarsha (Bengal).', 'Large areas held by feudatories (samantas); land grants to Brahmanas with administrative and fiscal rights (agrahara): decentralisation.'],
         'Military and law': ['Smaller standing army than the Mauryas; feudatories supplied troops. Cavalry and archers important.', 'Law books: Yajnavalkya, Narada, Brihaspati, Katyayana smritis; civil and criminal law clearly separated for the first time. Lighter punishments (Fa-Hien: mostly fines; no death penalty).'],
+        'Military officers (Gupta)': ['Mahabaladhikrita (commander-in-chief), Pilupati (head of elephants), Ashvapati (head of cavalry), Narapati (head of infantry), Ranabhandagarika (in charge of military stores).'],
       },
       economy: {
         'Agriculture and land': ['Land revenue one-fourth to one-sixth; taxes: bhaga, bhoga, kara, hiranya, uparikara (extra tax), udranga. Vishti (forced labour) appears.', 'Land types (Amarakosha): kshetra (cultivable), khila (uncultivated), aprahata (forest), vastu (habitable), gopata sarah (pasture). Officers: pustapala (record keeper).', 'Land measures: nivartana, kulyavapa and dronavapa.'],
@@ -344,7 +355,7 @@ export const ANCIENT_2 = [
   {
     id: 'kinship', name: 'Kinship, caste and class in early societies', short: 'Kinship, caste & class', era: 'ancient', lane: 'theme', start: -600, end: 600, color: '#a78bfa',
     ncert: ['t1c3'],
-    summary: 'NCERT Themes I, chapter 3: how the Mahabharata and the Dharmasutras/Dharmashastras reveal rules of family, marriage, gotra, varna and property, and how far practice followed the norms (c. 600 BCE – 600 CE).',
+    summary: 'How the Mahabharata and the Dharmasutras/Dharmashastras reveal rules of family, marriage, gotra, varna and property, and how far practice followed the norms (c. 600 BCE – 600 CE).',
     map: { places: [['Hastinapur', 78.0, 29.16, 'capital'], ['Kurukshetra', 76.85, 29.97, 'battle'], ['Indraprastha', 77.24, 28.6, 'city']] },
     dims: {
       society: {

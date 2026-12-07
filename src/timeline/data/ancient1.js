@@ -83,9 +83,9 @@ export const ANCIENT_1 = [
     id: 'harappan', name: 'Harappan (Indus–Saraswati) Civilisation', short: 'Harappan', era: 'ancient', lane: 'north', start: -2600, end: -1900, color: '#d97706',
     capital: 'Harappa, Mohenjodaro (no single capital known)', founder: 'Unknown: a Bronze Age urban culture', ncert: ['t1c1'],
     summary: 'The first urbanisation of the subcontinent: planned cities, a standard system of weights, seals and long-distance trade, with mature phase c. 2600–1900 BCE. Discovered at Harappa by Daya Ram Sahni (1921) and Mohenjodaro by R. D. Banerji (1922).',
-    map: {
+    map: { rivers: ['Indus', 'Ravi', 'Sutlej', 'Ghaggar'],
       extent: [[61.5, 25.3], [64, 28.8], [69.5, 34], [74.5, 34.5], [77.7, 31.0], [78.4, 29.0], [77.0, 27.4], [74.5, 25.5], [73.5, 22.5], [74.9, 20.0], [72.5, 20.5], [70.0, 21.0], [68.5, 23.0], [65.0, 25.0], [61.5, 25.3]],
-      places: [['Harappa', 72.86, 30.63, 'capital'], ['Mohenjodaro', 68.14, 27.33, 'capital'], ['Lothal', 72.25, 22.52, 'port'], ['Dholavira', 70.21, 23.89, 'site'], ['Kalibangan', 74.13, 29.47, 'site'], ['Rakhigarhi', 76.11, 29.29, 'site'], ['Banawali', 75.2, 29.6, 'site'], ['Chanhudaro', 68.32, 26.17, 'site'], ['Sutkagendor', 61.98, 25.5, 'port'], ['Ropar', 76.52, 30.97, 'site'], ['Alamgirpur', 77.48, 29.0, 'site'], ['Daimabad', 74.7, 19.52, 'site'], ['Shortughai', 69.5, 37.35, 'site'], ['Dholavira', 70.21, 23.89, 'site'], ['Surkotada', 70.84, 23.62, 'site'], ['Kot Diji', 68.71, 27.34, 'site'], ['Rangpur', 71.92, 22.4, 'site'], ['Manda', 74.8, 32.93, 'site']],
+      places: [['Harappa', 72.86, 30.63, 'capital'], ['Mohenjodaro', 68.14, 27.33, 'capital'], ['Lothal', 72.25, 22.52, 'port'], ['Dholavira', 70.21, 23.89, 'site'], ['Kalibangan', 74.13, 29.47, 'site'], ['Rakhigarhi', 76.11, 29.29, 'site'], ['Banawali', 75.2, 29.6, 'site'], ['Chanhudaro', 68.32, 26.17, 'site'], ['Sutkagendor', 61.98, 25.5, 'port'], ['Ropar', 76.52, 30.97, 'site'], ['Alamgirpur', 77.48, 29.0, 'site'], ['Daimabad', 74.7, 19.52, 'site'], ['Shortughai', 69.5, 37.35, 'site'], ['Surkotada', 70.84, 23.62, 'site'], ['Kot Diji', 68.71, 27.34, 'site'], ['Rangpur', 71.92, 22.4, 'site'], ['Manda', 74.8, 32.93, 'site']],
     },
     dims: {
       political: {

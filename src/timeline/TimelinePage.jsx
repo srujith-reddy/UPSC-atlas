@@ -1,38 +1,264 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useDeferredValue, useEffect, useMemo, useRef, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import TimelineBar from './TimelineBar.jsx'
 import HistoryMap from './HistoryMap.jsx'
-import InvasionStage from './InvasionStage.jsx'
 import { fmtRange, fmtYear, yearToU } from './scale.js'
-import { BY_ID, DIMS, ENTRIES, ERAS, INVASIONS, LANES, LINK_TYPES, LINKS, NCERT, THEMES, TRACKS, TRACK_BY_ID, linksFor, partAt } from './data/index.js'
+import { dimLabel, search, snippet, splitHits } from './search.js'
+import { keywords } from './keywords.js'
+import { CONTEXT } from './data/context.js'
+import { BY_ID, DIMS, ENTRIES, ERAS, EVENTS, EVENT_TYPES, INVASIONS, LANES, LINK_TYPES, LINKS, THEMES, TRACKS, TRACK_BY_ID, linksFor, partAt } from './data/index.js'
 
 const TYPE = Object.fromEntries(LINK_TYPES.map((t) => [t.id, t]))
+const ETYPE = Object.fromEntries(EVENT_TYPES.map((t) => [t.id, t]))
 const LANE_LABEL = Object.fromEntries(LANES.map((l) => [l.id, l.label]))
 // reading order for previous / next: kingdoms by start year, then themes
 const ORDER = [...ENTRIES.filter((e) => e.lane !== 'theme').sort((a, b) => a.start - b.start), ...THEMES]
 
-// each 3D scene and the page (entry / part) it belongs to
-const SCENES = Object.values(INVASIONS).map((inv) => {
-  const owner = ENTRIES.find((e) => e.invasion === inv.id) || ENTRIES.find((e) => e.parts?.some((p) => p.invasion === inv.id))
-  return owner && { inv, owner, part: owner.parts?.find((p) => p.invasion === inv.id) }
-}).filter(Boolean).sort((a, b) => a.inv.year - b.inv.year)
+// text with the searched words marked
+function Hl({ text, q }) {
+  if (!q || !text) return text ?? null
+  return splitHits(text, q).map((t, i) => (i % 2 ? <mark key={i} className="tp-hit">{t}</mark> : t))
+}
 
-function Points({ block }) {
+// notes text with keywords marked (rulers, key terms, dates) and any searched words highlighted
+function Rich({ text, q }) {
+  if (!text) return null
+  return keywords(text).map((p, i) => (p.k ? <strong key={i} className={`kw kw--${p.k}`}><Hl text={p.t} q={q} /></strong> : <Hl key={i} text={p.t} q={q} />))
+}
+
+// split on a separator outside brackets: "A (x; y); B" -> ["A (x; y)", "B"]
+function splitTop(text, sep = ';') {
+  const out = []
+  let depth = 0, cur = ''
+  for (let i = 0; i < text.length; i++) {
+    const ch = text[i]
+    if (ch === '(' || ch === '[') depth++
+    else if ((ch === ')' || ch === ']') && depth > 0) depth--
+    if (ch === sep && depth === 0) { out.push(cur.trim()); cur = ''; continue }
+    cur += ch
+  }
+  out.push(cur.trim())
+  return out.filter(Boolean)
+}
+// "A (x), B (y), C (z)." -> ["A (x)", "B (y)", "C (z)"]: three or more "name (meaning)" items, else null
+function bracketList(text) {
+  const items = splitTop(text.replace(/\.$/, ''), ',')
+  return items.length >= 3 && items.every((x) => /^[^()]{1,60}\(.+\)$/s.test(x)) ? items : null
+}
+// Break a text into points: { text, kids? }.
+//   "a; b"                       -> two points
+//   "A (x), B (y), C (z)"        -> three points
+//   "Wazir (minister; finance)." -> "Wazir" with two sub-points; any text after the bracket becomes a point of its own
+function expand(str) {
+  str = str.trim().replace(/^[,.;:]\s*/, '')
+  if (!str) return []
+  const parts = splitTop(str, ';')
+  if (parts.length > 1) return parts.flatMap(expand)
+  const list = bracketList(str)
+  if (list) return list.flatMap(expand)
+  let depth = 0, open = -1
+  for (let i = 0; i < str.length; i++) {
+    const ch = str[i]
+    if (ch === '(') { if (depth === 0) open = i; depth++ }
+    else if (ch === ')' && depth > 0) {
+      depth--
+      if (depth > 0) continue
+      const inner = splitTop(str.slice(open + 1, i), ';')
+      if (inner.length < 2) continue
+      const before = str.slice(0, open).trim()
+      const after = str.slice(i + 1).trim()
+      const kids = inner.flatMap(expand)
+      const here = before ? [{ text: before.replace(/[,:]$/, ''), kids }] : kids
+      return after.replace(/^[.,;:\s]+/, '') ? [...here, ...expand(after)] : here
+    }
+  }
+  return [{ text: str }]
+}
+// "Iqta: assignment of ..." -> ["Iqta", "assignment of ..."]; only a short lead-in with no brackets or full stop
+const LABEL = /^([^:.()\[\]]{2,48}):\s+(.+)$/s
+const cap = (t) => t.replace(/^[a-z]/, (c) => c.toUpperCase())
+
+function Nodes({ nodes, q, bare }) {
+  return (
+    <ul className={`tp-clauses${bare ? ' tp-clauses--bare' : ''}`}>
+      {nodes.map((n, i) => (
+        <li key={i}><Rich text={cap(n.text)} q={q} />{n.kids?.length > 0 && <Nodes nodes={n.kids} q={q} />}</li>
+      ))}
+    </ul>
+  )
+}
+
+function Point({ text, q }) {
+  const m = splitTop(text, ';')[0].match(LABEL)
+  const nodes = expand(m ? text.slice(text.indexOf(':') + 1) : text)
+  const single = nodes.length === 1 && !nodes[0].kids?.length
+  if (m) {
+    return single
+      ? <><b className="tp-pt__label"><Hl text={m[1]} q={q} />:</b> <Rich text={nodes[0].text} q={q} /></>
+      : <><b className="tp-pt__label"><Hl text={m[1]} q={q} /></b><Nodes nodes={nodes} q={q} /></>
+  }
+  if (single) return <Rich text={nodes[0].text} q={q} />
+  // one lead with sub-points under it; otherwise the pieces are equals, each a full point
+  if (nodes.length === 1) return <><Rich text={cap(nodes[0].text)} q={q} /><Nodes nodes={nodes[0].kids} q={q} /></>
+  return <Nodes nodes={nodes} q={q} bare />
+}
+
+// short texts (key-term meanings, interaction labels, facts): one line each when there are several
+function Lines({ text, q }) {
+  const nodes = expand(String(text ?? ''))
+  if (nodes.length === 1 && !nodes[0].kids?.length) return <Rich text={nodes[0].text} q={q} />
+  const list = (ns) => <ul className="tp-lines">{ns.map((n, i) => <li key={i}><Rich text={cap(n.text)} q={q} />{n.kids?.length > 0 && list(n.kids)}</li>)}</ul>
+  return list(nodes)
+}
+
+function Points({ block, q, num, from = 0 }) {
   if (!block) return null
-  return Object.entries(block).map(([head, pts]) => (
+  return Object.entries(block).map(([head, pts], hi) => (
     <div key={head} className="tp-block">
-      <h4>{head}</h4>
-      <ul>{pts.map((p, i) => <li key={i}>{p}</li>)}</ul>
+      <h4>{num != null && <span className="tp-num">{num}.{from + hi + 1}</span>}<Hl text={head.replace(/\s*;\s*/g, ', ')} q={q} /></h4>
+      <ul>{pts.map((p, i) => <li key={i}><Point text={p} q={q} /></li>)}</ul>
     </div>
   ))
 }
 
-function Terms({ terms }) {
+function Terms({ terms, q }) {
   if (!terms) return null
   return (
     <dl className="tp-terms">
-      {Object.entries(terms).map(([k, v]) => (<div key={k}><dt>{k}</dt><dd>{v}</dd></div>))}
+      {Object.entries(terms).map(([k, v]) => (<div key={k}><dt><Hl text={k} q={q} /></dt><dd><Lines text={v} q={q} /></dd></div>))}
     </dl>
+  )
+}
+
+const MapIcon = ({ size = 16 }) => (
+  <svg viewBox="0 0 24 24" width={size} height={size} aria-hidden><path d="M3 6.5l6-2.5 6 2.5 6-2.5v13.5l-6 2.5-6-2.5-6 2.5z" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" /><path d="M9 4v13.5M15 6.5V20" stroke="currentColor" strokeWidth="1.8" /></svg>
+)
+// the floating map button: like the command cube, it can be dragged anywhere and stays where it was left
+const FAB = 44
+const FAB_KEY = 'prepverse.mapFab'
+const clampFab = (p) => ({
+  x: Math.min(Math.max(8, p.x), window.innerWidth - FAB - 8),
+  y: Math.min(Math.max(8, p.y), window.innerHeight - FAB - 8),
+})
+function MapFab({ open, onToggle }) {
+  const [pos, setPos] = useState(() => {
+    try { const s = JSON.parse(localStorage.getItem(FAB_KEY)); if (s && Number.isFinite(s.x) && Number.isFinite(s.y)) return clampFab(s) } catch { /* none saved */ }
+    return clampFab({ x: window.innerWidth - FAB - 22, y: window.innerHeight - FAB - 210 })
+  })
+  const drag = useRef(null)
+  useEffect(() => {
+    const onResize = () => setPos((p) => clampFab(p))
+    window.addEventListener('resize', onResize)
+    return () => window.removeEventListener('resize', onResize)
+  }, [])
+  const save = (p) => { try { localStorage.setItem(FAB_KEY, JSON.stringify(p)) } catch { /* private mode */ } }
+  const onDown = (e) => {
+    if (e.button !== 0) return
+    e.currentTarget.setPointerCapture(e.pointerId)
+    drag.current = { sx: e.clientX, sy: e.clientY, x: pos.x, y: pos.y, moved: false }
+  }
+  const onMove = (e) => {
+    const d = drag.current
+    if (!d) return
+    const dx = e.clientX - d.sx, dy = e.clientY - d.sy
+    if (!d.moved && Math.hypot(dx, dy) < 4) return
+    d.moved = true
+    setPos(clampFab({ x: d.x + dx, y: d.y + dy }))
+  }
+  const onUp = () => {
+    const d = drag.current
+    drag.current = null
+    if (!d) return
+    if (d.moved) setPos((p) => { save(p); return p })
+    else onToggle()
+  }
+  const onKey = (e) => {
+    const step = e.shiftKey ? 40 : 10
+    const dir = { ArrowLeft: [-step, 0], ArrowRight: [step, 0], ArrowUp: [0, -step], ArrowDown: [0, step] }[e.key]
+    if (!dir) return
+    e.preventDefault()
+    setPos((p) => { const n = clampFab({ x: p.x + dir[0], y: p.y + dir[1] }); save(n); return n })
+  }
+  return (
+    <button className={`map-fab ${open ? 'is-on' : ''}`} style={{ left: pos.x, top: pos.y }}
+      onPointerDown={onDown} onPointerMove={onMove} onPointerUp={onUp} onPointerCancel={() => { drag.current = null }}
+      onKeyDown={onKey}
+      onClick={(e) => { if (e.detail === 0) onToggle() /* Enter / Space; mouse and touch toggle in onUp */ }}
+      aria-pressed={open} aria-label={open ? 'Close the map' : 'Open the map'}
+      title={`${open ? 'Close' : 'Open'} the map · drag to move`}>
+      <MapIcon size={20} />
+    </button>
+  )
+}
+
+const SearchIcon =({ size = 16 }) => (
+  <svg viewBox="0 0 20 20" width={size} height={size} aria-hidden><path fill="currentColor" d="M8.5 3a5.5 5.5 0 1 0 3.4 9.83l3.63 3.64 1.06-1.06-3.63-3.64A5.5 5.5 0 0 0 8.5 3Zm0 1.5a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z" /></svg>
+)
+
+// search every word of ancient and medieval history; picking a hit opens its page at that point
+function SearchBox({ initial, onPick, onClose }) {
+  const [q, setQ] = useState(initial || '')
+  const dq = useDeferredValue(q)
+  const res = useMemo(() => search(dq), [dq])
+  const flat = useMemo(() => [...res.names, ...res.notes], [res])
+  const [pick, setPick] = useState(0)
+  const list = useRef(null)
+  useEffect(() => setPick(0), [dq])
+  useEffect(() => { list.current?.querySelector('.is-on')?.scrollIntoView({ block: 'nearest' }) }, [pick])
+  const onKey = (ev) => {
+    if (ev.key === 'ArrowDown') { ev.preventDefault(); setPick((i) => Math.min(i + 1, flat.length - 1)) }
+    else if (ev.key === 'ArrowUp') { ev.preventDefault(); setPick((i) => Math.max(i - 1, 0)) }
+    else if (ev.key === 'Enter' && flat[pick]) onPick(flat[pick], q)
+  }
+  const row = (h, i) => {
+    const { r, entry, part } = h
+    const name = r.kind === 'name'
+    const path = [entry.short || entry.name, part && !name ? part.name : null, !name ? dimLabel(r.dim) : null, r.head && r.head !== r.text ? r.head : null].filter(Boolean)
+    return (
+      <li key={i}>
+        <button className={i === pick ? 'is-on' : ''} onMouseEnter={() => setPick(i)} onClick={() => onPick(h, q)} style={{ '--c': entry.color }}>
+          {name ? (
+            <>
+              <span className="tp-s__name"><i /><span><Hl text={r.title} q={dq} /></span></span>
+              <em>{r.where}</em>
+            </>
+          ) : (
+            <>
+              <span className="tp-s__path"><i />{path.join(' › ')}{r.year != null ? ` · ${fmtYear(r.year)}` : ''}</span>
+              <span className="tp-s__text">{r.kind === 'term' && <b><Hl text={r.title} q={dq} /> · </b>}<Hl text={snippet(r.text, dq)} q={dq} /></span>
+            </>
+          )}
+        </button>
+      </li>
+    )
+  }
+  return (
+    <div className="tp-search" onMouseDown={(ev) => { if (ev.target === ev.currentTarget) onClose() }}>
+      <div className="tp-search__box" role="dialog" aria-label="Search history">
+        <div className="tp-search__field">
+          <SearchIcon size={18} />
+          <input autoFocus value={q} onChange={(ev) => setQ(ev.target.value)} onKeyDown={onKey} spellCheck={false}
+            placeholder="Search a word, ruler, dynasty, term… e.g. dhamma, iqta, Tarain, Chola navy" />
+          <kbd>Esc</kbd>
+        </div>
+        <div className="tp-search__body" ref={list}>
+          {dq.trim().length < 2 ? (
+            <div className="tp-search__tip">
+              <p>Searches every point, heading, key term, ruler and interaction in ancient and medieval history.</p>
+              <div>{['Ashoka', 'dhamma', 'iqta', 'Tarain', 'Chola navy', 'Sangam', 'zabt', 'Ibn Battuta', 'Nagara', 'Megasthenes'].map((x) => <button key={x} onClick={() => setQ(x)}>{x}</button>)}</div>
+            </div>
+          ) : flat.length === 0 ? (
+            <div className="tp-search__tip"><p>Nothing found for “{dq}”. Try a shorter word or another spelling.</p></div>
+          ) : (
+            <>
+              {res.names.length > 0 && <><h3>Dynasties & rulers</h3><ul>{res.names.map((h, i) => row(h, i))}</ul></>}
+              {res.notes.length > 0 && <><h3>In the notes <em>{res.total - res.names.length > res.notes.length ? `first ${res.notes.length} of ${res.total - res.names.length}` : res.notes.length}</em></h3><ul>{res.notes.map((h, i) => row(h, res.names.length + i))}</ul></>}
+            </>
+          )}
+        </div>
+        <div className="tp-search__foot"><span><kbd>↑</kbd><kbd>↓</kbd> pick</span><span><kbd>↵</kbd> open</span><span>Ctrl + / to search from anywhere on this page</span></div>
+      </div>
+    </div>
   )
 }
 
@@ -80,16 +306,6 @@ function Contents({ current, onPick, onClose }) {
               </section>
             )
           })}
-          {!ql && (
-            <section>
-              <h3>3D invasion scenes</h3>
-              {SCENES.map(({ inv, owner, part }) => (
-                <div key={inv.id} className="tp-drawer__row">
-                  <button onClick={() => onPick(owner.id, part?.id)} style={{ '--c': inv.invader.color }}><i /><span>▶ {inv.name}</span><em>{fmtYear(inv.year)}</em></button>
-                </div>
-              ))}
-            </section>
-          )}
         </div>
       </div>
     </div>
@@ -102,8 +318,10 @@ export default function TimelinePage() {
   const part = entry.parts?.find((p) => p.id === params.get('p')) || null
   const mode = params.get('v') === 'tl' ? 'tl' : 'study'
   const [view, setView] = useState(() => [yearToU(-700), yearToU(700)])
-  const [stage, setStage] = useState(false)
   const [drawer, setDrawer] = useState(false)
+  const [finder, setFinder] = useState(false)
+  const [mapOpen, setMapOpen] = useState(true) // the map beside the notes: open at first, can be closed and reopened
+  const q = params.get('q') || ''
   const scroller = useRef(null)
 
   const go = (e, p, v = mode) => {
@@ -114,6 +332,26 @@ export default function TimelinePage() {
     setParams(next)
   }
   const select = (e, p) => go(e, p)
+  // "Open notes" in the event player: the study page of the event, scrolled to it (its words marked)
+  const openNotes = (e, p, text, dim) => {
+    const next = new URLSearchParams()
+    next.set('e', e)
+    if (p) next.set('p', p)
+    if (text) next.set('q', text)
+    if (dim) next.set('d', dim)
+    setParams(next)
+  }
+  // open a search hit in the study view, with the words marked and the point scrolled into view
+  const openHit = ({ r, entry: e, part: p }, text) => {
+    const next = new URLSearchParams()
+    next.set('e', e.id)
+    if (p) next.set('p', p.id)
+    next.set('q', text.trim())
+    if (r.kind !== 'name' && r.dim) next.set('d', r.dim)
+    setParams(next)
+    setFinder(false)
+  }
+  const clearQ = () => { const next = new URLSearchParams(params); next.delete('q'); next.delete('d'); setParams(next, { replace: true }) }
 
   // keep the selection in view on the timeline; start study pages at the top
   useEffect(() => {
@@ -128,10 +366,26 @@ export default function TimelinePage() {
   }, [entry.id, part?.id, mode]) // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => {
-    const onKey = (ev) => { if (ev.key === 'Escape') { setStage(false); setDrawer(false) } }
+    const onKey = (ev) => {
+      if (ev.key === 'Escape') { setDrawer(false); setFinder(false) }
+      // Ctrl + / (or Ctrl + K) opens the search
+      if ((ev.ctrlKey || ev.metaKey) && (ev.key === '/' || ev.code === 'Slash' || ev.key.toLowerCase() === 'k')) { ev.preventDefault(); setFinder(true) }
+    }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
   }, [])
+
+  // after a search, bring the first marked word into view (in the section the hit came from)
+  useEffect(() => {
+    if (!q || mode !== 'study') return
+    const t = setTimeout(() => {
+      const d = params.get('d')
+      const m = (d && document.querySelector(`#dim-${d} mark.tp-hit`)) || document.querySelector('.tp-read mark.tp-hit')
+      if (m) { m.scrollIntoView({ block: 'center' }); m.classList.add('is-first') }
+      else if (d) document.getElementById(`dim-${d}`)?.scrollIntoView({ block: 'start' })
+    }, 80)
+    return () => clearTimeout(t)
+  }, [q, entry.id, part?.id, mode]) // eslint-disable-line react-hooks/exhaustive-deps
 
   const invId = part?.invasion || entry.invasion
   const inv = invId ? INVASIONS[invId] : null
@@ -139,6 +393,10 @@ export default function TimelinePage() {
   const dimsHere = DIMS.filter((d) => part?.dims?.[d.id] || entry.dims?.[d.id])
   const related = useMemo(() => linksFor(entry.id).sort((a, b) => a.y - b.y), [entry.id])
   if (related.length) dimsHere.push({ id: 'links', label: 'Interactions' })
+  // events of this page (and of the part open), oldest first
+  const pageEvents = EVENTS.filter((ev) => ev.e === entry.id && (!part || !ev.p || ev.p === part.id)).sort((a, b) => a.y - b.y)
+  if (pageEvents.length) dimsHere.unshift({ id: 'events', label: 'Key events' })
+  const numOf = (id) => dimsHere.findIndex((d) => d.id === id) + 1
   const span = [part?.start ?? entry.start, part?.end ?? entry.end]
   const contemp = useMemo(() => (entry.lane === 'theme' ? [] : contemporaries(entry.id, span[0], span[1])), [entry.id, span[0], span[1]]) // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -154,11 +412,14 @@ export default function TimelinePage() {
   return (
     <div className="tp">
       <header className="tp-bar">
+        <button className="tp-bar__contents" onClick={() => setDrawer(true)}>☰ Contents</button>
         <div className="tp-seg" role="tablist">
           <button role="tab" aria-selected={mode === 'study'} className={mode === 'study' ? 'is-on' : ''} onClick={() => go(entry.id, part?.id, 'study')}>📖 Study</button>
           <button role="tab" aria-selected={mode === 'tl'} className={mode === 'tl' ? 'is-on' : ''} onClick={() => go(entry.id, part?.id, 'tl')}>🕰 Timeline</button>
         </div>
-        <button className="tp-bar__contents" onClick={() => setDrawer(true)}>☰ Contents</button>
+        <button className="tp-bar__search" onClick={() => setFinder(true)} title="Search all of ancient and medieval history (Ctrl + /)" aria-label="Search">
+          <SearchIcon /><span>Search</span><kbd>Ctrl /</kbd>
+        </button>
         <div className="tp-bar__where" style={{ '--c': entry.color }}>
           <i /><b>{entry.short || entry.name}</b>{part && <span>› {part.name}</span>}
           <em>{fmtRange(span[0], span[1])}</em>
@@ -169,32 +430,25 @@ export default function TimelinePage() {
         </div>
       </header>
 
+      {mode === 'study' && <MapFab open={mapOpen} onToggle={() => setMapOpen((o) => !o)} />}
+
       {mode === 'tl' ? (
         <div className="tp-tl">
-          <TimelineBar tracks={TRACKS} links={LINKS} selected={{ entry: entry.id, part: part?.id }} onSelect={select} view={view} setView={setView} />
-          <div className="tp-peek" style={{ '--c': entry.color }}>
-            <div>
-              <p className="tp-eyebrow">{ERAS[entry.era]} · {fmtRange(span[0], span[1])}</p>
-              <h2>{entry.name}{part && <span> › {part.name}</span>}</h2>
-              <p className="tp-peek__sum">{part?.summary || entry.summary}</p>
-            </div>
-            <button className="tp-primary" onClick={() => go(entry.id, part?.id, 'study')}>Read full notes →</button>
-          </div>
+          <TimelineBar tracks={TRACKS} links={LINKS} selected={{ entry: entry.id, part: part?.id }} onSelect={select} onOpenNotes={openNotes} view={view} setView={setView} />
         </div>
       ) : (
-        <div className="tp-study" ref={scroller}>
-          <article className="tp-read">
+        <div className={`tp-study ${mapOpen ? '' : 'is-nomap'}`} ref={scroller}>
+          <article className="tp-read" style={{ '--c': entry.color }}>
             <header className="tp-head" style={{ '--c': entry.color }}>
               <p className="tp-eyebrow">{ERAS[entry.era]}{entry.lane === 'theme' ? ' · Theme' : ''} · {fmtRange(entry.start, entry.end)}</p>
               <h1>{entry.name}</h1>
               {(entry.capital || entry.founder) && (
                 <div className="tp-facts">
-                  {entry.founder && <span><b>Founder</b>{entry.founder}</span>}
-                  {entry.capital && entry.capital !== '—' && <span><b>Capital</b>{entry.capital}</span>}
+                  {entry.founder && <span><b>Founder</b><Lines text={entry.founder} /></span>}
+                  {entry.capital && entry.capital !== '—' && <span><b>Capital</b><Lines text={entry.capital} /></span>}
                 </div>
               )}
-              {entry.ncert?.length > 0 && <div className="tp-ncert">{entry.ncert.map((n) => <span key={n}>NCERT {NCERT[n]}</span>)}</div>}
-              <p className="tp-summary">{entry.summary}</p>
+              <p className="tp-summary"><Hl text={entry.summary} q={q} /></p>
               {entry.parts?.length > 0 && (
                 <div className="tp-parts">
                   <button className={!part ? 'is-on' : ''} onClick={() => select(entry.id)}>Overview</button>
@@ -211,7 +465,7 @@ export default function TimelinePage() {
               <section className="tp-part" style={{ '--c': entry.color }}>
                 <p className="tp-eyebrow">{fmtRange(part.start, part.end)}</p>
                 <h2>{part.title || part.name}</h2>
-                {part.summary && <p className="tp-summary">{part.summary}</p>}
+                {part.summary && <p className="tp-summary"><Hl text={part.summary} q={q} /></p>}
               </section>
             )}
 
@@ -233,21 +487,51 @@ export default function TimelinePage() {
               </details>
             )}
 
+            <div className="tp-legendkw" aria-label="Colour key for the notes"><span>Marked in the notes:</span><strong className="kw kw--ruler">rulers, dynasties and people</strong><strong className="kw kw--term">key terms and texts</strong><strong className="kw kw--date">dates</strong></div>
             <nav className="tp-dims">
-              {dimsHere.map((d) => <button key={d.id} onClick={() => jump(d.id)}>{d.label}</button>)}
+              {dimsHere.map((d, i) => <button key={d.id} onClick={() => jump(d.id)}><span className="tp-num">{i + 1}</span>{d.label}</button>)}
+              {q && (
+                <div className="tp-qchip">
+                  <SearchIcon size={13} /><span>Marked: <b>“{q}”</b></span>
+                  <button onClick={() => setFinder(true)}>Search again</button>
+                  <button onClick={clearQ} aria-label="Clear the marks">✕</button>
+                </div>
+              )}
             </nav>
+
+            {pageEvents.length > 0 && (
+              <section id="dim-events" className="tp-sec">
+                <h3><span className="tp-num">{numOf('events')}</span>Key events in order</h3>
+                <p className="tp-context">The landmarks of this period, oldest first: religion, battles, travellers, coins, monuments, texts and reforms. They also appear on the timeline and in the event player.</p>
+                <ol className="tp-events">
+                  {pageEvents.map((ev, i) => {
+                    const T = ETYPE[ev.t]
+                    return (
+                      <li key={i} style={{ '--c': T.color }}>
+                        <span className="tp-events__year">{ev.approx ? 'c. ' : ''}{fmtYear(ev.y)}</span>
+                        <span className="tp-events__icon" title={T.label}>{T.icon}</span>
+                        <div><b><Hl text={ev.title} q={q} /></b> <Rich text={ev.text} q={q} /></div>
+                      </li>
+                    )
+                  })}
+                </ol>
+              </section>
+            )}
 
             {DIMS.map((d) => {
               const pd = part?.dims?.[d.id], ed = entry.dims?.[d.id]
               if (!pd && !ed) return null
+              const n = numOf(d.id)
+              const ctx = CONTEXT[entry.id]?.[d.id]
               return (
                 <section key={d.id} id={`dim-${d.id}`} className="tp-sec">
-                  <h3>{d.label}</h3>
-                  {pd && (d.id === 'terms' ? <Terms terms={pd} /> : (
-                    <div className="tp-sub"><p className="tp-subhead">{part.name}</p><Points block={pd} /></div>
+                  <h3><span className="tp-num">{n}</span>{d.label}</h3>
+                  {ctx && <p className="tp-context"><Rich text={ctx} q={q} /></p>}
+                  {pd && (d.id === 'terms' ? <Terms terms={pd} q={q} /> : (
+                    <div className="tp-sub"><p className="tp-subhead">{part.name}</p><Points block={pd} q={q} num={n} /></div>
                   ))}
-                  {ed && (d.id === 'terms' ? <Terms terms={ed} /> : (
-                    <div className="tp-sub">{pd && <p className="tp-subhead">{entry.short || entry.name}: the whole period</p>}<Points block={ed} /></div>
+                  {ed && (d.id === 'terms' ? <Terms terms={ed} q={q} /> : (
+                    <div className="tp-sub">{pd && <p className="tp-subhead">{entry.short || entry.name}: the whole period</p>}<Points block={ed} q={q} num={n} from={pd ? Object.keys(pd).length : 0} /></div>
                   ))}
                 </section>
               )
@@ -255,7 +539,8 @@ export default function TimelinePage() {
 
             {related.length > 0 && (
               <section id="dim-links" className="tp-sec">
-                <h3>Interactions with other kingdoms</h3>
+                <h3><span className="tp-num">{numOf('links')}</span>Interactions with other kingdoms</h3>
+                <p className="tp-context">How this kingdom dealt with its neighbours and the wider world, in date order: wars, marriages, embassies, trade and religious missions.</p>
                 <ul className="tp-links">
                   {related.map((l, i) => {
                     const o = otherEnd(l), T = TYPE[l.type]
@@ -263,7 +548,7 @@ export default function TimelinePage() {
                       <li key={i} style={{ '--c': T.color }}>
                         <span className="tp-linktype">{T.icon} {T.label}</span>
                         <span className="tp-linkyear">{fmtYear(l.y)}</span>
-                        <span className="tp-linktext">{l.label}</span>
+                        <span className="tp-linktext"><Lines text={l.label} q={q} /></span>
                         {o && !o.ext && o.entry !== entry.id ? <button onClick={() => select(o.entry, o.part)}>{o.name} →</button> : <span />}
                       </li>
                     )
@@ -279,35 +564,25 @@ export default function TimelinePage() {
             </footer>
           </article>
 
-          <aside className="tp-aside">
+          {mapOpen && <aside className="tp-aside">
             <div className="tp-mapcard">
-              <HistoryMap map={mapSpec} color={entry.color} route={inv?.route} routeColor={inv?.invader.color} />
-              {inv && (
-                <button className="tp-watch" onClick={() => setStage(true)}>
-                  <span>▶</span><div><b>Watch in 3D</b><em>{inv.name}</em></div>
-                </button>
-              )}
+              <button className="tp-mapclose" onClick={() => setMapOpen(false)} title="Close the map (the floating map button opens it again)" aria-label="Close the map">✕</button>
+              <HistoryMap entry={entry} part={part} map={mapSpec} color={entry.color} route={inv?.route} routeColor={inv?.invader.color} />
             </div>
             {mapSpec?.places?.length > 0 && (
               <div className="tp__card">
                 <h3>Key places</h3>
                 <ul className="tp__places">
-                  {mapSpec.places.map(([n, , , k]) => <li key={n}><i className={`k-${k || 'city'}`} />{n}</li>)}
+                  {mapSpec.places.map(([n, , , k], i) => <li key={`${n}-${i}`}><i className={`k-${k || 'city'}`} />{n}</li>)}
                 </ul>
               </div>
             )}
-          </aside>
+          </aside>}
         </div>
       )}
 
-      {stage && inv && (
-        <div className="tp-modal" onClick={() => setStage(false)}>
-          <div className="tp-modal__box" onClick={(ev) => ev.stopPropagation()}>
-            <InvasionStage key={inv.id} spec={inv} />
-            <button className="tp-modal__x" onClick={() => setStage(false)} aria-label="Close">✕</button>
-          </div>
-        </div>
-      )}
+
+      {finder && <SearchBox initial={q} onPick={openHit} onClose={() => setFinder(false)} />}
 
       {drawer && <Contents current={entry.id} onClose={() => setDrawer(false)} onPick={(e, p) => { setDrawer(false); go(e, p) }} />}
     </div>

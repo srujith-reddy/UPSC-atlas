@@ -191,7 +191,7 @@ export default function StatePanel({ name, onBack, onPick, backLabel = '← All 
                 ['Wildlife Sanctuaries', s.wls_count]]} />
               <p className="sp-note">Percentages are of the {s.type === 'Union Territory' ? 'UT' : 'state'}&apos;s
                 geographical area; forest and tree cover ranks are by that percentage, mangrove rank by area.
-                {!s.isfr.geo_area_km2 && ' ISFR gives no separate geographical area for Jammu & Kashmir and Ladakh (only the unified 2,22,236 km²), so no percentage or rank is shown.'}</p>
+                {!s.isfr.geo_area_km2 && ' No separate geographical area is given for Jammu & Kashmir and Ladakh (only the unified 2,22,236 km²), so no percentage or rank is shown.'}</p>
             </>
           ) : (
             <Facts rows={[['Forest cover', withRank(s.forest_pct ? `${s.forest_pct}% of area` : '', s.forest_rank)],

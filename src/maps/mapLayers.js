@@ -14,8 +14,7 @@ export function baseStyle(region) {
   const sources = {
     countries: { type: 'geojson', data: DATA + 'world/countries.geojson' },
     countryLabels: { type: 'geojson', data: DATA + 'world/country_labels.geojson' },
-    dem: { type: 'raster-dem', tiles: [DEM], tileSize: 256, encoding: 'terrarium', maxzoom: 12,
-      attribution: 'Terrain: Mapzen / AWS Terrain Tiles' },
+    dem: { type: 'raster-dem', tiles: [DEM], tileSize: 256, encoding: 'terrarium', maxzoom: 12 },
   }
   const layers = [{ id: 'bg', type: 'background', paint: { 'background-color': OCEAN } }]
 

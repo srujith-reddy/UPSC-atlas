@@ -9,8 +9,9 @@ import { INVASIONS } from './invasions.js'
 import { EXTERNAL } from './external.js'
 import { KINGS, LANE_OF, START_OF, SUBTRACKS } from './tracks.js'
 import { LINKS, LINK_TYPES } from './links.js'
+import { EVENTS, EVENT_TYPES } from './events.js'
 
-export { INVASIONS, LINKS, LINK_TYPES }
+export { EVENTS, EVENT_TYPES, INVASIONS, LINKS, LINK_TYPES }
 
 // Regional lanes, top to bottom roughly north-west to south, so contemporaries line up vertically.
 export const LANES = [
@@ -37,18 +38,6 @@ export const DIMS = [
   { id: 'terms', label: 'Key terms' },
   { id: 'exam', label: 'Prelims pointers' },
 ]
-
-export const NCERT = {
-  t1c1: 'Themes I · 1 Bricks, Beads and Bones',
-  t1c2: 'Themes I · 2 Kings, Farmers and Towns',
-  t1c3: 'Themes I · 3 Kinship, Caste and Class',
-  t1c4: 'Themes I · 4 Thinkers, Beliefs and Buildings',
-  t2c5: 'Themes II · 5 Through the Eyes of Travellers',
-  t2c6: 'Themes II · 6 Bhakti–Sufi Traditions',
-  t2c7: 'Themes II · 7 An Imperial Capital: Vijayanagara',
-  t2c8: 'Themes II · 8 Peasants, Zamindars and the State',
-  t2c9: 'Themes II · 9 Kings and Chronicles',
-}
 
 export const ERAS = { ancient: 'Ancient India', early: 'Early medieval India', medieval: 'Medieval India' }
 
@@ -81,5 +70,6 @@ export function linksFor(entryId) {
 if (import.meta.env?.DEV) {
   const bad = LINKS.filter((l) => !TRACK_BY_ID[l.from] || !TRACK_BY_ID[l.to])
   if (bad.length) console.warn('timeline links with unknown rows', bad)
-  for (const e of ENTRIES) for (const k of ['invasion', ...(e.parts || []).map(() => null)]) if (k && e[k] && !INVASIONS[e[k]]) console.warn('unknown invasion', e.id)
+  for (const e of ENTRIES) if (e.invasion && !INVASIONS[e.invasion]) console.warn('unknown invasion', e.id)
+  for (const ev of EVENTS) if (!BY_ID[ev.e] || (ev.p && !BY_ID[ev.e].parts?.some((p) => p.id === ev.p))) console.warn('event with unknown page', ev)
 }

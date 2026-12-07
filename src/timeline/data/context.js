@@ -1,0 +1,288 @@
+// A short opening paragraph for each section of a page: why it matters and how the points below fit together,
+// so the notes read as a story and not just headings and keywords. Keyed by entry id, then dimension id.
+
+export const CONTEXT = {
+  sources: {
+    sources: 'Ancient India left few written histories of its own, so historians piece the past together from four kinds of evidence: what is dug up, what religious texts remember, what secular writers and inscriptions record, and what foreign visitors saw. Each has blind spots, which is why they are read against one another.',
+    literature: 'How we see ancient India also depends on who wrote its history. Colonial scholars framed it as static and despotic; nationalist historians answered with a glorious past; later historians turned to economy, society and ordinary people.',
+  },
+  stone: {
+    political: 'Before cities and kings, people in India lived by hunting and gathering, then slowly learned to farm, herd animals and work metal. Each stage is named after its tools, and each step (microliths, farming, copper) prepared the ground for the Harappan cities.',
+  },
+  harappan: {
+    political: 'The Harappan civilisation was India’s first urban culture, contemporary with Egypt and Mesopotamia. It grew from village farming in the Indus valley, peaked between about 2600 and 1900 BCE, and then faded into scattered rural cultures.',
+    admin: 'No palace, king or royal tomb has been found, yet the cities share the same brick sizes, weights and town plans across a huge area. This uniformity points to strong civic control, perhaps by merchants or priests.',
+    economy: 'The economy rested on surplus farming of the Indus floodplain, which fed craft workshops in the cities. Standard weights, seals and long-distance trade (as far as Mesopotamia) show an organised commercial world.',
+    society: 'Planned streets, covered drains and graded houses show a society that cared about civic order and hygiene, and that had clear differences of wealth between citadel and lower town.',
+    religion: 'Without deciphered texts, Harappan beliefs are read from seals, figurines and buildings. Several practices (mother goddess, proto-Shiva, tree and animal worship, ritual bathing) seem to carry on into later Hinduism.',
+    art: 'Harappan art is small in scale but skilled: bronze casting, stone sculpture, steatite seals and fine beads. The great buildings are civic (baths, granaries, docks) rather than temples or palaces.',
+    literature: 'The Harappan script, found mostly on seals, is still undeciphered. That single gap is why so much about their language, rulers and beliefs remains guesswork.',
+    sources: 'The civilisation was unknown until the 1920s, when excavations at Harappa and Mohenjodaro revealed a lost Bronze Age world. Discoveries since then have pushed its known extent far into Gujarat, Haryana and Rajasthan.',
+  },
+  vedic: {
+    political: 'The Vedic age moves from pastoral tribes in the Punjab (Early Vedic) to settled kingdoms in the Ganga plains (Later Vedic). As cattle-raiding gave way to farming, the tribal chief turned into a territorial king.',
+    admin: 'Early Vedic tribes shared power through assemblies such as the sabha and samiti. Over time these lost ground to the king, his priests and a growing set of officials, foreshadowing the state.',
+    economy: 'Wealth was first counted in cattle; with iron tools and forest clearance in the Later Vedic phase, agriculture became the base of life and the first crafts, guilds and coin-like units appeared.',
+    society: 'Society changed from a relatively open, kin-based tribe to a hierarchy of four varnas. The same period saw the ashramas defined and the status of women decline, though some women still took part in philosophical debate.',
+    religion: 'Early Vedic religion worshipped nature gods (Indra, Agni, Varuna) with hymns and simple sacrifices. Later Vedic religion became ritual-heavy and priest-led, which in turn provoked the questioning of the Upanishads.',
+    literature: 'Vedic texts were composed and passed down orally for centuries. They are our main source for this age, from the hymns of the Rig Veda to the philosophy of the Upanishads.',
+    sources: 'Archaeology for the Vedic age is thin, so outside evidence (a treaty in Turkey) and the rivers named in the hymns help date and place the Vedic people.',
+  },
+  magadha: {
+    political: 'By the 6th century BCE the Vedic tribes had become sixteen great states (mahajanapadas). They fought for over two centuries, and Magadha, with its iron, elephants, fertile land and river routes, swallowed the rest.',
+    admin: 'This age saw the first standing armies, regular taxes and bureaucracies in India. Alongside kingdoms, the gana-sanghas show that some states were ruled by assemblies of clan elders.',
+    economy: 'Iron ploughs and wet-rice farming produced a surplus that fed the second urbanisation of India, a thousand years after the Harappans: new towns, coins (punch-marked) and trade routes.',
+    society: 'Rapid change (new towns, money, merchants, war) unsettled the old Vedic order. It produced wealthy merchants (setthis) and also the questioning that gave rise to Buddhism and Jainism.',
+  },
+  jainism: {
+    political: 'Jainism spread with the support of kings and, above all, merchants. Royal patrons from the Mauryas to the Gangas and Chalukyas helped it take root in the west and south.',
+    religion: 'Jainism was one of the reform movements of the 6th century BCE that rejected Vedic ritual and the authority of Brahmins. Its core is ahimsa (non-violence) carried to its strictest form, and liberation through one’s own effort.',
+    art: 'Jain patrons built caves, stupas and later some of India’s finest marble temples. The colossal Bahubali at Shravanabelagola is its most famous monument.',
+    literature: 'The Jain canon was preserved orally, revised at councils and finally written down at Vallabhi. Jain scholars also wrote widely in Prakrit, Sanskrit, Kannada and Tamil.',
+  },
+  buddhism: {
+    religion: 'Buddhism began as a path to end suffering through understanding and right conduct, without gods, ritual or caste. It spread from the Ganga valley across Asia, splitting into schools as it grew.',
+    political: 'Buddhism’s fortunes followed royal patronage: Ashoka and Kanishka spread it far beyond India, while some rulers are remembered as its enemies.',
+    art: 'Buddhism created India’s first great monuments: stupas, chaityas and viharas, and later the Gandhara, Mathura and Amaravati schools of sculpture.',
+    literature: 'Buddhist teachings were collected in the Pali Tripitaka and later in Sanskrit texts. Monastic universities such as Nalanda made India a centre of learning for all Asia.',
+  },
+  persogreek: {
+    political: 'The north-west was India’s open door. Persian rule over Gandhara and Alexander’s brief campaign brought India into contact with the wider world and showed the weakness of the small states of the frontier.',
+    economy: 'Contact with Persia and Greece opened trade routes, brought new coinage ideas and helped the rise of Taxila as a meeting point of cultures.',
+    art: 'Persian influence can be seen in Mauryan art (polished stone, bell capitals); Greek influence peaks later in the Gandhara school.',
+    literature: 'The Kharoshthi script, written right to left, came from the Persian Aramaic script and was used in the north-west.',
+    sources: 'Alexander’s historians give us the first dated events of Indian history and outside descriptions of Indian society.',
+  },
+  maurya: {
+    admin: 'The Mauryas built India’s first empire, and their administration (as described by Kautilya and Megasthenes) was highly centralised: a king with ministers, a large bureaucracy, spies and a standing army.',
+    economy: 'The state played a direct part in the economy: it owned land, ran mines and workshops, fixed taxes and controlled trade. The surplus paid for the army and the bureaucracy.',
+    society: 'Mauryan society was mostly agrarian and organised by varna and occupation. Foreign accounts like Megasthenes’ give a different, sometimes inaccurate, view of it.',
+    religion: 'Ashoka’s Dhamma was not a religion but a moral code of tolerance, non-violence and respect, meant to hold a diverse empire together after the Kalinga war.',
+    art: 'Mauryan art falls into two streams: polished stone pillars and caves commissioned by the court, and popular art such as yaksha and yakshi figures.',
+    literature: 'The Arthashastra and Indica, read with Ashoka’s inscriptions, make the Mauryas the first Indian empire we know in detail.',
+    sources: 'Ashoka’s edicts, carved on rocks and pillars across the subcontinent, are the first written records of an Indian ruler speaking directly to his subjects.',
+  },
+  shunga: {
+    political: 'When Pushyamitra Shunga killed the last Maurya, the empire shrank to Magadha and central India. The Shungas spent their energy defending this core against the Indo-Greeks from the north-west and Kharavela from the east.',
+    religion: 'The Shunga age is remembered for a Brahmanical revival (Vedic sacrifice, Sanskrit learning) and the rise of devotional worship of Vasudeva-Krishna, which even attracted a Greek ambassador.',
+    art: 'Despite Brahmanical kings, the period produced splendid Buddhist art, paid for largely by ordinary donors and guilds whose names are carved on the railings.',
+    literature: 'Sanskrit grammar and law took shape in this period with Patanjali and the early Manusmriti.',
+  },
+  kanva: {
+    political: 'The Kanvas were the last dynasty to rule from Pataliputra before a long break in the power of Magadha. Their short rule ended when the Satavahanas pushed north.',
+    sources: 'Almost everything we know about the Kanvas comes from the Puranas and a few coins, which is why their history is so brief.',
+  },
+  nwforeign: {
+    political: 'After the Mauryas, wave after wave of Central Asian peoples entered India through the north-west, each pushed by the next: Indo-Greeks, Shakas, Parthians and finally the Kushanas, who built an empire from Central Asia to the Ganga.',
+    economy: 'These rulers linked India to the Silk Route and to Rome. Their coins (portraits, gold) and their control of trade routes brought great prosperity to the north-west.',
+    society: 'The newcomers were absorbed into Indian society, taking Indian names and religions. They also left lasting changes in dress, horsemanship and warfare.',
+    art: 'The Kushana period saw three great schools of sculpture: Gandhara (Greco-Roman style), Mathura (indigenous) and Amaravati (in the south). The Buddha was first shown in human form in this age.',
+    literature: 'Kanishka’s court drew Buddhist philosophers, poets and physicians; Mahayana Buddhism took shape here and spread along the Silk Route.',
+  },
+  satavahana: {
+    political: 'The Satavahanas were the first great power of the Deccan. They fought the Shakas for control of the western ports and trade routes, and their kings are known from inscriptions and coins.',
+    admin: 'Satavahana administration was simpler than the Mauryan, with a strong feudal streak: land grants to Brahmins and Buddhist monks began in this period.',
+    economy: 'Control of ports on both coasts made the Satavahanas rich from trade with Rome and South-East Asia; guilds were powerful and donated generously to Buddhist monasteries.',
+    society: 'Satavahana kings took their mothers’ names (matronymics), a sign of the position of women in the Deccan, though the family itself followed the paternal line.',
+    religion: 'The kings were Brahmanical and performed Vedic sacrifices, yet they and their subjects supported Buddhist monasteries generously.',
+    art: 'Rock-cut chaityas and viharas in the Western Ghats and the stupas of Amaravati and Nagarjunakonda are the great monuments of the period.',
+    literature: 'The official language was Prakrit, written in Brahmi, and Prakrit literature flourished under royal patronage.',
+    sources: 'Long inscriptions of the royal family, especially the Nasik inscription, are the backbone of Satavahana history.',
+  },
+  kalinga: {
+    political: 'After Ashoka, Kalinga rose again under the Chedi dynasty. Its greatest king, Kharavela, is known almost entirely from one long inscription at Udayagiri.',
+    religion: 'Kharavela was a devoted Jain and built caves for Jain monks, while respecting other faiths.',
+  },
+  sangam: {
+    political: 'The far south was ruled by three crowned kingdoms, the Cheras, Cholas and Pandyas, together with many chieftains. Constant war among them is the background of Sangam poetry.',
+    admin: 'The Sangam polity was a simple, warrior-led monarchy with assemblies of ministers and advisers; revenue came from land, trade and plunder.',
+    economy: 'The Sangam age was a time of busy trade with Rome and South-East Asia through ports such as Muziris, Puhar and Korkai.',
+    society: 'Sangam poems divide life by landscape (tinai), each with its own way of living, gods and moods. Society had chiefs, warriors, farmers and bards, with caste less rigid than in the north.',
+    religion: 'Worship of Murugan (Seyon), hero stones for fallen warriors and spirit cults sat alongside Vedic, Buddhist and Jain influences coming from the north.',
+    literature: 'Sangam literature is the earliest Tamil writing, compiled from the work of poets who are said to have gathered in three academies (sangams) at Madurai.',
+  },
+  gupta: {
+    admin: 'The Guptas ruled a large empire more loosely than the Mauryas. Their administration was decentralised, with many feudatories and hereditary officers, and land grants that weakened central control in the long run.',
+    economy: 'The Gupta economy was prosperous but changing: land grants to Brahmins and officials spread farming into new areas, while long-distance trade declined after the fall of Rome.',
+    society: 'Gupta society grew more rigid: caste lines hardened, the number of jatis grew, untouchability became more marked and the position of women declined.',
+    religion: 'The Guptas were devout Vaishnavas, yet tolerant of Buddhism and Jainism. Temple worship, the Puranas and image worship took their classical form in this period.',
+    art: 'Gupta art is the classical age of Indian sculpture and painting, and saw the first stone temples, which set the pattern for later Hindu architecture.',
+    literature: 'Gupta times are known as a golden age of Sanskrit poetry, drama, mathematics and astronomy, from Kalidasa to Aryabhata.',
+    sources: 'Gupta history is built from inscriptions such as the Prayag prashasti, abundant coins, and the account of the Chinese pilgrim Fa-Hien.',
+  },
+  vakataka: {
+    political: 'The Vakatakas ruled the Deccan at the same time as the Guptas and were bound to them by marriage. Their two branches ruled from Nandivardhana and Vatsagulma.',
+    art: 'Under the Vakataka king Harishena, the most famous caves of Ajanta were carved and painted, the high point of classical Indian painting.',
+    literature: 'Vakataka kings wrote and supported Prakrit poetry; Pravarasena II composed the Setubandha.',
+  },
+  hunas: {
+    political: 'The Hunas (Alchon Huns) poured into India from Central Asia in the late 5th century. Their raids drained the Gupta treasury and helped break up the empire.',
+    society: 'The Huna invasions hastened the decline of towns and trade in the north-west and contributed to the rise of new ruling clans, some later counted among the Rajputs.',
+  },
+  harsha: {
+    political: 'After the Guptas, north India broke into rival kingdoms. Harsha of Thanesar, who moved his capital to Kannauj, briefly reunited much of the north but was stopped in the south by Pulakeshin II.',
+    admin: 'Harsha ruled through feudatories (samantas) and personal tours of his kingdom; officials were often paid in land, a sign of growing feudalism.',
+    economy: 'Trade and towns declined in this period, and land grants spread a self-sufficient village economy.',
+    religion: 'Harsha was a Shaiva who turned towards Buddhism; he held great religious assemblies at Kannauj and Prayag.',
+    literature: 'Harsha was a playwright himself, and his court poet Banabhatta wrote his biography, the Harshacharita.',
+    sources: 'Xuanzang’s detailed travel account is the main source on Harsha’s India, along with Banabhatta.',
+  },
+  pallava: {
+    political: 'The Pallavas of Kanchi dominated the Tamil country from the 6th to the 9th century. Their long wars with the Chalukyas of Badami shaped the history of the south.',
+    admin: 'Pallava kings ruled through a council of ministers and local assemblies; the land grants of this period tell us a lot about village life.',
+    religion: 'The Pallava age saw the Bhakti movement of the Alvars and Nayanars spread across the Tamil country, and the decline of Jainism and Buddhism there.',
+    art: 'The Pallavas created Dravida temple architecture, moving from rock-cut caves to monolithic rathas and finally to structural temples.',
+    literature: 'Kanchi was a great centre of Sanskrit learning in Pallava times, attracting scholars such as Dandin.',
+  },
+  chalukya: {
+    political: 'The Chalukyas of Badami built the first great empire of the Deccan in the 6th–8th centuries, holding back Harsha in the north and fighting the Pallavas in the south.',
+    religion: 'The Chalukyas were Brahmanical (Vaishnava and Shaiva) and performed Vedic sacrifices, while Jainism also flourished under them.',
+    art: 'At Aihole, Badami and Pattadakal the Chalukyas experimented with temple styles, building both northern (Nagara) and southern (Dravida) temples side by side.',
+  },
+  kinship: {
+    society: 'Early Indian society was organised by family and lineage, rules of marriage and the varna order. Texts laid down ideals, but the epics and inscriptions show that real practice varied widely.',
+    literature: 'The Mahabharata and the Dharmashastras are the main sources on kinship and caste; historians read them critically, asking whose views they represent.',
+  },
+  kadamba: {
+    political: 'The Kadambas were the first native dynasty of Karnataka, founded by a Brahmin who took up arms after being humiliated by the Pallavas.',
+    sources: 'Kadamba inscriptions include the earliest known Kannada inscription, at Halmidi.',
+    art: 'The Kadambas laid the foundation of Karnataka architecture, later developed by the Chalukyas.',
+  },
+  westganga: {
+    political: 'The Western Gangas ruled southern Karnataka (Gangavadi) for over six centuries, usually as allies or feudatories of bigger powers such as the Rashtrakutas.',
+    religion: 'The Gangas were great patrons of Jainism; the Bahubali statue at Shravanabelagola was built by their minister.',
+  },
+  maitraka: {
+    political: 'The Maitrakas ruled Saurashtra from Vallabhi after the Guptas, and allied with Harsha by marriage.',
+    literature: 'Vallabhi was a famous centre of learning and the place where the Jain canon was finally written down.',
+  },
+  maukhari: {
+    political: 'The Maukharis ruled Kannauj after the Guptas; the murder of their king Grahavarman brought Harsha to Kannauj, which then became the prize of north Indian politics.',
+  },
+  kalabhra: {
+    political: 'The Kalabhra period (c. 300–575 CE) is a little-known gap between the Sangam kingdoms and the rise of the Pallavas and Pandyas, when outsiders seem to have overthrown the old ruling families.',
+  },
+  pandya: {
+    political: 'The Pandyas of Madurai rose twice: first in the 6th–10th centuries, against the Pallavas, and again in the 13th century, when they replaced the Cholas as the leading power of the south.',
+  },
+  chera: {
+    political: 'The Chera Perumals ruled Kerala from Mahodayapuram in the 9th–12th centuries, a time of growing trade with the Arabs and Chinese.',
+    literature: 'In this period Malayalam slowly emerged as a separate language from Tamil.',
+  },
+  tripartite: {
+    political: 'For about two centuries, three powers, the Palas of Bengal, the Pratiharas of western India and the Rashtrakutas of the Deccan, fought for Kannauj, the symbol of supremacy in the north. None won for long and all three were exhausted.',
+  },
+  chola: {
+    political: 'The Cholas rose from the Kaveri delta to build the greatest empire of the south, with a navy that reached Sri Lanka, the Maldives and South-East Asia.',
+    admin: 'The Cholas combined a strong central monarchy with remarkable local self-government: village assemblies elected their members and managed tanks, temples and justice.',
+    economy: 'Fertile land, careful revenue surveys and busy overseas trade through merchant guilds made the Chola kingdom rich.',
+    society: 'Chola society was dominated by Brahmins and landholding Vellalas; the temple was the centre of economic and social life.',
+    religion: 'The Cholas were devoted Shaivas, and the Bhakti traditions of the Nayanars and Alvars were organised into canons in their time.',
+    art: 'Chola temples and bronzes are the high point of Dravida art.',
+    literature: 'Tamil literature flourished under the Cholas, with the epics of Kamban and Sekkilar.',
+  },
+  rajput: {
+    political: 'From the 8th century, Rajput clans ruled much of north and west India. They were brave but divided, and could not unite against the Turkish invaders.',
+    admin: 'Rajput states were organised on a feudal basis: land was divided among the clan’s chiefs, who owed military service to the king.',
+    society: 'Rajput society placed honour, clan loyalty and martial values at its centre; practices like sati and jauhar became more common.',
+    art: 'Rajput rulers built magnificent temples (Khajuraho, Mount Abu, Modhera) and mighty forts.',
+    literature: 'Court poets wrote in Sanskrit and early Hindi; the bardic tradition celebrated Rajput heroes.',
+  },
+  'regional-early': {},
+  temples: {
+    art: 'Indian temples grew from simple shrines into great complexes. Three main styles took shape: Nagara in the north, Dravida in the south and Vesara, a blend of the two, in the Deccan. Knowing the parts of a temple is the key to telling them apart.',
+  },
+  performing: {
+    art: 'Indian painting runs from prehistoric rock art through Ajanta’s murals to the miniatures of the Mughal, Rajput and Pahari courts, and the folk styles still alive today.',
+    literature: 'Indian classical music developed from Vedic chanting; in the medieval period it divided into two traditions, Hindustani in the north and Carnatic in the south.',
+    society: 'Classical dance traces its rules to Bharata’s Natyashastra; each region developed its own style, while folk theatre carried stories to ordinary people.',
+  },
+  arabs: {
+    political: 'The Arabs reached India first as traders. In 712 the Umayyad general Muhammad bin Qasim conquered Sindh, but the conquest went no further, held back by the Pratiharas and others.',
+    admin: 'The Arabs ruled Sindh with a light hand, treating Hindus as protected people (dhimmis) who paid jizya.',
+    literature: 'The conquest of Sindh opened a channel through which Indian science (numerals, astronomy, medicine) passed to the Arab world and on to Europe.',
+    sources: 'The Chachnama, a Persian chronicle, is the main source for the conquest of Sindh.',
+  },
+  ghaznavid: {
+    political: 'Mahmud of Ghazni raided India seventeen times, plundering temple cities such as Somnath. His aim was wealth, not empire, but he left Punjab in Turkish hands.',
+    literature: 'Mahmud’s court at Ghazni attracted scholars and poets such as Firdausi and Al-Biruni.',
+    sources: 'Al-Biruni, who came with Mahmud, wrote the most thoughtful account of Indian society and learning by any medieval visitor.',
+  },
+  ghurid: {
+    political: 'Muhammad Ghori aimed at conquest rather than plunder. After defeat at Tarain in 1191 he returned to win in 1192, and his generals went on to conquer the Ganga plains and Bengal.',
+  },
+  sultanate: {
+    admin: 'The Delhi Sultans built a centralised state based on Turkish and Persian traditions: an all-powerful Sultan, ministers in charge of departments, and the iqta system through which nobles were paid with the revenue of land.',
+    economy: 'The Sultanate drew wealth from land revenue and trade. Some Sultans tried bold experiments: Alauddin’s market control and Muhammad bin Tughlaq’s token currency.',
+    society: 'Sultanate society was dominated by a foreign-born Turkish, Afghan and Persian nobility. Indian Muslims, Hindu chiefs, merchants and peasants all found places in a mixed and changing order.',
+    religion: 'Though the state was Islamic in theory, Sultans ruled a mostly Hindu population. The period also saw the spread of Sufism and the Bhakti movement.',
+    art: 'The Sultanate brought the true arch and dome to India and began Indo-Islamic architecture, blending Persian forms with Indian skills.',
+    literature: 'Persian became the language of the court, and historians such as Barani and Minhaj recorded the period; regional languages and Hindavi also grew.',
+    sources: 'Foreign travellers, especially Ibn Battuta, give a vivid picture of the Sultanate court and cities.',
+  },
+  mongolthreat: {
+    political: 'From the 1220s to the 1320s the Mongols raided north-west India repeatedly. Defending against them shaped the Sultanate’s army, finances and policies, especially under Balban and Alauddin Khalji.',
+  },
+  vijayanagara: {
+    political: 'Founded in 1336 by Harihara and Bukka, Vijayanagara grew into the leading power of the south. Its rivalry with the Bahmani kingdom (and later the Deccan Sultanates) over the Raichur doab lasted two centuries and ended at Talikota in 1565.',
+    admin: 'Vijayanagara rule combined a strong king with nayakas (military chiefs given land in return for service) and ayagars (village servants paid with land).',
+    economy: 'Vijayanagara was famous for its wealth: fertile river valleys, temple economies and a busy trade in horses, spices and textiles through its ports.',
+    society: 'Visitors describe a lively, wealthy city society; Brahmins held high status, women held some important roles, and practices like sati were also seen.',
+    religion: 'Vijayanagara kings were patrons of Hinduism but generally tolerant; the temple was the centre of religious and economic life.',
+    art: 'Vijayanagara architecture developed the Dravida style on a grand scale, with tall gopurams, pillared mandapas and huge temple complexes at Hampi.',
+    literature: 'The court supported literature in Telugu, Kannada, Tamil and Sanskrit; Krishnadeva Raya was himself a poet.',
+    sources: 'Foreign visitors such as Domingo Paes, Nuniz and Abdur Razzaq give detailed accounts of the city and its rulers.',
+  },
+  bahmani: {
+    political: 'The Bahmani kingdom (1347) was founded by nobles who revolted against Muhammad bin Tughlaq. It broke into five Deccan Sultanates, which later united to destroy Vijayanagara.',
+    art: 'Deccani architecture mixed Persian, Turkish and Indian styles, as seen at Gulbarga, Bidar, Bijapur and Golconda.',
+    literature: 'The Deccani courts encouraged Persian learning and Dakhni Urdu literature.',
+  },
+  'regional-medieval': {
+    political: 'As the Delhi Sultanate weakened in the 14th–15th centuries, many regional kingdoms rose in Bengal, Gujarat, Malwa, Jaunpur, Kashmir, Rajputana, Odisha and Assam, each developing its own culture and architecture.',
+  },
+  bhakti: {
+    religion: 'The Bhakti movement taught that loving devotion to God, not ritual or caste, was the way to salvation. It began with the Tamil saints and spread across India over a thousand years, in many regional forms.',
+    society: 'Bhakti saints challenged caste and Brahminical ritual, wrote in the people’s languages, and drew followers from every caste, including women.',
+    literature: 'Bhakti poetry created the first great literature in many Indian languages, from Tamil and Kannada to Marathi, Hindi and Bengali.',
+  },
+  sufism: {
+    religion: 'Sufism was the mystical path within Islam, seeking closeness to God through love, devotion and self-discipline. Sufi orders (silsilas) came to India from Persia and Central Asia from the 12th century.',
+    society: 'Sufi khanqahs welcomed people of all faiths; Sufi music, ideas and language helped bring Hindu and Muslim cultures closer.',
+    literature: 'Sufis wrote in Persian and in Indian languages; their sayings and conversations (malfuzat) are important historical sources.',
+  },
+  sikh: {
+    religion: 'Sikhism began with Guru Nanak’s teaching of one formless God, honest work and equality. Under the ten Gurus it grew into an organised faith and, after conflict with the Mughals, into the Khalsa.',
+  },
+  mughal: {
+    admin: 'The Mughals built one of the most effective administrations of the time, centred on the mansabdari system that ranked every officer and the careful assessment of land revenue.',
+    economy: 'The Mughal economy was based on agriculture, with a large cash and trade sector; India exported cotton textiles and imported silver.',
+    society: 'Mughal society ranged from the zamindars and peasants of the villages to the court nobility and the imperial household.',
+    religion: 'Mughal religious policy moved from Akbar’s sulh-i-kul (peace with all) to Aurangzeb’s more orthodox policies, which alienated many groups.',
+    art: 'Mughal architecture blended Persian, Timurid and Indian traditions into some of India’s most famous buildings, and Mughal painting reached its peak under Jahangir.',
+    literature: 'Mughal rulers commissioned chronicles that presented their rule as just and divinely blessed; Persian translation projects made Indian classics available to the court.',
+    sources: 'Court rituals and the official chronicles were designed to show the emperor as the centre of a just and orderly world.',
+  },
+  maratha: {
+    political: 'The Marathas rose under Shivaji in the hills of Maharashtra, fought the Mughals for decades, and under the Peshwas became the leading power of India in the 18th century until Panipat (1761) and the British.',
+    admin: 'Shivaji’s administration was centralised, with a council of eight ministers (Ashtapradhan) and revenue drawn from chauth and sardeshmukhi.',
+    society: 'Maratha power was built on peasant soldiers and local chiefs, and on a regional identity strengthened by the Bhakti saints of Maharashtra.',
+    literature: 'Maratha history is reconstructed from bakhars (chronicles), letters and Persian sources.',
+  },
+  europeans: {
+    political: 'Europeans came to India for spices and textiles. The Portuguese came first by sea (1498), followed by the Dutch, English, Danes and French, whose trading rivalries slowly turned into wars for territory.',
+  },
+  travellers: {
+    sources: 'Foreign travellers saw India with outsiders’ eyes: they noticed what locals took for granted, but also judged it by their own standards. Read together, they give a picture of Indian society from the 11th to the 17th century.',
+  },
+  timur: {
+    political: 'Timur’s raid on Delhi in 1398 was brief but devastating, and it finished the already weakened Tughlaq dynasty.',
+    sources: 'Timur’s memoir and court histories describe the invasion.',
+  },
+  nadirshah: {
+    political: 'Nadir Shah of Persia defeated the Mughals at Karnal in 1739 and sacked Delhi, carrying off the Peacock Throne and the Koh-i-noor: a blow from which Mughal prestige never recovered.',
+  },
+  abdaliinv: {
+    political: 'Ahmad Shah Abdali of Afghanistan invaded India repeatedly; his victory over the Marathas at the Third Battle of Panipat (1761) checked Maratha expansion and opened the way for the British.',
+  },
+}

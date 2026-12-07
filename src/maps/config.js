@@ -11,31 +11,6 @@ export const FONT = {
 export const GLYPHS = '/fonts/{fontstack}/{range}.pbf'
 export const DEM = 'https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png'
 
-export const SRC_BADGE = {
-  official: { label: 'Official boundary', tone: 'good', hint: 'Boundary published by the Ramsar Convention Secretariat (RSIS).' },
-  'official-state': { label: 'Survey of India based', tone: 'good', hint: 'State boundaries from DataMeet, derived from Survey of India maps.' },
-  osm: { label: 'OSM boundary', tone: 'ok', hint: 'Boundary as mapped in OpenStreetMap. Generally accurate; may differ slightly from the gazette notification.' },
-  ejatlas: { label: 'EJAtlas / WII boundary', tone: 'ok', hint: 'Boundary from the EJAtlas "Protected Area in India" layer (attributes from the Wildlife Institute of India). Not in OpenStreetMap.' },
-  'osm-wider': { label: 'Boundary larger than notified park', tone: 'warn', hint: 'OpenStreetMap draws this park together with adjoining reserve or sanctuary areas, so the outline is larger than the notified National Park. Compare the notified area.' },
-  'osm-partial': { label: 'Partial boundary', tone: 'warn', hint: 'The OpenStreetMap outline covers only part of the notified National Park.' },
-  'osm-core': { label: 'Core area only', tone: 'warn', hint: 'No open boundary exists for the full reserve. Showing the National Park / Sanctuary boundaries that form its core, from OpenStreetMap.' },
-  'osm-point': { label: 'OSM-verified location', tone: 'ok', hint: 'Position taken from the OpenStreetMap node for this feature.' },
-  'official-point': { label: 'Official centroid', tone: 'warn', hint: 'No open boundary for this site. Point is the official centroid published by the Ramsar Secretariat.' },
-  'pa-inside': { label: 'Inside the protected area', tone: 'ok', hint: 'Placed inside the mapped outline of the protected area where this species is conserved.' },
-  place: { label: 'Place of origin / town', tone: 'neutral', hint: 'Marked at the town or area the item is associated with, not an exact site.' },
-  'approx-route': { label: 'Route partly approximate', tone: 'warn', hint: 'River stretches follow the mapped river; canal and creek stretches are drawn through key points and are approximate.' },
-  'river-route': { label: 'Follows the mapped river', tone: 'ok', hint: 'Drawn along the river line between the waterway\'s end points.' },
-  approx: { label: 'Approximate location', tone: 'warn', hint: 'No boundary is published in open data for this feature. The point marks its general location only.' },
-  label: { label: 'Region label', tone: 'neutral', hint: 'Extensive region. The label marks its general position, not a boundary.' },
-  ne: { label: 'Natural Earth', tone: 'neutral', hint: 'Natural Earth 1:10m dataset (Indian point-of-view edition for borders).' },
-  'wiki-point': { label: 'Position from Wikipedia', tone: 'ok', hint: 'Not mapped in OpenStreetMap; position taken from the coordinates published on its Wikipedia article.' },
-  gmba: { label: 'GMBA mountain inventory', tone: 'good', hint: 'Range outline from the GMBA Mountain Inventory v2 (Global Mountain Biodiversity Assessment), a scientific delineation of named mountain ranges.' },
-  dem: { label: 'Elevation-derived', tone: 'good', hint: 'Range outline traced from elevation data: the hilly terrain inside the corridor that defines this range in Indian geography (GMBA keeps only its most rugged patches).' },
-  glims: { label: 'GLIMS glacier inventory', tone: 'good', hint: 'Glacier outline from GLIMS (Global Land Ice Measurements from Space), the international glacier inventory.' },
-  'osm-line': { label: 'OSM strait axis', tone: 'ok', hint: 'OpenStreetMap maps this strait or channel as a line along its course rather than as an area.' },
-  'river-junction': { label: 'Computed from river courses', tone: 'good', hint: 'Confluence point computed where the two rivers meet on this map (river courses from OpenStreetMap).' },
-}
-
 // Helpers: one toggle per feature type. `where` filters a shared data file down to one type.
 const physio = (id, label, kinds, color, sign, on = false, minzoom = 3.6) => ({
   id, label, color, sign, label_only: 'india/physio.geojson', where: { key: 'kind', values: kinds }, labelStyle: 'region', on, minzoom,

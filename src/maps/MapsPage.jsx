@@ -64,6 +64,7 @@ function applyLayerCmd(items, v, c) {
   const has = (id) => items.some((i) => i.id === id)
   if (c.mode === 'reset') return Object.fromEntries(items.map((i) => [i.id, i.on]))
   if (c.mode === 'clean') return Object.fromEntries(items.map((i) => [i.id, false]))  // boundaries too
+  if (c.mode === 'fill') return Object.fromEntries(items.map((i) => [i.id, true]))    // every layer, boundaries too
   if (c.mode === 'all' || c.mode === 'none') return Object.fromEntries(items.map((i) => [i.id, i.base ? v[i.id] : c.mode === 'all']))
   if (c.mode === 'only') return Object.fromEntries(items.map((i) => [i.id, i.base ? v[i.id] : c.on.includes(i.id)]))
   const next = { ...v }
@@ -136,13 +137,14 @@ export default function MapsPage() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [region])
 
-  // command bar (Ctrl+Space): /onlyriver, /river+tr-ramsar, /all, /none, /reset
+  // command bar (Ctrl+Space): /onlyriver, /river+tr-ramsar, /all, /fill, /none, /reset
   useEffect(() => {
     const on = (e) => {
       setVisible((v) => applyLayerCmd(items, v, e.detail))
       // "hillshade" / "terrain" switches the relief shading (not a layer in the list)
       if (e.detail.mode === 'clean') setHillshade(false)
       if (e.detail.mode === 'reset') setHillshade(true)
+      if (e.detail.mode === 'fill') { setHillshade(true); setHidden({}) }  // and bring back features hidden one by one
       if (e.detail.on.includes('__hillshade')) setHillshade(true)
       if (e.detail.off.includes('__hillshade')) setHillshade(false)
     }

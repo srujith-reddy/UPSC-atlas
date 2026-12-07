@@ -112,10 +112,6 @@ export default function Pyq() {
         )}
       </div>
 
-      {data[paper]?.meta?.source && (
-        <p className="pyq__credit">Question text and answers: <a href={data[paper].meta.source.url} target="_blank" rel="noreferrer">{data[paper].meta.source.name}</a>,
-          checked against UPSC's official 2020 key and your PYQ compilation. Set A numbering.</p>
-      )}
       {!data[paper] ? <p className="empty">Loading…</p> : all.length === 0 ? (
         <p className="empty">No {paper === 'csat' ? 'CSAT' : 'GS'} questions have been imported yet.</p>
       ) : list.length === 0 ? <p className="empty">No questions match these filters.</p> : mode === 'list' ? (

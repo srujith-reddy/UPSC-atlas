@@ -7,14 +7,14 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "data": "node scripts/build-data.mjs"
+    "data": "node scripts/build-data.mjs",
+    "history-maps": "node scripts/build-history-regions.mjs"
   },
   "dependencies": {
     "maplibre-gl": "^4.7.1",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "react-router-dom": "^6.28.0",
-    "three": "^0.170.0"
+    "react-router-dom": "^6.28.0"
   },
   "devDependencies": {
     "@mapbox/tiny-sdf": "^2.0.6",

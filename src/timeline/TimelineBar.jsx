@@ -1,25 +1,25 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { fmtYear, ticks, uToYear, yearToU } from './scale.js'
-import { LANES, LINK_TYPES, partAt, BY_ID, TRACK_BY_ID } from './data/index.js'
+import TimelineFind from './TimelineFind.jsx'
+import { EVENTS, EVENT_TYPES, LANES, LINK_TYPES, partAt, BY_ID, TRACK_BY_ID } from './data/index.js'
 
-const LABEL_W = 112
-const ROW_H = 34
-const BAR_H = 27
-const EXT_ROW = 19 // slim rows for powers outside India
-const EXT_BAR = 15
-const rowH = (laneId) => (laneId === 'abroad' ? EXT_ROW : ROW_H)
-const barH = (t) => (t.ext ? EXT_BAR : BAR_H)
-const LANE_PAD = 6
+const LABEL_W = 128
 const AXIS_H = 22
+// regions shown on the timeline (Outside India and Ages & movements are left out)
+const SHOWN = LANES.filter((l) => l.id !== 'abroad' && l.id !== 'culture')
 const TYPE = Object.fromEntries(LINK_TYPES.map((t) => [t.id, t]))
+const ETYPE = Object.fromEntries(EVENT_TYPES.map((t) => [t.id, t]))
+// sizes per view: the detailed view has room for king names and arrows; the compact one is fitted to the screen
+const FULL = { row: 40, bar: 33, ext: 21, extBar: 17, pad: 6, fs: 11, two: true }
 
-// greedy packing: rows of one lane that overlap in time go to separate sub-rows
+// greedy packing: rows of one lane that overlap in time go to separate sub-rows (a dynasty that ends the
+// year its successor starts shares the row, so the succession reads left to right)
 function pack(tracks) {
   const ends = []
   const placed = []
   for (const t of [...tracks].sort((a, b) => a.start - b.start)) {
     const u0 = yearToU(t.start), u1 = yearToU(t.end)
-    let r = ends.findIndex((end) => end <= u0 - 0.002)
+    let r = ends.findIndex((end) => end <= u0 + 0.0002)
     if (r === -1) { r = ends.length; ends.push(u1) } else ends[r] = u1
     placed.push({ t, row: r, u0, u1 })
   }
@@ -27,82 +27,309 @@ function pack(tracks) {
 }
 
 const textW = (s, px = 10.5) => s.length * px * 0.56 + 10
+// shorten a label to fit w px, ending in an ellipsis (empty when not even a few letters fit)
+const fit = (s, w, px = 9.5) => { const n = Math.floor(w / (px * 0.56)); return n >= s.length ? s : n < 3 ? '' : s.slice(0, n - 1).trimEnd() + '…' }
+const ALL_EV = new Set(EVENT_TYPES.map((t) => t.id))
+// compact view: the contacts between kingdoms (the arrows of the detailed view) become boxes in the event rows
+const CONTACT = { id: 'contact', label: 'Diplomacy & tribute', short: 'Contacts', icon: '⇋', color: '#a3e635' }
+const ROW_TYPES = [...EVENT_TYPES, CONTACT]
+const ALL_ROWS = new Set(ROW_TYPES.map((t) => t.id))
+const LINK_ROW = { war: 'battle', invasion: 'battle', succession: 'battle', trade: 'coin', religion: 'religion', marriage: 'contact', alliance: 'contact', embassy: 'contact', tribute: 'contact' }
+const linkTitle = (label) => label.split(/:\s|\s\(|;\s|,\s(?=[a-z])/)[0]
+const EV_ITEMS = EVENTS.map((ev) => ({ key: `e${ev.y}${ev.title}`, y: ev.y, approx: ev.approx, title: ev.title, text: ev.text, row: ev.t, ic: ETYPE[ev.t].icon, col: ETYPE[ev.t].color, kindLabel: ETYPE[ev.t].label, ev }))
+const yearLbl = (y, approx) => `${approx ? 'c. ' : ''}${fmtYear(y)}`
+const store = (k, d) => { try { return localStorage.getItem(k) || d } catch { return d } }
 
-export default function TimelineBar({ tracks, links, selected, onSelect, view, setView }) {
+// one chronological list for the event player: events plus the contacts between kingdoms
+function sequence(evOn, linkOn, links) {
+  const a = EVENTS.filter((ev) => evOn.has(ev.t)).map((ev) => ({ ...ev, kind: 'event' }))
+  const b = links.filter((l) => linkOn.has(l.type)).map((l) => {
+    const from = TRACK_BY_ID[l.from], to = TRACK_BY_ID[l.to]
+    const page = to && !to.ext ? to : from
+    return { kind: 'link', y: l.y, t: l.type, title: l.label, link: l, e: page?.ext ? null : page?.entry, p: page?.part || (page && !page.ext ? partAt(BY_ID[page.entry], l.y) : null), who: [from?.short || from?.name, to?.short || to?.name].filter(Boolean) }
+  })
+  return [...a, ...b].sort((x, y) => x.y - y.y)
+}
+
+export default function TimelineBar({ tracks, links, selected, onSelect, onOpenNotes, view, setView }) {
   const wrap = useRef(null)
   const body = useRef(null)
   const [width, setWidth] = useState(1000)
+  const [bodyH, setBodyH] = useState(500)
   const [tip, setTip] = useState(null)
   const [cursor, setCursor] = useState(null)
+  const [mode, setModeRaw] = useState(() => (store('tl-mode', 'full') === 'compact' ? 'compact' : 'full'))
+  const setMode = (m) => { setModeRaw(m); try { localStorage.setItem('tl-mode', m) } catch { /* private mode */ } }
+  const full = mode === 'full'
   const [types, setTypes] = useState(() => new Set(LINK_TYPES.map((t) => t.id)))
-  const [showLinks, setShowLinks] = useState(true)
+  const evOn = ALL_ROWS
+  const [play, setPlay] = useState(null) // index into seq, or null when the player is closed
+  const [auto, setAuto] = useState(false)
+  const [rowOnly, setRowOnly] = useState(null) // a row key: the player steps only through that row's events
+  const [found, setFound] = useState(null) // { id, k }: a dynasty or king picked in Find, marked for a few seconds
+  const shownTracks = useMemo(() => tracks.filter((t) => !t.ext && SHOWN.some((l) => l.id === t.lane)), [tracks])
 
   useEffect(() => {
     const ro = new ResizeObserver(([en]) => setWidth(Math.max(320, en.contentRect.width - LABEL_W)))
     ro.observe(wrap.current)
-    return () => ro.disconnect()
+    const rb = new ResizeObserver(([en]) => setBodyH(en.contentRect.height))
+    rb.observe(body.current)
+    return () => { ro.disconnect(); rb.disconnect() }
   }, [])
 
   const [v0, v1] = view
   const x = (u) => ((u - v0) / (v1 - v0)) * width
   const xy = (y) => x(yearToU(y))
 
-  // layout: lanes → sub-rows → y of every track
+  const items = useMemo(() => [...EV_ITEMS, ...links.map((l, i) => {
+    const T = TYPE[l.type]
+    const who = [TRACK_BY_ID[l.from], TRACK_BY_ID[l.to]].map((t) => t?.short || t?.name).filter(Boolean)
+    return { key: `l${i}`, y: l.y, title: linkTitle(l.label), text: `${l.label}${who.length ? ` (${who.join(' → ')})` : ''}`, row: LINK_ROW[l.type] || 'contact', ic: T.icon, col: T.color, kindLabel: T.label, link: l }
+  })], [links])
+
+  // layout: lanes → sub-rows → y of every track.
+  // Compact: events and kingdoms share one chart. Only the event types and sub-rows that have something in the
+  // years on screen get a row, so a zoomed-in view needs few rows and each row stays readable.
   const layout = useMemo(() => {
-    let y = 4
-    const lanes = LANES.map((l) => {
-      const p = pack(tracks.filter((t) => t.lane === l.id))
+    const packed = SHOWN.map((l) => ({ l, p: pack(tracks.filter((t) => t.lane === l.id)) }))
+    let S = FULL
+    let lanesIn = packed.map(({ l, p }) => ({ l, rows: p.rows, placed: p.placed }))
+    let evTypes = []
+    let evPacked = []
+    let nEv = 0
+    if (!full) {
+      const m = (v1 - v0) * 0.01
+      const inView = (u0, u1) => u1 >= v0 - m && u0 <= v1 + m
+      evTypes = ROW_TYPES.filter((T) => evOn.has(T.id) && items.some((it) => it.row === T.id && inView(yearToU(it.y), yearToU(it.y))))
+      lanesIn = packed.map(({ l, p }) => {
+        const vis = p.placed.filter((q) => inView(q.u0, q.u1))
+        const used = [...new Set(vis.map((q) => q.row))].sort((a, b) => a - b)
+        return { l, rows: used.length, placed: vis.map((q) => ({ ...q, row: used.indexOf(q.row) })) }
+      }).filter((x) => x.rows)
+      const pad = 2
+      const nIn = lanesIn.filter(({ l }) => l.id !== 'abroad').reduce((s, x) => s + x.rows, 0)
+      const nExt = lanesIn.find(({ l }) => l.id === 'abroad')?.rows || 0
+      const evX = (yr) => ((yearToU(yr) - v0) / (v1 - v0)) * width
+      const want = (it) => Math.min(textW(it.title, 11) + 17, 150)
+      const packEv = (maxSub) => evTypes.map((T) => {
+        const list = items.filter((it) => it.row === T.id).map((it) => ({ it, px: evX(it.y) }))
+          .filter(({ px }) => px > -160 && px < width + 12).sort((a, b) => a.px - b.px)
+        // ends: where each line is free again; starts: where its last box begins (a box keeps at least
+        // 120 px, about 16 letters, before a later one may slide in after it)
+        const ends = [], starts = []
+        for (const e of list) {
+          let r = ends.findIndex((end) => end <= e.px)
+          if (r < 0 && ends.length < maxSub) { r = ends.length; ends.push(-Infinity); starts.push(-Infinity) }
+          e.bx = e.px
+          if (r < 0) {
+            // every line is busy: take the line that frees up first and slide the box right (a leader marks
+            // the real year); if that is more than 150 px off, it starts at its year and covers the earlier box
+            const at = ends.map((end, k) => Math.max(e.px, Math.min(end, starts[k] + 120)))
+            r = at.indexOf(Math.min(...at))
+            if (at[r] - e.px <= 150) e.bx = at[r]
+          }
+          e.sub = r
+          starts[r] = e.bx
+          ends[r] = e.bx + want(e.it) + 3
+        }
+        return { T, subs: Math.max(1, ends.length), list }
+      })
+      const groups = lanesIn.length + (evTypes.length ? 1 : 0)
+      const room = bodyH - groups * pad * 2 - 8
+      const half = (v) => Math.round(v * 2) / 2
+      const er = 22
+      // as many lines per event type as the screen allows (3, else 2, else 1)
+      for (const maxSub of [3, 2, 1]) {
+        evPacked = packEv(maxSub)
+        nEv = evPacked.reduce((n, p) => n + p.subs, 0)
+        if ((nEv + nIn + nExt * 0.8) * 16 <= room) break
+      }
+      const tall = nIn ? Math.floor((room - nEv * er) / (nIn + nExt * 0.8)) : 99
+      if (tall >= 30) {
+        // room for two lines: dynasty name on top, every king named in the strip below
+        const row = Math.min(38, tall)
+        const ext = Math.round(row * 0.8)
+        S = { row, bar: row - 3, ext, extBar: ext - 2, pad, two: true, erow: er, ebar: er - 3, fs: half(Math.min(12, Math.max(10.5, row * 0.33))), efs: 11 }
+      } else {
+        // one line: kings fill the bar, the dynasty name first and then each king's name where it fits
+        const row = Math.max(16, Math.min(26, Math.floor(room / (nEv + nIn + nExt * 0.8))))
+        const ext = Math.round(row * 0.8)
+        const fs = half(Math.min(12.5, Math.max(10.5, row * 0.5)))
+        S = { row, bar: row - 3, ext, extBar: ext - 2, pad, two: false, erow: row, ebar: row - 3, fs, efs: fs }
+      }
+    }
+    let y = 3
+    const evRows = evPacked.flatMap((p) => Array.from({ length: p.subs }, (_, sub) => ({ T: p.T, sub, first: sub === 0, list: p.list.filter((e) => e.sub === sub) })))
+    const evLane = evRows.length ? { top: y, rows: evRows, h: evRows.length * S.erow + S.pad * 2 } : null
+    if (evLane) y += evLane.h + 2
+    const lanes = lanesIn.map(({ l, rows, placed }) => {
       const top = y
-      const rh = rowH(l.id)
-      y += p.rows * rh + LANE_PAD * 2
-      return { ...l, ...p, top, rh }
+      const rh = l.id === 'abroad' ? S.ext : S.row
+      y += rows * rh + S.pad * 2
+      return { ...l, rows, placed, top, rh }
     })
     const rowY = {}
-    for (const l of lanes) for (const { t, row } of l.placed) rowY[t.id] = l.top + LANE_PAD + row * l.rh
-    return { lanes, rowY, height: y + 4 }
-  }, [tracks])
+    for (const l of lanes) for (const { t, row } of l.placed) rowY[t.id] = l.top + S.pad + row * l.rh
+    return { lanes, rowY, height: y + 3, S, evLane }
+  }, [tracks, items, full, bodyH, full ? 0 : v0, full ? 0 : v1, full ? 0 : width, evOn]) // eslint-disable-line react-hooks/exhaustive-deps
+  const { lanes, rowY, height, S, evLane } = layout
+  const overflows = height > bodyH + 2
+  const barH = (t) => (t.ext ? S.extBar : S.bar)
 
-  // wheel = zoom around the pointer (vertical scroll with shift), drag = pan
+  const seq = useMemo(() => sequence(full ? ALL_EV : evOn, full ? types : new Set(LINK_TYPES.filter((t) => evOn.has(LINK_ROW[t.id])).map((t) => t.id)), links), [full, evOn, types, links])
+  const cur = play !== null ? seq[play] : null
+  useEffect(() => { if (play !== null && play >= seq.length) setPlay(seq.length ? seq.length - 1 : null) }, [seq.length, play])
+
+  // scroll up/down = move between the regions (the body scrolls as usual); scroll sideways or shift+scroll =
+  // move through time; ctrl/cmd+scroll or a trackpad pinch = zoom around the pointer; drag = move both ways.
+  // View changes are functional, so quick runs of wheel events all count.
   const drag = useRef(null)
+  const zoomAt = (k, frac = 0.5) => setView(([a, b]) => {
+    const at = a + frac * (b - a)
+    const span = Math.min(1, Math.max(0.006, (b - a) * k))
+    const n0 = Math.min(Math.max(at - frac * span, 0), 1 - span)
+    return [n0, n0 + span]
+  })
+  const panBy = (f) => setView(([a, b]) => {
+    const n0 = Math.min(Math.max(a + f * (b - a), 0), 1 - (b - a))
+    return [n0, n0 + (b - a)]
+  })
+  const scrollRows = (dy) => body.current?.scrollBy({ top: dy, behavior: 'smooth' })
   useEffect(() => {
-    const el = body.current
+    const el = wrap.current
     const h = (e) => {
-      if (e.shiftKey) return
-      e.preventDefault()
-      const r = el.getBoundingClientRect()
-      const px = Math.min(Math.max(e.clientX - r.left - LABEL_W, 0), width)
-      const [a, b] = view
-      const at = a + (px / width) * (b - a)
-      const k = Math.exp((e.deltaY || e.deltaX) * 0.0015)
-      const span = Math.min(1, Math.max(0.006, (b - a) * k))
-      const n0 = Math.min(Math.max(at - (px / width) * span, 0), 1 - span)
-      setView([n0, n0 + span])
+      if (!e.target.closest?.('.tl__body, .tl__axis')) return
+      const r = body.current.getBoundingClientRect()
+      const frac = Math.min(Math.max(e.clientX - r.left - LABEL_W, 0), width) / width
+      // lines or pages (some mice) -> pixels
+      const unit = e.deltaMode === 1 ? 32 : e.deltaMode === 2 ? body.current.clientHeight : 1
+      const dx = e.deltaX * unit, dy = e.deltaY * unit
+      if (e.ctrlKey || e.metaKey) {
+        // zoom: a pinch sends small steps, a mouse wheel large ones
+        e.preventDefault()
+        zoomAt(Math.exp(dy * (Math.abs(dy) < 40 ? 0.01 : 0.0022)), frac)
+      } else if (e.shiftKey && Math.abs(dy) > Math.abs(dx)) {
+        e.preventDefault()
+        panBy(dy / width)
+      } else if (Math.abs(dx) > Math.abs(dy)) {
+        e.preventDefault()
+        panBy(dx / width)
+      } else if (e.target.closest('.tl__axis')) {
+        // over the year scale: scroll the regions below it
+        e.preventDefault()
+        body.current.scrollBy({ top: dy })
+      }
+      // otherwise a vertical scroll: the body scrolls up and down as usual
     }
     el.addEventListener('wheel', h, { passive: false })
     return () => el.removeEventListener('wheel', h)
-  }, [view, width, setView])
-  const onDown = (e) => { if (e.button === 0) drag.current = { x: e.clientX, v: view, moved: false } }
+  }, [width, setView]) // eslint-disable-line react-hooks/exhaustive-deps
+  const onDown = (e) => { if (e.button === 0) drag.current = { x: e.clientX, y: e.clientY, top: body.current.scrollTop, v: view, moved: false } }
   const onMove = (e) => {
     const r = body.current.getBoundingClientRect()
     const px = e.clientX - r.left - LABEL_W
     setCursor(px >= 0 && px <= width ? px : null)
     if (tip) setTip((t) => t && { ...t, x: e.clientX - wrap.current.getBoundingClientRect().left, y: e.clientY - wrap.current.getBoundingClientRect().top })
     if (!drag.current) return
-    const dx = e.clientX - drag.current.x
-    if (Math.abs(dx) > 3) drag.current.moved = true
+    const dx = e.clientX - drag.current.x, dy = e.clientY - drag.current.y
+    if (Math.abs(dx) > 3 || Math.abs(dy) > 3) drag.current.moved = true
+    // sideways drag moves through time, up/down drag moves between the regions
     const [a, b] = drag.current.v
     const n0 = Math.min(Math.max(a + (-dx / width) * (b - a), 0), 1 - (b - a))
     setView([n0, n0 + (b - a)])
+    body.current.scrollTop = drag.current.top - dy
   }
   const onUp = () => { setTimeout(() => { drag.current = null }, 0) }
+  const onLeave = () => { onUp(); setCursor(null); setTip(null) }
   const click = (fn) => () => { if (!drag.current?.moved) fn() }
   const showTip = (e, content) => {
     const r = wrap.current.getBoundingClientRect()
     setTip({ x: e.clientX - r.left, y: e.clientY - r.top, content })
   }
 
+  // ---- event player: centre the timeline on the event, bring its row into view
+  const goTo = (i) => {
+    if (!seq.length) return
+    const k = Math.max(0, Math.min(seq.length - 1, i))
+    setPlay(k)
+    const ev = seq[k]
+    const u = yearToU(ev.y)
+    const [a, b] = view
+    const span = Math.min(b - a, 0.16)
+    const n0 = Math.min(Math.max(u - span / 2, 0), 1 - span)
+    setView([n0, n0 + span])
+    if (full && ev.kind === 'link') {
+      const ys = [rowY[ev.link.from], rowY[ev.link.to]].filter((v) => v !== undefined)
+      if (ys.length) body.current?.scrollTo({ top: Math.max(0, (Math.min(...ys) + Math.max(...ys)) / 2 - bodyH / 2), behavior: 'smooth' })
+    }
+  }
+  // the row an item sits in on the timeline: its event type, or for a contact its arrow type (detailed) or the
+  // event row it joins (compact)
+  const rowOf = (q) => (q.kind === 'event' ? q.t : full ? `link:${q.t}` : LINK_ROW[q.t] || 'contact')
+  const rowName = (key) => {
+    if (!key) return ''
+    if (key.startsWith('link:')) { const T = TYPE[key.slice(5)]; return T ? `${T.icon} ${T.label}` : '' }
+    const T = ROW_TYPES.find((t) => t.id === key)
+    return T ? `${T.icon} ${T.label}` : ''
+  }
+  // the index one step on (dir = 1 or -1), within one row when key is given; -1 when there is none
+  const stepFrom = (i, dir, key) => {
+    if (!key) return i + dir >= 0 && i + dir < seq.length ? i + dir : -1
+    for (let j = i + dir; j >= 0 && j < seq.length; j += dir) if (rowOf(seq[j]) === key) return j
+    return -1
+  }
+  const step = (dir, key = rowOnly) => { if (play === null) return; const j = stepFrom(play, dir, key); if (j >= 0) goTo(j) }
+  // picking an event on the timeline (or in Find) keeps the player in that event's row; ▶ Event player walks all
+  const openAt = (ev) => { if (!ev) return; setRowOnly(rowOf(ev)); goTo(seq.indexOf(ev)) }
+  // Find: events and contacts open in the event player; dynasties and kings are framed and marked
+  const onFind = (r) => {
+    const frame = (y0, y1, grow, min) => {
+      const u0 = yearToU(y0), u1 = yearToU(y1)
+      const span = Math.min(1, Math.max(min, (u1 - u0) * grow))
+      const n0 = Math.min(Math.max((u0 + u1) / 2 - span / 2, 0), 1 - span)
+      setView([n0, n0 + span])
+    }
+    if (r.kind === 'event' || r.kind === 'link') {
+      const i = seq.findIndex((q) => (r.link ? q.link === r.link : q.kind === 'event' && q.title === r.ev.title && q.y === r.ev.y))
+      if (i >= 0) { setRowOnly(rowOf(seq[i])); goTo(i) }
+      else frame(r.y0, r.y1, 1, 0.12) // its arrows are switched off: just move there
+      return
+    }
+    setPlay(null); setAuto(false)
+    frame(r.y0, r.y1, r.kind === 'track' ? 1.4 : 6, r.kind === 'track' ? 0.02 : 0.03)
+    setFound({ id: r.t.id, k: r.k || null, at: Date.now() })
+  }
+  useEffect(() => {
+    if (!found) return
+    // detailed view: bring the row into view
+    if (full && rowY[found.id] !== undefined) body.current?.scrollTo({ top: Math.max(0, rowY[found.id] - bodyH / 2 + 20), behavior: 'smooth' })
+    const t = setTimeout(() => setFound(null), 7000)
+    return () => clearTimeout(t)
+  }, [found]) // eslint-disable-line react-hooks/exhaustive-deps
+  const firstFrom = (u) => { const i = seq.findIndex((ev) => yearToU(ev.y) >= u); return i < 0 ? 0 : i }
+  const startPlayer = () => { setRowOnly(null); goTo(cur ? play : firstFrom(v0)) }
+  useEffect(() => {
+    if (!auto || play === null) return
+    const t = setTimeout(() => { const j = stepFrom(play, 1, rowOnly); if (j >= 0) goTo(j); else setAuto(false) }, 3800)
+    return () => clearTimeout(t)
+  }, [auto, play, seq.length, rowOnly]) // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => {
+    if (play === null) return
+    const k = (e) => {
+      if (e.target.closest?.('input, textarea, select, [contenteditable]')) return
+      // → ←: next / previous (in the row when the player is kept to one); > <: always within the current event's row
+      if (e.key === 'ArrowRight') { e.preventDefault(); step(1) }
+      else if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1) }
+      else if (e.key === '>' || e.key === '.') { e.preventDefault(); const key = rowOf(seq[play]); setRowOnly(key); step(1, key) }
+      else if (e.key === '<' || e.key === ',') { e.preventDefault(); const key = rowOf(seq[play]); setRowOnly(key); step(-1, key) }
+      else if (e.key === ' ') { e.preventDefault(); setAuto((a) => !a) }
+    }
+    window.addEventListener('keydown', k)
+    return () => window.removeEventListener('keydown', k)
+  }, [play, seq, view, full, rowY, bodyH, rowOnly]) // eslint-disable-line react-hooks/exhaustive-deps
+  const closePlayer = () => { setPlay(null); setAuto(false); setRowOnly(null) }
+
   const tk = ticks(v0, v1, width)
-  const { lanes, rowY, height } = layout
   const selEntry = selected?.entry
   const cursorYear = cursor !== null ? uToYear(v0 + (cursor / width) * (v1 - v0)) : null
 
@@ -110,7 +337,7 @@ export default function TimelineBar({ tracks, links, selected, onSelect, view, s
   const contemporaries = useMemo(() => {
     if (cursorYear === null) return []
     const out = []
-    for (const l of LANES) for (const t of tracks) {
+    for (const l of SHOWN) for (const t of tracks) {
       if (t.lane !== l.id || cursorYear < t.start || cursorYear > t.end) continue
       const k = t.kings?.find(([, a, b]) => cursorYear >= a && cursorYear <= b)
       out.push({ id: t.id, dyn: t.short || t.name, king: k?.[0], color: t.color })
@@ -118,27 +345,45 @@ export default function TimelineBar({ tracks, links, selected, onSelect, view, s
     return out
   }, [cursorYear, tracks])
 
-  const visLinks = showLinks ? links.filter((l) => types.has(l.type) && rowY[l.from] !== undefined && rowY[l.to] !== undefined) : []
-  const toggleType = (id) => setTypes((s) => { const n = new Set(s); n.has(id) ? n.delete(id) : n.add(id); return n })
+  const visLinks = full ? links.filter((l) => types.has(l.type) && rowY[l.from] !== undefined && rowY[l.to] !== undefined) : []
+  const toggle = (set) => (id) => set((s) => { const n = new Set(s); n.has(id) ? n.delete(id) : n.add(id); return n })
+
+  const curX = cur ? xy(cur.y) : null
+  const itemOn = (it) => (it.link ? cur?.kind === 'link' && cur.link === it.link : cur?.kind === 'event' && cur.title === it.title && cur.y === it.y)
+  const itemSeq = (it) => seq.find((q) => (it.link ? q.link === it.link : q.kind === 'event' && q.title === it.title && q.y === it.y))
 
   return (
-    <div className="tl" ref={wrap}>
+    <div className={`tl tl--${mode}`} ref={wrap}>
       <div className="tl__bar">
+        <div className="tl__modes" role="radiogroup" aria-label="Timeline view">
+          <button role="radio" aria-checked={full} className={full ? 'is-on' : ''} onClick={() => setMode('full')} title="Every king named, with arrows for wars, marriages, embassies and trade. Scroll down for all regions.">
+            <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden><path d="M2 4h7M2 8h5M2 12h9" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" /><path d="M11 3.5c2 1 2 4-1 5" fill="none" stroke="currentColor" strokeWidth="1.3" /><path d="M9.2 7.4l.9 1.3-1.5.4" fill="none" stroke="currentColor" strokeWidth="1.2" /></svg>
+            Political
+          </button>
+          <button role="radio" aria-checked={!full} className={!full ? 'is-on' : ''} onClick={() => setMode('compact')} title="Kingdoms and events in one chart, no arrows; only the rows with something in the years on screen are shown">
+            <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden><path d="M2 4h9M2 7h6M2 10h10M2 13h7" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" /></svg>
+            Detailed
+          </button>
+        </div>
         <div className="tl__zoom">
           <button onClick={() => setView([0, 1])}>All</button>
           {[['Harappan–Vedic', -2800, -500], ['Mauryas–Guptas', -400, 600], ['Early medieval', 550, 1220], ['Sultanate', 1180, 1530], ['Mughals', 1500, 1860]].map(([n, a, b]) => (
             <button key={n} onClick={() => setView([yearToU(a), yearToU(b)])}>{n}</button>
           ))}
         </div>
-        <div className="tl__types">
-          <button className={`tl__chip ${showLinks ? 'is-on' : ''}`} onClick={() => setShowLinks((s) => !s)}>Arrows {showLinks ? 'on' : 'off'}</button>
-          {showLinks && LINK_TYPES.map((t) => (
-            <button key={t.id} className={`tl__chip ${types.has(t.id) ? 'is-on' : ''}`} style={{ '--c': t.color }} onClick={() => toggleType(t.id)} title={`Show ${t.label.toLowerCase()} arrows`}>
-              <i>{t.icon}</i>{t.label}
-            </button>
-          ))}
-        </div>
+        <TimelineFind tracks={shownTracks} events={EVENTS} eventTypes={EVENT_TYPES} links={links} linkTypes={LINK_TYPES} linkTitle={linkTitle} onPick={onFind} />
+        <button className={`tl__playbtn ${cur ? 'is-on' : ''}`} onClick={() => (cur ? closePlayer() : startPlayer())} title="Step through every event in order with Next and Back (← → keys)">
+          {cur ? '✕ Close player' : '▶ Event player'}
+        </button>
       </div>
+      {full && <div className="tl__filters">
+        <span className="tl__flbl">Arrows</span>
+        {LINK_TYPES.map((t) => (
+          <button key={t.id} className={`tl__chip ${types.has(t.id) ? 'is-on' : ''}`} style={{ '--c': t.color }} onClick={() => toggle(setTypes)(t.id)} aria-pressed={types.has(t.id)} title={`${types.has(t.id) ? 'Hide' : 'Show'} ${t.label.toLowerCase()} arrows`}>
+            <i>{t.icon}</i>{t.label}
+          </button>
+        ))}
+      </div>}
 
       <svg width={width + LABEL_W} height={AXIS_H} className="tl__axis">
         <g transform={`translate(${LABEL_W},0)`}>
@@ -149,8 +394,8 @@ export default function TimelineBar({ tracks, links, selected, onSelect, view, s
         </g>
       </svg>
 
-      <div className="tl__body" ref={body} onPointerDown={onDown} onPointerMove={onMove} onPointerUp={onUp} onPointerLeave={() => { onUp(); setCursor(null); setTip(null) }}>
-        <svg width={width + LABEL_W} height={height} className="tl__svg">
+      <div className="tl__body" ref={body} onPointerDown={onDown} onPointerMove={onMove} onPointerUp={onUp} onPointerLeave={onLeave}>
+        <svg width={width + LABEL_W} height={height} className="tl__svg" style={{ '--fs': `${S.fs}px`, '--efs': `${S.efs || S.fs}px` }}>
           <defs>
             {LINK_TYPES.map((t) => (
               <marker key={t.id} id={`ah-${t.id}`} viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
@@ -159,10 +404,39 @@ export default function TimelineBar({ tracks, links, selected, onSelect, view, s
             ))}
           </defs>
           {lanes.map((l, li) => (
-            <rect key={l.id} x={0} y={l.top} width={width + LABEL_W} height={l.rows * l.rh + LANE_PAD * 2} className={`tl__lane ${li % 2 ? 'is-odd' : ''}`} />
+            <rect key={l.id} x={0} y={l.top} width={width + LABEL_W} height={l.rows * l.rh + S.pad * 2} className={`tl__lane ${li % 2 ? 'is-odd' : ''}`} />
           ))}
+          {evLane && <rect x={0} y={evLane.top} width={width + LABEL_W} height={evLane.h} className="tl__lane tl__lane--ev" />}
           <g transform={`translate(${LABEL_W},0)`}>
             {tk.map((t) => <line key={t} x1={xy(t)} x2={xy(t)} y1={0} y2={height} className="tl__grid" />)}
+            {curX !== null && <line x1={curX} x2={curX} y1={0} y2={height} className="tl__playline" />}
+
+            {/* compact: event rows above the kingdoms (one to three lines per type), each event a box starting at its year */}
+            {evLane && evLane.rows.map(({ T, sub, list: row }, ri) => {
+              const y = evLane.top + S.pad + ri * S.erow
+              return (
+                <g key={T.id + sub}>
+                  {sub === 0 && ri > 0 && <line x1={-LABEL_W} x2={width} y1={y - 1.5} y2={y - 1.5} className="tl__evsep" />}
+                  {row.map(({ it, px, bx }, i) => {
+                    const nx = row[i + 1]?.bx ?? Infinity
+                    const lead = bx - px
+                    const w = Math.max(5, Math.min(textW(it.title, S.efs) + S.efs + 6, 150, nx - bx - 2))
+                    const lbl = fit(it.title, w - S.efs - 9, S.efs)
+                    return (
+                      <g key={it.key} className={`tl__evbox ${itemOn(it) ? 'is-on' : ''} ${it.approx ? 'is-approx' : ''} ${it.link ? 'is-link' : ''}`} style={{ '--c': it.col }} transform={`translate(${bx},${y})`}
+                        onMouseEnter={(e) => showTip(e, { title: `${it.ic} ${it.title}`, sub: `${yearLbl(it.y, it.approx)} · ${it.kindLabel}`, text: it.text })}
+                        onMouseLeave={() => setTip(null)}
+                        onClick={click(() => openAt(itemSeq(it)))}>
+                        {lead > 1 && <path d={`M${-lead},${S.ebar} v2 H0`} className="tl__evlead" />}
+                        <rect width={w} height={S.ebar} rx={3} />
+                        {w >= 13 && <text x={S.efs * 0.6 + 1} y={S.ebar / 2 + S.efs * 0.34} className="tl__evboxicon">{it.ic}</text>}
+                        {lbl && <text x={S.efs + 4} y={S.ebar / 2 + S.efs * 0.36} className="tl__evboxlbl">{lbl}</text>}
+                      </g>
+                    )
+                  })}
+                </g>
+              )
+            })}
 
             {/* dynasty rows with their kings */}
             {lanes.map((l) => l.placed.map(({ t, u0, u1 }) => {
@@ -176,16 +450,24 @@ export default function TimelineBar({ tracks, links, selected, onSelect, view, s
               const bh = barH(t)
               const vis0 = Math.max(a, 0), vis1 = Math.min(a + w, width)
               const name = t.short || t.name
+              // two lines: name on top, kings in a strip below (each named). one line: kings fill the bar, the
+              // dynasty name comes first and each king is named after it where there is room
+              const two = S.two && !t.ext
+              const nameH = S.fs + 4
+              const kTop = two ? y + nameH : y
+              const kH = two ? bh - nameH - 1 : bh
+              const nameY = two ? y + nameH - 3.5 : y + bh / 2 + S.fs * 0.36
+              const kingY = kTop + kH / 2 + S.fs * 0.36
+              const shown = fit(name, vis1 - vis0 - 8, S.fs)
+              const showName = !!shown
+              const nameEnd = two ? -Infinity : vis0 + 5 + textW(shown, S.fs) + 2
               return (
-                <g key={t.id} className={`tl__track ${on ? 'is-on' : ''} ${dim ? 'is-dim' : ''} ${t.ext ? 'is-ext' : ''}`} style={{ '--c': t.color }}>
-                  <clipPath id={clipId}><rect x={a} y={y} width={w} height={bh} rx={5} /></clipPath>
-                  <rect x={a} y={y} width={w} height={bh} rx={5} className="tl__trackbg"
+                <g key={t.id} className={`tl__track ${on ? 'is-on' : ''} ${dim ? 'is-dim' : ''} ${t.ext ? 'is-ext' : ''} ${found?.id === t.id && !found.k ? 'is-found' : ''}`} style={{ '--c': t.color }}>
+                  <clipPath id={clipId}><rect x={a} y={y} width={w} height={bh} rx={full ? 5 : 3} /></clipPath>
+                  <rect x={a} y={y} width={w} height={bh} rx={full ? 5 : 3} className="tl__trackbg"
                     onClick={t.ext ? undefined : click(() => onSelect(t.entry, t.part || null))}
                     onMouseEnter={(e) => showTip(e, { title: t.name, sub: `${fmtYear(t.start)} – ${fmtYear(t.end)}${t.ext ? ' · outside India' : ''}` })}
                     onMouseLeave={() => setTip(null)} />
-                  <g clipPath={`url(#${clipId})`} pointerEvents="none">
-                    <text x={vis0 + 5} y={y + (t.ext ? 10.5 : 10)} className="tl__dyn">{vis1 - vis0 > 30 ? name : ''}</text>
-                  </g>
                   {(t.kings || []).map(([kn, ka, kb], ki) => {
                     const ka_ = xy(ka), kb_ = xy(Math.max(kb, ka + 0.5))
                     if (kb_ < -10 || ka_ > width + 10) return null
@@ -194,19 +476,27 @@ export default function TimelineBar({ tracks, links, selected, onSelect, view, s
                     const sx = Math.max(ka_, 0), ex = Math.min(ka_ + kw, width)
                     return (
                       <g key={ki} clipPath={`url(#${clipId})`}>
-                        <rect x={ka_} y={y + 13} width={kw} height={BAR_H - 14} className={`tl__king ${ki % 2 ? 'is-alt' : ''} ${kOn ? 'is-on' : ''}`}
+                        <rect x={ka_} y={kTop} width={kw} height={kH} className={`tl__king ${ki % 2 ? 'is-alt' : ''} ${kOn ? 'is-on' : ''} ${found?.id === t.id && found.k === kn ? 'is-found' : ''}`}
                           onClick={t.ext ? undefined : click(() => onSelect(t.entry, t.part || partAt(BY_ID[t.entry], (ka + kb) / 2) || null))}
                           onMouseEnter={(e) => showTip(e, { title: kn, sub: `${t.name} · ${fmtYear(ka)}${kb !== ka ? ` – ${fmtYear(kb)}` : ''}` })}
                           onMouseLeave={() => setTip(null)} />
-                        {ex - sx > textW(kn, 9.5) && <text x={sx + 4} y={y + 23.5} className="tl__kinglbl" pointerEvents="none">{kn}</text>}
+                        {(() => {
+                          // one-line bars: start after the dynasty name; the king's name is shortened to its strip
+                          const lx = Math.max(sx, nameEnd) + 4
+                          const kl = fit(kn, ex - lx - 3, S.fs)
+                          return kl && <text x={lx} y={kingY} className={`tl__kinglbl ${kOn ? 'is-on' : ''} ${two ? '' : 'is-inline'}`} pointerEvents="none">{kl}</text>
+                        })()}
                       </g>
                     )
                   })}
+                  <g clipPath={`url(#${clipId})`} pointerEvents="none">
+                    {showName && <text x={vis0 + 5} y={nameY} className="tl__dyn">{shown}</text>}
+                  </g>
                 </g>
               )
             }))}
 
-            {/* interaction arrows */}
+            {/* interaction arrows (detailed view only) */}
             {visLinks.map((l, i) => {
               const lx = xy(l.y)
               if (lx < -20 || lx > width + 20) return null
@@ -219,13 +509,14 @@ export default function TimelineBar({ tracks, links, selected, onSelect, view, s
                 ? `M${lx - 14},${y1} C${lx - 6},${y1 - 18} ${lx + 6},${y1 - 18} ${lx + 14},${y1}`
                 : `M${lx},${y1} C${lx + bow},${y1 + (y2 - y1) * 0.3} ${lx + bow},${y1 + (y2 - y1) * 0.7} ${lx},${y2}`
               const T = TYPE[l.type]
-              const rel = !selEntry || [l.from, l.to].some((id) => tracks.find((t) => t.id === id)?.entry === selEntry)
+              const playing = cur?.kind === 'link' && cur.link === l
+              const rel = playing || (!cur && (!selEntry || [l.from, l.to].some((id) => TRACK_BY_ID[id]?.entry === selEntry)))
               const mid = { x: lx + bow * 0.75, y: (y1 + y2) / 2 }
-              const target = tracks.find((t) => t.id === l.to)
-              const source = tracks.find((t) => t.id === l.from)
+              const target = TRACK_BY_ID[l.to]
+              const source = TRACK_BY_ID[l.from]
               const go = (target && !target.ext ? target : source)
               return (
-                <g key={i} className={`tl__link tl__link--${l.type} ${rel ? '' : 'is-faint'}`} style={{ '--c': T.color }}
+                <g key={i} className={`tl__link tl__link--${l.type} ${rel ? '' : 'is-faint'} ${playing ? 'is-play' : ''}`} style={{ '--c': T.color }}
                   onMouseEnter={(e) => showTip(e, { title: `${T.icon} ${T.label} · ${fmtYear(l.y)}`, sub: l.label, link: true })}
                   onMouseLeave={() => setTip(null)}
                   onClick={click(() => go && !go.ext && onSelect(go.entry, go.part || partAt(BY_ID[go.entry], l.y) || null))}>
@@ -239,13 +530,66 @@ export default function TimelineBar({ tracks, links, selected, onSelect, view, s
 
             {cursor !== null && <line x1={cursor} x2={cursor} y1={0} y2={height} className="tl__cursor" />}
           </g>
+          {evLane && (
+            <g transform={`translate(0,${evLane.top})`}>
+              <rect width={LABEL_W - 4} height={evLane.h} className="tl__lanelblbg" />
+              {evLane.rows.map(({ T, first }, ri) => first && (
+                <text key={T.id} x={10} y={S.pad + ri * S.erow + S.ebar / 2 + 3.5} className="tl__evrowlbl" style={{ fill: T.color }}>{T.icon} {T.short || T.label}</text>
+              ))}
+            </g>
+          )}
           {lanes.map((l) => (
             <g key={l.id} transform={`translate(0,${l.top})`}>
-              <rect width={LABEL_W - 4} height={l.rows * l.rh + LANE_PAD * 2} className="tl__lanelblbg" />
-              <text x={10} y={LANE_PAD + 15} className="tl__lanelbl">{l.label}</text>
+              <rect width={LABEL_W - 4} height={l.rows * l.rh + S.pad * 2} className="tl__lanelblbg" />
+              <text x={10} y={full ? S.pad + 15 : S.pad + l.rh / 2 + 2} className="tl__lanelbl">{l.label}</text>
             </g>
           ))}
         </svg>
+      </div>
+
+      {cur && (
+        <div className="tl__player" style={{ '--c': (ETYPE[cur.t] || TYPE[cur.t]).color }} onPointerDown={(e) => e.stopPropagation()}>
+          <div className="tl__ptop">
+            <span className="tl__ptype">{(ETYPE[cur.t] || TYPE[cur.t]).icon} {(ETYPE[cur.t] || TYPE[cur.t]).label}</span>
+            <span className="tl__pyear">{yearLbl(cur.y, cur.approx)}</span>
+            <span className="tl__pcount">{rowOnly
+              ? `${seq.slice(0, play + 1).filter((q) => rowOf(q) === rowOnly).length} / ${seq.filter((q) => rowOf(q) === rowOnly).length}`
+              : `${play + 1} / ${seq.length}`}</span>
+            <button className="tl__px" onClick={closePlayer} aria-label="Close the player">✕</button>
+          </div>
+          <div className="tl__prow" role="radiogroup" aria-label="Which events Next and Back go through">
+            <button role="radio" aria-checked={!!rowOnly} className={rowOnly ? 'is-on' : ''} onClick={() => setRowOnly(rowOf(cur))} title="Next and Back stay in this row (> and < keys)">Only {rowName(rowOf(cur))}</button>
+            <button role="radio" aria-checked={!rowOnly} className={!rowOnly ? 'is-on' : ''} onClick={() => setRowOnly(null)} title="Next and Back go through every event in order">All events</button>
+          </div>
+          <b className="tl__ptitle">{cur.title}</b>
+          {cur.text && <p className="tl__ptext">{cur.text}</p>}
+          {cur.kind === 'link' && cur.who.length > 0 && <p className="tl__ptext">{cur.who.join(' → ')}</p>}
+          <div className="tl__pctl">
+            <button onClick={() => step(-1)} disabled={stepFrom(play, -1, rowOnly) < 0} title={rowOnly ? 'Previous in this row (← or <)' : 'Previous event (←)'}>‹ Back</button>
+            <button className="tl__pplay" onClick={() => setAuto((a) => !a)} title="Play / pause (space)">{auto ? '❚❚ Pause' : '▶ Play'}</button>
+            <button onClick={() => step(1)} disabled={stepFrom(play, 1, rowOnly) < 0} title={rowOnly ? 'Next in this row (→ or >)' : 'Next event (→)'}>Next ›</button>
+            {cur.e && <button className="tl__popen" onClick={() => { closePlayer(); onOpenNotes(cur.e, cur.p || null, cur.kind === 'event' ? cur.title : cur.link.label, cur.kind === 'event' ? 'events' : 'links') }}>Open notes →</button>}
+          </div>
+          <div className="tl__pbar"><i style={{ width: `${((play + 1) / seq.length) * 100}%` }} /></div>
+        </div>
+      )}
+
+      <div className="tl__nav" onPointerDown={(e) => e.stopPropagation()}>
+        <div className="tl__navgrp" aria-label="Move through time">
+          <button onClick={() => panBy(-0.35)} title="Earlier (shift+scroll up)">◀</button>
+          <button onClick={() => panBy(0.35)} title="Later (shift+scroll down)">▶</button>
+        </div>
+        <div className="tl__navgrp" aria-label="Zoom">
+          <button onClick={() => zoomAt(1 / 1.6)} title="Zoom in (ctrl+scroll or pinch)">＋</button>
+          <button onClick={() => zoomAt(1.6)} title="Zoom out (ctrl+scroll or pinch)">－</button>
+        </div>
+        {(full || overflows) && (
+          <div className="tl__navgrp" aria-label="Move between regions">
+            <button onClick={() => scrollRows(-220)} title="Up (scroll)">▲</button>
+            <button onClick={() => scrollRows(220)} title="Down (scroll)">▼</button>
+          </div>
+        )}
+        <button className="tl__navfit" onClick={() => setView([0, 1])} title="Show all years">Fit all</button>
       </div>
 
       <div className="tl__now">
@@ -256,13 +600,16 @@ export default function TimelineBar({ tracks, links, selected, onSelect, view, s
               <span key={c.id}><i style={{ background: c.color }} />{c.dyn}{c.king ? `: ${c.king}` : ''}</span>
             ))}
           </>
-        ) : <span className="tl__hint">Hover the timeline to see who ruled at the same time · scroll to zoom · drag to pan · shift+scroll to move down · click a bar, king or arrow to open it</span>}
+        ) : <span className="tl__hint">{full
+          ? 'Hover to see who ruled at the same time · scroll up/down to move between regions · scroll sideways, shift+scroll or drag to move through time · ctrl+scroll or pinch to zoom · click a bar, king, arrow or event'
+          : 'Hover to see who ruled at the same time · scroll sideways, shift+scroll or drag to move through time · scroll up/down to move between rows · ctrl+scroll or pinch to zoom · click a bar, king or event'}</span>}
       </div>
 
       {tip && (
-        <div className={`tl__tip ${tip.content.link ? 'is-link' : ''}`} style={{ left: Math.min(tip.x + 14, width + LABEL_W - 300), top: tip.y + 18 }}>
+        <div className={`tl__tip ${tip.content.link ? 'is-link' : ''}`} style={{ left: Math.min(tip.x + 14, width + LABEL_W - 320), top: tip.y + 18 }}>
           <b>{tip.content.title}</b>
           <span>{tip.content.sub}</span>
+          {tip.content.text && <span className="tl__tiptext">{tip.content.text}</span>}
         </div>
       )}
     </div>

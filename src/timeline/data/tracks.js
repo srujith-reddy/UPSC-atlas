@@ -6,7 +6,7 @@
 export const LANE_OF = {
   harappan: 'nw', persogreek: 'nw', hunas: 'nw', arabs: 'nw', ghaznavid: 'nw', ghurid: 'nw', mongolthreat: 'nw',
   timur: 'nw', nadirshah: 'nw', abdaliinv: 'nw', europeans: 'abroad',
-  vedic: 'north', magadha: 'north', maurya: 'north', shunga: 'north', gupta: 'north', harsha: 'north', sultanate: 'north', mughal: 'north',
+  vedic: 'north', magadha: 'north', maurya: 'north', shunga: 'north', kanva: 'north', gupta: 'north', harsha: 'north', sultanate: 'north', mughal: 'north',
   kalinga: 'east',
   satavahana: 'deccan', vakataka: 'deccan', chalukya: 'deccan', maratha: 'deccan',
   sangam: 'south', pallava: 'south', chola: 'south', vijayanagara: 'south',
@@ -18,7 +18,8 @@ export const START_OF = { maratha: 1646 }
 export const KINGS = {
   magadha: [['Bimbisara', -544, -492], ['Ajatashatru', -492, -460], ['Udayin', -460, -444], ['Later Haryankas', -444, -413], ['Shishunaga', -413, -395], ['Kalashoka', -395, -367], ['Shishunaga line', -367, -345], ['Mahapadma Nanda', -345, -329], ['Dhana Nanda', -329, -321]],
   maurya: [['Chandragupta', -321, -297], ['Bindusara', -297, -273], ['(interregnum)', -273, -268], ['Ashoka', -268, -232], ['Dasharatha', -232, -224], ['Samprati', -224, -215], ['Later Mauryas', -215, -187], ['Brihadratha', -187, -185]],
-  shunga: [['Pushyamitra', -185, -149], ['Agnimitra', -149, -141], ['Vasujyeshtha · Vasumitra', -141, -124], ['Bhagabhadra', -110, -83], ['Devabhuti', -83, -73], ['Vasudeva Kanva', -73, -64], ['Bhumimitra', -64, -50], ['Narayana', -50, -38], ['Susharman', -38, -28]],
+  shunga: [['Pushyamitra', -185, -149], ['Agnimitra', -149, -141], ['Vasujyeshtha · Vasumitra', -141, -124], ['Bhagabhadra', -110, -83], ['Devabhuti', -83, -73]],
+  kanva: [['Vasudeva', -73, -64], ['Bhumimitra', -64, -50], ['Narayana', -50, -38], ['Susharman', -38, -28]],
   satavahana: [['Simuka', -60, -37], ['Satakarni I', -37, -10], ['Hala', 20, 25], ['Gautamiputra Satakarni', 106, 130], ['Vasishthiputra Pulumayi', 130, 158], ['Yajna Sri Satakarni', 165, 194], ['Later Satavahanas', 194, 225]],
   kalinga: [['Kharavela', -50, 10]],
   gupta: [['Sri Gupta · Ghatotkacha', 275, 319], ['Chandragupta I', 319, 335], ['Samudragupta', 335, 375], ['Ramagupta', 375, 376], ['Chandragupta II', 376, 415], ['Kumaragupta I', 415, 455], ['Skandagupta', 455, 467], ['Purugupta · Budhagupta', 467, 500], ['Narasimhagupta · Bhanugupta', 500, 540], ['Vishnugupta', 540, 550]],

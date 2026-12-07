@@ -3,15 +3,17 @@ import { useLocation, useNavigate } from 'react-router-dom'
 import { INDIA_LAYERS, WORLD_LAYERS } from './maps/config.js'
 
 // Command bar (Ctrl+Space)
-//   Pages:     /prelims /mains /essentials /pyq /india /world /home
+//   Pages:     /prelims /mains /essentials /pyq /india /world /timeline /home
 //   Layers:    /river-tr   /rivers+tr+br-ramsar   /np tr lakes   /national parks - ramsar sites
-//              /onlyriver  /only water   /all  /none  /reset
+//              /onlyriver  /only water   /all  /fill (every layer, boundaries and relief too)  /none  /reset
 //   Features:  /show Kaziranga   /hide ganga, yamuna
+//   Timer:     /timer (scroll the wheels to set the time, then Start)   /timer 25   /timer 1:30:00   /timer 10 start
 // Layer names are built from the map's layer list (config.js), so every layer and section works, including new ones.
 
 const NAV = {
   home: ['/', 'Home'], prelims: ['/prelims', 'Prelims'], mains: ['/mains', 'Mains'], essentials: ['/essentials', 'Essentials'],
   pyq: ['/prelims/pyq', 'Prelims PYQs'], india: ['/essentials/maps/india', 'India map'], world: ['/essentials/maps/world', 'World map'],
+  timeline: ['/essentials/timeline', 'History timeline (ancient & medieval)'],
 }
 
 const key = (s) => s.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]/g, '')
@@ -221,6 +223,19 @@ export function parseCommand(raw) {
   const body = s.slice(1).trim()
   if (!body) return { error: 'Type a command after “/”' }
   const lower = body.toLowerCase()
+  // "/timer", "/timer 25" (minutes), "/timer 1:30" (m:ss), "/timer 1:30:00" (h:mm:ss), "/timer 25 start"
+  const tm = lower.match(/^timer\b\s*(.*)$/)
+  if (tm) {
+    const parts = tm[1].split(/\s+/).filter(Boolean)
+    const go = parts.includes('start') || parts.includes('go')
+    const t = parts.find((p) => /^\d+(?::\d{1,2}){0,2}$/.test(p))
+    if (parts.some((p) => p !== t && !['start', 'go'].includes(p))) return { error: 'Timer: /timer, /timer 25 (minutes), /timer 1:30:00, or /timer 25 start' }
+    if (!t) return { timer: {}, text: 'Timer: scroll to set the time, then Start' }
+    const n = t.split(':').map(Number)
+    const seconds = n.length === 1 ? n[0] * 60 : n.length === 2 ? n[0] * 60 + n[1] : n[0] * 3600 + n[1] * 60 + n[2]
+    if (!seconds || seconds > 86399) return { error: 'Timer: choose between 1 second and 23:59:59' }
+    return { timer: { seconds, start: go }, text: `Timer ${t}${n.length === 1 ? ' min' : ''}${go ? ' started' : ''}` }
+  }
   // "/deselect gujarat", "/deselectgujarat", "/deselect up, tn", "/deselect" (all)
   const dm = lower.match(/^deselect\s*(.*)$/)
   if (dm) {
@@ -244,10 +259,10 @@ export function parseCommand(raw) {
     return { features: { action, names }, text: `${action === 'show' ? 'Show' : 'Hide'} ${names.join(', ')}` }
   }
   if (NAV[key(lower)]) return { nav: NAV[key(lower)][0], text: `Go to ${NAV[key(lower)][1]}` }
-  if (['all', 'none', 'reset', 'clean'].includes(key(lower))) {
+  if (['all', 'fill', 'none', 'reset', 'clean'].includes(key(lower))) {
     const m = key(lower)
     return { layers: { mode: m, on: [], off: [] },
-      text: { all: 'Show every layer', none: 'Hide every layer', reset: 'Default layers', clean: 'Clean map: every layer off (/reset brings them back)' }[m] }
+      text: { all: 'Show every layer', fill: 'Fill the map: every layer on, with boundaries, relief and hidden features', none: 'Hide every layer', reset: 'Default layers', clean: 'Clean map: every layer off (/reset brings them back)' }[m] }
   }
   const st = parseStates(lower)
   if (st) return st
@@ -257,7 +272,7 @@ export function parseCommand(raw) {
 
 const HINTS = [
   ['/prelims', 'Go to Prelims'], ['/mains', 'Go to Mains'], ['/essentials', 'Go to Essentials'],
-  ['/india', 'India map'], ['/world', 'World map'],
+  ['/india', 'India map'], ['/world', 'World map'], ['/timeline', 'History timeline (ancient & medieval)'], ['/fill', 'Map: switch on every layer'], ['/timer', 'Timer: scroll to set the time, then start (/timer 25 for 25 min)'],
   ['/river-tr', 'Show rivers, hide tiger reserves'], ['/rivers+tr+br-ramsar', '+ shows a layer, - hides it'],
   ['/onlyriver', 'Show only rivers'], ['/only water', 'Show only one section'],
   ['/show ', 'Show a feature and zoom to it: /show Kaziranga'], ['/hide ', 'Hide features: /hide ganga, yamuna'],
@@ -370,6 +385,7 @@ export default function CommandBar() {
     setOpen(false)
     setValue('/')
     if (r.nav) { navigate(r.nav); setMsg({ tone: 'ok', text: r.text }); return }
+    if (r.timer) { window.dispatchEvent(new CustomEvent('atlas:timer', { detail: r.timer })); setMsg({ tone: 'ok', text: r.text }); return }
     if (r.states) {
       if (pathname === '/essentials/maps/india' || pathname === '/essentials/maps') {
         window.dispatchEvent(new CustomEvent('atlas:states', { detail: r.states }))
