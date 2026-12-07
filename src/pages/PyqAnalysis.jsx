@@ -5,8 +5,8 @@ export default function PyqAnalysis({ questions, years, subjects, catalog, major
   const [expanded, setExpanded] = useState({})
   const counts = useMemo(() => {
     const result = new Map()
-    for (const { majorSubject, topicId, microTopicId, year } of questions) {
-      for (const id of [majorSubject, topicId, microTopicId]) {
+    for (const { majorSubject, topicId, year } of questions) {
+      for (const id of [majorSubject, topicId]) {
         if (!id) continue
         if (!result.has(id)) result.set(id, new Map())
         const row = result.get(id)
@@ -30,7 +30,7 @@ export default function PyqAnalysis({ questions, years, subjects, catalog, major
       <h2 id="pyq-analysis-title">Analysis</h2>
       <div className="pyq__analysis-panel">
         <div className="pyq__analysis-scroll" tabIndex={0} role="region" aria-label="Question counts by year">
-          <table aria-label="Subjects, topics, and sub-topics by year">
+          <table aria-label="Subjects and topics by year">
             <thead>
               <tr>
                 <th scope="col">Subject / topic</th>
@@ -58,14 +58,8 @@ export default function PyqAnalysis({ questions, years, subjects, catalog, major
                         selection={selection} questionUrl={questionUrl} />
                     </tr>
                     {isOpen && topics.map((topic) => (
-                      <Fragment key={topic.id}>
-                        <AnalysisRow label={topic.label} years={years} counts={counts.get(topic.id)}
-                          selection={{ ...selection, topic: topic.id }} questionUrl={questionUrl} />
-                        {topic.microTopics.filter((micro) => counts.has(micro.id)).map((micro) => (
-                          <AnalysisRow key={micro.id} label={micro.label} years={years} counts={counts.get(micro.id)}
-                            selection={{ ...selection, topic: topic.id, microTopic: micro.id }} questionUrl={questionUrl} subtopic />
-                        ))}
-                      </Fragment>
+                      <AnalysisRow key={topic.id} label={topic.label} years={years} counts={counts.get(topic.id)}
+                        selection={{ ...selection, topic: topic.id }} questionUrl={questionUrl} />
                     ))}
                   </Fragment>
                 )
@@ -78,9 +72,9 @@ export default function PyqAnalysis({ questions, years, subjects, catalog, major
   )
 }
 
-function AnalysisRow({ label, years, counts, selection, questionUrl, subtopic }) {
+function AnalysisRow({ label, years, counts, selection, questionUrl }) {
   return (
-    <tr className={subtopic ? 'pyq__analysis-micro' : 'pyq__analysis-topic'}>
+    <tr className="pyq__analysis-topic">
       <th scope="row"><Link to={questionUrl(selection)}>{label}</Link></th>
       <YearCounts years={years} counts={counts} label={label} selection={selection} questionUrl={questionUrl} />
     </tr>

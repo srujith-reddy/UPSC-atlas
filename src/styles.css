@@ -388,8 +388,6 @@ button { font: inherit; color: inherit; cursor: pointer; }
 }
 .pyq__analysis-subject button span { color: var(--accent-2); }
 .pyq__analysis-scroll .pyq__analysis-topic th { padding-left: 19px; }
-.pyq__analysis-scroll .pyq__analysis-micro th { padding-left: 32px; }
-.pyq__analysis-micro th { font-weight: 400; }
 .pyq__analysis-scroll th a { color: var(--text-2); }
 .pyq__analysis-scroll td a { display: block; padding: 3px; border-radius: 6px; color: var(--accent-2); font-family: var(--mono); }
 .pyq__analysis-scroll td a:hover { background: var(--surface-2); }
