@@ -352,13 +352,34 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .pyq__filter-head h2 { margin: 0; font-size: 15px; font-weight: 600; }
 .pyq__search input { padding-left: 12px; }
 .pyq__filter-group { min-width: 0; margin: 0; padding: 0; border: 0; }
-.pyq__filter-group legend { padding: 0; margin-bottom: 6px; color: var(--text-2); font-size: 13px; font-weight: 600; }
-.chips { display: flex; flex-wrap: wrap; gap: 6px; }
-.chip { border: 1px solid var(--line-2); background: var(--bg-2); color: var(--text-2); border-radius: 999px; padding: 5px 11px; font: 500 12.5px var(--mono); }
-.chip--year { min-width: 65px; min-height: 44px; padding: 8px 13px; border-radius: 10px; font-size: 15px; font-weight: 600; }
-.chip--subject { font-family: var(--sans); }
-.chip:hover { color: var(--text); border-color: #3a4658; }
-.chip[aria-pressed="true"] { background: rgba(16, 185, 129, 0.14); border-color: rgba(52, 211, 153, 0.5); color: #a7f3d0; }
+.pyq__filter-group legend { padding: 0; margin-bottom: 9px; color: var(--text); font-size: 13px; font-weight: 650; }
+.chips { gap: 8px; }
+.chips--years { display: grid; grid-template-columns: repeat(auto-fill, minmax(72px, 1fr)); }
+.chips--subjects { display: flex; flex-wrap: wrap; }
+.chip {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 44px; max-width: 100%; padding: 9px 13px; border-radius: 10px;
+  border: 1px solid #435166; background: #192330; color: #edf2fa;
+  box-shadow: inset 0 1px 0 #ffffff0d, 0 2px 3px #0003;
+  text-align: center; cursor: pointer;
+  transition: background-color 150ms, border-color 150ms, color 150ms;
+}
+.chip--year { font: 650 15px var(--mono); font-variant-numeric: tabular-nums; }
+.chip--subject { font: 600 13px/1.35 var(--sans); text-align: left; }
+.chip__marker {
+  display: grid; place-items: center; flex: 0 0 13px; height: 13px;
+  border: 1px solid #8191a6; border-radius: 4px;
+}
+.chip[aria-pressed="true"] .chip__marker { background: #6ee7b7; border-color: #6ee7b7; color: #0c251b; }
+.chip[aria-pressed="true"] .chip__marker::before {
+  content: ''; width: 6px; height: 3px; margin-top: -1px;
+  border: solid currentColor; border-width: 0 0 2px 2px; transform: rotate(-45deg);
+}
+.chip:hover { background: #25354a; border-color: #7e91a9; }
+.chip--year[aria-pressed="true"] { background: #6ee7b7; border-color: #a7f3d0; color: #0b291e; }
+.chip--subject[aria-pressed="true"] { background: #12392e; border-color: #6ee7b7; color: #d5fff0; }
+.chip:focus-visible { outline: 2px solid #a7f3d0; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { .chip { transition: none; } }
 .pyq__topic-filters { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 12px; }
 .pyq__topic-filters label { display: grid; gap: 6px; min-width: 0; color: var(--text-2); font-size: 13px; font-weight: 600; }
 .pyq__topic-filters select {

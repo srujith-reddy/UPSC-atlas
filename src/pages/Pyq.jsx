@@ -342,10 +342,13 @@ function FilterGroup({ label, values, selected, onToggle }) {
   return (
     <fieldset className="pyq__filter-group">
       <legend>{label}</legend>
-      <div className="chips">
+      <div className={`chips ${label === 'Year' ? 'chips--years' : 'chips--subjects'}`}>
         {values.map((value) => (
           <button key={value} className={`chip ${label === 'Year' ? 'chip--year' : 'chip--subject'}`}
-            aria-pressed={selected.includes(value)} onClick={() => onToggle(value)}>{value}</button>
+            aria-pressed={selected.includes(value)} onClick={() => onToggle(value)}>
+            {label === 'Subject' && <span className="chip__marker" aria-hidden="true" />}
+            {value}
+          </button>
         ))}
       </div>
     </fieldset>
