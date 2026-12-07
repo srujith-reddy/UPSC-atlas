@@ -5,6 +5,29 @@ const PAPERS = [
   { id: 'gs', label: 'General Studies', number: 'Paper I', file: '/data/pyq/gs.json' },
   { id: 'csat', label: 'CSAT', number: 'Paper II', file: '/data/pyq/csat.json' },
 ]
+// The filter groups are broader than the subjects stored in the tag catalog.
+const SUBJECT_GROUPS = {
+  gs: {
+    'History & Culture': ['Ancient History', 'Medieval History', 'Modern History', 'Art & Culture'],
+    'Polity & Governance': ['Polity', 'Governance'],
+    Geography: ['Geography'],
+    'Economy & Agriculture': ['Economics', 'Agriculture'],
+    Environment: ['Environment'],
+    'Science & Technology': ['Science & Tech'],
+    'International Relations': ['International Relations'],
+  },
+  csat: {
+    'Reading Comprehension': ['Comprehension'],
+    'Quantitative Aptitude & Data Interpretation': [
+      'Basic Numeracy', 'Arithmetic', 'Time and Distance & Time and Work',
+      'Geometry & Mensuration', 'Permutation, Combination & Probability', 'Data Interpretation',
+    ],
+    'Logical Reasoning & Mental Ability': [
+      'Logical Reasoning and Analytical Ability', 'General Mental Ability',
+      'Decision-Making and Problem-Solving',
+    ],
+  },
+}
 const STORE = 'pyq-progress-v1'
 const LETTERS = ['a', 'b', 'c', 'd']
 const NO_QUESTIONS = []
@@ -86,14 +109,19 @@ export default function Pyq() {
     })
   }, [paper, questions, tags])
   const allYears = useMemo(() => [...new Set(all.map((x) => x.year))].sort((a, b) => b - a), [all])
-  const allSubjects = useMemo(() => [...new Set(all.map((x) => x.subject).filter(Boolean))].sort(), [all])
+  const subjectGroups = SUBJECT_GROUPS[paper]
+  const allSubjects = useMemo(() => {
+    const available = new Set(all.map((x) => x.subject))
+    return Object.keys(subjectGroups).filter((group) => subjectGroups[group].some((subject) => available.has(subject)))
+  }, [all, subjectGroups])
 
   const list = useMemo(() => {
     const s = q.trim().toLowerCase()
+    const selectedSubjects = new Set(subjects.flatMap((group) => subjectGroups[group] ?? []))
     return all.filter((x) => (!years.length || years.includes(x.year)) &&
-      (!subjects.length || subjects.includes(x.subject)) &&
+      (!subjects.length || selectedSubjects.has(x.subject)) &&
       (!s || x.stem.toLowerCase().includes(s) || x.options.some((o) => o.toLowerCase().includes(s))))
-  }, [all, years, subjects, q])
+  }, [all, years, subjects, subjectGroups, q])
 
   useEffect(() => { setIdx(0); setLimit(40) }, [years, subjects, q, paper])
 
