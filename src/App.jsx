@@ -29,7 +29,7 @@ export default function App() {
     return () => { window.history.scrollRestoration = previous }
   }, [])
   const { user } = useAccount()
-  const fullBleed = pathname.startsWith('/essentials/maps') || pathname.startsWith('/essentials/timeline')
+  const fullBleed = pathname.startsWith('/essentials/maps') || pathname.startsWith('/essentials/timeline') || pathname.startsWith('/prelims/active-recall/')
   return (
     <div className={`app ${fullBleed ? 'app--full' : ''}`}>
       <header className="topbar">

@@ -1392,13 +1392,25 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
 .recall__score strong { color: var(--accent-2); }
 .recall__score span { color: var(--text-2); font-size: 12px; }
 
-.recall--subject { max-width: 1300px; }
+.recall--subject {
+  display: flex; flex-direction: column; flex: 1; min-height: 0;
+  max-width: 1360px; padding: 8px 20px 12px;
+}
+.recall__subject-header {
+  flex: none; display: flex; align-items: baseline; gap: 8px;
+  padding: 6px 0 10px; color: var(--text-2); font-size: 13px;
+}
+.recall__subject-header a:hover { color: var(--accent-2); }
+.recall__subject-header h1 { margin: 0; color: var(--text); font-size: 16px; font-weight: 650; }
 .recall__workspace {
   display: grid; grid-template-columns: minmax(230px, 300px) minmax(0, 1fr);
-  gap: 20px; align-items: start;
+  grid-template-rows: minmax(0, 1fr); flex: 1; min-height: 0; gap: 16px;
 }
+.recall__sidebar, .recall__questions {
+  min-height: 0; min-width: 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin;
+}
+.recall__questions { padding: 2px 8px 12px 2px; }
 .recall__sidebar {
-  position: sticky; top: 74px; max-height: calc(100dvh - 90px); overflow-y: auto;
   padding: 10px; border: 1px solid var(--line-2); border-radius: 12px;
   background: var(--bg-2); scrollbar-width: thin;
 }
@@ -1422,13 +1434,12 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
 .recall__mobile-tabs { display: none; }
 
 @media (max-width: 700px) {
-  .recall__workspace { display: block; }
+  .recall--subject { padding: 6px 12px 8px; }
+  .recall__workspace { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); gap: 8px; }
   .recall__mobile-tabs {
-    display: flex; position: sticky; top: 58px; z-index: 2; width: fit-content;
-    margin: 0 0 12px; background: var(--bg-2);
+    display: flex; width: fit-content; background: var(--bg-2);
   }
   .recall__mobile-tabs button { min-height: 40px; }
-  .recall__sidebar { position: static; max-height: none; }
   .recall__workspace--chapters .recall__questions,
   .recall__workspace--questions .recall__sidebar { display: none; }
 }

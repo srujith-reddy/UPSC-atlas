@@ -1,5 +1,7 @@
-import { useEffect, useId, useState } from 'react'
+import { useEffect, useId, useRef, useState } from 'react'
 import { Link, NavLink, useParams } from 'react-router-dom'
+
+import { useRouteScroll } from '../useRouteScroll.js'
 
 const BASE = '/prelims/active-recall'
 const SUBJECTS = [
@@ -39,12 +41,11 @@ export default function ActiveRecall() {
   )
 }
 
-function RecallHeader({ title, subject }) {
+function RecallHeader({ title }) {
   return (
     <header className="hero hero--sm">
       <nav className="eyebrow recall__crumbs" aria-label="Active Recall breadcrumbs">
         <Link to="/prelims">Prelims</Link>
-        {subject && <> / <Link to={BASE}>Active Recall</Link></>}
       </nav>
       <h1 className="display">{title}</h1>
     </header>
@@ -52,9 +53,7 @@ function RecallHeader({ title, subject }) {
 }
 
 function SubjectRecall({ subject }) {
-  const { chapter: chapterId, section: sectionId } = useParams()
   const [result, setResult] = useState(null)
-  const [showChapters, setShowChapters] = useState(!chapterId)
   useEffect(() => {
     if (!subject.file) return
     const controller = new AbortController()
@@ -67,66 +66,79 @@ function SubjectRecall({ subject }) {
     return () => controller.abort()
   }, [subject.file])
 
-  const chapter = result?.chapters?.find(({ id }) => id === chapterId)
+  return (
+    <div className="page recall recall--subject">
+      <header className="recall__subject-header">
+        <Link to={BASE}>Active Recall</Link>
+        <span aria-hidden="true">/</span>
+        <h1>{subject.title}</h1>
+      </header>
+      {!subject.file && <p className="empty">Chapters for {subject.title} are coming soon.</p>}
+      {subject.file && !result && <p role="status">Loading questions…</p>}
+      {result?.error && <p role="alert">Could not load questions. Reload to try again.</p>}
+      {result?.chapters && <RecallWorkspace subject={subject} chapters={result.chapters} />}
+    </div>
+  )
+}
+
+function RecallWorkspace({ subject, chapters }) {
+  const { chapter: chapterId, section: sectionId } = useParams()
+  const [showChapters, setShowChapters] = useState(!chapterId)
+  const questionsPane = useRef(null)
+  useRouteScroll('recall-questions', questionsPane)
+
+  const chapter = chapters.find(({ id }) => id === chapterId)
   const section = chapter?.sections.find(({ id }) => id === sectionId)
   const subjectPath = `${BASE}/${subject.id}`
   const chapterPath = `${subjectPath}/${chapter?.id}`
 
   return (
-    <div className="page recall recall--subject">
-      <RecallHeader title={subject.title} subject={subject} />
-      {!subject.file && <p className="empty">Chapters for {subject.title} are coming soon.</p>}
-      {subject.file && !result && <p role="status">Loading questions…</p>}
-      {result?.error && <p role="alert">Could not load questions. Reload to try again.</p>}
-      {result?.chapters && (
-        <div className={`recall__workspace ${showChapters ? 'recall__workspace--chapters' : 'recall__workspace--questions'}`}>
-          <div className="seg recall__mobile-tabs" role="group" aria-label="Active Recall view">
-            <button type="button" className={showChapters ? 'is-on' : ''} aria-pressed={showChapters}
-              onClick={() => setShowChapters(true)}>Chapters</button>
-            <button type="button" className={!showChapters ? 'is-on' : ''} aria-pressed={!showChapters}
-              onClick={() => setShowChapters(false)}>Questions</button>
+    <div className={`recall__workspace ${showChapters ? 'recall__workspace--chapters' : 'recall__workspace--questions'}`}>
+      <div className="seg recall__mobile-tabs" role="group" aria-label="Active Recall view">
+        <button type="button" className={showChapters ? 'is-on' : ''} aria-pressed={showChapters}
+          onClick={() => setShowChapters(true)}>Chapters</button>
+        <button type="button" className={!showChapters ? 'is-on' : ''} aria-pressed={!showChapters}
+          onClick={() => setShowChapters(false)}>Questions</button>
+      </div>
+      <nav className="recall__sidebar" aria-label="Chapters and sub-chapters" tabIndex={0}>
+        <h2>Chapters</h2>
+        {chapters.map((item) => {
+          const path = `${subjectPath}/${item.id}`
+          const expanded = item.id === chapterId
+          return (
+            <div key={item.id} className="recall__chapter">
+              <NavLink end to={path} className={`recall__chapter-link${expanded ? ' is-selected' : ''}`}
+                onClick={() => setShowChapters(false)}>
+                <span className="recall__chapter-num">{item.number}</span>
+                <span>{item.title}</span>
+              </NavLink>
+              {expanded && (
+                <ul className="recall__subchapters">
+                  {item.sections.map((sub) => (
+                    <li key={sub.id}>
+                      <NavLink end to={`${path}/${sub.id}`} onClick={() => setShowChapters(false)}>
+                        {sub.title}
+                      </NavLink>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </div>
+          )
+        })}
+      </nav>
+      <section ref={questionsPane} className="recall__questions" aria-label="Questions" tabIndex={0}>
+        <h2>{section?.title ?? chapter?.title ?? 'Questions'}</h2>
+        {!chapterId && <p className="empty">Select a chapter to see its questions.</p>}
+        {chapterId && (!chapter || (sectionId && !section)) &&
+          <p className="empty">Chapter or sub-chapter unavailable.</p>}
+        {chapter && (!sectionId || section) && (section ? [section] : chapter.sections).map((item) => (
+          <div key={`${chapterPath}/${item.id}`} className="recall__question-group">
+            {!section && <h3>{item.title}</h3>}
+            <RecallPractice storageKey={`${chapterPath}/${item.id}`} cards={item.cards} />
           </div>
-          <nav className="recall__sidebar" aria-label="Chapters and sub-chapters">
-            <h2>Chapters</h2>
-            {result.chapters.map((item) => {
-              const path = `${subjectPath}/${item.id}`
-              const expanded = item.id === chapterId
-              return (
-                <div key={item.id} className="recall__chapter">
-                  <NavLink end to={path} className={`recall__chapter-link${expanded ? ' is-selected' : ''}`}
-                    onClick={() => setShowChapters(false)}>
-                    <span className="recall__chapter-num">{item.number}</span>
-                    <span>{item.title}</span>
-                  </NavLink>
-                  {expanded && (
-                    <ul className="recall__subchapters">
-                      {item.sections.map((sub) => (
-                        <li key={sub.id}>
-                          <NavLink end to={`${path}/${sub.id}`} onClick={() => setShowChapters(false)}>
-                            {sub.title}
-                          </NavLink>
-                        </li>
-                      ))}
-                    </ul>
-                  )}
-                </div>
-              )
-            })}
-          </nav>
-          <section className="recall__questions" aria-label="Questions">
-            <h2>{section?.title ?? chapter?.title ?? 'Questions'}</h2>
-            {!chapterId && <p className="empty">Select a chapter to see its questions.</p>}
-            {chapterId && (!chapter || (sectionId && !section)) &&
-              <p className="empty">Chapter or sub-chapter unavailable.</p>}
-            {chapter && (!sectionId || section) && (section ? [section] : chapter.sections).map((item) => (
-              <div key={`${chapterPath}/${item.id}`} className="recall__question-group">
-                {!section && <h3>{item.title}</h3>}
-                <RecallPractice storageKey={`${chapterPath}/${item.id}`} cards={item.cards} />
-              </div>
-            ))}
-          </section>
-        </div>
-      )}
+        ))}
+      </section>
     </div>
   )
 }
