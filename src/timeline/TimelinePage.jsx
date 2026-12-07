@@ -426,8 +426,8 @@ export default function TimelinePage() {
       <header className="tp-bar">
         <button className="tp-bar__contents" onClick={() => setDrawer(true)}>☰ Contents</button>
         <div className="tp-seg" role="tablist">
-          <button role="tab" aria-selected={mode === 'study'} className={mode === 'study' ? 'is-on' : ''} onClick={() => go(selectedEntry?.id, part?.id, 'study')}>📖 Study</button>
           <button role="tab" aria-selected={mode === 'tl'} className={mode === 'tl' ? 'is-on' : ''} onClick={() => go(selectedEntry?.id, part?.id, 'tl')}>🕰 Timeline</button>
+          <button role="tab" aria-selected={mode === 'study'} className={mode === 'study' ? 'is-on' : ''} onClick={() => go(selectedEntry?.id, part?.id, 'study')}>📖 Study</button>
         </div>
         <button className="tp-bar__search" onClick={() => setFinder(true)} title="Search all of ancient and medieval history (Ctrl + /)" aria-label="Search">
           <SearchIcon /><span>Search</span><kbd>Ctrl /</kbd>

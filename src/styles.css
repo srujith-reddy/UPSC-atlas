@@ -973,6 +973,18 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
 
 /* timeline navigation pad */
 .tl__nav { position: absolute; right: 84px; bottom: 50px; z-index: 5; display: flex; align-items: center; gap: 6px; padding: 5px; background: rgba(12, 16, 22, 0.92); border: 1px solid var(--line-2); border-radius: 12px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45); backdrop-filter: blur(6px); }
+.tl__zoom-tip {
+  position: absolute; right: 12px; bottom: 104px; z-index: 6;
+  display: flex; align-items: center; gap: 10px; max-width: calc(100% - 24px);
+  padding: 6px 7px 6px 11px; border: 1px solid var(--line-2); border-radius: 9px;
+  background: var(--bg-2); color: var(--text); font: 500 12px/1.4 var(--sans);
+  box-shadow: 0 6px 18px #0005;
+}
+.tl__zoom-tip button {
+  flex: 0 0 28px; height: 28px; padding: 0; border: 0; border-radius: 5px;
+  background: transparent; color: var(--text-2); font-size: 17px; cursor: pointer;
+}
+.tl__zoom-tip button:hover { background: var(--surface); color: var(--text); }
 .tl__navgrp { display: flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
 .tl__navgrp button { width: 34px; height: 32px; display: grid; place-items: center; background: none; border: 0; color: var(--text-2); font-size: 13px; cursor: pointer; }
 .tl__navgrp button + button { border-left: 1px solid var(--line); }

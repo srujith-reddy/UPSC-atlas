@@ -50,6 +50,22 @@ function sequence(evOn, linkOn, links) {
   return [...a, ...b].sort((x, y) => x.y - y.y)
 }
 
+function ZoomTip() {
+  const [visible, setVisible] = useState(true)
+  useEffect(() => {
+    const timeout = setTimeout(() => setVisible(false), 7000)
+    return () => clearTimeout(timeout)
+  }, [])
+
+  if (!visible) return null
+  return (
+    <aside className="tl__zoom-tip" aria-label="Timeline zoom tip">
+      <span role="status">zoom as much as you want it , It works</span>
+      <button type="button" onClick={() => setVisible(false)} aria-label="Dismiss zoom tip">×</button>
+    </aside>
+  )
+}
+
 export default function TimelineBar({ tracks, links, selected, onSelect, onOpenNotes, mode, onModeChange, view, setView }) {
   const wrap = useRef(null)
   const body = useRef(null)
@@ -597,6 +613,8 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
         )}
         <button className="tl__navfit" onClick={() => setView([0, 1])} title="Show all years">Fit all</button>
       </div>
+
+      {!full && <ZoomTip />}
 
       <div className="tl__now">
         {cursorYear !== null && contemporaries.length > 0 ? (
