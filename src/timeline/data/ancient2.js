@@ -159,6 +159,19 @@ export const ANCIENT_2 = [
 
   // ------------------------------------------------------------------ KHARAVELA
   {
+    id: 'early-kalinga', name: 'Kalinga in the Nanda and Mauryan period', short: 'Early Kalinga',
+    era: 'ancient', lane: 'east', start: -345, end: -261, color: '#1585a6',
+    summary: 'This timeline span marks the Nanda and Mauryan encounters with Kalinga.',
+    dims: {
+      political: {
+        'Nanda and Mauryan encounters': [
+          'The later Hathigumpha inscription records a canal associated with a Nanda ruler.',
+          'Ashoka’s Major Rock Edict XIII records his conquest of Kalinga in his eighth regnal year and his remorse over its human cost.',
+        ],
+      },
+    },
+  },
+  {
     id: 'kalinga', name: 'Kalinga under the Chedis (Mahameghavahanas)', short: 'Kharavela', era: 'ancient', lane: 'south', start: -50, end: 10, color: '#0891b2',
     capital: 'Kalinganagari (near Bhubaneswar, Sisupalgarh)', founder: 'Mahameghavahana', ncert: ['t1c2'],
     summary: 'Kharavela’s Hathigumpha inscription is the main source: a Jain king who fought the Satavahanas, Magadha and the Tamil kingdoms.',

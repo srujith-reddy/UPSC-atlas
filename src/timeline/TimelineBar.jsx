@@ -5,8 +5,9 @@ import { EVENTS, EVENT_TYPES, LANES, LINK_TYPES, partAt, BY_ID, TRACK_BY_ID } fr
 
 const LABEL_W = 128
 const AXIS_H = 22
-// regions shown on the timeline (Outside India and Ages & movements are left out)
-const SHOWN = LANES.filter((l) => l.id !== 'abroad' && l.id !== 'culture')
+// Outside India is shown in Political view to give cross-border arrows a destination.
+const POLITICAL_LANES = LANES.filter((l) => l.id !== 'culture')
+const SHOWN = POLITICAL_LANES.filter((l) => l.id !== 'abroad')
 const TYPE = Object.fromEntries(LINK_TYPES.map((t) => [t.id, t]))
 const ETYPE = Object.fromEntries(EVENT_TYPES.map((t) => [t.id, t]))
 // sizes per view: the detailed view has room for king names and arrows; the compact one is fitted to the screen
@@ -104,7 +105,7 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
   // Compact: events and kingdoms share one chart. Only the event types and sub-rows that have something in the
   // years on screen get a row, so a zoomed-in view needs few rows and each row stays readable.
   const layout = useMemo(() => {
-    const packed = SHOWN.map((l) => ({ l, p: pack(tracks.filter((t) => t.lane === l.id)) }))
+    const packed = (full ? POLITICAL_LANES : SHOWN).map((l) => ({ l, p: pack(tracks.filter((t) => t.lane === l.id)) }))
     let S = FULL
     let lanesIn = packed.map(({ l, p }) => ({ l, rows: p.rows, placed: p.placed }))
     let evTypes = []
@@ -529,10 +530,11 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
               const mid = { x: lx + bow * 0.75, y: (y1 + y2) / 2 }
               const target = TRACK_BY_ID[l.to]
               const source = TRACK_BY_ID[l.from]
-              const go = (target && !target.ext ? target : source)
+              const go = target && !target.ext ? target : source
+              const endpoints = `${source.name} → ${target.name}`
               return (
                 <g key={i} className={`tl__link tl__link--${l.type} ${rel ? '' : 'is-faint'} ${playing ? 'is-play' : ''}`} style={{ '--c': T.color }}
-                  onMouseEnter={(e) => showTip(e, { title: `${T.icon} ${T.label} · ${fmtYear(l.y)}`, sub: l.label, link: true })}
+                  onMouseEnter={(e) => showTip(e, { title: `${T.icon} ${T.label} · ${fmtYear(l.y)}`, sub: `${endpoints} · ${l.label}`, link: true })}
                   onMouseLeave={() => setTip(null)}
                   onClick={click(() => go && !go.ext && onSelect(go.entry, go.part || partAt(BY_ID[go.entry], l.y) || null))}>
                   <path d={d} className="tl__linkhit" />
