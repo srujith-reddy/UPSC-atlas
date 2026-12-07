@@ -167,6 +167,9 @@ export default function Pyq() {
     setPaper(value)
   }
 
+  const visibleSources = Object.values(data[paper]?.meta?.paper_sources ?? {}).filter(
+    (source) => list.some((question) => question.year === source.year),
+  )
   const attempted = list.filter((x) => progress[x.id])
   const correct = attempted.filter((x) => x.answer && progress[x.id] === x.answer)
   const toggle = (arr, set, v) => set(arr.includes(v) ? arr.filter((x) => x !== v) : [...arr, v])
@@ -252,6 +255,14 @@ export default function Pyq() {
             </div>
           </div>
 
+          {visibleSources.map((source) => (
+            <p className="pyq__credit" key={source.year}>
+              <a href={source.paperUrl} target="_blank" rel="noreferrer">{source.year} Set {source.set} question paper</a>
+              {' · '}
+              <a href={source.answerKeyUrl} target="_blank" rel="noreferrer">Provisional answer key</a>
+            </p>
+          ))}
+
           {list.length === 0 ? <p className="empty">No questions match these filters.</p> : mode === 'list' ? (
             <div className="qlist">
               {list.slice(0, limit).map((x) => <QuestionCard key={x.id} q={x} passages={data[paper].passages} chosen={progress[x.id]} onAnswer={answer} />)}
@@ -297,6 +308,7 @@ function QuestionCard({ q, passages, chosen, onAnswer, big }) {
   useEffect(() => setReveal(false), [q.id])
   const done = !!chosen
   const show = reveal || done
+  const passageText = passages?.[q.passage]
   return (
     <article className={`qcard ${big ? 'qcard--big' : ''}`}>
       <header className="qcard__head">
@@ -306,15 +318,20 @@ function QuestionCard({ q, passages, chosen, onAnswer, big }) {
         {q.parentTopic && <span className="tag tag--muted">{q.parentTopic}</span>}
         {q.topic && <span className="tag tag--muted">{q.topic}</span>}
       </header>
-      {q.passage && passages?.[q.passage] && (
+      {(passageText || q.contextScans) && (
         <details className="passage" open={big}>
-          <summary>Passage</summary>
-          <p>{passages[q.passage]}</p>
+          <summary>{q.passage ? 'Passage' : 'Shared directions and answer choices'}</summary>
+          {q.contextScans ? (
+            <QuestionScans paths={q.contextScans} description={q.passage ? 'Reading passage' : 'Shared directions and answer choices'}
+              transcript={passageText} />
+          ) : <p>{passageText}</p>}
         </details>
       )}
-      <p className="qcard__stem">{q.stem}</p>
+      {q.scans ? (
+        <QuestionScans paths={q.scans} description={`${q.year} question ${q.num}`} transcript={q.stem} />
+      ) : <p className="qcard__stem">{q.stem}</p>}
       {q.img && <img className="qcard__img" src={`/data/pyq/${q.img}`} alt={`Figure for ${q.year} question ${q.num}`} loading="lazy" />}
-      <ol className="qcard__opts">
+      <ol className={q.scans ? "qcard__opts qcard__opts--letters" : "qcard__opts"}>
         {q.options.map((o, i) => {
           const L = LETTERS[i]
           const isAns = show && q.answer === L
@@ -322,8 +339,8 @@ function QuestionCard({ q, passages, chosen, onAnswer, big }) {
           return (
             <li key={L}>
               <button className={`opt ${chosen === L ? 'is-chosen' : ''} ${isAns ? 'is-correct' : ''} ${isWrong ? 'is-wrong' : ''}`}
-                onClick={() => onAnswer(q.id, L)}>
-                <span className="opt__l">{L}</span><span>{o}</span>
+                aria-label={o ? undefined : `Option ${L.toUpperCase()}`} onClick={() => onAnswer(q.id, L)}>
+                <span className="opt__l">{L}</span>{o && <span>{o}</span>}
               </button>
             </li>
           )
@@ -337,5 +354,17 @@ function QuestionCard({ q, passages, chosen, onAnswer, big }) {
         {q.answer_src === 'provisional' && show && <span className="qcard__src">Provisional</span>}
       </footer>
     </article>
+  )
+}
+
+
+function QuestionScans({ paths, description, transcript }) {
+  return (
+    <div className="qcard__scans">
+      {paths.map((path, index) => (
+        <img key={path} src={`/data/pyq/${path}`} loading="lazy"
+          alt={index === 0 && transcript ? transcript : `${description}, part ${index + 1}`} />
+      ))}
+    </div>
   )
 }

@@ -1,11 +1,12 @@
 """Build the site's PYQ files from upsckata.com's structured data, cross-checked against the user's compilation.
 
 Inputs : data/raw/upsckata/prelims.json, csat.json   (https://upsckata.com/data/...)
+         data/pyq/csat-2026.json (Set A scan and provisional key supplement)
          data/pyq/book_gs.json                        (scripts/pyq_parse_book.py; used for verification only)
 Outputs: public/data/pyq/gs.json, csat.json, img/*.webp, data/pyq/verification.json
 
 Answers in upsckata follow UPSC's official final keys (verified 100/100 against the official 2020 GS key);
-2026 GS answers are provisional because UPSC has not released its final key yet.
+The 2026 papers use provisional answer keys.
 """
 import collections, difflib, json, os, re, urllib.request
 
@@ -19,6 +20,26 @@ SOURCE = {"name": "upsckata.com", "url": "https://upsckata.com"}
 
 def norm(s):
     return re.sub(r"[^a-z0-9]", "", s.lower())
+
+
+def apply_csat_2026(data):
+    """Keep the verified Series A scan and provisional key paired on rebuild."""
+    path = os.path.join(ROOT, "data", "pyq", "csat-2026.json")
+    with open(path, encoding="utf8") as file:
+        supplement = json.load(file)
+    year = supplement["meta"]["year"]
+    questions = supplement["questions"]
+    if [q["num"] for q in questions] != list(range(1, 81)) or any(
+        q["year"] != year or q["set"] != supplement["meta"]["set"] or q["answer"] not in {"a", "b", "c", "d"}
+        or q["answer_src"] != "provisional"
+        for q in questions
+    ):
+        raise ValueError("Expected 80 Set A CSAT questions with provisional answers")
+    data["questions"] = questions + [question for question in data["questions"] if question["year"] != year]
+    data.setdefault("passages", {}).update(supplement["passages"])
+    for field in ("years", "provisional_years"):
+        data["meta"][field] = sorted({*data["meta"][field], year})
+    data["meta"].setdefault("paper_sources", {})[str(year)] = supplement["meta"]
 
 
 def build(kind):
@@ -57,6 +78,9 @@ def build(kind):
             "questions": out}
     if src.get("passages"):
         data["passages"] = src["passages"]
+    if kind == "csat":
+        apply_csat_2026(data)
+        out = data["questions"]
     os.makedirs(OUT, exist_ok=True)
     with open(os.path.join(OUT, f"{'gs' if kind == 'prelims' else 'csat'}.json"), "w", encoding="utf8") as f:
         json.dump(data, f, ensure_ascii=False, separators=(",", ":"))

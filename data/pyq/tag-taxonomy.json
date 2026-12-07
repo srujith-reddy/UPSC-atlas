@@ -2942,6 +2942,7 @@
               {
                 "id": "csat/geometry-mensuration/area-and-perimeter",
                 "label": "Area and perimeter",
+                "sourceTopic": "Area and perimeter",
                 "rules": [
                   {
                     "pattern": "\\b(?:perimeter|area)\\b",
@@ -2957,6 +2958,7 @@
               {
                 "id": "csat/geometry-mensuration/volume-and-surface-area",
                 "label": "Volume and surface area",
+                "sourceTopic": "Volume and surface area",
                 "rules": [
                   {
                     "pattern": "\\b(?:volume|surface area)\\b",
@@ -2979,6 +2981,7 @@
               {
                 "id": "csat/logical-reasoning-and-analytical-ability/circular-seating-arrangement",
                 "label": "Circular seating arrangement",
+                "sourceTopic": "Circular seating arrangement",
                 "rules": [
                   {
                     "pattern": "\\b(?:around a (?:round|circular) table|sit(?:ting)? in a circle)\\b",
@@ -3105,6 +3108,7 @@
               {
                 "id": "csat/time-and-distance-time-and-work/trains-and-crossing-times",
                 "label": "Trains and crossing times",
+                "sourceTopic": "Trains and crossing times",
                 "rules": [
                   {
                     "pattern": "\\btrains?\\b",
