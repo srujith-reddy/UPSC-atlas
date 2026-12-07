@@ -318,8 +318,10 @@ export default function TimelinePage() {
   const selectedEntry = BY_ID[params.get('e')]
   const entry = selectedEntry || BY_ID.maurya
   const part = entry.parts?.find((p) => p.id === params.get('p')) || null
-  const mode = params.get('v') === 'tl' ? 'tl' : 'study'
+  const openedFromTimeline = !params.toString()
+  const mode = openedFromTimeline || params.get('v') === 'tl' ? 'tl' : 'study'
   const [timelineMode, setTimelineMode] = useState(() => {
+    if (openedFromTimeline) return 'full'
     try { return localStorage.getItem('tl-mode') === 'compact' ? 'compact' : 'full' } catch { return 'full' }
   })
   const [politicalView, setPoliticalView] = useState(() => [yearToU(-700), yearToU(700)])
@@ -342,7 +344,7 @@ export default function TimelinePage() {
     const next = new URLSearchParams()
     if (e) next.set('e', e)
     if (p) next.set('p', p)
-    if (v === 'tl') next.set('v', 'tl')
+    if (v === 'tl' || !e) next.set('v', v)
     setParams(next)
   }
   const select = (e, p) => go(e, p)
