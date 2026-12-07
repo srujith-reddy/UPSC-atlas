@@ -39,14 +39,17 @@ const MAJOR_SUBJECTS = Object.fromEntries(Object.entries(SUBJECT_GROUPS).map(([p
   paper, new Map(Object.entries(groups).flatMap(([group, subjects]) => subjects.map((subject) => [subject, group]))),
 ]))
 const PYQ_PATH = '/prelims/pyq'
-const EXAMS = { cse: 'UPSC CSE', cds: 'CDS', capf: 'CAPF (AC)' }
-const SUPPLEMENTAL_EXAMS = ['cds', 'capf']
+const EXAMS = { cse: 'UPSC CSE', cds: 'CDS', capf: 'CAPF (AC)', nda: 'NDA & NA' }
+const SUPPLEMENTAL_EXAMS = ['cds', 'capf', 'nda']
+
+function availableExams(paper) {
+  return paper === 'gs' ? Object.keys(EXAMS) : ['cse', 'capf']
+}
 
 function parseSource(value, paper) {
   const requested = value === 'both' ? ['cse', 'cds'] : (value ?? 'cse').split(',')
   if (value === 'none') return value
-  return Object.keys(EXAMS).filter((exam) => requested.includes(exam) &&
-    (exam !== 'cds' || paper === 'gs')).join(',') || 'cse'
+  return availableExams(paper).filter((exam) => requested.includes(exam)).join(',') || 'cse'
 }
 
 function pyqParams(paper, { years = [], subjects = [], topic = '', microTopic = '', source = 'cse' } = {}) {
@@ -307,7 +310,7 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
             <h2 id="pyq-filter-title">Filter questions</h2>
             {hasSelection && <button className="link" onClick={() => setParams({ paper }, { replace: true })}>Clear filters</button>}
           </div>
-          <FilterGroup label="Exam" values={Object.keys(EXAMS).filter((exam) => exam !== 'cds' || paper === 'gs')}
+          <FilterGroup label="Exam" values={availableExams(paper)}
             labels={EXAMS} selected={selectedExams} onToggle={(exam) => {
               const next = toggle(selectedExams, exam)
               updateFilters({ source: next.length ? parseSource(next.join(','), paper) : 'none' })

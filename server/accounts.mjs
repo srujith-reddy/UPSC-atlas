@@ -269,7 +269,7 @@ export function accounts() {
 
   app.post('/api/progress/practice', (req, res) => {
     const { questionId, answer, reset } = req.body ?? {}
-    const validId = (id) => typeof id === 'string' && /^(?:(?:csat-)?\d{4}-[A-D]|cds-(?:gs|csat)-\d{4}-[12]|capf-(?:gs|csat)-\d{4})-\d{3}$/.test(id)
+    const validId = (id) => typeof id === 'string' && /^(?:(?:csat-)?\d{4}-[A-D]|cds-(?:gs|csat)-\d{4}-[12]|nda-gs-\d{4}-[12]|capf-(?:gs|csat)-\d{4})-\d{3}$/.test(id)
     const id = req.account.id
     if (Array.isArray(reset) && reset.length <= 3000 && reset.every(validId)) {
       const remove = db().prepare('DELETE FROM practice WHERE user_id = ? AND question_id = ?')

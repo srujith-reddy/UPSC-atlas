@@ -56,3 +56,11 @@ earlier General Knowledge selections from 2014–2024. Run
 Ability and Intelligence paper. General Studies questions go into GS and
 aptitude questions go into CSAT. Each question links to the official paper,
 uses a reviewed taxonomy micro-topic, and carries an editorial answer.
+
+## NDA & NA supplemental practice
+
+`public/data/pyq/nda.json` contains CSE-relevant General Knowledge questions
+from the General Ability Tests of both 2026 sessions. The questions retain
+their original Series A numbers and link to their source papers. Session I
+answers were checked against the [UPSC final answer key](https://www.upsc.gov.in/uploads/2026/12/AnsKey-NDANAExam-I-2026-GeneralAbilityTest-021226-1.pdf).
+Session II answers are editorial.
