@@ -52,13 +52,14 @@ function parseSource(value, paper) {
   return availableExams(paper).filter((exam) => requested.includes(exam)).join(',') || 'cse'
 }
 
-function pyqParams(paper, { years = [], subjects = [], topic = '', microTopic = '', source = 'cse' } = {}) {
+function pyqParams(paper, { years = [], subjects = [], topic = '', microTopic = '', source = 'cse', query = '' } = {}) {
   const params = new URLSearchParams({ paper })
   for (const year of years) params.append('year', year)
   for (const subject of subjects) params.append('subject', subject)
   if (source !== 'cse') params.set('source', source)
   if (topic) params.set('topic', topic)
   if (microTopic) params.set('micro', microTopic)
+  if (query) params.set('q', query)
   return params
 }
 
@@ -117,13 +118,13 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
     )))].filter((subject) => Object.hasOwn(SUBJECT_GROUPS[paper], subject)),
     topic: params.get('topic') ?? '',
     microTopic: params.get('micro') ?? '',
+    query: params.get('q') ?? '',
   }), [paper, params])
-  const { years, subjects, topic, microTopic, source } = filters
+  const { years, subjects, topic, microTopic, source, query } = filters
   const [data, setData] = useState({})
   const [supplemental, setSupplemental] = useState({})
   const [tags, setTags] = useState(null)
   const [tagLoadFailed, setTagLoadFailed] = useState(false)
-  const [q, setQ] = useState('')
   const [mode, setMode] = useState('list')
   const [idx, setIdx] = useState(0)
   const [limit, setLimit] = useState(40)
@@ -214,25 +215,21 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
     return selectedTopic?.microTopics.filter((item) => availableIds.has(item.id)) ?? []
   }, [all, topic, topicGroups])
 
-  const hasSelection = Boolean(years.length || subjects.length || topic || microTopic || source !== 'cse')
+  const keyword = query.trim().toLowerCase()
+  const hasSelection = Boolean(years.length || subjects.length || topic || microTopic || keyword || source !== 'cse')
   const filteredQuestions = useMemo(() => {
     if (!hasSelection) return NO_QUESTIONS
     return questionsInYears.filter((x) => (!subjects.length || subjects.includes(x.majorSubject)) &&
-      (!topic || x.topicId === topic) && (!microTopic || x.microTopicId === microTopic))
-  }, [questionsInYears, hasSelection, subjects, topic, microTopic])
+      (!topic || x.topicId === topic) && (!microTopic || x.microTopicId === microTopic) &&
+      (!keyword || x.stem.toLowerCase().includes(keyword) ||
+        x.options.some((option) => option.toLowerCase().includes(keyword)) ||
+        x.table?.rows.some((row) => row.some((cell) => cell.toLowerCase().includes(keyword)))))
+  }, [questionsInYears, hasSelection, subjects, topic, microTopic, keyword])
 
-  const list = useMemo(() => {
-    if (!showQuestions) return NO_QUESTIONS
-    const s = q.trim().toLowerCase()
-    if (!s) return filteredQuestions
-    return filteredQuestions.filter((x) => x.stem.toLowerCase().includes(s) ||
-      x.options.some((o) => o.toLowerCase().includes(s)) ||
-      x.table?.rows.some((row) => row.some((cell) => cell.toLowerCase().includes(s))))
-  }, [filteredQuestions, showQuestions, q])
+  const list = showQuestions ? filteredQuestions : NO_QUESTIONS
 
-  useEffect(() => { setIdx(0); setLimit(40) }, [filters, q, paper])
+  useEffect(() => { setIdx(0); setLimit(40) }, [filters, paper])
   useEffect(() => {
-    setQ('')
     if (showQuestions || takeTest) window.scrollTo(0, 0)
   }, [showQuestions, takeTest])
 
@@ -310,6 +307,7 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
             <h2 id="pyq-filter-title">Filter questions</h2>
             {hasSelection && <button className="link" onClick={() => setParams({ paper }, { replace: true })}>Clear filters</button>}
           </div>
+          <QuestionSearch value={query} onChange={(value) => updateFilters({ query: value })} />
           <FilterGroup label="Exam" values={availableExams(paper)}
             labels={EXAMS} selected={selectedExams} onToggle={(exam) => {
               const next = toggle(selectedExams, exam)
@@ -385,15 +383,9 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
               onAnswer={choose} big testMode={finished ? 'review' : 'active'} />
           )} />
       )}
-      {showQuestions && data[paper] && !hasSelection && (
-        <p className="empty"><Link to={pyqUrl(paper)}>Choose a year, subject, or topic to browse questions.</Link></p>
-      )}
-      {showQuestions && data[paper] && hasSelection && (
+      {showQuestions && data[paper] && (
         <section className="pyq__question-section" aria-label="Questions">
-          <div className="search pyq__search">
-            <input type="search" aria-label="Search questions" value={q} onChange={(e) => setQ(e.target.value)}
-              placeholder="Search the selected questions…" />
-          </div>
+          <QuestionSearch value={query} onChange={(value) => updateFilters({ query: value })} />
           {progressError && <p role="alert">{progressError}</p>}
           <div className="pyq__results">
             <div className="pyq__stats">
@@ -418,7 +410,8 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
             </p>
           ))}
 
-          {list.length === 0 ? <p className="empty">No questions match these filters.</p> : mode === 'list' ? (
+          {!hasSelection ? <p className="empty"><Link to={pyqUrl(paper)}>Choose a year, subject, or topic</Link> or search by keyword.</p>
+            : list.length === 0 ? <p className="empty">No questions match these filters.</p> : mode === 'list' ? (
             <div className="qlist">
               {list.slice(0, limit).map((x) => <QuestionCard key={x.id} q={x} passages={data[paper].passages} chosen={progress[x.id]} onAnswer={answer} />)}
               {list.length > limit && (
@@ -438,6 +431,15 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
           )}
         </section>
       )}
+    </div>
+  )
+}
+
+function QuestionSearch({ value, onChange }) {
+  return (
+    <div className="search pyq__search">
+      <input type="search" aria-label="Search questions" value={value}
+        onChange={(event) => onChange(event.target.value)} placeholder="Search questions by keyword…" />
     </div>
   )
 }
