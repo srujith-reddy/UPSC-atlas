@@ -17,6 +17,7 @@ export default function Account() {
 function AccountForm() {
   const { authenticate } = useAccount()
   const [action, setAction] = useState('signin')
+  const [verification, setVerification] = useState(null)
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState('')
   const signingUp = action === 'signup'
@@ -27,12 +28,17 @@ function AccountForm() {
     setBusy(true)
     setError('')
     try {
-      await authenticate(action, { email: form.get('email'), password: form.get('password') })
+      const result = await authenticate(action, Object.fromEntries(form))
+      if (result.verification) setVerification(result.verification)
     } catch (failure) {
       setError(failure.message)
     } finally {
       setBusy(false)
     }
+  }
+
+  if (verification) {
+    return <VerifyEmail verification={verification} onBack={() => { setError(''); setVerification(null) }} />
   }
 
   return (
@@ -47,6 +53,7 @@ function AccountForm() {
         ))}
       </div>
       <form className="account__form" key={action} onSubmit={submit}>
+        {signingUp && <ProfileFields />}
         <label>Email<input name="email" autoComplete="email" type="email" required maxLength={254} /></label>
         <label>
           Password
@@ -60,6 +67,61 @@ function AccountForm() {
         </button>
       </form>
       <Link className="account__guest" to="/">Continue as guest</Link>
+    </section>
+  )
+}
+
+function ProfileFields() {
+  return (
+    <>
+      <label>Name<input name="name" autoComplete="name" required maxLength={100} /></label>
+      <label>UPSC attempts (optional)<input name="upscAttempts" type="number" min={0} max={99} step={1} /></label>
+      <label>Optional subject (optional)<input name="optionalSubject" maxLength={100} /></label>
+    </>
+  )
+}
+
+function VerifyEmail({ verification, onBack }) {
+  const { authenticate } = useAccount()
+  const [busy, setBusy] = useState(false)
+  const [error, setError] = useState('')
+  const [message, setMessage] = useState('')
+
+  async function request(action, body) {
+    setBusy(true)
+    setError('')
+    setMessage('')
+    try {
+      await authenticate(action, { ...body, challenge: verification.challenge })
+      if (action === 'resend') setMessage('A new code was sent.')
+    } catch (failure) {
+      setError(failure.message)
+    } finally {
+      setBusy(false)
+    }
+  }
+
+  return (
+    <section className="account__panel" aria-labelledby="verify-email-title">
+      <h2 id="verify-email-title">Verify your email</h2>
+      <p>Enter the six-digit code sent to <strong>{verification.email}</strong>. It expires in 10 minutes.</p>
+      <form className="account__form" onSubmit={(event) => {
+        event.preventDefault()
+        request('verify', Object.fromEntries(new FormData(event.currentTarget)))
+      }}>
+        <label>
+          Verification code
+          <input name="code" inputMode="numeric" autoComplete="one-time-code" pattern="[0-9]{6}" maxLength={6} required />
+        </label>
+        {verification.needsProfile && <ProfileFields />}
+        {error && <p role="alert">{error}</p>}
+        {message && <p role="status">{message}</p>}
+        <button className="btn btn--primary" disabled={busy}>{busy ? 'Please wait…' : 'Verify email'}</button>
+      </form>
+      <div className="account__verify-actions">
+        <button className="btn" type="button" disabled={busy} onClick={() => request('resend')}>Resend code</button>
+        <button className="btn" type="button" disabled={busy} onClick={onBack}>Back</button>
+      </div>
     </section>
   )
 }
@@ -93,10 +155,17 @@ function Progress() {
 
   return (
     <div className="account__progress">
-      <div className="account__identity"><span>{user.email}</span>
+      <div className="account__identity"><div><strong>{user.name}</strong><div>{user.email} · Verified</div></div>
         <button className="btn" disabled={busy} onClick={logout}>Sign out</button>
       </div>
       {error && <p role="alert">{error}</p>}
+      {(user.upscAttempts !== null || user.optionalSubject) && (
+        <section className="account__panel">
+          <h2>Profile</h2>
+          {user.upscAttempts !== null && <p>UPSC attempts: {user.upscAttempts}</p>}
+          {user.optionalSubject && <p>Optional subject: {user.optionalSubject}</p>}
+        </section>
+      )}
       <section className="account__panel">
         <h2>PYQ practice</h2>
         <p><strong>{answered}</strong> {answered === 1 ? 'question' : 'questions'} answered</p>

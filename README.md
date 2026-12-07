@@ -82,6 +82,22 @@ A static-only deployment supports guest browsing.
 
 Set `PREPVERSE_DB` to a SQLite path on a persistent volume in production.
 The local default is `.prepverse/accounts.sqlite`. Serve the app over HTTPS
-and set `PREPVERSE_SECURE_COOKIES=1` for an HTTPS deployment. The service uses
-email and password for authentication. Email verification and password
-recovery are outside this version.
+and set `PREPVERSE_SECURE_COOKIES=1` for an HTTPS deployment.
+
+Set `PREPVERSE_SMTP_URL` to the SMTP connection string from your email
+provider and `PREPVERSE_SMTP_FROM` to a sender address verified by that
+provider. For example, the connection string format for implicit TLS is
+`smtps://USERNAME:PASSWORD@SMTP_HOST:465`. For STARTTLS on port 587, use
+`smtp://USERNAME:PASSWORD@SMTP_HOST:587?requireTLS=true`. URL-encode special
+characters in the credentials. Store these values in the host's server
+secrets and restart the service.
+
+Sign-up requires a name and email verification. The app sends a six-digit
+code that expires after 10 minutes. Existing accounts verify their email
+and add a name on their next sign-in. UPSC attempts and optional subject
+are optional profile fields. Password recovery is outside this version.
+
+Run `npm run accounts:list` from the server's project directory to see
+registered emails, names, UPSC attempts, optional subjects, and verification
+status. Use the same `PREPVERSE_DB` setting as the running app. The list is
+available to operators with server access.

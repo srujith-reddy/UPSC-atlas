@@ -38,7 +38,8 @@ export function AccountProvider({ children }) {
 
   async function authenticate(action, credentials) {
     const result = await accountRequest(`auth/${action}`, { body: credentials })
-    setSession(result)
+    if (result.user) setSession(result)
+    return result
   }
 
   async function signOut() {
