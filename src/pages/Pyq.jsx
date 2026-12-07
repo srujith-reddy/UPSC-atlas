@@ -492,7 +492,7 @@ function QuestionCard({ q, passages, chosen, onAnswer, big, testMode }) {
     <article className={`qcard ${big ? 'qcard--big' : ''} ${testMode === 'active' ? 'qcard--test' : ''}`}>
       <header className="qcard__head">
         <span className="qcard__num">Q{q.num}</span>
-        <span className="tag">{q.year}</span>
+        <span className="tag tag--year">{q.year}</span>
         {q.exam && (testMode === 'active'
           ? <span className="tag">{examLabel}</span>
           : <a className="tag" href={q.paperUrl} target="_blank" rel="noreferrer" title={`Open original ${examLabel} paper`}>{examLabel}</a>)}
