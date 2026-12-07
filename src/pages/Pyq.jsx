@@ -7,6 +7,25 @@ const PAPERS = [
 ]
 const STORE = 'pyq-progress-v1'
 const LETTERS = ['a', 'b', 'c', 'd']
+const NO_QUESTIONS = []
+
+async function loadTagData() {
+  const [catalog, index] = await Promise.all(['tags', 'question-tags'].map(async (file) => {
+    const response = await fetch(`/data/pyq/${file}.json`)
+    if (!response.ok) throw new Error(`Could not load PYQ ${file}`)
+    return response.json()
+  }))
+  if (catalog.version !== index.version) throw new Error('PYQ tag versions do not match')
+
+  const labels = new Map()
+  for (const subjects of Object.values(catalog.papers)) {
+    for (const subject of subjects) {
+      labels.set(subject.id, subject.label)
+      for (const topic of subject.topics) labels.set(topic.id, topic.label)
+    }
+  }
+  return { labels, assignments: index.papers }
+}
 
 function loadProgress() {
   try { return JSON.parse(localStorage.getItem(STORE)) || {} } catch { return {} }
@@ -23,6 +42,7 @@ const ANSWER_SRC = {
 export default function Pyq() {
   const [paper, setPaper] = useState('gs')
   const [data, setData] = useState({})
+  const [tags, setTags] = useState(null)
   const [years, setYears] = useState([])
   const [subjects, setSubjects] = useState([])
   const [q, setQ] = useState('')
@@ -40,10 +60,31 @@ export default function Pyq() {
       .catch(() => setData((d) => ({ ...d, [paper]: { questions: [], meta: {} } })))
   }, [paper, data])
 
+  useEffect(() => {
+    let active = true
+    loadTagData().then((result) => {
+      if (active) setTags(result)
+    }).catch(() => { /* older deployments can still show imported labels */ })
+    return () => { active = false }
+  }, [])
+
   useEffect(() => { setYears([]); setSubjects([]); setIdx(0) }, [paper])
   useEffect(() => saveProgress(progress), [progress])
 
-  const all = data[paper]?.questions || []
+  const questions = data[paper]?.questions || NO_QUESTIONS
+  const all = useMemo(() => {
+    const assignments = tags?.assignments[paper]
+    if (!assignments) return questions
+    return questions.map((question) => {
+      const assignment = assignments[question.id]
+      if (!assignment) return question
+      return {
+        ...question,
+        subject: tags.labels.get(assignment.subjectId) ?? question.subject,
+        topic: tags.labels.get(assignment.topicId) ?? question.topic,
+      }
+    })
+  }, [paper, questions, tags])
   const allYears = useMemo(() => [...new Set(all.map((x) => x.year))].sort((a, b) => b - a), [all])
   const allSubjects = useMemo(() => [...new Set(all.map((x) => x.subject).filter(Boolean))].sort(), [all])
 

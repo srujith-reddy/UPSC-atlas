@@ -1,0 +1,101 @@
+"""Build the public subject/topic catalog and question tag index.
+
+Edit data/pyq/tag-taxonomy.json to add stable IDs, stem rules, or reviewed
+question overrides. Run python scripts/pyq_tags.py after importing papers.
+"""
+import json
+import re
+from collections import Counter
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+TAXONOMY = ROOT / "data/pyq/tag-taxonomy.json"
+PUBLIC = ROOT / "public/data/pyq"
+
+
+def read_json(path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def write_json(path, data, *, indent=2):
+    path.write_text(json.dumps(data, ensure_ascii=False, indent=indent) + "\n", encoding="utf-8")
+
+
+def build_tags():
+    taxonomy = read_json(TAXONOMY)
+    overrides = taxonomy.get("overrides", {})
+    used_overrides = set()
+    catalog = {}
+    assignments = {}
+    for paper, subjects in taxonomy["papers"].items():
+        catalog[paper] = []
+        assignments[paper] = {}
+        tags = set()
+        subject_ids = {}
+        source_tags = {}
+        rules = []
+        for subject in subjects:
+            label = subject["label"]
+            subject_id = subject["id"]
+            if label in subject_ids or subject_id in subject_ids.values():
+                raise ValueError(f"Duplicate subject in {paper}: {label}")
+            subject_ids[label] = subject_id
+            public_topics = []
+            for topic in subject["topics"]:
+                tag = topic["id"]
+                if tag in tags or not tag.startswith(subject_id + "/"):
+                    raise ValueError(f"Duplicate or misplaced topic ID: {tag}")
+                tags.add(tag)
+                public_topics.append({"id": tag, "label": topic["label"]})
+                if "sourceTopic" in topic:
+                    key = (label, topic["sourceTopic"])
+                    if key in source_tags:
+                        raise ValueError(f"Duplicate source mapping: {paper}/{key}")
+                    source_tags[key] = tag
+                for rule in topic.get("rules", []):
+                    rules.append((tag, label, rule.get("sourceTopic"),
+                                  re.compile(rule["pattern"], re.IGNORECASE | re.DOTALL)))
+            catalog[paper].append({"id": subject_id, "label": label, "topics": public_topics})
+
+        counts = Counter()
+        for question in read_json(PUBLIC / f"{paper}.json")["questions"]:
+            qid = question["id"]
+            if qid in assignments[paper]:
+                raise ValueError(f"Duplicate question ID in {paper}: {qid}")
+            key = f"{paper}/{qid}"
+            subject, topic = question.get("subject"), question.get("topic")
+            is_passage = paper == "csat" and bool(question.get("passage"))
+            matches = {
+                tag for tag, target, scope, pattern in rules
+                if (paper != "csat" or (target == "Comprehension") == is_passage)
+                and (scope is None or (subject, topic) == (target, scope))
+                and pattern.search(question["stem"])
+            }
+            if key in overrides:
+                tag, method = overrides[key], "reviewed"
+                if tag not in tags:
+                    raise ValueError(f"Unknown tag for override {key}: {tag}")
+                used_overrides.add(key)
+            elif len(matches) == 1:
+                tag, method = next(iter(matches)), "rule"
+            else:
+                tag = source_tags.get((subject, topic))
+                method = "source" if tag and not matches else "review-needed"
+
+            if tag:
+                subject_id = tag.rsplit("/", 1)[0]
+            else:
+                subject_id = subject_ids.get(subject)
+                method = "review-needed"
+            assignments[paper][qid] = {"subjectId": subject_id, "topicId": tag, "method": method}
+            counts[method] += 1
+        print(f"{paper}: {len(assignments[paper])} questions, {len(tags)} topics, {dict(counts)}")
+
+    if unused := set(overrides) - used_overrides:
+        raise ValueError(f"Overrides refer to missing questions: {sorted(unused)}")
+    write_json(PUBLIC / "tags.json", {"version": taxonomy["version"], "papers": catalog})
+    write_json(PUBLIC / "question-tags.json", {"version": taxonomy["version"], "papers": assignments}, indent=None)
+
+
+if __name__ == "__main__":
+    build_tags()

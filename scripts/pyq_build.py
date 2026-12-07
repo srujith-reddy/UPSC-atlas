@@ -9,6 +9,8 @@ Answers in upsckata follow UPSC's official final keys (verified 100/100 against 
 """
 import collections, difflib, json, os, re, urllib.request
 
+from pyq_tags import build_tags
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = os.path.join(ROOT, "data", "raw", "upsckata")
 OUT = os.path.join(ROOT, "public", "data", "pyq")
@@ -100,3 +102,4 @@ if __name__ == "__main__":
     gs = build("prelims")
     build("csat")
     verify(gs)
+    build_tags()
