@@ -307,7 +307,10 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
             <h2 id="pyq-filter-title">Filter questions</h2>
             {hasSelection && <button className="link" onClick={() => setParams({ paper }, { replace: true })}>Clear filters</button>}
           </div>
-          <QuestionSearch value={query} onChange={(value) => updateFilters({ query: value })} />
+          <div className="pyq__filter-search">
+            <QuestionSearch value={query} onChange={(value) => updateFilters({ query: value })}
+              found={keyword && countReady ? questionCount > 0 : undefined} />
+          </div>
           <FilterGroup label="Exam" values={availableExams(paper)}
             labels={EXAMS} selected={selectedExams} onToggle={(exam) => {
               const next = toggle(selectedExams, exam)
@@ -435,11 +438,14 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
   )
 }
 
-function QuestionSearch({ value, onChange }) {
+function QuestionSearch({ value, onChange, found }) {
   return (
-    <div className="search pyq__search">
+    <div className={`search pyq__search${found === undefined ? '' : ' pyq__search--has-status'}`}>
       <input type="search" aria-label="Search questions" value={value}
         onChange={(event) => onChange(event.target.value)} placeholder="Search questions by keyword…" />
+      <span role="status" className={`pyq__search-status ${found ? 'is-found' : 'is-missing'}`}>
+        {found === undefined ? '' : found ? 'Found' : 'Not found'}
+      </span>
     </div>
   )
 }

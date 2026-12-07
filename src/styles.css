@@ -389,6 +389,15 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .pyq__filter-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
 .pyq__filter-head h2 { margin: 0; font-size: 15px; font-weight: 600; }
 .pyq__search input { padding-left: 12px; }
+.pyq__filter-search { width: min(100%, 320px); margin-inline-start: auto; }
+.pyq__search--has-status input { padding-inline-end: 92px; }
+.pyq__search-status {
+  position: absolute; inset-inline-end: 8px; pointer-events: none;
+  border-radius: 5px; padding: 3px 7px; font-size: 11px; font-weight: 650; white-space: nowrap;
+}
+.pyq__search-status:empty { padding: 0; }
+.pyq__search-status.is-found { color: #86efac; background: #14532d66; }
+.pyq__search-status.is-missing { color: #fca5a5; background: #7f1d1d66; }
 .pyq__filter-group { min-width: 0; margin: 0; padding: 0; border: 0; }
 .pyq__filter-group legend { padding: 0; margin-bottom: 9px; color: var(--text); font-size: 13px; font-weight: 650; }
 .chips { gap: 8px; }
