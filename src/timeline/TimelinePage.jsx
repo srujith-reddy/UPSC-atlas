@@ -321,7 +321,7 @@ export default function TimelinePage() {
     try { return localStorage.getItem('tl-mode') === 'compact' ? 'compact' : 'full' } catch { return 'full' }
   })
   const [politicalView, setPoliticalView] = useState(() => [yearToU(-700), yearToU(700)])
-  const [detailedView, setDetailedView] = useState(() => [yearToU(-500), yearToU(500)])
+  const [detailedView, setDetailedView] = useState(() => [yearToU(-400), yearToU(400)])
   const [view, setView] = timelineMode === 'compact'
     ? [detailedView, setDetailedView]
     : [politicalView, setPoliticalView]
