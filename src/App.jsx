@@ -11,6 +11,7 @@ import Account from './pages/Account.jsx'
 import { useRouteScroll } from './useRouteScroll.js'
 import { useAccount } from './AccountContext.jsx'
 
+const ActiveRecall = lazy(() => import('./pages/ActiveRecall.jsx'))
 const TimelinePage = lazy(() => import('./timeline/TimelinePage.jsx'))
 
 const NAV = [
@@ -53,6 +54,7 @@ export default function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/prelims" element={<Phase phase="prelims" />} />
+          <Route path="/prelims/active-recall/:subject?/:chapter?/:section?" element={<Suspense fallback={null}><ActiveRecall /></Suspense>} />
           <Route path="/prelims/pyq" element={<Pyq />} />
           <Route path="/prelims/pyq/questions" element={<Pyq showQuestions />} />
           <Route path="/prelims/pyq/test" element={<Pyq takeTest />} />

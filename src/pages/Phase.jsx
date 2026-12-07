@@ -4,7 +4,10 @@ const CONTENT = {
   prelims: {
     title: 'Prelims',
     lede: 'Objective-stage preparation: breadth, recall and elimination.',
-    live: [{ label: 'Previous year questions', to: '/prelims/pyq', note: 'GS + CSAT' }],
+    live: [
+      { label: 'Previous year questions', to: '/prelims/pyq', note: 'GS + CSAT' },
+      { label: 'Active Recall', to: '/prelims/active-recall', note: 'Practice' },
+    ],
     modules: ['GS Paper I syllabus tracker', 'Current affairs digests'],
   },
   mains: {
