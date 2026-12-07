@@ -47,12 +47,12 @@ export function baseStyle(region) {
         paint: { 'fill-color': ['match', ['get', 'color'],
           1, '#141b26', 2, '#17202b', 3, '#121925', 4, '#18212d', 5, '#131b24', 6, '#161e28', 7, '#121822', '#141b26'] } },
       { id: 'hillshade', type: 'hillshade', source: 'dem',
-        paint: { 'hillshade-shadow-color': '#000000', 'hillshade-highlight-color': '#364152',
-          'hillshade-accent-color': '#0b0f15', 'hillshade-exaggeration': 0.4 } },
+        paint: { 'hillshade-shadow-color': '#000000', 'hillshade-highlight-color': '#414d5e',
+          'hillshade-accent-color': '#0b0f15', 'hillshade-exaggeration': 0.43 } },
       { id: 'countries-line', type: 'line', source: 'countries',
-        paint: { 'line-color': '#3a4658', 'line-width': ['interpolate', ['linear'], ['zoom'], 1, 0.4, 6, 1.2] } },
+        paint: { 'line-color': '#303b4b', 'line-width': ['interpolate', ['linear'], ['zoom'], 1, 0.4, 6, 1.2] } },
       { id: 'india-world-outline', type: 'line', source: 'countries', filter: ['==', ['get', 'code'], 'IND'],
-        paint: { 'line-color': '#7c8aa0', 'line-width': ['interpolate', ['linear'], ['zoom'], 1, 0.8, 6, 1.8] } },
+        paint: { 'line-color': '#66758b', 'line-width': ['interpolate', ['linear'], ['zoom'], 1, 0.8, 6, 1.8] } },
     )
   }
   return {
@@ -214,9 +214,9 @@ export function addThematic(map, item, data, beforeId) {
   if (item.poly) {
     map.addSource(`${item.id}-poly`, { type: 'geojson', data: data.poly })
     add({ id: `${item.id}-fill`, type: 'fill', source: `${item.id}-poly`,
-      paint: { 'fill-color': c, 'fill-opacity': item.rangePoly ? (item.id === 'hills' ? 0.16 : 0.12) : item.waterPoly ? 0 : item.regionPoly ? 0.07 : item.waterFill ? 0.55 : 0.2 } })
+      paint: { 'fill-color': c, 'fill-opacity': item.rangePoly ? (item.id === 'hills' ? 0.16 : 0.12) : item.waterPoly ? 0 : item.regionPoly ? 0.11 : item.waterFill ? 0.55 : 0.2 } })
     add({ id: `${item.id}-line`, type: 'line', source: `${item.id}-poly`,
-      paint: { 'line-color': c, 'line-opacity': item.regionPoly ? 0.3 : item.waterPoly ? 0.45 : 0.85,
+      paint: { 'line-color': c, 'line-opacity': item.regionPoly ? 0.4 : item.waterPoly ? 0.45 : 0.85,
         'line-width': ['interpolate', ['linear'], ['zoom'], 1, item.waterPoly ? 0.6 : 0.5, 9, 1.6],
         ...(item.dashed || item.waterPoly ? { 'line-dasharray': [2, 1.5] } : {}) } })
     add({ id: `${item.id}-hl`, type: 'line', source: `${item.id}-poly`, filter: noMatch,
