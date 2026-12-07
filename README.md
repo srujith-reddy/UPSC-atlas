@@ -1,4 +1,4 @@
-# Prepverse: UPSC Atlas
+# UPSCAtlas
 
 Dark-themed prep workspace for UPSC aspirants, organised as **Prelims → Mains → Essentials**.
 The first live module is the **Atlas** (Essentials → Maps), with India and World views.
@@ -68,7 +68,7 @@ replaces them with OSM positions when a name match is found nearby.
 
 CSAT 2026 uses a digital transcription of the English Set A booklet and the matching Series A provisional answer key. Source links appear with the paper in the app.
 
-## Optional Prepverse accounts
+## Optional UPSCAtlas accounts
 
 Guests can open every page and take PYQ tests. Guest practice answers stay
 in the current browser. Signing in uses a separate account for saved PYQ
@@ -101,3 +101,10 @@ Run `npm run accounts:list` from the server's project directory to see
 registered emails, names, UPSC attempts, optional subjects, and verification
 status. Use the same `PREPVERSE_DB` setting as the running app. The list is
 available to operators with server access.
+
+## Vercel deployment
+
+The Vercel configuration builds the Vite app and serves client-side routes.
+This deployment supports guest use. Account sign-in and cross-device progress
+require the Express account service on a host with persistent storage, with
+Vercel routing `/api/` requests to that service.

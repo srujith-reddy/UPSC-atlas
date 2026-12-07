@@ -10,7 +10,7 @@ export function verificationMailer() {
   smtp.searchParams.set('socketTimeout', '15000')
   const transport = nodemailer.createTransport(smtp.href)
   return (email, code) => transport.sendMail({
-    from, to: email, subject: 'Your Prepverse verification code',
-    text: `Your Prepverse verification code is ${code}. It expires in 10 minutes.\n\nIf you did not request this code, you can ignore this email.`,
+    from, to: email, subject: 'Your UPSCAtlas verification code',
+    text: `Your UPSCAtlas verification code is ${code}. It expires in 10 minutes.\n\nIf you did not request this code, you can ignore this email.`,
   })
 }

@@ -7,7 +7,7 @@ export default function Account() {
   return (
     <div className="page account">
       <section className="hero hero--sm">
-        <h1 className="display">{user ? 'My progress' : 'Prepverse account'}</h1>
+        <h1 className="display">{user ? 'My progress' : 'UPSCAtlas account'}</h1>
       </section>
       {loading ? <p role="status">Loading account…</p> : user ? <Progress key={user.id} /> : <AccountForm />}
     </div>

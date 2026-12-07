@@ -7,6 +7,7 @@ import Pyq from './pages/Pyq.jsx'
 import MapsPage from './maps/MapsPage.jsx'
 import CommandBar from './CommandBar.jsx'
 import Timer from './Timer.jsx'
+import DesktopModePrompt from './DesktopModePrompt.jsx'
 import Account from './pages/Account.jsx'
 import { useAccount } from './AccountContext.jsx'
 
@@ -29,8 +30,7 @@ export default function App() {
           <span className="brand__mark" aria-hidden>
             <svg viewBox="0 0 32 32" width="22" height="22"><path d="M7 24 L16 7 L25 24 Z" fill="currentColor" /></svg>
           </span>
-          <span className="brand__name">Prepverse</span>
-          <span className="brand__tag">UPSC</span>
+          <span className="brand__name">UPSCAtlas</span>
         </NavLink>
         <nav className="topnav">
           {NAV.map((n) => (
@@ -41,6 +41,7 @@ export default function App() {
           <Link to="/account" className="topnav__link topnav__account">{user ? 'My progress' : 'Sign in'}</Link>
         </nav>
       </header>
+      <DesktopModePrompt />
       <CommandBar />
       <Timer />
       <main className="main">

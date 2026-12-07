@@ -9,5 +9,5 @@ app.use(accounts())
 app.use(express.static(dist))
 app.get('/{*path}', (_req, res) => res.sendFile(resolve(dist, 'index.html')))
 app.listen(Number(process.env.PORT ?? 3000), process.env.HOST ?? '0.0.0.0', () => {
-  console.log('Prepverse is listening.')
+  console.log('UPSCAtlas is listening.')
 })

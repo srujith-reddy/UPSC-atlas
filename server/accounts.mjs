@@ -117,7 +117,7 @@ export function accounts() {
   app.use('/api', express.json({ limit: '256kb' }), (req, res, next) => {
     res.set('Cache-Control', 'no-store')
     if (req.method !== 'GET' && req.get('X-Prepverse-Request') !== '1') {
-      return res.status(403).json({ error: 'This request must come from Prepverse.' })
+      return res.status(403).json({ error: 'This request must come from UPSCAtlas.' })
     }
     next()
   })
