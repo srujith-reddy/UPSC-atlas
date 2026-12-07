@@ -60,15 +60,10 @@ replaces them with OSM positions when a name match is found nearby.
 ## Prelims PYQs (`/prelims/pyq`)
 
 - **GS Paper I 2011–2026** (1,600 questions) and **CSAT 2011–2025** (1,200 questions, with passages and figures).
-- Source: structured data from [upsckata.com](https://upsckata.com) (`scripts/pyq_build.py`), Set A numbering.
+
 - Answers follow UPSC's final answer keys: checked 100/100 against the official 2020 GS key, and 961 of 970 matching
   questions agree with the user's topic-wise compilation (`data/pyq/verification.json` lists the rest).
   2026 GS answers are provisional until UPSC publishes its final key. CSAT 2012 has no answer key.
-- The publisher's explanations from the compilation are **not** imported (copyright); only UPSC's questions and the answers.
 
-```powershell
-python scripts/pyq_parse_book.py "<path>\Prelims-GS-PYQs-English.pdf"   # optional, for verification
-python scripts/pyq_build.py
-```
 
 `scripts/pyq_ocr.py` (RapidOCR, column-aware) is kept for papers that only exist as scans, e.g. CSAT 2026.
