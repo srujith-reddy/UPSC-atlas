@@ -408,7 +408,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .pyq-test-results__header h2 { margin: 2px 0 0; font-size: 23px; }
 .pyq-test-results__actions { display: flex; flex-wrap: wrap; gap: 8px; }
 .pyq-test-results__metrics, .pyq-test-results__areas { display: grid; gap: 12px; }
-.pyq-test-results__metrics { grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0 0 14px; }
+.pyq-test-results__metrics { grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 0 0 14px; }
 .pyq-test-results__areas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .pyq-test-results__metrics > div, .pyq-test-results__areas > section {
   padding: 14px; border: 1px solid var(--line-2); border-radius: var(--radius); background: var(--surface);
@@ -422,7 +422,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .pyq-test-results__areas p { margin: 3px 0 8px; }
 .pyq-test-results__areas ul { list-style: none; padding: 0; margin: 0; }
 .pyq-test-results__areas li { display: flex; justify-content: space-between; gap: 8px; padding: 8px 0; border-top: 1px solid var(--line); font-size: 14px; }
-.pyq-test-results__areas li span:last-child { white-space: nowrap; font: 500 13px var(--mono); }
+.pyq-test-results__area-stats { display: grid; gap: 4px; text-align: right; font: 500 12px var(--mono); }
 .pyq-test-results__areas small { display: block; color: var(--text-2); }
 @media (max-width: 620px) {
   .pyq-test-results__metrics, .pyq-test-results__areas { grid-template-columns: 1fr; }

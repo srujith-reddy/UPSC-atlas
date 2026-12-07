@@ -1,5 +1,5 @@
 const MARKS_PER_QUESTION = { gs: 2, csat: 2.5 }
-const STRONG_ACCURACY = 0.7
+const AREA_THRESHOLD = 70
 
 export default function PyqTestResults({ paper, questions, answers, elapsed, submitted, onReview, onRetake }) {
   const keyed = questions.filter((question) => question.answer)
@@ -13,20 +13,34 @@ export default function PyqTestResults({ paper, questions, answers, elapsed, sub
   const average = answered && elapsed !== null ? Math.round(elapsed / answered) : null
 
   const topics = new Map()
-  for (const question of scored) {
+  for (const question of questions) {
     const id = question.topicId || question.subject || 'unclassified'
     const area = topics.get(id) ?? {
       label: question.parentTopic || question.subject || 'Unclassified',
       subject: question.parentTopic ? question.subject : '',
-      correct: 0, attempted: 0,
+      total: 0, attempted: 0, scored: 0, correct: 0,
     }
-    area.attempted += 1
-    if (answers[question.id] === question.answer) area.correct += 1
+    area.total += 1
+    if (answers[question.id]) {
+      area.attempted += 1
+      if (question.answer) {
+        area.scored += 1
+        if (answers[question.id] === question.answer) area.correct += 1
+      }
+    }
     topics.set(id, area)
   }
-  const areas = [...topics].map(([id, area]) => ({ ...area, id, accuracy: area.correct / area.attempted }))
-  const strong = areas.filter((area) => area.accuracy >= STRONG_ACCURACY).sort((a, b) => b.accuracy - a.accuracy)
-  const weak = areas.filter((area) => area.accuracy < STRONG_ACCURACY).sort((a, b) => a.accuracy - b.accuracy)
+  const areas = [...topics].map(([id, area]) => ({
+    ...area,
+    id,
+    attemptRate: Math.floor(100 * area.attempted / area.total),
+    accuracy: area.scored ? Math.floor(100 * area.correct / area.scored) : null,
+  }))
+  const concern = (area) => Math.min(area.attemptRate, area.accuracy ?? 100)
+  const strong = areas.filter((area) => area.attemptRate >= AREA_THRESHOLD && area.accuracy >= AREA_THRESHOLD)
+    .sort((a, b) => b.accuracy - a.accuracy || b.attemptRate - a.attemptRate)
+  const weak = areas.filter((area) => concern(area) < AREA_THRESHOLD).sort((a, b) => concern(a) - concern(b))
+  const unranked = areas.filter((area) => area.attemptRate >= AREA_THRESHOLD && area.accuracy === null)
 
   return (
     <section className="pyq-test-results" aria-labelledby="pyq-test-results-title">
@@ -53,15 +67,21 @@ export default function PyqTestResults({ paper, questions, answers, elapsed, sub
           <dd className="pyq-test-results__detail">{correct} correct · {incorrect} incorrect</dd>
         </div>
         <div>
+          <dt>Attempt rate</dt>
+          <dd>{questions.length ? `${Math.floor(100 * answered / questions.length)}%` : '—'}</dd>
+          <dd className="pyq-test-results__detail">{answered} of {questions.length} answered</dd>
+        </div>
+        <div>
           <dt>Average time per answered question</dt>
           <dd>{average === null ? '—' : `${Math.floor(average / 60)}m ${average % 60}s`}</dd>
-          <dd className="pyq-test-results__detail">{answered} of {questions.length} answered</dd>
+          <dd className="pyq-test-results__detail">Elapsed time ÷ answered questions</dd>
         </div>
       </dl>
       {unscored > 0 && <p className="pyq-test-results__note">{unscored} answered without an answer key.</p>}
       <div className="pyq-test-results__areas">
-        <AreaList title="Strong areas" range="70% accuracy or higher" areas={strong} />
-        <AreaList title="Weak areas" range="Below 70% accuracy" areas={weak} />
+        <AreaList title="Strong areas" range={`At least ${AREA_THRESHOLD}% attempted and ${AREA_THRESHOLD}% accuracy`} areas={strong} />
+        <AreaList title="Weak areas" range={`Attempt rate or accuracy below ${AREA_THRESHOLD}%`} areas={weak} />
+        {unranked.length > 0 && <AreaList title="Areas without a score" range="Answer key unavailable for attempted questions" areas={unranked} />}
       </div>
       <p className="pyq-test-results__note">Area accuracy uses answered questions with an answer key.</p>
     </section>
@@ -78,7 +98,10 @@ function AreaList({ title, range, areas }) {
           {areas.map((area) => (
             <li key={area.id}>
               <span>{area.label}{area.subject && <small>{area.subject}</small>}</span>
-              <span>{Math.floor(area.accuracy * 100)}% · {area.correct}/{area.attempted}</span>
+              <span className="pyq-test-results__area-stats">
+                <span>{area.attemptRate}% attempted · {area.attempted}/{area.total}</span>
+                <span>{area.accuracy === null ? 'Accuracy unavailable' : `${area.accuracy}% accuracy · ${area.correct}/${area.scored}`}</span>
+              </span>
             </li>
           ))}
         </ul>
