@@ -4,8 +4,9 @@ import { createBrowserRouter, RouterProvider } from 'react-router-dom'
 import 'maplibre-gl/dist/maplibre-gl.css'
 import './styles.css'
 import App from './App.jsx'
+import { AccountProvider } from './AccountContext.jsx'
 
-const router = createBrowserRouter([{ path: '*', element: <App /> }])
+const router = createBrowserRouter([{ path: '*', element: <AccountProvider><App /></AccountProvider> }])
 
 createRoot(document.getElementById('root')).render(
   <React.StrictMode>

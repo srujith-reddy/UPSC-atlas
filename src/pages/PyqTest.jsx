@@ -1,18 +1,24 @@
 import { useEffect, useRef, useState } from 'react'
 import { useBlocker } from 'react-router-dom'
 import PyqTestResults from './PyqTestResults.jsx'
+import { accountRequest, useAccount } from '../AccountContext.jsx'
 
 const SECONDS_PER_QUESTION = { gs: 72, csat: 90 }
 const PREVIOUS_SECONDS_PER_QUESTION = { gs: 90, csat: 72 }
 
+function attemptId() {
+  return Array.from(crypto.getRandomValues(new Uint8Array(18)), (byte) => byte.toString(16).padStart(2, '0')).join('')
+}
+
 function newAttempt(duration) {
-  return { deadline: Date.now() + duration * 1000, duration, answers: {}, index: 0, submitted: false }
+  return { id: attemptId(), deadline: Date.now() + duration * 1000, duration, answers: {}, index: 0, submitted: false }
 }
 
 function loadAttempt(key, duration, previousDuration) {
   try {
     const saved = JSON.parse(sessionStorage.getItem(key))
     if (Number.isFinite(saved?.deadline) && Number.isInteger(saved.index) && saved.answers) {
+      saved.id ??= attemptId()
       if (saved.duration !== undefined) return saved
       // Keep elapsed time when adjusting a pending attempt created with the old rates.
       const active = !saved.submitted && saved.deadline > Date.now()
@@ -32,7 +38,11 @@ function formatTime(seconds) {
 export default function PyqTest({ paper, questions, selectionKey, browseUrl, renderQuestion }) {
   const total = questions.length
   const duration = total * SECONDS_PER_QUESTION[paper]
-  const storageKey = `pyq-test-v1:${selectionKey}`
+  const { user } = useAccount()
+  const accountId = user?.id
+  const storageKey = accountId ? `pyq-test-v1:${accountId}:${selectionKey}` : `pyq-test-v1:${selectionKey}`
+  const [saveError, setSaveError] = useState('')
+  const [saveRetry, setSaveRetry] = useState(0)
   const [attempt, setAttempt] = useState(() => loadAttempt(storageKey, duration, total * PREVIOUS_SECONDS_PER_QUESTION[paper]))
   const [now, setNow] = useState(Date.now)
   const [review, setReview] = useState(false)
@@ -81,6 +91,19 @@ export default function PyqTest({ paper, questions, selectionKey, browseUrl, ren
   const elapsed = Number.isFinite(endedAt)
     ? Math.max(0, Math.min(attempt.duration, attempt.duration - (attempt.deadline - endedAt) / 1000))
     : null
+  useEffect(() => {
+    if (!finished || !accountId) return
+    let active = true
+    setSaveError('')
+    const correct = questions.filter(({ id, answer }) => answer && attempt.answers[id] === answer).length
+    const incorrect = questions.filter(({ id, answer }) => answer && attempt.answers[id] && attempt.answers[id] !== answer).length
+    accountRequest('progress/tests', { accountId, body: {
+      id: attempt.id, paper, total, attempted: answered, correct, incorrect,
+      elapsed: elapsed === null ? null : Math.round(elapsed),
+    } }).catch((error) => { if (active) setSaveError(error.message) })
+    return () => { active = false }
+  }, [finished, accountId, attempt.id, attempt.answers, paper, questions, total, answered, elapsed, saveRetry])
+
   const retake = () => {
     setReview(false)
     setNow(Date.now())
@@ -105,6 +128,9 @@ export default function PyqTest({ paper, questions, selectionKey, browseUrl, ren
     return (
       <>
         {leaveDialog}
+        {saveError && <p role="alert">Test history could not be saved. {saveError}{' '}
+          <button className="link" onClick={() => setSaveRetry((value) => value + 1)}>Retry save</button>
+        </p>}
         <PyqTestResults paper={paper} questions={questions} answers={attempt.answers} elapsed={elapsed}
           submitted={attempt.submitted} browseUrl={browseUrl} onReview={() => { move(0); setReview(true) }} onRetake={retake} />
       </>

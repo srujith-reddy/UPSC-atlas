@@ -1234,3 +1234,36 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
 .tp-mapclose { position: absolute; top: 8px; right: 8px; z-index: 5; width: 28px; height: 28px; border-radius: 8px; border: 1px solid var(--line-2); background: rgba(7, 11, 18, 0.85); color: var(--text-2); cursor: pointer; font-size: 13px; }
 .tp-mapclose:hover { color: var(--text); border-color: var(--text-3); }
 .tp-study.is-nomap { grid-template-columns: minmax(0, 960px); }
+
+/* ------------------------------------------------------------------ accounts */
+.topnav__account { color: var(--accent-2); }
+.account { max-width: 760px; }
+.account__panel {
+  padding: 20px; border: 1px solid var(--line-2); border-radius: var(--radius); background: var(--surface);
+}
+.account__panel > :first-child { margin-top: 0; }
+.account__panel h2 { margin-bottom: 10px; font-size: 18px; }
+.account__form, .account__progress { display: grid; gap: 14px; }
+.account__form { margin: 16px 0; }
+.account__form label { display: grid; gap: 6px; color: var(--text-2); }
+.account__form input {
+  min-width: 0; padding: 10px 12px; color: var(--text); background: var(--bg);
+  border: 1px solid var(--line-2); border-radius: 8px; font: inherit;
+}
+.account__form input:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 2px; }
+.account [role="alert"] { margin: 0; color: #fda4af; }
+.account__guest { color: var(--accent-2); }
+.account__identity { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+.account__identity span { overflow-wrap: anywhere; }
+.account__tests { margin: 0; padding: 0; list-style: none; }
+.account__tests li { display: grid; gap: 2px; padding: 10px 0; border-top: 1px solid var(--line); }
+.account__tests span, .account__tests time { color: var(--text-2); }
+.account__tests time { font-size: 12px; }
+@media (max-width: 480px) {
+  .topbar { gap: 6px; padding-inline: 8px; }
+  .topnav { gap: 0; }
+  .topnav__link { padding-inline: 6px; font-size: 12px; }
+}
+@media (max-width: 360px) {
+  .brand__name { display: none; }
+}

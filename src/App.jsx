@@ -1,5 +1,5 @@
 import { lazy, Suspense } from 'react'
-import { NavLink, Route, Routes, useLocation } from 'react-router-dom'
+import { Link, NavLink, Route, Routes, useLocation } from 'react-router-dom'
 import Home from './pages/Home.jsx'
 import Phase from './pages/Phase.jsx'
 import Essentials from './pages/Essentials.jsx'
@@ -7,6 +7,8 @@ import Pyq from './pages/Pyq.jsx'
 import MapsPage from './maps/MapsPage.jsx'
 import CommandBar from './CommandBar.jsx'
 import Timer from './Timer.jsx'
+import Account from './pages/Account.jsx'
+import { useAccount } from './AccountContext.jsx'
 
 const TimelinePage = lazy(() => import('./timeline/TimelinePage.jsx'))
 
@@ -18,6 +20,7 @@ const NAV = [
 
 export default function App() {
   const { pathname } = useLocation()
+  const { user } = useAccount()
   const fullBleed = pathname.startsWith('/essentials/maps') || pathname.startsWith('/essentials/timeline')
   return (
     <div className={`app ${fullBleed ? 'app--full' : ''}`}>
@@ -35,6 +38,7 @@ export default function App() {
               {n.label}
             </NavLink>
           ))}
+          <Link to="/account" className="topnav__link topnav__account">{user ? 'My progress' : 'Sign in'}</Link>
         </nav>
       </header>
       <CommandBar />
@@ -46,6 +50,7 @@ export default function App() {
           <Route path="/prelims/pyq" element={<Pyq />} />
           <Route path="/prelims/pyq/questions" element={<Pyq showQuestions />} />
           <Route path="/prelims/pyq/test" element={<Pyq takeTest />} />
+          <Route path="/account" element={<Account />} />
           <Route path="/mains" element={<Phase phase="mains" />} />
           <Route path="/essentials" element={<Essentials />} />
           <Route path="/essentials/maps" element={<MapsPage />} />

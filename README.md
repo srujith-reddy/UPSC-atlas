@@ -67,3 +67,21 @@ replaces them with OSM positions when a name match is found nearby.
 
 
 CSAT 2026 uses a digital transcription of the English Set A booklet and the matching Series A provisional answer key. Source links appear with the paper in the app.
+
+## Optional Prepverse accounts
+
+Guests can open every page and take PYQ tests. Guest practice answers stay
+in the current browser. Signing in uses a separate account for saved PYQ
+practice answers and completed test summaries. The **My progress** page
+shows both. A timed attempt in progress stays in its current browser tab.
+
+Use Node.js 22.13 or newer. `npm run dev` includes the accounts API.
+For deployment, run `npm run build`, then `npm start`. The Node server
+serves both the app and its API on the same origin (port 3000 by default).
+A static-only deployment supports guest browsing.
+
+Set `PREPVERSE_DB` to a SQLite path on a persistent volume in production.
+The local default is `.prepverse/accounts.sqlite`. Serve the app over HTTPS
+and set `PREPVERSE_SECURE_COOKIES=1` for an HTTPS deployment. The service uses
+email and password for authentication. Email verification and password
+recovery are outside this version.

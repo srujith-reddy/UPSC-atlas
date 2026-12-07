@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import PyqAnalysis from './PyqAnalysis.jsx'
 import PyqTest from './PyqTest.jsx'
+import { useAccount } from '../AccountContext.jsx'
 
 const PAPERS = [
   { id: 'gs', label: 'General Studies', number: 'Paper I', file: '/data/pyq/gs.json' },
@@ -110,7 +111,10 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
   const [mode, setMode] = useState('list')
   const [idx, setIdx] = useState(0)
   const [limit, setLimit] = useState(40)
-  const [progress, setProgress] = useState(loadProgress)
+  const [guestProgress, setGuestProgress] = useState(loadProgress)
+  const [progressError, setProgressError] = useState('')
+  const { user, loading: accountLoading, practice, savePractice } = useAccount()
+  const progress = user ? practice : guestProgress
 
   useEffect(() => {
     const p = PAPERS.find((x) => x.id === paper)
@@ -129,7 +133,8 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
     return () => { active = false }
   }, [])
 
-  useEffect(() => saveProgress(progress), [progress])
+  useEffect(() => saveProgress(guestProgress), [guestProgress])
+  useEffect(() => setProgressError(''), [user])
 
   const questions = data[paper]?.questions || NO_QUESTIONS
   const all = useMemo(() => {
@@ -210,7 +215,24 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
   )
   const attempted = list.filter((x) => progress[x.id])
   const correct = attempted.filter((x) => x.answer && progress[x.id] === x.answer)
-  const answer = (id, letter) => setProgress((p) => ({ ...p, [id]: letter }))
+  const saveAccountPractice = (change) => {
+    setProgressError('')
+    savePractice(change).catch((error) => setProgressError(error.message))
+  }
+  const answer = (id, letter) => {
+    if (accountLoading) return
+    if (user) saveAccountPractice({ questionId: id, answer: letter })
+    else setGuestProgress((current) => ({ ...current, [id]: letter }))
+  }
+  const reset = () => {
+    const ids = list.map(({ id }) => id)
+    if (user) saveAccountPractice({ reset: ids })
+    else setGuestProgress((current) => {
+      const updated = { ...current }
+      for (const id of ids) delete updated[id]
+      return updated
+    })
+  }
 
   return (
     <div className="page pyq">
@@ -304,8 +326,8 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
       {takeTest && testReady && !filteredQuestions.length && (
         <p className="empty"><Link to={pyqUrl(paper, filters)}>Choose filters that match questions to take a test.</Link></p>
       )}
-      {takeTest && testReady && filteredQuestions.length > 0 && (
-        <PyqTest key={testUrl} paper={paper} questions={filteredQuestions} selectionKey={testUrl} browseUrl={pyqUrl(paper, filters)}
+      {takeTest && testReady && !accountLoading && filteredQuestions.length > 0 && (
+        <PyqTest key={`${user?.id ?? 'guest'}:${testUrl}`} paper={paper} questions={filteredQuestions} selectionKey={testUrl} browseUrl={pyqUrl(paper, filters)}
           renderQuestion={(question, chosen, choose, finished) => (
             <QuestionCard key={question.id} q={question} passages={data[paper].passages} chosen={chosen}
               onAnswer={choose} big testMode={finished ? 'review' : 'active'} />
@@ -320,15 +342,14 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
             <input type="search" aria-label="Search questions" value={q} onChange={(e) => setQ(e.target.value)}
               placeholder="Search the selected questions…" />
           </div>
+          {progressError && <p role="alert">{progressError}</p>}
           <div className="pyq__results">
             <div className="pyq__stats">
               <span role="status"><strong>{list.length}</strong> of {all.length} questions</span>
               <span><strong>{attempted.length}</strong> attempted</span>
               <span><strong>{attempted.length ? Math.round((correct.length / attempted.length) * 100) : 0}%</strong> correct</span>
               {attempted.length > 0 && (
-                <button className="link" onClick={() => setProgress((p) => {
-                  const n = { ...p }; list.forEach((x) => delete n[x.id]); return n
-                })}>Reset attempts</button>
+                <button className="link" disabled={accountLoading} onClick={reset}>Reset attempts</button>
               )}
             </div>
             <div className="seg seg--inline" role="group" aria-label="Question view">
