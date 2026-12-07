@@ -409,7 +409,11 @@ function QuestionCard({ q, passages, chosen, onAnswer, big, testMode }) {
           <p>{passageText}</p>
         </details>
       )}
-      <p className="qcard__stem">{q.stem}</p>
+      <div className="qcard__stem">
+        {q.stem.split(/\r?\n/).map((line, index) => (
+          line.trim() && <p key={index}>{line}</p>
+        ))}
+      </div>
       {q.table && <QuestionTable table={q.table} />}
       {q.img && <img className="qcard__img" src={`/data/pyq/${q.img}`} alt={`Figure for ${q.year} question ${q.num}`} loading="lazy" />}
       <ol className="qcard__opts">
