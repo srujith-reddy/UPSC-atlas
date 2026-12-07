@@ -1,7 +1,9 @@
+import { Link } from 'react-router-dom'
+
 const MARKS_PER_QUESTION = { gs: 2, csat: 2.5 }
 const AREA_THRESHOLD = 70
 
-export default function PyqTestResults({ paper, questions, answers, elapsed, submitted, onReview, onRetake }) {
+export default function PyqTestResults({ paper, questions, answers, elapsed, submitted, browseUrl, onReview, onRetake }) {
   const keyed = questions.filter((question) => question.answer)
   const answered = questions.filter((question) => answers[question.id]).length
   const scored = keyed.filter((question) => answers[question.id])
@@ -84,6 +86,7 @@ export default function PyqTestResults({ paper, questions, answers, elapsed, sub
         {unranked.length > 0 && <AreaList title="Areas without a score" range="Answer key unavailable for attempted questions" areas={unranked} />}
       </div>
       <p className="pyq-test-results__note">Area accuracy uses answered questions with an answer key.</p>
+      <Link className="btn pyq-test-results__back" to={browseUrl}>Go back</Link>
     </section>
   )
 }

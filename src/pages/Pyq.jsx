@@ -300,7 +300,7 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
         <p className="empty"><Link to={pyqUrl(paper, filters)}>Choose filters that match questions to take a test.</Link></p>
       )}
       {takeTest && testReady && filteredQuestions.length > 0 && (
-        <PyqTest key={testUrl} paper={paper} questions={filteredQuestions} selectionKey={testUrl}
+        <PyqTest key={testUrl} paper={paper} questions={filteredQuestions} selectionKey={testUrl} browseUrl={pyqUrl(paper, filters)}
           renderQuestion={(question, chosen, choose, finished) => (
             <QuestionCard key={question.id} q={question} passages={data[paper].passages} chosen={chosen}
               onAnswer={choose} big testMode={finished ? 'review' : 'active'} />
@@ -390,7 +390,7 @@ function QuestionCard({ q, passages, chosen, onAnswer, big, testMode }) {
   const show = testMode === 'review' || (!testMode && (reveal || done))
   const passageText = passages?.[q.passage]
   return (
-    <article className={`qcard ${big ? 'qcard--big' : ''}`}>
+    <article className={`qcard ${big ? 'qcard--big' : ''} ${testMode === 'active' ? 'qcard--test' : ''}`}>
       <header className="qcard__head">
         <span className="qcard__num">Q{q.num}</span>
         <span className="tag">{q.year}</span>
@@ -417,6 +417,7 @@ function QuestionCard({ q, passages, chosen, onAnswer, big, testMode }) {
               <button className={`opt ${chosen === L ? 'is-chosen' : ''} ${isAns ? 'is-correct' : ''} ${isWrong ? 'is-wrong' : ''}`}
                 disabled={testMode === 'review'} aria-pressed={chosen === L} onClick={() => onAnswer(q.id, L)}>
                 <span className="opt__l">{L}</span><span>{o}</span>
+                {testMode === 'active' && <span className="opt__indicator" aria-hidden="true" />}
               </button>
             </li>
           )

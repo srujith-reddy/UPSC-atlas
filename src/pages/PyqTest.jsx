@@ -29,7 +29,7 @@ function formatTime(seconds) {
   return hours ? `${hours}:${String(minutes).padStart(2, '0')}:${rest}` : `${minutes}:${rest}`
 }
 
-export default function PyqTest({ paper, questions, selectionKey, renderQuestion }) {
+export default function PyqTest({ paper, questions, selectionKey, browseUrl, renderQuestion }) {
   const total = questions.length
   const duration = total * SECONDS_PER_QUESTION[paper]
   const storageKey = `pyq-test-v1:${selectionKey}`
@@ -106,7 +106,7 @@ export default function PyqTest({ paper, questions, selectionKey, renderQuestion
       <>
         {leaveDialog}
         <PyqTestResults paper={paper} questions={questions} answers={attempt.answers} elapsed={elapsed}
-          submitted={attempt.submitted} onReview={() => { move(0); setReview(true) }} onRetake={retake} />
+          submitted={attempt.submitted} browseUrl={browseUrl} onReview={() => { move(0); setReview(true) }} onRetake={retake} />
       </>
     )
   }
