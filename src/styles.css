@@ -403,6 +403,38 @@ button { font: inherit; color: inherit; cursor: pointer; }
   .pyq-test { grid-template-columns: minmax(0, 1fr); grid-template-areas: "sidebar" "question"; }
   .pyq-test__sidebar { position: static; }
 }
+.pyq-test-results__header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
+.pyq-test-results__header p { margin: 0; color: var(--accent-2); font-size: 13px; }
+.pyq-test-results__header h2 { margin: 2px 0 0; font-size: 23px; }
+.pyq-test-results__actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.pyq-test-results__metrics, .pyq-test-results__areas { display: grid; gap: 12px; }
+.pyq-test-results__metrics { grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0 0 14px; }
+.pyq-test-results__areas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.pyq-test-results__metrics > div, .pyq-test-results__areas > section {
+  padding: 14px; border: 1px solid var(--line-2); border-radius: var(--radius); background: var(--surface);
+}
+.pyq-test-results__metrics dt, .pyq-test-results__detail, .pyq-test-results__note, .pyq-test-results__areas p {
+  color: var(--text-2); font-size: 13px;
+}
+.pyq-test-results__metrics dd { margin: 3px 0; }
+.pyq-test-results__metrics dd:not(.pyq-test-results__detail) { font: 650 24px var(--mono); color: #a7f3d0; }
+.pyq-test-results__areas h3 { margin: 0; font-size: 16px; }
+.pyq-test-results__areas p { margin: 3px 0 8px; }
+.pyq-test-results__areas ul { list-style: none; padding: 0; margin: 0; }
+.pyq-test-results__areas li { display: flex; justify-content: space-between; gap: 8px; padding: 8px 0; border-top: 1px solid var(--line); font-size: 14px; }
+.pyq-test-results__areas li span:last-child { white-space: nowrap; font: 500 13px var(--mono); }
+.pyq-test-results__areas small { display: block; color: var(--text-2); }
+@media (max-width: 620px) {
+  .pyq-test-results__metrics, .pyq-test-results__areas { grid-template-columns: 1fr; }
+}
+.pyq-test__leave {
+  width: min(420px, calc(100vw - 32px)); padding: 22px;
+  border: 1px solid var(--line-2); border-radius: var(--radius); background: var(--surface); color: var(--text);
+}
+.pyq-test__leave::backdrop { background: #070d16b8; }
+.pyq-test__leave h2 { margin: 0 0 8px; font-size: 20px; }
+.pyq-test__leave p { margin: 0 0 18px; color: var(--text-2); }
+.pyq-test__leave-actions { display: flex; flex-wrap: wrap; gap: 8px; }
 .pyq__analysis { margin-top: 28px; }
 .pyq__analysis > h2 { margin: 0 0 12px; font-size: 22px; }
 .pyq__analysis-panel {
