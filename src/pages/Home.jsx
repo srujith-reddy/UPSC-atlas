@@ -31,9 +31,9 @@ export default function Home() {
       <section className="hero">
         <p className="eyebrow">Civil Services Examination</p>
         <h1 className="display">
-          Prepare in phases.
+          Prepare smart.
           <br />
-          <span className="muted">Master the map.</span>
+          <span className="muted">Map it all.</span>
         </h1>
         <p className="lede">
           A focused workspace for UPSC aspirants. Your preparation is split into Prelims, Mains and the Essentials you
