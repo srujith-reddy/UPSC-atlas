@@ -396,63 +396,908 @@
           "Ribosome",
           "Chromosome"
         ]
-      }
-    ],
-    "csat": [
+      },
       {
-        "id": "cds-csat-2015-2-002",
-        "year": 2015,
-        "num": 2,
+        "id": "cds-gs-2026-1-004",
+        "year": 2026,
+        "num": 4,
         "exam": "cds",
-        "session": "II",
-        "paperUrl": "https://www.adda247.com/jobs/wp-content/uploads/sites/14/2024/12/23122054/ELEMENTARY_MATHEMATICS-cds-2-2015.pdf",
-        "microTopicId": "csat/basic-numeracy/simultaneous-remainder-conditions",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-CDS-I-26-GENERAL-KNOWLEDGE-130426.pdf",
+        "microTopicId": "gs/science-tech/cells-and-microorganisms",
         "answer": "d",
         "answer_src": "reviewed",
-        "stem": "What is the sum of the digits of the least multiple of 13 which, when divided by 6, 8 and 12, leaves 5, 7 and 11 respectively as the remainders?",
+        "stem": "A researcher is studying different types of cells. Which cell type has the highest number of lysosomes?",
         "options": [
-          "5",
-          "6",
-          "7",
-          "8"
+          "Pancreatic cell",
+          "Ovarian cell",
+          "Muscle cell in the thigh of a runner",
+          "White blood cell"
         ]
       },
       {
-        "id": "cds-csat-2015-2-003",
-        "year": 2015,
-        "num": 3,
+        "id": "cds-gs-2026-1-006",
+        "year": 2026,
+        "num": 6,
         "exam": "cds",
-        "session": "II",
-        "paperUrl": "https://www.adda247.com/jobs/wp-content/uploads/sites/14/2024/12/23122054/ELEMENTARY_MATHEMATICS-cds-2-2015.pdf",
-        "microTopicId": "csat/arithmetic/percentages",
-        "answer": "d",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-CDS-I-26-GENERAL-KNOWLEDGE-130426.pdf",
+        "microTopicId": "gs/science-tech/genetics-and-biotechnology",
+        "answer": "a",
         "answer_src": "reviewed",
-        "stem": "A milkman claims to sell milk at its cost price. He still makes a profit of 20% because he has mixed water into the milk. What is the percentage of milk in the mixture?",
+        "stem": "A world chess champion has curly hair, attached earlobes and freckles. Which trait is unlikely to be passed on to the champion's offspring?",
         "options": [
-          "200/3%",
-          "75%",
-          "80%",
-          "250/3%"
+          "Chess skills",
+          "Curly hair",
+          "Attached earlobes",
+          "Freckles"
         ]
       },
       {
-        "id": "cds-csat-2015-2-005",
-        "year": 2015,
+        "id": "cds-gs-2026-1-008",
+        "year": 2026,
+        "num": 8,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-CDS-I-26-GENERAL-KNOWLEDGE-130426.pdf",
+        "microTopicId": "gs/agriculture/farming-methods-and-irrigation",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Consider the following statements about manure and organic farming.\n1. Vermicompost is rich in organic matter and nutrients.\n2. Biofertilizers and biopesticides are not used in organic farming.\n3. Crop rotation is beneficial in controlling insects, pests and weeds.\nWhich statements are correct?",
+        "options": [
+          "1 only",
+          "1 and 3 only",
+          "2 and 3 only",
+          "1, 2 and 3"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-1-010",
+        "year": 2026,
+        "num": 10,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-CDS-I-26-GENERAL-KNOWLEDGE-130426.pdf",
+        "microTopicId": "gs/science-tech/diseases",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Which pair of disease and type is incorrectly matched?",
+        "options": [
+          "Polio — Viral disease",
+          "Athlete’s foot — Fungal disease",
+          "Dengue fever — Non-viral disease",
+          "Whooping cough — Bacterial disease"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-1-011",
+        "year": 2026,
+        "num": 11,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-CDS-I-26-GENERAL-KNOWLEDGE-130426.pdf",
+        "microTopicId": "gs/science-tech/physics",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "Which statement qualitatively explains the second law of motion?",
+        "options": [
+          "The rate of change of angular momentum of a body is equal to the applied force.",
+          "The rate of change of displacement of a body is directly proportional to the applied force.",
+          "The rate of change of acceleration of a body is directly proportional to the applied force.",
+          "The rate of change of momentum of a body is equal to the applied force."
+        ]
+      },
+      {
+        "id": "cds-gs-2026-1-014",
+        "year": 2026,
+        "num": 14,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-CDS-I-26-GENERAL-KNOWLEDGE-130426.pdf",
+        "microTopicId": "gs/science-tech/computing-and-it",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Which generation of computers used microprocessors in its hardware technology?",
+        "options": [
+          "Second generation",
+          "Third generation",
+          "Fourth generation",
+          "Fifth generation"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-1-038",
+        "year": 2026,
+        "num": 38,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-CDS-I-26-GENERAL-KNOWLEDGE-130426.pdf",
+        "microTopicId": "gs/economics/economic-indices",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Consider the following statements about the Gender Inequality Index (GII).\n1. The GII reflects gender-based disadvantage in work participation, property and income.\n2. The GII reflects gender-based disadvantage in reproductive health, empowerment and the labour market.\n3. The GII ranges from 0 to 1, with 0 indicating women and men fare equally in all dimensions.\nWhich statements are correct?",
+        "options": [
+          "1 only",
+          "3 only",
+          "2 and 3 only",
+          "1, 2 and 3"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-1-039",
+        "year": 2026,
+        "num": 39,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-CDS-I-26-GENERAL-KNOWLEDGE-130426.pdf",
+        "microTopicId": "gs/economics/poverty-and-employment",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "How is the Multidimensional Poverty Index measured?",
+        "options": [
+          "By measuring each person’s overlapping deprivations across indicators in health, education and standard of living",
+          "By measuring each person’s separate efficiencies across indicators in wealth, income and standard of living",
+          "By measuring each person’s poverty using health, happiness and ownership of vehicles",
+          "By measuring inequalities and deprivations in wealth, income and standard of living"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-1-040",
+        "year": 2026,
+        "num": 40,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-CDS-I-26-GENERAL-KNOWLEDGE-130426.pdf",
+        "microTopicId": "gs/economics/bonds-and-securities",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "What are the financial instruments that raise proceeds for investment in environmentally sustainable and climate-suitable projects called?",
+        "options": [
+          "Green bonds",
+          "Carbon bonds",
+          "Climate credit bonds",
+          "Social impact bonds"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-1-042",
+        "year": 2026,
+        "num": 42,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-CDS-I-26-GENERAL-KNOWLEDGE-130426.pdf",
+        "microTopicId": "gs/international-relations/neighbourhood-and-regional-groupings",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Which of the following were founding members of SAARC, established in 1985?\n1. India\n2. Nepal\n3. Maldives\n4. Afghanistan",
+        "options": [
+          "1 and 2 only",
+          "1, 2 and 3 only",
+          "3 and 4 only",
+          "1, 2, 3 and 4"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-1-043",
+        "year": 2026,
+        "num": 43,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-CDS-I-26-GENERAL-KNOWLEDGE-130426.pdf",
+        "microTopicId": "gs/agriculture/minimum-support-prices",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "The six-year Mission for Aatmanirbharta in Pulses has a special focus on ensuring 100 percent procurement at MSP of which crops?",
+        "options": [
+          "Urad, soyabean and masoor",
+          "Tur, urad and masoor",
+          "Masoor, chana and tur",
+          "Moong, tur and soyabean"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-1-044",
+        "year": 2026,
+        "num": 44,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-CDS-I-26-GENERAL-KNOWLEDGE-130426.pdf",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Which statement correctly defines the Infant Mortality Rate (IMR)?",
+        "options": [
+          "It is the average number of infants born to a woman over her lifetime.",
+          "It is the average number of infants born in a year per 1,000 deaths before attaining one year of age.",
+          "It is the number of deaths of infants under one year old per 1,000 live births in a year.",
+          "It is the number of deaths of infants under one year of age per year."
+        ]
+      },
+      {
+        "id": "cds-gs-2026-1-045",
+        "year": 2026,
+        "num": 45,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-CDS-I-26-GENERAL-KNOWLEDGE-130426.pdf",
+        "microTopicId": "gs/governance/government-bodies",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "Which index is used to assess the state of governance across States and Union Territories?",
+        "options": [
+          "Sustainable Governance Index",
+          "E-Governance Index",
+          "Urban Governance Index",
+          "Good Governance Index"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-1-047",
+        "year": 2026,
+        "num": 47,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-CDS-I-26-GENERAL-KNOWLEDGE-130426.pdf",
+        "microTopicId": "gs/modern-history/freedom-movement-personalities",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Who was called Rajya Guru by Gandhi in May 1915?",
+        "options": [
+          "Bal Gangadhar Tilak",
+          "Gopal Krishna Gokhale",
+          "G. G. Agarkar",
+          "Dadabhai Naoroji"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-1-048",
+        "year": 2026,
+        "num": 48,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-CDS-I-26-GENERAL-KNOWLEDGE-130426.pdf",
+        "microTopicId": "gs/modern-history/swadeshi-and-the-partition-of-bengal",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Consider the following statements about the Swadeshi Movement.\n1. It began in the Anti-Partition movement, launched in opposition to the British decision to partition Bengal.\n2. Aurobindo Ghosh supported extending the movement to the rest of India and turning swadeshi and boycott into a full-fledged political mass struggle.\nWhich statements are correct?",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-1-049",
+        "year": 2026,
+        "num": 49,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-CDS-I-26-GENERAL-KNOWLEDGE-130426.pdf",
+        "microTopicId": "gs/ancient-history/inscriptions-and-literary-sources",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Consider the following statements about the Junagadh inscription of Rudradaman.\n1. Its script is Kharosthi and its language is Prakrit.\n2. It records the restoration of a reservoir called Sudarshana Lake.\n3. It is undated.\nWhich statements are correct?",
+        "options": [
+          "1 only",
+          "2 only",
+          "1 and 2 only",
+          "1, 2 and 3"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-1-050",
+        "year": 2026,
+        "num": 50,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-CDS-I-26-GENERAL-KNOWLEDGE-130426.pdf",
+        "microTopicId": "gs/ancient-history/science-in-ancient-india",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "The Bower Manuscript is a valuable source on which subject in ancient India?",
+        "options": [
+          "Medicine",
+          "Mathematics",
+          "Astronomy",
+          "Chemistry"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-1-052",
+        "year": 2026,
+        "num": 52,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-CDS-I-26-GENERAL-KNOWLEDGE-130426.pdf",
+        "microTopicId": "gs/art-culture/cave-and-rock-cut-architecture",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Consider the following statements about Ranigumpha Cave in Odisha.\n1. It is plain and contains no murals or sculptures.\n2. It is two-storeyed.\n3. It has an oval courtyard.\nWhich statements are correct?",
+        "options": [
+          "1 only",
+          "2 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-2-001",
+        "year": 2026,
+        "num": 1,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/09/QP-CDSE-II-26-GENERAL-KNOWLEDGE-140926.pdf",
+        "microTopicId": "gs/polity/making-of-the-constitution-and-preamble",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Which statements about the Constituent Assembly of India are correct?\n1. Its members were chosen by indirect election by the members of the Provincial Legislative Assemblies.\n2. Indian princely states were given representation in the Constituent Assembly.",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-2-005",
+        "year": 2026,
         "num": 5,
         "exam": "cds",
         "session": "II",
-        "paperUrl": "https://www.adda247.com/jobs/wp-content/uploads/sites/14/2024/12/23122054/ELEMENTARY_MATHEMATICS-cds-2-2015.pdf",
-        "microTopicId": "csat/basic-numeracy/factors-and-divisors",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/09/QP-CDSE-II-26-GENERAL-KNOWLEDGE-140926.pdf",
+        "microTopicId": "gs/polity/constitutional-writs",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "Which writ literally means “you have the body”?",
+        "options": [
+          "Habeas corpus",
+          "Mandamus",
+          "Prohibition",
+          "Certiorari"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-2-006",
+        "year": 2026,
+        "num": 6,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/09/QP-CDSE-II-26-GENERAL-KNOWLEDGE-140926.pdf",
+        "microTopicId": "gs/polity/statutory-and-other-bodies",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Consider the following statements about the National Human Rights Commission of India.\n1. It can intervene in court proceedings involving human rights violations with the approval of the court.\n2. It can undertake research in the field of human rights.\n3. It cannot investigate a human rights violation on its own initiative.\nWhich statements are correct?",
+        "options": [
+          "1, 2 and 3",
+          "1 and 2 only",
+          "2 and 3 only",
+          "3 only"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-2-008",
+        "year": 2026,
+        "num": 8,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/09/QP-CDSE-II-26-GENERAL-KNOWLEDGE-140926.pdf",
+        "microTopicId": "gs/polity/reorganisation-of-states",
         "answer": "c",
         "answer_src": "reviewed",
-        "stem": "What is the largest natural number that divides every number of the form (n³ − n)(n − 2), where n is a natural number greater than 2?",
+        "stem": "Consider the following statements about the Union Territory of Dadra and Nagar Haveli and Daman and Diu.\n1. The merger was given effect by an Act of Parliament.\n2. Three seats in the House of the People were allocated after the merger.\n3. The jurisdiction of the Bombay High Court continues to extend to the territory.\nWhich statements are correct?",
         "options": [
-          "6",
-          "12",
-          "24",
-          "48"
+          "1, 2 and 3",
+          "2 and 3 only",
+          "1 and 3 only",
+          "2 only"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-2-009",
+        "year": 2026,
+        "num": 9,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/09/QP-CDSE-II-26-GENERAL-KNOWLEDGE-140926.pdf",
+        "microTopicId": "gs/polity/anti-defection-law",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Under the Constitution, which statements about disqualification on the ground of defection are correct?\n1. It does not apply to any nominated member of a House.\n2. It does not apply to a member who rejects the merger of their original political party and opts to function as a separate group.",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-2-011",
+        "year": 2026,
+        "num": 11,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/09/QP-CDSE-II-26-GENERAL-KNOWLEDGE-140926.pdf",
+        "microTopicId": "gs/economics/goods-and-services-tax",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "Which statements about GST in the course of inter-State trade or commerce are correct?\n1. Levy and collection are governed under Article 269A.\n2. GST on these supplies may not be levied and collected by the States.\n3. GST is apportioned between the Union and the States.",
+        "options": [
+          "1, 2 and 3",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1 only"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-2-012",
+        "year": 2026,
+        "num": 12,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/09/QP-CDSE-II-26-GENERAL-KNOWLEDGE-140926.pdf",
+        "microTopicId": "gs/polity/panchayati-raj",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "Which statements about the State Election Commissioner are correct?\n1. Preparation of electoral rolls for Panchayat elections takes place under the Commissioner’s direction.\n2. The Governor appoints the Commissioner on the advice of the Chief Election Commissioner of India.",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-2-015",
+        "year": 2026,
+        "num": 15,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/09/QP-CDSE-II-26-GENERAL-KNOWLEDGE-140926.pdf",
+        "microTopicId": "gs/polity/governor-and-state-executive",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Consider the following statements about an Ordinance promulgated under Article 213.\n1. It shall be laid before the State Legislative Assembly or, where there is a Legislative Council, before both Houses.\n2. It shall cease to operate two months after the Legislature reassembles.\n3. The Governor may withdraw it at any time.\nWhich statements are correct?",
+        "options": [
+          "1 only",
+          "3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-2-028",
+        "year": 2026,
+        "num": 28,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/09/QP-CDSE-II-26-GENERAL-KNOWLEDGE-140926.pdf",
+        "microTopicId": "gs/environment/threatened-species-and-conservation",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Which of the following is a key programme of India to conserve wildlife and protect endangered species?",
+        "options": [
+          "Humpback Whale Project",
+          "International Big Cat Alliance",
+          "International Gorilla Conservation Programme",
+          "International Rhino Foundation"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-2-029",
+        "year": 2026,
+        "num": 29,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/09/QP-CDSE-II-26-GENERAL-KNOWLEDGE-140926.pdf",
+        "microTopicId": "gs/environment/mangrove-ecology-and-coastal-protection",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Which statements are correct?\n1. Mangroves are natural buffers against cyclones, storm surges and coastal erosion.\n2. Recognising this, India implemented the Mangrove Initiative for Shoreline Habitats and Tangible Incomes (MISHTI).",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-2-031",
+        "year": 2026,
+        "num": 31,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/09/QP-CDSE-II-26-GENERAL-KNOWLEDGE-140926.pdf",
+        "microTopicId": "gs/environment/ramsar-wetlands",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "Which were India’s first Ramsar-accredited Wetland Cities?\n1. Udaipur\n2. Patna\n3. Indore\n4. Bhubaneswar",
+        "options": [
+          "1 and 3",
+          "1 and 4",
+          "2 and 3",
+          "3 and 4"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-2-032",
+        "year": 2026,
+        "num": 32,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/09/QP-CDSE-II-26-GENERAL-KNOWLEDGE-140926.pdf",
+        "microTopicId": "gs/geography/atmosphere",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "Which statements about the stages of evolution of the present atmosphere are correct?\n1. The first stage is marked by the loss of the primordial atmosphere.\n2. In the second stage, Earth’s hot interior contributed to the evolution of the atmosphere.\n3. The living world modified the composition of the atmosphere through photosynthesis.",
+        "options": [
+          "1 and 2 only",
+          "1 and 3 only",
+          "2 and 3 only",
+          "1, 2 and 3"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-2-033",
+        "year": 2026,
+        "num": 33,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/09/QP-CDSE-II-26-GENERAL-KNOWLEDGE-140926.pdf",
+        "microTopicId": "gs/geography/rocks-and-geomorphology",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Consider the following statements about earthquakes.\n1. Collapse earthquakes are the most common.\n2. Tsunamis are waves generated by tremors, and are not earthquakes in themselves.\n3. Earthquakes of magnitude 8 or higher are quite rare, whereas tiny earthquakes occur almost every minute.\nWhich statements are correct?",
+        "options": [
+          "1 and 2 only",
+          "1 and 3 only",
+          "2 and 3 only",
+          "1, 2 and 3"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-2-034",
+        "year": 2026,
+        "num": 34,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/09/QP-CDSE-II-26-GENERAL-KNOWLEDGE-140926.pdf",
+        "microTopicId": "gs/geography/atmosphere",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Consider the following statements about water vapour.\n1. It is a variable gas in the atmosphere and decreases with altitude.\n2. In dry and cold desert and polar regions, it may be less than one percent of the air.\nWhich statements are correct?",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-2-035",
+        "year": 2026,
+        "num": 35,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/09/QP-CDSE-II-26-GENERAL-KNOWLEDGE-140926.pdf",
+        "microTopicId": "gs/geography/rocks-and-geomorphology",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Which statements about river terraces are correct?\n1. They are surfaces marking old valley floors or floodplain levels.\n2. They may be bedrock surfaces without alluvial cover or alluvial terraces consisting of stream deposits.\n3. They are products of deposition because they result from a stream eroding vertically into its own depositional floodplain.",
+        "options": [
+          "1 only",
+          "1 and 2 only",
+          "2 and 3 only",
+          "1, 2 and 3"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-2-042",
+        "year": 2026,
+        "num": 42,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/09/QP-CDSE-II-26-GENERAL-KNOWLEDGE-140926.pdf",
+        "microTopicId": "gs/economics/fiscal-deficit-and-public-borrowing",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Which of the following best explains the crowding-in effect observed in India?",
+        "options": [
+          "Reduction in private sector borrowing",
+          "Public investment leading to an increase in private investment",
+          "Decline in fiscal deficit",
+          "Increase in imports due to higher demand"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-2-043",
+        "year": 2026,
+        "num": 43,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/09/QP-CDSE-II-26-GENERAL-KNOWLEDGE-140926.pdf",
+        "microTopicId": "gs/economics/current-and-capital-accounts",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Which statements are correct?\n1. India runs a current account deficit.\n2. Merchandise imports of India exceed exports.",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-2-044",
+        "year": 2026,
+        "num": 44,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/09/QP-CDSE-II-26-GENERAL-KNOWLEDGE-140926.pdf",
+        "microTopicId": "gs/governance/ayushman-bharat-and-pm-jay",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Consider the following statements about Ayushman Bharat Pradhan Mantri Jan Arogya Yojana.\n1. It provides health insurance coverage to vulnerable families.\n2. It covers secondary and tertiary care hospitalisation.\n3. It is applicable to all citizens irrespective of income.\nWhich statements are correct?",
+        "options": [
+          "1 only",
+          "2 only",
+          "1 and 2",
+          "2 and 3"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-2-045",
+        "year": 2026,
+        "num": 45,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/09/QP-CDSE-II-26-GENERAL-KNOWLEDGE-140926.pdf",
+        "microTopicId": "gs/economics/fiscal-deficit-and-public-borrowing",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "India’s fiscal deficit widens significantly due to increased government spending on subsidies while tax revenue remains unchanged. Which is the most likely consequence?",
+        "options": [
+          "Inflation will rise, interest rates will fall, and private investment will increase.",
+          "Inflation will rise, interest rates may rise, and private investment may slow down.",
+          "Inflation will fall, interest rates will rise, and private investment will increase.",
+          "Inflation will fall, interest rates will fall, and GDP growth will accelerate."
+        ]
+      },
+      {
+        "id": "cds-gs-2026-2-077",
+        "year": 2026,
+        "num": 77,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/09/QP-CDSE-II-26-GENERAL-KNOWLEDGE-140926.pdf",
+        "microTopicId": "gs/ancient-history/indus-valley-civilisation",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "How many of the following Harappan sites are correctly matched to their modern state or region?\n1. Bhirrana — Haryana\n2. Ganweriwala — Punjab (Pakistan)\n3. Dholavira — Gujarat\n4. Farmana — Uttar Pradesh",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-2-078",
+        "year": 2026,
+        "num": 78,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/09/QP-CDSE-II-26-GENERAL-KNOWLEDGE-140926.pdf",
+        "microTopicId": "gs/ancient-history/indus-valley-civilisation",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Which statements about the Harappans are correct?\n1. They were the first to grow cotton in Eurasia.\n2. They consumed turmeric, ginger and banana.",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-2-080",
+        "year": 2026,
+        "num": 80,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/09/QP-CDSE-II-26-GENERAL-KNOWLEDGE-140926.pdf",
+        "microTopicId": "gs/ancient-history/other-schools-of-thought",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Which school of thought believed that the material world is the only thing that exists and that there can be no life after death?",
+        "options": [
+          "Vaisheshika",
+          "Ajivika",
+          "Charvaka",
+          "Nyaya"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-2-081",
+        "year": 2026,
+        "num": 81,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/09/QP-CDSE-II-26-GENERAL-KNOWLEDGE-140926.pdf",
+        "microTopicId": "gs/art-culture/temple-architecture",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "Which statements are correct?\n1. The Dasavatara temple at Deogarh is a Gupta period building.\n2. The Bhitargaon temple is built of dressed stone.",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-1-073",
+        "year": 2026,
+        "num": 73,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-CDS-I-26-GENERAL-KNOWLEDGE-130426.pdf",
+        "microTopicId": "gs/geography/mountains-and-landforms",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Consider the following statements about the Northwestern Himalayas.\n1. Karewa formations in Kashmir consist of thick deposits of glacial clay and other materials embedded with moraines.\n2. Pangong Tso and Tso Moriri in Ladakh are freshwater lakes.\n3. The Jhelum exhibits meanders in the Kashmir Valley.\nWhich statements are correct?",
+        "options": [
+          "1 only",
+          "1 and 3 only",
+          "2 and 3 only",
+          "1, 2 and 3"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-1-076",
+        "year": 2026,
+        "num": 76,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-CDS-I-26-GENERAL-KNOWLEDGE-130426.pdf",
+        "microTopicId": "gs/agriculture/soils",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "Consider the following statements about the black soils of India.\n1. They cover most of the Deccan Plateau.\n2. Also known as regur, they are generally clayey, deep and impermeable.\n3. Since they are impermeable, rainfed crops do not grow well in them.\nWhich statements are correct?",
+        "options": [
+          "1 and 2 only",
+          "2 only",
+          "1, 2 and 3",
+          "3 only"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-1-077",
+        "year": 2026,
+        "num": 77,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-CDS-I-26-GENERAL-KNOWLEDGE-130426.pdf",
+        "microTopicId": "gs/geography/rivers-and-drainage",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Which river is also known as the Dihang in Northeast India?",
+        "options": [
+          "Dikhow",
+          "Brahmaputra",
+          "Subansiri",
+          "Teesta"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-1-078",
+        "year": 2026,
+        "num": 78,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-CDS-I-26-GENERAL-KNOWLEDGE-130426.pdf",
+        "microTopicId": "gs/geography/mountains-and-landforms",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "In which valley is Shipki La, a high-altitude pass in the Himalayas, located?",
+        "options": [
+          "Chumbi Valley",
+          "Brahmaputra Valley",
+          "Satluj Valley",
+          "Teesta Valley"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-1-080",
+        "year": 2026,
+        "num": 80,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-CDS-I-26-GENERAL-KNOWLEDGE-130426.pdf",
+        "microTopicId": "gs/environment/protected-areas",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "Which pair of national park and location is incorrectly matched?",
+        "options": [
+          "Ranthambore — Rajasthan",
+          "Gir — Gujarat",
+          "Nandankanan — Odisha",
+          "Keibul Lamjao — Arunachal Pradesh"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-1-083",
+        "year": 2026,
+        "num": 83,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-CDS-I-26-GENERAL-KNOWLEDGE-130426.pdf",
+        "microTopicId": "gs/geography/world-water-bodies",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "Consider the following statements about the Sargasso Sea.\n1. It is the only sea without a land boundary.\n2. It records the lowest salinity in the Atlantic Ocean.\nWhich statements are correct?",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-1-088",
+        "year": 2026,
+        "num": 88,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-CDS-I-26-GENERAL-KNOWLEDGE-130426.pdf",
+        "microTopicId": "gs/governance/rural-and-farm-schemes",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Which statements about the Saansad Adarsh Gram Yojana (SAGY) are correct?\n1. It comes under the Ministry of Parliamentary Affairs.\n2. It was launched in 2014 on the birth anniversary of Jayaprakash Narayan.\n3. Mahatma Gandhi’s vision of Gram Swaraj is the inspiration behind it.",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1, 2 and 3",
+          "3 only"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-1-089",
+        "year": 2026,
+        "num": 89,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-CDS-I-26-GENERAL-KNOWLEDGE-130426.pdf",
+        "microTopicId": "gs/polity/president",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "How many of the following former Presidents of India also served as Vice-President?\n1. Dr. Sarvepalli Radhakrishnan\n2. Dr. Zakir Hussain\n3. Neelam Sanjiva Reddy",
+        "options": [
+          "None",
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      {
+        "id": "cds-gs-2026-2-016",
+        "year": 2026,
+        "num": 16,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/09/QP-CDSE-II-26-GENERAL-KNOWLEDGE-140926.pdf",
+        "microTopicId": "gs/international-relations/neighbourhood-and-regional-groupings",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "Which group consists of the members of Mekong-Ganga Cooperation (MGC)?",
+        "options": [
+          "India, Cambodia, Lao PDR, Myanmar, Thailand and Vietnam",
+          "India, Bangladesh, Lao PDR, Myanmar, Thailand and Vietnam",
+          "India, Bangladesh and Myanmar",
+          "India, Bangladesh, Myanmar and Sri Lanka"
         ]
       }
-    ]
+    ],
+    "csat": []
   }
 }
