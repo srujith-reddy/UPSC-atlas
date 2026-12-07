@@ -19,3 +19,21 @@ single stem-rule match, `source` for an imported classification, and
 retain the imported mapping where available so the question remains browseable.
 Review `review-needed` and `source` entries before treating this data as an
 editorially verified question bank.
+
+## Ordering and terminology
+
+The catalog uses chronological periods for history and a syllabus or
+prerequisite sequence for other subjects. Keep cross-period themes after
+the historical sequence where they do not belong to a single era. Keep
+broad sub-topics before named examples where dates do not determine order.
+The catalog order drives the filters and the year-wise Analysis table.
+
+The hierarchy is maintained for Prepverse. The references below inform its
+terminology and scope.
+
+- [UPSC Civil Services Examination notification and syllabus, 2026](https://www.upsc.gov.in/uploads/2026/05/Civil-Services-Preliminary-Examination-2026-Notice-E.pdf)
+- [Drishti IAS Prelims syllabus](https://www.drishtiias.com/upsc-syllabus)
+- [Drishti IAS Indus Valley Civilization notes](https://www.drishtiias.com/to-the-points/paper1/indus-valley-civilization)
+- [ClearIAS Modern Indian History](https://www.clearias.com/modern-indian-history/)
+- [ClearIAS CSAT](https://www.clearias.com/csat/)
+- [ClearIAS Basic Numeracy](https://www.clearias.com/basic-numeracy/)
