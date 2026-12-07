@@ -7,7 +7,6 @@ import Pyq from './pages/Pyq.jsx'
 import MapsPage from './maps/MapsPage.jsx'
 import CommandBar from './CommandBar.jsx'
 import Timer from './Timer.jsx'
-import DesktopModePrompt from './DesktopModePrompt.jsx'
 import Account from './pages/Account.jsx'
 import { useAccount } from './AccountContext.jsx'
 
@@ -41,7 +40,6 @@ export default function App() {
           <Link to="/account" className="topnav__link topnav__account">{user ? 'My progress' : 'Sign in'}</Link>
         </nav>
       </header>
-      <DesktopModePrompt />
       <CommandBar />
       <Timer />
       <main className="main">

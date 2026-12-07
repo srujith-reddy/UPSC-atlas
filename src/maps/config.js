@@ -131,7 +131,7 @@ export const INDIA_LAYERS = [
   {
     group: 'Political',
     items: [
-      { id: 'states', label: 'State / UT boundaries', color: '#94a3b8', on: true, base: true },
+      { id: 'states', label: 'State / UT boundaries', color: '#94a3b8', on: true, base: true, poly: 'india/states.geojson' },
     ],
   },
 ]
@@ -140,7 +140,7 @@ export const WORLD_LAYERS = [
   {
     group: 'Political',
     items: [
-      { id: 'countries', label: 'Countries', color: '#94a3b8', on: true, base: true },
+      { id: 'countries', label: 'Countries', color: '#94a3b8', on: true, base: true, poly: 'world/countries.geojson' },
     ],
   },
   {

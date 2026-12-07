@@ -8,6 +8,13 @@ import Sign from './Sign.jsx'
 import { matchFeatures, fuzzyName } from '../CommandBar.jsx'
 
 const DATA = '/data/'
+const MOBILE_MAP = '(max-width: 820px)'
+const isMobileMap = () => window.matchMedia(MOBILE_MAP).matches
+
+function mapPadding(map, desktop, sheetFraction = 0) {
+  if (map.getContainer().clientWidth > 820) return desktop
+  return { top: 24, right: 54, bottom: 24 + Math.round(map.getContainer().clientHeight * sheetFraction), left: 24 }
+}
 
 function bboxOf(geom) {
   let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity
@@ -83,6 +90,7 @@ export default function MapsPage() {
   const mapEl = useRef(null)
   const mapRef = useRef(null)
   const [ready, setReady] = useState(false)
+  const [mapUnavailable, setMapUnavailable] = useState(false)
   const [data, setData] = useState({})
   const [visible, setVisible] = useState(() => Object.fromEntries(items.map((i) => [i.id, i.on])))
   const [hillshade, setHillshade] = useState(true)
@@ -91,7 +99,7 @@ export default function MapsPage() {
   const [tab, setTab] = useState('layers')
   const [hidden, setHidden] = useState({})        // per-feature toggles: { layerId: { rowKey: {id, name} } }
   const [openIdx, setOpenIdx] = useState({})      // expanded layers in the Index tab
-  const [panelOpen, setPanelOpen] = useState(true)
+  const [panelOpen, setPanelOpen] = useState(() => !isMobileMap())
   const [jump, setJump] = useState(null)          // { tab, id }: scroll to (and flash) a layer row after switching tabs
   const [err, setErr] = useState(null)
   const [selStates, setSelStates] = useState([])  // states / UTs picked by double-click, in order
@@ -99,6 +107,13 @@ export default function MapsPage() {
   const baseFilters = useRef({})
   const selRef = useRef([])
   useEffect(() => { selRef.current = selStates }, [selStates])
+
+  useEffect(() => {
+    const layout = window.matchMedia(MOBILE_MAP)
+    const syncPanel = () => setPanelOpen(!layout.matches)
+    layout.addEventListener('change', syncPanel)
+    return () => layout.removeEventListener('change', syncPanel)
+  }, [])
 
   // reset UI state when switching region
   useEffect(() => {
@@ -184,19 +199,27 @@ export default function MapsPage() {
     if (!mapEl.current) return
     setReady(false)
     const v = VIEWS[region]
-    const map = new maplibregl.Map({
-      container: mapEl.current,
-      style: baseStyle(region),
-      center: v.center,
-      zoom: v.zoom,
-      minZoom: v.minZoom,
-      maxZoom: 13,
-      attributionControl: false,
-      renderWorldCopies: region === 'world',
-      dragRotate: false,
-      pitchWithRotate: false,
-      doubleClickZoom: region !== 'india', // India: double-click / double-tap opens the state view
-    })
+    setMapUnavailable(false)
+    let map
+    try {
+      map = new maplibregl.Map({
+        container: mapEl.current,
+        style: baseStyle(region),
+        center: region === 'world' && isMobileMap() ? [0, 15] : v.center,
+        zoom: region === 'world' && isMobileMap() ? v.minZoom : v.zoom,
+        minZoom: v.minZoom,
+        maxZoom: 13,
+        attributionControl: false,
+        renderWorldCopies: region === 'world',
+        dragRotate: false,
+        pitchWithRotate: false,
+        doubleClickZoom: region !== 'india', // India: double-click / double-tap opens the state view
+      })
+    } catch {
+      setMapUnavailable(true)
+      setPanelOpen(true)
+      return
+    }
     map.touchZoomRotate.disableRotation()
     map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'bottom-right')
     map.addControl(new maplibregl.ScaleControl({ unit: 'metric' }), 'bottom-left')
@@ -249,7 +272,7 @@ export default function MapsPage() {
           clearTimer = setTimeout(() => { setSelStates([]); setActiveState(null) }, 320)
         }
       }
-      const feats = map.queryRenderedFeatures(near(e.point, region === 'world' ? 9 : 7), { layers: clickable.filter((id) => map.getLayer(id)) })
+      const feats = map.queryRenderedFeatures(near(e.point, isMobileMap() ? 12 : region === 'world' ? 9 : 7), { layers: clickable.filter((id) => map.getLayer(id)) })
       if (!feats.length) {
         if (region === 'india') {
           const st = map.queryRenderedFeatures(e.point, { layers: ['india-land'] })[0]
@@ -347,10 +370,11 @@ export default function MapsPage() {
       x0 = Math.min(x0, b[0]); y0 = Math.min(y0, b[1]); x1 = Math.max(x1, b[2]); y1 = Math.max(y1, b[3])
     }
     if (x0 === Infinity) return
-    map.fitBounds([[x0, y0], [x1, y1]], { padding: { top: 40, bottom: 40, left: panelOpen ? 380 : 40, right: 400 }, maxZoom: 9, duration: 900 })
+    map.fitBounds([[x0, y0], [x1, y1]], { padding: mapPadding(map, { top: 40, bottom: 40, left: panelOpen ? 380 : 40, right: 400 }, 0.49), maxZoom: 9, duration: 900 })
   }
 
   function openState(name) {
+    if (isMobileMap()) setPanelOpen(false)
     setSelected(null) // the double-click's first click may have opened a feature card
     setActiveState(name)
     setSelStates((cur) => {
@@ -477,7 +501,7 @@ export default function MapsPage() {
         const map = mapRef.current
         const b = found.reduce((a, r) => [Math.min(a[0], r.bbox[0]), Math.min(a[1], r.bbox[1]), Math.max(a[2], r.bbox[2]), Math.max(a[3], r.bbox[3])],
           [Infinity, Infinity, -Infinity, -Infinity])
-        map?.fitBounds([[b[0], b[1]], [b[2], b[3]]], { padding: { top: 80, bottom: 80, left: panelOpen ? 380 : 60, right: 60 }, maxZoom: 9, duration: 900 })
+        map?.fitBounds([[b[0], b[1]], [b[2], b[3]]], { padding: mapPadding(map, { top: 80, bottom: 80, left: panelOpen ? 380 : 60, right: 60 }), maxZoom: 9, duration: 900 })
       }
     } else if (selected && found.some((r) => r.layer === selected.layer && r.props.name === selected.props.name)) setSelected(null)
     const names = [...new Set(found.map((r) => `${r.props.name}`))]
@@ -500,21 +524,29 @@ export default function MapsPage() {
   const results = useMemo(() => {
     const q = query.trim().toLowerCase()
     if (q.length < 2) return []
-    const exact = index.filter((r) => r.props.name.toLowerCase().includes(q) ||
-      (r.props.state || '').toLowerCase().includes(q) || (r.props.river || '').toLowerCase().includes(q))
-    // nothing spelled that way: allow a small typo (e.g. "thullier" finds Mount Thuillier)
-    return (exact.length ? exact : index.filter((r) => fuzzyName(r.props.name, q))).slice(0, 40)
+    const names = index.filter((r) => r.props.name.toLowerCase() === q)
+    const related = index.filter((r) => r.props.name.toLowerCase() !== q && (
+      r.props.name.toLowerCase().includes(q) || (r.props.state || '').toLowerCase().includes(q) ||
+      (r.props.river || '').toLowerCase().includes(q)
+    ))
+    const matches = [...names, ...related]
+    // Allow a small typo when no direct match is found.
+    return (matches.length ? matches : index.filter((r) => fuzzyName(r.props.name, q))).slice(0, 40)
   }, [query, index])
 
   function focus(r) {
     const map = mapRef.current
-    if (!map) return
+    if (isMobileMap()) setPanelOpen(false)
     setVisible((v) => ({ ...v, [r.layer]: true }))
     if (hidden[r.layer]?.[rowKey(r.props)]) toggleFeature(r, true)
     setSelected({ layer: r.layer, props: r.props })
+    if (!map) return
     const [x0, y0, x1, y1] = r.bbox
-    if (x1 - x0 < 0.02 && y1 - y0 < 0.02) map.flyTo({ center: [x0, y0], zoom: Math.max(map.getZoom(), 8), duration: 900 })
-    else map.fitBounds([[x0, y0], [x1, y1]], { padding: { top: 80, bottom: 80, left: panelOpen ? 380 : 60, right: selStates.length ? 400 : 60 }, maxZoom: 10, duration: 900 })
+    const padding = mapPadding(map, { top: 80, bottom: 80, left: panelOpen ? 380 : 60, right: selStates.length ? 400 : 60 }, 0.36)
+    if (x1 - x0 < 0.02 && y1 - y0 < 0.02) {
+      const offset = isMobileMap() ? [(padding.left - padding.right) / 2, (padding.top - padding.bottom) / 2] : [0, 0]
+      map.flyTo({ center: [x0, y0], zoom: Math.max(map.getZoom(), 8), duration: 900, offset })
+    } else map.fitBounds([[x0, y0], [x1, y1]], { padding, maxZoom: 10, duration: 900 })
   }
 
   const counts = useMemo(() => {
@@ -549,8 +581,16 @@ export default function MapsPage() {
   }, [jump, tab, indexLayers.length])
 
   return (
-    <div className={`atlas${region === 'india' && selStates.length ? ' has-states' : ''}`}>
-      <aside className={`atlas__panel ${panelOpen ? '' : 'is-collapsed'}`}>
+    <div className={`atlas${region === 'india' && selStates.length ? ' has-states' : ''}${panelOpen ? ' has-browser' : ''}${selected ? ' has-info' : ''}`}>
+      <div className="atlas__mobile-tools" role="group" aria-label="Map controls">
+        <div className="seg" aria-label="Map region" role="group">
+          <button aria-pressed={region === 'india'} className={region === 'india' ? 'is-on' : ''} onClick={() => navigate('/essentials/maps/india')}>India</button>
+          <button aria-pressed={region === 'world'} className={region === 'world' ? 'is-on' : ''} onClick={() => navigate('/essentials/maps/world')}>World</button>
+        </div>
+        <button className="atlas__browse" aria-expanded={panelOpen} aria-controls="atlas-browser"
+          onClick={() => setPanelOpen((open) => !open)}>{panelOpen ? 'Close browser' : 'Search & layers'}</button>
+      </div>
+      <aside id="atlas-browser" inert={!panelOpen ? '' : undefined} className={`atlas__panel ${panelOpen ? '' : 'is-collapsed'}`}>
         <div className="atlas__head">
           <Link to="/essentials" className="crumb">Essentials / Atlas</Link>
           <div className="seg">
@@ -559,7 +599,7 @@ export default function MapsPage() {
           </div>
           <div className="search">
             <svg viewBox="0 0 20 20" width="15" height="15" aria-hidden><path fill="currentColor" d="M8.5 3a5.5 5.5 0 1 0 3.4 9.83l3.63 3.64 1.06-1.06-3.63-3.64A5.5 5.5 0 0 0 8.5 3Zm0 1.5a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z" /></svg>
-            <input value={query} onChange={(e) => setQuery(e.target.value)}
+            <input aria-label="Search map features" value={query} onChange={(e) => setQuery(e.target.value)}
               placeholder={region === 'india' ? 'Search parks, rivers, passes, states…' : 'Search countries, seas, ranges…'} />
             {query && <button className="search__x" onClick={() => setQuery('')} aria-label="Clear">×</button>}
           </div>
@@ -672,12 +712,14 @@ export default function MapsPage() {
         {err && <p className="error">{err}</p>}
       </aside>
 
-      <button className="panel-toggle" onClick={() => setPanelOpen((o) => !o)} aria-label="Toggle panel">
+      <button className="panel-toggle" onClick={() => setPanelOpen((o) => !o)} aria-label="Toggle panel" aria-expanded={panelOpen} aria-controls="atlas-browser">
         {panelOpen ? '‹' : '›'}
       </button>
 
       <div ref={mapEl} className="atlas__map" />
-      {!ready && <div className="loading">Loading map…</div>}
+      {!ready && <div className="loading" role="status">
+        {mapUnavailable ? 'The interactive map is unavailable. You can still search and browse places.' : 'Loading map…'}
+      </div>}
 
       {region === 'india' && selStates.length > 0 && (
         <aside className="state-side">
@@ -722,7 +764,7 @@ function InfoCard({ sel, items, onClose, onState, shifted }) {
   const it = items.find((i) => i.id === sel.layer)
   return (
     <div className={`info${shifted ? ' info--shifted' : ''}`}>
-      <button className="info__x" onClick={onClose} aria-label="Close">×</button>
+      <button className="info__x" onClick={onClose} aria-label="Close place details">×</button>
       <span className="info__kind" style={{ color: it?.color }}>{it?.label || p.type}</span>
       <h2>{p.name}</h2>
       <dl>
