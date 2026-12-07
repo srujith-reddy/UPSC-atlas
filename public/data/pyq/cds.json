@@ -344,6 +344,1086 @@
         ]
       },
       {
+        "id": "cds-gs-2025-1-001",
+        "year": 2025,
+        "num": 1,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-3-1.pdf",
+        "microTopicId": "gs/geography/rocks-and-geomorphology",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Consider the following statements about secondary waves (S-waves) generated during an earthquake.\n1. They create troughs and crests in the material through which they pass.\n2. The direction of vibration is perpendicular to the wave direction in the vertical plane.\nWhich statements are correct?",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-1-004",
+        "year": 2025,
+        "num": 4,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-3-1.pdf",
+        "microTopicId": "gs/geography/weather-and-climatology",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Consider the following statements about surface temperature inversion.\n1. It causes instability in the lower layers of the atmosphere.\n2. It commonly lasts for a few hours until the Sun comes up.\nWhich statements are correct?",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-1-005",
+        "year": 2025,
+        "num": 5,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-3-1.pdf",
+        "microTopicId": "gs/geography/weather-and-climatology",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Identify the clouds from these characteristics.\n1. They look like cotton wool.\n2. They exist in patches and have flat bases.\n3. They generally form at a height of 4 to 7 km.",
+        "options": [
+          "Cirrus",
+          "Cumulus",
+          "Nimbus",
+          "Stratus"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-1-006",
+        "year": 2025,
+        "num": 6,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-3-1.pdf",
+        "microTopicId": "gs/geography/climatic-and-natural-regions",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "Identify the climate from these characteristics.\n1. The temperature is high throughout the year.\n2. Rainfall is variable, with a short wet season and a longer dry season.\n3. Sudan and Paraguay have examples of this climate.",
+        "options": [
+          "Subtropical steppe",
+          "Mid-latitude steppe",
+          "Tropical monsoon",
+          "Tropical wet and dry"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-1-008",
+        "year": 2025,
+        "num": 8,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-3-1.pdf",
+        "microTopicId": "gs/agriculture/soils",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Which statements about humus are correct?\n1. It is a dark-coloured amorphous substance.\n2. Being colloidal in nature, it serves as a reservoir of nutrients.",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-1-009",
+        "year": 2025,
+        "num": 9,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-3-1.pdf",
+        "microTopicId": "gs/environment/protected-areas",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Which biosphere reserve is spread over three Indian states?",
+        "options": [
+          "Dehang Debang",
+          "Nilgiris",
+          "Nokrek",
+          "Seshachalam"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-1-010",
+        "year": 2025,
+        "num": 10,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-3-1.pdf",
+        "microTopicId": "gs/geography/world-water-bodies",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Through which European capital does the Danube not flow?",
+        "options": [
+          "Belgrade",
+          "Budapest",
+          "Prague",
+          "Vienna"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-1-011",
+        "year": 2025,
+        "num": 11,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-3-1.pdf",
+        "microTopicId": "gs/geography/places-in-the-world",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Which statements about Easter Island, a UNESCO World Heritage Site, are correct?\n1. It is part of the Polynesia group of islands.\n2. It is a territory of Chile.",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-1-012",
+        "year": 2025,
+        "num": 12,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-3-1.pdf",
+        "microTopicId": "gs/environment/threatened-species-and-conservation",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "Which of the following is home to endangered mountain gorillas in Africa?",
+        "options": [
+          "Mount Kenya",
+          "Mount Kilimanjaro",
+          "Ngorongoro Crater",
+          "Virunga Mountains"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-1-016",
+        "year": 2025,
+        "num": 16,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-3-1.pdf",
+        "microTopicId": "gs/geography/mountains-and-landforms",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "What is the correct order of the following mountain ranges from north to south?\n1. Karakoram\n2. Kunlun\n3. Ladakh\n4. Zaskar",
+        "options": [
+          "1, 2, 3, 4",
+          "1, 2, 4, 3",
+          "2, 1, 4, 3",
+          "2, 1, 3, 4"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-1-017",
+        "year": 2025,
+        "num": 17,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-3-1.pdf",
+        "microTopicId": "gs/agriculture/soil-salinity-and-alkalinity",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Which statements about saline soils in India are correct?\n1. They are rich in nitrogen.\n2. They occur in arid and semi-arid regions and in waterlogged and swampy areas.",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-1-018",
+        "year": 2025,
+        "num": 18,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-3-1.pdf",
+        "microTopicId": "gs/geography/rivers-and-drainage",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "On which river is the Salal Power Project situated?",
+        "options": [
+          "Chenab",
+          "Jhelum",
+          "Nubra",
+          "Shyok"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-1-019",
+        "year": 2025,
+        "num": 19,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-3-1.pdf",
+        "microTopicId": "gs/geography/rivers-and-drainage",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Which of the following tributaries of the Indus does not originate in the Himalayas?",
+        "options": [
+          "Gilgit",
+          "Gomal",
+          "Hunza",
+          "Zaskar"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-1-022",
+        "year": 2025,
+        "num": 22,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-3-1.pdf",
+        "microTopicId": "gs/science-tech/physics",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "Which rule determines the direction of the magnetic field around a straight current-carrying conductor?",
+        "options": [
+          "Right-hand thumb rule",
+          "Fleming’s left-hand rule",
+          "Fleming’s right-hand rule",
+          "Hund’s rule"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-1-029",
+        "year": 2025,
+        "num": 29,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-3-1.pdf",
+        "microTopicId": "gs/science-tech/physics",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Which of the following is used in a simple microscope?",
+        "options": [
+          "Diverging lens",
+          "Concave mirror",
+          "Converging lens",
+          "Plane mirror"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-1-031",
+        "year": 2025,
+        "num": 31,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-3-1.pdf",
+        "microTopicId": "gs/ancient-history/jain-teachings",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Which of the following is one of the three gems (triratna) of Jainism?",
+        "options": [
+          "Brahmacharya",
+          "Samyag-darshana",
+          "Sunrita",
+          "Asteya"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-1-032",
+        "year": 2025,
+        "num": 32,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-3-1.pdf",
+        "microTopicId": "gs/ancient-history/harappan-crafts-and-trade",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Which motif does not appear on Harappan seals?",
+        "options": [
+          "Humped bull",
+          "Elephant",
+          "Lion",
+          "Crocodile"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-1-034",
+        "year": 2025,
+        "num": 34,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-3-1.pdf",
+        "microTopicId": "gs/ancient-history/ashokan-edicts",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "Which statement about Ashoka’s inscriptions is correct?",
+        "options": [
+          "The Major Rock Edict found in Kerala is in Sanskrit.",
+          "Minor Rock Edicts in Bihar are found only in Pataliputra.",
+          "The Dhauli Major Rock Edict mentions the Kalinga War.",
+          "Kalsi in Uttarakhand is a site of Major Rock Edicts."
+        ]
+      },
+      {
+        "id": "cds-gs-2025-1-044",
+        "year": 2025,
+        "num": 44,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-3-1.pdf",
+        "microTopicId": "gs/ancient-history/early-vedic-religion",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Which statement about Rig Vedic goddesses is correct?",
+        "options": [
+          "Ushas represents freedom from sickness.",
+          "Sinivali bestows children.",
+          "Aditi is the goddess of dawn.",
+          "Raka is the goddess of speech."
+        ]
+      },
+      {
+        "id": "cds-gs-2025-1-048",
+        "year": 2025,
+        "num": 48,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-3-1.pdf",
+        "microTopicId": "gs/art-culture/languages-and-literature",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "In which work did Amir Khusrau praise India’s climate, languages including Sanskrit, arts, music and even its animals?",
+        "options": [
+          "Ijaz-i Khusrawi",
+          "Dewal Rani Khizr Khani",
+          "Khazainul Futuh",
+          "Nuh Sipihr"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-1-050",
+        "year": 2025,
+        "num": 50,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-3-1.pdf",
+        "microTopicId": "gs/ancient-history/mauryas-and-ashoka",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "Which present-day territory lay outside the limits of Ashoka’s empire?",
+        "options": [
+          "Brahmaputra valley, Assam",
+          "Baluchistan",
+          "North Bengal",
+          "Kashmir valley"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-1-081",
+        "year": 2025,
+        "num": 81,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-3-1.pdf",
+        "microTopicId": "gs/economics/goods-and-services-tax",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "Which constitutional amendment introduced GST in the course of inter-State trade or commerce?",
+        "options": [
+          "101st Amendment Act",
+          "102nd Amendment Act",
+          "104th Amendment Act",
+          "106th Amendment Act"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-1-082",
+        "year": 2025,
+        "num": 82,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-3-1.pdf",
+        "microTopicId": "gs/international-relations/united-nations-and-its-agencies",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "Which UN agency has received the Nobel Prize more than once?",
+        "options": [
+          "ILO",
+          "WFP",
+          "UNICEF",
+          "UNHCR"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-1-083",
+        "year": 2025,
+        "num": 83,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-3-1.pdf",
+        "microTopicId": "gs/polity/statutory-and-other-bodies",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "How many statements about the Central Vigilance Commission are correct?\n1. The President appoints the Central Vigilance Commissioner.\n2. The Minister of Home Affairs is a member of the committee that recommends the appointment.\n3. In certain circumstances, the leader of the largest opposition group in the Lok Sabha can be on the committee.",
+        "options": [
+          "None",
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-1-086",
+        "year": 2025,
+        "num": 86,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-3-1.pdf",
+        "microTopicId": "gs/polity/statutory-and-other-bodies",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "Which statements about the National Commission for Women are correct?\n1. It is a statutory body.\n2. It reviews constitutional and legal safeguards for women.\n3. It advises the government on policy matters affecting women.",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-1-087",
+        "year": 2025,
+        "num": 87,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-3-1.pdf",
+        "microTopicId": "gs/polity/parts-and-schedules",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "Which of these languages was added most recently to the Eighth Schedule of the Constitution?",
+        "options": [
+          "Maithili",
+          "Nepali",
+          "Konkani",
+          "Manipuri"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-1-089",
+        "year": 2025,
+        "num": 89,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-3-1.pdf",
+        "microTopicId": "gs/international-relations/india-s-bilateral-relations",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Which statements about the Indus Waters Treaty are correct?\n1. The Eastern Rivers are the Sutlej, Beas and Ravi.\n2. The Western Rivers are the Indus, Jhelum and Chenab.",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-1-091",
+        "year": 2025,
+        "num": 91,
+        "exam": "cds",
+        "session": "I",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-3-1.pdf",
+        "microTopicId": "gs/polity/fundamental-rights-and-duties",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "As defined in Article 12 of the Constitution, which of the following does the State include?\n1. Parliament of India\n2. State Governments\n3. State Legislatures\n4. Local authorities in India",
+        "options": [
+          "1 and 3 only",
+          "1, 2 and 3 only",
+          "1, 2, 3 and 4",
+          "2 and 4 only"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-2-001",
+        "year": 2025,
+        "num": 1,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-2-1.pdf",
+        "microTopicId": "gs/international-relations/india-s-bilateral-relations",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Arrange these international events in chronological order.\n1. Signing of the Simla Agreement\n2. Agra Summit between India and Pakistan\n3. Signing of the SAARC Charter at the first SAARC Summit\n4. India’s first nuclear test",
+        "options": [
+          "1, 3, 4, 2",
+          "4, 1, 3, 2",
+          "1, 4, 3, 2",
+          "4, 1, 2, 3"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-2-002",
+        "year": 2025,
+        "num": 2,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-2-1.pdf",
+        "microTopicId": "gs/polity/elections-and-political-parties",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "Which feature of the first-past-the-post election system is correct?",
+        "options": [
+          "A winning candidate may receive less than a majority of votes.",
+          "More than one representative may be elected from a constituency.",
+          "Voters vote for the party rather than the candidate.",
+          "Each party gets seats in proportion to its percentage of votes."
+        ]
+      },
+      {
+        "id": "cds-gs-2025-2-004",
+        "year": 2025,
+        "num": 4,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-2-1.pdf",
+        "microTopicId": "gs/polity/amendments",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "Which statements are correct under the Constitution?\n1. The 106th Amendment provided for the reservation of seats for women in both the Lok Sabha and the Rajya Sabha.\n2. There are provisions for reserving seats for women in both State Legislative Assemblies and Legislative Councils.\n3. There are provisions for reserving seats for women in Panchayats.",
+        "options": [
+          "1 and 2",
+          "2 and 3",
+          "1 only",
+          "3 only"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-2-005",
+        "year": 2025,
+        "num": 5,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-2-1.pdf",
+        "microTopicId": "gs/polity/parts-and-schedules",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "Which subject is incorrectly matched with its list under the Seventh Schedule of the Constitution?",
+        "options": [
+          "Forests — Concurrent List",
+          "Taxes on land and buildings — State List",
+          "Insurance — Union List",
+          "Census — Concurrent List"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-2-006",
+        "year": 2025,
+        "num": 6,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-2-1.pdf",
+        "microTopicId": "gs/polity/making-of-the-constitution-and-preamble",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Which statements about the wording of the Preamble are correct?\n1. Secular comes before socialist.\n2. Justice comes before equality.\n3. Fraternity comes after liberty.",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-2-007",
+        "year": 2025,
+        "num": 7,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-2-1.pdf",
+        "microTopicId": "gs/polity/parliamentary-procedure",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Which statement about motions in Parliament is correct?",
+        "options": [
+          "A no-confidence motion can be admitted against an individual minister.",
+          "A no-confidence motion must state the grounds on which it is based.",
+          "The Rajya Sabha cannot entertain a no-confidence motion.",
+          "A censure motion need not be based on specific grounds or charges."
+        ]
+      },
+      {
+        "id": "cds-gs-2025-2-008",
+        "year": 2025,
+        "num": 8,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-2-1.pdf",
+        "microTopicId": "gs/polity/fundamental-duties",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "What does Part IV-A of the Constitution of India deal with?",
+        "options": [
+          "Appointment of members of Public Service Commissions",
+          "Fundamental Duties",
+          "Functions of Public Service Commissions",
+          "Functioning of State Governments"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-2-009",
+        "year": 2025,
+        "num": 9,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-2-1.pdf",
+        "microTopicId": "gs/geography/places-in-the-world",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Which countries does the Durand Line separate?",
+        "options": [
+          "Afghanistan and Iran",
+          "Afghanistan and Pakistan",
+          "India and Pakistan",
+          "Afghanistan and China"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-2-010",
+        "year": 2025,
+        "num": 10,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-2-1.pdf",
+        "microTopicId": "gs/modern-history/social-and-religious-reform",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Arrange the launch of these movements or organisations from earliest to latest.\n1. Chipko Movement\n2. Bardoli Satyagraha\n3. Satyashodhak Samaj",
+        "options": [
+          "2, 1, 3",
+          "3, 1, 2",
+          "3, 2, 1",
+          "1, 2, 3"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-2-011",
+        "year": 2025,
+        "num": 11,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-2-1.pdf",
+        "microTopicId": "gs/international-relations/india-s-bilateral-relations",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Which statement about the Tashkent Agreement is correct?",
+        "options": [
+          "It was an agreement between India and the Soviet Union.",
+          "It was an agreement between India and Pakistan.",
+          "It led to the formation of Bangladesh.",
+          "It was an agreement between India and Mongolia."
+        ]
+      },
+      {
+        "id": "cds-gs-2025-2-012",
+        "year": 2025,
+        "num": 12,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-2-1.pdf",
+        "microTopicId": "gs/polity/parts-and-schedules",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Which language is absent from the Eighth Schedule of the Constitution?",
+        "options": [
+          "Manipuri",
+          "Gondi",
+          "Nepali",
+          "Dogri"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-2-013",
+        "year": 2025,
+        "num": 13,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-2-1.pdf",
+        "microTopicId": "gs/ancient-history/vedic-literature",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "Which of the following are part of ancient Indian Smriti literature?\n1. Puranas\n2. Ramayana\n3. Kalpa-Sutra\n4. Vedas",
+        "options": [
+          "1, 2 and 3 only",
+          "3 and 4 only",
+          "1 and 2 only",
+          "1, 2, 3 and 4"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-2-017",
+        "year": 2025,
+        "num": 17,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-2-1.pdf",
+        "microTopicId": "gs/art-culture/festivals-and-traditions",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Which statements are correct?\n1. Erok Sim is a festival celebrated mainly by the Santhal community.\n2. Sangken is a Buddhist festival celebrated in Arunachal Pradesh.",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-2-019",
+        "year": 2025,
+        "num": 19,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-2-1.pdf",
+        "microTopicId": "gs/polity/centre-state-relations",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Which criteria are specified for granting Special Category Status to Indian states?\n1. Hilly and difficult terrain\n2. Economic and infrastructural backwardness\n3. Strategic coastal zone\n4. A sizeable tribal population",
+        "options": [
+          "1 and 2 only",
+          "3 and 4 only",
+          "1, 2 and 4 only",
+          "1, 2, 3 and 4"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-2-020",
+        "year": 2025,
+        "num": 20,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-2-1.pdf",
+        "microTopicId": "gs/modern-history/other-parties-and-organisations",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "Which of the following was a founder of the Congress Socialist Party?",
+        "options": [
+          "Acharya Narendra Dev",
+          "Jawaharlal Nehru",
+          "Motilal Nehru",
+          "Asoka Mehta"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-2-029",
+        "year": 2025,
+        "num": 29,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-2-1.pdf",
+        "microTopicId": "gs/science-tech/physics",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "What causes stars to twinkle?",
+        "options": [
+          "Interference of light",
+          "Refraction of light",
+          "Polarisation of light",
+          "Diffraction of light"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-2-032",
+        "year": 2025,
+        "num": 32,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-2-1.pdf",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "Which is not a property of graphene?",
+        "options": [
+          "It is the thinnest material known so far.",
+          "It is almost completely transparent.",
+          "It is highly conducting.",
+          "It is a wide band-gap semiconductor."
+        ]
+      },
+      {
+        "id": "cds-gs-2025-2-042",
+        "year": 2025,
+        "num": 42,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-2-1.pdf",
+        "microTopicId": "gs/science-tech/diseases",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "Which of the following is an airborne disease?",
+        "options": [
+          "Tuberculosis",
+          "Malaria",
+          "Dengue",
+          "Cholera"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-2-049",
+        "year": 2025,
+        "num": 49,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-2-1.pdf",
+        "microTopicId": "gs/science-tech/cells-and-microorganisms",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Which of the following can be found in a prokaryotic cell?",
+        "options": [
+          "Mitochondria",
+          "A distinct nucleus",
+          "Ribosomes",
+          "Golgi bodies"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-2-053",
+        "year": 2025,
+        "num": 53,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-2-1.pdf",
+        "microTopicId": "gs/modern-history/revolutionary-movement",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "Which statements about the Ghadar Movement are correct?\n1. It began in 1913 in San Francisco.\n2. It was founded by Sohan Singh Bhakna.\n3. It took its name from the weekly Ghadar, published in several Indian languages.",
+        "options": [
+          "1 only",
+          "2 only",
+          "2 and 3 only",
+          "1, 2 and 3"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-2-054",
+        "year": 2025,
+        "num": 54,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-2-1.pdf",
+        "microTopicId": "gs/modern-history/moderates-and-early-congress",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "Arrange the formation of these political associations from earliest to latest.\n1. Poona Sarvajanik Sabha\n2. Indian Association\n3. Madras Mahajan Sabha\n4. Bombay Presidency Association",
+        "options": [
+          "1, 2, 3, 4",
+          "4, 3, 2, 1",
+          "2, 4, 1, 3",
+          "3, 4, 1, 2"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-2-055",
+        "year": 2025,
+        "num": 55,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-2-1.pdf",
+        "microTopicId": "gs/ancient-history/indus-valley-civilisation",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "Which period yielded evidence of a ploughed field at Kalibangan in Rajasthan?",
+        "options": [
+          "Early Harappan",
+          "Mature Harappan",
+          "Late Harappan",
+          "Chalcolithic"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-2-056",
+        "year": 2025,
+        "num": 56,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-2-1.pdf",
+        "microTopicId": "gs/modern-history/simon-commission-to-civil-disobedience",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Place these events in chronological order.\n1. Muslim League Resolution for Pakistan\n2. Gandhi–Irwin Pact\n3. Dandi March\n4. Second Round Table Conference",
+        "options": [
+          "2, 3, 1, 4",
+          "3, 2, 4, 1",
+          "3, 4, 2, 1",
+          "2, 3, 4, 1"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-2-058",
+        "year": 2025,
+        "num": 58,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-2-1.pdf",
+        "microTopicId": "gs/medieval-history/vijayanagara-state-and-society",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "Which statement about the Amara-Nayaka system is incorrect?",
+        "options": [
+          "It was a major political innovation of the Vijayanagara Empire.",
+          "Military commanders were given territories to govern and collect taxes and dues.",
+          "They retained some revenue for personal use and to maintain specified contingents of horses and elephants.",
+          "They were forbidden from using their share of the revenue to maintain temples."
+        ]
+      },
+      {
+        "id": "cds-gs-2025-2-060",
+        "year": 2025,
+        "num": 60,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-2-1.pdf",
+        "microTopicId": "gs/art-culture/cave-and-rock-cut-architecture",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "Which statements about Ellora are correct?\n1. The site is associated exclusively with Buddhism.\n2. The Kailasa temple was built of dressed stone and kiln-fired bricks.",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-2-061",
+        "year": 2025,
+        "num": 61,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-2-1.pdf",
+        "microTopicId": "gs/art-culture/chaityas-and-viharas",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "In which state are the Guntupalle Buddhist Caves located?",
+        "options": [
+          "Andhra Pradesh",
+          "Karnataka",
+          "Tamil Nadu",
+          "Kerala"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-2-062",
+        "year": 2025,
+        "num": 62,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-2-1.pdf",
+        "microTopicId": "gs/art-culture/ajanta-and-bagh-murals",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Which statements about the Ajanta cave paintings are correct?\n1. They depict yakshas, gandharvas and apsaras.\n2. The artists used multiple perspectives.",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-2-065",
+        "year": 2025,
+        "num": 65,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-2-1.pdf",
+        "microTopicId": "gs/modern-history/partition-of-bengal-and-swadeshi",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Which book portrays the Mother Goddess as “Mother as she was”, “Mother as she is” and “Mother as she will be”?",
+        "options": [
+          "Durgeshnandini",
+          "Kapalkundala",
+          "Anandamath",
+          "Devi Chaudhurani"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-2-068",
+        "year": 2025,
+        "num": 68,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-2-1.pdf",
+        "microTopicId": "gs/modern-history/social-and-religious-reform",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "In which state is the Kalaram temple, known for early twentieth-century temple entry movements?",
+        "options": [
+          "Maharashtra",
+          "Kerala",
+          "Tamil Nadu",
+          "Gujarat"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-2-069",
+        "year": 2025,
+        "num": 69,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-2-1.pdf",
+        "microTopicId": "gs/modern-history/quit-india-and-independence",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "In which movement did Matangini Hazra and Lakshman Naik sacrifice their lives?",
+        "options": [
+          "Bardoli Satyagraha",
+          "Non-Cooperation Movement",
+          "Civil Disobedience Movement",
+          "Quit India Movement"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-2-072",
+        "year": 2025,
+        "num": 72,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-2-1.pdf",
+        "microTopicId": "gs/economics/foreign-investment",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "For which sector did the Union Budget 2025 raise the FDI cap from 74 percent to 100 percent?",
+        "options": [
+          "Telecom",
+          "Power",
+          "Defence",
+          "Insurance"
+        ]
+      },
+      {
+        "id": "cds-gs-2025-2-073",
+        "year": 2025,
+        "num": 73,
+        "exam": "cds",
+        "session": "II",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-2-1.pdf",
+        "microTopicId": "gs/economics/inflation",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "What is the practice of reducing a product’s size while keeping its sticker price the same?",
+        "options": [
+          "Shrinkflation",
+          "Reflation",
+          "Disinflation",
+          "Deflation"
+        ]
+      },
+      {
         "id": "cds-gs-2026-1-001",
         "year": 2026,
         "num": 1,

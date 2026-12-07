@@ -46,6 +46,6 @@ micro-topic from the CSE taxonomy. The generator derives the topic and
 subject from that micro-topic. CDS answers marked `reviewed` are editorial
 answers.
 
-The collection includes selected questions from both 2026 sessions and
-earlier General Knowledge selections from 2014–2025. Run
+The collection includes selected questions from both sessions in 2025 and 2026, plus
+earlier General Knowledge selections from 2014–2024. Run
 `python scripts/pyq_tags.py` after editing the supplemental bank.
