@@ -1,5 +1,6 @@
 import { useDeferredValue, useEffect, useMemo, useRef, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
+import { useRouteScroll } from '../useRouteScroll.js'
 import TimelineBar from './TimelineBar.jsx'
 import HistoryMap from './HistoryMap.jsx'
 import { fmtRange, fmtYear, yearToU } from './scale.js'
@@ -335,6 +336,7 @@ export default function TimelinePage() {
   const [mapOpen, setMapOpen] = useState(true) // the map beside the notes: open at first, can be closed and reopened
   const q = params.get('q') || ''
   const scroller = useRef(null)
+  const restoringStudy = useRouteScroll('timeline-study', scroller)
 
   const go = (e, p, v = mode) => {
     const next = new URLSearchParams()
@@ -374,7 +376,6 @@ export default function TimelinePage() {
       const n0 = Math.min(Math.max(c - span / 2, 0), 1 - Math.min(span, 1))
       return [n0, n0 + Math.min(span, 1)]
     })()))
-    if (mode === 'study') scroller.current?.scrollTo({ top: 0 })
   }, [selectedEntry, entry.id, part?.id, mode]) // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => {
@@ -389,7 +390,7 @@ export default function TimelinePage() {
 
   // after a search, bring the first marked word into view (in the section the hit came from)
   useEffect(() => {
-    if (!q || mode !== 'study') return
+    if (!q || mode !== 'study' || restoringStudy) return
     const t = setTimeout(() => {
       const d = params.get('d')
       const m = (d && document.querySelector(`#dim-${d} mark.tp-hit`)) || document.querySelector('.tp-read mark.tp-hit')

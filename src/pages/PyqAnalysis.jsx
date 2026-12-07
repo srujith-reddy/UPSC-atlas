@@ -1,8 +1,9 @@
-import { Fragment, useMemo, useState } from 'react'
+import { Fragment, useMemo } from 'react'
+import { useHistoryView } from '../useRouteScroll.js'
 import { Link } from 'react-router-dom'
 
-export default function PyqAnalysis({ questions, years, subjects, catalog, majorSubjects, questionUrl }) {
-  const [expanded, setExpanded] = useState({})
+export default function PyqAnalysis({ questions, years, subjects, catalog, majorSubjects, questionUrl, fromFilters }) {
+  const [expanded, setExpanded] = useHistoryView('pyq-analysis', {}, true)
   const counts = useMemo(() => {
     const result = new Map()
     for (const { majorSubject, topicId, year } of questions) {
@@ -55,11 +56,11 @@ export default function PyqAnalysis({ questions, years, subjects, catalog, major
                         ) : subject}
                       </th>
                       <YearCounts years={years} counts={counts.get(subject)} label={subject}
-                        selection={selection} questionUrl={questionUrl} />
+                        selection={selection} questionUrl={questionUrl} fromFilters={fromFilters} />
                     </tr>
                     {isOpen && topics.map((topic) => (
                       <AnalysisRow key={topic.id} label={topic.label} years={years} counts={counts.get(topic.id)}
-                        selection={{ ...selection, topic: topic.id }} questionUrl={questionUrl} />
+                        selection={{ ...selection, topic: topic.id }} questionUrl={questionUrl} fromFilters={fromFilters} />
                     ))}
                   </Fragment>
                 )
@@ -72,22 +73,22 @@ export default function PyqAnalysis({ questions, years, subjects, catalog, major
   )
 }
 
-function AnalysisRow({ label, years, counts, selection, questionUrl }) {
+function AnalysisRow({ label, years, counts, selection, questionUrl, fromFilters }) {
   return (
     <tr className="pyq__analysis-topic">
-      <th scope="row"><Link to={questionUrl(selection)}>{label}</Link></th>
-      <YearCounts years={years} counts={counts} label={label} selection={selection} questionUrl={questionUrl} />
+      <th scope="row"><Link to={questionUrl(selection)} state={fromFilters}>{label}</Link></th>
+      <YearCounts years={years} counts={counts} label={label} selection={selection} questionUrl={questionUrl} fromFilters={fromFilters} />
     </tr>
   )
 }
 
-function YearCounts({ years, counts, label, selection, questionUrl }) {
+function YearCounts({ years, counts, label, selection, questionUrl, fromFilters }) {
   return years.map((year) => {
     const count = counts?.get(year) ?? 0
     return (
       <td key={year}>
         {count ? (
-          <Link to={questionUrl({ ...selection, years: [year] })}
+          <Link to={questionUrl({ ...selection, years: [year] })} state={fromFilters}
             aria-label={`${year} ${label}: ${count} ${count === 1 ? 'question' : 'questions'}`}>{count}</Link>
         ) : '—'}
       </td>

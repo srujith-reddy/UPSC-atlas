@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
-import { Link, useSearchParams } from 'react-router-dom'
+import { Link, useLocation, useNavigate, useSearchParams } from 'react-router-dom'
+import { useHistoryView } from '../useRouteScroll.js'
 import PyqAnalysis from './PyqAnalysis.jsx'
 import PyqTest from './PyqTest.jsx'
 import { useAccount } from '../AccountContext.jsx'
@@ -107,6 +108,9 @@ const ANSWER_SRC = {
 
 export default function Pyq({ showQuestions = false, takeTest = false }) {
   const [params, setParams] = useSearchParams()
+  const { pathname, search, state } = useLocation()
+  const navigate = useNavigate()
+  const fromFilters = { fromPyqFilters: pathname + search }
   const paper = params.get('paper') === 'csat' ? 'csat' : 'gs'
   const filters = useMemo(() => ({
     source: parseSource(params.get('source'), paper),
@@ -125,9 +129,10 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
   const [supplemental, setSupplemental] = useState({})
   const [tags, setTags] = useState(null)
   const [tagLoadFailed, setTagLoadFailed] = useState(false)
-  const [mode, setMode] = useState('list')
-  const [idx, setIdx] = useState(0)
-  const [limit, setLimit] = useState(40)
+  const [{ mode, idx, limit }, setQuestionView] = useHistoryView('pyq-questions', { mode: 'list', idx: 0, limit: 40 })
+  const setMode = (value) => setQuestionView((current) => ({ ...current, mode: value }))
+  const setIdx = (step) => setQuestionView((current) => ({ ...current, idx: current.idx + step }))
+  const showMore = () => setQuestionView((current) => ({ ...current, limit: current.limit + 40 }))
   const [guestProgress, setGuestProgress] = useState(loadProgress)
   const [progressError, setProgressError] = useState('')
   const { user, loading: accountLoading, practice, savePractice } = useAccount()
@@ -228,13 +233,9 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
 
   const list = showQuestions ? filteredQuestions : NO_QUESTIONS
 
-  useEffect(() => { setIdx(0); setLimit(40) }, [filters, paper])
-  useEffect(() => {
-    if (showQuestions || takeTest) window.scrollTo(0, 0)
-  }, [showQuestions, takeTest])
 
   const updateFilters = (changes) => {
-    setParams(pyqParams(paper, { ...filters, ...changes }), { replace: true })
+    setParams(pyqParams(paper, { ...filters, ...changes }), { replace: true, state })
   }
   const questionUrl = (selection) => pyqUrl(paper, { ...selection, source }, '/questions')
   const testUrl = pyqUrl(paper, {
@@ -280,7 +281,11 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
       <section className="hero hero--sm">
         <p className="eyebrow">
           <Link to="/prelims">Prelims</Link> / {!showBrowse ? (
-            <Link to={pyqUrl(paper, filters)}>Previous year questions</Link>
+            <Link to={state?.fromPyqFilters ?? pyqUrl(paper, filters)} onClick={(event) => {
+              if (!state?.fromPyqFilters || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
+              event.preventDefault()
+              navigate(-1)
+            }}>Previous year questions</Link>
           ) : 'Previous year questions'}
         </p>
         <h1 className="display">{takeTest ? 'Timed test' : showQuestions ? 'Questions' : 'Prelims PYQs'}</h1>
@@ -354,10 +359,10 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
           {hasSelection && (
             <div className="pyq__filter-action">
               {countReady && questionCount > 0 ? (
-                <Link className="btn" to={questionUrl(filters)}>{viewLabel}</Link>
+                <Link className="btn" to={questionUrl(filters)} state={fromFilters}>{viewLabel}</Link>
               ) : <button className="btn" disabled>{viewLabel}</button>}
               {testReady && questionCount > 0 ? (
-                <Link className="btn btn--primary" to={testUrl}>Take test</Link>
+                <Link className="btn btn--primary" to={testUrl} state={fromFilters}>Take test</Link>
               ) : <button className="btn btn--primary" disabled>Take test</button>}
             </div>
           )}
@@ -365,7 +370,7 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
 
         {all.length > 0 && (
           <PyqAnalysis key={paper} questions={all} years={allYears} subjects={allSubjects}
-            catalog={tags?.catalog[paper]} majorSubjects={MAJOR_SUBJECTS[paper]} questionUrl={questionUrl} />
+            catalog={tags?.catalog[paper]} majorSubjects={MAJOR_SUBJECTS[paper]} questionUrl={questionUrl} fromFilters={fromFilters} />
         )}
       </>)}
 
@@ -418,7 +423,7 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
             <div className="qlist">
               {list.slice(0, limit).map((x) => <QuestionCard key={x.id} q={x} passages={data[paper].passages} chosen={progress[x.id]} onAnswer={answer} />)}
               {list.length > limit && (
-                <button className="btn more" onClick={() => setLimit((l) => l + 40)}>Show more ({list.length - limit} left)</button>
+                <button className="btn more" onClick={showMore}>Show more ({list.length - limit} left)</button>
               )}
             </div>
           ) : (
@@ -426,9 +431,9 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
               <QuestionCard q={list[Math.min(idx, list.length - 1)]} passages={data[paper].passages}
                 chosen={progress[list[Math.min(idx, list.length - 1)].id]} onAnswer={answer} big />
               <div className="practice__nav">
-                <button className="btn" disabled={idx === 0} onClick={() => setIdx((i) => i - 1)}>Previous</button>
+                <button className="btn" disabled={idx === 0} onClick={() => setIdx(-1)}>Previous</button>
                 <span>{Math.min(idx, list.length - 1) + 1} / {list.length}</span>
-                <button className="btn btn--primary" disabled={idx >= list.length - 1} onClick={() => setIdx((i) => i + 1)}>Next</button>
+                <button className="btn btn--primary" disabled={idx >= list.length - 1} onClick={() => setIdx(1)}>Next</button>
               </div>
             </div>
           )}

@@ -1,4 +1,4 @@
-import { lazy, Suspense } from 'react'
+import { lazy, Suspense, useEffect } from 'react'
 import { Link, NavLink, Route, Routes, useLocation } from 'react-router-dom'
 import Home from './pages/Home.jsx'
 import Phase from './pages/Phase.jsx'
@@ -8,6 +8,7 @@ import MapsPage from './maps/MapsPage.jsx'
 import CommandBar from './CommandBar.jsx'
 import Timer from './Timer.jsx'
 import Account from './pages/Account.jsx'
+import { useRouteScroll } from './useRouteScroll.js'
 import { useAccount } from './AccountContext.jsx'
 
 const TimelinePage = lazy(() => import('./timeline/TimelinePage.jsx'))
@@ -20,6 +21,12 @@ const NAV = [
 
 export default function App() {
   const { pathname } = useLocation()
+  useRouteScroll('page')
+  useEffect(() => {
+    const previous = window.history.scrollRestoration
+    window.history.scrollRestoration = 'manual'
+    return () => { window.history.scrollRestoration = previous }
+  }, [])
   const { user } = useAccount()
   const fullBleed = pathname.startsWith('/essentials/maps') || pathname.startsWith('/essentials/timeline')
   return (
