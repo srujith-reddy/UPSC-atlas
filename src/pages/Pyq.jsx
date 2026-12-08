@@ -283,7 +283,7 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
   }
 
   return (
-    <div className="page pyq">
+    <div className={showBrowse ? "page pyq pyq--browse" : "page pyq"}>
       <section className="hero hero--sm">
         <p className="eyebrow">
           <Link to="/prelims">Prelims</Link> / {!showBrowse ? (
@@ -322,56 +322,56 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
             <QuestionSearch value={query} onChange={(value) => updateFilters({ query: value })}
               found={keyword && countReady ? questionCount > 0 : undefined} />
           </div>
-          <FilterGroup label="Exam" values={availableExams(paper)}
-            labels={EXAMS} selected={selectedExams} onToggle={(exam) => {
-              const next = toggle(selectedExams, exam)
-              updateFilters({ source: next.length ? parseSource(next.join(','), paper) : 'none' })
+          <div className="pyq__filter-options">
+            <FilterGroup label="Exam" values={availableExams(paper)}
+              labels={EXAMS} selected={selectedExams} onToggle={(exam) => {
+                const next = toggle(selectedExams, exam)
+                updateFilters({ source: next.length ? parseSource(next.join(','), paper) : 'none' })
+              }} />
+            <FilterGroup label="Year" values={allYears} selected={years} onToggle={(year) => updateFilters({ years: toggle(years, year) })} />
+            <FilterGroup label="Subject" values={allSubjects} selected={subjects} counts={countReady ? subjectCounts : undefined} onToggle={(subject) => {
+              updateFilters({ subjects: toggle(subjects, subject), topic: '', microTopic: '' })
             }} />
-          <FilterGroup label="Year" values={allYears} selected={years} onToggle={(year) => updateFilters({ years: toggle(years, year) })} />
-          <FilterGroup label="Subject" values={allSubjects} selected={subjects} counts={countReady ? subjectCounts : undefined} onToggle={(subject) => {
-            updateFilters({ subjects: toggle(subjects, subject), topic: '', microTopic: '' })
-          }} />
-          <div className="pyq__topic-filters">
-            <label>
-              Subject
-              <select value={subjects.length > 1 ? 'multiple' : subjects[0] ?? ''}
-                onChange={(event) => updateFilters({ subjects: event.target.value ? [event.target.value] : [], topic: '', microTopic: '' })}>
-                <option value="">All subjects</option>
-                {subjects.length > 1 && <option value="multiple" disabled>Multiple subjects selected</option>}
-                {allSubjects.map((subject) => <option key={subject}>{subject}</option>)}
-              </select>
-            </label>
-            <label>
-              Topic
-              <select value={topic} disabled={!topicGroups.length}
-                onChange={(event) => updateFilters({ topic: event.target.value, microTopic: '' })}>
-                <option value="">All topics</option>
-                {topicGroups.map((group) => (
-                  <optgroup key={group.id} label={group.label}>
-                    {group.topics.map((item) => <option key={item.id} value={item.id}>{item.label}</option>)}
-                  </optgroup>
-                ))}
-              </select>
-            </label>
-            <label>
-              Sub-topic
-              <select value={microTopic} disabled={!availableMicroTopics.length}
-                onChange={(event) => updateFilters({ microTopic: event.target.value })}>
-                <option value="">All sub-topics</option>
-                {availableMicroTopics.map((item) => <option key={item.id} value={item.id}>{item.label}</option>)}
-              </select>
-            </label>
-          </div>
-          {hasSelection && (
-            <div className="pyq__filter-action">
-              {countReady && questionCount > 0 ? (
-                <Link className="btn" to={questionUrl(filters)} state={fromFilters}>{viewLabel}</Link>
-              ) : <button className="btn" disabled>{viewLabel}</button>}
-              {testReady && questionCount > 0 ? (
-                <Link className="btn btn--primary" to={testUrl} state={fromFilters}>Take test</Link>
-              ) : <button className="btn btn--primary" disabled>Take test</button>}
+            <div className="pyq__topic-filters">
+              <label>
+                Subject
+                <select value={subjects.length > 1 ? 'multiple' : subjects[0] ?? ''}
+                  onChange={(event) => updateFilters({ subjects: event.target.value ? [event.target.value] : [], topic: '', microTopic: '' })}>
+                  <option value="">All subjects</option>
+                  {subjects.length > 1 && <option value="multiple" disabled>Multiple subjects selected</option>}
+                  {allSubjects.map((subject) => <option key={subject}>{subject}</option>)}
+                </select>
+              </label>
+              <label>
+                Topic
+                <select value={topic} disabled={!topicGroups.length}
+                  onChange={(event) => updateFilters({ topic: event.target.value, microTopic: '' })}>
+                  <option value="">All topics</option>
+                  {topicGroups.map((group) => (
+                    <optgroup key={group.id} label={group.label}>
+                      {group.topics.map((item) => <option key={item.id} value={item.id}>{item.label}</option>)}
+                    </optgroup>
+                  ))}
+                </select>
+              </label>
+              <label>
+                Sub-topic
+                <select value={microTopic} disabled={!availableMicroTopics.length}
+                  onChange={(event) => updateFilters({ microTopic: event.target.value })}>
+                  <option value="">All sub-topics</option>
+                  {availableMicroTopics.map((item) => <option key={item.id} value={item.id}>{item.label}</option>)}
+                </select>
+              </label>
             </div>
-          )}
+          </div>
+          <div className="pyq__filter-action">
+            {hasSelection && countReady && questionCount > 0 ? (
+              <Link className="btn" to={questionUrl(filters)} state={fromFilters}>{viewLabel}</Link>
+            ) : <button className="btn" disabled>{viewLabel}</button>}
+            {hasSelection && testReady && questionCount > 0 ? (
+              <Link className="btn btn--primary" to={testUrl} state={fromFilters}>Take test</Link>
+            ) : <button className="btn btn--primary" disabled>Take test</button>}
+          </div>
         </section>
 
         {all.length > 0 && (
