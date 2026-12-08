@@ -218,7 +218,12 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
       }
     })
   }, [paper, questions, tags, supplemental, source])
-  const allYears = useMemo(() => [...new Set(all.map((x) => x.year))].sort((a, b) => b - a), [all])
+  const yearCounts = useMemo(() => {
+    const counts = new Map()
+    for (const { year } of all) counts.set(year, (counts.get(year) ?? 0) + 1)
+    return counts
+  }, [all])
+  const allYears = useMemo(() => [...yearCounts.keys()].sort((a, b) => b - a), [yearCounts])
   const allSubjects = useMemo(() => {
     const available = new Set(all.map((x) => x.majorSubject))
     return Object.keys(SUBJECT_GROUPS[paper]).filter((subject) => available.has(subject))
@@ -358,7 +363,7 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
                   selected={selectedExams} onToggle={toggleExam} />
               </details>
             )}
-            <FilterGroup label="Year" values={allYears} selected={years} onToggle={(year) => updateFilters({ years: toggle(years, year) })} />
+            <FilterGroup label="Year" values={allYears} selected={years} counts={countReady ? yearCounts : undefined} onToggle={(year) => updateFilters({ years: toggle(years, year) })} />
             <FilterGroup label="Subject" values={allSubjects} selected={subjects} counts={countReady ? subjectCounts : undefined} onToggle={(subject) => {
               updateFilters({ subjects: toggle(subjects, subject), topic: '', microTopic: '' })
             }} />
