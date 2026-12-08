@@ -1622,6 +1622,9 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
   flex: none; display: flex; align-items: baseline; gap: 8px;
   padding: 8px 16px; border-bottom: 1px solid var(--line); color: var(--text-2); font-size: 13px;
 }
+.recall__subject-total {
+  white-space: nowrap; font-size: 12px; font-variant-numeric: tabular-nums;
+}
 .recall__subject-header a:hover { color: var(--accent-2); }
 .recall__subject-header h1 { margin: 0; color: var(--text); font-size: 16px; font-weight: 650; }
 .recall__workspace {
@@ -1709,6 +1712,11 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
   .recall__subject-header .recall__topic-search { width: min(48%, 310px); }
   .recall__subject-header .recall__topic-results { inset-inline-start: auto; width: min(310px, calc(100vw - 32px)); }
   .recall__topic-search input { font-size: 16px; }
+}
+
+@media (max-width: 550px) {
+  .recall__subject-header { flex-wrap: wrap; }
+  .recall__subject-header .recall__topic-search { width: 100%; }
 }
 
 /* ------------------------------------------------------------------ message bar */

@@ -17,7 +17,11 @@ const SUBJECTS = [
 ]
 
 function countQuestions(count) {
-  return `${count} ${count === 1 ? 'question' : 'questions'}`
+  return `${count.toLocaleString('en-IN')} ${count === 1 ? 'question' : 'questions'}`
+}
+
+function chapterQuestionCount(chapter) {
+  return chapter.sections.reduce((sum, section) => sum + section.cards.length, 0)
 }
 
 export default function ActiveRecall() {
@@ -75,7 +79,12 @@ function SubjectRecall({ subject }) {
         <span aria-hidden="true">/</span>
         <h1>{subject.title}</h1>
         {result?.chapters && (
-          <RecallTopicSearch subject={subject} chapters={result.chapters} onPick={() => setShowChapters(false)} />
+          <>
+            <span className="recall__subject-total">
+              {countQuestions(result.chapters.reduce((total, chapter) => total + chapterQuestionCount(chapter), 0))}
+            </span>
+            <RecallTopicSearch subject={subject} chapters={result.chapters} onPick={() => setShowChapters(false)} />
+          </>
         )}
       </header>
       {!subject.file && <p className="empty">Chapters for {subject.title} are coming soon.</p>}
@@ -200,7 +209,7 @@ function RecallWorkspace({ subject, chapters, showChapters, setShowChapters }) {
         <h2>Chapters</h2>
         {chapters.map((item) => {
           const path = `${subjectPath}/${item.id}`
-          const total = item.sections.reduce((sum, sub) => sum + sub.cards.length, 0)
+          const total = chapterQuestionCount(item)
           const selected = item.id === chapter?.id
           const preference = openChapters[item.id]
           const expanded = selected && preference?.routeKey !== routeKey ? true : preference?.expanded ?? false
