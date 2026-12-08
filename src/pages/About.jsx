@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 
-const EMAIL = 'srujithreddy801@gmail.com'
+const EMAIL = 'sruzyth@gmail.com'
 
 const FEATURES = [
   { title: 'Interactive Atlas', text: 'India and World maps with state profiles, rivers, passes, protected areas, oceans, seas, straits and landforms, each with exam-ready notes.', to: '/essentials/maps' },
