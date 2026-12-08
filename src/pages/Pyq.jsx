@@ -233,12 +233,16 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
     () => years.length ? all.filter((question) => years.includes(question.year)) : all,
     [all, years],
   )
-  const subjectCounts = useMemo(() => {
-    const counts = new Map()
-    for (const { majorSubject } of questionsInYears) {
-      counts.set(majorSubject, (counts.get(majorSubject) ?? 0) + 1)
+  const { subjectCounts, topicCounts, microTopicCounts } = useMemo(() => {
+    const subjectCounts = new Map()
+    const topicCounts = new Map()
+    const microTopicCounts = new Map()
+    for (const { majorSubject, topicId, microTopicId } of questionsInYears) {
+      subjectCounts.set(majorSubject, (subjectCounts.get(majorSubject) ?? 0) + 1)
+      if (topicId) topicCounts.set(topicId, (topicCounts.get(topicId) ?? 0) + 1)
+      if (microTopicId) microTopicCounts.set(microTopicId, (microTopicCounts.get(microTopicId) ?? 0) + 1)
     }
-    return counts
+    return { subjectCounts, topicCounts, microTopicCounts }
   }, [questionsInYears])
 
   const topicGroups = useMemo(() => {
@@ -384,7 +388,9 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
                   <option value="">All topics</option>
                   {topicGroups.map((group) => (
                     <optgroup key={group.id} label={group.label}>
-                      {group.topics.map((item) => <option key={item.id} value={item.id}>{item.label}</option>)}
+                      {group.topics.map((item) => <option key={item.id} value={item.id}>
+                        {countReady ? `${item.label} (${topicCounts.get(item.id) ?? 0})` : item.label}
+                      </option>)}
                     </optgroup>
                   ))}
                 </select>
@@ -394,7 +400,9 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
                 <select value={microTopic} disabled={!availableMicroTopics.length}
                   onChange={(event) => updateFilters({ microTopic: event.target.value })}>
                   <option value="">All sub-topics</option>
-                  {availableMicroTopics.map((item) => <option key={item.id} value={item.id}>{item.label}</option>)}
+                  {availableMicroTopics.map((item) => <option key={item.id} value={item.id}>
+                    {countReady ? `${item.label} (${microTopicCounts.get(item.id) ?? 0})` : item.label}
+                  </option>)}
                 </select>
               </label>
             </div>
