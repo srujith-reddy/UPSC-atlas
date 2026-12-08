@@ -29,6 +29,7 @@ export default function ActiveRecall() {
   return (
     <div className="page recall">
       <RecallHeader title="Active Recall" />
+      <div className="recall__index-search"><RecallTopicSearch /></div>
       <section className="recall__subjects" aria-label="Subjects">
         {SUBJECTS.map((item) => (
           <Link key={item.id} className="module module--live" to={`${BASE}/${item.id}`}>
@@ -54,6 +55,7 @@ function RecallHeader({ title }) {
 
 function SubjectRecall({ subject }) {
   const [result, setResult] = useState(null)
+  const [showChapters, setShowChapters] = useState(false)
   useEffect(() => {
     if (!subject.file) return
     const controller = new AbortController()
@@ -72,18 +74,88 @@ function SubjectRecall({ subject }) {
         <Link to={BASE}>Active Recall</Link>
         <span aria-hidden="true">/</span>
         <h1>{subject.title}</h1>
+        {result?.chapters && (
+          <RecallTopicSearch subject={subject} chapters={result.chapters} onPick={() => setShowChapters(false)} />
+        )}
       </header>
       {!subject.file && <p className="empty">Chapters for {subject.title} are coming soon.</p>}
       {subject.file && !result && <p role="status">Loading questions…</p>}
       {result?.error && <p role="alert">Could not load questions. Reload to try again.</p>}
-      {result?.chapters && <RecallWorkspace subject={subject} chapters={result.chapters} />}
+      {result?.chapters && <RecallWorkspace subject={subject} chapters={result.chapters} showChapters={showChapters} setShowChapters={setShowChapters} />}
     </div>
   )
 }
 
-function RecallWorkspace({ subject, chapters }) {
+function RecallTopicSearch({ subject, chapters, onPick }) {
+  const [query, setQuery] = useState('')
+  const [catalog, setCatalog] = useState(null)
+  const navigate = useNavigate()
+  const resultsId = useId()
+  const words = query.trim().toLowerCase().split(/\s+/).filter(Boolean)
+  const searching = words.length > 0
+
+  useEffect(() => {
+    if (subject || !searching || catalog) return
+    const controller = new AbortController()
+    Promise.all(SUBJECTS.filter((item) => item.file).map(async (item) => {
+      const response = await fetch(item.file, { signal: controller.signal })
+      if (!response.ok) throw new Error('Recall topics unavailable')
+      return { subject: item, chapters: (await response.json()).chapters }
+    })).then((banks) => setCatalog({ banks })).catch(() => {
+      if (!controller.signal.aborted) setCatalog({ error: true })
+    })
+    return () => controller.abort()
+  }, [subject, searching, catalog])
+
+  const banks = subject ? [{ subject, chapters }] : catalog?.banks ?? []
+  const results = searching ? banks.flatMap((bank) => bank.chapters.flatMap((chapter) => {
+    const path = `${BASE}/${bank.subject.id}/${chapter.id}`
+    const group = `${bank.subject.title} · ${chapter.title}`
+    return [
+      { title: chapter.title, context: bank.subject.title, to: path },
+      ...chapter.sections.map((section) => ({
+        title: section.title, context: group, to: `${path}/${section.id}`,
+      })),
+    ]
+  })).filter(({ title, context }) => {
+    const text = `${title} ${context}`.toLowerCase()
+    return words.every((word) => text.includes(word))
+  }).sort((a, b) => Number(words.every((word) => b.title.toLowerCase().includes(word))) -
+    Number(words.every((word) => a.title.toLowerCase().includes(word)))).slice(0, 12) : []
+
+  const pick = () => {
+    onPick?.()
+    setQuery('')
+  }
+
+  return (
+    <form role="search" className="recall__topic-search"
+      onSubmit={(event) => {
+        event.preventDefault()
+        if (!results.length) return
+        navigate(results[0].to)
+        pick()
+      }}
+      onKeyDown={(event) => { if (event.key === 'Escape') setQuery('') }}>
+      <input type="search" placeholder="Search topics…" aria-label="Search Active Recall topics"
+        aria-controls={searching ? resultsId : undefined} value={query}
+        onChange={(event) => setQuery(event.target.value)} />
+      {searching && (
+        <div id={resultsId} className="recall__topic-results">
+          {results.length ? results.map(({ title, context, to }) => (
+            <Link key={to} to={to} onClick={pick}>
+              <strong>{title}</strong><small>{context}</small>
+            </Link>
+          )) : <p role="status">{catalog?.error ? 'Could not load topics.' :
+            !subject && !catalog ? 'Loading topics…' : 'No matching topics.'}</p>}
+        </div>
+      )}
+    </form>
+  )
+}
+
+function RecallWorkspace({ subject, chapters, showChapters, setShowChapters }) {
   const { chapter: chapterId, section: sectionId } = useParams()
-  const [showChapters, setShowChapters] = useState(false)
   const [openChapters, setOpenChapters] = useState({})
   const questionsPane = useRef(null)
   useRouteScroll('recall-questions', questionsPane)
