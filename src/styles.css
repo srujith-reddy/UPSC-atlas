@@ -1577,7 +1577,7 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
 }
 .recall__card[open] { border-color: #355448; }
 .recall__card summary {
-  padding: 12px 15px; cursor: pointer; font-size: 14px; font-weight: 500; line-height: 1.55; overflow-wrap: anywhere;
+  padding: 12px 15px; cursor: pointer; font-size: 14px; font-weight: 500; line-height: 1.55; overflow-wrap: anywhere; white-space: pre-line;
 }
 .recall__card summary::marker { color: var(--accent-2); }
 .recall__card summary:focus-visible { outline: 2px solid var(--accent-2); border-radius: 8px; }

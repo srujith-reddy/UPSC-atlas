@@ -12,7 +12,7 @@ const SUBJECTS = [
   { id: 'medieval-history', title: 'Medieval History' },
   { id: 'modern-history', title: 'Modern History' },
   { id: 'art-and-culture', title: 'Art & Culture' },
-  { id: 'environment', title: 'Environment' },
+  { id: 'environment', title: 'Environment', file: '/data/recall/environment.json' },
   { id: 'science-and-technology', title: 'Science & Technology' },
 ]
 
