@@ -2,6 +2,7 @@ import { lazy, Suspense, useEffect } from 'react'
 import { Link, NavLink, Route, Routes, useLocation } from 'react-router-dom'
 import Home from './pages/Home.jsx'
 import Phase from './pages/Phase.jsx'
+import Syllabus from './pages/Syllabus.jsx'
 import Essentials from './pages/Essentials.jsx'
 import Pyq from './pages/Pyq.jsx'
 import MapsPage from './maps/MapsPage.jsx'
@@ -59,6 +60,7 @@ export default function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/prelims" element={<Phase phase="prelims" />} />
+          <Route path="/prelims/syllabus" element={<Syllabus />} />
           <Route path="/prelims/active-recall/:subject?/:chapter?/:section?" element={<Suspense fallback={null}><ActiveRecall /></Suspense>} />
           <Route path="/prelims/pyq" element={<Pyq />} />
           <Route path="/prelims/pyq/questions" element={<Pyq showQuestions />} />

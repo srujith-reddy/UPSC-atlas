@@ -6,9 +6,9 @@ const CONTENT = {
     lede: 'Objective-stage preparation: breadth, recall and elimination.',
     live: [
       { label: 'Previous year questions', to: '/prelims/pyq', note: 'GS + CSAT' },
+      { label: 'Syllabus', to: '/prelims/syllabus', note: 'Prelims + Mains' },
       { label: 'Active Recall', to: '/prelims/active-recall', note: 'Practice' },
     ],
-    modules: ['GS Paper I syllabus tracker', 'Current affairs digests'],
   },
   mains: {
     title: 'Mains',
@@ -33,7 +33,7 @@ export default function Phase({ phase }) {
             <span className="pill pill--live">{m.note}</span>
           </Link>
         ))}
-        {c.modules.map((m) => (
+        {c.modules?.map((m) => (
           <div key={m} className="module module--soon">
             <span>{m}</span>
             <span className="pill">Coming soon</span>
