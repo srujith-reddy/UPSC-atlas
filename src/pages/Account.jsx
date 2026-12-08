@@ -93,10 +93,8 @@ function AccountForm() {
           {busy ? 'Please wait…' : forgot ? 'Send reset link' : ACTIONS[action]}
         </button>
       </form>
-      <div className="account__verify-actions">
-        {action === 'signin' && <button className="btn" type="button" disabled={busy} onClick={() => switchTo('forgot')}>Forgot password?</button>}
-        {forgot && <button className="btn" type="button" disabled={busy} onClick={() => switchTo('signin')}>Back to sign in</button>}
-      </div>
+      {/* "Forgot password?" is hidden: without an email sender, reset emails don't reach users.
+          To bring it back once SMTP is set up in Supabase, show a button that calls switchTo('forgot'). */}
       <Link className="account__guest" to="/">Continue as guest</Link>
     </section>
   )
