@@ -279,8 +279,8 @@ export default function MapsPage() {
           setSelected(st ? { layer: 'states', props: { name: st.properties.name, type: 'State / Union Territory', src: 'official-state' } } : null)
         } else {
           const c = map.queryRenderedFeatures(e.point, { layers: ['countries-fill'] })[0]
-          setSelected(c ? { layer: 'countries', props: { name: c.properties.name, type: 'Country', continent: c.properties.continent,
-            subregion: c.properties.subregion, src: 'ne' } } : null)
+          setSelected(c ? { layer: 'countries', props: { name: c.properties.name, type: 'Country', capital: c.properties.capital,
+            continent: c.properties.continent, subregion: c.properties.subregion, src: 'ne' } } : null)
         }
         return
       }
@@ -746,7 +746,7 @@ export default function MapsPage() {
 }
 
 const FIELDS = [
-  ['desc', 'About'], ['type', 'Type'], ['waterway', 'Waterway'], ['crop', 'Crop'], ['mineral', 'Mineral'], ['season', 'Season'], ['grows', 'Grows best in'], ['major_states', 'Major producing states (not ranked)'], ['site', 'Part of'], ['category', 'Category'], ['year', 'Year'], ['status', 'Status'],
+  ['desc', 'About'], ['capital', 'Capital'], ['type', 'Type'], ['waterway', 'Waterway'], ['crop', 'Crop'], ['mineral', 'Mineral'], ['season', 'Season'], ['grows', 'Grows best in'], ['major_states', 'Major producing states (not ranked)'], ['site', 'Part of'], ['category', 'Category'], ['year', 'Year'], ['status', 'Status'],
   ['notified_km2', 'Notified area'], ['size_rank', 'Rank by area'],
   ['rises', 'Rises at'], ['tributary_of', 'Tributary of'], ['mouth', 'Ends in'], ['flows_through', 'Flows through'],
   ['capacity_mw', 'Capacity (MW)'], ['units', 'Units (MW)'], ['operator', 'Operator'], ['route', 'Route'], ['length_km', 'Length (km)'],

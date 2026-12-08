@@ -116,6 +116,79 @@ def apply_world_study_data(folder):
                 feature["properties"].update(lakes[display])
         write(path, data)
 
+    # oceans, seas, gulfs, bays, straits and channels: study notes from world-marine.tsv.
+    # Unlike attach(), a water body without a note stays on the map.
+    marine = catalog("world-marine.tsv")
+    for filename in ("marine.geojson", "marine_polys.geojson", "marine_lines.geojson"):
+        path = folder / filename
+        if not path.exists():
+            continue
+        data = read(path)
+        for feature in data["features"]:
+            note = marine.get(feature["properties"]["name"])
+            if note:
+                feature["properties"].update({k: v for k, v in note.items() if v})
+        write(path, data)
+
+    # countries: the capital, shown on the country's info card.
+    capitals_path, countries_path = folder / "capitals.geojson", folder / "countries.geojson"
+    if capitals_path.exists() and countries_path.exists():
+        capitals = {}
+        for feature in read(capitals_path)["features"]:
+            props = feature["properties"]
+            country = CAPITAL_COUNTRY_ALIASES.get(props["country"], props["country"])
+            capitals.setdefault(country, " ".join(props["name"].split()))
+        data = read(countries_path)
+        for feature in data["features"]:
+            name = feature["properties"]["name"]
+            capital = CAPITALS.get(name) or capitals.get(name)
+            capital = CAPITAL_RENAMES.get(capital, capital)
+            if capital:
+                feature["properties"]["capital"] = capital
+        write(countries_path, data)
+
+
+# Natural Earth's capitals list names some countries differently from the country outlines.
+CAPITAL_COUNTRY_ALIASES = {
+    "China": "People's Republic of China", "Czechia": "Czech Republic", "eSwatini": "Eswatini",
+    "Congo (Brazzaville)": "Republic of the Congo", "Congo (Kinshasa)": "Democratic Republic of the Congo",
+    "Guinea Bissau": "Guinea-Bissau", "Vatican": "Vatican City", "Sao Tome and Principe": "São Tomé and Príncipe",
+}
+
+# Out-of-date or local-language names in Natural Earth.
+CAPITAL_RENAMES = {
+    "Nur-Sultan": "Astana", "København": "Copenhagen", "Bogota": "Bogotá", "Melekeok": "Ngerulmud",
+    "Tarawa": "South Tarawa", "Andorra": "Andorra la Vella",
+}
+
+# Countries with more than one capital, or where the capital needs a word of context.
+CAPITALS = {
+    "South Africa": "Pretoria (executive), Cape Town (legislative), Bloemfontein (judicial)",
+    "Netherlands": "Amsterdam (constitutional capital); The Hague is the seat of government",
+    "Sri Lanka": "Sri Jayawardenepura Kotte (legislative capital); Colombo is the commercial capital",
+    "Bolivia": "Sucre (constitutional capital); La Paz is the seat of government",
+    "Malaysia": "Kuala Lumpur (official capital); Putrajaya is the administrative centre",
+    "Benin": "Porto-Novo (official capital); Cotonou is the seat of government",
+    "Ivory Coast": "Yamoussoukro (official capital); Abidjan is the economic capital",
+    "Tanzania": "Dodoma (official capital); Dar es Salaam is the largest city and former capital",
+    "Eswatini": "Mbabane (administrative), Lobamba (royal and legislative)",
+    "Chile": "Santiago; the National Congress sits in Valparaíso",
+    "Nigeria": "Abuja (since 1991, replacing Lagos)",
+    "Myanmar": "Naypyidaw (since 2006, replacing Yangon)",
+    "Kazakhstan": "Astana (moved from Almaty in 1997)",
+    "Brazil": "Brasília (built as the capital in 1960, replacing Rio de Janeiro)",
+    "Pakistan": "Islamabad (replaced Karachi in the 1960s)",
+    "Indonesia": "Jakarta; a new capital, Nusantara, is being built in East Kalimantan (Borneo)",
+    "Israel": "Jerusalem, as proclaimed by Israel; its status is disputed, and most embassies are in Tel Aviv",
+    "Palestine": "East Jerusalem (claimed); the administrative centre is Ramallah",
+    "Japan": "Tokyo", "Philippines": "Manila", "Morocco": "Rabat",
+    "Yemen": "Sanaa; the internationally recognised government works from Aden",
+    "Switzerland": "Bern (the 'federal city'; Switzerland has no capital in law)",
+    "Hong Kong": "Special Administrative Region of China", "Macau": "Special Administrative Region of China",
+    "Nauru": "None in law; government offices are in Yaren District",
+    "Greenland": "Nuuk (autonomous territory of Denmark)", "Antarctica": "None: governed by the Antarctic Treaty (1959)",
+}
+
 
 def attach(features, details):
     result = []

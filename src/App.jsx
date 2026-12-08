@@ -10,6 +10,7 @@ import Timer from './Timer.jsx'
 import Account from './pages/Account.jsx'
 import { useRouteScroll } from './useRouteScroll.js'
 import { useAccount } from './AccountContext.jsx'
+import { joinLiveVisitors } from './liveVisitors.js'
 
 const ActiveRecall = lazy(() => import('./pages/ActiveRecall.jsx'))
 const TimelinePage = lazy(() => import('./timeline/TimelinePage.jsx'))
@@ -28,6 +29,7 @@ export default function App() {
     window.history.scrollRestoration = 'manual'
     return () => { window.history.scrollRestoration = previous }
   }, [])
+  useEffect(() => { joinLiveVisitors() }, [])
   const { user } = useAccount()
   const fullBleed = pathname.startsWith('/essentials/maps') || pathname.startsWith('/essentials/timeline') || pathname.startsWith('/prelims/active-recall/')
   return (

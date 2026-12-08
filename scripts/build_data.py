@@ -12,7 +12,7 @@ Every output feature carries `src`, which the UI shows as a provenance badge:
 A coverage report is written to data/coverage.json.
 """
 import json, math, os, re, subprocess, sys
-from shapely.geometry import shape, mapping, Point
+from shapely.geometry import shape, mapping, Point, MultiPolygon
 from shapely.ops import unary_union
 from shapely import make_valid
 from shapely.strtree import STRtree
@@ -1223,7 +1223,7 @@ def build_straits(w):
         cands = []
         for t in terms:
             for r in cache.get(t, []):
-                if r["category"] not in ("natural", "place") or r["type"] not in ("strait", "water", "locality", "bay"):
+                if r["category"] not in ("natural", "place") or r["type"] not in ("strait", "water", "locality", "bay", "sea"):
                     continue
                 if km((float(r["lat"]), float(r["lon"])), ll) > 300:
                     continue
@@ -1239,7 +1239,18 @@ def build_straits(w):
         gt = g.geom_type
         if gt in ("Polygon", "MultiPolygon"):
             props["src"] = "osm"
-            polys["features"].append({"type": "Feature", "properties": props, "geometry": mapping(g.simplify(0.01))})
+            x0, y0, x1, y1 = g.bounds  # big seas get coarser outlines than narrow straits
+            tol = max(0.01, max(x1 - x0, y1 - y0) / 250)
+            if gt == "MultiPolygon":  # drop specks (ice-front islets) under 2% of the largest part
+                biggest = max(p.area for p in g.geoms)
+                g = MultiPolygon([p for p in g.geoms if p.area >= biggest * 0.02])
+            from shapely import set_precision
+            g = make_valid(g.simplify(tol))
+            try:
+                g = set_precision(g, 0.01)
+            except Exception:  # GEOS can refuse an awkward outline: keep it unrounded
+                pass
+            polys["features"].append({"type": "Feature", "properties": props, "geometry": mapping(g)})
             lp = g.representative_point()
         elif gt in ("LineString", "MultiLineString"):
             props["src"] = "osm-line"

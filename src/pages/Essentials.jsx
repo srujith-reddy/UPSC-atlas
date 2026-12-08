@@ -1,6 +1,8 @@
 import { Link } from 'react-router-dom'
+import { useLiveVisitors } from '../liveVisitors.js'
 
 export default function Essentials() {
+  const live = useLiveVisitors()
   return (
     <div className="page essentials">
       <section className="hero hero--sm">
@@ -9,6 +11,12 @@ export default function Essentials() {
         <p className="lede">
           Interactive maps and historical timelines for India and the World.
         </p>
+        {live > 0 && (
+          <p className="live-count" aria-live="polite">
+            <span className="live-count__dot" aria-hidden />
+            {live.toLocaleString('en-IN')} {live === 1 ? 'person' : 'people'} on UPSCAtlas now
+          </p>
+        )}
       </section>
       <section className="atlas-grid">
         <Link to="/essentials/maps" className="atlas-card atlas-card--india">
@@ -17,7 +25,7 @@ export default function Essentials() {
           </div>
           <div className="atlas-card__body">
             <h2>Map</h2>
-            <p>Explore India’s state profiles, rivers, passes and protected areas. Switch to World for countries, rivers, lakes and landforms.</p>
+            <p>Explore India’s state profiles, rivers, passes and protected areas. Switch to World for countries, oceans, seas, straits, rivers, lakes and landforms.</p>
             <span className="pill pill--live">Open</span>
           </div>
         </Link>
