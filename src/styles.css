@@ -142,7 +142,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .essentials .display { font-size: clamp(36px, 5vw, 52px); margin-bottom: 8px; }
 .essentials .lede { margin: 0; font-size: 15px; }
 .essentials .atlas-card__art { height: 76px; display: grid; place-items: center; }
-.essentials .atlas-card__outline { width: 134px; height: 60px; color: #6ee7c1; }
+.essentials .atlas-card__outline { width: 150px; height: 62px; object-fit: contain; }
 .essentials .atlas-card__body { padding: 13px 16px 15px; gap: 6px; }
 .essentials .atlas-card h2 { font-size: 18px; }
 .essentials .atlas-card p { font-size: 13px; margin: 0 0 3px; }
