@@ -237,7 +237,7 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
       (!topic || x.topicId === topic) && (!microTopic || x.microTopicId === microTopic) &&
       (!keyword || x.stem.toLowerCase().includes(keyword) ||
         x.options.some((option) => option.toLowerCase().includes(keyword)) ||
-        x.table?.rows.some((row) => row.some((cell) => cell.toLowerCase().includes(keyword)))))
+        x.table?.rows.some((row) => row.some((cell) => String(cell).toLowerCase().includes(keyword)))))
   }, [questionsInYears, hasSelection, subjects, topic, microTopic, keyword])
 
   const list = showQuestions ? filteredQuestions : NO_QUESTIONS
@@ -510,11 +510,7 @@ function QuestionCard({ q, passages, chosen, onAnswer, big, testMode }) {
           <p>{passageText}</p>
         </details>
       )}
-      <div className="qcard__stem">
-        {q.stem.split(/\r?\n/).map((line, index) => (
-          line.trim() && <p key={index}>{line}</p>
-        ))}
-      </div>
+      <QuestionStem text={q.stem} />
       {q.table && <QuestionTable table={q.table} />}
       {q.img && <img className="qcard__img" src={`/data/pyq/${q.img}`} alt={`Figure for ${q.year} question ${q.num}`} loading="lazy" />}
       <ol className="qcard__opts">
@@ -526,7 +522,7 @@ function QuestionCard({ q, passages, chosen, onAnswer, big, testMode }) {
             <li key={L}>
               <button className={`opt ${chosen === L ? 'is-chosen' : ''} ${isAns ? 'is-correct' : ''} ${isWrong ? 'is-wrong' : ''}`}
                 disabled={testMode === 'review'} aria-pressed={chosen === L} onClick={() => onAnswer(q.id, L)}>
-                <span className="opt__l">{L}</span><span>{o}</span>
+                <span className="opt__l">{L}</span><span className="opt__text">{o}</span>
                 {testMode === 'active' && <span className="opt__indicator" aria-hidden="true" />}
               </button>
             </li>
@@ -542,6 +538,45 @@ function QuestionCard({ q, passages, chosen, onAnswer, big, testMode }) {
         {show && q.answer_src === 'archive' && <span className="qcard__src">Unofficial</span>}
       </footer>}
     </article>
+  )
+}
+
+
+const STATEMENT_LABEL = /^(\d+\.|\([ivx]+\)|[IVX]+\.)\s+(.+)$/
+const ROMAN_NUMERALS = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X']
+
+function QuestionStem({ text }) {
+  const blocks = []
+  for (const line of text.split(/\r?\n/).map((line) => line.trim()).filter(Boolean)) {
+    const statement = STATEMENT_LABEL.exec(line)
+    const previous = blocks.at(-1)
+    if (statement) {
+      const [, label, content] = statement
+      const arabic = /^\d/.test(label)
+      const style = arabic ? 'decimal' : label.startsWith('(') ? 'lower-roman' : 'upper-roman'
+      const number = arabic ? Number.parseInt(label, 10) : ROMAN_NUMERALS.indexOf(label.replace(/[().]/g, '').toUpperCase()) + 1
+      if (previous?.style === style && number === previous.items.length + 1) {
+        previous.items.push(content)
+        continue
+      }
+      if (number === 1) {
+        blocks.push({ style, items: [content], line })
+        continue
+      }
+    }
+    blocks.push({ line })
+  }
+
+  return (
+    <div className="qcard__stem">
+      {blocks.map(({ line, style, items }, index) => (
+        items?.length > 1
+          ? <ol key={index} className={`qcard__statements qcard__statements--${style}`}>
+              {items.map((item, number) => <li key={number}>{item}</li>)}
+            </ol>
+          : <p key={index}>{line}</p>
+      ))}
+    </div>
   )
 }
 

@@ -553,10 +553,14 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .tag--muted { background: none; border: 1px solid var(--line); color: var(--text-3); font-family: var(--sans); }
 .qcard__stem { display: grid; gap: 10px; margin: 0 0 18px; font-size: 15px; line-height: 1.72; }
 .qcard__stem p { margin: 0; }
+.qcard__statements { margin: 0; padding-inline-start: 1.65em; display: grid; gap: 8px; }
+.qcard__statements--lower-roman { list-style-type: lower-roman; }
+.qcard__statements--upper-roman { list-style-type: upper-roman; }
 .qcard--big .qcard__stem { font-size: 16.5px; }
 .qcard__opts { list-style: none; margin: 0; padding: 0; display: grid; gap: 9px; }
 .opt { width: 100%; display: flex; gap: 12px; align-items: flex-start; text-align: left; padding: 9px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); color: var(--text); font-size: 14.5px; line-height: 1.5; transition: border-color .12s, background .12s; }
 .opt:hover { border-color: var(--line-2); background: var(--surface); }
+.opt__text { min-width: 0; white-space: pre-line; overflow-wrap: anywhere; }
 .opt__l { font: 600 12.5px var(--mono); color: var(--text-3); padding-top: 2px; min-width: 14px; }
 .opt.is-chosen { border-color: #3b82f6; }
 .qcard--test .opt { align-items: center; }
