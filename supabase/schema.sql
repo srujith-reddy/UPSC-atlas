@@ -70,3 +70,22 @@ create or replace view public.accounts_overview with (security_invoker = true) a
     u.email_confirmed_at as verified_at, u.created_at
   from auth.users u order by u.email;
 revoke all on public.accounts_overview from anon, authenticated;
+
+-- messages visitors send from the bar at the bottom of the site. Anyone can send one; nobody can
+-- read them through the app. Read them in the dashboard (Table Editor → messages), or with
+-- select created_at, name, email, message, page from public.messages order by created_at desc;
+create table if not exists public.messages (
+  id uuid primary key default gen_random_uuid(),
+  created_at timestamptz not null default now(),
+  user_id uuid default auth.uid() references auth.users (id) on delete set null,
+  name text check (char_length(name) <= 100),
+  email text check (char_length(email) <= 254),
+  message text not null check (char_length(btrim(message)) between 1 and 2000),
+  page text check (char_length(page) <= 200)
+);
+alter table public.messages enable row level security;
+revoke all on public.messages from anon, authenticated;
+grant insert on public.messages to anon, authenticated;
+drop policy if exists "anyone: send a message" on public.messages;
+create policy "anyone: send a message" on public.messages for insert to anon, authenticated
+  with check (user_id is null or user_id = (select auth.uid()));

@@ -8,9 +8,11 @@ import MapsPage from './maps/MapsPage.jsx'
 import CommandBar from './CommandBar.jsx'
 import Timer from './Timer.jsx'
 import Account from './pages/Account.jsx'
+import About from './pages/About.jsx'
 import { useRouteScroll } from './useRouteScroll.js'
 import { useAccount } from './AccountContext.jsx'
 import { joinLiveVisitors } from './liveVisitors.js'
+import MessageBar from './MessageBar.jsx'
 
 const ActiveRecall = lazy(() => import('./pages/ActiveRecall.jsx'))
 const TimelinePage = lazy(() => import('./timeline/TimelinePage.jsx'))
@@ -19,6 +21,7 @@ const NAV = [
   { to: '/prelims', label: 'Prelims' },
   { to: '/mains', label: 'Mains' },
   { to: '/essentials', label: 'Essentials' },
+  { to: '/about', label: 'About' },
 ]
 
 export default function App() {
@@ -61,6 +64,7 @@ export default function App() {
           <Route path="/prelims/pyq/questions" element={<Pyq showQuestions />} />
           <Route path="/prelims/pyq/test" element={<Pyq takeTest />} />
           <Route path="/account" element={<Account />} />
+          <Route path="/about" element={<About />} />
           <Route path="/mains" element={<Phase phase="mains" />} />
           <Route path="/essentials" element={<Essentials />} />
           <Route path="/essentials/maps" element={<MapsPage />} />
@@ -69,6 +73,7 @@ export default function App() {
           <Route path="*" element={<Home />} />
         </Routes>
       </main>
+      {!fullBleed && <MessageBar />}
     </div>
   )
 }
