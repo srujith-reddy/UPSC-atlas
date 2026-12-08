@@ -145,8 +145,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .live-count__dot { width: 7px; height: 7px; border-radius: 50%; background: #34d399; box-shadow: 0 0 0 0 rgba(52,211,153,0.6); animation: live-pulse 2s ease-out infinite; }
 @keyframes live-pulse { 0% { box-shadow: 0 0 0 0 rgba(52,211,153,0.55); } 70%, 100% { box-shadow: 0 0 0 7px rgba(52,211,153,0); } }
 @media (prefers-reduced-motion: reduce) { .live-count__dot { animation: none; } }
-.essentials .atlas-card__art { height: 120px; display: grid; place-items: center; overflow: hidden; }
-.essentials .atlas-card__outline { display: block; height: 104px; width: auto; max-width: calc(100% - 24px); object-fit: contain; }
+.essentials .atlas-card__art { height: 112px; display: grid; place-items: center; overflow: hidden; }
+.essentials .atlas-card__outline { display: block; height: 94px; width: auto; max-width: calc(100% - 24px); object-fit: contain; }
 /* the Map card: the world map art on a faint grid (no decorative dots) */
 .essentials .atlas-card--india .atlas-card__art {
   background-image:
@@ -160,9 +160,9 @@ button { font: inherit; color: inherit; cursor: pointer; }
 
 @media (max-width: 600px) {
   .page.essentials { padding-block: 16px; }
-  .essentials .atlas-card { display: grid; grid-template-columns: clamp(90px, 28vw, 120px) minmax(0, 1fr); }
+  .essentials .atlas-card { display: grid; grid-template-columns: 72px minmax(0, 1fr); }
   .essentials .atlas-card__art { height: auto; border-inline-end: 1px solid var(--line); }
-  .essentials .atlas-card__outline { width: 90%; max-width: 100%; height: auto; }
+  .essentials .atlas-card__outline { width: 62px; height: auto; }
   .essentials .atlas-card__body { padding: 11px 12px; }
 }
 
