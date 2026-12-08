@@ -135,6 +135,26 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .atlas-card h2 { margin: 0; font: 600 22px var(--sans); }
 .atlas-card p { margin: 0 0 6px; color: var(--text-2); font-size: 14px; }
 
+/* Essentials landing cards */
+.essentials { padding-block: clamp(16px, 4vh, 36px) 20px; }
+.essentials .hero { padding: 0 0 18px; }
+.essentials .eyebrow { margin-bottom: 10px; }
+.essentials .display { font-size: clamp(36px, 5vw, 52px); margin-bottom: 8px; }
+.essentials .lede { margin: 0; font-size: 15px; }
+.essentials .atlas-card__art { height: 76px; display: grid; place-items: center; }
+.essentials .atlas-card__outline { width: 134px; height: 60px; color: #6ee7c1; }
+.essentials .atlas-card__body { padding: 13px 16px 15px; gap: 6px; }
+.essentials .atlas-card h2 { font-size: 18px; }
+.essentials .atlas-card p { font-size: 13px; margin: 0 0 3px; }
+
+@media (max-width: 600px) {
+  .page.essentials { padding-block: 16px; }
+  .essentials .atlas-card { display: grid; grid-template-columns: 72px minmax(0, 1fr); }
+  .essentials .atlas-card__art { height: auto; border-inline-end: 1px solid var(--line); }
+  .essentials .atlas-card__outline { width: 62px; height: auto; }
+  .essentials .atlas-card__body { padding: 11px 12px; }
+}
+
 /* ------------------------------------------------------------------ atlas */
 .atlas { position: relative; flex: 1; min-height: 0; display: flex; }
 .atlas__map { position: absolute; inset: 0; }
@@ -700,11 +720,10 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
 /* ================================================================ History timeline */
 .atlas-card--timeline { grid-column: auto; }
 .atlas-card--timeline .atlas-card__art {
-  height: 110px;
   background:
-    linear-gradient(90deg, transparent 8%, #be185d 8% 24%, transparent 24% 30%, #ea580c 30% 46%, transparent 46% 60%, #0ea5e9 60% 78%, #16a34a 78% 96%, transparent 96%) 0 22px / 100% 12px no-repeat,
-    linear-gradient(90deg, transparent 18%, #16a34a 18% 34%, transparent 34% 44%, #0f766e 44% 62%, #dc2626 62% 74%, transparent 74% 80%, #d97706 80% 92%, transparent 92%) 0 49px / 100% 12px no-repeat,
-    linear-gradient(90deg, transparent 4%, #d97706 4% 12%, transparent 12% 40%, #2563eb 40% 50%, #7c3aed 50% 62%, transparent 62% 70%, #059669 70% 86%, #f59e0b 86% 98%) 0 76px / 100% 12px no-repeat,
+    linear-gradient(90deg, transparent 8%, #be185d 8% 24%, transparent 24% 30%, #ea580c 30% 46%, transparent 46% 60%, #0ea5e9 60% 78%, #16a34a 78% 96%, transparent 96%) 0 24% / 100% 9px no-repeat,
+    linear-gradient(90deg, transparent 18%, #16a34a 18% 34%, transparent 34% 44%, #0f766e 44% 62%, #dc2626 62% 74%, transparent 74% 80%, #d97706 80% 92%, transparent 92%) 0 50% / 100% 9px no-repeat,
+    linear-gradient(90deg, transparent 4%, #d97706 4% 12%, transparent 12% 40%, #2563eb 40% 50%, #7c3aed 50% 62%, transparent 62% 70%, #059669 70% 86%, #f59e0b 86% 98%) 0 76% / 100% 9px no-repeat,
     #0b1017;
 }
 

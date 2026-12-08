@@ -22,6 +22,7 @@ RAW = os.path.join(ROOT, "data", "raw")
 OUT = os.path.join(ROOT, "public", "data")
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
 import curated as C  # noqa: E402
+from map_study_data import apply_world_study_data, enrich_passes  # noqa: E402
 
 NODE = r"C:\Program Files\nodejs\node.exe"
 MAPSHAPER = os.path.join(ROOT, "node_modules", "mapshaper", "bin", "mapshaper")
@@ -1002,6 +1003,7 @@ def build_points(states):
             props["src"] = "approx"
             feats.append(pt_feature(ll[1], ll[0], props))
         rep.append((name, props["src"], round(km((feats[-1]["geometry"]["coordinates"][1], feats[-1]["geometry"]["coordinates"][0]), ll), 1)))
+    enrich_passes(feats)
     write("india/passes.geojson", feats, 5)
     report["passes"] = rep
 
@@ -1353,6 +1355,7 @@ def build_world():
               "-o", "format=geojson", "precision=0.001", os.path.join(w, "peaks.geojson"))
     rv = [f for f in load(os.path.join(w, "rivers.geojson"))["features"] if f.get("geometry") and f["properties"].get("name")]
     write("world/river_labels.geojson", river_label_points(rv, every_km=900, min_km=300), 3)
+    apply_world_study_data(w)
     for fn in sorted(os.listdir(w)):  # drop features whose geometry vanished during simplification
         d = load(os.path.join(w, fn))
         d["features"] = [f for f in d["features"] if f.get("geometry")]
