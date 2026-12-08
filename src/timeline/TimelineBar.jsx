@@ -8,6 +8,7 @@ const AXIS_H = 22
 // Outside India is shown in Political view to give cross-border arrows a destination.
 const POLITICAL_LANES = LANES.filter((l) => l.id !== 'culture')
 const SHOWN = POLITICAL_LANES.filter((l) => l.id !== 'abroad')
+const ALL_ARROW_IDS = LINK_TYPES.map((type) => type.id)
 const TYPE = Object.fromEntries(LINK_TYPES.map((t) => [t.id, t]))
 const ETYPE = Object.fromEntries(EVENT_TYPES.map((t) => [t.id, t]))
 // sizes per view: the detailed view has room for king names and arrows; the compact one is fitted to the screen
@@ -75,7 +76,8 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
   const [tip, setTip] = useState(null)
   const [cursor, setCursor] = useState(null)
   const full = mode === 'full'
-  const [types, setTypes] = useState(() => new Set(LINK_TYPES.map((t) => t.id)))
+  const [types, setTypes] = useState(() => new Set(ALL_ARROW_IDS))
+  const allArrowsVisible = types.size === ALL_ARROW_IDS.length
   const [selectedEventRow, setSelectedEventRow] = useState(null)
   const evOn = ALL_ROWS
   const [play, setPlay] = useState(null) // index into seq, or null when the player is closed
@@ -367,6 +369,9 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
     const next = new Set(types)
     if (next.has(id)) next.delete(id)
     else next.add(id)
+    updateArrowTypes(next)
+  }
+  const updateArrowTypes = (next) => {
     if (cur) {
       const nextSequence = sequence(ALL_EV, next, links)
       const index = nextSequence.findIndex((event) => event.kind === cur.kind && (event.source || event.link) === (cur.source || cur.link))
@@ -413,6 +418,12 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
             }}>
               <summary className="tl__findbtn">Arrows <span aria-hidden="true">▾</span></summary>
               <div className="tl__findpop tl__arrow-options" role="group" aria-label="Arrow types">
+                <label>
+                  <input type="checkbox" checked={allArrowsVisible}
+                    ref={(input) => { if (input) input.indeterminate = types.size > 0 && !allArrowsVisible }}
+                    onChange={(event) => updateArrowTypes(new Set(event.target.checked ? ALL_ARROW_IDS : []))} />
+                  All arrows
+                </label>
                 {LINK_TYPES.map((type) => (
                   <label key={type.id} style={{ '--c': type.color }}>
                     <input type="checkbox" checked={types.has(type.id)} onChange={() => toggleArrow(type.id)} />
