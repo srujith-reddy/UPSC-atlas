@@ -494,10 +494,6 @@ button { font: inherit; color: inherit; cursor: pointer; }
   display: grid; align-content: start; gap: 8px;
   overflow: auto; overscroll-behavior: contain; padding: 3px;
 }
-.pyq__more-exams summary {
-  width: fit-content; cursor: pointer; color: var(--text-2); font-size: 13px; font-weight: 600;
-}
-.pyq__more-exams[open] summary { margin-bottom: 5px; }
 .pyq__filter-options legend { margin-bottom: 4px; }
 .pyq__filter-options .chips { gap: 5px; }
 .pyq__filter-options .chips--years { grid-template-columns: repeat(auto-fill, minmax(52px, 1fr)); }

@@ -4,7 +4,6 @@ import { useHistoryView } from '../useRouteScroll.js'
 import PyqAnalysis from './PyqAnalysis.jsx'
 import PyqTest from './PyqTest.jsx'
 import { useAccount } from '../AccountContext.jsx'
-import extraExams from '../../data/pyq/extra-exams.json'
 
 const PAPERS = [
   { id: 'gs', label: 'General Studies', number: 'Paper I', file: '/data/pyq/gs.json' },
@@ -42,10 +41,8 @@ const MAJOR_SUBJECTS = Object.fromEntries(Object.entries(SUBJECT_GROUPS).map(([p
   paper, new Map(Object.entries(groups).flatMap(([group, subjects]) => subjects.map((subject) => [subject, group]))),
 ]))
 const PYQ_PATH = '/prelims/pyq'
-const PRIMARY_EXAMS = { cse: 'UPSC CSE', cds: 'CDS', capf: 'CAPF (AC)', nda: 'NDA & NA', cisf: 'CISF LDCE' }
-const EXAMS = { ...PRIMARY_EXAMS, ...extraExams }
-const EXTRA_EXAMS = Object.keys(extraExams)
-const SUPPLEMENTAL_EXAMS = ['cds', 'capf', 'nda', 'cisf', ...EXTRA_EXAMS]
+const EXAMS = { cse: 'UPSC CSE', cds: 'CDS', capf: 'CAPF (AC)', nda: 'NDA & NA', cisf: 'CISF LDCE' }
+const SUPPLEMENTAL_EXAMS = ['cds', 'capf', 'nda', 'cisf']
 const supplementalRequests = new Map()
 
 function loadSupplemental(exam) {
@@ -357,16 +354,8 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
               found={keyword && countReady ? questionCount > 0 : undefined} />
           </div>
           <div className="pyq__filter-options">
-            <FilterGroup label="Exam" values={availableExams(paper).filter((exam) => Object.hasOwn(PRIMARY_EXAMS, exam))}
+            <FilterGroup label="Exam" values={availableExams(paper)}
               labels={EXAMS} selected={selectedExams} onToggle={toggleExam} />
-            {paper === 'gs' && EXTRA_EXAMS.length > 0 && (
-              <details className="pyq__more-exams">
-                <summary>More exams{EXTRA_EXAMS.some((exam) => selectedExams.includes(exam))
-                  ? ` (${EXTRA_EXAMS.filter((exam) => selectedExams.includes(exam)).length} selected)` : ''}</summary>
-                <FilterGroup label="Additional exams" values={EXTRA_EXAMS} labels={EXAMS}
-                  selected={selectedExams} onToggle={toggleExam} />
-              </details>
-            )}
             <FilterGroup label="Year" values={allYears} selected={years} counts={countReady ? yearCounts : undefined} onToggle={(year) => updateFilters({ years: toggle(years, year) })} />
             <FilterGroup label="Subject" values={allSubjects} selected={subjects} counts={countReady ? subjectCounts : undefined} onToggle={(subject) => {
               updateFilters({ subjects: toggle(subjects, subject), topic: '', microTopic: '' })
