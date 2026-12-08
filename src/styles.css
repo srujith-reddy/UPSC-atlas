@@ -162,7 +162,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   .page.essentials { padding-block: 16px; }
   .essentials .atlas-card { display: grid; grid-template-columns: clamp(90px, 28vw, 120px) minmax(0, 1fr); }
   .essentials .atlas-card__art { height: auto; border-inline-end: 1px solid var(--line); }
-  .essentials .atlas-card__outline { width: 90%; height: auto; }
+  .essentials .atlas-card__outline { width: 90%; max-width: 100%; height: auto; }
   .essentials .atlas-card__body { padding: 11px 12px; }
 }
 
