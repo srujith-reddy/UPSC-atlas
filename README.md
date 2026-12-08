@@ -70,41 +70,31 @@ CSAT 2026 uses a digital transcription of the English Set A booklet and the matc
 
 ## Optional UPSCAtlas accounts
 
-Guests can open every page and take PYQ tests. Guest practice answers stay
-in the current browser. Signing in uses a separate account for saved PYQ
-practice answers and completed test summaries. The **My progress** page
-shows both. A timed attempt in progress stays in its current browser tab.
+Guests can open every page and take PYQ tests; their practice answers stay in the current browser.
+Signing in saves PYQ practice answers and completed test summaries to the account, so they follow the user
+across devices. The **My progress** page shows both. A timed attempt in progress stays in its browser tab.
 
-Use Node.js 22.13 or newer. `npm run dev` includes the accounts API.
-For deployment, run `npm run build`, then `npm start`. The Node server
-serves both the app and its API on the same origin (port 3000 by default).
-A static-only deployment supports guest browsing.
+Accounts run on [Supabase](https://supabase.com): Supabase Auth handles sign-up, passwords, email
+verification and password resets; two tables (`practice`, `tests`) hold progress behind row level
+security, so each user can read and change only their own rows. There is no server of our own, so the
+site deploys on Vercel as a static app. Without the two variables below, the site runs guest-only.
 
-Set `PREPVERSE_DB` to a SQLite path on a persistent volume in production.
-The local default is `.prepverse/accounts.sqlite`. Serve the app over HTTPS
-and set `PREPVERSE_SECURE_COOKIES=1` for an HTTPS deployment.
+### Setting up Supabase (once)
 
-Set `PREPVERSE_SMTP_URL` to the SMTP connection string from your email
-provider and `PREPVERSE_SMTP_FROM` to a sender address verified by that
-provider. For example, the connection string format for implicit TLS is
-`smtps://USERNAME:PASSWORD@SMTP_HOST:465`. For STARTTLS on port 587, use
-`smtp://USERNAME:PASSWORD@SMTP_HOST:587?requireTLS=true`. URL-encode special
-characters in the credentials. Store these values in the host's server
-secrets and restart the service.
+1. Create a project at https://supabase.com/dashboard (the free plan is enough).
+2. **SQL Editor → New query**: paste `supabase/schema.sql` and run it.
+3. **Project Settings → API**: copy the *Project URL* and the *anon / publishable* key.
+4. Locally: copy `.env.example` to `.env.local` and fill in both values, then restart `npm run dev`.
+5. On Vercel: **Project → Settings → Environment Variables**: add `VITE_SUPABASE_URL` and
+   `VITE_SUPABASE_ANON_KEY` with the same values, then redeploy.
+6. **Authentication → URL Configuration**: set *Site URL* to the live site (e.g. `https://your-site.vercel.app`)
+   and add `https://your-site.vercel.app/account` and `http://localhost:5173/account` to *Redirect URLs*.
+7. **Authentication → Sign In / Providers → Email**: keep *Confirm email* on, and set the password minimum to 8.
+8. **Authentication → Emails → Confirm signup**: to send a code as well as a link, add
+   `Your code is {{ .Token }}` to the template. Both the code and the link work.
+9. **Email sending**: Supabase's built-in sender only delivers to your own team's addresses and a few
+   emails an hour. For real users, set up custom SMTP under **Authentication → Emails → SMTP Settings**
+   (for example Resend, Brevo or a Gmail app password).
 
-Sign-up requires a name and email verification. The app sends a six-digit
-code that expires after 10 minutes. Existing accounts verify their email
-and add a name on their next sign-in. UPSC attempts and optional subject
-are optional profile fields. Password recovery is outside this version.
-
-Run `npm run accounts:list` from the server's project directory to see
-registered emails, names, UPSC attempts, optional subjects, and verification
-status. Use the same `PREPVERSE_DB` setting as the running app. The list is
-available to operators with server access.
-
-## Vercel deployment
-
-The Vercel configuration builds the Vite app and serves client-side routes.
-This deployment supports guest use. Account sign-in and cross-device progress
-require the Express account service on a host with persistent storage, with
-Vercel routing `/api/` requests to that service.
+To see who has signed up: **Authentication → Users**, or in the SQL Editor run
+`select * from public.accounts_overview;` (name, attempts, optional subject, verification date).

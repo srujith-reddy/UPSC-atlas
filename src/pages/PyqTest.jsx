@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { useBlocker } from 'react-router-dom'
 import PyqTestResults from './PyqTestResults.jsx'
-import { accountRequest, useAccount } from '../AccountContext.jsx'
+import { useAccount } from '../AccountContext.jsx'
 
 const SECONDS_PER_QUESTION = { gs: 72, csat: 90 }
 const PREVIOUS_SECONDS_PER_QUESTION = { gs: 90, csat: 72 }
@@ -38,7 +38,7 @@ function formatTime(seconds) {
 export default function PyqTest({ paper, questions, selectionKey, browseUrl, renderQuestion }) {
   const total = questions.length
   const duration = total * SECONDS_PER_QUESTION[paper]
-  const { user } = useAccount()
+  const { user, saveTest } = useAccount()
   const accountId = user?.id
   const storageKey = accountId ? `pyq-test-v1:${accountId}:${selectionKey}` : `pyq-test-v1:${selectionKey}`
   const [saveError, setSaveError] = useState('')
@@ -97,10 +97,10 @@ export default function PyqTest({ paper, questions, selectionKey, browseUrl, ren
     setSaveError('')
     const correct = questions.filter(({ id, answer }) => answer && attempt.answers[id] === answer).length
     const incorrect = questions.filter(({ id, answer }) => answer && attempt.answers[id] && attempt.answers[id] !== answer).length
-    accountRequest('progress/tests', { accountId, body: {
+    saveTest({
       id: attempt.id, paper, total, attempted: answered, correct, incorrect,
       elapsed: elapsed === null ? null : Math.round(elapsed),
-    } }).catch((error) => { if (active) setSaveError(error.message) })
+    }).catch((error) => { if (active) setSaveError(error.message) })
     return () => { active = false }
   }, [finished, accountId, attempt.id, attempt.answers, paper, questions, total, answered, elapsed, saveRetry])
 
