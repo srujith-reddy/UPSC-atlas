@@ -1,23 +1,26 @@
 -- UPSCAtlas accounts on Supabase.
--- Run this once in your Supabase project: Dashboard → SQL Editor → New query → paste → Run.
+-- Run this in your Supabase project: Dashboard → SQL Editor → New query → paste → Run.
+-- It is safe to run again: it creates what is missing and brings existing tables up to date.
 -- Sign-up, passwords and email verification are handled by Supabase Auth; these tables hold saved progress.
 -- Row level security lets each signed-in user read and change only their own rows.
 
 -- PYQ practice: one saved answer per question
 create table if not exists public.practice (
   user_id uuid not null references auth.users (id) on delete cascade default auth.uid(),
-  question_id text not null check (
-    question_id ~ '^((csat-)?[0-9]{4}-[A-D]|cds-(gs|csat)-[0-9]{4}-[12]|nda-gs-[0-9]{4}-[12]|(capf|cisf)-(gs|csat)-[0-9]{4})-[0-9]{3}$'
-  ),
+  question_id text not null,
   answer text not null check (answer in ('a', 'b', 'c', 'd')),
   updated_at timestamptz not null default now(),
   primary key (user_id, question_id)
 );
+-- any question id of the banks (2011-A-001, 2010-archive-001, cds-gs-2018-1-cav-001, …)
+alter table public.practice drop constraint if exists practice_question_id_check;
+alter table public.practice add constraint practice_question_id_check
+  check (question_id ~ '^[A-Za-z0-9][A-Za-z0-9-]{2,63}$');
 
 -- completed timed tests (a summary of each)
 create table if not exists public.tests (
   user_id uuid not null references auth.users (id) on delete cascade default auth.uid(),
-  id uuid not null,
+  id text not null,
   paper text not null check (paper in ('gs', 'csat')),
   total integer not null check (total between 1 and 3000),
   attempted integer not null check (attempted between 0 and 3000),
@@ -29,6 +32,10 @@ create table if not exists public.tests (
   check (attempted <= total and correct + incorrect <= attempted),
   check (elapsed is null or elapsed <= total * 90)
 );
+-- the app's attempt ids are 36 hex characters, not UUIDs
+alter table public.tests alter column id type text using id::text;
+alter table public.tests drop constraint if exists tests_id_check;
+alter table public.tests add constraint tests_id_check check (id ~ '^[0-9a-f-]{36}$');
 
 alter table public.practice enable row level security;
 alter table public.tests enable row level security;
