@@ -23,6 +23,7 @@ const SUBJECT_GROUPS = {
     'Science & Technology': ['Science & Tech'],
     'International Relations': ['International Relations'],
     Miscellaneous: ['Miscellaneous'],
+    BeforeCSAT: ['BeforeCSAT'],
   },
   csat: {
     'Reading Comprehension': ['Comprehension'],
@@ -103,6 +104,7 @@ function saveProgress(p) {
 const ANSWER_SRC = {
   official: 'UPSC final answer key',
   reviewed: 'Reviewed answer',
+  archive: 'Education Province archive key (unofficial)',
   provisional: 'Provisional key (UPSC final key not yet released)',
 }
 
@@ -143,6 +145,21 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
     if (data[paper]) return
     fetch(p.file)
       .then((r) => (r.ok ? r.json() : Promise.reject(new Error(`${r.status}`))))
+      .then(async (bank) => {
+        if (paper !== 'gs') return bank
+        try {
+          const response = await fetch('/data/pyq/cse-1995-2010.json')
+          if (!response.ok) throw new Error('Could not load the CSE archive')
+          const archive = await response.json()
+          return {
+            ...bank,
+            questions: [...bank.questions, ...archive.questions],
+            meta: { ...bank.meta, paper_sources: { ...bank.meta.paper_sources, ...archive.meta.paper_sources } },
+          }
+        } catch {
+          return { ...bank, archiveUnavailable: true }
+        }
+      })
       .then((j) => setData((d) => ({ ...d, [paper]: j })))
       .catch(() => setData((d) => ({ ...d, [paper]: { questions: [], meta: {} } })))
   }, [paper, data])
@@ -378,6 +395,9 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
       {dataReady && !all.length && <p className="empty">{source === 'none'
         ? 'Select an exam to see questions.'
         : 'No questions are available for this paper.'}</p>}
+      {data[paper]?.archiveUnavailable && selectedExams.includes('cse') && (
+        <p className="empty">The 1995–2010 CSE archive could not be loaded. Reload to try again.</p>
+      )}
       {failedBanks.length > 0 && <p className="empty">{failedBanks.map((exam) => EXAMS[exam]).join(", ")} questions could not be loaded. Reload to try again.</p>}
       {takeTest && !tags && !tagLoadFailed && data[paper] && <p className="empty">Loading test filters…</p>}
       {takeTest && tagLoadFailed && <p className="empty">Question tags could not be loaded. Reload to try again.</p>}
@@ -412,9 +432,13 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
 
           {visibleSources.map((source) => (
             <p className="pyq__credit" key={source.year}>
-              <a href={source.paperUrl} target="_blank" rel="noreferrer">{source.year} Set {source.set} question paper</a>
-              {' · '}
-              <a href={source.answerKeyUrl} target="_blank" rel="noreferrer">Provisional answer key</a>
+              <a href={source.paperUrl} target="_blank" rel="noreferrer">
+                {source.year}{source.set ? ` Set ${source.set}` : ''} question paper
+              </a>
+              {source.answerKeyUrl && <> · <a href={source.answerKeyUrl} target="_blank" rel="noreferrer">
+                {source.archive ? 'Unofficial archive key' : 'Provisional answer key'}
+              </a></>}
+              {source.missingQuestions?.length > 0 && <span> · {150 - source.missingQuestions.length}/150 questions available</span>}
             </p>
           ))}
 

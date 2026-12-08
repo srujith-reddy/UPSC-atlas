@@ -72,3 +72,16 @@ General Ability and Intelligence, of the 2026 CISF AC (EXE) LDCE paper.
 General Studies questions go into GS and aptitude questions go into CSAT.
 Each question keeps its original number and paper link, with a reviewed
 micro-topic and an editorial answer.
+
+## Civil Services Prelims archive (1995–2010)
+
+`public/data/pyq/cse-1995-2010.json` is loaded with the UPSC CSE GS bank.
+The [Education Province archive](https://educationprovince.com/upsc-prelims-previous-year-question-papers/)
+provides the original scans or transcribed papers and unofficial answers.
+The bank records the source for each year and tracks missing question
+numbers under `missingQuestions`. A blank answer means the source did not
+supply a usable answer or the answer was withheld for review.
+
+Aptitude questions use the GS `BeforeCSAT` subject tag with topic and
+sub-topic IDs derived from the CSAT taxonomy. Archive classifications
+are marked `review-needed` in the tag index.

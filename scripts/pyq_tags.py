@@ -28,6 +28,7 @@ def build_tags():
     catalog = {}
     assignments = {}
     supplemental = [read_json(PUBLIC / f"{exam}.json")["papers"] for exam in ("cds", "capf", "nda", "cisf")]
+    archive = read_json(PUBLIC / "cse-1995-2010.json")["questions"]
     for paper, subjects in taxonomy["papers"].items():
         catalog[paper] = []
         assignments[paper] = {}
@@ -111,15 +112,18 @@ def build_tags():
                 "subjectId": subject_id, "topicId": topic_id, "microTopicId": tag, "method": method
             }
             counts[method] += 1
-        for question in (question for bank in supplemental for question in bank[paper]):
+        tagged_questions = [(question, "reviewed") for bank in supplemental for question in bank[paper]]
+        if paper == "gs":
+            tagged_questions.extend((question, "review-needed") for question in archive)
+        for question, method in tagged_questions:
             qid, tag = question["id"], question["microTopicId"]
             if qid in assignments[paper] or tag not in tags:
                 raise ValueError(f"Duplicate supplemental question or unknown tag: {qid} ({tag})")
             subject_id, topic_id = tags[tag]
             assignments[paper][qid] = {
-                "subjectId": subject_id, "topicId": topic_id, "microTopicId": tag, "method": "reviewed"
+                "subjectId": subject_id, "topicId": topic_id, "microTopicId": tag, "method": method
             }
-            counts["reviewed"] += 1
+            counts[method] += 1
 
         print(f"{paper}: {len(assignments[paper])} questions, {len(parent_ids)} topics, {len(tags)} micro-topics, {dict(counts)}")
 

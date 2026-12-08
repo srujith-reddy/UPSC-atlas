@@ -2711,6 +2711,516 @@
             ]
           }
         ]
+      },
+      {
+        "id": "gs/before-csat",
+        "label": "BeforeCSAT",
+        "topics": [
+          {
+            "id": "gs/before-csat/topic/passage-meaning",
+            "label": "Theme, Summary and Key Message",
+            "microTopics": [
+              {
+                "id": "gs/before-csat/central-theme",
+                "label": "Central theme"
+              },
+              {
+                "id": "gs/before-csat/key-message",
+                "label": "Key message"
+              },
+              {
+                "id": "gs/before-csat/passage-summary",
+                "label": "Passage summary"
+              }
+            ]
+          },
+          {
+            "id": "gs/before-csat/topic/author-perspective-and-language",
+            "label": "Author’s View and Vocabulary",
+            "microTopics": [
+              {
+                "id": "gs/before-csat/author-s-view",
+                "label": "Author's View"
+              },
+              {
+                "id": "gs/before-csat/meaning-and-vocabulary",
+                "label": "Meaning and Vocabulary"
+              }
+            ]
+          },
+          {
+            "id": "gs/before-csat/topic/arguments-and-reasoning",
+            "label": "Assumptions, Inferences and Implications",
+            "microTopics": [
+              {
+                "id": "gs/before-csat/assumption",
+                "label": "Assumption"
+              },
+              {
+                "id": "gs/before-csat/implication",
+                "label": "Implication"
+              },
+              {
+                "id": "gs/before-csat/inference",
+                "label": "Inference"
+              }
+            ]
+          },
+          {
+            "id": "gs/before-csat/topic/digits-and-number-properties",
+            "label": "Number System",
+            "microTopics": [
+              {
+                "id": "gs/before-csat/number-system",
+                "label": "Number System"
+              },
+              {
+                "id": "gs/before-csat/digits",
+                "label": "Digits"
+              }
+            ]
+          },
+          {
+            "id": "gs/before-csat/topic/factors-divisibility-and-remainders",
+            "label": "Divisibility, Remainders, HCF and LCM",
+            "microTopics": [
+              {
+                "id": "gs/before-csat/factors-and-divisors",
+                "label": "Factors and divisors"
+              },
+              {
+                "id": "gs/before-csat/prime-numbers",
+                "label": "Prime numbers"
+              },
+              {
+                "id": "gs/before-csat/divisibility-and-remainders",
+                "label": "Divisibility and Remainders"
+              },
+              {
+                "id": "gs/before-csat/hcf-and-lcm",
+                "label": "HCF and LCM"
+              },
+              {
+                "id": "gs/before-csat/counting-with-divisibility",
+                "label": "Counting with divisibility"
+              },
+              {
+                "id": "gs/before-csat/simultaneous-remainder-conditions",
+                "label": "Simultaneous remainder conditions"
+              },
+              {
+                "id": "gs/before-csat/lcm-in-periodic-events",
+                "label": "LCM in Repeating Events"
+              },
+              {
+                "id": "gs/before-csat/integer-combinations",
+                "label": "Integer Combinations and Measurement"
+              }
+            ]
+          },
+          {
+            "id": "gs/before-csat/topic/exponents-and-unit-digits",
+            "label": "Exponents and Unit Digits",
+            "microTopics": [
+              {
+                "id": "gs/before-csat/powers-and-unit-digit",
+                "label": "Powers and Unit Digit"
+              },
+              {
+                "id": "gs/before-csat/powers-and-digit-length",
+                "label": "Powers and Number of Digits"
+              }
+            ]
+          },
+          {
+            "id": "gs/before-csat/topic/algebra-and-calculation",
+            "label": "Algebra and Simplification",
+            "microTopics": [
+              {
+                "id": "gs/before-csat/simplification",
+                "label": "Simplification"
+              },
+              {
+                "id": "gs/before-csat/equations",
+                "label": "Equations"
+              },
+              {
+                "id": "gs/before-csat/simultaneous-linear-equations",
+                "label": "Simultaneous Linear Equations"
+              },
+              {
+                "id": "gs/before-csat/inequalities",
+                "label": "Algebraic Inequalities"
+              },
+              {
+                "id": "gs/before-csat/minimum-maximum-expressions",
+                "label": "Minimum and Maximum of Expressions"
+              }
+            ]
+          },
+          {
+            "id": "gs/before-csat/topic/ratios-and-applied-averages",
+            "label": "Ratio, Proportion and Partnership",
+            "microTopics": [
+              {
+                "id": "gs/before-csat/ratio-and-proportion",
+                "label": "Ratio and Proportion"
+              },
+              {
+                "id": "gs/before-csat/direct-and-inverse-proportion",
+                "label": "Direct and Inverse Proportion"
+              },
+              {
+                "id": "gs/before-csat/ages",
+                "label": "Ages"
+              },
+              {
+                "id": "gs/before-csat/partnership",
+                "label": "Partnership"
+              }
+            ]
+          },
+          {
+            "id": "gs/before-csat/topic/percentages-and-change",
+            "label": "Percentages",
+            "microTopics": [
+              {
+                "id": "gs/before-csat/percentages",
+                "label": "Percentages"
+              },
+              {
+                "id": "gs/before-csat/successive-percentage-changes",
+                "label": "Successive percentage changes"
+              }
+            ]
+          },
+          {
+            "id": "gs/before-csat/topic/averages-and-alligation",
+            "label": "Averages, Mixtures and Alligation",
+            "microTopics": [
+              {
+                "id": "gs/before-csat/averages",
+                "label": "Averages"
+              },
+              {
+                "id": "gs/before-csat/mixtures",
+                "label": "Mixtures"
+              }
+            ]
+          },
+          {
+            "id": "gs/before-csat/topic/commercial-arithmetic",
+            "label": "Profit, Loss, Discount and Interest",
+            "microTopics": [
+              {
+                "id": "gs/before-csat/profit-and-loss",
+                "label": "Profit and Loss"
+              },
+              {
+                "id": "gs/before-csat/discount-and-marked-price",
+                "label": "Discount and marked price"
+              },
+              {
+                "id": "gs/before-csat/interest",
+                "label": "Interest"
+              },
+              {
+                "id": "gs/before-csat/simple-and-compound-interest",
+                "label": "Simple and compound interest"
+              }
+            ]
+          },
+          {
+            "id": "gs/before-csat/topic/motion-and-relative-speed",
+            "label": "Time, Speed and Distance",
+            "microTopics": [
+              {
+                "id": "gs/before-csat/boats-and-streams",
+                "label": "Boats and streams"
+              },
+              {
+                "id": "gs/before-csat/speed-time-and-distance",
+                "label": "Speed, Time and Distance"
+              },
+              {
+                "id": "gs/before-csat/trains-and-crossing-times",
+                "label": "Trains and crossing times"
+              }
+            ]
+          },
+          {
+            "id": "gs/before-csat/topic/work-rates",
+            "label": "Time and Work",
+            "microTopics": [
+              {
+                "id": "gs/before-csat/pipes-and-cisterns",
+                "label": "Pipes and cisterns"
+              },
+              {
+                "id": "gs/before-csat/time-and-work",
+                "label": "Time and Work"
+              }
+            ]
+          },
+          {
+            "id": "gs/before-csat/topic/plane-geometry",
+            "label": "Geometry",
+            "microTopics": [
+              {
+                "id": "gs/before-csat/geometry",
+                "label": "Geometry"
+              }
+            ]
+          },
+          {
+            "id": "gs/before-csat/topic/measurement-of-shapes-and-solids",
+            "label": "Mensuration",
+            "microTopics": [
+              {
+                "id": "gs/before-csat/area-and-perimeter",
+                "label": "Area and perimeter"
+              },
+              {
+                "id": "gs/before-csat/mensuration",
+                "label": "Mensuration"
+              },
+              {
+                "id": "gs/before-csat/volume-and-surface-area",
+                "label": "Volume and surface area"
+              }
+            ]
+          },
+          {
+            "id": "gs/before-csat/topic/counting-and-chance",
+            "label": "Permutation, Combination and Probability",
+            "microTopics": [
+              {
+                "id": "gs/before-csat/permutation-and-combination",
+                "label": "Permutation and Combination"
+              },
+              {
+                "id": "gs/before-csat/probability",
+                "label": "Probability"
+              },
+              {
+                "id": "gs/before-csat/counting-under-constraints",
+                "label": "Counting Under Constraints"
+              }
+            ]
+          },
+          {
+            "id": "gs/before-csat/topic/tabular-data",
+            "label": "Tables",
+            "microTopics": [
+              {
+                "id": "gs/before-csat/tables",
+                "label": "Tables"
+              },
+              {
+                "id": "gs/before-csat/weighted-score-tables",
+                "label": "Weighted Scores in Data Tables"
+              }
+            ]
+          },
+          {
+            "id": "gs/before-csat/topic/graphical-data",
+            "label": "Charts and Graphs",
+            "microTopics": [
+              {
+                "id": "gs/before-csat/bar-chart-interpretation",
+                "label": "Bar chart interpretation"
+              },
+              {
+                "id": "gs/before-csat/charts",
+                "label": "Charts"
+              },
+              {
+                "id": "gs/before-csat/pie-chart-interpretation",
+                "label": "Pie chart interpretation"
+              },
+              {
+                "id": "gs/before-csat/mixed-charts",
+                "label": "Mixed Charts and Graphs"
+              }
+            ]
+          },
+          {
+            "id": "gs/before-csat/topic/relationships-and-directions",
+            "label": "Blood Relations and Direction Sense",
+            "microTopics": [
+              {
+                "id": "gs/before-csat/blood-relations",
+                "label": "Blood Relations"
+              },
+              {
+                "id": "gs/before-csat/direction-sense",
+                "label": "Direction Sense"
+              }
+            ]
+          },
+          {
+            "id": "gs/before-csat/topic/arrangement-and-ordering",
+            "label": "Seating Arrangement, Ranking and Puzzles",
+            "microTopics": [
+              {
+                "id": "gs/before-csat/circular-seating-arrangement",
+                "label": "Circular seating arrangement"
+              },
+              {
+                "id": "gs/before-csat/puzzles",
+                "label": "Puzzles"
+              },
+              {
+                "id": "gs/before-csat/ranking-and-order",
+                "label": "Ranking and Order"
+              },
+              {
+                "id": "gs/before-csat/seating-arrangement",
+                "label": "Seating Arrangement"
+              },
+              {
+                "id": "gs/before-csat/linear-arrangements",
+                "label": "Linear Arrangements"
+              },
+              {
+                "id": "gs/before-csat/grouping-and-distribution",
+                "label": "Grouping and Distribution"
+              },
+              {
+                "id": "gs/before-csat/balance-weighing",
+                "label": "Balance Weighing Puzzles"
+              }
+            ]
+          },
+          {
+            "id": "gs/before-csat/topic/symbolic-and-deductive-reasoning",
+            "label": "Syllogism, Coding and Statement Reasoning",
+            "microTopics": [
+              {
+                "id": "gs/before-csat/coding-decoding",
+                "label": "Coding-Decoding"
+              },
+              {
+                "id": "gs/before-csat/data-sufficiency",
+                "label": "Data Sufficiency"
+              },
+              {
+                "id": "gs/before-csat/inequality-chains",
+                "label": "Inequality chains"
+              },
+              {
+                "id": "gs/before-csat/statements-and-conclusions",
+                "label": "Statements and Conclusions"
+              },
+              {
+                "id": "gs/before-csat/syllogism",
+                "label": "Syllogism"
+              }
+            ]
+          },
+          {
+            "id": "gs/before-csat/topic/sequences-and-patterns",
+            "label": "Number and Letter Series",
+            "microTopics": [
+              {
+                "id": "gs/before-csat/letter-series",
+                "label": "Letter Series"
+              },
+              {
+                "id": "gs/before-csat/month-sequences",
+                "label": "Month sequences"
+              },
+              {
+                "id": "gs/before-csat/nonstandard-arithmetic-operators",
+                "label": "Nonstandard arithmetic operators"
+              },
+              {
+                "id": "gs/before-csat/number-series",
+                "label": "Number Series"
+              }
+            ]
+          },
+          {
+            "id": "gs/before-csat/topic/time-and-calendar-reasoning",
+            "label": "Clocks and Calendars",
+            "microTopics": [
+              {
+                "id": "gs/before-csat/calendar-day-calculation",
+                "label": "Calendar day calculation"
+              },
+              {
+                "id": "gs/before-csat/clock-angles-and-hand-positions",
+                "label": "Clock angles and hand positions"
+              },
+              {
+                "id": "gs/before-csat/clocks-and-calendars",
+                "label": "Clocks and Calendars"
+              }
+            ]
+          },
+          {
+            "id": "gs/before-csat/topic/spatial-and-figure-reasoning",
+            "label": "Non-Verbal Reasoning",
+            "microTopics": [
+              {
+                "id": "gs/before-csat/counting-figures",
+                "label": "Counting Figures"
+              },
+              {
+                "id": "gs/before-csat/cubes-and-dice",
+                "label": "Cubes and Dice"
+              },
+              {
+                "id": "gs/before-csat/figure-patterns",
+                "label": "Figure Patterns"
+              },
+              {
+                "id": "gs/before-csat/painted-cube-cuts",
+                "label": "Painted cube cuts"
+              },
+              {
+                "id": "gs/before-csat/cuts-and-pieces",
+                "label": "Cubes and Plane Cuts"
+              }
+            ]
+          },
+          {
+            "id": "gs/before-csat/topic/interpersonal-and-communication-skills",
+            "label": "Interpersonal and Communication Skills",
+            "microTopics": [
+              {
+                "id": "gs/before-csat/communication-types",
+                "label": "Types of Communication"
+              },
+              {
+                "id": "gs/before-csat/formal-communication",
+                "label": "Formal Communication and Office Correspondence"
+              },
+              {
+                "id": "gs/before-csat/communication-barriers",
+                "label": "Barriers to Communication"
+              }
+            ]
+          },
+          {
+            "id": "gs/before-csat/topic/situational-judgement",
+            "label": "Decision Making and Problem Solving",
+            "microTopics": [
+              {
+                "id": "gs/before-csat/decision-making",
+                "label": "Decision Making"
+              },
+              {
+                "id": "gs/before-csat/conflict-resolution",
+                "label": "Conflict Resolution"
+              },
+              {
+                "id": "gs/before-csat/questionnaire-design",
+                "label": "Questionnaire Design"
+              }
+            ]
+          }
+        ]
       }
     ],
     "csat": [
