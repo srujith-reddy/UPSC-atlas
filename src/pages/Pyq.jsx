@@ -101,13 +101,6 @@ function saveProgress(p) {
   try { localStorage.setItem(STORE, JSON.stringify(p)) } catch { /* private mode: progress not kept */ }
 }
 
-const ANSWER_SRC = {
-  official: 'UPSC final answer key',
-  reviewed: 'Reviewed answer',
-  archive: 'Education Province archive key (unofficial)',
-  provisional: 'Provisional key (UPSC final key not yet released)',
-}
-
 export default function Pyq({ showQuestions = false, takeTest = false }) {
   const [params, setParams] = useSearchParams()
   const { pathname, search, state } = useLocation()
@@ -154,7 +147,6 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
           return {
             ...bank,
             questions: [...bank.questions, ...archive.questions],
-            meta: { ...bank.meta, paper_sources: { ...bank.meta.paper_sources, ...archive.meta.paper_sources } },
           }
         } catch {
           return { ...bank, archiveUnavailable: true }
@@ -269,9 +261,6 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
   const showBrowse = !showQuestions && !takeTest
   const toggle = (values, value) => values.includes(value) ? values.filter((item) => item !== value) : [...values, value]
 
-  const visibleSources = Object.values(data[paper]?.meta?.paper_sources ?? {}).filter(
-    (source) => list.some((question) => !question.exam && question.year === source.year),
-  )
   const attempted = list.filter((x) => progress[x.id])
   const correct = attempted.filter((x) => x.answer && progress[x.id] === x.answer)
   const saveAccountPractice = (change) => {
@@ -430,18 +419,6 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
             </div>
           </div>
 
-          {visibleSources.map((source) => (
-            <p className="pyq__credit" key={source.year}>
-              <a href={source.paperUrl} target="_blank" rel="noreferrer">
-                {source.year}{source.set ? ` Set ${source.set}` : ''} question paper
-              </a>
-              {source.answerKeyUrl && <> · <a href={source.answerKeyUrl} target="_blank" rel="noreferrer">
-                {source.archive ? 'Unofficial archive key' : 'Provisional answer key'}
-              </a></>}
-              {source.missingQuestions?.length > 0 && <span> · {150 - source.missingQuestions.length}/150 questions available</span>}
-            </p>
-          ))}
-
           {!hasSelection ? <p className="empty"><Link to={pyqUrl(paper)}>Choose a year, subject, or topic</Link> or search by keyword.</p>
             : list.length === 0 ? <p className="empty">No questions match these filters.</p> : mode === 'list' ? (
             <div className="qlist">
@@ -522,9 +499,7 @@ function QuestionCard({ q, passages, chosen, onAnswer, big, testMode }) {
       <header className="qcard__head">
         <span className="qcard__num">Q{q.num}</span>
         <span className="tag tag--year">{q.year}</span>
-        {q.exam && (testMode === 'active'
-          ? <span className="tag">{examLabel}</span>
-          : <a className="tag" href={q.paperUrl} target="_blank" rel="noreferrer" title={`Open original ${examLabel} paper`}>{examLabel}</a>)}
+        {q.exam && <span className="tag">{examLabel}</span>}
         {q.subject && <span className="tag tag--subject">{q.subject}</span>}
         {q.parentTopic && <span className="tag tag--muted">{q.parentTopic}</span>}
         {q.topic && <span className="tag tag--muted">{q.topic}</span>}
@@ -560,10 +535,11 @@ function QuestionCard({ q, passages, chosen, onAnswer, big, testMode }) {
       </ol>
       {testMode !== 'active' && <footer className="qcard__foot">
         {q.answer ? (
-          show ? <span className="ans">Answer: <strong>({q.answer})</strong> · {ANSWER_SRC[q.answer_src]}</span>
+          show ? <span className="ans">Answer: <strong>({q.answer})</strong></span>
             : <button className="link" onClick={() => setReveal(true)}>Show answer</button>
         ) : <span className="ans ans--none">{q.answer_note || 'Official answer key not available yet'}</span>}
-        {q.answer_src === 'provisional' && show && <span className="qcard__src">Provisional</span>}
+        {show && q.answer_src === 'provisional' && <span className="qcard__src">Provisional</span>}
+        {show && q.answer_src === 'archive' && <span className="qcard__src">Unofficial</span>}
       </footer>}
     </article>
   )

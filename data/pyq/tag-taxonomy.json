@@ -471,6 +471,16 @@
             ]
           },
           {
+            "id": "gs/art-culture/topic/indian-sculpture",
+            "label": "Indian Sculpture",
+            "microTopics": [
+              {
+                "id": "gs/art-culture/chola-bronzes",
+                "label": "Chola bronzes and Nataraja"
+              }
+            ]
+          },
+          {
             "id": "gs/art-culture/topic/painting-traditions",
             "label": "Schools of Indian Painting",
             "microTopics": [
@@ -2501,6 +2511,10 @@
                     "pattern": "\\bGenomeIndia\\b"
                   }
                 ]
+              },
+              {
+                "id": "gs/science-tech/human-physiology",
+                "label": "Human physiology"
               }
             ]
           },

@@ -79,8 +79,10 @@ micro-topic and an editorial answer.
 The [Education Province archive](https://educationprovince.com/upsc-prelims-previous-year-question-papers/)
 provides the original scans or transcribed papers and unofficial answers.
 The bank records the source for each year and tracks missing question
-numbers under `missingQuestions`. A blank answer means the source did not
-supply a usable answer or the answer was withheld for review.
+numbers under `missingQuestions`. This includes incomplete entries excluded
+from practice because the archive lacks a shared prompt or figure, or prints
+unrelated options. A blank answer means the source did not supply a usable
+answer or the answer was withheld for review.
 
 Aptitude questions use the GS `BeforeCSAT` subject tag with topic and
 sub-topic IDs derived from the CSAT taxonomy. Archive classifications
