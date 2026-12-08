@@ -497,7 +497,7 @@ function QuestionCard({ q, passages, chosen, onAnswer, big, testMode }) {
   return (
     <article className={`qcard ${big ? 'qcard--big' : ''} ${testMode === 'active' ? 'qcard--test' : ''}`}>
       <header className="qcard__head">
-        <span className="qcard__num">Q{q.num}</span>
+        {q.num != null && <span className="qcard__num">Q{q.num}</span>}
         <span className="tag tag--year">{q.year}</span>
         {q.exam && <span className="tag">{examLabel}</span>}
         {q.subject && <span className="tag tag--subject">{q.subject}</span>}
