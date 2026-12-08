@@ -41,11 +41,16 @@ export const KINGS = {
   vedic: [['Early (Rig) Vedic', -1500, -1000], ['Later Vedic', -1000, -600]],
   stone: [['Mesolithic', -10000, -6000], ['Neolithic', -6000, -2600], ['Chalcolithic', -2600, -1000]],
   harappan: [['Mature Harappan', -2600, -1900]],
-  sangam: [['First & Second Sangam (legend)', -300, -100], ['Third Sangam (Madurai)', -100, 250], ['Karikala Chola', 150, 200], ['Senguttuvan Chera', 160, 200]],
 }
 
 // Containers split into one row per dynasty. part: the part opened when the row is clicked.
 export const SUBTRACKS = {
+  // Sangam-age kings: dates are rough (from synchronisms such as Gajabahu I of Sri Lanka), not regnal years.
+  sangam: [
+    { id: 'sangam-chera', name: 'Cheras (Sangam age)', lane: 'south', start: -300, end: 300, kings: [['Udiyanjeral', 100, 125], ['Nedunjeral Adan (Imayavaramban)', 125, 155], ['Senguttuvan (Red Chera)', 155, 195], ['Kanaikkal Irumporai', 220, 240]] },
+    { id: 'sangam-chola', name: 'Cholas (Sangam age)', lane: 'south', start: -300, end: 300, kings: [['Elara (in Anuradhapura)', -205, -161], ['Ilanjetcenni', 120, 150], ['Karikala', 150, 200], ['Nalankilli · Nedunkilli', 200, 225], ['Kochenganan', 225, 250]] },
+    { id: 'sangam-pandya', name: 'Pandyas (Sangam age)', lane: 'south', start: -300, end: 300, kings: [['First & Second Sangam (legend)', -300, -100], ['Third Sangam, Madurai', -100, 50], ['Mudukudumi Peruvaludi', 50, 100], ['Nedunjeliyan I', 160, 185], ['Nedunjeliyan (Talaiyalanganam)', 200, 230]] },
+  ],
   nwforeign: [
     { id: 'indogreek', part: 'indogreek', name: 'Indo-Greeks', lane: 'nw', start: -200, end: -10, kings: [['Demetrius', -200, -180], ['Eucratides', -171, -145], ['Menander', -165, -130], ['Antialcidas', -115, -95]] },
     { id: 'shaka', part: 'shaka', name: 'Shakas (W. Kshatrapas)', lane: 'west', start: -90, end: 395, kings: [['Maues (Taxila)', -90, -60], ['Nahapana', 50, 78], ['Chashtana', 78, 130], ['Rudradaman I', 130, 150], ['Later Kshatrapas', 150, 388], ['Rudrasimha III', 388, 395]] },
