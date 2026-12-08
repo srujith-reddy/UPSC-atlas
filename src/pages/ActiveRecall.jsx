@@ -1,5 +1,5 @@
-import { useEffect, useId, useRef, useState } from 'react'
-import { Link, useNavigate, useParams } from 'react-router-dom'
+import { useEffect, useId, useLayoutEffect, useRef, useState } from 'react'
+import { Link, useLocation, useNavigate, useParams } from 'react-router-dom'
 
 import { useRouteScroll } from '../useRouteScroll.js'
 
@@ -156,7 +156,11 @@ function RecallTopicSearch({ subject, chapters, onPick }) {
 
 function RecallWorkspace({ subject, chapters, showChapters, setShowChapters }) {
   const { chapter: chapterId, section: sectionId } = useParams()
+  const { key: routeKey } = useLocation()
   const [openChapters, setOpenChapters] = useState({})
+  const sidebar = useRef(null)
+  const activeTopic = useRef(null)
+  const syncedRoute = useRef(null)
   const questionsPane = useRef(null)
   useRouteScroll('recall-questions', questionsPane)
 
@@ -169,6 +173,21 @@ function RecallWorkspace({ subject, chapters, showChapters, setShowChapters }) {
   const nextSection = nextInChapter ?? nextChapter?.sections[0]
   const nextUrl = nextSection ? `${subjectPath}/${nextChapter.id}/${nextSection.id}` : null
 
+  useLayoutEffect(() => {
+    const pane = sidebar.current
+    const entry = activeTopic.current
+    if (!pane?.clientHeight || !entry || syncedRoute.current === routeKey) return
+
+    const paneBox = pane.getBoundingClientRect()
+    const topicBox = entry.getBoundingClientRect()
+    const chapterBox = entry.closest('.recall__chapter').getBoundingClientRect()
+    if (topicBox.top < paneBox.top || topicBox.bottom > paneBox.top + pane.clientHeight * 0.7) {
+      const start = topicBox.bottom - chapterBox.top < pane.clientHeight - 16 ? chapterBox.top : topicBox.top
+      pane.scrollTop += start - paneBox.top - 8
+    }
+    syncedRoute.current = routeKey
+  }, [routeKey, showChapters])
+
   return (
     <div className={`recall__workspace ${showChapters ? 'recall__workspace--chapters' : 'recall__workspace--questions'}`}>
       <div className="seg recall__mobile-tabs" role="group" aria-label="Active Recall view">
@@ -177,13 +196,14 @@ function RecallWorkspace({ subject, chapters, showChapters, setShowChapters }) {
         <button type="button" className={!showChapters ? 'is-on' : ''} aria-pressed={!showChapters}
           onClick={() => setShowChapters(false)}>Questions</button>
       </div>
-      <nav className="recall__sidebar" aria-label="Chapters and sub-chapters" tabIndex={0}>
+      <nav ref={sidebar} className="recall__sidebar" aria-label="Chapters and sub-chapters" tabIndex={0}>
         <h2>Chapters</h2>
         {chapters.map((item) => {
           const path = `${subjectPath}/${item.id}`
           const total = item.sections.reduce((sum, sub) => sum + sub.cards.length, 0)
           const selected = item.id === chapter?.id
-          const expanded = openChapters[item.id] ?? selected
+          const preference = openChapters[item.id]
+          const expanded = selected && preference?.routeKey !== routeKey ? true : preference?.expanded ?? false
           const subchapterListId = `recall-${subject.id}-${item.id}-subchapters`
           return (
             <div key={item.id} className="recall__chapter">
@@ -191,11 +211,11 @@ function RecallWorkspace({ subject, chapters, showChapters, setShowChapters }) {
                 <button type="button" className="recall__chapter-toggle"
                   aria-label={`${expanded ? 'Collapse' : 'Expand'} ${item.title}`}
                   aria-expanded={expanded} aria-controls={subchapterListId}
-                  onClick={() => setOpenChapters((current) => ({ ...current, [item.id]: !expanded }))}>
+                  onClick={() => setOpenChapters((current) => ({ ...current, [item.id]: { expanded: !expanded, routeKey } }))}>
                   <span aria-hidden="true" />
                 </button>
                 <Link to={`${path}/${item.sections[0].id}`} className="recall__chapter-link" onClick={() => {
-                  setOpenChapters((current) => ({ ...current, [item.id]: true }))
+                  setOpenChapters((current) => ({ ...current, [item.id]: { expanded: true, routeKey } }))
                   setShowChapters(false)
                 }}>
                   <span>{item.title}</span>
@@ -205,7 +225,7 @@ function RecallWorkspace({ subject, chapters, showChapters, setShowChapters }) {
               <ul id={subchapterListId} className="recall__subchapters" hidden={!expanded}>
                 {item.sections.map((sub) => (
                   <li key={sub.id}>
-                    <Link to={`${path}/${sub.id}`} aria-current={selected && sub.id === section?.id ? 'page' : undefined} onClick={() => setShowChapters(false)}>
+                    <Link to={`${path}/${sub.id}`} ref={selected && sub.id === section?.id ? activeTopic : undefined} aria-current={selected && sub.id === section?.id ? 'page' : undefined} onClick={() => setShowChapters(false)}>
                       <span>{sub.title}</span>
                       <QuestionCount count={sub.cards.length} />
                     </Link>
