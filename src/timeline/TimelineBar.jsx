@@ -42,7 +42,7 @@ const yearLbl = (y, approx) => `${approx ? 'c. ' : ''}${fmtYear(y)}`
 
 // one chronological list for the event player: events plus the contacts between kingdoms
 function sequence(evOn, linkOn, links) {
-  const a = EVENTS.filter((ev) => evOn.has(ev.t)).map((ev) => ({ ...ev, kind: 'event' }))
+  const a = EVENTS.filter((ev) => evOn.has(ev.t)).map((ev) => ({ ...ev, kind: 'event', source: ev }))
   const b = links.filter((l) => linkOn.has(l.type)).map((l) => {
     const from = TRACK_BY_ID[l.from], to = TRACK_BY_ID[l.to]
     const page = to && !to.ext ? to : from
@@ -76,6 +76,7 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
   const [cursor, setCursor] = useState(null)
   const full = mode === 'full'
   const [types, setTypes] = useState(() => new Set(LINK_TYPES.map((t) => t.id)))
+  const [selectedEventRow, setSelectedEventRow] = useState(null)
   const evOn = ALL_ROWS
   const [play, setPlay] = useState(null) // index into seq, or null when the player is closed
   const [auto, setAuto] = useState(false)
@@ -330,7 +331,7 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
   useEffect(() => {
     if (play === null) return
     const k = (e) => {
-      if (e.target.closest?.('input, textarea, select, [contenteditable]')) return
+      if (e.target.closest?.('input, textarea, select, summary, [contenteditable]')) return
       // → ←: next / previous (in the row when the player is kept to one); > <: always within the current event's row
       if (e.key === 'ArrowRight') { e.preventDefault(); step(1) }
       else if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1) }
@@ -362,7 +363,19 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
   }, [cursorYear, tracks])
 
   const visLinks = full ? links.filter((l) => types.has(l.type) && rowY[l.from] !== undefined && rowY[l.to] !== undefined) : []
-  const toggle = (set) => (id) => set((s) => { const n = new Set(s); n.has(id) ? n.delete(id) : n.add(id); return n })
+  const toggleArrow = (id) => {
+    const next = new Set(types)
+    if (next.has(id)) next.delete(id)
+    else next.add(id)
+    if (cur) {
+      const nextSequence = sequence(ALL_EV, next, links)
+      const index = nextSequence.findIndex((event) => event.kind === cur.kind && (event.source || event.link) === (cur.source || cur.link))
+      if (index < 0) closePlayer()
+      else setPlay(index)
+    }
+    setTypes(next)
+  }
+  const selectEventRow = (id) => setSelectedEventRow((current) => current === id ? null : id)
 
   const curX = cur ? xy(cur.y) : null
   const itemOn = (it) => (it.link ? cur?.kind === 'link' && cur.link === it.link : cur?.kind === 'event' && cur.title === it.title && cur.y === it.y)
@@ -387,19 +400,35 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
             <button key={n} onClick={() => setView([yearToU(a), yearToU(b)])}>{n}</button>
           ))}
         </div>
-        <TimelineFind tracks={shownTracks} events={EVENTS} eventTypes={EVENT_TYPES} links={links} linkTypes={LINK_TYPES} linkTitle={linkTitle} onPick={onFind} />
-        <button className={`tl__playbtn ${cur ? 'is-on' : ''}`} onClick={() => (cur ? closePlayer() : startPlayer())} title="Step through every event in order with Next and Back (← → keys)">
-          {cur ? '✕ Close player' : '▶ Event player'}
-        </button>
-      </div>
-      {full && <div className="tl__filters">
-        <span className="tl__flbl">Arrows</span>
-        {LINK_TYPES.map((t) => (
-          <button key={t.id} className={`tl__chip ${types.has(t.id) ? 'is-on' : ''}`} style={{ '--c': t.color }} onClick={() => toggle(setTypes)(t.id)} aria-pressed={types.has(t.id)} title={`${types.has(t.id) ? 'Hide' : 'Show'} ${t.label.toLowerCase()} arrows`}>
-            <i>{t.icon}</i>{t.label}
+        <div className="tl__actions">
+          {full && (
+            <details className="tl__arrows" onBlur={(event) => {
+              if (!event.currentTarget.contains(event.relatedTarget)) event.currentTarget.open = false
+            }} onKeyDown={(event) => {
+              if (event.key === 'Escape') {
+                event.stopPropagation()
+                event.currentTarget.open = false
+                event.currentTarget.querySelector('summary').focus()
+              }
+            }}>
+              <summary className="tl__findbtn">Arrows <span aria-hidden="true">▾</span></summary>
+              <div className="tl__findpop tl__arrow-options" role="group" aria-label="Arrow types">
+                {LINK_TYPES.map((type) => (
+                  <label key={type.id} style={{ '--c': type.color }}>
+                    <input type="checkbox" checked={types.has(type.id)} onChange={() => toggleArrow(type.id)} />
+                    <span className="tl__arrow-icon" aria-hidden="true">{type.icon}</span>
+                    {type.label}
+                  </label>
+                ))}
+              </div>
+            </details>
+          )}
+          <TimelineFind tracks={shownTracks} events={EVENTS} eventTypes={EVENT_TYPES} links={links} linkTypes={LINK_TYPES} linkTitle={linkTitle} onPick={onFind} />
+          <button className={`tl__playbtn ${cur ? 'is-on' : ''}`} onClick={() => (cur ? closePlayer() : startPlayer())} title="Step through every event in order with Next and Back (← → keys)">
+            {cur ? '✕ Close player' : '▶ Event player'}
           </button>
-        ))}
-      </div>}
+        </div>
+      </div>
 
       <svg width={width + LABEL_W} height={AXIS_H} className="tl__axis">
         <g transform={`translate(${LABEL_W},0)`}>
@@ -432,6 +461,9 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
               const y = evLane.top + S.pad + ri * S.erow
               return (
                 <g key={T.id + sub}>
+                  {selectedEventRow === T.id && (
+                    <rect x={0} y={y - 1} width={width} height={S.erow} className="tl__eventrow-selected" style={{ '--category-color': T.color }} />
+                  )}
                   {sub === 0 && ri > 0 && <line x1={-LABEL_W} x2={width} y1={y - 1.5} y2={y - 1.5} className="tl__evsep" />}
                   {row.map(({ it, px, bx }, i) => {
                     const nx = row[i + 1]?.bx ?? Infinity
@@ -552,7 +584,17 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
               <rect width={LABEL_W} height={evLane.h} className="tl__eventrail-bg" />
               <line x1={LABEL_W - 0.5} x2={LABEL_W - 0.5} y2={evLane.h} className="tl__eventrail-edge" />
               {evLane.rows.map(({ T, first }, ri) => first && (
-                <g key={T.id} className="tl__eventrail-label"
+                <g key={T.id} className="tl__eventrail-label" role="button" tabIndex={0}
+                  aria-label={T.short || T.label} aria-pressed={selectedEventRow === T.id}
+                  onPointerDown={(event) => event.stopPropagation()}
+                  onClick={() => selectEventRow(T.id)}
+                  onKeyDown={(event) => {
+                    if (event.key === 'Enter' || event.key === ' ') {
+                      event.preventDefault()
+                      event.stopPropagation()
+                      selectEventRow(T.id)
+                    }
+                  }}
                   transform={`translate(8,${S.pad + ri * S.erow + S.ebar / 2})`} style={{ '--category-color': T.color }}>
                   <title>{T.label}</title>
                   <rect x={0.5} y={-(S.erow - 2) / 2} width={LABEL_W - 17} height={S.erow - 2} rx={5} />
