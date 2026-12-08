@@ -4,6 +4,7 @@ import { useHistoryView } from '../useRouteScroll.js'
 import PyqAnalysis from './PyqAnalysis.jsx'
 import PyqTest from './PyqTest.jsx'
 import { useAccount } from '../AccountContext.jsx'
+import extraExams from '../../data/pyq/extra-exams.json'
 
 const PAPERS = [
   { id: 'gs', label: 'General Studies', number: 'Paper I', file: '/data/pyq/gs.json' },
@@ -41,8 +42,25 @@ const MAJOR_SUBJECTS = Object.fromEntries(Object.entries(SUBJECT_GROUPS).map(([p
   paper, new Map(Object.entries(groups).flatMap(([group, subjects]) => subjects.map((subject) => [subject, group]))),
 ]))
 const PYQ_PATH = '/prelims/pyq'
-const EXAMS = { cse: 'UPSC CSE', cds: 'CDS', capf: 'CAPF (AC)', nda: 'NDA & NA', cisf: 'CISF LDCE' }
-const SUPPLEMENTAL_EXAMS = ['cds', 'capf', 'nda', 'cisf']
+const PRIMARY_EXAMS = { cse: 'UPSC CSE', cds: 'CDS', capf: 'CAPF (AC)', nda: 'NDA & NA', cisf: 'CISF LDCE' }
+const EXAMS = { ...PRIMARY_EXAMS, ...extraExams }
+const EXTRA_EXAMS = Object.keys(extraExams)
+const SUPPLEMENTAL_EXAMS = ['cds', 'capf', 'nda', 'cisf', ...EXTRA_EXAMS]
+const supplementalRequests = new Map()
+
+function loadSupplemental(exam) {
+  if (!supplementalRequests.has(exam)) {
+    const request = fetch(`/data/pyq/${exam}.json`).then((response) => {
+      if (!response.ok) throw new Error(`Could not load ${exam} questions`)
+      return response.json()
+    }).then(({ papers }) => papers).catch((error) => {
+      supplementalRequests.delete(exam)
+      throw error
+    })
+    supplementalRequests.set(exam, request)
+  }
+  return supplementalRequests.get(exam)
+}
 
 function availableExams(paper) {
   return paper === 'gs' ? Object.keys(EXAMS) : ['cse', 'capf', 'cisf']
@@ -158,16 +176,18 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
 
   useEffect(() => {
     let active = true
-    for (const exam of SUPPLEMENTAL_EXAMS) {
-      fetch(`/data/pyq/${exam}.json`).then((response) => {
-        if (!response.ok) throw new Error(`Could not load ${exam} questions`)
-        return response.json()
-      }).then((result) => {
-        if (active) setSupplemental((current) => ({ ...current, [exam]: result.papers }))
+    for (const exam of source.split(',').filter((id) => SUPPLEMENTAL_EXAMS.includes(id))) {
+      loadSupplemental(exam).then((papers) => {
+        if (active) setSupplemental((current) => ({ ...current, [exam]: papers }))
       }).catch(() => {
         if (active) setSupplemental((current) => ({ ...current, [exam]: null }))
       })
     }
+    return () => { active = false }
+  }, [source])
+
+  useEffect(() => {
+    let active = true
     loadTagData().then((result) => {
       if (active) setTags(result)
     }).catch(() => { if (active) setTagLoadFailed(true) })
@@ -261,6 +281,11 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
   const showBrowse = !showQuestions && !takeTest
   const toggle = (values, value) => values.includes(value) ? values.filter((item) => item !== value) : [...values, value]
 
+  const toggleExam = (exam) => {
+    const next = toggle(selectedExams, exam)
+    updateFilters({ source: next.length ? parseSource(next.join(','), paper) : 'none' })
+  }
+
   const attempted = list.filter((x) => progress[x.id])
   const correct = attempted.filter((x) => x.answer && progress[x.id] === x.answer)
   const saveAccountPractice = (change) => {
@@ -323,11 +348,16 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
               found={keyword && countReady ? questionCount > 0 : undefined} />
           </div>
           <div className="pyq__filter-options">
-            <FilterGroup label="Exam" values={availableExams(paper)}
-              labels={EXAMS} selected={selectedExams} onToggle={(exam) => {
-                const next = toggle(selectedExams, exam)
-                updateFilters({ source: next.length ? parseSource(next.join(','), paper) : 'none' })
-              }} />
+            <FilterGroup label="Exam" values={availableExams(paper).filter((exam) => Object.hasOwn(PRIMARY_EXAMS, exam))}
+              labels={EXAMS} selected={selectedExams} onToggle={toggleExam} />
+            {paper === 'gs' && EXTRA_EXAMS.length > 0 && (
+              <details className="pyq__more-exams">
+                <summary>More exams{EXTRA_EXAMS.some((exam) => selectedExams.includes(exam))
+                  ? ` (${EXTRA_EXAMS.filter((exam) => selectedExams.includes(exam)).length} selected)` : ''}</summary>
+                <FilterGroup label="Additional exams" values={EXTRA_EXAMS} labels={EXAMS}
+                  selected={selectedExams} onToggle={toggleExam} />
+              </details>
+            )}
             <FilterGroup label="Year" values={allYears} selected={years} onToggle={(year) => updateFilters({ years: toggle(years, year) })} />
             <FilterGroup label="Subject" values={allSubjects} selected={subjects} counts={countReady ? subjectCounts : undefined} onToggle={(subject) => {
               updateFilters({ subjects: toggle(subjects, subject), topic: '', microTopic: '' })

@@ -6102,6 +6102,2886 @@
           "2",
           "3"
         ]
+      },
+      {
+        "id": "nda-gs-2026-pyqp-q_56f1cf695b4606838d6b1e7cb8da34b47ad0a33f2117ab872b75165498b31c1e",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_56f1cf695b4606838d6b1e7cb8da34b47ad0a33f2117ab872b75165498b31c1e-which-of-the-following-is-correct-regarding-the-total",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following is correct regarding the total internal reflection at the interface between two different optical media?",
+        "options": [
+          "The phenomenon of total internal reflection can occur only if light is passing at any angle from a medium of low refractive index to a medium of high refractive index.",
+          "The phenomenon of total internal reflection can occur only if light is passing from a medium of high refractive index to a medium of low refractive index and at an angle greater than the critical angle.",
+          "The phenomenon of total internal reflection can occur only if light is passing at any angle from a medium of high refractive index to a medium of low refractive index.",
+          "The phenomenon of total internal reflection can occur only if light is passing from a medium of low refractive index to a medium of high refractive index and at an angle greater than the critical angle."
+        ]
+      },
+      {
+        "id": "nda-gs-2026-pyqp-q_61d0d3f7249f37e3a7e34260d66fecae9008a6e842becac986007ec9c0d54f63",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_61d0d3f7249f37e3a7e34260d66fecae9008a6e842becac986007ec9c0d54f63-consider-the-following-statements-i-the-weight-of-an-object",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Consider the following statements :\nI. The weight of an object is the same everywhere on the surface of the Earth, but its inertial mass could be different.\nII. The inertial mass and gravitational mass of an object are proportional and the proportionality constant is the same everywhere.\nIII. The inertial mass and weight of an object are the same at different places on Earth.\nWhich of the statements given above is/are correct ?",
+        "options": [
+          "I only",
+          "II only",
+          "I and II",
+          "II and III"
+        ]
+      },
+      {
+        "id": "nda-gs-2026-pyqp-q_50b66e477897d5240e5453ff648703ef1d4ed722aead55bac8565b39ee0929ed",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_50b66e477897d5240e5453ff648703ef1d4ed722aead55bac8565b39ee0929ed-consider-the-following-i-gravitational-field-due-to-a",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Consider the following :\nI. Gravitational field due to a spherical body\nII. Electrostatic field due to a point charge\nIII. Strong nuclear force field due to a proton\nIV. Magnetic field due to a bar magnet\nHow many of the above follow the inverse square law ?",
+        "options": [
+          "One",
+          "Two",
+          "Three",
+          "All four"
+        ]
+      },
+      {
+        "id": "nda-gs-2026-pyqp-q_ef3374ee96a28a1d1106d1b047e9f1cd8a4b885dc46cbbf6fafc8bd9f406209d",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_ef3374ee96a28a1d1106d1b047e9f1cd8a4b885dc46cbbf6fafc8bd9f406209d-while-pouring-water-slowly-from-a-jug-a-general-observation",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "While pouring water slowly from a jug, a general observation is that a water layer usually flows along the side of the jug. Which property of water among the following is responsible for this phenomenon?",
+        "options": [
+          "Surface tension",
+          "Relatively low vapour pressure at room temperature",
+          "Negligible compressibility",
+          "Low viscosity at room temperature"
+        ]
+      },
+      {
+        "id": "nda-gs-2026-pyqp-q_142c0338e93dba161709bef32b73f6dfc43c6115e0bb7bf58583694b79779078",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_142c0338e93dba161709bef32b73f6dfc43c6115e0bb7bf58583694b79779078-a-heating-filament-and-an-ideal-resistor-of-fixed-value-are",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "A heating filament and an ideal resistor of fixed value are connected in series with a DC voltage source. After some time, the filament has reached its operating point so that the current in the circuit is steady. Which one of the following is correct?",
+        "options": [
+          "The steady current is larger than the initial value.",
+          "The steady voltage across the ideal resistor decreases as compared to its initial value.",
+          "Overall resistance of the circuit decreases.",
+          "Power dissipation through the filament increases as compared to its initial value."
+        ]
+      },
+      {
+        "id": "nda-gs-2026-pyqp-q_c65a80336c7baef23907e3a45f6a9d7e8f242a356311ac1abd727daebaf0dca1",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_c65a80336c7baef23907e3a45f6a9d7e8f242a356311ac1abd727daebaf0dca1-two-astronauts-x-and-y-float-in-deep-space-far-from",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Two astronauts X and Y float in deep space far from external forces. Initially, they are at rest relative to one another. X throws a tool towards Y. Consider the two astronauts and the tool as one system. Which one of the following statements is correct?",
+        "options": [
+          "The centre of mass of the system moves towards Y.",
+          "X moves and the centre of mass of the system follows him.",
+          "The centre of mass follows the tool.",
+          "The centre of mass remains fixed."
+        ]
+      },
+      {
+        "id": "nda-gs-2026-pyqp-q_c88660a6d01d67f3a2685754ba0b5133aaa5c7c864460eb3597761ae1a0cd645",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_c88660a6d01d67f3a2685754ba0b5133aaa5c7c864460eb3597761ae1a0cd645-a-uniform-rope-hangs-symmetrically-over-a-smooth-pulley-one",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "A uniform rope hangs symmetrically over a smooth pulley. One end of the rope is given a slight mass, making that side slightly heavier. Which one of the following is correct?",
+        "options": [
+          "As the rope starts moving, every point on the rope has the same acceleration.",
+          "As the rope starts moving, every point on the rope has the same speed, but not the same acceleration.",
+          "As the rope starts moving, the tension remains the same throughout the rope.",
+          "As the rope starts moving, the centre of mass remains stationary."
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_ad7364a4b3991e37f5fdeb8375913e4f76ec8d1dccc680426685d02b4b2d4ff4",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_ad7364a4b3991e37f5fdeb8375913e4f76ec8d1dccc680426685d02b4b2d4ff4-one-advantage-of-sexual-reproduction-over-asexual",
+        "microTopicId": "gs/science-tech/cells-and-microorganisms",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "One advantage of sexual reproduction over asexual reproduction is that it helps species to survive over long evolutionary time. This is because sexual reproduction produces:",
+        "options": [
+          "more offspring in each reproductive cycle.",
+          "robust and healthy offspring.",
+          "genetically similar offspring.",
+          "more variation in offspring."
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_9e123fee2749fb49122eb22fbcf87467200c219b7e7f2a862cf4cadb7ef8328d",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_9e123fee2749fb49122eb22fbcf87467200c219b7e7f2a862cf4cadb7ef8328d-which-one-of-the-following-structures-or-components-is-not",
+        "microTopicId": "gs/science-tech/cells-and-microorganisms",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which one of the following structures or components is not always present in living cells?",
+        "options": [
+          "Cell wall",
+          "Plasma membrane",
+          "Cytoplasm",
+          "Genetic material"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_f9076f4b543318b014ffb20bf9e41742295f2466e2fc235bcc1fe9a5dd86c0b5",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_f9076f4b543318b014ffb20bf9e41742295f2466e2fc235bcc1fe9a5dd86c0b5-browning-of-the-chopped-apple-can-be-minimized-by",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Browning of the chopped apple can be minimized by:",
+        "options": [
+          "using table sugar.",
+          "preserving in a container.",
+          "using lemon juice.",
+          "using milk of magnesia."
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_8c2972afeca16cb3916d29f8c6d2686a907bbddffd5c31fb75d6b500283e45a9",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_8c2972afeca16cb3916d29f8c6d2686a907bbddffd5c31fb75d6b500283e45a9-which-of-the-hydrocarbons-are-arranged-as-per-the",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the hydrocarbons are arranged as per the increasing order of their boiling points?",
+        "options": [
+          "Methane, Butane, Propane, Heptane",
+          "Propane, Butane, Pentane, Octane",
+          "Propane, Butane, Heptane, Methane",
+          "Octane, Ethane, Methane, Propane"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_04a910d0a2e8534cfb89fee07c3b050b8d604bfac9cd7bce918ee48937f04534",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_04a910d0a2e8534cfb89fee07c3b050b8d604bfac9cd7bce918ee48937f04534-which-one-of-the-following-apparatus-is-used-for-separating",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one of the following apparatus is used for separating benzene and water mixture?",
+        "options": [
+          "Round bottom flask",
+          "Conical flask",
+          "Separating funnel",
+          "Dean and Stark apparatus"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_92ad84cd5a10cf4677a2c4e0bdf55edfd957e43694d1b4fa9c3948cd206922c8",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_92ad84cd5a10cf4677a2c4e0bdf55edfd957e43694d1b4fa9c3948cd206922c8-an-iron-nail-dipped-in-copper-sulphate-solution-turns-brown",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "An iron nail dipped in copper sulphate solution turns brown. This is due to which one of the following types of reactions?",
+        "options": [
+          "Addition reaction",
+          "Decomposition reaction",
+          "Substitution reaction",
+          "Displacement reaction"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_420e740f7a33f92d09c313b61c58f87eceb899f50c790c9008d120f029a02448",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_420e740f7a33f92d09c313b61c58f87eceb899f50c790c9008d120f029a02448-among-the-following-which-is-the-correct-method-for-keeping",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Among the following, which is the correct method for keeping the curd?",
+        "options": [
+          "Keeping in stainless steel vessel",
+          "Keeping in copper vessel",
+          "Keeping in plastic vessel",
+          "Keeping in glass vessel"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_af1d7ad7a1df317ba495441315297ba11d9389eff76a0fffea2afdff100638ee",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_af1d7ad7a1df317ba495441315297ba11d9389eff76a0fffea2afdff100638ee-toothpaste-prevents-tooth-decay-by",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Toothpaste prevents tooth decay by:",
+        "options": [
+          "neutralizing the excess acidity.",
+          "means of emulsification.",
+          "the action of fluoride.",
+          "making a coat of calcium over the teeth surface."
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_311b24a89fbdd027e951089047f2ac927474d6005f420177b1ed28cbb0f451ca",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_311b24a89fbdd027e951089047f2ac927474d6005f420177b1ed28cbb0f451ca-freedom-fighter-kanaklata-barua-was-martyred-in",
+        "microTopicId": "gs/modern-history/quit-india-and-independence",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Freedom fighter Kanaklata Barua was martyred in:",
+        "options": [
+          "Sepoy Mutiny",
+          "Quit India Movement",
+          "Non-Cooperation Movement",
+          "Peasant Uprising of 1893–1894"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_83183661d8a477fafe8fff8a7bc0ba941e0c7d38abdb1a8c7722e6c8f95f42d7",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_83183661d8a477fafe8fff8a7bc0ba941e0c7d38abdb1a8c7722e6c8f95f42d7-which-one-among-the-following-statements-about-the",
+        "microTopicId": "gs/medieval-history/mughal-mansabdari-and-jagirs",
+        "tag_method": "rule",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one among the following statements about the Mansabdari system is correct?",
+        "options": [
+          "All army troopers were allotted mansabs.",
+          "Mansabs were usually assigned on the basis of ancestry.",
+          "Position and salary of mansabdars were indicated by a numerical designation called zat.",
+          "Mansabdars were never paid in cash."
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_e1e00c2f3b146dfa3226c629cdbe786169030f9cb1914902add48444e2b6fb5f",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_e1e00c2f3b146dfa3226c629cdbe786169030f9cb1914902add48444e2b6fb5f-which-governor-general-of-bengal-underwent-impeachment",
+        "microTopicId": "gs/modern-history/expansion-of-british-rule",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which Governor General of Bengal underwent impeachment proceedings in the British Parliament?",
+        "options": [
+          "Robert Clive",
+          "Henry Vansittart",
+          "Warren Hastings",
+          "Lord Cornwallis"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_efb20431dfa08d7f12dcd624f99164018df185f2ba2cc7f03b0436bde4c87b46",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_efb20431dfa08d7f12dcd624f99164018df185f2ba2cc7f03b0436bde4c87b46-who-among-the-following-composed-the-prayag-prashasti-of",
+        "microTopicId": "gs/ancient-history/guptas",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Who among the following composed the 'Prayag Prashasti' of Samudragupta?",
+        "options": [
+          "Harishena",
+          "Chand Bardai",
+          "Vishakhadatta",
+          "Kalidasa"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_3564638c73bfcb2114ecc9d8fbdb12dabef050bc3381f20a5045b6eb802bed82",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_3564638c73bfcb2114ecc9d8fbdb12dabef050bc3381f20a5045b6eb802bed82-which-one-of-the-following-kingdoms-was-founded-by-the-two",
+        "microTopicId": "gs/medieval-history/vijayanagara-and-bahmani",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which one of the following kingdoms was founded by the two brothers Harihar and Bukka?",
+        "options": [
+          "Bahmani",
+          "Vijayanagara",
+          "Malwa",
+          "Maratha"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_681266a746d229e662eba2ceb451b6a5f702bb8ffd67c8980d7596e377c27785",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_681266a746d229e662eba2ceb451b6a5f702bb8ffd67c8980d7596e377c27785-at-which-one-of-the-following-places-did-the-danes",
+        "microTopicId": "gs/modern-history/advent-of-europeans",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "At which one of the following places did the Danes establish their settlement in India?",
+        "options": [
+          "Chinsura",
+          "Karaikal",
+          "Mahe",
+          "Tranquebar"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_8961103152f048297a030adc3e8d6262e2124cb4d13bcd8ae3d11dea3997b382",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_8961103152f048297a030adc3e8d6262e2124cb4d13bcd8ae3d11dea3997b382-which-one-of-the-following-statements-is-not-true-for-a",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one of the following statements is not true for a flute, a musical instrument?",
+        "options": [
+          "Momentum of waves on the blowing jet determines the loudness of the produced note.",
+          "Arrival time of the waves on the blowing jet determines the pitch of the produced note.",
+          "Sound comes from a vibrating column of air inside the flute.",
+          "Sound comes from a vibrating column of air inside as well as outside the flute."
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_7a6efb037ad52da13987205edd95f6692acdd92e309ffc2001aa7263c6ad0029",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_7a6efb037ad52da13987205edd95f6692acdd92e309ffc2001aa7263c6ad0029-a-positive-charge-is-moving-towards-south-in-a-space-where",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "A positive charge is moving towards south in a space where magnetic field is pointing in the north direction. The moving charge will experience:",
+        "options": [
+          "a deflecting force towards north direction.",
+          "a deflecting force towards east direction.",
+          "a deflecting force towards west direction.",
+          "no deflecting force."
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_ead2a4d6f2f43c54576afbd4d1ae38371441a5f862d7503e66b6c117976efc02",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_ead2a4d6f2f43c54576afbd4d1ae38371441a5f862d7503e66b6c117976efc02-which-one-of-the-following-is-not-a-main-greenhouse-gas",
+        "microTopicId": "gs/environment/climate-change",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which one of the following is not a main greenhouse gas?",
+        "options": [
+          "Water vapour",
+          "Oxygen",
+          "Carbon dioxide",
+          "Methane"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_2930a22f20916c3924040edc393c82fb8960aae08ace7d90b17d7e83a97ab565",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_2930a22f20916c3924040edc393c82fb8960aae08ace7d90b17d7e83a97ab565-which-one-of-the-following-statements-about-x-rays-is-not",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following statements about X-rays is not true?",
+        "options": [
+          "They have wavelengths of about 1 Å.",
+          "These can be generated by bombarding a metal target by high energy electrons.",
+          "Due to their wavelengths being shorter, these can be used for radar systems.",
+          "These are also used for the treatment of certain forms of cancer."
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_5377266d3c58a10677509ecc2f705a5364dac8f23d0a7fb7d7a9368c10b74046",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_5377266d3c58a10677509ecc2f705a5364dac8f23d0a7fb7d7a9368c10b74046-which-one-among-the-following-is-the-northernmost",
+        "microTopicId": "gs/geography/places-in-india",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which one among the following is the northernmost geographical location?",
+        "options": [
+          "New Delhi",
+          "Kathmandu",
+          "Thimphu",
+          "Dhaka"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_fabd608bd8b068209657fabf3b6ee05729656eb07e726d4d4e867a9fc413a79a",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_fabd608bd8b068209657fabf3b6ee05729656eb07e726d4d4e867a9fc413a79a-consider-the-following-statements-1-distance-between-the",
+        "microTopicId": "gs/geography/latitudes-longitudes-and-time",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Consider the following statements:\n1. Distance between the longitudes becomes zero on North Pole and South Pole.\n2. Distance between the longitudes is maximum on the Equator.\n3. Number of longitudes is more than number of latitudes.\nWhich of the statements given above is/are correct?",
+        "options": [
+          "1 only",
+          "2 only",
+          "1 and 2 only",
+          "1, 2 and 3"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_d337d3359f94d0571699fd74697b61ad4cafbedc612e08fc7d7b628fdfd08382",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_d337d3359f94d0571699fd74697b61ad4cafbedc612e08fc7d7b628fdfd08382-which-one-among-the-following-states-is-the-leading",
+        "microTopicId": "gs/geography/minerals-and-energy-resources",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one among the following states is the leading producer of Manganese in India?",
+        "options": [
+          "Madhya Pradesh",
+          "Jharkhand",
+          "Rajasthan",
+          "Karnataka"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_5e0aa273f786e7156dc75cc7c4015954bae189018834703b040e0accea75300a",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_5e0aa273f786e7156dc75cc7c4015954bae189018834703b040e0accea75300a-mica-is-mainly-used-in",
+        "microTopicId": "gs/geography/minerals-and-energy-resources",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Mica is mainly used in:",
+        "options": [
+          "food and beverage industry.",
+          "iron and steel industry.",
+          "aluminium industry.",
+          "electrical and electronic industries."
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_6d6c81a26c2aee7d5424c038589169bcdfca50b3b383e4adb48998a0857f8217",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_6d6c81a26c2aee7d5424c038589169bcdfca50b3b383e4adb48998a0857f8217-according-to-k-ppens-climatic-classifications-the-great",
+        "microTopicId": "gs/geography/climatic-and-natural-regions",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "According to Köppen's climatic classifications, the Great Northern Plains of India have which one of the following climates?",
+        "options": [
+          "Aw climate",
+          "Cwg climate",
+          "Amw climate",
+          "Dfc climate"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_39366b7c5e25aa41e7e5b87befd74a71a7459a0f84cd8adeda21526fcace46a5",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_39366b7c5e25aa41e7e5b87befd74a71a7459a0f84cd8adeda21526fcace46a5-which-of-the-following-statements-about-lachit-borphukan-is",
+        "microTopicId": "gs/modern-history/freedom-movement-personalities",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which of the following statements about Lachit Borphukan is/are correct?\n1. He was a General of the Ahom Force.\n2. He is known for his leadership in the Battle of Saraighat.\n3. Lachit Borphukan Gold Medal is given to the best cadet at the National Defence Academy.",
+        "options": [
+          "1, 2 and 3",
+          "2 and 3 only",
+          "1 only",
+          "2 only"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_ccfe79b0547bd74ccd4d850f1e99f82066e82a9d5825cb33f31d569988f2124d",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_ccfe79b0547bd74ccd4d850f1e99f82066e82a9d5825cb33f31d569988f2124d-the-4th-edition-of-joint-military-exercise-dustlik-between",
+        "microTopicId": "gs/international-relations/security-and-arms-control",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "The 4th edition of joint military exercise 'DUSTLIK' between the Indian Army and the Uzbekistan Army was held in:",
+        "options": [
+          "Ranikhet",
+          "Gangtok",
+          "Pithoragarh",
+          "Leh"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_d3bd86e937665e79a7ccd8e1c95fc8b5d0c3f7c323c10f77293dfb156123c2ff",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_d3bd86e937665e79a7ccd8e1c95fc8b5d0c3f7c323c10f77293dfb156123c2ff-which-of-the-following-is-indias-first-privately-developed",
+        "microTopicId": "gs/science-tech/india-s-space-programme",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following is India's first privately developed rocket launched by ISRO recently?",
+        "options": [
+          "Skyroot",
+          "Prarambh",
+          "Bazoomq",
+          "Vikram-S"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_9d117ea37ab0e3b50c3107b8102f53e3074ce706582e6189ed90f6b257a677f3",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_9d117ea37ab0e3b50c3107b8102f53e3074ce706582e6189ed90f6b257a677f3-which-one-among-the-following-villages-was-recently",
+        "microTopicId": "gs/governance/energy-schemes",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which one among the following villages was recently declared as India's first 24x7 solar-powered village?",
+        "options": [
+          "Mawlynnong, Meghalaya",
+          "Modhera, Gujarat",
+          "Ziro village, Arunachal Pradesh",
+          "Malana, Himachal Pradesh"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_6e80e4ac3abf91a4e6c6c824c552688a4707a409bb6677ae8a441e51dfeeaad5",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_6e80e4ac3abf91a4e6c6c824c552688a4707a409bb6677ae8a441e51dfeeaad5-tableaux-of-which-one-of-the-following-states-was-adjudged",
+        "microTopicId": "gs/misc/unclassified",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Tableaux of which one of the following States was adjudged the best in the Republic Day Parade, 2023?",
+        "options": [
+          "Uttarakhand",
+          "Punjab",
+          "Gujarat",
+          "Uttar Pradesh"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_a7f17ac17f69b09c78fdd6787207b3befee843d77d98d47f6dc211c2a7f6dcb4",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_a7f17ac17f69b09c78fdd6787207b3befee843d77d98d47f6dc211c2a7f6dcb4-organisms-capable-of-using-co-as-principal-carbon-source",
+        "microTopicId": "gs/environment/ecological-concepts",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Organisms capable of using CO₂ as principal carbon source are called:",
+        "options": [
+          "Autotrophs",
+          "Heterotrophs",
+          "Parasites",
+          "Decomposers"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_a550da93cea0d735506f7c044c119b724af0cfbdf3e81c7b6fd19ca18c59db1d",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_a550da93cea0d735506f7c044c119b724af0cfbdf3e81c7b6fd19ca18c59db1d-when-yeast-cells-are-o-starved-fermentation-serves-as-the",
+        "microTopicId": "gs/science-tech/cells-and-microorganisms",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "When yeast cells are O₂ starved, fermentation serves as the source of energy. This results in the production of:",
+        "options": [
+          "ATP + CO₂ + Ethanol",
+          "ATP + O₂ + Pyruvate",
+          "ATP + CO₂ + Lactic acid",
+          "ATP + O₂ + Acetaldehyde"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_403c5e1f8fe043492fa14ddc540f8f5713901fd24ba88feeea66b5dbba0850a5",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_403c5e1f8fe043492fa14ddc540f8f5713901fd24ba88feeea66b5dbba0850a5-during-a-laboratory-experiment-a-student-immerses-epidermal",
+        "microTopicId": "gs/science-tech/cells-and-microorganisms",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "During a laboratory experiment, a student immerses epidermal leaf peel in a hypertonic solution. After some time, the student examined the cells under a microscope and observed that:",
+        "options": [
+          "the cells swelled.",
+          "the cells were plasmolysed.",
+          "the cells built up turgor pressure.",
+          "the cells' size was unaffected."
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_455d27aa043ca9ee252fefa48ef6ed4bc46b5b3f39178128a811d117ae89a858",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_455d27aa043ca9ee252fefa48ef6ed4bc46b5b3f39178128a811d117ae89a858-which-one-of-the-following-is-not-a-characteristic-feature",
+        "microTopicId": "gs/science-tech/cells-and-microorganisms",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following is not a characteristic feature of fungi?",
+        "options": [
+          "Cell wall is made of chitin",
+          "Filamentous mycelium is present",
+          "Can carry out photosynthesis",
+          "Asexual spores are produced"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_9757e6b614cd04621fd55fa46b21ad58cdbc5ac411b3c45f21b7c558e1af0894",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_9757e6b614cd04621fd55fa46b21ad58cdbc5ac411b3c45f21b7c558e1af0894-which-one-of-the-following-statements-about-bryophytes-is",
+        "microTopicId": "gs/environment/plants-and-their-features",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one of the following statements about bryophytes is not correct?",
+        "options": [
+          "The plant body is a gametophyte.",
+          "They are also called the amphibians of plant kingdom.",
+          "The plant body is attached to the substratum by rhizoids.",
+          "Specialized water-conducting tissues are present."
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_cfabf6fbbc94cd9dc12e5f0cd51e57b42bbb96050c89a03fdb624fab8e7e4c4c",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_cfabf6fbbc94cd9dc12e5f0cd51e57b42bbb96050c89a03fdb624fab8e7e4c4c-what-is-the-specific-purpose-of-using-potassium-hydroxide",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "What is the specific purpose of using potassium hydroxide during the saponification process?",
+        "options": [
+          "To obtain soaps which are hard on the skin",
+          "To obtain soaps which are soft on the skin",
+          "To obtain natural fragrance",
+          "To make the saponification very economical"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_35b51c0d46f1bf36b73aebc31d5de2463a801f517ab4c1f09c2908bc5563388f",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_35b51c0d46f1bf36b73aebc31d5de2463a801f517ab4c1f09c2908bc5563388f-which-one-of-the-following-is-the-correct-arrangement-of",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one of the following is the correct arrangement of metals in the decreasing order of their reactivity?",
+        "options": [
+          "Iron, Sodium, Silver, Copper",
+          "Silver, Copper, Iron, Sodium",
+          "Sodium, Copper, Silver, Iron",
+          "Sodium, Iron, Copper, Silver"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_31c2e6bc5bc3c2c8be76e5120ce1291423532dec685487793862145c4e2e4b10",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_31c2e6bc5bc3c2c8be76e5120ce1291423532dec685487793862145c4e2e4b10-which-among-the-following-statements-is-not-correct-with",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which among the following statements is not correct with respect to allotropes of Carbon?",
+        "options": [
+          "Graphite is a good conductor of electricity.",
+          "Diamond is the hardest substance known.",
+          "Fullerene is one of the allotropes of carbon.",
+          "Next to diamond, graphite is the second hardest known substance."
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_dc82b7489430e9772efdd71a423c71204368a7d1a8163a205d5c9822ecebce82",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_dc82b7489430e9772efdd71a423c71204368a7d1a8163a205d5c9822ecebce82-which-among-the-following-is-the-popular-method-for",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which among the following is the popular method for manufacture of ammonia?",
+        "options": [
+          "Ostwald's process",
+          "Haber-Bosch process",
+          "Electric furnace process",
+          "Electrolysis process"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_93616f211240487b78e8c5503c630b307467b433a6f109f4d6930a7b3d3fa704",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_93616f211240487b78e8c5503c630b307467b433a6f109f4d6930a7b3d3fa704-for-manufacturing-of-glass-which-among-the-following-is",
+        "microTopicId": "gs/geography/minerals-and-energy-resources",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "For manufacturing of glass, which among the following is used as a source of silica?",
+        "options": [
+          "Fine clay soil",
+          "Wood powder",
+          "Coconut shell",
+          "Sand"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_e91594b8129d0863a9bc3c4336a9308cd1b420442b3c9ce99d7c6c24ba557f08",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_e91594b8129d0863a9bc3c4336a9308cd1b420442b3c9ce99d7c6c24ba557f08-which-among-the-following-is-the-correct-arrangement-of",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which among the following is the correct arrangement of halogens in the increasing order of their oxidizing nature?",
+        "options": [
+          "F, Cl, Br, I",
+          "Cl, Br, F, I",
+          "Br, I, Cl, F",
+          "I, Br, Cl, F"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_414a7b2f509685e65c941524085845e5915516bc01ff902a08cef73053083923",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_414a7b2f509685e65c941524085845e5915516bc01ff902a08cef73053083923-copper-sulphate-crystals-available-in-the-market-are-blue",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Copper sulphate crystals available in the market are blue coloured crystals. By careful heating, they turn to white colour. Which one of the following is responsible for the blue color?",
+        "options": [
+          "Oxygen",
+          "Nitrogen",
+          "Water",
+          "Hydrogen"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_9964b3cd33a5ed3eeb1985e287ad701942a51a732bb667663592fe88b71d2b9d",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_9964b3cd33a5ed3eeb1985e287ad701942a51a732bb667663592fe88b71d2b9d-equal-volume-of-all-gases-when-measured-at-the-same",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Equal volume of all gases, when measured at the same temperature and pressure, contain an equal number of particles. Who proposed the above law?",
+        "options": [
+          "Charles",
+          "Boyle",
+          "Avogadro",
+          "Lussac"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_851be35f8e1f3cf9ca52aef73201cab292e577958ca96dc2c8632c639d21fd4b",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_851be35f8e1f3cf9ca52aef73201cab292e577958ca96dc2c8632c639d21fd4b-airbags-work-on-the-principle-of-a-chemical-reaction",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Airbags work on the principle of a chemical reaction triggered by the impact producing a gaseous product that causes a sudden volume change. Which one among the following chemical conversions is responsible for this?",
+        "options": [
+          "Sodium azide into nitrogen gas",
+          "Solid carbon dioxide into gaseous carbon dioxide",
+          "Carbon dioxide into carbon monoxide",
+          "Sudden conversion of gaseous carbon dioxide into carbon monoxide"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_487d6b8f5b95737d027e1726d5f64fa535d208e3faba56c50b39942728fd1d8c",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_487d6b8f5b95737d027e1726d5f64fa535d208e3faba56c50b39942728fd1d8c-which-one-among-the-following-districts-of-eastern-india",
+        "microTopicId": "gs/modern-history/india-after-1947",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which one among the following districts of Eastern India held a referendum in 1947 to decide whether or not to join Pakistan?",
+        "options": [
+          "Sylhet",
+          "Goalpara",
+          "Cachar",
+          "Jalpaiguri"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_63b2524a50c9158777c2aa7152bca6c58bd18999b930d589ecd87e4bd6d05ca8",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_63b2524a50c9158777c2aa7152bca6c58bd18999b930d589ecd87e4bd6d05ca8-which-one-of-the-following-statements-about-rabatak",
+        "microTopicId": "gs/ancient-history/inscriptions-and-literary-sources",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following statements about Rabatak inscription is not correct?",
+        "options": [
+          "It throws important light on Kushana genealogy.",
+          "It refers to Kanishka as 'a king of kings and a son of God'.",
+          "The 23-line inscription is written in Gandhari language.",
+          "It mentions names of States which were part of Kanishka's empire."
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_2d417744bab04afe5a18b24bf16029484eaf3f252a0966f0160bbdec2e62ba60",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_2d417744bab04afe5a18b24bf16029484eaf3f252a0966f0160bbdec2e62ba60-who-among-the-following-was-the-author-of-the-famous",
+        "microTopicId": "gs/art-culture/languages-and-literature",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Who among the following was the author of the famous Sanskrit work 'Mrichchhakatika'?",
+        "options": [
+          "Kalidasa",
+          "Bhasa",
+          "Valmiki",
+          "Shudraka"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_b11364bc55806e532e0dffd6827472e36c633aa8fa14da324ddc5028a53adbae",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_b11364bc55806e532e0dffd6827472e36c633aa8fa14da324ddc5028a53adbae-yashovarman-was-ruler-of-which-one-of-the-following-kingdoms",
+        "microTopicId": "gs/ancient-history/harsha-and-after",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Yashovarman was ruler of which one of the following kingdoms?",
+        "options": [
+          "Kannauj",
+          "Mewar",
+          "Marwar",
+          "Kalinga"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_cb0d65dbfd743d3b5bc4eb44a1fbf262dc170e3d0264cacb1ba4a9ec8267782f",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_cb0d65dbfd743d3b5bc4eb44a1fbf262dc170e3d0264cacb1ba4a9ec8267782f-which-one-among-the-following-rulers-established",
+        "microTopicId": "gs/ancient-history/mahajanapadas-and-magadha",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one among the following rulers established Pataliputra as the capital of the Magadhan Empire?",
+        "options": [
+          "Bimbisara",
+          "Bindusara",
+          "Ajatashatru",
+          "Ashoka"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_ea833f3b898f26edce74758e183371a0e271a9ec940306bf1316a534fa04cce5",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_ea833f3b898f26edce74758e183371a0e271a9ec940306bf1316a534fa04cce5-which-one-of-the-following-astronomers-proved-that-the",
+        "microTopicId": "gs/science-tech/astronomy",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which one of the following astronomers proved that the Earth and other planets revolve around the Sun?",
+        "options": [
+          "Copernicus",
+          "Kepler",
+          "Galileo",
+          "Newton"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_820471509f9a5b0924539b63f0f499317ba5744f21b87b5c39b95a6c9fd6621d",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_820471509f9a5b0924539b63f0f499317ba5744f21b87b5c39b95a6c9fd6621d-sand-falls-vertically-on-a-conveyor-belt-at-a-rate-of-0-1",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Sand falls vertically on a conveyor belt at a rate of 0.1 kg/s. In order to keep the belt moving at a uniform speed of 2 m/s, the force required to be applied on the belt is:",
+        "options": [
+          "0 N",
+          "0.2 N",
+          "1.0 N",
+          "20 N"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_6b74fee4ad46110deb95e5dca6180b0d91ee3efe4fc50495e5d775254f6a0b52",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_6b74fee4ad46110deb95e5dca6180b0d91ee3efe4fc50495e5d775254f6a0b52-the-power-required-to-lift-a-mass-of-8-0-kg-up-a-vertical",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The power required to lift a mass of 8.0 kg up a vertical distance of 4 m in 2 s is (taking acceleration due to gravity as 10 m/s²):",
+        "options": [
+          "80 W",
+          "160 W",
+          "3820 W",
+          "640 W"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_7cb26308f2dd05c84c4b3e753747a3a52bdf0d4d4c002c71e15fb864b9f3be62",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_7cb26308f2dd05c84c4b3e753747a3a52bdf0d4d4c002c71e15fb864b9f3be62-one-block-of-2-0-kg-mass-is-placed-on-top-of-another-block",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "One block of 2.0 kg mass is placed on top of another block of 3.0 kg mass. The coefficient of static friction between the two blocks is 0.2. The bottom block is pulled with a horizontal force F such that both the blocks move together without slipping. Taking acceleration due to gravity as 10 m/s², the maximum value of the frictional force is:",
+        "options": [
+          "50 N",
+          "30 N",
+          "4 N",
+          "10 N"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_63501679d6046d6302c0bbe331c4185cf9f9eefe0f3576c5117790a00f85554a",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_63501679d6046d6302c0bbe331c4185cf9f9eefe0f3576c5117790a00f85554a-a-mass-is-attached-to-a-spring-that-hangs-vertically-the",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "A mass is attached to a spring that hangs vertically. The extension produced in the spring is 6 cm on Earth. The acceleration due to gravity on the surface of the Moon is one-sixth of its value on the surface of the Earth. The extension of the spring on the Moon would be:",
+        "options": [
+          "6 cm",
+          "1 cm",
+          "0 cm",
+          "36 cm"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_cd822d8d77987ffa469c8382997d3eb1b200b925ed64d83834018df79579e946",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_cd822d8d77987ffa469c8382997d3eb1b200b925ed64d83834018df79579e946-which-one-of-the-following-is-an-example-of-second-class",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which one of the following is an example of Second Class Lever?",
+        "options": [
+          "A pair of scissors",
+          "A bottle opener",
+          "A cricket bat",
+          "A bow and arrow"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_0fa1fd195f1db5446b62cd954801bf39dbe1f1397b3feb2b7d84ed4cdeb2d761",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_0fa1fd195f1db5446b62cd954801bf39dbe1f1397b3feb2b7d84ed4cdeb2d761-in-an-electric-circuit-a-wire-of-resistance-10-is-used-if",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "In an electric circuit, a wire of resistance 10 Ω is used. If this wire is stretched to a length double of its original value, the current in the circuit would become:",
+        "options": [
+          "half of its original value.",
+          "double of its original value.",
+          "one-fourth of its original value.",
+          "four times of its original value."
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_f6544f5b785548ab648a961cffed8c0bf376ab62e022658237f07d0c1d229b90",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_f6544f5b785548ab648a961cffed8c0bf376ab62e022658237f07d0c1d229b90-which-of-the-following-scheme-s-is-are-included-under",
+        "microTopicId": "gs/governance/acts-and-policies",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following scheme(s) is/are included under Bharatmala Pariyojana?\n1. Develop the road connectivity to border areas\n2. Development of coastal roads\n3. Improvement in the efficiency of National Corridors\nSelect the correct answer using the code given below:",
+        "options": [
+          "1 only",
+          "3 only",
+          "2 and 3 only",
+          "1, 2 and 3"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_2b86e20720d4c3d4273db4ccebca5f5bb55822f1957f03e8ccd30e98ad980586",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_2b86e20720d4c3d4273db4ccebca5f5bb55822f1957f03e8ccd30e98ad980586-deendayal-port-was-earlier-known-as",
+        "microTopicId": "gs/geography/places-in-india",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Deendayal Port was earlier known as:",
+        "options": [
+          "Paradip Port",
+          "Tuticorin Port",
+          "Kandla Port",
+          "Visakhapatnam Port"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_ffea3813fafe2f1b61262da38152424e05a46b36c654515e4620b9814088e25c",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_ffea3813fafe2f1b61262da38152424e05a46b36c654515e4620b9814088e25c-the-counter-insurgency-and-jungle-warfare-school-of-indian",
+        "microTopicId": "gs/science-tech/defence",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The Counter Insurgency and Jungle Warfare School of Indian Army is situated at :",
+        "options": [
+          "Dehradun",
+          "Vairengte",
+          "Gulmarg",
+          "Mhow"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_0e00a31e5be40d4f73fdb82e939cc9056dab75ea9d652baf19a535675a6a462e",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_0e00a31e5be40d4f73fdb82e939cc9056dab75ea9d652baf19a535675a6a462e-in-the-soil-forming-regime-which-one-of-the-following",
+        "microTopicId": "gs/agriculture/soils",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "In the soil-forming regime, which one of the following occurs in a region where evapotranspiration exceeds precipitation significantly?",
+        "options": [
+          "Calcification",
+          "Laterization",
+          "Podsolization",
+          "Gleization"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_0318e3bafe39641b59f7ba0a990c1d1c865fbb3aca3db1ccd3ebf927e392ca65",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_0318e3bafe39641b59f7ba0a990c1d1c865fbb3aca3db1ccd3ebf927e392ca65-which-one-of-the-following-is-found-in-the-innermost-part",
+        "microTopicId": "gs/geography/rocks-and-geomorphology",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one of the following is found in the innermost part of the Earth?",
+        "options": [
+          "Conrad discontinuity",
+          "Moho discontinuity",
+          "Guttenberg discontinuity",
+          "Lehmann discontinuity"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_079827eea2ae97357dffe1db2da44ff6e53f2bd10a29d10988f0dc990534ccba",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_079827eea2ae97357dffe1db2da44ff6e53f2bd10a29d10988f0dc990534ccba-which-of-the-following-tree-species-is-are-found-on",
+        "microTopicId": "gs/environment/forests-and-vegetation",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following tree species is/are found on Himalayas?\n1. Oak\n2. Rhododendron\n3. Rosewood\nSelect the correct answer using the code given below:",
+        "options": [
+          "1 only",
+          "2 and 3",
+          "1 and 3",
+          "1 and 2"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_3ee13b6a300923b8d4695a7da296358488aac63774e6489e0d503d2de08bc837",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_3ee13b6a300923b8d4695a7da296358488aac63774e6489e0d503d2de08bc837-which-one-of-the-following-is-the-lowermost-innermost",
+        "microTopicId": "gs/geography/rocks-and-geomorphology",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which one of the following is the lowermost/innermost intrusive rock?",
+        "options": [
+          "Laccolith",
+          "Batholith",
+          "Lopolith",
+          "Phacolith"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_232733330f15f7b09033703950e1bf3165dd3ca4bfff3cc9dff754579e8debe2",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_232733330f15f7b09033703950e1bf3165dd3ca4bfff3cc9dff754579e8debe2-if-it-is-12-noon-in-new-delhi-what-will-be-the-time-in",
+        "microTopicId": "gs/geography/latitudes-longitudes-and-time",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "If it is 12 noon in New Delhi, what will be the time in London, UK?",
+        "options": [
+          "6:30 A.M.",
+          "6:30 P.M.",
+          "5:30 A.M.",
+          "5:30 P.M."
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_efb30a7adb10d546c06bd24da8fc7facfb0280453bb03aed2d00d79c3e9ad0dd",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_efb30a7adb10d546c06bd24da8fc7facfb0280453bb03aed2d00d79c3e9ad0dd-which-of-the-following-positions-of-sun-earth-and-moon-is",
+        "microTopicId": "gs/geography/tides",
+        "tag_method": "rule",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following positions of Sun, Earth and Moon is/are suitable for Spring Tide?\n1. SYZYGY Conjunction\n2. SYZYGY Opposition\n3. Quadrature\nSelect the correct answer using the code given below:",
+        "options": [
+          "1 only",
+          "2 only",
+          "1 and 2",
+          "1 and 3"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_5f7afff8b43a6f61eb723b41671cbe21bc437c492b88ee94dd277e37dad1def6",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_5f7afff8b43a6f61eb723b41671cbe21bc437c492b88ee94dd277e37dad1def6-which-renaissance-artist-painted-the-last-supper",
+        "microTopicId": "gs/art-culture/painting",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which Renaissance artist painted 'The Last Supper'?",
+        "options": [
+          "Michelangelo",
+          "Donatello",
+          "Botticelli",
+          "Leonardo da Vinci"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_ca1d3fae6432832b38414a71025f950264bd890fa8f8a399bde5b36ef4e131f8",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_ca1d3fae6432832b38414a71025f950264bd890fa8f8a399bde5b36ef4e131f8-which-one-of-the-following-european-explorer-conquered",
+        "microTopicId": "gs/modern-history/advent-of-europeans",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one of the following European explorer conquered Mexico?",
+        "options": [
+          "Vasco da Gama",
+          "Bartholomew Diaz",
+          "Magellan",
+          "Hernan Cortés"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_d19818ada739cf98df9110419335b250c65d21e355226741b1f3faefba1027f6",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_d19818ada739cf98df9110419335b250c65d21e355226741b1f3faefba1027f6-near-which-one-of-the-following-cities-in-india-have-large",
+        "microTopicId": "gs/art-culture/buddhist-art-and-sculpture",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Near which one of the following cities in India have large statues of Kushana rulers been discovered?",
+        "options": [
+          "Karnal",
+          "Ropar",
+          "Hisar",
+          "Mathura"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_ff35aa7d801603aafe5154582f337c82d9e363971141f5cc941b8f580e45aebc",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_ff35aa7d801603aafe5154582f337c82d9e363971141f5cc941b8f580e45aebc-the-treaty-of-yandabo-was-concluded-as-part-of-which-one-of",
+        "microTopicId": "gs/modern-history/expansion-of-british-rule",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "The Treaty of Yandabo was concluded as part of which one of the following wars?",
+        "options": [
+          "First Anglo-Burmese War",
+          "Second Anglo-Burmese War",
+          "Anglo-Kuki War",
+          "Anglo-Maratha War"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_5fea672ec6f755c66cdd0aad205e5f9cde756779aecf6da864e3da72668deb64",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_5fea672ec6f755c66cdd0aad205e5f9cde756779aecf6da864e3da72668deb64-plan-allocation-in-agriculture-and-irrigation-as-percentage",
+        "microTopicId": "gs/economics/growth-and-national-income",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Plan allocation in agriculture and irrigation as percentage of total plan outlay was highest in:",
+        "options": [
+          "Seventh Five-Year Plan",
+          "Third Five-Year Plan",
+          "First Five-Year Plan",
+          "Second Five-Year Plan"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_d81aaa656a24125bdc7ae8803a2bf598cc0c3d0355cdc083455d626a5bbc408b",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_d81aaa656a24125bdc7ae8803a2bf598cc0c3d0355cdc083455d626a5bbc408b-the-un-cop-27-summit-relates-to",
+        "microTopicId": "gs/environment/climate-change",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The UN COP-27 Summit relates to:",
+        "options": [
+          "Russia-Ukraine war",
+          "Terrorism and counter-terrorism",
+          "Climate change",
+          "Interpol"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_92bc9ecfe7b43a4c65a7c86b220b6699dde6ec18c66d1099900459bbd61138f2",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_92bc9ecfe7b43a4c65a7c86b220b6699dde6ec18c66d1099900459bbd61138f2-which-one-of-the-following-tribes-from-indias-north-east",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following tribes from India's North-East had the earliest known association with cultivation and production of tea?",
+        "options": [
+          "Khasis",
+          "Garos",
+          "Singphos",
+          "Jayantias"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_b0363715903141a4668332056b524be3d78a2ed2aa11af61725d70bb63e50b51",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_b0363715903141a4668332056b524be3d78a2ed2aa11af61725d70bb63e50b51-by-which-one-of-the-following-amendments-was-article-51a",
+        "microTopicId": "gs/polity/fundamental-duties",
+        "tag_method": "rule",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "By which one of the following amendments, was Article 51A, relating to the Fundamental Duties, inserted into the Constitution of India?",
+        "options": [
+          "The Constitution (42nd Amendment) Act",
+          "The Constitution (44th Amendment) Act",
+          "The Constitution (85th Amendment) Act",
+          "The Constitution (92nd Amendment) Act"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_03a754b5a069d3993c9133f174cfa6b3111c09bfd1de105bd1ac81b6ee3e17d6",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_03a754b5a069d3993c9133f174cfa6b3111c09bfd1de105bd1ac81b6ee3e17d6-which-one-of-the-following-statements-is-true",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one of the following statements is true?",
+        "options": [
+          "The force of gravity of the Earth on the Moon is greater than the force of gravity of the Moon on the Earth.",
+          "The force of gravity of the Moon on the Earth is greater than the force of gravity of the Earth on the Moon.",
+          "The force of gravity of the Earth on the Moon and of the Moon on the Earth are equal in magnitude and are in the same direction.",
+          "The force of gravity of the Earth on the Moon and of the Moon on the Earth are equal in magnitude but are in opposite directions."
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_f10603490e4044e78983233b489ed52b72489d1c04eb29f5fe6363a00f718666",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_f10603490e4044e78983233b489ed52b72489d1c04eb29f5fe6363a00f718666-an-electric-bulb-is-rated-as-220-v-and-80-w-when-it-is",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "An electric bulb is rated as 220 V and 80 W. When it is operated on 110 V, the power rating would be:",
+        "options": [
+          "80W",
+          "60W",
+          "40W",
+          "20W"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_b047b813df352bd605be213c3d0181522f2317237fc2b982b773d63a77925d5b",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_b047b813df352bd605be213c3d0181522f2317237fc2b982b773d63a77925d5b-in-the-dispersion-of-white-light-by-a-common-glass-prism",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "In the dispersion of white light by a common glass prism, which one among the following is correct?",
+        "options": [
+          "Red light deviates the most because red light has highest speed in prism",
+          "Blue light deviates the most because blue light has highest speed in prism",
+          "Red light deviates the most because red light has lowest speed in prism",
+          "Blue light deviates the most because blue light has lowest speed in prism"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_3ffc943ae5054a0d252fb397690fdd3d44da855299cee7456faf46dfae3b948c",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_3ffc943ae5054a0d252fb397690fdd3d44da855299cee7456faf46dfae3b948c-which-one-among-the-following-is-true-for-the-speed-of",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which one among the following is true for the speed of sound in a given medium?",
+        "options": [
+          "Speed of sound remains same at all frequencies",
+          "Speed of sound is faster at higher frequencies",
+          "Speed of sound is slower at higher frequencies",
+          "Speed of sound is slower at higher wavelengths"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_08bc4fe5067c31b8c872678e29b16aeae44d73cb7e42aa6a5cd2199cf70d4b19",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_08bc4fe5067c31b8c872678e29b16aeae44d73cb7e42aa6a5cd2199cf70d4b19-which-one-of-the-following-telescopes-contains-only-mirrors",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following telescopes contains only mirrors?",
+        "options": [
+          "Galilean telescope",
+          "Keplerian telescope",
+          "Newtonian telescope",
+          "Schmidt telescope"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_f59215bad1edb7af79ca497d82258f8fb25c28b14a8e7cb9ef398e8e2173dd22",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_f59215bad1edb7af79ca497d82258f8fb25c28b14a8e7cb9ef398e8e2173dd22-consider-the-following-reaction-fe-o-s-2al-s-2fe-s-al-o-s",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Consider the following reaction: Fe₂O₃(s) + 2Al(s) → 2Fe(s) + Al₂O₃(s). Which of the following statements about the given reaction is NOT correct?",
+        "options": [
+          "It is an example of displacement reaction",
+          "It is highly endothermic reaction",
+          "Fe₂O₃ acts as oxidizing agent",
+          "This reaction is applicable to joining of railway tracks"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_3e14c5d20ec78826541616d71bfb9cbe89aeadd5dd4d0fc2b6410e641735f92d",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_3e14c5d20ec78826541616d71bfb9cbe89aeadd5dd4d0fc2b6410e641735f92d-match-list-i-with-list-ii-and-select-the-correct-answer",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Match List I with List II and select the correct answer using the code given below the Lists: List I (Chemical process) — List II (Reaction) A. Electrolysis of water —\n1. Double displacement reaction B. Burning of coal —\n2. Combination reaction C. Iron nail immersed in copper sulphate solution —\n3. Decomposition reaction D. Addition of barium chloride solution to aluminium sulphate solution —\n4. Displacement reaction",
+        "options": [
+          "A-3, B-4, C-2, D-1",
+          "A-4, B-2, C-1, D-3",
+          "A-3, B-2, C-4, D-1",
+          "A-4, B-1, C-2, D-3"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_ee081181e1638fe79eec304eeba6786984996d10ea896151babeff72930c0668",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_ee081181e1638fe79eec304eeba6786984996d10ea896151babeff72930c0668-which-one-of-the-following-processes-involves-chemical",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one of the following processes involves chemical reaction?",
+        "options": [
+          "Evaporation of petrol",
+          "Dissolution of salt in water",
+          "Storing of oxygen gas under pressure in a gas cylinder",
+          "Burning of magnesium ribbon in air"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_7983b3951f55a608e241920516480c6580ca40b6d96e155673528feaa7f31d2a",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_7983b3951f55a608e241920516480c6580ca40b6d96e155673528feaa7f31d2a-which-one-of-the-following-metals-does-not-react-with-cold",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which one of the following metals does NOT react with cold water to liberate hydrogen gas?",
+        "options": [
+          "Potassium",
+          "Iron",
+          "Calcium",
+          "Sodium"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_a6b63e46c07544097dd8870ef736da3650f38d7e7aff5be5f0a31cc7e68a6d17",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_a6b63e46c07544097dd8870ef736da3650f38d7e7aff5be5f0a31cc7e68a6d17-consider-the-following-reaction-2hgo-2hg-o-the-respective",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Consider the following reaction: 2HgO → 2Hg + O₂. The respective state of HgO, Hg and O₂ in the above reaction is:",
+        "options": [
+          "Liquid, solid, gas",
+          "Solid, solid, gas",
+          "Liquid, solid, liquid",
+          "Solid, liquid, gas"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_2f42547d708fcc59e37e8a685923235f0d5026133853555c510ab48a8efc9eee",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_2f42547d708fcc59e37e8a685923235f0d5026133853555c510ab48a8efc9eee-the-two-important-features-of-sexual-reproduction-in-higher",
+        "microTopicId": "gs/science-tech/genetics-and-biotechnology",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The two important features of sexual reproduction in higher organisms that create genetic diversity in offspring are:",
+        "options": [
+          "Mitosis and fertilization",
+          "Meiosis and fertilization",
+          "Mitosis and binary fission",
+          "Meiosis and conjugation"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_4440aefa256a790cb885a8827700e9419a0af02c655daf728c67e65421341efb",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_4440aefa256a790cb885a8827700e9419a0af02c655daf728c67e65421341efb-eukaryotic-cells-are-much-more-complex-as-compared-to",
+        "microTopicId": "gs/science-tech/cells-and-microorganisms",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Eukaryotic cells are much more complex as compared to prokaryotes. Which one of the following structures is exclusively present in a eukaryotic cell?",
+        "options": [
+          "Cell wall",
+          "Plasma membrane",
+          "Nucleic acid",
+          "Mitochondria"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_b5be281f2a3b24640a20d6a37e2d550629f3aa8a8691fba38c5d1a0ee6355a4b",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_b5be281f2a3b24640a20d6a37e2d550629f3aa8a8691fba38c5d1a0ee6355a4b-an-important-cause-of-tooth-decay-by-the-bacterium",
+        "microTopicId": "gs/science-tech/diseases",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "An important cause of tooth decay by the bacterium Streptococcus mutans is because of their ability to attach to teeth surface by producing slime layer from",
+        "options": [
+          "Sugar",
+          "Alcohol",
+          "Saliva",
+          "Teichoic acid"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_0673a2abb5522bd920ab058ed59ac1667f4d9c3b5de515516f46322a2237882d",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_0673a2abb5522bd920ab058ed59ac1667f4d9c3b5de515516f46322a2237882d-in-angiosperms-pollen-grain-germinates-to-produce-two-male",
+        "microTopicId": "gs/science-tech/genetics-and-biotechnology",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "In angiosperms, pollen grain germinates to produce two male gametes. Which one of the following functions is carried out by these gametes?",
+        "options": [
+          "Both the gametes fuse with a single egg cell",
+          "Both the gametes fuse with two different egg cells",
+          "One gamete fuses with the egg cell and the other one eventually degenerates",
+          "One gamete fuses with the egg cell and the other one fuses with a diploid secondary nucleus"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_71fb8c76875433355b5c1bff44c7bae440bbcd1254cc24329d0b8fc780f397e8",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_71fb8c76875433355b5c1bff44c7bae440bbcd1254cc24329d0b8fc780f397e8-in-a-sexually-reproducing-organism-which-one-of-the",
+        "microTopicId": "gs/science-tech/genetics-and-biotechnology",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "In a sexually reproducing organism, which one of the following statements is appropriate both for the parent and offspring?",
+        "options": [
+          "Chromosome number increases but DNA content remains constant",
+          "Both chromosome number and DNA content remain constant",
+          "Chromosome number decreases but DNA content remains constant",
+          "Both chromosome number and DNA content decreases"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_bdce68c5a44e24b6bf993cdd22b03088e3d57684f2a755e27094d712ce620dbe",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_bdce68c5a44e24b6bf993cdd22b03088e3d57684f2a755e27094d712ce620dbe-relationship-between-a-flower-and-honey-bee-will-help-the",
+        "microTopicId": "gs/environment/biodiversity",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Relationship between a flower and honey-bee will help the flower for/in",
+        "options": [
+          "Faster development",
+          "Pollination",
+          "Quick germination of pollen",
+          "Increase in size"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_14fdf9067b681a3629dd2f995d86e94f13333e3a93166a585a3dcf63df940570",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_14fdf9067b681a3629dd2f995d86e94f13333e3a93166a585a3dcf63df940570-which-one-of-the-following-was-not-a-way-in-which-kings-in",
+        "microTopicId": "gs/ancient-history/trade-economy-and-society",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following was NOT a way in which kings in ancient India attempted to claim a higher status?",
+        "options": [
+          "Identifying with a variety of deities",
+          "Assuming pompous titles",
+          "Imposing high taxes",
+          "Conquests and annexation of territories"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_34ea4d7c055c2853ddbe2e51b75ed6ebcccd0ae6995d2711d98425f29b961b90",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_34ea4d7c055c2853ddbe2e51b75ed6ebcccd0ae6995d2711d98425f29b961b90-which-one-of-the-following-statements-about-the-bhakti",
+        "microTopicId": "gs/medieval-history/bhakti-and-sufi",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which one of the following statements about the Bhakti movement is NOT correct?",
+        "options": [
+          "The Bhakti movement avoided traditions that promoted diversity",
+          "In northern India, the Bhakti movement revolved around the worship of Rama and Krishna",
+          "The Bhakti movement relied on the devotion of God, both with and without attributes",
+          "While Tulsidas represented the tradition of devotion with attributes, Sant Kabir followed the path of devotion without attributes"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_6a158f57c994853d40623635f2e53b4ee6e5cd8942fc8b431a6855b8e83a169b",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_6a158f57c994853d40623635f2e53b4ee6e5cd8942fc8b431a6855b8e83a169b-the-reign-of-terror-in-revolutionary-france-referred-to",
+        "microTopicId": "gs/modern-history/india-after-1947",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The 'Reign of Terror' in revolutionary France referred to",
+        "options": [
+          "Bands of revolutionaries moving around to terrorise people who did not participate in the revolution",
+          "The royal forces punishing people who participated in the revolution",
+          "Trial and beheading persons considered enemies of the republic by the revolutionary tribunal",
+          "The general atmosphere of insecurity perceived by people after the beheading of the king"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_72d8859c1c66e7159b650ebfb194bf3075e708a58819384b819fc834cfb657b7",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_72d8859c1c66e7159b650ebfb194bf3075e708a58819384b819fc834cfb657b7-in-which-one-of-the-following-ways-did-the-first-world-war",
+        "microTopicId": "gs/modern-history/india-after-1947",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "In which one of the following ways did the First World War NOT impact Europe?",
+        "options": [
+          "From a continent of creditors it turned into a continent of debtors",
+          "Soldiers came to be placed higher in social status than civilians",
+          "Popular support decreased for conservative dictatorship which had come into being recently",
+          "National honour occupied centre stage in the public sphere"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_49b019597aacfad499961b11ffa39cb6b8da7383c7f74f3ba87edb32ae863a51",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_49b019597aacfad499961b11ffa39cb6b8da7383c7f74f3ba87edb32ae863a51-the-immediate-ending-of-british-rule-in-india-is-an-urgent",
+        "microTopicId": "gs/modern-history/quit-india-and-independence",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "'. . . the immediate ending of British rule in India is an urgent necessity. . .' was a resolution of",
+        "options": [
+          "Non Co-operation Movement",
+          "Quit India Movement",
+          "Individual Movement",
+          "Civil Disobedience Movement"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_7a95d5fcb64449a98aa33f2e4e8d96e87b246849d1044ea02ed62b38bfeb9190",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_7a95d5fcb64449a98aa33f2e4e8d96e87b246849d1044ea02ed62b38bfeb9190-which-one-among-the-following-pairs-of-mine-and-mineral-is",
+        "microTopicId": "gs/geography/minerals-and-energy-resources",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one among the following pairs of mine and mineral is NOT correctly matched?",
+        "options": [
+          "Bailadila – Iron Ore",
+          "Zawar – Zinc",
+          "Ghatsila – Copper",
+          "Kudremukh – Bauxite"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_49b67dc7f43831ffdc65eefb24bcadfc66bb5e51ebade3cfcfd51bc6435922a7",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_49b67dc7f43831ffdc65eefb24bcadfc66bb5e51ebade3cfcfd51bc6435922a7-which-one-of-the-following-is-the-usual-unit-of-measurement",
+        "microTopicId": "gs/geography/weather-and-climatology",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which one of the following is the usual unit of measurement for Air Pressure used in India?",
+        "options": [
+          "Centimeter",
+          "Millibar",
+          "Milligram",
+          "Milliliter"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_1b0a2f987127f307c7e4cd67caa117a3818b798608e7e717cb3eee886403c7a3",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_1b0a2f987127f307c7e4cd67caa117a3818b798608e7e717cb3eee886403c7a3-which-one-of-the-following-is-the-oldest-era-in-geological",
+        "microTopicId": "gs/geography/rocks-and-geomorphology",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which one of the following is the oldest era in Geological History determining the age of various rock types?",
+        "options": [
+          "Precambrian",
+          "Mesozoic",
+          "Cenozoic",
+          "Paleozoic"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_3879e964a5587be08983399cda4b8c032db7cfb53c4c18ec5b73ca34ea855caa",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_3879e964a5587be08983399cda4b8c032db7cfb53c4c18ec5b73ca34ea855caa-a-geographical-grid-has-lines-that-run-east-to-west-around",
+        "microTopicId": "gs/geography/latitudes-longitudes-and-time",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "A geographical grid has: • Lines that run east to west around the globe to mark latitude • Lines that run north to south from north pole to south pole indicate longitude Which of the statements given above is/are correct?",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_98653741d7410e6aab796d21c857bb1f8847cf28eb92109506108bc14272541a",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_98653741d7410e6aab796d21c857bb1f8847cf28eb92109506108bc14272541a-in-which-one-of-the-following-layers-of-the-atmosphere-all",
+        "microTopicId": "gs/geography/atmosphere",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "In which one of the following layers of the atmosphere all weather phenomenon occur?",
+        "options": [
+          "Mesosphere",
+          "Troposphere",
+          "Thermosphere",
+          "Stratosphere"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_78e02715a242a6f084d07cf785d68be9b15b08c12db521c5798234538b5e276e",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_78e02715a242a6f084d07cf785d68be9b15b08c12db521c5798234538b5e276e-in-which-one-of-the-following-states-roopkund-lake-is",
+        "microTopicId": "gs/geography/places-in-india",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "In which one of the following states 'Roopkund' lake is located?",
+        "options": [
+          "Kerala",
+          "Manipur",
+          "Himachal Pradesh",
+          "Uttarakhand"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_450d234225a8998240b75254f38b293c398779daa6530d154ed945c094995dfb",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_450d234225a8998240b75254f38b293c398779daa6530d154ed945c094995dfb-ram-records-the-odometer-readings-of-his-car-for-the",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Ram records the odometer readings of his car for the distance covered from 2000 km at the start of his journey and 2400 km at the end of the journey after 8 hours. What is the average speed of the car?",
+        "options": [
+          "50 km/h",
+          "60 km/h",
+          "70 km/h",
+          "80 km/h"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_1e097e8430b7d046175ef3309520823911ef90b19616097c2483305438fbda3d",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_1e097e8430b7d046175ef3309520823911ef90b19616097c2483305438fbda3d-ms-rani-decides-to-convert-her-ac-generator-into-a-dc",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Ms. Rani decides to convert her AC generator into a DC generator. Which one of the following she would need to use?",
+        "options": [
+          "A split-ring type commutator",
+          "Slip rings and brushes",
+          "A stronger magnetic field",
+          "A rectangular wire loop"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_f8c91a090bab24d470653cf2829dae9b9ba95bc6cbfd385050bf8dcf710e8a89",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_f8c91a090bab24d470653cf2829dae9b9ba95bc6cbfd385050bf8dcf710e8a89-which-of-the-following-statements-are-correct-about-the",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following statements are correct about the electrical resistance and resistivity of a wire? • Both quantities depend on the area of cross-section of the wire • Both depend on the temperature • Resistance of the wire is directly proportional to the resistivity of the wire • Resistivity of the wire is directly proportional to the length of the wire",
+        "options": [
+          "1 and 2",
+          "1 and 3",
+          "2 and 3",
+          "2 and 4"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_7e7ceca7071836dc22967d6a9fa586c8569cc2817926795b3cea411e55fb0d37",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_7e7ceca7071836dc22967d6a9fa586c8569cc2817926795b3cea411e55fb0d37-a-liquid-is-heated-up-to-a-certain-temperature-which-one-of",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "A liquid is heated up to a certain temperature. Which one of the following situations would correspond to the boiling of the liquid?",
+        "options": [
+          "When atmospheric pressure becomes equal to the vapour pressure",
+          "When atmospheric pressure becomes less than vapour pressure",
+          "When atmospheric pressure becomes higher than the vapour pressure",
+          "When vapour pressure becomes equal to the air pressure"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_7bd893b19a5250028cbaed654a5ec426642c057770bd89f74833b76568617c56",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_7bd893b19a5250028cbaed654a5ec426642c057770bd89f74833b76568617c56-which-one-of-the-following-is-not-an-example-of-organic",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which one of the following is NOT an example of organic compound?",
+        "options": [
+          "Ammonium cyanate",
+          "Marsh gas",
+          "Urea",
+          "Cane sugar"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_fb6a6ece929dd82fb7ac012b3e18bb125b111f62916288a2fddf8c023aa612e8",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_fb6a6ece929dd82fb7ac012b3e18bb125b111f62916288a2fddf8c023aa612e8-which-one-of-the-following-acid-is-used-by-goldsmith-for",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which one of the following acid is used by goldsmith for cleaning of gold and silver articles?",
+        "options": [
+          "Sulphuric acid",
+          "Nitric acid",
+          "Hydrochloric acid",
+          "Phosphoric acid"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_65e3ff6f2449c1884c73a679cb3bb0d1487cc6e4d93929c59fc240c829478df9",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_65e3ff6f2449c1884c73a679cb3bb0d1487cc6e4d93929c59fc240c829478df9-what-is-the-action-of-litmus-on-ethanol",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "What is the action of litmus on ethanol?",
+        "options": [
+          "Litmus is neutral towards ethanol",
+          "Ethanol turns blue litmus to red; confirming acidic nature of ethanol",
+          "Ethanol turns red litmus to blue; confirming basic nature of ethanol",
+          "Ethanol decolorizes litmus through bleaching action"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_6225bf1e9001b58a29feb459523a827fc5d2b4f04ca8ab8bdd2c6d022970b510",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_6225bf1e9001b58a29feb459523a827fc5d2b4f04ca8ab8bdd2c6d022970b510-which-one-of-the-following-metal-is-not-an-essential",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one of the following metal is NOT an essential component in stainless steel?",
+        "options": [
+          "Iron",
+          "Nickel",
+          "Chromium",
+          "Tin"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_e4dfa839522a5b4959db40f472038c95821a50de7b932ae876401ff5854b7d85",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_e4dfa839522a5b4959db40f472038c95821a50de7b932ae876401ff5854b7d85-match-list-i-with-list-ii-and-select-the-correct-answer",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Match List I with List II and select the correct answer using the code given below the Lists: List I (Process) A. Separation of acetone and water from their mixture B. Separation of water and kerosene oil from their mixture C. Separation of cream from milk D. Separation of pigments from plant extract List II (Separation method)\n1. Chromatography\n2. Centrifugation\n3. Distillation\n4. Separating funnel Code: A B C D",
+        "options": [
+          "3 2 4 1",
+          "4 2 1 3",
+          "3 4 2 1",
+          "4 1 2 3"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_7be81c2b6b6f8e6fa9cf48225c08e5f88972a1fcefb43a8ae284e0fdfe0368c6",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_7be81c2b6b6f8e6fa9cf48225c08e5f88972a1fcefb43a8ae284e0fdfe0368c6-which-one-of-the-following-is-not-a-requirement-for",
+        "microTopicId": "gs/science-tech/cells-and-microorganisms",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one of the following is NOT a requirement for photosynthesis?",
+        "options": [
+          "Chlorophyll",
+          "CO₂",
+          "Water",
+          "O₂"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_f5b9c0fdb1ebaee36e3e8190eaacdb3a471deb5a82e52987cab464365deca23e",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_f5b9c0fdb1ebaee36e3e8190eaacdb3a471deb5a82e52987cab464365deca23e-in-flowering-plants-dna-content-of-the-parent-plant-gets",
+        "microTopicId": "gs/science-tech/dna-and-rna-technologies",
+        "tag_method": "rule",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "In flowering plants, DNA content of the parent plant gets halved during",
+        "options": [
+          "Seed germination",
+          "Fruit formation",
+          "Flower bud formation",
+          "Pollen formation"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_16fc4e7405b23aa0aba00961698c140644d85883b1045eecaa20cda86f203dde",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_16fc4e7405b23aa0aba00961698c140644d85883b1045eecaa20cda86f203dde-which-one-of-the-following-is-the-correct-sequence-during",
+        "microTopicId": "gs/science-tech/cells-and-microorganisms",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which one of the following is the correct sequence during sexual reproduction in Angiosperms?",
+        "options": [
+          "Egg → zygote → embryo → seed",
+          "Embryo → egg → zygote → seed",
+          "Egg → embryo → zygote → seed",
+          "Egg → seed → zygote → embryo"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_9b957ba9714f2e488b3d69e28abf53d2491773b7d9e5f0c4924be53fc61186f6",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_9b957ba9714f2e488b3d69e28abf53d2491773b7d9e5f0c4924be53fc61186f6-which-one-of-the-following-combinations-of-events",
+        "microTopicId": "gs/science-tech/cells-and-microorganisms",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one of the following combinations of events represents the correct sequence during reproduction in flowering plants?",
+        "options": [
+          "Ovule → fruit; egg → embryo; zygote → seed; ovary → egg",
+          "Embryo → egg; ovary → fruit; ovule → zygote; zygote → seed",
+          "Ovary → fruit; zygote → egg; embryo → ovule; seed → fruit",
+          "Egg → zygote; zygote → embryo; ovule → seed; ovary → fruit"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_be02fabe34fb4e4e412ea71028b4155c6550df87c47cfdf8f648e1360fe76e6c",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_be02fabe34fb4e4e412ea71028b4155c6550df87c47cfdf8f648e1360fe76e6c-the-book-nation-first-the-golden-saga-of-82-years-is-the",
+        "microTopicId": "gs/governance/government-bodies",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The book 'Nation First: The Golden Saga of 82 Years' is the history of which one of the following organizations?",
+        "options": [
+          "Indo-Tibetan Border Police",
+          "Border Security Force",
+          "Central Reserve Police Force",
+          "Central Industrial Security Force"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_92db169c2e88f5ee28ec2c1e34679289fa74177a69563d403f4445ed27eb6dc9",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_92db169c2e88f5ee28ec2c1e34679289fa74177a69563d403f4445ed27eb6dc9-consider-the-following-statements-regarding-sanchi-and-its",
+        "microTopicId": "gs/art-culture/buddhist-art-and-sculpture",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Consider the following statements regarding Sanchi and its archaeological findings:\n1. When Sanchi was discovered in 1818, three of its four gateways were still standing, the fourth was lying on the spot where it had fallen.\n2. Animals depicted at Sanchi include elephants, horses, monkeys and cattle.\nWhich of the statements given above is/are correct?",
+        "options": [
+          "Only 1",
+          "Only 2",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_9d1ed9828d66d5bc4049a0ae43083840ad16b53d27981acd46dbf0591c30726b",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_9d1ed9828d66d5bc4049a0ae43083840ad16b53d27981acd46dbf0591c30726b-which-five-year-plan-of-india-focused-on-rapid",
+        "microTopicId": "gs/economics/growth-and-national-income",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which Five Year Plan of India focused on rapid industrialization based growth process?",
+        "options": [
+          "First Five Year Plan",
+          "Second Five Year Plan",
+          "Fifth Five Year Plan",
+          "Seventh Five Year Plan"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_c0a145cdd9fa692f8130a55ee773db22ea7833398efef364430922699184dfc2",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_c0a145cdd9fa692f8130a55ee773db22ea7833398efef364430922699184dfc2-chandimangala-a-sixteenth-century-text-was-composed-by",
+        "microTopicId": "gs/art-culture/languages-and-literature",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Chandimangala, a sixteenth century text, was composed by",
+        "options": [
+          "Hema Saraswati",
+          "Madhav Kandali",
+          "Tukaram",
+          "Mukundaram Chakrabarti"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_43736e64d09c7302f0c0fffe0239f4e5170e876ef2fb914333d567c2ac2136b1",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_43736e64d09c7302f0c0fffe0239f4e5170e876ef2fb914333d567c2ac2136b1-consider-the-following-statements-regarding-the-royal",
+        "microTopicId": "gs/medieval-history/vijayanagara-state-and-society",
+        "tag_method": "rule",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Consider the following statements regarding the royal center in Vijayanagara Empire:\n1. The royal center was located in the south-western part of the settlement.\n2. It included over 60 temples.\n3. About 30 building complexes at the site have been identified as palaces.\nWhich of the statements given above is/are correct?",
+        "options": [
+          "1 only",
+          "2 only",
+          "1, 2 and 3",
+          "1 and 2 only"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_7ca35aa7b229ea95d7cfe2102a24f5a70368b8c8b0207b293eb407c71a0d940d",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_7ca35aa7b229ea95d7cfe2102a24f5a70368b8c8b0207b293eb407c71a0d940d-which-one-of-the-following-statements-is-not-correct",
+        "microTopicId": "gs/geography/places-in-india",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which one of the following statements is NOT correct?",
+        "options": [
+          "Area wise Madhya Pradesh is the fourth largest state in India",
+          "Hornbill festival is celebrated in Nagaland",
+          "Gujarat state contribute 7–9 per cent share to the National GDP",
+          "Telangana is situated in the Deccan plateau in the central stretch of Indian peninsula"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_9209f7a2b35e7a215df1a643465a61f4e632d6ce78cd9a0a6180aa05ef0e5f89",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_9209f7a2b35e7a215df1a643465a61f4e632d6ce78cd9a0a6180aa05ef0e5f89-which-one-of-the-following-soils-is-ideal-for-growing-cotton",
+        "microTopicId": "gs/agriculture/soils",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which one of the following soils is ideal for growing cotton?",
+        "options": [
+          "Regur soil",
+          "Laterite soil",
+          "Desert soil",
+          "Mountainous soil"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_735fe27bb3e0c11bdee6fb659b2f98f0800f3a82a3b8083aa0495c85d08a3c24",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_735fe27bb3e0c11bdee6fb659b2f98f0800f3a82a3b8083aa0495c85d08a3c24-where-is-central-institute-of-buddhist-studies-situated",
+        "microTopicId": "gs/art-culture/languages-and-literature",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Where is Central Institute of Buddhist Studies situated?",
+        "options": [
+          "Leh",
+          "Kullu",
+          "Almora",
+          "Gangtok"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_042dd785d9e3fe3b049800a8f78abc5345e82edd84be84d83ea38a78b0103f45",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_042dd785d9e3fe3b049800a8f78abc5345e82edd84be84d83ea38a78b0103f45-consider-the-following-statements-about-physical-features",
+        "microTopicId": "gs/geography/india-s-physiography",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Consider the following statements about physical features of India:\n1. The southern point of the Peninsular Plateau is formed by the Nilgiri Hills where the Eastern and the Western Ghats meet.\n2. The Cardamom Hills may be regarded as a continuation of the Eastern Ghats.\nWhich of the statements given above is/are correct?",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_11cdbd27143f9abe61f41e3dfdc88e80f9e9429f9f95834e8a0e3a0f2218a920",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_11cdbd27143f9abe61f41e3dfdc88e80f9e9429f9f95834e8a0e3a0f2218a920-which-one-of-the-following-is-the-narrow-belt-parallel-to",
+        "microTopicId": "gs/geography/india-s-physiography",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following is the narrow belt parallel to the Shiwalik foothills where streams and rivers coming from the mountains deposit heavy materials of rocks and boulders?",
+        "options": [
+          "Tarai",
+          "Bhangar",
+          "Bhabar",
+          "Khadar"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_c5e0a58a0dd6d348930f123c58112400d99d857534af293dd424015345eb1eaa",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_c5e0a58a0dd6d348930f123c58112400d99d857534af293dd424015345eb1eaa-which-of-the-following-statements-about-suez-canal-is-are",
+        "microTopicId": "gs/geography/places-in-the-world",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following statements about Suez Canal is/are correct?\n1. Suez is a man-made navigation canal.\n2. Suez links Mediterranean Sea and the Red Sea.\n3. The economic significance of Suez Canal is less than that of Panama Canal.\nSelect the correct answer using the code given below:",
+        "options": [
+          "1 only",
+          "1 and 2 only",
+          "2 and 3 only",
+          "1, 2 and 3"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_e3c3158c8d19913deaf6f6a52ef99e5c0ddbb138a85c0b936fe35af9e1be3873",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_e3c3158c8d19913deaf6f6a52ef99e5c0ddbb138a85c0b936fe35af9e1be3873-an-iron-nail-sinks-in-water-whereas-an-iron-ship-floats",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "An iron nail sinks in water whereas an iron ship floats. Which of the following statements is correct in this regard?\n1. Average density of ship is greater than that of the water.\n2. Average density of iron nail is greater than that of the water.\n3. Average density of the ship is less than that of the water.\n4. Average density of the ship is equal to that of the water.\nSelect the correct answer using the code given below:",
+        "options": [
+          "1 and 2",
+          "2 and 3",
+          "2 and 4",
+          "1 and 4"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_ad689aa195f3f7dab5cdefe80fe2778f2e79b920400103178cc3738e6c29a845",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_ad689aa195f3f7dab5cdefe80fe2778f2e79b920400103178cc3738e6c29a845-what-will-happen-if-a-collection-of-positive-and-negative",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "What will happen if a collection of positive and negative charges are passed at a high speed through a magnetic field which is perpendicular to the direction of motion of the charges? (Assume that both kind of charges are NOT going to recombine)",
+        "options": [
+          "Both kind of charges will stop moving",
+          "Positive charges and negative charges will separate out",
+          "Positive charges will stop but negative charges will continue moving uninterrupted",
+          "Both kind of charges will keep moving uninterrupted"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_3694b787254d18e25a351651731fea6f5fc4f28b8f753c1948ec90ad31f3ca75",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_3694b787254d18e25a351651731fea6f5fc4f28b8f753c1948ec90ad31f3ca75-which-one-of-the-following-metals-can-be-extracted-using",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which one of the following metals can be extracted using carbon as reducing agent?",
+        "options": [
+          "Zinc",
+          "Silver",
+          "Gold",
+          "Aluminum"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_b5be978796d4c00c8e6fe4248584d3b46dcc2399577334262065c5df68d35729",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_b5be978796d4c00c8e6fe4248584d3b46dcc2399577334262065c5df68d35729-which-among-the-following-is-not-true-with-respect-to",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which among the following is NOT true with respect to colloidal solution?\n1. Particles are uniformly distributed throughout the solution\n2. Colloidal solution is homogeneous in nature\n3. They show Tyndal effect\n4. They do not settle down when kept undisturbed",
+        "options": [
+          "Particles are uniformly distributed throughout the solution",
+          "Colloidal solution is homogeneous in nature",
+          "They show Tyndal effect",
+          "They do not settle down when kept undisturbed"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_23f1d831472a6bfb70252537e88599039296593bca22c8ba00911ada02ebb2c1",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_23f1d831472a6bfb70252537e88599039296593bca22c8ba00911ada02ebb2c1-kerosene-and-petrol-mixture-can-be-best-separated-by",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Kerosene and petrol mixture can be best separated by",
+        "options": [
+          "Sublimation",
+          "Separating funnel",
+          "Fractional distillation",
+          "Compressing and cooling"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_25b23c8572b5c151d8a425f04f775f202768774752c36407a778f873e731c56b",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_25b23c8572b5c151d8a425f04f775f202768774752c36407a778f873e731c56b-which-among-the-following-statements-with-respect-to-carbon",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which among the following statements with respect to carbon is/are correct?\n1. Carbon forms the basis for all living organisms and many things we use\n2. Carbon shows tetra-valency and the property of catenation\n3. Carbon forms covalent bonds with itself and other elements\n4. Carbon forms compounds containing triple and tetra bonds between carbon atoms",
+        "options": [
+          "1 only",
+          "1 and 2 only",
+          "1, 2 and 3",
+          "2 and 4"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_a290bc43cc3436997cd272058204cf06d9cf870cf10928d856d369f858138f83",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_a290bc43cc3436997cd272058204cf06d9cf870cf10928d856d369f858138f83-consider-the-following-statements-1-terracotta-models-of",
+        "microTopicId": "gs/ancient-history/indus-valley-civilisation",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Consider the following statements:\n1. Terracotta models of the plough have been found at sites in Cholistan and at Banawali (Haryana).\n2. There is evidence of a ploughed field at Kalibangan associated with the mature phase of the Harappan civilization.\n3. The ploughed field at Kalibangan had two sets of furrows crossing at right angles to each other suggesting two different crops were grown together in it.\nWhich of the statements given above are correct?",
+        "options": [
+          "1, 2 and 3",
+          "2 and 3 only",
+          "1 and 3 only",
+          "None of the above"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_e90d22b67e814253fcc503ec6d667489c7ac482a3c2d15e780f39fff980645ab",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_e90d22b67e814253fcc503ec6d667489c7ac482a3c2d15e780f39fff980645ab-which-of-the-following-statements-about-the-technological",
+        "microTopicId": "gs/modern-history/expansion-of-british-rule",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which of the following statements about the technological innovations during the Industrial Revolution are correct?\n1. Mule was the nickname for a machine invented in 1779, that allowed the spinning of strong and fine yarn.\n2. Water Frame, invented in 1769 by Richard Arkwright, made it possible to weave pure cotton clothes.\n3. Power loom, invented by Edmund Cartwright in 1787, could be used to weave any kind of materials.\nSelect the correct answer using the code given below:",
+        "options": [
+          "1 only",
+          "1, 2 and 3",
+          "2 and 3 only",
+          "3 only"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_8cc5a58478e680eb200507131db5c86b943c46d9e2ee4241f6560978dd9bb025",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_8cc5a58478e680eb200507131db5c86b943c46d9e2ee4241f6560978dd9bb025-who-among-the-following-is-known-as-the-architect-of-indian",
+        "microTopicId": "gs/economics/economic-concepts",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Who among the following is known as the architect of Indian planning?",
+        "options": [
+          "V.K.R.V. Rao",
+          "Sukhamoy Chakravarty",
+          "P.C. Mahalanobis",
+          "John Mathai"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_0ef9659f90f3b5e8308271c4938ff32801b92e0851163642a37f2d034fe9b895",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_0ef9659f90f3b5e8308271c4938ff32801b92e0851163642a37f2d034fe9b895-which-one-of-the-following-ashokan-minor-rock-edicts",
+        "microTopicId": "gs/ancient-history/mauryas-and-ashoka",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which one of the following Ashokan Minor Rock Edicts contains the personal name of the king – Ashoka?",
+        "options": [
+          "Maski",
+          "Bahapur",
+          "Bairat",
+          "Sahasram"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_ccfbf85f355f60bc37acb0c4437fe20f7c0303d457d6d46ca69f379c438845f9",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_ccfbf85f355f60bc37acb0c4437fe20f7c0303d457d6d46ca69f379c438845f9-arrange-the-following-in-correct-chronological-order-1",
+        "microTopicId": "gs/art-culture/languages-and-literature",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Arrange the following in correct chronological order:\n1. Charak Samhita\n2. Bharat's Natyashastra\n3. Sangam Literature\n4. Ashtadhyayi\nSelect the correct answer using the code given below:",
+        "options": [
+          "1-3-4-2",
+          "2-4-1-3",
+          "4-3-1-2",
+          "3-1-2-4"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_eb8cea2e47591d9260802ac51842cef57788aa07e1644b713eb2bd2048cce201",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_eb8cea2e47591d9260802ac51842cef57788aa07e1644b713eb2bd2048cce201-which-one-of-the-following-is-not-an-example-of-fold",
+        "microTopicId": "gs/geography/mountains-and-landforms",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which one of the following is NOT an example of Fold Mountain?",
+        "options": [
+          "Mt. Fuji",
+          "Alps",
+          "Andes",
+          "Rockies"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_4ec64378829e6bd5251f6c3050d1b1b4acff8c754e3459e5d1b49dd7defcd7ae",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_4ec64378829e6bd5251f6c3050d1b1b4acff8c754e3459e5d1b49dd7defcd7ae-which-one-of-the-following-is-an-organic-soil",
+        "microTopicId": "gs/agriculture/soils",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which one of the following is an organic soil?",
+        "options": [
+          "Aridisols",
+          "Histosols",
+          "Oxisols",
+          "Vertisols"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_85cf12e5446650c0643fe71fd10a061f3476614de60cf22b4bb5b00ffb46d5de",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_85cf12e5446650c0643fe71fd10a061f3476614de60cf22b4bb5b00ffb46d5de-a-stone-is-thrown-horizontally-from-the-top-of-a-20-m-high",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "A stone is thrown horizontally from the top of a 20 m high building with a speed of 12 m/s. It hits the ground at a distance R from the building. Taking g = 10 m/s² and neglecting air resistance will give:",
+        "options": [
+          "R = 12 m",
+          "R = 18 m",
+          "R = 24 m",
+          "R = 30 m"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_78a5d32b1d6a1431b037422569db27c2a4d5576532c85177e84779a1b210cae2",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_78a5d32b1d6a1431b037422569db27c2a4d5576532c85177e84779a1b210cae2-two-identical-containers-x-and-y-are-connected-at-the",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Two identical containers X and Y are connected at the bottom by a thin tube of negligible volume. The tube has a valve in it. Initially, container X has a liquid filled up to height h in it and container Y is empty. When the valve is opened, both containers have equal amount of liquid in equilibrium. If the initial (before the valve is opened) potential energy of the liquid is P₁ and the final potential energy is P₂:",
+        "options": [
+          "P₁ = P₂",
+          "P₁ = 4P₂",
+          "P₁ = 2P₂",
+          "P₁ = 8P₂"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_94abe7d05b5f58658228732002ff93c7c0845332972a5966a26b8236a3bc1830",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_94abe7d05b5f58658228732002ff93c7c0845332972a5966a26b8236a3bc1830-a-particle-is-moving-in-a-circle-of-radius-r-with-a",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "A particle is moving in a circle of radius R with a constant speed v. Its average acceleration over the time when it moves over half the circle is:",
+        "options": [
+          "v²/πR",
+          "2v²/πR",
+          "2v/π",
+          "v²/R"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_b7757b2620588950549adb9a65089b49252b02e27a68e0914c5f02ca4bd18ade",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_b7757b2620588950549adb9a65089b49252b02e27a68e0914c5f02ca4bd18ade-two-forces-of-5-0-n-each-are-acting-on-a-point-mass-if-the",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Two forces of 5.0 N each are acting on a point mass. If the angle between the forces is 60°, then the net force acting on the point mass has magnitude close to:",
+        "options": [
+          "8.6 N",
+          "4.3 N",
+          "5.0 N",
+          "6.7 N"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_c9572e769c8de6dc47e2b1130a71fd1c3182048c766e42a5f7cad6eb150b7f0e",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_c9572e769c8de6dc47e2b1130a71fd1c3182048c766e42a5f7cad6eb150b7f0e-which-one-of-the-following-is-not-an-igneous-rock",
+        "microTopicId": "gs/geography/rocks-and-geomorphology",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which one of the following is not an igneous rock?",
+        "options": [
+          "Granite",
+          "Slate",
+          "Basalt",
+          "Gabbro"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_4c67be4691f72cbc1735d15b09411441396f4d7f638f1df8b964c3e3b0d39de7",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_4c67be4691f72cbc1735d15b09411441396f4d7f638f1df8b964c3e3b0d39de7-which-of-the-following-statements-is-are-correct-1",
+        "microTopicId": "gs/geography/rocks-and-geomorphology",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following statements is/are correct?\n1. Hypocenter is the point on the surface of the Earth, nearest to the focus.\n2. Velocity of earthquake waves is higher in denser materials.\n3. P-waves move faster and are the first to arrive at the surface of the Earth.\nSelect the correct answer using the code given below:",
+        "options": [
+          "1 and 2",
+          "2 and 3",
+          "1 and 3",
+          "3 only"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_de5213ac7c614972356a1095b127889aba410746837eeb4c33db5211adb00b74",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_de5213ac7c614972356a1095b127889aba410746837eeb4c33db5211adb00b74-in-terms-of-geological-time-scale-the-quaternary-period",
+        "microTopicId": "gs/geography/rocks-and-geomorphology",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "In terms of geological time scale, the Quaternary period consists of two epochs. They are:",
+        "options": [
+          "Pleistocene and Pliocene",
+          "Holocene and Pleistocene",
+          "Pleistocene and Miocene",
+          "Holocene and Eocene"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_b39747570630fbd552544aad23d51882e0d3b3bc0a690855d67baf533cb7246b",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_b39747570630fbd552544aad23d51882e0d3b3bc0a690855d67baf533cb7246b-which-one-of-the-following-is-the-correct-sequence-of",
+        "microTopicId": "gs/geography/universe-and-solar-system",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following is the correct sequence of arrangement of the given planets in descending order of their density (in gm/cm³)?",
+        "options": [
+          "Earth > Jupiter > Venus > Saturn",
+          "Jupiter > Earth > Saturn > Venus",
+          "Earth > Venus > Jupiter > Saturn",
+          "Earth > Venus > Saturn > Jupiter"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_4d3843ae677264894cd12792d58403c17b9927e1231531cb0346163367c83d72",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_4d3843ae677264894cd12792d58403c17b9927e1231531cb0346163367c83d72-which-one-of-the-following-is-not-a-cold-current",
+        "microTopicId": "gs/geography/oceanography",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which one of the following is not a cold current?",
+        "options": [
+          "Western Australian Current",
+          "Eastern Australian Current",
+          "Benguela Current",
+          "Peru Current"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_1b73c17f57e7216270b476fe874e68961aae572e409aa3f534915788db112892",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_1b73c17f57e7216270b476fe874e68961aae572e409aa3f534915788db112892-the-process-of-podsolization-is-predominantly-found-in",
+        "microTopicId": "gs/geography/climatic-and-natural-regions",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The process of Podsolization is predominantly found in:",
+        "options": [
+          "Equatorial forest",
+          "Monsoon forest",
+          "Taiga forest",
+          "Mediterranean forest"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_2e9c1417998cf41b1aafc65bb265315f2e691ddce47b1298cc0dec08db372f47",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_2e9c1417998cf41b1aafc65bb265315f2e691ddce47b1298cc0dec08db372f47-joint-military-exercise-keen-sword-23-was-conducted-between",
+        "microTopicId": "gs/international-relations/security-and-arms-control",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Joint Military exercise 'Keen Sword 23' was conducted between:",
+        "options": [
+          "India and Japan",
+          "India and USA",
+          "USA and Japan",
+          "Japan and Taiwan"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_0c69ea5b0d3cd36cefcd633cadcb7f034d672b23130e3955fbd00debac1f2c68",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_0c69ea5b0d3cd36cefcd633cadcb7f034d672b23130e3955fbd00debac1f2c68-the-battle-of-rezang-la-an-epic-battle-in-hostile",
+        "microTopicId": "gs/international-relations/security-and-arms-control",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The Battle of Rezang La, an epic battle in hostile conditions, was fought by the Indian Army in:",
+        "options": [
+          "1948",
+          "1956",
+          "1962",
+          "1972"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_0a2a27bb7e39990606e453a022910ffa6114f341a57e693e5df5a7de20a13b5f",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_0a2a27bb7e39990606e453a022910ffa6114f341a57e693e5df5a7de20a13b5f-consider-the-following-statements-about-exercise-sea-vigil",
+        "microTopicId": "gs/international-relations/security-and-arms-control",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Consider the following statements about 'Exercise Sea Vigil-22':\n1. Its aim is to assess India's preparedness in the domain of Maritime security and coastal defence.\n2. Naval forces of USA and Japan also took part in the exercise.\nWhich of the statements given above is/are correct?",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_4751fcbfa50f7bfd7d197619fb6b5001f541db9f3fb80c0a9c7e79a056fd8712",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_4751fcbfa50f7bfd7d197619fb6b5001f541db9f3fb80c0a9c7e79a056fd8712-consider-the-following-statements-1-england-is-the-only",
+        "microTopicId": "gs/misc/sports",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Consider the following statements:\n1. England is the only country that won the ICC T20 World Cup twice.\n2. Virat Kohli is the only player to be adjudged as the Player of the Series in the ICC T20 World Cup twice.\nWhich of the statements given above is/are correct?",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_6382f40faefaf119edaad2298b6823c0b78896f34231e5ee8270e10766d13cae",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_6382f40faefaf119edaad2298b6823c0b78896f34231e5ee8270e10766d13cae-who-among-the-following-is-not-a-recipient-of-nobel-prize",
+        "microTopicId": "gs/misc/awards",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Who among the following is not a recipient of Nobel Prize in Chemistry in 2022?",
+        "options": [
+          "Carolyn R. Bertozzi",
+          "Benjamin List",
+          "Morten Meldal",
+          "K. Barry Sharpless"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_3d1dfa0d71dfef9fb4008dc8dcc0a876a22c3aa40ada275bc18244fa83136078",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_3d1dfa0d71dfef9fb4008dc8dcc0a876a22c3aa40ada275bc18244fa83136078-consider-the-following-statements-regarding-cell-wall",
+        "microTopicId": "gs/science-tech/cells-and-microorganisms",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Consider the following statements regarding cell wall composition:\n1. Bacterial cell wall is made of peptidoglycan.\n2. Fungal cell wall is made of cellulose.\n3. Animals lack cell wall and have extracellular matrix made up of sugar and proteins.\nSelect the correct answer using the code given below:",
+        "options": [
+          "2 only",
+          "1 and 2 only",
+          "1 and 3 only",
+          "2 and 3 only"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_8c1a7b291387b0455770fa17837131de11b046c96f48da373b8e1ca94ab87417",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_8c1a7b291387b0455770fa17837131de11b046c96f48da373b8e1ca94ab87417-which-one-of-the-following-structures-is-not-present-in-a",
+        "microTopicId": "gs/science-tech/cells-and-microorganisms",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following structures is not present in a prokaryotic cell?",
+        "options": [
+          "Cell wall",
+          "Ribosomes",
+          "Nucleus",
+          "Plasma membrane"
+        ]
+      },
+      {
+        "id": "nda-gs-2023-pyqp-q_4836aaa6bbed5d1b24817a57b3c168895a9f72d295cf92d6ab4f4f9a757ab798",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_4836aaa6bbed5d1b24817a57b3c168895a9f72d295cf92d6ab4f4f9a757ab798-in-a-plant-cell-which-one-of-the-following-contains-their",
+        "microTopicId": "gs/science-tech/cells-and-microorganisms",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "In a plant cell, which one of the following contains their own DNA?",
+        "options": [
+          "Nucleus and Endoplasmic Reticulum",
+          "Ribosome and Golgi apparatus",
+          "Mitochondria and Chloroplast",
+          "Chloroplast and Vacuoles"
+        ]
       }
     ],
     "csat": []

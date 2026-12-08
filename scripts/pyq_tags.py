@@ -27,7 +27,8 @@ def build_tags():
     used_overrides = set()
     catalog = {}
     assignments = {}
-    supplemental = [read_json(PUBLIC / f"{exam}.json")["papers"] for exam in ("cds", "capf", "nda", "cisf")]
+    exams = ("cds", "capf", "nda", "cisf", *read_json(TAXONOMY.with_name("extra-exams.json")))
+    supplemental = [read_json(PUBLIC / f"{exam}.json")["papers"] for exam in exams]
     archive = read_json(PUBLIC / "cse-1995-2010.json")["questions"]
     for paper, subjects in taxonomy["papers"].items():
         catalog[paper] = []
