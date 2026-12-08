@@ -5,8 +5,9 @@ const PHASES = [
     to: '/prelims',
     k: '01',
     title: 'Prelims',
-    blurb: 'General Studies & CSAT. Objective recall, elimination, current affairs.',
-    status: 'Planned',
+    blurb: 'General Studies & CSAT. Previous-year questions, timed tests and active recall.',
+    status: 'PYQs live',
+    live: true,
   },
   {
     to: '/mains',
