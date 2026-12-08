@@ -112,7 +112,10 @@ def build_tags():
                 "subjectId": subject_id, "topicId": topic_id, "microTopicId": tag, "method": method
             }
             counts[method] += 1
-        tagged_questions = [(question, "reviewed") for bank in supplemental for question in bank[paper]]
+        tagged_questions = [
+            (question, question.get("tag_method", "reviewed"))
+            for bank in supplemental for question in bank[paper]
+        ]
         if paper == "gs":
             tagged_questions.extend((question, "review-needed") for question in archive)
         for question, method in tagged_questions:

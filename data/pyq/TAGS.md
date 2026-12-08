@@ -46,9 +46,13 @@ micro-topic from the CSE taxonomy. The generator derives the topic and
 subject from that micro-topic. CDS answers marked `reviewed` are editorial
 answers.
 
-The collection includes selected questions from both sessions in 2025 and 2026, plus
-earlier General Knowledge selections from 2014–2024. Run
-`python scripts/pyq_tags.py` after editing the supplemental bank.
+Both CDS sittings from 2018–2026 include questions from
+[Cavalier’s General Knowledge papers](https://www.cavalier.in/cds-pyq/).
+Entries retain Cavalier’s question numbers and link to the paper. Booklet
+order may differ from the existing CDS entries. Cavalier answers are marked
+unofficial. Topic assignments awaiting editorial verification are marked
+`review-needed` in the tag index. Earlier CDS selections remain available
+from 2014–2017. Run `python scripts/pyq_tags.py` after editing the bank.
 
 ## CAPF (AC) supplemental practice
 

@@ -113,6 +113,16 @@
         "label": "Ancient History",
         "topics": [
           {
+            "id": "gs/ancient-history/topic/prehistoric-cultures-and-sites",
+            "label": "Prehistoric and Chalcolithic Cultures",
+            "microTopics": [
+              {
+                "id": "gs/ancient-history/prehistoric-cultures-and-sites",
+                "label": "Prehistoric tools, cultures and sites"
+              }
+            ]
+          },
+          {
             "id": "gs/ancient-history/topic/harappan-civilisation",
             "label": "Indus Valley (Harappan) Civilisation",
             "microTopics": [
@@ -250,6 +260,16 @@
               {
                 "id": "gs/ancient-history/ashokan-local-administration",
                 "label": "Ashokan local administration"
+              }
+            ]
+          },
+          {
+            "id": "gs/ancient-history/topic/satavahanas-and-post-mauryan-kingdoms",
+            "label": "Post-Mauryan Kingdoms",
+            "microTopics": [
+              {
+                "id": "gs/ancient-history/satavahanas-and-post-mauryan-kingdoms",
+                "label": "Satavahanas, Shungas and Kushanas"
               }
             ]
           },
@@ -2466,6 +2486,38 @@
                 "id": "gs/science-tech/physics",
                 "label": "Physics",
                 "sourceTopic": "Physics"
+              },
+              {
+                "id": "gs/science-tech/mechanics-and-fluids",
+                "label": "Mechanics and fluids"
+              },
+              {
+                "id": "gs/science-tech/electricity-and-magnetism",
+                "label": "Electricity and magnetism"
+              },
+              {
+                "id": "gs/science-tech/optics",
+                "label": "Optics"
+              },
+              {
+                "id": "gs/science-tech/heat-and-thermodynamics",
+                "label": "Heat and thermodynamics"
+              },
+              {
+                "id": "gs/science-tech/waves-and-sound",
+                "label": "Waves and sound"
+              },
+              {
+                "id": "gs/science-tech/atomic-structure-and-periodic-table",
+                "label": "Atomic structure and periodic table"
+              },
+              {
+                "id": "gs/science-tech/acids-bases-and-salts",
+                "label": "Acids, bases and salts"
+              },
+              {
+                "id": "gs/science-tech/chemical-reactions-and-solutions",
+                "label": "Chemical reactions and solutions"
               }
             ]
           },
@@ -2515,6 +2567,14 @@
               {
                 "id": "gs/science-tech/human-physiology",
                 "label": "Human physiology"
+              },
+              {
+                "id": "gs/science-tech/plant-physiology",
+                "label": "Plant physiology"
+              },
+              {
+                "id": "gs/science-tech/classification-of-living-organisms",
+                "label": "Classification of living organisms"
               }
             ]
           },
