@@ -33,6 +33,12 @@ create table if not exists public.tests (
 alter table public.practice enable row level security;
 alter table public.tests enable row level security;
 
+-- newer Supabase projects do not grant table access to the API roles automatically:
+-- signed-in users get exactly what the policies below need; guests (anon) get nothing
+grant select, insert, update, delete on public.practice to authenticated;
+grant select, insert on public.tests to authenticated;
+revoke all on public.practice, public.tests from anon;
+
 drop policy if exists "own practice: read" on public.practice;
 drop policy if exists "own practice: add" on public.practice;
 drop policy if exists "own practice: change" on public.practice;
