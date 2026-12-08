@@ -219,7 +219,7 @@ function Progress() {
 
   return (
     <div className="account__progress">
-      <div className="account__identity"><div><strong>{user.name}</strong><div>{user.email}{user.emailVerified ? ' · Verified' : ''}</div></div>
+      <div className="account__identity"><div><strong>{user.name}</strong><div>{user.email}</div></div>
         <button className="btn" disabled={busy} onClick={logout}>Sign out</button>
       </div>
       {error && <p role="alert">{error}</p>}
