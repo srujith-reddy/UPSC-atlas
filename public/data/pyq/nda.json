@@ -8982,6 +8982,1752 @@
           "Mitochondria and Chloroplast",
           "Chloroplast and Vacuoles"
         ]
+      },
+      {
+        "id": "nda-2026-pyqp-c1ece6e4051bb68e",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_15faba4b38b7bd41ba33c0edffb6c9c24ceec85f2829e1927028d66899330749-a-bicycle-racing-track-is-a-level-circular-road-of-radius",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "A bicycle racing track is a level circular road of radius 10 m. Three cyclists P, Q and R with identical cycles are cycling on the track with speeds 2 m/s, 3 m/s and 5 m/s respectively. If the coefficient of friction between the tyres and the road is 0.1, then which cyclist will slip? (Take g=10 m/s²)",
+        "options": [
+          "P only",
+          "Q only",
+          "R only",
+          "All will slip"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-4d93edfc6385215f",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_d86eb70e7ccf2c30e0c36dea5ee063cb791d5a7fa1d0d89697dba3c40b7da358-the-bob-of-a-simple-pendulum-is-displaced-from-its-mean",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The bob of a simple pendulum is displaced from its mean position and then released from rest 0.20 m above its mean position. What is the speed of the bob as it passes through the mean position? (Take g=10 m/s²)",
+        "options": [
+          "0 m/s",
+          "1 m/s",
+          "2 m/s",
+          "√(10) m/s"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-9b4722be1bb2adf0",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_92fc765d341c97320276c2921229b7f203aca7a85d1bdca578472422a25ac457-a-tennis-ball-of-mass-350-g-is-thrown-vertically-upwards-at",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "A tennis ball of mass 350 g is thrown vertically upwards at a speed of 4 m/s. If M is the maximum gravitational potential energy of the ball and H is the maximum height it reaches, then which one of the following is correct? (Take g=10 m/s²)",
+        "options": [
+          "M = 5.6 J, H = 1.6 m",
+          "M = 2.8 J, H = 1.6 m",
+          "M = 5.6 J, H = 0.8 m",
+          "M = 2.8 J, H = 0.8 m"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-ec58bc3bf730a697",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_002e700230b7783a2c773ecdb3794f2a9cab2605423b80043551c06e9b9f745a-a-fish-is-at-a-depth-d-in-water-of-refractive-index-4-3-if",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "A fish is at a depth d in water of refractive index 4/3. If a transparent slab of refractive index 3/2 and thickness d/2 is placed on the surface of water, then which one of the following is the apparent depth of the fish observed by an observer in air?",
+        "options": [
+          "d/2",
+          "5d/8",
+          "13d/12",
+          "17d/24"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-76f70577dca40edb",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_5b395264818ae3184e77c44d41ddb5569daacc412188afd08cb6d30921110919-a-particle-of-mass-m-moves-along-x-direction-under-the",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "A particle of mass m moves along x-direction under the force F(x)=F₀(1-(x)/(L)) for 0 ≤  x ≤  L. If the particle starts from rest at x=0, then what is the speed v of the particle at x=L?",
+        "options": [
+          "v=√((2F₀L)/(m))",
+          "v=√((F₀L)/(m))",
+          "v=√((F₀L)/(2m))",
+          "v=0"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-64cb4e181d8c7a5b",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_c00470c6223abd0a4988e89b966c31a9e0efaf0f4a4ad97f5fd8d188e8cd1a04-a-narrow-tunnel-passes-through-the-centre-of-a-planet-of",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "A narrow tunnel passes through the centre of a planet of radius R and uniform mass density ρ. A particle is released into the tunnel. What is the angular frequency ω of oscillation of the particle equal to? (Symbols carry their usual meaning)",
+        "options": [
+          "ω=√((4π Gρ)/(3))",
+          "ω=√((2π Gρ)/(3))",
+          "ω=∞",
+          "ω=0"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-91b454f5882e29f3",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_e4eebe61d07e20b66cc2e67a029a6e1b3e64e8957f3f43b867c73f1f3b8df5c3-on-a-rainy-day-rain-drops-fall-vertically-with-speed-v-an",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "On a rainy day, rain drops fall vertically with speed v. An observer is moving towards east with speed v, while another observer moves towards north with the same speed v. What is the angle between apparent rain directions observed by them?",
+        "options": [
+          "0°",
+          "30°",
+          "45°",
+          "60°"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-199e49fd8d8fe212",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_866d31c74c0ec411e7abb7d4b9d75ce90915e52e19f000b499d0b93af508ca0e-what-is-the-minimum-horizontal-speed-given-to-the-bob-of-a",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "What is the minimum horizontal speed given to the bob of a simple pendulum of length 50 cm so that it describes a complete circle? (Take g=10 m/s²)",
+        "options": [
+          "5 m/s",
+          "7.5 m/s",
+          "10 m/s",
+          "12.5 m/s"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-807f7b52e80384dc",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_5f6ef0eb115b66ab9c5152f123f8b97875ec3557b91c84812a4697ef1c2ae97c-two-conducting-wires-made-of-the-same-material-have-lengths",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Two conducting wires made of the same material have lengths L and 1.2 L. If the volume of the longer wire is half that of the shorter wire, then what is the electric resistance of the longer wire in comparison with the shorter wire?",
+        "options": [
+          "288% larger",
+          "200% larger",
+          "188% larger",
+          "108% larger"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-f36f630fd2e4c6c0",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_da6da0e685af806d8fe2ac382057c42a72697fe30ab69ee753a3255310c96a58-a-biconvex-lens-is-made-of-a-material-of-refractive-index-2",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "A biconvex lens is made of a material of refractive index 2 such that the ratio of the radii of curvature of its two faces is 1:2. A point source in air is placed on the principal axis of the lens at a distance u from the lens. Which one of the following is correct if the image is formed exactly at the same distance as that of the point source? (where R is the radius of curvature of the first face)",
+        "options": [
+          "u=R",
+          "u=2R",
+          "2u=3R",
+          "3u=4R"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-8effc019e31c0753",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_0edd24964328f73a6f9d9288e54864a58f5eaa8d1a749b3681a1a58f16a4452f-in-a-carrom-game-a-striker-of-mass-15-g-hits-a-coin-of-mass",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "In a carrom game, a striker of mass 15 g hits a coin of mass 5 g head on and the coin moves with a speed of 0.36 m/s. If the time of contact between the striker and the coin is 3 milliseconds, then what is the average force applied by the striker on the coin?",
+        "options": [
+          "0.72 N",
+          "0.60 N",
+          "0.54 N",
+          "0.30 N"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-c3347eee0a9400dc",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_5aa5238ef29d5c93dcb9e79325739458ccbb8fb73e799cbe0ba11a10bd019d5e-a-hollow-prism-is-filled-with-water-of-refractive-index-1",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "A hollow prism is filled with water of refractive index 1.34 and white light is incident on the prism. The white light is assumed to have wavelengths ranging from 4020 Å to 6700 Å. What is the corresponding wavelength range in water?",
+        "options": [
+          "3000 Å to 5000 Å",
+          "4020 Å to 6700 Å",
+          "5000 Å to 7000 Å",
+          "5386 Å to 8978 Å"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-cf2d75bf61069013",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_2ddc89d8a39b289e5df43a2cb97f8a1aefccc031117066f3363355ec2dbeb191-an-insulating-container-contains-250-g-of-water-at-20-c",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "An insulating container contains 250 g of water at 20°C. Steam at 100°C is passed through it, heating it up to 25°C. During this process, part of the steam also gets condensed, raising the mass of water to 252 g. If the specific heat of water is 1 Cal g⁻¹ °C⁻¹, then what is the value of the latent heat of steam?",
+        "options": [
+          "530 Cal/g",
+          "540 Cal/g",
+          "550 Cal/g",
+          "560 Cal/g"
+        ]
+      },
+      {
+        "id": "nda-2025-pyqp-c9844d43be76987f",
+        "year": 2025,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_af443462bbccc74ba3db69c501a9402176985aaab4d440dce670bac446a56a4a-the-frequency-f-wavelength-and-speed-v-of-a-sound-wave-are",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "The frequency (f), wavelength (λ) and speed (v) of a sound wave are related as",
+        "options": [
+          "f = vλ",
+          "λ = vf",
+          "f = v/λ",
+          "v = λf"
+        ]
+      },
+      {
+        "id": "nda-2024-pyqp-6ef7c9a6500c1f1b",
+        "year": 2024,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_cd5b6c373b9ff2c7d587d4b82ecc380dbbd65ddda52a5e3f77caf0a1046a8c21-if-the-current-through-an-electrical-machine-running-on",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "If the current through an electrical machine running on direct current is 15 A and the machine runs for 10 minutes, the charge that passes through the machine during this time is:",
+        "options": [
+          "1.50 C",
+          "150 C",
+          "900 C",
+          "9000 C"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-0c173e49f2caca3b",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_2ef0a4cbd6879d9cd1c2e5533034f69c6fe5caf825377c0c2581406cd68f3135-consider-three-wires-x-y-and-z-of-the-same-length-such-that",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Consider three wires X, Y and Z of the same length such that the ratio of their conductivities is 1:2:3. Further, the cross-sectional area of wire Z is twice that of Y and the resistance of X is equal to the resistance of Z. What is the ratio of the resistance of Y to that of X?",
+        "options": [
+          "1:1",
+          "3:1",
+          "2:1",
+          "1:2"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-983eb72fd99af465",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_550339639f0044863bee75e935df5796cf5ee7f0c590ba0883b3e90dd2d629d3-consider-the-following-statements-in-respect-of-sound-waves",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Consider the following statements in respect of sound waves :\nI. The speed of sound waves decreases with an increase in temperature if the atmospheric pressure remains the same.\nII. The speed of sound waves increases with increasing humidity if the atmospheric pressure remains the same.\nIII. The speed of sound waves is not affected by a change in atmospheric pressure, provided the temperature is kept constant.\nWhich of the statements given above are correct ?",
+        "options": [
+          "I and II only",
+          "II and III only",
+          "I and III only",
+          "I, II and III"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-8137f4e3db6b7eff",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_064ab31d9516c765ab93eb6ee3517d33411827cf0f77935c6209916b2bf6172e-statement-i-marine-animals-remain-alive-in-winter-and-move",
+        "microTopicId": "gs/geography/weather-and-climatology",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Statement-I : Marine animals remain alive in winter and move near the bottom of lakes despite frozen water on the surface. Statement-II : The density of water is maximum at 4°C and water at the bottom of lakes remains warm in winter. Which one of the following is correct in respect of the above statements ?",
+        "options": [
+          "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+          "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I",
+          "Statement-I is correct, but Statement-II is not correct",
+          "Statement-I is not correct, but Statement-II is correct"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-ffbed93b710ca07c",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_50ac6fe7d961b89b570673e3328bc011f478fad8c708866859013c2e69cb1ce2-consider-the-following-statements-regarding-oxidation",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Consider the following statements regarding oxidation numbers :\nI. The oxidation number of oxygen in peroxides and superoxides is assigned as -1 and -1/2 respectively.\nII. In all its compounds, fluorine has an oxidation number of -1.\nIII. In a reduction half-reaction, the oxidation number of the reductant decreases.\nWhich of the statements given above are correct ?",
+        "options": [
+          "I and II only",
+          "II and III only",
+          "I and III only",
+          "I, II and III"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-f6ead4f09ab10c31",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_aba852fdf9c931302dcea31c0ed7cb4eff008af1216bda81b029dfd47613d71c-consider-the-following-statements-regarding-the-properties",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Consider the following statements regarding the properties of hydrogen and water :\nI. Tritium, the isotope of hydrogen, is radioactive and emits low energy alpha particles.\nII. In the gas phase, the structure of water is linear.\nIII. The basic principle of a hydrogen economy is the transportation and storage of energy in the form of liquid or gaseous molecular hydrogen.\nWhich of the statements given above are not correct ?",
+        "options": [
+          "I and II only",
+          "II and III only",
+          "I and III only",
+          "II only"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-5668e0aa41065047",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_e1d04014eb2323cf1d7ac78f350dc39efedc28a8c60b48bc1e820a82710c6bd5-consider-the-following-statements-regarding-nitrogen-i",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Consider the following statements regarding nitrogen :\nI. Nitrogen contains a triple bond.\nII. Nitrogen is a triatomic gas.\nIII. Forces acting between nitrogen molecules are weak van der Waals forces.\nWhich of the statements given above are correct ?",
+        "options": [
+          "I and II only",
+          "II and III only",
+          "I and III only",
+          "I, II and III"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-566bd5857e681fcf",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_3ff649cf81b25b367d29dcd4b5448ca3ba180266774e732d9a4cf584167c9f9c-in-a-dry-test-tube-2-ml-of-hcl-0-cdot1-n-is-taken-to-this-4",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "In a dry test tube, 2 mL of HCl (0.1 N) is taken. To this, 4 mL of NaOH (0.1 N) is added. The solution is stirred well, followed by the addition of 2 drops of phenolphthalein. What will be the colour of the solution?",
+        "options": [
+          "Colourless",
+          "Red",
+          "Pink",
+          "Blue"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-71d26d0447e2f4b8",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_cda6232578cb70ff4597041e64a85f74a2c91ae2d5a924485d035d2f366abdf4-consider-the-following-statements-i-zinc-metal-when-treated",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Consider the following statements :\nI. Zinc metal, when treated with both HCl (aq.) and NaOH (aq.) separately, produces molecular hydrogen.\nII. An aqueous copper sulphate solution cannot be kept in a zinc vessel.\nIII. Lemon, tamarind and tomato are natural sources of citric acid, oxalic acid and tartaric acid, respectively.\nWhich of the statements given above are correct ?",
+        "options": [
+          "I and II only",
+          "II and III only",
+          "I and III only",
+          "I, II and III"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-aa1b57b489c05f0c",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_97c4bf1347a74ba706ebd254244f5d7dfbeb2dd19aff4dea5f3cdb1c12b6c868-consider-the-following-statements-i-a-solution-of-iodine-in",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Consider the following statements :\nI. A solution of iodine in ethanol known as 'tincture of iodine' is a heterogeneous mixture.\nII. A suspension is a heterogeneous mixture and its particles scatter a beam of light passing through it, making its path visible.\nIII. A colloidal solution, although it appears homogeneous, is a heterogeneous mixture.\nWhich of the statements given above are correct ?",
+        "options": [
+          "I and II only",
+          "II and III only",
+          "I and III only",
+          "I, II and III"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-b17ea8d3e4fee15e",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_6034ef6db54fa69bec8e41422dfa21284f2a7af8beb07d3cb2918e8bd2d12222-consider-the-following-statements-i-a-30-solution-of",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Consider the following statements :\nI. A 30% solution of hydrogen peroxide is marketed as '10 volume' H₂O₂.\nII. In the compound copper sulphate pentahydrate, all the five water molecules are hydrogen bonded.\nWhich of the statements given above is/are correct ?",
+        "options": [
+          "I only",
+          "II only",
+          "Both I and II",
+          "Neither I nor II"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-afc71b92bb5fd92d",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_8f04b5ee968e6ba5aa042f937a96b6aae1ab6012b4d2822b637ab15bfa976225-consider-the-following-statements-i-the-leaves-of-nettle-a",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Consider the following statements :\nI. The leaves of nettle, a herbaceous plant, cause painful stings when touched accidentally because of the secretion of formic acid.\nII. When gypsum is heated at 100°C, it forms calcium carbonate hemihydrate, called Plaster of Paris.\nIII. When moistened with water, anhydrous copper sulphate forms a green-coloured copper sulphate dihydrate.\nWhich of the statements given above is/are correct ?",
+        "options": [
+          "I only",
+          "III only",
+          "II and III",
+          "I and II"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-21670dc6ec96546e",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_6c90473289f5268da8c14277ea4e7da7a8470cb77d5912b3ec6e743bffbc8b24-consider-the-following-pairs-chemical-reaction-type-of",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Consider the following pairs : | | Chemical Reaction | Type of Chemical Reaction | | --- | --- | --- | |\nI. | Fe(s) + CuSO₄ (aq.) → FeSO₄ (aq.) + Cu(s) | Displacement reaction | |\nII. | Na₂SO₄ (aq.) + BaCl₂ (aq.) → BaSO₄(s) + 2NaCl (aq.) | Double displacement reaction | |\nIII. | Fe₂O₃(s) + 3CO(g) → 2Fe(s) + 3CO₂(g) | Redox reaction | |\nIV. | 2KClO₃(s) → 2KCl(s) + 3O₂(g) | Thermal decomposition reaction | How many of the pairs given above are correctly matched ?",
+        "options": [
+          "One",
+          "Two",
+          "Three",
+          "All four"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-70f58aecb6b72b10",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_93778602b86b589ff285c01bb228af7c8a4615dccda40d8bd718f4a6f6a17476-what-are-the-approximate-percentages-by-mass-of-nitrogen",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "What are the approximate percentages by mass of nitrogen and hydrogen respectively in urea?",
+        "options": [
+          "43% and 5%",
+          "47% and 5%",
+          "43% and 7%",
+          "47% and 7%"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-ffa1c910968472e8",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_d3ed9eb9360903aff9a8926f5a5da208860e5a5d3474cfb54eb10219b70fbb21-coconut-oil-upon-hydrolysis-with-potassium-hydroxide-gives",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Coconut oil upon hydrolysis with potassium hydroxide gives :",
+        "options": [
+          "Free fatty acids and sodium hydroxide",
+          "Glycerol and sodium salts of fatty acids",
+          "Glycol and potassium salts of fatty acids",
+          "Glycerol and potassium salts of fatty acids"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-d191252558ff3a61",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_32d4ea4797a02134cccf6b303f5cc85e0b8d612ecebfedee50ee3bc0113e851d-consider-the-following-statements-regarding-hydrogen-bonds",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Consider the following statements regarding hydrogen bonds :\nI. Hydrogen bonds can only form when hydrogen is bonded to oxygen, nitrogen or fluorine.\nII. Hydrogen bonds are intramolecular only.\nIII. The strength of hydrogen bond decreases with a decrease in the electronegativity of the two bonded atoms.\nWhich of the statements given above is/are not correct ?",
+        "options": [
+          "I only",
+          "II only",
+          "I and II",
+          "II and III"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-003b151bbb766c2f",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_aef4ea8a7d8d3658ebc34c0c4a2d866ca9841f9b7206933ed688ad03e4e2a5a8-ionic-compounds-have-high-melting-and-boiling-points-this",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Ionic compounds have high melting and boiling points. This is due to :",
+        "options": [
+          "the presence of strong electrostatic forces between ions in the crystal lattice",
+          "the weak intermolecular van der Waals forces",
+          "the presence of a 'sea of delocalized electrons'",
+          "lower lattice energy"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-2acaae4a94d33dca",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_b3c78f0a90b0464419faf02dad56a720ef9123408c8ee37c2da54028002e66eb-which-of-the-following-statements-is-are-correct-in-respect",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following statements is/are correct in respect of Portland cement ?\nI. Adding more water (higher water-cement ratio) accelerates the initial setting time of cement.\nII. The addition of a small percentage of gypsum gives the desired retardation.\nIII. Gypsum is added during manufacturing to accelerate the setting time of cement.\nSelect the answer using the code given below :",
+        "options": [
+          "I and II",
+          "I and III",
+          "I only",
+          "II only"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-62aca02edae498ac",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_4a59faa61189ec5a871e4081c057219ab9790eb110693ac7674a66f010703352-consider-the-following-pairs-example-of-colloid-type-of",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Consider the following pairs : | | Example of Colloid | Type of Colloid | | --- | --- | --- | |\nI. | Cloud | Aerosol | |\nII. | Mud | Sol | |\nIII. | Milk | Emulsion | |\nIV. | Rubber | Foam | How many of the pairs given above are correctly matched ?",
+        "options": [
+          "One",
+          "Two",
+          "Three",
+          "All four"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-b7fdd9b62e98853f",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_787a836987c430731c0383258b51abea46b56c6f769c18c9fe75e660fc123495-consider-the-following-statements-in-relation-to",
+        "microTopicId": "gs/science-tech/cells-and-microorganisms",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Consider the following statements in relation to respiration in animals :\nI. Glucose breaks down into pyruvate in the cytoplasm of all cells in both aerobic and anaerobic conditions.\nII. The energy released during anaerobic respiration is greater than the energy released in aerobic respiration.\nIII. Carbon dioxide is released only in aerobic respiration.\nWhich of the statements given above is/are correct ?",
+        "options": [
+          "I only",
+          "II only",
+          "I and III",
+          "II and III"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-971bf3e4e7b9c64e",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_eebfdae1afef6a108e990bc2deea92309f604ecf344fcbfef6d98f29f4227818-in-humans-the-exit-of-partially-digested-food-from-the",
+        "microTopicId": "gs/science-tech/cells-and-microorganisms",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "In humans, the exit of partially digested food from the stomach into the small intestine is regulated by which one of the following structures/processes ?",
+        "options": [
+          "Peristalsis",
+          "Muscular walls of stomach",
+          "Sphincter muscle",
+          "Villi in small intestine"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-74d5997bb334bda3",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_79f9a61a3f13492366dc9e8a8f75022c51ac04b299b60196fc8d32954f17d287-which-of-the-following-cells-form-components-of-complex",
+        "microTopicId": "gs/science-tech/cells-and-microorganisms",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which of the following cells form components of complex permanent tissue in plants ?\nI. Companion cells\nII. Sieve tubes\nIII. Tracheids\nIV. Vessels\nSelect the answer using the code given below :",
+        "options": [
+          "I, II, III and IV",
+          "II, III and IV only",
+          "I, III and IV only",
+          "I and II only"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-82b17654a887c2e2",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_2d459d46867732d3f93a4a4789f70de7101041c1841802ea2c70093e4ca887cb-which-one-of-the-following-is-not-a-part-of-the-hindbrain",
+        "microTopicId": "gs/science-tech/cells-and-microorganisms",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following is not a part of the hindbrain of human beings ?",
+        "options": [
+          "Medulla",
+          "Pons",
+          "Corpus callosum",
+          "Cerebellum"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-9c3b1a65b20d87c4",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_6f43044c29855cdaa83f9a75034578deee877a2c2afeffd5db300cf984560490-which-of-the-following-organisms-show-external",
+        "microTopicId": "gs/science-tech/cells-and-microorganisms",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following organisms show external fertilization ?\nI. Pigeon\nII. Frog\nIII. Fish\nIV. Lizard\nSelect the answer using the code given below :",
+        "options": [
+          "II, III and IV",
+          "II and III only",
+          "I and IV only",
+          "I, II and III"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-35388c3c7d965490",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_dd7bdfe76644736618f7dc7241206b5e64153a5bdb5671fa19e031e2a99b54ef-which-one-of-the-following-plant-groups-is-characterized-by",
+        "microTopicId": "gs/environment/plants-and-their-features",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one of the following plant groups is characterized by having a haploid plant body ?",
+        "options": [
+          "Gymnosperms",
+          "Angiosperms",
+          "Pteridophytes",
+          "Bryophytes"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-06a61f5da16dfb6f",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_77219ee23811b4429b83c46c10c22c1f554473e5f5aad445123d113dd85bc86c-a-flower-typically-is-composed-of",
+        "microTopicId": "gs/environment/plants-and-their-features",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "A flower typically is composed of :",
+        "options": [
+          "Stomata, Cotyledon, Petals, Sepals",
+          "Carpels, Sepals, Petals, Cambium",
+          "Carpels, Stamens, Petals, Sepals",
+          "Petals, Sepals, Perianth, Root cap"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-49217d700fd3209c",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_3a9894614252d00af01680d137cf6745aa026fcc8d36cbdcce234b97af948c43-which-one-of-the-following-organelles-is-found-in-both",
+        "microTopicId": "gs/science-tech/cells-and-microorganisms",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following organelles is found in both prokaryotic and eukaryotic cells ?",
+        "options": [
+          "Nucleus",
+          "Mitochondria",
+          "Ribosome",
+          "Golgi complex"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-c70c77e04d40dd5c",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_fd790fdcef079f74a2b278aa8c0a6c4e2e2675e50c0ec833dee0c750db729656-which-one-of-the-following-is-not-a-connective-tissue-in",
+        "microTopicId": "gs/science-tech/cells-and-microorganisms",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which one of the following is not a connective tissue in the human body ?",
+        "options": [
+          "Cardiac muscle",
+          "Cartilage",
+          "Blood",
+          "Bone"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-c5164019398227c5",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_cde9917e2692c57362ba684a778388bbad07e43cf89bfdf544a1c79a7f136a37-which-one-of-the-following-is-not-a-characteristic-of-an",
+        "microTopicId": "gs/environment/plants-and-their-features",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which one of the following is not a characteristic of an insect-pollinated plant ?",
+        "options": [
+          "Brightly coloured and fragrant flowers",
+          "Light and small pollen grains",
+          "Sticky and/or spiny pollen grains",
+          "Presence of nectar in a flower"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-0e8fa2d8a4400b4c",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_c38d416d7b18395873ffe3546af62b40ab3c18581d8785b0d9d5cc9bf057c463-consider-the-following-states-i-tripura-ii-chhattisgarh-iii",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Consider the following States :\nI. Tripura\nII. Chhattisgarh\nIII. Assam\nIV. Odisha How many of the States given above have jute mills ?",
+        "options": [
+          "One",
+          "Two",
+          "Three",
+          "All four"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-e9341d46f5ba351b",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_8aa5b602b51fe7183b925b8c153506a048bd0383df4509c754fa7753f23e113e-which-one-of-the-following-is-classified-under-the-physical",
+        "microTopicId": "gs/geography/rocks-and-geomorphology",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which one of the following is classified under the physical processes of weathering ?",
+        "options": [
+          "Water pressure",
+          "Oxidation",
+          "Carbonation",
+          "Hydration"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-d23ee0f04faab0e3",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_c35027dd6047f250e2ad66fe2acd265a2f2e81ed63698017d89e308f5fa44121-consider-the-following-statements-i-the-steppes-of-eurasia",
+        "microTopicId": "gs/geography/climatic-and-natural-regions",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Consider the following statements :\nI. The Steppes of Eurasia are temperate grasslands.\nII. The Pampas of South America are classified as tropical grasslands.\nWhich of the statements given above is/are correct ?",
+        "options": [
+          "I only",
+          "II only",
+          "Both I and II",
+          "Neither I nor II"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-fa7155fb4b5e7704",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_b840553870f27957cfe2a7c10bf97f6f4570e68b4711dfbec0f37577e0e920c8-consider-the-following-statements-regarding-the-slash-and",
+        "microTopicId": "gs/agriculture/farming-methods-and-irrigation",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Consider the following statements regarding the slash-and-burn agricultural practices in India :\nI. This practice is a primitive subsistence farming.\nII. This practice is known as Jhum in the North Eastern Hill region.\nIII. When soil fertility decreases, farmers shift to a fresh patch of land.\nWhich of the statements given above is/are correct ?",
+        "options": [
+          "I only",
+          "III only",
+          "I and III only",
+          "I, II and III"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-6995a4a7199ad3cc",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_f907b87b5d0abbe8821dedf5528934d5d7298b438d5e5700065fc738f6360207-consider-the-following-statements-regarding-western",
+        "microTopicId": "gs/geography/weather-and-climatology",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Consider the following statements regarding western disturbances in the Indian climate :\nI. These are shallow cyclonic depressions.\nII. They originate over the Caspian Sea and travel to India.\nWhich of the statements given above is/are correct ?",
+        "options": [
+          "I only",
+          "II only",
+          "Both I and II",
+          "Neither I nor II"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-3c1023490205e9de",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_a7bab8a06c889641609e014b9a889935e6ff1e5b07bcc19b040b4deb79a12fda-consider-the-following-statements-regarding-earthquake",
+        "microTopicId": "gs/geography/rocks-and-geomorphology",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Consider the following statements regarding earthquake waves :\nI. P-waves are similar to sound waves.\nII. S-waves can travel through gaseous, liquid and solid materials.\nIII. The zone between 105° and 145° from the epicentre is identified as the shadow zone for both P- and S-waves.\nWhich of the statements given above are correct ?",
+        "options": [
+          "I and II only",
+          "II and III only",
+          "I and III only",
+          "I, II and III"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-6eafb4251cdd3bfe",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_f7bf75e64257b1278e31ff572c5e25bbc452c27d6fccc87af48b0649e0cdcf68-consider-the-following-statements-i-at-the-equator-the",
+        "microTopicId": "gs/geography/coriolis-force",
+        "tag_method": "rule",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Consider the following statements :\nI. At the equator, the Coriolis force is zero and here the winds blow perpendicular to the isobars.\nII. The Coriolis force is directly proportional to the angle of latitude.\nIII. The Coriolis force and the resultant wind do not blow parallel to the isobars at higher latitudes.\nWhich of the statements given above are correct ?",
+        "options": [
+          "I, II and III",
+          "II and III only",
+          "I and III only",
+          "I and II only"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-88e5b0792e9d0b32",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_7a9dda0e12ad9043228c6b3783fa0cd51d4b41e8353187ae3bc9f62a5222371e-the-hawaiian-volcanoes-are-the-most-famous-examples-of",
+        "microTopicId": "gs/geography/rocks-and-geomorphology",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "The Hawaiian volcanoes are the most famous examples of :",
+        "options": [
+          "Flood basalt provinces",
+          "Calderas",
+          "Composite volcanoes",
+          "Shield volcanoes"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-13396bc10380d1a3",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_6129291692dbbfcf422319ff15bac9cd210621c9e8df0d478880fb6ffd7fe87f-consider-the-following-statements-with-regard-to-igneous",
+        "microTopicId": "gs/geography/rocks-and-geomorphology",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Consider the following statements with regard to igneous rocks :\nI. These rocks cannot be changed into metamorphic rocks.\nII. When molten material is cooled slowly at great depths, mineral grains tend to be very small.\nIII. These rocks are known as primary rocks.\nWhich of the statements given above is/are correct ?",
+        "options": [
+          "I and II only",
+          "III only",
+          "II and III only",
+          "I, II and III"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-0ef162f8b182439f",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_1d3166b9439f4cf9640e8dbfbde4f5e79f864ae44b5de958de25253b8b65f9ca-consider-the-following-statements-i-the-prime-meridian-is",
+        "microTopicId": "gs/geography/latitude-longitude-and-local-time",
+        "tag_method": "rule",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Consider the following statements :\nI. The Prime Meridian is the same as the International Date Line.\nII. West of the International Date Line is always a day later than east of the line.\nIII. The Earth turns 15° of longitude in an hour.\nWhich of the statements given above is/are correct ?",
+        "options": [
+          "I and II only",
+          "I and III only",
+          "II and III only",
+          "III only"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-f5e2dfbbe6138ba2",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_8f0fbfe574a6f88a905d54e007a75aa03a4fb660de65c865bd6afc31ee924741-the-earths-equatorial-region-bulges-outward-but-the-earth",
+        "microTopicId": "gs/geography/universe-and-solar-system",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The Earth's equatorial region bulges outward, but the Earth flattens slightly towards the polar regions due to the :",
+        "options": [
+          "Presence of a large oceanic mass in the southern hemisphere",
+          "Earth's rotational force",
+          "Earth's revolution",
+          "Greater gravitational force at the equator"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-2cfcc430085d2f82",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_44fcc34bbce0add66f28f963c1cb35a2ad249e72554b96c7144ad801424d7cc1-in-the-southern-hemisphere-trade-winds-blow-from",
+        "microTopicId": "gs/geography/weather-and-climatology",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "In the southern hemisphere, trade winds blow from :",
+        "options": [
+          "North-East to South-West",
+          "South-East to North-West",
+          "North-West to South-East",
+          "South-West to North-East"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-817420ae62fbbc69",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_6bbd8bfbc50c66c52fa52d100ea638151526892e5428b349775ecb0a23ce2f9e-consider-the-following-statements-regarding-the-structure",
+        "microTopicId": "gs/geography/atmosphere",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Consider the following statements regarding the structure of the atmosphere :\nI. The average height of the troposphere is higher nearer the poles than at the equator.\nII. The mesosphere contains the ozone layer.\nIII. Radio waves transmitted from the Earth are reflected to the Earth by the ionosphere.\nIV. In the mesosphere, temperature decreases with an increase in altitude.\nWhich of the statements given above are correct ?",
+        "options": [
+          "I and II only",
+          "II and III only",
+          "III and IV only",
+          "I, II, III and IV"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-5c4d895b135e98f5",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_4748018bc228f7b2f46418734efb6203e3dbce590676f59230b7fb49e7253769-consider-the-following-oceanic-currents-i-oyashio-ii",
+        "microTopicId": "gs/geography/world-water-bodies",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Consider the following oceanic currents :\nI. Oyashio\nII. Canaries\nIII. Labrador\nIV. Kuroshio V. Benguela VI. Alaska VII. Humboldt\nHow many of the above are Pacific Ocean currents ?",
+        "options": [
+          "One",
+          "Two",
+          "Three",
+          "Four"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-ade712ce57c23a7e",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_533ea5934bd982a8a4c40ee842ce82b5031825b79d84805df31edb4bf11c7648-consider-the-following-i-abrasion-ii-attrition-iii",
+        "microTopicId": "gs/geography/mountains-and-landforms",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Consider the following :\nI. Abrasion\nII. Attrition\nIII. Hydraulic action\nIV. Solution Which of the above are the main types of river erosion ?",
+        "options": [
+          "I, II and III only",
+          "I, III and IV only",
+          "II and IV only",
+          "I, II, III and IV"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-206ea7abc58ba352",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_7e8fcb25f61b83ae26773d271587e71f55e9c72ac7c42cbf91e5d316a6720662-a-prolonged-period-of-inadequate-rainfall-marked-with-mal",
+        "microTopicId": "gs/geography/weather-and-climatology",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "A prolonged period of inadequate rainfall marked with mal-distribution of the same over time and space is known as :",
+        "options": [
+          "Agricultural drought",
+          "Hydrological drought",
+          "Ecological drought",
+          "Meteorological drought"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-68e7d6d0678147d2",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_b83eeef3a773d9908537b7db8cf8e4bf1164884e46826d178260fc61f66acc01-which-group-of-landlocked-states-shares-a-boundary-with",
+        "microTopicId": "gs/geography/places-in-india",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which group of landlocked states shares a boundary with Madhya Pradesh ?",
+        "options": [
+          "Rajasthan, Uttar Pradesh, Chhattisgarh, Maharashtra and Gujarat only",
+          "Rajasthan, Uttar Pradesh, Jharkhand and Chhattisgarh only",
+          "Rajasthan, Uttar Pradesh, Jharkhand, Chhattisgarh, Maharashtra and Gujarat",
+          "Rajasthan, Uttar Pradesh and Chhattisgarh only"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-18e17dfc0d479b27",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_d182ba79f91c9056903bbba0bb718e678f67763492fed5ae985b9a7c17457ae2-consider-the-following-statements-regarding-the-nature-of",
+        "microTopicId": "gs/geography/rocks-and-geomorphology",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Consider the following statements regarding the nature of rocks :\nI. Rocks are aggregates of one or more minerals.\nII. Granite is softer than soapstone.\nIII. Gabbro is black and quartzite can be milky white.\nIV. Sedimentary rocks are related to foliation.\nWhich of the statements given above are not correct ?",
+        "options": [
+          "I and II",
+          "I and III",
+          "II and IV",
+          "II and III"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-946517905855a2a3",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_6806aaa241f919f05d5734d32f33b5e98a3c545ad79a3b3880435f11b57c76f8-the-agricultural-population-density-is-referred-to-as-the",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "The 'Agricultural Population Density' is referred to as the ratio of the :",
+        "options": [
+          "Total population to Net cultivable land",
+          "Agricultural population to Gross cropped area",
+          "Total population to Total reported land",
+          "Total agricultural population to Net cultivable land"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-8938fcaa67b9d62f",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_c9f99dde5722fcad9d43ab95dce24dc91671cee8c35fc61fd24f0285c8aa3309-the-annual-session-of-the-indian-national-congress-in",
+        "microTopicId": "gs/modern-history/quit-india-and-independence",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The annual session of the Indian National Congress in December 1929 was held in :",
+        "options": [
+          "Surat",
+          "Lahore",
+          "Amritsar",
+          "Tripuri"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-0a4e754d2360625a",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_bb41827c1ee3d7c1cd70c674316107548c76c5770070b8235591e04200892d5e-shortughai-a-harappan-trading-post-in-afghanistan-was",
+        "microTopicId": "gs/ancient-history/indus-valley-civilisation",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Shortughai, a Harappan trading post in Afghanistan, was important for the Harappans for the possible supply of :",
+        "options": [
+          "Conch shells",
+          "Iron",
+          "Copper",
+          "Lapis lazuli and camel"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-8a8c723e0b624754",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_715c0a07d94dee74998229ff366446a2a7b13a90c4a2abc1f10c4c5f3396e7b9-which-of-the-following-statements-are-correct-regarding-the",
+        "microTopicId": "gs/modern-history/british-economic-policy-and-land-revenue",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which of the following statements are correct regarding the demands of the protest movement known as Luddism (1811 – 17) ?\nI. A minimum wage for workers.\nII. The right to form trade unions so that they could legally present their demands.\nIII. The use of machinery for efficient labour-saving production.\nSelect the answer using the code given below :",
+        "options": [
+          "I and II only",
+          "II and III only",
+          "I and III only",
+          "I, II and III"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-4ac221053d656f34",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_93e03346814cd7ace0a31451fc36764ffbf9fa84fe1e14f74b64154796fef995-consider-the-following-statements-regarding-the-industrial",
+        "microTopicId": "gs/modern-history/british-economic-policy-and-land-revenue",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Consider the following statements regarding the Industrial Revolution in Britain :\nI. At the beginning of industrialization, coal and iron ore were plentifully available in Britain.\nII. The blast furnace came into use at the beginning of the 18th century.\nIII. Britain was lucky in possessing excellent coking coal and high-grade iron ore in the same basins.\nWhich of the statements given above are correct ?",
+        "options": [
+          "I and II only",
+          "II and III only",
+          "I and III only",
+          "I, II and III"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-f757bab386e5e0d9",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_73c65411266f0337876a79c20290ed594c2647b238be74e17f7a63c15a333b15-which-one-of-the-following-inscriptions-records-the-history",
+        "microTopicId": "gs/ancient-history/inscriptions-and-literary-sources",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which one of the following inscriptions records the history of a guild of silk weavers ?",
+        "options": [
+          "The Hathigumpha inscription",
+          "The Mandasor inscription",
+          "The Kudumiyamalai inscription",
+          "The Udayagiri Cave inscription"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-717ca270380ad932",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_6ff2c255260008c7e849912774fe4edd534685e0c9f2be4846368ef1a30cd931-match-list-i-with-list-ii-list-i-event-list-ii-year-i",
+        "microTopicId": "gs/modern-history/social-and-religious-reform",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Match List I with List II : | List I (Event) | List II (Year) | | --- | --- | |\nI. Passing of the Age of Consent Bill | A. 1893 | |\nII. Establishment of the Arya Samaj | B. 1883 | |\nIII. Death of Dayanand Saraswati | C. 1875 | |\nIV. Foundation of the Nagari Pracharini Sabha | D. 1891 |\nSelect the answer using the code given below :",
+        "options": [
+          "I-D, II-C, III-B, IV-A",
+          "I-C, II-D, III-A, IV-B",
+          "I-D, II-C, III-A, IV-B",
+          "I-C, II-D, III-B, IV-A"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-a943c5285bba458e",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_c5be9698958c5def692b5ab799f4f216f6c7648b86c1e4bcd0a9e9b621eba2da-consider-the-following-statements-with-regard-to-the-types",
+        "microTopicId": "gs/ancient-history/trade-economy-and-society",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Consider the following statements with regard to the types of land listed in the Amarakosha :\nI. Devamatrika refers to land watered by rain.\nII. Aprahata refers to fallow land.\nIII. Pankila refers to highly fertile land.\nWhich of the statements given above is/are correct ?",
+        "options": [
+          "I and II only",
+          "II only",
+          "I and III only",
+          "I, II and III"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-7ec73c7b5eaa3449",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_1a7dff7ec2cec125c1ed284b6cb39f6a813e45a954462d9e9a6c7880534339bb-consider-the-following-statements-regarding-the-role-of",
+        "microTopicId": "gs/polity/elections-and-political-parties",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Consider the following statements regarding the role of political parties in modern democracies :\nI. In most democracies, elections are fought mainly among the candidates put up by political parties.\nII. Political parties put forward different policies and programmes and the voters choose from them.\nIII. Political parties shape public opinion.\nWhich of the statements given above are correct ?",
+        "options": [
+          "I and II only",
+          "II and III only",
+          "I and III only",
+          "I, II and III"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-fe5e5aa620394476",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_e1b653a2d2daa086cfe765df463fa9fea7a1513e2cadba749ed067c45da210f0-consider-the-following-statements-with-regard-to-the-lahore",
+        "microTopicId": "gs/modern-history/quit-india-and-independence",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Consider the following statements with regard to the Lahore Session :\nI. The Congress decided to observe Independence Day on 26 January 1930.\nII. It was decided to hoist the National Flag and sing patriotic songs at different venues.\nIII. Gandhiji suggested that the event be held synchronously in all the places.\nWhich of the statements given above are correct ?",
+        "options": [
+          "I and II only",
+          "II and III only",
+          "I and III only",
+          "I, II and III"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-de626547045ac99e",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_5c52e23f036a3476e9bb685897d505477f6021e00cf6dbb2dff3ef43849dbc76-consider-the-following-statements-i-the-kailasanatha-temple",
+        "microTopicId": "gs/art-culture/temple-architecture",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Consider the following statements :\nI. The Kailasanatha temple of Kanchi is the earliest Pallava temple hewn from solid rock.\nII. The Vaikuntha Perumal temple at Kanchi is a rare Pallava temple dedicated to Lord Vishnu.\nWhich of the statements given above is/are correct ?",
+        "options": [
+          "I only",
+          "II only",
+          "Both I and II",
+          "Neither I nor II"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-ffe04f85e06e50d2",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_401e388c406c694a110bf2b0fed851069149b146ce359c482e2c2ebc17b0d8e0-consider-the-following-pairs-with-reference-to-the",
+        "microTopicId": "gs/polity/parts-and-schedules",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Consider the following pairs with reference to the Constitution of India : | | Part | Subject | | --- | --- | --- | |\nI. | Part V | The Union | |\nII. | Part X | The Scheduled and Tribal Areas | |\nIII. | Part XII | Relations between the Union and the States | |\nIV. | Part XIV | Amendment of the Constitution | How many of the pairs given above are correctly matched ?",
+        "options": [
+          "One",
+          "Two",
+          "Three",
+          "All four"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-b14a0ac93607f24e",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_96c0ec1257c5dae6862a2ae61e94818e9dd76d9a2a0fd3911299191183bf02da-with-reference-to-the-panchsheel-which-of-the-following-is",
+        "microTopicId": "gs/international-relations/india-s-bilateral-relations",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "With reference to the Panchsheel, which of the following is/are correct ?\nI. Mutual respect for territorial integrity and sovereignty\nII. Mutual non-interference\nIII. Collective security against non-aggression\nIV. Peaceful co-existence\nSelect the answer using the code given below :",
+        "options": [
+          "I only",
+          "I, II and III",
+          "II, III and IV",
+          "I, II and IV"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-87ebd684f7d4ef3e",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_09610f843dad10f723fb19a4e4d4350b5b6ec14d52e51344a26722ad11289002-consider-the-following-statements-related-to-national",
+        "microTopicId": "gs/polity/political-theory-and-concepts",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Consider the following statements related to national integration :\nI. The expression of regional issues is not a part of democratic politics.\nII. Nation-building is an ongoing process.\nIII. Regional imbalance is associated with India's development experience.\nIV. Regions together form the nation.\nWhich of the statements given above are correct ?",
+        "options": [
+          "II, III and IV",
+          "I, II and IV",
+          "III and IV only",
+          "II and III only"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-050c71eceb381adf",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_4a40c3515bb82ea1478324cf9851885f19af716b6d32b15830333e264334d0e7-consider-the-following-statements-regarding-un-reforms-i",
+        "microTopicId": "gs/international-relations/united-nations-and-its-agencies",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Consider the following statements regarding UN reforms :\nI. India demands an expanded Security Council.\nII. India does not support an increase in non-permanent members.\nIII. The majority of the UN General Assembly members are from developing countries.\nWhich of the statements given above is/are correct ?",
+        "options": [
+          "I only",
+          "II only",
+          "I and II",
+          "I and III"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-ef9d89f3222219fb",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_0cfb9f0a1cf570da417d2a0b91ba21ef51ff019c019d3613ef553bd8a568b97b-which-one-of-the-following-five-year-plan-documents-was",
+        "microTopicId": "gs/economics/growth-and-national-income",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one of the following Five-Year Plan documents was titled as 'Towards Faster and More Inclusive Growth' ?",
+        "options": [
+          "Eighth Plan",
+          "Ninth Plan",
+          "Tenth Plan",
+          "Eleventh Plan"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-c7dcbe48827d8992",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_4373703befd89160d6fc440699c2850501cc6c9df4e610516c93b8f1f65e66df-consider-the-following-statements-regarding-the-pesa-act",
+        "microTopicId": "gs/polity/fifth-schedule-and-scheduled-areas",
+        "tag_method": "rule",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Consider the following statements regarding the PESA Act, 1996 :\nI. Gram Sabhas have the power to declare Scheduled Areas.\nII. Gram Sabhas have the powers related to the management of community resources.\nIII. The PESA applies to all States except areas under the Fifth Schedule.\nWhich of the statements given above is/are not correct ?",
+        "options": [
+          "I and II",
+          "II and III",
+          "I and III",
+          "II only"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-75bde699068d33ea",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_e36583dcd2ac0f4cda268c2bfb3761b42ddbbf412bba5dd98300b3b93250b375-which-one-of-the-following-committees-recommended",
+        "microTopicId": "gs/polity/local-government",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following committees recommended constitutional recognition for local bodies ?",
+        "options": [
+          "K. Hanumanthaiah Committee",
+          "Veerappa Moily Committee",
+          "P.K. Thungon Committee",
+          "Kasturirangan Committee"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-c29519132b2d0b44",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_45a4e7c3c4cb04e5d0d671a52a3a0dfd515afca962d18780efe7f9c87234ea14-the-anti-defection-provisions-were-incorporated-in-the",
+        "microTopicId": "gs/polity/anti-defection-law",
+        "tag_method": "rule",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The anti-defection provisions were incorporated in the Constitution through which one of the following Constitutional Amendments ?",
+        "options": [
+          "50th Amendment",
+          "52nd Amendment",
+          "58th Amendment",
+          "61st Amendment"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-56c73168eea370a5",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_9d89bc16514da4560ad92dcce10a5195651ca14b200b0e33ebe3338902251d13-consider-the-following-statements-regarding-the",
+        "microTopicId": "gs/international-relations/india-s-bilateral-relations",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Consider the following statements regarding the Neighbourhood First Policy :\nI. India provides high-impact community development projects to Afghanistan.\nII. Bhutan is India's key maritime neighbour and vital partner in Vision MAHASAGAR.\nIII. India launched Operation Brahma to provide relief following an earthquake in Myanmar.\nWhich of the statements given above are correct ?",
+        "options": [
+          "I and II only",
+          "I and III only",
+          "II and III only",
+          "I, II and III"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-f199265e05cb36eb",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_bde08712387466f42a24fda96bb90e12912da0555fc9d9ed7dfc623d11d2305f-india-has-engaged-in-an-agreement-to-supply-brahmos",
+        "microTopicId": "gs/science-tech/defence",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "India has engaged in an agreement to supply BrahMos missiles to which of the following countries ?\nI. Indonesia\nII. Philippines\nIII. Singapore\nIV. Vietnam\nSelect the correct answer using the code given below :",
+        "options": [
+          "I, II and III",
+          "I, III and IV",
+          "I, II and IV",
+          "II and IV only"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-33fa2d31d639a3de",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_adb9d64470ee229ff2f6718ff0f7d28a60e8461a154ef54281915c19b9c96276-ramanujan-fellowship-is-an-initiative-of-the-department-of",
+        "microTopicId": "gs/governance/government-bodies",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Ramanujan Fellowship is an initiative of the Department of Science & Technology, Government of India. It was launched under the :",
+        "options": [
+          "Research, Development and Innovation Fund",
+          "Anusandhan National Research Foundation",
+          "National Quantum Mission",
+          "National Supercomputing Mission"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-5a1fc6d786055ded",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_239fdb7c87d9b1ec43221cc196b867d72f0271b6f9f848896cbab66590ffeecf-which-of-the-following-countries-is-not-a-member-of-the",
+        "microTopicId": "gs/international-relations/other-international-organisations",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which of the following countries is not a member of the International Big Cat Alliance ?",
+        "options": [
+          "France",
+          "Somalia",
+          "Sri Lanka",
+          "Saudi Arabia"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-c32afccf79bb99d6",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_94a23f84b53cc2f7cb843c5b45df239dea213779d6a8af2a369abc3b2f57aba3-consider-the-following-statements-regarding-the-green-nobel",
+        "microTopicId": "gs/misc/awards",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Consider the following statements regarding the 'Green Nobel' :\nI. It is given every alternate year.\nII. In 2026, six winners were chosen and one of the winners is from Asia.\nIII. All the winners of 2026 are women.\nWhich of the statements given above is/are correct ?",
+        "options": [
+          "I only",
+          "II only",
+          "III only",
+          "II and III"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-c77c975d38c1754d",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_ab04a72d3f3478c83a6c39974fedf7df43c304e9b8f3f960b7ca8a088c40c5f5-consider-the-following-statements-regarding-exercise",
+        "microTopicId": "gs/science-tech/defence",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Consider the following statements regarding Exercise DUSTLIK-2026 :\nI. It is a joint military exercise between India and UAE.\nII. Its aim is to foster military cooperation and enhance combined capabilities to execute joint operations in semi-mountainous terrain.\nWhich of the statements given above is/are correct ?",
+        "options": [
+          "I only",
+          "II only",
+          "Both I and II",
+          "Neither I nor II"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-1d2e9c44827ecdcf",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_e544a5744129797f6fbcdc10babb4b0537b53919d950be3642ed55d4804f65f0-which-of-the-following-statements-about-vayu-shakti-2026-is",
+        "microTopicId": "gs/science-tech/defence",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which of the following statements about 'Vayu Shakti-2026' is/are correct ?\nI. The Vayu Shakti-2026 exercise took place in Jaisalmer, Rajasthan.\nII. Advanced fighter aircraft of the Indian Air Force, including Rafale, HAL Tejas and Mirage 2000 carried out strikes.\nIII. Boeing Apache and Boeing Chinook helicopters participated in this exercise.\nSelect the answer using the code given below :",
+        "options": [
+          "I, II and III",
+          "I and III only",
+          "II and III only",
+          "I only"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-2c6ed953c962d52c",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_a02c923c2ede9f067837dcbafea747c915f55ac4f6477276546db7b257990806-which-of-the-following-statements-related-to-water",
+        "microTopicId": "gs/governance/government-bodies",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following statements related to water governance is/are correct ?\nI. River Basin Management (RBM) is a Central Sector Scheme under the Ministry of Jal Shakti, Government of India.\nII. The major objectives of the RBM Scheme focus on promoting the use of water for domestic use.\nIII. The Brahmaputra Board is one of the key implementing agencies of the RBM.\nSelect the answer using the code given below :",
+        "options": [
+          "I, II and III",
+          "I and III only",
+          "II and III only",
+          "II only"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-98e2610cbc9dd03a",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_35d94db8a0b4126a9ec6775481453535d21978013c28029ccfc64d4ada45f356-which-of-the-following-statements-regarding-the-khelo-india",
+        "microTopicId": "gs/governance/welfare-schemes",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following statements regarding the Khelo India Tribal Games is/are correct ?\nI. The inaugural edition of the Khelo India Tribal Games was organized in two States - Jharkhand and Odisha.\nII. 'Morveer' was the official mascot of these games.\nIII. The Khelo India Tribal Games are part of the Khelo India Scheme.\nSelect the answer using the code given below :",
+        "options": [
+          "I, II and III",
+          "I and II only",
+          "II and III only",
+          "III only"
+        ]
+      },
+      {
+        "id": "nda-2026-pyqp-792574799f458ed9",
+        "year": 2026,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_482a848872125b4107a7a54b627df3e38217f178162f01ead6ccdcd1735ad74c-consider-the-following-statements-i-over-60-of-defence",
+        "microTopicId": "gs/science-tech/defence",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Consider the following statements :\nI. Over 60% of defence equipment sourced by the Armed Forces of India is now produced domestically.\nII. The Indian defence focus is on scale, resilience and indigenous capability.\nWhich of the statements given above is/are correct ?",
+        "options": [
+          "I only",
+          "II only",
+          "Both I and II",
+          "Neither I nor II"
+        ]
+      },
+      {
+        "id": "nda-2025-pyqp-c53fb680498e6264",
+        "year": 2025,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_f2482a17cdd2cd82387aebe90b5e66967707e0360d98385267f8216f4b5e10ec-a-car-has-an-initial-velocity-of-12-m-s-and-is-brought-to",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "A car has an initial velocity of 12 m/s and is brought to rest over a distance of 45 m. The acceleration of the car is",
+        "options": [
+          "+1.6 m/s²",
+          "+3.2 m/s²",
+          "–1.6 m/s²",
+          "–0.8 m/s²"
+        ]
+      },
+      {
+        "id": "nda-2023-pyqp-799ca0d15956cd78",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_949d8e464091a0161c60a837ef5b8f4a308f0e13b835e09f80bf12b66cbaff01-a-railway-wagon-open-at-the-top-of-mass-m-is-moving-with",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "A railway wagon (open at the top) of mass M₁ is moving with speed v along a straight track. As a result of rain, after some time it gets partially filled with water so that the mass of the wagon becomes M₁ and speed becomes v₁. Taking the rain to be falling vertically and water stationary inside the wagon, the relation between the two speeds v and v₁ is:",
+        "options": [
+          "Mv = M₁v₁",
+          "Mv < M₁v₁",
+          "M₁v = Mv₁",
+          "M₁v₁ < Mv"
+        ]
+      },
+      {
+        "id": "nda-2023-pyqp-8b120b950d278ce1",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_79e4d5d5e202d3c3df166d1bd3dcf8a609b9d458859051c98bd71e16dfb831b9-ramesh-cannot-see-distinctly-objects-kept-beyond-2-m-this",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Ramesh cannot see distinctly objects kept beyond 2 m. This defect can be corrected by using a lens of power",
+        "options": [
+          "+0·5 D",
+          "–0·5 D",
+          "+0·2 D",
+          "–0·2 D"
+        ]
+      },
+      {
+        "id": "nda-2023-pyqp-7519606d40c466a0",
+        "year": 2023,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_45f517664b75824f10d9b377a3c49f1133952b6b16b83d789a2e126594c3b041-a-block-of-wood-dimensions-40-cm-20-cm-10-cm-is-kept-on-a",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "A block of wood (dimensions: 40 cm × 20 cm × 10 cm) is kept on a tabletop in three different positions: (a) with its side of dimensions 20 cm × 10 cm; (b) with its side of dimensions 10 cm × 40 cm; and (c) with its side of dimensions 40 cm × 20 cm. The pressure exerted by the wooden block on the tabletop in these positions is represented by P₁, P₂ and P₃, respectively. The pressure follows the trend",
+        "options": [
+          "PA > PB > PC",
+          "PA < PB < PC",
+          "PA = PB = PC",
+          "PA < PB = PC"
+        ]
+      },
+      {
+        "id": "nda-2023-pyqp-b2f64b021e29cf31",
+        "year": 2023,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_ce9d387aabe47b3b07ca4f8adff0481b1f1ed71ab89b1fb142bc65d9e3d6dfbd-a-sphere-of-volume-v-is-made-of-a-material-with-lower",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "A sphere of volume V is made of a material with lower density than water. While on Earth, it floats on water with its volume f₁V (f₁ < 1) submerged. On the other hand, on a spaceship accelerating with acceleration a < g (g is the acceleration due to gravity on Earth) in outer space, its submerged volume in water is f₂V. Then:",
+        "options": [
+          "f₂ = f₁",
+          "f₂ > (1 - a/g) f₁",
+          "f₂ < f₁",
+          "f₂ = (a/g) f₁"
+        ]
+      },
+      {
+        "id": "nda-2024-pyqp-b7bae962dfe59ae8",
+        "year": 2024,
+        "exam": "nda",
+        "session": "I",
+        "paperUrl": "https://pyq-project.in/pyq/q_e027f0510d87deea6f66e7ed5c88c338f824879e728d1c7198728d0586ecda1e-which-one-of-the-following-about-different-frictional",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following about different frictional forces is correct?",
+        "options": [
+          "Kinetic friction > Static friction > Rolling friction",
+          "Static friction > Rolling friction > Kinetic friction",
+          "Static friction > Kinetic friction > Rolling friction",
+          "Static friction > Kinetic friction = Rolling friction"
+        ]
+      },
+      {
+        "id": "nda-2024-pyqp-cb6ea34a3d30ae53",
+        "year": 2024,
+        "exam": "nda",
+        "session": "II",
+        "paperUrl": "https://pyq-project.in/pyq/q_3ba9d3de15e39f5065e995348cb90bfe845bcb981d9e85f8d50993bdc69c8f62-which-one-among-the-following-is-the-correct-focal-length",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one among the following is the correct focal length of a combination of lenses of power 2.5D and −2.0 D?",
+        "options": [
+          "+0.5 m",
+          "−0.5 m",
+          "+2.0 m",
+          "−2.0 m"
+        ]
       }
     ],
     "csat": []

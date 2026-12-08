@@ -1,0 +1,3033 @@
+{
+  "papers": {
+    "gs": [
+      {
+        "id": "up-gic-2010-pyqp-fe7a119ecf1dac0a",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_2657133c19166aa1c5499aa55f6682511e1333869c6f711857a45ad3bd59a2d9-the-great-bath-was-found-at-the-archaeological-site-of",
+        "microTopicId": "gs/ancient-history/indus-valley-civilisation",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The ‘Great Bath’ was found at the archaeological site of -",
+        "options": [
+          "Ropar",
+          "Harappa",
+          "Mohenjodaro",
+          "Kalibangan"
+        ]
+      },
+      {
+        "id": "up-gic-2017-pyqp-cc64647f86087bf6",
+        "year": 2017,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_2ff0b2fb5988f9ac6a0b5d300977685b4f74eee03f9a6664fc2ed1e015efc9d2-what-is-ockhi-which-is-in-the-news-recently",
+        "microTopicId": "gs/geography/weather-and-climatology",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "What is 'Ockhi', which is in the news recently?",
+        "options": [
+          "Cyclonic storm that hit the coast of India in November, 2017",
+          "A film which was awarded the 'Golden Peacock' award at the Goa International Film Festival in November 2017.",
+          "The place where the Asian Archery championship was held in Bangladesh in November 2017.",
+          "The nearest place to the Doklam area where the Chinese army is stationed."
+        ]
+      },
+      {
+        "id": "up-gic-2017-pyqp-38af044b8b2b4d73",
+        "year": 2017,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_5cce0603c318f77c6738ff87d8a3c9212e3074fcea981cb4b927f87cc65c0521-who-among-the-following-has-been-named-as-the-chairman-of",
+        "microTopicId": "gs/polity/finance-commission",
+        "tag_method": "rule",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Who among the following has been named as the chairman of the 15th Finance Commission?",
+        "options": [
+          "N.K. Singh",
+          "Shashikant Das",
+          "Ashok Lavasa",
+          "Ratan Watal"
+        ]
+      },
+      {
+        "id": "up-gic-2017-pyqp-6e4c07189d67eb94",
+        "year": 2017,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_defb08a1b1b6c521146afa685f787b0ad9e5af5ab2d1176fc7a5735f5900541e-in-ease-of-doing-business-report-published-by-world-bank-on",
+        "microTopicId": "gs/economics/economic-indices",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "In ‘Ease of Doing Business Report’ published by World Bank on 31st October, 2017, India has been placed at which rank?",
+        "options": [
+          "130",
+          "120",
+          "110",
+          "100"
+        ]
+      },
+      {
+        "id": "up-gic-2017-pyqp-e7c341abcd1fc699",
+        "year": 2017,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_4314e4d00c1e914a30d145f256d33a7fa8faa5f6224574f4c22e93ea5e1bef7e-who-was-the-captain-of-the-indian-womens-hockey-team-that",
+        "microTopicId": "gs/misc/sports",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Who was the captain of the Indian Women's Hockey team that won the Asia Cup in November 2017?",
+        "options": [
+          "Rani Rampal",
+          "Navjot Kaur",
+          "Savita Poonia",
+          "Deep Grace"
+        ]
+      },
+      {
+        "id": "up-gic-2017-pyqp-1a90c4404d97b014",
+        "year": 2017,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_fb90904981ccb2b0d1db1e26758ef00d6d18bfe84285fa0f9fa081961d610221-first-krishi-vigyan-kendra-in-india-was-established-in-the",
+        "microTopicId": "gs/governance/rural-and-farm-schemes",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "First Krishi Vigyan Kendra in India was established in the year :",
+        "options": [
+          "1970",
+          "1972",
+          "1974",
+          "1976"
+        ]
+      },
+      {
+        "id": "up-gic-2017-pyqp-65edce40d83f7e9b",
+        "year": 2017,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_68aa072e030e2220f01e19bec639aa7eab0b53b130d73775cdc57b2935589f95-which-of-the-following-subjects-deals-with-the-studies-in",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following subjects deals with the studies in population and vital statistics of Human communities?",
+        "options": [
+          "Ecology",
+          "Genetics",
+          "Demography",
+          "Virology"
+        ]
+      },
+      {
+        "id": "up-gic-2017-pyqp-dc47b564531ae58c",
+        "year": 2017,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_f4105a3985a174db29a1fa83e1c7a3b7ce16cadb9f0fa1558346f5c2ee71e8c1-which-of-the-following-rivers-flows-through-rift-valley",
+        "microTopicId": "gs/geography/rivers-and-drainage",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which of the following rivers flows through rift valley?",
+        "options": [
+          "Tapi",
+          "Krishna",
+          "Mahanadi",
+          "Godavari"
+        ]
+      },
+      {
+        "id": "up-gic-2017-pyqp-c3124605ea1ce6e4",
+        "year": 2017,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_125be50a824a4e2ad9572bee32dcb693c151ba6c8687a214e9d49b32a0bdd43e-what-is-ockhi-which-has-been-in-the-news-recently",
+        "microTopicId": "gs/misc/people-in-the-news",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "What is 'Ockhi' which has been in the news recently?",
+        "options": [
+          "Cyclonic storm that hit India's coast in November 2017",
+          "The film that won the 'Golden Peacock' Award in the International Film Festival held in Goa in November 2017",
+          "The venue in Bangladesh where Asian Archery Championship was held in November 2017",
+          "The nearest place in Doklam area where Chinese army is stationed"
+        ]
+      },
+      {
+        "id": "up-gic-2017-pyqp-805b2a52cb0dce8f",
+        "year": 2017,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_30e9775f079def6e3c9ef0a75bb5facf067e09e7ff75aa4672badbed20c51180-which-of-the-following-is-a-stimulus-crop",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following is a stimulus crop?",
+        "options": [
+          "Wheat",
+          "Maize",
+          "Tur",
+          "Tea"
+        ]
+      },
+      {
+        "id": "up-gic-2017-pyqp-1a45843422451c35",
+        "year": 2017,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_f2f9f2eb9436417ae1a77b8c7873bda85733b98705f835b15f2715007747abad-which-of-the-following-pairs-related-to-states-of-india-and",
+        "microTopicId": "gs/geography/minerals-and-energy-resources",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following pairs related to States of India and proposed nuclear power plants is not correctly matched?",
+        "options": [
+          "Jaitpur - Maharashtra",
+          "Mithi Virdi - Gujarat",
+          "Haripur - Haryana",
+          "Kovvadda - Andhra Pradesh"
+        ]
+      },
+      {
+        "id": "up-gic-2017-pyqp-d37dde59fc02cd2b",
+        "year": 2017,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_3e7c2252b824de3e589809efd161ad9ee427ccae78df9bd8ec930d06f41b1f91-goat-research-centre-of-indian-agricultural-research",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Goat Research Centre of Indian Agricultural Research Institute is located at :",
+        "options": [
+          "Bharatpur",
+          "Makhdoom in Mathura",
+          "Bikaner",
+          "Aligarh"
+        ]
+      },
+      {
+        "id": "up-gic-2017-pyqp-b4eb22d505b5828b",
+        "year": 2017,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_5ead6fa30314a2f04b008ecf8f60d1e5ad5e8c2099592d98cf5c86d23c1ea7c5-the-first-krishi-vigyan-kendra-in-india-was-established-in",
+        "microTopicId": "gs/governance/welfare-schemes",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The first Krishi Vigyan Kendra in India was established in :",
+        "options": [
+          "in 1970 AD",
+          "in 1972 AD",
+          "in 1974 AD",
+          "in 1976 AD"
+        ]
+      },
+      {
+        "id": "up-gic-2017-pyqp-d94f0dc01692da50",
+        "year": 2017,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_e093335d10518a0f4245b258c64e9ff8442b7b26db00c6d6a8d4613d261934c2-lilavati-was-written-by",
+        "microTopicId": "gs/ancient-history/science-in-ancient-india",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "‘Lilavati’ was written by :",
+        "options": [
+          "Mahaviracharya",
+          "Hemchandraacharya",
+          "Bhaskaracharya",
+          "Kalkacharya"
+        ]
+      },
+      {
+        "id": "up-gic-2017-pyqp-ca4be7f57bcf33af",
+        "year": 2017,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_53de9b22a9af5d1a46f4e9de773ad491587ddea5b9688a3577361e67fe86d9f4-which-one-of-the-following-is-not-correctly-matched",
+        "microTopicId": "gs/modern-history/advent-of-europeans",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which one of the following is not correctly matched?",
+        "options": [
+          "First battle of Karnataka – 1746-48",
+          "Second battle of Karnataka – 1750-52",
+          "Third battle of Karnataka – 1758-63",
+          "Third battle of Panipat – 1761"
+        ]
+      },
+      {
+        "id": "up-gic-2017-pyqp-f9f2c94ae1b74c23",
+        "year": 2017,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_e33ad0ed4c28f3d206d6b0ebbfe11d4d352de85eb1543725d38ebb3e1bbfe4fe-eka-movement-was-started-by",
+        "microTopicId": "gs/modern-history/tribal-and-peasant-movements",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "EKA - Movement was started by :",
+        "options": [
+          "Peasants of Maharashtra",
+          "Peasants of Bengal",
+          "Peasants of Punjab",
+          "Peasants of Hardoi, Barabanki and other places of U.P."
+        ]
+      },
+      {
+        "id": "up-gic-2017-pyqp-daa76e47303a1d2f",
+        "year": 2017,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_feab3e73fac8c40d071692c54cc1e6a237837bf7eb578a127a85bb118a3d573c-who-in-the-begining-presented-the-idea-of-indian",
+        "microTopicId": "gs/polity/making-of-the-constitution-and-preamble",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Who in the begining, presented the idea of Indian Constituent Assembly in pre independence days?",
+        "options": [
+          "M.N. Roy",
+          "B.R. Ambedkar",
+          "Annie Besent",
+          "Jawaharlal Nehru"
+        ]
+      },
+      {
+        "id": "up-gic-2017-pyqp-45161bec7cf7455c",
+        "year": 2017,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_63475aa8b3012917fac659b1d0d6e26391cea8eeaba0e31a6a5eab5a31aa2c01-the-idea-of-fundamental-rights-was-borrowed-from-the",
+        "microTopicId": "gs/polity/fundamental-rights-and-duties",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "The idea of Fundamental Rights was borrowed from the constitution of :",
+        "options": [
+          "U.S.A.",
+          "Canada",
+          "Britain",
+          "Russia"
+        ]
+      },
+      {
+        "id": "up-gic-2017-pyqp-4744b4bc329414e3",
+        "year": 2017,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_cbf5647d0a9093e1b8c12e712158c7f3b2d5e4bdf630560d6324ff472e9a40ff-which-one-of-the-following-articles-directs-state",
+        "microTopicId": "gs/polity/dpsp",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which one of the following Articles directs State Government to organize Village Panchayats?",
+        "options": [
+          "Article 32",
+          "Article 40",
+          "Article 48",
+          "Article 51"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-06d91d7de776c799",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_c90c1139b334b610af50eab95ad74f3c6a937db54c0698ed3958f94fa6ca7002-the-main-component-of-gobar-gas-is",
+        "microTopicId": "gs/science-tech/renewable-energy",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "The main component of Gobar Gas is –",
+        "options": [
+          "Methane",
+          "Ethane",
+          "Propane",
+          "Chlorine"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-6c31a438220f16d2",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_aad0411d5b584257791f65e03bf2014e39cf90c0dd30cfca280e48b232bfdb83-match-list-i-with-list-ii-and-select-the-correct-answer-by",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Match List-I with List-II and select the correct answer by using the codes given below the lists: | List-I | List-II | |---|---| | A. Iron |\n1. Photography | | B. Lead |\n2. Lightning conductor | | C. Silver |\n3. Haemoglobin | | D. Copper |\n4. Storage battery |",
+        "options": [
+          "A-1, B-2, C-3, D-4",
+          "A-4, B-3, C-2, D-1",
+          "A-2, B-1, C-4, D-3",
+          "A-3, B-4, C-1, D-2"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-187d0dda70fd6f89",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_5d487c5b2d4c4a3df1162eb3928d4f6e7b2c0800942b69d416fe6e2593559df5-which-one-of-the-following-is-called-the-metal-of-future",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following is called the 'metal of future'?",
+        "options": [
+          "Copper",
+          "Iron",
+          "Titanium",
+          "Aluminium"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-f98c1f4bb9c58d8a",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_f0b7ed955b0bbd32b6d2f70056731b5bbb0a956aad20293b7af14dc3a385e7ce-liquid-oxygen-or-liquid-hydrogen-is-used-technology-in",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Liquid Oxygen or liquid Hydrogen is used technology in obtaining the industrial level called-",
+        "options": [
+          "Pyrotechnics",
+          "Pyrometry",
+          "Hydroponics",
+          "Cryogenics"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-fade9e3f24c6d03e",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_588581add777417521ee0d22e6204f69cfc45cc470b9e63f15f27818600c10c2-which-one-of-the-following-is-incorrect",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which one of the following is incorrect?",
+        "options": [
+          "Theory of evolution was propounded by Charles Darwin.",
+          "The breaking apart of the nucleus of an atom is called fusion.",
+          "Dry ice is nothing but solid Carbon dioxide.",
+          "Telephone was invented by Graham Bell."
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-b6024207a605845c",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_bbfbde1503fdb3aca51c8940607064d2e7f0674f1ba35d3291ccdcd1e71ac96e-during-the-metamorphosis-of-frog",
+        "microTopicId": "gs/science-tech/cells-and-microorganisms",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "During the metamorphosis of frog –",
+        "options": [
+          "Hind legs disappear",
+          "Ingestion of food is slowed down",
+          "Skin becomes rough",
+          "Intestine is shortened"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-711fc31b4211e736",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_57fde6787d8ee3efe1588cd4cc9e7b41c37075593b4edba3b95a6be91ef59f49-the-unit-of-heredity-in-our-body-is-called",
+        "microTopicId": "gs/science-tech/genetics-and-biotechnology",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The unit of heredity in our body is called :",
+        "options": [
+          "Chromosome",
+          "DNA",
+          "Gene",
+          "Nucleus"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-109e1f0a0f147148",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_5d2ae09e9fc2853e91376f9400c49fe3adbacc4d477f8c572d81065b29d5d011-of-the-following-which-hormone-is-associated-with-fight-or",
+        "microTopicId": "gs/science-tech/diseases",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Of the following which hormone is associated with ‘fight or flight’ concept ?",
+        "options": [
+          "Insulin",
+          "Adrenaline",
+          "Estrogen",
+          "Oxytocin"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-9733cb1ea12f1af4",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_70b0ed0e9bf5b45285f360e8528cd7115e82379f676b47f7231540c0f792a4a1-for-which-one-of-the-following-dpt-vaccines-is-not-used",
+        "microTopicId": "gs/science-tech/vaccines-and-medicine",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "For which one of the following DPT vaccines is not used ?",
+        "options": [
+          "Diphtheria",
+          "Polio",
+          "Whooping cough",
+          "Tetanus"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-cdad337afdacd655",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_385449f95c179ea27298911972e46e959c87aecd81eacfe85d5baa4f809c466e-leprosy-is-caused-by",
+        "microTopicId": "gs/science-tech/diseases",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Leprosy is caused by –",
+        "options": [
+          "Bacteria",
+          "Virus",
+          "Fungus",
+          "Protozoa"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-45e31b40bd01c0f5",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_1374a3ccbe019c2788b601a6aa81b9a84f1ec919090833e2f7fa6dfb463e55a4-interferon-is-used-for-the-control-of",
+        "microTopicId": "gs/science-tech/diseases",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Interferon is used for the control of :",
+        "options": [
+          "Cancer",
+          "Diabetes",
+          "T.B.",
+          "Typhoid"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-cdc8d3cf457d52a9",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_ae5d89d3de72157c36154df81c652b7b4e30ada5d52e7ed73bb94c0f57539ed6-which-country-has-produced-the-first-transgenic-glowing",
+        "microTopicId": "gs/science-tech/genetics-and-biotechnology",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which country has produced the first transgenic glowing pigs that are all green from inside out?",
+        "options": [
+          "Korea",
+          "Japan",
+          "Singapore",
+          "Taiwan"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-bce5c0558017acaf",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_9741864154e12ffccc448173630a03563ea73949a0627faabcc78eddeab9a0ed-match-list-i-with-list-ii-and-select-the-correct-answer",
+        "microTopicId": "gs/science-tech/diseases",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Match List-I with List-II and select the correct answer using the codes given below : | List-I (Specialist) | List-II (Body Part) | | --- | --- | | A. Cardiologist |\n1. Eye | | B. Nephrologist |\n2. Urinary tract | | C. Urologist |\n3. Heart | | D. Oculist |\n4. Kidney |",
+        "options": [
+          "A-3, B-4, C-2, D-1",
+          "A-4, B-3, C-1, D-2",
+          "A-1, B-2, C-4, D-3",
+          "A-2, B-1, C-3, D-4"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-5578182ff4ea3528",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_12108ced7078fdf183b3c3b896de90156e1050c5fab32c4bd750bdd935a896ff-arrange-the-following-religious-communities-of-india-in",
+        "microTopicId": "gs/geography/india-s-physiography",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Arrange the following religious communities of India in ascending order of their population size and select the correct answer using the codes given below : Religious community :\n1. Buddhist\n2. Christian\n3. Jain\n4. Sikh Code :",
+        "options": [
+          "1, 2, 4, 3",
+          "4, 1, 3, 2",
+          "3, 1, 4, 2",
+          "3, 2, 1, 4"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-fe8aaf7fce0aa532",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_9bb7eb710b5a5cc48253176865ed250755d1894c92bdfb199e382ab9d24a3a42-arrange-the-following-indian-religious-communities-in",
+        "microTopicId": "gs/geography/india-s-physiography",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Arrange the following Indian religious communities, in descending order according to their sex-ratio, using the codes given below :\n1. Buddhist\n2. Jain\n3. Christian\n4. Muslim Code :",
+        "options": [
+          "3, 2, 1, 4",
+          "3, 1, 2, 4",
+          "2, 1, 4, 3",
+          "4, 3, 2, 1"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-e17739cd3d089046",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_90f48088c05d90f3489cfdc29fa1113957379906a6a3e3d9dfb5a08c4ce5f4f6-the-dhrupad-singers-included-in-the-reign-of-akbar-was-were",
+        "microTopicId": "gs/medieval-history/mughals",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "The Dhrupad singers included in the reign of Akbar was/were\n1. Tansen\n2. Haridas\n3. Surdas\n4. Vilas Khan\nSelect the correct answer from the codes given below:",
+        "options": [
+          "1 and 2",
+          "2 and 3",
+          "1, 2 and 3",
+          "All the four"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-a5d39584de47fd88",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_53859dcfbbb9a66077a406d33243202eb1e8cce7dee7567883bd8c2596d41acc-which-of-the-following-statements-about-mahatma-gandhi-are",
+        "microTopicId": "gs/modern-history/gandhi-s-early-satyagrahas-and-non-cooperation",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following statements about Mahatma Gandhi are true?\n1. He received his early education in Rajkot.\n2. He married Kasturba at the age of 13.\n3. He studied law at the Inner Temple, London.\n4. He was most infl uenced by Ruskin’s book 'Unto the Last'.\nSelect the correct answer from the code given below: Code :",
+        "options": [
+          "1 and 2",
+          "1, 2 and 3",
+          "1, 3 and 4",
+          "1, 2, 3 and 4"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-5ae37e04a2e21548",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_0c2efa03deb0c2ad007ebb31e27fdee35ddc961ae0a149d38b291bf9009dd952-which-one-of-the-following-criteria-for-deciding-an-urban",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following criteria for deciding an urban area, according to Census of India, is not correct? All places with:",
+        "options": [
+          "Either a Municipality or Corporation or Cantonment or Notified Town Area Committee.",
+          "A minimum population of 5000.",
+          "At least 60% of the male population engaged in non-agricultural pursuits.",
+          "A density of population of at least 400 persons per square km."
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-4bcace551eca4861",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_6080eba1c9af9620d024198409087961a191b39df32e960a0cd393b85b1e794f-match-list-i-and-list-ii-and-find-the-correct-answer-from",
+        "microTopicId": "gs/science-tech/cells-and-microorganisms",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Match List-I and List-II and find the correct answer from the codes given below : | List-I | List-II | |---|---| | A. Vitamin B₁ |\n1. Cobalamin | | B. Vitamin B₂ |\n2. Calciferol | | C. Vitamin B₆ |\n3. Riboflavin | | D. Vitamin B₁₂ |\n4. Thymine | | |\n5. Pyridoxine |",
+        "options": [
+          "A-2, B-3, C-5, D-4",
+          "A-4, B-3, C-5, D-1",
+          "A-1, B-2, C-3, D-4",
+          "A-4, B-3, C-2, D-1"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-1014ff8bdb8102fc",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_640e51fafcc79d0401868f46ddba48b60cc165e0d482f30d4c2d35f466ddefb5-closure-of-oil-pool-account-effected-from",
+        "microTopicId": "gs/economics/budget-and-fiscal-policy",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Closure of Oil-Pool account effected from :",
+        "options": [
+          "30-3-2002",
+          "1-4-2002",
+          "30-3-2003",
+          "1-4-2003"
+        ]
+      },
+      {
+        "id": "up-gic-2009-pyqp-6ca2e0c18b3a5349",
+        "year": 2009,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_02cfdabc44cbbae22745803c14081af033b843ae78ed74accb9639f8b3bfa2ca-the-presence-of-which-of-the-following-degrades-ozone-from",
+        "microTopicId": "gs/environment/air-pollution",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The presence of which of the following degrades ozone from ozonosphere?",
+        "options": [
+          "Carbon monoxide",
+          "Carbon dioxide",
+          "Chlorofluorocarbons",
+          "Nitrogen"
+        ]
+      },
+      {
+        "id": "up-gic-2008-pyqp-446adf768a06fdef",
+        "year": 2008,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_8220fec25aef7358d125e0fc3b95420a31dcf63a768a26c289c2046bbd2d1375-which-of-the-following-countries-of-asia-is-witnessing",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following countries of Asia, is witnessing higher number of deaths than births per year?",
+        "options": [
+          "Behrain",
+          "Israel",
+          "Japan",
+          "Singapore"
+        ]
+      },
+      {
+        "id": "up-gic-2008-pyqp-ffe8dba34900a950",
+        "year": 2008,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_f6fedd4ab7beaac297ee1f2373cb11cd41be6c2a32db365256cd85e788a1a131-after-uttar-pradesh-the-highest-number-of-lok-sabha-seats",
+        "microTopicId": "gs/polity/houses-of-parliament",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "After Uttar Pradesh, the highest number of Lok Sabha seats have been allotted to –",
+        "options": [
+          "Andhra Pradesh",
+          "Bihar",
+          "Maharashtra",
+          "West Bengal"
+        ]
+      },
+      {
+        "id": "up-gic-2017-pyqp-7d5a225c954ec4ce",
+        "year": 2017,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_7cfd99c59ea27e7f073454e5a37af3e56ee28948543159dc3f44d864e14ac651-who-has-been-nominated-as-the-chairman-of-the-15th-finance",
+        "microTopicId": "gs/polity/finance-commission",
+        "tag_method": "rule",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Who has been nominated as the chairman of the 15th Finance Commission.",
+        "options": [
+          "N.K. Singh",
+          "Shashikant Das",
+          "Ashoka Lavasa",
+          "Ratan Watal"
+        ]
+      },
+      {
+        "id": "up-gic-2017-pyqp-9c3b383c943dfb39",
+        "year": 2017,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_ec3aba4c722e80da81428aa52ad31bd6eaba54cc7ec9914b8943752ad8f9acd8-two-glass-lenses-of-same-focal-length-one-being-convex-and",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Two glass lenses of same focal length, one being convex and the other concave, are kept in contact, the combination will act as :",
+        "options": [
+          "convergent lens",
+          "divergent lens",
+          "plane glass sheet",
+          "mirror"
+        ]
+      },
+      {
+        "id": "up-gic-2017-pyqp-41f2f416fc5b2d86",
+        "year": 2017,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_728b5aa287ba76f5538496449721f15ff1e0fab4f9078b20420cf288abe47e58-the-name-of-scientist-who-designed-indias-first-space",
+        "microTopicId": "gs/science-tech/india-s-space-programme",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "The name of scientist who designed India's first space satellite 'Aryabhatta' and died recently is :",
+        "options": [
+          "Prof. U.R. Rao",
+          "Prof. Yashpal",
+          "Prof. C.N. R. Rao",
+          "Dr. A. S. Kiran Kumar"
+        ]
+      },
+      {
+        "id": "up-gic-2017-pyqp-bee68a3ee72b189a",
+        "year": 2017,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_cda95a696fab002c50110eebbf43f6f030522235ef2ac589ba53cda79a9f2a39-which-of-the-following-statements-are-true-about-nirbhay",
+        "microTopicId": "gs/science-tech/defence",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following statements are true about 'Nirbhay' Missile, which was successfully flight-tested on 7th November, 2017?\n1. It can deliver nuclear warheads to a strike range of 1000 km.\n2. It is a land-attack cruise missile.\n3. It is an effective counter to Pakistan's 'Babur' missile.\n4. It is a supersonic missile.\nSelect the correct answer from the codes given below :",
+        "options": [
+          "Only 1 and 2",
+          "Only 1, 2 and 3",
+          "Only 2, 3 and 4",
+          "All 1, 2, 3 and 4"
+        ]
+      },
+      {
+        "id": "up-gic-2017-pyqp-20c22c47d8926638",
+        "year": 2017,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_caacc74ff457452c108f47f57a6e5c6f49b37eb4bd15385d87326d082ec7d687-the-mission-indradhanush-launched-by-the-government-of",
+        "microTopicId": "gs/governance/health-schemes",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The mission ‘Indradhanush’ launched by the Government of India is in connection with :",
+        "options": [
+          "Education of children",
+          "Immunization of children",
+          "Social upliftment",
+          "None of the above"
+        ]
+      },
+      {
+        "id": "up-gic-2017-pyqp-515bd17a6eba6517",
+        "year": 2017,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_21d802c34d2978cd55dd3b0563c42a8f0b2ef3b3f9cb8224b4e7490ca03cb0c7-which-one-of-the-following-pairs-is-not-correctly-matched",
+        "microTopicId": "gs/science-tech/cells-and-microorganisms",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which one of the following pairs is not correctly matched? | Classification | Compound | |---|---| | Carbohydrate | Saccharin | | Hormone | Adrenaline | | Vitamin | Thiamine | | Protein | Keratin |",
+        "options": [
+          "Saccharin",
+          "Adrenaline",
+          "Thiamine",
+          "Keratin"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-810fe97a5c6ea2f5",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q-2098-which-one-of-the-following-had-proposed-a-three-tier-polity",
+        "microTopicId": "gs/modern-history/quit-india-and-independence",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one of the following had proposed a three-tier polity for India?",
+        "options": [
+          "Nehru Committee",
+          "Simon Commission",
+          "Cripps Mission",
+          "Cabinet Mission"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-9e13cc0fd4fed9f0",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q-2329-the-permanent-settlement-was-introduced-by",
+        "microTopicId": "gs/modern-history/permanent-settlement-and-zamindari",
+        "tag_method": "rule",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The Permanent Settlement was introduced by-",
+        "options": [
+          "Lord Hastings",
+          "Lord Cornwallis",
+          "Lord Curzon",
+          "Lord William Bentinck"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-bb357ca60bd16e61",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q-6509-fishes-survive-under-the-frozen-lake-because",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Fishes survive under the frozen lake, because:",
+        "options": [
+          "Fishes have hot blood",
+          "Fishes are in hibernation under it",
+          "Water does not freeze near bottom",
+          "Ice is the conductor of heat"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-c5ac6b016ddb6e22",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_27af51177e4c7a3f84f0cb6e51a6fecbe939079dc64b213408da48d9a31765c6-who-has-been-appointed-as-the-new-chairman-of-the-indian",
+        "microTopicId": "gs/science-tech/india-s-space-programme",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Who has been appointed as the new chairman of the Indian Space Research Organization in place of G. Madhavan?",
+        "options": [
+          "Venkatraman Ram Krishnan",
+          "K. Radhakrishnan",
+          "Dr. R. Bhabha",
+          "None of the above"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-4c29a2c7e393d705",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_6ccbefae8ac912cb29f3847be80aa04bffef0aa224f14990647c1f3e0bfc0979-foreign-minister-of-india-is",
+        "microTopicId": "gs/international-relations/india-s-bilateral-relations",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Foreign Minister of India is –",
+        "options": [
+          "Jaipal Reddy",
+          "M.S. Krishna",
+          "V. Moily",
+          "P. Chidambaram"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-46ac3a28ee7c16b7",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_aac93928b0cecbdbc688ffa7e3c915f79fdbe0cc75c7259bec230006bb5fab12-in-which-state-capital-a-fire-broke-out-at-indian-oil-depot",
+        "microTopicId": "gs/geography/places-in-india",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "In which state capital, a fire broke out at Indian Oil depot causing many deaths and loss of thousands of crores?",
+        "options": [
+          "Mumbai",
+          "New Delhi",
+          "Ranchi",
+          "Jaipur"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-a1744f95e85c05af",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_86c0993bdae38c3110c32b28fdeb7249210d99963ae14ce2e996a76c32525a37-in-which-category-deep-joshi-has-recently-been-awarded-the",
+        "microTopicId": "gs/misc/awards",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "In which category Deep Joshi has recently been awarded the Ramon Magsaysay Award ?",
+        "options": [
+          "Government Service",
+          "Public Service",
+          "Community leadership",
+          "Emerging leadership"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-66f28f0054919aeb",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_5663298a622c4a274506833d16982a1d2e614fb3f00c2fd4a6760874a4bf7b29-dadasaheb-phalke-award-2005-was-conferred-on",
+        "microTopicId": "gs/misc/awards",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Dadasaheb Phalke Award 2005 was conferred on:",
+        "options": [
+          "B.R. Chopra",
+          "Geeta Chopra",
+          "Shyam Benegal",
+          "Dev Anand"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-d342c7bc639044d0",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_cd56c35ab7ffa12c3c4eb92edf17baf8f6c3122ce465dd32ef988c06d66ed592-indira-gandhi-peace-disarmament-and-development-award-2009",
+        "microTopicId": "gs/misc/awards",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Indira Gandhi Peace, Disarmament and Development Award 2009 has been given to :",
+        "options": [
+          "Hosni Mubarak",
+          "El Baradei",
+          "Sheikh Hasina",
+          "G.P. Koirala"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-b78fe9dcc421a7a1",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_c3d1ace037e60afd44a029115f7173be1c4eec2f560cecacbf8a2f0975e8ea3c-the-author-of-the-white-tiger-is",
+        "microTopicId": "gs/misc/books-and-authors",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "The author of ‘The White Tiger’ is :",
+        "options": [
+          "Arvind Adiga",
+          "Jim Corbett",
+          "B. Sahani",
+          "R.K. Pachauri"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-177ab60c58bc9f56",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_5e82732838e63f81c86e33e0aa4c72a695f5852d8ada1e66aaf493834845de1d-the-author-of-jinnah-secular-and-nationalist-is",
+        "microTopicId": "gs/misc/books-and-authors",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "The author of ‘Jinnah-Secular and Nationalist’ is :",
+        "options": [
+          "Ajeet Javed",
+          "Javed Akhtar",
+          "Jaswant Singh",
+          "L.K. Advani"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-e3cef574e28c3032",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_706e7e51c2f584d6cce33981b7fee26c28afe696cf6b87fdd44c59cf524b164b-in-the-budget-2009-10-the-fiscal-deficit-is-placed-at",
+        "microTopicId": "gs/economics/fiscal-deficit-and-public-borrowing",
+        "tag_method": "rule",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "In the Budget 2009-10 the fiscal deficit is placed at :",
+        "options": [
+          "3.4%",
+          "5.6%",
+          "6.8%",
+          "7.2%"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-e36985bb3d628454",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_bb82ccdcc17ca4483a581c19d243fd6ad9e922180eddb8a61b5110e1724d6098-the-concept-of-performance-budget-has-been-borrowed-from",
+        "microTopicId": "gs/economics/budget-and-fiscal-policy",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "The concept of Performance Budget has been borrowed from :",
+        "options": [
+          "Germany",
+          "France",
+          "U.K.",
+          "U.S.A."
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-36b19b226e1199d9",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_f5f3734043a0c47c05eab5419ae872a98512666881b6a34c952df2e035ab40f4-the-banker-s-bank-is",
+        "microTopicId": "gs/economics/rbi-and-monetary-policy",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "The Banker’s Bank is :",
+        "options": [
+          "AXIS Bank",
+          "NABARD",
+          "State Bank of India",
+          "Reserve Bank of India"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-b585af581eeeea66",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_c603ef6536ba02a7c20c195b81857e8f378475a1df052fc338244c34ccc8302d-kalp-yojana-is-a",
+        "microTopicId": "gs/governance/education-and-skill-schemes",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Kalp Yojana is a :",
+        "options": [
+          "Health Plan",
+          "Educational Plan",
+          "House Construction Plan",
+          "Tax Dispute Resolution Plan"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-a1e51343f35b6400",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_5f35d52544edd8021286fafedb48bda7182a225302522ab6d2faf4d00ffa1c5b-which-one-of-the-following-states-has-the-least-percentage",
+        "microTopicId": "gs/economics/poverty-and-employment",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following States has the least percentage of its population below the poverty line?",
+        "options": [
+          "Andhra Pradesh",
+          "Gujarat",
+          "Kerala",
+          "Punjab"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-8dfc1c9ea63505c4",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_67cddf10ee844dadf14e1e80935c9d4d5efa2d0f3dee0c02396f5a04cc0f73bc-as-per-the-2001-census-which-one-of-the-following-states",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "As per the 2001 Census, which one of the following States has a lower density of population than the other three?",
+        "options": [
+          "Manipur",
+          "Mizoram",
+          "Meghalaya",
+          "Nagaland"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-521e89e28176d7f7",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_fa0128982f5fe673e766511180fb8ebe3d48f1b40604d8cb8b65e0b1705ff88d-the-correct-order-in-the-food-chain-of-the-various",
+        "microTopicId": "gs/environment/ecological-concepts",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "The correct order in the food chain of the various components of a terrestrial grass ecosystem is –",
+        "options": [
+          "Grass, Grasshopper, Frog, Snake",
+          "Grass, Grasshopper, Snake, Frog",
+          "Grasshopper, Frog, Grass, Snake",
+          "Grasshopper, Snake, Frog, Grass"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-717cd6d3630c5720",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_abba430384081637304b05bbf87213f84c54e097a2c885665cf842c48f3cc11e-biomass-pyramid-is-reversed-in-which-type-of-ecosystem",
+        "microTopicId": "gs/environment/ecological-concepts",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Biomass Pyramid is reversed in which type of ecosystem?",
+        "options": [
+          "Forest",
+          "Pond",
+          "Grassland",
+          "Drylands"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-ed05da39caf8ffbb",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_c0d6eeaed6424f47c260977a2d94b66be09a2a5cde1ec0fa6eba44e100abdadf-among-the-following-which-statement-is-not-correct",
+        "microTopicId": "gs/environment/forests-and-vegetation",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Among the following which statement is not correct?",
+        "options": [
+          "Madhya Pradesh has maximum forest area.",
+          "Arunachal Pradesh has maximum dense forest area.",
+          "Nagaland is the most forest covered State of India.",
+          "Haryana is the least forest covered State of India."
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-c958625638224fac",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_c2907fc0990ce3710c457c896638f1c8d62e16a1901e44d5b7b0a4087c7a795c-which-of-the-following-is-not-correctly-matched",
+        "microTopicId": "gs/environment/protected-areas",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following is not correctly matched?",
+        "options": [
+          "Kaziranga National Park - Assam",
+          "Corbett National Park - Uttarakhand",
+          "Bandipur National Park - Tamil Nadu",
+          "Sanjay National Park - Madhya Pradesh"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-dfb7802ad69da683",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_69995816bc2cf379b784bc2309b4ce6aebe5ac49625065545ce8ee5c7397fedc-acid-rain-is-caused-by-pollution-of-environment-by",
+        "microTopicId": "gs/environment/climate-change",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Acid rain is caused by pollution of environment by –",
+        "options": [
+          "Carbon monoxide and Carbon dioxide",
+          "Carbon dioxide and Nitrogen",
+          "Nitrous oxide and Sulphur dioxide",
+          "Carbon dioxide"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-a969c456a7f00fc2",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_b6484444c5c00b5c3910d7f8ac834baec2f4b20238651b70ba8bcb81609d15f0-consider-the-following-statement-assertion-a-soil-pollution",
+        "microTopicId": "gs/environment/water-and-soil-pollution",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Consider the following statement: Assertion (A): Soil pollution is more dangerous as compared to industrial pollution. Reason (R): Fertilizer and pesticide enter into food cycle.",
+        "options": [
+          "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+          "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+          "(A) is true but (R) is false",
+          "(A) is false but (R) is true"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-e0f9a9333a8cf9e5",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_cec67626b84d9d8d2130098fb7cca20261f0f4a9a8d36c59c31677eb348e9091-the-oldest-mountain-range-in-india",
+        "microTopicId": "gs/geography/india-s-physiography",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "The oldest mountain range in India:-",
+        "options": [
+          "Aravalli",
+          "Himalaya",
+          "Shiwalik",
+          "Vindhya"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-272f7f0c30d784f3",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_f752b998910429fc383a828307212d190d8b01eb177a9b359ad025d71c5dda30-barren-island-is-located-in",
+        "microTopicId": "gs/geography/india-s-physiography",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Barren island is located in-",
+        "options": [
+          "Bay of Bengal",
+          "Arabian Sea.",
+          "Mediterranean Sea",
+          "China Sea"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-3e99933617c4f0b5",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_be6af4981859645123693b8024ed3261032d2c7081db5b34e85761eac94eaa47-match-list-i-with-list-ii-and-select-the-correct-answer",
+        "microTopicId": "gs/geography/places-in-india",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Match list –I with list – II and select the correct answer using the code given below. | List –I (Island) | List-II (Location) | | :--- | :--- | | A. Viyant Syodhar |\n1. Coast of Kathiawar | | B. Piram |\n2. Coast of Arabian Sea | | C. Dwarka |\n3. Gulf of Kutch | | D. Diu |\n4. Gulf of Cambay (Khambhat) |",
+        "options": [
+          "A-1, B-2, C-3, D-4",
+          "A-3, B-4, C-2, D-1",
+          "A-2, B-1, C-4, D-3",
+          "A-4, B-3, C-1, D-2"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-0f0a030f2c52ac8c",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_0f2bf8288f06c36b2f8dc381b562928b62bacb1a6686b472afcab58560134720-which-one-of-the-following-rivers-is-not-a-tributary-of",
+        "microTopicId": "gs/geography/rivers-and-drainage",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one of the following rivers is not a tributary of Yamuna?",
+        "options": [
+          "Betwa",
+          "Chambal",
+          "Ken",
+          "Ram Ganga"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-8c78b2531fa7cbc8",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_4470df003c8d8c2063ff818ca6e17d53fdac75629f79d81b3db791575ca36783-which-one-of-the-following-pairs-is-not-correctly-matched",
+        "microTopicId": "gs/geography/places-in-india",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following pairs is NOT correctly matched :",
+        "options": [
+          "Ahmedabad - Sabarmati",
+          "Lucknow - Gomti",
+          "Bhubaneswar - Mahanadi",
+          "Ujjain - Kshipra"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-2ee35c37169faf90",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_d5eb55cb8a0982f12a1f9427a52842a63838e2a9b409dc216df6748db1a74f16-the-predominant-soil-of-malwa-plateau-is",
+        "microTopicId": "gs/agriculture/soils",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "The predominant soil of Malwa Plateau is",
+        "options": [
+          "Black soil",
+          "Alluvial soil",
+          "Red soil",
+          "Laterite"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-e98f467300f1d60f",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_e9b255c18f0a040c2305d7ca0538eea0c1ad2baaf29f6838bfac1b665b9bdf6f-in-which-one-of-the-following-states-cinchona-trees-does",
+        "microTopicId": "gs/environment/forests-and-vegetation",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "In which one of the following states Cinchona trees does not grow?",
+        "options": [
+          "Assam",
+          "Kerala",
+          "Chhattisgarh",
+          "West Bengal"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-4bcb07fb0850c439",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_da12c1064807e17ebe2c92f0a93e60e0642b44fe036f83400792e1ed762c4f16-indira-gandhi-canal-receives-its-water-supply-from-1-beas-2",
+        "microTopicId": "gs/geography/rivers-and-drainage",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Indira Gandhi Canal receives its water supply from\n1. Beas\n2. Chenab\n3. Ravi\n4. Satluj\nSelect the correct answer from the code given below :",
+        "options": [
+          "1 and 2",
+          "2 and 3",
+          "1, 2 and 3",
+          "1, 3 and 4"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-10ee71e03f2312fb",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_597a9de2778c86a8bde38a2d7c6e42bfa83039de7b0b2ab3af7be72a0bd8af6e-the-lower-ganga-canal-is-taken-out-of-the-ganga-at",
+        "microTopicId": "gs/geography/rivers-and-drainage",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The Lower Ganga Canal is taken out of the Ganga at",
+        "options": [
+          "Haridwar",
+          "Narora",
+          "Bareilly",
+          "Kanpur"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-cacf3a5e3b591f85",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_bbf8936035c8f57add26db8532950f7edffba0cdcb65a7188a42123826bff4d8-match-list-i-and-list-ii-and-select-the-correct-answer-by",
+        "microTopicId": "gs/geography/rivers-and-drainage",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Match List-I and List-II and select the correct answer by using the codes given below: | List-I (Multipurpose Project) | List-II (Related river) | | :--- | :--- | | A. Rihand project |\n1. Ramganga | | B. Rani Laxmibai Dam Project |\n2. Bhagirathi | | C. Tehri Dam project |\n3. Son | | D. Ramganga Project |\n4. Betwa |",
+        "options": [
+          "A-3, B-2, C-1, D-4",
+          "A-1, B-2, C-3, D-4",
+          "A-3, B-4, C-2, D-1",
+          "A-4, B-3, C-2, D-1"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-b2f01996c11d26ed",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_57fb3ad49a6b8c4e8418a72b6addbe529b4e98bceaf35207337b4b1c2a66f7f3-largest-producer-of-coffee-in-india-is",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Largest producer of coffee in India is –",
+        "options": [
+          "Kerala",
+          "Karnataka",
+          "Tamil Nadu",
+          "Andhra Pradesh"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-a140a1856fea1b14",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_b87227c2b9393f381a11df9759eb963162cc2e33c765317a8121afa6ad16c69b-talcher-is-a-famous-coal-region-located-in",
+        "microTopicId": "gs/geography/minerals-and-energy-resources",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Talcher is a famous coal region, located in :",
+        "options": [
+          "Andhra Pradesh",
+          "Chhattisgarh",
+          "Jharkhand",
+          "Odisha"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-a6be81c68f17048e",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_61bf14e19d373b7ab3753a1f0b6eb8f4d93d42a410f16b08a0ddde5a95ecfac4-which-one-among-the-following-is-not-correctly-matched",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one among the following is not correctly matched?",
+        "options": [
+          "Aonla - Fertilizer",
+          "Nepanagar - Paper",
+          "Sindri - Copper",
+          "Narora - Atomic power"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-87affdb1eaddf2ee",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_e5317a980c3cc4174c07982b11467db522df5ce1894cf87195d8ac7f4d0c779e-match-list-i-major-harbours-with-list-ii-states-and-select",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Match List-I (major harbours) with List-II (States) and select the correct answer using the codes given below : | List- I | List- II | |---|---| | A. Kandla |\n1. Maharashtra | | B. Nhava Sheva |\n2. Odisha | | C. Paradip |\n3. Tamil Nadu | | D. Tuticorin |\n4. Gujarat |",
+        "options": [
+          "A-4, B-3, C-2, D-1",
+          "A-2, B-1, C-4, D-3",
+          "A-4, B-1, C-2, D-3",
+          "A-2, B-3, C-4, D-1"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-82a54d7fce24f789",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_43d62bfde6732065e1fec32320219f000833e77aa457163c743fc12a8b7a1cba-the-twelfth-major-port-of-india-handling-coal-is-being",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "The twelfth major port of India handling coal is being developed near –",
+        "options": [
+          "Chennai",
+          "Paradip",
+          "Kakinada",
+          "Vishakhapatnam"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-8dc113a472e8c7e7",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_cd2c3d22d6fc265bd0369add454180c13ee8300dbe28a74f98a2959a4ea9dbe1-the-planets-between-earth-and-sun-are",
+        "microTopicId": "gs/geography/universe-and-solar-system",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The Planets between Earth and Sun are –",
+        "options": [
+          "Mars and Mercury",
+          "Mars and Venus",
+          "Mercury and Venus",
+          "Jupiter and Saturn"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-04071ae8555a73de",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_45fcf2b85386eae7a352fa2f05dae1bf68ee370380b5a9dcc86a9e4e573b19d1-which-of-the-following-is-correctly-matched",
+        "microTopicId": "gs/geography/climatic-and-natural-regions",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following is correctly matched",
+        "options": [
+          "Campos - Northern Brazil",
+          "Llanos - Venezuela",
+          "Pampas - Chile",
+          "Selvas - Southern Brazil"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-6240c922dceadb51",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_826e55b26558458e2a068118cbde19ce41d4ff5e794b96e153e95b91b6de5284-which-of-the-following-pair-is-correctly-matched",
+        "microTopicId": "gs/geography/places-in-the-world",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following pair is correctly matched?",
+        "options": [
+          "Cyprus - Baghdad",
+          "Lebanon - Beirut",
+          "Turkey - Ashgabat",
+          "Ukraine - Akmola"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-44bd38f96d5c051f",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_741ad77bb43611956c53a58ed768545b7cebd73cfac085a6b4b45282f5f0f76d-which-city-of-turkey-is-known-as-the-gateway-to-the-west",
+        "microTopicId": "gs/geography/places-in-the-world",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which city of Turkey is known as the `Gateway to the West'?",
+        "options": [
+          "Adana",
+          "Ankara",
+          "Istanbul",
+          "Izmir"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-1be9516968d5ea37",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_5bec1423ec20956e303f761ee61eeb3f36928a4da48b3113947d9f8334a0ea04-which-of-the-following-river-of-africa-crosses-tropic-of",
+        "microTopicId": "gs/geography/rivers-and-drainage",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following river of Africa crosses tropic of Capricorn twice?",
+        "options": [
+          "Zambezi",
+          "Limpopo",
+          "Congo",
+          "Niger"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-fb4daebeb309cd1c",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_f0789f3e2cdba0094e5e022bc438b442416bf80dc1d10059db2eac0179b05ce0-which-of-the-following-is-the-largest-navigation-canal-in",
+        "microTopicId": "gs/geography/world-water-bodies",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following is the largest navigation canal in the world?",
+        "options": [
+          "Kiel Canal",
+          "Panama Canal",
+          "Soo Canal",
+          "Suez Canal"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-bd9bccb49e2d2400",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_e439a7270e48aca4afadb8faebad80f77778d60f8211cf8fd4ae09c4f7adc594-the-main-factor-which-determines-the-climate-of-any-area-is",
+        "microTopicId": "gs/geography/weather-and-climatology",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The main factor which determines the climate of any area is",
+        "options": [
+          "Altitude",
+          "Latitude",
+          "Types of vegetation",
+          "Proximity to the sea"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-310421440314ee99",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_569d89e4fa7ea40baaea3ed1fd1a5a39274a1a6bf8bcefbfdb14f91a4093a122-about-one-third-of-the-worlds-production-of-natural-rubber",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "About one-third of the world's production of natural rubber comes from",
+        "options": [
+          "India",
+          "Indonesia",
+          "Malaysia",
+          "Thailand"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-ae90294368a7560f",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_85d0f9a04847c41a98ef61ddb6ad70c15c3218e0bb835c6d19f0868044041789-match-list-i-with-list-ii-and-select-the-correct-answer",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Match List-I with List-II and select the correct answer using the codes given below the lists— | List-I (Crop) | List-II (Production zone) | | :--- | :--- | | (A) Coffee |\n1. Yangzi Jiang basin | | (B) Rice |\n2. Sao Paulo | | (C) Wheat |\n3. Candy basin | | (D) Tea |\n4. Huang He basin |",
+        "options": [
+          "A-2, B-3, C-1, D-4",
+          "A-2, B-1, C-4, D-3",
+          "A-4, B-2, C-1, D-3",
+          "A-3, B-1, C-4, D-2"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-b600b2a51d221832",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_d61572999f5a03e4ef03381113fe98b668e0c8b911959b6d88a0f1578ecc4140-the-leading-producer-of-tin-in-the-world-is",
+        "microTopicId": "gs/geography/minerals-and-energy-resources",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The leading producer of Tin in the world is –",
+        "options": [
+          "Bolivia",
+          "Brazil",
+          "Indonesia",
+          "Malasia"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-516c836fd938471c",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_249f996db5664972d3474bc9bcbc8602044e35d48600611a2990015dbabffe10-the-largest-petroleum-producer-in-the-world-is",
+        "microTopicId": "gs/geography/minerals-and-energy-resources",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "The largest petroleum producer in the world is –",
+        "options": [
+          "Kuwait",
+          "Iran",
+          "Saudi Arabia",
+          "Russia"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-43562b5e40abc30f",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_f98a63885ac1cb9aec2a043959423c6f4e9d160e7046f6f62ce4240700fda742-the-leading-producer-of-uranium-in-the-world-is",
+        "microTopicId": "gs/geography/minerals-and-energy-resources",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The leading producer of Uranium in the world is –",
+        "options": [
+          "Australia",
+          "Canada",
+          "Kazakhstan",
+          "India"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-6c24eb4189f3a462",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_366ec0bb65607043b9e47fc0553f6f30d352ca38bc05dd8daee8bf9162dbcd7c-match-the-list-i-with-list-ii-and-select-the-correct-answer",
+        "microTopicId": "gs/geography/minerals-and-energy-resources",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Match the List-I with List-II and select the correct answer using the code given below the lists: | List-I (Minerals) | List-II (Producing Region) | | :--- | :--- | | A. Coal |\n1. Highveld | | B. Gold |\n2. Karaganda Basin | | C. Iron Ore |\n3. San Joaquin Valley | | D. Mineral Oil |\n4. Krivoi Rog |",
+        "options": [
+          "A-2, B-3, C-1, D-4",
+          "A-2, B-1, C-4, D-3",
+          "A-3, B-2, C-4, D-1",
+          "A-4, B-1, C-2, D-3"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-326a957ec4385d91",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_e13a11893658611235c22a431293e095ca4daa9c070088d8b9c90f2001a6adff-which-one-of-the-following-is-not-correctly-matched",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one of the following is not correctly matched?",
+        "options": [
+          "Osaka - Textile Industry",
+          "Yokohama - Shipbuilding",
+          "Pittsburgh - Iron and Steel",
+          "Houston - Automobile"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-4589fa0c6c5313e7",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_ef1e3f8a82a005ad6937b1a88ff1c34e0da55602804228bfc8cee324c96177d5-port-diamond-is-located-in",
+        "microTopicId": "gs/geography/places-in-india",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Port diamond is located in –",
+        "options": [
+          "Australia",
+          "Sri Lanka",
+          "South Africa",
+          "Zaira"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-dbfd253c73fb018b",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_990d24d5f268d211efe4c18fa0e68a3706c4c3e57e9b4026cd79830c98da58ed-indus-valley-civilization-was-non-aryan-because",
+        "microTopicId": "gs/ancient-history/indus-valley-civilisation",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Indus Valley civilization was Non-Aryan because -",
+        "options": [
+          "It was an Urban Civilization",
+          "It has its own script",
+          "It has an agricultural economy",
+          "It extended up to the Narmada valley"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-2f9ff35b703b04d5",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_2356335d4994cbc160b295e5177057b57d5337f6a43b56e04ec636e2586777d4-which-of-the-following-sites-of-harappan-culture-are",
+        "microTopicId": "gs/ancient-history/indus-valley-civilisation",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following sites of Harappan culture are located in Sindh?\n1. Harappa\n2. Mohenjodaro\n3. Chanhudaro\n4. Surkotada Indicate the correct answer from the code given below:",
+        "options": [
+          "1 and 2",
+          "2 and 3",
+          "2, 3, and 4",
+          "1, 2, 3 and 4"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-1550c7f386812438",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_171ba5b2b3f0523d596e6e66b1092fdd12ae89501364e9218cb5aa5702fb56dc-the-number-of-puranas-is",
+        "microTopicId": "gs/ancient-history/vedic-age",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The number of Puranas is–",
+        "options": [
+          "16",
+          "18",
+          "19",
+          "21"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-7c17c9194144eff1",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_77c50397d6c5f12b1e84958347f776e13611167b829731333bc74a767ad8b234-who-was-alara-kalama",
+        "microTopicId": "gs/ancient-history/buddhist-teachings",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Who was Alara Kalama?",
+        "options": [
+          "A disciple of Buddha.",
+          "A distinguished Buddhist monk.",
+          "A king of Buddha’s time.",
+          "A teacher of Buddha."
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-9c1709f1aabc3393",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_335f1a2bac0a9bdf69f1dd2471b4946bd5af932fc39f506df42001d0dc11c7e7-which-of-the-following-statements-is-are-correct-about-lord",
+        "microTopicId": "gs/ancient-history/buddhist-teachings",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following statements is/are correct about Lord Buddha?\n1. He was born in Kapilavastu.\n2. He attained enlightenment at Bodh Gaya.\n3. He discarded the Vedic religion.\n4. He preached noble truths.",
+        "options": [
+          "1 and 2",
+          "1 and 3",
+          "1, 2 and 3",
+          "1, 2, 3 and 4"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-899e8e8d67c547d2",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_1b00a91e7bfccc68bc0cfca50e1c861b7165398b107f27848e1537c96b17757c-the-earliest-extant-coins-of-india-were-of",
+        "microTopicId": "gs/ancient-history/trade-economy-and-society",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "The earliest extant coins of India were of –",
+        "options": [
+          "Copper",
+          "Gold",
+          "Lead",
+          "Silver"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-bdf260cb805229f7",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_4408a38e97bfe400b8212bb7fa4c499d10cc7d8a4692e3510984e5c8d5804a88-rulers-of-which-of-the-following-dynasties-had-diplomatic",
+        "microTopicId": "gs/ancient-history/mauryas-and-ashoka",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Rulers of which of the following dynasties had diplomatic relations with distant countries like Syria and Egypt?",
+        "options": [
+          "Chola",
+          "Gupta",
+          "Maurya",
+          "Pallavas"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-fc6ffee445d2ec14",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_371998bd56ef0657b9e10902e5bda71bda5f0a4806cf7a10f26a9d315ada8ce9-matangesvara-temple-at-khajuraho-is-dedicated-to",
+        "microTopicId": "gs/art-culture/temple-architecture",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Matangesvara Temple at Khajuraho is dedicated to",
+        "options": [
+          "Vishnu",
+          "Shiva",
+          "Surya",
+          "Parvati"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-079966ef6d0189c9",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_e06fc91d82f3cf5ea7177f616539e8684695fbf60b0f2f3418d0c455a1a44d07-ellora-caves-were-built-by",
+        "microTopicId": "gs/ancient-history/guptas",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Ellora caves were built by –",
+        "options": [
+          "Pallavas",
+          "Cholas",
+          "Rashtrakutas",
+          "Palas"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-8699b9e52d4768c0",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_f4975302abf7ae6acdf47d0ffa0fe5239e7de46c31415d94db1f381a8e1cfc08-dilwara-jain-temple-is-situated-at",
+        "microTopicId": "gs/art-culture/temple-architecture",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Dilwara Jain temple is situated at –",
+        "options": [
+          "Palitana",
+          "Mount Abu",
+          "Sonagiri",
+          "Girnar"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-386df5c31c7e5733",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_0faf59125dd57d9e165ad0d1008d40d74a4f5cc97a9b8e087f555e8f119dbd0f-the-contemporary-ruler-of-kalhana-the-author-of",
+        "microTopicId": "gs/ancient-history/inscriptions-and-literary-sources",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "The contemporary ruler of Kalhana, the author of Rajatarangini was –",
+        "options": [
+          "Jai Singh",
+          "Harsha",
+          "Govindchandra",
+          "Jayachandra"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-a3c30e02e292b96b",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_440441f9ebfaef2775c3a18ac2e5286209c273172e27948f08beaf682890241e-the-most-ancient-musical-instrument-in-given-options-is",
+        "microTopicId": "gs/art-culture/music",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The most ancient musical instrument in given options is–",
+        "options": [
+          "Sitar",
+          "Veena",
+          "Sarod",
+          "Tabla"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-bfc3615f34c4e2a7",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_51686cb4cce2f5a0d27c147600fc3563cf40304ac762f36d32061ee3c3e4e294-the-greatest-pratihara-king-was",
+        "microTopicId": "gs/medieval-history/rajputs-and-regional-kingdoms",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The greatest Pratihara King was –",
+        "options": [
+          "Dharampala",
+          "Harsha",
+          "Mihir Bhoj",
+          "Mahendrapala"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-cf4a29313e59193b",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_9792ab1aa4152d5adad5759340b64a80ccb3829aa68c23e945fe4362bc94279e-in-whose-reign-mongols-were-seen-on-the-bank-of-indus-river",
+        "microTopicId": "gs/medieval-history/delhi-sultanate",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "In whose reign Mongols were seen on the bank of Indus river for the first time?",
+        "options": [
+          "Balban",
+          "Iltutmish",
+          "Qutbuddin Aybak",
+          "Raziyya"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-d6b5dfb45111daf6",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_bc2a3c94be8414f06fa03ae6c1325d127bd393029b52b7ae97d358fbf7b0fe7c-who-of-the-following-muslim-rulers-enforced-a-strict-price",
+        "microTopicId": "gs/medieval-history/delhi-sultanate",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Who of the following Muslim rulers enforced a strict price control system during his time?",
+        "options": [
+          "Alauddin Khalji",
+          "Iltutmish",
+          "Muhammad Tughluq",
+          "Sher Shah Suri"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-651543da5cc782b2",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_410788e0245a8b15fa0d0baabbeeed69e0e0097021492cb4521abaf0fb4537b5-the-following-persons-ruled-in-india-at-different-periods",
+        "microTopicId": "gs/medieval-history/delhi-sultanate",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The following persons ruled in India at different periods of time. Select the correct chronological order of their rule from the coding scheme given at the end:\n1. Sher Shah\n2. Akbar\n3. Alauddin Khalji\n4. Raziyya Sultan",
+        "options": [
+          "4, 1, 3, 2",
+          "1, 2, 3, 4",
+          "4, 3, 1, 2",
+          "3, 4, 1, 2"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-fb84865a4eb958d0",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_5089cb1d1e578c29b16281d978c99ed41613f4acaa2cb6ff592e9812003b4ec3-dargah-of-shaikh-nizamuddin-auliya-is-situated-in",
+        "microTopicId": "gs/medieval-history/bhakti-and-sufi",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Dargah of Shaikh Nizamuddin Auliya is situated in-",
+        "options": [
+          "Agra",
+          "Ajmer",
+          "Delhi",
+          "Fatehpur"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-fdfc433d652ef6a4",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_44fa63a7a093389a7b1f34aa3ffa8a96c255dc90e1b3f999f28ff26d0bde83b6-who-among-the-following-deserves-the-credit-for-the",
+        "microTopicId": "gs/art-culture/indo-islamic-and-later-architecture",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Who among the following deserves the credit for the construction of ‘Lal Qila’?",
+        "options": [
+          "Sikandar Lodi",
+          "Akbar",
+          "Jahangir",
+          "Shah Jahan"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-51c2efa5ad91b13d",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_ebefe5e7ef27c5ff905e3b71ab0bd81d41e3538c791e4cce568c956ab38a11e7-which-of-the-following-statements-are-correct-1-ahmad-shah",
+        "microTopicId": "gs/medieval-history/mughals",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following statements are correct?\n1. Ahmad Shah Abdali fought the third battle of Panipat.\n2. Babur established the Delhi Sultanate.\n3. Shah Jahan fought the war of succession.\n4. Jahangir was a lover of beauty and nature.",
+        "options": [
+          "1, 2 and 3 are correct",
+          "1 and 3 are correct",
+          "1 and 4 are correct",
+          "1, 2, 3 and 4 are correct"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-63bf4c6616ba82f0",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_7fe3a8d08214e5578fd6ca24507ea0096313143e59e29552ea815a9cbac828ba-which-of-the-following-mughal-emperors-granted-duty-free",
+        "microTopicId": "gs/medieval-history/mughals",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following Mughal Emperors granted duty-free trading facilities to the English in Bengal?",
+        "options": [
+          "Akbar",
+          "Jahangir",
+          "Bahadur Shah",
+          "Farrukh Siyar"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-08882193e31fe5fc",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_3faae73dd488856297613b14d2ca11d14ad65499edacda3cb625a2007b0ddf72-the-first-factory-of-the-east-india-company-was-established",
+        "microTopicId": "gs/modern-history/advent-of-europeans",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "The first factory of the East India Company was established at –",
+        "options": [
+          "Pune",
+          "Goa",
+          "Pondicherry",
+          "Surat"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-9f362cb1b3bd4e45",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_1603959fb89ae3dc0f38c1170be593c11af87ddf5138d5499aeef44a10964666-who-granted-the-diwani-of-bengal-to-the-east-india-company",
+        "microTopicId": "gs/modern-history/expansion-of-british-rule",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Who granted the Diwani of Bengal to the East India Company in 1765?",
+        "options": [
+          "Nawab of Bengal",
+          "Mughal Emperor",
+          "British Monarch",
+          "The Afghan King"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-6b4658ed7bd90751",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_a8c9cafc3af841ddd044bfbfec25fd85557f595c366fac0d9a4942809101e2a6-which-one-of-the-following-statements-is-not-true",
+        "microTopicId": "gs/modern-history/education-press-and-administration",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following statements is not true?",
+        "options": [
+          "The foundation of the system of civil administration, was firmly laid down by Warren Hastings on which the superstructure was raised by Cornwallis.",
+          "Clive was responsible for reforming the East India Company’s Civil and Military Services.",
+          "Lord William Bentinck was one of the greatest British rulers as he consolidated the British Empire in India",
+          "Lord Dalhousie added rich semitones to the British Empire on the basis of the Doctrine of Lapse."
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-fe10a01c1d7d1edb",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_a47a342e977316046a96be4215edc74f45844dd63180ca94599f3f4cb480aac7-who-among-the-following-was-prosecuted-for-impeachment-by",
+        "microTopicId": "gs/modern-history/education-press-and-administration",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Who among the following was prosecuted for impeachment by the British Parliament?",
+        "options": [
+          "Sir John Shore",
+          "Lord Clive",
+          "Warren Hastings",
+          "Lord Bentinck"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-aed3dbd89e1d4e2a",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_d03dac7efd864055b3b84baa8ec24619e97a0d26bab1f3836ac002954a19c0b3-who-of-the-following-was-the-fi-rst-viceroy-of-india",
+        "microTopicId": "gs/modern-history/education-press-and-administration",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Who of the following was the fi rst Viceroy of India?",
+        "options": [
+          "Lord Clive",
+          "Lord Cornwallis",
+          "Lord Canning",
+          "Lord Ripon"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-505738f42ba842a6",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_479ff254b4df58599c7d9b002d7dbc9e31d03af70b4f748ab38ea5b7e6793dca-the-editor-of-the-hindoo-patriot-who-strongly-supported-the",
+        "microTopicId": "gs/modern-history/education-press-and-administration",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The editor of the ‘Hindoo Patriot’ who strongly supported the Indigo Movement was :",
+        "options": [
+          "Hem Chandrakar",
+          "Harish Chandra Mukherjee",
+          "Dinbandhu Mitra",
+          "Digambar Biswas"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-ece1fd27e9a7bc2e",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_52688ac3cc297e1a1998420cdd63ce0c54a77fba0b75280e007fc2d453988409-on-which-occasion-was-jana-gana-mana-first-sung",
+        "microTopicId": "gs/modern-history/moderates-and-early-congress",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "On which occasion was ‘Jana-Gana Mana,’ first sung?",
+        "options": [
+          "1896 Session of INC",
+          "1905 Session of INC",
+          "1911 Session of INC",
+          "1919 Session of INC"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-68fc6e691ffd3a8e",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_6c1cf5d87bc7780fac1729909f598517aba69ea2c6049421b676760a74114afd-lahore-conspiracy-case-resulted-in-the-hanging-of-1-ram",
+        "microTopicId": "gs/modern-history/revolutionary-movement",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Lahore conspiracy case resulted in the hanging of\n1. Ram Prasad Bismil\n2. Roshan Singh\n3. Bhagat Singh\n4. Sukhdev\n5. Rajguru\nSelect the correct answer from the codes given below : Code :",
+        "options": [
+          "1, 2",
+          "1, 2, 4",
+          "2, 3, 4",
+          "3, 4, 5"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-3537dbbfe3b96d24",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_488af8175efac4a56ce553b573902f417a29fb2d3419d71718e663a930fb546c-given-below-is-a-list-of-some-cases-select-their-correct",
+        "microTopicId": "gs/modern-history/revolutionary-movement",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Given below is a list of some cases. Select their correct chronological order by using the codes given at the end:\n1. Lahore case\n2. Kakori case\n3. Meerut case\n4. Kanpur case Code :",
+        "options": [
+          "1, 3, 2 and 4",
+          "2, 4, 3 and 1",
+          "1, 4, 2 and 3",
+          "1, 4, 3 and 2"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-a59845224e19c667",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_24e7e117d895f34bd913e74c09722d95fb960e8f0f4dde98c43ee175aed1727b-which-one-of-the-following-is-not-correct-about-the",
+        "microTopicId": "gs/modern-history/moderates-and-early-congress",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which one of the following is not correct about the Congress Session of Lucknow, 1916?",
+        "options": [
+          "Ambika Charan Majumdar was not the President of this session.",
+          "In this session, the reunion between the liberals and the extremists was established.",
+          "Mahatma Gandhi was apprised of the problems of the peasants of Champaran for the fi rst time.",
+          "None of the above"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-6886b52a8a6c42fd",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_b08fe6b7187ba4aec74aea913516e142cd22dc147e2adaaa606461cb373f5a48-in-which-of-the-following-movements-sardar-patel-played-an",
+        "microTopicId": "gs/modern-history/tribal-and-peasant-movements",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "In which of the following movements Sardar Patel played an important role?",
+        "options": [
+          "Bijolia Movement",
+          "Dandi March",
+          "Strike of textile mill workers in Ahmedabad",
+          "Bardoli Satyagrah"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-bb21737a173dd85f",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_a3daeebe839e382b46f7e381249108fabd579118ccd72b135edf5cda2ac70322-which-of-the-following-indian-leaders-did-not-support-the",
+        "microTopicId": "gs/modern-history/gandhi-s-early-satyagrahas-and-non-cooperation",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following Indian leaders did not support the Khilafat Movement?",
+        "options": [
+          "Jawahar Lal Nehru",
+          "Madan Mohan Malviya",
+          "Mohammad Ali",
+          "Swami Shraddhanand"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-634bc50db2815760",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_35e6f8a16c471c3d3f255f54d624993acdb38f05d852e68b0e90fec42c3a3a25-the-civil-disobedience-movement-started-with",
+        "microTopicId": "gs/modern-history/simon-commission-to-civil-disobedience",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The Civil Disobedience Movement started with :",
+        "options": [
+          "Declaration of Home Rule",
+          "Partition of Bengal",
+          "Dandi March",
+          "Declaration of Poorna Swaraj by the Congress"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-83bf5003c8006189",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_0eef09d784db7cf73499aead36d116c005c7acf72263ded6da7935220a76f294-the-fi-rst-president-of-the-all-india-anti-untouchability",
+        "microTopicId": "gs/modern-history/social-and-religious-reform",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The fi rst President of the All India Anti-Untouchability League formed in 1932, was :",
+        "options": [
+          "B.R. Ambedkar",
+          "Amrit Lal Thakkar",
+          "G. D. Birla",
+          "M.K. Gandhi"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-8030dcc45d3b0040",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_0ce88ce5276de5df75fd6b61f46516b4f1cc2cef5d656a6ed9c06e1f68655704-the-remark-nehru-is-a-patriot-while-jinnah-is-a-politician",
+        "microTopicId": "gs/modern-history/quit-india-and-independence",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The remark ‘Nehru is a patriot, while Jinnah is a politician’ was made by:",
+        "options": [
+          "M.K Gandhi",
+          "Maulana Azad",
+          "Sir Mohammad Iqbal",
+          "Khan Abdul Gaffar Khan"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-1e90de0e7ebd2b83",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_4a1a286578524c73bb8183959754a2aa061c0919305a401006bad5beb3f99fae-the-pakistan-resolution-was-adopted-by-the-muslim-league-in",
+        "microTopicId": "gs/modern-history/quit-india-and-independence",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The Pakistan Resolution was adopted by the Muslim League in :",
+        "options": [
+          "February, 1922",
+          "December, 1928",
+          "March, 1940",
+          "September, 1944"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-7019993816cbc2f7",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_bff22f819e3d547c770ca3cc96bcec5f23e37fcc9e82d37bd6be67d15c01746a-who-among-the-following-had-headed-the-group-of-advocates",
+        "microTopicId": "gs/modern-history/quit-india-and-independence",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Who among the following had headed the group of advocates to argue the case on behalf of The Indian National Army in 1945 in the Red Fort trials?",
+        "options": [
+          "Bhulabhai Desai",
+          "Kailash Nath Katju",
+          "Sir Tej Bahadur Sapru",
+          "Jawaharlal Nehru"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-dbb651d6076cdc2f",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_5ed2828934376a68cdfbd036acbc8449f65ce3560d081889269a131842061bc9-the-famous-i-n-a-trials-took-place-in-the-red-fort-delhi-in",
+        "microTopicId": "gs/modern-history/quit-india-and-independence",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "The famous I.N.A. trials took place in the Red Fort, Delhi in –",
+        "options": [
+          "1945",
+          "1946",
+          "1944",
+          "1947"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-456b699fccddf5a3",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_d09f64d8c71cd867004ba379bbe80e13c3b9684a517fd8e13da8787639a784da-the-first-president-of-the-sovereign-constituent-assembly",
+        "microTopicId": "gs/polity/making-of-the-constitution-and-preamble",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The first President of the Sovereign Constituent Assembly for the Dominion of India was –",
+        "options": [
+          "C. Rajagopalachari",
+          "Maulana Abul Kalam Azad",
+          "Rajendra Prasad",
+          "Sachchidananda Sinha"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-278d05ef8dc40f2c",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_6f73a726150aeddd3387e1c7bf8003ecdadb54c240718c76ed67bd295923c572-indian-nationalism-was-the-child-of-the-british-rule-who",
+        "microTopicId": "gs/modern-history/british-economic-policy-and-land-revenue",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "“Indian Nationalism was the child of the British Rule.” Who made this statement?",
+        "options": [
+          "Bipin Chandra",
+          "R. Coupland",
+          "R.C. Majumdar",
+          "P.E. Roberts"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-a3d9e9ca9f30396a",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_885f332eef2b12266e08c3ced8408194c289e73d4b1ad27a1e214726e258e151-which-of-the-following-acts-transferred-the-government-of",
+        "microTopicId": "gs/modern-history/constitutional-development",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following Acts transferred the Government of India from East India Company to the Crown?",
+        "options": [
+          "Charter Act, 1833",
+          "Charter Act, 1853",
+          "The Government of India Act, 1858",
+          "Indian Councils Act, 1861"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-fe6f32bb4a6dd732",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_d65194786b5c081b4fa9242154347f7bfe63a4201a43ee92b001ed9ed1d06213-which-of-the-following-report-was-the-baseline-of-the",
+        "microTopicId": "gs/modern-history/government-of-india-act-1935",
+        "tag_method": "rule",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following report was the baseline of the Government of India Act, 1935?",
+        "options": [
+          "The Cabinet Mission",
+          "The Cripps Mission",
+          "The Rowlatt Commission",
+          "The Simon Commission"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-e86dd98e9dcb5a1d",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_e40e0ce486d7771e13612fcab2528c201fc6241879f94480602027464b5a8e6d-arrange-the-following-events-in-the-chronological-order-and",
+        "microTopicId": "gs/modern-history/champaran-satyagraha",
+        "tag_method": "rule",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Arrange the following events in the chronological order and select the correct answer from the codes given below:\n1. Non-cooperation Movement\n2. Jalianwala Bagh Massacre\n3. Gandhi’s Champaran Movement\n4. Civil Disobedience Movement",
+        "options": [
+          "1, 2, 3, 4",
+          "3, 4, 1, 2",
+          "3, 2, 1, 4",
+          "1, 2, 4, 3"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-0d79af16d4b1cbb0",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_3dd5354fcacedbc6eea58fd43677194de880d56e573df677834047dd7babc8de-arrange-the-following-events-in-their-chronological-order",
+        "microTopicId": "gs/modern-history/swadeshi-and-the-partition-of-bengal",
+        "tag_method": "rule",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Arrange the following events in their chronological order and select the correct answer by using the codes given at the end:\n1. Decision for partition of Bengal.\n2. Acceptance of Swaraj as the goal of Congress.\n3. Formal declaration of Swadeshi Movement.\n4. Surat Split.",
+        "options": [
+          "1, 3, 4 and 2",
+          "1, 3, 2 and 4",
+          "1, 2, 3 and 4",
+          "1, 2, 4 and 3"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-448a479751847458",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_3077981e182fd226fd0c75394e06aa12d9171c00184e1cb66ab83d93bfc1a73a-who-among-the-following-pakistani-nationals-was-awarded-the",
+        "microTopicId": "gs/misc/awards",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Who among the following Pakistani nationals was awarded the “Bharat Ratna” by the Indian Government?",
+        "options": [
+          "Khan Abdul Ghaffar Khan",
+          "Liaqat Ali Khan",
+          "M.A. Jinnah",
+          "Muhammad Iqbal"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-a568ee0a1f4fbe6e",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_48700f522581483ed3a099435e7364739be1dc0c71dd7203863e89310d8ff4d0-match-list-i-with-list-ii-by-using-code-given-below-list-i",
+        "microTopicId": "gs/polity/making-of-the-constitution-and-preamble",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Match List-I with List-II by using code given below- | List-I (Constitutional Provisions) | List-II (Sources) | |---|---| | A. Rule of Law |\n1. Australia | | B. Procedure established by Law |\n2. England | | C. Reserving of bill by Governor for President’s consideration |\n3. Japan | | D. Concurrent List |\n4. Canada |",
+        "options": [
+          "A-1, B-2, C-3, D-4",
+          "A-2, B-1, C-4, D-3",
+          "A-3, B-2, C-1, D-4",
+          "A-2, B-3, C-4, D-1"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-6617969229968639",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_4092f95e6e432cff7d79161cc7c1eb1b4d6aa6c55fe9bc7ecda09e0751a4619b-who-said-india-is-a-quasi-federal-state",
+        "microTopicId": "gs/polity/centre-state-relations",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Who said : “India is a quasi-federal state”?",
+        "options": [
+          "Harold Laski",
+          "Ivor Jennings",
+          "Lord Bryce",
+          "K.C. Wheare"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-115bebdfbb31e6bd",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_c6d14cf3de96f160d8a29f27ed0d0ca9e918882ac5d9f50dfd7e16b4e36edff3-which-one-of-the-following-rights-was-described-by-dr-b-r",
+        "microTopicId": "gs/polity/writs",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one of the following rights was described by Dr. B.R. Ambedkar as the ‘Heart and Soul of the Constitution’?",
+        "options": [
+          "Right to Freedom of Religion",
+          "Right to Property",
+          "Right to Equality",
+          "Right to Constitutional Remedies"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-8ec2418e5ed1afe8",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_ea681284a3e3d4daf83051fecfeb90f1651747da8cedefc62a9e0efaaadbc9ed-which-one-of-the-following-rights-is-available-to-all",
+        "microTopicId": "gs/polity/fundamental-rights-and-duties",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which one of the following rights is available to all persons under the Indian Constitution?",
+        "options": [
+          "Right to Equal Protection of the Law.",
+          "Right Against Discrimination.",
+          "Right to Freedom of speech and expression.",
+          "Cultural and Educational Rights."
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-3baeb899550a57ab",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_bbf51ce587d933df77d5e15ee1f12a5a2fc6f5fac7e68b7870efb8eacd968685-the-fundamental-duties-are-mentioned-in-which-of-the",
+        "microTopicId": "gs/polity/fundamental-duties",
+        "tag_method": "rule",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The Fundamental Duties are mentioned in which of the following part of the Constitution of India?",
+        "options": [
+          "Part-III",
+          "Part IV",
+          "Part-IV A",
+          "Part VI"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-1435a87457e6df81",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_a8522e8092709f1b0e9b009d13b4ba6df7f16a6b40ce4f2011c22b726146d29c-given-below-are-two-statements-assertion-a-the-executive",
+        "microTopicId": "gs/polity/president",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Given below are two statements: Assertion (A) : The executive power of the Union is vested in the President of India. Reason (R) : The executive power is concerned with carrying on the business of the Government. In the context of the above, which one of the following is correct? Code :",
+        "options": [
+          "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+          "Both (A) and (R) are true, and (R) is not the correct explanation of (A).",
+          "(A) is true, but (R) is false.",
+          "(A) is false, but (R) is true."
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-dc680f59556b9826",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_f0488fedae6497df18e7cae38fc804321b7baf088c583c0607e080ccc3f7de5e-which-one-of-the-following-statements-is-correct",
+        "microTopicId": "gs/polity/bills",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which one of the following statements is correct?",
+        "options": [
+          "Money Bill is introduced in Rajya Sabha.",
+          "Money Bill is introduced in Lok Sabha.",
+          "It can be introduced in either of the Houses of the Parliament.",
+          "It cannot be introduced in Lok Sabha."
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-532a053b1ff6666a",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_9c8550d622e9b4da77a2f6678d147107914a4a526678a4e3610773634754ba16-the-supreme-court-s-collegium-comprises-the-chief-justice",
+        "microTopicId": "gs/polity/supreme-court-and-high-courts",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The Supreme Court’s Collegium comprises the Chief Justice of India and a few Senior Judges for recommending appointee to the Supreme Court. The number of such Senior Judges, who are part of this body, is",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-11eb930ee91da2fe",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_1a7e0216369a08cf0646422be304777465e4e5954cb8da4dfad28216fe72eabc-the-indian-constitution-provides-for-the-appointment-of-ad",
+        "microTopicId": "gs/polity/supreme-court-and-high-courts",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "The Indian Constitution provides for the appointment of “Ad hoc Judges” in–",
+        "options": [
+          "Supreme Court",
+          "High Courts",
+          "District and Session Courts",
+          "All the above"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-37920d47c0766213",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_28bfb4c6bd54d842db05fd44554625ef54c18092f1160534a25f261e0dd7c00a-under-which-article-of-the-constitution-of-india-supreme",
+        "microTopicId": "gs/polity/supreme-court-and-high-courts",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Under which Article of the Constitution of India Supreme Court safeguards the Fundamental Rights of the Indian citizens?",
+        "options": [
+          "74",
+          "56",
+          "16",
+          "32"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-479235cc2eb01dc2",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_90c3e98f7ef6350e5a0354b8e5dce1402049d85d2d9af558d1819efb2925bb07-who-has-the-right-to-seek-advisory-opinion-of-the-supreme",
+        "microTopicId": "gs/polity/supreme-court-and-high-courts",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Who has the right to seek advisory opinion of the Supreme Court on any question of law –",
+        "options": [
+          "Prime Minister",
+          "President",
+          "Any High Court",
+          "All of the above"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-1a4cc59ceb0b5e20",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_306953ca5b6ac8b34f563ca50a68b3260c8747c2c631bcd3c65584d9e97673b3-the-governor-of-a-state-1-is-appointed-by-the-president-2",
+        "microTopicId": "gs/polity/governor-and-state-executive",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "The Governor of a State\n1. Is appointed by the President.\n2. Holds office during the pleasure of the President.\n3. Is the head of the State’s Executive Power.\n4. Normally holds office for five years.\nSelect the correct answer from the codes given below: Code :",
+        "options": [
+          "1 and 2",
+          "1, 2 and 3",
+          "1, 2 and 4",
+          "All the four"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-f2113862fb966e75",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_3f32c23e645e9cf5acbbccf5b487e2daf906a499bbb59d498f8d7624b10897fa-during-national-emergency-the-term-of-the-house-of-people",
+        "microTopicId": "gs/polity/emergency",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "During National Emergency the term of the House of People –",
+        "options": [
+          "Cannot be extended.",
+          "Can be extended till the Emergency lasts.",
+          "Can be extended for one year only.",
+          "Can be extended till Emergency lasts but only by one year at a time."
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-083b1c33526b9292",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_ca7c15a8eb6456012a6e0b8a1e51d7ba8dab6a5c79a35bf04e690bd79fa93d5e-which-article-of-the-constitution-of-india-lays-down-the",
+        "microTopicId": "gs/polity/amendments",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which Article of the Constitution of India lays down the procedure for the amendment of the Constitution?",
+        "options": [
+          "348",
+          "358",
+          "368",
+          "378"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-4d6e0944c0760499",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_b4775dc93e0540fdbb622b85951254bf961b2b9bb534fe41e7f22582c81ac83e-the-chairman-of-a-municipality-in-u-p-is-elected-1-by-all",
+        "microTopicId": "gs/polity/urban-local-bodies",
+        "tag_method": "rule",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The chairman of a Municipality in U.P. is elected:\n1. by all the adults living in the respective municipal area.\n2. by all the voters included in the electoral list of the respective municipal area\n3. by the elected members of the municipality.\n4. from among the electors of wards of the respective municipal area.\nSelect the correct answer using the code given below: Code:",
+        "options": [
+          "1 only",
+          "2 only",
+          "2 and 4 only",
+          "3 and 4 only"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-2df6035ee24fab0c",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_b097cc3a478281571aef9dc13e08c246caeb8da0d051c3ba397d134018ba7b9c-which-one-of-the-following-pairs-is-not-correctly-matched",
+        "microTopicId": "gs/polity/panchayati-raj",
+        "tag_method": "rule",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following pairs is not correctly matched? | City/Town | Local Authority | | :--- | :--- | | (a) Lucknow | Cantonment Board | | (b) Kanpur | Nagar Nigam | | (c) Ghaziabad | Nagarpalika Parishad | | (d) Kakori | Nagar Panchayat |",
+        "options": [
+          "Lucknow - Cantonment Board",
+          "Kanpur - Nagar Nigam",
+          "Ghaziabad - Nagarpalika Parishad",
+          "Kakori - Nagar Panchayat"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-274550bd3149b2ce",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_b9dba4a0a3ebb994251a16ab9d22b6547e2243c10b09a3b5f0450d467034cc27-under-indian-constitution-provision-for-scheduled-tribes-in",
+        "microTopicId": "gs/polity/fundamental-rights-and-duties",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Under Indian Constitution, Provision for Scheduled Tribes in Lok Sabha has been made under –",
+        "options": [
+          "Article 330",
+          "Article 331",
+          "Article 332",
+          "Article 333"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-f194a0fc964d2985",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_4b528e780b84e65d47b145683971f326f653f34b52dc6f2578d24773c5e59375-the-unit-of-power-is",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The unit of power is –",
+        "options": [
+          "Hertz",
+          "Volts",
+          "Watt",
+          "Neutron"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-47fd2e9fab7d3660",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_a7eb7c5a8b16f11c1c8c962afebca703edd70ff186701c5f5326d5a4f9a6385b-which-instrument-is-used-to-measure-atmospheric-pressure",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which instrument is used to measure atmospheric pressure?",
+        "options": [
+          "Hydrometer",
+          "Barometer",
+          "Manometer",
+          "Hygrometer"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-abd87b7517cee7f3",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_020d3860b3d71ca27d4baee68dc5cc52b0defc2e6e720b40af6ab7478ccd6aaf-television-signals-cannot-be-received-beyond-a-certain",
+        "microTopicId": "gs/science-tech/communication-tech",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Television signals cannot be received beyond a certain distance because :",
+        "options": [
+          "Signals are weak",
+          "Antenna is weak",
+          "Air absorbs signals",
+          "The surface of the Earth is curved"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-c923408448b76412",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_3eba8af32dbe34189e7ce353f316c9e900c21884647dc0573104410d1515ebbe-which-one-of-the-following-is-not-correctly-matched",
+        "microTopicId": "gs/science-tech/nuclear-energy",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following is not correctly matched?",
+        "options": [
+          "Indira Gandhi Centre for Atomic Research – Kalpakkam",
+          "Atomic Minerals Directorate for Exploration and Research – Hyderabad",
+          "Harishchandra Research Institute – Chennai",
+          "Saha Institute of Nuclear Physics – Kolkata"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-9e4715d5963905af",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_35f50e28ea3964a717b9cc3382ee30a3df74af1b5d61fc4fd6fd892012cdc9c9-match-list-i-with-list-ii-and-select-the-correct-answer-by",
+        "microTopicId": "gs/science-tech/nuclear-energy",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Match List-I with List-II and select the correct answer by using the codes given below : | List-I (Atomic Power Station) | List-II (State of Situation) | |---|---| | A. Kalpakkam |\n1. Uttar Pradesh | | B. Narora |\n2. Gujarat | | C. Kakrapara |\n3. Tamil Nadu | | D. Trombay |\n4. Maharashtra |",
+        "options": [
+          "A-1, B-2, C-3, D-4",
+          "A-3, B-1, C-2, D-4",
+          "A-3, B-1, C-4, D-2",
+          "A-2, B-3, C-4, D-1"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-17a70c7bebafd9a3",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_dd9a1e10d69adf45ca68663a53af59c8e45377412d5cfe4f48716df3de69cecb-which-was-the-first-animal-to-travel-to-space",
+        "microTopicId": "gs/science-tech/other-space-missions",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which was the first animal to travel to space?",
+        "options": [
+          "A mouse",
+          "A dog",
+          "A cockroach",
+          "A mosquito"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-61474c3a1544e136",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_4f6201cafb30d9cb64fb4c002781cc8fa24c53b9acc6447fa25d6ff20a9fab4c-isro-s-master-control-facility-is-at-hasan-which-is-located",
+        "microTopicId": "gs/governance/government-bodies",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "ISRO’s Master Control Facility is at Hasan, which is located in:",
+        "options": [
+          "Andhra Pradesh",
+          "Gujarat",
+          "Orissa",
+          "Karnataka"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-d5c00efc617f2340",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_ea22ad5fc575bf96f3ff13de43948ac142bfbc00723525fc67b41838bc768718-the-project-director-of-chandrayaan-2-is",
+        "microTopicId": "gs/science-tech/india-s-space-programme",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "The Project Director of Chandrayaan-2 is :",
+        "options": [
+          "C. Rangarajan",
+          "A.P.J. Kalam",
+          "P. Chidambaram",
+          "Dr. M. Annadurai"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-44f8c365a9dd3196",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_7e17851ca9c9c1917e36981ab60a5671cc0ccd36980ea74e013b5f14ca7b6f2f-which-one-of-the-following-is-not-a-space-satellite",
+        "microTopicId": "gs/science-tech/india-s-space-programme",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which one of the following is not a space satellite?",
+        "options": [
+          "SLV-3",
+          "RS-D1",
+          "IRS-1D",
+          "INSAT-2D"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-36d8471ca7c5aef8",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_634af4d573cdc065b3915ed6ff537fc696a164fdfec5a39f5fe011a01c5c6471-the-name-of-the-new-research-station-being-set-up-in",
+        "microTopicId": "gs/geography/polar-regions",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The name of the new research station being set up in Antarctica by India is :",
+        "options": [
+          "Dakshin Gangotri",
+          "Bharti",
+          "Dakshinayan",
+          "Maitri"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-44d1786b3513eb7f",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_cc7396299834878ea447620154a61da4bc372c8e9e0d237fa47f5c9377d6e8c9-i-am-a-citizen-of-milky-way-the-above-statement-is",
+        "microTopicId": "gs/misc/people-in-the-news",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "“I am a citizen of milky way.” The above statement is attributed by –",
+        "options": [
+          "Archana Sharma",
+          "Kalpana Chawala",
+          "Satish Dhawan",
+          "Vikram Sarabhai"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-1d7322f285ee7c48",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_02ddb7f5cd7d57517a00240d13bb2aed0dbbe184e79ffd193f6e73b42a5a940e-the-first-heavy-water-plant-was-established-in",
+        "microTopicId": "gs/science-tech/nuclear-energy",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The first heavy water plant was established in –",
+        "options": [
+          "Bangalore",
+          "Bhopal",
+          "Nangal",
+          "Hyderabad"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-316c01e89224649e",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_c08da89372edf75a6af465c2ae8808f7376326b41d71dd85d873056a7b469c3d-the-laws-of-planetary-motion-were-enunciated-by",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The laws of planetary motion were enunciated by –",
+        "options": [
+          "Newton",
+          "Kepler",
+          "Galileo",
+          "Copernicus"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-da1e18e876ed72bc",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_11803ea4d99495f9acefdd6645ca614fa4999b9e63dcba9309fe03aa04c385bd-radioactivity-is-measured-by",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Radioactivity is measured by –",
+        "options": [
+          "Hydrometer",
+          "Geiger Counter",
+          "Seismometer",
+          "Ammeter"
+        ]
+      },
+      {
+        "id": "up-gic-2010-pyqp-3aa492d8dc69ef95",
+        "year": 2010,
+        "exam": "up-gic",
+        "paperUrl": "https://pyq-project.in/pyq/q_9f71ec0d01b9590191e754f1239396e974b7db629bfbaf2c7de7938e55e7d626-which-of-the-following-elements-are-included-in-stainless",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following elements are included in stainless steel?",
+        "options": [
+          "Chromium, Zinc, Carbon and Iron",
+          "Nickel, Iron, Zinc and Tin",
+          "Iron, Chromium, Manganese and Carbon",
+          "Iron, Zinc, Manganese and Tin"
+        ]
+      }
+    ],
+    "csat": []
+  }
+}

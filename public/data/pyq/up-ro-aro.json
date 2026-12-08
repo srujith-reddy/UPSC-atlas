@@ -1,0 +1,4206 @@
+{
+  "papers": {
+    "gs": [
+      {
+        "id": "up-ro-aro-2025-pyqp-ba3fc6a7d4e0b425",
+        "year": 2025,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_95964af56b3724571a2e6087261853d43959cffca5446a2cc0b75df1d80f1989-in-2025-how-many-individuals-were-honoured-with-the-padma",
+        "microTopicId": "gs/misc/awards",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "In 2025, how many individuals were honoured with the ‘Padma Vibhushan’ award?",
+        "options": [
+          "6",
+          "5",
+          "7",
+          "4"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2025-pyqp-8f4fa4031d7d2623",
+        "year": 2025,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_f1b380b33f5722cd6be2a92ad112d37c27c5d593f0cac0f80becf7955d919ac4-the-final-of-the-world-chess-championship-2024-was-played",
+        "microTopicId": "gs/misc/sports",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "The final of the World Chess Championship 2024 was played between:",
+        "options": [
+          "Ding Liren and D. Gukesh",
+          "Viswanathan Anand and D. Gukesh",
+          "Magnus Carlsen and Vladimir Kramnik",
+          "Ding Liren and Vladimir Kramnik"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2025-pyqp-bbfa8638ad716ade",
+        "year": 2025,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_045efbdb1a5b47f21080b094d7c525741f125d52dfce989b8297ea201970982c-which-city-will-host-the-2026-commonwealth-games",
+        "microTopicId": "gs/misc/sports",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which city will host the 2026 Commonwealth Games?",
+        "options": [
+          "Glasgow",
+          "Birmingham",
+          "Hamilton",
+          "Melbourne"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2025-pyqp-763054c31c2855f5",
+        "year": 2025,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_a3095874f53ffa2c44ee7e557451dbcbc5decb987928a8d30b070146dd2dbcbc-which-one-of-the-following-has-received-the-major-dhyan",
+        "microTopicId": "gs/misc/sports",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one of the following has received the Major Dhyan Chand Khel Ratna Award 2024?",
+        "options": [
+          "Sukhjeet Singh",
+          "Annu Rani",
+          "Vantika Agarwal",
+          "D. Gukesh"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2025-pyqp-677776efd614386d",
+        "year": 2025,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_41f4c659eab0c7afa57a7cf3adc4c7443e8b3bd1bac968f7a7d91a2f68ddb7b4-which-international-sports-event-was-held-in-the-united",
+        "microTopicId": "gs/misc/sports",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which international sports event was held in the United Kingdom for the first time in 2025, featuring teams from India and other countries?",
+        "options": [
+          "Badminton World Championship",
+          "Kabaddi World Cup",
+          "Hockey World Cup",
+          "Cricket World Cup"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2025-pyqp-c218127fd1b2cc8a",
+        "year": 2025,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_1d84f3636406e0a560b0e66060370ed43a2d2dc3ae8ac73a16d589fcf86e1abb-the-name-of-the-scientist-who-proposed-the-ten-percent-rule",
+        "microTopicId": "gs/environment/ecological-concepts",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The name of the scientist who proposed the “Ten Percent Rule” of energy is :",
+        "options": [
+          "Haeckel",
+          "Lindeman",
+          "Tansley",
+          "Odum"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2025-pyqp-eb6755a346ffcde9",
+        "year": 2025,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_b3c3df4cb7b88e0b9ff82104d25fcb3a5998903aad45ae5b214c8548a27dc1dc-what-initiative-did-the-indian-government-launch-to",
+        "microTopicId": "gs/governance/welfare-schemes",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "What initiative did the Indian Government launch to encourage climate-friendly lifestyle choices among citizens?",
+        "options": [
+          "Green India Mission",
+          "Mission LIFE",
+          "Swachh Bharat Abhiyan",
+          "National Mission for Clean Ganga"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2025-pyqp-034059d9f5263a33",
+        "year": 2025,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_8dad0bcb1970d70f99d20e7c78ba368b807325726d07a391425e90fb01724996-match-list-i-with-list-ii-and-choose-the-correct-answer",
+        "microTopicId": "gs/environment/protected-areas",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Match List-I with-List-II and choose the correct answer using the codes given below : | List-I (Name of Biosphere Reserve) | List-II (Location (State)) | | :--- | :--- | | A. Manas | i. Meghalaya | | B. Similipal | ii. Kerala | | C. Agasthyamalai | iii. Odisha | | D. Nokrek | iv. Assam |",
+        "options": [
+          "A-ii, B-iii, C-iv, D-i",
+          "A-i, B-ii, C-iii, D-iv",
+          "A-iv, B-iii, C-ii, D-i",
+          "A-iv, B-ii, C-iii, D-i"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2025-pyqp-380edf3394841b7d",
+        "year": 2025,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_ed9b1b3811b4223019d96ca221f275debc3dafb0157ee4a94b7e461281d37bf3-what-is-the-purpose-of-the-prana-portal",
+        "microTopicId": "gs/environment/air-pollution",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "What is the purpose of the “PRANA” portal?",
+        "options": [
+          "Industrial emissions control",
+          "Monitoring the National Clean- Air Programme (NCAP)",
+          "Plastic waste management",
+          "Water pollution monitoring"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2025-pyqp-1f2e6f4a10052036",
+        "year": 2025,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_0eff6df515c593a380f3a8f962165bf677b4d9932f771c1060137e9f91ce48e7-which-among-the-following-was-not-one-of-those-states-which",
+        "microTopicId": "gs/modern-history/expansion-of-british-rule",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which among the following was not one of those states which were annexed to the British Empire by Lord Dalhousie on the pretext of the ‘Doctrine of Lapse’?",
+        "options": [
+          "Karnataka",
+          "Nagpur",
+          "Jhansi",
+          "Satara"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2025-pyqp-5d80bc5e6c2adc1b",
+        "year": 2025,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_92ce5785feaadd8da66ce92d49ce9aa0adaf5b86a4ccb5b07aeb95f08c6b5231-which-of-the-following-pairs-is-not-correctly-matched",
+        "microTopicId": "gs/modern-history/british-economic-policy-and-land-revenue",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following pairs is not correctly matched ?",
+        "options": [
+          "Ryotwari System- Madras",
+          "Permanent Settlement - Bengal",
+          "Mahalwari System - North-West Provinces",
+          "Taluqdari System- Bombay (Mumbai)"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2025-pyqp-e8f3b5579202e76b",
+        "year": 2025,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_2b016346be83efb9d4efe3342f141df7eca2c1ad0d701c4d402854d0a8755c95-who-established-the-central-hindu-college-in-banaras-which",
+        "microTopicId": "gs/modern-history/education-press-and-administration",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Who established the Central Hindu College in Banaras, which later emerged as the focal point of Banaras Hindu University?",
+        "options": [
+          "Swami Dayanand",
+          "Bal Gangadhar Tilak",
+          "Annie Besant",
+          "Madan Mohan Malviya"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2025-pyqp-f989244cc2879090",
+        "year": 2025,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_0e3c8fbc58875885844aa4c12c29065e8c205be3911f902452808ce2dfdf76f3-who-was-the-governor-general-and-viceroy-of-india-at-the",
+        "microTopicId": "gs/modern-history/moderates-and-early-congress",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Who was the Governor General and Viceroy of India at the time of the formation of the Indian National Congress?",
+        "options": [
+          "Lord Curzon",
+          "Lord Dufferin",
+          "Lord Lansdowne",
+          "Lord Ripon"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2025-pyqp-29cf7d2a2300ab34",
+        "year": 2025,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_316b5ede993691e9bcdaae93aaadc248ec348b8b78af9da617ed510a5c654427-when-did-the-anti-partition-movement-begin-with-a-massive",
+        "microTopicId": "gs/modern-history/partition-of-bengal-and-swadeshi",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "When did the Anti-Partition Movement begin with a massive demonstration at the Town Hall, Calcutta?",
+        "options": [
+          "16th October, 1905",
+          "7th August, 1905",
+          "16th August, 1905",
+          "5th August, 1905"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2025-pyqp-bbdddc03e58bc32e",
+        "year": 2025,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_c98a1a958480afda70b81b20fc8afb51533e378dbbf2719b6c24d0bbb7158351-who-presided-over-the-first-session-of-all-india-trade",
+        "microTopicId": "gs/modern-history/other-parties-and-organisations",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Who presided over the first session of All India Trade Union Congress at Bombay?",
+        "options": [
+          "N.M. Joshi",
+          "Lala Lajpat Rai",
+          "B. Shiva Rao",
+          "S.A. Dange"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2025-pyqp-6b4021d0874e5fc4",
+        "year": 2025,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_a2ddc26e1ae54948b7214aedb73615e1ce67089239da72b53d7a89a7a03ab623-in-which-session-of-the-congress-was-the-purna-swaraj",
+        "microTopicId": "gs/modern-history/simon-commission-to-civil-disobedience",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "In which session of the Congress was the “Purna Swaraj” resolution passed?",
+        "options": [
+          "Madras session",
+          "Lahore session",
+          "Lucknow session",
+          "Calcutta session"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2025-pyqp-de100a28364f215f",
+        "year": 2025,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_64a4842bec04e796cf645ac05e85c66d69e3b95097939522cb0d4f37da3647db-on-defeating-which-politician-did-subhas-chandra-bose",
+        "microTopicId": "gs/modern-history/quit-india-and-independence",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "On defeating which politician, did Subhas Chandra Bose become the President of the Indian National Congress?",
+        "options": [
+          "C. Rajagopalachari",
+          "Sardar Patel",
+          "Pattabhi Sitaramayya",
+          "Jawaharlal Nehru"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2025-pyqp-5140a9312be67330",
+        "year": 2025,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_afbdcc8bb833535d78eecf95a3e525f3585e22c2a94b741165ec43cb1be56650-which-of-the-following-countries-did-not-recognize-the-azad",
+        "microTopicId": "gs/modern-history/other-parties-and-organisations",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following countries did not recognize the Azad Hind Government?",
+        "options": [
+          "Philippines",
+          "Indonesia",
+          "Italy",
+          "Germany"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2025-pyqp-1d08ddf6688f951b",
+        "year": 2025,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_57789aee6778042c68d26840f6115f3cf4f46dee8c288062476dbebc49d0b89c-consider-the-following-events-and-arrange-them-in-correct",
+        "microTopicId": "gs/modern-history/quit-india-and-independence",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Consider the following events and arrange them in correct chronological order :\nI. Cabinet Mission\nII. Cripps Mission\nIII. Quit India Movement\nIV. Mountbatten Plan",
+        "options": [
+          "I, II, III, IV",
+          "II, III, I, IV",
+          "III, I, II, IV",
+          "IV, I, II, III"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2025-pyqp-24cfe1aa8d0da1d9",
+        "year": 2025,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_89a502e84ae2baa52a23f025b714f42353c75f57982a004f008f873bbdee1441-which-one-of-the-following-pairs-folk-dance-place-of-origin",
+        "microTopicId": "gs/art-culture/theatre-puppetry-and-folk-arts",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which one of the following pairs (Folk dance - Place of Origin) is not correctly matched?",
+        "options": [
+          "Yakshagana – Rajasthan",
+          "Kaikottikal – Kerala",
+          "Koli - Maharashtra",
+          "Himachali - Kullu Valley"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-4cf44d2b5f9dc631",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_07bcb7530d9ed82223063415d8e38b8d460ae96995bcd919412d2219183c4bef-given-below-are-two-statements-one-is-labelled-as-assertion",
+        "microTopicId": "gs/science-tech/cells-and-microorganisms",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Given below are two Statements, one is labelled as Assertion (A) and other is labelled as Reason (R). Assertion (A): In photosynthesis, the radiation energy of sunlight is converted into chemical energy and stored in food materials. Reason (R): The final product of photosynthesis is glucose sugar, which soon turns into starch. Select the correct answer using the codes given below:",
+        "options": [
+          "Assertion (A) is false, but Reason (R) is true.",
+          "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+          "Assertion (A) is true, but Reason (R) is false.",
+          "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A)."
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-e6fe4b77e1955831",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_af510952ae5c30dabe501f979b2e025b928e14ab249dad3de5900693c31c832e-given-below-are-two-statements-in-which-one-is-labelled-as",
+        "microTopicId": "gs/agriculture/farming-methods-and-irrigation",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Given below are two statements, in which one is labelled as Assertion (A) and the other as Reason (R). Assertion (A) : Pulses, when included in intercropping with cereals, act as complimentary crops. Reason (R) : Pulses with tap root system, do not compete for nutrients and moisture with cereals having fibrous root system.",
+        "options": [
+          "(A) is true but (R) is false.",
+          "(A) is false but (R) is true.",
+          "Both (A) and (R) are true but (R) is not correct explanation of (A).",
+          "Both (A) and (R) are true and (R) is correct explanation of (A)."
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-0e69fcedc3ddba92",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_f42f9bffd947a97316b850c326aca8f37acc5a91cee42dbfe431e2afd8421c28-consider-the-following-events-of-seed-multiplication-stages",
+        "microTopicId": "gs/agriculture/gm-crops-and-seeds",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Consider the following events of seed multiplication stages and arrange these in correct chronological order from earliest stage to last.\nI. Breeder seed\nII. Foundation seed\nIII. Certified seed\nIV. Nucleus seed\nSelect the correct answer from the code given below :",
+        "options": [
+          "III, I, IV, II",
+          "II, III, I, IV",
+          "II, IV, III, I",
+          "IV, I, II, III"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-2420ee2c5666495c",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_f3eb87c11f78c20ecdedc479e3d8a81cd1ccb88996e4b88679cfdd9b9d517766-in-the-following-question-select-the-related-word-pair-from",
+        "microTopicId": "gs/science-tech/diseases",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "In the following question, select the related word pair from the given alternatives : Tuberculosis : Lungs :: Typhoid : ?",
+        "options": [
+          "Brain",
+          "Intestine",
+          "Lungs",
+          "Kidney"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-962c5e1a81c104c2",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_802706ee3b9e93005bf06e88b099ae3715b1f14046776f83d74b5434cd6bb845-knock-knee-syndrome-results-due-to-the-pollution-of",
+        "microTopicId": "gs/environment/water-and-soil-pollution",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "‘Knock-Knee’ Syndrome results due to the pollution of __________.",
+        "options": [
+          "Phosphates",
+          "Fluorides",
+          "Nitrates",
+          "Heavy metals"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-1504a36e062f81e6",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_f068cd93c8754eed6066d11dc64a88da1020e1aecc22631f544b31a1666203ba-the-cause-of-minamata-disease-is",
+        "microTopicId": "gs/environment/water-and-soil-pollution",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The cause of ‘Minamata’ disease is :",
+        "options": [
+          "Chromium polluted water",
+          "Mercury polluted water",
+          "Cadmium polluted water",
+          "Lead polluted water"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-729579b535473c67",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_a6bad78cff43743c05ce39a399332052bbf01c86ce20fac8eb86a8dee7d05720-match-list-i-with-list-ii-and-choose-the-correct-answer",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Match List-I with List-II and choose the correct answer using the codes given below: | List-I (Crops) | List-II (Diseases) | |---|---| | A. Paddy | i. Wilt disease | | B. Wheat | ii. Black Rust | | C. Sugarcane | iii. Red Rot | | D. Pigeon Pea | iv. Brown leaf spot | Codes: A-iv, B-ii, C-iii, D-i",
+        "options": [
+          "A-iv, B-ii, C-iii, D-i",
+          "A-i, B-iii, C-ii, D-iv",
+          "A-iii, B-i, C-ii, D-iv",
+          "A-ii, B-iii, C-iv, D-i"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-84a6b4e5bd79e422",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_b76008b133533c02afd55b1574d63f8eb7501660b80db6349027c0a8f67865e5-deficiency-of-which-of-the-following-elements-causes",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Deficiency of which of the following elements causes yellowing and poor growth of the plants?",
+        "options": [
+          "Boron",
+          "Phosphorus",
+          "Calcium",
+          "Nitrogen"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-218b6cc76cd47dc9",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_215670fb2306b3bc2891ba1e68ef8d1948643499f31d74cc7d995f19e0b26767-the-2024-nobel-prize-in-physiology-or-medicine-was-awarded",
+        "microTopicId": "gs/science-tech/cells-and-microorganisms",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "The 2024 Nobel Prize in Physiology or Medicine was awarded to Victor Ambros and Gary Ruvkun for discovering:",
+        "options": [
+          "Messenger RNA",
+          "Ribosomal RNA",
+          "Transfer RNA",
+          "Micro RNAs"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-d2dddd5e8c7a7aa8",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_b680a05d7401dd0c0450213efd24b0d8c41376ec8143af3ba2c46bc22f6264af-the-destructive-insects-and-pests-act-dipa-was-passed-in",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "The Destructive Insects and Pests Act (DIPA) was passed in the year ________.",
+        "options": [
+          "1957",
+          "1929",
+          "1946",
+          "1914"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-cd34fc6e49854a0b",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_004f2800428b270e82637fc1fb751a7abf162cd7775f48cf8c1205b0862062d3-consider-the-following-statements-with-reference-to-nandini",
+        "microTopicId": "gs/governance/rural-and-farm-schemes",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Consider the following statements with reference to 'Nandini Krishak Samriddhi Yojana' :\n1. This scheme includes milch cow breeds of Sahiwal, Gir, Tharparkar and Gangatiri only.\n2. Beneficiary must have at least one year of cattle rearing experience.",
+        "options": [
+          "Both 1 and 2",
+          "Only 1",
+          "Only 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-8b0ab46c7188df0e",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_ca19d3088401ad559b77e5ecd158ef5ecd21d899a2471f0f5439a31141f9fbba-with-reference-to-the-marine-products-export-development",
+        "microTopicId": "gs/governance/government-bodies",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "With reference to the Marine Products Export Development Authority (MPEDA), which of the following statement/s is/are correct?\n1. MPEDA was established in 1972.\n2. It is headquartered in Kolkata.",
+        "options": [
+          "Only 1",
+          "Neither 1 nor 2",
+          "Only 2",
+          "Both 1 and 2"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-785354e01a3c0e83",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_9ec5fa5865ccd7af549b529acd0090fcb347074a4a2b07aac7c43c5627f7f5a2-given-below-are-two-statements-one-is-labelled-as-assertion",
+        "microTopicId": "gs/economics/economic-concepts",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Given below are two statements. One is labelled as Assertion (A) and the other as Reason (R) : Assertion (A) : Accounting is the language of business. Reason (R) : Accounting provides all information needed by a businessman. Select the correct answer using the code given below : Code :",
+        "options": [
+          "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+          "(A) is false but (R) is true.",
+          "(A) is true but (R) is false.",
+          "Both (A) and (R) are true but (R) is not the correct explanation of (A)."
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-35eda6d599810d56",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_3a1eca0f738f230b40d80bc42701791230a6636ac6b2cdc748a3593964b31057-given-below-are-two-statements-in-which-one-is-labelled-as",
+        "microTopicId": "gs/economics/economic-concepts",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Given below are two statements, in which one is labelled as Assertion (A) and the other as Reason (R) : Assertion (A) : A condition is a stipulation which is essential to the main purpose of the contract. Reason (R) : A breach of condition gives a right to claim damages and not a right to repudiate the contract. Select the correct answer using the code given below : Code :",
+        "options": [
+          "(A) is false but (R) is true.",
+          "Both (A) and (R) are true and (R) is correct explanation of (A).",
+          "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+          "(A) is true but (R) is false."
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-a217e336423217b6",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_30428666bb4782429ad123ba66fdf24efe72daa812951c82648bb288446c39bb-which-one-of-the-following-is-a-correct-match-list-i-list",
+        "microTopicId": "gs/governance/rural-and-farm-schemes",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one of the following is a correct match ? | List-I | List-II | | :--- | :--- | | (a) Sevagram Project | Vinoba Bhave | | (b) Grow More Food Campaign | Jawaharlal Nehru | | (c) Co-operative Movement | Mahatma Gandhi | | (d) Etawah Pilot Project | Albert Myre KIS |",
+        "options": [
+          "A-1, B-2, C-3, D-4",
+          "A-2, B-3, C-4, D-1",
+          "A-3, B-4, C-1, D-2",
+          "A-4, B-1, C-2, D-3"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-f273ed0c0a32a3f1",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_850ea66ab6a18fb0b542af0029534ff8692ed8d94dcee2537f855ac5f62fc665-which-state-government-has-started-the-scheme-nivesh-mitra",
+        "microTopicId": "gs/governance/government-bodies",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which State Government has started the scheme ‘Nivesh Mitra’?",
+        "options": [
+          "Maharashtra",
+          "Tamil Nadu",
+          "Uttar Pradesh",
+          "Madhya Pradesh"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-59e77ccd6b6c1869",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_455c6acaf63a17d2cf90c1a9fd8bf3b505c08b330f8d8db7b18173bb15cd4db7-which-one-of-the-following-states-recorded-the-maximum",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one of the following states recorded the maximum decadal growth of urban population during the period 2001-2011?",
+        "options": [
+          "Maharashtra",
+          "Nagaland",
+          "Kerala",
+          "Sikkim"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-5cf26ebc0aefb2a5",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_42720259c8af581667c95b4712233027d5ce7a99de8544ae24ea80d4fb27e268-with-reference-to-the-gaza-strip-which-of-the-following",
+        "microTopicId": "gs/international-relations/places-in-the-news",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "With reference to the Gaza Strip, which of the following statement/s is/are correct?\n1. It is bordered by Egypt.\n2. It is bordered by Israel.\nSelect the correct answer using the code given below:",
+        "options": [
+          "Only 2",
+          "Neither 1 nor 2",
+          "Only 1",
+          "Both 1 and 2"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-31aaddcc66e8b3a1",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_9df273f715c61d0e756a49c6161619c454e0b39bc36c2ff1f6f5f1b2b07108ce-who-was-the-first-to-use-the-word-megalopolis",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Who was the first to use the word 'Megalopolis'?",
+        "options": [
+          "Jean Gottmann",
+          "Taylor",
+          "Davis",
+          "None of the above"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-911d3566fb227cf3",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_6f50a3fd45faae4b3a55085251a34d39383b17a52334c99bf160252f46d5b87f-given-below-are-two-statements-in-which-one-is-labelled-as",
+        "microTopicId": "gs/modern-history/social-and-religious-reform",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Given below are two statements, in which one is labelled as Assertion (A) and the other as Reason (R): Assertion (A): Raja Ram Mohan Roy was the Editor of \"Samvad Kaumudi\", a Bengali weekly. Reason (R): His articles condemning the custom of widow burning were published in it.",
+        "options": [
+          "Both (A) and (R) are true and (R) is correct explanation of (A).",
+          "(A) is false but (R) is true.",
+          "Both (A) and (R) are true but (R) is not correct explanation of (A).",
+          "(A) is true but (R) is false."
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-1c5a5971384349e3",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_15c9983f8d8615c3b39cdbd3cb1d5897ff5483e78b20cb2d4687b8913a0b710e-given-below-are-two-statements-in-which-one-is-labelled-as",
+        "microTopicId": "gs/modern-history/gandhi-s-early-satyagrahas-and-non-cooperation",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Given below are two statements, in which one is labelled as Assertion (A) and the other as Reason (R): Assertion (A): The struggles in South Africa prepared Gandhiji to lead the National Movement. Reason (R): Seeing the militancy of Indians in South Africa, Gandhiji was convinced that the Indian people would be ready for militant struggle and sacrifi ce for a cause. Select the correct answer using the code given below: Code -",
+        "options": [
+          "Both (A) and (R) are correct and (R) is correct explanation of (A).",
+          "Both (A) and (R) are correct but (R) is not the correct explanation of (A).",
+          "(A) is correct but (R) is incorrect.",
+          "(A) is incorrect but (R) is correct."
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-650a27fa98a0c8c4",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_b51fdc9d7a1e7d790348f42ba7301ffd959db214ac23227e7d22cf1a1020c590-consider-the-following-statements-with-respect-to-directive",
+        "microTopicId": "gs/polity/dpsp",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Consider the following statements with respect to Directive Principles of State Policy :\n1. They are not enforceable by the Courts.\n2. It shall be the duty of the State to apply these Principles in making laws.\nSelect the correct answer using the code given below : Code-",
+        "options": [
+          "Only 2",
+          "Both 1 and 2",
+          "Only 1",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-d5b02dfcc7a9f957",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_95884675b7bc2da25dacb531790ab86126687e3633538e815033a2e59d14ffd7-consider-the-following-statements-with-reference-to",
+        "microTopicId": "gs/polity/attorney-general-and-law-officers",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Consider the following statements with reference to Attorney General of India : (1) He holds office during the pleasure of the Prime Minister. (2) He is not entitled to the privileges of a Member of Parliament",
+        "options": [
+          "Only 2",
+          "Neither 1 nor 2",
+          "Only 1",
+          "Both 1 and 2"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-4e894e5b094b63be",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_2491ff2d3d21d2a3b3ce92896321182af9796687e4c908dc091d7d670b66c257-with-reference-to-the-mechanical-properties-of-solids-which",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "With reference to the mechanical properties of solids, which of the following statement/s is/are correct? (1) The Young's Modulus of rubber is greater than that of steel. (2) The stretching of a coil is determined by its Shear Modulus.",
+        "options": [
+          "Only (2)",
+          "Neither (1) nor (2)",
+          "Both (1) and (2)",
+          "Only (1)"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-bc2ac52822588d20",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_7a5847dbef6a1c26853f6535ad7d85c08cff61be059dcc8e96c12598aef65b93-a-voltage-of-15-volt-is-applied-across-a-colour-coded",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "A voltage of 15 volt is applied across a colour coded carbon resistor with first, second and third rings of brown, green and black colours. What is the current flowing through the resistor?",
+        "options": [
+          "3 ampere",
+          "2 ampere",
+          "1 ampere",
+          "None of the above"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-c762520d348c7184",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_e3e63789ab147b36fb002c7c678abe83d6454a17d2c4d41da0a86a362d7275f7-given-below-are-two-statements-in-which-one-is-labelled-as",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Given below are two statements, in which one is labelled as Assertion (A) and the other as Reason (R). Assertion (A) : A person travelling in a car with closed glass windows and doors is safe from the lightening strike. Reason (R) : Actually a closed car behaves like a hollow conductor, so charges cannot enter inside the car. Select the correct answer using the code given below- Code :",
+        "options": [
+          "(A) is true but (R) is false.",
+          "Both (A) and (R) are true and (R) is correct explanation of (A).",
+          "(A) is false but (R) is true.",
+          "Both (A) and (R) are true but (R) is not correct explanation of (A)."
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-94e13452c64df3c5",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_b20a5f4063337282e7538e59431aa2c14e207970d0b676c08699d1664f3f8c86-which-of-the-following-chemicals-is-used-to-hasten-ripening",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following chemicals is used to hasten ripening of fruits ?",
+        "options": [
+          "Indole-3-Butyric acid",
+          "Malic hydrazide",
+          "Cycocel",
+          "Ethrel"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-d1abeb8aef4ac8c4",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_3d5798847f1944e39c2ed4a389e458b73fea493224f5f6ccb6fba9f528ebef77-match-list-i-and-list-ll-and-select-the-correct-answer",
+        "microTopicId": "gs/misc/sports",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Match List-I and List-ll and select the correct answer using the code given below - | List-I (Country) | List-II (Total Medals won in Hangzhou, Asian Games-2023) | | --- | --- | | A. China | 1. 190 | | B. Japan | 2. 107 | | C. Republic of Korea | 3. 383 | | D. India | 4. 188 |",
+        "options": [
+          "A-2, B-1, C-3, D-4",
+          "A-3, B-4, C-1, D-2",
+          "A-3, B-2, C-4, D-1",
+          "A-1, B-2, C-4, D-3"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-c5a718dc651b11ee",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_09bede191187f9d41a4165e0690c2430e7ce530b287a05d44ae0a6695f1a98ad-which-state-has-the-largest-economy-in-india",
+        "microTopicId": "gs/economics/growth-and-national-income",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which state has the largest economy in India?",
+        "options": [
+          "Maharashtra",
+          "Gujarat",
+          "Uttar Pradesh",
+          "Tamil Nadu"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-5aa802837b60c59f",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_1c86dad4bb68fa6efe29c8d3bdbdcd8973ea72fe9f067915386ccd48fae219a3-distribution-of-taxes-between-centre-and-states-in-india-is",
+        "microTopicId": "gs/polity/constitutional-bodies",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Distribution of Taxes between Centre and States in India is done by the :",
+        "options": [
+          "Parliament",
+          "Planning Commission",
+          "National Development Council",
+          "Finance Commission"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-5e28b70421d61668",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_bdeba34eb9b90d6308f93e450dca8e767e3fec0f25985395a5668a57328c49c3-which-one-of-the-following-is-a-correct-match",
+        "microTopicId": "gs/governance/welfare-schemes",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one of the following is a correct match ?",
+        "options": [
+          "Sevagram Project – Vinoba Bhave",
+          "Grow More Food Campaign – Jawaharlal Nehru",
+          "Co-operative Movement – Mahatma Gandhi",
+          "Etawah Pilot Project – Albert Myre KIS"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-8065c080a07064da",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_e5d5f92b17a6a5c0337571fa674ad68a515351c2f74176d34bb6629d3337c84d-how-much-were-india-s-foreign-exchange-reserves-at-the-end",
+        "microTopicId": "gs/economics/rbi-and-monetary-policy",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "How much were India’s foreign exchange reserves at the end of December 2024 ?",
+        "options": [
+          "USD 653.97 Billion",
+          "USD 629 Billion",
+          "USD 640.3 Billion",
+          "USD 578 Billion"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-54072e5f32654b51",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_31f7cc03e4606788f0ba5c2c11593d88a393d930e6dd699a746682ae1b18ca95-regarding-punjab-merger-which-of-the-following-statement-is",
+        "microTopicId": "gs/modern-history/expansion-of-british-rule",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Regarding Punjab Merger, which of the following statement is false?",
+        "options": [
+          "On 29th March, 1849, the Governor General announced that the state of Punjab had come to an end.",
+          "All the territories of Maharaja Duleep SIngh became part of the Indian British Empire.",
+          "Duleep Singh was given an annual pension of Rs. 2,50,000.",
+          "None of the above"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-a84e9b5aa54b78db",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_9708a313f3b94f617a5b2d0146a729cb452e456082b407add5fc12eb98d05e20-in-which-part-of-the-indian-constitution-have-the",
+        "microTopicId": "gs/polity/parts-and-schedules",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "In which part of the Indian Constitution, have the provisions for elections been made?",
+        "options": [
+          "Part XVII (17)",
+          "Part XV (15)",
+          "Part XVI (16)",
+          "Part XIV (14)"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-30ac39aa2a37831d",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_1923d6685368c116ab472ed1e63d99ceb81e7196911f02eb4ac6568ba5ba89e6-which-of-the-following-critics-used-the-term-quasi-federal",
+        "microTopicId": "gs/polity/political-theory-and-concepts",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following critics used the term “Quasi-Federal” for the Indian system of government?",
+        "options": [
+          "B.R. Ambedkar",
+          "Jawaharlal Nehry",
+          "K.C. Wheare",
+          "Laski"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-bc4eba58a9467a7c",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_760000b7b183601bd1e54e31b27ae055905783eaec30bdf4880dbd245b8a7595-who-was-the-first-speaker-of-the-lok-sabha",
+        "microTopicId": "gs/polity/speaker-and-chairman",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Who was the first speaker of the Lok Sabha ?",
+        "options": [
+          "G.V. Mavalankar",
+          "Ravi Rai",
+          "Mira Kumar",
+          "Balram Jakhar"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-ec6e72a230e81ca5",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_5bbd32f6b305f3d4ec81fa5dd0c5ff642cb6f45ef08278d8de31f221b09a459a-arrange-the-following-acts-in-their-chronological-order-and",
+        "microTopicId": "gs/governance/acts-and-policies",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Arrange the following Acts in their chronological order and select the correct answer from the code given below:\nI. Lex-Loci Act\nII. Bengal Tenancy Act\nIII. Age of Consent Act\nIV. Indian University Act Code-",
+        "options": [
+          "I, III, II and IV",
+          "IV, I, II and III",
+          "I, IV, II and III",
+          "I, II, III and IV"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-4a2ca2c105ff6c80",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_bb3729d6ddc023bfe76d108241627a19525d3f38377765146a97274cfabe92c6-who-among-the-following-was-the-first-indian-to-be-awarded",
+        "microTopicId": "gs/misc/awards",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Who among the following was the first Indian to be awarded the ‘Bharat Ratna’ ?",
+        "options": [
+          "Nelson Mandela",
+          "C. Rajagopalachari",
+          "Abdul Ghaffar Khan",
+          "Pranab Mukherjee"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2021-pyqp-29a3adc50fa467ef",
+        "year": 2021,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q-514-which-of-the-following-king-kings-was-were-elected-chosen",
+        "microTopicId": "gs/ancient-history/harsha-and-after",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following king/kings was/were elected/chosen directly by the public?\n1. Harshavardhan\n2. Gopal\n3. Yashovarman\n4. Nandivarman Pallavamalla\nSelect the correct answer using the codes given below:",
+        "options": [
+          "Only 1, 2 and 4",
+          "Only 2, 3 and 4",
+          "Only 2 and 4",
+          "Only 2 and 3"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2021-pyqp-4a45e945635d0602",
+        "year": 2021,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q-5189-match-list-i-with-list-ii-and-select-the-correct-answer",
+        "microTopicId": "gs/economics/growth-and-national-income",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Match List-I with List-II and select the correct answer using the code given below: | List - I Five Year Plan | List - II Applied Growth Model | |---|---| | A. First |\n1. S. Chakravarty Model | | B. Second |\n2. Harrod-Domar Model | | C. Third |\n3. Ashok Rudra Model | | D. Fourth |\n4. Mahalanobis Model | Code: [U.P. R.O./A.R.O. (Pre) 2021]",
+        "options": [
+          "A-1, B-3, C-2, D-4",
+          "A-2, B-4, C-1, D-3",
+          "A-3, B-1, C-2, D-4",
+          "A-2, B-1, C-4, D-3"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2025-pyqp-84e0405af701d666",
+        "year": 2025,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_c8271c467676ecde89563ef84b83995366da9ad0fca33fa357389bc480de854e-in-the-2024-paris-olympics-the-men-s-freestyle-57-kg",
+        "microTopicId": "gs/misc/sports",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "In the 2024 Paris Olympics, the men’s freestyle 57 kg wrestling event Bronze medal was won by:",
+        "options": [
+          "D.T. Cruz",
+          "Sarabjot Singh",
+          "Akshdeep Singh",
+          "Aman Sehrawat"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2025-pyqp-f1e87faf58fc7185",
+        "year": 2025,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_1ea97104442f0cf9b2c3bf603f17f84daf89400424b012360216a3e5fbd4007a-which-of-the-following-statements-is-are-correct-in-the",
+        "microTopicId": "gs/modern-history/expansion-of-british-rule",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following statements is/are correct in the context of the Treaty of Lahore (1846)?\nI. The Maharaja left all his territories beyond the river Satluj forever.\nII. The Maharaja left his rights over all the forts between the Satluj and Beas rivers in favour of the Company.\nIII. The English army could no longer pass through the Sikh State.\nSelect the correct answer from the codes given below :",
+        "options": [
+          "Only II and III",
+          "Only I and II",
+          "I, II and III",
+          "Only I"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2025-pyqp-4052b6a560f4bbd4",
+        "year": 2025,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_851e387fb1d8722f91997a097e04d863c9a18c4e9fbba5ea69cca6a75591d160-where-was-the-first-session-of-the-indian-national-congress",
+        "microTopicId": "gs/modern-history/moderates-and-early-congress",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Where was the first session of the Indian National Congress held?",
+        "options": [
+          "Lahore",
+          "Bombay",
+          "Poona",
+          "Calcutta"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2025-pyqp-8b2e511c20a38be7",
+        "year": 2025,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_859eb0a485aaf674957e812053937389fa721c26dc743b5e9ad83d96fdf1b924-which-of-the-following-is-the-correct-chronology-of-the",
+        "microTopicId": "gs/modern-history/quit-india-and-independence",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following is the correct chronology of the given events?",
+        "options": [
+          "August Offer, Cabinet Mission Plan, Shimla Conference, Cripps Mission",
+          "August Offer, Cripps Mission, Shimla Conference, Cabinet Mission Plan",
+          "Shimla Couference, Cripps Mission, August Offer, Cabinet Mission Plan",
+          "Shimla Conference, Cabinet Mission Plan, August Offer, Cripps Mission"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-ca91f82569147d11",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_0fe898ff38634567b7225fe401a989b63eaf5edf9b1645cf9fa0f76dad8e2d8a-consider-the-following-statements-with-reference-to",
+        "microTopicId": "gs/art-culture/languages-and-literature",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Consider the following statements with reference to National Book Fair-\n1. It was organized at Lucknow from September 22 to October 2, 2023.\n2. It was organized by Government of India.\nSelect the correct answer from the code given below- Code-",
+        "options": [
+          "Only 1",
+          "Neither 1 nor 2",
+          "Both 1 and 2",
+          "Only 2"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-b1d47558e93c66f8",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_6a322a5eef85381b1c784cd45427ec263a803d537b683b1564d27023aad5ca33-consider-the-following-statements-with-reference-to-india",
+        "microTopicId": "gs/governance/government-bodies",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Consider the following statements with reference to India Smart City Conclave, 2023-\n1. It was hosted by Indore city.\n2. It was organised in the month of September.\nSelect the correct answer from the code given below: Code-",
+        "options": [
+          "Both 1 and 2",
+          "Only 1",
+          "Neither 1 nor 2",
+          "Only 2"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-d70edb4b2d2c4c80",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_0e4b671ae2f60d48fcdaa3fd55c2da260c10ec7984526eb9f9b89afd26c31713-consider-the-following-events-and-arrange-them-in",
+        "microTopicId": "gs/misc/people-in-the-news",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Consider the following events and arrange them in chronological order -\nI. C. R. Rao, the eminent Statistician, passed away.\nII. Ustad Ali Zaki Haider, the Rudra Veena exponent, passed away.\nIII. Bindeshwar Pathak, father of public toilets in India, passed away.\nIV. M.S. Swaminathan, father of India's Green Revolution, passed away.\nSelect the correct answer using the code given below - Code-",
+        "options": [
+          "III, I, II, IV",
+          "IV, II, III, I",
+          "II, III, I, IV",
+          "IV, I, II, III"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-0c39aada86a3e09d",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_bdb95cbdf86a3c3a8d97867564181850ef0f12ab3b5bca1fb5d91bd839c33be2-which-one-of-the-following-organisation-declared-varanasi",
+        "microTopicId": "gs/international-relations/other-international-organisations",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which one of the following organisation declared Varanasi its first Tourism and Cultural Capital in 2023?",
+        "options": [
+          "ASEAN",
+          "Shanghai Co-operation Organisation (SCO)",
+          "UNESCO",
+          "G-20"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-4a55e41055d95b51",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_3c18bf77ccfbcf931729ffe55f4ddf23eb09f138b0f8d3505e9e86094c794221-match-list-i-with-list-ii-and-select-the-correct-answer",
+        "microTopicId": "gs/misc/unclassified",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Match List-I with List-II and select the correct answer using the code given below - | List-I | List-II | |---|---| | A. Jaya Varma Sinha |\n1. Author of \"Tales from Banana Republic\" | | B. Manoje Nath |\n2. P.M. of Thailand | | C. Srettha Thavisin |\n3. The first woman Chairperson of the Railway Board | | D. Dr. Mohamed Muizzu |\n4. President of Maldives |",
+        "options": [
+          "A-3, B-2, C-1, D-4",
+          "A-4, B-1, C-2, D-3",
+          "A-2, B-1, C-3, D-4",
+          "A-3, B-1, C-2, D-4"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-d2551df4c41897b3",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_cbdb2bcdd3c7dc7bbd17fa7263fa75a3db4f8fd3d86083d31628cf7cb959abc2-given-below-are-two-statements-in-which-one-is-labelled-as",
+        "microTopicId": "gs/international-relations/security-and-arms-control",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Given below are two statements, in which one is labelled as Assertion (A) and the other as Reason (R) - Assertion (A): \"Five Eyes\" is an Intelligence Alliance of 5 countries including U.S.A., U.K., Canada, Australia and New Zealand. Reason (R): They share intelligence inputs regarding threats to their countries' interests through a collective secret database called \"Stone Ghost\". Select the correct answer using the code given below -",
+        "options": [
+          "Both (A) and (R) are true and (R) is correct explanation of (A).",
+          "(A) is false but (R) is true.",
+          "Both (A) and (R) are true but (R) is not correct explanation of (A).",
+          "(A) is true but (R) is false."
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-f281a45b4e7ee382",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_09c3412ac5b0a49fc1da23db9b8eea61d8d70f5e47dce135b0fe8ca4b4297d1a-with-reference-to-g-20-summit-2023-which-one-of-the",
+        "microTopicId": "gs/international-relations/reports-indices-and-summits",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "With reference to G-20 Summit 2023, which one of the following (Participating Countries - Participated Head) is not correctly matched?",
+        "options": [
+          "Brazil - Joko Widodo",
+          "Australia - Anthony Albanese",
+          "Canada - Justin Trudeau",
+          "Argentina - Alberto Fernandez"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-2def54705d966873",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_05aa4b039993174e4e3c40d91b8398f9f33df918c98afa5cd9484c4e2eee16dd-consider-the-following-statements-with-reference-to",
+        "microTopicId": "gs/international-relations/india-s-bilateral-relations",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Consider the following statements with reference to 'Operation Ajay' -\n1. External Affairs Minister S. Jaishankar announced the launch of 'Operation Ajay'.\n2. It was started to bring back Indians stranded in war- hit Israel.\nSelect the correct answer using the code given below: Code-",
+        "options": [
+          "Only I",
+          "Only 2",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-7fcd023861ffcddb",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_d971c60a7aeb09070b9578e2250000dadcbc01625d1913a73d54edc21958d181-given-below-are-two-statements-in-which-one-is-assertion-a",
+        "microTopicId": "gs/misc/awards",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Given below are two statements, in which one is Assertion (A) and the other is Reason (R) - Assertion (A): Narges Mohammadi was awarded Nobel Peace Prize for 2023. Reason (R): She fights in the favour of freedom of Press. Select the correct answer using the code given below -",
+        "options": [
+          "(A) is true but (R) is false.",
+          "Both (A) and (R) are true and (R) is correct explanation of (A).",
+          "Both (A) and (R) are true but (R) is not correct explanation of (A).",
+          "(A) is false but (R) is true."
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-376e522cd49400ff",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_e8d7110871edcade18f59c7a4f2f360a288a4cd79ddb5fba0ab0397aa6f5a736-with-reference-to-69th-national-film-awards-for-2021-which",
+        "microTopicId": "gs/misc/awards",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "With reference to \"69th National Film Awards for 2021\" which of the following statement/s is/are correct? 1. \"RRR\" and \"Gangubai Kathiawadi\" bagged 5 and 6 National Awards respectively. 2. \"Rocketry: The Nambi Effect\" won the best Feature Film Award. Select the correct answer using the code given below:",
+        "options": [
+          "Both 1 and 2",
+          "Neither 1 nor 2",
+          "Only 1",
+          "Only 2"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-b41e2010824af7bf",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_dedf690b11761ee840da5d3dbf84b0b135d14553e8b1ed76653585d60b464ae6-match-list-i-and-list-ii-and-choose-the-correct-answer",
+        "microTopicId": "gs/misc/sports",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Match List-I and List-II and choose the correct answer using the code given below- | List-I (Gold Medalists) | List-II (Game) | |---|---| | A. Annu Rani | 1. 5000 metre | | B. Parul Chaudhary |\n2. Javelin throw | | C. Tajinderpal Singh Toor | 3. 10 m. air pistol | | D. Palak Gulia |\n4. Shot put |",
+        "options": [
+          "A-1, B-2, C-3, D-4",
+          "A-2, B-4, C-3, D-1",
+          "A-1, B-2, C-4, D-3",
+          "A-2, B-1, C-4, D-3"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-4714cccf6bab58b8",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_7801abf9b7a7f5e668ce6a91d99c8015e91a0dbb406c1a314e7bb397c071b793-estimation-of-national-income-in-india-is-done-by-the",
+        "microTopicId": "gs/economics/growth-and-national-income",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Estimation of National Income in India is done by the :",
+        "options": [
+          "Reserve Bank of India",
+          "National Income Committee",
+          "National Statistical Office",
+          "Planning Commission"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-9118796f57fdb47c",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_23aae9092d1d96aaad98774b77ca245f927ea8254ed35d82cc08addf4b2070e5-who-is-the-author-of-the-book-the-population-bomb",
+        "microTopicId": "gs/economics/poverty-and-employment",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Who is the author of the book 'The Population Bomb'?",
+        "options": [
+          "Malthus",
+          "Paul R. Ehrlich",
+          "Thompson",
+          "Donald Bogue"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-a039176fb5e03dd2",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_dc491cac1ffb216ef63953bc5b1b0228448eb2fa047e79d167de1f45debca0a6-in-2023-24-which-state-was-the-leading-producer-of",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "In 2023-24, which state was the leading producer of foodgrains in India?",
+        "options": [
+          "Maharashtra",
+          "Madhya Pradesh",
+          "Uttar Pradesh",
+          "Punjab"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-53598c00aaf08c21",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_d392cec3919203c17648b1d5962490afd7d9a95f29b21c8b92223ecc27cfc169-given-below-are-two-statements-in-which-one-is-labelled-as",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Given below are two statements, in which one is labelled as Assertion (A) and the other as Reason (R) : Assertion (A) : Significant technical and institutional reforms in Indian agriculture are required to feed the growing population. Reason (R) : A significant number of farmers in many parts in India still rely on monsoon rains and natural soil fertility for agriculture. Select the correct answer using the code given below : Code :",
+        "options": [
+          "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+          "(A) is true but (R) is false.",
+          "(A) is false but (R) is true.",
+          "Both (A) and (R) are true, but (R) is not the correct explanation of (A)."
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-dc31fe7bf06ed0d2",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_2dfae92eca997da772d8a0e15254889b61939a321c814e22fd9be6135897d7e9-which-fruit-ranks-first-in-india-in-terms-of-production",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which fruit ranks first in India in terms of production?",
+        "options": [
+          "Papaya",
+          "Mango",
+          "Guava",
+          "Banana"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-bdc0a2ea576e65bd",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_c2b1cc9ad1837552ce7b50e7ff3af8faf16dc8000a6c48e02dbc276f0fd7d1f5-which-one-of-the-following-pairs-is-not-correctly-matched",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which one of the following pairs is not correctly matched? | (Plantation Crop) | (Name of Country) | |---|---| | (a) Coffee | Uzbekistan | | (b) Rubber | Malaysia | | (c) Tea | Sri Lanka | | (d) Cocoa | Nigeria |",
+        "options": [
+          "Coffee – Uzbekistan",
+          "Rubber – Malaysia",
+          "Tea – Sri Lanka",
+          "Cocoa – Nigeria"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-9b6a1ab373148413",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_d2643354304c20839a86504bd23157b153b23c10e01647f9fd7ebbb75cc80811-which-of-the-following-belongs-to-cash-crops-i-potato-ii",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which of the following belongs to cash crops ?\nI. Potato\nII. Rice\nIII. Sugarcane\nIV. Cotton V. Rapeseed\nSelect the correct answer from the codes given below:",
+        "options": [
+          "III, IV and V",
+          "I, II and III",
+          "I, III and IV",
+          "I, II and IV"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-54579016d5a1d237",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_e9a98ccfcc7bd561399631c63329b0a8aa1a88f22d7a0096195297ad1d42fe0c-which-of-the-following-statement-s-is-are-correct-i-first",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following statement/s is/are correct?\nI. First Agricultural University was established at Pantnagar, Uttarakhand (erstwhile part of Uttar Pradesh) in 1960.\nII. During 1901-1905, six agricultural colleges were established at Kanpur, Pune, Sabour, Nagpur, Lyallpur and Coimbatore.",
+        "options": [
+          "Both I and II",
+          "Neither I nor II",
+          "Only I",
+          "Only II"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-b44adf208df48f58",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_ff7727a49afd914834861fb2b847564538d4330b4778910402fab6ad22de64ff-kisan-call-centre-was-started-by",
+        "microTopicId": "gs/governance/rural-and-farm-schemes",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "‘Kisan Call Centre’ was started by ________.",
+        "options": [
+          "NABARD",
+          "I.C.A.R.",
+          "State Agricultural University",
+          "Ministry of Agriculture and Farmers Welfare, Government of India"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-b6143e4f5ea73355",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_4126cb9d3856f1a491714b6327935e97029f3fc35196c8841afc42ebad50d67c-which-of-the-following-statement-s-is-are-correct-i-the",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which of the following statement/s is/are correct?\nI. The sugar industry was initially located in Uttar Pradesh.\nII. The low yield of sugarcane, short crushing seasons, unsatisfactory location of industries created problems in producing sugar. Code :",
+        "options": [
+          "Both I and II",
+          "Only II",
+          "Only I",
+          "Neither I nor II"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-8adf63ca7859bd66",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_0adebb9779a336404d3c87d87f63280c057e3cb1549712b08fd574d021a2e6f6-which-of-the-following-statement-s-is-are-correct-1-itc",
+        "microTopicId": "gs/economics/taxes-and-gst",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following statement/s is/are correct?\n1. ITC means the credit of Input Tax on the supplies of goods and services or both received by a registered person.\n2. Eligibility of ITC which may be as under-taxable supply, non-taxable supply, zero-rated supply.\nSelect the correct answer using the code given below-",
+        "options": [
+          "Both 1 and 2",
+          "Only 2",
+          "Neither 1 nor 2",
+          "Only 1"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-2fd53d9dccdb0a26",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_9227d9d479dfb6c35e3173f629b24cc201f6e6a250fa2a5b484c990bd87f1e45-consider-the-following-statements-with-reference-to-uttar",
+        "microTopicId": "gs/economics/fiscal-deficit-and-public-borrowing",
+        "tag_method": "rule",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Consider the following statements with reference to Uttar Pradesh Budget, 2023-24 :\n1. The size of the Budget is Rs. 7,60,000 crore.\n2. The Fiscal Deficit is estimated to be at Rs. 84,883.16 crore.\nSelect the correct answer using the code given below : Code :",
+        "options": [
+          "Neither 1 nor 2",
+          "Only 2",
+          "Only 1",
+          "Both 1 and 2"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-7b3460cb1cff68bc",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_f14801a690f25d2025e101b006c75fcdcdb28c844f26055605d670c01d60e5fb-what-was-the-fiscal-health-index-of-uttar-pradesh-in-the",
+        "microTopicId": "gs/economics/growth-and-national-income",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "What was the Fiscal Health Index of Uttar Pradesh in the year 2022-23?",
+        "options": [
+          "45.9",
+          "37.0",
+          "35.0",
+          "47.9"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-82bc71cd4d28417e",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_140489471562ddbf704198ee13fcb4e026b81cf1e603665566cb051340604a32-consider-the-following-events-and-arrange-them-in",
+        "microTopicId": "gs/economics/banks-and-banking",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Consider the following events and arrange them in chronological order with the help of code given below :\nI. First phase of Bank Nationalization\nII. Second phase of Bank Nationalization\nIII. Establishment of Regional Rural Banks\nIV. Establishment of NABARD Code :",
+        "options": [
+          "I, III, II, IV",
+          "III, II, I, IV",
+          "IV, II, III, I",
+          "I, II, IV, III"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-ae43adbb61a9aeb7",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_29195dcb431c5e2a71b2dba41471d8000aadab2fc211c5467ee68f34d368dc2f-match-list-i-with-list-ii-and-choose-the-correct-answer",
+        "microTopicId": "gs/economics/banks-and-banking",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Match List-I with List-II and choose the correct answer using the code given below : | List-I (Banks) | List-II (Year of Foundation) | |---|---| | A. Allahabad Bank | 1. 1874 | | B. Punjab National Bank | 2. 1881 | | C. Awadh Commercial Bank | 3. 1865 | | D. The Alliance Bank of Shimla | 4. 1894 |",
+        "options": [
+          "A-4, B-3, C-2, D-1",
+          "A-1, B-2, C-3, D-4",
+          "A-3, B-4, C-2, D-1",
+          "A-2, B-1, C-3, D-4"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-304c17f883d50cba",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_664d74616a33f92b24070d16399aa5b7a22113d36a14a6f723df23d2fa19c277-pin-in-banking-transaction-is-known-as",
+        "microTopicId": "gs/economics/digital-payments-and-fintech",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "PIN in banking transaction is known as :",
+        "options": [
+          "Postal Index Number",
+          "Permanent Identification Number",
+          "Personal Identification Number",
+          "None of the above"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-aeca8ec0220ba54f",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_ee57f6ff878aa01d825c50f024087f98ebe79c7c6efc965d2253d857d51debd8-match-list-i-with-list-ii-and-select-the-correct-answer",
+        "microTopicId": "gs/governance/welfare-schemes",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Match List-I with List-II and select the correct answer from the code given below : | List-I (Schemes) | List-II (LaunchingYear) | |---|---| | A. P.M. Garib Kalyan Package | 1. 2014 | | B. Muskan Scheme | 2. 2020 | | C. Mission Indradhanush | 3. 2018 | | D. Pradhan Mantri Jan Arogya Yojana | 4. 2021 |",
+        "options": [
+          "A-1, B-2, C-3, D-4",
+          "A-4, B-3, C-2, D-1",
+          "A-2, B-4, C-1, D-3",
+          "A-3, B-1, C-4, D-2"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-399101f453c9193a",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_0a27eaa0d554c333e0841699e34aeb58e8561801b75d820042dcd2d6b81af53f-which-of-the-following-commodity-has-the-greatest-share-of",
+        "microTopicId": "gs/economics/trade-and-balance-of-payments",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following commodity has the greatest share of Indian exports?",
+        "options": [
+          "Agricultural products",
+          "Mineral ores",
+          "Handicrafts",
+          "Engineering goods"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-b093ca1783787714",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_fcb3930d981842b176ab7ebd920cc6437a97524f4be7bd2aedc46ec96ba8f0ab-which-one-of-the-following-is-an-export-processing-zone",
+        "microTopicId": "gs/economics/trade-and-balance-of-payments",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one of the following is an Export Processing Zone?",
+        "options": [
+          "Bengaluru",
+          "Delhi",
+          "Kanpur",
+          "Falta SEZ"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-0096bf876b206773",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_3cee60088474398680256313895c05246749e9b56b1d43494d2d8883b5516351-which-of-the-following-pairs-is-not-correctly-matched",
+        "microTopicId": "gs/economics/economic-concepts",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which of the following pairs is not correctly matched?",
+        "options": [
+          "Karl Marx – Principles of Political Economy and Taxation",
+          "Gunnar Myrdal – Asian Drama",
+          "Adam Smith – Wealth of Nations",
+          "J.M. Keynes – General Theory of Employment, Interest and Money"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-1679b014add68782",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_9df6a7f1a21322249b0957f31bfeeff31b8a00b848f356acffefd05d7cfed3fb-in-which-city-is-the-national-institute-of-agricultural",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "In which city is the ‘National Institute of Agricultural Economics and Policy Research’ located ?",
+        "options": [
+          "Lucknow",
+          "New Delhi",
+          "Hyderabad",
+          "Mumbai"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-0220648499a39241",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_290903aab18226ef966a40adcda86ebb4a62444873f9836349074dbc8b08a2c9-with-reference-to-agmark-which-of-the-following-statement-s",
+        "microTopicId": "gs/agriculture/prices-subsidies-and-markets",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "With reference to 'AGMARK', which of the following statement/s is/are correct? 1. 'AGMARK' is the sign of quality of agricultural products.\n2. Certificate of 'AGMARK' is issued by Food Corporation of India.\nSelect the correct answer using the code given below : Code :",
+        "options": [
+          "Only 2",
+          "Both 1 and 2",
+          "Neither 1 nor 2",
+          "Only 1"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-44b347e54d792a76",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_b0b5aca971c7d20335b37e18666f7e5cb759bcf22773ecbbc11241621fb202b9-the-fi-rst-census-in-india-during-the-british-period-was",
+        "microTopicId": "gs/modern-history/expansion-of-british-rule",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The fi rst Census in India during the British period was held in the tenure of :",
+        "options": [
+          "Lord Dufferin",
+          "Lord Lytton",
+          "Lord Mayo",
+          "Lord Ripon"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-2bd40f2d3f352ace",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_00b21e4f3132a1247186f497231e8bdf2ac70c3b53d74b045ea176d2bba08cf2-which-of-the-following-states-of-india-has-the-highest",
+        "microTopicId": "gs/economics/poverty-and-employment",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following States of India has the highest density of population ?",
+        "options": [
+          "Uttar Pradesh",
+          "Bihar",
+          "Madhya Pradesh",
+          "Punjab"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-6ed029a58e74f27d",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_98554b9eedc0a0bbd5c13e5e29041166a2b5b41a7d9472bcf9c338d5e127774f-which-one-of-the-following-is-the-correct-sequence-of",
+        "microTopicId": "gs/economics/poverty-and-employment",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following is the correct sequence of States with decreasing population density according to the 2011 Census of India?",
+        "options": [
+          "West Bengal, Bihar, Uttar Pradesh, Kerala",
+          "Bihar, West Bengal, Uttar Pradesh, Kerala",
+          "Bihar, West Bengal, Kerala, Uttar Pradesh",
+          "West Bengal, Bihar, Kerala, Uttar Pradesh"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-204adb267315c7d7",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_7daa540dfe63a9befa2744743c64ea59add86c266635cb82d3e2b783c9b72919-according-to-census-2011-which-of-the-following-union",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "According to Census 2011, which of the following Union Territories has the highest population density ?",
+        "options": [
+          "Puducherry",
+          "Lakshadweep",
+          "Daman and Diu",
+          "Dadra and Nagar Haveli"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-b2c1290f5b8b0114",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_51523d6e318f439ee93e8f7e1c7fdb8ae691806d71a1d69c5ce4a6d5ba9e0c7f-which-one-of-the-following-union-territories-of-india-had",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one of the following Union Territories of India had the highest literacy rate in 2011 Census?",
+        "options": [
+          "Andaman and Nicobar Islands",
+          "Chandigarh",
+          "Daman and Diu",
+          "Lakshadweep"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-6e99ab1f2fbbdc28",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_bf83a2c38a9292d40add0ee69b407a0cc32d04095c6ae71f2728ab0b65f857b9-which-of-the-following-states-of-india-has-higher-number-of",
+        "microTopicId": "gs/economics/poverty-and-employment",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following States of India has higher number of females than males ?",
+        "options": [
+          "Kamataka",
+          "Tamil Nadu",
+          "Kerala",
+          "West Bengal"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-7014e04d9f3fd1a8",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_daee76a71739f98950d3c284733042a6090927389f65108413a61067d941cafb-arrange-the-following-states-in-ascending-order-on-the",
+        "microTopicId": "gs/economics/poverty-and-employment",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Arrange the following States in ascending order on the basis of percentage of Tribal population as per Census 2011:\nI. Madhya Pradesh\nII. Maharashtra\nIII. Rajasthan\nIV. Meghalaya\nSelect the correct answer from the codes given below:",
+        "options": [
+          "IV, I, II, III",
+          "III, IV, II, I",
+          "II, III, I, IV",
+          "I, II, III, IV"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-7ba442649bc80979",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_dd836b4469f0f1cc88005ae93dda34819dd47508d8f73ac305322fcb022a97bb-according-to-the-2011-census-of-india-the-percentage-of",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "According to the 2011 Census of India, the percentage of India's urban population was :",
+        "options": [
+          "30.7%",
+          "31.2%",
+          "31.8%",
+          "None of the above"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-342120626a516656",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_b374e32d0d166fe27b3377964706db934f47dc5a1713d47416179574adc4d493-which-one-of-the-following-states-was-most-urbanised-as-per",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which one of the following States was most urbanised as per Census 2011 ?",
+        "options": [
+          "Gujarat",
+          "Goa",
+          "Tamil Nadu",
+          "Maharashtra"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-84c96afe41babbc4",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_eb456591dfb05af709b9151722d350b620703dfbdf1bd014a01f7b92bcb9debc-consider-the-following-statements-with-reference-to-world",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Consider the following statements with reference to world population :\nI. Brazil has the highest population among the South American countries.\nII. Asia continent has the highest growth rate of population.\nIII. Africa is the most densely populated continent of the world. Which of the above statements is/are correct ?",
+        "options": [
+          "Both I and III",
+          "Only II",
+          "Both I and II",
+          "Only I"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-864ec4904ff18c00",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_39c4b42fbb19154ea4ced2a8c552e9f5b414c53847f696aa3c55897abbab67d5-given-below-are-two-statements-in-which-one-is-labelled-as",
+        "microTopicId": "gs/environment/forests-and-vegetation",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Given below are two statements, in which one is labelled as Assertion (A) and the other as Reason (R)- Assertion (A) : The equatorial forest biome is the biome with the densest and highest biomass. Reason (R) : There is high rainfall and high temperature throughout the year in the equatorial forest region. Select the correct answer using the code given below:",
+        "options": [
+          "Both (A) and (R) are true but (R) is not correct explanation of (A).",
+          "(A) is true but (R) is false.",
+          "Both (A) and (R) are true and (R) is correct explanation of (A).",
+          "(A) is false but (R) is true."
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-0d1e6d3f363f7210",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_4eff24961ecd5864ff993390a4e9328b3765d915650feac79fc1e737ebf6095e-with-reference-to-preservation-of-wildlife-in-india-which",
+        "microTopicId": "gs/environment/threatened-species-and-conservation",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "With reference to Preservation of Wildlife in India, which of the following statement/s is/are correct?\n1. The Wildlife (Protection) Act, 1972 provides legal framework for the protection of wild animals only.\n2. Project Elephant aim to conserve wild Asian elephants only.",
+        "options": [
+          "Both 1 and 2",
+          "Only 1",
+          "Only 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-c7c1e0272dfae8ad",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_802b679bf3d74403207dbb2273ee099f73fce75e8cdedd667f890a284fee6407-match-list-i-with-list-ii-and-choose-the-correct-answer",
+        "microTopicId": "gs/misc/unclassified",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Match List-I with List-II and choose the correct answer using the code given below - | List-I (Important Days) | List-II (Date) | | :--- | :--- | | A. World Population Day |\n1. March 03 | | B. World Wildlife Day |\n2. July 11 | | C. World Ozone Day |\n3. April 07 | | D. World Health Day |\n4. September 16 |",
+        "options": [
+          "A-1, B-2, C-3, D-4",
+          "A-1, B-3, C-4, D-2",
+          "A-2, B-1, C-3, D-4",
+          "A-2, B-1, C-4, D-3"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-8ff6ad7e5b0c5208",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_ad5efb7e66639ee75d09794b774952042b2a84f174ecbf8cdf36926c9cd939fd-yela-mala-is-the-name-of-which-of-the-following",
+        "microTopicId": "gs/geography/india-s-physiography",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "‘Yela Mala’ is the name of which of the following?",
+        "options": [
+          "Shevaroy Hill",
+          "Garo Hills",
+          "Anaimalai Hills",
+          "Cardamom Hills"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-5b41f41a8ad420af",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_7348cbef566596670a0fd1016c618cd887752e356083b81ce2070543244e2f7c-which-one-of-the-following-pairs-is-not-correctly-matched",
+        "microTopicId": "gs/geography/india-s-physiography",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following pairs is not correctly matched ? | Mountain Pass | State | |---|---| | (a) Sin-La | Uttarakhand | | (b) Nathu La | Sikkim | | (c) Zoji La | Arunachal Pradesh | | (d) Shipki La | Himachal Pradesh |",
+        "options": [
+          "Sin-La - Uttarakhand",
+          "Nathu La - Sikkim",
+          "Zoji La - Arunachal Pradesh",
+          "Shipki La - Himachal Pradesh"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-c41d8a78bacb3345",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_b848820ea437bd11703a955a6606d265f988ed9468d5b6652a525d9ad4967ff4-which-of-the-following-manganese-producing-area-is-not",
+        "microTopicId": "gs/geography/minerals-and-energy-resources",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following Manganese producing area is not located in Karnataka?",
+        "options": [
+          "Shimoga",
+          "Bellary",
+          "Srikakulam",
+          "Chikmagalur"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-72ba60b887dca866",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_0aae1e6e47374ef816e042e27886fdf952023a21dbcccb545f529aa5f6ea48a2-which-of-the-following-is-are-not-a-capital-city-cities-of",
+        "microTopicId": "gs/geography/places-in-the-world",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which of the following is/are not a capital city/cities of any country in Europe?\n1. Riga\n2. Rotterdam\n3. Zagreb\n4. Zurich\nSelect the correct answer from the code given below: Code :",
+        "options": [
+          "2 and 4",
+          "2 and 3",
+          "Only 4",
+          "Only 1"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-4c98fe508a6eca65",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_47adb33f96f79c938aa9212ac5634ec77710f949112d3141d5d0272501cee8f0-which-of-the-following-rivers-originates-from-mansarovar-in",
+        "microTopicId": "gs/geography/rivers-and-drainage",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following rivers originates from Mansarovar in Tibet and passes through Shipki La mountain pass ?",
+        "options": [
+          "Chenab",
+          "Beas",
+          "Ravi",
+          "Satluj"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-8f38f9f6cb4554f7",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_e4d44aa411065f4fb2ed7a7d6df0fa33a7865adb48d75a237ea065dd8ce3cc55-which-of-the-following-is-a-local-storm-of-bengal-and-assam",
+        "microTopicId": "gs/geography/monsoon",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following is a local storm of Bengal and Assam, useful for tea and rice cultivation ?",
+        "options": [
+          "Karaburan",
+          "Blossom shower",
+          "Norwesters",
+          "Mango shower"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-d205c90b9151a8ca",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_5f0dfb551d91fea7bb73f5fb67636b662c0c8695cbbc1466860fe57b9748f8d4-given-below-are-two-statements-in-which-one-if-labeled-as",
+        "microTopicId": "gs/geography/monsoon",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Given below are two statements, in which one if labeled as Assertion (A) and the other as Reason (R) : Assertion (A) : During the winter season, most part of India is dry. Reason (R) : Most parts of the country are under influence of the northeast trade winds during the winter season. Select the correct answer using the code given below : Code :",
+        "options": [
+          "Both (A) and (R) are true and (R) is not the correct explanation of (A).",
+          "(A) is false but (R) is true.",
+          "(A) is true but (R) is false.",
+          "Both (A) and (R) are true but (R) is the correct explanathon of (A)."
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-4c0d10bb9a208847",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_8055bfdc39c9d205ceb764c7284bb3dabaa03e76685710a4d097c091cf236a8a-given-below-are-two-statements-in-which-one-is-labelled-as",
+        "microTopicId": "gs/agriculture/soil-salinity-and-alkalinity",
+        "tag_method": "rule",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Given below are two statements, in which one is labelled as Assertion (A) and the other as Reason (R) : Assertion (A) : Saline soils in India are not appropriate for cultivation of crops. Reason (R) : Saline soils have high proportion of salt, largely because of dry climate and poor drainage. Select the correct answer using the code given below :",
+        "options": [
+          "Both (A) and (R) are true, but (R) is not correct explanation of (A).",
+          "(A) is false but (R) is true.",
+          "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+          "(A) is true but (R) is false."
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-59de69e2f42843f1",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_ed27ca5dc2a0f8f75d0ef3edc688679d39858b5a9e2a5b5545fcb3aa89a7a403-consider-the-following-types-of-erosion-and-arrange-these",
+        "microTopicId": "gs/agriculture/soils",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Consider the following types of erosion and arrange these in correct sequence in terms of the increasing order of soil loss from the field due to these types of erosion :\nI. Gully erosion\nII. Splash erosion\nIII. Rill erosion\nIV. Sheet erosion\nSelect the correct answer from the code given below :",
+        "options": [
+          "II, III, IV, I",
+          "IV, I, III, II",
+          "II, IV, III, I",
+          "III, II, I, IV"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-a1c8e73fd76b6fee",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_cd0424adb2d9b8739e760c4ec73614d7e07d2e157e2542481858d61661bf7cf3-given-below-are-two-statements-in-which-one-is-labelled-as",
+        "microTopicId": "gs/environment/forests-and-vegetation",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Given below are two statements, in which one is labelled as Assertion (A) and the other as Reason (R) : Assertion (A) : The northern slopes of the Himalayas have a thicker vegetation cover compared to the southern slopes. Reason (R) : Southern slopes of Himalayas receive more rainfall than the northern slopes. Select the correct answer using the code given below :",
+        "options": [
+          "(A) is false but (R) is true.",
+          "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+          "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+          "(A) is true but (R) is false."
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-901cc87023aace97",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_bb21c2674588f14e498727948d287b5fee0b5e8a52e27ef666d094c88aee1bfe-which-one-of-the-following-pairs-tree-area-is-not-correctly",
+        "microTopicId": "gs/environment/forests-and-vegetation",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following pairs (Tree — Area) is not correctly matched ?",
+        "options": [
+          "Sal — North-eastern parts of the Indian Peninsula",
+          "Teak — Western part of the Indian Peninsula",
+          "Deodar — Nilgiri Hills",
+          "Sundari — Sundarban Delta"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-0059b478fc9e3e3a",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_686197e473285e6789fed6837831df1a7a12b285249bb6f9a326a4bb812b4574-with-reference-to-victoria-falls-in-africa-which-of-the",
+        "microTopicId": "gs/geography/places-in-the-world",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "With reference to 'Victoria Falls in Africa', which of the following statement/s is/are correct?\n1. It is located on the border of Zambia and Mozambique.\n2. It is situated on Zambezi River.\nSelect the correct answer using the code given below: Code \"",
+        "options": [
+          "Only 1",
+          "Neither 1 nor 2",
+          "Only 2",
+          "Both 1 and 2"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-d5b39b138a91073c",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_fcd06fe41f136fa60ea823d75e62f6824e27abccdd20b10434981164ef0984bb-which-of-the-following-is-not-a-rabi-pulse-crop",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following is not a Rabi pulse crop?",
+        "options": [
+          "French bean",
+          "Chickpea",
+          "Green gram",
+          "Lentil"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-6d408913558f648a",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_099381bd9a0e6436ee4e850ec8bc21704d5e76e097a1f47ea93c63d369bc17ad-which-one-of-the-following-boards-in-india-headquarter-is",
+        "microTopicId": "gs/governance/government-bodies",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which one of the following (Boards in India Headquarter) is not correctly matched?-",
+        "options": [
+          "Spices Board - Kochi",
+          "Coffee Board - Hyderabad",
+          "Tea Board - Kolkata",
+          "Rubber Board - Kottayam"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-159efbce9c15888e",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_5b07ecbd126dca84f71d886e5704e02aca83672141d0896def0196c96c2a974f-given-below-are-two-statements-in-which-one-is-labelled-as",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Given below are two statements, in which one is labelled as Assertion (A) and the other as Reason (R): Assertion (A) : India is the largest producer of Jute in the world. Reason (R) : India's Jute production increased due to Yellow Revolution. Select the correct answer using the code given below:",
+        "options": [
+          "(A) is false but (R) is true.",
+          "Both (A) and (R) are true but (R) is not correct explanation of (A).",
+          "(A) is true but (R) is false.",
+          "Both (A) and (R) are true and (R) is the correct explanation of (A)."
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-38d68b00a1ea9225",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_228e1b8745e07e5e49eb14503a938e2baee86f3fcea37175b4268812e771b4a0-consider-the-important-events-of-coal-mining-in-india-and",
+        "microTopicId": "gs/geography/minerals-and-energy-resources",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Consider the important events of coal mining in India and arrange these in correct chronological order starting from the earliest to the last activity : | Roman | Event | |---|---| |\nI. | First production of coal in Raniganj | |\nII. | Establishment of Coal India Ltd. (CIL) | |\nIII. | Nationalisation of coal mines | |\nIV. | Establishment of National Coal Development Corporation (NCDC) |\nSelect the correct answer using the code given below : Code :",
+        "options": [
+          "I, II, III, IV",
+          "III, I, II, IV",
+          "I, IV, III, II",
+          "I, III, II, IV"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-a230dd13dfb176e2",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_494acdbd47b2012cb14053a2d9f5f86cc3e91c388a4a5ecd599fdd03f4239a02-consider-the-following-statements-with-reference-to-coal-1",
+        "microTopicId": "gs/geography/minerals-and-energy-resources",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Consider the following statements with reference to coal :\n1. India is one of the world's leading producers of coal.\n2. India has vast coal reserves in states like Jharkhand and Chhattisgarh.\nSelect the correct answer from the code given below: Code :",
+        "options": [
+          "Only 2",
+          "Both 1 and 2",
+          "Neither 1 nor 2",
+          "Only 1"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-b968019223971051",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_e0470bef2c2ed6958c9f976b5853b44403118a030a5d7b1001e902f12f3892a3-which-of-the-following-pairs-state-name-of-the-coal-field",
+        "microTopicId": "gs/geography/minerals-and-energy-resources",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following pairs (State - Name of the Coal field) is not correctly matched? | State | Name of the Coal field | |---|---| | (a) Odisha | Talcher | | (b) Madhya Pradesh | Singareni | | (c) Chhattisgarh | Korba | | (d) Maharashtra | Wardha Valley |",
+        "options": [
+          "Odisha - Talcher",
+          "Madhya Pradesh - Singareni",
+          "Chhattisgarh - Korba",
+          "Maharashtra - Wardha Valley"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-f26088b81e18b689",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_7759be5f43b06510ed8d6390f61532e5b274f19dfb2b59c7e01d457c8af1d573-match-list-i-with-list-ii-and-select-the-correct-answer",
+        "microTopicId": "gs/geography/minerals-and-energy-resources",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Match List-I with List-II and select the correct answer using the code given below : | List-I (Oil refineries) | List-II (States) | |---|---| | A. Barauni |\n1. Assam | | B. Bongaigaon |\n2. Bihar | | C. Bina |\n3. Gujarat | | D. Koyali |\n4. Madhya Pradesh |",
+        "options": [
+          "A-2, B-4, C-3, D-1",
+          "A-2, B-1, C-4, D-3",
+          "A-3, B-1, C-4, D-2",
+          "A-1, B-2, C-3, D-4"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-e1a6c861df81c16d",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_4adf1be1376576c958734bad55fb17da07bb593e1b5174c51f0ace2b9d6b871e-which-state-of-india-is-renowned-for-its-deposits-of",
+        "microTopicId": "gs/geography/minerals-and-energy-resources",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which state of India is renowned for its deposits of limestone, gypsum, salt and zinc?",
+        "options": [
+          "Haryana",
+          "Gujarat",
+          "Punjab",
+          "Rajasthan"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-e357fe877958e567",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_db7593396f56e5a36fcc2fa6e89ef586889ecb38117790c0268a3b19c3fb6f2d-match-list-i-with-list-ii-and-select-the-correct-answer",
+        "microTopicId": "gs/geography/minerals-and-energy-resources",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Match List-I with List-II and select the correct answer from the code given below : | List-I (Coal Based Power Plant) | List-II (Located in State) | |---|---| | A. Kahalgaon |\n1. Madhya Pradesh | | B. Khargone |\n2. Bihar | | C. Korba |\n3. Karnataka | | D. Kudgi |\n4. Chhattisgarh |",
+        "options": [
+          "A-1, B-2, C-4, D-3",
+          "A-2, B-1, C-3, D-4",
+          "A-1, B-2, C-3, D-4",
+          "A-2, B-1, C-4, D-3"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-b7317ce71fa66198",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_bb817aa3c391b91d86d5599d0f74d885b49a5153d2f7ea842ef0ece44c3bd365-which-of-the-following-pairs-is-not-correctly-matched",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following pairs is not correctly matched?",
+        "options": [
+          "Tuticorin - Fishing Harbour",
+          "Chennai - Artificial Harbour",
+          "Kolkata - Deepest Harbour of India",
+          "Visakhapatnam - Natural Harbour"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-98b6b3d43d6d8838",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_367f824a57c6025cb9b528188d6eaff09b53d59ac6c42364de86c32dd026a9c3-which-of-the-following-country-countries-is-not-part-of-the",
+        "microTopicId": "gs/geography/places-in-the-world",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which of the following country/countries is not part of the Arabian Peninsula?\n1. Oman\n2. Iraq\n3. Kuwait\n4. Syria\nSelect the correct answer from the code given below:",
+        "options": [
+          "Only 4",
+          "Only 1",
+          "2 and 3 both",
+          "2 and 4 both"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-43724b6d396a4258",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_d6b7e68048bce508e23c30b52a1e9199bbae0198e13d558b0f1363c3416d8eef-match-list-i-with-list-ii-and-select-the-correct-answer",
+        "microTopicId": "gs/geography/places-in-the-world",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Match List-I with List-II and select the correct answer from the code given below : | List-I (Capital City) | List-II (Country) | | :--- | :--- | | A. Kampala |\n1. Rwanda | | B. Kigali |\n2. Uganda | | C. Kinshasa |\n3. Sudan | | D. Khartoum |\n4. Democratic Republic of the Congo |",
+        "options": [
+          "A-1, B-2, C-4, D-3",
+          "A-1, B-2, C-3, D-4",
+          "A-2, B-1, C-4, D-3",
+          "A-2, B-1, C-3, D-4"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-ce1429c6b6e61979",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_c4558f7aadbb33b243dc94bb14d178492ec488c85660f2fa470295293ba8d817-which-of-the-following-city-cities-is-are-not-situated-in",
+        "microTopicId": "gs/geography/places-in-the-world",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following city/cities is/are not situated in present day Afghanistan?\n1. Ghazni\n2. Fergana\n3. Kandahar\n4. Samarkand\nSelect the correct answer from the code given below:",
+        "options": [
+          "2 and 3",
+          "Only 4",
+          "2 and 4",
+          "Only 1"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-38406e1c84e183ec",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_607e5fc9c452a8d51c87f58da5ffe68909233ea2113440bfc4bc380096c8e620-which-of-the-following-is-an-ocean-current-of-the-atlantic",
+        "microTopicId": "gs/geography/world-water-bodies",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following is an ocean current of the Atlantic Ocean?",
+        "options": [
+          "Humboldt current",
+          "California current",
+          "Alaska current",
+          "Benguela current"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-01321040c2d22fee",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_0d1037f6933598e03a553722bd6ae4a375e76514167106f4f2530bc081b66246-which-one-of-the-following-separates-tasmania-from-australia",
+        "microTopicId": "gs/geography/world-water-bodies",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which one of the following separates Tasmania from Australia?",
+        "options": [
+          "Great Australian Bight",
+          "Bass Strait",
+          "Magellan Strait",
+          "Tasman Sea"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-c19c78a5c7d2097d",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_c6f447b94e531cf11ef5d15f1ed8e26577ab0122b78882278a5ccc7b16f0115e-with-reference-to-the-great-barrier-reef-which-of-the",
+        "microTopicId": "gs/environment/biodiversity",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "With reference to the \"Great Barrier Reef\", which of the following statement/s is/are correct?\n1. It is situated along the north-eastern coast of Australia.\n2. It is more than 2500 kms in length.",
+        "options": [
+          "Neither 1 nor 2",
+          "Only 1",
+          "Both 1 and 2",
+          "Only 2"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-570e67d2b3463b1a",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_8c2e6a9f529f50ccccb37ddde120330e57f32ab13bef8200879bee91b7a8d00f-the-phenomenon-of-urban-heat-islands-refers-to",
+        "microTopicId": "gs/geography/weather-and-climatology",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The Phenomenon of “urban heat Islands” refers to:",
+        "options": [
+          "Decreased energy consumption",
+          "Increased tree cover",
+          "Higher temperature in urban areas than nearby rural areas",
+          "Decreased temperature in urban areas"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-9da701d8a2bc5493",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_93c1fd3a6ac4ffd35476b2152394d025888d1ec4097fa0bcd8fa63de9525bcd3-the-hydrological-cycle-is-controlled-by",
+        "microTopicId": "gs/geography/climatic-and-natural-regions",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "The ‘hydrological cycle’ is controlled by:",
+        "options": [
+          "Grasslands",
+          "Epiphytes",
+          "Lichens",
+          "Forests"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-0efe4cecd61e0eb7",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_cf715892855894e39a242dcc622c980fd1778c5035c9416e745157476468b3c8-with-reference-to-primitive-subsistence-agricultural",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "With reference to primitive subsistence agricultural practices, which of the pair/s is/are correctly matched? | Agricultural Practices | Region | | :--- | :--- | |\n1. Jhumming | South-East Asia | |\n2. Milpa | Mexico | |\n3. Ladang | Sri Lanka |\nSelect the correct answer using the code given below :",
+        "options": [
+          "Only 1",
+          "Only 2",
+          "1 and 2 only",
+          "1, 2 and 3"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-9e9dc0b1a673f6d7",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_a8044a2601aa45f14714c0feee5d0d5fa3217cffae3c4a2d04781d2041a29c1e-with-reference-to-the-rhine-river-in-europe-which-of-the",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "With reference to the 'Rhine River in Europe', which of the following statements/s is /are correct?\n1. Rhine river is an important pathway for industrial activity in northern Germany.\n2. Port of Rotterdam is located at the mouth of the Rhine river.\nSelect the correct answer using the code given below :",
+        "options": [
+          "Both 1 and 2",
+          "Only 2",
+          "Only 1",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-c18ff045abf05d85",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_de555cb03675cc6b12dd33520d48d13600ea030c2b0830cf55bd4cfa69dfadcf-in-which-country-was-the-world-s-largest-offshore-wind-farm",
+        "microTopicId": "gs/science-tech/renewable-energy",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "In which country was the world’s largest offshore wind farm inaugurated in August 2024 ?",
+        "options": [
+          "Germany",
+          "Denmark",
+          "Taiwan",
+          "United Kingdom"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-2aa990a69bf2aa5a",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_8f89203c7d871de2d58d6bc2df272673f853d66058bfebf9f0825011f858383e-match-list-i-with-list-ii-and-choose-the-correct-answer",
+        "microTopicId": "gs/ancient-history/buddhist-teachings",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Match List-I with List-II and choose the correct answer using the codes given below: | List-I (Buddhist text) | List-II (Content) | | :--- | :--- | | A. Vinaya Pitaka | i. Regional histories of Buddhism | | B. Sutta Pitaka | ii. Buddha’s teachings | | C. Abhidhamma Pitaka | iii. Rules for those joining the Buddhist monastic order | | D. Mahavamsa | iv. Philosophical matters |",
+        "options": [
+          "A-iii, B-ii, C-iv, D-i",
+          "A-iv, B-iii, C-i, D-ii",
+          "A-iii, B-iv, C-ii, D-i",
+          "A-iii, B-iv, C-i, D-ii"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-ef068f7668857715",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_0ee5488116fb0aa373d86d566f62a6e0437b9f91ec10eec8b36f2fddd179aff4-which-among-the-following-is-the-largest-stupa-in-the-world",
+        "microTopicId": "gs/art-culture/buddhist-art-and-sculpture",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which among the following is the largest Stupa in the world?",
+        "options": [
+          "Bharhut Stupa",
+          "Dhamek Stupa",
+          "Kesariya Stupa",
+          "Sanchi Stupa"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-57977f72b9989378",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_ed4ec322e927af13241e9e480683345282097a966a9c3abda2aad2fb5f664106-the-grand-stupa-of-amaravati-was-built-by-the",
+        "microTopicId": "gs/art-culture/buddhist-art-and-sculpture",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "The grand stupa of Amaravati was built by the ______.",
+        "options": [
+          "Vakataka Dynasty",
+          "Maurya dynasty",
+          "Shunga dynasty",
+          "Satavahana dynasty"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-c5916c2e8415a6df",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_79c4273d2a6753d144a39187b9c1678896139ef84f4630cfc0ac12ff9e7224e1-with-reference-to-ajivika-sect-which-of-the-following",
+        "microTopicId": "gs/ancient-history/other-schools-of-thought",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "With reference to ‘Ajivika Sect’, which of the following statements is/are correct ?\nI. Ajivika sect followers mostly lived in forests.\nII. This sect enjoyed great respect during the Maurya era.\nSelect the correct answer from the codes given below :",
+        "options": [
+          "Neither I nor II",
+          "Only II",
+          "Both I and II",
+          "Only I"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-eb2b4eb908ec2694",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_5aa8e523a6253f4b6c35906e2a098cb679fcc08f8327cbf6c27a92e4a4b0c407-which-of-the-following-kings-stated-that-all-our-people",
+        "microTopicId": "gs/ancient-history/mauryas-and-ashoka",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following kings stated that “All our people should create the good deeds, free from all disasters, enjoy the joy with minds unpolluted with jealousy”?",
+        "options": [
+          "Samudragupta",
+          "Chandragupta Maurya",
+          "Harshavardhana",
+          "Ashoka"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-4019e53abf951095",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_299e0e57f48d9db5d2115bed71dd8fd3bdb33b4bc4bf08f3f0c513186bf91b23-which-one-of-the-following-is-the-correct-sequence-of",
+        "microTopicId": "gs/ancient-history/trade-economy-and-society",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which one of the following is the correct sequence of administrative division during the Gupta Period?",
+        "options": [
+          "Bhukti, Vishaya, Vithi, Grama",
+          "Vishaya, Bhukti, Vithi, Grama",
+          "Vithi, Bhukti, Vishaya, Grama",
+          "None of the above"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-8e3b22f029b01d34",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_f006e037635d8ce169f7db6ddf1c810c6535f50c2bf4ab89b234f753667dfd5a-match-list-i-with-list-ii-and-choose-the-correct-answer",
+        "microTopicId": "gs/ancient-history/harsha-and-after",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Match List-I with List-II and choose the correct answer using the codes given below : | List-I | List-II | | :--- | :--- | | A. Kushanas | i. Devaputra | | B. Pulakeshin II | ii. Sakalottarapathanatha | | C. Harshavardhana | iii. Dakshinapatheshwara | | D. Samudragupta | iv. Kaviraj |",
+        "options": [
+          "A-i, B-iii, C-ii, D-iv",
+          "A-ii, B-i, C-iii, D-iv",
+          "A-iii, B-iv, C-ii, D-i",
+          "A-ii, B-iii, C-i, D-iv"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-e829a512feab288a",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_73aef3f0691d90b0adbed39cdf4b383702259d51f4e302825f17d60a34bd9793-which-one-of-the-following-chola-kings-destroyed-the-chera",
+        "microTopicId": "gs/medieval-history/cholas-and-the-south",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following Chola Kings destroyed the Chera navy at Trivandrum and then captured the Pandyan King ?",
+        "options": [
+          "Kulottunga",
+          "Rajendra I",
+          "Rajaraja I",
+          "Rajadhiraja"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-c16bf0dda7e96eeb",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_edb02c35c539eeeee4efe0b5da29da463c4c82740c119f01bc9a59c2d2417cba-for-which-of-the-following-rulers-is-it-said-in-the-udaipur",
+        "microTopicId": "gs/medieval-history/rajputs-and-regional-kingdoms",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "For which of the following rulers, is it said in the ‘Udaipur Prashasti’ that “He achieved, accomplished and made possible everything that could not have been done by anyone else”?",
+        "options": [
+          "Sindhuraj",
+          "Vakpati Munja",
+          "Mihira Bhoja",
+          "Bhoja"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-46d07e6a1694626f",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_df49d86a67ff3b6a0ac899cd51c55059836122b495835a07a6b10ab33e325c95-who-among-the-following-assumed-the-titles-of-yamin-ul",
+        "microTopicId": "gs/medieval-history/delhi-sultanate",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Who among the following assumed the titles of Yamin-ul-Khilafat” and “Nasir-e-amir-ul- Momineen” ?",
+        "options": [
+          "Alauddin Khalji",
+          "Balban",
+          "Firoz Shah Tughlaq",
+          "Nasiruddin Mahmud"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-7534047c1d1108f4",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_3c89ff2b7579d87bc8d9d45b6ef5a367dbcef85561915f7795b0ff4b089cf67e-match-list-i-with-list-ii-and-choose-the-correct-answer",
+        "microTopicId": "gs/medieval-history/delhi-sultanate",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Match List-I with List-II and choose the correct answer using the codes given below: | List-I | List-II | | :--- | :--- | | A. Iqta | i. A portion | | B. Mahrousa | ii. Land under state administration | | C. Khalisa | iii. Land revenue | | D. Shiq | iv. Protected town |",
+        "options": [
+          "A-i, B-ii, C-iii, D-iv",
+          "A-iii, B-i, C-iv, D-ii",
+          "A-ii, B-i, C-iv, D-iii",
+          "A-iii, B-iv, C-ii, D-i"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-423714cce26a8dc9",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_670e7ca76ddd32a12a543218cf38309f57759db01417689f9d9b82043f5fc547-match-list-i-with-list-ii-and-select-the-correct-answer",
+        "microTopicId": "gs/medieval-history/delhi-sultanate",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Match List-I with List-II and select the correct answer using the code given below : | List-I | List-II | | :--- | :--- | | A. Futuh-us-Salatin |\n1. Firuz Shah Tughlaq | | B. Futuhat-i-Firuz Shahi |\n2. Abdul Malik Isami | | C. Tarikh-i-Firuz Shahi |\n3. Amir Khusrau | | D. Khazain-ul-Futuh |\n4. Ziauddin Barani |",
+        "options": [
+          "A-2, B-4, C-3, D-1",
+          "A-1, B-3, C-4, D-2",
+          "A-2, B-3, C-1, D-4",
+          "A-2, B-1, C-4, D-3"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-76ebac2388e1cc96",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_c0a832f11eabc64554f9030a93f0e893f247aca37f187c5ad5de129e15577ff2-which-statements-is-are-correct-regarding-the-book-mirat-e",
+        "microTopicId": "gs/medieval-history/vijayanagara-and-bahmani",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which statements is/are correct regarding the book 'Mirat-e-Sikandari'?\n1. There is a description of the happiness and prosperity of the Kingdom of Sultan Mahmud Begada of Gujarat.\n2. There is a description of proper arrangements for the security of trade routes.",
+        "options": [
+          "Only 2",
+          "Neither 1 nor 2",
+          "Only 1",
+          "Both 1 and 2"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-5b2bc13d311f0bb9",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_8f135a4cce7d604d721bcb9a018ae8b4e478a4c356371edcb194778f3116bff0-what-is-the-correct-chronological-order-of-the-sultan-of",
+        "microTopicId": "gs/medieval-history/delhi-sultanate",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "What is the correct chronological order of the Sultan of Sayyid dynasty?\n1. Khizr Khan\n2. Muhammad Shah\n3. Mubarak Shah\n4. Ala-ud-Din Alam Shah",
+        "options": [
+          "1, 4, 2, 3",
+          "1, 2, 3, 4",
+          "1, 3, 2, 4",
+          "1, 3, 4, 2"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-c45c47bfbe7b49c7",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_038c712caec94307f15b8c9cf262f52f6f70d5c5da4ebc938fddd717cdb4f953-given-below-are-two-statements-in-which-one-is-labelled-as",
+        "microTopicId": "gs/medieval-history/vijayanagara-and-bahmani",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Given below are two statements, in which one is labelled as Assertion (A) and the other as Reason (R): Assertion (A): Jaunpur is known as Siraj-e-Hind. Reason (R): Jaunpur was a great centre of education during the Sharqi period. Select the correct answer using the code given below:",
+        "options": [
+          "(A) is false but (R) is true.",
+          "Both (A) and (R) are true and (R) is correct explanation of (A).",
+          "(A) is true but (R) is false.",
+          "Both (A) and (R) are true but (R) is not correct explanation of (A)."
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-4ecd6907afb20001",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_49fb8c2d88ee3c37c83977ef16284d7dbf7dc7e38f9c810e1f9402c3b1001613-consider-the-following-statements-with-reference-to-rudrama",
+        "microTopicId": "gs/medieval-history/cholas-and-the-south",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Consider the following statements with reference to Rudrama and choose the correct statements about her -\n1. Rudrama was fourth independent ruler of Kakatiya dynasty of Warangal.\n2. She defeated Pandyas of South Tamil Nadu, Eastern Ganga rulers of Orissa and Seuna rulers of Devgiri.",
+        "options": [
+          "Neither 1 nor 2",
+          "Only 1",
+          "Both 1 and 2",
+          "Only 2"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-680d5d1e706eb902",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_5467593f8cef2480195b98506150d1fbe632c034cb4fe22d0aa65846e8851f3c-with-reference-to-tulsidas-which-of-the-following",
+        "microTopicId": "gs/art-culture/languages-and-literature",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "With reference to Tulsidas, which of the following statements is/are correct?\n1. Tulsidas was born in village named Rajapur in Banda district.\n2. His wife's name was Geetawali",
+        "options": [
+          "Both (a) and (b)",
+          "Only (b)",
+          "Only (a)",
+          "Neither (a) nor (b)"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-c8f6872f15129ed1",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_35f28f4115e1bf602264942f50f89ae650453ea9d9b2163f6f60de73e78ae774-the-famous-battle-of-haldighati-between-akbar-and-maharana",
+        "microTopicId": "gs/medieval-history/mughals",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "The famous Battle of Haldighati between Akbar and Maharana Pratap was fought in the year :",
+        "options": [
+          "1576 A.D.",
+          "1579 A.D.",
+          "1597 A.D.",
+          "1575 A.D."
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-f927d24a1700bcbf",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_4ab5650e0e3a571839268004db9680990923fbeb4d7c88a99c97ec1a7915bd82-what-is-the-name-of-the-third-volume-of-akbarnama-written",
+        "microTopicId": "gs/art-culture/languages-and-literature",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "What is the name of the third volume of Akbarnama written by Abul Fazl ?",
+        "options": [
+          "Sipah-Abadi",
+          "Sulh-i-Kul",
+          "Manzil-Abadi",
+          "Ain-e-Akbari"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-b5d19757c19523ba",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_b5fb289568a5b1e674f16a7c8704f63aee640410948ae66bb16295663f6ab96c-before-his-death-in-1539-a-d-whom-did-baba-guru-nanak",
+        "microTopicId": "gs/medieval-history/bhakti-and-sufi",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Before his death in 1539 A.D., whom did Baba Guru Nanak choose as his successor ?",
+        "options": [
+          "Guru Angad",
+          "Guru Namdev",
+          "Guru Arjan",
+          "Guru Tegh Bahadur"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-359baaedebfd4429",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_abdabc6f263a956f3a5ae2a880696ecf8f736c206c51074a20263916a39df9d7-consider-the-following-mughal-emperors-and-arrange-them-in",
+        "microTopicId": "gs/medieval-history/mughals",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Consider the following Mughal Emperors and arrange them in chronological order :\nI. Farrukhsiyar\nII. Jahandar Shah\nIII. Bahadur Shah\nIV. Muhammad Shah\nSelect the correct answer using the code given below: Code -",
+        "options": [
+          "I, IV, II, III",
+          "I, III, IV, II",
+          "III, II, I, IV",
+          "IV, II, I, III"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-bcba01f4eba558e8",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_b50ac9b72cfaaace2acc7f9f0469b412a42cce9756ae57d9531ac72e6fae963a-with-reference-to-the-burhan-ul-mulk-saadat-khan-which-of",
+        "microTopicId": "gs/medieval-history/marathas-and-later-states",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "With reference to the Burhan-ul-Mulk Saadat Khan, which of the following statements is/are correct?\n1. Saadat Khan was the founder of Independent state of Awadh.\n2. He took part in the conspiracy against the Sayyid Brothers.\nSelect the correct answer from the code given below : Code -",
+        "options": [
+          "Only 2",
+          "Both 1 and 2",
+          "Neither 1 nor 2",
+          "Only 1"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-36f48d0b53c6f497",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_02e7f22ab434396cd728f155d75cf5e1a39ff713ee4f15b32443ab4554e8e891-which-statements-is-are-true-regarding-lord-curzon-1",
+        "microTopicId": "gs/modern-history/expansion-of-british-rule",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which statements is/are true regarding Lord Curzon?\n1. Establishing the English Empire on granite rock.\n2. Announcement of Calcutta Municipal Act.\nSelect the correct answer the code given below : Code -",
+        "options": [
+          "Both 1 and 2",
+          "Neither 1 nor 2",
+          "Only 2",
+          "Only 1"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-966cbb12ad833242",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_a810805d4825524f7ded379e012be12902adae5635adeb0b52e40098a5cf4ac0-consider-the-following-statements-with-reference-to-bankim",
+        "microTopicId": "gs/modern-history/social-and-religious-reform",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Consider the following statements with reference to Bankim Chandra Chattopadhyay :\n1. He was the first graduate of Calcutta University. 2. 'Sitaram' was his last Novel.\nSelect the correct answer using the code given below:",
+        "options": [
+          "Only 2",
+          "Only 1",
+          "Neither 1 nor 2",
+          "Both 1 and 2"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-6493c177055ed946",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_1de9cc8248fb865901f8f034ed4b621fe7ad4dfba24086a0e8ed6f4f4ad23e9c-given-below-are-two-statements-in-which-one-is-labelled-as",
+        "microTopicId": "gs/modern-history/moderates-and-early-congress",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Given below are two statements, in which one is labelled as Assertion (A) and the other as Reason (R): Assertion (A): The Bengal British Indian Society was founded in 1843 as a result of George Thompson's efforts. Reason (R): George Thompson was brought out from England by Dwarkanath Tagore to organise the political movement. Select the correct answer using the code given below:",
+        "options": [
+          "Both (A) and (R) are true but (R) is not correct explanation of (A).",
+          "(A) is false but (R) is true.",
+          "Both (A) and (R) are true and (R) is correct explanation of (A).",
+          "(A) is true but (R) is false."
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-c86f703a0a89d84e",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_831c3ba92c356d164b6670f3fa5f57c6bfb6c029cf14c89f354648d090c22ba0-which-statement-is-true-regarding-bipin-chandra-pal-1-he",
+        "microTopicId": "gs/modern-history/moderates-and-early-congress",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which statement is true regarding Bipin Chandra Pal?\n1. He was a Brahmo Samaj Leader and Social Reformer.\n2. A weekly magazine named New India was published.\nSelect the correct answer using the code given below: Code -",
+        "options": [
+          "Both 1 and 2",
+          "Only 1",
+          "Neither 1 nor 2",
+          "Only 2"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-3060e70a22efdba0",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_396237a4a8d989376f1a30181b15a102fc95980e4d0501ac877d0ea228848dc1-consider-the-following-statements-with-reference-to-simon",
+        "microTopicId": "gs/modern-history/simon-commission-to-civil-disobedience",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Consider the following statements with reference to Simon Commission\n1. It made two visits to India.\n2. Its second visit was from October 11, 1929 to April 13, 1930.\nSelect the correct answer the code given below : Code -",
+        "options": [
+          "Only 1",
+          "Only 2",
+          "Neither 1 nor 2",
+          "Both 1 and 2"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-e0a391289d069b57",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_9192a42c8f747f0d28d6d0fa4339e2f2d7a4608e85755eb9ddae992cda482907-given-below-are-two-statements-in-which-one-is-labelled-as",
+        "microTopicId": "gs/modern-history/quit-india-and-independence",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Given below are two statements, in which one is labelled as Assertion (A) and the other as Reason (R): Assertion (A): In October 1940, Gandhiji gave call for a limited Satyagraha by a few selected individuals. Reason (R): The Satyagraha was kept limited so as to embrace Britain's war efforts.",
+        "options": [
+          "(A) is false but (R) is true.",
+          "Both (A) and (R) are true but (R) is not correct explanation of (A).",
+          "Both (A) and (R) are true and (R) is correct explanation of (A).",
+          "(A) is true but (R) is false."
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-24df125f77061f69",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_bb0e349eb5acb605944f39589ac60217fd531297589c3570091bff7349087a10-match-list-i-with-list-ii-and-select-the-correct-answer",
+        "microTopicId": "gs/art-culture/painting",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Match List-I with List-II and select the correct answer using the code given below : | List-I (Painting) | List-II (State) | |---|---| | A. Madhubani |\n1. Odisha | | B. Lepakshi |\n2. Maharashtra | | C. Pattachitra |\n3. Andhra Pradesh | | D. Warli |\n4. Bihar | Code -",
+        "options": [
+          "A-4, B-2, C-3, D-1",
+          "A-4, B-1, C-2, D-3",
+          "A-4, B-3, C-2, D-1",
+          "A-4, B-3, C-1, D-2"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-576adf70e3efdf82",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_b9322253daac18aec1b39333a2a82530abb32fe00611cc6c69954f1aacddb64e-match-list-i-with-list-ii-and-select-the-correct-answer",
+        "microTopicId": "gs/art-culture/dance",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Match List-I with List-II and select the correct answer using the code given below : | List-I (Dance) | List-II (State) | | :--- | :--- | | A. Bharatanatyam |\n1. Tamil Nadu | | B. Kuchipudi |\n2. Uttar Pradesh | | C. Sattriya |\n3. Andhra Pradesh | | D. Kathak |\n4. Assam |",
+        "options": [
+          "A-1, B-4, C-3, D-2",
+          "A-3, B-4, C-1, D-2",
+          "A-1, B-2, C-4, D-3",
+          "A-1, B-3, C-4, D-2"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-7eb9540faf32247a",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_775b64e2c23aad4afac6fd5ef5114126f7cc94c0e321ca59b4d67bbefd5c8fda-match-list-i-with-list-ii-and-select-the-correct-answer",
+        "microTopicId": "gs/art-culture/festivals-and-traditions",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Match List-I with List-II and select the correct answer using the code given below : | List-I (Festival) | List-II (State/Union Territory) | | :--- | :--- | | A. Hornbill Festival |\n1. Andhra Pradesh | | B. Sangai Festival |\n2. Manipur | | C. Flamingo Festival |\n3. Ladakh | | D. Hemis Festival |\n4. Nagaland |",
+        "options": [
+          "A-2, B-1, C-3, D-4",
+          "A-4, B-3, C-1, D-2",
+          "A-4, B-2, C-1, D-3",
+          "A-1, B-3, C-4, D-2"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-075c8ee5413c542f",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_3aa2cc60026408f9f68bf7ea1ec4cbbcc1910935cd5ea353a4d3ed62c6a51f86-the-6th-schedule-of-the-indian-constitution-is-related-to",
+        "microTopicId": "gs/polity/fifth-and-sixth-schedules",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "The 6th schedule of the Indian Constitution is related to the administration of Tribal areas of :",
+        "options": [
+          "Assam, Arunchal Pradesh, Tripura & Mizoram",
+          "Assam, Tripura, Nagaland & Mizoram",
+          "Assam, Nagaland, Meghalaya & Mizoram",
+          "Assam, Meghalaya, Tripura & Mizoram"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-3b77f9c836ad9aea",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_30b8131c6a77c918daf2ee9a18a0793d7e9e85aae08cc7094c5d9977a02b0529-consider-the-following-statements-with-reference-to",
+        "microTopicId": "gs/polity/fifth-schedule-and-scheduled-areas",
+        "tag_method": "rule",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Consider the following statements with reference to Scheduled areas :\n1. The President of India notifies Scheduled areas.\n2. State with scheduled areas need to constitute a Tribal Advisory Council.\nSelect the correct answer from the code given below : Code :",
+        "options": [
+          "Neither 1 nor 2",
+          "Only 2",
+          "Both 1 and 2",
+          "Only 1"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-b760a9cb0c7600b3",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_8c81f57cf0e810f4ec95ff7740aaa8088033a83d259808b4128c535f3b58c0a9-which-among-the-following-is-the-correct-order-mentioned-in",
+        "microTopicId": "gs/polity/making-of-the-constitution-and-preamble",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which among the following is the correct order mentioned in Preamble of the Indian Constitution?",
+        "options": [
+          "Socialist, Secular, Sovereign, Democratic",
+          "Sovereign, Socialist, Secular, Democratic",
+          "Secular, Socialist, Sovereign, Democratic",
+          "Sovereign, Secular, Socialist, Democratic"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-f0259141637d243b",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_9093b61a1382d26f52b8805d5fa40f6e3a7973a065082d641c4a181830b6677e-according-to-which-article-of-the-indian-constitution-no",
+        "microTopicId": "gs/polity/fundamental-rights-and-duties",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "According to which Article of the Indian Constitution, — “No citizen shall, on grounds only of religion, race, caste, sex, descent, place of birth, residence or any of them, be ineligible for, or discriminated against in respect of, any employment or office under the State” ?",
+        "options": [
+          "Article 17",
+          "Article 15",
+          "Article 16 (2)",
+          "Article 16 (4)"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-3212efb0f019b72b",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_c7c4208b2833f206058ca1f7321b32d82cc8664f8127daac6a27550cc1058abb-which-of-the-following-pairs-is-not-correctly-matched",
+        "microTopicId": "gs/polity/fundamental-rights-and-duties",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following pairs is not correctly matched? | (Fundamental Rights) | (Articles) | | --- | --- | | (a) Right to Freedom | Articles 19-22 | | (b) Right to Freedom of Religion | Articles 23-24 | | (c) Cultural and Educational Rights | Articles 29-30 | | (d) Right to Equality | Articles 14-18 |",
+        "options": [
+          "Right to Freedom : Articles 19-22",
+          "Right to Freedom of Religion : Articles 23-24",
+          "Cultural and Educational Rights : Articles 29-30",
+          "Right to Equality : Articles 14-18"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-6933af28ca13ce56",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_4a86e97c9bc0867f7c48d1ec54073b7de87cb82d03ad2285b2b5bf91aa19f5ea-which-of-the-following-statement-s-is-are-incorrect-a-part",
+        "microTopicId": "gs/polity/right-to-life-and-personal-liberty",
+        "tag_method": "rule",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which of the following statement/s is/are incorrect? A. Part III on Fundamental Rights of the Constitution is based upon Bill of Rights of the U.S.A. B. \"Right to Die\" is a Fundamental Right under Article 21 of the Constitution. C. Indian Constitution is a complete Federal Constitution. D. Fundamental Rights can be removed under the Indian Constitution.",
+        "options": [
+          "Only B, C and D",
+          "Only C and D",
+          "Only B and C",
+          "Only B"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-04f526c2b6e1304a",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_d343a12b407b50788939e1a0f863e9c0592bcb7e0e7644199ec9168a1791c69e-given-below-are-two-statements-in-which-one-is-labelled-as",
+        "microTopicId": "gs/polity/president",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Given below are two statements, in which one is labelled as Assertion (A) and the other as Reason (R) . Assertion (A) : The constitution vests the Executive Power of the Union in the President of India. Reason (R) : The President of India is the constitutional Head of the State. Select the correct answer using the code given below: Code :",
+        "options": [
+          "(A) is true, but (R) is false.",
+          "Both (A) and (R) are true, but (R) is not correct explanation of (A).",
+          "Both (A) and (R) are true, and (R) is correct explanation of (A).",
+          "(A) is false, but (R) is true."
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-ea96a5bfb206ec23",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_895a1cb870497a22c7745fc847bb416bac87b295c2ef934398a6af2d91df8320-consider-the-following-statements-with-reference-to",
+        "microTopicId": "gs/polity/attorney-general-and-law-officers",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Consider the following statements with reference to Attorney General of India :\n1. He holds office during the pleasure of the Prime Minister.\n2. He is not entitled to the privileges of a Member of Parliament\nSelect the correct answer from the code given below :",
+        "options": [
+          "Only 2",
+          "Neither 1 nor 2",
+          "Only 1",
+          "Both 1 and 2"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-d7c547161c9f2ed3",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_4ed8e5c93d169bd19cd62c1a0206da0950db928dff628f2fb8ded86dc9fc95da-the-lok-sabha-elections-2024-were-held-in-how-many-phases",
+        "microTopicId": "gs/polity/elections-and-political-parties",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The Lok Sabha Elections 2024 were held in how many phases?",
+        "options": [
+          "9 phases",
+          "7 phases",
+          "8 phases",
+          "6 phases"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-42c59256551fe71c",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_a2c1029486c2171da58fd77df2540c845bb0f5a1c5efe166fb843b8cb76c3490-which-one-of-the-following-pairs-article-provision-is-not",
+        "microTopicId": "gs/polity/supreme-court-and-high-courts",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which one of the following pairs (Article- provision) is not correctly matched?",
+        "options": [
+          "Article 124 - Supreme Court to be a Court of Record",
+          "Article 143 - Advisory Jurisdiction of Supreme Court",
+          "Article 132 - Appellate Jurisdiction of Supreme Court",
+          "Article 136 - Special leave to appeal by the Supreme Court"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-5b4f3153b103ab55",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_8e31cf5e6b696407e09ec688d54934990aaddba5fe59c33066938f1712f5db80-which-among-the-following-is-not-a-part-of-the-governing",
+        "microTopicId": "gs/polity/statutory-and-other-bodies",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which among the following is not a part of the Governing Council of NITI Aayog ?",
+        "options": [
+          "Governors of States",
+          "Chief Ministers of Delhi and Puducherry",
+          "Lieutenant Governor of Andaman and Nicobar Islands",
+          "All Chief Ministers of States"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-0fe7dda97e97bcdb",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_0c9ca937e12737f7c0e3c61f4a89fab9e206bc741d25358aa2dd5192dac03c91-which-statement-is-correct-about-panchyati-raj",
+        "microTopicId": "gs/polity/local-government",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which statement is correct about Panchyati Raj?",
+        "options": [
+          "The Panchayat Samiti and Zila Parishad are constituted with directly elected members.",
+          "Minimum age is 18 years to contest the election at the panchayat level.",
+          "Election of the Panchayati Raj Institutions is conducted under the supervision of the State Elections Commission.",
+          "None of the above"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-ac939d0416bf46a9",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_d1dc2cbb9b07776b7d9a32274a98fd1c1019d20e56a068c52111e3c1d80a801b-the-distance-at-which-the-average-radius-of-earth-s-orbit",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The distance at which the average radius of Earth’s orbit subtends an angle of 1 arc second, is known as:",
+        "options": [
+          "1 Fermi",
+          "1 astronomical unit",
+          "1 Parsec",
+          "1 light year"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-5deafb79b85eb396",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_a14c228930271d1d6fca0901bf618e2158e39c272df5f38621e7b0902237c294-which-of-the-following-is-correct",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following is correct?",
+        "options": [
+          "1 metre = 10⁹⁰ nanometre",
+          "1 metre = 10¹⁹ nanometre",
+          "1 metre = 10⁹ nanometre",
+          "None of the above"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-9d13cec6ae8f6ac5",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_c5add287b4490fc0fea44aae73d69a24c70c182282551189888fc064cec0a6cc-which-of-the-following-is-not-a-luminous-object",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following is not a luminous object?",
+        "options": [
+          "Flame of candle",
+          "Moon",
+          "Electric lamp",
+          "Sun"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-8d53ca3d9e28a457",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_afb22cdbb894e5aa9f504462a6fba42428c41c6a6d93e52e82bd165a41eccf0c-the-type-of-mirror-used-in-the-headlight-of-a-car-is",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The type of mirror used in the headlight of a car is:",
+        "options": [
+          "Plane convex mirror",
+          "Concave mirror",
+          "Plane mirror",
+          "Convex mirror"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-c1cc5c7ab17829f8",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_886445a7fedf393671f60ec979b73b1ab9b996db0288c5382660fc76e6be386d-the-reason-for-a-swimming-pool-to-appear-less-deep-than-the",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The reason for a swimming pool to appear less deep than the actual depth is :",
+        "options": [
+          "Reflection",
+          "Light scattering",
+          "Refraction",
+          "None of the above"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-6866cf858a60dcd7",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_56f448d05c3ac9758498ed1422be3f7e73106c92fe50a2469914a6a37022a062-consider-the-following-and-arrange-these-in-increasing",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Consider the following and arrange these in increasing order of frequency :\nI. X-rays\nII. Visible rays\nIII. Infrared rays\nIV. Radio waves\nSelect the correct answer using the code given below :",
+        "options": [
+          "III, II, I, IV",
+          "I, II, III, IV",
+          "II, III, IV, I",
+          "IV, III, II, I"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-cf77eae910602359",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_85b4522f1289f185c15a518b195057de1e9c6505b30260d41cb500bb559e9697-15-bulbs-each-of-200-watt-capacity-in-a-silkyara-tunnel-are",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "15 bulbs each of 200 watt capacity in a Silkyara tunnel are illuminated continuously for 24 hours. The consumption of electricity will be :",
+        "options": [
+          "71 units",
+          "72 units",
+          "73 units",
+          "None of the above"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-53b64b50263f1fc2",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_c2f28d5195c424a3ef0319dce462af3852cedb25992763a2a41ad52d0e385bbe-which-of-the-following-is-not-an-operating-system",
+        "microTopicId": "gs/science-tech/computing-and-it",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which of the following is not an Operating System ?",
+        "options": [
+          "Microsoft Office",
+          "Linux",
+          "Windows",
+          "Unix"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-659e7a0e4aada888",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_9c5a0786537179716864a860d77bb3d89b52741ca6f36409a80798bc3d7f0ec6-a-mac-media-access-control-address-is-bits-long",
+        "microTopicId": "gs/science-tech/computing-and-it",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "A MAC (Media Access Control) address is ________ bits long.",
+        "options": [
+          "128",
+          "48",
+          "64",
+          "32"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-c861301841db9a83",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_6afb3c535484ff1ab4fb8e87a4615995b88ea23208128089b7e35596a7bb4892-intel-core-i9-is-a-type-of",
+        "microTopicId": "gs/science-tech/computing-and-it",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Intel Core i9 is a type of _____.",
+        "options": [
+          "Processor",
+          "Motherboard",
+          "Hard disk",
+          "None of the above"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-574c956841433d2b",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_ec7f98e208f1681acb452cb9651fc5d44cc75272534da5907c408f5a5e05a879-in-march-2025-nasa-astronauts-butch-wilmore-and-sunita",
+        "microTopicId": "gs/science-tech/other-space-missions",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "In March 2025, NASA astronauts Butch Wilmore and Sunita Williams returned to Earth on board SpaceX’s spacecraft named :",
+        "options": [
+          "Challenger",
+          "Dragon",
+          "Columbia",
+          "Discovery"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-3112a71fd50c74da",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_5c25637b519cb03b9d9a153dffd767aab3a5758f72ffc0b9e48d754b15808bf0-india-s-chandrayaan-3-made-a-soft-landing-on-the-moon",
+        "microTopicId": "gs/science-tech/india-s-space-programme",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "India’s Chandrayaan-3 made a soft landing on the moon, making India the _________ country to do so.",
+        "options": [
+          "Second",
+          "Third",
+          "Fourth",
+          "None of the above"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-0512acb5b4311513",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_e1a1c5caacfb05143e8633b1e69417dbe96f5d4a359fd64018b7142a6f3e0a01-which-one-of-the-following-payloads-was-used-in-chandrayaan",
+        "microTopicId": "gs/science-tech/india-s-space-programme",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following payloads was used in Chandrayaan-3 Mission to determine the elemental composition (Mg, Al, Si, K, Ca, Ti, Fe) of lunar soil and rocks around the lunar landing site?",
+        "options": [
+          "ILSA",
+          "LRA",
+          "APXS",
+          "None of the above"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-aeb60f77282bafda",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_dd398b32ca5c5f98fa715caf388b77fe9369658191c6999b9dff51e96417c241-given-below-are-two-statements-in-which-one-is-labelled-as",
+        "microTopicId": "gs/science-tech/other-space-missions",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Given below are two statements, in which one is labelled as Assertion (A) and the other as Reason (R). Assertion (A) : Roscosmos's Luna-25 mission to moon was aimed at ensuring guaranteed access to moon. Reason (R) : Russia and China together are leading International Lunar Research Station (ILRS) against U.S. led Artemis Accord. Select the correct answer from the code given below : Code :",
+        "options": [
+          "(A) is true but (R) is false.",
+          "Both (A) and (R) are true and (R) is correct explanation of (A).",
+          "(A) is false but (R) is true.",
+          "Both (A) and (R) are true but (R) is not correct explanation of (A)."
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-6b5a2dd9f335db05",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_0c230eee47a7c7eada739ca231f70f0bae0a039a2870118b157e2e1f64357bea-in-reference-to-mangalayaan-launched-by-isro-consider-the",
+        "microTopicId": "gs/science-tech/india-s-space-programme",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "In reference to Mangalayaan launched by ISRO, consider the following statements : (I) It is also called as the Mars Orbiter Mission. (II) It was launched in November 2013. Select the correct answer using the code given below : Code :",
+        "options": [
+          "Neither (I) nor (II)",
+          "Only (II)",
+          "Only (I)",
+          "Both (I) and (II)"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-9b7c0bb8efd072a9",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_7b11afb7a3068a443db34c0e6a59a8cfde6ab249b7d1d0ea09f0e54f1b6ed1d0-with-reference-to-the-first-man-made-ruby-laser-which-of",
+        "microTopicId": "gs/science-tech/communication-tech",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "With reference to the first-man made Ruby Laser, which of the following statement/s is/are correct?\n1. Ruby Laser produced pulses of blue light.\n2. Ruby Laser produced pulses of red light.",
+        "options": [
+          "Neither 1 nor 2",
+          "Only 2",
+          "Both 1 and 2",
+          "Only 1"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-6c968ebaa9352b5c",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_485349229feee2dfac5c5099dfcf105a7086d5eb2799dbcdd5479a4bde059d5b-padma-bhushan-2025-awardee-for-science-and-engineering",
+        "microTopicId": "gs/misc/awards",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Padma Bhushan 2025 awardee for Science and Engineering, Vinod Dham is known for his role in the development of:",
+        "options": [
+          "The Pentium Chip",
+          "RISC Computing",
+          "ZiLOG Processors",
+          "SPARC Systems"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-047ce98fa0c2927f",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_97e452da87aabb43b6b690e458b5ecb19e58610d6f6de2ac344fcde591e56f2f-india-s-first-manned-deep-ocean-mission-is-named",
+        "microTopicId": "gs/science-tech/deep-ocean-mission",
+        "tag_method": "rule",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "India’s first manned deep ocean mission is named:",
+        "options": [
+          "Vikramaditya",
+          "Samudrayaan",
+          "Varunayaan",
+          "DIVE India"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-f0f868d306699ec9",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_f52f28d82e88106298237e79e793dedc4c794dcd7c82c01777cca9fdced36d37-consider-the-following-events-and-arrange-them-in-correct",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Consider the following events and arrange them in correct chronological order starting from the earliest to the last activity : (I) Discovery of pi meson (II) Discovery of neutron (III) Discovery of electron (IV) Discovery of proton Select the correct answer from the code given below : Code :",
+        "options": [
+          "(III), (II), (I), (IV)",
+          "(III), (IV), (II), (I)",
+          "(I), (III), (IV), (II)",
+          "(III), (IV), (I), (II)"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-14170a08d93ed10d",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_97fb6632b73acb7565243a20a572900d37d5d99ac3dd87e804bd3821960c3979-consider-the-following-statements-with-reference-to-osmosis",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Consider the following statements with reference to osmosis: (1) If the semipermeable membrane is placed between the solvent and solution, the solvent molecules will flow through the membrane from pure solvent to the solution. (2) The process of flow of solvent is called as reverse osmosis. Select the correct answer using the code given below:",
+        "options": [
+          "Neither (1) nor (2)",
+          "Only (2)",
+          "Only (1)",
+          "Both (1) and (2)"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-3b0f5ae436f90f4f",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_a5a0eb7b0794bbe2af1632bfefa8d23cc05ef81b75c0fb75408842f722fd7381-aqua-regia-is-a-mixture-of-which-of-the-following",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "‘Aqua Regia’ is a mixture of which of the following?",
+        "options": [
+          "HCl and HF",
+          "Concentrated HCl and Concentrated HNO₃",
+          "HCl and HBr",
+          "Concentrated HCl and Concentrated H₂SO₄"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-5e1ca12be9f1874e",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_26feffe4f0e187b0f5ff47358f5da4d06241aa2ec201ce567471f015e231acdc-match-list-i-with-list-ii-and-choose-the-correct-answer",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Match List-I with List-II and choose the correct answer using the codes given below: | List-I (Natural Source) | List-II (Acid) | |---|---| | A. Vinegar | i. Methanoic acid | | B. Tamarind | ii. Lactic acid | | C. Sour milk (curd) | iii. Acetic acid | | D. Nettle sting | iv. Tartaric acid |",
+        "options": [
+          "A-iv, B-i, C-iii, D-ii",
+          "A-iii, B-iv, C-ii, D-i",
+          "A-i, B-iii, C-iv, D-ii",
+          "A-ii, B-iii, C-iv, D-i"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-a12d0faafeed4d74",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_053391613693076da29d86e01b4a262e70b4929a2f944e633842e111d05369bd-what-is-hydroponics",
+        "microTopicId": "gs/agriculture/farming-methods-and-irrigation",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "What is ‘Hydroponics’?",
+        "options": [
+          "Soil conservation",
+          "Grafting a plant",
+          "Study of vegetables",
+          "Growing a plant without soil"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-c68c1c713c4f7f7f",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_53f65942a38da013a861d9bc5bde98ff1fb78f636fc3d4a423bf84ec3824c597-given-below-are-two-statements-one-is-labelled-as-assertion",
+        "microTopicId": "gs/science-tech/cells-and-microorganisms",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Given below are two Statements, one is labelled as Assertion (A) and other is labelled as Reason (R).\n1. Assertion (A): Amphibians can tolerate mixing of oxygenated and deoxygenated blood.\n2. Reason (R): Amphibians are animals with two chambered heart.\nSelect the correct answer using the codes given below:",
+        "options": [
+          "Assertion (A) is false, but Reason (R) is true.",
+          "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+          "Assertion (A) is true, but Reason (R) is false.",
+          "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A)."
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-66d8c706fcf8a24e",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_6be07edeaac27d88a4b968e4d0ed6af867141a11972413a5290ec52d6bc37e79-which-of-the-following-is-not-a-beneficial-insect",
+        "microTopicId": "gs/agriculture/animal-husbandry-and-fisheries",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which of the following is not a beneficial insect ?",
+        "options": [
+          "Helicoverpa armigera",
+          "Bombyx mori",
+          "Laccifer lacca",
+          "Apis mellifera"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-7d6809e480ce39b7",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_772f67c730527a505259e389c7429e93ee2d48cc75af18543cb8570a33cd62a8-plants-that-tolerate-a-wide-range-of-temperatures",
+        "microTopicId": "gs/environment/ecological-concepts",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Plants that tolerate a wide range of temperatures throughout the year, are called :",
+        "options": [
+          "Hekistothermal",
+          "Eurythermal",
+          "Microthermal",
+          "Stenothermal"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-e1e64ff28d1aba6e",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_942145d9907b8980db76e99e547d6c345b8d57189d0a8293c9e35a0f86aa372a-which-of-the-following-are-water-soluble-vitamins",
+        "microTopicId": "gs/science-tech/diseases",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following are water-soluble vitamins ?",
+        "options": [
+          "Vitamins C and D",
+          "Vitamins B and D",
+          "Vitamins B and C",
+          "Vitamins A and B"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-2986035ff4d1f2e3",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_d7376603fc1501538e41c607be7e580cde8f2c7a1e0917806893219a1627be37-which-of-the-following-pairs-fat-oil-is-not-correctly",
+        "microTopicId": "gs/science-tech/diseases",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following pairs (Fat - Oil) is not correctly matched?",
+        "options": [
+          "Mineral oil – Petroleum",
+          "Vegetable fats – Phytosterol",
+          "Mustard oil – Lubricant",
+          "Animal fats – Cholesterol"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-adad4b399fe8d16b",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_5ae415622631b8a54b7f4c6100689dfc8fa34fd2ed2360e0b60359010b06d998-blood-is-a-type-of",
+        "microTopicId": "gs/science-tech/diseases",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Blood is a type of _________.",
+        "options": [
+          "Connective tissue",
+          "Muscular tissue",
+          "Nervous tissue",
+          "Epithelial tissue"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-1035fa5afeb58ff8",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_41babd13d374963e816651a4bf50f3f07bd76cae4df1caed9c03bbe19bec5dd7-kidney-stones-are-formed-due-to",
+        "microTopicId": "gs/science-tech/diseases",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Kidney stones are formed due to :",
+        "options": [
+          "Precipitation of Proteins",
+          "Crystalization of Oxalates",
+          "Deposition of sand particles",
+          "Deposition of Fat"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2023-pyqp-489a15e4fe56078d",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_d3ce59186189cc6acbbfac9b924784bd50a0db2dc877e71ddd54eb8fb1a47718-which-of-the-following-part-of-brain-is-known-as-little",
+        "microTopicId": "gs/science-tech/diseases",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following part of brain is known as ‘little brain’?",
+        "options": [
+          "Medula",
+          "Cerebellum",
+          "Pons",
+          "Cerebrum"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2016-pyqp-6b06742145765f82",
+        "year": 2016,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_85642232c40dc4db8a1dc7346977b1a076490a05c44283aa4e59a58ac3bcc1ec-which-of-the-following-is-not-correctly-matched",
+        "microTopicId": "gs/geography/places-in-the-world",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following is not correctly matched ?",
+        "options": [
+          "Bonn - Rhine",
+          "Cairo - Nile",
+          "New York - Hudson",
+          "Vienna - Volga"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2014-pyqp-4612062ff8ad7280",
+        "year": 2014,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_c789a2b6a252cece58416edeea8d93533952046f9a818c45097c636fa5e5ca6f-the-state-having-highest-scheduled-caste-population-in",
+        "microTopicId": "gs/economics/poverty-and-employment",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "The State having highest Scheduled Caste population in India is :",
+        "options": [
+          "Rajasthan",
+          "Maharashtra",
+          "Madhya Pradesh",
+          "Uttar Pradesh"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2016-pyqp-8d0c7b5cdee86f0e",
+        "year": 2016,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_4c8923f13aed9ec50d14acc32d871136e36ded5a23d4dda8f247402140d788b2-arrange-the-following-states-in-descending-order-of",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Arrange the following States in descending order of urbanization as per 2011 Census and select the correct answer from the codes given below the States :\n1. Kerala\n2. Mizoram\n3. Goa\n4. Tamil Nadu Codes :",
+        "options": [
+          "3, 2, 4, 1",
+          "1, 2, 3, 4",
+          "3, 4, 1, 2",
+          "4, 1, 2, 3"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2016-pyqp-5099426e55c12b81",
+        "year": 2016,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_c29db1ea04bc3cdd3b9c77a1e0f733e5939a1b61a2dfed64d29b661de7f9c057-which-of-the-following-census-years-is-known-as-the-great",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following Census years is known as the 'Great Divide' in the demographic history of India?",
+        "options": [
+          "1901",
+          "1921",
+          "1931",
+          "1941"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2016-pyqp-e0a2567cca28e539",
+        "year": 2016,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_cd3aaee2739e6633df7630d8cf19bef771a309ce5362d21cf945aac79a41f2c1-in-which-of-the-following-cities-of-india-the-first",
+        "microTopicId": "gs/geography/minerals-and-energy-resources",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "In which of the following cities of India, the first synthetic rubber plant of the country was set up?",
+        "options": [
+          "Panipat",
+          "Sonipat",
+          "Chandigarh",
+          "Lucknow"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2014-pyqp-8ff3f8c4acac9e02",
+        "year": 2014,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_186b4e2ef9da0fbb8958044709b4d76c8aa9c406774c6db842653a60c158b769-match-list-i-with-list-ii-and-select-the-correct-answer",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Match List-I with List-II and select the correct answer from the codes given below: | List- I | List- II | |---|---| | A. Jute |\n1. Assam | | B. Tea |\n2. Kerala | | C. Rubber |\n3. West Bengal | | D. Sugarcane |\n4. Uttar Pradesh | Code : | A | B | C | D | |---|---|---|---| | (a) | 3 | 1 | 2 | 4 | | (b) | 4 | 3 | 1 | 2 | | (c) | 2 | 4 | 3 | 1 | | (d) | 1 | 2 | 3 | 4 |",
+        "options": [
+          "A-3, B-1, C-2, D-4",
+          "A-4, B-3, C-1, D-2",
+          "A-2, B-4, C-3, D-1",
+          "A-1, B-2, C-3, D-4"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2014-pyqp-f4c494d3596b302a",
+        "year": 2014,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_23d1b03d312a2c6a23c5d1ca0d6a2e712439d737d1aca1b4048c7592fb489909-the-concept-of-fundamental-rights-as-incorporated-in-the",
+        "microTopicId": "gs/polity/fundamental-rights-and-duties",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The concept of Fundamental Rights, as incorporated in the Indian Constitution has been adopted from-",
+        "options": [
+          "France",
+          "Britain",
+          "United States of America",
+          "Russia"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2013-pyqp-8b176e72178917f2",
+        "year": 2013,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_f1c71978da6a0336909e975a8ca379e871e3b8c85417d815f0bf57cd8228113a-assertion-a-roots-of-urban-poverty-lies-in-rural-areas",
+        "microTopicId": "gs/economics/poverty-and-employment",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Assertion (A) : Roots of urban poverty lies in rural areas. Assertion (B) : Level of education is normally low in rural areas. Consider the above statements and fi nd out the correct answer from the code given below :",
+        "options": [
+          "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+          "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+          "(A) is true, but (R) is false.",
+          "(A) is false, but (R) is true."
+        ]
+      },
+      {
+        "id": "up-ro-aro-2013-pyqp-3a9ce2f9068e0e02",
+        "year": 2013,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_c7d5cc400c214222d5cd5a3dc8d749c485460e2f7d0eff8eea8a1eed2b856b5f-a-state-known-to-be-as-spice-garden-is",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "A state known to be as ‘Spice Garden’ is –",
+        "options": [
+          "Kerala",
+          "Karnataka",
+          "Tami Nadu",
+          "Gujarat"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2014-pyqp-445424266e2b8e92",
+        "year": 2014,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_0aeecc83c094acac16963ee336b849236803bbe9f26a4e2980b606db63f237f0-india-s-national-animal-is",
+        "microTopicId": "gs/polity/making-of-the-constitution-and-preamble",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "India’s National Animal is –",
+        "options": [
+          "Deer",
+          "Elephant",
+          "Tiger",
+          "Lion"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2014-pyqp-9bb21a7bf659e07b",
+        "year": 2014,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_f8c232b85163ad663438993130a371365931488f0db81ed6dbd09c420d6f4fe8-the-gas-used-to-inflate-the-tyres-of-an-aircraft-is",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The gas used to inflate the tyres of an aircraft is –",
+        "options": [
+          "Hydrogen",
+          "Nitrogen",
+          "Helium",
+          "Neon"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2016-pyqp-ac9f8d6df45ecd3b",
+        "year": 2016,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_5264e450f1621bdd90324a5e4db9306967a89eda1915e9b8a5305c5381131212-which-of-the-following-is-not-correctly-matched-fundamental",
+        "microTopicId": "gs/polity/fundamental-rights-and-duties",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following is NOT correctly matched? | Fundamental Right | Article | | --- | --- | | (a) Abolition of Untouchability | Art. 17 | | (b) Protection against arrest and detention | Art. 23 | | (c) Freedom of Religion | Art. 25 | | (d) Protection of Interest of Minorities | Art. 29 |",
+        "options": [
+          "Abolition of Untouchability - Art. 17",
+          "Protection against arrest and detention - Art. 23",
+          "Freedom of Religion - Art. 25",
+          "Protection of Interest of Minorities - Art. 29"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2021-pyqp-391c9d5ae9e2f042",
+        "year": 2021,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q-7024-how-two-identical-bulbs-should-be-connected-to-get-maximum",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "How two identical bulbs should be connected to get maximum light?\n1. Both are connected in series.\n2. Both are connected in parallel.\nSelect the correct answer using the code given below: [U.P. R.O./A.R.O. (Pre) 2021]",
+        "options": [
+          "In case 1 more",
+          "In case 2 more",
+          "Same in both 1 and 2",
+          "Nothing can be said"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2021-pyqp-5c7d69c4c80f215b",
+        "year": 2021,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q-7025-which-of-the-following-nutrient-is-most-useful-for",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following nutrient is most useful for enhancing oil content in mustard crop? [U.P. R.O./A.R.O. (Pre) 2021]",
+        "options": [
+          "Calcium",
+          "Sulphur",
+          "Zinc",
+          "Iron"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2021-pyqp-6a2111b7ddaf45d5",
+        "year": 2021,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q-7026-plants-accept-nitrogen-in-which-form-up-ro-aro-mains-2021",
+        "microTopicId": "gs/environment/plants-and-their-features",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Plants accept nitrogen in which form? [UP RO/ARO (Mains) 2021]",
+        "options": [
+          "Nitrogen gas",
+          "Nitrite",
+          "Nitrate",
+          "Ammonia"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2021-pyqp-a14e3f8f420978a8",
+        "year": 2021,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q-7027-with-reference-to-crop-rotation-which-of-the-following",
+        "microTopicId": "gs/agriculture/farming-methods-and-irrigation",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "With reference to crop rotation, which of the following statements is/are correct?\n1. Deep rooted crops should be followed by the same type of crop.\n2. Legume must be followed by a non-legume.\nSelect the correct answer using the codes given below: [U.P. R.O./A.R.O. (Pre) 2021]",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2021-pyqp-38b02c5a9b2f3b2b",
+        "year": 2021,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q-7028-kashi-lalima-is-the-variety-of-which-of-the-following-crops",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "‘Kashi Lalima’ is the variety of which of the following crops? [UP RO/ARO (Pre) 2021]",
+        "options": [
+          "Carrot",
+          "Okra/Lady finger",
+          "Onion",
+          "Tomato"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2021-pyqp-d0c622881bb7e819",
+        "year": 2021,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q-7433-davinci-and-veritas-two-new-mission-announced-by-nasa-are",
+        "microTopicId": "gs/science-tech/other-space-missions",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "'DAVINCI+' and 'VERITAS' - two new mission announced by NASA, are related to",
+        "options": [
+          "Moon",
+          "Venus",
+          "Mars",
+          "Jupiter"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2021-pyqp-b07f05d2a8eba900",
+        "year": 2021,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_7f99875229e77112e7dfaa740ce4e87316c14156ff5741edd692ed8769665b8c-which-of-the-following-state-started-e-ration-card-service",
+        "microTopicId": "gs/governance/digital-and-other-programmes",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following state started E-ration Card Service the first time?",
+        "options": [
+          "Gujarat",
+          "Maharashtra",
+          "Uttar Pradesh",
+          "Delhi"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2021-pyqp-c458edc7628b7755",
+        "year": 2021,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_4083a951de032aea8e2c39c27684a84f5a271d18a068e8c9d65745d57d6d609c-where-is-indias-first-rubber-based-tyre-metro-is-being-built",
+        "microTopicId": "gs/economics/infrastructure",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Where is India's first rubber based tyre Metro is being built?",
+        "options": [
+          "Ahmednagar",
+          "Surat",
+          "Vadodara",
+          "Nashik"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2021-pyqp-f8096c23a03c7e2b",
+        "year": 2021,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_f0db83380e9502925049d5be59dfa9c48bc113b5f76e37db01468004e15e919b-as-per-the-sdg-india-index-and-dashboard-2020-21-published",
+        "microTopicId": "gs/economics/growth-and-national-income",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "As per the SDG India Index and Dashboard 2020-21 published by the NITI Aayog of India, which one of the following states was not among the top ten states in their performance regarding Sustainable Development Goals?",
+        "options": [
+          "Punjab",
+          "Sikkim",
+          "Uttarakhand",
+          "Goa"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2021-pyqp-dc40e388915518d8",
+        "year": 2021,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_468039218223863a1e22909b9421fe2c5c6fb617c78e05d1830af0dff38d556d-with-reference-to-the-indias-national-youth-festival",
+        "microTopicId": "gs/governance/digital-and-other-programmes",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "With reference to the India's National Youth Festival organised in January 2022, which of the following statements is/are correct?\n1. This was the 20th edition of the National Youth Festival.\n2. It was organised at Puducherry.\nSelect the correct answer using the code given below-",
+        "options": [
+          "Only 1",
+          "Only 2",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2021-pyqp-7456c4c1fd7fc316",
+        "year": 2021,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_8ada37fb803fb30c91b4569434a405f0886bf1e5af7a94bce8f70ad469252395-a-pan-india-campaign-ek-pahal-launched-on-september-17-2021",
+        "microTopicId": "gs/polity/tribunals-and-dispute-resolution",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "A Pan-India Campaign, ‘Ek Pahal’ launched on September 17, 2021 was related to -",
+        "options": [
+          "Justice delivery at doorstep",
+          "Vaccination",
+          "Swachh Bharat, Swasth Bharat",
+          "Use of Green Energy"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2021-pyqp-e2833ca1b8ac4fc0",
+        "year": 2021,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_9ffd947bd02c772ba3db9ca86873c7b413e7c8513e6d3ce0368f088343d7dab7-shabri-sankalp-abhiyan-is-associated-with",
+        "microTopicId": "gs/governance/health-schemes",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "‘Shabri Sankalp Abhiyan’ is associated with -",
+        "options": [
+          "To help those poor people who are below the poverty line",
+          "Empowerment of Women",
+          "A scheme for self help groups",
+          "National Nutrition Mission"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2021-pyqp-6a2c04e6401830d0",
+        "year": 2021,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_081b82bc116560dfc3c416a2cbb66e7b60d375d6862eda0a659801078ec2e33b-which-among-the-following-states-was-awarded-as-the-best",
+        "microTopicId": "gs/governance/rural-and-farm-schemes",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which among the following states was awarded as the best training state for “Van Dhan Vikas Yojana” by the Government of India in August 2021?",
+        "options": [
+          "Nagaland",
+          "Mizoram",
+          "Meghalaya",
+          "Madhya Pradesh"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2021-pyqp-b0eaa5e84607c89a",
+        "year": 2021,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_58a9d794a451874206ffd24e9a2369d5ada4811da27c11a018bafb1be28daa81-italy-launched-it-s-first-mega-food-park-in-india-in-june",
+        "microTopicId": "gs/agriculture/prices-subsidies-and-markets",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Italy launched it’s first “Mega Food Park” in India in June 2021 at which of the following place?",
+        "options": [
+          "Jaipur",
+          "Fanidhar",
+          "Ludhiana",
+          "Kochi"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2021-pyqp-0ac358259c05960a",
+        "year": 2021,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_eb2d0809712dade4421ca6cbaa75077a1de3bcb7fbbd9d205299b50c5817b95f-which-of-the-following-is-not-mentioned-in-the-farmers",
+        "microTopicId": "gs/agriculture/prices-subsidies-and-markets",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following is not mentioned in the 'Farmers Produce, Trade and Commerce Bill 2020' of India?",
+        "options": [
+          "Essential Commodities",
+          "Contract Farming",
+          "Minimum Support Price",
+          "Agricultural Produce Market Committees"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2021-pyqp-12b481be68e218fa",
+        "year": 2021,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_ad14cb0cb0929b5c7a1ce590e3c53b10fc8a08ffe626a9dfa93191a89fd62fcf-east-uttar-pradeshs-first-cable-car-service-has-started-in",
+        "microTopicId": "gs/geography/places-in-india",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "East Uttar Pradesh's first Cable Car Service has started in which of the following district?",
+        "options": [
+          "Etawah",
+          "Maharajganj",
+          "Jaunpur",
+          "Mirzapur"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2021-pyqp-fc3ce3bf08e17165",
+        "year": 2021,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_959b23b993798bbb8a8fdfa0664046ccdd80045976590c83e12d272ffe2a76fe-which-of-the-following-statement-s-is-are-correct-with",
+        "microTopicId": "gs/science-tech/renewable-energy",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following statement/s is/are correct with reference to Indian Railways?\n1. Achieving 100 percent electrification by 2023.\n2. A net zero carbon emission network by 2030\nSelect the correct answer using the code given below - Code -",
+        "options": [
+          "Only (1)",
+          "Only (2)",
+          "Both (1) and (2)",
+          "Neither (1) nor (2)"
+        ]
+      },
+      {
+        "id": "up-ro-aro-2021-pyqp-952a2568ed786d8d",
+        "year": 2021,
+        "exam": "up-ro-aro",
+        "paperUrl": "https://pyq-project.in/pyq/q_671c4c3eefbb391c2cfd8eb910ef9596fd4faf95253d08b969df14b522451b68-which-of-the-following-is-not-one-of-the-twelve-hriday",
+        "microTopicId": "gs/governance/government-bodies",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which of the following is not one of the twelve 'HRIDAY' cities chosen for holistic development of heritage cities?",
+        "options": [
+          "Agra",
+          "Gaya",
+          "Puri",
+          "Warangal"
+        ]
+      }
+    ],
+    "csat": []
+  }
+}

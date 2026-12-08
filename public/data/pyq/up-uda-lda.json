@@ -1,0 +1,2642 @@
+{
+  "papers": {
+    "gs": [
+      {
+        "id": "up-uda-lda-2015-pyqp-0fd7bfd6fbcde93d",
+        "year": 2015,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_02f58f56e6eaef80e7498a4c7d8d01684e9d2c66d31a674b09ffe84b1e18474c-match-list-i-with-list-ii-and-select-the-correct-answer",
+        "microTopicId": "gs/geography/places-in-india",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Match List-I with List-II and select the correct answer using the codes given below the lists: | List-I (Resorts) | List-II (States) | |---|---| | A. Chakrata |\n1. Assam | | B. Haflong |\n2. West Bengal | | C. Kalimpong |\n3. Uttaranchal | | D. Kufri |\n4. Himachal Pradesh |",
+        "options": [
+          "A-1, B-3, C-2, D-4",
+          "A-3, B-1, C-4, D-2",
+          "A-3, B-1, C-2, D-4",
+          "A-1, B-3, C-4, D-2"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2010-pyqp-23eade3f9899a5f1",
+        "year": 2010,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q-7041-biogas-mainly-consists-of-u-p-u-d-a-l-d-a-pre-2010",
+        "microTopicId": "gs/environment/biofuels-and-biofertilisers",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Biogas mainly consists of- [U.P. U.D.A./L.D.A. (Pre) 2010]",
+        "options": [
+          "Carbon dioxide and Hydrogen",
+          "Hydrogen and Methane",
+          "Carbon dioxide and Methane",
+          "Hydrogen and Oxygen"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2010-pyqp-10a37164c97baa42",
+        "year": 2010,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q-7042-match-list-i-with-list-ii-and-select-the-correct-answer",
+        "microTopicId": "gs/science-tech/cells-and-microorganisms",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Match list-I with list-II and select the correct answer using the codes given below the lists: | List-I (Hormones) | List-II (Secreting Gland) | |---|---| | A. Progesterone |\n1. Thyroid | | B. Testosterone |\n2. Pancreas | | C. Thyroxine |\n3. Ovaries (Females) | | D. Insulin |\n4. Testes (Males) | Code: [UP UDA/LDA (Pre) 2010]",
+        "options": [
+          "A-3, B-4, C-1, D-2",
+          "A-4, B-3, C-1, D-2",
+          "A-3, B-4, C-2, D-1",
+          "A-1, B-2, C-3, D-4"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2010-pyqp-bd3c1b7ebca44393",
+        "year": 2010,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q-7043-in-fruits-and-vegetables-wax-emulsion-is-used-for-u-p-u-d-a",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "In fruits and vegetables, wax emulsion is used for- [U.P. U.D.A./L.D.A. (Mains) 2010]",
+        "options": [
+          "Creating shine on fruits and vegetables",
+          "Extension of storage life",
+          "Enhancing the ripening process",
+          "None of the above"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2010-pyqp-55dbcc286ac2294b",
+        "year": 2010,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q-7044-which-one-of-the-following-pairs-is-not-correctly-matched-u",
+        "microTopicId": "gs/science-tech/diseases",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one of the following pairs is not correctly matched? [U.P. U.D.A./L.D.A. (Mains) 2010]",
+        "options": [
+          "Niacin: Pellagra",
+          "Thiamin: Beri-beri",
+          "Vitamin D: Rickets",
+          "Vitamin K: Sterility"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2010-pyqp-ca900cc54114c4ac",
+        "year": 2010,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_cf332745cd7c0a5654022a554d9814c890d686d7ff981a3b7ff97e11f9c7a296-in-june-2012-a-fierce-fire-damaged-the-sacred-site-of",
+        "microTopicId": "gs/medieval-history/bhakti-and-sufi",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "In June, 2012 a fierce fire damaged the sacred site of Dastagir Sahib in Srinagar. Who among the following is known as Dastgir Sahib?",
+        "options": [
+          "Bahauddin Zakariya",
+          "Sayyad Abdul Jilani",
+          "Khwaja Baki Billah",
+          "Qutubuddin Bakhtiyar Kaki"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2010-pyqp-1eafc30992091edb",
+        "year": 2010,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_b916b4bd576479c99df62307791490d0aa24a751380593a7d831c4d345e03910-on-january-2013-government-of-india-has-announced-which",
+        "microTopicId": "gs/governance/welfare-schemes",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "On January 2013, Government of India has announced which changes in Indira Awaas Yojana?\nChoose the correct answer from the codes given below –\n1. The amount for house building in plain areas has been increased to 70,000.\n2. The amount for house building in mountain areas has been increased to 75,000.\n3. Landless residents can get 20,000 to buy residential land.",
+        "options": [
+          "Only 1 and 2 are correct",
+          "Only 3 is correct",
+          "Only 1 is correct",
+          "All 1, 2 and 3 are correct"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2010-pyqp-d795c0bb8890aec6",
+        "year": 2010,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_fd9a95cd8802beb419f25c39746b96db799cca904eccb4644c213ccc9ec50c5c-which-one-of-the-following-states-has-not-been-included-in",
+        "microTopicId": "gs/governance/health-schemes",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which one of the following States has not been included in the list of 'Highly focused States' for family planning?",
+        "options": [
+          "Haryana",
+          "Jammu and Kashmir",
+          "Punjab",
+          "Rajasthan"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2010-pyqp-3aec14abf0a82e96",
+        "year": 2010,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_ed2d1b550add367e1c9ec9a21de88815a27f29734403df39b3ec2ebcc537d83b-the-chairman-of-the-expert-group-established-in-the-context",
+        "microTopicId": "gs/governance/government-bodies",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "The chairman of the expert group established in the context of 'fair and sustainable prices of petroleum products' was-",
+        "options": [
+          "Sitaram Yechury",
+          "Bharat Jhunjhunwala",
+          "Yudh Veer Reddy",
+          "Kirit Parikh"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2010-pyqp-9f34e74c84aa8cb2",
+        "year": 2010,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_180079b14bd68af834bd0cd1c6bc70f8dd010d68242f41ef7c74fee03c32488f-according-to-forbes-india-richest-list-november-2010-who-is",
+        "microTopicId": "gs/misc/people-in-the-news",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "According to Forbes India Richest List (November, 2010) who is the richest woman of India ?",
+        "options": [
+          "Mrinalini Sarabhai",
+          "Namrata Bhartia",
+          "Savitri Jindal",
+          "Rajshree Pathy"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2010-pyqp-eda950a02ebb604f",
+        "year": 2010,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_4ac7c5bb9408c5d6d07470d8c75ec488c7b9b7ecf34500edd999038c82ed71ad-which-of-the-three-performing-art-forms-has-been-included",
+        "microTopicId": "gs/art-culture/unesco-heritage",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the three performing art forms has been included by UNESCO in the Intangible cultural heritage of humanity?\n1. Mudiyett of Kerala\n2. Chhau of East-India\n3. Kalbeliya of Rajasthan\n4. Kuchipudi of Andhra Pradesh",
+        "options": [
+          "1, 2 and 4",
+          "2, 3 and 4",
+          "1, 3 and 4",
+          "1, 2 and 3"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2010-pyqp-8fbca23bf8c4fe10",
+        "year": 2010,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_95132bb188d14c1cb97289444b90bdcd98cab32de49bf22acf2a0c2d66bfaca2-during-his-stay-in-delhi-in-november-2010-president-barak",
+        "microTopicId": "gs/misc/unclassified",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "During his stay in Delhi in November 2010, President Barak Obama went to see –",
+        "options": [
+          "Humayun's Mausoleum",
+          "Jama Masjid",
+          "Qutub Minar",
+          "Red Fort"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2010-pyqp-f36bf58529e8e382",
+        "year": 2010,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_d928f067d1532578f90b929be14d2bf01c88d2bc43404823c731aca7d73515b1-which-of-the-following-statements-is-not-true-1-according",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following statements is not true:\n1. According to final data of Census 2011, the population of Uttar Pradesh is more than the population of Brazil.\n2. Mary Kom won bronze medal in London Olympics 2012 in Boxing.\n3. World Breastfeeding Week 2012 was observed from August 1 to 7.\n4. The flag bearer of the Indian team was Vijay Kumar at the inauguration ceremony of London Olympics 2012.",
+        "options": [
+          "According to final data of Census 2011, the population of Uttar Pradesh is more than the population of Brazil.",
+          "Mary Kom won bronze medal in London Olympics 2012 in Boxing.",
+          "World Breastfeeding Week 2012 was observed from August 1 to 7.",
+          "The flag bearer of the Indian team was Vijay Kumar at the inauguration ceremony of London Olympics 2012."
+        ]
+      },
+      {
+        "id": "up-uda-lda-2010-pyqp-5f22c802ccafa855",
+        "year": 2010,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_65066fbc45a44cfd9c8117affa2a74fd8d498b105bbc2715bd17050f3b84b696-indias-largest-tigers-habitat-is-at",
+        "microTopicId": "gs/environment/protected-areas",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "India's largest Tiger's habitat is at –",
+        "options": [
+          "Andhra Pradesh",
+          "Karnataka",
+          "Madhya Pradesh",
+          "Tamil Nadu"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2010-pyqp-c01a286591b2ec36",
+        "year": 2010,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_c58f1e0837e12f4456acfc60ab2d1e11341b0e232138aa2ab593cfa8fe97509b-which-of-the-following-statements-is-not-true",
+        "microTopicId": "gs/misc/unclassified",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following statements is not true?",
+        "options": [
+          "The well known 'God Particle' is Higgs Boson",
+          "Daman and Diu is the smallest Union Territory according to area",
+          "Kulandei Francis is the most recent winner of the Ramon Magsaysay Award in India",
+          "India has won the 7 bronze medals in the London Olympic of 2012."
+        ]
+      },
+      {
+        "id": "up-uda-lda-2010-pyqp-a9298ce2722af974",
+        "year": 2010,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_3d7066ec356d1a4ceee0777f37212090c53db9d383964d1b642868d9f5e23193-which-of-the-following-pairs-is-not-correctly-matched-with",
+        "microTopicId": "gs/international-relations/economic-groupings-and-treaties",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following pairs is not correctly matched with reference to the 4 th BRICS Summit held in March, 2012? | (Country) | (Representative) | |---|---| | (a) Brazil | – Dilma Rousseff | | (b) China | – Hu Jintao | | (c) Russia | – Vladimir Putin | | (d) South Africa | – Jacob Zuma |",
+        "options": [
+          "Brazil – Dilma Rousseff",
+          "China – Hu Jintao",
+          "Russia – Vladimir Putin",
+          "South Africa – Jacob Zuma"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2010-pyqp-445ac6d62932dcc1",
+        "year": 2010,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_ddb7d6b65181e42eb39e60db49dae07d6a36b4a67b869e2f80f841618d3693bd-which-of-the-following-years-was-declared-by-the-united",
+        "microTopicId": "gs/international-relations/united-nations-and-its-agencies",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which of the following years was declared by the United Nations General Assembly (U.N.G.A.) as the ‘International Rice Year’ (I.Y.R.)?",
+        "options": [
+          "2004",
+          "2005",
+          "2008",
+          "2009"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2010-pyqp-675ded7ed98ee534",
+        "year": 2010,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_5ff00a1d90543ae4bef99bc96c3e1e66ff4976e825e826cf085b8ee36779f1a4-the-17th-asean-summit-was-concluded-in-the-last-week-of",
+        "microTopicId": "gs/international-relations/asean-regional-cooperation",
+        "tag_method": "rule",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The 17th ASEAN Summit was concluded in the last week of October, 2010 in :",
+        "options": [
+          "Bangkok",
+          "Hanoi",
+          "Jakarta",
+          "Singapore"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2010-pyqp-f93763dfc46d6ca4",
+        "year": 2010,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_b42b9ef44bad5dc670386247ccabb109eef2c947f95d1e026008a5715b769f61-who-among-the-following-became-the-prime-minister-of-japan",
+        "microTopicId": "gs/international-relations/places-in-the-news",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Who among the following became the Prime Minister of Japan in December, 2012?",
+        "options": [
+          "Naoto Kan",
+          "Shinzo Abe",
+          "Taro Aso",
+          "Yasuo Fukuda"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2010-pyqp-6ae6d0a9f7821d67",
+        "year": 2010,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_62335ddb45997871a25ac1c380d424ced89b6999ff758c761a0aa6e5a67f0274-what-is-the-name-of-the-chief-justice-of-sri-lanka-who-was",
+        "microTopicId": "gs/international-relations/places-in-the-news",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "What is the name of the Chief Justice of Sri Lanka who was dismissed after his impeachment in January, 2013?",
+        "options": [
+          "Chandrika Bandaranaike",
+          "Shirani Bandaranayke",
+          "Sunetra Bandaranaike",
+          "Luisa Dias Bandaranaike"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2010-pyqp-1118688543ad6e71",
+        "year": 2010,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_d52e88fe69cc6448938d1f18e91ecb14ed1af4d4f20029f47f22161ede532ae4-which-of-the-following-is-the-newest-country-of-the-world",
+        "microTopicId": "gs/geography/places-in-the-world",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following is the newest country of the world?",
+        "options": [
+          "Eritrea",
+          "Ethiopia",
+          "Congo",
+          "South Sudan"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2010-pyqp-2ac916174aeeb713",
+        "year": 2010,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_61df30c10ff98d4d097eaf98b9d82e1506af56e231113ebcdb65ccb21539c623-indian-american-nikki-haley-elected-governor-in-november",
+        "microTopicId": "gs/international-relations/places-in-the-news",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Indian-American, Nikki Haley, elected governor in November, 2010 of:",
+        "options": [
+          "Illinois",
+          "North Carolina",
+          "South Carolina",
+          "Virginia"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2014-pyqp-6b5d8c2aba4d09d4",
+        "year": 2014,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_9a76886a1765462fcf3bf0c3aa3f8527cf40c760435d6a3a45c0faf85debb74a-indian-institute-of-ecology-and-environment-is-situated-in",
+        "microTopicId": "gs/environment/environmental-bodies",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Indian Institute of Ecology and Environment is situated in which of the following cities ?",
+        "options": [
+          "New Delhi",
+          "Thiruvananthapuram",
+          "Kolkata",
+          "Jodhpur"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-d75d16611fdff7ed",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q-7039-which-of-the-following-is-the-procedure-for-a-biogas-plant",
+        "microTopicId": "gs/environment/biofuels-and-biofertilisers",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which of the following is the procedure for a biogas plant? [U.P. U.D.A./L.D.A. (Pre) 2013]",
+        "options": [
+          "Fermentation",
+          "Reduction",
+          "Hydrogenation",
+          "Polymerization"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-341d7bbccfa36967",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q-7040-which-of-the-following-is-the-by-product-derived-from-the",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following is the by-product derived from the refining process of petroleum? [U.P. U.D.A./L.D.A. (Pre) 2013]",
+        "options": [
+          "Petrol",
+          "Charcoal",
+          "Coal",
+          "Asphalt"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-866890d99113402a",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_5b1c6aa919db6801e028c2153decb851625b71fce55d019c172378911bd291d4-which-of-the-following-countries-was-affected-by-hurricane",
+        "microTopicId": "gs/geography/places-in-the-world",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following countries was affected by Hurricane Sandy in 2012?",
+        "options": [
+          "Mexico",
+          "Columbia",
+          "USA",
+          "Brazil"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-e0a89e62421027cb",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_c6e0edca5e17bd259d2de8527c4af218e6f8ee8bf12192094abccd586fb9a2a2-which-of-the-following-films-has-won-the-golden-globe-award",
+        "microTopicId": "gs/misc/awards",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which of the following films has won the Golden Globe Award for Best Film in the Drama category announced in January 2013?",
+        "options": [
+          "Argo",
+          "Life of Pi",
+          "Lincoln",
+          "SkyFall"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-c1783892ed262056",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_389d2a4613af51e877345f6163084b1daaf6952b69dc6008c5c5e9ac21565f4c-in-the-year-2010-11-at-2004-05-prices-which-of-the",
+        "microTopicId": "gs/economics/growth-and-national-income",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "In the year 2010-11 (at 2004-05 prices), which of the following is the Per Capita Income in India?",
+        "options": [
+          "Rs. 30,525",
+          "Rs. 33,626",
+          "Rs. 34,443",
+          "Rs. 35,993"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-878ee1e0055746f7",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_faa9860a80aec1834bc3ee85daedc5118b6abd4be8789c1fd998d716ee0cac56-sustainable-development-is-a-case-of-inter-generational",
+        "microTopicId": "gs/economics/economic-concepts",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Sustainable development is a case of inter-generational sensibilities in respect of use of –",
+        "options": [
+          "Natural resources",
+          "Material resources",
+          "Industrial resources",
+          "Social resources"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-75a2f685e1112366",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_718399030a1ad5e20a949536a3a9e1311cdc7b41f9e944b2785bba271f65b060-inclusive-growth-is-not-expected-to-increase-from-which-one",
+        "microTopicId": "gs/economics/economic-concepts",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Inclusive growth is not expected to increase from which one of the following?",
+        "options": [
+          "High growth rate of National Income",
+          "Rural development",
+          "Agriculture development",
+          "Adequate credit to farmers"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-619bc2c40395f41b",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_20a62315b3f2dcfd34d56679b92ab37eeaa09962996639cf55be03ed96714b18-which-of-the-following-indian-public-sector-undertaking-has",
+        "microTopicId": "gs/economics/industry",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following Indian public sector undertaking has not received the 'Maharatna' status given to four 'Navratna' companies?",
+        "options": [
+          "SAIL",
+          "BEL",
+          "ONGC",
+          "NTPC"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-e57a62f3a66f2c2d",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_24b761b51d07eb63501b80a0254ff18d2d2c999c9bee966f93307d3aecc5214a-which-one-of-the-following-is-a-hindrance-in-the-process-of",
+        "microTopicId": "gs/economics/banks-and-banking",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one of the following is a hindrance in the process of financial inclusion?",
+        "options": [
+          "low income",
+          "illiteracy",
+          "lack of banks’ branches",
+          "all of the above"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-d0474309213ff2f0",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_23a68c3ddfb4971120f85e5b432fd248cde8902cca0ebed401a3004393ffe0ee-who-among-the-following-was-the-chairman-of-the-committee",
+        "microTopicId": "gs/economics/banks-and-banking",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Who among the following was the Chairman of the ‘Committee on Financial Inclusion’ constituted in January 2005?",
+        "options": [
+          "C. Rangarajan",
+          "D. Subbarao",
+          "M.S. Ahluwalia",
+          "Kamal Nath"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-adbe3994f6523645",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_3604863b5c3902ffe46de5cbb8d250f706fa00064cd715ba108eba2dcd99cc6a-which-one-of-the-following-was-fi-rst-to-concentrate-on",
+        "microTopicId": "gs/economics/poverty-and-employment",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which one of the following was fi rst to concentrate on human aspect of development?",
+        "options": [
+          "United Nations Development Programme",
+          "Integrated Rural Development Programme",
+          "World Development Report",
+          "Community Development Programme"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-43300d2ba6d625bc",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_3e84eca464b8eecca9fda9f2f73fe2007d3bb1f91e2015e47fa66dc208e1e349-according-to-the-united-nations-development-programme",
+        "microTopicId": "gs/economics/poverty-and-employment",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "According to the United Nations Development Programme report published in 1990, which one of the following is not included in the calculation of Human Development Index (HDI)?",
+        "options": [
+          "Per Capita Income",
+          "Urbanization",
+          "Literacy",
+          "Life Expectancy"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-aaca41884759cfe6",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_d2b10136dee2d832d6fa26c938545af4069cb067e0604c64662bb94cd3bf51d1-which-of-the-following-states-had-the-highest-human",
+        "microTopicId": "gs/economics/economic-indices",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which of the following States had the highest Human Development Index in 2008?",
+        "options": [
+          "Uttar Pradesh",
+          "Jharkhand",
+          "Odisha",
+          "Bihar"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-680c38f416c860ce",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_9f612b761e4e680b3b0c26dd14edf7d56ab4cb87d6b534b093f4632822654586-during-which-five-year-plan-the-national-rural-health",
+        "microTopicId": "gs/governance/health-schemes",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "During which Five Year Plan the National Rural Health Mission was launched ?",
+        "options": [
+          "Sixth",
+          "Ninth",
+          "Tenth",
+          "Eleventh"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-3b9ccef148c03446",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_a09c116cafedac729a6d0bb215f316392f0abde0dc00af3095d9e375af81472f-which-one-of-the-following-is-the-public-expenditure-on",
+        "microTopicId": "gs/governance/health-schemes",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which one of the following is the public expenditure on health as a percentage of GDP in 2009-10 in India?",
+        "options": [
+          "0.59%",
+          "1.09%",
+          "1.59%",
+          "2.09%"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-bf39ae2842f0c806",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_e8ff499ab898c68bf2004142f9476ddda1f887f271444a8a5dd1a2b63eb46be9-which-one-of-the-following-is-not-a-social-security",
+        "microTopicId": "gs/governance/welfare-schemes",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following is not a social security programme?",
+        "options": [
+          "Aam Aadmi Bima Yojana (AABY)",
+          "National Health Insurance Scheme",
+          "Swarnajayanti Shahari Rozgar Yojana (SJSRY)",
+          "Unorganised Workers’ Social Security Act"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-3a51b291b7d752fc",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_93404023cc47244e9b99db509c389aef13d8755c0852597119d1810c02cc0549-which-one-of-the-following-is-not-under-the-minimum-needs",
+        "microTopicId": "gs/governance/welfare-schemes",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which one of the following is not under the Minimum Needs Programme?",
+        "options": [
+          "Rural Water Supply",
+          "Social Forestry",
+          "Rural Education",
+          "Improvement of urban slums"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-9b17ccfd383eecdf",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_a0414e96939238e9378a05abc11a2dce58e1927d2bfcc3d32d514366b854af72-eleventh-five-year-plan-aims-to-reduce-the-poverty-ratio-by",
+        "microTopicId": "gs/economics/poverty-and-employment",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Eleventh Five Year Plan aims to reduce the poverty ratio by what percentage by the year 2012?",
+        "options": [
+          "2.0%",
+          "2.5%",
+          "10.0%",
+          "15.0%"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-46d934057e975de7",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_665fc100bbf78fe8487fc22dc03d28f1d1420da6ba606005ac39b4d5ffc4ac23-consider-the-following-statements-regarding-public",
+        "microTopicId": "gs/governance/government-bodies",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Consider the following statements regarding Public Distribution Systems :\n1. The main objective was to provide essential commodities at subsidized prices.\n2. It was started as a price support program.\n3. Food subsidy is provided by the State Governments. Which of these statements is/are correct?",
+        "options": [
+          "1, 2 and 3",
+          "1 and 2",
+          "1 and 3",
+          "3 only"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-50ed5faededebf1f",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_b791d76f555d7f56879549559be80ae223e980e2fdf90e78678457ffae5eca0a-which-country-has-the-largest-share-in-international-trade",
+        "microTopicId": "gs/economics/trade-and-balance-of-payments",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which country has the largest share in international trade?",
+        "options": [
+          "China",
+          "France",
+          "Germany",
+          "U.S.A."
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-4eb11514c5f9dc8f",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_f6f8366c3f8f34f1277252dae910bbf3d69e435de50ee80cb1990db3e9751b65-according-to-the-census-2001-which-of-the-following-union",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "According to the Census 2001, which of the following Union Territories of India had the highest literacy rate?",
+        "options": [
+          "Delhi",
+          "Chandigarh",
+          "Lakshadweep",
+          "Pondicherry"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-9b05739a78389519",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_4b35847b9fc946f4e97ecca395b493da4e768058025d5859736613854c5e3ed5-which-one-of-the-following-pairs-is-not-correctly-matched",
+        "microTopicId": "gs/economics/poverty-and-employment",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one of the following pairs is not correctly matched? | Census Year | | Sex-Ratio in India | |---|---|---| | (a) 1951 | – | 946 | | (b) 1971 | – | 930 | | (c) 1991 | – | 927 | | (d) 2011 | – | 925 |",
+        "options": [
+          "1951 – 946",
+          "1971 – 930",
+          "1991 – 927",
+          "2011 – 925"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-4d996550561f07ad",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_ba467bc7bf6aae0591e3f21e155c2f4f539026af23f4de54fb556cbcc44b1659-if-the-birth-and-death-rates-are-the-same-and-there-is-no",
+        "microTopicId": "gs/economics/poverty-and-employment",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "If the birth and death rates are the same and there is no internal or external migration, then there is no change in the population, this is known as :",
+        "options": [
+          "Steady population",
+          "Zero population growth",
+          "Dynamic population",
+          "Stability of Population"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-f3211509df33d7f7",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_cfb630482ea4fbe6a0c94f0ad9947c0b67a9e80d6c00e1e28c51886394445836-which-of-the-following-states-has-started-the-death-census",
+        "microTopicId": "gs/economics/poverty-and-employment",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which of the following States has started the death Census?",
+        "options": [
+          "Karnataka",
+          "Kerala",
+          "Andhra Pradesh",
+          "Himachal Pradesh"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-d79718a0ee0b248b",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_c6fe0086fbef032d9df18c4cbae6b9677cce6d939d60a129e34325bef64ce39f-which-one-of-the-following-is-not-related-to-environmental",
+        "microTopicId": "gs/environment/environmental-laws-and-policies",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which one of the following is not related to environmental protection ?",
+        "options": [
+          "Sustainable Development",
+          "Poverty Alleviation",
+          "Air conditioning",
+          "Use of Paper Bags"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-e6f8c31805a022c6",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_166a078b926f50cbe53708658a354f6350c86e3988f7b753cd64d738fe515edc-the-environment-protection-act-of-india-was-enacted-in",
+        "microTopicId": "gs/environment/environmental-laws-and-policies",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The Environment (Protection) Act of India was enacted in–",
+        "options": [
+          "1981",
+          "1986",
+          "1995",
+          "2000"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-b4db042906f381c7",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_0b42fbf34f86573a651a77e5f3c88be117056a2e6833dd75bbd5599e9db66ac2-which-of-the-following-does-not-help-to-maintain-ecological",
+        "microTopicId": "gs/environment/ecological-concepts",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which of the following does not help to maintain ecological balance?",
+        "options": [
+          "Cutting forest",
+          "Afforestation",
+          "Rainwater Management",
+          "Biosphere Reserves"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-d0505de8c07c443d",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_5099135a3b90a5b778cde453a908c9bcf0de4fd9da3bbe08713dc4421f24db13-which-one-of-the-following-is-known-for-cleaning-a-polluted",
+        "microTopicId": "gs/environment/air-pollution",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which one of the following is known for cleaning a polluted environment?",
+        "options": [
+          "Oxygen",
+          "Rain",
+          "Nitrogen",
+          "Air"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-e6f181bf69a39cea",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_472a0fa5086d507836534a64ba9def59960e3f169fd6002bde0878e28e914f96-meghalaya-plateau-is-the-part-of",
+        "microTopicId": "gs/geography/india-s-physiography",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Meghalaya plateau is the part of –",
+        "options": [
+          "Himalayan Range",
+          "Peninsular Plateau",
+          "Mountains of Eastern Ghats",
+          "Satpura Range"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-282e48fbabfb9fb1",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_433c9936026566358a21c60d2abd028c3618ca8ea95cd370136794dc8bc5424f-from-which-of-the-following-coasts-the-mean-sea-level-of",
+        "microTopicId": "gs/geography/india-s-physiography",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "From which of the following coasts the mean sea level of India is measured?",
+        "options": [
+          "Mumbai",
+          "Chennai",
+          "Kochi",
+          "Visakhapatnam"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-4cc64ba75bad720c",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_171db3087a2ea041de04ce52142f96d5e3ab498d65cafcd37548be4a63568405-which-of-the-following-is-a-coral-island",
+        "microTopicId": "gs/geography/india-s-physiography",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following is a coral island?",
+        "options": [
+          "New Moore",
+          "Car Nicobar",
+          "Andaman",
+          "Lakshadweep"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-ed713873b2b3e285",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_37b09875314a6da4ba87e24f1f386515c1cc0712c5a08dcc53d138492e2f9ee7-which-one-of-the-following-is-one-of-the-remotest-islands",
+        "microTopicId": "gs/geography/india-s-physiography",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following is one of the remotest islands from Indian coast?",
+        "options": [
+          "Bhatkal",
+          "Arnala",
+          "Minicoy",
+          "Henry"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-01401c591ce6b907",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_ee20eb5eb15a589a8929d1f7973a1925f4ea91c931870f5c69407d438daac3f7-the-ganga-river-is-an-example-of",
+        "microTopicId": "gs/geography/rivers-and-drainage",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "The Ganga river is an example of :",
+        "options": [
+          "The Antecedent Drainage",
+          "Consequent Drainage System",
+          "Superimposed Drainage System",
+          "Subsequent Drainage System"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-0074b4a827b1ab56",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_570c052f2e83f7723fb3d18084cdf9508cbe0bdf8e21663804d9c1f087ff5f02-along-which-of-the-following-river-banks-the-famous-temple",
+        "microTopicId": "gs/geography/rivers-and-drainage",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Along which of the following river banks the famous temple of Badrinath is located?",
+        "options": [
+          "Alaknanda",
+          "Bhagirathi",
+          "Mandakini",
+          "Ganga"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-6dcc2c2b5c5f7627",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_3bb958f9fb4fd66f2b978beba11316cdbd81a4aeb410b26d7986e91a2eaeecbb-which-of-the-following-rivers-passes-through-a-rift-valley",
+        "microTopicId": "gs/geography/rivers-and-drainage",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following rivers passes through a rift valley?",
+        "options": [
+          "Krishna",
+          "Godavari",
+          "Tapi",
+          "Cauvery"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-921edeabdc836f8a",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_ad71fdeb581b58d1b5feeb8724b358a952770ff49b7968e8e5032d49a0319342-which-one-of-the-following-is-the-longest-river-of",
+        "microTopicId": "gs/geography/rivers-and-drainage",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following is the longest river of Peninsular India?",
+        "options": [
+          "Krishna",
+          "Cauvery",
+          "Godavari",
+          "Mahanadi"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-db083d04f9d50d86",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_cb90a9b86b3c9a753854b4a246b5539314f6b884dd534457c6e59b2a12bd00da-which-of-the-following-rivers-is-most-polluted",
+        "microTopicId": "gs/geography/rivers-and-drainage",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following rivers is most polluted?",
+        "options": [
+          "Gomati",
+          "Periyar",
+          "Damodar",
+          "Mahanadi"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-75e09b2a9ce3f6b9",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_61e668e17b98404c846c954b973716df60bd91197bf6216de37227af29b739f6-which-of-the-following-river-is-notorious-for-maximum",
+        "microTopicId": "gs/geography/rivers-and-drainage",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following river is notorious for maximum shifting of its course?",
+        "options": [
+          "Ganga",
+          "Kosi",
+          "Damodar",
+          "Gomati"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-766b35604d063c7d",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_d91e1443d70048ae3dbe1588a87cd13cc331efadaa8db0e3c313ebf8c77fb4f5-leh-is-located-on-the",
+        "microTopicId": "gs/geography/places-in-india",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Leh is located on the –",
+        "options": [
+          "Right bank of River Jhelum.",
+          "Left bank of River Jhelum.",
+          "Right bank of River Indus (Sindhu)",
+          "Left bank of River Indus (Sindhu)"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-ea5b5ba205fc7662",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_8e44f47b141c514a5a2b9faac3086c0e30e4ab66dc3f61d1f20b33051a7c5c9f-which-one-of-the-following-river-projects-utilizes-the",
+        "microTopicId": "gs/geography/rivers-and-drainage",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which one of the following river projects utilizes the water of the Pong barrage of Beas river?",
+        "options": [
+          "Indira Gandhi Canal Project",
+          "Pochampad Project",
+          "Mayurakshi Project",
+          "Nagarjuna Sagar Project"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-97df5c9cb1e43ddc",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_e0986ac6925d54c2193dbeabf5fd835b106fd4840bfa49784a4499a2f782a4fe-the-first-hydropower-station-in-india-was-commissioned-at",
+        "microTopicId": "gs/geography/minerals-and-energy-resources",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "The first hydropower station in India was commissioned at-",
+        "options": [
+          "Darjeeling",
+          "Shivasamudram",
+          "Mohra",
+          "Khopoli"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-682048334172e6bb",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_329547e02f6be4529b26899d5d3d63f0689716327fef0db7408407e0fc7baae8-which-of-the-following-pairs-is-not-correctly-matched",
+        "microTopicId": "gs/geography/rivers-and-drainage",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following pairs is not correctly matched?",
+        "options": [
+          "Sardar Sarovar Dam - Narmada river",
+          "Tilaiya Dam - Konar river",
+          "Gandhi Sagar Dam - Chambal river",
+          "Nagarjuna Sagar Dam - Krishna river"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-61d5e4eeda476176",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_a9c2846bffd3192ae835f527d17905448e897ba28710478a4f618e30ff0ea6d9-which-of-the-following-crops-has-the-largest-percentage-of",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following crops has the largest percentage of irrigated area of its net sown area in India?",
+        "options": [
+          "Wheat",
+          "Rice",
+          "Oilseed",
+          "Sugarcane"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-4bcc18c2e4a49a9e",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_a8b343103d389df9c5c3817ddf1bb155ed0c71e96fcc85538cca5c79f2a249ad-which-of-the-following-is-a-major-producer-of-cashew-nut",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following is a major producer of cashew nut?",
+        "options": [
+          "Goa",
+          "Maharashtra",
+          "Kerala",
+          "Karnataka"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-44602e23829cb3b6",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_6b2088a4b13db269f727317f32ad41f7701e7ecdda310bf79ab903c553f9d110-largest-deposit-of-lignite-coal-is-found-in-india-at",
+        "microTopicId": "gs/geography/minerals-and-energy-resources",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Largest deposit of lignite coal is found in India at –",
+        "options": [
+          "Jharkhand",
+          "Odisha",
+          "Jammu and Kashmir",
+          "Tamil Nadu"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-3a952f22d76ed608",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_fc5d969eac065f8a4724fd776c54072c40e70b99ea45ed2b687b92861afa070e-where-was-the-first-oil-well-drilled-in-india",
+        "microTopicId": "gs/geography/minerals-and-energy-resources",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Where was the first oil well drilled in India?",
+        "options": [
+          "Digboi",
+          "Makum",
+          "Naharkatiya",
+          "Lakwa"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-d31e3c7507d5b437",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_504ef4cc73d231cf8dba965dd8858d32636ea07f871d6a4aba7c2ce4f79fdd26-most-of-the-production-of-natural-gas-in-india-comes-from",
+        "microTopicId": "gs/geography/minerals-and-energy-resources",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Most of the production of natural gas in India comes from :",
+        "options": [
+          "Andhra Pradesh Coast",
+          "Gujarat Coast",
+          "Bombay High",
+          "Tamil Nadu Coast"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-aa29a53d0ada89cc",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_3e882b0dcf4f0e2e38153ff31d25da446ee339abb83437d3b21ddb6e0f1c06ea-which-of-the-following-minerals-occurs-in-kerala-abundantly",
+        "microTopicId": "gs/geography/minerals-and-energy-resources",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following minerals occurs in Kerala abundantly?",
+        "options": [
+          "Tin",
+          "Manganese",
+          "Mica",
+          "Monazite"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-6d9467ea0099b46f",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_e42761c32a5b2a705b911c87f66ee98dc680d22bc796fa3fe05063e9caa5d8e7-the-share-of-nuclear-energy-generated-in-india-in-the-total",
+        "microTopicId": "gs/science-tech/nuclear-energy",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The share of nuclear energy generated in India in the total energy generated approximately is :",
+        "options": [
+          "2%",
+          "3%",
+          "4%",
+          "5%"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-dd0691b9d96541e8",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_e019741e11d4f12e95e21d19a6f64c7fb0c115f97cc10363758c27fc9a872253-which-among-the-following-ranks-first-in-wind-power",
+        "microTopicId": "gs/geography/minerals-and-energy-resources",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which among the following ranks first in wind power generation?",
+        "options": [
+          "Gujarat",
+          "Maharashtra",
+          "Karnataka",
+          "Rajasthan"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-c4cb931ac319782d",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_a260a94d54820b90c15fac51bcb0dc5b6529c10446922f248a2c7305bb2441bc-which-among-the-following-iron-and-steel-production-plants",
+        "microTopicId": "gs/geography/minerals-and-energy-resources",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which among the following iron and steel production plants is located far from coalfields?",
+        "options": [
+          "Bokaro",
+          "Durgapur",
+          "Kulti-Asansol",
+          "Bhadravati"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-00c9072b4950b647",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_41d499b8b5d0d5cfa569903fba4e03c29b8c32841e80921ec9369b860d82cd00-where-is-located-the-largest-centre-of-petrochemical",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Where is located the largest centre of petrochemical production?",
+        "options": [
+          "Jamnagar",
+          "Ankleshwar",
+          "Nunmati",
+          "Trombay"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-8dcce73bbc9e24c1",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_7b32b7ee031fce3acf5cfd777ff208cf628aeb6307fc0b24230909d3a565162e-in-which-of-the-following-area-the-first-cotton-textile",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "In which of the following area, the first cotton textile factory had begin in 1818 –",
+        "options": [
+          "Fort Gloster in West Bengal",
+          "Mumbai in Maharashtra",
+          "Ahmedabad in Gujarat",
+          "Kanpur in Uttar Pradesh"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-2a512b1c9b35277f",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_8976ee822df5f9fca69ad98a9f82f25ff137659f72d820b2bd2143429fb703a6-where-is-the-indian-diamond-institute-established",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Where is the Indian Diamond Institute established?",
+        "options": [
+          "New Delhi",
+          "Surat",
+          "Mumbai",
+          "Jaipur"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-9edad41dffa63b66",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_720bb7135ce4e21a92aecc1506cbfb23c527d2c3c791ab1e9359e312c3d02afa-which-of-the-following-states-of-india-has-a-maximum-total",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following states of India has a maximum total length of state highways?",
+        "options": [
+          "Gujarat",
+          "Rajasthan",
+          "Uttar Pradesh",
+          "Maharashtra"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-0cec04b3871fcb64",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_10809ef1c85948d236014222cfa3fe61dd74b8b9167f5eaebb0d433190763b76-the-konkan-railway-connects",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The Konkan Railway connects:",
+        "options": [
+          "Mumbai to Manmad",
+          "Roha to Mangalore",
+          "Mangalore to Kochi",
+          "Mumbai to Pune"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-f50f25d670531feb",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_3815d6ff1eb61c84e0326c5d2f904c9b1c0aed394f78d94ff05d7e71d6a763c5-which-one-of-the-following-states-is-deprived-of-rail",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which one of the following states is deprived of rail service in India?",
+        "options": [
+          "Tripura",
+          "Meghalaya",
+          "Arunachal Pradesh",
+          "Mizoram"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-fd61939d63d99d81",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_6c6e7084263e4a7560f5737c445490962200a22df19a306ccd91bf2ef9e88166-which-one-of-the-following-coasts-is-associated-with-kochi",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which one of the following coasts is associated with Kochi sea-port?",
+        "options": [
+          "Malabar Coast",
+          "Konkan Coast",
+          "Coromandel Coast",
+          "North Circars Coast"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-d32a84b627debdc8",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_1885d2bd7b7d89ad9c24d009d674ea73896157e267a5fd03d996983970b1b009-which-one-of-the-following-ports-is-located-on-the-odisha",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following ports is located on the Odisha coast?",
+        "options": [
+          "Haldia",
+          "Mumbai",
+          "Paradip",
+          "Vishakhapatnam"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-7cac335728c59d17",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_bfd398537ab2976fe45518222af325d508e98b3b369371a2ccca9973b35b105d-which-port-was-constructed-for-decongestion-of-present",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which port was constructed for decongestion of present Mumbai seaport?",
+        "options": [
+          "Ennore",
+          "Haldia",
+          "Paradip",
+          "Nhava Sheva (Jawaharlal Nehru Port)"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-cb30f39dee0f06bd",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_2d71c10c0ace3f9d89ca5c5e5fc030874cc208f881cf470c30ae591e1536385e-a-chemical-element-found-in-abundance-in-the-earth-s-crust",
+        "microTopicId": "gs/geography/rocks-and-geomorphology",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "A chemical element found in abundance in the Earth’s crust is–",
+        "options": [
+          "Oxygen",
+          "Aluminium",
+          "Iron",
+          "Silicon"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-1905e08df6e2e393",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_6d27b90df4f9658b48ed59758c21a18e992dbc7fac00bc9e22b442992d89aa3b-make-the-correct-match-between-the-list-i-and-list-ii-and",
+        "microTopicId": "gs/geography/mountains-and-landforms",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Make the correct match between the list –I and list –II and using the following codes, select the correct option | List-I | List-II | | :--- | :--- | | A. Alps |\n1. Block Mountain | | B. Vosges |\n2. Volcano Mountain | | C. Vindhya |\n3. Folded Mountain | | D. Fujiyama |\n4. Residual Mountain |",
+        "options": [
+          "A-2, B-4, C-1, D-3",
+          "A-3, B-1, C-4, D-2",
+          "A-1, B-3, C-2, D-4",
+          "A-1, B-4, C-3, D-2"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-04e27194bf69c36a",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_46842f4dd7d9597ce4349432a9eed4f23f9dec25e985654eaf728bbe0d6cfb9d-the-average-elevation-of-tibetan-plateau-above-sea-level-is",
+        "microTopicId": "gs/geography/mountains-and-landforms",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "The average elevation of Tibetan Plateau above sea level is –",
+        "options": [
+          "2 Km",
+          "3 Km",
+          "4 Km",
+          "5 Km"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-13687efd16530238",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_6ee0a4fc70a1bf6bb8ee4dccd1fdee261f2d113b7bcd3fd607794ca7f12d953d-blind-valley-is-found-in",
+        "microTopicId": "gs/geography/rocks-and-geomorphology",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Blind Valley is found in –",
+        "options": [
+          "Karst Region",
+          "Dry region",
+          "Icy Region",
+          "Tundra Region"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-a60c8ee524639b12",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_1b3a95326b1feade3efd2ca779b7c93cfaccfb109bf0d551bbbeac815261083f-which-of-the-following-countries-is-not-larger-than-india",
+        "microTopicId": "gs/geography/places-in-the-world",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following countries is not larger than India in terms of Area?",
+        "options": [
+          "Russia",
+          "Brazil",
+          "Canada",
+          "France"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-17a6aded761eedb5",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_c3ef64e7c4165b94030d835a743ff00b2d5f6d1c1bc86180500d40eda1c7dfc9-which-of-the-following-country-is-located-in-the-south-of",
+        "microTopicId": "gs/geography/places-in-the-world",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following country is located in the south of the Arctic Circle?",
+        "options": [
+          "Finland",
+          "Iceland",
+          "Norway",
+          "Sweden"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-9bc0efacc9bc5acd",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_f4caeeb2e50a6261743aeb2071d0535f9dd68d46278aa5c5b6a096032977a4f4-which-of-the-following-countries-is-not-under-the-drainage",
+        "microTopicId": "gs/geography/rivers-and-drainage",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which of the following countries is not under the drainage area of the Nile river-",
+        "options": [
+          "Chad",
+          "Ethiopia",
+          "Sudan",
+          "Uganda"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-9d2060b46270e21f",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_da63ca543e1ea613d24eaa5e0413f96ac44e846a12e268368a5256933dbd9741-the-port-pair-located-at-both-ends-of-the-suez-canal-is",
+        "microTopicId": "gs/geography/world-water-bodies",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "The port pair located at both ends of the Suez Canal is:",
+        "options": [
+          "Cairo & Alexandria",
+          "Suez & Cairo",
+          "Cairo & Port Said",
+          "Port Said & Suez"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-c663798057619c0a",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_0248e85b859132e960d3b232698e1ba477357a04f34a97485559d827c6201bf5-which-of-the-following-cyclones-did-not-affect-india",
+        "microTopicId": "gs/geography/weather-and-climatology",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following cyclones did not affect India?",
+        "options": [
+          "Aila",
+          "Nargis",
+          "Thane",
+          "Neelam"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-488bdc566a3fc4be",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_b079b5afb5636f5ae853f41fe13264c124a448835650727cd77ecb41a211bd26-which-among-the-following-countries-doesn-t-come-under-the",
+        "microTopicId": "gs/geography/places-in-the-world",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which among the following countries doesn’t come under the category of equatorial climate ?",
+        "options": [
+          "Congo",
+          "Ethiopia",
+          "Gabon",
+          "Zaire"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-360d9aeb6dbc3884",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_171883dc13f19a9b6b7266e4a9141f39bfa2ebccb98c3861f0cc2877263d7c07-which-one-of-the-following-is-the-largest-producer-of-iron",
+        "microTopicId": "gs/geography/minerals-and-energy-resources",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which one of the following is the largest producer of Iron ore in the world ?",
+        "options": [
+          "China",
+          "India",
+          "Brazil",
+          "France"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-cf41fda36b5fbf0b",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_ff5aacd5ba78d50a728dc6e237718cd13a82495d5c3263dda87a42ea97b06ec6-the-biggest-producer-of-bauxite-in-the-world-is",
+        "microTopicId": "gs/geography/minerals-and-energy-resources",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "The biggest producer of Bauxite in the world is –",
+        "options": [
+          "Australia",
+          "Brazil",
+          "China",
+          "India"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-b561f58651dc510d",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_006a22de6befc5c04183be300a00eb4572dccf5595f5798bfcf1bfde422d4292-which-of-following-wool-producing-centre-belongs-to-germany",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of following wool producing centre belongs to Germany?",
+        "options": [
+          "Saint Petersburg",
+          "Wuppertal",
+          "Bradford",
+          "Prato"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-c6a9966332b5635a",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_c5b2e9599cedb83bd3e1062c6290059c0dc3544d94d100adac65fce8efb02592-which-one-of-the-following-is-an-example-of-footloose",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following is an example of 'Footloose' industry?",
+        "options": [
+          "Oil Refinery",
+          "Sugar",
+          "Software",
+          "Aluminium"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-7e4d796f633fe3fd",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_57627896704687e6e2535b7e586882b29542d25caaefeaffbd54eeda0e546f29-the-chernobyl-nuclear-disaster-occurred-in",
+        "microTopicId": "gs/geography/places-in-the-world",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The Chernobyl nuclear disaster occurred in:",
+        "options": [
+          "France",
+          "Japan",
+          "Ukraine",
+          "Germany"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-f46ffcd08f1ed789",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_45e8c22baf29bae380fea0960f999ab785f7c343065c4c02c88a5c8c9b21a38d-due-to-the-great-leap-forward-policy-million-people-had-to",
+        "microTopicId": "gs/geography/places-in-the-world",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Due to ' The Great Leap Forward Policy' million people had to die of starvation in:",
+        "options": [
+          "Russia",
+          "Vietnam",
+          "China",
+          "Germany"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-22494deead244b04",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_ec19fa12cf4aaf627b4978946a8b610ae47a2660ecedba0ceac8b67a72450db9-who-amongst-the-following-wrote-a-book-on-artificial",
+        "microTopicId": "gs/medieval-history/rajputs-and-regional-kingdoms",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Who amongst the following wrote a book on artificial scientific equipment?",
+        "options": [
+          "Bhoja",
+          "Govindraja",
+          "Chandravermana",
+          "Mahipala"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-d124c2eef55a1281",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_cadb138d891e949cee4a9b34fc2216af10574bc488a871fc08272c5fe482dca2-third-anglo-maratha-war-is-related-to",
+        "microTopicId": "gs/modern-history/expansion-of-british-rule",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Third Anglo-Maratha war is related to-",
+        "options": [
+          "Sir John Shore",
+          "Lord Wellesley",
+          "Lord Hastings",
+          "Lord Cornwallis"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-b1a572a71b956680",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_a10221eef835c8e5e666378a1b058c3dc105a411110a32d1ed61acd8b4331187-oudh-was-amalgamated-into-the-british-dominion-in-the-year",
+        "microTopicId": "gs/modern-history/expansion-of-british-rule",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Oudh was amalgamated into the British dominion in the year–",
+        "options": [
+          "1853",
+          "1854",
+          "1855",
+          "1856"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-655be4c534035264",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_79df4c4c02247a5065f5c095e39e0fc6ccb5fbeacb878d5a98ee7c08ca59a3a7-to-whom-commonweal-is-related",
+        "microTopicId": "gs/modern-history/education-press-and-administration",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "To whom Commonweal is related?",
+        "options": [
+          "B.G. Tilak",
+          "Annie Besant",
+          "G.K. Gokhale",
+          "None of the Above"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-d246a1ae68e082da",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_bc89acb8274c4401d979abebc444d7142f33c11d4f6bfad8531e9b065776024d-who-among-the-following-was-an-extremist",
+        "microTopicId": "gs/modern-history/moderates-and-early-congress",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Who among the following was an extremist?",
+        "options": [
+          "Pherozeshah Mehta",
+          "Gopal Krishna Gokhale",
+          "Bipin Chandra Pal",
+          "None of the above"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-455c61977e7b07a4",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_ce786b6967a66ca5898a0db216fe9551b1babc714843ff6936738836c3bfc09f-bhagat-singh-threw-a-bomb-in-central-assembly-along-with",
+        "microTopicId": "gs/modern-history/revolutionary-movement",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Bhagat Singh threw a bomb in Central Assembly along with –",
+        "options": [
+          "Chandra Shekhar Azad",
+          "Sukhdev",
+          "Batukeshwar Dutt",
+          "Rajguru"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-a5676f120cc7511a",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_fd394214534235118c50337af72996a94a4faa178dab9f82dee0552ce76ca0fe-in-which-of-the-following-countries-ghadar-party-was-founded",
+        "microTopicId": "gs/modern-history/revolutionary-movement",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "In which of the following countries ‘’Ghadar Party’’ was founded –",
+        "options": [
+          "U.S.A",
+          "Germany",
+          "Spain",
+          "France"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-f69741f4566a8f11",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_76f79aafe0b52769757aad07b8473a359720dd83a88ca4bbe49e8fd3c46964ed-in-which-district-is-chauri-chaura-situated",
+        "microTopicId": "gs/modern-history/gandhi-s-early-satyagrahas-and-non-cooperation",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "In which district is Chauri Chaura situated?",
+        "options": [
+          "Deoria",
+          "Gorakhpur",
+          "Kushinagar",
+          "Maharajganj"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-d005c4607970efd2",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_69e96824eb459b9154509e4090d268abaa7c43a769141040ce0f196ed94b137e-in-which-of-the-following-districts-of-uttar-pradesh",
+        "microTopicId": "gs/modern-history/quit-india-and-independence",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "In which of the following districts of Uttar Pradesh, parallel Government was established during Quit India Movement?",
+        "options": [
+          "Allahabad",
+          "Lucknow",
+          "Ballia",
+          "Faizabad"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-f66196f0f52502cd",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_cb1b892716bf54020b2af485992bf9c33ae0d2e8346bcf852b4f6bc485acf894-in-which-session-indian-national-congress-had-rejected-the",
+        "microTopicId": "gs/modern-history/government-of-india-act-1935",
+        "tag_method": "rule",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "In which session, Indian National Congress had rejected the Government of India Act, 1935?",
+        "options": [
+          "Ramgarh Session, 1940",
+          "Lucknow Session, 1936",
+          "Faizpur Session",
+          "None of these"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-9fbc645a0a341479",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_1df5a0679d15a737ab54d3f44e6b3c955da0c0399c3e3cdcdf0d6bf9cc2010cd-read-the-following-events-1-lucknow-pact-2-champaran",
+        "microTopicId": "gs/modern-history/partition-of-bengal-and-swadeshi",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Read the following events –\n1. Lucknow Pact\n2. Champaran Satyagraha\n3. Khilafat Movement\n4. Jallianwala Bagh Massacre Find out the exact chronological order of the above events from the codes given below –",
+        "options": [
+          "1,2,4,3",
+          "1,2,3,4",
+          "4,3,2,1",
+          "1,3,2,4"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-25cfbf2937c6df37",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_9db78ecfd0687f80d35c58e797359d3fc4ee5630a2e6b86acde7d02cbf3be2fa-who-was-the-chairperson-of-first-all-india-socialist-youth",
+        "microTopicId": "gs/modern-history/other-parties-and-organisations",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Who was the chairperson of first All India Socialist Youth Congress?",
+        "options": [
+          "Subhash Chandra Bose",
+          "Acharya Narendra Dev",
+          "Jawahar Lal Nehru",
+          "J. B. Kriplani"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-dbe6f873561a1f2e",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_4747b0cb05e6e6a8913d8fdc99e3b1ea26474334d8d92ac885f38cf4918e0551-operation-polo-is-associated-connected-with",
+        "microTopicId": "gs/modern-history/india-after-1947",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "‘’Operation Polo’’ is associated/connected with :",
+        "options": [
+          "Quit India Movement",
+          "Civil Disobedience Movement",
+          "Military Action in Junagarh State",
+          "Military Action in Hyderabad State"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-360a35016df3935a",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_40de353771057821dc698a7ae48c87d03be2f0459eb2fdefdf996b5927517160-who-authored-the-book-politics-in-india",
+        "microTopicId": "gs/misc/books-and-authors",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Who authored the book ‘Politics in India’?",
+        "options": [
+          "Bidyut Chakrabarty",
+          "Rajni Kothari",
+          "Romila Thapar",
+          "A.K. Dubey"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-b9b379b16d56e8f6",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_6196451c64a9be6122f2809c6675938a75afb9d2e66a899152d5c2b933d499ec-constituent-assembly-was-congress-and-congress-was-india",
+        "microTopicId": "gs/polity/making-of-the-constitution-and-preamble",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "“Constituent Assembly was Congress and Congress was India” who said this?",
+        "options": [
+          "Austin",
+          "C.R. Attlee",
+          "Winston Churchill",
+          "Lord Mountbatten"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-27f55ebefafa806b",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_0e416a0d8be49976931d7dc64f8c168840e4829c7cbc277fb72014eb86924b6d-the-chairman-of-council-of-states-rajya-sabha-is",
+        "microTopicId": "gs/polity/houses-of-parliament",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The Chairman of Council of States (Rajya Sabha) is",
+        "options": [
+          "Appointed by President",
+          "Elected by Parliament",
+          "Vice-President is ex-officio Chairman",
+          "Elected by members of State Council"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-7ac81bd3b002ec3c",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_f9476144511cf453f1c0120363c0aba7ebdc96a4358f285eac00c6910b907f52-amendments-to-the-constitution-may-be-initiated",
+        "microTopicId": "gs/polity/amendments",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Amendments to the Constitution may be initiated-",
+        "options": [
+          "Only in Lok Sabha",
+          "Only in Rajya Sabha",
+          "Only in State legislative assemblies",
+          "Either House of the Parliament"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-9d0a65ece77f1141",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_a234920922dcc3a29a8c90e80bf5f68e55bb5526452fe28d9bf3c3838c4f42c2-light-year-is-the-unit-of",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Light-year is the unit of –",
+        "options": [
+          "Distance",
+          "Time",
+          "Speed of light",
+          "Intensity of light"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-15fac82ac266a3a2",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_f66cef8e7624fb23b75dd921825046d7a00aedd516200b49e864b97600440a35-one-nanometre-is-equal-to",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "One nanometre is equal to –",
+        "options": [
+          "10⁻⁶ cm",
+          "10⁻⁷ cm",
+          "10⁻⁸ cm",
+          "10⁻⁹ cm"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-29deda1a91d750f6",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_b609e84ab2ae9f66bced78dead804309c058f35df7e24b4ab4368f222c05e3de-the-sky-appears-blue-due-to",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "The Sky appears blue due to –",
+        "options": [
+          "Blue color is scattered most",
+          "The red color is scattered most",
+          "Blue light is minimum absorbed by atmosphere",
+          "Red light is ultimately absorbed by atmosphere"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-501b943582c291c2",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_17645bb72f9d065270f2ea5f12dfac4f9f326cb98821ccb542fec84bcdc72636-which-one-of-the-following-is-correctly-matched",
+        "microTopicId": "gs/science-tech/defence",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following is correctly matched?",
+        "options": [
+          "Trishul – Surface to surface missile",
+          "Prithivi – Surface to air missile",
+          "NAG – Anti-tank missile",
+          "Pinaka – Light combat aircraft"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-8bfc327997e289a1",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_72da366edb5a5d5aa70f4afce5136d33a0c0078a97eb1dfd02185f4a93ab8030-modern-technology-like-brahmos-supersonic-missile-by-india",
+        "microTopicId": "gs/science-tech/defence",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Modern technology like BrahMos Supersonic missile by India is jointly developed by?",
+        "options": [
+          "The United States of America",
+          "Russia",
+          "France",
+          "Japan"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-b8465f4c25563678",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_5da017e01e0decb979ef9b2abdf339de20b8c144ae94e0001f9b426084d0c96a-much-discussed-god-particle-is",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Much discussed 'God Particle' is :",
+        "options": [
+          "Neutrino",
+          "Leptons",
+          "Higgs boson",
+          "Mesons"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-218ec5ee3c17ff6b",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_058497054f84e47a9371c8bc27b7a0d349b59b9b2b6ad82c9dcbdc06ef47857f-dry-ice-is",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "'Dry Ice' is –",
+        "options": [
+          "Vapour",
+          "Ice at 0° C",
+          "Solid CO₂",
+          "By the reaction of Calcium Chloride, free water is tread as ice."
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-fb0203b9c4d9fc1f",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_290f906207e7cf67c53121bb0325b0d9d4af51e707e074e35c536dee1e97fd23-which-one-of-the-following-chemical-is-used-in-food",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following chemical is used in food preservation.",
+        "options": [
+          "Sodium Chloride",
+          "Caustic Soda",
+          "Sodium Benzoate",
+          "Sulfuric Acid"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-2d23203fe1971511",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_7eca41839e92ac234d90db3ec594038a52d068f69822f87e2229e9efbe1b5de7-the-maximum-amount-of-element-found-in-human-body-is",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "The maximum amount of element found in human body is-",
+        "options": [
+          "Iron",
+          "Sodium",
+          "Phosphorus",
+          "Calcium"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-485f14e2dd1e1417",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_2de7d9307608dc8b999ca34544fdfdee9cc3fd488f6c949bd3237d18a2b39463-recently-scientists-discovered-protein-which-is-responsible",
+        "microTopicId": "gs/science-tech/diseases",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Recently scientists discovered protein which is responsible for hazardous neural disease Alzheimer’s. Which of the following is that protein?",
+        "options": [
+          "Amyloid monoprotein",
+          "Amyloid multiprotein",
+          "Amlyloid precursor protein",
+          "Amyloid leptic protein"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-5443ced9ae9a407a",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_563ffc6b19a8237f4abf672ca6adbe2ad255ad47f9a2a834c1a94acde2938546-the-government-of-india-constituted-a-committee-to-set-new",
+        "microTopicId": "gs/economics/poverty-and-employment",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The Government of India constituted a committee to set new standards for the estimation of population living below the poverty line. Who was the chairman of this committee?",
+        "options": [
+          "Nirmala Deshpandey",
+          "V. Siddharth",
+          "Suresh Tendulkar",
+          "Proffesor Jankiraman"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-bbec69a5517696fa",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_a0c7ebd8419036ce2dc4bf8a35a5cd02f48d25cb8a5e4f930bfdf634f4534588-the-mountain-creating-the-boundary-between-france-and-spain",
+        "microTopicId": "gs/geography/mountains-and-landforms",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "The Mountain creating the boundary between France and Spain is-",
+        "options": [
+          "Apennines",
+          "Alps",
+          "Zura",
+          "Pyrenees"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-6cae1b520c7b185f",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_b2dd08adce9bdd3f3c09a888bdf52fed035c66006cac430730e84cee1112e710-who-was-the-last-king-of-sikh-empire",
+        "microTopicId": "gs/medieval-history/marathas-and-later-states",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Who was the last King of Sikh empire?",
+        "options": [
+          "Khadag Singh",
+          "Sher Singh",
+          "Naunihal Singh",
+          "Duleep Singh"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-97b7db0da00a4ef1",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_0d430cdc425686e86b4622826667410a5ce64fb1783b466baf42a9fd9ce1d08f-the-book-india-wins-freedom-is-the-autobiography-of",
+        "microTopicId": "gs/misc/books-and-authors",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The book ‘India Wins Freedom’ is the autobiography of:",
+        "options": [
+          "Dr. Rajendra Prasad",
+          "Jawaharlal Nehru",
+          "Maulana Abul Kalam Azad",
+          "Humayun Kabir"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-81bac718cf942a83",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_a25bdfccda6fdc03eed963380618e0e67f871f082147f229fdc7047a0feff9eb-aam-aadmi-bima-yojana-aaby-was-launched-on",
+        "microTopicId": "gs/governance/finance-and-insurance-schemes",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Aam Aadmi Bima Yojana (AABY) was launched on :",
+        "options": [
+          "15 March, 2009",
+          "15 January, 2008",
+          "15 August, 2007",
+          "2 October, 2007"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-dbbbdc00fcc7256c",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_04844677503fa6f64970b3a03c9bb4621ce8b8187952fc2db2ca80f0cbdb76fb-which-of-the-following-does-not-initiate-and-organize-the",
+        "microTopicId": "gs/governance/welfare-schemes",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following does not initiate and organize the Mid-day Meal Scheme?",
+        "options": [
+          "School Management",
+          "Panchayati Raj Institution",
+          "Self Help Groups",
+          "Contracter"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-ff00aeea18ee18b3",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_3e73f081083fe8d1bb2209625706ceed27cb804b4158f24e0b759fddccc4d1b2-which-one-is-the-biggest-wool-producing-country-in-the-world",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which one is the biggest wool-producing country in the world?",
+        "options": [
+          "China",
+          "U.S.A.",
+          "Australia",
+          "U.K."
+        ]
+      },
+      {
+        "id": "up-uda-lda-2013-pyqp-19bb4f5e012ac954",
+        "year": 2013,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_0c3c1a7b46d1b3af20e37f37929920e82885a35a5ec05c996e373d17bc959fdc-the-book-springing-tiger-is-the-biography-of",
+        "microTopicId": "gs/misc/books-and-authors",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The book “ Springing Tiger ” is the biography of :",
+        "options": [
+          "Bhagat Singh",
+          "Subhas Chandra Bose",
+          "Chandra Shekhar Azad",
+          "Ramprasad Bismil"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2006-pyqp-3a9108142ae7f844",
+        "year": 2006,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_4f09d83ccf3fd6e092b9a4bd67c6109f812a3962deb4345ae50226b8b40c1d8f-among-the-following-which-fruit-is-a-rich-source-of-iron",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Among the following which fruit is a rich source of iron?",
+        "options": [
+          "Jambo",
+          "Karonda",
+          "Loquat",
+          "Guava"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2010-pyqp-4fbe5ad95d4a606f",
+        "year": 2010,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_b56c02b7d4793abf19fbe1fee877f0ee3130512de55f25bc050add7df2991629-which-one-of-the-following-polymers-is-widely-used-for",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which one of the following polymers is widely used for making bulletproof material ?",
+        "options": [
+          "Polyvinyl chloride",
+          "Polyamides",
+          "Polyethylene",
+          "Polycarbonates"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2002-pyqp-8721d938b4a7da28",
+        "year": 2002,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_f024e3611766acf99aff2a9a77f4f4dc7742f4bf4dd11ff0f0124d105a9f1e9c-as-per-the-planning-commission-report-of-1999-2000-the",
+        "microTopicId": "gs/economics/poverty-and-employment",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "As per the Planning Commission Report of 1999-2000 the highest percentage of people living below the poverty line was in :",
+        "options": [
+          "Bihar",
+          "Madhya Pradesh",
+          "Odisha",
+          "Uttar Pradesh"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2010-pyqp-f80c86b4b2c564f9",
+        "year": 2010,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_907274ff29d7dee83d8143df7427cb0cbffe062b3eb92c3fc297d37bf13c0454-the-international-food-policy-research-institute-of-the",
+        "microTopicId": "gs/international-relations/reports-indices-and-summits",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The International Food Policy Research Institute of the United States of America has announced the ‘Global Hunger Index 2010’ on October 10, according to which India’s position is:",
+        "options": [
+          "65th",
+          "66th",
+          "67th",
+          "68th"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2010-pyqp-e7c11b3b20d9e0f9",
+        "year": 2010,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_f07e3559e5a94157eb156bc101e6bf859f7c7298d95774b50ca2a37a9d86b7cd-according-to-the-data-released-by-the-us-department-of",
+        "microTopicId": "gs/agriculture/prices-subsidies-and-markets",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "According to the data released by the US Department of Agriculture, which of the following countries was the largest exporter of rice in the year, 2012?",
+        "options": [
+          "India",
+          "Pakistan",
+          "Thailand",
+          "Vietnam"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2010-pyqp-b6902a7556ba86f0",
+        "year": 2010,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_7ee54aa55e375a8699b7357f6309b87efcf7e6a9a729dcb60cc391db40c1dfeb-in-the-list-of-25-most-powerful-women-of-the-last-century",
+        "microTopicId": "gs/misc/people-in-the-news",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "In the list of ‘‘25 most powerful women of the last century’’ released by Time Magazine in November 2010, where has Mrs. Indira Gandhi been placed?",
+        "options": [
+          "8th",
+          "9th",
+          "10th",
+          "11th"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2010-pyqp-ee21e4d1eb850d40",
+        "year": 2010,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_6ab1af3935e8924ba84e77c993d72a07775aa7ec5e525fb33da3ab8891c5752b-where-was-the-saarc-summit-held-in-november-2011",
+        "microTopicId": "gs/international-relations/neighbourhood-and-regional-groupings",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Where was the SAARC Summit held in November, 2011?",
+        "options": [
+          "Maldives",
+          "Myanmar",
+          "Nepal",
+          "Sri Lanka"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2010-pyqp-54a86eedaf1bb158",
+        "year": 2010,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_9f1b9696e545e3a3e9db7e49009be6fdc221f73e133a851ee6cbca83a0188c7a-in-the-whole-world-november-17-is-celebrated-world-c-o-p-d",
+        "microTopicId": "gs/science-tech/diseases",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "In the whole world, November 17 is celebrated ‘World C.O.P.D. Day’. The full form of C.O.P.D. is :",
+        "options": [
+          "Chronic Obligatory Pulmonary Disease",
+          "Communicable Obstructive Pulmonary Disease",
+          "Chronic Obstructive Pharyngeal Disease",
+          "Chronic Obstructive Pulmonary Disease"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2010-pyqp-e204d33dba576497",
+        "year": 2010,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_b061407ef8e09a31689689a9afa55e1e3b3a7fa4ced2b2de9ab3ee01b5e80dbd-in-which-country-did-hurricane-irene-cause-extreme-damage",
+        "microTopicId": "gs/geography/weather-and-climatology",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "In which country did Hurricane IRENE cause extreme damage?",
+        "options": [
+          "Japan",
+          "Philippines",
+          "Spain",
+          "United States of America"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2010-pyqp-d347f6d3752cab35",
+        "year": 2010,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_98ac06758de194b3e9cb32507b972d41001aa459ce10b19e016ec7a3b0443883-who-among-the-following-has-assumed-the-post-of-the-new",
+        "microTopicId": "gs/misc/people-in-the-news",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Who among the following has assumed the post of the new Prime Minister of Tibet’s exiled government in August, 2011?",
+        "options": [
+          "Lobsang Sangay",
+          "Dhondup Sodane",
+          "Jigme Thinky",
+          "Galpo Tsang"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2010-pyqp-aaa59e6505c07ea1",
+        "year": 2010,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_577c8b7b79046a18aeaf1f81acd5a0406be3e9f35a52f22c4fe5c0894015b4e0-who-among-the-following-has-the-distinction-of-becoming-the",
+        "microTopicId": "gs/misc/people-in-the-news",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Who among the following has the distinction of becoming the first Major General in the Indian Army after receiving the Ashoka Chakra?",
+        "options": [
+          "Major General Madan Mohan Singh Bakshi",
+          "Major General Cyrus Addie Pithawalla",
+          "Major General Mohammed Amin Naik",
+          "Major General K. Sudhakar"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2010-pyqp-66a756b453665241",
+        "year": 2010,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_c1aa698c02c2882deba185b9717864bf4d1bfbcde5fdae3792a712f9b4df1868-who-among-the-following-has-been-selected-for-the-2011",
+        "microTopicId": "gs/misc/awards",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Who among the following has been selected for the 2011 Ramon Magsaysay Award?",
+        "options": [
+          "Niketan Mishra",
+          "Nileema Mishra",
+          "Mishika Mishra",
+          "Chetan Bhagat"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2010-pyqp-2c23b48898a3cd4a",
+        "year": 2010,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_1ae5f98adca81308fe393c12e2a36d51a59fe3f9f0b26e2f3fe35717889ed435-which-one-of-the-following-pairs-is-not-correctly-matched",
+        "microTopicId": "gs/misc/awards",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which one of the following pairs is not correctly matched? (2011 Nobel Prize Winners) (Subject)",
+        "options": [
+          "Adam G. Riess - Physics",
+          "Bruce A. Beutler - Chemistry",
+          "Bryan P Schmidt - Physics",
+          "Dan Shechtman - Chemistry"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2010-pyqp-7fefa06521487053",
+        "year": 2010,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_9bbc984d8dfa3e1b5ec2d8d90dba2864f3890d8a538b5a1fbafddb22db4fa74a-match-the-list-i-winners-of-nobel-prize-2010-with-list-ii",
+        "microTopicId": "gs/misc/awards",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Match the List- I (winners of Nobel Prize 2010) with List- II (Subject) and select the correct answer from the given codes : | List- I | List- II | | :--- | :--- | | A. Robert Edwards |\n1. Peace | | B. Richard F. Heck |\n2. Economics | | C. Liu Xiaobo |\n3. Chemistry | | D. Peter A. Diamond |\n4. Medical Science |",
+        "options": [
+          "A-2, B-3, C-4, D-1",
+          "A-3, B-4, C-1, D-2",
+          "A-4, B-1, C-2, D-3",
+          "A-4, B-3, C-1, D-2"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2010-pyqp-c8b4397ac33f9dee",
+        "year": 2010,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_34df8d19415bf69bf2531bcf618afce1912bb0a18f9a1d72b1d9c27ccd0e1b2c-the-winner-of-jnanpith-award-for-the-year-2008-is",
+        "microTopicId": "gs/misc/awards",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "The winner of Jnanpith Award for the year 2008 is:",
+        "options": [
+          "Akhlaq Khan Shahryar",
+          "Kunwar Narayan",
+          "O.N.V. Kurup",
+          "Rahman Rahi"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2010-pyqp-51f1778f3905452e",
+        "year": 2010,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_31e03eebfcc37ad94cf9cefe1d579434b64bc0f1bb0e72da822dc703a93509cb-dadasaheb-phalke-award-winner-of-the-year-2009-was",
+        "microTopicId": "gs/misc/awards",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Dadasaheb Phalke Award winner of the year 2009 was:",
+        "options": [
+          "D. Ramanaidu",
+          "Manna Dey",
+          "Tapan Sinha",
+          "V.K. Murthy"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2010-pyqp-d7280830b97d0120",
+        "year": 2010,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_248647b8a4ecf011ff7e8372b602f9cb29960846ab5369a87c9fc3116a3136b1-who-was-the-winner-of-booker-prize-2010",
+        "microTopicId": "gs/misc/awards",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Who was the winner of Booker Prize 2010?",
+        "options": [
+          "Howard Jacobson",
+          "J.M. Coetzee",
+          "Peter Carey",
+          "Tom McCarthy"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2010-pyqp-c1ce30bf3af7fec5",
+        "year": 2010,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_8c94494b5e37ec3e72c2512c9b4557935106bde83486416a9a4fc6a7164feace-who-among-the-following-has-been-selected-for-the-2012",
+        "microTopicId": "gs/misc/awards",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Who among the following has been selected for the 2012 Indira Gandhi Peace, Disarmament and Development Award?",
+        "options": [
+          "Lula Da Silva",
+          "Ellen Johnson Sirleaf",
+          "Sheikh Hasina",
+          "Mohammed Al Baraki"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2010-pyqp-3c1de781a261ba5c",
+        "year": 2010,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_30f4af1b4959ffa7c0ee99390609ac460c922270890d57565cdd22ac12ab2d26-who-has-been-selected-as-the-title-sponsors-of-the-indian",
+        "microTopicId": "gs/misc/sports",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Who has been selected as the title sponsors of the Indian Premier League from January 1, 2013?",
+        "options": [
+          "Airtel",
+          "D.L.F.",
+          "Reliance",
+          "PepsiCo"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2010-pyqp-336fabf121fc29a5",
+        "year": 2010,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_f6158c82e850f26bbc6bdfefa807a8d4cc2c2ba38cedd473cb04748cf742f667-who-among-the-following-has-won-the-ballon-dor-award-for",
+        "microTopicId": "gs/misc/sports",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Who among the following has won the Ballon d'Or award for the 'best football player of the year' for the fourth consecutive time in 2012?",
+        "options": [
+          "Cristiano Ronaldo",
+          "Diego Maradona",
+          "Lionel Messi",
+          "Sergio Ramos"
+        ]
+      },
+      {
+        "id": "up-uda-lda-2010-pyqp-1ba308d3389cbe49",
+        "year": 2010,
+        "exam": "up-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_45e622dbdacd7ce41a33f4791c614c6235fc9c65c2b5c2abac892fd0853a85ff-who-among-the-following-defeated-saina-nehwal-in-the-womens",
+        "microTopicId": "gs/misc/sports",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Who among the following defeated Saina Nehwal in the Women's singles final match of Indonesian Open Super Series 2011?",
+        "options": [
+          "Wang Yihan",
+          "Wang Xin",
+          "Tine Baun",
+          "Cheng Shao Chieh"
+        ]
+      }
+    ],
+    "csat": []
+  }
+}

@@ -340,6 +340,3355 @@
           "Both 1 and 2",
           "Neither 1 nor 2"
         ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-0067c306f9a61f69",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00261-consider-the-following-statements-regarding-indias-coal",
+        "microTopicId": "gs/geography/minerals-and-energy-resources",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Consider the following statements regarding India's coal policy and imports:\n1. It is policy of Govt. of India to save its own coal reserve for future use and import now from other countries for present use.\n2. Most of the thermal plants in our country are coal based and they are unable to get sufficient coal supply from our coal mines.\n3. Steel plants require large quantities of coking coal which we do not have, coking coal is to be imported from other countries.\nSelect the correct answer using the codes given below:",
+        "options": [
+          "1, 2 and 3",
+          "2 and 3 only",
+          "1 and 2 only",
+          "1 and 3 only"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-f7daed9ae24f4b8d",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00262-nabard-means",
+        "microTopicId": "gs/agriculture/farming-methods-and-irrigation",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "NABARD means:",
+        "options": [
+          "National Bank for Agriculture and Rural Development",
+          "National Agricultural Bank and Rural Development",
+          "National Agricultural Board and Rural Development",
+          "National Board for Agricultural and Rural Area Development"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-b3cfc2ced305de83",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00263-which-of-the-following-is-not-a-recommendation-of-the",
+        "microTopicId": "gs/agriculture/farming-methods-and-irrigation",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following is NOT a recommendation of the National Cooperative Farming Advisory Board for putting cooperative farming on a sounder footing?",
+        "options": [
+          "Every Society should have a definite programme for total pooling of lands.",
+          "Financial assistance should be given only for purchase of new land.",
+          "State Governments should give priority to revitalization of the existing societies.",
+          "Joint farming must be practiced with respect to all lands of the society."
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-5db85332c5dbd69e",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00264-three-states-which-have-human-development-index-hdi-higher",
+        "microTopicId": "gs/economics/poverty-and-employment",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Three States which have Human Development Index (HDI) higher than China are:",
+        "options": [
+          "Kerala, Maharashtra and Madhya Pradesh",
+          "Kerala, Punjab and Maharashtra",
+          "Maharashtra, Madhya Pradesh and Gujarat",
+          "Kerala, Madhya Pradesh and Gujarat"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-b37f427529d2a5f0",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00265-the-indian-rupee-symbol-is-a-blend-of",
+        "microTopicId": "gs/art-culture/languages-and-literature",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The Indian Rupee symbol (₹) is a blend of:",
+        "options": [
+          "Roman and Greek script",
+          "Persian and Dravidian script",
+          "Roman and Devanagari script",
+          "Greek and Devanagari script"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-8b31396449b96395",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00266-it-is-said-that-in-order-to-control-inflation-foreign",
+        "microTopicId": "gs/economics/rbi-and-monetary-policy",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "It is said that, in order to control inflation, foreign inflow needs to be sterilized. Sterilization here refers to",
+        "options": [
+          "Ensuring that counterfeit currency does not enter circulation",
+          "Ensuring that black money is accounted for",
+          "Withdrawing equivalent local currency to maintain a desirable rate of exchange",
+          "Compliance with import-export regulations"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-4d42ce90f9d7722c",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00267-which-of-the-following-are-the-main-causes-of-the-slow-rate",
+        "microTopicId": "gs/economics/growth-and-national-income",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following are the main causes of the slow rate of growth of per capita income in India?\n1. High rate of capital formation\n2. High level of fiscal deficits\n3. High rate of growth of population",
+        "options": [
+          "1, 2 and 3",
+          "1 and 2 only",
+          "1 and 3 only",
+          "2 and 3 only"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-63ff3ffc7988448d",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00268-if-the-rbi-adopts-an-expansionist-open-market-operations",
+        "microTopicId": "gs/economics/monetary-policy-instruments",
+        "tag_method": "rule",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "If the RBI adopts an expansionist open market operations policy, this means it will:",
+        "options": [
+          "Sell securities in the open market",
+          "Buy securities from non-government holders",
+          "Openly announce to the market that it intends to expand credit",
+          "Offer commercial banks more credit in the open market"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-948b8090c41d39e4",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00269-structural-planning-refers-to",
+        "microTopicId": "gs/economics/economic-concepts",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Structural Planning refers to:",
+        "options": [
+          "Centralized planning",
+          "Laying down broad goals and strategies",
+          "Changing existing institutions or creating new ones",
+          "Fixing flexible targets"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-6724a1e7d68c15b3",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00270-which-of-the-following-features-is-not-correct-regarding",
+        "microTopicId": "gs/economics/trade-and-balance-of-payments",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which of the following features is NOT correct regarding Special Economic Zones (SEZs) aimed at promoting exports?",
+        "options": [
+          "Foreign workers will be allowed free entry without Visa restrictions",
+          "The SEZ area will be treated as foreign territory for trade operations, duties and tariff",
+          "There will be no routine examination by customs authorities of import/export cargo",
+          "No license is required for import into the zone"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-f4e2f132579936fd",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00271-which-one-of-the-following-expresses-the-relation-between",
+        "microTopicId": "gs/economics/economic-concepts",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following expresses the relation between normal price and market price?",
+        "options": [
+          "Market price is greater than normal price",
+          "Market price is equal to normal price",
+          "Market price tends to be equal to normal price",
+          "Market price is lesser than normal price"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-48bd6e1ef2e1dffc",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00272-inflation-can-be-controlled-by",
+        "microTopicId": "gs/economics/inflation",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Inflation can be controlled by:",
+        "options": [
+          "Increase in wages",
+          "Decrease in taxation",
+          "Reduction in public expenditure",
+          "Making the rupee dearer"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-a879d86a52054258",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00273-which-of-the-following-can-be-termed-an-infrastructural",
+        "microTopicId": "gs/economics/infrastructure",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following can be termed an infrastructural bottleneck in the development of India's economy?",
+        "options": [
+          "The federal nature of Indian Polity.",
+          "Existence of a large variety of financial institutions",
+          "Delay in the administration of justice relating to land acquisition and displacement",
+          "The volatility of the Indian rupee"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-8bb4039a4c7e625c",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00274-which-of-the-following-statements-regarding-the-new",
+        "microTopicId": "gs/economics/industry",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which of the following statements regarding the New Industrial Policy of 1991 is/are correct?",
+        "options": [
+          "Only 5 industries related to security, strategic and environmental concerns require industrial License",
+          "An investor need not file an industrial entrepreneur Memorandum",
+          "There is no reservation of products for production in small scale sectors",
+          "The number of industries reserved for public sector has been enhanced"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-ad13017f554d0a3c",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00275-the-main-objective-of-the-minimum-wage-act-1948-is-to",
+        "microTopicId": "gs/governance/acts-and-policies",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "The main objective of the Minimum Wage Act, 1948 is to safeguard the interests of the workers engaged in:",
+        "options": [
+          "Unorganized sector",
+          "Organized sector",
+          "Industrial sector",
+          "Agricultural sector"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-815fabde55695bdc",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00297-casa-1000-central-asia-south-asia-1000-is-a-regional-cross",
+        "microTopicId": "gs/international-relations/neighbourhood-and-regional-groupings",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "CASA-1000 (Central Asia–South Asia-1000) is a regional cross-border electricity transmission project. It relates to the field of:",
+        "options": [
+          "Eradication of HIV/AIDS",
+          "Roads and Buildings",
+          "Electricity",
+          "Eradication of illiteracy"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-7b9fc24a9f386660",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00298-why-was-justice-dalveer-bhandari-in-the-news-recently",
+        "microTopicId": "gs/international-relations/other-international-organisations",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Why was Justice Dalveer Bhandari in the news recently?",
+        "options": [
+          "He became member of UN Human Rights Council.",
+          "He was elected to the International Court of Justice.",
+          "He became Director General of World Trade Organization.",
+          "He became Secretary-General of SAARC."
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-d6e3bf3e6479f1d5",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00299-match-list-i-with-list-ii-and-select-the-correct-answer",
+        "microTopicId": "gs/international-relations/other-international-organisations",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Match List-I with List-II and select the correct answer using the code given below: | List-I (Head) | List-II (Institution) | |---|---| | (a) Jim Yong Kim |\n1. President, World Bank | | (b) Kamlesh Sharma |\n2. Secretary-General, Commonwealth | | (c) Christine Lagarde |\n3. Managing Director, IMF | | (d) Catherine Day |\n4. Secretary-General of the European Commission |",
+        "options": [
+          "3 4 2 1",
+          "1 4 2 3",
+          "3 2 4 1",
+          "1 2 4 3"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-0eea200de516598b",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00309-match-list-i-with-list-ii-and-select-the-correct-answer",
+        "microTopicId": "gs/misc/unclassified",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Match List-I with List-II and select the correct answer using the code given below: | List-I (Chairperson) | List-II (Issue) | |---|---| | (a) D.M. Dharmadhikari |\n1. National Corporate Governance Policy | | (b) Anil Kakodkar |\n2. Air India Indian Airlines merger | | (c) B.N. Srikrishna |\n3. Indian Railways High Level Safety Review Committee | | (d) Adi Godrej |\n4. Financial Sector Legislative Reforms Commission |",
+        "options": [
+          "1 3 4 2",
+          "2 3 4 1",
+          "1 4 3 2",
+          "2 4 3 1"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-bdbed7b5d4644444",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00310-who-won-the-golden-boot-award-in-the-recently-concluded",
+        "microTopicId": "gs/misc/sports",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Who won the Golden Boot Award in the recently concluded UEFA Euro 2012?",
+        "options": [
+          "Fernando Torres (Spain)",
+          "Mario Balotelli (Italy)",
+          "Cristiano Ronaldo (Portugal)",
+          "Mario Gomez (Germany)"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-00533dcdef4d7d7d",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00311-match-list-i-with-list-ii-and-select-the-correct-answer",
+        "microTopicId": "gs/misc/people-in-the-news",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Match List-I with List-II and select the correct answer using the code given below the lists: | List-I (Person) | List-II (Company) | |---|---| | (a) Steve Jobs |\n1. Google | | (b) Sheryl Sandberg |\n2. Apple | | (c) Larry Page |\n3. Yahoo | | (d) Ross Levinsohn |\n4. Facebook |",
+        "options": [
+          "2 4 1 3",
+          "3 4 1 2",
+          "2 1 4 3",
+          "3 1 4 2"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-335f52297ca16d4d",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00312-match-list-i-with-list-ii-and-select-the-correct-answer",
+        "microTopicId": "gs/misc/books-and-authors",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Match List-I with List-II and select the correct answer using the code given below the lists: | List-I (Book) | List-II (Author) | |---|---| | (a) Rahul Dravid: Timeless Steel |\n1. Steve Waugh and Nasser Hussain | | (b) An Ashes Summer |\n2. Greg Chappell | | (c) Sachin: A Hundred Hundreds Now |\n3. Mike Atherton | | (d) Opening Up: My Autobiography |\n4. V. Krishnaswamy |",
+        "options": [
+          "3 4 1 2",
+          "2 4 1 3",
+          "3 1 4 2",
+          "2 1 4 3"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-609c25cdee83c30f",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00313-which-of-the-following-is-the-earliest-to-be-constituted",
+        "microTopicId": "gs/governance/government-bodies",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following is the earliest to be constituted?",
+        "options": [
+          "Press Council of India",
+          "United News of India",
+          "NAM News Network",
+          "Press Trust of India"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2004-pyqp-c9ec4636e76338d1",
+        "year": 2004,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00037-consider-the-following-statements-1-dadra-and-nagar-haveli",
+        "microTopicId": "gs/modern-history/india-after-1947",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Consider the following statements:\n1. Dadra and Nagar Haveli which merged with the Indian Union in 1961 were ruled by the Portuguese.\n2. Both Pondicherry and Chandernagore were ruled by the French.\n3. Goa got its freedom in 1961.\nWhich of the statements given above is/are correct?",
+        "options": [
+          "1, 2 and 3",
+          "2 and 3",
+          "1 and 3",
+          "2 only"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2004-pyqp-e0603296b648a5e9",
+        "year": 2004,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00038-consider-the-following-statements-related-to-the-world-war",
+        "microTopicId": "gs/misc/unclassified",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Consider the following statements related to the World War II:\n1. Germany attacked the US naval base at Pearl Harbour.\n2. Winston Churchill was the British Prime Minister during the World War II.\n3. The Versailles Treaty which is generally cited as one of the main causes of the World War II was signed just before the World War II in 1939.\n4. Franklin Roosevelt was the President of the United States when atomic bombs were dropped over the Japanese cities of Hiroshima and Nagasaki. Which of the statement given above is/are correct?",
+        "options": [
+          "1, 2 and 3",
+          "1, 2 and 4",
+          "2 only",
+          "3 and 4"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2004-pyqp-f93fddd7c8b78bef",
+        "year": 2004,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00039-assertion-a-congress-ministries-resigned-in-the-provinces",
+        "microTopicId": "gs/modern-history/quit-india-and-independence",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Assertion (A): Congress ministries resigned in the provinces in the year 1939 because they were opposed to India's involvement in World War II without consulting Indians while they were in office. Reason (R): Congress wanted fresh elections as it was frustrated with Jinnah's campaign of two-nation theory.",
+        "options": [
+          "Both A and R are true and R is the correct explanation of A",
+          "Both A and R are true but R is NOT the correct explanation of A",
+          "A is true but R is false",
+          "A is false but R is true"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2004-pyqp-efff8d8ea9f05810",
+        "year": 2004,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00040-assertion-a-aurangzeb-released-shahu-from-the-prison",
+        "microTopicId": "gs/medieval-history/mughals",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Assertion (A): Aurangzeb released Shahu from the prison shortly before Aurangzeb died in 1707. Reason (R): Zulfiqar pointed that Shahu's return to his Kingdom would cause a division among the Marathas who would thus be disabled from plundering the imperial territories.",
+        "options": [
+          "Both A and R are true and R is the correct explanation of A",
+          "Both A and R are true but R is NOT the correct explanation of A",
+          "A is true but R is false",
+          "A is false but R is true"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2004-pyqp-3bed8a67e4a67d80",
+        "year": 2004,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00042-during-the-world-war-ii-indian-soldiers-fought-heroically",
+        "microTopicId": "gs/misc/unclassified",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "During the World War II, Indian soldiers fought heroically in the Battle at Monte Cassino. Where is Monte Cassino located?",
+        "options": [
+          "Poland",
+          "Italy",
+          "Germany",
+          "Greece"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2004-pyqp-8febe3f365873fde",
+        "year": 2004,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00043-match-list-i-with-list-ii-and-select-the-correct-answer",
+        "microTopicId": "gs/medieval-history/mughals",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Match List-I with List-II and select the correct answer using the code given below the lists: | List-I (Battles) | List-II (Fought between) | |---|---| | (a) Battle of Chausa |\n1. Babar and Rajputs | | (b) Battle of Ghagra |\n2. Humayun and Sher Khan | | (c) Battle of Kanwah |\n3. Babar and Afghans of Bihar & Bengal | | (d) Battle of Talikota |\n4. Vijayanagar ruler and the Deccan Sultanates |",
+        "options": [
+          "2, 1, 3, 4",
+          "4, 3, 1, 2",
+          "2, 3, 1, 4",
+          "4, 1, 3, 2"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2004-pyqp-b2181467c511e309",
+        "year": 2004,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00044-when-akbar-besieged-the-fort-of-chittoor-who-among-the",
+        "microTopicId": "gs/medieval-history/mughals",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "When Akbar besieged the Fort of Chittoor, who among the following defended it for four months?",
+        "options": [
+          "Uday Singh",
+          "Rana Pratap",
+          "Bahman Shah",
+          "Jaimal"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2004-pyqp-30de2018d0df600e",
+        "year": 2004,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00045-which-one-of-the-following-statements-is-not-correct",
+        "microTopicId": "gs/modern-history/education-press-and-administration",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which one of the following statements is not correct?",
+        "options": [
+          "Lord Wellesley set up the first three Indian Universities",
+          "Lord Dalhousie introduced telegraph in India",
+          "Lord Ripon introduced a system of local self-government both for towns and country-side areas",
+          "Lord Curzon presided over the Delhi Durbar of 1903"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2004-pyqp-12b8e15cfcfcadc7",
+        "year": 2004,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00046-which-one-of-the-following-is-the-correct-chronological",
+        "microTopicId": "gs/medieval-history/delhi-sultanate",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which one of the following is the correct chronological sequence of the given dynasties of Delhi Sultanate?",
+        "options": [
+          "Sayyids — Khaljis — Lodis — Tughlaqs",
+          "Khaljis — Tughlaqs — Sayyids — Lodis",
+          "Khaljis — Sayyids — Lodis — Tughlaqs",
+          "Tughlaqs — Khaljis — Sayyids — Lodis"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2004-pyqp-a8824d0a4d49e8d5",
+        "year": 2004,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00047-why-did-mahatma-gandhi-warn-the-viceroy-that-satyagraha",
+        "microTopicId": "gs/modern-history/gandhi-s-early-satyagrahas-and-non-cooperation",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Why did Mahatma Gandhi warn the Viceroy that Satyagraha would be launched?",
+        "options": [
+          "He wanted the Government to withdraw the Rowlatt Act immediately",
+          "He was forcing the British rulers to be sensitive to the Khilafat Movement",
+          "He wanted the Government to abolish the Zamindari System to alleviate the miseries of peasants",
+          "He was forcing the British rulers to give at least the dominion status to India to make Home Rule possible"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2004-pyqp-eb08f5bbc70941b9",
+        "year": 2004,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00048-who-among-the-following-introduced-the-celebration-of",
+        "microTopicId": "gs/modern-history/social-and-religious-reform",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Who among the following introduced the celebration of Ganesh Chaturthi and Shivaji Festivals to bring the Indian society together and inspire patriotic feelings among the people?",
+        "options": [
+          "Bal Gangadhar Tilak",
+          "Gopal Krishna Gokhale",
+          "Jyotirao Govind Rao Phule",
+          "Mahadev Govind Ranade"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2004-pyqp-a31dade4a15266cf",
+        "year": 2004,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00049-match-list-i-persons-with-list-ii-writings-and-select-the",
+        "microTopicId": "gs/ancient-history/inscriptions-and-literary-sources",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Match List-I (Persons) with List-II (Writings) and select the correct answer using the codes given below the lists: | List-I (Persons) | List-II (Writings) | |---|---| | (a) Asvaghosha |\n1. Buddha Charita | | (b) Nagarjuna |\n2. Madhyamika Sutra | | (c) Patanjali |\n3. Vedanta Sangraha | | (d) Ramanuja |\n4. Yogasutra |",
+        "options": [
+          "4, 3, 1, 2",
+          "1, 2, 4, 3",
+          "4, 2, 1, 3",
+          "1, 3, 4, 2"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2004-pyqp-5daeabc27bddc8d8",
+        "year": 2004,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00050-match-list-i-historical-sites-with-list-ii-state-and-select",
+        "microTopicId": "gs/geography/places-in-india",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Match List-I (Historical Sites) with List-II (State) and select the correct answer using the codes given below the lists: | List-I (Historical Site) | List-II (State) | |---|---| | (a) Shore Temple |\n1. Karnataka | | (b) Bhimbetka |\n2. Tamil Nadu | | (c) Kesava Temple |\n3. Kerala | | (d) Hampi |\n4. Madhya Pradesh | | |\n5. Rajasthan |",
+        "options": [
+          "3, 5, 2, 1",
+          "2, 4, 1, 1",
+          "3, 4, 2, 2",
+          "2, 5, 1, 4"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2004-pyqp-646f7e0ac5379204",
+        "year": 2004,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00106-match-list-i-with-list-ii-and-select-the-correct-answer",
+        "microTopicId": "gs/polity/statutory-and-other-bodies",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Match List-I with List-II and select the correct answer using the code given below the lists: | List-I (Commission/Committee) | List-II (Chairman) | | --- | --- | | (a) Economic Reforms Commission |\n1. R.S. Sarkaria | | (b) Commission on Centre-State Relations |\n2. K. Hanumanthaiya | | (c) Administrative Reforms Commission |\n3. L.K. Jha | | (d) Committee on the Prevention of Corruption |\n4. K. Santhanam | | |\n5. D.S. Kothari |",
+        "options": [
+          "A-3, B-4, C-2, D-1",
+          "A-2, B-1, C-5, D-4",
+          "A-3, B-1, C-2, D-4",
+          "A-2, B-4, C-5, D-1"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2004-pyqp-d67321b54636e592",
+        "year": 2004,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00107-consider-the-following-statements-1-the-first-report-of-the",
+        "microTopicId": "gs/polity/statutory-and-other-bodies",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Consider the following statements:\n1. The first report of the Administrative Reforms Commission recommended the creation of Lok Pal and Lok Ayukta in India.\n2. Different articles under the Constitution of India provide for setting up the Union Public Service Commission, the Planning Commission and the Vigilance Commission.\nWhich of the statements given above is/are correct?",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2004-pyqp-7eb53b04a482148b",
+        "year": 2004,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00108-consider-the-following-statements-1-money-bill-can-be",
+        "microTopicId": "gs/polity/money-bills",
+        "tag_method": "rule",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Consider the following statements:\n1. Money Bill can be introduced in any House of Parliament.\n2. If any question arises whether a bill is a Money Bill or not, the decision of the Chairman of the Public Accounts Committee is final.\n3. Vote of Credit enables a grant to be approved by the Parliament in advance of the detailed examination of various demands presented to it.\nWhich of the statements given above is/are correct?",
+        "options": [
+          "1 and 2",
+          "2 and 3",
+          "1 and 3",
+          "None"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2025-pyqp-a1d0ac61f833d69f",
+        "year": 2025,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00070-constitution-of-india-1-uniform-civil-code-for-all-persons",
+        "microTopicId": "gs/polity/dpsp",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Constitution of India?\n1. Uniform Civil Code for all persons living in India\n2. Provision for early childhood care and education to children up to the age of 14 years\n3. Promotion of international peace and security\nSelect the answer using the codes given below:",
+        "options": [
+          "1, 2 and 3",
+          "2 and 3 only",
+          "1 only",
+          "3 only"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2025-pyqp-bc065988a8a3f5f2",
+        "year": 2025,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00158-which-one-among-the-following-are-the-primary-reactants-of",
+        "microTopicId": "gs/environment/air-pollution",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one among the following are the primary reactants of photochemical smog?",
+        "options": [
+          "Sulphur Hexafluoride and Soot",
+          "Carbon Monoxide and Ozone",
+          "Nitric Oxide and Unburnt Hydrocarbons",
+          "Peroxy Radicals and Sub-oxides"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2025-pyqp-40b52fdda55b37dc",
+        "year": 2025,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00159-which-one-among-the-following-is-the-primary-environmental",
+        "microTopicId": "gs/environment/climate-change",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which one among the following is the primary environmental concern associated with permafrost thawing in the Arctic?",
+        "options": [
+          "Displacement of the indigenous communities",
+          "Release of Methane and Carbon dioxide",
+          "Spread of invasive species",
+          "Increase of UV radiation"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2025-pyqp-fe55d9f177943d0c",
+        "year": 2025,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00160-which-one-among-the-following-determines-the-hardness-index",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which one among the following determines the Hardness Index of fresh water?",
+        "options": [
+          "Total concentration of the Ca2+ and Mg2+ ions in the fresh water",
+          "Difference of the pH value of the fresh water with respect to sulphuric acid",
+          "The pH value of fresh water measured at room temperature and at one atmospheric pressure",
+          "The molar ratio of D2O to H2O in fresh water"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2025-pyqp-38a9cd9b81792395",
+        "year": 2025,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00177-which-one-among-the-following-correctly-stands-for-the",
+        "microTopicId": "gs/science-tech/defence",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one among the following correctly stands for the acronym AWACS?",
+        "options": [
+          "Advanced Warning and Critical Scanning",
+          "Arial Warfare and Case Study",
+          "Airborne Warfare and Critical Solutions",
+          "Airborne Warning and Control System"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2025-pyqp-791238bab6359411",
+        "year": 2025,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00178-as-a-countermeasure-to-drone-swarm-attack-an-effective-way",
+        "microTopicId": "gs/science-tech/defence",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "As a countermeasure to drone swarm attack, an effective way is to use electromagnetic (EM) drone jamming to disrupt the GPS and communication system of the drones. Which one among the following is the correct frequency range used for EM drone jamming?",
+        "options": [
+          "Far-infrared frequency",
+          "Microwave frequency",
+          "Visible frequency",
+          "Infrared frequency"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2025-pyqp-aaa614283ce7b4f6",
+        "year": 2025,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00179-which-one-among-the-following-is-the-correct-method",
+        "microTopicId": "gs/science-tech/india-s-space-programme",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which one among the following is the correct method employed by GPS to find the location of a target?",
+        "options": [
+          "Trilateration method, which measures lengths of sides of triangle with target location as one of the heads of the triangle",
+          "Dilation method, which measures distance of target location from two already known landmarks",
+          "Measurement of the distance of target from the designated geostationary satellite",
+          "Measurement of the distance of target from the designated polar satellite"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2025-pyqp-b395b8d4e7a5cad2",
+        "year": 2025,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00180-what-is-present-in-the-pleural-cavity-which-is-the-space",
+        "microTopicId": "gs/science-tech/cells-and-microorganisms",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "What is present in the pleural cavity, which is the space between the lungs and the chest?",
+        "options": [
+          "Liquid",
+          "Dry air",
+          "Humid air",
+          "Fatty muscle"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2025-pyqp-aa8fd55fb6211df7",
+        "year": 2025,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00181-which-one-among-the-following-statements-with-regard-to",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which one among the following statements with regard to fatty acids is correct?",
+        "options": [
+          "Most fatty acids have carboxyl group at one end and methyl group at the other end.",
+          "Saturated fatty acids carry even number of double bonds between carbon atoms.",
+          "Saturated fatty acids carry odd number of double bonds between carbon atoms.",
+          "Monounsaturated fatty acids carry as many hydrogen atoms as they can."
+        ]
+      },
+      {
+        "id": "epfo-apfc-2025-pyqp-0d8dd2eeb62df7b2",
+        "year": 2025,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00182-which-one-among-the-following-is-known-as-carbolic-acid",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which one among the following is known as Carbolic acid?",
+        "options": [
+          "Phenol",
+          "Alcohol",
+          "Ether",
+          "Acetone"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2025-pyqp-27cb346e9a905b87",
+        "year": 2025,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00183-which-one-among-the-following-is-the-primary-commercial-use",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which one among the following is the primary commercial use of Amines?",
+        "options": [
+          "Development of explosives",
+          "Synthesis of medicines and fibres",
+          "Development of batteries",
+          "Stem cell therapy"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2025-pyqp-ea4efd61c350b286",
+        "year": 2025,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00184-consider-the-following-statements-1-space-exploration",
+        "microTopicId": "gs/science-tech/india-s-space-programme",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Consider the following statements:\n1. Space Exploration Technologies Corp. is commonly known as SpaceX. 2. 'Falcon' is a space vehicle developed by SpaceX whereas 'Dragon' is a space vehicle developed by 'NASA'.\nWhich of the statements given above is/are correct?",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2025-pyqp-584f94b768203091",
+        "year": 2025,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00229-zero-defect-zero-effect-is-an-initiative-of-which-one-among",
+        "microTopicId": "gs/governance/government-bodies",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "‘Zero Defect, Zero Effect’ is an initiative of which one among the following Ministries of the Government of India?",
+        "options": [
+          "Ministry of Heavy Industries",
+          "Ministry of Education",
+          "Ministry of Skill Development and Entrepreneurship",
+          "Ministry of Micro, Small and Medium Enterprises"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2025-pyqp-be4945ad86fb2952",
+        "year": 2025,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00230-the-classification-of-micro-small-and-medium-enterprises-is",
+        "microTopicId": "gs/economics/industry",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "The classification of Micro, Small and Medium enterprises is based on which of the following factors?\n1. Annual turnover\n2. Number of workers\n3. Investment in plant and machinery or equipment\nSelect the answer using the codes given below:",
+        "options": [
+          "1, 2 and 3",
+          "1 and 2 only",
+          "2 only",
+          "1 and 3 only"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2025-pyqp-9f31e2536e37d755",
+        "year": 2025,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00231-fiscal-health-index-2025-published-by-the-niti-aayog",
+        "microTopicId": "gs/economics/budget-and-fiscal-policy",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Fiscal Health Index 2025 published by the NITI Aayog provides a comprehensive assessment of fiscal health of 18 major States based on which of the following key sub-indices?\n1. Quality of expenditure\n2. Debt index\n3. Debt sustainability\n4. Fiscal prudence\n5. Revenue mobilization\nSelect the answer using the codes given below:",
+        "options": [
+          "1, 3 and 5 only",
+          "2 and 4 only",
+          "2, 4 and 5 only",
+          "1, 2, 3, 4 and 5"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2025-pyqp-d205b53fcc4aa330",
+        "year": 2025,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00232-the-contribution-of-the-services-sector-to-indias-gross",
+        "microTopicId": "gs/economics/growth-and-national-income",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "The contribution of the Services Sector to India's Gross Value Added (GVA) at current prices in FY 2024–25 is estimated to be:",
+        "options": [
+          "25%",
+          "35%",
+          "45%",
+          "55%"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2025-pyqp-d48b8df30c5e1dc2",
+        "year": 2025,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00233-consider-the-following-statements-regarding-pradhan-mantri",
+        "microTopicId": "gs/governance/finance-and-insurance-schemes",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Consider the following statements regarding Pradhan Mantri MUDRA Yojana:\n1. The average ticket size of loan disbursed has more than doubled between FY 2016 and FY 2025.\n2. Since its launch in 2015, Maharashtra has recorded the highest disbursal among States.\nWhich of the statements given above is/are correct?",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2025-pyqp-283663110b0d4bc7",
+        "year": 2025,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00234-consider-the-following-statements-1-india-s-bio-economy",
+        "microTopicId": "gs/science-tech/genetics-and-biotechnology",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Consider the following statements:\n1. India’s bio-economy contributes about 4.25% to the GDP in India.\n2. BioE3 promotes regenerative biomanufacturing and supports a circular bio-economy aligned with India’s net-zero goals.\nWhich of the statements given above is/are correct?",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2025-pyqp-70e88ef54a9b3ab6",
+        "year": 2025,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00235-which-of-the-following-all-india-financial-institutions",
+        "microTopicId": "gs/economics/banks-and-banking",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following All India Financial Institutions were established in the 1960s?\n1. Industrial Finance Corporation of India (IFCI)\n2. Industrial Credit and Investment Corporation of India (ICICI)\n3. Industrial Development Bank of India (IDBI)\n4. National Bank for Financing Infrastructure and Development (NaBFID)\nSelect the answer using the codes given below:",
+        "options": [
+          "1, 2 and 3 only",
+          "1 and 4 only",
+          "2 and 3 only",
+          "1, 2, 3 and 4"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2025-pyqp-07c7358ceaf1d6d5",
+        "year": 2025,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00236-core-inflation-includes-which-of-the-following-1-food",
+        "microTopicId": "gs/economics/inflation",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Core inflation includes which of the following?\n1. Food prices\n2. Energy prices\nSelect the answer using the codes given below:",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2025-pyqp-4324e33128fe7270",
+        "year": 2025,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00287-two-indian-servicemen-were-posthumously-conferred-with-the",
+        "microTopicId": "gs/international-relations/united-nations-and-its-agencies",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Two Indian Servicemen were posthumously conferred with the Dag Hammarskjöld medal in the year 2025 by which one of the following international organisations?",
+        "options": [
+          "United Nations Organization (UNO)",
+          "Organization for Security and Co-operation in Europe (OSCE)",
+          "Nordic Defence Cooperation (NORDEFCO)",
+          "Stockholm International Peace Research Institute (SIPRI)"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2025-pyqp-433d66071db20239",
+        "year": 2025,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00288-prime-minister-paetongtarn-shinawatra-was-removed-by",
+        "microTopicId": "gs/international-relations/places-in-the-news",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Prime Minister Paetongtarn Shinawatra was removed by Thailand’s Constitutional Court in the year 2025 over a leaked phone call with a senior statesperson of which neighbouring country?",
+        "options": [
+          "Myanmar",
+          "Cambodia",
+          "Laos",
+          "Vietnam"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2025-pyqp-0b503a7ba4527477",
+        "year": 2025,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00289-the-union-cabinet-had-approved-a-new-framework-on-currency",
+        "microTopicId": "gs/international-relations/neighbourhood-and-regional-groupings",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "The Union Cabinet had approved a new Framework on Currency Swap Arrangement with which regional bloc for the period 2024 - 2027?",
+        "options": [
+          "South Asian Association for Regional Cooperation (SAARC)",
+          "African Union (AU)",
+          "Association of Southeast Asian Nations (ASEAN)",
+          "European Union (EU)"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2025-pyqp-12973260af878220",
+        "year": 2025,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00290-consider-the-following-statements-regarding-the-global",
+        "microTopicId": "gs/international-relations/other-international-organisations",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Consider the following statements regarding the Global Alliance of National Human Rights Institutions (GANHRI):\n1. It works in accordance with UN Paris Principle.\n2. Fully compliant and partially compliant members are accredited as ‘A’ and ‘B’ respectively.\n3. National Human Rights Commission (NHRC), India has been accredited/classified under ‘A’ in the year 2025.\nWhich of the statements given above is/are correct?",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1, 2 and 3",
+          "1 only"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2025-pyqp-9e8f20ace1d6f48a",
+        "year": 2025,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00305-which-of-the-following-statements-relating-to-2026-fifa",
+        "microTopicId": "gs/misc/sports",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following statements relating to 2026 FIFA Men's Football World Cup is/are correct?\n1. USA, Mexico and Canada will jointly host the event. 2. 48 teams shall participate in the event.\nSelect the answer using the codes given below:",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2023-pyqp-26b919aea7fe5fb8",
+        "year": 2023,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00011-which-one-of-the-following-pairs-of-dynasty-and-king-of-the",
+        "microTopicId": "gs/medieval-history/vijayanagara-state-and-society",
+        "tag_method": "rule",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one of the following pairs of dynasty and king of the Vijayanagara Empire is not correctly matched?",
+        "options": [
+          "Sangama Dynasty-Harihara II",
+          "Saluva Dynasty-Timma",
+          "Aravidu Dynasty-Tirumala",
+          "Tuluva Dynasty-Gunda"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2023-pyqp-8c4e8db3738826e9",
+        "year": 2023,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00012-vengi-the-capital-city-of-the-eastern-chalukyas-is",
+        "microTopicId": "gs/geography/places-in-india",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "‘Vengi’, the capital city of the Eastern Chalukyas, is identified with which one of the following places?",
+        "options": [
+          "Pedavegi",
+          "Erumaiyur",
+          "Salihundam",
+          "Bhattiprolu"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2023-pyqp-3c5fe2f738064bb3",
+        "year": 2023,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00013-who-among-the-following-was-the-first-elected-king-of-the",
+        "microTopicId": "gs/medieval-history/rajputs-and-regional-kingdoms",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Who among the following was the first elected king of the Pala Dynasty in Kamarupa?",
+        "options": [
+          "Govindapala",
+          "Dharmapala",
+          "Brahmapala",
+          "Jayapala"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2023-pyqp-afed291e90b1c33d",
+        "year": 2023,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00014-odia-freedom-fighter-agadhu-samantra-joined-the-indian",
+        "microTopicId": "gs/modern-history/quit-india-and-independence",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Odia freedom fighter Agadhu Samantra joined the Indian National Army (INA) in 1942. Where was he deputed by INA as a Naik in the First Bahadur Group?",
+        "options": [
+          "Andaman-Nicobar",
+          "Burma Front",
+          "Arunachal Pradesh",
+          "Assam"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2023-pyqp-15d1763c65858aff",
+        "year": 2023,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00015-which-one-among-the-following-observations-pertaining-to",
+        "microTopicId": "gs/ancient-history/indus-valley-civilisation",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which one among the following observations pertaining to the works of Nineteenth-Twentieth Century archaeologists is not correct?",
+        "options": [
+          "Alexander Cunningham, the first Director-General of the Archaeological Survey of India, was of the view that the history of India began with the origins of the Indus Valley Civilization.",
+          "John Marshall generally adopted the method of excavation along regular horizontal units and ignored the stratigraphy of the site.",
+          "R. E. M. Wheeler first recognized the necessity to follow the stratigraphy of the mound rather than dig along horizontal lines.",
+          "Amalananda Ghosh was the first to identify similarities between pre-Harappan and mature-Harappan cultures."
+        ]
+      },
+      {
+        "id": "epfo-apfc-2023-pyqp-43b017b22aa5ac15",
+        "year": 2023,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00016-which-one-of-the-following-was-an-important-contributing",
+        "microTopicId": "gs/ancient-history/mahajanapadas-and-magadha",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following was an important contributing factor in the rise of Magadha as the most powerful Mahajanapada between the sixth and the fourth centuries BCE?",
+        "options": [
+          "Easy access to rich gold mines",
+          "Superior cavalry",
+          "An agriculturally productive region",
+          "Republican system of governance"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2023-pyqp-776ace4b51b25728",
+        "year": 2023,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00017-which-of-the-following-statements-about-the-kailasanatha",
+        "microTopicId": "gs/art-culture/temple-architecture",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following statements about the Kailasanatha Temple at Ellora is NOT correct?",
+        "options": [
+          "The temple was carved out of rocks in the eighth century CE.",
+          "The temple is dedicated to Lord Shiva.",
+          "The superstructure of the temple corresponds to the Nagara style.",
+          "The temple has both Shaiva and Vaishnava sculptures."
+        ]
+      },
+      {
+        "id": "epfo-apfc-2023-pyqp-a1e1a0fc09f8d4f3",
+        "year": 2023,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00018-which-one-of-the-following-statements-about-ancient-indian",
+        "microTopicId": "gs/ancient-history/inscriptions-and-literary-sources",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which one of the following statements about ancient Indian pottery is correct?",
+        "options": [
+          "Northern Black Polished Ware (NBPW) refers to a type of pottery found from archaeological sites in India dating back to 600 BCE.",
+          "Painted Grey Ware (PGW) refers to a type of pottery found over a large part of South India coinciding with the Sangam period.",
+          "Ochre Coloured Pottery (OCP) sites are located in South India only.",
+          "Black-and-Red Ware (BRW) is never found at Neolithic sites."
+        ]
+      },
+      {
+        "id": "epfo-apfc-2023-pyqp-dd3d580be5f3fa20",
+        "year": 2023,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00019-which-one-of-the-following-pairs-is-not-correctly-matched",
+        "microTopicId": "gs/art-culture/temple-architecture",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which one of the following pairs is not correctly matched?",
+        "options": [
+          "Samarangana Sutradhara : A scientific work on ancient Indian architecture",
+          "Harmika : A style of temple architecture that originated under the Chola Kings",
+          "Vimana : A striking feature of the Dravidian style of temples",
+          "Kutagarashala : A hut with a pointed roof where travelling mendicants halted"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2023-pyqp-a112dde7100a59a2",
+        "year": 2023,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00071-which-one-of-the-following-recommended-that-the-public",
+        "microTopicId": "gs/governance/health-schemes",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following recommended that the public health expenditure of the Union and State Governments together should be increased in progressive manner to reach 2.5 percent of GDP by the year 2025?",
+        "options": [
+          "The National Commission on Macroeconomics and Health, 2005",
+          "The Parliamentary Standing Committee on Health, 2022",
+          "The Fifteenth Finance Commission",
+          "The Kasturirangan Committee"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2023-pyqp-21f030e51512c594",
+        "year": 2023,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00072-article-43-of-the-constitution-of-india-enjoins-the-state",
+        "microTopicId": "gs/polity/dpsp",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Article 43 of the Constitution of India enjoins the State to endeavour through legislation or economic organization for payment of which of the following wages?",
+        "options": [
+          "Living wage",
+          "Minimum wage",
+          "Fair wage",
+          "Need-based minimum wage"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2023-pyqp-16e1776d56eae8d0",
+        "year": 2023,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00073-1-the-debt-charges-for-which-the-government-of-india-is",
+        "microTopicId": "gs/polity/budget-in-parliament",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "1. The debt charges for which the Government of India is liable.\n2. The emoluments and allowances of the President and other expenditure relating to his/her office.\n3. The salaries, allowances and pensions payable to or in respect of Judges of the Supreme Court.\n4. The salaries and allowances of the Chairman and the Deputy Chairman of the Rajya Sabha, and the Speaker and the Deputy Speaker of the Lok Sabha.\nSelect the correct answer using the code given below.",
+        "options": [
+          "1 and 2 only",
+          "1, 2, 3 and 4",
+          "2, 3 and 4 only",
+          "3 and 4 only"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2023-pyqp-3424b49a7a19a1cc",
+        "year": 2023,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00074-which-of-the-following-was-were-recommended-by-the-thungon",
+        "microTopicId": "gs/polity/local-government",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which of the following was/were recommended by the Thungon Committee in respect to local governments in India?\n1. Constitutional status\n2. Three year term\nSelect the correct answer using the code given below.",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2023-pyqp-76b3c7d279361b9b",
+        "year": 2023,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00075-esanjeevani-a-scheme-of-the-government-of-india-serves",
+        "microTopicId": "gs/governance/health-schemes",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "'eSanjeevani', a scheme of the Government of India, serves which one among the following objectives?",
+        "options": [
+          "Creates a database of people affected by COVID-19",
+          "Promotes the use of telemedicine",
+          "Establishes an electronic National Clinical Registry",
+          "Efficient promotion of health advisories"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2023-pyqp-6672b794bb99a341",
+        "year": 2023,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00076-consider-the-following-statements-1-basic-untied-grants-can",
+        "microTopicId": "gs/polity/local-government",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Consider the following statements:\n1. Basic (untied) grants can be used by rural local bodies for location-specific felt needs under the 29 subjects enshrined in the Eleventh Schedule of the Constitution of India except for salaries and other establishment costs.\n2. Tied grants can be used for basic services of sanitation and maintenance of ODF status, management and treatment of household waste and human excreta.\n3. It recommended 'Health Grants' to create diagnostic infrastructure in primary health care facilities.\nWhich of the statements given above is/are correct?",
+        "options": [
+          "1 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2023-pyqp-6e4838b4af870156",
+        "year": 2023,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00077-which-of-the-following-statements-about-the-functions-of",
+        "microTopicId": "gs/polity/local-government",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following statements about the functions of the State Finance Commission is/are correct?\n1. It reviews the financial position of the local governments in the State.\n2. It reviews the distribution of revenue between rural and urban local governments.\nSelect the correct answer using the code given below.",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2023-pyqp-405b3263ce66ca96",
+        "year": 2023,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00078-which-one-of-the-following-articles-of-the-constitution-of",
+        "microTopicId": "gs/polity/fundamental-rights-and-duties",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one of the following Articles of the Constitution of India prohibits employment of children in factories or mines or any other hazardous employment?",
+        "options": [
+          "Article 19",
+          "Article 21",
+          "Article 23",
+          "Article 24"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2023-pyqp-8ec45e21fd511a55",
+        "year": 2023,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00079-consider-the-following-statements-regarding-the-ordinance",
+        "microTopicId": "gs/polity/governor-and-state-executive",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Consider the following statements regarding the ordinance-making power of the Governor:\n1. It is a discretionary power and does not entail the advice of the Ministers.\n2. The ordinance-making power of the Governor is confined to subjects in all the three Lists of Schedule VII.\n3. With regard to repugnancy with a Union Law relating to the concurrent subjects, the Governor's ordinance will prevail notwithstanding repugnancy, if the ordinance had been made in pursuance of 'instructions' of the President of India.\nWhich of the statements given above is/are correct?",
+        "options": [
+          "1 and 2 only",
+          "1, 2 and 3",
+          "2 and 3 only",
+          "3 only"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2023-pyqp-ffe16f1f857c8e34",
+        "year": 2023,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00080-which-of-the-following-statements-about-curative-petition",
+        "microTopicId": "gs/polity/supreme-court-and-high-courts",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following statements about curative petition is/are correct?\n1. It can be entertained by the Supreme Court of India only.\n2. It can be entertained by the Supreme Court of India and the High Courts of India.\n3. Certification by a Senior Advocate is necessary to file a curative petition.\nSelect the correct answer using the code given below.",
+        "options": [
+          "1 only",
+          "3 only",
+          "2 and 3",
+          "1 and 3"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2023-pyqp-e54d2927a49eac4e",
+        "year": 2023,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00081-consider-the-following-statements-1-the-department-of",
+        "microTopicId": "gs/governance/government-bodies",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Consider the following statements:\n1. The Department of Economic Affairs is a nodal agency of the Government of India to formulate and monitor the country's economic policies and programmes that have a bearing on the domestic and international aspects of economic management.\n2. The principal responsibility of the Department of Economic Affairs is the preparation and presentation of the Union Budget (including the Railway Budget) before the Parliament, and the Budgets for Union Territories and States under the President's Rule.\nWhich of the statements given above is/are correct?",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2023-pyqp-24ccc888b294f003",
+        "year": 2023,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00082-which-of-the-following-statements-regarding-the-district",
+        "microTopicId": "gs/polity/local-government",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following statements regarding the District Planning Committee and Metropolitan Planning Committee is/are correct?\n1. In case of the District Planning Committee, at least 4/5th of the members shall be elected by the elected members of the district level Panchayat and of the Municipalities in the district from amongst themselves. Their proportion would be in accordance with the ratio of urban to rural population of the district.\n2. In case of the Metropolitan Planning Committee, at least 2/3rd of the members of the committee shall be elected by the elected members of the Municipalities and the Chairpersons of the Panchayats in the metropolitan area from amongst themselves. The proportion of the seats to be shared by them would be based on the ratio of the population of the Municipalities and of the Panchayats in the area.\nSelect the correct answer using the code given below.",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2023-pyqp-1b43ae2f6e538b33",
+        "year": 2023,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00126-consider-the-following-statements-1-population-change-in-an",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Consider the following statements:\n1. Population change in an area is an important indicator of economic development of that region.\n2. Population change in an area is not an indicator of social upliftment of that region. Which of the above statements is/are correct?",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2023-pyqp-1dae344bbec2687a",
+        "year": 2023,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00161-the-effluents-of-which-among-the-following-industries-are",
+        "microTopicId": "gs/environment/water-and-soil-pollution",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "The effluents of which among the following industries are considered to be the main cause for lowering the pH value of river water?",
+        "options": [
+          "Alcohol distillery industries",
+          "Plastic cup manufacturing industries",
+          "Soap and detergent industries",
+          "Lead battery manufacturing industries"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2023-pyqp-1f40bae603fd1c7b",
+        "year": 2023,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00162-under-the-compensatory-afforestation-fund-act-2016-the",
+        "microTopicId": "gs/environment/environmental-laws-and-policies",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Under the Compensatory Afforestation Fund Act, 2016, the National and State CAMPA funds are administered and regulated by which of the following?",
+        "options": [
+          "The Ministry of Home Affairs",
+          "The Ministry of Agriculture and Farmers Welfare",
+          "The Ministry of Environment, Forest and Climate Change",
+          "The Ministry of Defence"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2023-pyqp-b6dba28f890c5de9",
+        "year": 2023,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00163-the-main-cause-of-ocean-acidification-is",
+        "microTopicId": "gs/environment/climate-change",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "The main cause of ocean acidification is",
+        "options": [
+          "carbon dioxide",
+          "carbon monoxide",
+          "hydrogen sulfide",
+          "chlorofluorocarbon"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2023-pyqp-c3af98c83dd6484d",
+        "year": 2023,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00185-the-nobel-prize-in-chemistry-for-the-year-2022-was-awarded",
+        "microTopicId": "gs/misc/awards",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The Nobel Prize in Chemistry for the year 2022 was awarded for",
+        "options": [
+          "CRISPR/Cas9 genetic scissors",
+          "click chemistry and bioorthogonal chemistry",
+          "lithium-ion batteries",
+          "palaeogenomics"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2023-pyqp-aee95becd5eec15b",
+        "year": 2023,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00186-which-one-of-the-following-is-not-a-soap",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following is not a soap?",
+        "options": [
+          "Sodium stearate",
+          "Sodium palmate",
+          "Sodium benzoate",
+          "Sodium oleate"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2023-pyqp-80f886ce901256c1",
+        "year": 2023,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00187-the-human-eyeball-is-composed-of-three-layers-the-correct",
+        "microTopicId": "gs/science-tech/cells-and-microorganisms",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "The human eyeball is composed of three layers. The correct sequence of the layers from exterior to interior is",
+        "options": [
+          "Sclera → Choroid → Retina",
+          "Cornea → Choroid → Retina",
+          "Cornea → Sclera → Choroid",
+          "Sclera → Cornea → Choroid"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2023-pyqp-2d04a2a31a2833a6",
+        "year": 2023,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00188-which-one-of-the-following-statements-about-the-reaction",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which one of the following statements about the reaction given above is correct?",
+        "options": [
+          "The oxidation state of hydrogen increases while that of oxygen decreases.",
+          "The oxidation state of hydrogen decreases while that of oxygen increases.",
+          "There is no change in the oxidation state of hydrogen as well as that of oxygen.",
+          "During the reaction, hydrogen is reduced while oxygen is oxidized."
+        ]
+      },
+      {
+        "id": "epfo-apfc-2023-pyqp-088288499031efde",
+        "year": 2023,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00189-the-pillar-like-structures-which-hang-vertically-downward",
+        "microTopicId": "gs/science-tech/cells-and-microorganisms",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "The pillar-like structures which hang vertically downward from the aerial branches found in banyan tree are known as",
+        "options": [
+          "tap roots",
+          "climbing roots",
+          "fibrous roots",
+          "prop roots"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2023-pyqp-1f2975db52f2e3fe",
+        "year": 2023,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00190-two-lenses-of-powers-2-0-d-and-2-5-d-are-combined-to-make",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Two lenses of powers +2.0 D and -2.5 D are combined to make an optical instrument. The combination will",
+        "options": [
+          "act as a convex lens",
+          "act as a concave lens",
+          "act as a simple mirror",
+          "not form any image"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2023-pyqp-3b6531b8c23ba870",
+        "year": 2023,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00191-for-an-inelastic-collision-between-two-objects-which-one",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "For an inelastic collision between two objects, which one among the following statements is correct?",
+        "options": [
+          "The kinetic energy remains conserved, but not the momentum.",
+          "The momentum remains conserved, but not the kinetic energy.",
+          "Both the kinetic energy and the momentum remain conserved.",
+          "Neither the kinetic energy nor the momentum remains conserved."
+        ]
+      },
+      {
+        "id": "epfo-apfc-2023-pyqp-7b4600fb9ef3b25f",
+        "year": 2023,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00192-a-train-accelerates-uniformly-from-rest-to-a-speed-of-108",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "A train accelerates uniformly from rest to a speed of 108 km/h in 5 minutes. What is the distance covered by the train in attaining the speed?",
+        "options": [
+          "9000 m",
+          "4500 m",
+          "355 m",
+          "108 m"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2023-pyqp-7a77c636fc44126a",
+        "year": 2023,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00193-an-object-is-placed-in-front-of-a-concave-mirror-at",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "An object is placed in front of a concave mirror at infinity. Which one of the following is correct for its image?",
+        "options": [
+          "A real and inverted image would be formed at the focal point.",
+          "A virtual and inverted image would be formed at the focal point.",
+          "A real and erect image would be formed at infinity.",
+          "A virtual and erect image would be formed at the focal point."
+        ]
+      },
+      {
+        "id": "epfo-apfc-2023-pyqp-cf56c57994790d28",
+        "year": 2023,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00194-which-of-the-following-are-the-major-objectives-of-setting",
+        "microTopicId": "gs/governance/government-bodies",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which of the following are the major objectives of setting up of Biotechnology Industry Research Assistance Council (BIRAC)?\n1. To foster innovation and entrepreneurship.\n2. To promote affordable innovations in key social sectors.\n3. To empower startups and small and medium enterprises.\n4. To encourage young investigators for entrepreneurial and managerial development in SMEs in biotechnology.\nSelect the correct answer using the code given below.",
+        "options": [
+          "1, 2 and 3 only",
+          "1 and 4 only",
+          "2, 3 and 4 only",
+          "1, 2, 3 and 4"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2023-pyqp-4efa6e169f5fb5e9",
+        "year": 2023,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00237-which-of-the-following-statements-about-globalization-is",
+        "microTopicId": "gs/economics/trade-and-balance-of-payments",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following statements about globalization is/are correct?\n1. It has fuelled the spread of trans-border currencies, digital cash and global credit cards.\n2. Securities markets have gained a global dimension with the development of electronic round-the-world trading.\nSelect the correct answer using the code given below.",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2023-pyqp-638b0a06519917c6",
+        "year": 2023,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00238-as-per-faostat-food-and-agriculture-organization-corporate",
+        "microTopicId": "gs/agriculture/animal-husbandry-and-fisheries",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "As per FAOSTAT (Food and Agriculture Organization Corporate Statistical Database), which of the following is/are correct about India’s milk production?\n1. India ranked second in the world in milk production in the year 2021-22.\n2. India contributed 24% of global milk production in the year 2021-22.\nSelect the correct answer using the code given below.",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2023-pyqp-d9ce17aac60f4a42",
+        "year": 2023,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00240-which-of-the-following-statements-about-santosh-trophy",
+        "microTopicId": "gs/misc/sports",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following statements about Santosh Trophy Tournament, 2023 is/are correct?\n1. The final match was played in Riyadh.\n2. The final match was played between Karnataka and Meghalaya.\nSelect the correct answer using the code given below.",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2023-pyqp-cb3b2a2a175dde4d",
+        "year": 2023,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00291-which-one-of-the-following-statements-about-the-group-of",
+        "microTopicId": "gs/international-relations/other-international-organisations",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one of the following statements about the Group of Twenty (G20) is not correct?",
+        "options": [
+          "It was founded in 1999.",
+          "The G20 summit is held annually under the leadership of a rotating Presidency.",
+          "The G20 members represent around 85% of the global GDP.",
+          "The G20 comprises twenty countries."
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-29058d0fe465792b",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00020-arrange-the-following-historical-events-in-chronological",
+        "microTopicId": "gs/misc/unclassified",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Arrange the following historical events in chronological order:\n1. First Battle of Panipat\n2. Vietnam War\n3. French Revolution\n4. First Gulf War\n5. World War I\nSelect the correct answer using the codes given below:",
+        "options": [
+          "1, 5, 3, 2 and 4",
+          "3, 1, 5, 4 and 2",
+          "3, 1, 4, 5 and 2",
+          "1, 3, 5, 2 and 4"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-c8027a2c38d15f2a",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00021-which-of-the-following-statements-are-correct-in-respect-of",
+        "microTopicId": "gs/ancient-history/trade-economy-and-society",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following statements are correct in respect of 'Stridhana'?\n1. Various types of movable property gifted to a woman on various occasions during her lifetime.\n2. Various types of movable property gifted to a woman at the time of her first marriage.\n3. On the woman's death, this wealth could be inherited by her children and husband.\n4. On the woman's death, this wealth could be inherited by her natural legally adopted children, with none of the sons-in-law, having any claim on any part thereof.\nSelect the correct answer using the codes given below:",
+        "options": [
+          "2 and 3 only",
+          "2 and 4 only",
+          "1 and 4 only",
+          "1 and 3 only"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-1911e444a5ebd12e",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00022-the-khilafat-committee-accepted-mahatma-gandhis-suggestion",
+        "microTopicId": "gs/modern-history/gandhi-s-early-satyagrahas-and-non-cooperation",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The Khilafat Committee accepted Mahatma Gandhi's suggestion for a non-violent non-cooperation protest against the Government in its meeting at",
+        "options": [
+          "Bombay",
+          "Nagpur",
+          "Allahabad",
+          "Kanpur"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-cecb93d800fb9b9c",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00023-consider-the-following-statements-regarding-ancient-indian",
+        "microTopicId": "gs/ancient-history/mahajanapadas-and-magadha",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Consider the following statements regarding ancient Indian Ganas and Sanghas:\n1. The ancient Indian Ganas were oligarchies.\n2. The ancient Indian Ganas were non-monarchical states.\n3. Magadha, Kosala, Vatsa and Avanti were the most powerful States of that era.\n4. The procedures of the Buddhist monastic order (Sangha) patterned on the Sangha politics.\nSelect the correct answer using the codes given below:",
+        "options": [
+          "1, 2 and 3 only",
+          "1, 2, 3 and 4",
+          "1, 2 and 4 only",
+          "3 and 4 only"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-2c940129251d520d",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00024-what-is-the-chronological-sequence-of-the-following",
+        "microTopicId": "gs/modern-history/british-economic-policy-and-land-revenue",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "What is the chronological sequence of the following developments?\n1. Decline in the export of Indian Cotton\n2. Cotton boom in India\n3. Civil War in America\nSelect the correct answer using the codes given below:",
+        "options": [
+          "1, 3 and 2",
+          "2, 3 and 1",
+          "1, 2 and 3",
+          "2, 1 and 3"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-8a369623cbe755dc",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00025-the-problem-of-rupee-was-whose-d-sc-thesis",
+        "microTopicId": "gs/modern-history/freedom-movement-personalities",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "‘The Problem of Rupee’ was whose D. Sc Thesis?",
+        "options": [
+          "Sri Aurobindo",
+          "Dr. Rajendra Prasad",
+          "Pt. Jawaharlal Nehru",
+          "Dr. Bhimrao Ambedkar"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-1a25a7bbb12b0dce",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00026-which-of-the-following-industries-were-first-established",
+        "microTopicId": "gs/modern-history/british-economic-policy-and-land-revenue",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which of the following industries were first established during the British Rule in India?",
+        "options": [
+          "Cotton Textile Industry and Jute Industry",
+          "Jute Industry and Iron & Steel Industry",
+          "Cotton Textile Industry and Chemical Industry",
+          "Jute Industry and Chemical Industry"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-b64e273b63ff8333",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00027-consider-the-following-1-suspension-of-the-civil",
+        "microTopicId": "gs/modern-history/simon-commission-to-civil-disobedience",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Consider the following:\n1. Suspension of the Civil Disobedience Movement\n2. To take part in the then forthcoming Shimla Conference\n3. Pay taxes for the period of the Civil Disobedience Movement\n4. Release of Political Prisoners\nSelect the correct answer using the codes given below:",
+        "options": [
+          "1 and 3 only",
+          "2 and 3 only",
+          "1 and 4 only",
+          "2 and 4 only"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-65b7b391b3764b03",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00028-a-branch-of-scholarship-that-flourished-in-europe",
+        "microTopicId": "gs/ancient-history/inscriptions-and-literary-sources",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "A branch of scholarship that flourished in Europe, particularly from the fifteenth to the eighteenth centuries, and was devoted to the appreciation, chronicling and classification of historic and non-organic relics, monuments and old texts refers to",
+        "options": [
+          "Archaeology",
+          "History",
+          "Architecture",
+          "Antiquarianism"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-ac72b03c9fcbcf6e",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00083-consider-the-following-statements-1-the-constitution-is",
+        "microTopicId": "gs/polity/political-theory-and-concepts",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Consider the following statements:\n1. The Constitution is supreme.\n2. There is a clear division of powers between the Union and the State Governments.\n3. Amendments to the Constitution have to follow the prescribed procedure.\n4. The Union Parliament and the State Legislatures are sovereign.\n5. The Preamble to the Constitution cannot be invoked to determine the ambit of Fundamental Rights.\nSelect the correct answer using the codes given below:",
+        "options": [
+          "1, 2, 3, 4 and 5",
+          "2, 3 and 4 only",
+          "1, 4 and 5 only",
+          "1, 2 and 3 only"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-0a02610937ea491a",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00084-the-right-to-free-and-compulsory-education-act-2009",
+        "microTopicId": "gs/governance/acts-and-policies",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "The Right to Free and Compulsory Education Act, 2009 provides for education to every child in the age group:",
+        "options": [
+          "5-13 years",
+          "8-16 years",
+          "7-15 years",
+          "6-14 years"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-4b319976258abca8",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00085-if-the-prime-minister-of-india-is-a-member-of-the-rajya",
+        "microTopicId": "gs/polity/prime-minister-and-union-executive",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "If the Prime Minister of India is a member of the Rajya Sabha:",
+        "options": [
+          "He can make statements only in the Rajya Sabha",
+          "He has to become a member of the Lok Sabha within six months",
+          "He will not be able to speak on the budget in the Lok Sabha",
+          "He will not be able to vote in his favour"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-ec3a6c3042b61927",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00086-which-one-of-the-following-formed-the-basic-premise-for",
+        "microTopicId": "gs/polity/making-of-the-constitution-and-preamble",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which one of the following formed the basic premise for developing the Indian Constitution?",
+        "options": [
+          "The Government of India Act, 1935",
+          "The U.S. Constitution",
+          "The British Constitution",
+          "The UN Charter"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-131c4c1410d08564",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00087-the-malimath-committee-2003-looked-at-ways-to-reform-the",
+        "microTopicId": "gs/polity/criminal-justice-and-prisons",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The Malimath Committee (2003) looked at ways to reform the:",
+        "options": [
+          "Educational System in India",
+          "Criminal Justice System in India",
+          "Copyright Laws in India",
+          "Public-Private Partnership in India"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-f3f7657a356ef544",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00089-consider-the-following-statements-statement-i-speaker-of",
+        "microTopicId": "gs/polity/parliamentary-committees",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Consider the following statements: Statement (I): Speaker of the Lok Sabha appoints the Chairman of the Public Accounts Committee. Statement (II): Members of Parliament, eminent persons from industry and trade are the members of the Public Accounts Committee. Codes:",
+        "options": [
+          "Both Statement (I) and Statement (II) are individually true, and Statement (II) is the correct explanation of Statement (I)",
+          "Both Statement (I) and Statement (II) are individually true but Statement (II) is NOT the correct explanation of Statement (I)",
+          "Statement (I) is true but Statement (II) is false",
+          "Statement (I) is false, but Statement (II) is True"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-5b98505aae1c740c",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00090-prior-to-becoming-indias-first-vice-president-in-1952-dr",
+        "microTopicId": "gs/misc/people-in-the-news",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Prior to becoming India's first Vice-President in 1952, Dr. Sarvepalli Radhakrishnan served as:",
+        "options": [
+          "Ambassador to the U.S.A.",
+          "Chairman, U.G.C.",
+          "Chairman, Planning Commission",
+          "Ambassador to the Soviet Union"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-11c0335e1c2e5c3c",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00091-which-of-the-following-are-the-roles-of-the-finance",
+        "microTopicId": "gs/polity/finance-commission",
+        "tag_method": "rule",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following are the roles of the Finance Commission in India?\n1. The distribution of money collected through taxes\n2. Evaluation of Centrally sponsored schemes\n3. Evolve principles based on which funds are allotted among States\n4. To develop Five Year Plans\nSelect the correct answer using the codes given below:",
+        "options": [
+          "1 and 4 only",
+          "1 and 3 only",
+          "2 and 4 only",
+          "2 and 3 only"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-46aad6ff2c3d58ea",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00127-ayodhya-is-located-at-the-bank-of-which-river",
+        "microTopicId": "gs/geography/places-in-india",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Ayodhya is located at the bank of which river?",
+        "options": [
+          "Falgu",
+          "Ganga",
+          "Sarayu",
+          "Yamuna"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-bd4bf36234799a19",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00128-what-is-the-correct-sequence-of-tributaries-of-the-river",
+        "microTopicId": "gs/geography/rivers-and-drainage",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "What is the correct sequence of tributaries of the river Ganga from West to East?",
+        "options": [
+          "Yamuna, Ghaghara, Son, Gandak and Kosi",
+          "Ghaghara, Yamuna, Gandak, Kosi and Son",
+          "Yamuna, Ghaghara, Gandak, Son, and Kosi",
+          "Ghaghara, Yamuna, Kosi, Gandak and Son"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-9517c63134305c91",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00164-acid-rain-is-due-to",
+        "microTopicId": "gs/environment/air-pollution",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Acid rain is due to",
+        "options": [
+          "Sulphur dioxide pollution",
+          "Carbon monoxide pollution",
+          "Pesticide pollution",
+          "Dust particles in the atmosphere"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-da45213bd0ae2057",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00165-which-of-the-following-is-not-true-of-the-western-ghats",
+        "microTopicId": "gs/environment/protected-areas",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following is not true of the Western Ghats?",
+        "options": [
+          "UNESCO declared 39 places in the Western Ghats as 'World Heritage Sites' in 2012",
+          "It is one of the eight hottest hotspots of biological diversity in the world",
+          "It has two reserves and thirteen national parks",
+          "ONGC surveys have recently found huge oil reserves"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-35c2e0c9b36f56e1",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00166-what-is-a-carbon-footprint",
+        "microTopicId": "gs/environment/climate-change",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "What is a carbon footprint?",
+        "options": [
+          "A region which is rich in coal mines",
+          "The amount of reduction in the emission of CO2 by a country",
+          "The use of Carbon in manufacturing industries",
+          "The amount of greenhouse gases produced by our day-to-day activities"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-f810caca24d9cf73",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00167-in-the-study-of-pollution-spm-refers-to",
+        "microTopicId": "gs/environment/air-pollution",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "In the study of pollution, SPM refers to",
+        "options": [
+          "Sulphur Phosphorus Matter",
+          "Sulphur Particulate Matter",
+          "Solid Particulate Matter",
+          "Suspended Particulate Matter"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-68dd6de382292ad4",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00195-which-of-the-following-objectives-are-achieved-when-plants",
+        "microTopicId": "gs/science-tech/genetics-and-biotechnology",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following objectives are achieved when plants are genetically engineered?\n1. To enable them to withstand drought\n2. To increase the nutritive value of the produce\n3. To enable them to grow and do photosynthesis in spaceships and space stations\n4. To increase their shelf life\nSelect the correct answer using the codes given below:",
+        "options": [
+          "1, 2 and 3 only",
+          "3 and 4 only",
+          "1, 2 and 4 only",
+          "1, 2, 3 and 4"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-d1b0fdd8d9f9b559",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00196-dna-fingerprinting-is-a-technique-used-for-the-detection-of",
+        "microTopicId": "gs/science-tech/dna-and-rna-technologies",
+        "tag_method": "rule",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "DNA fingerprinting is a technique used for the detection of",
+        "options": [
+          "Alzheimer's disease",
+          "Disputed parentage",
+          "AIDS",
+          "Yellow fever"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-56d7fa4f9d2f18e0",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00197-in-raising-an-object-to-a-given-height-by-means-of-an",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "In raising an object to a given height by means of an inclined plane, as compared with raising the object vertically, there is a reduction in",
+        "options": [
+          "Force to be applied",
+          "Work required",
+          "Distance covered",
+          "Friction force"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-6b0578224f2b970e",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00198-a-sinusoidal-transverse-wave-is-travelling-on-a-string-any",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "A sinusoidal transverse wave is travelling on a string. Any point on the string moves in",
+        "options": [
+          "SHM with the same angular frequency as that of the wave",
+          "SHM with a different frequency than that of the wave",
+          "Uniform circular motion with the same angular speed as that of the wave",
+          "Uniform circular motion with a different angular speed than that of the wave"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-b1959d409c2e6732",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00199-consider-the-following-statements-1-gps-allows-accurate",
+        "microTopicId": "gs/science-tech/india-s-space-programme",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Consider the following statements:\n1. GPS allows accurate time-stamping on ATM transactions.\n2. GPS relies on a set of satellites for transferring signals worldwide. Which of the above statements is/are correct?",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-498f4689f42ce056",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00200-consider-the-following-statements-cellular-technology",
+        "microTopicId": "gs/science-tech/communication-tech",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Consider the following statements: Cellular technology evolves in stages called Generation (G), where\n1. A Generation represents the number of subscribers; higher Generation has more subscribers. 2. 2G technology has two standards CDMA and GSM. 3. 2G technology has CDMA standard and 3G has GSM standard. Which of the above statements is/are correct?",
+        "options": [
+          "1 and 3 only",
+          "1 only",
+          "3 only",
+          "2 only"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-ae430a821076bea0",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00201-consider-the-following-statements-for-nano-technology-1-it",
+        "microTopicId": "gs/science-tech/new-technologies",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Consider the following statements for Nano-technology:\n1. It is the technology of creating materials and devices atom-by-atom.\n2. Physical properties change at the nanometer scale.\n3. Chemical properties change at the nanometer scale. Which of the above statements are correct?",
+        "options": [
+          "1 and 2 only",
+          "1 and 3 only",
+          "2 and 3 only",
+          "1, 2 and 3"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-4717e8cbc4ba0a8e",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00202-the-large-hadron-collider-lhc-used-in-the-cern-project-is-a",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "The Large Hadron Collider (LHC) used in the CERN project is a particle accelerator located on the border between",
+        "options": [
+          "Spain and France",
+          "France and Germany",
+          "Spain and Switzerland",
+          "France and Switzerland"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-df62d7609fb99ded",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00203-body-mass-index-bmi-is-calculated-by-dividing-weight-in-kg",
+        "microTopicId": "gs/science-tech/cells-and-microorganisms",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Body Mass Index (BMI) is calculated by dividing weight (in kg) by the",
+        "options": [
+          "Square of the weight (in kg)",
+          "Square of the height (in meters)",
+          "Square root of the height (in meters)",
+          "Vitamins intake"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-b60709f0766b7ffd",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00241-green-revolution-in-india-was-expeditiously-feasible-in",
+        "microTopicId": "gs/agriculture/farming-methods-and-irrigation",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Green Revolution in India was expeditiously feasible in zones of",
+        "options": [
+          "High rainfall",
+          "Moderate rainfall",
+          "Assured irrigation",
+          "Higher population density"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-1561780ada9bff4a",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00242-consider-the-following-statements-1-the-percentage-of",
+        "microTopicId": "gs/economics/budget-and-fiscal-policy",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Consider the following statements:\n1. The percentage of equity to be divested should be no more than 49% for industries explicitly reserved for the public sector and it should be either 74% or 100% for others.\n2. Year-wise targets of disinvestment should be maintained. Which of the above statements is/are correct?",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-12c3b3cbe6db54c6",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00243-which-of-the-following-trends-in-fdi-inflows-are-correct-1",
+        "microTopicId": "gs/economics/foreign-investment",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following trends in FDI inflows are correct?\n1. In 2003-04, the FDI Equity inflow percentage growth was negative.\n2. From 2004-05 to 2007-08, the FDI inflows were very high and positive.\n3. In 2008-09, the FDI inflows were positive, but had decreased relative to the previous year.\nSelect the correct answer using the codes given below:",
+        "options": [
+          "1 and 3 only",
+          "1, 2 and 3",
+          "2 and 3 only",
+          "1 and 2 only"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-4afdcb37c1753763",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00244-special-economic-zones-sez-are-developed-to",
+        "microTopicId": "gs/economics/industry",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Special Economic Zones (SEZ) are developed to",
+        "options": [
+          "Generate additional economic activity throughout the country",
+          "Beautify suburban areas",
+          "Upgrade the facilities in the countryside",
+          "Promote investment from domestic and foreign sources"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-c3a2748fd79fc3bf",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00245-unbalanced-growth-is-hypothesized-when",
+        "microTopicId": "gs/economics/growth-and-national-income",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Unbalanced' Growth is hypothesized when",
+        "options": [
+          "Expansion can take place simultaneously on several growth routes",
+          "Supply of labour is fixed",
+          "Supply of capital is unlimited",
+          "Active sectors need to, and do energize sluggish sectors"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-358592473d1b0c66",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00246-among-the-following-modes-of-transport-which-one-has-the",
+        "microTopicId": "gs/economics/infrastructure",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Among the following modes of transport, which one has the highest elasticity?",
+        "options": [
+          "Air",
+          "Rail",
+          "Road",
+          "Water"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-ec2afe7b5d5d2ecd",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00247-how-does-an-expansionary-monetary-policy-affect-the-rate-of",
+        "microTopicId": "gs/economics/rbi-and-monetary-policy",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "How does an expansionary monetary policy affect the rate of interest and level of income?",
+        "options": [
+          "Raises the level of income but lowers the rate of interest",
+          "Raises the rate of interest but lowers the level of income",
+          "Raises both, the rate of interest and the level of income",
+          "Lowers both, the rate of interest and the level of income"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-223ca95c8cec6cc9",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00248-when-the-government-ownership-in-public-sector-undertakings",
+        "microTopicId": "gs/economics/budget-and-fiscal-policy",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "When the Government ownership in Public Sector Undertakings is diluted, it is called",
+        "options": [
+          "Privatization",
+          "Public-Private Partnership",
+          "Disinvestment",
+          "Deflation"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-d809eb79c27824d9",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00249-consider-the-following-items-1-consumer-goods-and-services",
+        "microTopicId": "gs/economics/gdp-gnp-and-national-income-accounting",
+        "tag_method": "rule",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Consider the following items:\n1. Consumer goods and services\n2. Gross private domestic investment\n3. Goods and services produced by the Government\n4. Net income from abroad Which of the above items are included in GNP?",
+        "options": [
+          "1, 2 and 3 only",
+          "1, 2 and 4 only",
+          "3 and 4 only",
+          "1, 2, 3 and 4"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-dd92ea7904b4e83d",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00250-in-economics-the-theory-of-distribution-functional",
+        "microTopicId": "gs/economics/economic-concepts",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "In economics, the theory of distribution (functional distribution of income) explains",
+        "options": [
+          "The distribution of income among different individuals in the economy",
+          "The distribution of income between the Centre and the State Governments",
+          "The principle of just distribution of wealth and income",
+          "The distribution of income between the owners of factor resources"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-e330bc35fccac6c9",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00251-the-demand-for-a-factor-of-production-is-said-to-be-derived",
+        "microTopicId": "gs/economics/economic-concepts",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The demand for a factor of production is said to be derived demand because\n1. It is a function of the profitability of an enterprise\n2. It depends on the supply of complementary factors\n3. It stems from the demand for the final product\n4. It arises out of means being scarce in relation to wants Which of the above reasons is/are correct?",
+        "options": [
+          "1 only",
+          "3 only",
+          "2 and 4 only",
+          "1, 2, 3 and 4"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-9c22062eff4802a5",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00252-the-term-dear-money-refers-to",
+        "microTopicId": "gs/economics/rbi-and-monetary-policy",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The term 'Dear Money' refers to",
+        "options": [
+          "Low rate of interest on housing loans",
+          "Value of money at the recession stage",
+          "High rate of interest",
+          "Savings gained due to decrease in rate of interest on housing loans"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-e13cb565106630fc",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00253-statement-i-the-effects-of-an-income-tax-on-consumption",
+        "microTopicId": "gs/economics/taxes-and-gst",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Statement (I): The effects of an income tax on consumption, saving and investment are micro effects. Statement (II): Income tax is an example of direct tax. Codes:",
+        "options": [
+          "Both Statement (I) and Statement (II) are individually true and Statement (II) is the correct explanation of Statement (I)",
+          "Both Statement (I) and Statement (II) are individually true but Statement (II) is not the correct explanation of Statement (I)",
+          "Statement (I) is true but Statement (II) is false",
+          "Statement (I) is false but Statement (II) is true"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-7021a898d4672890",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00254-statement-i-international-trade-occurs-because-different",
+        "microTopicId": "gs/economics/trade-and-balance-of-payments",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Statement (I): International trade occurs because different countries have different factor endowments. Statement (II): Different countries have different factor endowments. Codes:",
+        "options": [
+          "Both Statement (I) and Statement (II) are individually true and Statement (II) is the correct explanation of Statement (I)",
+          "Both Statement (I) and Statement (II) are individually true but Statement (II) is not the correct explanation of Statement (I)",
+          "Statement (I) is true but Statement (II) is false",
+          "Statement (I) is false but Statement (II) is true"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-487d7f6af740d8dd",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00255-statement-i-foreign-investment-may-affect-a-countrys-export",
+        "microTopicId": "gs/economics/trade-and-balance-of-payments",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Statement (I): Foreign investment may affect a country's export performance. Statement (II): Inflow of foreign exchange may cause appreciation of local currency leading to a rise in the price of export commodities. Codes:",
+        "options": [
+          "Both Statement (I) and Statement (II) are individually true and Statement (II) is the correct explanation of Statement (I)",
+          "Both Statement (I) and Statement (II) are individually true but Statement (II) is not the correct explanation of Statement (I)",
+          "Statement (I) is true but Statement (II) is false",
+          "Statement (I) is false but Statement (II) is true"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-3e83bcfd1214f23f",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00256-what-are-the-disadvantages-of-provident-fund-scheme-1-money",
+        "microTopicId": "gs/economics/poverty-and-employment",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "What are the disadvantages of Provident Fund Scheme?\n1. Money is inadequate for risks occurring early in working life.\n2. Inflation erodes the real value of savings.\n3. It generates forced saving that can be used to finance national development plans.\nSelect the correct answer using the codes given below:",
+        "options": [
+          "1 and 2 only",
+          "1 and 3 only",
+          "2 and 3 only",
+          "1, 2 and 3"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-45e66f7ecb8b7a82",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00257-1-credit-linked-capital-subsidy-scheme-2-micro-finance",
+        "microTopicId": "gs/governance/government-bodies",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "1. Credit Linked Capital Subsidy Scheme\n2. Micro Finance Programme\n3. National Manufacturing Competitiveness Programme\n4. Cluster Development Programme What is common in the above programmes?",
+        "options": [
+          "They are related to improving agriculture",
+          "They are programmes related to Micro, Small and Medium Enterprises",
+          "They are programmes to improve large scale industries",
+          "They are programmes to improve the traditional cottage industries"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-a3b916f0fe1f75f2",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00258-which-of-the-following-are-the-functions-of-foreign",
+        "microTopicId": "gs/economics/foreign-investment",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following are the functions of Foreign Investment Promotion Board (FIPB)?\n1. To ensure expeditious clearance of the proposals for foreign investment.\n2. To review periodically the implementation of the proposals cleared by the Board.\n3. To undertake all other activities for promoting and facilitating FDI as considered necessary from time to time.\n4. To interact with the FIPC being constituted separately by the Ministry of Industry. Which of the above statements are correct?",
+        "options": [
+          "1, 2 and 3 only",
+          "1, 2 and 4 only",
+          "1, 2, 3 and 4",
+          "3 and 4 only"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-b939c71512163392",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00292-what-is-know-india-programme-kip",
+        "microTopicId": "gs/international-relations/india-s-bilateral-relations",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "What is Know India Programme (KIP)?",
+        "options": [
+          "A programme for children aged 12-15 years from rural areas to make them aware of different aspects of India",
+          "A programme that facilitates visits of rural teachers to different parts of the country",
+          "An out-reach programme of the Ministry of External Affairs to build closer ties with India's neighbourhood",
+          "A programme for diaspora youth to promote awareness among them about different aspects of India."
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-ca9df98e1361c072",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00293-which-of-the-following-was-included-as-a-goal-in-the",
+        "microTopicId": "gs/international-relations/united-nations-and-its-agencies",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which of the following was included as a goal in the Millennium Development Goals (MDGs) set by the United Nations?",
+        "options": [
+          "Halving extreme poverty and halting the spread of HIV/AIDS",
+          "Develop a new variety of foodgrains which can ensure bumper crops",
+          "To ensure that population does not increase in least developed countries",
+          "Develop procedures towards adequate and timely forewarning on hurricanes and tsunamis"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-70a5f68fc8d33e9b",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00294-whenever-countries-set-up-a-free-trade-area-they-abolish",
+        "microTopicId": "gs/economics/trade-and-balance-of-payments",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Whenever countries set up a Free Trade Area, they abolish all restrictions on trade among themselves and",
+        "options": [
+          "They establish a common external tariff on imports from outside countries",
+          "They abolish all restrictions on imports from outside countries",
+          "They abolish all restrictions on imports from other Free Trade Areas",
+          "Each country maintains its own set of tariffs and quotas on imports from outside countries"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-2e78033f9e944be0",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00295-which-of-the-following-statements-are-correct-regarding-the",
+        "microTopicId": "gs/international-relations/united-nations-and-its-agencies",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following statements are correct regarding the International Monetary Fund (IMF)?\n1. India is a founder member of the IMF\n2. India's quota in the IMF is more than 4 percent\n3. Finance Minister is represented ex-officio on the IMF\n4. IMF conducts regular review of India's economic status under Article IV\nSelect the correct answer using the codes given below:",
+        "options": [
+          "1, 2 and 3 only",
+          "1, 3 and 4 only",
+          "2 and 4 only",
+          "1, 2, 3 and 4"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-177a03d0a01cb653",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00296-what-is-apartheid",
+        "microTopicId": "gs/international-relations/other-international-organisations",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "What is Apartheid?",
+        "options": [
+          "An international organization of peace",
+          "A medical term",
+          "A trade charter",
+          "A policy of racial segregation"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-40e17891ed8168d0",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00306-which-of-the-following-are-incorporated-in-the-government",
+        "microTopicId": "gs/governance/digital-and-other-programmes",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following are incorporated in the Government approved National Telecom Policy, 2012?\n1. Broadband for all with a minimum download speed of two megabits per second\n2. India's rural tele-density to be improved from 39% to 70% in the next five years\n3. Roaming charges shall be scrapped\nSelect the correct answer using the codes given below:",
+        "options": [
+          "1 and 2 only",
+          "1 and 3 only",
+          "2 and 3 only",
+          "1, 2 and 3"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-27a25d889d48d3ff",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00307-amongst-the-following-who-is-the-latest-recipient-of-the",
+        "microTopicId": "gs/misc/awards",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Amongst the following, who is the latest recipient of the 'Bharat Ratna' award?",
+        "options": [
+          "Sachin Tendulkar",
+          "Atal Bihari Vajpayee",
+          "Amartya Sen",
+          "A.P.J. Abdul Kalam"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2015-pyqp-d0d92285ef6574fe",
+        "year": 2015,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00308-consider-the-following-statements-about-all-india-radio-1",
+        "microTopicId": "gs/governance/government-bodies",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Consider the following statements about All India Radio:\n1. It is governed by the Prasar Bharati Board.\n2. It was so named in 1936.\n3. It does not provide DTH services.\n4. FM Rainbow and FM Gold are its subsidiary channels. Which of the above statements are correct?",
+        "options": [
+          "1, 2 and 3 only",
+          "3 and 4 only",
+          "1, 2 and 4 only",
+          "1, 2, 3 and 4"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-fae1dcc64ff9a711",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00029-which-is-the-correct-meaning-of-the-term-rule-of",
+        "microTopicId": "gs/medieval-history/medieval-economy-and-administration",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which is the correct meaning of the term 'rule of primogeniture'?",
+        "options": [
+          "Favourite son inheriting his father's estate",
+          "Eldest son inheriting his father's estate",
+          "Division of the inheritance amongst all the sons",
+          "Division of the inheritance amongst all the sons and daughters"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-f19e8494cea3dc62",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00030-which-of-the-following-would-be-the-most-useful-source-of",
+        "microTopicId": "gs/medieval-history/medieval-economy-and-administration",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following would be the most useful source of evidence for research about the agrarian history of the sixteenth and early seventeenth centuries?",
+        "options": [
+          "Accounts of contemporary travellers",
+          "Individual revenue records",
+          "Chronicles and documents from the Mughal court",
+          "Records of the East India company"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-f21094a3b47de9dd",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00031-which-of-the-following-statements-is-correct-regarding-the",
+        "microTopicId": "gs/medieval-history/mughals",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following statements is correct regarding the Mughal and Ottoman empires in the sixteenth century?",
+        "options": [
+          "Both of these empires had powerful navies that engaged European navies.",
+          "Both of these empires expanded through the use of gunpowder weapons and extensive bureaucracies.",
+          "Both of these empires gave little monetary support to artistic and cultural endeavours.",
+          "In both of these empires the majority of the people were Muslims."
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-cc95e42618ce0bf6",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00032-consider-the-following-1-rowlatt-act-movement-2-kheda",
+        "microTopicId": "gs/modern-history/champaran-satyagraha",
+        "tag_method": "rule",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Consider the following:\n1. Rowlatt Act movement\n2. Kheda movement\n3. Champaran\n4. Ahmedabad mill strike What is the correct chronological order of the above-mentioned Gandhian movements?",
+        "options": [
+          "3, 4, 2 and 1",
+          "2, 3, 1 and 4",
+          "3, 2, 4 and 1",
+          "2, 1, 3 and 4"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-46eea0f5a76628ab",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00033-which-one-of-the-following-sets-of-industries-were-among",
+        "microTopicId": "gs/modern-history/british-economic-policy-and-land-revenue",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following sets of industries were among first modern industries in India?",
+        "options": [
+          "Tea, Cotton and Sugar",
+          "Jute, Silk and Cotton",
+          "Cotton, Jute and Coal Mines",
+          "Sugar, Silk and Steels"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-d3fbc9bb9a72671a",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00034-which-term-is-used-to-describe-the-spread-of-buddhism-from",
+        "microTopicId": "gs/ancient-history/buddhist-teachings",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which term is used to describe the spread of Buddhism from India through Southeast Asia?",
+        "options": [
+          "Social mobility",
+          "Cultural diffusion",
+          "Ethnocentrism",
+          "Interdependence"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-0978c1d419221a71",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00035-consider-the-following-statements-about-heritage-1-heritage",
+        "microTopicId": "gs/art-culture/calendars-and-other-topics",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Consider the following statements about heritage:\n1. Heritage is that which has been or may be inherited.\n2. Heritage is anything given or received to be a proper possession. Which of these statements is/are correct?",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-a5cac176a99c624a",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00036-which-of-the-following-statements-about-human-history-is",
+        "microTopicId": "gs/geography/universe-and-solar-system",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following statements about human history is correct?",
+        "options": [
+          "All the continents were settled with human societies at about the same time",
+          "Farming societies developed before hunting and gathering",
+          "The earliest human evolved in the Rift valley in East Africa",
+          "The wheel was in use in all ancient societies"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-6fdee085535e6e5c",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00092-consider-the-following-statements-in-respect-of-the",
+        "microTopicId": "gs/polity/comptroller-and-auditor-general",
+        "tag_method": "rule",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Consider the following statements in respect of the Comptroller and Auditor General (CAG):\n1. Reports on the accounts of the States are submitted to the President who shall cause these to be placed before the Parliament.\n2. CAG is appointed by the President of India and can be removed only on grounds and procedure similar to those of a Supreme Court Judge.\n3. The form in which accounts of the Centre and States are to be kept is prescribed by CAG. Which of these statements are correct?",
+        "options": [
+          "1, 2 and 3",
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-4c58cb95bd330e19",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00093-consider-the-following-statements-statement-i-every-state",
+        "microTopicId": "gs/polity/supreme-court-and-high-courts",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Consider the following statements: Statement (I): Every State in India has a High Court in its (State's) territory. Statement (II): As per Constitution of India, each State is provided to have a High Court. Codes:",
+        "options": [
+          "Both Statement (I) and Statement (II) are individually true, and Statement (II) is the correct explanation of Statement (I)",
+          "Both Statement (I) and Statement (II) are individually true but Statement (II) is NOT the correct explanation of Statement (I)",
+          "Statement (I) is true but Statement (II) is false",
+          "Statement (I) is false, but Statement (II) is True"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-dabe912daeaeab0a",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00094-consider-the-following-statements-statement-i-the-directive",
+        "microTopicId": "gs/polity/dpsp",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Consider the following statements: Statement (I): The Directive Principles of State Policy aim at establishing a social and economic base of a genuine democracy. Statement (II): The Directive Principles are merely directives which the government has to keep in mind while framing policy and is not enforceable through courts. Codes:",
+        "options": [
+          "Both Statement (I) and Statement (II) are individually true, and Statement (II) is the correct explanation of Statement (I)",
+          "Both Statement (I) and Statement (II) are individually true but Statement (II) is NOT the correct explanation of Statement (I)",
+          "Statement (I) is true but Statement (II) is false",
+          "Statement (I) is false, but Statement (II) is True"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-067d85257a7218c4",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00095-which-one-of-the-following-institutions-was-not-set-up-by",
+        "microTopicId": "gs/polity/statutory-and-other-bodies",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following Institutions was NOT set up by the Constitution of India?",
+        "options": [
+          "Union Public Service Commission",
+          "Election Commission",
+          "Planning Commission",
+          "Union Judiciary"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-244d1071b802b8d4",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00096-the-following-provision-protection-of-monuments-and-places",
+        "microTopicId": "gs/polity/dpsp",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The following provision, \"Protection of monuments and places and objects of national importance\" is a:",
+        "options": [
+          "Fundamental Right guaranteed by the Constitution of India",
+          "Directive Principle of State Policy of the Constitution of India",
+          "Fundamental Duty laid down by the Constitution of India",
+          "Presidential order in accordance with the Constitution of India"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-05911dfa775509e8",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00097-the-seventh-schedule-of-the-constitution-of-india-contains",
+        "microTopicId": "gs/polity/parts-and-schedules",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "The Seventh Schedule of the Constitution of India contains provisions regarding:",
+        "options": [
+          "Scheduled Languages",
+          "Oaths and affirmations",
+          "Administration of Tribal areas",
+          "Union, State, Concurrent Lists"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-d2c1b6ace7ea9417",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00098-consider-the-following-bodies-involved-in-the-election-of",
+        "microTopicId": "gs/polity/president",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Consider the following bodies involved in the election of the President of India:\n1. Both Houses of Parliament\n2. The Legislative Assemblies of the States\n3. Union Council of Ministers Codes:",
+        "options": [
+          "1 only",
+          "2 only",
+          "1 and 2",
+          "2 and 3"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-525df14805d09762",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00099-the-responsibility-of-preparation-of-electoral-rolls-in",
+        "microTopicId": "gs/polity/elections-and-political-parties",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The responsibility of preparation of electoral rolls in India rests with:",
+        "options": [
+          "The Parliament",
+          "The Local Administration",
+          "The Election Commission",
+          "The Returning Officer"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-6f1cb966bfbc47e4",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00100-at-the-time-of-becoming-the-prime-minister-of-our-country",
+        "microTopicId": "gs/polity/prime-minister-and-union-executive",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "At the time of becoming the Prime Minister of our country one:",
+        "options": [
+          "Must be a member of one of the Houses of the Parliament. If not, must become a member of one of the Houses within six months.",
+          "Need not necessarily be a member of one of the Houses of Parliament but must get elected as a member of Lok Sabha within six months.",
+          "Must be a member of one of the Houses of Parliament prior to appointment.",
+          "Must be a member of Rajya Sabha."
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-7bc5ec6833a877a0",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00101-match-list-i-with-list-ii-and-select-the-correct-answer",
+        "microTopicId": "gs/polity/statutory-and-other-bodies",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Match List-I with List-II and select the correct answer using the code given below the lists: | List-I (Commission) | List-II (Chairperson) | | --- | --- | | (a) Second Administrative Reforms Commission |\n1. Vijay Kelkar | | (b) Second Commission on Centre State relations |\n2. Justice M.N. Venkatachaliah | | (c) Thirteenth Finance Commission |\n3. Justice Madan Mohan Punchhi | | (d) National Commission for the Review of the working of the Constitution |\n4. M. Veerappa Moily |",
+        "options": [
+          "A-4, B-3, C-1, D-2",
+          "A-2, B-3, C-1, D-4",
+          "A-4, B-1, C-3, D-2",
+          "A-2, B-4, C-1, D-3"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-c0612ea314fbaad0",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00102-sardar-hukam-singh-jagjivan-ram-inderjit-gupta-somnath",
+        "microTopicId": "gs/polity/speaker-and-chairman",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Sardar Hukam Singh, Jagjivan Ram, Inderjit Gupta, Somnath Chatterjee, and Seth Govind Das served as:",
+        "options": [
+          "They were Speakers of the Lok Sabha",
+          "They were Deputy Speakers of the Lok Sabha",
+          "They were Pro-tem Speakers of the Lok Sabha",
+          "None of the Above"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-15f7ada08b361f62",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00103-the-purpose-of-adjournment-motion-in-our-parliament-is",
+        "microTopicId": "gs/polity/parliamentary-procedure",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "The purpose of Adjournment motion in our Parliament is:",
+        "options": [
+          "To allow a discussion on a definite matter of urgent public importance.",
+          "To let opposition members collect information from concerned Ministers.",
+          "To allow a reduction of specific amount in the demand of grant.",
+          "To postpone the proceedings to check the inappropriate or the violent behaviour on the part of some members."
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-a3a6e10677369507",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00104-consider-the-following-statements-regarding-limitations-on",
+        "microTopicId": "gs/polity/political-theory-and-concepts",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Consider the following statements regarding limitations on the authority of the Indian Parliament:\n1. Most of the important laws can be introduced in the Parliament with the prior consent of the President.\n2. Parliament has to operate within the jurisdiction earmarked by the Constitution. Which of these statements is/are correct?",
+        "options": [
+          "Both 1 and 2",
+          "Neither 1 nor 2",
+          "1 only",
+          "2 only"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-8091923dc8e7dc4a",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00105-which-of-the-following-sets-of-countries-has-only",
+        "microTopicId": "gs/polity/political-theory-and-concepts",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following sets of countries has only federations?",
+        "options": [
+          "New Zealand, India, Zimbabwe and Argentina",
+          "Malaysia, Australia, Nigeria and Brazil",
+          "India, Nepal, Sri Lanka and South Africa",
+          "France, Germany, Sweden and Switzerland"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-ebf61eab03e9ee00",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00129-consider-the-following-statements-1-by-the-early-nineteenth",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Consider the following statements:\n1. By the early nineteenth century British carried out detailed surveys.\n2. The effort was to know the topography, the soil quality, the flora, the fauna, the logical histories and the cropping pattern. Which of these statements is/are correct?",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-9405d3c45021387c",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00130-a-cultivator-has-about-two-hectares-rainfed-land-without",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "A cultivator has about two hectares rainfed land without irrigation facilities. Which type of crops would he like grow?\n1. Jowar\n2. Cotton\n3. Arhar\n4. Potatoes\nSelect the correct answer using the codes given below:",
+        "options": [
+          "1, 2, 3 and 4",
+          "1, 2 and 3 only",
+          "2 and 4 only",
+          "1 and 3 only"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-4a8d77814d60d787",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00168-biome-largest-recognizable-assemblage-of-animals-and-plants",
+        "microTopicId": "gs/environment/ecological-concepts",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Biome, largest recognizable assemblage of animals and plants on the Earth, is controlled mainly by:",
+        "options": [
+          "Biological activity",
+          "Landforms",
+          "Climate",
+          "Soil"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-dd6ea75948efd5c4",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00169-match-list-i-with-list-ii-and-select-the-correct-answer",
+        "microTopicId": "gs/environment/protected-areas",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Match List-I with List-II and select the correct answer using the code given below the lists: | List-I | List-II | |---|---| | (a) Buxa Tiger Reserve |\n1. Rajasthan | | (b) Periyar Tiger Reserve |\n2. Gujarat | | (c) Sariska National Park |\n3. West Bengal | | (d) Wild Ass Sanctuary |\n4. Kerala |",
+        "options": [
+          "2 1 4 3",
+          "3 4 1 2",
+          "2 4 1 3",
+          "3 1 4 2"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-c97602e089522119",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00170-kyoto-protocol-an-agreement-signed-by-various-countries-is",
+        "microTopicId": "gs/environment/environmental-treaties-and-conventions",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "'Kyoto Protocol', an agreement signed by various countries, is associated with",
+        "options": [
+          "International trade",
+          "Deep sea oil and mineral exploration",
+          "Clean environment and climate change",
+          "Building common food stock to save human being from any natural disaster"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-4844a1d8bac94adb",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00171-which-of-the-following-are-major-direct-drivers-of",
+        "microTopicId": "gs/environment/biodiversity",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which of the following are major direct drivers of biodiversity loss?\n1. Global warming\n2. Fragmentation of habitats\n3. Invasion of alien species\n4. Promotion of vegetarianism\nSelect the correct answer using the code given below:",
+        "options": [
+          "1, 2 and 3 only",
+          "1, 2 and 4 only",
+          "3 and 4 only",
+          "1, 2, 3 and 4"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-3654269a45ff4e6d",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00172-vultures-which-were-very-common-in-our-countryside-a-few",
+        "microTopicId": "gs/environment/threatened-species-and-conservation",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Vultures, which were very common in our countryside a few years ago, are rarely seen nowadays. This is attributed to one of the following:",
+        "options": [
+          "Destruction of their nesting sites by new invasive species",
+          "A drug used by cattle owners for treating their diseased cattle",
+          "Scarcity of food available to them",
+          "A widespread, persistent and fatal disease amongst them"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-a7e9c03135119c22",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00204-consider-the-following-two-statements-statement-i-in-order",
+        "microTopicId": "gs/science-tech/renewable-energy",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Consider the following two statements: Statement (I): In order to produce electric power from a geothermal reservoir, temperature above 180°C is required. Statement (II): To drive steam turbines, high temperature steam is used. Which of the following is correct?",
+        "options": [
+          "Both Statement (I) and Statement (II) are individually true, and Statement (II) is the correct explanation of Statement (I)",
+          "Both Statement (I) and Statement (II) are individually true but Statement (II) is NOT the correct explanation of Statement (I)",
+          "Statement (I) is true but Statement (II) is false",
+          "Statement (I) is false, but Statement (II) is True"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-56b571b88086588b",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00205-gun-metal-is-an-alloy-of",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Gun metal is an alloy of",
+        "options": [
+          "Copper, Tin and Zinc",
+          "Aluminium, Tin and Steel",
+          "Copper, Steel and Zinc",
+          "Aluminium, Tin and Zinc"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-bb47747d04aa3f1a",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00206-if-the-electrical-resistance-of-a-typical-substance",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "If the electrical resistance of a typical substance suddenly drops to zero, then the substance is called:",
+        "options": [
+          "Semiconductor",
+          "Conductor",
+          "Superconductor",
+          "Super semiconductor"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-caa15bae086a04cf",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00207-the-material-used-for-electric-fuse-is-an-alloy-of-tin-and",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "The material used for electric fuse is an alloy of tin and lead. This alloy should have:",
+        "options": [
+          "High specific resistance and low melting point.",
+          "Low specific resistance and high melting point.",
+          "Low specific resistance and low melting point.",
+          "High specific resistance and high melting point."
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-b8a8cd336b9d3bb3",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00208-which-of-the-following-is-an-amorphous-solid",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following is an amorphous solid?",
+        "options": [
+          "Ice-cream",
+          "Teflon",
+          "Glass",
+          "Mercury"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-faddaf26ac229740",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00259-bancassurance-is",
+        "microTopicId": "gs/economics/banks-and-banking",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Bancassurance is:",
+        "options": [
+          "An insurance scheme to insure bank deposits",
+          "An insurance scheme exclusively for bank employees",
+          "A composite financial service offering both bank and insurance products",
+          "A bank deposit scheme exclusively for employees of insurance companies"
+        ]
+      },
+      {
+        "id": "epfo-apfc-2012-pyqp-78ff2b5d1f3a3ee8",
+        "year": 2012,
+        "exam": "epfo-apfc",
+        "paperUrl": "https://pyq-project.in/pyq/epfo-00260-consider-the-following-statements-regarding-human",
+        "microTopicId": "gs/economics/poverty-and-employment",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Consider the following statements regarding human development:\n1. Skills may be harnessed in the society through participations of NGOs.\n2. To fill the internal gaps in the system, reviews and international experiences can prove to be helpful. Which of these statements is/are correct?",
+        "options": [
+          "1 only",
+          "2 only",
+          "Neither 1 nor 2",
+          "Both 1 and 2"
+        ]
       }
     ],
     "csat": []

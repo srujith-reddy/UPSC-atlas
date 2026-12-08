@@ -12002,6 +12002,23 @@
           "flaring",
           "stooping"
         ]
+      },
+      {
+        "id": "capf-2014-pyqp-128dc3ed6611bab8",
+        "year": 2014,
+        "exam": "capf",
+        "paperUrl": "https://pyq-project.in/pyq/q-5223-when-a-fall-in-price-of-a-commodity-reduces-total",
+        "microTopicId": "gs/economics/economic-concepts",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "When a fall in price of a commodity reduces total expenditure and a rise in price increases it, price elasticity of demand will be?",
+        "options": [
+          "1",
+          "< 1",
+          "> 1",
+          "Infinity"
+        ]
       }
     ],
     "csat": [

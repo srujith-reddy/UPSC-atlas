@@ -1,0 +1,1180 @@
+{
+  "papers": {
+    "gs": [
+      {
+        "id": "up-beo-2019-pyqp-aee4cf8025a5eab1",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q-1390-match-list-i-with-list-ii-and-select-the-correct-answer",
+        "microTopicId": "gs/ancient-history/other-schools-of-thought",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Match list-I with list-II and select the correct answer using the codes given below the lists: | List-I (Philosophy) | List-II (Methods of achieve salvation) | |---|---| | A. Nyaya Darshan |\n1. Acquisition of real knowledge | | B. Mimamsa Darshan |\n2. Knowledge of self | | C. Sankhya Darshan |\n3. Performing vedic rituals | | D. Vedanta Darshan |\n4. Logical thinking |",
+        "options": [
+          "A-2, B-4, C-1, D-3",
+          "A-4, B-3, C-1, D-2",
+          "A-1, B-4, C-2, D-3",
+          "A-3, B-4, C-1, D-2"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-c260a12bd5f40ee7",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q-5330-why-the-indirect-taxes-are-termed-regressive-taxing",
+        "microTopicId": "gs/economics/taxes-and-gst",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Why the indirect taxes are termed regressive taxing mechanism?",
+        "options": [
+          "They are charged at higher rate than direct taxes",
+          "They are charged the same rates for all income groups",
+          "They are not charged the same for all income groups",
+          "None of these"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-49e78fa990e21c6d",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_73d1c62dd89b668097cb05cbf11d15979bbd9f6965234f6311d7533c74da3be5-which-one-of-the-following-is-not-among-those-four",
+        "microTopicId": "gs/art-culture/indo-islamic-and-later-architecture",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one of the following is NOT among those four Refurbished Heritage Buildings in Kolkata that were dedicated to the nation in January, 2020?",
+        "options": [
+          "Old Currency Building",
+          "The Metcalfe House",
+          "Victoria Memorial Hall",
+          "Writers Building"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-fca23ed57a391d16",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_f9d0346951c89280937b8e572227d42e35733b58d3be41b24dbbc60a26e7f14d-which-state-of-india-ranked-top-in-the-good-governance",
+        "microTopicId": "gs/governance/government-bodies",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which State of India ranked top in the Good Governance Index among big States groups in the country in the year 2019?",
+        "options": [
+          "Kerala",
+          "Tamil Nadu",
+          "Maharashtra",
+          "Andhra Pradesh"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-d6dd9973350be041",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_1b5f24a2d4964a58399bff7c9881730defd490a3f23ba2c286ee06f695661bc4-which-of-the-following-was-the-main-theme-of-raisina",
+        "microTopicId": "gs/international-relations/reports-indices-and-summits",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following was the main theme of Raisina Dialogue which was held during 14th -16th January, 2020?",
+        "options": [
+          "Fluid Partnerships",
+          "Multilateralism and multipolarity",
+          "Navigating the Alpha Century",
+          "None of the above"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-59c3780758a59186",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_7044ae85df47edc3316cc64baf351bccbb48076abdd02efee15ba4da59707d33-indian-navy-has-launched-operation-vanilla-in-january-2020",
+        "microTopicId": "gs/international-relations/security-and-arms-control",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Indian Navy has launched ‘Operation Vanilla’ in January, 2020 in which of the following countries?",
+        "options": [
+          "Sri Lanka",
+          "Maldives",
+          "Madagascar",
+          "Oman"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-68a286443d41160e",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_df239a7a4385a08fe00669b573f78113230c5f7c1f161436da44f4dd8f8bd5fc-a-two-day-workshop-cum-exhibition-on-bamboo-a-wonder-grass",
+        "microTopicId": "gs/geography/places-in-india",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "A two-day Workshop-cum-Exhibition on “Bamboo-A Wonder Grass” was held on January 11th -12th , 2020, at which of the following cities of India?",
+        "options": [
+          "Agartala",
+          "Guwahati",
+          "Jammu",
+          "Imphal"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-470ae317f1f49e97",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_c7c6c2309df88bcfb4089cf0c96d082a47d885f27175d14c668077141b821bf7-with-reference-to-greece-which-of-the-following-statement-s",
+        "microTopicId": "gs/misc/unclassified",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "With reference to Greece, which of the following statement/s is/are correct?\n1. Greece elected Katerina Sakellaropoulou as the first woman President in the Country's history.\n2. Katerina is the first President who does not belong to any political party.\nSelect the correct answer from the codes given below: Codes:",
+        "options": [
+          "Only 1",
+          "Only 2",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-4704ff55e5dd3d96",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_a98ea2c48e12302ab37b248afafcdad4d2cd26e9da63286c797a71dd72fde61a-in-which-of-the-following-countries-of-africa-continent",
+        "microTopicId": "gs/international-relations/india-s-bilateral-relations",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "In which of the following countries of Africa Continent, India opened its first Mahatma Gandhi Convention Centre in January, 2020?",
+        "options": [
+          "Niger",
+          "Nigeria",
+          "South Africa",
+          "Zimbabwe"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-77a7353a1901d523",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_2db641a4a6cc2e91424e4cfb1e9ab450ca8a8ba9461ec2be99fe9902f9be8402-according-to-the-world-health-organization-which-of-the",
+        "microTopicId": "gs/international-relations/united-nations-and-its-agencies",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "According to the World Health Organization, which of the following countries was affected by the most outbreaks of measles in the world in January 2020?",
+        "options": [
+          "Benin",
+          "Senegal",
+          "Democratic Republic of the Congo",
+          "Nicaragua"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-51518fc99d9b1b0b",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_7e2a8682a510b42af95b21b51bb42f12208b6293db48d1523fdc9ad350d09ec9-which-of-the-following-countries-received-the-chairmanship",
+        "microTopicId": "gs/international-relations/reports-indices-and-summits",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following countries received the chairmanship of G-20 countries from Japan in September 2019?",
+        "options": [
+          "Russia",
+          "China",
+          "Saudi Arabia",
+          "Brazil"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-37fe512d1ce264ba",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_b5e0f9031dbe4ed30c8004e11dd92031322a7951fa89f39b08bbc731e1fbf121-in-which-of-the-following-cities-cop-26-is-proposed-to-be",
+        "microTopicId": "gs/environment/environmental-treaties-and-conventions",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "In which of the following cities COP-26 is proposed to be organized in the year 2020?",
+        "options": [
+          "Glasgow",
+          "Madrid",
+          "Frankfurt",
+          "Helsinki"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-725352c769fb0550",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_e17c9adca8e57b1fb6543049816966016d70224ddee8ba8cbf8da924bdfb8807-in-january-2020-michelle-obama-was-conferred-with-grammy",
+        "microTopicId": "gs/misc/awards",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "In January, 2020, Michelle Obama was conferred with Grammy Award for which of the following albums?",
+        "options": [
+          "Becoming",
+          "Last Christmas",
+          "White Rose",
+          "The River"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-1e5b08da9366b8ae",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_dac77aa425140013e0a37bfc30bf69b3275d9c3eedf3f618e5077b95d5cd0381-consider-the-following-statements-about-a-13-year-old-girl",
+        "microTopicId": "gs/misc/awards",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Consider the following statements about a 13-year old girl, Suchetha Satish who won '100 Global Child Prodigy Award' on 3rd January, 2020 at Delhi:\n1. She lives in Dubai (U.A.E.).\n2. She can sing in 120 languages. Of the above, the correct statement/s is/are :",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-23ebd097b1f78793",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_9ffc788df00be44fb4ee831275d7b5c0bf1f0bfcf570c57f8d02ee3517c4bf00-first-indian-woman-to-win-the-world-rapid-chess",
+        "microTopicId": "gs/misc/sports",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "First Indian woman to win the World Rapid Chess Championship is:",
+        "options": [
+          "Koneru Humpy",
+          "Judit Polger",
+          "Tania Sachdev",
+          "None of the above"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-f3de794250ef9949",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_db7e32ef25190b396dc698b7e91309a34821ebfd84b9d879379c916b7e5f7589-according-to-sustainable-development-goal-sdg-india-index",
+        "microTopicId": "gs/economics/economic-indices",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "According to 'Sustainable Development Goal (SDG) India Index, 2019' recently released by NITI Aayog, which State holds the first position?",
+        "options": [
+          "Uttar Pradesh",
+          "Bihar",
+          "Jharkhand",
+          "Kerala"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-6c4f422b819fa6cb",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_198c9cd818dfffb66a90881ca15d328b4b1337a4691cfb930ccd51fca9d0be1d-which-of-the-following-state-is-not-in-the-list-of-top-five",
+        "microTopicId": "gs/economics/economic-indices",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which of the following State is NOT in the list of top five States on the Sustainable Development Goals Index 2019-20 in India?",
+        "options": [
+          "Gujarat",
+          "Himachal Pradesh",
+          "Andhra Pradesh",
+          "Tamil Nadu"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-6425587ed5a2ec43",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_85bdac9ce23302ccf1bb8d4a0eb751d50c4f967d6a7ac638bae26242b4c18723-which-of-the-following-organizations-approves-the-fair-and",
+        "microTopicId": "gs/agriculture/prices-subsidies-and-markets",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which of the following organizations approves the Fair and Remunerative Price (F.R.P.) of the sugarcane?",
+        "options": [
+          "Cabinet Committee on Economic Affairs",
+          "Commission for Agricultural Costs and Prices",
+          "Directorate of Marketing and Inspection, Ministry of Agriculture",
+          "Agricultural Produce Market Committee"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-b59d2c6514be36b0",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_29bc767982cdd15f05af0c121bc710a586dbcd103c0e234f0601ae4de3690234-according-to-fortune-india-list-of-500-companies",
+        "microTopicId": "gs/economics/infrastructure",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "According to Fortune India List of 500 Companies/Corporations, the biggest Company/Corporation in 2019 was:",
+        "options": [
+          "Indian Oil Corporation Ltd.",
+          "Oil and Natural Gas Corporation",
+          "Reliance Industries Ltd.",
+          "State Bank of India"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-9ea709c8411d6551",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_021c3ea41d88dcb776e9d7e76fab9767c92fdccdaa266f1dabb3038d6b7840a6-consider-the-following-statements-with-respect-to-consumer",
+        "microTopicId": "gs/economics/economic-indices",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Consider the following statements with respect to Consumer Price Index and select the correct answer from the codes given below :\n1. It computes price changes in both goods and services.\n2. It is computed by the Offi ce of Economic Advisor (OEA), Department of Industrial Policy and Promotion.\n3. It is taken as the measure of inflation while formulating Monetary Policy by RBI. Codes :",
+        "options": [
+          "1 and 2",
+          "2 and 3",
+          "1 and 3",
+          "Only 1"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-c4a31491caf6913d",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_469891f31f6cf6d212c474fade0d6ee8380ac6f8ee6377a903a9e5e8bd2c2247-the-recent-amalgamation-of-public-sector-banks-in-india-is",
+        "microTopicId": "gs/economics/banks-and-banking",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "The recent amalgamation of public sector banks in India is aimed at multiple gains.\n1. Economies of scale\n2. Improved access to capital\n3. Covering larger geographical areas\n4. Banks of global size Select the correct benefi ts using the codes given below: Codes :",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1, 2 and 4 only",
+          "1, 2, 3 and 4 all"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-8cfbf77ab29849e6",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_05af436dfb88c748ee3e9674ebf0be668a63a8c3be9d399877c9e17b5975a9a4-the-policy-repo-rate-and-reverse-repo-rate-announced-by",
+        "microTopicId": "gs/economics/monetary-policy-instruments",
+        "tag_method": "rule",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The Policy Repo Rate and Reverse Repo Rate announced by Reserve Bank of India on December 5, 2019 were respectively :",
+        "options": [
+          "6% and 5.75%",
+          "5.40% and 5.15%",
+          "5.15% and 4.9%",
+          "5.75% and 5.5%"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-e34a632c443a382e",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_d0e8cdd46dd49ff28ed19589314fc80a8629d8b63573f49b7d17250c85765bd1-which-of-the-following-is-not-correctly-matched-as-per-the",
+        "microTopicId": "gs/international-relations/reports-indices-and-summits",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following is NOT correctly matched as per the World Economic Forum’s release of Global Talent Competitive Index, 2020? | Country | Rank | | --- | --- | | (a) Switzerland | 1 | | (b) Singapore | 3 | | (c) India | 72 | | (d) U.S.A. | 4 |",
+        "options": [
+          "Switzerland",
+          "Singapore",
+          "India",
+          "U.S.A."
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-e57dca68b5fb8e25",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_1b04e6e2ce88098e10c34903c60aba26e149b3c508da80a652686cfa6eeb771d-which-of-the-following-statements-is-are-true-about-the",
+        "microTopicId": "gs/international-relations/neighbourhood-and-regional-groupings",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following statements is/are true about the three day International Seminar on ‘Climate Smart Farming System’ for BIMSTEC countries held during December 11-13, 2019?\n1. It was held at Kathmandu, Nepal.\n2. It was aimed to have experience sharing for more resilience to climate change through ecological approach to enable improvement of tropical small holding farming systems.\nSelect the correct answer from the codes given below: Codes :",
+        "options": [
+          "Only 1",
+          "Only 2",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-b05dd0f0a48f64dd",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_68aa27f20c164e1a944a98afaa53d69cc124f0824ab540f7e433aa818ea41057-which-one-of-the-following-is-arranged-in-correct",
+        "microTopicId": "gs/economics/poverty-and-employment",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one of the following is arranged in correct descending order in terms of population density as per 2011 Census?",
+        "options": [
+          "West Bengal, Bihar, Kerala, Uttar Pradesh",
+          "Bihar, Uttar Pradesh, West Bengal, Kerala",
+          "West Bengal, Uttar Pradesh, Bihar, Kerala",
+          "Bihar, West Bengal, Kerala, Uttar Pradesh"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-d504a9f944b511a1",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_c7678fd15386fb0b6bd7e35b6ac62ded4cf9276c6249ba6afc2db6ed880df382-which-of-the-following-states-of-india-has-the-highest",
+        "microTopicId": "gs/economics/poverty-and-employment",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following States of India has the highest number of male child (0 – 6 years) per 100 girl child as per 2011 Census?",
+        "options": [
+          "Bihar",
+          "Punjab",
+          "Haryana",
+          "West Bengal"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-62693922bc97b3d4",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_86502e82fded61fc98f72e371de53b2f3ce992e817c1f7c4bdb333147e36a136-the-environmental-protection-act-in-india-was-enacted-in",
+        "microTopicId": "gs/environment/environmental-laws-and-policies",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The ‘Environmental Protection Act’ in India was enacted in which of the following years?",
+        "options": [
+          "1980 A.D.",
+          "1986 A.D.",
+          "1992 A.D.",
+          "1994 A.D."
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-72406973f22157d0",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_55544c9b935c948cd493fdb2f4ee2b1340aca92f1a7a106da6f9a1d44dcbe040-driving-force-of-an-ecosystem-in",
+        "microTopicId": "gs/environment/ecological-concepts",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Driving force of an ecosystem in",
+        "options": [
+          "Carbohydrate",
+          "Biomass",
+          "Carbon",
+          "Solar energy"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-fa4af176d980ae57",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_36f976df37e3faad3742bf6dc018447f7e36b40c96d9464cc39f4a183fa9ffd7-match-list-i-with-list-ii-and-select-the-correct-answer",
+        "microTopicId": "gs/environment/protected-areas",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Match List–I with List-II and select the correct answer from the codes given below the lists : | List–I (Biosphere Reserve) | List-II (States of India) | | :--- | :--- | | A. Nokrek |\n1. Assam | | B. Manas |\n2. Kerala | | C. Similipal |\n3. Meghalaya | | D. Agasthyamalai |\n4. Odisha |",
+        "options": [
+          "A-3, B-4, C-2, D-1",
+          "A-4, B-2, C-3, D-1",
+          "A-3, B-1, C-4, D-2",
+          "A-2, B-3, C-4, D-1"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-900489b853563aef",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_7dfe723b6c8341706650d9bbfcccdad8ea9b39858c271533f98e08de32aa1454-according-to-the-report-released-by-greenpeace-india-in",
+        "microTopicId": "gs/environment/air-pollution",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "According to the report released by Greenpeace India in January, 2020, amongst 287 Indian cities, which of the following is the most polluted city?",
+        "options": [
+          "Raniganj",
+          "Jharia",
+          "Bajrang Nagar",
+          "Sohagpur"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-435f86b68ddcca79",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_a4bfc544fceb89d184ae561423f5e24bb5e75a3c2eaace32605c7a0c7387ccf0-match-list-i-with-list-ii-and-select-the-correct-answer",
+        "microTopicId": "gs/environment/climate-change",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Match List–I with List–II and select the correct answer from the codes given below the lists : | List–I (Phenomenon) | List–II (Compounds) | | --- | --- | | A. Acid Rain |\n1. Chlorofluoro Carbon | | B. Photochemical Smog |\n2. Carbon Monoxide | | C. Combination with Haemoglobin |\n3. Sulphur dioxide | | D. Depletion of Ozone Layer |\n4. Unsaturated Hydrocarbons |",
+        "options": [
+          "A-1, B-2, C-3, D-4",
+          "A-3, B-2, C-4, D-1",
+          "A-3, B-4, C-2, D-1",
+          "A-1, B-3, C-2, D-4"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-3757b60e89bba2f8",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_231acf23efeb14c3c42817a630a6362e62206eb4c0849aec9c0e4681f0d80d8e-match-list-i-with-list-ii-and-select-the-correct-answer",
+        "microTopicId": "gs/geography/places-in-india",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Match List-I with List-II and select the correct answer from the codes given below the lists: | List-I (Tribes) | List-II (Location) | |---|---| | A. Jarawas |\n1. Uttar Pradesh | | B. Kukkis |\n2. Madhya Pradesh | | C. Tharus |\n3. Manipur | | D. Gonds |\n4. Andaman and Nicobar | Codes: | A | B | C | D | |---|---|---|---| | (a) 2 | 3 | 1 | 4 | | (b) 4 | 3 | 1 | 2 | | (c) 3 | 4 | 2 | 1 | | (d) 1 | 2 | 3 | 4 |",
+        "options": [
+          "A-2, B-3, C-1, D-4",
+          "A-4, B-3, C-1, D-2",
+          "A-3, B-4, C-2, D-1",
+          "A-1, B-2, C-3, D-4"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-c497f654cb6374cf",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_82b8769e0749efb6970e2467b9b7d20118e0afcf7513cea6d97febf2a1e9e5c2-following-are-the-statements-regarding-the-usar-soil-1-it",
+        "microTopicId": "gs/agriculture/soils",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Following are the statements regarding the Usar soil:\n1. It is reclaimed by adding lime.\n2. This soil has a pH of more than seven.\n3. Paddy crops can be grown in this soil.\nSelect the correct answer from the codes given below:",
+        "options": [
+          "1 and 2 are correct",
+          "2 and 3 are correct",
+          "only 3 is correct",
+          "only 1 is correct"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-b69962c14cf33902",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_21316a01b28271773db8b8eae782f0423b953adb5ab644c065ed99fe1bd2f53d-which-of-the-following-is-not-correctly-matched-canal",
+        "microTopicId": "gs/geography/rivers-and-drainage",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following is NOT correctly matched? | Canal Project | Location | |---|---| | (a) Ghatprabha Canal Project | Karnataka | | (b) Ukai Canal Project | Gujarat | | (c) Nira Canal Project | Maharashtra | | (d) Jawai Project | Tamil Nadu |",
+        "options": [
+          "Karnataka",
+          "Gujarat",
+          "Maharashtra",
+          "Tamil Nadu"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-260b30d53ecb14af",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_856babb9299fcc9822f3da49a99cd0d07919d0cf4e304f5806ca054be300bb98-the-iron-ore-reserves-of-india-are-associated-with-which-of",
+        "microTopicId": "gs/geography/minerals-and-energy-resources",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "The iron-ore reserves of India are associated with which of the following rock systems?",
+        "options": [
+          "Dharwar",
+          "Cuddapah",
+          "Vindhyan",
+          "Gondwana"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-defba3ef4a8b9572",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_f8f8f6d0c9a908018882fc2869451dcfdb50be4a946e8f46841ac4c8d92efca2-which-one-of-the-the-following-is-the-largest-lignite-coal",
+        "microTopicId": "gs/geography/minerals-and-energy-resources",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one of the the following is the largest lignite coal field in India?",
+        "options": [
+          "Singrauli",
+          "Makum",
+          "Karanpura",
+          "Neyveli"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-94239180ed354b8b",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_2d2a94f2617ac16f8dea362d846875e78614dd4f172c6394eed944c63b39a32b-match-list-i-with-list-ii-and-select-the-correct-answer",
+        "microTopicId": "gs/geography/minerals-and-energy-resources",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Match List-I with List-II and select the correct answer from the code given below the lists: | List-I (Coal field) | List-II (Location) | | :--- | :--- | | A. Makum |\n1. Assam | | B. Namchik |\n2. Arunachal Pradesh | | C. Girdih |\n3. Jharkhand | | D. Sohagpur |\n4. Madhya Pradesh |",
+        "options": [
+          "A-1, B-2, C-3, D-4",
+          "A-1, B-2, C-4, D-3",
+          "A-1, B-4, C-3, D-2",
+          "A-2, B-1, C-3, D-4"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-1ecb2c49f309e6c0",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_866a3a8979c22cae5fc942e6d29b6d42a38f0d941936f28731eac555da068245-match-list-i-with-list-ii-and-select-the-correct-answer",
+        "microTopicId": "gs/geography/minerals-and-energy-resources",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Match List-I with List-II and select the correct answer from the codes given below the lists: | List- I (Power Plants) | List- II (Type of Energy) | | :--- | :--- | | A. Chamera |\n1. Atomic Power | | B. Gwal Pahari |\n2. Thermal Power | | C. Kudankulam |\n3. Hydro Power | | D. Patratu |\n4. Solar Power |",
+        "options": [
+          "A-1, B-2, C-3, D-4",
+          "A-2, B-4, C-3, D-1",
+          "A-4, B-3, C-2, D-1",
+          "A-3, B-4, C-1, D-2"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-3ae83f56888221c9",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_12dc601ffce9969454adddd48596b2b2b35532f9edee9cd4cccf1536678e0c65-which-one-of-the-following-presents-the-correct-north-south",
+        "microTopicId": "gs/geography/places-in-the-world",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one of the following presents the correct North-South sequence of the four major islands of Japan?",
+        "options": [
+          "Shikoku, Kyushu, Hokkaido, Honshu",
+          "Honshu, Hokkaido, Shikoku, Kyushu",
+          "Hokkaido, Honshu, Kyushu, Shikoku",
+          "Hokkaido, Honshu, Shikoku, Kyushu"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-67c88f532cb16f7c",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_6307a431c087140807b54e418fa056186d0f4d155f2df4f466ffe34c182e771f-the-shatasahasri-samhita-is-the-nickname-of-which-of-the",
+        "microTopicId": "gs/ancient-history/vedic-age",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "The Shatasahasri-Samhita is the nickname of which of the following texts?",
+        "options": [
+          "Rigveda",
+          "Atharvaveda",
+          "Ramayana",
+          "Mahabharata"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-ed59287842fb6445",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_825b7ba5a54d08a1b54d50644628920eca1ad291c691bb1698f4adf59a604602-in-which-of-the-following-metals-the-karddamaka-kshatrapas",
+        "microTopicId": "gs/ancient-history/satavahanas-and-post-mauryan-kingdoms",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "In which of the following metals the Karddamaka Kshatrapas issued very rare coins?",
+        "options": [
+          "Copper",
+          "Silver",
+          "Potin",
+          "Gold"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-26a7d10f41dc8f73",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_5a4e4cc21b6b57358b81701ec781648c7df4ac242bae3941fd9ae5bd17e44886-match-list-i-with-list-ii-and-select-the-correct-answer",
+        "microTopicId": "gs/ancient-history/guptas",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Match List-I with List-II and select the correct answer from the code given below the lists. | List-I (Kings) | List-II (Queens) | | :--- | :--- | | A. Chandragupta |\n1. Duttadevi | | B. Samudragupta |\n2. Kubernaga | | C. Chandragupta II |\n3. Kumaradevi | | D. Kumargupta I |\n4. Anantdevi |",
+        "options": [
+          "A-3, B-1, C-2, D-4",
+          "A-2, B-1, C-3, D-4",
+          "A-1, B-2, C-3, D-4",
+          "A-4, B-3, C-2, D-1"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-34a8fa9aeb4e10df",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_d52d7404f784d3c99db526aa860868cbf99f3b63f04319ffb75cd75ff382f856-arrange-the-names-of-the-following-pallava-rulers-according",
+        "microTopicId": "gs/medieval-history/cholas-and-the-south",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Arrange the names of the following Pallava rulers according to their reign in correct chronological order and select the correct answer from the codes given below :\n1. Parmeshvaravarman I\n2. Narsinghvarman I\n3. Nandivarman II\n4. Mahendravarman I",
+        "options": [
+          "4, 2, 1, 3",
+          "4, 3, 1, 2",
+          "1, 3, 2, 4",
+          "3, 2, 1, 4"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-452b0d21e999d7eb",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_aba645618aa4a41ae6e9e3804afeb54648abca9a170edabb8daf799ac7ec7587-bible-book-of-north-indian-classical-music-is-related-to",
+        "microTopicId": "gs/art-culture/music",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "'Bible Book' of North Indian classical music is related to",
+        "options": [
+          "Natyashastra",
+          "Sursagar",
+          "Nad-Vinad",
+          "Sufi nama"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-ffdf6d5bd71a8f89",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_149f7cfb94093ea0252a3aa9d969b320c4693ac129c6929ae3936d63e5c37f70-match-list-i-with-list-ii-and-select-the-correct-answer",
+        "microTopicId": "gs/medieval-history/delhi-sultanate",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Match List-I with List-II and select the correct answer from the codes given below the lists. | List–I | List-II | | :--- | :--- | | A. Taj-ul-Masir |\n1. Ziauddin Barani | | B. Khazain-ul-Futuh |\n2. Hasan Nizami | | C. Tarikh-e-Mubarakashahi |\n3. Amir Khusro | | D. Fatwa-i-Jahandari |\n4. Yahia bin Ahmad Sarhindi |",
+        "options": [
+          "A-2, B-3, C-4, D-1",
+          "A-2, B-4, C-1, D-3",
+          "A-2, B-1, C-4, D-3",
+          "A-1, B-3, C-4, D-2"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-29c2f6d7a9298d95",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_d40628803455dfdc065367d7361774bda0e897d140bb75250aa09c5a90ce8625-which-of-the-following-two-rulers-fought-the-battle-near",
+        "microTopicId": "gs/medieval-history/mughals",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following two rulers fought the battle near Kannauj of 17th May 1540?",
+        "options": [
+          "Humayun and Sultan Mohammad Nuhani",
+          "Shershah and Humayun",
+          "Shershah and Mirza Kamran",
+          "Mohammad Shah and Humayun"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-312ea4b391eff928",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_8c3fb587504e0329d0096dacccd1e334a8c1ef1ee0fe58c27ecfc57f4e82d457-consider-the-annexation-of-the-following-states-under",
+        "microTopicId": "gs/modern-history/expansion-of-british-rule",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Consider the annexation of the following States under 'Doctrine of Lapse' and arrange them into chronological order :\n1. Satara\n2. Jhansi\n3. Baghat\n4. Udaipur",
+        "options": [
+          "1, 4, 3, 2",
+          "3, 1, 2, 4",
+          "1, 3, 4, 2",
+          "2, 4, 1, 3"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-a0a8b81c10d1d280",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_703ee6eecda98cb97bc54228515fd1aba72d58ea461782d859b377ab6722d073-which-of-the-following-is-not-correctly-matched-newspaper",
+        "microTopicId": "gs/modern-history/education-press-and-administration",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following is NOT correctly matched? | (Newspaper) | (Founder) | |---|---| | (a) Al-Hilal | Maulana Abul Kalam Azad | | (b) New India | Annie Besant | | (c) Tahzeeb-ul-Akhlaq | Muhammad Ali Jinnah | | (d) Samvad Kaumudi | Raja Ram Mohan Roy |",
+        "options": [
+          "Al-Hilal",
+          "New India",
+          "Tahzeeb-ul-Akhlaq",
+          "Samvad Kaumudi"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-99e755c0ba73ecd6",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_bbb480d530ccdbfb1bb41ae4a7020412556755fca68e6e90883e06a3bf604070-given-below-are-two-statements-one-labelled-as-assertion-a",
+        "microTopicId": "gs/modern-history/social-and-religious-reform",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Given below are two statements, one labelled as Assertion (A) and the other as Reason (R). Assertion (A) : The Arya Samaj Movement gave self-confi dence and self-reliance to the Hindus. Reason (R): The Arya Samaj Movement undermined the belief in superiority of White Race. Choose the correct answer from the codes given below: Codes:",
+        "options": [
+          "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+          "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+          "(A) is true but (R) is false.",
+          "(A) is false but (R) is true."
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-30eaff073e511199",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_9fd2ecd4837ec0862b21cbf40acb8ee36bda7a9a5a23d1d08050b580f87d5770-who-among-the-following-was-not-associated-with-ghadar-party",
+        "microTopicId": "gs/modern-history/revolutionary-movement",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Who among the following was NOT associated with Ghadar Party?",
+        "options": [
+          "Lala Hardayal",
+          "Pt. Ramchandra",
+          "Barkatullah",
+          "Khudiram Bose"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-8ee32d1a3fc8ecd9",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_eb3e908b835572e4a5d3ec893e94f77c728bab7823f37853bd4777fb9a5911ab-which-of-the-following-was-the-major-cause-to-withdraw-the",
+        "microTopicId": "gs/modern-history/gandhi-s-early-satyagrahas-and-non-cooperation",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following was the major cause to withdraw the Non-cooperation Movement in 1922 by Mahatma Gandhi?",
+        "options": [
+          "Most of the leaders were arrested and were in prison",
+          "British agreed to fulfi ll the demand of the party",
+          "He did not see any chance of success of the movement",
+          "The Chauri Chaura violence"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-b4ee2e3999794f87",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_adf2a73c8a318225d17810ba588dcff1fc77723ff4bcc538f6715fe7e4ae4177-match-the-list-i-with-list-ii-and-select-the-correct-answer",
+        "microTopicId": "gs/modern-history/british-economic-policy-and-land-revenue",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Match the List-I with List-II and select the correct answer from the codes given below: | List-I | List-II | |---|---| | A. Andrew Frazer |\n1. Famine Commission | | B. Antony MacDonell |\n2. Irrigation Commission | | C. Colin Scott Moncrieff |\n3. Police Commission | | D. Thomas Robertson |\n4. Railway Commission |",
+        "options": [
+          "A-3, B-1, C-2, D-4",
+          "A-3, B-2, C-1, D-4",
+          "A-1, B-3, C-2, D-4",
+          "A-1, B-3, C-4, D-2"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-9d009ea864c7c4a0",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_825bc3b47ff0cc039f3742af35eba9db92b2d33c4e2afb0ffed1cf56fdf76127-who-among-the-following-leaders-said-i-am-an-indian-tom-tom",
+        "microTopicId": "gs/modern-history/freedom-movement-personalities",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Who among the following leaders said, \"I am an Indian Tom-Tom, whose work is waking up all the sleepers so that they may wake and work for their motherland\"?",
+        "options": [
+          "Bal Gangadhar Tilak",
+          "Mahatma Gandhi",
+          "Sarojini Naidu",
+          "Annie Besant"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-4d36165a71ef446c",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_2f2ceca85709d8406eb8e13ba239ba89df84065cd0037903df8f71a19559031b-with-reference-to-lala-lajpat-rai-which-of-the-following",
+        "microTopicId": "gs/modern-history/gandhi-s-early-satyagrahas-and-non-cooperation",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "With reference to Lala Lajpat Rai which of the following statements is/are correct?\n1. At fi rst he was not in favour of the policy of Non-cooperation but later he joined in favour of Gandhi.\n2. Lala Lajpat Rai also participated in the formation of Swaraj Party.\nSelect the correct answer from the codes given below.",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-fc62f86bf4dff4af",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_f63877cc8f000d6697e6a278a4294058a94103c72744bccdc4c5a17afcfc72a7-which-of-the-following-duties-have-been-prescribed-by-the",
+        "microTopicId": "gs/polity/fundamental-duties",
+        "tag_method": "rule",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following duties have been prescribed by the Indian Constitution as Fundamental Duties?\n1. To defend the country\n2. To pay income tax\n3. To preserve the rich heritage of our composite culture\n4. To safeguard the public property\nSelect the correct answer using the codes given below: Codes :",
+        "options": [
+          "1 and 2",
+          "2 and 4",
+          "1, 2 and 4",
+          "1, 3 and 4"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-f5d6b77560fd58dc",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_49883e0229ee9b1fd94c1d0e258f370cc1823ad03059565b552490e7c6bb1fdf-which-of-the-following-is-empowered-to-make-law-for",
+        "microTopicId": "gs/polity/centre-state-relations",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following is empowered to make law for economic and social planning besides the infants and minors in India?",
+        "options": [
+          "Only the Central Government",
+          "Only the State Government",
+          "Both the Central and State Governments",
+          "Only the Local Governments"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-17c129490ad803d6",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_b95e23a4773b30bca1097dcaf6081c05fc1d870b601fcd98c69500892141e3ef-which-of-the-following-statements-regarding-the-74th",
+        "microTopicId": "gs/polity/urban-local-bodies",
+        "tag_method": "rule",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which of the following statements regarding the 74th Amendment to the Constitution of India are correct?\n1. It provides the insertion of a new Schedule to the Constitution.\n2. It restructures the working of the Municipalities.\n3. It provides the reservation of seats for women in Municipalities.\n4. It is applicable only to some specified States.\nSelect the correct answer from the codes given below:",
+        "options": [
+          "1, 2 and 3 are correct",
+          "1, 2 and 4 are correct",
+          "1, 3 and 4 are correct",
+          "2, 3 and 4 are correct"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-a1d947bac59f0964",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_b50fdddf84c94b4097f01095146f8cd309891b46723089d8ade07602527ca43b-mycorrhiza-is-a-symbiotic-association-between-202-lichens",
+        "microTopicId": "gs/environment/ecological-concepts",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "'Mycorrhiza' is a symbiotic association between : 202. Lichens, which are capable of initiating ecological succession even on a bare rock, are actually a symbiotic association of –",
+        "options": [
+          "Algae and plants",
+          "Algae and fungi",
+          "Fungi and plants",
+          "Blue-green algae and fungi"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-d5c30ac3da950c3b",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_b76b7ca80e0fe7ed8e70a344826f0b4f135e44ce2827b411d79de6f979622df9-which-of-the-following-facts-is-not-correct-about-vitamins",
+        "microTopicId": "gs/science-tech/diseases",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following facts is NOT correct about vitamins?",
+        "options": [
+          "Some vitamins can be synthesized by intestinal microorganisms.",
+          "Some vitamins act as hormones.",
+          "Some vitamins are stored in body.",
+          "Vitamin 'K' is a water-soluble vitamin."
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-4be7d3fe9b2346e5",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_c9f58316452726c5256c3291bc3174620505bd6d0ded8eff32da0d436a841eb4-assertion-a-sunflower-oil-is-rated-as-a-good-quality-edible",
+        "microTopicId": "gs/science-tech/diseases",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Assertion (A) : Sunflower oil is rated as a good quality edible oil. Reason (R) : It contains high quantities of unsaturated fatty acids.",
+        "options": [
+          "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+          "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+          "(A) is true but (R) is false.",
+          "(A) is false but (R) is true."
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-68081921e1018a8a",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_136d8996de19f58bf7f0075c74aaae396b2193fe3ca9912fb5cbb2ffb4ae9fcc-for-the-financial-year-2019-20-the-union-government-aims-to",
+        "microTopicId": "gs/economics/fiscal-deficit-and-public-borrowing",
+        "tag_method": "rule",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "For the Financial Year 2019-20 the Union Government aims to restrict the fiscal deficit at :",
+        "options": [
+          "3.3 percent of GDP",
+          "3.0 percent of GNP",
+          "3.5 percent of GDP",
+          "3.0 percent of GDP"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-23fadf7c20600932",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_df4cc050adeb4e22b153513e8d748e021bcc137be73a624c386c53abf3b9ae35-which-one-of-the-following-statements-about-fifteenth",
+        "microTopicId": "gs/polity/finance-commission",
+        "tag_method": "rule",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following statements about Fifteenth Finance Commission is NOT correct?",
+        "options": [
+          "Fifteenth Finance Commission was appointed by the Government of India on November 27, 2017.",
+          "Sri N.K. Singh is its Chairman.",
+          "The recommendations of the commission will cover the five year period 2020-25.",
+          "The commission has been asked to submit its report by October 30, 2020."
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-a20be93f3c165320",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_2f7662079926d657da9c61451994501db29b7123f9f327ac8aa1f9aaed5c6774-consider-the-following-credit-rating-agencies-and-arrange",
+        "microTopicId": "gs/economics/capital-markets",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Consider the following Credit Rating Agencies and arrange them in chronological order :\n1. CARE\n2. ICRA\n3. CRISIL",
+        "options": [
+          "3, 2, 1",
+          "3, 1, 2",
+          "1, 2, 3",
+          "1, 3, 2"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-7a80e818fb2867f9",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_8f2592fa7f6df0f50b9f134e844c0116bb173fd020ec5450c4d03338ca17081e-with-reference-to-the-urbanization-in-india-which-of-the",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "With reference to the urbanization in India, which of the following statement(s) is/are correct?\n1. According to the 2011 Census more than 60% of total urban population of the country resides in category 1 cities.\n2. There were 53 urban agglomerations with million plus population each in 2011 in the country.\nSelect the correct answer from the codes given below :",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-9098af1e8e18c20e",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_0b5abccab1b951caca31f7abc1b7ae68d3cf8d1fd988225b23c52bcb379c188d-given-below-are-two-statements-one-is-labelled-as-assertion",
+        "microTopicId": "gs/geography/climatic-and-natural-regions",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Given below are two statements, one is labelled as Assertion (A) and the other as Reason (R). Choose the correct answer from the codes given below: **Assertion (A):** Most of the hot deserts of the world are located on the Western margins of continents between 15º-30º North and South latitudes. **Reason (R):** Trade winds lose their moisture and humidity as it move westward.",
+        "options": [
+          "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+          "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+          "(A) is true but (R) is false",
+          "(A) is false but (R) is true"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-87e61990bc6d7a0d",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_ee552327879e8ee8d390b9c05200f23c6bce2f7401e6f7cfb7759eca316a9d61-match-list-i-with-list-ii-and-select-the-correct-answer",
+        "microTopicId": "gs/polity/fundamental-duties",
+        "tag_method": "rule",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Match List-I with List-II and select the correct answer from the codes given below the lists : | List-I (Subjects) | List-II (Related Articles of Indian Constitution) | |---|---| | A. To foster respect for international law |\n1. Article 51-A (h) | | B. To have compassion for living creatures |\n2. Article 51 (c) | | C. To develop spirit of inquiry and reform |\n3. Article 50 | | D. To separate judiciary from the executive in Public Service of the State |\n4. Article 51A (g) |",
+        "options": [
+          "A-1, B-2, C-3, D-4",
+          "A-2, B-4, C-1, D-3",
+          "A-4, B-3, C-2, D-1",
+          "A-3, B-1, C-4, D-2"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-406ef06768e18ce1",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_7c090e8f54accc85b284d06e4b9e3056028c6d5a241d78c8809732341368db8a-a-measured-temperature-in-fahrenheit-scale-is-200-f-what",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "A measured temperature in Fahrenheit scale is 200 °F. What will be its value in Celsius scale?",
+        "options": [
+          "93.3 °C",
+          "40 °C",
+          "99 °C",
+          "30 °C"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-afd14496cb17433c",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_ece607c092e2e845cbed0a71ba97272ce040d38b47b13c82637ee54c715044a4-how-much-amount-of-urea-will-be-required-for-supplying-1-kg",
+        "microTopicId": "gs/agriculture/farming-methods-and-irrigation",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "How much amount of urea will be required for supplying 1 kg of nitrogen?",
+        "options": [
+          "2.0 kg",
+          "2.2 kg",
+          "2.5 kg",
+          "2.7 kg"
+        ]
+      },
+      {
+        "id": "up-beo-2019-pyqp-9092494e7c9f3aa7",
+        "year": 2019,
+        "exam": "up-beo",
+        "paperUrl": "https://pyq-project.in/pyq/q_a6a5da483921e880d7686756529e82967daf6b38381777ce85426ee7d1fc47af-assertion-a-sunflower-oil-is-rated-as-a-good-quality-edible",
+        "microTopicId": "gs/science-tech/cells-and-microorganisms",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Assertion (A) : Sunflower oil is rated as a good quality edible oil. Reason (R) : It contains high quantities of unsaturated fatty acids. Select the correct answer from the codes given below: Codes :",
+        "options": [
+          "Both (A) and (R) are true and (R) is the correct\nexplanation of (A).",
+          "Both (A) and (R) are true but (R) is not the correct\nexplanation of (A).",
+          "(A) is true but (R) is false.",
+          "(A) is false but (R) is true."
+        ]
+      }
+    ],
+    "csat": []
+  }
+}

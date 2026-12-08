@@ -1,0 +1,3509 @@
+{
+  "papers": {
+    "gs": [
+      {
+        "id": "up-lower-subordinate-2016-pyqp-80597c039c176e89",
+        "year": 2016,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_7606e2f9a19c61eb1fbd5389891f3aaa3108108411a061326080f2de14e5bb5c-up-308-is-a-variety-of",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "UP-308 is a variety of",
+        "options": [
+          "Rice",
+          "Wheat",
+          "Cotton",
+          "Millet"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2016-pyqp-f9a2b06344540aa4",
+        "year": 2016,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_3b1d957566c791d8c7a841088655f7d9afddf940be371564e8eb1440e24047de-which-one-of-the-following-states-of-india-has-been",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following states of India has been declared the first bio or fully organic state of the country?",
+        "options": [
+          "Uttarakhand",
+          "Bihar",
+          "Sikkim",
+          "Chhattisgarh"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-0ac9842125eb5be3",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_6ecc978edf93e2e1991bff7825cca38ae3362fd4bcee9f8a3ecd9c574c3c8713-supercomputer-magic-cube-inaugurated-recently-has-been",
+        "microTopicId": "gs/science-tech/computing-and-it",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Supercomputer ‘Magic Cube’ inaugurated recently has been prepared by which of the following countries?",
+        "options": [
+          "U.S.A.",
+          "China",
+          "Germany",
+          "Japan"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-58156c1ae31f2359",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_c4aec40ee4f55f4bb0f4dd39e75bca520011fe7c2dc525f6d2cd7112f38f8b54-a-set-of-rules-that-governs-data-communication-is-called",
+        "microTopicId": "gs/science-tech/computing-and-it",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "A set of rules that governs data communication is called:",
+        "options": [
+          "Protocols",
+          "Standards",
+          "RFCS",
+          "None of the above"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-757fff6d54b81d50",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_91bcf645985f28993870bb5dfc3ff5008299b2f0bd50357f98d78c691d2f9b96-1-kilobyte-is-equal-to",
+        "microTopicId": "gs/science-tech/computing-and-it",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "1 kilobyte is equal to :",
+        "options": [
+          "1000 bytes",
+          "1008 bytes",
+          "1111 bytes",
+          "1024 bytes"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-858715d588882ea9",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_743d0da61dccafed47fda44f451eefa38f511c613216a51eb60cf3951c180fc9-irq-6-is-commonly-assigned-to",
+        "microTopicId": "gs/science-tech/computing-and-it",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "IRQ 6 is commonly assigned to :",
+        "options": [
+          "Sound Card",
+          "Com 1",
+          "Floppy Drive Controller",
+          "LPT 1"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-1a40d2c29bdf4f7a",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_2952d2f81b5b6692395dee0214da704beabfadfe773bfe51c768ecd69d2eb569-ics-are-classified-on-the-basis-of",
+        "microTopicId": "gs/science-tech/computing-and-it",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "ICs are classified on the basis of :",
+        "options": [
+          "Number of transistors",
+          "Type of computers",
+          "Manufacturing Company",
+          "Number of diodes"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-0271cedfda3ab651",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_cbfa049d7a157b3d3562a00d923426bc6357b370d5f94e951f2d3e424a5f910f-for-sending-and-receiving-data-between-computers-around-the",
+        "microTopicId": "gs/science-tech/computing-and-it",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "For sending and receiving data between computers around the world through telephone lines, we need:",
+        "options": [
+          "FAX",
+          "Modem",
+          "Scanner",
+          "Hub"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-97fd707340fde92c",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_b1476d10103563951e8a3f8de29af756109519389ca995bd8054c315b4403f1b-the-ability-of-an-operating-system-to-run-more-than-one",
+        "microTopicId": "gs/science-tech/computing-and-it",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "The ability of an operating system to run more than one application at a time is called :",
+        "options": [
+          "Multiuser computing",
+          "Time sharing",
+          "Multiprogramming",
+          "Multitasking"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-b78f67e7d951bc9b",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_e2324395be8e185aec78a95893becbf1028b06774446da03adc55b6124225d3d-which-of-the-following-types-of-files-can-be-sent-as-an-e",
+        "microTopicId": "gs/science-tech/computing-and-it",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following types of files can be sent as an e-mail attachment?",
+        "options": [
+          "Text files only",
+          "Audio files only",
+          "Video files only",
+          "All of the above types of file"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-6dd2a924dc324aa6",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_1db1c0fa468e535bec1935d19e0156fae836b586307a892f6b4ef00e28305946-ict-stands-for",
+        "microTopicId": "gs/science-tech/computing-and-it",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "ICT stands for :",
+        "options": [
+          "Information and Computer Technology",
+          "Information & Communications Technology",
+          "Information Code Techniques",
+          "Integrated Circuit Technology"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-c766ff5e8d657d42",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_ad68839491925ed8a0c4a7236047bc0e9e297551d6d9213fa4e1193cba7699aa-which-of-the-following-is-the-biggest-e-commerce-company-of",
+        "microTopicId": "gs/science-tech/computing-and-it",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following is the biggest E-commerce company of India?",
+        "options": [
+          "Flipkart",
+          "Jabong",
+          "M. Junction",
+          "Bharti Airtel"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-87be015421d64848",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_580effdf5e5b4e4dab215f1a142d7bf9b31c4518bd92f8d90b0ca7d84721c9be-the-full-form-of-ups-is",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "The full form of UPS is -",
+        "options": [
+          "Uninterrupted Power Supply",
+          "Universal Power Supply",
+          "Universal Power Service",
+          "Universal Power Saving"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-3152a657106e46dd",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_804e43215e3ba776b1f6fc617c10889679cc237fc24f570bf9b5affd6d626496-how-many-minimum-number-of-nand-gates-are-needed-to",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "How many minimum number of NAND gates are needed to implement an Ex-OR functions?",
+        "options": [
+          "4",
+          "3",
+          "2",
+          "5"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-4fa52059ea36adb1",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_313a2663aa169bf9aa7b4c56b97f6938915326fc41fca2fdfcb755c72051e8bd-national-chemical-laboratory-is-situated-at",
+        "microTopicId": "gs/governance/government-bodies",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "National Chemical Laboratory is situated at :",
+        "options": [
+          "Lucknow",
+          "New Delhi",
+          "Pune",
+          "Hyderabad"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-f84d2cdef0b8b296",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_7b7937fd5b2f9171d43c465d2475953ab121c47fe35b0478d559153f400b3009-which-one-of-the-following-fuels-causes-minimum-air",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which one of the following fuels causes minimum air pollution?",
+        "options": [
+          "Kerosene oil",
+          "Hydrogen",
+          "Coal",
+          "Diesel"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-8fa17cb32bc06025",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_4df81a60d7b54e7ead4d7ff2a05f723873247e58b2077eabc027d3c55711583e-heavy-water-has-molecular-weight",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Heavy water has molecular weight :",
+        "options": [
+          "18",
+          "20",
+          "36",
+          "54"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-a6d9d53de0f97f6b",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_1a648c7fddc99a4630c49adc54428038626094dce1dfff23fc614ad26cddf198-which-one-of-the-following-pairs-is-not-correctly-matched",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which one of the following pairs is not correctly matched?",
+        "options": [
+          "Lactose – Sour milk",
+          "Carbonic acid – Soda water",
+          "Formic acid – Red ants",
+          "Tartaric acid – Grape juice"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-e47531d0c43f0f07",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_89f7dd44e349ccf2115dd31ae71a9af8d89a67039c71a2f4df05e491c5a3677e-nobel-oil-is-the-name-of-which-one-of-the-following",
+        "microTopicId": "gs/science-tech/defence",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "'Nobel oil' is the name of which one of the following explosives?",
+        "options": [
+          "TNG",
+          "TNP",
+          "TNA",
+          "TNT"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-a25cd58ddd9de286",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_a841b2c1eef86343ef284ffba9ad12d342d2400261eed372ec6c1f96ac646120-the-weedicide-commonly-used-for-paddy-is",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The Weedicide commonly used for paddy is :",
+        "options": [
+          "DDT",
+          "Dalapon",
+          "2, 4-D",
+          "Ammonium Sulfamate"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-f0fd5427642a18d2",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_00afed04a7baba4a71b45e843a502b639e02809ff25141b102f86f7d12f47fdf-which-one-of-the-following-is-not-correctly-matched",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following is not correctly matched? | Cultivation | Nomenclature of Cultivation | | :--- | :--- | | Flower Cultivation | Floriculture | | Crop Cultivation | Agronomy | | Vegetable Cultivation | Horticulture | | Fruit's Cultivation | Pomology |",
+        "options": [
+          "Flower Cultivation – Floriculture",
+          "Crop Cultivation – Agronomy",
+          "Vegetable Cultivation – Horticulture",
+          "Fruit's Cultivation – Pomology"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-256a3f58fef0fe5a",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_2fd5aeb242ec5acccaa237c36ddbc210eb37b55d68880d71b4ac36f8da5bfcf5-the-yellow-colour-of-papaya-is-due-to",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The yellow colour of papaya is due to -",
+        "options": [
+          "Papain",
+          "Lycopene",
+          "Caricaxanthin",
+          "Carotene"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-f9943b193c65c5ec",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_744760b3136b5c9291d5a85f102b23956ee3f4e7b6e6c0f0b8473ae07177e854-phloem-in-plants-is-mainly-responsible-for",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "‘Phloem’ in plants is mainly responsible for –",
+        "options": [
+          "Transportation of food",
+          "Transportation of amino acid",
+          "Transportation of oxygen",
+          "Transportation of water"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-dd1e15a8e736ab76",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_720316762e5d6893fb948369f56ed20d9d3d701825599977bd52d3ef2348a177-which-one-of-the-following-is-a-plant-hormone",
+        "microTopicId": "gs/science-tech/cells-and-microorganisms",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which one of the following is a plant hormone?",
+        "options": [
+          "Thyroxine",
+          "Cytokinin",
+          "Insulin",
+          "None of the above"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-80b4a245647bdd28",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_b1bd00578c3c84229709c9f2db404f9878e2d5d5dcea84a8c8ee508eab171410-kanchan-is-an-improved-variety-of",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "‘Kanchan’ is an improved variety of :",
+        "options": [
+          "Grapes",
+          "Indian gooseberry",
+          "Guava",
+          "Mango"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-d3ef0a859e3010da",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_420321b51f9ef7e5999acab739ed59d4fcc1d082c65179c849555751e16b21f1-a-specific-test-for-detection-of-tuberculosis-is",
+        "microTopicId": "gs/science-tech/diseases",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "A specific test for detection of tuberculosis is :",
+        "options": [
+          "Robert’s Test",
+          "Widal’s Test",
+          "Kahn’s Test",
+          "Montoux Test"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-0c69c0d49452258a",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_f3547de0e8618c76140ddc3329f690583287f157361a042cd1e6248a563c6c43-haemophilia-is",
+        "microTopicId": "gs/science-tech/genetics-and-biotechnology",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Haemophilia is :",
+        "options": [
+          "Caused by bacteria",
+          "Caused by virus",
+          "Caused by pollutants",
+          "A hereditary defect"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-88de948cc7409594",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_a2658bee3fcf7beed725815fe7b18df5b5eb967d91d1b7e4addd328c2388d495-diabetes-is-caused-due-to-malfunctioning-of",
+        "microTopicId": "gs/science-tech/diseases",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Diabetes is caused due to malfunctioning of :",
+        "options": [
+          "Pancreas",
+          "Liver",
+          "Kidney",
+          "Gallbladder"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-b2069ac83fc5bb19",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_a4ebcf32632fc6fe23ffea392b5d5a877715f791d8151b5a8710e51c3ebaf68b-which-one-of-the-following-is-not-correctly-matched-crop",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which one of the following is not correctly matched? | Crop | Disease | |---|---| | (a) Rice | Green hair | | (b) Bajra | Ergot | | (c) Pea | Powdery mildew | | (d) Gram | Wilt |",
+        "options": [
+          "Rice – Green hair",
+          "Bajra – Ergot",
+          "Pea – Powdery mildew",
+          "Gram – Wilt"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-f5deb3e6e25d3781",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_ec60ec7e8f18a24fbdf283c7bf42e6f2c14b86baa4dd1cb4716f34eef3105a3c-which-one-of-the-following-pairs-is-correctly-matched",
+        "microTopicId": "gs/science-tech/diseases",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one of the following pairs is correctly matched? | Branch of Medicine | Human Organs | | --- | --- | | (a) Cardiology | Respiratory System | | (b) Gastroenterology | Urinary System | | (c) Urology | Digestive System | | (d) Neurology | Nervous System |",
+        "options": [
+          "A-Cardiology, B-Respiratory System",
+          "A-Gastroenterology, B-Urinary System",
+          "A-Urology, B-Digestive System",
+          "A-Neurology, B-Nervous System"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-ad3f6fc9e5f8ecf0",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_15423b0863957f12f629f49dbb625ba6ac55dbb957e1b607d753a68e8b2a8a68-a-dehydrated-person-should-not-drink",
+        "microTopicId": "gs/science-tech/diseases",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "A dehydrated person should not drink :",
+        "options": [
+          "Tea",
+          "Coffee",
+          "Sea water",
+          "Alcohol"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-f0cc6f2f26113f01",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_59fb712ad711fff80216d9665913fff77c51a70d5cae295710acc83005d35a71-which-of-the-following-pairs-is-not-correctly-matched",
+        "microTopicId": "gs/geography/rivers-and-drainage",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following pairs is not correctly matched?",
+        "options": [
+          "Midanpur Canal : Kangsabati River (Kasai)",
+          "Tawa Project : Krishna River",
+          "Mettur Dam : Cauvery River",
+          "Ukai Project : Tapi River"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-cf3c67e796629459",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_8cd9cfcd9338f59372c0a641eabfbb4a7352aa88f329736342c8381ac9477f07-the-directive-principles-of-state-policy-of-the",
+        "microTopicId": "gs/polity/dpsp",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "The Directive Principles of State Policy of the Constitution of India is taken from the Constitution of which country?",
+        "options": [
+          "Australia",
+          "America",
+          "France",
+          "Ireland"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-e6a9c5a661e05f9f",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_e2e691794a99797c78d0994ffb7ea30fcb29a454027fa6722fbd3bfa79314acd-assertion-a-one-of-the-major-sources-of-irrigation-in",
+        "microTopicId": "gs/agriculture/farming-methods-and-irrigation",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Assertion (A) : One of the major sources of irrigation in Peninsular India is a pond. Reason (R) : Most of the rivers in the Peninsular region are seasonal. Select the correct answer from the codes given below:",
+        "options": [
+          "Both (A) and (R) are correct and (R) explains (A).",
+          "Both (A) and (R) are correct but (R) does not explain (A).",
+          "(A) is correct, but (R) is false.",
+          "(A) is false, but (R) is correct."
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-b6e39aab11cdafaa",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_9161a190a7aa0a2b1cea442591484a5393ae9e836108d6ad900d2e29a20c2d11-the-protection-of-women-from-domestic-violence-act-came",
+        "microTopicId": "gs/governance/acts-and-policies",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "The Protection of Women from Domestic Violence Act came into force on –",
+        "options": [
+          "20th September, 2005",
+          "30th September, 2006",
+          "10th October, 2006",
+          "26th October, 2006"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-8e3ebf2537b997e6",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_29fcfd768b0a8781a8e2bc13d9c9bb1ec17d9dba9f934c09a478c6b7f5a32bfc-which-one-of-the-following-is-an-extra-constitutional-body",
+        "microTopicId": "gs/governance/government-bodies",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which one of the following is an extra-Constitutional body?",
+        "options": [
+          "Finance Commission",
+          "NITI Aayog",
+          "Election Commission",
+          "Inter-State Council"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-13588ca99ab2f2c0",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_707443854d696195ab742ca65f4c83e8dc09132dbbfb148d52615fb375340e3e-most-of-the-oxygen-on-earth-is-produced-by",
+        "microTopicId": "gs/environment/marine-and-wetland-ecosystems",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Most of the oxygen on Earth is produced by :",
+        "options": [
+          "Grasses",
+          "Algae",
+          "Trees",
+          "Paddy fields"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-2aae58ddb2b72bff",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-137-deimachus-came-to-india-during-the-reign-of",
+        "microTopicId": "gs/ancient-history/ancient-foreign-travellers",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Deimachus came to India during the reign of-",
+        "options": [
+          "Chandragupta Maurya",
+          "Bindusara",
+          "Ashoka",
+          "Kanishka"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-c2cb9d2c50510536",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-138-the-excavation-at-chanhudaro-was-directed-by",
+        "microTopicId": "gs/ancient-history/indus-valley-civilisation",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "The excavation at Chanhudaro was directed by-",
+        "options": [
+          "J. H. Mackay",
+          "Sir John Marshall",
+          "R. E. M. Wheeler",
+          "Sir Aurel Stein"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-ea6aefa2e636d463",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-139-the-priest-associated-with-king-videgha-madhava-referred-in",
+        "microTopicId": "gs/ancient-history/vedic-age",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "The priest associated with King Videgha Madhava referred in Shatapatha Brahmana was—",
+        "options": [
+          "Rishi Bharadwaj",
+          "Rishi Vashishta",
+          "Rishi Vishwamitra",
+          "Rishi Gautama Rahugana"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-e7eb1311a010aa29",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-140-mahaparinirvana-temple-is-located-at",
+        "microTopicId": "gs/ancient-history/buddhist-places-and-councils",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Mahaparinirvana Temple is located at-",
+        "options": [
+          "Kushinagar",
+          "Sarnath",
+          "Bodh Gaya",
+          "Shravasti"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-a71fe4f38dab6fe7",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-141-india-s-first-hospital-and-herbal-gardens-were-built-by",
+        "microTopicId": "gs/ancient-history/mauryas-and-ashoka",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "India’s first hospital and herbal gardens were built by?",
+        "options": [
+          "Ashoka",
+          "Chandragupta Maurya",
+          "Lord Mahavir",
+          "Dhanvantari"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-aba3d80139a460e3",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-503-who-among-the-following-was-the-founder-of-ghaznavid-dynasty",
+        "microTopicId": "gs/medieval-history/delhi-sultanate",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Who among the following was the founder of Ghaznavid dynasty?",
+        "options": [
+          "Alptigin",
+          "Mahmud",
+          "Sebuktigin",
+          "Ismail"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-acb039d8ac7007ee",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-815-who-among-the-following-defeated-babur-in-the-battle-of-sar",
+        "microTopicId": "gs/medieval-history/mughals",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Who among the following defeated Babur in the Battle of Sar-e-Pul?",
+        "options": [
+          "Abdullah Khan Uzbeg",
+          "Shaybani Khan",
+          "Ubaydullah Khan",
+          "Jani Begh"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-8d1af54c8550207b",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-1696-the-largest-number-of-soldiers-participated-in-the-struggle",
+        "microTopicId": "gs/modern-history/revolt-of-1857",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The largest number of soldiers participated in the Struggle of 1857 came from- [U.P. Lower Sub. (Pre) 2015]",
+        "options": [
+          "Bengal",
+          "Oudh",
+          "Bihar",
+          "Rajasthan"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-91f5da20ef030679",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-1697-who-among-the-following-famous-reformers-wrote-the-books",
+        "microTopicId": "gs/modern-history/social-and-religious-reform",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Who among the following famous reformers wrote the books Jnyana Yoga, Karma Yoga, and Raja Yoga? [U.P. Lower Sub. (Pre) 2015]",
+        "options": [
+          "Swami Vivekananda",
+          "Ranade",
+          "Raja Ram Mohan Roy",
+          "Ramakrishna Paramahansa"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-dec3f1dec1c65095",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-2353-why-is-the-government-of-india-act-1935-important",
+        "microTopicId": "gs/modern-history/government-of-india-act-1935",
+        "tag_method": "rule",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Why is the Government of India Act, 1935 important?",
+        "options": [
+          "It is the main source of the Indian Constitution",
+          "By this India got freedom",
+          "Division of India is described in it",
+          "End of the Princely States by this"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-b8f5c8f6df1f434e",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-2708-which-one-of-the-following-jails-was-named-as-mandir-by",
+        "microTopicId": "gs/modern-history/freedom-movement-personalities",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which one of the following Jails was named as ‘Mandir’ by Gandhiji? [U.P. Lower Sub. (Mains) 2015]",
+        "options": [
+          "Naini",
+          "Yarvada",
+          "Cellular (Port Blair)",
+          "Aghakhan Palace"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-077d64e5d12cffa7",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-2709-what-does-gandhian-innovation-mean-u-p-lower-sub-mains-2015",
+        "microTopicId": "gs/modern-history/freedom-movement-personalities",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "What does ‘Gandhian Innovation’ mean? [U.P. Lower Sub. (Mains) 2015]",
+        "options": [
+          "To produce more",
+          "To produce in domestic economy",
+          "To produce for consumption",
+          "To produce more from less input for more people"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-82f8d58083a5fe5c",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-2710-the-writer-of-indian-national-movement-the-long-term",
+        "microTopicId": "gs/misc/books-and-authors",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The writer of ‘Indian National Movement: The Long-Term Dynamics’ is: [U.P. Lower Sub. (Pre) 2015]",
+        "options": [
+          "Satish Chandra",
+          "Bipan Chandra",
+          "Tarachand",
+          "Sumit Sarkar"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-f0f2e2abee9fa82e",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-2711-according-to-gandhiji-the-cruelest-form-of-violence-is-u-p",
+        "microTopicId": "gs/modern-history/freedom-movement-personalities",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "According to Gandhiji, the Cruelest form of violence is- [U.P. Lower Sub. (Mains) 2015]",
+        "options": [
+          "Persistence of poverty",
+          "Killing of cows",
+          "Killing of human beings",
+          "Torture of women and children"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-9d8fb5c007976ea4",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-2712-where-did-gandhiji-adopt-seva-dharma-u-p-lower-sub-mains",
+        "microTopicId": "gs/modern-history/freedom-movement-personalities",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Where did Gandhiji adopt ‘Seva Dharma’? [U.P. Lower Sub. (Mains) 2015]",
+        "options": [
+          "Mumbai",
+          "Shantiniketan",
+          "South Africa",
+          "Pune"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-c3303025af316997",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-3609-the-rice-gene-bank-of-the-world-is-situated-in",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The ‘Rice Gene Bank’ of the world is situated in-",
+        "options": [
+          "China",
+          "Philippines",
+          "Japan",
+          "India"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-df77986f8a198248",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-3932-chisapani-gorge-is-located-in-u-p-lower-sub-pre-2015",
+        "microTopicId": "gs/geography/places-in-the-world",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Chisapani Gorge is located in- [U.P. Lower Sub. (Pre) 2015]",
+        "options": [
+          "India",
+          "Nepal",
+          "Bangladesh",
+          "Pakistan"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-3a1d7c9f66863437",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-3933-which-of-the-following-islands-are-known-as-sheep-islands-u",
+        "microTopicId": "gs/geography/places-in-the-world",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following islands are known as ‘Sheep Islands’? [U.P. Lower Sub. (Pre) 2015]",
+        "options": [
+          "Canary Islands",
+          "Madeira Islands",
+          "Faroe Islands",
+          "Wellington Islands"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-eab41d11cb1e3ea7",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-3934-which-of-the-following-rivers-crosses-the-equator-twice-u-p",
+        "microTopicId": "gs/geography/world-water-bodies",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which of the following rivers crosses the Equator twice? [U.P. Lower Sub. (Pre) 2015]",
+        "options": [
+          "Zaire",
+          "Niger",
+          "Nile",
+          "Amazon"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-de6a319e8effb17d",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-4187-which-one-of-the-following-writs-is-regarded-as-the",
+        "microTopicId": "gs/polity/writs",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which one of the following writs is regarded as the greatest safeguard for the liberty of a person?",
+        "options": [
+          "Mandamus",
+          "Habeas Corpus",
+          "Certiorari",
+          "Prohibition"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-848a6376ded8b017",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-4516-who-among-the-following-is-the-legal-adviser-of-a-state",
+        "microTopicId": "gs/polity/attorney-general-and-law-officers",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Who among the following is the legal adviser of a State Government?",
+        "options": [
+          "The Advocate-General",
+          "The Attorney-General",
+          "The Solicitor-General",
+          "The Comptroller and Auditor General"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-048f6e5e999a45da",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-4975-which-one-of-the-following-is-not-correct-about-niti-aayog",
+        "microTopicId": "gs/governance/government-bodies",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which one of the following is not correct about NITI Aayog?",
+        "options": [
+          "It was set up to replace the Planning Commission",
+          "It has a full-time Chairman",
+          "It was set up in January 2015",
+          "It is based on the principle of Cooperative Federalism"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-05eb2c5dd355e37b",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-5191-which-one-of-the-following-is-not-correct-about-niti-aayog",
+        "microTopicId": "gs/governance/government-bodies",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which one of the following is not correct about NITI Aayog? [U.P. Lower Sub. (Pre) 2015]",
+        "options": [
+          "It was set up to replace the Planning Commission.",
+          "It has a full-time Chairman.",
+          "It was set up in January 2015.",
+          "It is based on the principle of Cooperative Federalism."
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-bed1d23e16a9b823",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-5660-the-government-of-india-has-established-national",
+        "microTopicId": "gs/governance/government-bodies",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "The Government of India has established National Handicapped Finance Corporation under which of the following ministers? [U.P. Lower Sub. (Pre) 2015]",
+        "options": [
+          "The Ministry of Human Resource Development",
+          "The Minister of Rural Development",
+          "The Ministry of Women and Child Development",
+          "The Ministry of Social Justice and Employment"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-065e0f92251078e7",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-5661-which-one-of-the-following-indices-is-most-suitable-to",
+        "microTopicId": "gs/economics/poverty-and-employment",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one of the following indices is most suitable to assess the intensity of poverty in India? {U.P. Lower Sub. (Pre) 2015]",
+        "options": [
+          "Human Development Index",
+          "Gender Inequality Index",
+          "Human Poverty Index",
+          "Multi-dimensional Poverty Index"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-073c781bda2e6ecc",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-5760-in-which-of-the-following-states-india-s-first-railway-line",
+        "microTopicId": "gs/economics/infrastructure",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "In which of the following States, India’s first Railway line has been made under public-private partnership model?",
+        "options": [
+          "Rajasthan",
+          "Madhya Pradesh",
+          "Maharashtra",
+          "Gujarat"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-779b61bb42fb9b44",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-6111-given-below-are-two-statements-one-is-assertion-a-and-the",
+        "microTopicId": "gs/agriculture/farming-methods-and-irrigation",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Given below are two statements. One is Assertion (A) and the other is Reason (R): Assertion (A): One of the major sources of irrigation in Peninsular India is a pond. Reason (A): Most of the rivers in the Peninsular region are seasonal.",
+        "options": [
+          "Both (A) and (R) are correct and (R) explains (A).",
+          "Both (A) and (R) are correct but (R) does not explain (A).",
+          "(A) is correct, but (R) is false.",
+          "(A) is false, but (R) is correct."
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-eb139a619d0685a9",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-6112-which-of-the-following-pairs-is-not-correctly-matched",
+        "microTopicId": "gs/geography/rivers-and-drainage",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following pairs is not correctly matched?",
+        "options": [
+          "Midnapur Canal: Kangsabati River (Kasai)",
+          "Tawa Project: Krishna River",
+          "Mettur Dam: Cauvery River",
+          "Ukai Project: Tapi River"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-27c646d0596305a3",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-6113-karnal-bunt-is-a-disease-of",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "‘Karnal bunt’ is a disease of-",
+        "options": [
+          "Paddy",
+          "Pea",
+          "Mustard",
+          "Wheat"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-004d579b2d0bb2a3",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-6114-which-of-the-following-is-not-correctly-matched",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which of the following is not correctly matched?",
+        "options": [
+          "Rice - Green hair",
+          "Bajra  - Ergot",
+          "Pea - Powdery mildew",
+          "Gram - Wilt"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-d09c72869bc72d36",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-7009-which-one-of-the-following-pairs-is-not-correctly-matched-u",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which one of the following pairs is not correctly matched? [U.P. Lower Sub. (Pre) 2015]",
+        "options": [
+          "Lactose - Sour milk",
+          "Carbonic acid - Soda water",
+          "Formic acid - Red ants",
+          "Tartaric acid - Grape juice"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-ba89069424ae61c9",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-7010-cetane-number-is-used-as-a-quality-parameter-mainly-for",
+        "microTopicId": "gs/science-tech/chemistry-and-materials",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Cetane number is used as a quality parameter mainly for which of the following? [U.P. Lower Sub. (Pre) 2015]",
+        "options": [
+          "Petrol",
+          "Kerosene",
+          "Diesel",
+          "Turpentine Oil"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-d35550b96c435e9a",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-7427-the-internet-works-on",
+        "microTopicId": "gs/science-tech/computing-and-it",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The internet works on:",
+        "options": [
+          "Circuit switching only",
+          "Packet switching only",
+          "Both circuit and packet switching",
+          "None of the above"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-06a922dda299e849",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-7634-match-list-i-with-list-ii-and-select-the-correct-answer",
+        "microTopicId": "gs/environment/air-pollution",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Match list-I with list-II and select the correct answer using the codes given below the lists: | List-I | List-II | |---|---| | A. Skin Cancer |\n1. Chlorofluorocarbon | | B. Noise Pollution |\n2. Ultraviolet Light | | C. Global Warming |\n3. Decibel | | D. Ozone Hole |\n4. Carbon dioxide |",
+        "options": [
+          "A-1, B-2, C-3, D-4",
+          "A-2, B-3, C-4, D-1",
+          "A-2, B-3, C-1, D-4",
+          "A-4, B-3, C-2, D-1"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-93da1712f4a7dfb6",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-7813-match-list-i-with-list-ii-and-select-the-correct-answer",
+        "microTopicId": "gs/environment/protected-areas",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Match list-I with list-II and select the correct answer using the codes given below the lists: | List-I (Wildlife Sanctuary) | List-II (State) | |---|---| | A. Namdapha |\n1. Karnataka | | B. Bandipur |\n2. Arunachal Pradesh | | C. Periyar |\n3. Manipur | | D. Keibul Lamjao |\n4. Kerala | Code: A B C D",
+        "options": [
+          "2 1 4 3",
+          "4 3 2 1",
+          "4 2 1 3",
+          "2 4 3 1"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-baff95940eba7897",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-7814-in-which-state-periyar-wildlife-sanctuary-is-located",
+        "microTopicId": "gs/environment/protected-areas",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "In which state Periyar Wildlife Sanctuary is located?",
+        "options": [
+          "Uttar Pradesh",
+          "Kerala",
+          "Madhya Pradesh",
+          "Maharashtra"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-67da3b8adf5ebf23",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-7905-which-of-the-following-is-known-as-a-carbon-negative",
+        "microTopicId": "gs/environment/climate-change",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following is known as a ‘carbon negative country’ in the world?",
+        "options": [
+          "Afghanistan",
+          "Bahrain",
+          "Bhutan",
+          "Nepal"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-cad8c0ff0e7ff1b7",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_381c0d3516cc6d00b46c3e995144317f7c337e5003d6b8537d5aafb1df672376-who-among-the-following-has-been-selected-in-march-2016-to",
+        "microTopicId": "gs/misc/people-in-the-news",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Who among the following has been selected in March 2016 to be an Advisor of the 'World Bank' ?",
+        "options": [
+          "Rakesh Bahadur",
+          "R.K. Mathur",
+          "Alok Ranjan",
+          "Shailesh Krishna"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-2c070a414e6d0f32",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_7bcf6475182015399898d46024ca494b9acea07e405de7a45491d6f4b266fe7a-on-march-22-2016-deepika-padukone-launched-you-are-not",
+        "microTopicId": "gs/governance/health-schemes",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "On March 22, 2016, Deepika Padukone, launched 'You are not alone' awareness campaign for fight against :",
+        "options": [
+          "AIDS",
+          "Cancer",
+          "Women Exploitation",
+          "Mental Depression"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-c64c568aa99395b0",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_b108240a8dbd58a69b1ca9c92891786cb15c49817ea1b5cfc4d859c939559ec8-in-which-of-the-following-cities-the-world-culture-festival",
+        "microTopicId": "gs/art-culture/festivals-and-traditions",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "In which of the following cities, the World Culture Festival was celebrated by 'Art of Living' in March 2016 ?",
+        "options": [
+          "Mumbai",
+          "Bengaluru",
+          "New Delhi",
+          "Chennai"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-589dd6481e9a1bd8",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_6d04b3e04b3adcfd527a47849c6a7cf3dd11e80ff1f80bba2f8237766f580997-according-to-recent-data-in-india-how-many-disabled-people",
+        "microTopicId": "gs/economics/poverty-and-employment",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "According to recent data in India \"How many disabled people are self dependent\"?",
+        "options": [
+          "2 percent",
+          "3 percent",
+          "5 percent",
+          "10 percent"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-77a4a346f82274cf",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_445f4fe7ab53697d7e97584e792c052ab48c4bdbb3b79aa9b427aab81d23df52-central-government-imposed-a-cess-for-swachh-bharat-on",
+        "microTopicId": "gs/economics/taxes-and-gst",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Central Government imposed a cess for 'Swachh Bharat' on November 6, 2015. The rate of this cess is –",
+        "options": [
+          "0.20 Percent",
+          "0.25 Percent",
+          "0.05 Percent",
+          "0.50 Percent"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-54aaf3bb22cf05ec",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_0c7907869eb91812321ed76c3804c53534e0ad8a9d880c16e68b48338a268639-in-the-year-2013-14-the-largest-source-of-tax-revenue-of",
+        "microTopicId": "gs/economics/budget-and-fiscal-policy",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "In the year 2013-14, the largest source of tax revenue of the Union Government was –",
+        "options": [
+          "Union Excise Duties",
+          "Custom Duties",
+          "Corporate Tax",
+          "Income tax"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-fe7bef50eed61a20",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_3e437a9c0eb658c6befcbd7b7f47826cb5b0b9a785567a2a2f6384a7d828f878-in-which-state-is-indias-first-railway-line-is-being-built",
+        "microTopicId": "gs/misc/unclassified",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "In which State is India's first railway line is being built under 'Public - Private - Partnership' Model?",
+        "options": [
+          "Rajasthan",
+          "Madhya Pradesh",
+          "Maharashtra",
+          "Gujarat"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-3d1c5dcd30cfbb5b",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_3d81cc2ff09d4b8d720c0d776eb40d08fd31f121a247bdbf30080af91e6d74b0-justice-tirath-singh-thakur-who-was-sworn-in-as-the-chief",
+        "microTopicId": "gs/polity/supreme-court-and-high-courts",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Justice Tirath Singh Thakur, who was sworn in as the Chief Justice of India on 3rd December, 2015 is the-",
+        "options": [
+          "44th CJI",
+          "43rd CJI",
+          "42nd CJI",
+          "41st CJI"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-30f026aa4b074bb4",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_287f6ce5782a0ff32fb2e09d212bee446eedbfbb4c47882a0e790f4acf4ded91-andhra-pradesh-government-has-connected-which-of-the",
+        "microTopicId": "gs/geography/rivers-and-drainage",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Andhra Pradesh Government has connected which of the following two rivers in September, 2015?",
+        "options": [
+          "Krishna and Godavari",
+          "Narmada and Godavari",
+          "Kaveri and Krishna",
+          "Narmada and Mahanadi"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-378589cd80cf8549",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_78fc3b5d4d0aadd4984fbe2bfd44379889d9ef7b57d45e088731cd6c5f29ab05-prime-minister-shri-narendra-modi-on-22nd-october-2015-laid",
+        "microTopicId": "gs/geography/places-in-india",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Prime Minister Shri Narendra Modi on 22nd October, 2015 laid the foundation stone for the construction of new capital of which of the following States?",
+        "options": [
+          "Andhra Pradesh",
+          "Sikkim",
+          "Jharkhand",
+          "Chhattisgarh"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-64fc5f11932bc739",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_acabcc6ac733e90e4fb87d347c4a987e7925bdc40beba5ed1eaa07c3236ec252-the-international-film-festival-in-november-2015-was",
+        "microTopicId": "gs/misc/unclassified",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The International Film Festival in November 2015 was organised in:",
+        "options": [
+          "Pune",
+          "Mumbai",
+          "Goa",
+          "New Delhi"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-cb83c0f96e461eae",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_b7fe0ab78b8b169c7141cae1b1c36b46f88bf5e982b1063679537885196c5385-recently-htin-kyaw-has-been-elected-president-of",
+        "microTopicId": "gs/international-relations/places-in-the-news",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Recently Htin Kyaw has been elected President of:",
+        "options": [
+          "Thailand",
+          "Myanmar",
+          "Taiwan",
+          "South Korea"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-550d9ef9516cc3d4",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_35952b408aee1b105e03a6cc308a292945ce2a4dc551a48c9d08b2764eda33f5-which-of-the-following-places-in-brussels-was-attacked-by",
+        "microTopicId": "gs/international-relations/places-in-the-news",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following places in Brussels was attacked by bombs on 22nd March, 2016?",
+        "options": [
+          "Departure area of Zaventem Airport",
+          "Maalbeek Metro Station",
+          "Near Starbucks Coffee House at Zaventem Airport",
+          "All of these"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-3c3b01361741a5b0",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_cd233b3c20d5c7a9898e087b86ba44aa7df80e6657b8d607b5ff291501e70049-which-of-the-following-countries-has-issued-orange",
+        "microTopicId": "gs/environment/air-pollution",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following countries has issued ‘Orange’ pollution warning to its citizens in November, 2015?",
+        "options": [
+          "Mexico",
+          "India",
+          "Brazil",
+          "China"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-7b91f4a820b201ae",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_206d7b48f954acdc0b97c5f11d84c0c9fe8f0d76533498aa21885a7c0ae59ac0-which-of-the-following-countries-is-considered-as-the",
+        "microTopicId": "gs/environment/ecological-concepts",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following countries is considered as the ‘Carbon Negative Country’ in the world?",
+        "options": [
+          "Afghanistan",
+          "Bahrain",
+          "Bhutan",
+          "Nepal"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-e9cc1a38267c077b",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_6168eedb7873117a40864a25ef1af3ed7744fcf478008a4958dff78616608ca9-what-is-the-age-of-the-youngest-donor-organ-in-the-united",
+        "microTopicId": "gs/misc/unclassified",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "What is the age of the youngest donor (organ) in the United Kingdom?",
+        "options": [
+          "97 minutes",
+          "90 minutes",
+          "74 minutes",
+          "64 minutes"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-40ec59a8c06fdf80",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_2d9cff3bee79d177944691b74be05629cc322615b7ba0b8606b1a0e8d07706ac-which-of-the-following-countries-has-allowed-hiv-positive",
+        "microTopicId": "gs/international-relations/places-in-the-news",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following countries has allowed HIV positive recruits in the army?",
+        "options": [
+          "Libya",
+          "UK",
+          "Ethiopia",
+          "Israel"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-a51443891217075f",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_2f9db6decf3cb61bf8a1273aec11aace5acef34e7e3748916505e28c9ef69c01-the-foreign-account-tax-compliance-act-fatca-between-india",
+        "microTopicId": "gs/international-relations/economic-groupings-and-treaties",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The Foreign Account Tax Compliance Act (FATCA) between India and America became operative from :",
+        "options": [
+          "1st October, 2015",
+          "2nd October, 2015",
+          "30th September, 2015",
+          "30th October, 2015"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-566ce522c74b90bc",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_2243ccf598c2c4362039fd324677d5f7a9f0a8dc9fa66b8052e969f7555f6377-what-was-the-theme-of-world-aids-day-2015",
+        "microTopicId": "gs/governance/health-schemes",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "What was the theme of World AIDS Day, 2015?",
+        "options": [
+          "Getting to 20% down",
+          "Getting to Zero",
+          "Getting to less than the previous year",
+          "Getting to 10% down"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-4ace1ce9ac02a40c",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_bb6dd6b126fd7d2eacd607278459cc030d78feeef01e1720f89fb525e9372efa-tim-peake-is-known-as-which-of-the-following",
+        "microTopicId": "gs/science-tech/india-s-space-programme",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Tim Peake is known as which of the following?",
+        "options": [
+          "Writer",
+          "Physicist",
+          "Astronaut",
+          "Politician"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-ba3254c9f31082e4",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_90760236100566c257124c2a24b0dfbdcdd10f55afc8918261e9078dc2f7494f-which-of-the-following-united-nations-climate-change",
+        "microTopicId": "gs/environment/environmental-treaties-and-conventions",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following United Nations Climate Change Conference was held in Paris?",
+        "options": [
+          "25th",
+          "23rd",
+          "22nd",
+          "21st"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-1818e8a93f6222ac",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_1db03df08766f07980fce2c4e763bb88050a04a6273bab501bfe834de0e80b7e-the-united-nations-climate-change-conference-was-held-in",
+        "microTopicId": "gs/environment/environmental-treaties-and-conventions",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "The United Nations Climate Change Conference was held in December 2014 at-",
+        "options": [
+          "New Delhi",
+          "New York",
+          "Paris",
+          "Lima"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-a66c932934ff7347",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_349c14a3ea483b1bd77d0f4d487539973e9934fb9ce2134bd7033df8a13fb53b-the-commonwealth-heads-of-government-meeting-chogm-for-2015",
+        "microTopicId": "gs/international-relations/places-in-the-news",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The Commonwealth Heads of Government Meeting (CHOGM) for 2015 concluded in which of the following countries?",
+        "options": [
+          "Australia",
+          "United Kingdom",
+          "Malta",
+          "Sri Lanka"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-24e689b4658eecf9",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_772ce3b7a56cdee04dc3df626104cab5f674b866151a698d3228fbdb385f58db-world-sparrow-day-is-celebrated-on",
+        "microTopicId": "gs/environment/threatened-species-and-conservation",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "World Sparrow Day is celebrated on :",
+        "options": [
+          "15th March",
+          "20th March",
+          "21st March",
+          "31st March"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-b9c71128a27d7603",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_bc2e37d08ee8615294e8c67841f007e3b5895790e837d509b0221b0af64debf0-who-among-the-following-has-been-given-the-nobel-prize-for",
+        "microTopicId": "gs/misc/awards",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Who among the following has been given the Nobel Prize for Economics, 2015?",
+        "options": [
+          "Angus Deaton",
+          "Lars Peter Hansen",
+          "Paul Modrich",
+          "Arthur B. McDonald"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-acf19cb5aa02b9c1",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_23262294fd567e7e1ef69b1c5ee5184bcebd4266d06a009f991409be3de2e8b6-which-of-these-scientists-has-been-awarded-the-sahitya",
+        "microTopicId": "gs/misc/awards",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of these scientists has been awarded the Sahitya Akademi Award ?",
+        "options": [
+          "Professor Yashpal",
+          "Lalji Singh",
+          "M.S. Swaminathan",
+          "Jayant V. Narlikar"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-e73aef8f3aa61c11",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_34eca46fb333e885a3acb7ab5d815f0ceefa184aaf42244a2d6675384b8aa114-the-writer-of-the-indian-national-movement-the-long-term",
+        "microTopicId": "gs/misc/books-and-authors",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The writer of the ‘Indian National Movement : The long-term Dynamics’ is :",
+        "options": [
+          "Satish Chandra",
+          "Bipin Chandra",
+          "Tarachand",
+          "Sumit Sarkar"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-0908ac9d1a2a3309",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_0543267fb636d5c2e4d4042a3fc2df5d36d6684808a60dbce04892f400af159d-who-among-the-following-famous-reformers-wrote-the-books",
+        "microTopicId": "gs/misc/books-and-authors",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Who among the following famous reformers wrote the books 'Gyan Yoga, Karma Yoga and Raj Yoga'?",
+        "options": [
+          "Swami Vivekanand",
+          "Ranade",
+          "Raja Ram Mohan Roy",
+          "Ramakrishna Paramhans"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-ff2e8cc6fc028bea",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_0ba5d9a3b8f4bec86468132dec322d5256d6ec16dde036c3ac6d9c9c52b0b642-in-the-recent-grading-of-players-by-bcci-ajinkya-rahane-was",
+        "microTopicId": "gs/misc/sports",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "In the recent grading of players by BCCI, Ajinkya Rahane was in the:",
+        "options": [
+          "Grade A",
+          "Grade B",
+          "Grade C",
+          "Grade D"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-3acce5ac9302f8ac",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_bdf0f1973c2b42fdd6a340e7fff509539266f118a65f7a944266e4bd4fc5ec9e-who-scored-the-first-century-in-the-icc-mens-t-20-world-cup",
+        "microTopicId": "gs/misc/sports",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Who scored the first century in the ICC Men's T-20 World Cup, 2016?",
+        "options": [
+          "Chris Gayle (West Indies)",
+          "Joe Root (England)",
+          "T. Iqbal (Bangladesh)",
+          "T. Dilshan (Sri Lanka)"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-f44e46a537fe945d",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_d4b56b765eb0551bb7469b81ef80e27ee829e1f63b2183d6bfe291e08b77a2bb-the-descending-order-of-the-countries-which-won-the-most",
+        "microTopicId": "gs/misc/sports",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The descending order of the countries which won the most number of medals in the 12th South Asian Games is–",
+        "options": [
+          "India, Sri Lanka, Bangladesh, Pakistan",
+          "India, Pakistan, Sri Lanka, Afghanistan",
+          "India, Sri Lanka, Pakistan, Afghanistan",
+          "India, Pakistan, Sri Lanka, Bangladesh"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-e6429cf7988f50af",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_7ba4c169279bea637c673dd9c6d9de259922bdbf388fd6dbfb329384e48d69cb-abhinav-bindra-won-the-gold-medal-at-the-8th-asian-airgun",
+        "microTopicId": "gs/misc/sports",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Abhinav Bindra won the gold medal at the 8th Asian Airgun Championship in:",
+        "options": [
+          "New Delhi",
+          "Doha",
+          "Beijing",
+          "Moscow"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-a9c51d6d7fbb5f67",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_2e4b8c7866514e67e1e74443e27d44e0953da4f4e0bcd234a1d57cb7c256ebf4-which-of-the-following-countries-has-the-highest-per",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following countries has the highest per hectare production (2014) of cotton in the world?",
+        "options": [
+          "Israel",
+          "Mexico",
+          "Pakistan",
+          "Australia"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-54ee8d2a9bbcaf8b",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_6f88afdfb672f7cc344e4c8aae06841a31d615fbc7dfc78ca880b9721eef2277-which-of-the-following-is-the-largest-vegetable-producing",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which of the following is the largest vegetable producing country in the world?",
+        "options": [
+          "China",
+          "U.S.A.",
+          "India",
+          "Brazil"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-5f0e030723138e9d",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_b3ddbf8cb8e60b33206c1a9063d273c10ee66e3be70e6b15cf7018978100c964-indian-institute-of-vegetable-research-is-located-at",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Indian Institute of Vegetable Research is located at –",
+        "options": [
+          "Varanasi",
+          "Lucknow",
+          "Mysore",
+          "Bengaluru"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-bb552daeb9ca805d",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_69a1f99ef65ea100c89aaf7937fe995d2af356ceca937a0c57551b6a14118b38-which-one-of-the-following-is-largest-e-commerce-company-of",
+        "microTopicId": "gs/economics/industry",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following is largest e-commerce company of India?",
+        "options": [
+          "Flipkart",
+          "Zbang",
+          "M-junction",
+          "Airtel India"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-dea803d759a00c5d",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_a803c867249951d2901353d51b915dbe22d8f60b9616c8102dc5308f0ae24bc3-in-the-year-2013-14-largest-source-of-tax-revenue-of-the",
+        "microTopicId": "gs/economics/taxes-and-gst",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "In the year 2013-14, largest source of tax revenue of the Union Government was :",
+        "options": [
+          "Central excise duty",
+          "Customs duty",
+          "Corporation Tax",
+          "Income Tax"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-2804ed1d154fe509",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_49956007521e22a2ec95ffb8dafd874a1e88680cce89e50e01bcc7e16347be4e-which-of-the-following-organization-calls-india-s-economic",
+        "microTopicId": "gs/economics/poverty-and-employment",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following organization calls India’s economic growth as ‘Jobless’, ‘Rootless’, ‘Ruthless’, ‘Voiceless’ and ‘Futureless’?",
+        "options": [
+          "IMF",
+          "World Bank",
+          "UNDP",
+          "WTO"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-bc03eedbbcdaf706",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_cedec1103474264dcccd3303763be0859c8dd11dc3753feb742a172cadaac3d8-assertion-a-bihar-is-a-backward-state-of-the-country-reason",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Assertion (A) : Bihar is a backward State of the country. Reason (R) : It is characterized by regional disparities in the level of development. Select the correct answer from the codes given below: Codes :",
+        "options": [
+          "Both (A) and (R) are correct and (R) is the correct explanation of (A)",
+          "Both (A) and (R) are correct, but (R) is not the correct explanation of (A).",
+          "(A) is true, but (R) is false.",
+          "(A) is false, but (R) is true."
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-15e30ec8f292839f",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_e92b2811fb5eaa28b105d2677e35f57d219b8350772aa93d33320763576842c5-the-foreign-account-tax-compliance-act-fatca-has-been",
+        "microTopicId": "gs/economics/foreign-investment",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The Foreign Account Tax Compliance Act (FATCA) has been operationalized between India and the United States from :",
+        "options": [
+          "1 October, 2015",
+          "2 October, 2015",
+          "30 September, 2015",
+          "30 October, 2015"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-566697c4239c1b12",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_8fedb446c4516f462791f6f9bbf6e95478572f53283de0cadbf4039cbb0e504b-which-one-of-the-following-is-different-from-the-rest",
+        "microTopicId": "gs/international-relations/neighbourhood-and-regional-groupings",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one of the following is different from the rest?",
+        "options": [
+          "UNICEF",
+          "I.M.F.",
+          "W.H.O.",
+          "SAARC"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-a6d457e4b4c2300c",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_aeee469980f9611197e81981a04d17dd668fb2e4cb1fe47bbbc847881925d6e2-according-to-the-census-2011-which-of-the-following-states",
+        "microTopicId": "gs/economics/poverty-and-employment",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "According to the Census 2011, which of the following States had the lowest infant mortality rate?",
+        "options": [
+          "Tamil Nadu",
+          "Punjab",
+          "Kerala",
+          "Karnataka"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-6653cb1c895cab80",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_19e9a66c4a8a8d8a2e5341eac8c6332463fbee23f81d54c7eedb244938c96d7d-consider-the-following-in-relation-to-causes-of",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Consider the following in relation to causes of urbanization?\n1. High rate of migration from rural to urban areas.\n2. Increasing number of educational institutions in cities. 3 . High standard of living in rural areas. Which of the above are correct?",
+        "options": [
+          "1 and 2",
+          "2 and 3",
+          "1 and 3",
+          "1 , 2 and 3"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-14a247688e91d116",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_42de57bdd445a377cb317f696a7615d89dcafc35ed7c3860f1afdc8f5c35b279-according-to-2011-census-which-state-has-the-highest",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "According to 2011 Census, which State has the highest proportion of rural population?",
+        "options": [
+          "Bihar",
+          "Kerala",
+          "Madhya Pradesh",
+          "Himachal Pradesh"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-66dca907e6f45d60",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_5921c78d06eaee0c86da97c3455ab145d632f50aadb9ee6086d3474123f588ee-as-per-census-2011-the-number-of-daslakhi-million-cities-in",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "As per Census 2011, the number of 'Daslakhi (Million) cities' in Uttar Pradesh is :",
+        "options": [
+          "5",
+          "7",
+          "10",
+          "11"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-9a2f511ccbdac100",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_8dd2e49a6ef284d294e974af76488e392bdef3ce3df70bc624af35561da8dc24-the-revenue-from-which-water-and-sewage-will-be-financed-in",
+        "microTopicId": "gs/governance/welfare-schemes",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "The revenue from which water and sewage will be financed in the Smart Cities Mission, that is :",
+        "options": [
+          "Entertainment tax",
+          "Octrai and Entry tax",
+          "Education tax",
+          "Property tax"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-29872001be664364",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_04e39cf5e87f69491a145dd290f458f603fea9ab9ff71ab0edd15e728faf77be-which-of-the-following-countries-is-the-largest-emitter-of",
+        "microTopicId": "gs/environment/climate-change",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following countries is the largest emitter of carbon?",
+        "options": [
+          "USA",
+          "China",
+          "India",
+          "European Union"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-82bc5f34016c8ab7",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_0b6cfdb0f7bad28028e4337555d1335e6aa30d9aa16bb34cdbe3a980675f08d1-in-which-state-periyar-wildlife-sanctuary-is-located",
+        "microTopicId": "gs/environment/protected-areas",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "In which state Periyar Wildlife Sanctuary is located",
+        "options": [
+          "Kerala",
+          "Tamil Nadu",
+          "Karnatak",
+          "Telangana"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-7beafb9017d25e20",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_e3ee7b4bf77145160b641260f5aee45d17cd0fdf967677c1c548900093b80074-match-list-i-with-list-ii-and-select-the-correct-answer",
+        "microTopicId": "gs/environment/protected-areas",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Match List-I with List-II and select the correct answer from codes given below the lists: | List-I (Wild Life Sanctuary) | List-II (State) | | :--- | :--- | | A. Namdapha |\n1. Karnataka | | B. Bandipur |\n2. Arunachal Pradesh | | C. Periyar |\n3. Manipur | | D. Lamjao |\n4. Kerala |",
+        "options": [
+          "A-2, B-1, C-4, D-3",
+          "A-4, B-3, C-2, D-1",
+          "A-4, B-2, C-1, D-3",
+          "A-2, B-4, C-3, D-1"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-1480d21c6d070ed1",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_754d1742cc9b06ccc1c081121a59ffdc853c9686147ca461d4c9d925985feeac-the-father-of-the-green-revolution-in-the-world-is",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "The 'Father of the Green Revolution' in the world is",
+        "options": [
+          "Norman E. Borlaug",
+          "M. S. Swaminathan",
+          "G. S. Khush",
+          "B. P. Pal"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-9b9070b08ccad33a",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_cb12b4fe2ed82975039aacc7516ce6d491523c5fb4385d9cd6ad287a80c9d33b-pitambari-is-a-variety-of",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "'Pitambari' is a variety of",
+        "options": [
+          "Paddy",
+          "Gram",
+          "Mustard",
+          "Wheat"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-250b553710b4843e",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_c61820f1ed885476a1548cfa11b90976598d79ba62478e02eacd58026995fc44-which-of-the-following-crops-is-grown-throughout-the-year",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following crops is grown throughout the year?",
+        "options": [
+          "Black gram",
+          "Wheat",
+          "Mustard",
+          "Maize"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-4dbce88b2d597e48",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_664433d52fc0404ee8fccf2a9df02a1a000d7b96d6f21f60a11c66d8555d4451-which-of-the-following-countries-produces-maximum",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which of the following countries produces maximum vegetables in the world?",
+        "options": [
+          "China",
+          "U.S.A.",
+          "India",
+          "Brazil"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-8fd2105601cd07a2",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_7cf03c383aa7d843c4615662347b1119cd295566902319e273f6a3425b562970-kanchan-is-an-improved-variety-of",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "'Kanchan' is an improved variety of",
+        "options": [
+          "Grape",
+          "Indian gooseberry",
+          "Guava",
+          "Mango"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-dfb791df38fe32b3",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_1b1e72862626ab04cc3c6c9ac68de6a480f9824250a7ef59d7dc02b8efafa2f0-the-national-centre-of-organic-farming-ncof-is-situated-at",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "The National Centre of Organic Farming (NCOF) is situated at",
+        "options": [
+          "Hyderabad",
+          "Chennai",
+          "New Delhi",
+          "Ghaziabad"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-69f3e606ed3e7871",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_e164e51b0220fdef9a2d41869b0826b38ca63bdbc018360973699601a1edf68d-a-supernova-is",
+        "microTopicId": "gs/geography/universe-and-solar-system",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "A 'Supernova' is –",
+        "options": [
+          "An asteroid",
+          "A black hole",
+          "A comet",
+          "A dying star"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-95857b1d90f522bf",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_1c62da9111cc2d82ea59caaf722440033c6f8473e201fedac182266403bdce05-which-one-of-the-following-is-known-as-morning-star",
+        "microTopicId": "gs/geography/universe-and-solar-system",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which one of the following is known as 'Morning Star'?",
+        "options": [
+          "Mercury",
+          "Venus",
+          "Mars",
+          "Saturn"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-e7090dffe488f54a",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_8dacd18b221c4d953124a78dc858aa19d72efdd6ac025003618155a3d4d965b6-the-intensity-of-earthquakes-is-measured",
+        "microTopicId": "gs/geography/rocks-and-geomorphology",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "The intensity of earthquakes is measured",
+        "options": [
+          "On the Richter scale",
+          "On the Kelvin scale",
+          "In decibel",
+          "In Pascal"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-3297b42f2fb727d9",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_40e335ca2fc4b6b66514f5416f21f38acc33b549b2de1c3a1f1c8b6dc7f477d8-match-list-i-with-list-ii-and-select-the-correct-answer",
+        "microTopicId": "gs/geography/places-in-the-world",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Match List-I with List-II and select the correct answer using the code given below the Lists: | List-I (Country) | List-II (Capital) | | :--- | :--- | | A. Palestine |\n1. Nicosia | | B. Kosovo |\n2. Taipei | | C. Turkish Cyprus |\n3. Ramallah | | D. Taiwan |\n4. Pristina |",
+        "options": [
+          "A-2, B-3, C-1, D-4",
+          "A-3, B-4, C-1, D-2",
+          "A-1, B-2, C-4, D-3",
+          "A-4, B-1, C-3, D-2"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-57a7ba8e3ae7835c",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_abb9f3095683bd2a2e6222dd25f1b42fcd6a80bdcc777614860945f2701d7ed3-which-of-the-following-rivers-crosses-the-equator-twice",
+        "microTopicId": "gs/geography/rivers-and-drainage",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which of the following rivers crosses the Equator twice?",
+        "options": [
+          "Zaire",
+          "Niger",
+          "Nil",
+          "Amazon"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-1fede0743da1add6",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_714c4a306fe39097b41a2fe02c1fcd189a4f786ac4e1521935cf91ac6024a66b-match-list-i-with-list-ii-and-select-the-correct-answer",
+        "microTopicId": "gs/geography/places-in-the-world",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Match List-I with List-II and select the correct answer using the codes given below the lists: | List-I (City) | List-II (River) | |---|---| | A. London |\n1. Rhine | | B. Antwerp |\n2. Scheldt | | C. Rotterdam |\n3. Thames | | D. Hamburg |\n4. Elbe |",
+        "options": [
+          "A-3, B-2, C-4, D-1",
+          "A-3, B-4, C-2, D-1",
+          "A-3, B-1, C-2, D-4",
+          "A-3, B-2, C-1, D-4"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-425fad0b3b58f4b3",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_3ef27adcb7c77d0c690c90512daf0b38199def901e7987765257d9d453dae6a2-chisapani-gorge-is-located-in",
+        "microTopicId": "gs/geography/places-in-the-world",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Chisapani Gorge is located in –",
+        "options": [
+          "India",
+          "Nepal",
+          "Bangladesh",
+          "Pakistan"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-1dd54099f28f66eb",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_3cfe34006e0ec72a17d98ef77d90b88374df406ffcbc91d13090baf1dfe693a6-which-of-the-following-is-not-correctly-matched-cultivation",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following is not correctly matched ? | Cultivation | Nomenclature | | :--- | :--- | | Flower's Cultivation | Floriculture | | Crops Cultivation | Agronomy | | Vegetables Cultivation | Horticulture | | Fruits Cultivation | Pomology |",
+        "options": [
+          "Flower's Cultivation",
+          "Crops Cultivation",
+          "Vegetables Cultivation",
+          "Fruits Cultivation"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-3f3f4604f69b8e8b",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_4a546399448bf4d89eb5be033578b5c3dbd8e276cd6ad2a30022ee562bb46a3e-which-of-the-following-is-the-busiest-port-of-japan",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which of the following is the busiest port of Japan?",
+        "options": [
+          "Yokohama",
+          "Hiroshima",
+          "Hitachi",
+          "Kagoshima"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-1bb3c8cc8bbe6701",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_763388fdfd20c279d0ddbea628bf24bc92dfb78c865577f1f42fad53d8c98d9f-dharmachakrapravartana-was-performed-at",
+        "microTopicId": "gs/ancient-history/buddhist-places-and-councils",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "‘Dharmachakrapravartana’ was performed at –",
+        "options": [
+          "Sanchi",
+          "Sravasti",
+          "Sarnath",
+          "Vaishali"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-2a05bf8c0ff1c5a8",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_fef7f634481c3a2de06cbb7167fcde1bd5f935d750b02a692303e3421f778f7d-who-among-the-following-gupta-rulers-defeated-hunas",
+        "microTopicId": "gs/ancient-history/guptas",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Who among the following Gupta rulers defeated Hunas?",
+        "options": [
+          "Samudragupta",
+          "Chandragupta- II",
+          "Kumaragupta",
+          "Skandagupta"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-278574b2ddb93ac8",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_c84e887db67ca752f2b3ea4c598ac7d9ec1e1d200e5ef51c1837f84ed0173055-zero-was-invented-by",
+        "microTopicId": "gs/ancient-history/science-in-ancient-india",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Zero was invented by –",
+        "options": [
+          "Romans",
+          "Chinese",
+          "Indians",
+          "Sumerians"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-c6f9582dd2327747",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_392ae535279d56452f7d285a3f10d0994815df58c53ed42d1200340edfe9a14a-which-of-the-following-was-known-as-nagar-mahoday-shri",
+        "microTopicId": "gs/medieval-history/rajputs-and-regional-kingdoms",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following was known as ‘Nagar Mahoday Shri’?",
+        "options": [
+          "Mahoba",
+          "Kampilya",
+          "Mathura",
+          "Kannauj"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-e25635fa86cef689",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_090f5179f58e2260abf728ebe73fb94870798b0c502115eb0dc4e8e5a414f55e-the-first-muslim-invaders-of-india-were",
+        "microTopicId": "gs/medieval-history/delhi-sultanate",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The first Muslim invaders of India were –",
+        "options": [
+          "The Ghaznavids",
+          "The Ghurids",
+          "The Arabs",
+          "None of the above"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-b339c14ca999c3bd",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_fbac43ab3cf47eec03acf9e76c22bb148bc1f8216276aa1f53245bfe2ea79edb-servants-of-india-society-was-founded-by",
+        "microTopicId": "gs/modern-history/social-and-religious-reform",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "‘Servants of India Society’ was founded by –",
+        "options": [
+          "Ishwar Chandra Vidyasagar",
+          "Gopal Krishna Gokhale",
+          "Dadabhai Naoroji",
+          "Lala Lajpat Rai"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-1091893a4dbb9b64",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_63405412d70c3ecdcbd232682b931d3c4655e4ce719d5817dd7b87f0b0b6b462-who-among-the-following-presided-over-the-first-annual",
+        "microTopicId": "gs/modern-history/moderates-and-early-congress",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Who among the following presided over the first annual meeting of the Indian National Congress?",
+        "options": [
+          "A.O. Hume",
+          "Dadabhai Naoroji",
+          "S.N. Banerjee",
+          "W.C. Bonnerjee"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-403a058af37b3ac2",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_ba63bb075701aa9d675233d9b1ee92104b6fdf68f06e70db6ec4440d72922226-where-did-gandhiji-adopt-seva-dharma",
+        "microTopicId": "gs/modern-history/gandhi-s-early-satyagrahas-and-non-cooperation",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Where did Gandhiji adopt ‘Seva Dharma’?",
+        "options": [
+          "Mumbai",
+          "Shantiniketan",
+          "South Africa",
+          "Pune"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-9862a7ccb62e658a",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_3101528847546c3460d505b8453801d6d69f7b03ec8b3d44228552bc0005ebe9-which-one-of-the-following-jails-was-named-as-mandir-by",
+        "microTopicId": "gs/modern-history/gandhi-s-early-satyagrahas-and-non-cooperation",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which one of the following Jails was named as ‘Mandir’ by Gandhiji?",
+        "options": [
+          "Naini",
+          "Yerawada",
+          "Cellular (Port Blair)",
+          "Aghakhan Palace"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-750d6fca242b4812",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_5d1137e3931d1842165f246362ae9ffab1b685607cb73f94a81677e3694553f1-who-had-advised-gandhiji-to-be-as-an-observer-and-student",
+        "microTopicId": "gs/modern-history/gandhi-s-early-satyagrahas-and-non-cooperation",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Who had advised Gandhiji to be as an observer and student in the country for one year before entering in Indian Politics?",
+        "options": [
+          "Annie Besant",
+          "Bal Gangadhar Tilak",
+          "Gopal Krishna Gokhale",
+          "Rabindranath Tagore"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-a50e2bf3bd1fb4a0",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_6bfd86f799a92ee81cc7931c9f7049657b8aa660287b523304b11e79dc8c2e3b-for-whom-among-the-following-was-ahmedabad-satyagraha",
+        "microTopicId": "gs/modern-history/gandhi-s-early-satyagrahas-and-non-cooperation",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "For whom among the following was Ahmedabad Satyagraha launched?",
+        "options": [
+          "Farmers",
+          "Cotton Mill Workers",
+          "Jewellery artisans",
+          "Press Freedom"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-b1c0141eb9846fda",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_ed0e0d84664ce8003cf4dc27e095987cea894791896648d0dd59b09cdfa57abb-what-does-gandhian-innovation-mean",
+        "microTopicId": "gs/modern-history/gandhi-s-early-satyagrahas-and-non-cooperation",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "What does ‘Gandhian Innovation’ mean?",
+        "options": [
+          "To produce more",
+          "To produce in domestic economy",
+          "To produce for consumption",
+          "To produce more from less input for more people"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-707d309642b3b3d1",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_a58ae6f4cb85b1e0a10fa53d94773cba895ebfbe874bfd8af08fc382e5128254-with-which-place-and-cultivation-tinkathia-kanoon-is-related",
+        "microTopicId": "gs/modern-history/gandhi-s-early-satyagrahas-and-non-cooperation",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "With which place and cultivation ‘Tinkathia’ Kanoon is related?",
+        "options": [
+          "Gorakhpur - Opium",
+          "Begusarai - Paddy",
+          "Champaran - Indigo (Neel)",
+          "Burdwan - Paddy"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-f9faa12447f7c582",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_23389c15c74b2a1a253ecc490d68ee71b0f3e37c132b15e339e6ecf8522fc569-which-of-the-following-round-table-conferences-was-attended",
+        "microTopicId": "gs/modern-history/simon-commission-to-civil-disobedience",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following Round Table Conferences was attended by Gandhiji?",
+        "options": [
+          "Only First",
+          "Only Second",
+          "Only Third",
+          "First and Third both"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-f8897d0b62bef98d",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_ea3207e788acca18c639defb8a248de4e96f5a8b42642e0d0ffdb1f283a8e13f-where-did-the-congress-launch-the-quit-india-movement-on",
+        "microTopicId": "gs/modern-history/quit-india-and-independence",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Where did the Congress launch the Quit India Movement on August 8, 1942?",
+        "options": [
+          "Bombay",
+          "Madras",
+          "Calcutta",
+          "Poona"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-e5e34d7f9c9d19fe",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_1d0961dbdf256b9842031cfbb3384e01c891312c2cd6aecad594f3a6440c3809-do-or-die-call-was-given-by-gandhiji-during",
+        "microTopicId": "gs/modern-history/quit-india-and-independence",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "‘Do or Die’ call was given by Gandhiji during",
+        "options": [
+          "Quit India Movement",
+          "Civil Disobedience Movement",
+          "Non-Cooperation Movement",
+          "Khilafat Movement"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-1ac0a647d884f9d5",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_6290351f574235db4e440c1e2b7dcafe227bd98f5b8e818c002a1768fde63c68-who-among-the-following-established-rani-laxmibai-regiment",
+        "microTopicId": "gs/modern-history/quit-india-and-independence",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Who among the following established Rani Laxmibai Regiment?",
+        "options": [
+          "Ras Bihari Bose",
+          "Vallabhbhai Patel",
+          "Lakshmi Swaminathan",
+          "Subhash Chandra Bose"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-d7cd25dab9b58c1b",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_99c1060862065d597042bbb7b44e0d7c711654b562170f0dbf2b704b715d4860-which-of-the-following-was-not-a-member-of-cabinet-mission",
+        "microTopicId": "gs/modern-history/constitutional-development",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which of the following was not a member of Cabinet Mission?",
+        "options": [
+          "William Wood",
+          "Pethick-Lawrence",
+          "Sir Stafford Cripps",
+          "A. V. Alexander"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-4b8ddc9346e9a374",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_baf463455dd02910267f5cb31a1c353436735bde612302d26c3bf7037b478d1e-arrange-the-following-in-chronological-order-and-select-the",
+        "microTopicId": "gs/modern-history/simon-commission-to-civil-disobedience",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Arrange the following in chronological order and select the correct answer from the code given below:\n1. Dandi March\n2. Simon Commission\n3. Poona Pact\n4. Gandhi-Irwin Pact",
+        "options": [
+          "2, 1, 3, 4",
+          "4, 3, 1, 2",
+          "2, 1, 4, 3",
+          "4, 3, 2, 1"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-51a41cf7979ffcfb",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_256be041258f999718a5c36c405bfc0bf47adf01834e9d431987f82c56e1e093-why-is-the-government-of-india-act-1935-important",
+        "microTopicId": "gs/governance/acts-and-policies",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Why is the Government of India Act, 1935 important?",
+        "options": [
+          "It is the main source of the Constitution of India",
+          "It gave Independence to India",
+          "It envisages partition of India",
+          "It abolished the Native States"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-9666dc7d13008e64",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_99da214f3b6bb6adab57b20982caee24350d1e0cdae60bab7acf0c6b4c73959a-who-among-the-following-persons-was-not-a-member-of-the",
+        "microTopicId": "gs/polity/making-of-the-constitution-and-preamble",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Who among the following persons was not a member of the Cabinet Mission?",
+        "options": [
+          "William Wood",
+          "Pethick-Lawrence",
+          "Stafford Cripps",
+          "A.B. Alexander"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-398bcbf1dae45a51",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_4c5c6d344528b1c4ccd9a10e76e37d28f2595ecebc72c4a0ff79196472eadce0-the-framers-of-the-constitution-of-india-borrowed-the",
+        "microTopicId": "gs/polity/making-of-the-constitution-and-preamble",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The framers of the Constitution of India borrowed the concept of the Concurrent List described in the Seventh Schedule from the Constitution of –",
+        "options": [
+          "Canada",
+          "Australia",
+          "Italy",
+          "South Africa"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-b54bf7d7e9a0294b",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_b4eb440b48d9fd7068d9427587e3e0f42c221ccba10c91bdde8ce0043359959e-match-list-i-with-list-ii-and-select-the-correct-answer",
+        "microTopicId": "gs/polity/parts-and-schedules",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Match List-I with List-II and select the correct answer from the code given below: | List-I | List-II | |---|---| | (A) Formation of new states |\n1. Part-2 of the Constitution of India | | (B) Citizenship |\n2. Art. 3 of the Constitution of India | | (C) Fundamental Rights |\n3. Art. 323-A of the Constitution of India | | (D) Setting of Administrative Tribunals |\n4. Part-3 of the Constitution of India |",
+        "options": [
+          "A-2, B-1, C-4, D-3",
+          "A-1, B-2, C-3, D-4",
+          "A-3, B-4, C-1, D-2",
+          "A-4, B-2, C-2, D-3"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-aca8aa77897b97c8",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_f1d2dfad4a6ee0c77cf5a8795e6053cbaecdc39a3862f83a6c340e0537246f77-match-list-i-with-list-ii-and-select-the-correct-answer",
+        "microTopicId": "gs/polity/constitutional-bodies",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Match List-I with List-II and select the correct answer using the code given below the Lists: | List-I | List-II | |---|---| | A. Article 323-A |\n1. Election | | B. Article 324 |\n2. Administration Tribunals | | C. Article 330 |\n3. Functions of Public Service Commissions | | D. Article 320 |\n4. Reservation of seats for SC and ST in Lok Sabha |",
+        "options": [
+          "A-1, B-2, C-3, D-4",
+          "A-4, B-3, C-2, D-1",
+          "A-2, B-1, C-4, D-3",
+          "A-3, B-4, C-1, D-2"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-c50aba9d981f7af3",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_9f3dcf6c06ab98d220e66993eceb0c019bfcab658c8b9d41133e8ce155f12a5e-which-one-of-the-following-is-not-the-philosophy-of-the",
+        "microTopicId": "gs/polity/dpsp",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one of the following is not the Philosophy of the Constitution of India?",
+        "options": [
+          "Welfare State",
+          "Socialist State",
+          "Political Equality",
+          "Communist State"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-3e45f166a153d83d",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_ce7e748bfb955526f75d6fcc5d37ef8b344122f5db7d60ac6d4661a3c7e2d4f4-which-one-of-the-following-is-regarded-as-the-protector-of",
+        "microTopicId": "gs/polity/supreme-court-and-high-courts",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following is regarded as the protector of fundamental rights of citizens and Guardian of the Constitution of India?",
+        "options": [
+          "The Parliament",
+          "The Attorney General",
+          "The Supreme Court",
+          "The President"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-2f61f2d6df9ab47f",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_51e2738c4e8f76fb487815d247c3c2f67d8ca31df2caa914e98fbccfed2d82f0-the-least-number-of-members-who-can-table-the-no-confidence",
+        "microTopicId": "gs/polity/parliamentary-procedure",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "The least number of members who can table the No Confidence Motion against the Council of Ministers in Lok Sabha is –",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-7cb3322063acedd7",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_191f5c57be5dcb122d66032d1643b2a68017c64672f251a8b6da8571290f65fe-under-which-article-of-the-indian-constitution-is-the",
+        "microTopicId": "gs/polity/comptroller-and-auditor-general",
+        "tag_method": "rule",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Under which Article of the Indian Constitution is the Comptroller and Auditor General of India appointed?",
+        "options": [
+          "Article 146",
+          "Article 147",
+          "Article 148",
+          "Article 149"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-9cbc0194cfe8017f",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_919cd744250a10795d9168626f19281188d0183a018d9d3b944d4d396190acb7-which-one-of-the-following-articles-of-the-indian",
+        "microTopicId": "gs/polity/emergency",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one of the following Articles of the Indian Constitution has not so far been used?",
+        "options": [
+          "Article 60",
+          "Article 352",
+          "Article 356",
+          "Article 360"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-0b7c94b2f66c658f",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_e7ca5054ad88439376254835ec640eab14df81801c6329c96d5b4669097ec873-which-one-of-the-following-amendments-of-the-constitution",
+        "microTopicId": "gs/polity/amendments",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which one of the following, Amendments of the Constitution of India Converts the Union Territory of Delhi into the National Capital Region of Delhi?",
+        "options": [
+          "69th Amendment",
+          "70th Amendment",
+          "73rd Amendment",
+          "74th Amendment"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-0c12ae02075693e4",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_5b841911cc046e27b37ee743d20d53dc2be3ce05c8a32147bc13c5978cd4f4c4-which-of-the-following-amendments-to-the-indian",
+        "microTopicId": "gs/polity/panchayati-raj",
+        "tag_method": "rule",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following amendments to the Indian Constitution, provides Constitutional status to ‘Panchayati Raj System’?",
+        "options": [
+          "71 st Amendment",
+          "72 nd Amendment",
+          "73 rd Amendment",
+          "75 th Amendment"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-65c54448e4501d1f",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_aeadcbf387066bb37ad05567211ed60bdb6b6e78c89ff4a4e74dd2d7b9350b70-the-subject-of-panchayati-raj-is-in",
+        "microTopicId": "gs/polity/centre-state-relations",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The subject of Panchayati Raj is in –",
+        "options": [
+          "Concurrent List",
+          "Union List",
+          "State List",
+          "Residual List"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-b059ec4c05ece30f",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_2d968e26e96adef02f8f2ac2013b5230cf6c213e00f46109a247b82d8f16ef54-gram-sabha-means",
+        "microTopicId": "gs/polity/local-government",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "‘Gram Sabha’ means –",
+        "options": [
+          "Persons of the territorial area of a Panchayat",
+          "Persons Specified by the notification of the District Authority",
+          "Persons registered in electoral rolls related to a Panchayat area at the village level",
+          "Members of Panchayats"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-cc911c460b068eea",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_bf29c84eca6c8aaf213fcb932e808e289b0e5f9d1f5529d57896246119c25336-which-of-the-following-parts-of-the-constitution-is-related",
+        "microTopicId": "gs/polity/urban-local-bodies",
+        "tag_method": "rule",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following parts of the Constitution is related to Municipalities?",
+        "options": [
+          "Part VI",
+          "Part VII",
+          "Part VIII",
+          "Part IX A"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-df202347f237fd72",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_b2247b43e0ec69c5174065c01744928905786df3db9ce0b362a3c9e9ac5eff7e-who-among-the-following-is-the-competent-authority-to",
+        "microTopicId": "gs/polity/urban-local-bodies",
+        "tag_method": "rule",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Who among the following is the competent authority to notify the territorial region of a municipality in State?",
+        "options": [
+          "President of India",
+          "Governor of the State concerned",
+          "Chief Minister of the State concerned",
+          "State Legislature"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-53aa468180fc34cc",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_2cd2967947e49d2743822aa8ff132b8314edb780455c1076a507b0244d4cb156-which-one-of-the-following-pair-is-not-correctly-matched",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one of the following pair is not correctly matched?",
+        "options": [
+          "Odometer : Measuring instrument for distance covered by motor wheels",
+          "Ondometer : Measuring instrument for frequency of electromagnetic waves",
+          "Audiometer : Device for measuring sound intensity",
+          "Ammeter : Measuring instrument for electric power"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-04d480c275864262",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_9f696efcbf280c81f22de8304ca4ccb7dcb3083573203a8ad9eb253d551b13e4-two-balls-a-and-b-are-of-10-kg-and-1-kg-respectively-they",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Two balls A and B are of 10 kg. and 1 kg. respectively. They are dropped simultaneously from a height of 20 m. Which of the following is correct?",
+        "options": [
+          "A will reach the ground first",
+          "B will reach the ground first",
+          "Both A and B will reach the ground at the same time",
+          "None of the above"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-9026ebd293054dbb",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_bb05edbe023817b032ec0044f817979ef9b9a2319abb29e0a7cd90cdd085ff69-the-terminal-colour-bands-of-the-rainbow-are",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "The terminal colour bands of the rainbow are :",
+        "options": [
+          "Blue and Orange",
+          "Green and Red",
+          "Yellow and Green",
+          "Violet and Red"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-e03088efa3a2e5e2",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_a9ee30743e307252c8d5a6cb570fa4f1b35bc731e0f07485120377dd4e5c5990-the-radius-of-curvature-of-the-plane-mirror-is",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The radius of curvature of the plane mirror is :",
+        "options": [
+          "Zero",
+          "One",
+          "Infinity",
+          "Between one and infinity"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-f328bafa7f28709f",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_dcd52b0891c777a047dff0b7345b12ed8f5264a42fcec1e48d59a840f21a8f2f-small-drops-of-the-same-size-are-charged-to-v-volts-each-if",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Small drops of the same size are charged to V volts each. If n such drops coalesce to form a single large drop, its potential will be :",
+        "options": [
+          "n²/³ V",
+          "n¹/³ V",
+          "n V",
+          "n⁻¹ V"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-4ddc9620a92abe17",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_22fb269dc11a9f08735e198d8d12acf895062771892169b931b614665730c436-in-which-port-do-you-plug-in-the-cable-of-your-keyboard",
+        "microTopicId": "gs/science-tech/computing-and-it",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "In which port do you plug-in the cable of your keyboard?",
+        "options": [
+          "VGA Port",
+          "Ethernet Port",
+          "USB Port",
+          "Sanpedro Port"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2015-pyqp-c9371336cf51debe",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_2b8bd4cee0a2de427142a65dd4b35cf4e7a0192df82ceaa799c4c4623290d503-the-first-railway-station-in-the-country-to-provide-googles",
+        "microTopicId": "gs/science-tech/communication-tech",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The first railway station in the country to provide Google's free public Wi-Fi service is :",
+        "options": [
+          "New Delhi Railway Station",
+          "Mumbai Central Railway Station",
+          "Howrah Railway Station",
+          "Chennai Railway Station"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2013-pyqp-016addd64439a07e",
+        "year": 2013,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_d6503b28905e6285287dc8c8be004a9a867aaaafaff892d6ab8720fe00e6fc7c-the-twentieth-nuclear-power-station-of-india-is",
+        "microTopicId": "gs/geography/minerals-and-energy-resources",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The twentieth nuclear power station of India is",
+        "options": [
+          "Tarapur",
+          "Rawatbhata",
+          "Kaiga (Karnataka)",
+          "Narora (U.P.)"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2013-pyqp-359f2a4a9c5f87d8",
+        "year": 2013,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_ecf3bc5121868fa3542c6fda65c90b0e32fb32033450ab546e205c375f40e5e9-world-s-largest-reserves-of-mineral-oil-are-in",
+        "microTopicId": "gs/geography/minerals-and-energy-resources",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "World’s largest reserves of mineral oil are in",
+        "options": [
+          "Venezuela",
+          "Iran",
+          "Saudi Arabia",
+          "Iraq"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2013-pyqp-fea5d7b047ea59c8",
+        "year": 2013,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_1bdd930c7f716d9980c8561b22c86d0b8ff6c5d4e155333b8e61ba9c5c119235-which-one-of-the-following-is-correctly-matched",
+        "microTopicId": "gs/modern-history/freedom-movement-personalities",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following is correctly matched?",
+        "options": [
+          "Lajpat Rai : Poverty and Un-British Rule in India",
+          "Dadabhai Naoroji : Unhappy India",
+          "Rafiq Zakaria : The Man Who Divided India",
+          "Subhash Chandra Bose : Guilty Men of India’s Partition"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2013-pyqp-e3307d228c8a8262",
+        "year": 2013,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_b3cf20bb92626c0b6aed6d4221e88deb26635acfe2558892964297aaac7b26ac-the-officers-of-the-parliament-include-1-speaker-lok-sabha",
+        "microTopicId": "gs/polity/parliamentary-procedure",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "The Officers of the Parliament include –\n1. Speaker, Lok Sabha\n2. Deputy Speaker, Lok Sabha\n3. Secretary-General, Lok Sabha\n4. Chairman of the Rajya Sabha\nSelect the correct answer from the codes given below: Code :",
+        "options": [
+          "1 and 2",
+          "1, 2 and 3",
+          "1, 3 and 4",
+          "All the four"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2013-pyqp-c41ef5ed880619ec",
+        "year": 2013,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_c239e0422aef09e1b243a26fb82e1b8c551ecf318e70e590a5634765a0a5b1cc-the-union-public-service-commission-submits-its-annual",
+        "microTopicId": "gs/polity/constitutional-bodies",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The Union Public Service Commission submits its annual report to the –",
+        "options": [
+          "Prime Minister",
+          "President",
+          "Speaker of the Lok Sabha",
+          "Home Minister"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2013-pyqp-4df5bc9b78a1d602",
+        "year": 2013,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_8a63320c6eb3d97d083897414f1f804242d0c04634259d41d66fca62bb5485b2-which-of-the-following-have-been-covered-by-73rd-amendment",
+        "microTopicId": "gs/polity/panchayati-raj",
+        "tag_method": "rule",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following have been covered by 73rd Amendment of the Constitution?\n1. Zila Panchayat\n2. Kshetra Panchayat\n3. Gram Panchayat\n4. Nagar Panchayat\nSelect the correct answer using the code given below: Code :",
+        "options": [
+          "Only 1 and 2",
+          "Only 1, 2 and 3",
+          "Only 2, 3 and 4",
+          "All the four"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2013-pyqp-d20e8c2ee66f8598",
+        "year": 2013,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_149b103bb05efa50b53bc04cb46ecc72961f87747d257b69eeb60c677644e30c-which-one-of-the-following-can-be-used-to-measure",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one of the following can be used to measure temperature above 1500 °C?",
+        "options": [
+          "Clinical thermometer",
+          "Thermoelectric couple thermometer",
+          "Platinum resistance thermometer",
+          "Pyrometer"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2013-pyqp-62a21f5320943389",
+        "year": 2013,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_ad923a6fbeb9974db3a494accbba653aca8d56ae64b7c4f277a2e918ce404842-such-a-device-which-convert-data-into-impulses-and",
+        "microTopicId": "gs/science-tech/computing-and-it",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Such a device which convert data into impulses and transmitted it through terminal to computer or computer to terminal over telephone line, it is–",
+        "options": [
+          "Magnetic disc",
+          "Microcomputer",
+          "C.D. Rom",
+          "Modem"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2013-pyqp-aada91afda416137",
+        "year": 2013,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_db9d136f1290f4c4abbd05143fc9af2aed9b6a286191de903585644bde45756f-which-one-of-the-following-vitamins-is-helpful-in-keeping-a",
+        "microTopicId": "gs/science-tech/diseases",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following vitamins is helpful in keeping a dream in memory for a longer duration?",
+        "options": [
+          "Vitamin A",
+          "Vitamin D",
+          "Vitamin B6",
+          "Vitamin C"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2009-pyqp-78dc3cb9e7906a75",
+        "year": 2009,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q_734190bab760a64f941f4e89b44a67721246bd469a70ccaeff3aea7325d7ee40-the-leader-of-red-shirts-movement-was",
+        "microTopicId": "gs/modern-history/simon-commission-to-civil-disobedience",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The leader of ‘Red Shirts’ Movement was –",
+        "options": [
+          "Maulana Azad",
+          "Khan Abdul Ghaffar Khan",
+          "Mohammad Ali Jinnah",
+          "Iqbal"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2006-pyqp-6097676c90eecb78",
+        "year": 2006,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-7817-consider-the-following-statements-assertion-a-coastal",
+        "microTopicId": "gs/geography/weather-and-climatology",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Consider the following statements: Assertion (A): Coastal Odisha is most cyclone-prone area of India. Reason (R): There is a large amount of deforestation of Mangroves in Mahanadi delta area. Choose the correct answer in the given codes:",
+        "options": [
+          "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+          "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+          "(A) is false, but (R) is true.",
+          "(A) is true, but (R) is false."
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2013-pyqp-8b8a0e8af16b9103",
+        "year": 2013,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-1698-the-campaign-for-widow-remarriage-in-maharashtra-was-led-by",
+        "microTopicId": "gs/modern-history/social-and-religious-reform",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "The campaign for widow remarriage in Maharashtra was led by: [U.P. Lower Sub. (Pre) 2013]",
+        "options": [
+          "Vishnu Parashuram Pandit",
+          "B.M. Malabari",
+          "Gopal Hari Deshmukh",
+          "Dadabhai Naoroji"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2013-pyqp-a16322ecc8d76468",
+        "year": 2013,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-1906-who-called-bal-gangadhar-tilak-the-father-of-indian-unrest",
+        "microTopicId": "gs/modern-history/freedom-movement-personalities",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Who called Bal Gangadhar Tilak the ‘Father of Indian Unrest’? [U.P. Lower Sub. (Pre) 2013]",
+        "options": [
+          "Lord Curzon",
+          "Vincent Smith",
+          "Valentine Chirol",
+          "Henry Cotton"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2013-pyqp-ce80049208383581",
+        "year": 2013,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-1907-who-among-the-following-threw-a-bomb-in-the-central",
+        "microTopicId": "gs/modern-history/revolutionary-movement",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Who among the following threw a bomb in the Central Legislative Assembly on April 8, 1929, to make the deaf British Government hear?\n1. Bhagat Singh\n2. Sukhdev\n3. Rajguru\n3. Batukeshwar Datta\nSelect the answer from the code given below: [U.P. Lower Sub. (Pre) 2013]",
+        "options": [
+          "1 and 2",
+          "2 and 3",
+          "1 and 3",
+          "1 and 4"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2013-pyqp-a2529070ea9cec94",
+        "year": 2013,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-2250-on-whose-suggestions-were-the-indians-kept-out-of-the-simon",
+        "microTopicId": "gs/modern-history/simon-commission-to-civil-disobedience",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "On whose suggestions were the Indians kept out of the Simon Commission?",
+        "options": [
+          "Lord Reading",
+          "Lord Chelmsford",
+          "Sir John Simon",
+          "Lord Irwin"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2013-pyqp-d64135c3a123b6e7",
+        "year": 2013,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-2713-which-one-of-the-following-pairs-is-not-correctly-matched-u",
+        "microTopicId": "gs/modern-history/education-press-and-administration",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one of the following pairs is not correctly matched? [U.P. Lower Sub. (Pre) 2013]",
+        "options": [
+          "Lord Dalhousie - Annexation of Awadh",
+          "Lord Dufferin - Establishment of Indian National Congress",
+          "Lord William Bentinck - Passing of the Charter Act, 1833",
+          "Lord Lytton - Beginning of first Anglo- Afghan War"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2013-pyqp-dfdc979b24fdaf71",
+        "year": 2013,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-2714-which-one-of-the-following-was-the-last-step-in-the",
+        "microTopicId": "gs/modern-history/freedom-movement-personalities",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one of the following was the last step in the Gandhian strategy of Satyagraha? [U.P. Lower Sub. (Mains) 2013]",
+        "options": [
+          "Boycott",
+          "Picket",
+          "Fast",
+          "Strike"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2013-pyqp-b6890a00d5e76750",
+        "year": 2013,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-2715-which-of-the-following-statements-is-not-true-as-per",
+        "microTopicId": "gs/modern-history/freedom-movement-personalities",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which of the following statements is not true as per Gandhian Principle? [U.P. Lower Sub. (Mains) 2013]",
+        "options": [
+          "The aim of Satyagrahi is to defeat the enemy",
+          "The weapon of Satyagraha is Ahimsa",
+          "Satyagrahi should be firm in his belief",
+          "Satyagrahi should have no ill feeling towards his enemies"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2013-pyqp-232e45058d51b3bc",
+        "year": 2013,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-2716-as-per-mahatma-gandhi-politics-meant-u-p-lower-sub-mains",
+        "microTopicId": "gs/modern-history/freedom-movement-personalities",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "As per Mahatma Gandhi politics meant- [U.P. Lower Sub. (Mains) 2013]",
+        "options": [
+          "Religionless politics",
+          "Activity for public welfare",
+          "Truthless politics",
+          "None of the above"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2013-pyqp-e0d24f1244449cc3",
+        "year": 2013,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-2717-which-of-the-following-is-not-a-feature-of-politics-of-the",
+        "microTopicId": "gs/modern-history/freedom-movement-personalities",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following is not a feature of politics of the Gandhian model? [U.P. Lower Sub. (Mains) 2013]",
+        "options": [
+          "Ethics",
+          "Religion",
+          "Humanity",
+          "Authority"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2013-pyqp-dc6dd9d440e6219f",
+        "year": 2013,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-2718-gandhi-s-boycott-of-british-made-products-was-effective",
+        "microTopicId": "gs/modern-history/british-economic-policy-and-land-revenue",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Gandhi’s boycott of British made products was effective because the British considered India, a major: [U.P. Lower Sub. (Mains) 2013]",
+        "options": [
+          "Shipping centre",
+          "Industrial centre",
+          "Market for manufactured goods",
+          "Source of mineral resources"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2013-pyqp-cc240985af743da6",
+        "year": 2013,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-2719-whose-work-has-influenced-the-gandhian-concept-u-p-lower",
+        "microTopicId": "gs/modern-history/freedom-movement-personalities",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Whose work has influenced the Gandhian concept? [U.P. Lower Sub. (Mains) 2013]",
+        "options": [
+          "Ruskin",
+          "Thoreau",
+          "Tolstoy",
+          "All the above"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2013-pyqp-ca8161930436c8dc",
+        "year": 2013,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-2720-which-of-the-following-statements-is-are-correct-regarding",
+        "microTopicId": "gs/modern-history/freedom-movement-personalities",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following statements is/are correct regarding Gandhi? [U.P. Lower Sub. (Mains) 2013]",
+        "options": [
+          "Fought hard to improve the status of casteless untouchables",
+          "Launched the Non-Cooperation Movement",
+          "Began the Civil Disobedience Movement",
+          "All the above"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2013-pyqp-e6f1efff58623c5c",
+        "year": 2013,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-2721-which-one-of-the-following-statements-is-not-correct-about",
+        "microTopicId": "gs/modern-history/freedom-movement-personalities",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one of the following statements is not correct about Gandhian economy? [U.P. Lower Sub. (Mains) 2013]",
+        "options": [
+          "He laid emphasis on the economy based on non-violence.",
+          "Centralization led to exploitation and inequality; hence centralization is opponent of formation of non-violent society",
+          "He was not in favour of mechanization in India",
+          "He did not favour mechanization in U.S.A."
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2013-pyqp-1cdd24e4a641bbb9",
+        "year": 2013,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-2722-according-to-m-k-gandhi-socio-economic-improvement-of",
+        "microTopicId": "gs/modern-history/freedom-movement-personalities",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "According to M.K. Gandhi socio-economic improvement of untouchables can be brought about: [U.P. Lower Sub. (Mains) 2013]",
+        "options": [
+          "By their temple entry",
+          "By providing grant-in-aid",
+          "By earmarking funds for their socio-economic development",
+          "By establishing cottage industry for them"
+        ]
+      },
+      {
+        "id": "up-lower-subordinate-2013-pyqp-d6a03e790cb0027d",
+        "year": 2013,
+        "exam": "up-lower-subordinate",
+        "paperUrl": "https://pyq-project.in/pyq/q-2723-consider-the-following-statements-u-p-lower-sub-pre-2013-1",
+        "microTopicId": "gs/modern-history/education-press-and-administration",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Consider the following statements: [U.P. Lower Sub. (Pre) 2013]\n1. The Arya Samaj was founded in 1875. 2. ‘Al Hila?’ was published by Maulana Abul Kalam Azad.\n3. Lala Lajpat Rai was not associated with the paper ‘The People’.\n4. The famous Presidency College (former Hindu College) of Calcutta was established by Raja Ram Mohan Roy. Of these statements:",
+        "options": [
+          "Only 1 and 2 are correct.",
+          "Only 2 and 3 are correct.",
+          "Only 1, 2 and 4 are correct.",
+          "Only 1, 2 and 3 are correct."
+        ]
+      }
+    ],
+    "csat": []
+  }
+}

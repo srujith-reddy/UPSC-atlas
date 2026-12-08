@@ -1,0 +1,2744 @@
+{
+  "papers": {
+    "gs": [
+      {
+        "id": "uk-uda-lda-2017-pyqp-7582ee002ea1d14a",
+        "year": 2017,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_6cd1e4b2235e98a84324bd357b52978af1707b1b98314cd300749e2b93a3768e-in-which-place-was-the-first-brics-summit-held-in-june-2009",
+        "microTopicId": "gs/international-relations/economic-groupings-and-treaties",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "In which place was the first BRICS Summit held in June, 2009?",
+        "options": [
+          "India",
+          "Brazil",
+          "Yekaterinburg (Russia)",
+          "China"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2006-pyqp-8d546bd5d305b238",
+        "year": 2006,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_7b5cb328de93d1ba1087d964cd16d0ef133bc334e348a76872ba0db2ea2be067-who-is-the-author-of-the-audacity-of-hope-thoughts-on",
+        "microTopicId": "gs/misc/books-and-authors",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Who is the author of ‘‘The Audacity of Hope’’ : Thoughts On Reclaiming the American Dreams?",
+        "options": [
+          "Al Gore",
+          "Barack Obama",
+          "Hillary Clinton",
+          "Bill Clinton"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2006-pyqp-eff7907e76ff533d",
+        "year": 2006,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_c4c8508ff4c010971140e1c06e978ba2fb23cce738da8fd1ed2e4f7be91013d1-which-of-the-sectors-of-indian-economy-has-the-highest",
+        "microTopicId": "gs/economics/gdp-gnp-and-national-income-accounting",
+        "tag_method": "rule",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the sectors of Indian economy has the highest contribution to GDP (Gross Domestic Product)?",
+        "options": [
+          "Agricultural sector",
+          "Industrial sector",
+          "Services sector",
+          "None of these"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2006-pyqp-255ed3fd8b45dc74",
+        "year": 2006,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_3d0fc81e22cedbfed85d0ddaeceff5bf64ca56778940db2de8b5099231fd2560-budget-allocation-for-mgnrega-in-the-financial-year-2009-10",
+        "microTopicId": "gs/governance/mgnrega-and-rural-employment",
+        "tag_method": "rule",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Budget allocation for MGNREGA in the financial year 2009-10 is :",
+        "options": [
+          "Rs. 3,900 crore",
+          "Rs. 39,000 crore",
+          "Rs. 59,200 crore",
+          "Rs. 89,300 crore"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2006-pyqp-f842c17801f23fd4",
+        "year": 2006,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_943a56d48b8e19de8c9db42813f764e08bc472ea8d84f3e25bb483708e31285b-the-river-yamuna-originates-from",
+        "microTopicId": "gs/geography/rivers-and-drainage",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The river Yamuna originates from –",
+        "options": [
+          "Chaukhamba",
+          "Bandar Poonch",
+          "Nanda Devi",
+          "Neelkanth"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2006-pyqp-1b7a5e4ec6ba1249",
+        "year": 2006,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_3eb62e7073fe61b09ca81b489774ae5b44a61411b2d230b80e58fcd99faec5c0-harike-barrage-the-source-of-water-for-indira-gandhi-canal",
+        "microTopicId": "gs/geography/rivers-and-drainage",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Harike Barrage (the source of water for Indira Gandhi Canal) is at the confluence of the rivers",
+        "options": [
+          "Ravi and Beas",
+          "Jhelum and Chenab",
+          "Chenab and Satluj",
+          "Beas and Satluj"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2006-pyqp-0ab4a8c835af6041",
+        "year": 2006,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_f4cf2f0c1a2e77ffed2c487c70b2b9e081e6b134e6dd61fe82640b8ebe764ce1-which-of-the-following-spice-in-india-is-known-as-black",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which of the following spice in India is known as ‘Black diamond’ -",
+        "options": [
+          "Black pepper",
+          "Cardamom",
+          "Cloves",
+          "Saffron"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2006-pyqp-ec58b72aa329fc5a",
+        "year": 2006,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_68f7014e563b2cd61b52f7133f2ea8bc566d47afe335d1b9c55891b89aa0fb9a-in-which-state-is-the-lunej-petrol-producing-area-located",
+        "microTopicId": "gs/geography/minerals-and-energy-resources",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "In which State is the Lunej petrol producing area located?",
+        "options": [
+          "Assam",
+          "Mumbai–High",
+          "Arunachal Pradesh",
+          "Gujarat"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2006-pyqp-985a9b776b4b3fed",
+        "year": 2006,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_3ba0610fc3115ad0c2f25d7204e9eba045fd1ce26368a4d8b1a2697b03fe1de2-which-one-amongst-the-following-is-the-oldest-refinery-in",
+        "microTopicId": "gs/geography/minerals-and-energy-resources",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which one amongst the following is the oldest refinery in India?",
+        "options": [
+          "Haldia",
+          "Digboi",
+          "Koyali",
+          "Mathura"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2006-pyqp-dc9b2ffb79886158",
+        "year": 2006,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_3109d2acf5a01083484ca13d331b7c411bcca6d74088e944d810c8c1f2b911c9-which-of-the-following-is-known-by-the-name-of-dakshin",
+        "microTopicId": "gs/geography/polar-regions",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following is known by the name of \"Dakshin Gangotri\"?",
+        "options": [
+          "Origin point of Cauvery River",
+          "The place from where Periyar flows towards North.",
+          "First Antarctica Research Station of India",
+          "The Centre of Rocket Launching in Kerala."
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2006-pyqp-281b2a4e449975fb",
+        "year": 2006,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_2cd353b4bb5dfce1278610389fcbead5907f086f307cceeaf3069a1575050828-where-is-great-salt-lake-located",
+        "microTopicId": "gs/geography/places-in-the-world",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Where is Great Salt Lake located ?",
+        "options": [
+          "Iran",
+          "U.S.A.",
+          "India",
+          "Turkey"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2006-pyqp-832e735aa47667cb",
+        "year": 2006,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_4a098952e38ffb3bab8db52d74c3a1d3236c8c15963d6453758298241f2c3986-which-of-the-following-is-an-island-continent",
+        "microTopicId": "gs/geography/places-in-the-world",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following is an island continent?",
+        "options": [
+          "Africa",
+          "New Zealand",
+          "Greenland",
+          "Australia"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2006-pyqp-5e14b4317dcb55f9",
+        "year": 2006,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_5ad60846ca991248360d646beb91522140ffad2662707603fb56bb1296f4e177-which-purana-consists-of-the-longest-list-of-andra",
+        "microTopicId": "gs/ancient-history/inscriptions-and-literary-sources",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which Purana consists of the longest list of Andra Satavahana kings?",
+        "options": [
+          "Vayu Purana",
+          "Vishnu Purana",
+          "Matsya Purana",
+          "None of the above"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2006-pyqp-69c3f39e530e6355",
+        "year": 2006,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_08381c905ae0691ec7b8e716487f4db71a5f016da3257ace8da26aa1417dda90-which-among-the-following-ruler-abolished-jizya-for-first",
+        "microTopicId": "gs/medieval-history/vijayanagara-and-bahmani",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which among the following ruler abolished Jizya for first time?",
+        "options": [
+          "Zain-ul-Abidin",
+          "Muhammad-Bin-Tughluq",
+          "Hussain Shah Sharqi",
+          "Akbar"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2006-pyqp-76a0b7f4d66e5f35",
+        "year": 2006,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_b4b0dd14407873d78633f3c0b34b997f2ade9290a56eef73a41b976fce9dcedf-at-which-of-the-following-places-is-a-famous-sikh-gurudwara",
+        "microTopicId": "gs/medieval-history/bhakti-and-sufi",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "At which of the following places is a famous Sikh Gurudwara located?",
+        "options": [
+          "Roop Kund",
+          "Hem Kund",
+          "Tara Kund",
+          "Brahm Kund"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2006-pyqp-e072eec44bebd925",
+        "year": 2006,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_e4d58f04307e309f8702397d757696ac28af4d7d4eb8f36ac59cbc6ab3d95db9-the-judges-of-supreme-court-of-india-are-appointed-by-the",
+        "microTopicId": "gs/polity/supreme-court-and-high-courts",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "The Judges of Supreme Court of India are appointed by the President –",
+        "options": [
+          "After recommendation by Rajya Sabha",
+          "On the advice of Lok Sabha",
+          "On the advice of Prime Minister",
+          "In consultation with the Chief Justice of the Supreme Court"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2006-pyqp-abf7378bcb7fc354",
+        "year": 2006,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_e48b9196fc9a23600b5c1a21ad83fd274fa564f6444c88896739302291108345-which-of-the-following-elections-is-not-conducted-by-the",
+        "microTopicId": "gs/polity/constitutional-bodies",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following elections is not conducted by the Election Commission?",
+        "options": [
+          "Lok Sabha",
+          "Rajya Sabha",
+          "President’s election",
+          "Local bodies"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2006-pyqp-0cc8240d335cb985",
+        "year": 2006,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_d143d9dfb9f9f9b39240ccf3b5d717b8cdcb2ae05662a9675f6b4194b5d54096-source-of-energy-from-the-sun-is",
+        "microTopicId": "gs/science-tech/nuclear-energy",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Source of Energy from the Sun is :",
+        "options": [
+          "Nuclear fission",
+          "Nuclear fusion",
+          "Photoelectric effect",
+          "Cherenkov effect"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2006-pyqp-edebe40555844134",
+        "year": 2006,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_df0bbd9e49db1b229ef79b158da81ff9f2c651a5c5590e183827d168d1daca66-world-wide-web-www-is-a-hypermedia-system-because",
+        "microTopicId": "gs/science-tech/computing-and-it",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "World Wide Web (WWW) is a hypermedia system because –",
+        "options": [
+          "It is hyper fast",
+          "It links to other computer resources",
+          "It can be used only to bring in video material",
+          "None of these"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2006-pyqp-0c76045bd086b57a",
+        "year": 2006,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_d5543cdfea3cb62ace518a1712096a3028c60c892684c4ad6f0c015b81cecd93-windows-operating-system-was-developed-by",
+        "microTopicId": "gs/science-tech/computing-and-it",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Windows operating system was developed by –",
+        "options": [
+          "Microsoft",
+          "I.B.M.",
+          "A.T. & T",
+          "H.P."
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2006-pyqp-c64cb7b0d48d6d64",
+        "year": 2006,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_d873b616c7152c1c01d8d4f70df082b430e54d59375e6f87b17dd7611b9127f5-1-mb-memory-is",
+        "microTopicId": "gs/science-tech/computing-and-it",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "1 MB memory is –",
+        "options": [
+          "1024 Kilobytes",
+          "2¹⁰ Byte",
+          "1024 Kilobits",
+          "1000 Kilobytes"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2006-pyqp-e86128e746df9393",
+        "year": 2006,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_e6daa63b98fa576b8d9594c6ab54d836acafc6615d145d64fcf43600c4088b71-which-of-the-following-is-not-a-computer-hardware",
+        "microTopicId": "gs/science-tech/computing-and-it",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following is not a computer hardware ?",
+        "options": [
+          "Printer",
+          "Compiler",
+          "Mouse",
+          "Keyboard"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2006-pyqp-5d64ba8299216792",
+        "year": 2006,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_84f67bc266c48135faeb8d8a1d41e3a89c1114e256361492c019ff8e7d22ff49-rom-is-a-memory",
+        "microTopicId": "gs/science-tech/computing-and-it",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "ROM is a memory –",
+        "options": [
+          "To read only",
+          "To write only",
+          "To read and write both",
+          "None of these"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2006-pyqp-a561c23de20e719b",
+        "year": 2006,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_52ef46bde256c58b75696ec804d2870dff97ee9372c3e53365c7ec591a8a66b9-a-computer-derives-its-strength-from",
+        "microTopicId": "gs/science-tech/computing-and-it",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "A computer derives its strength from –",
+        "options": [
+          "Its speed",
+          "Accuracy",
+          "Memory",
+          "All of the above"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2006-pyqp-76289eb773f1b3c5",
+        "year": 2006,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_67a03875e2b1c74595b0db5f42b3472a6ba1c158d74ab58cbf298786b4ad0834-which-of-the-following-materials-has-the-highest-electrical",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following materials has the highest electrical conductivity ?",
+        "options": [
+          "Diamond",
+          "Silver",
+          "Graphite",
+          "Wood"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2006-pyqp-c873278b19d3847e",
+        "year": 2006,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_ef6d6df0167599b64fe1e00eda6c8e7e684e2b3adc28065c52f364a67c0a559d-chemically-dry-ice-is",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Chemically Dry Ice is –",
+        "options": [
+          "Solid Sulfur",
+          "Ice made from distilled water",
+          "Mixture of ice and common salt",
+          "Solid carbon dioxide"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2006-pyqp-1bb541ed294e0a52",
+        "year": 2006,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_8365f777cebf587c31df344048e8d715e63fab4b44815b60f4d039327c542a48-dry-ice-is",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "‘Dry Ice’ is –",
+        "options": [
+          "Frozen ice",
+          "Frozen Carbon dioxide",
+          "Frozen water",
+          "Frozen oxygen"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2006-pyqp-546963f3b23af39d",
+        "year": 2006,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_681027293899e6bea0c811a9bff2c943544ebc21974b9aa197454398e25d2e85-according-to-weight-the-percentage-of-hydrogen-in-water-h-o",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "According to weight, the percentage of Hydrogen in water (H₂O), is –",
+        "options": [
+          "44.45 %",
+          "5.55 %",
+          "88.89 %",
+          "11.11 %"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2006-pyqp-bd427d0cbf0ff861",
+        "year": 2006,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_1d79e9ec17049781962254f04c823ff628136cf28649f1e22fe014af70cb7b77-the-most-active-light-for-photosynthesis-is",
+        "microTopicId": "gs/science-tech/cells-and-microorganisms",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The most active light for photosynthesis is :",
+        "options": [
+          "Violet light",
+          "Red light",
+          "Blue light",
+          "Green light"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2006-pyqp-b4bfbfaf7bd3825f",
+        "year": 2006,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_c2c413db1356e2787e1b749c85725700777d2030cc5ce99f08ddf4b5347a113c-cag-comptroller-and-auditor-general-of-india-acts",
+        "microTopicId": "gs/polity/comptroller-and-auditor-general",
+        "tag_method": "rule",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "CAG (Comptroller and Auditor General) of India acts :",
+        "options": [
+          "as custodian of citizen freedom",
+          "as custodian of public fund",
+          "as chief legal advisor of Government",
+          "as custodian of all of the above"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-5c5b6af5dd40f423",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_f74e6ca3e6e6701810a76bc864abfb345252c482a99db4e8bd03f0fde3d60fb7-which-one-of-the-following-states-has-started-the-scheme",
+        "microTopicId": "gs/governance/welfare-schemes",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which one of the following States has started the scheme 'One Kg Rice for One Rupee'?",
+        "options": [
+          "West Bengal",
+          "Orissa",
+          "Kerala",
+          "Tamil Nadu"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-0f15872ea197564f",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_521c88e32a0d39e18576bbc55db86070bb1abe79cf963c6d96851a6c8a868c20-barack-hussein-obama-was-elected-as-the-president-of-the",
+        "microTopicId": "gs/international-relations/places-in-the-news",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Barack Hussein Obama was elected as the President of the United States of America-",
+        "options": [
+          "40th",
+          "42nd",
+          "44th",
+          "None of these"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-1b11105206d275e2",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_9054399183710106c684f06b265d40bfa0ba5ea05b13efe6a53f4e0c2477b89e-the-first-prime-minister-of-the-republic-of-nepal-was",
+        "microTopicId": "gs/international-relations/places-in-the-news",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "The first Prime Minister of the Republic of Nepal was :",
+        "options": [
+          "Mr. Prachanda",
+          "Mr. Koirala",
+          "Mr. Bhattarai",
+          "Mr. Birendra Singh"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-659e927a960205bc",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_8c323102f575c36fec3016143e94ab0f2f6ffba03af779cff486f8ad5fe1bdf0-who-in-uttarakhand-was-awarded-shaurya-chakra-in-2009",
+        "microTopicId": "gs/misc/awards",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Who in Uttarakhand , was awarded “Shaurya Chakra” in 2009 ?",
+        "options": [
+          "Subedar Ram Singh",
+          "Major Sunder Singh Bisht",
+          "Captain Manoj",
+          "None of these"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-cf37cf13509b0d1a",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_2e529ad91605eaef2f031793ee71d3e2142b4bd97b1575ccbc3080fb959d1e8f-which-person-from-uttarakhand-was-given-the-padma-vibhushan",
+        "microTopicId": "gs/misc/awards",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which person from Uttarakhand was given the ‘Padma Vibhushan’ in the year 2009?",
+        "options": [
+          "Shri Sunderlal Bahuguna",
+          "Dr. Ramesh Pokhriyal ‘Nishank’",
+          "Bachendri Pal",
+          "None of these"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-3be790fe47902574",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_be1bdeb8055bd81520c32611695d55902421f18df5b1be9285eb6c6ca2d24107-who-won-the-first-womens-t-20-cricket-world-cup",
+        "microTopicId": "gs/misc/sports",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Who won the first women's T-20 Cricket World Cup?",
+        "options": [
+          "New Zealand",
+          "England",
+          "India",
+          "Sri Lanka"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-8583b417709cb91f",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_88626528493da08e3ed1a43bb42680deabb9a19c3f192e93c812d5e6c5fdb8d6-the-winner-of-the-wimbledon-2009-title-is",
+        "microTopicId": "gs/misc/sports",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "The winner of the Wimbledon 2009 title is:",
+        "options": [
+          "Roger Federer",
+          "Rafael Nadal",
+          "Andy Murray",
+          "Andy Roddick"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-723b36d59bc5155b",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_3f56ab81f55301ff42f6637c59be629ab93b6af77915672cbb88570d8e860673-wada-is-related-to",
+        "microTopicId": "gs/misc/sports",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "'WADA' is related to:",
+        "options": [
+          "Aeronautical",
+          "Dope-testing",
+          "Insurance",
+          "Stock exchange"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-fea24ce2fca07810",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_61e7ff4a74b08089f8a909052e3d50336fa55b8bc01cc3185fdfb61249545203-abhinav-bindra-is-associated-with-which-sports",
+        "microTopicId": "gs/misc/sports",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Abhinav Bindra is associated with which sports?",
+        "options": [
+          "Polo",
+          "Golf",
+          "Shooting",
+          "Badminton"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-2c1d9707e195efa9",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_c08a7a43732fa89c428f61e496ce832827c28c8285ced358813a2f89bf184766-in-the-states-of-india-the-state-finance-corporations-have",
+        "microTopicId": "gs/economics/banks-and-banking",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "In the States of India, the State Finance Corporations have given assistance mainly to develop :",
+        "options": [
+          "Agricultural farms",
+          "Cottage Industry",
+          "Large Scale Industry",
+          "Medium and Small Scale Industry"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-11dc86320abdc136",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_df6a9c177c7464a2ea42f8a4161e10172d5b0dc234ca0240c38f9cfff036c6e9-the-author-of-the-book-titled-planning-and-the-poor-is",
+        "microTopicId": "gs/economics/economic-concepts",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The author of the book titled ‘Planning and the Poor’ is :",
+        "options": [
+          "D.R. Gadgil",
+          "B.S. Minhas",
+          "Charan Singh",
+          "Rudra Dutt"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-3a6de2a79919d0c6",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_67eb8966dc90b45a8fc879e611e1450e6ed7dd71b526cee95f4113ec20ce3c02-which-of-the-following-is-the-headquarter-of-nabard",
+        "microTopicId": "gs/economics/banks-and-banking",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following is the Headquarter of NABARD?",
+        "options": [
+          "New Delhi",
+          "Chennai",
+          "Mumbai",
+          "Jaipur"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-32dd23c65d5a51dd",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_378bddb5c004228ce7922c5643013a10a0e93fd759b3c8f8b639e2e4a0ab33e1-what-is-called-plastic-money",
+        "microTopicId": "gs/economics/digital-payments-and-fintech",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "What is called ‘Plastic Money’?",
+        "options": [
+          "Paper currency",
+          "Credit card",
+          "Discount coupon",
+          "Share"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-ca3494f8bdd1ba39",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_a0c865c5a19431ac6dcc1682240e39a7a57539614ed0a538bb1e9875e2a8daa7-the-launching-of-community-development-programme-on-2nd",
+        "microTopicId": "gs/governance/rural-and-farm-schemes",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The launching of Community Development Programme (on 2nd October, 1952) set the stage for :",
+        "options": [
+          "Organization of economic planning",
+          "Organization of Panchayati Raj",
+          "Development of SC and ST",
+          "Protection of girl child"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-7d525ff7ca7c4a6d",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_7bbcd8dae9b8399ecaac715d33f2b80a1884702d0b7ec5c1d525f27b57bbe926-bonded-labour-abolition-act-was-passed-in",
+        "microTopicId": "gs/governance/acts-and-policies",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "‘Bonded Labour Abolition Act’ was passed in :",
+        "options": [
+          "1972",
+          "1976",
+          "1982",
+          "1948"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-03a0a3c04499a16e",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_9a191f91398e1437460e0d6491bf49aca4305e3084ef46e2b9710d3e495f3745-india-became-the-member-of-wto-world-trade-organization-in",
+        "microTopicId": "gs/international-relations/world-trade-organization-and-trade-rules",
+        "tag_method": "rule",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "India became the member of WTO (World Trade Organization) in the year :",
+        "options": [
+          "1995",
+          "1996",
+          "1997",
+          "1998"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-683074a4d0c383fc",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_0ab0af99f546337e2d07fef5471793953e47f3bd05809b22e853c404cec37e01-which-of-the-following-is-not-a-member-of-south-asian",
+        "microTopicId": "gs/international-relations/neighbourhood-and-regional-groupings",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following is not a member of ‘South Asian Association of Regional Cooperation’ (SAARC) ?",
+        "options": [
+          "Pakistan",
+          "Sri Lanka",
+          "Nepal",
+          "Thailand"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-b58d8528edeaaab9",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_3bd336af93f74f2d2f4d546ac5ec92d6feda3d2665413bbef2e248e77dd42d54-which-is-the-most-populous-city-of-india",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which is the most populous city of India?",
+        "options": [
+          "Kolkata",
+          "Chennai",
+          "Mumbai",
+          "Delhi"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-a3409b4bc5d556af",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_a04ae24e4d963ee70079e3b58b5398ca2ae21aa4d37ade9a0982323619ddfa47-which-continent-has-the-highest-population-density",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which Continent has the highest population density?",
+        "options": [
+          "Asia",
+          "Europe",
+          "Africa",
+          "North America"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-f0d337f234e80c2c",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_f7dc56ed6be01df30e1b4bbe0b49e58696c6b9a4d51204b09a10c4551a30f641-in-the-atmosphere-the-highest-percentage-is-of",
+        "microTopicId": "gs/geography/atmosphere",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "In the atmosphere, the highest percentage is of:",
+        "options": [
+          "Oxygen",
+          "Carbon dioxide",
+          "Nitrogen",
+          "Hydrogen"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-3480293101260335",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_e3a11e3851d20fd6ae283b61f43568bbd02450fbe47047faca05e4e5352ca91c-biological-oxygen-demand-bod-is-an-indication-of-pollution",
+        "microTopicId": "gs/environment/water-and-soil-pollution",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Biological Oxygen Demand (BOD) is an indication of pollution in :",
+        "options": [
+          "Aquatic environment",
+          "Soil",
+          "Air",
+          "All the above"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-bae2cfa195dcc51d",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_56060baf135ed7d954894fc7f469c80d3ff0741eaa6033e5c08450d5d5c687a1-bhopal-gas-tragedy-leakage-of-methyl-isocyanate-mic",
+        "microTopicId": "gs/environment/air-pollution",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Bhopal Gas Tragedy (leakage of methyl isocyanate ‘MIC’) accident happened on –",
+        "options": [
+          "December 2, 1982",
+          "December 3, 1985",
+          "December 3, 1984",
+          "December 4, 1986"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-341fde8b6dc105eb",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_74c827886150dbc174024eb0295a7ec4684f474596b8273ba86b36386fee1d48-which-of-the-following-is-known-as-dakshin-gangotri",
+        "microTopicId": "gs/environment/protected-areas",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following is known as “Dakshin – Gangotri”?",
+        "options": [
+          "The place of origin of the river Kaveri",
+          "The place where Periyar flows Northwards",
+          "India’s first Antarctic Research Station",
+          "The rocket launching centre in Kerala"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-7b354bf3d4b46d60",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_03bfeeaac7fe476e9ba8f501c1528851972919eed80c27d4d71b5e998d84d8c3-which-one-of-the-following-states-does-not-form-the-border",
+        "microTopicId": "gs/geography/places-in-india",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which one of the following states does not form the border with Bangladesh?",
+        "options": [
+          "Meghalaya",
+          "Tripura",
+          "Manipur",
+          "Mizoram"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-c64f8a0b0a8cf2af",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_234e4a9852d22e9c9cf932d971cca8183c83603e99ec4bf4045eedf8a7a3d8a6-which-of-the-following-is-also-known-as-cape-comorin",
+        "microTopicId": "gs/geography/places-in-india",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following is also known as ‘Cape Comorin’?",
+        "options": [
+          "Mizoram",
+          "Kashmir",
+          "Kanyakumari",
+          "Gujarat"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-29b464d1230d0a49",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_79b8f3985aec35be76b121eb7d3803fe7f7192b64cf06f956f53cb884e0358af-which-state-is-known-as-silicon-state-of-india",
+        "microTopicId": "gs/geography/places-in-india",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which state is known as \"Silicon State\" of India ?",
+        "options": [
+          "Goa",
+          "Andhra Pradesh",
+          "Karnataka",
+          "Kerala"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-7eab167f60e8a9c2",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_a3dea7c40137ac979e9d726c8296f0ee1622fd39e42306480c280c97fd30f1fa-rajasthan-is-the-chief-producer-of",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Rajasthan is the chief producer of –",
+        "options": [
+          "Gram",
+          "Mustard",
+          "Cotton",
+          "Wheat"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-8a9f04b7de3eebdb",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_9ea60ea737db210ef7480d53ed0589ca307923b4f2c3d64615a8b3a90f85517c-where-is-raja-sansi-international-airport",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Where is Raja Sansi International Airport?",
+        "options": [
+          "Hyderabad",
+          "Nagpur",
+          "Amritsar",
+          "Chennai"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-6d52915c9942e516",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_0953daa5b4dcdbd005499771797ee12f2396d33807c088434aba21c951d3e73f-which-one-of-the-following-cities-is-known-as-pink-city-in",
+        "microTopicId": "gs/geography/places-in-india",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which one of the following cities is known as 'Pink City' in India?",
+        "options": [
+          "Mysore",
+          "Jaipur",
+          "Chandigarh",
+          "Srinagar"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-a84f43cf621ea95e",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_00faf7c42ce74fee4cf07034bed544718fa59b4e241cc4fda9344e6091f7ff25-madagascar-is-the-largest-island-in",
+        "microTopicId": "gs/geography/places-in-the-world",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Madagascar is the largest island in –",
+        "options": [
+          "Indian Ocean",
+          "Pacific Ocean",
+          "Bay of Bengal",
+          "Red Sea"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-5bf7f3656d81f61f",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_42d0936ab8e41e69cc575640b1652c3233af5147264d96364425d46d890d6191-in-which-language-was-the-shrimad-bhagavad-gita-originally",
+        "microTopicId": "gs/ancient-history/vedic-age",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "In which language was the ‘Shrimad Bhagavad Gita’ originally written ?",
+        "options": [
+          "Sanskrit",
+          "Urdu",
+          "Pali",
+          "Hindi"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-0fa342c5cef4b3e5",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_619fda9349e68998d0ba849546b1481b9a5a86c7509852575fa9ae504c3ce39b-according-to-hindu-mythology-which-serpent-offered-himself",
+        "microTopicId": "gs/ancient-history/vedic-age",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "According to Hindu mythology, which serpent offered himself as a rope for churning the ocean?",
+        "options": [
+          "Kalia",
+          "Vasuki",
+          "Pushkar",
+          "Sheshnag"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-aba1a7d7a506661d",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_8d09b09ec1b65505e96dd359df9970309cb3aa83bac3f1a8e238d0ba0ef6b437-the-teacher-who-taught-ved-vedanga-for-livelihood-was-called",
+        "microTopicId": "gs/ancient-history/vedic-age",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The teacher who taught ‘Ved-Vedanga’ for livelihood, was called –",
+        "options": [
+          "Acharya",
+          "Adhvaryu",
+          "Upadhyaya",
+          "Purohita"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-e588b465e1299cbe",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_f3527940e54330ad223a5aa6517ce4b2d0b9d7f85eaed67461cf957b7430155c-to-which-buddhist-school-did-nagarjuna-belong",
+        "microTopicId": "gs/ancient-history/buddhist-teachings",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "To which Buddhist School did Nagarjuna belong ?",
+        "options": [
+          "Sautrantika",
+          "Vaibhashika",
+          "Madhyamika",
+          "Yogachara"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-1ac4c6af933d0b44",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_7726efa1a5f4de4e042473eee4fad0055e35920c04acd03f13228936d3b3b1ca-the-rathyatra-at-puri-is-celebrated-in-honour-of-which",
+        "microTopicId": "gs/art-culture/festivals-and-traditions",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The Rathyatra at Puri is celebrated in honour of which Hindu deity?",
+        "options": [
+          "Lord Rama",
+          "Lord Vishnu",
+          "Lord Jagannath",
+          "Lord Shiva"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-35aad8c3b3d2b8f1",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_2de9e43e1c81d44971cd22daea8eb8f99d04242178c24fba0e16a567a45c88f4-where-in-uttarakhand-was-a-copy-of-emperor-ashok-s-rock",
+        "microTopicId": "gs/ancient-history/mauryas-and-ashoka",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Where in Uttarakhand, was a copy of Emperor Ashok’s Rock Edicts discovered ?",
+        "options": [
+          "Nainital",
+          "Pauri",
+          "Tehri",
+          "Kalsi"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-2e5fa4fa69929d71",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_6984102705437c38c1889d1d1a42d807d6890584f142a43b9963b9d13e4d8080-indica-was-originally-written-by",
+        "microTopicId": "gs/ancient-history/mauryas-and-ashoka",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "‘Indica’ was originally written by –",
+        "options": [
+          "Nearchus",
+          "Megasthenes",
+          "Plutarch",
+          "Diodorus"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-22e3f8e4777c0d59",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_92b2371b391b2d9058eaf5283cd94b0dffdd583f910b8dc60426d9f16d3642a7-the-inventor-of-yoga-was",
+        "microTopicId": "gs/ancient-history/other-schools-of-thought",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The inventor of Yoga was –",
+        "options": [
+          "Aryabhatta",
+          "Charaka",
+          "Patanjali",
+          "Ramdeva"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-627502ca352ba7b9",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_eab35c810db524c6288d36c371ee9fa134e519c0f224c744ab74a92690a896b9-mimamsa-was-initiated-by",
+        "microTopicId": "gs/ancient-history/other-schools-of-thought",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Mimamsa was initiated by–",
+        "options": [
+          "Kanad",
+          "Vasistha",
+          "Vishwamitra",
+          "Jaimini"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-1ace9dd142b56e70",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_fd6291d79c918415bf12681061c76845921f792fbdde150be6f7d297b27583b1-who-constructed-the-ratha-temples-at-mahabalipuram",
+        "microTopicId": "gs/art-culture/temple-architecture",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Who constructed the Ratha Temples at Mahabalipuram?",
+        "options": [
+          "Narasingh Varman-I",
+          "Samudragupta",
+          "Harsha",
+          "Pulakesin-II"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-c5ab07a872b6f403",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_12ad439e972ad127846217fb3ddb1b9b36e4b364d3e3715934a3b0cce53921a7-meenakshi-temple-is-situated-here",
+        "microTopicId": "gs/art-culture/temple-architecture",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Meenakshi Temple is situated here –",
+        "options": [
+          "Chennai",
+          "Kolkata",
+          "Madurai",
+          "Mahabalipuram"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-4234bd9b868e5ca9",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_cad645cfb63140db35c7eebeaf96d498869ce33b52943606c89b42c0da8340ce-aryabhatta-was",
+        "microTopicId": "gs/ancient-history/science-in-ancient-india",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Aryabhatta was –",
+        "options": [
+          "Indian Politician",
+          "Indian Mathematician and Astronomer",
+          "Indian Sanskrit Scholar and Poet",
+          "None of these"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-4e8e22b1bce10e2f",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_5c32582e602284fe50c881416981944c85fad45f28fee6ec568bcbd2b350b822-which-of-the-following-started-during-the-rajput-period",
+        "microTopicId": "gs/medieval-history/rajputs-and-regional-kingdoms",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following started during the Rajput period?",
+        "options": [
+          "Sati Practice",
+          "Child-marriage",
+          "Johar Practice",
+          "None of these"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-2fb7d525c90262b5",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_d9b00626fb3cfbdb6410ec597cf1c4cdb30101f836c3af6e682583b51ac1e69a-the-book-ramcharitmanas-was-written-by",
+        "microTopicId": "gs/art-culture/languages-and-literature",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "The book, “Ramcharitmanas” was written by",
+        "options": [
+          "Tulsidas",
+          "Valmiki",
+          "Surdas",
+          "Ved Vyas"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-14a15485cb410ef0",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_ecfb0fce243fc56256e4090946c15f6796d4444acf278bbe28f3da0943bf9d21-to-which-sikh-guru-akbar-donated-500-bighas-of-land",
+        "microTopicId": "gs/medieval-history/bhakti-and-sufi",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "To which Sikh Guru, Akbar donated 500 Bighas of land?",
+        "options": [
+          "Arjan Dev",
+          "Ramdas",
+          "Har Rai",
+          "Tegh Bahadur"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-07479a93714c2282",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_d62e010bd5a815b72f57076ec219b343f069c6b6255042cb62b0e10ed6c933db-the-third-battle-of-panipat-was-fought-in-the-year",
+        "microTopicId": "gs/medieval-history/marathas-and-later-states",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The Third Battle of Panipat was fought in the year –",
+        "options": [
+          "1526 A.D",
+          "1761 A.D",
+          "1556 A.D",
+          "1857 A.D"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-b6043840c4707d0b",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_ce3a1f3493a3f851904dee579cba0b8f9a8b6fb6c698dcbb02a3c49e5acee6e2-the-battle-of-plassey-was-fought-in-the-year",
+        "microTopicId": "gs/modern-history/expansion-of-british-rule",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The Battle of Plassey was fought in the year.",
+        "options": [
+          "1761",
+          "1757",
+          "1760",
+          "1764"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-854aa1bd7809b401",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_d97047d4451f7fe1efcf6922dbbe97a6eb76deb5d343376994f6f5f1c444aca4-who-was-the-founder-of-the-british-empire-in-india",
+        "microTopicId": "gs/modern-history/expansion-of-british-rule",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Who was the founder of the British Empire in India?",
+        "options": [
+          "Warren Hastings",
+          "Lord Amherst",
+          "Lord Robert Clive",
+          "Lord William Bentinck"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-89b961ac6cc1a8a4",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_9584d6aa04408d9d51a0df1a163fd3a83a4cb1a939deaf009e03ad8b765e10ff-which-of-the-following-propounded-the-drain-theory",
+        "microTopicId": "gs/modern-history/british-economic-policy-and-land-revenue",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which of the following propounded the ‘Drain Theory’?",
+        "options": [
+          "Dadabhai Naoroji",
+          "Gopal Krishna Gokhale",
+          "Lokmanya Tilak",
+          "Madan Mohan Malviya"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-b48b76aff7b539d9",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_4aa220af771a003e95bceaa5d32f4da39052cd147daae036de02ae5b3d17b94b-harijan-was-started-by",
+        "microTopicId": "gs/modern-history/education-press-and-administration",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "‘Harijan’ was started by –",
+        "options": [
+          "Tilak",
+          "Gokhale",
+          "Gandhiji",
+          "Naoroji"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-b529232458cc2a61",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_f183bdc0e8fcf8629ef6a0560cd7a32937ad477792cdfadbf835c0731c144219-given-below-are-the-names-of-freedom-fighters-and-the",
+        "microTopicId": "gs/modern-history/education-press-and-administration",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Given below are the names of freedom fighters and the newspapers started by them among these which combination is incorrect?",
+        "options": [
+          "Maulana Azad - Al-Hilal",
+          "Lokmanya Tilak - Kesari",
+          "Jawaharlal Nehru - National Herald",
+          "Mahatma Gandhi - The Pioneer"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-4ee3e8f2177bcc35",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_99e0d65b67b1c2866763acf17d455445aa94d44bbb4aac4ebf6da9bcf032a47f-who-is-called-the-father-of-indian-renaissance",
+        "microTopicId": "gs/modern-history/social-and-religious-reform",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Who is called the ‘father of Indian Renaissance’?",
+        "options": [
+          "Raja Ram Mohan Roy",
+          "Dayanand Saraswati",
+          "Swami Vivekanand",
+          "Ramkrishna Paramhansa"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-935ef58fdf64cd73",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_65781617b19ca5a64fb2f653ed07849252dd1deb0c8eddeacca241c22b210f62-satyarth-prakash-is-a-sacred-book-of",
+        "microTopicId": "gs/modern-history/social-and-religious-reform",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "‘Satyarth Prakash’ is a sacred book of –",
+        "options": [
+          "Arya Samaj",
+          "Brahmo Samaj",
+          "Theosophical Society",
+          "Prarthana Samaj"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-5406c774fedebd2f",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_1200a29fd36ce347bb8c3061cf2d6f8ad3afe33fd526d82f2424bc790b00178d-arrange-the-following-in-chronological-order-1-tulsidas-2",
+        "microTopicId": "gs/modern-history/social-and-religious-reform",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Arrange the following in chronological order :\n1. Tulsidas\n2. Raja Rammohan Roy\n3. Swami Vivekananda\n4. Dayanand Saraswati Code :",
+        "options": [
+          "1 2 3 4",
+          "1 2 4 3",
+          "2 1 3 4",
+          "2 3 4 1"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-bcdf0729efc36213",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_7c9d7e4752b2daa76e6cac66e84f0be196a89a5ec94f0f2a79a47fa7a4c2b1a1-which-of-the-following-organizations-was-established-by",
+        "microTopicId": "gs/modern-history/social-and-religious-reform",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following organizations was established by Mahatma Jyotiba Phule?",
+        "options": [
+          "Gopal Mandal",
+          "Sri Narayan Sabha",
+          "Satya Shodhak Samaj",
+          "Mahajan Sabha"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-a9b5c542259b3dd2",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_5186a81b74c7aa71af3df45c229c91443833812bd656e2177ffde7450841b941-first-muslim-president-of-indian-national-congress-was",
+        "microTopicId": "gs/modern-history/moderates-and-early-congress",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "First Muslim President of Indian National Congress was:",
+        "options": [
+          "Abul Kalam Azad",
+          "Rafi Ahmad Kidwai",
+          "M.A. Ansari",
+          "Badruddin Tyabji"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-381d078948f53582",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_3b4f9be09c642a23102d6bcd0b6dbf55092ecbbbff1f5e0d43bff45cb16afdd2-bhagat-singh-was-executed-along-with-two-of-his-comrades-on",
+        "microTopicId": "gs/modern-history/revolutionary-movement",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Bhagat Singh was executed along with two of his comrades, on 23rd March of 1931. Who were those two?",
+        "options": [
+          "Rajguru and Sukhdev",
+          "Sukhdev and B.K. Dutt",
+          "Rajguru and B.K. Dutt",
+          "Chandra Shekhar Azad and Sukhdev"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-06feca78a93afb88",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_01cec5b7a67a022d7e993ea9327471bf936f0fd4f173e8c9da37c7ae33631275-who-was-called-the-grand-old-man-of-india",
+        "microTopicId": "gs/modern-history/freedom-movement-personalities",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Who was called the ‘Grand Old Man of India’?",
+        "options": [
+          "Dadabhai Naoroji",
+          "Gopal Krishna Gokhale",
+          "Ramesh Chandra Banerjee",
+          "Sir Syed Ahmad Khan"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-0d993465f68caa39",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_1738361c1459b68dcdca4baef28f7d4c742d380414575123dd98bb0e0b99fd62-in-1906-muslim-league-was-founded-at",
+        "microTopicId": "gs/modern-history/other-parties-and-organisations",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "In 1906 Muslim League was founded at :",
+        "options": [
+          "Lahore",
+          "Delhi",
+          "Calcutta",
+          "Dhaka"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-db160e272cb04855",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_e971ae0c2370f92aceda714b6cc47da7b729ec3384029a8662cf861533168e1e-delhi-became-the-capital-of-india-in",
+        "microTopicId": "gs/modern-history/education-press-and-administration",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Delhi became the capital of India in :",
+        "options": [
+          "1910",
+          "1911",
+          "1916",
+          "1923"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-7a5fd1ce1539f8b3",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_ed59bbf28b22f0a9412123952c89a27652639b5554db9d4ac35cc633f21cab1c-who-was-the-first-indian-speaker-in-the-central-legislative",
+        "microTopicId": "gs/modern-history/constitutional-development",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Who was the first Indian Speaker in the Central Legislative Assembly?",
+        "options": [
+          "Sir Hari Singh Gaur",
+          "Vithal Bhai J. Patel",
+          "Vallabh Bhai J. Patel",
+          "Purushottam Das Tandon"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-9d53ba655568d3c2",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_2ed7ae8e735680e9ef05e9d2675ccc71ffd26eaffc7c5eb2cef42e6878cac442-to-whom-was-the-title-of-punjab-kesari-conferred",
+        "microTopicId": "gs/modern-history/freedom-movement-personalities",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "To whom was the title of “Punjab Kesari” conferred?",
+        "options": [
+          "Bhagat Singh",
+          "Ranjeet Singh",
+          "Lala Lajpat Rai",
+          "Lala Hardayal"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-6c38427ea8c8a58d",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_df955fa0614b4cbe0eda349866c4bf3960b166402f339ca61a79548efa8899cc-nehru-report-was-prepared-by",
+        "microTopicId": "gs/modern-history/simon-commission-to-civil-disobedience",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "‘Nehru Report’ was prepared by –",
+        "options": [
+          "M.L. Nehru",
+          "J. L. Nehru",
+          "R.K. Nehru",
+          "B. L. Nehru"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-9fc7f6ca44938bfc",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_f7f5bbe05f3492610339ba008d41fa30c63c59068cc3f72bbc159df5d37f7878-whose-name-is-associated-with-the-peshawar-incident-of-1930",
+        "microTopicId": "gs/modern-history/simon-commission-to-civil-disobedience",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Whose name is associated with the ‘Peshawar Incident’ of 1930?",
+        "options": [
+          "General B. C. Joshi",
+          "Major Dhan Singh Thapa",
+          "Veer Chandra Singh Garhwali",
+          "Prem Shing Negi"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-7d066bc69f8ef69c",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_37706d12e0293248434985956ecbf722de6f5384441089faefa05bd0800e3f7f-dr-ambedkar-and-gandhiji-had-a-pact-called",
+        "microTopicId": "gs/modern-history/simon-commission-to-civil-disobedience",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Dr. Ambedkar and Gandhiji had a Pact called :",
+        "options": [
+          "Calcutta Pact",
+          "London Pact",
+          "Poona Pact",
+          "Lahore Pact"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-a04acaa7877553f6",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_167241006371b0f5eab3fbcf1b319358c0d595bdfec426d77a981ce03a219521-harijan-sewak-sangh-was-organized-by",
+        "microTopicId": "gs/modern-history/social-and-religious-reform",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "‘Harijan Sewak Sangh’ was organized by :",
+        "options": [
+          "Mahatma Gandhi",
+          "Dr. B.R. Ambedkar",
+          "G. D. Birla",
+          "Swami Vivekanand"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-d76f0e9d6deeecc2",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_dd14de4a79132cfb171320d5fd0b3f4231af7ecc0ea550239edfdf66a1bc7cd0-the-first-and-last-indian-governor-general-of-india-was",
+        "microTopicId": "gs/modern-history/quit-india-and-independence",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The first and last Indian Governor-General of India was –",
+        "options": [
+          "R.M. Gopala",
+          "Dr. S. Radhakrishnan",
+          "C. Rajagopalachari",
+          "Ramanuja Acharya"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-027c1c16b58a05cf",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_9d0a704644edd3b5b05b053003908c76230d2fc4eb048fd73cb02d8758a73759-among-the-following-which-is-named-the-official-residence",
+        "microTopicId": "gs/misc/unclassified",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Among the following which is named the official residence of the British Prime Minister :",
+        "options": [
+          "London House",
+          "Buckingham Palace",
+          "10 Downing Street",
+          "None of the above"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-c80b137ce82bbea3",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_27b93c121659f9bc58800d8a79145b8ff5329993adc9ec8fdfd9e758bfc274b1-in-india-teacher-s-day-is-celebrated-on",
+        "microTopicId": "gs/misc/unclassified",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "In India ‘Teacher’s Day’ is celebrated on –",
+        "options": [
+          "8th March",
+          "1st March",
+          "14th July",
+          "5th September"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-4feed53c03caeb93",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_0f9edeb294b90f8692bfcc14459f8479e3dc75fe4958a3ce82c821faaec49d42-valentine-day-is-celebrated-every-year-on",
+        "microTopicId": "gs/misc/unclassified",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "‘’Valentine Day’’ is celebrated every year on?",
+        "options": [
+          "13 February",
+          "14 February",
+          "15 February",
+          "10 February"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-5208749aa7a1fd69",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_b1b5de57faacfba54c7ed87258e0f96cc1ab11b7d57274b7a6d54ef2c64fd31d-in-which-city-the-first-atomic-bomb-was-exploded",
+        "microTopicId": "gs/misc/unclassified",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "In which city the first atomic bomb was exploded?",
+        "options": [
+          "Hiroshima (Japan)",
+          "Kabul",
+          "Lisbon",
+          "Rome"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-f7de9f156c8bd851",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_bcbd43c6858c177de51b0d974a51d3447848425712401dd33aaecf4916fc3afd-operation-vijay-was-conducted-against-which-nation",
+        "microTopicId": "gs/international-relations/india-s-bilateral-relations",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "'Operation Vijay' was conducted against which nation?",
+        "options": [
+          "China",
+          "Bangladesh",
+          "Nepal",
+          "Pakistan"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-191e9612fdacff6f",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_97e678d634839243081d79c88abe392d8261d038574526770c72188fba3031c4-the-first-indian-to-win-the-nobel-prize-was",
+        "microTopicId": "gs/misc/awards",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The first Indian to win the Nobel Prize was :",
+        "options": [
+          "C. V. Raman",
+          "Rabindranath Tagore",
+          "Hargovind Khurana",
+          "Amartya Sen"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-c7ab7d762a9c8397",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_0584cfd98c8dc0d9738f1217aa8dc3ee227c85a1cc3471fec26194fbaf3bbbca-alipore-central-jail-is-situated-at",
+        "microTopicId": "gs/modern-history/revolutionary-movement",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Alipore Central Jail is situated at –",
+        "options": [
+          "Mumbai",
+          "Kolkata",
+          "Chennai",
+          "Delhi"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-6537e17484e52fb1",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_f39693a1f5ca549275145fd20625c2e1d002404e278e56c7ad640929ccd12003-first-president-of-united-states-of-america-was",
+        "microTopicId": "gs/misc/unclassified",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "First President of United States of America was :",
+        "options": [
+          "George Washington",
+          "John Adams",
+          "Abraham Lincoln",
+          "J.F. Kennedy"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-4724bf13bcbba081",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_48bc186d36eee851b351901b9865bb2d71c8b1f9f9cf4ecc037b51831eb29a14-which-of-the-following-was-the-president-of-united-states",
+        "microTopicId": "gs/misc/unclassified",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following was the President of United States of America who has resigned from the post of President?",
+        "options": [
+          "Bill Clinton",
+          "Richard Nixon",
+          "George W. Bush",
+          "None of above"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-c8ec1138c999b456",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_9df1581ac0ec7d529c689262574e02a8033473cddf2756677a0bc00d58426301-the-famous-book-das-capital-was-written-by",
+        "microTopicId": "gs/misc/unclassified",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The famous book, \"Das Capital\" was written by :",
+        "options": [
+          "Amartya Sen",
+          "Karl Marx",
+          "Gandhiji",
+          "Jawaharlal Nehru"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-0b3df605fec32960",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_71b424704211567e11318934786e51ee23165bb8bb52e65e37f9a9c062458944-who-is-the-author-of-bharat-bharati",
+        "microTopicId": "gs/art-culture/languages-and-literature",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Who is the author of ‘Bharat Bharati’?",
+        "options": [
+          "Rabindranath Tagore",
+          "Mulkraj Anand",
+          "Maithili Sharan Gupta",
+          "Bankim Chandra"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-320fcaf496f698dc",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_6edcba381b8fab60dc9d2ddeac08d68b053abcf751eda4a8acc6467202a22068-who-is-the-author-of-the-book-landmarks-in-indian",
+        "microTopicId": "gs/modern-history/constitutional-development",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Who is the author of the book, “Landmarks in Indian Constitutional and National Development”?",
+        "options": [
+          "Bipin Chandra",
+          "Gurmukh Nihal Singh",
+          "B.R. Nanda",
+          "Ram Gopal"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-e9d9aa322a40b8f9",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_d0a622f610234de3dce3affc37e1317550c1baaad56e080fac6796c2d3f299d0-the-editor-of-congress-presidential-addresses-was",
+        "microTopicId": "gs/modern-history/moderates-and-early-congress",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "The editor of “Congress Presidential Addresses,” was:",
+        "options": [
+          "G.A. Natesan",
+          "B.P. Sitaramayya",
+          "Ramanand Chatterjee",
+          "H.N. Mitra"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-7414aa045dcf52b3",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_9bf6d093a3116c98158f76e6ee969c8db0a99a99147fda0aa4ca02c0f23822a2-the-author-of-the-book-lajja-is",
+        "microTopicId": "gs/misc/books-and-authors",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The author of the book ‘LAJJA’ is :",
+        "options": [
+          "Sheikh Mujibur Rehman",
+          "Taslima Nasrin",
+          "Kiran Bedi",
+          "Arundhati Roy"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-1d2d106b717d808e",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_15a871fdbd5f8bd79dc6c02d75c52d14839b767ae47d38f28fa659cdf89cfa8e-bihu-is-the-folk-dance-of-which-of-the-following-states",
+        "microTopicId": "gs/art-culture/dance",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "‘Bihu’ is the folk dance of which of the following States?",
+        "options": [
+          "Uttar Pradesh",
+          "Assam",
+          "West Bengal",
+          "Maharashtra"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-da0b9209abbe8553",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_235ad93dd2e6b0e1d63611713ceb0532585c72076a3692c91b6ea85b1acfcd39-pongal-is-the-festival-of-which-state",
+        "microTopicId": "gs/art-culture/festivals-and-traditions",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "‘Pongal’ is the festival of which State?",
+        "options": [
+          "Andhra Pradesh",
+          "Tamil Nadu",
+          "Maharashtra",
+          "Kerala"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-d35719c43279fea2",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_3d085431cd853c7ad32366a707bf87545e93f1d99ee914a625f5bc403c20c8f3-pandit-bhimsen-joshi-is-related-to",
+        "microTopicId": "gs/art-culture/music",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Pandit Bhimsen Joshi is related to :",
+        "options": [
+          "Astrology",
+          "Politics",
+          "Environment",
+          "Music"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-f273725e5d9caa5d",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_2fe21c2e009c4f9d68f64cb8ae3f59dc0d1ecc298bc2d92b9738ea5db7574cb8-who-is-the-first-indian-actress-to-receive-the-padma-shree",
+        "microTopicId": "gs/misc/awards",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Who is the first Indian actress to receive the ‘Padma Shree’ Award?",
+        "options": [
+          "Smita Patil",
+          "Nargis Dutt",
+          "Meena Kumari",
+          "Madhubala"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-6795208c32155031",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_8aabedd9f0c95889cf3b0d8b7b58e4a84d6bb5679443b9af14fd3747bdda687f-who-was-the-chairman-of-constituent-assembly-of-india",
+        "microTopicId": "gs/polity/making-of-the-constitution-and-preamble",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Who was the Chairman of ‘Constituent Assembly’ of India?",
+        "options": [
+          "Dr. Rajendra Prasad",
+          "Dr. B.R. Ambedkar",
+          "Mr. Ayyar",
+          "Pandit Jawaharlal Nehru"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-c7166d4e1e12590f",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_a96adb79ec7290591ec925d15b0d0f4eb34af5a4617dafbe4683065d1a5af99f-there-were-originally-how-many-articles-in-the-constitution",
+        "microTopicId": "gs/polity/parts-and-schedules",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "There were originally how many Articles in the Constitution of India?",
+        "options": [
+          "420",
+          "380",
+          "395",
+          "270"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-3e983692332e50bc",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_082eba0b696bb7f0349971afd1b410c3cfb7de0e74e56296f8368c6f4f2d14d7-what-is-the-main-source-of-political-power-in-india",
+        "microTopicId": "gs/polity/making-of-the-constitution-and-preamble",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "What is the main source of Political Power in India?",
+        "options": [
+          "The People",
+          "The Constitution",
+          "The Parliament",
+          "The President"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-fef451bc785501a4",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_b2aaced42aa4143e164ed99283a5c51c8a2410df35ce82ad0705fe22c8e7f7b0-the-number-of-indian-states-after-the-formation-of",
+        "microTopicId": "gs/polity/reorganisation-of-states",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The number of Indian States after the formation of Telangana will be –",
+        "options": [
+          "27",
+          "28",
+          "29",
+          "30"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-2d8eadb6e517afd7",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_ecca9ec55c74fd060d67f315b10aff03c9c6504b18fe50ca2f2ba54092b9bc6d-the-states-were-reorganized-on-the-basis-of-language-in",
+        "microTopicId": "gs/polity/reorganisation-of-states",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "The States were reorganized on the basis of language in–",
+        "options": [
+          "1956",
+          "1960",
+          "1962",
+          "1973"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-4ad73bfa45fb9c30",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_bf9d5b1d2fb4c298897e4e4ad6f42de97e60d15e119659eb7752b5cbb493683c-in-which-year-were-the-indian-states-reorganized-on-the",
+        "microTopicId": "gs/polity/reorganisation-of-states",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "In which year were the Indian States reorganized on the recommendation of the State Reorganisation Commission?",
+        "options": [
+          "1947",
+          "1951",
+          "1956",
+          "1966"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-130530f599da87a1",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_0f3ad3ab97878de6cd4915cfc5881b2f0d422b01f356a8d8457f766723b368a4-which-one-of-the-following-articles-of-the-constitution",
+        "microTopicId": "gs/polity/fundamental-rights-and-duties",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which one of the following Articles of the Constitution abolished untouchability:",
+        "options": [
+          "Article 18",
+          "Article 17",
+          "Article 16",
+          "Article 15"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-4b1d0ac452c04e87",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_434b94e1c82115253ce07bff4a11827a944ed9c7f4500020779f703b27db7cef-in-which-article-the-fundamental-rights-to-freedom-of",
+        "microTopicId": "gs/polity/fundamental-rights-and-duties",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "In which Article the Fundamental Rights to Freedom of Speech and Expression is provided in the Constitution of India?",
+        "options": [
+          "Article 14",
+          "Article 19",
+          "Article 21",
+          "Article 22"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-97a4a38e8fbfc80d",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_434b845baf3bb92788d0bcbab902df765194c06547df087723b45389dca3ceff-which-president-of-india-was-called-the-missile-man",
+        "microTopicId": "gs/polity/president",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which President of India was called the ‘Missile Man’?",
+        "options": [
+          "Dr. Radhakrishnan",
+          "Dr. A.P.J. Abdul Kalam",
+          "Dr. Shankar Dayal Sharma",
+          "None of the above"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-3f2a3d79977d5ec6",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_dd879009fe7476c9e816c1de079c1ea92f7aaf6f35f7d72bc6316ccfe0661030-what-is-the-minimum-age-requirement-to-become-the-prime",
+        "microTopicId": "gs/polity/houses-of-parliament",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "What is the minimum age requirement to become the Prime Minister of India?",
+        "options": [
+          "21 years",
+          "25 years",
+          "30 years",
+          "35 years"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-62e9f6e4c5a2539f",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_4183b29498e6d2cd52c819151f71b683b3acda7025a1ff2ae68934344a6caaa1-c-a-g-comptroller-and-auditor-general-of-india-acts-as",
+        "microTopicId": "gs/polity/comptroller-and-auditor-general",
+        "tag_method": "rule",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "C.A.G. (Comptroller and Auditor General) of India acts as",
+        "options": [
+          "The Guardian of people’s liberties.",
+          "The Guardian of Public Finance.",
+          "The Chief Legal Advisor of the Government.",
+          "The guardian of all these."
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-0f4a8f2ff87327b9",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_129651bc7516164ea51d16baebec5c783a22f79810879a69f8b9d7fa09c5a838-how-many-seats-are-reserved-for-uts-in-lok-sabha",
+        "microTopicId": "gs/polity/houses-of-parliament",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "How many seats are reserved for UTs in Lok Sabha?",
+        "options": [
+          "20",
+          "25",
+          "30",
+          "There is no reserved seats"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-969f44b8288d933a",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_b9c82a68ba1134979c43c7d4251fd33a9d9a6a74d17e08109aea3ec4a0ba7eae-the-term-of-a-state-legislative-assembly-can-be-extended",
+        "microTopicId": "gs/polity/emergency",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The term of a State Legislative Assembly can be extended during Emergency by–",
+        "options": [
+          "The President",
+          "The Parliament",
+          "The Governor of State",
+          "The State Legislature"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-f76d79f59b2a478a",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_4629c69ab1245be7abbebbe7897d9b5bdb1817964fb05021d41f972af61e40c7-under-which-article-of-the-indian-constitution-president-s",
+        "microTopicId": "gs/polity/emergency",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Under which Article of the Indian Constitution President’s Rule can be imposed in a State?",
+        "options": [
+          "Article 370",
+          "Article 368",
+          "Article 356",
+          "Article 352"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-c2630a6a0cb66b6d",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_5b8c41618e1039efc64469c585ebc78d0f9fed4c531369572fffaed385fd63b7-the-ex-officio-chairman-of-planning-commission-is",
+        "microTopicId": "gs/polity/statutory-and-other-bodies",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "The Ex-officio-Chairman of Planning Commission is–",
+        "options": [
+          "President",
+          "Finance Minister",
+          "Vice-President",
+          "Prime Minister"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-66c16e4ba135cea1",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_9400f950d9dbe9c1821ff45eeffc4d9edf53a442fc3b5f7805e9f3e0d8e3e001-the-committee-on-whose-recommendation-the-panchayati-raj",
+        "microTopicId": "gs/polity/panchayati-raj",
+        "tag_method": "rule",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The committee on whose recommendation, the ‘Panchayati Raj System’ was introduced in the Country, was headed by –",
+        "options": [
+          "Jivraj Mehta",
+          "Balwant Rai Mehta",
+          "Shrimannarayan",
+          "Jagjivan Ram"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-a2f24644cc7c65f1",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_a1edf62d37044d1420cc34e472e1aa9559a8218c8e5f0608a12ef20f01350ca3-chinese-parliament-is-known-as",
+        "microTopicId": "gs/international-relations/india-s-bilateral-relations",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Chinese Parliament is known as –",
+        "options": [
+          "National Assembly",
+          "National People’s Congress",
+          "The National Parliament of China",
+          "The House of Democracy of China"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-fe48fe68f8ad3893",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_ab2bbc55b64d8fd9d4654fad3552355c088bc06269ed8673c16817a1a9212f15-who-is-considered-to-be-the-father-of-computers",
+        "microTopicId": "gs/science-tech/computing-and-it",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Who is considered to be the ‘Father of Computers’?",
+        "options": [
+          "Bill Gates",
+          "Charles Babbage",
+          "Narayan Murthy",
+          "Tim Berners Lee"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-f547f33d23e5894e",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_7b63fcff2a3c253a2ef1c0a4848715aaac52d7ffe658c5edc8ae47ef5e783caf-on-which-principle-digital-computer-works",
+        "microTopicId": "gs/science-tech/computing-and-it",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "On which principle digital computer works ?",
+        "options": [
+          "Calculation",
+          "Measurement",
+          "Electric",
+          "Logical"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-cc835f4b5229d955",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_961524b35900dfa22f78fd04bcdf0634ef6b15090085b000a0097ace24ea668c-in-computer-terminology-u-s-b-stands-for",
+        "microTopicId": "gs/science-tech/computing-and-it",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "In computer terminology, U.S.B. stands for –",
+        "options": [
+          "Universal Serial Bus",
+          "Universal Set Bus",
+          "Unified Serial Bus",
+          "Undefined Serial Bus"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-58d53a780289e9c0",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_cc4ccd49bab3813d6a0c31401f7276e231d506e693b7d0b907384a0c4d855986-i-r-c-stands-for",
+        "microTopicId": "gs/science-tech/computing-and-it",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "I.R.C. stands for :",
+        "options": [
+          "Internet Real time Communication",
+          "Internet Relay Chat",
+          "Internet Real time Chat",
+          "None of the above"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-de0fee3edaf2fc2a",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_9f1313927782e62d781f4abd3c3f1b3b263d66d0a7b6a63e234926f3f7167a75-written-programs-due-to-which-computers-functions-in-the",
+        "microTopicId": "gs/science-tech/computing-and-it",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Written Programs, due to which computers functions in the desired way, are called –",
+        "options": [
+          "Codes",
+          "Instructions",
+          "Software",
+          "None of these"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-0ddf380485147fc4",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_b085819eeb3dbb1dcd6d0fd0d9548a36fe02083ea7bd9dca5793ec48764ee225-world-computer-literacy-day-is-celebrated-on",
+        "microTopicId": "gs/misc/unclassified",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "‘World Computer Literacy Day’ is celebrated on :",
+        "options": [
+          "2nd December",
+          "5th July",
+          "14th November",
+          "3rd November"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-871e86d42bfdf69b",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_e8d3f018ffbb11887c169ee8eaab2c2725637126a13c5de4416d3a3c4c413881-who-invented-steam-engine",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Who invented Steam Engine?",
+        "options": [
+          "Robert Watson",
+          "James Watt",
+          "William Harvey",
+          "None of the above"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-58e2c94235625acb",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_cf452624ce0066b04d5f4675b700d92213922fbec223ed084108804aef36b764-an-eminent-indian-physicist-dr-c-v-raman-was-given-nobel",
+        "microTopicId": "gs/science-tech/physics",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "An eminent Indian physicist Dr. C. V. Raman was given Nobel Prize for his work in the year :",
+        "options": [
+          "1925",
+          "1930",
+          "1935",
+          "None of these"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-5c1d1a6ae3c6ea8e",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_54002b749269842df57c39f182750c0d49732f8ac31efa0d1a8a3573ade6394f-who-is-called-the-father-of-atomic-energy-in-india",
+        "microTopicId": "gs/science-tech/nuclear-energy",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Who is called the Father of Atomic Energy in India ?",
+        "options": [
+          "Prof. Satish Dhawan",
+          "Homy J. Bhabha",
+          "Dr.K.S. Krishna",
+          "None of the above"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-fe4a37ce21ed3616",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_605581c08d499a034d27bb492d1c66a7b849eb6f83c92958c93fa8ed61a1e758-aluminium-metal-is-obtained-from",
+        "microTopicId": "gs/geography/minerals-and-energy-resources",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Aluminium metal is obtained from :",
+        "options": [
+          "Pitch blende",
+          "Graphite",
+          "Bauxite",
+          "Argentite"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-f6639c07cf627b56",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_1cd041f066feba070bbb41a3678f1136fb068670e54e0e0ca03de8451d9ce235-find-out-the-odd-one-out-from-the-following",
+        "microTopicId": "gs/science-tech/cells-and-microorganisms",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Find out the odd one out from the following :",
+        "options": [
+          "Physiology",
+          "Psychology",
+          "Pathology",
+          "Bacteriology"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-7085435c4ef7b1c8",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_dcc13aee889d360cb7f1c13e4cd97f5ba1378140df31d5a9acff4d718d1e6efb-which-of-the-following-converts-milk-into-curd",
+        "microTopicId": "gs/science-tech/cells-and-microorganisms",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which of the following converts milk into curd ?",
+        "options": [
+          "Bacteria",
+          "Vitamin",
+          "Enzyme",
+          "None of the above"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-bfa559c196981fe5",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_2e6da9408de1b7792e3de9c27d1d1e4e3d49032181fd7d14b800346762e51265-quinine-used-to-treat-malaria-is-obtained-from-which-plant",
+        "microTopicId": "gs/science-tech/vaccines-and-medicine",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Quinine, used to treat malaria is obtained from which plant’s part ?",
+        "options": [
+          "Leaf",
+          "Root",
+          "Bark",
+          "Flower"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-1e17d4b18f5188f0",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_0fcd29bc6eb5c94148d90687475376fe1f4544e9324bfd1c50ca29ffcc83171e-silicosis-is-a",
+        "microTopicId": "gs/science-tech/diseases",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "‘Silicosis’ is a –",
+        "options": [
+          "Kidney disease",
+          "Liver disease",
+          "Lung disease",
+          "Neurological disorder"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-bbcbe08d1b2ac0c9",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_ee2df769a00923b425812222727f1900cb2ac10eaaad2ce93ed757d4e57cd689-if-the-lens-in-eye-becomes-opaque-the-disease-is-called",
+        "microTopicId": "gs/science-tech/diseases",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "If the lens in eye becomes opaque, the disease is called",
+        "options": [
+          "Myopia",
+          "Astigmatism",
+          "Glaucoma",
+          "Cataract"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-6e020a305e2134f1",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_4de9caaa74de2313ed1301810bbc6543cf6a6bdd71676dd005e06784863fe095-which-of-the-following-states-introduced-one-kg-rice-for",
+        "microTopicId": "gs/governance/welfare-schemes",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following States introduced ‘One kg rice for rupee one’ scheme?",
+        "options": [
+          "West Bengal",
+          "Odisha",
+          "Kerala",
+          "Tamil Nadu"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-71f561de08e58101",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_418b34c1b7e5b0e002434941c30aa43a18f67fca17526a4f3877cc57d0a0faf3-who-had-advocated-the-policy-of-providing-urban-amenities",
+        "microTopicId": "gs/governance/rural-and-farm-schemes",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Who had advocated the policy of providing Urban Amenities in Rural Areas?",
+        "options": [
+          "Dr. A.P.J. Abdul Kalam",
+          "Dr. Manmohan Singh",
+          "Dr. Karan Singh",
+          "Dr. Montek Singh Ahluwaliya"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-9f3f5a7c296274b1",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_2d3d7d060f0bbfc5d1fcd7e0b37791e0cd9bde14f5b5846361290d0c49ed2a2b-from-which-year-sixth-pay-commission-report-has-been",
+        "microTopicId": "gs/governance/government-bodies",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "From which year Sixth Pay Commission report has been implemented?",
+        "options": [
+          "2006",
+          "2005",
+          "2007",
+          "2008"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-5b723c2087ab3911",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_2dbed2930e00ee35f7353c88f8f0a9b323b9261b31dcf891b77af65aa07bcb88-name-the-scheme-launched-by-central-government-for-the-girl",
+        "microTopicId": "gs/governance/welfare-schemes",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Name the scheme launched by Central Government for the Girl-child.",
+        "options": [
+          "Raj-Lakshmi",
+          "Rani-Bitia",
+          "Dhan-Lakshmi",
+          "Raj-Rani"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-464478e3883de652",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_d68fdd009a67346ebb79d11c7b78701c52bce6b116cc0a5a6f307787a5bbd832-the-indian-economist-who-is-the-nobel-prize-winner-is",
+        "microTopicId": "gs/economics/economic-concepts",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "The Indian Economist, who is the Nobel Prize Winner, is :",
+        "options": [
+          "Dr. Manmohan Singh",
+          "Amartya Sen",
+          "Malthus",
+          "None of the above"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-c7bbd5cc03925217",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_14c97cf2d6f35f68c141960e0785c8e5e085193f3b405cf13d2413796b3b0486-who-considered-that-british-economic-policy-is-disgusting",
+        "microTopicId": "gs/modern-history/british-economic-policy-and-land-revenue",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Who considered that ‘’British Economic Policy is disgusting in India”.",
+        "options": [
+          "B.G. Tilak",
+          "Dadabhai Naoroji",
+          "Karl Marx",
+          "Adam Smith"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-ee268d19e5bcba73",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_b95780ee14cb91bca697b80710cfcc4a2a679d88be3376abaf1b029ea9491763-the-founder-of-brahmo-samaj-was",
+        "microTopicId": "gs/modern-history/social-and-religious-reform",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The founder of Brahmo Samaj was –",
+        "options": [
+          "C. R. Das",
+          "Mahatma Gandhi",
+          "Raja Ram Mohan Roy",
+          "Swami Dayanand Saraswati"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-c0c7c3c31b9376f7",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_b3ed890fcac3d70332034f766eeb6a23ecef3ba3df42f3032af48e5691ddaba6-the-bhoodan-movement-made-its-beginning-in-the-state-of",
+        "microTopicId": "gs/modern-history/tribal-and-peasant-movements",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The ‘Bhoodan Movement’ made its beginning in the State of –",
+        "options": [
+          "Uttar Pradesh",
+          "Madhya Pradesh",
+          "Andhra Pradesh",
+          "Himachal Pradesh"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-a2d406dae9ee2212",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_0368d0f85444978a1495c3001cd767cc89fbc26a6d8c92e204751bc170442e6b-in-which-year-was-the-first-bharat-ratna-awarded",
+        "microTopicId": "gs/misc/awards",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "In which year, was the first ‘Bharat Ratna’ awarded?",
+        "options": [
+          "1951",
+          "1953",
+          "1954",
+          "1956"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-449f491fd7c15032",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_12d2166fdb5d8e54a184ef7b4ca3f4262620eb9c5ed421b111c724b26983c365-the-main-source-of-vitamin-c-is",
+        "microTopicId": "gs/science-tech/diseases",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "The main source of Vitamin ‘C’ is –",
+        "options": [
+          "Raw and fresh fruits",
+          "Milk",
+          "Ghee",
+          "Pulses"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2007-pyqp-eeecb2898ce6aeb9",
+        "year": 2007,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_93d4e341d219194e32e0a62b217a5cd260c2534ed9a0d516949891c3def3d004-the-richest-source-of-vitamin-c-is",
+        "microTopicId": "gs/science-tech/diseases",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The richest source of Vitamin ‘C’ is –",
+        "options": [
+          "Potato",
+          "Sugarcane",
+          "Orange",
+          "Sugarbeet"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2006-pyqp-b03c2c069631f788",
+        "year": 2006,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_80cd8c4a745fdf41e92790ada4acd2a25edc825b65675617675d8ca928f0edd9-which-is-the-first-indian-state-whose-all-the-districts-are",
+        "microTopicId": "gs/governance/digital-and-other-programmes",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which is the first Indian State whose all the districts are connected with the capital of the State by an optical fiber network?",
+        "options": [
+          "Uttar Pradesh",
+          "Bihar",
+          "Andhra Pradesh",
+          "Uttarakhand"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2006-pyqp-4fdf7639a4fa7062",
+        "year": 2006,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_3b7f1f7533cfce94e2f8aac2b55963184de12c9d95519bd11db4a5afab580b5d-wada-is-related-to",
+        "microTopicId": "gs/science-tech/diseases",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "WADA is related to:",
+        "options": [
+          "Aeronautics",
+          "Dope-testing",
+          "Insurance",
+          "Stock exchange"
+        ]
+      },
+      {
+        "id": "uk-uda-lda-2006-pyqp-4638bc73da78f5bb",
+        "year": 2006,
+        "exam": "uk-uda-lda",
+        "paperUrl": "https://pyq-project.in/pyq/q_da704753086b8f097e6819b58e5c95a5b2dbbeb748b7657d42a2a0123dff1ca2-which-of-the-following-countries-is-credited-with",
+        "microTopicId": "gs/geography/minerals-and-energy-resources",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of the following countries is credited with establishing ‘Uranium City’?",
+        "options": [
+          "Australia",
+          "Canada",
+          "Russia",
+          "United States of America"
+        ]
+      }
+    ],
+    "csat": []
+  }
+}

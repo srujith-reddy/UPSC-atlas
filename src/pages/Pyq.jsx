@@ -88,7 +88,7 @@ function pyqUrl(paper, filters, page = '') {
 }
 
 const STORE = 'pyq-progress-v1'
-const LETTERS = ['a', 'b', 'c', 'd']
+const LETTERS = ['a', 'b', 'c', 'd', 'e']
 const NO_QUESTIONS = []
 
 async function loadTagData() {
@@ -415,7 +415,7 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
         ? 'Select an exam to see questions.'
         : 'No questions are available for this paper.'}</p>}
       {data[paper]?.archiveUnavailable && selectedExams.includes('cse') && (
-        <p className="empty">The 1995–2010 CSE archive could not be loaded. Reload to try again.</p>
+        <p className="empty">The pre-2011 CSE archive could not be loaded. Reload to try again.</p>
       )}
       {failedBanks.length > 0 && <p className="empty">{failedBanks.map((exam) => EXAMS[exam]).join(", ")} questions could not be loaded. Reload to try again.</p>}
       {takeTest && !tags && !tagLoadFailed && data[paper] && <p className="empty">Loading test filters…</p>}

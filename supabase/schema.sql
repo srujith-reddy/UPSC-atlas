@@ -8,14 +8,18 @@
 create table if not exists public.practice (
   user_id uuid not null references auth.users (id) on delete cascade default auth.uid(),
   question_id text not null,
-  answer text not null check (answer in ('a', 'b', 'c', 'd')),
+  answer text not null check (answer in ('a', 'b', 'c', 'd', 'e')),
   updated_at timestamptz not null default now(),
   primary key (user_id, question_id)
 );
+-- Some state exams have a fifth answer choice.
+alter table public.practice drop constraint if exists practice_answer_check;
+alter table public.practice add constraint practice_answer_check
+  check (answer in ('a', 'b', 'c', 'd', 'e'));
 -- any question id of the banks (2011-A-001, 2010-archive-001, cds-gs-2018-1-cav-001, …)
 alter table public.practice drop constraint if exists practice_question_id_check;
 alter table public.practice add constraint practice_question_id_check
-  check (question_id ~ '^[A-Za-z0-9][A-Za-z0-9-]{2,63}$');
+  check (question_id ~ '^[A-Za-z0-9][A-Za-z0-9_-]{2,127}$');
 
 -- completed timed tests (a summary of each)
 create table if not exists public.tests (

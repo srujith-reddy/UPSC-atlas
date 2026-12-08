@@ -477,6 +477,16 @@
             ]
           },
           {
+            "id": "gs/art-culture/topic/theatre-and-folk-arts",
+            "label": "Theatre, Puppetry and Folk Arts",
+            "microTopics": [
+              {
+                "id": "gs/art-culture/theatre-puppetry-and-folk-arts",
+                "label": "Theatre, puppetry and folk arts"
+              }
+            ]
+          },
+          {
             "id": "gs/art-culture/topic/festivals-and-calendars",
             "label": "Festivals, Traditions and Calendars",
             "microTopics": [

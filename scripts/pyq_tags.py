@@ -118,7 +118,7 @@ def build_tags():
             for bank in supplemental for question in bank[paper]
         ]
         if paper == "gs":
-            tagged_questions.extend((question, "review-needed") for question in archive)
+            tagged_questions.extend((question, question.get("tag_method", "review-needed")) for question in archive)
         for question, method in tagged_questions:
             qid, tag = question["id"], question["microTopicId"]
             if qid in assignments[paper] or tag not in tags:
