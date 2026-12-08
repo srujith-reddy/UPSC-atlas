@@ -4,3 +4,7 @@ data/raw
 .prepverse/
 .env.local
 .env*.local
+
+.vercel
+.env*
+!.env.example
