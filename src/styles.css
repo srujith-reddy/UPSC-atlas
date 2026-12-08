@@ -1408,7 +1408,8 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
 .recall__card summary::marker { color: var(--accent-2); }
 .recall__card summary:focus-visible { outline: 2px solid var(--accent-2); border-radius: 8px; }
 .recall__answer { border-top: 1px solid var(--line); padding: 12px 15px 14px; }
-.recall__answer p { margin: 0 0 12px; color: var(--text-2); font-size: 14px; line-height: 1.65; overflow-wrap: anywhere; }
+.recall__figure { display: block; width: min(100%, 560px); height: auto; margin: 10px 0; border-radius: 6px; background: #fff; }
+.recall__answer p { white-space: pre-line; margin: 0 0 12px; color: var(--text-2); font-size: 14px; line-height: 1.65; overflow-wrap: anywhere; }
 .recall__marks, .recall__footer { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .recall__footer { margin-top: 16px; }
 .recall__answer-actions { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; }

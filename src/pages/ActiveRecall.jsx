@@ -7,7 +7,7 @@ const BASE = '/prelims/active-recall'
 const SUBJECTS = [
   { id: 'polity', title: 'Polity', file: '/data/recall/polity.json' },
   { id: 'economy', title: 'Economy' },
-  { id: 'geography', title: 'Geography' },
+  { id: 'geography', title: 'Geography', file: '/data/recall/geography.json' },
   { id: 'ancient-history', title: 'Ancient History' },
   { id: 'medieval-history', title: 'Medieval History' },
   { id: 'modern-history', title: 'Modern History' },
@@ -287,11 +287,15 @@ function RecallPractice({ storageKey, cards, nextUrl }) {
     <section aria-label="Recall questions">
       <p className="recall__count">{countQuestions(cards.length)} · {correct + incorrect} marked</p>
       <div className="recall__cards">
-        {cards.map(({ id, question, answer }) => (
+        {cards.map(({ id, question, answer, figure, answerFigure }) => (
           <details key={id} className="recall__card">
-            <summary>{question}</summary>
+            <summary>
+              {question}
+              {figure && <RecallFigure figure={figure} />}
+            </summary>
             <div className="recall__answer">
               <p>{answer}</p>
+              {answerFigure && <RecallFigure figure={answerFigure} />}
               <div className="recall__answer-actions">
                 <div className="recall__marks" role="group" aria-label="Mark your answer">
                   <button type="button" className="btn recall__mark--right" aria-pressed={marks[id] === 'right'}
@@ -334,4 +338,9 @@ function RecallPractice({ storageKey, cards, nextUrl }) {
       </div>
     </section>
   )
+}
+
+
+function RecallFigure({ figure: { src, alt, width, height } }) {
+  return <img className="recall__figure" src={src} alt={alt} width={width} height={height} loading="lazy" />
 }
