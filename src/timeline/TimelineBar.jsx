@@ -9,6 +9,7 @@ const AXIS_H = 22
 const OPENING_MS = 5000
 const POLITICAL_OPENING_MS = 10_000
 const POLITICAL_STRETCH_MS = 30_000
+const POLITICAL_BRAKE_MS = 2_000
 const FIRST_SWEEP_MS = 6_000
 const easeOut = (progress) => 1 - (1 - progress) ** 2
 const lerp = (start, end, progress) => start + (end - start) * progress
@@ -128,7 +129,11 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
   const span = layoutEnd - layoutStart
   const politicalOpening = openingElapsed !== null && full && layoutStart === POLITICAL_OPENING_VIEW[0] && layoutEnd === POLITICAL_OPENING_VIEW[1]
   const openingRemaining = 1 - easeOut((openingElapsed ?? openingDuration) / openingDuration)
-  const stretchElapsed = openingElapsed ?? 0
+  const brakeStart = POLITICAL_OPENING_MS - POLITICAL_BRAKE_MS
+  const elapsed = openingElapsed ?? 0
+  const braking = Math.max(0, (elapsed - brakeStart) / POLITICAL_BRAKE_MS)
+  // Integrate a smooth drop in speed from full speed to zero.
+  const stretchElapsed = elapsed - POLITICAL_BRAKE_MS * braking ** 3 * (1 - braking / 2)
   const stretchProgress = easeOut(stretchElapsed / POLITICAL_STRETCH_MS)
   const panDistance = span * 0.085
   const distance = panDistance * openingRemaining
