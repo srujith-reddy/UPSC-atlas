@@ -113,7 +113,7 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
     const started = performance.now()
     setOpeningElapsed(0)
     function pan(now) {
-      const elapsed = Math.min(OPENING_MS, now - started)
+      const elapsed = Math.max(0, Math.min(OPENING_MS, now - started))
       setOpeningElapsed(elapsed)
       openingFrame.current = elapsed < OPENING_MS ? requestAnimationFrame(pan) : 0
     }
