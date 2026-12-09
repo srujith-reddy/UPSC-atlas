@@ -348,7 +348,7 @@ function Play({ run, setRun, round, region }) {
     }
     if (given == null) note = seconds ? 'Out of time' : ''
     const expected = run.mode === 'state' ? validStates.join(', ') : run.mode === 'locate' ? `${item.name}${item.states.size ? ` (${[...item.states].join(', ')})` : ''}` : item.name
-    const q = run.mode === 'locate' || run.mode === 'state' ? `${PROMPTS[run.mode].replace(' Tap the map.', '')} ${item.name}` : `${item.layerLabel}: ${PROMPTS[run.mode].toLowerCase()}`
+    const q = run.mode === 'locate' || run.mode === 'state' ? `${PROMPTS[run.mode]} ${item.name}${run.mode === 'state' ? '?' : ''}` : `${item.layerLabel}: ${PROMPTS[run.mode].toLowerCase()}`
     return { correct, points, row: { item, q, given, expected, correct, ms: ms == null ? null : Math.min(ms, (seconds || 9e9) * 1000), points, note, pin: answer.pin, path: answer.path } }
   }
 
@@ -367,7 +367,7 @@ function Play({ run, setRun, round, region }) {
   const left = useCountdown(seconds, run.index, !answered, () => (auto ? advanceWith(current())
     : check({ ...current(), timeout: true, at: run.mode === 'type' && typed.trim() ? performance.now() : run.pickedAt })))
   const choose = (i) => { if (!answered) setRun((r) => ({ ...r, choice: i, pickedAt: performance.now() })) }
-  useAnswerKeys(options ? options.length : 0, choose, answered ? next : (!auto && run.choice != null ? () => check(current()) : null), true)
+  useAnswerKeys(options ? options.length : 0, choose, auto ? () => advanceWith(current()) : answered ? next : (run.choice != null ? () => check(current()) : null), true)
 
   const a = run.answer
   const last = run.index === run.rounds.length - 1
@@ -425,7 +425,7 @@ function Play({ run, setRun, round, region }) {
             </div>
           </div>
         )}
-        {auto && ready && <p className="mpx__locked">Answer saved. You can change it until the time runs out.</p>}
+        {auto && ready && <p className="mpx__locked">Answer saved. Change it, or press Next to move on.</p>}
 
         {answered && (
           <div className={`px-feedback is-${a.correct ? 'right' : a.timeout ? 'late' : 'wrong'}`} role="status">
@@ -436,8 +436,15 @@ function Play({ run, setRun, round, region }) {
             {item.desc && <p className="px-feedback__desc">{item.desc}</p>}
           </div>
         )}
+        {auto && (
+          <div className="mpx__actions">
+            <p className="mpx__note">Detailed report will be available after the test.</p>
+            <button type="button" className="btn btn--primary" onClick={() => advanceWith(current())}>{last ? 'Finish' : 'Next'} <kbd>↵</kbd></button>
+          </div>
+        )}
         {!auto && (
           <div className="mpx__actions">
+            <p className="mpx__note">Detailed report will be available after the test.</p>
             {!answered
               ? <button type="button" className="btn btn--primary" disabled={!ready} onClick={() => check({ ...current(), at: run.mode === 'type' ? performance.now() : run.pickedAt })}>Check</button>
               : <button type="button" className="btn btn--primary" onClick={next} autoFocus>{last ? 'See report' : 'Next'} <kbd>↵</kbd></button>}
