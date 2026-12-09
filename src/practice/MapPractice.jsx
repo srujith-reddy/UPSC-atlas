@@ -384,8 +384,10 @@ function Play({ run, setRun, round, region }) {
       </div>
       {seconds > 0 && !answered && <TimerBar timeLeft={left} seconds={seconds} />}
       <div className="mpx__card">
-        <p className="px-card__kicker">{item.layerLabel}</p>
-        <h2 className="mpx__prompt">{PROMPTS[run.mode]}</h2>
+        <div className="mpx__qline">
+          <span className="mpx__kicker">{item.layerLabel}</span>
+          <h2 className="mpx__prompt">{PROMPTS[run.mode]}</h2>
+        </div>
         {(run.mode === 'locate' || run.mode === 'state') && <p className="mpx__target">{item.name}</p>}
 
         {run.mode === 'identify' && (
@@ -413,7 +415,7 @@ function Play({ run, setRun, round, region }) {
         {run.mode === 'locate' && !answered && !drawing && <p className="mpx__hint">{run.pin ? 'Tap again to move your pin.' : 'Tap the map to drop your pin.'}</p>}
         {drawing && !answered && (
           <div className="mpx__draw">
-            <p className="mpx__hint">Tap points along the river from source to mouth. Scored by how closely your line follows it and how much of it you cover.</p>
+            <p className="mpx__hint">Tap along the river, source to mouth.</p>
             <div className="mpx__drawtools">
               <span>{run.path?.length || 0} point{run.path?.length === 1 ? '' : 's'}</span>
               <button type="button" className="btn" disabled={!run.path?.length} onClick={() => setRun((r) => ({ ...r, path: r.path.slice(0, -1) }))}>Undo</button>
@@ -475,6 +477,7 @@ function PracticeMap({ region, run, round, onClick, onUnavailable }) {
   const el = useRef(null)
   const mref = useRef(null)
   const marker = useRef(null)
+  const framed = useRef(null)   // the round the camera was last framed for
   const cb = useRef({})
   cb.current = { onClick, onUnavailable }
   const [ready, setReady] = useState(false)
@@ -555,29 +558,40 @@ function PracticeMap({ region, run, round, onClick, onUnavailable }) {
       type: 'Feature', properties: { name: t.name, role }, geometry: { type: 'Point', coordinates: t.center } })) })
     if (map.getLayer('g-state-labels')) map.setLayoutProperty('g-state-labels', 'visibility', mode === 'state' && !answered ? 'none' : 'visible')
 
-    // a soft pulse around a point target, so it is found at a glance
+    // a soft pulse on a point or a small feature, so it is found at a glance without moving the map
     marker.current?.remove(); marker.current = null
-    if (target?.isPoint && (!answered || reviewItem)) {
+    const small = target && Math.max(target.box[2] - target.box[0], target.box[3] - target.box[1]) < (region === 'india' ? 1.5 : 5)
+    if (target && (target.isPoint || small) && (!answered || reviewItem)) {
       const dot = document.createElement('div')
       dot.className = 'mpx__pulse'
       marker.current = new maplibregl.Marker({ element: dot }).setLngLat(target.center).addTo(map)
     }
 
-    // camera: the target with enough surroundings to recognise it; decoys and pin included after answering
-    const pad = clearArea(el.current)
-    if (!target) {
-      if (region === 'india') map.fitBounds(VIEWS.india.bounds, { padding: clearArea(el.current, 10), duration: 500 })
-      else map.easeTo({ center: [20, 18], zoom: 1.2, duration: 500, padding: clearArea(el.current, 0) })
+    // camera: framed once when a round starts (around every feature it can ask about), then left where it is:
+    // questions never move the map, only the player does. Reviewing a report row shows that question.
+    const fit = (boxes, opts) => {
+      const b = boxes.reduce((acc, x) => [Math.min(acc[0], x[0]), Math.min(acc[1], x[1]), Math.max(acc[2], x[2]), Math.max(acc[3], x[3])])
+      map.fitBounds([[b[0], b[1]], [b[2], b[3]]], { padding: clearArea(el.current), duration: 600, ...opts })
+    }
+    if (reviewItem) {
+      const entry = run.log[run.reviewing]
+      const boxes = [reviewItem.box]
+      if (entry?.pin) boxes.push([...entry.pin, ...entry.pin])
+      for (const c of entry?.path || []) boxes.push([...c, ...c])
+      fit(boxes, { maxZoom: reviewItem.isPoint && !entry?.pin ? (region === 'india' ? 5.6 : 3.6) : region === 'india' ? 7.2 : 5 })
       return
     }
-    const boxes = [target.box, ...decoys.map((d) => d.box)]
-    const pin = answered ? run.answer.pin : reviewItem ? run.log[run.reviewing]?.pin : null
-    if (pin) boxes.push([...pin, ...pin])
-    const drawn = answered ? run.answer.path : reviewItem ? run.log[run.reviewing]?.path : null
-    for (const c of drawn || []) boxes.push([...c, ...c])
-    const b = boxes.reduce((acc, x) => [Math.min(acc[0], x[0]), Math.min(acc[1], x[1]), Math.max(acc[2], x[2]), Math.max(acc[3], x[3])])
-    const maxZoom = target.isPoint && !decoys.length && !run?.answer?.pin ? (region === 'india' ? 5.6 : 3.6) : region === 'india' ? 7.2 : 5
-    map.fitBounds([[b[0], b[1]], [b[2], b[3]]], { padding: pad, maxZoom, duration: 700 })
+    if (round) {
+      if (framed.current === run.rounds) return
+      framed.current = run.rounds
+      const boxes = run.rounds.flatMap((r) => [r.item.box, ...(r.options || []).map((o) => o.box)])
+      fit(boxes, { maxZoom: region === 'india' ? 6.5 : 4.5 })
+      return
+    }
+    if (run) return   // the report: stay put
+    framed.current = null
+    if (region === 'india') map.fitBounds(VIEWS.india.bounds, { padding: clearArea(el.current, 10), duration: 500 })
+    else map.easeTo({ center: [20, 18], zoom: 1.2, duration: 500, padding: clearArea(el.current, 0) })
   }, [ready, round, showTarget, answered, mode, region, reviewItem]) // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => {
