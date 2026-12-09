@@ -53,7 +53,7 @@ export default function MapPractice() {
 }
 
 const isLineItem = (item) => item.feature.features.some((f) => /Line/.test(f.geometry.type))
-const PROMPTS = { identify: 'Which feature is highlighted?', type: 'Name the highlighted feature', locate: 'Where is this? Tap the map.', state: 'Which State or UT is this in?' }
+const PROMPTS = { identify: 'Which feature is highlighted?', type: 'Name the highlighted feature', locate: 'Identify', state: 'Which State or UT has' }
 
 function Practice({ region }) {
   const navigate = useNavigate()
@@ -386,9 +386,11 @@ function Play({ run, setRun, round, region }) {
       <div className="mpx__card">
         <div className="mpx__qline">
           <span className="mpx__kicker">{item.layerLabel}</span>
-          <h2 className="mpx__prompt">{PROMPTS[run.mode]}</h2>
+          <h2 className="mpx__prompt">
+            {PROMPTS[run.mode]}
+            {(run.mode === 'locate' || run.mode === 'state') && <> <span className="mpx__place">{item.name}</span>{run.mode === 'state' && '?'}</>}
+          </h2>
         </div>
-        {(run.mode === 'locate' || run.mode === 'state') && <p className="mpx__target">{item.name}</p>}
 
         {run.mode === 'identify' && (
           <div className="px-options mpx__options">
@@ -463,7 +465,8 @@ function clearArea(container, base = 56) {
   for (const el of (container.closest('.mpx') || container).querySelectorAll('.mpx__panel, .mpx__play')) {
     const r = el.getBoundingClientRect()
     if (!r.width || !r.height) continue
-    if (r.width > box.width * 0.6) pad.bottom = Math.max(pad.bottom, box.bottom - r.top + base / 2)
+    // the question card sits at the bottom centre: keep the map above it, centred left to right
+    if (el.classList.contains('mpx__play') || r.width > box.width * 0.6) pad.bottom = Math.max(pad.bottom, box.bottom - r.top + base / 2)
     else if (r.left - box.left < box.width / 2) pad.left = Math.max(pad.left, r.right - box.left + base / 2)
     else pad.right = Math.max(pad.right, box.right - r.left + base / 2)
   }
