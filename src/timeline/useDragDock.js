@@ -2,7 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 
 // Lets a floating toolbar be dragged by a handle inside its parent, and remembers where it was left.
 // Returns props for the toolbar and for its handle. Double-click the handle to put it back.
-export function useDragDock(key) {
+export function useDragDock(key, label = 'Move these controls (drag, or arrow keys). Double-click to reset.') {
   const ref = useRef(null)
   const drag = useRef(null)
   const [pos, setPos] = useState(() => {
@@ -63,7 +63,7 @@ export function useDragDock(key) {
   return {
     dockProps: { ref, style: pos ? { left: pos.x, top: pos.y, right: 'auto', bottom: 'auto' } : undefined },
     handleProps: {
-      role: 'button', tabIndex: 0, 'aria-label': 'Move these controls (drag, or arrow keys). Double-click to reset.',
+      role: 'button', tabIndex: 0, 'aria-label': label,
       title: 'Drag to move · double-click to reset',
       onPointerDown, onPointerMove, onPointerUp, onPointerCancel: onPointerUp, onDoubleClick: reset, onKeyDown,
     },

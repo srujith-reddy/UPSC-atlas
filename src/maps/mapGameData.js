@@ -1,32 +1,62 @@
 const collection = (features) => ({ type: 'FeatureCollection', features })
 
+// Every named feature of a layer, one question per name, with its exact geometry. Approximate locations
+// (src "approx") are left out, so a question only ever shows a mapped boundary, line or surveyed point.
+const cache = new Map()
+async function fetchFile(file, signal) {
+  if (!cache.has(file)) {
+    cache.set(file, fetch('/data/' + file, { signal }).then((r) => {
+      if (!r.ok) throw new Error('Map features could not be loaded.')
+      return r.json()
+    }).catch((e) => { cache.delete(file); throw e }))
+  }
+  return (await cache.get(file)).features
+}
+
 export async function loadFeatures(layer, signal) {
   const files = [...new Set(['poly', 'line', 'pts', 'label_only'].map((key) => layer[key]).filter(Boolean))]
-  const sources = await Promise.all(files.map(async (file) => {
-    const response = await fetch('/data/' + file, { signal })
-    if (!response.ok) throw new Error('Map features could not be loaded.')
-    return (await response.json()).features
-  }))
+  const sources = await Promise.all(files.map((file) => fetchFile(file, signal)))
   const questions = new Map()
   for (const feature of sources.flat()) {
     const properties = feature.properties
     if (!properties?.name || !feature.geometry?.coordinates?.length) continue
+    if (properties.src === 'approx') continue
     if (layer.where && !layer.where.values.includes(properties[layer.where.key])) continue
     const name = properties.name.trim()
-    const question = questions.get(name) ?? { name, shapes: [], points: [], states: new Set(), names: new Set([name]) }
+    const question = questions.get(name) ?? { name, shapes: [], points: [], states: new Set(), names: new Set([name]), desc: '' }
     const type = feature.geometry.type
-    if (type === 'Point') question.points.push(feature)
+    if (type === 'Point' || type === 'MultiPoint') question.points.push(feature)
     else question.shapes.push(feature)
     for (const state of (properties.st || properties.state || '').split('|').filter(Boolean)) question.states.add(state.trim())
+    if (!question.desc && typeof properties.desc === 'string') question.desc = properties.desc
     if (typeof properties.alt_name === 'string') {
-      for (const alias of properties.alt_name.split(/[;|]/)) question.names.add(alias.trim())
+      for (const alias of properties.alt_name.split(/[;|]/)) if (alias.trim()) question.names.add(alias.trim())
     }
     questions.set(name, question)
   }
-  return [...questions.values()].map(({ shapes, points, ...question }) => ({
-    ...question,
-    feature: collection((shapes.length ? shapes : points).map(({ geometry }) => ({ type: 'Feature', geometry, properties: {} }))),
-  }))
+  return [...questions.values()].map(({ shapes, points, ...question }) => {
+    const feature = collection((shapes.length ? shapes : points).map(({ geometry }) => ({ type: 'Feature', geometry, properties: {} })))
+    const box = bbox(feature)
+    return { ...question, layerId: layer.id, layerLabel: layer.label, isPoint: !shapes.length, feature, box,
+      center: [(box[0] + box[2]) / 2, (box[1] + box[3]) / 2] }
+  })
+}
+
+export function bbox(feature) {
+  const b = [Infinity, Infinity, -Infinity, -Infinity]
+  const walk = (c) => {
+    if (typeof c[0] === 'number') { b[0] = Math.min(b[0], c[0]); b[1] = Math.min(b[1], c[1]); b[2] = Math.max(b[2], c[0]); b[3] = Math.max(b[3], c[1]) }
+    else c.forEach(walk)
+  }
+  for (const f of feature.features) walk(f.geometry.coordinates)
+  return b
+}
+
+// The features nearest to this one (by centre), skipping any that share its name: the options aspirants confuse
+export function nearest(pool, item, n) {
+  const names = new Set([...item.names].map(normalizeName))
+  return pool.filter((o) => o !== item && ![...o.names].some((x) => names.has(normalizeName(x))))
+    .map((o) => [o, kmBetween(o.center, item.center)]).sort((a, b) => a[1] - b[1]).slice(0, n).map(([o]) => o)
 }
 
 export function normalizeName(name) {

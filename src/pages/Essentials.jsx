@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import Icon from '../icons.jsx'
 import { useLiveVisitors } from '../liveVisitors.js'
 
 export default function Essentials() {
@@ -38,11 +39,17 @@ export default function Essentials() {
           </div>
         </Link>
       </section>
-      <section className="module-list essentials__games" aria-label="Games">
-        <Link to="/essentials/games" className="module module--live">
-          <span>Games</span><span className="pill pill--live">Play</span>
-        </Link>
-      </section>
+      <Link to="/essentials/practice" className="practice-banner">
+        <span className="practice-banner__icon"><Icon name="target" size={22} /></span>
+        <span className="practice-banner__body">
+          <strong>Practice</strong>
+          <span>Timed map and polity rounds: identify, locate and recall, with a review at the end.</span>
+        </span>
+        <span className="practice-banner__chips" aria-hidden>
+          <span>India map</span><span>World map</span><span>Polity Recall</span>
+        </span>
+        <Icon name="arrow" size={18} className="practice-banner__go" />
+      </Link>
     </div>
   )
 }

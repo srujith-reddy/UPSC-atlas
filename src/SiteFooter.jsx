@@ -3,7 +3,7 @@ import Icon from './icons.jsx'
 
 const COLUMNS = [
   { title: 'Prelims', links: [['/prelims/syllabus', 'Syllabus'], ['/prelims/pyq', 'Previous year questions'], ['/prelims/active-recall', 'Active Recall']] },
-  { title: 'Essentials', links: [['/essentials/maps/india', 'India Atlas'], ['/essentials/maps/world', 'World Atlas'], ['/essentials/timeline', 'History timeline']] },
+  { title: 'Essentials', links: [['/essentials/maps/india', 'India Atlas'], ['/essentials/maps/world', 'World Atlas'], ['/essentials/timeline', 'History timeline'], ['/essentials/practice', 'Practice']] },
   { title: 'UPSCAtlas', links: [['/about', 'About'], ['/account', 'My progress'], ['/mains', 'Mains (planned)']] },
 ]
 

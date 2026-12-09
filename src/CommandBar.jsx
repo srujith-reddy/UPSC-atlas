@@ -14,6 +14,7 @@ const NAV = {
   home: ['/', 'Home'], prelims: ['/prelims', 'Prelims'], mains: ['/mains', 'Mains'], essentials: ['/essentials', 'Essentials'],
   pyq: ['/prelims/pyq', 'Prelims PYQs'], india: ['/essentials/maps/india', 'India map'], world: ['/essentials/maps/world', 'World map'],
   timeline: ['/essentials/timeline', 'History timeline (ancient & medieval)'],
+  practice: ['/essentials/practice', 'Practice: map and polity rounds'], polity: ['/essentials/practice/polity', 'Polity Recall'],
 }
 
 const key = (s) => s.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]/g, '')
@@ -301,6 +302,7 @@ const GUIDE = [
     ['/pyq', 'Prelims previous year questions'],
     ['/india', 'India map'], ['/world', 'World map'],
     ['/timeline', 'History timeline (ancient & medieval)'],
+    ['/practice', 'Practice: timed map and polity rounds'], ['/polity', 'Polity Recall'],
     ['/prelims', 'Prelims'], ['/mains', 'Mains'], ['/essentials', 'Essentials'], ['/home', 'Home'],
   ]],
   ['Tools', [

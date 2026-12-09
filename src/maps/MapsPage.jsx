@@ -6,6 +6,9 @@ import { addIcons, addThematic, addTopLabels, baseStyle, highlight, interactiveI
 import StatePanel from './StatePanel.jsx'
 import Sign from './Sign.jsx'
 import SheetGrip from './SheetGrip.jsx'
+import Spinner from '../Spinner.jsx'
+import { getTheme } from '../theme.js'
+import { useDragDock } from '../timeline/useDragDock.js'
 import { matchFeatures, fuzzyName } from '../CommandBar.jsx'
 
 const DATA = '/data/'
@@ -51,7 +54,7 @@ function groupRows(rows) {
   return Object.entries(g).sort(([a], [b]) => a.localeCompare(b))
 }
 
-// a world-sized polygon with the selected states cut out: dims everything except them
+// a world-sized polygon with India cut out: dims everything outside India
 function maskAround(features) {
   const holes = []
   for (const f of features) {
@@ -96,11 +99,18 @@ export default function MapsPage() {
   const [visible, setVisible] = useState(() => Object.fromEntries(items.map((i) => [i.id, i.on])))
   const [hillshade, setHillshade] = useState(true)
   const [selected, setSelected] = useState(null)
+  const [stateAside, setStateAside] = useState(false)   // state profile moved to the side by the user
+  const atlasRef = useRef(null)
+  const selectedRef = useRef(null)
+  selectedRef.current = selected
+  const returnTo = useRef(null)  // where the user was before a place card opened: camera, panels, scroll positions
+  const panelOpenRef = useRef(true)
   const [query, setQuery] = useState('')
   const [tab, setTab] = useState('layers')
   const [hidden, setHidden] = useState({})        // per-feature toggles: { layerId: { rowKey: {id, name} } }
   const [openIdx, setOpenIdx] = useState({})      // expanded layers in the Index tab
   const [panelOpen, setPanelOpen] = useState(() => !isMobileMap())
+  useEffect(() => { panelOpenRef.current = panelOpen }, [panelOpen])
   const [jump, setJump] = useState(null)          // { tab, id }: scroll to (and flash) a layer row after switching tabs
   const [err, setErr] = useState(null)
   const [selStates, setSelStates] = useState([])  // states / UTs picked by double-click, in order
@@ -308,11 +318,13 @@ export default function MapsPage() {
       if (!feats.length) {
         if (region === 'india') {
           const st = map.queryRenderedFeatures(e.point, { layers: ['india-land'] })[0]
-          setSelected(st ? { layer: 'states', props: { name: st.properties.name, type: 'State / Union Territory', src: 'official-state' } } : null)
+          if (st) openInfo({ layer: 'states', props: { name: st.properties.name, type: 'State / Union Territory', src: 'official-state' } })
+          else closeInfo()
         } else {
           const c = map.queryRenderedFeatures(e.point, { layers: ['countries-fill'] })[0]
-          setSelected(c ? { layer: 'countries', props: { name: c.properties.name, type: 'Country', capital: c.properties.capital,
-            continent: c.properties.continent, subregion: c.properties.subregion, src: 'ne' } } : null)
+          if (c) openInfo({ layer: 'countries', props: { name: c.properties.name, type: 'Country', capital: c.properties.capital,
+            continent: c.properties.continent, subregion: c.properties.subregion, src: 'ne' } })
+          else closeInfo()
         }
         return
       }
@@ -320,7 +332,7 @@ export default function MapsPage() {
       const area = (f) => { const b = bboxOf(f.geometry); return (b[2] - b[0]) * (b[3] - b[1]) }
       const f = [...feats].sort((a, b) => rank(a) - rank(b) || area(a) - area(b))[0]
       const layer = items.find((it) => f.layer.id.startsWith(it.id + '-'))?.id
-      setSelected({ layer, props: f.properties })
+      openInfo({ layer, props: f.properties })
     }
     const onMove = (e) => {
       const ids = clickable.filter((id) => map.getLayer(id))
@@ -370,7 +382,11 @@ export default function MapsPage() {
     if (!map || !ready || region !== 'india' || !map.getSource('states')) return
     if (!map.getSource('sel-mask')) {
       map.addSource('sel-mask', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } })
-      map.addLayer({ id: 'state-mask', type: 'fill', source: 'sel-mask', paint: { 'fill-color': '#04060a', 'fill-opacity': 0.66 } })
+      // dimming = everything outside India (one polygon with India cut out) + every unselected state.
+      // (Cutting each selected state out of one big polygon breaks when two selected states share a border.)
+      const dim = getTheme() === 'light' ? { 'fill-color': '#eef1f5', 'fill-opacity': 0.78 } : { 'fill-color': '#04060a', 'fill-opacity': 0.66 }
+      map.addLayer({ id: 'state-mask', type: 'fill', source: 'sel-mask', paint: { ...dim, 'fill-antialias': false } })
+      map.addLayer({ id: 'state-dim', type: 'fill', source: 'states', filter: ['==', ['get', 'name'], '__none__'], paint: { ...dim, 'fill-antialias': false } })
       // one soft halo + one solid line: steady at every zoom (no blur)
       map.addLayer({ id: 'state-glow', type: 'line', source: 'states', filter: ['==', ['get', 'name'], '__none__'],
         layout: { 'line-join': 'round', 'line-cap': 'round' }, paint: { 'line-color': '#22d3ee', 'line-width': 5, 'line-opacity': 0.22 } })
@@ -379,14 +395,15 @@ export default function MapsPage() {
       map.addLayer({ id: 'state-active', type: 'line', source: 'states', filter: ['==', ['get', 'name'], '__none__'],
         layout: { 'line-join': 'round', 'line-cap': 'round' }, paint: { 'line-color': '#fde047', 'line-width': 2 } })
     }
-    for (const id of ['state-mask', 'state-glow', 'state-focus', 'state-active']) map.moveLayer(id)
+    for (const id of ['state-mask', 'state-dim', 'state-glow', 'state-focus', 'state-active']) map.moveLayer(id)
     const inSel = ['in', ['get', 'name'], ['literal', selStates]]
     for (const id of ['state-glow', 'state-focus']) map.setFilter(id, inSel)
+    map.setFilter('state-dim', selStates.length ? ['!', inSel] : ['==', ['get', 'name'], '__none__'])
     map.setFilter('state-active', ['==', ['get', 'name'], activeState || '__none__'])
     let cancelled = false
-    getJSON('india/states.geojson').then((fc) => {
+    getJSON('india/outline.geojson').then((fc) => {
       if (cancelled || !map.getSource('sel-mask')) return
-      map.getSource('sel-mask').setData(maskAround(fc.features.filter((f) => selStates.includes(f.properties.name))))
+      map.getSource('sel-mask').setData(selStates.length ? maskAround(fc.features) : { type: 'FeatureCollection', features: [] })
     })
     return () => { cancelled = true }
   }, [selStates, activeState, ready, region, data])
@@ -407,7 +424,8 @@ export default function MapsPage() {
 
   function openState(name) {
     if (isMobileMap()) setPanelOpen(false)
-    setSelected(null) // the double-click's first click may have opened a feature card
+    closeInfo() // the double-click's first click may have opened a feature card
+    setStateAside(false)
     setActiveState(name)
     setSelStates((cur) => {
       const next = cur.includes(name) ? cur : [...cur, name]
@@ -427,6 +445,27 @@ export default function MapsPage() {
   function clearStates() {
     setSelStates([])
     setActiveState(null)
+  }
+
+  // Open a place card. The first card remembers the view it was opened from, so Back can return to it exactly.
+  function openInfo(sel) {
+    if (!selectedRef.current) {
+      const map = mapRef.current
+      const scrolls = [...(atlasRef.current?.querySelectorAll('*') || [])].filter((el) => el.scrollTop > 0).map((el) => [el, el.scrollTop])
+      returnTo.current = { camera: map ? { center: map.getCenter(), zoom: map.getZoom() } : null, panelOpen: panelOpenRef.current, scrolls }
+    }
+    if (isMobileMap()) setPanelOpen(false)   // on a phone the card is the only sheet on screen
+    setSelected(sel)
+  }
+  function closeInfo() { setSelected(null); returnTo.current = null }
+  function backFromInfo() {
+    const r = returnTo.current
+    closeInfo()
+    if (!r) return
+    setPanelOpen(r.panelOpen)
+    if (r.camera) mapRef.current?.flyTo({ ...r.camera, duration: 700 })
+    // restore scroll positions once the panels are back on screen
+    requestAnimationFrame(() => requestAnimationFrame(() => { for (const [el, top] of r.scrolls) if (el.isConnected) el.scrollTop = top }))
   }
 
   function pickByName(name) {
@@ -571,7 +610,7 @@ export default function MapsPage() {
     if (isMobileMap()) setPanelOpen(false)
     setVisible((v) => ({ ...v, [r.layer]: true }))
     if (hidden[r.layer]?.[rowKey(r.props)]) toggleFeature(r, true)
-    setSelected({ layer: r.layer, props: r.props })
+    openInfo({ layer: r.layer, props: r.props })
     if (!map) return
     const [x0, y0, x1, y1] = r.bbox
     const padding = mapPadding(map, { top: 80, bottom: 80, left: panelOpen ? 380 : 60, right: selStates.length ? 400 : 60 }, 0.36)
@@ -613,13 +652,12 @@ export default function MapsPage() {
   }, [jump, tab, indexLayers.length])
 
   return (
-    <div className={`atlas${region === 'india' && selStates.length ? ' has-states' : ''}${panelOpen ? ' has-browser' : ''}${selected ? ' has-info' : ''}`}>
+    <div ref={atlasRef} className={`atlas${region === 'india' && selStates.length ? ' has-states' : ''}${panelOpen ? ' has-browser' : ''}${selected ? ' has-info' : ''}`}>
       <div className="atlas__mobile-tools" role="group" aria-label="Map controls">
         <div className="seg" aria-label="Map region" role="group">
           <button aria-pressed={region === 'india'} className={region === 'india' ? 'is-on' : ''} onClick={() => navigate('/essentials/maps/india')}>India</button>
           <button aria-pressed={region === 'world'} className={region === 'world' ? 'is-on' : ''} onClick={() => navigate('/essentials/maps/world')}>World</button>
         </div>
-        <Link className="btn atlas__game" to={`/essentials/maps/${region}/game`}>Game</Link>
         <button className="atlas__browse" aria-expanded={panelOpen} aria-controls="atlas-browser"
           onClick={() => setPanelOpen((open) => !open)}>{panelOpen ? 'Close browser' : 'Search & layers'}</button>
       </div>
@@ -627,7 +665,6 @@ export default function MapsPage() {
         <SheetGrip label="Search and layers" peek={84} />
         <div className="atlas__head">
           <Link to="/essentials" className="crumb">Essentials / Atlas</Link>
-          <Link className="btn atlas__game" to={`/essentials/maps/${region}/game`}>Map game</Link>
           <div className="seg">
             <button className={region === 'india' ? 'is-on' : ''} onClick={() => navigate('/essentials/maps/india')}>India</button>
             <button className={region === 'world' ? 'is-on' : ''} onClick={() => navigate('/essentials/maps/world')}>World</button>
@@ -752,12 +789,15 @@ export default function MapsPage() {
       </button>
 
       <div ref={mapEl} className="atlas__map" />
+      {ready && items.some((it) => visible[it.id] && !it.base && !data[it.id] && !failedRef.current.has(it.id)) && (
+        <div className="atlas__busy" role="status"><Spinner size={14} /> Loading layers…</div>
+      )}
       {!ready && <div className="loading" role="status">
-        {mapUnavailable ? 'The interactive map is unavailable. You can still search and browse places.' : 'Loading map…'}
+        {mapUnavailable ? 'The interactive map is unavailable. You can still search and browse places.' : <><Spinner size={16} /> Loading map…</>}
       </div>}
 
       {region === 'india' && selStates.length > 0 && (
-        <aside className="state-side">
+        <aside className={`state-side${stateAside || selected ? ' is-aside' : ''}`} aria-hidden={stateAside || selected ? true : undefined}>
           <SheetGrip label="State profile" peek={110} />
           <div className="state-side__bar">
             <div className="state-chips">
@@ -769,14 +809,24 @@ export default function MapsPage() {
               ))}
             </div>
             <button className="state-side__clear" onClick={clearStates}>Clear</button>
+            <button className="state-side__aside" onClick={() => setStateAside(true)} aria-label="Move the state profile to the side" title="Move to the side">
+              <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="m6 4 4 4-4 4M13 3v10" /></svg>
+            </button>
           </div>
           {activeState && <StatePanel key={activeState} name={activeState} onPick={pickByName} />}
           <p className="state-side__hint">Double-click more states to compare; click anywhere outside them to clear. The panel shows the most recently picked one.</p>
         </aside>
       )}
 
-      {selected && <InfoCard sel={selected} items={items} shifted={region === 'india' && selStates.length > 0} onClose={() => setSelected(null)}
-        onState={region === 'india' && selected.layer === 'states' ? () => { openState(selected.props.name); setSelected(null) } : null} />}
+      {region === 'india' && selStates.length > 0 && stateAside && !selected && (
+        <button type="button" className="state-tab" onClick={() => setStateAside(false)} aria-label="Show the state profile">
+          <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="m10 4-4 4 4 4" /></svg>
+          <span>{activeState || selStates[selStates.length - 1]}{selStates.length > 1 ? ` +${selStates.length - 1}` : ''}</span>
+        </button>
+      )}
+
+      {selected && <InfoCard sel={selected} items={items} onClose={closeInfo} onBack={returnTo.current ? backFromInfo : null}
+        onState={region === 'india' && selected.layer === 'states' ? () => openState(selected.props.name) : null} />}
     </div>
   )
 }
@@ -795,13 +845,23 @@ const FIELDS = [
   ['ele_high_m', 'Highest elevation (m)'], ['parent', 'Part of'],
 ]
 
-function InfoCard({ sel, items, onClose, onState, shifted }) {
+function InfoCard({ sel, items, onClose, onBack, onState }) {
   const p = sel.props
   const it = items.find((i) => i.id === sel.layer)
+  const dock = useDragDock('upscatlas.infoPos', 'Move the place details (drag, or arrow keys). Double-click to put it back.')
   return (
-    <div className={`info${shifted ? ' info--shifted' : ''}`}>
+    <div className="info" {...dock.dockProps}>
       <SheetGrip label="Place details" peek={104} />
-      <button className="info__x" onClick={onClose} aria-label="Close place details">×</button>
+      <div className="info__bar">
+        {onBack && (
+          <button type="button" className="info__back" onClick={onBack} title="Back to where you were">
+            <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="M10 3 5 8l5 5" /></svg>
+            Back
+          </button>
+        )}
+        <span className="info__grip" {...dock.handleProps}><i /><i /><i /><i /><i /><i /></span>
+        <button className="info__x" onClick={onClose} aria-label="Close place details">×</button>
+      </div>
       <span className="info__kind" style={{ color: it?.color }}>{it?.label || p.type}</span>
       <h2>{p.name}</h2>
       <dl>

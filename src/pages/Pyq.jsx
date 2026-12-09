@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
+import Spinner from '../Spinner.jsx'
 import { Link, useLocation, useNavigate, useSearchParams } from 'react-router-dom'
 import { useHistoryView } from '../useRouteScroll.js'
 import PyqAnalysis from './PyqAnalysis.jsx'
@@ -54,10 +55,7 @@ const supplementalRequests = new Map()
 
 function loadSupplemental(exam) {
   if (!supplementalRequests.has(exam)) {
-    const request = fetch(`/data/pyq/${exam}.json`).then((response) => {
-      if (!response.ok) throw new Error(`Could not load ${exam} questions`)
-      return response.json()
-    }).then(({ papers }) => papers).catch((error) => {
+    const request = getJson(`/data/pyq/${exam}.json`).then(({ papers }) => papers).catch((error) => {
       supplementalRequests.delete(exam)
       throw error
     })
@@ -95,11 +93,23 @@ const STORE = 'pyq-progress-v1'
 const LETTERS = ['a', 'b', 'c', 'd', 'e']
 const NO_QUESTIONS = []
 
+// fetch JSON, retrying a flaky network twice before giving up
+async function getJson(url, tries = 3) {
+  for (let i = 0; ; i++) {
+    try {
+      const response = await fetch(url)
+      if (!response.ok) throw new Error(`${url}: ${response.status}`)
+      return await response.json()
+    } catch (error) {
+      if (i >= tries - 1) throw error
+      await new Promise((r) => setTimeout(r, 600 * (i + 1)))
+    }
+  }
+}
+
 async function loadTagData() {
   const [catalog, index] = await Promise.all(['tags', 'question-tags'].map(async (file) => {
-    const response = await fetch(`/data/pyq/${file}.json`)
-    if (!response.ok) throw new Error(`Could not load PYQ ${file}`)
-    return response.json()
+    return getJson(`/data/pyq/${file}.json`)
   }))
   if (catalog.version !== 2 || catalog.version !== index.version) throw new Error('PYQ tag versions do not match')
 
@@ -146,6 +156,8 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
   const [supplemental, setSupplemental] = useState({})
   const [tags, setTags] = useState(null)
   const [tagLoadFailed, setTagLoadFailed] = useState(false)
+  const [loadFailed, setLoadFailed] = useState({})   // paper id -> true when its question file could not be loaded
+  const [reloadKey, setReloadKey] = useState(0)
   const [{ mode, idx, limit }, setQuestionView] = useHistoryView('pyq-questions', { mode: 'list', idx: 0, limit: 40 })
   const setMode = (value) => setQuestionView((current) => ({ ...current, mode: value }))
   const setIdx = (step) => setQuestionView((current) => ({ ...current, idx: current.idx + step }))
@@ -158,14 +170,13 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
   useEffect(() => {
     const p = PAPERS.find((x) => x.id === paper)
     if (data[paper]) return
-    fetch(p.file)
-      .then((r) => (r.ok ? r.json() : Promise.reject(new Error(`${r.status}`))))
+    let active = true
+    setLoadFailed((f) => ({ ...f, [paper]: false }))
+    getJson(p.file)
       .then(async (bank) => {
         if (paper !== 'gs') return bank
         try {
-          const response = await fetch('/data/pyq/cse-1995-2010.json')
-          if (!response.ok) throw new Error('Could not load the CSE archive')
-          const archive = await response.json()
+          const archive = await getJson('/data/pyq/cse-1995-2010.json')
           return {
             ...bank,
             questions: [...bank.questions, ...archive.questions],
@@ -174,9 +185,11 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
           return { ...bank, archiveUnavailable: true }
         }
       })
+      // a failed load is not cached as "no questions": it shows a retry button instead
       .then((j) => setData((d) => ({ ...d, [paper]: j })))
-      .catch(() => setData((d) => ({ ...d, [paper]: { questions: [], meta: {} } })))
-  }, [paper, data])
+      .catch(() => { if (active) setLoadFailed((f) => ({ ...f, [paper]: true })) })
+    return () => { active = false }
+  }, [paper, data, reloadKey])
 
   useEffect(() => {
     let active = true
@@ -205,7 +218,7 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
   const all = useMemo(() => {
     const assignments = tags?.assignments[paper]
     const selected = source.split(',').flatMap((exam) => (
-      exam === 'cse' ? questions : (tags ? supplemental[exam]?.[paper] ?? NO_QUESTIONS : NO_QUESTIONS)
+      exam === 'cse' ? questions : supplemental[exam]?.[paper] ?? NO_QUESTIONS
     ))
     return selected.map((question) => {
       const assignment = assignments?.[question.id]
@@ -383,6 +396,17 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
               </div>
             </div>
 
+            {allYears.length === 0 && (
+              <div className="pyqx__row pyqx__row--years">
+                <span className="pyqx__label">Year</span>
+                {loadFailed[paper] ? (
+                  <span className="pyqx__loadmsg">Questions could not be loaded.
+                    <button type="button" className="btn" onClick={() => setReloadKey((k) => k + 1)}>Try again</button></span>
+                ) : (!data[paper] || activeBanks.some((exam) => !Object.hasOwn(supplemental, exam))) ? (
+                  <span className="pyqx__loadmsg" role="status"><Spinner size={14} /> Loading years…</span>
+                ) : <span className="pyqx__loadmsg">No questions for the selected exams.</span>}
+              </div>
+            )}
             {allYears.length > 0 && (
               <div className="pyqx__row pyqx__row--years">
                 <span className="pyqx__label" id="pyq-years">Year</span>

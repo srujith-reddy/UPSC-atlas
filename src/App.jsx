@@ -1,10 +1,11 @@
 import { lazy, Suspense, useEffect } from 'react'
-import { Link, NavLink, Route, Routes, useLocation } from 'react-router-dom'
+import { Link, Navigate, NavLink, Route, Routes, useLocation, useParams } from 'react-router-dom'
 import Home from './pages/Home.jsx'
 import Phase from './pages/Phase.jsx'
 import Syllabus from './pages/Syllabus.jsx'
 import Essentials from './pages/Essentials.jsx'
-import EssentialsGames from './pages/EssentialsGames.jsx'
+import PracticeHub from './practice/PracticeHub.jsx'
+import Spinner from './Spinner.jsx'
 import Pyq from './pages/Pyq.jsx'
 import CommandBar from './CommandBar.jsx'
 import Timer from './Timer.jsx'
@@ -27,8 +28,8 @@ if (typeof window !== 'undefined') {
   if ('requestIdleCallback' in window) window.requestIdleCallback(warm, { timeout: 6000 })
   else setTimeout(warm, 3000)
 }
-const PolityGame = lazy(() => import('./pages/PolityGame.jsx'))
-const MapGame = lazy(() => import('./maps/MapGame.jsx'))
+const PolityPractice = lazy(() => import('./practice/PolityPractice.jsx'))
+const MapPractice = lazy(() => import('./practice/MapPractice.jsx'))
 const TimelinePage = lazy(() => import('./timeline/TimelinePage.jsx'))
 
 const NAV = [
@@ -48,7 +49,7 @@ export default function App() {
   }, [])
   useEffect(() => { joinLiveVisitors() }, [])
   const { user } = useAccount()
-  const fullBleed = pathname.startsWith('/essentials/maps') || pathname.startsWith('/essentials/timeline') || pathname.startsWith('/prelims/active-recall/')
+  const fullBleed = pathname.startsWith('/essentials/maps') || pathname.startsWith('/essentials/practice/map') || pathname.startsWith('/essentials/timeline') || pathname.startsWith('/prelims/active-recall/')
   return (
     <div className={`app ${fullBleed ? 'app--full' : ''}`}>
       <header className="topbar">
@@ -76,7 +77,7 @@ export default function App() {
           <Route path="/" element={<Home />} />
           <Route path="/prelims" element={<Phase phase="prelims" />} />
           <Route path="/prelims/syllabus" element={<Syllabus />} />
-          <Route path="/prelims/active-recall/:subject?/:chapter?/:section?" element={<Suspense fallback={null}><ActiveRecall /></Suspense>} />
+          <Route path="/prelims/active-recall/:subject?/:chapter?/:section?" element={<Suspense fallback={<PageLoader label="Loading Active Recall…" />}><ActiveRecall /></Suspense>} />
           <Route path="/prelims/pyq" element={<Pyq />} />
           <Route path="/prelims/pyq/questions" element={<Pyq showQuestions />} />
           <Route path="/prelims/pyq/test" element={<Pyq takeTest />} />
@@ -84,12 +85,15 @@ export default function App() {
           <Route path="/about" element={<About />} />
           <Route path="/mains" element={<Phase phase="mains" />} />
           <Route path="/essentials" element={<Essentials />} />
-          <Route path="/essentials/games" element={<EssentialsGames />} />
-          <Route path="/essentials/games/polity" element={<Suspense fallback={null}><PolityGame /></Suspense>} />
+          <Route path="/essentials/practice" element={<PracticeHub />} />
+          <Route path="/essentials/practice/polity" element={<Suspense fallback={<PageLoader label="Loading Polity Recall…" />}><PolityPractice /></Suspense>} />
+          <Route path="/essentials/practice/map/:region" element={<Suspense fallback={<PageLoader label="Loading map practice…" />}><MapPractice /></Suspense>} />
+          <Route path="/essentials/games" element={<Navigate to="/essentials/practice" replace />} />
+          <Route path="/essentials/games/polity" element={<Navigate to="/essentials/practice/polity" replace />} />
           <Route path="/essentials/maps" element={<ThemedMaps />} />
           <Route path="/essentials/maps/:region" element={<ThemedMaps />} />
-          <Route path="/essentials/maps/:region/game" element={<Suspense fallback={null}><MapGame /></Suspense>} />
-          <Route path="/essentials/timeline" element={<Suspense fallback={null}><TimelinePage /></Suspense>} />
+          <Route path="/essentials/maps/:region/game" element={<OldGameRedirect />} />
+          <Route path="/essentials/timeline" element={<Suspense fallback={<PageLoader label="Loading the timeline…" />}><TimelinePage /></Suspense>} />
           <Route path="*" element={<Home />} />
         </Routes>
       </main>
@@ -121,5 +125,15 @@ function ThemeSwitch() {
 // The map's base colours are baked into its style, so it is rebuilt when the theme changes
 function ThemedMaps() {
   const [theme] = useTheme()
-  return <Suspense fallback={null}><MapsPage key={theme} /></Suspense>
+  return <Suspense fallback={<PageLoader label="Loading the Atlas…" />}><MapsPage key={theme} /></Suspense>
+}
+
+// Shown while a section's code is downloading
+function PageLoader({ label }) {
+  return <div className="page-loader" role="status"><Spinner size={26} /><span>{label}</span></div>
+}
+
+function OldGameRedirect() {
+  const { region } = useParams()
+  return <Navigate to={`/essentials/practice/map/${region === 'world' ? 'world' : 'india'}`} replace />
 }

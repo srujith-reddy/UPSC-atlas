@@ -6,6 +6,7 @@ import { REGIONS } from './data/regions.js'
 import { fmtYear } from './scale.js'
 import { riversFor } from './rivers.js'
 import { useTheme } from '../theme.js'
+import Spinner from '../Spinner.jsx'
 
 const EMPTY = { type: 'FeatureCollection', features: [] }
 const KIND_COLOR = { capital: '#fde047', battle: '#f87171', site: '#93c5fd', city: '#e5e7eb', port: '#67e8f9', temple: '#fbbf24' }
@@ -206,6 +207,7 @@ export default function HistoryMap({ entry, part, map: spec, color, route, route
   return (
     <div className="hmap">
       <div ref={el} className="hmap__map" />
+      {(!ready || !shapes) && <div className="hmap__loading" role="status"><Spinner size={16} /> Loading map…</div>}
       {!part && plan.rows.length > 1 && (
         <div className="hmap__pick" role="tablist" aria-label="Kingdom shown on the map">
           <button className={!focus ? 'is-on' : ''} onClick={() => setFocus(null)}>All</button>
