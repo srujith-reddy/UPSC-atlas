@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { recordRound } from '../progress.js'
 
 // Shared pieces of the Practice games: option chips, the score bar, the answer timer and the results screen.
 
@@ -79,14 +80,17 @@ export function Hud({ index, total, score, streak, timeLeft, seconds, onQuit }) 
             <b>{secs}</b>
           </span>
         )}
-        {onQuit && <button type="button" className="px-hud__quit" onClick={onQuit}>End</button>}
+        {onQuit && <button type="button" className="px-hud__quit" onClick={onQuit} title="End this round and see the report">
+          <svg viewBox="0 0 16 16" width="12" height="12" aria-hidden><rect x="3" y="3" width="10" height="10" rx="2" fill="currentColor" /></svg>End</button>}
       </div>
       <div className="px-hud__bar" aria-hidden><i style={{ width: `${(index / total) * 100}%` }} /></div>
     </div>
   )
 }
 
-export function Results({ log, score, bestKey, onAgain, onRetryWrong, onSetup, renderRow, extra }) {
+// End-of-round report: a summary, then every question with the answer given, the right answer, time and points.
+// log rows: { q, given, expected, correct, ms, points, note? }
+export function Report({ title, log, score, bestKey, onAgain, onRetryWrong, onSetup, onRow, activeRow }) {
   const right = log.filter((r) => r.correct).length
   const pct = log.length ? Math.round((right / log.length) * 100) : 0
   const bestStreak = log.reduce((acc, r) => { const s = r.correct ? acc.cur + 1 : 0; return { cur: s, max: Math.max(acc.max, s) } }, { cur: 0, max: 0 }).max
@@ -94,10 +98,13 @@ export function Results({ log, score, bestKey, onAgain, onRetryWrong, onSetup, r
   const avg = timed.length ? (timed.reduce((a, r) => a + r.ms, 0) / timed.length / 1000).toFixed(1) : null
   const [prevBest] = useState(() => (bestKey ? getBest(bestKey) : null))
   useEffect(() => { if (bestKey) saveBest(bestKey, pct) }, [bestKey, pct])
+  useEffect(() => { recordRound(bestKey, right, log.length, score) }, []) // eslint-disable-line react-hooks/exhaustive-deps
   const newBest = Boolean(bestKey) && pct > 0 && (prevBest == null || pct > prevBest)
   const wrong = log.length - right
+  const skipped = log.filter((r) => r.given == null).length
   return (
     <div className="px-results">
+      {title && <p className="px-results__kicker">{title}</p>}
       <div className="px-results__head">
         <div className="px-results__ring" style={{ '--pct': pct }}>
           <svg viewBox="0 0 36 36" aria-hidden><circle cx="18" cy="18" r="15.5" pathLength="100" />
@@ -107,9 +114,9 @@ export function Results({ log, score, bestKey, onAgain, onRetryWrong, onSetup, r
         <dl className="px-results__stats">
           <div><dt>Score</dt><dd>{score}</dd></div>
           <div><dt>Correct</dt><dd>{right} / {log.length}</dd></div>
+          <div><dt>Unanswered</dt><dd>{skipped}</dd></div>
           <div><dt>Best streak</dt><dd>{bestStreak}</dd></div>
           {avg && <div><dt>Avg. time</dt><dd>{avg} s</dd></div>}
-          {extra}
         </dl>
       </div>
       {newBest && log.length > 0 && <p className="px-results__best">New personal best for this set.</p>}
@@ -118,15 +125,41 @@ export function Results({ log, score, bestKey, onAgain, onRetryWrong, onSetup, r
         <button type="button" className={`btn${wrong > 0 && onRetryWrong ? '' : ' btn--primary'}`} onClick={onAgain}>Play again</button>
         <button type="button" className="btn" onClick={onSetup}>Change set</button>
       </div>
-      <h3 className="px-results__title">Review</h3>
-      <ol className="px-review">
-        {log.map((r, i) => (
-          <li key={i} className={r.correct ? 'is-right' : 'is-wrong'}>
-            <span className="px-review__mark" aria-label={r.correct ? 'Correct' : 'Wrong'}>{r.correct ? '✓' : '✕'}</span>
-            <div className="px-review__body">{renderRow(r, i)}</div>
-          </li>
-        ))}
-      </ol>
+      <h3 className="px-results__title">Question-wise report{onRow && <small> · select a row to see it on the map</small>}</h3>
+      <div className="px-qreport" role="table" aria-label="Question-wise report">
+        <div className="px-qreport__row px-qreport__row--head" role="row">
+          <span role="columnheader">#</span><span role="columnheader">Question</span><span role="columnheader">Your answer</span>
+          <span role="columnheader">Correct answer</span><span role="columnheader">Time</span><span role="columnheader">Points</span>
+        </div>
+        {log.map((r, i) => {
+          const Row = onRow ? 'button' : 'div'
+          return (
+            <Row key={i} type={onRow ? 'button' : undefined} role="row" onClick={onRow ? () => onRow(i) : undefined}
+              className={`px-qreport__row ${r.correct ? 'is-right' : r.given == null ? 'is-skip' : 'is-wrong'}${activeRow === i ? ' is-active' : ''}`}>
+              <span role="cell" className="px-qreport__n">
+                <i aria-label={r.correct ? 'Correct' : r.given == null ? 'Not answered' : 'Wrong'}>{r.correct ? '✓' : r.given == null ? '–' : '✕'}</i>{i + 1}
+              </span>
+              <span role="cell" className="px-qreport__q">{r.q}</span>
+              <span role="cell" className="px-qreport__given" data-label="You">{r.given ?? 'Not answered'}{r.note && <small>{r.note}</small>}</span>
+              <span role="cell" className="px-qreport__exp" data-label="Answer">{r.expected}</span>
+              <span role="cell" className="px-qreport__t" data-label="Time">{r.ms != null ? `${(r.ms / 1000).toFixed(1)} s` : '–'}</span>
+              <span role="cell" className={`px-qreport__p${r.points > 0 ? ' is-plus' : r.points < 0 ? ' is-minus' : ''}`} data-label="Points">{r.points > 0 ? `+${r.points}` : r.points}</span>
+            </Row>
+          )
+        })}
+      </div>
+    </div>
+  )
+}
+
+// A small timer shown above a question: seconds left and a bar that runs down.
+export function TimerBar({ timeLeft, seconds }) {
+  if (!seconds) return null
+  const secs = Math.ceil(timeLeft * seconds)
+  return (
+    <div className={`px-timer${timeLeft < 0.25 ? ' is-low' : ''}`} role="timer" aria-label={`${secs} seconds left`}>
+      <span className="px-timer__n">{secs}s</span>
+      <span className="px-timer__bar" aria-hidden><i style={{ transform: `scaleX(${timeLeft})` }} /></span>
     </div>
   )
 }

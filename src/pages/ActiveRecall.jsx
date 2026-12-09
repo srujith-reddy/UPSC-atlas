@@ -1,4 +1,5 @@
 import { useEffect, useId, useLayoutEffect, useRef, useState } from 'react'
+import { isRecallSeen, recordRecallSeen } from '../progress.js'
 import { Link, useLocation, useNavigate, useParams } from 'react-router-dom'
 
 import { useRouteScroll } from '../useRouteScroll.js'
@@ -303,15 +304,18 @@ function RecallPractice({ storageKey, cards, nextUrl }) {
     try { localStorage.setItem(ratingKey, JSON.stringify(ratings)) } catch { /* ratings stay in memory */ }
   }, [ratingKey, ratings])
 
+  // questions opened (answer viewed) count as practised: kept for My progress and the leaderboard
+  const seenIds = useRef(new Set(cards.filter(({ id }) => isRecallSeen(`${storageKey}:${id}`)).map(({ id }) => id)))
+  const [seen, setSeen] = useState(seenIds.current.size)
   const correct = cards.filter(({ id }) => marks[id] === 'right').length
   const incorrect = cards.filter(({ id }) => marks[id] === 'wrong').length
 
   return (
     <section aria-label="Recall questions">
-      <p className="recall__count">{countQuestions(cards.length)} · {correct + incorrect} marked</p>
+      <p className="recall__count">{countQuestions(cards.length)} · {seen} viewed · {correct + incorrect} marked</p>
       <div className="recall__cards">
         {cards.map(({ id, question, answer, figure, answerFigure }) => (
-          <details key={id} className="recall__card">
+          <details key={id} className="recall__card" onToggle={(e) => { if (e.currentTarget.open) { recordRecallSeen(`${storageKey}:${id}`); setSeen((n) => n + (seenIds.current.has(id) ? 0 : (seenIds.current.add(id), 1))) } }}>
             <summary>
               {question}
               {figure && <RecallFigure figure={figure} />}

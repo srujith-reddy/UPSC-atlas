@@ -27,6 +27,7 @@ function toUser(authUser) {
     id: authUser.id, email: authUser.email, name: meta.name || authUser.email,
     upscAttempts: Number.isInteger(meta.upscAttempts) ? meta.upscAttempts : null,
     optionalSubject: meta.optionalSubject || null, emailVerified: Boolean(authUser.email_confirmed_at),
+    leaderboardHidden: meta.leaderboard === 'hidden',
   }
 }
 
@@ -177,6 +178,12 @@ export function AccountProvider({ children }) {
     return request
   }
 
+  // show or hide the user's short name on the leaderboards (kept in their account metadata)
+  async function setLeaderboardHidden(hidden) {
+    const data = check(await supabase.auth.updateUser({ data: { leaderboard: hidden ? 'hidden' : 'shown' } }))
+    setAuthUser(data.user)
+  }
+
   async function loadTests() {
     const rows = check(await supabase.from('tests')
       .select('id, paper, total, attempted, correct, incorrect, elapsed, completed_at')
@@ -193,7 +200,7 @@ export function AccountProvider({ children }) {
   return (
     <AccountContext.Provider value={{
       user, practice, loading, configured: Boolean(supabase), recovering,
-      authenticate, signOut, savePractice, loadTests, saveTest,
+      authenticate, signOut, savePractice, loadTests, saveTest, setLeaderboardHidden,
     }}>
       {children}
     </AccountContext.Provider>

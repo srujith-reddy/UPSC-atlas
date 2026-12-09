@@ -6,6 +6,7 @@ import { addIcons, addThematic, addTopLabels, baseStyle, highlight, interactiveI
 import StatePanel from './StatePanel.jsx'
 import Sign from './Sign.jsx'
 import SheetGrip from './SheetGrip.jsx'
+import ModeSwitch from './ModeSwitch.jsx'
 import Spinner from '../Spinner.jsx'
 import { getTheme } from '../theme.js'
 import { useDragDock } from '../timeline/useDragDock.js'
@@ -631,7 +632,29 @@ export default function MapsPage() {
 
   const indexLayers = items.filter((it) => !it.base && visible[it.id] && counts[it.id])
 
-  // Layers -> Index: turn the layer on, open its list in the Index tab
+  // "Only this layer": hide every other layer (base boundaries stay); pressing it again brings the others back
+  const soloPrev = useRef(null)
+  const soloId = (() => {
+    const on = items.filter((i) => !i.base && visible[i.id])
+    return on.length === 1 ? on[0].id : null
+  })()
+  function solo(it) {
+    if (soloId === it.id && soloPrev.current) { setVisible(soloPrev.current); soloPrev.current = null; return }
+    soloPrev.current = visible
+    setVisible((v) => applyLayerCmd(items, v, { mode: 'only', on: [it.id] }))
+  }
+  const SoloBtn = ({ it }) => (
+    <button type="button" className={`jump-btn solo-btn${soloId === it.id ? ' is-on' : ''}`}
+      title={soloId === it.id ? 'Show the other layers again' : `Show only ${it.label}`}
+      aria-label={soloId === it.id ? 'Show the other layers again' : `Show only ${it.label} on the map`} aria-pressed={soloId === it.id}
+      onClick={(e) => { e.preventDefault(); e.stopPropagation(); solo(it) }}>
+      <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden>
+        <circle cx="8" cy="8" r="5.5" /><circle cx="8" cy="8" r="2" fill="currentColor" />
+      </svg>
+    </button>
+  )
+
+  // Layers -> Selected layers: turn the layer on, open its list in the Selected layers tab
   function goIndex(it) {
     setVisible((v) => ({ ...v, [it.id]: true }))
     setOpenIdx((o) => ({ ...o, [it.id]: true }))
@@ -693,7 +716,7 @@ export default function MapsPage() {
           <>
             <div className="tabs">
               <button className={tab === 'layers' ? 'is-on' : ''} onClick={() => setTab('layers')}>Layers</button>
-              <button className={tab === 'index' ? 'is-on' : ''} onClick={() => setTab('index')}>Index</button>
+              <button className={tab === 'index' ? 'is-on' : ''} onClick={() => setTab('index')}>Selected layers</button>
             </div>
             {tab === 'layers' ? (
               <div className="layers">
@@ -715,8 +738,9 @@ export default function MapsPage() {
                         <Swatch it={it} />
                         <span className="layer__name">{it.label}</span>
                         <span className="layer__count">{counts[it.id] ?? ''}</span>
+                        {!it.base && <SoloBtn it={it} />}
                         {!it.base && (
-                          <button type="button" className="jump-btn" title={`Show ${it.label} in the index`} aria-label={`Show ${it.label} in the index`}
+                          <button type="button" className="jump-btn" title={`List ${it.label} in Selected layers`} aria-label={`List ${it.label} in Selected layers`}
                             onClick={(e) => { e.preventDefault(); e.stopPropagation(); goIndex(it) }}>
                             <IndexIcon />
                           </button>
@@ -737,7 +761,7 @@ export default function MapsPage() {
               </div>
             ) : (
               <div className="index">
-                {!indexLayers.length && <p className="empty">Turn on layers in the Layers tab to list their features here.</p>}
+                {!indexLayers.length && <p className="empty">Switch layers on in the Layers tab: each one you select is listed here with its places, to show, hide or find one by one.</p>}
                 {indexLayers.map((it) => {
                   const rows = index.filter((r) => r.layer === it.id && (!stateScoped(it) || inSelStates(r.props)))
                   const h = hidden[it.id] || {}
@@ -755,6 +779,7 @@ export default function MapsPage() {
                         <input type="checkbox" className={`group-switch${nHidden && nHidden < rows.length ? ' is-mixed' : ''}`} checked={!nHidden}
                           aria-label={`Show every ${it.label}`} title={nHidden ? 'Show all' : 'Hide all'}
                           onChange={() => setAllFeatures(it.id, rows, !!nHidden)} />
+                        <SoloBtn it={it} />
                         <button type="button" className="jump-btn" title={`Back to ${it.label} in Layers`} aria-label={`Back to ${it.label} in Layers`}
                           onClick={() => goLayers(it)}>
                           <LayersIcon />
@@ -789,6 +814,7 @@ export default function MapsPage() {
       </button>
 
       <div ref={mapEl} className="atlas__map" />
+      <ModeSwitch region={region} mode="read" />
       {ready && items.some((it) => visible[it.id] && !it.base && !data[it.id] && !failedRef.current.has(it.id)) && (
         <div className="atlas__busy" role="status"><Spinner size={14} /> Loading layers…</div>
       )}

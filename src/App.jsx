@@ -49,7 +49,7 @@ export default function App() {
   }, [])
   useEffect(() => { joinLiveVisitors() }, [])
   const { user } = useAccount()
-  const fullBleed = pathname.startsWith('/essentials/maps') || pathname.startsWith('/essentials/practice/map') || pathname.startsWith('/essentials/timeline') || pathname.startsWith('/prelims/active-recall/')
+  const fullBleed = pathname.startsWith('/essentials/maps') || pathname.startsWith('/essentials/timeline') || pathname.startsWith('/prelims/active-recall/')
   return (
     <div className={`app ${fullBleed ? 'app--full' : ''}`}>
       <header className="topbar">
@@ -87,7 +87,8 @@ export default function App() {
           <Route path="/essentials" element={<Essentials />} />
           <Route path="/essentials/practice" element={<PracticeHub />} />
           <Route path="/essentials/practice/polity" element={<Suspense fallback={<PageLoader label="Loading Polity Recall…" />}><PolityPractice /></Suspense>} />
-          <Route path="/essentials/practice/map/:region" element={<Suspense fallback={<PageLoader label="Loading map practice…" />}><MapPractice /></Suspense>} />
+          <Route path="/essentials/maps/:region/practice" element={<Suspense fallback={<PageLoader label="Loading map practice…" />}><MapPractice /></Suspense>} />
+          <Route path="/essentials/practice/map/:region" element={<OldGameRedirect />} />
           <Route path="/essentials/games" element={<Navigate to="/essentials/practice" replace />} />
           <Route path="/essentials/games/polity" element={<Navigate to="/essentials/practice/polity" replace />} />
           <Route path="/essentials/maps" element={<ThemedMaps />} />
@@ -135,5 +136,5 @@ function PageLoader({ label }) {
 
 function OldGameRedirect() {
   const { region } = useParams()
-  return <Navigate to={`/essentials/practice/map/${region === 'world' ? 'world' : 'india'}`} replace />
+  return <Navigate to={`/essentials/maps/${region === 'world' ? 'world' : 'india'}/practice`} replace />
 }

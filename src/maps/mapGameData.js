@@ -129,3 +129,32 @@ function geometryDistance({ type, coordinates }, pin) {
 export function distanceToFeature(feature, pin) {
   return Math.min(...feature.features.map(({ geometry }) => geometryDistance(geometry, pin)))
 }
+
+// A drawn river course scored against the real one, in km:
+// `off` is how far the drawn path strays from the river, `missed` how much of the river the path leaves out.
+export function pathScore(feature, path) {
+  if (!path || path.length < 2) return null
+  const dense = []
+  for (let i = 1; i < path.length; i++) {
+    const [a, b] = [path[i - 1], path[i]]
+    for (let k = 0; k < 8; k++) dense.push([a[0] + ((b[0] - a[0]) * k) / 8, a[1] + ((b[1] - a[1]) * k) / 8])
+  }
+  dense.push(path.at(-1))
+  const vertices = []
+  for (const { geometry: g } of feature.features) {
+    if (g.type === 'LineString') vertices.push(...g.coordinates)
+    else if (g.type === 'MultiLineString') g.coordinates.forEach((l) => vertices.push(...l))
+  }
+  if (!vertices.length) return null
+  const step = Math.max(1, Math.floor(vertices.length / 80))
+  const samples = vertices.filter((_, i) => i % step === 0)
+  const drawn = collection([{ type: 'Feature', properties: {}, geometry: { type: 'LineString', coordinates: path } }])
+  const mean = (xs) => xs.reduce((s, x) => s + x, 0) / xs.length
+  const off = mean(dense.map((p) => distanceToFeature(feature, p)))
+  const missed = mean(samples.map((p) => distanceToFeature(drawn, p)))
+  return { off, missed, km: (off + missed) / 2 }
+}
+export const pathFeature = (path) => collection(path && path.length ? [
+  ...(path.length > 1 ? [{ type: 'Feature', properties: {}, geometry: { type: 'LineString', coordinates: path } }] : []),
+  ...path.map((c) => ({ type: 'Feature', properties: {}, geometry: { type: 'Point', coordinates: c } })),
+] : [])

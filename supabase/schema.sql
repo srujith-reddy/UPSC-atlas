@@ -93,3 +93,83 @@ grant insert on public.messages to anon, authenticated;
 drop policy if exists "anyone: send a message" on public.messages;
 create policy "anyone: send a message" on public.messages for insert to anon, authenticated
   with check (user_id is null or user_id = (select auth.uid()));
+
+-- ------------------------------------------------------------------ activity and leaderboards
+-- Active Recall: one row per question a user has opened (counted once)
+create table if not exists public.recall_seen (
+  user_id uuid not null references auth.users (id) on delete cascade default auth.uid(),
+  question_id text not null check (char_length(question_id) between 1 and 160),
+  seen_at timestamptz not null default now(),
+  primary key (user_id, question_id)
+);
+-- Practice (map games, Polity Recall): one row per finished round
+create table if not exists public.practice_rounds (
+  id bigint generated always as identity primary key,
+  user_id uuid not null references auth.users (id) on delete cascade default auth.uid(),
+  game text not null check (char_length(game) between 1 and 120),
+  correct integer not null check (correct between 0 and 1000),
+  total integer not null check (total between 1 and 1000),
+  points integer not null check (points >= 0 and points <= total * 100),
+  completed_at timestamptz not null default now(),
+  check (correct <= total)
+);
+create index if not exists practice_rounds_user_idx on public.practice_rounds (user_id);
+
+alter table public.recall_seen enable row level security;
+alter table public.practice_rounds enable row level security;
+grant select, insert on public.recall_seen, public.practice_rounds to authenticated;
+revoke all on public.recall_seen, public.practice_rounds from anon;
+
+drop policy if exists "own recall: read" on public.recall_seen;
+drop policy if exists "own recall: add" on public.recall_seen;
+create policy "own recall: read" on public.recall_seen for select to authenticated using ((select auth.uid()) = user_id);
+create policy "own recall: add" on public.recall_seen for insert to authenticated with check ((select auth.uid()) = user_id);
+drop policy if exists "own rounds: read" on public.practice_rounds;
+drop policy if exists "own rounds: add" on public.practice_rounds;
+create policy "own rounds: read" on public.practice_rounds for select to authenticated using ((select auth.uid()) = user_id);
+create policy "own rounds: add" on public.practice_rounds for insert to authenticated with check ((select auth.uid()) = user_id);
+
+-- The signed-in user's own totals
+create or replace function public.my_activity()
+returns table (pyq bigint, recall bigint, rounds bigint, points bigint, correct bigint, answered bigint)
+language sql stable security invoker set search_path = ''
+as $$
+  select
+    (select count(*) from public.practice p where p.user_id = (select auth.uid())),
+    (select count(*) from public.recall_seen r where r.user_id = (select auth.uid())),
+    (select count(*) from public.practice_rounds g where g.user_id = (select auth.uid())),
+    (select coalesce(sum(g.points), 0) from public.practice_rounds g where g.user_id = (select auth.uid())),
+    (select coalesce(sum(g.correct), 0) from public.practice_rounds g where g.user_id = (select auth.uid())),
+    (select coalesce(sum(g.total), 0) from public.practice_rounds g where g.user_id = (select auth.uid()));
+$$;
+
+-- Leaderboards for signed-in users: 'pyq' (PYQs answered), 'recall' (Active Recall questions viewed),
+-- 'practice' (Practice points). Shows the top 20 and the caller's own row, with a short name only
+-- (first name and initial). Users who choose "hide me" (user metadata leaderboard = 'hidden') are left out.
+create or replace function public.leaderboard(board text)
+returns table (rank bigint, name text, value bigint, is_me boolean)
+language sql stable security definer set search_path = ''
+as $$
+  with totals as (
+    select p.user_id, count(*)::bigint as value from public.practice p where board = 'pyq' group by p.user_id
+    union all
+    select r.user_id, count(*)::bigint from public.recall_seen r where board = 'recall' group by r.user_id
+    union all
+    select g.user_id, sum(g.points)::bigint from public.practice_rounds g where board = 'practice' group by g.user_id
+  ), ranked as (
+    select t.user_id, t.value, rank() over (order by t.value desc) as rank,
+      nullif(btrim(u.raw_user_meta_data ->> 'name'), '') as full_name
+    from totals t join auth.users u on u.id = t.user_id
+    where t.value > 0 and coalesce(u.raw_user_meta_data ->> 'leaderboard', '') <> 'hidden'
+  )
+  select r.rank,
+    coalesce(split_part(r.full_name, ' ', 1)
+      || case when split_part(r.full_name, ' ', 2) <> '' then ' ' || left(split_part(r.full_name, ' ', 2), 1) || '.' else '' end, 'Aspirant'),
+    r.value, r.user_id = (select auth.uid())
+  from ranked r
+  where r.rank <= 20 or r.user_id = (select auth.uid())
+  order by r.rank
+  limit 21;
+$$;
+revoke all on function public.leaderboard(text), public.my_activity() from public, anon;
+grant execute on function public.leaderboard(text), public.my_activity() to authenticated;

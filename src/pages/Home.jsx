@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import Icon from '../icons.jsx'
+import { HeroObjects, PixelField } from '../HeroArt.jsx'
 
 const PHASES = [
   {
@@ -44,7 +45,9 @@ const FACTS = [
 export default function Home() {
   return (
     <div className="page home">
-      <section className="hero">
+      <section className="hero hero--art">
+        <PixelField />
+        <div className="hero__text">
         <p className="eyebrow">Civil Services Examination</p>
         <h1 className="display">
           Prepare smart.
@@ -59,6 +62,8 @@ export default function Home() {
           <Link to="/prelims/pyq" className="btn btn--primary">Practise Prelims PYQs</Link>
           <Link to="/essentials/maps/india" className="btn">Open the India Atlas</Link>
         </div>
+        </div>
+        <HeroObjects />
       </section>
 
       <dl className="facts">

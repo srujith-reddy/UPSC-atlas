@@ -3,11 +3,12 @@ import { Link, useNavigate, useParams } from 'react-router-dom'
 import maplibregl from 'maplibre-gl'
 import { FONT, INDIA_LAYERS, VIEWS, WORLD_LAYERS } from '../maps/config.js'
 import { baseStyle } from '../maps/mapLayers.js'
-import { distanceToFeature, emptyFeatures, loadFeatures, nearest, normalizeName, pinFeature } from '../maps/mapGameData.js'
+import { distanceToFeature, emptyFeatures, loadFeatures, nearest, normalizeName, pathFeature, pathScore, pinFeature } from '../maps/mapGameData.js'
 import { shuffle } from '../shuffle.js'
 import { useTheme } from '../theme.js'
 import Spinner from '../Spinner.jsx'
-import { Chips, COUNT_CHOICES, Hud, Results, TIME_CHOICES, getBest, useAnswerKeys, useCountdown, useStored } from './kit.jsx'
+import { Chips, COUNT_CHOICES, Report, TIME_CHOICES, TimerBar, getBest, useAnswerKeys, useCountdown, useStored } from './kit.jsx'
+import ModeSwitch from '../maps/ModeSwitch.jsx'
 
 const LETTERS = 'ABCD'
 const SKIP_GROUPS = new Set(['Reference lines'])
@@ -51,12 +52,16 @@ export default function MapPractice() {
   return <Practice key={region} region={region} />
 }
 
+const isLineItem = (item) => item.feature.features.some((f) => /Line/.test(f.geometry.type))
+const PROMPTS = { identify: 'Which feature is highlighted?', type: 'Name the highlighted feature', locate: 'Where is this? Tap the map.', state: 'Which State or UT is this in?' }
+
 function Practice({ region }) {
   const navigate = useNavigate()
   const [theme] = useTheme()
   const topics = useMemo(() => topicsFor(region), [region])
   const allLayers = useMemo(() => topics.flatMap((g) => g.items), [topics])
-  const [topic, setTopic] = useStored(`upscatlas.mapPractice.topic.${region}`, region === 'india' ? 'np' : 'countries')
+  const [storedTopics, setTopics] = useStored(`upscatlas.mapPractice.topics.${region}`, [region === 'india' ? 'np' : 'countries'])
+  const picked = (Array.isArray(storedTopics) ? storedTopics : []).filter((id) => allLayers.some((l) => l.id === id))
   const [mode, setMode] = useStored('upscatlas.mapPractice.mode', 'identify')
   const [diff, setDiff] = useStored('upscatlas.mapPractice.diff', 'near')
   const [count, setCount] = useStored('upscatlas.mapPractice.count', 10)
@@ -67,20 +72,29 @@ function Practice({ region }) {
   const [mapError, setMapError] = useState(false)
   const req = useRef(null)
   useEffect(() => () => req.current?.abort(), [])
+  // India: optionally only the features of chosen States / UTs
+  const [onlyIn, setOnlyIn] = useStored('upscatlas.mapPractice.states', [])
+  const [allStates, setAllStates] = useState([])
+  useEffect(() => {
+    if (region !== 'india') return
+    const statesLayer = INDIA_LAYERS.flatMap((g) => g.items).find((l) => l.id === 'states')
+    loadFeatures(statesLayer).then((f) => setAllStates(f.map((x) => x.name).sort((a, b) => a.localeCompare(b)))).catch(() => {})
+  }, [region])
+  const stateFilter = region === 'india' ? (Array.isArray(onlyIn) ? onlyIn : []).filter((n) => !allStates.length || allStates.includes(n)) : []
 
-  const layersOf = (t) => (t.startsWith('group:') ? topics.find((g) => g.group === t.slice(6))?.items || [] : allLayers.filter((l) => l.id === t))
-  const isStates = topic === 'states'
-  const effMode = region === 'world' && mode === 'state' ? 'identify' : isStates && mode === 'state' ? 'identify' : mode
-  const topicLabel = topic.startsWith('group:') ? `${topic.slice(6)} (mixed)` : allLayers.find((l) => l.id === topic)?.label || ''
-  const bestKey = `map:${region}:${topic}:${effMode}`
+  const onlyStates = picked.length === 1 && picked[0] === 'states'
+  const effMode = region === 'world' && mode === 'state' ? 'identify' : onlyStates && mode === 'state' ? 'identify' : mode
+  const layers = allLayers.filter((l) => picked.includes(l.id))
+  const topicLabel = layers.length === 1 ? layers[0].label : layers.length ? `${layers.length} topics` : ''
+  const bestKey = `map:${region}:${[...picked].sort().join('+')}:${effMode}${stateFilter.length ? `:in:${[...stateFilter].sort().join('+')}` : ''}`
 
   async function start(retry) {
+    if (!layers.length) { setStatus('Pick at least one topic.'); return }
     req.current?.abort()
     const ctl = new AbortController()
     req.current = ctl
     setStatus(''); setLoading(true)
     try {
-      const layers = layersOf(topic)
       const statesLayer = INDIA_LAYERS.flatMap((g) => g.items).find((l) => l.id === 'states')
       const [pools, states] = await Promise.all([
         Promise.all(layers.map((l) => loadFeatures(l, ctl.signal))),
@@ -90,10 +104,11 @@ function Practice({ region }) {
       const stateNames = states.map((s) => s.name).sort((a, b) => a.localeCompare(b))
       const byLayer = new Map(pools.map((p, i) => [layers[i].id, p]))
       let eligible = pools.flat()
-      if (effMode === 'state') eligible = eligible.filter((it) => stateNames.some((s) => it.states.has(s)))
+      if (stateFilter.length) eligible = eligible.filter((it) => it.layerId === 'states' ? stateFilter.includes(it.name) : stateFilter.some((s) => it.states.has(s)))
+      if (effMode === 'state') eligible = eligible.filter((it) => it.layerId !== 'states' && stateNames.some((s) => it.states.has(s)))
       if (effMode === 'identify') eligible = eligible.filter((it) => byLayer.get(it.layerId).length >= 4)
       if (!eligible.length) {
-        setStatus(effMode === 'state' ? 'These features have no State data. Pick another topic or question type.' : 'Not enough named features in this topic. Pick another.')
+        setStatus(stateFilter.length ? 'No features of these topics in the chosen States / UTs. Add topics or States.' : effMode === 'state' ? 'These topics have no State data. Pick other topics or another question type.' : 'Not enough named features in these topics. Add another topic.')
         return
       }
       const picks = retry ? retry.map((name) => eligible.find((e) => e.name === name)).filter(Boolean) : shuffle(eligible)
@@ -106,7 +121,8 @@ function Practice({ region }) {
         }
         return { item, options, validStates: stateNames.filter((s) => item.states.has(s)) }
       })
-      setRun({ rounds, stateNames, index: 0, score: 0, streak: 0, log: [], answer: null, mode: effMode, topicLabel })
+      setRun({ rounds, stateNames, index: 0, score: 0, streak: 0, log: [], answer: null, mode: effMode, seconds,
+        topicLabel: stateFilter.length ? `${topicLabel} in ${stateFilter.length > 2 ? `${stateFilter.length} States/UTs` : stateFilter.join(' & ')}` : topicLabel })
     } catch {
       if (!ctl.signal.aborted) setStatus('Could not load the map features. Check your connection and try again.')
     } finally {
@@ -116,40 +132,43 @@ function Practice({ region }) {
 
   const round = run && run.index < run.rounds.length ? run.rounds[run.index] : null
   const done = run && !round
+  const stage = !run ? 'setup' : round ? 'play' : 'report'
 
   return (
-    <div className={`mpx${run ? ' is-playing' : ''}`}>
-      <aside className="mpx__panel" aria-label="Map practice">
-        <div className="mpx__top">
-          <Link to="/essentials/practice" className="crumb">Practice</Link>
-          <div className="seg" role="group" aria-label="Region">
-            {['india', 'world'].map((r) => (
-              <button key={r} type="button" className={region === r ? 'is-on' : ''} aria-pressed={region === r}
-                onClick={() => navigate(`/essentials/practice/map/${r}`)} disabled={Boolean(run)}>{r === 'india' ? 'India' : 'World'}</button>
-            ))}
-          </div>
-        </div>
+    <div className={`mpx is-${stage}`}>
+      <PracticeMap key={theme} region={region} run={run} round={round} onUnavailable={() => setMapError(true)}
+        onClick={(e, map) => {
+          if (!round || run.answer) return
+          if (run.mode === 'locate' && isLineItem(round.item)) setRun((x) => ({ ...x, path: [...(x.path || []), e.lngLat.wrap().toArray()], pickedAt: performance.now() }))
+          else if (run.mode === 'locate') setRun((x) => ({ ...x, pin: e.lngLat.wrap().toArray(), pickedAt: performance.now() }))
+          else if (run.mode === 'state') {
+            const hit = map.queryRenderedFeatures(e.point, { layers: ['india-land'] })[0]
+            if (hit?.properties.name) setRun((x) => ({ ...x, pickedState: hit.properties.name, pickedAt: performance.now() }))
+          }
+        }} />
+      <ModeSwitch region={region} mode="practice" />
 
-        {!run && (
-          <div className="mpx__setup">
+      {stage === 'setup' && (
+        <aside className="mpx__panel mpx__setup" aria-label="Map practice setup">
+          <div className="mpx__top">
+            <Link to="/essentials/practice" className="crumb">Essentials / Practice</Link>
+            <div className="seg" role="group" aria-label="Region">
+              {['india', 'world'].map((r) => (
+                <button key={r} type="button" className={region === r ? 'is-on' : ''} aria-pressed={region === r}
+                  onClick={() => navigate(`/essentials/maps/${r}/practice`)}>{r === 'india' ? 'India' : 'World'}</button>
+              ))}
+            </div>
+          </div>
+          <div className="mpx__body">
             <h1>Map practice</h1>
-            <p className="mpx__lede">Real boundaries from the Atlas. Pick a topic and how you want to be asked.</p>
-            <label className="px-field">
-              <span className="px-field__label">Topic</span>
-              <select className="mpx__select" value={topic} onChange={(e) => setTopic(e.target.value)} disabled={loading}>
-                {topics.map((g) => (
-                  <optgroup key={g.group} label={g.group}>
-                    {g.items.length > 1 && <option value={`group:${g.group}`}>All {g.group.toLowerCase()} (mixed)</option>}
-                    {g.items.map((l) => <option key={l.id} value={l.id}>{l.label}</option>)}
-                  </optgroup>
-                ))}
-              </select>
-            </label>
+            <p className="mpx__lede">Real boundaries from the Atlas. Choose one or more topics and how you want to be asked.</p>
+            <TopicPicker topics={topics} picked={picked} onChange={setTopics} disabled={loading} />
+            {region === 'india' && <StatePicker states={allStates} picked={stateFilter} onChange={setOnlyIn} disabled={loading} />}
             <div className="px-field">
               <span className="px-field__label">Question type</span>
               <div className="mpx__modes" role="radiogroup" aria-label="Question type">
                 {Object.entries(MODES).filter(([id]) => region === 'india' || id !== 'state').map(([id, [name, hint]]) => {
-                  const off = id === 'state' && isStates
+                  const off = id === 'state' && onlyStates
                   return (
                     <button key={id} type="button" role="radio" aria-checked={effMode === id} disabled={off || loading}
                       className={effMode === id ? 'is-on' : ''} onClick={() => setMode(id)}>
@@ -162,137 +181,266 @@ function Practice({ region }) {
             {effMode === 'identify' && <Chips label="Options" value={diff} options={DIFFS} onChange={setDiff} disabled={loading} />}
             <Chips label="Questions" value={count} options={COUNT_CHOICES} onChange={setCount} disabled={loading} />
             <Chips label="Time per question" value={seconds} options={TIME_CHOICES} onChange={setSeconds} disabled={loading} />
-            <div className="mpx__start">
-              <button type="button" className="btn btn--primary" onClick={() => start()} disabled={loading || mapError}>
-                {loading ? <><Spinner size={14} /> Loading features…</> : 'Start practice'}
-              </button>
-              {getBest(bestKey) != null && <span className="mpx__best">Best {getBest(bestKey)}%</span>}
-            </div>
-            <p className="mpx__rules">{effMode === 'locate' ? 'Up to 100 points a question, by how close your pin lands.'
-              : `+10 correct${seconds ? ', up to +5 for speed' : ''} · −3 wrong${seconds ? ' or out of time' : ''}`}</p>
+            <p className="mpx__rules">
+              {seconds && effMode !== 'type'
+                ? `Timed: your last choice counts when the ${seconds} s run out, then the next question comes up by itself.`
+                : 'Pick your answer, press Check, then Next.'}
+              {' '}{effMode === 'locate' ? 'Up to 100 points a question, by how close your pin lands.' : `+10 correct${seconds ? ', up to +5 for speed' : ''} · −3 wrong.`}
+            </p>
             {status && <p className="mpx__status" role="alert">{status}</p>}
+            {mapError && <p className="mpx__status" role="alert">The map could not start on this device (WebGL is off).</p>}
           </div>
-        )}
-
-        {round && <Play key={run.index} run={run} setRun={setRun} round={round} seconds={seconds} region={region} />}
-
-        {done && (
-          <div className="mpx__done">
-            <h2>{run.topicLabel}</h2>
-            <Results log={run.log} score={run.score} bestKey={bestKey}
-              onAgain={() => { setRun(null); start() }}
-              onRetryWrong={() => { const wrong = run.log.filter((r) => !r.correct).map((r) => r.item.name); setRun(null); start(wrong) }}
-              onSetup={() => setRun(null)}
-              renderRow={(r, i) => (
-                <button type="button" className="mpx__review" onClick={() => setRun((x) => ({ ...x, reviewing: i }))}>
-                  <b>{r.item.name}</b>
-                  <span>{r.correct ? (r.note || 'Correct') : r.note}</span>
-                </button>
-              )} />
+          <div className="mpx__start">
+            <button type="button" className="btn btn--primary" onClick={() => start()} disabled={loading || mapError || !layers.length}>
+              {loading ? <><Spinner size={14} /> Loading features…</> : <>Start · {topicLabel || 'pick a topic'}</>}
+            </button>
+            {getBest(bestKey) > 0 && <span className="mpx__best">Best {getBest(bestKey)}%</span>}
           </div>
-        )}
-        {mapError && <p className="mpx__status" role="alert">The map could not start on this device (WebGL is off).</p>}
-      </aside>
-      <PracticeMap key={theme} region={region} run={run} round={round} onUnavailable={() => setMapError(true)}
-        onClick={(e, map) => {
-          if (!round || run.answer) return
-          if (run.mode === 'locate') setRun((x) => ({ ...x, pin: e.lngLat.wrap().toArray() }))
-          else if (run.mode === 'state') {
-            const hit = map.queryRenderedFeatures(e.point, { layers: ['india-land'] })[0]
-            if (hit?.properties.name) setRun((x) => ({ ...x, pickedState: hit.properties.name }))
-          }
-        }} />
+        </aside>
+      )}
+
+      {round && <Play key={run.index} run={run} setRun={setRun} round={round} region={region} />}
+
+      {done && (
+        <aside className="mpx__panel mpx__report" aria-label="Report">
+          <Report title={`${region === 'india' ? 'India' : 'World'} · ${run.topicLabel} · ${MODES[run.mode][0]}`} log={run.log} score={run.score} bestKey={bestKey}
+            onAgain={() => { setRun(null); start() }}
+            onRetryWrong={() => { const wrong = run.log.filter((r) => !r.correct).map((r) => r.item.name); setRun(null); start(wrong) }}
+            onSetup={() => setRun(null)}
+            onRow={(i) => setRun((x) => ({ ...x, reviewing: i }))} activeRow={run.reviewing} />
+        </aside>
+      )}
     </div>
   )
 }
 
-function Play({ run, setRun, round, seconds, region }) {
+// Where: all of India, or only the features of chosen States / UTs
+function StatePicker({ states, picked, onChange, disabled }) {
+  const [open, setOpen] = useState(false)
+  const [q, setQ] = useState('')
+  const set = new Set(picked)
+  const shown = states.filter((n) => n.toLowerCase().includes(q.trim().toLowerCase()))
+  return (
+    <div className={`tp${open ? ' is-open' : ''}`}>
+      <span className="px-field__label">Where</span>
+      <button type="button" className="tp__summary" aria-expanded={open} onClick={() => setOpen((o) => !o)} disabled={disabled || !states.length}>
+        <span className="tp__chips">
+          {!picked.length && <span className="tp__chip"><i style={{ background: 'var(--accent)' }} />All of India</span>}
+          {picked.slice(0, 3).map((n) => <span key={n} className="tp__chip">{n}</span>)}
+          {picked.length > 3 && <span className="tp__chip tp__chip--more">+{picked.length - 3}</span>}
+        </span>
+        <span className="tp__caret" aria-hidden>{open ? '▴' : '▾'}</span>
+      </button>
+      {open && (
+        <div className="tp__panel">
+          <div className="tp__group">
+            <input className="tp__search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Find a State or UT…" aria-label="Find a State or UT" />
+            <div className="tp__items">
+              {shown.map((n) => (
+                <button key={n} type="button" role="checkbox" aria-checked={set.has(n)} className={`tp__item${set.has(n) ? ' is-on' : ''}`}
+                  onClick={() => onChange(set.has(n) ? picked.filter((x) => x !== n) : [...picked, n])}>
+                  {n}
+                  <svg viewBox="0 0 16 16" width="12" height="12" aria-hidden><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg>
+                </button>
+              ))}
+            </div>
+          </div>
+          <footer>
+            <button type="button" className="tp__link" onClick={() => onChange([])}>All of India</button>
+            <button type="button" className="btn btn--primary" onClick={() => setOpen(false)}>Done · {picked.length || 'All'}</button>
+          </footer>
+        </div>
+      )}
+    </div>
+  )
+}
+
+// Topics: one or more layers, grouped as in the Atlas, with "all" per group
+function TopicPicker({ topics, picked, onChange, disabled }) {
+  const [open, setOpen] = useState(false)
+  const set = new Set(picked)
+  const toggle = (id) => onChange(set.has(id) ? picked.filter((x) => x !== id) : [...picked, id])
+  const labels = topics.flatMap((g) => g.items).filter((l) => set.has(l.id))
+  return (
+    <div className={`tp${open ? ' is-open' : ''}`}>
+      <span className="px-field__label" id="tp-label">Topics</span>
+      <button type="button" className="tp__summary" aria-expanded={open} aria-controls="tp-panel" aria-describedby="tp-label"
+        onClick={() => setOpen((o) => !o)} disabled={disabled}>
+        <span className="tp__chips">
+          {!labels.length && <span className="tp__none">Choose topics…</span>}
+          {labels.slice(0, 3).map((l) => <span key={l.id} className="tp__chip"><i style={{ background: l.color }} />{l.label}</span>)}
+          {labels.length > 3 && <span className="tp__chip tp__chip--more">+{labels.length - 3}</span>}
+        </span>
+        <span className="tp__caret" aria-hidden>{open ? '▴' : '▾'}</span>
+      </button>
+      {open && (
+        <div className="tp__panel" id="tp-panel">
+          {topics.map((g) => {
+            const n = g.items.filter((l) => set.has(l.id)).length
+            const all = n === g.items.length
+            return (
+              <section key={g.group} className="tp__group">
+                <header>
+                  <span>{g.group}{n > 0 && <b>{n}</b>}</span>
+                  {g.items.length > 1 && (
+                    <button type="button" onClick={() => onChange(all ? picked.filter((x) => !g.items.some((l) => l.id === x))
+                      : [...new Set([...picked, ...g.items.map((l) => l.id)])])}>{all ? 'Clear' : 'All'}</button>
+                  )}
+                </header>
+                <div className="tp__items">
+                  {g.items.map((l) => (
+                    <button key={l.id} type="button" role="checkbox" aria-checked={set.has(l.id)} className={`tp__item${set.has(l.id) ? ' is-on' : ''}`}
+                      onClick={() => toggle(l.id)}>
+                      <i style={{ background: l.color }} aria-hidden />{l.label}
+                      <svg viewBox="0 0 16 16" width="12" height="12" aria-hidden><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg>
+                    </button>
+                  ))}
+                </div>
+              </section>
+            )
+          })}
+          <footer>
+            <button type="button" className="tp__link" onClick={() => onChange([])}>Clear all</button>
+            <button type="button" className="btn btn--primary" onClick={() => setOpen(false)}>Done · {picked.length} selected</button>
+          </footer>
+        </div>
+      )}
+    </div>
+  )
+}
+
+function Play({ run, setRun, round, region }) {
   const { item, options, validStates } = round
+  const seconds = run.seconds
+  const auto = seconds > 0 && run.mode !== 'type'   // timed: no Check / Next, the clock moves on
   const answered = run.answer != null
   const t0 = useRef(performance.now())
   const [typed, setTyped] = useState('')
   const cutoff = region === 'india' ? 400 : 1500
+  const drawing = run.mode === 'locate' && isLineItem(item)   // rivers: draw the course instead of one pin
 
-  function finish(answer) {
-    if (answered) return
-    const ms = performance.now() - t0.current
-    let correct = false, points = 0, note = ''
-    if (answer.timeout) note = `Out of time · ${item.name}`
-    else if (run.mode === 'identify') { correct = options[answer.index] === item; note = correct ? '' : `You said ${options[answer.index].name}` }
-    else if (run.mode === 'type') { correct = typedMatches(answer.text, item); note = correct ? '' : `You typed “${answer.text}”` }
-    else if (run.mode === 'state') { correct = validStates.includes(answer.state); note = correct ? validStates.join(', ') : `You said ${answer.state} · it is in ${validStates.join(', ')}` }
-    if (run.mode === 'locate' && !answer.timeout) {
-      const km = distanceToFeature(item.feature, answer.pin)
-      points = Math.max(0, Math.round(100 * (1 - km / cutoff)))
-      correct = km <= cutoff / 8
-      note = km < 1 ? 'Right on it' : `${Math.round(km).toLocaleString('en-IN')} km away`
-      answer.km = km
-    } else {
-      const bonus = correct && seconds ? Math.round(5 * Math.max(0, 1 - ms / (seconds * 1000))) : 0
+  function grade(answer) {
+    const ms = answer.at ? answer.at - t0.current : null
+    let correct = false, points = 0, given = null, note = ''
+    if (run.mode === 'identify' && answer.index != null) { given = options[answer.index].name; correct = options[answer.index] === item }
+    else if (run.mode === 'type' && answer.text) { given = answer.text; correct = typedMatches(answer.text, item) }
+    else if (run.mode === 'state' && answer.state) { given = answer.state; correct = validStates.includes(answer.state) }
+    if (run.mode === 'locate' && drawing) {
+      const sc = pathScore(item.feature, answer.path)
+      if (sc) {
+        const riverCut = region === 'india' ? 180 : 700
+        points = Math.max(0, Math.round(100 * (1 - sc.km / riverCut)))
+        correct = sc.km <= riverCut / 5
+        given = `Drawn course: ${Math.round(sc.off).toLocaleString('en-IN')} km off on average, ${Math.round(sc.missed).toLocaleString('en-IN')} km of the river missed on average`
+        answer.km = sc.km
+      }
+    } else if (run.mode === 'locate') {
+      if (answer.pin) {
+        const km = distanceToFeature(item.feature, answer.pin)
+        points = Math.max(0, Math.round(100 * (1 - km / cutoff)))
+        correct = km <= cutoff / 8
+        given = km < 1 ? 'Right on it' : `${Math.round(km).toLocaleString('en-IN')} km away`
+        answer.km = km
+      }
+    } else if (given != null) {
+      const bonus = correct && seconds && ms != null ? Math.round(5 * Math.max(0, 1 - ms / (seconds * 1000))) : 0
       points = correct ? 10 + bonus : -3
     }
-    setRun((r) => ({ ...r, answer: { ...answer, correct, points }, score: r.score + points, streak: correct ? r.streak + 1 : 0,
-      log: [...r.log, { item, correct, ms, note, points }] }))
+    if (given == null) note = seconds ? 'Out of time' : ''
+    const expected = run.mode === 'state' ? validStates.join(', ') : run.mode === 'locate' ? `${item.name}${item.states.size ? ` (${[...item.states].join(', ')})` : ''}` : item.name
+    const q = run.mode === 'locate' || run.mode === 'state' ? `${PROMPTS[run.mode].replace(' Tap the map.', '')} ${item.name}` : `${item.layerLabel}: ${PROMPTS[run.mode].toLowerCase()}`
+    return { correct, points, row: { item, q, given, expected, correct, ms: ms == null ? null : Math.min(ms, (seconds || 9e9) * 1000), points, note, pin: answer.pin, path: answer.path } }
   }
-  const next = () => setRun((r) => ({ ...r, index: r.index + 1, answer: null, pin: null, pickedState: null }))
-  const left = useCountdown(seconds, run.index, !answered, () => finish({ timeout: true }))
-  useAnswerKeys(options ? options.length : 0, (i) => finish({ index: i }), answered ? next : null, true)
+
+  function check(answer) {
+    if (answered) return
+    const { correct, points, row } = grade(answer)
+    setRun((r) => ({ ...r, answer: { ...answer, correct, points }, score: r.score + points, streak: correct ? r.streak + 1 : 0, log: [...r.log, row] }))
+  }
+  const next = () => setRun((r) => ({ ...r, index: r.index + 1, answer: null, pin: null, path: null, pickedState: null, choice: null, pickedAt: null }))
+  function advanceWith(answer) {   // timed: grade the last choice and move straight on
+    const { correct, points, row } = grade(answer)
+    setRun((r) => ({ ...r, score: r.score + points, streak: correct ? r.streak + 1 : 0, log: [...r.log, row],
+      index: r.index + 1, answer: null, pin: null, path: null, pickedState: null, choice: null, pickedAt: null }))
+  }
+  const current = () => ({ index: run.choice ?? null, pin: run.pin, path: run.path && run.path.length > 1 ? run.path : null, state: run.pickedState, text: typed.trim() || null, at: run.pickedAt })
+  const left = useCountdown(seconds, run.index, !answered, () => (auto ? advanceWith(current())
+    : check({ ...current(), timeout: true, at: run.mode === 'type' && typed.trim() ? performance.now() : run.pickedAt })))
+  const choose = (i) => { if (!answered) setRun((r) => ({ ...r, choice: i, pickedAt: performance.now() })) }
+  useAnswerKeys(options ? options.length : 0, choose, answered ? next : (!auto && run.choice != null ? () => check(current()) : null), true)
 
   const a = run.answer
   const last = run.index === run.rounds.length - 1
-  const prompt = { identify: 'Which feature is highlighted?', type: 'Name the highlighted feature', locate: 'Where is this?', state: 'Which State or UT is this in?' }[run.mode]
+  const ready = run.mode === 'identify' ? run.choice != null : drawing ? (run.path?.length || 0) > 1 : run.mode === 'locate' ? Boolean(run.pin) : run.mode === 'state' ? Boolean(run.pickedState) : Boolean(typed.trim())
   return (
-    <div className="mpx__play">
-      <Hud index={run.index} total={run.rounds.length} score={run.score} streak={run.streak} timeLeft={left} seconds={seconds}
-        onQuit={() => setRun((r) => ({ ...r, index: r.rounds.length }))} />
-      <p className="px-card__kicker">{item.layerLabel}</p>
-      <h2 className="mpx__prompt">{prompt}</h2>
-      {(run.mode === 'locate' || run.mode === 'state') && <p className="mpx__target">{item.name}</p>}
+    <section className="mpx__play" aria-label="Question">
+      <div className="mpx__hud">
+        <span className="mpx__count">Q <strong>{run.index + 1}</strong>/{run.rounds.length}</span>
+        <span>Score <strong>{run.score}</strong></span>
+        <span className={run.streak >= 3 ? 'is-hot' : ''}>Streak <strong>{run.streak}</strong></span>
+        <button type="button" className="px-end" onClick={() => setRun((r) => ({ ...r, index: r.rounds.length }))} title="End this round and see the report">
+          <svg viewBox="0 0 16 16" width="11" height="11" aria-hidden><rect x="3" y="3" width="10" height="10" rx="2" fill="currentColor" /></svg> End
+        </button>
+      </div>
+      {seconds > 0 && !answered && <TimerBar timeLeft={left} seconds={seconds} />}
+      <div className="mpx__card">
+        <p className="px-card__kicker">{item.layerLabel}</p>
+        <h2 className="mpx__prompt">{PROMPTS[run.mode]}</h2>
+        {(run.mode === 'locate' || run.mode === 'state') && <p className="mpx__target">{item.name}</p>}
 
-      {run.mode === 'identify' && (
-        <div className="px-options is-stack">
-          {options.map((o, i) => {
-            const st = !answered ? '' : o === item ? ' is-right' : a.index === i ? ' is-wrong' : ' is-dim'
-            return <button key={o.name} type="button" className={`px-option${st}`} disabled={answered} onClick={() => finish({ index: i })}>
-              <kbd>{LETTERS[i]}</kbd><span>{o.name}</span></button>
-          })}
-        </div>
-      )}
-      {run.mode === 'type' && (
-        <form className="mpx__form" onSubmit={(e) => { e.preventDefault(); if (typed.trim()) finish({ text: typed.trim() }) }}>
-          <input autoFocus value={typed} onChange={(e) => setTyped(e.target.value)} disabled={answered} placeholder="Type the name…"
-            autoComplete="off" spellCheck={false} aria-label="Feature name" />
-          {!answered && <button className="btn btn--primary" disabled={!typed.trim()}>Check</button>}
-        </form>
-      )}
-      {run.mode === 'state' && !answered && (
-        <form className="mpx__form" onSubmit={(e) => { e.preventDefault(); if (run.pickedState) finish({ state: run.pickedState }) }}>
-          <select value={run.pickedState || ''} onChange={(e) => setRun((r) => ({ ...r, pickedState: e.target.value }))} aria-label="State or UT">
+        {run.mode === 'identify' && (
+          <div className="px-options mpx__options">
+            {options.map((o, i) => {
+              const st = !answered ? (run.choice === i ? ' is-picked' : '') : o === item ? ' is-right' : a.index === i ? ' is-wrong' : ' is-dim'
+              return <button key={o.name} type="button" className={`px-option${st}`} disabled={answered} onClick={() => choose(i)} aria-pressed={run.choice === i}>
+                <kbd>{LETTERS[i]}</kbd><span>{o.name}</span></button>
+            })}
+          </div>
+        )}
+        {run.mode === 'type' && (
+          <form className="mpx__form" onSubmit={(e) => { e.preventDefault(); if (typed.trim()) check({ text: typed.trim(), at: performance.now() }) }}>
+            <input autoFocus value={typed} onChange={(e) => setTyped(e.target.value)} disabled={answered} placeholder="Type the name…"
+              autoComplete="off" spellCheck={false} aria-label="Feature name" />
+          </form>
+        )}
+        {run.mode === 'state' && !answered && (
+          <select className="mpx__stateselect" value={run.pickedState || ''} aria-label="State or UT"
+            onChange={(e) => setRun((r) => ({ ...r, pickedState: e.target.value || null, pickedAt: performance.now() }))}>
             <option value="">Tap the map or choose…</option>
             {run.stateNames.map((s) => <option key={s}>{s}</option>)}
           </select>
-          <button className="btn btn--primary" disabled={!run.pickedState}>Check</button>
-        </form>
-      )}
-      {run.mode === 'locate' && !answered && (
-        <div className="mpx__form">
-          <p className="mpx__hint">{run.pin ? 'Tap again to move your pin.' : 'Tap the map to drop your pin.'}</p>
-          <button type="button" className="btn btn--primary" disabled={!run.pin} onClick={() => finish({ pin: run.pin })}>Check pin</button>
-        </div>
-      )}
+        )}
+        {run.mode === 'locate' && !answered && !drawing && <p className="mpx__hint">{run.pin ? 'Tap again to move your pin.' : 'Tap the map to drop your pin.'}</p>}
+        {drawing && !answered && (
+          <div className="mpx__draw">
+            <p className="mpx__hint">Tap points along the river from source to mouth. Scored by how closely your line follows it and how much of it you cover.</p>
+            <div className="mpx__drawtools">
+              <span>{run.path?.length || 0} point{run.path?.length === 1 ? '' : 's'}</span>
+              <button type="button" className="btn" disabled={!run.path?.length} onClick={() => setRun((r) => ({ ...r, path: r.path.slice(0, -1) }))}>Undo</button>
+              <button type="button" className="btn" disabled={!run.path?.length} onClick={() => setRun((r) => ({ ...r, path: null }))}>Clear</button>
+            </div>
+          </div>
+        )}
+        {auto && ready && <p className="mpx__locked">Answer saved. You can change it until the time runs out.</p>}
 
-      {answered && (
-        <div className={`px-feedback is-${a.correct ? 'right' : a.timeout ? 'late' : 'wrong'}`} role="status">
-          <div>
-            <strong>{run.mode === 'locate' ? (a.timeout ? 'Out of time · 0' : `${a.points} points · ${a.km < 1 ? 'right on it' : `${Math.round(a.km).toLocaleString('en-IN')} km away`}`)
-              : a.correct ? `Correct · +${a.points}` : a.timeout ? 'Out of time · −3' : 'Not quite · −3'}</strong>
+        {answered && (
+          <div className={`px-feedback is-${a.correct ? 'right' : a.timeout ? 'late' : 'wrong'}`} role="status">
+            <strong>{drawing ? (a.path ? `${a.points} points · about ${Math.round(a.km).toLocaleString('en-IN')} km from the real course` : 'Not drawn · 0')
+              : run.mode === 'locate' ? (a.pin ? `${a.points} points · ${a.km < 1 ? 'right on it' : `${Math.round(a.km).toLocaleString('en-IN')} km away`}` : 'Out of time · 0')
+              : a.correct ? `Correct · +${a.points}` : a.points === 0 ? 'Out of time' : 'Not quite · −3'}</strong>
             <p><b>{item.name}</b>{item.states.size > 0 && <> · {[...item.states].join(', ')}</>}</p>
             {item.desc && <p className="px-feedback__desc">{item.desc}</p>}
           </div>
-          <button type="button" className="btn btn--primary" onClick={next} autoFocus>{last ? 'See results' : 'Next'} <kbd>↵</kbd></button>
-        </div>
-      )}
-    </div>
+        )}
+        {!auto && (
+          <div className="mpx__actions">
+            {!answered
+              ? <button type="button" className="btn btn--primary" disabled={!ready} onClick={() => check({ ...current(), at: run.mode === 'type' ? performance.now() : run.pickedAt })}>Check</button>
+              : <button type="button" className="btn btn--primary" onClick={next} autoFocus>{last ? 'See report' : 'Next'} <kbd>↵</kbd></button>}
+          </div>
+        )}
+      </div>
+    </section>
   )
 }
 
@@ -303,6 +451,25 @@ const IS_AREA = ['in', ['geometry-type'], ['literal', ['Polygon', 'MultiPolygon'
 const IS_POINT = ['in', ['geometry-type'], ['literal', ['Point', 'MultiPoint']]]
 const NOT_POINT = ['!', IS_POINT]
 const LINE_W = (line, area) => ['case', ['in', ['geometry-type'], ['literal', ['LineString', 'MultiLineString']]], line, area]
+
+// The part of the map not covered by the floating panels, as fitBounds padding: a panel along the bottom,
+// the left or the right edge pushes the camera away from it.
+function clearArea(container, base = 56) {
+  const pad = { top: base + 50, bottom: base, left: base, right: base }
+  if (!container) return pad
+  const box = container.getBoundingClientRect()
+  for (const el of (container.closest('.mpx') || container).querySelectorAll('.mpx__panel, .mpx__play')) {
+    const r = el.getBoundingClientRect()
+    if (!r.width || !r.height) continue
+    if (r.width > box.width * 0.6) pad.bottom = Math.max(pad.bottom, box.bottom - r.top + base / 2)
+    else if (r.left - box.left < box.width / 2) pad.left = Math.max(pad.left, r.right - box.left + base / 2)
+    else pad.right = Math.max(pad.right, box.right - r.left + base / 2)
+  }
+  // never squeeze the map to nothing
+  if (box.height - pad.top - pad.bottom < 120) pad.bottom = Math.max(base, box.height - pad.top - 120)
+  if (box.width - pad.left - pad.right < 160) { pad.left = base; pad.right = base }
+  return pad
+}
 
 function PracticeMap({ region, run, round, onClick, onUnavailable }) {
   const el = useRef(null)
@@ -334,7 +501,7 @@ function PracticeMap({ region, run, round, onClick, onUnavailable }) {
       const halo = theme === 'light' ? '#ffffff' : '#05070a'
       const text = theme === 'light' ? '#101828' : '#f1f5f9'
       const empty = () => ({ type: 'geojson', data: emptyFeatures })
-      ;['g-target', 'g-decoys', 'g-labels', 'g-pin'].forEach((id) => map.addSource(id, empty()))
+      ;['g-target', 'g-decoys', 'g-labels', 'g-pin', 'g-path'].forEach((id) => map.addSource(id, empty()))
       if (region === 'india') {
         map.addLayer({ id: 'g-state-pick', type: 'fill', source: 'states', filter: ['==', ['get', 'name'], ''],
           paint: { 'fill-color': '#f59e0b', 'fill-opacity': 0.28 } }, 'states-line')
@@ -355,6 +522,10 @@ function PracticeMap({ region, run, round, onClick, onUnavailable }) {
         layout: { 'line-join': 'round', 'line-cap': 'round' }, paint: { 'line-color': hi, 'line-width': LINE_W(4, 2.2) } })
       map.addLayer({ id: 'g-t-pt', type: 'circle', source: 'g-target', filter: IS_POINT,
         paint: { 'circle-radius': 7, 'circle-color': hi, 'circle-stroke-color': halo, 'circle-stroke-width': 2.5 } })
+      map.addLayer({ id: 'g-path-line', type: 'line', source: 'g-path', filter: NOT_POINT, layout: { 'line-join': 'round', 'line-cap': 'round' },
+        paint: { 'line-color': '#f43f5e', 'line-width': 3, 'line-dasharray': [2, 1.2] } })
+      map.addLayer({ id: 'g-path-pt', type: 'circle', source: 'g-path', filter: IS_POINT,
+        paint: { 'circle-radius': 4.5, 'circle-color': '#f43f5e', 'circle-stroke-color': halo, 'circle-stroke-width': 1.5 } })
       map.addLayer({ id: 'g-pin', type: 'circle', source: 'g-pin',
         paint: { 'circle-radius': 7, 'circle-color': '#f43f5e', 'circle-stroke-color': halo, 'circle-stroke-width': 2.5 } })
       map.addLayer({ id: 'g-labels', type: 'symbol', source: 'g-labels',
@@ -393,14 +564,17 @@ function PracticeMap({ region, run, round, onClick, onUnavailable }) {
     }
 
     // camera: the target with enough surroundings to recognise it; decoys and pin included after answering
-    const pad = window.innerWidth < 760 ? 36 : 70
+    const pad = clearArea(el.current)
     if (!target) {
-      if (region === 'india') map.fitBounds(VIEWS.india.bounds, { padding: 10, duration: 500 })
-      else map.easeTo({ center: [20, 18], zoom: 1.2, duration: 500 })
+      if (region === 'india') map.fitBounds(VIEWS.india.bounds, { padding: clearArea(el.current, 10), duration: 500 })
+      else map.easeTo({ center: [20, 18], zoom: 1.2, duration: 500, padding: clearArea(el.current, 0) })
       return
     }
     const boxes = [target.box, ...decoys.map((d) => d.box)]
-    if (answered && run.answer.pin) boxes.push([...run.answer.pin, ...run.answer.pin])
+    const pin = answered ? run.answer.pin : reviewItem ? run.log[run.reviewing]?.pin : null
+    if (pin) boxes.push([...pin, ...pin])
+    const drawn = answered ? run.answer.path : reviewItem ? run.log[run.reviewing]?.path : null
+    for (const c of drawn || []) boxes.push([...c, ...c])
     const b = boxes.reduce((acc, x) => [Math.min(acc[0], x[0]), Math.min(acc[1], x[1]), Math.max(acc[2], x[2]), Math.max(acc[3], x[3])])
     const maxZoom = target.isPoint && !decoys.length && !run?.answer?.pin ? (region === 'india' ? 5.6 : 3.6) : region === 'india' ? 7.2 : 5
     map.fitBounds([[b[0], b[1]], [b[2], b[3]]], { padding: pad, maxZoom, duration: 700 })
@@ -409,16 +583,19 @@ function PracticeMap({ region, run, round, onClick, onUnavailable }) {
   useEffect(() => {
     const map = mref.current
     if (!ready || !map) return
-    map.getSource('g-pin').setData(pinFeature(run?.answer?.pin || run?.pin || null))
+    const reviewPin = run && run.reviewing != null && run.index >= run.rounds.length ? run.log[run.reviewing]?.pin : null
+    map.getSource('g-pin').setData(pinFeature(run?.answer?.pin || run?.pin || reviewPin || null))
+    const reviewPath = run && run.reviewing != null && run.index >= run.rounds.length ? run.log[run.reviewing]?.path : null
+    map.getSource('g-path').setData(pathFeature(run?.answer?.path || run?.path || reviewPath || null))
     if (map.getLayer('g-state-pick')) map.setFilter('g-state-pick', ['==', ['get', 'name'], run?.pickedState || ''])
-  }, [ready, run?.pin, run?.answer, run?.pickedState])
+  }, [ready, run?.pin, run?.path, run?.answer, run?.pickedState, run?.reviewing, run?.index])
 
   const pickable = round && !answered && (mode === 'locate' || mode === 'state')
   return (
     <div className={`mpx__map${pickable ? ' is-picking' : ''}`}>
       <div ref={el} className="mpx__canvas" aria-label={pickable ? 'Map: tap to answer' : 'Practice map'} />
       {!ready && <div className="mpx__loading"><Spinner /> Loading map…</div>}
-      {pickable && <div className="mpx__maptip">{mode === 'locate' ? 'Tap to drop your pin' : 'Tap a State or UT'}</div>}
+      {pickable && <div className="mpx__maptip">{mode === 'locate' ? (isLineItem(round.item) ? 'Tap along the river to draw its course' : 'Tap to drop your pin') : 'Tap a State or UT'}</div>}
     </div>
   )
 }

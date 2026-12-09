@@ -2,10 +2,10 @@ import { Link } from 'react-router-dom'
 import Icon from '../icons.jsx'
 
 const PRACTICE = [
-  { to: '/essentials/practice/map/india', icon: 'map', title: 'Map practice · India',
+  { to: '/essentials/maps/india/practice', icon: 'map', title: 'Map practice · India',
     text: 'National parks, tiger reserves, rivers, passes, ranges, dams, power plants, crops and more, on their real boundaries.',
     tags: ['Identify', 'Type it', 'Locate', 'Which state'] },
-  { to: '/essentials/practice/map/world', icon: 'globe', title: 'Map practice · World',
+  { to: '/essentials/maps/world/practice', icon: 'globe', title: 'Map practice · World',
     text: 'Countries, oceans, seas, straits, gulfs, rivers, lakes and landforms across the world map.',
     tags: ['Identify', 'Type it', 'Locate'] },
   { to: '/essentials/practice/polity', icon: 'scale', title: 'Polity Recall',

@@ -1,6 +1,7 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useAccount } from '../AccountContext.jsx'
+import { loadLeaderboard, loadMyActivity, localActivity } from '../progress.js'
 
 export default function Account() {
   const { user, loading, configured, recovering } = useAccount()
@@ -290,6 +291,9 @@ function Progress() {
         <Stat label="Best test score" value={stats.best ? `${stats.best.pct}%` : '–'} note={stats.best ? `${stats.best.label}, UPSC marking` : 'after your first test'} />
       </section>
 
+      <Activity answered={answered} />
+      <Leaderboards />
+
       <section className="dash__panel">
         <div className="dash__panelhead">
           <h2>Recent timed tests</h2>
@@ -322,6 +326,99 @@ function Progress() {
       </section>
     </div>
   )
+}
+
+// Practice outside the PYQ bank: Active Recall questions viewed and Practice rounds (map games, Polity Recall)
+function Activity({ answered }) {
+  const local = useMemo(() => localActivity(), [])
+  const [server, setServer] = useState(null)
+  useEffect(() => {
+    let active = true
+    loadMyActivity().then((r) => { if (active && r) setServer(r) }).catch(() => {})
+    return () => { active = false }
+  }, [])
+  // the account's count once the server has it; until then (or before the database is set up) this browser's
+  const recall = Math.max(Number(server?.recall ?? 0), local.recallSeen)
+  const rounds = Math.max(Number(server?.rounds ?? 0), local.rounds)
+  const points = Math.max(Number(server?.points ?? 0), local.points)
+  const correct = Number(server?.answered ?? 0) >= local.answered ? Number(server?.correct ?? 0) : local.correct
+  const total = Math.max(Number(server?.answered ?? 0), local.answered)
+  return (
+    <section className="dash__stats dash__stats--activity" aria-label="Practice activity">
+      <Stat label="Active Recall" value={recall.toLocaleString('en-IN')} note="questions viewed" />
+      <Stat label="Practice rounds" value={rounds.toLocaleString('en-IN')} note="map games and Polity Recall" />
+      <Stat label="Practice points" value={points.toLocaleString('en-IN')} note={total ? `${Math.round((correct / total) * 100)}% correct of ${total.toLocaleString('en-IN')}` : 'play a round to start'} />
+      <Stat label="PYQs answered" value={answered.toLocaleString('en-IN')} note="counts towards the PYQ board" />
+    </section>
+  )
+}
+
+const BOARDS = [
+  ['pyq', 'PYQ practice', 'questions answered', '/prelims/pyq'],
+  ['recall', 'Active Recall', 'questions viewed', '/prelims/active-recall'],
+  ['practice', 'Practice', 'points', '/essentials/practice'],
+]
+
+function Leaderboards() {
+  const { user, setLeaderboardHidden } = useAccount()
+  const [board, setBoard] = useState('pyq')
+  const [rows, setRows] = useState({})
+  const [failed, setFailed] = useState({})
+  const [busy, setBusy] = useState(false)
+  const [error, setError] = useState('')
+  useEffect(() => {
+    if (rows[board] || failed[board]) return
+    let active = true
+    loadLeaderboard(board)
+      .then((r) => { if (active) setRows((x) => ({ ...x, [board]: r || [] })) })
+      .catch(() => { if (active) setFailed((x) => ({ ...x, [board]: true })) })
+    return () => { active = false }
+  }, [board]) // eslint-disable-line react-hooks/exhaustive-deps
+  const [, label, unit, to] = BOARDS.find(([id]) => id === board)
+  const list = rows[board]
+  async function toggleHidden() {
+    setBusy(true); setError('')
+    try { await setLeaderboardHidden(!user.leaderboardHidden); setRows({}); setFailed({}) } catch (e) { setError(e.message) }
+    setBusy(false)
+  }
+  return (
+    <section className="dash__panel lb">
+      <div className="dash__panelhead">
+        <h2>Leaderboards</h2>
+        <label className="lb__privacy">
+          <input type="checkbox" checked={!user.leaderboardHidden} disabled={busy} onChange={toggleHidden} />
+          <span>Show me ({shortName(user.name)})</span>
+        </label>
+      </div>
+      <div className="lb__tabs" role="tablist" aria-label="Leaderboard">
+        {BOARDS.map(([id, name]) => (
+          <button key={id} type="button" role="tab" aria-selected={board === id} className={board === id ? 'is-on' : ''} onClick={() => setBoard(id)}>{name}</button>
+        ))}
+      </div>
+      {error && <p className="auth__msg auth__msg--error" role="alert">{error}</p>}
+      {failed[board] ? <p className="dash__empty">Leaderboards are not available yet. Your own counts above are still kept.</p>
+        : !list ? <p className="dash__empty" role="status"><span className="acct-spinner" aria-hidden /> Loading…</p>
+        : !list.length ? (
+          <div className="dash__empty"><p>No one is on the {label} board yet. Be the first.</p><Link className="btn btn--primary" to={to}>Start</Link></div>
+        ) : (
+          <ol className="lb__list">
+            {list.map((r) => (
+              <li key={`${r.rank}-${r.name}-${r.is_me}`} className={`lb__row${r.is_me ? ' is-me' : ''}${r.rank <= 3 ? ` is-top is-top${r.rank}` : ''}`}>
+                <span className="lb__rank">{r.rank <= 3 ? ['🥇', '🥈', '🥉'][r.rank - 1] : `#${r.rank}`}</span>
+                <span className="lb__name">{r.name}{r.is_me && <em>You</em>}</span>
+                <span className="lb__value">{Number(r.value).toLocaleString('en-IN')} <small>{unit}</small></span>
+              </li>
+            ))}
+          </ol>
+        )}
+      <p className="lb__note">Boards show a first name and initial only. {user.leaderboardHidden ? 'You are hidden from them.' : 'Untick “Show me” to leave them.'}</p>
+    </section>
+  )
+}
+
+function shortName(name = '') {
+  const [first = 'Aspirant', second] = name.trim().split(/\s+/)
+  return second ? `${first} ${second[0]}.` : first
 }
 
 // UPSC Prelims marking: GS +2, CSAT +2.5 per correct answer; a third of that deducted per wrong answer.

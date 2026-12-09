@@ -1,5 +1,4 @@
 import { Link } from 'react-router-dom'
-import Icon from '../icons.jsx'
 import { useLiveVisitors } from '../liveVisitors.js'
 
 export default function Essentials() {
@@ -38,18 +37,21 @@ export default function Essentials() {
             <span className="pill pill--live">Open</span>
           </div>
         </Link>
+        <Link to="/essentials/practice" className="atlas-card atlas-card--practice">
+          <div className="atlas-card__art" aria-hidden>
+            <span className="pq-art">
+              <span className="pq-art__q" />
+              <span className="pq-art__opt" /><span className="pq-art__opt is-ok" />
+              <span className="pq-art__opt" /><span className="pq-art__opt" />
+            </span>
+          </div>
+          <div className="atlas-card__body">
+            <h2>Practice</h2>
+            <p>Timed map games for India and the World, and Polity Recall for every Article, Amendment, Part and Schedule.</p>
+            <span className="pill pill--live">Play</span>
+          </div>
+        </Link>
       </section>
-      <Link to="/essentials/practice" className="practice-banner">
-        <span className="practice-banner__icon"><Icon name="target" size={22} /></span>
-        <span className="practice-banner__body">
-          <strong>Practice</strong>
-          <span>Timed map and polity rounds: identify, locate and recall, with a review at the end.</span>
-        </span>
-        <span className="practice-banner__chips" aria-hidden>
-          <span>India map</span><span>World map</span><span>Polity Recall</span>
-        </span>
-        <Icon name="arrow" size={18} className="practice-banner__go" />
-      </Link>
     </div>
   )
 }
