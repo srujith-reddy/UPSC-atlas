@@ -7,7 +7,8 @@ import { EVENTS, EVENT_TYPES, LANES, LINK_TYPES, partAt, BY_ID, TRACK_BY_ID } fr
 const LABEL_W = 128
 const AXIS_H = 22
 const OPENING_MS = 5000
-const FIRST_SWEEP_MS = 1000
+const POLITICAL_OPENING_MS = 7500
+const FIRST_SWEEP_MS = 1500
 const easeOut = (progress) => 1 - (1 - progress) ** 2
 const lerp = (start, end, progress) => start + (end - start) * progress
 // Outside India is shown in Political view to give cross-border arrows a destination.
@@ -77,13 +78,14 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
   const wrap = useRef(null)
   const body = useRef(null)
   const openingFrame = useRef(0)
-  const [openingElapsed, setOpeningElapsed] = useState(OPENING_MS)
+  const full = mode === 'full'
+  const openingDuration = full ? POLITICAL_OPENING_MS : OPENING_MS
+  const [openingElapsed, setOpeningElapsed] = useState(openingDuration)
   const navDock = useDragDock('upscatlas.tlNavPos')
   const [width, setWidth] = useState(1000)
   const [bodyH, setBodyH] = useState(500)
   const [tip, setTip] = useState(null)
   const [cursor, setCursor] = useState(null)
-  const full = mode === 'full'
   const [types, setTypes] = useState(() => new Set(ALL_ARROW_IDS))
   const allArrowsVisible = types.size === ALL_ARROW_IDS.length
   const [selectedEventRow, setSelectedEventRow] = useState(null)
@@ -106,31 +108,31 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
 
   useLayoutEffect(() => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      setOpeningElapsed(OPENING_MS)
+      setOpeningElapsed(openingDuration)
       return
     }
 
     const started = performance.now()
     setOpeningElapsed(0)
     function pan(now) {
-      const elapsed = Math.max(0, Math.min(OPENING_MS, now - started))
+      const elapsed = Math.max(0, Math.min(openingDuration, now - started))
       setOpeningElapsed(elapsed)
-      openingFrame.current = elapsed < OPENING_MS ? requestAnimationFrame(pan) : 0
+      openingFrame.current = elapsed < openingDuration ? requestAnimationFrame(pan) : 0
     }
     openingFrame.current = requestAnimationFrame(pan)
     return () => cancelAnimationFrame(openingFrame.current)
-  }, [mode])
+  }, [openingDuration])
 
   const [layoutStart, layoutEnd] = view
   const span = layoutEnd - layoutStart
-  const openingRemaining = 1 - easeOut(openingElapsed / OPENING_MS)
+  const openingRemaining = 1 - easeOut(openingElapsed / openingDuration)
   const politicalOpening = full && layoutStart === POLITICAL_OPENING_VIEW[0] && layoutEnd === POLITICAL_OPENING_VIEW[1]
   const panDistance = span * 0.085
   const distance = panDistance * openingRemaining
   const offset = layoutStart >= panDistance ? -distance : Math.min(distance, 1 - layoutEnd)
   const barScale = politicalOpening ? 1 : 1 - 0.52 * openingRemaining
   const firstSweep = Math.min(1, openingElapsed / FIRST_SWEEP_MS)
-  const settle = Math.max(0, (openingElapsed - FIRST_SWEEP_MS) / (OPENING_MS - FIRST_SWEEP_MS))
+  const settle = Math.max(0, (openingElapsed - FIRST_SWEEP_MS) / (openingDuration - FIRST_SWEEP_MS))
   const [v0, v1] = politicalOpening
     ? [lerp(yearToU(-650), layoutStart, 1 - openingRemaining),
       openingElapsed < FIRST_SWEEP_MS
@@ -141,7 +143,7 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
     const panning = openingFrame.current !== 0
     cancelAnimationFrame(openingFrame.current)
     openingFrame.current = 0
-    setOpeningElapsed(OPENING_MS)
+    setOpeningElapsed(openingDuration)
     updateView(typeof next === 'function' && panning ? next([v0, v1]) : next)
   }
 
