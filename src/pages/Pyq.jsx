@@ -295,9 +295,6 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
         x.table?.rows.some((row) => row.some((cell) => String(cell).toLowerCase().includes(keyword)))))
   }, [questionsInYears, hasSelection, subjects, topic, microTopic, keyword, currentAffairs])
 
-  const testQuestions = useMemo(
-    () => filteredQuestions.filter((question) => question.options.length > 0), [filteredQuestions],
-  )
   const list = showQuestions ? filteredQuestions : NO_QUESTIONS
 
 
@@ -512,7 +509,7 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
                 )}
               </div>
               <div className="pyqx__actions">
-                {hasSelection && testReady && testQuestions.length > 0 ? (
+                {hasSelection && testReady && questionCount > 0 ? (
                   <Link className="btn btn--primary" to={testUrl} state={fromFilters}>Take test</Link>
                 ) : <button className="btn btn--primary" disabled>Take test</button>}
                 {hasSelection && countReady && questionCount > 0 ? (
@@ -540,11 +537,11 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
       {failedBanks.length > 0 && <p className="empty">{failedBanks.map((exam) => EXAMS[exam]).join(", ")} questions could not be loaded. Reload to try again.</p>}
       {takeTest && !tags && !tagLoadFailed && data[paper] && <p className="empty">Loading test filters…</p>}
       {takeTest && tagLoadFailed && <p className="empty">Question tags could not be loaded. Reload to try again.</p>}
-      {takeTest && testReady && !testQuestions.length && (
-        <p className="empty"><Link to={pyqUrl(paper, filters)}>Choose filters that match multiple-choice questions to take a test.</Link></p>
+      {takeTest && testReady && !filteredQuestions.length && (
+        <p className="empty"><Link to={pyqUrl(paper, filters)}>Choose filters that match questions to take a test.</Link></p>
       )}
-      {takeTest && testReady && !accountLoading && testQuestions.length > 0 && (
-        <PyqTest key={`${user?.id ?? 'guest'}:${testUrl}`} paper={paper} questions={testQuestions} selectionKey={testUrl} browseUrl={pyqUrl(paper, filters)}
+      {takeTest && testReady && !accountLoading && filteredQuestions.length > 0 && (
+        <PyqTest key={`${user?.id ?? 'guest'}:${testUrl}`} paper={paper} questions={filteredQuestions} selectionKey={testUrl} browseUrl={pyqUrl(paper, filters)}
           renderQuestion={(question, chosen, choose, finished) => (
             <QuestionCard key={question.id} q={question} passages={data[paper].passages} chosen={chosen}
               onAnswer={choose} big testMode={finished ? 'review' : 'active'} />
@@ -628,7 +625,6 @@ function QuestionCard({ q, passages, chosen, onAnswer, big, testMode }) {
         {q.num != null && <span className="qcard__num">Q{q.num}</span>}
         <span className="tag tag--year">{q.yearLabel ?? q.year}</span>
         {q.exam && <span className="tag">{examLabel}</span>}
-        {q.written && <span className="tag">Written practice</span>}
         {q.currentAffairs && <span className="tag">Current Affairs</span>}
         {q.subject && <span className="tag tag--subject">{q.subject}</span>}
         {q.parentTopic && <span className="tag tag--muted">{q.parentTopic}</span>}
@@ -643,7 +639,7 @@ function QuestionCard({ q, passages, chosen, onAnswer, big, testMode }) {
       <QuestionStem text={q.stem} />
       {q.table && <QuestionTable table={q.table} />}
       {q.img && <img className="qcard__img" src={`/data/pyq/${q.img}`} alt={`Figure for ${q.year} question ${q.num}`} loading="lazy" />}
-      {q.options.length > 0 && <ol className="qcard__opts">
+      <ol className="qcard__opts">
         {q.options.map((o, i) => {
           const L = LETTERS[i]
           const isAns = show && q.answer === L
@@ -658,8 +654,8 @@ function QuestionCard({ q, passages, chosen, onAnswer, big, testMode }) {
             </li>
           )
         })}
-      </ol>}
-      {q.options.length > 0 && testMode !== 'active' && <footer className="qcard__foot">
+      </ol>
+      {testMode !== 'active' && <footer className="qcard__foot">
         {q.answer ? (
           show ? <span className="ans">Answer: <strong>({q.answer})</strong></span>
             : <button className="link" onClick={() => setReveal(true)}>Show answer</button>
