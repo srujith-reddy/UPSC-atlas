@@ -22,6 +22,8 @@ export function yearToU(y) {
   return 1
 }
 
+export const POLITICAL_OPENING_VIEW = [-700, -250].map(yearToU)
+
 export function uToYear(u) {
   if (u <= 0) return STOPS[0][0]
   for (let i = 1; i < STOPS.length; i++) {

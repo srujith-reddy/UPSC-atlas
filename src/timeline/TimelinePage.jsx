@@ -3,7 +3,7 @@ import { useSearchParams } from 'react-router-dom'
 import { useRouteScroll } from '../useRouteScroll.js'
 import TimelineBar from './TimelineBar.jsx'
 import HistoryMap from './HistoryMap.jsx'
-import { fmtRange, fmtYear, yearToU } from './scale.js'
+import { fmtRange, fmtYear, POLITICAL_OPENING_VIEW, yearToU } from './scale.js'
 import { dimLabel, search, snippet, splitHits } from './search.js'
 import { keywords } from './keywords.js'
 import { CONTEXT } from './data/context.js'
@@ -324,7 +324,7 @@ export default function TimelinePage() {
     if (openedFromTimeline) return 'full'
     try { return localStorage.getItem('tl-mode') === 'compact' ? 'compact' : 'full' } catch { return 'full' }
   })
-  const [politicalView, setPoliticalView] = useState(() => [yearToU(-700), yearToU(700)])
+  const [politicalView, setPoliticalView] = useState(POLITICAL_OPENING_VIEW)
   const [detailedView, setDetailedView] = useState(() => [yearToU(-100), yearToU(100)])
   const [view, setView] = timelineMode === 'compact'
     ? [detailedView, setDetailedView]
@@ -372,7 +372,7 @@ export default function TimelinePage() {
   // keep the selection in view on the timeline; start study pages at the top
   useEffect(() => {
     const a = yearToU(part?.start ?? entry.start), b = yearToU(part?.end ?? entry.end)
-    if (entry.lane !== 'theme' && (timelineMode === 'full' || selectedEntry)) setView(([v0, v1]) => (a >= v0 && b <= v1 ? [v0, v1] : (() => {
+    if (entry.lane !== 'theme' && selectedEntry) setView(([v0, v1]) => (a >= v0 && b <= v1 ? [v0, v1] : (() => {
       const span = Math.max(v1 - v0, (b - a) * 1.6)
       const c = (a + b) / 2
       const n0 = Math.min(Math.max(c - span / 2, 0), 1 - Math.min(span, 1))

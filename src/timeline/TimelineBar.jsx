@@ -1,11 +1,15 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
-import { fmtYear, ticks, uToYear, yearToU } from './scale.js'
+import { fmtYear, POLITICAL_OPENING_VIEW, ticks, uToYear, yearToU } from './scale.js'
 import TimelineFind from './TimelineFind.jsx'
 import { useDragDock } from './useDragDock.js'
 import { EVENTS, EVENT_TYPES, LANES, LINK_TYPES, partAt, BY_ID, TRACK_BY_ID } from './data/index.js'
 
 const LABEL_W = 128
 const AXIS_H = 22
+const OPENING_MS = 5000
+const FIRST_SWEEP_MS = 1000
+const easeOut = (progress) => 1 - (1 - progress) ** 2
+const lerp = (start, end, progress) => start + (end - start) * progress
 // Outside India is shown in Political view to give cross-border arrows a destination.
 const POLITICAL_LANES = LANES.filter((l) => l.id !== 'culture')
 const SHOWN = POLITICAL_LANES.filter((l) => l.id !== 'abroad')
@@ -73,7 +77,7 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
   const wrap = useRef(null)
   const body = useRef(null)
   const openingFrame = useRef(0)
-  const [openingRemaining, setOpeningRemaining] = useState(0)
+  const [openingElapsed, setOpeningElapsed] = useState(OPENING_MS)
   const navDock = useDragDock('upscatlas.tlNavPos')
   const [width, setWidth] = useState(1000)
   const [bodyH, setBodyH] = useState(500)
@@ -102,16 +106,16 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
 
   useLayoutEffect(() => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      setOpeningRemaining(0)
+      setOpeningElapsed(OPENING_MS)
       return
     }
 
     const started = performance.now()
-    setOpeningRemaining(1)
+    setOpeningElapsed(0)
     function pan(now) {
-      const remaining = Math.max(0, 1 - (now - started) / 2000)
-      setOpeningRemaining(remaining ** 2)
-      openingFrame.current = remaining > 0 ? requestAnimationFrame(pan) : 0
+      const elapsed = Math.min(OPENING_MS, now - started)
+      setOpeningElapsed(elapsed)
+      openingFrame.current = elapsed < OPENING_MS ? requestAnimationFrame(pan) : 0
     }
     openingFrame.current = requestAnimationFrame(pan)
     return () => cancelAnimationFrame(openingFrame.current)
@@ -119,22 +123,31 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
 
   const [layoutStart, layoutEnd] = view
   const span = layoutEnd - layoutStart
+  const openingRemaining = 1 - easeOut(openingElapsed / OPENING_MS)
+  const politicalOpening = full && layoutStart === POLITICAL_OPENING_VIEW[0] && layoutEnd === POLITICAL_OPENING_VIEW[1]
   const panDistance = span * 0.085
   const distance = panDistance * openingRemaining
-  const offset = view[0] >= panDistance ? -distance : Math.min(distance, 1 - view[1])
-  const barScale = 1 - 0.52 * openingRemaining
-  const [v0, v1] = [view[0] + offset, view[1] + offset]
+  const offset = layoutStart >= panDistance ? -distance : Math.min(distance, 1 - layoutEnd)
+  const barScale = politicalOpening ? 1 : 1 - 0.52 * openingRemaining
+  const firstSweep = Math.min(1, openingElapsed / FIRST_SWEEP_MS)
+  const settle = Math.max(0, (openingElapsed - FIRST_SWEEP_MS) / (OPENING_MS - FIRST_SWEEP_MS))
+  const [v0, v1] = politicalOpening
+    ? [lerp(yearToU(-650), layoutStart, 1 - openingRemaining),
+      openingElapsed < FIRST_SWEEP_MS
+        ? lerp(yearToU(650), yearToU(-200), easeOut(firstSweep))
+        : lerp(yearToU(-200), layoutEnd, easeOut(settle))]
+    : [layoutStart + offset, layoutEnd + offset]
   function setView(next) {
     const panning = openingFrame.current !== 0
     cancelAnimationFrame(openingFrame.current)
     openingFrame.current = 0
-    setOpeningRemaining(0)
+    setOpeningElapsed(OPENING_MS)
     updateView(typeof next === 'function' && panning ? next([v0, v1]) : next)
   }
 
   // Keep the final row packing while the bars grow and the dates drift into place.
-  const panX = -offset / span * width
-  const x = (u) => ((u - layoutStart) / span) * width + panX
+  const panX = (layoutStart - v0) / (v1 - v0) * width
+  const x = (u) => ((u - v0) / (v1 - v0)) * width
   const xy = (y) => x(yearToU(y))
 
   const items = useMemo(() => [...EV_ITEMS, ...links.map((l, i) => {
