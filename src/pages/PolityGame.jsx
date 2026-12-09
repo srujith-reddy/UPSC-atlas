@@ -4,17 +4,17 @@ import { polityModules } from '../data/polity-game-modules.js'
 import { shuffle } from '../shuffle.js'
 
 const ROUND_MS = 9000
-const QUESTIONS_PER_GAME = 10
 const CONSTITUTION = 'https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf'
 
 export default function PolityGame() {
+  const [module, setModule] = useState(null)
   const [game, setGame] = useState(null)
   const active = game?.rounds[game.index]
 
-  function start(module) {
-    const rounds = shuffle(module.questions).slice(0, QUESTIONS_PER_GAME)
+  function start(chapter) {
+    const rounds = shuffle(chapter.questions)
       .map((question) => ({ ...question, options: shuffle(question.options) }))
-    setGame({ module, rounds, index: 0, score: 0, last: null })
+    setGame({ module, chapter, rounds, index: 0, score: 0, last: null })
   }
 
   function finishRound(picked) {
@@ -34,12 +34,12 @@ export default function PolityGame() {
         <p className="eyebrow"><Link to="/essentials/games">Games</Link></p>
         <h1 className="display">Polity Recall</h1>
       </header>
-      {!game && (
+      {!module && (
         <>
           <p className="polity-game__rules">Catch the right bubble before it hits the excerpt. {ROUND_MS / 1000} seconds per question · +10 correct · −5 wrong or missed</p>
           <section className="polity-game__modules" aria-label="Polity Recall modules">
             {polityModules.map((module) => (
-              <button type="button" key={module.id} className="polity-game__module" onClick={() => start(module)}>
+              <button type="button" key={module.id} className="polity-game__module" onClick={() => setModule(module)}>
                 <strong>{module.name}</strong>
                 <span>{module.description}</span>
               </button>
@@ -47,10 +47,26 @@ export default function PolityGame() {
           </section>
         </>
       )}
+      {module && !game && (
+        <>
+          <div className="polity-game__bar">
+            <h2>{module.name}</h2>
+            <button className="link" type="button" onClick={() => setModule(null)}>All modules</button>
+          </div>
+          <section className="polity-game__modules" aria-label={`${module.name} chapters`}>
+            {module.chapters.map((chapter) => (
+              <button type="button" key={chapter.name} className="polity-game__module" onClick={() => start(chapter)}>
+                <strong>{chapter.name}</strong>
+                <span>{chapter.questions.length} questions</span>
+              </button>
+            ))}
+          </section>
+        </>
+      )}
       {game && (
         <div className="polity-game__bar">
-          <strong>{game.module.name}</strong>
-          <button className="link" type="button" onClick={() => setGame(null)}>All modules</button>
+          <strong>{game.chapter.name}</strong>
+          <button className="link" type="button" onClick={() => setGame(null)}>Chapters</button>
         </div>
       )}
       {active && <PolityRound key={game.index} question={active} game={game} onFinish={finishRound} />}
@@ -59,7 +75,7 @@ export default function PolityGame() {
           <h2>Final score</h2>
           <p>{game.score} / {game.rounds.length * 10} points</p>
           <RoundFeedback result={game.last} prefix={game.module.prefix} />
-          <button type="button" className="btn btn--primary" onClick={() => start(game.module)}>Play again</button>
+          <button type="button" className="btn btn--primary" onClick={() => start(game.chapter)}>Play again</button>
         </div>
       )}
     </div>

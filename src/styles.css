@@ -2363,3 +2363,5 @@ a.recall__subject-card:hover { border-color: rgba(52, 211, 153, 0.6); transform:
   .polity-game--playing .eyebrow { margin-bottom: 5px; }
   .polity-game--playing .display { margin: 0; }
 }
+
+.polity-game__bar h2 { margin: 0; font-size: 19px; }
