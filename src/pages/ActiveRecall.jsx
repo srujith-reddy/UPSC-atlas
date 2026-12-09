@@ -34,12 +34,23 @@ export default function ActiveRecall() {
     <div className="page recall">
       <RecallHeader title="Active Recall" />
       <div className="recall__index-search"><RecallTopicSearch /></div>
-      <section className="recall__subjects" aria-label="Subjects">
-        {SUBJECTS.map((item) => (
-          <Link key={item.id} className="module module--live" to={`${BASE}/${item.id}`}>
+      <h2 className="section-title">Ready to practise</h2>
+      <section className="recall__subjects" aria-label="Subjects ready to practise">
+        {SUBJECTS.filter((item) => item.file).map((item) => (
+          <Link key={item.id} className="recall__subject-card" to={`${BASE}/${item.id}`}>
+            <span className="recall__subject-mark" aria-hidden>{item.title[0]}</span>
             <strong>{item.title}</strong>
-            {item.file ? <span className="pill pill--live">Practise</span> : <span className="pill">Coming soon</span>}
+            <span className="recall__subject-go">Practise <span aria-hidden>→</span></span>
           </Link>
+        ))}
+      </section>
+      <h2 className="section-title recall__soon-title">Coming soon</h2>
+      <section className="recall__subjects" aria-label="Subjects coming soon">
+        {SUBJECTS.filter((item) => !item.file).map((item) => (
+          <div key={item.id} className="recall__subject-card is-soon">
+            <span className="recall__subject-mark" aria-hidden>{item.title[0]}</span>
+            <strong>{item.title}</strong>
+          </div>
         ))}
       </section>
     </div>

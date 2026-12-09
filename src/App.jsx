@@ -14,6 +14,7 @@ import { useAccount } from './AccountContext.jsx'
 import { joinLiveVisitors } from './liveVisitors.js'
 import MessageBar from './MessageBar.jsx'
 import SupportPopup from './SupportPopup.jsx'
+import SiteFooter from './SiteFooter.jsx'
 
 const ActiveRecall = lazy(() => import('./pages/ActiveRecall.jsx'))
 // the map library is large: it loads with the map pages, and is fetched quietly once the first page is idle
@@ -85,6 +86,7 @@ export default function App() {
         </Routes>
       </main>
       {!fullBleed && <MessageBar />}
+      {!fullBleed && <SiteFooter />}
     </div>
   )
 }
