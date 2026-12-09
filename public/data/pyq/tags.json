@@ -395,6 +395,10 @@
               {
                 "id": "gs/art-culture/chola-bronzes",
                 "label": "Chola bronzes and Nataraja"
+              },
+              {
+                "id": "gs/art-culture/gupta-terracotta-sculpture",
+                "label": "Gupta Terracotta Sculpture"
               }
             ]
           },
@@ -923,6 +927,14 @@
               {
                 "id": "gs/geography/geodynamo-and-earths-magnetic-field",
                 "label": "Geodynamo and Earth’s Magnetic Field"
+              },
+              {
+                "id": "gs/geography/groundwater-and-aquifers",
+                "label": "Groundwater and Aquifers"
+              },
+              {
+                "id": "gs/geography/plate-tectonics-and-earth-interior",
+                "label": "Plate Tectonics and Earth’s Interior"
               }
             ]
           },
@@ -1095,6 +1107,10 @@
               {
                 "id": "gs/governance/allocation-of-business",
                 "label": "Allocation of Business and Ministry Portfolios"
+              },
+              {
+                "id": "gs/governance/media-and-accountability",
+                "label": "Media and Public Accountability"
               }
             ]
           },
@@ -1113,6 +1129,14 @@
               {
                 "id": "gs/governance/welfare-schemes",
                 "label": "Welfare schemes"
+              },
+              {
+                "id": "gs/governance/disability-rights",
+                "label": "Disability Rights"
+              },
+              {
+                "id": "gs/governance/women-safety",
+                "label": "Women’s Safety and Protection"
               }
             ]
           },
@@ -1135,6 +1159,10 @@
               {
                 "id": "gs/governance/finance-and-insurance-schemes",
                 "label": "Finance and insurance schemes"
+              },
+              {
+                "id": "gs/governance/digital-education",
+                "label": "Digital Education"
               }
             ]
           },

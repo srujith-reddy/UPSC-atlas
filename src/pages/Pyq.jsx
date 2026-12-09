@@ -74,7 +74,7 @@ function parseSource(value, paper) {
   return availableExams(paper).filter((exam) => requested.includes(exam)).join(',') || 'cse'
 }
 
-function pyqParams(paper, { years = [], subjects = [], topic = '', microTopic = '', source = 'cse', query = '' } = {}) {
+function pyqParams(paper, { years = [], subjects = [], topic = '', microTopic = '', source = 'cse', query = '', currentAffairs = false } = {}) {
   const params = new URLSearchParams({ paper })
   for (const year of years) params.append('year', year)
   for (const subject of subjects) params.append('subject', subject)
@@ -82,6 +82,7 @@ function pyqParams(paper, { years = [], subjects = [], topic = '', microTopic = 
   if (topic) params.set('topic', topic)
   if (microTopic) params.set('micro', microTopic)
   if (query) params.set('q', query)
+  if (currentAffairs) params.set('currentAffairs', '1')
   return params
 }
 
@@ -150,8 +151,9 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
     topic: params.get('topic') ?? '',
     microTopic: params.get('micro') ?? '',
     query: params.get('q') ?? '',
+    currentAffairs: paper === 'gs' && params.get('currentAffairs') === '1',
   }), [paper, params])
-  const { years, subjects, topic, microTopic, source, query } = filters
+  const { years, subjects, topic, microTopic, source, query, currentAffairs } = filters
   const [data, setData] = useState({})
   const [supplemental, setSupplemental] = useState({})
   const [tags, setTags] = useState(null)
@@ -255,17 +257,19 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
     () => years.length ? all.filter((question) => years.includes(question.year)) : all,
     [all, years],
   )
+  const currentAffairsCount = questionsInYears.filter((question) => question.currentAffairs).length
   const { subjectCounts, topicCounts, microTopicCounts } = useMemo(() => {
     const subjectCounts = new Map()
     const topicCounts = new Map()
     const microTopicCounts = new Map()
-    for (const { majorSubject, topicId, microTopicId } of questionsInYears) {
+    for (const { majorSubject, topicId, microTopicId, currentAffairs: tagged } of questionsInYears) {
+      if (currentAffairs && !tagged) continue
       subjectCounts.set(majorSubject, (subjectCounts.get(majorSubject) ?? 0) + 1)
       if (topicId) topicCounts.set(topicId, (topicCounts.get(topicId) ?? 0) + 1)
       if (microTopicId) microTopicCounts.set(microTopicId, (microTopicCounts.get(microTopicId) ?? 0) + 1)
     }
     return { subjectCounts, topicCounts, microTopicCounts }
-  }, [questionsInYears])
+  }, [questionsInYears, currentAffairs])
 
   const topicGroups = useMemo(() => {
     const availableTopics = new Set(all.map((x) => x.topicId))
@@ -281,16 +285,19 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
   }, [all, topic, topicGroups])
 
   const keyword = query.trim().toLowerCase()
-  const hasSelection = Boolean(years.length || subjects.length || topic || microTopic || keyword || source !== 'cse')
+  const hasSelection = Boolean(years.length || subjects.length || topic || microTopic || currentAffairs || keyword || source !== 'cse')
   const filteredQuestions = useMemo(() => {
     if (!hasSelection) return NO_QUESTIONS
-    return questionsInYears.filter((x) => (!subjects.length || subjects.includes(x.majorSubject)) &&
+    return questionsInYears.filter((x) => (!currentAffairs || x.currentAffairs) && (!subjects.length || subjects.includes(x.majorSubject)) &&
       (!topic || x.topicId === topic) && (!microTopic || x.microTopicId === microTopic) &&
       (!keyword || x.stem.toLowerCase().includes(keyword) ||
         x.options.some((option) => option.toLowerCase().includes(keyword)) ||
         x.table?.rows.some((row) => row.some((cell) => String(cell).toLowerCase().includes(keyword)))))
-  }, [questionsInYears, hasSelection, subjects, topic, microTopic, keyword])
+  }, [questionsInYears, hasSelection, subjects, topic, microTopic, keyword, currentAffairs])
 
+  const testQuestions = useMemo(
+    () => filteredQuestions.filter((question) => question.options.length > 0), [filteredQuestions],
+  )
   const list = showQuestions ? filteredQuestions : NO_QUESTIONS
 
 
@@ -313,7 +320,7 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
 
   const toggleExam = (exam) => {
     const next = toggle(selectedExams, exam)
-    updateFilters({ source: next.length ? parseSource(next.join(','), paper) : 'none' })
+    updateFilters({ source: next.length ? parseSource(next.join(','), paper) : 'none', currentAffairs: currentAffairs && next.includes('geoscientist') })
   }
 
   const attempted = list.filter((x) => progress[x.id])
@@ -359,7 +366,7 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
           <h1 className="display">{takeTest ? 'Timed test' : 'Questions'}</h1>
           <p className="lede">{[
             PAPERS.find((item) => item.id === paper).label,
-            ...selectedExams.map((exam) => EXAMS[exam]), ...years, ...subjects, tags?.labels.get(topic), tags?.labels.get(microTopic),
+            ...selectedExams.map((exam) => EXAMS[exam]), ...years, ...subjects, tags?.labels.get(topic), tags?.labels.get(microTopic), currentAffairs && 'Current Affairs',
           ].filter(Boolean).join(' · ')}</p>
         </section>
       ) : (
@@ -400,6 +407,18 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
                 ))}
               </div>
             </div>
+
+            {(currentAffairsCount > 0 || currentAffairs) && (
+              <div className="pyqx__row">
+                <span className="pyqx__label" id="pyq-tags">Tags</span>
+                <div className="pyqx__chips" role="group" aria-labelledby="pyq-tags">
+                  <button type="button" className="pchip" aria-pressed={currentAffairs}
+                    onClick={() => updateFilters({ currentAffairs: !currentAffairs })}>
+                    Current Affairs <span className="pchip__n">{currentAffairsCount}</span>
+                  </button>
+                </div>
+              </div>
+            )}
 
             {allYears.length === 0 && (
               <div className="pyqx__row pyqx__row--years">
@@ -493,7 +512,7 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
                 )}
               </div>
               <div className="pyqx__actions">
-                {hasSelection && testReady && questionCount > 0 ? (
+                {hasSelection && testReady && testQuestions.length > 0 ? (
                   <Link className="btn btn--primary" to={testUrl} state={fromFilters}>Take test</Link>
                 ) : <button className="btn btn--primary" disabled>Take test</button>}
                 {hasSelection && countReady && questionCount > 0 ? (
@@ -521,11 +540,11 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
       {failedBanks.length > 0 && <p className="empty">{failedBanks.map((exam) => EXAMS[exam]).join(", ")} questions could not be loaded. Reload to try again.</p>}
       {takeTest && !tags && !tagLoadFailed && data[paper] && <p className="empty">Loading test filters…</p>}
       {takeTest && tagLoadFailed && <p className="empty">Question tags could not be loaded. Reload to try again.</p>}
-      {takeTest && testReady && !filteredQuestions.length && (
-        <p className="empty"><Link to={pyqUrl(paper, filters)}>Choose filters that match questions to take a test.</Link></p>
+      {takeTest && testReady && !testQuestions.length && (
+        <p className="empty"><Link to={pyqUrl(paper, filters)}>Choose filters that match multiple-choice questions to take a test.</Link></p>
       )}
-      {takeTest && testReady && !accountLoading && filteredQuestions.length > 0 && (
-        <PyqTest key={`${user?.id ?? 'guest'}:${testUrl}`} paper={paper} questions={filteredQuestions} selectionKey={testUrl} browseUrl={pyqUrl(paper, filters)}
+      {takeTest && testReady && !accountLoading && testQuestions.length > 0 && (
+        <PyqTest key={`${user?.id ?? 'guest'}:${testUrl}`} paper={paper} questions={testQuestions} selectionKey={testUrl} browseUrl={pyqUrl(paper, filters)}
           renderQuestion={(question, chosen, choose, finished) => (
             <QuestionCard key={question.id} q={question} passages={data[paper].passages} chosen={chosen}
               onAnswer={choose} big testMode={finished ? 'review' : 'active'} />
@@ -609,6 +628,8 @@ function QuestionCard({ q, passages, chosen, onAnswer, big, testMode }) {
         {q.num != null && <span className="qcard__num">Q{q.num}</span>}
         <span className="tag tag--year">{q.yearLabel ?? q.year}</span>
         {q.exam && <span className="tag">{examLabel}</span>}
+        {q.written && <span className="tag">Written practice</span>}
+        {q.currentAffairs && <span className="tag">Current Affairs</span>}
         {q.subject && <span className="tag tag--subject">{q.subject}</span>}
         {q.parentTopic && <span className="tag tag--muted">{q.parentTopic}</span>}
         {q.topic && <span className="tag tag--muted">{q.topic}</span>}
@@ -622,7 +643,7 @@ function QuestionCard({ q, passages, chosen, onAnswer, big, testMode }) {
       <QuestionStem text={q.stem} />
       {q.table && <QuestionTable table={q.table} />}
       {q.img && <img className="qcard__img" src={`/data/pyq/${q.img}`} alt={`Figure for ${q.year} question ${q.num}`} loading="lazy" />}
-      <ol className="qcard__opts">
+      {q.options.length > 0 && <ol className="qcard__opts">
         {q.options.map((o, i) => {
           const L = LETTERS[i]
           const isAns = show && q.answer === L
@@ -637,8 +658,8 @@ function QuestionCard({ q, passages, chosen, onAnswer, big, testMode }) {
             </li>
           )
         })}
-      </ol>
-      {testMode !== 'active' && <footer className="qcard__foot">
+      </ol>}
+      {q.options.length > 0 && testMode !== 'active' && <footer className="qcard__foot">
         {q.answer ? (
           show ? <span className="ans">Answer: <strong>({q.answer})</strong></span>
             : <button className="link" onClick={() => setReveal(true)}>Show answer</button>
