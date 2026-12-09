@@ -49,8 +49,8 @@ const SUBJECT_LABELS = {
   BeforeCSAT: 'Before CSAT',
 }
 const PYQ_PATH = '/prelims/pyq'
-const EXAMS = { cse: 'UPSC CSE', cds: 'CDS', capf: 'CAPF (AC)', nda: 'NDA & NA', cisf: 'CISF LDCE', geoscientist: 'Combined Geo-Scientist' }
-const SUPPLEMENTAL_EXAMS = ['cds', 'capf', 'nda', 'cisf', 'geoscientist']
+const EXAMS = { cse: 'UPSC CSE', cds: 'CDS', capf: 'CAPF (AC)', nda: 'NDA & NA', cisf: 'CISF LDCE', geoscientist: 'Combined Geo-Scientist', cso: 'CSO LDCE' }
+const SUPPLEMENTAL_EXAMS = ['cds', 'capf', 'nda', 'cisf', 'geoscientist', 'cso']
 const supplementalRequests = new Map()
 
 function loadSupplemental(exam) {
@@ -235,10 +235,15 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
       }
     })
   }, [paper, questions, tags, supplemental, source])
-  const yearCounts = useMemo(() => {
-    const counts = new Map()
-    for (const { year } of all) counts.set(year, (counts.get(year) ?? 0) + 1)
-    return counts
+  const { yearCounts, yearLabels } = useMemo(() => {
+    const yearCounts = new Map()
+    const yearLabels = new Map()
+    for (const { year, yearLabel = String(year) } of all) {
+      yearCounts.set(year, (yearCounts.get(year) ?? 0) + 1)
+      const previousLabel = yearLabels.get(year)
+      yearLabels.set(year, !previousLabel || previousLabel === yearLabel ? yearLabel : String(year))
+    }
+    return { yearCounts, yearLabels }
   }, [all])
   const allYears = useMemo(() => [...yearCounts.keys()].sort((a, b) => b - a), [yearCounts])
   const allSubjects = useMemo(() => {
@@ -417,10 +422,10 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
                       <div className="pyqx__years">
                         {list.map((year) => (
                           <button key={year} type="button" className="ychip" aria-pressed={years.includes(year)}
-                            aria-label={countReady ? `${year} (${yearCounts.get(year) ?? 0} questions)` : String(year)}
+                            aria-label={countReady ? `${yearLabels.get(year)} (${yearCounts.get(year) ?? 0} questions)` : yearLabels.get(year)}
                             title={countReady ? `${yearCounts.get(year) ?? 0} questions` : undefined}
                             onClick={() => updateFilters({ years: toggle(years, year) })}>
-                            <span className="ychip__y">{year}</span>
+                            <span className="ychip__y">{yearLabels.get(year)}</span>
                             {countReady && <span className="ychip__n">{yearCounts.get(year) ?? 0}</span>}
                           </button>
                         ))}
@@ -602,7 +607,7 @@ function QuestionCard({ q, passages, chosen, onAnswer, big, testMode }) {
     <article className={`qcard ${big ? 'qcard--big' : ''} ${testMode === 'active' ? 'qcard--test' : ''}`}>
       <header className="qcard__head">
         {q.num != null && <span className="qcard__num">Q{q.num}</span>}
-        <span className="tag tag--year">{q.year}</span>
+        <span className="tag tag--year">{q.yearLabel ?? q.year}</span>
         {q.exam && <span className="tag">{examLabel}</span>}
         {q.subject && <span className="tag tag--subject">{q.subject}</span>}
         {q.parentTopic && <span className="tag tag--muted">{q.parentTopic}</span>}

@@ -1470,6 +1470,10 @@
                     "pattern": "\\b(?:Right to Information Act|RTI Act)\\b"
                   }
                 ]
+              },
+              {
+                "id": "gs/governance/allocation-of-business",
+                "label": "Allocation of Business and Ministry Portfolios"
               }
             ]
           },
@@ -1550,6 +1554,32 @@
                 "id": "gs/governance/rural-and-farm-schemes",
                 "label": "Rural and farm schemes",
                 "sourceTopic": "Rural and farm schemes"
+              }
+            ]
+          },
+          {
+            "id": "gs/governance/topic/right-to-information-act",
+            "label": "Right to Information Act, 2005",
+            "microTopics": [
+              {
+                "id": "gs/governance/rti-rights",
+                "label": "Scope, Applications and Disclosure"
+              },
+              {
+                "id": "gs/governance/rti-obligations",
+                "label": "Duties of Public Authorities and Proactive Disclosure"
+              },
+              {
+                "id": "gs/governance/rti-exemptions",
+                "label": "Exemptions, Severability and Excluded Bodies"
+              },
+              {
+                "id": "gs/governance/rti-information-commissions",
+                "label": "Central and State Information Commissions"
+              },
+              {
+                "id": "gs/governance/rti-appeals-and-penalties",
+                "label": "Appeals, Complaints and Penalties"
               }
             ]
           }
@@ -1819,6 +1849,10 @@
                 "id": "gs/misc/people-in-the-news",
                 "label": "People in the news",
                 "sourceTopic": "People in the news"
+              },
+              {
+                "id": "gs/misc/public-observances",
+                "label": "National and International Observances"
               }
             ]
           },
