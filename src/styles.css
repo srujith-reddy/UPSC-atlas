@@ -2297,3 +2297,46 @@ a.recall__subject-card:hover { border-color: rgba(52, 211, 153, 0.6); transform:
   .map-game__canvas { grid-row: 1; grid-column: 1; }
   .map-game__panel { grid-row: 2; grid-column: 1; border-inline-end: 0; border-top: 1px solid var(--line); padding: 12px 16px; }
 }
+
+/* Essentials games */
+.essentials__games { margin-top: 12px; }
+.polity-game { max-width: 880px; padding-top: clamp(16px, 4vh, 40px); }
+.polity-game .hero { padding-bottom: 16px; }
+.polity-game .display { font-size: clamp(32px, 6vw, 54px); }
+.polity-game__setup, .polity-game__round { border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg-2); }
+.polity-game__setup { padding: 16px; }
+.polity-game__setup :is(h2, p) { margin: 0 0 10px; }
+.polity-game__stats { display: flex; justify-content: space-between; gap: 8px; padding: 10px 14px; color: var(--text-2); }
+.polity-game__stats strong { color: var(--text); font-variant-numeric: tabular-nums; }
+.polity-game__meter { height: 4px; background: var(--surface-2); overflow: hidden; }
+.polity-game__meter div { height: 100%; background: var(--accent); transform-origin: left; animation: polity-countdown var(--fall-time) linear both; }
+.polity-game__meter .is-finished { animation-play-state: paused; }
+@keyframes polity-countdown { to { transform: scaleX(0); } }
+.polity-game__field {
+  --bubble: clamp(60px, 12vw, 92px);
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px;
+  height: clamp(145px, 34dvh, 290px); padding-inline: 8px; overflow: hidden;
+  background: radial-gradient(ellipse at 50% 100%, color-mix(in srgb, var(--accent) 10%, transparent), transparent 70%);
+}
+.polity-game__lane { position: relative; display: flex; justify-content: center; }
+.polity-game__bubble {
+  position: absolute; top: 0; width: var(--bubble); height: var(--bubble);
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  border-radius: 50%; border: 1px solid var(--accent); color: var(--text);
+  background: radial-gradient(circle at 35% 24%, color-mix(in srgb, var(--accent) 22%, var(--surface)), var(--surface) 64%);
+  animation: polity-fall var(--fall-time) linear both;
+}
+.polity-game__bubble span { font-size: 11px; color: var(--text-2); }
+.polity-game__bubble strong { font-size: clamp(18px, 3vw, 27px); line-height: 1.1; }
+.polity-game__bubble[data-correct] { border: 2px solid #22c55e; }
+.polity-game__bubble[data-wrong] { border: 2px solid #f87171; }
+.polity-game__field.is-finished .polity-game__bubble { animation-play-state: paused; }
+@keyframes polity-fall { to { top: calc(100% - var(--bubble)); } }
+.polity-game__excerpt { padding: 14px; border-top: 2px solid var(--accent); background: var(--surface); }
+.polity-game__excerpt h2 { margin: 0 0 6px; font-size: 13px; color: var(--text-2); }
+.polity-game__excerpt blockquote { margin: 0; font: 500 clamp(16px, 2.5vw, 22px)/1.45 Georgia, serif; }
+.polity-game__result { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 16px; padding: 12px 14px; }
+.polity-game__result p { flex-basis: 100%; margin: 0; display: flex; flex-wrap: wrap; gap: 4px 12px; }
+@media (prefers-reduced-motion: reduce) {
+  .polity-game__bubble { animation: none; top: calc((100% - var(--bubble)) / 2); }
+}

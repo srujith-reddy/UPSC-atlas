@@ -38,6 +38,11 @@ export default function Essentials() {
           </div>
         </Link>
       </section>
+      <section className="module-list essentials__games" aria-label="Games">
+        <Link to="/essentials/games" className="module module--live">
+          <span>Games</span><span className="pill pill--live">Play</span>
+        </Link>
+      </section>
     </div>
   )
 }

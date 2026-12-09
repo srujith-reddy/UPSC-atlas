@@ -4,6 +4,7 @@ import Home from './pages/Home.jsx'
 import Phase from './pages/Phase.jsx'
 import Syllabus from './pages/Syllabus.jsx'
 import Essentials from './pages/Essentials.jsx'
+import EssentialsGames from './pages/EssentialsGames.jsx'
 import Pyq from './pages/Pyq.jsx'
 import CommandBar from './CommandBar.jsx'
 import Timer from './Timer.jsx'
@@ -26,6 +27,7 @@ if (typeof window !== 'undefined') {
   if ('requestIdleCallback' in window) window.requestIdleCallback(warm, { timeout: 6000 })
   else setTimeout(warm, 3000)
 }
+const PolityGame = lazy(() => import('./pages/PolityGame.jsx'))
 const MapGame = lazy(() => import('./maps/MapGame.jsx'))
 const TimelinePage = lazy(() => import('./timeline/TimelinePage.jsx'))
 
@@ -82,6 +84,8 @@ export default function App() {
           <Route path="/about" element={<About />} />
           <Route path="/mains" element={<Phase phase="mains" />} />
           <Route path="/essentials" element={<Essentials />} />
+          <Route path="/essentials/games" element={<EssentialsGames />} />
+          <Route path="/essentials/games/polity" element={<Suspense fallback={null}><PolityGame /></Suspense>} />
           <Route path="/essentials/maps" element={<ThemedMaps />} />
           <Route path="/essentials/maps/:region" element={<ThemedMaps />} />
           <Route path="/essentials/maps/:region/game" element={<Suspense fallback={null}><MapGame /></Suspense>} />

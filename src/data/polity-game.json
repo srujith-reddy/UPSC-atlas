@@ -1,0 +1,290 @@
+[
+  {
+    "number": "14",
+    "title": "Equality before law",
+    "quote": "The State shall not deny to any person equality before the law or the equal protection of the laws within the territory of India.",
+    "options": [
+      "14",
+      "17",
+      "21",
+      "24"
+    ],
+    "page": 37
+  },
+  {
+    "number": "17",
+    "title": "Abolition of Untouchability",
+    "quote": "“Untouchability” is abolished and its practice in any form is forbidden.",
+    "options": [
+      "14",
+      "17",
+      "21",
+      "24"
+    ],
+    "page": 40
+  },
+  {
+    "number": "21",
+    "title": "Protection of life and personal liberty",
+    "quote": "No person shall be deprived of his life or personal liberty except according to procedure established by law.",
+    "options": [
+      "14",
+      "17",
+      "21",
+      "24"
+    ],
+    "page": 42
+  },
+  {
+    "number": "24",
+    "title": "Prohibition of employment of children in factories, etc",
+    "quote": "No child below the age of fourteen years shall be employed to work in any factory or mine or engaged in any other hazardous employment.",
+    "options": [
+      "14",
+      "17",
+      "21",
+      "24"
+    ],
+    "page": 45
+  },
+  {
+    "number": "39A",
+    "title": "Equal justice and free legal aid",
+    "quote": "The State shall secure that the operation of the legal system promotes justice, on a basis of equal opportunity, and shall, in particular, provide free legal aid, by suitable legislation or schemes or in any other way, to ensure that opportunities for securing justice are not denied to any citizen by reason of economic or other disabilities.",
+    "options": [
+      "39A",
+      "40",
+      "44",
+      "50"
+    ],
+    "page": 53
+  },
+  {
+    "number": "40",
+    "title": "Organisation of village panchayats",
+    "quote": "The State shall take steps to organise village panchayats and endow them with such powers and authority as may be necessary to enable them to function as units of self-government.",
+    "options": [
+      "39A",
+      "40",
+      "44",
+      "50"
+    ],
+    "page": 53
+  },
+  {
+    "number": "44",
+    "title": "Uniform civil code for the citizens",
+    "quote": "The State shall endeavour to secure for the citizens a uniform civil code throughout the territory of India.",
+    "options": [
+      "39A",
+      "40",
+      "44",
+      "50"
+    ],
+    "page": 54
+  },
+  {
+    "number": "50",
+    "title": "Separation of judiciary from executive",
+    "quote": "The State shall take steps to separate the judiciary from the executive in the public services of the State.",
+    "options": [
+      "39A",
+      "40",
+      "44",
+      "50"
+    ],
+    "page": 55
+  },
+  {
+    "number": "52",
+    "title": "The President of India",
+    "quote": "There shall be a President of India.",
+    "options": [
+      "52",
+      "53",
+      "63",
+      "74"
+    ],
+    "page": 57
+  },
+  {
+    "number": "53",
+    "title": "Executive power of the Union",
+    "quote": "(1) The executive power of the Union shall be vested in the President and shall be exercised by him either directly or through officers subordinate to him in accordance with this Constitution.",
+    "options": [
+      "52",
+      "53",
+      "63",
+      "74"
+    ],
+    "page": 57
+  },
+  {
+    "number": "63",
+    "title": "The Vice-President of India",
+    "quote": "There shall be a Vice-President of India.",
+    "options": [
+      "52",
+      "53",
+      "63",
+      "74"
+    ],
+    "page": 60
+  },
+  {
+    "number": "74",
+    "title": "Council of Ministers to aid and advise President",
+    "quote": "(1) There shall be a Council of Ministers with the Prime Minister at the head to aid and advise the President who shall, in the exercise of his functions, act in accordance with such advice:",
+    "options": [
+      "52",
+      "53",
+      "63",
+      "74"
+    ],
+    "page": 65
+  },
+  {
+    "number": "153",
+    "title": "Governors of States",
+    "quote": "There shall be a Governor for each State:",
+    "options": [
+      "153",
+      "154",
+      "155",
+      "156"
+    ],
+    "page": 101
+  },
+  {
+    "number": "154",
+    "title": "Executive power of State",
+    "quote": "(1) The executive power of the State shall be vested in the Governor and shall be exercised by him either directly or through officers subordinate to him in accordance with this Constitution.",
+    "options": [
+      "153",
+      "154",
+      "155",
+      "156"
+    ],
+    "page": 101
+  },
+  {
+    "number": "155",
+    "title": "Appointment of Governor",
+    "quote": "The Governor of a State shall be appointed by the President by warrant under his hand and seal.",
+    "options": [
+      "153",
+      "154",
+      "155",
+      "156"
+    ],
+    "page": 101
+  },
+  {
+    "number": "156",
+    "title": "Term of office of Governor",
+    "quote": "(1) The Governor shall hold office during the pleasure of the President.",
+    "options": [
+      "153",
+      "154",
+      "155",
+      "156"
+    ],
+    "page": 101
+  },
+  {
+    "number": "129",
+    "title": "Supreme Court to be a court of record",
+    "quote": "The Supreme Court shall be a court of record and shall have all the powers of such a court including the power to punish for contempt of itself.",
+    "options": [
+      "129",
+      "141",
+      "214",
+      "215"
+    ],
+    "page": 92
+  },
+  {
+    "number": "141",
+    "title": "Law declared by Supreme Court to be binding on all courts",
+    "quote": "The law declared by the Supreme Court shall be binding on all courts within the territory of India.",
+    "options": [
+      "129",
+      "141",
+      "214",
+      "215"
+    ],
+    "page": 96
+  },
+  {
+    "number": "214",
+    "title": "High Courts for States",
+    "quote": "There shall be a High Court for each State.",
+    "options": [
+      "129",
+      "141",
+      "214",
+      "215"
+    ],
+    "page": 130
+  },
+  {
+    "number": "215",
+    "title": "High Courts to be courts of record",
+    "quote": "Every High Court shall be a court of record and shall have all the powers of such a court including the power to punish for contempt of itself.",
+    "options": [
+      "129",
+      "141",
+      "214",
+      "215"
+    ],
+    "page": 130
+  },
+  {
+    "number": "76",
+    "title": "Attorney-General for India",
+    "quote": "(1) The President shall appoint a person who is qualified to be appointed a Judge of the Supreme Court to be Attorney-General for India.",
+    "options": [
+      "76",
+      "148",
+      "165",
+      "280"
+    ],
+    "page": 66
+  },
+  {
+    "number": "148",
+    "title": "Comptroller and Auditor-General of India",
+    "quote": "(1) There shall be a Comptroller and Auditor-General of India who shall be appointed by the President by warrant under his hand and seal and shall only be removed from office in like manner and on the like grounds as a Judge of the Supreme Court.",
+    "options": [
+      "76",
+      "148",
+      "165",
+      "280"
+    ],
+    "page": 99
+  },
+  {
+    "number": "165",
+    "title": "Advocate-General for the State",
+    "quote": "(1) The Governor of each State shall appoint a person who is qualified to be appointed a Judge of a High Court to be Advocate-General for the State.",
+    "options": [
+      "76",
+      "148",
+      "165",
+      "280"
+    ],
+    "page": 105
+  },
+  {
+    "number": "280",
+    "title": "Finance Commission",
+    "quote": "(1) The President shall, within two years from the commencement of this Constitution and thereafter at the expiration of every fifth year or at such earlier time as the President considers necessary, by order constitute a Finance Commission which shall consist of a Chairman and four other members to be appointed by the President.",
+    "options": [
+      "76",
+      "148",
+      "165",
+      "280"
+    ],
+    "page": 193
+  }
+]

@@ -2,9 +2,10 @@ import { useEffect, useRef, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import maplibregl from 'maplibre-gl'
 import { INDIA_LAYERS, WORLD_LAYERS, VIEWS } from './config.js'
+import { shuffle } from '../shuffle.js'
 import { useTheme } from '../theme.js'
 import { baseStyle } from './mapLayers.js'
-import { distanceToFeature, emptyFeatures, loadFeatures, normalizeName, pinFeature, shuffle } from './mapGameData.js'
+import { distanceToFeature, emptyFeatures, loadFeatures, normalizeName, pinFeature } from './mapGameData.js'
 
 const MODES = { options: 'Options', typed: 'No options', pin: 'Pin' }
 
