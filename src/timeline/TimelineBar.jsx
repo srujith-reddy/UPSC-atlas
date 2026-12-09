@@ -73,7 +73,7 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
   const wrap = useRef(null)
   const body = useRef(null)
   const openingFrame = useRef(0)
-  const [openingOffset, setOpeningOffset] = useState(0)
+  const [openingRemaining, setOpeningRemaining] = useState(0)
   const navDock = useDragDock('upscatlas.tlNavPos')
   const [width, setWidth] = useState(1000)
   const [bodyH, setBodyH] = useState(500)
@@ -102,15 +102,15 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
 
   useLayoutEffect(() => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      setOpeningOffset(0)
+      setOpeningRemaining(0)
       return
     }
 
     const started = performance.now()
-    setOpeningOffset(0.24)
+    setOpeningRemaining(1)
     function pan(now) {
       const remaining = Math.max(0, 1 - (now - started) / 2000)
-      setOpeningOffset(0.24 * remaining ** 2)
+      setOpeningRemaining(remaining ** 2)
       openingFrame.current = remaining > 0 ? requestAnimationFrame(pan) : 0
     }
     openingFrame.current = requestAnimationFrame(pan)
@@ -119,18 +119,20 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
 
   const [layoutStart, layoutEnd] = view
   const span = layoutEnd - layoutStart
-  const distance = span * openingOffset
-  const offset = view[0] >= span * 0.24 ? -distance : Math.min(distance, 1 - view[1])
+  const panDistance = span * 0.055
+  const distance = panDistance * openingRemaining
+  const offset = view[0] >= panDistance ? -distance : Math.min(distance, 1 - view[1])
+  const barScale = 1 - 0.32 * openingRemaining
   const [v0, v1] = [view[0] + offset, view[1] + offset]
   function setView(next) {
     const panning = openingFrame.current !== 0
     cancelAnimationFrame(openingFrame.current)
     openingFrame.current = 0
-    setOpeningOffset(0)
+    setOpeningRemaining(0)
     updateView(typeof next === 'function' && panning ? next([v0, v1]) : next)
   }
 
-  // Pack at the final viewport so the opening pan moves each box as a whole.
+  // Keep the final row packing while the bars grow and the dates drift into place.
   const panX = -offset / span * width
   const x = (u) => ((u - layoutStart) / span) * width + panX
   const xy = (y) => x(yearToU(y))
@@ -516,7 +518,7 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
                   {row.map(({ it, px, bx }, i) => {
                     const nx = row[i + 1]?.bx ?? Infinity
                     const lead = bx - px
-                    const w = Math.max(5, Math.min(textW(it.title, S.efs) + S.efs + 6, 150, nx - bx - 2))
+                    const w = Math.max(5, Math.min(textW(it.title, S.efs) + S.efs + 6, 150, nx - bx - 2)) * barScale
                     const lbl = fit(it.title, w - S.efs - 9, S.efs)
                     return (
                       <g key={it.key} className={`tl__evbox ${itemOn(it) ? 'is-on' : ''} ${it.approx ? 'is-approx' : ''} ${it.link ? 'is-link' : ''}`} style={{ '--c': it.col }} transform={`translate(${bx + panX},${y})`}
@@ -539,7 +541,7 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
               const a = x(u0), b = x(u1)
               if (b < -40 || a > width + 40) return null
               const y = rowY[t.id]
-              const w = Math.max(b - a, 4)
+              const w = Math.max(b - a, 4) * barScale
               const on = !t.ext && selEntry === t.entry
               const dim = selEntry && !on && !t.ext
               const clipId = `tc-${t.id}`
@@ -565,9 +567,10 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
                     onMouseEnter={(e) => showTip(e, { title: t.name, sub: `${fmtYear(t.start)} – ${fmtYear(t.end)}${t.ext ? ' · outside India' : ''}` })}
                     onMouseLeave={() => setTip(null)} />
                   {(t.kings || []).map(([kn, ka, kb], ki) => {
-                    const ka_ = xy(ka), kb_ = xy(Math.max(kb, ka + 0.5))
+                    const ka_ = a + (xy(ka) - a) * barScale
+                    const kb_ = a + (xy(Math.max(kb, ka + 0.5)) - a) * barScale
                     if (kb_ < -10 || ka_ > width + 10) return null
-                    const kw = Math.max(kb_ - ka_, 1.5)
+                    const kw = Math.max(kb_ - ka_, 1.5 * barScale)
                     const kOn = on && selected?.part && (t.part ? selected.part === t.part : partAt(BY_ID[t.entry], (ka + kb) / 2) === selected.part)
                     const sx = Math.max(ka_ - panX, 0) + panX, ex = Math.min(ka_ - panX + kw, width) + panX
                     return (
