@@ -7,7 +7,8 @@ import { EVENTS, EVENT_TYPES, LANES, LINK_TYPES, partAt, BY_ID, TRACK_BY_ID } fr
 const LABEL_W = 128
 const AXIS_H = 22
 const OPENING_MS = 5000
-const POLITICAL_OPENING_MS = 30_000
+const POLITICAL_OPENING_MS = 10_000
+const POLITICAL_STRETCH_MS = 30_000
 const FIRST_SWEEP_MS = 6_000
 const easeOut = (progress) => 1 - (1 - progress) ** 2
 const lerp = (start, end, progress) => start + (end - start) * progress
@@ -80,7 +81,7 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
   const openingFrame = useRef(0)
   const full = mode === 'full'
   const openingDuration = full ? POLITICAL_OPENING_MS : OPENING_MS
-  const [openingElapsed, setOpeningElapsed] = useState(openingDuration)
+  const [openingElapsed, setOpeningElapsed] = useState(null)
   const navDock = useDragDock('upscatlas.tlNavPos')
   const [width, setWidth] = useState(1000)
   const [bodyH, setBodyH] = useState(500)
@@ -108,7 +109,7 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
 
   useLayoutEffect(() => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      setOpeningElapsed(openingDuration)
+      setOpeningElapsed(null)
       return
     }
 
@@ -125,25 +126,27 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
 
   const [layoutStart, layoutEnd] = view
   const span = layoutEnd - layoutStart
-  const openingRemaining = 1 - easeOut(openingElapsed / openingDuration)
-  const politicalOpening = full && layoutStart === POLITICAL_OPENING_VIEW[0] && layoutEnd === POLITICAL_OPENING_VIEW[1]
+  const politicalOpening = openingElapsed !== null && full && layoutStart === POLITICAL_OPENING_VIEW[0] && layoutEnd === POLITICAL_OPENING_VIEW[1]
+  const openingRemaining = 1 - easeOut((openingElapsed ?? openingDuration) / openingDuration)
+  const stretchElapsed = openingElapsed ?? 0
+  const stretchProgress = easeOut(stretchElapsed / POLITICAL_STRETCH_MS)
   const panDistance = span * 0.085
   const distance = panDistance * openingRemaining
   const offset = layoutStart >= panDistance ? -distance : Math.min(distance, 1 - layoutEnd)
   const barScale = politicalOpening ? 1 : 1 - 0.52 * openingRemaining
-  const firstSweep = Math.min(1, openingElapsed / FIRST_SWEEP_MS)
-  const settle = Math.max(0, (openingElapsed - FIRST_SWEEP_MS) / (openingDuration - FIRST_SWEEP_MS))
+  const firstSweep = Math.min(1, stretchElapsed / FIRST_SWEEP_MS)
+  const settle = Math.max(0, (stretchElapsed - FIRST_SWEEP_MS) / (POLITICAL_STRETCH_MS - FIRST_SWEEP_MS))
   const [v0, v1] = politicalOpening
-    ? [lerp(yearToU(-650), layoutStart, 1 - openingRemaining),
-      openingElapsed < FIRST_SWEEP_MS
+    ? [lerp(yearToU(-650), layoutStart, stretchProgress),
+      stretchElapsed < FIRST_SWEEP_MS
         ? lerp(yearToU(650), yearToU(-200), easeOut(firstSweep))
         : lerp(yearToU(-200), layoutEnd, easeOut(settle))]
     : [layoutStart + offset, layoutEnd + offset]
   function setView(next) {
-    const panning = openingFrame.current !== 0
+    const panning = politicalOpening || openingFrame.current !== 0
     cancelAnimationFrame(openingFrame.current)
     openingFrame.current = 0
-    setOpeningElapsed(openingDuration)
+    setOpeningElapsed(null)
     updateView(typeof next === 'function' && panning ? next([v0, v1]) : next)
   }
 
