@@ -53,7 +53,7 @@ export default function MapPractice() {
 }
 
 const isLineItem = (item) => item.feature.features.some((f) => /Line/.test(f.geometry.type))
-const PROMPTS = { identify: 'Which feature is highlighted?', type: 'Name the highlighted feature', locate: 'Where is this? Tap the map.', state: 'Which State or UT is this in?' }
+const PROMPTS = { identify: 'Which feature is highlighted?', type: 'Name the highlighted feature', locate: 'Identify', state: 'Which State or UT has' }
 
 function Practice({ region }) {
   const navigate = useNavigate()
@@ -348,7 +348,7 @@ function Play({ run, setRun, round, region }) {
     }
     if (given == null) note = seconds ? 'Out of time' : ''
     const expected = run.mode === 'state' ? validStates.join(', ') : run.mode === 'locate' ? `${item.name}${item.states.size ? ` (${[...item.states].join(', ')})` : ''}` : item.name
-    const q = run.mode === 'locate' || run.mode === 'state' ? `${PROMPTS[run.mode].replace(' Tap the map.', '')} ${item.name}` : `${item.layerLabel}: ${PROMPTS[run.mode].toLowerCase()}`
+    const q = run.mode === 'locate' || run.mode === 'state' ? `${PROMPTS[run.mode]} ${item.name}${run.mode === 'state' ? '?' : ''}` : `${item.layerLabel}: ${PROMPTS[run.mode].toLowerCase()}`
     return { correct, points, row: { item, q, given, expected, correct, ms: ms == null ? null : Math.min(ms, (seconds || 9e9) * 1000), points, note, pin: answer.pin, path: answer.path } }
   }
 
@@ -367,7 +367,7 @@ function Play({ run, setRun, round, region }) {
   const left = useCountdown(seconds, run.index, !answered, () => (auto ? advanceWith(current())
     : check({ ...current(), timeout: true, at: run.mode === 'type' && typed.trim() ? performance.now() : run.pickedAt })))
   const choose = (i) => { if (!answered) setRun((r) => ({ ...r, choice: i, pickedAt: performance.now() })) }
-  useAnswerKeys(options ? options.length : 0, choose, answered ? next : (!auto && run.choice != null ? () => check(current()) : null), true)
+  useAnswerKeys(options ? options.length : 0, choose, auto ? () => advanceWith(current()) : answered ? next : (run.choice != null ? () => check(current()) : null), true)
 
   const a = run.answer
   const last = run.index === run.rounds.length - 1
@@ -384,9 +384,13 @@ function Play({ run, setRun, round, region }) {
       </div>
       {seconds > 0 && !answered && <TimerBar timeLeft={left} seconds={seconds} />}
       <div className="mpx__card">
-        <p className="px-card__kicker">{item.layerLabel}</p>
-        <h2 className="mpx__prompt">{PROMPTS[run.mode]}</h2>
-        {(run.mode === 'locate' || run.mode === 'state') && <p className="mpx__target">{item.name}</p>}
+        <div className="mpx__qline">
+          <span className="mpx__kicker">{item.layerLabel}</span>
+          <h2 className="mpx__prompt">
+            {PROMPTS[run.mode]}
+            {(run.mode === 'locate' || run.mode === 'state') && <> <span className="mpx__place">{item.name}</span>{run.mode === 'state' && '?'}</>}
+          </h2>
+        </div>
 
         {run.mode === 'identify' && (
           <div className="px-options mpx__options">
@@ -413,7 +417,7 @@ function Play({ run, setRun, round, region }) {
         {run.mode === 'locate' && !answered && !drawing && <p className="mpx__hint">{run.pin ? 'Tap again to move your pin.' : 'Tap the map to drop your pin.'}</p>}
         {drawing && !answered && (
           <div className="mpx__draw">
-            <p className="mpx__hint">Tap points along the river from source to mouth. Scored by how closely your line follows it and how much of it you cover.</p>
+            <p className="mpx__hint">Tap along the river, source to mouth.</p>
             <div className="mpx__drawtools">
               <span>{run.path?.length || 0} point{run.path?.length === 1 ? '' : 's'}</span>
               <button type="button" className="btn" disabled={!run.path?.length} onClick={() => setRun((r) => ({ ...r, path: r.path.slice(0, -1) }))}>Undo</button>
@@ -421,7 +425,7 @@ function Play({ run, setRun, round, region }) {
             </div>
           </div>
         )}
-        {auto && ready && <p className="mpx__locked">Answer saved. You can change it until the time runs out.</p>}
+        {auto && ready && <p className="mpx__locked">Answer saved. Change it, or press Next to move on.</p>}
 
         {answered && (
           <div className={`px-feedback is-${a.correct ? 'right' : a.timeout ? 'late' : 'wrong'}`} role="status">
@@ -432,8 +436,15 @@ function Play({ run, setRun, round, region }) {
             {item.desc && <p className="px-feedback__desc">{item.desc}</p>}
           </div>
         )}
+        {auto && (
+          <div className="mpx__actions">
+            <p className="mpx__note">Detailed report will be available after the test.</p>
+            <button type="button" className="btn btn--primary" onClick={() => advanceWith(current())}>{last ? 'Finish' : 'Next'} <kbd>↵</kbd></button>
+          </div>
+        )}
         {!auto && (
           <div className="mpx__actions">
+            <p className="mpx__note">Detailed report will be available after the test.</p>
             {!answered
               ? <button type="button" className="btn btn--primary" disabled={!ready} onClick={() => check({ ...current(), at: run.mode === 'type' ? performance.now() : run.pickedAt })}>Check</button>
               : <button type="button" className="btn btn--primary" onClick={next} autoFocus>{last ? 'See report' : 'Next'} <kbd>↵</kbd></button>}
@@ -461,7 +472,8 @@ function clearArea(container, base = 56) {
   for (const el of (container.closest('.mpx') || container).querySelectorAll('.mpx__panel, .mpx__play')) {
     const r = el.getBoundingClientRect()
     if (!r.width || !r.height) continue
-    if (r.width > box.width * 0.6) pad.bottom = Math.max(pad.bottom, box.bottom - r.top + base / 2)
+    // the question card sits at the bottom centre: keep the map above it, centred left to right
+    if (el.classList.contains('mpx__play') || r.width > box.width * 0.6) pad.bottom = Math.max(pad.bottom, box.bottom - r.top + base / 2)
     else if (r.left - box.left < box.width / 2) pad.left = Math.max(pad.left, r.right - box.left + base / 2)
     else pad.right = Math.max(pad.right, box.right - r.left + base / 2)
   }
@@ -475,6 +487,7 @@ function PracticeMap({ region, run, round, onClick, onUnavailable }) {
   const el = useRef(null)
   const mref = useRef(null)
   const marker = useRef(null)
+  const framed = useRef(null)   // the round the camera was last framed for
   const cb = useRef({})
   cb.current = { onClick, onUnavailable }
   const [ready, setReady] = useState(false)
@@ -491,7 +504,6 @@ function PracticeMap({ region, run, round, onClick, onUnavailable }) {
         minZoom: view.minZoom, maxZoom: 11, dragRotate: false, pitchWithRotate: false, attributionControl: false, renderWorldCopies: region === 'world' })
     } catch { cb.current.onUnavailable(); return }
     mref.current = map
-    if (region === 'india') map.fitBounds(view.bounds, { padding: { top: 44, bottom: 104, left: 24, right: 24 }, duration: 0 })
     map.touchZoomRotate.disableRotation()
     map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'bottom-right')
     const ro = new ResizeObserver(() => map.resize())
@@ -556,31 +568,40 @@ function PracticeMap({ region, run, round, onClick, onUnavailable }) {
       type: 'Feature', properties: { name: t.name, role }, geometry: { type: 'Point', coordinates: t.center } })) })
     if (map.getLayer('g-state-labels')) map.setLayoutProperty('g-state-labels', 'visibility', mode === 'state' && !answered ? 'none' : 'visible')
 
-    // a soft pulse around a point target, so it is found at a glance
+    // a soft pulse on a point or a small feature, so it is found at a glance without moving the map
     marker.current?.remove(); marker.current = null
-    if (target?.isPoint && (!answered || reviewItem)) {
+    const small = target && Math.max(target.box[2] - target.box[0], target.box[3] - target.box[1]) < (region === 'india' ? 1.5 : 5)
+    if (target && (target.isPoint || small) && (!answered || reviewItem)) {
       const dot = document.createElement('div')
       dot.className = 'mpx__pulse'
       marker.current = new maplibregl.Marker({ element: dot }).setLngLat(target.center).addTo(map)
     }
 
-    // India practice keeps the current camera. Picking a report entry is an explicit request to locate it.
-    if (region === 'india' && !reviewItem) return
-
-    // Frame the target, decoys and submitted guess when focusing the map.
-    const pad = clearArea(el.current)
-    if (!target) {
-      map.easeTo({ center: [20, 18], zoom: 1.2, duration: 500, padding: clearArea(el.current, 0) })
+    // camera: framed once when a round starts (around every feature it can ask about), then left where it is:
+    // questions never move the map, only the player does. Reviewing a report row shows that question.
+    const fit = (boxes, opts) => {
+      const b = boxes.reduce((acc, x) => [Math.min(acc[0], x[0]), Math.min(acc[1], x[1]), Math.max(acc[2], x[2]), Math.max(acc[3], x[3])])
+      map.fitBounds([[b[0], b[1]], [b[2], b[3]]], { padding: clearArea(el.current), duration: 600, ...opts })
+    }
+    if (reviewItem) {
+      const entry = run.log[run.reviewing]
+      const boxes = [reviewItem.box]
+      if (entry?.pin) boxes.push([...entry.pin, ...entry.pin])
+      for (const c of entry?.path || []) boxes.push([...c, ...c])
+      fit(boxes, { maxZoom: reviewItem.isPoint && !entry?.pin ? (region === 'india' ? 5.6 : 3.6) : region === 'india' ? 7.2 : 5 })
       return
     }
-    const boxes = [target.box, ...decoys.map((d) => d.box)]
-    const pin = answered ? run.answer.pin : reviewItem ? run.log[run.reviewing]?.pin : null
-    if (pin) boxes.push([...pin, ...pin])
-    const drawn = answered ? run.answer.path : reviewItem ? run.log[run.reviewing]?.path : null
-    for (const c of drawn || []) boxes.push([...c, ...c])
-    const b = boxes.reduce((acc, x) => [Math.min(acc[0], x[0]), Math.min(acc[1], x[1]), Math.max(acc[2], x[2]), Math.max(acc[3], x[3])])
-    const maxZoom = target.isPoint && !decoys.length && !run?.answer?.pin ? (region === 'india' ? 5.6 : 3.6) : region === 'india' ? 7.2 : 5
-    map.fitBounds([[b[0], b[1]], [b[2], b[3]]], { padding: pad, maxZoom, duration: 700 })
+    if (round) {
+      if (framed.current === run.rounds) return
+      framed.current = run.rounds
+      const boxes = run.rounds.flatMap((r) => [r.item.box, ...(r.options || []).map((o) => o.box)])
+      fit(boxes, { maxZoom: region === 'india' ? 6.5 : 4.5 })
+      return
+    }
+    if (run) return   // the report: stay put
+    framed.current = null
+    if (region === 'india') map.fitBounds(VIEWS.india.bounds, { padding: clearArea(el.current, 10), duration: 500 })
+    else map.easeTo({ center: [20, 18], zoom: 1.2, duration: 500, padding: clearArea(el.current, 0) })
   }, [ready, round, showTarget, answered, mode, region, reviewItem]) // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => {

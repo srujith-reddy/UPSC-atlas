@@ -104,7 +104,15 @@ export function Report({ title, log, score, bestKey, onAgain, onRetryWrong, onSe
   const skipped = log.filter((r) => r.given == null).length
   return (
     <div className="px-results">
-      {title && <p className="px-results__kicker">{title}</p>}
+      <div className="px-results__top">
+        {onSetup && (
+          <button type="button" className="px-back" onClick={onSetup} title="Back to the game's settings">
+            <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden><path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" /></svg>
+            Back
+          </button>
+        )}
+        {title && <p className="px-results__kicker">{title}</p>}
+      </div>
       <div className="px-results__head">
         <div className="px-results__ring" style={{ '--pct': pct }}>
           <svg viewBox="0 0 36 36" aria-hidden><circle cx="18" cy="18" r="15.5" pathLength="100" />

@@ -54,8 +54,8 @@ export default function PolityPractice() {
   return (
     <div className={`page px px--polity${run ? ' is-playing' : ''}`}>
       <header className="px-head">
-        <p className="eyebrow"><Link to="/essentials/practice">Practice</Link></p>
-        <h1 className="display">Polity Recall</h1>
+        <p className="eyebrow"><Link to="/essentials/practice">Practice</Link>{run && <> · Polity Recall</>}</p>
+        {!run && <h1 className="display">Polity Recall</h1>}
         {!run && <p className="lede">Every Article, all 106 Amendments, the Parts, the Schedules and the Preamble. Catch the right
           bubble before it lands; the wrong ones are the neighbouring provisions people actually confuse.</p>}
       </header>
@@ -175,43 +175,47 @@ function Round({ run, setRun, module, seconds }) {
       </div>
       {timed && <TimerBar timeLeft={answered ? 0 : left} seconds={seconds} />}
 
-      <div className={`pb-sky${long ? ' is-long' : ''}${timed ? ' is-falling' : ' is-floating'}${answered ? ' is-done' : ''}`}
-        style={{ '--fall': `${seconds}s` }} role="group" aria-label="Answer bubbles">
-        {q.options.map((o, i) => {
-          const state = !answered ? (choice === i ? ' is-picked' : '') : i === q.correctIndex ? ' is-right' : i === result.pick ? ' is-wrong' : ' is-dim'
-          const [tag, main] = !long && module.label && o.startsWith(`${module.label} `) ? [module.label, o.slice(module.label.length + 1)] : [null, o]
-          return (
-            <div key={i} className="pb-lane" style={{ '--c': LANES[i], '--d': `${(i * 0.13) % 0.4}s` }}>
-              <button type="button" className={`pb-bubble${state}`} onClick={() => choose(i)} disabled={answered} aria-pressed={choice === i}>
-                <kbd>{LETTERS[i]}</kbd>
-                {tag && <small>{tag}</small>}
-                <span>{main}</span>
-              </button>
+      <div className="pb-stage">
+        <div className={`pb-ground${verdict ? ` is-${verdict}` : ''}`}>
+          <p className="px-card__kicker">{q.chapter}</p>
+          <h2 className="pb-prompt">{q.prompt}</h2>
+          <blockquote className={`pb-clue${module.quote ? ' is-quote' : ''}${q.reverse ? ' is-big' : ''}`}>{q.statement}</blockquote>
+          {answered && (
+            <div className="pb-verdict" role="status">
+              <strong>{verdict === 'right' ? `Correct · +${result.points}` : verdict === 'late' ? (timed ? 'Out of time · −3' : 'No answer') : 'Not quite · −3'}</strong>
+              <p><b>{answerText(module, q.answer)}</b>: {module.quote ? q.meta?.title : q.provision}
+                {q.meta?.page && <> · <a className="link" href={`${CONSTITUTION_PDF}#page=${q.meta.page}`} target="_blank" rel="noreferrer">Official text</a></>}
+              </p>
             </div>
-          )
-        })}
-      </div>
+          )}
+          {!timed && (
+            <div className="pb-actions">
+              {!answered
+                ? <button type="button" className="btn btn--primary" disabled={choice == null} onClick={() => grade(choice, pickedAt)}>Check</button>
+                : <button type="button" className="btn btn--primary" onClick={next} autoFocus>{last ? 'See report' : 'Next'} <kbd>↵</kbd></button>}
+            </div>
+          )}
+          {timed && !answered && <p className="px-hint">{choice == null ? 'Tap a bubble, or press A–D, before they land.' : 'Answer chosen. You can switch until the bubbles land.'}</p>}
+        </div>
+        <div className={`pb-sky${long ? ' is-long' : ''}${timed ? ' is-falling' : ' is-floating'}${answered ? ' is-done' : ''}`}
+          style={{ '--fall': `${seconds}s` }} role="group" aria-label="Answer bubbles">
+          {q.options.map((o, i) => {
+            const state = !answered ? (choice === i ? ' is-picked' : '') : i === q.correctIndex ? ' is-right' : i === result.pick ? ' is-wrong' : ' is-dim'
+            const [tag, main] = !long && module.label && o.startsWith(`${module.label} `) ? [module.label, o.slice(module.label.length + 1)] : [null, o]
+            return (
+              <div key={i} className="pb-lane" style={{ '--c': LANES[i] }}>
+                <div className="pb-drop">
+                  <button type="button" className={`pb-bubble${state}`} onClick={() => choose(i)} disabled={answered} aria-pressed={choice === i} title={long ? o : undefined}>
+                    <kbd>{LETTERS[i]}</kbd>
+                    {tag && <small>{tag}</small>}
+                    <span>{main}</span>
+                  </button>
+                </div>
+              </div>
+            )
+          })}
+        </div>
 
-      <div className={`pb-ground${verdict ? ` is-${verdict}` : ''}`}>
-        <p className="px-card__kicker">{q.chapter}</p>
-        <h2 className="pb-prompt">{q.prompt}</h2>
-        <blockquote className={`pb-clue${module.quote ? ' is-quote' : ''}${q.reverse ? ' is-big' : ''}`}>{q.statement}</blockquote>
-        {answered && (
-          <div className="pb-verdict" role="status">
-            <strong>{verdict === 'right' ? `Correct · +${result.points}` : verdict === 'late' ? (timed ? 'Out of time · −3' : 'No answer') : 'Not quite · −3'}</strong>
-            <p><b>{answerText(module, q.answer)}</b>: {module.quote ? q.meta?.title : q.provision}
-              {q.meta?.page && <> · <a className="link" href={`${CONSTITUTION_PDF}#page=${q.meta.page}`} target="_blank" rel="noreferrer">Official text</a></>}
-            </p>
-          </div>
-        )}
-        {!timed && (
-          <div className="pb-actions">
-            {!answered
-              ? <button type="button" className="btn btn--primary" disabled={choice == null} onClick={() => grade(choice, pickedAt)}>Check</button>
-              : <button type="button" className="btn btn--primary" onClick={next} autoFocus>{last ? 'See report' : 'Next'} <kbd>↵</kbd></button>}
-          </div>
-        )}
-        {timed && !answered && <p className="px-hint">{choice == null ? 'Tap a bubble, or press A–D, before they land.' : 'Answer chosen. You can switch until the bubbles land.'}</p>}
       </div>
     </section>
   )
