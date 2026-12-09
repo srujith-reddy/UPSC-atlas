@@ -278,6 +278,62 @@ const HINTS = [
   ['/show ', 'Show a feature and zoom to it: /show Kaziranga'], ['/hide ', 'Hide features: /hide ganga, yamuna'],
   ['/gujarat', 'Any state or UT name opens its profile (/up, /tn, /kerala+tn); /-gujarat deselects'], ['/deselect gujarat', 'Deselect a state (/deselect alone clears every state)'], ['/clean', 'Clean map: switch off every layer'], ['/all', 'Show every layer'], ['/none', 'Hide every layer'], ['/reset', 'Default layers'], ['/pyq', 'Prelims PYQs'],
 ]
+// The guide shown on an empty bar (and for /help): every kind of command, grouped, with an example each
+const GUIDE = [
+  ['Map: layers', [
+    ['/show rivers', 'Switch a layer on (any layer name: rivers, np, tr, ramsar, passes…)'],
+    ['/hide tr', 'Switch a layer off'],
+    ['/river-tr', 'Mix in one go: + shows a layer, - hides it (/np+tr-ramsar)'],
+    ['/only water', 'Show only one section or layer, hide the rest (/onlyriver)'],
+    ['/fill', 'Fill the map: every layer, boundaries and relief on'],
+    ['/clean', 'Clean map: every layer off'],
+    ['/reset', 'Back to the default layers'],
+    ['/all', 'Show every layer'],
+    ['/none', 'Hide every layer'],
+  ]],
+  ['Map: places', [
+    ['/show Kaziranga', 'Find a place on the map and zoom to it'],
+    ['/hide ganga, yamuna', 'Hide particular places or rivers'],
+    ['/gujarat', 'Open a state or UT profile (/up, /tn, /kerala+tn)'],
+    ['/deselect gujarat', 'Deselect a state (/deselect alone clears all)'],
+  ]],
+  ['Go to', [
+    ['/pyq', 'Prelims previous year questions'],
+    ['/india', 'India map'], ['/world', 'World map'],
+    ['/timeline', 'History timeline (ancient & medieval)'],
+    ['/prelims', 'Prelims'], ['/mains', 'Mains'], ['/essentials', 'Essentials'], ['/home', 'Home'],
+  ]],
+  ['Tools', [
+    ['/timer', 'Study timer: scroll to set the time, then start'],
+    ['/timer 25', 'Start a 25-minute timer (/timer 1:30 for 1 h 30 min)'],
+  ]],
+]
+// commands a typo should be matched against ("/resert" -> "/reset")
+const VERBS = [...new Set(GUIDE.flatMap(([, items]) => items.map(([c]) => c.split(/[\s+\-,]/)[0]))
+  .concat(['/show', '/hide', '/only', '/deselect', '/help']))]
+function distance(a, b) {
+  const d = Array.from({ length: a.length + 1 }, (_, i) => [i, ...Array(b.length).fill(0)])
+  for (let j = 1; j <= b.length; j++) d[0][j] = j
+  for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++)
+    d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1))
+  return d[a.length][b.length]
+}
+function didYouMean(q) {
+  const word = q.split(/[\s+,]/)[0]
+  if (word.length < 4) return []
+  return VERBS.map((v) => [v, distance(word, v)]).filter(([v, d]) => d > 0 && d <= (v.length > 6 ? 2 : 1))
+    .sort((a, b) => a[1] - b[1]).slice(0, 2)
+    .map(([v]) => {
+      const hit = GUIDE.flatMap(([, it]) => it).find(([c]) => c === v || c.startsWith(v + ' '))
+      return [v + (['/show', '/hide', '/only', '/deselect'].includes(v) ? ' ' : ''), `Did you mean ${v}? ${hit ? hit[1] : ''}`.trim()]
+    })
+}
+// examples right after "/show " or "/hide "
+const SHOW_HIDE = {
+  show: [['/show rivers', 'A whole layer'], ['/show Kaziranga', 'A place: zooms to it'], ['/show gujarat', 'A state profile'], ['/show np, tr', 'Several at once, separated by commas']],
+  hide: [['/hide tr', 'A whole layer'], ['/hide ganga, yamuna', 'Particular places or rivers'], ['/hide np, tr', 'Several layers at once']],
+}
+
 const PAGES = Object.entries(NAV).map(([k, [, label]]) => [`/${k}`, label])
 const COMMON = ['np', 'tr', 'br', 'ramsar', 'river', 'lake', 'dam', 'confluence', 'range', 'hill', 'peak', 'pass', 'glacier', 'plateau',
   'plain', 'desert', 'coast', 'tropic', 'meridian']
@@ -342,10 +398,11 @@ export default function CommandBar() {
     return () => clearTimeout(t)
   }, [msg])
 
-  const parsed = useMemo(() => (value.trim().length > 1 ? parseCommand(value) : null), [value])
+  const parsed = useMemo(() => (value.trim().length > 1 && !['/help', '/?'].includes(value.trim().toLowerCase()) ? parseCommand(value) : null), [value])
   const sugg = useMemo(() => {
     const fm = value.match(/^\/\s*(show|hide)\s+(.*)$/i)
     if (fm) {
+      if (!fm[2].trim()) return SHOW_HIDE[fm[1].toLowerCase()]
       const parts = fm[2].split(',')
       const last = parts.pop()
       const head = parts.length ? parts.map((x) => x.trim()).join(', ') + ', ' : ''
@@ -364,7 +421,11 @@ export default function CommandBar() {
       return out
     }
     const q = value.trim().toLowerCase()
-    if (q === '/') return HINTS.slice(0, 8)
+    if (q === '/' || q === '/help' || q === '/?') {
+      const onMap = pathname.startsWith('/essentials/maps')
+      const groups = onMap ? GUIDE : [GUIDE[2], GUIDE[0], GUIDE[1], GUIDE[3]]
+      return groups.flatMap(([title, items]) => items.map(([c, d], i) => [c, d, i === 0 ? title : null]))
+    }
     const pages = PAGES.filter(([c]) => c.startsWith(q) && c !== q)
     const dsel = q.match(/^\/deselect\s*/)
     const tail = dsel ? q.slice(dsel[0].length) : q
@@ -376,8 +437,9 @@ export default function CommandBar() {
     const states = sq.length >= 2
       ? STATES.filter((n) => key(n).startsWith(sq) && key(n) !== sq).map((n) => [`${head}${n.toLowerCase()}`, `${n} · ${drop ? 'deselect' : 'state profile'}`]) : []
     const hints = HINTS.filter(([c]) => c.startsWith(q) && c !== q && !pages.some(([p]) => p === c))
-    return [...pages, ...states, ...completions(value), ...hints].slice(0, 8)
-  }, [value])
+    const found = [...pages, ...states, ...completions(value), ...hints].slice(0, 8)
+    return found.length ? found : didYouMean(q)
+  }, [value, pathname])
 
   function run(cmdText) {
     const r = parseCommand(cmdText)
@@ -420,7 +482,7 @@ export default function CommandBar() {
     } else if (e.key === 'Enter') {
       e.preventDefault()
       if (pick >= 0 && sugg[pick]) { run(sugg[pick][0]); return }  // a suggestion picked with the arrows
-      if (value.trim() === '/') return
+      if (['/', '/help', '/?'].includes(value.trim().toLowerCase())) return
       run(value)                                                       // otherwise exactly what was typed
     }
   }
@@ -433,29 +495,32 @@ export default function CommandBar() {
             <div className="cmdk__field">
               <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden><path fill="currentColor" d="M8.5 3a5.5 5.5 0 1 0 3.4 9.83l3.63 3.64 1.06-1.06-3.63-3.64A5.5 5.5 0 0 0 8.5 3Zm0 1.5a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z" /></svg>
               <input autoFocus value={value} onChange={(e) => { setValue(e.target.value); setPick(-1) }} onKeyDown={onKeyDown}
-                spellCheck={false} autoComplete="off" placeholder="/river-tr, /np+tr-ramsar, /only water, /show Kaziranga…" />
+                spellCheck={false} autoComplete="off" placeholder="Type a command: /show rivers, /clean, /reset, /pyq…" />
               <kbd>Esc</kbd>
             </div>
             {parsed && (
-              (parsed.unknown && sugg.length)
+              /^\/\s*(show|hide)\s*$/i.test(value)
+                ? <div className="cmdk__preview is-wait">Type a layer, place or state, or pick an example</div>
+                : (parsed.unknown && sugg.length)
                 ? <div className="cmdk__preview is-wait">Keep typing, or press Tab for {sugg[0][0]}</div>
                 : <div className={`cmdk__preview ${parsed.error ? 'is-err' : ''}`}>{parsed.error || `↵  ${parsed.text}`}</div>
             )}
             {sugg.length > 0 && (
               <ul className="cmdk__list">
-                {sugg.map(([c, d], i) => (
+                {sugg.map(([c, d, group], i) => [
+                  group && <li key={'g' + group} className="cmdk__group" aria-hidden>{group}</li>,
                   <li key={c + i}>
                     <button className={i === pick ? 'is-on' : ''} onMouseEnter={() => setPick(i)} onMouseLeave={() => setPick(-1)}
                       onClick={() => (c.endsWith(' ') ? setValue(c) : run(c))}>
                       <code>{c}</code><span>{d}</span>
                     </button>
-                  </li>
-                ))}
+                  </li>,
+                ])}
               </ul>
             )}
             <div className="cmdk__foot">
               <span><kbd>↑</kbd><kbd>↓</kbd> pick</span><span><kbd>Tab</kbd> complete</span><span><kbd>↵</kbd> run</span>
-              <span><code>+</code> show · <code>-</code> hide · any layer or section name works</span>
+              <span><code>/help</code> all commands · <code>+</code> show · <code>-</code> hide</span>
             </div>
           </div>
         </div>

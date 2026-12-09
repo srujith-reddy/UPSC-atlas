@@ -1008,14 +1008,16 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
 }
 .cmdk__field { flex: none; display: flex; align-items: center; gap: 10px; padding: 0 14px; height: 50px; color: var(--text-3); border-bottom: 1px solid var(--line); }
 .cmdk__field input { flex: 1; height: 100%; border: 0; outline: none; background: none; color: var(--text); font: 500 15px var(--mono); }
-.cmdk__preview { padding: 8px 16px; font-size: 12.5px; color: var(--k16); border-bottom: 1px solid var(--line); }
+.cmdk__preview { flex: none; padding: 8px 16px; font-size: 12.5px; color: var(--k16); border-bottom: 1px solid var(--line); }
 .cmdk__preview.is-err { color: var(--k22); }
 .cmdk__preview.is-wait { color: var(--text-3); }
-.cmdk__list { list-style: none; margin: 0; padding: 6px; }
+.cmdk__list { list-style: none; margin: 0; padding: 6px; flex: 0 1 auto; min-height: 0; max-height: 380px; overflow-y: auto; overscroll-behavior: contain; }
+.cmdk__group { padding: 10px 10px 4px; font: 600 10.5px var(--label); letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-3); }
+.cmdk__list li:first-child.cmdk__group { padding-top: 4px; }
 .cmdk__list button { width: 100%; display: flex; align-items: center; gap: 14px; padding: 8px 10px; border: 0; border-radius: 8px; background: none; color: var(--text-2); text-align: left; font-size: 13px; }
 .cmdk__list button.is-on { background: var(--surface-2); color: var(--text); }
 .cmdk__list code { font: 500 12.5px var(--mono); color: var(--accent-2); min-width: 190px; }
-.cmdk__foot { display: flex; flex-wrap: wrap; gap: 14px; padding: 8px 14px; border-top: 1px solid var(--line); font-size: 11.5px; color: var(--text-3); }
+.cmdk__foot { flex: none; display: flex; flex-wrap: wrap; gap: 14px; padding: 8px 14px; border-top: 1px solid var(--line); font-size: 11.5px; color: var(--text-3); }
 .cmdk__foot kbd { margin-right: 3px; }
 .cmdk-toast {
   position: fixed; z-index: 101; left: 50%; bottom: 28px; transform: translateX(-50%); padding: 9px 14px; border-radius: 10px;
