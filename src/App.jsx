@@ -14,6 +14,7 @@ import { useRouteScroll } from './useRouteScroll.js'
 import { useAccount } from './AccountContext.jsx'
 import { joinLiveVisitors } from './liveVisitors.js'
 import MessageBar from './MessageBar.jsx'
+import SupportPopup from './SupportPopup.jsx'
 
 const ActiveRecall = lazy(() => import('./pages/ActiveRecall.jsx'))
 const TimelinePage = lazy(() => import('./timeline/TimelinePage.jsx'))
@@ -55,6 +56,7 @@ export default function App() {
         </nav>
       </header>
       <CommandBar />
+      <SupportPopup />
       <Timer />
       <main className="main">
         <Routes>
