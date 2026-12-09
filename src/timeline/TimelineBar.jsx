@@ -1,11 +1,18 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
-import { fmtYear, ticks, uToYear, yearToU } from './scale.js'
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
+import { fmtYear, POLITICAL_OPENING_VIEW, ticks, uToYear, yearToU } from './scale.js'
 import TimelineFind from './TimelineFind.jsx'
 import { useDragDock } from './useDragDock.js'
 import { EVENTS, EVENT_TYPES, LANES, LINK_TYPES, partAt, BY_ID, TRACK_BY_ID } from './data/index.js'
 
 const LABEL_W = 128
 const AXIS_H = 22
+const OPENING_MS = 5000
+const POLITICAL_OPENING_MS = 5_000
+const POLITICAL_STRETCH_MS = 30_000
+const POLITICAL_BRAKE_MS = 2_000
+const FIRST_SWEEP_MS = 6_000
+const easeOut = (progress) => 1 - (1 - progress) ** 2
+const lerp = (start, end, progress) => start + (end - start) * progress
 // Outside India is shown in Political view to give cross-border arrows a destination.
 const POLITICAL_LANES = LANES.filter((l) => l.id !== 'culture')
 const SHOWN = POLITICAL_LANES.filter((l) => l.id !== 'abroad')
@@ -69,15 +76,18 @@ function ZoomTip() {
   )
 }
 
-export default function TimelineBar({ tracks, links, selected, onSelect, onOpenNotes, mode, onModeChange, view, setView }) {
+export default function TimelineBar({ tracks, links, selected, onSelect, onOpenNotes, mode, onModeChange, view, setView: updateView }) {
   const wrap = useRef(null)
   const body = useRef(null)
+  const openingFrame = useRef(0)
+  const full = mode === 'full'
+  const openingDuration = full ? POLITICAL_OPENING_MS : OPENING_MS
+  const [openingElapsed, setOpeningElapsed] = useState(null)
   const navDock = useDragDock('upscatlas.tlNavPos')
   const [width, setWidth] = useState(1000)
   const [bodyH, setBodyH] = useState(500)
   const [tip, setTip] = useState(null)
   const [cursor, setCursor] = useState(null)
-  const full = mode === 'full'
   const [types, setTypes] = useState(() => new Set(ALL_ARROW_IDS))
   const allArrowsVisible = types.size === ALL_ARROW_IDS.length
   const [selectedEventRow, setSelectedEventRow] = useState(null)
@@ -88,7 +98,9 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
   const [found, setFound] = useState(null) // { id, k }: a dynasty or king picked in Find, marked for a few seconds
   const shownTracks = useMemo(() => tracks.filter((t) => !t.ext && SHOWN.some((l) => l.id === t.lane)), [tracks])
 
-  useEffect(() => {
+  useLayoutEffect(() => {
+    setWidth(Math.max(320, wrap.current.clientWidth - LABEL_W))
+    setBodyH(body.current.clientHeight)
     const ro = new ResizeObserver(([en]) => setWidth(Math.max(320, en.contentRect.width - LABEL_W)))
     ro.observe(wrap.current)
     const rb = new ResizeObserver(([en]) => setBodyH(en.contentRect.height))
@@ -96,7 +108,55 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
     return () => { ro.disconnect(); rb.disconnect() }
   }, [])
 
-  const [v0, v1] = view
+  useLayoutEffect(() => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      setOpeningElapsed(null)
+      return
+    }
+
+    const started = performance.now()
+    setOpeningElapsed(0)
+    function pan(now) {
+      const elapsed = Math.max(0, Math.min(openingDuration, now - started))
+      setOpeningElapsed(elapsed)
+      openingFrame.current = elapsed < openingDuration ? requestAnimationFrame(pan) : 0
+    }
+    openingFrame.current = requestAnimationFrame(pan)
+    return () => cancelAnimationFrame(openingFrame.current)
+  }, [openingDuration])
+
+  const [layoutStart, layoutEnd] = view
+  const span = layoutEnd - layoutStart
+  const politicalOpening = openingElapsed !== null && full && layoutStart === POLITICAL_OPENING_VIEW[0] && layoutEnd === POLITICAL_OPENING_VIEW[1]
+  const openingRemaining = 1 - easeOut((openingElapsed ?? openingDuration) / openingDuration)
+  const brakeStart = POLITICAL_OPENING_MS - POLITICAL_BRAKE_MS
+  const elapsed = openingElapsed ?? 0
+  const braking = Math.max(0, (elapsed - brakeStart) / POLITICAL_BRAKE_MS)
+  // Integrate a smooth drop in speed from full speed to zero.
+  const stretchElapsed = elapsed - POLITICAL_BRAKE_MS * braking ** 3 * (1 - braking / 2)
+  const stretchProgress = easeOut(stretchElapsed / POLITICAL_STRETCH_MS)
+  const panDistance = span * 0.085
+  const distance = panDistance * openingRemaining
+  const offset = layoutStart >= panDistance ? -distance : Math.min(distance, 1 - layoutEnd)
+  const barScale = politicalOpening ? 1 : 1 - 0.52 * openingRemaining
+  const firstSweep = Math.min(1, stretchElapsed / FIRST_SWEEP_MS)
+  const settle = Math.max(0, (stretchElapsed - FIRST_SWEEP_MS) / (POLITICAL_STRETCH_MS - FIRST_SWEEP_MS))
+  const [v0, v1] = politicalOpening
+    ? [lerp(yearToU(-650), layoutStart, stretchProgress),
+      stretchElapsed < FIRST_SWEEP_MS
+        ? lerp(yearToU(650), yearToU(-200), easeOut(firstSweep))
+        : lerp(yearToU(-200), layoutEnd, easeOut(settle))]
+    : [layoutStart + offset, layoutEnd + offset]
+  function setView(next) {
+    const panning = politicalOpening || openingFrame.current !== 0
+    cancelAnimationFrame(openingFrame.current)
+    openingFrame.current = 0
+    setOpeningElapsed(null)
+    updateView(typeof next === 'function' && panning ? next([v0, v1]) : next)
+  }
+
+  // Keep the final row packing while the bars grow and the dates drift into place.
+  const panX = (layoutStart - v0) / (v1 - v0) * width
   const x = (u) => ((u - v0) / (v1 - v0)) * width
   const xy = (y) => x(yearToU(y))
 
@@ -117,8 +177,8 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
     let evPacked = []
     let nEv = 0
     if (!full) {
-      const m = (v1 - v0) * 0.01
-      const inView = (u0, u1) => u1 >= v0 - m && u0 <= v1 + m
+      const m = (layoutEnd - layoutStart) * 0.01
+      const inView = (u0, u1) => u1 >= layoutStart - m && u0 <= layoutEnd + m
       evTypes = ROW_TYPES.filter((T) => evOn.has(T.id) && items.some((it) => it.row === T.id && inView(yearToU(it.y), yearToU(it.y))))
       lanesIn = packed.map(({ l, p }) => {
         const vis = p.placed.filter((q) => inView(q.u0, q.u1))
@@ -128,7 +188,7 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
       const pad = 2
       const nIn = lanesIn.filter(({ l }) => l.id !== 'abroad').reduce((s, x) => s + x.rows, 0)
       const nExt = lanesIn.find(({ l }) => l.id === 'abroad')?.rows || 0
-      const evX = (yr) => ((yearToU(yr) - v0) / (v1 - v0)) * width
+      const evX = (yr) => ((yearToU(yr) - layoutStart) / (layoutEnd - layoutStart)) * width
       const want = (it) => Math.min(textW(it.title, 11) + 17, 150)
       const packEv = (maxSub) => evTypes.map((T) => {
         const list = items.filter((it) => it.row === T.id).map((it) => ({ it, px: evX(it.y) }))
@@ -190,7 +250,7 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
     const rowY = {}
     for (const l of lanes) for (const { t, row } of l.placed) rowY[t.id] = l.top + S.pad + row * l.rh
     return { lanes, rowY, height: y + 3, S, evLane }
-  }, [tracks, items, full, bodyH, full ? 0 : v0, full ? 0 : v1, full ? 0 : width, evOn]) // eslint-disable-line react-hooks/exhaustive-deps
+  }, [tracks, items, full, bodyH, full ? 0 : layoutStart, full ? 0 : layoutEnd, full ? 0 : width, evOn]) // eslint-disable-line react-hooks/exhaustive-deps
   const { lanes, rowY, height, S, evLane } = layout
   const overflows = height > bodyH + 2
   const barH = (t) => (t.ext ? S.extBar : S.bar)
@@ -243,7 +303,7 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
     el.addEventListener('wheel', h, { passive: false })
     return () => el.removeEventListener('wheel', h)
   }, [width, setView]) // eslint-disable-line react-hooks/exhaustive-deps
-  const onDown = (e) => { if (e.button === 0) drag.current = { x: e.clientX, y: e.clientY, top: body.current.scrollTop, v: view, moved: false } }
+  const onDown = (e) => { if (e.button === 0) drag.current = { x: e.clientX, y: e.clientY, top: body.current.scrollTop, v: [v0, v1], moved: false } }
   const onMove = (e) => {
     const r = body.current.getBoundingClientRect()
     const px = e.clientX - r.left - LABEL_W
@@ -481,10 +541,10 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
                   {row.map(({ it, px, bx }, i) => {
                     const nx = row[i + 1]?.bx ?? Infinity
                     const lead = bx - px
-                    const w = Math.max(5, Math.min(textW(it.title, S.efs) + S.efs + 6, 150, nx - bx - 2))
+                    const w = Math.max(5, Math.min(textW(it.title, S.efs) + S.efs + 6, 150, nx - bx - 2)) * barScale
                     const lbl = fit(it.title, w - S.efs - 9, S.efs)
                     return (
-                      <g key={it.key} className={`tl__evbox ${itemOn(it) ? 'is-on' : ''} ${it.approx ? 'is-approx' : ''} ${it.link ? 'is-link' : ''}`} style={{ '--c': it.col }} transform={`translate(${bx},${y})`}
+                      <g key={it.key} className={`tl__evbox ${itemOn(it) ? 'is-on' : ''} ${it.approx ? 'is-approx' : ''} ${it.link ? 'is-link' : ''}`} style={{ '--c': it.col }} transform={`translate(${bx + panX},${y})`}
                         onMouseEnter={(e) => showTip(e, { title: `${it.ic} ${it.title}`, sub: `${yearLbl(it.y, it.approx)} · ${it.kindLabel}`, text: it.text })}
                         onMouseLeave={() => setTip(null)}
                         onClick={click(() => openAt(itemSeq(it)))}>
@@ -504,12 +564,12 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
               const a = x(u0), b = x(u1)
               if (b < -40 || a > width + 40) return null
               const y = rowY[t.id]
-              const w = Math.max(b - a, 4)
+              const w = Math.max(b - a, 4) * barScale
               const on = !t.ext && selEntry === t.entry
               const dim = selEntry && !on && !t.ext
               const clipId = `tc-${t.id}`
               const bh = barH(t)
-              const vis0 = Math.max(a, 0), vis1 = Math.min(a + w, width)
+              const vis0 = Math.max(a - panX, 0) + panX, vis1 = Math.min(a - panX + w, width) + panX
               const name = t.short || t.name
               // two lines: name on top, kings in a strip below (each named). one line: kings fill the bar, the
               // dynasty name comes first and each king is named after it where there is room
@@ -530,11 +590,12 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
                     onMouseEnter={(e) => showTip(e, { title: t.name, sub: `${fmtYear(t.start)} – ${fmtYear(t.end)}${t.ext ? ' · outside India' : ''}` })}
                     onMouseLeave={() => setTip(null)} />
                   {(t.kings || []).map(([kn, ka, kb], ki) => {
-                    const ka_ = xy(ka), kb_ = xy(Math.max(kb, ka + 0.5))
+                    const ka_ = a + (xy(ka) - a) * barScale
+                    const kb_ = a + (xy(Math.max(kb, ka + 0.5)) - a) * barScale
                     if (kb_ < -10 || ka_ > width + 10) return null
-                    const kw = Math.max(kb_ - ka_, 1.5)
+                    const kw = Math.max(kb_ - ka_, 1.5 * barScale)
                     const kOn = on && selected?.part && (t.part ? selected.part === t.part : partAt(BY_ID[t.entry], (ka + kb) / 2) === selected.part)
-                    const sx = Math.max(ka_, 0), ex = Math.min(ka_ + kw, width)
+                    const sx = Math.max(ka_ - panX, 0) + panX, ex = Math.min(ka_ - panX + kw, width) + panX
                     return (
                       <g key={ki} clipPath={`url(#${clipId})`}>
                         <rect x={ka_} y={kTop} width={kw} height={kH} className={`tl__king ${ki % 2 ? 'is-alt' : ''} ${kOn ? 'is-on' : ''} ${found?.id === t.id && found.k === kn ? 'is-found' : ''}`}
