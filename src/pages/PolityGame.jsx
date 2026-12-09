@@ -1,9 +1,9 @@
 import { useLayoutEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
-import articles from '../data/polity-game.json'
+import { polityModules } from '../data/polity-game-modules.js'
 import { shuffle } from '../shuffle.js'
 
-const ROUND_MS = 18000
+const ROUND_MS = 9000
 const QUESTIONS_PER_GAME = 10
 const CONSTITUTION = 'https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf'
 
@@ -11,99 +11,122 @@ export default function PolityGame() {
   const [game, setGame] = useState(null)
   const active = game?.rounds[game.index]
 
-  function start() {
-    const rounds = shuffle(articles).slice(0, QUESTIONS_PER_GAME)
-      .map((article) => ({ ...article, options: shuffle(article.options) }))
-    setGame({ rounds, index: 0, score: 0 })
+  function start(module) {
+    const rounds = shuffle(module.questions).slice(0, QUESTIONS_PER_GAME)
+      .map((question) => ({ ...question, options: shuffle(question.options) }))
+    setGame({ module, rounds, index: 0, score: 0, last: null })
+  }
+
+  function finishRound(picked) {
+    setGame((current) => {
+      if (current !== game) return current
+      const correct = picked === active.number
+      return {
+        ...current, index: current.index + 1, score: current.score + (correct ? 10 : -5),
+        last: { picked, correct, question: active },
+      }
+    })
   }
 
   return (
-    <div className="page polity-game">
+    <div className={`page polity-game${active ? ' polity-game--playing' : ''}`}>
       <header className="hero hero--sm">
         <p className="eyebrow"><Link to="/essentials/games">Games</Link></p>
         <h1 className="display">Polity Recall</h1>
       </header>
       {!game && (
-        <div className="polity-game__setup">
-          <p>Read the constitutional excerpt and pick its article number before the bubbles reach it.</p>
-          <p>18 seconds per question. Correct +10. Wrong or missed −5.</p>
-          <button type="button" className="btn btn--primary" onClick={start}>Start game</button>
+        <>
+          <p className="polity-game__rules">Catch the right bubble before it hits the excerpt. {ROUND_MS / 1000} seconds per question · +10 correct · −5 wrong or missed</p>
+          <section className="polity-game__modules" aria-label="Polity Recall modules">
+            {polityModules.map((module) => (
+              <button type="button" key={module.id} className="polity-game__module" onClick={() => start(module)}>
+                <strong>{module.name}</strong>
+                <span>{module.description}</span>
+              </button>
+            ))}
+          </section>
+        </>
+      )}
+      {game && (
+        <div className="polity-game__bar">
+          <strong>{game.module.name}</strong>
+          <button className="link" type="button" onClick={() => setGame(null)}>All modules</button>
         </div>
       )}
-      {active && (
-        <PolityRound key={active.number} article={active} index={game.index} total={game.rounds.length} score={game.score}
-          onNext={(points) => setGame((current) => ({
-            ...current, index: current.index + 1, score: current.score + points,
-          }))} />
-      )}
+      {active && <PolityRound key={game.index} question={active} game={game} onFinish={finishRound} />}
       {game && !active && (
-        <div className="polity-game__setup" role="status">
+        <div className="polity-game__setup">
           <h2>Final score</h2>
           <p>{game.score} / {game.rounds.length * 10} points</p>
-          <button type="button" className="btn btn--primary" onClick={start}>Play again</button>
+          <RoundFeedback result={game.last} prefix={game.module.prefix} />
+          <button type="button" className="btn btn--primary" onClick={() => start(game.module)}>Play again</button>
         </div>
       )}
     </div>
   )
 }
 
-function PolityRound({ article, index, total, score, onNext }) {
+function RoundFeedback({ result, prefix }) {
+  return (
+    <div className="polity-game__feedback" role="status">
+      {result && (
+        <>
+          <strong data-result={result.correct ? 'correct' : 'wrong'}>
+            {result.correct ? 'Correct · +10' : result.picked === null ? 'Time’s up · −5' : 'Incorrect · −5'}
+          </strong>
+          <a href={`${CONSTITUTION}#page=${result.question.page}`} target="_blank" rel="noreferrer" className="link"
+            aria-label={`Official text for ${prefix} ${result.question.number}`.trim()}>
+            {[prefix, result.question.number].filter(Boolean).join(' ')}
+          </a>
+        </>
+      )}
+    </div>
+  )
+}
+
+function PolityRound({ question, game, onFinish }) {
   const deadline = useRef(0)
-  const [picked, setPicked] = useState(undefined)
-  const finished = picked !== undefined
-  const correct = picked === article.number
-  const points = correct ? 10 : -5
-  const feedback = useRef(null)
+  const settled = useRef(false)
+  const finish = useRef(onFinish)
+  finish.current = onFinish
 
   useLayoutEffect(() => {
     deadline.current = performance.now() + ROUND_MS
-    const timer = setTimeout(() => setPicked((choice) => choice === undefined ? null : choice), ROUND_MS)
+    const timer = setTimeout(() => {
+      if (settled.current) return
+      settled.current = true
+      finish.current(null)
+    }, ROUND_MS)
     return () => clearTimeout(timer)
   }, [])
 
-  useLayoutEffect(() => {
-    if (finished) feedback.current?.focus()
-  }, [finished])
-
   function pick(number) {
-    setPicked((choice) => choice !== undefined ? choice : performance.now() < deadline.current ? number : null)
+    if (settled.current) return
+    settled.current = true
+    onFinish(performance.now() < deadline.current ? number : null)
   }
 
   return (
-    <section className="polity-game__round" aria-label="Article identification" style={{ '--fall-time': `${ROUND_MS}ms` }}>
+    <section className="polity-game__round" aria-label={game.module.name} style={{ '--fall-time': `${ROUND_MS}ms` }}>
       <div className="polity-game__stats">
-        <span>Question {index + 1} of {total}</span>
-        <strong>Score {score + (finished ? points : 0)}</strong>
+        <span>Question {game.index + 1} of {game.rounds.length}</span>
+        <strong>Score {game.score}</strong>
       </div>
-      <div className="polity-game__meter" aria-hidden="true"><div className={finished ? 'is-finished' : ''} /></div>
-      <div className={`polity-game__field${finished ? ' is-finished' : ''}`} role="group" aria-label="Article choices">
-        {article.options.map((number) => (
+      <RoundFeedback result={game.last} prefix={game.module.prefix} />
+      <div className="polity-game__meter" aria-hidden="true"><div /></div>
+      <div className="polity-game__field" role="group" aria-label="Falling choices">
+        {question.options.map((number) => (
           <div key={number} className="polity-game__lane">
-            <button type="button" className="polity-game__bubble"
-              data-correct={finished && number === article.number ? 'true' : undefined}
-              data-wrong={finished && number === picked && !correct ? 'true' : undefined}
-              disabled={finished} onClick={() => pick(number)}>
-              <span>Article</span><strong>{number}</strong>
+            <button type="button" className="polity-game__bubble" onClick={() => pick(number)}>
+              {game.module.prefix && <span>{game.module.prefix}</span>}<strong>{number}</strong>
             </button>
           </div>
         ))}
       </div>
       <div className="polity-game__excerpt">
-        <h2>Which article is this?</h2>
-        <blockquote>{article.quote}</blockquote>
+        <h2>{game.module.prompt}</h2>
+        <blockquote>{question.quote}</blockquote>
       </div>
-      {finished && (
-        <div className="polity-game__result">
-          <p role="status" ref={feedback} tabIndex={-1}>
-            <strong>{correct ? 'Correct · +10' : picked === null ? 'Time’s up · −5' : 'Incorrect · −5'}</strong>
-            <span>Article {article.number} · {article.title}</span>
-          </p>
-          <a href={`${CONSTITUTION}#page=${article.page}`} target="_blank" rel="noreferrer" className="link">Read the official text</a>
-          <button type="button" className="btn btn--primary" onClick={() => onNext(points)}>
-            {index + 1 === total ? 'See score' : 'Next question'}
-          </button>
-        </div>
-      )}
     </section>
   )
 }
