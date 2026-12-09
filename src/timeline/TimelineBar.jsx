@@ -114,10 +114,11 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
       return
     }
 
-    const started = performance.now()
+    let started
     setOpeningElapsed(0)
     function pan(now) {
-      const elapsed = Math.max(0, Math.min(openingDuration, now - started))
+      started ??= now
+      const elapsed = Math.min(openingDuration, now - started)
       setOpeningElapsed(elapsed)
       openingFrame.current = elapsed < openingDuration ? requestAnimationFrame(pan) : 0
     }
@@ -156,7 +157,7 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
   }
 
   // Keep the final row packing while the bars grow and the dates drift into place.
-  const panX = (layoutStart - v0) / (v1 - v0) * width
+  const panX = politicalOpening ? 0 : (layoutStart - v0) / (v1 - v0) * width
   const x = (u) => ((u - v0) / (v1 - v0)) * width
   const xy = (y) => x(yearToU(y))
 
@@ -408,7 +409,9 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
   }, [play, seq, view, full, rowY, bodyH, rowOnly]) // eslint-disable-line react-hooks/exhaustive-deps
   const closePlayer = () => { setPlay(null); setAuto(false); setRowOnly(null) }
 
-  const tk = ticks(v0, v1, width)
+  // Keep the same tick spacing as the opening stretches so the ruler does not jump between intervals.
+  const tickSpan = politicalOpening ? yearToU(650) - yearToU(-650) : v1 - v0
+  const tk = ticks(v0, v1, width, tickSpan)
   const selEntry = selected?.entry
   const showYearZero = !full && cursor === null && v0 <= yearToU(0) && yearToU(0) <= v1
   const cursorX = showYearZero ? xy(0) : cursor
@@ -628,18 +631,18 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
               const y1 = ya + (down ? hf : -hf), y2 = yb + (down ? -ht - 1 : ht + 1)
               const bow = (i % 2 ? 1 : -1) * Math.min(46, 12 + Math.abs(y2 - y1) * 0.18)
               const d = Math.abs(y2 - y1) < 2
-                ? `M${lx - 14},${y1} C${lx - 6},${y1 - 18} ${lx + 6},${y1 - 18} ${lx + 14},${y1}`
-                : `M${lx},${y1} C${lx + bow},${y1 + (y2 - y1) * 0.3} ${lx + bow},${y1 + (y2 - y1) * 0.7} ${lx},${y2}`
+                ? `M-14,${y1} C-6,${y1 - 18} 6,${y1 - 18} 14,${y1}`
+                : `M0,${y1} C${bow},${y1 + (y2 - y1) * 0.3} ${bow},${y1 + (y2 - y1) * 0.7} 0,${y2}`
               const T = TYPE[l.type]
               const playing = cur?.kind === 'link' && cur.link === l
               const rel = playing || (!cur && (!selEntry || [l.from, l.to].some((id) => TRACK_BY_ID[id]?.entry === selEntry)))
-              const mid = { x: lx + bow * 0.75, y: (y1 + y2) / 2 }
+              const mid = { x: bow * 0.75, y: (y1 + y2) / 2 }
               const target = TRACK_BY_ID[l.to]
               const source = TRACK_BY_ID[l.from]
               const go = target && !target.ext ? target : source
               const endpoints = `${source.name} → ${target.name}`
               return (
-                <g key={i} className={`tl__link tl__link--${l.type} ${rel ? '' : 'is-faint'} ${playing ? 'is-play' : ''} ${rel && selEntry ? 'is-focus' : ''}`} style={{ '--c': T.color }}
+                <g key={i} transform={`translate(${lx},0)`} className={`tl__link tl__link--${l.type} ${rel ? '' : 'is-faint'} ${playing ? 'is-play' : ''} ${rel && selEntry ? 'is-focus' : ''}`} style={{ '--c': T.color }}
                   onMouseEnter={(e) => showTip(e, { title: `${T.icon} ${T.label} · ${fmtYear(l.y)}`, sub: `${endpoints} · ${l.label}`, link: true })}
                   onMouseLeave={() => setTip(null)}
                   onClick={click(() => go && !go.ext && onSelect(go.entry, go.part || partAt(BY_ID[go.entry], l.y) || null))}>

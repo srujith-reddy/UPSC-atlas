@@ -55,14 +55,14 @@ export function fmtRange(a, b) {
 
 // Ticks for the visible range: each scale segment gets its own step, chosen from how many pixels
 // a century has in that segment, so ticks stay ~90 px apart everywhere.
-export function ticks(u0, u1, width) {
+export function ticks(u0, u1, width, densitySpan = u1 - u0) {
   const steps = [5000, 2000, 1000, 500, 200, 100, 50, 25, 10]
   const out = []
   for (let i = 1; i < STOPS.length; i++) {
     const [ya, ua] = STOPS[i - 1]
     const [yb, ub] = STOPS[i]
     if (ub < u0 || ua > u1) continue
-    const pxPerCentury = ((ub - ua) / (u1 - u0)) * width / ((yb - ya) / 100)
+    const pxPerCentury = ((ub - ua) / densitySpan) * width / ((yb - ya) / 100)
     let step = steps[0]
     for (const s of steps) if ((s / 100) * pxPerCentury >= 80) step = s
     const lo = Math.max(ya, uToYear(u0)), hi = Math.min(yb, uToYear(u1))
