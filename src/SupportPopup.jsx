@@ -53,7 +53,7 @@ export default function SupportPopup() {
   if (!due || quietPath(pathname)) return null
 
   return (
-    <aside className={`support${closing ? ' is-closing' : ''}`} role="dialog" aria-labelledby="support-title" aria-describedby="support-text">
+    <aside className={`support${pathname.startsWith('/essentials/maps') ? ' support--map' : ''}${closing ? ' is-closing' : ''}`} role="dialog" aria-labelledby="support-title" aria-describedby="support-text">
       <button type="button" className="support__x" aria-label="Close" onClick={() => hide(7)}>×</button>
       <div className="support__body">
         <span className="support__icon" aria-hidden><CupIcon /></span>
