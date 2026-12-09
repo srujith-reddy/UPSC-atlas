@@ -8,7 +8,7 @@ const SUBJECTS = [
   { id: 'polity', title: 'Polity', file: '/data/recall/polity.json' },
   { id: 'economy', title: 'Economy' },
   { id: 'geography', title: 'Geography', file: '/data/recall/geography.json' },
-  { id: 'ancient-history', title: 'Ancient History' },
+  { id: 'ancient-history', title: 'Ancient History', file: '/data/recall/ancient-history.json' },
   { id: 'medieval-history', title: 'Medieval History' },
   { id: 'modern-history', title: 'Modern History' },
   { id: 'art-and-culture', title: 'Art & Culture' },
@@ -258,6 +258,9 @@ function RecallWorkspace({ subject, chapters, showChapters, setShowChapters }) {
       </nav>
       <section ref={questionsPane} className="recall__questions" aria-label="Questions" tabIndex={0}>
         <h2>{section?.title ?? chapter?.title ?? 'Questions'}</h2>
+        {chapter?.mapReference && (
+          <a className="link" href={chapter.mapReference} target="_blank" rel="noreferrer">Chapter map reference</a>
+        )}
         {section
           ? <RecallPractice key={`${chapterPath}/${section.id}`} storageKey={`${chapterPath}/${section.id}`}
               cards={section.cards} nextUrl={nextUrl} />
