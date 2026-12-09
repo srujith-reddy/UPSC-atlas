@@ -1635,6 +1635,10 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
 .tl__arrow-options label:hover { background: var(--surface-2); }
 .tl__arrow-options input { margin: 0; accent-color: var(--accent); }
 .tl__arrow-icon { color: var(--c); }
+@media (max-width: 600px) {
+  .tl__actions { position: relative; }
+  .tl__actions .tl__find { position: static; }
+}
 .tl__find .tl__findpop input {
   width: 100%; border: 0; border-bottom: 1px solid var(--line); background: transparent; color: var(--text);
   font: 500 14px var(--sans); padding: 12px 14px; outline: none;
@@ -2457,10 +2461,10 @@ a.recall__subject-card:hover { border-color: rgba(52, 211, 153, 0.6); transform:
 .mpx__best { font-size: 13px; font-weight: 600; color: var(--accent-2); white-space: nowrap; }
 
 /* topic picker: chips summary + grouped toggles */
-.tp { display: grid; gap: 7px; }
+.mpx-topic-picker { display: grid; gap: 7px; }
 .tp__summary { display: flex; align-items: center; gap: 8px; min-height: 46px; padding: 6px 10px 6px 8px; border-radius: 12px; text-align: left;
   border: 1px solid var(--line-2); background: var(--surface); color: var(--text); cursor: pointer; font: inherit; transition: border-color 0.15s; }
-.tp__summary:hover, .tp.is-open .tp__summary { border-color: var(--accent); }
+.tp__summary:hover, .mpx-topic-picker.is-open .tp__summary { border-color: var(--accent); }
 .tp__chips { flex: 1; display: flex; flex-wrap: wrap; gap: 5px; min-width: 0; }
 .tp__none { padding: 0 4px; color: var(--text-3); font-size: 13.5px; }
 .tp__chip { display: inline-flex; align-items: center; gap: 6px; max-width: 100%; padding: 4px 9px 4px 7px; border-radius: 999px; font-size: 12.5px; font-weight: 500;

@@ -99,9 +99,9 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
   const shownTracks = useMemo(() => tracks.filter((t) => !t.ext && SHOWN.some((l) => l.id === t.lane)), [tracks])
 
   useLayoutEffect(() => {
-    setWidth(Math.max(320, wrap.current.clientWidth - LABEL_W))
+    setWidth(Math.max(1, wrap.current.clientWidth - LABEL_W))
     setBodyH(body.current.clientHeight)
-    const ro = new ResizeObserver(([en]) => setWidth(Math.max(320, en.contentRect.width - LABEL_W)))
+    const ro = new ResizeObserver(([en]) => setWidth(Math.max(1, en.contentRect.width - LABEL_W)))
     ro.observe(wrap.current)
     const rb = new ResizeObserver(([en]) => setBodyH(en.contentRect.height))
     rb.observe(body.current)
