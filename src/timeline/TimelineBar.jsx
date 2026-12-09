@@ -119,10 +119,10 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
 
   const [layoutStart, layoutEnd] = view
   const span = layoutEnd - layoutStart
-  const panDistance = span * 0.055
+  const panDistance = span * 0.085
   const distance = panDistance * openingRemaining
   const offset = view[0] >= panDistance ? -distance : Math.min(distance, 1 - view[1])
-  const barScale = 1 - 0.32 * openingRemaining
+  const barScale = 1 - 0.52 * openingRemaining
   const [v0, v1] = [view[0] + offset, view[1] + offset]
   function setView(next) {
     const panning = openingFrame.current !== 0
