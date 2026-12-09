@@ -221,7 +221,7 @@ function StatePicker({ states, picked, onChange, disabled }) {
   const set = new Set(picked)
   const shown = states.filter((n) => n.toLowerCase().includes(q.trim().toLowerCase()))
   return (
-    <div className={`tp${open ? ' is-open' : ''}`}>
+    <div className={`mpx-topic-picker${open ? ' is-open' : ''}`}>
       <span className="px-field__label">Where</span>
       <button type="button" className="tp__summary" aria-expanded={open} onClick={() => setOpen((o) => !o)} disabled={disabled || !states.length}>
         <span className="tp__chips">
@@ -262,7 +262,7 @@ function TopicPicker({ topics, picked, onChange, disabled }) {
   const toggle = (id) => onChange(set.has(id) ? picked.filter((x) => x !== id) : [...picked, id])
   const labels = topics.flatMap((g) => g.items).filter((l) => set.has(l.id))
   return (
-    <div className={`tp${open ? ' is-open' : ''}`}>
+    <div className={`mpx-topic-picker${open ? ' is-open' : ''}`}>
       <span className="px-field__label" id="tp-label">Topics</span>
       <button type="button" className="tp__summary" aria-expanded={open} aria-controls="tp-panel" aria-describedby="tp-label"
         onClick={() => setOpen((o) => !o)} disabled={disabled}>
