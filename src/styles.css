@@ -1138,6 +1138,11 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
   background: transparent; color: var(--text-2); font-size: 17px; cursor: pointer;
 }
 .tl__zoom-tip button:hover { background: var(--surface); color: var(--text); }
+.tl__navgrip { display: grid; grid-template-columns: repeat(2, 3px); gap: 3px; place-content: center; width: 18px; height: 32px; margin-right: -2px; border-radius: 6px; cursor: grab; touch-action: none; }
+.tl__navgrip i { width: 3px; height: 3px; border-radius: 50%; background: var(--text-3); }
+.tl__navgrip:hover i, .tl__navgrip:focus-visible i { background: var(--text); }
+.tl__navgrip:active { cursor: grabbing; }
+.tl__navgrip:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 1px; }
 .tl__navgrp { display: flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
 .tl__navgrp button { width: 34px; height: 32px; display: grid; place-items: center; background: none; border: 0; color: var(--text-2); font-size: 13px; cursor: pointer; }
 .tl__navgrp button + button { border-left: 1px solid var(--line); }

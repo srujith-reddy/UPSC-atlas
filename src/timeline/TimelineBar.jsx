@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { fmtYear, ticks, uToYear, yearToU } from './scale.js'
 import TimelineFind from './TimelineFind.jsx'
+import { useDragDock } from './useDragDock.js'
 import { EVENTS, EVENT_TYPES, LANES, LINK_TYPES, partAt, BY_ID, TRACK_BY_ID } from './data/index.js'
 
 const LABEL_W = 128
@@ -71,6 +72,7 @@ function ZoomTip() {
 export default function TimelineBar({ tracks, links, selected, onSelect, onOpenNotes, mode, onModeChange, view, setView }) {
   const wrap = useRef(null)
   const body = useRef(null)
+  const navDock = useDragDock('upscatlas.tlNavPos')
   const [width, setWidth] = useState(1000)
   const [bodyH, setBodyH] = useState(500)
   const [tip, setTip] = useState(null)
@@ -651,7 +653,8 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
         </div>
       )}
 
-      <div className="tl__nav" onPointerDown={(e) => e.stopPropagation()}>
+      <div className="tl__nav" {...navDock.dockProps} onPointerDown={(e) => e.stopPropagation()}>
+        <span className="tl__navgrip" {...navDock.handleProps}><i /><i /><i /><i /><i /><i /></span>
         <div className="tl__navgrp" aria-label="Move through time">
           <button onClick={() => panBy(-0.35)} title="Earlier (shift+scroll up)">◀</button>
           <button onClick={() => panBy(0.35)} title="Later (shift+scroll down)">▶</button>
