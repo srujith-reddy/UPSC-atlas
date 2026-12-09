@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { fmtYear, ticks, uToYear, yearToU } from './scale.js'
 import TimelineFind from './TimelineFind.jsx'
 import { useDragDock } from './useDragDock.js'
@@ -72,6 +72,7 @@ function ZoomTip() {
 export default function TimelineBar({ tracks, links, selected, onSelect, onOpenNotes, mode, onModeChange, view, setView }) {
   const wrap = useRef(null)
   const body = useRef(null)
+  const chart = useRef(null)
   const navDock = useDragDock('upscatlas.tlNavPos')
   const [width, setWidth] = useState(1000)
   const [bodyH, setBodyH] = useState(500)
@@ -95,6 +96,15 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
     rb.observe(body.current)
     return () => { ro.disconnect(); rb.disconnect() }
   }, [])
+
+  useLayoutEffect(() => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    const opening = chart.current.animate(
+      [{ transform: 'scaleY(0.68)' }, { transform: 'scaleY(1)' }],
+      { duration: 2000, easing: 'ease-out' },
+    )
+    return () => opening.cancel()
+  }, [mode])
 
   const [v0, v1] = view
   const x = (u) => ((u - v0) / (v1 - v0)) * width
@@ -453,7 +463,7 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
       </svg>
 
       <div className="tl__body" ref={body} onPointerDown={onDown} onPointerMove={onMove} onPointerUp={onUp} onPointerLeave={onLeave}>
-        <svg width={width + LABEL_W} height={height} className="tl__svg" style={{ '--fs': `${S.fs}px`, '--efs': `${S.efs || S.fs}px` }}>
+        <svg width={width + LABEL_W} height={height} className="tl__svg" ref={chart} style={{ '--fs': `${S.fs}px`, '--efs': `${S.efs || S.fs}px` }}>
           <defs>
             {LINK_TYPES.map((t) => (
               <marker key={t.id} id={`ah-${t.id}`} viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">

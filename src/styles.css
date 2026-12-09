@@ -1141,14 +1141,7 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
 .tl__cursortxt { font: 600 10px var(--label); fill: #03140d; text-anchor: middle; }
 .tl__body { flex: 1; min-height: 0; overflow-y: auto; overflow-x: hidden; cursor: grab; }
 .tl__body:active { cursor: grabbing; }
-@media (prefers-reduced-motion: no-preference) {
-  .tl__body { animation: tl-opening 2s ease-out; }
-  @keyframes tl-opening {
-    from { clip-path: inset(0 0 42% 0); }
-    to { clip-path: inset(0); }
-  }
-}
-.tl__svg { display: block; }
+.tl__svg { display: block; transform-origin: top center; }
 .tl__grid { stroke: var(--k61); }
 .tl__lane { fill: var(--k62); }
 .tl__lane.is-odd { fill: var(--k63); }
