@@ -7,8 +7,8 @@ import { EVENTS, EVENT_TYPES, LANES, LINK_TYPES, partAt, BY_ID, TRACK_BY_ID } fr
 const LABEL_W = 128
 const AXIS_H = 22
 const OPENING_MS = 5000
-const POLITICAL_OPENING_MS = 7500
-const FIRST_SWEEP_MS = 1500
+const POLITICAL_OPENING_MS = 30_000
+const FIRST_SWEEP_MS = 6_000
 const easeOut = (progress) => 1 - (1 - progress) ** 2
 const lerp = (start, end, progress) => start + (end - start) * progress
 // Outside India is shown in Political view to give cross-border arrows a destination.
