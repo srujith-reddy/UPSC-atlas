@@ -49,8 +49,8 @@ const SUBJECT_LABELS = {
   BeforeCSAT: 'Before CSAT',
 }
 const PYQ_PATH = '/prelims/pyq'
-const EXAMS = { cse: 'UPSC CSE', cds: 'CDS', capf: 'CAPF (AC)', nda: 'NDA & NA', cisf: 'CISF LDCE' }
-const SUPPLEMENTAL_EXAMS = ['cds', 'capf', 'nda', 'cisf']
+const EXAMS = { cse: 'UPSC CSE', cds: 'CDS', capf: 'CAPF (AC)', nda: 'NDA & NA', cisf: 'CISF LDCE', geoscientist: 'Combined Geo-Scientist' }
+const SUPPLEMENTAL_EXAMS = ['cds', 'capf', 'nda', 'cisf', 'geoscientist']
 const supplementalRequests = new Map()
 
 function loadSupplemental(exam) {

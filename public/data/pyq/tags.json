@@ -905,6 +905,28 @@
             ]
           },
           {
+            "id": "gs/geography/topic/geology-and-geophysics",
+            "label": "Geology and Geophysics",
+            "microTopics": [
+              {
+                "id": "gs/geography/earthquakes-and-faults",
+                "label": "Earthquakes and Faults"
+              },
+              {
+                "id": "gs/geography/metamorphic-rocks",
+                "label": "Metamorphic Rocks"
+              },
+              {
+                "id": "gs/geography/rock-weathering",
+                "label": "Rock Weathering"
+              },
+              {
+                "id": "gs/geography/geodynamo-and-earths-magnetic-field",
+                "label": "Geodynamo and Earth’s Magnetic Field"
+              }
+            ]
+          },
+          {
             "id": "gs/geography/topic/landforms-and-geomorphology",
             "label": "Geomorphology and Indian Physiography",
             "microTopics": [
