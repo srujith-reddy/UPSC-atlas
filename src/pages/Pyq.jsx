@@ -40,6 +40,13 @@ const SUBJECT_GROUPS = {
 const MAJOR_SUBJECTS = Object.fromEntries(Object.entries(SUBJECT_GROUPS).map(([paper, groups]) => [
   paper, new Map(Object.entries(groups).flatMap(([group, subjects]) => subjects.map((subject) => [subject, group]))),
 ]))
+// Shorter chip labels where the group name is long.
+const SUBJECT_LABELS = {
+  'International Relations': 'Int. Relations',
+  'Quantitative Aptitude & Data Interpretation': 'Quant & Data Interpretation',
+  'Logical Reasoning & Mental Ability': 'Reasoning & Mental Ability',
+  BeforeCSAT: 'Before CSAT',
+}
 const PYQ_PATH = '/prelims/pyq'
 const EXAMS = { cse: 'UPSC CSE', cds: 'CDS', capf: 'CAPF (AC)', nda: 'NDA & NA', cisf: 'CISF LDCE' }
 const SUPPLEMENTAL_EXAMS = ['cds', 'capf', 'nda', 'cisf']
@@ -283,7 +290,6 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
   const testReady = dataReady && Boolean(tags)
   const countReady = testReady || (dataReady && tagLoadFailed)
   const questionCount = filteredQuestions.length
-  const viewLabel = countReady ? `View questions (${questionCount})` : 'View questions'
   const showBrowse = !showQuestions && !takeTest
   const toggle = (values, value) => values.includes(value) ? values.filter((item) => item !== value) : [...values, value]
 
@@ -313,65 +319,115 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
     })
   }
 
+  const decades = []
+  for (const year of allYears) {
+    const decade = Math.floor(year / 10) * 10
+    if (decades.at(-1)?.decade !== decade) decades.push({ decade, years: [] })
+    decades.at(-1).years.push(year)
+  }
+  const span = allYears.length ? `${allYears.at(-1)}–${allYears[0]}` : ''
+
   return (
-    <div className={showBrowse ? "page pyq pyq--browse" : "page pyq"}>
-      <section className="hero hero--sm">
-        <p className="eyebrow">
-          <Link to="/prelims">Prelims</Link> / {!showBrowse ? (
-            <Link to={state?.fromPyqFilters ?? pyqUrl(paper, filters)} onClick={(event) => {
+    <div className={showBrowse ? 'page pyq pyq--browse' : 'page pyq'}>
+      {!showBrowse ? (
+        <section className="hero hero--sm">
+          <p className="eyebrow">
+            <Link to="/prelims">Prelims</Link> / <Link to={state?.fromPyqFilters ?? pyqUrl(paper, filters)} onClick={(event) => {
               if (!state?.fromPyqFilters || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
               event.preventDefault()
               navigate(-1)
             }}>Previous year questions</Link>
-          ) : 'Previous year questions'}
-        </p>
-        <h1 className="display">{takeTest ? 'Timed test' : showQuestions ? 'Questions' : 'Prelims PYQs'}</h1>
-        {!showBrowse && (
+          </p>
+          <h1 className="display">{takeTest ? 'Timed test' : 'Questions'}</h1>
           <p className="lede">{[
             PAPERS.find((item) => item.id === paper).label,
             ...selectedExams.map((exam) => EXAMS[exam]), ...years, ...subjects, tags?.labels.get(topic), tags?.labels.get(microTopic),
           ].filter(Boolean).join(' · ')}</p>
-        )}
-      </section>
+        </section>
+      ) : (
+        <header className="pyqx__head">
+          <div className="pyqx__titles">
+            <p className="eyebrow"><Link to="/prelims">Prelims</Link> / Previous year questions</p>
+            <h1 className="pyqx__title">Prelims PYQs</h1>
+            <p className="pyqx__sub">{countReady && all.length
+              ? <><strong>{all.length.toLocaleString('en-IN')}</strong> questions{span && <>, {span}</>}. Filter, practise, or take a timed test.</>
+              : 'Filter, practise, or take a timed test.'}</p>
+          </div>
+          <div className="pyqx__papers" role="group" aria-label="Exam paper">
+            {PAPERS.map((p) => (
+              <button key={p.id} type="button" aria-pressed={paper === p.id} onClick={() => setParams({ paper: p.id }, { replace: true })}>
+                <strong>{p.id === 'gs' ? 'GS' : 'CSAT'}</strong><span>{p.number}</span>
+              </button>
+            ))}
+          </div>
+        </header>
+      )}
 
       {showBrowse && (<>
-        <div className="pyq__papers" role="group" aria-label="Exam paper">
-          {PAPERS.map((p) => (
-            <button key={p.id} className="pyq__paper" aria-pressed={paper === p.id} onClick={() => setParams({ paper: p.id }, { replace: true })}>
-              <span>{p.number}</span>
-              <strong>{p.label}</strong>
-            </button>
-          ))}
-        </div>
+        <section className="pyqx" aria-labelledby="pyq-filter-title">
+          <div className="pyqx__main">
+            <div className="pyqx__toolbar">
+              <h2 id="pyq-filter-title" className="pyqx__h">Filter questions</h2>
+              <QuestionSearch value={query} onChange={(value) => updateFilters({ query: value })}
+                found={keyword && countReady ? questionCount > 0 : undefined} />
+            </div>
 
-        <section className="pyq__filters" aria-labelledby="pyq-filter-title">
-          <div className="pyq__filter-head">
-            <h2 id="pyq-filter-title">Filter questions</h2>
-            {hasSelection && <button className="link" onClick={() => setParams({ paper }, { replace: true })}>Clear filters</button>}
+            <div className="pyqx__row">
+              <span className="pyqx__label" id="pyq-exam">Exam</span>
+              <div className="pyqx__chips" role="group" aria-labelledby="pyq-exam">
+                {availableExams(paper).map((exam) => (
+                  <button key={exam} type="button" className="pchip" aria-pressed={selectedExams.includes(exam)} onClick={() => toggleExam(exam)}>
+                    {EXAMS[exam]}
+                  </button>
+                ))}
+              </div>
+            </div>
+
+            {allYears.length > 0 && (
+              <div className="pyqx__row pyqx__row--years">
+                <span className="pyqx__label" id="pyq-years">Year</span>
+                <div className="pyqx__decades" role="group" aria-labelledby="pyq-years">
+                  {decades.map(({ decade, years: list }) => (
+                    <div className="pyqx__decade" key={decade}>
+                      <span className="pyqx__decade-label">{decade}s</span>
+                      <div className="pyqx__years">
+                        {list.map((year) => (
+                          <button key={year} type="button" className="ychip" aria-pressed={years.includes(year)}
+                            aria-label={countReady ? `${year} (${yearCounts.get(year) ?? 0} questions)` : String(year)}
+                            title={countReady ? `${yearCounts.get(year) ?? 0} questions` : undefined}
+                            onClick={() => updateFilters({ years: toggle(years, year) })}>
+                            <span className="ychip__y">{year}</span>
+                            {countReady && <span className="ychip__n">{yearCounts.get(year) ?? 0}</span>}
+                          </button>
+                        ))}
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {allSubjects.length > 0 && (
+              <div className="pyqx__row">
+                <span className="pyqx__label" id="pyq-subjects">Subject</span>
+                <div className="pyqx__chips" role="group" aria-labelledby="pyq-subjects">
+                  {allSubjects.map((subject) => (
+                    <button key={subject} type="button" className="pchip pchip--subject" aria-pressed={subjects.includes(subject)}
+                      aria-label={countReady ? `${subject} (${subjectCounts.get(subject) ?? 0} questions)` : undefined}
+                      onClick={() => updateFilters({ subjects: toggle(subjects, subject), topic: '', microTopic: '' })}>
+                      {SUBJECT_LABELS[subject] ?? subject}
+                      {countReady && <span className="pchip__n">{subjectCounts.get(subject) ?? 0}</span>}
+                    </button>
+                  ))}
+                </div>
+              </div>
+            )}
           </div>
-          <div className="pyq__filter-search">
-            <QuestionSearch value={query} onChange={(value) => updateFilters({ query: value })}
-              found={keyword && countReady ? questionCount > 0 : undefined} />
-          </div>
-          <div className="pyq__filter-options">
-            <FilterGroup label="Exam" values={availableExams(paper)}
-              labels={EXAMS} selected={selectedExams} onToggle={toggleExam} />
-            <FilterGroup label="Year" values={allYears} selected={years} counts={countReady ? yearCounts : undefined} onToggle={(year) => updateFilters({ years: toggle(years, year) })} />
-            <FilterGroup label="Subject" values={allSubjects} selected={subjects} counts={countReady ? subjectCounts : undefined} onToggle={(subject) => {
-              updateFilters({ subjects: toggle(subjects, subject), topic: '', microTopic: '' })
-            }} />
-            <div className="pyq__topic-filters">
-              <label>
-                Subject
-                <select value={subjects.length > 1 ? 'multiple' : subjects[0] ?? ''}
-                  onChange={(event) => updateFilters({ subjects: event.target.value ? [event.target.value] : [], topic: '', microTopic: '' })}>
-                  <option value="">All subjects</option>
-                  {subjects.length > 1 && <option value="multiple" disabled>Multiple subjects selected</option>}
-                  {allSubjects.map((subject) => <option key={subject}>{subject}</option>)}
-                </select>
-              </label>
-              <label>
-                Topic
+
+          <aside className="pyqx__side" aria-label="Topic and actions">
+            <div className="pyqx__selects">
+              <label className="pyqx__select">
+                <span>Topic</span>
                 <select value={topic} disabled={!topicGroups.length}
                   onChange={(event) => updateFilters({ topic: event.target.value, microTopic: '' })}>
                   <option value="">All topics</option>
@@ -384,26 +440,40 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
                   ))}
                 </select>
               </label>
-              <label>
-                Sub-topic
+              <label className="pyqx__select">
+                <span>Sub-topic</span>
                 <select value={microTopic} disabled={!availableMicroTopics.length}
                   onChange={(event) => updateFilters({ microTopic: event.target.value })}>
-                  <option value="">All sub-topics</option>
+                  <option value="">{topic ? 'All sub-topics' : 'Choose a topic first'}</option>
                   {availableMicroTopics.map((item) => <option key={item.id} value={item.id}>
                     {countReady ? `${item.label} (${microTopicCounts.get(item.id) ?? 0})` : item.label}
                   </option>)}
                 </select>
               </label>
             </div>
-          </div>
-          <div className="pyq__filter-action">
-            {hasSelection && countReady && questionCount > 0 ? (
-              <Link className="btn" to={questionUrl(filters)} state={fromFilters}>{viewLabel}</Link>
-            ) : <button className="btn" disabled>{viewLabel}</button>}
-            {hasSelection && testReady && questionCount > 0 ? (
-              <Link className="btn btn--primary" to={testUrl} state={fromFilters}>Take test</Link>
-            ) : <button className="btn btn--primary" disabled>Take test</button>}
-          </div>
+
+            <div className="pyqx__result">
+              <div className="pyqx__count" role="status">
+                {!hasSelection ? (
+                  <><span className="pyqx__count-k">Start here</span><span className="pyqx__count-t">Pick a year, subject or topic, or search by keyword.</span></>
+                ) : !countReady ? (
+                  <><span className="pyqx__count-k">Counting…</span></>
+                ) : (
+                  <><strong className="pyqx__count-n">{questionCount.toLocaleString('en-IN')}</strong>
+                    <span className="pyqx__count-t">{questionCount === 1 ? 'question matches' : 'questions match'}</span></>
+                )}
+              </div>
+              <div className="pyqx__actions">
+                {hasSelection && testReady && questionCount > 0 ? (
+                  <Link className="btn btn--primary" to={testUrl} state={fromFilters}>Take test</Link>
+                ) : <button className="btn btn--primary" disabled>Take test</button>}
+                {hasSelection && countReady && questionCount > 0 ? (
+                  <Link className="btn" to={questionUrl(filters)} state={fromFilters}>View questions</Link>
+                ) : <button className="btn" disabled>View questions</button>}
+              </div>
+              {hasSelection && <button type="button" className="link pyqx__clear" onClick={() => setParams({ paper }, { replace: true })}>Clear all filters</button>}
+            </div>
+          </aside>
         </section>
 
         {all.length > 0 && (
@@ -494,28 +564,6 @@ function QuestionSearch({ value, onChange, found }) {
         {showStatus ? found ? 'Found' : 'Not found' : ''}
       </span>
     </form>
-  )
-}
-
-function FilterGroup({ label, values, labels, selected, counts, onToggle }) {
-  if (!values.length) return null
-
-  return (
-    <fieldset className="pyq__filter-group">
-      <legend>{label}</legend>
-      <div className={`chips ${label === 'Year' ? 'chips--years' : 'chips--subjects'}`}>
-        {values.map((value) => (
-          <button key={value} className={`chip ${label === 'Year' ? 'chip--year' : 'chip--subject'}`}
-            aria-pressed={selected.includes(value)}
-            aria-label={counts ? `${value} (${counts.get(value) ?? 0} questions)` : undefined}
-            onClick={() => onToggle(value)}>
-            {label === 'Subject' && <span className="chip__marker" aria-hidden="true" />}
-            {labels?.[value] ?? value}
-            {counts && <span className="chip__count">{counts.get(value) ?? 0}</span>}
-          </button>
-        ))}
-      </div>
-    </fieldset>
   )
 }
 

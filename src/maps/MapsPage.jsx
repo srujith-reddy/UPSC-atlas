@@ -5,6 +5,7 @@ import { INDIA_LAYERS, VIEWS, WORLD_LAYERS } from './config.js'
 import { addIcons, addThematic, addTopLabels, baseStyle, highlight, interactiveIds, layerIds } from './mapLayers.js'
 import StatePanel from './StatePanel.jsx'
 import Sign from './Sign.jsx'
+import SheetGrip from './SheetGrip.jsx'
 import { matchFeatures, fuzzyName } from '../CommandBar.jsx'
 
 const DATA = '/data/'
@@ -591,6 +592,7 @@ export default function MapsPage() {
           onClick={() => setPanelOpen((open) => !open)}>{panelOpen ? 'Close browser' : 'Search & layers'}</button>
       </div>
       <aside id="atlas-browser" inert={!panelOpen ? '' : undefined} className={`atlas__panel ${panelOpen ? '' : 'is-collapsed'}`}>
+        <SheetGrip label="Search and layers" peek={84} />
         <div className="atlas__head">
           <Link to="/essentials" className="crumb">Essentials / Atlas</Link>
           <div className="seg">
@@ -723,6 +725,7 @@ export default function MapsPage() {
 
       {region === 'india' && selStates.length > 0 && (
         <aside className="state-side">
+          <SheetGrip label="State profile" peek={110} />
           <div className="state-side__bar">
             <div className="state-chips">
               {selStates.map((n) => (
@@ -764,6 +767,7 @@ function InfoCard({ sel, items, onClose, onState, shifted }) {
   const it = items.find((i) => i.id === sel.layer)
   return (
     <div className={`info${shifted ? ' info--shifted' : ''}`}>
+      <SheetGrip label="Place details" peek={104} />
       <button className="info__x" onClick={onClose} aria-label="Close place details">×</button>
       <span className="info__kind" style={{ color: it?.color }}>{it?.label || p.type}</span>
       <h2>{p.name}</h2>
