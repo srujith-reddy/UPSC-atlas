@@ -69,11 +69,11 @@ function ZoomTip() {
   )
 }
 
-export default function TimelineBar({ tracks, links, selected, onSelect, onOpenNotes, mode, onModeChange, view, setView }) {
+export default function TimelineBar({ tracks, links, selected, onSelect, onOpenNotes, mode, onModeChange, view, setView: updateView }) {
   const wrap = useRef(null)
   const body = useRef(null)
-  const chart = useRef(null)
-  const axis = useRef(null)
+  const openingFrame = useRef(0)
+  const [openingOffset, setOpeningOffset] = useState(0)
   const navDock = useDragDock('upscatlas.tlNavPos')
   const [width, setWidth] = useState(1000)
   const [bodyH, setBodyH] = useState(500)
@@ -99,15 +99,34 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
   }, [])
 
   useLayoutEffect(() => {
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
-    const opening = [axis.current, chart.current].map((element) => element.animate(
-      [{ transform: 'scaleX(0.68)' }, { transform: 'scaleX(1)' }],
-      { duration: 2000, easing: 'ease-out' },
-    ))
-    return () => opening.forEach((animation) => animation.cancel())
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      setOpeningOffset(0)
+      return
+    }
+
+    const started = performance.now()
+    setOpeningOffset(0.24)
+    function pan(now) {
+      const remaining = Math.max(0, 1 - (now - started) / 2000)
+      setOpeningOffset(0.24 * remaining ** 2)
+      openingFrame.current = remaining > 0 ? requestAnimationFrame(pan) : 0
+    }
+    openingFrame.current = requestAnimationFrame(pan)
+    return () => cancelAnimationFrame(openingFrame.current)
   }, [mode])
 
-  const [v0, v1] = view
+  const span = view[1] - view[0]
+  const distance = span * openingOffset
+  const offset = view[0] >= span * 0.24 ? -distance : Math.min(distance, 1 - view[1])
+  const [v0, v1] = [view[0] + offset, view[1] + offset]
+  function setView(next) {
+    const panning = openingFrame.current !== 0
+    cancelAnimationFrame(openingFrame.current)
+    openingFrame.current = 0
+    setOpeningOffset(0)
+    updateView(typeof next === 'function' && panning ? next([v0, v1]) : next)
+  }
+
   const x = (u) => ((u - v0) / (v1 - v0)) * width
   const xy = (y) => x(yearToU(y))
 
@@ -254,7 +273,7 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
     el.addEventListener('wheel', h, { passive: false })
     return () => el.removeEventListener('wheel', h)
   }, [width, setView]) // eslint-disable-line react-hooks/exhaustive-deps
-  const onDown = (e) => { if (e.button === 0) drag.current = { x: e.clientX, y: e.clientY, top: body.current.scrollTop, v: view, moved: false } }
+  const onDown = (e) => { if (e.button === 0) drag.current = { x: e.clientX, y: e.clientY, top: body.current.scrollTop, v: [v0, v1], moved: false } }
   const onMove = (e) => {
     const r = body.current.getBoundingClientRect()
     const px = e.clientX - r.left - LABEL_W
@@ -454,7 +473,7 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
         </div>
       </div>
 
-      <svg width={width + LABEL_W} height={AXIS_H} className="tl__axis" ref={axis}>
+      <svg width={width + LABEL_W} height={AXIS_H} className="tl__axis">
         <g transform={`translate(${LABEL_W},0)`}>
           {tk.map((t) => (
             <text key={t} x={xy(t)} y={14} className="tl__tick">{t === 0 ? '0' : fmtYear(t, { short: true }).replace(' BCE', ' BC')}</text>
@@ -464,7 +483,7 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
       </svg>
 
       <div className="tl__body" ref={body} onPointerDown={onDown} onPointerMove={onMove} onPointerUp={onUp} onPointerLeave={onLeave}>
-        <svg width={width + LABEL_W} height={height} className="tl__svg" ref={chart} style={{ '--fs': `${S.fs}px`, '--efs': `${S.efs || S.fs}px` }}>
+        <svg width={width + LABEL_W} height={height} className="tl__svg" style={{ '--fs': `${S.fs}px`, '--efs': `${S.efs || S.fs}px` }}>
           <defs>
             {LINK_TYPES.map((t) => (
               <marker key={t.id} id={`ah-${t.id}`} viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">

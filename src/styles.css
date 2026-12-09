@@ -1142,7 +1142,6 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
 .tl__body { flex: 1; min-height: 0; overflow-y: auto; overflow-x: hidden; cursor: grab; }
 .tl__body:active { cursor: grabbing; }
 .tl__svg { display: block; }
-.tl__axis, .tl__svg { transform-origin: center; }
 .tl__grid { stroke: var(--k61); }
 .tl__lane { fill: var(--k62); }
 .tl__lane.is-odd { fill: var(--k63); }
