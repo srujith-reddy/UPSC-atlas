@@ -405,18 +405,6 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
               </div>
             </div>
 
-            {(currentAffairsCount > 0 || currentAffairs) && (
-              <div className="pyqx__row">
-                <span className="pyqx__label" id="pyq-tags">Tags</span>
-                <div className="pyqx__chips" role="group" aria-labelledby="pyq-tags">
-                  <button type="button" className="pchip" aria-pressed={currentAffairs}
-                    onClick={() => updateFilters({ currentAffairs: !currentAffairs })}>
-                    Current Affairs <span className="pchip__n">{currentAffairsCount}</span>
-                  </button>
-                </div>
-              </div>
-            )}
-
             {allYears.length === 0 && (
               <div className="pyqx__row pyqx__row--years">
                 <span className="pyqx__label">Year</span>
@@ -456,6 +444,12 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
               <div className="pyqx__row">
                 <span className="pyqx__label" id="pyq-subjects">Subject</span>
                 <div className="pyqx__chips" role="group" aria-labelledby="pyq-subjects">
+                  {(currentAffairsCount > 0 || currentAffairs) && (
+                    <button type="button" className="pchip pchip--subject" aria-pressed={currentAffairs}
+                      onClick={() => updateFilters({ currentAffairs: !currentAffairs })}>
+                      Current Affairs <span className="pchip__n">{currentAffairsCount}</span>
+                    </button>
+                  )}
                   {allSubjects.map((subject) => (
                     <button key={subject} type="button" className="pchip pchip--subject" aria-pressed={subjects.includes(subject)}
                       aria-label={countReady ? `${subject} (${subjectCounts.get(subject) ?? 0} questions)` : undefined}
@@ -543,7 +537,7 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
       {takeTest && testReady && !accountLoading && filteredQuestions.length > 0 && (
         <PyqTest key={`${user?.id ?? 'guest'}:${testUrl}`} paper={paper} questions={filteredQuestions} selectionKey={testUrl} browseUrl={pyqUrl(paper, filters)}
           renderQuestion={(question, chosen, choose, finished) => (
-            <QuestionCard key={question.id} q={question} passages={data[paper].passages} chosen={chosen}
+            <QuestionCard showCurrentAffairs={currentAffairs} key={question.id} q={question} passages={data[paper].passages} chosen={chosen}
               onAnswer={choose} big testMode={finished ? 'review' : 'active'} />
           )} />
       )}
@@ -569,14 +563,14 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
           {!hasSelection ? <p className="empty"><Link to={pyqUrl(paper)}>Choose a year, subject, or topic</Link> or search by keyword.</p>
             : list.length === 0 ? <p className="empty">No questions match these filters.</p> : mode === 'list' ? (
             <div className="qlist">
-              {list.slice(0, limit).map((x) => <QuestionCard key={x.id} q={x} passages={data[paper].passages} chosen={progress[x.id]} onAnswer={answer} />)}
+              {list.slice(0, limit).map((x) => <QuestionCard showCurrentAffairs={currentAffairs} key={x.id} q={x} passages={data[paper].passages} chosen={progress[x.id]} onAnswer={answer} />)}
               {list.length > limit && (
                 <button className="btn more" onClick={showMore}>Show more ({list.length - limit} left)</button>
               )}
             </div>
           ) : (
             <div className="practice">
-              <QuestionCard q={list[Math.min(idx, list.length - 1)]} passages={data[paper].passages}
+              <QuestionCard showCurrentAffairs={currentAffairs} q={list[Math.min(idx, list.length - 1)]} passages={data[paper].passages}
                 chosen={progress[list[Math.min(idx, list.length - 1)].id]} onAnswer={answer} big />
               <div className="practice__nav">
                 <button className="btn" disabled={idx === 0} onClick={() => setIdx(-1)}>Previous</button>
@@ -612,7 +606,7 @@ function QuestionSearch({ value, onChange, found }) {
   )
 }
 
-function QuestionCard({ q, passages, chosen, onAnswer, big, testMode }) {
+function QuestionCard({ q, passages, chosen, onAnswer, big, testMode, showCurrentAffairs }) {
   const [reveal, setReveal] = useState(false)
   useEffect(() => setReveal(false), [q.id])
   const done = !!chosen
@@ -625,7 +619,7 @@ function QuestionCard({ q, passages, chosen, onAnswer, big, testMode }) {
         {q.num != null && <span className="qcard__num">Q{q.num}</span>}
         <span className="tag tag--year">{q.yearLabel ?? q.year}</span>
         {q.exam && <span className="tag">{examLabel}</span>}
-        {q.currentAffairs && <span className="tag">Current Affairs</span>}
+        {showCurrentAffairs && q.currentAffairs && <span className="tag">Current Affairs</span>}
         {q.subject && <span className="tag tag--subject">{q.subject}</span>}
         {q.parentTopic && <span className="tag tag--muted">{q.parentTopic}</span>}
         {q.topic && <span className="tag tag--muted">{q.topic}</span>}
