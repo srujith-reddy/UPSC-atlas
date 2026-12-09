@@ -26,6 +26,7 @@ if (typeof window !== 'undefined') {
   if ('requestIdleCallback' in window) window.requestIdleCallback(warm, { timeout: 6000 })
   else setTimeout(warm, 3000)
 }
+const MapGame = lazy(() => import('./maps/MapGame.jsx'))
 const TimelinePage = lazy(() => import('./timeline/TimelinePage.jsx'))
 
 const NAV = [
@@ -83,6 +84,7 @@ export default function App() {
           <Route path="/essentials" element={<Essentials />} />
           <Route path="/essentials/maps" element={<ThemedMaps />} />
           <Route path="/essentials/maps/:region" element={<ThemedMaps />} />
+          <Route path="/essentials/maps/:region/game" element={<Suspense fallback={null}><MapGame /></Suspense>} />
           <Route path="/essentials/timeline" element={<Suspense fallback={null}><TimelinePage /></Suspense>} />
           <Route path="*" element={<Home />} />
         </Routes>

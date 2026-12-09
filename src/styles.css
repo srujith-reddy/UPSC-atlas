@@ -2258,3 +2258,42 @@ a.recall__subject-card:hover { border-color: rgba(52, 211, 153, 0.6); transform:
 [data-theme="light"] :is(.group-switch, .layer input):checked { background: var(--accent); }
 [data-theme="light"] .group-switch.is-mixed { background: #6ee7b7; }
 [data-theme="light"] :is(.group-switch, .layer input):checked::after, [data-theme="light"] .group-switch.is-mixed::after { background: #fff; }
+
+/* Map practice */
+.atlas__game { justify-content: center; }
+@media (max-width: 820px) {
+  .atlas__head .atlas__game { display: none; }
+  .atlas__mobile-tools .atlas__game { height: 36px; padding-inline: 10px; }
+}
+.map-game {
+  flex: 1; min-height: 0; display: grid;
+  grid-template-columns: minmax(260px, 330px) minmax(0, 1fr);
+  background: var(--bg);
+}
+.map-game__canvas { position: relative; min-height: 0; min-width: 0; }
+.map-game__canvas canvas { cursor: crosshair; }
+.map-game__panel {
+  overflow: auto; min-height: 0; display: flex; flex-direction: column; gap: 12px;
+  padding: 20px; border-inline-end: 1px solid var(--line); background: var(--bg-2);
+}
+.map-game__panel h1, .map-game__panel h2, .map-game__panel p { margin: 0; }
+.map-game__panel h1 { font-size: 26px; line-height: 1.1; }
+.map-game__panel h2 { font-size: 17px; }
+.map-game__panel p { color: var(--text-2); }
+.map-game__panel p:empty { display: none; }
+.map-game__panel > .link { align-self: start; }
+.map-game__panel form, .map-game__panel label { display: grid; gap: 6px; }
+.map-game__panel input, .map-game__panel select {
+  width: 100%; min-width: 0; padding: 8px; font: inherit; color: var(--text);
+  border: 1px solid var(--line-2); border-radius: 8px; background: var(--surface);
+}
+.map-game__modes { grid-template-columns: repeat(3, 1fr); }
+.map-game__progress { display: flex; justify-content: space-between; gap: 8px; font-size: 13px; color: var(--text-2); }
+.map-game__progress strong, .map-game__feedback strong { color: var(--accent-2); }
+.map-game__answers, .map-game__feedback { display: grid; gap: 7px; }
+.map-game__answers .btn { height: auto; min-height: 38px; text-align: start; white-space: normal; }
+@media (max-width: 700px) {
+  .map-game { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) minmax(0, 1fr); }
+  .map-game__canvas { grid-row: 1; grid-column: 1; }
+  .map-game__panel { grid-row: 2; grid-column: 1; border-inline-end: 0; border-top: 1px solid var(--line); padding: 12px 16px; }
+}

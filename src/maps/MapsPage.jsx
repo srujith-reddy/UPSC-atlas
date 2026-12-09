@@ -619,6 +619,7 @@ export default function MapsPage() {
           <button aria-pressed={region === 'india'} className={region === 'india' ? 'is-on' : ''} onClick={() => navigate('/essentials/maps/india')}>India</button>
           <button aria-pressed={region === 'world'} className={region === 'world' ? 'is-on' : ''} onClick={() => navigate('/essentials/maps/world')}>World</button>
         </div>
+        <Link className="btn atlas__game" to={`/essentials/maps/${region}/game`}>Game</Link>
         <button className="atlas__browse" aria-expanded={panelOpen} aria-controls="atlas-browser"
           onClick={() => setPanelOpen((open) => !open)}>{panelOpen ? 'Close browser' : 'Search & layers'}</button>
       </div>
@@ -626,6 +627,7 @@ export default function MapsPage() {
         <SheetGrip label="Search and layers" peek={84} />
         <div className="atlas__head">
           <Link to="/essentials" className="crumb">Essentials / Atlas</Link>
+          <Link className="btn atlas__game" to={`/essentials/maps/${region}/game`}>Map game</Link>
           <div className="seg">
             <button className={region === 'india' ? 'is-on' : ''} onClick={() => navigate('/essentials/maps/india')}>India</button>
             <button className={region === 'world' ? 'is-on' : ''} onClick={() => navigate('/essentials/maps/world')}>World</button>
