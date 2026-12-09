@@ -73,6 +73,7 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
   const wrap = useRef(null)
   const body = useRef(null)
   const chart = useRef(null)
+  const axis = useRef(null)
   const navDock = useDragDock('upscatlas.tlNavPos')
   const [width, setWidth] = useState(1000)
   const [bodyH, setBodyH] = useState(500)
@@ -99,11 +100,11 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
 
   useLayoutEffect(() => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
-    const opening = chart.current.animate(
-      [{ transform: 'scaleY(0.68)' }, { transform: 'scaleY(1)' }],
+    const opening = [axis.current, chart.current].map((element) => element.animate(
+      [{ transform: 'scaleX(0.68)' }, { transform: 'scaleX(1)' }],
       { duration: 2000, easing: 'ease-out' },
-    )
-    return () => opening.cancel()
+    ))
+    return () => opening.forEach((animation) => animation.cancel())
   }, [mode])
 
   const [v0, v1] = view
@@ -453,7 +454,7 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
         </div>
       </div>
 
-      <svg width={width + LABEL_W} height={AXIS_H} className="tl__axis">
+      <svg width={width + LABEL_W} height={AXIS_H} className="tl__axis" ref={axis}>
         <g transform={`translate(${LABEL_W},0)`}>
           {tk.map((t) => (
             <text key={t} x={xy(t)} y={14} className="tl__tick">{t === 0 ? '0' : fmtYear(t, { short: true }).replace(' BCE', ' BC')}</text>
