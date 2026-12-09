@@ -491,6 +491,7 @@ function PracticeMap({ region, run, round, onClick, onUnavailable }) {
         minZoom: view.minZoom, maxZoom: 11, dragRotate: false, pitchWithRotate: false, attributionControl: false, renderWorldCopies: region === 'world' })
     } catch { cb.current.onUnavailable(); return }
     mref.current = map
+    if (region === 'india') map.fitBounds(view.bounds, { padding: { top: 44, bottom: 104, left: 24, right: 24 }, duration: 0 })
     map.touchZoomRotate.disableRotation()
     map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'bottom-right')
     const ro = new ResizeObserver(() => map.resize())
@@ -563,11 +564,13 @@ function PracticeMap({ region, run, round, onClick, onUnavailable }) {
       marker.current = new maplibregl.Marker({ element: dot }).setLngLat(target.center).addTo(map)
     }
 
-    // camera: the target with enough surroundings to recognise it; decoys and pin included after answering
+    // India practice keeps the current camera. Picking a report entry is an explicit request to locate it.
+    if (region === 'india' && !reviewItem) return
+
+    // Frame the target, decoys and submitted guess when focusing the map.
     const pad = clearArea(el.current)
     if (!target) {
-      if (region === 'india') map.fitBounds(VIEWS.india.bounds, { padding: clearArea(el.current, 10), duration: 500 })
-      else map.easeTo({ center: [20, 18], zoom: 1.2, duration: 500, padding: clearArea(el.current, 0) })
+      map.easeTo({ center: [20, 18], zoom: 1.2, duration: 500, padding: clearArea(el.current, 0) })
       return
     }
     const boxes = [target.box, ...decoys.map((d) => d.box)]
