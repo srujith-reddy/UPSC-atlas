@@ -90,7 +90,9 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
   const [found, setFound] = useState(null) // { id, k }: a dynasty or king picked in Find, marked for a few seconds
   const shownTracks = useMemo(() => tracks.filter((t) => !t.ext && SHOWN.some((l) => l.id === t.lane)), [tracks])
 
-  useEffect(() => {
+  useLayoutEffect(() => {
+    setWidth(Math.max(320, wrap.current.clientWidth - LABEL_W))
+    setBodyH(body.current.clientHeight)
     const ro = new ResizeObserver(([en]) => setWidth(Math.max(320, en.contentRect.width - LABEL_W)))
     ro.observe(wrap.current)
     const rb = new ResizeObserver(([en]) => setBodyH(en.contentRect.height))
@@ -115,7 +117,8 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
     return () => cancelAnimationFrame(openingFrame.current)
   }, [mode])
 
-  const span = view[1] - view[0]
+  const [layoutStart, layoutEnd] = view
+  const span = layoutEnd - layoutStart
   const distance = span * openingOffset
   const offset = view[0] >= span * 0.24 ? -distance : Math.min(distance, 1 - view[1])
   const [v0, v1] = [view[0] + offset, view[1] + offset]
@@ -127,7 +130,9 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
     updateView(typeof next === 'function' && panning ? next([v0, v1]) : next)
   }
 
-  const x = (u) => ((u - v0) / (v1 - v0)) * width
+  // Pack at the final viewport so the opening pan moves each box as a whole.
+  const panX = -offset / span * width
+  const x = (u) => ((u - layoutStart) / span) * width + panX
   const xy = (y) => x(yearToU(y))
 
   const items = useMemo(() => [...EV_ITEMS, ...links.map((l, i) => {
@@ -147,8 +152,8 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
     let evPacked = []
     let nEv = 0
     if (!full) {
-      const m = (v1 - v0) * 0.01
-      const inView = (u0, u1) => u1 >= v0 - m && u0 <= v1 + m
+      const m = (layoutEnd - layoutStart) * 0.01
+      const inView = (u0, u1) => u1 >= layoutStart - m && u0 <= layoutEnd + m
       evTypes = ROW_TYPES.filter((T) => evOn.has(T.id) && items.some((it) => it.row === T.id && inView(yearToU(it.y), yearToU(it.y))))
       lanesIn = packed.map(({ l, p }) => {
         const vis = p.placed.filter((q) => inView(q.u0, q.u1))
@@ -158,7 +163,7 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
       const pad = 2
       const nIn = lanesIn.filter(({ l }) => l.id !== 'abroad').reduce((s, x) => s + x.rows, 0)
       const nExt = lanesIn.find(({ l }) => l.id === 'abroad')?.rows || 0
-      const evX = (yr) => ((yearToU(yr) - v0) / (v1 - v0)) * width
+      const evX = (yr) => ((yearToU(yr) - layoutStart) / (layoutEnd - layoutStart)) * width
       const want = (it) => Math.min(textW(it.title, 11) + 17, 150)
       const packEv = (maxSub) => evTypes.map((T) => {
         const list = items.filter((it) => it.row === T.id).map((it) => ({ it, px: evX(it.y) }))
@@ -220,7 +225,7 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
     const rowY = {}
     for (const l of lanes) for (const { t, row } of l.placed) rowY[t.id] = l.top + S.pad + row * l.rh
     return { lanes, rowY, height: y + 3, S, evLane }
-  }, [tracks, items, full, bodyH, full ? 0 : v0, full ? 0 : v1, full ? 0 : width, evOn]) // eslint-disable-line react-hooks/exhaustive-deps
+  }, [tracks, items, full, bodyH, full ? 0 : layoutStart, full ? 0 : layoutEnd, full ? 0 : width, evOn]) // eslint-disable-line react-hooks/exhaustive-deps
   const { lanes, rowY, height, S, evLane } = layout
   const overflows = height > bodyH + 2
   const barH = (t) => (t.ext ? S.extBar : S.bar)
@@ -514,7 +519,7 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
                     const w = Math.max(5, Math.min(textW(it.title, S.efs) + S.efs + 6, 150, nx - bx - 2))
                     const lbl = fit(it.title, w - S.efs - 9, S.efs)
                     return (
-                      <g key={it.key} className={`tl__evbox ${itemOn(it) ? 'is-on' : ''} ${it.approx ? 'is-approx' : ''} ${it.link ? 'is-link' : ''}`} style={{ '--c': it.col }} transform={`translate(${bx},${y})`}
+                      <g key={it.key} className={`tl__evbox ${itemOn(it) ? 'is-on' : ''} ${it.approx ? 'is-approx' : ''} ${it.link ? 'is-link' : ''}`} style={{ '--c': it.col }} transform={`translate(${bx + panX},${y})`}
                         onMouseEnter={(e) => showTip(e, { title: `${it.ic} ${it.title}`, sub: `${yearLbl(it.y, it.approx)} · ${it.kindLabel}`, text: it.text })}
                         onMouseLeave={() => setTip(null)}
                         onClick={click(() => openAt(itemSeq(it)))}>
@@ -539,7 +544,7 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
               const dim = selEntry && !on && !t.ext
               const clipId = `tc-${t.id}`
               const bh = barH(t)
-              const vis0 = Math.max(a, 0), vis1 = Math.min(a + w, width)
+              const vis0 = Math.max(a - panX, 0) + panX, vis1 = Math.min(a - panX + w, width) + panX
               const name = t.short || t.name
               // two lines: name on top, kings in a strip below (each named). one line: kings fill the bar, the
               // dynasty name comes first and each king is named after it where there is room
@@ -564,7 +569,7 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
                     if (kb_ < -10 || ka_ > width + 10) return null
                     const kw = Math.max(kb_ - ka_, 1.5)
                     const kOn = on && selected?.part && (t.part ? selected.part === t.part : partAt(BY_ID[t.entry], (ka + kb) / 2) === selected.part)
-                    const sx = Math.max(ka_, 0), ex = Math.min(ka_ + kw, width)
+                    const sx = Math.max(ka_ - panX, 0) + panX, ex = Math.min(ka_ - panX + kw, width) + panX
                     return (
                       <g key={ki} clipPath={`url(#${clipId})`}>
                         <rect x={ka_} y={kTop} width={kw} height={kH} className={`tl__king ${ki % 2 ? 'is-alt' : ''} ${kOn ? 'is-on' : ''} ${found?.id === t.id && found.k === kn ? 'is-found' : ''}`}
