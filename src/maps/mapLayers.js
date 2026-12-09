@@ -1,22 +1,42 @@
 import { DEM, FONT, GLYPHS } from './config.js'
 import { SIGN_PATHS } from './signPaths.js'
+import { getTheme } from '../theme.js'
 
 const DATA = '/data/'
-const OCEAN = '#070b12'
-const LAND = '#121821'
-const LAND_NEIGHBOUR = '#0d1219'
+// Base-map colours for each site theme; read when a map style or layer is built
+const PALETTES = {
+  dark: {
+    ocean: '#070b12', land: '#121821', neighbour: '#0d1219', neighbourBorder: '#252d39',
+    shade: '#000000', shadeHi: '#3b4656', shadeAccent: '#0b0f15', shadeHiWorld: '#414d5e',
+    statesLine: '#3a4658', outline: '#7c8aa0', neighbourLabel: '#4b5563', stateLabel: '#5b6678',
+    countries: ['#141b26', '#17202b', '#121925', '#18212d', '#131b24', '#161e28', '#121822'],
+    countriesLine: '#303b4b', indiaWorld: '#66758b', countryLabel: '#7d8796', countryHalo: '#0d1219',
+    hl: '#ffffff', halo: '#05070a', badge: '#0b0f15', riverLabel: '#93c5fd',
+  },
+  light: {
+    ocean: '#dce8f2', land: '#fbfaf7', neighbour: '#eceae5', neighbourBorder: '#c9c6bf',
+    shade: '#8b8f96', shadeHi: '#ffffff', shadeAccent: '#b9bcc2', shadeHiWorld: '#ffffff',
+    statesLine: '#a3abb7', outline: '#4b5565', neighbourLabel: '#8b93a0', stateLabel: '#6b7280',
+    countries: ['#f6f4ef', '#f1efe9', '#f8f6f1', '#efede6', '#f4f2ec', '#f2f0ea', '#f7f5f0'],
+    countriesLine: '#b8b4ac', indiaWorld: '#4b5565', countryLabel: '#6b7280', countryHalo: '#f6f4ef',
+    hl: '#0f172a', halo: '#ffffff', badge: '#ffffff', riverLabel: '#1d4ed8',
+  },
+}
+let P = PALETTES.dark
+const usePalette = () => { P = PALETTES[getTheme()] }
 
 // Points with no boundary should always be visible; points standing in for a polygon fade out
 // once the polygon is large enough to see.
 const POINT_ONLY = ['in', ['get', 'src'], ['literal', ['approx', 'official-point']]]
 
 export function baseStyle(region) {
+  usePalette()
   const sources = {
     countries: { type: 'geojson', data: DATA + 'world/countries.geojson' },
     countryLabels: { type: 'geojson', data: DATA + 'world/country_labels.geojson' },
     dem: { type: 'raster-dem', tiles: [DEM], tileSize: 256, encoding: 'terrarium', maxzoom: 12 },
   }
-  const layers = [{ id: 'bg', type: 'background', paint: { 'background-color': OCEAN } }]
+  const layers = [{ id: 'bg', type: 'background', paint: { 'background-color': P.ocean } }]
 
   if (region === 'india') {
     sources.states = { type: 'geojson', data: DATA + 'india/states.geojson', promoteId: 'name' }
@@ -24,35 +44,35 @@ export function baseStyle(region) {
     sources.outline = { type: 'geojson', data: DATA + 'india/outline.geojson' }
     layers.push(
       { id: 'neighbours', type: 'fill', source: 'countries', filter: ['!=', ['get', 'code'], 'IND'],
-        paint: { 'fill-color': LAND_NEIGHBOUR } },
+        paint: { 'fill-color': P.neighbour } },
       { id: 'neighbour-borders', type: 'line', source: 'countries', filter: ['!=', ['get', 'code'], 'IND'],
-        paint: { 'line-color': '#252d39', 'line-width': 0.6 } },
-      { id: 'india-land', type: 'fill', source: 'states', paint: { 'fill-color': LAND } },
+        paint: { 'line-color': P.neighbourBorder, 'line-width': 0.6 } },
+      { id: 'india-land', type: 'fill', source: 'states', paint: { 'fill-color': P.land } },
       { id: 'hillshade', type: 'hillshade', source: 'dem',
-        paint: { 'hillshade-shadow-color': '#000000', 'hillshade-highlight-color': '#3b4656',
-          'hillshade-accent-color': '#0b0f15', 'hillshade-exaggeration': 0.45 } },
+        paint: { 'hillshade-shadow-color': P.shade, 'hillshade-highlight-color': P.shadeHi,
+          'hillshade-accent-color': P.shadeAccent, 'hillshade-exaggeration': 0.45 } },
       { id: 'states-line', type: 'line', source: 'states',
-        paint: { 'line-color': '#3a4658', 'line-width': ['interpolate', ['linear'], ['zoom'], 3, 0.5, 8, 1.4],
+        paint: { 'line-color': P.statesLine, 'line-width': ['interpolate', ['linear'], ['zoom'], 3, 0.5, 8, 1.4],
           'line-dasharray': [3, 2] } },
       { id: 'india-outline', type: 'line', source: 'outline',
-        paint: { 'line-color': '#7c8aa0', 'line-width': ['interpolate', ['linear'], ['zoom'], 3, 0.9, 8, 2] } },
+        paint: { 'line-color': P.outline, 'line-width': ['interpolate', ['linear'], ['zoom'], 3, 0.9, 8, 2] } },
       { id: 'neighbour-labels', type: 'symbol', source: 'countryLabels', filter: ['!=', ['get', 'code'], 'IND'],
         layout: { 'text-field': ['get', 'name'], 'text-font': FONT.medium, 'text-size': 11,
           'text-transform': 'uppercase', 'text-letter-spacing': 0.15 },
-        paint: { 'text-color': '#4b5563', 'text-halo-color': OCEAN, 'text-halo-width': 1 } },
+        paint: { 'text-color': P.neighbourLabel, 'text-halo-color': P.ocean, 'text-halo-width': 1 } },
     )
   } else {
     layers.push(
       { id: 'countries-fill', type: 'fill', source: 'countries',
         paint: { 'fill-color': ['match', ['get', 'color'],
-          1, '#141b26', 2, '#17202b', 3, '#121925', 4, '#18212d', 5, '#131b24', 6, '#161e28', 7, '#121822', '#141b26'] } },
+          1, P.countries[0], 2, P.countries[1], 3, P.countries[2], 4, P.countries[3], 5, P.countries[4], 6, P.countries[5], 7, P.countries[6], P.countries[0]] } },
       { id: 'hillshade', type: 'hillshade', source: 'dem',
-        paint: { 'hillshade-shadow-color': '#000000', 'hillshade-highlight-color': '#414d5e',
-          'hillshade-accent-color': '#0b0f15', 'hillshade-exaggeration': 0.43 } },
+        paint: { 'hillshade-shadow-color': P.shade, 'hillshade-highlight-color': P.shadeHiWorld,
+          'hillshade-accent-color': P.shadeAccent, 'hillshade-exaggeration': 0.43 } },
       { id: 'countries-line', type: 'line', source: 'countries',
-        paint: { 'line-color': '#303b4b', 'line-width': ['interpolate', ['linear'], ['zoom'], 1, 0.4, 6, 1.2] } },
+        paint: { 'line-color': P.countriesLine, 'line-width': ['interpolate', ['linear'], ['zoom'], 1, 0.4, 6, 1.2] } },
       { id: 'india-world-outline', type: 'line', source: 'countries', filter: ['==', ['get', 'code'], 'IND'],
-        paint: { 'line-color': '#66758b', 'line-width': ['interpolate', ['linear'], ['zoom'], 1, 0.8, 6, 1.8] } },
+        paint: { 'line-color': P.indiaWorld, 'line-width': ['interpolate', ['linear'], ['zoom'], 1, 0.8, 6, 1.8] } },
     )
   }
   return {
@@ -65,18 +85,19 @@ export function baseStyle(region) {
 
 // Labels for the base map that should sit above every thematic layer
 export function addTopLabels(map, region) {
+  usePalette()
   if (region === 'india') {
     map.addLayer({ id: 'state-labels', type: 'symbol', source: 'stateLabels',
       layout: { 'text-field': ['get', 'name'], 'text-font': FONT.medium,
         'text-size': ['interpolate', ['linear'], ['zoom'], 3.5, 9, 7, 13],
         'text-transform': 'uppercase', 'text-letter-spacing': 0.12, 'text-max-width': 8, 'text-padding': 4 },
-      paint: { 'text-color': '#5b6678', 'text-halo-color': LAND, 'text-halo-width': 1.2 } })
+      paint: { 'text-color': P.stateLabel, 'text-halo-color': P.land, 'text-halo-width': 1.2 } })
   } else {
     map.addLayer({ id: 'country-labels', type: 'symbol', source: 'countryLabels',
       layout: { 'text-field': ['get', 'name'], 'text-font': FONT.medium,
         'text-size': ['interpolate', ['linear'], ['zoom'], 1, 9, 5, 13], 'text-max-width': 7,
         'text-transform': 'uppercase', 'text-letter-spacing': 0.08, 'text-padding': 3 },
-      paint: { 'text-color': '#7d8796', 'text-halo-color': '#0d1219', 'text-halo-width': 1.2 } })
+      paint: { 'text-color': P.countryLabel, 'text-halo-color': P.countryHalo, 'text-halo-width': 1.2 } })
   }
 }
 
@@ -206,6 +227,7 @@ export function interactiveIds(item) {
 }
 
 export function addThematic(map, item, data, beforeId) {
+  usePalette()
   const c = item.color
   const vis = item.on ? 'visible' : 'none'
   const add = (l) => map.addLayer({ ...l, layout: { visibility: vis, ...(l.layout || {}) } }, beforeId)
@@ -220,7 +242,7 @@ export function addThematic(map, item, data, beforeId) {
         'line-width': ['interpolate', ['linear'], ['zoom'], 1, item.waterPoly ? 0.6 : 0.5, 9, 1.6],
         ...(item.dashed || item.waterPoly ? { 'line-dasharray': [2, 1.5] } : {}) } })
     add({ id: `${item.id}-hl`, type: 'line', source: `${item.id}-poly`, filter: noMatch,
-      paint: { 'line-color': '#ffffff', 'line-width': 2.5 } })
+      paint: { 'line-color': P.hl, 'line-width': 2.5 } })
   }
   if (item.line && item.noLineLabel) {
     // strait / channel axes drawn as lines (OSM maps some straits that way)
@@ -244,7 +266,7 @@ export function addThematic(map, item, data, beforeId) {
     add({ id: `${item.id}-line-hit`, type: 'line', source: `${item.id}-src`,
       paint: { 'line-color': '#000', 'line-opacity': 0, 'line-width': 10 } })
     add({ id: `${item.id}-hl`, type: 'line', source: `${item.id}-src`, filter: noMatch,
-      layout: { 'line-cap': 'round' }, paint: { 'line-color': '#ffffff', 'line-width': 3 } })
+      layout: { 'line-cap': 'round' }, paint: { 'line-color': P.hl, 'line-width': 3 } })
     // River names are point labels rotated along the river (built in scripts/build_data.py), because
     // line-placed labels do not render with the locally generated Inter glyphs.
     if (data.labels) map.addSource(`${item.id}-lbls`, { type: 'geojson', data: data.labels })
@@ -255,7 +277,7 @@ export function addThematic(map, item, data, beforeId) {
           'text-rotate': ['get', 'rot'], 'text-rotation-alignment': 'map', 'text-padding': 4,
           'symbol-sort-key': ['-', 0, ['coalesce', ['get', 'lk'], 0]] }  // longer rivers win collisions
         : { 'symbol-placement': 'line', 'text-field': ['get', 'name'], 'text-font': FONT.italic, 'text-size': 11 },
-      paint: { 'text-color': item.refLine || item.dashLine ? lighten(c) : '#93c5fd', 'text-halo-color': OCEAN, 'text-halo-width': 1.3 } })
+      paint: { 'text-color': item.refLine || item.dashLine ? lighten(c) : P.riverLabel, 'text-halo-color': P.ocean, 'text-halo-width': 1.3 } })
     if (item.id === 'w-rivers') {
       riverLabel(`${item.id}-label`, item.minzoom ?? 2.6, ['<=', ['coalesce', ['get', 'scalerank'], 9], 5])
     } else if (item.refLine) {
@@ -272,18 +294,18 @@ export function addThematic(map, item, data, beforeId) {
     const isStart = ['==', ['get', 'role'], 'start']
     add({ id: `${item.id}-end`, type: 'circle', source: `${item.id}-ends`,
       paint: { 'circle-radius': ['interpolate', ['linear'], ['zoom'], 3, 4, 6, 6, 10, 8],
-        'circle-color': ['case', isStart, c, '#0b0f15'], 'circle-stroke-color': ['case', isStart, '#ffffff', c],
+        'circle-color': ['case', isStart, c, P.badge], 'circle-stroke-color': ['case', isStart, P.halo, c],
         'circle-stroke-width': ['interpolate', ['linear'], ['zoom'], 3, 1.5, 8, 2.5] } })
     add({ id: `${item.id}-endlbl`, type: 'symbol', source: `${item.id}-ends`, minzoom: 4.2,
       layout: { 'text-field': ['concat', ['get', 'name'], ['case', isStart, ' (start)', ' (end)']], 'text-font': FONT.medium, 'text-size': 11,
         'text-anchor': 'top', 'text-offset': [0, 0.9], 'text-max-width': 9, 'text-padding': 2 },
-      paint: { 'text-color': lighten(c), 'text-halo-color': '#05070a', 'text-halo-width': 1.3 } })
+      paint: { 'text-color': lighten(c), 'text-halo-color': P.halo, 'text-halo-width': 1.3 } })
   }
   if (item.pts) {
     map.addSource(`${item.id}-pts`, { type: 'geojson', data: data.pts })
     if (isBadge(item)) {
       add({ id: `${item.id}-bg`, type: 'circle', source: `${item.id}-pts`,
-        paint: { 'circle-radius': BADGE_R, 'circle-color': '#0b0f15', 'circle-opacity': 0.94,
+        paint: { 'circle-radius': BADGE_R, 'circle-color': P.badge, 'circle-opacity': 0.94,
           'circle-stroke-color': c, 'circle-stroke-width': ['interpolate', ['linear'], ['zoom'], 3, 1.2, 8, 1.8], 'circle-pitch-alignment': 'map' } })
       add({ id: `${item.id}-pt`, type: 'symbol', source: `${item.id}-pts`,
         layout: { 'icon-image': item.icon, 'icon-size': ['interpolate', ['linear'], ['zoom'], 3, 0.68, 5, 0.85, 8, 1.1, 12, 1.25],
@@ -293,7 +315,7 @@ export function addThematic(map, item, data, beforeId) {
       add({ id: `${item.id}-pt`, type: 'symbol', source: `${item.id}-pts`,
         layout: { 'icon-image': item.icon, 'icon-size': ['interpolate', ['linear'], ['zoom'], 3, 0.55, 8, 0.85],
           'icon-allow-overlap': true },
-        paint: { 'icon-color': c, 'icon-halo-color': '#05070a', 'icon-halo-width': 1.5 } })
+        paint: { 'icon-color': c, 'icon-halo-color': P.halo, 'icon-halo-width': 1.5 } })
     } else {
       const hasPoly = !!item.poly
       // zoom must be the top-level input, so the per-feature test goes inside each stop
@@ -304,7 +326,7 @@ export function addThematic(map, item, data, beforeId) {
       add({ id: `${item.id}-pt`, type: 'circle', source: `${item.id}-pts`,
         paint: {
           'circle-radius': ['interpolate', ['linear'], ['zoom'], 1, always ? 3.5 : 3, 8, always ? 6.5 : 5.5],
-          'circle-color': hasPoly ? ['case', POINT_ONLY, '#0b0f15', c] : c,
+          'circle-color': hasPoly ? ['case', POINT_ONLY, P.badge, c] : c,
           'circle-stroke-color': c,
           'circle-stroke-width': hasPoly ? ['case', POINT_ONLY, 1.8, 0.8] : 0.8,
           'circle-opacity': hasPoly ? fadeOut : 1,
@@ -347,14 +369,15 @@ export function addThematic(map, item, data, beforeId) {
         'text-padding': 2,
         ...(!isRegion && item.poly ? { 'symbol-sort-key': ['-', 0, ['coalesce', ['get', 'area_km2'], 0]] } : {}),
       },
-      paint: { 'text-color': textColor, 'text-halo-color': '#05070a', 'text-halo-width': 1.3,
-        ...(item.sign && isRegion ? { 'icon-color': c, 'icon-halo-color': '#05070a', 'icon-halo-width': 1, 'icon-opacity': 0.9 } : {}) } })
+      paint: { 'text-color': textColor, 'text-halo-color': P.halo, 'text-halo-width': 1.3,
+        ...(item.sign && isRegion ? { 'icon-color': c, 'icon-halo-color': P.halo, 'icon-halo-width': 1, 'icon-opacity': 0.9 } : {}) } })
   }
 }
 
+// label colour for a layer: lighter than the layer on the dark map, darker on the light map
 function lighten(hex) {
   const n = parseInt(hex.slice(1), 16)
-  const mix = (v) => Math.round(v + (255 - v) * 0.35)
+  const mix = P === PALETTES.light ? (v) => Math.round(v * 0.62) : (v) => Math.round(v + (255 - v) * 0.35)
   const r = mix(n >> 16), g = mix((n >> 8) & 255), b = mix(n & 255)
   return `rgb(${r},${g},${b})`
 }

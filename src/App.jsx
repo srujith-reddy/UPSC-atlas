@@ -15,6 +15,7 @@ import { joinLiveVisitors } from './liveVisitors.js'
 import MessageBar from './MessageBar.jsx'
 import SupportPopup from './SupportPopup.jsx'
 import SiteFooter from './SiteFooter.jsx'
+import { useTheme } from './theme.js'
 
 const ActiveRecall = lazy(() => import('./pages/ActiveRecall.jsx'))
 // the map library is large: it loads with the map pages, and is fetched quietly once the first page is idle
@@ -60,6 +61,7 @@ export default function App() {
               {n.label}
             </NavLink>
           ))}
+          <ThemeSwitch />
           <Link to="/account" className="topnav__link topnav__account">{user ? 'My progress' : 'Sign in'}</Link>
         </nav>
       </header>
@@ -79,8 +81,8 @@ export default function App() {
           <Route path="/about" element={<About />} />
           <Route path="/mains" element={<Phase phase="mains" />} />
           <Route path="/essentials" element={<Essentials />} />
-          <Route path="/essentials/maps" element={<Suspense fallback={null}><MapsPage /></Suspense>} />
-          <Route path="/essentials/maps/:region" element={<Suspense fallback={null}><MapsPage /></Suspense>} />
+          <Route path="/essentials/maps" element={<ThemedMaps />} />
+          <Route path="/essentials/maps/:region" element={<ThemedMaps />} />
           <Route path="/essentials/timeline" element={<Suspense fallback={null}><TimelinePage /></Suspense>} />
           <Route path="*" element={<Home />} />
         </Routes>
@@ -89,4 +91,29 @@ export default function App() {
       {!fullBleed && <SiteFooter />}
     </div>
   )
+}
+
+function ThemeSwitch() {
+  const [theme, setTheme] = useTheme()
+  const light = theme === 'light'
+  return (
+    <button type="button" className="theme-switch" onClick={() => setTheme(light ? 'dark' : 'light')}
+      aria-label={light ? 'Switch to dark theme' : 'Switch to light theme'} title={light ? 'Dark theme' : 'Light theme'}>
+      {light ? (
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+          <path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" />
+        </svg>
+      ) : (
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" aria-hidden>
+          <circle cx="12" cy="12" r="4" /><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4" />
+        </svg>
+      )}
+    </button>
+  )
+}
+
+// The map's base colours are baked into its style, so it is rebuilt when the theme changes
+function ThemedMaps() {
+  const [theme] = useTheme()
+  return <Suspense fallback={null}><MapsPage key={theme} /></Suspense>
 }

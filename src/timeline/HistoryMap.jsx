@@ -5,9 +5,18 @@ import { TRACKS } from './data/index.js'
 import { REGIONS } from './data/regions.js'
 import { fmtYear } from './scale.js'
 import { riversFor } from './rivers.js'
+import { useTheme } from '../theme.js'
 
 const EMPTY = { type: 'FeatureCollection', features: [] }
 const KIND_COLOR = { capital: '#fde047', battle: '#f87171', site: '#93c5fd', city: '#e5e7eb', port: '#67e8f9', temple: '#fbbf24' }
+const KIND_COLOR_LIGHT = { capital: '#ca8a04', battle: '#dc2626', site: '#2563eb', city: '#475467', port: '#0891b2', temple: '#d97706' }
+// base-map colours for each site theme
+const MAP_TONES = {
+  dark: { bg: '#070b12', land: '#121821', border: '#1a2330', other: '#94a3b8', otherLine: '#64748b', river: '#3b82d6', riverLabel: '#7fb3ef',
+    halo: '#05070a', own: '#f8fafc', otherLabel: '#94a3b8', place: '#e5e7eb', kind: KIND_COLOR },
+  light: { bg: '#dce8f2', land: '#fbfaf7', border: '#c9c6bf', other: '#64748b', otherLine: '#94a3b8', river: '#2563eb', riverLabel: '#1d4ed8',
+    halo: '#ffffff', own: '#101828', otherLabel: '#667085', place: '#1f2937', kind: KIND_COLOR_LIGHT },
+}
 // one colour per kingdom when a page has several (Indo-Greeks, Shakas, Parthians, Kushanas…)
 const PALETTE = ['#f59e0b', '#22d3ee', '#c084fc', '#f472b6', '#4ade80', '#fb7185', '#60a5fa', '#facc15']
 
@@ -76,6 +85,8 @@ function bbox(features) {
 export default function HistoryMap({ entry, part, map: spec, color, route, routeColor }) {
   const el = useRef(null)
   const mref = useRef(null)
+  const [theme] = useTheme()
+  const T = MAP_TONES[theme]
   const [ready, setReady] = useState(false)
   const [shapes, setShapes] = useState(null)
   const [focus, setFocus] = useState(null)
@@ -101,12 +112,12 @@ export default function HistoryMap({ entry, part, map: spec, color, route, route
           route: { type: 'geojson', data: EMPTY },
         },
         layers: [
-          { id: 'bg', type: 'background', paint: { 'background-color': '#070b12' } },
-          { id: 'land', type: 'fill', source: 'countries', paint: { 'fill-color': '#121821' } },
-          { id: 'borders', type: 'line', source: 'countries', paint: { 'line-color': '#1a2330', 'line-width': 0.5 } },
+          { id: 'bg', type: 'background', paint: { 'background-color': T.bg } },
+          { id: 'land', type: 'fill', source: 'countries', paint: { 'fill-color': T.land } },
+          { id: 'borders', type: 'line', source: 'countries', paint: { 'line-color': T.border, 'line-width': 0.5 } },
           // other kingdoms of the same time
-          { id: 'others-fill', type: 'fill', source: 'others', paint: { 'fill-color': '#94a3b8', 'fill-opacity': 0.07 } },
-          { id: 'others-line', type: 'line', source: 'others', paint: { 'line-color': '#64748b', 'line-width': 0.9, 'line-opacity': 0.8 } },
+          { id: 'others-fill', type: 'fill', source: 'others', paint: { 'fill-color': T.other, 'fill-opacity': 0.07 } },
+          { id: 'others-line', type: 'line', source: 'others', paint: { 'line-color': T.otherLine, 'line-width': 0.9, 'line-opacity': 0.8 } },
           // this page's kingdom(s)
           { id: 'own-fill', type: 'fill', source: 'own', paint: { 'fill-color': ['get', 'c'], 'fill-opacity': ['match', ['get', 'tone'], 'sphere', 0.1, 0.3] } },
           { id: 'own-line', type: 'line', source: 'own', filter: ['!=', ['get', 'tone'], 'sphere'], paint: { 'line-color': ['get', 'c'], 'line-width': 1.8 } },
@@ -115,23 +126,23 @@ export default function HistoryMap({ entry, part, map: spec, color, route, route
           { id: 'extent-line', type: 'line', source: 'extent', paint: { 'line-color': ['get', 'c'], 'line-width': 1.6, 'line-dasharray': [2, 1.5] } },
           // rivers: none until the page says which ones it needs (see rivers.js)
           { id: 'rivers', type: 'line', source: 'rivers', filter: ['in', ['get', 'name'], ['literal', []]],
-            paint: { 'line-color': '#3b82d6', 'line-width': ['interpolate', ['linear'], ['zoom'], 3, 1.1, 7, 2.2], 'line-opacity': 0.95 } },
+            paint: { 'line-color': T.river, 'line-width': ['interpolate', ['linear'], ['zoom'], 3, 1.1, 7, 2.2], 'line-opacity': 0.95 } },
           { id: 'river-labels', type: 'symbol', source: 'rivers', filter: ['in', ['get', 'name'], ['literal', []]],
             layout: { 'symbol-placement': 'line', 'text-field': ['get', 'name'], 'text-font': FONT.medium, 'text-size': 10.5, 'symbol-spacing': 260, 'text-letter-spacing': 0.04 },
-            paint: { 'text-color': '#7fb3ef', 'text-halo-color': '#05070a', 'text-halo-width': 1.4 } },
+            paint: { 'text-color': T.riverLabel, 'text-halo-color': T.halo, 'text-halo-width': 1.4 } },
           { id: 'route', type: 'line', source: 'route', layout: { 'line-cap': 'round', 'line-join': 'round' },
             paint: { 'line-color': ['get', 'c'], 'line-width': 2.6, 'line-dasharray': [1.2, 1.2] } },
           { id: 'region-labels', type: 'symbol', source: 'labels',
             layout: { 'text-field': ['get', 'n'], 'text-font': FONT.medium, 'text-size': ['match', ['get', 'role'], 'own', 12, 10],
               'text-max-width': 9, 'text-padding': 2, 'symbol-sort-key': ['match', ['get', 'role'], 'own', 0, 1], 'text-letter-spacing': 0.02 },
-            paint: { 'text-color': ['get', 'c'], 'text-halo-color': '#05070a', 'text-halo-width': 1.6 } },
+            paint: { 'text-color': ['get', 'c'], 'text-halo-color': T.halo, 'text-halo-width': 1.6 } },
           { id: 'places', type: 'circle', source: 'places',
             paint: { 'circle-radius': ['case', ['==', ['get', 'kind'], 'capital'], 5, 4], 'circle-color': ['get', 'c'],
-              'circle-stroke-color': '#05070a', 'circle-stroke-width': 1.5 } },
+              'circle-stroke-color': T.halo, 'circle-stroke-width': 1.5 } },
           { id: 'place-labels', type: 'symbol', source: 'places',
             layout: { 'text-field': ['get', 'name'], 'text-font': FONT.medium, 'text-size': 11, 'text-anchor': 'top',
               'text-offset': [0, 0.6], 'text-max-width': 8, 'text-padding': 1 },
-            paint: { 'text-color': '#e5e7eb', 'text-halo-color': '#05070a', 'text-halo-width': 1.3 } },
+            paint: { 'text-color': T.place, 'text-halo-color': T.halo, 'text-halo-width': 1.3 } },
         ],
       },
       center: [80, 22], zoom: 3.2, attributionControl: false, dragRotate: false, pitchWithRotate: false,
@@ -144,7 +155,7 @@ export default function HistoryMap({ entry, part, map: spec, color, route, route
     ro.observe(el.current)
     mref.current = m
     return () => { ro.disconnect(); m.remove() }
-  }, [])
+  }, [theme]) // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => {
     const m = mref.current
@@ -164,7 +175,7 @@ export default function HistoryMap({ entry, part, map: spec, color, route, route
       .map((f) => {
         const mine = ownKeys.has(key(f))
         const short = f.properties.n.replace(/\s*\(.*?\)\s*/g, ' ').trim()
-        return { ...f, properties: { n: mine ? f.properties.n : short, role: mine ? 'own' : 'other', c: mine ? '#f8fafc' : '#94a3b8' } }
+        return { ...f, properties: { n: mine ? f.properties.n : short, role: mine ? 'own' : 'other', c: mine ? T.own : T.otherLabel } }
       })
     m.getSource('own').setData({ type: 'FeatureCollection', features: own })
     m.getSource('others').setData({ type: 'FeatureCollection', features: others })
@@ -174,7 +185,7 @@ export default function HistoryMap({ entry, part, map: spec, color, route, route
     m.getSource('extent').setData({ type: 'FeatureCollection', features: ext.map((ring) => ({
       type: 'Feature', properties: { c: color }, geometry: { type: 'Polygon', coordinates: [[...ring, ring[0]]] } })) })
     m.getSource('places').setData({ type: 'FeatureCollection', features: (s.places || []).map(([name, lon, lat, kind = 'city']) => ({
-      type: 'Feature', properties: { name, kind, c: KIND_COLOR[kind] || '#e5e7eb' }, geometry: { type: 'Point', coordinates: [lon, lat] } })) })
+      type: 'Feature', properties: { name, kind, c: T.kind[kind] || T.place }, geometry: { type: 'Point', coordinates: [lon, lat] } })) })
     // only the rivers this page needs
     const rv = ['in', ['get', 'name'], ['literal', rivers]]
     m.setFilter('rivers', rv)
