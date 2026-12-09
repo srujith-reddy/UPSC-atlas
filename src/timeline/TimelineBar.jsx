@@ -576,7 +576,7 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
               const go = target && !target.ext ? target : source
               const endpoints = `${source.name} → ${target.name}`
               return (
-                <g key={i} className={`tl__link tl__link--${l.type} ${rel ? '' : 'is-faint'} ${playing ? 'is-play' : ''}`} style={{ '--c': T.color }}
+                <g key={i} className={`tl__link tl__link--${l.type} ${rel ? '' : 'is-faint'} ${playing ? 'is-play' : ''} ${rel && selEntry ? 'is-focus' : ''}`} style={{ '--c': T.color }}
                   onMouseEnter={(e) => showTip(e, { title: `${T.icon} ${T.label} · ${fmtYear(l.y)}`, sub: `${endpoints} · ${l.label}`, link: true })}
                   onMouseLeave={() => setTip(null)}
                   onClick={click(() => go && !go.ext && onSelect(go.entry, go.part || partAt(BY_ID[go.entry], l.y) || null))}>

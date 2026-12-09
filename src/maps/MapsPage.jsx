@@ -168,32 +168,63 @@ export default function MapsPage() {
     return () => window.removeEventListener('atlas:layers', on)
   }, [items])
 
-  // load data for the region
-  useEffect(() => {
-    let cancelled = false
-    setData({})
+  // load data for the region: the layers shown at the start first, so the map is usable quickly;
+  // the rest (search, counts, the Index) follow in the background, and a layer switched on
+  // before then is fetched straight away
+  const requested = useRef(new Set())
+  const failedRef = useRef(new Set())
+  const loadLayers = useRef(null)
+  loadLayers.current = (list) => {
+    const todo = list.filter((it) => !requested.current.has(it.id))
+    if (!todo.length) return Promise.resolve()
+    todo.forEach((it) => requested.current.add(it.id))
     const jobs = []
-    for (const it of items) {
+    for (const it of todo) {
       for (const k of ['poly', 'pts', 'line', 'label_only', 'labels', 'ends']) {
         if (it[k]) jobs.push(getJSON(it[k]).then((j) => [it.id, k, applyWhere(j, it.where)]).catch((e) => [it.id, k, null, e]))
       }
     }
-    Promise.all(jobs)
-      .then((res) => {
-        if (cancelled) return
-        const d = {}
-        const failed = new Set()
-        for (const [id, k, j, e] of res) {
-          if (e) { failed.add(id); console.warn(e); continue }
-          ;(d[id] ||= {})[k] = j
-        }
-        for (const id of failed) delete d[id]
-        setData(d)
-        setErr(failed.size ? `${failed.size} layer(s) unavailable: ${[...failed].join(', ')}` : null)
-      })
-      .catch((e) => setErr(String(e)))
+    const forItems = items
+    return Promise.all(jobs).then((res) => {
+      if (loadLayers.items !== forItems) return // region changed meanwhile
+      const d = {}
+      const failed = new Set()
+      for (const [id, k, j, e] of res) {
+        if (e) { failed.add(id); console.warn(e); continue }
+        ;(d[id] ||= {})[k] = j
+      }
+      for (const id of failed) { delete d[id]; failedRef.current.add(id) }
+      setData((prev) => ({ ...prev, ...d }))
+      const all = [...failedRef.current]
+      setErr(all.length ? `${all.length} layer(s) unavailable: ${all.join(', ')}` : null)
+    })
+  }
+
+  useEffect(() => {
+    let cancelled = false
+    requested.current = new Set()
+    failedRef.current = new Set()
+    loadLayers.items = items
+    setData({})
+    setErr(null)
+    const defaults = Object.fromEntries(items.map((i) => [i.id, i.on]))
+    const pending = window.__atlasPendingLayers
+    const shown = pending ? applyLayerCmd(items, defaults, pending) : defaults
+    const first = items.filter((it) => shown[it.id] || it.base)
+    loadLayers.current(first).then(() => {
+      if (cancelled) return
+      const later = () => { if (!cancelled) loadLayers.current(items) }
+      if ('requestIdleCallback' in window) window.requestIdleCallback(later, { timeout: 1500 })
+      else setTimeout(later, 300)
+    })
     return () => { cancelled = true }
   }, [items])
+
+  // a layer switched on before the background load reached it
+  useEffect(() => {
+    const want = items.filter((it) => visible[it.id] && !requested.current.has(it.id))
+    if (want.length) loadLayers.current(want)
+  }, [visible, items])
 
   // create map
   useEffect(() => {

@@ -5,7 +5,6 @@ import Phase from './pages/Phase.jsx'
 import Syllabus from './pages/Syllabus.jsx'
 import Essentials from './pages/Essentials.jsx'
 import Pyq from './pages/Pyq.jsx'
-import MapsPage from './maps/MapsPage.jsx'
 import CommandBar from './CommandBar.jsx'
 import Timer from './Timer.jsx'
 import Account from './pages/Account.jsx'
@@ -17,6 +16,14 @@ import MessageBar from './MessageBar.jsx'
 import SupportPopup from './SupportPopup.jsx'
 
 const ActiveRecall = lazy(() => import('./pages/ActiveRecall.jsx'))
+// the map library is large: it loads with the map pages, and is fetched quietly once the first page is idle
+const loadMaps = () => import('./maps/MapsPage.jsx')
+const MapsPage = lazy(loadMaps)
+if (typeof window !== 'undefined') {
+  const warm = () => loadMaps().catch(() => {})
+  if ('requestIdleCallback' in window) window.requestIdleCallback(warm, { timeout: 6000 })
+  else setTimeout(warm, 3000)
+}
 const TimelinePage = lazy(() => import('./timeline/TimelinePage.jsx'))
 
 const NAV = [
@@ -71,8 +78,8 @@ export default function App() {
           <Route path="/about" element={<About />} />
           <Route path="/mains" element={<Phase phase="mains" />} />
           <Route path="/essentials" element={<Essentials />} />
-          <Route path="/essentials/maps" element={<MapsPage />} />
-          <Route path="/essentials/maps/:region" element={<MapsPage />} />
+          <Route path="/essentials/maps" element={<Suspense fallback={null}><MapsPage /></Suspense>} />
+          <Route path="/essentials/maps/:region" element={<Suspense fallback={null}><MapsPage /></Suspense>} />
           <Route path="/essentials/timeline" element={<Suspense fallback={null}><TimelinePage /></Suspense>} />
           <Route path="*" element={<Home />} />
         </Routes>
