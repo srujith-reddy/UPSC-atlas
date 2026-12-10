@@ -41548,6 +41548,91 @@
           "Yadava : Warangal",
           "Pandya : Madurai"
         ]
+      },
+      {
+        "id": "uppsc-pcs-mains-mains-2017-gc-d6ea90abfb1ba863",
+        "year": 2017,
+        "exam": "uppsc-pcs-mains",
+        "microTopicId": "gs/modern-history/british-economic-policy-and-land-revenue",
+        "tag_method": "reviewed",
+        "answer": "a",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 238,
+        "stem": "Which of the following is not correctly matched ?",
+        "options": [
+          "Famine in Western U.P . - 1871-72",
+          "Famine in Orissa, Bengal, Bihar - 1865-66",
+          "Famine in Madras, Mysore, Hyderabad - 1876-78",
+          "Famine in Bengal - 1943"
+        ]
+      },
+      {
+        "id": "uppsc-pcs-mains-mains-2014-gc-e31a71afa1ee7d3d",
+        "year": 2014,
+        "exam": "uppsc-pcs-mains",
+        "microTopicId": "gs/geography/india-s-physiography",
+        "tag_method": "reviewed",
+        "answer": "b",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 425,
+        "stem": "Which one of the following is not correctly matched:",
+        "options": [
+          "Shipki La - Himachal Pradesh",
+          "Lipulekh – Uttar Pradesh",
+          "Nathu La – Sikkim",
+          "Zojila - Kashmir"
+        ]
+      },
+      {
+        "id": "uppsc-pcs-mains-mains-2010-gc-cd5c296e183eec01",
+        "year": 2010,
+        "exam": "uppsc-pcs-mains",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "reviewed",
+        "answer": "c",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 590,
+        "stem": "Which one of the following pairs is not correctly matched?",
+        "options": [
+          "Berber - Morocco",
+          "Inuits - Canada",
+          "Semangs - Indonesia",
+          "Veddas - Sri Lanka"
+        ]
+      },
+      {
+        "id": "uppsc-pcs-mains-mains-2007-gc-d38b45467e112cc3",
+        "year": 2007,
+        "exam": "uppsc-pcs-mains",
+        "microTopicId": "gs/modern-history/freedom-movement-personalities",
+        "tag_method": "reviewed",
+        "answer": "a",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 247,
+        "stem": "Which one of the following pairs is not correctly matched?",
+        "options": [
+          "Jawahar Lal Nehru - Hind Swaraj",
+          "Maulana Abul Kalam Azad - India Wins Freedom",
+          "Subhash Chandra Bose - Indian Struggle",
+          "Lala Lajpat Rai - Unhappy India"
+        ]
+      },
+      {
+        "id": "uppsc-pcs-mains-mains-2004-gc-bbb1857684839e86",
+        "year": 2004,
+        "exam": "uppsc-pcs-mains",
+        "microTopicId": "gs/modern-history/freedom-movement-personalities",
+        "tag_method": "reviewed",
+        "answer": "b",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 245,
+        "stem": "Which one of the following pairs is correctly matched?",
+        "options": [
+          "Abul Kalam Azad - Hind Swaraj",
+          "Annie Besant - New India",
+          "Bal Gangadhar Tilak - Common Weal",
+          "Mahatma Gandhi - India Wins Freedom"
+        ]
       }
     ],
     "csat": []
