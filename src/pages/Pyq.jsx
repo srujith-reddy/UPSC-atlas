@@ -51,6 +51,13 @@ const SUBJECT_LABELS = {
 const PYQ_PATH = '/prelims/pyq'
 const EXAMS = { cse: 'UPSC CSE', cds: 'CDS', capf: 'CAPF (AC)', nda: 'NDA & NA', cisf: 'CISF LDCE', geoscientist: 'Combined Geo-Scientist', cso: 'CSO LDCE', 'uppsc-pcs': 'UPPCS', 'uppsc-pcs-mains': 'UPPCS Mains', 'up-ro-aro': 'UP RO/ARO', 'up-lower-subordinate': 'UP Lower Subordinate', 'appsc-group-1': 'APPSC Group 1' }
 const SUPPLEMENTAL_EXAMS = Object.keys(EXAMS).filter((exam) => exam !== 'cse')
+const UP_EXAMS = new Set(['uppsc-pcs', 'uppsc-pcs-mains', 'up-ro-aro', 'up-lower-subordinate'])
+const QUESTION_SCOPES = {
+  'up-specific': 'UP-specific',
+  'unrelated-to-upsc': 'Unrelated to UPSC',
+}
+const QUESTION_SCOPE_FILTERS = { all: 'All questions', general: 'General questions', ...QUESTION_SCOPES }
+
 const supplementalRequests = new Map()
 
 function loadSupplemental(exam) {
@@ -74,7 +81,7 @@ function parseSource(value, paper) {
   return availableExams(paper).filter((exam) => requested.includes(exam)).join(',') || 'cse'
 }
 
-function pyqParams(paper, { years = [], subjects = [], topic = '', microTopic = '', source = 'cse', query = '', currentAffairs = false } = {}) {
+function pyqParams(paper, { years = [], subjects = [], topic = '', microTopic = '', source = 'cse', query = '', currentAffairs = false, scope = 'all' } = {}) {
   const params = new URLSearchParams({ paper })
   for (const year of years) params.append('year', year)
   for (const subject of subjects) params.append('subject', subject)
@@ -83,6 +90,7 @@ function pyqParams(paper, { years = [], subjects = [], topic = '', microTopic = 
   if (microTopic) params.set('micro', microTopic)
   if (query) params.set('q', query)
   if (currentAffairs) params.set('currentAffairs', '1')
+  if (scope !== 'all') params.set('scope', scope)
   return params
 }
 
@@ -152,8 +160,11 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
     microTopic: params.get('micro') ?? '',
     query: params.get('q') ?? '',
     currentAffairs: paper === 'gs' && params.get('currentAffairs') === '1',
+    scope: paper === 'gs' && Object.hasOwn(QUESTION_SCOPE_FILTERS, params.get('scope')) ? params.get('scope') : 'all',
   }), [paper, params])
   const { years, subjects, topic, microTopic, source, query, currentAffairs } = filters
+  const showScopeFilters = source.split(',').some((exam) => UP_EXAMS.has(exam))
+  const scope = showScopeFilters ? filters.scope : 'all'
   const [data, setData] = useState({})
   const [supplemental, setSupplemental] = useState({})
   const [tags, setTags] = useState(null)
@@ -222,7 +233,7 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
     const selected = source.split(',').flatMap((exam) => (
       exam === 'cse' ? questions : supplemental[exam]?.[paper] ?? NO_QUESTIONS
     ))
-    return selected.map((question) => {
+    return selected.filter((question) => scope === 'all' || (scope === 'general' ? !question.scope : question.scope === scope)).map((question) => {
       const assignment = assignments?.[question.id]
       const subject = tags?.labels.get(assignment?.subjectId) ?? question.subject
       const majorSubject = MAJOR_SUBJECTS[paper].get(subject) ?? (paper === 'gs' ? 'Miscellaneous' : subject)
@@ -236,7 +247,7 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
         topic: tags?.labels.get(assignment?.microTopicId) ?? question.topic,
       }
     })
-  }, [paper, questions, tags, supplemental, source])
+  }, [paper, questions, tags, supplemental, source, scope])
   const { yearCounts, yearLabels } = useMemo(() => {
     const yearCounts = new Map()
     const yearLabels = new Map()
@@ -303,7 +314,7 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
   const updateFilters = (changes) => {
     setParams(pyqParams(paper, { ...filters, ...changes }), { replace: true, state })
   }
-  const questionUrl = (selection) => pyqUrl(paper, { ...selection, source }, '/questions')
+  const questionUrl = (selection) => pyqUrl(paper, { scope, ...selection, source }, '/questions')
   const testUrl = pyqUrl(paper, {
     ...filters, years: [...new Set(years)].sort(), subjects: [...subjects].sort(),
   }, '/test')
@@ -319,7 +330,7 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
 
   const toggleExam = (exam) => {
     const next = toggle(selectedExams, exam)
-    updateFilters({ source: next.length ? parseSource(next.join(','), paper) : 'none', currentAffairs: currentAffairs && next.includes('geoscientist') })
+    updateFilters({ source: next.length ? parseSource(next.join(','), paper) : 'none', currentAffairs: currentAffairs && next.includes('geoscientist'), scope: next.some((item) => UP_EXAMS.has(item)) ? scope : 'all' })
   }
 
   const attempted = list.filter((x) => progress[x.id])
@@ -365,7 +376,7 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
           <h1 className="display">{takeTest ? 'Timed test' : 'Questions'}</h1>
           <p className="lede">{[
             PAPERS.find((item) => item.id === paper).label,
-            ...selectedExams.map((exam) => EXAMS[exam]), ...years, ...subjects, tags?.labels.get(topic), tags?.labels.get(microTopic), currentAffairs && 'Current Affairs',
+            ...selectedExams.map((exam) => EXAMS[exam]), ...years, ...subjects, tags?.labels.get(topic), tags?.labels.get(microTopic), currentAffairs && 'Current Affairs', scope !== 'all' && QUESTION_SCOPE_FILTERS[scope],
           ].filter(Boolean).join(' · ')}</p>
         </section>
       ) : (
@@ -406,6 +417,20 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
                 ))}
               </div>
             </div>
+
+            {showScopeFilters && (
+              <div className="pyqx__row">
+                <span className="pyqx__label" id="pyq-scope">Relevance</span>
+                <div className="pyqx__chips" role="group" aria-labelledby="pyq-scope">
+                  {Object.entries(QUESTION_SCOPE_FILTERS).map(([value, label]) => (
+                    <button key={value} type="button" className="pchip" aria-pressed={scope === value}
+                      onClick={() => updateFilters({ scope: value, topic: '', microTopic: '' })}>
+                      {label}
+                    </button>
+                  ))}
+                </div>
+              </div>
+            )}
 
             {allYears.length === 0 && (
               <div className="pyqx__row pyqx__row--years">
@@ -624,6 +649,7 @@ function QuestionCard({ q, passages, chosen, onAnswer, big, testMode, showCurren
         {q.num != null && <span className="qcard__num">Q{q.num}</span>}
         <span className="tag tag--year">{q.yearLabel ?? q.year}</span>
         {q.exam && <span className="tag">{examLabel}</span>}
+        {QUESTION_SCOPES[q.scope] && <span className="tag">{QUESTION_SCOPES[q.scope]}</span>}
         {q.answerText && <span className="tag tag--muted">Recall</span>}
         {showCurrentAffairs && q.currentAffairs && <span className="tag">Current Affairs</span>}
         {q.subject && <span className="tag tag--subject">{q.subject}</span>}
