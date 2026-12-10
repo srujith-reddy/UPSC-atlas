@@ -11646,6 +11646,564 @@
           "Rajkot"
         ],
         "session": "Mains"
+      },
+      {
+        "id": "up-ro-aro-prelims-2023-gc-0f7e1ac70b145291",
+        "year": 2023,
+        "exam": "up-ro-aro",
+        "microTopicId": "gs/economics/taxes-and-gst",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 907,
+        "stem": "Which of the following statement/s is/are correct?\n1. itc means the credit of Input Tax on the supplies of goods and services or both received by a registered person.\n2. Eligibility of ITC which may be as under-taxable supply, non-taxable supply, zero-rated supply. Select the correct answer using the code given below- Code :",
+        "options": [
+          "Both 1 and 2",
+          "Only 2",
+          "Neither 1 nor 2",
+          "only 1"
+        ],
+        "session": "Prelims"
+      },
+      {
+        "id": "up-ro-aro-mains-2021-gc-f4d5086e18963008",
+        "year": 2021,
+        "exam": "up-ro-aro",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 786,
+        "stem": "Which one of the following is not correctly matched? (Institute) (Location)",
+        "options": [
+          "National Centre of – Ghaziabad Organic Farming",
+          "Indian Institute of – Kanpur Pulses Research",
+          "Indian Institute of – Gorakhpur Vegetable Research",
+          "Indian Institute of – Lucknow Sugarcane Research"
+        ],
+        "session": "Mains"
+      },
+      {
+        "id": "up-ro-aro-mains-2021-gc-609cb764c05cd12d",
+        "year": 2021,
+        "exam": "up-ro-aro",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 787,
+        "stem": "Central Institute of Medicinal and Aromatic Plants is situated at which of the following places?",
+        "options": [
+          "Lucknow",
+          "Varanasi",
+          "Gorakhpur",
+          "None of the above"
+        ],
+        "session": "Mains"
+      },
+      {
+        "id": "up-ro-aro-mains-2021-gc-9e5e480efd2c7e4a",
+        "year": 2021,
+        "exam": "up-ro-aro",
+        "microTopicId": "gs/agriculture/prices-subsidies-and-markets",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 889,
+        "stem": "Which of the following crop is covered for price control under the price stabilization fund of the Government of India?",
+        "options": [
+          "Wheat",
+          "Potato",
+          "Rice",
+          "None of the above"
+        ],
+        "session": "Mains"
+      },
+      {
+        "id": "up-ro-aro-mains-2021-gc-860bda9960460871",
+        "year": 2021,
+        "exam": "up-ro-aro",
+        "microTopicId": "gs/governance/finance-and-insurance-schemes",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 891,
+        "stem": "‘Stand-up-India’ scheme for promoting entrepreneur- ship is related to :",
+        "options": [
+          "Minorities",
+          "OBC",
+          "Handicapped",
+          "Women, SC and ST"
+        ],
+        "session": "Mains"
+      },
+      {
+        "id": "up-ro-aro-mains-2021-gc-2fed656224bf4421",
+        "year": 2021,
+        "exam": "up-ro-aro",
+        "microTopicId": "gs/governance/energy-schemes",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 1026,
+        "stem": "To reduce the interest payment on the Electricity sector, which scheme has been launched by the Government of India?",
+        "options": [
+          "ujala scheme",
+          "Urja Ganga scheme",
+          "UDAY scheme",
+          "Saubhagya scheme"
+        ],
+        "session": "Mains"
+      },
+      {
+        "id": "up-ro-aro-prelims-2021-gc-c5b6d67f1e800069",
+        "year": 2021,
+        "exam": "up-ro-aro",
+        "microTopicId": "gs/agriculture/farming-methods-and-irrigation",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 874,
+        "stem": "A farmer, which has land holding between 1 to 2 hectare is known as :",
+        "options": [
+          "Marginal Farmer",
+          "Big Farmer",
+          "Medium Farmer",
+          "Small Farmer"
+        ],
+        "session": "Prelims"
+      },
+      {
+        "id": "up-ro-aro-prelims-2021-gc-604d5d8d171375be",
+        "year": 2021,
+        "exam": "up-ro-aro",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 877,
+        "stem": "Which of the following pairs is not correctly matched? (Crop) (Country)",
+        "options": [
+          "Rubber : Thailand",
+          "Coffee : Mongolia",
+          "Olive : Spain",
+          "Sugarcane : Brazil"
+        ],
+        "session": "Prelims"
+      },
+      {
+        "id": "up-ro-aro-prelims-2021-gc-681a7e54124eb6ea",
+        "year": 2021,
+        "exam": "up-ro-aro",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 877,
+        "stem": "Match List-I with List-II and select the correct answer using the code given below : List - I List - II (Fruit) (Largest Producer)\nA. Mango 1. Jammu & Kashmir\nB. Litchi 2. Kerala\nC. Coconut 3. Bihar\nD. Apple 4. Uttar Pradesh Code : A B C D",
+        "options": [
+          "4 3 1 2",
+          "1 2 3 4",
+          "4 3 2 1",
+          "1 2 4 3"
+        ],
+        "session": "Prelims"
+      },
+      {
+        "id": "up-ro-aro-prelims-2021-gc-cc4ff162c30518b0",
+        "year": 2021,
+        "exam": "up-ro-aro",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 878,
+        "stem": "Niger crops is a oil seed crop. What is the content of oil in its seeds?",
+        "options": [
+          "7 – 16%",
+          "17 – 26%",
+          "27 – 36%",
+          "37 – 47%"
+        ],
+        "session": "Prelims"
+      },
+      {
+        "id": "up-ro-aro-prelims-2021-gc-c957edb8d24b017a",
+        "year": 2021,
+        "exam": "up-ro-aro",
+        "microTopicId": "gs/agriculture/animal-husbandry-and-fisheries",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 882,
+        "stem": "Which of the following countries is the largest producer of fish in the world?",
+        "options": [
+          "Japan",
+          "China",
+          "Russia",
+          "USA"
+        ],
+        "session": "Prelims"
+      },
+      {
+        "id": "up-ro-aro-prelims-2021-gc-49e303dc48598502",
+        "year": 2021,
+        "exam": "up-ro-aro",
+        "microTopicId": "gs/economics/infrastructure",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 890,
+        "stem": "Where in India, the first rubber based tyre Metro is being built?",
+        "options": [
+          "Ahmednagar",
+          "Surat",
+          "Vadodara",
+          "Nashik"
+        ],
+        "session": "Prelims"
+      },
+      {
+        "id": "up-ro-aro-prelims-2021-gc-d32a63bb13b3dfb9",
+        "year": 2021,
+        "exam": "up-ro-aro",
+        "microTopicId": "gs/economics/industry",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 892,
+        "stem": "In India, businesses with an investment upto Rs. 1 crore and turnover upto Rs. 5 crore are known as :",
+        "options": [
+          "Tiny Enterprise",
+          "Small Enterprise",
+          "Micro Enterprise",
+          "Medium Enterprise"
+        ],
+        "session": "Prelims"
+      },
+      {
+        "id": "up-ro-aro-prelims-2021-gc-8b3391156c447f7c",
+        "year": 2021,
+        "exam": "up-ro-aro",
+        "microTopicId": "gs/economics/industry",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 900,
+        "stem": "Which of the following Iron and Steel Plant is not located on a riverside?",
+        "options": [
+          "Bhilai",
+          "Bokaro",
+          "Jamshedpur",
+          "Bhadravati"
+        ],
+        "session": "Prelims"
+      },
+      {
+        "id": "up-ro-aro-prelims-2021-gc-0eb5b6bfb41883b2",
+        "year": 2021,
+        "exam": "up-ro-aro",
+        "microTopicId": "gs/governance/welfare-schemes",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 960,
+        "stem": "'Shabri Sankalp Abhiyan' is associated with :",
+        "options": [
+          "To help those poor people who are below the poverty line",
+          "Empowerment of Women",
+          "A scheme for self help groups",
+          "National Nutrition Mission"
+        ],
+        "session": "Prelims"
+      },
+      {
+        "id": "up-ro-aro-mains-2017-gc-94d54f051e80fb7a",
+        "year": 2017,
+        "exam": "up-ro-aro",
+        "microTopicId": "gs/economics/economic-concepts",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 872,
+        "stem": "Which one of the following will not have a direct impact on human capital formation?",
+        "options": [
+          "Education",
+          "Medical Care",
+          "Training",
+          "Irrigation"
+        ],
+        "session": "Mains"
+      },
+      {
+        "id": "up-ro-aro-mains-2017-gc-9653d58d5886b7fd",
+        "year": 2017,
+        "exam": "up-ro-aro",
+        "microTopicId": "gs/economics/economic-concepts",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 904,
+        "stem": "In India Tertiary Sector includes :\n1. Trade and Transport\n2. Finance and Real Estate\n3. Forestry and Fishing Choose the correct answer from the codes given below: Code :",
+        "options": [
+          "1 only",
+          "1 and 2 only",
+          "2 and 3 only",
+          "3 only"
+        ],
+        "session": "Mains"
+      },
+      {
+        "id": "up-ro-aro-prelims-2017-gc-bda73e6e9d731e17",
+        "year": 2017,
+        "exam": "up-ro-aro",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 522,
+        "stem": "Which of the following pairs is not correctly matched? (Institute) (Location)",
+        "options": [
+          "Indian Vegetable Research - Varanasi Institute",
+          "Central Institute of - Srinagar Subtropical Horticulture",
+          "Indian Institute of - Lucknow Sugarcane Research",
+          "Indian Institute of - Kanpur Pulse Research"
+        ],
+        "session": "Prelims"
+      },
+      {
+        "id": "up-ro-aro-prelims-2017-gc-2179fe1cb148b63d",
+        "year": 2017,
+        "exam": "up-ro-aro",
+        "microTopicId": "gs/economics/trade-and-balance-of-payments",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 885,
+        "stem": "Which of the following agencies is not engaged in exporting agricultural goods from India?",
+        "options": [
+          "NAFED",
+          "State Trading Corporation",
+          "IFFCO",
+          "MMTC"
+        ],
+        "session": "Prelims"
+      },
+      {
+        "id": "up-ro-aro-prelims-2017-gc-d3273762ca58130f",
+        "year": 2017,
+        "exam": "up-ro-aro",
+        "microTopicId": "gs/science-tech/communication-tech",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 905,
+        "stem": "‘TRAI’ is a regulatory body associated with which of the following sectors?",
+        "options": [
+          "Transport",
+          "Tourism",
+          "Technical Education",
+          "Telecom"
+        ],
+        "session": "Prelims"
+      },
+      {
+        "id": "up-ro-aro-mains-2016-gc-ab6ebccab2fe1218",
+        "year": 2016,
+        "exam": "up-ro-aro",
+        "microTopicId": "gs/agriculture/farming-methods-and-irrigation",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 851,
+        "stem": "What is the importance of crop rotation in the farming?",
+        "options": [
+          "It increases the production",
+          "Soil fertility is conserved",
+          "Soil erosion is reduced",
+          "All the above"
+        ],
+        "session": "Mains"
+      },
+      {
+        "id": "up-ro-aro-mains-2016-gc-960fe80a8f42d646",
+        "year": 2016,
+        "exam": "up-ro-aro",
+        "microTopicId": "gs/economics/economic-concepts",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 862,
+        "stem": "Indian Economy is :",
+        "options": [
+          "Mixed economy",
+          "Socialist economy",
+          "Capitalist economy",
+          "Gandhian socialist economy"
+        ],
+        "session": "Mains"
+      },
+      {
+        "id": "up-ro-aro-mains-2016-gc-422fbd3023083ada",
+        "year": 2016,
+        "exam": "up-ro-aro",
+        "microTopicId": "gs/agriculture/prices-subsidies-and-markets",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 887,
+        "stem": "Which State of India has recently decided to fix a Minimum Support Price (MSP) for fruits and vegetables?",
+        "options": [
+          "Kerala",
+          "Manipur",
+          "Himachal Pradesh",
+          "Telangana"
+        ],
+        "session": "Mains"
+      },
+      {
+        "id": "up-ro-aro-prelims-2016-gc-d19cb8a4128d5cb8",
+        "year": 2016,
+        "exam": "up-ro-aro",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 875,
+        "stem": "The net crop sown area in India is about :",
+        "options": [
+          "12 crore hectares",
+          "16 crore hectares",
+          "14 crore hectares",
+          "17 crore hectares"
+        ],
+        "session": "Prelims"
+      },
+      {
+        "id": "up-ro-aro-prelims-2016-gc-12e51ad5925d8877",
+        "year": 2016,
+        "exam": "up-ro-aro",
+        "microTopicId": "gs/economics/banks-and-banking",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 937,
+        "stem": "Match List-I with List-II and select the correct answer from the codes given below. List - I List - II (Bank) (Type)\nA. Indian Bank 1. Foreign\nB. ICICI Bank 2. Cooperative\nC. CITI Bank 3. Private\nD. Saraswat Bank 4. Public Codes A B C D",
+        "options": [
+          "1 2 3 4",
+          "2 3 1 4",
+          "4 2 3 1",
+          "4 3 1 2"
+        ],
+        "session": "Prelims"
+      },
+      {
+        "id": "up-ro-aro-mains-2014-gc-4c4ea1e742ba33e1",
+        "year": 2014,
+        "exam": "up-ro-aro",
+        "microTopicId": "gs/science-tech/renewable-energy",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 531,
+        "stem": "Which one of the following is not correctly matched? (Heat Source) (States of India)",
+        "options": [
+          "Lasundra - Rajasthan",
+          "Avloli - Maharashtra",
+          "Manikaran - Himachal Pradesh",
+          "Sohna - Haryana"
+        ],
+        "session": "Mains"
+      },
+      {
+        "id": "up-ro-aro-prelims-2014-gc-cd6a037aeec4df04",
+        "year": 2014,
+        "exam": "up-ro-aro",
+        "microTopicId": "gs/environment/air-pollution",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 851,
+        "stem": "The gas which leaked from Union Carbide Factory, Bhopal was–",
+        "options": [
+          "Carbon monoxide",
+          "Methane",
+          "Methyl isocyanate",
+          "Sulpher dioxide"
+        ],
+        "session": "Prelims"
+      },
+      {
+        "id": "up-ro-aro-prelims-2014-gc-88ef236f0cb371c2",
+        "year": 2014,
+        "exam": "up-ro-aro",
+        "microTopicId": "gs/economics/industry",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 891,
+        "stem": "The Logo of 'Make in India' is :",
+        "options": [
+          "Lion",
+          "Elephant",
+          "Tiger",
+          "Kangaroo"
+        ],
+        "session": "Prelims"
+      },
+      {
+        "id": "up-ro-aro-prelims-2014-gc-6d0aa1f760a2653c",
+        "year": 2014,
+        "exam": "up-ro-aro",
+        "microTopicId": "gs/economics/taxes-and-gst",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 921,
+        "stem": "A PAN has initially a five-alphabet series like AFZPK 7190K. Here P stands for :",
+        "options": [
+          "Individual",
+          "Firm",
+          "Hindu undivided Family",
+          "Association of Persons"
+        ],
+        "session": "Prelims"
+      },
+      {
+        "id": "up-ro-aro-prelims-2014-gc-b2c65cf974d2293a",
+        "year": 2014,
+        "exam": "up-ro-aro",
+        "microTopicId": "gs/economics/growth-and-national-income",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 929,
+        "stem": "Which one of the following decade in Indian Planning deserves to be called 'the decade of jobless growth'?",
+        "options": [
+          "1971-1980",
+          "1991-2000",
+          "2001-2010",
+          "2005-2015"
+        ],
+        "session": "Prelims"
+      },
+      {
+        "id": "up-ro-aro-mains-2013-gc-b1cf70bbc0d81d1a",
+        "year": 2013,
+        "exam": "up-ro-aro",
+        "microTopicId": "gs/modern-history/british-economic-policy-and-land-revenue",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 226,
+        "stem": "Which of the following famines of the 19th century in India has been described as ‘Sea of Calamity’?",
+        "options": [
+          "Bihar Famine of 1873",
+          "Rajputana Famine of 1868-69",
+          "Madras Presidency Famine of 1866-67",
+          "Orissa Famine of 1866-67"
+        ],
+        "session": "Mains"
       }
     ],
     "csat": []
