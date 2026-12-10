@@ -228,12 +228,16 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
   useEffect(() => setProgressError(''), [user])
 
   const questions = data[paper]?.questions || NO_QUESTIONS
+  const selectedQuestions = useMemo(() => source.split(',').flatMap((exam) => (
+    exam === 'cse' ? questions : supplemental[exam]?.[paper] ?? NO_QUESTIONS
+  )), [paper, questions, supplemental, source])
+  const scopedQuestions = useMemo(() => {
+    if (scope === 'all') return selectedQuestions
+    return selectedQuestions.filter((question) => (question.scope ?? 'general') === scope)
+  }, [scope, selectedQuestions])
   const all = useMemo(() => {
     const assignments = tags?.assignments[paper]
-    const selected = source.split(',').flatMap((exam) => (
-      exam === 'cse' ? questions : supplemental[exam]?.[paper] ?? NO_QUESTIONS
-    ))
-    return selected.filter((question) => scope === 'all' || (scope === 'general' ? !question.scope : question.scope === scope)).map((question) => {
+    return scopedQuestions.map((question) => {
       const assignment = assignments?.[question.id]
       const subject = tags?.labels.get(assignment?.subjectId) ?? question.subject
       const majorSubject = MAJOR_SUBJECTS[paper].get(subject) ?? (paper === 'gs' ? 'Miscellaneous' : subject)
@@ -247,18 +251,20 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
         topic: tags?.labels.get(assignment?.microTopicId) ?? question.topic,
       }
     })
-  }, [paper, questions, tags, supplemental, source, scope])
+  }, [paper, scopedQuestions, tags])
   const { yearCounts, yearLabels } = useMemo(() => {
     const yearCounts = new Map()
     const yearLabels = new Map()
-    for (const { year, yearLabel = String(year) } of all) {
-      yearCounts.set(year, (yearCounts.get(year) ?? 0) + 1)
+    for (const { year, yearLabel = String(year) } of selectedQuestions) {
       const previousLabel = yearLabels.get(year)
       yearLabels.set(year, !previousLabel || previousLabel === yearLabel ? yearLabel : String(year))
     }
+    for (const { year } of scopedQuestions) {
+      yearCounts.set(year, (yearCounts.get(year) ?? 0) + 1)
+    }
     return { yearCounts, yearLabels }
-  }, [all])
-  const allYears = useMemo(() => [...yearCounts.keys()].sort((a, b) => b - a), [yearCounts])
+  }, [selectedQuestions, scopedQuestions])
+  const allYears = useMemo(() => [...yearLabels.keys()].sort((a, b) => b - a), [yearLabels])
   const allSubjects = useMemo(() => {
     const available = new Set(all.map((x) => x.majorSubject))
     return Object.keys(SUBJECT_GROUPS[paper]).filter((subject) => available.has(subject))

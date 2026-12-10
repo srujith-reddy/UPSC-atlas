@@ -16178,6 +16178,44 @@
         "options": [],
         "answerText": "Accepted choices in the book: 3. Charaka and 4. Jivaka",
         "session": "Prelims"
+      },
+      {
+        "year": 1996,
+        "sourcePage": 359,
+        "num": 5,
+        "microTopicId": "gs/polity/governor-and-state-executive",
+        "answer": "d",
+        "stem": "Consider the following statements about the Governor of a state in India. Which are correct?\n1. The Governor must be a citizen of India by birth.\n2. The Governor must have completed 35 years of age.\n3. The Governor must be eligible to be a member of the Lok Sabha.\n4. A person may be appointed Governor of two or more states.",
+        "options": [
+          "1 and 2",
+          "1, 2 and 3",
+          "1, 2 and 4",
+          "2 and 4"
+        ],
+        "id": "up-lower-subordinate-prelims-1996-gc-359-5",
+        "exam": "up-lower-subordinate",
+        "session": "Prelims",
+        "tag_method": "reviewed",
+        "answer_src": "ghanachakra-key"
+      },
+      {
+        "year": 2006,
+        "sourcePage": 823,
+        "num": 11,
+        "microTopicId": "gs/environment/mangrove-ecology-and-coastal-protection",
+        "answer": "a",
+        "stem": "Assertion (A): Coastal Odisha is the most cyclone-prone area of India.\nReason (R): There is a large amount of mangrove deforestation in the Mahanadi delta area.\nChoose the correct answer.",
+        "options": [
+          "Both A and R are true, and R is the correct explanation of A.",
+          "Both A and R are true, but R is not the correct explanation of A.",
+          "A is false, but R is true.",
+          "A is true, but R is false."
+        ],
+        "id": "up-lower-subordinate-prelims-2006-gc-823-11",
+        "exam": "up-lower-subordinate",
+        "session": "Prelims",
+        "tag_method": "reviewed",
+        "answer_src": "ghanachakra-key"
       }
     ],
     "csat": []
