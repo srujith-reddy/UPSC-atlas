@@ -65,7 +65,7 @@ function loadSupplemental(exam) {
 }
 
 function availableExams(paper) {
-  return paper === 'gs' ? Object.keys(EXAMS) : ['cse', 'capf', 'cisf', 'appsc-group-1']
+  return paper === 'gs' ? Object.keys(EXAMS) : ['cse', 'capf', 'cisf']
 }
 
 function parseSource(value, paper) {
