@@ -11754,6 +11754,276 @@
           "Brazil"
         ],
         "session": "Prelims"
+      },
+      {
+        "id": "up-lower-subordinate-prelims-2015-gc-6955da7ccd965ddc",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "microTopicId": "gs/agriculture/farming-methods-and-irrigation",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 522,
+        "stem": "The National Centre of Organic Farming (NCOF) is situated at",
+        "options": [
+          "Hyderabad",
+          "Chennai",
+          "New Delhi",
+          "Ghaziabad"
+        ],
+        "session": "Prelims"
+      },
+      {
+        "id": "up-lower-subordinate-prelims-2015-gc-72ecd205e93542c9",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 886,
+        "stem": "Indian Institute of vegetable Research is located at –",
+        "options": [
+          "Varanasi",
+          "Lucknow",
+          "Mysore",
+          "Bengaluru"
+        ],
+        "session": "Prelims"
+      },
+      {
+        "id": "up-lower-subordinate-prelims-2015-gc-b9bd1d9bebe82a7e",
+        "year": 2015,
+        "exam": "up-lower-subordinate",
+        "microTopicId": "gs/economics/infrastructure",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 1026,
+        "stem": "In which of the following States, India's first Railway line has been made under public-private partnership model?",
+        "options": [
+          "Rajasthan",
+          "Madhya Pradesh",
+          "Maharashtra",
+          "Gujarat"
+        ],
+        "session": "Prelims"
+      },
+      {
+        "id": "up-lower-subordinate-mains-2013-gc-3747d99142b6ee2d",
+        "year": 2013,
+        "exam": "up-lower-subordinate",
+        "microTopicId": "gs/science-tech/acids-bases-and-salts",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 779,
+        "stem": "Match List-I with List-II and select the correct answer from the code given below the lists :\nList-I List-II\nA. Acetic Acid 1. Butter\nB. Lactic acid 2. Lemon\nC. Butyric acid 3. Vinegar\nD. Citric acid 4. Milk Code : A B C D",
+        "options": [
+          "3 4 2 1",
+          "3 4 1 2",
+          "4 3 1 2",
+          "1 2 3 4"
+        ],
+        "session": "Mains"
+      },
+      {
+        "id": "up-lower-subordinate-prelims-2013-gc-e13798920824632e",
+        "year": 2013,
+        "exam": "up-lower-subordinate",
+        "microTopicId": "gs/modern-history/freedom-movement-personalities",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 252,
+        "stem": "‘Indian War of Independence 1857’ is written by :",
+        "options": [
+          "S.N. Sen",
+          "R.C. Majumdar",
+          "V.D. Savarkar",
+          "S.B. Chaudhuri"
+        ],
+        "session": "Prelims"
+      },
+      {
+        "id": "up-lower-subordinate-prelims-2013-gc-860fd5be4ff0aabd",
+        "year": 2013,
+        "exam": "up-lower-subordinate",
+        "microTopicId": "gs/science-tech/human-physiology",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 784,
+        "stem": "Which one of the following animals have three chambered heart?",
+        "options": [
+          "Monkey",
+          "Crocodile",
+          "Fish",
+          "Frog"
+        ],
+        "session": "Prelims"
+      },
+      {
+        "id": "up-lower-subordinate-prelims-2013-gc-ce42cfc59817ec45",
+        "year": 2013,
+        "exam": "up-lower-subordinate",
+        "microTopicId": "gs/agriculture/farming-methods-and-irrigation",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 1027,
+        "stem": "‘AGMARK’ is related with :",
+        "options": [
+          "Processing",
+          "Quality",
+          "Packaging",
+          "None of the above"
+        ],
+        "session": "Prelims"
+      },
+      {
+        "id": "up-lower-subordinate-prelims-2009-gc-59b1feeb40bb1350",
+        "year": 2009,
+        "exam": "up-lower-subordinate",
+        "microTopicId": "gs/economics/budget-and-fiscal-policy",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 910,
+        "stem": "Which one of the following is not a source of Public revenue?",
+        "options": [
+          "Income Tax",
+          "Public Borrowing",
+          "VAT (Value Added Tax)",
+          "Subsidy"
+        ],
+        "session": "Prelims"
+      },
+      {
+        "id": "up-lower-subordinate-prelims-2008-gc-a6a96807638fdbae",
+        "year": 2008,
+        "exam": "up-lower-subordinate",
+        "microTopicId": "gs/science-tech/human-physiology",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 782,
+        "stem": "The yellow colour of human urine is due to a pigment called –",
+        "options": [
+          "Cytochrome",
+          "Urochrome",
+          "Haemochrome",
+          "Phenolichrome"
+        ],
+        "session": "Prelims"
+      },
+      {
+        "id": "up-lower-subordinate-prelims-2008-gc-20c9129a1cff861a",
+        "year": 2008,
+        "exam": "up-lower-subordinate",
+        "microTopicId": "gs/economics/growth-and-national-income",
+        "tag_method": "source",
+        "answer": "d",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 925,
+        "stem": "The plan period of Eleventh Five Year Plan was :",
+        "options": [
+          "2004 - 09",
+          "2005 - 10",
+          "2006 - 11",
+          "2007 - 12"
+        ],
+        "session": "Prelims"
+      },
+      {
+        "id": "up-lower-subordinate-prelims-2004-gc-5b991c05c27631f8",
+        "year": 2004,
+        "exam": "up-lower-subordinate",
+        "microTopicId": "gs/art-culture/dance",
+        "tag_method": "source",
+        "answer": "b",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 258,
+        "stem": "‘Tera Tali’ is the folk dance of :",
+        "options": [
+          "Kerala",
+          "Rajasthan",
+          "Madhya Pradesh",
+          "Tamil Nadu"
+        ],
+        "session": "Prelims"
+      },
+      {
+        "id": "up-lower-subordinate-prelims-2004-gc-2842afaa9f8933df",
+        "year": 2004,
+        "exam": "up-lower-subordinate",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 520,
+        "stem": "The Indian Institute of Pulses Research is located at –",
+        "options": [
+          "New Delhi",
+          "Varanasi",
+          "Kanpur",
+          "Lucknow"
+        ],
+        "session": "Prelims"
+      },
+      {
+        "id": "up-lower-subordinate-prelims-2003-gc-707e92ab73919ad4",
+        "year": 2003,
+        "exam": "up-lower-subordinate",
+        "microTopicId": "gs/economics/budget-and-fiscal-policy",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 913,
+        "stem": "Which one of the following motions has contextual relationship with the Union Budget :",
+        "options": [
+          "Censure Motion",
+          "Call Attention Motion",
+          "Cut Motion",
+          "Adjournment Motion"
+        ],
+        "session": "Prelims"
+      },
+      {
+        "id": "up-lower-subordinate-prelims-2002-gc-201185923aaa66c7",
+        "year": 2002,
+        "exam": "up-lower-subordinate",
+        "microTopicId": "gs/economics/growth-and-national-income",
+        "tag_method": "source",
+        "answer": "c",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 922,
+        "stem": "Under the Constitution of India, Economic Planning is a subject :",
+        "options": [
+          "In the State List",
+          "In the Union List",
+          "In the Concurrent List",
+          "Not specified in any list"
+        ],
+        "session": "Prelims"
+      },
+      {
+        "id": "up-lower-subordinate-prelims-1998-gc-6fa8a5b1b1848cfa",
+        "year": 1998,
+        "exam": "up-lower-subordinate",
+        "microTopicId": "gs/economics/growth-and-national-income",
+        "tag_method": "source",
+        "answer": "a",
+        "answer_src": "ghanachakra-key",
+        "sourcePage": 930,
+        "stem": "Consider the following statements : Statement (A) : ' Bottom-up Planning' is a goal that is yet to be achieved.\nReason (R) : Village as a unit is very suitable for economic viability. With reference to above which one of the following is the correct answer :",
+        "options": [
+          "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+          "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+          "(A) is true, but (R) is false",
+          "(A) is false, but (R) is true"
+        ],
+        "session": "Prelims"
       }
     ],
     "csat": []
