@@ -2,6 +2,1104 @@
   "papers": {
     "gs": [
       {
+        "id": "appsc-group-1-2024-gs-001",
+        "year": 2024,
+        "number": 1,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/ancient-history/indus-valley-civilisation",
+        "tag_method": "reviewed",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Consider the following statements about the Late Harappan cultures. Which are correct?\nI. These cultures were primarily Chalcolithic and used stone and copper tools.\nII. They do not show metal objects requiring complicated casting.\nIII. Chalcolithic people in the later Harappan phase lived in villages.\nIV. Burnt bricks were not found in the Late Harappan phase at Bhagwanpura in Haryana.",
+        "options": [
+          "I, II and IV",
+          "I, II and III",
+          "II, III and IV",
+          "I, II, III and IV"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-002",
+        "year": 2024,
+        "number": 2,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/ancient-history/vedic-age",
+        "tag_method": "reviewed",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which of the following types of pottery were associated with the Later Vedic people?\nI. Black and Red Ware\nII. Black Slipped Ware\nIII. Painted Grey Ware\nIV. Red Ware\nV. Northern Black Polished Ware",
+        "options": [
+          "II, III and IV only",
+          "II, III and V only",
+          "I, II, III and IV",
+          "I, II, III, IV and V"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-003",
+        "year": 2024,
+        "number": 3,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/ancient-history/jain-teachings",
+        "tag_method": "reviewed",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Identify the incorrect statement about the contributions of Jainism.",
+        "options": [
+          "Early Jainas adopted Prakrit to preach their doctrines.",
+          "Their religious literature was written in Ardhamagadhi.",
+          "Early Jainas discarded Sanskrit.",
+          "They never used Apabhramsha for the earliest important works of Jainism."
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-004",
+        "year": 2024,
+        "number": 4,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/ancient-history/mahajanapadas-and-magadha",
+        "tag_method": "reviewed",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Match the Mahajanapadas with their capitals.\nA. Avanti\nB. Koshala\nC. Vatsa\nD. Anga\nI. Ujjain\nII. Shravasti\nIII. Kaushambi\nIV. Champa",
+        "options": [
+          "A–I, B–II, C–III, D–IV",
+          "A–II, B–I, C–IV, D–III",
+          "A–IV, B–III, C–II, D–I",
+          "A–III, B–IV, C–I, D–II"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-005",
+        "year": 2024,
+        "number": 5,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/ancient-history/mauryas-and-ashoka",
+        "tag_method": "reviewed",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which art and architectural forms belong to the Mauryan period?\nI. Rock-cut elephant at Dhauli, Odisha\nII. Yakshi figure from Didarganj near Patna\nIII. Great Stupa at Sanchi, Madhya Pradesh\nIV. 80-pillared hall at Kumrahar near Patna",
+        "options": [
+          "II, III and IV",
+          "II and III only",
+          "I, II, III and IV",
+          "I, II and III"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-006",
+        "year": 2024,
+        "number": 6,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/ancient-history/satavahanas-and-post-mauryan-kingdoms",
+        "tag_method": "reviewed",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which of the following were introduced by the Shakas and Kushans from Central Asia?\nI. Turban\nII. Trousers\nIII. Heavy long coat\nIV. Helmet\nV. Boots",
+        "options": [
+          "I, II, III and IV",
+          "I, II, III and V",
+          "II, III, IV and V",
+          "I, II, III, IV and V"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-007",
+        "year": 2024,
+        "number": 7,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/ancient-history/satavahanas-and-post-mauryan-kingdoms",
+        "tag_method": "reviewed",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "In Satavahana inscriptions, what do the terms Katakas and Skandhavaras mean?",
+        "options": [
+          "Tax-free villages of Buddhist monks",
+          "Military camps and settlements that served as administrative centres",
+          "Areas of rock-cut architecture",
+          "Areas of large-scale paddy transplantation"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-008",
+        "year": 2024,
+        "number": 8,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/ancient-history/guptas",
+        "tag_method": "reviewed",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which statements are correct?\nI. The Sakas were defeated during the reign of Chandragupta I.\nII. Samudragupta's South Indian conquest did not lead to permanent annexation.",
+        "options": [
+          "I only",
+          "II only",
+          "Both I and II",
+          "Neither I nor II"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-009",
+        "year": 2024,
+        "number": 9,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/ancient-history/sangam-age-and-the-early-south",
+        "tag_method": "reviewed",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "In Sangam literature, who were the Vellalars?",
+        "options": [
+          "Brahmanas who functioned as poets",
+          "Rich peasants who formed the fourth caste",
+          "Agricultural labourers who also worked with animal skins",
+          "Forest tribes who suffered from extreme poverty"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-010",
+        "year": 2024,
+        "number": 10,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/ancient-history/pallavas-and-mahendravarman",
+        "tag_method": "reviewed",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Match the Pallava rulers with the political events.\nA. Sivaskandavarman\nB. Vishnugopa\nC. Narasimhavarman I\nD. Nandivarman II\nI. Samudragupta's invasion\nII. Kanchi came under the Pallavas\nIII. Defeat by Vikramaditya II and capture of Kanchi\nIV. Defeat of Pulakeshin II and destruction of Vatapi",
+        "options": [
+          "A–I, B–II, C–III, D–IV",
+          "A–II, B–I, C–IV, D–III",
+          "A–IV, B–III, C–II, D–I",
+          "A–III, B–IV, C–I, D–II"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-011",
+        "year": 2024,
+        "number": 11,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/medieval-history/rajputs-and-regional-kingdoms",
+        "tag_method": "reviewed",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which pair is incorrectly matched with respect to the Rashtrakutas?",
+        "options": [
+          "Amoghavarsha — the first Kannada book writer",
+          "Dantidurga — founder of the Rashtrakuta kingdom",
+          "Vallabharaja — contemporary of Al-Masudi",
+          "Krishna III — the famous rock-cut temple of Shiva at Ellora"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-012",
+        "year": 2024,
+        "number": 12,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/medieval-history/cholas-and-the-south",
+        "tag_method": "reviewed",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Identify the incorrect statement regarding the Cholas.",
+        "options": [
+          "The Chola Empire was founded by Parantaka I.",
+          "Parantaka I took the title Maduraikondavan.",
+          "Rajaraja I conquered the Maldives.",
+          "Rajendra I built Gangaikonda Cholapuram."
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-013",
+        "year": 2024,
+        "number": 13,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/art-culture/indo-islamic-and-later-architecture",
+        "tag_method": "reviewed",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Who built the Quwwat-ul-Islam mosque in Delhi?",
+        "options": [
+          "Iltutmish",
+          "Qutb-ud-din Aibak",
+          "Alauddin Khalji",
+          "Ghiyasuddin Tughlaq"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-014",
+        "year": 2024,
+        "number": 14,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/medieval-history/medieval-foreign-travellers",
+        "tag_method": "reviewed",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "The Persian traveller Abdur Razzaq visited Vijayanagara during whose reign?",
+        "options": [
+          "Harihara I",
+          "Devaraya I",
+          "Devaraya II",
+          "Krishnadevaraya"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-015",
+        "year": 2024,
+        "number": 15,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/medieval-history/bhakti-and-sufi",
+        "tag_method": "reviewed",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Match the Bhakti saints with the areas of their movements.\nA. Vallabhacharya\nB. Tulsidas\nC. Sri Chaitanya\nD. Tukaram\nI. Uttar Pradesh\nII. Gujarat\nIII. Bengal\nIV. Maharashtra",
+        "options": [
+          "A–I, B–II, C–III, D–IV",
+          "A–II, B–I, C–IV, D–III",
+          "A–II, B–I, C–III, D–IV",
+          "A–III, B–IV, C–I, D–II"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-016",
+        "year": 2024,
+        "number": 16,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/medieval-history/medieval-economy-and-administration",
+        "tag_method": "reviewed",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which statements about Sher Shah's land revenue administration are correct?\nI. Land was classified into three categories on the basis of produce.\nII. Land was measured under a uniform system.\nIII. One-fourth of the produce was collected as tax.",
+        "options": [
+          "I and II",
+          "I and III",
+          "II and III",
+          "I, II and III"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-017",
+        "year": 2024,
+        "number": 17,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/art-culture/indo-islamic-and-later-architecture",
+        "tag_method": "reviewed",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which buildings were constructed during Akbar’s reign?\nI. Tomb of Salim Chishti\nII. Buland Darwaza\nIII. Tomb of Humayun\nIV. Jami Masjid",
+        "options": [
+          "II and III only",
+          "II, III and IV",
+          "I, II and III",
+          "I, II, III and IV"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-018",
+        "year": 2024,
+        "number": 18,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/medieval-history/marathas-and-later-states",
+        "tag_method": "reviewed",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Match the rulers with their positions.\nA. Husain Ali Khan\nB. Murshid Quli Khan\nC. Chin Qilich Khan\nD. Safdar Jung\nI. One of the Saiyid brothers\nII. Ruler of Bengal\nIII. Nizam of Hyderabad\nIV. Nawab of Awadh",
+        "options": [
+          "A–I, B–II, C–III, D–IV",
+          "A–II, B–I, C–IV, D–III",
+          "A–II, B–I, C–III, D–IV",
+          "A–IV, B–III, C–II, D–I"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-019",
+        "year": 2024,
+        "number": 19,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/medieval-history/rajputs-and-regional-kingdoms",
+        "tag_method": "reviewed",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Match the Kakatiya rulers with the events or contributions.\nA. Rudradeva\nB. Ganapatideva\nC. Rudramadevi\nD. Prataparudradeva\nI. Shift of the capital from Anumakonda to Orugallu (Warangal)\nII. Construction of the Thousand Pillar Temple\nIII. Malik Kafur’s expedition\nIV. Marco Polo’s visit to coastal Andhra",
+        "options": [
+          "A–I, B–II, C–III, D–IV",
+          "A–II, B–I, C–IV, D–III",
+          "A–IV, B–III, C–II, D–I",
+          "A–III, B–IV, C–I, D–II"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-020",
+        "year": 2024,
+        "number": 20,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/medieval-history/mughals",
+        "tag_method": "reviewed",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Identify the correct chronology of the Later Mughals.",
+        "options": [
+          "Bahadur Shah → Farrukh Siyar → Jahandar Shah → Muhammad Shah → Shah Alam II",
+          "Bahadur Shah → Jahandar Shah → Muhammad Shah → Farrukh Siyar → Shah Alam II",
+          "Bahadur Shah → Jahandar Shah → Farrukh Siyar → Muhammad Shah → Shah Alam II",
+          "Farrukh Siyar → Jahandar Shah → Muhammad Shah → Shah Alam II → Bahadur Shah"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-021",
+        "year": 2024,
+        "number": 21,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/medieval-history/marathas-and-later-states",
+        "tag_method": "reviewed",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "In Shivaji's administration, who was the Dabir?",
+        "options": [
+          "Officer responsible for intelligence, posts and household affairs",
+          "Officer in charge of justice and charitable grants",
+          "Correspondent to the king",
+          "Master of ceremonies who helped the king in foreign affairs"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-022",
+        "year": 2024,
+        "number": 22,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/modern-history/advent-of-europeans",
+        "tag_method": "reviewed",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Identify the correct chronological order in which the French settlements were established.",
+        "options": [
+          "Surat → Pondicherry → Yanam → Mahe → Karaikal",
+          "Pondicherry → Yanam → Mahe → Karaikal → Surat",
+          "Surat → Pondicherry → Mahe → Karaikal → Yanam",
+          "Pondicherry → Mahe → Karaikal → Surat → Yanam"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-023",
+        "year": 2024,
+        "number": 23,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/modern-history/expansion-of-british-rule",
+        "tag_method": "reviewed",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which states were annexed by the British under the Doctrine of Lapse?\nI. Awadh\nII. Jhansi\nIII. Satara\nIV. Nagpur\nV. Sindh",
+        "options": [
+          "I, II, III and V",
+          "I, III and IV",
+          "II, III and IV",
+          "II, III, IV and V"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-024",
+        "year": 2024,
+        "number": 24,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/art-culture/languages-and-literature",
+        "tag_method": "reviewed",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Identify the incorrectly matched poet and language in the eighteenth century.",
+        "options": [
+          "Tayumanavar — Tamil",
+          "Waris Shah — Punjabi",
+          "Kunchan Nambiar — Malayalam",
+          "Dayaram — Marathi"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-025",
+        "year": 2024,
+        "number": 25,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/modern-history/social-and-religious-reform",
+        "tag_method": "reviewed",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which statements about Ishwar Chandra Vidyasagar are correct?\nI. He made major contributions to the upliftment of women in India.\nII. He organized a powerful movement for the enactment of the Widow Remarriage Act.\nIII. He published Sambad Kaumudi, a Bengali weekly, to propagate his social ideas.",
+        "options": [
+          "I and II",
+          "I and III",
+          "II and III",
+          "I, II and III"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-026",
+        "year": 2024,
+        "number": 26,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/modern-history/education-press-and-administration",
+        "tag_method": "reviewed",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which statement about William Bentinck's reforms is incorrect?",
+        "options": [
+          "Introduction of a new land revenue system in the North-Western Province",
+          "Abolition of sati",
+          "Eradication of female infanticide",
+          "Establishment of universities for the first time"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-027",
+        "year": 2024,
+        "number": 27,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/modern-history/partition-of-bengal-and-swadeshi",
+        "tag_method": "reviewed",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which events took place during the extremist phase?\nI. Swadeshi Movement\nII. Surat Split\nIII. Lucknow Pact\nIV. Home Rule Movement",
+        "options": [
+          "I, II and III",
+          "I and II only",
+          "II, III and IV",
+          "I, II, III and IV"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-028",
+        "year": 2024,
+        "number": 28,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/modern-history/simon-commission-to-civil-disobedience",
+        "tag_method": "reviewed",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which events took place during Lord Irwin’s tenure?\nI. Visit of the Simon Commission to India\nII. Purna Swaraj resolution at the Lahore session\nIII. Launch of the Dandi March",
+        "options": [
+          "I and II",
+          "I and III",
+          "II and III",
+          "I, II and III"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-029",
+        "year": 2024,
+        "number": 29,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/modern-history/revolutionary-movement",
+        "tag_method": "reviewed",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Who among the following founded the Hindustan Republican Association in 1924?\nI. Bhagat Singh\nII. Sachindra Nath Sanyal\nIII. Jogesh Chandra Chatterjee\nIV. Ram Prasad Bismil\nV. Chandra Shekhar Azad",
+        "options": [
+          "I, II and III",
+          "II, III and IV",
+          "II, III, IV and V",
+          "I, II, III and IV"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-030",
+        "year": 2024,
+        "number": 30,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/modern-history/other-parties-and-organisations",
+        "tag_method": "reviewed",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which Praja Mandal leader and region are incorrectly matched?",
+        "options": [
+          "Vijay Singh Pathik — Rajasthan",
+          "Balwant Rai Mehta — Madhya Pradesh",
+          "Sewa Singh Thikriwala — Punjab",
+          "Sarangadhar Das — Odisha"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-031",
+        "year": 2024,
+        "number": 31,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/polity/parliamentary-procedure",
+        "tag_method": "reviewed",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which statements regarding the office of whip are valid?\nI. The office is not mentioned in the Constitution but was incorporated in House rules by the Leaders and Chief Whips of Recognised Parties and Groups in Parliament (Facilities) Act, 1998.\nII. The Minister of State for Parliamentary Affairs serves as Chief Whip of the governing party in the Lok Sabha.\nIII. Both ruling and opposition political parties have their own whips in Parliament.\nIV. The Chief Whip is responsible only to the leader of the appointing party and not to the Leader of the House.",
+        "options": [
+          "I and IV",
+          "Only III",
+          "II and III",
+          "II and IV"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-032",
+        "year": 2024,
+        "number": 32,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/polity/bills",
+        "tag_method": "reviewed",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which statements about public and private bills are valid?\nI. A private bill introduced by an opposition MP and approved by the House must be referred to the law department for consultation.\nII. A public bill is always introduced by a minister or a member of the government party.\nIII. A private bill does not reflect government policy, but does so once approved by the House.\nIV. Both types are governed by the same general procedure and pass through the same stages in the House.",
+        "options": [
+          "II and III",
+          "I, III and IV",
+          "Only I",
+          "Only IV"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-033",
+        "year": 2024,
+        "number": 33,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/polity/centre-state-relations",
+        "tag_method": "reviewed",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which state bills must be reserved for the President’s consideration?\nI. A bill that proposes to give effect to certain Directive Principles.\nII. A bill requiring prior presidential sanction under Article 304 where it was not obtained.\nIII. A bill that attracts Article 288.\nIV. A bill containing a provision on a Concurrent List entry that is repugnant to Union law.",
+        "options": [
+          "I and IV",
+          "I, II and IV",
+          "Only III",
+          "I and III"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-034",
+        "year": 2024,
+        "number": 34,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/polity/comptroller-and-auditor-general",
+        "tag_method": "reviewed",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which statements about the Comptroller and Auditor General (CAG) are valid?\nI. The CAG can be removed by the President under the constitutional procedure, but not in the same manner as a Supreme Court judge.\nII. Some public corporations are audited exclusively by private auditors, with no CAG involvement.\nIII. The CAG can conduct legal, regulatory and propriety audits but not performance audits.\nIV. The Constitution specifies no criteria for appointment as CAG.",
+        "options": [
+          "I and III",
+          "Only IV",
+          "II and III",
+          "II and IV"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-035",
+        "year": 2024,
+        "number": 35,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/economics/goods-and-services-tax",
+        "tag_method": "reviewed",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which statements about the GST Council are valid?\nI. The Council was established as a statutory body and later made a constitutional federal body by amendment.\nII. A defect in a member’s appointment invalidates Council proceedings.\nIII. The Council must refer disputes between more than two states to Parliament’s Public Accounts Committee.\nIV. The Council recommends the turnover threshold below which goods and services may be exempted from GST.",
+        "options": [
+          "II and III",
+          "I and IV",
+          "Only IV",
+          "Only II"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-036",
+        "year": 2024,
+        "number": 36,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/polity/elections-and-political-parties",
+        "tag_method": "reviewed",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which statements about the Election Commission of India are valid?\nI. The Constitution debars retiring Election Commissioners from further government appointments.\nII. In Anoop Baranwal (2023), the Supreme Court directed the government to treat Regional Commissioners on par with Election Commissioners other than the Chief Election Commissioner for removal from office.\nIII. The Commission has functioned as a multi-member body since its inception.\nIV. The Election Commission supervises, directs and controls elections to the office of Vice President.",
+        "options": [
+          "II and III",
+          "Only IV",
+          "Only II",
+          "I, II and IV"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-049",
+        "year": 2024,
+        "number": 49,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/polity/fundamental-duties",
+        "tag_method": "reviewed",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which statements about Fundamental Duties are correct?\nI. Fundamental Duties apply only to citizens, except Article 51A(i), which also applies to foreigners resident in India.\nII. The Verma Committee recommended implementing the duties regardless of existing legal provisions.\nIII. In Kesavananda Bharati, the Court held that Fundamental Duties may be used to interpret otherwise ambiguous laws.\nIV. The Swaran Singh Committee recommended considering penalties for non-compliance with the duties.",
+        "options": [
+          "III and IV",
+          "I and II",
+          "Only IV",
+          "II and IV"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-050",
+        "year": 2024,
+        "number": 50,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/polity/dpsp",
+        "tag_method": "reviewed",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "What is the correct chronological order in which these changes to the Directive Principles were incorporated by amendment?\nI. Addition of a second aspect to Article 38\nII. Change in the subject matter of Article 45\nIII. Addition of Article 43B\nIV. Addition of Article 48A",
+        "options": [
+          "I, III, IV, II",
+          "IV, I, II, III",
+          "IV, II, I, III",
+          "I, IV, II, III"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-052",
+        "year": 2024,
+        "number": 52,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/polity/amendments",
+        "tag_method": "reviewed",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which statements about the procedure for constitutional amendment are correct?\nI. A private member may introduce a constitutional amendment bill only with the President’s prior permission.\nII. Article 368 itself provides for amendments by simple majority, special majority, and ratification by half the states by simple majority.\nIII. Where ratification by half the states is required, not all state legislatures need take action.\nIV. State legislatures may request an amendment of Article 368 through the same type of resolution used for creating or abolishing a legislative council.",
+        "options": [
+          "II and IV",
+          "I, III and IV",
+          "I and III",
+          "Only III"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-053",
+        "year": 2024,
+        "number": 53,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/polity/amendments",
+        "tag_method": "reviewed",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which statements about the basic structure of the Constitution are correct?\nI. The doctrine was incorporated into the Constitution by an Act of Parliament.\nII. Parliament can amend any part of the Constitution under Article 368 without affecting its basic structure.\nIII. Parliament’s limited amending power is itself an element of the basic structure.\nIV. In Kumar Padma Prasad, the Supreme Court declared that the mandate to build a welfare state was an element of the basic structure.",
+        "options": [
+          "I, II and III",
+          "II, III and IV",
+          "II and III",
+          "II and IV"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-054",
+        "year": 2024,
+        "number": 54,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/polity/parliamentary-procedure",
+        "tag_method": "reviewed",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which statement about parliamentary privileges is correct?",
+        "options": [
+          "Privileges are enjoyed collectively by each House and never by members individually.",
+          "Only members can be punished for contempt by reprimand and admonition.",
+          "Breach of privilege has wider implications than contempt of the House.",
+          "Members are protected from arrest during a session in civil cases, but this privilege does not extend to criminal cases or preventive detention."
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-055",
+        "year": 2024,
+        "number": 55,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/polity/houses-of-parliament",
+        "tag_method": "reviewed",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "In which matters does the Rajya Sabha have equal status with the Lok Sabha?\nI. Introduction and passage of Money Bills\nII. Consideration of the CAG’s report\nIII. Initiating the removal of the Vice President\nIV. Approval of proclamations of all three types of emergency",
+        "options": [
+          "I, III and IV",
+          "II and IV",
+          "All four",
+          "Only II"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-056",
+        "year": 2024,
+        "number": 56,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/polity/panchayati-raj",
+        "tag_method": "reviewed",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which sources of revenue qualify for being given to Panchayats?\nI. Tax proceeds assigned to states by the Centre, redistributed on the recommendation of the Central Finance Commission.\nII. Loans from the state government.\nIII. Funds devolved under Article 243-I even without recommendations of the State Finance Commission.\nIV. Internal revenue generation exclusively for Panchayats in Fifth Schedule areas.",
+        "options": [
+          "I, II and III",
+          "II and IV",
+          "Only II",
+          "None"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-057",
+        "year": 2024,
+        "number": 57,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/polity/panchayati-raj",
+        "tag_method": "reviewed",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Consider the assertion and reason about Panchayats.\nAssertion (A): Village Panchayats are better placed to raise their own resources than Panchayats at the intermediate and district levels.\nReason (R): Gram Panchayats have their own tax domain, whereas the other tiers depend on tolls, fees and non-tax revenue for generating internal resources.",
+        "options": [
+          "Both A and R are true, and R explains A.",
+          "Both A and R are true, but R does not explain A.",
+          "A is true, but R is false.",
+          "A is false, but R is true."
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-059",
+        "year": 2024,
+        "number": 59,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/polity/statutory-and-other-bodies",
+        "tag_method": "reviewed",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which statements about the Law Commission of India are incorrect?\nI. It is a non-constitutional quasi-judicial body.\nII. One of its functions is to communicate opinions on legal administration to the President.\nIII. Its reports are not submitted to Parliament.\nIV. It has no suo motu power to undertake research.",
+        "options": [
+          "II and III",
+          "Only III",
+          "All four",
+          "I, II and IV"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-060",
+        "year": 2024,
+        "number": 60,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/polity/making-of-the-constitution-and-preamble",
+        "tag_method": "reviewed",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which statements about the Preamble are valid?\nI. “Democratic” is a mix of British Fabian socialism and American populism.\nII. “Republic” means that India’s elected head is the Prime Minister.\nIII. “Liberty” in the Preamble is neither absolute nor qualified.\nIV. “Fraternity” originally denoted only the dignity of the individual.",
+        "options": [
+          "Only I",
+          "II and III",
+          "Only IV",
+          "None"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-062",
+        "year": 2024,
+        "number": 62,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/economics/upi-and-digital-payments",
+        "tag_method": "reviewed",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Which statements regarding digital payments in India are valid?\nI. Promotion of digital payments was transferred from the Ministry of Electronics and Information Technology to the Department of Financial Services.\nII. e-RUPI is institution-based and is neither person-specific nor purpose-specific.\nIII. Hello UPI was built by a consortium of private sponsored startups recognized by NPCI.\nIV. UPI LITE X addresses challenges in remote areas by enabling offline UPI payments.",
+        "options": [
+          "I, III and IV",
+          "III and IV",
+          "Only III",
+          "I and IV"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-064",
+        "year": 2024,
+        "number": 64,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/governance/energy-schemes",
+        "tag_method": "reviewed",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which of these Interim Union Budget FY25 proposals concern India’s green energy sector?\nI. Viability Gap Funding for solar energy projects.\nII. Coal gasification and liquefaction capacity of 100 MT by 2030.\nIII. Optional CBG blending in CNG for transport and PNG for domestic use.\nIV. Financial assistance to procure biomass aggregation machinery.\nV. A payment security system to expand biomanufacturing.",
+        "options": [
+          "I, II, III and V",
+          "II and IV",
+          "I, III and V",
+          "IV and V"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-077",
+        "year": 2024,
+        "number": 77,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/economics/rbi-and-monetary-policy",
+        "tag_method": "reviewed",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which statements about India’s banking mechanism are valid?\nI. Increasing the Cash Reserve Ratio increases credit creation.\nII. The CRR applies only to new deposits, while the Incremental CRR specifically targets new borrower lending.\nIII. Tenor premium is a component of the Marginal Cost of Funds based Lending Rate (MCLR).\nIV. The Marginal Standing Facility is a long-term policy rate and is generally below the Bank Rate.",
+        "options": [
+          "I and IV",
+          "Only III",
+          "Only IV",
+          "I, III and IV"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-078",
+        "year": 2024,
+        "number": 78,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/economics/poverty-and-employment",
+        "tag_method": "reviewed",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which statements about India’s fight against poverty are valid?\nI. Unlike the global Multidimensional Poverty Index, NITI Aayog’s national MPI does not use the Alkire–Foster methodology.\nII. Urban poverty declined more than rural poverty.\nIII. The Pradhan Mantri Garib Kalyan Package includes foodgrain entitlements.\nIV. The MPI is computed by adding the incidence and intensity of multidimensional poverty.",
+        "options": [
+          "I and IV",
+          "Only III",
+          "I and III",
+          "None"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-079",
+        "year": 2024,
+        "number": 79,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/economics/infrastructure",
+        "tag_method": "reviewed",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Which statements about the Urban Infrastructure Development Fund (UIDF) are valid?\nI. The fund is established through reserved bonds taken from the G-Sec market.\nII. Only private agencies may use the fund to create infrastructure in Tier 2 and Tier 3 cities.\nIII. Eligible activities are connected to the missions and programmes of the Ministry of Housing and Urban Affairs.\nIV. Municipal cooperative banks collectively manage the fund.",
+        "options": [
+          "Only III",
+          "I, II and IV",
+          "II, III and IV",
+          "II and III"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-080",
+        "year": 2024,
+        "number": 80,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/governance/finance-and-insurance-schemes",
+        "tag_method": "reviewed",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Which statements about India’s startup ecosystem are valid?\nI. MANAGE will not preside over selection of applications under the Startup Agri-Business Incubation Programme.\nII. The MAARG portal is intended exclusively for AI startups.\nIII. The Startup India Seed Fund Scheme helps fund proof-of-concept trials.\nIV. The Fund of Funds for Startups contributes to SEBI-registered Alternative Investment Funds.",
+        "options": [
+          "I and II",
+          "II, III and IV",
+          "III and IV",
+          "Only I"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-081",
+        "year": 2024,
+        "number": 81,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/economics/growth-and-national-income",
+        "tag_method": "reviewed",
+        "answer": "a",
+        "answer_src": "archive",
+        "stem": "Consider the assertion and reason about national accounts.\nAssertion (A): National product measures goods and services arising out of economic activity, whereas national income is the sum of incomes arising out of economic activity. These two are synonymous.\nReason (R): Production uses capital, labour and raw materials, and automatically generates income.",
+        "options": [
+          "Both A and R are true, and R explains A.",
+          "Both A and R are true, but R does not explain A.",
+          "A is true, but R is false.",
+          "A is false, but R is true."
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-106",
+        "year": 2024,
+        "number": 106,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/geography/rivers-and-drainage",
+        "tag_method": "reviewed",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Within India, the Ganga basin has the largest catchment area. What is the correct decreasing order of the following basins after the Ganga?",
+        "options": [
+          "Indus → Brahmaputra → Godavari → Krishna",
+          "Brahmaputra → Indus → Godavari → Krishna",
+          "Indus → Godavari → Krishna → Brahmaputra",
+          "Brahmaputra → Indus → Krishna → Godavari"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-107",
+        "year": 2024,
+        "number": 107,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/agriculture/soils",
+        "tag_method": "reviewed",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "Where are peaty soils found?",
+        "options": [
+          "Areas of low rainfall and low leaching activity",
+          "Areas of high temperature and high rainfall with intense leaching",
+          "Areas of heavy rainfall, high humidity and good vegetation",
+          "Areas of semi-arid climate with salinity"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-108",
+        "year": 2024,
+        "number": 108,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/environment/forests-and-vegetation",
+        "tag_method": "reviewed",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "What are sholas in India?",
+        "options": [
+          "Tropical forests in the Bastar region",
+          "Tropical evergreen forests of the Andaman and Nicobar Islands",
+          "Moist deciduous forests in the northeastern states",
+          "Temperate forests in the Anaimalai and Palani hills"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-110",
+        "year": 2024,
+        "number": 110,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/environment/protected-areas",
+        "tag_method": "reviewed",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Match the wildlife sanctuaries with the species.\nA. Coringa\nB. Gundla Brahmeswaram\nC. Rollapadu\nD. Sri Lankamalleswara\nI. Great Indian bustard\nII. Jerdon’s courser\nIII. Saltwater crocodile\nIV. Tiger",
+        "options": [
+          "A–I, B–II, C–III, D–IV",
+          "A–II, B–I, C–IV, D–III",
+          "A–III, B–I, C–IV, D–II",
+          "A–III, B–IV, C–I, D–II"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-111",
+        "year": 2024,
+        "number": 111,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/geography/economic-and-human-geography",
+        "tag_method": "reviewed",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Match the communities with their regions.\nA. Pygmies\nB. Masai\nC. Semangs\nD. Punan\nI. East Africa\nII. Congo basin\nIII. Borneo\nIV. Malaysia",
+        "options": [
+          "A–I, B–II, C–III, D–IV",
+          "A–II, B–I, C–IV, D–III",
+          "A–III, B–I, C–IV, D–II",
+          "A–III, B–IV, C–I, D–II"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-112",
+        "year": 2024,
+        "number": 112,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/art-culture/languages-and-literature",
+        "tag_method": "reviewed",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Identify the incorrect statement on India's linguistic diversity.",
+        "options": [
+          "In the 1961 census, 1,652 languages were listed as mother tongues in India.",
+          "Kachchhi and Sindhi are Indo-European languages.",
+          "Austric languages are spoken by tribal groups in Jharkhand.",
+          "Dardi is a Sino-Tibetan language."
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-113",
+        "year": 2024,
+        "number": 113,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/agriculture/farming-methods-and-irrigation",
+        "tag_method": "reviewed",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Match the types of slash-and-burn agriculture with their regions.\nA. Ladang\nB. Milpa\nC. Roca\nD. Masole\nI. Central America\nII. Indonesia\nIII. Central Africa\nIV. Brazil",
+        "options": [
+          "A–I, B–II, C–III, D–IV",
+          "A–II, B–I, C–IV, D–III",
+          "A–III, B–I, C–IV, D–II",
+          "A–III, B–IV, C–I, D–II"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-114",
+        "year": 2024,
+        "number": 114,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/economics/industry",
+        "tag_method": "reviewed",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which iron and steel regions are correctly matched?\nI. Atlantic coast region — United States\nII. Ural region — Russia\nIII. Ruhr region — Eastern Europe\nIV. Northeastern and central parts — United Kingdom",
+        "options": [
+          "I, II and III",
+          "I, II and IV",
+          "I, III and IV",
+          "I, II, III and IV"
+        ]
+      },
+      {
         "id": "appsc-group-1-2024-gs-115",
         "year": 2024,
         "number": 115,
@@ -24,7 +1122,7 @@
         "year": 2024,
         "number": 116,
         "exam": "appsc-group-1",
-        "paperUrl": "https://kpiasacademy.com/wp-content/uploads/2026/02/Group-I-Paper-I-2024.pdf",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
         "microTopicId": "gs/geography/groundwater-and-aquifers",
         "tag_method": "reviewed",
         "answer": "c",
@@ -34,7 +1132,61 @@
           "I, II and III",
           "I, II and IV",
           "I, III and IV",
-          "II, III and IV"
+          "I, II, III and IV"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-117",
+        "year": 2024,
+        "number": 117,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/agriculture/crops",
+        "tag_method": "reviewed",
+        "answer": "d",
+        "answer_src": "archive",
+        "stem": "Identify the incorrect statement about wheat crop cultivation in India.",
+        "options": [
+          "It is the second most important cereal crop.",
+          "It is a rabi crop that requires a cool growing season.",
+          "It is chiefly grown in the Ganga–Satluj plains.",
+          "The black soil region of the Deccan is not suitable for wheat cultivation."
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-118",
+        "year": 2024,
+        "number": 118,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/geography/minerals-and-energy-resources",
+        "tag_method": "reviewed",
+        "answer": "b",
+        "answer_src": "archive",
+        "stem": "Which oil fields are in Assam?\nI. Digboi\nII. Moran\nIII. Kalol\nIV. Naharkatiya",
+        "options": [
+          "I, II and III",
+          "I, II and IV",
+          "I, III and IV",
+          "I, II, III and IV"
+        ]
+      },
+      {
+        "id": "appsc-group-1-2024-gs-119",
+        "year": 2024,
+        "number": 119,
+        "exam": "appsc-group-1",
+        "paperUrl": "https://www.ekamiasacademy.com/wp-content/uploads/2026/09/Group-I-Paper-I-2024-2_compressed.pdf",
+        "microTopicId": "gs/economics/industry",
+        "tag_method": "reviewed",
+        "answer": "c",
+        "answer_src": "archive",
+        "stem": "In India, where are most jute mills located?",
+        "options": [
+          "Damodar basin",
+          "Subarnarekha basin",
+          "Hugli basin",
+          "Brahmaputra basin"
         ]
       },
       {
