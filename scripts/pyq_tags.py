@@ -29,7 +29,7 @@ def build_tags():
     assignments = {}
     exams = (
         "cds", "capf", "nda", "cisf", "geoscientist", "cso", "uppsc-pcs",
-        "uppsc-pcs-mains", "up-ro-aro", "up-lower-subordinate",
+        "uppsc-pcs-mains", "up-ro-aro", "up-lower-subordinate", "appsc-group-1",
     )
     supplemental = [read_json(PUBLIC / f"{exam}.json")["papers"] for exam in exams]
     archive = read_json(PUBLIC / "cse-1995-2010.json")["questions"]
