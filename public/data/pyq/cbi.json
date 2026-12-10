@@ -1,0 +1,891 @@
+{
+  "papers": {
+    "gs": [
+      {
+        "id": "cbi-gs-2023-002",
+        "year": 2023,
+        "num": 2,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/ancient-history/prehistoric-cultures-and-sites",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Consider the following archaeological sites:\n1. Burzahom\n2. Sarai Khola\n3. Kurnool\n4. Attirampakkam\nWhich one of the following represents the locations of the above sites starting from north to south?",
+        "options": [
+          "2-1-4-3",
+          "1-2-3-4",
+          "1-3-2-4",
+          "2-3-4-1"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-003",
+        "year": 2023,
+        "num": 3,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/modern-history/simon-commission-to-civil-disobedience",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Consider the following statements about 'Dandi March':\n1. The march was widely covered by the European and American press.\n2. It was the first nationalist activity in which women participated in large numbers.\nWhich of the statements given above is/are correct?",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-004",
+        "year": 2023,
+        "num": 4,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/ancient-history/ashokan-edicts",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "Who among the following Hellenic Kings is not mentioned in the records of King Ashoka?",
+        "options": [
+          "Antiochus of Syria",
+          "Ptolemy II of Egypt",
+          "Antigonus of Macedonia",
+          "Alexander of Bactria"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-005",
+        "year": 2023,
+        "num": 5,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/ancient-history/satavahanas-and-post-mauryan-kingdoms",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "Who among the following Kings is said to have destroyed a confederacy of Tamil States in circa 155 BCE?",
+        "options": [
+          "Bindusara",
+          "Karikala",
+          "Gautamiputra Satakarni",
+          "Kharavela"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-006",
+        "year": 2023,
+        "num": 6,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/governance/rural-and-farm-schemes",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "Which one of the following was launched as a campaign on March 22, 2021 with the theme \"Catch the Rain - where it falls, when it falls\" by the Ministry of Jal Shakti?",
+        "options": [
+          "Jal Shakti Abhiyan",
+          "Sahi Fasal Campaign",
+          "Water Talk",
+          "Pradhan Mantri Krishi Sinchayee Yojana"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-007",
+        "year": 2023,
+        "num": 7,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/international-relations/india-s-bilateral-relations",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "In the context of the Indus Water Treaty, 1960, water of which one of the following rivers was not allocated to India for its exclusive use?",
+        "options": [
+          "Ravi",
+          "Chenab",
+          "Sutlej",
+          "Beas"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-008",
+        "year": 2023,
+        "num": 8,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/international-relations/economic-groupings-and-treaties",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "Which one of the following countries is not a founding member of the New Development Bank (NDB)?",
+        "options": [
+          "India",
+          "China",
+          "Russia",
+          "Bangladesh"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-009",
+        "year": 2023,
+        "num": 9,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/international-relations/international-lenders",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Which one of the following international organizations considers its core responsibility as providing financial help to member countries which are experiencing balance of payments problems?",
+        "options": [
+          "IFC",
+          "IDA",
+          "IMF",
+          "IBRD"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-011",
+        "year": 2023,
+        "num": 11,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/international-relations/neighbourhood-and-regional-groupings",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "The Headquarters of the Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation (BIMSTEC) is located in",
+        "options": [
+          "Colombo",
+          "Bangkok",
+          "New Delhi",
+          "Dhaka"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-013",
+        "year": 2023,
+        "num": 13,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/modern-history/social-and-religious-reform",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Which of the following statements about the Arya Samaj is/are correct?\n1. It did not support idol worship.\n2. It was against hereditary transmission of caste.\n3. It actively worked for the passage of the Hindu Widows' Remarriage Act, 1856.\nSelect the correct answer using the code given below.",
+        "options": [
+          "2 only",
+          "1 and 2 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-014",
+        "year": 2023,
+        "num": 14,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/environment/forests-and-vegetation",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "Which of the following statements about the Chipko Movement is/are correct?\n1. It was opposed to the commercial felling of trees in hill areas.\n2. It was a non-violent movement.\n3. It supported construction of dams in hilly regions.\nSelect the correct answer using the code given below.",
+        "options": [
+          "1 and 2 only",
+          "1, 2 and 3",
+          "2 and 3 only",
+          "1 only"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-015",
+        "year": 2023,
+        "num": 15,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/modern-history/social-and-religious-reform",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Vaikom Movement was associated with which one of the following issues?",
+        "options": [
+          "Land rights of the peasants of Kerala",
+          "Temple entry struggle in Kerala",
+          "Rights of fishing community in Karnataka",
+          "Genetically modified crop cultivation in Tamil Nadu"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-016",
+        "year": 2023,
+        "num": 16,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/modern-history/social-and-religious-reform",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "Which one among the following was initiated by Jyotiba Phule?",
+        "options": [
+          "Satyashodhak Samaj",
+          "Jat-Pat Todak Mandal",
+          "Justice Party",
+          "Harijan Sevak Sangh"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-017",
+        "year": 2023,
+        "num": 17,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/geography/earthquakes-and-faults",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Consider the following statements with respect to earthquakes:\n1. The point where energy is released is called hypocentre.\n2. The point on the surface nearest to the focus is called epicentre.\nWhich of the statements given above is/are correct?",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-019",
+        "year": 2023,
+        "num": 19,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/geography/atmosphere",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "Which one of the following is not a factor that causes variations in insolation?",
+        "options": [
+          "Rotation of the Earth on its axis",
+          "Angle of inclination of the Sun's rays",
+          "Length of the day",
+          "Vegetation cover on the Earth's surface"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-020",
+        "year": 2023,
+        "num": 20,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/geography/plate-tectonics-and-earth-interior",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "Subduction zone with reference to plate tectonics is associated with which of the following plate boundaries?\n1. Convergent boundaries\n2. Divergent boundaries\nSelect the correct answer using the code given below.",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-021",
+        "year": 2023,
+        "num": 21,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/geography/rocks-and-geomorphology",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "What is the correct chronological sequence of the following periods in the Earth's geological time scale?\n1. Cambrian\n2. Carboniferous\n3. Cretaceous\n4. Devonian\nSelect the correct answer using the code given below.",
+        "options": [
+          "1-4-2-3",
+          "1-2-4-3",
+          "1-2-3-4",
+          "2-1-3-4"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-022",
+        "year": 2023,
+        "num": 22,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/medieval-history/cholas-and-the-south",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Who among the following Chola Kings conquered and annexed the Maldives?",
+        "options": [
+          "Parantaka",
+          "Rajaraja",
+          "Rajendra",
+          "Gandaraditya"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-023",
+        "year": 2023,
+        "num": 23,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/art-culture/temple-architecture",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "Who among the following constructed the Kailasanatha Temple at Kanchipuram?",
+        "options": [
+          "Simhavishnu",
+          "Umadevi",
+          "Nandivarman",
+          "Narasimhavarman II Rajasimha"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-024",
+        "year": 2023,
+        "num": 24,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/medieval-history/medieval-foreign-travellers",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Who among the following is the author of the famous travel book Rihla?",
+        "options": [
+          "Al-Biruni",
+          "Ibn Battuta",
+          "Seydi Ali Reis",
+          "Mahmud Wali Balkhi"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-025",
+        "year": 2023,
+        "num": 25,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/medieval-history/bhakti-and-sufi",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "Who among the following Bhakti poetesses belonged to Kashmir Valley?",
+        "options": [
+          "Rupa Bhawani",
+          "Akka Mahadevi",
+          "Janabai",
+          "Bahinabai"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-026",
+        "year": 2023,
+        "num": 26,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/medieval-history/bhakti-and-sufi",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "Which one of the following statements about Mahapurush Srimanta Sankardeva is not correct?",
+        "options": [
+          "He was the leading proponent of Vaishnavism in Assam.",
+          "His teachings are known as 'Bhagavati Dharma'.",
+          "One of his major compositions is Bhakti-Ratnakara.",
+          "He rejected the traditional Bhakti form of Satsang, the Naam-Kirtan."
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-027",
+        "year": 2023,
+        "num": 27,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/ancient-history/ashokan-edicts",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Which of the following statements about Aramaic language is/are correct?\n1. Aramaic is a language related to Hebrew and Arabic.\n2. Aramaic language has been used in Ashokan inscriptions.\nSelect the correct answer using the code given below.",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-028",
+        "year": 2023,
+        "num": 28,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/economics/capital-markets",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Which of the following statements about the National Stock Exchange (NSE) of India is/are correct?\n1. It was set up in 1990.\n2. It was recognized as a stock exchange by SEBI in 1993 and it commenced its operations in 1994.\nSelect the correct answer using the code given below.",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-029",
+        "year": 2023,
+        "num": 29,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/economics/economic-concepts",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Insurance penetration is measured as",
+        "options": [
+          "the ratio of insurance premium to population",
+          "the percentage of insurance premium to GDP",
+          "the percentage of insurance premium to per capita income",
+          "the ratio of insurance premium to market capitalization"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-030",
+        "year": 2023,
+        "num": 30,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/economics/budget-and-fiscal-policy",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "According to the Budget Estimates of 2023-24, which one among the following sectors received the highest allocation of funds?",
+        "options": [
+          "Railways",
+          "Rural Development",
+          "Education",
+          "Defence"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-031",
+        "year": 2023,
+        "num": 31,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/economics/fiscal-deficit-and-public-borrowing",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Which of the following statements about revenue and primary deficit is/are correct?\n1. Revenue deficit refers to the excess of revenue expenditure over revenue receipts.\n2. Primary deficit is measured as fiscal deficit less interest payments.\nSelect the correct answer using the code given below.",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-032",
+        "year": 2023,
+        "num": 32,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/modern-history/tribal-and-peasant-movements",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Which of the following pairs of tribal movements and their leaders are correctly matched?\n1. Rampa Rebellion : Alluri Sitarama Raju\n2. Naga Movement : Haipou Jadonang\n3. Heraka Movement : Rani Gaidinliu\n4. Santhal Rebellion : Sidhu Murmu and Kanhu Murmu\nSelect the correct answer using the code given below.",
+        "options": [
+          "1, 2 and 3 only",
+          "2, 3 and 4 only",
+          "1, 2, 3 and 4",
+          "1 and 4 only"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-033",
+        "year": 2023,
+        "num": 33,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/modern-history/social-and-religious-reform",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "Who wrote the feminist text Stree-Purush Tulana?",
+        "options": [
+          "Pandita Ramabai",
+          "Rukhmabai",
+          "Rokeya Sakhawat Hossain",
+          "Tarabai Shinde"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-034",
+        "year": 2023,
+        "num": 34,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/medieval-history/bhakti-and-sufi",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "Which of the following statements about the Virasaiva Movement is/are correct?\n1. Virasaiva followers are also known as Lingayats.\n2. The Movement is closely associated with Basaveshwara.\n3. The Movement became institutionalized over a period of time.\nSelect the correct answer using the code given below.",
+        "options": [
+          "1, 2 and 3",
+          "2 and 3 only",
+          "1 and 2 only",
+          "3 only"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-035",
+        "year": 2023,
+        "num": 35,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/polity/panchayati-raj",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "The provision for one-third representation for women in the local self-government has been introduced in the Constitution of India through",
+        "options": [
+          "42nd Amendment Act",
+          "63rd Amendment Act",
+          "73rd Amendment Act",
+          "75th Amendment Act"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-036",
+        "year": 2023,
+        "num": 36,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/polity/statutory-and-other-bodies",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Which one among the following is not a function of the National Commission for Women in India?",
+        "options": [
+          "To investigate and to examine matters related to safeguards provided for women under the Constitution of India and laws",
+          "To fund litigation involving issues affecting a large body of women",
+          "To provide gainful employment to women especially from the weaker sections of the society",
+          "To participate and advise on the planning process of socio-economic development of women"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-037",
+        "year": 2023,
+        "num": 37,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/geography/plate-tectonics-and-earth-interior",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Consider the following statements with respect to the 'asthenosphere':\n1. It extends from the lower crust to the upper mantle.\n2. It is the main source of the magma that finds its way to the surface of the Earth during volcanic eruptions.\nWhich of the statements given above is/are correct?",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-038",
+        "year": 2023,
+        "num": 38,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/agriculture/soils",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Which one of the following is not a basic factor in soil formation?",
+        "options": [
+          "Climate",
+          "Biological activity",
+          "Human activity (agriculture)",
+          "Time"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-039",
+        "year": 2023,
+        "num": 39,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/geography/ocean-currents-and-upwelling",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "Which one of the following is not a 'cold ocean current'?",
+        "options": [
+          "Benguela Current",
+          "Canary Current",
+          "Falkland Current",
+          "Kuroshio Current"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-040",
+        "year": 2023,
+        "num": 40,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/geography/tides",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Consider the following statements with respect to 'tides':\n1. The tidal bulges on wide continental shelves have greater height.\n2. When tides are channeled between islands, they are called tidal currents.\nWhich of the statements given above is/are correct?",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-041",
+        "year": 2023,
+        "num": 41,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/geography/oceanography",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "Which one of the following is not a bottom relief of the Indian Ocean?",
+        "options": [
+          "Chagos Ridge",
+          "Amsterdam-St. Paul Ridge",
+          "Somali Basin",
+          "Philippine Trench"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-043",
+        "year": 2023,
+        "num": 43,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/modern-history/moderates-and-early-congress",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Which one of the following statements about the Indian Association of 1876 is not correct?",
+        "options": [
+          "It aimed at creating strong public opinion in the country on political questions and the unification of Indian people under a common political programme.",
+          "It did not charge any membership fee from the poorer people.",
+          "Branches were opened in the towns and villages of Bengal and in many towns outside Bengal.",
+          "It was led by Surendranath Banerjee and Ananda Mohan Bose."
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-044",
+        "year": 2023,
+        "num": 44,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/modern-history/other-parties-and-organisations",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "The first session of the All India Hindu Mahasabha, founded at the initiative of Pandit Madan Mohan Malaviya and Lala Lajpat Rai, was held in",
+        "options": [
+          "1915",
+          "1920",
+          "1922",
+          "1923"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-047",
+        "year": 2023,
+        "num": 47,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/geography/weather-and-climatology",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "Which of the following relating to the formation of tropical cyclone is/are correct?\n1. Large sea surface with temperature above 27°C\n2. Presence of Coriolis force\n3. Upper convergence over the sea level system\nSelect the correct answer using the code given below.",
+        "options": [
+          "1 and 2",
+          "1 and 3",
+          "2 and 3",
+          "3 only"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-048",
+        "year": 2023,
+        "num": 48,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/geography/weather-and-climatology",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "What is the name given to a tropical cyclone in the Western Pacific?",
+        "options": [
+          "Cyclone",
+          "Hurricane",
+          "Typhoon",
+          "Willy-Willy"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-049",
+        "year": 2023,
+        "num": 49,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/geography/atmosphere",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "Which of the following is not among the conditions ideal for inversion of temperature?",
+        "options": [
+          "A long winter night",
+          "Clear skies",
+          "Still air",
+          "Low air pressure near the ground surface"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-051",
+        "year": 2023,
+        "num": 51,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/geography/latitudes-longitudes-and-time",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "The Tropic of Cancer does not pass through which of the following groups of States?",
+        "options": [
+          "Gujarat, West Bengal, Nagaland",
+          "Rajasthan, Jharkhand, Mizoram",
+          "Gujarat, Chhattisgarh, Tripura",
+          "Madhya Pradesh, Jharkhand, Mizoram"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-052",
+        "year": 2023,
+        "num": 52,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/art-culture/painting",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Consider the following:\n1. Sohagighat\n2. Lakhajoar\n3. Kathotia\n4. Jaora\nWith reference to the above, which one of the following is correct?",
+        "options": [
+          "All the above are Buddhist sites",
+          "All the above are rock art sites",
+          "All the above are names of tribes",
+          "All the above are ancient quarry sites"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-053",
+        "year": 2023,
+        "num": 53,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/modern-history/other-parties-and-organisations",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "Who among the following took the lead in organizing the Women's Indian Association in 1917?",
+        "options": [
+          "Margaret Cousins",
+          "Meherbai Tata",
+          "Fatima Sheikh",
+          "Sarojini Naidu"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-054",
+        "year": 2023,
+        "num": 54,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/modern-history/expansion-of-british-rule",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Who among the following was the first Indian ruler to accept the Subsidiary Alliance System of Wellesley?",
+        "options": [
+          "Salabat Jung",
+          "Asaf Jah II",
+          "Tipu Sultan",
+          "Baji Rao II"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-055",
+        "year": 2023,
+        "num": 55,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/ancient-history/mahajanapadas-and-magadha",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Arrange the following Mahajanapadas in terms of their locations from south to north:\n1. Chedi\n2. Ashmaka\n3. Panchala\n4. Kamboja\nSelect the correct answer using the code given below.",
+        "options": [
+          "1-4-2-3",
+          "4-2-3-1",
+          "2-1-3-4",
+          "4-3-1-2"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-056",
+        "year": 2023,
+        "num": 56,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/geography/rivers-and-drainage",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Match List-I with List-II and select the correct answer using the code given below the Lists:\nList-I (River): A. Indus, B. Ghaghra, C. Brahmaputra, D. Kaveri\nList-II (Tributary): 1. Seti, 2. Dhansiri, 3. Bhavani, 4. Nubra",
+        "options": [
+          "A-3, B-1, C-2, D-4",
+          "A-4, B-1, C-2, D-3",
+          "A-3, B-2, C-1, D-4",
+          "A-4, B-2, C-1, D-3"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-057",
+        "year": 2023,
+        "num": 57,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/agriculture/soils",
+        "answer": "d",
+        "answer_src": "reviewed",
+        "stem": "Which one among the following statements for black soil is not correct?",
+        "options": [
+          "It is also known as regur soil.",
+          "It is generally clayey and impermeable.",
+          "It swells when wet and shrinks when dry.",
+          "It cannot retain water for long time."
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-058",
+        "year": 2023,
+        "num": 58,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/environment/ramsar-wetlands",
+        "answer": "a",
+        "answer_src": "reviewed",
+        "stem": "Which one of the following National Parks is an example of protected waterfowl habitat under the Ramsar Convention?",
+        "options": [
+          "Keoladeo National Park",
+          "Bandipur National Park",
+          "Dudhwa National Park",
+          "Jim Corbett National Park"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-059",
+        "year": 2023,
+        "num": 59,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/geography/climatic-and-natural-regions",
+        "answer": "c",
+        "answer_src": "reviewed",
+        "stem": "Match List-I with List-II and select the correct answer using the code given below the Lists:\nList-I (Koppen's type of climate): A. Amw, B. Cwg, C. As, D. BWhw\nList-II (Area of occurrence): 1. Coromandel Coast, 2. West Coast of India, 3. West Rajasthan, 4. Ganga Plain",
+        "options": [
+          "A-3, B-4, C-1, D-2",
+          "A-3, B-1, C-4, D-2",
+          "A-2, B-4, C-1, D-3",
+          "A-2, B-1, C-4, D-3"
+        ]
+      },
+      {
+        "id": "cbi-gs-2023-060",
+        "year": 2023,
+        "num": 60,
+        "exam": "cbi",
+        "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf",
+        "microTopicId": "gs/geography/el-nino-and-la-nina",
+        "answer": "b",
+        "answer_src": "reviewed",
+        "stem": "Which one of the following is not the characteristic feature of 'El Nino' phenomenon impacting the Indian monsoon?",
+        "options": [
+          "It replaces the cold Peruvian current",
+          "Appearance of cold current in East Pacific region",
+          "Results in reduction of planktons",
+          "Results in drought or weak monsoon in India"
+        ]
+      }
+    ],
+    "csat": []
+  }
+}

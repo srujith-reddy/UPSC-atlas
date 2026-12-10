@@ -28,7 +28,7 @@ def build_tags():
     catalog = {}
     assignments = {}
     exams = (
-        "cds", "capf", "nda", "cisf", "geoscientist", "cso", "uppsc-pcs",
+        "cds", "capf", "nda", "cisf", "geoscientist", "cso", "cbi", "uppsc-pcs",
         "uppsc-pcs-mains", "up-ro-aro", "up-lower-subordinate",
     )
     supplemental = [read_json(PUBLIC / f"{exam}.json")["papers"] for exam in exams]

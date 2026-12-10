@@ -49,7 +49,7 @@ const SUBJECT_LABELS = {
   BeforeCSAT: 'Before CSAT',
 }
 const PYQ_PATH = '/prelims/pyq'
-const EXAMS = { cse: 'UPSC CSE', cds: 'CDS', capf: 'CAPF (AC)', nda: 'NDA & NA', cisf: 'CISF LDCE', geoscientist: 'Combined Geo-Scientist', cso: 'CSO LDCE', 'uppsc-pcs': 'UPPCS', 'uppsc-pcs-mains': 'UPPCS Mains', 'up-ro-aro': 'UP RO/ARO', 'up-lower-subordinate': 'UP Lower Subordinate' }
+const EXAMS = { cse: 'UPSC CSE', cds: 'CDS', capf: 'CAPF (AC)', nda: 'NDA & NA', cisf: 'CISF LDCE', geoscientist: 'Combined Geo-Scientist', cso: 'CSO LDCE', cbi: 'CBI (DSP) LDCE', 'uppsc-pcs': 'UPPCS', 'uppsc-pcs-mains': 'UPPCS Mains', 'up-ro-aro': 'UP RO/ARO', 'up-lower-subordinate': 'UP Lower Subordinate' }
 const SUPPLEMENTAL_EXAMS = Object.keys(EXAMS).filter((exam) => exam !== 'cse')
 const supplementalRequests = new Map()
 

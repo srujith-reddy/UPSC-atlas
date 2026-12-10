@@ -54,12 +54,23 @@ unofficial. Topic assignments awaiting editorial verification are marked
 `review-needed` in the tag index. Earlier CDS selections remain available
 from 2014–2017. Run `python scripts/pyq_tags.py` after editing the bank.
 
+Both 2011–2013 sittings come from the typed papers on
+[IASExamPortal](https://iasexamportal.com/cds/papers) and link to those
+pages. The site's answer keys contain errors, so every answer from those
+papers was re-checked and is marked `reviewed`. No CDS 2010 paper was
+available as text.
+
 ## CAPF (AC) supplemental practice
 
 `public/data/pyq/capf.json` contains selected questions from the 2026 General
 Ability and Intelligence paper. General Studies questions go into GS and
 aptitude questions go into CSAT. Each question links to the official paper,
 uses a reviewed taxonomy micro-topic, and carries an editorial answer.
+
+The 2011–2013 papers come from the typed versions on
+[IASExamPortal](https://iasexamportal.com/capf) and link to those pages. None of
+those papers has a source key, so their answers are editorial. No CAPF 2010
+or 2025 paper was available as text.
 
 ## NDA & NA supplemental practice
 
@@ -69,13 +80,31 @@ their original Series A numbers and link to their source papers. Session I
 answers were checked against the [UPSC final answer key](https://www.upsc.gov.in/uploads/2026/12/AnsKey-NDANAExam-I-2026-GeneralAbilityTest-021226-1.pdf).
 Session II answers are editorial.
 
+Part B (General Knowledge) of both sittings from 2018–2022, plus 2025-II,
+comes from [Cavalier's NDA papers](https://www.cavalier.in/). Each entry
+links to the official UPSC booklet. Cavalier answers are marked
+`archive`, and answers corrected on review are marked `reviewed`.
+Numericals, world history, sports and other trivia are left out. Both 2017
+sittings were transcribed from the official booklets. No key is used for
+them, so their answers are editorial. NDA 2010–2016 papers were not
+available from a source that permits reuse.
+
+## CBI (DSP) LDCE supplemental practice
+
+`public/data/pyq/cbi.json` contains CSE-relevant questions from Part A,
+General Studies, of the 2023 CBI DSP LDCE General Aptitude paper. That is
+the only sitting UPSC has published. The text was transcribed from the
+[official booklet](https://www.upsc.gov.in/uploads/2026/07/general-aptitude-test-1.pdf).
+No key has been published, so the answers are editorial.
+
 ## CISF LDCE supplemental practice
 
 `public/data/pyq/cisf.json` contains CSE-relevant questions from Part A,
 General Ability and Intelligence, of the 2026 CISF AC (EXE) LDCE paper.
 General Studies questions go into GS and aptitude questions go into CSAT.
 Each question keeps its original number and paper link, with a reviewed
-micro-topic and an editorial answer.
+micro-topic and an editorial answer. Earlier papers (2017–2025) are only
+available as scanned booklets and have not been transcribed yet.
 
 ## Civil Services Prelims archive (1995–2010)
 
