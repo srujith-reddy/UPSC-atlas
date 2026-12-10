@@ -56,7 +56,7 @@ const QUESTION_SCOPES = {
   'up-specific': 'UP-specific',
   'unrelated-to-upsc': 'Unrelated to UPSC',
 }
-const QUESTION_SCOPE_FILTERS = { all: 'All questions', general: 'General questions', ...QUESTION_SCOPES }
+const QUESTION_SCOPE_FILTERS = { all: 'All questions', general: 'UPSC-related', ...QUESTION_SCOPES }
 
 const supplementalRequests = new Map()
 
