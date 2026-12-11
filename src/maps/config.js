@@ -229,7 +229,7 @@ export const WORLD_LAYERS = [
     items: [
       { id: 'w-groups', label: 'Groupings (pick one: G20, BRICS, SCO, Quad…)', color: '#f59e0b', sign: 'sign-handshake', poly: 'world/countries.geojson',
         picker: 'groups', fillOpacity: 0.3, on: false },
-      { id: 'w-hqs', label: 'HQs of international bodies', color: '#60a5fa', colorBy: 'col', icon: 'sign-hq', pts: 'world/hqs.geojson', labelOverlap: true, on: false, minzoom: 1 },
+      { id: 'w-hqs', label: 'HQs of international bodies', color: '#60a5fa', colorBy: 'col', icon: 'sign-hq', pts: 'world/hqs.geojson', spreadLabels: true, on: false, minzoom: 1 },
       { id: 'w-defence', label: 'Defence suppliers to India (ranked)', color: '#ef4444', colorBy: 'col', icon: 'sign-tank', pts: 'world/defence.geojson', on: false, minzoom: 1.5 },
     ],
   },

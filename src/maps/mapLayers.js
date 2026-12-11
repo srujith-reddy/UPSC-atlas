@@ -380,7 +380,12 @@ export function addThematic(map, item, data, beforeId) {
         ...(item.id === 'w-straits' || item.id === 'w-channels'
           ? { 'text-variable-anchor': ['center', 'left', 'right', 'top', 'bottom'], 'text-radial-offset': 0.7, 'text-size': 10.5 } : {}),
         // badge labels sit at a fixed place under the disc, so they never hop around as the zoom changes
-        ...(isBadge(item) ? { 'text-anchor': 'top', 'text-offset': ['interpolate', ['linear'], ['zoom'], 3, ['literal', [0, 0.85]], 5, ['literal', [0, 1.0]],
+        // spreadLabels: crowded points (HQ cities in Europe) try each side of their badge and never overlap;
+        // places with more bodies win, the rest appear as you zoom in
+        ...(item.spreadLabels ? { 'text-variable-anchor': ['right', 'left', 'top', 'bottom', 'top-right', 'bottom-right', 'top-left', 'bottom-left'],
+          'text-radial-offset': ['interpolate', ['linear'], ['zoom'], 1, 0.9, 6, 1.3], 'text-justify': 'auto', 'text-size': 11.5,
+          'symbol-sort-key': ['-', 0, ['coalesce', ['get', 'n'], 1]] }
+        : isBadge(item) ? { 'text-anchor': 'top', 'text-offset': ['interpolate', ['linear'], ['zoom'], 3, ['literal', [0, 0.85]], 5, ['literal', [0, 1.0]],
           8, ['literal', [0, 1.3]], 12, ['literal', [0, 1.5]]] }
           : item.pts && !isRegion ? { 'text-variable-anchor': ['top', 'bottom', 'left', 'right'], 'text-radial-offset': 0.8,
             'text-optional': true } : {}),

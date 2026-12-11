@@ -310,6 +310,8 @@ export default function MapsPage() {
     // < channels < straits < capitals < state / country names
     for (const id of ['np-label', 'tr-label', 'rivers-label', 'w-seas-label', 'w-bays-label', 'w-gulfs-label', 'w-channels-label',
       'w-straits-pt', 'w-straits-label', 'state-labels', 'country-labels']) if (map.getLayer(id)) map.moveLayer(id)
+    // spread labels (HQ cities) go above everything, so country names give way to them rather than the reverse
+    for (const it of items) if (it.spreadLabels && map.getLayer(`${it.id}-label`)) map.moveLayer(`${it.id}-label`)
 
     const clickable = items.flatMap((it) => (it.base ? [] : interactiveIds(it)))
     // search a small box around the pointer so thin lines, small markers and text labels are easy to hit

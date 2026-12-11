@@ -74,7 +74,7 @@ for (const [name, city, lon, lat, kind, desc] of D.HQS) {
 write('world/hqs.geojson', fc([...cities].map(([city, { lon, lat, rows }]) => {
   const kinds = [...new Set(rows.map((x) => x.kind))]
   // every point is named by its city, so the map shows where each body sits; the card lists the bodies
-  return pt(lon, lat, { id: `hq-${slug(city)}`, name: rows.length > 1 ? `${city} (${rows.length})` : city,
+  return pt(lon, lat, { id: `hq-${slug(city)}`, name: rows.length > 1 ? `${city} (${rows.length})` : city, n: rows.length,
     type: rows.length > 1 ? `Headquarters of ${rows.length} bodies` : `Headquarters · ${rows[0].kind}`, category: kinds.join(', '),
     bodies: rows.map((x) => `${x.name} — ${x.desc}`).join('\n'), col: HQ_COL[kinds.length === 1 ? kinds[0] : 'UN system'], src: 'approx' })
 })))

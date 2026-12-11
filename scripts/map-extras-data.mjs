@@ -182,7 +182,7 @@ export const HQS = [
   ['IPCC', 'Geneva', 6.133, 46.219, 'Energy & environment', 'Intergovernmental Panel on Climate Change; Assessment Reports (AR6 in 2023). Nobel Peace Prize 2007.'],
   ['UNCTAD', 'Geneva', 6.14, 46.227, 'UN system', 'UN Trade and Development; publishes the World Investment Report.'],
   ['ICRC', 'Geneva', 6.137, 46.228, 'Other', 'International Committee of the Red Cross; guardian of the Geneva Conventions. Three Nobel Peace Prizes.'],
-  ['World Economic Forum (WEF)', 'Cologny (Geneva)', 6.18, 46.22, 'Other', 'Not an intergovernmental body. Holds the Davos meeting; publishes the Global Gender Gap and Global Risks reports.'],
+  ['World Economic Forum (WEF)', 'Geneva', 6.18, 46.22, 'Other', 'Based in Cologny, on the edge of Geneva. Not an intergovernmental body. Holds the Davos meeting; publishes the Global Gender Gap and Global Risks reports.'],
   ['IUCN', 'Gland', 6.27, 46.42, 'Energy & environment', 'Keeps the Red List of Threatened Species.'],
   ['Ramsar Convention Secretariat', 'Gland', 6.271, 46.421, 'Energy & environment', 'Wetlands treaty signed at Ramsar, Iran (1971). India has over 100 Ramsar sites.'],
   ['WWF', 'Gland', 6.269, 46.419, 'Energy & environment', 'Non-governmental conservation group; publishes the Living Planet Report and runs Earth Hour.'],
