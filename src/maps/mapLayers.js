@@ -87,10 +87,16 @@ export function baseStyle(region) {
 export function addTopLabels(map, region) {
   usePalette()
   if (region === 'india') {
+    // phones: small states and union territories (under 10,000 km²: Delhi, Goa, Sikkim...) are named from
+    // zoom 4.5, so the whole-India view names the big states instead
+    const stName = phone() ? ['step', ['zoom'], ['case', ['>=', ['coalesce', ['get', 'area_km2'], 0], 10000], ['get', 'name'], ''], 4.5, ['get', 'name']]
+      : ['get', 'name']
     map.addLayer({ id: 'state-labels', type: 'symbol', source: 'stateLabels',
-      layout: { 'text-field': ['get', 'name'], 'text-font': FONT.medium,
+      layout: { 'text-field': stName, 'text-font': FONT.medium,
         'text-size': ['interpolate', ['linear'], ['zoom'], 3.5, 9, 7, 13],
-        'text-transform': 'uppercase', 'text-letter-spacing': 0.12, 'text-max-width': 8, 'text-padding': 4 },
+        'text-transform': 'uppercase', 'text-letter-spacing': 0.12, 'text-max-width': 8, 'text-padding': 4,
+        // larger states are named first when space is short
+        'symbol-sort-key': ['-', 0, ['coalesce', ['get', 'area_km2'], 0]] },
       paint: { 'text-color': P.stateLabel, 'text-halo-color': P.land, 'text-halo-width': 1.2 } })
   } else {
     // phones: places smaller than 10,000 km² (small islands, enclaves) are named from zoom 3, so the few

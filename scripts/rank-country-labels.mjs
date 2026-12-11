@@ -1,5 +1,5 @@
-// Adds `area_km2` to each country label (from world/countries.geojson), so the map can name large
-// countries first when space is short (phones, the whole-world view).
+// Adds `area_km2` to each country label (from world/countries.geojson) and each Indian state label
+// (from india/states.geojson), so the maps can name large places first when space is short (phones).
 import fs from 'node:fs'
 const dir = 'public/data/world/'
 const polys = JSON.parse(fs.readFileSync(dir + 'countries.geojson', 'utf8'))
@@ -32,3 +32,25 @@ for (const f of labels.features) {
 fs.writeFileSync(dir + 'country_labels.geojson', JSON.stringify(labels))
 const top = [...labels.features].sort((x, y) => y.properties.area_km2 - x.properties.area_km2).slice(0, 6).map((f) => `${f.properties.name} ${f.properties.area_km2}`)
 console.log(`${labels.features.length} labels, ${miss} without area; largest: ${top.join(', ')}`)
+
+// India: state and union territory labels, matched by name
+{
+  const sp = JSON.parse(fs.readFileSync('public/data/india/states.geojson', 'utf8'))
+  const sl = JSON.parse(fs.readFileSync('public/data/india/state_labels.geojson', 'utf8'))
+  const sa = {}
+  for (const f of sp.features) {
+    const g = f.geometry
+    if (!g) continue
+    const a = g.type === 'Polygon' ? polyArea(g.coordinates) : g.coordinates.reduce((s, p) => s + polyArea(p), 0)
+    sa[f.properties.name] = (sa[f.properties.name] || 0) + a
+  }
+  const missing = []
+  for (const f of sl.features) {
+    const a = sa[f.properties.name]
+    if (a == null) missing.push(f.properties.name)
+    f.properties.area_km2 = Math.round(a ?? 0)
+  }
+  fs.writeFileSync('public/data/india/state_labels.geojson', JSON.stringify(sl))
+  const top = [...sl.features].sort((x, y) => y.properties.area_km2 - x.properties.area_km2).slice(0, 4).map((f) => `${f.properties.name} ${f.properties.area_km2}`)
+  console.log(`${sl.features.length} state labels, missing: ${missing.join(', ') || 'none'}; largest: ${top.join(', ')}`)
+}
