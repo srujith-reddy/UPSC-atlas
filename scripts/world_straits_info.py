@@ -51,7 +51,7 @@ STRAIT_INFO = {
     # channels and passages
     "Bristol Channel": ("Severn Estuary ↔ Celtic Sea (Atlantic)", "Wales and south-west England"),
     "Coco Channel": ("Bay of Bengal ↔ Andaman Sea", "the Coco Islands (Myanmar) and North Andaman (India)"),
-    "Dardanelles": ("Sea of Marmara ↔ Aegean Sea", "the Gallipoli Peninsula (Europe) and Anatolia (Asia)"),
+    "Dardanelles Strait": ("Sea of Marmara ↔ Aegean Sea", "the Gallipoli Peninsula (Europe) and Anatolia (Asia)"),
     "Dixon Entrance": ("Pacific Ocean ↔ Hecate Strait", "Alaska (USA) and Haida Gwaii (Canada)"),
     "Duncan Passage": ("Bay of Bengal ↔ Andaman Sea", "South Andaman (Rutland Island) and Little Andaman"),
     "Eight Degree Channel": ("Laccadive Sea ↔ Arabian Sea", "Minicoy (Lakshadweep, India) and the Maldives"),

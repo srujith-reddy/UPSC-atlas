@@ -4,6 +4,7 @@ import { Link, useLocation, useNavigate, useSearchParams } from 'react-router-do
 import { useHistoryView } from '../useRouteScroll.js'
 import PyqAnalysis from './PyqAnalysis.jsx'
 import PyqTest from './PyqTest.jsx'
+import TopicPicker from './PyqTopicPicker.jsx'
 import { useAccount } from '../AccountContext.jsx'
 
 const PAPERS = [
@@ -74,11 +75,12 @@ function parseSource(value, paper) {
   return availableExams(paper).filter((exam) => requested.includes(exam)).join(',') || 'cse'
 }
 
-function pyqParams(paper, { years = [], subjects = [], topic = '', microTopic = '', source = 'cse', query = '', currentAffairs = false } = {}) {
+function pyqParams(paper, { years = [], subjects = [], section = '', topic = '', microTopic = '', source = 'cse', query = '', currentAffairs = false } = {}) {
   const params = new URLSearchParams({ paper })
   for (const year of years) params.append('year', year)
   for (const subject of subjects) params.append('subject', subject)
   if (source !== 'cse') params.set('source', source)
+  if (section) params.set('section', section)
   if (topic) params.set('topic', topic)
   if (microTopic) params.set('micro', microTopic)
   if (query) params.set('q', query)
@@ -148,12 +150,13 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
         ? ['Ancient History', 'Medieval History', 'Modern History', 'Art & Culture']
         : [subject]
     )))].filter((subject) => Object.hasOwn(SUBJECT_GROUPS[paper], subject)),
+    section: params.get('section') ?? '',
     topic: params.get('topic') ?? '',
     microTopic: params.get('micro') ?? '',
     query: params.get('q') ?? '',
     currentAffairs: paper === 'gs' && params.get('currentAffairs') === '1',
   }), [paper, params])
-  const { years, subjects, topic, microTopic, source, query, currentAffairs } = filters
+  const { years, subjects, section, topic, microTopic, source, query, currentAffairs } = filters
   const [data, setData] = useState({})
   const [supplemental, setSupplemental] = useState({})
   const [tags, setTags] = useState(null)
@@ -220,16 +223,18 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
   const all = useMemo(() => {
     const assignments = tags?.assignments[paper]
     const selected = source.split(',').flatMap((exam) => (
-      exam === 'cse' ? questions : supplemental[exam]?.[paper] ?? NO_QUESTIONS
+      (exam === 'cse' ? questions : supplemental[exam]?.[paper] ?? NO_QUESTIONS).map((question) => [question, exam])
     ))
-    return selected.map((question) => {
+    return selected.map(([question, exam]) => {
       const assignment = assignments?.[question.id]
       const subject = tags?.labels.get(assignment?.subjectId) ?? question.subject
       const majorSubject = MAJOR_SUBJECTS[paper].get(subject) ?? (paper === 'gs' ? 'Miscellaneous' : subject)
       return {
         ...question,
+        exam: question.exam ?? exam,
         majorSubject,
         subject: majorSubject === 'Miscellaneous' ? majorSubject : subject,
+        subjectId: assignment?.subjectId,
         topicId: assignment?.topicId,
         microTopicId: assignment?.microTopicId,
         parentTopic: tags?.labels.get(assignment?.topicId),
@@ -258,26 +263,38 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
     [all, years],
   )
   const currentAffairsCount = questionsInYears.filter((question) => question.currentAffairs).length
-  const { subjectCounts, topicCounts, microTopicCounts } = useMemo(() => {
+  const { subjectCounts, sectionCounts, topicCounts, microTopicCounts } = useMemo(() => {
     const subjectCounts = new Map()
+    const sectionCounts = new Map()
     const topicCounts = new Map()
     const microTopicCounts = new Map()
-    for (const { majorSubject, topicId, microTopicId, currentAffairs: tagged } of questionsInYears) {
+    for (const { majorSubject, subjectId, topicId, microTopicId, currentAffairs: tagged } of questionsInYears) {
       if (currentAffairs && !tagged) continue
       subjectCounts.set(majorSubject, (subjectCounts.get(majorSubject) ?? 0) + 1)
+      if (subjectId) sectionCounts.set(subjectId, (sectionCounts.get(subjectId) ?? 0) + 1)
       if (topicId) topicCounts.set(topicId, (topicCounts.get(topicId) ?? 0) + 1)
       if (microTopicId) microTopicCounts.set(microTopicId, (microTopicCounts.get(microTopicId) ?? 0) + 1)
     }
-    return { subjectCounts, topicCounts, microTopicCounts }
+    return { subjectCounts, sectionCounts, topicCounts, microTopicCounts }
   }, [questionsInYears, currentAffairs])
 
+  // A subject group such as Polity & Governance is made of several catalog subjects ("sections");
+  // when one such group is chosen, each section can be picked on its own.
+  const sections = useMemo(() => {
+    if (subjects.length !== 1) return []
+    const inGroup = (tags?.catalog[paper] ?? []).filter((subject) => MAJOR_SUBJECTS[paper].get(subject.label) === subjects[0])
+      .sort((x, y) => SUBJECT_GROUPS[paper][subjects[0]].indexOf(x.label) - SUBJECT_GROUPS[paper][subjects[0]].indexOf(y.label))
+    return inGroup.length > 1 ? inGroup : []
+  }, [tags, paper, subjects])
+  const activeSection = sections.some((item) => item.id === section) ? section : ''
   const topicGroups = useMemo(() => {
     const availableTopics = new Set(all.map((x) => x.topicId))
     return (tags?.catalog[paper] ?? [])
       .filter((subject) => !subjects.length || subjects.includes(MAJOR_SUBJECTS[paper].get(subject.label)))
+      .filter((subject) => !activeSection || subject.id === activeSection)
       .map((subject) => ({ ...subject, topics: subject.topics.filter((item) => availableTopics.has(item.id)) }))
       .filter((subject) => subject.topics.length)
-  }, [all, tags, paper, subjects])
+  }, [all, tags, paper, subjects, activeSection])
   const availableMicroTopics = useMemo(() => {
     const selectedTopic = topicGroups.flatMap((group) => group.topics).find((item) => item.id === topic)
     const availableIds = new Set(all.filter((x) => x.topicId === topic).map((x) => x.microTopicId))
@@ -285,15 +302,18 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
   }, [all, topic, topicGroups])
 
   const keyword = query.trim().toLowerCase()
-  const hasSelection = Boolean(years.length || subjects.length || topic || microTopic || currentAffairs || keyword || source !== 'cse')
+  const hasFilters = Boolean(years.length || subjects.length || activeSection || topic || microTopic || currentAffairs || keyword || source !== 'cse')
+  // with no year or other filter, every question of the chosen exams is in play
+  const hasSelection = source !== 'none'
   const filteredQuestions = useMemo(() => {
     if (!hasSelection) return NO_QUESTIONS
     return questionsInYears.filter((x) => (!currentAffairs || x.currentAffairs) && (!subjects.length || subjects.includes(x.majorSubject)) &&
+      (!activeSection || x.subjectId === activeSection) &&
       (!topic || x.topicId === topic) && (!microTopic || x.microTopicId === microTopic) &&
       (!keyword || x.stem.toLowerCase().includes(keyword) ||
         x.options.some((option) => option.toLowerCase().includes(keyword)) ||
         x.table?.rows.some((row) => row.some((cell) => String(cell).toLowerCase().includes(keyword)))))
-  }, [questionsInYears, hasSelection, subjects, topic, microTopic, keyword, currentAffairs])
+  }, [questionsInYears, hasSelection, subjects, activeSection, topic, microTopic, keyword, currentAffairs])
 
   const list = showQuestions ? filteredQuestions : NO_QUESTIONS
 
@@ -363,7 +383,7 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
           <h1 className="display">{takeTest ? 'Timed test' : 'Questions'}</h1>
           <p className="lede">{[
             PAPERS.find((item) => item.id === paper).label,
-            ...selectedExams.map((exam) => EXAMS[exam]), ...years, ...subjects, tags?.labels.get(topic), tags?.labels.get(microTopic), currentAffairs && 'Current Affairs',
+            ...selectedExams.map((exam) => EXAMS[exam]), ...years, ...subjects, tags?.labels.get(activeSection), tags?.labels.get(topic), tags?.labels.get(microTopic), currentAffairs && 'Current Affairs',
           ].filter(Boolean).join(' · ')}</p>
         </section>
       ) : (
@@ -453,7 +473,7 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
                   {allSubjects.map((subject) => (
                     <button key={subject} type="button" className="pchip pchip--subject" aria-pressed={subjects.includes(subject)}
                       aria-label={countReady ? `${subject} (${subjectCounts.get(subject) ?? 0} questions)` : undefined}
-                      onClick={() => updateFilters({ subjects: toggle(subjects, subject), topic: '', microTopic: '' })}>
+                      onClick={() => updateFilters({ subjects: toggle(subjects, subject), section: '', topic: '', microTopic: '' })}>
                       {SUBJECT_LABELS[subject] ?? subject}
                       {countReady && <span className="pchip__n">{subjectCounts.get(subject) ?? 0}</span>}
                     </button>
@@ -465,30 +485,34 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
 
           <aside className="pyqx__side" aria-label="Topic and actions">
             <div className="pyqx__selects">
-              <label className="pyqx__select">
-                <span>Topic</span>
-                <select value={topic} disabled={!topicGroups.length}
-                  onChange={(event) => updateFilters({ topic: event.target.value, microTopic: '' })}>
-                  <option value="">All topics</option>
-                  {topicGroups.map((group) => (
-                    <optgroup key={group.id} label={group.label}>
-                      {group.topics.map((item) => <option key={item.id} value={item.id}>
-                        {countReady ? `${item.label} (${topicCounts.get(item.id) ?? 0})` : item.label}
-                      </option>)}
-                    </optgroup>
-                  ))}
-                </select>
-              </label>
-              <label className="pyqx__select">
-                <span>Sub-topic</span>
-                <select value={microTopic} disabled={!availableMicroTopics.length}
-                  onChange={(event) => updateFilters({ microTopic: event.target.value })}>
-                  <option value="">{topic ? 'All sub-topics' : 'Choose a topic first'}</option>
-                  {availableMicroTopics.map((item) => <option key={item.id} value={item.id}>
-                    {countReady ? `${item.label} (${microTopicCounts.get(item.id) ?? 0})` : item.label}
-                  </option>)}
-                </select>
-              </label>
+              {sections.length > 0 && (
+                <div className="tsec" role="group" aria-label="Section">
+                  <span className="tpick__label">Section</span>
+                  <div className="tsec__tabs">
+                    {[{ id: '', label: 'Both' }, ...sections].map((item) => (
+                      <button key={item.id || 'all'} type="button" className="tsec__tab" aria-pressed={activeSection === item.id}
+                        onClick={() => updateFilters({ section: item.id, topic: '', microTopic: '' })}>
+                        {item.label}
+                        {countReady && <span className="tsec__n">
+                          {(item.id ? sectionCounts.get(item.id) ?? 0 : subjectCounts.get(subjects[0]) ?? 0).toLocaleString('en-IN')}
+                        </span>}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              )}
+              <TopicPicker label="Topic" value={topic} disabled={!topicGroups.length} allLabel="All topics" placeholder="No topics"
+                groups={topicGroups.map((group) => ({
+                  id: group.id, label: topicGroups.length > 1 ? group.label : '',
+                  items: group.topics.map((item) => ({ id: item.id, label: item.label, count: countReady ? topicCounts.get(item.id) ?? 0 : undefined })),
+                }))}
+                onChange={(id) => updateFilters({ topic: id, microTopic: '' })} />
+              <TopicPicker label="Sub-topic" value={microTopic} disabled={!availableMicroTopics.length} allLabel="All sub-topics"
+                placeholder="Choose a topic first"
+                groups={[{ id: 'micro', label: '', items: availableMicroTopics.map((item) => ({
+                  id: item.id, label: item.label, count: countReady ? microTopicCounts.get(item.id) ?? 0 : undefined,
+                })) }]}
+                onChange={(id) => updateFilters({ microTopic: id })} />
             </div>
 
             <div className="pyqx__result">
@@ -499,7 +523,7 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
                   <><span className="pyqx__count-k">Counting…</span></>
                 ) : (
                   <><strong className="pyqx__count-n">{questionCount.toLocaleString('en-IN')}</strong>
-                    <span className="pyqx__count-t">{questionCount === 1 ? 'question matches' : 'questions match'}</span></>
+                    <span className="pyqx__count-t">{!hasFilters ? 'questions in total' : questionCount === 1 ? 'question matches' : 'questions match'}</span></>
                 )}
               </div>
               <div className="pyqx__actions">
@@ -510,7 +534,7 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
                   <Link className="btn" to={questionUrl(filters)} state={fromFilters}>View questions</Link>
                 ) : <button className="btn" disabled>View questions</button>}
               </div>
-              {hasSelection && <button type="button" className="link pyqx__clear" onClick={() => setParams({ paper }, { replace: true })}>Clear all filters</button>}
+              {hasFilters && <button type="button" className="link pyqx__clear" onClick={() => setParams({ paper }, { replace: true })}>Clear all filters</button>}
             </div>
           </aside>
         </section>
@@ -618,7 +642,7 @@ function QuestionCard({ q, passages, chosen, onAnswer, big, testMode, showCurren
       <header className="qcard__head">
         {q.num != null && <span className="qcard__num">Q{q.num}</span>}
         <span className="tag tag--year">{q.yearLabel ?? q.year}</span>
-        {q.exam && <span className="tag">{examLabel}</span>}
+        {q.exam && <span className={`tag tag--exam tag--exam-${q.exam === 'cse' ? 'cse' : 'other'}`}>{examLabel}</span>}
         {showCurrentAffairs && q.currentAffairs && <span className="tag">Current Affairs</span>}
         {q.subject && <span className="tag tag--subject">{q.subject}</span>}
         {q.parentTopic && <span className="tag tag--muted">{q.parentTopic}</span>}

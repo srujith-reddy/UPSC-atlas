@@ -1,5 +1,5 @@
 import exact from './polity-game.json'
-import { AMENDMENTS, PARTS, PART_LIST, PREAMBLE, SCHEDULES, ordinal } from './constitution.js'
+import { AMENDMENTS, AMENDMENT_PROVISIONS, PARTS, PART_LIST, PREAMBLE, SCHEDULES, ordinal } from './constitution.js'
 
 // Polity Recall question bank.
 // Every item is [answer, provision]. Each item is asked both ways ("Which Article…?" and "Article 21 deals with…"),
@@ -9,7 +9,9 @@ const ARTICLE = { label: 'Article', ask: 'Which Article provides for this?', rev
 
 const amendmentChapters = [[1, 25], [26, 50], [51, 75], [76, 106]].map(([from, to]) => [
   `am-${from}`, `Amendments ${ordinal(from)}–${ordinal(to)}`, `${AMENDMENTS.find(([n]) => n === from)[1]}–${AMENDMENTS.find(([n]) => n === to)[1]}`,
-  AMENDMENTS.filter(([n]) => n >= from && n <= to).map(([n, year, what]) => [`${ordinal(n)} (${year})`, what]),
+  // one item per change the Act made: the 42nd alone is asked about nineteen of them
+  AMENDMENTS.filter(([n]) => n >= from && n <= to)
+    .flatMap(([n, year, what]) => (AMENDMENT_PROVISIONS[n] ?? [what]).map((change) => [`${ordinal(n)} (${year})`, change])),
 ])
 
 export const POLITY_MODULES = [
@@ -18,7 +20,7 @@ export const POLITY_MODULES = [
     chapters: PARTS,
   },
   {
-    id: 'amendments', name: 'Amendments', blurb: 'All 106 Amendment Acts and what each one changed.',
+    id: 'amendments', name: 'Amendments', blurb: 'All 106 Amendment Acts, with each change an Act made asked on its own.',
     label: '', ask: 'Which Amendment did this?', reverse: (a) => `The ${a} Amendment Act`,
     chapters: amendmentChapters,
   },

@@ -6,14 +6,14 @@ import { useRouteScroll } from '../useRouteScroll.js'
 
 const BASE = '/prelims/active-recall'
 const SUBJECTS = [
-  { id: 'polity', title: 'Polity', file: '/data/recall/polity.json' },
+  { id: 'polity', title: 'Polity', file: '/data/recall/polity.json', blurb: 'Constitution, Parliament, judiciary, federalism and governance' },
   { id: 'economy', title: 'Economy' },
-  { id: 'geography', title: 'Geography', file: '/data/recall/geography.json' },
-  { id: 'ancient-history', title: 'Ancient History', file: '/data/recall/ancient-history.json' },
+  { id: 'geography', title: 'Geography', file: '/data/recall/geography.json', blurb: 'Physical, Indian and world geography' },
+  { id: 'ancient-history', title: 'Ancient History', file: '/data/recall/ancient-history.json', blurb: 'From the Stone Age to the early medieval kingdoms' },
   { id: 'medieval-history', title: 'Medieval History' },
   { id: 'modern-history', title: 'Modern History' },
   { id: 'art-and-culture', title: 'Art & Culture' },
-  { id: 'environment', title: 'Environment', file: '/data/recall/environment.json' },
+  { id: 'environment', title: 'Environment', file: '/data/recall/environment.json', blurb: 'Ecology, biodiversity, climate and conservation' },
   { id: 'science-and-technology', title: 'Science & Technology' },
 ]
 
@@ -31,40 +31,63 @@ export default function ActiveRecall() {
 
   if (subject) return <SubjectRecall key={subject.id} subject={subject} />
 
+  return <RecallIndex />
+}
+
+function RecallIndex() {
+  const [counts, setCounts] = useState(null)
+  useEffect(() => {
+    const controller = new AbortController()
+    fetch('/data/recall/index.json', { signal: controller.signal })
+      .then((response) => (response.ok ? response.json() : null)).then(setCounts).catch(() => {})
+    return () => controller.abort()
+  }, [])
+  const ready = SUBJECTS.filter((item) => item.file)
+  const soon = SUBJECTS.filter((item) => !item.file)
+  const total = counts ? ready.reduce((sum, item) => sum + (counts[item.id]?.questions ?? 0), 0) : null
+
   return (
     <div className="page recall">
-      <RecallHeader title="Active Recall" />
-      <div className="recall__index-search"><RecallTopicSearch /></div>
-      <h2 className="section-title">Ready to practise</h2>
+      <RecallHeader title="Active Recall"
+        lede="Short-answer questions, chapter by chapter. Try to answer before you open each one, then mark whether you recalled it." />
+      <div className="recall__index-bar">
+        <RecallTopicSearch />
+        {total != null && <span className="recall__index-total"><strong>{total.toLocaleString('en-IN')}</strong> questions across {ready.length} subjects</span>}
+      </div>
       <section className="recall__subjects" aria-label="Subjects ready to practise">
-        {SUBJECTS.filter((item) => item.file).map((item) => (
-          <Link key={item.id} className="recall__subject-card" to={`${BASE}/${item.id}`}>
-            <span className="recall__subject-mark" aria-hidden>{item.title[0]}</span>
-            <strong>{item.title}</strong>
-            <span className="recall__subject-go">Practise <span aria-hidden>→</span></span>
-          </Link>
-        ))}
+        {ready.map((item) => {
+          const c = counts?.[item.id]
+          return (
+            <Link key={item.id} className="recall__subject-card" to={`${BASE}/${item.id}`}>
+              <span className="recall__subject-top">
+                <span className="recall__subject-mark" aria-hidden>{item.title[0]}</span>
+                <span className="recall__subject-go" aria-hidden>→</span>
+              </span>
+              <strong>{item.title}</strong>
+              <span className="recall__subject-blurb">{item.blurb}</span>
+              <span className="recall__subject-meta">
+                {c ? <><span><b>{c.chapters}</b> chapters</span><span><b>{c.topics}</b> topics</span><span><b>{c.questions.toLocaleString('en-IN')}</b> questions</span></> : <span>&nbsp;</span>}
+              </span>
+            </Link>
+          )
+        })}
       </section>
-      <h2 className="section-title recall__soon-title">Coming soon</h2>
-      <section className="recall__subjects" aria-label="Subjects coming soon">
-        {SUBJECTS.filter((item) => !item.file).map((item) => (
-          <div key={item.id} className="recall__subject-card is-soon">
-            <span className="recall__subject-mark" aria-hidden>{item.title[0]}</span>
-            <strong>{item.title}</strong>
-          </div>
-        ))}
-      </section>
+      <div className="recall__soon">
+        <span className="recall__soon-label">Coming soon</span>
+        <ul>{soon.map((item) => <li key={item.id}>{item.title}</li>)}</ul>
+      </div>
     </div>
   )
 }
 
-function RecallHeader({ title }) {
+function RecallHeader({ title, lede }) {
   return (
     <header className="hero hero--sm">
       <nav className="eyebrow recall__crumbs" aria-label="Active Recall breadcrumbs">
         <Link to="/prelims">Prelims</Link>
       </nav>
       <h1 className="display">{title}</h1>
+      {lede && <p className="lede">{lede}</p>}
     </header>
   )
 }
@@ -193,6 +216,12 @@ function RecallWorkspace({ subject, chapters, showChapters, setShowChapters }) {
   const nextChapter = nextInChapter ? chapter : chapters[chapters.indexOf(chapter) + 1]
   const nextSection = nextInChapter ?? nextChapter?.sections[0]
   const nextUrl = nextSection ? `${subjectPath}/${nextChapter.id}/${nextSection.id}` : null
+  const prevInChapter = section && chapter.sections[chapter.sections.indexOf(section) - 1]
+  const prevChapter = prevInChapter ? chapter : chapters[chapters.indexOf(chapter) - 1]
+  const prevSection = prevInChapter ?? prevChapter?.sections.at(-1)
+  const prev = prevSection ? { url: `${subjectPath}/${prevChapter.id}/${prevSection.id}`, title: prevSection.title } : null
+  const next = nextSection ? { url: nextUrl, title: nextSection.title } : null
+  const topicNo = section ? chapter.sections.indexOf(section) + 1 : 0
 
   useLayoutEffect(() => {
     const pane = sidebar.current
@@ -258,13 +287,19 @@ function RecallWorkspace({ subject, chapters, showChapters, setShowChapters }) {
         })}
       </nav>
       <section ref={questionsPane} className="recall__questions" aria-label="Questions" tabIndex={0}>
-        <h2>{section?.title ?? chapter?.title ?? 'Questions'}</h2>
-        {chapter?.mapReference && (
-          <a className="link" href={chapter.mapReference} target="_blank" rel="noreferrer">Chapter map reference</a>
-        )}
+        <header className="recall__qhead">
+          <p className="recall__qkicker">
+            <span>{chapter?.title}</span>
+            {section && <span>Topic {topicNo} of {chapter.sections.length}</span>}
+          </p>
+          <h2>{section?.title ?? chapter?.title ?? 'Questions'}</h2>
+          {chapter?.mapReference && (
+            <a className="link recall__mapref" href={chapter.mapReference} target="_blank" rel="noreferrer">Chapter map reference ↗</a>
+          )}
+        </header>
         {section
           ? <RecallPractice key={`${chapterPath}/${section.id}`} storageKey={`${chapterPath}/${section.id}`}
-              cards={section.cards} nextUrl={nextUrl} />
+              cards={section.cards} next={next} prev={prev} />
           : <p className="empty">Chapter or sub-chapter unavailable.</p>}
       </section>
     </div>
@@ -277,7 +312,8 @@ function QuestionCount({ count }) {
 
 const NEXT_DELAY = 4000
 
-function RecallPractice({ storageKey, cards, nextUrl }) {
+function RecallPractice({ storageKey, cards, next, prev }) {
+  const nextUrl = next?.url
   const navigate = useNavigate()
   const key = `upscatlas.recall:${storageKey}`
   const [marks, setMarks] = useState(() => {
@@ -310,49 +346,91 @@ function RecallPractice({ storageKey, cards, nextUrl }) {
   const correct = cards.filter(({ id }) => marks[id] === 'right').length
   const incorrect = cards.filter(({ id }) => marks[id] === 'wrong').length
 
+  const pct = (n) => `${cards.length ? (n / cards.length) * 100 : 0}%`
+
   return (
-    <section aria-label="Recall questions">
-      <p className="recall__count">{countQuestions(cards.length)} · {seen} viewed · {correct + incorrect} marked</p>
-      <div className="recall__cards">
-        {cards.map(({ id, question, answer, figure, answerFigure }) => (
-          <details key={id} className="recall__card" onToggle={(e) => { if (e.currentTarget.open) { recordRecallSeen(`${storageKey}:${id}`); setSeen((n) => n + (seenIds.current.has(id) ? 0 : (seenIds.current.add(id), 1))) } }}>
-            <summary>
-              {question}
-              {figure && <RecallFigure figure={figure} />}
-            </summary>
-            <div className="recall__answer">
-              <p>{answer}</p>
-              {answerFigure && <RecallFigure figure={answerFigure} />}
-              <div className="recall__answer-actions">
-                <div className="recall__marks" role="group" aria-label="Mark your answer">
-                  <button type="button" className="btn recall__mark--right" aria-pressed={marks[id] === 'right'}
-                    onClick={() => setMarks((current) => ({ ...current, [id]: 'right' }))}>Got it right</button>
-                  <button type="button" className="btn recall__mark--wrong" aria-pressed={marks[id] === 'wrong'}
-                    onClick={() => setMarks((current) => ({ ...current, [id]: 'wrong' }))}>Got it wrong</button>
-                </div>
-                <div className="recall__rating" role="group" aria-label="Rate this question">
-                  {[1, 2, 3, 4, 5].map((star) => (
-                    <button key={star} type="button" aria-label={`Rate ${star} out of 5`}
-                      aria-pressed={ratings[id] === star}
-                      className={star <= (ratings[id] ?? 0) ? 'is-filled' : undefined}
-                      onClick={() => setRatings((current) => ({ ...current, [id]: star }))}>
-                      <span aria-hidden="true">{star <= (ratings[id] ?? 0) ? '★' : '☆'}</span>
+    <section aria-label="Recall questions" className="recall__practice">
+      <div className="recall__progress">
+        <div className="recall__progress-stats">
+          <span><b>{cards.length}</b> {cards.length === 1 ? 'question' : 'questions'}</span>
+          <span><b>{seen}</b> opened</span>
+          <span className="is-right"><b>{correct}</b> recalled</span>
+          <span className="is-wrong"><b>{incorrect}</b> missed</span>
+        </div>
+        <div className="recall__progress-bar" aria-hidden>
+          <span className="is-right" style={{ width: pct(correct) }} />
+          <span className="is-wrong" style={{ width: pct(incorrect) }} />
+          <span className="is-seen" style={{ width: pct(Math.max(0, seen - correct - incorrect)) }} />
+        </div>
+      </div>
+      <ol className="recall__cards">
+        {cards.map(({ id, question, answer, figure, answerFigure }, i) => (
+          <li key={id}>
+            <details className={`recall__card${marks[id] ? ` is-${marks[id]}` : ''}`} onToggle={(e) => {
+              if (!e.currentTarget.open) return
+              recordRecallSeen(`${storageKey}:${id}`)
+              if (!seenIds.current.has(id)) { seenIds.current.add(id); setSeen(seenIds.current.size) }
+            }}>
+              <summary>
+                <span className="recall__qnum" aria-hidden>{String(i + 1).padStart(2, '0')}</span>
+                <span className="recall__qtext">
+                  {question}
+                  {figure && <RecallFigure figure={figure} />}
+                </span>
+                <span className="recall__chev" aria-hidden />
+              </summary>
+              <div className="recall__answer">
+                <span className="recall__answer-label">Answer</span>
+                <p>{answer}</p>
+                {answerFigure && <RecallFigure figure={answerFigure} />}
+                <div className="recall__answer-actions">
+                  <div className="recall__marks" role="group" aria-label="Did you recall it?">
+                    <span className="recall__actions-label">Did you recall it?</span>
+                    <button type="button" className="recall__mark recall__mark--right" aria-pressed={marks[id] === 'right'}
+                      onClick={() => setMarks((current) => ({ ...current, [id]: 'right' }))}>
+                      <svg viewBox="0 0 16 16" width="12" height="12" aria-hidden><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg>
+                      Recalled
                     </button>
-                  ))}
+                    <button type="button" className="recall__mark recall__mark--wrong" aria-pressed={marks[id] === 'wrong'}
+                      onClick={() => setMarks((current) => ({ ...current, [id]: 'wrong' }))}>
+                      <svg viewBox="0 0 16 16" width="12" height="12" aria-hidden><path d="m4 4 8 8M12 4l-8 8" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" /></svg>
+                      Missed
+                    </button>
+                  </div>
+                  <div className="recall__rating" role="group" aria-label="Rate this question">
+                    <span className="recall__actions-label">Rate</span>
+                    {[1, 2, 3, 4, 5].map((star) => (
+                      <button key={star} type="button" aria-label={`Rate ${star} out of 5`}
+                        aria-pressed={ratings[id] === star}
+                        className={star <= (ratings[id] ?? 0) ? 'is-filled' : undefined}
+                        onClick={() => setRatings((current) => ({ ...current, [id]: star }))}>
+                        <span aria-hidden="true">★</span>
+                      </button>
+                    ))}
+                  </div>
                 </div>
               </div>
-            </div>
-          </details>
+            </details>
+          </li>
         ))}
-      </div>
+      </ol>
       <div className="recall__footer">
-        <button type="button" className="btn btn--primary" onClick={() => setFinished(true)}
-          aria-expanded={finished} aria-controls={scoreId} disabled={finished}>{nextUrl ? 'Next' : 'Finish'}</button>
+        <div className="recall__footer-row">
+          {prev ? (
+            <Link className="recall__pager recall__pager--prev" to={prev.url}>
+              <small>← Previous topic</small><span>{prev.title}</span>
+            </Link>
+          ) : <span />}
+          <button type="button" className="btn btn--primary recall__finish" onClick={() => setFinished(true)}
+            aria-expanded={finished} aria-controls={scoreId} disabled={finished}>
+            {next ? <>Finish topic <span className="recall__finish-next">· next: {next.title}</span></> : 'Finish subject'}
+          </button>
+        </div>
         <div id={scoreId} role="status">
           {finished && (
             <div className="recall__score">
-              <strong>Score {correct}/{cards.length}</strong>
-              <span>{correct} right · {incorrect} wrong · {cards.length - correct - incorrect} unmarked</span>
+              <strong>{correct}/{cards.length} recalled</strong>
+              <span>{correct} recalled · {incorrect} missed · {cards.length - correct - incorrect} not marked{nextUrl ? ' · moving to the next topic…' : ''}</span>
             </div>
           )}
         </div>
@@ -366,7 +444,6 @@ function RecallPractice({ storageKey, cards, nextUrl }) {
     </section>
   )
 }
-
 
 function RecallFigure({ figure: { src, alt, width, height } }) {
   return <img className="recall__figure" src={src} alt={alt} width={width} height={height} loading="lazy" />

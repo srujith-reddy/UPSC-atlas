@@ -1,0 +1,22 @@
+{
+  "ancient-history": {
+    "chapters": 15,
+    "topics": 125,
+    "questions": 1327
+  },
+  "environment": {
+    "chapters": 15,
+    "topics": 154,
+    "questions": 1341
+  },
+  "geography": {
+    "chapters": 20,
+    "topics": 149,
+    "questions": 2167
+  },
+  "polity": {
+    "chapters": 70,
+    "topics": 376,
+    "questions": 4390
+  }
+}

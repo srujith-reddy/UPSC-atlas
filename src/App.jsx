@@ -1,5 +1,5 @@
 import { lazy, Suspense, useEffect } from 'react'
-import { Link, Navigate, NavLink, Route, Routes, useLocation, useParams } from 'react-router-dom'
+import { Link, Navigate, NavLink, Route, Routes, useLocation, useNavigate, useParams } from 'react-router-dom'
 import Home from './pages/Home.jsx'
 import Phase from './pages/Phase.jsx'
 import Syllabus from './pages/Syllabus.jsx'
@@ -31,6 +31,7 @@ if (typeof window !== 'undefined') {
 const PolityPractice = lazy(() => import('./practice/PolityPractice.jsx'))
 const MapPractice = lazy(() => import('./practice/MapPractice.jsx'))
 const TimelinePage = lazy(() => import('./timeline/TimelinePage.jsx'))
+const EnvTimeline = lazy(() => import('./climate/EnvTimeline.jsx'))
 
 const NAV = [
   { to: '/prelims', label: 'Prelims' },
@@ -49,7 +50,7 @@ export default function App() {
   }, [])
   useEffect(() => { joinLiveVisitors() }, [])
   const { user } = useAccount()
-  const fullBleed = pathname.startsWith('/essentials/maps') || pathname.startsWith('/essentials/timeline') || pathname.startsWith('/prelims/active-recall/')
+  const fullBleed = pathname.startsWith('/essentials/maps') || pathname.startsWith('/essentials/timeline') || pathname.startsWith('/essentials/environment') || pathname.startsWith('/prelims/active-recall/')
   return (
     <div className={`app ${fullBleed ? 'app--full' : ''}`}>
       <header className="topbar">
@@ -59,6 +60,7 @@ export default function App() {
           </span>
           <span className="brand__name">UPSCAtlas</span>
         </NavLink>
+        {pathname !== '/' && <BackButton pathname={pathname} />}
         <nav className="topnav">
           {NAV.map((n) => (
             <NavLink key={n.to} to={n.to} className={({ isActive }) => `topnav__link ${isActive ? 'is-active' : ''}`}>
@@ -95,12 +97,31 @@ export default function App() {
           <Route path="/essentials/maps/:region" element={<ThemedMaps />} />
           <Route path="/essentials/maps/:region/game" element={<OldGameRedirect />} />
           <Route path="/essentials/timeline" element={<Suspense fallback={<PageLoader label="Loading the timeline…" />}><TimelinePage /></Suspense>} />
+          <Route path="/essentials/environment" element={<Suspense fallback={<PageLoader label="Loading the conventions timeline…" />}><EnvTimeline /></Suspense>} />
           <Route path="*" element={<Home />} />
         </Routes>
       </main>
       {!fullBleed && <MessageBar />}
       {!fullBleed && <SiteFooter />}
     </div>
+  )
+}
+
+// Goes back one step in the app's own history (the page keeps its scroll position), or up to the parent
+// section when the page was opened directly.
+function BackButton({ pathname }) {
+  const navigate = useNavigate()
+  const goBack = () => {
+    if ((window.history.state?.idx ?? 0) > 0) navigate(-1)
+    else navigate(pathname.replace(/\/[^/]+\/?$/, '') || '/')
+  }
+  return (
+    <button type="button" className="backbtn" onClick={goBack} aria-label="Go back" title="Back">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+        <path d="M15 18l-6-6 6-6" />
+      </svg>
+      <span>Back</span>
+    </button>
   )
 }
 

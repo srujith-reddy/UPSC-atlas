@@ -1,7 +1,11 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
+import { useSendMessage } from '../MessageBar.jsx'
 
 const EMAIL = 'sruzyth@gmail.com'
+const SUBJECT = 'UPSCAtlas suggestion'
+// a mailto: link does nothing on computers without a mail app, so Gmail's web composer is offered instead
+const GMAIL = `https://mail.google.com/mail/?view=cm&fs=1&to=${EMAIL}&su=${encodeURIComponent(SUBJECT)}`
 
 const FEATURES = [
   { title: 'Interactive Atlas', text: 'India and World maps with state profiles, rivers, passes, protected areas, oceans, seas, straits and landforms, each with exam-ready notes.', to: '/essentials/maps' },
@@ -48,15 +52,51 @@ export default function About() {
             Write to me: every message is read, and the best ideas find their way into the app.</p>
         </div>
         <div className="about__mail">
-          <a className="about__address" href={`mailto:${EMAIL}?subject=${encodeURIComponent('UPSCAtlas suggestion')}`}>{EMAIL}</a>
-          <div className="about__mail-actions">
-            <a className="btn btn--primary" href={`mailto:${EMAIL}?subject=${encodeURIComponent('UPSCAtlas suggestion')}`}>Send an email</a>
-            <button type="button" className="btn" onClick={copy}>{copied ? 'Copied ✓' : 'Copy address'}</button>
+          <ContactForm />
+          <div className="about__mail-alt">
+            <span>Prefer email?</span>
+            <a className="about__address" href={`mailto:${EMAIL}?subject=${encodeURIComponent(SUBJECT)}`}>{EMAIL}</a>
+            <div className="about__mail-actions">
+              <a className="btn btn--sm" href={GMAIL} target="_blank" rel="noreferrer">Open in Gmail ↗</a>
+              <button type="button" className="btn btn--sm" onClick={copy}>{copied ? 'Copied ✓' : 'Copy address'}</button>
+            </div>
           </div>
         </div>
       </section>
 
       <p className="about__sign">Made with care by Srujith Reddy, for everyone walking the long road to the Civil Services.</p>
     </div>
+  )
+}
+
+function ContactForm() {
+  const { user, busy, sent, error, submit, reset, available } = useSendMessage()
+  if (!available) return null
+  if (sent) {
+    return (
+      <div className="about__sent" role="status">
+        <span aria-hidden>✓</span>
+        <div><strong>Thank you!</strong><p>Your message has reached me. I read every one.</p></div>
+        <button type="button" className="btn btn--sm" onClick={reset}>Write another</button>
+      </div>
+    )
+  }
+  return (
+    <form className="about__form" onSubmit={submit}>
+      <label className="about__form-label" htmlFor="about-message">Your message</label>
+      <textarea id="about-message" name="message" required maxLength={2000} rows={4}
+        placeholder="A suggestion, a wrong answer or date you spotted, or a feature you would like…" />
+      {!user && (
+        <div className="about__form-who">
+          <input name="name" maxLength={100} autoComplete="name" placeholder="Name (optional)" aria-label="Name (optional)" />
+          <input name="email" type="email" maxLength={254} autoComplete="email" placeholder="Email for a reply (optional)" aria-label="Email for a reply (optional)" />
+        </div>
+      )}
+      {error && <p className="about__form-error" role="alert">{error}</p>}
+      <div className="about__form-foot">
+        <span>{user ? `Sending as ${user.name || user.email}` : 'Only I can read messages.'}</span>
+        <button className="btn btn--primary" disabled={busy}>{busy ? 'Sending…' : 'Send message'}</button>
+      </div>
+    </form>
   )
 }

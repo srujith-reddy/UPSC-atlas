@@ -866,7 +866,8 @@ const FIELDS = [
   ['habitat', 'Protected in'], ['protected_area', 'Placed in'], ['origin', 'Associated with'], ['form', 'Form'], ['unesco', 'UNESCO'], ['gi', 'GI tag'], ['state', 'State / UT'], ['region', 'Region'], ['range', 'Range'], ['river', 'River'], ['rivers', 'Rivers meeting'],
   ['system', 'River system'], ['kind', 'Kind'], ['country', 'Country'], ['continent', 'Continent'],
   ['subregion', 'Sub-region'], ['ele_m', 'Elevation (m)'], ['ele', 'Elevation (m)'],
-  ['connects', 'Connects'], ['separates', 'Separates'], ['lat', 'Latitude'], ['lon', 'Longitude'], ['crosses', 'Passes through'],
+  ['connects', 'Connects'], ['separates', 'Separates'], ['neighbours', 'Bordering countries'], ['waters', 'Coastline on'],
+  ['coast_countries', 'Bordering countries'], ['adjoining', 'Adjoining water bodies'], ['lat', 'Latitude'], ['lon', 'Longitude'], ['crosses', 'Passes through'],
   ['ramsar_id', 'Ramsar site no.'], ['mab', 'UNESCO MAB network'], ['note', 'Note'],
   ['ele_high_m', 'Highest elevation (m)'], ['parent', 'Part of'],
 ]

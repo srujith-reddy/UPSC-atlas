@@ -1,0 +1,405 @@
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
+import { useSearchParams } from 'react-router-dom'
+import { CONVENTIONS, CONVENTION_GROUPS, ERAS, EVENTS, LANES } from '../data/climate-conventions.js'
+
+// Environment & climate conventions: a vertical timeline (left) and the same events as a flowchart by track (right).
+// Every line in the flowchart is a "led to" link with its reason; clicking any event or line opens the details.
+
+const BYID = new Map(EVENTS.map((e) => [e.id, e]))
+const LANE = new Map(LANES.map((l) => [l.id, l]))
+const CHILDREN = new Map(EVENTS.map((e) => [e.id, []]))
+for (const e of EVENTS) for (const [p, why] of e.from) CHILDREN.get(p).push([e.id, why])
+
+// chronological, and inside a year every event comes after the events it grew out of
+const ORDER = (() => {
+  const byYear = new Map()
+  EVENTS.forEach((e) => { if (!byYear.has(e.year)) byYear.set(e.year, []); byYear.get(e.year).push(e) })
+  const out = []
+  for (const y of [...byYear.keys()].sort((a, b) => a - b)) {
+    const list = byYear.get(y), ids = new Set(list.map((e) => e.id)), done = new Set()
+    const visit = (e) => {
+      if (done.has(e.id)) return
+      done.add(e.id)
+      for (const [p] of e.from) if (ids.has(p)) visit(BYID.get(p))
+      out.push(e)
+    }
+    list.forEach(visit)
+  }
+  return out
+})()
+const eraOf = (year) => ERAS.reduce((cur, era, i) => (year >= era.from ? i : cur), 0)
+const LINKS = EVENTS.reduce((n, e) => n + e.from.length, 0)
+
+function chainOf(id) {
+  const set = new Set([id])
+  const up = (x) => BYID.get(x).from.forEach(([p]) => { if (!set.has(p)) { set.add(p); up(p) } })
+  const down = (x) => CHILDREN.get(x).forEach(([c]) => { if (!set.has(c)) { set.add(c); down(c) } })
+  up(id); down(id)
+  return set
+}
+
+const ROW = 62, ERA_ROW = 70, NODE_TOP = 9, NODE_H = 44
+
+export default function EnvTimeline() {
+  const [params, setParams] = useSearchParams()
+  const view = params.get('view') === 'list' ? 'list' : 'flow'
+  const sel = BYID.has(params.get('e')) ? params.get('e') : null
+  const via = params.get('via')
+  const set = (patch, replace = true) => {
+    const next = new URLSearchParams(params)
+    for (const [k, v] of Object.entries(patch)) (v == null || v === '' ? next.delete(k) : next.set(k, v))
+    setParams(next, { replace })
+  }
+  const select = (id, viaId = null) => set({ e: id, via: viaId, view: null })
+
+  return (
+    <div className="env">
+      <header className="env-bar">
+        <div className="env-bar__title">
+          <h1>Environment &amp; Climate Conventions</h1>
+          <p>1945 to COP31 · {EVENTS.length} events · {LINKS} links, each with its reason · {CONVENTIONS.length} conventions</p>
+        </div>
+        <div className="env-tabs" role="tablist">
+          <button role="tab" aria-selected={view === 'flow'} className={view === 'flow' ? 'is-on' : ''} onClick={() => set({ view: null })}>Timeline &amp; flowchart</button>
+          <button role="tab" aria-selected={view === 'list'} className={view === 'list' ? 'is-on' : ''} onClick={() => set({ view: 'list' })}>All conventions</button>
+        </div>
+      </header>
+      {view === 'flow'
+        ? <Flow sel={sel} via={via} select={select} close={() => set({ e: null, via: null })} />
+        : <Directory open={(id) => select(id)} />}
+    </div>
+  )
+}
+
+function Flow({ sel, via, select, close }) {
+  const [hidden, setHidden] = useState(() => new Set())
+  const [query, setQuery] = useState('')
+  const [chain, setChain] = useState(false)
+  const scroller = useRef(null)
+  const flowRef = useRef(null)
+  const [flowW, setFlowW] = useState(0)
+
+  useLayoutEffect(() => {
+    const el = flowRef.current
+    if (!el) return
+    const ro = new ResizeObserver(() => setFlowW(el.clientWidth))
+    ro.observe(el)
+    setFlowW(el.clientWidth)
+    return () => ro.disconnect()
+  }, [])
+
+  const lanes = LANES.filter((l) => !hidden.has(l.id))
+  const chainSet = useMemo(() => (chain && sel ? chainOf(sel) : null), [chain, sel])
+  const q = query.trim().toLowerCase()
+  const visible = useMemo(() => ORDER.filter((e) => {
+    if (e.id === sel) return true
+    if (hidden.has(e.lane)) return false
+    if (chainSet && !chainSet.has(e.id)) return false
+    if (q && !`${e.title} ${e.place} ${e.what} ${e.year}`.toLowerCase().includes(q)) return false
+    return true
+  }), [hidden, chainSet, q, sel])
+
+  // rows: an era band before the first event of each era, then one row per event
+  const { rows, pos, height } = useMemo(() => {
+    const rows = [], pos = new Map()
+    let y = 0, era = -1
+    for (const e of visible) {
+      const ei = eraOf(e.year)
+      if (ei !== era) { rows.push({ era: ERAS[ei], y }); y += ERA_ROW; era = ei }
+      rows.push({ ev: e, y }); pos.set(e.id, y); y += ROW
+    }
+    return { rows, pos, height: y + 40 }
+  }, [visible])
+
+  const laneIdx = new Map(lanes.map((l, i) => [l.id, i]))
+  const laneW = lanes.length ? flowW / lanes.length : 0
+  const cx = (lane) => ((laneIdx.get(lane) ?? 0) + 0.5) * laneW
+  const nodeW = Math.max(40, laneW - 22)
+
+  const related = useMemo(() => {
+    if (!sel) return null
+    const e = BYID.get(sel)
+    return new Set([sel, ...e.from.map(([p]) => p), ...CHILDREN.get(sel).map(([c]) => c)])
+  }, [sel])
+
+  // flowchart lines
+  const edges = useMemo(() => {
+    if (!laneW) return []
+    const out = []
+    const lastInLane = new Map()
+    const prevSameLane = new Map() // id -> id of the previous visible event in the same lane
+    for (const e of visible) { prevSameLane.set(e.id, lastInLane.get(e.lane)); lastInLane.set(e.lane, e.id) }
+    let k = 0
+    for (const e of visible) {
+      for (const [p, why] of e.from) {
+        if (!pos.has(p) || !laneIdx.has(e.lane) || !laneIdx.has(BYID.get(p).lane)) continue
+        const pe = BYID.get(p)
+        const y1 = pos.get(p) + NODE_TOP + NODE_H, y2 = pos.get(e.id) + NODE_TOP
+        const x1 = cx(pe.lane), x2 = cx(e.lane)
+        let d
+        if (pe.lane === e.lane) {
+          if (prevSameLane.get(e.id) === p) d = `M${x1},${y1} V${y2}`
+          else {
+            // run down the gutter beside the lane so the line doesn't cross the boxes in between
+            const gx = x1 + nodeW / 2 + 4 + (k++ % 3) * 3
+            const a = pos.get(p) + NODE_TOP + NODE_H / 2, b = pos.get(e.id) + NODE_TOP + NODE_H / 2
+            d = `M${x1 + nodeW / 2},${a} Q${gx},${a} ${gx},${a + 8} V${b - 8} Q${gx},${b} ${x2 + nodeW / 2},${b}`
+          }
+        } else {
+          const m = Math.min(70, (y2 - y1) / 2)
+          d = `M${x1},${y1} C${x1},${y1 + m} ${x2},${y2 - m} ${x2},${y2}`
+        }
+        out.push({ key: `${p}>${e.id}`, p, c: e.id, why, d })
+      }
+    }
+    return out
+  }, [visible, pos, laneW, lanes.length])
+
+  // keep the selected event in view
+  useEffect(() => {
+    if (!sel || !scroller.current || !pos.has(sel)) return
+    const el = scroller.current, y = pos.get(sel) + 46
+    if (y < el.scrollTop + 40 || y + ROW > el.scrollTop + el.clientHeight - 20) el.scrollTo({ top: Math.max(0, y - el.clientHeight / 3), behavior: 'smooth' })
+  }, [sel, pos])
+
+  // arrow keys walk through the events, Escape closes
+  useEffect(() => {
+    const onKey = (ev) => {
+      if (ev.target.closest?.('input, textarea')) return
+      if (ev.key === 'Escape' && sel) { close(); return }
+      if (ev.key !== 'ArrowDown' && ev.key !== 'ArrowUp') return
+      const i = visible.findIndex((e) => e.id === sel)
+      const j = ev.key === 'ArrowDown' ? i + 1 : (i < 0 ? visible.length - 1 : i - 1)
+      if (visible[j]) { ev.preventDefault(); select(visible[j].id) }
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  })
+
+  const toggleLane = (id) => setHidden((h) => {
+    const n = new Set(h)
+    if (n.has(id)) n.delete(id)
+    else if (n.size < LANES.length - 1) n.add(id)
+    return n
+  })
+  const only = (id) => setHidden(new Set(LANES.filter((l) => l.id !== id).map((l) => l.id)))
+
+  let lastYear = null
+  return (
+    <div className={`env-body ${sel ? 'has-detail' : ''}`}>
+      <div className="env-tools">
+        <input className="env-search" type="search" placeholder="Search events: Kyoto, Ramsar, India, 1.5°C…" value={query} onChange={(e) => setQuery(e.target.value)} />
+        <div className="env-lanes" aria-label="Tracks">
+          {LANES.map((l) => (
+            <button key={l.id} className={`env-chip ${hidden.has(l.id) ? 'is-off' : ''}`} style={{ '--c': l.color }}
+              onClick={() => toggleLane(l.id)} onDoubleClick={() => only(l.id)} title={`${l.label}. Click to show/hide, double-click to show only this track.`}>
+              <i />{l.short}
+            </button>
+          ))}
+          {hidden.size > 0 && <button className="env-chip env-chip--all" onClick={() => setHidden(new Set())}>Show all</button>}
+        </div>
+        {sel && (
+          <label className="env-chain">
+            <input type="checkbox" checked={chain} onChange={(e) => setChain(e.target.checked)} />
+            Only the chain of “{BYID.get(sel).title.length > 28 ? `${BYID.get(sel).title.slice(0, 28)}…` : BYID.get(sel).title}”
+          </label>
+        )}
+      </div>
+
+      <div className="env-scroll" ref={scroller}>
+        <div className="env-heads">
+          <div className="env-heads__tl">Timeline</div>
+          <div className="env-heads__flow" style={{ gridTemplateColumns: `repeat(${lanes.length}, 1fr)` }}>
+            {lanes.map((l) => <span key={l.id} style={{ '--c': l.color }} title={l.label}><i />{l.short}</span>)}
+          </div>
+        </div>
+        <div className="env-grid" style={{ height }}>
+          <ol className="env-tl">
+            {rows.map((r) => {
+              if (r.era) return (
+                <li key={`era-${r.era.from}`} className="env-era" style={{ top: r.y, height: ERA_ROW }}>
+                  <b>{r.era.label}</b><span>{r.era.blurb}</span>
+                </li>
+              )
+              const e = r.ev, lane = LANE.get(e.lane)
+              const showYear = e.year !== lastYear
+              lastYear = e.year
+              return (
+                <li key={e.id} style={{ top: r.y, height: ROW, '--c': lane.color }}
+                  className={`env-tl__row ${sel === e.id ? 'is-sel' : ''} ${related && !related.has(e.id) ? 'is-dim' : ''}`}>
+                  <span className="env-tl__year">{showYear ? e.year : ''}</span>
+                  <button className="env-tl__item" onClick={() => select(e.id)}>
+                    <i className="env-tl__dot" />
+                    <span className="env-tl__text"><b>{e.title}</b><small>{e.place}</small></span>
+                  </button>
+                </li>
+              )
+            })}
+          </ol>
+          <div className="env-flow" ref={flowRef}>
+            <div className="env-flow__lanes" style={{ gridTemplateColumns: `repeat(${lanes.length}, 1fr)` }}>
+              {lanes.map((l) => <span key={l.id} style={{ '--c': l.color }} />)}
+            </div>
+            {rows.filter((r) => r.era).map((r) => <div key={r.era.from} className="env-flow__era" style={{ top: r.y, height: ERA_ROW }} />)}
+            <svg className="env-edges" width={flowW} height={height} aria-hidden>
+              <defs>
+                <marker id="env-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 z" fill="context-stroke" /></marker>
+              </defs>
+              {edges.map((ed) => {
+                const on = sel && (ed.p === sel || ed.c === sel)
+                const color = on ? LANE.get(BYID.get(ed.p === sel ? ed.c : ed.p).lane).color : undefined
+                return (
+                  <g key={ed.key} className={`env-edge ${on ? 'is-on' : ''} ${sel && !on ? 'is-dim' : ''} ${on && via === ed.p && ed.c === sel ? 'is-via' : ''}`}
+                    onClick={() => select(ed.c, ed.p)} style={color ? { '--c': color } : undefined}>
+                    <title>{`${BYID.get(ed.p).title} → ${BYID.get(ed.c).title}: ${ed.why}`}</title>
+                    <path className="env-edge__hit" d={ed.d} />
+                    <path className="env-edge__line" d={ed.d} markerEnd="url(#env-arrow)" />
+                  </g>
+                )
+              })}
+            </svg>
+            {visible.map((e) => laneIdx.has(e.lane) && laneW > 0 && (
+              <button key={e.id} className={`env-node ${sel === e.id ? 'is-sel' : ''} ${related && !related.has(e.id) ? 'is-dim' : ''} ${related?.has(e.id) && sel !== e.id ? 'is-rel' : ''}`}
+                style={{ top: pos.get(e.id) + NODE_TOP, height: NODE_H, left: cx(e.lane) - nodeW / 2, width: nodeW, '--c': LANE.get(e.lane).color }}
+                onClick={() => select(e.id)} title={`${e.year} · ${e.title}`}>
+                <span>{e.year}</span>{e.title}
+              </button>
+            ))}
+          </div>
+        </div>
+        {!visible.length && <p className="env-empty">No events match. Clear the search or show more tracks.</p>}
+      </div>
+
+      {sel && <Detail id={sel} via={via} select={select} close={close} chain={chain} setChain={setChain} order={visible} />}
+    </div>
+  )
+}
+
+function Detail({ id, via, select, close, chain, setChain, order }) {
+  const e = BYID.get(id), lane = LANE.get(e.lane)
+  const kids = CHILDREN.get(id)
+  const ref = useRef(null)
+  useEffect(() => { ref.current?.scrollTo({ top: 0 }) }, [id])
+  const i = order.findIndex((x) => x.id === id)
+  const prev = order[i - 1], next = order[i + 1]
+  const conv = CONVENTIONS.find((c) => c.event === id)
+  return (
+    <aside className="env-detail" ref={ref} style={{ '--c': lane.color }} aria-label={e.title}>
+      <div className="env-detail__top">
+        <span className="env-detail__lane"><i />{lane.label}</span>
+        <button className="env-detail__x" onClick={close} aria-label="Close">×</button>
+      </div>
+      <p className="env-detail__meta">{e.kind} · {e.date} · {e.place}</p>
+      <h2>{e.title}</h2>
+      <p className="env-detail__what">{e.what}</p>
+      {conv && (
+        <p className="env-detail__conv">
+          <b>{conv.binding ? 'Legally binding' : 'Not legally binding'}</b> · Adopted {conv.adopted}{conv.inForce !== '—' ? ` · In force ${conv.inForce}` : ''} · Secretariat: {conv.seat} · India: {conv.india}
+        </p>
+      )}
+
+      <h3>Why it happened</h3>
+      {e.from.length ? (
+        <ul className="env-links">
+          {e.from.map(([p, why]) => {
+            const pe = BYID.get(p)
+            return (
+              <li key={p} className={via === p ? 'is-via' : ''} style={{ '--c': LANE.get(pe.lane).color }}>
+                <button onClick={() => select(p)}><i /><span>{pe.year}</span> {pe.title}</button>
+                <p>{why}</p>
+              </li>
+            )
+          })}
+        </ul>
+      ) : <p className="env-detail__none">A starting point: it did not grow out of an earlier event on this timeline.</p>}
+
+      {e.outcomes.length > 0 && (<>
+        <h3>What came out of it</h3>
+        <ul className="env-detail__list">{e.outcomes.map((o) => <li key={o}>{o}</li>)}</ul>
+      </>)}
+
+      <h3>What it led to</h3>
+      {kids.length ? (
+        <ul className="env-links">
+          {kids.map(([c, why]) => {
+            const ce = BYID.get(c)
+            return (
+              <li key={c} style={{ '--c': LANE.get(ce.lane).color }}>
+                <button onClick={() => select(c, id)}><i /><span>{ce.year}</span> {ce.title}</button>
+                <p>{why}</p>
+              </li>
+            )
+          })}
+        </ul>
+      ) : <p className="env-detail__none">Nothing later on this timeline builds on it yet.</p>}
+
+      {e.upsc.length > 0 && (<>
+        <h3>Points for the exam</h3>
+        <ul className="env-detail__list env-detail__list--exam">{e.upsc.map((o) => <li key={o}>{o}</li>)}</ul>
+      </>)}
+
+      <label className="env-chain env-chain--detail">
+        <input type="checkbox" checked={chain} onChange={(ev) => setChain(ev.target.checked)} />
+        Show only this event’s chain (everything before and after it)
+      </label>
+      <div className="env-detail__nav">
+        <button disabled={!prev} onClick={() => prev && select(prev.id)}>← {prev ? prev.title : 'Start'}</button>
+        <button disabled={!next} onClick={() => next && select(next.id)}>{next ? next.title : 'End'} →</button>
+      </div>
+    </aside>
+  )
+}
+
+function Directory({ open }) {
+  const [group, setGroup] = useState('')
+  const [query, setQuery] = useState('')
+  const q = query.trim().toLowerCase()
+  const list = CONVENTIONS.filter((c) => (!group || c.group === group) && (!q || `${c.name} ${c.about} ${c.seat} ${c.india}`.toLowerCase().includes(q)))
+  return (
+    <div className="env-dir">
+      <div className="env-tools">
+        <input className="env-search" type="search" placeholder="Search conventions: Basel, Bonn, GMO…" value={query} onChange={(e) => setQuery(e.target.value)} />
+        <div className="env-lanes">
+          <button className={`env-chip ${group ? 'is-off' : ''}`} onClick={() => setGroup('')}>All ({CONVENTIONS.length})</button>
+          {CONVENTION_GROUPS.map((g) => (
+            <button key={g} className={`env-chip ${group && group !== g ? 'is-off' : ''} ${group === g ? 'is-pick' : ''}`} onClick={() => setGroup(group === g ? '' : g)}>
+              {g} ({CONVENTIONS.filter((c) => c.group === g).length})
+            </button>
+          ))}
+        </div>
+      </div>
+      <div className="env-dir__scroll">
+        {CONVENTION_GROUPS.map((g) => {
+          const items = list.filter((c) => c.group === g)
+          if (!items.length) return null
+          return (
+            <section key={g} className="env-dir__group">
+              <h2>{g}</h2>
+              <table className="env-table">
+                <thead><tr><th>Convention</th><th>Adopted</th><th>In force</th><th>Secretariat / HQ</th><th>India</th><th /></tr></thead>
+                <tbody>
+                  {items.map((c) => (
+                    <tr key={c.name}>
+                      <td>
+                        <b>{c.name}</b>
+                        {!c.binding && <span className="env-tag">Not binding</span>}
+                        <p>{c.about}</p>
+                      </td>
+                      <td data-l="Adopted">{c.adopted}</td>
+                      <td data-l="In force">{c.inForce}</td>
+                      <td data-l="Secretariat">{c.seat}</td>
+                      <td data-l="India">{c.india}</td>
+                      <td>{c.event && <button className="env-dir__go" onClick={() => open(c.event)}>On timeline →</button>}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </section>
+          )
+        })}
+        {!list.length && <p className="env-empty">No conventions match.</p>}
+        <p className="env-dir__note">Days to remember: World Wetlands Day 2 Feb · World Wildlife Day 3 Mar · International Day of Forests 21 Mar · Earth Day 22 Apr · Biodiversity Day 22 May · World Environment Day 5 Jun · Desertification and Drought Day 17 Jun · World Ozone Day 16 Sep.</p>
+      </div>
+    </div>
+  )
+}

@@ -10,6 +10,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 TAXONOMY = ROOT / "data/pyq/tag-taxonomy.json"
+STRUCTURE = ROOT / "data/pyq/topic-structure.json"
 PUBLIC = ROOT / "public/data/pyq"
 
 
@@ -19,6 +20,53 @@ def read_json(path):
 
 def write_json(path, data, *, indent=2):
     path.write_text(json.dumps(data, ensure_ascii=False, indent=indent) + "\n", encoding="utf-8")
+
+
+def question_text(question):
+    options = question.get("options") or []
+    return " ".join([question.get("stem", ""), *(o if isinstance(o, str) else str(o) for o in options)])
+
+
+def apply_structure(subjects, assignments, texts):
+    """Move GS questions from the classifier's micro-topics into the structured topics.
+
+    See scripts/pyq_topic_structure.py for how the structure is written and matched.
+    """
+    structure = {s["id"]: s["topics"] for s in read_json(STRUCTURE)["gs"]}
+    by_source = {}
+    for topics in structure.values():
+        for topic in topics:
+            for micro in topic["microTopics"]:
+                if "pattern" in micro:
+                    micro["regex"] = re.compile(micro["pattern"], re.IGNORECASE)
+            for source in topic["sources"]:
+                by_source.setdefault(source, []).append(topic)
+    for subject in subjects:
+        if subject["id"] not in structure:
+            continue
+        for topic in subject["topics"]:
+            for micro in topic["microTopics"]:
+                topics = by_source.get(micro["id"])
+                if not topics:
+                    raise ValueError(f"No structured topic takes {micro['id']}")
+                if not any("pattern" not in m for t in topics for m in t["microTopics"]):
+                    raise ValueError(f"No catch-all sub-topic for {micro['id']}")
+    for qid, assignment in assignments.items():
+        topics = by_source.get(assignment["microTopicId"])
+        if not topics:
+            continue
+        text = texts.get(qid, "")
+        chosen = next(((t, m) for t in topics for m in t["microTopics"]
+                       if "regex" in m and m["regex"].search(text)), None)
+        chosen = chosen or next((t, m) for t in topics for m in t["microTopics"] if "regex" not in m)
+        assignment["topicId"], assignment["microTopicId"] = chosen[0]["id"], chosen[1]["id"]
+    for subject in subjects:
+        if subject["id"] in structure:
+            subject["topics"] = [
+                {"id": t["id"], "label": t["label"],
+                 "microTopics": [{"id": m["id"], "label": m["label"]} for m in t["microTopics"]]}
+                for t in structure[subject["id"]]
+            ]
 
 
 def build_tags():
@@ -78,8 +126,10 @@ def build_tags():
             raise ValueError(f"Unknown unclassified tag in {paper}: {unclassified}")
 
         counts = Counter()
+        texts = {}
         for question in read_json(PUBLIC / f"{paper}.json")["questions"]:
             qid = question["id"]
+            texts[qid] = question_text(question)
             if qid in assignments[paper]:
                 raise ValueError(f"Duplicate question ID in {paper}: {qid}")
             key = f"{paper}/{qid}"
@@ -124,6 +174,7 @@ def build_tags():
             tagged_questions.extend((question, question.get("tag_method", "review-needed")) for question in archive)
         for question, method in tagged_questions:
             qid, tag = question["id"], question["microTopicId"]
+            texts[qid] = question_text(question)
             if qid in assignments[paper] or tag not in tags:
                 raise ValueError(f"Duplicate supplemental question or unknown tag: {qid} ({tag})")
             subject_id, topic_id = tags[tag]
@@ -132,6 +183,8 @@ def build_tags():
             }
             counts[method] += 1
 
+        if paper == "gs":
+            apply_structure(catalog[paper], assignments[paper], texts)
         print(f"{paper}: {len(assignments[paper])} questions, {len(parent_ids)} topics, {len(tags)} micro-topics, {dict(counts)}")
 
     if unused := set(overrides) - used_overrides:

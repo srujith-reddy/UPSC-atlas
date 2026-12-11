@@ -628,6 +628,189 @@ export const AMENDMENTS = [
   [106, 2023, 'Reserved one-third of seats for women in the Lok Sabha, State Assemblies and the Delhi Assembly'],
 ]
 
+// What each Amendment Act changed, one provision per line, for Acts that did more than one thing.
+// Acts not listed here made a single change, given in AMENDMENTS above.
+export const AMENDMENT_PROVISIONS = {
+  1: [
+    'Empowered the State to make special provisions for socially and educationally backward classes (Article 15(4))',
+    'Added public order, friendly relations with foreign States and incitement to an offence as grounds for restricting free speech, and required the restrictions to be “reasonable” (Article 19(2))',
+    'Saved laws providing for the acquisition of estates from challenge under Fundamental Rights (Article 31A)',
+    'Added the Ninth Schedule to protect land reform laws from judicial review (Article 31B)',
+    'Provided that State trading and nationalisation cannot be invalidated as violating the right to trade (Article 19(6))',
+  ],
+  4: [
+    'Made the adequacy of compensation for acquired property non-justiciable (Article 31(2))',
+    'Widened the scope of Article 31A and added more Acts to the Ninth Schedule',
+    'Enabled the State to nationalise any trade (Article 305)',
+  ],
+  7: [
+    'Abolished the classification of States into Part A, B, C and D and reorganised them into 14 States and 6 Union territories',
+    'Extended the jurisdiction of High Courts to Union territories',
+    'Provided for a common High Court for two or more States',
+    'Provided for the appointment of additional and acting judges of High Courts',
+  ],
+  14: [
+    'Incorporated Puducherry in the Union as a Union territory',
+    'Empowered Parliament to create legislatures and councils of ministers for certain Union territories (Article 239A)',
+  ],
+  15: [
+    'Raised the retirement age of High Court judges from 60 to 62',
+    'Enabled High Courts to issue writs to anyone outside their territory if the cause of action arises within it (Article 226(1A))',
+    'Provided for retired High Court judges to act as judges of the same court',
+    'Enabled a retired High Court judge to act as an ad hoc judge of the Supreme Court',
+    'Provided a compensatory allowance for judges transferred from one High Court to another',
+    'Laid down the procedure for deciding the age of Supreme Court and High Court judges',
+  ],
+  16: [
+    'Added “sovereignty and integrity of India” as a ground for restricting the freedoms of Article 19',
+    'Added upholding the sovereignty and integrity of India to the oaths in the Third Schedule',
+  ],
+  17: [
+    'Barred acquisition of land under personal cultivation unless market-value compensation is paid',
+    'Added 44 more Acts to the Ninth Schedule',
+  ],
+  24: [
+    'Affirmed Parliament’s power to amend any part of the Constitution, including Fundamental Rights (Articles 13 and 368)',
+    'Made it compulsory for the President to give assent to Constitution Amendment Bills',
+  ],
+  25: [
+    'Curtailed the right to property, replacing “compensation” with “amount”',
+    'Provided that laws giving effect to Article 39(b) and (c) cannot be challenged under Articles 14, 19 and 31 (Article 31C)',
+  ],
+  27: [
+    'Provided for Mizoram and Arunachal Pradesh as Union territories',
+    'Empowered the administrators of certain Union territories to issue ordinances (Article 239B)',
+  ],
+  38: [
+    'Made the declaration of a national emergency non-justiciable',
+    'Made ordinances of the President, Governors and UT administrators non-justiciable',
+    'Allowed the President to proclaim national emergencies on different grounds at the same time',
+  ],
+  39: [
+    'Placed disputes over the election of the President, Vice-President, Prime Minister and Speaker beyond the courts',
+    'Added certain Central Acts to the Ninth Schedule',
+  ],
+  40: [
+    'Empowered Parliament to specify the limits of territorial waters, the continental shelf, the EEZ and maritime zones',
+    'Added more Acts, mostly land reform laws, to the Ninth Schedule',
+  ],
+  42: [
+    'Added “Socialist”, “Secular” and “Integrity” to the Preamble',
+    'Added the Fundamental Duties (Part IVA, Article 51A)',
+    'Made the President bound by the advice of the Council of Ministers',
+    'Provided for administrative and other tribunals (Part XIVA, Articles 323A and 323B)',
+    'Froze the seats in the Lok Sabha and State Assemblies on the 1971 census till 2001',
+    'Placed Constitutional amendments beyond judicial review',
+    'Curtailed the judicial review and writ jurisdiction of the Supreme Court and High Courts',
+    'Raised the term of the Lok Sabha and State Assemblies from five to six years',
+    'Shielded laws implementing any Directive Principle from challenge for violating some Fundamental Rights',
+    'Empowered Parliament to make laws against anti-national activities that override Fundamental Rights (Article 31D)',
+    'Added three Directive Principles: free legal aid, workers’ participation in management and protection of the environment (39A, 43A, 48A)',
+    'Allowed a national emergency to be proclaimed in only a part of India',
+    'Extended a single spell of President’s Rule in a State from six months to one year',
+    'Empowered the Centre to deploy its armed forces in a State to deal with law and order',
+    'Moved education, forests, protection of wild animals and birds, weights and measures, and administration of justice to the Concurrent List',
+    'Did away with the requirement of quorum in Parliament and State Legislatures',
+    'Empowered Parliament to decide the rights and privileges of its members and committees from time to time',
+    'Provided for the creation of an All-India Judicial Service',
+    'Removed a civil servant’s right to make a representation at the penalty stage after an inquiry',
+  ],
+  43: [
+    'Restored the judicial review and writ jurisdiction of the Supreme Court and High Courts curtailed by the 42nd Amendment',
+    'Took away Parliament’s special power to make laws against anti-national activities (omitted Article 31D)',
+  ],
+  44: [
+    'Restored the five-year term of the Lok Sabha and State Assemblies',
+    'Restored the requirement of quorum in Parliament and State Legislatures',
+    'Dropped the reference to the British House of Commons in the provisions on parliamentary privileges',
+    'Protected newspapers publishing true reports of the proceedings of Parliament and State Legislatures (Article 361A)',
+    'Let the President send the Cabinet’s advice back once for reconsideration; the reconsidered advice is binding',
+    'Made the satisfaction of the President, Governor and UT administrators in issuing ordinances justiciable again',
+    'Replaced “internal disturbance” with “armed rebellion” as a ground for a national emergency',
+    'Allowed a national emergency only on the written recommendation of the Cabinet',
+    'Required Parliament to approve a national emergency by special majority within one month, and let the Lok Sabha end it by resolution',
+    'Provided that Article 19 freedoms are suspended only in an emergency declared on grounds of war or external aggression',
+    'Provided that the rights in Articles 20 and 21 cannot be suspended during a national emergency',
+    'Removed the right to property from Fundamental Rights and made it a legal right (Article 300A)',
+    'Restored the courts’ power to decide election disputes of the President, Vice-President, Prime Minister and Speaker',
+  ],
+  56: [
+    'Gave statehood to Goa with special provisions (Article 371I)',
+    'Made Daman and Diu a separate Union territory',
+  ],
+  59: [
+    'Allowed a national emergency in Punjab on the ground of internal disturbance',
+    'Allowed President’s Rule in Punjab to be extended up to three years',
+  ],
+  69: [
+    'Renamed the Union territory of Delhi as the National Capital Territory of Delhi (Article 239AA)',
+    'Provided a Legislative Assembly and a Council of Ministers for Delhi',
+  ],
+  73: [
+    'Added Part IX, “The Panchayats” (Articles 243 to 243O)',
+    'Added the Eleventh Schedule with 29 functional items for Panchayats',
+    'Provided a three-tier Panchayati Raj system at the village, intermediate and district levels',
+    'Reserved at least one-third of Panchayat seats and chairperson posts for women',
+    'Fixed a five-year term for Panchayats, with fresh elections within six months of a dissolution',
+    'Provided for a State Election Commission for Panchayat elections (Article 243K)',
+    'Provided for a State Finance Commission every five years to review Panchayat finances (Article 243I)',
+  ],
+  74: [
+    'Added Part IXA, “The Municipalities” (Articles 243P to 243ZG)',
+    'Added the Twelfth Schedule with 18 functional items for Municipalities',
+    'Provided for three types of urban bodies: Nagar Panchayat, Municipal Council and Municipal Corporation',
+    'Reserved at least one-third of seats in Municipalities for women',
+    'Provided for Ward Committees in larger municipalities (Article 243S)',
+    'Provided for District and Metropolitan Planning Committees (Articles 243ZD and 243ZE)',
+  ],
+  84: [
+    'Extended the freeze on the readjustment of seats in the Lok Sabha and State Assemblies till after 2026',
+    'Allowed constituencies to be readjusted and rationalised on the 1991 census',
+  ],
+  86: [
+    'Made free and compulsory education for children of 6 to 14 years a Fundamental Right (Article 21A)',
+    'Changed Article 45 to early childhood care and education for children below six years',
+    'Added a Fundamental Duty for parents to provide opportunities for education to children of 6 to 14 years (Article 51A(k))',
+  ],
+  89: [
+    'Split the National Commission for SCs and STs into two bodies',
+    'Set up a separate National Commission for Scheduled Tribes (Article 338A)',
+  ],
+  91: [
+    'Capped the Council of Ministers at 15% of the Lok Sabha, and in a State at 15% of the Assembly (Articles 75(1A) and 164(1A))',
+    'Required a State Council of Ministers of at least 12, including the Chief Minister',
+    'Barred a member disqualified for defection from becoming a minister or holding a remunerative political post',
+    'Removed the Tenth Schedule exemption for a “split” of one-third of a legislature party',
+  ],
+  97: [
+    'Made the right to form co-operative societies a Fundamental Right (Article 19(1)(c))',
+    'Added a Directive Principle on promoting co-operative societies (Article 43B)',
+    'Added Part IXB, “The Co-operative Societies” (Articles 243ZH to 243ZT)',
+  ],
+  101: [
+    'Gave Parliament and State Legislatures concurrent power to levy the Goods and Services Tax (Article 246A)',
+    'Provided for Integrated GST levied by the Centre on inter-State supplies (Article 269A)',
+    'Set up the GST Council (Article 279A)',
+    'Provided compensation to States for revenue lost to GST for five years',
+  ],
+  102: [
+    'Gave constitutional status to the National Commission for Backward Classes (Article 338B)',
+    'Empowered the President to specify the socially and educationally backward classes of each State (Article 342A)',
+  ],
+  103: [
+    'Allowed up to 10% reservation for economically weaker sections in educational institutions, including private ones (Article 15(6))',
+    'Allowed up to 10% reservation for economically weaker sections in public employment (Article 16(6))',
+  ],
+  104: [
+    'Extended the reservation of seats for SCs and STs in the Lok Sabha and Assemblies to 2030',
+    'Ended the nomination of Anglo-Indians to the Lok Sabha and State Assemblies',
+  ],
+  106: [
+    'Reserved one-third of seats in the Lok Sabha, State Assemblies and the Delhi Assembly for women, including seats reserved for SCs and STs (Articles 239AA, 330A and 332A)',
+    'Made the women’s reservation take effect after the delimitation that follows the next census, for 15 years',
+  ],
+}
+
 export const ordinal = (n) => {
   const s = n % 100 >= 11 && n % 100 <= 13 ? 'th' : ({ 1: 'st', 2: 'nd', 3: 'rd' }[n % 10] || 'th')
   return `${n}${s}`

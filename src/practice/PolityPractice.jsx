@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { POLITY_MODULES, CONSTITUTION_PDF } from '../data/polity-bank.js'
 import { shuffle } from '../shuffle.js'
-import { Chips, COUNT_CHOICES, Report, TIME_CHOICES, TimerBar, getBest, useAnswerKeys, useCountdown, useStored } from './kit.jsx'
+import { Chips, CountField, Report, TIME_CHOICES, TimerBar, getBest, useAnswerKeys, useCountdown, useStored } from './kit.jsx'
 
 const STYLES = [['mixed', 'Mixed'], ['forward', 'Find the Article'], ['reverse', 'Find the provision']]
 const LETTERS = 'ABCD'
@@ -10,9 +10,12 @@ const LETTERS = 'ABCD'
 const answerText = (module, a) => (module.label ? `${module.label} ${a}` : a)
 
 // The three items nearest to this one in its chapter (by position, so by Article number): the ones people mix up
+// Items that share the answer (several changes made by one Amendment) are never offered as wrong options.
 function lookAlikes(items, i) {
-  const near = items.map((it, j) => [it, Math.abs(i - j) + Math.random() * 1.5]).filter(([, d], j) => j !== i)
-    .sort((a, b) => a[1] - b[1]).slice(0, 5).map(([it]) => it)
+  const seen = new Set([items[i][0]])
+  const near = items.map((it, j) => [it, Math.abs(i - j) + Math.random() * 1.5])
+    .sort((a, b) => a[1] - b[1]).map(([it]) => it)
+    .filter((it) => !seen.has(it[0]) && seen.add(it[0])).slice(0, 5)
   return shuffle(near).slice(0, 3)
 }
 
@@ -25,7 +28,7 @@ function buildRound(module, chapters, { count, style }) {
       const others = lookAlikes(ch.items, i)
       const opts = shuffle([item, ...others])
       qs.push({
-        id: `${ch.id}:${answer}`, chapter: ch.name, answer, provision, meta, reverse,
+        id: `${ch.id}:${answer}:${i}`, chapter: ch.name, answer, provision, meta, reverse,
         prompt: reverse ? module.reverse(answer) : module.ask,
         statement: reverse ? answerText(module, answer) : provision,
         options: opts.map(([a, p]) => (reverse ? p : answerText(module, a))),
@@ -73,7 +76,7 @@ export default function PolityPractice() {
 
           <div className="px-settings">
             <Chips label="Time per question" value={seconds} options={TIME_CHOICES} onChange={setSeconds} />
-            <Chips label="Questions" value={count} options={COUNT_CHOICES} onChange={setCount} />
+            <CountField value={count} onChange={setCount} />
             {!module.oneWay && <Chips label="Ask" value={style} options={STYLES} onChange={setStyle} />}
           </div>
 
@@ -158,7 +161,7 @@ function Round({ run, setRun, module, seconds }) {
     return () => clearTimeout(t)
   }, [timed, answered]) // eslint-disable-line react-hooks/exhaustive-deps
   const choose = (i) => { if (!answered) { setChoice(i); setPickedAt(performance.now()) } }
-  useAnswerKeys(q.options.length, choose, answered ? (timed ? null : next) : (!timed && choice != null ? () => grade(choice, pickedAt) : null), true)
+  useAnswerKeys(q.options.length, choose, answered ? next : timed ? () => { grade(choice, pickedAt); next() } : choice != null ? () => grade(choice, pickedAt) : null, true)
 
   const last = run.index === run.questions.length - 1
   const long = q.reverse
@@ -193,6 +196,14 @@ function Round({ run, setRun, module, seconds }) {
               {!answered
                 ? <button type="button" className="btn btn--primary" disabled={choice == null} onClick={() => grade(choice, pickedAt)}>Check</button>
                 : <button type="button" className="btn btn--primary" onClick={next} autoFocus>{last ? 'See report' : 'Next'} <kbd>↵</kbd></button>}
+            </div>
+          )}
+          {timed && (
+            <div className="pb-actions">
+              {/* timed: Next locks in the current choice (or skips) and moves straight on */}
+              <button type="button" className="btn btn--primary" onClick={() => { if (!answered) grade(choice, pickedAt); next() }}>
+                {last ? 'See report' : 'Next'} <kbd>↵</kbd>
+              </button>
             </div>
           )}
           {timed && !answered && <p className="px-hint">{choice == null ? 'Tap a bubble, or press A–D, before they land.' : 'Answer chosen. You can switch until the bubbles land.'}</p>}

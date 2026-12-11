@@ -1341,7 +1341,7 @@ def build_world():
     # seas, gulfs, bays, straits, channels: boundaries + label points (straits/channels kept at every rank)
     mapshaper(os.path.join(RAW, "ne_10m_geography_marine_polys.geojson"),
               "-filter", "!!name && featurecla != 'generic' && (scalerank <= 6 || featurecla == 'strait' || featurecla == 'channel' || featurecla == 'gulf')",
-              "-each", "kind=featurecla, rank=scalerank, src='ne', name = name == 'Bab el Mandeb' ? 'Bab-el-Mandeb Strait' : name == 'Bosporus' ? 'Bosporus Strait' : name == 'Estrecho de Magellanes' ? 'Strait of Magellan' : name",
+              "-each", "kind=name == 'Dardanelles' ? 'strait' : featurecla, rank=name == 'Dardanelles' ? 5 : scalerank, src='ne', name = name == 'Bab el Mandeb' ? 'Bab-el-Mandeb Strait' : name == 'Bosporus' ? 'Bosporus Strait' : name == 'Dardanelles' ? 'Dardanelles Strait' : name == 'Estrecho de Magellanes' ? 'Strait of Magellan' : name",
               "-filter-fields", "name,kind,rank,src", "-simplify", "dp", "interval=2500", "keep-shapes",
               "-o", "format=geojson", "precision=0.01", os.path.join(w, "marine_polys.geojson"))
     mapshaper(os.path.join(w, "marine_polys.geojson"), "-points", "inner",

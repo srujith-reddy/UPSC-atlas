@@ -348,6 +348,9 @@ export default function TimelinePage() {
     setParams(next)
   }
   const select = (e, p) => go(e, p)
+  // a bar clicked on the timeline is already on screen: keep the view where it is
+  const pickedOnBar = useRef(false)
+  const selectOnBar = (e, p) => { pickedOnBar.current = true; go(e, p) }
   // "Open notes" in the event player: the study page of the event, scrolled to it (its words marked)
   const openNotes = (e, p, text, dim) => {
     const next = new URLSearchParams()
@@ -371,6 +374,7 @@ export default function TimelinePage() {
 
   // keep the selection in view on the timeline; start study pages at the top
   useEffect(() => {
+    if (pickedOnBar.current) { pickedOnBar.current = false; return }
     const a = yearToU(part?.start ?? entry.start), b = yearToU(part?.end ?? entry.end)
     if (entry.lane !== 'theme' && selectedEntry) setView(([v0, v1]) => (a >= v0 && b <= v1 ? [v0, v1] : (() => {
       const span = Math.max(v1 - v0, (b - a) * 1.6)
@@ -449,7 +453,7 @@ export default function TimelinePage() {
 
       {mode === 'tl' ? (
         <div className="tp-tl">
-          <TimelineBar tracks={TRACKS} links={LINKS} selected={{ entry: entry.id, part: part?.id }} onSelect={select} onOpenNotes={openNotes} mode={timelineMode} onModeChange={changeTimelineMode} view={view} setView={setView} />
+          <TimelineBar tracks={TRACKS} links={LINKS} selected={{ entry: entry.id, part: part?.id }} onSelect={selectOnBar} onOpenNotes={openNotes} mode={timelineMode} onModeChange={changeTimelineMode} view={view} setView={setView} />
         </div>
       ) : (
         <div className={`tp-study ${mapOpen ? '' : 'is-nomap'}`} ref={scroller}>

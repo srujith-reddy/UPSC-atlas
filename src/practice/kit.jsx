@@ -4,7 +4,33 @@ import { recordRound } from '../progress.js'
 // Shared pieces of the Practice games: option chips, the score bar, the answer timer and the results screen.
 
 export const TIME_CHOICES = [[0, 'Off'], [10, '10 s'], [20, '20 s'], [30, '30 s'], [45, '45 s']]
-export const COUNT_CHOICES = [[10, '10'], [20, '20'], [0, 'All']]
+export const COUNT_CHOICES = [[5, '5'], [10, '10'], [20, '20'], [0, 'All']]
+export const MAX_COUNT = 500
+
+// Questions per set: the presets, or any number typed into the box (0 = all)
+export function CountField({ value, onChange, disabled }) {
+  const preset = COUNT_CHOICES.some(([v]) => v === value)
+  const [text, setText] = useState(preset ? '' : String(value))
+  const commit = (raw) => {
+    const n = Math.round(Number(raw))
+    if (Number.isFinite(n) && n >= 1) onChange(Math.min(n, MAX_COUNT))
+  }
+  return (
+    <div className="px-field">
+      <span className="px-field__label" id="px-count-label">Questions</span>
+      <div className="px-chips" role="radiogroup" aria-labelledby="px-count-label">
+        {COUNT_CHOICES.map(([v, label]) => (
+          <button key={v} type="button" role="radio" aria-checked={value === v} disabled={disabled}
+            className={value === v ? 'is-on' : ''} onClick={() => { setText(''); onChange(v) }}>{label}</button>
+        ))}
+        <label className={`px-chips__custom${preset ? '' : ' is-on'}`}>
+          <input type="number" aria-label="Custom number of questions" inputMode="numeric" min="1" max={MAX_COUNT} placeholder="Custom" value={text} disabled={disabled}
+            onChange={(e) => { setText(e.target.value); commit(e.target.value) }} />
+        </label>
+      </div>
+    </div>
+  )
+}
 
 export function Chips({ label, value, options, onChange, disabled }) {
   return (

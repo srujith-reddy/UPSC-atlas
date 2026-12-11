@@ -7,14 +7,13 @@ import { useAccount } from './AccountContext.jsx'
 
 const WAIT_MS = 30_000 // between two messages from the same browser
 
-export default function MessageBar() {
+// Sends the form's message (and optional name and email) to the `messages` table; shared with the About page
+export function useSendMessage() {
   const { user } = useAccount()
   const { pathname } = useLocation()
-  const [open, setOpen] = useState(false)
   const [busy, setBusy] = useState(false)
   const [sent, setSent] = useState(false)
   const [error, setError] = useState('')
-  if (!supabase) return null
 
   async function submit(event) {
     event.preventDefault()
@@ -36,6 +35,14 @@ export default function MessageBar() {
     try { localStorage.setItem('upscatlas.lastMessage', String(Date.now())) } catch { /* the wait is a courtesy */ }
     setSent(true)
   }
+  const reset = () => { setSent(false); setError('') }
+  return { user, busy, sent, error, submit, reset, available: Boolean(supabase) }
+}
+
+export default function MessageBar() {
+  const [open, setOpen] = useState(false)
+  const { user, busy, sent, error, submit, reset, available } = useSendMessage()
+  if (!available) return null
 
   return (
     <footer className="msgbar">
@@ -44,13 +51,13 @@ export default function MessageBar() {
           <div className="msgbar__row">
             <span className="msgbar__icon" aria-hidden><ChatIcon /></span>
             <p className="msgbar__text"><strong>Feedback, a mistake, or an idea?</strong> Send a message straight to the creator of UPSCAtlas.</p>
-            <button type="button" className="btn btn--primary msgbar__open" onClick={() => { setOpen(true); setSent(false); setError('') }}>Write a message</button>
+            <button type="button" className="btn btn--primary msgbar__open" onClick={() => { setOpen(true); reset() }}>Write a message</button>
           </div>
         ) : sent ? (
           <div className="msgbar__row msgbar__done" role="status">
             <span className="msgbar__icon msgbar__icon--ok" aria-hidden>✓</span>
             <p className="msgbar__text"><strong>Thank you!</strong> Your message has reached the creator.</p>
-            <button type="button" className="btn" onClick={() => { setOpen(false); setSent(false) }}>Close</button>
+            <button type="button" className="btn" onClick={() => { setOpen(false); reset() }}>Close</button>
           </div>
         ) : (
           <form className="msgbar__form" onSubmit={submit}>

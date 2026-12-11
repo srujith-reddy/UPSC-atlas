@@ -14,12 +14,26 @@ const NAV = {
   home: ['/', 'Home'], prelims: ['/prelims', 'Prelims'], mains: ['/mains', 'Mains'], essentials: ['/essentials', 'Essentials'],
   pyq: ['/prelims/pyq', 'Prelims PYQs'], india: ['/essentials/maps/india', 'India map'], world: ['/essentials/maps/world', 'World map'],
   timeline: ['/essentials/timeline', 'History timeline (ancient & medieval)'],
+  climate: ['/essentials/environment', 'Environment & climate conventions'], environment: ['/essentials/environment', 'Environment & climate conventions'], conventions: ['/essentials/environment?view=list', 'All environment conventions'],
+  map: ['/essentials/maps/india', 'India map'], maps: ['/essentials/maps/india', 'India map'], indiamap: ['/essentials/maps/india', 'India map'],
+  worldmap: ['/essentials/maps/world', 'World map'],
   practice: ['/essentials/practice', 'Practice: map and polity rounds'], polity: ['/essentials/practice/polity', 'Polity Recall'],
+  mappractice: ['/essentials/maps/india/practice', 'Map practice · India'], indiapractice: ['/essentials/maps/india/practice', 'Map practice · India'],
+  worldpractice: ['/essentials/maps/world/practice', 'Map practice · World'],
+  recall: ['/prelims/active-recall', 'Active Recall'], activerecall: ['/prelims/active-recall', 'Active Recall'],
+  syllabus: ['/prelims/syllabus', 'Prelims syllabus'],
 }
 
 const key = (s) => s.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]/g, '')
 const GROUPS = [...INDIA_LAYERS, ...WORLD_LAYERS]
 const ITEMS = GROUPS.flatMap((g) => g.items)
+// which map (India or World) has each layer: some layers exist on only one of them
+const MAP_IDS = {
+  india: new Set(INDIA_LAYERS.flatMap((g) => g.items.map((i) => i.id))),
+  world: new Set(WORLD_LAYERS.flatMap((g) => g.items.map((i) => i.id))),
+}
+const MAP_NAMES = { india: 'India', world: 'World' }
+const mapsOf = (ids) => Object.keys(MAP_IDS).filter((m) => ids.some((id) => MAP_IDS[m].has(id) || id.startsWith('__')))
 
 // name -> { ids, label }. Hand-picked short names first; the rest come from layer ids, labels and section names.
 function buildNames() {
@@ -94,7 +108,7 @@ function resolve(word) {
 
 // "/river-tr", "/np tr, lakes", "/national parks + tiger reserves - ramsar sites"
 function parseLayerList(text, mode) {
-  const on = [], off = [], labels = { on: [], off: [] }
+  const on = [], off = [], labels = { on: [], off: [] }, shown = []
   const chunks = [...text.matchAll(/([+\-,]?)\s*([^+\-,]*)/g)].filter((m) => m[0].trim())
   if (!chunks.length) return { error: 'Name a layer, e.g. /river, /np-tr, /only water' }
   for (const [, op, raw] of chunks) {
@@ -111,15 +125,28 @@ function parseLayerList(text, mode) {
     const neg = op === '-'
     if (neg && mode === 'only') return { error: '“-” cannot be used with /only (it already hides everything else)' }
     for (const f of found) {
-      (neg ? off : on).push(...f.ids)
+      if (!neg) shown.push(f)
+      ;(neg ? off : on).push(...f.ids)
       labels[neg ? 'off' : 'on'].push(f.label)
+    }
+  }
+  // layers that live on different maps cannot be shown together: say so instead of opening a map that lacks some
+  let maps = Object.keys(MAP_IDS)
+  for (const f of shown) maps = maps.filter((m) => mapsOf(f.ids).includes(m))
+  if (!maps.length) {
+    const byMap = Object.keys(MAP_IDS).map((m) => [m, [...new Set(shown.filter((f) => mapsOf(f.ids).length === 1 && mapsOf(f.ids)[0] === m).map((f) => f.label))]])
+      .filter(([, ls]) => ls.length)
+    return {
+      error: `Can't show these together: ${byMap.map(([m, ls]) => `${ls.join(', ')} ${ls.length > 1 ? 'are' : 'is'} only on the ${MAP_NAMES[m]} map`).join(', while ')}. Run them as separate commands.`,
+      conflict: true,
     }
   }
   const u = (xs) => [...new Set(xs)].join(', ')
   const cap = (x) => x.charAt(0).toUpperCase() + x.slice(1)
   const text2 = mode === 'only' ? `Show only ${u(labels.on)}`
     : [labels.on.length && `Show ${u(labels.on)}`, labels.off.length && `hide ${u(labels.off)}`].filter(Boolean).join('; ')
-  return { layers: { mode, on: [...new Set(on)], off: [...new Set(off)] }, text: cap(text2) }
+  const map = maps.length === 1 ? maps[0] : null
+  return { layers: { mode, on: [...new Set(on)], off: [...new Set(off)] }, map, text: cap(text2) + (map ? ` (${MAP_NAMES[map]} map)` : '') }
 }
 
 // States / UTs (names as in india/states.geojson) and common short forms. Codes that clash with layer names
@@ -273,7 +300,7 @@ export function parseCommand(raw) {
 
 const HINTS = [
   ['/prelims', 'Go to Prelims'], ['/mains', 'Go to Mains'], ['/essentials', 'Go to Essentials'],
-  ['/india', 'India map'], ['/world', 'World map'], ['/timeline', 'History timeline (ancient & medieval)'], ['/fill', 'Map: switch on every layer'], ['/timer', 'Timer: scroll to set the time, then start (/timer 25 for 25 min)'],
+  ['/map', 'India map'], ['/world', 'World map'], ['/practice', 'Practice rounds'], ['/recall', 'Active Recall'], ['/timeline', 'History timeline (ancient & medieval)'], ['/fill', 'Map: switch on every layer'], ['/timer', 'Timer: scroll to set the time, then start (/timer 25 for 25 min)'],
   ['/river-tr', 'Show rivers, hide tiger reserves'], ['/rivers+tr+br-ramsar', '+ shows a layer, - hides it'],
   ['/onlyriver', 'Show only rivers'], ['/only water', 'Show only one section'],
   ['/show ', 'Show a feature and zoom to it: /show Kaziranga'], ['/hide ', 'Hide features: /hide ganga, yamuna'],
@@ -300,10 +327,17 @@ const GUIDE = [
   ]],
   ['Go to', [
     ['/pyq', 'Prelims previous year questions'],
-    ['/india', 'India map'], ['/world', 'World map'],
+    ['/map', 'India map (/india)'], ['/world', 'World map'],
     ['/timeline', 'History timeline (ancient & medieval)'],
-    ['/practice', 'Practice: timed map and polity rounds'], ['/polity', 'Polity Recall'],
+    ['/climate', 'Environment & climate conventions (/conventions for the list)'],
+    ['/syllabus', 'Prelims syllabus'],
     ['/prelims', 'Prelims'], ['/mains', 'Mains'], ['/essentials', 'Essentials'], ['/home', 'Home'],
+  ]],
+  ['Practice', [
+    ['/practice', 'All practice rounds'],
+    ['/mappractice', 'Map practice · India (/worldpractice for the world)'],
+    ['/polity', 'Polity Recall: Articles, Amendments, Parts, Schedules'],
+    ['/recall', 'Active Recall: chapter-wise questions'],
   ]],
   ['Tools', [
     ['/timer', 'Study timer: scroll to set the time, then start'],
@@ -465,11 +499,14 @@ export default function CommandBar() {
     }
     // map commands act on the open map; otherwise open the India map first
     const kind = r.features ? 'features' : 'layers'
-    if (pathname.startsWith('/essentials/maps')) {
+    const onMap = /^\/essentials\/maps(\/(india|world))?\/?$/.test(pathname)
+    const current = pathname.includes('/world') ? 'world' : 'india'
+    if (onMap && (!r.map || r.map === current)) {
       window.dispatchEvent(new CustomEvent(`atlas:${kind}`, { detail: r[kind] }))
     } else {
+      // layers found on only one map open that map; everything else opens the India map
       window[kind === 'features' ? '__atlasPendingFeatures' : '__atlasPendingLayers'] = r[kind]
-      navigate('/essentials/maps/india')
+      navigate(`/essentials/maps/${r.map ?? (onMap ? current : 'india')}`)
     }
     if (!r.features) setMsg({ tone: 'ok', text: r.text })  // feature results come back from the map
   }

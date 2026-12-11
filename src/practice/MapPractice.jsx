@@ -3,11 +3,11 @@ import { Link, useNavigate, useParams } from 'react-router-dom'
 import maplibregl from 'maplibre-gl'
 import { FONT, INDIA_LAYERS, VIEWS, WORLD_LAYERS } from '../maps/config.js'
 import { baseStyle } from '../maps/mapLayers.js'
-import { distanceToFeature, emptyFeatures, loadFeatures, nearest, normalizeName, pathFeature, pathScore, pinFeature } from '../maps/mapGameData.js'
+import { distanceToFeature, emptyFeatures, loadFeatures, nearest, normalizeName, pathFeature, pinFeature } from '../maps/mapGameData.js'
 import { shuffle } from '../shuffle.js'
 import { useTheme } from '../theme.js'
 import Spinner from '../Spinner.jsx'
-import { Chips, COUNT_CHOICES, Report, TIME_CHOICES, TimerBar, getBest, useAnswerKeys, useCountdown, useStored } from './kit.jsx'
+import { Chips, CountField, Report, TIME_CHOICES, TimerBar, getBest, useAnswerKeys, useCountdown, useStored } from './kit.jsx'
 import ModeSwitch from '../maps/ModeSwitch.jsx'
 
 const LETTERS = 'ABCD'
@@ -52,7 +52,6 @@ export default function MapPractice() {
   return <Practice key={region} region={region} />
 }
 
-const isLineItem = (item) => item.feature.features.some((f) => /Line/.test(f.geometry.type))
 const PROMPTS = { identify: 'Which feature is highlighted?', type: 'Name the highlighted feature', locate: 'Identify', state: 'Which State or UT has' }
 
 function Practice({ region }) {
@@ -139,8 +138,7 @@ function Practice({ region }) {
       <PracticeMap key={theme} region={region} run={run} round={round} onUnavailable={() => setMapError(true)}
         onClick={(e, map) => {
           if (!round || run.answer) return
-          if (run.mode === 'locate' && isLineItem(round.item)) setRun((x) => ({ ...x, path: [...(x.path || []), e.lngLat.wrap().toArray()], pickedAt: performance.now() }))
-          else if (run.mode === 'locate') setRun((x) => ({ ...x, pin: e.lngLat.wrap().toArray(), pickedAt: performance.now() }))
+          if (run.mode === 'locate') setRun((x) => ({ ...x, pin: e.lngLat.wrap().toArray(), pickedAt: performance.now() }))
           else if (run.mode === 'state') {
             const hit = map.queryRenderedFeatures(e.point, { layers: ['india-land'] })[0]
             if (hit?.properties.name) setRun((x) => ({ ...x, pickedState: hit.properties.name, pickedAt: performance.now() }))
@@ -161,11 +159,9 @@ function Practice({ region }) {
           </div>
           <div className="mpx__body">
             <h1>Map practice</h1>
-            <p className="mpx__lede">Real boundaries from the Atlas. Choose one or more topics and how you want to be asked.</p>
-            <TopicPicker topics={topics} picked={picked} onChange={setTopics} disabled={loading} />
-            {region === 'india' && <StatePicker states={allStates} picked={stateFilter} onChange={setOnlyIn} disabled={loading} />}
+            <p className="mpx__lede">Real boundaries from the Atlas. Pick how you want to be asked, then what to practise.</p>
             <div className="px-field">
-              <span className="px-field__label">Question type</span>
+              <span className="px-field__label"><b className="mpx__step">1</b>Question type</span>
               <div className="mpx__modes" role="radiogroup" aria-label="Question type">
                 {Object.entries(MODES).filter(([id]) => region === 'india' || id !== 'state').map(([id, [name, hint]]) => {
                   const off = id === 'state' && onlyStates
@@ -178,8 +174,10 @@ function Practice({ region }) {
                 })}
               </div>
             </div>
+            <TopicPicker topics={topics} picked={picked} onChange={setTopics} disabled={loading} />
+            {region === 'india' && <StatePicker states={allStates} picked={stateFilter} onChange={setOnlyIn} disabled={loading} />}
             {effMode === 'identify' && <Chips label="Options" value={diff} options={DIFFS} onChange={setDiff} disabled={loading} />}
-            <Chips label="Questions" value={count} options={COUNT_CHOICES} onChange={setCount} disabled={loading} />
+            <CountField value={count} onChange={setCount} disabled={loading} />
             <Chips label="Time per question" value={seconds} options={TIME_CHOICES} onChange={setSeconds} disabled={loading} />
             <p className="mpx__rules">
               {seconds && effMode !== 'type'
@@ -261,9 +259,10 @@ function TopicPicker({ topics, picked, onChange, disabled }) {
   const set = new Set(picked)
   const toggle = (id) => onChange(set.has(id) ? picked.filter((x) => x !== id) : [...picked, id])
   const labels = topics.flatMap((g) => g.items).filter((l) => set.has(l.id))
+  const total = topics.reduce((n, g) => n + g.items.length, 0)
   return (
     <div className={`mpx-topic-picker${open ? ' is-open' : ''}`}>
-      <span className="px-field__label" id="tp-label">Topics</span>
+      <span className="px-field__label" id="tp-label"><b className="mpx__step">2</b>Topics to practise</span>
       <button type="button" className="tp__summary" aria-expanded={open} aria-controls="tp-panel" aria-describedby="tp-label"
         onClick={() => setOpen((o) => !o)} disabled={disabled}>
         <span className="tp__chips">
@@ -271,6 +270,7 @@ function TopicPicker({ topics, picked, onChange, disabled }) {
           {labels.slice(0, 3).map((l) => <span key={l.id} className="tp__chip"><i style={{ background: l.color }} />{l.label}</span>)}
           {labels.length > 3 && <span className="tp__chip tp__chip--more">+{labels.length - 3}</span>}
         </span>
+        <span className="tp__cta" aria-hidden>{open ? 'Close' : `${picked.length ? 'Change' : 'Choose'} · ${total} topics`}</span>
         <span className="tp__caret" aria-hidden>{open ? '▴' : '▾'}</span>
       </button>
       {open && (
@@ -317,7 +317,6 @@ function Play({ run, setRun, round, region }) {
   const t0 = useRef(performance.now())
   const [typed, setTyped] = useState('')
   const cutoff = region === 'india' ? 400 : 1500
-  const drawing = run.mode === 'locate' && isLineItem(item)   // rivers: draw the course instead of one pin
 
   function grade(answer) {
     const ms = answer.at ? answer.at - t0.current : null
@@ -325,16 +324,7 @@ function Play({ run, setRun, round, region }) {
     if (run.mode === 'identify' && answer.index != null) { given = options[answer.index].name; correct = options[answer.index] === item }
     else if (run.mode === 'type' && answer.text) { given = answer.text; correct = typedMatches(answer.text, item) }
     else if (run.mode === 'state' && answer.state) { given = answer.state; correct = validStates.includes(answer.state) }
-    if (run.mode === 'locate' && drawing) {
-      const sc = pathScore(item.feature, answer.path)
-      if (sc) {
-        const riverCut = region === 'india' ? 180 : 700
-        points = Math.max(0, Math.round(100 * (1 - sc.km / riverCut)))
-        correct = sc.km <= riverCut / 5
-        given = `Drawn course: ${Math.round(sc.off).toLocaleString('en-IN')} km off on average, ${Math.round(sc.missed).toLocaleString('en-IN')} km of the river missed on average`
-        answer.km = sc.km
-      }
-    } else if (run.mode === 'locate') {
+    if (run.mode === 'locate') {
       if (answer.pin) {
         const km = distanceToFeature(item.feature, answer.pin)
         points = Math.max(0, Math.round(100 * (1 - km / cutoff)))
@@ -371,7 +361,7 @@ function Play({ run, setRun, round, region }) {
 
   const a = run.answer
   const last = run.index === run.rounds.length - 1
-  const ready = run.mode === 'identify' ? run.choice != null : drawing ? (run.path?.length || 0) > 1 : run.mode === 'locate' ? Boolean(run.pin) : run.mode === 'state' ? Boolean(run.pickedState) : Boolean(typed.trim())
+  const ready = run.mode === 'identify' ? run.choice != null : run.mode === 'locate' ? Boolean(run.pin) : run.mode === 'state' ? Boolean(run.pickedState) : Boolean(typed.trim())
   return (
     <section className="mpx__play" aria-label="Question">
       <div className="mpx__hud">
@@ -414,23 +404,12 @@ function Play({ run, setRun, round, region }) {
             {run.stateNames.map((s) => <option key={s}>{s}</option>)}
           </select>
         )}
-        {run.mode === 'locate' && !answered && !drawing && <p className="mpx__hint">{run.pin ? 'Tap again to move your pin.' : 'Tap the map to drop your pin.'}</p>}
-        {drawing && !answered && (
-          <div className="mpx__draw">
-            <p className="mpx__hint">Tap along the river, source to mouth.</p>
-            <div className="mpx__drawtools">
-              <span>{run.path?.length || 0} point{run.path?.length === 1 ? '' : 's'}</span>
-              <button type="button" className="btn" disabled={!run.path?.length} onClick={() => setRun((r) => ({ ...r, path: r.path.slice(0, -1) }))}>Undo</button>
-              <button type="button" className="btn" disabled={!run.path?.length} onClick={() => setRun((r) => ({ ...r, path: null }))}>Clear</button>
-            </div>
-          </div>
-        )}
+        {run.mode === 'locate' && !answered && <p className="mpx__hint">{run.pin ? 'Tap again to move your pin.' : 'Tap the map to drop your pin.'}</p>}
         {auto && ready && <p className="mpx__locked">Answer saved. Change it, or press Next to move on.</p>}
 
         {answered && (
           <div className={`px-feedback is-${a.correct ? 'right' : a.timeout ? 'late' : 'wrong'}`} role="status">
-            <strong>{drawing ? (a.path ? `${a.points} points · about ${Math.round(a.km).toLocaleString('en-IN')} km from the real course` : 'Not drawn · 0')
-              : run.mode === 'locate' ? (a.pin ? `${a.points} points · ${a.km < 1 ? 'right on it' : `${Math.round(a.km).toLocaleString('en-IN')} km away`}` : 'Out of time · 0')
+            <strong>{run.mode === 'locate' ? (a.pin ? `${a.points} points · ${a.km < 1 ? 'right on it' : `${Math.round(a.km).toLocaleString('en-IN')} km away`}` : 'Out of time · 0')
               : a.correct ? `Correct · +${a.points}` : a.points === 0 ? 'Out of time' : 'Not quite · −3'}</strong>
             <p><b>{item.name}</b>{item.states.size > 0 && <> · {[...item.states].join(', ')}</>}</p>
             {item.desc && <p className="px-feedback__desc">{item.desc}</p>}
@@ -619,7 +598,7 @@ function PracticeMap({ region, run, round, onClick, onUnavailable }) {
     <div className={`mpx__map${pickable ? ' is-picking' : ''}`}>
       <div ref={el} className="mpx__canvas" aria-label={pickable ? 'Map: tap to answer' : 'Practice map'} />
       {!ready && <div className="mpx__loading"><Spinner /> Loading map…</div>}
-      {pickable && <div className="mpx__maptip">{mode === 'locate' ? (isLineItem(round.item) ? 'Tap along the river to draw its course' : 'Tap to drop your pin') : 'Tap a State or UT'}</div>}
+      {pickable && <div className="mpx__maptip">{mode === 'locate' ? 'Tap to drop your pin' : 'Tap a State or UT'}</div>}
     </div>
   )
 }

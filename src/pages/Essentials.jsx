@@ -37,6 +37,14 @@ export default function Essentials() {
             <span className="pill pill--live">Open</span>
           </div>
         </Link>
+        <Link to="/essentials/environment" className="atlas-card atlas-card--env">
+          <div className="atlas-card__art" aria-hidden />
+          <div className="atlas-card__body">
+            <h2>Environment &amp; Climate Conventions</h2>
+            <p>From 1945 to COP31: every summit, treaty and COP on a timeline and a flowchart showing what led to what, plus every convention in one table.</p>
+            <span className="pill pill--live">Open</span>
+          </div>
+        </Link>
         <Link to="/essentials/practice" className="atlas-card atlas-card--practice">
           <div className="atlas-card__art" aria-hidden>
             <span className="pq-art">
