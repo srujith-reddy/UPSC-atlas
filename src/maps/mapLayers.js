@@ -200,8 +200,13 @@ export function addIcons(map) {
 export const isBadge = (item) => !!(item.pts && item.icon && item.icon.startsWith('sign-'))
 const BADGE_R = ['interpolate', ['linear'], ['zoom'], 3, 8, 5, 10, 8, 13, 12, 15]
 
+// India map: an invisible copy of each marker sits above every label, so names find space around icons
+// instead of covering them. Only badges and plain dots (dots that turn into shapes when zoomed in are left out)
+const blocks = (item) => !item.id.startsWith('w-') && !!item.pts && (isBadge(item) || (!item.icon && !item.poly))
+
 export function layerIds(item) {
   const ids = []
+  if (blocks(item)) ids.push(`${item.id}-block`)
   if (isBadge(item)) ids.push(`${item.id}-bg`)
   if (item.line && item.noLineLabel) ids.push(`${item.id}-axis`)
   if (item.poly) ids.push(`${item.id}-fill`, `${item.id}-line`, `${item.id}-hl`)
@@ -349,6 +354,15 @@ export function addThematic(map, item, data, beforeId) {
           'circle-stroke-opacity': hasPoly ? fadeOut : 1,
         } })
     }
+  }
+  if (blocks(item)) {
+    if (!map.hasImage('blocker')) map.addImage('blocker', { width: 32, height: 32, data: new Uint8Array(32 * 32 * 4) }, { pixelRatio: 2 })
+    // sized a little inside the marker (badge diameter 2R, dot diameter 6-11 px); the image is 16 css px at size 1
+    const size = isBadge(item) ? ['interpolate', ['linear'], ['zoom'], 3, 0.6, 5, 0.8, 8, 1.1, 12, 1.3]
+      : ['interpolate', ['linear'], ['zoom'], 1, 0.375, 8, 0.69]
+    add({ id: `${item.id}-block`, type: 'symbol', source: `${item.id}-pts`,
+      layout: { 'icon-image': 'blocker', 'icon-size': size, 'icon-allow-overlap': true, 'icon-padding': 0 },
+      paint: { 'icon-opacity': 0 } })
   }
   if (item.pts && (item.id === 'w-straits' || item.id === 'w-channels')) {
     add({ id: `${item.id}-hit`, type: 'circle', source: `${item.id}-pts`,
