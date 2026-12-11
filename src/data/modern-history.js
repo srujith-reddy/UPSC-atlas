@@ -1,28 +1,30 @@
-// Modern Indian history, 1498 to 1950, for beginners: every event sits in one column (Acts, Treaties, Revolts...) at its year.
+// Modern Indian history, 1415 to 1950, for beginners: every event sits in one column (Acts, Treaties, Revolts...) at its year.
 // E(id, year, column, title, what, points, extra). extra: y2 (end year), d (date), p (people), role (for Governors-General),
 // from: [[earlier event id, why it led here]] — the "came from / led to" links shown in the description panel.
 
 const E = (id, y, col, t, w, k = [], o = {}) => ({ id, y, col, t, w, k, ...o })
 
 export const COLUMNS = [
-  { id: 'gg', label: 'Governors-General & Viceroys', short: 'Governors-General', color: '#94a3b8' },
-  { id: 'euro', label: 'Europeans: companies, factories & settlements', short: 'Europeans & factories', color: '#38bdf8' },
-  { id: 'war', label: 'Wars, battles & annexations', short: 'Wars & annexations', color: '#ef4444' },
+  // In the order each kind of event first appears in Indian history (the page shows that first year under each heading).
+  { id: 'euro', label: 'Europeans: the sea route, companies & factories', short: 'Europeans & factories', color: '#38bdf8' },
   { id: 'treaty', label: 'Treaties, pacts & farmans', short: 'Treaties & pacts', color: '#fb923c' },
-  { id: 'act', label: 'Acts, charters & constitutional reforms', short: 'Acts & reforms', color: '#fde047' },
-  { id: 'plan', label: 'Commissions, plans & missions', short: 'Commissions & plans', color: '#a3e635' },
-  { id: 'admin', label: 'Economy, land revenue & administration', short: 'Economy & admin', color: '#22c55e' },
+  { id: 'war', label: 'Wars, battles & annexations', short: 'Wars & annexations', color: '#f87171' },
   { id: 'revolt', label: 'Revolts: civil, tribal, peasant & military', short: 'Revolts', color: '#f472b6' },
-  { id: 'reform', label: 'Socio-religious reform & reformers', short: 'Social reform', color: '#2dd4bf' },
-  { id: 'edu', label: 'Education', short: 'Education', color: '#22d3ee' },
+  { id: 'admin', label: 'Economy, land revenue & administration', short: 'Economy & admin', color: '#4ade80' },
+  { id: 'gg', label: 'Governors-General & Viceroys', short: 'Governors-General', color: '#94a3b8' },
+  { id: 'act', label: 'Acts, charters & constitutional reforms', short: 'Acts & reforms', color: '#facc15' },
   { id: 'press', label: 'Press, books & literature', short: 'Press & books', color: '#60a5fa' },
+  { id: 'edu', label: 'Education', short: 'Education', color: '#2dd4bf' },
+  { id: 'reform', label: 'Socio-religious reform & reformers', short: 'Social reform', color: '#a3e635' },
   { id: 'assoc', label: 'Political associations & parties', short: 'Associations & parties', color: '#c084fc' },
-  { id: 'cong', label: 'Indian National Congress sessions', short: 'Congress sessions', color: '#a78bfa' },
-  { id: 'move', label: 'National movement & mass struggles', short: 'National movement', color: '#e879f9' },
   { id: 'rev', label: 'Revolutionaries, Ghadar & INA', short: 'Revolutionaries', color: '#f59e0b' },
+  { id: 'cong', label: 'Indian National Congress sessions', short: 'Congress sessions', color: '#818cf8' },
+  { id: 'plan', label: 'Commissions, plans & missions', short: 'Commissions & plans', color: '#22d3ee' },
+  { id: 'move', label: 'National movement & mass struggles', short: 'National movement', color: '#e879f9' },
 ]
 
 export const ERAS = [
+  { from: 1415, label: 'The search for a sea route to India', blurb: 'Portugal’s Prince Henry starts a century of voyages down the African coast, ending with Vasco da Gama at Calicut.' },
   { from: 1498, label: 'Europeans arrive: traders on the coast', blurb: 'Portuguese, Dutch, English, Danes and French set up trading posts under Mughal and local rulers.' },
   { from: 1707, label: 'Mughal decline and the Company becomes a ruler', blurb: 'Regional states rise; Anglo-French wars; Plassey and Buxar give the English East India Company Bengal.' },
   { from: 1772, label: 'Company expansion and administration (1772–1856)', blurb: 'Parliament regulates the Company; wars with Mysore, Marathas, Sikhs; land revenue systems; social reform begins.' },
@@ -34,8 +36,14 @@ export const ERAS = [
 ]
 
 export const EVENTS = [
+  // ============ 1415 – 1497: the search for a sea route ============
+  E('henry', 1415, 'euro', 'Prince Henry the Navigator and the Portuguese voyages', "After Portugal captured Ceuta in North Africa (1415), Prince Henry, a son of King John I, began sponsoring voyages down the west coast of Africa. He gathered sailors, map-makers and ship-builders, and the Portuguese developed the caravel, a light ship that could sail against the wind. His aim: reach the gold and spice trade directly, bypassing Arab and Venetian middlemen, and find Christian allies.", ['Called \'the Navigator\' though he hardly sailed himself; linked with Sagres in southern Portugal.', 'The Pope’s bulls (1452–1455) gave Portugal rights over lands it found in Africa and beyond.'], { y2: 1460, p: 'Prince Henry the Navigator' }),
+  E('constantinople', 1453, 'euro', 'Ottoman Turks capture Constantinople', "The Ottomans took Constantinople, the old link between Europe and Asia. With the land and Red Sea routes controlled by Ottomans, Arabs and Venetian merchants, spices like pepper reached Europe at very high prices. This gave Portugal and Spain a strong reason to find a sea route of their own.", ['Spices were needed in Europe to preserve and flavour meat; pepper came mainly from Malabar.'], { d: '29 May 1453', p: 'Sultan Mehmed II', from: [['henry', 'The Portuguese voyages were already under way.']] }),
+  E('dias', 1488, 'euro', 'Bartolomeu Dias rounds the Cape of Good Hope', "Dias sailed round the southern tip of Africa, proving that the Atlantic and Indian Oceans were connected. He called it the 'Cape of Storms'; King John II renamed it the Cape of Good Hope, because it promised a route to India.", [], { d: 'early 1488', p: 'Bartolomeu Dias, King John II', from: [['henry', 'The last step of the African voyages begun under Henry.'], ['constantinople', 'High spice prices made the sea route valuable.']] }),
+  E('columbus', 1492, 'euro', 'Columbus sails west to reach India', "Christopher Columbus, sailing for Spain, tried to reach India by going west across the Atlantic and reached the Caribbean islands instead — which is why their people were wrongly called 'Indians' and the islands the West Indies.", [], { d: '12 Oct 1492', p: 'Christopher Columbus, Ferdinand and Isabella of Spain', from: [['constantinople', 'Spain too wanted a direct route to Asian spices.']] }),
+  E('tordesillas', 1494, 'treaty', 'Treaty of Tordesillas', "Spain and Portugal divided the newly found lands outside Europe along a line west of the Cape Verde islands: the east (Africa, India) went to Portugal, the west (most of the Americas) to Spain. It explains why Portugal sailed to India and Spain to America.", ['Brazil fell on the Portuguese side of the line.'], { d: '7 Jun 1494', from: [['columbus', 'Columbus’s voyage created rival Spanish and Portuguese claims.'], ['dias', 'Portugal wanted the route round Africa for itself.']] }),
   // ============ 1498 – 1706: Europeans arrive ============
-  E('vasco', 1498, 'euro', 'Vasco da Gama reaches Calicut', "The Portuguese sailor found the sea route from Europe to India around Africa and landed at Calicut (Kozhikode), ruled by the Zamorin. It began over four centuries of European trade and conquest in India.", ['Portuguese viceroys: Francisco de Almeida (Blue Water policy), Afonso de Albuquerque (took Goa, 1510).', 'The Portuguese were the first Europeans to come and the last to leave (Goa, 1961).'], { d: '20 May 1498' }),
+  E('vasco', 1498, 'euro', 'Vasco da Gama reaches Calicut', "Vasco da Gama left Lisbon in July 1497, rounded the Cape of Good Hope and, guided from Malindi in East Africa by an experienced Indian Ocean pilot, landed at Calicut (Kozhikode), ruled by the Zamorin. He had found the sea route from Europe to India. It began over four centuries of European trade and conquest in India.", ['Portuguese viceroys: Francisco de Almeida (Blue Water policy), Afonso de Albuquerque (took Goa, 1510).', 'The Portuguese were the first Europeans to come and the last to leave (Goa, 1961).'], { d: '20 May 1498', from: [['dias', 'Dias had shown the way round Africa.'], ['tordesillas', 'The treaty left the eastern route to Portugal.']] }),
   E('goa', 1510, 'euro', 'Portuguese capture Goa', "Albuquerque took Goa from the Bijapur Sultanate. It became the capital of Portuguese India and stayed Portuguese until 1961.", ['Albuquerque encouraged Portuguese men to marry Indian women and banned sati in Goa.'], { p: 'Afonso de Albuquerque', from: [['vasco', 'The Portuguese needed a base to control the Indian Ocean trade.']] }),
   E('eic', 1600, 'euro', 'Charter to the English East India Company', "Queen Elizabeth I gave a group of London merchants the sole right of English trade with the East. The Company came to trade in spices, cotton cloth, indigo and saltpetre — and ended up ruling India.", ['Order of arrival: Portuguese (1498), English (1600), Dutch (1602), Danes (1616), French (1664). Order of leaving: Danes (1845), Dutch (1825), French (1954), Portuguese (1961).', 'First English factories: Masulipatnam (1611) and Surat (1613).'], { d: '31 Dec 1600' }),
   E('roe', 1615, 'treaty', 'Thomas Roe at Jahangir’s court', "Sir Thomas Roe, ambassador of King James I, won a farman (royal order) from Mughal emperor Jahangir allowing the English to trade and set up factories across the empire.", ['Captain William Hawkins had visited Jahangir earlier, in 1609.', 'The English navy beat the Portuguese at Swally (Surat) in 1612, which impressed the Mughals.'], { p: 'Sir Thomas Roe, Jahangir', from: [['eic', 'The new Company needed Mughal permission to trade.']] }),
