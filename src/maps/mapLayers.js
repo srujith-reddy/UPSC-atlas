@@ -93,10 +93,16 @@ export function addTopLabels(map, region) {
         'text-transform': 'uppercase', 'text-letter-spacing': 0.12, 'text-max-width': 8, 'text-padding': 4 },
       paint: { 'text-color': P.stateLabel, 'text-halo-color': P.land, 'text-halo-width': 1.2 } })
   } else {
+    // phones: places smaller than 10,000 km² (small islands, enclaves) are named from zoom 3, so the few
+    // names that fit on a small screen are the countries people look for
+    const name = phone() ? ['step', ['zoom'], ['case', ['>=', ['coalesce', ['get', 'area_km2'], 0], 10000], ['get', 'name'], ''], 3, ['get', 'name']]
+      : ['get', 'name']
     map.addLayer({ id: 'country-labels', type: 'symbol', source: 'countryLabels',
-      layout: { 'text-field': ['get', 'name'], 'text-font': FONT.medium,
+      layout: { 'text-field': name, 'text-font': FONT.medium,
         'text-size': ['interpolate', ['linear'], ['zoom'], 1, 9, 5, 13], 'text-max-width': 7,
-        'text-transform': 'uppercase', 'text-letter-spacing': 0.08, 'text-padding': 3 },
+        'text-transform': 'uppercase', 'text-letter-spacing': 0.08, 'text-padding': 3,
+        // larger countries are named first when space is short (phones, the whole-world view)
+        'symbol-sort-key': ['-', 0, ['coalesce', ['get', 'area_km2'], 0]] },
       paint: { 'text-color': P.countryLabel, 'text-halo-color': P.countryHalo, 'text-halo-width': 1.2 } })
   }
 }
