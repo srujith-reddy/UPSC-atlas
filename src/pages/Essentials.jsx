@@ -37,6 +37,14 @@ export default function Essentials() {
             <span className="pill pill--live">Open</span>
           </div>
         </Link>
+        <Link to="/essentials/modern-history" className="atlas-card atlas-card--modern">
+          <div className="atlas-card__art" aria-hidden />
+          <div className="atlas-card__body">
+            <h2>Timeline · Modern India</h2>
+            <p>1498 to 1950, year by year: Governors-General, wars, treaties, Acts, revolts, reformers, press, education, associations, Congress sessions and the freedom struggle, each with what led to what.</p>
+            <span className="pill pill--live">Open</span>
+          </div>
+        </Link>
         <Link to="/essentials/environment" className="atlas-card atlas-card--env">
           <div className="atlas-card__art" aria-hidden />
           <div className="atlas-card__body">

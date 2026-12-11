@@ -32,6 +32,7 @@ const PolityPractice = lazy(() => import('./practice/PolityPractice.jsx'))
 const MapPractice = lazy(() => import('./practice/MapPractice.jsx'))
 const TimelinePage = lazy(() => import('./timeline/TimelinePage.jsx'))
 const EnvTimeline = lazy(() => import('./climate/EnvTimeline.jsx'))
+const ModernTimeline = lazy(() => import('./history/ModernTimeline.jsx'))
 
 const NAV = [
   { to: '/prelims', label: 'Prelims' },
@@ -50,7 +51,7 @@ export default function App() {
   }, [])
   useEffect(() => { joinLiveVisitors() }, [])
   const { user } = useAccount()
-  const fullBleed = pathname.startsWith('/essentials/maps') || pathname.startsWith('/essentials/timeline') || pathname.startsWith('/essentials/environment') || pathname.startsWith('/prelims/active-recall/')
+  const fullBleed = pathname.startsWith('/essentials/maps') || pathname.startsWith('/essentials/timeline') || pathname.startsWith('/essentials/environment') || pathname.startsWith('/essentials/modern-history') || pathname.startsWith('/prelims/active-recall/')
   return (
     <div className={`app ${fullBleed ? 'app--full' : ''}`}>
       <header className="topbar">
@@ -98,6 +99,7 @@ export default function App() {
           <Route path="/essentials/maps/:region/game" element={<OldGameRedirect />} />
           <Route path="/essentials/timeline" element={<Suspense fallback={<PageLoader label="Loading the timeline…" />}><TimelinePage /></Suspense>} />
           <Route path="/essentials/environment" element={<Suspense fallback={<PageLoader label="Loading the conventions timeline…" />}><EnvTimeline /></Suspense>} />
+          <Route path="/essentials/modern-history" element={<Suspense fallback={<PageLoader label="Loading the modern history timeline…" />}><ModernTimeline /></Suspense>} />
           <Route path="*" element={<Home />} />
         </Routes>
       </main>

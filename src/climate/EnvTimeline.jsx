@@ -39,6 +39,7 @@ function chainOf(id) {
 }
 
 const ERA_ROW = 70
+const FOLDED = 40 // width of a hidden track's column
 // box sizes, switched from the top bar. Tracks never get narrower than minLane; past that the chart scrolls sideways.
 const SIZES = {
   compact: { row: 62, top: 9, h: 44, minLane: 80, gap: 22 },
@@ -117,6 +118,9 @@ function Flow({ sel, via, select, close, size, arrows }) {
   const TL_W = useTimelineWidth()
   const S = SIZES[size], ROW = S.row, NODE_TOP = S.top, NODE_H = S.h, MIN_LANE = S.minLane
   const scroller = useRef(null)
+  const chipsRef = useRef(null)
+  // the track buttons slide with the chart when it scrolls sideways
+  const onScroll = (ev) => { if (chipsRef.current) chipsRef.current.style.transform = `translateX(${-ev.currentTarget.scrollLeft}px)` }
   const flowRef = useRef(null)
   const [flowW, setFlowW] = useState(0)
 
@@ -152,9 +156,14 @@ function Flow({ sel, via, select, close, size, arrows }) {
     return { rows, pos, height: y + 40 }
   }, [visible, ROW])
 
+  // a hidden track keeps a narrow column, so the track buttons always line up with the columns below
   const laneIdx = new Map(lanes.map((l, i) => [l.id, i]))
-  const laneW = lanes.length ? flowW / lanes.length : 0
-  const cx = (lane) => ((laneIdx.get(lane) ?? 0) + 0.5) * laneW
+  const laneW = lanes.length ? Math.max(0, (flowW - hidden.size * FOLDED) / lanes.length) : 0
+  const laneX = new Map()
+  LANES.reduce((x, l) => { laneX.set(l.id, x); return x + (hidden.has(l.id) ? FOLDED : laneW) }, 0)
+  const cx = (lane) => (laneX.get(lane) ?? 0) + laneW / 2
+  const cols = LANES.map((l) => (hidden.has(l.id) ? `${FOLDED}px` : `minmax(${MIN_LANE}px, 1fr)`)).join(' ')
+  const gridMin = TL_W + lanes.length * MIN_LANE + hidden.size * FOLDED
   const nodeW = Math.max(40, laneW - S.gap)
 
   const related = useMemo(() => {
@@ -236,19 +245,26 @@ function Flow({ sel, via, select, close, size, arrows }) {
   let lastYear = null
   return (
     <div className={`env-body ${sel ? 'has-detail' : ''}`}>
-      <div className="env-tools">
-        <input className="env-search" type="search" placeholder="Search events: Kyoto, Ramsar, India, 1.5°C…" value={query} onChange={(e) => setQuery(e.target.value)} />
-        <div className="env-lanes" aria-label="Tracks">
-          {LANES.map((l) => (
-            <button key={l.id} className={`env-chip ${hidden.has(l.id) ? 'is-off' : ''}`} style={{ '--c': l.color }}
-              onClick={() => toggleLane(l.id)} onDoubleClick={() => only(l.id)} title={`${l.label}. Click to show/hide, double-click to show only this track.`}>
-              <i />{l.short}
-            </button>
-          ))}
-          {hidden.size > 0 && <button className="env-chip env-chip--all" onClick={() => setHidden(new Set())}>Show all</button>}
+      <div className="env-tools env-tools--flow" style={{ gridTemplateColumns: `${TL_W}px minmax(0, 1fr)` }}>
+        <div className="env-tools__search">
+          <input className="env-search" type="search" placeholder="Search events…" value={query} onChange={(e) => setQuery(e.target.value)} />
+          {hidden.size > 0 && <button className="env-showall" onClick={() => setHidden(new Set())} title="Show every track">Show all</button>}
+        </div>
+        <div className="env-tools__lanes">
+          <div className={`env-lanes env-lanes--cols ${laneW && laneW < 112 ? 'is-narrow' : ''}`} ref={chipsRef} aria-label="Tracks" style={{ gridTemplateColumns: cols, width: flowW || undefined }}>
+            {LANES.map((l) => (
+              <span key={l.id} className="env-lanes__cell">
+                <button className={`env-chip ${hidden.has(l.id) ? 'is-off' : ''}`} style={{ '--c': l.color }}
+                  onClick={() => toggleLane(l.id)} onDoubleClick={() => only(l.id)}
+                  title={`${l.label}. Click to ${hidden.has(l.id) ? 'show' : 'hide'} it, double-click to show only this track.`}>
+                  <i /><span>{l.short}</span>
+                </button>
+              </span>
+            ))}
+          </div>
         </div>
         {sel && (
-          <label className="env-chain">
+          <label className="env-chain env-chain--row">
             <input type="checkbox" checked={chain} onChange={(e) => setChain(e.target.checked)} />
             Only the chain of “{BYID.get(sel).title.length > 28 ? `${BYID.get(sel).title.slice(0, 28)}…` : BYID.get(sel).title}”
           </label>
@@ -257,14 +273,14 @@ function Flow({ sel, via, select, close, size, arrows }) {
 
       <p className="env-hint">Tap an event to see why it happened and what it led to. The flowchart of links shows on wider screens.</p>
       <div className={`env-main ${sel ? (minimised ? 'is-min' : 'is-open') : ''}`}>
-      <div className={`env-scroll env-size--${size}`} ref={scroller}>
-        <div className="env-heads" style={{ gridTemplateColumns: `${TL_W}px minmax(${lanes.length * MIN_LANE}px, 1fr)`, minWidth: TL_W + lanes.length * MIN_LANE }}>
+      <div className={`env-scroll env-size--${size}`} ref={scroller} onScroll={onScroll}>
+        <div className="env-heads" style={{ gridTemplateColumns: `${TL_W}px minmax(0, 1fr)`, minWidth: gridMin }}>
           <div className="env-heads__tl">Timeline</div>
-          <div className="env-heads__flow" style={{ gridTemplateColumns: `repeat(${lanes.length}, 1fr)` }}>
-            {lanes.map((l) => <span key={l.id} style={{ '--c': l.color }} title={l.label}><i />{l.short}</span>)}
+          <div className="env-heads__flow" style={{ gridTemplateColumns: cols }}>
+            {LANES.map((l) => <span key={l.id} className={hidden.has(l.id) ? 'is-off' : ''} style={{ '--c': l.color }} title={hidden.has(l.id) ? `${l.label} (hidden)` : l.label}><i />{!hidden.has(l.id) && l.short}</span>)}
           </div>
         </div>
-        <div className="env-grid" style={{ height, gridTemplateColumns: `${TL_W}px minmax(${lanes.length * MIN_LANE}px, 1fr)`, minWidth: TL_W + lanes.length * MIN_LANE }}>
+        <div className="env-grid" style={{ height, gridTemplateColumns: `${TL_W}px minmax(0, 1fr)`, minWidth: gridMin }}>
           <ol className="env-tl">
             {rows.map((r) => {
               if (r.era) return (
@@ -288,8 +304,8 @@ function Flow({ sel, via, select, close, size, arrows }) {
             })}
           </ol>
           <div className="env-flow" ref={flowRef}>
-            <div className="env-flow__lanes" style={{ gridTemplateColumns: `repeat(${lanes.length}, 1fr)` }}>
-              {lanes.map((l) => <span key={l.id} style={{ '--c': l.color }} />)}
+            <div className="env-flow__lanes" style={{ gridTemplateColumns: cols }}>
+              {LANES.map((l) => <span key={l.id} className={hidden.has(l.id) ? 'is-off' : ''} style={{ '--c': l.color }} />)}
             </div>
             {rows.filter((r) => r.era).map((r) => <div key={r.era.from} className="env-flow__era" style={{ top: r.y, height: ERA_ROW }} />)}
             {arrows && <svg className="env-edges" width={flowW} height={height} aria-hidden>
