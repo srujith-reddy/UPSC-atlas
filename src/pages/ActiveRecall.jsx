@@ -3,6 +3,8 @@ import { isRecallSeen, recordRecallSeen } from '../progress.js'
 import { Link, useLocation, useNavigate, useParams } from 'react-router-dom'
 
 import { useRouteScroll } from '../useRouteScroll.js'
+import BookmarkButton from '../notes/BookmarkButton.jsx'
+import { recallBookmarkKey } from '../notes/store.js'
 
 const BASE = '/prelims/active-recall'
 const SUBJECTS = [
@@ -299,7 +301,8 @@ function RecallWorkspace({ subject, chapters, showChapters, setShowChapters }) {
         </header>
         {section
           ? <RecallPractice key={`${chapterPath}/${section.id}`} storageKey={`${chapterPath}/${section.id}`}
-              cards={section.cards} next={next} prev={prev} />
+              cards={section.cards} next={next} prev={prev}
+              where={{ subject: subject.id, chapter: chapter.id, section: section.id, label: `${subject.title} · ${chapter.title} · ${section.title}` }} />
           : <p className="empty">Chapter or sub-chapter unavailable.</p>}
       </section>
     </div>
@@ -312,8 +315,20 @@ function QuestionCount({ count }) {
 
 const NEXT_DELAY = 4000
 
-function RecallPractice({ storageKey, cards, next, prev }) {
+function RecallPractice({ storageKey, cards, next, prev, where }) {
   const nextUrl = next?.url
+  const { hash } = useLocation()
+  const listRef = useRef(null)
+  // a question opened from the Bookmarks page in Notes (#q-<card id>): shown open, scrolled into view
+  useEffect(() => {
+    const id = decodeURIComponent(hash.slice(1))
+    if (!id.startsWith('q-')) return
+    const item = listRef.current?.querySelector(`[id="${CSS.escape(id)}"]`)
+    if (!item) return
+    item.querySelector('details')?.setAttribute('open', '')
+    item.scrollIntoView({ block: 'center' })
+    item.classList.add('is-target')
+  }, [hash])
   const navigate = useNavigate()
   const key = `upscatlas.recall:${storageKey}`
   const [marks, setMarks] = useState(() => {
@@ -363,9 +378,9 @@ function RecallPractice({ storageKey, cards, next, prev }) {
           <span className="is-seen" style={{ width: pct(Math.max(0, seen - correct - incorrect)) }} />
         </div>
       </div>
-      <ol className="recall__cards">
+      <ol className="recall__cards" ref={listRef}>
         {cards.map(({ id, question, answer, figure, answerFigure }, i) => (
-          <li key={id}>
+          <li key={id} id={`q-${id}`}>
             <details className={`recall__card${marks[id] ? ` is-${marks[id]}` : ''}`} onToggle={(e) => {
               if (!e.currentTarget.open) return
               recordRecallSeen(`${storageKey}:${id}`)
@@ -377,6 +392,10 @@ function RecallPractice({ storageKey, cards, next, prev }) {
                   {question}
                   {figure && <RecallFigure figure={figure} />}
                 </span>
+                {where && (
+                  <BookmarkButton className="recall__bmk" bookmarkKey={recallBookmarkKey(where.subject, where.chapter, where.section, id)}
+                    item={{ kind: 'recall', text: question, meta: where.label, to: `${BASE}/${where.subject}/${where.chapter}/${where.section}#q-${id}` }} />
+                )}
                 <span className="recall__chev" aria-hidden />
               </summary>
               <div className="recall__answer">

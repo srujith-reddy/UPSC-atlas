@@ -215,3 +215,47 @@ create policy "own planner settings: add" on public.planner_settings for insert 
 create policy "own planner settings: change" on public.planner_settings for update to authenticated
   using ((select auth.uid()) = user_id) with check ((select auth.uid()) = user_id);
 create policy "own planner settings: remove" on public.planner_settings for delete to authenticated using ((select auth.uid()) = user_id);
+
+-- Notes (/notes) and bookmarks. notes_pages holds one row per page the user wrote (title, place in the page tree,
+-- blocks); bookmarks one row per PYQ or Active Recall question the user bookmarked. A deleted page or removed
+-- bookmark stays as a small { "del": true } record, so the deletion reaches the user's other devices. The app keeps
+-- the same data in the browser and merges by updated time, so it works signed out and syncs once signed in.
+create table if not exists public.notes_pages (
+  user_id uuid not null references auth.users (id) on delete cascade default auth.uid(),
+  page_id text not null check (page_id ~ '^[a-z0-9]{3,40}$'),
+  record jsonb not null check (jsonb_typeof(record) = 'object' and pg_column_size(record) <= 524288),
+  updated_at timestamptz not null default now(),
+  primary key (user_id, page_id)
+);
+create table if not exists public.bookmarks (
+  user_id uuid not null references auth.users (id) on delete cascade default auth.uid(),
+  item_id text not null check (item_id ~ '^(pyq|recall):[A-Za-z0-9/_.-]{1,200}$'),
+  record jsonb not null check (jsonb_typeof(record) = 'object' and pg_column_size(record) <= 8192),
+  updated_at timestamptz not null default now(),
+  primary key (user_id, item_id)
+);
+
+alter table public.notes_pages enable row level security;
+alter table public.bookmarks enable row level security;
+grant select, insert, update, delete on public.notes_pages, public.bookmarks to authenticated;
+revoke all on public.notes_pages, public.bookmarks from anon;
+
+drop policy if exists "own notes: read" on public.notes_pages;
+drop policy if exists "own notes: add" on public.notes_pages;
+drop policy if exists "own notes: change" on public.notes_pages;
+drop policy if exists "own notes: remove" on public.notes_pages;
+create policy "own notes: read" on public.notes_pages for select to authenticated using ((select auth.uid()) = user_id);
+create policy "own notes: add" on public.notes_pages for insert to authenticated with check ((select auth.uid()) = user_id);
+create policy "own notes: change" on public.notes_pages for update to authenticated
+  using ((select auth.uid()) = user_id) with check ((select auth.uid()) = user_id);
+create policy "own notes: remove" on public.notes_pages for delete to authenticated using ((select auth.uid()) = user_id);
+
+drop policy if exists "own bookmarks: read" on public.bookmarks;
+drop policy if exists "own bookmarks: add" on public.bookmarks;
+drop policy if exists "own bookmarks: change" on public.bookmarks;
+drop policy if exists "own bookmarks: remove" on public.bookmarks;
+create policy "own bookmarks: read" on public.bookmarks for select to authenticated using ((select auth.uid()) = user_id);
+create policy "own bookmarks: add" on public.bookmarks for insert to authenticated with check ((select auth.uid()) = user_id);
+create policy "own bookmarks: change" on public.bookmarks for update to authenticated
+  using ((select auth.uid()) = user_id) with check ((select auth.uid()) = user_id);
+create policy "own bookmarks: remove" on public.bookmarks for delete to authenticated using ((select auth.uid()) = user_id);

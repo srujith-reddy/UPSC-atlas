@@ -19,6 +19,7 @@ import SupportPopup from './SupportPopup.jsx'
 import SiteFooter from './SiteFooter.jsx'
 import { useTheme } from './theme.js'
 import { usePlannerSync } from './planner/sync.js'
+import { useNotesSync } from './notes/sync.js'
 
 const ActiveRecall = lazy(() => import('./pages/ActiveRecall.jsx'))
 // the map library is large: it loads with the map pages, and is fetched quietly once the first page is idle
@@ -35,11 +36,13 @@ const TimelinePage = lazy(() => import('./timeline/TimelinePage.jsx'))
 const EnvTimeline = lazy(() => import('./climate/EnvTimeline.jsx'))
 const ModernTimeline = lazy(() => import('./history/ModernTimeline.jsx'))
 const Planner = lazy(() => import('./planner/Planner.jsx'))
+const NotesPage = lazy(() => import('./notes/NotesPage.jsx'))
 
 const NAV = [
   { to: '/prelims', label: 'Prelims' },
   { to: '/mains', label: 'Mains' },
   { to: '/essentials', label: 'Essentials' },
+  { to: '/notes', label: 'Notes' },
   { to: '/about', label: 'About' },
 ]
 
@@ -54,6 +57,8 @@ export default function App() {
   useEffect(() => { joinLiveVisitors() }, [])
   const { user } = useAccount()
   usePlannerSync(user?.id)
+  useNotesSync(user?.id)
+  const notes = pathname === '/notes' || pathname.startsWith('/notes/')
   const fullBleed = pathname.startsWith('/essentials/maps') || pathname.startsWith('/essentials/timeline') || pathname.startsWith('/essentials/environment') || pathname.startsWith('/essentials/modern-history') || pathname.startsWith('/prelims/active-recall/')
   // Focus mode: the timelines can hide their own top bars to give the reading area more room (remembered per browser).
   const focusable = FOCUS_PAGES.some((p) => pathname.startsWith(p))
@@ -92,7 +97,7 @@ export default function App() {
       <Timer />
       <main className="main">
         {/* Back sits at the top of the page, not in the navbar; full-screen tools keep their own controls */}
-        {pathname !== '/' && !fullBleed && <div className="backrow"><BackButton pathname={pathname} /></div>}
+        {pathname !== '/' && !fullBleed && !notes && <div className="backrow"><BackButton pathname={pathname} /></div>}
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/prelims" element={<Phase phase="prelims" />} />
@@ -102,6 +107,7 @@ export default function App() {
           <Route path="/prelims/pyq" element={<Pyq />} />
           <Route path="/prelims/pyq/questions" element={<Pyq showQuestions />} />
           <Route path="/prelims/pyq/test" element={<Pyq takeTest />} />
+          <Route path="/notes/:pageId?" element={<Suspense fallback={<PageLoader label="Loading your notes…" />}><NotesPage /></Suspense>} />
           <Route path="/account" element={<Account />} />
           <Route path="/about" element={<About />} />
           <Route path="/mains" element={<Phase phase="mains" />} />
@@ -121,8 +127,8 @@ export default function App() {
           <Route path="*" element={<Home />} />
         </Routes>
       </main>
-      {!fullBleed && <MessageBar />}
-      {!fullBleed && <SiteFooter />}
+      {!fullBleed && !notes && <MessageBar />}
+      {!fullBleed && !notes && <SiteFooter />}
     </div>
   )
 }

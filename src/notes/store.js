@@ -1,0 +1,153 @@
+import { useSyncExternalStore } from 'react'
+
+// Notes and bookmarks, kept in this browser (localStorage) so they work signed out; sync.js copies them to the
+// signed-in user's account. This module has no editor code, so the PYQ and Active Recall pages can import it cheaply
+// for their bookmark toggles.
+//
+// page: { title, parent: page id | null, order: number among its siblings, blocks: [block], u, del? }
+// block: { id, t: 'p'|'h1'|'h2'|'h3'|'ul'|'ol'|'todo'|'quote'|'hr'|'code', html, checked?, indent? }
+// bookmark (key 'pyq:<question id>' or 'recall:<subject>/<chapter>/<section>/<card id>'):
+//   { kind: 'pyq'|'recall', text, meta, to, at: when it was added, u, del? }
+// `u` is when a record last changed, in ms: sync.js keeps the later copy of each record. A deleted page or removed
+// bookmark keeps { del: true, u } so the deletion reaches the account too. `owner` is the account last synced with.
+
+const KEY = 'upscatlas.notes.v1'
+const EMPTY = { v: 1, pages: {}, bookmarks: {} }
+export const BOOKMARKS_PAGE = 'bookmarks'
+
+function load() {
+  try {
+    const raw = JSON.parse(localStorage.getItem(KEY))
+    if (raw && raw.v === 1) return { ...EMPTY, ...raw, pages: raw.pages || {}, bookmarks: raw.bookmarks || {} }
+  } catch { /* unreadable: start fresh */ }
+  return EMPTY
+}
+
+let state = typeof window === 'undefined' ? EMPTY : load()
+const listeners = new Set()
+const changeListeners = new Set()
+let writeTimer = null
+
+function persist() {
+  writeTimer = null
+  try { localStorage.setItem(KEY, JSON.stringify(state)) } catch { /* private mode or full: kept for this visit */ }
+}
+// changed: { pages: [ids], bookmarks: [keys] } for edits made here; left out for copies taken from the account
+function commit(next, changed, { soon = false } = {}) {
+  state = next
+  // typing saves many times a second: the write to localStorage waits for a pause
+  clearTimeout(writeTimer)
+  if (soon) writeTimer = setTimeout(persist, 300)
+  else persist()
+  for (const fn of listeners) fn()
+  if (changed) for (const fn of changeListeners) fn(changed)
+}
+export const flushNotes = () => { if (writeTimer) { clearTimeout(writeTimer); persist() } }
+export const onNotesChange = (fn) => { changeListeners.add(fn); return () => changeListeners.delete(fn) }
+export const applyRemote = (next) => commit(next)
+export const getNotes = () => state
+if (typeof window !== 'undefined') {
+  window.addEventListener('pagehide', flushNotes)
+  // another tab changed the notes
+  window.addEventListener('storage', (e) => { if (e.key === KEY) { state = load(); for (const fn of listeners) fn() } })
+}
+
+const subscribe = (fn) => { listeners.add(fn); return () => listeners.delete(fn) }
+export function useNotes() { return useSyncExternalStore(subscribe, () => state, () => EMPTY) }
+
+const newId = (prefix = '') => `${prefix}${Date.now().toString(36)}${Math.random().toString(36).slice(2, 8)}`
+export const blockId = () => newId('b')
+
+// ------------------------------------------------------------------ pages
+
+export const livePages = (s = state) => Object.entries(s.pages).filter(([, p]) => !p.del)
+export const childrenOf = (parent, s = state) => livePages(s)
+  .filter(([, p]) => (p.parent || null) === parent && (!p.parent || (s.pages[p.parent] && !s.pages[p.parent].del)))
+  .sort(([a, x], [b, y]) => (x.order - y.order) || (a < b ? -1 : 1))
+// pages whose parent was deleted on another device show at the top level instead of disappearing
+export const rootPages = (s = state) => livePages(s)
+  .filter(([, p]) => !p.parent || !s.pages[p.parent] || s.pages[p.parent].del)
+  .sort(([a, x], [b, y]) => (x.order - y.order) || (a < b ? -1 : 1))
+const siblingsOf = (parent, s = state) => (parent ? childrenOf(parent, s) : rootPages(s))
+
+export function createPage({ parent = null, title = '' } = {}) {
+  const id = newId('n')
+  const sibs = siblingsOf(parent)
+  const order = sibs.length ? sibs[sibs.length - 1][1].order + 1 : 0
+  const page = { title, parent, order, blocks: [{ id: blockId(), t: 'p', html: '' }], u: Date.now() }
+  commit({ ...state, pages: { ...state.pages, [id]: page } }, { pages: [id] })
+  return id
+}
+
+export function updatePage(id, change, opts) {
+  const current = state.pages[id]
+  if (!current || current.del) return
+  const next = { ...current, ...change, u: Date.now() }
+  commit({ ...state, pages: { ...state.pages, [id]: next } }, { pages: [id] }, opts)
+}
+
+const isInside = (id, ancestor) => {
+  for (let p = state.pages[id]; p; p = state.pages[p.parent]) if (p.parent === ancestor) return true
+  return false
+}
+
+// Put a page under `parent` (null: top level) at position `index` among its new siblings. Only the moved page's
+// order changes (it takes a value between its new neighbours), so a move is one record to sync.
+export function movePage(id, parent, index) {
+  if (!state.pages[id] || id === parent || (parent && isInside(parent, id))) return
+  const sibs = siblingsOf(parent).filter(([sid]) => sid !== id)
+  const i = Math.max(0, Math.min(index, sibs.length))
+  const before = sibs[i - 1]?.[1].order
+  const after = sibs[i]?.[1].order
+  const order = before == null && after == null ? 0 : before == null ? after - 1 : after == null ? before + 1 : (before + after) / 2
+  updatePage(id, { parent, order })
+}
+export const pagePosition = (id) => {
+  const p = state.pages[id]
+  const parent = p?.parent && state.pages[p.parent] && !state.pages[p.parent].del ? p.parent : null
+  return { parent, index: siblingsOf(parent).findIndex(([sid]) => sid === id), siblings: siblingsOf(parent) }
+}
+
+// deletes the page and every page inside it
+export function deletePage(id) {
+  const gone = [id]
+  for (let i = 0; i < gone.length; i++) for (const [cid] of childrenOf(gone[i])) gone.push(cid)
+  const now = Date.now()
+  const pages = { ...state.pages }
+  for (const gid of gone) if (pages[gid]) pages[gid] = { del: true, u: now }
+  commit({ ...state, pages }, { pages: gone })
+  return gone
+}
+
+// undoes a deletion: the records taken before deletePage are put back, dated now so the account takes them too
+export function restorePages(records) {
+  const now = Date.now()
+  const pages = { ...state.pages }
+  for (const [id, p] of Object.entries(records)) pages[id] = { ...p, u: now }
+  commit({ ...state, pages }, { pages: Object.keys(records) })
+}
+
+export const pagePath = (id, s = state) => {
+  const out = []
+  for (let p = s.pages[id], pid = id; p && !p.del && out.length < 20; pid = p.parent, p = s.pages[p.parent]) out.unshift([pid, p])
+  return out
+}
+
+// ------------------------------------------------------------------ bookmarks
+
+export const pyqBookmarkKey = (questionId) => `pyq:${questionId}`
+export const recallBookmarkKey = (subject, chapter, section, card) => `recall:${subject}/${chapter}/${section}/${card}`
+
+export function setBookmark(key, record) {
+  const now = Date.now()
+  const next = record
+    ? { kind: record.kind, text: String(record.text || '').slice(0, 600), meta: String(record.meta || '').slice(0, 200), to: record.to || '', at: now, u: now }
+    : { del: true, u: now }
+  commit({ ...state, bookmarks: { ...state.bookmarks, [key]: next } }, { bookmarks: [key] })
+}
+export const toggleBookmark = (key, record) => setBookmark(key, state.bookmarks[key] && !state.bookmarks[key].del ? null : record)
+export const removeBookmark = (key) => setBookmark(key, null)
+export function useBookmarked(key) {
+  return useSyncExternalStore(subscribe, () => Boolean(state.bookmarks[key] && !state.bookmarks[key].del), () => false)
+}
+export const liveBookmarks = (s = state) => Object.entries(s.bookmarks).filter(([, b]) => !b.del)

@@ -6,6 +6,8 @@ import PyqAnalysis from './PyqAnalysis.jsx'
 import PyqTest from './PyqTest.jsx'
 import TopicPicker from './PyqTopicPicker.jsx'
 import { useAccount } from '../AccountContext.jsx'
+import BookmarkButton from '../notes/BookmarkButton.jsx'
+import { pyqBookmarkKey } from '../notes/store.js'
 
 const PAPERS = [
   { id: 'gs', label: 'General Studies', number: 'Paper I', file: '/data/pyq/gs.json' },
@@ -155,8 +157,10 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
     microTopic: params.get('micro') ?? '',
     query: params.get('q') ?? '',
     currentAffairs: paper === 'gs' && params.get('currentAffairs') === '1',
+    // one question, opened from the Bookmarks page in Notes
+    only: params.get('id') ?? '',
   }), [paper, params])
-  const { years, subjects, section, topic, microTopic, source, query, currentAffairs } = filters
+  const { years, subjects, section, topic, microTopic, source, query, currentAffairs, only } = filters
   const [data, setData] = useState({})
   const [supplemental, setSupplemental] = useState({})
   const [tags, setTags] = useState(null)
@@ -307,13 +311,14 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
   const hasSelection = source !== 'none'
   const filteredQuestions = useMemo(() => {
     if (!hasSelection) return NO_QUESTIONS
+    if (only) return all.filter((x) => x.id === only)
     return questionsInYears.filter((x) => (!currentAffairs || x.currentAffairs) && (!subjects.length || subjects.includes(x.majorSubject)) &&
       (!activeSection || x.subjectId === activeSection) &&
       (!topic || x.topicId === topic) && (!microTopic || x.microTopicId === microTopic) &&
       (!keyword || x.stem.toLowerCase().includes(keyword) ||
         x.options.some((option) => option.toLowerCase().includes(keyword)) ||
         x.table?.rows.some((row) => row.some((cell) => String(cell).toLowerCase().includes(keyword)))))
-  }, [questionsInYears, hasSelection, subjects, activeSection, topic, microTopic, keyword, currentAffairs])
+  }, [questionsInYears, hasSelection, subjects, activeSection, topic, microTopic, keyword, currentAffairs, only, all])
 
   const list = showQuestions ? filteredQuestions : NO_QUESTIONS
 
@@ -561,7 +566,7 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
       {takeTest && testReady && !accountLoading && filteredQuestions.length > 0 && (
         <PyqTest key={`${user?.id ?? 'guest'}:${testUrl}`} paper={paper} questions={filteredQuestions} selectionKey={testUrl} browseUrl={pyqUrl(paper, filters)}
           renderQuestion={(question, chosen, choose, finished) => (
-            <QuestionCard showCurrentAffairs={currentAffairs} key={question.id} q={question} passages={data[paper].passages} chosen={chosen}
+            <QuestionCard paper={paper} showCurrentAffairs={currentAffairs} key={question.id} q={question} passages={data[paper].passages} chosen={chosen}
               onAnswer={choose} big testMode={finished ? 'review' : 'active'} />
           )} />
       )}
@@ -584,17 +589,20 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
             </div>
           </div>
 
+          {only && (
+            <p className="pyq__only">Showing one bookmarked question. <button type="button" className="link" onClick={() => updateFilters({})}>Show all questions</button></p>
+          )}
           {!hasSelection ? <p className="empty"><Link to={pyqUrl(paper)}>Choose a year, subject, or topic</Link> or search by keyword.</p>
             : list.length === 0 ? <p className="empty">No questions match these filters.</p> : mode === 'list' ? (
             <div className="qlist">
-              {list.slice(0, limit).map((x) => <QuestionCard showCurrentAffairs={currentAffairs} key={x.id} q={x} passages={data[paper].passages} chosen={progress[x.id]} onAnswer={answer} />)}
+              {list.slice(0, limit).map((x) => <QuestionCard paper={paper} showCurrentAffairs={currentAffairs} key={x.id} q={x} passages={data[paper].passages} chosen={progress[x.id]} onAnswer={answer} />)}
               {list.length > limit && (
                 <button className="btn more" onClick={showMore}>Show more ({list.length - limit} left)</button>
               )}
             </div>
           ) : (
             <div className="practice">
-              <QuestionCard showCurrentAffairs={currentAffairs} q={list[Math.min(idx, list.length - 1)]} passages={data[paper].passages}
+              <QuestionCard paper={paper} showCurrentAffairs={currentAffairs} q={list[Math.min(idx, list.length - 1)]} passages={data[paper].passages}
                 chosen={progress[list[Math.min(idx, list.length - 1)].id]} onAnswer={answer} big />
               <div className="practice__nav">
                 <button className="btn" disabled={idx === 0} onClick={() => setIdx(-1)}>Previous</button>
@@ -630,7 +638,7 @@ function QuestionSearch({ value, onChange, found }) {
   )
 }
 
-function QuestionCard({ q, passages, chosen, onAnswer, big, testMode, showCurrentAffairs }) {
+function QuestionCard({ q, paper, passages, chosen, onAnswer, big, testMode, showCurrentAffairs }) {
   const [reveal, setReveal] = useState(false)
   useEffect(() => setReveal(false), [q.id])
   const done = !!chosen
@@ -647,6 +655,7 @@ function QuestionCard({ q, passages, chosen, onAnswer, big, testMode, showCurren
         {q.subject && <span className="tag tag--subject">{q.subject}</span>}
         {q.parentTopic && <span className="tag tag--muted">{q.parentTopic}</span>}
         {q.topic && <span className="tag tag--muted">{q.topic}</span>}
+        {paper && <BookmarkButton className="qcard__bmk" bookmarkKey={pyqBookmarkKey(q.id)} item={() => pyqBookmark(q, paper, examLabel)} />}
       </header>
       {passageText && (
         <details className="passage" open={big}>
@@ -685,6 +694,20 @@ function QuestionCard({ q, passages, chosen, onAnswer, big, testMode, showCurren
   )
 }
 
+
+// what the Bookmarks page in Notes shows for a bookmarked question, with the link back to it
+function pyqBookmark(q, paper, examLabel) {
+  const text = q.stem.replace(/\s+/g, ' ').trim()
+  const params = new URLSearchParams({ paper })
+  if (q.exam && q.exam !== 'cse') params.set('source', q.exam)
+  params.set('id', q.id)
+  return {
+    kind: 'pyq',
+    text: text.length > 320 ? `${text.slice(0, 318)}…` : text,
+    meta: [`${examLabel ?? 'UPSC CSE'} ${q.yearLabel ?? q.year}`, q.num != null ? `Q${q.num}` : '', paper === 'csat' ? 'CSAT' : 'GS Paper I', q.subject].filter(Boolean).join(' · '),
+    to: `${PYQ_PATH}/questions?${params}`,
+  }
+}
 
 const STATEMENT_LABEL = /^(\d+\.|\([ivx]+\)|[IVX]+\.)\s+(.+)$/
 const ROMAN_NUMERALS = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X']

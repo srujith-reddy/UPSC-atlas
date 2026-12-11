@@ -3929,3 +3929,19 @@ body.pl-locked { overflow: hidden; }
 .mh-lane:hover .mh-lane__t { text-decoration: underline; text-underline-offset: 3px; }
 .mh-back { display: inline-flex; align-items: center; gap: 6px; margin: 0 0 12px; padding: 6px 12px; border-radius: 8px; border: 1px solid var(--line-2); background: var(--surface); color: var(--text); font: 600 13px var(--sans); cursor: pointer; }
 .mh-back:hover { border-color: var(--accent); color: var(--accent); }
+
+/* ------------------------------------------------------------------ bookmark mark (PYQs, Active Recall, Notes) */
+.bmk {
+  display: inline-grid; place-items: center; flex: none; width: 30px; height: 30px; padding: 0;
+  border: 1px solid transparent; border-radius: 8px; background: none; color: var(--text-3);
+  transition: color 0.15s, background 0.15s, border-color 0.15s;
+}
+.bmk:hover { color: var(--text); background: var(--surface-2); }
+.bmk.is-on { color: var(--accent-2); }
+.bmk.is-on:hover { color: var(--accent); }
+.bmk:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 1px; }
+.qcard__bmk { margin-left: auto; margin-block: -4px; }
+.recall__bmk { margin: -4px -6px -4px 0; }
+.recall__cards > li.is-target .recall__card { border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 22%, transparent); }
+.pyq__only { margin: 0 0 12px; padding: 10px 14px; border-radius: 10px; background: var(--surface); border: 1px solid var(--line-2); color: var(--text-2); font-size: 14px; }
+.pyq__only .link { margin-left: 6px; }
