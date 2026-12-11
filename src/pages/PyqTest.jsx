@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { useBlocker } from 'react-router-dom'
 import PyqTestResults from './PyqTestResults.jsx'
 import { useAccount } from '../AccountContext.jsx'
+import { recordTestAnswers } from '../planner/store.js'
 
 const SECONDS_PER_QUESTION = { gs: 72, csat: 90 }
 const PREVIOUS_SECONDS_PER_QUESTION = { gs: 90, csat: 72 }
@@ -91,6 +92,8 @@ export default function PyqTest({ paper, questions, selectionKey, browseUrl, ren
   const elapsed = Number.isFinite(endedAt)
     ? Math.max(0, Math.min(attempt.duration, attempt.duration - (attempt.deadline - endedAt) / 1000))
     : null
+  // the answers feed the planner's accuracy for each subtopic, signed in or not
+  useEffect(() => { if (finished) recordTestAnswers(attempt.answers) }, [finished, attempt.answers])
   useEffect(() => {
     if (!finished || !accountId) return
     let active = true

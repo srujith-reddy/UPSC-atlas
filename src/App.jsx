@@ -33,6 +33,7 @@ const MapPractice = lazy(() => import('./practice/MapPractice.jsx'))
 const TimelinePage = lazy(() => import('./timeline/TimelinePage.jsx'))
 const EnvTimeline = lazy(() => import('./climate/EnvTimeline.jsx'))
 const ModernTimeline = lazy(() => import('./history/ModernTimeline.jsx'))
+const Planner = lazy(() => import('./planner/Planner.jsx'))
 
 const NAV = [
   { to: '/prelims', label: 'Prelims' },
@@ -69,7 +70,7 @@ export default function App() {
             </NavLink>
           ))}
           <ThemeSwitch />
-          <Link to="/account" className="topnav__link topnav__account">{user ? 'My progress' : 'Sign in'}</Link>
+          <Link to="/account" className="topnav__link topnav__account">{user ? <><span className="topnav__long">My progress</span><span className="topnav__short">Progress</span></> : 'Sign in'}</Link>
         </nav>
       </header>
       <CommandBar />
@@ -81,6 +82,7 @@ export default function App() {
           <Route path="/prelims" element={<Phase phase="prelims" />} />
           <Route path="/prelims/syllabus" element={<Syllabus />} />
           <Route path="/prelims/active-recall/:subject?/:chapter?/:section?" element={<Suspense fallback={<PageLoader label="Loading Active Recall…" />}><ActiveRecall /></Suspense>} />
+          <Route path="/prelims/planner" element={<Suspense fallback={<PageLoader label="Loading the planner…" />}><Planner /></Suspense>} />
           <Route path="/prelims/pyq" element={<Pyq />} />
           <Route path="/prelims/pyq/questions" element={<Pyq showQuestions />} />
           <Route path="/prelims/pyq/test" element={<Pyq takeTest />} />

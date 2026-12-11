@@ -8,6 +8,8 @@ const CONTENT = {
     live: [
       { label: 'Syllabus', to: '/prelims/syllabus', note: 'Prelims + Mains', icon: 'book',
         text: 'The official UPSC CSE syllabus for both stages, laid out paper by paper.' },
+      { label: 'Syllabus tracker & planner', to: '/prelims/planner', note: 'New', icon: 'target',
+        text: 'Every Prelims subtopic with one-tap status, revision dates, PYQ accuracy, a coverage heatmap and a daily plan.' },
       { label: 'Previous year questions', to: '/prelims/pyq', note: 'GS + CSAT', icon: 'questions',
         text: 'Filter by year, subject and topic, practise with answers, or take a timed test marked the UPSC way.' },
       { label: 'Active Recall', to: '/prelims/active-recall', note: 'Practice', icon: 'recall',

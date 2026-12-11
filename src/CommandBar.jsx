@@ -23,6 +23,8 @@ const NAV = {
   worldpractice: ['/essentials/maps/world/practice', 'Map practice · World'],
   recall: ['/prelims/active-recall', 'Active Recall'], activerecall: ['/prelims/active-recall', 'Active Recall'],
   syllabus: ['/prelims/syllabus', 'Prelims syllabus'],
+  planner: ['/prelims/planner', 'Syllabus tracker & planner'], tracker: ['/prelims/planner', 'Syllabus tracker & planner'],
+  revision: ['/prelims/planner', 'Syllabus tracker & planner'], today: ['/prelims/planner', 'Planner · Today'],
 }
 
 const key = (s) => s.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]/g, '')
