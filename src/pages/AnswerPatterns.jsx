@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { Link } from 'react-router-dom'
 import Spinner from '../Spinner.jsx'
 
 // Which option was right, how often: answer letters, statement combinations, the 2022+ "how many" options and the
@@ -29,12 +30,36 @@ export default function AnswerPatterns() {
   const hm = d.howmany
   const si = d.statement_i_ii
   const siTotal = sum(si.two.map(([, n]) => n))
+  const hm4 = hm.by_items.find((b) => b.items === 4)?.rows.find((r) => r.option === 'Only two')
   return (
     <div className="ap">
       <p className="tk__sub">
-        Every answer in {d.meta.questions.toLocaleString('en-IN')} GS questions from {d.meta.years[0]} to {d.meta.years[1]}, sorted by question format.
-        Use these to break a tie between options you cannot separate with knowledge, not to guess blind.
+        We sorted every answer in {d.meta.questions.toLocaleString('en-IN')} GS questions ({d.meta.years[0]}–{d.meta.years[1]}) by question type.
+        These rules won’t replace knowing the answer, but when you’re stuck between two options they tip the odds your way.
       </p>
+
+      <div className="ap__rules">
+        <Rule big={`${pct(c3.correct_count[2][1], c3.questions)}%`} title="Three statements? Usually two are right."
+          text={`Exactly two were correct in ${c3.correct_count[2][1]} of ${c3.questions} questions. None correct: just ${c3.correct_count[0][1]} times. So once you spot one wrong statement, lean towards the other two being right.`}
+          ex={d.examples?.three_two} />
+        <Rule big={`${pct(c4.correct_count[2][1] + c4.correct_count[3][1], c4.questions)}%`} title="Four statements? Two or three are right."
+          text={`All four correct happened ${c4.correct_count[4][1]} times in ${c4.questions}; none correct, never. Be wary of “1 only” and “all four”.`}
+          ex={d.examples?.four_mid} />
+        {hm4 && <Rule big={`${hm4.rate}%`} title="“How many” with four items? Bet on “Only two”."
+          text={`It was the answer ${hm4.right} times in ${hm4.offered}. “Only one” won just ${hm.by_items.find((b) => b.items === 4)?.rows.find((r) => r.option === 'Only one')?.right ?? 0} times.`}
+          ex={d.examples?.hm4_two} />}
+        <Rule big={`${siTotal - (si.two.find((x) => x[0].startsWith('Both correct, II does not'))?.[1] ?? 0)}/${siTotal}`} title="Statement I & II both look right? II explains I."
+          text={`“Both correct, but II does not explain I” was the answer only ${si.two.find((x) => x[0].startsWith('Both correct, II does not'))?.[1] ?? 0} times in ${siTotal}. And the single most common answer was “I wrong, II right”, so check Statement I hardest.`}
+          ex={d.examples?.si_explains} />
+        <Rule big={`${pct(c2.rows.find((r) => r.option === 'Both 1 and 2')?.right, c2.questions)}%`} title="Two statements? “Both” wins, slightly."
+          text={`“Both 1 and 2” was right most often; “1 only” least (${pct(c2.rows.find((r) => r.option === '1 only')?.right, c2.questions)}%). A small lean, only for a true coin-toss.`}
+          ex={d.examples?.two_both} />
+        <Rule big="25%" title="Don’t count letters."
+          text={`Each letter is the answer about a quarter of the time, and a question repeats the previous answer’s letter exactly 25% of the time. Five (c)s in a row means nothing; don’t change an answer to “balance” them.`} />
+      </div>
+
+      <details className="ap__all">
+        <summary>See all the charts and numbers</summary>
 
       <nav className="ap__toc" aria-label="Sections">
         <a href="#ap-letters">Answer letters</a><a href="#ap-two">2 statements</a><a href="#ap-three">3 statements</a>
@@ -154,7 +179,38 @@ export default function AnswerPatterns() {
           to classic “which statements” questions. Practise both formats.
         </Takeaway>
       </section>
+      </details>
     </div>
+  )
+}
+
+// Statement I / II options are long sentences: say them briefly
+function shortAnswer(a) {
+  const o = a.toLowerCase().replace(/-/g, ' ')
+  if (/^both statement i and statement ii are correct/.test(o)) return /not|does not/.test(o.split('correct')[1] || '') ? 'both correct, II does not explain I' : 'both correct, II explains I'
+  if (/statement i is (not correct|incorrect)/.test(o)) return 'Statement I wrong, II correct'
+  if (/statement i is correct but/.test(o)) return 'Statement I correct, II wrong'
+  return a.length > 60 ? `${a.slice(0, 58)}…` : a
+}
+
+function Rule({ big, title, text, ex }) {
+  return (
+    <article className="ap__rule">
+      <b className="ap__rule-big">{String(big).replace(/(\d+\.\d+)%/, (_, x) => `${Math.round(x)}%`)}</b>
+      <h3>{title}</h3>
+      <p>{text}</p>
+      {ex?.length > 0 && (
+        <div className="ap__rule-ex">
+          <span>For example</span>
+          <ul>{ex.slice(0, 2).map((e) => (
+            <li key={e.q}>
+              <Link to={`/prelims/pyq/questions?paper=gs&id=${encodeURIComponent(e.q)}`}>{e.year} Q{Number(e.q.split('-').pop())}</Link>{' '}
+              {e.line.length > 110 ? `${e.line.slice(0, 108)}…` : e.line} <em>Answer: {shortAnswer(e.answer)}</em>
+            </li>
+          ))}</ul>
+        </div>
+      )}
+    </article>
   )
 }
 
@@ -163,7 +219,7 @@ function Tile({ big, text }) {
 }
 
 function Takeaway({ children }) {
-  return <p className="ap__take"><span>Data-backed choice</span>{children}</p>
+  return <p className="ap__take"><span>In plain words</span>{children}</p>
 }
 
 function Legend({ items }) {

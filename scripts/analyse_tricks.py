@@ -162,8 +162,8 @@ def custom(tid, title, claim, hits, predicts, base_pool=None, note='', extra=Non
            'base': pct(base, 1), 'verdict': verdict(rate, base, len(hits)),
            'by_subject': sorted([[k, v[0], pct(v[1], v[0])] for k, v in by_subject.items() if v[0] >= 4], key=lambda x: -x[1]),
            'elim': {'questions': len(perq), 'decisive': elim['decisive'], 'narrowed': elim['narrowed'], 'misled': elim['misled']},
-           'examples_held': [ex_item(s) for s in pick(held, 3)],
-           'examples_failed': [ex_item(s) for s in pick([s for s in hits if s['true'] != predicts], 3)],
+           'examples_held': [ex_item(s) for s in pick(held, 5)],
+           'examples_failed': [ex_item(s) for s in pick([s for s in hits if s['true'] != predicts], 5)],
            'practice': practice}
     if extra:
         out.update(extra)
@@ -320,9 +320,9 @@ def q_trick(tid, title, claim, picked, note='', unit='questions', subjects=None)
             'base': 25.0, 'verdict': verdict(rate, 0.25, len(tried)),
             'by_subject': sorted([[k, v[0], pct(v[1], v[0])] for k, v in by_subject.items() if v[0] >= 4], key=lambda x: -x[1]),
             'examples_held': [{'q': q['id'], 'year': q['year'], 'text': q['stem'].split('\n')[0][:200], 'option': q['options'][k], 'right': True}
-                              for q, k in sorted(held, key=lambda x: -x[0]['year'])[:3]],
+                              for q, k in sorted(held, key=lambda x: -x[0]['year'])[:5]],
             'examples_failed': [{'q': q['id'], 'year': q['year'], 'text': q['stem'].split('\n')[0][:200], 'option': q['options'][k], 'right': False,
-                                 'answer': q['options'][ANS[q['answer']]]} for q, k in sorted([x for x in tried if x not in held], key=lambda x: -x[0]['year'])[:3]],
+                                 'answer': q['options'][ANS[q['answer']]]} for q, k in sorted([x for x in tried if x not in held], key=lambda x: -x[0]['year'])[:5]],
             'practice': [{'q': q['id'], 'opt': k} for q, k in sorted(held, key=lambda x: -x[0]['year'])[:12]]}
 
 
@@ -483,9 +483,9 @@ more.append({'id': 'mirror-options', 'title': 'Two look-alike options: one of th
     'predicts': 'one of the pair', 'n': len(tw), 'held': len(tw_held), 'failed': len(tw) - len(tw_held), 'rate': pct(len(tw_held), len(tw)),
     'base': 50.0, 'verdict': verdict(tw_rate, 0.5, len(tw)), 'by_subject': [],
     'examples_held': [{'q': q['id'], 'year': q['year'], 'text': q['stem'].split('\n')[0][:200], 'option': f"{q['options'][p[0]]} / {q['options'][p[1]]}", 'right': True}
-                      for q, p in sorted(tw_held, key=lambda x: -x[0]['year'])[:3]],
+                      for q, p in sorted(tw_held, key=lambda x: -x[0]['year'])[:5]],
     'examples_failed': [{'q': q['id'], 'year': q['year'], 'text': q['stem'].split('\n')[0][:200], 'option': f"{q['options'][p[0]]} / {q['options'][p[1]]}", 'right': False,
-                         'answer': q['options'][ANS[q['answer']]]} for q, p in sorted([x for x in tw if x not in tw_held], key=lambda x: -x[0]['year'])[:3]],
+                         'answer': q['options'][ANS[q['answer']]]} for q, p in sorted([x for x in tw if x not in tw_held], key=lambda x: -x[0]['year'])[:5]],
     'practice': [{'q': q['id'], 'twins': list(p)} for q, p in sorted(tw_held, key=lambda x: -x[0]['year'])[:12]]})
 
 
@@ -501,6 +501,7 @@ more.append(q_trick('eu', 'The European Union is a frequent answer',
 # emerging technology: is "all of them" the answer?
 tech_all, tech_right = 0, 0
 tech_q = []
+tech_miss = []
 for qid, r in QS.items():
     q = byid[qid]
     if q['subject'] != 'Science & Tech' or r['kind'] not in ('statements', 'pairs', 'count') or r['neg']:
@@ -520,12 +521,22 @@ for qid, r in QS.items():
         tech_right += right_all
         if right_all:
             tech_q.append(qid)
+        else:
+            tech_miss.append(qid)
 tr = tech_right / tech_all if tech_all else 0
+
+
+def tech_ex(qid, ok):
+    q = byid[qid]
+    return {'q': qid, 'year': q['year'], 'text': q['stem'].split('\n')[0][:200], 'option': 'all of them are correct', 'right': ok,
+            **({} if ok else {'answer': q['options'][ANS[q['answer']]]})}
 more.append({'id': 'tech-all', 'title': 'Emerging technology: "all of the above"', 'unit': 'questions',
     'claim': 'When a question lists uses of a new technology (CRISPR, AI, blockchain), the answer is usually that all of them are correct.',
     'note': 'Tested on Science & Tech statement questions that offer an "all of them" option. With four options, chance is 25%.',
     'predicts': 'all correct', 'n': tech_all, 'held': tech_right, 'failed': tech_all - tech_right, 'rate': pct(tech_right, tech_all),
     'base': 25.0, 'verdict': verdict(tr, 0.25, tech_all), 'by_subject': [],
+    'examples_held': [tech_ex(x, True) for x in sorted(tech_q, key=lambda x: -byid[x]['year'])[:5]],
+    'examples_failed': [tech_ex(x, False) for x in sorted(tech_miss, key=lambda x: -byid[x]['year'])[:5]],
     'practice': [{'q': x} for x in sorted(tech_q, key=lambda x: -byid[x]['year'])[:12]]})
 for t in more:
     t['more'] = True

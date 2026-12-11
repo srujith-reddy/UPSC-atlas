@@ -188,7 +188,55 @@ for q in qs:
 # --------------------------------------------------------------------- 5. formats by year
 fmt_year = {y: collections.Counter(F[q['id']] for q in qs if q['year'] == y) for y in years}
 
+# ------------------------------------------------------------- 6. real examples for each rule (newest first)
+def ex(q):
+    lines = [l.strip() for l in q['stem'].split('\n') if l.strip()]
+    head = lines[0] if lines else ''
+    # "Consider the following statements :" says nothing: show the first statement instead
+    if re.match(r'^(consider the following|with reference to)?\s*(statements|pairs)?\s*:?\s*$', head, re.I) or re.match(r'^consider the following (statements|pairs)\s*:?$', head, re.I):
+        head = next((l for l in lines[1:] if not re.match(r'^(consider|which)', l, re.I)), head)
+    for k, l in enumerate(lines):
+        if re.match(r'^statement[\s-]*i\s*:?\s*$', l, re.I) and k + 1 < len(lines):
+            head = 'Statement I: ' + lines[k + 1]
+            break
+        m = re.match(r'^statement[\s-]*i\s*:\s*(.+)$', l, re.I)
+        if m:
+            head = 'Statement I: ' + m.group(1)
+            break
+    return {'q': q['id'], 'year': q['year'], 'line': head[:180], 'answer': q['options'][ANS[q['answer']]]}
+
+
+def find(pred, k=3):
+    return [ex(q) for q in sorted(qs, key=lambda q: (-q['year'], q['num'])) if pred(q)][:k]
+
+
+def stmt(q, n):
+    r = C[q['id']]
+    return r and r['kind'] in ('statements', 'pairs') and r['n'] == n and not r['neg']
+
+
+def ncorrect(q):
+    r = C[q['id']]
+    return len(option_set(q['options'][ANS[q['answer']]], r['n']))
+
+
+def hm_is(q, n, lab):
+    r = C[q['id']]
+    return r and r['kind'] in ('count', 'pairs-count') and r['n'] == n and hm_label(q['options'][ANS[q['answer']]], n) == lab
+
+
+examples = {
+    'three_two': find(lambda q: stmt(q, 3) and ncorrect(q) == 2),
+    'four_mid': find(lambda q: stmt(q, 4) and ncorrect(q) in (2, 3)),
+    'two_both': find(lambda q: stmt(q, 2) and ncorrect(q) == 2),
+    'hm4_two': find(lambda q: hm_is(q, 4, 'Only two')),
+    'si_explains': find(lambda q: F[q['id']] == 'statement-i-ii' and norm_si(q['options'][ANS[q['answer']]]).startswith('both statement i and statement ii are correct')
+                        and 'not' not in norm_si(q['options'][ANS[q['answer']]])),
+    'si_i_wrong': find(lambda q: F[q['id']] == 'statement-i-ii' and 'statement i is incorrect' in norm_si(q['options'][ANS[q['answer']]])),
+}
+
 out = {
+    'examples': examples,
     'meta': {'questions': len(qs), 'years': [years[0], years[-1]]},
     'letters': {
         'overall': [overall[x] for x in L],
