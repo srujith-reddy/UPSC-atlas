@@ -44,6 +44,19 @@
 .theme-switch:hover { color: var(--text); border-color: var(--text-3); }
 .theme-switch:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 2px; }
 @media (max-width: 440px) { .theme-switch { width: 32px; height: 32px; } }
+/* Focus mode button (timelines only) and the bars it folds away */
+.focus-switch {
+  display: inline-flex; align-items: center; gap: 6px; height: 36px; flex: none; padding: 0 11px; margin: 0 2px;
+  border: 1px solid var(--line-2); border-radius: 10px; background: var(--surface); color: var(--text-2); cursor: pointer;
+  font: 600 13px var(--sans); transition: color 0.15s, border-color 0.15s, background 0.15s;
+}
+.focus-switch:hover { color: var(--text); border-color: var(--text-3); }
+.focus-switch:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 2px; }
+.focus-switch.is-on { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 55%, var(--line-2)); background: color-mix(in srgb, var(--accent) 12%, var(--surface)); }
+@media (max-width: 640px) { .focus-switch { width: 36px; padding: 0; justify-content: center; } .focus-switch__t { display: none; } }
+@media (max-width: 440px) { .focus-switch { width: 32px; height: 32px; } }
+@media (max-width: 370px) { .focus-switch, .theme-switch { width: 29px; height: 29px; border-radius: 8px; } }
+html[data-focus="on"] :is(.tp-bar, .tl__bar, .mh-bar, .mh-tools, .env-bar, .env-tools) { display: none !important; }
 /* colours that change with the theme (generated from the dark originals) */
 :root {
   --k1: rgba(7, 9, 13, 0.82);
@@ -1892,7 +1905,7 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
   .topbar { gap: 4px; padding-inline: 6px; }
   .topnav { align-items: center; min-width: 0; }
   .topnav__link { padding-inline: 4px; }
-  .topnav .theme-switch { margin: 0; }
+  .topnav .theme-switch, .topnav .focus-switch { margin: 0; }
 }
 .topnav__short { display: none; }
 @media (max-width: 400px) { .topnav__long { display: none; } .topnav__short { display: inline; } }

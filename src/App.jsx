@@ -1,4 +1,4 @@
-import { lazy, Suspense, useEffect } from 'react'
+import { lazy, Suspense, useEffect, useState } from 'react'
 import { Link, Navigate, NavLink, Route, Routes, useLocation, useNavigate, useParams } from 'react-router-dom'
 import Home from './pages/Home.jsx'
 import Phase from './pages/Phase.jsx'
@@ -55,6 +55,18 @@ export default function App() {
   const { user } = useAccount()
   usePlannerSync(user?.id)
   const fullBleed = pathname.startsWith('/essentials/maps') || pathname.startsWith('/essentials/timeline') || pathname.startsWith('/essentials/environment') || pathname.startsWith('/essentials/modern-history') || pathname.startsWith('/prelims/active-recall/')
+  // Focus mode: the timelines can hide their own top bars to give the reading area more room (remembered per browser).
+  const focusable = FOCUS_PAGES.some((p) => pathname.startsWith(p))
+  const [focus, setFocus] = useState(() => { try { return localStorage.getItem('upscatlas.focus') === '1' } catch { return false } })
+  const toggleFocus = () => setFocus((on) => {
+    try { localStorage.setItem('upscatlas.focus', on ? '0' : '1') } catch { /* private mode */ }
+    return !on
+  })
+  useEffect(() => {
+    const root = document.documentElement
+    if (focusable && focus) root.dataset.focus = 'on'
+    else delete root.dataset.focus
+  }, [focusable, focus])
   return (
     <div className={`app ${fullBleed ? 'app--full' : ''}`}>
       <header className="topbar">
@@ -70,6 +82,7 @@ export default function App() {
               {n.label}
             </NavLink>
           ))}
+          {focusable && <FocusButton on={focus} toggle={toggleFocus} />}
           <ThemeSwitch />
           <Link to="/account" className="topnav__link topnav__account">{user ? <><span className="topnav__long">My progress</span><span className="topnav__short">Progress</span></> : 'Sign in'}</Link>
         </nav>
@@ -128,6 +141,23 @@ function BackButton({ pathname }) {
         <path d="M15 18l-6-6 6-6" />
       </svg>
       <span>Back</span>
+    </button>
+  )
+}
+
+// Pages whose top bars fold away in focus mode.
+const FOCUS_PAGES = ['/essentials/timeline', '/essentials/modern-history', '/essentials/environment']
+
+function FocusButton({ on, toggle }) {
+  return (
+    <button type="button" className={`focus-switch${on ? ' is-on' : ''}`} onClick={toggle} aria-pressed={on}
+      title={on ? 'Show the page’s top bar again' : 'Focus mode: hide the top bar for more reading space'}>
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+        {on
+          ? <path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5" />
+          : <path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" />}
+      </svg>
+      <span className="focus-switch__t">{on ? 'Exit focus' : 'Focus'}</span>
     </button>
   )
 }
