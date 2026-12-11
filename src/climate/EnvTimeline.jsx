@@ -39,12 +39,20 @@ function chainOf(id) {
 }
 
 const ERA_ROW = 70
-// node sizes: "compact" is the original layout; "large" gives each track at least 150px and scrolls sideways when needed
-const SIZES = {
-  large: { row: 88, top: 8, h: 72, minLane: 150, gap: 18 },
-  compact: { row: 62, top: 9, h: 44, minLane: 0, gap: 22 },
+const ROW = 62, NODE_TOP = 9, NODE_H = 44
+// tracks never get narrower than this, so boxes stay readable when the description panel is open; past that the chart scrolls sideways
+const MIN_LANE = 80
+// the timeline column narrows on smaller screens to leave room for the flowchart
+const tlWidth = (w) => (w >= 1400 ? 300 : w >= 1100 ? 240 : 200)
+function useTimelineWidth() {
+  const [w, setW] = useState(() => tlWidth(window.innerWidth))
+  useEffect(() => {
+    const on = () => setW(tlWidth(window.innerWidth))
+    window.addEventListener('resize', on)
+    return () => window.removeEventListener('resize', on)
+  }, [])
+  return w
 }
-const TL_W = 300
 
 export default function EnvTimeline() {
   const [params, setParams] = useSearchParams()
@@ -81,11 +89,9 @@ function Flow({ sel, via, select, close }) {
   const [hidden, setHidden] = useState(() => new Set())
   const [query, setQuery] = useState('')
   const [chain, setChain] = useState(false)
-  const [size, setSize] = useState(() => (localStorage.getItem('env-node-size') === 'compact' ? 'compact' : 'large'))
   const [minimised, setMinimised] = useState(false)
   const jumped = useRef(false) // the first jump to a linked event is instant, later ones glide
-  useEffect(() => { localStorage.setItem('env-node-size', size) }, [size])
-  const S = SIZES[size], ROW = S.row, NODE_TOP = S.top, NODE_H = S.h
+  const TL_W = useTimelineWidth()
   const scroller = useRef(null)
   const flowRef = useRef(null)
   const [flowW, setFlowW] = useState(0)
@@ -120,12 +126,12 @@ function Flow({ sel, via, select, close }) {
       rows.push({ ev: e, y }); pos.set(e.id, y); y += ROW
     }
     return { rows, pos, height: y + 40 }
-  }, [visible, ROW])
+  }, [visible])
 
   const laneIdx = new Map(lanes.map((l, i) => [l.id, i]))
   const laneW = lanes.length ? flowW / lanes.length : 0
   const cx = (lane) => ((laneIdx.get(lane) ?? 0) + 0.5) * laneW
-  const nodeW = Math.max(40, laneW - S.gap)
+  const nodeW = Math.max(40, laneW - 22)
 
   const related = useMemo(() => {
     if (!sel) return null
@@ -217,9 +223,6 @@ function Flow({ sel, via, select, close }) {
           ))}
           {hidden.size > 0 && <button className="env-chip env-chip--all" onClick={() => setHidden(new Set())}>Show all</button>}
         </div>
-        <div className="env-size" role="group" aria-label="Box size">
-          {['large', 'compact'].map((k) => <button key={k} className={size === k ? 'is-on' : ''} onClick={() => setSize(k)}>{k === 'large' ? 'Large boxes' : 'Compact'}</button>)}
-        </div>
         {sel && (
           <label className="env-chain">
             <input type="checkbox" checked={chain} onChange={(e) => setChain(e.target.checked)} />
@@ -228,15 +231,16 @@ function Flow({ sel, via, select, close }) {
         )}
       </div>
 
+      <p className="env-hint">Tap an event to see why it happened and what it led to. The flowchart of links shows on wider screens.</p>
       <div className={`env-main ${sel ? (minimised ? 'is-min' : 'is-open') : ''}`}>
-      <div className={`env-scroll env-size--${size}`} ref={scroller}>
-        <div className="env-heads" style={{ gridTemplateColumns: `${TL_W}px minmax(${lanes.length * S.minLane}px, 1fr)`, minWidth: TL_W + lanes.length * S.minLane }}>
+      <div className="env-scroll" ref={scroller}>
+        <div className="env-heads" style={{ gridTemplateColumns: `${TL_W}px minmax(${lanes.length * MIN_LANE}px, 1fr)`, minWidth: TL_W + lanes.length * MIN_LANE }}>
           <div className="env-heads__tl">Timeline</div>
           <div className="env-heads__flow" style={{ gridTemplateColumns: `repeat(${lanes.length}, 1fr)` }}>
             {lanes.map((l) => <span key={l.id} style={{ '--c': l.color }} title={l.label}><i />{l.short}</span>)}
           </div>
         </div>
-        <div className="env-grid" style={{ height, gridTemplateColumns: `${TL_W}px minmax(${lanes.length * S.minLane}px, 1fr)`, minWidth: TL_W + lanes.length * S.minLane }}>
+        <div className="env-grid" style={{ height, gridTemplateColumns: `${TL_W}px minmax(${lanes.length * MIN_LANE}px, 1fr)`, minWidth: TL_W + lanes.length * MIN_LANE }}>
           <ol className="env-tl">
             {rows.map((r) => {
               if (r.era) return (
