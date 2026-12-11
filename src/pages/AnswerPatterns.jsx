@@ -71,7 +71,7 @@ export default function AnswerPatterns() {
         <h2 className="tk__h2">Which letter was right</h2>
         <div className="ap__tiles">
           <Tile big={`(${LETTERS[top]}) ${pct(letters.overall[top], total)}%`} text={`(${LETTERS[top]}) was the answer most often. Each letter would get 25% if spread perfectly evenly.`} />
-          <Tile big={`${letters.same_as_previous.rate}%`} text={`Answers that repeat the previous question’s letter: exactly what chance gives (25%). The letter sequence is random.`} />
+          <Tile big={`${letters.same_as_previous.rate}%`} text={`Answers that repeat the previous question’s letter: exactly what you’d expect if the letters were random (25%). The letter sequence is random.`} />
           <Tile big={Math.max(...letters.longest_run.map((r) => r.run))} text="Longest run of one letter in a row (2022). Runs of 4 or 5 happen every year, so do not change an answer to break a streak." />
         </div>
         <Takeaway>
@@ -91,7 +91,7 @@ export default function AnswerPatterns() {
       {/* ------------------------------------------------------------ 2 statements */}
       <section className="ap__sec" id="ap-two">
         <h2 className="tk__h2">Two statements: 1 only, 2 only, both or neither</h2>
-        <p className="tk__sub">{c2.questions} questions. All four options are always offered, so each would be right 25% of the time by chance.</p>
+        <p className="tk__sub">{c2.questions} questions. All four options are always offered, so a random pick would be right 25% of the time.</p>
         <WinRows rows={c2.rows} />
         <Takeaway>
           “Both 1 and 2” wins most ({pct(c2.rows.find((r) => r.option === 'Both 1 and 2')?.right, c2.questions)}%) and “1 only” least.
@@ -144,7 +144,7 @@ export default function AnswerPatterns() {
         ))}
         <Takeaway>
           With four items, “Only two” was right in {pct(hm.by_items.find((b) => b.items === 4)?.rows.find((r) => r.option === 'Only two')?.right, hm.by_items.find((b) => b.items === 4)?.questions)}%
-          {' '}of questions, more than twice chance. With three items, “Only two” still leads, and “Only one” is the weakest. When stuck between two counts, the middle count is the better bet.
+          {' '}of questions, more than twice what a random pick gets (25%). With three items, “Only two” still leads, and “Only one” is the weakest. When stuck between two counts, the middle count is the better bet.
         </Takeaway>
         <p className="tk__note">Five-item “how many” questions are too few to chart (5 so far; “Only three” was right in 4).</p>
         <h3 className="ap__h3">The right answer, year by year</h3>
@@ -295,7 +295,7 @@ function WinRows({ rows: all }) {
   return (
     <div className="ap__win">
       <div className="ap__win-axis" aria-hidden="true">
-        <span style={{ left: `${(25 / max) * 100}%` }}>chance 25%</span>
+        <span style={{ left: `${(25 / max) * 100}%` }}>random pick 25%</span>
       </div>
       {rows.map((r) => (
         <div key={r.option} className={`ap__win-row${r.rate === best && r.offered >= 10 ? ' is-best' : ''}`}>

@@ -23,6 +23,18 @@ function countQuestions(count) {
   return `${count.toLocaleString('en-IN')} ${count === 1 ? 'question' : 'questions'}`
 }
 
+// how far a topic has got: cards marked Knew it / Didn't know, kept in this browser
+function topicDone(path, cards) {
+  try {
+    const marks = JSON.parse(localStorage.getItem(`upscatlas.recall:${path}`)) ?? {}
+    return cards.length > 0 && cards.every(({ id }) => marks[id])
+  } catch { return false }
+}
+const LAST_KEY = 'upscatlas.recall.last'
+function readLast() {
+  try { return JSON.parse(localStorage.getItem(LAST_KEY)) } catch { return null }
+}
+
 function chapterQuestionCount(chapter) {
   return chapter.sections.reduce((sum, section) => sum + section.cards.length, 0)
 }
@@ -46,12 +58,23 @@ function RecallIndex() {
   }, [])
   const ready = SUBJECTS.filter((item) => item.file)
   const soon = SUBJECTS.filter((item) => !item.file)
+  const [last] = useState(readLast)
   const total = counts ? ready.reduce((sum, item) => sum + (counts[item.id]?.questions ?? 0), 0) : null
 
   return (
     <div className="page recall">
       <RecallHeader title="Active Recall"
-        lede="Short-answer questions, chapter by chapter. Try to answer before you open each one, then mark whether you recalled it." />
+        lede="Test your memory, one topic at a time. Read a question, answer it in your head, then tap to check." />
+      <ol className="recall__how">
+        <li><b>1</b><span><strong>Think first</strong> Say the answer in your head before you look.</span></li>
+        <li><b>2</b><span><strong>Tap to check</strong> The answer opens under the question.</span></li>
+        <li><b>3</b><span><strong>Be honest</strong> Mark “Knew it” or “Didn’t know”. Misses go to your mistakes notebook in Notes.</span></li>
+      </ol>
+      {last?.to && (
+        <Link className="recall__continue" to={last.to}>
+          <span>Continue where you left off</span><strong>{last.label}</strong><span aria-hidden>→</span>
+        </Link>
+      )}
       <div className="recall__index-bar">
         <RecallTopicSearch />
         {total != null && <span className="recall__index-total"><strong>{total.toLocaleString('en-IN')}</strong> questions across {ready.length} subjects</span>}
@@ -61,14 +84,10 @@ function RecallIndex() {
           const c = counts?.[item.id]
           return (
             <Link key={item.id} className="recall__subject-card" to={`${BASE}/${item.id}`}>
-              <span className="recall__subject-top">
-                <span className="recall__subject-mark" aria-hidden>{item.title[0]}</span>
-                <span className="recall__subject-go" aria-hidden>→</span>
-              </span>
-              <strong>{item.title}</strong>
+              <strong>{item.title} <span className="recall__subject-go" aria-hidden>→</span></strong>
               <span className="recall__subject-blurb">{item.blurb}</span>
               <span className="recall__subject-meta">
-                {c ? <><span><b>{c.chapters}</b> chapters</span><span><b>{c.topics}</b> topics</span><span><b>{c.questions.toLocaleString('en-IN')}</b> questions</span></> : <span>&nbsp;</span>}
+                {c ? <>{c.questions.toLocaleString('en-IN')} questions · {c.chapters} chapters</> : <>&nbsp;</>}
               </span>
             </Link>
           )
@@ -224,6 +243,10 @@ function RecallWorkspace({ subject, chapters, showChapters, setShowChapters }) {
   const prev = prevSection ? { url: `${subjectPath}/${prevChapter.id}/${prevSection.id}`, title: prevSection.title } : null
   const next = nextSection ? { url: nextUrl, title: nextSection.title } : null
   const topicNo = section ? chapter.sections.indexOf(section) + 1 : 0
+  useEffect(() => {
+    if (!section) return
+    try { localStorage.setItem(LAST_KEY, JSON.stringify({ to: `${chapterPath}/${section.id}`, label: `${subject.title} · ${section.title}` })) } catch { /* private mode */ }
+  }, [chapterPath, section, subject.title])
 
   useLayoutEffect(() => {
     const pane = sidebar.current
@@ -271,7 +294,7 @@ function RecallWorkspace({ subject, chapters, showChapters, setShowChapters }) {
                   setShowChapters(false)
                 }}>
                   <span>{item.title}</span>
-                  <QuestionCount count={total} />
+                  <small className="recall__nav-muted">{total}</small>
                 </Link>
               </div>
               <ul id={subchapterListId} className="recall__subchapters" hidden={!expanded}>
@@ -279,7 +302,9 @@ function RecallWorkspace({ subject, chapters, showChapters, setShowChapters }) {
                   <li key={sub.id}>
                     <Link to={`${path}/${sub.id}`} ref={selected && sub.id === section?.id ? activeTopic : undefined} aria-current={selected && sub.id === section?.id ? 'page' : undefined} onClick={() => setShowChapters(false)}>
                       <span>{sub.title}</span>
-                      <QuestionCount count={sub.cards.length} />
+                      {topicDone(`${path}/${sub.id}`, sub.cards)
+                        ? <span className="recall__nav-done" aria-label="Done">✓</span>
+                        : <small className="recall__nav-muted">{sub.cards.length}</small>}
                     </Link>
                   </li>
                 ))}
@@ -295,6 +320,7 @@ function RecallWorkspace({ subject, chapters, showChapters, setShowChapters }) {
             {section && <span>Topic {topicNo} of {chapter.sections.length}</span>}
           </p>
           <h2>{section?.title ?? chapter?.title ?? 'Questions'}</h2>
+          <p className="recall__tip">Answer in your head first, then tap a question to check.</p>
           {chapter?.mapReference && (
             <a className="link recall__mapref" href={chapter.mapReference} target="_blank" rel="noreferrer">Chapter map reference ↗</a>
           )}
@@ -307,10 +333,6 @@ function RecallWorkspace({ subject, chapters, showChapters, setShowChapters }) {
       </section>
     </div>
   )
-}
-
-function QuestionCount({ count }) {
-  return <span className="recall__nav-count" aria-label={countQuestions(count)}>{count}</span>
 }
 
 const NEXT_DELAY = 4000
@@ -365,13 +387,12 @@ function RecallPractice({ storageKey, cards, next, prev, where }) {
 
   return (
     <section aria-label="Recall questions" className="recall__practice">
-      <div className="recall__progress">
-        <div className="recall__progress-stats">
-          <span><b>{cards.length}</b> {cards.length === 1 ? 'question' : 'questions'}</span>
-          <span><b>{seen}</b> opened</span>
-          <span className="is-right"><b>{correct}</b> recalled</span>
-          <span className="is-wrong"><b>{incorrect}</b> missed</span>
-        </div>
+      <div className="recall__progress recall__progress--lite">
+        <p className="recall__progress-line">
+          <span><b>{seen}</b> of {cards.length} checked</span>
+          {correct > 0 && <span className="is-right">✓ {correct} knew</span>}
+          {incorrect > 0 && <span className="is-wrong">✗ {incorrect} didn’t</span>}
+        </p>
         <div className="recall__progress-bar" aria-hidden>
           <span className="is-right" style={{ width: pct(correct) }} />
           <span className="is-wrong" style={{ width: pct(incorrect) }} />
@@ -404,11 +425,11 @@ function RecallPractice({ storageKey, cards, next, prev, where }) {
                 {answerFigure && <RecallFigure figure={answerFigure} />}
                 <div className="recall__answer-actions">
                   <div className="recall__marks" role="group" aria-label="Did you recall it?">
-                    <span className="recall__actions-label">Did you recall it?</span>
+                    <span className="recall__actions-label">Did you know it?</span>
                     <button type="button" className="recall__mark recall__mark--right" aria-pressed={marks[id] === 'right'}
                       onClick={() => { setMarks((current) => ({ ...current, [id]: 'right' })); if (where) markRight(recallBookmarkKey(where.subject, where.chapter, where.section, id)) }}>
                       <svg viewBox="0 0 16 16" width="12" height="12" aria-hidden><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg>
-                      Recalled
+                      Knew it
                     </button>
                     <button type="button" className="recall__mark recall__mark--wrong" aria-pressed={marks[id] === 'wrong'}
                       onClick={() => {
@@ -418,11 +439,11 @@ function RecallPractice({ storageKey, cards, next, prev, where }) {
                           { kind: 'recall', text: question, meta: where.label, to: `${BASE}/${where.subject}/${where.chapter}/${where.section}#q-${id}` }, `m:${new Date().toDateString()}`)
                       }}>
                       <svg viewBox="0 0 16 16" width="12" height="12" aria-hidden><path d="m4 4 8 8M12 4l-8 8" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" /></svg>
-                      Missed
+                      Didn’t know
                     </button>
                   </div>
                   <div className="recall__rating" role="group" aria-label="Rate this question">
-                    <span className="recall__actions-label">Rate</span>
+                    <span className="recall__actions-label">Good question?</span>
                     {[1, 2, 3, 4, 5].map((star) => (
                       <button key={star} type="button" aria-label={`Rate ${star} out of 5`}
                         aria-pressed={ratings[id] === star}
@@ -447,14 +468,14 @@ function RecallPractice({ storageKey, cards, next, prev, where }) {
           ) : <span />}
           <button type="button" className="btn btn--primary recall__finish" onClick={() => setFinished(true)}
             aria-expanded={finished} aria-controls={scoreId} disabled={finished}>
-            {next ? <>Finish topic <span className="recall__finish-next">· next: {next.title}</span></> : 'Finish subject'}
+            {next ? <>Done, next topic <span className="recall__finish-next">· {next.title}</span> →</> : 'Done with this subject'}
           </button>
         </div>
         <div id={scoreId} role="status">
           {finished && (
             <div className="recall__score">
-              <strong>{correct}/{cards.length} recalled</strong>
-              <span>{correct} recalled · {incorrect} missed · {cards.length - correct - incorrect} not marked{nextUrl ? ' · moving to the next topic…' : ''}</span>
+              <strong>You knew {correct} of {cards.length}</strong>
+              <span>{incorrect > 0 ? `${incorrect} to revisit (saved in your mistakes notebook)` : 'Nothing to revisit'}{cards.length - correct - incorrect > 0 ? ` · ${cards.length - correct - incorrect} not marked` : ''}{nextUrl ? ' · moving to the next topic…' : ''}</span>
             </div>
           )}
         </div>

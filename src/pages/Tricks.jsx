@@ -13,18 +13,18 @@ const VERDICT = {
   strong: { label: 'Use it', tone: 'good', group: 'use', text: 'Works most of the time.' },
   useful: { label: 'Tie-breaker', tone: 'ok', group: 'use', text: 'Works more often than not. Use it when you’re stuck between two options.' },
   signal: { label: 'Just a hint', tone: 'warn', group: 'careful', text: 'Makes a statement a bit suspicious, but it’s still wrong about half the time. Don’t cut an option on this alone.' },
-  weak: { label: 'Doesn’t work', tone: 'muted', group: 'skip', text: 'No better than a blind guess.' },
-  fails: { label: 'Backfires', tone: 'bad', group: 'skip', text: 'Wrong more often than a blind guess. Avoid it.' },
+  weak: { label: 'Doesn’t work', tone: 'muted', group: 'skip', text: 'Does no better than not using it.' },
+  fails: { label: 'Backfires', tone: 'bad', group: 'skip', text: 'You’d do better without it. Avoid it.' },
   'too-few': { label: 'Not enough data', tone: 'muted', group: 'unclear', text: 'UPSC hasn’t used this pattern enough to tell, even where the numbers look good.' },
 }
 const ORDER = ['strong', 'useful', 'signal', 'weak', 'fails', 'too-few']
 const TABS = [
-  { id: 'use', label: 'Use these', hint: 'They beat a blind guess, clearly.' },
+  { id: 'use', label: 'Use these', hint: 'They do clearly better than not using a trick at all.' },
   { id: 'careful', label: 'Be careful', hint: 'A hint at best. Don’t cut options on these alone.' },
   { id: 'skip', label: 'Skip these', hint: 'Popular, but the answer keys say they don’t work.' },
   { id: 'unclear', label: 'Not enough data', hint: 'UPSC has used these too rarely to judge.' },
 ]
-const SOURCE = (t) => (t.found ? 'Found in the data' : t.more ? 'From prelims notes' : 'Popular trick')
+const SOURCE = (t) => (t.found ? 'Found in the data' : 'Common trick')
 const LETTER = ['a', 'b', 'c', 'd']
 const qn = (n) => (n === 1 ? 'question' : 'questions')
 const times = (n) => (n === 1 ? 'time' : 'times')
@@ -72,15 +72,45 @@ export default function Tricks() {
         </div>
       </section>
 
-      <p className="tkl__know">
-        <b>Good to know:</b> about {Math.round(meta.base_true / 10)} in 10 UPSC statements are correct. So guessing “this one’s wrong” is right only
-        {' '}{guessWrong}% of the time to begin with. A trick is only worth using if it beats that. Even the good ones slip up sometimes,
-        so use them to break a tie, never against what you know.
-        {ext && <><br /><span className="tkl__know-ex">For example: statements with “only”, “all” or “never” were wrong {ext.held} times out of {ext.n} ({Math.round(ext.rate)}%).
-          That beats the {guessWrong}% blind guess, so it makes the “Use these” list.
-          {rng && <> But the idea that “about” or “up to” makes a statement correct doesn’t hold: only {Math.round(rng.rate)}% of those were correct, fewer than
-          the {Math.round(meta.base_true)}% for statements in general, so it goes under “Skip these”.</>}</span></>}
-      </p>
+      <section className="tkl__know" aria-label="How to read the scores">
+        <h2>How to read the scores</h2>
+        <div className="tkl__hundred">
+          <div className="tkl__dots" role="img" aria-label={`100 statements: ${Math.round(meta.base_true)} true, ${guessWrong} false`}>
+            {Array.from({ length: 100 }, (_, k) => <i key={k} className={k < Math.round(meta.base_true) ? 'is-t' : 'is-f'} />)}
+          </div>
+          <div>
+            <p>
+              Take 100 statements from UPSC papers. About <b className="is-t">{Math.round(meta.base_true)} are true</b> and <b className="is-f">{guessWrong} are false</b>.
+            </p>
+            <p>
+              Now say you knew nothing and simply called <i>every</i> statement false. You’d be right on the {guessWrong} false ones: <b>{guessWrong}%</b>.
+              That’s the number to beat. A “this is false” trick is only useful if it’s right <b>more than {guessWrong}%</b> of the time.
+            </p>
+            <p>
+              The same goes the other way: calling every statement true gets you {Math.round(meta.base_true)}%, so a “this is true” trick has to beat {Math.round(meta.base_true)}%.
+              And for tricks that pick one option out of four, picking any option at random is right 25% of the time, so they have to beat 25%.
+            </p>
+            <p className="tkl__know-small">On each card, <b>“without the trick”</b> is that number.</p>
+          </div>
+        </div>
+        <div className="tkl__know-ex">
+          {ext && (
+            <div className="is-good">
+              <span className="tkl__know-mark" aria-hidden>✓</span>
+              <p><b>A trick that works:</b> “Statements with <i>only</i>, <i>all</i> or <i>never</i> are false.” Out of {ext.n} such statements,
+                {' '}{ext.held} really were false ({Math.round(ext.rate)}%). That beats the {guessWrong}% you’d get calling everything false, so use it.</p>
+            </div>
+          )}
+          {rng && (
+            <div className="is-bad">
+              <span className="tkl__know-mark" aria-hidden>✗</span>
+              <p><b>A trick that doesn’t:</b> “Statements with <i>about</i> or <i>up to</i> are true.” Only {Math.round(rng.rate)}% of them were true,
+                {' '}while {Math.round(meta.base_true)}% of all statements are true anyway. The trick does worse than not using it, so skip it.</p>
+            </div>
+          )}
+        </div>
+        <p className="tkl__know-small">No trick is right every time. Use them only when you’re stuck between two options, never against what you actually know.</p>
+      </section>
 
       <div className="tkl__tabs" role="tablist" aria-label="Tricks by result">
         {TABS.map((x) => (
@@ -94,6 +124,8 @@ export default function Tricks() {
       <div className="tkl__grid" role="tabpanel">
         {shown.map((t) => <TrickCard key={t.id} t={t} onPractise={() => setPractice({ title: t.title, items: t.practice, trick: t })} />)}
       </div>
+
+      {data.combine && <Combine c={data.combine} />}
 
       <section className="tkl__final" id="practice">
         <div>
@@ -116,11 +148,6 @@ export default function Tricks() {
         <NewPatterns items={data.new.filter((x) => x.id !== 'how-many' && x.id !== 'letters')} />
       </details>
 
-      <p className="tk__source">
-        Source: {meta.source} A question counts only when its answer tells exactly which statements are correct; “how many” questions count only
-        when the answer is all or none. Tricks were matched by wording, so a few matches may not be quite what the trick means.
-      </p>
-
       {practice && <Practice {...practice} onClose={() => setPractice(null)} />}
     </div>
   )
@@ -140,9 +167,85 @@ function Example({ t }) {
           <span className="tkl__ex-out">Trick picks “{e.option}”{worked ? ', and that was the answer.' : <>, but the answer was “{e.answer}”.</>}</span></p>
       ) : (
         <p>“{e.text.length > 200 ? `${e.text.slice(0, 198)}…` : e.text}”<br />
-          <span className="tkl__ex-out">The trick says {t.predicts}. Answer key: <b>{e.true ? 'correct' : 'wrong'}</b>.</span></p>
+          <span className="tkl__ex-out">The trick says {t.predicts}. Answer key: <b>{e.true ? 'correct' : 'wrong'}</b>.</span>
+          {e.caught_by?.length > 0 && <span className="tkl__ex-save">But “{e.caught_by[0]}” gets it right. See “When two tricks disagree” below.</span>}</p>
       )}
     </figure>
+  )
+}
+
+// using several tricks on one question
+function Combine({ c }) {
+  const cut = c.cut_wording
+  const ex = c.example
+  const L = ['a', 'b', 'c', 'd']
+  return (
+    <section className="tkl__combine" id="combine">
+      <h2 className="tk__h2">Using more than one trick on a question</h2>
+      <p className="tk__sub">Many questions trigger two or three tricks at once. How you combine them matters more than which tricks you use.</p>
+
+      <div className="tkl__vs">
+        <div className="tkl__way is-bad">
+          <h3>✗ Cut every option a trick disagrees with</h3>
+          <p>
+            Every trick slips sometimes, and when you cut with several, any one slip throws out the right answer.
+            Across {cut.questions} questions where the working tricks flag something, this threw out the right answer <b>{cut.misled} times ({Math.round((100 * cut.misled) / cut.questions)}%)</b>.
+          </p>
+        </div>
+        <div className="tkl__way is-good">
+          <h3>✓ Score the options instead</h3>
+          <p>
+            Give each option +1 for every trick it agrees with and −1 for every trick it goes against. Pick the highest score.
+            This picked the right answer <b>{c.score_wording.right} times out of {c.score_wording.questions} ({Math.round(c.score_wording.rate)}%)</b>, more than twice
+            the 25% of a random pick. When two or more of the strongest tricks flag the question, it was right <b>{c.score_strong2.right} of {c.score_strong2.questions}</b>.
+          </p>
+        </div>
+      </div>
+
+      {ex?.q && (
+        <div className="tkl__worked">
+          <h3>Worked example · <QLink id={ex.q} year={ex.year} /></h3>
+          <ol className="tkl__worked-flags">
+            {ex.flags.map((f) => (
+              <li key={f.i}>
+                <span className="tkl__worked-n">{['I', 'II', 'III', 'IV'][f.i] || f.i + 1}</span>
+                <span>“{f.text}”<br /><small>{f.by[0]} → says <b>{f.says ? 'true' : 'false'}</b></small></span>
+              </li>
+            ))}
+          </ol>
+          <div className="tkl__worked-scores">
+            {ex.options.map((o, k) => (
+              <span key={k} className={k === ex.answer ? 'is-answer' : ''}>
+                ({L[k]}) {o.text} <b>{o.score > 0 ? `+${o.score}` : o.score}</b>
+              </span>
+            ))}
+          </div>
+          <p className="tk__note">({L[ex.answer]}) scores highest, and it was the answer.</p>
+        </div>
+      )}
+
+      {c.fights?.length > 0 && (
+        <div className="tkl__fights" id="disagree">
+          <h3>When two tricks disagree</h3>
+          <p className="tk__sub">Sometimes one trick says true and another says false about the same statement. Here’s which one was usually right.</p>
+          <div className="tkl__fight-list">
+            {c.fights.map((f, k) => (
+              <div key={k} className="tkl__fight">
+                <p className="tkl__fight-who">
+                  <span className={f.winner === 'true' ? 'is-win' : ''}>{f.true_trick}</span>
+                  <em>vs</em>
+                  <span className={f.winner === 'false' ? 'is-win' : ''}>{f.false_trick}</span>
+                </p>
+                <p className="tkl__fight-res">
+                  <b>{f.winner === 'true' ? f.true_trick : f.false_trick}</b> was right {f.won} of {f.n} times ({Math.round(f.rate)}%).
+                </p>
+                {f.example && <p className="tkl__fight-ex"><QLink id={f.example.q} year={f.example.year} /> “{f.example.text.length > 140 ? `${f.example.text.slice(0, 138)}…` : f.example.text}” <small>{f.example.true ? 'true' : 'false'}</small></p>}
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
+    </section>
   )
 }
 
@@ -167,11 +270,11 @@ function TrickCard({ t, onPractise }) {
       {t.rate != null && t.n > 0 && (
         <div className="tkl__score">
           <b>{Math.round(t.rate)}%</b>
-          <span>worked {t.held} of {t.n} {times(t.n)}{t.base != null && <><br />blind guess: {Math.round(t.base)}%</>}</span>
+          <span>worked {t.held} of {t.n} {times(t.n)}{t.base != null && <><br />without the trick: {Math.round(t.base)}%</>}</span>
         </div>
       )}
       {t.n > 0 && <Bar held={t.held} failed={t.failed} base={t.base} />}
-      <p className="tkl__verdict">{d.text}</p>
+      <p className="tkl__verdict">{t.verdict_note || d.text}</p>
       <Example t={t} />
 
       <details className="tkl__proof">

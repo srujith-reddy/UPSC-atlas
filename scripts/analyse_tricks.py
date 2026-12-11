@@ -131,10 +131,15 @@ def pick(lst, k):
 
 
 def ex_item(s):
-    return {'q': s['q'], 'year': s['year'], 'text': s['text'], 'true': s['true']}
+    return {'q': s['q'], 'year': s['year'], 'text': s['text'], 'true': s['true'], 'i': s['i']}
+
+
+PRED = collections.defaultdict(dict)  # trick id -> {(question id, statement index): predicted truth}
 
 
 def custom(tid, title, claim, hits, predicts, base_pool=None, note='', extra=None, practice_pred=True):
+    for s in hits:
+        PRED[tid][(s['q'], s['i'])] = predicts
     held = [s for s in hits if s['true'] == predicts]
     pool = base_pool or S
     base = (sum(s['true'] for s in pool) / len(pool)) if predicts else (sum(not s['true'] for s in pool) / len(pool))
@@ -338,7 +343,7 @@ def longest(q):
 tricks.append(q_trick('best-describes', 'Definitions: pick the broader, more nuanced option',
     'In "best describes" / "refers to" questions, the fuller, more carefully worded option is usually the answer.',
     [(q, longest(q)) for q in qs if single(q) and BEST.search(q['stem'])],
-    note='Tested as: the option that is clearly the longest (at least 15% longer than the next) is the answer. Chance is 25%.'))
+    note='Tested as: the option that is clearly the longest (at least 15% longer than the next) is the answer. Picking any of the four options at random is right 25% of the time.'))
 
 tricks.append(statement_trick('counter-question', 'Ask the counter question: "contains no X" is risky',
     'A statement that something is absent (contains no, is free of, does not contain) is usually wrong; even a trace makes the opposite true.',
@@ -360,7 +365,7 @@ hist = [q for q in qs if single(q) and q['subject'] in SUBJ_GROUPS['History']]
 tricks.append(q_trick('odd-one-history', 'History: the odd, lesser-known option',
     'When three options are famous leaders and one is an unfamiliar name, the unfamiliar one is often the answer.',
     [(q, rarest(q)) for q in hist],
-    note='Tested as: among short name options, the one that appears least often across all 1,600 PYQs is the answer. Chance is 25%.'))
+    note='Tested as: among short name options, the one that appears least often across all 1,600 PYQs is the answer. Picking any of the four options at random is right 25% of the time.'))
 tricks.append(statement_trick('trend-words', 'Steadily / consistently increasing: wrong',
     'Statements claiming a steady, consistent, drastic or continuous rise or fall are usually wrong.',
     r'\b(drastic|drastically|enormous|enormously|steadily|steady|consistently|consistent|continuously|continuous|sharply|sharp|persistently|monotonic)\w*\b[^.]{0,40}\b(increas|decreas|ris|declin|grow|fall|fell|reduc)\w*|\b(increas|decreas|ris|declin|grow|fall|reduc)\w*\b[^.]{0,20}\b(steadily|consistently|continuously|sharply|drastically)\b',
@@ -398,7 +403,7 @@ def favourite(q):
 tricks.append(q_trick('favourites', 'UPSC favourites: ports, Akbar, Ashoka, Vijayanagara',
     'At 50:50, an option naming a port, Akbar, Ashoka or Vijayanagara is more often right.',
     [(q, favourite(q)) for q in qs if single(q)],
-    note='Tested on single-answer questions where exactly one option names one of these. Chance is 25%.'))
+    note='Tested on single-answer questions where exactly one option names one of these. Picking any of the four options at random is right 25% of the time.'))
 tricks.append(statement_trick('motto-theme', 'Mottos and themes are usually wrong',
     'Statements giving the motto, theme or slogan of a scheme, event or body are usually wrong.',
     r'\b(motto|theme|slogan|tagline|tag line|mascot)\b', False))
@@ -414,7 +419,7 @@ def assoc(q):
 tricks.append(q_trick('word-association', 'Word association',
     'The option that shares a key word with the question is often the answer.',
     [(q, assoc(q)) for q in qs if single(q)],
-    note='Tested as: the only option sharing the most content words with the question is the answer. Chance is 25%.'))
+    note='Tested as: the only option sharing the most content words with the question is the answer. Picking any of the four options at random is right 25% of the time.'))
 
 # -------------------------------------------------------------- tricks the data found (not in the list)
 found = [
@@ -496,7 +501,7 @@ def eu(q):
 
 more.append(q_trick('eu', 'The European Union is a frequent answer',
     'When one option names the European Union, it is often the answer: the EU pioneers many rules on new themes.',
-    [(q, eu(q)) for q in qs if single(q)], note='Tested on single-answer questions where exactly one option names the EU. Chance is 25%.'))
+    [(q, eu(q)) for q in qs if single(q)], note='Tested on single-answer questions where exactly one option names the EU. Picking any of the four options at random is right 25% of the time.'))
 
 # emerging technology: is "all of them" the answer?
 tech_all, tech_right = 0, 0
@@ -532,7 +537,7 @@ def tech_ex(qid, ok):
             **({} if ok else {'answer': q['options'][ANS[q['answer']]]})}
 more.append({'id': 'tech-all', 'title': 'Emerging technology: "all of the above"', 'unit': 'questions',
     'claim': 'When a question lists uses of a new technology (CRISPR, AI, blockchain), the answer is usually that all of them are correct.',
-    'note': 'Tested on Science & Tech statement questions that offer an "all of them" option. With four options, chance is 25%.',
+    'note': 'Tested on Science & Tech statement questions that offer an "all of them" option. Picking one of four options at random is right 25% of the time.',
     'predicts': 'all correct', 'n': tech_all, 'held': tech_right, 'failed': tech_all - tech_right, 'rate': pct(tech_right, tech_all),
     'base': 25.0, 'verdict': verdict(tr, 0.25, tech_all), 'by_subject': [],
     'examples_held': [tech_ex(x, True) for x in sorted(tech_q, key=lambda x: -byid[x]['year'])[:5]],
@@ -562,12 +567,12 @@ mined_tricks = [
     with_base(custom('option-count-3', 'A statement in three of the four options is correct',
         'Count how many options include each statement. A statement that appears in three options is usually correct.',
         [x for x in S if freq.get((x['q'], x['i'])) == 3], True,
-        note='If the answer were a random option, a statement in three of four options would be correct 75% of the time; that is the chance line here. '
+        note='Why 75% without the trick: if the answer were just a random option, a statement that sits in three of the four options would be in the answer 3 times out of 4. '
              'Count the options, not your memory: this works even on statements you have never read about.'), 75.0),
     with_base(custom('option-count-1', 'A statement in only one option is wrong',
         'A statement that appears in just one of the four options is almost always wrong.',
         [x for x in S if freq.get((x['q'], x['i'])) == 1], False,
-        note='By chance such a statement would be wrong 75% of the time; that is the chance line here.'), 75.0),
+        note='Why 75% without the trick: a statement in only one of the four options would miss a randomly picked answer 3 times out of 4.'), 75.0),
 ]
 Lsorted = sorted(len(x['text']) for x in S)
 LONG = Lsorted[2 * len(Lsorted) // 3]
@@ -596,13 +601,13 @@ def oddest(q):
 
 
 mined_tricks.append(q_trick('shortest-option', 'Single-answer questions: the shortest option',
-    'In single-answer questions, the shortest option is the answer a little more often than chance.',
+    'In single-answer questions, the shortest option is the answer a little more often than a random pick.',
     [(q, shortest(q)) for q in qs if single(q)],
-    note='Tested on every single-answer question with one clearly shortest option. Chance is 25%. A tie-breaker only.'))
+    note='Tested on every single-answer question with one clearly shortest option. Picking an option at random is right 25% of the time. A tie-breaker only.'))
 mined_tricks.append(q_trick('odd-option', 'Do not pick the option that is worded unlike the rest',
-    'The option whose wording shares least with the other three is the answer less often than chance.',
+    'The option whose wording shares least with the other three is the answer less often than a random pick.',
     [(q, oddest(q)) for q in qs if single(q)],
-    note='Tested as: the option sharing the fewest words with the other three. Chance is 25%; it was right less often, so it is a trap, not a clue.'))
+    note='Tested as: the option sharing the fewest words with the other three. Picking an option at random is right 25% of the time; this was right less often, so it is a trap, not a clue.'))
 for t in mined_tricks:
     t['found'] = True
 tricks.extend(mined_tricks)
@@ -675,7 +680,7 @@ new.append({'id': 'mined-words', 'title': 'Words the data flags', 'kind': 'words
             'false_words': false_words, 'true_words': true_words})
 new.append({'id': 'all-correct', 'title': '"All of them are correct" is the answer more often than you think', 'kind': 'stat',
             'text': f'Where one option says every statement is correct ("1, 2 and 3", "All three"), it was the answer in {alla} of {allq} questions ({pct(alla, allq)}%). '
-                    f'Where an option says none are correct, it was the answer in {nonea} of {noneq} ({pct(nonea, noneq)}%). With four options, chance is 25%.',
+                    f'Where an option says none are correct, it was the answer in {nonea} of {noneq} ({pct(nonea, noneq)}%). Picking one of four options at random is right 25% of the time.',
             'n': allq, 'rate': pct(alla, allq)})
 new.append({'id': 'how-many', 'title': '"How many of the above" questions: what the count usually is', 'kind': 'table',
             'text': f'UPSC asked {sum(hm_n.values())} "how many statements / pairs are correct" questions from 2022 on '
@@ -691,6 +696,130 @@ new.append({'id': 'position', 'title': 'Where the wrong statement sits', 'kind':
 new.append({'id': 'letters', 'title': 'Answer letters are spread evenly', 'kind': 'stat',
             'text': 'Across 2011–2026 the answers were ' + ', '.join(f'({k}) {letters[k]}' for k in 'abcd') +
                     '. No letter is favoured, so guessing one letter throughout gains nothing.'})
+
+# ------------------------------------------------ term questions: "'X' best refers to…" with four explanatory options
+TERM = rx(r"(refers? to|best describes?|best reflects?|is best described|which one of the following (best )?(describes|explains|defines|is the (best )?description)"
+          r"|is related to|means|is meant by|what is|known as|is used for|is associated with|best defines|correctly describes|the term|the concept|the phrase"
+          r"|purpose of|aims? (at|to)|is the most appropriate)")
+QUOTED = rx(r"[‘'\"“].{2,60}?[’'\"”]")
+
+
+def term_q(q):
+    return (single(q) and all(len(o.split()) >= 5 for o in q['options']) and len(q['stem']) < 260
+            and (TERM.search(q['stem']) or QUOTED.search(q['stem'])))
+
+
+term = q_trick('term-a', 'Term questions: option (a) is right more often',
+    'In "what does this term mean" questions with four explanatory options (like "\'Aerial metagenomics\' best refers to…"), option (a) is the answer more often than any other.',
+    [(q, 0) for q in qs if term_q(q)],
+    note='Tested on single-answer questions about a term, concept or scheme where every option is a full sentence. Picking any of the four options at random is right 25% of the time.')
+tq = [q for q in qs if term_q(q)]
+tc = collections.Counter(q['answer'] for q in tq)
+recent = [q for q in tq if q['year'] >= 2021]
+rc = collections.Counter(q['answer'] for q in recent)
+term['letters'] = [[x, tc[x]] for x in 'abcd']
+term['extra_line'] = (f"Answers in these {len(tq)} questions: " + ', '.join(f'({x}) {tc[x]}' for x in 'abcd') +
+                      f". Since 2021 (a) was right in {rc['a']} of {len(recent)} ({pct(rc['a'], len(recent))}%).")
+term['found'] = True
+term['verdict_note'] = ('A random pick is right 1 time in 4; (a) was right about 3 times in 8 here. '
+                        'Use it only when you can’t decide between two options and (a) is one of them.')
+# lead with the question that suggested this idea
+for k, e in enumerate(term.get('examples_held', [])):
+    if e['q'] == '2023-A-069':
+        term['examples_held'].insert(0, term['examples_held'].pop(k))
+tricks.append(term)
+
+# ------------------------------------------------ combining tricks
+TID = {t['id']: t for t in tricks}
+truth = {(x['q'], x['i']): x['true'] for x in S}
+textof = {(x['q'], x['i']): x for x in S}
+WORK = [t['id'] for t in tricks if t['verdict'] in ('strong', 'useful') and PRED.get(t['id'])]
+WORDING = [t for t in WORK if not t.startswith('option-count')]
+STRONG = [t for t in WORK if TID[t]['verdict'] == 'strong']
+
+
+def merged(ids):
+    perq = collections.defaultdict(dict)
+    for tid in ids:
+        for (q, i), v in PRED[tid].items():
+            d = perq[q]
+            if i in d and d[i] != v:
+                d[i] = None
+            elif i not in d:
+                d[i] = v
+    return {q: {i: v for i, v in d.items() if v is not None} for q, d in perq.items()}
+
+
+def cut_all(ids):
+    c = collections.Counter()
+    for q, d in merged(ids).items():
+        e = eliminate(q, d)
+        if e:
+            c[e] += 1
+    return {'questions': sum(c.values()), **{k: c[k] for k in ('decisive', 'narrowed', 'misled')}}
+
+
+def score(ids, k=1, example=None):
+    right = tried = 0
+    for q, d in sorted(merged(ids).items(), key=lambda x: (-byid[x[0]]['year'], x[0])):
+        r = QS[q]
+        if r['kind'] not in ('statements', 'pairs') or len(d) < k:
+            continue
+        sets = [option_set(o, r['n']) for o in byid[q]['options']]
+        sc = [sum(1 if (((i + 1) in st) != r['neg']) == v else -1 for i, v in d.items()) for st in sets]
+        m = max(sc)
+        if sc.count(m) > 1:
+            continue
+        tried += 1
+        ok = sc.index(m) == ANS[byid[q]['answer']]
+        right += ok
+        # a worked example: right answer, two or more statements flagged, at least one option cut by cutting would be wrong-free
+        if example is not None and not example and ok and len(d) >= 2 and r['kind'] == 'statements' and not r['neg']:
+            who = {i: [TID[t]['title'] for t in ids if (q, i) in PRED[t] and PRED[t][(q, i)] == v] for i, v in d.items()}
+            example.update({'q': q, 'year': byid[q]['year'], 'flags': [{'i': i, 'text': textof[(q, i)]['text'], 'says': v, 'by': who[i][:1], 'true': truth[(q, i)]} for i, v in sorted(d.items())],
+                            'options': [{'text': o, 'score': sc[j]} for j, o in enumerate(byid[q]['options'])], 'answer': ANS[byid[q]['answer']]})
+    return {'questions': tried, 'right': right, 'rate': pct(right, tried)}
+
+
+combine = {
+    'cut': cut_all(WORK),
+    'cut_wording': cut_all(WORDING),
+    'score_wording': score(WORDING, example=(EX := {})),
+    'score_strong2': score(STRONG, 2),
+    'score_strong': score(STRONG),
+    'tricks': [TID[t]['title'] for t in WORDING],
+}
+combine['example'] = EX
+
+# when two tricks disagree about one statement: which one was right
+TRUE_T = [t for t in PRED if PRED[t] and TID[t]['predicts'] == 'correct']
+FALSE_T = [t for t in PRED if PRED[t] and TID[t]['predicts'] == 'wrong']
+INTEREST = set(WORK) | {'tech-can', 'soft-ir', 'polity-organic', 'range-data', 'superlatives'}
+fights = []
+for a in TRUE_T:
+    for b in FALSE_T:
+        if a not in INTEREST or b not in INTEREST:
+            continue
+        both = sorted(set(PRED[a]) & set(PRED[b]), key=lambda k: -byid[k[0]]['year'])
+        if len(both) < 8:
+            continue
+        f = sum(not truth[k] for k in both)
+        win_false = f * 2 > len(both)
+        ex = next((k for k in both if (not truth[k]) == win_false), None)
+        fights.append({'true_trick': TID[a]['title'], 'false_trick': TID[b]['title'], 'n': len(both),
+                       'winner': 'false' if win_false else 'true', 'won': f if win_false else len(both) - f,
+                       'rate': pct(f if win_false else len(both) - f, len(both)),
+                       'example': ex and {'q': ex[0], 'year': byid[ex[0]]['year'], 'text': textof[ex]['text'], 'true': truth[ex]}})
+fights.sort(key=lambda r: -r['n'])
+combine['fights'] = fights
+
+# a slipped example another working trick would have caught
+for t in tricks:
+    for e in t.get('examples_failed', []):
+        if 'i' not in e:
+            continue
+        k = (e['q'], e['i'])
+        e['caught_by'] = [TID[o]['title'] for o in WORK if o != t['id'] and k in PRED[o] and PRED[o][k] == e['true']][:2]
 
 meta = {
     'questions': len(qs), 'years': [min(q['year'] for q in qs), max(q['year'] for q in qs)],
@@ -716,13 +845,15 @@ for t in sorted(tricks, key=lambda t: order[t['verdict']]):
         if k == 2:
             break
 final.sort(key=lambda x: (byid[x['q']]['year'], byid[x['q']]['num']))
-out = {'meta': meta, 'tricks': tricks, 'new': new, 'final': final}
+out = {'meta': meta, 'tricks': tricks, 'new': new, 'final': final, 'combine': combine}
 json.dump(out, open('public/data/pyq/tricks.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 for t in tricks:
     e = t.get('elim', {})
     print(f"{t['num']:>2} {t['id']:<20} n={t['n']:<4} held={t['rate']}% base={t['base']} {t['verdict']:<8} "
           f"elim d={e.get('decisive', '-')} n={e.get('narrowed', '-')} m={e.get('misled', '-')}")
 print('base true', meta['base_true'], 'statements', len(S))
+print('combine', {k: v for k, v in combine.items() if k != 'fights'})
+for f in combine['fights']: print('  fight', f['true_trick'][:30], '|', f['false_trick'][:30], f['n'], f['winner'], f['rate'])
 print('false words', [(w['word'], w['n'], w['true_rate']) for w in false_words])
 print('true words', [(w['word'], w['n'], w['true_rate']) for w in true_words])
 print(new[1]['text']); print(new[2]['text'], hm_rows); print(new[3]['text']); print(new[4]['text']); print(new[5]['text'])

@@ -209,7 +209,16 @@
 .tkl__know { margin: 0 0 22px; padding: 14px 16px; border-radius: 12px; background: color-mix(in srgb, var(--tk-warn) 8%, transparent);
   border: 1px solid color-mix(in srgb, var(--tk-warn) 25%, transparent); font-size: 14.5px; line-height: 1.6; color: var(--text-2); max-width: 860px; }
 .tkl__know b { color: var(--text); }
-.tkl__know-ex { display: block; margin-top: 8px; font-size: 13.5px; color: var(--text-3); }
+.tkl__know h2 { margin: 0 0 6px; font-size: 16px; color: var(--text); }
+.tkl__know > p { margin: 0; }
+.tkl__know-ex { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 12px 0 10px; }
+.tkl__know-ex > div { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; border-radius: 10px; background: var(--bg-2); border: 1px solid var(--line); }
+.tkl__know-ex p { margin: 0; font-size: 13.5px; line-height: 1.5; }
+.tkl__know-mark { flex: none; display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; font-size: 12px; font-weight: 700; }
+.tkl__know-ex .is-good .tkl__know-mark { color: var(--tk-good); background: color-mix(in srgb, var(--tk-good) 16%, transparent); }
+.tkl__know-ex .is-bad .tkl__know-mark { color: var(--tk-bad); background: color-mix(in srgb, var(--tk-bad) 16%, transparent); }
+.tkl__know-small { margin: 0; font-size: 13px; color: var(--text-3); }
+@media (max-width: 720px) { .tkl__know-ex { grid-template-columns: 1fr; } }
 
 .tkl__tabs { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 2px; scrollbar-width: none; }
 .tkl__tab { flex: none; display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 16px; border-radius: 999px; cursor: pointer;
@@ -293,4 +302,49 @@
   .tkl__tabs { flex-wrap: wrap; overflow: visible; }
   .tkl__tab { height: 36px; padding: 0 12px; font-size: 13.5px; }
   .tkl__final { flex-direction: column; align-items: flex-start; }
+}
+
+/* how to read the scores: 100 statements */
+.tkl__hundred { display: grid; grid-template-columns: 170px 1fr; gap: 18px; align-items: start; }
+.tkl__hundred p { margin: 0 0 8px; }
+.tkl__dots { display: grid; grid-template-columns: repeat(10, 1fr); gap: 3px; width: 170px; }
+.tkl__dots i { aspect-ratio: 1; border-radius: 50%; }
+.tkl__dots .is-t, .tkl__hundred b.is-t { background: none; color: var(--tk-good); }
+.tkl__dots .is-f, .tkl__hundred b.is-f { color: var(--tk-bad); }
+.tkl__dots i.is-t { background: var(--tk-good); }
+.tkl__dots i.is-f { background: var(--tk-bad); }
+.tkl__ex-save { display: block; margin-top: 4px; font-size: 12.5px; color: var(--tk-good); }
+
+/* using several tricks */
+.tkl__combine { margin: 34px 0 10px; }
+.tkl__vs { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 12px 0 16px; }
+.tkl__way { padding: 14px 16px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); }
+.tkl__way h3 { margin: 0 0 6px; font-size: 15px; }
+.tkl__way p { margin: 0; font-size: 14px; line-height: 1.55; color: var(--text-2); }
+.tkl__way.is-good { border-color: color-mix(in srgb, var(--tk-good) 45%, transparent); }
+.tkl__way.is-good h3 { color: var(--tk-good); }
+.tkl__way.is-bad h3 { color: var(--tk-bad); }
+.tkl__worked { padding: 14px 16px; border-radius: 12px; border: 1px solid var(--line); background: var(--bg-2); margin-bottom: 18px; }
+.tkl__worked h3 { margin: 0 0 10px; font-size: 14.5px; }
+.tkl__worked-flags { list-style: none; margin: 0 0 12px; padding: 0; display: grid; gap: 8px; }
+.tkl__worked-flags li { display: flex; gap: 10px; font-size: 14px; line-height: 1.5; color: var(--text); }
+.tkl__worked-flags small { color: var(--text-3); font-size: 12.5px; }
+.tkl__worked-n { flex: none; min-width: 26px; height: 22px; display: grid; place-items: center; border-radius: 6px; background: var(--surface); font-size: 12px; font-weight: 700; color: var(--text-2); }
+.tkl__worked-scores { display: flex; flex-wrap: wrap; gap: 8px; }
+.tkl__worked-scores span { padding: 6px 10px; border-radius: 8px; border: 1px solid var(--line); font-size: 13.5px; color: var(--text-2); }
+.tkl__worked-scores span b { margin-left: 6px; color: var(--text); }
+.tkl__worked-scores .is-answer { border-color: var(--tk-good); color: var(--text); background: color-mix(in srgb, var(--tk-good) 10%, transparent); }
+.tkl__fights h3 { margin: 0 0 4px; font-size: 16px; }
+.tkl__fight-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px; margin-top: 10px; }
+.tkl__fight { padding: 12px 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); }
+.tkl__fight p { margin: 0; }
+.tkl__fight-who { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: baseline; font-size: 13px; color: var(--text-3); }
+.tkl__fight-who em { font-style: normal; font-size: 11px; text-transform: uppercase; }
+.tkl__fight-who .is-win { color: var(--tk-good); font-weight: 600; }
+.tkl__fight-res { margin-top: 6px !important; font-size: 14px; color: var(--text); }
+.tkl__fight-ex { margin-top: 8px !important; font-size: 13px; color: var(--text-2); }
+.tkl__fight-ex small { color: var(--text-3); }
+@media (max-width: 720px) {
+  .tkl__hundred { grid-template-columns: 1fr; }
+  .tkl__vs { grid-template-columns: 1fr; }
 }
