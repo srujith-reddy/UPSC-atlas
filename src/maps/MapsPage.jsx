@@ -306,12 +306,19 @@ export default function MapsPage() {
       for (const it of items) for (const sfx of ['bg', 'pt']) if (map.getLayer(`${it.id}-${sfx}`)) map.moveLayer(`${it.id}-${sfx}`)
       for (const it of items) if (map.getLayer(`${it.id}-label`)) map.moveLayer(`${it.id}-label`)
     }
+    // India map: relief names give way to everything; points next; soils and kingdoms (few, large) win over points
+    if (region === 'india') {
+      const lbl = (it) => map.getLayer(`${it.id}-label`) && `${it.id}-label`
+      const relief = items.filter((it) => it.labelStyle && !it.labelOverlap).map(lbl)
+      const points = items.filter((it) => !it.labelStyle).map(lbl)
+      for (const id of [...relief, ...points]) if (id) map.moveLayer(id)
+    }
     // label priority, lowest to highest (top-most symbol layers win collisions): land regions < seas < gulfs/bays
     // < channels < straits < capitals < state / country names
     for (const id of ['np-label', 'tr-label', 'rivers-label', 'w-seas-label', 'w-bays-label', 'w-gulfs-label', 'w-channels-label',
       'w-straits-pt', 'w-straits-label', 'state-labels', 'country-labels']) if (map.getLayer(id)) map.moveLayer(id)
-    // spread labels (HQ cities) go above everything, so country names give way to them rather than the reverse
-    for (const it of items) if (it.spreadLabels && map.getLayer(`${it.id}-label`)) map.moveLayer(`${it.id}-label`)
+    // spread labels (HQ cities) and the India map's soils / kingdoms go above everything
+    for (const it of items) if ((it.spreadLabels || (region === 'india' && it.labelOverlap)) && map.getLayer(`${it.id}-label`)) map.moveLayer(`${it.id}-label`)
 
     const clickable = items.flatMap((it) => (it.base ? [] : interactiveIds(it)))
     // search a small box around the pointer so thin lines, small markers and text labels are easy to hit

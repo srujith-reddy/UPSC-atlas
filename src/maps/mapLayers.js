@@ -364,18 +364,16 @@ export function addThematic(map, item, data, beforeId) {
       layout: {
         ...(isRegion ? { 'symbol-sort-key': ['coalesce', ['get', 'rank'], 5] } : {}),
         ...(item.sign && isRegion ? { 'icon-image': item.sign, 'icon-size': ['interpolate', ['linear'], ['zoom'], 2, 0.45, 7, 0.7],
-          'icon-anchor': 'bottom', 'icon-offset': [0, -2], 'text-anchor': 'top', 'icon-allow-overlap': true,
-          ...(item.labelStyle === 'region' && !item.id.startsWith('w-') ? { 'icon-ignore-placement': true } : {}) } : {}),
+          'icon-anchor': 'bottom', 'icon-offset': [0, -2], 'text-anchor': 'top', 'icon-allow-overlap': true } : {}),
         'text-field': ['get', 'name'],
         'text-font': isRegion ? FONT.mediumItalic : FONT.medium,
         'text-size': isRegion ? ['interpolate', ['linear'], ['zoom'], 3, 10, 7, 14] : 11,
         'text-max-width': isRegion ? 9 : 10,
         'text-letter-spacing': isRegion ? 0.12 : 0.02,
         ...(isRegion ? { 'text-transform': 'uppercase', 'text-rotate': ['coalesce', ['get', 'rot'], 0] } : {}),
-        // relief labels on the India map never block river / park names (they still hide if they would overlap them)
-        ...(item.labelStyle === 'region' && !item.id.startsWith('w-') ? { 'text-ignore-placement': true } : {}),
-        // few, large areas (soils, kingdoms, pressure belts): always name them
-        ...(item.labelOverlap ? { 'text-allow-overlap': true } : {}),
+        // few, large areas on the world map (pressure belts): always name them. On the India map every label
+        // takes part in collisions, so no two names ever overlap; MapsPage decides which one wins
+        ...(item.labelOverlap && item.id.startsWith('w-') ? { 'text-allow-overlap': true } : {}),
         // narrow straits sit between land labels: let their names move to free space around the point
         ...(item.id === 'w-straits' || item.id === 'w-channels'
           ? { 'text-variable-anchor': ['center', 'left', 'right', 'top', 'bottom'], 'text-radial-offset': 0.7, 'text-size': 10.5 } : {}),
