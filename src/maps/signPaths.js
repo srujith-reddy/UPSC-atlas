@@ -45,4 +45,6 @@ export const SIGN_PATHS = {
   'sign-derrick': { mode: 'stroke', w: 2.4, d: 'M16 2 L7 30 M16 2 L25 30 M10 20 H22 M12 13 H20 M9 25 L23 25 M4 30 H28' },
   'sign-storage': { mode: 'fill', d: 'M4 11 Q16 4 28 11 V27 Q16 31 4 27 Z' },
   'sign-hq': { mode: 'fill', d: 'M5 12 H27 V29 H5 Z M3 8 L16 2 L29 8 V10 H3 Z M8 14 H11 V26 H8 Z M14.5 14 H17.5 V26 H14.5 Z M21 14 H24 V26 H21 Z' },
+  'sign-magnet': { mode: 'fill', d: 'M4 4 H12 V16 A4 4 0 0 0 20 16 V4 H28 V16 A12 12 0 0 1 4 16 Z M4 6 V10 H12 V6 Z' },
+  'sign-cluster': { mode: 'fill', d: 'M11 8 a5 5 0 1 0 10 0 a5 5 0 1 0 -10 0 M3 22 a5 5 0 1 0 10 0 a5 5 0 1 0 -10 0 M19 22 a5 5 0 1 0 10 0 a5 5 0 1 0 -10 0' },
 }

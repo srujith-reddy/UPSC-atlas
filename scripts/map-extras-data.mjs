@@ -3,27 +3,28 @@
 
 // ------------------------------------------------------------------ international groupings
 // members are ISO 3166 alpha-3 codes, as in public/data/world/countries.geojson
+let AFRICA
 const ASEAN = ['BRN', 'KHM', 'IDN', 'LAO', 'MYS', 'MMR', 'PHL', 'SGP', 'THA', 'VNM']
 const EU = ['AUT', 'BEL', 'BGR', 'HRV', 'CYP', 'CZE', 'DNK', 'EST', 'FIN', 'FRA', 'DEU', 'GRC', 'HUN', 'IRL', 'ITA', 'LVA', 'LTU', 'LUX', 'MLT', 'NLD', 'POL', 'PRT', 'ROU', 'SVK', 'SVN', 'ESP', 'SWE']
-export const GROUP_KINDS = ['Global economy', 'Security & strategy', 'Asia & India’s neighbourhood', 'Regional blocs', 'Trade agreements', 'Export-control regimes', 'Energy & resources']
+export const GROUP_KINDS = ['Global groupings', 'Security & strategy', 'Asia & India’s neighbourhood', 'Regional blocs', 'Trade agreements', 'Export-control regimes', 'Energy & resources']
 export const GROUPINGS = [
   // Global economy
-  { id: 'g20', kind: 'Global economy', name: 'G20', full: 'Group of Twenty', since: 1999, hq: 'No permanent secretariat (rotating presidency)', india: 'Member; presidency 2023 (New Delhi summit)',
+  { id: 'g20', kind: 'Global groupings', name: 'G20', full: 'Group of Twenty', since: 1999, hq: 'No permanent secretariat (rotating presidency)', india: 'Member; presidency 2023 (New Delhi summit)',
     color: '#f59e0b', members: ['ARG', 'AUS', 'BRA', 'CAN', 'CHN', 'FRA', 'DEU', 'IND', 'IDN', 'ITA', 'JPN', 'KOR', 'MEX', 'RUS', 'SAU', 'ZAF', 'TUR', 'GBR', 'USA'],
     desc: '19 countries plus the European Union and, since India’s 2023 presidency, the African Union. Together about 85% of world GDP and two-thirds of its people. Began as a finance ministers’ forum after the Asian financial crisis; leaders’ summits since 2008. India’s theme was “Vasudhaiva Kutumbakam – One Earth, One Family, One Future”. Presidencies: Brazil 2024, South Africa 2025 (first in Africa), USA 2026.' },
-  { id: 'g7', kind: 'Global economy', name: 'G7', full: 'Group of Seven', since: 1975, hq: 'None (rotating presidency)', india: 'Not a member; regularly invited as an outreach partner',
+  { id: 'g7', kind: 'Global groupings', name: 'G7', full: 'Group of Seven', since: 1975, hq: 'None (rotating presidency)', india: 'Not a member; regularly invited as an outreach partner',
     color: '#60a5fa', members: ['CAN', 'FRA', 'DEU', 'ITA', 'JPN', 'GBR', 'USA'],
     desc: 'Seven large advanced democracies; the EU also attends. Russia joined in 1997 (G8) and was suspended in 2014 after it annexed Crimea. Launched the Partnership for Global Infrastructure and Investment (PGII), which backs corridors such as IMEC.' },
-  { id: 'brics', kind: 'Global economy', name: 'BRICS', full: 'Brazil, Russia, India, China, South Africa and new members', since: 2009, hq: 'No secretariat; its New Development Bank is in Shanghai', india: 'Founding member; chair in 2026',
+  { id: 'brics', kind: 'Global groupings', name: 'BRICS', full: 'Brazil, Russia, India, China, South Africa and new members', since: 2009, hq: 'No secretariat; its New Development Bank is in Shanghai', india: 'Founding member; chair in 2026',
     color: '#ef4444', members: ['BRA', 'RUS', 'IND', 'CHN', 'ZAF', 'EGY', 'ETH', 'IRN', 'ARE', 'IDN'],
     desc: 'The term BRIC was coined by Goldman Sachs economist Jim O’Neill in 2001; first summit at Yekaterinburg (2009); South Africa joined in 2010. Egypt, Ethiopia, Iran and the UAE joined in 2024 and Indonesia in 2025 (Saudi Arabia was invited but has not confirmed). Created the New Development Bank and the Contingent Reserve Arrangement (2014, Fortaleza summit). A “partner country” tier was added in 2024.' },
-  { id: 'oecd', kind: 'Global economy', name: 'OECD', full: 'Organisation for Economic Co-operation and Development', since: 1961, hq: 'Paris', india: 'Not a member; a “key partner”',
+  { id: 'oecd', kind: 'Global groupings', name: 'OECD', full: 'Organisation for Economic Co-operation and Development', since: 1961, hq: 'Paris', india: 'Not a member; a “key partner”',
     color: '#a78bfa', members: ['AUS', 'AUT', 'BEL', 'CAN', 'CHL', 'COL', 'CRI', 'CZE', 'DNK', 'EST', 'FIN', 'FRA', 'DEU', 'GRC', 'HUN', 'ISL', 'IRL', 'ISR', 'ITA', 'JPN', 'KOR', 'LVA', 'LTU', 'LUX', 'MEX', 'NLD', 'NZL', 'NOR', 'POL', 'PRT', 'SVK', 'SVN', 'ESP', 'SWE', 'CHE', 'TUR', 'GBR', 'USA'],
     desc: '38 mostly high-income democracies. Grew out of the OEEC that ran the Marshall Plan. Publishes the PISA school tests, the Better Life Index and leads the global minimum corporate tax deal (Pillar Two, 15%).' },
-  { id: 'ibsa', kind: 'Global economy', name: 'IBSA', full: 'India–Brazil–South Africa Dialogue Forum', since: 2003, hq: 'None', india: 'Founding member',
+  { id: 'ibsa', kind: 'Global groupings', name: 'IBSA', full: 'India–Brazil–South Africa Dialogue Forum', since: 2003, hq: 'None', india: 'Founding member',
     color: '#34d399', members: ['IND', 'BRA', 'ZAF'],
     desc: 'Three large democracies, one on each of three continents, set up by the Brasilia Declaration (2003). Runs the IBSA Fund for poverty and hunger projects through the UN.' },
-  { id: 'g4', kind: 'Global economy', name: 'G4', full: 'G4 nations (UN Security Council reform)', since: 2004, hq: 'None', india: 'Member',
+  { id: 'g4', kind: 'Global groupings', name: 'G4', full: 'G4 nations (UN Security Council reform)', since: 2004, hq: 'None', india: 'Member',
     color: '#fb7185', members: ['IND', 'BRA', 'DEU', 'JPN'],
     desc: 'India, Brazil, Germany and Japan back each other’s bids for permanent seats in a reformed UN Security Council. Opposed by the “Uniting for Consensus” (Coffee Club) group, which includes Pakistan, Italy, Argentina and South Korea.' },
   { id: 'opec', kind: 'Energy & resources', name: 'OPEC', full: 'Organization of the Petroleum Exporting Countries', since: 1960, hq: 'Vienna', india: 'Not a member; a big buyer of OPEC oil',
@@ -55,6 +56,9 @@ export const GROUPINGS = [
     color: '#bae6fd', members: ['CAN', 'DNK', 'FIN', 'ISL', 'NOR', 'RUS', 'SWE', 'USA'],
     desc: 'The eight Arctic states, set up by the Ottawa Declaration. Six Indigenous peoples’ groups are Permanent Participants. India has a research station, Himadri, at Ny-Ålesund (Svalbard) and an Arctic Policy (2022).' },
   // Asia & India's neighbourhood
+  { id: 'nam', kind: 'Global groupings', name: 'NAM', full: 'Non-Aligned Movement', since: 1961, hq: 'No permanent secretariat (chair rotates; Uganda 2024–27)', india: 'Founding member (Nehru); “strategic autonomy” grew out of non-alignment',
+    color: '#eab308', members: [],
+    desc: 'Formed at the Belgrade Conference (1961) by Nehru (India), Tito (Yugoslavia), Nasser (Egypt), Sukarno (Indonesia) and Nkrumah (Ghana), building on the Bandung Asian–African Conference (1955) and the Panchsheel principles. Countries that stayed out of both Cold War blocs. Every African country is a member (South Sudan joined at the Kampala summit, 2024), with most of Asia and Latin America. 121 members – the largest grouping after the UN. 19th summit: Kampala, January 2024.' },
   { id: 'sco', kind: 'Asia & India’s neighbourhood', name: 'SCO', full: 'Shanghai Cooperation Organisation', since: 2001, hq: 'Beijing; anti-terror body (RATS) in Tashkent', india: 'Full member since 2017; chaired it in 2023',
     color: '#e11d48', members: ['CHN', 'RUS', 'KAZ', 'KGZ', 'TJK', 'UZB', 'IND', 'PAK', 'IRN', 'BLR'],
     desc: 'Grew from the “Shanghai Five” (1996). India and Pakistan joined in 2017, Iran in 2023 and Belarus in 2024. Covers about 40% of the world’s people. Its Regional Anti-Terrorist Structure (RATS) is in Tashkent.' },
@@ -90,7 +94,7 @@ export const GROUPINGS = [
     color: '#2563eb', members: EU,
     desc: '27 members after Brexit (2020). Created by the Maastricht Treaty (1992); roots in the European Coal and Steel Community (1951). 20 use the euro. Its CBAM carbon border tax hits Indian steel and aluminium exports.' },
   { id: 'au', kind: 'Regional blocs', name: 'African Union', full: 'African Union', since: 2002, hq: 'Addis Ababa', india: 'India got the AU a permanent G20 seat (2023)',
-    color: '#16a34a', members: ['DZA', 'AGO', 'BEN', 'BWA', 'BFA', 'BDI', 'CPV', 'CMR', 'CAF', 'TCD', 'COM', 'COG', 'COD', 'CIV', 'DJI', 'EGY', 'GNQ', 'ERI', 'SWZ', 'ETH', 'GAB', 'GMB', 'GHA', 'GIN', 'GNB', 'KEN', 'LSO', 'LBR', 'LBY', 'MDG', 'MWI', 'MLI', 'MRT', 'MUS', 'MAR', 'MOZ', 'NAM', 'NER', 'NGA', 'RWA', 'STP', 'SEN', 'SYC', 'SLE', 'SOM', 'ZAF', 'SDS', 'SDN', 'TZA', 'TGO', 'TUN', 'UGA', 'ZMB', 'ZWE'],
+    color: '#16a34a', members: AFRICA = ['DZA', 'AGO', 'BEN', 'BWA', 'BFA', 'BDI', 'CPV', 'CMR', 'CAF', 'TCD', 'COM', 'COG', 'COD', 'CIV', 'DJI', 'EGY', 'GNQ', 'ERI', 'SWZ', 'ETH', 'GAB', 'GMB', 'GHA', 'GIN', 'GNB', 'KEN', 'LSO', 'LBR', 'LBY', 'MDG', 'MWI', 'MLI', 'MRT', 'MUS', 'MAR', 'MOZ', 'NAM', 'NER', 'NGA', 'RWA', 'STP', 'SEN', 'SYC', 'SLE', 'SOM', 'ZAF', 'SDS', 'SDN', 'TZA', 'TGO', 'TUN', 'UGA', 'ZMB', 'ZWE'],
     desc: '55 members (includes the Sahrawi Republic, not shown). Replaced the Organisation of African Unity (1963). Runs the African Continental Free Trade Area (AfCFTA). Some members are suspended after military coups.' },
   { id: 'arab', kind: 'Regional blocs', name: 'Arab League', full: 'League of Arab States', since: 1945, hq: 'Cairo', india: 'Not a member',
     color: '#15803d', members: ['DZA', 'BHR', 'COM', 'DJI', 'EGY', 'IRQ', 'JOR', 'KWT', 'LBN', 'LBY', 'MRT', 'MAR', 'OMN', 'PSX', 'QAT', 'SAU', 'SOM', 'SDN', 'SYR', 'TUN', 'ARE', 'YEM'],
@@ -502,4 +506,43 @@ export const RESERVES = [
   ['UAE', 53.5, 23.5, 6, 'Mostly in Abu Dhabi.'],
   ['Kuwait', 47.9, 29.1, 7, 'Burgan field.'],
   ['Russia', 72, 62, 8, 'West Siberia; Russia also has the largest gas reserves.'],
+]
+
+// NAM: every African state, plus Asia, Latin America and a few others (121 members)
+GROUPINGS.find((g) => g.id === 'nam').members = [...AFRICA,
+  'AFG', 'BHR', 'BGD', 'BTN', 'BRN', 'KHM', 'IND', 'IDN', 'IRN', 'IRQ', 'JOR', 'KWT', 'LAO', 'LBN', 'MYS', 'MDV', 'MNG', 'MMR', 'NPL', 'PRK',
+  'OMN', 'PAK', 'PSX', 'PHL', 'QAT', 'SAU', 'SGP', 'LKA', 'SYR', 'THA', 'TLS', 'TKM', 'ARE', 'UZB', 'VNM', 'YEM', 'AZE',
+  'FJI', 'PNG', 'VUT', 'BLR',
+  'ATG', 'BHS', 'BRB', 'BLZ', 'BOL', 'CHL', 'COL', 'CUB', 'DMA', 'DOM', 'ECU', 'GRD', 'GTM', 'GUY', 'HTI', 'HND', 'JAM', 'NIC', 'PAN', 'PER',
+  'KNA', 'LCA', 'VCT', 'SUR', 'TTO', 'VEN']
+
+// direction each local wind blows towards (compass degrees: 0 = north, 90 = east)
+export const LOCAL_WIND_TO = {
+  Loo: 90, 'Kalbaisakhi (Nor’westers)': 135, 'Mango showers': 45, 'Blossom (cherry blossom) showers': 45, Elephanta: 20, Chinook: 95, Foehn: 0,
+  'Santa Ana': 235, Zonda: 95, Sirocco: 340, Khamsin: 10, Harmattan: 230, Simoom: 270, Shamal: 135, Haboob: 45, Brickfielder: 160, Levante: 270,
+  Mistral: 180, Bora: 225, Bise: 225, 'Purga (Buran)': 200, Blizzard: 180, Norte: 180, Pampero: 45, 'Southerly Buster': 0, 'Berg wind': 260, Yamo: 100,
+}
+
+// ------------------------------------------------------------------ rare earth elements (world)
+// [name, country, lon, lat, kind, note]
+export const RARE_EARTHS = [
+  ['Bayan Obo', 'China', 109.97, 41.78, 'Mine', 'World’s largest rare-earth mine (Inner Mongolia), mainly light REEs as a by-product of iron ore. China has about 44 million tonnes of reserves (largest) and does roughly 70% of mining and about 90% of refining; it put export controls on seven heavy REEs and magnets in 2025.'],
+  ['Ganzhou (ionic clays)', 'China', 114.93, 25.85, 'Mine', 'Ionic-adsorption clays of Jiangxi: the main source of heavy REEs such as dysprosium and terbium, used in EV motor magnets.'],
+  ['Maoniuping (Mianning)', 'China', 102.1, 28.4, 'Mine', 'Major light-REE mine in Sichuan.'],
+  ['Kachin (Pangwa–Chipwi)', 'Myanmar', 98.3, 25.9, 'Mine', 'Ionic-clay mines along the China border; Myanmar is a top supplier of heavy REEs to China.'],
+  ['Serra Verde (Goiás)', 'Brazil', -48.9, -13.6, 'Mine', 'Ionic-clay mine. Brazil has the second-largest reserves (about 21 million tonnes).'],
+  ['Araxá', 'Brazil', -46.94, -19.6, 'Deposit', 'Carbonatite deposit, also the world’s main niobium source.'],
+  ['Mountain Pass', 'USA', -115.53, 35.48, 'Mine', 'Only large US rare-earth mine; the USA was the top producer until the 1990s.'],
+  ['Mount Weld', 'Australia', 122.55, -28.86, 'Mine', 'Lynas mine, the largest producer outside China; ore is refined at Kuantan (Malaysia). Australia has about 5.7 million tonnes of reserves.'],
+  ['Nolans', 'Australia', 133.2, -22.6, 'Project', 'Rare-earth project in the Northern Territory.'],
+  ['Kuantan (Lynas plant)', 'Malaysia', 103.3, 3.97, 'Refinery', 'Largest rare-earth processing plant outside China.'],
+  ['Dong Pao', 'Vietnam', 103.3, 22.4, 'Deposit', 'Vietnam has large reserves (about 3.5 million tonnes in recent estimates).'],
+  ['Lovozero (Kola)', 'Russia', 34.8, 67.8, 'Mine', 'Loparite mine. Russia has about 3.8 million tonnes of reserves.'],
+  ['Tomtor', 'Russia', 116.0, 71.0, 'Deposit', 'One of the world’s richest rare-earth and niobium deposits, in Yakutia.'],
+  ['Kvanefjeld & Tanbreez', 'Greenland (Denmark)', -45.8, 60.95, 'Deposit', 'Among the largest undeveloped deposits; a reason for great-power interest in Greenland.'],
+  ['Per Geijer (Kiruna)', 'Sweden', 20.2, 67.85, 'Deposit', 'Announced in 2023 as Europe’s largest known rare-earth deposit.'],
+  ['Fen Complex', 'Norway', 9.3, 59.27, 'Deposit', 'Carbonatite deposit; reported in 2024 as one of Europe’s largest.'],
+  ['Steenkampskraal', 'South Africa', 18.6, -31.6, 'Mine', 'Monazite mine with one of the highest ore grades in the world.'],
+  ['Songwe Hill', 'Malawi', 35.1, -15.8, 'Project', 'Carbonatite rare-earth project in southern Africa.'],
+  ['Indian beach sands (Chavara, Manavalakurichi, Chatrapur)', 'India', 77.0, 8.5, 'Mine', 'Monazite in coastal sands of Kerala, Tamil Nadu and Odisha, mined by IREL. India has about 6.9 million tonnes of reserves (third largest) but produces little; the 2025 scheme for rare-earth permanent magnets aims to build domestic capacity.'],
 ]

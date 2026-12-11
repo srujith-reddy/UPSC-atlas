@@ -65,7 +65,19 @@ write('world/groupings.json', { kinds: D.GROUP_KINDS, groups: D.GROUPINGS.map((g
 
 // ------------------------------------------------------------------ HQs
 const HQ_COL = { 'UN system': '#60a5fa', Courts: '#f472b6', 'Arms control': '#f87171', 'Economy & finance': '#34d399', 'Energy & environment': '#a3e635', Regional: '#fbbf24', Security: '#fb923c', Other: '#c4b5fd' }
-write('world/hqs.geojson', fc(D.HQS.map(([name, city, lon, lat, kind, desc]) => pt(lon, lat, { id: `hq-${slug(name)}`, name, type: `Headquarters · ${kind}`, capital: city, category: kind, desc, col: HQ_COL[kind], src: 'approx' }))))
+// one point per city: Geneva, New York, Vienna... host many bodies, and separate points there would sit on top of each other
+const cities = new Map()
+for (const [name, city, lon, lat, kind, desc] of D.HQS) {
+  if (!cities.has(city)) cities.set(city, { lon, lat, rows: [] })
+  cities.get(city).rows.push({ name, kind, desc })
+}
+write('world/hqs.geojson', fc([...cities].map(([city, { lon, lat, rows }]) => {
+  const kinds = [...new Set(rows.map((x) => x.kind))]
+  // every point is named by its city, so the map shows where each body sits; the card lists the bodies
+  return pt(lon, lat, { id: `hq-${slug(city)}`, name: rows.length > 1 ? `${city} (${rows.length})` : city,
+    type: rows.length > 1 ? `Headquarters of ${rows.length} bodies` : `Headquarters · ${rows[0].kind}`, category: kinds.join(', '),
+    bodies: rows.map((x) => `${x.name} — ${x.desc}`).join('\n'), col: HQ_COL[kinds.length === 1 ? kinds[0] : 'UN system'], src: 'approx' })
+})))
 
 // ------------------------------------------------------------------ corridors and pipelines
 const COR_COL = ['#f59e0b', '#fb7185', '#22d3ee', '#a3e635', '#c084fc', '#f87171', '#38bdf8', '#e2e8f0']
@@ -142,6 +154,29 @@ lines('monsoon', MONSOON.map(([name, k, pts, d]) => line(smooth(pts), { id: `mon
 
 // ------------------------------------------------------------------ local winds
 const LW_COL = { Hot: '#f97316', Cold: '#38bdf8', Rain: '#a78bfa' }
+// three short, slightly wavy strokes beside each wind, pointing where it blows
+const lwLines = []
+for (const [name, region, lon, lat, kind, desc] of D.LOCAL_WINDS) {
+  const to = D.LOCAL_WIND_TO[name]
+  if (to === undefined) throw new Error(`no direction for ${name}`)
+  const k = 1 / Math.cos((lat * Math.PI) / 180)          // keep strokes the same length on screen at any latitude
+  const dir = [Math.sin((to * Math.PI) / 180) * k, Math.cos((to * Math.PI) / 180)]
+  const side = [dir[1] * k, -dir[0] / k]
+  const L = 2.6
+  for (const off of [-1, 0, 1]) {
+    // strokes sit upwind of the badge and blow into it
+    const back = L / 2 + 1.1
+    const c = [lon + side[0] * off * 0.9 - dir[0] * back, lat + side[1] * off * 0.9 - dir[1] * back]
+    const shift = off === 0 ? 0.6 : 0                        // the middle stroke runs a little ahead
+    const a = [c[0] - dir[0] * L / 2 + dir[0] * shift, c[1] - dir[1] * L / 2 + dir[1] * shift]
+    const b = [c[0] + dir[0] * L / 2 + dir[0] * shift, c[1] + dir[1] * L / 2 + dir[1] * shift]
+    const m = [(a[0] + b[0]) / 2 + side[0] * 0.35, (a[1] + b[1]) / 2 + side[1] * 0.35]
+    lwLines.push(line(curve(a, m, b, 8), { id: `lw-${slug(name)}`, name, type: `${kind === 'Rain' ? 'Rain-bearing' : kind} local wind`, region, desc, col: LW_COL[kind] }))
+  }
+}
+write('world/local_winds_lines.geojson', fc(lwLines))
+const RE_COL = { Mine: '#e879f9', Deposit: '#c084fc', Project: '#f0abfc', Refinery: '#fb7185' }
+write('world/rare_earths.geojson', fc(D.RARE_EARTHS.map(([name, country, lon, lat, kind, desc]) => pt(lon, lat, { id: `ree-${slug(name)}`, name, type: `Rare earths · ${kind}`, country, category: kind, desc, col: RE_COL[kind], src: 'approx' }))))
 write('world/local_winds.geojson', fc(D.LOCAL_WINDS.map(([name, region, lon, lat, kind, desc]) => pt(lon, lat, { id: `lw-${slug(name)}`, name, type: `${kind === 'Rain' ? 'Rain-bearing' : kind} local wind`, region, desc, col: LW_COL[kind], src: 'approx' }))))
 
 // ------------------------------------------------------------------ minerals, defence, energy

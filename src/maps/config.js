@@ -30,11 +30,11 @@ export const INDIA_LAYERS = [
   {
     group: 'Protected areas',
     items: [
-      { id: 'pa-new', label: 'Added since Dec 2024 (sanctuaries, tiger reserves, Ramsar)', color: '#22c55e', colorBy: 'col', icon: 'sign-bird', pts: 'india/new_protected.geojson', on: false, minzoom: 4 },
       { id: 'np', label: 'National Parks', color: '#34d399', poly: 'india/np.geojson', pts: 'india/np_pts.geojson', on: true, minzoom: 4.4 },
       { id: 'tr', label: 'Tiger Reserves', color: '#f59e0b', poly: 'india/tr.geojson', pts: 'india/tr_pts.geojson', on: false, dashed: true, minzoom: 4.2 },
       { id: 'br', label: 'Biosphere Reserves', color: '#c084fc', poly: 'india/br.geojson', pts: 'india/br_pts.geojson', on: false, dashed: true, minzoom: 4.2 },
       { id: 'ramsar', label: 'Ramsar Sites', color: '#22d3ee', poly: 'india/ramsar.geojson', pts: 'india/ramsar_pts.geojson', on: false, minzoom: 5.4 },
+      { id: 'pa-new', label: 'Added since Dec 2024 (sanctuaries, tiger reserves, Ramsar)', color: '#22c55e', colorBy: 'col', icon: 'sign-bird', pts: 'india/new_protected.geojson', on: false, minzoom: 4 },
     ],
   },
   {
@@ -116,7 +116,8 @@ export const INDIA_LAYERS = [
   {
     group: 'Art & culture',
     items: [
-      { id: 'whs', label: 'UNESCO World Heritage Sites', color: '#fbbf24', icon: 'sign-temple', pts: 'india/whs.geojson', on: false, minzoom: 4.5 },
+      { id: 'whs', label: 'UNESCO World Heritage Sites (45)', color: '#fbbf24', icon: 'sign-temple', pts: 'india/whs_sites.geojson', on: false, minzoom: 4.5 },
+      { id: 'whs-parts', label: 'Parts of serial World Heritage sites', color: '#fcd34d', icon: 'sign-cluster', pts: 'india/whs_parts.geojson', on: false, minzoom: 4.5 },
       { id: 'dance-classical', label: 'Classical dances', color: '#f472b6', icon: 'sign-dancer', pts: 'india/dance_classical.geojson', on: false, minzoom: 4 },
       { id: 'dance-folk', label: 'Folk dances', color: '#fda4af', icon: 'sign-dancer', pts: 'india/dance_folk.geojson', on: false, minzoom: 4.5 },
       { id: 'paintings', label: 'Painting traditions', color: '#818cf8', icon: 'sign-brush', pts: 'india/paintings.geojson', on: false, minzoom: 4.5 },
@@ -154,43 +155,6 @@ export const INDIA_LAYERS = [
 ]
 
 export const WORLD_LAYERS = [
-  {
-    group: 'International relations',
-    items: [
-      { id: 'w-groups', label: 'Groupings (pick one: G20, BRICS, SCO, Quad…)', color: '#f59e0b', sign: 'sign-handshake', poly: 'world/countries.geojson',
-        picker: 'groups', fillOpacity: 0.3, on: false },
-      { id: 'w-hqs', label: 'HQs of international bodies', color: '#60a5fa', colorBy: 'col', icon: 'sign-hq', pts: 'world/hqs.geojson', on: false, minzoom: 2.5 },
-      { id: 'w-defence', label: 'Defence suppliers to India (ranked)', color: '#ef4444', colorBy: 'col', icon: 'sign-tank', pts: 'world/defence.geojson', on: false, minzoom: 1.5 },
-    ],
-  },
-  {
-    group: 'Corridors & pipelines',
-    items: [
-      { id: 'w-corridors', label: 'Trade corridors (INSTC, IMEC, Chabahar…)', color: '#f59e0b', colorBy: 'col', sign: 'sign-route', line: 'world/corridors.geojson', labels: 'world/corridors_labels.geojson', flow: true, on: false, minzoom: 1 },
-      { id: 'w-pipelines', label: 'Oil & gas pipelines (TAPI, IPI…)', color: '#38bdf8', colorBy: 'col', sign: 'sign-pipe', line: 'world/pipelines.geojson', labels: 'world/pipelines_labels.geojson', flow: true, on: false, minzoom: 1 },
-    ],
-  },
-  {
-    group: 'Climate: pressure & winds',
-    items: [
-      { id: 'w-belts', label: 'Pressure belts', color: '#3b82f6', colorBy: 'col', sign: 'sign-isobar', poly: 'world/pressure_belts.geojson',
-        label_only: 'world/pressure_belts_pts.geojson', labelStyle: 'region', labelOverlap: true, regionPoly: true, fillOpacity: 0.13, on: false, minzoom: 1 },
-      { id: 'w-cells', label: 'Pressure centres (Azores High, Mascarene High…)', color: '#60a5fa', colorBy: 'col', icon: 'sign-cyclone', pts: 'world/pressure_cells.geojson', on: false, minzoom: 1.5 },
-      { id: 'w-winds', label: 'Planetary winds (trades, westerlies, easterlies)', color: '#fbbf24', colorBy: 'col', sign: 'sign-arrow', line: 'world/winds.geojson', labels: 'world/winds_labels.geojson', flow: 'wide', on: false, minzoom: 1 },
-      { id: 'w-monsoon', label: 'Monsoon winds (south-west & north-east)', color: '#fb923c', colorBy: 'col', sign: 'sign-rain', line: 'world/monsoon.geojson', labels: 'world/monsoon_labels.geojson', flow: 'wide', on: false, minzoom: 1 },
-      { id: 'w-localwinds', label: 'Local winds (Loo, Chinook, Mistral…)', color: '#f97316', colorBy: 'col', icon: 'sign-gust', pts: 'world/local_winds.geojson', on: false, minzoom: 1.5 },
-    ],
-  },
-  {
-    group: 'Energy & resources',
-    items: [
-      { id: 'w-crude', label: 'Crude oil suppliers to India (ranked)', color: '#f59e0b', colorBy: 'col', icon: 'sign-barrel', pts: 'world/crude_suppliers.geojson', on: false, minzoom: 1.5 },
-      { id: 'w-lng', label: 'LNG suppliers to India (ranked)', color: '#38bdf8', colorBy: 'col', icon: 'sign-flame', pts: 'world/lng_suppliers.geojson', on: false, minzoom: 1.5 },
-      { id: 'w-lpg', label: 'LPG suppliers to India (ranked)', color: '#fb923c', colorBy: 'col', icon: 'sign-cylinder', pts: 'world/lpg_suppliers.geojson', on: false, minzoom: 1.5 },
-      { id: 'w-reserves', label: 'Largest proven oil reserves', color: '#a3a3a3', colorBy: 'col', icon: 'sign-derrick', pts: 'world/oil_reserves.geojson', on: false, minzoom: 1.5 },
-      { id: 'w-minerals', label: 'Critical mineral hubs (lithium, cobalt, REE…)', color: '#a3e635', colorBy: 'col', icon: 'sign-crystal', pts: 'world/critical_minerals.geojson', on: false, minzoom: 1.5 },
-    ],
-  },
   {
     group: 'Political',
     items: [
@@ -247,6 +211,44 @@ export const WORLD_LAYERS = [
         where: { key: 'kind', values: ['mountain'] }, on: false, minzoom: 3 },
       { id: 'w-depressions', label: 'Depressions', color: '#94a3b8', icon: 'tri-down', pts: 'world/peaks.geojson',
         where: { key: 'kind', values: ['depression'] }, on: false, minzoom: 2 },
+    ],
+  },
+  {
+    group: 'Climate: pressure & winds',
+    items: [
+      { id: 'w-belts', label: 'Pressure belts', color: '#3b82f6', colorBy: 'col', sign: 'sign-isobar', poly: 'world/pressure_belts.geojson',
+        label_only: 'world/pressure_belts_pts.geojson', labelStyle: 'region', labelOverlap: true, regionPoly: true, fillOpacity: 0.13, on: false, minzoom: 1 },
+      { id: 'w-cells', label: 'Pressure centres (Azores High, Mascarene High…)', color: '#60a5fa', colorBy: 'col', icon: 'sign-cyclone', pts: 'world/pressure_cells.geojson', on: false, minzoom: 1.5 },
+      { id: 'w-winds', label: 'Planetary winds (trades, westerlies, easterlies)', color: '#fbbf24', colorBy: 'col', sign: 'sign-arrow', line: 'world/winds.geojson', labels: 'world/winds_labels.geojson', flow: 'wide', on: false, minzoom: 1 },
+      { id: 'w-monsoon', label: 'Monsoon winds (south-west & north-east)', color: '#fb923c', colorBy: 'col', sign: 'sign-rain', line: 'world/monsoon.geojson', labels: 'world/monsoon_labels.geojson', flow: 'wide', on: false, minzoom: 1 },
+      { id: 'w-localwinds', label: 'Local winds (Loo, Chinook, Mistral…)', color: '#f97316', colorBy: 'col', icon: 'sign-gust', pts: 'world/local_winds.geojson', line: 'world/local_winds_lines.geojson', flow: true, noLineText: true, on: false, minzoom: 1.5 },
+    ],
+  },
+  {
+    group: 'International relations',
+    items: [
+      { id: 'w-groups', label: 'Groupings (pick one: G20, BRICS, SCO, Quad…)', color: '#f59e0b', sign: 'sign-handshake', poly: 'world/countries.geojson',
+        picker: 'groups', fillOpacity: 0.3, on: false },
+      { id: 'w-hqs', label: 'HQs of international bodies', color: '#60a5fa', colorBy: 'col', icon: 'sign-hq', pts: 'world/hqs.geojson', labelOverlap: true, on: false, minzoom: 1 },
+      { id: 'w-defence', label: 'Defence suppliers to India (ranked)', color: '#ef4444', colorBy: 'col', icon: 'sign-tank', pts: 'world/defence.geojson', on: false, minzoom: 1.5 },
+    ],
+  },
+  {
+    group: 'Corridors & pipelines',
+    items: [
+      { id: 'w-corridors', label: 'Trade corridors (INSTC, IMEC, Chabahar…)', color: '#f59e0b', colorBy: 'col', sign: 'sign-route', line: 'world/corridors.geojson', labels: 'world/corridors_labels.geojson', flow: true, on: false, minzoom: 1 },
+      { id: 'w-pipelines', label: 'Oil & gas pipelines (TAPI, IPI…)', color: '#38bdf8', colorBy: 'col', sign: 'sign-pipe', line: 'world/pipelines.geojson', labels: 'world/pipelines_labels.geojson', flow: true, on: false, minzoom: 1 },
+    ],
+  },
+  {
+    group: 'Energy & resources',
+    items: [
+      { id: 'w-crude', label: 'Crude oil suppliers to India (ranked)', color: '#f59e0b', colorBy: 'col', icon: 'sign-barrel', pts: 'world/crude_suppliers.geojson', on: false, minzoom: 1.5 },
+      { id: 'w-lng', label: 'LNG suppliers to India (ranked)', color: '#38bdf8', colorBy: 'col', icon: 'sign-flame', pts: 'world/lng_suppliers.geojson', on: false, minzoom: 1.5 },
+      { id: 'w-lpg', label: 'LPG suppliers to India (ranked)', color: '#fb923c', colorBy: 'col', icon: 'sign-cylinder', pts: 'world/lpg_suppliers.geojson', on: false, minzoom: 1.5 },
+      { id: 'w-reserves', label: 'Largest proven oil reserves', color: '#a3a3a3', colorBy: 'col', icon: 'sign-derrick', pts: 'world/oil_reserves.geojson', on: false, minzoom: 1.5 },
+      { id: 'w-minerals', label: 'Critical mineral hubs (lithium, cobalt, REE…)', color: '#a3e635', colorBy: 'col', icon: 'sign-crystal', pts: 'world/critical_minerals.geojson', on: false, minzoom: 1.5 },
+      { id: 'w-rare-earths', label: 'Rare earth mines & deposits', color: '#e879f9', colorBy: 'col', icon: 'sign-magnet', pts: 'world/rare_earths.geojson', on: false, minzoom: 1.5 },
     ],
   },
 ]

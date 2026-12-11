@@ -3947,7 +3947,7 @@ body.pl-locked { overflow: hidden; }
 .pyq__only .link { margin-left: 6px; }
 
 /* Atlas: year slider (kingdoms) and grouping picker (world) */
-.mx { position: absolute; z-index: 4; right: 64px; bottom: 18px; width: min(430px, calc(100% - 24px));
+.mx { position: absolute; z-index: 6; right: 64px; bottom: 18px; width: min(430px, calc(100% - 24px));
   padding: 12px 14px; border-radius: 14px; background: var(--k9); backdrop-filter: blur(14px); border: 1px solid var(--line-2);
   box-shadow: 0 12px 32px var(--k8); color: var(--text); animation: rise 0.18s ease; max-height: 46vh; overflow: auto; }
 .atlas.has-browser .mx { width: min(430px, calc(100% - 460px)); }
@@ -3977,7 +3977,33 @@ body.pl-locked { overflow: hidden; }
 .mx__facts .mx__india dd { color: var(--accent-2); font-weight: 600; }
 .mx__desc { margin: 0 0 8px; font-size: 13px; line-height: 1.55; color: var(--text-2); }
 .mx__more { padding: 0; border: 0; background: none; color: var(--accent-2); font-size: 12.5px; cursor: pointer; }
-.mx__members { margin: 6px 0 0; font-size: 12.5px; line-height: 1.6; color: var(--text-2); }
+.mx__members { display: flex; flex-wrap: wrap; gap: 4px; margin: 8px 0 0; }
+.mx__members button { padding: 3px 8px; border-radius: 7px; border: 1px solid var(--line); background: var(--bg-2); color: var(--text-2); font-size: 12px; cursor: pointer; }
+.mx__members button:hover { border-color: var(--accent); color: var(--text); }
+.mx__members button.is-on { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 18%, transparent); color: var(--text); font-weight: 600; }
+.mx__fold { flex: none; height: 28px; padding: 0 9px; border-radius: 8px; border: 1px solid var(--line); background: none; color: var(--text-2); font-size: 12px; font-weight: 600; cursor: pointer; }
+.mx__fold:hover { color: var(--text); border-color: var(--line-2); }
+.mx-tab { position: absolute; z-index: 4; right: 0; bottom: 96px; display: inline-flex; align-items: center; gap: 8px; max-width: 220px;
+  padding: 9px 10px 9px 14px; border-radius: 12px 0 0 12px; border: 1px solid var(--line-2); border-right: 0; background: var(--k9); backdrop-filter: blur(14px);
+  color: var(--text); font-size: 12.5px; font-weight: 600; cursor: pointer; box-shadow: 0 8px 24px var(--k8); }
+.mx-tab span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mx-tab b { color: var(--accent-2); font-size: 15px; }
+.atlas.has-info .mx-tab { display: none; }
 @media (max-width: 820px) {
-  .mx, .atlas.has-browser .mx { right: 10px; width: calc(100% - 20px); bottom: 10px; max-height: 40vh; }
+  .mx, .atlas.has-browser .mx { right: 10px; width: calc(100% - 20px); bottom: calc(10px + env(safe-area-inset-bottom)); max-height: 38vh; padding: 10px 12px; }
+  .mx__stops { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  .mx__stops button { flex: none; padding: 5px 9px; }
+  .mx__chips { max-height: 72px; overflow: auto; }
+  .mx__facts { grid-template-columns: auto auto; }
+  .mx__facts > div:nth-child(3) { grid-column: 1 / -1; }
+  .mx__range { height: 28px; }
+  .mx__play { width: 36px; height: 36px; }
+  .mx__fold { height: 36px; }
+  .mx__members button { padding: 6px 10px; font-size: 13px; }
+  .mx-tab { bottom: calc(120px + env(safe-area-inset-bottom)); }
+  /* lift the command-bar cube above the map card so they do not overlap */
+  body:has(.atlas .mx) .cmd-cube { left: 10px !important; right: auto !important; top: calc(var(--topbar-h, 56px) + 62px) !important; bottom: auto !important; }
 }
+.info__list { margin: 2px 0 0; padding-left: 16px; display: grid; gap: 6px; font-size: 13px; line-height: 1.45; }
+.info__list b { font-weight: 600; }
+.info dl > div.info__wide { grid-template-columns: 1fr; gap: 4px; }

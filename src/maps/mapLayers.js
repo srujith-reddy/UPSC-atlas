@@ -292,7 +292,9 @@ export function addThematic(map, item, data, beforeId) {
           'symbol-sort-key': ['-', 0, ['coalesce', ['get', 'lk'], 0]] }  // longer rivers win collisions
         : { 'symbol-placement': 'line', 'text-field': ['get', 'name'], 'text-font': FONT.italic, 'text-size': 11 },
       paint: { 'text-color': item.flow ? cc : item.refLine || item.dashLine ? lighten(c) : P.riverLabel, 'text-halo-color': item.flow ? P.halo : P.ocean, 'text-halo-width': 1.3 } })
-    if (item.id === 'w-rivers') {
+    if (item.noLineText) {
+      // named by its own points instead
+    } else if (item.id === 'w-rivers') {
       riverLabel(`${item.id}-label`, item.minzoom ?? 2.6, ['<=', ['coalesce', ['get', 'scalerank'], 9], 5])
     } else if (item.refLine) {
       riverLabel(`${item.id}-label`, item.minzoom ?? 0)

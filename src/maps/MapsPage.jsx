@@ -123,6 +123,8 @@ export default function MapsPage() {
   const pickerOn = items.some((it) => it.picker && visible[it.id])
   useEffect(() => { if (pickerOn && !groupInfo) getJSON('world/groupings.json').then(setGroupInfo).catch(() => {}) }, [pickerOn, groupInfo])
   const group = groupInfo?.groups.find((g) => g.id === groupSel)
+  const [pickedCountry, setPickedCountry] = useState(null)  // a member clicked in the grouping card: its borders glow
+  useEffect(() => { setPickedCountry(null) }, [groupSel])
   const baseFilters = useRef({})
   const selRef = useRef([])
   useEffect(() => { selRef.current = selStates }, [selStates])
@@ -519,6 +521,39 @@ export default function MapsPage() {
     }
   }, [hidden, ready, data, items, selStates, region, histYear, group])
 
+  // glowing border around the member country picked in the grouping card
+  useEffect(() => {
+    const map = mapRef.current
+    const it = items.find((i) => i.picker)
+    if (!map || !ready || !it || !map.getSource(`${it.id}-poly`)) return
+    const f = ['==', ['get', 'code'], pickedCountry && visible[it.id] ? pickedCountry : '__none__']
+    if (!map.getLayer('pick-glow')) {
+      map.addLayer({ id: 'pick-glow', type: 'line', source: `${it.id}-poly`, filter: f,
+        paint: { 'line-color': group?.color || '#f59e0b', 'line-width': 9, 'line-blur': 6, 'line-opacity': 0.9 } })
+      map.addLayer({ id: 'pick-edge', type: 'line', source: `${it.id}-poly`, filter: f,
+        paint: { 'line-color': '#ffffff', 'line-width': 1.8 } })
+    }
+    map.setFilter('pick-glow', f)
+    map.setFilter('pick-edge', f)
+    if (group) map.setPaintProperty('pick-glow', 'line-color', group.color)
+    map.moveLayer('pick-glow'); map.moveLayer('pick-edge')
+  }, [pickedCountry, group, ready, data, items, visible])
+
+  function pickCountry(code) {
+    setPickedCountry(code)
+    const map = mapRef.current
+    const it = items.find((i) => i.picker)
+    const feats = (data[it?.id]?.poly?.features || []).filter((f) => f.properties.code === code)
+    if (!map || !feats.length) return
+    const b = new maplibregl.LngLatBounds()
+    const walk = (c) => (typeof c[0] === 'number' ? b.extend(c) : c.forEach(walk))
+    // countries spread over the date line (Russia, Fiji...) would fit the whole world: use their largest part
+    const polys = feats.flatMap((f) => (f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates))
+    const area = (p) => { const r = p[0]; let a = 0; for (let k = 0; k < r.length - 1; k++) a += r[k][0] * r[k + 1][1] - r[k + 1][0] * r[k][1]; return Math.abs(a) }
+    walk(polys.sort((x, y) => area(y) - area(x))[0])
+    map.fitBounds(b, { padding: { top: 60, bottom: isMobileMap() ? 260 : 60, left: 60, right: isMobileMap() ? 40 : 480 }, maxZoom: 5.5, duration: 800 })
+  }
+
   // zoom to every shape of one kingdom standing in the slider's year
   function focusKingdom(type) {
     const map = mapRef.current
@@ -850,7 +885,7 @@ export default function MapsPage() {
         <YearSlider year={histYear} setYear={setHistYear} onFocus={focusKingdom}
           kingdoms={data[items.find((it) => it.timeSlider).id]?.pts?.features} />
       )}
-      {ready && pickerOn && <GroupPicker info={groupInfo} sel={groupSel} setSel={setGroupSel} />}
+      {ready && pickerOn && <GroupPicker info={groupInfo} sel={groupSel} setSel={setGroupSel} picked={pickedCountry} onPick={pickCountry} />}
       {!ready && <div className="loading" role="status">
         {mapUnavailable ? 'The interactive map is unavailable. You can still search and browse places.' : <><Spinner size={16} /> Loading map…</>}
       </div>}
@@ -891,7 +926,7 @@ export default function MapsPage() {
 }
 
 const FIELDS = [
-  ['desc', 'About'], ['capital', 'Capital'], ['type', 'Type'], ['waterway', 'Waterway'], ['crop', 'Crop'], ['mineral', 'Mineral'], ['season', 'Season'], ['grows', 'Grows best in'], ['major_states', 'Major producing states (not ranked)'], ['site', 'Part of'], ['category', 'Category'], ['year', 'Year'], ['status', 'Status'],
+  ['desc', 'About'], ['bodies', 'Headquartered here'], ['capital', 'Capital'], ['type', 'Type'], ['waterway', 'Waterway'], ['crop', 'Crop'], ['mineral', 'Mineral'], ['season', 'Season'], ['grows', 'Grows best in'], ['major_states', 'Major producing states (not ranked)'], ['site', 'Part of'], ['category', 'Category'], ['year', 'Year'], ['status', 'Status'],
   ['notified_km2', 'Notified area'], ['size_rank', 'Rank by area'],
   ['rises', 'Rises at'], ['tributary_of', 'Tributary of'], ['mouth', 'Ends in'], ['flows_through', 'Flows through'],
   ['capacity_mw', 'Capacity (MW)'], ['units', 'Units (MW)'], ['operator', 'Operator'], ['route', 'Route'], ['length_km', 'Length (km)'],
@@ -936,6 +971,12 @@ function InfoCard({ sel, items, onClose, onBack, onState }) {
           if (k === 'notified_km2') {
             if (!Number(v)) return null
             v = `${Number(v).toLocaleString('en-IN', { maximumFractionDigits: 2 })} km²`
+          }
+          // several bodies in one city: one line each, "Name — note"
+          if (k === 'bodies') {
+            return (<div key={k} className="info__wide"><dt>{label}</dt><dd><ul className="info__list">
+              {String(v).split('\n').map((line) => { const [n, ...rest] = line.split(' — '); return <li key={n}><b>{n}</b>{rest.length ? ` — ${rest.join(' — ')}` : ''}</li> })}
+            </ul></dd></div>)
           }
           return (<div key={k}><dt>{label}</dt><dd>{String(v)}</dd></div>)
         })}

@@ -1,5 +1,18 @@
 import { useEffect, useState } from 'react'
 
+// a card that folds into a small tab at the side of the map
+function useFold(key) {
+  const [folded, setFolded] = useState(() => { try { return localStorage.getItem(key) === '1' } catch { return false } })
+  const set = (v) => { setFolded(v); try { localStorage.setItem(key, v ? '1' : '0') } catch { /* private mode */ } }
+  return [folded, set]
+}
+function FoldTab({ label, onOpen }) {
+  return <button type="button" className="mx-tab" onClick={onOpen} aria-label={`Show ${label}`}><span>{label}</span><b aria-hidden="true">‹</b></button>
+}
+const FoldBtn = ({ onClick }) => (
+  <button type="button" className="mx__fold" onClick={onClick} aria-label="Move to the side" title="Move to the side">Hide</button>
+)
+
 // Floating controls for two Atlas layers: the year slider of "Kingdoms through time" (India map)
 // and the grouping picker of "Groupings" (world map).
 
@@ -13,6 +26,7 @@ export const fmtYear = (y) => (y < 0 ? `${-y} BCE` : `${y} CE`)
 
 export function YearSlider({ year, setYear, kingdoms, onFocus }) {
   const [playing, setPlaying] = useState(false)
+  const [folded, setFolded] = useFold('upscatlas.mx.year')
   useEffect(() => {
     if (!playing) return undefined
     const t = setInterval(() => setYear((y) => {
@@ -30,9 +44,11 @@ export function YearSlider({ year, setYear, kingdoms, onFocus }) {
     seen.add(p.type)
     now.push(p)
   }
+  if (folded) return <FoldTab label={`Year: ${fmtYear(year)}`} onOpen={() => setFolded(false)} />
   return (
     <section className="mx mx--year" aria-label="Year slider for kingdoms">
       <div className="mx__head">
+        <FoldBtn onClick={() => setFolded(true)} />
         <button type="button" className="mx__play" onClick={() => { if (year >= YEAR_MAX) setYear(YEAR_MIN); setPlaying((v) => !v) }}
           aria-label={playing ? 'Pause' : 'Play through time'} title={playing ? 'Pause' : 'Play through time'}>{playing ? '❚❚' : '▶'}</button>
         <strong className="mx__year">{fmtYear(year)}</strong>
@@ -58,16 +74,20 @@ export function YearSlider({ year, setYear, kingdoms, onFocus }) {
   )
 }
 
-export function GroupPicker({ info, sel, setSel }) {
+export function GroupPicker({ info, sel, setSel, picked, onPick }) {
   const [open, setOpen] = useState(false)
+  const [folded, setFolded] = useFold('upscatlas.mx.group')
   if (!info) return <section className="mx mx--group"><span className="mx__sub">Loading groupings…</span></section>
   const list = info.groups
   const i = Math.max(0, list.findIndex((g) => g.id === sel))
   const g = list[i]
   const step = (d) => { setSel(list[(i + d + list.length) % list.length].id); setOpen(false) }
+  if (folded) return <FoldTab label={`Grouping: ${g.name}`} onOpen={() => setFolded(false)} />
+  const members = g.members.map((c, k) => [c, g.names[k]]).sort((a, b) => a[1].localeCompare(b[1]))
   return (
     <section className="mx mx--group" aria-label="International groupings">
       <div className="mx__head">
+        <FoldBtn onClick={() => setFolded(true)} />
         <button type="button" className="mx__play" onClick={() => step(-1)} aria-label="Previous grouping">‹</button>
         <select className="mx__select" value={g.id} onChange={(e) => { setSel(e.target.value); setOpen(false) }} aria-label="Grouping">
           {info.kinds.map((k) => (
@@ -89,7 +109,14 @@ export function GroupPicker({ info, sel, setSel }) {
       <button type="button" className="mx__more" onClick={() => setOpen((v) => !v)} aria-expanded={open}>
         {open ? 'Hide members' : `Show all ${g.count} members`}
       </button>
-      {open && <p className="mx__members">{[...g.names].sort().join(' · ')}</p>}
+      {open && (
+        <div className="mx__members">
+          {members.map(([code, name]) => (
+            <button key={code} type="button" className={picked === code ? 'is-on' : ''} aria-pressed={picked === code}
+              onClick={() => onPick(picked === code ? null : code)} title={`Show ${name} on the map`}>{name}</button>
+          ))}
+        </div>
+      )}
     </section>
   )
 }
