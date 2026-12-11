@@ -32,7 +32,7 @@ async function pull() {
   return { nodes, settings }
 }
 
-const settingsOf = (s) => ({ exam: s.exam, daily: s.daily, tests: s.tests, su: s.su || 0 })
+const settingsOf = (s) => ({ daily: s.daily, tests: s.tests, day: s.day, su: s.su || 0 })
 
 async function pushNodes(userId, ids) {
   const nodes = getPlanner().nodes
@@ -75,10 +75,9 @@ function merge(userId, remote) {
   const testsChanged = Object.keys(tests).length !== Object.keys(rs?.tests || {}).length
   const next = {
     ...local, nodes, tests, owner: userId,
-    exam: useRemote ? rs.exam ?? '' : foreign ? '' : local.exam,
     daily: useRemote ? { ...local.daily, ...rs.daily } : local.daily,
     su: useRemote ? remoteSu : localSu < 0 ? 0 : localSu,
-    day: foreign ? null : local.day,
+    day: useRemote ? rs.day ?? null : foreign ? null : local.day,
   }
   applyRemote(next)
   return { nodes: [...push], settings: !useRemote || testsChanged }

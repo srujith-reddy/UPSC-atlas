@@ -3,11 +3,12 @@ import { Link, useSearchParams } from 'react-router-dom'
 import { useAccount } from '../AccountContext.jsx'
 import {
   NODES, PAPERS, LEAVES, PYQ_YEARS, pathOf, leavesUnder, computeAll, planToday, pct, rollColor, pyqLink,
-  articleNode, WEAK, STRONG, NEGLECT_DAYS,
+  articleNode, EXAM_DATE, WEAK, STRONG, NEGLECT_DAYS,
 } from './engine.js'
 import {
-  usePlanner, advance, restoreNode, setStage, logRevision, updateNode, resetNode, addScore, addCurrentAffair,
-  setExam, setDaily, setDay, STAGES, STAGE_SHORT, exportPlan, importPlan,
+  usePlanner, restoreNode, setStage, tapStage, setTested, logRevision, updateNode, resetNode, addScore, addCurrentAffair,
+  setDaily, togglePick, STAGES, STAGE_SHORT, exportPlan, importPlan,
+  today as todayStr,
 } from './store.js'
 import { usePlannerSyncStatus } from './sync.js'
 
@@ -15,6 +16,7 @@ import { usePlannerSyncStatus } from './sync.js'
 // Views: Today (what to do now), Syllabus (the tree with one-tap status) and Coverage (heatmap and exam countdown).
 // ?n=<subtopic id> opens a subtopic's page over the view, so Back closes it.
 
+const EXAM_LABEL = new Date(`${EXAM_DATE}T00:00:00`).toLocaleDateString('en-IN', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' })
 const VIEWS = [['today', 'Today'], ['syllabus', 'Syllabus'], ['coverage', 'Coverage']]
 const COLOR_LABEL = { green: 'Strong', yellow: 'In progress', red: 'Weak or overdue', none: 'Not started' }
 const PR_LABEL = { high: 'High', medium: 'Medium', low: 'Low' }
@@ -63,11 +65,6 @@ export default function Planner() {
   const [toast, setToast] = useState(null)
   const [expanded, setExpanded] = useState(() => new Set(PAPERS.map((p) => p.id)))
 
-  // keep the day's new subtopics fixed once picked
-  useEffect(() => {
-    if (!today.pickedToday && today.freshIds.length) setDay({ date: computed.now, fresh: today.freshIds })
-  }, [today.pickedToday, today.freshIds, computed.now])
-
   const go = (changes, push = false) => {
     const next = new URLSearchParams(params)
     for (const [k, v] of Object.entries(changes)) { if (v) next.set(k, v); else next.delete(k) }
@@ -84,11 +81,10 @@ export default function Planner() {
     setTimeout(() => document.getElementById(`pl-${id}`)?.scrollIntoView({ block: 'center', behavior: 'smooth' }), 60)
   }
 
-  const tap = (id) => {
-    const before = advance(id)
-    const st = before.s || 0
-    const label = st >= 6 ? 'Revision logged' : `Marked ${STAGES[st + 1].toLowerCase()}`
-    setToast({ key: Date.now(), msg: `${label}: ${NODES.get(id).label}`, undo: () => restoreNode(id, before) })
+  const tap = (id, step) => {
+    const before = tapStage(id, step)
+    const now = Math.min(5, plan.nodes[id]?.s || 0) === step ? step - 1 : step
+    setToast({ key: Date.now(), msg: `${NODES.get(id).label}: ${STAGES[now].toLowerCase()}`, undo: () => restoreNode(id, before) })
   }
   const revise = (id) => {
     const before = computed.leaf.get(id).record
@@ -112,7 +108,7 @@ export default function Planner() {
           <h1 className="pl-title">Syllabus tracker</h1>
           <p className="pl-sub">
             <strong>{all.complete}</strong> of {all.total} subtopics complete ({pct(all)}%)
-            {plan.exam && today.daysLeft !== null && <> · <strong>{today.daysLeft >= 0 ? plural(today.daysLeft, 'day') : 'Exam date passed'}</strong>{today.daysLeft >= 0 && ' to Prelims'}</>}
+            {' · '}<strong>{today.daysLeft >= 0 ? plural(today.daysLeft, 'day') : 'Prelims 2027 is over'}</strong>{today.daysLeft >= 0 && <> to Prelims ({EXAM_LABEL})</>}
             {all.due > 0 && <> · <span className="pl-warn">{plural(all.due, 'revision')} due</span></>}
             {all.red > 0 && <> · <span className="pl-bad">{all.red} weak</span></>}
           </p>
@@ -130,7 +126,7 @@ export default function Planner() {
         ))}
       </nav>
 
-      {view === 'today' && <TodayView plan={plan} today={today} computed={computed} actions={actions} />}
+      {view === 'today' && <TodayView today={today} computed={computed} actions={actions} />}
       {view === 'syllabus' && <TreeView computed={computed} expanded={expanded} setExpanded={setExpanded} actions={actions} />}
       {view === 'coverage' && <CoverageView plan={plan} today={today} computed={computed} actions={actions} />}
 
@@ -163,14 +159,21 @@ function SyncNote({ signedIn }) {
 
 // ——— one-tap status ———————————————————————————————————————————————
 
+// Five small buttons, one per step, so a slip of the finger cannot jump two steps
 function StageButton({ id, st, onTap }) {
-  const next = st.stage >= 6 ? 'log another revision' : `mark ${STAGES[st.stage + 1].toLowerCase()}`
+  const name = NODES.get(id).label
   return (
-    <button type="button" className={`pl-stage is-${st.color}`} onClick={(e) => { e.stopPropagation(); onTap(id) }}
-      title={`${STAGES[st.stage]}. Tap to ${next}.`} aria-label={`${NODES.get(id).label}: ${STAGES[st.stage]}. Tap to ${next}.`}>
-      <span className="pl-stage__bar" aria-hidden>{STAGES.slice(1).map((_, i) => <i key={i} className={i < st.stage ? 'on' : ''} />)}</span>
-      <span className="pl-stage__lbl">{STAGE_SHORT[st.stage]}</span>
-    </button>
+    <span className={`pl-steps is-${st.color}`} role="group" aria-label={`${name}: ${STAGES[st.stage]}`} onClick={(e) => e.stopPropagation()}>
+      {STAGE_SHORT.slice(1).map((label, i) => {
+        const step = i + 1
+        const on = st.stage >= step
+        return (
+          <button key={step} type="button" className={on ? 'on' : ''} aria-pressed={on}
+            title={st.stage === step ? `${STAGES[step]}: tap again to undo` : `Mark ${STAGES[step].toLowerCase()}`}
+            aria-label={`${STAGES[step]}${st.stage === step ? ' (tap again to undo)' : ''}`} onClick={() => onTap(id, step)}>{label}</button>
+        )
+      })}
+    </span>
   )
 }
 
@@ -184,7 +187,7 @@ const Bar = ({ r }) => (
 )
 const Pr = ({ pr }) => <span className={`pl-pr is-${pr}`} title={`${PR_LABEL[pr]} priority, from how often UPSC has asked about it`}>{PR_LABEL[pr]}</span>
 
-function LeafRow({ node, st, actions, extra, action }) {
+function LeafRow({ node, st, actions, extra, action, after }) {
   return (
     <li className="pl-leaf" id={`pl-${node.id}`}>
       <button type="button" className="pl-leaf__main" onClick={() => actions.openNode(node.id)}>
@@ -197,39 +200,48 @@ function LeafRow({ node, st, actions, extra, action }) {
         </span>
       </button>
       {action ?? <StageButton id={node.id} st={st} onTap={actions.tap} />}
+      {after}
     </li>
   )
 }
 
 // ——— Today ————————————————————————————————————————————————————————
 
-function TodayView({ plan, today, computed, actions }) {
+function TodayView({ today, computed, actions }) {
   const { leaf } = computed
   const parts = []
-  if (today.dueShown.length) parts.push(`Revise ${plural(today.dueShown.length, 'topic')}`)
-  const freshLeft = today.fresh.filter((e) => leaf.get(e.node.id).stage === 0).length
-  if (today.fresh.length) parts.push(`study ${today.fresh.length} new`)
-  if (today.pyq) parts.push(`attempt ${today.pyq.count} PYQs on ${today.pyq.node.label}`)
-  const summary = parts.length ? parts.join(', ').replace(/^./, (c) => c.toUpperCase()) + '.' : 'Nothing scheduled. Every subtopic is started and no revision is due.'
+  if (today.due.length) parts.push(`revise ${plural(today.due.length, 'topic')} due`)
+  if (today.picks.length) parts.push(`study the ${plural(today.picks.length, 'subtopic')} you picked`)
+  const summary = parts.length ? `Today: ${parts.join(', and ')}.` : 'Pick what you will study today.'
+  const done = today.picks.filter((e) => leaf.get(e.node.id).stage >= 1).length
 
   return (
     <div className="pl-today">
       <p className="pl-summary">{summary}</p>
-      {!plan.exam && (
-        <div className="pl-note">
-          <span>Set your Prelims date to see days left and the pace you need.</span>
-          <ExamInput plan={plan} />
-        </div>
-      )}
-      {today.needed !== null && today.daysLeft > 0 && (
+      {today.needed !== null && (
         <p className="pl-pace">
-          {today.untouched ? <>To start the {today.untouched} untouched subtopics a month before the exam, cover <strong>{plural(today.needed, 'new subtopic')} a day</strong>.</> : <>Every subtopic is started. Use the days left for revision and PYQs.</>}
+          {today.untouched ? <>{today.untouched} subtopics are untouched. To start them all a month before Prelims, about <strong>{plural(today.needed, 'new subtopic')} a day</strong> keeps you on track.</> : <>Every subtopic is started. Use the days left for revision and PYQs.</>}
         </p>
       )}
 
+      <section className="pl-card pl-mine">
+        <h2>My study for today <span>{today.picks.length ? `${done} of ${today.picks.length} started` : 'nothing picked yet'}</span></h2>
+        {today.picks.length > 0 && (
+          <ul className="pl-list">
+            {today.picks.map(({ node }) => {
+              const st = leaf.get(node.id)
+              return <LeafRow key={node.id} node={node} st={st} actions={actions}
+                extra={<><Pr pr={node.pr} /> {node.q.length ? <Link className="pl-plink" to={pyqLink(node.id)}>{plural(node.q.length, 'PYQ')} to practise</Link> : 'no PYQs yet'}{st.acc.total ? <> · <Acc acc={st.acc} /></> : null} · {pathOf(node.id)[1].label}</>}
+                after={<button type="button" className="pl-del" aria-label={`Remove ${node.label} from today`} title="Remove from today" onClick={() => togglePick(node.id)}>×</button>} />
+            })}
+          </ul>
+        )}
+        <Picker picks={today.picks.map((e) => e.node.id)} computed={computed} />
+      </section>
+
       <div className="pl-cols">
         <section className="pl-card">
-          <h2>Revise <span>{today.due.length ? `${today.due.length} due` : 'none due'}</span></h2>
+          <h2>Revisions due <span>{today.due.length ? `${today.due.length} due` : 'none due'}</span></h2>
           {today.dueShown.length ? (
             <ul className="pl-list">
               {today.dueShown.map(({ node }) => {
@@ -239,33 +251,8 @@ function TodayView({ plan, today, computed, actions }) {
                   action={<button type="button" className="pl-btn" onClick={() => actions.revise(node.id)}>Revised</button>} />
               })}
             </ul>
-          ) : <p className="pl-empty">No revisions due. Subtopics come back here 3, 7, 15, 30 and 60 days after each revision, sooner when confidence or accuracy is low.</p>}
-          {today.due.length > today.dueShown.length && <p className="pl-more">{today.due.length - today.dueShown.length} more due. Raise the daily number in Coverage to see them here.</p>}
-        </section>
-
-        <section className="pl-card">
-          <h2>Study new <span>{freshLeft ? `${freshLeft} to go` : today.fresh.length ? 'done for today' : ''}</span></h2>
-          {today.fresh.length ? (
-            <ul className="pl-list">
-              {today.fresh.map(({ node }) => (
-                <LeafRow key={node.id} node={node} st={leaf.get(node.id)} actions={actions}
-                  extra={<><Pr pr={node.pr} /> {node.q.length ? `${node.q.length} PYQs` : 'no PYQs yet'} · {pathOf(node.id)[1].label}</>} />
-              ))}
-            </ul>
-          ) : <p className="pl-empty">Every subtopic has been started.</p>}
-          <p className="pl-hint">Picked from untouched subtopics, high priority first. Tap the status to mark it read.</p>
-        </section>
-
-        <section className="pl-card">
-          <h2>PYQs</h2>
-          {today.pyq ? (
-            <div className="pl-pyq">
-              <p>Attempt <strong>{today.pyq.count} PYQs</strong> on <button type="button" className="pl-link" onClick={() => actions.openNode(today.pyq.node.id)}>{today.pyq.node.label}</button></p>
-              <p className="pl-leaf__meta">{crumbs(today.pyq.node.id)} · {plural(today.pyq.node.q.length, 'UPSC question')}
-                {today.pyq.st.acc.total > 0 ? <> · accuracy so far <Acc acc={today.pyq.st.acc} /></> : ' · not attempted yet'}</p>
-              <Link className="btn btn--primary" to={pyqLink(today.pyq.node.id)}>Practise these PYQs</Link>
-            </div>
-          ) : <p className="pl-empty">Start a subtopic first: PYQs are suggested for what you have studied, weakest first.</p>}
+          ) : <p className="pl-empty">No revisions due. A subtopic comes back here 3, 7, 15, 30 and 60 days after each revision, sooner when confidence or accuracy is low.</p>}
+          {today.due.length > today.dueShown.length && <p className="pl-more">{today.due.length - today.dueShown.length} more due. Raise the number in Coverage to see them here.</p>}
         </section>
 
         <section className="pl-card">
@@ -274,13 +261,67 @@ function TodayView({ plan, today, computed, actions }) {
             <ul className="pl-list">
               {today.weak.slice(0, 6).map(({ node }) => {
                 const st = leaf.get(node.id)
-                return <LeafRow key={node.id} node={node} st={st} actions={actions} extra={<span className="pl-bad">{st.reasons.join(' · ')}</span>} />
+                return <LeafRow key={node.id} node={node} st={st} actions={actions} extra={<span className="pl-bad">{st.reasons.join(' · ')}</span>}
+                  action={<PickButton id={node.id} picked={today.picks.some((e) => e.node.id === node.id)} />} />
               })}
             </ul>
           ) : <p className="pl-empty">Nothing weak yet. A subtopic turns red below {Math.round(WEAK * 100)}% accuracy, when a revision is more than {NEGLECT_DAYS} days overdue, or at confidence 1.</p>}
           {today.weak.length > 6 && <p className="pl-more">{today.weak.length - 6} more in Coverage.</p>}
         </section>
       </div>
+    </div>
+  )
+}
+
+function PickButton({ id, picked }) {
+  return <button type="button" className={`pl-btn${picked ? ' is-on' : ''}`} aria-pressed={picked} onClick={() => togglePick(id)}>{picked ? '✓ Today' : '+ Today'}</button>
+}
+
+// choose subtopics for today: a subject, then tick subtopics, or type to find one
+function Picker({ picks, computed }) {
+  const subjects = PAPERS.flatMap((p) => p.kids.map((k) => NODES.get(k)))
+  const [subject, setSubject] = useState('')
+  const [q, setQ] = useState('')
+  const [open, setOpen] = useState(picks.length === 0)
+  const query = norm(q.trim())
+  const shown = query.length >= 2
+    ? SEARCHABLE.filter((s) => !s.n.kids && query.split(/\s+/).every((w) => s.text.includes(w))).slice(0, 30).map((s) => s.n)
+    : subject ? leavesUnder(subject) : []
+  if (!open) return <button type="button" className="pl-btn pl-add" onClick={() => setOpen(true)}>+ Add subtopics for today</button>
+  return (
+    <div className="pl-picker">
+      <div className="pl-picker__bar">
+        <select value={subject} onChange={(e) => { setSubject(e.target.value); setQ('') }} aria-label="Subject">
+          <option value="">Choose a subject…</option>
+          {PAPERS.map((p) => (
+            <optgroup key={p.id} label={p.label}>
+              {p.kids.map((k) => <option key={k} value={k}>{NODES.get(k).label}</option>)}
+            </optgroup>
+          ))}
+        </select>
+        <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="or type: Buddhism, GST, repo rate…" aria-label="Find a subtopic" />
+        {picks.length > 0 && <button type="button" className="pl-btn" onClick={() => setOpen(false)}>Done</button>}
+      </div>
+      {shown.length > 0 && (
+        <ul className="pl-picker__list">
+          {shown.map((n, i) => {
+            const st = computed.leaf.get(n.id)
+            const prevTopic = i > 0 && shown[i - 1].parent === n.parent
+            return (
+              <li key={n.id}>
+                {!prevTopic && <p className="pl-picker__topic">{query ? crumbs(n.id) : NODES.get(n.parent).label}</p>}
+                <label>
+                  <input type="checkbox" checked={picks.includes(n.id)} onChange={() => togglePick(n.id)} />
+                  <Dot color={st.color} />
+                  <span>{n.label}</span>
+                  <small>{st.stage ? STAGES[st.stage] : ''}{n.q.length ? `${st.stage ? ' · ' : ''}${n.q.length} PYQs` : ''}</small>
+                </label>
+              </li>
+            )
+          })}
+        </ul>
+      )}
+      {!shown.length && <p className="pl-hint">{query ? 'No subtopic matches.' : `Pick from any of the ${subjects.length} subjects. You decide what to study; the planner only tracks it.`}</p>}
     </div>
   )
 }
@@ -304,7 +345,7 @@ function TreeView({ computed, expanded, setExpanded, actions }) {
       const st = computed.leaf.get(id)
       if (!keep(st, n)) return null
       return <LeafRow key={id} node={n} st={st} actions={actions}
-        extra={<><Pr pr={n.pr} />{n.q.length ? ` ${n.q.length} PYQs${n.last ? ` · last ${n.last}` : ''}` : ' No PYQs yet'}{st.acc.total ? <> · <Acc acc={st.acc} /></> : null}{st.nextDue && (st.due ? <> · <span className={st.neglected ? 'pl-bad' : 'pl-warn'}>{st.overdue ? `revision ${plural(st.overdue, 'day')} overdue` : 'revision due today'}</span></> : <> · next {fmtDate(st.nextDue)}</>)}</>} />
+        extra={<><Pr pr={n.pr} />{st.tested && <span className="pl-good"> Tested ✓ ·</span>}{n.q.length ? ` ${n.q.length} PYQs${n.last ? ` · last ${n.last}` : ''}` : ' No PYQs yet'}{st.acc.total ? <> · <Acc acc={st.acc} /></> : null}{st.nextDue && (st.due ? <> · <span className={st.neglected ? 'pl-bad' : 'pl-warn'}>{st.overdue ? `revision ${plural(st.overdue, 'day')} overdue` : 'revision due today'}</span></> : <> · next {fmtDate(st.nextDue)}</>)}</>} />
     }
     const r = computed.roll.get(id)
     const kids = (expanded.has(id) || filtering) ? n.kids.map((k) => render(k, depth + 1)).filter(Boolean) : null
@@ -328,7 +369,7 @@ function TreeView({ computed, expanded, setExpanded, actions }) {
           <button key={f} type="button" aria-pressed={filter === f} onClick={() => setFilter(f)}>{l}</button>
         ))}
       </div>
-      <p className="pl-hint">Each subtopic moves Read → Notes → Revised ×1, ×2, ×3 → Tested. Tap its status to move it on; a subtopic is complete once revised and tested (PYQs or a test score). Topic, subject and paper percentages are the share of complete subtopics.</p>
+      <p className="pl-hint">Each subtopic has five steps: Read, Notes, Rev 1, Rev 2, Rev 3. Tap a step to mark it; tap it again to undo. A subtopic is complete once revised and tested; tested comes from PYQs you answer, test scores you add, or marking it on the subtopic page. Topic, subject and paper percentages are the share of complete subtopics.</p>
       <ul className="pl-root">{PAPERS.map((p) => render(p.id, 0))}</ul>
     </div>
   )
@@ -343,15 +384,15 @@ function CoverageView({ plan, today, computed, actions }) {
   return (
     <div className="pl-coverage">
       <section className="pl-stats">
-        <div><span>Exam date</span><ExamInput plan={plan} /></div>
-        <div><span>Days remaining</span><strong>{today.daysLeft === null ? '—' : Math.max(0, today.daysLeft)}</strong></div>
+        <div><span>Prelims 2027</span><strong className="pl-examdate">{EXAM_LABEL}</strong><small>UPSC CSE Preliminary Examination</small></div>
+        <div><span>Days remaining</span><strong>{Math.max(0, today.daysLeft)}</strong></div>
         <div><span>Syllabus remaining</span><strong>{left}</strong><small>of {all.total} subtopics not complete; {untouched} untouched</small></div>
-        <div><span>Pace needed</span><strong>{today.needed === null ? '—' : today.daysLeft > 0 ? `${today.needed}/day` : '—'}</strong><small>{today.daysLeft > 0 ? 'new subtopics, finishing a month early' : 'set an exam date'}</small></div>
+        <div><span>Pace needed</span><strong>{today.needed === null ? '—' : today.daysLeft > 0 ? `${today.needed}/day` : '—'}</strong><small>new subtopics a day, starting everything a month early</small></div>
         <div><span>Test accuracy</span><strong className={all.attempted ? (all.correct / all.attempted < WEAK ? 'pl-bad' : '') : ''}>{all.attempted ? `${Math.round((all.correct / all.attempted) * 100)}%` : '—'}</strong><small>{all.attempted ? `${all.correct} of ${all.attempted} right` : 'no PYQs or tests yet'}</small></div>
         <div><span>Revisions due</span><strong className={all.due ? 'pl-warn' : ''}>{all.due}</strong><small>{all.red} subtopics weak or neglected</small></div>
       </section>
 
-      {today.daysLeft !== null && today.daysLeft > 0 && (
+      {today.daysLeft > 0 && (
         <div className="pl-race" aria-label="Time used against syllabus covered">
           <div><span>Syllabus complete</span><i style={{ width: `${pct(all)}%` }} /><b>{pct(all)}%</b></div>
           <div><span>Started</span><i className="y" style={{ width: `${Math.round((all.started / all.total) * 100)}%` }} /><b>{Math.round((all.started / all.total) * 100)}%</b></div>
@@ -388,13 +429,11 @@ function CoverageView({ plan, today, computed, actions }) {
       ))}
 
       <section className="pl-card pl-settings">
-        <h2>Daily plan</h2>
+        <h2>Today view</h2>
         <div className="pl-settings__row">
-          <NumberSetting label="New subtopics a day" value={plan.daily.fresh} min={0} max={12} onChange={(v) => setDaily({ fresh: v })} />
           <NumberSetting label="Revisions shown a day" value={plan.daily.revise} min={1} max={30} onChange={(v) => setDaily({ revise: v })} />
-          <NumberSetting label="PYQs in a set" value={plan.daily.pyq} min={5} max={50} onChange={(v) => setDaily({ pyq: v })} />
         </div>
-        <p className="pl-hint">When an exam date needs a faster pace, Today raises the number of new subtopics to match. Signed in, your progress is saved to your account; signed out, it stays in this browser. A backup file works either way.</p>
+        <p className="pl-hint">Signed in, your progress is saved to your account; signed out, it stays in this browser. A backup file works either way.</p>
         <Backup />
       </section>
       <p className="pl-hint">Priority comes from UPSC CSE Prelims questions {PYQ_YEARS[0]}–{PYQ_YEARS[1]} tagged to each subtopic: questions from the last five years count double, those before 2011 count half. Linked PYQs and accuracy use UPSC CSE questions only.</p>
@@ -410,10 +449,6 @@ function NumberSetting({ label, value, min, max, onChange }) {
         onChange={(e) => { const v = Math.round(Number(e.target.value)); if (Number.isFinite(v)) onChange(Math.min(max, Math.max(min, v))) }} />
     </label>
   )
-}
-
-function ExamInput({ plan }) {
-  return <input className="pl-date" type="date" value={plan.exam} min={new Date().toISOString().slice(0, 10)} onChange={(e) => setExam(e.target.value)} aria-label="Prelims exam date" />
 }
 
 function Backup() {
@@ -555,9 +590,13 @@ function NodeSheet({ id, st, pyqAnswers, plan, onClose, onShowInTree, actions })
             ))}
           </ol>
           <div className="pl-row">
-            <button type="button" className="btn btn--primary" onClick={() => actions.tap(id)}>{st.stage >= 6 ? 'Log a revision' : `Mark ${STAGES[st.stage + 1].toLowerCase()}`}</button>
-            <span className="pl-leaf__meta">{st.complete ? 'Complete: read, revised and tested.' : `Complete once revised and tested${st.tested ? ' (tested ✓)' : ''}.`}</span>
+            <label className="pl-check">
+              <input type="checkbox" checked={st.tested} disabled={st.tested && !st.manualTested} onChange={(e) => setTested(id, e.target.checked)} />
+              Tested{st.acc.total > 0 ? ` (${st.acc.total} answers recorded)` : ''}
+            </label>
+            <PickButton id={id} picked={plan.day?.date === todayStr() && (plan.day.picks || []).includes(id)} />
           </div>
+          <p className="pl-leaf__meta">{st.complete ? 'Complete: read, revised and tested.' : 'Complete once revised (Rev 1 or more) and tested.'}</p>
         </section>
 
         <section className="pl-sec pl-grid2">

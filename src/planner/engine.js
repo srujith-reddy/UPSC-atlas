@@ -55,9 +55,10 @@ export function accuracyOf(leaf, record, pyqAnswers, tests) {
 
 export function leafStatus(leaf, record, pyqAnswers, tests, now = today()) {
   const r = record || { s: 0 }
-  const stage = r.s || 0
+  const stage = Math.min(5, r.s || 0)
   const acc = accuracyOf(leaf, r, pyqAnswers, tests)
-  const tested = stage >= 6 || acc.total > 0
+  const manualTested = Boolean(r.tested) || r.s === 6
+  const tested = manualTested || acc.total > 0
   const revs = r.rev || []
   const lastRev = revs.length ? revs[revs.length - 1] : r.read || null
   let nextDue = null; let overdue = 0
@@ -79,7 +80,7 @@ export function leafStatus(leaf, record, pyqAnswers, tests, now = today()) {
   if (weak) reasons.push(`${Math.round(acc.rate * 100)}% accuracy`)
   if (neglected) reasons.push(`revision ${overdue} days overdue`)
   if (r.conf === 1) reasons.push('confidence 1 of 5')
-  return { stage, acc, tested, complete, lastRev, nextDue, overdue, due: nextDue !== null && nextDue <= now, weak, neglected, touched, color, reasons, record: r }
+  return { stage, acc, tested, manualTested, complete, lastRev, nextDue, overdue, due: nextDue !== null && nextDue <= now, weak, neglected, touched, color, reasons, record: r }
 }
 
 // status of every subtopic, and the roll-up for every topic, subject and paper
@@ -116,9 +117,10 @@ export function rollColor(r) {
   return 'yellow'
 }
 
-const PRIORITY_RANK = { high: 0, medium: 1, low: 2 }
+// UPSC CSE Prelims 2027: Sunday, 23 May 2027
+export const EXAM_DATE = '2027-05-23'
 
-// The day's plan: due revisions, weak spots, new subtopics (high priority first) and a PYQ set
+// Today: revisions due (spaced repetition), the subtopics the student picked for today, and weak spots
 export function planToday(plan, computed) {
   const { leaf, now } = computed
   const entries = LEAVES.map((l) => ({ node: l, st: leaf.get(l.id) }))
@@ -126,31 +128,13 @@ export function planToday(plan, computed) {
     .sort((a, b) => b.st.overdue - a.st.overdue || (a.st.color === 'red' ? -1 : 0) - (b.st.color === 'red' ? -1 : 0))
   const weak = entries.filter((e) => e.st.color === 'red')
     .sort((a, b) => (a.st.acc.rate ?? 1) - (b.st.acc.rate ?? 1) || b.st.overdue - a.st.overdue)
-  const untouched = entries.filter((e) => !e.st.touched)
-    .sort((a, b) => PRIORITY_RANK[a.node.pr] - PRIORITY_RANK[b.node.pr])
-
-  // pace: what must be covered each day to finish new subtopics a month before the exam, leaving that month for revision
-  const daysLeft = plan.exam ? daysBetween(now, plan.exam) : null
-  const studyDays = daysLeft === null ? null : Math.max(1, daysLeft - 30)
-  const needed = studyDays ? Math.ceil(untouched.length / studyDays) : null
-  const freshCount = Math.max(plan.daily.fresh, needed && daysLeft > 0 ? Math.min(needed, 12) : 0)
-
-  // the new subtopics picked for a day stay the same all day, even after they are marked read
-  let freshIds = plan.day?.date === now ? plan.day.fresh : null
-  const pickedToday = Boolean(freshIds)
-  if (!freshIds) freshIds = untouched.slice(0, freshCount).map((e) => e.node.id)
-  const fresh = freshIds.map((id) => ({ node: NODES.get(id), st: leaf.get(id) })).filter((e) => e.node)
-
-  // PYQ set: the weakest subtopic that has questions, else a studied one never tested, else today's first new topic
-  const withQ = (e) => (e.node.q?.length || 0) >= 3
-  const pyqPick = weak.find(withQ) ||
-    entries.filter((e) => e.st.stage >= 1 && e.st.acc.total === 0 && withQ(e)).sort((a, b) => PRIORITY_RANK[a.node.pr] - PRIORITY_RANK[b.node.pr])[0] ||
-    fresh.find(withQ) || null
-
-  return {
-    due, dueShown: due.slice(0, plan.daily.revise), weak, fresh, freshIds, pickedToday, untouched: untouched.length,
-    daysLeft, needed, pyq: pyqPick ? { ...pyqPick, count: Math.min(plan.daily.pyq, pyqPick.node.q.length) } : null,
-  }
+  const untouched = entries.filter((e) => !e.st.touched).length
+  // pace: new subtopics a day to start everything a month before the exam, leaving that month for revision
+  const daysLeft = daysBetween(now, EXAM_DATE)
+  const needed = daysLeft > 0 ? Math.ceil(untouched / Math.max(1, daysLeft - 30)) : null
+  const picks = (plan.day?.date === now ? plan.day.picks || [] : [])
+    .map((id) => ({ node: NODES.get(id), st: leaf.get(id) })).filter((e) => e.node)
+  return { due, dueShown: due.slice(0, plan.daily.revise), weak, picks, untouched, daysLeft, needed }
 }
 
 // /prelims/pyq/questions link for a subtopic's questions

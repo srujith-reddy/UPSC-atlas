@@ -4,7 +4,7 @@ import { useSyncExternalStore } from 'react'
 // daily targets and answers from timed PYQ tests. It lives in this browser (localStorage), so it works signed out.
 // This module is small and has no syllabus data, so other pages (the PYQ test) can feed it cheaply.
 //
-// node record: { s: stage 0–6, read: date, notes_at: date, rev: [dates], tested: date, conf: 1–5,
+// node record: { s: step 0–5 (Not started … Revised ×3), tested: date marked tested, read: date, notes_at: date, rev: [dates], tested: date, conf: 1–5,
 //                notes: text, links: [{ t, u }], ca: [{ t, u, d }], scores: [{ c, t, d, label }] }
 // dates are 'YYYY-MM-DD' in the user's own time zone. `u` on a record (and `su` for the settings) is when it last
 // changed, in ms: sync.js merges this browser's copy with the account's copy by it. `owner` is the account the
@@ -13,8 +13,8 @@ import { useSyncExternalStore } from 'react'
 const KEY = 'upscatlas.planner.v1'
 const EMPTY = { v: 1, exam: '', daily: { fresh: 2, revise: 5, pyq: 10 }, nodes: {}, tests: {}, day: null }
 
-export const STAGES = ['Not started', 'Read', 'Notes made', 'Revised ×1', 'Revised ×2', 'Revised ×3', 'Tested']
-export const STAGE_SHORT = ['Start', 'Read', 'Notes', 'Rev 1', 'Rev 2', 'Rev 3', 'Tested']
+export const STAGES = ['Not started', 'Read', 'Notes made', 'Revised ×1', 'Revised ×2', 'Revised ×3']
+export const STAGE_SHORT = ['', 'Read', 'Notes', 'Rev 1', 'Rev 2', 'Rev 3']
 
 export const today = (d = new Date()) => {
   const z = new Date(d.getTime() - d.getTimezoneOffset() * 60000)
@@ -58,47 +58,44 @@ function setNode(id, change) {
   commit({ ...state, nodes: { ...state.nodes, [id]: next } }, { nodes: [id] })
 }
 
-// one tap: move to the next stage, dating it. After "Tested", a tap logs another revision.
-export function advance(id) {
-  const date = today()
-  const before = state.nodes[id] || { s: 0 }
-  setNode(id, (n) => {
-    const s = n.s || 0
-    if (s >= 6) return { ...n, rev: [...(n.rev || []), date] }
-    const to = s + 1
-    const out = { ...n, s: to }
-    if (to === 1) out.read = n.read || date
-    if (to === 2) out.notes_at = date
-    if (to >= 3 && to <= 5) out.rev = [...(n.rev || []), date]
-    if (to === 6) out.tested = date
-    return out
-  })
-  return before
-}
-
-// set the stage directly (from the node page). Moving back removes the dates of the stages undone.
+// Five steps, each its own button: Read, Notes made, Revised ×1, ×2, ×3. Tapping a step sets the subtopic to it;
+// tapping the step it is already on takes it back one. Moving back removes the dates of the steps undone.
+// "Tested" is separate: it comes from PYQ answers and test scores, or the user marks it on the subtopic page.
 export function setStage(id, to) {
   const date = today()
+  const before = state.nodes[id] || { s: 0 }
   setNode(id, (n) => {
     const out = { ...n, s: to }
     if (to >= 1) out.read = n.read || date; else delete out.read
     if (to >= 2) out.notes_at = n.notes_at || date; else delete out.notes_at
     const revs = [...(n.rev || [])]
-    const want = Math.max(0, Math.min(3, to - 2))
+    const want = Math.max(0, to - 2)
     while (revs.length < want) revs.push(date)
-    out.rev = to >= 6 ? revs : revs.slice(0, want)
-    if (to >= 6) out.tested = n.tested || date; else delete out.tested
+    // records from before the five-step change kept "Tested" as step 6
+    if (n.s === 6 && !n.tested) out.tested = date
+    out.rev = to === 5 ? revs : revs.slice(0, want) // at Revised ×3, later revisions stay
+    return out
+  })
+  return before
+}
+export const tapStage = (id, step) => setStage(id, Math.min(5, (state.nodes[id]?.s || 0)) === step ? step - 1 : step)
+
+export function setTested(id, on) {
+  setNode(id, (n) => {
+    const out = { ...n, tested: on ? n.tested || today() : undefined }
+    if (n.s === 6) out.s = 5
+    if (!on) delete out.tested
     return out
   })
 }
 
+// a revision moves the subtopic up to the matching "Revised" step; after the third, more revisions are just dated
 export function logRevision(id) {
   const date = today()
   setNode(id, (n) => {
-    const s = n.s || 0
-    const out = { ...n, rev: [...(n.rev || []), date], read: n.read || date }
-    // a revision implies the earlier stages; the ladder moves up to the matching "Revised" step
-    if (s < 6) out.s = Math.min(5, Math.max(3, s + 1))
+    const s = Math.min(5, n.s || 0)
+    const out = { ...n, rev: [...(n.rev || []), date], read: n.read || date, s: Math.min(5, Math.max(3, s + 1)) }
+    if (n.s === 6) { out.s = 5; out.tested = n.tested || date }
     return out
   })
 }
@@ -121,9 +118,15 @@ export function addCurrentAffair(id, item) {
   setNode(id, (n) => ({ ...n, ca: [...(n.ca || []), { t, u, d: item?.d || today() }] }))
 }
 
-export const setExam = (exam) => commit({ ...state, exam: /^\d{4}-\d{2}-\d{2}$/.test(exam) ? exam : '', su: Date.now() }, { settings: true })
 export const setDaily = (daily) => commit({ ...state, daily: { ...state.daily, ...daily }, su: Date.now() }, { settings: true })
-export const setDay = (day) => commit({ ...state, day })
+// the subtopics the student chose to study today (their choice; the planner never picks them)
+export function togglePick(id) {
+  const date = today()
+  const picks = state.day?.date === date ? state.day.picks || [] : []
+  const next = picks.includes(id) ? picks.filter((p) => p !== id) : [...picks, id]
+  commit({ ...state, day: { date, picks: next }, su: Date.now() }, { settings: true })
+}
+export const todaysPicks = () => (state.day?.date === today() ? state.day.picks || [] : [])
 
 // Answers given in a timed PYQ test: question id → { a: letter chosen, d: date }. Called when a test ends.
 export function recordTestAnswers(answers) {

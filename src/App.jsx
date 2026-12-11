@@ -64,7 +64,6 @@ export default function App() {
           </span>
           <span className="brand__name">UPSCAtlas</span>
         </NavLink>
-        {pathname !== '/' && <BackButton pathname={pathname} />}
         <nav className="topnav">
           {NAV.map((n) => (
             <NavLink key={n.to} to={n.to} className={({ isActive }) => `topnav__link ${isActive ? 'is-active' : ''}`}>
@@ -79,6 +78,8 @@ export default function App() {
       <SupportPopup />
       <Timer />
       <main className="main">
+        {/* Back sits at the top of the page, not in the navbar; full-screen tools keep their own controls */}
+        {pathname !== '/' && !fullBleed && <div className="backrow"><BackButton pathname={pathname} /></div>}
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/prelims" element={<Phase phase="prelims" />} />
