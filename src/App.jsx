@@ -22,6 +22,7 @@ import { usePlannerSync } from './planner/sync.js'
 import { useNotesSync } from './notes/sync.js'
 
 const ActiveRecall = lazy(() => import('./pages/ActiveRecall.jsx'))
+const Tricks = lazy(() => import('./pages/Tricks.jsx'))
 // the map library is large: it loads with the map pages, and is fetched quietly once the first page is idle
 const loadMaps = () => import('./maps/MapsPage.jsx')
 const MapsPage = lazy(loadMaps)
@@ -105,6 +106,7 @@ export default function App() {
           <Route path="/prelims/syllabus" element={<Syllabus />} />
           <Route path="/prelims/active-recall/:subject?/:chapter?/:section?" element={<Suspense fallback={<PageLoader label="Loading Active Recall…" />}><ActiveRecall /></Suspense>} />
           <Route path="/prelims/planner" element={<Suspense fallback={<PageLoader label="Loading the planner…" />}><Planner /></Suspense>} />
+          <Route path="/prelims/tricks" element={<Suspense fallback={<PageLoader label="Loading the tricks…" />}><Tricks /></Suspense>} />
           <Route path="/prelims/pyq" element={<Pyq />} />
           <Route path="/prelims/pyq/questions" element={<Pyq showQuestions />} />
           <Route path="/prelims/pyq/test" element={<Pyq takeTest />} />

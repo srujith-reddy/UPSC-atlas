@@ -641,7 +641,7 @@ function QuestionSearch({ value, onChange, found }) {
   )
 }
 
-function QuestionCard({ q, paper, passages, chosen, onAnswer, big, testMode, showCurrentAffairs }) {
+export function QuestionCard({ q, paper, passages, chosen, onAnswer, big, testMode, showCurrentAffairs }) {
   const [reveal, setReveal] = useState(false)
   useEffect(() => setReveal(false), [q.id])
   const done = !!chosen

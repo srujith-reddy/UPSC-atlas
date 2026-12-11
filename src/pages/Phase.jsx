@@ -12,6 +12,8 @@ const CONTENT = {
         text: 'Every Prelims subtopic with one-tap status, revision dates, PYQ accuracy, a coverage heatmap and a daily plan.' },
       { label: 'Previous year questions', to: '/prelims/pyq', note: 'GS + CSAT', icon: 'questions',
         text: 'Filter by year, subject and topic, practise with answers, or take a timed test marked the UPSC way.' },
+      { label: 'Elimination tricks', to: '/prelims/tricks', note: 'New', icon: 'target',
+        text: '43 Prelims tricks tested on every PYQ since 2011, which option was right most often, and PYQs to practise on.' },
       { label: 'Active Recall', to: '/prelims/active-recall', note: 'Practice', icon: 'recall',
         text: 'Chapter-by-chapter questions to test yourself, so revision sticks instead of fading.' },
     ],
