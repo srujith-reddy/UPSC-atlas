@@ -7,6 +7,7 @@ import StatePanel from './StatePanel.jsx'
 import Sign from './Sign.jsx'
 import SheetGrip from './SheetGrip.jsx'
 import ModeSwitch from './ModeSwitch.jsx'
+import { GroupPicker, YearSlider } from './MapExtras.jsx'
 import Spinner from '../Spinner.jsx'
 import { getTheme } from '../theme.js'
 import { useDragDock } from '../timeline/useDragDock.js'
@@ -116,6 +117,12 @@ export default function MapsPage() {
   const [err, setErr] = useState(null)
   const [selStates, setSelStates] = useState([])  // states / UTs picked by double-click, in order
   const [activeState, setActiveState] = useState(null)
+  const [histYear, setHistYear] = useState(-250)     // year slider of "Kingdoms through time"
+  const [groupSel, setGroupSel] = useState('g20')     // grouping shown by "Groupings"
+  const [groupInfo, setGroupInfo] = useState(null)
+  const pickerOn = items.some((it) => it.picker && visible[it.id])
+  useEffect(() => { if (pickerOn && !groupInfo) getJSON('world/groupings.json').then(setGroupInfo).catch(() => {}) }, [pickerOn, groupInfo])
+  const group = groupInfo?.groups.find((g) => g.id === groupSel)
   const baseFilters = useRef({})
   const selRef = useRef([])
   useEffect(() => { selRef.current = selStates }, [selStates])
@@ -288,8 +295,10 @@ export default function MapsPage() {
       addThematic(map, { ...it, on: visible[it.id] }, data[it.id])
     }
     // draw order: polygons < lines < points
-    const order = ['fill', 'line', 'axis', 'line-hit', 'hl', 'hit', 'end', 'bg', 'pt', 'label2', 'label', 'endlbl']
-    for (const suffix of order) for (const it of items) if (map.getLayer(`${it.id}-${suffix}`)) map.moveLayer(`${it.id}-${suffix}`)
+    const order = ['fill', 'line', 'axis', 'line-hit', 'arrow', 'hl', 'hit', 'end', 'bg', 'pt', 'label2', 'label', 'endlbl']
+    // base layers (country / state outlines) go first, so thematic layers listed above them in the catalogue still draw on top
+    const ordered = [...items.filter((it) => it.base), ...items.filter((it) => !it.base)]
+    for (const suffix of order) for (const it of ordered) if (map.getLayer(`${it.id}-${suffix}`)) map.moveLayer(`${it.id}-${suffix}`)
     if (!map.getLayer('state-labels') && !map.getLayer('country-labels')) {
       addTopLabels(map, region)
       for (const it of items) for (const sfx of ['bg', 'pt']) if (map.getLayer(`${it.id}-${sfx}`)) map.moveLayer(`${it.id}-${sfx}`)
@@ -496,12 +505,31 @@ export default function MapsPage() {
             ['in', ['to-string', ['coalesce', ['get', 'name'], '']], ['literal', names]]]])
         }
         if (stateScoped(it)) parts.push(stf)
+        if (it.timeSlider) parts.push(['all', ['<=', ['get', 'from'], histYear], ['>=', ['get', 'to'], histYear]])
+        if (it.picker) parts.push(['in', ['get', 'code'], ['literal', group?.members ?? []]])
         const f = parts.filter(Boolean)
         map.setFilter(lid, f.length > 1 ? ['all', ...f] : f[0] ?? null)
       }
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [hidden, ready, data, items, selStates, region])
+    // a grouping is drawn in its own colour
+    for (const it of items) {
+      if (!it.picker || !group) continue
+      for (const [lid, prop] of [[`${it.id}-fill`, 'fill-color'], [`${it.id}-line`, 'line-color']]) if (map.getLayer(lid)) map.setPaintProperty(lid, prop, group.color)
+    }
+  }, [hidden, ready, data, items, selStates, region, histYear, group])
+
+  // zoom to every shape of one kingdom standing in the slider's year
+  function focusKingdom(type) {
+    const map = mapRef.current
+    const it = items.find((i) => i.timeSlider)
+    const feats = (data[it?.id]?.poly?.features || []).filter((f) => f.properties.type === type && f.properties.from <= histYear && f.properties.to >= histYear)
+    if (!map || !feats.length) return
+    const b = new maplibregl.LngLatBounds()
+    const walk = (c) => (typeof c[0] === 'number' ? b.extend(c) : c.forEach(walk))
+    feats.forEach((f) => walk(f.geometry.coordinates))
+    map.fitBounds(b, { padding: 80, maxZoom: 6, duration: 700 })
+  }
 
   function toggleFeature(r, show) {
     setHidden((h) => {
@@ -818,6 +846,11 @@ export default function MapsPage() {
       {ready && items.some((it) => visible[it.id] && !it.base && !data[it.id] && !failedRef.current.has(it.id)) && (
         <div className="atlas__busy" role="status"><Spinner size={14} /> Loading layers…</div>
       )}
+      {ready && items.some((it) => it.timeSlider && visible[it.id]) && (
+        <YearSlider year={histYear} setYear={setHistYear} onFocus={focusKingdom}
+          kingdoms={data[items.find((it) => it.timeSlider).id]?.pts?.features} />
+      )}
+      {ready && pickerOn && <GroupPicker info={groupInfo} sel={groupSel} setSel={setGroupSel} />}
       {!ready && <div className="loading" role="status">
         {mapUnavailable ? 'The interactive map is unavailable. You can still search and browse places.' : <><Spinner size={16} /> Loading map…</>}
       </div>}
@@ -870,6 +903,7 @@ const FIELDS = [
   ['coast_countries', 'Bordering countries'], ['adjoining', 'Adjoining water bodies'], ['lat', 'Latitude'], ['lon', 'Longitude'], ['crosses', 'Passes through'],
   ['ramsar_id', 'Ramsar site no.'], ['mab', 'UNESCO MAB network'], ['note', 'Note'],
   ['ele_high_m', 'Highest elevation (m)'], ['parent', 'Part of'],
+  ['years', 'Ruled'], ['company', 'Company'], ['edict', 'Edict group'],
 ]
 
 function InfoCard({ sel, items, onClose, onBack, onState }) {

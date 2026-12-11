@@ -36,7 +36,7 @@ function formatTime(seconds) {
   return hours ? `${hours}:${String(minutes).padStart(2, '0')}:${rest}` : `${minutes}:${rest}`
 }
 
-export default function PyqTest({ paper, questions, selectionKey, browseUrl, renderQuestion }) {
+export default function PyqTest({ paper, questions, selectionKey, browseUrl, renderQuestion, onMistakes }) {
   const total = questions.length
   const duration = total * SECONDS_PER_QUESTION[paper]
   const { user, saveTest } = useAccount()
@@ -94,6 +94,8 @@ export default function PyqTest({ paper, questions, selectionKey, browseUrl, ren
     : null
   // the answers feed the planner's accuracy for each subtopic, signed in or not
   useEffect(() => { if (finished) recordTestAnswers(attempt.answers) }, [finished, attempt.answers])
+  // wrong answers go to the mistakes notebook in Notes (once per attempt, even if this page is reopened)
+  useEffect(() => { if (finished) onMistakes?.(attempt.answers, attempt.id) }, [finished, attempt.id]) // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => {
     if (!finished || !accountId) return
     let active = true

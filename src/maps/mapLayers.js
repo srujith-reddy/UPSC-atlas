@@ -206,6 +206,7 @@ export function layerIds(item) {
   if (item.line && item.noLineLabel) ids.push(`${item.id}-axis`)
   if (item.poly) ids.push(`${item.id}-fill`, `${item.id}-line`, `${item.id}-hl`)
   if (item.line && !item.noLineLabel) ids.push(`${item.id}-line`, `${item.id}-line-hit`, `${item.id}-hl`, `${item.id}-label`, `${item.id}-label2`)
+  if (item.line && item.flow) ids.push(`${item.id}-arrow`)
   if (item.ends) ids.push(`${item.id}-end`, `${item.id}-endlbl`)
   if (item.pts) ids.push(`${item.id}-pt`, `${item.id}-label`)
   if (item.pts && (item.id === 'w-straits' || item.id === 'w-channels')) ids.push(`${item.id}-hit`)
@@ -229,6 +230,8 @@ export function interactiveIds(item) {
 export function addThematic(map, item, data, beforeId) {
   usePalette()
   const c = item.color
+  // colorBy: each feature carries its own colour (a kingdom, a company, a kind of edict); item.color is the fallback
+  const cc = item.colorBy ? ['coalesce', ['get', item.colorBy], c] : c
   const vis = item.on ? 'visible' : 'none'
   const add = (l) => map.addLayer({ ...l, layout: { visibility: vis, ...(l.layout || {}) } }, beforeId)
   const noMatch = ['==', ['get', 'id'], '__none__']
@@ -236,9 +239,9 @@ export function addThematic(map, item, data, beforeId) {
   if (item.poly) {
     map.addSource(`${item.id}-poly`, { type: 'geojson', data: data.poly })
     add({ id: `${item.id}-fill`, type: 'fill', source: `${item.id}-poly`,
-      paint: { 'fill-color': c, 'fill-opacity': item.rangePoly ? (item.id === 'hills' ? 0.16 : 0.12) : item.waterPoly ? 0 : item.regionPoly ? 0.11 : item.waterFill ? 0.55 : 0.2 } })
+      paint: { 'fill-color': cc, 'fill-opacity': item.fillOpacity ?? (item.rangePoly ? (item.id === 'hills' ? 0.16 : 0.12) : item.waterPoly ? 0 : item.regionPoly ? 0.11 : item.waterFill ? 0.55 : 0.2) } })
     add({ id: `${item.id}-line`, type: 'line', source: `${item.id}-poly`,
-      paint: { 'line-color': c, 'line-opacity': item.regionPoly ? 0.4 : item.waterPoly ? 0.45 : 0.85,
+      paint: { 'line-color': cc, 'line-opacity': item.regionPoly ? 0.4 : item.waterPoly ? 0.45 : 0.85,
         'line-width': ['interpolate', ['linear'], ['zoom'], 1, item.waterPoly ? 0.6 : 0.5, 9, 1.6],
         ...(item.dashed || item.waterPoly ? { 'line-dasharray': [2, 1.5] } : {}) } })
     add({ id: `${item.id}-hl`, type: 'line', source: `${item.id}-poly`, filter: noMatch,
@@ -258,13 +261,24 @@ export function addThematic(map, item, data, beforeId) {
       : ['interpolate', ['linear'], ['zoom'], 3, 0.8, 6, 1.6, 10, 3]
     add({ id: `${item.id}-line`, type: 'line', source: `${item.id}-src`,
       layout: { 'line-cap': 'round', 'line-join': 'round' },
-      paint: item.refLine
+      paint: item.flow
+        ? { 'line-color': cc, 'line-width': ['interpolate', ['linear'], ['zoom'], 1, item.flow === 'wide' ? 2.2 : 1.6, 6, item.flow === 'wide' ? 5 : 3.2],
+          // proposed / stalled routes are drawn fainter
+          'line-opacity': ['case', ['in', ['get', 'status'], ['literal', ['Proposed', 'Stalled']]], 0.4, 0.85],
+          ...(item.blur ? { 'line-blur': 1.5 } : {}) }
+        : item.refLine
         ? { 'line-color': c, 'line-width': ['interpolate', ['linear'], ['zoom'], 1, 1, 8, 1.8], 'line-opacity': 0.85, 'line-dasharray': [5, 3] }
         : item.dashLine
           ? { 'line-color': c, 'line-width': ['interpolate', ['linear'], ['zoom'], 3, 1.6, 6, 2.6, 10, 4], 'line-opacity': 0.95, 'line-dasharray': [2, 1.2] }
           : { 'line-color': c, 'line-width': major, 'line-opacity': 0.9 } })
     add({ id: `${item.id}-line-hit`, type: 'line', source: `${item.id}-src`,
       paint: { 'line-color': '#000', 'line-opacity': 0, 'line-width': 10 } })
+    // flows (winds, corridors, pipelines): arrowheads along the line show the direction
+    if (item.flow) add({ id: `${item.id}-arrow`, type: 'symbol', source: `${item.id}-src`,
+      layout: { 'symbol-placement': 'line', 'symbol-spacing': item.flow === 'wide' ? 120 : 150, 'icon-image': 'sign-arrow',
+        'icon-size': ['interpolate', ['linear'], ['zoom'], 1, item.flow === 'wide' ? 1.05 : 0.85, 6, item.flow === 'wide' ? 1.6 : 1.3], 'icon-allow-overlap': true,
+        'icon-rotation-alignment': 'map', 'icon-keep-upright': false },
+      paint: { 'icon-color': cc, 'icon-halo-color': P.halo, 'icon-halo-width': 1 } })
     add({ id: `${item.id}-hl`, type: 'line', source: `${item.id}-src`, filter: noMatch,
       layout: { 'line-cap': 'round' }, paint: { 'line-color': P.hl, 'line-width': 3 } })
     // River names are point labels rotated along the river (built in scripts/build_data.py), because
@@ -277,7 +291,7 @@ export function addThematic(map, item, data, beforeId) {
           'text-rotate': ['get', 'rot'], 'text-rotation-alignment': 'map', 'text-padding': 4,
           'symbol-sort-key': ['-', 0, ['coalesce', ['get', 'lk'], 0]] }  // longer rivers win collisions
         : { 'symbol-placement': 'line', 'text-field': ['get', 'name'], 'text-font': FONT.italic, 'text-size': 11 },
-      paint: { 'text-color': item.refLine || item.dashLine ? lighten(c) : P.riverLabel, 'text-halo-color': P.ocean, 'text-halo-width': 1.3 } })
+      paint: { 'text-color': item.flow ? cc : item.refLine || item.dashLine ? lighten(c) : P.riverLabel, 'text-halo-color': item.flow ? P.halo : P.ocean, 'text-halo-width': 1.3 } })
     if (item.id === 'w-rivers') {
       riverLabel(`${item.id}-label`, item.minzoom ?? 2.6, ['<=', ['coalesce', ['get', 'scalerank'], 9], 5])
     } else if (item.refLine) {
@@ -306,11 +320,11 @@ export function addThematic(map, item, data, beforeId) {
     if (isBadge(item)) {
       add({ id: `${item.id}-bg`, type: 'circle', source: `${item.id}-pts`,
         paint: { 'circle-radius': BADGE_R, 'circle-color': P.badge, 'circle-opacity': 0.94,
-          'circle-stroke-color': c, 'circle-stroke-width': ['interpolate', ['linear'], ['zoom'], 3, 1.2, 8, 1.8], 'circle-pitch-alignment': 'map' } })
+          'circle-stroke-color': cc, 'circle-stroke-width': ['interpolate', ['linear'], ['zoom'], 3, 1.2, 8, 1.8], 'circle-pitch-alignment': 'map' } })
       add({ id: `${item.id}-pt`, type: 'symbol', source: `${item.id}-pts`,
         layout: { 'icon-image': item.icon, 'icon-size': ['interpolate', ['linear'], ['zoom'], 3, 0.68, 5, 0.85, 8, 1.1, 12, 1.25],
           'icon-anchor': 'center', 'icon-allow-overlap': true, 'icon-ignore-placement': true },
-        paint: { 'icon-color': c } })
+        paint: { 'icon-color': cc } })
     } else if (item.icon) {
       add({ id: `${item.id}-pt`, type: 'symbol', source: `${item.id}-pts`,
         layout: { 'icon-image': item.icon, 'icon-size': ['interpolate', ['linear'], ['zoom'], 3, 0.55, 8, 0.85],
@@ -343,7 +357,7 @@ export function addThematic(map, item, data, beforeId) {
   if (labelSrc) {
     const isRegion = !!item.labelStyle
     const minzoom = item.minzoom ?? 4
-    const textColor = isRegion ? c : lighten(c)
+    const textColor = item.colorBy ? (isRegion ? cc : P.hl) : isRegion ? c : lighten(c)
     add({ id: `${item.id}-label`, type: 'symbol', source: labelSrc, minzoom,
       layout: {
         ...(isRegion ? { 'symbol-sort-key': ['coalesce', ['get', 'rank'], 5] } : {}),
@@ -358,6 +372,8 @@ export function addThematic(map, item, data, beforeId) {
         ...(isRegion ? { 'text-transform': 'uppercase', 'text-rotate': ['coalesce', ['get', 'rot'], 0] } : {}),
         // relief labels on the India map never block river / park names (they still hide if they would overlap them)
         ...(item.labelStyle === 'region' && !item.id.startsWith('w-') ? { 'text-ignore-placement': true } : {}),
+        // few, large areas (soils, kingdoms, pressure belts): always name them
+        ...(item.labelOverlap ? { 'text-allow-overlap': true } : {}),
         // narrow straits sit between land labels: let their names move to free space around the point
         ...(item.id === 'w-straits' || item.id === 'w-channels'
           ? { 'text-variable-anchor': ['center', 'left', 'right', 'top', 'bottom'], 'text-radial-offset': 0.7, 'text-size': 10.5 } : {}),
@@ -370,7 +386,7 @@ export function addThematic(map, item, data, beforeId) {
         ...(!isRegion && item.poly ? { 'symbol-sort-key': ['-', 0, ['coalesce', ['get', 'area_km2'], 0]] } : {}),
       },
       paint: { 'text-color': textColor, 'text-halo-color': P.halo, 'text-halo-width': 1.3,
-        ...(item.sign && isRegion ? { 'icon-color': c, 'icon-halo-color': P.halo, 'icon-halo-width': 1, 'icon-opacity': 0.9 } : {}) } })
+        ...(item.sign && isRegion ? { 'icon-color': cc, 'icon-halo-color': P.halo, 'icon-halo-width': 1, 'icon-opacity': 0.9 } : {}) } })
   }
 }
 

@@ -14,6 +14,9 @@ import { useSyncExternalStore } from 'react'
 const KEY = 'upscatlas.notes.v1'
 const EMPTY = { v: 1, pages: {}, bookmarks: {} }
 export const BOOKMARKS_PAGE = 'bookmarks'
+// The mistakes notebook is one hidden record among the pages ({ hidden: true, items }), so it syncs with the pages
+// (notes_pages, page_id 'mistakes') and needs no table of its own. It never shows in the page tree.
+export const MISTAKES_PAGE = 'mistakes'
 
 function load() {
   try {
@@ -60,7 +63,7 @@ export const blockId = () => newId('b')
 
 // ------------------------------------------------------------------ pages
 
-export const livePages = (s = state) => Object.entries(s.pages).filter(([, p]) => !p.del)
+export const livePages = (s = state) => Object.entries(s.pages).filter(([, p]) => !p.del && !p.hidden)
 export const childrenOf = (parent, s = state) => livePages(s)
   .filter(([, p]) => (p.parent || null) === parent && (!p.parent || (s.pages[p.parent] && !s.pages[p.parent].del)))
   .sort(([a, x], [b, y]) => (x.order - y.order) || (a < b ? -1 : 1))
@@ -151,3 +154,53 @@ export function useBookmarked(key) {
   return useSyncExternalStore(subscribe, () => Boolean(state.bookmarks[key] && !state.bookmarks[key].del), () => false)
 }
 export const liveBookmarks = (s = state) => Object.entries(s.bookmarks).filter(([, b]) => !b.del)
+
+// ------------------------------------------------------------------ mistakes notebook
+// item (same keys as bookmarks): { kind, text, meta, to, yours?, right?, n: times got wrong, at: last time wrong,
+//   fixed?: when answered right after that, why?: the student's note, done?: marked as learnt, last?: what recorded it }
+
+const mistakesOf = (s = state) => { const m = s.pages[MISTAKES_PAGE]; return m && !m.del ? m.items || {} : {} }
+export const liveMistakes = (s = state) => Object.entries(mistakesOf(s))
+function writeMistakes(items) {
+  const u = Date.now()
+  commit({ ...state, pages: { ...state.pages, [MISTAKES_PAGE]: { hidden: true, title: 'Mistakes', items, u } } }, { pages: [MISTAKES_PAGE] })
+}
+const MAX_MISTAKES = 400 // keeps the synced record well under its size limit; the oldest learnt ones go first
+
+// a wrong answer: `source` names what recorded it (a test attempt, a practice answer), so the same one is not counted twice
+export function recordMistake(key, item, source = '') {
+  const items = { ...mistakesOf() }
+  const cur = items[key]
+  if (cur && source && cur.last === source) return
+  const now = Date.now()
+  items[key] = {
+    ...(cur || {}), kind: item.kind, text: String(item.text || '').slice(0, 400), meta: String(item.meta || '').slice(0, 200), to: item.to || '',
+    ...(item.yours ? { yours: item.yours, right: item.right } : {}),
+    n: (cur?.n || 0) + 1, at: now, fixed: undefined, done: undefined, last: source || undefined,
+  }
+  const keys = Object.keys(items)
+  if (keys.length > MAX_MISTAKES) {
+    const drop = keys.sort((a, b) => (items[b].done ? 1 : 0) - (items[a].done ? 1 : 0) || items[a].at - items[b].at).slice(0, keys.length - MAX_MISTAKES)
+    for (const k of drop) delete items[k]
+  }
+  writeMistakes(items)
+}
+// answered right later: the notebook shows it as fixed (it stays until the student removes it)
+export function markRight(key) {
+  const cur = mistakesOf()[key]
+  if (!cur || cur.fixed) return
+  writeMistakes({ ...mistakesOf(), [key]: { ...cur, fixed: Date.now() } })
+}
+export function updateMistake(key, change) {
+  const cur = mistakesOf()[key]
+  if (!cur) return
+  writeMistakes({ ...mistakesOf(), [key]: { ...cur, ...change } })
+}
+export function removeMistake(key) {
+  const items = { ...mistakesOf() }
+  const old = items[key]
+  delete items[key]
+  writeMistakes(items)
+  return old
+}
+export const restoreMistake = (key, record) => writeMistakes({ ...mistakesOf(), [key]: record })

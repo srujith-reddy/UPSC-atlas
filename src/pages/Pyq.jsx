@@ -7,7 +7,7 @@ import PyqTest from './PyqTest.jsx'
 import TopicPicker from './PyqTopicPicker.jsx'
 import { useAccount } from '../AccountContext.jsx'
 import BookmarkButton from '../notes/BookmarkButton.jsx'
-import { pyqBookmarkKey } from '../notes/store.js'
+import { markRight, pyqBookmarkKey, recordMistake } from '../notes/store.js'
 
 const PAPERS = [
   { id: 'gs', label: 'General Studies', number: 'Paper I', file: '/data/pyq/gs.json' },
@@ -353,6 +353,7 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
   }
   const answer = (id, letter) => {
     if (accountLoading) return
+    noteMistake(all.find((x) => x.id === id), letter, paper, `p:${letter}:${new Date().toDateString()}`)
     if (user) saveAccountPractice({ questionId: id, answer: letter })
     else setGuestProgress((current) => ({ ...current, [id]: letter }))
   }
@@ -564,7 +565,9 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
         <p className="empty"><Link to={pyqUrl(paper, filters)}>Choose filters that match questions to take a test.</Link></p>
       )}
       {takeTest && testReady && !accountLoading && filteredQuestions.length > 0 && (
-        <PyqTest key={`${user?.id ?? 'guest'}:${testUrl}`} paper={paper} questions={filteredQuestions} selectionKey={testUrl} browseUrl={pyqUrl(paper, filters)}
+        <PyqTest key={`${user?.id ?? 'guest'}:${testUrl}`} onMistakes={(answers, attemptId) => {
+          for (const q of filteredQuestions) if (answers[q.id]) noteMistake(q, answers[q.id], paper, `t:${attemptId}`)
+        }} paper={paper} questions={filteredQuestions} selectionKey={testUrl} browseUrl={pyqUrl(paper, filters)}
           renderQuestion={(question, chosen, choose, finished) => (
             <QuestionCard paper={paper} showCurrentAffairs={currentAffairs} key={question.id} q={question} passages={data[paper].passages} chosen={chosen}
               onAnswer={choose} big testMode={finished ? 'review' : 'active'} />
@@ -694,6 +697,15 @@ function QuestionCard({ q, paper, passages, chosen, onAnswer, big, testMode, sho
   )
 }
 
+
+const examLabelOf = (q) => (q.session ? `${EXAMS[q.exam]} ${q.session}` : EXAMS[q.exam])
+// a wrong answer goes to the mistakes notebook in Notes; a right answer marks an earlier mistake as fixed
+export function noteMistake(q, letter, paper, source) {
+  if (!q?.answer || !letter) return
+  const key = pyqBookmarkKey(q.id)
+  if (letter === q.answer) markRight(key)
+  else recordMistake(key, { ...pyqBookmark(q, paper, examLabelOf(q)), yours: letter, right: q.answer }, source)
+}
 
 // what the Bookmarks page in Notes shows for a bookmarked question, with the link back to it
 function pyqBookmark(q, paper, examLabel) {

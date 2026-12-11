@@ -4,7 +4,7 @@ import { Link, useLocation, useNavigate, useParams } from 'react-router-dom'
 
 import { useRouteScroll } from '../useRouteScroll.js'
 import BookmarkButton from '../notes/BookmarkButton.jsx'
-import { recallBookmarkKey } from '../notes/store.js'
+import { markRight, recallBookmarkKey, recordMistake } from '../notes/store.js'
 
 const BASE = '/prelims/active-recall'
 const SUBJECTS = [
@@ -406,12 +406,17 @@ function RecallPractice({ storageKey, cards, next, prev, where }) {
                   <div className="recall__marks" role="group" aria-label="Did you recall it?">
                     <span className="recall__actions-label">Did you recall it?</span>
                     <button type="button" className="recall__mark recall__mark--right" aria-pressed={marks[id] === 'right'}
-                      onClick={() => setMarks((current) => ({ ...current, [id]: 'right' }))}>
+                      onClick={() => { setMarks((current) => ({ ...current, [id]: 'right' })); if (where) markRight(recallBookmarkKey(where.subject, where.chapter, where.section, id)) }}>
                       <svg viewBox="0 0 16 16" width="12" height="12" aria-hidden><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg>
                       Recalled
                     </button>
                     <button type="button" className="recall__mark recall__mark--wrong" aria-pressed={marks[id] === 'wrong'}
-                      onClick={() => setMarks((current) => ({ ...current, [id]: 'wrong' }))}>
+                      onClick={() => {
+                        setMarks((current) => ({ ...current, [id]: 'wrong' }))
+                        // counted once a day, so missing the same card on another day shows it is still weak
+                        if (where) recordMistake(recallBookmarkKey(where.subject, where.chapter, where.section, id),
+                          { kind: 'recall', text: question, meta: where.label, to: `${BASE}/${where.subject}/${where.chapter}/${where.section}#q-${id}` }, `m:${new Date().toDateString()}`)
+                      }}>
                       <svg viewBox="0 0 16 16" width="12" height="12" aria-hidden><path d="m4 4 8 8M12 4l-8 8" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" /></svg>
                       Missed
                     </button>

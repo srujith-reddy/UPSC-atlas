@@ -44,7 +44,8 @@ const isPhone = () => typeof window !== 'undefined' && window.matchMedia('(max-w
 
 export default function ModernTimeline() {
   const [params, setParams] = useSearchParams()
-  const view = params.get('view') === 'list' || (params.get('view') !== 'track' && isPhone()) ? 'list' : 'track'
+  // List is the default view; the Timeline tab sets view=track
+  const view = params.get('view') === 'track' ? 'track' : 'list'
   const sel = BYID.has(params.get('e')) ? params.get('e') : null
   const selYear = !sel && BY_YEAR.has(Number(params.get('y'))) ? Number(params.get('y')) : null
   const activeYear = sel ? BYID.get(sel).y : selYear

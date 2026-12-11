@@ -1,8 +1,8 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import {
-  BOOKMARKS_PAGE, childrenOf, createPage, deletePage, flushNotes, getNotes, liveBookmarks, movePage, pagePath,
-  pagePosition, removeBookmark, restorePages, rootPages, setBookmark, updatePage, useNotes,
+  BOOKMARKS_PAGE, MISTAKES_PAGE, childrenOf, createPage, deletePage, flushNotes, getNotes, liveBookmarks, liveMistakes, movePage, pagePath,
+  pagePosition, removeBookmark, removeMistake, restoreMistake, restorePages, rootPages, setBookmark, updateMistake, updatePage, useNotes,
 } from './store.js'
 import { useNotesSyncStatus } from './sync.js'
 import { useAccount } from '../AccountContext.jsx'
@@ -20,8 +20,9 @@ export default function NotesPage() {
   const navigate = useNavigate()
   const [drawer, setDrawer] = useState(false)
   const [toast, setToast] = useState(null) // { text, undo }
-  const page = pageId && pageId !== BOOKMARKS_PAGE ? notes.pages[pageId] : null
-  const missing = pageId && pageId !== BOOKMARKS_PAGE && (!page || page.del)
+  const special = pageId === BOOKMARKS_PAGE || pageId === MISTAKES_PAGE
+  const page = pageId && !special ? notes.pages[pageId] : null
+  const missing = pageId && !special && (!page || page.del)
 
   useEffect(() => {
     if (pageId && !missing) try { localStorage.setItem(LAST, pageId) } catch { /* private mode */ }
@@ -72,6 +73,10 @@ export default function NotesPage() {
           <SyncNote />
         </div>
         {pageId === BOOKMARKS_PAGE ? <BookmarksView notes={notes} onRemove={unbookmark} />
+          : pageId === MISTAKES_PAGE ? <MistakesView notes={notes} onRemove={(key) => {
+            const old = removeMistake(key)
+            setToast({ text: 'Removed from the notebook', undo: () => restoreMistake(key, old) })
+          }} />
           : missing ? (
             <div className="notes__empty">
               <h1>This page is not here</h1>
@@ -101,11 +106,12 @@ function SyncNote() {
 }
 
 function Crumbs({ notes, pageId }) {
-  const path = pageId && pageId !== BOOKMARKS_PAGE ? pagePath(pageId, notes) : []
+  const path = pageId && pageId !== BOOKMARKS_PAGE && pageId !== MISTAKES_PAGE ? pagePath(pageId, notes) : []
   return (
     <nav className="notes__crumbs" aria-label="Page path">
       <Link to={BASE}>Notes</Link>
       {pageId === BOOKMARKS_PAGE && <><span aria-hidden>/</span><span>Bookmarks</span></>}
+      {pageId === MISTAKES_PAGE && <><span aria-hidden>/</span><span>Mistakes</span></>}
       {path.map(([id, p], i) => (
         <span key={id} className="notes__crumb">
           <span aria-hidden>/</span>
@@ -120,6 +126,7 @@ function Crumbs({ notes, pageId }) {
 
 function Sidebar({ notes, current, onNew, onDelete }) {
   const bookmarks = liveBookmarks(notes).length
+  const toRevise = liveMistakes(notes).filter(([, m]) => !m.done).length
   const [open, setOpen] = useState(() => {
     try { return JSON.parse(localStorage.getItem('upscatlas.notes.open')) || {} } catch { return {} }
   })
@@ -209,6 +216,13 @@ function Sidebar({ notes, current, onNew, onDelete }) {
         </span>
         <span className="nt-link__t">Bookmarks</span>
         {bookmarks > 0 && <span className="nt-count">{bookmarks}</span>}
+      </Link>
+      <Link to={`${BASE}/${MISTAKES_PAGE}`} className={`nt-row nt-row--pinned${current === MISTAKES_PAGE ? ' is-current' : ''}`}>
+        <span className="nt-bmk nt-bmk--mistake" aria-hidden>
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round"><circle cx="12" cy="12" r="9" /><path d="M9 9l6 6M15 9l-6 6" /></svg>
+        </span>
+        <span className="nt-link__t">Mistakes</span>
+        {toRevise > 0 && <span className="nt-count">{toRevise}</span>}
       </Link>
       <p className="nt-label">Pages</p>
       {roots.length ? (
@@ -328,7 +342,7 @@ function PageView({ id, page, notes, onNew, onDelete }) {
 
 function NotesHome({ notes, onNew }) {
   const roots = rootPages(notes)
-  const recent = useMemo(() => Object.entries(notes.pages).filter(([, p]) => !p.del).sort(([, a], [, b]) => b.u - a.u).slice(0, 8), [notes.pages])
+  const recent = useMemo(() => Object.entries(notes.pages).filter(([, p]) => !p.del && !p.hidden).sort(([, a], [, b]) => b.u - a.u).slice(0, 8), [notes.pages])
   const bookmarks = liveBookmarks(notes)
   const last = (() => { try { return localStorage.getItem(LAST) } catch { return null } })()
   return (
@@ -343,6 +357,10 @@ function NotesHome({ notes, onNew }) {
         <Link className="nhome__card nhome__card--bmk" to={`${BASE}/${BOOKMARKS_PAGE}`}>
           <strong>Bookmarks</strong>
           <span>{bookmarks.length ? `${bookmarks.length} saved question${bookmarks.length === 1 ? '' : 's'} from PYQs and Active Recall` : 'Questions you bookmark in PYQs and Active Recall show up here'}</span>
+        </Link>
+        <Link className="nhome__card nhome__card--mistake" to={`${BASE}/${MISTAKES_PAGE}`}>
+          <strong>Mistakes</strong>
+          <span>{liveMistakes(notes).length ? `${liveMistakes(notes).filter(([, m]) => !m.done).length} to revise · every PYQ you got wrong and every Active Recall card you missed` : 'PYQs you get wrong and Active Recall cards you miss are collected here on their own'}</span>
         </Link>
         {recent.map(([id, p]) => (
           <Link key={id} className="nhome__card" to={`${BASE}/${id}`}>
@@ -415,5 +433,80 @@ function BookmarksView({ notes, onRemove }) {
         )
       })}
     </div>
+  )
+}
+
+// ------------------------------------------------------------------ mistakes notebook
+
+const MISTAKE_FILTERS = [['todo', 'To revise'], ['fixed', 'Got right since'], ['done', 'Learnt'], ['all', 'All']]
+const ago = (t) => {
+  const d = Math.floor((Date.now() - t) / 86400000)
+  return d <= 0 ? 'today' : d === 1 ? 'yesterday' : d < 30 ? `${d} days ago` : new Date(t).toLocaleDateString('en-IN', { day: 'numeric', month: 'short' })
+}
+
+function MistakesView({ notes, onRemove }) {
+  const [filter, setFilter] = useState('todo')
+  const [kind, setKind] = useState('all')
+  const [q, setQ] = useState('')
+  const all = liveMistakes(notes).sort(([, a], [, b]) => (b.n - a.n) || (b.at - a.at))
+  const query = q.trim().toLowerCase()
+  const keep = ([, m]) => (filter === 'all' || (filter === 'todo' ? !m.done : filter === 'done' ? m.done : m.fixed && !m.done))
+    && (kind === 'all' || m.kind === kind) && (!query || `${m.text} ${m.meta} ${m.why || ''}`.toLowerCase().includes(query))
+  const shown = all.filter(keep)
+  const count = (f) => all.filter(([, m]) => (f === 'all' || (f === 'todo' ? !m.done : f === 'done' ? m.done : m.fixed && !m.done))).length
+  return (
+    <div className="nbm nmk">
+      <h1 className="nb-title nb-title--static">Mistakes</h1>
+      <p className="npage__meta"><span>Every PYQ you answer wrong and every Active Recall card you mark “Missed” lands here by itself. Write why you got it wrong, revise it, and mark it learnt. Questions you keep getting wrong come first.</span></p>
+      <div className="nmk__bar">
+        <div className="nmk__seg" role="group" aria-label="Show">
+          {MISTAKE_FILTERS.map(([f, l]) => <button key={f} type="button" aria-pressed={filter === f} onClick={() => setFilter(f)}>{l} <span>{count(f)}</span></button>)}
+        </div>
+        <select value={kind} onChange={(e) => setKind(e.target.value)} aria-label="Source">
+          <option value="all">PYQs and Active Recall</option><option value="pyq">PYQs only</option><option value="recall">Active Recall only</option>
+        </select>
+        {all.length > 4 && <input className="nbm__search" type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search your mistakes…" aria-label="Search mistakes" />}
+      </div>
+      {!all.length ? (
+        <p className="nbm__empty">Nothing here yet. Answer PYQs in <Link className="link" to="/prelims/pyq">PYQ practice or a test</Link>, or mark cards in <Link className="link" to="/prelims/active-recall">Active Recall</Link>: the ones you get wrong collect here.</p>
+      ) : !shown.length ? <p className="nbm__empty">{filter === 'todo' ? 'Nothing left to revise here. Well done.' : 'Nothing matches.'}</p> : (
+        <ul className="nbm__list nmk__list">
+          {shown.map(([key, m]) => <MistakeItem key={key} id={key} m={m} onRemove={onRemove} />)}
+        </ul>
+      )}
+    </div>
+  )
+}
+
+function MistakeItem({ id, m, onRemove }) {
+  const [why, setWhy] = useState(m.why || '')
+  useEffect(() => {
+    if (why === (m.why || '')) return
+    const t = setTimeout(() => updateMistake(id, { why: why.slice(0, 600) }), 500)
+    return () => clearTimeout(t)
+  }, [why]) // eslint-disable-line react-hooks/exhaustive-deps
+  return (
+    <li className={`nbm__item nmk__item${m.done ? ' is-done' : ''}`}>
+      <div className="nmk__body">
+        <Link className="nbm__open" to={m.to || '/prelims'}>
+          <span className="nbm__text">{m.text}</span>
+          <span className="nbm__meta">{m.kind === 'pyq' ? 'PYQ' : 'Active Recall'}{m.meta ? ` · ${m.meta}` : ''}</span>
+        </Link>
+        <p className="nmk__facts">
+          {m.yours && <span className="nmk__bad">You chose ({m.yours.toLowerCase()})</span>}
+          {m.right && <span className="nmk__good">Answer ({m.right.toLowerCase()})</span>}
+          <span className={m.n > 1 ? 'nmk__bad' : ''}>Wrong {m.n > 1 ? `${m.n} times` : 'once'}, last {ago(m.at)}</span>
+          {m.fixed && <span className="nmk__good">Got it right {ago(m.fixed)}</span>}
+        </p>
+        <textarea className="nmk__why" rows={1} value={why} onChange={(e) => setWhy(e.target.value)} maxLength={600}
+          placeholder="Why did I get it wrong? (confused with…, misread “only”, did not know…)" aria-label="Why I got it wrong" />
+      </div>
+      <div className="nmk__acts">
+        <button type="button" className={`pl-btn nmk__learnt${m.done ? ' is-on' : ''}`} aria-pressed={!!m.done} onClick={() => updateMistake(id, { done: m.done ? undefined : Date.now() })}>
+          {m.done ? 'Learnt ✓' : 'Mark learnt'}
+        </button>
+        <button type="button" className="pl-del" aria-label="Remove from the notebook" title="Remove from the notebook" onClick={() => onRemove(id)}>×</button>
+      </div>
+    </li>
   )
 }
