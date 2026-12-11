@@ -18,6 +18,7 @@ import MessageBar from './MessageBar.jsx'
 import SupportPopup from './SupportPopup.jsx'
 import SiteFooter from './SiteFooter.jsx'
 import { useTheme } from './theme.js'
+import { usePlannerSync } from './planner/sync.js'
 
 const ActiveRecall = lazy(() => import('./pages/ActiveRecall.jsx'))
 // the map library is large: it loads with the map pages, and is fetched quietly once the first page is idle
@@ -52,6 +53,7 @@ export default function App() {
   }, [])
   useEffect(() => { joinLiveVisitors() }, [])
   const { user } = useAccount()
+  usePlannerSync(user?.id)
   const fullBleed = pathname.startsWith('/essentials/maps') || pathname.startsWith('/essentials/timeline') || pathname.startsWith('/essentials/environment') || pathname.startsWith('/essentials/modern-history') || pathname.startsWith('/prelims/active-recall/')
   return (
     <div className={`app ${fullBleed ? 'app--full' : ''}`}>

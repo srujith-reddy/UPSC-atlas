@@ -9,6 +9,7 @@ import {
   usePlanner, advance, restoreNode, setStage, logRevision, updateNode, resetNode, addScore, addCurrentAffair,
   setExam, setDaily, setDay, STAGES, STAGE_SHORT, exportPlan, importPlan,
 } from './store.js'
+import { usePlannerSyncStatus } from './sync.js'
 
 // Prelims syllabus tracker and study planner (/prelims/planner).
 // Views: Today (what to do now), Syllabus (the tree with one-tap status) and Coverage (heatmap and exam countdown).
@@ -117,6 +118,7 @@ export default function Planner() {
           </p>
         </div>
         <Search onOpen={openNode} onShow={showInTree} />
+        <SyncNote signedIn={Boolean(user)} />
       </header>
 
       <nav className="pl-tabs" aria-label="Planner views">
@@ -143,6 +145,19 @@ export default function Planner() {
         </div>
       )}
     </div>
+  )
+}
+
+const SYNC_TEXT = {
+  syncing: 'Saving to your account…', synced: 'Saved to your account', offline: 'Not saved to your account yet: kept in this browser and retried',
+  unavailable: 'Account sync is not set up yet: kept in this browser', local: 'Kept in this browser',
+}
+function SyncNote({ signedIn }) {
+  const status = usePlannerSyncStatus()
+  return (
+    <p className={`pl-sync is-${signedIn ? status : 'guest'}`} role="status">
+      {signedIn ? SYNC_TEXT[status] : <>Kept in this browser. <Link to="/account">Sign in</Link> to keep it in your account.</>}
+    </p>
   )
 }
 
@@ -379,7 +394,7 @@ function CoverageView({ plan, today, computed, actions }) {
           <NumberSetting label="Revisions shown a day" value={plan.daily.revise} min={1} max={30} onChange={(v) => setDaily({ revise: v })} />
           <NumberSetting label="PYQs in a set" value={plan.daily.pyq} min={5} max={50} onChange={(v) => setDaily({ pyq: v })} />
         </div>
-        <p className="pl-hint">When an exam date needs a faster pace, Today raises the number of new subtopics to match. Your progress is kept in this browser; download a backup to move it to another device.</p>
+        <p className="pl-hint">When an exam date needs a faster pace, Today raises the number of new subtopics to match. Signed in, your progress is saved to your account; signed out, it stays in this browser. A backup file works either way.</p>
         <Backup />
       </section>
       <p className="pl-hint">Priority comes from UPSC CSE Prelims questions {PYQ_YEARS[0]}–{PYQ_YEARS[1]} tagged to each subtopic: questions from the last five years count double, those before 2011 count half. Linked PYQs and accuracy use UPSC CSE questions only.</p>
@@ -620,7 +635,7 @@ function NodeSheet({ id, st, pyqAnswers, plan, onClose, onShowInTree, actions })
 
         <footer className="pl-row pl-sheet__foot">
           <button type="button" className="pl-btn" onClick={onShowInTree}>Show in syllabus</button>
-          {r && Object.keys(r).length > 1 && <button type="button" className="pl-btn pl-btn--quiet" onClick={() => { if (window.confirm(`Clear all progress, notes and scores for “${node.label}”?`)) resetNode(id) }}>Clear this subtopic</button>}
+          {Object.keys(r).some((k) => k !== 'u' && (k !== 's' || r.s)) && <button type="button" className="pl-btn pl-btn--quiet" onClick={() => { if (window.confirm(`Clear all progress, notes and scores for “${node.label}”?`)) resetNode(id) }}>Clear this subtopic</button>}
         </footer>
       </article>
     </div>

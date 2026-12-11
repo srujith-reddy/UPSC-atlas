@@ -6,7 +6,9 @@ import { useSyncExternalStore } from 'react'
 //
 // node record: { s: stage 0–6, read: date, notes_at: date, rev: [dates], tested: date, conf: 1–5,
 //                notes: text, links: [{ t, u }], ca: [{ t, u, d }], scores: [{ c, t, d, label }] }
-// dates are 'YYYY-MM-DD' in the user's own time zone
+// dates are 'YYYY-MM-DD' in the user's own time zone. `u` on a record (and `su` for the settings) is when it last
+// changed, in ms: sync.js merges this browser's copy with the account's copy by it. `owner` is the account the
+// local copy was last synced with.
 
 const KEY = 'upscatlas.planner.v1'
 const EMPTY = { v: 1, exam: '', daily: { fresh: 2, revise: 5, pyq: 10 }, nodes: {}, tests: {}, day: null }
@@ -30,11 +32,17 @@ function load() {
 let state = typeof window === 'undefined' ? EMPTY : load()
 const listeners = new Set()
 
-function commit(next) {
+const changeListeners = new Set()
+// changed: { nodes: [ids], settings: true } for edits the user made here; left out for copies taken from the account
+function commit(next, changed) {
   state = next
   try { localStorage.setItem(KEY, JSON.stringify(state)) } catch { /* private mode: kept for this visit only */ }
   for (const fn of listeners) fn()
+  if (changed) for (const fn of changeListeners) fn(changed)
 }
+// sync.js listens here to save the user's edits to their account
+export const onPlannerChange = (fn) => { changeListeners.add(fn); return () => changeListeners.delete(fn) }
+export const applyRemote = (next) => commit(next)
 if (typeof window !== 'undefined') {
   // another tab changed the plan
   window.addEventListener('storage', (e) => { if (e.key === KEY) { state = load(); for (const fn of listeners) fn() } })
@@ -46,8 +54,8 @@ export const getPlanner = () => state
 
 function setNode(id, change) {
   const current = state.nodes[id] || { s: 0 }
-  const next = typeof change === 'function' ? change(current) : { ...current, ...change }
-  commit({ ...state, nodes: { ...state.nodes, [id]: next } })
+  const next = { ...(typeof change === 'function' ? change(current) : { ...current, ...change }), u: Date.now() }
+  commit({ ...state, nodes: { ...state.nodes, [id]: next } }, { nodes: [id] })
 }
 
 // one tap: move to the next stage, dating it. After "Tested", a tap logs another revision.
@@ -95,8 +103,9 @@ export function logRevision(id) {
   })
 }
 
-export const restoreNode = (id, record) => commit({ ...state, nodes: { ...state.nodes, [id]: record } })
-export const resetNode = (id) => { const nodes = { ...state.nodes }; delete nodes[id]; commit({ ...state, nodes }) }
+export const restoreNode = (id, record) => setNode(id, () => ({ ...record }))
+// a cleared subtopic keeps an empty, dated record, so the clearing reaches the account too
+export const resetNode = (id) => setNode(id, () => ({ s: 0 }))
 export const updateNode = (id, change) => setNode(id, change)
 
 export function addScore(id, correct, total, label) {
@@ -112,8 +121,8 @@ export function addCurrentAffair(id, item) {
   setNode(id, (n) => ({ ...n, ca: [...(n.ca || []), { t, u, d: item?.d || today() }] }))
 }
 
-export const setExam = (exam) => commit({ ...state, exam: /^\d{4}-\d{2}-\d{2}$/.test(exam) ? exam : '' })
-export const setDaily = (daily) => commit({ ...state, daily: { ...state.daily, ...daily } })
+export const setExam = (exam) => commit({ ...state, exam: /^\d{4}-\d{2}-\d{2}$/.test(exam) ? exam : '', su: Date.now() }, { settings: true })
+export const setDaily = (daily) => commit({ ...state, daily: { ...state.daily, ...daily }, su: Date.now() }, { settings: true })
 export const setDay = (day) => commit({ ...state, day })
 
 // Answers given in a timed PYQ test: question id → { a: letter chosen, d: date }. Called when a test ends.
@@ -126,12 +135,15 @@ export function recordTestAnswers(answers) {
     tests[qid] = { a: letter, d: date }
     changed = true
   }
-  if (changed) commit({ ...state, tests })
+  if (changed) commit({ ...state, tests }, { settings: true })
 }
 
 export function exportPlan() { return JSON.stringify(state, null, 1) }
 export function importPlan(text) {
   const raw = JSON.parse(text)
   if (!raw || raw.v !== 1 || typeof raw.nodes !== 'object') throw new Error('This is not a planner backup.')
-  commit({ ...EMPTY, ...raw, daily: { ...EMPTY.daily, ...raw.daily } })
+  const now = Date.now()
+  const nodes = Object.fromEntries(Object.entries(raw.nodes).map(([id, r]) => [id, { ...r, u: now }]))
+  commit({ ...EMPTY, ...raw, nodes, daily: { ...EMPTY.daily, ...raw.daily }, su: now, owner: state.owner },
+    { nodes: Object.keys(nodes), settings: true })
 }

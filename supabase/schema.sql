@@ -173,3 +173,45 @@ as $$
 $$;
 revoke all on function public.leaderboard(text), public.my_activity() from public, anon;
 grant execute on function public.leaderboard(text), public.my_activity() to authenticated;
+
+-- Prelims planner (/prelims/planner). planner_nodes is the user_progress store: one row per syllabus subtopic
+-- the user has touched (status, revision dates, confidence, notes, links, current affairs, test scores) as the
+-- app's record. planner_settings holds the exam date, daily targets and timed-test answers. The app keeps the same
+-- data in the browser and merges by updated time, so it works signed out and syncs once signed in.
+create table if not exists public.planner_nodes (
+  user_id uuid not null references auth.users (id) on delete cascade default auth.uid(),
+  node_id text not null check (node_id ~ '^[a-z0-9][a-z0-9/_-]{1,159}$'),
+  record jsonb not null check (jsonb_typeof(record) = 'object' and pg_column_size(record) <= 65536),
+  updated_at timestamptz not null default now(),
+  primary key (user_id, node_id)
+);
+create table if not exists public.planner_settings (
+  user_id uuid primary key references auth.users (id) on delete cascade default auth.uid(),
+  data jsonb not null check (jsonb_typeof(data) = 'object' and pg_column_size(data) <= 1048576),
+  updated_at timestamptz not null default now()
+);
+
+alter table public.planner_nodes enable row level security;
+alter table public.planner_settings enable row level security;
+grant select, insert, update, delete on public.planner_nodes, public.planner_settings to authenticated;
+revoke all on public.planner_nodes, public.planner_settings from anon;
+
+drop policy if exists "own planner nodes: read" on public.planner_nodes;
+drop policy if exists "own planner nodes: add" on public.planner_nodes;
+drop policy if exists "own planner nodes: change" on public.planner_nodes;
+drop policy if exists "own planner nodes: remove" on public.planner_nodes;
+create policy "own planner nodes: read" on public.planner_nodes for select to authenticated using ((select auth.uid()) = user_id);
+create policy "own planner nodes: add" on public.planner_nodes for insert to authenticated with check ((select auth.uid()) = user_id);
+create policy "own planner nodes: change" on public.planner_nodes for update to authenticated
+  using ((select auth.uid()) = user_id) with check ((select auth.uid()) = user_id);
+create policy "own planner nodes: remove" on public.planner_nodes for delete to authenticated using ((select auth.uid()) = user_id);
+
+drop policy if exists "own planner settings: read" on public.planner_settings;
+drop policy if exists "own planner settings: add" on public.planner_settings;
+drop policy if exists "own planner settings: change" on public.planner_settings;
+drop policy if exists "own planner settings: remove" on public.planner_settings;
+create policy "own planner settings: read" on public.planner_settings for select to authenticated using ((select auth.uid()) = user_id);
+create policy "own planner settings: add" on public.planner_settings for insert to authenticated with check ((select auth.uid()) = user_id);
+create policy "own planner settings: change" on public.planner_settings for update to authenticated
+  using ((select auth.uid()) = user_id) with check ((select auth.uid()) = user_id);
+create policy "own planner settings: remove" on public.planner_settings for delete to authenticated using ((select auth.uid()) = user_id);
