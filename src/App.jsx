@@ -60,13 +60,14 @@ export default function App() {
   useNotesSync(user?.id)
   const notes = pathname === '/notes' || pathname.startsWith('/notes/')
   const fullBleed = pathname.startsWith('/essentials/maps') || pathname.startsWith('/essentials/timeline') || pathname.startsWith('/essentials/environment') || pathname.startsWith('/essentials/modern-history') || pathname.startsWith('/prelims/active-recall/')
-  // Focus mode: the timelines can hide their own top bars to give the reading area more room (remembered per browser).
-  const focusable = FOCUS_PAGES.some((p) => pathname.startsWith(p))
-  const [focus, setFocus] = useState(() => { try { return localStorage.getItem('upscatlas.focus') === '1' } catch { return false } })
-  const toggleFocus = () => setFocus((on) => {
-    try { localStorage.setItem('upscatlas.focus', on ? '0' : '1') } catch { /* private mode */ }
-    return !on
-  })
+  // Focus mode: the timelines can hide their own top bars to give the reading area more room.
+  // Every section opens in normal mode; focus lasts only while you stay in the section where you turned it on.
+  const focusPage = FOCUS_PAGES.find((p) => pathname.startsWith(p))
+  const focusable = !!focusPage
+  const [focus, setFocus] = useState(false)
+  useEffect(() => { setFocus(false) }, [focusPage])
+  useEffect(() => { try { localStorage.removeItem('upscatlas.focus') } catch { /* private mode */ } }, [])
+  const toggleFocus = () => setFocus((on) => !on)
   useEffect(() => {
     const root = document.documentElement
     if (focusable && focus) root.dataset.focus = 'on'
