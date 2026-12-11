@@ -198,7 +198,11 @@ export function addIcons(map) {
 // picture-symbol layers (energy, minerals, crops, ports, culture...) sit on a dark disc with a coloured ring:
 // big enough to click, and the disc is centred exactly on the point at every zoom
 export const isBadge = (item) => !!(item.pts && item.icon && item.icon.startsWith('sign-'))
-const BADGE_R = ['interpolate', ['linear'], ['zoom'], 3, 8, 5, 10, 8, 13, 12, 15]
+// phones: markers are smaller at the country / world view so they do not pile on top of each other;
+// from zoom 8 they are the same size as on a computer
+const phone = () => typeof window !== 'undefined' && window.matchMedia('(max-width: 820px)').matches
+const zoomStops = (desk, mob) => ['interpolate', ['linear'], ['zoom'], ...(phone() ? mob : desk)]
+const badgeR = () => zoomStops([3, 8, 5, 10, 8, 13, 12, 15], [3, 6, 5, 8, 8, 12, 12, 15])
 
 // an invisible copy of each marker sits above every label, so names find space around icons instead of
 // covering them. Only badges and plain dots (dots that turn into shapes when zoomed in are left out)
@@ -326,10 +330,10 @@ export function addThematic(map, item, data, beforeId) {
     map.addSource(`${item.id}-pts`, { type: 'geojson', data: data.pts })
     if (isBadge(item)) {
       add({ id: `${item.id}-bg`, type: 'circle', source: `${item.id}-pts`,
-        paint: { 'circle-radius': BADGE_R, 'circle-color': P.badge, 'circle-opacity': 0.94,
+        paint: { 'circle-radius': badgeR(), 'circle-color': P.badge, 'circle-opacity': 0.94,
           'circle-stroke-color': cc, 'circle-stroke-width': ['interpolate', ['linear'], ['zoom'], 3, 1.2, 8, 1.8], 'circle-pitch-alignment': 'map' } })
       add({ id: `${item.id}-pt`, type: 'symbol', source: `${item.id}-pts`,
-        layout: { 'icon-image': item.icon, 'icon-size': ['interpolate', ['linear'], ['zoom'], 3, 0.68, 5, 0.85, 8, 1.1, 12, 1.25],
+        layout: { 'icon-image': item.icon, 'icon-size': zoomStops([3, 0.68, 5, 0.85, 8, 1.1, 12, 1.25], [3, 0.5, 5, 0.68, 8, 1.0, 12, 1.25]),
           'icon-anchor': 'center', 'icon-allow-overlap': true, 'icon-ignore-placement': true },
         paint: { 'icon-color': cc } })
     } else if (item.icon) {
@@ -358,7 +362,7 @@ export function addThematic(map, item, data, beforeId) {
   if (blocks(item)) {
     if (!map.hasImage('blocker')) map.addImage('blocker', { width: 32, height: 32, data: new Uint8Array(32 * 32 * 4) }, { pixelRatio: 2 })
     // sized a little inside the marker (badge diameter 2R, dot diameter 6-11 px); the image is 16 css px at size 1
-    const size = isBadge(item) ? ['interpolate', ['linear'], ['zoom'], 3, 0.6, 5, 0.8, 8, 1.1, 12, 1.3]
+    const size = isBadge(item) ? zoomStops([3, 0.6, 5, 0.8, 8, 1.1, 12, 1.3], [3, 0.45, 5, 0.62, 8, 1.0, 12, 1.3])
       : ['interpolate', ['linear'], ['zoom'], 1, 0.375, 8, 0.69]
     add({ id: `${item.id}-block`, type: 'symbol', source: `${item.id}-pts`,
       layout: { 'icon-image': 'blocker', 'icon-size': size, 'icon-allow-overlap': true, 'icon-padding': 0 },
