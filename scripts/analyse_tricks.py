@@ -152,10 +152,13 @@ def custom(tid, title, claim, hits, predicts, base_pool=None, note='', extra=Non
     for s in hits:
         perq[s['q']][s['i']] = predicts
     elim, practice = collections.Counter(), []
-    for qid, pred in perq.items():
+    elim_q = collections.defaultdict(list)
+    for qid, pred in sorted(perq.items(), key=lambda x: (-byid[x[0]]['year'], byid[x[0]]['num'])):
         e = eliminate(qid, pred)
         if e:
             elim[e] += 1
+            if len(elim_q[e]) < 4:
+                elim_q[e].append({'q': qid, 'year': byid[qid]['year']})
             if e in ('decisive', 'narrowed'):
                 practice.append((0 if e == 'decisive' else 1, -byid[qid]['year'], qid))
     practice.sort()
@@ -166,7 +169,7 @@ def custom(tid, title, claim, hits, predicts, base_pool=None, note='', extra=Non
            'n': len(hits), 'held': len(held), 'failed': len(hits) - len(held), 'rate': pct(len(held), len(hits)),
            'base': pct(base, 1), 'verdict': verdict(rate, base, len(hits)),
            'by_subject': sorted([[k, v[0], pct(v[1], v[0])] for k, v in by_subject.items() if v[0] >= 4], key=lambda x: -x[1]),
-           'elim': {'questions': len(perq), 'decisive': elim['decisive'], 'narrowed': elim['narrowed'], 'misled': elim['misled']},
+           'elim': {'questions': len(perq), 'decisive': elim['decisive'], 'narrowed': elim['narrowed'], 'misled': elim['misled'], 'qs': dict(elim_q)},
            'examples_held': [ex_item(s) for s in pick(held, 5)],
            'examples_failed': [ex_item(s) for s in pick([s for s in hits if s['true'] != predicts], 5)],
            'practice': practice}
@@ -845,6 +848,162 @@ for t in sorted(tricks, key=lambda t: order[t['verdict']]):
         if k == 2:
             break
 final.sort(key=lambda x: (byid[x['q']]['year'], byid[x['q']]['num']))
+# plain names and step-by-step use, written for a first-time reader
+PLAIN = {
+ 'extremes': ('“Only”, “all”, “never” → usually false',
+   ['Read each statement and circle words like only, all, always, never, every, none, solely, completely.',
+    'Mark that statement as probably false.',
+    'Cross out every option that says this statement is correct.']),
+ 'soft-tone': ('Mild words like “may”, “can”, “generally” → usually true',
+   ['Look for softening words: may, can, could, generally, usually, often, some, help to.',
+    'Mark that statement as probably true.',
+    'Prefer the options that include this statement.']),
+ 'many-facts': ('Statement packed with many facts → slightly risky',
+   ['Count the separate facts in one statement (names, dates, numbers, places).',
+    'If there are three or more, treat it as a bit suspicious.',
+    'Don’t cut on this alone; use it only to break a tie.']),
+ 'geo-directions': ('Geography directions (north/south, east/west) → swapped?',
+   ['Spot a direction or a pair of opposite concepts in a geography statement.',
+    'Ask yourself whether the opposite would also sound right.',
+    'This trick did no better than not using it, so trust your knowledge instead.']),
+ 'ministries': ('Which ministry runs a scheme → often swapped',
+   ['Find a statement that says a scheme or body is run by a named ministry or organisation.',
+    'Ask: does this sound like the right ministry, or a look-alike one?',
+    'If you aren’t sure, mark it as probably false and cut options that call it correct.']),
+ 'exact-data': ('Exact numbers → not a clue',
+   ['Exact figures (like 33.5% or 1,200 km) are true about as often as any statement.',
+    'Don’t mark a statement false just because it has a precise number.']),
+ 'range-data': ('“About”, “up to” numbers → not safe (trap)',
+   ['Don’t assume a statement is true because it says about, nearly, up to or around.',
+    'These were true less often than statements in general, so judge them on facts.']),
+ 'contradictory': ('Two statements that contradict each other → both can’t be true',
+   ['Check if two statements say opposite things.',
+    'If so, cut the options that say both are correct.']),
+ 'pair-count': ('Match-the-pairs: about two pairs are usually right',
+   ['In “how many pairs are correctly matched” questions, count the pairs you are sure of.',
+    'If you are stuck, lean towards “only two”, which was the answer most often.']),
+ 'endemic': ('“Found only in” / “native to” → usually false',
+   ['Look for endemic to, native to, found only in, exclusively in.',
+    'Mark that statement as probably false.',
+    'Cut the options that call it correct.']),
+ 'best-describes': ('Definitions: the broader option',
+   ['In “which best describes” questions, compare how wide each option is.',
+    'There were too few cases to prove this; use it only as a last resort.']),
+ 'counter-question': ('“Does not contain X” → check the opposite',
+   ['Flip the statement around and ask whether the opposite is true.',
+    'Too few cases to be sure; use it as a hint only.']),
+ 'odd-one-history': ('History: the lesser-known option → trap',
+   ['Don’t pick an option just because it is the odd or obscure one.',
+    'It was the answer less often than a random pick.']),
+ 'trend-words': ('“Steadily” / “consistently” rising or falling → false',
+   ['Look for steadily, consistently, continuously or drastically next to a rise or fall.',
+    'Real data goes up and down, so mark the statement false.',
+    'Cut the options that call it correct.']),
+ 'polity-offices': ('PM / President / Governor swapped → not a clue',
+   ['Statements about who holds a power were true about as often as any statement.',
+    'Rely on what the Constitution says, not on this trick.']),
+ 'constitution-defines': ('“The Constitution defines X” → often false',
+   ['Look for a statement saying the Constitution defines or mentions a term.',
+    'Many terms are not defined in it, so mark it as probably false.',
+    'Cut the options that call it correct, unless you know the article.']),
+ 'polity-negative': ('Polity “cannot / does not” → not a clue',
+   ['Negative polity statements were true about as often as any statement.',
+    'Judge them on the facts.']),
+ 'polity-organic': ('Polity: sounds like the bare act → trap',
+   ['Don’t assume a polity statement is true because it sounds official.',
+    'These were true less often than statements in general.']),
+ 'tech-can': ('New technology “can do X” → not a clue',
+   ['“Can” in a tech statement does not make it true.',
+    'If it also says all or every, the “only/all” trick wins: mark it false.']),
+ 'binding': ('International deals “binding / mandatory” → often false',
+   ['Look for legally binding, mandatory or obligatory about an international agreement.',
+    'Too few cases to be sure; use it as a hint.']),
+ 'soft-ir': ('Global bodies “encourage / promote” → not a clue',
+   ['Soft verbs about international bodies were true about as often as any statement.',
+    'If “all” or “only” appears too, mark it false instead.']),
+ 'favourites': ('UPSC favourite topics',
+   ['Too few cases to test; don’t rely on it.']),
+ 'motto-theme': ('Mottos and themes → often false',
+   ['Look for a statement giving a motto or year’s theme.',
+    'Too few cases to be sure; use it as a hint.']),
+ 'word-association': ('Matching words in question and option → not a clue',
+   ['An option sharing words with the question is not more likely to be right.']),
+ 'percentages': ('Percentages → usually false',
+   ['Look for a statement with a percentage (like 30% or 50 per cent).',
+    'Mark it as probably false.',
+    'Cut the options that call it correct, unless you know the figure.']),
+ 'membership': ('“X is a member of Y” → often false',
+   ['Look for claims that a country is a member of a group.',
+    'Too few cases to be sure; use it as a hint.']),
+ 'superlatives': ('“First”, “largest”, “highest” → not a clue',
+   ['Superlatives were true about as often as any statement.',
+    'Judge them on facts.']),
+ 'examples': ('Statements with “such as” → often true',
+   ['Look for such as, including, for example.',
+    'Too few cases to be sure; lean true only when stuck.']),
+ 'origin': ('“Originated in” → often false',
+   ['Too few cases to be sure; use it as a hint.']),
+ 'connectors': ('Two facts joined by “while” / “but” → often false',
+   ['Look for one statement made of two facts joined by while, but, whereas or recently.',
+    'Check each half separately: often one half is wrong.',
+    'If either half looks off, mark the statement false.']),
+ 'contemporaries': ('“Were contemporaries” → often false',
+   ['Too few cases to be sure; use it as a hint.']),
+ 'imf-world-bank': ('IMF vs World Bank roles swapped',
+   ['Too few cases to be sure; use it as a hint.']),
+ 'un-credit': ('Initiative credited to the UN → check',
+   ['Too few cases to be sure; use it as a hint.']),
+ 'rbi-sebi': ('RBI vs SEBI roles swapped',
+   ['Too few cases to be sure; use it as a hint.']),
+ 'mirror-options': ('Two look-alike options → not a clue',
+   ['Two options that look almost the same are not more likely to hold the answer.']),
+ 'eu': ('European Union as the answer',
+   ['Too few cases to be sure; don’t rely on it.']),
+ 'tech-all': ('New technology: “all of the above” leans right',
+   ['In science and tech questions with an “all of them” option, check each statement.',
+    'If you believe most of them, lean towards “all”.']),
+ 'option-count-3': ('Statement in 3 of the 4 options → probably true',
+   ['Look at the four options and count how many include statement 1, then 2, then 3.',
+    'A statement that appears in three of the four options is probably true.',
+    'Cut the one option that leaves it out, unless you know it is false.']),
+ 'option-count-1': ('Statement in only 1 option → probably false',
+   ['Count how many options include each statement.',
+    'A statement that appears in only one option is probably false.',
+    'Cut that option, unless you know the statement is true.']),
+ 'long-statements': ('Long statements → not a clue',
+   ['Length alone doesn’t make a statement false.']),
+ 'pairs-coin': ('Matched pairs → judge each one',
+   ['In match-the-pairs, each pair is close to a coin flip.',
+    'Judge each pair on facts; use the “about two are right” tip only when stuck.']),
+ 'shortest-option': ('Shortest option → tiny edge',
+   ['In single-answer questions, the shortest option wins slightly more often.',
+    'Use it only to choose between two options you can’t separate.']),
+ 'odd-option': ('Option worded unlike the rest → trap',
+   ['Don’t pick the option whose wording stands out from the other three.',
+    'It was the answer less often than a random pick.']),
+ 'term-a': ('“What does this term mean?” → (a) leans right',
+   ['Use it on questions like “‘Aerial metagenomics’ best refers to…” where all four options are full sentences.',
+    'First cut the options you know are wrong.',
+    'If you are stuck and (a) is still in, pick (a).']),
+}
+RENAME = {}
+for t in tricks:
+    if t['id'] in PLAIN:
+        RENAME[t['title']] = PLAIN[t['id']][0]
+        t['title'], t['how'] = PLAIN[t['id']]
+missing = [t['id'] for t in tricks if 'how' not in t]
+assert not missing, missing
+nm = lambda x: RENAME.get(x, x)
+for f in combine['fights']:
+    f['true_trick'], f['false_trick'] = nm(f['true_trick']), nm(f['false_trick'])
+combine['tricks'] = [nm(x) for x in combine['tricks']]
+for fl in combine.get('example', {}).get('flags', []):
+    fl['by'] = [nm(x) for x in fl['by']]
+for t in tricks:
+    for e in t.get('examples_failed', []):
+        if 'caught_by' in e:
+            e['caught_by'] = [nm(x) for x in e['caught_by']]
+
 out = {'meta': meta, 'tricks': tricks, 'new': new, 'final': final, 'combine': combine}
 json.dump(out, open('public/data/pyq/tricks.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 for t in tricks:

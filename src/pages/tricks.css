@@ -348,3 +348,13 @@
   .tkl__hundred { grid-template-columns: 1fr; }
   .tkl__vs { grid-template-columns: 1fr; }
 }
+
+/* step-by-step use on each card */
+.tkl__how { margin: 10px 0 12px; padding: 10px 12px; border-radius: 10px; background: color-mix(in srgb, var(--tk-good) 7%, transparent);
+  border: 1px solid color-mix(in srgb, var(--tk-good) 25%, transparent); }
+.tkl__how.is-skip { background: var(--bg-2); border-color: var(--line); }
+.tkl__how h4 { margin: 0 0 6px; font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--tk-good); }
+.tkl__how.is-skip h4 { color: var(--text-3); }
+.tkl__how ol { margin: 0; padding-left: 20px; display: grid; gap: 4px; font-size: 13.5px; line-height: 1.5; color: var(--text); }
+.tk__elim-qs { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 2px; width: 100%; }
+.tk__elim li { flex-wrap: wrap; }

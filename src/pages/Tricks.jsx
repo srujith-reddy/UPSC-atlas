@@ -80,7 +80,9 @@ export default function Tricks() {
           </div>
           <div>
             <p>
-              Take 100 statements from UPSC papers. About <b className="is-t">{Math.round(meta.base_true)} are true</b> and <b className="is-f">{guessWrong} are false</b>.
+              We checked all {meta.statements.toLocaleString('en-IN')} statements in UPSC Prelims papers from 2011 to 2026 against the answer keys, and found
+              that <b className="is-t">{Math.round(meta.base_true)}% are true</b> and <b className="is-f">{guessWrong}% are false</b>. Picture it as 100 statements:
+              about {Math.round(meta.base_true)} true, {guessWrong} false.
             </p>
             <p>
               Now say you knew nothing and simply called <i>every</i> statement false. You’d be right on the {guessWrong} false ones: <b>{guessWrong}%</b>.
@@ -275,6 +277,12 @@ function TrickCard({ t, onPractise }) {
       )}
       {t.n > 0 && <Bar held={t.held} failed={t.failed} base={t.base} />}
       <p className="tkl__verdict">{t.verdict_note || d.text}</p>
+      {t.how?.length > 0 && (
+        <div className={`tkl__how${d.group === 'skip' ? ' is-skip' : ''}`}>
+          <h4>{d.group === 'skip' ? 'What to do instead' : 'How to use it'}</h4>
+          <ol>{t.how.map((x, k) => <li key={k}>{x}</li>)}</ol>
+        </div>
+      )}
       <Example t={t} />
 
       <details className="tkl__proof">
@@ -289,9 +297,9 @@ function TrickCard({ t, onPractise }) {
             <div className="tk__elim">
               <h4>Using only this trick, in {t.elim.questions} {qn(t.elim.questions)}</h4>
               <ul>
-                <li className="is-good"><b>{t.elim.decisive}</b> {times(t.elim.decisive)} it led straight to the answer</li>
-                <li className="is-ok"><b>{t.elim.narrowed}</b> {times(t.elim.narrowed)} it cut some wrong options</li>
-                <li className="is-bad"><b>{t.elim.misled}</b> {times(t.elim.misled)} it threw out the right answer</li>
+                <li className="is-good"><b>{t.elim.decisive}</b> {times(t.elim.decisive)} it led straight to the answer<ElimQs list={t.elim.qs?.decisive} /></li>
+                <li className="is-ok"><b>{t.elim.narrowed}</b> {times(t.elim.narrowed)} it cut some wrong options<ElimQs list={t.elim.qs?.narrowed} /></li>
+                <li className="is-bad"><b>{t.elim.misled}</b> {times(t.elim.misled)} it threw out the right answer<ElimQs list={t.elim.qs?.misled} /></li>
               </ul>
             </div>
           )}
@@ -358,6 +366,12 @@ function Examples({ title, items }) {
       </ul>
     </div>
   )
+}
+
+// up to four of the questions behind a number, so people can open and see them
+function ElimQs({ list }) {
+  if (!list?.length) return null
+  return <span className="tk__elim-qs">{list.map((x) => <QLink key={x.q} id={x.q} year={x.year} />)}</span>
 }
 
 function QLink({ id, year }) {
