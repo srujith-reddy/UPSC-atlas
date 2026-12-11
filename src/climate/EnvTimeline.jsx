@@ -42,9 +42,26 @@ const ERA_ROW = 70
 const FOLDED = 40 // width of a hidden track's column
 // box sizes, switched from the top bar. Tracks never get narrower than minLane; past that the chart scrolls sideways.
 const SIZES = {
-  compact: { row: 62, top: 9, h: 44, minLane: 80, gap: 22 },
-  large: { row: 88, top: 8, h: 72, minLane: 150, gap: 18 },
+  // compact boxes carry their year above the box, which leaves the whole box for up to four lines of title
+  compact: { row: 62, top: 19, h: 44, bottom: 9, minLane: 80, gap: 22, yearOut: true, fit: true },
+  large: { row: 88, top: 8, h: 72, bottom: 8, minLane: 150, gap: 18 },
 }
+// How tall a compact box must be to show its whole title at this width (same font as .env-node: 500 11px/1.2).
+let measureCtx = null
+function titleHeight(title, width) {
+  if (typeof document === 'undefined') return 0
+  if (!measureCtx) measureCtx = document.createElement('canvas').getContext('2d')
+  const fam = getComputedStyle(document.documentElement).getPropertyValue('--sans').trim() || 'sans-serif'
+  measureCtx.font = `500 11px ${fam}`
+  const room = width - 20 // padding 8 + 8, borders 3 + 1
+  let lines = 1; let line = ''
+  for (const w of title.split(/\s+/)) {
+    const next = line ? `${line} ${w}` : w
+    if (line && measureCtx.measureText(next).width > room) { lines++; line = w } else line = next
+  }
+  return Math.ceil(lines * 13.2 + 10)
+}
+
 // a remembered choice from the top bar (box size, arrows on/off)
 function useStored(key, initial, allowed) {
   const [v, setV] = useState(() => {
@@ -116,7 +133,7 @@ function Flow({ sel, via, select, close, size, arrows }) {
   const [minimised, setMinimised] = useState(false)
   const jumped = useRef(false) // the first jump to a linked event is instant, later ones glide
   const TL_W = useTimelineWidth()
-  const S = SIZES[size], ROW = S.row, NODE_TOP = S.top, NODE_H = S.h, MIN_LANE = S.minLane
+  const S = SIZES[size], ROW = S.row, NODE_TOP = S.top, MIN_LANE = S.minLane
   const scroller = useRef(null)
   const chipsRef = useRef(null)
   // the track buttons slide with the chart when it scrolls sideways
@@ -144,18 +161,6 @@ function Flow({ sel, via, select, close, size, arrows }) {
     return true
   }), [hidden, chainSet, q, sel])
 
-  // rows: an era band before the first event of each era, then one row per event
-  const { rows, pos, height } = useMemo(() => {
-    const rows = [], pos = new Map()
-    let y = 0, era = -1
-    for (const e of visible) {
-      const ei = eraOf(e.year)
-      if (ei !== era) { rows.push({ era: ERAS[ei], y }); y += ERA_ROW; era = ei }
-      rows.push({ ev: e, y }); pos.set(e.id, y); y += ROW
-    }
-    return { rows, pos, height: y + 40 }
-  }, [visible, ROW])
-
   // a hidden track keeps a narrow column, so the track buttons always line up with the columns below
   const laneIdx = new Map(lanes.map((l, i) => [l.id, i]))
   const laneW = lanes.length ? Math.max(0, (flowW - hidden.size * FOLDED) / lanes.length) : 0
@@ -165,6 +170,24 @@ function Flow({ sel, via, select, close, size, arrows }) {
   const cols = LANES.map((l) => (hidden.has(l.id) ? `${FOLDED}px` : `minmax(${MIN_LANE}px, 1fr)`)).join(' ')
   const gridMin = TL_W + lanes.length * MIN_LANE + hidden.size * FOLDED
   const nodeW = Math.max(40, laneW - S.gap)
+
+  // rows: an era band before the first event of each era, then one row per event. Compact boxes grow taller
+  // (never wider) until the whole title fits, so each row is as tall as its box needs.
+  const [fontsReady, setFontsReady] = useState(false)
+  useEffect(() => { document.fonts?.ready.then(() => setFontsReady(true)) }, [])
+  const { rows, pos, height, hOf } = useMemo(() => {
+    const rows = [], pos = new Map(), hs = new Map()
+    let y = 0, era = -1
+    for (const e of visible) {
+      const ei = eraOf(e.year)
+      if (ei !== era) { rows.push({ era: ERAS[ei], y }); y += ERA_ROW; era = ei }
+      const h = S.fit ? Math.max(S.h, titleHeight(e.title, nodeW)) : S.h
+      const rh = Math.max(ROW, S.top + h + S.bottom)
+      hs.set(e.id, h)
+      rows.push({ ev: e, y, h: rh }); pos.set(e.id, y); y += rh
+    }
+    return { rows, pos, height: y + 40, hOf: (id) => hs.get(id) ?? S.h }
+  }, [visible, ROW, S, nodeW, fontsReady]) // eslint-disable-line react-hooks/exhaustive-deps
 
   const related = useMemo(() => {
     if (!sel) return null
@@ -184,7 +207,7 @@ function Flow({ sel, via, select, close, size, arrows }) {
       for (const [p, why] of e.from) {
         if (!pos.has(p) || !laneIdx.has(e.lane) || !laneIdx.has(BYID.get(p).lane)) continue
         const pe = BYID.get(p)
-        const y1 = pos.get(p) + NODE_TOP + NODE_H, y2 = pos.get(e.id) + NODE_TOP
+        const y1 = pos.get(p) + NODE_TOP + hOf(p), y2 = pos.get(e.id) + NODE_TOP
         const x1 = cx(pe.lane), x2 = cx(e.lane)
         let d
         if (pe.lane === e.lane) {
@@ -192,7 +215,7 @@ function Flow({ sel, via, select, close, size, arrows }) {
           else {
             // run down the gutter beside the lane so the line doesn't cross the boxes in between
             const gx = x1 + nodeW / 2 + 4 + (k++ % 3) * 3
-            const a = pos.get(p) + NODE_TOP + NODE_H / 2, b = pos.get(e.id) + NODE_TOP + NODE_H / 2
+            const a = pos.get(p) + NODE_TOP + hOf(p) / 2, b = pos.get(e.id) + NODE_TOP + hOf(e.id) / 2
             d = `M${x1 + nodeW / 2},${a} Q${gx},${a} ${gx},${a + 8} V${b - 8} Q${gx},${b} ${x2 + nodeW / 2},${b}`
           }
         } else {
@@ -203,7 +226,7 @@ function Flow({ sel, via, select, close, size, arrows }) {
       }
     }
     return out
-  }, [visible, pos, laneW, lanes.length, NODE_TOP, NODE_H, nodeW])
+  }, [visible, pos, hOf, laneW, lanes.length, NODE_TOP, nodeW])
 
   // keep the selected event in view
   useEffect(() => {
@@ -292,7 +315,7 @@ function Flow({ sel, via, select, close, size, arrows }) {
               const showYear = e.year !== lastYear
               lastYear = e.year
               return (
-                <li key={e.id} style={{ top: r.y, height: ROW, '--c': lane.color }}
+                <li key={e.id} style={{ top: r.y, height: r.h, '--c': lane.color }}
                   className={`env-tl__row ${sel === e.id ? 'is-sel' : ''} ${related && !related.has(e.id) ? 'is-dim' : ''}`}>
                   <span className="env-tl__year">{showYear ? e.year : ''}</span>
                   <button className="env-tl__item" onClick={() => select(e.id)}>
@@ -325,11 +348,15 @@ function Flow({ sel, via, select, close, size, arrows }) {
                 )
               })}
             </svg>}
+            {S.yearOut && visible.map((e) => laneIdx.has(e.lane) && laneW > 0 && (
+              <span key={`y${e.id}`} className={`env-node__yr ${related && !related.has(e.id) ? 'is-dim' : ''}`} aria-hidden
+                style={{ top: pos.get(e.id) + NODE_TOP - 15, left: cx(e.lane) - nodeW / 2 + 3, '--c': LANE.get(e.lane).color }}>{e.year}</span>
+            ))}
             {visible.map((e) => laneIdx.has(e.lane) && laneW > 0 && (
               <button key={e.id} className={`env-node ${sel === e.id ? 'is-sel' : ''} ${related && !related.has(e.id) ? 'is-dim' : ''} ${related?.has(e.id) && sel !== e.id ? 'is-rel' : ''}`}
-                style={{ top: pos.get(e.id) + NODE_TOP, height: NODE_H, left: cx(e.lane) - nodeW / 2, width: nodeW, '--c': LANE.get(e.lane).color }}
+                style={{ top: pos.get(e.id) + NODE_TOP, height: hOf(e.id), left: cx(e.lane) - nodeW / 2, width: nodeW, '--c': LANE.get(e.lane).color }}
                 onClick={() => select(e.id)} title={`${e.year} · ${e.title}`}>
-                <span>{e.year}</span><em>{e.title}</em>
+                {!S.yearOut && <span>{e.year}</span>}<em>{e.title}</em>
               </button>
             ))}
           </div>

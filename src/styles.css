@@ -56,7 +56,7 @@
 @media (max-width: 640px) { .focus-switch { width: 36px; padding: 0; justify-content: center; } .focus-switch__t { display: none; } }
 @media (max-width: 440px) { .focus-switch { width: 32px; height: 32px; } }
 @media (max-width: 370px) { .focus-switch, .theme-switch { width: 29px; height: 29px; border-radius: 8px; } }
-html[data-focus="on"] :is(.tp-bar, .tl__bar, .mh-bar, .mh-tools, .env-bar, .env-tools) { display: none !important; }
+html[data-focus="on"] :is(.tp-bar, .tl__bar, .mh-bar, .mh-tools, .mh-chips, .env-bar, .env-tools) { display: none !important; }
 /* colours that change with the theme (generated from the dark originals) */
 :root {
   --k1: rgba(7, 9, 13, 0.82);
@@ -3326,6 +3326,11 @@ button.px-qreport__row:hover { border-color: var(--line-2); background: var(--su
 .env-size--large .env-node em { -webkit-line-clamp: 3; }
 .env-size--large .env-node span { font: 700 11.5px var(--numerals); margin-bottom: 1px; }
 .env-size--large .env-heads__flow span { font-size: 12.5px; }
+/* compact boxes: the year sits just above the box, the title gets up to four lines */
+.env-node__yr { position: absolute; z-index: 2; font: 700 10.5px/1 var(--numerals); color: var(--c); pointer-events: none; transition: opacity 0.15s; }
+.env-node__yr.is-dim { opacity: 0.25; }
+.env-size--compact .env-node { justify-content: center; }
+.env-size--compact .env-node em { -webkit-line-clamp: unset; display: block; }
 /* the conventions page uses the bottom of a phone screen for its description sheet */
 @media (max-width: 900px) { .support.support--env { display: none; } }
 /* toolbar lined up with the chart: search over the timeline column, one track button over each column */
