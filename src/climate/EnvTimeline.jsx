@@ -38,7 +38,13 @@ function chainOf(id) {
   return set
 }
 
-const ROW = 62, ERA_ROW = 70, NODE_TOP = 9, NODE_H = 44
+const ERA_ROW = 70
+// node sizes: "compact" is the original layout; "large" gives each track at least 150px and scrolls sideways when needed
+const SIZES = {
+  large: { row: 88, top: 8, h: 72, minLane: 150, gap: 18 },
+  compact: { row: 62, top: 9, h: 44, minLane: 0, gap: 22 },
+}
+const TL_W = 300
 
 export default function EnvTimeline() {
   const [params, setParams] = useSearchParams()
@@ -75,6 +81,11 @@ function Flow({ sel, via, select, close }) {
   const [hidden, setHidden] = useState(() => new Set())
   const [query, setQuery] = useState('')
   const [chain, setChain] = useState(false)
+  const [size, setSize] = useState(() => (localStorage.getItem('env-node-size') === 'compact' ? 'compact' : 'large'))
+  const [minimised, setMinimised] = useState(false)
+  const jumped = useRef(false) // the first jump to a linked event is instant, later ones glide
+  useEffect(() => { localStorage.setItem('env-node-size', size) }, [size])
+  const S = SIZES[size], ROW = S.row, NODE_TOP = S.top, NODE_H = S.h
   const scroller = useRef(null)
   const flowRef = useRef(null)
   const [flowW, setFlowW] = useState(0)
@@ -109,12 +120,12 @@ function Flow({ sel, via, select, close }) {
       rows.push({ ev: e, y }); pos.set(e.id, y); y += ROW
     }
     return { rows, pos, height: y + 40 }
-  }, [visible])
+  }, [visible, ROW])
 
   const laneIdx = new Map(lanes.map((l, i) => [l.id, i]))
   const laneW = lanes.length ? flowW / lanes.length : 0
   const cx = (lane) => ((laneIdx.get(lane) ?? 0) + 0.5) * laneW
-  const nodeW = Math.max(40, laneW - 22)
+  const nodeW = Math.max(40, laneW - S.gap)
 
   const related = useMemo(() => {
     if (!sel) return null
@@ -153,14 +164,22 @@ function Flow({ sel, via, select, close }) {
       }
     }
     return out
-  }, [visible, pos, laneW, lanes.length])
+  }, [visible, pos, laneW, lanes.length, NODE_TOP, NODE_H, nodeW])
 
   // keep the selected event in view
   useEffect(() => {
     if (!sel || !scroller.current || !pos.has(sel)) return
     const el = scroller.current, y = pos.get(sel) + 46
-    if (y < el.scrollTop + 40 || y + ROW > el.scrollTop + el.clientHeight - 20) el.scrollTo({ top: Math.max(0, y - el.clientHeight / 3), behavior: 'smooth' })
-  }, [sel, pos])
+    const to = {}
+    if (y < el.scrollTop + 40 || y + ROW > el.scrollTop + el.clientHeight - 20) to.top = Math.max(0, y - el.clientHeight / 3)
+    const lane = BYID.get(sel).lane
+    if (laneW && laneIdx.has(lane)) {
+      const x = TL_W + cx(lane), half = nodeW / 2 + 10
+      if (x - half < el.scrollLeft + TL_W || x + half > el.scrollLeft + el.clientWidth) to.left = Math.max(0, x - TL_W - (el.clientWidth - TL_W) / 2)
+    }
+    if (Object.keys(to).length) el.scrollTo({ ...to, behavior: jumped.current ? 'smooth' : 'auto' })
+    if (laneW) jumped.current = true
+  }, [sel, pos, laneW, minimised])
 
   // arrow keys walk through the events, Escape closes
   useEffect(() => {
@@ -198,6 +217,9 @@ function Flow({ sel, via, select, close }) {
           ))}
           {hidden.size > 0 && <button className="env-chip env-chip--all" onClick={() => setHidden(new Set())}>Show all</button>}
         </div>
+        <div className="env-size" role="group" aria-label="Box size">
+          {['large', 'compact'].map((k) => <button key={k} className={size === k ? 'is-on' : ''} onClick={() => setSize(k)}>{k === 'large' ? 'Large boxes' : 'Compact'}</button>)}
+        </div>
         {sel && (
           <label className="env-chain">
             <input type="checkbox" checked={chain} onChange={(e) => setChain(e.target.checked)} />
@@ -206,14 +228,15 @@ function Flow({ sel, via, select, close }) {
         )}
       </div>
 
-      <div className="env-scroll" ref={scroller}>
-        <div className="env-heads">
+      <div className={`env-main ${sel ? (minimised ? 'is-min' : 'is-open') : ''}`}>
+      <div className={`env-scroll env-size--${size}`} ref={scroller}>
+        <div className="env-heads" style={{ gridTemplateColumns: `${TL_W}px minmax(${lanes.length * S.minLane}px, 1fr)`, minWidth: TL_W + lanes.length * S.minLane }}>
           <div className="env-heads__tl">Timeline</div>
           <div className="env-heads__flow" style={{ gridTemplateColumns: `repeat(${lanes.length}, 1fr)` }}>
             {lanes.map((l) => <span key={l.id} style={{ '--c': l.color }} title={l.label}><i />{l.short}</span>)}
           </div>
         </div>
-        <div className="env-grid" style={{ height }}>
+        <div className="env-grid" style={{ height, gridTemplateColumns: `${TL_W}px minmax(${lanes.length * S.minLane}px, 1fr)`, minWidth: TL_W + lanes.length * S.minLane }}>
           <ol className="env-tl">
             {rows.map((r) => {
               if (r.era) return (
@@ -262,7 +285,7 @@ function Flow({ sel, via, select, close }) {
               <button key={e.id} className={`env-node ${sel === e.id ? 'is-sel' : ''} ${related && !related.has(e.id) ? 'is-dim' : ''} ${related?.has(e.id) && sel !== e.id ? 'is-rel' : ''}`}
                 style={{ top: pos.get(e.id) + NODE_TOP, height: NODE_H, left: cx(e.lane) - nodeW / 2, width: nodeW, '--c': LANE.get(e.lane).color }}
                 onClick={() => select(e.id)} title={`${e.year} · ${e.title}`}>
-                <span>{e.year}</span>{e.title}
+                <span>{e.year}</span><em>{e.title}</em>
               </button>
             ))}
           </div>
@@ -270,12 +293,13 @@ function Flow({ sel, via, select, close }) {
         {!visible.length && <p className="env-empty">No events match. Clear the search or show more tracks.</p>}
       </div>
 
-      {sel && <Detail id={sel} via={via} select={select} close={close} chain={chain} setChain={setChain} order={visible} />}
+      {sel && <Detail id={sel} via={via} select={select} close={close} chain={chain} setChain={setChain} order={visible} minimised={minimised} setMinimised={setMinimised} />}
+      </div>
     </div>
   )
 }
 
-function Detail({ id, via, select, close, chain, setChain, order }) {
+function Detail({ id, via, select, close, chain, setChain, order, minimised, setMinimised }) {
   const e = BYID.get(id), lane = LANE.get(e.lane)
   const kids = CHILDREN.get(id)
   const ref = useRef(null)
@@ -283,11 +307,21 @@ function Detail({ id, via, select, close, chain, setChain, order }) {
   const i = order.findIndex((x) => x.id === id)
   const prev = order[i - 1], next = order[i + 1]
   const conv = CONVENTIONS.find((c) => c.event === id)
+  if (minimised) return (
+    <aside className="env-detail env-detail--min" style={{ '--c': lane.color }}>
+      <button className="env-detail__expand" onClick={() => setMinimised(false)} title="Show the description">
+        <span aria-hidden>‹</span><b>{e.year} · {e.title}</b>
+      </button>
+    </aside>
+  )
   return (
     <aside className="env-detail" ref={ref} style={{ '--c': lane.color }} aria-label={e.title}>
       <div className="env-detail__top">
         <span className="env-detail__lane"><i />{lane.label}</span>
-        <button className="env-detail__x" onClick={close} aria-label="Close">×</button>
+        <span className="env-detail__btns">
+          <button className="env-detail__x" onClick={() => setMinimised(true)} aria-label="Minimise" title="Minimise (keeps the chart full width)">–</button>
+          <button className="env-detail__x" onClick={close} aria-label="Close" title="Close (Esc)">×</button>
+        </span>
       </div>
       <p className="env-detail__meta">{e.kind} · {e.date} · {e.place}</p>
       <h2>{e.title}</h2>
