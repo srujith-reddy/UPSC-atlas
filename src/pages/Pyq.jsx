@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import Spinner from '../Spinner.jsx'
+import Icon from '../icons.jsx'
 import { Link, useLocation, useNavigate, useSearchParams } from 'react-router-dom'
 import { useHistoryView } from '../useRouteScroll.js'
 import PyqAnalysis from './PyqAnalysis.jsx'
@@ -412,6 +413,16 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
       )}
 
       {showBrowse && (<>
+        {paper === 'gs' && (
+          <Link to="/prelims/tricks" className="pyq-tricks">
+            <span className="pyq-tricks__tag">New</span>
+            <span className="pyq-tricks__body">
+              <strong>Elimination tricks, tested on these PYQs</strong>
+              <span>43 tricks people use to guess, checked against every GS answer key since 2011: which ones actually work, which option is right most often, and PYQs to practise them on.</span>
+            </span>
+            <Icon name="arrow" size={18} className="pyq-tricks__go" />
+          </Link>
+        )}
         <section className="pyqx" aria-labelledby="pyq-filter-title">
           <div className="pyqx__main">
             <div className="pyqx__toolbar">

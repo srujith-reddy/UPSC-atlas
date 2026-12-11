@@ -28,18 +28,57 @@ const PHASES = [
   },
 ]
 
-const TOOLS = [
-  { to: '/prelims/pyq', icon: 'questions', title: 'Prelims PYQs', text: 'UPSC Prelims questions from 1991 to 2026, by year, subject and topic, with timed tests.' },
-  { to: '/prelims/active-recall', icon: 'recall', title: 'Active Recall', text: 'Chapter-wise questions that make you retrieve, not just reread.' },
-  { to: '/essentials/maps/india', icon: 'map', title: 'India & World Atlas', text: 'States, rivers, passes, parks, seas and straits, each with exam-ready notes.' },
-  { to: '/essentials/timeline', icon: 'timeline', title: 'History timeline', text: 'Ancient and medieval India side by side: dynasties, rulers, battles and travellers.' },
+// everything on the site, grouped by what the aspirant is doing; `tag` is the concrete number or proof
+const OFFER = [
+  {
+    group: 'Practise',
+    lead: 'Questions, tests and the tricks behind them',
+    items: [
+      { to: '/prelims/pyq', icon: 'questions', title: 'Prelims PYQs & timed tests', tag: '5,400+ questions',
+        text: 'Every UPSC Prelims GS and CSAT question from 1991 to 2026, by year, subject and topic. Practise with answers or take a test marked the UPSC way.' },
+      { to: '/prelims/tricks', icon: 'target', title: 'Elimination tricks, tested', tag: '43 tricks · New',
+        text: 'Popular guessing tricks checked against every answer key since 2011: which work, which fail, and which option is right most often.' },
+      { to: '/prelims/active-recall', icon: 'recall', title: 'Active Recall', tag: 'Chapter-wise',
+        text: 'Questions that make you retrieve, not reread, so revision sticks.' },
+      { to: '/essentials/practice', icon: 'play', title: 'Map games & Polity Recall', tag: 'Timed games',
+        text: 'Find states, rivers, passes and straits against the clock, and drill every Article, Part and Schedule.' },
+    ],
+  },
+  {
+    group: 'Learn',
+    lead: 'See it on a map or a timeline',
+    items: [
+      { to: '/essentials/maps/india', icon: 'map', title: 'India & World Atlas', tag: 'Interactive',
+        text: 'States, rivers, passes, national parks, UNESCO sites, seas, straits and HQs, each with exam-ready notes.' },
+      { to: '/essentials/timeline', icon: 'timeline', title: 'Ancient & Medieval timeline', tag: 'With kingdom maps',
+        text: 'Dynasties, rulers, battles and travellers side by side.' },
+      { to: '/essentials/modern-history', icon: 'book', title: 'Modern India, 1498–1950', tag: 'Year by year',
+        text: 'Governors-General, Acts, revolts, reformers and the freedom struggle, with what led to what.' },
+      { to: '/essentials/environment', icon: 'globe', title: 'Environment & climate conventions', tag: '1945 to COP31',
+        text: 'Every summit, treaty and COP on a timeline and a flowchart.' },
+    ],
+  },
+  {
+    group: 'Plan & track',
+    lead: 'Know where you stand',
+    items: [
+      { to: '/prelims/planner', icon: 'target', title: 'Syllabus tracker & planner', tag: 'Daily plan',
+        text: 'Every Prelims subtopic with one-tap status, revision dates, PYQ accuracy and a coverage heatmap.' },
+      { to: '/prelims/syllabus', icon: 'layers', title: 'Prelims & Mains syllabus', tag: 'Full syllabus',
+        text: 'The official syllabus, broken into topics you can actually tick off.' },
+      { to: '/notes', icon: 'pen', title: 'Notes & mistakes notebook', tag: 'Auto-saved',
+        text: 'Write notes, bookmark questions, and every wrong answer lands in a notebook to revisit.' },
+      { to: '/account', icon: 'compass', title: 'Progress & leaderboards', tag: 'Free account',
+        text: 'Your accuracy, tests and streaks on every device, and where you rank.' },
+    ],
+  },
 ]
 
 const FACTS = [
-  ['1991–2026', 'Prelims papers'],
-  ['India + World', 'interactive maps'],
-  ['GS + CSAT', 'with timed tests'],
-  ['Free', 'no sign-up needed'],
+  ['5,400+', 'Prelims PYQs, 1991–2026'],
+  ['43', 'guessing tricks tested on real keys'],
+  ['India + World', 'interactive maps & games'],
+  ['Free', 'no sign-up to start'],
 ]
 
 export default function Home() {
@@ -48,19 +87,20 @@ export default function Home() {
       <section className="hero hero--art">
         <PixelField />
         <div className="hero__text">
-        <p className="eyebrow">Civil Services Examination</p>
+        <p className="eyebrow">Free for every UPSC aspirant</p>
         <h1 className="display">
           Prepare smart.
           <br />
           <span className="muted">Map it all.</span>
         </h1>
         <p className="lede">
-          A focused workspace for UPSC aspirants. Your preparation is split into Prelims, Mains and the Essentials you
-          rely on throughout.
+          Every Prelims PYQ since 1991 with timed tests, elimination tricks tested on real answer keys, interactive India and
+          World maps, history and environment timelines, active recall, map games and a syllabus planner. All in one place, all free.
         </p>
         <div className="hero__cta">
           <Link to="/prelims/pyq" className="btn btn--primary">Practise Prelims PYQs</Link>
-          <Link to="/essentials/maps/india" className="btn">Open the India Atlas</Link>
+          <Link to="/prelims/tricks" className="btn">See which tricks work</Link>
+          <a href="#home-offer" className="hero__more">Everything inside ↓</a>
         </div>
         </div>
         <HeroObjects />
@@ -69,6 +109,29 @@ export default function Home() {
       <dl className="facts">
         {FACTS.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}
       </dl>
+
+      <section className="home__section" id="home-offer" aria-labelledby="home-offer-title">
+        <h2 id="home-offer-title" className="section-title">Everything inside, free</h2>
+        <div className="offer">
+          {OFFER.map((g) => (
+            <div key={g.group} className="offer__group">
+              <div className="offer__head"><h3>{g.group}</h3><p>{g.lead}</p></div>
+              <div className="offer__list">
+                {g.items.map((t) => (
+                  <Link key={t.to} to={t.to} className="offer__card">
+                    <span className="offer__icon"><Icon name={t.icon} /></span>
+                    <span className="offer__body">
+                      <span className="offer__top"><strong>{t.title}</strong><em>{t.tag}</em></span>
+                      <span className="offer__text">{t.text}</span>
+                    </span>
+                    <Icon name="arrow" size={16} className="offer__go" />
+                  </Link>
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
 
       <section className="home__section" aria-labelledby="home-phases">
         <h2 id="home-phases" className="section-title">Your preparation, by stage</h2>
@@ -87,21 +150,6 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="home__section" aria-labelledby="home-tools">
-        <h2 id="home-tools" className="section-title">Jump straight in</h2>
-        <div className="tool-grid">
-          {TOOLS.map((t) => (
-            <Link key={t.to} to={t.to} className="tool-card">
-              <span className="tool-card__icon"><Icon name={t.icon} /></span>
-              <span className="tool-card__body">
-                <strong>{t.title}</strong>
-                <span>{t.text}</span>
-              </span>
-              <Icon name="arrow" size={18} className="tool-card__go" />
-            </Link>
-          ))}
-        </div>
-      </section>
     </div>
   )
 }

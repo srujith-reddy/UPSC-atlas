@@ -16,6 +16,7 @@ import { useAccount } from './AccountContext.jsx'
 import { joinLiveVisitors } from './liveVisitors.js'
 import MessageBar from './MessageBar.jsx'
 import SupportPopup from './SupportPopup.jsx'
+import SignupNudge from './SignupNudge.jsx'
 import SiteFooter from './SiteFooter.jsx'
 import { useTheme } from './theme.js'
 import { usePlannerSync } from './planner/sync.js'
@@ -96,6 +97,7 @@ export default function App() {
       </header>
       <CommandBar />
       <SupportPopup />
+      <SignupNudge />
       <Timer />
       <main className="main">
         {/* Back sits at the top of the page, not in the navbar; full-screen tools keep their own controls */}

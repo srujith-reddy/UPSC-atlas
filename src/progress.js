@@ -67,6 +67,17 @@ async function flushRecall() {
   } catch { /* kept locally */ }
 }
 
+// after sign-in: Active Recall questions seen as a guest in this browser go to the account
+export async function syncLocalRecall() {
+  if (!supabase) return
+  const ids = Object.keys(read().recallSeen || {}).map((id) => String(id).slice(0, 160))
+  for (let i = 0; i < ids.length; i += 500) {
+    const { error } = await supabase.from('recall_seen').upsert(ids.slice(i, i + 500).map((question_id) => ({ question_id })),
+      { onConflict: 'user_id,question_id', ignoreDuplicates: true })
+    if (error) throw error
+  }
+}
+
 // leaderboards: top users for 'pyq' (questions answered), 'recall' (questions viewed), 'practice' (points)
 export async function loadLeaderboard(board) {
   if (!supabase) return null

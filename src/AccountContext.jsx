@@ -1,5 +1,6 @@
 import { createContext, useContext, useEffect, useRef, useState } from 'react'
 import { supabase } from './supabase.js'
+import { syncLocalRecall } from './progress.js'
 
 // Accounts run on Supabase: Supabase Auth handles sign-up, passwords and email verification, and the
 // practice / tests tables (supabase/schema.sql) keep each user's progress behind row level security.
@@ -55,6 +56,27 @@ async function loadPractice() {
   }
 }
 
+// PYQ answers given as a guest (kept in this browser) move into the account the first time it signs in here,
+// without overwriting answers the account already has. Active Recall questions seen as a guest come along too.
+const GUEST_PYQ = 'pyq-progress-v1'
+async function importGuest(userId, saved) {
+  const flag = `upscatlas.guestImported.${userId}`
+  try { if (localStorage.getItem(flag)) return saved } catch { return saved }
+  let guest = {}
+  try { guest = JSON.parse(localStorage.getItem(GUEST_PYQ)) || {} } catch { /* nothing to bring */ }
+  const rows = Object.entries(guest)
+    .filter(([id, answer]) => typeof id === 'string' && id.length <= 160 && /^[a-e]$/.test(answer) && !saved[id])
+    .map(([question_id, answer]) => ({ user_id: userId, question_id, answer, updated_at: new Date().toISOString() }))
+  try {
+    for (let i = 0; i < rows.length; i += 500) {
+      check(await supabase.from('practice').upsert(rows.slice(i, i + 500), { onConflict: 'user_id,question_id', ignoreDuplicates: true }))
+    }
+    await syncLocalRecall()
+    localStorage.setItem(flag, '1')
+  } catch { return saved } // try again next time
+  return { ...Object.fromEntries(rows.map((r) => [r.question_id, r.answer])), ...saved }
+}
+
 export function AccountProvider({ children }) {
   const [authUser, setAuthUser] = useState(null)
   const [practice, setPractice] = useState({})
@@ -87,6 +109,7 @@ export function AccountProvider({ children }) {
     if (!userId) { setPractice({}); setPracticeFor(null); return }
     let active = true
     loadPractice()
+      .then((result) => importGuest(userId, result))
       .then((result) => { if (active) { setPractice(result); setPracticeFor(userId) } })
       .catch(() => { if (active) { setPractice({}); setPracticeFor(userId) } })
     return () => { active = false }

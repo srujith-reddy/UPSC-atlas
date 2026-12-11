@@ -51,7 +51,8 @@ const ACTIONS = { signin: 'Sign in', signup: 'Create account' }
 
 function AccountForm() {
   const { authenticate } = useAccount()
-  const [action, setAction] = useState('signin') // signin | signup | forgot
+  // /account?signup=1 (from the save-your-progress prompt) opens on Create account
+  const [action, setAction] = useState(() => (new URLSearchParams(window.location.search).has('signup') ? 'signup' : 'signin')) // signin | signup | forgot
   const [verification, setVerification] = useState(null)
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState('')
