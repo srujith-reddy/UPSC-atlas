@@ -40,11 +40,10 @@ function chainOf(id) {
 
 const ERA_ROW = 70
 const FOLDED = 40 // width of a hidden track's column
-// box sizes, switched from the top bar. Tracks never get narrower than minLane; past that the chart scrolls sideways.
+// Box size. Tracks never get narrower than minLane; past that the chart scrolls sideways. Boxes carry their year
+// above the box and grow taller to fit the whole title.
 const SIZES = {
-  // compact boxes carry their year above the box, which leaves the whole box for up to four lines of title
   compact: { row: 62, top: 19, h: 44, bottom: 9, minLane: 80, gap: 22, yearOut: true, fit: true },
-  large: { row: 88, top: 8, h: 72, bottom: 8, minLane: 150, gap: 18 },
 }
 // How tall a compact box must be to show its whole title at this width (same font as .env-node: 500 11px/1.2).
 let measureCtx = null
@@ -62,7 +61,7 @@ function titleHeight(title, width) {
   return Math.ceil(lines * 13.2 + 10)
 }
 
-// a remembered choice from the top bar (box size, arrows on/off)
+// a remembered choice from the top bar (arrows on/off)
 function useStored(key, initial, allowed) {
   const [v, setV] = useState(() => {
     const got = localStorage.getItem(key)
@@ -94,7 +93,7 @@ export default function EnvTimeline() {
     setParams(next, { replace })
   }
   const select = (id, viaId = null) => set({ e: id, via: viaId, view: null })
-  const [size, setSize] = useStored('env-node-size', 'compact', ['compact', 'large'])
+  const size = 'compact'
   const [arrows, setArrows] = useStored('env-arrows', 'on', ['on', 'off'])
 
   return (
@@ -109,10 +108,6 @@ export default function EnvTimeline() {
           <button role="tab" aria-selected={view === 'list'} className={view === 'list' ? 'is-on' : ''} onClick={() => set({ view: 'list' })}>All conventions</button>
         </div>
         {view === 'flow' && (<>
-          <div className="env-tabs env-tabs--opt" role="group" aria-label="Box size">
-            <button className={size === 'compact' ? 'is-on' : ''} aria-pressed={size === 'compact'} onClick={() => setSize('compact')}>Compact boxes</button>
-            <button className={size === 'large' ? 'is-on' : ''} aria-pressed={size === 'large'} onClick={() => setSize('large')}>Large boxes</button>
-          </div>
           <div className="env-tabs env-tabs--opt" role="group" aria-label="Arrows">
             <button className={arrows === 'on' ? 'is-on' : ''} aria-pressed={arrows === 'on'} onClick={() => setArrows('on')}>Show arrows</button>
             <button className={arrows === 'off' ? 'is-on' : ''} aria-pressed={arrows === 'off'} onClick={() => setArrows('off')}>No arrows</button>
@@ -299,7 +294,7 @@ function Flow({ sel, via, select, close, size, arrows }) {
       <div className={`env-scroll env-size--${size}`} ref={scroller} onScroll={onScroll}>
         <div className="env-heads" style={{ gridTemplateColumns: `${TL_W}px minmax(0, 1fr)`, minWidth: gridMin }}>
           <div className="env-heads__tl">Timeline</div>
-          <div className="env-heads__flow" style={{ gridTemplateColumns: cols }}>
+          <div className={`env-heads__flow ${laneW && laneW < 112 ? 'is-narrow' : ''}`} style={{ gridTemplateColumns: cols }}>
             {LANES.map((l) => <span key={l.id} className={hidden.has(l.id) ? 'is-off' : ''} style={{ '--c': l.color }} title={hidden.has(l.id) ? `${l.label} (hidden)` : l.label}><i />{!hidden.has(l.id) && l.short}</span>)}
           </div>
         </div>

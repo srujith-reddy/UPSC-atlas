@@ -2409,18 +2409,22 @@ a.tool-card:hover .tool-card__go { color: var(--accent-2); transform: translateX
 [data-theme="light"] :is(.phase-card, .tool-card, .facts, .pyqx, .recall__subject-card, .atlas-card, .qcard, .module) { box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04), 0 1px 3px rgba(16, 24, 40, 0.04); }
 [data-theme="light"] .tool-card.is-soon, [data-theme="light"] .recall__subject-card.is-soon { box-shadow: none; }
 /* timeline: dark names on pale dynasty bars, white names keep a dark halo on the coloured reigns */
-[data-theme="light"] .tl__trackbg { fill: color-mix(in srgb, var(--c) 24%, #fff); stroke: color-mix(in srgb, var(--c) 75%, #fff); }
-[data-theme="light"] .tl__track:hover .tl__trackbg { fill: color-mix(in srgb, var(--c) 34%, #fff); }
-[data-theme="light"] .tl__track.is-on .tl__trackbg { stroke: var(--text); fill: color-mix(in srgb, var(--c) 38%, #fff); }
-[data-theme="light"] .tl__dyn { fill: color-mix(in srgb, var(--c) 45%, #0b1220); stroke: rgba(255, 255, 255, 0.85); }
+[data-theme="light"] .tl__trackbg { fill: color-mix(in srgb, var(--c) 34%, #fff); stroke: color-mix(in srgb, var(--c) 80%, #000); }
+/* a bar that is not the selected one stays readable: only a little lighter, not faded out */
+[data-theme="light"] .tl__track.is-dim { opacity: 0.9; }
+[data-theme="light"] .tl__track:hover .tl__trackbg { fill: color-mix(in srgb, var(--c) 46%, #fff); }
+[data-theme="light"] .tl__track.is-on .tl__trackbg { stroke: var(--text); fill: color-mix(in srgb, var(--c) 50%, #fff); }
+[data-theme="light"] .tl__dyn { fill: color-mix(in srgb, var(--c) 30%, #0b1220); stroke: rgba(255, 255, 255, 0.9); }
 /* reigns: lighter blocks with dark names and a white halo, readable at every size */
-[data-theme="light"] .tl__king { fill: color-mix(in srgb, var(--c) 52%, #fff); stroke: rgba(255, 255, 255, 0.9); }
-[data-theme="light"] .tl__king.is-alt { fill: color-mix(in srgb, var(--c) 38%, #fff); }
-[data-theme="light"] .tl__king:hover { fill: color-mix(in srgb, var(--c) 66%, #fff); }
+[data-theme="light"] .tl__king { fill: color-mix(in srgb, var(--c) 62%, #fff); stroke: rgba(255, 255, 255, 0.9); }
+[data-theme="light"] .tl__king.is-alt { fill: color-mix(in srgb, var(--c) 48%, #fff); }
+[data-theme="light"] .tl__king:hover { fill: color-mix(in srgb, var(--c) 76%, #fff); }
 [data-theme="light"] .tl__king.is-on { fill: color-mix(in srgb, var(--c) 80%, #000); stroke: var(--text); }
 [data-theme="light"] .tl__kinglbl, [data-theme="light"] .tl__kinglbl.is-inline { fill: #0b1220; stroke: rgba(255, 255, 255, 0.92); stroke-width: 2.6px; font-weight: 600; }
 [data-theme="light"] .tl__kinglbl.is-on { fill: #fff; stroke: rgba(0, 0, 0, 0.5); stroke-width: 2.4px; }
-[data-theme="light"] .tl__track.is-ext .tl__king { fill: #d5dbe3; }
+[data-theme="light"] .tl__track.is-ext .tl__king { fill: #cbd2dc; }
+[data-theme="light"] .tl__track.is-ext .tl__trackbg { fill: #eef1f5; stroke: #8a94a6; }
+[data-theme="light"] .tl__track.is-ext .tl__dyn { fill: #344054; }
 /* switches: grey track and white knob when off, green track when on */
 [data-theme="light"] :is(.group-switch, .layer input) { background: #d0d5dd; }
 [data-theme="light"] :is(.group-switch, .layer input)::after { background: #fff; box-shadow: 0 1px 2px rgba(16, 24, 40, 0.2); }
@@ -3321,11 +3325,6 @@ button.px-qreport__row:hover { border-color: var(--line-2); background: var(--su
 /* top-bar options: box size and arrows */
 .env-tabs--opt button { font-weight: 500; font-size: 12.5px; padding: 7px 11px; }
 @media (max-width: 900px) { .env-tabs--opt { display: none; } }
-/* large boxes: bigger text, up to three lines of title */
-.env-size--large .env-node { font: 500 12.5px/1.25 var(--sans); padding: 4px 9px; border-radius: 9px; }
-.env-size--large .env-node em { -webkit-line-clamp: 3; }
-.env-size--large .env-node span { font: 700 11.5px var(--numerals); margin-bottom: 1px; }
-.env-size--large .env-heads__flow span { font-size: 12.5px; }
 /* compact boxes: the year sits just above the box, the title gets up to four lines */
 .env-node__yr { position: absolute; z-index: 2; font: 700 10.5px/1 var(--numerals); color: var(--c); pointer-events: none; transition: opacity 0.15s; }
 .env-node__yr.is-dim { opacity: 0.25; }
@@ -3841,3 +3840,48 @@ body.pl-locked { overflow: hidden; }
   .pl-steps button { flex: 1; min-width: 0; height: 34px; }
   .pl-picker__list small { display: none; }
 }
+
+/* Planner: compact header so the tracker itself is on the first screen */
+.planner { padding-top: 20px; }
+.backrow + .page.planner { padding-top: 12px; }
+.pl-head { margin-bottom: 12px; align-items: center; gap: 12px 24px; }
+.pl-title { font-size: clamp(22px, 2.6vw, 28px); margin: 0 0 4px; }
+.pl-sub { font-size: 14px; }
+.pl-viewbar { display: flex; align-items: center; justify-content: space-between; gap: 8px 16px; flex-wrap: wrap; margin: 0 0 14px; }
+.pl-viewbar .pl-tabs { margin: 0; }
+.pl-viewbar .pl-tabs button { height: 32px; }
+.pl-viewbar .pl-sync { flex-basis: auto; margin: 0; text-align: right; }
+.pl-today > .pl-card:first-child { margin-top: 0; }
+/* practice suggestions for today's picks */
+.pl-practice { margin-top: 14px; }
+.pl-practice__list { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 10px; }
+.pl-practice__list li { display: grid; gap: 6px; padding-top: 10px; border-top: 1px solid var(--line); }
+.pl-practice__list li:first-child { border-top: 0; padding-top: 0; }
+.pl-practice__list strong { font-size: 14px; }
+.pl-practice__acts { display: flex; flex-wrap: wrap; gap: 6px; }
+.pl-chip { display: inline-flex; align-items: center; gap: 7px; min-height: 30px; padding: 4px 11px; border-radius: 999px; border: 1px solid var(--line-2); background: var(--bg-2); color: var(--text-2); font-size: 13px; text-decoration: none; }
+.pl-chip b { font: 650 10.5px var(--label); letter-spacing: 0.05em; text-transform: uppercase; }
+.pl-chip.is-pyq b { color: var(--accent-2); }
+.pl-chip.is-recall b { color: #a78bfa; }
+[data-theme="light"] .pl-chip.is-recall b { color: #6d28d9; }
+.pl-chip:hover { border-color: var(--text-3); color: var(--text); }
+/* "add your own topic" */
+.pl-linkbtn { margin-top: 10px; padding: 0; border: 0; background: none; color: var(--accent-2); font: 500 13.5px var(--sans); cursor: pointer; text-align: left; }
+.pl-linkbtn:hover { text-decoration: underline; }
+.pl-custom { margin-top: 12px; padding-top: 10px; border-top: 1px dashed var(--line-2); display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.pl-custom .pl-picker__topic { flex-basis: 100%; margin: 0; }
+.pl-custom select, .pl-custom input { flex: 1 1 180px; min-width: 0; height: 38px; padding: 0 10px; border-radius: 9px; border: 1px solid var(--line-2); background: var(--bg-2); color: var(--text); font: inherit; font-size: 14px; }
+@media (max-width: 560px) {
+  .planner { padding-top: 12px; }
+  .pl-viewbar .pl-sync { text-align: left; }
+}
+/* narrow track columns: a one-word label (Biodiversity) must stay inside its column */
+.env-heads__flow span { min-width: 0; }
+.env-heads__flow.is-narrow span { gap: 4px; padding-inline: 2px; font-size: 10.5px; line-height: 1.15; overflow-wrap: anywhere; }
+.env-heads__flow.is-narrow i { width: 6px; height: 6px; }
+.env-lanes--cols.is-narrow .env-chip:not(.is-off) { font-size: 10.5px; padding-inline: 5px; }
+/* no room for the dot: the track colour moves to the chip border */
+.env-lanes--cols.is-narrow .env-chip:not(.is-off) i { display: none; }
+.env-lanes--cols.is-narrow .env-chip:not(.is-off) { border-color: color-mix(in srgb, var(--c) 60%, transparent); }
+.env-lanes--cols.is-narrow .env-chip span { min-width: 0; overflow-wrap: anywhere; }
+@media (max-width: 900px) { .env-lanes--cols.is-narrow .env-chip:not(.is-off) { font-size: 12.5px; padding-inline: 10px; } }

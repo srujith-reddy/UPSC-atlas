@@ -32,7 +32,7 @@ async function pull() {
   return { nodes, settings }
 }
 
-const settingsOf = (s) => ({ daily: s.daily, tests: s.tests, day: s.day, su: s.su || 0 })
+const settingsOf = (s) => ({ daily: s.daily, tests: s.tests, day: s.day, custom: s.custom || {}, su: s.su || 0 })
 
 async function pushNodes(userId, ids) {
   const nodes = getPlanner().nodes
@@ -73,14 +73,18 @@ function merge(userId, remote) {
   const tests = { ...(foreign ? {} : local.tests) }
   for (const [qid, t] of Object.entries(rs?.tests || {})) if (!tests[qid] || tests[qid].d < t.d) tests[qid] = t
   const testsChanged = Object.keys(tests).length !== Object.keys(rs?.tests || {}).length
+  // the student's own topics from both, the later edit of each kept (a removal is an edit too)
+  const custom = { ...(foreign ? {} : local.custom) }
+  for (const [id, c] of Object.entries(rs?.custom || {})) if (!custom[id] || (custom[id].u || 0) < (c.u || 0)) custom[id] = c
+  const customChanged = Object.entries(custom).some(([id, c]) => rs?.custom?.[id]?.u !== c.u)
   const next = {
-    ...local, nodes, tests, owner: userId,
+    ...local, nodes, tests, custom, owner: userId,
     daily: useRemote ? { ...local.daily, ...rs.daily } : local.daily,
     su: useRemote ? remoteSu : localSu < 0 ? 0 : localSu,
     day: useRemote ? rs.day ?? null : foreign ? null : local.day,
   }
   applyRemote(next)
-  return { nodes: [...push], settings: !useRemote || testsChanged }
+  return { nodes: [...push], settings: !useRemote || testsChanged || customChanged }
 }
 
 function isMissing(error) { return MISSING.has(error?.code) || /planner_(nodes|settings)/.test(error?.message || '') && /not find|does not exist/.test(error?.message || '') }

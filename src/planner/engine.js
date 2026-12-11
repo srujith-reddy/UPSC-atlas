@@ -1,4 +1,5 @@
 import tree from '../data/syllabus-tree.json'
+import recall from '../data/planner-recall.json'
 import { today } from './store.js'
 
 // Everything the planner shows is computed here from two things: the syllabus tree (topics, parent/child) and the
@@ -9,6 +10,20 @@ export const PAPERS = tree.nodes.filter((n) => !n.parent)
 export const LEAVES = tree.nodes.filter((n) => !n.kids)
 export const PYQ_YEARS = tree.years
 export const isLeaf = (n) => !n.kids
+
+// Topics the student added themselves. They join NODES (under their subject, never in its kids list) so the pages
+// can treat them like any subtopic; computeAll refreshes them from the plan each time.
+export let CUSTOM = []
+function registerCustom(custom = {}) {
+  for (const c of CUSTOM) NODES.delete(c.id)
+  CUSTOM = Object.entries(custom).filter(([, c]) => c && !c.del && c.label)
+    .map(([id, c]) => ({ id, label: c.label, topic: c.topic || '', parent: NODES.has(c.sub) ? c.sub : null, q: [], custom: true }))
+  for (const c of CUSTOM) NODES.set(c.id, c)
+}
+
+// Active Recall sections for a subtopic (scripts/build-planner-recall.mjs): [subject, chapter, section, title, count]
+export const recallFor = (id) => recall[id] || []
+export const recallLink = ([subject, chapter, section]) => `/prelims/active-recall/${subject}/${chapter}/${section}`
 
 export const pathOf = (id) => {
   const out = []
@@ -86,8 +101,9 @@ export function leafStatus(leaf, record, pyqAnswers, tests, now = today()) {
 // status of every subtopic, and the roll-up for every topic, subject and paper
 export function computeAll(plan, pyqAnswers) {
   const now = today()
+  registerCustom(plan.custom)
   const leaf = new Map()
-  for (const l of LEAVES) leaf.set(l.id, leafStatus(l, plan.nodes[l.id], pyqAnswers, plan.tests, now))
+  for (const l of [...LEAVES, ...CUSTOM]) leaf.set(l.id, leafStatus(l, plan.nodes[l.id], pyqAnswers, plan.tests, now))
   const roll = new Map()
   const visit = (n) => {
     if (!n.kids) {
@@ -104,6 +120,12 @@ export function computeAll(plan, pyqAnswers) {
   for (const p of PAPERS) visit(p)
   const all = { total: 0, complete: 0, started: 0, red: 0, green: 0, yellow: 0, due: 0, correct: 0, attempted: 0 }
   for (const p of PAPERS) for (const f in all) all[f] += roll.get(p.id)[f]
+  for (const c of CUSTOM) {
+    const s = leaf.get(c.id)
+    const r = { total: 1, complete: +s.complete, started: +s.touched, red: +(s.color === 'red'), green: +(s.color === 'green'), yellow: +(s.color === 'yellow'), due: +s.due, correct: s.acc.correct, attempted: s.acc.total }
+    roll.set(c.id, r)
+    for (const f in all) all[f] += r[f]
+  }
   return { leaf, roll, all, now }
 }
 
@@ -123,7 +145,7 @@ export const EXAM_DATE = '2027-05-23'
 // Today: revisions due (spaced repetition), the subtopics the student picked for today, and weak spots
 export function planToday(plan, computed) {
   const { leaf, now } = computed
-  const entries = LEAVES.map((l) => ({ node: l, st: leaf.get(l.id) }))
+  const entries = [...LEAVES, ...CUSTOM].map((l) => ({ node: l, st: leaf.get(l.id) }))
   const due = entries.filter((e) => e.st.due && e.st.stage >= 1)
     .sort((a, b) => b.st.overdue - a.st.overdue || (a.st.color === 'red' ? -1 : 0) - (b.st.color === 'red' ? -1 : 0))
   const weak = entries.filter((e) => e.st.color === 'red')

@@ -3,11 +3,11 @@ import { Link, useSearchParams } from 'react-router-dom'
 import { useAccount } from '../AccountContext.jsx'
 import {
   NODES, PAPERS, LEAVES, PYQ_YEARS, pathOf, leavesUnder, computeAll, planToday, pct, rollColor, pyqLink,
-  articleNode, EXAM_DATE, WEAK, STRONG, NEGLECT_DAYS,
+  articleNode, EXAM_DATE, WEAK, STRONG, NEGLECT_DAYS, CUSTOM, recallFor, recallLink,
 } from './engine.js'
 import {
   usePlanner, restoreNode, setStage, tapStage, setTested, logRevision, updateNode, resetNode, addScore, addCurrentAffair,
-  setDaily, togglePick, STAGES, STAGE_SHORT, exportPlan, importPlan,
+  setDaily, togglePick, addCustom, removeCustom, STAGES, STAGE_SHORT, exportPlan, importPlan,
   today as todayStr,
 } from './store.js'
 import { usePlannerSyncStatus } from './sync.js'
@@ -50,7 +50,11 @@ function useBank(wanted) {
 
 const fmtDate = (d) => (d ? new Date(`${d}T00:00:00`).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' }) : '')
 const plural = (n, one, many = `${one}s`) => `${n.toLocaleString('en-IN')} ${n === 1 ? one : many}`
-const crumbs = (id) => pathOf(id).slice(1, -1).map((n) => n.label).join(' › ')
+const crumbs = (id) => {
+  const n = NODES.get(id)
+  if (n?.custom) return [n.parent && NODES.get(n.parent).label, n.topic].filter(Boolean).join(' › ') || 'My own topic'
+  return pathOf(id).slice(1, -1).map((x) => x.label).join(' › ')
+}
 
 export default function Planner() {
   const [params, setParams] = useSearchParams()
@@ -63,7 +67,7 @@ export default function Planner() {
   const computed = useMemo(() => computeAll(plan, pyqAnswers), [plan, pyqAnswers])
   const today = useMemo(() => planToday(plan, computed), [plan, computed])
   const [toast, setToast] = useState(null)
-  const [expanded, setExpanded] = useState(() => new Set(PAPERS.map((p) => p.id)))
+  const [expanded, setExpanded] = useState(() => new Set([...PAPERS.map((p) => p.id), 'my']))
 
   const go = (changes, push = false) => {
     const next = new URLSearchParams(params)
@@ -76,7 +80,7 @@ export default function Planner() {
     else go({ n: null })
   }
   const showInTree = (id) => {
-    setExpanded((s) => new Set([...s, ...pathOf(id).map((n) => n.id)]))
+    setExpanded((s) => new Set([...s, ...pathOf(id).map((n) => n.id), 'my']))
     go({ v: 'syllabus', n: null })
     setTimeout(() => document.getElementById(`pl-${id}`)?.scrollIntoView({ block: 'center', behavior: 'smooth' }), 60)
   }
@@ -104,7 +108,6 @@ export default function Planner() {
     <div className="page planner">
       <header className="pl-head">
         <div>
-          <p className="eyebrow"><Link to="/prelims">Prelims</Link> / Planner</p>
           <h1 className="pl-title">Syllabus tracker</h1>
           <p className="pl-sub">
             <strong>{all.complete}</strong> of {all.total} subtopics complete ({pct(all)}%)
@@ -114,9 +117,9 @@ export default function Planner() {
           </p>
         </div>
         <Search onOpen={openNode} onShow={showInTree} />
-        <SyncNote signedIn={Boolean(user)} />
       </header>
 
+      <div className="pl-viewbar">
       <nav className="pl-tabs" aria-label="Planner views">
         {VIEWS.map(([v, label]) => (
           <button key={v} type="button" aria-pressed={view === v} onClick={() => go({ v: v === 'today' ? null : v })}>
@@ -125,8 +128,10 @@ export default function Planner() {
           </button>
         ))}
       </nav>
+      <SyncNote signedIn={Boolean(user)} />
+      </div>
 
-      {view === 'today' && <TodayView today={today} computed={computed} actions={actions} />}
+      {view === 'today' && <TodayView today={today} computed={computed} actions={actions} pyqAnswers={pyqAnswers} tests={plan.tests} />}
       {view === 'syllabus' && <TreeView computed={computed} expanded={expanded} setExpanded={setExpanded} actions={actions} />}
       {view === 'coverage' && <CoverageView plan={plan} today={today} computed={computed} actions={actions} />}
 
@@ -185,7 +190,7 @@ const Bar = ({ r }) => (
     <i className="r" style={{ width: `${(r.red / r.total) * 100}%` }} />
   </span>
 )
-const Pr = ({ pr }) => <span className={`pl-pr is-${pr}`} title={`${PR_LABEL[pr]} priority, from how often UPSC has asked about it`}>{PR_LABEL[pr]}</span>
+const Pr = ({ pr }) => pr && <span className={`pl-pr is-${pr}`} title={`${PR_LABEL[pr]} priority, from how often UPSC has asked about it`}>{PR_LABEL[pr]}</span>
 
 function LeafRow({ node, st, actions, extra, action, after }) {
   return (
@@ -207,23 +212,12 @@ function LeafRow({ node, st, actions, extra, action, after }) {
 
 // ——— Today ————————————————————————————————————————————————————————
 
-function TodayView({ today, computed, actions }) {
+function TodayView({ today, computed, actions, pyqAnswers, tests }) {
   const { leaf } = computed
-  const parts = []
-  if (today.due.length) parts.push(`revise ${plural(today.due.length, 'topic')} due`)
-  if (today.picks.length) parts.push(`study the ${plural(today.picks.length, 'subtopic')} you picked`)
-  const summary = parts.length ? `Today: ${parts.join(', and ')}.` : 'Pick what you will study today.'
   const done = today.picks.filter((e) => leaf.get(e.node.id).stage >= 1).length
 
   return (
     <div className="pl-today">
-      <p className="pl-summary">{summary}</p>
-      {today.needed !== null && (
-        <p className="pl-pace">
-          {today.untouched ? <>{today.untouched} subtopics are untouched. To start them all a month before Prelims, about <strong>{plural(today.needed, 'new subtopic')} a day</strong> keeps you on track.</> : <>Every subtopic is started. Use the days left for revision and PYQs.</>}
-        </p>
-      )}
-
       <section className="pl-card pl-mine">
         <h2>My study for today <span>{today.picks.length ? `${done} of ${today.picks.length} started` : 'nothing picked yet'}</span></h2>
         {today.picks.length > 0 && (
@@ -231,13 +225,15 @@ function TodayView({ today, computed, actions }) {
             {today.picks.map(({ node }) => {
               const st = leaf.get(node.id)
               return <LeafRow key={node.id} node={node} st={st} actions={actions}
-                extra={<><Pr pr={node.pr} /> {node.q.length ? <Link className="pl-plink" to={pyqLink(node.id)}>{plural(node.q.length, 'PYQ')} to practise</Link> : 'no PYQs yet'}{st.acc.total ? <> · <Acc acc={st.acc} /></> : null} · {pathOf(node.id)[1].label}</>}
+                extra={<><Pr pr={node.pr} /> {node.custom ? 'Your own topic' : node.q.length ? <Link className="pl-plink" to={pyqLink(node.id)}>{plural(node.q.length, 'PYQ')} to practise</Link> : 'no PYQs yet'}{st.acc.total ? <> · <Acc acc={st.acc} /></> : null} · {node.custom ? crumbs(node.id) : pathOf(node.id)[1].label}</>}
                 after={<button type="button" className="pl-del" aria-label={`Remove ${node.label} from today`} title="Remove from today" onClick={() => togglePick(node.id)}>×</button>} />
             })}
           </ul>
         )}
         <Picker picks={today.picks.map((e) => e.node.id)} computed={computed} />
       </section>
+
+      {today.picks.length > 0 && <PracticeCard picks={today.picks} computed={computed} pyqAnswers={pyqAnswers} tests={tests} />}
 
       <div className="pl-cols">
         <section className="pl-card">
@@ -273,6 +269,72 @@ function TodayView({ today, computed, actions }) {
   )
 }
 
+// What to practise for today's picks: the subtopic's UPSC PYQs (new ones first, then ones answered wrong)
+// and the Active Recall sections that cover it.
+function PracticeCard({ picks, computed, pyqAnswers, tests }) {
+  return (
+    <section className="pl-card pl-practice">
+      <h2>Practise what you study <span>PYQs and Active Recall for today’s picks</span></h2>
+      <ul className="pl-practice__list">
+        {picks.map(({ node }) => {
+          const st = computed.leaf.get(node.id)
+          const fresh = node.q.filter(([qid]) => !(tests[qid]?.a || pyqAnswers[qid])).length
+          const wrong = st.acc.wrong.length
+          const rec = recallFor(node.id)
+          return (
+            <li key={node.id}>
+              <strong>{node.label}</strong>
+              <div className="pl-practice__acts">
+                {node.q.length > 0 && (
+                  <Link className="pl-chip is-pyq" to={pyqLink(node.id)}>
+                    <b>PYQs</b>{fresh ? `${fresh} new` : 'all answered'}{wrong ? ` · ${wrong} to retry` : ''} of {node.q.length}
+                  </Link>
+                )}
+                {rec.map((r) => (
+                  <Link key={r[2] + r[1]} className="pl-chip is-recall" to={recallLink(r)} title={r[3]}>
+                    <b>Active Recall</b>{r[3].split(': ').pop()} · {r[4]} Qs
+                  </Link>
+                ))}
+                {!node.q.length && !rec.length && <span className="pl-leaf__meta">{node.custom ? 'Your own topic: use your notes and mocks, and add test scores on its page.' : 'No PYQs or Active Recall questions are linked to this subtopic yet.'}</span>}
+              </div>
+            </li>
+          )
+        })}
+      </ul>
+    </section>
+  )
+}
+
+// a topic the student cannot find in the list: they name the subject, topic and subtopic themselves
+function CustomForm({ subject, onDone }) {
+  const [sub, setSub] = useState(subject || '')
+  const [topic, setTopic] = useState('')
+  const [label, setLabel] = useState('')
+  const add = (e) => {
+    e.preventDefault()
+    if (!label.trim()) return
+    addCustom({ sub, topic, label })
+    setTopic(''); setLabel('')
+    onDone?.()
+  }
+  return (
+    <form className="pl-custom" onSubmit={add}>
+      <p className="pl-picker__topic">Add your own topic</p>
+      <select value={sub} onChange={(e) => setSub(e.target.value)} aria-label="Subject of your topic">
+        <option value="">Subject (optional)</option>
+        {PAPERS.map((p) => (
+          <optgroup key={p.id} label={p.label}>
+            {p.kids.map((k) => <option key={k} value={k}>{NODES.get(k).label}</option>)}
+          </optgroup>
+        ))}
+      </select>
+      <input type="text" value={topic} maxLength={120} onChange={(e) => setTopic(e.target.value)} placeholder="Topic, e.g. Bhakti movement" aria-label="Topic" />
+      <input type="text" value={label} maxLength={120} onChange={(e) => setLabel(e.target.value)} placeholder="Subtopic, e.g. Kabir and Nanak" aria-label="Subtopic" required />
+      <button type="submit" className="pl-btn" disabled={!label.trim()}>Add for today</button>
+    </form>
+  )
+}
+
 function PickButton({ id, picked }) {
   return <button type="button" className={`pl-btn${picked ? ' is-on' : ''}`} aria-pressed={picked} onClick={() => togglePick(id)}>{picked ? '✓ Today' : '+ Today'}</button>
 }
@@ -283,10 +345,12 @@ function Picker({ picks, computed }) {
   const [subject, setSubject] = useState('')
   const [q, setQ] = useState('')
   const [open, setOpen] = useState(picks.length === 0)
+  const [own, setOwn] = useState(false)
   const query = norm(q.trim())
-  const shown = query.length >= 2
+  const mine = CUSTOM.filter((c) => (query.length >= 2 ? query.split(/\s+/).every((w) => norm(`${c.label} ${c.topic}`).includes(w)) : c.parent === subject))
+  const shown = [...mine, ...(query.length >= 2
     ? SEARCHABLE.filter((s) => !s.n.kids && query.split(/\s+/).every((w) => s.text.includes(w))).slice(0, 30).map((s) => s.n)
-    : subject ? leavesUnder(subject) : []
+    : subject ? leavesUnder(subject) : [])]
   if (!open) return <button type="button" className="pl-btn pl-add" onClick={() => setOpen(true)}>+ Add subtopics for today</button>
   return (
     <div className="pl-picker">
@@ -309,12 +373,12 @@ function Picker({ picks, computed }) {
             const prevTopic = i > 0 && shown[i - 1].parent === n.parent
             return (
               <li key={n.id}>
-                {!prevTopic && <p className="pl-picker__topic">{query ? crumbs(n.id) : NODES.get(n.parent).label}</p>}
+                {!prevTopic && <p className="pl-picker__topic">{n.custom ? `Your own${n.topic ? ` · ${n.topic}` : ''}` : query ? crumbs(n.id) : NODES.get(n.parent).label}</p>}
                 <label>
                   <input type="checkbox" checked={picks.includes(n.id)} onChange={() => togglePick(n.id)} />
                   <Dot color={st.color} />
                   <span>{n.label}</span>
-                  <small>{st.stage ? STAGES[st.stage] : ''}{n.q.length ? `${st.stage ? ' · ' : ''}${n.q.length} PYQs` : ''}</small>
+                  <small>{st.stage ? STAGES[st.stage] : ''}{n.q.length ? `${st.stage ? ' · ' : ''}${n.q.length} PYQs` : ''}{recallFor(n.id).length ? `${st.stage || n.q.length ? ' · ' : ''}Recall` : ''}</small>
                 </label>
               </li>
             )
@@ -322,6 +386,9 @@ function Picker({ picks, computed }) {
         </ul>
       )}
       {!shown.length && <p className="pl-hint">{query ? 'No subtopic matches.' : `Pick from any of the ${subjects.length} subjects. You decide what to study; the planner only tracks it.`}</p>}
+      {own
+        ? <CustomForm subject={subject} onDone={() => setOwn(false)} />
+        : <button type="button" className="pl-linkbtn" onClick={() => setOwn(true)}>Can’t find your topic? Add your own topic and subtopic</button>}
     </div>
   )
 }
@@ -370,7 +437,27 @@ function TreeView({ computed, expanded, setExpanded, actions }) {
         ))}
       </div>
       <p className="pl-hint">Each subtopic has five steps: Read, Notes, Rev 1, Rev 2, Rev 3. Tap a step to mark it; tap it again to undo. A subtopic is complete once revised and tested; tested comes from PYQs you answer, test scores you add, or marking it on the subtopic page. Topic, subject and paper percentages are the share of complete subtopics.</p>
-      <ul className="pl-root">{PAPERS.map((p) => render(p.id, 0))}</ul>
+      <ul className="pl-root">
+        {PAPERS.map((p) => render(p.id, 0))}
+        {CUSTOM.length > 0 && (() => {
+          const open = expanded.has('my') || filtering
+          const kids = CUSTOM.filter((c) => keep(computed.leaf.get(c.id), c))
+          if (filtering && !kids.length) return null
+          return (
+            <li className="pl-branch d0" id="pl-my">
+              <button type="button" className="pl-branch__row" aria-expanded={open} onClick={() => toggle('my')}>
+                <span className="pl-caret" aria-hidden>{open ? '▾' : '▸'}</span>
+                <span className="pl-branch__name">My own topics</span>
+                <span className="pl-branch__stat"><b>{kids.length}</b></span>
+              </button>
+              {open && <ul>{kids.map((c) => {
+                const st = computed.leaf.get(c.id)
+                return <LeafRow key={c.id} node={c} st={st} actions={actions} extra={<>{crumbs(c.id)}{st.acc.total ? <> · <Acc acc={st.acc} /></> : null}</>} />
+              })}</ul>}
+            </li>
+          )
+        })()}
+      </ul>
     </div>
   )
 }
@@ -577,7 +664,7 @@ function NodeSheet({ id, st, pyqAnswers, plan, onClose, onShowInTree, actions })
           <div>
             <p className="pl-crumbs">{crumbs(id)}</p>
             <h2 id="pl-sheet-title"><Dot color={st.color} /> {node.label}</h2>
-            <p className="pl-leaf__meta"><Pr pr={node.pr} /> {node.q.length ? `${plural(node.q.length, 'UPSC PYQ')}, last asked ${node.last}` : 'No UPSC PYQ tagged yet'}{st.reasons.length > 0 && <> · <span className="pl-bad">{st.reasons.join(' · ')}</span></>}</p>
+            <p className="pl-leaf__meta"><Pr pr={node.pr} /> {node.custom ? 'Your own topic' : node.q.length ? `${plural(node.q.length, 'UPSC PYQ')}, last asked ${node.last}` : 'No UPSC PYQ tagged yet'}{st.reasons.length > 0 && <> · <span className="pl-bad">{st.reasons.join(' · ')}</span></>}</p>
           </div>
           <button type="button" className="pl-x" onClick={onClose} aria-label="Close">×</button>
         </header>
@@ -658,6 +745,15 @@ function NodeSheet({ id, st, pyqAnswers, plan, onClose, onShowInTree, actions })
           ) : <p className="pl-leaf__meta">No UPSC CSE question is tagged to this subtopic yet.</p>}
         </section>
 
+        {recallFor(id).length > 0 && (
+          <section className="pl-sec">
+            <h3>Active Recall <span>{recallFor(id).reduce((a, r) => a + r[4], 0)}</span></h3>
+            <div className="pl-practice__acts">
+              {recallFor(id).map((r) => <Link key={r[1] + r[2]} className="pl-chip is-recall" to={recallLink(r)}><b>Active Recall</b>{r[3]} · {r[4]} Qs</Link>)}
+            </div>
+          </section>
+        )}
+
         <section className="pl-sec">
           <h3>My notes</h3>
           <NotesBox id={id} value={r.notes || ''} />
@@ -674,6 +770,7 @@ function NodeSheet({ id, st, pyqAnswers, plan, onClose, onShowInTree, actions })
 
         <footer className="pl-row pl-sheet__foot">
           <button type="button" className="pl-btn" onClick={onShowInTree}>Show in syllabus</button>
+          {node.custom && <button type="button" className="pl-btn pl-btn--quiet" onClick={() => { if (window.confirm(`Delete your topic “${node.label}” and its progress?`)) { removeCustom(id); onClose() } }}>Delete this topic</button>}
           {Object.keys(r).some((k) => k !== 'u' && (k !== 's' || r.s)) && <button type="button" className="pl-btn pl-btn--quiet" onClick={() => { if (window.confirm(`Clear all progress, notes and scores for “${node.label}”?`)) resetNode(id) }}>Clear this subtopic</button>}
         </footer>
       </article>

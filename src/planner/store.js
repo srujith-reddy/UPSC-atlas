@@ -11,7 +11,7 @@ import { useSyncExternalStore } from 'react'
 // local copy was last synced with.
 
 const KEY = 'upscatlas.planner.v1'
-const EMPTY = { v: 1, exam: '', daily: { fresh: 2, revise: 5, pyq: 10 }, nodes: {}, tests: {}, day: null }
+const EMPTY = { v: 1, exam: '', daily: { fresh: 2, revise: 5, pyq: 10 }, nodes: {}, tests: {}, day: null, custom: {} }
 
 export const STAGES = ['Not started', 'Read', 'Notes made', 'Revised ×1', 'Revised ×2', 'Revised ×3']
 export const STAGE_SHORT = ['', 'Read', 'Notes', 'Rev 1', 'Rev 2', 'Rev 3']
@@ -126,6 +126,24 @@ export function togglePick(id) {
   const next = picks.includes(id) ? picks.filter((p) => p !== id) : [...picks, id]
   commit({ ...state, day: { date, picks: next }, su: Date.now() }, { settings: true })
 }
+// Topics the student adds because the syllabus list does not have them: id → { sub: subject id, topic, label, u }.
+// A removed one keeps { del: true, u } so the removal reaches the account too. Its progress record lives in nodes.
+export function addCustom({ sub, topic, label }) {
+  const name = String(label || '').trim().slice(0, 120)
+  if (!name) return null
+  const id = `my/${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`
+  const date = today()
+  const picks = state.day?.date === date ? state.day.picks || [] : []
+  const def = { sub: sub || '', topic: String(topic || '').trim().slice(0, 120), label: name, u: Date.now() }
+  commit({ ...state, custom: { ...state.custom, [id]: def }, day: { date, picks: [...picks, id] }, su: Date.now() }, { settings: true })
+  return id
+}
+export function removeCustom(id) {
+  const date = today()
+  const picks = (state.day?.date === date ? state.day.picks || [] : []).filter((p) => p !== id)
+  commit({ ...state, custom: { ...state.custom, [id]: { del: true, u: Date.now() } }, day: { date, picks }, su: Date.now() }, { settings: true })
+}
+
 export const todaysPicks = () => (state.day?.date === today() ? state.day.picks || [] : [])
 
 // Answers given in a timed PYQ test: question id → { a: letter chosen, d: date }. Called when a test ends.
