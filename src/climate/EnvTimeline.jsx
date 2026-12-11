@@ -39,9 +39,20 @@ function chainOf(id) {
 }
 
 const ERA_ROW = 70
-const ROW = 62, NODE_TOP = 9, NODE_H = 44
-// tracks never get narrower than this, so boxes stay readable when the description panel is open; past that the chart scrolls sideways
-const MIN_LANE = 80
+// box sizes, switched from the top bar. Tracks never get narrower than minLane; past that the chart scrolls sideways.
+const SIZES = {
+  compact: { row: 62, top: 9, h: 44, minLane: 80, gap: 22 },
+  large: { row: 88, top: 8, h: 72, minLane: 150, gap: 18 },
+}
+// a remembered choice from the top bar (box size, arrows on/off)
+function useStored(key, initial, allowed) {
+  const [v, setV] = useState(() => {
+    const got = localStorage.getItem(key)
+    return allowed.includes(got) ? got : initial
+  })
+  useEffect(() => { localStorage.setItem(key, v) }, [key, v])
+  return [v, setV]
+}
 // the timeline column narrows on smaller screens to leave room for the flowchart
 const tlWidth = (w) => (w >= 1400 ? 300 : w >= 1100 ? 240 : 200)
 function useTimelineWidth() {
@@ -65,6 +76,8 @@ export default function EnvTimeline() {
     setParams(next, { replace })
   }
   const select = (id, viaId = null) => set({ e: id, via: viaId, view: null })
+  const [size, setSize] = useStored('env-node-size', 'compact', ['compact', 'large'])
+  const [arrows, setArrows] = useStored('env-arrows', 'on', ['on', 'off'])
 
   return (
     <div className="env">
@@ -77,21 +90,32 @@ export default function EnvTimeline() {
           <button role="tab" aria-selected={view === 'flow'} className={view === 'flow' ? 'is-on' : ''} onClick={() => set({ view: null })}>Timeline &amp; flowchart</button>
           <button role="tab" aria-selected={view === 'list'} className={view === 'list' ? 'is-on' : ''} onClick={() => set({ view: 'list' })}>All conventions</button>
         </div>
+        {view === 'flow' && (<>
+          <div className="env-tabs env-tabs--opt" role="group" aria-label="Box size">
+            <button className={size === 'compact' ? 'is-on' : ''} aria-pressed={size === 'compact'} onClick={() => setSize('compact')}>Compact boxes</button>
+            <button className={size === 'large' ? 'is-on' : ''} aria-pressed={size === 'large'} onClick={() => setSize('large')}>Large boxes</button>
+          </div>
+          <div className="env-tabs env-tabs--opt" role="group" aria-label="Arrows">
+            <button className={arrows === 'on' ? 'is-on' : ''} aria-pressed={arrows === 'on'} onClick={() => setArrows('on')}>Show arrows</button>
+            <button className={arrows === 'off' ? 'is-on' : ''} aria-pressed={arrows === 'off'} onClick={() => setArrows('off')}>No arrows</button>
+          </div>
+        </>)}
       </header>
       {view === 'flow'
-        ? <Flow sel={sel} via={via} select={select} close={() => set({ e: null, via: null })} />
+        ? <Flow sel={sel} via={via} select={select} close={() => set({ e: null, via: null })} size={size} arrows={arrows === 'on'} />
         : <Directory open={(id) => select(id)} />}
     </div>
   )
 }
 
-function Flow({ sel, via, select, close }) {
+function Flow({ sel, via, select, close, size, arrows }) {
   const [hidden, setHidden] = useState(() => new Set())
   const [query, setQuery] = useState('')
   const [chain, setChain] = useState(false)
   const [minimised, setMinimised] = useState(false)
   const jumped = useRef(false) // the first jump to a linked event is instant, later ones glide
   const TL_W = useTimelineWidth()
+  const S = SIZES[size], ROW = S.row, NODE_TOP = S.top, NODE_H = S.h, MIN_LANE = S.minLane
   const scroller = useRef(null)
   const flowRef = useRef(null)
   const [flowW, setFlowW] = useState(0)
@@ -126,12 +150,12 @@ function Flow({ sel, via, select, close }) {
       rows.push({ ev: e, y }); pos.set(e.id, y); y += ROW
     }
     return { rows, pos, height: y + 40 }
-  }, [visible])
+  }, [visible, ROW])
 
   const laneIdx = new Map(lanes.map((l, i) => [l.id, i]))
   const laneW = lanes.length ? flowW / lanes.length : 0
   const cx = (lane) => ((laneIdx.get(lane) ?? 0) + 0.5) * laneW
-  const nodeW = Math.max(40, laneW - 22)
+  const nodeW = Math.max(40, laneW - S.gap)
 
   const related = useMemo(() => {
     if (!sel) return null
@@ -233,7 +257,7 @@ function Flow({ sel, via, select, close }) {
 
       <p className="env-hint">Tap an event to see why it happened and what it led to. The flowchart of links shows on wider screens.</p>
       <div className={`env-main ${sel ? (minimised ? 'is-min' : 'is-open') : ''}`}>
-      <div className="env-scroll" ref={scroller}>
+      <div className={`env-scroll env-size--${size}`} ref={scroller}>
         <div className="env-heads" style={{ gridTemplateColumns: `${TL_W}px minmax(${lanes.length * MIN_LANE}px, 1fr)`, minWidth: TL_W + lanes.length * MIN_LANE }}>
           <div className="env-heads__tl">Timeline</div>
           <div className="env-heads__flow" style={{ gridTemplateColumns: `repeat(${lanes.length}, 1fr)` }}>
@@ -268,7 +292,7 @@ function Flow({ sel, via, select, close }) {
               {lanes.map((l) => <span key={l.id} style={{ '--c': l.color }} />)}
             </div>
             {rows.filter((r) => r.era).map((r) => <div key={r.era.from} className="env-flow__era" style={{ top: r.y, height: ERA_ROW }} />)}
-            <svg className="env-edges" width={flowW} height={height} aria-hidden>
+            {arrows && <svg className="env-edges" width={flowW} height={height} aria-hidden>
               <defs>
                 <marker id="env-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 z" fill="context-stroke" /></marker>
               </defs>
@@ -284,7 +308,7 @@ function Flow({ sel, via, select, close }) {
                   </g>
                 )
               })}
-            </svg>
+            </svg>}
             {visible.map((e) => laneIdx.has(e.lane) && laneW > 0 && (
               <button key={e.id} className={`env-node ${sel === e.id ? 'is-sel' : ''} ${related && !related.has(e.id) ? 'is-dim' : ''} ${related?.has(e.id) && sel !== e.id ? 'is-rel' : ''}`}
                 style={{ top: pos.get(e.id) + NODE_TOP, height: NODE_H, left: cx(e.lane) - nodeW / 2, width: nodeW, '--c': LANE.get(e.lane).color }}

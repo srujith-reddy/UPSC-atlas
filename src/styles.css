@@ -3295,3 +3295,11 @@ button.px-qreport__row:hover { border-color: var(--line-2); background: var(--su
 @keyframes env-up { from { transform: translateY(30px); opacity: 0; } }
 @media (max-width: 900px) { .env-body.has-detail .env-hint { display: none; } }
 @media (max-width: 900px) { .env-table td[data-l] { display: inline-block; margin-right: 14px; } .env-table td[data-l="India"] { display: block; } }
+/* top-bar options: box size and arrows */
+.env-tabs--opt button { font-weight: 500; font-size: 12.5px; padding: 7px 11px; }
+@media (max-width: 900px) { .env-tabs--opt { display: none; } }
+/* large boxes: bigger text, up to three lines of title */
+.env-size--large .env-node { font: 500 12.5px/1.25 var(--sans); padding: 4px 9px; border-radius: 9px; }
+.env-size--large .env-node em { -webkit-line-clamp: 3; }
+.env-size--large .env-node span { font: 700 11.5px var(--numerals); margin-bottom: 1px; }
+.env-size--large .env-heads__flow span { font-size: 12.5px; }
