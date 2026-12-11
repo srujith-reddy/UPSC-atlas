@@ -3922,3 +3922,10 @@ body.pl-locked { overflow: hidden; }
 .env-lanes--cols.is-narrow .env-chip:not(.is-off) { border-color: color-mix(in srgb, var(--c) 60%, transparent); }
 .env-lanes--cols.is-narrow .env-chip span { min-width: 0; overflow-wrap: anywhere; }
 @media (max-width: 900px) { .env-lanes--cols.is-narrow .env-chip:not(.is-off) { font-size: 12.5px; padding-inline: 10px; } }
+
+/* modern timeline: the row of the open event, and Back from an event to its year's box */
+.mh-lane.is-on { background: color-mix(in srgb, var(--c) 12%, var(--bg)); }
+.mh-lane.is-on .mh-lane__t { color: var(--text); }
+.mh-lane:hover .mh-lane__t { text-decoration: underline; text-underline-offset: 3px; }
+.mh-back { display: inline-flex; align-items: center; gap: 6px; margin: 0 0 12px; padding: 6px 12px; border-radius: 8px; border: 1px solid var(--line-2); background: var(--surface); color: var(--text); font: 600 13px var(--sans); cursor: pointer; }
+.mh-back:hover { border-color: var(--accent); color: var(--accent); }

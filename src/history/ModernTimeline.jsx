@@ -53,9 +53,25 @@ export default function ModernTimeline() {
     for (const [k, v] of Object.entries(patch)) (v == null || v === '' ? next.delete(k) : next.set(k, String(v)))
     setParams(next, { replace: true })
   }
-  const select = (id) => set({ e: id, y: null })
-  const selectYear = (y) => set({ y: selYear === y ? null : y, e: null })
-  const close = () => set({ e: null, y: null })
+  // "back": opening an event from a year's box remembers that box, its scroll and the timeline's scroll,
+  // so Back returns to exactly that view. Opening an event any other way forgets it.
+  const [back, setBack] = useState(null)
+  const restore = useRef(null)
+  const scrollBox = () => document.querySelector('.mh-main > .mh-scroll')
+  const select = (id) => { setBack(null); set({ e: id, y: null }) }
+  const selectFromYear = (id) => {
+    const box = scrollBox()
+    setBack({ y: selYear, panel: document.querySelector('.mh-detail--year .mh-detail__body')?.scrollTop || 0, left: box?.scrollLeft || 0, top: box?.scrollTop || 0 })
+    set({ e: id, y: null })
+  }
+  const goBack = () => {
+    if (!back) return
+    restore.current = { ...back, at: Date.now() } // used by the timeline and the year box as they reopen
+    setBack(null)
+    set({ y: back.y, e: null })
+  }
+  const selectYear = (y) => { setBack(null); set({ y: selYear === y ? null : y, e: null }) }
+  const close = () => { setBack(null); set({ e: null, y: null }) }
   const [hidden, setHidden] = useStoredSet('mh-hidden-cols')
   const [query, setQuery] = useState('')
   const [minimised, setMinimised] = useState(false)
@@ -74,7 +90,7 @@ export default function ModernTimeline() {
   useEffect(() => {
     const onKey = (ev) => {
       if (ev.target.closest?.('input, textarea, select')) return
-      if (ev.key === 'Escape' && (sel || selYear)) close()
+      if (ev.key === 'Escape' && (sel || selYear)) { if (sel && back) goBack(); else close() }
       const keys = view === 'track' ? { ArrowRight: 1, ArrowLeft: -1, ArrowDown: 1, ArrowUp: -1 } : { ArrowDown: 1, ArrowUp: -1 }
       const step = keys[ev.key]
       if (!step) return
@@ -121,10 +137,10 @@ export default function ModernTimeline() {
 
       <div className={`mh-main ${open ? 'has-detail' : ''} ${open && minimised ? 'is-min' : ''}`}>
         {view === 'track'
-          ? <Track hidden={hidden} toggle={toggle} matches={matches} sel={sel} activeYear={activeYear} selYear={selYear} related={related} select={select} selectYear={selectYear} />
-          : <List hidden={hidden} toggle={toggle} setHidden={setHidden} matches={matches} sel={sel} activeYear={activeYear} selYear={selYear} related={related} select={select} selectYear={selectYear} />}
-        {sel && <Detail id={sel} select={select} selectYear={selectYear} close={close} minimised={minimised} setMinimised={setMinimised} />}
-        {selYear && <YearPanel y={selYear} hidden={hidden} select={select} setYear={(y) => set({ y })} close={close} minimised={minimised} setMinimised={setMinimised} />}
+          ? <Track hidden={hidden} toggle={toggle} matches={matches} sel={sel} activeYear={activeYear} selYear={selYear} related={related} select={select} selectYear={selectYear} restore={restore} />
+          : <List hidden={hidden} toggle={toggle} setHidden={setHidden} matches={matches} sel={sel} activeYear={activeYear} selYear={selYear} related={related} select={select} selectYear={selectYear} restore={restore} />}
+        {sel && <Detail id={sel} select={(id) => set({ e: id, y: null })} selectYear={selectYear} close={close} minimised={minimised} setMinimised={setMinimised} back={back} goBack={goBack} />}
+        {selYear && <YearPanel y={selYear} hidden={hidden} select={selectFromYear} setYear={(y) => set({ y })} close={close} minimised={minimised} setMinimised={setMinimised} restore={restore} />}
       </div>
     </div>
   )
@@ -201,10 +217,21 @@ function EraBand({ i, view }) {
   )
 }
 
-function useScrollToActive(scroller, sel, activeYear, deps) {
+// Back from an event: put the timeline exactly where it was instead of jumping to the year.
+// A short window rather than a one-shot flag: effects can run twice (React's development check).
+const fresh = (restore) => { const r = restore?.current; return r && Date.now() - r.at < 800 ? r : null }
+function takeRestore(restore, box) {
+  const r = fresh(restore)
+  if (!r || !box) return false
+  box.scrollTo({ left: r.left, top: r.top, behavior: 'instant' })
+  return true
+}
+
+function useScrollToActive(scroller, sel, activeYear, deps, restore) {
   const jumped = useRef(false) // the first jump (opening a shared link) is instant, later ones glide
   useEffect(() => {
     const box = scroller.current
+    if (takeRestore(restore, box)) return
     const el = sel ? document.getElementById(`mh-ev-${sel}`) : activeYear ? document.getElementById(`mh-y-${activeYear}`) : null
     if (!el || !box) return
     const b = box.getBoundingClientRect()
@@ -231,7 +258,7 @@ const laneWidth = (box) => box?.querySelector('.mh-lane')?.offsetWidth || 0
 
 // Horizontal timeline: one slot per year that has events (empty years are skipped and shown as "+N yrs"),
 // periods on top, one row per topic. The year header and the topic labels stay pinned while scrolling.
-function Track({ hidden, toggle, matches, sel, activeYear, selYear, related, select, selectYear }) {
+function Track({ hidden, toggle, matches, sel, activeYear, selYear, related, select, selectYear, restore }) {
   const scroller = useRef(null)
   const slots = useMemo(() => {
     const out = []
@@ -252,10 +279,49 @@ function Track({ hidden, toggle, matches, sel, activeYear, selYear, related, sel
   const col = (j) => j + 2 // grid column of slot j (column 1 holds the topic labels)
   const activeJ = slots.findIndex((s) => s.y === activeYear)
 
+  // Only the rows that have something in the years on screen are shown, so the view fits itself to what is
+  // there (like the detailed ancient timeline). The picked event's row always stays.
+  const [range, setRange] = useState(null) // [first, last] slot on screen, null until measured
+  const measure = () => {
+    const box = scroller.current
+    if (!box) return
+    const lane = laneWidth(box)
+    const a = Math.max(0, Math.floor(box.scrollLeft / SLOT_W) - 1)
+    const b = Math.ceil((box.scrollLeft + box.clientWidth - lane) / SLOT_W) + 1
+    setRange((r) => (r && r[0] === a && r[1] === b ? r : [a, b]))
+  }
+  const raf = useRef(0)
+  const onScroll = () => { cancelAnimationFrame(raf.current); raf.current = requestAnimationFrame(measure) }
+  useEffect(() => {
+    measure()
+    window.addEventListener('resize', onScroll)
+    return () => { window.removeEventListener('resize', onScroll); cancelAnimationFrame(raf.current) }
+  }, [slots]) // eslint-disable-line react-hooks/exhaustive-deps
+  const inView = (c) => {
+    const [a, b] = range || [0, slots.length]
+    for (let j = a; j <= Math.min(b, slots.length - 1); j++) {
+      const y = slots[j].y
+      if (BY_YEAR.get(y).some((e) => e.col === c.id && (!matches || matches.has(e.id)))) return true
+      if (c.id === 'gg' && !matches && ggAt(y)) return true
+    }
+    return false
+  }
+  const selCol = sel ? BYID.get(sel).col : null
+  // clicking a row's name opens its first event on screen (or its first event at all)
+  const firstOf = (c) => {
+    const [a, b] = range || [0, slots.length]
+    for (let j = a; j <= Math.min(b, slots.length - 1); j++) {
+      const e = BY_YEAR.get(slots[j].y).find((x) => x.col === c.id && (!matches || matches.has(x.id)))
+      if (e) return e
+    }
+    return SORTED.find((x) => x.col === c.id)
+  }
+
   // Jump to the picked event or year: sideways always, up or down only for an event that is out of sight.
   const jumped = useRef(false)
   useEffect(() => {
     const box = scroller.current
+    if (takeRestore(restore, box)) return
     const el = sel ? document.getElementById(`mh-ev-${sel}`) : activeYear ? document.getElementById(`mh-y-${activeYear}`) : null
     if (!el || !box) return
     const b = box.getBoundingClientRect(); const r = el.getBoundingClientRect()
@@ -291,22 +357,25 @@ function Track({ hidden, toggle, matches, sel, activeYear, selYear, related, sel
   }
   const up = () => { drag.current = null; scroller.current?.classList.remove('is-dragging') }
 
-  const lanes = COLUMNS.map((c, li) => [c, li + 3])
+  const visible = COLUMNS.map((c, li) => [c, li]).filter(([c]) => c.id === selCol || inView(c))
+  const lanes = visible.map(([c, li], k) => [c, k + 3, li])
+  const rowsEnd = lanes.length + 3
+  const quiet = COLUMNS.length - lanes.length
   return (
-    <div className="mh-scroll mh-tscroll" ref={scroller} onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up}>
+    <div className="mh-scroll mh-tscroll" ref={scroller} onScroll={onScroll} onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up}>
       {!slots.length && <p className="mh-empty">Nothing matches that search.</p>}
       {slots.length > 0 && (
-        <div className="mh-track" style={{ gridTemplateColumns: `var(--mh-lane) repeat(${slots.length}, ${SLOT_W}px)`, gridTemplateRows: `auto auto repeat(${COLUMNS.length}, auto)` }}>
+        <div className="mh-track" style={{ gridTemplateColumns: `var(--mh-lane) repeat(${slots.length}, ${SLOT_W}px)`, gridTemplateRows: `auto auto repeat(${Math.max(1, lanes.length)}, auto)` }}>
           {/* row backgrounds, period dividers and the picked year’s column sit behind the cards */}
           {lanes.map(([c, row]) => <div key={`bg${c.id}`} className={`mh-tbg${hidden.has(c.id) ? ' is-folded' : ''}`} style={{ gridRow: row, gridColumn: `2 / ${slots.length + 2}` }} />)}
           {slots.map((s, j) => (s.eraStart && j > 0) || s.century
-            ? <div key={`d${s.y}`} className={`mh-tdiv${s.eraStart ? ' is-era' : ''}`} style={{ gridRow: `2 / ${COLUMNS.length + 3}`, gridColumn: col(j) }} />
+            ? <div key={`d${s.y}`} className={`mh-tdiv${s.eraStart ? ' is-era' : ''}`} style={{ gridRow: `2 / ${rowsEnd}`, gridColumn: col(j) }} />
             : null)}
-          {activeJ >= 0 && <div className={`mh-thl${selYear ? ' is-picked' : ''}`} style={{ gridRow: `2 / ${COLUMNS.length + 3}`, gridColumn: col(activeJ) }} />}
+          {activeJ >= 0 && <div className={`mh-thl${selYear ? ' is-picked' : ''}`} style={{ gridRow: `2 / ${rowsEnd}`, gridColumn: col(activeJ) }} />}
 
           <div className="mh-tcorner" style={{ gridRow: '1 / 3', gridColumn: 1 }}>
             <span>Years →</span>
-            <small>{slots.length} years with events</small>
+            <small>{slots.length} years with events{quiet > 0 ? ` · ${quiet} quiet rows hidden here` : ''}</small>
           </div>
           {eras.map((er) => (
             <div key={`e${er.i}`} id={`mh-era-track-${er.i}`} className="mh-hera" style={{ gridRow: 1, gridColumn: `${col(er.a)} / ${col(er.b) + 1}` }} title={ERAS[er.i].blurb}>
@@ -326,11 +395,13 @@ function Track({ hidden, toggle, matches, sel, activeYear, selYear, related, sel
             </button>
           ))}
 
-          {lanes.map(([c, row], li) => {
+          {lanes.map(([c, row, li]) => {
             const folded = hidden.has(c.id)
+            const first = !folded && firstOf(c)
             const label = (
-              <button key={`l${c.id}`} className={`mh-lane${folded ? ' is-folded' : ''}`} style={{ gridRow: row, gridColumn: 1, '--c': c.color }}
-                onClick={() => toggle(c.id)} title={folded ? `Show ${c.label}` : `${c.label}. Click to fold this row.`}>
+              <button key={`l${c.id}`} className={`mh-lane${folded ? ' is-folded' : ''}${c.id === selCol ? ' is-on' : ''}`} style={{ gridRow: row, gridColumn: 1, '--c': c.color }}
+                onClick={() => (folded ? toggle(c.id) : first && select(first.id))}
+                title={folded ? `Show ${c.label}` : `${c.label}. Click to open its first event here${first ? ` (${first.y}: ${first.t})` : ''}.`}>
                 <span className="mh-lane__no">{String(li + 1).padStart(2, '0')}</span>
                 <span className="mh-lane__t">{folded ? c.short : c.label}</span>
                 {!folded && <small>from {FIRST.get(c.id)} · {COUNT.get(c.id)} events</small>}
@@ -355,7 +426,7 @@ function Track({ hidden, toggle, matches, sel, activeYear, selYear, related, sel
   )
 }
 
-function List({ hidden, toggle, setHidden, matches, sel, activeYear, selYear, related, select, selectYear }) {
+function List({ hidden, toggle, setHidden, matches, sel, activeYear, selYear, related, select, selectYear, restore }) {
   const scroller = useRef(null)
   const groups = useMemo(() => {
     const out = []
@@ -369,7 +440,7 @@ function List({ hidden, toggle, setHidden, matches, sel, activeYear, selYear, re
     }
     return out
   }, [hidden, matches])
-  useScrollToActive(scroller, sel, activeYear, [])
+  useScrollToActive(scroller, sel, activeYear, [], restore)
   return (
     <div className="mh-scroll mh-scroll--list" ref={scroller}>
       <div className="mh-chips">
@@ -416,7 +487,7 @@ function Minimised({ color, label, setMinimised }) {
   )
 }
 
-function Detail({ id, select, selectYear, close, minimised, setMinimised }) {
+function Detail({ id, select, selectYear, close, minimised, setMinimised, back, goBack }) {
   const e = BYID.get(id)
   const c = COL.get(e.col)
   const list = inCol(id)
@@ -442,6 +513,7 @@ function Detail({ id, select, selectYear, close, minimised, setMinimised }) {
     <aside className="mh-detail" style={{ '--c': c.color }} aria-label="Event details">
       <PanelTop color={c.color} tag={c.label} setMinimised={setMinimised} close={close} />
       <div className="mh-detail__body" ref={body}>
+        {back && <button className="mh-back" onClick={goBack} title="Back to the events of that year (Esc)">← Back to {back.y}</button>}
         <p className="mh-detail__when">
           <button onClick={() => selectYear(e.y)} title={`Everything in ${e.y}`}>{e.y}</button>
           {e.d && e.d !== String(e.y) && <span>{e.d}</span>}
@@ -473,7 +545,7 @@ function Detail({ id, select, selectYear, close, minimised, setMinimised }) {
   )
 }
 
-function YearPanel({ y, hidden, select, setYear, close, minimised, setMinimised }) {
+function YearPanel({ y, hidden, select, setYear, close, minimised, setMinimised, restore }) {
   const evs = BY_YEAR.get(y)
   const k = ERA_OF(y)
   const i = YEARS.indexOf(y)
@@ -481,7 +553,10 @@ function YearPanel({ y, hidden, select, setYear, close, minimised, setMinimised 
   const gg = GGS.filter((g) => g.y <= y && (g.y2 ?? g.y) >= y)
   const groups = COLUMNS.map((c) => [c, evs.filter((e) => e.col === c.id)]).filter(([, l]) => l.length)
   const body = useRef(null)
-  useEffect(() => { body.current?.scrollTo(0, 0) }, [y])
+  useEffect(() => {
+    const r = fresh(restore)
+    body.current?.scrollTo(0, r && r.y === y ? r.panel : 0)
+  }, [y]) // eslint-disable-line react-hooks/exhaustive-deps
 
   if (minimised) return <Minimised color="var(--accent)" label={`${y} · ${evs.length} event${evs.length > 1 ? 's' : ''}`} setMinimised={setMinimised} />
   return (
