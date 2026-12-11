@@ -1058,6 +1058,43 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .sp-countbox { background: var(--bg); border: 1px solid var(--line); border-radius: 9px; padding: 7px 4px; text-align: center; display: grid; gap: 2px; }
 .sp-countbox strong { font: 600 16px var(--sans); color: var(--text); }
 .sp-countbox span { font-size: 9.5px; line-height: 1.2; color: var(--text-3); }
+.sp-facts > div.has-cmp { grid-template-columns: 130px 1fr auto; align-items: start; }
+.sp-cmp { display: grid; place-items: center; width: 24px; height: 24px; margin: -3px -4px -3px 0; padding: 0; border: 1px solid transparent; border-radius: 6px; background: none; color: var(--text-3); cursor: pointer; }
+.sp-cmp:hover { color: var(--accent-2); border-color: var(--line-2); background: var(--surface); }
+.sp-cmp:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+/* all-states table for one profile figure, shown inside the state box in place of the profile */
+.sp[hidden] { display: none; }
+.cmp__head { padding-bottom: 12px; }
+.cmp__sorts { display: flex; gap: 4px; margin-top: 10px; padding: 3px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+.cmp__sorts button { flex: 1; height: 30px; border: 0; border-radius: 7px; background: none; color: var(--text-2); font: 500 12.5px var(--sans); cursor: pointer; }
+.cmp__sorts button:hover { color: var(--text); }
+.cmp__sorts button[aria-pressed="true"] { background: var(--bg-2); color: var(--text); box-shadow: 0 1px 2px rgba(0, 0, 0, 0.18), 0 0 0 1px var(--line-2); }
+.cmp__scroll { position: relative; flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: var(--line-2) transparent; }
+.cmp__table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.cmp__table thead th { position: sticky; top: 0; z-index: 1; background: var(--bg-2); padding: 8px 8px; text-align: left; font: 600 10.5px var(--label); letter-spacing: .06em; text-transform: uppercase; color: var(--text-3); border-bottom: 1px solid var(--line-2); }
+.cmp__table thead th span { text-transform: none; letter-spacing: 0; font-weight: 500; }
+.cmp__table th:first-child, .cmp__table td:first-child { padding-left: 16px; }
+.cmp__table th:last-child, .cmp__table td:last-child { padding-right: 16px; }
+.cmp__table tbody th, .cmp__table td { padding: 7px 8px; border-bottom: 1px solid var(--line); text-align: left; font-weight: 400; vertical-align: top; }
+.cmp__table tbody th button { padding: 0; border: 0; background: none; color: var(--text); font: inherit; text-align: left; cursor: pointer; }
+.cmp__table tbody th button:hover { color: var(--accent-2); text-decoration: underline; text-underline-offset: 2px; }
+.cmp__table tbody th em { display: block; font-style: normal; font-size: 11.5px; color: var(--text-3); }
+.cmp__num { text-align: right !important; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.cmp__rank { color: var(--text-2); width: 1%; }
+.cmp__none { color: var(--text-3); }
+.cmp__table tr.is-current th, .cmp__table tr.is-current td { background: color-mix(in srgb, var(--accent) 14%, transparent); font-weight: 600; }
+.cmp__table tr.is-current th:first-child { box-shadow: inset 3px 0 0 var(--accent); }
+.cmp__table tr.is-current th span { color: var(--accent-2); }
+.cmp__note { margin: 0; padding: 10px 16px 14px; font-size: 12px; line-height: 1.5; color: var(--text-3); }
+@media (max-width: 820px) {
+  .cmp__head { padding: 8px 14px 8px; }
+  .cmp__head .sp-back { margin-bottom: 2px; }
+  .cmp__head .sp-kind { display: none; }
+  .cmp__head h2 { font-size: 18px; }
+  .cmp__sorts { margin-top: 6px; }
+  .cmp__sorts button { height: 28px; }
+}
 .has-states .maplibregl-ctrl-bottom-right { right: 376px; transition: right 0.2s; }
 
 /* ------------------------------------------------------------------ command bar (Ctrl+Space) */

@@ -1,4 +1,6 @@
-import { useEffect, useState } from 'react'
+import { createContext, useCallback, useContext, useEffect, useLayoutEffect, useRef, useState } from 'react'
+import { useNavigate, useSearchParams } from 'react-router-dom'
+import CompareTable, { CompareIcon, METRICS } from './CompareTable.jsx'
 
 const cache = {}
 function getJSON(path) {
@@ -9,13 +11,21 @@ function getJSON(path) {
 const fmt = (v) => (typeof v === 'number' ? v.toLocaleString('en-IN') : v)
 const withRank = (value, rank) => (value === undefined || value === null || value === '' ? '' : rank ? `${value}  ·  rank ${rank}` : value)
 
+// Opens the all-states table for a row's figure (see CompareTable.jsx)
+const CompareCtx = createContext(null)
+
+// rows: [label, value, metric?]; a row with a metric id gets the table icon
 function Facts({ rows }) {
+  const openCompare = useContext(CompareCtx)
   const shown = rows.filter(([, v]) => v !== undefined && v !== null && v !== '' && !(Array.isArray(v) && !v.length))
   if (!shown.length) return null
   return (
     <dl className="sp-facts">
-      {shown.map(([k, v]) => (
-        <div key={k}><dt>{k}</dt><dd>{Array.isArray(v) ? v.join(', ') : fmt(v)}</dd></div>
+      {shown.map(([k, v, metric]) => (
+        <div key={k} className={metric && openCompare ? 'has-cmp' : undefined}>
+          <dt>{k}</dt><dd>{Array.isArray(v) ? v.join(', ') : fmt(v)}</dd>
+          {metric && openCompare && <CompareIcon metric={metric} label={k} onOpen={openCompare} />}
+        </div>
       ))}
     </dl>
   )
@@ -83,13 +93,50 @@ function useExtra(name) {
   return ex || {}
 }
 
-export default function StatePanel({ name, onBack, onPick, backLabel = '← All India' }) {
+export default function StatePanel({ name, onBack, onPick, onOpenState, backLabel = '← All India' }) {
   const [geo, setGeo] = useState(null)
   const [info, setInfo] = useState(null)
+  const [allInfo, setAllInfo] = useState(null)
+  // The all-states table for one figure replaces the profile in this box. It is kept in the
+  // URL (?cmp=lok_sabha) so the browser's Back closes it; the profile stays mounted (hidden),
+  // so open sections are kept, and its scroll and the page's scroll are restored on return.
+  const [params, setParams] = useSearchParams()
+  const navigate = useNavigate()
+  const compare = METRICS[params.get('cmp')] ? params.get('cmp') : null
+  const scrollRef = useRef(null)
+  const saved = useRef(null)
+  const pushed = useRef(false)
+  const openCompare = useCallback((metric) => {
+    saved.current = { box: scrollRef.current?.scrollTop ?? 0, page: window.scrollY }
+    pushed.current = true
+    setParams((p) => { p.set('cmp', metric); return p })
+  }, [setParams])
+  const closeCompare = useCallback(() => {
+    if (pushed.current) { pushed.current = false; navigate(-1) }
+    else setParams((p) => { p.delete('cmp'); return p }, { replace: true })
+  }, [navigate, setParams])
+  useLayoutEffect(() => {
+    if (compare || !saved.current) return
+    if (scrollRef.current) scrollRef.current.scrollTop = saved.current.box
+    window.scrollTo(0, saved.current.page)
+    saved.current = null
+  }, [compare])
+  useEffect(() => { if (!compare) pushed.current = false }, [compare])
+  // leaving this state (another state picked, or the box closed) drops the table from the URL
+  const dropCmp = useCallback(() => {
+    const p = new URLSearchParams(window.location.search)
+    if (!p.has('cmp')) return
+    p.delete('cmp')
+    const q = p.toString()
+    navigate({ pathname: window.location.pathname, search: q ? `?${q}` : '', hash: window.location.hash }, { replace: true })
+  }, [navigate])
+  useEffect(() => dropCmp, [dropCmp])
+  // a state picked in the table opens its profile, not its table
+  const pickFromTable = useCallback((n) => { pushed.current = false; dropCmp(); onOpenState?.(n) }, [dropCmp, onOpenState])
   const ex = useExtra(name)
   useEffect(() => {
     getJSON('/data/india/states_geo.json').then((d) => setGeo(d[name] || {}))
-    getJSON('/data/india/states_info.json').then((d) => setInfo(d[name] || {}))
+    getJSON('/data/india/states_info.json').then((d) => { setAllInfo(d); setInfo(d[name] || {}) })
   }, [name])
   if (!geo || !info) return <div className="sp"><p className="sp-empty">Loading…</p></div>
   const g = geo, s = info
@@ -99,7 +146,9 @@ export default function StatePanel({ name, onBack, onPick, backLabel = '← All 
   const relief = (...k) => (g.relief || []).filter((r) => k.includes(r.kind))
   const n = (arr) => arr?.length ?? 0
   return (
-    <div className="sp">
+    <CompareCtx.Provider value={openCompare}>
+    {compare && <CompareTable metric={compare} all={allInfo} current={name} onBack={closeCompare} onPickState={onOpenState ? pickFromTable : null} />}
+    <div className="sp" hidden={!!compare}>
       <div className="sp-head">
         {onBack && <button className="sp-back" onClick={onBack}>{backLabel}</button>}
         <p className="eyebrow sp-kind">{s.type || 'State / Union Territory'}{s.zone ? ` · ${s.zone} zone` : ''}</p>
@@ -108,34 +157,34 @@ export default function StatePanel({ name, onBack, onPick, backLabel = '← All 
         <Counts items={[['National Parks', n(g.national_parks)], ['Tiger Reserves', n(g.tiger_reserves)],
           ['Wildlife Sanctuaries', s.wls_count], ['Ramsar sites', n(g.ramsar_sites)], ['Biosphere Reserves', n(g.biosphere_reserves)]]} />
       </div>
-      <div className="sp-scroll">
+      <div className="sp-scroll" ref={scrollRef}>
         <Section title="Overview" open>
           <Facts rows={[
             ['Capital', s.capital], ['Largest city', s.largest_city], ['Formed', s.formed],
-            ['Area', withRank(s.area_km2 ? `${fmt(s.area_km2)} km²` : '', s.area_rank)],
-            ['Population (2011)', withRank(s.population ? fmt(s.population) : '', s.population_rank)],
-            ['Density', withRank(s.density ? `${fmt(s.density)} /km²` : '', s.density_rank)],
-            ['Districts', s.districts], ['Official language(s)', s.languages], ['Additional official', s.languages_additional],
+            ['Area', withRank(s.area_km2 ? `${fmt(s.area_km2)} km²` : '', s.area_rank), 'area'],
+            ['Population (2011)', withRank(s.population ? fmt(s.population) : '', s.population_rank), 'population'],
+            ['Density', withRank(s.density ? `${fmt(s.density)} /km²` : '', s.density_rank), 'density'],
+            ['Districts', s.districts, 'districts'], ['Official language(s)', s.languages], ['Additional official', s.languages_additional],
           ]} />
         </Section>
         <Section title="Polity & Constitution">
           <Facts rows={[
-            ['Legislative Assembly', s.assembly_seats ? `${s.assembly_seats} seats` : ''], ['Legislative Council', s.council],
-            ['Lok Sabha seats', s.lok_sabha], ['Rajya Sabha seats', s.rajya_sabha], ['High Court', s.high_court],
+            ['Legislative Assembly', s.assembly_seats ? `${s.assembly_seats} seats` : '', 'assembly'], ['Legislative Council', s.council],
+            ['Lok Sabha seats', s.lok_sabha, 'lok_sabha'], ['Rajya Sabha seats', s.rajya_sabha, 'rajya_sabha'], ['High Court', s.high_court],
             ['Fifth Schedule (Scheduled Areas)', s.fifth_schedule], ['Sixth Schedule (tribal areas)', s.sixth_schedule],
           ]} />
         </Section>
         <Section title="Economy">
           <Facts rows={[
-            ['GSDP 2025 (nominal)', withRank(s.gsdp_usd_bn ? `US$ ${fmt(s.gsdp_usd_bn)} bn` : '', s.gsdp_rank)],
-            ['Share of all-state GSDP', s.gsdp_share !== undefined ? `${s.gsdp_share}%` : ''], ['Nominal growth', s.gsdp_growth],
+            ['GSDP 2025 (nominal)', withRank(s.gsdp_usd_bn ? `US$ ${fmt(s.gsdp_usd_bn)} bn` : '', s.gsdp_rank), 'gsdp'],
+            ['Share of all-state GSDP', s.gsdp_share !== undefined ? `${s.gsdp_share}%` : '', 'gsdp_share'], ['Nominal growth', s.gsdp_growth, 'gsdp_growth'],
           ]} />
         </Section>
         <Section title="People">
           <Facts rows={[
-            ['Literacy (Census 2011)', withRank(s.literacy ? `${s.literacy}%` : '', s.literacy_rank)],
+            ['Literacy (Census 2011)', withRank(s.literacy ? `${s.literacy}%` : '', s.literacy_rank), 'literacy'],
             ['Fully literate (ULLAS)', s.fully_literate || (s.type ? 'Not yet declared' : '')],
-            ['Sex ratio (2011)', s.sex_ratio ? `${s.sex_ratio} females / 1000 males` : ''],
+            ['Sex ratio (2011)', s.sex_ratio ? `${s.sex_ratio} females / 1000 males` : '', 'sex_ratio'],
           ]} />
         </Section>
         <Section title="State symbols & culture">
@@ -177,29 +226,29 @@ export default function StatePanel({ name, onBack, onPick, backLabel = '← All 
         <Section title="Volcanoes" count={n(ex.volcanoes)}>{ex.volcanoes?.length ? <List items={ex.volcanoes} onPick={onPick} detail={(it) => it.activity} /> : null}</Section>
         <Section title="Borders, coast & ports">
           <Facts rows={[['Bordering states / UTs', g.neighbours], ['Bordering countries', g.countries],
-            ['Coastline', withRank(s.coastline_km ? `${fmt(s.coastline_km)} km` : '', s.coastline_rank)],
+            ['Coastline', withRank(s.coastline_km ? `${fmt(s.coastline_km)} km` : '', s.coastline_rank), 'coastline'],
             ['Major ports', s.ports_major], ['Other ports', s.ports_other]]} />
         </Section>
         <Section title="Forests & protected areas">
           {s.isfr ? (
             <>
               <Facts rows={[
-                ['Forest cover', withRank(cover(s.isfr.forest_km2, s.isfr.forest_pct), s.isfr.forest_rank)],
-                ['Tree cover', withRank(cover(s.isfr.tree_km2, s.isfr.tree_pct), s.isfr.tree_rank)],
-                ['Forest + tree cover', withRank(cover(s.isfr.total_km2, s.isfr.total_pct), s.isfr.total_rank)],
-                ['Mangrove cover', s.isfr.mangrove_km2 ? withRank(`${fmt(s.isfr.mangrove_km2)} km²`, s.isfr.mangrove_rank) : 'None recorded'],
-                ['Wildlife Sanctuaries', s.wls_count]]} />
+                ['Forest cover', withRank(cover(s.isfr.forest_km2, s.isfr.forest_pct), s.isfr.forest_rank), 'forest'],
+                ['Tree cover', withRank(cover(s.isfr.tree_km2, s.isfr.tree_pct), s.isfr.tree_rank), 'tree'],
+                ['Forest + tree cover', withRank(cover(s.isfr.total_km2, s.isfr.total_pct), s.isfr.total_rank), 'forest_tree'],
+                ['Mangrove cover', s.isfr.mangrove_km2 ? withRank(`${fmt(s.isfr.mangrove_km2)} km²`, s.isfr.mangrove_rank) : 'None recorded', 'mangrove'],
+                ['Wildlife Sanctuaries', s.wls_count, 'wls']]} />
               <p className="sp-note">Percentages are of the {s.type === 'Union Territory' ? 'UT' : 'state'}&apos;s
                 geographical area; forest and tree cover ranks are by that percentage, mangrove rank by area.
                 {!s.isfr.geo_area_km2 && ' No separate geographical area is given for Jammu & Kashmir and Ladakh (only the unified 2,22,236 km²), so no percentage or rank is shown.'}</p>
             </>
           ) : (
             <Facts rows={[['Forest cover', withRank(s.forest_pct ? `${s.forest_pct}% of area` : '', s.forest_rank)],
-              ['Wildlife Sanctuaries', s.wls_count]]} />
+              ['Wildlife Sanctuaries', s.wls_count, 'wls']]} />
           )}
         </Section>
         <Section title="Highest point">
-          <Facts rows={[['Peak', s.highest_point], ['Elevation', s.highest_point_m ? `${fmt(s.highest_point_m)} m` : '']]} />
+          <Facts rows={[['Peak', s.highest_point], ['Elevation', s.highest_point_m ? `${fmt(s.highest_point_m)} m` : '', 'elevation']]} />
           {s.highest_point_note && <p className="sp-note">{s.highest_point_note}</p>}
         </Section>
         <Section title="Rivers" count={n(g.rivers)}><List items={g.rivers} onPick={onPick} detail={km} /></Section>
@@ -228,5 +277,6 @@ export default function StatePanel({ name, onBack, onPick, backLabel = '← All 
         </Section>
       </div>
     </div>
+    </CompareCtx.Provider>
   )
 }

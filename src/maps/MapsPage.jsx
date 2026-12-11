@@ -839,7 +839,7 @@ export default function MapsPage() {
               <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="m6 4 4 4-4 4M13 3v10" /></svg>
             </button>
           </div>
-          {activeState && <StatePanel key={activeState} name={activeState} onPick={pickByName} />}
+          {activeState && <StatePanel key={activeState} name={activeState} onPick={pickByName} onOpenState={openState} />}
           <p className="state-side__hint">Double-click more states to compare; click anywhere outside them to clear. The panel shows the most recently picked one.</p>
         </aside>
       )}
