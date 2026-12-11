@@ -319,7 +319,7 @@ export default function MapsPage() {
       'w-straits-pt', 'w-straits-label', 'state-labels', 'country-labels']) if (map.getLayer(id)) map.moveLayer(id)
     // spread labels (HQ cities) and the India map's soils / kingdoms go above everything
     for (const it of items) if ((it.spreadLabels || (region === 'india' && it.labelOverlap)) && map.getLayer(`${it.id}-label`)) map.moveLayer(`${it.id}-label`)
-    // India map: invisible marker blockers sit above every label, so no name is placed over an icon
+    // invisible marker blockers sit above every label, so no name is placed over an icon
     for (const it of items) if (map.getLayer(`${it.id}-block`)) map.moveLayer(`${it.id}-block`)
 
     const clickable = items.flatMap((it) => (it.base ? [] : interactiveIds(it)))

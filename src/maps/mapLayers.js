@@ -200,9 +200,9 @@ export function addIcons(map) {
 export const isBadge = (item) => !!(item.pts && item.icon && item.icon.startsWith('sign-'))
 const BADGE_R = ['interpolate', ['linear'], ['zoom'], 3, 8, 5, 10, 8, 13, 12, 15]
 
-// India map: an invisible copy of each marker sits above every label, so names find space around icons
-// instead of covering them. Only badges and plain dots (dots that turn into shapes when zoomed in are left out)
-const blocks = (item) => !item.id.startsWith('w-') && !!item.pts && (isBadge(item) || (!item.icon && !item.poly))
+// an invisible copy of each marker sits above every label, so names find space around icons instead of
+// covering them. Only badges and plain dots (dots that turn into shapes when zoomed in are left out)
+const blocks = (item) => !!item.pts && (isBadge(item) || (!item.icon && !item.poly))
 
 export function layerIds(item) {
   const ids = []
