@@ -14,16 +14,16 @@ const VERDICT = {
   strong: { label: 'Use it', tone: 'good', group: 'use', text: 'Works most of the time.' },
   useful: { label: 'Tie-breaker', tone: 'ok', group: 'use', text: 'Works more often than not. Use it when you’re stuck between two options.' },
   signal: { label: 'Just a hint', tone: 'warn', group: 'careful', text: 'Makes a statement a bit suspicious, but it’s still wrong about half the time. Don’t cut an option on this alone.' },
-  weak: { label: 'Doesn’t work', tone: 'muted', group: 'skip', text: 'Does no better than not using it.' },
+  weak: { label: 'Last resort', tone: 'muted', group: 'skip', text: 'Barely better than a blind guess. Use it only when nothing else is left.' },
   fails: { label: 'Backfires', tone: 'bad', group: 'skip', text: 'You’d do better without it. Avoid it.' },
-  'too-few': { label: 'Not enough data', tone: 'muted', group: 'unclear', text: 'UPSC hasn’t used this pattern enough to tell, even where the numbers look good.' },
+  'too-few': { label: 'Unproven', tone: 'muted', group: 'unclear', text: 'UPSC hasn’t used this pattern often enough to tell, even where the numbers look good.' },
 }
 const ORDER = ['strong', 'useful', 'signal', 'weak', 'fails', 'too-few']
 const TABS = [
   { id: 'use', label: 'Use these', hint: 'They do clearly better than not using a trick at all.' },
   { id: 'careful', label: 'Be careful', hint: 'A hint at best. Don’t cut options on these alone.' },
-  { id: 'skip', label: 'Skip these', hint: 'Popular, but the answer keys say they don’t work.' },
-  { id: 'unclear', label: 'Not enough data', hint: 'UPSC has used these too rarely to judge.' },
+  { id: 'skip', label: 'Last resort', hint: 'Popular, but the answer keys say they barely beat a blind guess, and the ones marked “Backfires” do worse. Use them only when nothing else is left.' },
+  { id: 'unclear', label: 'Unproven', hint: 'UPSC has used these too rarely to judge. Some look good, but on so few PYQs that could be luck.' },
 ]
 const SOURCE = (t) => (t.found ? 'Found in the data' : 'Common trick')
 const LETTER = ['a', 'b', 'c', 'd']
@@ -75,7 +75,7 @@ export default function Tricks() {
         <div className="tkl__stats">
           <span><b>{meta.questions.toLocaleString('en-IN')}</b> PYQs checked</span>
           <span><b>{inTab('use').length}</b> tricks that work</span>
-          <span><b>{inTab('skip').length}</b> that don’t</span>
+          <span><b>{inTab('skip').length}</b> last resorts</span>
         </div>
       </section>
 
@@ -148,6 +148,8 @@ export default function Tricks() {
       </div>
 
       {data.combine && <Combine c={data.combine} />}
+      {data.combine?.marks && <Marks m={data.combine.marks} score={data.combine.score_wording} />}
+      <IfUpscChanges ext={ext} scoreByYear={data.combine?.score_by_year} base={meta.base_true} />
 
       <section className="tkl__final" id="practice">
         <div>
@@ -206,12 +208,10 @@ function Example({ t }) {
 // using several tricks on one question
 function Combine({ c }) {
   const cut = c.cut_wording
-  const ex = c.example
-  const L = ['a', 'b', 'c', 'd']
   return (
     <section className="tkl__combine" id="combine">
       <h2 className="tk__h2">Using more than one trick on a question</h2>
-      <p className="tk__sub">Many questions trigger two or three tricks at once. How you combine them matters more than which tricks you use.</p>
+      <p className="tk__sub">Many questions trigger two or three tricks at once. How you combine them matters more than which tricks you use. Below the two boxes, both ways are worked through step by step on real PYQs.</p>
 
       <div className="tkl__vs">
         <div className="tkl__way is-bad">
@@ -231,29 +231,9 @@ function Combine({ c }) {
         </div>
       </div>
 
-      {c.overlap && <Overlap o={c.overlap} score={c.score_wording} byYear={c.score_by_year} />}
+      {c.walks?.length > 0 && <StepByStep walks={c.walks} />}
 
-      {ex?.q && (
-        <div className="tkl__worked">
-          <h3>Worked example · <QLink id={ex.q} year={ex.year} /></h3>
-          <ol className="tkl__worked-flags">
-            {ex.flags.map((f) => (
-              <li key={f.i}>
-                <span className="tkl__worked-n">{['I', 'II', 'III', 'IV'][f.i] || f.i + 1}</span>
-                <span>“{f.text}”<br /><small>{f.by[0]} → says <b>{f.says ? 'true' : 'false'}</b></small></span>
-              </li>
-            ))}
-          </ol>
-          <div className="tkl__worked-scores">
-            {ex.options.map((o, k) => (
-              <span key={k} className={k === ex.answer ? 'is-answer' : ''}>
-                ({L[k]}) {o.text} <b>{o.score > 0 ? `+${o.score}` : o.score}</b>
-              </span>
-            ))}
-          </div>
-          <p className="tk__note">({L[ex.answer]}) scores highest, and it was the answer.</p>
-        </div>
-      )}
+      {c.overlap && <Overlap o={c.overlap} score={c.score_wording} byYear={c.score_by_year} />}
 
       {c.fights?.length > 0 && (
         <div className="tkl__fights" id="disagree">
@@ -281,6 +261,321 @@ function Combine({ c }) {
 }
 
 const pc = (a, b) => (b ? Math.round((100 * a) / b) : 0)
+
+// friendly tab names for the worked examples, in teaching order
+const WALK_TABS = {
+  simple: 'The basics', 'cut-fails': 'Why cutting fails', 'cut-empty': 'When cutting leaves nothing', three: 'Every statement flagged',
+  clash: 'Two tricks disagree', neg: '“NOT correct” questions', miss: 'When it goes wrong',
+}
+const ROMAN_N = ['I', 'II', 'III', 'IV', 'V']
+const signed = (n) => (n > 0 ? `+${n}` : n === 0 ? '0' : `−${-n}`)
+
+// both ways (cut with every trick, then score the options) on real PYQs, one step at a time
+function StepByStep({ walks }) {
+  const [at, setAt] = useState(0)
+  const [step, setStep] = useState(0)
+  const w = walks[at]
+  const roman = w.options.some((o) => /\bI\b|\bII\b/.test(o.text))
+  const name = (i) => `Statement ${roman ? ROMAN_N[i] : i + 1}`
+  const live = w.flags.filter((f) => !f.clash)
+  const kept = w.options.map((o, k) => k).filter((k) => !w.options[k].cut)
+  const top = Math.max(...w.options.map((o) => o.score))
+  const STEPS = ['Read the question', 'Note what each trick says', 'Way 1: cut', 'Way 2: score', 'Check the answer key']
+  const pick = (k) => { setAt(k); setStep(0) }
+  // why an option gets cut: the first flagged statement it disagrees with
+  const why = (o) => {
+    const f = live.find((x) => o.says[x.i] !== x.by[0].says)
+    return f && `treats ${name(f.i).toLowerCase()} as ${o.says[f.i] ? 'correct' : 'wrong'}, but the trick says ${f.by[0].says ? 'correct' : 'wrong'}`
+  }
+  return (
+    <div className="tkl__sbs" id="step-by-step">
+      <h3>See both ways, step by step</h3>
+      <p className="tk__sub">Real PYQs, worked out both ways. Start with “The basics”, then see what goes wrong when you cut.</p>
+      <div className="tkl__sbs-tabs" role="tablist" aria-label="Worked examples">
+        {walks.map((x, k) => (
+          <button key={x.q} type="button" role="tab" aria-selected={k === at} onClick={() => pick(k)}>
+            <span>{k + 1}</span>{WALK_TABS[x.tag] || x.head}
+          </button>
+        ))}
+      </div>
+
+      <div className="tkl__sbs-card">
+        <ol className="tkl__sbs-steps" aria-label="Steps">
+          {STEPS.map((s, k) => (
+            <li key={s} className={k === step ? 'is-on' : k < step ? 'is-done' : ''}>
+              <button type="button" onClick={() => setStep(k)}><b>{k + 1}</b>{s}</button>
+            </li>
+          ))}
+        </ol>
+
+        <div className="tkl__sbs-body">
+          <p className="tkl__sbs-q"><QLink id={w.q} year={w.year} /> {w.stem}</p>
+
+          {step === 0 && (
+            <>
+              <ul className="tkl__sbs-flags">
+                {w.flags.map((f) => <li key={f.i}><b>{name(f.i)}</b> “{f.text}”</li>)}
+              </ul>
+              {w.options.length === 4 && <p className="tkl__sbs-opts">{w.options.map((o, k) => <span key={k}>({LETTER[k]}) {o.text}</span>)}</p>}
+              <p className="tkl__sbs-tip">
+                Only the statements a working trick flags are shown.
+                {' '}Any other statement in the question gets no say in the tricks; leave it to what you know.
+                {w.neg && <><br /><b>Careful: this question asks which are NOT correct.</b> Here an option that lists a statement is calling it wrong.</>}
+              </p>
+            </>
+          )}
+
+          {step === 1 && (
+            <>
+              <ul className="tkl__sbs-flags">
+                {w.flags.map((f) => (
+                  <li key={f.i} className={f.clash ? 'is-clash' : ''}>
+                    <b>{name(f.i)}</b>
+                    {f.by.map((b, k) => <span key={k} className="tkl__sbs-said">{b.trick} → says <em className={b.says ? 'is-t' : 'is-f'}>{b.says ? 'correct' : 'wrong'}</em></span>)}
+                    {f.clash && <span className="tkl__sbs-note">The tricks disagree, so leave this statement out. Neither wins by default.</span>}
+                  </li>
+                ))}
+              </ul>
+              <p className="tkl__sbs-tip">Write this down next to each statement, like “2 ✗ (only)”. It takes seconds and you use it for both ways.</p>
+            </>
+          )}
+
+          {step === 2 && (
+            <>
+              <p className="tkl__sbs-lead">Go through the options. Cross out any option that goes against even one trick.</p>
+              <ul className="tkl__sbs-cut">
+                {w.options.map((o, k) => (
+                  <li key={k} className={o.cut ? 'is-cut' : 'is-kept'}>
+                    <span className="tkl__sbs-opt">({LETTER[k]}) {o.text}</span>
+                    <span>{o.cut ? `✗ ${why(o)}` : '✓ agrees with every trick'}</span>
+                  </li>
+                ))}
+              </ul>
+              <p className="tkl__sbs-tip">
+                {kept.length === 0 ? 'Every option is crossed out. You are stuck, with no option left to mark.'
+                  : kept.length === 1 ? `Only (${LETTER[kept[0]]}) is left, so cutting picks (${LETTER[kept[0]]}).`
+                    : `${kept.length} options are left; you would guess between ${kept.map((k) => `(${LETTER[k]})`).join(' and ')}.`}
+                {' '}Keep this in mind; the answer comes in step 5.
+              </p>
+            </>
+          )}
+
+          {step === 3 && (
+            <>
+              <p className="tkl__sbs-lead">
+                Now score instead. For each option and each flagged statement: <b>+1</b> if the option agrees with the trick, <b>−1</b> if it goes against it. Add up each row.
+              </p>
+              <div className="tkl__sbs-grid">
+                <table>
+                  <thead>
+                    <tr><th scope="col">Option</th>{w.flags.map((f) => <th key={f.i} scope="col">{roman ? ROMAN_N[f.i] : f.i + 1}<small>{f.clash ? 'left out' : f.by[0].says ? 'trick: correct' : 'trick: wrong'}</small></th>)}<th scope="col">Score</th></tr>
+                  </thead>
+                  <tbody>
+                    {w.options.map((o, k) => (
+                      <tr key={k} className={o.score === top ? 'is-top' : ''}>
+                        <th scope="row">({LETTER[k]}) {o.text}</th>
+                        {w.flags.map((f) => {
+                          const v = f.clash ? 0 : o.says[f.i] === f.by[0].says ? 1 : -1
+                          return <td key={f.i} className={v > 0 ? 'is-p' : v < 0 ? 'is-m' : ''}>{f.clash ? '–' : signed(v)}</td>
+                        })}
+                        <td><b>{signed(o.score)}</b></td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <p className="tkl__sbs-tip">
+                {w.pick != null ? <>The top score is <b>({LETTER[w.pick]}) {w.options[w.pick].text}</b> with {signed(top)}, so scoring picks ({LETTER[w.pick]}).</>
+                  : 'Two options tie for the top score: the tricks can’t separate them, so use what you know.'}
+                {' '}An option is never thrown out for one disagreement; it just scores lower.
+              </p>
+            </>
+          )}
+
+          {step === 4 && (
+            <>
+              <p className="tkl__sbs-key">Answer key: <b>({LETTER[w.answer]}) {w.options[w.answer].text}</b></p>
+              <ul className="tkl__sbs-flags">
+                {w.flags.map((f) => <li key={f.i}><b>{name(f.i)}</b> was <em className={f.true ? 'is-t' : 'is-f'}>{f.true ? 'correct' : 'wrong'}</em>{!f.clash && (f.by[0].says === f.true ? ' — the trick was right.' : ' — the trick slipped here.')}</li>)}
+              </ul>
+              <div className="tkl__sbs-result">
+                <p className={kept.includes(w.answer) && kept.length === 1 ? 'is-good' : kept.includes(w.answer) ? 'is-ok' : 'is-bad'}>
+                  <b>Cutting:</b> {kept.length === 0 ? 'crossed out all four, the answer too.'
+                    : !kept.includes(w.answer) ? `threw out the answer and kept (${kept.map((k) => LETTER[k]).join(', ')}).`
+                      : kept.length === 1 ? 'got it.' : `kept the answer, but you had to guess among ${kept.length}.`}
+                </p>
+                <p className={w.pick === w.answer ? 'is-good' : 'is-bad'}>
+                  <b>Scoring:</b> {w.pick === w.answer ? 'got it.' : w.pick == null ? 'tied, so no pick.' : `picked (${LETTER[w.pick]}), which was wrong.`}
+                </p>
+              </div>
+              <p className="tkl__sbs-tip">{WALK_LESSON[w.tag]}</p>
+            </>
+          )}
+        </div>
+
+        <div className="tkl__sbs-nav">
+          <button type="button" className="btn" disabled={step === 0} onClick={() => setStep(step - 1)}>← Back</button>
+          {step < STEPS.length - 1
+            ? <button type="button" className="btn btn--primary" onClick={() => setStep(step + 1)}>Next: {STEPS[step + 1].toLowerCase()} →</button>
+            : at < walks.length - 1
+              ? <button type="button" className="btn btn--primary" onClick={() => pick(at + 1)}>Next example: {WALK_TABS[walks[at + 1].tag] || walks[at + 1].head} →</button>
+              : <button type="button" className="btn" onClick={() => pick(0)}>Start again</button>}
+        </div>
+      </div>
+    </div>
+  )
+}
+
+const WALK_LESSON = {
+  simple: 'Here both ways agree. The difference shows up when a trick slips, as in the next example.',
+  'cut-fails': 'One trick slipped, and cutting let that one slip throw out the answer. Scoring only marked the answer down by one, and the other tricks outvoted the slip.',
+  'cut-empty': 'One trick slipped (it called the correct statement wrong), so cutting crossed out every option. Scoring still ranked the answer first, because it agreed with more tricks than it disagreed with.',
+  three: 'With every statement flagged, scoring gives a clear winner. Even so, read the statements: if you know one fact, it beats every trick.',
+  clash: 'When two tricks say opposite things about the same statement, leave that statement out of the scores and let the other flags decide.',
+  neg: 'In a “NOT correct” question, flip it: the statements the tricks call wrong are the ones the answer should list.',
+  miss: 'The only trick that fired slipped, so both ways failed. One trick on its own is a hint, not proof. That is why scoring is right about half the time, not every time.',
+}
+
+// can tricks alone still earn marks? +2 right, -2/3 wrong
+function Marks({ m, score }) {
+  const g = m.groups
+  const rows = [
+    ['use', 'Use these'], ['careful', 'Be careful'], ['skip', 'Last resort'], ['unclear', 'Unproven'],
+  ].filter(([k]) => g[k]?.cut?.questions)
+  const lr = m.per_trick.filter((x) => x.group === 'skip')
+  const un = m.per_trick.filter((x) => x.group === 'unclear')
+  const sign = (v) => (v > 0 ? `+${v.toFixed(1)}` : v.toFixed(1))
+  return (
+    <section className="tkl__marks" id="marks">
+      <h2 className="tk__h2">Can tricks alone still earn marks?</h2>
+      <p className="tk__sub">
+        A right answer earns {m.right} marks and a wrong one costs a third of that ({m.wrong}). So a guess pays off only if it is right <b>more than 1 time in 4</b>.
+        A blind guess among four options is right exactly 1 time in 4, so on average it earns nothing and loses nothing.
+      </p>
+
+      <div className="tkl__marks-steps">
+        <div><b>1</b><p>Take every statement question where the tricks in a group flag something.</p></div>
+        <div><b>2</b><p>Cross out the options those tricks rule out, then pick one of the rest at random.</p></div>
+        <div><b>3</b><p>Add +{m.right} for each right answer and −{m.wrong} for each wrong one, and scale it to 10 questions.</p></div>
+      </div>
+
+      <div className="tkl__overlap-table">
+        <table>
+          <thead><tr><th scope="col">Tricks used</th><th scope="col">Questions</th><th scope="col">Right</th><th scope="col">Marks per 10 questions</th></tr></thead>
+          <tbody>
+            {rows.map(([k, label]) => (
+              <tr key={k}>
+                <td>{label}</td>
+                <td>{g[k].cut.questions}</td>
+                <td>{Math.round(g[k].cut.rate)}%</td>
+                <td className={g[k].cut.per10 >= 1 ? 'is-p' : g[k].cut.per10 < 0 ? 'is-m' : ''}><b>{sign(g[k].cut.per10)}</b></td>
+              </tr>
+            ))}
+            <tr className="is-ref"><td>Blind guess</td><td>–</td><td>25%</td><td><b>0.0</b></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p className="tk__note">
+        This counts every question a group flags, even when its tricks leave two or three options and you have to guess among them. That is why “Use these” is
+        right {Math.round(g.use.cut.rate)}% of the time here, against {Math.round(score.rate)}% for scoring above, which counts only the questions where one option clearly scores highest.
+      </p>
+
+      <div className="tkl__marks-say">
+        <p><b>Last resort tricks, on statement questions:</b> about {sign(g.skip.cut.per10)} marks per 10 questions. On average that is almost exactly what a blind guess earns.
+          You end up close to zero, not clearly in profit, and some of these tricks are below zero on their own (list below). So yes, you can end slightly positive, but only by luck;
+          they add risk, not marks.</p>
+        <p><b>Unproven tricks:</b> {sign(g.unclear.cut.per10)} per 10 looks good, but it comes from only {g.unclear.cut.questions} questions over 16 years. A handful of lucky
+          questions can make that number. Treat them like last resorts until UPSC has used them more.</p>
+        <p><b>What beats both:</b> real knowledge that rules out even one option. With one option gone, a guess among three earns about +2.2 per 10 questions;
+          with two gone, a guess between two earns about +6.7. That is more than any last-resort or unproven trick.</p>
+      </div>
+
+      <details className="tkl__more">
+        <summary>Each last-resort and unproven trick on its own</summary>
+        <div className="tkl__marks-list">
+          {[['Last resort', lr], ['Unproven', un]].map(([h, list]) => (
+            <div key={h}>
+              <h4>{h}</h4>
+              <ul>{list.map((x) => (
+                <li key={x.trick}><span>{x.trick}</span><small>{x.questions} {qn(x.questions)}, right {Math.round(x.rate)}%</small>
+                  <b className={x.per10 > 0 ? 'is-p' : x.per10 < 0 ? 'is-m' : ''}>{sign(x.per10)}</b></li>
+              ))}</ul>
+            </div>
+          ))}
+        </div>
+        <p className="tk__note">Marks per 10 questions. Option-picking tricks count the option they pick; statement tricks cut and guess among the rest. Below 20 questions, the number is mostly luck.</p>
+      </details>
+    </section>
+  )
+}
+
+// what happens to all of this if UPSC changes how it writes questions
+function IfUpscChanges({ ext, scoreByYear, base }) {
+  const late = scoreByYear?.[scoreByYear.length - 1]
+  const mid = scoreByYear?.[scoreByYear.length - 2]
+  const extLate = ext?.by_year?.[ext.by_year.length - 1]
+  return (
+    <section className="tkl__change" id="if-upsc-changes">
+      <h2 className="tk__h2">What if UPSC reads pages like this and changes the pattern?</h2>
+      <p className="tk__sub">
+        It can, and in part it already has. To see what a change would break, first ask why these tricks work at all.
+      </p>
+
+      <h3>Why the tricks work in the first place</h3>
+      <p>
+        UPSC has to make about three of every four options wrong. Usually it does that by changing a correct statement slightly.
+        The easiest ways to do that leave marks behind:
+      </p>
+      <ul className="tkl__change-list">
+        <li><b>It adds a word that overreaches.</b> “Some listed companies” becomes “<i>all</i> listed companies”. That is why “only / all / never” statements are usually wrong.</li>
+        <li><b>It swaps who does what.</b> The RBI’s job is given to SEBI, or one ministry’s scheme to another ministry.</li>
+        <li><b>It adds a second fact that is wrong.</b> A correct first half, then “while…” or “but…” carrying the error.</li>
+        <li><b>True statements are written carefully.</b> The key has to survive objections from lakhs of candidates, so a statement meant to be true is hedged: “may”, “can”, “generally”.</li>
+      </ul>
+
+      <h3>What UPSC could do, and what that would mean</h3>
+      <div className="tkl__change-grid">
+        <div>
+          <h4>1. Put absolute words in correct statements</h4>
+          <p>Write true statements like “A Money Bill can be introduced <i>only</i> in the Lok Sabha”, and false ones without “only” or “all”.</p>
+          <p className="tkl__change-so"><b>The catch:</b> this needs facts that really are absolute, and there aren’t many. It already happens sometimes, which is why
+            the “only / all / never” trick is right about {extLate ? Math.round(extLate.rate) : 60}% of the time in recent papers, not 100%.</p>
+        </div>
+        <div>
+          <h4>2. Hide the error in soft wording</h4>
+          <p>Write wrong statements with “may” or “can”.</p>
+          <p className="tkl__change-so"><b>The catch:</b> “X can do Y” is hard to prove wrong: one example makes it true. A wrong statement with “can” invites objections to the key,
+            so UPSC can only do this with facts that are clearly impossible.</p>
+        </div>
+        <div>
+          <h4>3. Change the format so options can’t be cut</h4>
+          <p>This has already happened. In 2023, “how many of the above are correct” took 47 of 100 questions and the new Statement I / II (assertion–reason) format took 18.
+            Neither lets you cut options using one statement, so tricks help less.</p>
+          <p className="tkl__change-so"><b>What followed:</b> by 2026 the paper swung back to classic “which statements” questions (63 of 100). Scoring the options was right
+            {' '}{late ? `${Math.round(late.rate)}% in ${late.from}–${String(late.to).slice(2)}` : 'less often'}{mid ? `, down from ${Math.round(mid.rate)}% in ${mid.from}–${String(mid.to).slice(2)}` : ''},
+            still well above the 25% of a blind guess.</p>
+        </div>
+        <div>
+          <h4>4. Make the correct-answer pattern random</h4>
+          <p>Use “all correct” and “none correct” as often as “two correct”, so “lean true” and “usually two are right” stop working.</p>
+          <p className="tkl__change-so"><b>The catch:</b> this is the easiest change for UPSC, and the first that would bite. Watch the “Which option is usually right?” numbers for the latest
+            year; if “none correct” starts to win, the leaning rules have stopped working.</p>
+        </div>
+      </div>
+
+      <h3>How to stay safe either way</h3>
+      <ul className="tkl__rules">
+        <li><b>The page re-checks every year.</b> Each card’s “See the proof” shows how the trick did in each four-year block, and new answer keys are added when they come out.
+          If a trick drops toward its “without the trick” number ({Math.round(base)}% for “lean true”), it has stopped working.</li>
+        <li><b>Tricks tied to how facts are written last longest.</b> Absolute words being rarely exactly true is a fact about knowledge, not a UPSC habit. Habits like letter
+          patterns and option length are the first to go, and most of them already don’t work.</li>
+        <li><b>Never let a trick overrule what you know.</b> If UPSC flips a pattern, the student who used tricks only as a tie-breaker loses a mark or two;
+          the student who answered whole questions on tricks loses many.</li>
+        <li><b>Trust tricks less in a new format.</b> In the first year of a new format, there is no answer-key evidence yet. Answer those questions on knowledge alone.</li>
+      </ul>
+    </section>
+  )
+}
 
 // how often tricks pile up on one question, whether they agree, how that went over the years, real examples, rules of thumb
 function Overlap({ o, score, byYear }) {
@@ -334,7 +629,7 @@ function Overlap({ o, score, byYear }) {
         <li><b>Flip it for “NOT correct” questions.</b> The statements the tricks call false are the ones the answer should include.</li>
         {rates.length > 1 && <li><b>Scoring is uneven from period to period.</b> The best-scored option was right between {Math.min(...rates)}% and {Math.max(...rates)}% of the time
           in four-year blocks ({Math.round(score.rate)}% overall, against 25% for a random pick). Use it to break a tie between two options, not to answer a question you haven’t read.</li>}
-        <li><b>Stop when only “Skip these” tricks fire.</b> They do no better than not using a trick, so adding them to the score adds noise.</li>
+        <li><b>Stop when only “Last resort” tricks fire.</b> They do little better than not using a trick, so adding them to the score adds noise. See “Can tricks alone still earn marks?” below.</li>
       </ul>
     </div>
   )
@@ -520,7 +815,7 @@ function Walkthrough({ t, group, step, setStep, onClose }) {
             (how[1] && !countTrick ? ` ${how[1]}` : '') },
         { title: 'Cut the options', text: `Cross out every option that disagrees. ${w.left === 1 ? 'Only one option is left.' : `${w.left} options are left; pick between them with what you know.`}` },
         { title: 'Check with the answer key', text: ansCut
-            ? `The answer is (${LET[w.answer]}), and the trick crossed it out. Across all PYQs it worked only ${t.held} of ${t.n} times. That’s why it is in “Skip these”: judge the facts instead.`
+            ? `The answer is (${LET[w.answer]}), and the trick crossed it out. Across all PYQs it worked only ${t.held} of ${t.n} times. That’s why it is a “Last resort”: judge the facts instead.`
             : `The answer is (${LET[w.answer]}). ${w.left === 1 ? 'The trick alone got you there.' : 'The trick narrowed it down and the answer was among the options left.'}` +
             (group !== 'use' ? ` It worked here, but across all PYQs it worked only ${t.held} of ${t.n} times, so don’t lean on it.` : '') },
       ]
@@ -528,7 +823,7 @@ function Walkthrough({ t, group, step, setStep, onClose }) {
         { title: 'Read the question', text: 'Read the question and all four options first.' },
         { title: 'Apply the trick', text: how.slice(0, 2).join(' ') || t.claim },
         { title: 'Check with the answer key', text: `The answer is (${LET[w.answer]}). ${w.pick === w.answer ? 'The trick picked it.' : 'The trick picked the wrong option here.'}` +
-            (group === 'skip' ? ` Across all PYQs it worked only ${t.held} of ${t.n} times, no better than a random pick. That’s why it is in “Skip these”.`
+            (group === 'skip' ? ` Across all PYQs it worked only ${t.held} of ${t.n} times, no better than a random pick. That’s why it is a “Last resort”.`
               : group !== 'use' ? ` Across all PYQs it worked ${t.held} of ${t.n} times, so treat it as a hint only.` : '') },
       ]
   const last = steps.length - 1
@@ -770,7 +1065,7 @@ function Practice({ title, items, trick, mixed, view, setView, onClose }) {
         {!qs ? <Spinner label="Loading questions…" /> : !q ? <p className="empty">No questions to practise.</p> : (
           <>
             {group === 'skip' && (
-              <p className="tkp__warn">This trick is in “Skip these”. Apply it the way people usually do, then reveal the answer and see how often it lets you down.</p>
+              <p className="tkp__warn">This trick is a “Last resort”. Apply it the way people usually do, then reveal the answer and see how often it lets you down.</p>
             )}
             <div className="tkp__steps"><div className="tkp__step is-on">
               <b>1 · What the trick says here</b>

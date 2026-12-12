@@ -8,7 +8,7 @@ import Spinner from '../Spinner.jsx'
 const LETTERS = ['a', 'b', 'c', 'd']
 const FORMATS = [
   ['single', 'Single answer'], ['statements', 'Which statements'], ['pairs', 'Which pairs'],
-  ['how-many', 'How many'], ['statement-i-ii', 'Statement I / II'],
+  ['how-many', 'How many'], ['statement-i-ii', 'Assertion–Reason'],
 ]
 const pct = (a, b) => (b ? Math.round((1000 * a) / b) / 10 : 0)
 const sum = (xs) => xs.reduce((s, x) => s + x, 0)
@@ -48,8 +48,8 @@ export default function AnswerPatterns() {
         {hm4 && <Rule big={`${hm4.rate}%`} title="“How many” with four items? Bet on “Only two”."
           text={`It was the answer ${hm4.right} times in ${hm4.offered}. “Only one” won just ${hm.by_items.find((b) => b.items === 4)?.rows.find((r) => r.option === 'Only one')?.right ?? 0} times.`}
           ex={d.examples?.hm4_two} />}
-        <Rule big={`${siTotal - (si.two.find((x) => x[0].startsWith('Both correct, II does not'))?.[1] ?? 0)}/${siTotal}`} title="Statement I & II both look right? II explains I."
-          text={`“Both correct, but II does not explain I” was the answer only ${si.two.find((x) => x[0].startsWith('Both correct, II does not'))?.[1] ?? 0} times in ${siTotal}. And the single most common answer was “I wrong, II right”, so check Statement I hardest.`}
+        <Rule big={`${siTotal - (si.two.find((x) => x[0].startsWith('Both correct, II does not'))?.[1] ?? 0)}/${siTotal}`} title="Assertion and Reason both look right? The Reason explains it."
+          text={`In assertion–reason questions, Statement I is the assertion and Statement II the reason. “Both correct, but the reason does not explain the assertion” was the answer only ${si.two.find((x) => x[0].startsWith('Both correct, II does not'))?.[1] ?? 0} times in ${siTotal}. And the single most common answer was “assertion wrong, reason right”, so check the assertion (Statement I) hardest.`}
           ex={d.examples?.si_explains} />
         <Rule big={`${pct(c2.rows.find((r) => r.option === 'Both 1 and 2')?.right, c2.questions)}%`} title="Two statements? “Both” wins, slightly."
           text={`“Both 1 and 2” was right most often; “1 only” least (${pct(c2.rows.find((r) => r.option === '1 only')?.right, c2.questions)}%). A small lean, only for a true coin-toss.`}
@@ -63,7 +63,7 @@ export default function AnswerPatterns() {
 
       <nav className="ap__toc" aria-label="Sections">
         <a href="#ap-letters">Answer letters</a><a href="#ap-two">2 statements</a><a href="#ap-three">3 statements</a>
-        <a href="#ap-four">4 statements</a><a href="#ap-howmany">How many (2022+)</a><a href="#ap-si">Statement I / II</a><a href="#ap-formats">Formats by year</a>
+        <a href="#ap-four">4 statements</a><a href="#ap-howmany">How many (2022+)</a><a href="#ap-si">Assertion–Reason</a><a href="#ap-formats">Formats by year</a>
       </nav>
 
       {/* ------------------------------------------------------------ letters */}
@@ -77,7 +77,7 @@ export default function AnswerPatterns() {
         <Takeaway>
           Overall the letters are close to even, and the sequence follows no pattern: never pick a letter because “there have been too many (c)s”.
           The real skews come from the format, not the letter: in “how many” questions (b) wins because (b) is usually “Only two”, and
-          Statement I / II answers lean to (a), where UPSC puts “both correct and explains”. Read the option, not the letter.
+          assertion–reason (Statement I / II) answers lean to (a), where UPSC puts “both correct, and the reason explains the assertion”. Read the option, not the letter.
         </Takeaway>
         <Legend items={LETTERS.map((l, k) => [`(${l})`, `var(--ap-${k + 1})`])} />
         <h3 className="ap__h3">By question format</h3>
@@ -153,18 +153,21 @@ export default function AnswerPatterns() {
 
       {/* ------------------------------------------------------------ statement I / II */}
       <section className="ap__sec" id="ap-si">
-        <h2 className="tk__h2">Statement I / Statement II (2023 on)</h2>
-        <p className="tk__sub">{siTotal} questions with two statements, where you judge each and whether II explains I.</p>
-        <WinRows rows={si.two.map(([option, right]) => ({ option, right, offered: siTotal, rate: pct(right, siTotal) }))} />
+        <h2 className="tk__h2">Assertion–Reason: Statement I / Statement II (2023 on)</h2>
+        <p className="tk__sub">
+          {siTotal} questions. UPSC calls them Statement I and Statement II, but they work like assertion and reason: Statement I is the <b>assertion</b> (a claim),
+          Statement II the <b>reason</b> (offered as its explanation). You judge whether each is correct, and whether the reason explains the assertion.
+        </p>
+        <WinRows rows={si.two.map(([option, right]) => ({ option: arLabel(option), right, offered: siTotal, rate: pct(right, siTotal) }))} />
         <Takeaway>
-          “Both correct but II does not explain I” was the answer only {si.two.find((x) => x[0].startsWith('Both correct, II does not'))?.[1] ?? 0} times in {siTotal}.
-          When both statements look correct, UPSC almost always means II explains I. The most common answer was
-          “Statement I incorrect, II correct”: check Statement I hardest, since that is where UPSC plants the error.
+          “Both correct, but the reason does not explain the assertion” was the answer only {si.two.find((x) => x[0].startsWith('Both correct, II does not'))?.[1] ?? 0} times in {siTotal}.
+          When the assertion and the reason both look correct, UPSC almost always means the reason explains the assertion. The most common answer was
+          “assertion (I) incorrect, reason (II) correct”: check the assertion hardest, since that is where UPSC plants the error.
         </Takeaway>
         {si.three.length > 0 && (
           <>
-            <h3 className="ap__h3">With a Statement III (2024–25)</h3>
-            <WinRows rows={si.three.map(([option, right]) => ({ option, right, offered: sum(si.three.map((x) => x[1])), rate: pct(right, sum(si.three.map((x) => x[1]))) }))} />
+            <h3 className="ap__h3">With a Statement III: one assertion, two reasons (2024–25)</h3>
+            <WinRows rows={si.three.map(([option, right]) => ({ option: arLabel(option), right, offered: sum(si.three.map((x) => x[1])), rate: pct(right, sum(si.three.map((x) => x[1]))) }))} />
           </>
         )}
       </section>
@@ -184,12 +187,24 @@ export default function AnswerPatterns() {
   )
 }
 
+// assertion–reason (Statement I / II) option labels, with the assertion / reason names added
+const AR = {
+  'I incorrect, II correct': 'Assertion (I) wrong, reason (II) correct',
+  'I correct, II incorrect': 'Assertion (I) correct, reason (II) wrong',
+  'Both correct, II explains I': 'Both correct, reason (II) explains assertion (I)',
+  'Both correct, II does not explain I': 'Both correct, reason (II) does not explain assertion (I)',
+  'II and III correct, both explain I': 'Both reasons (II, III) correct, both explain the assertion (I)',
+  'Only one of II and III correct, and it explains I': 'One reason correct, and it explains the assertion (I)',
+  'II and III correct, only one explains I': 'Both reasons correct, only one explains the assertion (I)',
+}
+const arLabel = (o) => AR[o] || o
+
 // Statement I / II options are long sentences: say them briefly
 function shortAnswer(a) {
   const o = a.toLowerCase().replace(/-/g, ' ')
-  if (/^both statement i and statement ii are correct/.test(o)) return /not|does not/.test(o.split('correct')[1] || '') ? 'both correct, II does not explain I' : 'both correct, II explains I'
-  if (/statement i is (not correct|incorrect)/.test(o)) return 'Statement I wrong, II correct'
-  if (/statement i is correct but/.test(o)) return 'Statement I correct, II wrong'
+  if (/^both statement i and statement ii are correct/.test(o)) return /not|does not/.test(o.split('correct')[1] || '') ? 'both correct, the reason (II) does not explain the assertion (I)' : 'both correct, the reason (II) explains the assertion (I)'
+  if (/statement i is (not correct|incorrect)/.test(o)) return 'assertion (I) wrong, reason (II) correct'
+  if (/statement i is correct but/.test(o)) return 'assertion (I) correct, reason (II) wrong'
   return a.length > 60 ? `${a.slice(0, 58)}…` : a
 }
 

@@ -209,6 +209,16 @@ tricks.append(statement_trick('extremes', 'Extreme words make a statement wrong'
 tricks.append(statement_trick('soft-tone', 'Soft, general wording makes a statement correct',
     'Statements with may, can, generally, usually, often, some, mostly, largely are usually correct.',
     HEDGE, True))
+# "largely", "mainly", "mostly": vague amounts that can't easily be proved wrong, or a claim about which thing is the main one?
+_soft = tricks[-1]
+_lg = [x for x in S if re.search(r'\blargely\b', x['text'], re.I)]
+_mn = [x for x in S if re.search(r'\b(mainly|mostly|primarily|predominantly|chiefly)\b', x['text'], re.I)]
+_soft['extra_line'] = (
+    f'“Largely”, “mainly”, “mostly”: the idea is that nobody can pin down how much is “large”, so such a statement is hard to prove wrong. '
+    f'That held for “largely”: {sum(x["true"] for x in _lg)} of {len(_lg)} statements were true, too few to be sure. But “mainly”, “mostly”, “primarily” '
+    f'and “predominantly” were true only {sum(x["true"] for x in _mn)} of {len(_mn)} times ({pct(sum(x["true"] for x in _mn), len(_mn))}%), less than the '
+    f'{round(100 * BASE_TRUE)}% of all statements. They still say which thing is the main one, and UPSC swaps exactly that: “asteroids are found mostly '
+    f'between Mars and Jupiter, while comets are found mostly between Venus and Mercury” (2011) is wrong.')
 
 
 # ---- 2: many facts in one sentence
@@ -992,6 +1002,115 @@ for q, d in merged(WORDING).items():
         sc_rows.append((byid[q]['year'], sc.index(max(sc)) == ANS[byid[q]['answer']]))
 combine['score_by_year'] = by_period(sc_rows)
 
+# step-by-step worked examples: the same question done both ways (cut with every trick, then score the options)
+def walk_case(q, ids):
+    r, qq = QS[q], byid[q]
+    raw = collections.defaultdict(list)   # statement -> [(trick title, says)]
+    for tid in ids:
+        for (qid, i), v in PRED[tid].items():
+            if qid == q:
+                raw[i].append((TID[tid]['title'], v))
+    d = merged(ids).get(q, {})
+    sets = [option_set(o, r['n']) for o in qq['options']]
+    says_of = lambda st, i: ((i + 1) in st) != r['neg']   # does this option treat statement i as correct?
+    sc = [sum(1 if says_of(st, i) == v else -1 for i, v in d.items()) for st in sets]
+    cut = [any(says_of(st, i) != v for i, v in d.items()) for st in sets]
+    m = max(sc)
+    return {'q': q, 'year': qq['year'], 'neg': r['neg'], 'kind': r['kind'], 'stem': (qq.get('stem') or '').strip().split('\n')[0][:220],
+            'flags': [{'i': i, 'text': textof[(q, i)]['text'], 'by': [{'trick': t, 'says': v} for t, v in raw[i]],
+                       'clash': i not in d, 'true': truth[(q, i)]} for i in sorted(raw)],
+            'options': [{'text': o, 'score': sc[j], 'cut': cut[j], 'says': {str(i): says_of(sets[j], i) for i in sorted(raw)}}
+                        for j, o in enumerate(qq['options'])],
+            'answer': ANS[qq['answer']], 'pick': sc.index(m) if sc.count(m) == 1 else None, 'cut_result': eliminate(q, d)}
+
+
+walks, used = [], set()
+cands = sorted(merged(WORDING), key=lambda q: (-byid[q]['year'], byid[q]['num']))
+cands = [q for q in cands if QS[q]['kind'] in ('statements', 'pairs')]
+want = [
+    ('simple', 'Two statements, two tricks',
+     lambda w: w['cut_result'] == 'decisive' and w['pick'] == w['answer'] and len(w['flags']) == 2 and not w['neg']
+     and not any(f['clash'] for f in w['flags']) and len(w['options'][0]['says']) == 2),
+    ('cut-fails', 'Cutting leaves a wrong option; scoring finds the answer',
+     lambda w: w['cut_result'] == 'misled' and w['pick'] == w['answer'] and len(w['flags']) >= 2 and not w['neg']
+     and not all(o['cut'] for o in w['options'])),
+    ('cut-empty', 'Cutting crosses out all four options',
+     lambda w: w['cut_result'] == 'misled' and w['pick'] == w['answer'] and len(w['flags']) >= 2 and not w['neg']
+     and all(o['cut'] for o in w['options'])),
+    ('three', 'Every statement flagged, by different tricks',
+     lambda w: w['pick'] == w['answer'] and len([f for f in w['flags'] if not f['clash']]) >= 3 and not w['neg']
+     and len({b['trick'] for f in w['flags'] for b in f['by']}) >= 2),
+    ('clash', 'Two tricks disagree on one statement',
+     lambda w: w['pick'] == w['answer'] and any(f['clash'] for f in w['flags']) and any(not f['clash'] for f in w['flags'])),
+    ('neg', 'A “NOT correct” question: flip it',
+     lambda w: w['neg'] and w['pick'] == w['answer'] and len(w['flags']) >= 2),
+    ('miss', 'When scoring gets it wrong',
+     lambda w: w['pick'] is not None and w['pick'] != w['answer'] and len(w['flags']) >= 2 and not w['neg']),
+]
+for tag, head, ok in want:
+    for q in cands:
+        if q in used:
+            continue
+        w = walk_case(q, WORDING)
+        if ok(w):
+            walks.append({'tag': tag, 'head': head, **w})
+            used.add(q)
+            break
+combine['walks'] = walks
+
+# can tricks alone still leave you with positive marks? +2 right, -2/3 wrong (one third of 2 marks)
+RIGHT, WRONG = 2, 2 / 3
+GROUPS = {'use': ('strong', 'useful'), 'careful': ('signal',), 'skip': ('weak', 'fails'), 'unclear': ('too-few',)}
+
+
+def expected(ids, how):
+    """For each statement question these tricks flag: the chance of being right if you cut (or score) with them and
+    then pick at random among what is left."""
+    n = p = 0.0
+    for q, d in merged(ids).items():
+        r = QS[q]
+        if r['kind'] not in ('statements', 'pairs') or not d:
+            continue
+        sets = [option_set(o, r['n']) for o in byid[q]['options']]
+        says_of = lambda st, i: ((i + 1) in st) != r['neg']
+        if how == 'cut':
+            left = [k for k, st in enumerate(sets) if all(says_of(st, i) == v for i, v in d.items())]
+        else:
+            sc = [sum(1 if says_of(st, i) == v else -1 for i, v in d.items()) for st in sets]
+            left = [k for k, s in enumerate(sc) if s == max(sc)]
+        if not left:
+            continue   # the tricks rule out every option: no answer, no marks either way
+        n += 1
+        p += (ANS[byid[q]['answer']] in left) / len(left)
+    return n, p
+
+
+def marks(n, p):
+    return {'questions': int(n), 'right': round(p, 1), 'rate': pct(p, n) if n else None,
+            'per10': round(10 * (RIGHT * p - WRONG * (n - p)) / n, 2) if n else None}
+
+
+ev = {}
+for g, vs in GROUPS.items():
+    ids = [t['id'] for t in tricks if t['verdict'] in vs and PRED.get(t['id'])]
+    ev[g] = {'tricks': len(ids), 'cut': marks(*expected(ids, 'cut')), 'score': marks(*expected(ids, 'score'))}
+per_trick = []
+for t in tricks:
+    g = next(k for k, vs in GROUPS.items() if t['verdict'] in vs)
+    if g not in ('skip', 'unclear') or not t.get('n'):
+        continue
+    if PRED.get(t['id']):
+        n, p = expected([t['id']], 'cut')
+    elif t.get('unit') == 'questions':
+        # option-picking tricks: you mark the option the trick picks (a pair trick leaves two: pick one of them)
+        n, p = t['n'], t['held'] / (2 if t.get('predicts') == 'one of the pair' else 1)
+    else:
+        continue
+    if n:
+        per_trick.append({'trick': t['title'], 'group': g, **marks(n, p)})
+per_trick.sort(key=lambda x: -(x['per10'] or 0))
+combine['marks'] = {'right': RIGHT, 'wrong': round(WRONG, 2), 'groups': ev, 'per_trick': per_trick}
+
 # a slipped example another working trick would have caught
 for t in tricks:
     for e in t.get('examples_failed', []):
@@ -1096,7 +1215,9 @@ PLAIN = {
  'soft-tone': ('Mild words like “may”, “can”, “generally” → usually true',
    ['Look for softening words: may, can, could, generally, usually, often, some, help to.',
     'Mark that statement as probably true.',
-    'Prefer the options that include this statement.']),
+    'Prefer the options that include this statement.',
+    '“Largely” works the same way: nobody can say how much is “large”, so it is hard to prove wrong. But “mainly”, “mostly” and “primarily” '
+    'are different: they claim which thing is the main one, and that can be swapped. Check that claim instead of trusting the word.']),
  'many-facts': ('Statement packed with many facts → slightly risky',
    ['Count the separate facts in one statement (names, dates, numbers, places).',
     'If there are three or more, treat it as a bit suspicious.',
@@ -1276,6 +1397,12 @@ for key in ('ex_agree_right', 'ex_agree_wrong', 'ex_clash'):
             b['trick'] = nm(b['trick'])
 for fl in combine.get('example', {}).get('flags', []):
     fl['by'] = [nm(x) for x in fl['by']]
+for w in combine['walks']:
+    for fl in w['flags']:
+        for b in fl['by']:
+            b['trick'] = nm(b['trick'])
+for x in combine['marks']['per_trick']:
+    x['trick'] = nm(x['trick'])
 for t in tricks:
     for e in t.get('examples_failed', []):
         if 'caught_by' in e:
