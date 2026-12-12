@@ -559,3 +559,44 @@
   .tkl__sbs-cut li, .tkl__sbs-result, .tkl__marks-steps, .tkl__marks-list, .tkl__change-grid { grid-template-columns: 1fr; }
   .tkl__sbs-nav .btn { font-size: 13px; }
 }
+
+/* ---------------------------------------------------------------- per-group trick lists, subject table, knowledge */
+.tkl__marks-h { margin: 22px 0 4px; font-size: 15.5px; }
+.tkl__sbs-tabs button > span:last-child:not(:first-child) { margin-left: 2px; }
+.tkl__marks-group { padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg-2); }
+.tkl__marks-sum { margin: 0 0 10px; font-size: 14px; line-height: 1.55; color: var(--text-2); }
+.tkl__marks-rows { margin: 0; padding: 0; list-style: none; }
+.tkl__marks-rows li { display: grid; grid-template-columns: minmax(0, 1fr) 120px 52px; gap: 12px; align-items: center; padding: 7px 0; border-bottom: 1px solid var(--line); font-size: 13.5px; color: var(--text); }
+.tkl__marks-rows li small { display: block; color: var(--text-3); font-size: 12px; }
+.tkl__marks-rows li.is-few { opacity: .6; }
+.tkl__marks-rows b { text-align: right; font-variant-numeric: tabular-nums; }
+.tkl__marks-bar { height: 6px; border-radius: 3px; background: var(--surface-2); overflow: hidden; display: block; }
+.tkl__marks-bar em { display: block; height: 100%; border-radius: 3px; }
+.tkl__marks-bar em.is-p { background: var(--tk-good); }
+.tkl__marks-bar em.is-m { background: var(--tk-bad); }
+.tkl__marks-subj td small { color: var(--text-3); font-size: 11px; }
+.tkl__marks-subj td.is-few { opacity: .45; }
+.tkl__marks-subj td.is-none { color: var(--text-3); }
+.tkl__know2-ladder { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin: 8px 0; }
+.tkl__know2-ladder > div { display: grid; gap: 3px; padding: 11px 12px; border-radius: 11px; border: 1px solid var(--line); background: var(--surface); font-size: 13px; color: var(--text-2); }
+.tkl__know2-ladder > div.is-top { border-color: color-mix(in srgb, var(--tk-good) 50%, transparent); }
+.tkl__know2-ladder b { color: var(--text); font-size: 13.5px; }
+.tkl__know2-ladder em { font-style: normal; font-weight: 600; font-variant-numeric: tabular-nums; }
+.tkl__know2-ladder em.is-p { color: var(--tk-good); }
+.tkl__know2-dots { display: flex; gap: 4px; margin-bottom: 3px; }
+.tkl__know2-dots i { width: 16px; height: 16px; border-radius: 4px; background: color-mix(in srgb, var(--tk-ok) 35%, transparent); }
+.tkl__know2-dots i.is-out { background: transparent; box-shadow: inset 0 0 0 1px var(--line-2); position: relative; }
+.tkl__know2-dots i.is-out::after { content: '✕'; position: absolute; inset: 0; display: grid; place-items: center; font-size: 10px; font-style: normal; color: var(--tk-bad); }
+.tkl__know2 tr.is-first td { border-top: 1px solid var(--line-2); }
+.tkl__know2 td.is-p { color: var(--tk-good); }
+.tkl__know2-ex { padding: 12px 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--bg-2); font-size: 14px; line-height: 1.6; color: var(--text-2); }
+.tkl__know2-ex p { margin: 0 0 6px; }
+.tkl__know2-ex ol { margin: 0 0 6px; padding-left: 20px; }
+.tkl__know2-ex em { font-style: normal; font-weight: 600; }
+.tkl__know2-ex em.is-t { color: var(--tk-good); }
+.tkl__know2-ex em.is-f { color: var(--tk-bad); }
+@media (max-width: 720px) {
+  .tkl__know2-ladder { grid-template-columns: 1fr 1fr; }
+  .tkl__marks-rows li { grid-template-columns: minmax(0, 1fr) 52px; }
+  .tkl__marks-bar { display: none; }
+}

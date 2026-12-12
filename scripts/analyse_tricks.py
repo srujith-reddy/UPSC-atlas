@@ -1063,13 +1063,13 @@ RIGHT, WRONG = 2, 2 / 3
 GROUPS = {'use': ('strong', 'useful'), 'careful': ('signal',), 'skip': ('weak', 'fails'), 'unclear': ('too-few',)}
 
 
-def expected(ids, how):
+def expected(ids, how, subject=None):
     """For each statement question these tricks flag: the chance of being right if you cut (or score) with them and
     then pick at random among what is left."""
     n = p = 0.0
     for q, d in merged(ids).items():
         r = QS[q]
-        if r['kind'] not in ('statements', 'pairs') or not d:
+        if r['kind'] not in ('statements', 'pairs') or not d or (subject and byid[q]['subject'] != subject):
             continue
         sets = [option_set(o, r['n']) for o in byid[q]['options']]
         says_of = lambda st, i: ((i + 1) in st) != r['neg']
@@ -1097,7 +1097,7 @@ for g, vs in GROUPS.items():
 per_trick = []
 for t in tricks:
     g = next(k for k, vs in GROUPS.items() if t['verdict'] in vs)
-    if g not in ('skip', 'unclear') or not t.get('n'):
+    if not t.get('n'):
         continue
     if PRED.get(t['id']):
         n, p = expected([t['id']], 'cut')
@@ -1110,6 +1110,75 @@ for t in tricks:
         per_trick.append({'trick': t['title'], 'group': g, **marks(n, p)})
 per_trick.sort(key=lambda x: -(x['per10'] or 0))
 combine['marks'] = {'right': RIGHT, 'wrong': round(WRONG, 2), 'groups': ev, 'per_trick': per_trick}
+
+# the same, subject by subject (subjects with too few flagged questions are folded into "Other subjects")
+SUBJ = [x for x, _ in collections.Counter(byid[q]['subject'] for q in QS if QS[q]['kind'] in ('statements', 'pairs')).most_common()]
+by_subject = []
+for sub in SUBJ:
+    row = {'subject': sub}
+    for g, vs in GROUPS.items():
+        ids = [t['id'] for t in tricks if t['verdict'] in vs and PRED.get(t['id'])]
+        row[g] = marks(*expected(ids, 'cut', sub))
+    if sum(row[g]['questions'] for g in GROUPS) >= 10:
+        by_subject.append(row)
+combine['marks']['by_subject'] = by_subject
+
+# knowledge instead of tricks: if you are sure about some statements, how many options are left, and what is that worth?
+def guess_marks(p):
+    return round(10 * (RIGHT * p - WRONG * (1 - p)), 2)
+
+
+import itertools
+know = []    # by number of statements in the question, and how many of them you are sure about
+know_q = collections.defaultdict(dict)   # (format, n, k) -> {'p': chances}
+outright = collections.defaultdict(lambda: [0, 0])                       # (n, k) -> [answer found outright, tries]
+by_subj_k1 = collections.defaultdict(list)
+for q, r in QS.items():
+    qq = byid[q]
+    if r['kind'] in ('statements', 'pairs'):
+        n = r['n']
+        sets = [option_set(o, n) for o in qq['options']]
+        if any(st is None for st in sets) or n < 2 or n > 4:
+            continue
+        tru = {i: v for i, (_, v) in enumerate(r['items'])}
+        says_of = lambda st, i: ((i + 1) in st) != r['neg']
+        fmt = 'which'
+    elif r['kind'] in ('count', 'pairs-count'):
+        n = r['n']
+        cnt = [count_option(o, n) for o in qq['options']]
+        if any(c is None for c in cnt) or n < 2 or n > 4 or len(r.get('items', [])) != n:
+            continue
+        tru = {i: v for i, (_, v) in enumerate(r['items'])}
+        fmt = 'howmany'
+    else:
+        continue
+    ans = ANS[qq['answer']]
+    for k in range(0, n):
+        for known in itertools.combinations(range(n), k):
+            if fmt == 'which':
+                left = [j for j, st in enumerate(sets) if all(says_of(st, i) == tru[i] for i in known)]
+            else:
+                t_known = sum(tru[i] for i in known)
+                left = [j for j, c in enumerate(cnt) if t_known <= c <= t_known + (n - k)]
+            if ans not in left:
+                continue
+            know_q[(fmt, n, k)]['p'] = know_q[(fmt, n, k)].get('p', []) + [1 / len(left)]
+            o = outright[(fmt, n, k)]
+            o[0] += len(left) == 1
+            o[1] += 1
+            if fmt == 'which' and k == 1:
+                by_subj_k1[qq['subject']].append(1 / len(left))
+for (fmt, n, k), dd in sorted(know_q.items()):
+    ps = dd['p']
+    p = sum(ps) / len(ps)
+    know.append({'format': fmt, 'n': n, 'known': k, 'tries': len(ps), 'chance': pct(p, 1), 'per10': guess_marks(p),
+                 'outright': pct(outright[(fmt, n, k)][0], outright[(fmt, n, k)][1])})
+combine['knowledge'] = {
+    'rows': know,
+    'options_out': [{'out': k, 'chance': pct(1 / (4 - k), 1), 'per10': guess_marks(1 / (4 - k))} for k in range(4)],
+    'by_subject_one': sorted([{'subject': sb, 'tries': len(v), 'chance': pct(sum(v) / len(v), 1), 'per10': guess_marks(sum(v) / len(v))}
+                              for sb, v in by_subj_k1.items() if len(v) >= 30], key=lambda x: -x['chance']),
+}
 
 # a slipped example another working trick would have caught
 for t in tricks:

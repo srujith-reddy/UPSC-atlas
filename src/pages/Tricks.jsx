@@ -149,6 +149,7 @@ export default function Tricks() {
 
       {data.combine && <Combine c={data.combine} />}
       {data.combine?.marks && <Marks m={data.combine.marks} score={data.combine.score_wording} />}
+      {data.combine?.knowledge && <Knowledge k={data.combine.knowledge} use={data.combine.marks?.groups?.use?.cut?.per10} />}
       <IfUpscChanges ext={ext} scoreByYear={data.combine?.score_by_year} base={meta.base_true} />
 
       <section className="tkl__final" id="practice">
@@ -436,14 +437,37 @@ const WALK_LESSON = {
   miss: 'The only trick that fired slipped, so both ways failed. One trick on its own is a hint, not proof. That is why scoring is right about half the time, not every time.',
 }
 
+const GROUP_TABS = [['use', 'Use these'], ['careful', 'Be careful'], ['skip', 'Last resort'], ['unclear', 'Unproven']]
+const GROUP_SAY = {
+  use: 'Every one of these is in profit on its own. The big ones, “only / all / never” and “statement in 3 of the 4 options”, are the ones to learn first because they come up most.',
+  careful: 'Still in profit, but by less, and each is right only a little more often than not. Use them to choose between two options you can’t separate, never to cut on their own.',
+  skip: 'Most sit near zero and several are below it. Using them is close to guessing blind: you add risk, not marks.',
+  unclear: 'Some numbers look big, but nearly all rest on fewer than 20 questions. One or two lucky questions can make them. Wait until UPSC has used them more.',
+}
+
+// a few plain-words lines about the subject table: where the working tricks pay most and least
+function SubjectSay({ rows, sign }) {
+  const ok = rows.filter((r) => r.subject !== 'Misc' && r.use?.questions >= 20)
+  if (ok.length < 3) return null
+  const best = [...ok].sort((a, b) => b.use.per10 - a.use.per10)
+  const lr = rows.filter((r) => r.skip?.questions >= 20)
+  const lrNeg = lr.filter((r) => r.skip.per10 < 0)
+  return (
+    <div className="tkl__marks-say">
+      <p><b>“Use these” pay off in {ok.every((r) => r.use.per10 > 0) ? 'every subject' : 'most subjects'}</b> with enough questions to judge. They pay most in {best.slice(0, 2).map((r) => `${r.subject} (${sign(r.use.per10)})`).join(' and ')},
+        and least in {best.slice(-2).map((r) => `${r.subject} (${sign(r.use.per10)})`).join(' and ')}, where UPSC writes statements in ways the tricks read less well. In those subjects, lean on facts.</p>
+      {lr.length > 0 && <p><b>Last resorts stay near zero everywhere.</b>{lrNeg.length > 0 && <> In {lrNeg.length > 1 ? `${lrNeg.slice(0, -1).map((r) => r.subject).join(', ')} and ${lrNeg[lrNeg.length - 1].subject}` : lrNeg[0].subject} they lose marks.</>} No subject turns them into a good bet.</p>}
+    </div>
+  )
+}
+
 // can tricks alone still earn marks? +2 right, -2/3 wrong
 function Marks({ m, score }) {
   const g = m.groups
   const rows = [
     ['use', 'Use these'], ['careful', 'Be careful'], ['skip', 'Last resort'], ['unclear', 'Unproven'],
   ].filter(([k]) => g[k]?.cut?.questions)
-  const lr = m.per_trick.filter((x) => x.group === 'skip')
-  const un = m.per_trick.filter((x) => x.group === 'unclear')
+  const [grp, setGrp] = useState('use')
   const sign = (v) => (v > 0 ? `+${v.toFixed(1)}` : v.toFixed(1))
   return (
     <section className="tkl__marks" id="marks">
@@ -490,21 +514,148 @@ function Marks({ m, score }) {
           with two gone, a guess between two earns about +6.7. That is more than any last-resort or unproven trick.</p>
       </div>
 
-      <details className="tkl__more">
-        <summary>Each last-resort and unproven trick on its own</summary>
-        <div className="tkl__marks-list">
-          {[['Last resort', lr], ['Unproven', un]].map(([h, list]) => (
-            <div key={h}>
-              <h4>{h}</h4>
-              <ul>{list.map((x) => (
-                <li key={x.trick}><span>{x.trick}</span><small>{x.questions} {qn(x.questions)}, right {Math.round(x.rate)}%</small>
-                  <b className={x.per10 > 0 ? 'is-p' : x.per10 < 0 ? 'is-m' : ''}>{sign(x.per10)}</b></li>
-              ))}</ul>
-            </div>
-          ))}
-        </div>
+      <h3 className="tkl__marks-h">Each group, trick by trick</h3>
+      <p className="tk__sub">The same sum for every trick on its own. Pick a group.</p>
+      <div className="tkl__sbs-tabs" role="tablist" aria-label="Trick groups">
+        {GROUP_TABS.map(([k, label]) => (
+          <button key={k} type="button" role="tab" aria-selected={grp === k} onClick={() => setGrp(k)}>{label}<span>{m.per_trick.filter((x) => x.group === k).length}</span></button>
+        ))}
+      </div>
+      <div className="tkl__marks-group">
+        <p className="tkl__marks-sum">
+          <b>{GROUP_TABS.find(([k]) => k === grp)[1]}, together:</b> {g[grp] ? <>{sign(g[grp].cut.per10)} marks per 10 questions on {g[grp].cut.questions} statement questions. </> : null}
+          {GROUP_SAY[grp]}
+        </p>
+        <ul className="tkl__marks-rows">{m.per_trick.filter((x) => x.group === grp).map((x) => (
+          <li key={x.trick} className={x.questions < 20 ? 'is-few' : ''}>
+            <span>{x.trick}<small>{x.questions} {qn(x.questions)}, right {Math.round(x.rate)}%{x.questions < 20 ? ' · too few to trust' : ''}</small></span>
+            <i className="tkl__marks-bar" aria-hidden="true"><em className={x.per10 >= 0 ? 'is-p' : 'is-m'} style={{ width: `${Math.min(100, Math.abs(x.per10) * 5)}%` }} /></i>
+            <b className={x.per10 > 0 ? 'is-p' : x.per10 < 0 ? 'is-m' : ''}>{sign(x.per10)}</b>
+          </li>
+        ))}</ul>
         <p className="tk__note">Marks per 10 questions. Option-picking tricks count the option they pick; statement tricks cut and guess among the rest. Below 20 questions, the number is mostly luck.</p>
-      </details>
+      </div>
+
+      {m.by_subject?.length > 0 && (
+        <>
+          <h3 className="tkl__marks-h">Subject by subject</h3>
+          <p className="tk__sub">Marks per 10 statement questions for each group, in each subject. The small number is how many questions it is based on; pale cells rest on fewer than 15, so read them as noise.</p>
+          <div className="tkl__overlap-table tkl__marks-subj">
+            <table>
+              <thead><tr><th scope="col">Subject</th>{GROUP_TABS.map(([k, label]) => <th key={k} scope="col">{label}</th>)}</tr></thead>
+              <tbody>
+                {m.by_subject.filter((r) => r.subject !== 'Misc').map((r) => (
+                  <tr key={r.subject}>
+                    <td>{r.subject}</td>
+                    {GROUP_TABS.map(([k]) => {
+                      const c = r[k]
+                      if (!c?.questions) return <td key={k} className="is-none">–</td>
+                      return (
+                        <td key={k} className={`${c.questions < 15 ? 'is-few ' : ''}${c.per10 >= 1 ? 'is-p' : c.per10 < 0 ? 'is-m' : ''}`}>
+                          <b>{sign(c.per10)}</b> <small>{c.questions}</small>
+                        </td>
+                      )
+                    })}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <SubjectSay rows={m.by_subject} sign={sign} />
+        </>
+      )}
+    </section>
+  )
+}
+
+// knowledge instead of tricks: what being sure of some statements is worth, worked out on real PYQ options
+function Knowledge({ k, use }) {
+  const [fmt, setFmt] = useState('which')
+  const sign = (v) => (v > 0 ? `+${v.toFixed(1)}` : v.toFixed(1))
+  const rows = k.rows.filter((r) => r.format === fmt && r.tries >= 20)
+  const ns = [...new Set(rows.map((r) => r.n))]
+  const w3 = k.rows.find((r) => r.format === 'which' && r.n === 3 && r.known === 1)
+  const w32 = k.rows.find((r) => r.format === 'which' && r.n === 3 && r.known === 2)
+  const h41 = k.rows.find((r) => r.format === 'howmany' && r.n === 4 && r.known === 1)
+  const subj = k.by_subject_one || []
+  return (
+    <section className="tkl__marks tkl__know2" id="knowledge">
+      <h2 className="tk__h2">How knowing even one fact raises your chances</h2>
+      <p className="tk__sub">
+        You rarely know every statement in a question. But being sure of just one or two, and crossing out the options that disagree with them, changes the odds far more than any trick.
+      </p>
+
+      <h3 className="tkl__marks-h">Step 1: every option you rule out counts</h3>
+      <div className="tkl__know2-ladder">
+        {k.options_out.map((o) => (
+          <div key={o.out} className={o.out === 3 ? 'is-top' : ''}>
+            <span className="tkl__know2-dots" aria-hidden="true">{[0, 1, 2, 3].map((x) => <i key={x} className={x < o.out ? 'is-out' : ''} />)}</span>
+            <b>{o.out === 0 ? 'Nothing ruled out' : o.out === 3 ? 'Three ruled out' : `${o.out === 1 ? 'One' : 'Two'} ruled out`}</b>
+            <span>{Math.round(o.chance)}% chance</span>
+            <em className={o.per10 > 0 ? 'is-p' : ''}>{sign(o.per10)} per 10</em>
+          </div>
+        ))}
+      </div>
+      <p className="tkl__sbs-tip">A blind guess earns nothing on average. Rule out one option and a guess is already in profit (+2.2 per 10 questions); rule out two and it earns +6.7, more than
+        the {use != null ? sign(use) : '+3.6'} that all the working tricks together earn.</p>
+
+      <h3 className="tkl__marks-h">Step 2: how many options one sure statement removes</h3>
+      <p className="tk__sub">We took every statement question since 2011 and, for each statement, asked: if you knew only this one for sure, which options would be left? Then the same for two, three.</p>
+      <div className="tkl__sbs-tabs" role="tablist" aria-label="Question format">
+        <button type="button" role="tab" aria-selected={fmt === 'which'} onClick={() => setFmt('which')}>“Which of the statements” questions</button>
+        <button type="button" role="tab" aria-selected={fmt === 'howmany'} onClick={() => setFmt('howmany')}>“How many are correct” questions</button>
+      </div>
+      <div className="tkl__overlap-table">
+        <table>
+          <thead><tr><th scope="col">Statements in the question</th><th scope="col">You are sure of</th><th scope="col">Chance of getting it right</th>{fmt === 'which' && <th scope="col">Answer found outright</th>}<th scope="col">Marks per 10</th></tr></thead>
+          <tbody>
+            {ns.map((n) => rows.filter((r) => r.n === n).map((r, j) => (
+              <tr key={`${n}-${r.known}`} className={j === 0 ? 'is-first' : ''}>
+                <td>{j === 0 ? `${n} statements` : ''}</td>
+                <td>{r.known === 0 ? 'none' : `${r.known} of ${n}`}</td>
+                <td><b>{Math.round(r.chance)}%</b></td>
+                {fmt === 'which' && <td>{r.known ? `${Math.round(r.outright)}%` : '–'}</td>}
+                <td className={r.per10 >= 1 ? 'is-p' : ''}><b>{sign(r.per10)}</b></td>
+              </tr>
+            )))}
+          </tbody>
+        </table>
+      </div>
+      <p className="tk__note">{fmt === 'which' && '“Answer found outright” is how often what you know leaves only one option. '}The chance assumes you guess at random among whatever is left.</p>
+
+      <div className="tkl__marks-say">
+        {fmt === 'which' ? (
+          <>
+            {w3 && <p><b>One sure statement out of three</b> lifts you from 25% to {Math.round(w3.chance)}%: {sign(w3.per10)} marks per 10 questions, more than every working trick put together.
+              {w32 && <> Sure of two out of three, and it is {Math.round(w32.chance)}%; about half the time ({Math.round(w32.outright)}%) only the answer is left.</>}</p>}
+            <p><b>Why it works so well:</b> UPSC builds the four options from combinations like “1 only”, “1 and 2”, “2 and 3”, “1, 2 and 3”. Each statement is in some options and
+              not others, so knowing it splits the options roughly in half.</p>
+          </>
+        ) : (
+          <>
+            <p><b>“How many” questions are different.</b> The options are just counts (only one, only two, all, none), so knowing one statement removes at most one count.
+              {h41 && <> With four statements, being sure of one leaves you at {Math.round(h41.chance)}%, no better than a blind guess.</>} You need to be sure of all but one or two statements
+              before it pays.</p>
+            <p><b>What to do:</b> in a “how many” question, attempt it only if you are sure of most statements. In a “which” question, one sure statement is already enough to attempt.</p>
+          </>
+        )}
+      </div>
+
+      <h3 className="tkl__marks-h">A worked example</h3>
+      <div className="tkl__know2-ex">
+        <p>Three statements, and the options are <b>(a) 1 only · (b) 1 and 2 · (c) 2 and 3 · (d) 1, 2 and 3</b>.</p>
+        <ol>
+          <li>You are sure statement 2 is <em className="is-f">wrong</em>. Cross out every option that includes 2: (b), (c) and (d). Only <b>(a) 1 only</b> is left; the answer, without knowing 1 or 3.</li>
+          <li>Suppose instead you are sure statement 1 is <em className="is-t">correct</em>. Cross out (c), which leaves 1 out. Three options left: 33%, and the guess is now worth marks.</li>
+          <li>Now add one trick. If statement 3 says “only”, the trick calls it wrong, so (d) scores lowest. You are down to (a) and (b): 50%.</li>
+        </ol>
+        <p className="tk__note">Knowledge first, tricks last: use what you know to cut, then use the tricks only to choose among what is left.</p>
+      </div>
+
+      {subj.length > 0 && (
+        <p className="tk__note">Subject by subject, one sure statement gives about the same lift everywhere ({Math.round(subj[subj.length - 1].chance)}–{Math.round(subj[0].chance)}%), because it depends on how
+          the options are built, not on the subject. So the subjects you know best are where partial knowledge pays most often.</p>
+      )}
     </section>
   )
 }
