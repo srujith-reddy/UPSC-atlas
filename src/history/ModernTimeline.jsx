@@ -1,6 +1,6 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { useLocation, useNavigationType, useSearchParams } from 'react-router-dom'
-import { useHistoryView } from '../useRouteScroll.js'
+import Quiz, { QuizButton, pickOne, shuffle, useQuiz } from '../quiz/Quiz.jsx'
 import { Link as RouterLink } from 'react-router-dom'
 import { COLUMNS as BASE_COLUMNS, ERAS, EVENTS as BASE_EVENTS } from '../data/modern-history.js'
 import { useAccount } from '../AccountContext.jsx'
@@ -66,9 +66,9 @@ export default function ModernTimeline() {
   const ver = useMemo(() => { rebuild(mine); return mine }, [mine])
   // the add / edit form: null, { id: null } for a new event, or { id } to edit one of the user's events
   const [form, setForm] = useState(null)
-  // the quiz (its questions, answers and place) belongs to this history entry, so it survives Back from another page
-  const [quiz, setQuiz] = useHistoryView('mh-quiz', null, true) // kept across the page's own URL updates (replace)
-  const hideQuiz = () => setQuiz((q) => (q?.open ? { ...q, open: false } : q))
+  // the quiz (src/quiz/Quiz.jsx): its progress lasts the visit, and whether it is open belongs to the history entry
+  const quiz = useQuiz('mh-quiz')
+  const hideQuiz = () => { if (quiz.open) quiz.setOpen(false) }
   const [params, setParams] = useSearchParams()
   // List is the default view; the Timeline tab sets view=track
   const view = params.get('view') === 'track' ? 'track' : 'list'
@@ -95,7 +95,7 @@ export default function ModernTimeline() {
     if (!back) return
     restore.current = { ...back, at: Date.now() } // used by the timeline and the year box as they reopen
     setBack(null)
-    if (back.quiz) { setQuiz((q) => q && { ...q, open: true }); set({ y: null, e: null }); return }
+    if (back.quiz) { quiz.setOpen(true); set({ y: null, e: null }); return }
     set({ y: back.y, e: null })
   }
   // "Open this event" from the quiz: Back returns to the same question, with the timeline where it was
@@ -109,9 +109,9 @@ export default function ModernTimeline() {
   const close = () => { setBack(null); setForm(null); hideQuiz(); set({ e: null, y: null }) }
   const openForm = (f) => { setBack(null); setMinimised(false); hideQuiz(); setForm(f); set({ e: null, y: null }) }
   const toggleQuiz = () => {
-    if (quiz?.open) { hideQuiz(); return }
+    if (quiz.open) { hideQuiz(); return }
     setBack(null); setMinimised(false); setForm(null)
-    setQuiz((q) => ({ ...(q || {}), open: true }))
+    quiz.setOpen(true)
     set({ e: null, y: null })
   }
 
@@ -149,7 +149,7 @@ export default function ModernTimeline() {
     const onKey = (ev) => {
       if (ev.target.closest?.('input, textarea, select')) return
       if (ev.key === 'Escape' && form && !sel && !selYear) { setForm(null); return }
-      if (ev.key === 'Escape' && quiz?.open && !sel && !selYear) { hideQuiz(); return }
+      if (ev.key === 'Escape' && quiz.open && !sel && !selYear) { hideQuiz(); return }
       if (ev.key === 'Escape' && (sel || selYear)) { if (sel && back) goBack(); else close() }
       const keys = view === 'track' ? { ArrowRight: 1, ArrowLeft: -1, ArrowDown: 1, ArrowUp: -1 } : { ArrowDown: 1, ArrowUp: -1 }
       const step = keys[ev.key]
@@ -168,7 +168,7 @@ export default function ModernTimeline() {
 
   const toggle = (id) => { const n = new Set(hidden); n.has(id) ? n.delete(id) : n.add(id); setHidden(n) }
   const shown = COLUMNS.filter((c) => !hidden.has(c.id)).length
-  const quizOpen = Boolean(quiz?.open && !sel && !selYear && !form)
+  const quizOpen = Boolean(quiz.open && !sel && !selYear && !form)
   const open = sel || selYear || form || quizOpen
 
   return (
@@ -193,9 +193,7 @@ export default function ModernTimeline() {
         </label>
         <EraJump view={view} />
         <ColumnMenu hidden={hidden} toggle={toggle} setHidden={setHidden} shown={shown} />
-        <button className={`mh-quiz-btn${quizOpen ? ' is-on' : ''}`} onClick={toggleQuiz} aria-expanded={quizOpen} title="Test yourself on the timeline">
-          <span aria-hidden>?</span> {quiz?.qs && !quiz.done ? 'Resume quiz' : 'Quiz'}
-        </button>
+        <QuizButton quiz={{ ...quiz, open: quizOpen }} onClick={toggleQuiz} />
         <button className={`mh-add-btn${form && !form.id ? ' is-on' : ''}`} onClick={() => (form && !form.id ? setForm(null) : openForm({ id: null }))}
           aria-expanded={Boolean(form && !form.id)} title="Add an event that is missing from the timeline">
           <span aria-hidden>+</span> Add<span className="mh-add-btn__long"> an event</span>{mine.length > 0 && <b>{mine.length}</b>}
@@ -209,7 +207,7 @@ export default function ModernTimeline() {
           : <List ver={ver} hidden={hidden} toggle={toggle} setHidden={setHidden} matches={matches} sel={sel} activeYear={activeYear} selYear={selYear} related={related} select={select} selectYear={selectYear} restore={restore} />}
         {sel && <Detail id={sel} select={(id) => set({ e: id, y: null })} selectYear={selectYear} close={close} minimised={minimised} setMinimised={setMinimised} back={back} goBack={goBack} onEdit={(id) => openForm({ id })} userId={userId} />}
         {selYear && <YearPanel y={selYear} hidden={hidden} select={selectFromYear} setYear={(y) => set({ y })} close={close} minimised={minimised} setMinimised={setMinimised} restore={restore} />}
-        {quizOpen && <Quiz quiz={quiz} setQuiz={setQuiz} hidden={hidden} close={hideQuiz} minimised={minimised} setMinimised={setMinimised} open={selectFromQuiz} />}
+        {quizOpen && <MhQuiz quiz={quiz} hidden={hidden} close={hideQuiz} minimised={minimised} setMinimised={setMinimised} open={selectFromQuiz} />}
         {form && !sel && !selYear && <EventForm key={form.id || 'new'} id={form.id} user={user} close={() => setForm(null)} minimised={minimised} setMinimised={setMinimised} select={select} />}
       </div>
     </div>
@@ -762,11 +760,10 @@ function EventForm({ id, user, close, minimised, setMinimised, select }) {
 
 // ------------------------------------------------------------------ quiz
 // Questions are made from the built-in events in the topics on show (and a period, if picked):
-// "In which year…?", "Which came first?" and "Who was Governor-General when…?".
+// "In which year…?", "Which came first?" and "Who was Governor-General when…?". Screens: src/quiz/Quiz.jsx.
 const QUIZ_N = 10
-const shuffle = (a) => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]] } return b }
-const pickOne = (a) => a[Math.floor(Math.random() * a.length)]
-const holderAt = (y) => GGS.filter((g) => g.y <= y && (g.y2 ?? g.y) >= y).pop()
+// the holders of the office in year y: in a year it changed hands (Cornwallis to Shore in 1793) either could be right
+const holdersAt = (y) => GGS.filter((g) => g.y <= y && (g.y2 ?? g.y) >= y)
 
 function makeRound(hidden, era) {
   const inEra = (e) => era == null || ERA_OF(e.y) === era
@@ -775,21 +772,23 @@ function makeRound(hidden, era) {
   // a title used more than once (e.g. "Congress session — Calcutta") has no single year to ask about
   const titles = new Map(); for (const e of SORTED) titles.set(e.t, (titles.get(e.t) || 0) + 1)
   const yearPool = pool.filter((e) => titles.get(e.t) === 1)
+  const ggPool = hidden.has('gg') ? [] : pool.filter((e) => e.y >= 1774 && holdersAt(e.y).length === 1)
+  const why = (e) => ({ when: span(e), title: e.t, text: e.w ? firstSentence(e.w) : '', color: COL.get(e.col).color, go: e.id })
   const used = new Set()
   const out = []
-  // only years with a single holder: in a year the office changed hands (Cornwallis to Shore in 1793) either could be right
-  const holders = (y) => GGS.filter((g) => g.y <= y && (g.y2 ?? g.y) >= y).length
-  const ggPool = hidden.has('gg') ? [] : pool.filter((e) => e.y >= 1774 && holders(e.y) === 1)
   for (let tries = 0; out.length < QUIZ_N && tries < 400; tries++) {
     const r = Math.random()
     if (r < 0.2 && ggPool.length) {
-      const e = pickOne(ggPool); const g = holderAt(e.y)
+      const e = pickOne(ggPool); const g = holdersAt(e.y)[0]
       if (used.has(e.id)) continue
       const k = GGS.indexOf(g)
       const others = shuffle(GGS.filter((x, i) => i !== k && Math.abs(i - k) <= 5 && x.t !== g.t)).slice(0, 3)
       if (others.length < 3) continue
       used.add(e.id)
-      out.push({ type: 'gg', id: e.id, opts: shuffle([g.id, ...others.map((x) => x.id)]), ans: g.id })
+      out.push({
+        prompt: [['Who was Governor-General or Viceroy at the time of '], [e.t, true], [` (${e.y})?`]],
+        opts: shuffle([g, ...others]).map((x) => ({ v: x.id, label: x.t })), ans: g.id, why: [why(e), why(g)],
+      })
     } else if (r < 0.5) {
       // two events 3–40 years apart: close enough to need thought, far enough apart to be certain
       const a = pickOne(pool)
@@ -797,7 +796,8 @@ function makeRound(hidden, era) {
       if (!near.length || used.has(a.id)) continue
       const b = pickOne(near)
       used.add(a.id); used.add(b.id)
-      out.push({ type: 'order', opts: shuffle([a.id, b.id]), ans: a.y < b.y ? a.id : b.id })
+      const [first, second] = a.y < b.y ? [a, b] : [b, a]
+      out.push({ prompt: [['Which came '], ['first', true], ['?']], opts: shuffle([a, b]).map((x) => ({ v: x.id, label: x.t })), ans: first.id, why: [why(first), why(second)] })
     } else {
       if (!yearPool.length) continue
       const e = pickOne(yearPool)
@@ -809,129 +809,29 @@ function makeRound(hidden, era) {
       }
       if (years.size < 4) continue
       used.add(e.id)
-      out.push({ type: 'year', id: e.id, opts: [...years].sort((x, y) => x - y), ans: e.y })
+      out.push({ prompt: [['In which year: '], [e.t, true], ['?']], short: true, opts: [...years].sort((x, y) => x - y).map((y) => ({ v: y, label: String(y) })), ans: e.y, why: [why(e)] })
     }
   }
   return out
 }
 
-function Quiz({ quiz, setQuiz, hidden, close, minimised, setMinimised, open }) {
-  const qs = (quiz.qs || []).filter((q) => (q.id == null || BYID.has(q.id)) && (q.type !== 'order' || q.opts.every((id) => BYID.has(id))))
-  const i = Math.min(quiz.i || 0, Math.max(0, qs.length - 1))
-  const picks = quiz.picks || {}
-  const body = useRef(null)
-  useEffect(() => { body.current?.scrollTo(0, 0) }, [i, quiz.done, quiz.qs])
-  const [era, setEra] = useState(quiz.era ?? '')
-  const start = () => {
-    const e = era === '' ? null : Number(era)
-    setQuiz({ open: true, era: era, qs: makeRound(hidden, e), i: 0, picks: {}, done: false })
-  }
-  const score = qs.filter((q, k) => picks[k] === q.ans).length
-  const answered = Object.keys(picks).length
-  const tag = !quiz.qs || !qs.length ? 'Quiz' : quiz.done ? `Quiz · ${score} of ${qs.length}` : `Quiz · question ${i + 1} of ${qs.length}`
-  if (minimised) return <Minimised color="var(--accent)" label={tag} setMinimised={setMinimised} />
-
-  const label = (q, o) => (q.type === 'year' ? String(o) : BYID.get(o).t)
-  const prompt = (q) => {
-    if (q.type === 'year') return <>In which year: <b>{BYID.get(q.id).t}</b>?</>
-    if (q.type === 'order') return <>Which came <b>first</b>?</>
-    const e = BYID.get(q.id)
-    return <>Who was Governor-General or Viceroy at the time of <b>{e.t}</b> ({e.y})?</>
-  }
-  const explain = (q) => {
-    const ids = q.type === 'order' ? [...q.opts].sort((a, b) => BYID.get(a).y - BYID.get(b).y) : q.type === 'gg' ? [q.id, q.ans] : [q.id]
-    return (
-      <ul className="mh-quiz__why">
-        {ids.map((id) => { const e = BYID.get(id); const c = COL.get(e.col); return (
-          <li key={id} style={{ '--c': c.color }}>
-            <span className="mh-quiz__y">{span(e)}</span>
-            <span><b>{e.t}</b>{e.w && <> · {firstSentence(e.w)}</>}</span>
-            <button onClick={() => open(id)}>Open this event →</button>
-          </li>
-        ) })}
-      </ul>
-    )
-  }
-
-  let content
-  if (!quiz.qs || !qs.length) {
-    const shownTopics = COLUMNS.filter((c) => c.id !== PERSONAL && !hidden.has(c.id)).length
-    content = (
-      <div className="mh-quiz__start">
-        <h2>Test yourself</h2>
-        <p>{QUIZ_N} quick questions from the timeline: years, which came first, and who was Governor-General. Answer, then open the event to read more and come back to the quiz.</p>
-        <label className="mh-form__f">
-          <span>Period</span>
-          <select value={era} onChange={(e) => setEra(e.target.value)}>
-            <option value="">All periods</option>
-            {ERAS.map((er, k) => <option key={er.from} value={k}>{eraRange(k)} · {er.label}</option>)}
-          </select>
-        </label>
-        <p className="mh-quiz__note">Uses the {shownTopics} topic{shownTopics === 1 ? '' : 's'} shown on the timeline. Hide topics with the Topics menu to focus on some.</p>
-        {quiz.qs && !qs.length && <p className="mh-form__err">Not enough events there for a quiz. Pick another period or show more topics.</p>}
-        <div className="mh-form__acts"><button className="btn btn--primary" onClick={start} disabled={shownTopics === 0}>Start {QUIZ_N} questions</button></div>
-      </div>
-    )
-  } else if (quiz.done) {
-    content = (
-      <div className="mh-quiz__end">
-        <p className="mh-quiz__score"><b>{score}</b> of {qs.length} right</p>
-        <ol className="mh-quiz__review">
-          {qs.map((q, k) => (
-            <li key={k} className={picks[k] === q.ans ? 'is-right' : 'is-wrong'}>
-              <button onClick={() => setQuiz((v) => ({ ...v, done: false, i: k }))}>
-                <span aria-hidden>{picks[k] === q.ans ? '✓' : '✗'}</span>{prompt(q)}
-              </button>
-            </li>
-          ))}
-        </ol>
-        <div className="mh-form__acts">
-          <button className="btn btn--primary" onClick={start}>New round</button>
-          <button className="btn" onClick={() => setQuiz({ open: true, era: quiz.era })}>Change period</button>
-        </div>
-      </div>
-    )
-  } else {
-    const q = qs[i]
-    const pick = picks[i]
-    const done = pick !== undefined
-    content = (
-      <div className="mh-quiz__q">
-        <div className="mh-quiz__top">
-          <div className="mh-quiz__bar"><i style={{ width: `${(answered / qs.length) * 100}%` }} /></div>
-          <button onClick={() => setQuiz({ open: true, era: quiz.era })}>Start over</button>
-        </div>
-        <p className="mh-quiz__prompt">{prompt(q)}</p>
-        <div className={`mh-quiz__opts${q.type === 'year' ? ' is-years' : ''}`}>
-          {q.opts.map((o) => (
-            <button key={o} disabled={done} onClick={() => setQuiz((v) => ({ ...v, picks: { ...(v.picks || {}), [i]: o } }))}
-              className={done ? (o === q.ans ? 'is-right' : o === pick ? 'is-wrong' : 'is-off') : ''}>
-              {label(q, o)}
-            </button>
-          ))}
-        </div>
-        {done && (<>
-          <p className={`mh-quiz__verdict ${pick === q.ans ? 'is-right' : 'is-wrong'}`}>{pick === q.ans ? 'Right!' : <>Not quite. The answer is <b>{label(q, q.ans)}</b>.</>}</p>
-          {explain(q)}
-        </>)}
-      </div>
-    )
-  }
-
-  const q = quiz.qs && !quiz.done && qs.length ? qs[i] : null
+function MhQuiz({ quiz, hidden, close, minimised, setMinimised, open }) {
+  const shownTopics = COLUMNS.filter((c) => c.id !== PERSONAL && !hidden.has(c.id)).length
   return (
-    <aside className="mh-detail mh-detail--quiz" style={{ '--c': 'var(--accent)' }} aria-label="Timeline quiz">
-      <PanelTop color="var(--accent)" tag={tag} setMinimised={setMinimised} close={close} />
-      <div className="mh-detail__body" ref={body}>{content}</div>
-      {q && (
-        <div className="mh-detail__nav">
-          <button disabled={i === 0} onClick={() => setQuiz((v) => ({ ...v, i: i - 1 }))}>← Previous</button>
-          <span>Score<b>{score} of {answered}</b></span>
-          {i < qs.length - 1
-            ? <button onClick={() => setQuiz((v) => ({ ...v, i: i + 1 }))}>Next →</button>
-            : <button disabled={answered < qs.length} onClick={() => setQuiz((v) => ({ ...v, done: true }))} title={answered < qs.length ? 'Answer every question first' : ''}>See score</button>}
-        </div>
-      )}
-    </aside>
+    <Quiz quiz={quiz} size={QUIZ_N}
+      intro="10 quick questions from the timeline: years, which came first, and who was Governor-General. Answer, then open the event to read more and come back to the quiz."
+      scopes={[{ v: '', label: 'All periods' }, ...ERAS.map((er, k) => ({ v: String(k), label: `${eraRange(k)} · ${er.label}` }))]}
+      note={`Uses the ${shownTopics} topic${shownTopics === 1 ? '' : 's'} shown on the timeline. Hide topics with the Topics menu to focus on some.`}
+      makeRound={(scope) => makeRound(hidden, scope === '' ? null : Number(scope))}
+      onOpen={(id) => BYID.has(id) && open(id)}
+      frame={({ tag, body, nav }) => (minimised
+        ? <Minimised color="var(--accent)" label={tag} setMinimised={setMinimised} />
+        : (
+          <aside className="mh-detail mh-detail--quiz" style={{ '--c': 'var(--accent)' }} aria-label="Timeline quiz">
+            <PanelTop color="var(--accent)" tag={tag} setMinimised={setMinimised} close={close} />
+            {body}
+            {nav}
+          </aside>
+        ))} />
   )
 }

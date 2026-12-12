@@ -1,6 +1,8 @@
 import { useDeferredValue, useEffect, useMemo, useRef, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import { useRouteScroll } from '../useRouteScroll.js'
+import Quiz, { QuizButton, useQuiz } from '../quiz/Quiz.jsx'
+import { QUIZ_N, SCOPES, makeRound } from './quiz.js'
 import TimelineBar from './TimelineBar.jsx'
 import HistoryMap from './HistoryMap.jsx'
 import { fmtRange, fmtYear, POLITICAL_OPENING_VIEW, yearToU } from './scale.js'
@@ -336,6 +338,8 @@ export default function TimelinePage() {
   const [drawer, setDrawer] = useState(false)
   const [finder, setFinder] = useState(false)
   const [mapOpen, setMapOpen] = useState(true) // the map beside the notes: open at first, can be closed and reopened
+  // the quiz: progress lasts the visit; open or not belongs to the history entry, so Back from its notes reopens it
+  const quiz = useQuiz('tp-quiz')
   const q = params.get('q') || ''
   const scroller = useRef(null)
   const restoringStudy = useRouteScroll('timeline-study', scroller)
@@ -386,13 +390,13 @@ export default function TimelinePage() {
 
   useEffect(() => {
     const onKey = (ev) => {
-      if (ev.key === 'Escape') { setDrawer(false); setFinder(false) }
+      if (ev.key === 'Escape') { setDrawer(false); setFinder(false); if (quiz.open && !ev.target.closest?.('input, select, textarea')) quiz.setOpen(false) }
       // Ctrl + / (or Ctrl + K) opens the search
       if ((ev.ctrlKey || ev.metaKey) && (ev.key === '/' || ev.code === 'Slash' || ev.key.toLowerCase() === 'k')) { ev.preventDefault(); setFinder(true) }
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [])
+  }) // re-bound each render so Esc sees whether the quiz is open
 
   // after a search, bring the first marked word into view (in the section the hit came from)
   useEffect(() => {
@@ -439,6 +443,7 @@ export default function TimelinePage() {
         <button className="tp-bar__search" onClick={() => setFinder(true)} title="Search all of ancient and medieval history (Ctrl + /)" aria-label="Search">
           <SearchIcon /><span>Search</span><kbd>Ctrl /</kbd>
         </button>
+        <QuizButton quiz={quiz} onClick={() => quiz.setOpen(!quiz.open)} />
         <div className="tp-bar__where" style={{ '--c': entry.color }}>
           <i /><b>{entry.short || entry.name}</b>{part && <span>› {part.name}</span>}
           <em>{fmtRange(span[0], span[1])}</em>
@@ -600,6 +605,23 @@ export default function TimelinePage() {
         </div>
       )}
 
+
+      {quiz.open && (
+        <Quiz quiz={quiz} size={QUIZ_N} scopes={SCOPES} scopeLabel="Part"
+          intro="10 quick questions from the timeline: which came first, which dynasty or age an event belongs to, who ruled next, and when. Answer, then open the notes to read more; Back brings you to the same question."
+          makeRound={makeRound}
+          onOpen={({ e, p }) => go(e, p, 'study')}
+          frame={({ tag, body, nav }) => (
+            <aside className="mh-detail qz-float" style={{ '--c': 'var(--accent)' }} aria-label="Timeline quiz">
+              <div className="mh-detail__top">
+                <span className="mh-detail__tag"><i />{tag}</span>
+                <button onClick={() => quiz.setOpen(false)} title="Close (Esc)" aria-label="Close">×</button>
+              </div>
+              {body}
+              {nav}
+            </aside>
+          )} />
+      )}
 
       {finder && <SearchBox initial={q} onPick={openHit} onClose={() => setFinder(false)} />}
 

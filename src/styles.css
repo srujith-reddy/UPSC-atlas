@@ -4006,6 +4006,12 @@ html.pl-locked { overflow: hidden; } /* on html: body is height 100%, so locking
 .mh-quiz__review .is-right span { color: #4ade80; font-weight: 700; }
 .mh-quiz__review .is-wrong span { color: #f87171; font-weight: 700; }
 @media (max-width: 900px) { .mh-quiz-btn { flex: none; padding: 0 10px; } }
+/* the quiz on the ancient & medieval timeline floats over the page (a bottom sheet on phones, like .mh-detail) */
+.qz-float { position: fixed; z-index: 45; top: 120px; right: 16px; bottom: 16px; width: min(410px, calc(100vw - 32px)); border: 1px solid var(--line-2); border-radius: 14px; overflow: hidden; box-shadow: 0 22px 50px rgba(0,0,0,.45); }
+.tp-bar .mh-quiz-btn { height: 32px; flex: none; }
+.mh-quiz-btn__t { font-style: normal; }
+@media (max-width: 600px) { .tp-bar .mh-quiz-btn__t { display: none; } .tp-bar .mh-quiz-btn { width: 34px; padding: 0; justify-content: center; } }
+@media (max-width: 900px) { .qz-float { top: auto; right: 0; width: auto; border-radius: 16px 16px 0 0; } .tp-bar .mh-quiz-btn { padding: 0 9px; } }
 
 /* ------------------------------------------------------------------ bookmark mark (PYQs, Active Recall, Notes) */
 .bmk {
