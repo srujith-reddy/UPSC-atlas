@@ -107,8 +107,12 @@ def eliminate(qid, predicted):
     return None
 
 
+REGEX = {}  # trick id -> pattern, used to highlight the clue words in walkthroughs
+
+
 def statement_trick(tid, title, claim, pattern, predicts, subjects=None, exclude=None, note=''):
     p = rx(pattern)
+    REGEX[tid] = p
     ex = rx(exclude) if exclude else None
     hits = [s for s in S if subject_ok(s, subjects) and p.search(s['text']) and not (ex and ex.search(s['text']))]
     pool = [s for s in S if subject_ok(s, subjects)]
@@ -746,6 +750,51 @@ for k, e in enumerate(term.get('examples_held', [])):
         term['examples_held'].insert(0, term['examples_held'].pop(k))
 tricks.append(term)
 
+# ------------------------------------------------ "a detailed name makes it correct" (Mohandas Karamchand Gandhi vs M.K. Gandhi)
+INITIALS = re.compile(r"\b(?:[A-Z]\.\s?){1,3}[A-Z][a-z]{2,}")
+DETAIL = re.compile(r"\b\d{1,2}(?:st|nd|rd|th)?\s(?:January|February|March|April|May|June|July|August|September|October|November|December)\b"
+                    r"|\b(?:January|February|March|April|May|June|July|August|September|October|November|December),?\s\d{4}"
+                    r"|\b(?:Act|Rules|Convention|Protocol|Agreement),?\s(?:of\s)?\d{4}"
+                    r"|(?<=[a-z,]\s)[A-Z][a-z]+(?:\s[A-Z][a-z]+){2,}")
+REGEX['detail-names'] = DETAIL
+det_hits = [x for x in S if DETAIL.search(x['text'])]
+init_hits = [x for x in S if INITIALS.search(x['text'])]
+det = custom('detail-names', 'Full names and exact details make a statement correct',
+    'A statement that spells things out in full (a full name like “Mohandas Karamchand Gandhi” instead of “M.K. Gandhi”, an exact date, '
+    'the full name of an Act with its year) is more likely to be correct.',
+    det_hits, True,
+    note='Tested on statements with a full multi-word name in mid-sentence, an exact date, or an Act/Convention named with its year.')
+qs1 = [q for q in qs if single(q) and all(len(o.split()) <= 6 for o in q['options'])]
+wl = [(q, [len(o.split()) for o in q['options']]) for q in qs1]
+wl = [(q, l) for q, l in wl if l.count(max(l)) == 1 and max(l) >= 3]
+wr = sum(ANS[q['answer']] == l.index(max(l)) for q, l in wl)
+det['extra_line'] = (f"Names written with initials (like M.N. Roy) were true {sum(x['true'] for x in init_hits)} times out of {len(init_hits)}, "
+                     f"about the same as any statement. And in single-answer questions with short name options, the most fully written option was "
+                     f"the answer {wr} times out of {len(wl)} ({pct(wr, len(wl))}%), exactly what a random pick gets.")
+det['found'] = True
+tricks.append(det)
+
+# ------------------------------------------------ "the longest name among the options is the answer" (Dheera Shankarabharanam, Jaipur-Atrauli Gharana)
+def longest_name(q):
+    ln = [len(o) for o in q['options']]
+    m = max(ln)
+    return ln.index(m) if ln.count(m) == 1 else None
+
+
+short_q = [q for q in qs if single(q) and all(len(o.split()) <= 5 for o in q['options'])]
+ln_t = q_trick('longest-name', 'Short name options: the longest name is the answer',
+    'When all four options are short names (ragas, gharanas, bonds, places), the longest one, like “Dheera Shankarabharanam” or “Jaipur-Atrauli Gharana”, is the answer.',
+    [(q, longest_name(q)) for q in short_q],
+    note='Tested on single-answer questions where every option is five words or fewer and one option is the longest. A random pick is right 25% of the time.')
+y26 = [(q, longest_name(q)) for q in short_q if q['year'] == 2026 and longest_name(q) is not None]
+w26 = [q for q, k in y26 if ANS[q['answer']] == k]
+miss26 = [q['options'][k] for q, k in y26 if ANS[q['answer']] != k]
+ln_t['extra_line'] = (f"In 2026 alone it worked {len(w26)} times (" + ', '.join(q['options'][ANS[q['answer']]] for q in w26) +
+                      f") and failed {len(miss26)} times, for example " + ', '.join(f'“{x}”' for x in miss26[:3]) +
+                      ". The wins are easy to remember, the misses are easy to forget.")
+ln_t['found'] = True
+tricks.append(ln_t)
+
 # ------------------------------------------------ combining tricks
 TID = {t['id']: t for t in tricks}
 truth = {(x['q'], x['i']): x['true'] for x in S}
@@ -862,6 +911,69 @@ for t in sorted(tricks, key=lambda t: order[t['verdict']]):
         if k == 2:
             break
 final.sort(key=lambda x: (byid[x['q']]['year'], byid[x['q']]['num']))
+# ------------------------------------------------ a worked walkthrough on one real PYQ for each trick
+MARK = {  # tricks built without a single pattern: words to highlight
+    'connectors': rx(r'\b(while|whereas|but|recently|however|although)\b'),
+    'percentages': rx(r'\d+(\.\d+)?\s?(%|per ?cent)'),
+    'trend-words': rx(r'\b(steadily|consistently|continuously|drastically|constantly)\b'),
+}
+
+
+def make_walk(t):
+    tid = t['id']
+    bad = t['verdict'] in ('weak', 'fails')
+    if t.get('unit') == 'statements' and PRED.get(tid):
+        # a trick that works: show it working. One that doesn't: show it throwing out the right answer
+        cands = t.get('practice', [])
+        if bad:
+            mis = [x['q'] for x in t.get('elim', {}).get('qs', {}).get('misled', [])]
+            cands = [{'q': q, 'flags': sorted(i for (qq, i) in PRED[tid] if qq == q)} for q in mis]
+        for it in cands:
+            q = it.get('q')
+            r = QS.get(q)
+            if not r or r['kind'] != 'statements' or r['neg'] or not it.get('flags'):
+                continue
+            qq = byid[q]
+            sets = [option_set(o, r['n']) for o in qq['options']]
+            pred = {i: PRED[tid][(q, i)] for i in it['flags'] if (q, i) in PRED[tid]}
+            if not pred:
+                continue
+            pat = REGEX.get(tid) or MARK.get(tid)
+            sts = []
+            for i, (txt, tru) in enumerate(r['items']):
+                marks = sorted({m.group(0) for m in pat.finditer(txt)}) if (pat and i in pred) else []
+                sts.append({'text': txt, 'true': tru, **({'says': pred[i]} if i in pred else {}), **({'marks': marks} if marks else {}),
+                            **({'in': sum((i + 1) in st for st in sets)} if tid.startswith('option-count') else {})})
+            opts = []
+            for k, o in enumerate(qq['options']):
+                bad = [i for i, v in pred.items() if ((i + 1) in sets[k]) != v]
+                opts.append({'text': o, **({'cut': bad[0]} if bad else {})})
+            left = [k for k, o in enumerate(opts) if 'cut' not in o]
+            return {'kind': 'statements', 'q': q, 'year': qq['year'], 'stem': qq['stem'].split('\n')[0].strip(), 'statements': sts,
+                    'options': opts, 'answer': ANS[qq['answer']], 'left': len(left)}
+    if t.get('unit') == 'questions':
+        cands = [x for x in t.get('practice', []) if 'opt' in x]
+        first = (t.get('examples_failed') if bad else t.get('examples_held')) or []
+        if bad:
+            cands = []
+            for e in first:
+                o = byid[e['q']]['options'].index(e['option']) if e.get('option') in byid[e['q']]['options'] else None
+                if o is not None:
+                    cands.append({'q': e['q'], 'opt': o})
+        elif first:
+            cands.sort(key=lambda x: x['q'] != first[0]['q'])
+        for it in cands:
+            qq = byid[it['q']]
+            return {'kind': 'pick', 'q': qq['id'], 'year': qq['year'], 'stem': qq['stem'].strip(), 'options': qq['options'],
+                    'pick': it['opt'], 'answer': ANS[qq['answer']]}
+    return None
+
+
+for t in tricks:
+    w = make_walk(t)
+    if w:
+        t['walk'] = w
+
 # plain names and step-by-step use, written for a first-time reader
 PLAIN = {
  'extremes': ('“Only”, “all”, “never” → usually false',
@@ -995,6 +1107,12 @@ PLAIN = {
  'odd-option': ('Option worded unlike the rest → trap',
    ['Don’t pick the option whose wording stands out from the other three.',
     'It was the answer less often than a random pick.']),
+ 'detail-names': ('Full names and exact details → not a clue',
+   ['Don’t mark a statement true just because it spells out a full name, an exact date or an Act with its year.',
+    'UPSC writes wrong statements just as carefully as right ones; judge the fact itself.']),
+ 'longest-name': ('Longest name among the options → not a clue',
+   ['Don’t pick an option just because it is the longest or most elaborate name.',
+    'It was the answer less often than a random pick; cut options with what you know instead.']),
  'term-a': ('“What does this term mean?” → (a) leans right',
    ['Use it on questions like “‘Aerial metagenomics’ best refers to…” where all four options are full sentences.',
     'First cut the options you know are wrong.',

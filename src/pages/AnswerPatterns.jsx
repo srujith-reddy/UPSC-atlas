@@ -17,7 +17,7 @@ export default function AnswerPatterns() {
   const [d, setD] = useState(null)
   const [error, setError] = useState(false)
   useEffect(() => {
-    fetch('/data/pyq/answer-patterns.json').then((r) => (r.ok ? r.json() : Promise.reject())).then(setD).catch(() => setError(true))
+    fetch('/data/pyq/answer-patterns.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : Promise.reject())).then(setD).catch(() => setError(true))
   }, [])
   if (error) return <p className="empty">The answer patterns could not be loaded. Reload to try again.</p>
   if (!d) return <Spinner label="Loading answer patterns…" />

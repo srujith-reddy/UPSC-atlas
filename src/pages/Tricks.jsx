@@ -35,7 +35,7 @@ export default function Tricks() {
   const [tab, setTab] = useState('use')
   const [practice, setPractice] = useState(null) // { title, items }
   useEffect(() => {
-    fetch('/data/pyq/tricks.json').then((r) => (r.ok ? r.json() : Promise.reject())).then(setData).catch(() => setError(true))
+    fetch('/data/pyq/tricks.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : Promise.reject())).then(setData).catch(() => setError(true))
   }, [])
   // a link to #trick-<id> opens the tab that trick is in
   useEffect(() => {
@@ -266,6 +266,7 @@ function Verdict({ v }) {
 }
 
 function TrickCard({ t, onPractise }) {
+  const [walk, setWalk] = useState(false)
   const pr = t.practice?.length || 0
   const d = VERDICT[t.verdict] || VERDICT.weak
   const thing = t.unit === 'questions' ? 'questions' : 'statements'
@@ -348,9 +349,13 @@ function TrickCard({ t, onPractise }) {
         </div>
       </details>
 
-      {pr > 0 && d.group !== 'skip' && (
-        <button type="button" className="btn tkl__try" onClick={onPractise}>Try it on {pr} PYQ{pr > 1 ? 's' : ''} →</button>
-      )}
+      <div className="tkl__actions">
+        {t.walk && <button type="button" className="btn btn--primary tkl__walk-btn" onClick={() => setWalk(true)}>▶ Show me step by step</button>}
+        {pr > 0 && d.group !== 'skip' && (
+          <button type="button" className="btn tkl__try" onClick={onPractise}>Try it on {pr} PYQ{pr > 1 ? 's' : ''} →</button>
+        )}
+      </div>
+      {walk && <Walkthrough t={t} group={d.group} onClose={() => setWalk(false)} />}
     </article>
   )
 }
@@ -380,6 +385,137 @@ function Examples({ title, items }) {
           </li>
         ))}
       </ul>
+    </div>
+  )
+}
+
+// highlight the clue words inside a statement
+function Marked({ text, marks }) {
+  if (!marks?.length) return text
+  const esc = marks.map((m) => m.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).sort((a, b) => b.length - a.length)
+  const parts = text.split(new RegExp(`(${esc.join('|')})`, 'g'))
+  return parts.map((p, k) => (marks.includes(p) ? <mark key={k} className="tkw__mark">{p}</mark> : p))
+}
+
+const ROMAN = ['1', '2', '3', '4', '5', '6']
+const LET = ['a', 'b', 'c', 'd']
+
+// a tutorial on one real PYQ: read, spot the clue, decide, cut, check
+function Walkthrough({ t, group, onClose }) {
+  const w = t.walk
+  const [step, setStep] = useState(0)
+  useEffect(() => {
+    const onKey = (e) => {
+      if (e.key === 'Escape') onClose()
+      if (e.key === 'ArrowRight') setStep((s) => Math.min(s + 1, steps.length - 1))
+      if (e.key === 'ArrowLeft') setStep((s) => Math.max(s - 1, 0))
+    }
+    window.addEventListener('keydown', onKey)
+    document.body.style.overflow = 'hidden'
+    return () => { window.removeEventListener('keydown', onKey); document.body.style.overflow = '' }
+  })
+  const how = t.how || []
+  const isSt = w.kind === 'statements'
+  const flagged = isSt ? w.statements.map((x, i) => [x, i]).filter(([x]) => 'says' in x) : []
+  const countTrick = t.id.startsWith('option-count')
+  const ansCut = isSt && w.options[w.answer]?.cut != null
+  const steps = isSt
+    ? [
+        { title: 'Read the question', text: 'Start like you would in the exam: read the question and each statement. Don’t look at the options yet.' },
+        { title: 'Spot the clue', text: countTrick
+            ? 'Now look at the options and count how many of them include each statement.'
+            : how[0] || 'Look for the clue words.' },
+        { title: 'Decide what the trick says', text: flagged.map(([x, i]) => `Statement ${ROMAN[i]} is probably ${x.says ? 'true' : 'false'}.`).join(' ') +
+            (how[1] && !countTrick ? ` ${how[1]}` : '') },
+        { title: 'Cut the options', text: `Cross out every option that disagrees. ${w.left === 1 ? 'Only one option is left.' : `${w.left} options are left; pick between them with what you know.`}` },
+        { title: 'Check with the answer key', text: ansCut
+            ? `The answer is (${LET[w.answer]}), and the trick crossed it out. Across all PYQs it worked only ${t.held} of ${t.n} times. That’s why it is in “Skip these”: judge the facts instead.`
+            : `The answer is (${LET[w.answer]}). ${w.left === 1 ? 'The trick alone got you there.' : 'The trick narrowed it down and the answer was among the options left.'}` +
+            (group !== 'use' ? ` It worked here, but across all PYQs it worked only ${t.held} of ${t.n} times, so don’t lean on it.` : '') },
+      ]
+    : [
+        { title: 'Read the question', text: 'Read the question and all four options first.' },
+        { title: 'Apply the trick', text: how.slice(0, 2).join(' ') || t.claim },
+        { title: 'Check with the answer key', text: `The answer is (${LET[w.answer]}). ${w.pick === w.answer ? 'The trick picked it.' : 'The trick picked the wrong option here.'}` +
+            (group === 'skip' ? ` Across all PYQs it worked only ${t.held} of ${t.n} times, no better than a random pick. That’s why it is in “Skip these”.`
+              : group !== 'use' ? ` Across all PYQs it worked ${t.held} of ${t.n} times, so treat it as a hint only.` : '') },
+      ]
+  const last = steps.length - 1
+  const S = steps[step]
+  const showOptions = isSt ? step >= 1 : true
+  return (
+    <div className="tk__modal" role="dialog" aria-modal="true" aria-label={`Step by step: ${t.title}`} onClick={(e) => { if (e.target === e.currentTarget) onClose() }}>
+      <div className="tk__panel tkw">
+        <header className="tk__panel-head">
+          <div>
+            <p className="eyebrow">Step by step · <QLink id={w.q} year={w.year} /></p>
+            <h2>{t.title}</h2>
+          </div>
+          <button type="button" className="tk__close" onClick={onClose} aria-label="Close">×</button>
+        </header>
+
+        <ol className="tkw__dots" aria-label="Steps">
+          {steps.map((x, k) => (
+            <li key={k} className={k === step ? 'is-on' : k < step ? 'is-done' : ''}>
+              <button type="button" onClick={() => setStep(k)} aria-label={`Step ${k + 1}: ${x.title}`}>{k + 1}</button>
+            </li>
+          ))}
+        </ol>
+
+        <div className="tkw__say" aria-live="polite">
+          <b>Step {step + 1} of {steps.length}: {S.title}</b>
+          <p>{S.text}</p>
+        </div>
+
+        <div className="tkw__q">
+          <p className="tkw__stem">{w.stem}</p>
+          {isSt && (
+            <ol className="tkw__sts">
+              {w.statements.map((x, i) => {
+                const hit = 'says' in x
+                const dim = step >= 1 && step < last && !hit
+                const verdict = step === last ? (x.true ? 'true' : 'false') : null
+                return (
+                  <li key={i} className={`${hit && step >= 1 ? 'is-hit' : ''}${dim ? ' is-dim' : ''}`}>
+                    <span className="tkw__n">{ROMAN[i]}</span>
+                    <span className="tkw__t">
+                      {step >= 1 && hit ? <Marked text={x.text} marks={x.marks} /> : x.text}
+                      {step >= 1 && countTrick && x.in != null && <> <em className="tkw__chip">in {x.in} of 4 options</em></>}
+                      {step >= 2 && hit && step < last && <em className={`tkw__chip is-${x.says ? 't' : 'f'}`}>probably {x.says ? 'true' : 'false'}</em>}
+                      {verdict && <em className={`tkw__chip is-${x.true ? 't' : 'f'}`}>answer key: {verdict}</em>}
+                    </span>
+                  </li>
+                )
+              })}
+            </ol>
+          )}
+          {showOptions && (
+            <ul className="tkw__opts">
+              {w.options.map((o, k) => {
+                const text = typeof o === 'string' ? o : o.text
+                const cut = isSt && step >= 3 && o.cut != null
+                const picked = !isSt && step >= 1 && k === w.pick
+                const ans = step === last && k === w.answer
+                return (
+                  <li key={k} className={`${cut ? 'is-cut' : ''}${picked ? ' is-pick' : ''}${ans ? ' is-ans' : ''}`}>
+                    <b>({LET[k]})</b> <span>{text}</span>
+                    {cut && <small>cut: says statement {ROMAN[o.cut]} is {w.statements[o.cut].says ? 'false' : 'true'}</small>}
+                    {picked && <small>the trick picks this</small>}
+                    {ans && <small className="is-ans">answer</small>}
+                  </li>
+                )
+              })}
+            </ul>
+          )}
+        </div>
+
+        <div className="tkw__nav">
+          <button type="button" className="btn" disabled={step === 0} onClick={() => setStep(step - 1)}>← Back</button>
+          {step < last
+            ? <button type="button" className="btn btn--primary" onClick={() => setStep(step + 1)}>Next →</button>
+            : <button type="button" className="btn btn--primary" onClick={onClose}>Got it</button>}
+        </div>
+      </div>
     </div>
   )
 }
