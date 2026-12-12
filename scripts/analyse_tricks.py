@@ -388,9 +388,9 @@ def rarest(q):
 
 hist = [q for q in qs if single(q) and q['subject'] in SUBJ_GROUPS['History']]
 tricks.append(q_trick('odd-one-history', 'History: the odd, lesser-known option',
-    'When three options are famous leaders and one is an unfamiliar name, the unfamiliar one is often the answer.',
+    "Picking the option you have seen least in past papers fails. An option that differs on a clear fact, or that was the answer to an earlier PYQ, is a better clue.",
     [(q, rarest(q)) for q in hist],
-    note='Tested as: among short name options, the one that appears least often across all 1,600 PYQs is the answer. Picking any of the four options at random is right 25% of the time.'))
+    note="Tested as: among short options, the one named least often across all 1,600 PYQs is the answer. It was right 0 of 12 times; a random pick is right 25% of the time. Re-checked on 70 history questions with short options: the option mentioned most often in earlier papers was right 10 of 36 times (28%), about the same as guessing, while the only option that had been the answer to an earlier PYQ was right 5 of 10 times (50%)."))
 tricks.append(statement_trick('trend-words', 'Steadily / consistently increasing: wrong',
     'Statements claiming a steady, consistent, drastic or continuous rise or fall are usually wrong.',
     r'\b(drastic|drastically|enormous|enormously|steadily|steady|consistently|consistent|continuously|continuous|sharply|sharp|persistently|monotonic)\w*\b[^.]{0,40}\b(increas|decreas|ris|declin|grow|fall|fell|reduc)\w*|\b(increas|decreas|ris|declin|grow|fall|reduc)\w*\b[^.]{0,20}\b(steadily|consistently|continuously|sharply|drastically)\b',
@@ -1131,9 +1131,12 @@ PLAIN = {
  'counter-question': ('“Does not contain X” → check the opposite',
    ['Flip the statement around and ask whether the opposite is true.',
     'Too few cases to be sure; use it as a hint only.']),
- 'odd-one-history': ('History: the lesser-known option → trap',
-   ['Don’t pick an option just because it is the odd or obscure one.',
-    'It was the answer less often than a random pick.']),
+ 'odd-one-history': ("History: the rarest option → trap; look for a real odd one out",
+   ["Don’t pick an option just because you have seen it least often. That was never the answer in 12 questions.",
+    "Look instead for a real odd one out: one option that differs on a fact you know, such as country, region or period. In 2025 Q18, Delhi, Gwalior and Ujjain are in India today and Lahore is not. Lahore was the answer.",
+    "The same idea works for 2023 Q41 (Andhra is the only southern region beside Gandhara, Kalinga and Magadha) and 2019 Q11 (Vijayanagara is the only later kingdom beside the Chalukyas, Chandelas and Rashtrakutas). But in 2020 Q30 Krishnadeva Raya was the only medieval ruler, and the answer was Ashoka. Use it as a tie-breaker, not a rule.",
+    "Recurring themes help when you know the theme. Questions on what a medieval term meant are usually about the economy: Hundi (2020) was a bill of exchange, Araghatta (2016) a waterwheel and Fanam (2022) a coin. Merely counting how often a word appears in past papers does not help (28%).",
+    "The strongest version: an option that was itself the answer to an earlier PYQ. Lahore, Jainism (2018 and 2023) and Ajanta had all been answers before."]),
  'trend-words': ('“Steadily” / “consistently” rising or falling → false',
    ['Look for steadily, consistently, continuously or drastically next to a rise or fall.',
     'Real data goes up and down, so mark the statement false.',
