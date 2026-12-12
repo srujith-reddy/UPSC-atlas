@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
+import { useHistoryView } from '../useRouteScroll.js'
 import { useAccount } from '../AccountContext.jsx'
 import {
   NODES, PAPERS, LEAVES, PYQ_YEARS, pathOf, leavesUnder, computeAll, planToday, pct, rollColor, pyqLink,
@@ -67,12 +68,13 @@ export default function Planner() {
   const computed = useMemo(() => computeAll(plan, pyqAnswers), [plan, pyqAnswers])
   const today = useMemo(() => planToday(plan, computed), [plan, computed])
   const [toast, setToast] = useState(null)
-  const [expanded, setExpanded] = useState(() => new Set([...PAPERS.map((p) => p.id), 'my']))
+  // the open branches belong to the history entry, so Back from another page finds the tree as it was (and its scroll fits)
+  const [expanded, setExpanded] = useHistoryView('planner-expanded', new Set([...PAPERS.map((p) => p.id), 'my']), true)
 
   const go = (changes, push = false) => {
     const next = new URLSearchParams(params)
     for (const [k, v] of Object.entries(changes)) { if (v) next.set(k, v); else next.delete(k) }
-    setParams(next, { replace: !push })
+    setParams(next, push ? { state: { keepScroll: true } } : { replace: true }) // a push opens a sheet over the page: keep its scroll
   }
   const openNode = (id) => go({ n: id }, true)
   const closeNode = () => {
@@ -652,8 +654,8 @@ function NodeSheet({ id, st, pyqAnswers, plan, onClose, onShowInTree, actions })
     body.current?.focus({ preventScroll: true }) // not the close button: an Enter that opened the sheet would press it
     const onKey = (e) => { if (e.key === 'Escape') onClose() }
     window.addEventListener('keydown', onKey)
-    document.body.classList.add('pl-locked')
-    return () => { window.removeEventListener('keydown', onKey); document.body.classList.remove('pl-locked') }
+    document.documentElement.classList.add('pl-locked')
+    return () => { window.removeEventListener('keydown', onKey); document.documentElement.classList.remove('pl-locked') }
   }, [onClose])
 
   const qs = showAll ? node.q : node.q.slice(0, 8)

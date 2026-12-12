@@ -4,7 +4,7 @@ import { useLocation, useNavigationType } from 'react-router-dom'
 const positions = new Map()
 
 export function useRouteScroll(scope, container) {
-  const { key, pathname } = useLocation()
+  const { key, pathname, state } = useLocation()
   const navigation = useNavigationType()
   const previous = useRef(null)
   const entry = `${scope}:${key}`
@@ -16,7 +16,8 @@ export function useRouteScroll(scope, container) {
     const prior = previous.current
     previous.current = { entry, pathname }
     const saved = navigation === 'POP' ? positions.get(entry) : undefined
-    const keepPosition = navigation === 'REPLACE' && prior?.pathname === pathname
+    // a page's own URL updates keep the scroll: replaces, and pushes marked { keepScroll } (a sheet opened over the page)
+    const keepPosition = (navigation === 'REPLACE' || (navigation === 'PUSH' && state?.keepScroll)) && prior?.pathname === pathname
     let observer
     let timeout
     let pending = false
@@ -62,7 +63,7 @@ export function useRouteScroll(scope, container) {
       target.removeEventListener('wheel', stop)
       target.removeEventListener('keydown', stop)
     }
-  }, [container, entry, navigation, pathname])
+  }, [container, entry, navigation, pathname]) // eslint-disable-line react-hooks/exhaustive-deps
 
   return navigation === 'POP' && positions.has(entry)
 }
@@ -70,14 +71,15 @@ export function useRouteScroll(scope, container) {
 const views = new Map()
 
 export function useHistoryView(scope, initial, keepOnReplace = false) {
-  const { key } = useLocation()
+  const { key, state } = useLocation()
   const navigation = useNavigationType()
   const entry = `${scope}:${key}`
   const [view, setView] = useState(() => ({ entry, value: views.get(entry) ?? initial }))
   if (view.entry !== entry) {
     setView({
       entry,
-      value: views.get(entry) ?? (keepOnReplace && navigation === 'REPLACE' ? view.value : initial),
+      // the page's own URL updates carry the view over: replaces, and sheets pushed over the page ({ keepScroll })
+      value: views.get(entry) ?? (keepOnReplace && (navigation === 'REPLACE' || (navigation === 'PUSH' && state?.keepScroll)) ? view.value : initial),
     })
   }
   useLayoutEffect(() => {

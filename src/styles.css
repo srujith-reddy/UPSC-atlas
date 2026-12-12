@@ -3761,7 +3761,7 @@ h2 .pl-dot { margin: 0 4px 0 0; vertical-align: middle; width: 12px; height: 12p
 .pl-toast button { flex: none; border: 0; background: none; color: var(--accent); font: 700 14px var(--sans); cursor: pointer; }
 [data-theme="light"] .pl-toast button { color: #6ee7b7; }
 
-body.pl-locked { overflow: hidden; }
+html.pl-locked { overflow: hidden; } /* on html: body is height 100%, so locking it would jump the page to the top */
 .pl-sheet { position: fixed; inset: 0; z-index: 50; background: rgba(0, 0, 0, 0.5); display: flex; justify-content: flex-end; }
 .pl-sheet__body { width: min(560px, 100%); height: 100%; overflow: auto; background: var(--bg-2); border-left: 1px solid var(--line-2); padding: 20px 22px 28px; overscroll-behavior: contain; }
 .pl-sheet__head { display: flex; gap: 12px; align-items: flex-start; justify-content: space-between; margin-bottom: 6px; }
@@ -3932,7 +3932,7 @@ body.pl-locked { overflow: hidden; }
 
 /* modern timeline: the user's own events, and the form to add or edit one */
 .mh-add-btn { height: 34px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 6px; padding: 0 12px; border-radius: 9px; border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line-2)); background: color-mix(in srgb, var(--accent) 10%, var(--surface)); color: var(--text); font: 600 13px var(--sans); cursor: pointer; white-space: nowrap; }
-.mh-add-btn span { font-size: 17px; line-height: 1; color: var(--accent); }
+.mh-add-btn > span:first-child { font-size: 17px; line-height: 1; color: var(--accent); }
 .mh-add-btn b { font: 600 11px var(--sans); color: var(--accent); background: color-mix(in srgb, var(--accent) 16%, transparent); border-radius: 999px; padding: 1px 7px; }
 .mh-add-btn:hover, .mh-add-btn.is-on { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 18%, var(--surface)); }
 .mh-mine { display: inline-block; margin-left: 6px; padding: 1px 6px; border-radius: 999px; font: 700 9.5px var(--label, var(--sans)); letter-spacing: .06em; text-transform: uppercase; color: var(--accent); background: color-mix(in srgb, var(--accent) 14%, transparent); border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent); vertical-align: 1px; }
@@ -3966,6 +3966,46 @@ body.pl-locked { overflow: hidden; }
   .mh-form__f input, .mh-form__f select, .mh-form__f textarea { font-size: 16px; } /* no zoom on focus in iOS */
 }
 @media (max-width: 480px) { .mh-add-btn__long { display: none; } }
+
+/* modern timeline: the quiz */
+.mh-quiz-btn { height: 34px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 6px; padding: 0 12px; border-radius: 9px; border: 1px solid var(--line-2); background: var(--surface); color: var(--text); font: 600 13px var(--sans); cursor: pointer; white-space: nowrap; }
+.mh-quiz-btn span { width: 17px; height: 17px; border-radius: 50%; display: inline-grid; place-items: center; font-size: 11px; color: #03140d; background: var(--accent); }
+.mh-quiz-btn:hover, .mh-quiz-btn.is-on { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 14%, var(--surface)); }
+.mh-quiz__start h2 { margin: 2px 0 6px; }
+.mh-quiz__start > p, .mh-quiz__note { margin: 0 0 14px; font-size: 13.5px; line-height: 1.55; color: var(--text-2); }
+.mh-quiz__note { font-size: 12.5px; color: var(--text-3); }
+.mh-quiz__top { display: flex; align-items: center; gap: 12px; margin: 2px 0 16px; }
+.mh-quiz__top button { all: unset; cursor: pointer; font: 600 12px var(--sans); color: var(--text-3); white-space: nowrap; }
+.mh-quiz__top button:hover { color: var(--accent); }
+.mh-quiz__bar { flex: 1; height: 4px; border-radius: 4px; background: var(--line); overflow: hidden; }
+.mh-quiz__bar i { display: block; height: 100%; background: var(--accent); transition: width .2s; }
+.mh-quiz__prompt { margin: 0 0 14px; font: 16px/1.5 var(--sans); color: var(--text); }
+.mh-quiz__opts { display: grid; gap: 8px; }
+.mh-quiz__opts.is-years { grid-template-columns: 1fr 1fr; }
+.mh-quiz__opts button { text-align: left; padding: 11px 13px; border-radius: 10px; border: 1px solid var(--line-2); background: var(--surface); color: var(--text); font: 500 14px/1.4 var(--sans); cursor: pointer; }
+.mh-quiz__opts.is-years button { text-align: center; font: 700 17px var(--sans); font-variant-numeric: tabular-nums; }
+.mh-quiz__opts button:hover:not(:disabled) { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 8%, var(--surface)); }
+.mh-quiz__opts button:disabled { cursor: default; }
+.mh-quiz__opts button.is-right { border-color: #22c55e; background: color-mix(in srgb, #22c55e 16%, var(--surface)); }
+.mh-quiz__opts button.is-wrong { border-color: #ef4444; background: color-mix(in srgb, #ef4444 14%, var(--surface)); }
+.mh-quiz__opts button.is-off { opacity: .55; }
+.mh-quiz__verdict { margin: 14px 0 8px; font: 600 14px var(--sans); }
+.mh-quiz__verdict.is-right { color: #4ade80; }
+.mh-quiz__verdict.is-wrong { color: #f87171; }
+.mh-quiz__why { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.mh-quiz__why li { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 4px 10px; padding: 10px 12px; border-radius: 10px; background: color-mix(in srgb, var(--c) 7%, var(--surface)); border-left: 3px solid var(--c); font-size: 13px; line-height: 1.5; color: var(--text-2); }
+.mh-quiz__why b { color: var(--text); }
+.mh-quiz__y { font: 700 13px var(--sans); color: var(--text); font-variant-numeric: tabular-nums; }
+.mh-quiz__why button { grid-column: 2; justify-self: start; all: unset; grid-column: 2; cursor: pointer; color: var(--accent); font: 600 12.5px var(--sans); }
+.mh-quiz__why button:hover { text-decoration: underline; text-underline-offset: 3px; }
+.mh-quiz__score { margin: 4px 0 14px; font-size: 15px; color: var(--text-2); }
+.mh-quiz__score b { font: 700 34px var(--display); color: var(--accent); margin-right: 4px; }
+.mh-quiz__review { list-style: none; margin: 0 0 16px; padding: 0; display: grid; gap: 6px; }
+.mh-quiz__review button { all: unset; box-sizing: border-box; width: 100%; cursor: pointer; display: grid; grid-template-columns: 20px minmax(0, 1fr); gap: 6px; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--line); font-size: 13px; line-height: 1.45; color: var(--text-2); }
+.mh-quiz__review button:hover { border-color: var(--line-2); background: var(--surface); }
+.mh-quiz__review .is-right span { color: #4ade80; font-weight: 700; }
+.mh-quiz__review .is-wrong span { color: #f87171; font-weight: 700; }
+@media (max-width: 900px) { .mh-quiz-btn { flex: none; padding: 0 10px; } }
 
 /* ------------------------------------------------------------------ bookmark mark (PYQs, Active Recall, Notes) */
 .bmk {

@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Link, useNavigationType } from 'react-router-dom'
+import { useHistoryView } from '../useRouteScroll.js'
 import Spinner from '../Spinner.jsx'
 import { QuestionCard, noteMistake } from './Pyq.jsx'
 import AnswerPatterns from './AnswerPatterns.jsx'
@@ -32,8 +33,12 @@ const times = (n) => (n === 1 ? 'time' : 'times')
 export default function Tricks() {
   const [data, setData] = useState(null)
   const [error, setError] = useState(false)
-  const [tab, setTab] = useState('use')
-  const [practice, setPractice] = useState(null) // { title, items }
+  // The tab and any open popup (step by step, practice) belong to this history entry, so Back from a question
+  // link brings the page back exactly as it was, popup and step included (the page's scroll is restored by App).
+  const [tab, setTab] = useHistoryView('tricks-tab', 'use', true)
+  // null | { kind: 'walk', id, step } | { kind: 'practice', id, idx, chosen } | { kind: 'mixed', idx, chosen }
+  const [open, setOpen] = useHistoryView('tricks-open', null)
+  const returning = useNavigationType() === 'POP' && (window.history.state?.idx ?? 0) > 0
   useEffect(() => {
     fetch('/data/pyq/tricks.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : Promise.reject())).then(setData).catch(() => setError(true))
   }, [])
@@ -44,9 +49,9 @@ export default function Tricks() {
     const t = data.tricks.find((x) => x.id === id)
     if (t) {
       setTab(VERDICT[t.verdict].group)
-      setTimeout(() => document.getElementById(`trick-${id}`)?.scrollIntoView({ block: 'start' }), 50)
+      if (!returning) setTimeout(() => document.getElementById(`trick-${id}`)?.scrollIntoView({ block: 'start' }), 50)
     }
-  }, [data])
+  }, [data]) // eslint-disable-line react-hooks/exhaustive-deps
   if (error) return <div className="page"><p className="empty">The tricks could not be loaded. Reload to try again.</p></div>
   if (!data) return <div className="page"><Spinner label="Loading the tricks…" /></div>
   const { meta } = data
@@ -56,6 +61,7 @@ export default function Tricks() {
   const guessWrong = Math.round(100 - meta.base_true)
   const ext = data.tricks.find((t) => t.id === 'extremes')
   const rng = data.tricks.find((t) => t.id === 'range-data')
+  const practiceTrick = open?.kind === 'practice' ? data.tricks.find((t) => t.id === open.id) : null
   return (
     <div className="page tk tk--lite">
       <section className="hero hero--sm">
@@ -133,7 +139,11 @@ export default function Tricks() {
       <p className="tkl__tabhint">{TABS.find((x) => x.id === tab).hint}</p>
 
       <div className="tkl__grid" role="tabpanel">
-        {shown.map((t) => <TrickCard key={t.id} t={t} onPractise={() => setPractice({ title: t.title, items: t.practice, trick: t })} />)}
+        {shown.map((t) => (
+          <TrickCard key={t.id} t={t} onPractise={() => setOpen({ kind: 'practice', id: t.id, idx: 0, chosen: {} })}
+            walk={open?.kind === 'walk' && open.id === t.id ? open : null}
+            setWalk={(w) => setOpen(w ? { kind: 'walk', id: t.id, step: 0, ...w } : null)} />
+        ))}
       </div>
 
       {data.combine && <Combine c={data.combine} />}
@@ -146,7 +156,7 @@ export default function Tricks() {
             Wrong answers go to your mistakes notebook in Notes.
           </p>
         </div>
-        <button type="button" className="btn btn--primary" onClick={() => setPractice({ title: 'Mixed practice', items: data.final, mixed: data.tricks })}>
+        <button type="button" className="btn btn--primary" onClick={() => setOpen({ kind: 'mixed', idx: 0, chosen: {} })}>
           Start {data.final.length} questions
         </button>
       </section>
@@ -159,7 +169,10 @@ export default function Tricks() {
         <NewPatterns items={data.new.filter((x) => x.id !== 'how-many' && x.id !== 'letters')} />
       </details>
 
-      {practice && <Practice {...practice} onClose={() => setPractice(null)} />}
+      {open?.kind === 'practice' && practiceTrick && (
+        <Practice title={practiceTrick.title} items={practiceTrick.practice} trick={practiceTrick} view={open} setView={setOpen} onClose={() => setOpen(null)} />
+      )}
+      {open?.kind === 'mixed' && <Practice title="Mixed practice" items={data.final} mixed={data.tricks} view={open} setView={setOpen} onClose={() => setOpen(null)} />}
     </div>
   )
 }
@@ -265,8 +278,7 @@ function Verdict({ v }) {
   return <span className={`tk__v tk__v--${d.tone}`}>{d.label}</span>
 }
 
-function TrickCard({ t, onPractise }) {
-  const [walk, setWalk] = useState(false)
+function TrickCard({ t, onPractise, walk, setWalk }) {
   const pr = t.practice?.length || 0
   const d = VERDICT[t.verdict] || VERDICT.weak
   const thing = t.unit === 'questions' ? 'questions' : 'statements'
@@ -350,12 +362,12 @@ function TrickCard({ t, onPractise }) {
       </details>
 
       <div className="tkl__actions">
-        {t.walk && <button type="button" className="btn btn--primary tkl__walk-btn" onClick={() => setWalk(true)}>▶ Show me step by step</button>}
+        {t.walk && <button type="button" className="btn btn--primary tkl__walk-btn" onClick={() => setWalk({})}>▶ Show me step by step</button>}
         {pr > 0 && d.group !== 'skip' && (
           <button type="button" className="btn tkl__try" onClick={onPractise}>Try it on {pr} PYQ{pr > 1 ? 's' : ''} →</button>
         )}
       </div>
-      {walk && <Walkthrough t={t} group={d.group} onClose={() => setWalk(false)} />}
+      {walk && <Walkthrough t={t} group={d.group} step={walk.step || 0} setStep={(f) => setWalk({ step: typeof f === 'function' ? f(walk.step || 0) : f })} onClose={() => setWalk(null)} />}
     </article>
   )
 }
@@ -401,9 +413,8 @@ const ROMAN = ['1', '2', '3', '4', '5', '6']
 const LET = ['a', 'b', 'c', 'd']
 
 // a tutorial on one real PYQ: read, spot the clue, decide, cut, check
-function Walkthrough({ t, group, onClose }) {
+function Walkthrough({ t, group, step, setStep, onClose }) {
   const w = t.walk
-  const [step, setStep] = useState(0)
   useEffect(() => {
     const onKey = (e) => {
       if (e.key === 'Escape') onClose()
@@ -411,8 +422,8 @@ function Walkthrough({ t, group, onClose }) {
       if (e.key === 'ArrowLeft') setStep((s) => Math.max(s - 1, 0))
     }
     window.addEventListener('keydown', onKey)
-    document.body.style.overflow = 'hidden'
-    return () => { window.removeEventListener('keydown', onKey); document.body.style.overflow = '' }
+    document.documentElement.style.overflow = 'hidden' // on html: locking body (height 100%) would jump the page to the top
+    return () => { window.removeEventListener('keydown', onKey); document.documentElement.style.overflow = '' }
   })
   const how = t.how || []
   const isSt = w.kind === 'statements'
@@ -612,16 +623,18 @@ function loadGs() {
   return gsCache
 }
 
-function Practice({ title, items, trick, mixed, onClose }) {
+function Practice({ title, items, trick, mixed, view, setView, onClose }) {
   const [qs, setQs] = useState(null)
-  const [idx, setIdx] = useState(0)
-  const [chosen, setChosen] = useState({})
+  const idx = view.idx || 0
+  const chosen = view.chosen || {}
+  const setIdx = (f) => setView((v) => ({ ...v, idx: f(v.idx || 0) }))
+  const setChosen = (f) => setView((v) => ({ ...v, chosen: f(v.chosen || {}) }))
   useEffect(() => { loadGs().then(setQs) }, [])
   useEffect(() => {
     const onKey = (e) => { if (e.key === 'Escape') onClose() }
     window.addEventListener('keydown', onKey)
-    document.body.style.overflow = 'hidden'
-    return () => { window.removeEventListener('keydown', onKey); document.body.style.overflow = '' }
+    document.documentElement.style.overflow = 'hidden' // on html: locking body (height 100%) would jump the page to the top
+    return () => { window.removeEventListener('keydown', onKey); document.documentElement.style.overflow = '' }
   }, [onClose])
   const byId = useMemo(() => Object.fromEntries((mixed || []).map((t) => [t.id, t])), [mixed])
   const list = items.filter((it) => qs?.[it.q])
