@@ -3930,6 +3930,43 @@ body.pl-locked { overflow: hidden; }
 .mh-back { display: inline-flex; align-items: center; gap: 6px; margin: 0 0 12px; padding: 6px 12px; border-radius: 8px; border: 1px solid var(--line-2); background: var(--surface); color: var(--text); font: 600 13px var(--sans); cursor: pointer; }
 .mh-back:hover { border-color: var(--accent); color: var(--accent); }
 
+/* modern timeline: the user's own events, and the form to add or edit one */
+.mh-add-btn { height: 34px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 6px; padding: 0 12px; border-radius: 9px; border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line-2)); background: color-mix(in srgb, var(--accent) 10%, var(--surface)); color: var(--text); font: 600 13px var(--sans); cursor: pointer; white-space: nowrap; }
+.mh-add-btn span { font-size: 17px; line-height: 1; color: var(--accent); }
+.mh-add-btn b { font: 600 11px var(--sans); color: var(--accent); background: color-mix(in srgb, var(--accent) 16%, transparent); border-radius: 999px; padding: 1px 7px; }
+.mh-add-btn:hover, .mh-add-btn.is-on { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 18%, var(--surface)); }
+.mh-mine { display: inline-block; margin-left: 6px; padding: 1px 6px; border-radius: 999px; font: 700 9.5px var(--label, var(--sans)); letter-spacing: .06em; text-transform: uppercase; color: var(--accent); background: color-mix(in srgb, var(--accent) 14%, transparent); border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent); vertical-align: 1px; }
+.mh-card.is-mine { border-style: dashed; border-color: color-mix(in srgb, var(--accent) 60%, var(--line)); }
+.mh-card.is-mine.is-sel { border-style: solid; border-color: var(--c); }
+.mh-card__col .mh-mine:first-child { margin-left: 0; }
+.mh-mine-acts { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin: 6px 0 12px; }
+.mh-mine-acts .mh-mine { margin: 0 4px 0 0; }
+.mh-mine-acts__q { font-size: 13px; color: var(--text-2); }
+.mh-mine-acts button { padding: 5px 12px; border-radius: 8px; border: 1px solid var(--line-2); background: var(--surface); color: var(--text); font: 600 12.5px var(--sans); cursor: pointer; }
+.mh-mine-acts button:hover { border-color: var(--accent); color: var(--accent); }
+.mh-mine-acts button.is-danger { border-color: #ef4444; background: color-mix(in srgb, #ef4444 14%, var(--surface)); color: #f87171; }
+.mh-form h2, .mh-form__guest h2 { margin: 2px 0 6px; }
+.mh-form__lead, .mh-form__guest p { margin: 0 0 16px; font-size: 13.5px; line-height: 1.55; color: var(--text-2); }
+.mh-form__f { display: flex; flex-direction: column; gap: 6px; margin-bottom: 14px; position: relative; }
+.mh-form__f > span { font: 600 11px var(--label, var(--sans)); letter-spacing: .08em; text-transform: uppercase; color: var(--text-3); }
+.mh-form__f input, .mh-form__f select, .mh-form__f textarea { width: 100%; box-sizing: border-box; font: 15px/1.45 var(--sans); color: var(--text); background: var(--surface); border: 1px solid var(--line-2); border-radius: 9px; padding: 9px 11px; }
+.mh-form__f--year input { max-width: 160px; }
+.mh-form__f textarea { resize: vertical; min-height: 78px; }
+.mh-form__f :is(input, select, textarea):focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 18%, transparent); }
+.mh-form__f small { align-self: flex-end; font-size: 11px; color: var(--text-3); font-variant-numeric: tabular-nums; }
+.mh-form__err { margin: 0 0 12px; font-size: 13px; color: #f87171; }
+.mh-form__ok { margin: 0 0 12px; font-size: 13px; color: var(--text); padding: 8px 10px; border-radius: 8px; background: color-mix(in srgb, var(--accent) 12%, transparent); }
+.mh-form__ok button { all: unset; cursor: pointer; color: var(--accent); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.mh-form__acts { display: flex; gap: 8px; flex-wrap: wrap; }
+.mh-form__acts .btn { height: 38px; justify-content: center; }
+.mh-form__sync { margin: 14px 0 0; font-size: 12px; color: var(--text-3); }
+@media (max-width: 900px) {
+  .mh-add-btn { flex: none; padding: 0 10px; }
+  .mh-form__acts .btn { flex: 1; }
+  .mh-form__f input, .mh-form__f select, .mh-form__f textarea { font-size: 16px; } /* no zoom on focus in iOS */
+}
+@media (max-width: 480px) { .mh-add-btn__long { display: none; } }
+
 /* ------------------------------------------------------------------ bookmark mark (PYQs, Active Recall, Notes) */
 .bmk {
   display: inline-grid; place-items: center; flex: none; width: 30px; height: 30px; padding: 0;

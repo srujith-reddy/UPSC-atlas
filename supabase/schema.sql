@@ -259,3 +259,28 @@ create policy "own bookmarks: add" on public.bookmarks for insert to authenticat
 create policy "own bookmarks: change" on public.bookmarks for update to authenticated
   using ((select auth.uid()) = user_id) with check ((select auth.uid()) = user_id);
 create policy "own bookmarks: remove" on public.bookmarks for delete to authenticated using ((select auth.uid()) = user_id);
+
+-- Events a user adds to the Modern History timeline (/essentials/modern-history): one row per event, record =
+-- { y: year, col: timeline row id or 'mine' (Personal), t: the event text, u }. A deleted event stays as a small
+-- { "del": true } record so the deletion reaches the user's other devices (src/history/userEvents.js).
+create table if not exists public.timeline_events (
+  user_id uuid not null references auth.users (id) on delete cascade default auth.uid(),
+  event_id text not null check (event_id ~ '^u[a-z0-9]{6,40}$'),
+  record jsonb not null check (jsonb_typeof(record) = 'object' and pg_column_size(record) <= 4096),
+  updated_at timestamptz not null default now(),
+  primary key (user_id, event_id)
+);
+
+alter table public.timeline_events enable row level security;
+grant select, insert, update, delete on public.timeline_events to authenticated;
+revoke all on public.timeline_events from anon;
+
+drop policy if exists "own timeline events: read" on public.timeline_events;
+drop policy if exists "own timeline events: add" on public.timeline_events;
+drop policy if exists "own timeline events: change" on public.timeline_events;
+drop policy if exists "own timeline events: remove" on public.timeline_events;
+create policy "own timeline events: read" on public.timeline_events for select to authenticated using ((select auth.uid()) = user_id);
+create policy "own timeline events: add" on public.timeline_events for insert to authenticated with check ((select auth.uid()) = user_id);
+create policy "own timeline events: change" on public.timeline_events for update to authenticated
+  using ((select auth.uid()) = user_id) with check ((select auth.uid()) = user_id);
+create policy "own timeline events: remove" on public.timeline_events for delete to authenticated using ((select auth.uid()) = user_id);

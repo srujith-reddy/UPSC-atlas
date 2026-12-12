@@ -1,29 +1,42 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
-import { COLUMNS, ERAS, EVENTS } from '../data/modern-history.js'
+import { Link as RouterLink } from 'react-router-dom'
+import { COLUMNS as BASE_COLUMNS, ERAS, EVENTS as BASE_EVENTS } from '../data/modern-history.js'
+import { useAccount } from '../AccountContext.jsx'
+import { PERSONAL, TEXT_MAX, YEAR_MAX, YEAR_MIN, cleanEvent, deleteUserEvent, saveUserEvent, useUserEvents, useUserEventsStatus, useUserEventsSync } from './userEvents.js'
 
 // Modern Indian history (1415–1950, plus the last European exits) as a horizontal timeline: years run left to right,
 // and each kind of event (Europeans, Treaties, Wars...) has its own row, ordered by when that kind first appears.
 // Clicking an event opens its description beside the timeline; clicking a year opens a summary of that year.
 // The List view shows the same events year by year (the default on phones, where the panel becomes a bottom sheet).
 
-const COL = new Map(COLUMNS.map((c) => [c.id, c]))
-const BYID = new Map(EVENTS.map((e) => [e.id, e]))
-const CHILDREN = new Map()
-for (const e of EVENTS) for (const [f, why] of e.from || []) {
-  if (!CHILDREN.has(f)) CHILDREN.set(f, [])
-  CHILDREN.get(f).push([e.id, why])
+// A signed-in user's own events (userEvents.js) join the built-in ones: rebuild() recomputes these indexes whenever
+// they change, before the page renders. A "Personal" row appears once the user has an event in it.
+const PERSONAL_COL = { id: PERSONAL, label: 'Personal: my own events', short: 'Personal', color: '#d6a35c' }
+const KNOWN_COLS = new Set([...BASE_COLUMNS.map((c) => c.id), PERSONAL])
+let COLUMNS, EVENTS, COL, BYID, CHILDREN, SORTED, YEARS, BY_YEAR, FIRST, COUNT, LAST, GGS
+function rebuild(mine) {
+  EVENTS = [...BASE_EVENTS, ...mine.map((e) => (KNOWN_COLS.has(e.col) ? e : { ...e, col: PERSONAL }))]
+  COLUMNS = EVENTS.some((e) => e.col === PERSONAL) ? [...BASE_COLUMNS, PERSONAL_COL] : BASE_COLUMNS
+  COL = new Map(COLUMNS.map((c) => [c.id, c]))
+  BYID = new Map(EVENTS.map((e) => [e.id, e]))
+  CHILDREN = new Map()
+  for (const e of EVENTS) for (const [f, why] of e.from || []) {
+    if (!CHILDREN.has(f)) CHILDREN.set(f, [])
+    CHILDREN.get(f).push([e.id, why])
+  }
+  const colOrder = new Map(COLUMNS.map((c, i) => [c.id, i]))
+  SORTED = EVENTS.map((e, i) => [e, i]).sort((a, b) => a[0].y - b[0].y || colOrder.get(a[0].col) - colOrder.get(b[0].col) || a[1] - b[1]).map(([e]) => e)
+  YEARS = [...new Set(SORTED.map((e) => e.y))]
+  BY_YEAR = new Map(YEARS.map((y) => [y, SORTED.filter((e) => e.y === y)]))
+  FIRST = new Map(); COUNT = new Map()
+  for (const e of SORTED) { if (!FIRST.has(e.col)) FIRST.set(e.col, e.y); COUNT.set(e.col, (COUNT.get(e.col) || 0) + 1) }
+  LAST = YEARS[YEARS.length - 1]
+  GGS = SORTED.filter((e) => e.col === 'gg')
 }
-const colOrder = new Map(COLUMNS.map((c, i) => [c.id, i]))
-const SORTED = EVENTS.map((e, i) => [e, i]).sort((a, b) => a[0].y - b[0].y || colOrder.get(a[0].col) - colOrder.get(b[0].col) || a[1] - b[1]).map(([e]) => e)
-const YEARS = [...new Set(SORTED.map((e) => e.y))]
-const BY_YEAR = new Map(YEARS.map((y) => [y, SORTED.filter((e) => e.y === y)]))
-const FIRST = new Map(); const COUNT = new Map()
-for (const e of SORTED) { if (!FIRST.has(e.col)) FIRST.set(e.col, e.y); COUNT.set(e.col, (COUNT.get(e.col) || 0) + 1) }
+rebuild([])
 const ERA_OF = (y) => { let k = 0; ERAS.forEach((er, i) => { if (y >= er.from) k = i }); return k }
-const LAST = YEARS[YEARS.length - 1]
 const eraRange = (i) => { const to = ERAS[i + 1] ? ERAS[i + 1].from - 1 : LAST; return to === ERAS[i].from ? `${to}` : `${ERAS[i].from}–${to}` }
-const GGS = SORTED.filter((e) => e.col === 'gg')
 const ggAt = (y) => GGS.filter((g) => g.y < y && (g.y2 ?? g.y) >= y).pop() // the Governor-General still in office in year y
 const span = (e) => (e.y2 && e.y2 !== e.y ? `${e.y}–${e.y2}` : `${e.y}`)
 const inCol = (id) => SORTED.filter((e) => e.col === BYID.get(id).col)
@@ -34,7 +47,7 @@ const SLOT_W = 184 // width of one year on the horizontal timeline
 
 function useStoredSet(key) {
   const [set, setSet] = useState(() => {
-    try { const v = JSON.parse(localStorage.getItem(key) || '[]'); return new Set(v.filter((id) => COL.has(id))) } catch { return new Set() }
+    try { const v = JSON.parse(localStorage.getItem(key) || '[]'); return new Set(v.filter((id) => KNOWN_COLS.has(id))) } catch { return new Set() }
   })
   const save = (next) => { setSet(next); try { localStorage.setItem(key, JSON.stringify([...next])) } catch { /* private mode */ } }
   return [set, save]
@@ -43,6 +56,14 @@ function useStoredSet(key) {
 const isPhone = () => typeof window !== 'undefined' && window.matchMedia('(max-width: 900px)').matches
 
 export default function ModernTimeline() {
+  const { user } = useAccount()
+  const userId = user?.id ?? null
+  useUserEventsSync(userId)
+  const mine = useUserEvents(userId)
+  // the indexes are rebuilt during render (before any child reads them); `ver` tells memoised views they changed
+  const ver = useMemo(() => { rebuild(mine); return mine }, [mine])
+  // the add / edit form: null, { id: null } for a new event, or { id } to edit one of the user's events
+  const [form, setForm] = useState(null)
   const [params, setParams] = useSearchParams()
   // List is the default view; the Timeline tab sets view=track
   const view = params.get('view') === 'track' ? 'track' : 'list'
@@ -59,7 +80,7 @@ export default function ModernTimeline() {
   const [back, setBack] = useState(null)
   const restore = useRef(null)
   const scrollBox = () => document.querySelector('.mh-main > .mh-scroll')
-  const select = (id) => { setBack(null); set({ e: id, y: null }) }
+  const select = (id) => { setBack(null); setForm(null); set({ e: id, y: null }) }
   const selectFromYear = (id) => {
     const box = scrollBox()
     setBack({ y: selYear, panel: document.querySelector('.mh-detail--year .mh-detail__body')?.scrollTop || 0, left: box?.scrollLeft || 0, top: box?.scrollTop || 0 })
@@ -71,8 +92,9 @@ export default function ModernTimeline() {
     setBack(null)
     set({ y: back.y, e: null })
   }
-  const selectYear = (y) => { setBack(null); set({ y: selYear === y ? null : y, e: null }) }
-  const close = () => { setBack(null); set({ e: null, y: null }) }
+  const selectYear = (y) => { setBack(null); setForm(null); set({ y: selYear === y ? null : y, e: null }) }
+  const close = () => { setBack(null); setForm(null); set({ e: null, y: null }) }
+  const openForm = (f) => { setBack(null); setMinimised(false); setForm(f); set({ e: null, y: null }) }
   const [hidden, setHidden] = useStoredSet('mh-hidden-cols')
   const [query, setQuery] = useState('')
   const [minimised, setMinimised] = useState(false)
@@ -81,16 +103,17 @@ export default function ModernTimeline() {
   const matches = useMemo(() => {
     if (!q) return null
     return new Set(EVENTS.filter((e) => [e.t, e.w, e.p, e.d, String(e.y), ...(e.k || [])].join(' ').toLowerCase().includes(q)).map((e) => e.id))
-  }, [q])
+  }, [q, ver])
   const related = useMemo(() => {
     if (!sel) return new Set()
     return new Set([...(BYID.get(sel).from || []).map(([f]) => f), ...(CHILDREN.get(sel) || []).map(([c]) => c)])
-  }, [sel])
+  }, [sel, ver])
 
   // Keyboard: Esc closes; up/down step through the same column (an event) or to the next year (a year).
   useEffect(() => {
     const onKey = (ev) => {
       if (ev.target.closest?.('input, textarea, select')) return
+      if (ev.key === 'Escape' && form && !sel && !selYear) { setForm(null); return }
       if (ev.key === 'Escape' && (sel || selYear)) { if (sel && back) goBack(); else close() }
       const keys = view === 'track' ? { ArrowRight: 1, ArrowLeft: -1, ArrowDown: 1, ArrowUp: -1 } : { ArrowDown: 1, ArrowUp: -1 }
       const step = keys[ev.key]
@@ -108,8 +131,8 @@ export default function ModernTimeline() {
   })
 
   const toggle = (id) => { const n = new Set(hidden); n.has(id) ? n.delete(id) : n.add(id); setHidden(n) }
-  const shown = COLUMNS.length - hidden.size
-  const open = sel || selYear
+  const shown = COLUMNS.filter((c) => !hidden.has(c.id)).length
+  const open = sel || selYear || form
 
   return (
     <div className="mh">
@@ -133,15 +156,20 @@ export default function ModernTimeline() {
         </label>
         <EraJump view={view} />
         <ColumnMenu hidden={hidden} toggle={toggle} setHidden={setHidden} shown={shown} />
+        <button className={`mh-add-btn${form && !form.id ? ' is-on' : ''}`} onClick={() => (form && !form.id ? setForm(null) : openForm({ id: null }))}
+          aria-expanded={Boolean(form && !form.id)} title="Add an event that is missing from the timeline">
+          <span aria-hidden>+</span> Add<span className="mh-add-btn__long"> an event</span>{mine.length > 0 && <b>{mine.length}</b>}
+        </button>
         <span className="mh-tip">{view === 'track' ? 'Drag or scroll sideways through the years · ' : ''}Click a year to see everything in it · click an event for its full story</span>
       </div>
 
       <div className={`mh-main ${open ? 'has-detail' : ''} ${open && minimised ? 'is-min' : ''}`}>
         {view === 'track'
-          ? <Track hidden={hidden} toggle={toggle} matches={matches} sel={sel} activeYear={activeYear} selYear={selYear} related={related} select={select} selectYear={selectYear} restore={restore} />
-          : <List hidden={hidden} toggle={toggle} setHidden={setHidden} matches={matches} sel={sel} activeYear={activeYear} selYear={selYear} related={related} select={select} selectYear={selectYear} restore={restore} />}
-        {sel && <Detail id={sel} select={(id) => set({ e: id, y: null })} selectYear={selectYear} close={close} minimised={minimised} setMinimised={setMinimised} back={back} goBack={goBack} />}
+          ? <Track ver={ver} hidden={hidden} toggle={toggle} matches={matches} sel={sel} activeYear={activeYear} selYear={selYear} related={related} select={select} selectYear={selectYear} restore={restore} />
+          : <List ver={ver} hidden={hidden} toggle={toggle} setHidden={setHidden} matches={matches} sel={sel} activeYear={activeYear} selYear={selYear} related={related} select={select} selectYear={selectYear} restore={restore} />}
+        {sel && <Detail id={sel} select={(id) => set({ e: id, y: null })} selectYear={selectYear} close={close} minimised={minimised} setMinimised={setMinimised} back={back} goBack={goBack} onEdit={(id) => openForm({ id })} userId={userId} />}
         {selYear && <YearPanel y={selYear} hidden={hidden} select={selectFromYear} setYear={(y) => set({ y })} close={close} minimised={minimised} setMinimised={setMinimised} restore={restore} />}
+        {form && !sel && !selYear && <EventForm key={form.id || 'new'} id={form.id} user={user} close={() => setForm(null)} minimised={minimised} setMinimised={setMinimised} select={select} />}
       </div>
     </div>
   )
@@ -195,10 +223,10 @@ function ColumnMenu({ hidden, toggle, setHidden, shown }) {
 
 function Card({ e, sel, related, matches, select, showCol }) {
   const c = COL.get(e.col)
-  const cls = ['mh-card', sel === e.id && 'is-sel', related.has(e.id) && 'is-rel', matches && !matches.has(e.id) && 'is-dim'].filter(Boolean).join(' ')
+  const cls = ['mh-card', e.mine && 'is-mine', sel === e.id && 'is-sel', related.has(e.id) && 'is-rel', matches && !matches.has(e.id) && 'is-dim'].filter(Boolean).join(' ')
   return (
     <button id={`mh-ev-${e.id}`} className={cls} style={{ '--c': c.color }} onClick={(ev) => { ev.stopPropagation(); select(e.id) }} title={e.t}>
-      {showCol && <small className="mh-card__col">{c.short}</small>}
+      {(showCol || e.mine) && <small className="mh-card__col">{showCol && c.short}{e.mine && <span className="mh-mine">Yours</span>}</small>}
       <em>{e.t}</em>
       {(e.y2 || e.d) && <span className="mh-card__when">{e.col === 'gg' ? span(e) : e.d || span(e)}</span>}
     </button>
@@ -259,7 +287,7 @@ const laneWidth = (box) => box?.querySelector('.mh-lane')?.offsetWidth || 0
 
 // Horizontal timeline: one slot per year that has events (empty years are skipped and shown as "+N yrs"),
 // periods on top, one row per topic. The year header and the topic labels stay pinned while scrolling.
-function Track({ hidden, toggle, matches, sel, activeYear, selYear, related, select, selectYear, restore }) {
+function Track({ ver, hidden, toggle, matches, sel, activeYear, selYear, related, select, selectYear, restore }) {
   const scroller = useRef(null)
   const slots = useMemo(() => {
     const out = []
@@ -271,7 +299,7 @@ function Track({ hidden, toggle, matches, sel, activeYear, selYear, related, sel
       prev = y; era = k
     }
     return out
-  }, [matches])
+  }, [matches, ver])
   const eras = useMemo(() => {
     const out = []
     slots.forEach((s, j) => { if (s.eraStart) out.push({ i: s.era, a: j, b: j }); else out[out.length - 1].b = j })
@@ -339,7 +367,7 @@ function Track({ hidden, toggle, matches, sel, activeYear, selYear, related, sel
       })
     }
     jumped.current = true
-  }, [sel, activeYear, hidden, matches])
+  }, [sel, activeYear, hidden, matches, ver])
 
   // Drag the background with the mouse to pan; Shift + wheel or a trackpad also scroll sideways.
   const drag = useRef(null)
@@ -427,7 +455,7 @@ function Track({ hidden, toggle, matches, sel, activeYear, selYear, related, sel
   )
 }
 
-function List({ hidden, toggle, setHidden, matches, sel, activeYear, selYear, related, select, selectYear, restore }) {
+function List({ ver, hidden, toggle, setHidden, matches, sel, activeYear, selYear, related, select, selectYear, restore }) {
   const scroller = useRef(null)
   const groups = useMemo(() => {
     const out = []
@@ -440,7 +468,7 @@ function List({ hidden, toggle, setHidden, matches, sel, activeYear, selYear, re
       out.push({ y, evs })
     }
     return out
-  }, [hidden, matches])
+  }, [hidden, matches, ver])
   useScrollToActive(scroller, sel, activeYear, [], restore)
   return (
     <div className="mh-scroll mh-scroll--list" ref={scroller}>
@@ -488,7 +516,7 @@ function Minimised({ color, label, setMinimised }) {
   )
 }
 
-function Detail({ id, select, selectYear, close, minimised, setMinimised, back, goBack }) {
+function Detail({ id, select, selectYear, close, minimised, setMinimised, back, goBack, onEdit, userId }) {
   const e = BYID.get(id)
   const c = COL.get(e.col)
   const list = inCol(id)
@@ -521,8 +549,9 @@ function Detail({ id, select, selectYear, close, minimised, setMinimised, back, 
           {e.y2 && e.y2 !== e.y && <span>until {e.y2}</span>}
         </p>
         <h2>{e.t}</h2>
+        {e.mine && <MineActions id={id} userId={userId} onEdit={onEdit} close={close} />}
         {e.role && <p className="mh-detail__role">{e.role}</p>}
-        <p className="mh-detail__what">{e.w}</p>
+        {e.w && <p className="mh-detail__what">{e.w}</p>}
         {e.p && <p className="mh-detail__people"><b>People</b>{e.p}</p>}
         {e.k?.length > 0 && (<>
           <h3>Points for the exam</h3>
@@ -576,9 +605,9 @@ function YearPanel({ y, hidden, select, setYear, close, minimised, setMinimised,
             <h3><i />{c.label}{hidden.has(c.id) && <small>hidden on the timeline</small>}</h3>
             {list.map((e) => (
               <button key={e.id} className="mh-yp__ev" onClick={() => select(e.id)}>
-                <strong>{e.t}</strong>
+                <strong>{e.t}{e.mine && <span className="mh-mine">Yours</span>}</strong>
                 {e.d && <span className="mh-yp__d">{e.d}</span>}
-                <span className="mh-yp__w">{firstSentence(e.w)}</span>
+                {e.w && <span className="mh-yp__w">{firstSentence(e.w)}</span>}
               </button>
             ))}
           </section>
@@ -588,6 +617,103 @@ function YearPanel({ y, hidden, select, setYear, close, minimised, setMinimised,
         <button disabled={!prev} onClick={() => prev && setYear(prev)}>↑ {prev ?? 'Previous'}</button>
         <span>Year<b>{i + 1} of {YEARS.length}</b></span>
         <button disabled={!next} onClick={() => next && setYear(next)}>{next ?? 'Next'} ↓</button>
+      </div>
+    </aside>
+  )
+}
+
+function MineActions({ id, userId, onEdit, close }) {
+  const [confirm, setConfirm] = useState(false)
+  useEffect(() => setConfirm(false), [id])
+  return (
+    <div className="mh-mine-acts">
+      <span className="mh-mine">Your event</span>
+      {confirm ? (<>
+        <span className="mh-mine-acts__q">Delete this event?</span>
+        <button className="is-danger" onClick={() => { deleteUserEvent(userId, id); close() }}>Delete</button>
+        <button onClick={() => setConfirm(false)}>Keep</button>
+      </>) : (<>
+        <button onClick={() => onEdit(id)}>Edit</button>
+        <button onClick={() => setConfirm(true)}>Delete</button>
+      </>)}
+    </div>
+  )
+}
+
+const SYNC_NOTE = {
+  local: '', syncing: 'Saving to your account…', synced: 'Saved to your account: it shows on every device you sign in on.',
+  offline: 'Saved in this browser. It goes to your account when you are back online.',
+  unavailable: 'Saved in this browser. Saving to your account is not switched on yet on this site.',
+}
+
+// Add an event (or edit one of the user's): year, what happened, and which row it belongs in.
+function EventForm({ id, user, close, minimised, setMinimised, select }) {
+  const editing = id ? BYID.get(id) : null
+  const [y, setY] = useState(editing ? String(editing.y) : '')
+  const [t, setT] = useState(editing?.t || '')
+  const [col, setCol] = useState(editing?.col || '')
+  const [error, setError] = useState('')
+  const [saved, setSaved] = useState(null) // id of the event just added
+  const status = useUserEventsStatus()
+  const yearRef = useRef(null)
+  useEffect(() => { if (user && !isPhone()) yearRef.current?.focus() }, [user])
+  const title = editing ? 'Edit your event' : 'Add an event'
+
+  if (minimised) return <Minimised color="var(--accent)" label={title} setMinimised={setMinimised} />
+  const submit = (ev) => {
+    ev.preventDefault()
+    try {
+      cleanEvent({ y, col, t })
+      const key = saveUserEvent(user.id, id, { y, col, t })
+      if (editing) { select(key); return }
+      setSaved(key); setError(''); setT('')
+    } catch (err) { setError(err.message) }
+  }
+  return (
+    <aside className="mh-detail mh-detail--form" style={{ '--c': 'var(--accent)' }} aria-label={title}>
+      <PanelTop color="var(--accent)" tag={title} setMinimised={setMinimised} close={close} />
+      <div className="mh-detail__body">
+        {!user ? (
+          <div className="mh-form__guest">
+            <h2>Add your own events</h2>
+            <p>Is something missing? Sign in to add your own events to the timeline. They are saved to your account, so they show on every device.</p>
+            <div className="mh-form__acts">
+              <RouterLink className="btn btn--primary" to="/account?signup=1">Create a free account</RouterLink>
+              <RouterLink className="btn" to="/account">Sign in</RouterLink>
+            </div>
+          </div>
+        ) : (
+          <form className="mh-form" onSubmit={submit} noValidate>
+            <h2>{editing ? 'Edit your event' : 'Add a missing event'}</h2>
+            <p className="mh-form__lead">{editing ? 'Change the year, the text or the row it sits in.' : 'It joins the timeline in its year and row, marked as yours. Only you can see it.'}</p>
+            <label className="mh-form__f mh-form__f--year">
+              <span>Year</span>
+              <input ref={yearRef} type="number" inputMode="numeric" min={YEAR_MIN} max={YEAR_MAX} step="1" placeholder="e.g. 1905" value={y} onChange={(e) => { setY(e.target.value); setError('') }} required />
+            </label>
+            <label className="mh-form__f">
+              <span>Category</span>
+              <select value={col} onChange={(e) => { setCol(e.target.value); setError('') }} required>
+                <option value="" disabled>Pick a row…</option>
+                {BASE_COLUMNS.map((c) => <option key={c.id} value={c.id}>{c.label}</option>)}
+                <option value={PERSONAL}>Personal (none of these fits)</option>
+              </select>
+            </label>
+            <label className="mh-form__f">
+              <span>Event</span>
+              <textarea rows={3} maxLength={TEXT_MAX} placeholder="e.g. Partition of Bengal announced by Curzon" value={t} onChange={(e) => { setT(e.target.value); setError('') }} required />
+              <small>{t.length}/{TEXT_MAX}</small>
+            </label>
+            {error && <p className="mh-form__err" role="alert">{error}</p>}
+            {saved && !error && BYID.has(saved) && (
+              <p className="mh-form__ok" role="status">Added to {BYID.get(saved).y}. <button type="button" onClick={() => select(saved)}>See it on the timeline</button></p>
+            )}
+            <div className="mh-form__acts">
+              <button type="submit" className="btn btn--primary">{editing ? 'Save changes' : 'Add to the timeline'}</button>
+              <button type="button" className="btn" onClick={editing ? () => select(id) : close}>Cancel</button>
+            </div>
+            {saved && SYNC_NOTE[status] && <p className="mh-form__sync">{SYNC_NOTE[status]}</p>}
+          </form>
+        )}
       </div>
     </aside>
   )
