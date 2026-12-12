@@ -771,7 +771,7 @@ function QuestionStem({ text }) {
 }
 
 
-function QuestionTable({ table }) {
+export function QuestionTable({ table }) {
   return (
     <div className="qcard__table">
       <table>

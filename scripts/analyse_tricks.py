@@ -331,9 +331,13 @@ def single(q):
     return q['id'] not in QS and len(q['options']) == 4
 
 
+QPICK = {}  # trick id -> [(question id, picked option)] for question-level tricks
+
+
 def q_trick(tid, title, claim, picked, note='', unit='questions', subjects=None):
     """picked: list of (question, chosen option index or None). Held if chosen == answer; chance 25%."""
     tried = [(q, k) for q, k in picked if k is not None]
+    QPICK[tid] = [(q['id'], k) for q, k in tried]
     held = [(q, k) for q, k in tried if ANS[q['answer']] == k]
     rate = len(held) / len(tried) if tried else 0
     by_subject = collections.defaultdict(lambda: [0, 0])
@@ -795,6 +799,49 @@ ln_t['extra_line'] = (f"In 2026 alone it worked {len(w26)} times (" + ', '.join(
 ln_t['found'] = True
 tricks.append(ln_t)
 
+# ------------------------------------------------ an option that was the answer to an earlier PYQ (1993 on) comes back
+ARCH = [q for q in json.load(open('public/data/pyq/cse-1995-2010.json', encoding='utf-8'))['questions']
+        if q.get('answer') in ANS and len(q.get('options') or []) == 4 and 1993 <= q['year'] <= 2010]
+
+
+def _norm(o):
+    return re.sub(r'[^a-z0-9 ]', '', o.lower()).strip()
+
+
+def plain_opts(q):
+    o = [x.strip().lower().rstrip('.') for x in q['options']]
+    return not any(re.fullmatch(r'(only )?[\d, and]+( only)?|both.*|neither.*|none.*|all .*|[a-d0-9 ,:–—-]+', x) for x in o)
+
+
+right_before, wrong_before = {}, {}
+PAST = {}   # question id -> (option, the earlier question it was the answer to)
+past_wrong = []
+for q in sorted(ARCH + qs, key=lambda q: (q['year'], q.get('num') or 0)):
+    if not plain_opts(q) or (q['id'] in byid and q['id'] in QS):
+        continue
+    opts = [_norm(o) for o in q['options']]
+    a = ANS[q['answer']]
+    if q['id'] in byid:
+        pr = [k for k, o in enumerate(opts) if len(o) >= 4 and o in right_before]
+        if len(pr) == 1:
+            PAST[q['id']] = (pr[0], right_before[opts[pr[0]]])
+        past_wrong += [(q['id'], k) for k, o in enumerate(opts) if len(o) >= 4 and o in wrong_before and o not in right_before]
+    for k, o in enumerate(opts):
+        (right_before if k == a else wrong_before)[o] = {'q': q['id'], 'year': q['year']}
+past = q_trick('past-answer', 'An option that was the answer to an earlier PYQ',
+    'If one option is, word for word, the answer to an earlier PYQ (WTO, Western Ghats, Planning Commission…), it is the answer more often than a random pick.',
+    [(byid[x], PAST[x][0]) for x in PAST],
+    note='Tested on single-answer questions from 2011 where exactly one option was the correct answer to a PYQ from 1993 on, word for word '
+         '(the 1993–2010 keys come from published archives). Number and code options are left out. Picking any option at random is right 25% of the time.')
+pw = [(x, k) for x, k in past_wrong]
+pw_hit = sum(ANS[byid[x]['answer']] == k for x, k in pw)
+past['extra_line'] = (f'The other side: an option that earlier PYQs used only as a wrong choice was the answer {pw_hit} of {len(pw)} times '
+                      f'({pct(pw_hit, len(pw))}%). Old distractors come back as distractors.')
+past['found'] = True
+for it in past['practice']:
+    it['before'] = PAST[it['q']][1]
+tricks.append(past)
+
 # ------------------------------------------------ combining tricks
 TID = {t['id']: t for t in tricks}
 truth = {(x['q'], x['i']): x['true'] for x in S}
@@ -878,6 +925,72 @@ for a in TRUE_T:
                        'example': ex and {'q': ex[0], 'year': byid[ex[0]]['year'], 'text': textof[ex]['text'], 'true': truth[ex]}})
 fights.sort(key=lambda r: -r['n'])
 combine['fights'] = fights
+
+# how often several working tricks land on the same statement / question, whether they agree, and how that went
+flags_at = collections.defaultdict(list)   # (question, statement) -> [(trick id, predicted truth)]
+for tid in WORK:
+    for k, v in PRED[tid].items():
+        flags_at[k].append((tid, v))
+stq = [q for q, r in QS.items() if r['kind'] in ('statements', 'pairs') and r.get('items')]
+q_tricks = collections.defaultdict(set)
+for (q, i), lst in flags_at.items():
+    for tid, _ in lst:
+        q_tricks[q].add(tid)
+one = [k for k, l in flags_at.items() if len(l) == 1]
+agree = [k for k, l in flags_at.items() if len(l) >= 2 and len({v for _, v in l}) == 1]
+clash = [k for k, l in flags_at.items() if len({v for _, v in l}) == 2]
+
+
+def held(k):
+    return flags_at[k][0][1] == truth[k]
+
+
+def per_period(keys, ok):
+    out = []
+    for a, b in PERIODS:
+        got = [ok(k) for k in keys if a <= byid[k[0]]['year'] <= b]
+        out.append({'from': a, 'to': b, 'n': len(got), 'held': sum(got), 'rate': pct(sum(got), len(got)) if got else None})
+    return out
+
+
+def flag_ex(k, lst=None):
+    lst = lst or flags_at[k]
+    return {'q': k[0], 'year': byid[k[0]]['year'], 'text': textof[k]['text'], 'true': truth[k],
+            'by': [{'trick': TID[t]['title'], 'says': v} for t, v in lst]}
+
+
+newest = lambda keys: sorted(keys, key=lambda k: (-byid[k[0]]['year'], byid[k[0]]['num'], k[1]))
+ag_right = [k for k in newest(agree) if held(k)]
+ag_wrong = [k for k in newest(agree) if not held(k)]
+# a clash: prefer one where the "true" side won, to show lean-true as the tie-break
+cl = newest(clash)
+cl_ex = next((k for k in cl if truth[k]), cl[0] if cl else None)
+cov = []
+for a, b in PERIODS:
+    qq = [q for q in stq if a <= byid[q]['year'] <= b]
+    cov.append({'from': a, 'to': b, 'questions': len(qq), 'one': sum(len(q_tricks[q]) >= 1 for q in qq), 'two': sum(len(q_tricks[q]) >= 2 for q in qq)})
+combine['overlap'] = {
+    'statement_questions': len(stq),
+    'q_one': sum(len(q_tricks[q]) >= 1 for q in stq), 'q_two': sum(len(q_tricks[q]) >= 2 for q in stq), 'q_three': sum(len(q_tricks[q]) >= 3 for q in stq),
+    'one': {'n': len(one), 'held': sum(held(k) for k in one), 'rate': pct(sum(held(k) for k in one), len(one)), 'by_year': per_period(one, held)},
+    'agree': {'n': len(agree), 'held': sum(held(k) for k in agree), 'rate': pct(sum(held(k) for k in agree), len(agree)), 'by_year': per_period(agree, held)},
+    'clash': {'n': len(clash), 'true': sum(truth[k] for k in clash), 'rate_true': pct(sum(truth[k] for k in clash), len(clash))},
+    'coverage': cov,
+    'ex_agree_right': [flag_ex(k) for k in ag_right[:2]],
+    'ex_agree_wrong': [flag_ex(k) for k in ag_wrong[:2]],
+    'ex_clash': [flag_ex(cl_ex)] if cl_ex else [],
+}
+# scoring the options, by period
+sc_rows = []
+for q, d in merged(WORDING).items():
+    r = QS[q]
+    if r['kind'] not in ('statements', 'pairs') or not d:
+        continue
+    sets = [option_set(o, r['n']) for o in byid[q]['options']]
+    sc = [sum(1 if (((i + 1) in st) != r['neg']) == v else -1 for i, v in d.items()) for st in sets]
+    if sc.count(max(sc)) == 1:
+        sc_rows.append((byid[q]['year'], sc.index(max(sc)) == ANS[byid[q]['answer']]))
+combine['score_by_year'] = by_period(sc_rows)
 
 # a slipped example another working trick would have caught
 for t in tricks:
@@ -1117,6 +1230,10 @@ PLAIN = {
    ['Use it on questions like “‘Aerial metagenomics’ best refers to…” where all four options are full sentences.',
     'First cut the options you know are wrong.',
     'If you are stuck and (a) is still in, pick (a).']),
+ 'past-answer': ('An option that was an earlier PYQ’s answer → leans right',
+   ['Read the options. Does one of them ring a bell as the answer to an older PYQ (WTO, Western Ghats, Andaman and Nicobar…)?',
+    'If you are stuck between two options and one of them was an earlier answer, lean towards it.',
+    'An option you remember only as a wrong choice in an older PYQ leans wrong.']),
 }
 RENAME = {}
 for t in tricks:
@@ -1150,12 +1267,211 @@ nm = lambda x: RENAME.get(x, x)
 for f in combine['fights']:
     f['true_trick'], f['false_trick'] = nm(f['true_trick']), nm(f['false_trick'])
 combine['tricks'] = [nm(x) for x in combine['tricks']]
+for key in ('ex_agree_right', 'ex_agree_wrong', 'ex_clash'):
+    for e in combine['overlap'][key]:
+        for b in e['by']:
+            b['trick'] = nm(b['trick'])
 for fl in combine.get('example', {}).get('flags', []):
     fl['by'] = [nm(x) for x in fl['by']]
 for t in tricks:
     for e in t.get('examples_failed', []):
         if 'caught_by' in e:
             e['caught_by'] = [nm(x) for x in e['caught_by']]
+
+# ------------------------------------------------ "Try it on PYQs" for every card: what the trick says, what it cuts, how it ended
+def flag_item(qid, pred, tid=None, words=None):
+    """pred: {statement index: predicted truth}. The options the trick rules out, and whether that led to the answer,
+    narrowed it, or threw the answer out."""
+    r, q = QS[qid], byid[qid]
+    item = {'q': qid, 'flags': sorted(pred), 'says': {str(i): v for i, v in pred.items()}}
+    if r.get('neg'):
+        item['neg'] = True
+    pat = words or REGEX.get(tid) or MARK.get(tid)
+    if pat:
+        marks = {str(i): sorted({m.group(0) for m in pat.finditer(r['items'][i][0])}) for i in pred if i < len(r.get('items', []))}
+        marks = {k: v for k, v in marks.items() if v}
+        if marks:
+            item['marks'] = marks
+    if r['kind'] in ('statements', 'pairs'):
+        sets = [option_set(o, r['n']) for o in q['options']]
+        cuts = []
+        for k, st in enumerate(sets):
+            truth = {i: ((i + 1) in st) != r['neg'] for i in range(r['n'])}
+            if any(truth[i] != v for i, v in pred.items()):
+                cuts.append(k)
+        item['cuts'] = cuts
+        e = eliminate(qid, pred)
+        item['outcome'] = e or 'none'
+    return item
+
+
+def pick_item(qid, k, **extra):
+    return {'q': qid, 'opt': k, 'outcome': 'hit' if ANS[byid[qid]['answer']] == k else 'miss', **extra}
+
+
+def mix(good, bad, n=10, bad_first=False):
+    """interleave helped and slipped questions, newest first: two helped to one slipped (or the other way round)"""
+    key = lambda it: (-byid[it['q']]['year'], byid[it['q']]['num'])
+    good, bad = sorted(good, key=key), sorted(bad, key=key)
+    a, b = (bad, good) if bad_first else (good, bad)
+    out = []
+    while (a or b) and len(out) < n:
+        out += a[:2]
+        a = a[2:]
+        out += b[:1]
+        b = b[1:]
+    return sorted(out[:n], key=key)
+
+
+for t in tricks:
+    tid, grp = t['id'], {'strong': 'use', 'useful': 'use', 'signal': 'careful', 'weak': 'skip', 'fails': 'skip'}.get(t['verdict'], 'unclear')
+    if PRED.get(tid) and t.get('unit') == 'statements':
+        perq = collections.defaultdict(dict)
+        for (qid, i), v in PRED[tid].items():
+            perq[qid][i] = v
+        items = [flag_item(qid, pred, tid) for qid, pred in perq.items() if QS[qid]['kind'] in ('statements', 'pairs')]
+        good = [x for x in items if x['outcome'] in ('decisive', 'narrowed')]
+        bad = [x for x in items if x['outcome'] == 'misled']
+        if grp == 'skip':
+            t['practice'] = mix(good, bad, bad_first=True)
+        elif grp == 'careful':
+            t['practice'] = mix(good, bad)
+        else:
+            t['practice'] = sorted(good, key=lambda x: (x['outcome'] != 'decisive', -byid[x['q']]['year']))[:12]
+    elif tid in QPICK:
+        extra = (lambda qid: {'before': PAST[qid][1]}) if tid == 'past-answer' else (lambda qid: {})
+        items = [pick_item(qid, k, **extra(qid)) for qid, k in QPICK[tid]]
+        good = [x for x in items if x['outcome'] == 'hit']
+        bad = [x for x in items if x['outcome'] == 'miss']
+        t['practice'] = mix(good, bad, bad_first=grp == 'skip') if grp in ('skip', 'careful') else sorted(good, key=lambda x: -byid[x['q']]['year'])[:12]
+    else:
+        for it in t.get('practice', []):
+            if it.get('twins'):
+                tw = it['twins']
+                it['cuts'] = [k for k in range(4) if k not in tw]
+                it['outcome'] = 'narrowed' if ANS[byid[it['q']]['answer']] in tw else 'misled'
+            elif it.get('flags') and it['q'] in QS:
+                pred = {i: PRED[tid][(it['q'], i)] for i in it['flags'] if (it['q'], i) in PRED.get(tid, {})}
+                if pred:
+                    it.update(flag_item(it['q'], pred, tid))
+            elif it.get('opt') is not None:
+                it['outcome'] = 'hit' if ANS[byid[it['q']]['answer']] == it['opt'] else 'miss'
+def all_opt(qid):
+    q, r = byid[qid], QS[qid]
+    n = r['n']
+    for k, o in enumerate(q['options']):
+        if (r['kind'] == 'count' and count_option(o, n) == n) or (r['kind'] != 'count' and option_set(o, n) == set(range(1, n + 1))):
+            return k
+    return None
+
+
+for t in tricks:
+    if t['id'] == 'tech-all':
+        its = [pick_item(x, all_opt(x)) for x in tech_q + tech_miss if all_opt(x) is not None]
+        t['practice'] = mix([x for x in its if x['outcome'] == 'hit'], [x for x in its if x['outcome'] == 'miss'])
+    if t['id'] == 'mirror-options':
+        its = []
+        for q in qs:
+            if single(q) and twins(q):
+                tw = list(twins(q))
+                its.append({'q': q['id'], 'twins': tw, 'cuts': [k for k in range(4) if k not in tw],
+                            'outcome': 'narrowed' if ANS[q['answer']] in tw else 'misled'})
+        t['practice'] = mix([x for x in its if x['outcome'] == 'narrowed'], [x for x in its if x['outcome'] == 'misled'], bad_first=True)
+for it in final:
+    if it.get('flags') and (it['q'], it['flags'][0]) in PRED.get(it['trick'], {}):
+        it.update(flag_item(it['q'], {i: PRED[it['trick']][(it['q'], i)] for i in it['flags']}, it['trick']))
+    elif it.get('opt') is not None:
+        it['outcome'] = 'hit' if ANS[byid[it['q']]['answer']] == it['opt'] else 'miss'
+    elif it.get('twins'):
+        it['cuts'] = [k for k in range(4) if k not in it['twins']]
+        it['outcome'] = 'narrowed' if ANS[byid[it['q']]['answer']] in it['twins'] else 'misled'
+
+# the data cards get practice too: each card is turned into a rule and tried on the questions it covers
+NEWP = {}
+fw = {w['word'] for w in false_words}
+tw_ = {w['word'] for w in true_words}
+wpat = re.compile(r'\b(' + '|'.join(sorted(fw | tw_)) + r')\b', re.I) if fw | tw_ else None
+perq = collections.defaultdict(dict)
+for x in S:
+    if x['kind'] not in ('statements', 'pairs') or not wpat:
+        continue
+    ws = {m.lower() for m in wpat.findall(x['text'])}
+    f, tr = ws & fw, ws & tw_
+    if f and not tr:
+        perq[x['q']][x['i']] = False
+    elif tr and not f:
+        perq[x['q']][x['i']] = True
+it_w = [flag_item(qid, pred, words=wpat) for qid, pred in perq.items()]
+NEWP['mined-words'] = {'rule': 'Statements with a word from the “leans wrong” list are probably wrong; with a word from the “leans correct” list, probably correct.',
+                       'items': mix([x for x in it_w if x['outcome'] in ('decisive', 'narrowed')], [x for x in it_w if x['outcome'] == 'misled'])}
+full_items = []
+for qid, r in QS.items():
+    if r['kind'] not in ('statements', 'pairs') or r['neg']:
+        continue
+    sets = [option_set(o, r['n']) for o in byid[qid]['options']]
+    fk = [k for k, st in enumerate(sets) if st == set(range(1, r['n'] + 1))]
+    if len(fk) == 1:
+        full_items.append(pick_item(qid, fk[0]))
+NEWP['all-correct'] = {'rule': 'When one option says every statement is correct, give it a fair chance: it was the answer about as often as any other option.',
+                       'items': mix([x for x in full_items if x['outcome'] == 'hit'], [x for x in full_items if x['outcome'] == 'miss'], n=9, bad_first=True)}
+SUP = rx(r"\b(first|largest|highest|biggest|longest|oldest|only country|world's|smallest|lowest|most populous|tallest)\b")
+perq = collections.defaultdict(dict)
+for x in sup:
+    if x['kind'] in ('statements', 'pairs'):
+        perq[x['q']][x['i']] = False
+it_s = [flag_item(qid, pred, words=SUP) for qid, pred in perq.items()]
+NEWP['superlatives'] = {'rule': 'A statement claiming a first, largest or highest is a little more likely to be wrong than an ordinary one, but only a little.',
+                        'items': mix([x for x in it_s if x['outcome'] in ('decisive', 'narrowed')], [x for x in it_s if x['outcome'] == 'misled'])}
+perq = {}
+for qid, r in QS.items():
+    if r['kind'] == 'statements' and r['n'] >= 3 and not r['neg']:
+        perq[qid] = {r['n'] - 1: False}
+it_p = [flag_item(qid, pred) for qid, pred in perq.items()]
+NEWP['position'] = {'rule': 'The last statement is wrong slightly more often than the first: treat it with a little extra suspicion.',
+                    'items': mix([x for x in it_p if x['outcome'] in ('decisive', 'narrowed')], [x for x in it_p if x['outcome'] == 'misled'])}
+for n_ in new:
+    if n_['id'] in NEWP:
+        n_['practice'] = NEWP[n_['id']]['items']
+        n_['rule'] = NEWP[n_['id']]['rule']
+
+# small notes on existing cards (from scripts/analyse_more_patterns.py)
+arch_all4 = [0, 0]
+for q in ARCH:
+    r = classify({**q, 'answer_src': 'official'})
+    if r and r['kind'] in ('statements', 'pairs') and r['n'] == 4:
+        arch_all4[0] += 1
+        arch_all4[1] += r['correct'] == 4
+off_all4 = [0, 0]
+for qid, r in QS.items():
+    if r['kind'] in ('statements', 'pairs') and r['n'] == 4:
+        off_all4[0] += 1
+        off_all4[1] += r['correct'] == 4
+big = [0, 0]
+for qid, r in QS.items():
+    if r['kind'] in ('statements', 'pairs') and not r['neg'] and byid[qid]['year'] >= 2023:
+        s_ = [len(option_set(o, r['n'])) for o in byid[qid]['options']]
+        if s_.count(max(s_)) == 1:
+            big[0] += 1
+            big[1] += s_.index(max(s_)) == ANS[byid[qid]['answer']]
+for n_ in new:
+    if n_['id'] == 'all-correct':
+        n_['text'] += (f' Two things changed over time. With four statements, “all four correct” was the answer in {arch_all4[1]} of {arch_all4[0]} '
+                       f'questions in 1993–2010 ({pct(arch_all4[1], arch_all4[0])}%, archive keys) but only {off_all4[1]} of {off_all4[0]} since 2011 '
+                       f'({pct(off_all4[1], off_all4[0])}%), so the old “pick all of the above” advice is out of date. And since 2023 the option naming the most '
+                       f'statements has been the answer {big[1]} of {big[0]} times ({pct(big[1], big[0])}%).')
+ABSW = rx(r'\b(only|always|never|all|none|every|entirely|completely|solely|exclusively|must|cannot|no)\b')
+lone = []
+for q in qs:
+    if q['id'] in QS or len(q['options']) != 4 or not plain_opts(q) or any(len(o.split()) < 4 for o in q['options']):
+        continue
+    h = [k for k, o in enumerate(q['options']) if ABSW.search(o)]
+    if len(h) == 1:
+        lone.append(ANS[q['answer']] == h[0])
+for t in tricks:
+    if t['id'] == 'extremes':
+        line = (f'It carries over to answer options too: in single-answer questions where just one option has only, all, never, no or must, '
+                f'that option was the answer only {sum(lone)} of {len(lone)} times ({pct(sum(lone), len(lone))}%; a random pick gets 25%). Too few to be a rule, but lean away from it.')
+        t['extra_line'] = (t.get('extra_line', '') + ' ' + line).strip()
 
 out = {'meta': meta, 'tricks': tricks, 'new': new, 'final': final, 'combine': combine}
 json.dump(out, open('public/data/pyq/tricks.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))

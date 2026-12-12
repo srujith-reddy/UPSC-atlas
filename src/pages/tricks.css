@@ -416,3 +416,55 @@
 .tkw__opts li small.is-ans { color: var(--tk-good); font-weight: 700; }
 .tkw__nav { display: flex; justify-content: space-between; margin-top: 14px; }
 @media (max-width: 720px) { .tkw__opts { grid-template-columns: 1fr; } }
+
+/* "Try it on PYQs": see what the trick says, cross out, reveal */
+.tkp__warn { font-size: 14px; padding: 10px 12px; border-radius: 10px; margin: 0 0 12px; color: var(--text);
+  background: color-mix(in srgb, var(--tk-bad) 9%, transparent); border: 1px solid color-mix(in srgb, var(--tk-bad) 30%, transparent); }
+.tkp__steps { margin: 12px 0; display: grid; gap: 8px; }
+.tkp__step { padding: 10px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); opacity: .7; }
+.tkp__step.is-on { opacity: 1; border-color: color-mix(in srgb, var(--tk-good) 35%, transparent); background: color-mix(in srgb, var(--tk-good) 6%, transparent); }
+.tkp__step > b { font-size: 14px; }
+.tkp__steps p { margin: 4px 0 0; font-size: 14px; line-height: 1.55; }
+.tkp__steps .link { font-weight: 600; }
+.tkp__out p { margin: 4px 0 0; }
+.tkp__out.is-bad p:nth-child(2) { color: var(--tk-bad); }
+.tkp__out.is-good p:nth-child(2) { color: var(--tk-good); }
+.tkp__src { margin: 0 0 8px; font-size: 13px; color: var(--text-3); }
+.tkp__st { display: flex; gap: 10px; padding: 8px 10px; margin: 0 0 6px; border-radius: 8px; border: 1px solid transparent; line-height: 1.55; }
+.tkp__st.is-hit { border-color: color-mix(in srgb, var(--tk-warn) 55%, transparent); background: color-mix(in srgb, var(--tk-warn) 8%, transparent); }
+.tkp__opts { margin-top: 12px; }
+.tkp__opts li { padding: 0; }
+.tkp__opts button { display: block; width: 100%; text-align: left; padding: 8px 10px; border: 0; background: none; color: inherit; font: inherit; cursor: pointer; border-radius: 8px; }
+.tkp__opts button:disabled { cursor: default; }
+.tkp__opts button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.tkp__opts li.is-cut button span { text-decoration: line-through; text-decoration-color: var(--tk-bad); text-decoration-thickness: 2px; }
+.tkp__claim { color: var(--text-2); }
+
+/* Combine: how often tricks meet on one question */
+.tkl__overlap { margin: 18px 0; }
+.tkl__overlap h3 { margin: 0 0 4px; }
+.tkl__overlap h4 { margin: 16px 0 8px; }
+.tkl__agree { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 10px 0; }
+.tkl__agree > div { display: flex; gap: 10px; align-items: center; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); }
+.tkl__agree > div > b { font-family: var(--display); font-size: 24px; }
+.tkl__agree span { font-size: 13.5px; line-height: 1.4; }
+.tkl__agree small { display: block; color: var(--text-3); }
+.tkl__agree .is-good > b { color: var(--tk-good); }
+.tkl__agree .is-ok > b { color: var(--tk-warn); }
+.tkl__agree .is-bad > b { color: var(--tk-bad); }
+.tkl__overlap-table { overflow-x: auto; }
+.tkl__overlap-table table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+.tkl__overlap-table th, .tkl__overlap-table td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+.tkl__overlap-table small { color: var(--text-3); }
+.tkl__overlap-ex { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.tkl__oex { margin: 0; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); font-size: 13.5px; }
+.tkl__oex.is-good { border-color: color-mix(in srgb, var(--tk-good) 40%, transparent); }
+.tkl__oex.is-bad { border-color: color-mix(in srgb, var(--tk-bad) 40%, transparent); }
+.tkl__oex.is-ok { border-color: color-mix(in srgb, var(--tk-warn) 40%, transparent); }
+.tkl__oex figcaption { font-weight: 600; margin-bottom: 6px; }
+.tkl__oex p { margin: 4px 0; line-height: 1.5; }
+.tkl__oex ul { margin: 4px 0; padding-left: 18px; }
+.tkl__oex .is-t { color: var(--tk-good); }
+.tkl__oex .is-f { color: var(--tk-bad); }
+.tkl__rules { padding-left: 18px; display: grid; gap: 6px; line-height: 1.55; }
+@media (max-width: 720px) { .tkl__agree, .tkl__overlap-ex { grid-template-columns: 1fr; } }

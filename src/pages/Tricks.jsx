@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { Link, useNavigationType } from 'react-router-dom'
 import { useHistoryView } from '../useRouteScroll.js'
 import Spinner from '../Spinner.jsx'
-import { QuestionCard, noteMistake } from './Pyq.jsx'
+import { QuestionTable, noteMistake } from './Pyq.jsx'
 import AnswerPatterns from './AnswerPatterns.jsx'
 import './tricks.css'
 
@@ -36,7 +36,7 @@ export default function Tricks() {
   // The tab and any open popup (step by step, practice) belong to this history entry, so Back from a question
   // link brings the page back exactly as it was, popup and step included (the page's scroll is restored by App).
   const [tab, setTab] = useHistoryView('tricks-tab', 'use', true)
-  // null | { kind: 'walk', id, step } | { kind: 'practice', id, idx, chosen } | { kind: 'mixed', idx, chosen }
+  // null | { kind: 'walk', id, step } | { kind: 'practice' | 'newp', id, idx, cut, shown } | { kind: 'mixed', idx, cut, shown }
   const [open, setOpen] = useHistoryView('tricks-open', null)
   const returning = useNavigationType() === 'POP' && (window.history.state?.idx ?? 0) > 0
   useEffect(() => {
@@ -62,6 +62,7 @@ export default function Tricks() {
   const ext = data.tricks.find((t) => t.id === 'extremes')
   const rng = data.tricks.find((t) => t.id === 'range-data')
   const practiceTrick = open?.kind === 'practice' ? data.tricks.find((t) => t.id === open.id) : null
+  const practiceNew = open?.kind === 'newp' ? data.new.find((x) => x.id === open.id) : null
   return (
     <div className="page tk tk--lite">
       <section className="hero hero--sm">
@@ -140,7 +141,7 @@ export default function Tricks() {
 
       <div className="tkl__grid" role="tabpanel">
         {shown.map((t) => (
-          <TrickCard key={t.id} t={t} onPractise={() => setOpen({ kind: 'practice', id: t.id, idx: 0, chosen: {} })}
+          <TrickCard key={t.id} t={t} onPractise={() => setOpen({ kind: 'practice', id: t.id, idx: 0 })}
             walk={open?.kind === 'walk' && open.id === t.id ? open : null}
             setWalk={(w) => setOpen(w ? { kind: 'walk', id: t.id, step: 0, ...w } : null)} />
         ))}
@@ -152,11 +153,11 @@ export default function Tricks() {
         <div>
           <h2 className="tk__h2">Try them on real PYQs</h2>
           <p className="tk__sub">
-            {data.final.length} past questions where a working trick gets you to the answer, or close. Answer first, then see how the trick applies.
-            Wrong answers go to your mistakes notebook in Notes.
+            {data.final.length} past questions where a working trick gets you to the answer, or close. See what the trick says, cross out options,
+            then reveal the answer. If you narrow it to one option and it’s wrong, it goes to your mistakes notebook in Notes.
           </p>
         </div>
-        <button type="button" className="btn btn--primary" onClick={() => setOpen({ kind: 'mixed', idx: 0, chosen: {} })}>
+        <button type="button" className="btn btn--primary" onClick={() => setOpen({ kind: 'mixed', idx: 0 })}>
           Start {data.final.length} questions
         </button>
       </section>
@@ -166,11 +167,15 @@ export default function Tricks() {
 
       <details className="tkl__more">
         <summary>More things the data noticed</summary>
-        <NewPatterns items={data.new.filter((x) => x.id !== 'how-many' && x.id !== 'letters')} />
+        <NewPatterns items={data.new.filter((x) => x.id !== 'how-many' && x.id !== 'letters')} onPractise={(id) => setOpen({ kind: 'newp', id, idx: 0 })} />
       </details>
 
       {open?.kind === 'practice' && practiceTrick && (
         <Practice title={practiceTrick.title} items={practiceTrick.practice} trick={practiceTrick} view={open} setView={setOpen} onClose={() => setOpen(null)} />
+      )}
+      {open?.kind === 'newp' && practiceNew?.practice && (
+        <Practice title={practiceNew.title} items={practiceNew.practice} trick={{ id: practiceNew.id, claim: practiceNew.rule, verdict: 'signal' }}
+          view={open} setView={setOpen} onClose={() => setOpen(null)} />
       )}
       {open?.kind === 'mixed' && <Practice title="Mixed practice" items={data.final} mixed={data.tricks} view={open} setView={setOpen} onClose={() => setOpen(null)} />}
     </div>
@@ -226,6 +231,8 @@ function Combine({ c }) {
         </div>
       </div>
 
+      {c.overlap && <Overlap o={c.overlap} score={c.score_wording} byYear={c.score_by_year} />}
+
       {ex?.q && (
         <div className="tkl__worked">
           <h3>Worked example · <QLink id={ex.q} year={ex.year} /></h3>
@@ -270,6 +277,77 @@ function Combine({ c }) {
         </div>
       )}
     </section>
+  )
+}
+
+const pc = (a, b) => (b ? Math.round((100 * a) / b) : 0)
+
+// how often tricks pile up on one question, whether they agree, how that went over the years, real examples, rules of thumb
+function Overlap({ o, score, byYear }) {
+  const rows = o.coverage.map((cv, k) => ({ ...cv, one: o.one.by_year[k], agree: o.agree.by_year[k], score: byYear?.[k] }))
+  const rates = (byYear || []).filter((r) => r.n >= 10).map((r) => Math.round(r.rate))
+  return (
+    <div className="tkl__overlap">
+      <h3>How often tricks meet on one question</h3>
+      <p className="tk__sub">
+        Out of {o.statement_questions} statement questions since 2011, at least one working trick flags a statement in <b>{o.q_one} ({pc(o.q_one, o.statement_questions)}%)</b>.
+        Two or more tricks flag the same question in <b>{o.q_two} ({pc(o.q_two, o.statement_questions)}%)</b>, and three or more in {o.q_three}.
+      </p>
+      <div className="tkl__agree">
+        <div className="is-ok"><b>{Math.round(o.one.rate)}%</b><span>right when <b>one</b> working trick flags a statement<small>{o.one.n.toLocaleString('en-IN')} statements</small></span></div>
+        <div className="is-good"><b>{Math.round(o.agree.rate)}%</b><span>right when <b>two or more agree</b> on the same statement<small>{o.agree.n} statements</small></span></div>
+        <div className="is-bad"><b>{Math.round(o.clash.rate_true)}%</b><span>true when tricks <b>disagree</b> (one says true, one false)<small>{o.clash.n} statements: close to a coin flip</small></span></div>
+      </div>
+
+      <h4>Over the years</h4>
+      <div className="tkl__overlap-table">
+        <table>
+          <thead><tr><th scope="col">Years</th><th scope="col">Questions with 2+ tricks</th><th scope="col">One trick right</th><th scope="col">Tricks agreeing right</th><th scope="col">Scoring the options right</th></tr></thead>
+          <tbody>
+            {rows.map((r) => (
+              <tr key={r.from}>
+                <td>{r.from}–{String(r.to).slice(2)}</td>
+                <td>{r.two} of {r.questions} ({pc(r.two, r.questions)}%)</td>
+                <td>{r.one.n ? `${Math.round(r.one.rate)}%` : '–'} <small>of {r.one.n}</small></td>
+                <td>{r.agree.n ? `${Math.round(r.agree.rate)}%` : '–'} <small>of {r.agree.n}</small></td>
+                <td>{r.score?.n ? `${Math.round(r.score.rate)}%` : '–'} <small>of {r.score?.n || 0}</small></td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p className="tk__note">“Scoring the options right” is how often the option with the best score (below) was the answer; a random pick gets 25%.</p>
+
+      <h4>Real examples</h4>
+      <div className="tkl__overlap-ex">
+        {o.ex_agree_right[0] && <OverlapEx e={o.ex_agree_right[0]} tone="good" head="Tricks agreed, and they were right" />}
+        {o.ex_agree_wrong[0] && <OverlapEx e={o.ex_agree_wrong[0]} tone="bad" head="Tricks agreed, and they were wrong" />}
+        {o.ex_clash[0] && <OverlapEx e={o.ex_clash[0]} tone="ok" head="Tricks disagreed" />}
+      </div>
+
+      <h4>How to combine tricks, and when to stop trusting them</h4>
+      <ul className="tkl__rules">
+        <li><b>One trick is a hint; two agreeing tricks are much stronger.</b> One trick alone was right {Math.round(o.one.rate)}% of the time; two agreeing on the same statement, {Math.round(o.agree.rate)}%.</li>
+        <li><b>Score the options, don’t cut with every trick.</b> Give +1 or −1 per trick, pick the top score. Cutting with every trick threw out the answer far more often.</li>
+        <li><b>When two tricks disagree, neither wins by default.</b> Those statements were true only {Math.round(o.clash.rate_true)}% of the time. Check “When two tricks disagree” below for the pair you have; if it isn’t listed, judge the fact.</li>
+        <li><b>Even agreeing tricks miss about 1 time in {Math.max(2, Math.round(100 / (100 - o.agree.rate)))}.</b> If you actually know the fact, the fact wins.</li>
+        <li><b>Flip it for “NOT correct” questions.</b> The statements the tricks call false are the ones the answer should include.</li>
+        {rates.length > 1 && <li><b>Scoring is uneven from period to period.</b> The best-scored option was right between {Math.min(...rates)}% and {Math.max(...rates)}% of the time
+          in four-year blocks ({Math.round(score.rate)}% overall, against 25% for a random pick). Use it to break a tie between two options, not to answer a question you haven’t read.</li>}
+        <li><b>Stop when only “Skip these” tricks fire.</b> They do no better than not using a trick, so adding them to the score adds noise.</li>
+      </ul>
+    </div>
+  )
+}
+
+function OverlapEx({ e, tone, head }) {
+  return (
+    <figure className={`tkl__oex is-${tone}`}>
+      <figcaption>{head} · <QLink id={e.q} year={e.year} /></figcaption>
+      <p>“{e.text}”</p>
+      <ul>{e.by.map((b, k) => <li key={k}>{b.trick} → <b>{b.says ? 'true' : 'false'}</b></li>)}</ul>
+      <p className="tkl__oex-key">Answer key: <b className={e.true ? 'is-t' : 'is-f'}>{e.true ? 'true' : 'false'}</b></p>
+    </figure>
   )
 }
 
@@ -363,8 +441,10 @@ function TrickCard({ t, onPractise, walk, setWalk }) {
 
       <div className="tkl__actions">
         {t.walk && <button type="button" className="btn btn--primary tkl__walk-btn" onClick={() => setWalk({})}>▶ Show me step by step</button>}
-        {pr > 0 && d.group !== 'skip' && (
-          <button type="button" className="btn tkl__try" onClick={onPractise}>Try it on {pr} PYQ{pr > 1 ? 's' : ''} →</button>
+        {pr > 0 && (
+          <button type="button" className="btn tkl__try" onClick={onPractise}>
+            {d.group === 'skip' ? `See where it fails on ${pr} PYQ${pr > 1 ? 's' : ''} →` : `Try it on ${pr} PYQ${pr > 1 ? 's' : ''} →`}
+          </button>
         )}
       </div>
       {walk && <Walkthrough t={t} group={d.group} step={walk.step || 0} setStep={(f) => setWalk({ step: typeof f === 'function' ? f(walk.step || 0) : f })} onClose={() => setWalk(null)} />}
@@ -589,7 +669,7 @@ function PairTable({ rows }) {
   )
 }
 
-function NewPatterns({ items }) {
+function NewPatterns({ items, onPractise }) {
   return (
     <div className="tk__newgrid">
       {items.map((n) => (
@@ -610,25 +690,37 @@ function NewPatterns({ items }) {
               ))}</tbody>
             </table>
           )}
+          {n.practice?.length > 0 && (
+            <button type="button" className="btn tkl__try" onClick={() => onPractise(n.id)}>Try it on {n.practice.length} PYQs →</button>
+          )}
         </article>
       ))}
     </div>
   )
 }
 
-// one question at a time; after answering, show what the trick flags
+// "Try it on PYQs": one question at a time. First see what the trick says, then cross out options, then reveal the answer.
 let gsCache = null
 function loadGs() {
   gsCache ??= fetch('/data/pyq/gs.json').then((r) => r.json()).then((d) => Object.fromEntries(d.questions.map((q) => [q.id, q])))
   return gsCache
 }
 
+const ST_LINE = /^(\d{1,2}|I{1,3}|IV|V|VI{0,2})[.)]\s+(.*)/
+
+// the options the trick itself would cross out on this question
+function trickCuts(it) {
+  if (it.cuts) return it.cuts
+  if (it.opt != null) return [0, 1, 2, 3].filter((k) => k !== it.opt)
+  return []
+}
+
 function Practice({ title, items, trick, mixed, view, setView, onClose }) {
   const [qs, setQs] = useState(null)
   const idx = view.idx || 0
-  const chosen = view.chosen || {}
+  const cutAll = view.cut || {}
+  const shownAll = view.shown || {}
   const setIdx = (f) => setView((v) => ({ ...v, idx: f(v.idx || 0) }))
-  const setChosen = (f) => setView((v) => ({ ...v, chosen: f(v.chosen || {}) }))
   useEffect(() => { loadGs().then(setQs) }, [])
   useEffect(() => {
     const onKey = (e) => { if (e.key === 'Escape') onClose() }
@@ -638,35 +730,74 @@ function Practice({ title, items, trick, mixed, view, setView, onClose }) {
   }, [onClose])
   const byId = useMemo(() => Object.fromEntries((mixed || []).map((t) => [t.id, t])), [mixed])
   const list = items.filter((it) => qs?.[it.q])
-  const it = list[Math.min(idx, list.length - 1)]
+  const at = Math.min(idx, list.length - 1)
+  const it = list[at]
   const q = it && qs[it.q]
   const t = trick || byId[it?.trick]
-  const answer = (id, letter) => {
-    if (chosen[id]) return
-    setChosen((c) => ({ ...c, [id]: letter }))
-    noteMistake(qs[id], letter, 'gs', `tricks:${letter}:${new Date().toDateString()}`)
+  const group = VERDICT[t?.verdict]?.group
+  const cut = (q && cutAll[q.id]) || []
+  const shown = q && shownAll[q.id]
+  const left = [0, 1, 2, 3].filter((k) => !cut.includes(k))
+
+  const toggle = (k) => {
+    if (shown) return
+    setView((v) => {
+      const c = (v.cut || {})[q.id] || []
+      return { ...v, cut: { ...(v.cut || {}), [q.id]: c.includes(k) ? c.filter((x) => x !== k) : [...c, k].sort() } }
+    })
   }
-  const done = Object.keys(chosen).filter((id) => list.some((x) => x.q === id))
-  const right = done.filter((id) => qs[id].answer === chosen[id])
+  const followTrick = () => setView((v) => ({ ...v, cut: { ...(v.cut || {}), [q.id]: trickCuts(it) } }))
+  const reveal = () => {
+    setView((v) => ({ ...v, shown: { ...(v.shown || {}), [q.id]: true } }))
+    if (left.length === 1) noteMistake(q, LETTER[left[0]], 'gs', `tricks:${LETTER[left[0]]}:${new Date().toDateString()}`)
+  }
+  // the running score: how often the trick helped, and how often the one option you left was right
+  const revealed = list.filter((x) => shownAll[x.q])
+  const helped = revealed.filter((x) => ['decisive', 'narrowed', 'hit'].includes(x.outcome)).length
+  const picked = revealed.filter((x) => (4 - (cutAll[x.q] || []).length) === 1)
+  const right = picked.filter((x) => LETTER[[0, 1, 2, 3].find((k) => !(cutAll[x.q] || []).includes(k))] === qs[x.q].answer).length
+
   return (
-    <div className="tk__modal" role="dialog" aria-modal="true" aria-label={`Practice: ${title}`} onClick={(e) => { if (e.target === e.currentTarget) onClose() }}>
-      <div className="tk__panel">
+    <div className="tk__modal" role="dialog" aria-modal="true" aria-label={`Try it on PYQs: ${title}`} onClick={(e) => { if (e.target === e.currentTarget) onClose() }}>
+      <div className="tk__panel tkp">
         <header className="tk__panel-head">
           <div>
-            <p className="eyebrow">Try the trick</p>
+            <p className="eyebrow">{group === 'skip' ? 'See where it fails' : 'Try it on PYQs'} · {at + 1} of {list.length}</p>
             <h2>{title}</h2>
           </div>
-          <button type="button" className="tk__close" onClick={onClose} aria-label="Close practice">×</button>
+          <button type="button" className="tk__close" onClick={onClose} aria-label="Close">×</button>
         </header>
         {!qs ? <Spinner label="Loading questions…" /> : !q ? <p className="empty">No questions to practise.</p> : (
           <>
-            {t && <p className="tk__hint"><b>Trick:</b> {t.claim}</p>}
-            <QuestionCard q={q} paper="gs" chosen={chosen[q.id]} onAnswer={answer} big />
-            {chosen[q.id] && t && <TrickHint it={it} q={q} t={t} />}
+            {group === 'skip' && (
+              <p className="tkp__warn">This trick is in “Skip these”. Apply it the way people usually do, then reveal the answer and see how often it lets you down.</p>
+            )}
+            <div className="tkp__steps"><div className="tkp__step is-on">
+              <b>1 · What the trick says here</b>
+              {t?.claim && <p className="tkp__claim">Trick: {t.claim}</p>}
+              <TrickSays it={it} q={q} t={t} />
+            </div></div>
+            <TryQuestion q={q} it={it} t={t} cut={cut} shown={shown} trickCut={shown ? trickCuts(it) : []} onToggle={toggle} />
+            <div className="tkp__steps">
+              <div className={`tkp__step${shown ? '' : ' is-on'}`}>
+                <b>2 · Cross out options</b>
+                <p>Tap an option to cross it out (tap again to bring it back). Leave one option to count it as your answer.
+                  {!shown && trickCuts(it).length > 0 && <> <button type="button" className="link" onClick={followTrick}>Cross out what the trick rules out</button></>}</p>
+              </div>
+              <div className={`tkp__step${shown ? ' is-on' : ''}`}>
+                <b>3 · Reveal the answer</b>
+                {!shown
+                  ? <p><button type="button" className="btn btn--primary" onClick={reveal}>Reveal answer</button></p>
+                  : <Outcome it={it} q={q} t={t} group={group} cut={cut} left={left} />}
+              </div>
+            </div>
+
             <div className="practice__nav">
-              <button className="btn" disabled={idx === 0} onClick={() => setIdx((i) => i - 1)}>Previous</button>
-              <span>{Math.min(idx, list.length - 1) + 1} / {list.length} · {right.length} of {done.length} right</span>
-              <button className="btn btn--primary" disabled={idx >= list.length - 1} onClick={() => setIdx((i) => i + 1)}>Next</button>
+              <button className="btn" disabled={at === 0} onClick={() => setIdx((i) => Math.min(i, list.length - 1) - 1)}>Previous</button>
+              <span>
+                {revealed.length > 0 ? <>Trick helped {helped} of {revealed.length}{picked.length > 0 && <> · you got {right} of {picked.length} right</>}</> : 'Nothing revealed yet'}
+              </span>
+              <button className="btn btn--primary" disabled={at >= list.length - 1} onClick={() => setIdx((i) => Math.min(i, list.length - 1) + 1)}>Next</button>
             </div>
           </>
         )}
@@ -675,30 +806,110 @@ function Practice({ title, items, trick, mixed, view, setView, onClose }) {
   )
 }
 
-function TrickHint({ it, q, t }) {
+// the question, with the statements the trick flags highlighted, and options you can cross out
+function TryQuestion({ q, it, t, cut, shown, trickCut, onToggle }) {
   const lines = q.stem.split('\n').map((l) => l.trim()).filter(Boolean)
-  const statements = lines.filter((l) => /^(\d{1,2}|I{1,3}|IV|V|VI{0,2})[.)]\s/.test(l))
-  if (it.flags?.length) {
+  let n = -1
+  return (
+    <div className="tkw__q tkp__q">
+      <p className="tkp__src"><QLink id={q.id} year={q.year} />{q.subject && <span> · {q.subject}</span>}</p>
+      {lines.map((l, k) => {
+        const m = ST_LINE.exec(l)
+        if (!m) return <p key={k} className="tkw__stem">{l}</p>
+        n += 1
+        const i = n
+        const hit = it.flags?.includes(i)
+        const says = it.says?.[i] ?? (t?.predicts ? t.predicts === 'correct' : null)
+        return (
+          <div key={k} className={`tkp__st${hit ? ' is-hit' : ''}`}>
+            <span className="tkw__n">{m[1]}</span>
+            <span className="tkw__t">
+              {hit ? <Marked text={m[2]} marks={it.marks?.[i]} /> : m[2]}
+              {hit && says != null && <em className={`tkw__chip is-${says ? 't' : 'f'}`}>trick: probably {says ? 'true' : 'false'}</em>}
+            </span>
+          </div>
+        )
+      })}
+      {q.table && <QuestionTable table={q.table} />}
+      {q.img && <img className="qcard__img" src={`/data/pyq/${q.img}`} alt={`Figure for ${q.year} question ${q.num}`} loading="lazy" />}
+      <ul className="tkw__opts tkp__opts">
+        {q.options.map((o, k) => {
+          const isCut = cut.includes(k)
+          const ans = shown && LETTER[k] === q.answer
+          const pointed = it.opt === k || it.twins?.includes(k)
+          return (
+            <li key={k} className={`${isCut ? 'is-cut' : ''}${pointed ? ' is-pick' : ''}${ans ? ' is-ans' : ''}`}>
+              <button type="button" onClick={() => onToggle(k)} disabled={shown} aria-pressed={isCut}>
+                <b>({LETTER[k]})</b> <span>{o}</span>
+                {pointed && !shown && <small>{it.twins ? 'look-alike pair' : 'the trick points here'}</small>}
+                {shown && trickCut.includes(k) && <small>the trick cuts this</small>}
+                {ans && <small className="is-ans">answer</small>}
+              </button>
+            </li>
+          )
+        })}
+      </ul>
+    </div>
+  )
+}
+
+// step 1: what the trick says about this question, before the answer is shown
+function TrickSays({ it, q, t }) {
+  const n = it.flags?.length || 0
+  if (n) {
     return (
-      <div className="tk__how">
-        <h4>How the trick helps here</h4>
-        <ul>{it.flags.map((k) => (
-          <li key={k}>{statements[k] ? <>“{statements[k].replace(/^\S+\s/, '')}”</> : `Statement ${k + 1}`} → the trick says <b>{t.predicts}</b>.</li>
-        ))}</ul>
-        {it.neg
-          ? <p>This question asks which statements are <b>not</b> correct, so the ones the trick calls wrong are the ones to keep. Cross out every option that disagrees.</p>
-          : <p>Cross out every option that disagrees with this, then choose from what is left.</p>}
-      </div>
+      <p>
+        It flags {n === 1 ? 'statement' : 'statements'} {it.flags.map((i) => i + 1).join(' and ')} (highlighted below).
+        {' '}{it.neg
+          ? 'This question asks which statements are NOT correct, so the statements the trick calls false are the ones the answer should include.'
+          : 'Cross out every option that disagrees with what the trick says about them.'}
+      </p>
     )
   }
   if (it.opt != null) {
-    return <div className="tk__how"><h4>How the trick helps here</h4><p>The trick points to option <b>({LETTER[it.opt]})</b> {q.options[it.opt]}.</p></div>
+    return (
+      <p>
+        It points to <b>({LETTER[it.opt]})</b>.
+        {it.before && (it.before.q?.includes('-A-')
+          ? <> That option was also the answer to an earlier PYQ: <QLink id={it.before.q} year={it.before.year} />.</>
+          : <> That option was also the answer to a {it.before.year} PYQ.</>)}
+        {' '}Lean towards it only if you can’t rule it out on facts.
+      </p>
+    )
   }
   if (it.twins) {
-    return <div className="tk__how"><h4>How the trick helps here</h4><p>The look-alike pair is <b>({LETTER[it.twins[0]]})</b> and <b>({LETTER[it.twins[1]]})</b>. Set the other two aside and decide between these.</p></div>
+    return <p>The look-alike pair is <b>({LETTER[it.twins[0]]})</b> and <b>({LETTER[it.twins[1]]})</b>. The trick says the answer is one of them; cross out the other two.</p>
   }
   if (it.pairs) {
-    return <div className="tk__how"><h4>How the trick helps here</h4><p>This question has {it.pairs} pairs, so the trick expects about <b>{it.expect}</b> of them to be correct. Check the pairs you are surest of first, then pick the option closest to {it.expect} correct.</p></div>
+    return <p>This question has {it.pairs} pairs, so the trick expects about <b>{it.expect}</b> of them to be correct. Judge the pairs you’re surest of, then cross out the options far from {it.expect} correct.</p>
   }
-  return <div className="tk__how"><h4>How the trick helps here</h4><p>{t.claim}</p></div>
+  return <p>{t?.claim || 'Apply the trick to this question.'}</p>
+}
+
+const OUTCOME = {
+  decisive: 'Using only the trick, one option is left, and it is the answer.',
+  narrowed: 'The trick cut some options and kept the answer. Choose from what is left with what you know.',
+  misled: 'The trick cut the right answer here.',
+  none: 'The trick doesn’t cut any option here, so it can’t help on its own.',
+  hit: 'The trick’s pick was the answer.',
+  miss: 'The trick’s pick was wrong here.',
+}
+
+// step 3: the answer, what the trick did, and how your own crossing-out went
+function Outcome({ it, q, t, group, cut, left }) {
+  const mine = left.length === 1 ? LETTER[left[0]] : null
+  const bad = it.outcome === 'misled' || it.outcome === 'miss'
+  const score = t?.n ? `Across all PYQs it worked ${t.held} of ${t.n} times (${Math.round(t.rate)}%); without the trick: ${Math.round(t.base)}%.` : ''
+  const tail = !score ? ''
+    : group === 'skip' ? ` ${score} ${t.verdict === 'fails' ? 'It does worse than not using it.' : 'No real gain.'}`
+      : group === 'careful' || group === 'unclear' ? ` ${score} A hint, not a rule.`
+        : bad ? ` No trick is right every time. ${score}` : ''
+  return (
+    <div className={`tkp__out ${bad ? 'is-bad' : 'is-good'}`}>
+      <p>The answer is <b>({q.answer})</b> {q.options[LETTER.indexOf(q.answer)]}.</p>
+      {it.outcome && <p>{OUTCOME[it.outcome]}{tail}</p>}
+      {mine ? <p>You left <b>({mine})</b>: {mine === q.answer ? 'right.' : 'not the answer. It’s saved to your mistakes notebook in Notes.'}</p>
+        : cut.length > 0 ? <p>You left {left.length} options.</p> : null}
+    </div>
+  )
 }
