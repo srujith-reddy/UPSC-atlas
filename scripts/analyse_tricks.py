@@ -137,6 +137,18 @@ def ex_item(s):
 PRED = collections.defaultdict(dict)  # trick id -> {(question id, statement index): predicted truth}
 
 
+PERIODS = [(2011, 2014), (2015, 2018), (2019, 2022), (2023, 2026)]
+
+
+def by_period(items):
+    """items: (year, worked). How the trick did in each four-year block."""
+    out = []
+    for a, b in PERIODS:
+        got = [ok for y, ok in items if a <= y <= b]
+        out.append({'from': a, 'to': b, 'n': len(got), 'held': sum(got), 'rate': pct(sum(got), len(got)) if got else None})
+    return out
+
+
 def custom(tid, title, claim, hits, predicts, base_pool=None, note='', extra=None, practice_pred=True):
     for s in hits:
         PRED[tid][(s['q'], s['i'])] = predicts
@@ -169,6 +181,7 @@ def custom(tid, title, claim, hits, predicts, base_pool=None, note='', extra=Non
            'n': len(hits), 'held': len(held), 'failed': len(hits) - len(held), 'rate': pct(len(held), len(hits)),
            'base': pct(base, 1), 'verdict': verdict(rate, base, len(hits)),
            'by_subject': sorted([[k, v[0], pct(v[1], v[0])] for k, v in by_subject.items() if v[0] >= 4], key=lambda x: -x[1]),
+           'by_year': by_period([(s['year'], s['true'] == predicts) for s in hits]),
            'elim': {'questions': len(perq), 'decisive': elim['decisive'], 'narrowed': elim['narrowed'], 'misled': elim['misled'], 'qs': dict(elim_q)},
            'examples_held': [ex_item(s) for s in pick(held, 5)],
            'examples_failed': [ex_item(s) for s in pick([s for s in hits if s['true'] != predicts], 5)],
@@ -327,6 +340,7 @@ def q_trick(tid, title, claim, picked, note='', unit='questions', subjects=None)
             'n': len(tried), 'held': len(held), 'failed': len(tried) - len(held), 'rate': pct(len(held), len(tried)),
             'base': 25.0, 'verdict': verdict(rate, 0.25, len(tried)),
             'by_subject': sorted([[k, v[0], pct(v[1], v[0])] for k, v in by_subject.items() if v[0] >= 4], key=lambda x: -x[1]),
+            'by_year': by_period([(q['year'], ANS[q['answer']] == k) for q, k in tried]),
             'examples_held': [{'q': q['id'], 'year': q['year'], 'text': q['stem'].split('\n')[0][:200], 'option': q['options'][k], 'right': True}
                               for q, k in sorted(held, key=lambda x: -x[0]['year'])[:5]],
             'examples_failed': [{'q': q['id'], 'year': q['year'], 'text': q['stem'].split('\n')[0][:200], 'option': q['options'][k], 'right': False,
@@ -991,6 +1005,27 @@ for t in tricks:
     if t['id'] in PLAIN:
         RENAME[t['title']] = PLAIN[t['id']][0]
         t['title'], t['how'] = PLAIN[t['id']]
+# why the "without the trick" number is what it is, card by card
+for t in tricks:
+    b = t.get('base')
+    if b is None:
+        continue
+    b = round(b)
+    if t['id'] in ('option-count-3', 'option-count-1'):
+        t['base_why'] = ('If the answer were a random option, a statement that sits in three of the four options would end up in the answer 3 times in 4: 75%.'
+                         if t['id'] == 'option-count-3' else
+                         'If the answer were a random option, a statement that sits in only one of the four options would be left out 3 times in 4: 75%.')
+    elif t['id'] == 'mirror-options':
+        t['base_why'] = 'Two options out of four: a random pick lands on one of them 2 times in 4, so 50%.'
+    elif t['unit'] == 'questions':
+        t['base_why'] = 'There are four options, so a random pick is right 1 time in 4: 25%.'
+    elif t.get('subjects'):
+        side = 'true' if t['predicts'] == 'correct' else 'false'
+        t['base_why'] = (f"This trick is only used on {' and '.join(t['subjects'])} statements, and {b}% of those are {side}. "
+                         f"So calling every one of them {side} already gets you {b}%.")
+    else:
+        side = 'true' if t['predicts'] == 'correct' else 'false'
+        t['base_why'] = f"{b}% of all statements are {side}. So calling every statement {side}, with no trick at all, already gets you {b}%."
 missing = [t['id'] for t in tricks if 'how' not in t]
 assert not missing, missing
 nm = lambda x: RENAME.get(x, x)

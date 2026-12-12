@@ -92,7 +92,16 @@ export default function Tricks() {
               The same goes the other way: calling every statement true gets you {Math.round(meta.base_true)}%, so a “this is true” trick has to beat {Math.round(meta.base_true)}%.
               And for tricks that pick one option out of four, picking any option at random is right 25% of the time, so they have to beat 25%.
             </p>
-            <p className="tkl__know-small">On each card, <b>“without the trick”</b> is that number.</p>
+            <p className="tkl__itself">
+              <b>This is a trick in itself.</b> When you have no idea about a statement and no other trick applies, lean towards <b>true</b>.
+              You’ll be right about {Math.round(meta.base_true / 10)} times in 10.
+            </p>
+            <p className="tkl__know-small">
+              On each card, <b>“without the trick”</b> is the number that trick has to beat. It changes from card to card because each trick is
+              measured against its own group: “false” tricks against {guessWrong}%, “true” tricks against {Math.round(meta.base_true)}%, tricks used on one
+              subject against that subject’s own share (for example, Science &amp; Tech statements are true more often), and option-picking tricks against 25%.
+              Tap “Why?” on any card to see where its number comes from.
+            </p>
           </div>
         </div>
         <div className="tkl__know-ex">
@@ -276,6 +285,12 @@ function TrickCard({ t, onPractise }) {
         </div>
       )}
       {t.n > 0 && <Bar held={t.held} failed={t.failed} base={t.base} />}
+      {t.base_why && (
+        <details className="tkl__why">
+          <summary>Why is it {Math.round(t.base)}% without the trick?</summary>
+          <p>{t.base_why}</p>
+        </details>
+      )}
       <p className="tkl__verdict">{t.verdict_note || d.text}</p>
       {t.how?.length > 0 && (
         <div className={`tkl__how${d.group === 'skip' ? ' is-skip' : ''}`}>
@@ -288,6 +303,7 @@ function TrickCard({ t, onPractise }) {
       <details className="tkl__proof">
         <summary>See the proof</summary>
         <div className="tkl__proof-body">
+          {t.by_year && <YearBars rows={t.by_year} base={t.base} />}
           <p>Checked on <b>{t.n}</b> {thing}{t.subjects?.length ? ` in ${t.subjects.join(' and ')}` : ''}: it was right <b>{t.held}</b> {times(t.held)} and wrong <b>{t.failed}</b>.</p>
           {t.note && <p className="tk__note">{t.note}</p>}
           {t.extra_line && <p className="tk__note">{t.extra_line}</p>}
@@ -368,10 +384,38 @@ function Examples({ title, items }) {
   )
 }
 
+// how the trick did in each four-year block, with the "without the trick" line
+function YearBars({ rows, base }) {
+  const shown = rows.filter((r) => r.n > 0)
+  if (shown.length < 2) return null
+  return (
+    <div className="tkl__years">
+      <h4>How it did over the years</h4>
+      {rows.map((r) => (
+        <div key={r.from} className="tkl__year">
+          <span className="tkl__year-l">{r.from}–{String(r.to).slice(2)}</span>
+          {r.n >= 5 ? (
+            <>
+              <span className="tkl__year-bar">
+                <i className={r.rate > (base ?? 0) ? 'is-up' : 'is-down'} style={{ width: `${r.rate}%` }} />
+                {base != null && <em style={{ left: `${base}%` }} />}
+              </span>
+              <span className="tkl__year-v"><b>{Math.round(r.rate)}%</b> of {r.n}</span>
+            </>
+          ) : (
+            <span className="tkl__year-few">{r.n === 0 ? 'not used' : `only ${r.n}, too few`}</span>
+          )}
+        </div>
+      ))}
+      {base != null && <p className="tkl__year-key"><em /> line = without the trick ({Math.round(base)}%). Green bars beat it, red bars don’t.</p>}
+    </div>
+  )
+}
+
 // up to four of the questions behind a number, so people can open and see them
 function ElimQs({ list }) {
   if (!list?.length) return null
-  return <span className="tk__elim-qs">{list.map((x) => <QLink key={x.q} id={x.q} year={x.year} />)}</span>
+  return <span className="tk__elim-qs"><span className="tk__eg">e.g.</span>{list.map((x) => <QLink key={x.q} id={x.q} year={x.year} />)}</span>
 }
 
 function QLink({ id, year }) {

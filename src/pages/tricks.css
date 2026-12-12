@@ -358,3 +358,25 @@
 .tkl__how ol { margin: 0; padding-left: 20px; display: grid; gap: 4px; font-size: 13.5px; line-height: 1.5; color: var(--text); }
 .tk__elim-qs { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 2px; width: 100%; }
 .tk__elim li { flex-wrap: wrap; }
+
+/* trick in itself, why the baseline, over the years */
+.tkl__itself { padding: 8px 12px; border-left: 3px solid var(--tk-good); background: color-mix(in srgb, var(--tk-good) 8%, transparent); border-radius: 0 8px 8px 0; }
+.tkl__why { margin: 6px 0 4px; font-size: 13px; color: var(--text-3); }
+.tkl__why summary { cursor: pointer; width: fit-content; }
+.tkl__why summary:hover { color: var(--text-2); }
+.tkl__why p { margin: 6px 0 0; color: var(--text-2); line-height: 1.5; }
+.tk__eg { font-size: 12px; color: var(--text-3); font-style: italic; align-self: center; }
+.tkl__years { margin: 0 0 12px; }
+.tkl__years h4 { margin: 0 0 8px; font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--text-3); }
+.tkl__year { display: grid; grid-template-columns: 62px 1fr 78px; gap: 10px; align-items: center; margin-bottom: 6px; font-size: 13px; }
+.tkl__year-l { color: var(--text-2); font-variant-numeric: tabular-nums; }
+.tkl__year-bar { position: relative; height: 10px; border-radius: 5px; background: var(--bg-2); }
+.tkl__year-bar i { position: absolute; inset: 0 auto 0 0; border-radius: 5px; }
+.tkl__year-bar i.is-up { background: var(--tk-good); }
+.tkl__year-bar i.is-down { background: var(--tk-bad); }
+.tkl__year-bar em, .tkl__year-key em { position: absolute; top: -3px; bottom: -3px; width: 2px; background: var(--text); opacity: .7; }
+.tkl__year-v { color: var(--text-3); font-variant-numeric: tabular-nums; }
+.tkl__year-v b { color: var(--text); }
+.tkl__year-few { grid-column: 2 / 4; color: var(--text-3); font-size: 12.5px; }
+.tkl__year-key { position: relative; margin: 4px 0 0; padding-left: 12px; font-size: 12px; color: var(--text-3); }
+.tkl__year-key em { left: 0; top: 2px; bottom: 2px; }
