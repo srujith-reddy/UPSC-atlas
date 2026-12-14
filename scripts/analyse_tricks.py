@@ -1371,6 +1371,60 @@ fill['howmany_all'] = {
 }
 combine['knowledge']['fill'] = fill
 
+# knowledge plus gut feel: you are sure of some statements, and for each of the others you go with your feel, which is right
+# a share p of the time (0.5 = a coin flip). You mark the option that agrees with the most of your calls. Does that earn marks?
+FEEL = [0.5, 0.6, 0.7, 0.8, 0.9]
+feel_k = collections.defaultdict(lambda: collections.defaultdict(list))      # min(k, 2) -> p -> chances
+feel_subj = collections.defaultdict(lambda: collections.defaultdict(list))   # subject -> p -> chances (k = 0, the usual case)
+for q, r in QS.items():
+    if r['kind'] not in ('statements', 'pairs'):
+        continue
+    qq = byid[q]
+    n = r['n']
+    sets = [option_set(o, n) for o in qq['options']]
+    if any(st is None for st in sets) or n < 2 or n > 4:
+        continue
+    tru = {i: v for i, (_, v) in enumerate(r['items'])}
+    says_of = lambda st, i: ((i + 1) in st) != r['neg']
+    ans = ANS[qq['answer']]
+    for k in range(0, n):
+        for known in itertools.combinations(range(n), k):
+            unk = [i for i in range(n) if i not in known]
+            left = [j for j, st in enumerate(sets) if all(says_of(st, i) == tru[i] for i in known)]
+            if ans not in left:
+                continue
+            for p in FEEL:
+                ch = 0.0
+                for hits in itertools.product((True, False), repeat=len(unk)):
+                    w = 1.0
+                    call = {}
+                    for i, h in zip(unk, hits):
+                        w *= p if h else 1 - p
+                        call[i] = tru[i] if h else not tru[i]
+                    miss = {j: sum(says_of(sets[j], i) != call[i] for i in unk) for j in left}
+                    best = min(miss.values())
+                    pk = [j for j in left if miss[j] == best]
+                    ch += w * (ans in pk) / len(pk)
+                feel_k[min(k, 2)][p].append(ch)
+                if k == 0:
+                    feel_subj[qq['subject']][p].append(ch)
+
+
+def feel_row(d):
+    out = {'tries': len(d[FEEL[0]])}
+    for p in FEEL:
+        c = sum(d[p]) / len(d[p])
+        out[str(int(p * 100))] = {'chance': pct(c, 1), 'per10': guess_marks(c)}
+    return out
+
+
+combine['knowledge']['feel'] = {
+    'levels': [int(p * 100) for p in FEEL],
+    'by_known': [{'known': k, **feel_row(d)} for k, d in sorted(feel_k.items())],
+    'by_subject': sorted([{'subject': sb, **feel_row(d)} for sb, d in feel_subj.items() if len(d[FEEL[0]]) >= 20],
+                         key=lambda x: -x['60']['per10']),
+}
+
 # a slipped example another working trick would have caught
 for t in tricks:
     for e in t.get('examples_failed', []):
