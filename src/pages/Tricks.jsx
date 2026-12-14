@@ -861,6 +861,7 @@ function Marks({ m, score }) {
 // every trick in one group, subject by subject: marks per 10 questions, with how many questions each number rests on
 function TrickSubjects({ m, sign }) {
   const [g, setG] = useState('use')
+  const [pick, setPick] = useState(null)
   const count = {}
   for (const t of m.per_trick) for (const b of t.by_subject || []) count[b.subject] = (count[b.subject] || 0) + 1
   const subjects = Object.keys(count).filter((x) => x !== 'Misc').sort((a, b) => count[b] - count[a])
@@ -900,8 +901,34 @@ function TrickSubjects({ m, sign }) {
           </tbody>
         </table>
       </div>
+      {/* phones: one subject at a time instead of a wide table */}
+      <div className="tkl__tsubj-m">
+        <div className="tkb__chips tkl__tsubj-chips" role="tablist" aria-label="Subject">
+          {subjects.map((x) => (
+            <button key={x} type="button" role="tab" aria-selected={(pick || subjects[0]) === x}
+              onClick={(e) => { setPick(x); e.currentTarget.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' }) }}>{x}</button>
+          ))}
+        </div>
+        <p className="tkl__tsubj-head"><span>Trick</span><span>In {pick || subjects[0]}</span></p>
+        <ul className="tkl__tsubj-list">
+          {rows.map((t) => {
+            const cur = pick || subjects[0]
+            const c = (t.by_subject || []).find((b) => b.subject === cur)
+            const tone = (v, n) => `${n < 8 ? 'is-few ' : ''}${v >= 1 ? 'is-p' : v < 0 ? 'is-m' : ''}`
+            return (
+              <li key={t.id || t.trick}>
+                <span className="tkl__tsubj-name">{t.trick}
+                  <small>All subjects: <b className={tone(t.per10, t.questions)}>{sign(t.per10)}</b> on {t.questions} {qn(t.questions)}</small></span>
+                {c ? (
+                  <span className={`tkl__tsubj-val ${tone(c.per10, c.questions)}`}><b>{sign(c.per10)}</b><small>{c.questions} {qn(c.questions)}</small></span>
+                ) : <span className="tkl__tsubj-val is-none"><b>–</b><small>not used</small></span>}
+              </li>
+            )
+          })}
+        </ul>
+      </div>
       <p className="tk__note">
-        Scroll sideways for more subjects. Statement tricks: cross out what the trick rules out, then guess among what is left. Option-picking tricks: mark the option the trick picks.
+        <span className="tkl__tsubj-wide">Scroll sideways for more subjects. </span>Statement tricks: cross out what the trick rules out, then guess among what is left. Option-picking tricks: mark the option the trick picks.
         {noSub > 0 && ` ${noSub} ${noSub === 1 ? 'trick in this group has' : 'tricks in this group have'} no subject split yet, so only the all-subjects number is shown.`}
       </p>
     </>
