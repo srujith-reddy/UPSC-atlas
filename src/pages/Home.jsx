@@ -36,7 +36,7 @@ const OFFER = [
     items: [
       { to: '/prelims/pyq', icon: 'questions', title: 'Prelims PYQs & timed tests', tag: '5,400+ questions',
         text: 'Every UPSC Prelims GS and CSAT question from 1991 to 2026, by year, subject and topic. Practise with answers or take a test marked the UPSC way.' },
-      { to: '/prelims/tricks', icon: 'target', title: 'Elimination tricks, tested', tag: '43 tricks · New',
+      { to: '/prelims/tricks', icon: 'target', title: 'Elimination tricks, tested', tag: '47 tricks · New',
         text: 'Popular guessing tricks checked against every answer key since 2011: which work, which fail, and which option is right most often.' },
       { to: '/prelims/active-recall', icon: 'recall', title: 'Active Recall', tag: 'Chapter-wise',
         text: 'Questions that make you retrieve, not reread, so revision sticks.' },
@@ -76,7 +76,7 @@ const OFFER = [
 
 const FACTS = [
   ['5,400+', 'Prelims PYQs, 1991–2026'],
-  ['43', 'guessing tricks tested on real keys'],
+  ['47', 'guessing tricks tested on real keys'],
   ['India + World', 'interactive maps & games'],
   ['Free', 'no sign-up to start'],
 ]

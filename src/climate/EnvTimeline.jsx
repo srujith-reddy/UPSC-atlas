@@ -71,7 +71,7 @@ function useStored(key, initial, allowed) {
   return [v, setV]
 }
 // the timeline column narrows on smaller screens to leave room for the flowchart
-const tlWidth = (w) => (w >= 1400 ? 300 : w >= 1100 ? 240 : 200)
+const tlWidth = (w) => (w >= 1400 ? 300 : w >= 1100 ? 240 : w > 900 ? 200 : 132)
 function useTimelineWidth() {
   const [w, setW] = useState(() => tlWidth(window.innerWidth))
   useEffect(() => {
@@ -132,7 +132,10 @@ function Flow({ sel, via, select, close, size, arrows }) {
   const scroller = useRef(null)
   const chipsRef = useRef(null)
   // the track buttons slide with the chart when it scrolls sideways
-  const onScroll = (ev) => { if (chipsRef.current) chipsRef.current.style.transform = `translateX(${-ev.currentTarget.scrollLeft}px)` }
+  // (on phones the track buttons are their own scrolling row, so they stay put)
+  const onScroll = (ev) => { if (chipsRef.current && window.innerWidth > 900) chipsRef.current.style.transform = `translateX(${-ev.currentTarget.scrollLeft}px)` }
+  // phones show the timeline as a list; the flowchart is one tap away and scrolls sideways
+  const [mView, setMView] = useStored('env-mobile-view', 'list', ['list', 'flow'])
   const flowRef = useRef(null)
   const [flowW, setFlowW] = useState(0)
 
@@ -262,7 +265,7 @@ function Flow({ sel, via, select, close, size, arrows }) {
 
   let lastYear = null
   return (
-    <div className={`env-body ${sel ? 'has-detail' : ''}`}>
+    <div className={`env-body ${sel ? 'has-detail' : ''} ${mView === 'flow' ? 'is-mflow' : ''}`}>
       <div className="env-tools env-tools--flow" style={{ gridTemplateColumns: `${TL_W}px minmax(0, 1fr)` }}>
         <div className="env-tools__search">
           <input className="env-search" type="search" placeholder="Search events…" value={query} onChange={(e) => setQuery(e.target.value)} />
@@ -289,7 +292,13 @@ function Flow({ sel, via, select, close, size, arrows }) {
         )}
       </div>
 
-      <p className="env-hint">Tap an event to see why it happened and what it led to. The flowchart of links shows on wider screens.</p>
+      <div className="env-mview">
+        <div className="env-mview__seg" role="group" aria-label="How to show the timeline">
+          <button type="button" aria-pressed={mView === 'list'} className={mView === 'list' ? 'is-on' : ''} onClick={() => setMView('list')}>List</button>
+          <button type="button" aria-pressed={mView === 'flow'} className={mView === 'flow' ? 'is-on' : ''} onClick={() => setMView('flow')}>Flowchart</button>
+        </div>
+        <p className="env-hint">{mView === 'flow' ? 'Swipe sideways to see every track. Tap a box or a line to see why one led to the other.' : 'Tap an event to see why it happened and what it led to.'}</p>
+      </div>
       <div className={`env-main ${sel ? (minimised ? 'is-min' : 'is-open') : ''}`}>
       <div className={`env-scroll env-size--${size}`} ref={scroller} onScroll={onScroll}>
         <div className="env-heads" style={{ gridTemplateColumns: `${TL_W}px minmax(0, 1fr)`, minWidth: gridMin }}>

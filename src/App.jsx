@@ -41,11 +41,11 @@ const Planner = lazy(() => import('./planner/Planner.jsx'))
 const NotesPage = lazy(() => import('./notes/NotesPage.jsx'))
 
 const NAV = [
-  { to: '/prelims', label: 'Prelims' },
-  { to: '/mains', label: 'Mains' },
-  { to: '/essentials', label: 'Essentials' },
-  { to: '/notes', label: 'Notes' },
-  { to: '/about', label: 'About' },
+  { to: '/prelims', label: 'Prelims', hint: 'PYQs, tests, elimination tricks, planner' },
+  { to: '/mains', label: 'Mains', hint: 'GS I–IV, Essay and Optional syllabus' },
+  { to: '/essentials', label: 'Essentials', hint: 'Maps, timelines, practice' },
+  { to: '/notes', label: 'Notes', hint: 'Your notes and mistakes notebook' },
+  { to: '/about', label: 'About', hint: 'About UPSCAtlas' },
 ]
 
 export default function App() {
@@ -70,6 +70,15 @@ export default function App() {
   useEffect(() => { setFocus(false) }, [focusPage])
   useEffect(() => { try { localStorage.removeItem('upscatlas.focus') } catch { /* private mode */ } }, [])
   const toggleFocus = () => setFocus((on) => !on)
+  // phones: the main links sit in a menu; it closes on every page change and on Escape
+  const [menu, setMenu] = useState(false)
+  useEffect(() => { setMenu(false) }, [pathname])
+  useEffect(() => {
+    if (!menu) return
+    const onKey = (e) => { if (e.key === 'Escape') setMenu(false) }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [menu])
   useEffect(() => {
     const root = document.documentElement
     if (focusable && focus) root.dataset.focus = 'on'
@@ -93,8 +102,24 @@ export default function App() {
           {focusable && <FocusButton on={focus} toggle={toggleFocus} />}
           <ThemeSwitch />
           <Link to="/account" className="topnav__link topnav__account">{user ? <><span className="topnav__long">My progress</span><span className="topnav__short">Progress</span></> : 'Sign in'}</Link>
+          <MenuButton open={menu} toggle={() => setMenu((m) => !m)} />
         </nav>
+        {menu && (
+          <>
+            <nav className="mnav" id="mobile-menu" aria-label="Main menu">
+              {NAV.map((n) => (
+                <NavLink key={n.to} to={n.to} className={({ isActive }) => `mnav__link ${isActive ? 'is-active' : ''}`}>
+                  <span>{n.label}</span><small>{n.hint}</small>
+                </NavLink>
+              ))}
+              <NavLink to="/account" className={({ isActive }) => `mnav__link ${isActive ? 'is-active' : ''}`}>
+                <span>{user ? 'My progress' : 'Sign in'}</span><small>{user ? 'Your tests, notes and plan' : 'Save progress across devices'}</small>
+              </NavLink>
+            </nav>
+          </>
+        )}
       </header>
+      {menu && <button type="button" className="mnav__scrim" aria-label="Close menu" onClick={() => setMenu(false)} />}
       <CommandBar />
       <SupportPopup />
       <SignupNudge />
@@ -169,6 +194,17 @@ function FocusButton({ on, toggle }) {
           : <path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" />}
       </svg>
       <span className="focus-switch__t">{on ? 'Exit focus' : 'Focus'}</span>
+    </button>
+  )
+}
+
+function MenuButton({ open, toggle }) {
+  return (
+    <button type="button" className={`menu-switch${open ? ' is-on' : ''}`} onClick={toggle} aria-expanded={open} aria-controls="mobile-menu"
+      aria-label={open ? 'Close menu' : 'Open menu'}>
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden>
+        {open ? <path d="M6 6l12 12M18 6L6 18" /> : <path d="M4 7h16M4 12h16M4 17h16" />}
+      </svg>
     </button>
   )
 }

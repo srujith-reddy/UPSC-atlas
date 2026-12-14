@@ -852,6 +852,58 @@ for it in past['practice']:
     it['before'] = PAST[it['q']][1]
 tricks.append(past)
 
+# ------------------------------------------------ plain titles
+# What each trick is called on the page: plain words a first-time reader understands. Applied at the very end, to every
+# copy of each title in the output (cards, marks, combinations, examples).
+SIMPLE = {
+    'extremes': '“Only”, “all”, “never” usually mean wrong',
+    'soft-tone': '“May”, “can”, “generally” usually mean right',
+    'many-facts': 'A statement packed with facts is a little riskier',
+    'geo-directions': 'North/south or east/west mix-ups: not a useful sign',
+    'ministries': 'The wrong ministry for a scheme is a common trap',
+    'exact-data': 'Exact numbers tell you nothing',
+    'range-data': '“About” or “up to” does not mean right',
+    'contradictory': 'Two statements that clash can’t both be right',
+    'pair-count': 'In match-the-pairs, usually about two pairs are right',
+    'endemic': '“Found only in” or “native to” is usually wrong',
+    'best-describes': '“Which best describes”: pick the broader answer',
+    'counter-question': '“Does not contain X”: check the opposite',
+    'odd-one-history': 'History: the least-known option is not the answer',
+    'trend-words': '“Steadily rising” or “always falling” is wrong',
+    'polity-offices': 'PM / President / Governor mix-ups: not a useful sign',
+    'constitution-defines': '“The Constitution defines X” is often wrong',
+    'polity-negative': 'Polity “cannot” or “does not”: not a useful sign',
+    'polity-organic': 'Polity: sounding like the law’s exact words is a trap',
+    'tech-can': 'New tech “can do X”: not a useful sign',
+    'binding': '“Legally binding” international deals: often wrong',
+    'soft-ir': 'Global bodies that “encourage” or “promote”: not a useful sign',
+    'favourites': 'UPSC’s favourite topics',
+    'motto-theme': 'Mottos and themes are often wrong',
+    'word-association': 'Same word in question and option: not a useful sign',
+    'percentages': 'Statements with percentages are usually wrong',
+    'membership': '“X is a member of Y” is often wrong',
+    'superlatives': '“First”, “largest”, “highest”: not a useful sign',
+    'examples': 'Statements with “such as” are often right',
+    'origin': '“Originated in” is often wrong',
+    'connectors': 'Two facts joined by “while” or “but”: often wrong',
+    'contemporaries': '“Lived at the same time” is often wrong',
+    'imf-world-bank': 'IMF and World Bank jobs swapped',
+    'un-credit': 'Something credited to the UN: check it',
+    'rbi-sebi': 'RBI and SEBI jobs swapped',
+    'mirror-options': 'Two options that look alike: not a useful sign',
+    'eu': 'European Union as the answer',
+    'tech-all': 'New technology: “all of the above” is often right',
+    'option-count-3': 'A statement in 3 of the 4 options is probably right',
+    'option-count-1': 'A statement in only 1 option is probably wrong',
+    'long-statements': 'Long statements: not a useful sign',
+    'pairs-coin': 'Matched pairs are right only half the time: check each',
+    'shortest-option': 'The shortest option: a tiny edge',
+    'odd-option': 'The option that looks different is a trap',
+    'term-a': '“What does this term mean?”: (a) is right a bit more often',
+    'detail-names': 'Full names and exact details: not a useful sign',
+    'longest-name': 'The longest name in the options: not a useful sign',
+    'past-answer': 'An old PYQ’s answer is often right again',
+}
 # ------------------------------------------------ combining tricks
 TID = {t['id']: t for t in tricks}
 truth = {(x['q'], x['i']): x['true'] for x in S}
@@ -1107,7 +1159,19 @@ for t in tricks:
     else:
         continue
     if n:
-        per_trick.append({'trick': t['title'], 'group': g, **marks(n, p)})
+        # the same sum inside each subject (only subjects where the trick fired at least 3 times)
+        subj = []
+        if PRED.get(t['id']):
+            for sub in sorted({byid[q]['subject'] for q, _ in PRED[t['id']]}):
+                sn, sp = expected([t['id']], 'cut', sub)
+                if sn >= 3 and sub != 'Misc':
+                    subj.append({'subject': sub, **marks(sn, sp)})
+        elif t.get('unit') == 'questions':
+            for s_, sn, sr in t.get('by_subject') or []:
+                if sn >= 3 and s_ != 'Misc':
+                    subj.append({'subject': s_, **marks(sn, sn * sr / 100 / (2 if t.get('predicts') == 'one of the pair' else 1))})
+        subj.sort(key=lambda x: -(x['per10'] or 0))
+        per_trick.append({'id': t['id'], 'trick': t['title'], 'group': g, **marks(n, p), 'by_subject': subj})
 per_trick.sort(key=lambda x: -(x['per10'] or 0))
 combine['marks'] = {'right': RIGHT, 'wrong': round(WRONG, 2), 'groups': ev, 'per_trick': per_trick}
 
@@ -1179,6 +1243,133 @@ combine['knowledge'] = {
     'by_subject_one': sorted([{'subject': sb, 'tries': len(v), 'chance': pct(sum(v) / len(v), 1), 'per10': guess_marks(sum(v) / len(v))}
                               for sb, v in by_subj_k1.items() if len(v) >= 30], key=lambda x: -x['chance']),
 }
+
+# knowledge + "lean true": you are sure of some statements and call every other statement true (or, to compare, false).
+# Of the options that agree with what you know, mark the one that calls the most of the other statements true (or
+# false); a tie means a random pick among the tied options. Every way of knowing k of n statements is tried.
+FILL = ('true', 'false', 'random')
+
+
+def fill_pick(left, lean):
+    """left: [(option index, how many of the unknown statements it calls true)]; returns the options you'd pick between."""
+    if lean == 'random':
+        return [j for j, _ in left]
+    best = max(t for _, t in left) if lean == 'true' else min(t for _, t in left)
+    return [j for j, t in left if t == best]
+
+
+fill_rows = collections.defaultdict(lambda: {x: [] for x in FILL})          # (fmt, n, k) -> lean -> chances
+fill_k = collections.defaultdict(lambda: {x: [] for x in FILL})             # (fmt, k) -> lean -> chances, all n together
+fill_subj = collections.defaultdict(lambda: {x: [] for x in FILL})          # subject -> ... (which, sure of 1)
+fill_year = collections.defaultdict(lambda: {x: [] for x in FILL})          # period start -> ... (which, sure of 1 or more)
+fill_allt = collections.Counter()                                           # unknown statements all true? (which, k>=1)
+fill_ex = []
+for q, r in QS.items():
+    qq = byid[q]
+    if r['kind'] in ('statements', 'pairs'):
+        n = r['n']
+        sets = [option_set(o, n) for o in qq['options']]
+        if any(st is None for st in sets) or n < 2 or n > 4:
+            continue
+        tru = {i: v for i, (_, v) in enumerate(r['items'])}
+        says_of = lambda st, i: ((i + 1) in st) != r['neg']
+        fmt = 'which'
+    elif r['kind'] in ('count', 'pairs-count'):
+        n = r['n']
+        cnt = [count_option(o, n) for o in qq['options']]
+        if any(c is None for c in cnt) or n < 2 or n > 4 or len(r.get('items', [])) != n:
+            continue
+        tru = {i: v for i, (_, v) in enumerate(r['items'])}
+        fmt = 'howmany'
+    else:
+        continue
+    ans = ANS[qq['answer']]
+    for k in range(0, n):
+        for known in itertools.combinations(range(n), k):
+            unk = [i for i in range(n) if i not in known]
+            if fmt == 'which':
+                left = [(j, sum(says_of(st, i) for i in unk)) for j, st in enumerate(sets) if all(says_of(st, i) == tru[i] for i in known)]
+            else:
+                t_known = sum(tru[i] for i in known)
+                left = [(j, c - t_known) for j, c in enumerate(cnt) if t_known <= c <= t_known + len(unk)]
+            if not any(j == ans for j, _ in left):
+                continue
+            for lean in FILL:
+                pk = fill_pick(left, lean)
+                ch = (ans in pk) / len(pk)
+                fill_rows[(fmt, n, k)][lean].append(ch)
+                fill_k[(fmt, min(k, 2))][lean].append(ch)
+                if fmt == 'which' and k == 1:
+                    fill_subj[qq['subject']][lean].append(ch)
+                if fmt == 'which' and k >= 1:
+                    fill_year[2011 + (qq['year'] - 2011) // 4 * 4][lean].append(ch)
+            if fmt == 'which' and k >= 1:
+                fill_allt[all(tru[i] for i in unk)] += 1
+                pt = fill_pick(left, 'true')
+                if k == 1 and n == 3 and len(left) > 1 and len(fill_ex) < 40 and not r['neg']:
+                    fill_ex.append({'q': q, 'year': qq['year'], 'known': known[0], 'left': [j for j, _ in left], 'pick': pt,
+                                    'right': ans in pt and len(pt) == 1})
+
+
+def fill_stat(d):
+    out = {}
+    for lean in FILL:
+        ps = d[lean]
+        p = sum(ps) / len(ps) if ps else 0
+        out[lean] = {'chance': pct(p, 1), 'per10': guess_marks(p)}
+    out['tries'] = len(d['true'])
+    return out
+
+
+fill = {
+    # "how many" questions are left out here: their key gives only the count, so the statement-by-statement truth is
+    # known mostly when all or none are correct, which would flatter "call the rest true". They get their own check below.
+    'rows': [{'format': f, 'n': n, 'known': k, **fill_stat(d)} for (f, n, k), d in sorted(fill_rows.items()) if len(d['true']) >= 20 and f == 'which'],
+    'by_known': [{'format': f, 'known': k, **fill_stat(d)} for (f, k), d in sorted(fill_k.items()) if f == 'which'],
+    'by_subject': sorted([{'subject': sb, **fill_stat(d)} for sb, d in fill_subj.items() if len(d['true']) >= 30],
+                         key=lambda x: -x['true']['per10']),
+    'by_year': [{'from': y, 'to': min(y + 3, 2026), **fill_stat(d)} for y, d in sorted(fill_year.items())],
+    'rest_all_true': pct(fill_allt[True], sum(fill_allt.values())),
+}
+# one worked example where leaning true picks the answer among the options your one sure fact leaves, and one where it doesn't
+ex_ok = next((e for e in sorted(fill_ex, key=lambda e: -e['year']) if e['right']), None)
+ex_bad = next((e for e in sorted(fill_ex, key=lambda e: -e['year']) if not (e['pick'] and ANS[byid[e['q']]['answer']] in e['pick'])), None)
+fill['examples'] = []
+for e, ok in ((ex_ok, True), (ex_bad, False)):
+    if not e:
+        continue
+    q, r = byid[e['q']], QS[e['q']]
+    fill['examples'].append({'q': e['q'], 'year': e['year'], 'ok': ok, 'stem': r.get('stem', '') or q['stem'].split('\n')[0],
+                             'statements': [{'text': t, 'true': v} for t, v in r['items']], 'options': q['options'],
+                             'known': e['known'], 'left': e['left'], 'pick': e['pick'], 'answer': ANS[q['answer']]})
+# "how many are correct" questions: the key gives only the count, so check every one of them for the top count
+hm = collections.defaultdict(lambda: [0, 0, 0])   # n -> [questions, answer is "all n", answer is the top count offered]
+hm_dist = collections.defaultdict(collections.Counter)   # n -> answer count -> questions
+hm_year = collections.defaultdict(lambda: [0, 0])
+for q, r in QS.items():
+    if r['kind'] not in ('count', 'pairs-count'):
+        continue
+    qq = byid[q]
+    n = r['n']
+    cnt = [count_option(o, n) for o in qq['options']]
+    if any(c is None for c in cnt) or not 2 <= n <= 5:
+        continue
+    a = cnt[ANS[qq['answer']]]
+    hm[n][0] += 1
+    hm_dist[n][a] += 1
+    hm[n][1] += a == n
+    hm[n][2] += a == max(cnt)
+    y = 2011 + (qq['year'] - 2011) // 4 * 4
+    hm_year[y][0] += 1
+    hm_year[y][1] += a == max(cnt)
+tot = [sum(v[i] for v in hm.values()) for i in range(3)]
+fill['howmany_all'] = {
+    'questions': tot[0], 'all': pct(tot[1], tot[0]), 'top': pct(tot[2], tot[0]), 'top_n': tot[2], 'top_per10': guess_marks(tot[2] / tot[0]) if tot[0] else None,
+    'by_n': [{'n': n, 'questions': v[0], 'all': pct(v[1], v[0]), 'top': pct(v[2], v[0]), 'per10': guess_marks(v[2] / v[0]),
+              'dist': [[c, hm_dist[n][c]] for c in range(n + 1)]} for n, v in sorted(hm.items()) if v[0] >= 5],
+    'by_year': [{'from': y, 'to': min(y + 3, 2026), 'questions': v[0], 'top': pct(v[1], v[0]), 'per10': guess_marks(v[1] / v[0])} for y, v in sorted(hm_year.items())],
+}
+combine['knowledge']['fill'] = fill
 
 # a slipped example another working trick would have caught
 for t in tricks:
@@ -1673,7 +1864,12 @@ for t in tricks:
         t['extra_line'] = (t.get('extra_line', '') + ' ' + line).strip()
 
 out = {'meta': meta, 'tricks': tricks, 'new': new, 'final': final, 'combine': combine}
-json.dump(out, open('public/data/pyq/tricks.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+text = json.dumps(out, ensure_ascii=False, separators=(',', ':'))
+for t in out['tricks']:
+    if t['id'] in SIMPLE and t['title'] != SIMPLE[t['id']]:
+        was_t, now_t = json.dumps(t['title'], ensure_ascii=False), json.dumps(SIMPLE[t['id']], ensure_ascii=False)
+        text = text.replace(was_t, now_t)
+open('public/data/pyq/tricks.json', 'w', encoding='utf-8').write(text)
 for t in tricks:
     e = t.get('elim', {})
     print(f"{t['num']:>2} {t['id']:<20} n={t['n']:<4} held={t['rate']}% base={t['base']} {t['verdict']:<8} "
