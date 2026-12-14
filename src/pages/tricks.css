@@ -771,3 +771,12 @@
   .tkr__bar { grid-column: 1; grid-row: 3; }
   .tkr__marks { grid-row: 4; }
 }
+
+/* step-by-step and practice buttons on every row, no need to open the trick */
+.tkr__actions { margin: 0; padding: 0 14px 13px 18px; }
+.tkr__actions .btn { font-size: 13px; padding: 7px 12px; }
+.tkr.is-open .tkr__actions { padding-bottom: 4px; }
+@media (max-width: 720px) { .tkr__actions { padding: 0 12px 12px 15px; } }
+.tkr .tkr__actions { flex-wrap: nowrap; gap: 6px; }
+.tkr .tkr__actions .btn { margin: 0; font-size: 12.5px; padding: 6px 11px; min-height: 0; white-space: nowrap; }
+@media (max-width: 380px) { .tkr .tkr__actions .btn { font-size: 12px; padding: 6px 8px; } }

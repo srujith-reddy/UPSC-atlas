@@ -299,6 +299,8 @@ function Basics({ meta, ext, rng }) {
 // one trick as a single line; tap to open the full card under it
 function TrickRow({ t, open, toggle, sub, subMarks, ...card }) {
   const d = VERDICT[t.verdict] || VERDICT.weak
+  const pr = t.practice?.length || 0
+  const { walk, setWalk, onPractise } = card
   const rate = sub ? sub[2] : t.rate
   const n = sub ? sub[1] : t.n
   const beat = rate != null && t.base != null && !sub ? rate - t.base : null
@@ -331,7 +333,18 @@ function TrickRow({ t, open, toggle, sub, subMarks, ...card }) {
           </span>
         )}
       </button>
-      {open && <TrickCard t={t} bare {...card} />}
+      {(t.walk || pr > 0) && (
+        <div className="tkl__actions tkr__actions">
+          {t.walk && <button type="button" className="btn btn--primary tkl__walk-btn" onClick={() => setWalk({})}>▶ Show me step by step</button>}
+          {pr > 0 && (
+            <button type="button" className="btn tkl__try" onClick={onPractise}>
+              {d.group === 'skip' ? `See where it fails on ${pr} PYQ${pr > 1 ? 's' : ''} →` : `Try it on ${pr} PYQ${pr > 1 ? 's' : ''} →`}
+            </button>
+          )}
+        </div>
+      )}
+      {open && <TrickCard t={t} bare noActions {...card} walk={null} />}
+      {walk && <Walkthrough t={t} group={d.group} step={walk.step || 0} setStep={(f) => setWalk({ step: typeof f === 'function' ? f(walk.step || 0) : f })} onClose={() => setWalk(null)} />}
     </li>
   )
 }
@@ -567,7 +580,7 @@ function Example({ t }) {
       ) : (
         <p>“{e.text.length > 200 ? `${e.text.slice(0, 198)}…` : e.text}”<br />
           <span className="tkl__ex-out">The trick says {t.predicts}. Answer key: <b>{e.true ? 'correct' : 'wrong'}</b>.</span>
-          {e.caught_by?.length > 0 && <span className="tkl__ex-save">But “{e.caught_by[0]}” gets it right. See “When two tricks disagree” below.</span>}</p>
+          {e.caught_by?.length > 0 && <span className="tkl__ex-save">But “{e.caught_by[0]}” gets it right. See “When two tricks say opposite things” below.</span>}</p>
       )}
     </figure>
   )
@@ -1199,7 +1212,7 @@ function Overlap({ o, score, byYear }) {
       <ul className="tkl__rules">
         <li><b>One trick is a hint; two agreeing tricks are much stronger.</b> One trick alone was right {Math.round(o.one.rate)}% of the time; two agreeing on the same statement, {Math.round(o.agree.rate)}%.</li>
         <li><b>Score the options, don’t cut with every trick.</b> Give +1 or −1 per trick, pick the top score. Cutting with every trick threw out the answer far more often.</li>
-        <li><b>When two tricks disagree, neither wins by default.</b> Those statements were true only {Math.round(o.clash.rate_true)}% of the time. Check “When two tricks disagree” below for the pair you have; if it isn’t listed, judge the fact.</li>
+        <li><b>When two tricks disagree, neither wins by default.</b> Those statements were true only {Math.round(o.clash.rate_true)}% of the time. Check “When two tricks say opposite things” below for the pair you have; if it isn’t listed, judge the fact.</li>
         <li><b>Even agreeing tricks miss about 1 time in {Math.max(2, Math.round(100 / (100 - o.agree.rate)))}.</b> If you actually know the fact, the fact wins.</li>
         <li><b>Flip it for “NOT correct” questions.</b> The statements the tricks call false are the ones the answer should include.</li>
         {rates.length > 1 && <li><b>Scoring is uneven from period to period.</b> The best-scored option was right between {Math.min(...rates)}% and {Math.max(...rates)}% of the time
@@ -1226,7 +1239,7 @@ function Verdict({ v }) {
   return <span className={`tk__v tk__v--${d.tone}`}>{d.label}</span>
 }
 
-function TrickCard({ t, bare, marksOf, onPractise, walk, setWalk }) {
+function TrickCard({ t, bare, noActions, marksOf, onPractise, walk, setWalk }) {
   const pr = t.practice?.length || 0
   const d = VERDICT[t.verdict] || VERDICT.weak
   const thing = t.unit === 'questions' ? 'questions' : 'statements'
@@ -1314,14 +1327,14 @@ function TrickCard({ t, bare, marksOf, onPractise, walk, setWalk }) {
         </div>
       </details>
 
-      <div className="tkl__actions">
+      {!noActions && <div className="tkl__actions">
         {t.walk && <button type="button" className="btn btn--primary tkl__walk-btn" onClick={() => setWalk({})}>▶ Show me step by step</button>}
         {pr > 0 && (
           <button type="button" className="btn tkl__try" onClick={onPractise}>
             {d.group === 'skip' ? `See where it fails on ${pr} PYQ${pr > 1 ? 's' : ''} →` : `Try it on ${pr} PYQ${pr > 1 ? 's' : ''} →`}
           </button>
         )}
-      </div>
+      </div>}
       {walk && <Walkthrough t={t} group={d.group} step={walk.step || 0} setStep={(f) => setWalk({ step: typeof f === 'function' ? f(walk.step || 0) : f })} onClose={() => setWalk(null)} />}
     </article>
   )
