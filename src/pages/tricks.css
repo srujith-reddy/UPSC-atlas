@@ -680,3 +680,13 @@
 .tkf__bar { display: block; height: 6px; margin: 4px 0 2px; border-radius: 3px; background: var(--surface-2); overflow: hidden; }
 .tkf__bar em { display: block; height: 100%; background: var(--tk-ok); border-radius: 3px; }
 @media (max-width: 720px) { .tkf__cards { grid-template-columns: 1fr; } }
+.tkl__th-sub { display: block; font-weight: 400; font-size: 11px; color: var(--text-3); }
+.tkl__marks .tkl__view { margin: 4px 0 10px; }
+.tkl__marks-tsubj { overflow-x: auto; }
+.tkl__marks-tsubj table { min-width: 1100px; }
+.tkl__marks-tsubj th, .tkl__marks-tsubj td { white-space: nowrap; }
+.tkl__marks-tsubj thead th { font-size: 12px; }
+.tkl__marks-tsubj th[scope="row"] { position: sticky; left: 0; z-index: 1; min-width: 220px; max-width: 280px; white-space: normal; font-weight: 500; font-size: 13px;
+  text-align: left; background: var(--bg); box-shadow: 1px 0 0 var(--line); }
+.tkl__marks-tsubj thead th:first-child { position: sticky; left: 0; z-index: 2; background: var(--bg); }
+.tkl__marks-tsubj td.is-all { background: var(--surface); }

@@ -751,6 +751,7 @@ function Marks({ m, score }) {
     ['use', 'Use these'], ['careful', 'Be careful'], ['skip', 'Last resort'], ['unclear', 'High risk'],
   ].filter(([k]) => g[k]?.cut?.questions)
   const [grp, setGrp] = useState('use')
+  const [subjView, setSubjView] = useState('trick')
   const sign = (v) => (v > 0 ? `+${v.toFixed(1)}` : v.toFixed(1))
   return (
     <section className="tkl__marks" id="marks">
@@ -822,6 +823,11 @@ function Marks({ m, score }) {
       {m.by_subject?.length > 0 && (
         <>
           <h3 className="tkl__marks-h">Subject by subject</h3>
+          <div className="tkl__view" role="tablist" aria-label="Rows">
+            <button type="button" role="tab" aria-selected={subjView === 'trick'} onClick={() => setSubjView('trick')}>Each trick</button>
+            <button type="button" role="tab" aria-selected={subjView === 'group'} onClick={() => setSubjView('group')}>Each group</button>
+          </div>
+          {subjView === 'trick' ? <TrickSubjects m={m} sign={sign} /> : <>
           <p className="tk__sub">Marks per 10 statement questions for each group, in each subject. The small number is how many questions it is based on; pale cells rest on fewer than 15, so read them as noise.</p>
           <div className="tkl__overlap-table tkl__marks-subj">
             <table>
@@ -845,9 +851,60 @@ function Marks({ m, score }) {
             </table>
           </div>
           <SubjectSay rows={m.by_subject} sign={sign} />
+          </>}
         </>
       )}
     </section>
+  )
+}
+
+// every trick in one group, subject by subject: marks per 10 questions, with how many questions each number rests on
+function TrickSubjects({ m, sign }) {
+  const [g, setG] = useState('use')
+  const count = {}
+  for (const t of m.per_trick) for (const b of t.by_subject || []) count[b.subject] = (count[b.subject] || 0) + 1
+  const subjects = Object.keys(count).filter((x) => x !== 'Misc').sort((a, b) => count[b] - count[a])
+  const rows = m.per_trick.filter((t) => t.group === g)
+  const noSub = rows.filter((t) => !t.by_subject?.length).length
+  return (
+    <>
+      <p className="tk__sub">
+        Marks per 10 questions for each trick, in each subject (+2 right, −0.67 wrong). The small number is how many questions it rests on. Pale cells rest on fewer than 8,
+        so read them as noise; a dash means the trick never came up in that subject.
+      </p>
+      <div className="tkl__sbs-tabs" role="tablist" aria-label="Trick groups">
+        {GROUP_TABS.map(([k, label]) => (
+          <button key={k} type="button" role="tab" aria-selected={g === k} onClick={() => setG(k)}>{label}<span>{m.per_trick.filter((x) => x.group === k).length}</span></button>
+        ))}
+      </div>
+      <div className="tkl__overlap-table tkl__marks-subj tkl__marks-tsubj">
+        <table>
+          <thead>
+            <tr><th scope="col">Trick</th><th scope="col">All subjects</th>{subjects.map((x) => <th key={x} scope="col">{x}</th>)}</tr>
+          </thead>
+          <tbody>
+            {rows.map((t) => {
+              const by = Object.fromEntries((t.by_subject || []).map((b) => [b.subject, b]))
+              return (
+                <tr key={t.id || t.trick}>
+                  <th scope="row">{t.trick}</th>
+                  <td className={`is-all ${t.questions < 8 ? 'is-few ' : ''}${t.per10 >= 1 ? 'is-p' : t.per10 < 0 ? 'is-m' : ''}`}><b>{sign(t.per10)}</b> <small>{t.questions}</small></td>
+                  {subjects.map((x) => {
+                    const c = by[x]
+                    if (!c) return <td key={x} className="is-none">–</td>
+                    return <td key={x} className={`${c.questions < 8 ? 'is-few ' : ''}${c.per10 >= 1 ? 'is-p' : c.per10 < 0 ? 'is-m' : ''}`}><b>{sign(c.per10)}</b> <small>{c.questions}</small></td>
+                  })}
+                </tr>
+              )
+            })}
+          </tbody>
+        </table>
+      </div>
+      <p className="tk__note">
+        Scroll sideways for more subjects. Statement tricks: cross out what the trick rules out, then guess among what is left. Option-picking tricks: mark the option the trick picks.
+        {noSub > 0 && ` ${noSub} ${noSub === 1 ? 'trick in this group has' : 'tricks in this group have'} no subject split yet, so only the all-subjects number is shown.`}
+      </p>
+    </>
   )
 }
 
@@ -890,7 +947,7 @@ function Knowledge({ k, use }) {
       </div>
       <div className="tkl__overlap-table">
         <table>
-          <thead><tr><th scope="col">Statements in the question</th><th scope="col">You are sure of</th><th scope="col">Chance of getting it right</th>{fmt === 'which' && <th scope="col">Answer found outright</th>}<th scope="col">Marks per 10</th></tr></thead>
+          <thead><tr><th scope="col">Statements in the question</th><th scope="col">You are sure of</th><th scope="col">Chance of getting it right</th>{fmt === 'which' && <th scope="col">Only the answer left<small className="tkl__th-sub">no guess needed</small></th>}<th scope="col">Marks per 10</th></tr></thead>
           <tbody>
             {ns.map((n) => rows.filter((r) => r.n === n).map((r, j) => (
               <tr key={`${n}-${r.known}`} className={j === 0 ? 'is-first' : ''}>
@@ -904,7 +961,7 @@ function Knowledge({ k, use }) {
           </tbody>
         </table>
       </div>
-      <p className="tk__note">{fmt === 'which' && '“Answer found outright” is how often what you know leaves only one option. '}The chance assumes you guess at random among whatever is left.</p>
+      <p className="tk__note">{fmt === 'which' && '“Only the answer left”: how often the statements you are sure of rule out the other three options, so you can mark the answer without guessing. '}The chance assumes you guess at random among whatever is left.</p>
 
       <div className="tkl__marks-say">
         {fmt === 'which' ? (
