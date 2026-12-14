@@ -5,6 +5,7 @@ import Spinner from '../Spinner.jsx'
 import { QuestionTable, noteMistake } from './Pyq.jsx'
 import AnswerPatterns from './AnswerPatterns.jsx'
 import './tricks.css'
+import './tricks2026.css'
 
 // Prelims elimination tricks, each tested against every CSE Prelims GS question since 2011.
 // The numbers come from scripts/analyse_tricks.py (public/data/pyq/tricks.json).
@@ -98,6 +99,10 @@ export default function Tricks() {
           <span><b>{inTab('use').length}</b> that work</span>
           <span><b>{inTab('unclear').length}</b> high risk</span>
         </div>
+        <Link className="t26-link" to="/prelims/tricks/2026">
+          <span><b>Can tricks alone solve the 2026 paper?</b><small>All 100 questions worked out step by step, using only these tricks.</small></span>
+          <span aria-hidden="true">→</span>
+        </Link>
       </section>
 
       <SectionNav />
