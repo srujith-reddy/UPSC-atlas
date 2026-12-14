@@ -1,5 +1,5 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
-import { Link, useNavigationType } from 'react-router-dom'
+import { createContext, useContext, useEffect, useMemo, useRef, useState } from 'react'
+import { Link, useLocation, useNavigate, useNavigationType } from 'react-router-dom'
 import { useHistoryView } from '../useRouteScroll.js'
 import Spinner from '../Spinner.jsx'
 import { QuestionTable, noteMistake } from './Pyq.jsx'
@@ -30,13 +30,26 @@ const LETTER = ['a', 'b', 'c', 'd']
 const qn = (n) => (n === 1 ? 'question' : 'questions')
 const times = (n) => (n === 1 ? 'time' : 'times')
 
-// the page's sections, in reading order; the bar at the top jumps between them
-const SECTIONS = [
-  ['basics', 'Start here'], ['tricks', 'All tricks'], ['combine', 'Two tricks, one question'], ['marks', 'Marks from tricks'],
-  ['knowledge', 'Knowing one statement'], ['lean-true', 'Guess the rest as true?'], ['answers', 'Is (a), (b), (c) or (d) luckier?'],
-  ['if-upsc-changes', 'If UPSC changes'], ['practice', 'Practise'],
+// the page is read one chapter at a time, in three parts; ?c=<id> in the URL says which, so Back and links work
+const CHAPTERS = [
+  { id: 'start', part: 'The tricks', label: 'The short version', blurb: 'What works, what doesn’t, in two minutes' },
+  { id: 'tricks', part: 'The tricks', label: 'All tricks, tested', blurb: 'Every trick with its score, by result or by subject' },
+  { id: 'practice', part: 'The tricks', label: 'Practise on PYQs', blurb: 'Real questions where a trick gets you there' },
+  { id: 'combine', part: 'In the exam hall', label: 'Two tricks, one question', blurb: 'Score the options, don’t cut with every trick' },
+  { id: 'knowledge', part: 'In the exam hall', label: 'Knowing one statement', blurb: 'What partial knowledge is worth' },
+  { id: 'lean-true', part: 'In the exam hall', label: 'Guess the rest as true?', blurb: 'When you are sure of some statements' },
+  { id: 'marks', part: 'The evidence', label: 'Marks from tricks alone', blurb: 'Group by group, trick by trick, subject by subject' },
+  { id: 'answers', part: 'The evidence', label: 'Is any letter luckier?', blurb: 'Answer patterns by question type' },
+  { id: 'if-upsc-changes', part: 'The evidence', label: 'If UPSC changes', blurb: 'What would break, and how to stay safe' },
 ]
-const SEC_NUM = (id) => SECTIONS.findIndex(([k]) => k === id) + 1
+const PARTS = [...new Set(CHAPTERS.map((c) => c.part))]
+// links between chapters: <ToChapter to="marks">…</ToChapter>
+const GoTo = createContext(() => {})
+function ToChapter({ to, children }) {
+  const go = useContext(GoTo)
+  return <a href={`?c=${to}`} className="tkc__xref" onClick={(e) => { e.preventDefault(); go(to) }}>{children}</a>
+}
+const chapterName = (id) => CHAPTERS.find((c) => c.id === id)?.label
 
 export default function Tricks() {
   const [data, setData] = useState(null)
@@ -52,6 +65,22 @@ export default function Tricks() {
   // null | { kind: 'walk', id, step } | { kind: 'practice' | 'newp', id, idx, cut, shown } | { kind: 'mixed', idx, cut, shown }
   const [open, setOpen] = useHistoryView('tricks-open', null)
   const returning = useNavigationType() === 'POP' && (window.history.state?.idx ?? 0) > 0
+  const { search, hash } = useLocation()
+  const navigate = useNavigate()
+  const topRef = useRef(null)
+  const asked = new URLSearchParams(search).get('c')
+  // old links to a section (#marks, #knowledge…) still land on the right chapter
+  const fromHash = CHAPTERS.find((c) => `#${c.id}` === hash)?.id
+  const sec = CHAPTERS.some((c) => c.id === asked) ? asked : fromHash || (hash.startsWith('#trick-') ? 'tricks' : 'start')
+  const go = (id) => {
+    if (id === sec) return
+    navigate({ search: id === 'start' ? '' : `?c=${id}` }, { state: { keepScroll: true } })
+    // the chapter starts at the top of the reading area, not the top of the page
+    requestAnimationFrame(() => {
+      const el = topRef.current
+      if (el) window.scrollTo({ top: Math.max(0, el.getBoundingClientRect().top + window.scrollY - 72), behavior: 'instant' })
+    })
+  }
   useEffect(() => {
     fetch('/data/pyq/tricks.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : Promise.reject())).then(setData).catch(() => setError(true))
   }, [])
@@ -83,30 +112,24 @@ export default function Tricks() {
     walk: open?.kind === 'walk' && open.id === t.id ? open : null,
     setWalk: (w) => setOpen(w ? { kind: 'walk', id: t.id, step: 0, ...w } : null),
   })
-  return (
-    <div className="page tk tk--lite">
-      <section className="hero hero--sm">
-        <p className="eyebrow"><Link to="/prelims">Prelims</Link> · Elimination tricks</p>
-        <h1 className="display">Which Prelims tricks actually work?</h1>
-        <p className="lede">
-          We took {data.tricks.length} popular guessing tricks and checked each one against every UPSC answer key from {meta.years[0]} to {meta.years[1]}.
-          Here’s what holds up, what doesn’t, and PYQs to practise on.
-        </p>
-        <div className="tkl__stats">
-          <span><b>{meta.questions.toLocaleString('en-IN')}</b> PYQs checked</span>
-          <span><b>{data.tricks.length}</b> tricks tested</span>
-          <span><b>{inTab('use').length}</b> that work</span>
-          <span><b>{inTab('unclear').length}</b> high risk</span>
-        </div>
-      </section>
+  // open one trick in "All tricks"
+  const showTrick = (t) => {
+    setBy('result'); setTab(VERDICT[t.verdict].group); setRow(t.id); go('tricks')
+    setTimeout(() => {
+      const el = document.getElementById(`trick-${t.id}`)
+      if (el) window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 90, behavior: 'smooth' })
+    }, 80)
+  }
+  const has = (id) => id !== 'combine' && id !== 'marks' && id !== 'knowledge' && id !== 'lean-true' ? true
+    : id === 'combine' ? !!data.combine : id === 'marks' ? !!data.combine?.marks : id === 'knowledge' ? !!data.combine?.knowledge : !!data.combine?.knowledge?.fill
+  const chapters = CHAPTERS.filter((c) => has(c.id))
+  const at = Math.max(0, chapters.findIndex((c) => c.id === sec))
+  const ch = chapters[at]
 
-      <SectionNav />
-
-      <Sec id="basics" title="Start here: what the numbers mean">
-        <Basics meta={meta} ext={ext} rng={rng} />
-      </Sec>
-
-      <Sec id="tricks" title={`All ${data.tricks.length} tricks, tested`} sub="See them sorted from “works” to “don’t use”, or pick a subject to see which ones work there. Tap any trick to open it.">
+  const body = {
+    start: () => <ShortVersion data={data} inTab={inTab} showTrick={showTrick} startPractice={() => { go('practice') }} />,
+    tricks: () => (
+      <>
         <div className="tkl__viewrow">
           <div className="tkl__view" role="tablist" aria-label="How to list the tricks">
             <button type="button" role="tab" aria-selected={by === 'result'} onClick={() => setBy('result')}>By result</button>
@@ -134,111 +157,214 @@ export default function Tricks() {
         ) : (
           <BySubject data={data} sorted={sorted} subject={subject} setSubject={setSubject} rowProps={rowProps} cards={layout === 'cards'} />
         )}
-      </Sec>
-
-      {data.combine && (
-        <Sec id="combine" title="When two or more tricks fit the same question"
-          sub="Many questions trigger two or three tricks at once. How you combine them matters more than which tricks you use. Below the two boxes, both ways are worked through step by step on real PYQs.">
-          <Combine c={data.combine} />
-        </Sec>
-      )}
-      {data.combine?.marks && <Sec id="marks" title="Will tricks alone get you marks?"><Marks m={data.combine.marks} score={data.combine.score_wording} /></Sec>}
-      {data.combine?.knowledge && (
-        <Sec id="knowledge" title="You know just one statement. How much does it help?">
-          <Knowledge k={data.combine.knowledge} use={data.combine.marks?.groups?.use?.cut?.per10} />
-        </Sec>
-      )}
-      {data.combine?.knowledge?.fill && (
-        <Sec id="lean-true" title="Know some statements, guess the rest as true: does it work?">
-          <LeanTrue f={data.combine.knowledge.fill} base={meta.base_true} />
-        </Sec>
-      )}
-      <Sec id="answers" title="Is any option letter right more often?"><AnswerPatterns /></Sec>
-      <Sec id="if-upsc-changes" title="What if UPSC changes how it sets questions?">
-        <IfUpscChanges ext={ext} scoreByYear={data.combine?.score_by_year} base={meta.base_true} />
-      </Sec>
-
-      <Sec id="practice" title="Practise on real past questions">
-        <div className="tkl__final">
-          <p className="tk__sub">
-            {data.final.length} past questions where a working trick gets you to the answer, or close. See what the trick says, cross out options,
-            then reveal the answer. If you narrow it to one option and it’s wrong, it goes to your mistakes notebook in Notes.
-          </p>
-          <button type="button" className="btn btn--primary" onClick={() => setOpen({ kind: 'mixed', idx: 0 })}>
-            Start {data.final.length} questions
-          </button>
+        <details className="tkl__more tkc__basics">
+          <summary>How a trick is tested, and what “without the trick” means</summary>
+          <Basics meta={meta} ext={ext} rng={rng} />
+        </details>
+      </>
+    ),
+    practice: () => (
+      <>
+        <div className="tkc__practice">
+          <div>
+            <b>{data.final.length}</b>
+            <span>past questions where a working trick gets you to the answer, or close</span>
+          </div>
+          <ol>
+            <li>See what the trick says about each statement.</li>
+            <li>Cross out the options it rules out.</li>
+            <li>Reveal the answer. If you narrowed it to one option and it was wrong, it goes to your mistakes notebook in Notes.</li>
+          </ol>
+          <button type="button" className="btn btn--primary" onClick={() => setOpen({ kind: 'mixed', idx: 0 })}>Start {data.final.length} questions</button>
         </div>
+        <p className="tk__note">To practise one trick on its own, open it in <ToChapter to="tricks">All tricks, tested</ToChapter> and tap “Try it on PYQs”.</p>
         <details className="tkl__more">
           <summary>More things the data noticed</summary>
           <NewPatterns items={data.new.filter((x) => x.id !== 'how-many' && x.id !== 'letters')} onPractise={(id) => setOpen({ kind: 'newp', id, idx: 0 })} />
         </details>
-      </Sec>
-
-      {open?.kind === 'practice' && practiceTrick && (
-        <Practice title={practiceTrick.title} items={practiceTrick.practice} trick={practiceTrick} view={open} setView={setOpen} onClose={() => setOpen(null)} />
-      )}
-      {open?.kind === 'newp' && practiceNew?.practice && (
-        <Practice title={practiceNew.title} items={practiceNew.practice} trick={{ id: practiceNew.id, claim: practiceNew.rule, verdict: 'signal' }}
-          view={open} setView={setOpen} onClose={() => setOpen(null)} />
-      )}
-      {open?.kind === 'mixed' && <Practice title="Mixed practice" items={data.final} mixed={data.tricks} view={open} setView={setOpen} onClose={() => setOpen(null)} />}
-    </div>
-  )
-}
-
-// one numbered section of the page
-function Sec({ id, title, sub, children }) {
-  return (
-    <section className="tks" id={id} aria-labelledby={`${id}-h`}>
-      <header className="tks__head">
-        <span className="tks__num" aria-hidden="true">{String(SEC_NUM(id)).padStart(2, '0')}</span>
-        <div>
-          <h2 className="tk__h2" id={`${id}-h`}>{title}</h2>
-          {sub && <p className="tk__sub">{sub}</p>}
-        </div>
-      </header>
-      {children}
-    </section>
-  )
-}
-
-// "On this page": sticks under the top bar, follows the section you are reading, scrolls sideways on phones
-function SectionNav() {
-  const [on, setOn] = useState(SECTIONS[0][0])
-  const navRef = useRef(null)
-  useEffect(() => {
-    // the current section is the last one whose top has passed just under the two sticky bars
-    const check = () => {
-      let cur = SECTIONS[0][0]
-      for (const [id] of SECTIONS) {
-        const el = document.getElementById(id)
-        if (el && el.getBoundingClientRect().top <= 160) cur = id
-      }
-      setOn(cur)
-    }
-    // nine position reads per scroll event: cheap, and setOn skips the render when nothing changed
-    check()
-    window.addEventListener('scroll', check, { passive: true })
-    return () => window.removeEventListener('scroll', check)
-  }, [])
-  useEffect(() => {
-    // keep the current section's link in view inside the bar (sideways only: never scroll the page)
-    const nav = navRef.current
-    const a = nav?.querySelector(`a[href="#${on}"]`)
-    if (nav && a) nav.scrollTo({ left: a.offsetLeft - (nav.clientWidth - a.offsetWidth) / 2, behavior: 'smooth' })
-  }, [on])
-  const go = (e, id) => {
-    e.preventDefault()
-    document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+      </>
+    ),
+    combine: () => <Combine c={data.combine} />,
+    knowledge: () => <Knowledge k={data.combine.knowledge} use={data.combine.marks?.groups?.use?.cut?.per10} />,
+    'lean-true': () => <LeanTrue f={data.combine.knowledge.fill} base={meta.base_true} />,
+    marks: () => <Marks m={data.combine.marks} score={data.combine.score_wording} />,
+    answers: () => <AnswerPatterns />,
+    'if-upsc-changes': () => <IfUpscChanges ext={ext} scoreByYear={data.combine?.score_by_year} base={meta.base_true} />,
   }
+  const SUBS = {
+    tricks: `${data.tricks.length} tricks, each checked against every answer key from ${meta.years[0]} to ${meta.years[1]}. Sort them by result, or pick a subject to see which work there. Tap a trick to open it.`,
+    practice: 'The fastest way to make the working tricks a habit.',
+    combine: 'Many questions trigger two or three tricks at once. How you combine them matters more than which tricks you use.',
+  }
+  const TITLES = {
+    start: 'The short version', tricks: 'All tricks, tested', practice: 'Practise on real past questions',
+    combine: 'When two or more tricks fit the same question', marks: 'Will tricks alone get you marks?',
+    knowledge: 'You know just one statement. How much does it help?', 'lean-true': 'Know some statements, guess the rest as true: does it work?',
+    answers: 'Is any option letter right more often?', 'if-upsc-changes': 'What if UPSC changes how it sets questions?',
+  }
+
   return (
-    <nav className="tkn" aria-label="On this page" ref={navRef}>
-      {SECTIONS.map(([id, label], k) => (
-        <a key={id} href={`#${id}`} className={on === id ? 'is-on' : ''} aria-current={on === id ? 'true' : undefined} onClick={(e) => go(e, id)}>
-          <small>{k + 1}</small>{label}
-        </a>
-      ))}
-    </nav>
+    <GoTo.Provider value={go}>
+      <div className="page tk tk--lite tkc">
+        <header className="tkc__hero">
+          <p className="eyebrow"><Link to="/prelims">Prelims</Link> · Elimination tricks</p>
+          <h1>Which Prelims tricks actually work?</h1>
+          <p className="tkc__lede">
+            {data.tricks.length} popular guessing tricks, each checked against every UPSC answer key from {meta.years[0]} to {meta.years[1]}.
+          </p>
+          <div className="tkc__stats">
+            <span><b>{meta.questions.toLocaleString('en-IN')}</b>PYQs checked</span>
+            <span className="is-good"><b>{inTab('use').length}</b>work</span>
+            <span className="is-warn"><b>{inTab('careful').length}</b>just hints</span>
+            <span className="is-bad"><b>{inTab('skip').length + inTab('unclear').length}</b>don’t, or too risky</span>
+          </div>
+        </header>
+
+        <div className="tkc__layout" ref={topRef}>
+          <ChapterNav chapters={chapters} sec={ch.id} go={go} />
+
+          <main className="tkc__main" aria-labelledby="tkc-h">
+            <header className="tkc__head">
+              <p className="tkc__part">{ch.part} · {at + 1} of {chapters.length}</p>
+              <h2 id="tkc-h">{TITLES[ch.id] || ch.label}</h2>
+              {SUBS[ch.id] && <p className="tk__sub">{SUBS[ch.id]}</p>}
+            </header>
+            <div className={`tkc__body tkc__body--${ch.id}`}>{body[ch.id]()}</div>
+
+            <nav className="tkc__foot" aria-label="Previous and next chapter">
+              {at > 0 ? (
+                <button type="button" className="tkc__step" onClick={() => go(chapters[at - 1].id)}>
+                  <small>← Previous</small><b>{chapters[at - 1].label}</b>
+                </button>
+              ) : <span />}
+              {at < chapters.length - 1 && (
+                <button type="button" className="tkc__step tkc__step--next" onClick={() => go(chapters[at + 1].id)}>
+                  <small>Next →</small><b>{chapters[at + 1].label}</b><span>{chapters[at + 1].blurb}</span>
+                </button>
+              )}
+            </nav>
+          </main>
+        </div>
+
+        {open?.kind === 'practice' && practiceTrick && (
+          <Practice title={practiceTrick.title} items={practiceTrick.practice} trick={practiceTrick} view={open} setView={setOpen} onClose={() => setOpen(null)} />
+        )}
+        {open?.kind === 'newp' && practiceNew?.practice && (
+          <Practice title={practiceNew.title} items={practiceNew.practice} trick={{ id: practiceNew.id, claim: practiceNew.rule, verdict: 'signal' }}
+            view={open} setView={setOpen} onClose={() => setOpen(null)} />
+        )}
+        {open?.kind === 'mixed' && <Practice title="Mixed practice" items={data.final} mixed={data.tricks} view={open} setView={setOpen} onClose={() => setOpen(null)} />}
+      </div>
+    </GoTo.Provider>
+  )
+}
+
+// the chapter list: a sticky side menu on wide screens; on phones a bar with the current chapter that opens the list
+function ChapterNav({ chapters, sec, go }) {
+  const [openNav, setOpenNav] = useState(false)
+  const cur = chapters.find((c) => c.id === sec)
+  const n = chapters.indexOf(cur) + 1
+  const pick = (id) => { setOpenNav(false); go(id) }
+  const ref = useRef(null)
+  // the phone list closes on a tap outside it, or Escape
+  useEffect(() => {
+    if (!openNav) return undefined
+    const away = (e) => { if (!ref.current?.contains(e.target)) setOpenNav(false) }
+    const esc = (e) => { if (e.key === 'Escape') setOpenNav(false) }
+    document.addEventListener('pointerdown', away)
+    document.addEventListener('keydown', esc)
+    return () => { document.removeEventListener('pointerdown', away); document.removeEventListener('keydown', esc) }
+  }, [openNav])
+  return (
+    <aside className={`tkc__nav${openNav ? ' is-open' : ''}`} ref={ref}>
+      <button type="button" className="tkc__navbtn" aria-expanded={openNav} onClick={() => setOpenNav(!openNav)}>
+        <span className="tkc__navn">{n}/{chapters.length}</span><b>{cur.label}</b><span aria-hidden="true">{openNav ? '▴' : '▾'}</span>
+      </button>
+      <nav className="tkc__navlist" aria-label="Chapters">
+        {PARTS.map((p) => (
+          <div key={p} className="tkc__navpart">
+            <p>{p}</p>
+            <ol>
+              {chapters.filter((c) => c.part === p).map((c) => (
+                <li key={c.id}>
+                  <a href={c.id === 'start' ? '?' : `?c=${c.id}`} className={c.id === sec ? 'is-on' : ''} aria-current={c.id === sec ? 'page' : undefined}
+                    onClick={(e) => { e.preventDefault(); pick(c.id) }}>
+                    <small>{chapters.indexOf(c) + 1}</small>
+                    <span>{c.label}<em>{c.blurb}</em></span>
+                  </a>
+                </li>
+              ))}
+            </ol>
+          </div>
+        ))}
+      </nav>
+    </aside>
+  )
+}
+
+// chapter 1: the whole page in two minutes
+function ShortVersion({ data, inTab, showTrick, startPractice }) {
+  const use = inTab('use').filter((t) => t.n >= 20).slice(0, 5)
+  const popularBad = [...inTab('skip')].sort((a, b) => b.n - a.n).slice(0, 4)
+  const k = data.combine?.knowledge?.rows?.find((r) => r.format === 'which' && r.n === 3 && r.known === 1)
+  const score = data.combine?.score_wording
+  return (
+    <div className="tkc__short">
+      <div className="tkc__rules">
+        <article>
+          <span>1</span>
+          <h3>Knowledge first</h3>
+          <p>Being sure of just one statement in a three-statement question lifts you from 25% to {k ? Math.round(k.chance) : 47}%. No trick does that.</p>
+          <ToChapter to="knowledge">Knowing one statement →</ToChapter>
+        </article>
+        <article>
+          <span>2</span>
+          <h3>Tricks break ties</h3>
+          <p>When you are stuck between two options, use a trick that works to choose. Never let a trick overrule a fact you know.</p>
+          <ToChapter to="tricks">All tricks, tested →</ToChapter>
+        </article>
+        <article>
+          <span>3</span>
+          <h3>Score, don’t cut</h3>
+          <p>When several tricks fire, give each option +1 or −1 per trick and pick the top score{score ? `: right ${Math.round(score.rate)}% of the time` : ''}.</p>
+          <ToChapter to="combine">Two tricks, one question →</ToChapter>
+        </article>
+      </div>
+
+      <div className="tkc__lists">
+        <section className="is-good">
+          <h3>Learn these first</h3>
+          <p className="tk__sub">The working tricks with the most evidence behind them.</p>
+          <ul>{use.map((t) => (
+            <li key={t.id}>
+              <button type="button" onClick={() => showTrick(t)}>
+                <span>{t.title}</span>
+                <b>{Math.round(t.rate)}%{t.base != null && <i>vs {Math.round(t.base)}%</i>}</b>
+                <small>right in {t.n} {t.unit === 'questions' ? 'questions' : 'statements'}{t.base != null && `; without the trick, ${Math.round(t.base)}%`}</small>
+              </button>
+            </li>
+          ))}</ul>
+        </section>
+        <section className="is-bad">
+          <h3>Popular, but don’t rely on them</h3>
+          <p className="tk__sub">Widely taught; the answer keys say they barely beat a guess.</p>
+          <ul>{popularBad.map((t) => (
+            <li key={t.id}>
+              <button type="button" onClick={() => showTrick(t)}>
+                <span>{t.title}</span>
+                <b>{Math.round(t.rate)}%{t.base != null && <i>vs {Math.round(t.base)}%</i>}</b>
+                <small>right in {t.n} {t.unit === 'questions' ? 'questions' : 'statements'}{t.base != null && `; without the trick, ${Math.round(t.base)}%`}</small>
+              </button>
+            </li>
+          ))}</ul>
+        </section>
+      </div>
+
+      <div className="tkc__cta">
+        <p><b>Ready to try them?</b> {data.final.length} real PYQs where a working trick gets you to the answer, or close.</p>
+        <button type="button" className="btn btn--primary" onClick={startPractice}>Practise on PYQs →</button>
+      </div>
+    </div>
   )
 }
 
@@ -266,7 +392,7 @@ function Basics({ meta, ext, rng }) {
           </p>
           <p className="tkl__itself">
             <b>This is a trick in itself.</b> When you have no idea about a statement and no other trick applies, lean towards <b>true</b>.
-            You’ll be right about {Math.round(meta.base_true / 10)} times in 10. Whole questions are a different matter: see section {SEC_NUM('lean-true')}.
+            You’ll be right about {Math.round(meta.base_true / 10)} times in 10. Whole questions are a different matter: see <ToChapter to="lean-true">Guess the rest as true?</ToChapter>
           </p>
           <p className="tkl__know-small">
             On each trick, <b>“without the trick”</b> is the number that trick has to beat. It changes from trick to trick because each one is
@@ -391,7 +517,7 @@ function BySubject({ data, sorted, subject, setSubject, rowProps, cards }) {
           )}
           {leanWay && (
             <div className={leanWay === 'none' ? '' : 'is-p'}><b>{leanWay === 'true' ? 'Lean true' : leanWay === 'false' ? 'Lean false' : 'No lean'}</b>
-              <span>for statements you don’t know, once one is sure<small>section {SEC_NUM('lean-true')}</small></span></div>
+              <span>for statements you don’t know, once one is sure<small>chapter “{chapterName('lean-true')}”</small></span></div>
           )}
         </div>
         {best && <p className="tk__note">Strongest here: <b>{best.t.title}</b>, right {Math.round(best.sub[2])}% of {best.sub[1]} times in {cur}.</p>}
@@ -580,7 +706,7 @@ function Example({ t }) {
       ) : (
         <p>“{e.text.length > 200 ? `${e.text.slice(0, 198)}…` : e.text}”<br />
           <span className="tkl__ex-out">The trick says {t.predicts}. Answer key: <b>{e.true ? 'correct' : 'wrong'}</b>.</span>
-          {e.caught_by?.length > 0 && <span className="tkl__ex-save">But “{e.caught_by[0]}” gets it right. See “When two tricks say opposite things” below.</span>}</p>
+          {e.caught_by?.length > 0 && <span className="tkl__ex-save">But “{e.caught_by[0]}” gets it right. See “When two tricks say opposite things” in <ToChapter to="combine">{chapterName('combine')}</ToChapter>.</span>}</p>
       )}
     </figure>
   )
@@ -934,7 +1060,7 @@ function Marks({ m, score }) {
       </div>
       <p className="tk__note">
         This counts every question a group flags, even when its tricks leave two or three options and you have to guess among them. That is why “Use these” is
-        right {Math.round(g.use.cut.rate)}% of the time here, against {Math.round(score.rate)}% for scoring above, which counts only the questions where one option clearly scores highest.
+        right {Math.round(g.use.cut.rate)}% of the time here, against {Math.round(score.rate)}% for scoring (in <ToChapter to="combine">{chapterName('combine')}</ToChapter>), which counts only the questions where one option clearly scores highest.
       </p>
 
       <div className="tkl__marks-say">
@@ -1217,7 +1343,7 @@ function Overlap({ o, score, byYear }) {
         <li><b>Flip it for “NOT correct” questions.</b> The statements the tricks call false are the ones the answer should include.</li>
         {rates.length > 1 && <li><b>Scoring is uneven from period to period.</b> The best-scored option was right between {Math.min(...rates)}% and {Math.max(...rates)}% of the time
           in four-year blocks ({Math.round(score.rate)}% overall, against 25% for a random pick). Use it to break a tie between two options, not to answer a question you haven’t read.</li>}
-        <li><b>Stop when only “Last resort” tricks fire.</b> They do little better than not using a trick, so adding them to the score adds noise. See “Can tricks alone still earn marks?” below.</li>
+        <li><b>Stop when only “Last resort” tricks fire.</b> They do little better than not using a trick, so adding them to the score adds noise. See <ToChapter to="marks">{chapterName('marks')}</ToChapter>.</li>
       </ul>
     </div>
   )
