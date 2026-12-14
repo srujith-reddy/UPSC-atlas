@@ -47,6 +47,8 @@ export default function Tricks() {
   const [by, setBy] = useHistoryView('tricks-by', 'result', true)
   const [subject, setSubject] = useHistoryView('tricks-subject', null, true)
   const [row, setRow] = useHistoryView('tricks-row', null, true)
+  // a compact list, or every trick as a full card with its score, bar and real example showing (the older layout)
+  const [layout, setLayout] = useHistoryView('tricks-layout', 'list', true)
   // null | { kind: 'walk', id, step } | { kind: 'practice' | 'newp', id, idx, cut, shown } | { kind: 'mixed', idx, cut, shown }
   const [open, setOpen] = useHistoryView('tricks-open', null)
   const returning = useNavigationType() === 'POP' && (window.history.state?.idx ?? 0) > 0
@@ -105,9 +107,15 @@ export default function Tricks() {
       </Sec>
 
       <Sec id="tricks" title={`All ${data.tricks.length} tricks, tested`} sub="See them sorted from “works” to “don’t use”, or pick a subject to see which ones work there. Tap any trick to open it.">
-        <div className="tkl__view" role="tablist" aria-label="How to list the tricks">
-          <button type="button" role="tab" aria-selected={by === 'result'} onClick={() => setBy('result')}>By result</button>
-          <button type="button" role="tab" aria-selected={by === 'subject'} onClick={() => setBy('subject')}>By subject</button>
+        <div className="tkl__viewrow">
+          <div className="tkl__view" role="tablist" aria-label="How to list the tricks">
+            <button type="button" role="tab" aria-selected={by === 'result'} onClick={() => setBy('result')}>By result</button>
+            <button type="button" role="tab" aria-selected={by === 'subject'} onClick={() => setBy('subject')}>By subject</button>
+          </div>
+          <div className="tkl__view tkl__view--layout" role="group" aria-label="Layout">
+            <button type="button" aria-pressed={layout === 'list'} onClick={() => setLayout('list')}>☰ List</button>
+            <button type="button" aria-pressed={layout === 'cards'} onClick={() => setLayout('cards')}>▦ Cards</button>
+          </div>
         </div>
         {by === 'result' ? (
           <>
@@ -119,12 +127,12 @@ export default function Tricks() {
               ))}
             </div>
             <p className="tkl__tabhint">{TABS.find((x) => x.id === tab).hint}</p>
-            <ul className="tkr__list" role="tabpanel">
-              {inTab(tab).map((t) => <TrickRow key={t.id} {...rowProps(t)} />)}
-            </ul>
+            {layout === 'cards'
+              ? <div className="tkl__grid" role="tabpanel">{inTab(tab).map((t) => <TrickCard key={t.id} {...rowProps(t)} />)}</div>
+              : <ul className="tkr__list" role="tabpanel">{inTab(tab).map((t) => <TrickRow key={t.id} {...rowProps(t)} />)}</ul>}
           </>
         ) : (
-          <BySubject data={data} sorted={sorted} subject={subject} setSubject={setSubject} rowProps={rowProps} />
+          <BySubject data={data} sorted={sorted} subject={subject} setSubject={setSubject} rowProps={rowProps} cards={layout === 'cards'} />
         )}
       </Sec>
 
@@ -311,6 +319,12 @@ function TrickRow({ t, open, toggle, sub, subMarks, ...card }) {
           )}
         </span>
         <span className="tkr__chev" aria-hidden="true">›</span>
+        {rate != null && n > 0 && (
+          <span className="tkr__bar" aria-hidden="true">
+            <i className={rate > (sub ? 50 : t.base ?? 50) ? 'is-up' : 'is-down'} style={{ width: `${rate}%` }} />
+            {!sub && t.base != null && <em style={{ left: `${t.base}%` }} title="without the trick" />}
+          </span>
+        )}
         {subMarks && (
           <span className={`tkr__marks ${subMarks.per10 > 0 ? 'is-p' : subMarks.per10 < 0 ? 'is-m' : ''}`}>
             <b>{subMarks.per10 > 0 ? '+' : ''}{subMarks.per10.toFixed(1)}</b> marks per 10 questions here{subMarks.questions < 15 ? ' · too few to trust' : ''}
@@ -323,7 +337,7 @@ function TrickRow({ t, open, toggle, sub, subMarks, ...card }) {
 }
 
 // every trick seen from one subject: which groups pay there, and each trick's own record in that subject
-function BySubject({ data, sorted, subject, setSubject, rowProps }) {
+function BySubject({ data, sorted, subject, setSubject, rowProps, cards }) {
   const marks = data.combine?.marks?.by_subject || []
   const fill = data.combine?.knowledge?.fill?.by_subject || []
   const count = {}
@@ -373,12 +387,12 @@ function BySubject({ data, sorted, subject, setSubject, rowProps }) {
       {groups.map((g) => (
         <div key={g.id} className="tkb__group">
           <h4 className={`tkb__gh tkb__gh--${g.id}`}>{g.label} <span>{g.items.length}</span></h4>
-          <ul className="tkr__list">
+          {cards ? <div className="tkl__grid">{g.items.map(({ t }) => <TrickCard key={t.id} {...rowProps(t)} />)}</div> : <ul className="tkr__list">
             {g.items.map(({ t, sub }) => {
               const p = rowProps(t)
               return <TrickRow key={t.id} {...p} sub={sub} subMarks={p.marksOf?.by_subject?.find((x) => x.subject === cur)} />
             })}
-          </ul>
+          </ul>}
         </div>
       ))}
       <p className="tk__note">

@@ -756,3 +756,18 @@
   .tkts__bar { grid-column: 1 / -1; grid-row: 2; }
   .tkr__marks { grid-column: 1; grid-row: 3; }
 }
+
+/* layout switch and the small score bar on every row */
+.tkl__viewrow { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px; margin: 6px 0 14px; }
+.tkl__viewrow .tkl__view { margin: 0; }
+.tkl__view--layout button { font-size: 13px; padding: 7px 12px; }
+.tkl__view--layout button[aria-pressed="true"] { background: var(--surface-2); color: var(--text); box-shadow: inset 0 0 0 1px var(--line-2); }
+.tkr__bar { grid-column: 1 / 3; position: relative; height: 6px; border-radius: 3px; background: color-mix(in srgb, var(--tk-bad) 30%, var(--surface-2)); }
+.tkr__bar i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 3px; background: var(--tk-good); }
+.tkr__bar i.is-down { background: var(--tk-warn); }
+.tkr__bar em { position: absolute; top: -3px; bottom: -3px; width: 2px; margin-left: -1px; background: var(--text); border-radius: 1px; }
+@media (max-width: 720px) {
+  .tkl__viewrow .tkl__view { flex: 1 1 100%; }
+  .tkr__bar { grid-column: 1; grid-row: 3; }
+  .tkr__marks { grid-row: 4; }
+}
