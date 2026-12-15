@@ -52,7 +52,25 @@
       // keep a running test timer's "⏱ 12:34 · " prefix
       var timer = (document.title.match(/^⏱ \S+ · /) || [''])[0]
       document.title = timer + t
+      seo(path)
     } catch (e) {}
+  }
+
+  // Canonical link (one per page) and noindex for personal pages.
+  function seo(path) {
+    var p = path.replace(/\/+$/, '') || '/'
+    var head = document.head
+    if (!head || !head.querySelector) return
+    var priv = /^\/(account|notes)(\/|$)/.test(p)
+    var link = head.querySelector('link[rel="canonical"]')
+    if (priv) { if (link) link.remove() }
+    else {
+      if (!link) { link = document.createElement('link'); link.rel = 'canonical'; head.appendChild(link) }
+      link.href = 'https://upscatlas.in' + p
+    }
+    var robots = head.querySelector('meta[name="robots"]')
+    if (priv && !robots) { robots = document.createElement('meta'); robots.name = 'robots'; robots.content = 'noindex'; head.appendChild(robots) }
+    if (!priv && robots) robots.remove()
   }
 
   ;['pushState', 'replaceState'].forEach(function (name) {
