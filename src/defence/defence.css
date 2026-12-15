@@ -61,6 +61,14 @@
 .dfn-list li:last-child { margin: 0; }
 .dfn-list li::marker { color: var(--accent); }
 
+/* basics: concept tiles */
+.dfn-card--basics { border-color: color-mix(in srgb, var(--dfn-sky) 35%, var(--line)); }
+.dfn-card--basics .dfn-card__title { color: var(--dfn-sky); background: color-mix(in srgb, var(--dfn-sky) 8%, var(--bg)); }
+.dfn-basics { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1px; background: var(--line); }
+.dfn-basics > div { padding: 11px 14px 12px; background: var(--dfn-card); }
+.dfn-basics h4 { margin: 0 0 4px; font: 650 14px var(--display); color: var(--text); }
+.dfn-basics p { margin: 0; font-size: 13.5px; line-height: 1.55; color: var(--text-2); }
+
 /* key-value fact cards */
 .dfn-kv { margin: 0; }
 .dfn-kv > div { display: grid; grid-template-columns: minmax(96px, 30%) minmax(0, 1fr); gap: 12px; padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 13.5px; line-height: 1.5; }

@@ -55,7 +55,7 @@ export default function DefencePage() {
           <div>
             <p className="eyebrow">Essentials · Science &amp; Technology · Security</p>
             <h1 className="dfn-head__title">Defence Technology</h1>
-            <p className="dfn-head__lede">A Prelims reference handbook: missile classes and India's full inventory, air defence and BMD, aircraft, radar and EW, drones, warship projects, land systems, space and cyber, nuclear doctrine, the military's structure, DRDO labs, partnerships and arms control. Current to {UPDATED}.</p>
+            <p className="dfn-head__lede">A Prelims reference handbook: each chapter starts with the basics, then goes deep: missile classes and India's full inventory, air defence and BMD, aircraft, radar and EW, drones, warships, submarines, land systems, space and cyber, nuclear doctrine, the military's structure, DRDO labs, partnerships and arms control. Current to {UPDATED}.</p>
           </div>
           <dl className="dfn-head__stats">
             <div><dt>Chapters</dt><dd>{SECTIONS.length}</dd></div>
@@ -131,6 +131,13 @@ function Block({ b }) {
         </Card>
       )
     }
+    case 'basics': return (
+      <Card title="Basics first" wide className="dfn-card--basics">
+        <div className="dfn-basics">
+          {b.items.map(([k, v]) => <div key={k}><h4>{k}</h4><p><Rich text={v} /></p></div>)}
+        </div>
+      </Card>
+    )
     case 'facts': return (
       <Card title={b.title} wide={b.wide}>
         <dl className="dfn-kv">{b.rows.map(([k, v]) => <div key={k}><dt>{k}</dt><dd><Rich text={v} /></dd></div>)}</dl>

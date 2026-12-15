@@ -13,7 +13,9 @@
 // Text may use **bold** and *italic*. Figures are open-source and as reported up to mid-December 2026;
 // missile ranges in particular differ between sources.
 
-export const SECTIONS = [
+import { BASICS } from './basics.js'
+
+const CHAPTERS = [
   /* ================================================================== */
   {
     id: 'overview', short: 'What UPSC asks', title: 'What UPSC asks',
@@ -442,17 +444,11 @@ export const SECTIONS = [
         ['ASW-SWC', 'Anti-submarine shallow-water craft (16)', '**Arnala** class (GRSE), **Mahe** class (CSL)', 'GRSE, CSL'],
         ['IAC-1', 'Aircraft carrier', '**INS Vikrant** (2 Sep 2022)', 'Cochin Shipyard'],
         ['P-75', 'Kalvari-class (Scorpène) SSK', 'Kalvari, Khanderi, Karanj, Vela, Vagir, **Vagsheer (Jan 2025)**', 'MDL with Naval Group'],
-        ['**P-75(I)**', '6 AIP submarines', 'Price talks done 2026; awaiting approval', 'MDL with **TKMS** (Germany)'],
+        ['**P-75(I)**', '6 AIP submarines', 'Finance Ministry cleared May 2026; awaiting CCS', 'MDL with **TKMS** (Germany)'],
         ['ATV', 'Arihant-class SSBN', 'Arihant, Arighaat, **Aridhaman**, fourth boat', 'Ship Building Centre, Visakhapatnam'],
         ['P-75 Alpha', 'Nuclear attack submarine (SSN)', '2 cleared by CCS, Oct 2024', 'SBC Visakhapatnam'],
         ['P-17B / P-18', 'Next frigate / destroyer', 'Planned', '—'],
         ['SVL', 'Survey vessel (large)', 'Sandhayak, Nirdeshak, Ikshak, …', 'GRSE'],
-      ] },
-      { t: 'table', title: 'Submarines', head: ['Type', 'Meaning', 'India'], wide: true, rows: [
-        ['SSK', 'Diesel-electric; must snorkel to charge batteries', 'Sindhughosh (Kilo, Russia), Shishumar (Type 209, Germany), **Kalvari** (Scorpène)'],
-        ['SSK + **AIP**', 'Air-independent propulsion: ~2–3 weeks submerged', 'DRDO (**NMRL**) **fuel-cell AIP** for Kalvari refits (contract Dec 2024); P-75(I)'],
-        ['SSN', 'Nuclear-powered attack submarine', 'Leased **Akula** (INS Chakra, 2012–21; another due ~2028); 2 Indian SSNs approved'],
-        ['**SSBN**', 'Nuclear-powered ballistic-missile submarine: sea leg of the triad', '**Arihant (2016), Arighaat (29 Aug 2024), Aridhaman (3 Apr 2026)**; 83 MW reactor'],
       ] },
       { t: 'table', title: 'Carriers', head: ['', 'INS Vikramaditya', 'INS Vikrant'], rows: [
         ['Origin', 'Ex-Soviet *Admiral Gorshkov*', '**First Indian-built** (CSL)'],
@@ -497,11 +493,101 @@ export const SECTIONS = [
         ['Colombo Security Conclave', 'India, Sri Lanka, Maldives, Mauritius, Bangladesh'],
       ] },
       { t: 'trap', items: [
-        'Akula is a leased Russian SSN, not Indian-made (2026).',
+        'Akula is a leased Russian SSN, not Indian-made (2026). Full detail in the Submarines chapter.',
         'INS Astradharini is a torpedo launch and recovery vessel (2016).',
         'Vikrant was built at Cochin Shipyard, not Mazagon Dock.',
       ] },
       { t: 'pyq', ids: ['2016-A-046', '2004-archive-117', '2017-A-068', '2026-A-068'] },
+    ],
+  },
+
+  /* ================================================================== */
+  {
+    id: 'submarines', short: 'Submarines', title: 'Submarines: how they work, India\'s fleet and the undersea race',
+    blocks: [
+      { t: 'lead', text: 'A submarine hides where radar cannot see: under water, where radio and light fade within metres and **only sound travels far**. That one fact explains how submarines are built, armed and hunted. India has about **16 conventional submarines** (6 Kalvari, 6 Kilo, 4 Type 209) and **3 nuclear-powered ballistic-missile submarines**, against a 1999 plan for 24 conventional boats by 2030.' },
+      { t: 'facts', title: 'How a submarine dives and surfaces', rows: [
+        ['Buoyancy', 'Archimedes\' principle: a body floats if it weighs less than the water it displaces. To dive, a submarine makes itself as heavy as that water'],
+        ['Main ballast tanks', 'Between the inner and outer hull. Open the vents → sea water floods in → the boat sinks. **Compressed air** blows the water out → it rises'],
+        ['Trim tanks', 'Small tanks; water is moved fore and aft to hold **neutral buoyancy** and keep the boat level'],
+        ['Hydroplanes', 'Small "wings" at the bow or sail and the stern steer it up or down while moving'],
+        ['Pressure hull', 'A thick high-strength steel cylinder that holds the crew (titanium in some Russian boats). Pressure rises by about **1 atmosphere every 10 m**'],
+        ['Depths', '**Periscope depth** ~15–20 m; operating depth typically ~300–600 m; crush depth is deeper still'],
+        ['Seeing out', 'A periscope, or an **optronic mast** (a camera that does not pierce the hull). Sonar is its main sense'],
+      ] },
+      { t: 'facts', title: 'Stealth and detection', rows: [
+        ['Why sound', 'Radio and light die within metres of sea water; sound travels ~**1,500 m/s** (over 4 times faster than in air) and carries for tens of km'],
+        ['Staying quiet', '**Anechoic tiles** (rubber coating that soaks up enemy sonar and muffles own noise), **raft-mounted** machinery, skewed propellers or **pump-jets** that avoid cavitation bubbles'],
+        ['Magnetic signature', '**Degaussing** coils cancel the steel hull\'s magnetism, against magnetic detectors and mines'],
+        ['Ocean layers', 'Sharp temperature changes (the **thermocline**) bend sound and create **shadow zones** where submarines hide'],
+        ['Hunters', 'Hull and **towed-array** sonar on ships, helicopters with **dipping sonar** (MH-60R), aircraft dropping **sonobuoys** and carrying **MAD** (P-8I), other submarines, seabed sensor arrays'],
+        ['Talking to a submerged boat', 'Only **VLF/ELF** radio penetrates sea water a little. India\'s VLF stations: **INS Kattabomman** (Tirunelveli, Tamil Nadu) and the new **Damagundam, Vikarabad (Telangana)**, foundation laid 15 Oct 2024'],
+      ] },
+      { t: 'table', title: 'Propulsion: the key difference', head: ['Type', 'How it works', 'Time submerged', 'Weakness', 'Examples'], rows: [
+        ['**Diesel-electric**', 'Diesel generators charge **lead-acid batteries**; an electric motor turns the propeller. Diesels need air, so the boat **snorkels** just below the surface to recharge', 'A few days at slow speed', 'Snorkelling exposes the mast to radar (the "indiscretion rate")', 'Kalvari, Kilo, Type 209'],
+        ['Lithium-ion batteries', 'As above, with denser and faster-charging batteries', 'Longer than lead-acid', 'Cost; fire risk', 'Japan\'s Taigei class'],
+        ['**AIP**', 'Air-independent propulsion: makes electricity without outside air, for slow cruising', '**About 2–3 weeks**', 'Only a few knots; adds a hull section', 'See the AIP table'],
+        ['**Nuclear**', 'A reactor (usually a **pressurised water reactor**) boils water; steam turns a turbine', '**Unlimited**: food and crew set the limit (~2–3 months)', 'Reactor pumps make noise; very costly; needs a nuclear industry', 'Arihant (83 MW, BARC), Akula, Virginia'],
+      ], note: 'A diesel-electric boat running on batteries is **quieter than a nuclear one**, which makes it deadly near coasts and choke points. Nuclear boats win on speed (25–30+ knots submerged), range and endurance.' },
+      { t: 'table', title: 'AIP types', head: ['Type', 'Principle', 'Used by'], rows: [
+        ['Stirling engine', 'External-combustion engine burning diesel with stored liquid oxygen', 'Sweden (Gotland), Japan (early Sōryū)'],
+        ['MESMA', 'Closed-cycle steam turbine burning ethanol with liquid oxygen', 'France; **Pakistan\'s Agosta-90B**'],
+        ['PEM fuel cell', 'Stored hydrogen + oxygen → electricity and water; almost silent', 'Germany Type 212/214, basis of **P-75(I)**'],
+        ['**DRDO fuel cell**', '**Phosphoric-acid fuel cell** that makes its hydrogen on board as needed', '**NMRL** design; to go into the Kalvari boats at refit (contract Dec 2024)'],
+      ] },
+      { t: 'table', title: 'Types and symbols', head: ['Symbol', 'Meaning', 'Role', 'India'], rows: [
+        ['**SSK**', 'Conventional attack submarine ("hunter-killer")', 'Sea denial, coastal and choke-point patrol, hunting ships and submarines', 'Kalvari, Sindhughosh, Shishumar'],
+        ['SSK with AIP', 'Conventional submarine with AIP (US symbol SSP)', 'Longer quiet patrols', 'P-75(I), Kalvari after refit'],
+        ['**SSN**', 'Nuclear-powered attack submarine', 'Fast, long-range hunting, carrier escort, cruise-missile strike', 'INS Chakra (leased, 2012–21); P-75 Alpha'],
+        ['**SSBN**', 'Nuclear-powered **ballistic-missile** submarine', '**Second strike**: hides and waits', 'Arihant, Arighaat, Aridhaman'],
+        ['SSGN', 'Nuclear-powered **cruise-missile** submarine', 'Massed cruise-missile strikes', 'None (Russia\'s Yasen, US Ohio conversions)'],
+      ] },
+      { t: 'table', title: 'India\'s submarine fleet', head: ['Class', 'Type / origin', 'Boats', 'In service', 'Remember'], rows: [
+        ['**Kalvari** (P-75)', 'Scorpène SSK; French design (Naval Group), built by **MDL** with transfer of technology', 'Kalvari (2017), Khanderi (2019), Karanj (2021), Vela (2021), Vagir (2023), **Vagsheer (15 Jan 2025)**', '6', '~1,775 t; Exocet SM39 anti-ship missiles; DRDO AIP to be fitted at refit'],
+        ['**Sindhughosh**', 'Kilo-class SSK, Russia (Project 877EKM)', '10 bought 1986–2000', '6', '**Sindhurakshak** sank after an explosion in Mumbai (Aug 2013); **Sindhuvir** given to Myanmar (2020); Sindhudhvaj (2022) and **Sindhughosh (19 Dec 2025)** retired; Club-S missiles'],
+        ['**Shishumar**', 'Type 209/1500 SSK, Germany (HDW)', 'Shishumar, Shankush (built in Germany); **Shalki (1992), Shankul (1994) built at MDL**', '4', '**First submarines built in India**'],
+        ['**Arihant** (ATV project)', 'SSBN; Indian design, built at the **Ship Building Centre, Visakhapatnam**', 'Arihant (2016), Arighaat (29 Aug 2024), **Aridhaman (3 Apr 2026)**; fourth boat (S4*) launched Oct 2024', '3', 'Arihant ~6,000 t, 83 MW reactor, 4 tubes (12 K-15 or 4 K-4). Later boats larger, **8 K-4 tubes**; S4* ~75% indigenous'],
+        ['INS Chakra', 'Leased Russian SSNs', 'Chakra I (Charlie class, 1988–91); Chakra II (**Akula**, 2012–21)', '0', 'A third Akula (Chakra III) is leased, due ~2028'],
+      ] },
+      { t: 'table', title: 'Plans and projects', head: ['Project', 'What', 'Status (Dec 2026)'], wide: true, rows: [
+        ['30-year plan (1999)', '24 conventional submarines by ~2030: two lines with foreign partners (P-75, P-75(I)), then Indian designs', 'Far behind: only 6 new boats so far'],
+        ['**P-75(I)**', '6 AIP submarines under the Strategic Partnership model; about ₹70,000 crore', '**MDL + TKMS** (Type 214-based) is the only bidder; Finance Ministry cleared it May 2026; awaiting **CCS** approval and contract. First boat ~7 years after signing'],
+        ['P-76', 'Submarine designed in India', 'Design stage'],
+        ['**P-75 Alpha**', '6 Indian SSNs; first 2 approved by the CCS in Oct 2024', 'Ship Building Centre, Visakhapatnam'],
+        ['S5 class', 'Larger SSBNs for longer-range K-5/K-6 missiles', 'Planned'],
+        ['Submarine rescue', '2 **DSRVs** (deep-submergence rescue vehicles), 2018–19, at Mumbai and Visakhapatnam', 'In service; **INS Nistar** and **Nipun** are diving support ships'],
+      ] },
+      { t: 'facts', title: 'Weapons', rows: [
+        ['Heavyweight torpedoes', '533 mm, wire-guided; fired from torpedo tubes. SUT (German) on the Kalvari class'],
+        ['Missiles from torpedo tubes', 'Anti-ship missiles in capsules: **Exocet SM39** (Kalvari), **Club-S** (Kilo)'],
+        ['Vertical launch tubes', 'SLBMs: **K-15** (~750 km), **K-4** (~3,500 km); K-5/K-6 in development'],
+        ['Mines', 'Laid through torpedo tubes'],
+        ['Defence', 'Anti-torpedo decoys such as DRDO\'s **Maareech**'],
+      ] },
+      { t: 'facts', title: 'Why SSBNs matter: deterrence logic', rows: [
+        ['Second strike', 'A missile submarine hidden at sea survives a first strike and can retaliate. That is what makes **no first use** credible'],
+        ['Continuous patrol', 'Keeping one SSBN at sea at all times (**CASD**) needs **at least 3–4 boats**: one on patrol, one in transit or training, one in refit'],
+        ['Range matters', 'K-15 (~750 km) forces the boat close to the target; K-4 (~3,500 km) can reach deep targets from the Bay of Bengal'],
+        ['Milestone', 'INS Arihant\'s first deterrence patrol (**Nov 2018**) completed India\'s nuclear triad'],
+        ['Firsts', 'First Indian submarine: **INS Kalvari** (Foxtrot class), commissioned **8 Dec 1967**, now marked as **Submarine Day**'],
+      ] },
+      { t: 'table', title: 'Neighbours and the world', head: ['Country', 'Submarines to know'], wide: true, rows: [
+        ['China', 'The world\'s largest submarine fleet after the US by some counts: Type 094 Jin SSBN (JL-2/JL-3 missiles), Type 093 SSN, Type 039A/B Yuan AIP boats; its research and survey ships map the Indian Ocean'],
+        ['Pakistan', 'Agosta-90B Khalid class (MESMA AIP); **Hangor class: 8 Chinese AIP boats** (first launched Apr 2024; 4 built in China, 4 at Karachi); **Babur-3** submarine-launched cruise missile'],
+        ['USA', 'Ohio SSBNs (Columbia class next), Virginia SSNs'],
+        ['Russia', 'Borei SSBNs (Bulava missile), Yasen SSGNs, improved Kilos; **Poseidon** nuclear-powered torpedo'],
+        ['UK / France', 'Vanguard (Dreadnought next) and Triomphant SSBNs; Astute and Suffren SSNs'],
+        ['**AUKUS** (Sep 2021)', 'The US and UK help Australia get **nuclear-powered, conventionally armed** submarines: Virginia class from the 2030s, then SSN-AUKUS'],
+        ['Bangladesh / Myanmar', 'Bangladesh: 2 Chinese Ming-class boats (2016) and a Chinese-built submarine base at Pekua, Cox\'s Bazar (2023). Myanmar: ex-INS Sindhuvir and a Chinese Ming'],
+      ] },
+      { t: 'trap', items: [
+        '**Nuclear-powered is not nuclear-armed.** An SSN carries conventional weapons; AUKUS boats will be nuclear-powered only.',
+        'AIP submarines are **not** nuclear and cannot stay down indefinitely: about 2–3 weeks.',
+        'The first submarines **built** in India were Shalki and Shankul (Type 209, MDL), not Kalvari. The first **designed** in India is Arihant.',
+        'INS Chakra was **leased**: India has never owned an SSN.',
+        'Scorpène (Kalvari) is French; Type 209 and Type 214 (P-75(I)) are German; Kilo and Akula are Russian.',
+      ] },
+      { t: 'pyq', ids: ['2026-A-068'] },
     ],
   },
 
@@ -872,3 +958,11 @@ export const SECTIONS = [
     ],
   },
 ]
+
+// Each chapter opens with its lead, then the "Basics first" card, then the reference tables.
+export const SECTIONS = CHAPTERS.map((s) => {
+  const items = BASICS[s.id]
+  if (!items) return s
+  const at = s.blocks[0]?.t === 'lead' ? 1 : 0
+  return { ...s, blocks: [...s.blocks.slice(0, at), { t: 'basics', items }, ...s.blocks.slice(at)] }
+})
