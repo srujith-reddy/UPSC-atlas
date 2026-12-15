@@ -107,13 +107,16 @@ def eliminate(qid, predicted):
     return None
 
 
+PRACTICE_N = 24  # questions to practise per trick
 REGEX = {}  # trick id -> pattern, used to highlight the clue words in walkthroughs
+STRICK = {}  # trick id -> (pattern, exclude, subjects, predicts) for tricks that flag statements by their wording
 
 
 def statement_trick(tid, title, claim, pattern, predicts, subjects=None, exclude=None, note=''):
     p = rx(pattern)
     REGEX[tid] = p
     ex = rx(exclude) if exclude else None
+    STRICK[tid] = (p, ex, subjects, predicts)
     hits = [s for s in S if subject_ok(s, subjects) and p.search(s['text']) and not (ex and ex.search(s['text']))]
     pool = [s for s in S if subject_ok(s, subjects)]
     out = custom(tid, title, claim, hits, predicts, base_pool=pool, note=note)
@@ -179,7 +182,7 @@ def custom(tid, title, claim, hits, predicts, base_pool=None, note='', extra=Non
                 practice.append((0 if e == 'decisive' else 1, -byid[qid]['year'], qid))
     practice.sort()
     # practice: the questions where the trick alone gets you to the answer or narrows it, with the statements it flags
-    practice = [{'q': x[2], 'flags': sorted(perq[x[2]]), **({'neg': True} if QS[x[2]]['neg'] else {})} for x in practice[:12]]
+    practice = [{'q': x[2], 'flags': sorted(perq[x[2]]), **({'neg': True} if QS[x[2]]['neg'] else {})} for x in practice[:PRACTICE_N]]
     out = {'id': tid, 'title': title, 'claim': claim, 'note': note, 'unit': 'statements',
            'predicts': 'correct' if predicts else 'wrong', 'subjects': [],
            'n': len(hits), 'held': len(held), 'failed': len(hits) - len(held), 'rate': pct(len(held), len(hits)),
@@ -304,7 +307,7 @@ tricks.append({'id': 'contradictory', 'title': 'Contradictory statements cannot 
     'rate': pct(len(c_held), len(contra)), 'base': None, 'verdict': ('strong' if len(c_held) / len(contra) > 0.85 else 'useful' if len(c_held) / len(contra) > 0.6 else 'weak') if len(contra) >= 8 else 'too-few',
     'extra_line': f"Exactly one of the two was correct in {sum(c['one_true'] for c in contra)} of {len(contra)} pairs.",
     'pairs': [{'q': c['q'], 'year': c['year'], 'a': c['a'], 'b': c['b'], 'both_true': c['both_true']} for c in sorted(contra, key=lambda c: -c['year'])[:6]],
-    'practice': [{'q': x} for x in sorted({c['q'] for c in c_held}, key=lambda x: -byid[x]['year'])[:12]], 'by_subject': []})
+    'practice': [{'q': x} for x in sorted({c['q'] for c in c_held}, key=lambda x: -byid[x]['year'])[:PRACTICE_N]], 'by_subject': []})
 
 # ---- 7: how many pairs are correct
 pc = collections.defaultdict(collections.Counter)
@@ -324,7 +327,7 @@ for n in sorted(pc):
                   'dist': [[k, pc[n][k]] for k in range(0, n + 1)],
                   'mode': pc[n].most_common(1)[0][0]})
 pair_practice = sorted([qid for qid, r in QS.items() if r['kind'] in ('pairs', 'pairs-count') and CLAIM7.get(r['n']) == r['correct']],
-                       key=lambda x: -byid[x]['year'])[:12]
+                       key=lambda x: -byid[x]['year'])[:PRACTICE_N]
 tricks.append({'id': 'pair-count', 'title': 'Matching pairs: about half to two-thirds are correct', 'unit': 'pair questions',
     'claim': 'With 4 pairs, usually 2 are correct; with 5, 3; with 7, 5.',
     'note': 'Your rule had no figure for 3 pairs; we tested "2 of 3" for it, as the nearest share. UPSC has not set a 7-pair question since 2011, so that part could not be tested.',
@@ -363,7 +366,7 @@ def q_trick(tid, title, claim, picked, note='', unit='questions', subjects=None)
                               for q, k in sorted(held, key=lambda x: -x[0]['year'])[:5]],
             'examples_failed': [{'q': q['id'], 'year': q['year'], 'text': q['stem'].split('\n')[0][:200], 'option': q['options'][k], 'right': False,
                                  'answer': q['options'][ANS[q['answer']]]} for q, k in sorted([x for x in tried if x not in held], key=lambda x: -x[0]['year'])[:5]],
-            'practice': [{'q': q['id'], 'opt': k} for q, k in sorted(held, key=lambda x: -x[0]['year'])[:12]]}
+            'practice': [{'q': q['id'], 'opt': k} for q, k in sorted(held, key=lambda x: -x[0]['year'])[:PRACTICE_N]]}
 
 
 BEST = rx(r'best (describes?|reflects?|explains?|defines?)|most appropriate|correctly (describes?|defines?)|refers? to|is meant by|what is .* (concept|term)|best summari[sz]es|is the (best|most) (suitable|apt)|describes? the term|which one of the following statements (best|most)')
@@ -526,7 +529,7 @@ more.append({'id': 'mirror-options', 'title': 'Two look-alike options: one of th
                       for q, p in sorted(tw_held, key=lambda x: -x[0]['year'])[:5]],
     'examples_failed': [{'q': q['id'], 'year': q['year'], 'text': q['stem'].split('\n')[0][:200], 'option': f"{q['options'][p[0]]} / {q['options'][p[1]]}", 'right': False,
                          'answer': q['options'][ANS[q['answer']]]} for q, p in sorted([x for x in tw if x not in tw_held], key=lambda x: -x[0]['year'])[:5]],
-    'practice': [{'q': q['id'], 'twins': list(p)} for q, p in sorted(tw_held, key=lambda x: -x[0]['year'])[:12]]})
+    'practice': [{'q': q['id'], 'twins': list(p)} for q, p in sorted(tw_held, key=lambda x: -x[0]['year'])[:PRACTICE_N]]})
 
 
 def eu(q):
@@ -577,7 +580,7 @@ more.append({'id': 'tech-all', 'title': 'Emerging technology: "all of the above"
     'base': 25.0, 'verdict': verdict(tr, 0.25, tech_all), 'by_subject': [],
     'examples_held': [tech_ex(x, True) for x in sorted(tech_q, key=lambda x: -byid[x]['year'])[:5]],
     'examples_failed': [tech_ex(x, False) for x in sorted(tech_miss, key=lambda x: -byid[x]['year'])[:5]],
-    'practice': [{'q': x} for x in sorted(tech_q, key=lambda x: -byid[x]['year'])[:12]]})
+    'practice': [{'q': x} for x in sorted(tech_q, key=lambda x: -byid[x]['year'])[:PRACTICE_N]]})
 for t in more:
     t['more'] = True
 tricks.extend(more)
@@ -1732,7 +1735,8 @@ def flag_item(qid, pred, tid=None, words=None):
         item['neg'] = True
     pat = words or REGEX.get(tid) or MARK.get(tid)
     if pat:
-        marks = {str(i): sorted({m.group(0) for m in pat.finditer(r['items'][i][0])}) for i in pred if i < len(r.get('items', []))}
+        texts = r.get('texts') or [t for t, _ in r.get('items', [])]
+        marks = {str(i): sorted({m.group(0) for m in pat.finditer(texts[i])}) for i in pred if i < len(texts)}
         marks = {k: v for k, v in marks.items() if v}
         if marks:
             item['marks'] = marks
@@ -1746,14 +1750,43 @@ def flag_item(qid, pred, tid=None, words=None):
         item['cuts'] = cuts
         e = eliminate(qid, pred)
         item['outcome'] = e or 'none'
+    elif r['kind'] in ('count', 'pairs-count'):
+        # "how many are correct": the flagged statements pin the count to a range, and options outside it go
+        n = r['n']
+        counts = [count_option(o, n) for o in q['options']]
+        kt = sum(1 for v in pred.values() if v)
+        kf = len(pred) - kt
+        u = n - len(pred)
+        lo, hi = (kf, kf + u) if r['neg'] else (kt, kt + u)
+        keep = [k for k, c in enumerate(counts) if c is not None and lo <= c <= hi]
+        item['count'] = True
+        item['cuts'] = [k for k in range(len(counts)) if k not in keep]
+        ans = ANS[q['answer']]
+        item['outcome'] = 'misled' if ans not in keep else 'decisive' if keep == [ans] else 'narrowed' if item['cuts'] else 'none'
     return item
+
+
+def count_items(tid):
+    """practice from "how many are correct" questions: the key gives only the count, so these statements are not in the
+    trick's score, but the trick can still be applied to them"""
+    p, ex, subjects, predicts = STRICK[tid]
+    out = []
+    for qid, r in QS.items():
+        if r['kind'] not in ('count', 'pairs-count') or not 2 <= r['n'] <= 5:
+            continue
+        if not subject_ok({'subject': byid[qid]['subject']}, subjects):
+            continue
+        pred = {i: predicts for i, t in enumerate(r['texts']) if p.search(t) and not (ex and ex.search(t))}
+        if pred:
+            out.append(flag_item(qid, pred, tid))
+    return out
 
 
 def pick_item(qid, k, **extra):
     return {'q': qid, 'opt': k, 'outcome': 'hit' if ANS[byid[qid]['answer']] == k else 'miss', **extra}
 
 
-def mix(good, bad, n=10, bad_first=False):
+def mix(good, bad, n=PRACTICE_N, bad_first=False):
     """interleave helped and slipped questions, newest first: two helped to one slipped (or the other way round)"""
     key = lambda it: (-byid[it['q']]['year'], byid[it['q']]['num'])
     good, bad = sorted(good, key=key), sorted(bad, key=key)
@@ -1774,20 +1807,22 @@ for t in tricks:
         for (qid, i), v in PRED[tid].items():
             perq[qid][i] = v
         items = [flag_item(qid, pred, tid) for qid, pred in perq.items() if QS[qid]['kind'] in ('statements', 'pairs')]
+        if tid in STRICK:
+            items += count_items(tid)
         good = [x for x in items if x['outcome'] in ('decisive', 'narrowed')]
         bad = [x for x in items if x['outcome'] == 'misled']
         if grp == 'skip':
             t['practice'] = mix(good, bad, bad_first=True)
-        elif grp == 'careful':
+        elif grp in ('careful', 'unclear'):
             t['practice'] = mix(good, bad)
         else:
-            t['practice'] = sorted(good, key=lambda x: (x['outcome'] != 'decisive', -byid[x['q']]['year']))[:12]
+            t['practice'] = sorted(good, key=lambda x: (x['outcome'] != 'decisive', -byid[x['q']]['year']))[:PRACTICE_N]
     elif tid in QPICK:
         extra = (lambda qid: {'before': PAST[qid][1]}) if tid == 'past-answer' else (lambda qid: {})
         items = [pick_item(qid, k, **extra(qid)) for qid, k in QPICK[tid]]
         good = [x for x in items if x['outcome'] == 'hit']
         bad = [x for x in items if x['outcome'] == 'miss']
-        t['practice'] = mix(good, bad, bad_first=grp == 'skip') if grp in ('skip', 'careful') else sorted(good, key=lambda x: -byid[x['q']]['year'])[:12]
+        t['practice'] = mix(good, bad, bad_first=grp == 'skip') if grp in ('skip', 'careful', 'unclear') else sorted(good, key=lambda x: -byid[x['q']]['year'])[:PRACTICE_N]
     else:
         for it in t.get('practice', []):
             if it.get('twins'):

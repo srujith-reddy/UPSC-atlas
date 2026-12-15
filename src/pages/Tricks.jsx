@@ -1674,9 +1674,11 @@ function TrickSays({ it, q, t }) {
     return (
       <p>
         It flags {n === 1 ? 'statement' : 'statements'} {it.flags.map((i) => i + 1).join(' and ')} (highlighted below).
-        {' '}{it.neg
-          ? 'This question asks which statements are NOT correct, so the statements the trick calls false are the ones the answer should include.'
-          : 'Cross out every option that disagrees with what the trick says about them.'}
+        {' '}{it.count
+          ? <>This question asks <i>how many</i> statements are {it.neg ? 'not correct' : 'correct'}, so the trick fixes part of the count: cross out every option whose number can’t fit.</>
+          : it.neg
+            ? 'This question asks which statements are NOT correct, so the statements the trick calls false are the ones the answer should include.'
+            : 'Cross out every option that disagrees with what the trick says about them.'}
       </p>
     )
   }
