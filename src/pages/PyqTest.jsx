@@ -137,7 +137,7 @@ export default function PyqTest({ paper, questions, selectionKey, browseUrl, ren
           <button className="link" onClick={() => setSaveRetry((value) => value + 1)}>Retry save</button>
         </p>}
         <PyqTestResults paper={paper} questions={questions} answers={attempt.answers} elapsed={elapsed}
-          submitted={attempt.submitted} browseUrl={browseUrl} onReview={() => { move(0); setReview(true) }} onRetake={retake} />
+          submitted={attempt.submitted} browseUrl={browseUrl} onReview={(i = 0) => { move(i); setReview(true); window.scrollTo(0, 0) }} onRetake={retake} />
       </>
     )
   }

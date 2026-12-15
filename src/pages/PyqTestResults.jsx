@@ -1,7 +1,13 @@
+import { useState } from 'react'
 import { Link, useLocation, useNavigate } from 'react-router-dom'
 
 const MARKS_PER_QUESTION = { gs: 2, csat: 2.5 }
 const AREA_THRESHOLD = 70
+// papers whose questions have written explanations in the review
+const EXPLAINED_YEARS = [2026]
+
+const clock = (t) => { const s = Math.max(0, Math.round(t)); return s >= 3600 ? `${Math.floor(s / 3600)}h ${Math.floor((s % 3600) / 60)}m` : `${Math.floor(s / 60)}m ${String(s % 60).padStart(2, '0')}s` }
+const fmt = (n) => (Number.isInteger(n) ? String(n) : n.toFixed(2))
 
 export default function PyqTestResults({ paper, questions, answers, elapsed, submitted, browseUrl, onReview, onRetake }) {
   const { state } = useLocation()
@@ -12,10 +18,17 @@ export default function PyqTestResults({ paper, questions, answers, elapsed, sub
   const scored = keyed.filter((question) => answers[question.id])
   const correct = scored.filter((question) => answers[question.id] === question.answer).length
   const incorrect = scored.length - correct
+  const skipped = questions.length - answered
   const unscored = answered - scored.length
-  const marks = MARKS_PER_QUESTION[paper]
+  const marks = MARKS_PER_QUESTION[paper] ?? 2
   const score = Math.round((correct - incorrect / 3) * marks * 100) / 100
+  const max = keyed.length * marks
+  const lost = Math.round((incorrect / 3) * marks * 100) / 100
+  const pct = max ? Math.max(0, Math.min(100, (100 * score) / max)) : 0
+  const accuracy = scored.length ? Math.round((100 * correct) / scored.length) : null
+  const attemptRate = questions.length ? Math.floor((100 * answered) / questions.length) : null
   const average = answered && elapsed !== null ? Math.round(elapsed / answered) : null
+  const explained = paper === 'gs' && questions.some((q) => EXPLAINED_YEARS.includes(q.year) && (!q.exam || q.exam === 'cse'))
 
   const topics = new Map()
   for (const question of questions) {
@@ -47,85 +60,123 @@ export default function PyqTestResults({ paper, questions, answers, elapsed, sub
   const weak = areas.filter((area) => concern(area) < AREA_THRESHOLD).sort((a, b) => concern(a) - concern(b))
   const unranked = areas.filter((area) => area.attemptRate >= AREA_THRESHOLD && area.accuracy === null)
 
+  const status = (q) => {
+    const a = answers[q.id]
+    if (!a) return 'skip'
+    if (!q.answer) return 'nokey'
+    return a === q.answer ? 'right' : 'wrong'
+  }
+  const share = (n) => (questions.length ? `${(100 * n) / questions.length}%` : '0%')
+  const R = 52
+  const C = 2 * Math.PI * R
+
   return (
-    <section className="pyq-test-results" aria-labelledby="pyq-test-results-title">
-      <div className="pyq-test-results__header">
+    <section className="rc" aria-labelledby="rc-title">
+      <header className="rc__top">
         <div>
-          <p role="status">{submitted ? 'Test submitted' : 'Time is up'}</p>
-          <h2 id="pyq-test-results-title">Test results</h2>
+          <p className="rc__eyebrow" role="status"><span className="rc__dot" aria-hidden="true" />{submitted ? 'Test submitted' : 'Time is up'}{elapsed !== null && <> · {clock(elapsed)} taken</>}</p>
+          <h2 id="rc-title">Your report card</h2>
         </div>
-        <div className="pyq-test-results__actions">
-          <button className="btn btn--primary" onClick={onReview}>Review answers</button>
+        <div className="rc__actions">
+          <button className="btn btn--primary" onClick={() => onReview(0)}>{explained ? 'Review answers & explanations' : 'Review answers'}</button>
           <button className="btn" onClick={onRetake}>Retake test</button>
+        </div>
+      </header>
+
+      <div className="rc__hero">
+        <div className="rc__ring" role="img" aria-label={max ? `Score ${fmt(score)} out of ${max}` : 'No score'}>
+          <svg viewBox="0 0 120 120" aria-hidden="true">
+            <circle cx="60" cy="60" r={R} className="rc__ring-bg" />
+            <circle cx="60" cy="60" r={R} className="rc__ring-fg" strokeDasharray={C} strokeDashoffset={C * (1 - pct / 100)} transform="rotate(-90 60 60)" />
+          </svg>
+          <div>
+            <b className={score < 0 ? 'is-neg' : ''}>{max ? fmt(score) : '—'}</b>
+            <span>{max ? `of ${max} marks` : 'no answer key'}</span>
+          </div>
+        </div>
+
+        <div className="rc__summary">
+          <div className="rc__bar" role="img" aria-label={`${correct} correct, ${incorrect} incorrect, ${skipped} skipped${unscored ? `, ${unscored} without a key` : ''}`}>
+            <i className="is-right" style={{ width: share(correct) }} />
+            <i className="is-wrong" style={{ width: share(incorrect) }} />
+            {unscored > 0 && <i className="is-nokey" style={{ width: share(unscored) }} />}
+            <i className="is-skip" style={{ width: share(skipped) }} />
+          </div>
+          <ul className="rc__legend">
+            <li className="is-right"><b>{correct}</b>Correct<small>+{fmt(correct * marks)} marks</small></li>
+            <li className="is-wrong"><b>{incorrect}</b>Incorrect<small>−{fmt(lost)} marks</small></li>
+            <li className="is-skip"><b>{skipped}</b>Skipped<small>0 marks</small></li>
+            {unscored > 0 && <li className="is-nokey"><b>{unscored}</b>No answer key<small>not scored</small></li>}
+          </ul>
+          <dl className="rc__kpis">
+            <div><dt>Accuracy</dt><dd>{accuracy === null ? '—' : `${accuracy}%`}</dd><dd className="rc__sub">of answered questions</dd></div>
+            <div><dt>Attempted</dt><dd>{answered}<small>/{questions.length}</small></dd><dd className="rc__sub">{attemptRate === null ? '—' : `${attemptRate}% attempt rate`}</dd></div>
+            <div><dt>Per question</dt><dd>{average === null ? '—' : clock(average)}</dd><dd className="rc__sub">average, answered only</dd></div>
+            <div><dt>Lost to negatives</dt><dd className={lost ? 'is-neg' : ''}>{lost ? `−${fmt(lost)}` : '0'}</dd><dd className="rc__sub">one-third of {marks} per wrong answer</dd></div>
+          </dl>
         </div>
       </div>
 
-      <dl className="pyq-test-results__metrics pyq-test-results__counts">
-        <div>
-          <dt>Attempted</dt>
-          <dd>{answered} / {questions.length}</dd>
+      <section className="rc__card" aria-labelledby="rc-map">
+        <div className="rc__card-head">
+          <h3 id="rc-map">Question by question</h3>
+          <p>Tap a number to open it in the review{explained ? ', with its explanation' : ''}.</p>
         </div>
-        <div className="pyq-test-results__count--correct">
-          <dt>Correct</dt>
-          <dd>{correct}</dd>
-        </div>
-        <div className="pyq-test-results__count--incorrect">
-          <dt>Incorrect</dt>
-          <dd>{incorrect}</dd>
-        </div>
-      </dl>
-      <dl className="pyq-test-results__metrics">
-        <div>
-          <dt>Score</dt>
-          <dd>{keyed.length ? `${score} / ${keyed.length * marks}` : '—'}</dd>
-          <dd className="pyq-test-results__detail">+{marks} correct · one-third penalty per incorrect answer</dd>
-        </div>
-        <div>
-          <dt>Accuracy</dt>
-          <dd>{scored.length ? `${Math.round(100 * correct / scored.length)}%` : '—'}</dd>
-        </div>
-        <div>
-          <dt>Attempt rate</dt>
-          <dd>{questions.length ? `${Math.floor(100 * answered / questions.length)}%` : '—'}</dd>
-        </div>
-        <div>
-          <dt>Average time per answered question</dt>
-          <dd>{average === null ? '—' : `${Math.floor(average / 60)}m ${average % 60}s`}</dd>
-          <dd className="pyq-test-results__detail">Elapsed time ÷ answered questions</dd>
-        </div>
-      </dl>
-      {unscored > 0 && <p className="pyq-test-results__note">{unscored} answered without an answer key.</p>}
-      <div className="pyq-test-results__areas">
-        <AreaList tone="strong" title="Strong areas" range={`At least ${AREA_THRESHOLD}% attempted and ${AREA_THRESHOLD}% accuracy`} areas={strong} />
-        <AreaList tone="weak" title="Weak areas" range={`Attempt rate or accuracy below ${AREA_THRESHOLD}%`} areas={weak} />
-        {unranked.length > 0 && <AreaList title="Areas without a score" range="Answer key unavailable for attempted questions" areas={unranked} />}
+        <ol className="rc__map">
+          {questions.map((q, i) => {
+            const st = status(q)
+            const label = { right: 'correct', wrong: 'incorrect', skip: 'skipped', nokey: 'no answer key' }[st]
+            return (
+              <li key={q.id}>
+                <button type="button" className={`is-${st}`} onClick={() => onReview(i)} aria-label={`Question ${i + 1}, ${label}`}>{i + 1}</button>
+              </li>
+            )
+          })}
+        </ol>
+      </section>
+
+      <div className="rc__areas">
+        <AreaList tone="strong" title="Strong areas" range={`${AREA_THRESHOLD}%+ attempted and ${AREA_THRESHOLD}%+ accuracy`} areas={strong} />
+        <AreaList tone="weak" title="Needs work" range={`Attempt rate or accuracy below ${AREA_THRESHOLD}%`} areas={weak} />
+        {unranked.length > 0 && <AreaList title="Not scored" range="No answer key for the questions you attempted" areas={unranked} />}
       </div>
-      <p className="pyq-test-results__note">Area accuracy uses answered questions with an answer key.</p>
-      {backUrl ? (
-        <button className="btn pyq-test-results__back" onClick={() => navigate(-1)}>Go back</button>
-      ) : <Link className="btn pyq-test-results__back" to={browseUrl}>Go back</Link>}
+
+      <footer className="rc__foot">
+        <p>Scoring: +{marks} for a correct answer, −{fmt(marks / 3)} for a wrong one, 0 if skipped. Area accuracy counts answered questions with an answer key.</p>
+        {backUrl ? (
+          <button className="btn" onClick={() => navigate(-1)}>Go back</button>
+        ) : <Link className="btn" to={browseUrl}>Go back</Link>}
+      </footer>
     </section>
   )
 }
 
 function AreaList({ title, range, areas, tone }) {
+  const [all, setAll] = useState(false)
+  const shown = all ? areas : areas.slice(0, 6)
   return (
-    <section className={tone ? `pyq-test-results__area--${tone}` : undefined}>
-      <h3>{title}</h3>
-      <p>{range}</p>
+    <section className={`rc__card rc__area${tone ? ` rc__area--${tone}` : ''}`}>
+      <div className="rc__card-head">
+        <h3>{title}<span>{areas.length}</span></h3>
+        <p>{range}</p>
+      </div>
       {areas.length ? (
         <ul>
-          {areas.map((area) => (
+          {shown.map((area) => (
             <li key={area.id}>
-              <span>{area.label}{area.subject && <small>{area.subject}</small>}</span>
-              <span className="pyq-test-results__area-stats">
-                <span>{area.attemptRate}% attempted · {area.attempted}/{area.total}</span>
-                <span>{area.accuracy === null ? 'Accuracy unavailable' : `${area.accuracy}% accuracy · ${area.correct}/${area.scored}`}</span>
-              </span>
+              <div className="rc__area-name">{area.label}{area.subject && <small>{area.subject}</small>}</div>
+              <div className="rc__area-stat">
+                <b>{area.accuracy === null ? '—' : `${area.accuracy}%`}</b>
+                <small>{area.correct}/{area.scored} right · {area.attempted}/{area.total} tried</small>
+              </div>
+              <i className="rc__area-bar" aria-hidden="true"><em style={{ width: `${area.accuracy ?? 0}%` }} /><s style={{ width: `${area.attemptRate}%` }} /></i>
             </li>
           ))}
         </ul>
-      ) : <p>No topics in this range.</p>}
+      ) : <p className="rc__empty">No topics here yet.</p>}
+      {areas.length > 6 && (
+        <button type="button" className="link rc__more" onClick={() => setAll(!all)}>{all ? 'Show fewer' : `Show all ${areas.length}`}</button>
+      )}
     </section>
   )
 }
