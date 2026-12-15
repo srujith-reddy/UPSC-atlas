@@ -13,6 +13,8 @@
         if (t === 'light') document.querySelector('meta[name="theme-color"]').setAttribute('content', '#f6f7f9')
       } catch (e) {}
     </script>
+    <!-- Sets each page's title as soon as the address changes; must load before Google Tag Manager. -->
+    <script src="/page-titles.js"></script>
     <!-- Google Tag Manager (GTM-NRQMGS8H). Loads only on upscatlas.in, so local and preview visits are not counted. -->
     <script>
       window.dataLayer = window.dataLayer || [];

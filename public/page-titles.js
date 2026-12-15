@@ -1,0 +1,68 @@
+/*
+ * Page titles for every route, set the moment the address changes.
+ *
+ * Loaded as a plain blocking script in index.html, before Google Tag Manager,
+ * so Google Analytics always reads the new page's title (its page views fire
+ * on browser-history changes, before React has rendered the new page).
+ */
+(function () {
+  var SITE = 'UPSCAtlas'
+
+  var EXACT = {
+    '/': 'UPSCAtlas · Free UPSC Prelims preparation',
+    '/prelims': 'Prelims',
+    '/prelims/syllabus': 'Prelims Syllabus',
+    '/prelims/planner': 'Syllabus Tracker',
+    '/prelims/tricks': 'Prelims Tricks',
+    '/prelims/pyq': 'Prelims PYQs',
+    '/prelims/pyq/questions': 'Prelims PYQs · Questions',
+    '/prelims/pyq/test': 'Prelims PYQ Test',
+    '/account': 'Account & Progress',
+    '/about': 'About',
+    '/mains': 'Mains',
+    '/essentials': 'Essentials',
+    '/essentials/practice': 'Practice',
+    '/essentials/practice/polity': 'Polity Recall',
+    '/essentials/maps': 'Atlas',
+    '/essentials/timeline': 'History Timeline · Ancient & Medieval',
+    '/essentials/environment': 'Environment & Climate Conventions',
+    '/essentials/modern-history': 'Modern India Timeline',
+    '/essentials/defence': 'Defence Technology for UPSC Prelims',
+  }
+
+  function words(slug) {
+    return decodeURIComponent(slug).replace(/[-_]+/g, ' ').replace(/\b\w/g, function (c) { return c.toUpperCase() })
+  }
+
+  function titleFor(path) {
+    var p = path.replace(/\/+$/, '') || '/'
+    if (EXACT[p]) return p === '/' ? EXACT[p] : EXACT[p] + ' · ' + SITE
+    var m
+    if ((m = p.match(/^\/essentials\/maps\/([^/]+)\/practice$/))) return words(m[1]) + ' Map Practice · ' + SITE
+    if ((m = p.match(/^\/essentials\/maps\/([^/]+)$/))) return words(m[1]) + ' Atlas · ' + SITE
+    if ((m = p.match(/^\/prelims\/active-recall(?:\/([^/]+))?/))) return 'Active Recall' + (m[1] ? ' · ' + words(m[1]) : '') + ' · ' + SITE
+    if (/^\/notes(\/|$)/.test(p)) return 'Notes · ' + SITE
+    return SITE
+  }
+
+  function apply(url) {
+    try {
+      var path = new URL(url == null ? location.href : url, location.href).pathname
+      var t = titleFor(path)
+      // keep a running test timer's "⏱ 12:34 · " prefix
+      var timer = (document.title.match(/^⏱ \S+ · /) || [''])[0]
+      document.title = timer + t
+    } catch (e) {}
+  }
+
+  ;['pushState', 'replaceState'].forEach(function (name) {
+    var orig = history[name]
+    history[name] = function (state, unused, url) {
+      if (url != null) apply(url)
+      return orig.apply(this, arguments)
+    }
+  })
+  window.addEventListener('popstate', function () { apply() })
+  window.__pageTitleFor = titleFor
+  apply()
+})()

@@ -15,7 +15,6 @@ export default function DefencePage() {
   const navRef = useRef(null)
 
   useEffect(() => {
-    document.title = 'Defence Technology for UPSC Prelims · UPSCAtlas'
     let live = true
     fetch('/data/pyq/defence.json').then((r) => r.json()).then((d) => { if (live) setPyqs(d) }).catch(() => {})
     return () => { live = false }
