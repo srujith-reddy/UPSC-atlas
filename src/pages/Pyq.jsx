@@ -652,6 +652,28 @@ function QuestionSearch({ value, onChange, found }) {
   )
 }
 
+// written explanations for some papers, loaded once on first use: question id -> paragraphs
+const EXPLAINED = { 2026: '/data/pyq/explanations-2026.json' }
+const explainCache = {}
+function loadExplanations(year) {
+  if (!EXPLAINED[year]) return null
+  explainCache[year] ??= fetch(EXPLAINED[year]).then((r) => (r.ok ? r.json() : {})).catch(() => { delete explainCache[year]; return {} })
+  return explainCache[year]
+}
+
+function useExplanation(q, wanted) {
+  const [text, setText] = useState(null)
+  const eligible = wanted && (!q.exam || q.exam === 'cse') && EXPLAINED[q.year]
+  useEffect(() => {
+    setText(null)
+    if (!eligible) return
+    let live = true
+    loadExplanations(q.year)?.then((all) => { if (live) setText(all[q.id] || null) })
+    return () => { live = false }
+  }, [q.id, q.year, eligible])
+  return text
+}
+
 export function QuestionCard({ q, paper, passages, chosen, onAnswer, big, testMode, showCurrentAffairs }) {
   const [reveal, setReveal] = useState(false)
   useEffect(() => setReveal(false), [q.id])
@@ -659,6 +681,7 @@ export function QuestionCard({ q, paper, passages, chosen, onAnswer, big, testMo
   const show = testMode === 'review' || (!testMode && (reveal || done))
   const examLabel = q.session ? `${EXAMS[q.exam]} ${q.session}` : EXAMS[q.exam]
   const passageText = passages?.[q.passage]
+  const explanation = useExplanation(q, show && testMode !== 'active')
   return (
     <article className={`qcard ${big ? 'qcard--big' : ''} ${testMode === 'active' ? 'qcard--test' : ''}`}>
       <header className="qcard__head">
@@ -704,6 +727,13 @@ export function QuestionCard({ q, paper, passages, chosen, onAnswer, big, testMo
         {show && q.answer_src === 'provisional' && <span className="qcard__src">Provisional</span>}
         {show && q.answer_src === 'archive' && <span className="qcard__src">Unofficial</span>}
       </footer>}
+      {explanation && testMode !== 'active' && (
+        <section className="qcard__explain" aria-label="Explanation">
+          <h4>Why{q.answer ? ` (${q.answer})` : ''}</h4>
+          {explanation.map((para, i) => <p key={i}>{para}</p>)}
+          {q.answer_src === 'provisional' && <p className="qcard__explain-note">Based on the provisional answer key. The final key may change an answer.</p>}
+        </section>
+      )}
     </article>
   )
 }
