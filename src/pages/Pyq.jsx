@@ -653,7 +653,7 @@ function QuestionSearch({ value, onChange, found }) {
 }
 
 // written explanations for some papers, loaded once on first use: question id -> paragraphs
-const EXPLAINED = { 2026: '/data/pyq/explanations-2026.json' }
+const EXPLAINED = Object.fromEntries([2020, 2021, 2022, 2023, 2024, 2025, 2026].map((y) => [y, `/data/pyq/explanations-${y}.json`]))
 const explainCache = {}
 function loadExplanations(year) {
   if (!EXPLAINED[year]) return null
@@ -681,7 +681,7 @@ export function QuestionCard({ q, paper, passages, chosen, onAnswer, big, testMo
   const show = testMode === 'review' || (!testMode && (reveal || done))
   const examLabel = q.session ? `${EXAMS[q.exam]} ${q.session}` : EXAMS[q.exam]
   const passageText = passages?.[q.passage]
-  const explanation = useExplanation(q, show && testMode !== 'active')
+  const explanation = useExplanation(q, (show || !q.answer) && testMode !== 'active')
   return (
     <article className={`qcard ${big ? 'qcard--big' : ''} ${testMode === 'active' ? 'qcard--test' : ''}`}>
       <header className="qcard__head">
@@ -729,7 +729,7 @@ export function QuestionCard({ q, paper, passages, chosen, onAnswer, big, testMo
       </footer>}
       {explanation && testMode !== 'active' && (
         <section className="qcard__explain" aria-label="Explanation">
-          <h4>Why{q.answer ? ` (${q.answer})` : ''}</h4>
+          <h4>{q.answer ? `Why (${q.answer})` : 'Why there is no answer'}</h4>
           {explanation.map((para, i) => <p key={i}>{para}</p>)}
           {q.answer_src === 'provisional' && <p className="qcard__explain-note">Based on the provisional answer key. The final key may change an answer.</p>}
         </section>
