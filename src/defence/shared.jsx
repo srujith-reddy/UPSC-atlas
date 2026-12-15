@@ -1,5 +1,5 @@
 import { createContext, useContext, useState } from 'react'
-import { SECTIONS } from './content.js'
+import { SECTIONS } from './chapters.js'
 
 export const PyqContext = createContext({ list: [], byId: new Map(), open: () => {} })
 export const usePyqs = () => useContext(PyqContext)

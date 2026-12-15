@@ -1,12 +1,15 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { SECTIONS, UPDATED, SOURCES } from './content.js'
+import { UPDATED, SOURCES } from './content.js'
+import { SECTIONS } from './chapters.js'
 import { Widget } from './widgets.jsx'
 import { PyqContext, PyqCard, Rich, usePyqs } from './shared.jsx'
 import './defence.css'
 
-// Defence technology for UPSC Prelims: one long handbook page with a section rail, real PYQs inline,
-// photos from Wikimedia Commons, animated explainers, 3D models and a missile-range map.
+// Defence technology for UPSC Prelims: a dense reference handbook. Each chapter is a two-column grid of
+// titled tables and fact cards, with that chapter's PYQs as chips in its header.
+
+const TABLES = SECTIONS.reduce((n, s) => n + s.blocks.filter((b) => b.t === 'table' || b.t === 'facts').length, 0)
 
 export default function DefencePage() {
   const [pyqs, setPyqs] = useState([])
@@ -20,22 +23,22 @@ export default function DefencePage() {
     return () => { live = false }
   }, [])
 
-  // highlight the section being read
+  // highlight the chapter being read
   useEffect(() => {
     const els = SECTIONS.map((s) => document.getElementById(s.id)).filter(Boolean)
     const io = new IntersectionObserver((entries) => {
       const seen = entries.filter((e) => e.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top)
       if (seen[0]) setActive(seen[0].target.id)
-    }, { rootMargin: '-20% 0px -70% 0px' })
+    }, { rootMargin: '-25% 0px -65% 0px' })
     els.forEach((el) => io.observe(el))
     return () => io.disconnect()
   }, [])
 
-  // keep the active chip in view in the sideways-scrolling rail (phones)
+  // keep the active chip in view in the chapter bar
   useEffect(() => {
-    const chip = navRef.current?.querySelector(`[data-id="${active}"]`)
-    const rail = navRef.current
-    if (chip && rail && rail.scrollWidth > rail.clientWidth) rail.scrollTo({ left: chip.offsetLeft - 16, behavior: 'smooth' })
+    const bar = navRef.current
+    const chip = bar?.querySelector(`[data-id="${active}"]`)
+    if (chip && bar.scrollWidth > bar.clientWidth) bar.scrollTo({ left: chip.offsetLeft - bar.clientWidth / 2 + chip.clientWidth / 2, behavior: 'smooth' })
   }, [active])
 
   const ctx = useMemo(() => ({ list: pyqs, byId: new Map(pyqs.map((q) => [q.id, q])), open: setOpenId }), [pyqs])
@@ -48,44 +51,52 @@ export default function DefencePage() {
   return (
     <PyqContext.Provider value={ctx}>
       <div className="dfn">
-        <header className="dfn-hero">
-          <div className="dfn-hero__text">
-            <p className="eyebrow">Essentials · Science &amp; Technology</p>
-            <h1 className="display">Defence Technology</h1>
-            <p className="lede">Everything UPSC Prelims asks about missiles, aircraft, drones, stealth, warships, the military's structure, exercises and arms control, explained from first principles with every PYQ since 1997 and current affairs up to {UPDATED}.</p>
-            <div className="dfn-hero__meta">
-              <span><b>{SECTIONS.length - 1}</b> chapters</span>
-              <span><b>{pyqs.length || 46}</b> PYQs inside</span>
-              <span>Animations · 3D models · range map</span>
-            </div>
+        <header className="dfn-head">
+          <div>
+            <p className="eyebrow">Essentials · Science &amp; Technology · Security</p>
+            <h1 className="dfn-head__title">Defence Technology</h1>
+            <p className="dfn-head__lede">A Prelims reference handbook: missile classes and India's full inventory, air defence and BMD, aircraft, radar and EW, drones, warship projects, land systems, space and cyber, nuclear doctrine, the military's structure, DRDO labs, partnerships and arms control. Current to {UPDATED}.</p>
           </div>
-          <HeroArt />
+          <dl className="dfn-head__stats">
+            <div><dt>Chapters</dt><dd>{SECTIONS.length}</dd></div>
+            <div><dt>Tables</dt><dd>{TABLES}</dd></div>
+            <div><dt>PYQs</dt><dd>{pyqs.length || '46'}</dd></div>
+            <div><dt>Updated</dt><dd className="dfn-head__date">{UPDATED.replace(/^\d+ /, '')}</dd></div>
+          </dl>
         </header>
 
-        <div className="dfn-body">
-          <nav className="dfn-rail" aria-label="Chapters" ref={navRef}>
-            {SECTIONS.map((s, i) => (
-              <a key={s.id} href={`#${s.id}`} data-id={s.id} className={active === s.id ? 'is-on' : ''} onClick={go(s.id)}>
-                <span className="dfn-rail__n">{String(i + 1).padStart(2, '0')}</span>{s.short}
-              </a>
-            ))}
-          </nav>
+        <nav className="dfn-bar" aria-label="Chapters" ref={navRef}>
+          {SECTIONS.map((s, i) => (
+            <a key={s.id} href={`#${s.id}`} data-id={s.id} className={active === s.id ? 'is-on' : ''} onClick={go(s.id)}>
+              <span>{i + 1}</span>{s.short}
+            </a>
+          ))}
+        </nav>
 
-          <main className="dfn-main">
-            {SECTIONS.map((s, i) => (
+        <main>
+          {SECTIONS.map((s, i) => {
+            const pyq = s.blocks.find((b) => b.t === 'pyq')
+            const rest = s.blocks.filter((b) => b.t !== 'pyq')
+            return (
               <section key={s.id} id={s.id} className="dfn-sec">
-                <h2><span className="dfn-sec__n">{String(i + 1).padStart(2, '0')}</span>{s.title}</h2>
-                {s.blocks.map((b, j) => <Block key={j} b={b} />)}
+                <div className="dfn-sec__head">
+                  <span className="dfn-sec__n">{String(i + 1).padStart(2, '0')}</span>
+                  <h2>{s.title}</h2>
+                  {pyq?.ids?.length > 0 && <PyqChips ids={pyq.ids} />}
+                </div>
+                <div className="dfn-grid">
+                  {rest.map((b, j) => <Block key={j} b={b} />)}
+                </div>
               </section>
-            ))}
-            <section id="sources" className="dfn-sec dfn-sources">
-              <h2>Sources</h2>
-              <p>Facts are checked against official releases where they exist; open-source missile ranges and dates differ slightly between reports. Last updated {UPDATED}.</p>
-              <ul>{SOURCES.map(([t, u]) => <li key={u}><a href={u} target="_blank" rel="noreferrer">{t}</a></li>)}</ul>
-              <p className="dfn-more">More Essentials: <Link to="/essentials/environment">Environment conventions</Link> · <Link to="/essentials/maps">Maps</Link> · <Link to="/prelims/pyq">All PYQs</Link></p>
-            </section>
-          </main>
-        </div>
+            )
+          })}
+          <section id="sources" className="dfn-sec dfn-sources">
+            <div className="dfn-sec__head"><span className="dfn-sec__n">§</span><h2>Sources</h2></div>
+            <p>Checked against official releases (PIB, DRDO, MoD) where they exist. Open-source missile ranges and some dates differ between reports; the most commonly cited figure is used. Last updated {UPDATED}.</p>
+            <ul>{SOURCES.map(([t, u]) => <li key={u}><a href={u} target="_blank" rel="noreferrer">{t}</a></li>)}</ul>
+            <p className="dfn-more">More Essentials: <Link to="/essentials/environment">Environment conventions</Link> · <Link to="/essentials/maps">Maps</Link> · <Link to="/prelims/pyq">All PYQs</Link></p>
+          </section>
+        </main>
         {openId && <PyqModal id={openId} onClose={() => setOpenId(null)} />}
       </div>
     </PyqContext.Provider>
@@ -94,100 +105,55 @@ export default function DefencePage() {
 
 /* ---------------------------------------------------------------- blocks */
 
-function Block({ b }) {
-  switch (b.t) {
-    case 'lead': return <p className="dfn-lead"><Rich text={b.text} /></p>
-    case 'p': return <p className="dfn-p"><Rich text={b.text} /></p>
-    case 'h': return <h3 className="dfn-h">{b.text}</h3>
-    case 'list': return <ul className="dfn-list">{b.items.map((x, i) => <li key={i}><Rich text={x} /></li>)}</ul>
-    case 'grid': return (
-      <div className="dfn-grid">
-        {b.items.map((x) => <div key={x.title} className="dfn-tile"><h4>{x.title}</h4><p><Rich text={x.text} /></p></div>)}
-      </div>
-    )
-    case 'table': return (
-      <figure className="dfn-table">
-        <div className="dfn-table__scroll">
-          <table>
-            <thead><tr>{b.head.map((h, i) => <th key={i}>{h}</th>)}</tr></thead>
-            <tbody>{b.rows.map((r, i) => <tr key={i}>{r.map((c, j) => <td key={j} data-h={b.head[j]}><Rich text={c} /></td>)}</tr>)}</tbody>
-          </table>
-        </div>
-        {b.note && <figcaption><Rich text={b.note} /></figcaption>}
-      </figure>
-    )
-    case 'cards': return <div className="dfn-cards">{b.items.map((c) => <HardwareCard key={c.name} c={c} />)}</div>
-    case 'trap': return (
-      <aside className="dfn-trap">
-        <h4>UPSC traps</h4>
-        <ul>{b.items.map((x, i) => <li key={i}><Rich text={x} /></li>)}</ul>
-      </aside>
-    )
-    case 'mnemonic': return <aside className="dfn-mnemonic"><span>Remember</span><p><Rich text={b.text} /></p></aside>
-    case 'pyq': return <PyqChips ids={b.ids} />
-    case 'widget': return <Widget name={b.name} />
-    default: return null
-  }
-}
-
-function HardwareCard({ c }) {
+function Card({ title, wide, className = '', children }) {
   return (
-    <article className="dfn-card">
-      <WikiPhoto title={c.wiki} alt={c.name} />
-      <div className="dfn-card__body">
-        <p className="dfn-card__kind">{c.kind}</p>
-        <h4>{c.name}</h4>
-        <dl>{c.facts.map(([k, v]) => <div key={k}><dt>{k}</dt><dd><Rich text={v} /></dd></div>)}</dl>
-        <p><Rich text={c.text} /></p>
-      </div>
+    <article className={`dfn-card${wide ? ' is-wide' : ''} ${className}`}>
+      {title && <h3 className="dfn-card__title">{title}</h3>}
+      {children}
     </article>
   )
 }
 
-// Lead photo of a Wikipedia article, served from Wikimedia Commons, with a link to the file's licence page
-const photoCache = new Map()
-function wikiPhoto(title) {
-  if (!photoCache.has(title)) {
-    photoCache.set(title, fetch(`https://en.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(title)}`)
-      .then((r) => (r.ok ? r.json() : null))
-      .then((j) => {
-        const src = j?.thumbnail?.source
-        if (!src) return null
-        const m = src.match(/\/thumb\/[0-9a-f]\/[0-9a-f]{2}\/([^/]+)\//)
-        return { src, big: src.replace(/\/\d+px-/, '/500px-'), file: m ? decodeURIComponent(m[1]) : null, page: j.content_urls?.desktop?.page }
-      })
-      .catch(() => null))
+function Block({ b }) {
+  switch (b.t) {
+    case 'lead': return <p className="dfn-lead is-wide"><Rich text={b.text} /></p>
+    case 'table': {
+      const wide = b.wide ?? b.head.length >= 4
+      return (
+        <Card title={b.title} wide={wide} className={b.head.length >= 4 ? 'dfn-card--stack' : ''}>
+          <div className="dfn-tbl">
+            <table>
+              <thead><tr>{b.head.map((h, i) => <th key={i}>{h}</th>)}</tr></thead>
+              <tbody>{b.rows.map((r, i) => <tr key={i}>{r.map((c, j) => <td key={j} data-h={b.head[j]}><Rich text={c} /></td>)}</tr>)}</tbody>
+            </table>
+          </div>
+          {b.note && <p className="dfn-card__note"><Rich text={b.note} /></p>}
+        </Card>
+      )
+    }
+    case 'facts': return (
+      <Card title={b.title} wide={b.wide}>
+        <dl className="dfn-kv">{b.rows.map(([k, v]) => <div key={k}><dt>{k}</dt><dd><Rich text={v} /></dd></div>)}</dl>
+      </Card>
+    )
+    case 'list': return (
+      <Card title={b.title} wide={b.wide}>
+        <ul className="dfn-list">{b.items.map((x, i) => <li key={i}><Rich text={x} /></li>)}</ul>
+      </Card>
+    )
+    case 'trap': return (
+      <Card title="How UPSC twists it" className="dfn-card--trap">
+        <ul className="dfn-list">{b.items.map((x, i) => <li key={i}><Rich text={x} /></li>)}</ul>
+      </Card>
+    )
+    case 'mnemonic': return (
+      <Card title="Remember" className="dfn-card--mnemonic">
+        <p className="dfn-card__p"><Rich text={b.text} /></p>
+      </Card>
+    )
+    case 'widget': return <div className={`dfn-w${b.wide ? ' is-wide' : ''}`}><Widget name={b.name} /></div>
+    default: return null
   }
-  return photoCache.get(title)
-}
-
-export function WikiPhoto({ title, alt }) {
-  const ref = useRef(null)
-  const [photo, setPhoto] = useState(null)
-  const [big, setBig] = useState(true)
-  useEffect(() => {
-    if (!title) return
-    const el = ref.current
-    let live = true
-    const io = new IntersectionObserver(([e]) => {
-      if (!e.isIntersecting) return
-      io.disconnect()
-      wikiPhoto(title).then((p) => { if (live) setPhoto(p || false) })
-    }, { rootMargin: '400px' })
-    io.observe(el)
-    return () => { live = false; io.disconnect() }
-  }, [title])
-  if (photo === false) return <div ref={ref} className="dfn-photo dfn-photo--none" aria-hidden />
-  return (
-    <figure ref={ref} className="dfn-photo">
-      {photo && <img src={big ? photo.big : photo.src} alt={alt} loading="lazy" onError={() => setBig(false)} />}
-      {photo && (
-        <figcaption>
-          <a href={photo.file ? `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(photo.file)}` : photo.page} target="_blank" rel="noreferrer">Photo: Wikimedia Commons</a>
-        </figcaption>
-      )}
-    </figure>
-  )
 }
 
 /* ---------------------------------------------------------------- PYQs */
@@ -227,38 +193,3 @@ function PyqModal({ id, onClose }) {
     </div>
   )
 }
-
-/* ---------------------------------------------------------------- hero art */
-
-// a missile climbing over a radar sweep, drawn in SVG and animated with CSS
-function HeroArt() {
-  return (
-    <div className="dfn-hero__art" aria-hidden>
-      <svg viewBox="0 0 320 220">
-        <defs>
-          <radialGradient id="dfnSweep" cx="0" cy="1" r="1">
-            <stop offset="0" stopColor="#34d399" stopOpacity="0.35" />
-            <stop offset="1" stopColor="#34d399" stopOpacity="0" />
-          </radialGradient>
-          <linearGradient id="dfnFlame" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stopColor="#fde047" />
-            <stop offset="1" stopColor="#f97316" stopOpacity="0" />
-          </linearGradient>
-        </defs>
-        <g className="dfn-hero__rings" transform="translate(40 200)">
-          {[40, 80, 120, 160].map((r) => <path key={r} d={`M${-r} 0 A${r} ${r} 0 0 1 ${r} 0`} />)}
-          <path className="dfn-hero__sweep" d="M0 0 L170 0 A170 170 0 0 0 147 -85 Z" fill="url(#dfnSweep)" />
-        </g>
-        <path className="dfn-hero__arc" d="M40 200 Q170 -40 300 190" />
-        <g className="dfn-hero__missile">
-          <rect x="-3" y="-16" width="6" height="26" rx="2" />
-          <path d="M-3 -16 L0 -24 L3 -16 Z" />
-          <path className="dfn-hero__flame" d="M-3 10 L0 26 L3 10 Z" fill="url(#dfnFlame)" />
-        </g>
-        <circle className="dfn-hero__blip" cx="236" cy="70" r="3" />
-        <circle className="dfn-hero__blip dfn-hero__blip--2" cx="120" cy="120" r="2.5" />
-      </svg>
-    </div>
-  )
-}
-

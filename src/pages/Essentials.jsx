@@ -57,7 +57,7 @@ export default function Essentials() {
           <div className="atlas-card__art" aria-hidden />
           <div className="atlas-card__body">
             <h2>Defence Technology</h2>
-            <p>Missiles, aircraft, drones, stealth, warships, ranks, exercises and arms control, with every PYQ, 3D models, animations and 2024–26 current affairs.</p>
+            <p>Missiles, air defence, aircraft, radar, drones, warship projects, DRDO labs, partnerships and arms control: dense reference tables with every PYQ and 2024–26 current affairs.</p>
             <span className="pill pill--live">Open</span>
           </div>
         </Link>
