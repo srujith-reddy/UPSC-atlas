@@ -53,6 +53,14 @@ export default function Essentials() {
             <span className="pill pill--live">Open</span>
           </div>
         </Link>
+        <Link to="/essentials/defence" className="atlas-card atlas-card--defence">
+          <div className="atlas-card__art" aria-hidden />
+          <div className="atlas-card__body">
+            <h2>Defence Technology</h2>
+            <p>Missiles, aircraft, drones, stealth, warships, ranks, exercises and arms control, with every PYQ, 3D models, animations and 2024–26 current affairs.</p>
+            <span className="pill pill--live">Open</span>
+          </div>
+        </Link>
         <Link to="/essentials/practice" className="atlas-card atlas-card--practice">
           <div className="atlas-card__art" aria-hidden>
             <span className="pq-art">

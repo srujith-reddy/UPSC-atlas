@@ -2897,7 +2897,7 @@ a.tool-card:hover .tool-card__go { color: var(--accent-2); transform: translateX
 .pq-art__q { grid-column: 1 / -1; height: 18px; border-radius: 6px; background: var(--surface-2, var(--surface)); border: 1px solid var(--line-2); }
 .pq-art__opt { height: 16px; border-radius: 999px; border: 1px solid var(--line-2); background: var(--surface); }
 .pq-art__opt.is-ok { border-color: rgba(52, 211, 153, 0.7); background: rgba(16, 185, 129, 0.22); box-shadow: 0 0 12px rgba(52, 211, 153, 0.35); }
-@media (max-width: 900px) { .essentials .atlas-grid { grid-template-columns: 1fr 1fr; } .essentials .atlas-card--practice { grid-column: 1 / -1; } }
+@media (max-width: 900px) { .essentials .atlas-grid { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 600px) {
   /* phones: the art sits above the text, full width, so the map drawing stays readable */
   .essentials .atlas-grid { grid-template-columns: 1fr; gap: 12px; }
@@ -4309,3 +4309,13 @@ html.pl-locked { overflow: hidden; } /* on html: body is height 100%, so locking
 .qcard__explain p:last-child { margin-bottom: 0; }
 .qcard__explain .qcard__explain-note { font-size: 12px; color: var(--text-3); }
 .rc__more { margin-top: 10px; font-size: 13px; }
+
+/* ================================================================ Defence technology (Essentials card) */
+.essentials .atlas-card--defence .atlas-card__art {
+  background:
+    radial-gradient(circle at 74% 34%, #f97316 0 4px, transparent 5px),
+    radial-gradient(circle at 50% 100%, transparent 0 28%, var(--line-2) 28% 29%, transparent 29% 48%, var(--line-2) 48% 49%, transparent 49% 68%, var(--line-2) 68% 69%, transparent 69%),
+    conic-gradient(from -90deg at 50% 100%, transparent 0deg, rgba(52, 211, 153, .22) 40deg, transparent 41deg),
+    var(--k3);
+}
+

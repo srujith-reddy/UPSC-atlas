@@ -37,6 +37,7 @@ const MapPractice = lazy(() => import('./practice/MapPractice.jsx'))
 const TimelinePage = lazy(() => import('./timeline/TimelinePage.jsx'))
 const EnvTimeline = lazy(() => import('./climate/EnvTimeline.jsx'))
 const ModernTimeline = lazy(() => import('./history/ModernTimeline.jsx'))
+const DefencePage = lazy(() => import('./defence/DefencePage.jsx'))
 const Planner = lazy(() => import('./planner/Planner.jsx'))
 const NotesPage = lazy(() => import('./notes/NotesPage.jsx'))
 
@@ -154,6 +155,7 @@ export default function App() {
           <Route path="/essentials/timeline" element={<Suspense fallback={<PageLoader label="Loading the timeline…" />}><TimelinePage /></Suspense>} />
           <Route path="/essentials/environment" element={<Suspense fallback={<PageLoader label="Loading the conventions timeline…" />}><EnvTimeline /></Suspense>} />
           <Route path="/essentials/modern-history" element={<Suspense fallback={<PageLoader label="Loading the modern history timeline…" />}><ModernTimeline /></Suspense>} />
+          <Route path="/essentials/defence" element={<Suspense fallback={<PageLoader label="Loading Defence Technology…" />}><DefencePage /></Suspense>} />
           <Route path="*" element={<Home />} />
         </Routes>
       </main>
