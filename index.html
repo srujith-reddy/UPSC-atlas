@@ -13,6 +13,19 @@
         if (t === 'light') document.querySelector('meta[name="theme-color"]').setAttribute('content', '#f6f7f9')
       } catch (e) {}
     </script>
+    <!-- Google Tag Manager (GTM-NRQMGS8H). Loads only on upscatlas.in, so local and preview visits are not counted. -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      if (/(^|\.)upscatlas\.in$/.test(location.hostname)) {
+        gtag('js', new Date());
+        dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+        var g = document.createElement('script');
+        g.async = true;
+        g.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-NRQMGS8H';
+        document.head.appendChild(g);
+      }
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
