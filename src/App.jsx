@@ -47,6 +47,7 @@ const NAV = [
   { to: '/mains', label: 'Mains', hint: 'GS I–IV, Essay and Optional syllabus' },
   { to: '/essentials', label: 'Essentials', hint: 'Maps, timelines, practice' },
   { to: '/notes', label: 'Notes', hint: 'Your notes and mistakes notebook' },
+  { to: '/groups', label: 'Groups', hint: 'Private study groups: progress and resources' },
   { to: '/about', label: 'About', hint: 'About UPSCAtlas' },
 ]
 
@@ -116,9 +117,6 @@ export default function App() {
               ))}
               <NavLink to="/account" className={({ isActive }) => `mnav__link ${isActive ? 'is-active' : ''}`}>
                 <span>{user ? 'My progress' : 'Sign in'}</span><small>{user ? 'Your tests, notes and plan' : 'Save progress across devices'}</small>
-              </NavLink>
-              <NavLink to="/groups" className={({ isActive }) => `mnav__link ${isActive ? 'is-active' : ''}`}>
-                <span>Study groups</span><small>Private groups: progress and resources</small>
               </NavLink>
             </nav>
           </>

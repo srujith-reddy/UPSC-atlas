@@ -4319,3 +4319,13 @@ html.pl-locked { overflow: hidden; } /* on html: body is height 100%, so locking
     var(--k3);
 }
 
+
+/* Home: study groups banner */
+.home-groups { display: flex; align-items: center; gap: 16px; margin: 20px 0 8px; padding: 16px 20px; border-radius: 14px; border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line-2)); background: linear-gradient(100deg, color-mix(in srgb, var(--accent) 14%, var(--surface)), var(--surface) 70%); transition: border-color 0.15s, transform 0.15s; }
+.home-groups:hover { border-color: var(--accent); transform: translateY(-1px); }
+.home-groups__new { flex: none; padding: 3px 9px; border-radius: 999px; font: 700 11px var(--sans); letter-spacing: 0.06em; text-transform: uppercase; color: #03140d; background: var(--accent); }
+.home-groups__body { flex: 1; min-width: 0; display: grid; gap: 3px; }
+.home-groups__body strong { font-size: 16px; }
+.home-groups__body span { color: var(--text-2); font-size: 13.5px; }
+.home-groups__cta { flex: none; }
+@media (max-width: 640px) { .home-groups { flex-wrap: wrap; } .home-groups__body { flex-basis: calc(100% - 70px); } .home-groups__cta { width: 100%; justify-content: center; } }

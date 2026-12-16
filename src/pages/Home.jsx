@@ -110,6 +110,15 @@ export default function Home() {
         {FACTS.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}
       </dl>
 
+      <Link to="/groups" className="home-groups">
+        <span className="home-groups__new">New</span>
+        <span className="home-groups__body">
+          <strong>Study groups: prepare with your friends</strong>
+          <span>Make a private group, invite friends with a link, see each other’s PYQs, tests and revision, and share notes and resources.</span>
+        </span>
+        <span className="btn btn--primary home-groups__cta">Start a group</span>
+      </Link>
+
       <section className="home__section" id="home-offer" aria-labelledby="home-offer-title">
         <h2 id="home-offer-title" className="section-title">Everything inside, free</h2>
         <div className="offer">
