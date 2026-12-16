@@ -80,7 +80,7 @@ export default function PolityPractice() {
             {!module.oneWay && <Chips label="Ask" value={style} options={STYLES} onChange={setStyle} />}
           </div>
 
-          <p className="px-blurb">{module.blurb} <span>{seconds ? `Bubbles land in ${seconds} s and the next question follows · ` : 'Untimed: Check, then Next · '}+10 correct{seconds ? ', up to +5 for speed' : ''} · −3 wrong{seconds ? ' or missed' : ''}</span></p>
+          <p className="px-blurb">{module.blurb} <span>{seconds ? `Answer before the bubbles land in ${seconds} s · ` : 'Untimed · '}Tap an answer to see the result straight away, then Next · +10 correct{seconds ? ', up to +5 for speed' : ''} · −3 wrong{seconds ? ' or missed' : ''}</span></p>
 
           <div className="px-sets">
             {module.chapters.length > 1 && (
@@ -125,43 +125,34 @@ function SetCard({ title, sub, n, id, onClick, featured }) {
 }
 
 const LANES = ['#34d399', '#38bdf8', '#a78bfa', '#fbbf24']
-const REVEAL_MS = 1500   // timed rounds: how long the answer shows before the next question
-
-// Answers fall as bubbles towards the clue. Tap (or press A–D) to choose one; you can switch until they land.
-// Timed: when they land the answer is revealed and the next question follows by itself.
-// Untimed: the bubbles float in place; Check, then Next.
+// Answers fall as bubbles towards the clue (timed) or float in place (untimed). Tapping one (or pressing A–D) answers
+// at once: the result and the right answer show straight away, and Next moves on. If the bubbles land first, it is
+// marked out of time and the answer is shown.
 function Round({ run, setRun, module, seconds }) {
   const q = run.questions[run.index]
   const t0 = useRef(performance.now())
-  const [choice, setChoice] = useState(null)
-  const [pickedAt, setPickedAt] = useState(null)
   const [result, setResult] = useState(null)   // { pick, correct, points }
   const timed = seconds > 0
   const answered = result != null
 
-  function grade(pick, at) {
+  function grade(pick, at, skip) {
     if (answered) return
     const ms = pick == null ? null : at - t0.current
     const correct = pick === q.correctIndex
     const bonus = correct && timed && ms != null ? Math.round(5 * Math.max(0, 1 - ms / (seconds * 1000))) : 0
-    const points = pick == null ? (timed ? -3 : 0) : correct ? 10 + bonus : -3
-    setResult({ pick, correct, points })
+    const points = pick == null ? (timed && !skip ? -3 : 0) : correct ? 10 + bonus : -3
+    setResult({ pick, correct, points, skip })
     const row = {
       question: q, q: q.reverse ? q.prompt : `${q.prompt} ${q.statement}`,
       given: pick == null ? null : q.options[pick], expected: q.options[q.correctIndex], correct, ms, points,
-      note: pick == null && timed ? 'Out of time' : '',
+      note: skip ? 'Skipped' : pick == null && timed ? 'Out of time' : '',
     }
     setRun((r) => ({ ...r, score: r.score + points, streak: correct ? r.streak + 1 : 0, log: [...r.log, row] }))
   }
   const next = () => setRun((r) => ({ ...r, index: r.index + 1 }))
-  const left = useCountdown(seconds, run.index, !answered, () => grade(choice, pickedAt))
-  useEffect(() => {
-    if (!timed || !answered) return
-    const t = setTimeout(next, REVEAL_MS)
-    return () => clearTimeout(t)
-  }, [timed, answered]) // eslint-disable-line react-hooks/exhaustive-deps
-  const choose = (i) => { if (!answered) { setChoice(i); setPickedAt(performance.now()) } }
-  useAnswerKeys(q.options.length, choose, answered ? next : timed ? () => { grade(choice, pickedAt); next() } : choice != null ? () => grade(choice, pickedAt) : null, true)
+  const left = useCountdown(seconds, run.index, !answered, () => grade(null))
+  const choose = (i) => grade(i, performance.now())
+  useAnswerKeys(q.options.length, choose, answered ? next : null, true)
 
   const last = run.index === run.questions.length - 1
   const long = q.reverse
@@ -185,38 +176,28 @@ function Round({ run, setRun, module, seconds }) {
           <blockquote className={`pb-clue${module.quote ? ' is-quote' : ''}${q.reverse ? ' is-big' : ''}`}>{q.statement}</blockquote>
           {answered && (
             <div className="pb-verdict" role="status">
-              <strong>{verdict === 'right' ? `Correct · +${result.points}` : verdict === 'late' ? (timed ? 'Out of time · −3' : 'No answer') : 'Not quite · −3'}</strong>
+              <strong>{verdict === 'right' ? `Correct · +${result.points}` : verdict === 'late' ? (result.skip ? 'Skipped' : timed ? 'Out of time · −3' : 'No answer') : 'Not quite · −3'}</strong>
               <p><b>{answerText(module, q.answer)}</b>: {module.quote ? q.meta?.title : q.provision}
                 {q.meta?.page && <> · <a className="link" href={`${CONSTITUTION_PDF}#page=${q.meta.page}`} target="_blank" rel="noreferrer">Official text</a></>}
               </p>
             </div>
           )}
-          {!timed && (
-            <div className="pb-actions">
-              {!answered
-                ? <button type="button" className="btn btn--primary" disabled={choice == null} onClick={() => grade(choice, pickedAt)}>Check</button>
-                : <button type="button" className="btn btn--primary" onClick={next} autoFocus>{last ? 'See report' : 'Next'} <kbd>↵</kbd></button>}
-            </div>
-          )}
-          {timed && (
-            <div className="pb-actions">
-              {/* timed: Next locks in the current choice (or skips) and moves straight on */}
-              <button type="button" className="btn btn--primary" onClick={() => { if (!answered) grade(choice, pickedAt); next() }}>
-                {last ? 'See report' : 'Next'} <kbd>↵</kbd>
-              </button>
-            </div>
-          )}
-          {timed && !answered && <p className="px-hint">{choice == null ? 'Tap a bubble, or press A–D, before they land.' : 'Answer chosen. You can switch until the bubbles land.'}</p>}
+          <div className="pb-actions">
+            {answered
+              ? <button type="button" className="btn btn--primary" onClick={next} autoFocus>{last ? 'See report' : 'Next'} <kbd>↵</kbd></button>
+              : <button type="button" className="btn" onClick={() => grade(null, null, true)}>Skip · show answer</button>}
+          </div>
+          {!answered && <p className="px-hint">Tap a bubble, or press A–D{timed ? ', before they land' : ''}. Your first tap is your answer.</p>}
         </div>
         <div className={`pb-sky${long ? ' is-long' : ''}${timed ? ' is-falling' : ' is-floating'}${answered ? ' is-done' : ''}`}
           style={{ '--fall': `${seconds}s` }} role="group" aria-label="Answer bubbles">
           {q.options.map((o, i) => {
-            const state = !answered ? (choice === i ? ' is-picked' : '') : i === q.correctIndex ? ' is-right' : i === result.pick ? ' is-wrong' : ' is-dim'
+            const state = !answered ? '' : i === q.correctIndex ? ' is-right' : i === result.pick ? ' is-wrong' : ' is-dim'
             const [tag, main] = !long && module.label && o.startsWith(`${module.label} `) ? [module.label, o.slice(module.label.length + 1)] : [null, o]
             return (
               <div key={i} className="pb-lane" style={{ '--c': LANES[i] }}>
                 <div className="pb-drop">
-                  <button type="button" className={`pb-bubble${state}`} onClick={() => choose(i)} disabled={answered} aria-pressed={choice === i} title={long ? o : undefined}>
+                  <button type="button" className={`pb-bubble${state}`} onClick={() => choose(i)} disabled={answered} title={long ? o : undefined}>
                     <kbd>{LETTERS[i]}</kbd>
                     {tag && <small>{tag}</small>}
                     <span>{main}</span>

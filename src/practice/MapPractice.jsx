@@ -180,9 +180,8 @@ function Practice({ region }) {
             <CountField value={count} onChange={setCount} disabled={loading} />
             <Chips label="Time per question" value={seconds} options={TIME_CHOICES} onChange={setSeconds} disabled={loading} />
             <p className="mpx__rules">
-              {seconds && effMode !== 'type'
-                ? `Timed: your last choice counts when the ${seconds} s run out, then the next question comes up by itself.`
-                : 'Pick your answer, press Check, then Next.'}
+              {effMode === 'identify' ? 'Tap an option to answer: the result shows straight away, then Next.' : 'Answer, press Check to see the result straight away, then Next.'}
+              {seconds ? ` If the ${seconds} s run out, your current answer is checked.` : ''}
               {' '}{effMode === 'locate' ? 'Up to 100 points a question, by how close your pin lands.' : `+10 correct${seconds ? ', up to +5 for speed' : ''} · −3 wrong.`}
             </p>
             {status && <p className="mpx__status" role="alert">{status}</p>}
@@ -312,7 +311,6 @@ function TopicPicker({ topics, picked, onChange, disabled }) {
 function Play({ run, setRun, round, region }) {
   const { item, options, validStates } = round
   const seconds = run.seconds
-  const auto = seconds > 0 && run.mode !== 'type'   // timed: no Check / Next, the clock moves on
   const answered = run.answer != null
   const t0 = useRef(performance.now())
   const [typed, setTyped] = useState('')
@@ -336,7 +334,7 @@ function Play({ run, setRun, round, region }) {
       const bonus = correct && seconds && ms != null ? Math.round(5 * Math.max(0, 1 - ms / (seconds * 1000))) : 0
       points = correct ? 10 + bonus : -3
     }
-    if (given == null) note = seconds ? 'Out of time' : ''
+    if (given == null) note = answer.skip ? 'Skipped' : seconds ? 'Out of time' : ''
     const expected = run.mode === 'state' ? validStates.join(', ') : run.mode === 'locate' ? `${item.name}${item.states.size ? ` (${[...item.states].join(', ')})` : ''}` : item.name
     const q = run.mode === 'locate' || run.mode === 'state' ? `${PROMPTS[run.mode]} ${item.name}${run.mode === 'state' ? '?' : ''}` : `${item.layerLabel}: ${PROMPTS[run.mode].toLowerCase()}`
     return { correct, points, row: { item, q, given, expected, correct, ms: ms == null ? null : Math.min(ms, (seconds || 9e9) * 1000), points, note, pin: answer.pin, path: answer.path } }
@@ -348,20 +346,16 @@ function Play({ run, setRun, round, region }) {
     setRun((r) => ({ ...r, answer: { ...answer, correct, points }, score: r.score + points, streak: correct ? r.streak + 1 : 0, log: [...r.log, row] }))
   }
   const next = () => setRun((r) => ({ ...r, index: r.index + 1, answer: null, pin: null, path: null, pickedState: null, choice: null, pickedAt: null }))
-  function advanceWith(answer) {   // timed: grade the last choice and move straight on
-    const { correct, points, row } = grade(answer)
-    setRun((r) => ({ ...r, score: r.score + points, streak: correct ? r.streak + 1 : 0, log: [...r.log, row],
-      index: r.index + 1, answer: null, pin: null, path: null, pickedState: null, choice: null, pickedAt: null }))
-  }
   const current = () => ({ index: run.choice ?? null, pin: run.pin, path: run.path && run.path.length > 1 ? run.path : null, state: run.pickedState, text: typed.trim() || null, at: run.pickedAt })
-  const left = useCountdown(seconds, run.index, !answered, () => (auto ? advanceWith(current())
-    : check({ ...current(), timeout: true, at: run.mode === 'type' && typed.trim() ? performance.now() : run.pickedAt })))
-  const choose = (i) => { if (!answered) setRun((r) => ({ ...r, choice: i, pickedAt: performance.now() })) }
-  useAnswerKeys(options ? options.length : 0, choose, auto ? () => advanceWith(current()) : answered ? next : (run.choice != null ? () => check(current()) : null), true)
+  // every answer is checked as soon as it is given, so its result shows before the next question
+  const left = useCountdown(seconds, run.index, !answered, () =>
+    check({ ...current(), timeout: true, at: run.mode === 'type' && typed.trim() ? performance.now() : run.pickedAt }))
+  const choose = (i) => { if (!answered) check({ index: i, at: performance.now() }) }
 
   const a = run.answer
   const last = run.index === run.rounds.length - 1
-  const ready = run.mode === 'identify' ? run.choice != null : run.mode === 'locate' ? Boolean(run.pin) : run.mode === 'state' ? Boolean(run.pickedState) : Boolean(typed.trim())
+  const ready = run.mode === 'locate' ? Boolean(run.pin) : run.mode === 'state' ? Boolean(run.pickedState) : Boolean(typed.trim())
+  useAnswerKeys(options ? options.length : 0, choose, answered ? next : run.mode !== 'identify' && run.mode !== 'type' && ready ? () => check({ ...current(), at: run.pickedAt }) : null, true)
   return (
     <section className="mpx__play" aria-label="Question">
       <div className="mpx__hud">
@@ -385,8 +379,8 @@ function Play({ run, setRun, round, region }) {
         {run.mode === 'identify' && (
           <div className="px-options mpx__options">
             {options.map((o, i) => {
-              const st = !answered ? (run.choice === i ? ' is-picked' : '') : o === item ? ' is-right' : a.index === i ? ' is-wrong' : ' is-dim'
-              return <button key={o.name} type="button" className={`px-option${st}`} disabled={answered} onClick={() => choose(i)} aria-pressed={run.choice === i}>
+              const st = !answered ? '' : o === item ? ' is-right' : a.index === i ? ' is-wrong' : ' is-dim'
+              return <button key={o.name} type="button" className={`px-option${st}`} disabled={answered} onClick={() => choose(i)}>
                 <kbd>{LETTERS[i]}</kbd><span>{o.name}</span></button>
             })}
           </div>
@@ -405,30 +399,22 @@ function Play({ run, setRun, round, region }) {
           </select>
         )}
         {run.mode === 'locate' && !answered && <p className="mpx__hint">{run.pin ? 'Tap again to move your pin.' : 'Tap the map to drop your pin.'}</p>}
-        {auto && ready && <p className="mpx__locked">Answer saved. Change it, or press Next to move on.</p>}
 
         {answered && (
-          <div className={`px-feedback is-${a.correct ? 'right' : a.timeout ? 'late' : 'wrong'}`} role="status">
+          <div className={`px-feedback is-${a.correct ? 'right' : a.timeout || a.skip ? 'late' : 'wrong'}`} role="status">
             <strong>{run.mode === 'locate' ? (a.pin ? `${a.points} points · ${a.km < 1 ? 'right on it' : `${Math.round(a.km).toLocaleString('en-IN')} km away`}` : 'Out of time · 0')
-              : a.correct ? `Correct · +${a.points}` : a.points === 0 ? 'Out of time' : 'Not quite · −3'}</strong>
+              : a.correct ? `Correct · +${a.points}` : a.skip ? 'Skipped' : a.points === 0 ? (seconds ? 'Out of time' : 'No answer') : 'Not quite · −3'}</strong>
             <p><b>{item.name}</b>{item.states.size > 0 && <> · {[...item.states].join(', ')}</>}</p>
             {item.desc && <p className="px-feedback__desc">{item.desc}</p>}
           </div>
         )}
-        {auto && (
-          <div className="mpx__actions">
-            <p className="mpx__note">Detailed report will be available after the test.</p>
-            <button type="button" className="btn btn--primary" onClick={() => advanceWith(current())}>{last ? 'Finish' : 'Next'} <kbd>↵</kbd></button>
-          </div>
-        )}
-        {!auto && (
-          <div className="mpx__actions">
-            <p className="mpx__note">Detailed report will be available after the test.</p>
-            {!answered
-              ? <button type="button" className="btn btn--primary" disabled={!ready} onClick={() => check({ ...current(), at: run.mode === 'type' ? performance.now() : run.pickedAt })}>Check</button>
-              : <button type="button" className="btn btn--primary" onClick={next} autoFocus>{last ? 'See report' : 'Next'} <kbd>↵</kbd></button>}
-          </div>
-        )}
+        <div className="mpx__actions">
+          {answered
+            ? <button type="button" className="btn btn--primary" onClick={next} autoFocus>{last ? 'See report' : 'Next'} <kbd>↵</kbd></button>
+            : run.mode === 'identify'
+              ? <button type="button" className="btn" onClick={() => check({ skip: true })}>Skip · show answer</button>
+              : <button type="button" className="btn btn--primary" disabled={!ready} onClick={() => check({ ...current(), at: run.mode === 'type' ? performance.now() : run.pickedAt })}>Check</button>}
+        </div>
       </div>
     </section>
   )
