@@ -120,3 +120,16 @@
   .grp-form--row .btn { justify-self: start; }
   .grp .field__row { grid-template-columns: 1fr; }
 }
+
+.grp-cons { list-style: none; margin: 0 0 10px; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(400px, 1fr)); gap: 8px; }
+.grp-cons li { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 12px; padding: 10px 12px; border-radius: 11px; border: 1px solid var(--line); background: var(--bg-2); }
+.grp-cons li.is-me { border-color: color-mix(in srgb, var(--accent) 55%, var(--line)); }
+.grp-cons__who { display: grid; gap: 2px; min-width: 0; }
+.grp-cons__who strong { font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.grp-cons__who small { color: var(--text-3); font-size: 12px; }
+.grp-cons__map .hm { overflow: visible; }
+@media (max-width: 560px) {
+  .grp-cons { grid-template-columns: 1fr; }
+  .grp-cons li { grid-template-columns: auto minmax(0, 1fr); }
+  .grp-cons__map { grid-column: 1 / -1; }
+}

@@ -3,6 +3,7 @@ import { Link, useNavigate, useParams } from 'react-router-dom'
 import { useAccount } from '../AccountContext.jsx'
 import { AccountForm, AuthShell } from '../pages/Account.jsx'
 import * as api from './api.js'
+import { ConsistencyMeter, Heatmap, Legend, fmtTime, summarise, toDays } from '../activity/ActivityCalendar.jsx'
 import './groups.css'
 
 // Study groups: private groups of students who see each other's progress and share updates and resources.
@@ -237,7 +238,7 @@ function Group() {
         ))}
       </div>
 
-      {tab === 'progress' && <Board gid={id} allTime={members} />}
+      {tab === 'progress' && <><Board gid={id} allTime={members} /><Consistency gid={id} members={members} /></>}
       {tab === 'feed' && <Feed gid={id} names={names} me={me} owner={owner} />}
       {tab === 'members' && <Members group={group} members={members} owner={owner} reload={reload} onGone={() => navigate('/groups', { replace: true })} onRenamed={(g) => setGroup({ ...group, ...g })} />}
     </>
@@ -344,6 +345,52 @@ function Board({ gid, allTime }) {
           <p className="grp-fine">Counts come from each member’s account: PYQs answered in practice, finished timed tests, Practice rounds (map games and Polity Recall), Active Recall questions viewed, and planner topics marked read or revised. {days ? `Only activity in the last ${days} days is counted.` : ''}</p>
         </>
       )}
+    </section>
+  )
+}
+
+/* consistency: everyone's last 12 weeks */
+
+function Consistency({ gid, members }) {
+  const [rows, setRows] = useState(null)
+  const [error, setError] = useState('')
+  useEffect(() => {
+    let on = true
+    api.groupCalendar(gid).then((r) => { if (on) setRows(r || []) }).catch((e) => { if (on) { setError(e.setup ? 'The consistency calendar is being set up.' : e.message); setRows([]) } })
+    return () => { on = false }
+  }, [gid])
+  const cards = useMemo(() => {
+    if (!rows) return null
+    const by = {}
+    for (const r of rows) (by[r.user_id] ||= []).push(r)
+    return members.map((m) => {
+      const days = toDays(by[m.user_id])
+      return { m, days, s: summarise(days, 84) }
+    }).sort((a, b) => b.s.consistency - a.s.consistency || b.s.week - a.s.week)
+  }, [rows, members])
+  return (
+    <section className="grp-panel">
+      <div className="grp-board__bar">
+        <h2>Consistency · last 12 weeks</h2>
+        <Legend />
+      </div>
+      {error && <p className="grp-muted">{error}</p>}
+      {!cards ? <p className="grp-muted" role="status"><span className="acct-spinner" aria-hidden /> Loading…</p> : (
+        <ul className="grp-cons">
+          {cards.map(({ m, days, s }) => (
+            <li key={m.user_id} className={m.is_me ? 'is-me' : ''}>
+              <ConsistencyMeter value={s.consistency} size={64} label={false} />
+              <div className="grp-cons__who">
+                <strong>{m.name}{m.is_me && <em className="grp-you">You</em>}</strong>
+                <small>{s.current ? `🔥 ${s.current}-day streak` : 'No streak'} · {s.last30}/30 days active</small>
+                <small>{fmtTime(s.week)} this week · {fmtTime(s.today)} today</small>
+              </div>
+              <div className="grp-cons__map"><Heatmap days={days} weeks={12} cell={10} gap={3} labels={false} /></div>
+            </li>
+          ))}
+        </ul>
+      )}
+      <p className="grp-fine">The ring is consistency: the share of the last 30 days each member was active. Time counts while a member has UPSCAtlas open and is using it.</p>
     </section>
   )
 }

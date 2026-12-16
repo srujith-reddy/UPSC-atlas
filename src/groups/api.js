@@ -1,4 +1,5 @@
 import { supabase } from '../supabase.js'
+import { timeZone } from '../studyTime.js'
 
 // Study groups (supabase/schema.sql, "Study groups"). Every read and change goes through row level security
 // and the group functions there, which check that the caller is a member (or the owner) first.
@@ -42,6 +43,7 @@ export const removeMember = (gid, member) => call('remove_member', { gid, member
 export const updateGroup = (gid, name, about) => call('update_group', { gid, p_name: name, p_about: about || '' })
 export const resetInvite = (gid) => call('reset_invite', { gid })
 export const deleteGroup = (gid) => call('delete_group', { gid })
+export const groupCalendar = (gid) => call('group_calendar', { gid, p_days: 84, p_tz: timeZone() })
 export const groupProgress = (gid, days) => call('group_progress', { gid, p_days: days || null })
 
 export async function loadGroup(gid) {

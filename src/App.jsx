@@ -21,6 +21,7 @@ import SiteFooter from './SiteFooter.jsx'
 import { useTheme } from './theme.js'
 import { usePlannerSync } from './planner/sync.js'
 import { useNotesSync } from './notes/sync.js'
+import { useStudyTimer } from './studyTime.js'
 
 const ActiveRecall = lazy(() => import('./pages/ActiveRecall.jsx'))
 const Tricks = lazy(() => import('./pages/Tricks.jsx'))
@@ -63,6 +64,7 @@ export default function App() {
   const { user } = useAccount()
   usePlannerSync(user?.id)
   useNotesSync(user?.id)
+  useStudyTimer(user?.id)
   const notes = pathname === '/notes' || pathname.startsWith('/notes/')
   const fullBleed = pathname.startsWith('/essentials/maps') || pathname.startsWith('/essentials/timeline') || pathname.startsWith('/essentials/environment') || pathname.startsWith('/essentials/modern-history') || pathname.startsWith('/prelims/active-recall/')
   // Focus mode: the timelines can hide their own top bars to give the reading area more room.

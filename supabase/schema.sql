@@ -532,3 +532,82 @@ revoke all on function public.is_group_member(uuid), public.is_group_owner(uuid)
 grant execute on function public.is_group_member(uuid), public.is_group_owner(uuid), public.my_groups(), public.create_group(text, text),
   public.group_preview(text), public.join_group(text), public.leave_group(uuid), public.remove_member(uuid, uuid),
   public.update_group(uuid, text, text), public.reset_invite(uuid), public.delete_group(uuid), public.group_progress(uuid, integer) to authenticated;
+
+-- Study time and the activity calendar (My progress and study groups). study_days keeps, for each user and day,
+-- the seconds the app was open and in use (counted in the browser while the tab is visible and the user is active).
+-- my_calendar / group_calendar give one row per active day: activities that day (PYQs answered, tests finished,
+-- Practice rounds, Active Recall questions, planner topics updated) and seconds studied, in the caller's time zone.
+create table if not exists public.study_days (
+  user_id uuid not null references auth.users (id) on delete cascade default auth.uid(),
+  day date not null,
+  seconds integer not null default 0 check (seconds between 0 and 86400),
+  updated_at timestamptz not null default now(),
+  primary key (user_id, day)
+);
+alter table public.study_days enable row level security;
+revoke all on public.study_days from anon, authenticated;
+grant select on public.study_days to authenticated;
+drop policy if exists "own study days: read" on public.study_days;
+create policy "own study days: read" on public.study_days for select to authenticated using ((select auth.uid()) = user_id);
+
+-- add time to a day (at most 15 minutes per call; a day holds at most 24 hours; only yesterday, today or tomorrow,
+-- so a browser in any time zone can report its own date)
+create or replace function public.add_study_time(p_day date, p_seconds integer)
+returns void language plpgsql volatile security definer set search_path = ''
+as $$
+declare uid uuid := (select auth.uid());
+begin
+  if uid is null then raise exception 'NOT_SIGNED_IN'; end if;
+  if p_seconds is null or p_seconds <= 0 then return; end if;
+  if p_day is null or p_day < (now() at time zone 'UTC')::date - 1 or p_day > (now() at time zone 'UTC')::date + 1 then return; end if;
+  insert into public.study_days (user_id, day, seconds) values (uid, p_day, least(p_seconds, 900))
+  on conflict (user_id, day) do update set seconds = least(86400, public.study_days.seconds + least(excluded.seconds, 900)), updated_at = now();
+end $$;
+
+-- a known time zone name, or India's
+create or replace function public.safe_tz(p_tz text)
+returns text language sql stable set search_path = ''
+as $$ select case when exists (select 1 from pg_catalog.pg_timezone_names t where t.name = p_tz) then p_tz else 'Asia/Kolkata' end $$;
+
+-- one user's activity per day for the last p_days days (at most 400)
+create or replace function public.user_calendar(uid uuid, p_days integer, p_tz text)
+returns table (day date, actions bigint, seconds bigint)
+language sql stable security definer set search_path = ''
+as $$
+  with tz as (select public.safe_tz(p_tz) as z),
+  since as (select ((now() at time zone (select z from tz))::date - least(greatest(coalesce(p_days, 365), 1), 400) + 1) as d),
+  acts as (
+    select (p.updated_at at time zone (select z from tz))::date as day from public.practice p where p.user_id = uid
+    union all select (x.completed_at at time zone (select z from tz))::date from public.tests x where x.user_id = uid
+    union all select (g.completed_at at time zone (select z from tz))::date from public.practice_rounds g where g.user_id = uid
+    union all select (s.seen_at at time zone (select z from tz))::date from public.recall_seen s where s.user_id = uid
+    union all select (n.updated_at at time zone (select z from tz))::date from public.planner_nodes n where n.user_id = uid
+  ),
+  a as (select acts.day, count(*) as n from acts where acts.day >= (select d from since) group by acts.day),
+  t as (select sd.day, sd.seconds::bigint as s from public.study_days sd where sd.user_id = uid and sd.day >= (select d from since))
+  select coalesce(a.day, t.day), coalesce(a.n, 0), coalesce(t.s, 0)
+  from a full join t on t.day = a.day
+  order by 1;
+$$;
+
+create or replace function public.my_calendar(p_days integer default 365, p_tz text default 'Asia/Kolkata')
+returns table (day date, actions bigint, seconds bigint)
+language sql stable security definer set search_path = ''
+as $$ select * from public.user_calendar((select auth.uid()), p_days, p_tz) where (select auth.uid()) is not null $$;
+
+-- every member's activity per day, for members only (at most 120 days)
+create or replace function public.group_calendar(gid uuid, p_days integer default 84, p_tz text default 'Asia/Kolkata')
+returns table (user_id uuid, day date, actions bigint, seconds bigint)
+language plpgsql stable security definer set search_path = ''
+as $$
+begin
+  if not public.is_group_member(gid) then raise exception 'NOT_MEMBER'; end if;
+  return query
+  select m.user_id, c.day, c.actions, c.seconds
+  from public.group_members m cross join lateral public.user_calendar(m.user_id, least(coalesce(p_days, 84), 120), p_tz) c
+  where m.group_id = gid;
+end $$;
+
+revoke all on function public.add_study_time(date, integer), public.safe_tz(text), public.user_calendar(uuid, integer, text),
+  public.my_calendar(integer, text), public.group_calendar(uuid, integer, text) from public, anon, authenticated;
+grant execute on function public.add_study_time(date, integer), public.my_calendar(integer, text), public.group_calendar(uuid, integer, text) to authenticated;

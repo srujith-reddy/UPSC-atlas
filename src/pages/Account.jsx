@@ -1,7 +1,9 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useAccount } from '../AccountContext.jsx'
-import { loadLeaderboard, loadMyActivity, localActivity } from '../progress.js'
+import { loadLeaderboard, loadMyActivity, loadMyCalendar, localActivity } from '../progress.js'
+import { ActivityPanel, toDays } from '../activity/ActivityCalendar.jsx'
+import { unsavedToday } from '../studyTime.js'
 
 export default function Account() {
   const { user, loading, configured, recovering } = useAccount()
@@ -293,6 +295,7 @@ function Progress() {
       </section>
 
       <Activity answered={answered} />
+      <MyCalendar uid={user.id} />
       <Leaderboards />
 
       <section className="dash__panel">
@@ -352,6 +355,22 @@ function Activity({ answered }) {
       <Stat label="PYQs answered" value={answered.toLocaleString('en-IN')} note="counts towards the PYQ board" />
     </section>
   )
+}
+
+// the activity calendar, consistency and time studied
+function MyCalendar({ uid }) {
+  const [days, setDays] = useState({})
+  const [error, setError] = useState('')
+  const [extra, setExtra] = useState(() => unsavedToday(uid))
+  useEffect(() => {
+    let active = true
+    const load = () => loadMyCalendar().then((r) => { if (active) { setDays(toDays(r)); setExtra(unsavedToday(uid)) } })
+      .catch(() => { if (active) setError('The calendar is being set up. Your activity is still being counted.') })
+    load()
+    const t = setInterval(load, 120_000)
+    return () => { active = false; clearInterval(t) }
+  }, [uid])
+  return <ActivityPanel days={days} extraToday={extra} error={error} />
 }
 
 const BOARDS = [

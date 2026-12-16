@@ -1,4 +1,5 @@
 import { supabase } from './supabase.js'
+import { timeZone } from './studyTime.js'
 
 // Practice activity outside the PYQ bank: Practice rounds (map games, Polity Recall) and Active Recall questions viewed.
 // Kept in this browser for everyone; for a signed-in user it is also saved to their account, which feeds the leaderboards.
@@ -92,4 +93,12 @@ export async function loadMyActivity() {
   const { data, error } = await supabase.rpc('my_activity')
   if (error) throw error
   return Array.isArray(data) ? data[0] : data
+}
+
+// the signed-in user's activity per day (the calendar on My progress)
+export async function loadMyCalendar(days = 371) {
+  if (!supabase) return null
+  const { data, error } = await supabase.rpc('my_calendar', { p_days: days, p_tz: timeZone() })
+  if (error) throw error
+  return data
 }
