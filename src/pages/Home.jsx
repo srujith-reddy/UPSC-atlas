@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { startTour } from '../tour/Tour.jsx'
 import Icon from '../icons.jsx'
 import { HeroObjects, PixelField } from '../HeroArt.jsx'
 
@@ -100,6 +101,7 @@ export default function Home() {
         <div className="hero__cta">
           <Link to="/prelims/pyq" className="btn btn--primary">Practise Prelims PYQs</Link>
           <Link to="/prelims/tricks" className="btn">See which tricks work</Link>
+          <button type="button" className="hero__more tour-link" onClick={startTour}>Take a 2-minute tour</button>
           <a href="#home-offer" className="hero__more">Everything inside ↓</a>
         </div>
         </div>

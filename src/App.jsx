@@ -22,6 +22,7 @@ import { useTheme } from './theme.js'
 import { usePlannerSync } from './planner/sync.js'
 import { useNotesSync } from './notes/sync.js'
 import { useStudyTimer } from './studyTime.js'
+import Tour from './tour/Tour.jsx'
 
 const ActiveRecall = lazy(() => import('./pages/ActiveRecall.jsx'))
 const Tricks = lazy(() => import('./pages/Tricks.jsx'))
@@ -128,6 +129,7 @@ export default function App() {
       <CommandBar />
       <SupportPopup />
       <SignupNudge />
+      <Tour />
       <Timer />
       <main className="main">
         {/* Back sits at the top of the page, not in the navbar; full-screen tools keep their own controls */}

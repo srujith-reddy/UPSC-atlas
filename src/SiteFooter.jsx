@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import Icon from './icons.jsx'
+import { startTour } from './tour/Tour.jsx'
 
 const COLUMNS = [
   { title: 'Prelims', links: [['/prelims/syllabus', 'Syllabus'], ['/prelims/planner', 'Syllabus tracker'], ['/prelims/pyq', 'Previous year questions'], ['/prelims/active-recall', 'Active Recall']] },
@@ -33,6 +34,7 @@ export default function SiteFooter() {
       </div>
       <div className="site-footer__base">
         <span>© {new Date().getFullYear()} UPSCAtlas</span>
+        <button type="button" className="tour-link" onClick={startTour}>Take the tour</button>
         <span>Made for aspirants, one map at a time.</span>
       </div>
     </footer>
