@@ -337,6 +337,7 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
   const dataReady = Boolean(data[paper] && activeBanks.every((exam) => Object.hasOwn(supplemental, exam)))
   const testReady = dataReady && Boolean(tags)
   const countReady = testReady || (dataReady && tagLoadFailed)
+  const testQuestions = useMemo(() => filteredQuestions.filter((q) => !q.unscored), [filteredQuestions])
   const questionCount = filteredQuestions.length
   const showBrowse = !showQuestions && !takeTest
   const toggle = (values, value) => values.includes(value) ? values.filter((item) => item !== value) : [...values, value]
@@ -346,7 +347,7 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
     updateFilters({ source: next.length ? parseSource(next.join(','), paper) : 'none', currentAffairs: currentAffairs && next.includes('geoscientist') })
   }
 
-  const attempted = list.filter((x) => progress[x.id])
+  const attempted = list.filter((x) => !x.unscored && progress[x.id])
   const correct = attempted.filter((x) => x.answer && progress[x.id] === x.answer)
   const saveAccountPractice = (change) => {
     setProgressError('')
@@ -544,7 +545,7 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
                 )}
               </div>
               <div className="pyqx__actions">
-                {hasSelection && testReady && questionCount > 0 ? (
+                {hasSelection && testReady && testQuestions.length > 0 ? (
                   <Link className="btn btn--primary" to={testUrl} state={fromFilters}>Take test</Link>
                 ) : <button className="btn btn--primary" disabled>Take test</button>}
                 {hasSelection && countReady && questionCount > 0 ? (
@@ -572,13 +573,13 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
       {failedBanks.length > 0 && <p className="empty">{failedBanks.map((exam) => EXAMS[exam]).join(", ")} questions could not be loaded. Reload to try again.</p>}
       {takeTest && !tags && !tagLoadFailed && data[paper] && <p className="empty">Loading test filters…</p>}
       {takeTest && tagLoadFailed && <p className="empty">Question tags could not be loaded. Reload to try again.</p>}
-      {takeTest && testReady && !filteredQuestions.length && (
+      {takeTest && testReady && !testQuestions.length && (
         <p className="empty"><Link to={pyqUrl(paper, filters)}>Choose filters that match questions to take a test.</Link></p>
       )}
-      {takeTest && testReady && !accountLoading && filteredQuestions.length > 0 && (
+      {takeTest && testReady && !accountLoading && testQuestions.length > 0 && (
         <PyqTest key={`${user?.id ?? 'guest'}:${testUrl}`} onMistakes={(answers, attemptId) => {
-          for (const q of filteredQuestions) if (answers[q.id]) noteMistake(q, answers[q.id], paper, `t:${attemptId}`)
-        }} paper={paper} questions={filteredQuestions} selectionKey={testUrl} browseUrl={pyqUrl(paper, filters)}
+          for (const q of testQuestions) if (answers[q.id]) noteMistake(q, answers[q.id], paper, `t:${attemptId}`)
+        }} paper={paper} questions={testQuestions} selectionKey={testUrl} browseUrl={pyqUrl(paper, filters)}
           renderQuestion={(question, chosen, choose, finished) => (
             <QuestionCard paper={paper} showCurrentAffairs={currentAffairs} key={question.id} q={question} passages={data[paper].passages} chosen={chosen}
               onAnswer={choose} big testMode={finished ? 'review' : 'active'} />
@@ -653,7 +654,7 @@ function QuestionSearch({ value, onChange, found }) {
 }
 
 // written explanations for some papers, loaded once on first use: question id -> paragraphs
-const EXPLAINED = Object.fromEntries([2020, 2021, 2022, 2023, 2024, 2025, 2026].map((y) => [y, `/data/pyq/explanations-${y}.json`]))
+const EXPLAINED = Object.fromEntries(Array.from({ length: 36 }, (_, i) => 1991 + i).map((y) => [y, `/data/pyq/explanations-${y}.json`]))
 const explainCache = {}
 function loadExplanations(year) {
   if (!EXPLAINED[year]) return null
@@ -711,7 +712,7 @@ export function QuestionCard({ q, paper, passages, chosen, onAnswer, big, testMo
           return (
             <li key={L}>
               <button className={`opt ${chosen === L ? 'is-chosen' : ''} ${isAns ? 'is-correct' : ''} ${isWrong ? 'is-wrong' : ''}`}
-                disabled={testMode === 'review'} aria-pressed={chosen === L} onClick={() => onAnswer(q.id, L)}>
+                disabled={testMode === 'review' || q.unscored} aria-pressed={chosen === L} onClick={() => onAnswer(q.id, L)}>
                 <span className="opt__l">{L}</span><span className="opt__text">{o}</span>
                 {testMode === 'active' && <span className="opt__indicator" aria-hidden="true" />}
               </button>
@@ -725,6 +726,7 @@ export function QuestionCard({ q, paper, passages, chosen, onAnswer, big, testMo
             : <button className="link" onClick={() => setReveal(true)}>Show answer</button>
         ) : <span className="ans ans--none">{q.answer_note || 'Official answer key not available yet'}</span>}
         {show && q.answer_src === 'provisional' && <span className="qcard__src">Provisional</span>}
+        {show && q.answer_src === 'editorial' && <span className="qcard__src">Editorial</span>}
         {show && q.answer_src === 'archive' && <span className="qcard__src">Unofficial</span>}
       </footer>}
       {explanation && testMode !== 'active' && (
