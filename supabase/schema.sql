@@ -284,3 +284,251 @@ create policy "own timeline events: add" on public.timeline_events for insert to
 create policy "own timeline events: change" on public.timeline_events for update to authenticated
   using ((select auth.uid()) = user_id) with check ((select auth.uid()) = user_id);
 create policy "own timeline events: remove" on public.timeline_events for delete to authenticated using ((select auth.uid()) = user_id);
+
+-- Study groups (/groups). Students make private groups, invite friends with a code, see each other's progress
+-- and share updates and resources. Everything is private to the group's members: row level security lets only
+-- members read a group, its member list and its posts, and every change to membership goes through the
+-- functions below, which check who is asking. Joining a group shares your progress totals with its members.
+create table if not exists public.study_groups (
+  id uuid primary key default gen_random_uuid(),
+  name text not null check (char_length(btrim(name)) between 2 and 60),
+  about text not null default '' check (char_length(about) <= 300),
+  invite_code text not null unique check (invite_code ~ '^[A-Z0-9]{8}$'),
+  created_by uuid references auth.users (id) on delete set null,
+  created_at timestamptz not null default now()
+);
+create table if not exists public.group_members (
+  group_id uuid not null references public.study_groups (id) on delete cascade,
+  user_id uuid not null references auth.users (id) on delete cascade,
+  role text not null default 'member' check (role in ('owner', 'member')),
+  joined_at timestamptz not null default now(),
+  primary key (group_id, user_id)
+);
+create index if not exists group_members_user_idx on public.group_members (user_id);
+create table if not exists public.group_posts (
+  id bigint generated always as identity primary key,
+  group_id uuid not null references public.study_groups (id) on delete cascade,
+  user_id uuid not null references auth.users (id) on delete cascade default auth.uid(),
+  kind text not null check (kind in ('update', 'link', 'note')),
+  subject text check (subject is null or char_length(subject) between 1 and 40),
+  title text check (title is null or char_length(title) between 1 and 120),
+  body text not null default '' check (char_length(body) <= 2000),
+  url text check (url is null or (char_length(url) <= 500 and url ~* '^https?://[^\s]+$')),
+  created_at timestamptz not null default now(),
+  check (kind <> 'link' or url is not null),
+  check (kind = 'link' or char_length(btrim(body)) > 0)
+);
+create index if not exists group_posts_group_idx on public.group_posts (group_id, id desc);
+
+alter table public.study_groups enable row level security;
+alter table public.group_members enable row level security;
+alter table public.group_posts enable row level security;
+revoke all on public.study_groups, public.group_members, public.group_posts from anon, authenticated;
+grant select on public.study_groups, public.group_members to authenticated;
+grant select, insert, delete on public.group_posts to authenticated;
+
+-- membership checks used by the policies (security definer, so the policies do not recurse into themselves)
+create or replace function public.is_group_member(gid uuid)
+returns boolean language sql stable security definer set search_path = ''
+as $$ select exists (select 1 from public.group_members m where m.group_id = gid and m.user_id = (select auth.uid())) $$;
+create or replace function public.is_group_owner(gid uuid)
+returns boolean language sql stable security definer set search_path = ''
+as $$ select exists (select 1 from public.group_members m where m.group_id = gid and m.user_id = (select auth.uid()) and m.role = 'owner') $$;
+
+drop policy if exists "members: read group" on public.study_groups;
+create policy "members: read group" on public.study_groups for select to authenticated using (public.is_group_member(id));
+drop policy if exists "members: read members" on public.group_members;
+create policy "members: read members" on public.group_members for select to authenticated using (public.is_group_member(group_id));
+drop policy if exists "members: read posts" on public.group_posts;
+drop policy if exists "members: post" on public.group_posts;
+drop policy if exists "author or owner: remove post" on public.group_posts;
+create policy "members: read posts" on public.group_posts for select to authenticated using (public.is_group_member(group_id));
+create policy "members: post" on public.group_posts for insert to authenticated
+  with check ((select auth.uid()) = user_id and public.is_group_member(group_id));
+create policy "author or owner: remove post" on public.group_posts for delete to authenticated
+  using ((select auth.uid()) = user_id or public.is_group_owner(group_id));
+
+-- no more than 50 posts a day from one person in one group
+create or replace function public.group_posts_limit()
+returns trigger language plpgsql security definer set search_path = ''
+as $$
+begin
+  if (select count(*) from public.group_posts p where p.group_id = new.group_id and p.user_id = new.user_id
+      and p.created_at > now() - interval '1 day') >= 50 then
+    raise exception 'GROUP_POST_LIMIT' using hint = 'You can post up to 50 times a day in a group.';
+  end if;
+  return new;
+end $$;
+drop trigger if exists group_posts_limit on public.group_posts;
+create trigger group_posts_limit before insert on public.group_posts for each row execute function public.group_posts_limit();
+
+-- an 8-character invite code (letters and digits) not used by another group
+create or replace function public.new_invite_code()
+returns text language plpgsql volatile security definer set search_path = ''
+as $$
+declare c text;
+begin
+  loop
+    c := upper(substr(replace(gen_random_uuid()::text, '-', ''), 1, 8));
+    exit when not exists (select 1 from public.study_groups g where g.invite_code = c);
+  end loop;
+  return c;
+end $$;
+
+-- short display name, as on the leaderboards: first name and initial
+create or replace function public.short_name(uid uuid)
+returns text language sql stable security definer set search_path = ''
+as $$
+  select coalesce(split_part(n, ' ', 1) || case when split_part(n, ' ', 2) <> '' then ' ' || left(split_part(n, ' ', 2), 1) || '.' else '' end, 'Aspirant')
+  from (select nullif(btrim(u.raw_user_meta_data ->> 'name'), '') as n from auth.users u where u.id = uid) x
+$$;
+
+-- the caller's groups
+create or replace function public.my_groups()
+returns table (id uuid, name text, about text, invite_code text, role text, members bigint, joined_at timestamptz, last_post timestamptz)
+language sql stable security definer set search_path = ''
+as $$
+  select g.id, g.name, g.about, g.invite_code, m.role,
+    (select count(*) from public.group_members x where x.group_id = g.id),
+    m.joined_at,
+    (select max(p.created_at) from public.group_posts p where p.group_id = g.id)
+  from public.group_members m join public.study_groups g on g.id = m.group_id
+  where m.user_id = (select auth.uid())
+  order by m.joined_at desc;
+$$;
+
+create or replace function public.create_group(p_name text, p_about text default '')
+returns uuid language plpgsql volatile security definer set search_path = ''
+as $$
+declare uid uuid := (select auth.uid()); gid uuid;
+begin
+  if uid is null then raise exception 'NOT_SIGNED_IN'; end if;
+  if (select count(*) from public.group_members m where m.user_id = uid) >= 10 then raise exception 'GROUP_LIMIT'; end if;
+  insert into public.study_groups (name, about, invite_code, created_by)
+    values (btrim(p_name), btrim(coalesce(p_about, '')), public.new_invite_code(), uid) returning id into gid;
+  insert into public.group_members (group_id, user_id, role) values (gid, uid, 'owner');
+  return gid;
+end $$;
+
+-- what an invite code opens, before joining: the group's name and size (the code is the secret)
+create or replace function public.group_preview(p_code text)
+returns table (id uuid, name text, about text, members bigint, is_member boolean)
+language sql stable security definer set search_path = ''
+as $$
+  select g.id, g.name, g.about, (select count(*) from public.group_members x where x.group_id = g.id),
+    exists (select 1 from public.group_members x where x.group_id = g.id and x.user_id = (select auth.uid()))
+  from public.study_groups g where g.invite_code = upper(btrim(p_code)) and (select auth.uid()) is not null;
+$$;
+
+create or replace function public.join_group(p_code text)
+returns uuid language plpgsql volatile security definer set search_path = ''
+as $$
+declare uid uuid := (select auth.uid()); gid uuid;
+begin
+  if uid is null then raise exception 'NOT_SIGNED_IN'; end if;
+  select g.id into gid from public.study_groups g where g.invite_code = upper(btrim(p_code));
+  if gid is null then raise exception 'BAD_CODE'; end if;
+  if exists (select 1 from public.group_members m where m.group_id = gid and m.user_id = uid) then return gid; end if;
+  if (select count(*) from public.group_members m where m.user_id = uid) >= 10 then raise exception 'GROUP_LIMIT'; end if;
+  if (select count(*) from public.group_members m where m.group_id = gid) >= 50 then raise exception 'GROUP_FULL'; end if;
+  insert into public.group_members (group_id, user_id) values (gid, uid);
+  return gid;
+end $$;
+
+-- leave a group; an owner who leaves hands the group to the longest-standing member, and the last one out deletes it
+create or replace function public.leave_group(gid uuid)
+returns void language plpgsql volatile security definer set search_path = ''
+as $$
+declare uid uuid := (select auth.uid()); was_owner boolean; heir uuid;
+begin
+  delete from public.group_members m where m.group_id = gid and m.user_id = uid returning m.role = 'owner' into was_owner;
+  if was_owner is null then return; end if;
+  if not exists (select 1 from public.group_members m where m.group_id = gid) then
+    delete from public.study_groups g where g.id = gid;
+  elsif was_owner and not exists (select 1 from public.group_members m where m.group_id = gid and m.role = 'owner') then
+    select m.user_id into heir from public.group_members m where m.group_id = gid order by m.joined_at, m.user_id limit 1;
+    update public.group_members m set role = 'owner' where m.group_id = gid and m.user_id = heir;
+  end if;
+end $$;
+
+create or replace function public.remove_member(gid uuid, member uuid)
+returns void language plpgsql volatile security definer set search_path = ''
+as $$
+begin
+  if not public.is_group_owner(gid) then raise exception 'NOT_OWNER'; end if;
+  if member = (select auth.uid()) then raise exception 'USE_LEAVE'; end if;
+  delete from public.group_members m where m.group_id = gid and m.user_id = member;
+end $$;
+
+create or replace function public.update_group(gid uuid, p_name text, p_about text)
+returns void language plpgsql volatile security definer set search_path = ''
+as $$
+begin
+  if not public.is_group_owner(gid) then raise exception 'NOT_OWNER'; end if;
+  update public.study_groups g set name = btrim(p_name), about = btrim(coalesce(p_about, '')) where g.id = gid;
+end $$;
+
+create or replace function public.reset_invite(gid uuid)
+returns text language plpgsql volatile security definer set search_path = ''
+as $$
+declare c text;
+begin
+  if not public.is_group_owner(gid) then raise exception 'NOT_OWNER'; end if;
+  c := public.new_invite_code();
+  update public.study_groups g set invite_code = c where g.id = gid;
+  return c;
+end $$;
+
+create or replace function public.delete_group(gid uuid)
+returns void language plpgsql volatile security definer set search_path = ''
+as $$
+begin
+  if not public.is_group_owner(gid) then raise exception 'NOT_OWNER'; end if;
+  delete from public.study_groups g where g.id = gid;
+end $$;
+
+-- every member's progress, for members only. p_days: only activity in the last p_days days (null = all time).
+-- pyq: PYQs answered · tests, test_correct, test_attempted: timed tests · rounds, points, correct, answered:
+-- Practice games · recall: Active Recall questions seen · read, revised: planner subtopics read / revised at least once
+create or replace function public.group_progress(gid uuid, p_days integer default null)
+returns table (user_id uuid, name text, role text, joined_at timestamptz, is_me boolean,
+  pyq bigint, tests bigint, test_correct bigint, test_attempted bigint, rounds bigint, points bigint,
+  correct bigint, answered bigint, recall bigint, read bigint, revised bigint, last_active timestamptz)
+language plpgsql stable security definer set search_path = ''
+as $$
+declare since timestamptz := case when p_days is null then '-infinity'::timestamptz else now() - make_interval(days => greatest(p_days, 1)) end;
+begin
+  if not public.is_group_member(gid) then raise exception 'NOT_MEMBER'; end if;
+  return query
+  select m.user_id, public.short_name(m.user_id), m.role, m.joined_at, m.user_id = (select auth.uid()),
+    (select count(*) from public.practice p where p.user_id = m.user_id and p.updated_at >= since),
+    t.n, t.c, t.a,
+    r.n, r.pts, r.c, r.tot,
+    (select count(*) from public.recall_seen s where s.user_id = m.user_id and s.seen_at >= since),
+    pl.rd, pl.rv,
+    greatest(
+      (select max(p.updated_at) from public.practice p where p.user_id = m.user_id),
+      (select max(x.completed_at) from public.tests x where x.user_id = m.user_id),
+      (select max(g.completed_at) from public.practice_rounds g where g.user_id = m.user_id),
+      (select max(s.seen_at) from public.recall_seen s where s.user_id = m.user_id),
+      (select max(n.updated_at) from public.planner_nodes n where n.user_id = m.user_id))
+  from public.group_members m
+  cross join lateral (select count(*) as n, coalesce(sum(x.correct), 0)::bigint as c, coalesce(sum(x.attempted), 0)::bigint as a
+    from public.tests x where x.user_id = m.user_id and x.completed_at >= since) t
+  cross join lateral (select count(*) as n, coalesce(sum(g.points), 0)::bigint as pts, coalesce(sum(g.correct), 0)::bigint as c, coalesce(sum(g.total), 0)::bigint as tot
+    from public.practice_rounds g where g.user_id = m.user_id and g.completed_at >= since) r
+  cross join lateral (select
+      count(*) filter (where jsonb_typeof(n.record -> 's') = 'number' and (n.record ->> 's')::numeric >= 1) as rd,
+      count(*) filter (where jsonb_typeof(n.record -> 's') = 'number' and (n.record ->> 's')::numeric >= 3) as rv
+    from public.planner_nodes n where n.user_id = m.user_id and n.updated_at >= since) pl
+  where m.group_id = gid
+  order by m.joined_at;
+end $$;
+
+revoke all on function public.is_group_member(uuid), public.is_group_owner(uuid), public.group_posts_limit(), public.new_invite_code(),
+  public.short_name(uuid), public.my_groups(), public.create_group(text, text), public.group_preview(text), public.join_group(text),
+  public.leave_group(uuid), public.remove_member(uuid, uuid), public.update_group(uuid, text, text), public.reset_invite(uuid),
+  public.delete_group(uuid), public.group_progress(uuid, integer) from public, anon;
+grant execute on function public.is_group_member(uuid), public.is_group_owner(uuid), public.my_groups(), public.create_group(text, text),
+  public.group_preview(text), public.join_group(text), public.leave_group(uuid), public.remove_member(uuid, uuid),
+  public.update_group(uuid, text, text), public.reset_invite(uuid), public.delete_group(uuid), public.group_progress(uuid, integer) to authenticated;

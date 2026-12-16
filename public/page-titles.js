@@ -18,6 +18,7 @@
     '/prelims/pyq/questions': 'Prelims PYQs · Questions',
     '/prelims/pyq/test': 'Prelims PYQ Test',
     '/account': 'Account & Progress',
+    '/groups': 'Study Groups',
     '/about': 'About',
     '/mains': 'Mains',
     '/essentials': 'Essentials',
@@ -42,6 +43,8 @@
     if ((m = p.match(/^\/essentials\/maps\/([^/]+)$/))) return words(m[1]) + ' Atlas · ' + SITE
     if ((m = p.match(/^\/prelims\/active-recall(?:\/([^/]+))?/))) return 'Active Recall' + (m[1] ? ' · ' + words(m[1]) : '') + ' · ' + SITE
     if (/^\/notes(\/|$)/.test(p)) return 'Notes · ' + SITE
+    if (/^\/groups\/join\//.test(p)) return 'Study Group Invite · ' + SITE
+    if (/^\/groups\//.test(p)) return 'Study Group · ' + SITE
     return SITE
   }
 
@@ -61,7 +64,7 @@
     var p = path.replace(/\/+$/, '') || '/'
     var head = document.head
     if (!head || !head.querySelector) return
-    var priv = /^\/(account|notes)(\/|$)/.test(p)
+    var priv = /^\/(account|notes|groups)(\/|$)/.test(p)
     var link = head.querySelector('link[rel="canonical"]')
     if (priv) { if (link) link.remove() }
     else {

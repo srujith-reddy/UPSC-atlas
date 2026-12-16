@@ -40,6 +40,7 @@ const ModernTimeline = lazy(() => import('./history/ModernTimeline.jsx'))
 const DefencePage = lazy(() => import('./defence/DefencePage.jsx'))
 const Planner = lazy(() => import('./planner/Planner.jsx'))
 const NotesPage = lazy(() => import('./notes/NotesPage.jsx'))
+const GroupsPage = lazy(() => import('./groups/GroupsPage.jsx'))
 
 const NAV = [
   { to: '/prelims', label: 'Prelims', hint: 'PYQs, tests, elimination tricks, planner' },
@@ -116,6 +117,9 @@ export default function App() {
               <NavLink to="/account" className={({ isActive }) => `mnav__link ${isActive ? 'is-active' : ''}`}>
                 <span>{user ? 'My progress' : 'Sign in'}</span><small>{user ? 'Your tests, notes and plan' : 'Save progress across devices'}</small>
               </NavLink>
+              <NavLink to="/groups" className={({ isActive }) => `mnav__link ${isActive ? 'is-active' : ''}`}>
+                <span>Study groups</span><small>Private groups: progress and resources</small>
+              </NavLink>
             </nav>
           </>
         )}
@@ -140,6 +144,9 @@ export default function App() {
           <Route path="/prelims/pyq/test" element={<Pyq takeTest />} />
           <Route path="/notes/:pageId?" element={<Suspense fallback={<PageLoader label="Loading your notes…" />}><NotesPage /></Suspense>} />
           <Route path="/account" element={<Account />} />
+          <Route path="/groups" element={<Suspense fallback={<PageLoader label="Loading study groups…" />}><GroupsPage view="list" /></Suspense>} />
+          <Route path="/groups/join/:code" element={<Suspense fallback={<PageLoader label="Opening the invite…" />}><GroupsPage view="join" /></Suspense>} />
+          <Route path="/groups/:id" element={<Suspense fallback={<PageLoader label="Loading the group…" />}><GroupsPage view="group" /></Suspense>} />
           <Route path="/about" element={<About />} />
           <Route path="/mains" element={<Phase phase="mains" />} />
           <Route path="/essentials" element={<Essentials />} />

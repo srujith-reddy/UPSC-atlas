@@ -14,7 +14,7 @@ export default function Account() {
 }
 
 // Sign-in, sign-up and password screens: a brand panel beside the form.
-function AuthShell({ children }) {
+export function AuthShell({ children }) {
   return (
     <div className="auth">
       <aside className="auth__brand" aria-hidden>
@@ -49,7 +49,7 @@ function Unavailable() {
 
 const ACTIONS = { signin: 'Sign in', signup: 'Create account' }
 
-function AccountForm() {
+export function AccountForm() {
   const { authenticate } = useAccount()
   // /account?signup=1 (from the save-your-progress prompt) opens on Create account
   const [action, setAction] = useState(() => (new URLSearchParams(window.location.search).has('signup') ? 'signup' : 'signin')) // signin | signup | forgot
@@ -321,8 +321,8 @@ function Progress() {
         <Link to="/prelims/pyq/test" className="dash__card">
           <strong>Timed test</strong><span>GS or CSAT questions against the clock, scored the UPSC way.</span>
         </Link>
-        <Link to="/essentials" className="dash__card">
-          <strong>Atlas</strong><span>Maps and timelines for India and the World.</span>
+        <Link to="/groups" className="dash__card">
+          <strong>Study groups</strong><span>Private groups: see friends’ progress, share updates and resources.</span>
         </Link>
       </section>
     </div>

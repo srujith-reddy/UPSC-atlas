@@ -49,6 +49,7 @@ const PAGES = [
 const NOINDEX = [
   ['/account', 'Your UPSCAtlas account and progress.'],
   ['/notes', 'Your UPSCAtlas notes.'],
+  ['/groups', 'Private UPSC study groups on UPSCAtlas.'],
 ]
 
 // ---- titles from the browser script ----
