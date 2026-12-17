@@ -115,6 +115,10 @@ The first pass uses text patterns and source classifications with individual cor
 | GS IV | Ethics and Human Values | Human values and ethical reasoning | 29 |
 | Legacy | Outside syllabus | Legacy general awareness outside the current syllabus | 2 |
 
+## Micro-themes
+
+[GS 1](read-1.md) · [GS 2](read-2.md) · [GS 3](read-3.md) · [GS 4](read-4.md)
+
 ## Syllabus flowcharts
 
 [GS I](gs-1.svg) · [GS II](gs-2.svg) · [GS III](gs-3.svg) · [GS IV](gs-4.svg)

@@ -9,22 +9,78 @@
         {
           "id": "GS1.01.1",
           "theme": "Patronage and regional styles in temple architecture",
-          "parentThemeId": "mains-architecture-performing-arts-and-material-heritage"
+          "parentThemeId": "mains-architecture-performing-arts-and-material-heritage",
+          "microThemes": [
+            {
+              "id": "GS1.01.1.1",
+              "name": "Chola royal authority at Brihadisvara"
+            },
+            {
+              "id": "GS1.01.1.2",
+              "name": "Vijayanagara temple bazaars and urban growth"
+            },
+            {
+              "id": "GS1.01.1.3",
+              "name": "Nagara shikhara versus Dravida vimana"
+            }
+          ]
         },
         {
           "id": "GS1.01.2",
           "theme": "Sculpture, painting and performance as social evidence",
-          "parentThemeId": "mains-architecture-performing-arts-and-material-heritage"
+          "parentThemeId": "mains-architecture-performing-arts-and-material-heritage",
+          "microThemes": [
+            {
+              "id": "GS1.01.2.1",
+              "name": "Amaravati reliefs and maritime trade"
+            },
+            {
+              "id": "GS1.01.2.2",
+              "name": "Ajanta murals and court life"
+            },
+            {
+              "id": "GS1.01.2.3",
+              "name": "Gender roles in Yakshagana"
+            }
+          ]
         },
         {
           "id": "GS1.01.3",
           "theme": "Bhakti, Sufi traditions and vernacular literature",
-          "parentThemeId": "mains-religion-literature-and-cultural-exchange"
+          "parentThemeId": "mains-religion-literature-and-cultural-exchange",
+          "microThemes": [
+            {
+              "id": "GS1.01.3.1",
+              "name": "Kabir's critique of caste"
+            },
+            {
+              "id": "GS1.01.3.2",
+              "name": "Chishti khanqahs and social inclusion"
+            },
+            {
+              "id": "GS1.01.3.3",
+              "name": "Alvar poetry and Tamil devotion"
+            }
+          ]
         },
         {
           "id": "GS1.01.4",
           "theme": "Inscriptions and texts as evidence of cultural life",
-          "parentThemeId": "mains-early-indian-societies-and-historical-sources"
+          "parentThemeId": "mains-early-indian-societies-and-historical-sources",
+          "microThemes": [
+            {
+              "id": "GS1.01.4.1",
+              "name": "Ashokan edicts and dhamma"
+            },
+            {
+              "id": "GS1.01.4.2",
+              "name": "Sangam poetry and social hierarchy"
+            },
+            {
+              "id": "GS1.01.4.3",
+              "name": "Guild donations at Sanchi"
+            }
+          ]
         }
       ]
     },
@@ -36,17 +92,47 @@
         {
           "id": "GS1.02.1",
           "theme": "Colonial revenue systems and rural distress",
-          "parentThemeId": "mains-colonial-rule-and-its-socioeconomic-impact"
+          "parentThemeId": "mains-colonial-rule-and-its-socioeconomic-impact",
+          "microThemes": [
+            {
+              "id": "GS1.02.1.1",
+              "name": "Permanent Settlement and absentee landlordism"
+            },
+            {
+              "id": "GS1.02.1.2",
+              "name": "Ryotwari assessment and peasant debt"
+            }
+          ]
         },
         {
           "id": "GS1.02.2",
           "theme": "Deindustrialisation and changes in livelihoods",
-          "parentThemeId": "mains-colonial-rule-and-its-socioeconomic-impact"
+          "parentThemeId": "mains-colonial-rule-and-its-socioeconomic-impact",
+          "microThemes": [
+            {
+              "id": "GS1.02.2.1",
+              "name": "British tariffs and declining handloom exports"
+            },
+            {
+              "id": "GS1.02.2.2",
+              "name": "Railways and rural artisan displacement"
+            }
+          ]
         },
         {
           "id": "GS1.02.3",
           "theme": "Reform movements and changes in gender relations",
-          "parentThemeId": "mains-social-reform-and-cultural-awakening"
+          "parentThemeId": "mains-social-reform-and-cultural-awakening",
+          "microThemes": [
+            {
+              "id": "GS1.02.3.1",
+              "name": "Widow remarriage and Vidyasagar"
+            },
+            {
+              "id": "GS1.02.3.2",
+              "name": "Savitribai Phule and girls' schooling"
+            }
+          ]
         }
       ]
     },
@@ -58,17 +144,47 @@
         {
           "id": "GS1.03.1",
           "theme": "Evolution from petitions to mass mobilisation",
-          "parentThemeId": "mains-nationalism-resistance-and-freedom-movements"
+          "parentThemeId": "mains-nationalism-resistance-and-freedom-movements",
+          "microThemes": [
+            {
+              "id": "GS1.03.1.1",
+              "name": "Moderate petitions versus Swadeshi boycotts"
+            },
+            {
+              "id": "GS1.03.1.2",
+              "name": "Salt as a tool of mass mobilisation"
+            }
+          ]
         },
         {
           "id": "GS1.03.2",
           "theme": "Regional, tribal and peasant contributions",
-          "parentThemeId": "mains-nationalism-resistance-and-freedom-movements"
+          "parentThemeId": "mains-nationalism-resistance-and-freedom-movements",
+          "microThemes": [
+            {
+              "id": "GS1.03.2.1",
+              "name": "Santhal resistance to moneylenders"
+            },
+            {
+              "id": "GS1.03.2.2",
+              "name": "Awadh peasants in Non-Cooperation"
+            }
+          ]
         },
         {
           "id": "GS1.03.3",
           "theme": "Women and competing visions of nationalism",
-          "parentThemeId": "mains-nationalism-resistance-and-freedom-movements"
+          "parentThemeId": "mains-nationalism-resistance-and-freedom-movements",
+          "microThemes": [
+            {
+              "id": "GS1.03.3.1",
+              "name": "Women in underground Quit India networks"
+            },
+            {
+              "id": "GS1.03.3.2",
+              "name": "Gandhi and Ambedkar on social freedom"
+            }
+          ]
         }
       ]
     },
@@ -80,12 +196,32 @@
         {
           "id": "GS1.04.1",
           "theme": "Accession and integration of princely states",
-          "parentThemeId": "mains-national-integration-and-state-reorganisation"
+          "parentThemeId": "mains-national-integration-and-state-reorganisation",
+          "microThemes": [
+            {
+              "id": "GS1.04.1.1",
+              "name": "Hyderabad and police action"
+            },
+            {
+              "id": "GS1.04.1.2",
+              "name": "Junagadh's accession and plebiscite"
+            }
+          ]
         },
         {
           "id": "GS1.04.2",
           "theme": "Linguistic reorganisation and national unity",
-          "parentThemeId": "mains-national-integration-and-state-reorganisation"
+          "parentThemeId": "mains-national-integration-and-state-reorganisation",
+          "microThemes": [
+            {
+              "id": "GS1.04.2.1",
+              "name": "Andhra's formation and language mobilisation"
+            },
+            {
+              "id": "GS1.04.2.2",
+              "name": "Bombay's bifurcation and linguistic identity"
+            }
+          ]
         }
       ]
     },
@@ -97,22 +233,62 @@
         {
           "id": "GS1.05.1",
           "theme": "Industrialisation and changing class relations",
-          "parentThemeId": "mains-revolutions-and-global-political-change"
+          "parentThemeId": "mains-revolutions-and-global-political-change",
+          "microThemes": [
+            {
+              "id": "GS1.05.1.1",
+              "name": "Factory discipline and British labour movements"
+            },
+            {
+              "id": "GS1.05.1.2",
+              "name": "Industrialisation and urban child labour"
+            }
+          ]
         },
         {
           "id": "GS1.05.2",
           "theme": "Political ideologies and their social consequences",
-          "parentThemeId": "mains-revolutions-and-global-political-change"
+          "parentThemeId": "mains-revolutions-and-global-political-change",
+          "microThemes": [
+            {
+              "id": "GS1.05.2.1",
+              "name": "French revolutionary citizenship and exclusion"
+            },
+            {
+              "id": "GS1.05.2.2",
+              "name": "Russian collectivisation and rural society"
+            }
+          ]
         },
         {
           "id": "GS1.05.3",
           "theme": "World wars and the redrawing of borders",
-          "parentThemeId": "mains-imperialism-wars-and-decolonisation"
+          "parentThemeId": "mains-imperialism-wars-and-decolonisation",
+          "microThemes": [
+            {
+              "id": "GS1.05.3.1",
+              "name": "Versailles and German revisionism"
+            },
+            {
+              "id": "GS1.05.3.2",
+              "name": "Ottoman collapse and West Asian borders"
+            }
+          ]
         },
         {
           "id": "GS1.05.4",
           "theme": "Colonial rule and paths to independence",
-          "parentThemeId": "mains-imperialism-wars-and-decolonisation"
+          "parentThemeId": "mains-imperialism-wars-and-decolonisation",
+          "microThemes": [
+            {
+              "id": "GS1.05.4.1",
+              "name": "Algerian armed resistance"
+            },
+            {
+              "id": "GS1.05.4.2",
+              "name": "Ghana's constitutional path to independence"
+            }
+          ]
         }
       ]
     },
@@ -124,17 +300,47 @@
         {
           "id": "GS1.06.1",
           "theme": "Cultural diversity and shared identities",
-          "parentThemeId": "mains-diversity-identity-and-social-cohesion"
+          "parentThemeId": "mains-diversity-identity-and-social-cohesion",
+          "microThemes": [
+            {
+              "id": "GS1.06.1.1",
+              "name": "Syncretism at shared shrines"
+            },
+            {
+              "id": "GS1.06.1.2",
+              "name": "Language and regional identity"
+            }
+          ]
         },
         {
           "id": "GS1.06.2",
           "theme": "Persistence and change in caste relations",
-          "parentThemeId": "mains-caste-tribes-and-social-mobility"
+          "parentThemeId": "mains-caste-tribes-and-social-mobility",
+          "microThemes": [
+            {
+              "id": "GS1.06.2.1",
+              "name": "Urban endogamy in marriage markets"
+            },
+            {
+              "id": "GS1.06.2.2",
+              "name": "Caste networks in labour recruitment"
+            }
+          ]
         },
         {
           "id": "GS1.06.3",
           "theme": "Changing household and kinship structures",
-          "parentThemeId": "mains-gender-family-and-changing-social-roles"
+          "parentThemeId": "mains-gender-family-and-changing-social-roles",
+          "microThemes": [
+            {
+              "id": "GS1.06.3.1",
+              "name": "Elder care in nuclear families"
+            },
+            {
+              "id": "GS1.06.3.2",
+              "name": "Male migration and female-headed households"
+            }
+          ]
         }
       ]
     },
@@ -146,22 +352,62 @@
         {
           "id": "GS1.07.1",
           "theme": "Women's organisations and collective agency",
-          "parentThemeId": "mains-gender-family-and-changing-social-roles"
+          "parentThemeId": "mains-gender-family-and-changing-social-roles",
+          "microThemes": [
+            {
+              "id": "GS1.07.1.1",
+              "name": "SEWA and informal workers' rights"
+            },
+            {
+              "id": "GS1.07.1.2",
+              "name": "Women's campaigns against liquor abuse"
+            }
+          ]
         },
         {
           "id": "GS1.07.2",
           "theme": "Fertility decline, ageing and demographic dividend",
-          "parentThemeId": "mains-migration-urbanisation-and-demographic-change"
+          "parentThemeId": "mains-migration-urbanisation-and-demographic-change",
+          "microThemes": [
+            {
+              "id": "GS1.07.2.1",
+              "name": "South India's ageing population"
+            },
+            {
+              "id": "GS1.07.2.2",
+              "name": "Youth dependency in high-fertility states"
+            }
+          ]
         },
         {
           "id": "GS1.07.3",
           "theme": "Caste, social mobility and intergenerational poverty",
-          "parentThemeId": "mains-caste-tribes-and-social-mobility"
+          "parentThemeId": "mains-caste-tribes-and-social-mobility",
+          "microThemes": [
+            {
+              "id": "GS1.07.3.1",
+              "name": "Inherited landlessness among Dalits"
+            },
+            {
+              "id": "GS1.07.3.2",
+              "name": "First-generation learners and occupational mobility"
+            }
+          ]
         },
         {
           "id": "GS1.07.4",
           "theme": "Migration, informal settlements and urban services",
-          "parentThemeId": "mains-migration-urbanisation-and-demographic-change"
+          "parentThemeId": "mains-migration-urbanisation-and-demographic-change",
+          "microThemes": [
+            {
+              "id": "GS1.07.4.1",
+              "name": "Circular migration and rental insecurity"
+            },
+            {
+              "id": "GS1.07.4.2",
+              "name": "Slum relocation and livelihood loss"
+            }
+          ]
         }
       ]
     },
@@ -173,12 +419,32 @@
         {
           "id": "GS1.08.1",
           "theme": "Global markets and changes in family life",
-          "parentThemeId": "mains-globalisation-and-social-transformation"
+          "parentThemeId": "mains-globalisation-and-social-transformation",
+          "microThemes": [
+            {
+              "id": "GS1.08.1.1",
+              "name": "Overseas employment and transnational parenting"
+            },
+            {
+              "id": "GS1.08.1.2",
+              "name": "Paid care work and domestic roles"
+            }
+          ]
         },
         {
           "id": "GS1.08.2",
           "theme": "Cultural homogenisation versus local identities",
-          "parentThemeId": "mains-globalisation-and-social-transformation"
+          "parentThemeId": "mains-globalisation-and-social-transformation",
+          "microThemes": [
+            {
+              "id": "GS1.08.2.1",
+              "name": "Streaming platforms and regional languages"
+            },
+            {
+              "id": "GS1.08.2.2",
+              "name": "Global food chains and local tastes"
+            }
+          ]
         }
       ]
     },
@@ -190,17 +456,47 @@
         {
           "id": "GS1.09.1",
           "theme": "Representation and mobility of marginalised groups",
-          "parentThemeId": "mains-caste-tribes-and-social-mobility"
+          "parentThemeId": "mains-caste-tribes-and-social-mobility",
+          "microThemes": [
+            {
+              "id": "GS1.09.1.1",
+              "name": "Reserved seats and Dalit political voice"
+            },
+            {
+              "id": "GS1.09.1.2",
+              "name": "Tribal displacement and loss of common land"
+            }
+          ]
         },
         {
           "id": "GS1.09.2",
           "theme": "Communal polarisation and Indian secularism",
-          "parentThemeId": "mains-diversity-identity-and-social-cohesion"
+          "parentThemeId": "mains-diversity-identity-and-social-cohesion",
+          "microThemes": [
+            {
+              "id": "GS1.09.2.1",
+              "name": "Residential segregation after communal violence"
+            },
+            {
+              "id": "GS1.09.2.2",
+              "name": "Religious pluralism and shared civic spaces"
+            }
+          ]
         },
         {
           "id": "GS1.09.3",
           "theme": "Regional aspirations and national cohesion",
-          "parentThemeId": "mains-diversity-identity-and-social-cohesion"
+          "parentThemeId": "mains-diversity-identity-and-social-cohesion",
+          "microThemes": [
+            {
+              "id": "GS1.09.3.1",
+              "name": "Sons-of-the-soil movements"
+            },
+            {
+              "id": "GS1.09.3.2",
+              "name": "Subregional inequality and statehood demands"
+            }
+          ]
         }
       ]
     },
@@ -212,17 +508,47 @@
         {
           "id": "GS1.10.1",
           "theme": "Plate movements and the formation of landforms",
-          "parentThemeId": "mains-landforms-biomes-and-changing-landscapes"
+          "parentThemeId": "mains-landforms-biomes-and-changing-landscapes",
+          "microThemes": [
+            {
+              "id": "GS1.10.1.1",
+              "name": "Himalayan uplift at convergent margins"
+            },
+            {
+              "id": "GS1.10.1.2",
+              "name": "Deccan lava flows and plateau formation"
+            }
+          ]
         },
         {
           "id": "GS1.10.2",
           "theme": "Atmospheric circulation and monsoon variability",
-          "parentThemeId": "mains-atmospheric-circulation-and-climatic-patterns"
+          "parentThemeId": "mains-atmospheric-circulation-and-climatic-patterns",
+          "microThemes": [
+            {
+              "id": "GS1.10.2.1",
+              "name": "ENSO and monsoon failure"
+            },
+            {
+              "id": "GS1.10.2.2",
+              "name": "Indian Ocean Dipole and rainfall anomalies"
+            }
+          ]
         },
         {
           "id": "GS1.10.3",
           "theme": "Ocean currents and their climatic effects",
-          "parentThemeId": "mains-oceanography-and-coastal-processes"
+          "parentThemeId": "mains-oceanography-and-coastal-processes",
+          "microThemes": [
+            {
+              "id": "GS1.10.3.1",
+              "name": "Humboldt Current and Atacama aridity"
+            },
+            {
+              "id": "GS1.10.3.2",
+              "name": "North Atlantic Drift and coastal temperatures"
+            }
+          ]
         }
       ]
     },
@@ -234,17 +560,51 @@
         {
           "id": "GS1.11.1",
           "theme": "Spatial variation in freshwater availability",
-          "parentThemeId": "mains-water-resources-and-river-systems"
+          "parentThemeId": "mains-water-resources-and-river-systems",
+          "microThemes": [
+            {
+              "id": "GS1.11.1.1",
+              "name": "Hard-rock aquifers in peninsular India"
+            },
+            {
+              "id": "GS1.11.1.2",
+              "name": "Indus basin water stress"
+            }
+          ]
         },
         {
           "id": "GS1.11.2",
           "theme": "Mineral and energy resource distribution",
-          "parentThemeId": "mains-resources-minerals-and-energy-geography"
+          "parentThemeId": "mains-resources-minerals-and-energy-geography",
+          "microThemes": [
+            {
+              "id": "GS1.11.2.1",
+              "name": "Chota Nagpur's mineral concentration"
+            },
+            {
+              "id": "GS1.11.2.2",
+              "name": "Geography of Central Asian gas reserves"
+            }
+          ]
         },
         {
           "id": "GS1.11.3",
           "theme": "Why farms, factories and services cluster or relocate",
-          "parentThemeId": "mains-location-of-economic-activity-and-trade-geography"
+          "parentThemeId": "mains-location-of-economic-activity-and-trade-geography",
+          "microThemes": [
+            {
+              "id": "GS1.11.3.1",
+              "name": "Sugar mills shifting south"
+            },
+            {
+              "id": "GS1.11.3.2",
+              "name": "Port-led steel plants"
+            },
+            {
+              "id": "GS1.11.3.3",
+              "name": "IT clustering in Bengaluru"
+            }
+          ]
         }
       ]
     },
@@ -256,22 +616,62 @@
         {
           "id": "GS1.12.1",
           "theme": "Earthquakes, volcanism and tsunami formation",
-          "parentThemeId": "mains-landforms-biomes-and-changing-landscapes"
+          "parentThemeId": "mains-landforms-biomes-and-changing-landscapes",
+          "microThemes": [
+            {
+              "id": "GS1.12.1.1",
+              "name": "Himalayan seismic gaps"
+            },
+            {
+              "id": "GS1.12.1.2",
+              "name": "Subduction and tsunami generation"
+            }
+          ]
         },
         {
           "id": "GS1.12.2",
           "theme": "Cyclone development and changing storm tracks",
-          "parentThemeId": "mains-atmospheric-circulation-and-climatic-patterns"
+          "parentThemeId": "mains-atmospheric-circulation-and-climatic-patterns",
+          "microThemes": [
+            {
+              "id": "GS1.12.2.1",
+              "name": "Fujiwhara effect on cyclone tracks"
+            },
+            {
+              "id": "GS1.12.2.2",
+              "name": "Rapid intensification in the Arabian Sea"
+            }
+          ]
         },
         {
           "id": "GS1.12.3",
           "theme": "Glacier retreat and downstream river flows",
-          "parentThemeId": "mains-water-resources-and-river-systems"
+          "parentThemeId": "mains-water-resources-and-river-systems",
+          "microThemes": [
+            {
+              "id": "GS1.12.3.1",
+              "name": "Glacier retreat and dry-season flows"
+            },
+            {
+              "id": "GS1.12.3.2",
+              "name": "Glacial lake expansion and flood pathways"
+            }
+          ]
         },
         {
           "id": "GS1.12.4",
           "theme": "Habitat shifts and changes in species distribution",
-          "parentThemeId": "mains-landforms-biomes-and-changing-landscapes"
+          "parentThemeId": "mains-landforms-biomes-and-changing-landscapes",
+          "microThemes": [
+            {
+              "id": "GS1.12.4.1",
+              "name": "Treeline shifts in the Himalayas"
+            },
+            {
+              "id": "GS1.12.4.2",
+              "name": "Coral bleaching and reef fisheries"
+            }
+          ]
         }
       ]
     },
@@ -283,17 +683,47 @@
         {
           "id": "GS2.01.1",
           "theme": "Historical influences on constitutional design",
-          "parentThemeId": "mains-constitutional-design-rights-and-safeguards"
+          "parentThemeId": "mains-constitutional-design-rights-and-safeguards",
+          "microThemes": [
+            {
+              "id": "GS2.01.1.1",
+              "name": "1935 Act and provincial autonomy"
+            },
+            {
+              "id": "GS2.01.1.2",
+              "name": "Constituent Assembly debates on residuary powers"
+            }
+          ]
         },
         {
           "id": "GS2.01.2",
           "theme": "Amendment power and basic structure limits",
-          "parentThemeId": "mains-constitutional-design-rights-and-safeguards"
+          "parentThemeId": "mains-constitutional-design-rights-and-safeguards",
+          "microThemes": [
+            {
+              "id": "GS2.01.2.1",
+              "name": "Kesavananda and limits on Article 368"
+            },
+            {
+              "id": "GS2.01.2.2",
+              "name": "Minerva Mills and judicial review"
+            }
+          ]
         },
         {
           "id": "GS2.01.3",
           "theme": "Evolving interpretation of fundamental rights",
-          "parentThemeId": "mains-constitutional-design-rights-and-safeguards"
+          "parentThemeId": "mains-constitutional-design-rights-and-safeguards",
+          "microThemes": [
+            {
+              "id": "GS2.01.3.1",
+              "name": "Puttaswamy and informational privacy"
+            },
+            {
+              "id": "GS2.01.3.2",
+              "name": "Maneka Gandhi and fair procedure"
+            }
+          ]
         }
       ]
     },
@@ -305,17 +735,51 @@
         {
           "id": "GS2.02.1",
           "theme": "Legislative powers and Centre–State disputes",
-          "parentThemeId": "mains-federal-balance-and-intergovernmental-relations"
+          "parentThemeId": "mains-federal-balance-and-intergovernmental-relations",
+          "microThemes": [
+            {
+              "id": "GS2.02.1.1",
+              "name": "Repugnancy under Article 254"
+            },
+            {
+              "id": "GS2.02.1.2",
+              "name": "Governor's assent under Article 200"
+            }
+          ]
         },
         {
           "id": "GS2.02.2",
           "theme": "Tax sharing and fiscal autonomy",
-          "parentThemeId": "mains-federal-balance-and-intergovernmental-relations"
+          "parentThemeId": "mains-federal-balance-and-intergovernmental-relations",
+          "microThemes": [
+            {
+              "id": "GS2.02.2.1",
+              "name": "Cesses outside the divisible pool"
+            },
+            {
+              "id": "GS2.02.2.2",
+              "name": "GST Council recommendations after Mohit Minerals"
+            }
+          ]
         },
         {
           "id": "GS2.02.3",
           "theme": "Local bodies and gaps in fiscal devolution",
-          "parentThemeId": "mains-local-democracy-and-devolution"
+          "parentThemeId": "mains-local-democracy-and-devolution",
+          "microThemes": [
+            {
+              "id": "GS2.02.3.1",
+              "name": "State Finance Commission delays"
+            },
+            {
+              "id": "GS2.02.3.2",
+              "name": "Municipal property tax autonomy"
+            },
+            {
+              "id": "GS2.02.3.3",
+              "name": "Unfunded functions under the Eleventh Schedule"
+            }
+          ]
         }
       ]
     },
@@ -327,12 +791,32 @@
         {
           "id": "GS2.03.1",
           "theme": "Judicial review versus judicial overreach",
-          "parentThemeId": "mains-judicial-independence-and-access-to-justice"
+          "parentThemeId": "mains-judicial-independence-and-access-to-justice",
+          "microThemes": [
+            {
+              "id": "GS2.03.1.1",
+              "name": "Floor tests and judicial intervention"
+            },
+            {
+              "id": "GS2.03.1.2",
+              "name": "Limits of continuing mandamus"
+            }
+          ]
         },
         {
           "id": "GS2.03.2",
           "theme": "Tribunals and accessible dispute resolution",
-          "parentThemeId": "mains-judicial-independence-and-access-to-justice"
+          "parentThemeId": "mains-judicial-independence-and-access-to-justice",
+          "microThemes": [
+            {
+              "id": "GS2.03.2.1",
+              "name": "Tribunal appointments and executive control"
+            },
+            {
+              "id": "GS2.03.2.2",
+              "name": "Lok Adalats and voluntary settlement"
+            }
+          ]
         }
       ]
     },
@@ -344,12 +828,32 @@
         {
           "id": "GS2.04.1",
           "theme": "Comparing constitutional safeguards across countries",
-          "parentThemeId": "mains-constitutional-design-rights-and-safeguards"
+          "parentThemeId": "mains-constitutional-design-rights-and-safeguards",
+          "microThemes": [
+            {
+              "id": "GS2.04.1.1",
+              "name": "India and US approaches to judicial review"
+            },
+            {
+              "id": "GS2.04.1.2",
+              "name": "India and UK parliamentary sovereignty"
+            }
+          ]
         },
         {
           "id": "GS2.04.2",
           "theme": "Parliamentary and presidential checks on power",
-          "parentThemeId": "mains-legislatures-and-executive-accountability"
+          "parentThemeId": "mains-legislatures-and-executive-accountability",
+          "microThemes": [
+            {
+              "id": "GS2.04.2.1",
+              "name": "No-confidence motions versus impeachment"
+            },
+            {
+              "id": "GS2.04.2.2",
+              "name": "Presidential veto powers in India and the US"
+            }
+          ]
         }
       ]
     },
@@ -361,17 +865,47 @@
         {
           "id": "GS2.05.1",
           "theme": "Anti-defection rules and legislative debate",
-          "parentThemeId": "mains-legislatures-and-executive-accountability"
+          "parentThemeId": "mains-legislatures-and-executive-accountability",
+          "microThemes": [
+            {
+              "id": "GS2.05.1.1",
+              "name": "Speaker delays in disqualification petitions"
+            },
+            {
+              "id": "GS2.05.1.2",
+              "name": "Party whips and private members' bills"
+            }
+          ]
         },
         {
           "id": "GS2.05.2",
           "theme": "Committee scrutiny of bills and expenditure",
-          "parentThemeId": "mains-legislatures-and-executive-accountability"
+          "parentThemeId": "mains-legislatures-and-executive-accountability",
+          "microThemes": [
+            {
+              "id": "GS2.05.2.1",
+              "name": "Departmental committees and demands for grants"
+            },
+            {
+              "id": "GS2.05.2.2",
+              "name": "PAC follow-up on CAG reports"
+            }
+          ]
         },
         {
           "id": "GS2.05.3",
           "theme": "Legislative privilege and accountability",
-          "parentThemeId": "mains-legislatures-and-executive-accountability"
+          "parentThemeId": "mains-legislatures-and-executive-accountability",
+          "microThemes": [
+            {
+              "id": "GS2.05.3.1",
+              "name": "Legislative speech and bribery immunity"
+            },
+            {
+              "id": "GS2.05.3.2",
+              "name": "Privilege claims against journalists"
+            }
+          ]
         }
       ]
     },
@@ -383,17 +917,47 @@
         {
           "id": "GS2.06.1",
           "theme": "Ministerial responsibility and departmental control",
-          "parentThemeId": "mains-legislatures-and-executive-accountability"
+          "parentThemeId": "mains-legislatures-and-executive-accountability",
+          "microThemes": [
+            {
+              "id": "GS2.06.1.1",
+              "name": "Cabinet solidarity under Article 75"
+            },
+            {
+              "id": "GS2.06.1.2",
+              "name": "Ministerial responsibility for departmental lapses"
+            }
+          ]
         },
         {
           "id": "GS2.06.2",
           "theme": "Judicial appointments, independence and pendency",
-          "parentThemeId": "mains-judicial-independence-and-access-to-justice"
+          "parentThemeId": "mains-judicial-independence-and-access-to-justice",
+          "microThemes": [
+            {
+              "id": "GS2.06.2.1",
+              "name": "Collegium transparency"
+            },
+            {
+              "id": "GS2.06.2.2",
+              "name": "High Court vacancies and arrears"
+            }
+          ]
         },
         {
           "id": "GS2.06.3",
           "theme": "How organised interests shape public decisions",
-          "parentThemeId": "mains-participation-and-civil-society"
+          "parentThemeId": "mains-participation-and-civil-society",
+          "microThemes": [
+            {
+              "id": "GS2.06.3.1",
+              "name": "Farm unions and legislative consultation"
+            },
+            {
+              "id": "GS2.06.3.2",
+              "name": "Industry lobbying and regulatory capture"
+            }
+          ]
         }
       ]
     },
@@ -405,12 +969,32 @@
         {
           "id": "GS2.07.1",
           "theme": "Candidate disqualification and electoral offences",
-          "parentThemeId": "mains-electoral-processes-and-political-representation"
+          "parentThemeId": "mains-electoral-processes-and-political-representation",
+          "microThemes": [
+            {
+              "id": "GS2.07.1.1",
+              "name": "Conviction-based disqualification under Section 8"
+            },
+            {
+              "id": "GS2.07.1.2",
+              "name": "Corrupt practices under Section 123"
+            }
+          ]
         },
         {
           "id": "GS2.07.2",
           "theme": "Campaign spending and electoral transparency",
-          "parentThemeId": "mains-electoral-processes-and-political-representation"
+          "parentThemeId": "mains-electoral-processes-and-political-representation",
+          "microThemes": [
+            {
+              "id": "GS2.07.2.1",
+              "name": "Candidate expenditure ceilings"
+            },
+            {
+              "id": "GS2.07.2.2",
+              "name": "Voter access to asset declarations"
+            }
+          ]
         }
       ]
     },
@@ -422,12 +1006,32 @@
         {
           "id": "GS2.08.1",
           "theme": "Appointment safeguards and institutional autonomy",
-          "parentThemeId": "mains-oversight-regulatory-and-constitutional-bodies"
+          "parentThemeId": "mains-oversight-regulatory-and-constitutional-bodies",
+          "microThemes": [
+            {
+              "id": "GS2.08.1.1",
+              "name": "Election Commissioner selection procedures"
+            },
+            {
+              "id": "GS2.08.1.2",
+              "name": "Security of tenure of the CAG"
+            }
+          ]
         },
         {
           "id": "GS2.08.2",
           "theme": "Powers and limits of constitutional commissions",
-          "parentThemeId": "mains-oversight-regulatory-and-constitutional-bodies"
+          "parentThemeId": "mains-oversight-regulatory-and-constitutional-bodies",
+          "microThemes": [
+            {
+              "id": "GS2.08.2.1",
+              "name": "Finance Commission recommendations"
+            },
+            {
+              "id": "GS2.08.2.2",
+              "name": "NCST inquiries and enforcement limits"
+            }
+          ]
         }
       ]
     },
@@ -439,12 +1043,32 @@
         {
           "id": "GS2.09.1",
           "theme": "Regulatory independence and accountability",
-          "parentThemeId": "mains-oversight-regulatory-and-constitutional-bodies"
+          "parentThemeId": "mains-oversight-regulatory-and-constitutional-bodies",
+          "microThemes": [
+            {
+              "id": "GS2.09.1.1",
+              "name": "SEBI autonomy and ministerial oversight"
+            },
+            {
+              "id": "GS2.09.1.2",
+              "name": "Electricity regulators and tariff interference"
+            }
+          ]
         },
         {
           "id": "GS2.09.2",
           "theme": "Quasi-judicial powers and procedural fairness",
-          "parentThemeId": "mains-oversight-regulatory-and-constitutional-bodies"
+          "parentThemeId": "mains-oversight-regulatory-and-constitutional-bodies",
+          "microThemes": [
+            {
+              "id": "GS2.09.2.1",
+              "name": "Natural justice in regulatory hearings"
+            },
+            {
+              "id": "GS2.09.2.2",
+              "name": "Appeals against tribunal decisions"
+            }
+          ]
         }
       ]
     },
@@ -456,12 +1080,32 @@
         {
           "id": "GS2.10.1",
           "theme": "Policy design and unintended exclusion",
-          "parentThemeId": "mains-policy-implementation-and-welfare-outcomes"
+          "parentThemeId": "mains-policy-implementation-and-welfare-outcomes",
+          "microThemes": [
+            {
+              "id": "GS2.10.1.1",
+              "name": "Aadhaar authentication failures"
+            },
+            {
+              "id": "GS2.10.1.2",
+              "name": "Domicile barriers for migrant workers"
+            }
+          ]
         },
         {
           "id": "GS2.10.2",
           "theme": "Implementation gaps across levels of government",
-          "parentThemeId": "mains-policy-implementation-and-welfare-outcomes"
+          "parentThemeId": "mains-policy-implementation-and-welfare-outcomes",
+          "microThemes": [
+            {
+              "id": "GS2.10.2.1",
+              "name": "District staffing and scheme uptake"
+            },
+            {
+              "id": "GS2.10.2.2",
+              "name": "Delayed matching grants in shared schemes"
+            }
+          ]
         }
       ]
     },
@@ -473,12 +1117,32 @@
         {
           "id": "GS2.11.1",
           "theme": "Self-help groups and local development",
-          "parentThemeId": "mains-participation-and-civil-society"
+          "parentThemeId": "mains-participation-and-civil-society",
+          "microThemes": [
+            {
+              "id": "GS2.11.1.1",
+              "name": "SHG bank linkage and women's bargaining power"
+            },
+            {
+              "id": "GS2.11.1.2",
+              "name": "SHG federations and village planning"
+            }
+          ]
         },
         {
           "id": "GS2.11.2",
           "theme": "NGO accountability and donor influence",
-          "parentThemeId": "mains-participation-and-civil-society"
+          "parentThemeId": "mains-participation-and-civil-society",
+          "microThemes": [
+            {
+              "id": "GS2.11.2.1",
+              "name": "FCRA compliance and grassroots NGOs"
+            },
+            {
+              "id": "GS2.11.2.2",
+              "name": "Donor priorities versus community needs"
+            }
+          ]
         }
       ]
     },
@@ -490,12 +1154,32 @@
         {
           "id": "GS2.12.1",
           "theme": "Welfare coverage and barriers to access",
-          "parentThemeId": "mains-rights-and-inclusion-of-vulnerable-groups"
+          "parentThemeId": "mains-rights-and-inclusion-of-vulnerable-groups",
+          "microThemes": [
+            {
+              "id": "GS2.12.1.1",
+              "name": "Disability certification barriers"
+            },
+            {
+              "id": "GS2.12.1.2",
+              "name": "Pension access for isolated seniors"
+            }
+          ]
         },
         {
           "id": "GS2.12.2",
           "theme": "Enforcement of safeguards for vulnerable groups",
-          "parentThemeId": "mains-rights-and-inclusion-of-vulnerable-groups"
+          "parentThemeId": "mains-rights-and-inclusion-of-vulnerable-groups",
+          "microThemes": [
+            {
+              "id": "GS2.12.2.1",
+              "name": "POCSO special court delays"
+            },
+            {
+              "id": "GS2.12.2.2",
+              "name": "Forest Rights Act claims and gram sabhas"
+            }
+          ]
         }
       ]
     },
@@ -507,17 +1191,47 @@
         {
           "id": "GS2.13.1",
           "theme": "Primary healthcare capacity and affordability",
-          "parentThemeId": "mains-health-systems-and-nutrition"
+          "parentThemeId": "mains-health-systems-and-nutrition",
+          "microThemes": [
+            {
+              "id": "GS2.13.1.1",
+              "name": "Rural PHC doctor vacancies"
+            },
+            {
+              "id": "GS2.13.1.2",
+              "name": "Out-of-pocket spending on medicines"
+            }
+          ]
         },
         {
           "id": "GS2.13.2",
           "theme": "Learning outcomes and equitable access",
-          "parentThemeId": "mains-education-skills-and-human-development"
+          "parentThemeId": "mains-education-skills-and-human-development",
+          "microThemes": [
+            {
+              "id": "GS2.13.2.1",
+              "name": "Foundational literacy under NIPUN Bharat"
+            },
+            {
+              "id": "GS2.13.2.2",
+              "name": "Digital exclusion in remote schools"
+            }
+          ]
         },
         {
           "id": "GS2.13.3",
           "theme": "Skills policy and employability",
-          "parentThemeId": "mains-education-skills-and-human-development"
+          "parentThemeId": "mains-education-skills-and-human-development",
+          "microThemes": [
+            {
+              "id": "GS2.13.3.1",
+              "name": "Apprenticeship access for small enterprises"
+            },
+            {
+              "id": "GS2.13.3.2",
+              "name": "Vocational curricula and local job demand"
+            }
+          ]
         }
       ]
     },
@@ -529,12 +1243,32 @@
         {
           "id": "GS2.14.1",
           "theme": "Poverty measurement and targeting errors",
-          "parentThemeId": "mains-poverty-hunger-and-social-protection"
+          "parentThemeId": "mains-poverty-hunger-and-social-protection",
+          "microThemes": [
+            {
+              "id": "GS2.14.1.1",
+              "name": "Consumption poverty versus multidimensional deprivation"
+            },
+            {
+              "id": "GS2.14.1.2",
+              "name": "Outdated beneficiary lists and exclusion"
+            }
+          ]
         },
         {
           "id": "GS2.14.2",
           "theme": "Hunger despite adequate food availability",
-          "parentThemeId": "mains-poverty-hunger-and-social-protection"
+          "parentThemeId": "mains-poverty-hunger-and-social-protection",
+          "microThemes": [
+            {
+              "id": "GS2.14.2.1",
+              "name": "Maternal anaemia and dietary diversity"
+            },
+            {
+              "id": "GS2.14.2.2",
+              "name": "Seasonal hunger among migrant households"
+            }
+          ]
         }
       ]
     },
@@ -546,17 +1280,47 @@
         {
           "id": "GS2.15.1",
           "theme": "Digital service delivery and the digital divide",
-          "parentThemeId": "mains-openness-digital-governance-and-accountability"
+          "parentThemeId": "mains-openness-digital-governance-and-accountability",
+          "microThemes": [
+            {
+              "id": "GS2.15.1.1",
+              "name": "Assisted access through Common Service Centres"
+            },
+            {
+              "id": "GS2.15.1.2",
+              "name": "Language barriers in online public services"
+            }
+          ]
         },
         {
           "id": "GS2.15.2",
           "theme": "Citizen charters and enforceable service standards",
-          "parentThemeId": "mains-openness-digital-governance-and-accountability"
+          "parentThemeId": "mains-openness-digital-governance-and-accountability",
+          "microThemes": [
+            {
+              "id": "GS2.15.2.1",
+              "name": "Time-bound service guarantees"
+            },
+            {
+              "id": "GS2.15.2.2",
+              "name": "Escalation when a charter deadline lapses"
+            }
+          ]
         },
         {
           "id": "GS2.15.3",
           "theme": "Transparency, social audits and accountability",
-          "parentThemeId": "mains-openness-digital-governance-and-accountability"
+          "parentThemeId": "mains-openness-digital-governance-and-accountability",
+          "microThemes": [
+            {
+              "id": "GS2.15.3.1",
+              "name": "MGNREGA social audit follow-up"
+            },
+            {
+              "id": "GS2.15.3.2",
+              "name": "Proactive disclosure under RTI Section 4"
+            }
+          ]
         }
       ]
     },
@@ -568,12 +1332,32 @@
         {
           "id": "GS2.16.1",
           "theme": "Political neutrality and democratic responsiveness",
-          "parentThemeId": "mains-administrative-reform-and-public-service-delivery"
+          "parentThemeId": "mains-administrative-reform-and-public-service-delivery",
+          "microThemes": [
+            {
+              "id": "GS2.16.1.1",
+              "name": "Transfer pressure and administrative neutrality"
+            },
+            {
+              "id": "GS2.16.1.2",
+              "name": "Recording dissent on ministerial directions"
+            }
+          ]
         },
         {
           "id": "GS2.16.2",
           "theme": "Administrative capacity and civil service reform",
-          "parentThemeId": "mains-administrative-reform-and-public-service-delivery"
+          "parentThemeId": "mains-administrative-reform-and-public-service-delivery",
+          "microThemes": [
+            {
+              "id": "GS2.16.2.1",
+              "name": "Mission Karmayogi and competency gaps"
+            },
+            {
+              "id": "GS2.16.2.2",
+              "name": "Lateral entry and institutional memory"
+            }
+          ]
         }
       ]
     },
@@ -585,12 +1369,32 @@
         {
           "id": "GS2.17.1",
           "theme": "Shared rivers and cross-border cooperation",
-          "parentThemeId": "mains-neighbourhood-and-cross-border-relations"
+          "parentThemeId": "mains-neighbourhood-and-cross-border-relations",
+          "microThemes": [
+            {
+              "id": "GS2.17.1.1",
+              "name": "Teesta sharing and state consent"
+            },
+            {
+              "id": "GS2.17.1.2",
+              "name": "Indus treaty dispute mechanisms"
+            }
+          ]
         },
         {
           "id": "GS2.17.2",
           "theme": "Connectivity, security and neighbourhood diplomacy",
-          "parentThemeId": "mains-neighbourhood-and-cross-border-relations"
+          "parentThemeId": "mains-neighbourhood-and-cross-border-relations",
+          "microThemes": [
+            {
+              "id": "GS2.17.2.1",
+              "name": "Kaladan connectivity and Myanmar instability"
+            },
+            {
+              "id": "GS2.17.2.2",
+              "name": "India–Nepal open border management"
+            }
+          ]
         }
       ]
     },
@@ -602,12 +1406,32 @@
         {
           "id": "GS2.18.1",
           "theme": "Bilateral agreements and strategic autonomy",
-          "parentThemeId": "mains-regional-blocs-and-strategic-partnerships"
+          "parentThemeId": "mains-regional-blocs-and-strategic-partnerships",
+          "microThemes": [
+            {
+              "id": "GS2.18.1.1",
+              "name": "India–US defence interoperability"
+            },
+            {
+              "id": "GS2.18.1.2",
+              "name": "Energy purchases and sanctions pressure"
+            }
+          ]
         },
         {
           "id": "GS2.18.2",
           "theme": "Regional groupings and India's bargaining power",
-          "parentThemeId": "mains-regional-blocs-and-strategic-partnerships"
+          "parentThemeId": "mains-regional-blocs-and-strategic-partnerships",
+          "microThemes": [
+            {
+              "id": "GS2.18.2.1",
+              "name": "QUAD maritime coordination"
+            },
+            {
+              "id": "GS2.18.2.2",
+              "name": "BRICS expansion and Indian influence"
+            }
+          ]
         }
       ]
     },
@@ -619,12 +1443,32 @@
         {
           "id": "GS2.19.1",
           "theme": "Effects of foreign trade and security policies on India",
-          "parentThemeId": "mains-foreign-policy-and-changing-world-order"
+          "parentThemeId": "mains-foreign-policy-and-changing-world-order",
+          "microThemes": [
+            {
+              "id": "GS2.19.1.1",
+              "name": "EU carbon border levy and Indian exports"
+            },
+            {
+              "id": "GS2.19.1.2",
+              "name": "US visa policy and Indian services"
+            }
+          ]
         },
         {
           "id": "GS2.19.2",
           "theme": "Diaspora influence and protection of Indians abroad",
-          "parentThemeId": "mains-indian-diaspora-and-overseas-interests"
+          "parentThemeId": "mains-indian-diaspora-and-overseas-interests",
+          "microThemes": [
+            {
+              "id": "GS2.19.2.1",
+              "name": "Gulf migrant labour protection"
+            },
+            {
+              "id": "GS2.19.2.2",
+              "name": "Diaspora lobbying in Washington"
+            }
+          ]
         }
       ]
     },
@@ -636,12 +1480,32 @@
         {
           "id": "GS2.20.1",
           "theme": "Representation and reform of global institutions",
-          "parentThemeId": "mains-multilateral-institutions-and-global-governance"
+          "parentThemeId": "mains-multilateral-institutions-and-global-governance",
+          "microThemes": [
+            {
+              "id": "GS2.20.1.1",
+              "name": "UNSC veto reform"
+            },
+            {
+              "id": "GS2.20.1.2",
+              "name": "IMF quota redistribution"
+            }
+          ]
         },
         {
           "id": "GS2.20.2",
           "theme": "How institutional mandates shape global outcomes",
-          "parentThemeId": "mains-multilateral-institutions-and-global-governance"
+          "parentThemeId": "mains-multilateral-institutions-and-global-governance",
+          "microThemes": [
+            {
+              "id": "GS2.20.2.1",
+              "name": "WTO appellate paralysis"
+            },
+            {
+              "id": "GS2.20.2.2",
+              "name": "WHO powers during health emergencies"
+            }
+          ]
         }
       ]
     },
@@ -653,17 +1517,47 @@
         {
           "id": "GS3.01.1",
           "theme": "Structural change and growth without enough jobs",
-          "parentThemeId": "mains-growth-planning-and-structural-change"
+          "parentThemeId": "mains-growth-planning-and-structural-change",
+          "microThemes": [
+            {
+              "id": "GS3.01.1.1",
+              "name": "Employment elasticity of manufacturing"
+            },
+            {
+              "id": "GS3.01.1.2",
+              "name": "Services-led growth and low-skilled workers"
+            }
+          ]
         },
         {
           "id": "GS3.01.2",
           "theme": "Credit allocation and resource mobilisation",
-          "parentThemeId": "mains-money-credit-and-inflation"
+          "parentThemeId": "mains-money-credit-and-inflation",
+          "microThemes": [
+            {
+              "id": "GS3.01.2.1",
+              "name": "Bank NPAs and MSME credit"
+            },
+            {
+              "id": "GS3.01.2.2",
+              "name": "Corporate bonds for infrastructure finance"
+            }
+          ]
         },
         {
           "id": "GS3.01.3",
           "theme": "Planning priorities and development outcomes",
-          "parentThemeId": "mains-growth-planning-and-structural-change"
+          "parentThemeId": "mains-growth-planning-and-structural-change",
+          "microThemes": [
+            {
+              "id": "GS3.01.3.1",
+              "name": "Aspirational district convergence"
+            },
+            {
+              "id": "GS3.01.3.2",
+              "name": "Outcome budgeting for human development"
+            }
+          ]
         }
       ]
     },
@@ -675,12 +1569,32 @@
         {
           "id": "GS3.02.1",
           "theme": "Access to finance and distribution of gains",
-          "parentThemeId": "mains-employment-and-inclusive-growth"
+          "parentThemeId": "mains-employment-and-inclusive-growth",
+          "microThemes": [
+            {
+              "id": "GS3.02.1.1",
+              "name": "Dormant Jan Dhan accounts"
+            },
+            {
+              "id": "GS3.02.1.2",
+              "name": "Collateral barriers for tenant farmers"
+            }
+          ]
         },
         {
           "id": "GS3.02.2",
           "theme": "Informality, gender gaps and job quality",
-          "parentThemeId": "mains-employment-and-inclusive-growth"
+          "parentThemeId": "mains-employment-and-inclusive-growth",
+          "microThemes": [
+            {
+              "id": "GS3.02.2.1",
+              "name": "Gig worker social protection"
+            },
+            {
+              "id": "GS3.02.2.2",
+              "name": "Unpaid care and female labour participation"
+            }
+          ]
         }
       ]
     },
@@ -692,12 +1606,32 @@
         {
           "id": "GS3.03.1",
           "theme": "Revenue composition and expenditure priorities",
-          "parentThemeId": "mains-government-finances-and-taxation"
+          "parentThemeId": "mains-government-finances-and-taxation",
+          "microThemes": [
+            {
+              "id": "GS3.03.1.1",
+              "name": "Capital expenditure versus revenue expenditure"
+            },
+            {
+              "id": "GS3.03.1.2",
+              "name": "Tax buoyancy and spending capacity"
+            }
+          ]
         },
         {
           "id": "GS3.03.2",
           "theme": "Fiscal deficits and quality of capital spending",
-          "parentThemeId": "mains-government-finances-and-taxation"
+          "parentThemeId": "mains-government-finances-and-taxation",
+          "microThemes": [
+            {
+              "id": "GS3.03.2.1",
+              "name": "Debt sustainability and interest burdens"
+            },
+            {
+              "id": "GS3.03.2.2",
+              "name": "Crowding out versus crowding in"
+            }
+          ]
         }
       ]
     },
@@ -709,22 +1643,62 @@
         {
           "id": "GS3.04.1",
           "theme": "Crop diversification and regional incentives",
-          "parentThemeId": "mains-cropping-systems-farm-productivity-and-irrigation"
+          "parentThemeId": "mains-cropping-systems-farm-productivity-and-irrigation",
+          "microThemes": [
+            {
+              "id": "GS3.04.1.1",
+              "name": "Rice–wheat lock-in in Punjab"
+            },
+            {
+              "id": "GS3.04.1.2",
+              "name": "Millet adoption in drylands"
+            }
+          ]
         },
         {
           "id": "GS3.04.2",
           "theme": "Irrigation efficiency and groundwater depletion",
-          "parentThemeId": "mains-cropping-systems-farm-productivity-and-irrigation"
+          "parentThemeId": "mains-cropping-systems-farm-productivity-and-irrigation",
+          "microThemes": [
+            {
+              "id": "GS3.04.2.1",
+              "name": "Drip irrigation rebound effect"
+            },
+            {
+              "id": "GS3.04.2.2",
+              "name": "Free electricity and aquifer depletion"
+            }
+          ]
         },
         {
           "id": "GS3.04.3",
           "theme": "Storage, transport costs and farm gate prices",
-          "parentThemeId": "mains-agricultural-markets-and-food-security"
+          "parentThemeId": "mains-agricultural-markets-and-food-security",
+          "microThemes": [
+            {
+              "id": "GS3.04.3.1",
+              "name": "Warehouse receipts and distress sales"
+            },
+            {
+              "id": "GS3.04.3.2",
+              "name": "Refrigerated transport and vegetable spoilage"
+            }
+          ]
         },
         {
           "id": "GS3.04.4",
           "theme": "Digital advisories and farmer adoption",
-          "parentThemeId": "mains-cropping-systems-farm-productivity-and-irrigation"
+          "parentThemeId": "mains-cropping-systems-farm-productivity-and-irrigation",
+          "microThemes": [
+            {
+              "id": "GS3.04.4.1",
+              "name": "Local weather forecasts for sowing"
+            },
+            {
+              "id": "GS3.04.4.2",
+              "name": "Digital land records excluding sharecroppers"
+            }
+          ]
         }
       ]
     },
@@ -736,27 +1710,85 @@
         {
           "id": "GS3.05.1",
           "theme": "Subsidies, MSP and distortions in crop choice",
-          "parentThemeId": "mains-agricultural-markets-and-food-security"
+          "parentThemeId": "mains-agricultural-markets-and-food-security",
+          "microThemes": [
+            {
+              "id": "GS3.05.1.1",
+              "name": "Urea price distortion and nutrient imbalance"
+            },
+            {
+              "id": "GS3.05.1.2",
+              "name": "MSP procurement concentration"
+            },
+            {
+              "id": "GS3.05.1.3",
+              "name": "Price deficiency payments versus procurement"
+            }
+          ]
         },
         {
           "id": "GS3.05.2",
           "theme": "PDS targeting, leakage and portability",
-          "parentThemeId": "mains-agricultural-markets-and-food-security"
+          "parentThemeId": "mains-agricultural-markets-and-food-security",
+          "microThemes": [
+            {
+              "id": "GS3.05.2.1",
+              "name": "Ration portability for migrants"
+            },
+            {
+              "id": "GS3.05.2.2",
+              "name": "Biometric exclusions at fair price shops"
+            },
+            {
+              "id": "GS3.05.2.3",
+              "name": "End-to-end tracking of grain diversion"
+            }
+          ]
         },
         {
           "id": "GS3.05.3",
           "theme": "Buffer stocks and price stabilisation",
-          "parentThemeId": "mains-agricultural-markets-and-food-security"
+          "parentThemeId": "mains-agricultural-markets-and-food-security",
+          "microThemes": [
+            {
+              "id": "GS3.05.3.1",
+              "name": "FCI carrying costs"
+            },
+            {
+              "id": "GS3.05.3.2",
+              "name": "Open market grain sales during inflation"
+            }
+          ]
         },
         {
           "id": "GS3.05.4",
           "theme": "Technology missions and farm productivity",
-          "parentThemeId": "mains-cropping-systems-farm-productivity-and-irrigation"
+          "parentThemeId": "mains-cropping-systems-farm-productivity-and-irrigation",
+          "microThemes": [
+            {
+              "id": "GS3.05.4.1",
+              "name": "Oilseed missions and import dependence"
+            },
+            {
+              "id": "GS3.05.4.2",
+              "name": "Pulse seed replacement rates"
+            }
+          ]
         },
         {
           "id": "GS3.05.5",
           "theme": "Livestock economics and household incomes",
-          "parentThemeId": "mains-food-processing-and-allied-activities"
+          "parentThemeId": "mains-food-processing-and-allied-activities",
+          "microThemes": [
+            {
+              "id": "GS3.05.5.1",
+              "name": "Fodder shortages and milk yields"
+            },
+            {
+              "id": "GS3.05.5.2",
+              "name": "Dairy cooperatives and income stability"
+            }
+          ]
         }
       ]
     },
@@ -768,12 +1800,32 @@
         {
           "id": "GS3.06.1",
           "theme": "Processing clusters and location decisions",
-          "parentThemeId": "mains-food-processing-and-allied-activities"
+          "parentThemeId": "mains-food-processing-and-allied-activities",
+          "microThemes": [
+            {
+              "id": "GS3.06.1.1",
+              "name": "Packhouses near fruit orchards"
+            },
+            {
+              "id": "GS3.06.1.2",
+              "name": "Mega food park capacity utilisation"
+            }
+          ]
         },
         {
           "id": "GS3.06.2",
           "theme": "Cold chains, value addition and market linkages",
-          "parentThemeId": "mains-food-processing-and-allied-activities"
+          "parentThemeId": "mains-food-processing-and-allied-activities",
+          "microThemes": [
+            {
+              "id": "GS3.06.2.1",
+              "name": "Cold chain gaps at farm level"
+            },
+            {
+              "id": "GS3.06.2.2",
+              "name": "Farmer producer organisations and processing margins"
+            }
+          ]
         }
       ]
     },
@@ -785,12 +1837,32 @@
         {
           "id": "GS3.07.1",
           "theme": "Tenancy security and redistribution",
-          "parentThemeId": "mains-agrarian-structure-and-land-reforms"
+          "parentThemeId": "mains-agrarian-structure-and-land-reforms",
+          "microThemes": [
+            {
+              "id": "GS3.07.1.1",
+              "name": "Oral leases and access to crop loans"
+            },
+            {
+              "id": "GS3.07.1.2",
+              "name": "Land ceiling evasion"
+            }
+          ]
         },
         {
           "id": "GS3.07.2",
           "theme": "Fragmented holdings and land consolidation",
-          "parentThemeId": "mains-agrarian-structure-and-land-reforms"
+          "parentThemeId": "mains-agrarian-structure-and-land-reforms",
+          "microThemes": [
+            {
+              "id": "GS3.07.2.1",
+              "name": "Plot fragmentation and mechanisation"
+            },
+            {
+              "id": "GS3.07.2.2",
+              "name": "Cooperative farming versus consolidation"
+            }
+          ]
         }
       ]
     },
@@ -802,12 +1874,32 @@
         {
           "id": "GS3.08.1",
           "theme": "Trade opening and manufacturing competitiveness",
-          "parentThemeId": "mains-liberalisation-trade-and-industrial-policy"
+          "parentThemeId": "mains-liberalisation-trade-and-industrial-policy",
+          "microThemes": [
+            {
+              "id": "GS3.08.1.1",
+              "name": "Import duties on intermediate goods"
+            },
+            {
+              "id": "GS3.08.1.2",
+              "name": "Export integration into global value chains"
+            }
+          ]
         },
         {
           "id": "GS3.08.2",
           "theme": "Industrial incentives and small enterprise growth",
-          "parentThemeId": "mains-liberalisation-trade-and-industrial-policy"
+          "parentThemeId": "mains-liberalisation-trade-and-industrial-policy",
+          "microThemes": [
+            {
+              "id": "GS3.08.2.1",
+              "name": "PLI domestic value addition"
+            },
+            {
+              "id": "GS3.08.2.2",
+              "name": "MSME compliance costs under formalisation"
+            }
+          ]
         }
       ]
     },
@@ -819,12 +1911,32 @@
         {
           "id": "GS3.09.1",
           "theme": "Power reliability and the energy transition",
-          "parentThemeId": "mains-infrastructure-financing-and-connectivity"
+          "parentThemeId": "mains-infrastructure-financing-and-connectivity",
+          "microThemes": [
+            {
+              "id": "GS3.09.1.1",
+              "name": "DISCOM losses and supply quality"
+            },
+            {
+              "id": "GS3.09.1.2",
+              "name": "Grid storage for variable renewables"
+            }
+          ]
         },
         {
           "id": "GS3.09.2",
           "theme": "Multimodal transport and logistics bottlenecks",
-          "parentThemeId": "mains-infrastructure-financing-and-connectivity"
+          "parentThemeId": "mains-infrastructure-financing-and-connectivity",
+          "microThemes": [
+            {
+              "id": "GS3.09.2.1",
+              "name": "Dedicated freight corridors and turnaround times"
+            },
+            {
+              "id": "GS3.09.2.2",
+              "name": "Last-mile connectivity to ports"
+            }
+          ]
         }
       ]
     },
@@ -836,12 +1948,32 @@
         {
           "id": "GS3.10.1",
           "theme": "PPP contracts and allocation of risk",
-          "parentThemeId": "mains-infrastructure-financing-and-connectivity"
+          "parentThemeId": "mains-infrastructure-financing-and-connectivity",
+          "microThemes": [
+            {
+              "id": "GS3.10.1.1",
+              "name": "Toll road traffic risk"
+            },
+            {
+              "id": "GS3.10.1.2",
+              "name": "Hybrid annuity and construction risk"
+            }
+          ]
         },
         {
           "id": "GS3.10.2",
           "theme": "Financing long-term infrastructure projects",
-          "parentThemeId": "mains-infrastructure-financing-and-connectivity"
+          "parentThemeId": "mains-infrastructure-financing-and-connectivity",
+          "microThemes": [
+            {
+              "id": "GS3.10.2.1",
+              "name": "Infrastructure investment trusts"
+            },
+            {
+              "id": "GS3.10.2.2",
+              "name": "Municipal bond creditworthiness"
+            }
+          ]
         }
       ]
     },
@@ -853,17 +1985,47 @@
         {
           "id": "GS3.11.1",
           "theme": "Biomedical innovation and health outcomes",
-          "parentThemeId": "mains-biotechnology-health-and-life-sciences"
+          "parentThemeId": "mains-biotechnology-health-and-life-sciences",
+          "microThemes": [
+            {
+              "id": "GS3.11.1.1",
+              "name": "mRNA vaccine delivery barriers"
+            },
+            {
+              "id": "GS3.11.1.2",
+              "name": "Rapid diagnostics for drug-resistant TB"
+            }
+          ]
         },
         {
           "id": "GS3.11.2",
           "theme": "New materials and energy applications",
-          "parentThemeId": "mains-energy-materials-and-nuclear-technology"
+          "parentThemeId": "mains-energy-materials-and-nuclear-technology",
+          "microThemes": [
+            {
+              "id": "GS3.11.2.1",
+              "name": "Perovskite solar cell stability"
+            },
+            {
+              "id": "GS3.11.2.2",
+              "name": "Green hydrogen for steelmaking"
+            }
+          ]
         },
         {
           "id": "GS3.11.3",
           "theme": "Automation and everyday service delivery",
-          "parentThemeId": "mains-digital-technology-ai-and-computing"
+          "parentThemeId": "mains-digital-technology-ai-and-computing",
+          "microThemes": [
+            {
+              "id": "GS3.11.3.1",
+              "name": "AI triage in public hospitals"
+            },
+            {
+              "id": "GS3.11.3.2",
+              "name": "Drones for last-mile medicine delivery"
+            }
+          ]
         }
       ]
     },
@@ -875,12 +2037,32 @@
         {
           "id": "GS3.12.1",
           "theme": "Indigenous research and technology transfer",
-          "parentThemeId": "mains-innovation-indigenous-technology-and-applications"
+          "parentThemeId": "mains-innovation-indigenous-technology-and-applications",
+          "microThemes": [
+            {
+              "id": "GS3.12.1.1",
+              "name": "University patents and licensing gaps"
+            },
+            {
+              "id": "GS3.12.1.2",
+              "name": "Lab-to-market funding for deep technology"
+            }
+          ]
         },
         {
           "id": "GS3.12.2",
           "theme": "Domestic capability in strategic industries",
-          "parentThemeId": "mains-innovation-indigenous-technology-and-applications"
+          "parentThemeId": "mains-innovation-indigenous-technology-and-applications",
+          "microThemes": [
+            {
+              "id": "GS3.12.2.1",
+              "name": "Domestic chip fabrication constraints"
+            },
+            {
+              "id": "GS3.12.2.2",
+              "name": "Indigenous aircraft engine development"
+            }
+          ]
         }
       ]
     },
@@ -892,27 +2074,77 @@
         {
           "id": "GS3.13.1",
           "theme": "Space missions and satellite applications",
-          "parentThemeId": "mains-space-exploration-and-satellite-applications"
+          "parentThemeId": "mains-space-exploration-and-satellite-applications",
+          "microThemes": [
+            {
+              "id": "GS3.13.1.1",
+              "name": "NavIC for fishing vessel safety"
+            },
+            {
+              "id": "GS3.13.1.2",
+              "name": "Earth observation for crop loss assessment"
+            }
+          ]
         },
         {
           "id": "GS3.13.2",
           "theme": "AI, computing and robotics",
-          "parentThemeId": "mains-digital-technology-ai-and-computing"
+          "parentThemeId": "mains-digital-technology-ai-and-computing",
+          "microThemes": [
+            {
+              "id": "GS3.13.2.1",
+              "name": "Bias in automated recruitment"
+            },
+            {
+              "id": "GS3.13.2.2",
+              "name": "Collaborative robots in manufacturing"
+            }
+          ]
         },
         {
           "id": "GS3.13.3",
           "theme": "Nanotechnology and material properties",
-          "parentThemeId": "mains-energy-materials-and-nuclear-technology"
+          "parentThemeId": "mains-energy-materials-and-nuclear-technology",
+          "microThemes": [
+            {
+              "id": "GS3.13.3.1",
+              "name": "Targeted nanoparticle drug delivery"
+            },
+            {
+              "id": "GS3.13.3.2",
+              "name": "Nanofiltration for drinking water"
+            }
+          ]
         },
         {
           "id": "GS3.13.4",
           "theme": "Genetic engineering and biosafety",
-          "parentThemeId": "mains-biotechnology-health-and-life-sciences"
+          "parentThemeId": "mains-biotechnology-health-and-life-sciences",
+          "microThemes": [
+            {
+              "id": "GS3.13.4.1",
+              "name": "CRISPR versus transgenic crops"
+            },
+            {
+              "id": "GS3.13.4.2",
+              "name": "Gene flow from GM crops"
+            }
+          ]
         },
         {
           "id": "GS3.13.5",
           "theme": "Patent protection versus access to innovation",
-          "parentThemeId": "mains-innovation-indigenous-technology-and-applications"
+          "parentThemeId": "mains-innovation-indigenous-technology-and-applications",
+          "microThemes": [
+            {
+              "id": "GS3.13.5.1",
+              "name": "Section 3(d) and evergreening"
+            },
+            {
+              "id": "GS3.13.5.2",
+              "name": "Compulsory licensing for affordable drugs"
+            }
+          ]
         }
       ]
     },
@@ -924,22 +2156,66 @@
         {
           "id": "GS3.14.1",
           "theme": "Habitat protection and community livelihoods",
-          "parentThemeId": "mains-biodiversity-habitats-and-conservation"
+          "parentThemeId": "mains-biodiversity-habitats-and-conservation",
+          "microThemes": [
+            {
+              "id": "GS3.14.1.1",
+              "name": "Elephant corridor fragmentation"
+            },
+            {
+              "id": "GS3.14.1.2",
+              "name": "Community forest management incentives"
+            }
+          ]
         },
         {
           "id": "GS3.14.2",
           "theme": "Pollution sources and waste management",
-          "parentThemeId": "mains-pollution-waste-and-environmental-health"
+          "parentThemeId": "mains-pollution-waste-and-environmental-health",
+          "microThemes": [
+            {
+              "id": "GS3.14.2.1",
+              "name": "Crop residue burning and airshed governance"
+            },
+            {
+              "id": "GS3.14.2.2",
+              "name": "Source segregation and landfill fires"
+            },
+            {
+              "id": "GS3.14.2.3",
+              "name": "E-waste producer responsibility"
+            }
+          ]
         },
         {
           "id": "GS3.14.3",
           "theme": "Environmental impact assessment and compliance",
-          "parentThemeId": "mains-environmental-governance-and-sustainability"
+          "parentThemeId": "mains-environmental-governance-and-sustainability",
+          "microThemes": [
+            {
+              "id": "GS3.14.3.1",
+              "name": "Public hearings under EIA"
+            },
+            {
+              "id": "GS3.14.3.2",
+              "name": "Cumulative impacts of Himalayan dams"
+            }
+          ]
         },
         {
           "id": "GS3.14.4",
           "theme": "Climate adaptation and ecosystem resilience",
-          "parentThemeId": "mains-climate-mitigation-and-adaptation"
+          "parentThemeId": "mains-climate-mitigation-and-adaptation",
+          "microThemes": [
+            {
+              "id": "GS3.14.4.1",
+              "name": "Mangroves as storm buffers"
+            },
+            {
+              "id": "GS3.14.4.2",
+              "name": "Urban wetland restoration for flood control"
+            }
+          ]
         }
       ]
     },
@@ -951,17 +2227,47 @@
         {
           "id": "GS3.15.1",
           "theme": "Exposure, vulnerability and hazard mapping",
-          "parentThemeId": "mains-hazard-vulnerability-and-risk-reduction"
+          "parentThemeId": "mains-hazard-vulnerability-and-risk-reduction",
+          "microThemes": [
+            {
+              "id": "GS3.15.1.1",
+              "name": "Floodplain encroachment and exposure"
+            },
+            {
+              "id": "GS3.15.1.2",
+              "name": "Seismic microzonation in cities"
+            }
+          ]
         },
         {
           "id": "GS3.15.2",
           "theme": "Early warning and community preparedness",
-          "parentThemeId": "mains-hazard-vulnerability-and-risk-reduction"
+          "parentThemeId": "mains-hazard-vulnerability-and-risk-reduction",
+          "microThemes": [
+            {
+              "id": "GS3.15.2.1",
+              "name": "Last-mile cyclone alerts"
+            },
+            {
+              "id": "GS3.15.2.2",
+              "name": "Community drills for evacuation"
+            }
+          ]
         },
         {
           "id": "GS3.15.3",
           "theme": "Recovery and resilient reconstruction",
-          "parentThemeId": "mains-hazard-vulnerability-and-risk-reduction"
+          "parentThemeId": "mains-hazard-vulnerability-and-risk-reduction",
+          "microThemes": [
+            {
+              "id": "GS3.15.3.1",
+              "name": "Owner-driven reconstruction"
+            },
+            {
+              "id": "GS3.15.3.2",
+              "name": "Disaster-resistant building code enforcement"
+            }
+          ]
         }
       ]
     },
@@ -973,12 +2279,32 @@
         {
           "id": "GS3.16.1",
           "theme": "Displacement, deprivation and extremist recruitment",
-          "parentThemeId": "mains-extremism-terrorism-and-development"
+          "parentThemeId": "mains-extremism-terrorism-and-development",
+          "microThemes": [
+            {
+              "id": "GS3.16.1.1",
+              "name": "Mining displacement and Maoist recruitment"
+            },
+            {
+              "id": "GS3.16.1.2",
+              "name": "Forest access restrictions and local alienation"
+            }
+          ]
         },
         {
           "id": "GS3.16.2",
           "theme": "Development responses to left-wing extremism",
-          "parentThemeId": "mains-extremism-terrorism-and-development"
+          "parentThemeId": "mains-extremism-terrorism-and-development",
+          "microThemes": [
+            {
+              "id": "GS3.16.2.1",
+              "name": "Road connectivity in LWE districts"
+            },
+            {
+              "id": "GS3.16.2.2",
+              "name": "Trust deficits in tribal policing"
+            }
+          ]
         }
       ]
     },
@@ -990,12 +2316,32 @@
         {
           "id": "GS3.17.1",
           "theme": "Proxy groups and cross-border radicalisation",
-          "parentThemeId": "mains-extremism-terrorism-and-development"
+          "parentThemeId": "mains-extremism-terrorism-and-development",
+          "microThemes": [
+            {
+              "id": "GS3.17.1.1",
+              "name": "Terror financing through proxies"
+            },
+            {
+              "id": "GS3.17.1.2",
+              "name": "Online recruitment by transnational networks"
+            }
+          ]
         },
         {
           "id": "GS3.17.2",
           "theme": "External interference and hybrid threats",
-          "parentThemeId": "mains-national-security-borders-and-security-forces"
+          "parentThemeId": "mains-national-security-borders-and-security-forces",
+          "microThemes": [
+            {
+              "id": "GS3.17.2.1",
+              "name": "Drone incursions and surveillance gaps"
+            },
+            {
+              "id": "GS3.17.2.2",
+              "name": "State-backed attacks on power grids"
+            }
+          ]
         }
       ]
     },
@@ -1007,17 +2353,47 @@
         {
           "id": "GS3.18.1",
           "theme": "Social media, misinformation and public order",
-          "parentThemeId": "mains-cyber-threats-and-information-security"
+          "parentThemeId": "mains-cyber-threats-and-information-security",
+          "microThemes": [
+            {
+              "id": "GS3.18.1.1",
+              "name": "Encrypted messaging and rumour control"
+            },
+            {
+              "id": "GS3.18.1.2",
+              "name": "Deepfakes during communal unrest"
+            }
+          ]
         },
         {
           "id": "GS3.18.2",
           "theme": "Network security and critical infrastructure",
-          "parentThemeId": "mains-cyber-threats-and-information-security"
+          "parentThemeId": "mains-cyber-threats-and-information-security",
+          "microThemes": [
+            {
+              "id": "GS3.18.2.1",
+              "name": "Ransomware in hospitals"
+            },
+            {
+              "id": "GS3.18.2.2",
+              "name": "Operational technology risks in electricity grids"
+            }
+          ]
         },
         {
           "id": "GS3.18.3",
           "theme": "Detecting and preventing money laundering",
-          "parentThemeId": "mains-organised-crime-and-illicit-finance"
+          "parentThemeId": "mains-organised-crime-and-illicit-finance",
+          "microThemes": [
+            {
+              "id": "GS3.18.3.1",
+              "name": "Trade-based laundering through misinvoicing"
+            },
+            {
+              "id": "GS3.18.3.2",
+              "name": "Beneficial ownership of shell companies"
+            }
+          ]
         }
       ]
     },
@@ -1029,12 +2405,32 @@
         {
           "id": "GS3.19.1",
           "theme": "Difficult terrain and border surveillance",
-          "parentThemeId": "mains-national-security-borders-and-security-forces"
+          "parentThemeId": "mains-national-security-borders-and-security-forces",
+          "microThemes": [
+            {
+              "id": "GS3.19.1.1",
+              "name": "Riverine surveillance on the Bangladesh border"
+            },
+            {
+              "id": "GS3.19.1.2",
+              "name": "High-altitude logistics along the LAC"
+            }
+          ]
         },
         {
           "id": "GS3.19.2",
           "theme": "Smuggling networks and terror financing",
-          "parentThemeId": "mains-organised-crime-and-illicit-finance"
+          "parentThemeId": "mains-organised-crime-and-illicit-finance",
+          "microThemes": [
+            {
+              "id": "GS3.19.2.1",
+              "name": "Narco-terror routes in Punjab"
+            },
+            {
+              "id": "GS3.19.2.2",
+              "name": "Small arms trafficking in the Northeast"
+            }
+          ]
         }
       ]
     },
@@ -1046,12 +2442,32 @@
         {
           "id": "GS3.20.1",
           "theme": "Mandates and jurisdiction of security agencies",
-          "parentThemeId": "mains-national-security-borders-and-security-forces"
+          "parentThemeId": "mains-national-security-borders-and-security-forces",
+          "microThemes": [
+            {
+              "id": "GS3.20.1.1",
+              "name": "Coast Guard versus Navy responsibilities"
+            },
+            {
+              "id": "GS3.20.1.2",
+              "name": "NIA jurisdiction in scheduled offences"
+            }
+          ]
         },
         {
           "id": "GS3.20.2",
           "theme": "Inter-agency coordination during operations",
-          "parentThemeId": "mains-national-security-borders-and-security-forces"
+          "parentThemeId": "mains-national-security-borders-and-security-forces",
+          "microThemes": [
+            {
+              "id": "GS3.20.2.1",
+              "name": "Multi Agency Centre intelligence sharing"
+            },
+            {
+              "id": "GS3.20.2.2",
+              "name": "Coastal police coordination after 26/11"
+            }
+          ]
         }
       ]
     },
@@ -1063,22 +2479,62 @@
         {
           "id": "GS4.01.1",
           "theme": "Intentions, means and consequences of actions",
-          "parentThemeId": "mains-human-values-and-ethical-reasoning"
+          "parentThemeId": "mains-human-values-and-ethical-reasoning",
+          "microThemes": [
+            {
+              "id": "GS4.01.1.1",
+              "name": "Good intentions and foreseeable collateral harm"
+            },
+            {
+              "id": "GS4.01.1.2",
+              "name": "Using deception to achieve a public good"
+            }
+          ]
         },
         {
           "id": "GS4.01.2",
           "theme": "Private loyalties versus public duties",
-          "parentThemeId": "mains-human-values-and-ethical-reasoning"
+          "parentThemeId": "mains-human-values-and-ethical-reasoning",
+          "microThemes": [
+            {
+              "id": "GS4.01.2.1",
+              "name": "Nepotism in public recruitment"
+            },
+            {
+              "id": "GS4.01.2.2",
+              "name": "Recusal when relatives bid for contracts"
+            }
+          ]
         },
         {
           "id": "GS4.01.3",
           "theme": "Lessons from reformers and administrators",
-          "parentThemeId": "mains-human-values-and-ethical-reasoning"
+          "parentThemeId": "mains-human-values-and-ethical-reasoning",
+          "microThemes": [
+            {
+              "id": "GS4.01.3.1",
+              "name": "Gandhian means and ends"
+            },
+            {
+              "id": "GS4.01.3.2",
+              "name": "Ambedkar and constitutional morality"
+            }
+          ]
         },
         {
           "id": "GS4.01.4",
           "theme": "Value formation in families and schools",
-          "parentThemeId": "mains-human-values-and-ethical-reasoning"
+          "parentThemeId": "mains-human-values-and-ethical-reasoning",
+          "microThemes": [
+            {
+              "id": "GS4.01.4.1",
+              "name": "Parental modelling of prejudice"
+            },
+            {
+              "id": "GS4.01.4.2",
+              "name": "Hidden curriculum and school discipline"
+            }
+          ]
         }
       ]
     },
@@ -1090,17 +2546,47 @@
         {
           "id": "GS4.02.1",
           "theme": "How beliefs influence behaviour",
-          "parentThemeId": "mains-attitudes-influence-and-persuasion"
+          "parentThemeId": "mains-attitudes-influence-and-persuasion",
+          "microThemes": [
+            {
+              "id": "GS4.02.1.1",
+              "name": "Cognitive dissonance in rule enforcement"
+            },
+            {
+              "id": "GS4.02.1.2",
+              "name": "Confirmation bias in field inspections"
+            }
+          ]
         },
         {
           "id": "GS4.02.2",
           "theme": "Political attitudes, prejudice and bias",
-          "parentThemeId": "mains-attitudes-influence-and-persuasion"
+          "parentThemeId": "mains-attitudes-influence-and-persuasion",
+          "microThemes": [
+            {
+              "id": "GS4.02.2.1",
+              "name": "Partisan bias in benefit allocation"
+            },
+            {
+              "id": "GS4.02.2.2",
+              "name": "Implicit caste bias during interviews"
+            }
+          ]
         },
         {
           "id": "GS4.02.3",
           "theme": "Persuasion and behavioural change",
-          "parentThemeId": "mains-attitudes-influence-and-persuasion"
+          "parentThemeId": "mains-attitudes-influence-and-persuasion",
+          "microThemes": [
+            {
+              "id": "GS4.02.3.1",
+              "name": "Trusted messengers in vaccine hesitancy"
+            },
+            {
+              "id": "GS4.02.3.2",
+              "name": "Social norms in sanitation campaigns"
+            }
+          ]
         }
       ]
     },
@@ -1112,17 +2598,47 @@
         {
           "id": "GS4.03.1",
           "theme": "Neutrality under political pressure",
-          "parentThemeId": "mains-integrity-and-foundational-service-values"
+          "parentThemeId": "mains-integrity-and-foundational-service-values",
+          "microThemes": [
+            {
+              "id": "GS4.03.1.1",
+              "name": "Refusing verbal orders without legal authority"
+            },
+            {
+              "id": "GS4.03.1.2",
+              "name": "Neutrality during election duty"
+            }
+          ]
         },
         {
           "id": "GS4.03.2",
           "theme": "Integrity, objectivity and dedication to duty",
-          "parentThemeId": "mains-integrity-and-foundational-service-values"
+          "parentThemeId": "mains-integrity-and-foundational-service-values",
+          "microThemes": [
+            {
+              "id": "GS4.03.2.1",
+              "name": "Declaring personal interests in procurement"
+            },
+            {
+              "id": "GS4.03.2.2",
+              "name": "Evidence-based beneficiary selection"
+            }
+          ]
         },
         {
           "id": "GS4.03.3",
           "theme": "Empathy and fairness towards vulnerable citizens",
-          "parentThemeId": "mains-integrity-and-foundational-service-values"
+          "parentThemeId": "mains-integrity-and-foundational-service-values",
+          "microThemes": [
+            {
+              "id": "GS4.03.3.1",
+              "name": "Reasonable accommodation at public offices"
+            },
+            {
+              "id": "GS4.03.3.2",
+              "name": "Compassion versus uniform eligibility rules"
+            }
+          ]
         }
       ]
     },
@@ -1134,12 +2650,32 @@
         {
           "id": "GS4.04.1",
           "theme": "Self-awareness and emotional regulation",
-          "parentThemeId": "mains-emotional-intelligence-in-practice"
+          "parentThemeId": "mains-emotional-intelligence-in-practice",
+          "microThemes": [
+            {
+              "id": "GS4.04.1.1",
+              "name": "Recognising anger before disciplinary action"
+            },
+            {
+              "id": "GS4.04.1.2",
+              "name": "Managing compassion fatigue in frontline work"
+            }
+          ]
         },
         {
           "id": "GS4.04.2",
           "theme": "De-escalation and conflict management at work",
-          "parentThemeId": "mains-emotional-intelligence-in-practice"
+          "parentThemeId": "mains-emotional-intelligence-in-practice",
+          "microThemes": [
+            {
+              "id": "GS4.04.2.1",
+              "name": "Active listening during public protests"
+            },
+            {
+              "id": "GS4.04.2.2",
+              "name": "Mediation between hostile team members"
+            }
+          ]
         }
       ]
     },
@@ -1151,12 +2687,36 @@
         {
           "id": "GS4.05.1",
           "theme": "Applying Indian ethical thought to public life",
-          "parentThemeId": "mains-moral-thinkers-and-interpretation-of-quotations"
+          "parentThemeId": "mains-moral-thinkers-and-interpretation-of-quotations",
+          "microThemes": [
+            {
+              "id": "GS4.05.1.1",
+              "name": "Nishkama karma and duty without reward"
+            },
+            {
+              "id": "GS4.05.1.2",
+              "name": "Buddhist compassion in punitive decisions"
+            }
+          ]
         },
         {
           "id": "GS4.05.2",
           "theme": "Comparing duty, virtue and consequences",
-          "parentThemeId": "mains-moral-thinkers-and-interpretation-of-quotations"
+          "parentThemeId": "mains-moral-thinkers-and-interpretation-of-quotations",
+          "microThemes": [
+            {
+              "id": "GS4.05.2.1",
+              "name": "Kantian respect for persons"
+            },
+            {
+              "id": "GS4.05.2.2",
+              "name": "Utilitarian triage under scarcity"
+            },
+            {
+              "id": "GS4.05.2.3",
+              "name": "Aristotelian courage versus recklessness"
+            }
+          ]
         }
       ]
     },
@@ -1168,27 +2728,77 @@
         {
           "id": "GS4.06.1",
           "theme": "Conscience versus legal compliance",
-          "parentThemeId": "mains-conflicts-of-interest-and-administrative-ethics"
+          "parentThemeId": "mains-conflicts-of-interest-and-administrative-ethics",
+          "microThemes": [
+            {
+              "id": "GS4.06.1.1",
+              "name": "Unjust rules and conscientious dissent"
+            },
+            {
+              "id": "GS4.06.1.2",
+              "name": "Emergency discretion and the duty to record reasons"
+            }
+          ]
         },
         {
           "id": "GS4.06.2",
           "theme": "Conflicts of interest and public accountability",
-          "parentThemeId": "mains-conflicts-of-interest-and-administrative-ethics"
+          "parentThemeId": "mains-conflicts-of-interest-and-administrative-ethics",
+          "microThemes": [
+            {
+              "id": "GS4.06.2.1",
+              "name": "Gifts from regulated firms"
+            },
+            {
+              "id": "GS4.06.2.2",
+              "name": "Post-retirement appointments and revolving doors"
+            }
+          ]
         },
         {
           "id": "GS4.06.3",
           "theme": "Building ethical institutions and work norms",
-          "parentThemeId": "mains-conflicts-of-interest-and-administrative-ethics"
+          "parentThemeId": "mains-conflicts-of-interest-and-administrative-ethics",
+          "microThemes": [
+            {
+              "id": "GS4.06.3.1",
+              "name": "Protecting junior officers who dissent"
+            },
+            {
+              "id": "GS4.06.3.2",
+              "name": "Rewarding error disclosure over concealment"
+            }
+          ]
         },
         {
           "id": "GS4.06.4",
           "theme": "Ethics of diplomacy and international funding",
-          "parentThemeId": "mains-conflicts-of-interest-and-administrative-ethics"
+          "parentThemeId": "mains-conflicts-of-interest-and-administrative-ethics",
+          "microThemes": [
+            {
+              "id": "GS4.06.4.1",
+              "name": "Conditional humanitarian aid"
+            },
+            {
+              "id": "GS4.06.4.2",
+              "name": "Civilian costs of economic sanctions"
+            }
+          ]
         },
         {
           "id": "GS4.06.5",
           "theme": "Corporate responsibility and board oversight",
-          "parentThemeId": "mains-conflicts-of-interest-and-administrative-ethics"
+          "parentThemeId": "mains-conflicts-of-interest-and-administrative-ethics",
+          "microThemes": [
+            {
+              "id": "GS4.06.5.1",
+              "name": "Board independence in related-party deals"
+            },
+            {
+              "id": "GS4.06.5.2",
+              "name": "Worker safety versus quarterly profit targets"
+            }
+          ]
         }
       ]
     },
@@ -1200,27 +2810,77 @@
         {
           "id": "GS4.07.1",
           "theme": "Public office as a trust",
-          "parentThemeId": "mains-probity-corruption-and-public-trust"
+          "parentThemeId": "mains-probity-corruption-and-public-trust",
+          "microThemes": [
+            {
+              "id": "GS4.07.1.1",
+              "name": "Trusteeship of public assets"
+            },
+            {
+              "id": "GS4.07.1.2",
+              "name": "Misuse of official vehicles"
+            }
+          ]
         },
         {
           "id": "GS4.07.2",
           "theme": "RTI, disclosure and legitimate confidentiality",
-          "parentThemeId": "mains-probity-corruption-and-public-trust"
+          "parentThemeId": "mains-probity-corruption-and-public-trust",
+          "microThemes": [
+            {
+              "id": "GS4.07.2.1",
+              "name": "Privacy of welfare recipients under RTI"
+            },
+            {
+              "id": "GS4.07.2.2",
+              "name": "Public interest override for exempt records"
+            }
+          ]
         },
         {
           "id": "GS4.07.3",
           "theme": "Codes of ethics versus codes of conduct",
-          "parentThemeId": "mains-probity-corruption-and-public-trust"
+          "parentThemeId": "mains-probity-corruption-and-public-trust",
+          "microThemes": [
+            {
+              "id": "GS4.07.3.1",
+              "name": "Aspirational ethics versus enforceable conduct"
+            },
+            {
+              "id": "GS4.07.3.2",
+              "name": "Gaps in gift disclosure rules"
+            }
+          ]
         },
         {
           "id": "GS4.07.4",
           "theme": "Citizen charters, work culture and service quality",
-          "parentThemeId": "mains-probity-corruption-and-public-trust"
+          "parentThemeId": "mains-probity-corruption-and-public-trust",
+          "microThemes": [
+            {
+              "id": "GS4.07.4.1",
+              "name": "Token citizen charters without remedies"
+            },
+            {
+              "id": "GS4.07.4.2",
+              "name": "Workplace hierarchy and grievance suppression"
+            }
+          ]
         },
         {
           "id": "GS4.07.5",
           "theme": "Public funds, corruption and whistleblower protection",
-          "parentThemeId": "mains-probity-corruption-and-public-trust"
+          "parentThemeId": "mains-probity-corruption-and-public-trust",
+          "microThemes": [
+            {
+              "id": "GS4.07.5.1",
+              "name": "Year-end spending and waste"
+            },
+            {
+              "id": "GS4.07.5.2",
+              "name": "Whistleblower anonymity versus due process"
+            }
+          ]
         }
       ]
     },
@@ -1232,17 +2892,47 @@
         {
           "id": "GS4.08.1",
           "theme": "Identify affected parties and competing duties",
-          "parentThemeId": "mains-ethical-decision-making-in-case-studies"
+          "parentThemeId": "mains-ethical-decision-making-in-case-studies",
+          "microThemes": [
+            {
+              "id": "GS4.08.1.1",
+              "name": "Consent in experimental tribal healthcare"
+            },
+            {
+              "id": "GS4.08.1.2",
+              "name": "Livelihood rights in forest displacement"
+            }
+          ]
         },
         {
           "id": "GS4.08.2",
           "theme": "Weigh options against rights and foreseeable harm",
-          "parentThemeId": "mains-ethical-decision-making-in-case-studies"
+          "parentThemeId": "mains-ethical-decision-making-in-case-studies",
+          "microThemes": [
+            {
+              "id": "GS4.08.2.1",
+              "name": "Closing unsafe schools versus educational access"
+            },
+            {
+              "id": "GS4.08.2.2",
+              "name": "Confidentiality versus reporting misconduct"
+            }
+          ]
         },
         {
           "id": "GS4.08.3",
           "theme": "Justify a decision and propose safeguards",
-          "parentThemeId": "mains-ethical-decision-making-in-case-studies"
+          "parentThemeId": "mains-ethical-decision-making-in-case-studies",
+          "microThemes": [
+            {
+              "id": "GS4.08.3.1",
+              "name": "Documenting emergency procurement exceptions"
+            },
+            {
+              "id": "GS4.08.3.2",
+              "name": "Independent review after recusal"
+            }
+          ]
         }
       ]
     }

@@ -1,229 +1,356 @@
-# GS III  ·  Syllabus and themes
+# GS III · Micro-themes
+
+Each syllabus pointer branches into themes and individual revision topics. These are study prompts, not verified PYQ assignments.
 
 ## GS3.01
 
-### Indian Economy and issues relating to planning, mobilization, of resources, growth, development and employment.
+Indian Economy and issues relating to planning, mobilization, of resources, growth, development and employment.
 
-> **↳ Structural change and growth without enough jobs**
+### Structural change and growth without enough jobs
 
-> **↳ Credit allocation and resource mobilisation**
+- **Employment elasticity of manufacturing**
+- **Services-led growth and low-skilled workers**
 
-> **↳ Planning priorities and development outcomes**
+### Credit allocation and resource mobilisation
 
----
+- **Bank NPAs and MSME credit**
+- **Corporate bonds for infrastructure finance**
+
+### Planning priorities and development outcomes
+
+- **Aspirational district convergence**
+- **Outcome budgeting for human development**
 
 ## GS3.02
 
-### Inclusive growth and issues arising from it.
+Inclusive growth and issues arising from it.
 
-> **↳ Access to finance and distribution of gains**
+### Access to finance and distribution of gains
 
-> **↳ Informality, gender gaps and job quality**
+- **Dormant Jan Dhan accounts**
+- **Collateral barriers for tenant farmers**
 
----
+### Informality, gender gaps and job quality
+
+- **Gig worker social protection**
+- **Unpaid care and female labour participation**
 
 ## GS3.03
 
-### Government Budgeting.
+Government Budgeting.
 
-> **↳ Revenue composition and expenditure priorities**
+### Revenue composition and expenditure priorities
 
-> **↳ Fiscal deficits and quality of capital spending**
+- **Capital expenditure versus revenue expenditure**
+- **Tax buoyancy and spending capacity**
 
----
+### Fiscal deficits and quality of capital spending
+
+- **Debt sustainability and interest burdens**
+- **Crowding out versus crowding in**
 
 ## GS3.04
 
-### Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.
+Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.
 
-> **↳ Crop diversification and regional incentives**
+### Crop diversification and regional incentives
 
-> **↳ Irrigation efficiency and groundwater depletion**
+- **Rice–wheat lock-in in Punjab**
+- **Millet adoption in drylands**
 
-> **↳ Storage, transport costs and farm gate prices**
+### Irrigation efficiency and groundwater depletion
 
-> **↳ Digital advisories and farmer adoption**
+- **Drip irrigation rebound effect**
+- **Free electricity and aquifer depletion**
 
----
+### Storage, transport costs and farm gate prices
+
+- **Warehouse receipts and distress sales**
+- **Refrigerated transport and vegetable spoilage**
+
+### Digital advisories and farmer adoption
+
+- **Local weather forecasts for sowing**
+- **Digital land records excluding sharecroppers**
 
 ## GS3.05
 
-### Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System- objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.
+Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System- objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.
 
-> **↳ Subsidies, MSP and distortions in crop choice**
+### Subsidies, MSP and distortions in crop choice
 
-> **↳ PDS targeting, leakage and portability**
+- **Urea price distortion and nutrient imbalance**
+- **MSP procurement concentration**
+- **Price deficiency payments versus procurement**
 
-> **↳ Buffer stocks and price stabilisation**
+### PDS targeting, leakage and portability
 
-> **↳ Technology missions and farm productivity**
+- **Ration portability for migrants**
+- **Biometric exclusions at fair price shops**
+- **End-to-end tracking of grain diversion**
 
-> **↳ Livestock economics and household incomes**
+### Buffer stocks and price stabilisation
 
----
+- **FCI carrying costs**
+- **Open market grain sales during inflation**
+
+### Technology missions and farm productivity
+
+- **Oilseed missions and import dependence**
+- **Pulse seed replacement rates**
+
+### Livestock economics and household incomes
+
+- **Fodder shortages and milk yields**
+- **Dairy cooperatives and income stability**
 
 ## GS3.06
 
-### Food processing and related industries in India- scope’ and significance, location, upstream and downstream requirements, supply chain management.
+Food processing and related industries in India- scope’ and significance, location, upstream and downstream requirements, supply chain management.
 
-> **↳ Processing clusters and location decisions**
+### Processing clusters and location decisions
 
-> **↳ Cold chains, value addition and market linkages**
+- **Packhouses near fruit orchards**
+- **Mega food park capacity utilisation**
 
----
+### Cold chains, value addition and market linkages
+
+- **Cold chain gaps at farm level**
+- **Farmer producer organisations and processing margins**
 
 ## GS3.07
 
-### Land reforms in India.
+Land reforms in India.
 
-> **↳ Tenancy security and redistribution**
+### Tenancy security and redistribution
 
-> **↳ Fragmented holdings and land consolidation**
+- **Oral leases and access to crop loans**
+- **Land ceiling evasion**
 
----
+### Fragmented holdings and land consolidation
+
+- **Plot fragmentation and mechanisation**
+- **Cooperative farming versus consolidation**
 
 ## GS3.08
 
-### Effects of liberalization on the economy, changes in industrial policy and their effects on industrial growth.
+Effects of liberalization on the economy, changes in industrial policy and their effects on industrial growth.
 
-> **↳ Trade opening and manufacturing competitiveness**
+### Trade opening and manufacturing competitiveness
 
-> **↳ Industrial incentives and small enterprise growth**
+- **Import duties on intermediate goods**
+- **Export integration into global value chains**
 
----
+### Industrial incentives and small enterprise growth
+
+- **PLI domestic value addition**
+- **MSME compliance costs under formalisation**
 
 ## GS3.09
 
-### Infrastructure: Energy, Ports, Roads, Airports, Railways etc.
+Infrastructure: Energy, Ports, Roads, Airports, Railways etc.
 
-> **↳ Power reliability and the energy transition**
+### Power reliability and the energy transition
 
-> **↳ Multimodal transport and logistics bottlenecks**
+- **DISCOM losses and supply quality**
+- **Grid storage for variable renewables**
 
----
+### Multimodal transport and logistics bottlenecks
+
+- **Dedicated freight corridors and turnaround times**
+- **Last-mile connectivity to ports**
 
 ## GS3.10
 
-### Investment models.
+Investment models.
 
-> **↳ PPP contracts and allocation of risk**
+### PPP contracts and allocation of risk
 
-> **↳ Financing long-term infrastructure projects**
+- **Toll road traffic risk**
+- **Hybrid annuity and construction risk**
 
----
+### Financing long-term infrastructure projects
+
+- **Infrastructure investment trusts**
+- **Municipal bond creditworthiness**
 
 ## GS3.11
 
-### Science and Technology- developments and their applications and effects in everyday life.
+Science and Technology- developments and their applications and effects in everyday life.
 
-> **↳ Biomedical innovation and health outcomes**
+### Biomedical innovation and health outcomes
 
-> **↳ New materials and energy applications**
+- **mRNA vaccine delivery barriers**
+- **Rapid diagnostics for drug-resistant TB**
 
-> **↳ Automation and everyday service delivery**
+### New materials and energy applications
 
----
+- **Perovskite solar cell stability**
+- **Green hydrogen for steelmaking**
+
+### Automation and everyday service delivery
+
+- **AI triage in public hospitals**
+- **Drones for last-mile medicine delivery**
 
 ## GS3.12
 
-### Achievements of Indians in science & technology; indigenization of technology and developing new technology.
+Achievements of Indians in science & technology; indigenization of technology and developing new technology.
 
-> **↳ Indigenous research and technology transfer**
+### Indigenous research and technology transfer
 
-> **↳ Domestic capability in strategic industries**
+- **University patents and licensing gaps**
+- **Lab-to-market funding for deep technology**
 
----
+### Domestic capability in strategic industries
+
+- **Domestic chip fabrication constraints**
+- **Indigenous aircraft engine development**
 
 ## GS3.13
 
-### Awareness in the fields of IT, Space, Computers, robotics, nano-technology, bio-technology and issues relating to intellectual property rights.
+Awareness in the fields of IT, Space, Computers, robotics, nano-technology, bio-technology and issues relating to intellectual property rights.
 
-> **↳ Space missions and satellite applications**
+### Space missions and satellite applications
 
-> **↳ AI, computing and robotics**
+- **NavIC for fishing vessel safety**
+- **Earth observation for crop loss assessment**
 
-> **↳ Nanotechnology and material properties**
+### AI, computing and robotics
 
-> **↳ Genetic engineering and biosafety**
+- **Bias in automated recruitment**
+- **Collaborative robots in manufacturing**
 
-> **↳ Patent protection versus access to innovation**
+### Nanotechnology and material properties
 
----
+- **Targeted nanoparticle drug delivery**
+- **Nanofiltration for drinking water**
+
+### Genetic engineering and biosafety
+
+- **CRISPR versus transgenic crops**
+- **Gene flow from GM crops**
+
+### Patent protection versus access to innovation
+
+- **Section 3(d) and evergreening**
+- **Compulsory licensing for affordable drugs**
 
 ## GS3.14
 
-### Conservation, environmental pollution and degradation, environmental impact assessment.
+Conservation, environmental pollution and degradation, environmental impact assessment.
 
-> **↳ Habitat protection and community livelihoods**
+### Habitat protection and community livelihoods
 
-> **↳ Pollution sources and waste management**
+- **Elephant corridor fragmentation**
+- **Community forest management incentives**
 
-> **↳ Environmental impact assessment and compliance**
+### Pollution sources and waste management
 
-> **↳ Climate adaptation and ecosystem resilience**
+- **Crop residue burning and airshed governance**
+- **Source segregation and landfill fires**
+- **E-waste producer responsibility**
 
----
+### Environmental impact assessment and compliance
+
+- **Public hearings under EIA**
+- **Cumulative impacts of Himalayan dams**
+
+### Climate adaptation and ecosystem resilience
+
+- **Mangroves as storm buffers**
+- **Urban wetland restoration for flood control**
 
 ## GS3.15
 
-### Disaster and disaster management.
+Disaster and disaster management.
 
-> **↳ Exposure, vulnerability and hazard mapping**
+### Exposure, vulnerability and hazard mapping
 
-> **↳ Early warning and community preparedness**
+- **Floodplain encroachment and exposure**
+- **Seismic microzonation in cities**
 
-> **↳ Recovery and resilient reconstruction**
+### Early warning and community preparedness
 
----
+- **Last-mile cyclone alerts**
+- **Community drills for evacuation**
+
+### Recovery and resilient reconstruction
+
+- **Owner-driven reconstruction**
+- **Disaster-resistant building code enforcement**
 
 ## GS3.16
 
-### Linkages between development and spread of extremism.
+Linkages between development and spread of extremism.
 
-> **↳ Displacement, deprivation and extremist recruitment**
+### Displacement, deprivation and extremist recruitment
 
-> **↳ Development responses to left-wing extremism**
+- **Mining displacement and Maoist recruitment**
+- **Forest access restrictions and local alienation**
 
----
+### Development responses to left-wing extremism
+
+- **Road connectivity in LWE districts**
+- **Trust deficits in tribal policing**
 
 ## GS3.17
 
-### Role of external state and non-state actors in creating challenges to internal security.
+Role of external state and non-state actors in creating challenges to internal security.
 
-> **↳ Proxy groups and cross-border radicalisation**
+### Proxy groups and cross-border radicalisation
 
-> **↳ External interference and hybrid threats**
+- **Terror financing through proxies**
+- **Online recruitment by transnational networks**
 
----
+### External interference and hybrid threats
+
+- **Drone incursions and surveillance gaps**
+- **State-backed attacks on power grids**
 
 ## GS3.18
 
-### Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.
+Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.
 
-> **↳ Social media, misinformation and public order**
+### Social media, misinformation and public order
 
-> **↳ Network security and critical infrastructure**
+- **Encrypted messaging and rumour control**
+- **Deepfakes during communal unrest**
 
-> **↳ Detecting and preventing money laundering**
+### Network security and critical infrastructure
 
----
+- **Ransomware in hospitals**
+- **Operational technology risks in electricity grids**
+
+### Detecting and preventing money laundering
+
+- **Trade-based laundering through misinvoicing**
+- **Beneficial ownership of shell companies**
 
 ## GS3.19
 
-### Security challenges and their management in border areas - linkages of organized crime with terrorism.
+Security challenges and their management in border areas - linkages of organized crime with terrorism.
 
-> **↳ Difficult terrain and border surveillance**
+### Difficult terrain and border surveillance
 
-> **↳ Smuggling networks and terror financing**
+- **Riverine surveillance on the Bangladesh border**
+- **High-altitude logistics along the LAC**
 
----
+### Smuggling networks and terror financing
+
+- **Narco-terror routes in Punjab**
+- **Small arms trafficking in the Northeast**
 
 ## GS3.20
 
-### Various Security forces and agencies and their mandate.
+Various Security forces and agencies and their mandate.
 
-> **↳ Mandates and jurisdiction of security agencies**
+### Mandates and jurisdiction of security agencies
 
-> **↳ Inter-agency coordination during operations**
+- **Coast Guard versus Navy responsibilities**
+- **NIA jurisdiction in scheduled offences**
 
----
+### Inter-agency coordination during operations
+
+- **Multi Agency Centre intelligence sharing**
+- **Coastal police coordination after 26/11**
