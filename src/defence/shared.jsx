@@ -1,4 +1,5 @@
-import { createContext, useContext, useState } from 'react'
+import { createContext, Fragment, useContext, useId, useState } from 'react'
+import { findTerms } from './glossary.js'
 import { SECTIONS } from './chapters.js'
 
 export const PyqContext = createContext({ list: [], byId: new Map(), open: () => {} })
@@ -9,13 +10,42 @@ const SECTION_OF = { radar: 'stealth' }
 export const sectionFor = (s) => SECTION_OF[s] || s
 export const sectionTitle = (id) => SECTIONS.find((s) => s.id === sectionFor(id))?.short || ''
 
-// **bold** and *italic*
-export function Rich({ text }) {
+// Words already explained in the current card: each glossary word is underlined only the first time.
+export const TermSeen = createContext(null)
+
+// marks glossary words in plain text; tapping one shows its meaning (TermTip in DefencePage)
+// seen: Map word -> id of the Rich that marks it (an id, not a flag, so React's double render in
+// development marks the same words again instead of none)
+function terms(text, seen, id, local) {
+  const out = []
+  let last = 0
+  for (const { i, len, w } of findTerms(text)) {
+    if (local.has(w)) continue
+    const owner = seen.get(w)
+    if (owner && owner !== id) continue
+    seen.set(w, id)
+    local.add(w)
+    if (i > last) out.push(text.slice(last, i))
+    out.push(<button key={i} type="button" className="dfn-term" data-term={w}>{text.slice(i, i + len)}</button>)
+    last = i + len
+  }
+  if (!out.length) return text
+  if (last < text.length) out.push(text.slice(last))
+  return out
+}
+
+// **bold** and *italic*, with glossary words marked
+export function Rich({ text, plain }) {
+  const ctx = useContext(TermSeen)
+  const id = useId()
+  const seen = ctx || new Map()
+  const local = new Set()
+  const mark = (t) => (plain ? t : terms(t, seen, id, local))
   const parts = String(text).split(/(\*\*[^*]+\*\*|\*[^*]+\*)/g)
   return parts.map((p, i) => {
-    if (p.startsWith('**') && p.endsWith('**')) return <b key={i}>{p.slice(2, -2)}</b>
-    if (p.startsWith('*') && p.endsWith('*') && p.length > 2) return <i key={i}>{p.slice(1, -1)}</i>
-    return p
+    if (p.startsWith('**') && p.endsWith('**')) return <b key={i}>{mark(p.slice(2, -2))}</b>
+    if (p.startsWith('*') && p.endsWith('*') && p.length > 2) return <i key={i}>{mark(p.slice(1, -1))}</i>
+    return <Fragment key={i}>{mark(p)}</Fragment>
   })
 }
 

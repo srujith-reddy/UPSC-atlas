@@ -5,8 +5,12 @@ import 'maplibre-gl/dist/maplibre-gl.css'
 import './styles.css'
 import App from './App.jsx'
 import { AccountProvider } from './AccountContext.jsx'
+import ErrorPage, { reloadOnce } from './ErrorPage.jsx'
 
-const router = createBrowserRouter([{ path: '*', element: <AccountProvider><App /></AccountProvider> }])
+// after a deploy, an open tab may ask for page files that are gone: reload once to get the new version
+window.addEventListener('vite:preloadError', (e) => { if (reloadOnce()) e.preventDefault() })
+
+const router = createBrowserRouter([{ path: '*', element: <AccountProvider><App /></AccountProvider>, errorElement: <ErrorPage /> }])
 
 createRoot(document.getElementById('root')).render(
   <React.StrictMode>

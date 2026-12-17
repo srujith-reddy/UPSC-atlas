@@ -2,10 +2,20 @@ import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react'
 import { EXERCISES, NUMBERS, RANKS, REGIMES, THEMES, TIMELINE } from './content.js'
 import { PyqCard, Rich, sectionTitle, usePyqs } from './shared.jsx'
 
+import { AdLayers, ArmyLadder, MissilePaths, RadarStealth, ShipSizes, SubDive, Theatres, WhoRuns } from './explainers.jsx'
+
 const RangeMap = lazy(() => import('./RangeMap.jsx'))
 
 export function Widget({ name }) {
   switch (name) {
+    case 'who-runs': return <WhoRuns />
+    case 'army-ladder': return <ArmyLadder />
+    case 'theatres': return <Theatres />
+    case 'missile-paths': return <MissilePaths />
+    case 'radar-stealth': return <RadarStealth />
+    case 'sub-dive': return <SubDive />
+    case 'ad-layers': return <AdLayers />
+    case 'ship-sizes': return <ShipSizes />
     case 'ranks': return <Ranks />
     case 'exercises': return <Exercises />
     case 'regimes': return <Regimes />
@@ -96,7 +106,7 @@ function Exercises() {
       <div className="dfn-table__scroll dfn-ex">
         <table>
           <thead><tr><th>Exercise</th><th>With</th><th>Service</th><th>Note</th></tr></thead>
-          <tbody>{rows.map(([n, p, s, note]) => <tr key={n + p}><td><b>{n}</b></td><td>{p}</td><td><span className={`dfn-svc dfn-svc--${s.split(' ')[0].split('/')[0].toLowerCase().replace('-', '')}`}>{s}</span></td><td>{note}</td></tr>)}</tbody>
+          <tbody>{rows.map(([n, p, s, note]) => <tr key={n + p}><td><b>{n}</b></td><td>{p}</td><td><span className={`dfn-svc dfn-svc--${s.split(' ')[0].split('/')[0].toLowerCase().replace('-', '')}`}>{s}</span></td><td><Rich text={note || ''} /></td></tr>)}</tbody>
         </table>
         {rows.length === 0 && <p className="dfn-note">No exercise matches.</p>}
       </div>
@@ -116,7 +126,7 @@ function Regimes() {
         <table className="dfn-regimes">
           <thead><tr><th>Treaty / group</th><th>Since</th><th>Covers</th><th>India</th><th>Remember</th></tr></thead>
           <tbody>{rows.map(([n, y, c, india, note]) => (
-            <tr key={n}><td><b>{n}</b></td><td>{y}</td><td>{c}</td><td><span className={`dfn-pill ${india.startsWith('Yes') ? 'is-yes' : india === 'No' ? 'is-no' : ''}`}>{india}</span></td><td>{note}</td></tr>
+            <tr key={n}><td><b>{n}</b></td><td>{y}</td><td><Rich text={c} /></td><td><span className={`dfn-pill ${india.startsWith('Yes') ? 'is-yes' : india === 'No' ? 'is-no' : ''}`}>{india}</span></td><td><Rich text={note || ''} /></td></tr>
           ))}</tbody>
         </table>
       </div>
@@ -141,7 +151,7 @@ function Timeline() {
             <h4>{y}</h4>
             <ol>
               {rows.filter(([d]) => d.endsWith(y)).reverse().map(([d, ar, text, s]) => (
-                <li key={d + text}><time>{d.replace(` ${y}`, '')}</time><span className="dfn-tl__area">{ar}</span><p>{s && <b className="dfn-star" title="Likely in Prelims">★</b>}{text}</p></li>
+                <li key={d + text}><time>{d.replace(` ${y}`, '')}</time><span className="dfn-tl__area">{ar}</span><p>{s && <b className="dfn-star" title="Likely in Prelims">★</b>}<Rich text={text} /></p></li>
               ))}
             </ol>
           </div>

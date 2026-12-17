@@ -18,9 +18,34 @@ import { BASICS } from './basics.js'
 const CHAPTERS = [
   /* ================================================================== */
   {
+    id: 'start', short: 'Start here', title: 'Start here: defence in pictures',
+    blocks: [
+      { t: 'lead', text: 'New to defence? Read this chapter first. It shows, with pictures, **who controls the forces**, **how the Army is built** (sections, battalions, divisions, corps), what **theatre commands** are, and the few ideas behind every weapon: how missiles fly, how radar and stealth work, how a submarine dives and why air defence comes in layers. After this, every other chapter will make sense.' },
+      { t: 'widget', name: 'who-runs', wide: true },
+      { t: 'widget', name: 'army-ladder', wide: true },
+      { t: 'widget', name: 'theatres', wide: true },
+      { t: 'facts', title: 'Words you will meet on every page', wide: true, rows: [
+        ['Platform vs weapon', 'A **platform** carries weapons: a ship, aircraft, tank or submarine. The **weapon** is what it fires: a missile, torpedo, gun or bomb. BrahMos (weapon) can be fired from a ship, a Su-30MKI jet or a truck (platforms).'],
+        ['Range', 'How far a weapon can reach. Missile ranges are often reported differently by different sources; this page uses the most common figure.'],
+        ['Indigenous / licence-built / imported', '**Indigenous**: designed and made in India (Tejas, Arihant). **Licence-built**: a foreign design made in India with permission (Su-30MKI at HAL Nashik). **Imported**: bought ready-made (Rafale).'],
+        ['Test → induction → commissioning', 'A new weapon is first **tested** by DRDO, then by the forces (**user trials**), then formally joins a unit (**induction**). A new ship joins the Navy at its **commissioning**.'],
+        ['Strategic vs tactical', '**Strategic**: affects a whole war or country, such as nuclear missiles. **Tactical**: used on the battlefield, such as an anti-tank missile.'],
+        ['Conventional vs nuclear', '**Conventional** weapons use ordinary explosives. **Nuclear-powered** (a submarine with a reactor) is not the same as **nuclear-armed** (carrying nuclear bombs).'],
+        ['Short forms', 'Defence is full of them. On this page, **tap any dotted word** for a plain meaning.'],
+      ] },
+      { t: 'widget', name: 'missile-paths', wide: true },
+      { t: 'widget', name: 'radar-stealth' },
+      { t: 'widget', name: 'sub-dive' },
+      { t: 'widget', name: 'ad-layers' },
+      { t: 'widget', name: 'ship-sizes' },
+    ],
+  },
+
+  /* ================================================================== */
+  {
     id: 'overview', short: 'What UPSC asks', title: 'What UPSC asks',
     blocks: [
-      { t: 'lead', text: 'Defence appears in Prelims as Science & Technology (missiles, radar, drones, explosives, navigation), as International Relations (arms-control regimes, exercises, agreements) and as current affairs (commissionings, tests, deals, appointments). **2024 had seven questions and 2026 six**; every paper since 2022 has had at least one.' },
+      { t: 'lead', text: 'Defence questions come in three kinds: **science** (how missiles, radar, drones and explosives work), **international relations** (arms-control groups, joint exercises, agreements) and **news** (new ships, missile tests, deals, appointments). **2024 had seven questions and 2026 six**; every paper since 2022 has had at least one.' },
       { t: 'widget', name: 'pyqchart', wide: true },
       { t: 'table', title: 'Where the questions come from', head: ['Area', 'What gets asked'], rows: [
         ['Missiles & strategic', 'Ballistic vs cruise, Agni/K-series specifics, hypersonic glide, FOBS, MIRV, BMD'],
@@ -44,7 +69,7 @@ const CHAPTERS = [
   {
     id: 'missiles', short: 'Missile technology', title: 'Missile technology: classes, propulsion, guidance, terms',
     blocks: [
-      { t: 'lead', text: 'A **missile** is guided and self-propelled; a **rocket** is unguided once fired (guided Pinaka rockets blur the line). Every missile question reduces to four variables: **trajectory, propulsion, guidance and range class**.' },
+      { t: 'lead', text: 'A **missile** steers itself to the target all the way; a **rocket** cannot change course once fired (guided Pinaka rockets blur the line). To place any missile, ask four questions: **how does it fly** (trajectory), **what pushes it** (propulsion), **how does it find the target** (guidance) and **how far does it go** (range class). The tables below answer each one.' },
       { t: 'table', title: 'Flight profiles', head: ['Type', 'Propulsion', 'Trajectory', 'Speed', 'Why it is hard to stop', 'Examples'], rows: [
         ['**Ballistic**', 'Rocket burns only in boost phase, then coasts', 'High parabolic arc; long-range ones leave the atmosphere', 'Re-entry at Mach 15–20+ (ICBM)', 'Speed in terminal phase; decoys, MIRV', 'Agni, Prithvi, K-4'],
         ['**Cruise**', 'Air-breathing engine for the whole flight', 'Flat, inside the atmosphere; sea-skimming or terrain-hugging', 'Subsonic (Nirbhay) or supersonic (BrahMos, Mach 2.8–3)', 'Flies below radar horizon; manoeuvres', 'BrahMos, Nirbhay, LRLACM'],
@@ -107,7 +132,7 @@ const CHAPTERS = [
   {
     id: 'india-missiles', short: "India's missiles", title: "India's missile inventory",
     blocks: [
-      { t: 'lead', text: '**IGMDP** (1983–2008, Dr A P J Abdul Kalam) produced **P**rithvi, **A**gni, **T**rishul, **N**ag, **A**kash (Trishul was dropped). Tests fly from **Dr A P J Abdul Kalam Island** (ex-Wheeler Island) and **ITR Chandipur**, Odisha. **DRDL** and **ASL** (Hyderabad) design; **BDL** and **BEL** produce. The **Strategic Forces Command** operates the nuclear missiles.' },
+      { t: 'lead', text: 'Most Indian missiles are designed by **DRDO**, the government\'s defence research body. Its **IGMDP** programme (1983–2008, led by Dr A P J Abdul Kalam) gave the first family: **P**rithvi, **A**gni, **T**rishul, **N**ag, **A**kash (Trishul was dropped). Labs in Hyderabad (**DRDL**, **ASL**) design them; the companies **BDL** and **BEL** build them; tests fly from **Dr A P J Abdul Kalam Island** (ex-Wheeler Island) and **ITR Chandipur** in Odisha. The nuclear-capable ones are handled by the **Strategic Forces Command**.' },
       { t: 'widget', name: 'rangemap', wide: true },
       { t: 'table', title: 'Strategic and tactical ballistic', head: ['Missile', 'Range', 'Stages / fuel', 'Launch', 'Remember'], rows: [
         ['Prithvi-I / II', '150 / 350 km', '1, liquid', 'Road-mobile', 'First IGMDP missile (1988)'],
@@ -164,6 +189,13 @@ const CHAPTERS = [
         ['SPICE-2000', 'Guided bomb kit', '~60 km', 'Israel; **Balakot 2019**'],
         ['ULPGM-V3', 'UAV-launched precision missile', '—', 'Tested Jul 2025, Kurnool'],
       ] },
+      { t: 'table', title: 'Foreign missiles on Indian jets, ships and helicopters', head: ['Missile', 'Type', 'Range', 'Carried by'], rows: [
+        ['Kh-59', 'Air-to-ground stand-off missile', '100+ km', 'Su-30MKI (Russia)'],
+        ['Kh-31', 'Anti-ship (Kh-31A) / anti-radiation (Kh-31P)', '~70–110 km', 'Su-30MKI, MiG-29K (Russia)'],
+        ['Kh-35 Uran', 'Anti-ship', '~130 km', 'Older destroyers and corvettes, e.g. Delhi and Kora classes (Russia)'],
+        ['Hellfire', 'Air-to-ground, anti-tank', '~8 km', 'Apache, MH-60R (USA)'],
+        ['Stinger', 'Short-range air-to-air', '~5 km', 'Apache (USA)'],
+      ] },
       { t: 'table', title: 'Anti-tank', head: ['Missile', 'Range', 'Remember'], rows: [
         ['**Nag / NAMICA**', '~4 km', 'IIR, fire-and-forget; NAMICA = tracked carrier'],
         ['Helina / Dhruvastra', '~7 km', 'Helicopter-launched Nag (Army / IAF)'],
@@ -195,7 +227,7 @@ const CHAPTERS = [
   {
     id: 'airdefence', short: 'Air & missile defence', title: 'Air and missile defence',
     blocks: [
-      { t: 'lead', text: 'Air defence is layered and networked: sensors feed the IAF\'s **IACCS** and the Army\'s **Akashteer**, which assign the right weapon to each threat. **Mission Sudarshan Chakra** (announced 15 Aug 2025) aims for a national shield by **2035**.' },
+      { t: 'lead', text: 'Air defence means shooting down enemy aircraft, drones and missiles before they hit. No single weapon can do it all, so India uses **layers** (see the domes in Start here): long-range missiles far out, shorter-range missiles and guns close in. Networks of radars (the IAF\'s **IACCS**, the Army\'s **Akashteer**) pick the right weapon for each threat. **Mission Sudarshan Chakra** (announced 15 Aug 2025) aims for a national shield by **2035**.' },
       { t: 'table', title: 'The layers', head: ['Layer', 'Reach', 'Indian systems', 'Threats'], wide: true, rows: [
         ['Ballistic missile defence', 'Exo- and endo-atmospheric', 'PAD/PDV, AAD, AD-1, AD-2', 'Ballistic missiles'],
         ['Long range', '150–400 km', 'S-400, **Project Kusha**', 'Aircraft, AWACS, cruise and some ballistic missiles'],
@@ -203,6 +235,17 @@ const CHAPTERS = [
         ['Short range', '6–30 km', 'QRSAM, Spyder, VL-SRSAM', 'Aircraft, helicopters, cruise missiles'],
         ['Very short range', 'up to ~6 km', 'VSHORADS, Igla-S, L-70 and ZU-23 guns', 'Helicopters, drones'],
         ['Counter-drone / directed energy', 'up to a few km', 'D4, Bhargavastra, 30 kW laser', 'Drones, swarms'],
+      ] },
+      { t: 'table', title: 'Older systems still on guard', head: ['System', 'What it is', 'Remember'], wide: true, rows: [
+        ['Pechora (S-125)', 'IAF surface-to-air missile, ~25–35 km', 'Soviet, from the 1970s; being replaced'],
+        ['Kvadrat (SA-6)', 'Army medium-range missile on tracked vehicles, ~25 km', 'Soviet; Akash replaces it'],
+        ['OSA-AK (SA-8)', 'Army short-range missile on a wheeled vehicle, ~10 km', 'Soviet'],
+        ['Strela-10', 'Army short-range missile, ~5 km', 'Soviet'],
+        ['Tunguska', 'Guns and missiles on one tracked vehicle', 'Soviet; moves with tank columns'],
+        ['Shilka (ZSU-23-4)', 'Four radar-aimed 23 mm guns on a tracked vehicle', 'Soviet; upgraded by BEL'],
+        ['L-70 and ZU-23 guns', 'Anti-aircraft guns (40 mm and 23 mm)', 'Upgraded; now used against drones'],
+        ['Shtil', 'Ship-launched surface-to-air missile', 'Russian; Talwar frigates, Delhi destroyers'],
+        ['Barak-1', 'Ship point-defence missile, ~10 km', 'Israeli; VL-SRSAM replaces it'],
       ] },
       { t: 'facts', title: 'Sudarshan Chakra and IADWS', rows: [
         ['Announced', '15 Aug 2025, Independence Day speech'],
@@ -238,7 +281,7 @@ const CHAPTERS = [
   {
     id: 'aircraft', short: 'Aircraft', title: 'Combat aircraft, force multipliers and helicopters',
     blocks: [
-      { t: 'lead', text: 'The IAF has a sanctioned strength of **42 fighter squadrons** and about **29** after the **MiG-21 retired (26 Sep 2025)**. No Indian fighter in service is fifth generation.' },
+      { t: 'lead', text: 'The Air Force counts its strength in **squadrons** of about 16–18 jets. It is allowed **42 fighter squadrons** but has about **29** since the **MiG-21 retired (26 Sep 2025)**. Fighters are grouped by **generation**, meaning the era of their technology (the first table explains each); India has no fifth-generation (stealth) fighter in service yet. Besides fighters, the IAF and Navy fly radar planes, tankers, transports, trainers and helicopters.' },
       { t: 'table', title: 'Fighter generations', head: ['Gen', 'What is new', 'Examples'], wide: true, rows: [
         ['1st–2nd', 'Jet engines, then supersonic speed, radar, early AAMs', 'MiG-15, F-86; MiG-21, F-104'],
         ['3rd', 'Multirole, BVR missiles', 'F-4, MiG-23'],
@@ -266,6 +309,9 @@ const CHAPTERS = [
         ['**P-8I Poseidon**', 'Maritime patrol, ASW', 'Boeing; 12 with the Navy'],
         ['Dornier-228', 'Light transport, maritime patrol', 'HAL Kanpur; Navy, Coast Guard'],
         ['Ka-31', 'Airborne early warning helicopter', 'Navy (Russia)'],
+        ['Il-38SD', 'Maritime patrol, anti-submarine', 'Navy, Goa (Russia); ageing, P-8I takes over'],
+        ['Tu-142M', 'Long-range maritime patrol', 'Navy 1988–**2017**; now a museum at Visakhapatnam'],
+        ['ISTAR (planned)', 'Spy plane: finds and tracks ground targets', 'Planned for the IAF'],
       ] },
       { t: 'table', title: 'Transports and trainers', head: ['Aircraft', 'Role', 'Remember'], rows: [
         ['**C-17 Globemaster III**', 'Strategic heavy lift', 'Boeing; 11'],
@@ -276,6 +322,9 @@ const CHAPTERS = [
         ['Pilatus PC-7 Mk II / **HTT-40**', 'Basic trainer', 'HTT-40: HAL, 70 ordered 2023'],
         ['Kiran / HJT-36', 'Intermediate jet trainer', 'HJT-36 delayed'],
         ['Hawk Mk 132', 'Advanced jet trainer', 'BAE, licence-built by HAL'],
+        ['HS-748 Avro', 'Light transport and trainer', 'British design, built by HAL Kanpur from the 1960s; C-295 replaces it'],
+        ['Air India One (2 Boeing 777s)', 'VVIP transport for the President, Vice-President and PM', 'Flown by IAF pilots since 2020; carries missile-warning and self-protection systems'],
+        ['Embraer Legacy / ECJ-135', 'VIP jets', 'IAF Communication Squadron, Palam'],
       ] },
       { t: 'table', title: 'Helicopters', head: ['Helicopter', 'Role', 'Remember'], wide: true, rows: [
         ['**Prachand (LCH)**', 'Light combat', 'HAL; only attack helicopter able to operate at ~5,000 m with weapons; **156 ordered 28 Mar 2025** (90 Army, 66 IAF)'],
@@ -286,6 +335,11 @@ const CHAPTERS = [
         ['Mi-17V5', 'Medium lift', 'Russia'],
         ['MH-60R Seahawk', 'Naval anti-submarine', 'USA; 24'],
         ['IMRH', 'Medium (13 t) multirole', 'HAL, planned to replace Mi-17'],
+        ['Mi-35', 'Attack gunship', 'Russia; IAF; Apache and Prachand take over its role'],
+        ['Chetak', 'Light utility', 'HAL-built French Alouette III, flying since the 1960s; LUH replaces it'],
+        ['Cheetah / Cheetal', 'Light utility, very high altitude', 'HAL-built French Lama; the Siachen workhorse. Cheetal is a Cheetah with a newer engine'],
+        ['Ka-28', 'Naval anti-submarine', 'Russia; MH-60R takes over'],
+        ['Sea King', 'Naval anti-submarine, commando transport', 'UK; mostly retired'],
       ] },
       { t: 'table', title: 'Engines', head: ['Engine', 'Powers', 'Remember'], rows: [
         ['Kaveri (GTRE)', 'Was meant for Tejas', 'Under-powered; **dry Kaveri** being developed for the Ghatak UCAV'],
@@ -309,7 +363,7 @@ const CHAPTERS = [
   {
     id: 'stealth', short: 'Radar, stealth, EW', title: 'Radar, stealth, sonar and electronic warfare',
     blocks: [
-      { t: 'lead', text: '**RADAR** (RAdio Detection And Ranging) gets **range from echo delay** and **velocity from Doppler shift**. Stealth reduces the echo (radar cross-section, **RCS**); electronic warfare corrupts or exploits it.' },
+      { t: 'lead', text: '**Radar** finds aircraft by sending out radio waves and catching the echo: the delay gives the distance, and a change in the echo\'s pitch (the **Doppler shift**) gives the speed. **Stealth** makes that echo tiny (a small **RCS**); **electronic warfare** jams or fools the radar. Under water radio dies, so navies listen with sound instead: **sonar**.' },
       { t: 'table', title: 'Stealth techniques', head: ['Technique', 'How it works'], rows: [
         ['Shaping', 'Flat facets and aligned edges deflect energy away from the radar; internal weapon bays; S-shaped (serpentine) intakes hide engine fans'],
         ['Radar-absorbing material', 'Ferrite or carbon-loaded coatings convert radar energy to heat'],
@@ -383,7 +437,7 @@ const CHAPTERS = [
   {
     id: 'drones', short: 'Drones', title: 'Drones, loitering munitions and counter-drone systems',
     blocks: [
-      { t: 'lead', text: 'Drones decided Ukraine (**Operation Spiderweb, 1 Jun 2025**) and featured in **Operation Sindoor (May 2025)**, where India used loitering munitions against Pakistani air defences. The Army has since raised drone platoons in every infantry battalion and new drone-centric units.' },
+      { t: 'lead', text: 'A **drone** (UAV) is an aircraft with no pilot on board, flown from the ground or by its own computer. Some only watch, some carry missiles and come back, and some, called **loitering munitions**, circle over an area and then crash into the target. Drones decided battles in Ukraine (**Operation Spiderweb, 1 Jun 2025**) and featured in **Operation Sindoor (May 2025)**, where India used loitering munitions against Pakistani air defences. The Army has since raised drone platoons in every infantry battalion and new drone units.' },
       { t: 'table', title: 'By how they fly', head: ['Type', 'Hover / VTOL?', 'Note'], rows: [
         ['Fixed-wing', '**No**', 'Long endurance; needs runway, catapult or net'],
         ['Multirotor', 'Yes', 'Battery, short endurance'],
@@ -410,6 +464,11 @@ const CHAPTERS = [
         ['Harop / Harpy', 'Israel (IAI)', 'Anti-radar loitering munitions; Op Sindoor'],
         ['Nagastra-1', 'Solar Industries, Nagpur', 'Indian loitering munition'],
         ['SkyStriker', 'Alpha Design–Elbit, Bengaluru', 'Loitering munition'],
+        ['Searcher Mk II', 'Israel (IAI)', 'Older tactical surveillance drone, all three services'],
+        ['Rustom-I', 'DRDO ADE', 'Early Indian tactical drone (first flight 2009)'],
+        ['Nishant', 'DRDO ADE', 'Early Army drone: launched by catapult, lands by parachute'],
+        ['SWITCH', 'ideaForge, Mumbai', 'Takes off like a quadcopter, flies like a plane; Army surveillance'],
+        ['Netra', 'ideaForge with DRDO', 'Small quadcopter for forces and police'],
       ] },
       { t: 'table', title: 'Counter-drone', head: ['Approach', 'Indian systems'], rows: [
         ['Detect', 'RF sensors, radar, electro-optics'],
@@ -433,7 +492,7 @@ const CHAPTERS = [
   {
     id: 'navy', short: 'Navy', title: 'Warships, submarines and shipyards',
     blocks: [
-      { t: 'lead', text: 'Almost every ship now under construction is Indian-built; **INS Tamal (1 Jul 2025)** was the last warship India plans to import. Learn the **project numbers**: UPSC and current affairs both use them.' },
+      { t: 'lead', text: 'Warships come in sizes: **aircraft carrier**, then **destroyer**, **frigate**, **corvette** and patrol vessels (see the size picture in Start here). They are built under numbered **projects** such as P-15B or P-17A, and UPSC and the news both use these numbers. Almost every ship now being built is Indian-built; **INS Tamal (1 Jul 2025)** was the last warship India plans to import.' },
       { t: 'table', title: 'Project numbers', head: ['Project', 'Class / type', 'Ships', 'Builder'], wide: true, rows: [
         ['P-15A', 'Kolkata-class destroyer', 'Kolkata, Kochi, Chennai', 'MDL'],
         ['**P-15B**', 'Visakhapatnam-class destroyer', 'Visakhapatnam, Mormugao, Imphal, **Surat (15 Jan 2025)**', 'MDL'],
@@ -449,6 +508,34 @@ const CHAPTERS = [
         ['P-75 Alpha', 'Nuclear attack submarine (SSN)', '2 cleared by CCS, Oct 2024', 'SBC Visakhapatnam'],
         ['P-17B / P-18', 'Next frigate / destroyer', 'Planned', '—'],
         ['SVL', 'Survey vessel (large)', 'Sandhayak, Nirdeshak, Ikshak, …', 'GRSE'],
+      ] },
+      { t: 'table', title: 'Older and smaller warships still in service', head: ['Class', 'Type', 'Ships', 'Remember'], wide: true, rows: [
+        ['Delhi (P-15)', 'Destroyer', 'Delhi, Mysore, Mumbai (1997–2001)', 'First destroyers built in India (MDL)'],
+        ['Rajput (Kashin)', 'Destroyer', '5 Soviet-built (1980–88); Ranjit (2019) and Rajput (2021) retired', 'INS Rajput was the first ship armed with BrahMos'],
+        ['Brahmaputra (P-16A)', 'Frigate', 'Brahmaputra, Betwa, Beas (GRSE, 2000–05)', '**INS Brahmaputra caught fire and capsized at the Mumbai dockyard, Jul 2024**'],
+        ['Godavari (P-16)', 'Frigate', 'All retired; the last, INS Gomati, in 2022', ''],
+        ['Khukri (P-25)', 'Missile corvette', 'Khukri retired 2021 (now a museum at Diu); **Kirpan gifted to Vietnam (Jul 2023)**', 'First fully working warship India gave to another country'],
+        ['Kora (P-25A)', 'Missile corvette', 'Kora, Kirch, Kulish, Karmuk (GRSE)', 'Kh-35 anti-ship missiles'],
+        ['Veer / Prabal', 'Missile boat', 'Small fast boats with anti-ship missiles (Soviet Tarantul design)', 'Next-generation missile vessels replace them'],
+        ['Saryu', 'Offshore patrol vessel', 'Saryu, Sunayna, Sumedha, Sumitra (GSL)', 'Anti-piracy and EEZ patrol'],
+        ['Sukanya', 'Offshore patrol vessel', 'The oldest patrol ships, from 1989', 'Ageing'],
+        ['Car Nicobar / Bangaram', 'Fast attack craft', 'Many small GRSE boats', 'Coastal and island patrol'],
+      ] },
+      { t: 'table', title: 'Landing ships and supply ships', head: ['Ship', 'What it does', 'Remember'], wide: true, rows: [
+        ['**INS Jalashwa**', 'Landing platform dock: carries troops, tanks and landing boats in a dock that floods', 'Ex-USS Trenton, bought from the US in 2007; India\'s largest amphibious ship'],
+        ['Shardul class (Shardul, Kesari, Airavat)', 'Landing ship tank: runs onto a beach and opens a bow door', 'GRSE; also used for disaster relief'],
+        ['Magar class (Magar, Gharial)', 'Landing ship tank', 'Older'],
+        ['LCU Mk IV (8)', 'Landing craft for short trips to the shore', 'GRSE; based in the Andaman & Nicobar Islands'],
+        ['LPD project', '4 large landing platform docks', 'Planned'],
+        ['INS Deepak, INS Shakti', 'Fleet tankers: refuel warships at sea', 'Built by Fincantieri, Italy (2011)'],
+        ['INS Aditya, INS Jyoti', 'Older fleet tankers', 'Aditya built by GRSE'],
+        ['**Fleet support ships (5)**', 'Large new tankers', 'Hindustan Shipyard, Visakhapatnam; contract Aug 2023'],
+      ] },
+      { t: 'facts', title: 'Gaps and ships on order', rows: [
+        ['No minesweepers', 'Mine countermeasure vessels (**MCMVs**) find and clear sea mines. The last Soviet-built **Pondicherry-class** minesweepers retired by 2019, so the Navy has none of its own. **12 MCMVs** were cleared by the DAC in **Jul 2025**'],
+        ['NGMV', '6 next-generation missile vessels, Cochin Shipyard (ordered 2023)'],
+        ['NGOPV', '11 next-generation offshore patrol vessels: 7 at GSL, 4 at GRSE (ordered 2023)'],
+        ['NGC', 'Next-generation corvettes: planned'],
       ] },
       { t: 'table', title: 'Carriers', head: ['', 'INS Vikramaditya', 'INS Vikrant'], rows: [
         ['Origin', 'Ex-Soviet *Admiral Gorshkov*', '**First Indian-built** (CSL)'],
@@ -483,6 +570,13 @@ const CHAPTERS = [
         ['24 Nov 2025', 'Mahe', 'First Mahe-class ASW-SWC'],
         ['3 Apr 2026', '**Aridhaman**, Taragiri', 'Third SSBN; fourth P-17A'],
         ['2026', 'Dunagiri, Mahendragiri, Anjadip, Agray, Amini, Mangrol, Nipun', 'More P-17A, ASW-SWC, DSV'],
+      ] },
+      { t: 'facts', title: 'Indian Coast Guard', rows: [
+        ['Set up', '1977 (interim); **Coast Guard Act 1978**. An armed force under the **Ministry of Defence**, HQ New Delhi'],
+        ['Job in peace', 'Guards the coast and EEZ: smuggling, poaching, search and rescue, oil-spill clean-up'],
+        ['In war', 'Works under the Navy'],
+        ['Ships', 'Offshore patrol vessels (Samarth class, GSL; Vikram class, L&T), fast patrol vessels, interceptor boats, hovercraft; pollution-control vessels Samudra Prahari and Samudra Paheredar'],
+        ['Aircraft', 'Dornier-228, ALH Dhruv, Chetak'],
       ] },
       { t: 'facts', title: 'Organisation and maritime policy', rows: [
         ['Commands', 'Western (Mumbai), Eastern (Visakhapatnam), Southern (Kochi, training)'],
@@ -595,7 +689,7 @@ const CHAPTERS = [
   {
     id: 'land', short: 'Land systems', title: 'Tanks, artillery and infantry weapons',
     blocks: [
-      { t: 'lead', text: 'Artillery modernisation follows the **Field Artillery Rationalisation Plan (1999)**: standardise on **155 mm / 52-calibre** guns. After 2020, the focus shifted to light tanks, long-range rockets and drones for the mountains.' },
+      { t: 'lead', text: 'The Army fights on land with **tanks** (armoured vehicles with a big gun), **artillery** (big guns and rockets that hit targets far away) and **infantry** (soldiers on foot, carried in armoured vehicles). Its gun plan since 1999 (the **Field Artillery Rationalisation Plan**) is to standardise on **155 mm** guns, 155 mm being the width of the shell. After the 2020 stand-off with China in Ladakh, the focus moved to light tanks, long-range rockets and drones for the mountains.' },
       { t: 'table', title: 'Armour', head: ['Vehicle', 'Type', 'Remember'], wide: true, rows: [
         ['**Arjun Mk-1A**', 'Main battle tank', 'CVRDE design, HVF Avadi; 118 ordered 2021; fires SAMHO'],
         ['T-90S **Bhishma**', 'Main battle tank', 'Russian, licence-built at HVF Avadi; most numerous'],
@@ -603,6 +697,8 @@ const CHAPTERS = [
         ['**Zorawar**', 'Light tank (~25 t)', 'DRDO + L&T for Ladakh; fired **Nag Mk-2** (2025); induction ~2027'],
         ['BMP-2 Sarath', 'Infantry fighting vehicle', 'OFB Medak; FICV planned'],
         ['WhAP', 'Wheeled armoured platform', 'Tata + DRDO'],
+        ['Kalyani M4', 'Mine-protected troop vehicle', 'Bharat Forge; bought quickly after the 2020 Ladakh stand-off'],
+        ['Mahindra ALSV', 'Armoured light specialist vehicle', '1,300 ordered 2021'],
         ['NAMICA', 'Missile carrier', 'Nag tracked launcher'],
       ] },
       { t: 'table', title: 'Artillery and rockets', head: ['System', 'Calibre / range', 'Remember'], wide: true, rows: [
@@ -613,6 +709,11 @@ const CHAPTERS = [
         ['Sharang', '130 mm up-gunned to 155', 'OFB'],
         ['**Pinaka**', '38 km Mk-I; 75–90 km guided; ~120 km LRGR', '12 rockets in ~44 s; LRGR first test 29 Dec 2025; Armenia buys'],
         ['Smerch', '300 mm, ~90 km', 'Russian MBRL'],
+        ['Grad (BM-21)', '122 mm rockets, ~20–40 km', 'Russian MBRL'],
+        ['FH-77B Bofors', '155/39 towed', 'Sweden, 1986; star of **Kargil 1999**; Dhanush is its Indian version'],
+        ['Indian Field Gun / Light Field Gun', '105 mm towed', 'Indian (1970s–80s); light enough for mountains'],
+        ['Mortars', '81 mm and 120 mm', 'Short range, very steep fire, for infantry'],
+        ['Mounted Gun System', '155/52 on a truck', 'Planned: fire, then drive away before the enemy fires back'],
         ['**Pralay**', '150–500 km', 'Conventional ballistic for Army/IAF'],
       ] },
       { t: 'table', title: 'Infantry weapons', head: ['Weapon', 'Remember'], rows: [
@@ -622,6 +723,10 @@ const CHAPTERS = [
         ['Ugram', 'DRDO (ARDE) assault rifle with private industry'],
         ['ASMI', 'DRDO machine pistol'],
         ['Prabal', 'Revolver (AWEIL)'],
+        ['TAR-21 Tavor', 'Israeli rifle; special forces'],
+        ['Dragunov SVD', 'Russian sniper rifle'],
+        ['Carl Gustaf M4', 'Swedish 84 mm shoulder-fired launcher against tanks and bunkers; Saab factory at Jhajjar, Haryana, the first defence plant fully owned by a foreign firm'],
+        ['30 mm AGL', 'Automatic grenade launcher'],
       ] },
       { t: 'pyq', ids: [] },
     ],
@@ -631,6 +736,7 @@ const CHAPTERS = [
   {
     id: 'space', short: 'Space, navigation, cyber', title: 'Military space, satellite navigation and cyber',
     blocks: [
+      { t: 'lead', text: 'Armed forces now depend on satellites to **see** (imaging), to **talk** (communication) and to **know where they are** (navigation, like GPS). **Cyber** is the newest battlefield: attacks on the computer networks that run power grids, banks and the forces themselves.' },
       { t: 'table', title: 'GNSS and regional systems', head: ['System', 'Owner', 'Coverage', 'Remember'], wide: true, rows: [
         ['GPS', 'USA', 'Global', 'First; US Space Force'],
         ['GLONASS', 'Russia', 'Global', ''],
@@ -672,6 +778,7 @@ const CHAPTERS = [
   {
     id: 'emerging', short: 'Emerging tech & explosives', title: 'Emerging technologies, explosives and CBRN',
     blocks: [
+      { t: 'lead', text: 'New kinds of weapons: **lasers and microwaves** that burn or fry targets, **hypersonic** missiles faster than five times the speed of sound, and the chemistry of **explosives**. **CBRN** means chemical, biological, radiological and nuclear weapons.' },
       { t: 'table', title: 'Directed energy and hypersonics', head: ['Programme', 'Remember'], wide: true, rows: [
         ['**30 kW laser Mk-II(A)**', 'DRDO (CHESS); shot down drones 13 Apr 2025, Kurnool; part of IADWS'],
         ['DURGA-II', 'DRDO 100 kW-class laser programme'],
@@ -712,6 +819,7 @@ const CHAPTERS = [
   {
     id: 'nuclear', short: 'Nuclear deterrence', title: "India's nuclear deterrent",
     blocks: [
+      { t: 'lead', text: 'India tested nuclear weapons in **1974** and **1998**. Its rule book (the **doctrine**, 2003) says: keep only as many as needed to make an attack too costly (**credible minimum deterrence**) and never be the first to use them (**no first use**). They can be launched from land, air and sea, the **triad**, so an enemy can never destroy all of them at once.' },
       { t: 'table', title: 'Milestones', head: ['Event', 'Date', 'Remember'], rows: [
         ['Pokhran-I "Smiling Buddha"', '18 May 1974', '"Peaceful nuclear explosion"; led to the **NSG**'],
         ['Pokhran-II "Operation Shakti"', '11 & 13 May 1998', 'Five devices; **11 May = National Technology Day**'],
@@ -745,7 +853,7 @@ const CHAPTERS = [
   {
     id: 'org', short: 'Organisation & ops', title: 'Higher defence organisation, forces and operations',
     blocks: [
-      { t: 'lead', text: 'The **President is Supreme Commander** (Art. 53(2)). The **Ministry of Defence** has five departments: **Defence** (Defence Secretary), **Military Affairs** (headed by the **CDS**), **Defence Production**, **Defence R&D** (DRDO) and **Ex-Servicemen Welfare**.' },
+      { t: 'lead', text: 'The elected government controls the forces (see the first picture in Start here). The **President is Supreme Commander** (Art. 53(2)) on paper; the Cabinet decides; the **Ministry of Defence** runs things through five departments: **Defence** (Defence Secretary), **Military Affairs** (headed by the **CDS**), **Defence Production**, **Defence R&D** (DRDO) and **Ex-Servicemen Welfare**. Start here also explains commands, corps and theatre commands with diagrams.' },
       { t: 'facts', title: 'Chief of Defence Staff', rows: [
         ['Roles', '**Permanent Chairman, Chiefs of Staff Committee**; **Principal Military Adviser to the Raksha Mantri on tri-service matters**; Secretary, DMA; adviser to the Nuclear Command Authority; DAC member'],
         ['Not', 'Does **not command** the Service Chiefs or forces'],
@@ -759,7 +867,7 @@ const CHAPTERS = [
         ['Air Force (7)', 'Western New Delhi, South Western Gandhinagar, Central Prayagraj, Eastern Shillong, Southern Thiruvananthapuram, Training Bengaluru, Maintenance Nagpur'],
         ['Navy (3)', 'Western Mumbai, Eastern Visakhapatnam, Southern Kochi'],
         ['Tri-service', '**Andaman & Nicobar Command** (Port Blair, 2001, only theatre command), **Strategic Forces Command** (2003)'],
-      ] },
+      ], note: 'A **command** is a service\'s top regional headquarters, led by a three-star officer (Lieutenant General, Vice Admiral or Air Marshal). Army 7 + Air Force 7 + Navy 3 = **17 single-service commands**, plus 2 tri-service ones.' },
       { t: 'table', title: 'Corps to know', head: ['Corps', 'Name', 'HQ', 'Faces'], rows: [
         ['3', 'Spear', '**Dimapur**', 'Nagaland, Manipur'],
         ['4', 'Gajraj', '**Tezpur**', 'Arunachal (west), Assam'],
@@ -768,7 +876,7 @@ const CHAPTERS = [
         ['16', 'White Knight', 'Nagrota', 'Jammu'],
         ['**33**', 'Trishakti', '**Sukna**', 'Sikkim, Siliguri corridor'],
         ['17', 'Brahmastra', 'Panagarh', 'Mountain strike'],
-      ] },
+      ], note: 'Here **corps** means a fighting formation of 2–3 divisions under a Lieutenant General. It is different from the Armoured Corps or Corps of Signals, which are branches of the Army.' },
       { t: 'table', title: 'Tri-service and joint bodies', head: ['Body', 'Year', 'Role'], rows: [
         ['HQ Integrated Defence Staff', '2001', 'Joint planning; under CDS'],
         ['Defence Intelligence Agency', '2002', 'Military intelligence'],
@@ -789,7 +897,7 @@ const CHAPTERS = [
         ['Territorial Army, NCC, BRO', '**MoD**', 'Reserve force / cadets / border roads'],
       ] },
       { t: 'facts', title: 'Reforms', rows: [
-        ['Theatre commands', 'Reported plan: Northern (Lucknow, China), Western (Jaipur, Pakistan), Maritime (Thiruvananthapuram); still awaiting approval, Dec 2026'],
+        ['Theatre commands', 'One commander per front with Army, Navy and Air Force units under them (see the picture in Start here). Reported plan: Northern (Lucknow, China), Western (Jaipur, Pakistan), Maritime (Thiruvananthapuram); still awaiting approval, Dec 2026'],
         ['ISO Act 2023', 'Inter-Services Organisations (Command, Control and Discipline) Act: joint commanders can discipline personnel of all services (rules 2025)'],
         ['**Agnipath** (14 Jun 2022)', '4-year tenure; up to **25%** retained; **Seva Nidhi** ~₹11.7 lakh; no pension; CAPF reservations'],
         ['2025', 'Declared the MoD\'s **"Year of Reforms"**'],
@@ -816,6 +924,7 @@ const CHAPTERS = [
   {
     id: 'exercises', short: 'Exercises', title: 'Military exercises',
     blocks: [
+      { t: 'lead', text: 'Forces of two or more countries train together to learn each other\'s methods and build trust. UPSC asks **which country** and **which service** each exercise is with: use the search box and the memory trick below.' },
       { t: 'widget', name: 'exercises', wide: true },
       { t: 'mnemonic', text: '**Mitra** (friend) Shakti → Sri Lanka · **Sampriti** (affection) → Bangladesh · **Surya** Kiran → Nepal (Surya = sun, and Nepal\'s flag carries a sun) · **Yudh** Abhyas → USA · **Shakti** → France · **Dharma** Guardian → Japan · **Ajeya** Warrior → UK.' },
       { t: 'pyq', ids: ['2024-A-082'] },
@@ -826,6 +935,7 @@ const CHAPTERS = [
   {
     id: 'indigenisation', short: 'Make in India', title: 'Atmanirbharta: money, policy, DRDO and industry',
     blocks: [
+      { t: 'lead', text: '**Atmanirbharta** means self-reliance: designing and making weapons in India instead of buying them abroad. This chapter covers how the forces buy equipment, the schemes that help Indian firms, DRDO\'s labs and the companies that build.' },
       { t: 'widget', name: 'numbers', wide: true },
       { t: 'table', title: 'Acquisition', head: ['Instrument', 'What to know'], wide: true, rows: [
         ['**DAP 2020**', 'Preference order: **Buy (Indian-IDDM)** (≥50% indigenous content) → Buy (Indian) → Buy & Make (Indian) → Buy & Make → Buy (Global–Manufacture in India) → Buy (Global). Leasing allowed. **Make-I** (govt funds 70%), **Make-II** (industry funded), Make-III'],
@@ -882,6 +992,7 @@ const CHAPTERS = [
   {
     id: 'partners', short: 'Partnerships', title: 'Defence partnerships and agreements',
     blocks: [
+      { t: 'lead', text: 'Which countries India buys weapons from, the agreements that let forces share information, fuel and repair facilities, and what India now sells abroad.' },
       { t: 'table', title: 'India–US foundational agreements', head: ['Agreement', 'Year', 'What'], rows: [
         ['**GSOMIA**', '2002', 'Protecting shared military information'],
         ['**LEMOA**', '2016', 'Logistics: fuel, repair, supplies at each other\'s bases'],
@@ -923,6 +1034,7 @@ const CHAPTERS = [
   {
     id: 'arms', short: 'Arms control', title: 'Arms control and export-control regimes',
     blocks: [
+      { t: 'lead', text: '**Arms control** means agreements that limit weapons; **export controls** stop dangerous goods and know-how from spreading. Some are binding **treaties** (NPT, CWC); others are informal clubs of supplier countries, called **regimes** (MTCR, NSG). UPSC asks which ones India has joined.' },
       { t: 'widget', name: 'regimes', wide: true },
       { t: 'facts', title: '2025–26: arms control unravels', rows: [
         ['New START', '**Expired 5 Feb 2026**: first time since 1972 with no US–Russia limit (had capped 1,550 deployed warheads, 700 launchers)'],
@@ -939,6 +1051,7 @@ const CHAPTERS = [
   {
     id: 'current', short: 'Current affairs', title: 'Current affairs, 2024 to December 2026',
     blocks: [
+      { t: 'lead', text: 'The defence news of the last two years that is most likely to be asked, in date order.' },
       { t: 'widget', name: 'timeline', wide: true },
       { t: 'facts', title: 'Around the world', wide: true, rows: [
         ['Israel–Iran (Jun 2025)', '"12-day war"; US B-2s dropped GBU-57 bunker-busters on Fordow (Operation Midnight Hammer)'],

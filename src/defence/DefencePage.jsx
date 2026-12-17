@@ -3,7 +3,8 @@ import { Link } from 'react-router-dom'
 import { UPDATED, SOURCES } from './content.js'
 import { SECTIONS } from './chapters.js'
 import { Widget } from './widgets.jsx'
-import { PyqContext, PyqCard, Rich, usePyqs } from './shared.jsx'
+import { PyqContext, PyqCard, Rich, TermSeen, usePyqs } from './shared.jsx'
+import { lookup } from './glossary.js'
 import './defence.css'
 
 // Defence technology for UPSC Prelims: a dense reference handbook. Each chapter is a two-column grid of
@@ -55,7 +56,7 @@ export default function DefencePage() {
           <div>
             <p className="eyebrow">Essentials · Science &amp; Technology · Security</p>
             <h1 className="dfn-head__title">Defence Technology</h1>
-            <p className="dfn-head__lede">A Prelims reference handbook: each chapter starts with the basics, then goes deep: missile classes and India's full inventory, air defence and BMD, aircraft, radar and EW, drones, warships, submarines, land systems, space and cyber, nuclear doctrine, the military's structure, DRDO labs, partnerships and arms control. Current to {UPDATED}.</p>
+            <p className="dfn-head__lede">Defence for Prelims, explained from zero. New to it? Start with chapter 1: pictures of how the forces are organised and how missiles, radar and submarines work. Then go chapter by chapter. Any word with a <span className="dfn-term is-demo">dotted underline</span> can be tapped for a plain meaning. Current to {UPDATED}.</p>
           </div>
           <dl className="dfn-head__stats">
             <div><dt>Chapters</dt><dd>{SECTIONS.length}</dd></div>
@@ -98,6 +99,7 @@ export default function DefencePage() {
           </section>
         </main>
         {openId && <PyqModal id={openId} onClose={() => setOpenId(null)} />}
+        <TermTip />
       </div>
     </PyqContext.Provider>
   )
@@ -105,18 +107,81 @@ export default function DefencePage() {
 
 /* ---------------------------------------------------------------- blocks */
 
+// each card underlines a hard word only the first time it appears in that card
 function Card({ title, wide, className = '', children }) {
   return (
-    <article className={`dfn-card${wide ? ' is-wide' : ''} ${className}`}>
-      {title && <h3 className="dfn-card__title">{title}</h3>}
-      {children}
-    </article>
+    <TermSeen.Provider value={new Map()}>
+      <article className={`dfn-card${wide ? ' is-wide' : ''} ${className}`}>
+        {title && <h3 className="dfn-card__title">{title}</h3>}
+        {children}
+      </article>
+    </TermSeen.Provider>
+  )
+}
+
+/* ---------------------------------------------------------------- word meanings */
+
+// One pop-up for every dotted word on the page: hover on a mouse, tap on a phone, focus on a keyboard.
+function TermTip() {
+  const [tip, setTip] = useState(null)
+  const pinned = useRef(false)
+  const shownEl = useRef(null)
+  useEffect(() => {
+    const show = (el, pin) => {
+      const t = lookup(el.dataset.term)
+      if (!t) return
+      const r = el.getBoundingClientRect()
+      const w = Math.min(320, window.innerWidth - 24)
+      const left = Math.max(12, Math.min(r.left + r.width / 2 - w / 2, window.innerWidth - w - 12))
+      const below = r.bottom + 160 < window.innerHeight
+      pinned.current = pin
+      shownEl.current = el
+      setTip({ t, left, w, top: below ? r.bottom + 8 : undefined, bottom: below ? undefined : window.innerHeight - r.top + 8 })
+    }
+    const over = (e) => { const el = e.target.closest?.('.dfn-term[data-term]'); if (el && e.pointerType !== 'touch' && !pinned.current) show(el, false) }
+    const out = (e) => { if (e.target.closest?.('.dfn-term[data-term]') && !pinned.current) setTip(null) }
+    const click = (e) => {
+      const el = e.target.closest?.('.dfn-term[data-term]')
+      if (el) {
+        e.preventDefault()
+        if (pinned.current && shownEl.current === el) close()
+        else show(el, true)
+        return
+      }
+      if (!e.target.closest?.('.dfn-tip')) close()
+    }
+    const focus = (e) => { const el = e.target.closest?.('.dfn-term[data-term]'); if (el && el.matches(':focus-visible')) show(el, false) }
+    function close() { pinned.current = false; shownEl.current = null; setTip(null) }
+    const key = (e) => { if (e.key === 'Escape') close() }
+    document.addEventListener('pointerover', over)
+    document.addEventListener('pointerout', out)
+    document.addEventListener('click', click)
+    document.addEventListener('focusin', focus)
+    document.addEventListener('focusout', close)
+    document.addEventListener('keydown', key)
+    window.addEventListener('scroll', close, { passive: true })
+    return () => {
+      document.removeEventListener('pointerover', over)
+      document.removeEventListener('pointerout', out)
+      document.removeEventListener('click', click)
+      document.removeEventListener('focusin', focus)
+      document.removeEventListener('focusout', close)
+      document.removeEventListener('keydown', key)
+      window.removeEventListener('scroll', close)
+    }
+  }, [])
+  if (!tip) return null
+  return (
+    <div className="dfn-tip" role="tooltip" style={{ left: tip.left, width: tip.w, top: tip.top, bottom: tip.bottom }}>
+      <b>{tip.t.w}</b>
+      <p>{tip.t.d}</p>
+    </div>
   )
 }
 
 function Block({ b }) {
   switch (b.t) {
-    case 'lead': return <p className="dfn-lead is-wide"><Rich text={b.text} /></p>
+    case 'lead': return <TermSeen.Provider value={new Map()}><p className="dfn-lead is-wide"><Rich text={b.text} /></p></TermSeen.Provider>
     case 'table': {
       const wide = b.wide ?? b.head.length >= 4
       return (
@@ -132,7 +197,7 @@ function Block({ b }) {
       )
     }
     case 'basics': return (
-      <Card title="Basics first" wide className="dfn-card--basics">
+      <Card title="First, the basics in plain words" wide className="dfn-card--basics">
         <div className="dfn-basics">
           {b.items.map(([k, v]) => <div key={k}><h4>{k}</h4><p><Rich text={v} /></p></div>)}
         </div>

@@ -10,9 +10,9 @@
   --text-3: #6b7584;
   --accent: #10b981;
   --accent-2: #34d399;
-  --accent-solid: #10b981; /* filled buttons and chips */
-  --accent-solid-2: #34d399;
-  --on-accent: #03140d; /* text on a filled accent */
+  --accent-solid: #047857; /* filled buttons and chips: deep emerald with white text (5.5:1) */
+  --accent-solid-2: #065f46;
+  --on-accent: #ffffff; /* text on a filled accent */
   --warn: #f59e0b;
   --radius: 14px;
   --sans: 'Inter', system-ui, -apple-system, Segoe UI, sans-serif;
@@ -4433,3 +4433,15 @@ html.pl-locked { overflow: hidden; } /* on html: body is height 100%, so locking
 .mh-tx.is-tall { overflow-y: auto; overscroll-behavior-y: contain; }
 .mh-tx.is-tall > .mh-tx__lanes, .mh-tx.is-tall > .mh-tx__scroll { height: var(--content-h); }
 .mh-tx.is-tall > .mh-tx__scroll { touch-action: pan-x pan-y; }
+
+/* the error page (ErrorPage.jsx): shown when a page fails to load, usually right after a new deploy */
+.errpg { min-height: 100vh; display: grid; place-items: center; padding: 24px; box-sizing: border-box; background: radial-gradient(ellipse at top, color-mix(in srgb, var(--accent, #10b981) 12%, transparent), transparent 60%), var(--bg, #07090d); color: var(--text, #e6edf3); font-family: var(--sans, system-ui, sans-serif); }
+.errpg__card { width: min(460px, 100%); padding: 30px 28px 24px; border-radius: 18px; background: var(--surface, #0f141b); border: 1px solid var(--line-2, #243040); box-shadow: 0 24px 60px -30px rgba(0, 0, 0, 0.6); text-align: center; }
+.errpg__logo svg { width: 52px; height: 52px; display: block; margin: 0 auto 16px; }
+.errpg h1 { margin: 0 0 8px; font: 700 22px/1.25 var(--display, inherit); }
+.errpg p { margin: 0 auto 20px; max-width: 36ch; font-size: 14.5px; line-height: 1.55; color: var(--text-2, #a9b4c0); }
+.errpg__actions { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+.errpg__actions .btn { text-decoration: none; }
+.errpg__details { margin-top: 18px; text-align: left; font-size: 12.5px; color: var(--text-3, #7d8894); }
+.errpg__details summary { cursor: pointer; }
+.errpg__details code { display: block; margin-top: 6px; padding: 8px 10px; border-radius: 8px; background: var(--bg, #07090d); white-space: pre-wrap; word-break: break-word; }
