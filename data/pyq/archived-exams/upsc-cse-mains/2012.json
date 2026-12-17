@@ -18,12 +18,11 @@
           "section": "GS1",
           "gsTag": "GS1",
           "subject": "History & Culture",
-          "topic": "Modern India",
-          "subtopic": "Gandhian Phase (1917-1934)",
           "marks": 2,
           "originalText": "Significance of Patharughat in freedom struggle. _"
         }
-      ]
+      ],
+      "themeId": "mains-nationalism-resistance-and-freedom-movements"
     },
     {
       "id": "cse-mains-2012-q22312",
@@ -37,11 +36,10 @@
           "section": "GS1",
           "gsTag": "GS1",
           "subject": "History & Culture",
-          "topic": "Art & Culture",
-          "subtopic": "Architecture",
           "marks": 5
         }
-      ]
+      ],
+      "themeId": "mains-architecture-performing-arts-and-material-heritage"
     },
     {
       "id": "cse-mains-2012-q22310",
@@ -55,11 +53,10 @@
           "section": "GS1",
           "gsTag": "GS1",
           "subject": "History & Culture",
-          "topic": "Art & Culture",
-          "subtopic": "Sculpture & Painting",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-architecture-performing-arts-and-material-heritage"
     },
     {
       "id": "cse-mains-2012-q22306",
@@ -73,11 +70,10 @@
           "section": "GS1",
           "gsTag": "GS1",
           "subject": "History & Culture",
-          "topic": "Art & Culture",
-          "subtopic": "Music, Dance & Theatre",
           "marks": 2
         }
-      ]
+      ],
+      "themeId": "mains-architecture-performing-arts-and-material-heritage"
     },
     {
       "id": "cse-mains-2012-q22311",
@@ -91,11 +87,10 @@
           "section": "GS1",
           "gsTag": "GS1",
           "subject": "History & Culture",
-          "topic": "Art & Culture",
-          "subtopic": "Music, Dance & Theatre",
           "marks": 5
         }
-      ]
+      ],
+      "themeId": "mains-architecture-performing-arts-and-material-heritage"
     },
     {
       "id": "cse-mains-2012-q22307",
@@ -109,11 +104,10 @@
           "section": "GS1",
           "gsTag": "GS1",
           "subject": "History & Culture",
-          "topic": "Art & Culture",
-          "subtopic": "Religion & Philosophy",
           "marks": 5
         }
-      ]
+      ],
+      "themeId": "mains-religion-literature-and-cultural-exchange"
     },
     {
       "id": "cse-mains-2012-q22313",
@@ -127,12 +121,11 @@
           "section": "GS1",
           "gsTag": "GS1&2",
           "subject": "History & Culture",
-          "topic": "Art & Culture",
-          "subtopic": "Festivals, Crafts & Heritage",
           "marks": 5,
           "originalText": "Comment on the recent launching of the National Mission on Libraries (NML)._"
         }
-      ]
+      ],
+      "themeId": "mains-nationalism-resistance-and-freedom-movements"
     },
     {
       "id": "cse-mains-2012-q22308",
@@ -146,11 +139,10 @@
           "section": "GS1",
           "gsTag": "GS1",
           "subject": "Environment & Ecology",
-          "topic": "Environmental Governance & Sustainability",
-          "subtopic": "Sustainable Development & Green Economy",
           "marks": 5
         }
-      ]
+      ],
+      "themeId": "mains-landforms-biomes-and-changing-landscapes"
     },
     {
       "id": "cse-mains-2012-q22314",
@@ -164,11 +156,10 @@
           "section": "GS1",
           "gsTag": "GS1&2",
           "subject": "Society & Social Justice",
-          "topic": "Social Justice",
-          "subtopic": "Vulnerable Sections: SC, ST, Children, Elderly, Disabled",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-rights-and-inclusion-of-vulnerable-groups"
     },
     {
       "id": "cse-mains-2012-q22337",
@@ -182,11 +173,10 @@
           "section": "GS1",
           "gsTag": "GS2/3",
           "subject": "Society & Social Justice",
-          "topic": "Social Justice",
-          "subtopic": "Education & Health (Social Sector)",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-health-systems-and-nutrition"
     },
     {
       "id": "cse-mains-2012-q22328",
@@ -200,11 +190,10 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "Polity & Governance",
-          "topic": "Constitutional Framework",
-          "subtopic": "Fundamental Rights",
           "marks": 5
         }
-      ]
+      ],
+      "themeId": "mains-openness-digital-governance-and-accountability"
     },
     {
       "id": "cse-mains-2012-q22319",
@@ -218,11 +207,10 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "Polity & Governance",
-          "topic": "Union Government",
-          "subtopic": "President & Vice-President",
           "marks": 2
         }
-      ]
+      ],
+      "themeId": "mains-electoral-processes-and-political-representation"
     },
     {
       "id": "cse-mains-2012-q22331",
@@ -236,11 +224,10 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "Polity & Governance",
-          "topic": "Judiciary",
-          "subtopic": "Tribunals, Lok Adalats & Legal Aid",
           "marks": 5
         }
-      ]
+      ],
+      "themeId": "mains-judicial-independence-and-access-to-justice"
     },
     {
       "id": "cse-mains-2012-q22329",
@@ -254,11 +241,10 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "Polity & Governance",
-          "topic": "Governance",
-          "subtopic": "Important Laws & Legal Concepts",
           "marks": 45
         }
-      ]
+      ],
+      "themeId": "mains-policy-implementation-and-welfare-outcomes"
     },
     {
       "id": "cse-mains-2012-q22334",
@@ -272,11 +258,10 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "Economy",
-          "topic": "External Sector",
-          "subtopic": "Foreign Trade, FDI & Trade Policy",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-liberalisation-trade-and-industrial-policy"
     },
     {
       "id": "cse-mains-2012-q22321",
@@ -290,11 +275,10 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "Economy",
-          "topic": "Sectors of the Economy",
-          "subtopic": "Services & Digital Economy",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-liberalisation-trade-and-industrial-policy"
     },
     {
       "id": "cse-mains-2012-q22318",
@@ -308,11 +292,10 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "Environment & Ecology",
-          "topic": "Environmental Governance & Sustainability",
-          "subtopic": "Sustainable Development & Green Economy",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-multilateral-institutions-and-global-governance"
     },
     {
       "id": "cse-mains-2012-q22325",
@@ -326,11 +309,10 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "Science & Technology",
-          "topic": "Technology & Applied Science",
-          "subtopic": "Health Technology, Drugs & Public Health",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-biotechnology-health-and-life-sciences"
     },
     {
       "id": "cse-mains-2012-q22316",
@@ -344,11 +326,10 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "International Relations & Global Affairs",
-          "topic": "India and Its Neighbourhood",
-          "subtopic": "Pakistan & Afghanistan",
           "marks": 25
         }
-      ]
+      ],
+      "themeId": "mains-foreign-policy-and-changing-world-order"
     },
     {
       "id": "cse-mains-2012-q22322",
@@ -362,11 +343,10 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "International Relations & Global Affairs",
-          "topic": "India and Its Neighbourhood",
-          "subtopic": "China",
           "marks": 25
         }
-      ]
+      ],
+      "themeId": "mains-neighbourhood-and-cross-border-relations"
     },
     {
       "id": "cse-mains-2012-q22320",
@@ -380,11 +360,10 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "International Relations & Global Affairs",
-          "topic": "India and Its Neighbourhood",
-          "subtopic": "Nepal, Bhutan, Bangladesh, Sri Lanka, Maldives & Myanmar",
           "marks": 5
         }
-      ]
+      ],
+      "themeId": "mains-neighbourhood-and-cross-border-relations"
     },
     {
       "id": "cse-mains-2012-q22323",
@@ -398,11 +377,10 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "International Relations & Global Affairs",
-          "topic": "India and the World",
-          "subtopic": "Russia & Central Asia",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-foreign-policy-and-changing-world-order"
     },
     {
       "id": "cse-mains-2012-q22324",
@@ -416,11 +394,10 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "International Relations & Global Affairs",
-          "topic": "India and the World",
-          "subtopic": "West Asia & Gulf",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-foreign-policy-and-changing-world-order"
     },
     {
       "id": "cse-mains-2012-q22332",
@@ -434,8 +411,6 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "International Relations & Global Affairs",
-          "topic": "India and the World",
-          "subtopic": "Africa & Latin America",
           "marks": 15
         },
         {
@@ -445,11 +420,10 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "International Relations & Global Affairs",
-          "topic": "India and the World",
-          "subtopic": "Africa & Latin America",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-foreign-policy-and-changing-world-order"
     },
     {
       "id": "cse-mains-2012-q22335",
@@ -463,12 +437,11 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "International Relations & Global Affairs",
-          "topic": "Indian Foreign Policy",
-          "subtopic": "Foreign Policy Principles, Diaspora & Soft Power",
           "marks": 15,
           "originalText": "Write a short analytical note on Indian Diaspora. How is the “New Diaspora” different from the “Old Diaspora”? _"
         }
-      ]
+      ],
+      "themeId": "mains-indian-diaspora-and-overseas-interests"
     },
     {
       "id": "cse-mains-2012-q22317",
@@ -482,11 +455,10 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "International Relations & Global Affairs",
-          "topic": "International Organisations & Groupings",
-          "subtopic": "Global Groupings & Summits",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-regional-blocs-and-strategic-partnerships"
     },
     {
       "id": "cse-mains-2012-q22330",
@@ -500,11 +472,10 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "International Relations & Global Affairs",
-          "topic": "International Organisations & Groupings",
-          "subtopic": "Global Groupings & Summits",
           "marks": 5
         }
-      ]
+      ],
+      "themeId": "mains-regional-blocs-and-strategic-partnerships"
     },
     {
       "id": "cse-mains-2012-q22327",
@@ -518,11 +489,10 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "International Relations & Global Affairs",
-          "topic": "Global Issues",
-          "subtopic": "World Events, Conflicts & Geopolitics",
           "marks": 5
         }
-      ]
+      ],
+      "themeId": "mains-neighbourhood-and-cross-border-relations"
     },
     {
       "id": "cse-mains-2012-q22326",
@@ -536,11 +506,10 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "Society & Social Justice",
-          "topic": "Social Justice",
-          "subtopic": "Women & Gender",
           "marks": 5
         }
-      ]
+      ],
+      "themeId": "mains-rights-and-inclusion-of-vulnerable-groups"
     },
     {
       "id": "cse-mains-2012-q22342",
@@ -554,11 +523,10 @@
           "section": "GS3",
           "gsTag": "GS3",
           "subject": "History & Culture",
-          "topic": "Ancient India",
-          "subtopic": "Ancient Society, Economy, Science & Literature",
           "marks": 5
         }
-      ]
+      ],
+      "themeId": "mains-early-indian-societies-and-historical-sources"
     },
     {
       "id": "cse-mains-2012-q22336",
@@ -572,11 +540,10 @@
           "section": "GS3",
           "gsTag": "GS2/3",
           "subject": "Economy",
-          "topic": "Basics, Growth & Development",
-          "subtopic": "National Income & Economic Growth",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-growth-planning-and-structural-change"
     },
     {
       "id": "cse-mains-2012-q22315",
@@ -590,11 +557,10 @@
           "section": "GS3",
           "gsTag": "GS1&3",
           "subject": "Economy",
-          "topic": "Sectors of the Economy",
-          "subtopic": "Agriculture: Production, Inputs & Revolutions",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-cropping-systems-farm-productivity-and-irrigation"
     },
     {
       "id": "cse-mains-2012-q22339",
@@ -608,11 +574,10 @@
           "section": "GS3",
           "gsTag": "GS2/3",
           "subject": "Economy",
-          "topic": "Sectors of the Economy",
-          "subtopic": "Industry & Industrial Policy",
           "marks": 5
         }
-      ]
+      ],
+      "themeId": "mains-liberalisation-trade-and-industrial-policy"
     },
     {
       "id": "cse-mains-2012-q22338",
@@ -626,11 +591,10 @@
           "section": "GS3",
           "gsTag": "GS2/3",
           "subject": "Economy",
-          "topic": "Inclusive Growth",
-          "subtopic": "Poverty, Inequality & Unemployment",
           "marks": 25
         }
-      ]
+      ],
+      "themeId": "mains-employment-and-inclusive-growth"
     },
     {
       "id": "cse-mains-2012-q22353",
@@ -644,11 +608,10 @@
           "section": "GS3",
           "gsTag": "GS3",
           "subject": "Environment & Ecology",
-          "topic": "Biodiversity & Conservation",
-          "subtopic": "Conservation Efforts & Projects",
           "marks": 25
         }
-      ]
+      ],
+      "themeId": "mains-biodiversity-habitats-and-conservation"
     },
     {
       "id": "cse-mains-2012-q22347",
@@ -662,11 +625,10 @@
           "section": "GS3",
           "gsTag": "GS3",
           "subject": "Environment & Ecology",
-          "topic": "Pollution",
-          "subtopic": "Water, Soil & Noise Pollution",
           "marks": 25
         }
-      ]
+      ],
+      "themeId": "mains-pollution-waste-and-environmental-health"
     },
     {
       "id": "cse-mains-2012-q22344",
@@ -680,11 +642,10 @@
           "section": "GS3",
           "gsTag": "GS3",
           "subject": "Environment & Ecology",
-          "topic": "Climate Change",
-          "subtopic": "Climate Negotiations, Carbon Markets & Mitigation",
           "marks": 5
         }
-      ]
+      ],
+      "themeId": "mains-pollution-waste-and-environmental-health"
     },
     {
       "id": "cse-mains-2012-q22340",
@@ -698,8 +659,6 @@
           "section": "GS3",
           "gsTag": "GS3",
           "subject": "Environment & Ecology",
-          "topic": "Environmental Governance & Sustainability",
-          "subtopic": "International Environmental Conventions",
           "marks": 15
         },
         {
@@ -709,11 +668,10 @@
           "section": "GS3",
           "gsTag": "GS3",
           "subject": "Environment & Ecology",
-          "topic": "Environmental Governance & Sustainability",
-          "subtopic": "International Environmental Conventions",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-environmental-governance-and-sustainability"
     },
     {
       "id": "cse-mains-2012-q22345",
@@ -727,11 +685,10 @@
           "section": "GS3",
           "gsTag": "GS3",
           "subject": "Environment & Ecology",
-          "topic": "Environmental Governance & Sustainability",
-          "subtopic": "Sustainable Development & Green Economy",
           "marks": 5
         }
-      ]
+      ],
+      "themeId": "mains-environmental-governance-and-sustainability"
     },
     {
       "id": "cse-mains-2012-q22349",
@@ -745,11 +702,10 @@
           "section": "GS3",
           "gsTag": "GS3",
           "subject": "Science & Technology",
-          "topic": "Biology",
-          "subtopic": "Nutrition, Vitamins & Deficiency Diseases",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-biotechnology-health-and-life-sciences"
     },
     {
       "id": "cse-mains-2012-q22355",
@@ -763,11 +719,10 @@
           "section": "GS3",
           "gsTag": "GS3",
           "subject": "Science & Technology",
-          "topic": "Technology & Applied Science",
-          "subtopic": "Computers & IT Basics",
           "marks": 5
         }
-      ]
+      ],
+      "themeId": "mains-digital-technology-ai-and-computing"
     },
     {
       "id": "cse-mains-2012-q22350",
@@ -781,11 +736,10 @@
           "section": "GS3",
           "gsTag": "GS3",
           "subject": "Science & Technology",
-          "topic": "Technology & Applied Science",
-          "subtopic": "Indian Space Programme",
           "marks": 2
         }
-      ]
+      ],
+      "themeId": "mains-space-exploration-and-satellite-applications"
     },
     {
       "id": "cse-mains-2012-q22354",
@@ -799,11 +753,10 @@
           "section": "GS3",
           "gsTag": "GS3",
           "subject": "Science & Technology",
-          "topic": "Technology & Applied Science",
-          "subtopic": "Satellites, Orbits & World Space Missions",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-space-exploration-and-satellite-applications"
     },
     {
       "id": "cse-mains-2012-q22352",
@@ -817,11 +770,10 @@
           "section": "GS3",
           "gsTag": "GS3",
           "subject": "Science & Technology",
-          "topic": "Technology & Applied Science",
-          "subtopic": "Biotechnology & Genetic Engineering",
           "marks": 25
         }
-      ]
+      ],
+      "themeId": "mains-migration-urbanisation-and-demographic-change"
     },
     {
       "id": "cse-mains-2012-q22346",
@@ -835,11 +787,10 @@
           "section": "GS3",
           "gsTag": "GS3",
           "subject": "Science & Technology",
-          "topic": "Technology & Applied Science",
-          "subtopic": "Health Technology, Drugs & Public Health",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-biotechnology-health-and-life-sciences"
     },
     {
       "id": "cse-mains-2012-q22351",
@@ -853,11 +804,10 @@
           "section": "GS3",
           "gsTag": "GS3",
           "subject": "Science & Technology",
-          "topic": "Technology & Applied Science",
-          "subtopic": "Health Technology, Drugs & Public Health",
           "marks": 5
         }
-      ]
+      ],
+      "themeId": "mains-biotechnology-health-and-life-sciences"
     },
     {
       "id": "cse-mains-2012-q22357",
@@ -871,12 +821,11 @@
           "section": "GS3",
           "gsTag": "GS3",
           "subject": "Science & Technology",
-          "topic": "Technology & Applied Science",
-          "subtopic": "Health Technology, Drugs & Public Health",
           "marks": 15,
           "originalText": "What do you understand by the term “Multi-Drug Resistant 'Tuberculosis” (MDR- TB)? What measures would you advocate for its containment and what are the implications of its spread in the community? _"
         }
-      ]
+      ],
+      "themeId": "mains-health-systems-and-nutrition"
     },
     {
       "id": "cse-mains-2012-q22343",
@@ -890,11 +839,10 @@
           "section": "GS3",
           "gsTag": "GS3",
           "subject": "Science & Technology",
-          "topic": "Technology & Applied Science",
-          "subtopic": "S&T Policy, Institutions & IPR",
           "marks": 25
         }
-      ]
+      ],
+      "themeId": "mains-biotechnology-health-and-life-sciences"
     },
     {
       "id": "cse-mains-2012-q22356",
@@ -908,11 +856,10 @@
           "section": "GS3",
           "gsTag": "GS3",
           "subject": "Science & Technology",
-          "topic": "Technology & Applied Science",
-          "subtopic": "S&T Policy, Institutions & IPR",
           "marks": 25
         }
-      ]
+      ],
+      "themeId": "mains-innovation-indigenous-technology-and-applications"
     },
     {
       "id": "cse-mains-2012-q22348",
@@ -926,11 +873,10 @@
           "section": "GS3",
           "gsTag": "GS3",
           "subject": "Society & Social Justice",
-          "topic": "Social Justice",
-          "subtopic": "Poverty, Hunger & Development Issues",
           "marks": 2
         }
-      ]
+      ],
+      "themeId": "mains-poverty-hunger-and-social-protection"
     },
     {
       "id": "cse-mains-2012-q22358",
@@ -944,11 +890,10 @@
           "section": "GS3",
           "gsTag": "GS3",
           "subject": "Internal Security & Disaster Management",
-          "topic": "Disaster Management",
-          "subtopic": "Specific Disasters & Hazards",
           "marks": 5
         }
-      ]
+      ],
+      "themeId": "mains-hazard-vulnerability-and-risk-reduction"
     },
     {
       "id": "cse-mains-2012-q22359",
@@ -962,11 +907,10 @@
           "section": "GS4",
           "gsTag": "GS4",
           "subject": "Polity & Governance",
-          "topic": "Governance",
-          "subtopic": "Transparency, Accountability & e-Governance",
           "marks": 5
         }
-      ]
+      ],
+      "themeId": "mains-constitutional-design-rights-and-safeguards"
     }
   ]
 }

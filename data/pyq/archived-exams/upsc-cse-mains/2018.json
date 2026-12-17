@@ -18,11 +18,10 @@
           "section": "GS1",
           "gsTag": "GS1",
           "subject": "History & Culture",
-          "topic": "Ancient India",
-          "subtopic": "Ancient Society, Economy, Science & Literature",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-early-indian-societies-and-historical-sources"
     },
     {
       "id": "cse-mains-2018-q22790",
@@ -36,11 +35,10 @@
           "section": "GS1",
           "gsTag": "GS1",
           "subject": "History & Culture",
-          "topic": "Medieval India",
-          "subtopic": "Bhakti & Sufi Movements",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-religion-literature-and-cultural-exchange"
     },
     {
       "id": "cse-mains-2018-q22791",
@@ -54,11 +52,10 @@
           "section": "GS1",
           "gsTag": "GS1",
           "subject": "History & Culture",
-          "topic": "Modern India",
-          "subtopic": "Gandhian Phase (1917-1934)",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-nationalism-resistance-and-freedom-movements"
     },
     {
       "id": "cse-mains-2018-q22794",
@@ -72,12 +69,11 @@
           "section": "GS1",
           "gsTag": "GS1",
           "subject": "History & Culture",
-          "topic": "World History",
-          "subtopic": "Colonialism & Imperialism",
           "marks": 15,
           "originalText": "Why indentured labour was taken by the British from India to other colonies? Have they been able to preserve their cultural identity over there? _"
         }
-      ]
+      ],
+      "themeId": "mains-imperialism-wars-and-decolonisation"
     },
     {
       "id": "cse-mains-2018-q22789",
@@ -91,12 +87,11 @@
           "section": "GS1",
           "gsTag": "GS1",
           "subject": "History & Culture",
-          "topic": "Art & Culture",
-          "subtopic": "Festivals, Crafts & Heritage",
           "marks": 10,
           "originalText": "Safeguarding the Indian art heritage is the need of the moment. Discuss. _"
         }
-      ]
+      ],
+      "themeId": "mains-architecture-performing-arts-and-material-heritage"
     },
     {
       "id": "cse-mains-2018-q22787",
@@ -110,11 +105,10 @@
           "section": "GS1",
           "gsTag": "GS1",
           "subject": "Geography",
-          "topic": "Physical Geography",
-          "subtopic": "Plate Tectonics, Earthquakes & Volcanoes",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-landforms-biomes-and-changing-landscapes"
     },
     {
       "id": "cse-mains-2018-q22805",
@@ -128,11 +122,10 @@
           "section": "GS1",
           "gsTag": "GS1&3",
           "subject": "Geography",
-          "topic": "Indian Geography",
-          "subtopic": "Agriculture & Cropping Patterns",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-cropping-systems-farm-productivity-and-irrigation"
     },
     {
       "id": "cse-mains-2018-q22785",
@@ -146,11 +139,10 @@
           "section": "GS1",
           "gsTag": "GS1",
           "subject": "Geography",
-          "topic": "Indian Geography",
-          "subtopic": "Water Resources, Dams & Irrigation",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-water-resources-and-river-systems"
     },
     {
       "id": "cse-mains-2018-q22788",
@@ -164,11 +156,10 @@
           "section": "GS1",
           "gsTag": "GS1",
           "subject": "Polity & Governance",
-          "topic": "Governance",
-          "subtopic": "Government Policies & Welfare Schemes",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-policy-implementation-and-welfare-outcomes"
     },
     {
       "id": "cse-mains-2018-q22793",
@@ -182,11 +173,10 @@
           "section": "GS1",
           "gsTag": "GS1",
           "subject": "Economy",
-          "topic": "Sectors of the Economy",
-          "subtopic": "Industry & Industrial Policy",
           "marks": 45
         }
-      ]
+      ],
+      "themeId": "mains-liberalisation-trade-and-industrial-policy"
     },
     {
       "id": "cse-mains-2018-q22792",
@@ -200,11 +190,10 @@
           "section": "GS1",
           "gsTag": "GS1",
           "subject": "Environment & Ecology",
-          "topic": "Pollution",
-          "subtopic": "Water, Soil & Noise Pollution",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-biodiversity-habitats-and-conservation"
     },
     {
       "id": "cse-mains-2018-q22784",
@@ -218,11 +207,10 @@
           "section": "GS1",
           "gsTag": "GS1",
           "subject": "Environment & Ecology",
-          "topic": "Environmental Governance & Sustainability",
-          "subtopic": "Sustainable Development & Green Economy",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-environmental-governance-and-sustainability"
     },
     {
       "id": "cse-mains-2018-q22795",
@@ -236,11 +224,10 @@
           "section": "GS1",
           "gsTag": "GS1",
           "subject": "International Relations & Global Affairs",
-          "topic": "Global Issues",
-          "subtopic": "World Events, Conflicts & Geopolitics",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-foreign-policy-and-changing-world-order"
     },
     {
       "id": "cse-mains-2018-q22798",
@@ -254,12 +241,11 @@
           "section": "GS1",
           "gsTag": "GS1&2",
           "subject": "Society & Social Justice",
-          "topic": "Indian Society",
-          "subtopic": "Caste, Family & Kinship",
           "marks": 10,
           "originalText": "“Caste system is assuming new identities and associational forms. Hence,caste system cannot be eradicated in India.” Comment. _"
         }
-      ]
+      ],
+      "themeId": "mains-caste-tribes-and-social-mobility"
     },
     {
       "id": "cse-mains-2018-q22802",
@@ -273,11 +259,10 @@
           "section": "GS1",
           "gsTag": "GS1&2",
           "subject": "Society & Social Justice",
-          "topic": "Indian Society",
-          "subtopic": "Communalism, Regionalism & Secularism",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-diversity-identity-and-social-cohesion"
     },
     {
       "id": "cse-mains-2018-q22799",
@@ -291,11 +276,10 @@
           "section": "GS1",
           "gsTag": "GS1&2",
           "subject": "Society & Social Justice",
-          "topic": "Indian Society",
-          "subtopic": "Globalisation & Social Change",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-migration-urbanisation-and-demographic-change"
     },
     {
       "id": "cse-mains-2018-q22797",
@@ -309,11 +293,10 @@
           "section": "GS1",
           "gsTag": "GS1&2",
           "subject": "Society & Social Justice",
-          "topic": "Social Justice",
-          "subtopic": "Women & Gender",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-gender-family-and-changing-social-roles"
     },
     {
       "id": "cse-mains-2018-q22800",
@@ -327,11 +310,10 @@
           "section": "GS1",
           "gsTag": "GS1&2",
           "subject": "Society & Social Justice",
-          "topic": "Social Justice",
-          "subtopic": "Education & Health (Social Sector)",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-health-systems-and-nutrition"
     },
     {
       "id": "cse-mains-2018-q22796",
@@ -345,11 +327,10 @@
           "section": "GS1",
           "gsTag": "GS1&2",
           "subject": "Society & Social Justice",
-          "topic": "Social Justice",
-          "subtopic": "Poverty, Hunger & Development Issues",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-poverty-hunger-and-social-protection"
     },
     {
       "id": "cse-mains-2018-q22801",
@@ -363,11 +344,10 @@
           "section": "GS1",
           "gsTag": "GS1&2",
           "subject": "Society & Social Justice",
-          "topic": "Social Justice",
-          "subtopic": "Poverty, Hunger & Development Issues",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-poverty-hunger-and-social-protection"
     },
     {
       "id": "cse-mains-2018-q22815",
@@ -381,11 +361,10 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "Polity & Governance",
-          "topic": "Constitutional Framework",
-          "subtopic": "Political Concepts & Comparative Constitutions",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-constitutional-design-rights-and-safeguards"
     },
     {
       "id": "cse-mains-2018-q22823",
@@ -399,8 +378,6 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "Polity & Governance",
-          "topic": "Union Government",
-          "subtopic": "Parliamentary Procedure, Bills & Committees",
           "marks": 10,
           "originalText": "Why do you think the committees are considered to be useful for parliamentary work? Discuss,in this context,the role of the Estimates Committee. _"
         },
@@ -411,12 +388,11 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "Polity & Governance",
-          "topic": "Union Government",
-          "subtopic": "Parliamentary Procedure, Bills & Committees",
           "marks": 10,
           "originalText": "Why do you think the committees are considered to be useful for parliamentary work? Discuss,in this context,the role of the Estimates Committee. _"
         }
-      ]
+      ],
+      "themeId": "mains-legislatures-and-executive-accountability"
     },
     {
       "id": "cse-mains-2018-q22820",
@@ -430,11 +406,10 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "Polity & Governance",
-          "topic": "States & Federalism",
-          "subtopic": "Emergency Provisions",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-legislatures-and-executive-accountability"
     },
     {
       "id": "cse-mains-2018-q22822",
@@ -448,11 +423,10 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "Polity & Governance",
-          "topic": "States & Federalism",
-          "subtopic": "Special Provisions, Scheduled Areas & UTs",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-electoral-processes-and-political-representation"
     },
     {
       "id": "cse-mains-2018-q22813",
@@ -466,11 +440,10 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "Polity & Governance",
-          "topic": "Judiciary",
-          "subtopic": "Tribunals, Lok Adalats & Legal Aid",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-judicial-independence-and-access-to-justice"
     },
     {
       "id": "cse-mains-2018-q22812",
@@ -484,12 +457,11 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "Polity & Governance",
-          "topic": "Local Government",
-          "subtopic": "Panchayati Raj",
           "marks": 15,
           "originalText": "Assess the importance of the Panchayat system in India as a part of local government. Apart from government grants,what sources the Panchayats can look out for financing developmental projects? _"
         }
-      ]
+      ],
+      "themeId": "mains-local-democracy-and-devolution"
     },
     {
       "id": "cse-mains-2018-q22816",
@@ -503,11 +475,10 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "Polity & Governance",
-          "topic": "Elections & Constitutional/Statutory Bodies",
-          "subtopic": "Elections, Political Parties & Electoral Reforms",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-electoral-processes-and-political-representation"
     },
     {
       "id": "cse-mains-2018-q22810",
@@ -521,11 +492,10 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "Polity & Governance",
-          "topic": "Elections & Constitutional/Statutory Bodies",
-          "subtopic": "Constitutional Bodies",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-oversight-regulatory-and-constitutional-bodies"
     },
     {
       "id": "cse-mains-2018-q22814",
@@ -539,11 +509,10 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "Polity & Governance",
-          "topic": "Elections & Constitutional/Statutory Bodies",
-          "subtopic": "Constitutional Bodies",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-oversight-regulatory-and-constitutional-bodies"
     },
     {
       "id": "cse-mains-2018-q22821",
@@ -557,11 +526,10 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "Polity & Governance",
-          "topic": "Elections & Constitutional/Statutory Bodies",
-          "subtopic": "Constitutional Bodies",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-oversight-regulatory-and-constitutional-bodies"
     },
     {
       "id": "cse-mains-2018-q22817",
@@ -575,11 +543,10 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "Polity & Governance",
-          "topic": "Elections & Constitutional/Statutory Bodies",
-          "subtopic": "Statutory, Regulatory & Quasi-judicial Bodies",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-oversight-regulatory-and-constitutional-bodies"
     },
     {
       "id": "cse-mains-2018-q22819",
@@ -593,8 +560,6 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "Polity & Governance",
-          "topic": "Governance",
-          "subtopic": "Transparency, Accountability & e-Governance",
           "marks": 15,
           "originalText": "The Citizen’s Charter is an ideal instrument of organisational transparency and accountability,but it has its own limitations. Identify the limitations and suggest measures for greater effectiveness of the Citizen’s Charters. _"
         },
@@ -605,12 +570,11 @@
           "section": "GS4",
           "gsTag": "GS4",
           "subject": "Ethics, Integrity & Aptitude",
-          "topic": "Ethics in Public Life",
-          "subtopic": "Probity in Governance & Corruption",
           "marks": 15,
           "originalText": "The Citizen’s Charter is an ideal instrument of organisational transparency and accountability,but it has its own limitations. Identify the limitations and suggest measures for greater effectiveness of the Citizen’s Charters. _"
         }
-      ]
+      ],
+      "themeId": "mains-openness-digital-governance-and-accountability"
     },
     {
       "id": "cse-mains-2018-q22809",
@@ -624,8 +588,6 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "Environment & Ecology",
-          "topic": "Environmental Governance & Sustainability",
-          "subtopic": "Indian Environmental Laws, Bodies & EIA",
           "marks": 10
         },
         {
@@ -635,11 +597,10 @@
           "section": "GS3",
           "gsTag": "GS3",
           "subject": "Environment & Ecology",
-          "topic": "Environmental Governance & Sustainability",
-          "subtopic": "Indian Environmental Laws, Bodies & EIA",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-pollution-waste-and-environmental-health"
     },
     {
       "id": "cse-mains-2018-q22818",
@@ -653,12 +614,11 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "International Relations & Global Affairs",
-          "topic": "India and Its Neighbourhood",
-          "subtopic": "China",
           "marks": 10,
           "originalText": "The China Pakistan Economic Corridor (CPEC) is viewed as a cardinal subset of China’s larger ‘One Belt One Road’ initiative. Give a brief description of CPEC and enumerate the reasons why India has distanced itself from the same. _"
         }
-      ]
+      ],
+      "themeId": "mains-neighbourhood-and-cross-border-relations"
     },
     {
       "id": "cse-mains-2018-q22811",
@@ -672,12 +632,11 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "International Relations & Global Affairs",
-          "topic": "India and the World",
-          "subtopic": "Russia & Central Asia",
           "marks": 10,
           "originalText": "A number of outside powers have entrenched themselves in Central Asia,which is a zone of interest to India. Discuss the implications,in this context,of India’s joining the Ashgabat Agreement,2018. _"
         }
-      ]
+      ],
+      "themeId": "mains-foreign-policy-and-changing-world-order"
     },
     {
       "id": "cse-mains-2018-q22808",
@@ -691,11 +650,10 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "International Relations & Global Affairs",
-          "topic": "India and the World",
-          "subtopic": "West Asia & Gulf",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-foreign-policy-and-changing-world-order"
     },
     {
       "id": "cse-mains-2018-q22826",
@@ -709,11 +667,10 @@
           "section": "GS3",
           "gsTag": "GS2/3",
           "subject": "Economy",
-          "topic": "Basics, Growth & Development",
-          "subtopic": "Planning, Reforms & Development",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-growth-planning-and-structural-change"
     },
     {
       "id": "cse-mains-2018-q22825",
@@ -727,11 +684,10 @@
           "section": "GS3",
           "gsTag": "GS2/3",
           "subject": "Economy",
-          "topic": "Public Finance",
-          "subtopic": "Taxation & GST",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-government-finances-and-taxation"
     },
     {
       "id": "cse-mains-2018-q22827",
@@ -745,11 +701,10 @@
           "section": "GS3",
           "gsTag": "GS2/3",
           "subject": "Economy",
-          "topic": "External Sector",
-          "subtopic": "Balance of Payments, Forex & Exchange Rate",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-money-credit-and-inflation"
     },
     {
       "id": "cse-mains-2018-q22828",
@@ -763,11 +718,10 @@
           "section": "GS3",
           "gsTag": "GS2/3",
           "subject": "Economy",
-          "topic": "External Sector",
-          "subtopic": "International Economic Organisations",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-liberalisation-trade-and-industrial-policy"
     },
     {
       "id": "cse-mains-2018-q22803",
@@ -781,12 +735,11 @@
           "section": "GS3",
           "gsTag": "GS1&3",
           "subject": "Economy",
-          "topic": "Sectors of the Economy",
-          "subtopic": "Agriculture: Production, Inputs & Revolutions",
           "marks": 15,
           "originalText": "Assess the role of National Horticulture Mission (NHM) in boosting the production,productivity and income of horticulture farms. How far has it succeeded in increasing the income of farmers? _"
         }
-      ]
+      ],
+      "themeId": "mains-food-processing-and-allied-activities"
     },
     {
       "id": "cse-mains-2018-q22806",
@@ -800,11 +753,10 @@
           "section": "GS3",
           "gsTag": "GS1&3",
           "subject": "Economy",
-          "topic": "Sectors of the Economy",
-          "subtopic": "Agriculture: Production, Inputs & Revolutions",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-growth-planning-and-structural-change"
     },
     {
       "id": "cse-mains-2018-q22804",
@@ -818,11 +770,10 @@
           "section": "GS3",
           "gsTag": "GS1&3",
           "subject": "Economy",
-          "topic": "Sectors of the Economy",
-          "subtopic": "Agri Marketing, MSP, Food Security & Land Reforms",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-agricultural-markets-and-food-security"
     },
     {
       "id": "cse-mains-2018-q22807",
@@ -836,11 +787,10 @@
           "section": "GS3",
           "gsTag": "GS1&3",
           "subject": "Economy",
-          "topic": "Sectors of the Economy",
-          "subtopic": "Agri Marketing, MSP, Food Security & Land Reforms",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-agricultural-markets-and-food-security"
     },
     {
       "id": "cse-mains-2018-q22837",
@@ -854,11 +804,10 @@
           "section": "GS3",
           "gsTag": "GS3",
           "subject": "Environment & Ecology",
-          "topic": "Ecology",
-          "subtopic": "Wetlands, Mangroves, Coral Reefs & Other Ecosystems",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-biodiversity-habitats-and-conservation"
     },
     {
       "id": "cse-mains-2018-q22832",
@@ -872,11 +821,10 @@
           "section": "GS3",
           "gsTag": "GS3",
           "subject": "Environment & Ecology",
-          "topic": "Biodiversity & Conservation",
-          "subtopic": "Biodiversity Concepts & Hotspots",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-biodiversity-habitats-and-conservation"
     },
     {
       "id": "cse-mains-2018-q22836",
@@ -890,11 +838,10 @@
           "section": "GS3",
           "gsTag": "GS3",
           "subject": "Environment & Ecology",
-          "topic": "Pollution",
-          "subtopic": "Waste Management & Plastics",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-pollution-waste-and-environmental-health"
     },
     {
       "id": "cse-mains-2018-q22838",
@@ -908,11 +855,10 @@
           "section": "GS3",
           "gsTag": "GS3",
           "subject": "Science & Technology",
-          "topic": "Technology & Applied Science",
-          "subtopic": "Indian Space Programme",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-space-exploration-and-satellite-applications"
     },
     {
       "id": "cse-mains-2018-q22839",
@@ -926,11 +872,10 @@
           "section": "GS3",
           "gsTag": "GS3",
           "subject": "Science & Technology",
-          "topic": "Technology & Applied Science",
-          "subtopic": "Nuclear Technology & Energy",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-energy-materials-and-nuclear-technology"
     },
     {
       "id": "cse-mains-2018-q22833",
@@ -944,11 +889,10 @@
           "section": "GS3",
           "gsTag": "GS3",
           "subject": "International Relations & Global Affairs",
-          "topic": "India and the World",
-          "subtopic": "West Asia & Gulf",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-foreign-policy-and-changing-world-order"
     },
     {
       "id": "cse-mains-2018-q22835",
@@ -962,11 +906,10 @@
           "section": "GS3",
           "gsTag": "GS3",
           "subject": "Internal Security & Disaster Management",
-          "topic": "Internal Security",
-          "subtopic": "Terrorism, Extremism & Insurgency",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-extremism-terrorism-and-development"
     },
     {
       "id": "cse-mains-2018-q22830",
@@ -980,11 +923,10 @@
           "section": "GS3",
           "gsTag": "GS3",
           "subject": "Internal Security & Disaster Management",
-          "topic": "Internal Security",
-          "subtopic": "Cyber Security & Media Challenges",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-cyber-threats-and-information-security"
     },
     {
       "id": "cse-mains-2018-q22834",
@@ -998,11 +940,10 @@
           "section": "GS3",
           "gsTag": "GS3",
           "subject": "Internal Security & Disaster Management",
-          "topic": "Internal Security",
-          "subtopic": "Money Laundering & Organised Crime",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-organised-crime-and-illicit-finance"
     },
     {
       "id": "cse-mains-2018-q22831",
@@ -1016,11 +957,10 @@
           "section": "GS3",
           "gsTag": "GS3",
           "subject": "Internal Security & Disaster Management",
-          "topic": "Disaster Management",
-          "subtopic": "Disaster Management Framework & Preparedness",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-hazard-vulnerability-and-risk-reduction"
     },
     {
       "id": "cse-mains-2018-q22841",
@@ -1034,11 +974,10 @@
           "section": "GS4",
           "gsTag": "GS4",
           "subject": "Ethics, Integrity & Aptitude",
-          "topic": "Ethics: Theory",
-          "subtopic": "Ethics & Human Interface, Values",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-moral-thinkers-and-interpretation-of-quotations"
     },
     {
       "id": "cse-mains-2018-q22848",
@@ -1052,11 +991,10 @@
           "section": "GS4",
           "gsTag": "GS4",
           "subject": "Ethics, Integrity & Aptitude",
-          "topic": "Ethics: Theory",
-          "subtopic": "Ethics & Human Interface, Values",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-moral-thinkers-and-interpretation-of-quotations"
     },
     {
       "id": "cse-mains-2018-q22849",
@@ -1070,11 +1008,10 @@
           "section": "GS4",
           "gsTag": "GS4",
           "subject": "Ethics, Integrity & Aptitude",
-          "topic": "Ethics: Theory",
-          "subtopic": "Ethics & Human Interface, Values",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-moral-thinkers-and-interpretation-of-quotations"
     },
     {
       "id": "cse-mains-2018-q22852",
@@ -1088,11 +1025,10 @@
           "section": "GS4",
           "gsTag": "GS4",
           "subject": "Ethics, Integrity & Aptitude",
-          "topic": "Ethics: Theory",
-          "subtopic": "Ethics & Human Interface, Values",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-human-values-and-ethical-reasoning"
     },
     {
       "id": "cse-mains-2018-q22842",
@@ -1106,11 +1042,10 @@
           "section": "GS4",
           "gsTag": "GS4",
           "subject": "Ethics, Integrity & Aptitude",
-          "topic": "Ethics in Public Life",
-          "subtopic": "Public Service Values & Ethical Dilemmas",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-conflicts-of-interest-and-administrative-ethics"
     },
     {
       "id": "cse-mains-2018-q22843",
@@ -1124,11 +1059,10 @@
           "section": "GS4",
           "gsTag": "GS4",
           "subject": "Ethics, Integrity & Aptitude",
-          "topic": "Ethics in Public Life",
-          "subtopic": "Public Service Values & Ethical Dilemmas",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-conflicts-of-interest-and-administrative-ethics"
     },
     {
       "id": "cse-mains-2018-q22844",
@@ -1142,11 +1076,10 @@
           "section": "GS4",
           "gsTag": "GS4",
           "subject": "Ethics, Integrity & Aptitude",
-          "topic": "Ethics in Public Life",
-          "subtopic": "Public Service Values & Ethical Dilemmas",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-integrity-and-foundational-service-values"
     },
     {
       "id": "cse-mains-2018-q22847",
@@ -1160,12 +1093,11 @@
           "section": "GS4",
           "gsTag": "GS4",
           "subject": "Ethics, Integrity & Aptitude",
-          "topic": "Ethics in Public Life",
-          "subtopic": "Public Service Values & Ethical Dilemmas",
           "marks": 10,
           "originalText": "What do each of the following quotations mean to you in the present context? “The true rule,in determining to embrace,or reject any thing,is not whether it has any evil in it; but whether it has more evil than good. There are few things wholly evil or wholly good. Almost everything,especially of governmental policy,is an inseparable compound of the two; so that our best judgement of the preponderance between them is continually demanded.” - Abraham Lincoln. _"
         }
-      ]
+      ],
+      "themeId": "mains-moral-thinkers-and-interpretation-of-quotations"
     },
     {
       "id": "cse-mains-2018-q22850",
@@ -1179,11 +1111,10 @@
           "section": "GS4",
           "gsTag": "GS4",
           "subject": "Ethics, Integrity & Aptitude",
-          "topic": "Ethics in Public Life",
-          "subtopic": "Public Service Values & Ethical Dilemmas",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-conflicts-of-interest-and-administrative-ethics"
     },
     {
       "id": "cse-mains-2018-q22851",
@@ -1197,11 +1128,10 @@
           "section": "GS4",
           "gsTag": "GS4",
           "subject": "Ethics, Integrity & Aptitude",
-          "topic": "Ethics in Public Life",
-          "subtopic": "Public Service Values & Ethical Dilemmas",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-integrity-and-foundational-service-values"
     },
     {
       "id": "cse-mains-2018-q22840",
@@ -1215,11 +1145,10 @@
           "section": "GS4",
           "gsTag": "GS4",
           "subject": "Ethics, Integrity & Aptitude",
-          "topic": "Ethics in Public Life",
-          "subtopic": "Probity in Governance & Corruption",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-probity-corruption-and-public-trust"
     },
     {
       "id": "cse-mains-2018-q22845",
@@ -1233,11 +1162,10 @@
           "section": "GS4",
           "gsTag": "GS4",
           "subject": "Ethics, Integrity & Aptitude",
-          "topic": "Ethics in Public Life",
-          "subtopic": "Case Studies",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-ethical-decision-making-in-case-studies"
     }
   ]
 }

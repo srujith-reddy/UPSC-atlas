@@ -18,11 +18,10 @@
           "section": "GS1",
           "gsTag": "GS1",
           "subject": "History & Culture",
-          "topic": "Ancient India",
-          "subtopic": "Vedic Age",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-early-indian-societies-and-historical-sources"
     },
     {
       "id": "cse-mains-2024-q23257",
@@ -36,8 +35,6 @@
           "section": "GS1",
           "gsTag": "GS1",
           "subject": "History & Culture",
-          "topic": "Medieval India",
-          "subtopic": "South Indian Kingdoms (c. 600-1300)",
           "marks": 10
         },
         {
@@ -47,11 +44,10 @@
           "section": "GS1",
           "gsTag": "GS1",
           "subject": "History & Culture",
-          "topic": "Medieval India",
-          "subtopic": "South Indian Kingdoms (c. 600-1300)",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-architecture-performing-arts-and-material-heritage"
     },
     {
       "id": "cse-mains-2024-q23260",
@@ -65,8 +61,6 @@
           "section": "GS1",
           "gsTag": "GS1",
           "subject": "History & Culture",
-          "topic": "Modern India",
-          "subtopic": "British Economic Policy & Its Impact",
           "marks": 15
         },
         {
@@ -76,11 +70,10 @@
           "section": "GS1",
           "gsTag": "GS1",
           "subject": "History & Culture",
-          "topic": "Modern India",
-          "subtopic": "British Economic Policy & Its Impact",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-colonial-rule-and-its-socioeconomic-impact"
     },
     {
       "id": "cse-mains-2024-q23270",
@@ -94,11 +87,10 @@
           "section": "GS1",
           "gsTag": "GS1",
           "subject": "History & Culture",
-          "topic": "Modern India",
-          "subtopic": "Towards Independence & Partition (1935-1947)",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-nationalism-resistance-and-freedom-movements"
     },
     {
       "id": "cse-mains-2024-q23259",
@@ -112,11 +104,10 @@
           "section": "GS1",
           "gsTag": "GS1",
           "subject": "History & Culture",
-          "topic": "World History",
-          "subtopic": "World Wars & Interwar Period",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-imperialism-wars-and-decolonisation"
     },
     {
       "id": "cse-mains-2024-q23263",
@@ -130,8 +121,6 @@
           "section": "GS1",
           "gsTag": "GS1",
           "subject": "History & Culture",
-          "topic": "Art & Culture",
-          "subtopic": "Architecture",
           "marks": 45
         },
         {
@@ -141,11 +130,10 @@
           "section": "GS1",
           "gsTag": "GS1",
           "subject": "History & Culture",
-          "topic": "Art & Culture",
-          "subtopic": "Architecture",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-architecture-performing-arts-and-material-heritage"
     },
     {
       "id": "cse-mains-2024-q23266",
@@ -159,11 +147,10 @@
           "section": "GS1",
           "gsTag": "GS1",
           "subject": "Geography",
-          "topic": "Physical Geography",
-          "subtopic": "Atmosphere, Insolation & Temperature",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-atmospheric-circulation-and-climatic-patterns"
     },
     {
       "id": "cse-mains-2024-q23267",
@@ -177,11 +164,10 @@
           "section": "GS1",
           "gsTag": "GS1",
           "subject": "Geography",
-          "topic": "Physical Geography",
-          "subtopic": "Humidity, Precipitation, Air Masses & Cyclones",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-atmospheric-circulation-and-climatic-patterns"
     },
     {
       "id": "cse-mains-2024-q23269",
@@ -195,11 +181,10 @@
           "section": "GS1",
           "gsTag": "GS1",
           "subject": "Geography",
-          "topic": "Physical Geography",
-          "subtopic": "Humidity, Precipitation, Air Masses & Cyclones",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-atmospheric-circulation-and-climatic-patterns"
     },
     {
       "id": "cse-mains-2024-q23262",
@@ -213,12 +198,11 @@
           "section": "GS1",
           "gsTag": "GS1",
           "subject": "Geography",
-          "topic": "Indian Geography",
-          "subtopic": "Water Resources, Dams & Irrigation",
           "marks": 15,
           "originalText": "The world is facing an acute shortage of clean and safe freshwater. What are the alternative technologies which can solve this crisis? Briefly discuss any three such technologies citing their key merits and demerits. _"
         }
-      ]
+      ],
+      "themeId": "mains-water-resources-and-river-systems"
     },
     {
       "id": "cse-mains-2024-q23282",
@@ -232,11 +216,10 @@
           "section": "GS1",
           "gsTag": "GS1&3",
           "subject": "Geography",
-          "topic": "Indian Geography",
-          "subtopic": "Water Resources, Dams & Irrigation",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-water-resources-and-river-systems"
     },
     {
       "id": "cse-mains-2024-q23284",
@@ -250,11 +233,10 @@
           "section": "GS1",
           "gsTag": "GS1&3",
           "subject": "Geography",
-          "topic": "Indian Geography",
-          "subtopic": "Water Resources, Dams & Irrigation",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-cropping-systems-farm-productivity-and-irrigation"
     },
     {
       "id": "cse-mains-2024-q23268",
@@ -268,11 +250,10 @@
           "section": "GS1",
           "gsTag": "GS1",
           "subject": "Economy",
-          "topic": "Basics, Growth & Development",
-          "subtopic": "Planning, Reforms & Development",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-employment-and-inclusive-growth"
     },
     {
       "id": "cse-mains-2024-q23271",
@@ -286,11 +267,10 @@
           "section": "GS1",
           "gsTag": "GS1&2",
           "subject": "Society & Social Justice",
-          "topic": "Indian Society",
-          "subtopic": "Diversity, Culture & Pluralism",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-diversity-identity-and-social-cohesion"
     },
     {
       "id": "cse-mains-2024-q23277",
@@ -304,11 +284,10 @@
           "section": "GS1",
           "gsTag": "GS1&2",
           "subject": "Society & Social Justice",
-          "topic": "Indian Society",
-          "subtopic": "Caste, Family & Kinship",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-gender-family-and-changing-social-roles"
     },
     {
       "id": "cse-mains-2024-q23272",
@@ -322,11 +301,10 @@
           "section": "GS1",
           "gsTag": "GS1&2",
           "subject": "Society & Social Justice",
-          "topic": "Indian Society",
-          "subtopic": "Communalism, Regionalism & Secularism",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-diversity-identity-and-social-cohesion"
     },
     {
       "id": "cse-mains-2024-q23279",
@@ -340,11 +318,10 @@
           "section": "GS1",
           "gsTag": "GS1&2",
           "subject": "Society & Social Justice",
-          "topic": "Population & Urbanisation",
-          "subtopic": "Population & Demography",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-migration-urbanisation-and-demographic-change"
     },
     {
       "id": "cse-mains-2024-q23280",
@@ -358,12 +335,11 @@
           "section": "GS1",
           "gsTag": "GS1&2",
           "subject": "Society & Social Justice",
-          "topic": "Population & Urbanisation",
-          "subtopic": "Urbanisation & Migration",
           "marks": 10,
           "originalText": "Why do large cities tend to attract more migrants than smaller towns? Discuss in the light of conditions in developing countries. _"
         }
-      ]
+      ],
+      "themeId": "mains-migration-urbanisation-and-demographic-change"
     },
     {
       "id": "cse-mains-2024-q23273",
@@ -377,11 +353,10 @@
           "section": "GS1",
           "gsTag": "GS1&2",
           "subject": "Society & Social Justice",
-          "topic": "Social Justice",
-          "subtopic": "Women & Gender",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-gender-family-and-changing-social-roles"
     },
     {
       "id": "cse-mains-2024-q23275",
@@ -395,11 +370,10 @@
           "section": "GS1",
           "gsTag": "GS1&2",
           "subject": "Society & Social Justice",
-          "topic": "Social Justice",
-          "subtopic": "Women & Gender",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-education-skills-and-human-development"
     },
     {
       "id": "cse-mains-2024-q23276",
@@ -413,11 +387,10 @@
           "section": "GS1",
           "gsTag": "GS1&2",
           "subject": "Society & Social Justice",
-          "topic": "Social Justice",
-          "subtopic": "Education & Health (Social Sector)",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-health-systems-and-nutrition"
     },
     {
       "id": "cse-mains-2024-q23274",
@@ -431,11 +404,10 @@
           "section": "GS1",
           "gsTag": "GS1&2",
           "subject": "Society & Social Justice",
-          "topic": "Social Justice",
-          "subtopic": "Poverty, Hunger & Development Issues",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-health-systems-and-nutrition"
     },
     {
       "id": "cse-mains-2024-q23278",
@@ -449,11 +421,10 @@
           "section": "GS1",
           "gsTag": "GS1&2",
           "subject": "Society & Social Justice",
-          "topic": "Social Justice",
-          "subtopic": "Poverty, Hunger & Development Issues",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-health-systems-and-nutrition"
     },
     {
       "id": "cse-mains-2024-q23297",
@@ -467,11 +438,10 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "Polity & Governance",
-          "topic": "Constitutional Framework",
-          "subtopic": "Fundamental Rights",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-openness-digital-governance-and-accountability"
     },
     {
       "id": "cse-mains-2024-q23301",
@@ -485,11 +455,10 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "Polity & Governance",
-          "topic": "Union Government",
-          "subtopic": "Prime Minister, Council of Ministers & Cabinet",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-legislatures-and-executive-accountability"
     },
     {
       "id": "cse-mains-2024-q23304",
@@ -503,11 +472,10 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "Polity & Governance",
-          "topic": "States & Federalism",
-          "subtopic": "Centre-State Relations & Federalism",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-federal-balance-and-intergovernmental-relations"
     },
     {
       "id": "cse-mains-2024-q23293",
@@ -521,11 +489,10 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "Polity & Governance",
-          "topic": "Judiciary",
-          "subtopic": "Judicial Review, Activism & Reforms",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-judicial-independence-and-access-to-justice"
     },
     {
       "id": "cse-mains-2024-q23292",
@@ -539,11 +506,10 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "Polity & Governance",
-          "topic": "Judiciary",
-          "subtopic": "Tribunals, Lok Adalats & Legal Aid",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-judicial-independence-and-access-to-justice"
     },
     {
       "id": "cse-mains-2024-q23286",
@@ -557,11 +523,10 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "Polity & Governance",
-          "topic": "Local Government",
-          "subtopic": "Urban Local Bodies",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-local-democracy-and-devolution"
     },
     {
       "id": "cse-mains-2024-q23291",
@@ -575,12 +540,11 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "Polity & Governance",
-          "topic": "Elections & Constitutional/Statutory Bodies",
-          "subtopic": "Elections, Political Parties & Electoral Reforms",
           "marks": 10,
           "originalText": "Examine the need for electoral reforms as suggested by various Committees with particular reference to \"one nation-one election\" principle. _"
         }
-      ]
+      ],
+      "themeId": "mains-electoral-processes-and-political-representation"
     },
     {
       "id": "cse-mains-2024-q23300",
@@ -594,11 +558,10 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "Polity & Governance",
-          "topic": "Elections & Constitutional/Statutory Bodies",
-          "subtopic": "Constitutional Bodies",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-oversight-regulatory-and-constitutional-bodies"
     },
     {
       "id": "cse-mains-2024-q23299",
@@ -612,8 +575,6 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "Polity & Governance",
-          "topic": "Governance",
-          "subtopic": "Civil Services & Public Administration",
           "marks": 10
         },
         {
@@ -623,11 +584,10 @@
           "section": "GS4",
           "gsTag": "GS4",
           "subject": "Ethics, Integrity & Aptitude",
-          "topic": "Ethics in Public Life",
-          "subtopic": "Public Service Values & Ethical Dilemmas",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-openness-digital-governance-and-accountability"
     },
     {
       "id": "cse-mains-2024-q23290",
@@ -641,11 +601,10 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "Polity & Governance",
-          "topic": "Governance",
-          "subtopic": "Transparency, Accountability & e-Governance",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-administrative-reform-and-public-service-delivery"
     },
     {
       "id": "cse-mains-2024-q23298",
@@ -659,11 +618,10 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "Polity & Governance",
-          "topic": "Governance",
-          "subtopic": "Transparency, Accountability & e-Governance",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-administrative-reform-and-public-service-delivery"
     },
     {
       "id": "cse-mains-2024-q23294",
@@ -677,8 +635,6 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "Polity & Governance",
-          "topic": "Governance",
-          "subtopic": "Civil Society, NGOs & Pressure Groups",
           "marks": 10
         },
         {
@@ -688,11 +644,10 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "Polity & Governance",
-          "topic": "Governance",
-          "subtopic": "Civil Society, NGOs & Pressure Groups",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-participation-and-civil-society"
     },
     {
       "id": "cse-mains-2024-q23296",
@@ -706,11 +661,10 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "Polity & Governance",
-          "topic": "Governance",
-          "subtopic": "Civil Society, NGOs & Pressure Groups",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-participation-and-civil-society"
     },
     {
       "id": "cse-mains-2024-q23303",
@@ -724,11 +678,10 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "Polity & Governance",
-          "topic": "Governance",
-          "subtopic": "Important Laws & Legal Concepts",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-policy-implementation-and-welfare-outcomes"
     },
     {
       "id": "cse-mains-2024-q23302",
@@ -742,11 +695,10 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "International Relations & Global Affairs",
-          "topic": "India and Its Neighbourhood",
-          "subtopic": "China",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-neighbourhood-and-cross-border-relations"
     },
     {
       "id": "cse-mains-2024-q23289",
@@ -760,11 +712,10 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "International Relations & Global Affairs",
-          "topic": "India and Its Neighbourhood",
-          "subtopic": "Nepal, Bhutan, Bangladesh, Sri Lanka, Maldives & Myanmar",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-neighbourhood-and-cross-border-relations"
     },
     {
       "id": "cse-mains-2024-q23287",
@@ -778,11 +729,10 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "International Relations & Global Affairs",
-          "topic": "India and the World",
-          "subtopic": "Russia & Central Asia",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-regional-blocs-and-strategic-partnerships"
     },
     {
       "id": "cse-mains-2024-q23288",
@@ -796,11 +746,10 @@
           "section": "GS2",
           "gsTag": "GS2",
           "subject": "Society & Social Justice",
-          "topic": "Social Justice",
-          "subtopic": "Vulnerable Sections: SC, ST, Children, Elderly, Disabled",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-rights-and-inclusion-of-vulnerable-groups"
     },
     {
       "id": "cse-mains-2024-q23283",
@@ -814,11 +763,10 @@
           "section": "GS3",
           "gsTag": "GS1&3",
           "subject": "Economy",
-          "topic": "Basics, Growth & Development",
-          "subtopic": "Inflation & Price Indices",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-cropping-systems-farm-productivity-and-irrigation"
     },
     {
       "id": "cse-mains-2024-q23281",
@@ -832,11 +780,10 @@
           "section": "GS3",
           "gsTag": "GS1&3",
           "subject": "Economy",
-          "topic": "Sectors of the Economy",
-          "subtopic": "Agri Marketing, MSP, Food Security & Land Reforms",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-cropping-systems-farm-productivity-and-irrigation"
     },
     {
       "id": "cse-mains-2024-q23285",
@@ -850,11 +797,10 @@
           "section": "GS3",
           "gsTag": "GS1&3",
           "subject": "Economy",
-          "topic": "Sectors of the Economy",
-          "subtopic": "Agri Marketing, MSP, Food Security & Land Reforms",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-agrarian-structure-and-land-reforms"
     },
     {
       "id": "cse-mains-2024-q23307",
@@ -868,11 +814,10 @@
           "section": "GS3",
           "gsTag": "GS2/3",
           "subject": "Economy",
-          "topic": "Sectors of the Economy",
-          "subtopic": "Infrastructure",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-infrastructure-financing-and-connectivity"
     },
     {
       "id": "cse-mains-2024-q23319",
@@ -886,11 +831,10 @@
           "section": "GS3",
           "gsTag": "GS3",
           "subject": "Economy",
-          "topic": "Sectors of the Economy",
-          "subtopic": "Infrastructure",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-infrastructure-financing-and-connectivity"
     },
     {
       "id": "cse-mains-2024-q23305",
@@ -904,11 +848,10 @@
           "section": "GS3",
           "gsTag": "GS2/3",
           "subject": "Economy",
-          "topic": "Inclusive Growth",
-          "subtopic": "Human Resources, Rural Development & Social Sector",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-money-credit-and-inflation"
     },
     {
       "id": "cse-mains-2024-q23306",
@@ -922,11 +865,10 @@
           "section": "GS3",
           "gsTag": "GS2/3",
           "subject": "Economy",
-          "topic": "Inclusive Growth",
-          "subtopic": "Human Resources, Rural Development & Social Sector",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-government-finances-and-taxation"
     },
     {
       "id": "cse-mains-2024-q23312",
@@ -940,11 +882,10 @@
           "section": "GS3",
           "gsTag": "GS3",
           "subject": "Environment & Ecology",
-          "topic": "Pollution",
-          "subtopic": "Water, Soil & Noise Pollution",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-pollution-waste-and-environmental-health"
     },
     {
       "id": "cse-mains-2024-q23320",
@@ -958,11 +899,10 @@
           "section": "GS3",
           "gsTag": "GS3",
           "subject": "Environment & Ecology",
-          "topic": "Environmental Governance & Sustainability",
-          "subtopic": "Indian Environmental Laws, Bodies & EIA",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-environmental-governance-and-sustainability"
     },
     {
       "id": "cse-mains-2024-q23315",
@@ -976,11 +916,10 @@
           "section": "GS3",
           "gsTag": "GS3",
           "subject": "Science & Technology",
-          "topic": "Physics",
-          "subtopic": "Astronomy & the Universe",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-space-exploration-and-satellite-applications"
     },
     {
       "id": "cse-mains-2024-q23318",
@@ -994,11 +933,10 @@
           "section": "GS3",
           "gsTag": "GS3",
           "subject": "Science & Technology",
-          "topic": "Technology & Applied Science",
-          "subtopic": "S&T Policy, Institutions & IPR",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-energy-materials-and-nuclear-technology"
     },
     {
       "id": "cse-mains-2024-q23314",
@@ -1012,11 +950,10 @@
           "section": "GS3",
           "gsTag": "GS3",
           "subject": "International Relations & Global Affairs",
-          "topic": "International Organisations & Groupings",
-          "subtopic": "United Nations System",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-extremism-terrorism-and-development"
     },
     {
       "id": "cse-mains-2024-q23311",
@@ -1030,11 +967,10 @@
           "section": "GS3",
           "gsTag": "GS3",
           "subject": "Internal Security & Disaster Management",
-          "topic": "Internal Security",
-          "subtopic": "Border Management & Security Forces",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-national-security-borders-and-security-forces"
     },
     {
       "id": "cse-mains-2024-q23308",
@@ -1048,11 +984,10 @@
           "section": "GS3",
           "gsTag": "GS3",
           "subject": "Internal Security & Disaster Management",
-          "topic": "Internal Security",
-          "subtopic": "Cyber Security & Media Challenges",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-cyber-threats-and-information-security"
     },
     {
       "id": "cse-mains-2024-q23313",
@@ -1066,11 +1001,10 @@
           "section": "GS3",
           "gsTag": "GS3",
           "subject": "Internal Security & Disaster Management",
-          "topic": "Internal Security",
-          "subtopic": "Cyber Security & Media Challenges",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-cyber-threats-and-information-security"
     },
     {
       "id": "cse-mains-2024-q23309",
@@ -1084,11 +1018,10 @@
           "section": "GS3",
           "gsTag": "GS3",
           "subject": "Internal Security & Disaster Management",
-          "topic": "Internal Security",
-          "subtopic": "Money Laundering & Organised Crime",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-extremism-terrorism-and-development"
     },
     {
       "id": "cse-mains-2024-q23316",
@@ -1102,11 +1035,10 @@
           "section": "GS3",
           "gsTag": "GS3",
           "subject": "Internal Security & Disaster Management",
-          "topic": "Disaster Management",
-          "subtopic": "Disaster Management Framework & Preparedness",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-hazard-vulnerability-and-risk-reduction"
     },
     {
       "id": "cse-mains-2024-q23310",
@@ -1120,11 +1052,10 @@
           "section": "GS3",
           "gsTag": "GS3",
           "subject": "Internal Security & Disaster Management",
-          "topic": "Disaster Management",
-          "subtopic": "Specific Disasters & Hazards",
           "marks": 15
         }
-      ]
+      ],
+      "themeId": "mains-hazard-vulnerability-and-risk-reduction"
     },
     {
       "id": "cse-mains-2024-q23317",
@@ -1138,12 +1069,11 @@
           "section": "GS3",
           "gsTag": "GS3",
           "subject": "Internal Security & Disaster Management",
-          "topic": "Disaster Management",
-          "subtopic": "Specific Disasters & Hazards",
           "marks": 10,
           "originalText": "What is the phenomenon of 'cloudbursts'? Explain. _"
         }
-      ]
+      ],
+      "themeId": "mains-hazard-vulnerability-and-risk-reduction"
     },
     {
       "id": "cse-mains-2024-q23321",
@@ -1157,11 +1087,10 @@
           "section": "GS4",
           "gsTag": "GS4",
           "subject": "Ethics, Integrity & Aptitude",
-          "topic": "Ethics: Theory",
-          "subtopic": "Ethics & Human Interface, Values",
           "marks": 40
         }
-      ]
+      ],
+      "themeId": "mains-human-values-and-ethical-reasoning"
     },
     {
       "id": "cse-mains-2024-q23329",
@@ -1175,11 +1104,10 @@
           "section": "GS4",
           "gsTag": "GS4",
           "subject": "Ethics, Integrity & Aptitude",
-          "topic": "Ethics: Theory",
-          "subtopic": "Ethics & Human Interface, Values",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-human-values-and-ethical-reasoning"
     },
     {
       "id": "cse-mains-2024-q23331",
@@ -1193,12 +1121,11 @@
           "section": "GS4",
           "gsTag": "GS4",
           "subject": "Ethics, Integrity & Aptitude",
-          "topic": "Ethics: Theory",
-          "subtopic": "Ethics & Human Interface, Values",
           "marks": 10,
           "originalText": "The soul of the new law,Bharatiya Nyaya Sanhita (BNS) is Justice,Equality and Impartiality based on Indian culture and ethos. Discuss this in the light of major shift from a doctrine of punishment to justice in the present judicial system. _"
         }
-      ]
+      ],
+      "themeId": "mains-probity-corruption-and-public-trust"
     },
     {
       "id": "cse-mains-2024-q23333",
@@ -1212,8 +1139,6 @@
           "section": "GS4",
           "gsTag": "GS4",
           "subject": "Ethics, Integrity & Aptitude",
-          "topic": "Ethics: Theory",
-          "subtopic": "Ethics & Human Interface, Values",
           "marks": 10
         },
         {
@@ -1223,8 +1148,6 @@
           "section": "GS4",
           "gsTag": "GS4",
           "subject": "Ethics, Integrity & Aptitude",
-          "topic": "Ethics: Theory",
-          "subtopic": "Ethics & Human Interface, Values",
           "marks": 10
         },
         {
@@ -1234,12 +1157,11 @@
           "section": "GS4",
           "gsTag": "GS4",
           "subject": "Ethics, Integrity & Aptitude",
-          "topic": "Ethics: Theory",
-          "subtopic": "Ethics & Human Interface, Values",
           "marks": 10,
           "originalText": "What does this quotation convey to you in the present context? \"In law,a man is guilty when he violates the rights of others. In ethics,he is guilty if he only thinks of doing so.\" - Immanuel Kant _"
         }
-      ]
+      ],
+      "themeId": "mains-moral-thinkers-and-interpretation-of-quotations"
     },
     {
       "id": "cse-mains-2024-q23332",
@@ -1253,11 +1175,10 @@
           "section": "GS4",
           "gsTag": "GS4",
           "subject": "Ethics, Integrity & Aptitude",
-          "topic": "Ethics: Theory",
-          "subtopic": "Attitude, Aptitude & Emotional Intelligence",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-moral-thinkers-and-interpretation-of-quotations"
     },
     {
       "id": "cse-mains-2024-q23336",
@@ -1271,11 +1192,10 @@
           "section": "GS4",
           "gsTag": "GS4",
           "subject": "Ethics, Integrity & Aptitude",
-          "topic": "Ethics: Theory",
-          "subtopic": "Moral Thinkers & Philosophers",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-moral-thinkers-and-interpretation-of-quotations"
     },
     {
       "id": "cse-mains-2024-q23322",
@@ -1289,11 +1209,10 @@
           "section": "GS4",
           "gsTag": "GS4",
           "subject": "Ethics, Integrity & Aptitude",
-          "topic": "Ethics in Public Life",
-          "subtopic": "Public Service Values & Ethical Dilemmas",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-human-values-and-ethical-reasoning"
     },
     {
       "id": "cse-mains-2024-q23323",
@@ -1307,11 +1226,10 @@
           "section": "GS4",
           "gsTag": "GS4",
           "subject": "Ethics, Integrity & Aptitude",
-          "topic": "Ethics in Public Life",
-          "subtopic": "Public Service Values & Ethical Dilemmas",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-probity-corruption-and-public-trust"
     },
     {
       "id": "cse-mains-2024-q23324",
@@ -1325,12 +1243,11 @@
           "section": "GS4",
           "gsTag": "GS4",
           "subject": "Ethics, Integrity & Aptitude",
-          "topic": "Ethics in Public Life",
-          "subtopic": "Public Service Values & Ethical Dilemmas",
           "marks": 10,
           "originalText": "It is not enough to all about peace,one must believe in it; and it is not enough to believe in it,one must act upon it.\" In the present context,the major weapon industries of the developed nations are adversely majuencing continuation of number of wars for their own self-interest,all around the way international archit considerations of the power allions in today's international arena to stop continuation of ongoing conflicts ? _"
         }
-      ]
+      ],
+      "themeId": "mains-conflicts-of-interest-and-administrative-ethics"
     },
     {
       "id": "cse-mains-2024-q23325",
@@ -1344,11 +1261,10 @@
           "section": "GS4",
           "gsTag": "GS4",
           "subject": "Ethics, Integrity & Aptitude",
-          "topic": "Ethics in Public Life",
-          "subtopic": "Public Service Values & Ethical Dilemmas",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-integrity-and-foundational-service-values"
     },
     {
       "id": "cse-mains-2024-q23326",
@@ -1362,12 +1278,11 @@
           "section": "GS4",
           "gsTag": "GS4",
           "subject": "Ethics, Integrity & Aptitude",
-          "topic": "Ethics in Public Life",
-          "subtopic": "Public Service Values & Ethical Dilemmas",
           "marks": 10,
           "originalText": "Mission Karmayogi is aiming for maintaining a very high standard of conduct and behaviour to ensure efficiency for serving citizens and in turn developing oneself. How will this scheme empower the civil servants in enhancing productive efficiency and delivering the services at the grassroots level? _"
         }
-      ]
+      ],
+      "themeId": "mains-integrity-and-foundational-service-values"
     },
     {
       "id": "cse-mains-2024-q23327",
@@ -1381,11 +1296,10 @@
           "section": "GS4",
           "gsTag": "GS4",
           "subject": "Ethics, Integrity & Aptitude",
-          "topic": "Ethics in Public Life",
-          "subtopic": "Public Service Values & Ethical Dilemmas",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-probity-corruption-and-public-trust"
     },
     {
       "id": "cse-mains-2024-q23328",
@@ -1399,11 +1313,10 @@
           "section": "GS4",
           "gsTag": "GS4",
           "subject": "Ethics, Integrity & Aptitude",
-          "topic": "Ethics in Public Life",
-          "subtopic": "Public Service Values & Ethical Dilemmas",
           "marks": 10
         }
-      ]
+      ],
+      "themeId": "mains-probity-corruption-and-public-trust"
     }
   ]
 }
