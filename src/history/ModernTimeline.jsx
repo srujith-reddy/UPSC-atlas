@@ -362,11 +362,14 @@ function Overview({ ver, hidden, matches, sel, activeYear, select, selectYear, o
     return () => ro.disconnect()
   }, [])
   const [zoom, setZoomRaw] = useState(() => Number(sessionStorage.getItem('mh-zoom2')) || 1)
-  const [tip, setTip] = useState(null)
+  const [tip, setTipNow] = useState(null)
+  const tipTimer = useRef(0)
+  const setTip = (l) => { clearTimeout(tipTimer.current); if (!l) setTipNow(null); else tipTimer.current = setTimeout(() => setTipNow(l), 650) }
+  useEffect(() => () => clearTimeout(tipTimer.current), [])
 
   const rows = COLUMNS.filter((c) => !hidden.has(c.id))
   const phone = (size?.w || 1000) < 640
-  const LANE = phone ? 78 : 168
+  const LANE = phone ? 78 : 200
   const TOP = 48 // period band + year labels
   const BAR = 12 // room for the horizontal scrollbar
   const PAD = 16
@@ -421,10 +424,18 @@ function Overview({ ver, hidden, matches, sel, activeYear, select, selectYear, o
     const lineStep = fs * lh
     const laneH = Math.max(minLane, Math.min(Math.round(lineStep * 3 + 7), Math.floor((avail - rows.length * ROWPAD) / usedLanes)))
     const lines = Math.max(1, Math.min(3, Math.floor((laneH - 4) / lineStep)))
-    const extra = Math.max(0, (avail - usedLanes * laneH - rows.length * ROWPAD) / Math.max(1, rows.length))
-    const rowTop = new Map(), rowHt = new Map()
+    // spare height lifts the shortest rows to one common height (so most rows look alike; busy rows stay taller)
+    const own = new Map(rows.map((c) => [c.id, lanesOf.get(c.id) * laneH + ROWPAD]))
+    const hs = [...own.values()].sort((a, b) => a - b)
+    let level = hs[0] || 0
+    for (let i = 0; i < hs.length; i++) {
+      const rest = avail - hs.slice(i + 1).reduce((a, b) => a + b, 0)
+      const lv = rest / (i + 1)
+      if (lv <= (hs[i + 1] ?? Infinity)) { level = Math.max(hs[i], lv); break }
+    }
+    const rowTop = new Map(), rowHt = new Map(), rowOff = new Map()
     let yy = TOP
-    for (const c of rows) { const h = lanesOf.get(c.id) * laneH + ROWPAD + extra; rowTop.set(c.id, yy); rowHt.set(c.id, h); yy += h }
+    for (const c of rows) { const h = Math.max(own.get(c.id), level); rowTop.set(c.id, yy); rowHt.set(c.id, h); rowOff.set(c.id, (h - own.get(c.id)) / 2); yy += h }
     // each event's line, and for events sharing a year and a row with no free line, side-by-side places in the column
     const slot = new Map()
     const font = `500 ${fs}px ${getComputedStyle(document.body).fontFamily}`
@@ -452,7 +463,7 @@ function Overview({ ver, hidden, matches, sel, activeYear, select, selectYear, o
         need.set(y, { px: Math.max(prev.px, per * n), n: Math.max(prev.n, n) })
       }
     }
-    return { fs, lh, laneH, lines, lanesOf, rowTop, rowHt, extra, slot, need, ROWPAD, contentH: yy + BAR }
+    return { fs, lh, laneH, lines, lanesOf, rowTop, rowHt, rowOff, slot, need, ROWPAD, contentH: yy + BAR }
   }, [size, base, phone]) // eslint-disable-line react-hooks/exhaustive-deps
 
   // widths: every year column, at a zoom
@@ -497,7 +508,7 @@ function Overview({ ver, hidden, matches, sel, activeYear, select, selectYear, o
       const x0 = xOf(er.from), x1 = ERAS[i + 1] ? xOf(ERAS[i + 1].from) : W - PAD
       return { i, x: x0, w: Math.max(0, x1 - x0) }
     })
-    const { slot, rowTop, extra, laneH, ROWPAD } = rowsLay
+    const { slot, rowTop, rowOff, laneH, ROWPAD } = rowsLay
     const placed = new Map()
     for (const e of base.evs) {
       const s = slot.get(e.id), c = at.get(e.y)
@@ -505,7 +516,7 @@ function Overview({ ver, hidden, matches, sel, activeYear, select, selectYear, o
       let bx, bw
       if (endOf(e) > e.y) { bx = c.x + 1; bw = endX(endOf(e)) - c.x - 2 }
       else { const sw = c.w / s.n; bx = c.x + s.sub * sw + 1; bw = sw - 2 }
-      placed.set(e.id, { e, x: bx, w: Math.max(2, bw), top: rowTop.get(e.col) + ROWPAD / 2 + extra / 2 + s.lane * laneH + 1 })
+      placed.set(e.id, { e, x: bx, w: Math.max(2, bw), top: rowTop.get(e.col) + rowOff.get(e.col) + ROWPAD / 2 + s.lane * laneH + 1 })
     }
     // year labels, centred on their columns, thinned out where columns are narrow
     const ticks = []
@@ -558,7 +569,7 @@ function Overview({ ver, hidden, matches, sel, activeYear, select, selectYear, o
   }
   useEffect(report, [zoom, layout]) // eslint-disable-line react-hooks/exhaustive-deps
   const reportFrame = useRef(0)
-  const onScroll = () => { cancelAnimationFrame(reportFrame.current); reportFrame.current = requestAnimationFrame(report) }
+  const onScroll = () => { setTip(null); cancelAnimationFrame(reportFrame.current); reportFrame.current = requestAnimationFrame(report) }
 
   // wheel: up/down and sideways move along the years; ctrl/cmd + wheel or a trackpad pinch zooms
   useEffect(() => {
@@ -577,6 +588,7 @@ function Overview({ ver, hidden, matches, sel, activeYear, select, selectYear, o
   const drag = useRef(null)
   const touches = useRef(new Map())
   const down = (e) => {
+    setTip(null)
     if (e.pointerType === 'touch') {
       touches.current.set(e.pointerId, e.clientX)
       if (touches.current.size === 2) { const [a, b] = [...touches.current.values()]; drag.current = { pinch: Math.abs(a - b) || 1, z: Math.max(zoom, fitZoom), at: (a + b) / 2 - scroller.current.getBoundingClientRect().left } }
@@ -622,12 +634,14 @@ function Overview({ ver, hidden, matches, sel, activeYear, select, selectYear, o
 
   return (
     <div className={`mh-tx${phone ? ' is-phone' : ''}${tall ? ' is-tall' : ''}`} ref={wrap} style={{ '--lane': `${LANE}px`, '--top': `${TOP}px`, '--content-h': `${contentH}px` }}>
-      <div className="mh-tx__lanes" aria-hidden>
+      <div className="mh-tx__lanes">
         <span className="mh-tx__corner">Topics ↓ · Years →</span>
         {rows.map((c) => (
-          <span key={c.id} className={`mh-tx__lane${selE?.col === c.id ? ' is-on' : ''}`} style={{ top: rowTop.get(c.id), height: rowHt.get(c.id), '--c': c.color }} title={`${c.label} · from ${FIRST.get(c.id)} · ${COUNT.get(c.id)} events`}>
-            <i />{phone ? c.short.split(/[ &,:]/)[0] : c.short}{!phone && <small>{COUNT.get(c.id)}</small>}
-          </span>
+          <button type="button" key={c.id} className={`mh-tx__lane${selE?.col === c.id ? ' is-on' : ''}`} style={{ top: rowTop.get(c.id), height: rowHt.get(c.id), '--c': c.color }}
+            onClick={() => { const first = base.evs.find((e) => e.col === c.id && (!matches || matches.has(e.id))) || base.evs.find((e) => e.col === c.id); if (first) select(first.id) }}
+            title={`${c.label} · from ${FIRST.get(c.id)} · ${COUNT.get(c.id)} events. Click for the first one`} aria-label={`${c.label}: go to its first event`}>
+            <i /><em>{phone ? c.short.split(/[ &,:]/)[0] : c.short}</em>{!phone && <small>{COUNT.get(c.id)}</small>}
+          </button>
         ))}
       </div>
       <div className="mh-tx__scroll" ref={scroller} onScroll={onScroll} onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up} onClick={pickYear} onPointerLeave={() => setTip(null)}>
@@ -660,7 +674,7 @@ function Overview({ ver, hidden, matches, sel, activeYear, select, selectYear, o
             return (
               <button key={e.id} id={`mh-ev-${e.id}`} className={cls} style={{ left: l.x, top: l.top, width: l.w, height: laneH - 2, fontSize: fs, lineHeight: lh, '--c': COL.get(e.col).color, '--lines': lines }}
                 onClick={(ev) => { ev.stopPropagation(); if (!drag.current?.moved) { setTip(null); select(e.id) } }}
-                onPointerEnter={() => setTip(l)} onFocus={() => setTip(l)} onBlur={() => setTip(null)} aria-label={`${span(e)}: ${e.t}`}>
+                onPointerEnter={(ev) => { if (ev.pointerType === 'mouse' && !drag.current) setTip(l) }} onPointerLeave={() => setTip(null)} onFocus={() => setTip(l)} onBlur={() => setTip(null)} aria-label={`${span(e)}: ${e.t}`}>
                 <span>{e.t}</span>
               </button>
             )
@@ -672,7 +686,6 @@ function Overview({ ver, hidden, matches, sel, activeYear, select, selectYear, o
               <div className={`mh-tx__tip${left ? ' is-left' : ''}${up ? ' is-up' : ''}`} style={{ left: left ? tip.x + Math.min(tip.w, 40) : tip.x, top: up ? y - 6 : y + laneH + 3, '--c': COL.get(tip.e.col).color }} role="tooltip">
                 <small>{tip.e.d || span(tip.e)} · {COL.get(tip.e.col).short}</small>
                 <strong>{tip.e.t}</strong>
-                <span>{firstSentence(tip.e.w)}</span>
               </div>
             )
           })()}

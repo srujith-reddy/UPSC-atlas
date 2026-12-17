@@ -4357,10 +4357,13 @@ html.pl-locked { overflow: hidden; } /* on html: body is height 100%, so locking
 .mh-tx { position: relative; min-height: 0; height: 100%; overflow: hidden; display: grid; grid-template-columns: var(--lane) minmax(0, 1fr); user-select: none; }
 .mh-tx__lanes { position: relative; border-right: 1px solid var(--line); background: var(--bg); z-index: 3; }
 .mh-tx__corner { position: absolute; left: 10px; right: 6px; top: 16px; font: 600 10.5px var(--sans); color: var(--text-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.mh-tx__lane { position: absolute; left: 0; right: 0; display: flex; align-items: center; gap: 7px; padding: 0 8px 0 12px; border-top: 1px solid color-mix(in srgb, var(--line) 70%, transparent); font: 600 12px var(--sans); color: var(--text-2); white-space: nowrap; overflow: hidden; }
+.mh-tx__lane { all: unset; box-sizing: border-box; cursor: pointer; position: absolute; left: 0; right: 0; display: flex; align-items: center; gap: 7px; padding: 0 8px 0 12px; border-top: 1px solid color-mix(in srgb, var(--line) 70%, transparent); font: 600 12px var(--sans); color: var(--text-2); white-space: nowrap; overflow: hidden; }
+.mh-tx__lane:hover, .mh-tx__lane:focus-visible { color: var(--text); background: color-mix(in srgb, var(--c) 14%, transparent); }
+.mh-tx__lane:focus-visible { box-shadow: inset 2px 0 0 var(--c); }
 .mh-tx__lane.is-on { color: var(--text); background: color-mix(in srgb, var(--c) 10%, transparent); }
 .mh-tx__lane i { flex: none; width: 8px; height: 8px; border-radius: 2px; background: var(--c); }
-.mh-tx__lane small { margin-left: auto; font-weight: 500; font-size: 11px; color: var(--text-3); font-variant-numeric: tabular-nums; }
+.mh-tx__lane em { flex: 1; min-width: 0; font-style: normal; overflow: hidden; text-overflow: ellipsis; }
+.mh-tx__lane small { flex: none; width: 22px; text-align: right; font-weight: 500; font-size: 11px; color: var(--text-3); font-variant-numeric: tabular-nums; }
 .mh-tx__scroll { position: relative; min-width: 0; overflow-x: auto; overflow-y: hidden; overscroll-behavior-x: contain; touch-action: pan-x; cursor: grab; scrollbar-width: thin; }
 .mh-tx__scroll:active { cursor: grabbing; }
 .mh-tx__in { position: relative; height: 100%; }
@@ -4403,12 +4406,12 @@ html.pl-locked { overflow: hidden; } /* on html: body is height 100%, so locking
 .mh-zoomctl input[type="range"] { width: 120px; accent-color: var(--accent); cursor: pointer; }
 .mh-zoomctl__range { min-width: 74px; font: 600 12px var(--sans); color: var(--text); font-variant-numeric: tabular-nums; }
 @media (max-width: 640px) { .mh-zoomctl input[type="range"] { width: 80px; } .mh-zoomctl__lbl { display: none; } }
-.mh-tx__tip { position: absolute; z-index: 10; width: 290px; max-width: 70vw; padding: 9px 11px; border-radius: 10px; background: var(--surface); border: 1px solid var(--line-2); border-left: 3px solid var(--c); box-shadow: 0 14px 34px -14px rgba(0, 0, 0, 0.55); pointer-events: none; display: grid; gap: 3px; white-space: normal; }
+.mh-tx__tip { position: absolute; z-index: 10; width: max-content; max-width: min(300px, 70vw); padding: 9px 11px; border-radius: 10px; background: var(--surface); border: 1px solid var(--line-2); border-left: 3px solid var(--c); box-shadow: 0 14px 34px -14px rgba(0, 0, 0, 0.55); pointer-events: none; display: grid; gap: 3px; white-space: normal; }
 .mh-tx__tip.is-left { transform: translateX(-100%); }
 .mh-tx__tip.is-up { transform: translateY(-100%); }
 .mh-tx__tip.is-left.is-up { transform: translate(-100%, -100%); }
 .mh-tx__tip small { font: 600 11px var(--sans); color: var(--text-3); }
-.mh-tx__tip strong { font-size: 13.5px; line-height: 1.3; }
+.mh-tx__tip strong { font-size: 13px; line-height: 1.3; }
 .mh-tx__tip span { font-size: 12.5px; line-height: 1.45; color: var(--text-2); }
 .mh-tx__empty { position: absolute; left: 50%; top: 45%; transform: translateX(-50%); z-index: 8; }
 .mh-tx.is-phone .mh-tx__lane { padding: 0 5px 0 7px; font-size: 10.5px; gap: 5px; }
