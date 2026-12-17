@@ -1,5 +1,6 @@
 # UPSC CSE Mains General Studies, 2011–2026
 
+For original numbering and complete multipart prompts, use the [year-wise paper archive](year-wise/). The counts below refer to the separate thematic import.
 This offline archive contains **1,183 distinct question texts** from **1,256 listings** on [UPSC PYQ Bank](https://upscpyqbank.com/exams/upsc-cse-mains/). It excludes essays, optionals, model answers and site controls.
 
 | Year | Source listings | Distinct texts | Source |
