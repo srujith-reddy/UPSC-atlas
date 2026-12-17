@@ -32,7 +32,7 @@
 .dfn-bar a span { display: grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: var(--surface-2); font: 600 10.5px var(--label); color: var(--text-3); font-variant-numeric: tabular-nums; }
 .dfn-bar a:hover { color: var(--text); border-color: var(--text-3); }
 .dfn-bar a.is-on { color: var(--text); border-color: color-mix(in srgb, var(--accent) 60%, var(--line)); background: color-mix(in srgb, var(--accent) 14%, var(--bg)); }
-.dfn-bar a.is-on span { background: var(--accent); color: #06140d; }
+.dfn-bar a.is-on span { background: var(--accent-solid); color: var(--on-accent); }
 
 /* ---------------------------------------------------------------- chapters */
 .dfn-sec { padding: 28px 0 8px; scroll-margin-top: 112px; }

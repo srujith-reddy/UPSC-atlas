@@ -4,6 +4,7 @@ import { useAccount } from '../AccountContext.jsx'
 import { loadLeaderboard, loadMyActivity, loadMyCalendar, localActivity } from '../progress.js'
 import { ActivityPanel, toDays } from '../activity/ActivityCalendar.jsx'
 import { unsavedToday } from '../studyTime.js'
+import { OPTIONAL_LITERATURES, OPTIONAL_SUBJECTS } from '../optionals.js'
 
 export default function Account() {
   const { user, loading, configured, recovering } = useAccount()
@@ -154,7 +155,13 @@ function ProfileFields() {
       <Field label="Name"><input name="name" autoComplete="name" required maxLength={100} placeholder="Your name" /></Field>
       <div className="field__row">
         <Field label="UPSC attempts" optional><input name="upscAttempts" type="number" min={0} max={99} step={1} placeholder="0" /></Field>
-        <Field label="Optional subject" optional><input name="optionalSubject" maxLength={100} placeholder="e.g. Geography" /></Field>
+        <Field label="Optional subject" optional>
+          <select name="optionalSubject" defaultValue="">
+            <option value="">Not decided yet</option>
+            <optgroup label="Subjects">{OPTIONAL_SUBJECTS.map((s) => <option key={s}>{s}</option>)}</optgroup>
+            <optgroup label="Literature">{OPTIONAL_LITERATURES.map((s) => <option key={s}>{s}</option>)}</optgroup>
+          </select>
+        </Field>
       </div>
     </>
   )

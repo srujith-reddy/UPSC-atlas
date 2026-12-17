@@ -1,14 +1,16 @@
 import { Link } from 'react-router-dom'
 import Icon from '../icons.jsx'
+import { POLITY_MODULES } from '../data/polity-bank.js'
+import { CoverageBar, sumCoverage, useCoverage } from './coverage.jsx'
 
 const PRACTICE = [
-  { to: '/essentials/maps/india/practice', icon: 'map', title: 'Map practice · India',
+  { to: '/essentials/maps/india/practice', cov: 'map:india:', icon: 'map', title: 'Map practice · India',
     text: 'National parks, tiger reserves, rivers, passes, ranges, dams, power plants, crops and more, on their real boundaries.',
     tags: ['Identify', 'Type it', 'Locate', 'Which state'] },
-  { to: '/essentials/maps/world/practice', icon: 'globe', title: 'Map practice · World',
+  { to: '/essentials/maps/world/practice', cov: 'map:world:', icon: 'globe', title: 'Map practice · World',
     text: 'Countries, oceans, seas, straits, gulfs, rivers, lakes and landforms across the world map.',
     tags: ['Identify', 'Type it', 'Locate'] },
-  { to: '/essentials/practice/polity', icon: 'scale', title: 'Polity Recall',
+  { to: '/essentials/practice/polity', cov: 'polity:', icon: 'scale', title: 'Polity Recall',
     text: 'Articles, landmark Amendments, Parts and Schedules of the Constitution, with your own answer timer.',
     tags: ['390+ questions', 'Timed', 'Review'] },
 ]
@@ -16,6 +18,17 @@ const ELSEWHERE = [
   { to: '/prelims/pyq', icon: 'questions', title: 'Prelims PYQs', text: 'Timed tests from 1991 to 2026, marked the UPSC way.' },
   { to: '/prelims/active-recall', icon: 'recall', title: 'Active Recall', text: 'Chapter-wise questions for every subject.' },
 ]
+
+// Polity chapters are known up front; map topics count once they have been played
+const POLITY_TOTALS = Object.fromEntries(POLITY_MODULES.flatMap((m) => m.chapters.map((c) => [`polity:${m.id}:${c.id}`, c.items.length])))
+
+function HubCoverage({ prefix }) {
+  const cov = useCoverage()
+  const keys = prefix === 'polity:' ? Object.keys(POLITY_TOTALS) : Object.keys(cov).filter((k) => k.startsWith(prefix))
+  const c = sumCoverage(cov, keys, prefix === 'polity:' ? POLITY_TOTALS : {})
+  if (!c.asked) return null
+  return <CoverageBar c={c} label={prefix === 'polity:' ? 'items asked' : `features asked in ${keys.length} played ${keys.length === 1 ? 'topic' : 'topics'}`} />
+}
 
 export default function PracticeHub() {
   return (
@@ -31,6 +44,7 @@ export default function PracticeHub() {
             <span className="practice-card__icon"><Icon name={p.icon} size={22} /></span>
             <span className="practice-card__title">{p.title}</span>
             <span className="practice-card__text">{p.text}</span>
+            <HubCoverage prefix={p.cov} />
             <span className="practice-card__tags">{p.tags.map((t) => <span key={t}>{t}</span>)}</span>
             <span className="practice-card__go">Start <Icon name="arrow" size={16} /></span>
           </Link>

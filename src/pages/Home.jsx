@@ -16,8 +16,9 @@ const PHASES = [
     to: '/mains',
     k: '02',
     title: 'Mains',
-    blurb: 'GS I–IV, Essay and Optional. Answer writing, structure, enrichment.',
-    status: 'Planned',
+    blurb: 'Every GS question since 2011, mapped to syllabus pointers and micro-themes, year by year.',
+    status: 'PYQs live',
+    live: true,
   },
   {
     to: '/essentials',

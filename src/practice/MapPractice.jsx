@@ -9,6 +9,7 @@ import { useTheme } from '../theme.js'
 import Spinner from '../Spinner.jsx'
 import { Chips, CountField, Report, TIME_CHOICES, TimerBar, getBest, useAnswerKeys, useCountdown, useStored } from './kit.jsx'
 import ModeSwitch from '../maps/ModeSwitch.jsx'
+import { CoverageBar, recordAsked, setTotal, sumCoverage, useCoverage } from './coverage.jsx'
 
 const LETTERS = 'ABCD'
 const SKIP_GROUPS = new Set(['Reference lines'])
@@ -100,6 +101,7 @@ function Practice({ region }) {
         effMode === 'state' ? loadFeatures(statesLayer, ctl.signal) : [],
       ])
       if (ctl.signal.aborted) return
+      layers.forEach((l, i) => setTotal(`map:${region}:${l.id}`, new Set(pools[i].map((it) => it.name)).size))
       const stateNames = states.map((s) => s.name).sort((a, b) => a.localeCompare(b))
       const byLayer = new Map(pools.map((p, i) => [layers[i].id, p]))
       let eligible = pools.flat()
@@ -174,7 +176,8 @@ function Practice({ region }) {
                 })}
               </div>
             </div>
-            <TopicPicker topics={topics} picked={picked} onChange={setTopics} disabled={loading} />
+            <TopicPicker topics={topics} picked={picked} onChange={setTopics} disabled={loading} region={region} />
+            <PickedCoverage region={region} picked={picked} />
             {region === 'india' && <StatePicker states={allStates} picked={stateFilter} onChange={setOnlyIn} disabled={loading} />}
             {effMode === 'identify' && <Chips label="Options" value={diff} options={DIFFS} onChange={setDiff} disabled={loading} />}
             <CountField value={count} onChange={setCount} disabled={loading} />
@@ -253,8 +256,24 @@ function StatePicker({ states, picked, onChange, disabled }) {
 }
 
 // Topics: one or more layers, grouped as in the Atlas, with "all" per group
-function TopicPicker({ topics, picked, onChange, disabled }) {
+// how much of the chosen topics has come up in rounds so far (topics count once their features have loaded)
+function PickedCoverage({ region, picked }) {
+  const cov = useCoverage()
+  const keys = picked.map((id) => `map:${region}:${id}`)
+  const c = sumCoverage(cov, keys)
+  if (!c.total) return null
+  const unseen = keys.filter((k) => !cov[k]?.total).length
+  return (
+    <p className="mpx-cov">
+      <CoverageBar c={c} label={`${picked.length === 1 ? 'features' : 'features in these topics'} asked`} />
+      {unseen > 0 && <span>{unseen} {unseen === 1 ? 'topic' : 'topics'} not played yet</span>}
+    </p>
+  )
+}
+
+function TopicPicker({ topics, picked, onChange, disabled, region }) {
   const [open, setOpen] = useState(false)
+  const cov = useCoverage()
   const set = new Set(picked)
   const toggle = (id) => onChange(set.has(id) ? picked.filter((x) => x !== id) : [...picked, id])
   const labels = topics.flatMap((g) => g.items).filter((l) => set.has(l.id))
@@ -291,6 +310,7 @@ function TopicPicker({ topics, picked, onChange, disabled }) {
                     <button key={l.id} type="button" role="checkbox" aria-checked={set.has(l.id)} className={`tp__item${set.has(l.id) ? ' is-on' : ''}`}
                       onClick={() => toggle(l.id)}>
                       <i style={{ background: l.color }} aria-hidden />{l.label}
+                      {cov[`map:${region}:${l.id}`]?.total > 0 && <CoverageBar compact c={sumCoverage(cov, [`map:${region}:${l.id}`])} />}
                       <svg viewBox="0 0 16 16" width="12" height="12" aria-hidden><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg>
                     </button>
                   ))}
@@ -343,6 +363,7 @@ function Play({ run, setRun, round, region }) {
   function check(answer) {
     if (answered) return
     const { correct, points, row } = grade(answer)
+    recordAsked(`map:${region}:${item.layerId}`, item.name, correct)
     setRun((r) => ({ ...r, answer: { ...answer, correct, points }, score: r.score + points, streak: correct ? r.streak + 1 : 0, log: [...r.log, row] }))
   }
   const next = () => setRun((r) => ({ ...r, index: r.index + 1, answer: null, pin: null, path: null, pickedState: null, choice: null, pickedAt: null }))

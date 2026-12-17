@@ -1,0 +1,516 @@
+{
+  "syllabus": "https://www.upsc.gov.in/uploads/2026/05/Civil-Services-Preliminary-Examination-2026-Notice-E.pdf",
+  "themes": [
+    {
+      "id": "mains-architecture-performing-arts-and-material-heritage",
+      "name": "Architecture, performing arts and material heritage",
+      "paper": "GS I",
+      "syllabusSection": "Art and Culture",
+      "count": 26
+    },
+    {
+      "id": "mains-religion-literature-and-cultural-exchange",
+      "name": "Religion, literature and cultural exchange",
+      "paper": "GS I",
+      "syllabusSection": "Art and Culture",
+      "count": 10
+    },
+    {
+      "id": "mains-early-indian-societies-and-historical-sources",
+      "name": "Early Indian societies and historical sources",
+      "paper": "GS I",
+      "syllabusSection": "Art and Culture",
+      "count": 11
+    },
+    {
+      "id": "mains-national-integration-and-state-reorganisation",
+      "name": "National integration and state reorganisation",
+      "paper": "GS I",
+      "syllabusSection": "Post-Independence India",
+      "count": 5
+    },
+    {
+      "id": "mains-revolutions-and-global-political-change",
+      "name": "Revolutions and global political change",
+      "paper": "GS I",
+      "syllabusSection": "World History",
+      "count": 5
+    },
+    {
+      "id": "mains-imperialism-wars-and-decolonisation",
+      "name": "Imperialism, wars and decolonisation",
+      "paper": "GS I",
+      "syllabusSection": "World History",
+      "count": 12
+    },
+    {
+      "id": "mains-colonial-rule-and-its-socioeconomic-impact",
+      "name": "Colonial rule and its socioeconomic impact",
+      "paper": "GS I",
+      "syllabusSection": "Modern Indian History and Freedom Struggle",
+      "count": 21
+    },
+    {
+      "id": "mains-social-reform-and-cultural-awakening",
+      "name": "Social reform and cultural awakening",
+      "paper": "GS I",
+      "syllabusSection": "Modern Indian History and Freedom Struggle",
+      "count": 5
+    },
+    {
+      "id": "mains-nationalism-resistance-and-freedom-movements",
+      "name": "Nationalism, resistance and freedom movements",
+      "paper": "GS I",
+      "syllabusSection": "Modern Indian History and Freedom Struggle",
+      "count": 21
+    },
+    {
+      "id": "mains-location-of-economic-activity-and-trade-geography",
+      "name": "Location of economic activity and trade geography",
+      "paper": "GS I",
+      "syllabusSection": "Geography",
+      "count": 8
+    },
+    {
+      "id": "mains-water-resources-and-river-systems",
+      "name": "Water resources and river systems",
+      "paper": "GS I",
+      "syllabusSection": "Geography",
+      "count": 19
+    },
+    {
+      "id": "mains-resources-minerals-and-energy-geography",
+      "name": "Resources, minerals and energy geography",
+      "paper": "GS I",
+      "syllabusSection": "Geography",
+      "count": 12
+    },
+    {
+      "id": "mains-atmospheric-circulation-and-climatic-patterns",
+      "name": "Atmospheric circulation and climatic patterns",
+      "paper": "GS I",
+      "syllabusSection": "Geography",
+      "count": 20
+    },
+    {
+      "id": "mains-oceanography-and-coastal-processes",
+      "name": "Oceanography and coastal processes",
+      "paper": "GS I",
+      "syllabusSection": "Geography",
+      "count": 5
+    },
+    {
+      "id": "mains-landforms-biomes-and-changing-landscapes",
+      "name": "Landforms, biomes and changing landscapes",
+      "paper": "GS I",
+      "syllabusSection": "Geography",
+      "count": 13
+    },
+    {
+      "id": "mains-health-systems-and-nutrition",
+      "name": "Health systems and nutrition",
+      "paper": "GS II",
+      "syllabusSection": "Governance and Social Justice",
+      "count": 15
+    },
+    {
+      "id": "mains-education-skills-and-human-development",
+      "name": "Education, skills and human development",
+      "paper": "GS II",
+      "syllabusSection": "Governance and Social Justice",
+      "count": 11
+    },
+    {
+      "id": "mains-poverty-hunger-and-social-protection",
+      "name": "Poverty, hunger and social protection",
+      "paper": "GS II",
+      "syllabusSection": "Governance and Social Justice",
+      "count": 11
+    },
+    {
+      "id": "mains-gender-family-and-changing-social-roles",
+      "name": "Gender, family and changing social roles",
+      "paper": "GS I",
+      "syllabusSection": "Indian Society",
+      "count": 25
+    },
+    {
+      "id": "mains-migration-urbanisation-and-demographic-change",
+      "name": "Migration, urbanisation and demographic change",
+      "paper": "GS I",
+      "syllabusSection": "Indian Society",
+      "count": 18
+    },
+    {
+      "id": "mains-diversity-identity-and-social-cohesion",
+      "name": "Diversity, identity and social cohesion",
+      "paper": "GS I",
+      "syllabusSection": "Indian Society",
+      "count": 27
+    },
+    {
+      "id": "mains-caste-tribes-and-social-mobility",
+      "name": "Caste, tribes and social mobility",
+      "paper": "GS I",
+      "syllabusSection": "Indian Society",
+      "count": 9
+    },
+    {
+      "id": "mains-rights-and-inclusion-of-vulnerable-groups",
+      "name": "Rights and inclusion of vulnerable groups",
+      "paper": "GS II",
+      "syllabusSection": "Governance and Social Justice",
+      "count": 11
+    },
+    {
+      "id": "mains-globalisation-and-social-transformation",
+      "name": "Globalisation and social transformation",
+      "paper": "GS I",
+      "syllabusSection": "Indian Society",
+      "count": 6
+    },
+    {
+      "id": "mains-electoral-processes-and-political-representation",
+      "name": "Electoral processes and political representation",
+      "paper": "GS II",
+      "syllabusSection": "Constitution and Polity",
+      "count": 18
+    },
+    {
+      "id": "mains-local-democracy-and-devolution",
+      "name": "Local democracy and devolution",
+      "paper": "GS II",
+      "syllabusSection": "Constitution and Polity",
+      "count": 9
+    },
+    {
+      "id": "mains-federal-balance-and-intergovernmental-relations",
+      "name": "Federal balance and intergovernmental relations",
+      "paper": "GS II",
+      "syllabusSection": "Constitution and Polity",
+      "count": 15
+    },
+    {
+      "id": "mains-judicial-independence-and-access-to-justice",
+      "name": "Judicial independence and access to justice",
+      "paper": "GS II",
+      "syllabusSection": "Constitution and Polity",
+      "count": 25
+    },
+    {
+      "id": "mains-legislatures-and-executive-accountability",
+      "name": "Legislatures and executive accountability",
+      "paper": "GS II",
+      "syllabusSection": "Constitution and Polity",
+      "count": 25
+    },
+    {
+      "id": "mains-participation-and-civil-society",
+      "name": "Participation and civil society",
+      "paper": "GS II",
+      "syllabusSection": "Governance and Social Justice",
+      "count": 15
+    },
+    {
+      "id": "mains-administrative-reform-and-public-service-delivery",
+      "name": "Administrative reform and public service delivery",
+      "paper": "GS II",
+      "syllabusSection": "Governance and Social Justice",
+      "count": 11
+    },
+    {
+      "id": "mains-openness-digital-governance-and-accountability",
+      "name": "Openness, digital governance and accountability",
+      "paper": "GS II",
+      "syllabusSection": "Governance and Social Justice",
+      "count": 31
+    },
+    {
+      "id": "mains-policy-implementation-and-welfare-outcomes",
+      "name": "Policy implementation and welfare outcomes",
+      "paper": "GS II",
+      "syllabusSection": "Governance and Social Justice",
+      "count": 9
+    },
+    {
+      "id": "mains-oversight-regulatory-and-constitutional-bodies",
+      "name": "Oversight, regulatory and constitutional bodies",
+      "paper": "GS II",
+      "syllabusSection": "Constitution and Polity",
+      "count": 13
+    },
+    {
+      "id": "mains-constitutional-design-rights-and-safeguards",
+      "name": "Constitutional design, rights and safeguards",
+      "paper": "GS II",
+      "syllabusSection": "Constitution and Polity",
+      "count": 13
+    },
+    {
+      "id": "mains-multilateral-institutions-and-global-governance",
+      "name": "Multilateral institutions and global governance",
+      "paper": "GS II",
+      "syllabusSection": "International Relations",
+      "count": 8
+    },
+    {
+      "id": "mains-neighbourhood-and-cross-border-relations",
+      "name": "Neighbourhood and cross-border relations",
+      "paper": "GS II",
+      "syllabusSection": "International Relations",
+      "count": 26
+    },
+    {
+      "id": "mains-regional-blocs-and-strategic-partnerships",
+      "name": "Regional blocs and strategic partnerships",
+      "paper": "GS II",
+      "syllabusSection": "International Relations",
+      "count": 18
+    },
+    {
+      "id": "mains-indian-diaspora-and-overseas-interests",
+      "name": "Indian diaspora and overseas interests",
+      "paper": "GS II",
+      "syllabusSection": "International Relations",
+      "count": 5
+    },
+    {
+      "id": "mains-foreign-policy-and-changing-world-order",
+      "name": "Foreign policy and changing world order",
+      "paper": "GS II",
+      "syllabusSection": "International Relations",
+      "count": 30
+    },
+    {
+      "id": "mains-agrarian-structure-and-land-reforms",
+      "name": "Agrarian structure and land reforms",
+      "paper": "GS III",
+      "syllabusSection": "Agriculture and Food Processing",
+      "count": 8
+    },
+    {
+      "id": "mains-agricultural-markets-and-food-security",
+      "name": "Agricultural markets and food security",
+      "paper": "GS III",
+      "syllabusSection": "Agriculture and Food Processing",
+      "count": 18
+    },
+    {
+      "id": "mains-food-processing-and-allied-activities",
+      "name": "Food processing and allied activities",
+      "paper": "GS III",
+      "syllabusSection": "Agriculture and Food Processing",
+      "count": 7
+    },
+    {
+      "id": "mains-cropping-systems-farm-productivity-and-irrigation",
+      "name": "Cropping systems, farm productivity and irrigation",
+      "paper": "GS III",
+      "syllabusSection": "Agriculture and Food Processing",
+      "count": 33
+    },
+    {
+      "id": "mains-infrastructure-financing-and-connectivity",
+      "name": "Infrastructure financing and connectivity",
+      "paper": "GS III",
+      "syllabusSection": "Industry, Infrastructure and Investment",
+      "count": 16
+    },
+    {
+      "id": "mains-government-finances-and-taxation",
+      "name": "Government finances and taxation",
+      "paper": "GS III",
+      "syllabusSection": "Economy and Budgeting",
+      "count": 15
+    },
+    {
+      "id": "mains-money-credit-and-inflation",
+      "name": "Money, credit and inflation",
+      "paper": "GS III",
+      "syllabusSection": "Economy and Budgeting",
+      "count": 13
+    },
+    {
+      "id": "mains-liberalisation-trade-and-industrial-policy",
+      "name": "Liberalisation, trade and industrial policy",
+      "paper": "GS III",
+      "syllabusSection": "Industry, Infrastructure and Investment",
+      "count": 20
+    },
+    {
+      "id": "mains-employment-and-inclusive-growth",
+      "name": "Employment and inclusive growth",
+      "paper": "GS III",
+      "syllabusSection": "Economy and Budgeting",
+      "count": 22
+    },
+    {
+      "id": "mains-growth-planning-and-structural-change",
+      "name": "Growth, planning and structural change",
+      "paper": "GS III",
+      "syllabusSection": "Economy and Budgeting",
+      "count": 16
+    },
+    {
+      "id": "mains-space-exploration-and-satellite-applications",
+      "name": "Space exploration and satellite applications",
+      "paper": "GS III",
+      "syllabusSection": "Science and Technology",
+      "count": 17
+    },
+    {
+      "id": "mains-digital-technology-ai-and-computing",
+      "name": "Digital technology, AI and computing",
+      "paper": "GS III",
+      "syllabusSection": "Science and Technology",
+      "count": 11
+    },
+    {
+      "id": "mains-biotechnology-health-and-life-sciences",
+      "name": "Biotechnology, health and life sciences",
+      "paper": "GS III",
+      "syllabusSection": "Science and Technology",
+      "count": 19
+    },
+    {
+      "id": "mains-energy-materials-and-nuclear-technology",
+      "name": "Energy, materials and nuclear technology",
+      "paper": "GS III",
+      "syllabusSection": "Science and Technology",
+      "count": 19
+    },
+    {
+      "id": "mains-innovation-indigenous-technology-and-applications",
+      "name": "Innovation, indigenous technology and applications",
+      "paper": "GS III",
+      "syllabusSection": "Science and Technology",
+      "count": 18
+    },
+    {
+      "id": "mains-pollution-waste-and-environmental-health",
+      "name": "Pollution, waste and environmental health",
+      "paper": "GS III",
+      "syllabusSection": "Environment",
+      "count": 15
+    },
+    {
+      "id": "mains-climate-mitigation-and-adaptation",
+      "name": "Climate mitigation and adaptation",
+      "paper": "GS III",
+      "syllabusSection": "Environment",
+      "count": 17
+    },
+    {
+      "id": "mains-biodiversity-habitats-and-conservation",
+      "name": "Biodiversity, habitats and conservation",
+      "paper": "GS III",
+      "syllabusSection": "Environment",
+      "count": 12
+    },
+    {
+      "id": "mains-environmental-governance-and-sustainability",
+      "name": "Environmental governance and sustainability",
+      "paper": "GS III",
+      "syllabusSection": "Environment",
+      "count": 16
+    },
+    {
+      "id": "mains-hazard-vulnerability-and-risk-reduction",
+      "name": "Hazard vulnerability and risk reduction",
+      "paper": "GS III",
+      "syllabusSection": "Disaster Management",
+      "count": 30
+    },
+    {
+      "id": "mains-cyber-threats-and-information-security",
+      "name": "Cyber threats and information security",
+      "paper": "GS III",
+      "syllabusSection": "Internal Security",
+      "count": 19
+    },
+    {
+      "id": "mains-organised-crime-and-illicit-finance",
+      "name": "Organised crime and illicit finance",
+      "paper": "GS III",
+      "syllabusSection": "Internal Security",
+      "count": 7
+    },
+    {
+      "id": "mains-national-security-borders-and-security-forces",
+      "name": "National security, borders and security forces",
+      "paper": "GS III",
+      "syllabusSection": "Internal Security",
+      "count": 19
+    },
+    {
+      "id": "mains-extremism-terrorism-and-development",
+      "name": "Extremism, terrorism and development",
+      "paper": "GS III",
+      "syllabusSection": "Internal Security",
+      "count": 20
+    },
+    {
+      "id": "mains-ethical-decision-making-in-case-studies",
+      "name": "Ethical decision-making in case studies",
+      "paper": "GS IV",
+      "syllabusSection": "Case Studies",
+      "count": 7
+    },
+    {
+      "id": "mains-emotional-intelligence-in-practice",
+      "name": "Emotional intelligence in practice",
+      "paper": "GS IV",
+      "syllabusSection": "Emotional Intelligence",
+      "count": 9
+    },
+    {
+      "id": "mains-probity-corruption-and-public-trust",
+      "name": "Probity, corruption and public trust",
+      "paper": "GS IV",
+      "syllabusSection": "Probity in Governance",
+      "count": 28
+    },
+    {
+      "id": "mains-attitudes-influence-and-persuasion",
+      "name": "Attitudes, influence and persuasion",
+      "paper": "GS IV",
+      "syllabusSection": "Attitude",
+      "count": 8
+    },
+    {
+      "id": "mains-conflicts-of-interest-and-administrative-ethics",
+      "name": "Conflicts of interest and administrative ethics",
+      "paper": "GS IV",
+      "syllabusSection": "Ethics in Public Administration",
+      "count": 37
+    },
+    {
+      "id": "mains-integrity-and-foundational-service-values",
+      "name": "Integrity and foundational service values",
+      "paper": "GS IV",
+      "syllabusSection": "Aptitude and Civil Service Values",
+      "count": 24
+    },
+    {
+      "id": "mains-moral-thinkers-and-interpretation-of-quotations",
+      "name": "Moral thinkers and interpretation of quotations",
+      "paper": "GS IV",
+      "syllabusSection": "Moral Thinkers and Philosophers",
+      "count": 35
+    },
+    {
+      "id": "mains-human-values-and-ethical-reasoning",
+      "name": "Human values and ethical reasoning",
+      "paper": "GS IV",
+      "syllabusSection": "Ethics and Human Values",
+      "count": 29
+    },
+    {
+      "id": "mains-legacy-general-awareness-outside-the-current-syllabus",
+      "name": "Legacy general awareness outside the current syllabus",
+      "paper": null,
+      "syllabusSection": null,
+      "count": 2
+    }
+  ]
+}

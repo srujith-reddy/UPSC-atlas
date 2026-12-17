@@ -145,7 +145,7 @@ export function ActivityPanel({ days, extraToday = 0, error }) {
         </dl>
       </div>
       <div className="act__map"><Heatmap days={all} /></div>
-      <p className="lb__note">A day is active when you answer a PYQ, finish a test or Practice round, view Active Recall, update a planner topic, or study here for 5 minutes. Time counts while UPSCAtlas is open and you are using it; it pauses after 2 idle minutes. Consistency is the share of the last 30 days you were active.</p>
+      <p className="lb__note">A day is active when you answer a PYQ, finish a test or Practice round, view Active Recall, update a planner topic, or study here for 5 minutes. Study time counts reading only: time on a study page once you have stayed 10 seconds, not while scrolling or moving between pages, and not on the home, account or group pages; it pauses after 2 idle minutes. Consistency is the share of the last 30 days you were active.</p>
     </section>
   )
 }

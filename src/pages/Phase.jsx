@@ -18,20 +18,6 @@ const CONTENT = {
         text: 'Chapter-by-chapter questions to test yourself, so revision sticks instead of fading.' },
     ],
   },
-  mains: {
-    title: 'Mains',
-    lede: 'Descriptive-stage preparation: depth, structure and answer writing.',
-    modules: [
-      { label: 'GS I–IV syllabus tracker', icon: 'target', text: 'Tick off topics across the four General Studies papers.' },
-      { label: 'Essay', icon: 'essay', text: 'Themes, structures and past essay topics.' },
-      { label: 'Optional subject', icon: 'layers', text: 'Syllabus and question trends for your optional.' },
-      { label: 'Answer-writing practice', icon: 'pen', text: 'Past questions with frameworks for writing answers.' },
-    ],
-    live: [
-      { label: 'Mains syllabus', to: '/prelims/syllabus?stage=mains', note: 'Live', icon: 'book',
-        text: 'The official GS I–IV, Essay and Optional syllabus is already available.' },
-    ],
-  },
 }
 
 export default function Phase({ phase }) {

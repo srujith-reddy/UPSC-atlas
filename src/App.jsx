@@ -42,11 +42,12 @@ const ModernTimeline = lazy(() => import('./history/ModernTimeline.jsx'))
 const DefencePage = lazy(() => import('./defence/DefencePage.jsx'))
 const Planner = lazy(() => import('./planner/Planner.jsx'))
 const NotesPage = lazy(() => import('./notes/NotesPage.jsx'))
+const MainsPage = lazy(() => import('./mains/MainsPage.jsx'))
 const GroupsPage = lazy(() => import('./groups/GroupsPage.jsx'))
 
 const NAV = [
   { to: '/prelims', label: 'Prelims', hint: 'PYQs, tests, elimination tricks, planner' },
-  { to: '/mains', label: 'Mains', hint: 'GS I–IV, Essay and Optional syllabus' },
+  { to: '/mains', label: 'Mains', hint: 'GS PYQs 2011–2026 by syllabus, year, theme and subject' },
   { to: '/essentials', label: 'Essentials', hint: 'Maps, timelines, practice' },
   { to: '/notes', label: 'Notes', hint: 'Your notes and mistakes notebook' },
   { to: '/groups', label: 'Groups', hint: 'Private study groups: progress and resources' },
@@ -150,7 +151,7 @@ export default function App() {
           <Route path="/groups/join/:code" element={<Suspense fallback={<PageLoader label="Opening the invite…" />}><GroupsPage view="join" /></Suspense>} />
           <Route path="/groups/:id" element={<Suspense fallback={<PageLoader label="Loading the group…" />}><GroupsPage view="group" /></Suspense>} />
           <Route path="/about" element={<About />} />
-          <Route path="/mains" element={<Phase phase="mains" />} />
+          <Route path="/mains" element={<Suspense fallback={<PageLoader label="Loading Mains questions…" />}><MainsPage /></Suspense>} />
           <Route path="/essentials" element={<Essentials />} />
           <Route path="/essentials/practice" element={<PracticeHub />} />
           <Route path="/essentials/practice/polity" element={<Suspense fallback={<PageLoader label="Loading Polity Recall…" />}><PolityPractice /></Suspense>} />

@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { POLITY_MODULES, CONSTITUTION_PDF } from '../data/polity-bank.js'
 import { shuffle } from '../shuffle.js'
+import { CoverageBar, recordAsked, sumCoverage, useCoverage } from './coverage.jsx'
 import { Chips, CountField, Report, TIME_CHOICES, TimerBar, getBest, useAnswerKeys, useCountdown, useStored } from './kit.jsx'
 
 const STYLES = [['mixed', 'Mixed'], ['forward', 'Find the Article'], ['reverse', 'Find the provision']]
@@ -28,7 +29,7 @@ function buildRound(module, chapters, { count, style }) {
       const others = lookAlikes(ch.items, i)
       const opts = shuffle([item, ...others])
       qs.push({
-        id: `${ch.id}:${answer}:${i}`, chapter: ch.name, answer, provision, meta, reverse,
+        id: `${ch.id}:${answer}:${i}`, chapter: ch.name, chId: ch.id, answer, provision, meta, reverse,
         prompt: reverse ? module.reverse(answer) : module.ask,
         statement: reverse ? answerText(module, answer) : provision,
         options: opts.map(([a, p]) => (reverse ? p : answerText(module, a))),
@@ -85,11 +86,12 @@ export default function PolityPractice() {
           <div className="px-sets">
             {module.chapters.length > 1 && (
               <SetCard title={`All ${module.name}`} sub={`${module.chapters.length} chapters mixed`} id={`polity:${module.id}:all`}
-                n={module.chapters.reduce((a, c) => a + c.items.length, 0)} featured onClick={() => start(module.chapters)} />
+                n={module.chapters.reduce((a, c) => a + c.items.length, 0)} featured onClick={() => start(module.chapters)}
+                coverage={module.chapters.map((c) => [`polity:${module.id}:${c.id}`, c.items.length])} />
             )}
             {module.chapters.map((ch) => (
               <SetCard key={ch.id} title={ch.name} sub={ch.range} n={ch.items.length} id={`polity:${module.id}:${ch.id}`}
-                onClick={() => start([ch])} />
+                onClick={() => start([ch])} coverage={[[`polity:${module.id}:${ch.id}`, ch.items.length]]} />
             ))}
           </div>
         </>
@@ -110,8 +112,10 @@ export default function PolityPractice() {
   )
 }
 
-function SetCard({ title, sub, n, id, onClick, featured }) {
+function SetCard({ title, sub, n, id, onClick, featured, coverage }) {
   const best = useMemo(() => getBest(id), [id])
+  const cov = useCoverage()
+  const c = sumCoverage(cov, coverage.map(([k]) => k), Object.fromEntries(coverage))
   return (
     <button type="button" className={`px-set${featured ? ' px-set--all' : ''}`} onClick={onClick}>
       <span className="px-set__title">{title}</span>
@@ -120,6 +124,7 @@ function SetCard({ title, sub, n, id, onClick, featured }) {
         {best != null ? <span className="px-set__best">Best {best}%</span> : <span className="px-set__new">Not played yet</span>}
         <span className="px-set__go" aria-hidden>Start →</span>
       </span>
+      {c.asked > 0 && <CoverageBar c={c} />}
     </button>
   )
 }
@@ -142,6 +147,7 @@ function Round({ run, setRun, module, seconds }) {
     const bonus = correct && timed && ms != null ? Math.round(5 * Math.max(0, 1 - ms / (seconds * 1000))) : 0
     const points = pick == null ? (timed && !skip ? -3 : 0) : correct ? 10 + bonus : -3
     setResult({ pick, correct, points, skip })
+    recordAsked(`polity:${module.id}:${q.chId}`, q.id, correct)
     const row = {
       question: q, q: q.reverse ? q.prompt : `${q.prompt} ${q.statement}`,
       given: pick == null ? null : q.options[pick], expected: q.options[q.correctIndex], correct, ms, points,

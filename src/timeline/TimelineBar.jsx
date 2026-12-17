@@ -304,22 +304,84 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
     el.addEventListener('wheel', h, { passive: false })
     return () => el.removeEventListener('wheel', h)
   }, [width, setView]) // eslint-disable-line react-hooks/exhaustive-deps
-  const onDown = (e) => { if (e.button === 0) drag.current = { x: e.clientX, y: e.clientY, top: body.current.scrollTop, v: [v0, v1], moved: false } }
+  // Mouse: drag moves through time sideways and between regions up and down. Touch: a sideways swipe moves through
+  // time and keeps gliding after a flick; an up/down swipe scrolls the regions natively (touch-action: pan-y);
+  // two fingers pinch to zoom around the pinch. View updates are batched to one per frame.
+  const touches = useRef(new Map())
+  const glide = useRef(0)
+  const frame = useRef({ id: 0, next: null })
+  const viewSoon = (next) => {
+    frame.current.next = next
+    if (!frame.current.id) frame.current.id = requestAnimationFrame(() => { frame.current.id = 0; setView(frame.current.next) })
+  }
+  useEffect(() => () => { cancelAnimationFrame(glide.current); cancelAnimationFrame(frame.current.id) }, [])
+  const fracAt = (x) => Math.min(Math.max(x - body.current.getBoundingClientRect().left - LABEL_W, 0), width) / width
+  const startPinch = () => {
+    const [p, q] = [...touches.current.values()]
+    drag.current = { pinch: true, d0: Math.hypot(p.x - q.x, p.y - q.y) || 1, frac: fracAt((p.x + q.x) / 2), v: [v0, v1], moved: true }
+  }
+  const onDown = (e) => {
+    cancelAnimationFrame(glide.current)
+    const touch = e.pointerType === 'touch'
+    if (touch) {
+      touches.current.set(e.pointerId, { x: e.clientX, y: e.clientY })
+      if (touches.current.size === 2) { startPinch(); return }
+    }
+    if (e.button === 0) drag.current = { x: e.clientX, y: e.clientY, top: body.current.scrollTop, v: [v0, v1], moved: false, touch, trail: [[e.clientX, e.timeStamp]] }
+  }
   const onMove = (e) => {
     const r = body.current.getBoundingClientRect()
     const px = e.clientX - r.left - LABEL_W
-    setCursor(px >= 0 && px <= width ? px : null)
+    if (e.pointerType !== 'touch') setCursor(px >= 0 && px <= width ? px : null)
     if (tip) setTip((t) => t && { ...t, x: e.clientX - wrap.current.getBoundingClientRect().left, y: e.clientY - wrap.current.getBoundingClientRect().top })
-    if (!drag.current) return
-    const dx = e.clientX - drag.current.x, dy = e.clientY - drag.current.y
-    if (Math.abs(dx) > 3 || Math.abs(dy) > 3) drag.current.moved = true
-    // sideways drag moves through time, up/down drag moves between the regions
-    const [a, b] = drag.current.v
+    if (touches.current.has(e.pointerId)) touches.current.set(e.pointerId, { x: e.clientX, y: e.clientY })
+    const d = drag.current
+    if (!d) return
+    if (d.pinch) {
+      if (touches.current.size < 2) return
+      const [p, q] = [...touches.current.values()]
+      const [a, b] = d.v
+      const at = a + d.frac * (b - a)
+      const span = Math.min(1, Math.max(0.006, (b - a) * (d.d0 / (Math.hypot(p.x - q.x, p.y - q.y) || 1))))
+      const n0 = Math.min(Math.max(at - d.frac * span, 0), 1 - span)
+      viewSoon([n0, n0 + span])
+      return
+    }
+    const dx = e.clientX - d.x, dy = e.clientY - d.y
+    if (Math.abs(dx) > 3 || Math.abs(dy) > 3) d.moved = true
+    const [a, b] = d.v
     const n0 = Math.min(Math.max(a + (-dx / width) * (b - a), 0), 1 - (b - a))
-    setView([n0, n0 + (b - a)])
-    body.current.scrollTop = drag.current.top - dy
+    viewSoon([n0, n0 + (b - a)])
+    if (!d.touch) body.current.scrollTop = d.top - dy // touch scrolls up and down natively
+    d.trail.push([e.clientX, e.timeStamp])
+    if (d.trail.length > 6) d.trail.shift()
   }
-  const onUp = () => { setTimeout(() => { drag.current = null }, 0) }
+  const onUp = (e) => {
+    const d = drag.current
+    if (e?.pointerId != null) touches.current.delete(e.pointerId)
+    // a pinch that loses a finger carries on as a swipe with the one left
+    if (d?.pinch && touches.current.size === 1) {
+      const [p] = [...touches.current.values()]
+      drag.current = { x: p.x, y: p.y, top: body.current.scrollTop, v: frame.current.next || [v0, v1], moved: true, touch: true, trail: [] }
+      return
+    }
+    // a flick keeps moving and slows down
+    if (d && !d.pinch && d.touch && e?.type === 'pointerup' && d.trail.length > 1) {
+      const [x0, t0] = d.trail[0], [x1, t1] = d.trail[d.trail.length - 1]
+      let vel = t1 > t0 && e?.timeStamp - t1 < 80 ? (x1 - x0) / (t1 - t0) : 0 // px per ms
+      if (Math.abs(vel) > 0.25) {
+        let last = performance.now()
+        const run = (now) => {
+          const dt = Math.min(48, now - last); last = now
+          panBy((-vel * dt) / width)
+          vel *= Math.pow(0.94, dt / 16)
+          glide.current = Math.abs(vel) > 0.03 ? requestAnimationFrame(run) : 0
+        }
+        glide.current = requestAnimationFrame(run)
+      }
+    }
+    setTimeout(() => { drag.current = null }, 0)
+  }
   const onLeave = () => { onUp(); setCursor(null); setTip(null) }
   const click = (fn) => () => { if (!drag.current?.moved) fn() }
   const showTip = (e, content) => {
@@ -515,7 +577,7 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
         </g>
       </svg>
 
-      <div className="tl__body" ref={body} onPointerDown={onDown} onPointerMove={onMove} onPointerUp={onUp} onPointerLeave={onLeave}>
+      <div className="tl__body" ref={body} onPointerDown={onDown} onPointerMove={onMove} onPointerUp={onUp} onPointerCancel={onUp} onPointerLeave={onLeave}>
         <svg width={width + LABEL_W} height={height} className="tl__svg" style={{ '--fs': `${S.fs}px`, '--efs': `${S.efs || S.fs}px` }}>
           <defs>
             {LINK_TYPES.map((t) => (

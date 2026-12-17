@@ -1,13 +1,21 @@
 import { useEffect } from 'react'
 import { supabase } from './supabase.js'
 
-// Time spent studying, for signed-in users: counted while a UPSCAtlas tab is visible and the user has clicked,
-// typed, scrolled or touched it in the last 2 minutes (a tab left open does not count). Seconds pile up per local
-// day in this browser and are sent to the account about once a minute (add_study_time in supabase/schema.sql).
+// Reading time, for signed-in users. A second counts only when all of these hold:
+//  - the page is a study page (not home, the section hubs, account, groups or about),
+//  - the tab is visible and the user did something on it (click, key, touch, mouse, scroll) in the last 2 minutes,
+//  - the page has been still for 3 seconds: no scrolling, and not just opened (moving around is not reading),
+//  - the user has stayed on this page for 10 still seconds: shorter visits, passing through sections, are dropped.
+// Seconds pile up per local day in this browser and are sent to the account about once a minute
+// (add_study_time in supabase/schema.sql).
 
-const TICK = 5 // seconds
+const TICK = 1 // seconds
 const IDLE = 120_000 // ms without input before the clock pauses
+const STILL = 3_000 // ms after a scroll or a page change before reading counts again
+const DWELL = 10 // still seconds on a page before any of its time counts
 const FLUSH = 60_000
+// pages that are not reading: home, hubs, account, groups, about
+const NOT_STUDY = /^\/(?:|prelims|essentials|essentials\/practice|essentials\/games|essentials\/maps|account|about|groups(?:\/.*)?)\/?$/
 
 export const localDay = (d = new Date()) => {
   const z = new Date(d.getTime() - d.getTimezoneOffset() * 60000)
@@ -26,17 +34,30 @@ export function useStudyTimer(uid) {
   useEffect(() => {
     if (!uid || !supabase) return
     let lastInput = Date.now()
+    let lastMove = Date.now() // last scroll or page change
+    let path = window.location.pathname
+    let held = 0 // still seconds on this page not yet counted (until DWELL is reached)
     let sending = false
     const onInput = () => { lastInput = Date.now() }
-    const events = ['pointerdown', 'keydown', 'scroll', 'wheel', 'touchstart', 'mousemove']
-    events.forEach((e) => window.addEventListener(e, onInput, { passive: true, capture: true }))
+    const onScroll = () => { lastInput = Date.now(); lastMove = Date.now() }
+    const inputs = ['pointerdown', 'keydown', 'touchstart', 'mousemove']
+    const scrolls = ['scroll'] // real scrolling only: zooming or dragging a map is not scrolling
+    inputs.forEach((e) => window.addEventListener(e, onInput, { passive: true, capture: true }))
+    scrolls.forEach((e) => window.addEventListener(e, onScroll, { passive: true, capture: true }))
 
-    const tick = setInterval(() => {
-      if (document.visibilityState !== 'visible' || Date.now() - lastInput > IDLE) return
+    const add = (n) => {
       const p = readPending(uid)
       const d = localDay()
-      p[d] = (p[d] || 0) + TICK
+      p[d] = (p[d] || 0) + n
       writePending(uid, p)
+    }
+    const tick = setInterval(() => {
+      const now = Date.now()
+      if (window.location.pathname !== path) { path = window.location.pathname; held = 0; lastMove = now; return }
+      if (document.visibilityState !== 'visible' || now - lastInput > IDLE || now - lastMove < STILL) return
+      if (NOT_STUDY.test(path)) return
+      if (held < DWELL) { held += TICK; if (held >= DWELL) add(held); return }
+      add(TICK)
     }, TICK * 1000)
 
     async function flush() {
@@ -70,7 +91,8 @@ export function useStudyTimer(uid) {
     return () => {
       clearInterval(tick); clearInterval(every)
       document.removeEventListener('visibilitychange', onHide)
-      events.forEach((e) => window.removeEventListener(e, onInput, { capture: true }))
+      inputs.forEach((e) => window.removeEventListener(e, onInput, { capture: true }))
+      scrolls.forEach((e) => window.removeEventListener(e, onScroll, { capture: true }))
     }
   }, [uid])
 }

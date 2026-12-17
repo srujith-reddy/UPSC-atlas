@@ -1,6 +1,7 @@
 import { createContext, useContext, useEffect, useRef, useState } from 'react'
 import { supabase } from './supabase.js'
 import { syncLocalRecall } from './progress.js'
+import { isOptionalSubject } from './optionals.js'
 
 // Accounts run on Supabase: Supabase Auth handles sign-up, passwords and email verification, and the
 // practice / tests tables (supabase/schema.sql) keep each user's progress behind row level security.
@@ -16,7 +17,7 @@ function readProfile(body) {
   const name = typeof body?.name === 'string' ? body.name.trim() : ''
   const subject = typeof body?.optionalSubject === 'string' ? body.optionalSubject.trim() : ''
   const attempts = body?.upscAttempts === '' || body?.upscAttempts == null ? null : Number(body.upscAttempts)
-  if (!name || name.length > 100 || subject.length > 100 ||
+  if (!name || name.length > 100 || (subject && !isOptionalSubject(subject)) ||
       (attempts !== null && (!Number.isInteger(attempts) || attempts < 0 || attempts > 99))) return null
   return { name, upscAttempts: attempts, optionalSubject: subject || null }
 }

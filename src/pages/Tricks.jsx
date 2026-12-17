@@ -165,12 +165,6 @@ export default function Tricks() {
       {data.combine && <Combine c={data.combine} />}
       {data.combine?.marks && <Marks m={data.combine.marks} score={data.combine.score_wording} />}
       {data.combine?.knowledge && <Knowledge k={data.combine.knowledge} use={data.combine.marks?.groups?.use?.cut?.per10} />}
-      {data.combine?.knowledge?.fill && (
-        <section className="tkl__marks" id="lean-true">
-          <h2 className="tk__h2">Know some statements, guess the rest as true: does it work?</h2>
-          <LeanTrue f={data.combine.knowledge.fill} base={meta.base_true} />
-        </section>
-      )}
       {data.combine?.knowledge?.feel && <Feel f={data.combine.knowledge.feel} />}
       <IfUpscChanges ext={ext} scoreByYear={data.combine?.score_by_year} base={meta.base_true} />
 
@@ -209,14 +203,12 @@ export default function Tricks() {
 
 function BySubject({ data, sorted, subject, setSubject, cardProps }) {
   const marks = data.combine?.marks?.by_subject || []
-  const fill = data.combine?.knowledge?.fill?.by_subject || []
   const count = {}
   for (const t of data.tricks) for (const [s, n] of t.by_subject || []) if (s !== 'Misc' && n >= 3) count[s] = (count[s] || 0) + 1
   for (const t of data.tricks) for (const s of t.subjects || []) if (!(t.by_subject || []).some(([x]) => x === s)) count[s] = (count[s] || 0) + 1
   const subjects = Object.keys(count).sort((a, b) => count[b] - count[a])
   const cur = subjects.includes(subject) ? subject : subjects[0]
   const m = marks.find((r) => r.subject === cur)
-  const lean = fill.find((r) => r.subject === cur)
   const sign = (v) => (v > 0 ? `+${v.toFixed(1)}` : v.toFixed(1))
   const here = sorted.map((t) => {
     const rec = (t.by_subject || []).find(([s]) => s === cur)
@@ -226,7 +218,6 @@ function BySubject({ data, sorted, subject, setSubject, cardProps }) {
   }).filter(Boolean)
   const groups = TABS.map((g) => ({ ...g, items: here.filter((x) => VERDICT[x.t.verdict].group === g.id) })).filter((g) => g.items.length)
   const best = here.filter((x) => VERDICT[x.t.verdict].group === 'use' && x.sub && x.sub[1] >= 15).sort((a, b) => b.sub[2] - a.sub[2])[0]
-  const leanWay = lean && (lean.true.per10 - lean.random.per10 >= 0.8 ? 'true' : lean.false.per10 - lean.random.per10 >= 0.8 ? 'false' : 'none')
   return (
     <div className="tkb">
       <div className="tkb__chips" role="tablist" aria-label="Subjects">
@@ -246,10 +237,6 @@ function BySubject({ data, sorted, subject, setSubject, cardProps }) {
             <div className={m.skip.per10 > 0.5 ? 'is-p' : m.skip.per10 < 0 ? 'is-m' : ''}><b>{sign(m.skip.per10)}</b>
               <span>from the last resorts<small>{m.skip.questions} questions</small></span></div>
           )}
-          {leanWay && (
-            <div className={leanWay === 'none' ? '' : 'is-p'}><b>{leanWay === 'true' ? 'Lean true' : leanWay === 'false' ? 'Lean false' : 'No lean'}</b>
-              <span>for statements you don’t know, once one is sure<small><a href="#lean-true">see “Guess the rest as true”</a></small></span></div>
-          )}
         </div>
         {best && <p className="tk__note">Strongest here: <b>{best.t.title}</b>, right {Math.round(best.sub[2])}% of {best.sub[1]} times in {cur}.</p>}
       </div>
@@ -265,155 +252,6 @@ function BySubject({ data, sorted, subject, setSubject, cardProps }) {
         Tricks UPSC has not used in {cur} are left out. Switch to “By result” to see all {data.tricks.length}.
       </p>
     </div>
-  )
-}
-
-// knowledge plus "lean true": you are sure of some statements and call the rest true. Does it pay?
-const LEAN_COLS = [['true', 'Rest true'], ['random', 'Random pick'], ['false', 'Rest false']]
-function LeanCell({ r, x }) {
-  const sign = (v) => (v > 0 ? `+${v.toFixed(1)}` : v.toFixed(1))
-  const best = Math.max(r.true.per10, r.random.per10, r.false.per10)
-  return <td className={r[x].per10 >= best - 0.01 ? 'is-p' : ''}><b>{Math.round(r[x].chance)}%</b> <small>{sign(r[x].per10)}</small></td>
-}
-
-function LeanTrue({ f, base }) {
-  const sign = (v) => (v > 0 ? `+${v.toFixed(1)}` : v.toFixed(1))
-  const k = (n) => f.by_known.find((r) => r.known === n)
-  const k0 = k(0), k1 = k(1), k2 = k(2)
-  const hm = f.howmany_all
-  const plus = f.by_subject.filter((r) => r.true.per10 - r.random.per10 >= 0.8)
-  const minus = f.by_subject.filter((r) => r.false.per10 - r.random.per10 >= 0.8)
-  const [show, setShow] = useState('all')
-  const shown = f.by_subject.filter((r) => show === 'all' || (show === 'true' ? plus : minus).includes(r))
-  return (
-    <div className="tkt">
-      <p className="tk__sub">
-        {Math.round(base)}% of statements are true. So once you have used what you know, should you call every other statement true and mark the option that says so?
-        We tried it on every “which of the statements” question since 2011, for every way of being sure of one, two or three of its statements.
-      </p>
-
-      <div className="tkl__agree tkt__big">
-        <div className="is-ok"><b>{Math.round(k1.true.chance)}%</b><span>right when you are sure of <b>one</b> statement and call the rest true
-          <small>{sign(k1.true.per10)} marks per 10 · random pick among what’s left: {Math.round(k1.random.chance)}%</small></span></div>
-        <div className="is-good"><b>{Math.round(k2.true.chance)}%</b><span>sure of <b>two or more</b>, the rest called true
-          <small>{sign(k2.true.per10)} marks per 10 · random pick: {Math.round(k2.random.chance)}%</small></span></div>
-        <div className="is-bad"><b>{Math.round(k0.true.chance)}%</b><span>sure of <b>none</b>, everything called true
-          <small>{sign(k0.true.per10)} per 10: the same as a blind guess</small></span></div>
-      </div>
-
-      <div className="tkl__marks-say">
-        <p><b>Short answer: yes, it earns marks, but almost all of them come from the fact you know.</b> Being sure of one statement already takes you from 25% to
-          about {Math.round(k1.random.chance)}% with a random pick among the options left. Calling the rest true on top of that adds about {Math.max(1, Math.round(k1.true.chance - k1.random.chance))} more
-          points ({sign(k1.true.per10 - k1.random.per10)} marks per 10 questions). Calling the rest <i>false</i> does worse than a random pick.</p>
-        <p><b>Why so little, when {Math.round(base)}% of statements are true?</b> That {Math.round(base)}% is one statement at a time. For “call the rest true” to be right,
-          {' '}<i>all</i> the statements you don’t know have to be true together. Once you know one, the others were all true only {Math.round(f.rest_all_true)}% of the time,
-          because UPSC nearly always puts a wrong statement in the question. With nothing known, “all true” is just one of four options: {Math.round(k0.true.chance)}%.</p>
-      </div>
-
-      <h3 className="tkl__marks-h">Which subjects it works in</h3>
-      <p className="tk__sub">The lean depends a lot on the subject. Sure of one statement, then: call the rest true, pick at random among the options left, or call the rest false.</p>
-      <div className="tkl__sbs-tabs" role="tablist" aria-label="Subjects to show">
-        <button type="button" role="tab" aria-selected={show === 'all'} onClick={() => setShow('all')}>All subjects<span>{f.by_subject.length}</span></button>
-        <button type="button" role="tab" aria-selected={show === 'true'} onClick={() => setShow('true')}>Lean true<span>{plus.length}</span></button>
-        <button type="button" role="tab" aria-selected={show === 'false'} onClick={() => setShow('false')}>Lean false<span>{minus.length}</span></button>
-      </div>
-      <div className="tkl__overlap-table tkt__table">
-        <table>
-          <thead><tr><th scope="col">Subject</th>{LEAN_COLS.map(([x, l]) => <th key={x} scope="col">{l}</th>)}<th scope="col">Verdict</th></tr></thead>
-          <tbody>
-            {shown.map((r) => (
-              <tr key={r.subject}>
-                <td>{r.subject}<small className="tkt__n">{r.tries} tries</small></td>
-                {LEAN_COLS.map(([x]) => <LeanCell key={x} r={r} x={x} />)}
-                <td className="tkt__do">{plus.includes(r) ? 'Lean true' : minus.includes(r) ? 'Lean false' : 'No lean'}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
-      <p className="tk__note">“Rest true” and “Rest false”: call every statement you don’t know true (or false) and mark the option that fits best. “Random pick”: pick at random among the options
-        your one fact leaves. Each cell is the chance of being right, then marks per 10 questions (+2 right, −0.67 wrong); green is the best of the three. “Tries” counts every statement you could be the one sure of.</p>
-
-      {hm?.questions > 0 && (
-        <>
-          <h3 className="tkl__marks-h">In “how many are correct” questions: don’t do it</h3>
-          <p className="tk__sub">Here calling the rest true means marking “all of them”. Across all {hm.questions} “how many” questions UPSC has set, “all” was the answer
-            only <b>{hm.top_n} times ({Math.round(hm.all)}%)</b>, below the 25% of a blind guess: <b className="is-m">{sign(hm.top_per10)}</b> marks per 10.</p>
-          <div className="tkt__dist">
-            {hm.by_n.filter((r) => r.n <= 4).map((r) => {
-              const top = Math.max(...r.dist.map(([, c]) => c))
-              return (
-                <div key={r.n}>
-                  <h4>{r.n} statements · {r.questions} questions</h4>
-                  {r.dist.map(([c, q]) => (
-                    <p key={c} className={`${q === top ? 'is-top' : ''}${c === r.n ? ' is-all' : ''}`}>
-                      <span>{c === 0 ? 'None' : c === r.n ? `All ${r.n}` : `Only ${c}`}</span>
-                      <i><em style={{ width: `${(100 * q) / r.questions}%` }} /></i>
-                      <b>{q}</b>
-                    </p>
-                  ))}
-                </div>
-              )
-            })}
-          </div>
-          <p className="tk__note">In “how many” questions, judge each statement and expect about two to be correct; never fill the gaps with “true”.</p>
-        </>
-      )}
-
-      <h3 className="tkl__marks-h">Has it worked every year?</h3>
-      <div className="tkl__overlap-table">
-        <table>
-          <thead><tr><th scope="col">Years</th>{LEAN_COLS.map(([x, l]) => <th key={x} scope="col">{l}</th>)}</tr></thead>
-          <tbody>{f.by_year.map((r) => <tr key={r.from}><td>{r.from}–{String(r.to).slice(2)}</td>{LEAN_COLS.map(([x]) => <LeanCell key={x} r={r} x={x} />)}</tr>)}</tbody>
-        </table>
-      </div>
-      <p className="tk__note">Sure of one or more statements, “which” questions. A small, uneven edge from block to block, not a rule.</p>
-
-      {f.examples?.length > 0 && (
-        <>
-          <h3 className="tkl__marks-h">Two real questions</h3>
-          <div className="tkl__overlap-ex tkt__ex">{f.examples.map((e) => <LeanExample key={e.q} e={e} />)}</div>
-        </>
-      )}
-
-      <h3 className="tkl__marks-h">What to do in the exam</h3>
-      <ul className="tkl__rules">
-        <li><b>Cut with what you know first.</b> That is where the marks come from: one sure statement lifts you to about {Math.round(k1.random.chance)}%.</li>
-        <li><b>Two or more options left in a “which” question?</b> Pick the one that calls more of the remaining statements true
-          {plus.length > 0 && <>, especially in {plus.slice(0, 3).map((r) => r.subject).join(', ')}</>}.</li>
-        {minus.length > 0 && <li><b>In {minus.map((r) => r.subject).join(', ')}, lean the other way.</b> There the statements people didn’t know were more often wrong, so leaning true loses marks.</li>}
-        <li><b>Know nothing? Don’t mark “all of the above” for that reason alone.</b> With no fact to cut with, leaning true is a blind guess ({Math.round(k0.true.chance)}%).</li>
-        {hm?.questions > 0 && <li><b>Never in “how many” questions.</b> “All correct” was right only {Math.round(hm.all)}% of the time.</li>}
-      </ul>
-    </div>
-  )
-}
-
-function LeanExample({ e }) {
-  const known = e.statements[e.known]
-  const pick = e.pick.length === 1 ? e.pick[0] : null
-  return (
-    <figure className={`tkl__oex is-${e.ok ? 'good' : 'bad'}`}>
-      <figcaption>{e.ok ? 'Leaning true got it' : 'Leaning true slipped'} · <QLink id={e.q} year={e.year} /></figcaption>
-      <p>{e.stem}</p>
-      <ol className="tkt__sts">
-        {e.statements.map((s, i) => (
-          <li key={i} className={i === e.known ? 'is-known' : ''}>
-            {s.text.length > 130 ? `${s.text.slice(0, 128)}…` : s.text}{' '}
-            {i === e.known ? <em className={`tkw__chip is-${s.true ? 't' : 'f'}`}>you know: {s.true ? 'correct' : 'wrong'}</em>
-              : <em className="tkw__chip">called true</em>}
-          </li>
-        ))}
-      </ol>
-      <p className="tkt__opts">{e.options.map((o, k) => (
-        <span key={k} className={`${e.left.includes(k) ? '' : 'is-cut'}${k === pick ? ' is-pick' : ''}${k === e.answer ? ' is-ans' : ''}`}>({LETTER[k]}) {o}</span>
-      ))}</p>
-      <p className="tkl__oex-key">
-        Knowing statement {e.known + 1} leaves {e.left.length} options. Calling the rest true picks {pick != null ? `(${LETTER[pick]})` : 'a tie'};
-        the answer was <b className={e.ok ? 'is-t' : 'is-f'}>({LETTER[e.answer]})</b>.
-        {!e.ok && <> A random pick among the {e.left.length} would have had a 1-in-{e.left.length} chance.</>}
-      </p>
-    </figure>
   )
 }
 
@@ -461,7 +299,7 @@ function Feel({ f }) {
         <p><b>How good is your feel?</b> A feel that comes from half-remembered reading can beat a coin flip; a pure guess is a coin flip. Test yours:
           in practice tests, mark the questions you answered on feel, and count how many were right. Below 6 in 10, don’t attempt on feel alone.</p>
         <p><b>Isn’t “call everything true” a 62% feel?</b> For one statement, yes. But UPSC nearly always puts a wrong statement in the question, so the guesses fail together, not one by one.
-          That is why leaning true earns less than this table’s 60% row: see the section just above.</p>
+         </p>
       </div>
       <p className="tk__note">This assumes each of your feelings is right or wrong on its own. The pattern is the same in every subject (within half a mark), because it depends on how the options are built.</p>
     </section>

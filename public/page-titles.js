@@ -20,7 +20,7 @@
     '/account': 'Account & Progress',
     '/groups': 'Study Groups',
     '/about': 'About',
-    '/mains': 'Mains',
+    '/mains': 'Mains PYQs 2011–2026',
     '/essentials': 'Essentials',
     '/essentials/practice': 'Practice',
     '/essentials/practice/polity': 'Polity Recall',
