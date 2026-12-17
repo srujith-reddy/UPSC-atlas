@@ -76,7 +76,9 @@ export default function Tour() {
     try {
       seen = Boolean(localStorage.getItem(SEEN) || localStorage.getItem('pyq-progress-v1') || localStorage.getItem('upscatlas.activity.v1') || Number(localStorage.getItem('upscatlas.support.time')) > 60000)
     } catch { /* private mode: never auto-open */ }
-    if (seen || pathname !== '/') return
+    // search engines render the home page like a first visit: no tour for them, or its welcome text becomes the search snippet
+    const bot = /bot|crawl|spider|slurp|lighthouse|headless|preview|inspect/i.test(navigator.userAgent) || navigator.webdriver
+    if (seen || bot || pathname !== '/') return
     const t = setTimeout(() => setStep(0), 1200)
     return () => clearTimeout(t)
   }, []) // eslint-disable-line react-hooks/exhaustive-deps
@@ -137,7 +139,7 @@ export default function Tour() {
   }
 
   return (
-    <div className="tour" role="dialog" aria-modal="true" aria-labelledby="tour-title" aria-describedby="tour-text">
+    <div className="tour" data-nosnippet role="dialog" aria-modal="true" aria-labelledby="tour-title" aria-describedby="tour-text">
       {hole ? (
         <>
           {[
