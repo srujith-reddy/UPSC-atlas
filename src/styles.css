@@ -4356,10 +4356,7 @@ html.pl-locked { overflow: hidden; } /* on html: body is height 100%, so locking
 /* Modern history Timeline view: titles on a zoomable year scale, rows fit the height (src/history/ModernTimeline.jsx) */
 .mh-tx { position: relative; min-height: 0; height: 100%; overflow: hidden; display: grid; grid-template-columns: var(--lane) minmax(0, 1fr); user-select: none; }
 .mh-tx__lanes { position: relative; border-right: 1px solid var(--line); background: var(--bg); z-index: 3; }
-.mh-tx__zoom { position: absolute; left: 6px; right: 6px; top: 8px; display: flex; gap: 3px; }
-.mh-tx__zoom button { flex: 1; height: 28px; padding: 0; border-radius: 7px; border: 1px solid var(--line-2); background: var(--surface); color: var(--text); font: 600 13px var(--sans); cursor: pointer; }
-.mh-tx__zoom button:hover { border-color: var(--accent); }
-.mh-tx__zoom button.is-on { background: var(--accent-solid); border-color: var(--accent-solid); color: var(--on-accent); }
+.mh-tx__corner { position: absolute; left: 10px; right: 6px; top: 16px; font: 600 10.5px var(--sans); color: var(--text-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .mh-tx__lane { position: absolute; left: 0; right: 0; display: flex; align-items: center; gap: 7px; padding: 0 8px 0 12px; border-top: 1px solid color-mix(in srgb, var(--line) 70%, transparent); font: 600 12px var(--sans); color: var(--text-2); white-space: nowrap; overflow: hidden; }
 .mh-tx__lane.is-on { color: var(--text); background: color-mix(in srgb, var(--c) 10%, transparent); }
 .mh-tx__lane i { flex: none; width: 8px; height: 8px; border-radius: 2px; background: var(--c); }
@@ -4383,12 +4380,31 @@ html.pl-locked { overflow: hidden; } /* on html: body is height 100%, so locking
 .mh-tx__svg { position: absolute; left: 0; top: 0; pointer-events: none; z-index: 1; }
 .mh-tx__svg path:not(.mh-tx__lead) { z-index: 3; }
 .mh-tx__svg path { fill: none; stroke: var(--text); stroke-width: 1.4; stroke-dasharray: 4 3; opacity: 0.7; }
-.mh-tx__spanline { stroke-width: 2.5; stroke-linecap: round; opacity: 0.45; }
-.mh-tx__svg .mh-tx__lead { stroke-dasharray: none; stroke-width: 1.2; opacity: 0.8; }
-/* event bars, drawn like the ancient timeline's: tinted fill, coloured outline, the title inside */
-.mh-tx__ev { all: unset; position: absolute; z-index: 2; box-sizing: border-box; display: flex; align-items: center; padding: 0 6px; border: 1px solid color-mix(in srgb, var(--c) 60%, transparent); border-radius: 3px; background: color-mix(in srgb, var(--c) 20%, var(--bg)); color: var(--text); font-weight: 500; line-height: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; cursor: pointer; transition: opacity 0.12s, background 0.12s; }
-.mh-tx__ev:hover, .mh-tx__ev:focus-visible { z-index: 5; background: color-mix(in srgb, var(--c) 34%, var(--bg)); border-color: var(--c); outline: none; }
+/* an event: a box over exactly its years (.mh-tx__dur), and its year and title as plain text from that year on */
+.mh-tx__dur { position: absolute; z-index: 1; box-sizing: border-box; border-radius: 3px; border: 1px solid color-mix(in srgb, var(--c) 75%, transparent); background: color-mix(in srgb, var(--c) 30%, transparent); pointer-events: none; }
+.mh-tx__dur.is-sel { background: var(--c); border-color: var(--text); }
+.mh-tx__dur.is-dim { opacity: 0.15; }
+.mh-tx__ev { all: unset; position: absolute; z-index: 2; box-sizing: border-box; display: flex; align-items: center; padding: 0 4px 0 5px; border-radius: 3px; color: var(--text); font-weight: 500; line-height: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; cursor: pointer; transition: opacity 0.12s, background 0.12s; }
+.mh-tx__ev:hover, .mh-tx__ev:focus-visible { z-index: 5; background: color-mix(in srgb, var(--c) 16%, var(--bg)); outline: none; }
+.mh-tx__ev.is-dim { opacity: 0.15; }
+.mh-tx__ev.is-quiet { opacity: 0.4; }
+.mh-tx__ev.is-year { text-decoration: underline; text-decoration-color: var(--c); }
+.mh-tx__ev.is-rel { opacity: 1; z-index: 4; font-weight: 700; }
+.mh-tx__ev.is-sel { opacity: 1; z-index: 6; font-weight: 700; background: color-mix(in srgb, var(--c) 22%, var(--bg)); box-shadow: inset 0 0 0 1.5px var(--text); }
 .mh-tx__ev.is-mine { border-style: dashed; }
+.mh-tx__yr { flex: none; margin-right: 5px; font-weight: 700; color: var(--c); font-variant-numeric: tabular-nums; }
+.mh-tx__ev.is-short { padding: 0; }
+.mh-tx__ev.is-short .mh-tx__yr { display: none; }
+[data-theme="light"] .mh-tx__yr { color: color-mix(in srgb, var(--c) 55%, #0b1220); }
+/* the year zoom in the toolbar */
+.mh-zoomctl { display: inline-flex; align-items: center; gap: 6px; padding: 3px 8px; border: 1px solid var(--line-2); border-radius: 10px; background: var(--surface); }
+.mh-zoomctl__lbl { font: 600 12px var(--sans); color: var(--text-2); white-space: nowrap; }
+.mh-zoomctl button { min-width: 28px; height: 26px; padding: 0 7px; border-radius: 7px; border: 1px solid var(--line-2); background: var(--bg); color: var(--text); font: 600 14px var(--sans); cursor: pointer; }
+.mh-zoomctl button:hover { border-color: var(--accent); }
+.mh-zoomctl button.is-on { background: var(--accent-solid); border-color: var(--accent-solid); color: var(--on-accent); font-size: 12px; }
+.mh-zoomctl input[type="range"] { width: 120px; accent-color: var(--accent); cursor: pointer; }
+.mh-zoomctl__range { min-width: 74px; font: 600 12px var(--sans); color: var(--text); font-variant-numeric: tabular-nums; }
+@media (max-width: 640px) { .mh-zoomctl input[type="range"] { width: 80px; } .mh-zoomctl__lbl { display: none; } }
 .mh-tx__ev.is-dim { opacity: 0.15; }
 .mh-tx__ev.is-quiet { opacity: 0.4; }
 .mh-tx__ev.is-year { background: color-mix(in srgb, var(--c) 32%, var(--bg)); border-color: var(--c); }
@@ -4403,5 +4419,4 @@ html.pl-locked { overflow: hidden; } /* on html: body is height 100%, so locking
 .mh-tx__tip span { font-size: 12.5px; line-height: 1.45; color: var(--text-2); }
 .mh-tx__empty { position: absolute; left: 50%; top: 45%; transform: translateX(-50%); z-index: 8; }
 .mh-tx.is-phone .mh-tx__lane { padding: 0 5px 0 7px; font-size: 10.5px; gap: 5px; }
-.mh-tx.is-phone .mh-tx__zoom { left: 3px; right: 3px; }
-.mh-tx.is-phone .mh-tx__zoom button { font-size: 11.5px; }
+.mh-tx.is-phone .mh-tx__corner { left: 6px; font-size: 9.5px; }
