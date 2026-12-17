@@ -113,3 +113,9 @@ The first pass uses text patterns and source classifications with individual cor
 | GS IV | Moral Thinkers and Philosophers | Moral thinkers and interpretation of quotations | 35 |
 | GS IV | Ethics and Human Values | Human values and ethical reasoning | 29 |
 | Legacy | Outside syllabus | Legacy general awareness outside the current syllabus | 2 |
+
+## Syllabus flowcharts
+
+[GS I · 278 questions](gs-1.svg) · [GS II · 319 questions](gs-2.svg) · [GS III · 407 questions](gs-3.svg) · [GS IV · 177 questions](gs-4.svg)
+
+Each line connects a condensed syllabus pointer to a revision theme. The two legacy questions are excluded.
