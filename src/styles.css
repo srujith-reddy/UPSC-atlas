@@ -4369,9 +4369,7 @@ html.pl-locked { overflow: hidden; } /* on html: body is height 100%, so locking
 .mh-tx__eno { flex: none; font: 700 10.5px var(--sans); letter-spacing: 0.04em; text-transform: uppercase; color: var(--accent-2); }
 .mh-tx__elab { min-width: 0; overflow: hidden; text-overflow: ellipsis; font-size: 11.5px; color: var(--text-2); }
 .mh-tx__tick { position: absolute; top: 29px; transform: translateX(-50%); font: 500 10.5px var(--sans); color: var(--text-3); font-variant-numeric: tabular-nums; white-space: nowrap; }
-.mh-tx__tick.is-era { font-weight: 700; color: var(--text-2); transform: translateX(2px); }
-.mh-tx__grid { position: absolute; top: var(--top); bottom: 0; width: 0; border-left: 1px dotted color-mix(in srgb, var(--line-2) 70%, transparent); pointer-events: none; }
-.mh-tx__grid.is-era { border-left: 1px dashed var(--line-2); }
+.mh-tx__grid { position: absolute; top: var(--top); bottom: 0; width: 0; border-left: 1px solid color-mix(in srgb, var(--line) 60%, transparent); pointer-events: none; }
 .mh-tx__row { position: absolute; left: 0; right: 0; border-top: 1px solid color-mix(in srgb, var(--line) 70%, transparent); pointer-events: none; }
 .mh-tx__row.is-alt { background: color-mix(in srgb, var(--surface) 20%, transparent); }
 .mh-tx__row.is-on { background: color-mix(in srgb, var(--c) 8%, transparent); }
@@ -4380,22 +4378,22 @@ html.pl-locked { overflow: hidden; } /* on html: body is height 100%, so locking
 .mh-tx__svg { position: absolute; left: 0; top: 0; pointer-events: none; z-index: 1; }
 .mh-tx__svg path:not(.mh-tx__lead) { z-index: 3; }
 .mh-tx__svg path { fill: none; stroke: var(--text); stroke-width: 1.4; stroke-dasharray: 4 3; opacity: 0.7; }
-/* an event: a box over exactly its years (.mh-tx__dur), and its year and title as plain text from that year on */
-.mh-tx__dur { position: absolute; z-index: 1; box-sizing: border-box; border-radius: 3px; border: 1px solid color-mix(in srgb, var(--c) 75%, transparent); background: color-mix(in srgb, var(--c) 30%, transparent); pointer-events: none; }
-.mh-tx__dur.is-sel { background: var(--c); border-color: var(--text); }
-.mh-tx__dur.is-dim { opacity: 0.15; }
-.mh-tx__ev { all: unset; position: absolute; z-index: 2; box-sizing: border-box; display: flex; align-items: center; padding: 0 4px 0 5px; border-radius: 3px; color: var(--text); font-weight: 500; line-height: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; cursor: pointer; transition: opacity 0.12s, background 0.12s; }
-.mh-tx__ev:hover, .mh-tx__ev:focus-visible { z-index: 5; background: color-mix(in srgb, var(--c) 16%, var(--bg)); outline: none; }
+/* an event: a box inside exactly its year's column (or across its years' columns), its title written inside it */
+.mh-tx__ev { all: unset; position: absolute; z-index: 2; box-sizing: border-box; display: flex; align-items: center; padding: 0 5px 0 6px; border-radius: 4px; border: 1px solid color-mix(in srgb, var(--c) 45%, transparent); border-left: 3px solid var(--c); background: color-mix(in srgb, var(--c) 14%, var(--bg)); color: var(--text); font-weight: 500; line-height: 1.22; overflow: hidden; cursor: pointer; transition: opacity 0.12s, background 0.12s; }
+.mh-tx__ev > span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: var(--lines, 1); line-clamp: var(--lines, 1); overflow: hidden; overflow-wrap: break-word; min-width: 0; }
+.mh-tx__ev.is-span { background: color-mix(in srgb, var(--c) 26%, var(--bg)); }
+.mh-tx__ev.is-tiny { padding: 0; border-width: 0 0 0 2px; }
+.mh-tx__ev.is-tiny > span { display: none; }
+.mh-tx__ev:hover, .mh-tx__ev:focus-visible { z-index: 5; background: color-mix(in srgb, var(--c) 32%, var(--bg)); outline: none; }
+.mh-tx__ev.is-mine { border-style: dashed; border-left-style: solid; }
 .mh-tx__ev.is-dim { opacity: 0.15; }
 .mh-tx__ev.is-quiet { opacity: 0.4; }
-.mh-tx__ev.is-year { text-decoration: underline; text-decoration-color: var(--c); }
-.mh-tx__ev.is-rel { opacity: 1; z-index: 4; font-weight: 700; }
-.mh-tx__ev.is-sel { opacity: 1; z-index: 6; font-weight: 700; background: color-mix(in srgb, var(--c) 22%, var(--bg)); box-shadow: inset 0 0 0 1.5px var(--text); }
-.mh-tx__ev.is-mine { border-style: dashed; }
-.mh-tx__yr { flex: none; margin-right: 5px; font-weight: 700; color: var(--c); font-variant-numeric: tabular-nums; }
-.mh-tx__ev.is-short { padding: 0; }
-.mh-tx__ev.is-short .mh-tx__yr { display: none; }
-[data-theme="light"] .mh-tx__yr { color: color-mix(in srgb, var(--c) 55%, #0b1220); }
+.mh-tx__ev.is-year { box-shadow: inset 0 0 0 1px var(--c); }
+.mh-tx__ev.is-rel { opacity: 1; z-index: 4; font-weight: 700; border-color: var(--text); }
+.mh-tx__ev.is-sel { opacity: 1; z-index: 6; font-weight: 700; background: color-mix(in srgb, var(--c) 36%, var(--bg)); box-shadow: inset 0 0 0 2px var(--text); }
+.mh-tx__gap { position: absolute; top: 26px; bottom: 0; background: repeating-linear-gradient(135deg, color-mix(in srgb, var(--line-2) 70%, transparent) 0 1px, transparent 1px 5px); opacity: 0.8; }
+.mh-tx__now.is-col { width: auto; border-left: 0; background: color-mix(in srgb, var(--accent) 12%, transparent); box-shadow: inset 1px 0 0 color-mix(in srgb, var(--accent) 60%, transparent), inset -1px 0 0 color-mix(in srgb, var(--accent) 60%, transparent); opacity: 1; }
+.mh-tx__now.is-col b { left: 50%; }
 /* the year zoom in the toolbar */
 .mh-zoomctl { display: inline-flex; align-items: center; gap: 6px; padding: 3px 8px; border: 1px solid var(--line-2); border-radius: 10px; background: var(--surface); }
 .mh-zoomctl__lbl { font: 600 12px var(--sans); color: var(--text-2); white-space: nowrap; }
@@ -4405,11 +4403,6 @@ html.pl-locked { overflow: hidden; } /* on html: body is height 100%, so locking
 .mh-zoomctl input[type="range"] { width: 120px; accent-color: var(--accent); cursor: pointer; }
 .mh-zoomctl__range { min-width: 74px; font: 600 12px var(--sans); color: var(--text); font-variant-numeric: tabular-nums; }
 @media (max-width: 640px) { .mh-zoomctl input[type="range"] { width: 80px; } .mh-zoomctl__lbl { display: none; } }
-.mh-tx__ev.is-dim { opacity: 0.15; }
-.mh-tx__ev.is-quiet { opacity: 0.4; }
-.mh-tx__ev.is-year { background: color-mix(in srgb, var(--c) 32%, var(--bg)); border-color: var(--c); }
-.mh-tx__ev.is-rel { opacity: 1; z-index: 4; border-color: var(--text); }
-.mh-tx__ev.is-sel { opacity: 1; z-index: 6; background: var(--c); border-color: var(--text); color: #0b1220; font-weight: 700; }
 .mh-tx__tip { position: absolute; z-index: 10; width: 290px; max-width: 70vw; padding: 9px 11px; border-radius: 10px; background: var(--surface); border: 1px solid var(--line-2); border-left: 3px solid var(--c); box-shadow: 0 14px 34px -14px rgba(0, 0, 0, 0.55); pointer-events: none; display: grid; gap: 3px; white-space: normal; }
 .mh-tx__tip.is-left { transform: translateX(-100%); }
 .mh-tx__tip.is-up { transform: translateY(-100%); }
@@ -4420,3 +4413,20 @@ html.pl-locked { overflow: hidden; } /* on html: body is height 100%, so locking
 .mh-tx__empty { position: absolute; left: 50%; top: 45%; transform: translateX(-50%); z-index: 8; }
 .mh-tx.is-phone .mh-tx__lane { padding: 0 5px 0 7px; font-size: 10.5px; gap: 5px; }
 .mh-tx.is-phone .mh-tx__corner { left: 6px; font-size: 9.5px; }
+
+/* Modern history on short screens (a phone held sideways): one-line title, a tighter toolbar, more room for the rows */
+@media (max-height: 560px) {
+  .mh-bar { padding: 6px 14px; gap: 10px; flex-wrap: nowrap; }
+  .mh-bar__title { min-width: 0; display: flex; align-items: baseline; gap: 10px; }
+  .mh-eyebrow, .mh-bar__title p { display: none; }
+  .mh-bar__title h1 { font-size: 16px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .mh-tools { padding: 5px 14px; gap: 6px; }
+  .mh-tip, .mh-add-btn__long, .mh-zoomctl__lbl { display: none; }
+  .mh-search { flex: 1 1 130px; min-width: 110px; height: 30px; }
+  .mh-zoomctl { padding: 2px 6px; }
+  .mh-zoomctl input[type="range"] { width: 80px; }
+}
+/* only when the rows cannot fit at a readable size: the whole timeline scrolls up and down */
+.mh-tx.is-tall { overflow-y: auto; overscroll-behavior-y: contain; }
+.mh-tx.is-tall > .mh-tx__lanes, .mh-tx.is-tall > .mh-tx__scroll { height: var(--content-h); }
+.mh-tx.is-tall > .mh-tx__scroll { touch-action: pan-x pan-y; }

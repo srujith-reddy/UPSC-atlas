@@ -333,19 +333,22 @@ function useScrollToActive(scroller, sel, activeYear, deps, restore) {
 }
 
 
-// The Timeline view: every topic row fits the screen height (never a vertical scroll), and the years run sideways,
-// zoomable: − / + / Fit, ctrl or cmd + wheel, or a pinch zooms around the pointer; the wheel and a drag move along.
-// Each period gets a width in proportion to its events, so quiet centuries stay short. Every event shows its title
-// from its year; a title is shortened only where the next one in its line would overlap (hover shows it in full).
-// Click a title for its story, empty space for that year. The picked event is joined to where it came from and led.
-const BASE_PER_EVENT = 21 // px per event at zoom 1
-const ZOOMS = [0.35, 0.5, 0.7, 1, 1.4, 2, 2.8, 4]
+// The Timeline view: one column for every year that has an event (runs of years with none fold into a thin hatched
+// gap), one row for each kind of event. Every event is a box inside exactly its year's column (an event over several
+// years runs from its first year's column to the end of its last), and its title is written inside the box: wrapped
+// onto two or three lines where the row has room, cut with … where it has not (hover or click for all of it, or zoom in).
+// Zoom: the toolbar's − / slider / + / Fit, ctrl or cmd + wheel, or a pinch; the wheel and a drag move along the years.
+const ZOOMS = [0.1, 0.2, 0.35, 0.5, 0.7, 1, 1.4, 2, 3]
+const ZMAX = 3
+const MIN_COL = 34 // px a year column gets at zoom 1 at the least (room for its label)
+const CAP_COL = 230 // px a year column may grow to at zoom 1, to fit its titles
 let measureCtx = null
 function textWidth(text, font) {
   if (!measureCtx) measureCtx = document.createElement('canvas').getContext('2d')
   measureCtx.font = font
   return measureCtx.measureText(text).width
 }
+const endOf = (e) => (e.y2 && e.y2 > e.y ? e.y2 : e.y)
 
 function Overview({ ver, hidden, matches, sel, activeYear, select, selectYear, onZoomInfo }) {
   const wrap = useRef(null)
@@ -358,141 +361,200 @@ function Overview({ ver, hidden, matches, sel, activeYear, select, selectYear, o
     ro.observe(el)
     return () => ro.disconnect()
   }, [])
-  const [zoom, setZoomRaw] = useState(() => Number(sessionStorage.getItem('mh-zoom')) || 2)
+  const [zoom, setZoomRaw] = useState(() => Number(sessionStorage.getItem('mh-zoom2')) || 1)
   const [tip, setTip] = useState(null)
 
   const rows = COLUMNS.filter((c) => !hidden.has(c.id))
   const phone = (size?.w || 1000) < 640
   const LANE = phone ? 78 : 168
-  const TOP = 48 // period band + year axis
+  const TOP = 48 // period band + year labels
   const BAR = 12 // room for the horizontal scrollbar
   const PAD = 16
   const viewW = size ? size.w - LANE : 800
 
+  // what each row holds, year by year
   const base = useMemo(() => {
     const shown = new Set(rows.map((c) => c.id))
     const evs = SORTED.filter((e) => shown.has(e.col))
-    const counts = ERAS.map((er, i) => evs.filter((e) => ERA_OF(e.y) === i).length)
-    return { evs, weights: counts.map((n) => Math.max(n, 6)) }
-  }, [hidden, ver]) // eslint-disable-line react-hooks/exhaustive-deps
-  const baseW = base.weights.reduce((a, b) => a + b, 0) * BASE_PER_EVENT
-  const fitZoom = Math.max(0.05, (viewW - PAD * 2) / baseW)
-
-  const layout = useMemo(() => {
-    if (!size) return null
-    const W = baseW * zoom
-    let x0 = PAD
-    const eras = ERAS.map((er, i) => {
-      const w = base.weights[i] * BASE_PER_EVENT * zoom
-      const out = { i, x: x0, w, from: er.from, to: ERAS[i + 1] ? ERAS[i + 1].from - 1 : Math.max(LAST, er.from) }
-      x0 += w
-      return out
-    })
-    const xOf = (y) => {
-      const er = eras[Math.min(ERA_OF(y), eras.length - 1)]
-      const t = Math.min(Math.max(y, er.from), er.to + 1)
-      return er.x + ((t - er.from) / (er.to - er.from + 1)) * er.w
+    const years = [...new Set(evs.flatMap((e) => [e.y, endOf(e)]))].sort((a, b) => a - b)
+    const perRow = new Map()
+    for (const c of rows) {
+      const mine = evs.filter((e) => e.col === c.id)
+      const spans = mine.filter((e) => endOf(e) > e.y)
+      const singles = new Map()
+      for (const e of mine) if (endOf(e) === e.y) singles.set(e.y, [...(singles.get(e.y) || []), e])
+      // lines the row needs at the least (overlapping spans + one for that year's single events) and ideally (all stacked)
+      let minNeed = 1, ideal = 1
+      for (const y of years) {
+        const live = spans.filter((s) => s.y <= y && endOf(s) >= y).length
+        const n = singles.get(y)?.length || 0
+        minNeed = Math.max(minNeed, live + (n ? 1 : 0))
+        ideal = Math.max(ideal, live + n)
+      }
+      perRow.set(c.id, { spans, singles, minNeed, ideal })
     }
+    return { evs, years, perRow }
+  }, [hidden, ver]) // eslint-disable-line react-hooks/exhaustive-deps
+
+  // heights: the rows share the screen height; each gets the lines it needs, and spare height lets titles wrap
+  const rowsLay = useMemo(() => {
+    if (!size) return null
     const avail = size.h - TOP - BAR
-    // on a very short screen the lines shrink so every row still fits (one line each at least)
-    const ROWPAD0 = 6
-    const tight = rows.length * (Math.round((phone ? 11 : 11.5) * 1.5) + ROWPAD0) > avail
-    const ROWPAD = tight ? 2 : ROWPAD0
-    const lineH = tight ? Math.max(9, Math.floor((avail - rows.length * ROWPAD) / rows.length)) : Math.round((phone ? 11 : 11.5) * 1.5)
-    const fs = tight ? Math.max(7.5, Math.min(phone ? 11 : 11.5, lineH / 1.35)) : phone ? 11 : 11.5
-    const font = `600 ${fs}px ${getComputedStyle(document.body).fontFamily}`
-    const maxW = phone ? 260 : 340
-    const bars = new Map(rows.map((c) => [c.id, base.evs.filter((e) => e.col === c.id).map((e) => ({ e, x: xOf(e.y), w: Math.max(Math.min(maxW, textWidth(`${e.y}  ${e.t}`, font) + 16), xOf((e.y2 && e.y2 > e.y ? e.y2 : e.y) + 1) - xOf(e.y)) }))]))
-    // lines each row would need to show every title at its year
-    const need = new Map(rows.map((c) => {
-      const ends = []
-      for (const b of bars.get(c.id)) { const k = ends.findIndex((end) => end + 3 <= b.x); if (k < 0) ends.push(b.x + b.w); else ends[k] = b.x + b.w }
-      return [c.id, Math.max(1, ends.length)]
-    }))
-    // share the lines that fit on screen: one each, then to the rows still short of what they need
-    const total = Math.max(rows.length, Math.floor((avail - rows.length * ROWPAD) / lineH))
-    const lanesOf = new Map(rows.map((c) => [c.id, 1]))
-    for (let left = total - rows.length; left > 0; left--) {
+    // the largest text that lets every row fit; if even the smallest does not, the rows scroll up and down
+    const sumMin = rows.reduce((n, c) => n + base.perRow.get(c.id).minNeed, 0)
+    const sizes = [
+      { fs: phone ? 11 : 11.5, lh: 1.22, lane: 19, pad: 4 }, { fs: 11, lh: 1.15, lane: 17, pad: 2 }, { fs: 10.5, lh: 1.15, lane: 16, pad: 2 },
+      { fs: 9.5, lh: 1.15, lane: 15, pad: 2 }, { fs: 9, lh: 1.1, lane: 14, pad: 2 },
+    ]
+    const pick = sizes.find((t) => sumMin * t.lane + rows.length * t.pad <= avail) || sizes[2]
+    const { fs, lh, pad: ROWPAD } = pick
+    const minLane = pick.lane
+    const total = Math.max(sumMin, Math.floor((avail - rows.length * ROWPAD) / minLane))
+    const lanesOf = new Map(rows.map((c) => [c.id, base.perRow.get(c.id).minNeed]))
+    for (let left = total - sumMin; left > 0; left--) {
       let pick = null, gap = 0
-      for (const c of rows) { const g = (need.get(c.id) - lanesOf.get(c.id)) / need.get(c.id); if (g > gap) { gap = g; pick = c.id } }
+      for (const c of rows) { const { ideal } = base.perRow.get(c.id); const g = (ideal - lanesOf.get(c.id)) / ideal; if (g > gap) { gap = g; pick = c.id } }
       if (!pick) break
       lanesOf.set(pick, lanesOf.get(pick) + 1)
     }
-    // spare height goes to every row evenly
-    const usedH = rows.reduce((n, c) => n + lanesOf.get(c.id) * lineH + ROWPAD, 0)
-    const extra = Math.max(0, (avail - usedH) / Math.max(1, rows.length))
+    const usedLanes = rows.reduce((n, c) => n + lanesOf.get(c.id), 0)
+    const lineStep = fs * lh
+    const laneH = Math.max(minLane, Math.min(Math.round(lineStep * 3 + 7), Math.floor((avail - rows.length * ROWPAD) / usedLanes)))
+    const lines = Math.max(1, Math.min(3, Math.floor((laneH - 4) / lineStep)))
+    const extra = Math.max(0, (avail - usedLanes * laneH - rows.length * ROWPAD) / Math.max(1, rows.length))
     const rowTop = new Map(), rowHt = new Map()
     let yy = TOP
-    for (const c of rows) { const h = lanesOf.get(c.id) * lineH + ROWPAD + extra; rowTop.set(c.id, yy); rowHt.set(c.id, h); yy += h }
-    // place each title: in the first free line of its row at its year; otherwise just after the line that frees up
-    // soonest if that is close (a lead joins it to its year); otherwise shorten the title before, if enough stays
-    const placed = new Map()
+    for (const c of rows) { const h = lanesOf.get(c.id) * laneH + ROWPAD + extra; rowTop.set(c.id, yy); rowHt.set(c.id, h); yy += h }
+    // each event's line, and for events sharing a year and a row with no free line, side-by-side places in the column
+    const slot = new Map()
+    const font = `500 ${fs}px ${getComputedStyle(document.body).fontFamily}`
+    const need = new Map() // year -> px its column needs to show its titles in full (at most CAP_COL per place)
     for (const c of rows) {
-      const lanes = lanesOf.get(c.id)
-      const ends = Array.from({ length: lanes }, () => null)
-      for (const { e, x, w } of bars.get(c.id)) {
-        // a bar always starts exactly at its year. If every line is taken there, the bar before it in the line whose
-        // last bar started earliest is shortened to end at this year (its full title shows on hover; zoom in for room)
-        let k = ends.findIndex((p) => !p || p.x + p.w + 3 <= x)
-        if (k < 0) {
-          k = ends.reduce((m, p, j) => (p.x < ends[m].x ? j : m), 0)
-          ends[k].w = Math.max(5, x - ends[k].x - 2)
+      const L = lanesOf.get(c.id)
+      const { spans, singles } = base.perRow.get(c.id)
+      const busy = Array(L).fill(-Infinity)
+      const starting = new Map()
+      for (const s of spans) starting.set(s.y, [...(starting.get(s.y) || []), s])
+      for (const y of base.years) {
+        for (const s of (starting.get(y) || []).sort((a, b) => endOf(b) - endOf(a))) {
+          const k = Math.max(0, busy.findIndex((b) => b < y))
+          busy[k] = endOf(s)
+          slot.set(s.id, { lane: k, sub: 0, n: 1 })
         }
-        const lab = { e, x, w, lane: k }
-        ends[k] = lab
-        placed.set(e.id, lab)
+        const list = singles.get(y)
+        if (!list) continue
+        const free = busy.map((b, k) => (b < y ? k : -1)).filter((k) => k >= 0)
+        const F = Math.max(1, free.length)
+        const n = Math.ceil(list.length / F)
+        list.forEach((e, i) => slot.set(e.id, { lane: free[i % F] ?? 0, sub: Math.floor(i / F), n }))
+        const per = Math.max(...list.map((e) => (textWidth(e.t, font) / lines) * 1.12 + 16))
+        const prev = need.get(y) || { px: 0, n: 1 }
+        need.set(y, { px: Math.max(prev.px, per * n), n: Math.max(prev.n, n) })
       }
-      const used = Math.max(0, ...bars.get(c.id).map((b) => placed.get(b.e.id).lane)) + 1
-      for (const b of bars.get(c.id)) placed.get(b.e.id).off = (rowHt.get(c.id) - used * lineH) / 2
     }
-    // year ticks: a step that leaves room for the labels
+    return { fs, lh, laneH, lines, lanesOf, rowTop, rowHt, extra, slot, need, ROWPAD, contentH: yy + BAR }
+  }, [size, base, phone]) // eslint-disable-line react-hooks/exhaustive-deps
+
+  // widths: every year column, at a zoom
+  // up to zoom 1 a column shrinks towards its label's width; past 1 every column grows evenly
+  const colW = (y, z) => {
+    const nd = rowsLay?.need.get(y)
+    const s = Math.min(z, 1)
+    return Math.max(MIN_COL * s, Math.min(CAP_COL * s * (nd?.n || 1), nd?.px || 0)) * Math.max(1, z)
+  }
+  const gapW = (z) => Math.max(3, Math.min(14, 14 * z))
+  const widthAt = (z) => {
+    let w = PAD * 2, prev = null
+    for (const y of base.years) { if (prev != null && y > prev + 1) w += gapW(z); w += colW(y, z); prev = y }
+    return w
+  }
+  const fitZoom = useMemo(() => {
+    if (!rowsLay) return 0.05
+    let lo = 0.002, hi = ZMAX
+    for (let i = 0; i < 30; i++) { const m = (lo + hi) / 2; if (widthAt(m) <= viewW) lo = m; else hi = m }
+    return lo
+  }, [rowsLay, viewW]) // eslint-disable-line react-hooks/exhaustive-deps
+
+  const layout = useMemo(() => {
+    if (!rowsLay) return null
+    const z = Math.max(zoom, fitZoom)
+    const cols = [], gaps = [], at = new Map()
+    let x = PAD, prev = null
+    for (const y of base.years) {
+      if (prev != null && y > prev + 1) { const g = gapW(z); gaps.push({ from: prev + 1, to: y - 1, x, w: g }); x += g }
+      const col = { y, x, w: colW(y, z) }
+      cols.push(col); at.set(y, col); x += col.w; prev = y
+    }
+    const W = x + PAD
+    const xOf = (y) => {
+      if (at.has(y)) return at.get(y).x
+      const g = gaps.find((gg) => y >= gg.from && y <= gg.to)
+      if (g) return g.x + ((y - g.from) / (g.to - g.from + 1)) * g.w
+      return y < base.years[0] ? PAD : W - PAD
+    }
+    const endX = (y) => (at.has(y) ? at.get(y).x + at.get(y).w : xOf(y + 1))
+    const eras = ERAS.map((er, i) => {
+      const x0 = xOf(er.from), x1 = ERAS[i + 1] ? xOf(ERAS[i + 1].from) : W - PAD
+      return { i, x: x0, w: Math.max(0, x1 - x0) }
+    })
+    const { slot, rowTop, extra, laneH, ROWPAD } = rowsLay
+    const placed = new Map()
+    for (const e of base.evs) {
+      const s = slot.get(e.id), c = at.get(e.y)
+      if (!s || !c) continue
+      let bx, bw
+      if (endOf(e) > e.y) { bx = c.x + 1; bw = endX(endOf(e)) - c.x - 2 }
+      else { const sw = c.w / s.n; bx = c.x + s.sub * sw + 1; bw = sw - 2 }
+      placed.set(e.id, { e, x: bx, w: Math.max(2, bw), top: rowTop.get(e.col) + ROWPAD / 2 + extra / 2 + s.lane * laneH + 1 })
+    }
+    // year labels, centred on their columns, thinned out where columns are narrow
     const ticks = []
-    for (const er of eras) {
-      const pxYear = er.w / (er.to - er.from + 1)
-      const step = [1, 2, 5, 10, 20, 25, 50, 100, 200].find((s) => s * pxYear >= (phone ? 40 : 46)) || 500
-      for (let y = Math.ceil(er.from / step) * step; y <= er.to; y += step) if (y !== er.from) ticks.push({ y, x: xOf(y), minor: true })
-      ticks.push({ y: er.from, x: er.x })
-    }
-    ticks.sort((a, b) => a.x - b.x)
-    const shownTicks = []
-    for (const t of ticks) { const p = shownTicks[shownTicks.length - 1]; if (!p || t.x - p.x >= 34) shownTicks.push(t); else if (!t.minor && p.minor) shownTicks[shownTicks.length - 1] = t }
-    return { W: W + PAD * 2, eras, xOf, fs, lineH, placed, ticks: shownTicks, rowTop, rowHt }
-  }, [size, zoom, base, rows.length, phone]) // eslint-disable-line react-hooks/exhaustive-deps
+    let last = -Infinity
+    for (const c of cols) { const mid = c.x + c.w / 2; if (mid - last >= (phone ? 34 : 38)) { ticks.push({ y: c.y, x: mid }); last = mid } }
+    return { W, cols, gaps, at, xOf, eras, placed, ticks }
+  }, [rowsLay, zoom, fitZoom]) // eslint-disable-line react-hooks/exhaustive-deps
 
   // zoom around a point on screen (px from the left of the scrolling area), keeping the year under it in place
+  const anchor = useRef(null)
   const setZoom = (z, at = viewW / 2) => {
     const box = scroller.current
-    const next = Math.min(8, Math.max(Math.min(fitZoom, 0.35), z))
-    if (!box || next === zoom) return
-    const anchor = (box.scrollLeft + at - PAD) / (zoom * baseW)
+    const next = Math.min(ZMAX, Math.max(fitZoom, z))
+    if (!box || !layout || Math.abs(next - Math.max(zoom, fitZoom)) < 1e-4) return
+    const x = box.scrollLeft + at
+    const col = layout.cols.find((c) => c.x + c.w >= x) || layout.cols[layout.cols.length - 1]
+    anchor.current = { y: col.y, f: Math.min(1, Math.max(0, (x - col.x) / col.w)), at }
     setZoomRaw(next)
-    try { sessionStorage.setItem('mh-zoom', String(next)) } catch { /* private mode */ }
-    requestAnimationFrame(() => { box.scrollLeft = anchor * next * baseW + PAD - at })
+    try { sessionStorage.setItem('mh-zoom2', String(next)) } catch { /* private mode */ }
   }
+  useLayoutEffect(() => {
+    const a = anchor.current, box = scroller.current
+    if (!a || !box || !layout) return
+    anchor.current = null
+    const c = layout.at.get(a.y)
+    if (c) box.scrollLeft = c.x + a.f * c.w - a.at
+  }, [layout])
   // the toolbar's year zoom (outside this component) talks to it through an 'mh-zoom' event; the slider is logarithmic
-  const zMin = Math.min(fitZoom, 0.35), zMax = 8
-  const zFromT = (t) => zMin * Math.pow(zMax / zMin, Math.min(1, Math.max(0, t)))
-  const tFromZ = (z) => Math.log(z / zMin) / Math.log(zMax / zMin)
+  const zMin = Math.min(fitZoom, ZMAX * 0.9)
+  const zFromT = (t) => zMin * Math.pow(ZMAX / zMin, Math.min(1, Math.max(0, t)))
+  const tFromZ = (z) => Math.log(Math.max(z, zMin) / zMin) / Math.log(ZMAX / zMin)
   const zoomStep = (dir) => {
-    const list = [...new Set([...ZOOMS, fitZoom])].sort((a, b) => a - b)
-    const next = dir > 0 ? list.find((z) => z > zoom * 1.01) : [...list].reverse().find((z) => z < zoom * 0.99)
+    const cur = Math.max(zoom, fitZoom)
+    const list = [...new Set([...ZOOMS.filter((z) => z > fitZoom), fitZoom])].sort((a, b) => a - b)
+    const next = dir > 0 ? list.find((z) => z > cur * 1.01) : [...list].reverse().find((z) => z < cur * 0.99)
     if (next) setZoom(next)
   }
-
   useEffect(() => {
     const h = (ev) => { const d = ev.detail || {}; if (d.step) zoomStep(d.step); else if (d.fit) setZoom(fitZoom, 0); else if (d.t != null) setZoom(zFromT(d.t)) }
     window.addEventListener('mh-zoom', h)
     return () => window.removeEventListener('mh-zoom', h)
   })
   // tell the toolbar the zoom level and which years are on screen
+  const yearAtX = (x) => (layout.cols.find((c) => c.x + c.w >= x) || layout.cols[layout.cols.length - 1]).y
   const report = () => {
     const box = scroller.current
-    if (!box || !layout || !onZoomInfo) return
-    const yearAt = (x) => {
-      const er = [...layout.eras].reverse().find((r) => r.x <= x) || layout.eras[0]
-      return Math.min(er.to, Math.max(er.from, Math.floor(er.from + ((x - er.x) / er.w) * (er.to - er.from + 1))))
-    }
-    onZoomInfo({ t: tFromZ(zoom), from: yearAt(box.scrollLeft), to: yearAt(box.scrollLeft + box.clientWidth), fit: Math.abs(zoom - fitZoom) < 0.01 })
+    if (!box || !layout || !onZoomInfo || !layout.cols.length) return
+    const z = Math.max(zoom, fitZoom)
+    onZoomInfo({ t: tFromZ(z), from: yearAtX(box.scrollLeft), to: yearAtX(box.scrollLeft + box.clientWidth), fit: z <= fitZoom * 1.01 })
   }
   useEffect(report, [zoom, layout]) // eslint-disable-line react-hooks/exhaustive-deps
   const reportFrame = useRef(0)
@@ -504,8 +566,9 @@ function Overview({ ver, hidden, matches, sel, activeYear, select, selectYear, o
     if (!box) return
     const h = (e) => {
       const at = e.clientX - box.getBoundingClientRect().left
-      if (e.ctrlKey || e.metaKey) { e.preventDefault(); setZoom(zoom * Math.exp(-e.deltaY * (Math.abs(e.deltaY) < 40 ? 0.012 : 0.0025)), at); return }
-      if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) { e.preventDefault(); box.scrollLeft += e.deltaY }
+      if (e.ctrlKey || e.metaKey) { e.preventDefault(); setZoom(Math.max(zoom, fitZoom) * Math.exp(-e.deltaY * (Math.abs(e.deltaY) < 40 ? 0.012 : 0.0025)), at); return }
+      // up/down moves along the years, unless the rows themselves need scrolling (very short screens); shift + wheel always moves along
+      if (Math.abs(e.deltaY) > Math.abs(e.deltaX) && (e.shiftKey || !wrap.current?.classList.contains('is-tall'))) { e.preventDefault(); box.scrollLeft += e.deltaY }
     }
     box.addEventListener('wheel', h, { passive: false })
     return () => box.removeEventListener('wheel', h)
@@ -516,7 +579,7 @@ function Overview({ ver, hidden, matches, sel, activeYear, select, selectYear, o
   const down = (e) => {
     if (e.pointerType === 'touch') {
       touches.current.set(e.pointerId, e.clientX)
-      if (touches.current.size === 2) { const [a, b] = [...touches.current.values()]; drag.current = { pinch: Math.abs(a - b) || 1, z: zoom, at: (a + b) / 2 - scroller.current.getBoundingClientRect().left } }
+      if (touches.current.size === 2) { const [a, b] = [...touches.current.values()]; drag.current = { pinch: Math.abs(a - b) || 1, z: Math.max(zoom, fitZoom), at: (a + b) / 2 - scroller.current.getBoundingClientRect().left } }
       return
     }
     if (e.button !== 0 || e.target.closest('button')) return
@@ -542,72 +605,71 @@ function Overview({ ver, hidden, matches, sel, activeYear, select, selectYear, o
   }, [sel, activeYear, Boolean(layout)]) // eslint-disable-line react-hooks/exhaustive-deps
 
   if (!layout) return <div className="mh-tx" ref={wrap}><div className="mh-tx__lanes" /><div className="mh-tx__scroll" ref={scroller} /></div>
-  const { W, eras, xOf, fs, lineH, placed, ticks, rowTop, rowHt } = layout
+  const { W, cols, gaps, at, xOf, eras, placed, ticks } = layout
+  const { fs, lh, laneH, lines, rowTop, rowHt, contentH } = rowsLay
+  const tall = contentH > size.h + 1
   const selE = sel ? BYID.get(sel) : null
   const links = selE && placed.has(sel) ? [...(selE.from || []).map(([f]) => f), ...(CHILDREN.get(sel) || []).map(([c]) => c)].filter((id) => placed.has(id)) : []
   const linked = new Set(links)
-  const yAt = (l) => rowTop.get(l.e.col) + l.off + l.lane * lineH
+  const nowCol = activeYear != null ? at.get(activeYear) : null
   const pickYear = (ev) => {
     if (drag.current?.moved || ev.target.closest('button')) return
     const x = ev.clientX - scroller.current.getBoundingClientRect().left + scroller.current.scrollLeft
-    let best = null, bd = Infinity
-    for (const l of placed.values()) { const d = Math.abs(xOf(l.e.y) - x); if (d < bd) { bd = d; best = l.e.y } }
-    if (best != null && bd < 30) selectYear(best)
+    const c = cols.find((cc) => x >= cc.x && x < cc.x + cc.w)
+    if (c) selectYear(c.y)
   }
+  const tiny = phone ? 22 : 26
 
   return (
-    <div className={`mh-tx${phone ? ' is-phone' : ''}`} ref={wrap} style={{ '--lane': `${LANE}px`, '--top': `${TOP}px` }}>
+    <div className={`mh-tx${phone ? ' is-phone' : ''}${tall ? ' is-tall' : ''}`} ref={wrap} style={{ '--lane': `${LANE}px`, '--top': `${TOP}px`, '--content-h': `${contentH}px` }}>
       <div className="mh-tx__lanes" aria-hidden>
         <span className="mh-tx__corner">Topics ↓ · Years →</span>
-        {rows.map((c, i) => (
-          <span key={c.id} className={`mh-tx__lane${selE?.col === c.id ? ' is-on' : ''}`} style={{ top: rowTop?.get(c.id) ?? 0, height: rowHt?.get(c.id) ?? 0, '--c': c.color }} title={`${c.label} · from ${FIRST.get(c.id)} · ${COUNT.get(c.id)} events`}>
+        {rows.map((c) => (
+          <span key={c.id} className={`mh-tx__lane${selE?.col === c.id ? ' is-on' : ''}`} style={{ top: rowTop.get(c.id), height: rowHt.get(c.id), '--c': c.color }} title={`${c.label} · from ${FIRST.get(c.id)} · ${COUNT.get(c.id)} events`}>
             <i />{phone ? c.short.split(/[ &,:]/)[0] : c.short}{!phone && <small>{COUNT.get(c.id)}</small>}
           </span>
         ))}
       </div>
       <div className="mh-tx__scroll" ref={scroller} onScroll={onScroll} onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up} onClick={pickYear} onPointerLeave={() => setTip(null)}>
         <div className="mh-tx__in" style={{ width: W }}>
-          {eras.map((er) => (
+          {eras.map((er) => er.w > 0 && (
             <div key={er.i} className={`mh-tx__era${er.i % 2 ? ' is-alt' : ''}`} style={{ left: er.x, width: er.w }} title={`${eraRange(er.i)} · ${ERAS[er.i].label}. ${ERAS[er.i].blurb}`}>
               <span className="mh-tx__eno">{er.w > 70 ? `Period ${er.i + 1}` : er.i + 1}</span>
               {er.w > 130 && <span className="mh-tx__elab">{ERAS[er.i].label}</span>}
             </div>
           ))}
-          {ticks.map((t) => <span key={`t${t.y}`} className={`mh-tx__tick${t.minor ? '' : ' is-era'}`} style={{ left: t.x }}>{t.y}</span>)}
-          {ticks.map((t) => <i key={`g${t.y}`} className={`mh-tx__grid${t.minor ? '' : ' is-era'}`} style={{ left: t.x }} />)}
+          {gaps.map((g) => <i key={`gap${g.from}`} className="mh-tx__gap" style={{ left: g.x, width: g.w }} title={`${g.from === g.to ? g.from : `${g.from}–${g.to}`}: no events`} />)}
+          {ticks.map((t) => <span key={`t${t.y}`} className="mh-tx__tick" style={{ left: t.x }}>{t.y}</span>)}
+          {cols.map((c) => c.w >= 8 && <i key={`g${c.y}`} className="mh-tx__grid" style={{ left: c.x }} />)}
           {rows.map((c, i) => <div key={c.id} className={`mh-tx__row${i % 2 ? ' is-alt' : ''}${selE?.col === c.id ? ' is-on' : ''}`} style={{ top: rowTop.get(c.id), height: rowHt.get(c.id), '--c': c.color }} />)}
-          {activeYear != null && <i className="mh-tx__now" style={{ left: xOf(activeYear) }}><b>{activeYear}</b></i>}
-          <svg className="mh-tx__svg" width={W} height={size.h - BAR} aria-hidden>
+          {activeYear != null && (nowCol
+            ? <i className="mh-tx__now is-col" style={{ left: nowCol.x, width: nowCol.w }}><b>{activeYear}</b></i>
+            : <i className="mh-tx__now" style={{ left: xOf(activeYear) }}><b>{activeYear}</b></i>)}
+          <svg className="mh-tx__svg" width={W} height={(tall ? contentH : size.h) - BAR} aria-hidden>
             {links.map((id) => {
               const a = placed.get(sel), b = placed.get(id)
-              const ay = yAt(a) + lineH / 2, by = yAt(b) + lineH / 2
+              const ay = a.top + laneH / 2, by = b.top + laneH / 2
               const mx = (a.x + b.x) / 2
               return <path key={id} d={`M${a.x},${ay} C${mx},${ay} ${mx},${by} ${b.x},${by}`} />
             })}
           </svg>
-          {/* each event's own years: the box runs from the start of its first year to the end of its last, nothing more */}
           {[...placed.values()].map((l) => {
             const e = l.e
-            const end = xOf((e.y2 && e.y2 > e.y ? e.y2 : e.y) + 1)
-            return <i key={`d${e.id}`} className={`mh-tx__dur${sel === e.id ? ' is-sel' : ''}${matches && !matches.has(e.id) ? ' is-dim' : ''}`}
-              style={{ left: l.x, top: yAt(l) + 1, width: Math.max(4, end - l.x), height: lineH - 2, '--c': COL.get(e.col).color }} />
-          })}
-          {[...placed.values()].map((l) => {
-            const e = l.e
-            const cls = ['mh-tx__ev', e.mine && 'is-mine', sel === e.id && 'is-sel', linked.has(e.id) && 'is-rel', l.w < 40 && 'is-short',
+            const cls = ['mh-tx__ev', endOf(e) > e.y && 'is-span', l.w < tiny && 'is-tiny', e.mine && 'is-mine', sel === e.id && 'is-sel', linked.has(e.id) && 'is-rel',
               matches && !matches.has(e.id) && 'is-dim', sel && sel !== e.id && !linked.has(e.id) && 'is-quiet', !sel && activeYear === e.y && 'is-year'].filter(Boolean).join(' ')
             return (
-              <button key={e.id} id={`mh-ev-${e.id}`} className={cls} style={{ left: l.x, top: yAt(l) + 1, width: l.w, height: lineH - 2, fontSize: fs, '--c': COL.get(e.col).color }}
+              <button key={e.id} id={`mh-ev-${e.id}`} className={cls} style={{ left: l.x, top: l.top, width: l.w, height: laneH - 2, fontSize: fs, lineHeight: lh, '--c': COL.get(e.col).color, '--lines': lines }}
                 onClick={(ev) => { ev.stopPropagation(); if (!drag.current?.moved) { setTip(null); select(e.id) } }}
                 onPointerEnter={() => setTip(l)} onFocus={() => setTip(l)} onBlur={() => setTip(null)} aria-label={`${span(e)}: ${e.t}`}>
-                <b className="mh-tx__yr">{e.y}</b>{e.t}
+                <span>{e.t}</span>
               </button>
             )
           })}
           {tip && (() => {
-            const y = yAt(tip), left = tip.x - (scroller.current?.scrollLeft || 0) > viewW * 0.6
+            const y = tip.top, left = tip.x - (scroller.current?.scrollLeft || 0) > viewW * 0.6
+            const up = y > size.h * 0.6
             return (
-              <div className={`mh-tx__tip${left ? ' is-left' : ''}${y > size.h * 0.6 ? ' is-up' : ''}`} style={{ left: left ? tip.x : tip.x, top: y > size.h * 0.6 ? y - 6 : y + lineH + 6, '--c': COL.get(tip.e.col).color }} role="tooltip">
+              <div className={`mh-tx__tip${left ? ' is-left' : ''}${up ? ' is-up' : ''}`} style={{ left: left ? tip.x + Math.min(tip.w, 40) : tip.x, top: up ? y - 6 : y + laneH + 3, '--c': COL.get(tip.e.col).color }} role="tooltip">
                 <small>{tip.e.d || span(tip.e)} · {COL.get(tip.e.col).short}</small>
                 <strong>{tip.e.t}</strong>
                 <span>{firstSentence(tip.e.w)}</span>
