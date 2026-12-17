@@ -473,10 +473,51 @@ found = [
     statement_trick('examples', 'Statements giving examples ("such as", "including") are correct',
         'A statement that lists examples with such as, including or for example is usually correct.',
         r'\b(such as|including|e\.g\.|for example|for instance)\b', True),
+    statement_trick('helps', 'Statements that say something "helps" are correct',
+        'A statement that something helps (helps in, helps to) do something is usually correct: a modest claim of benefit is hard to make false.',
+        r'\bhelps?\b', True),
+    statement_trick('cannot', '"Cannot" statements lean wrong',
+        'A statement that something cannot be done or cannot happen is wrong more often than an average statement.',
+        r"\b(cannot|can not|can't)\b", False),
 ]
 for t in found:
     t['found'] = True
 tricks.extend(found)
+
+# ------------------------------------------------- "places in the news" and other place-matching: "none" wins
+# Questions that pair places with something (country, river, reason in the news) or ask how many listed places fit,
+# in Geography, International Relations and Environment. Where an option says none (none of the pairs, neither),
+# that option is the pick.
+PLACE_WORDS = rx(r'\b(places?|regions?|areas?|rivers?|lakes?|countr(y|ies)|islands?|cit(y|ies)|towns?|ports?|straits?|seas?|mountains?|hills?|ranges?'
+                 r'|national parks?|sanctuar(y|ies)|reserves?|wetlands?|sites?|located|location|border\w*|capitals?|states?|passes?|glaciers?'
+                 r'|volcano\w*|water ?bod(y|ies)|waterfalls?|deserts?|lagoons?|plateaus?)\b')
+NONE_OPT = rx(r'^\s*(none\b|neither\b)')
+
+
+def place_none(q):
+    r = QS.get(q['id'])
+    if not r or r['kind'] not in ('pairs', 'pairs-count', 'count', 'statements'):
+        return None
+    if q['subject'] not in ('Geography', 'International Relations', 'Environment'):
+        return None
+    head = re.split(r'\n\s*(?:1|I)[.)]\s', q['stem'])[0]
+    listed = r['kind'] in ('pairs', 'pairs-count') or re.search(r'consider the following (?!statements)', head, re.I)
+    if not listed or not PLACE_WORDS.search(head):
+        return None
+    ni = [k for k, o in enumerate(q['options']) if NONE_OPT.search(o)]
+    return ni[0] if len(ni) == 1 else None
+
+
+pn = q_trick('places-none', 'Matching places: "none" is the answer',
+    'In questions that match places with something (a country, a river, a reason for being in the news) or ask how many of the listed places fit, '
+    'the option saying none are right is the answer more often than any other.',
+    [(q, place_none(q)) for q in qs],
+    note='Tested on Geography, International Relations and Environment questions whose items are places, where one option says none. '
+         'Picking one of four options at random is right 25% of the time.')
+pn['found'] = True
+pn['verdict_note'] = ('Only a handful of PYQs offer a “none” option on a place question, so treat this as a strong hint, not a rule: '
+                      'rule out the pairs you know first, and lean to “none” when you are left unsure.')
+tricks.append(pn)
 
 # ------------------------------------------------- more tricks aspirants use (from shared notes), tested the same way
 more = [
@@ -863,7 +904,7 @@ SIMPLE = {
     'soft-tone': '“May”, “can”, “generally” usually mean right',
     'many-facts': 'A statement packed with facts is a little riskier',
     'geo-directions': 'North/south or east/west mix-ups: not a useful sign',
-    'ministries': 'The wrong ministry for a scheme is a common trap',
+    'ministries': 'Who set it up or runs it: the wrong body is a common trap',
     'exact-data': 'Exact numbers tell you nothing',
     'range-data': '“About” or “up to” does not mean right',
     'contradictory': 'Two statements that clash can’t both be right',
@@ -903,6 +944,9 @@ SIMPLE = {
     'shortest-option': 'The shortest option: a tiny edge',
     'odd-option': 'The option that looks different is a trap',
     'term-a': '“What does this term mean?”: (a) is right a bit more often',
+    'helps': 'Statements saying something “helps” are usually right',
+    'cannot': '“Cannot” statements lean wrong',
+    'places-none': 'Matching places: “none” is often the answer',
     'detail-names': 'Full names and exact details: not a useful sign',
     'longest-name': 'The longest name in the options: not a useful sign',
     'past-answer': 'An old PYQ’s answer is often right again',
@@ -1018,10 +1062,23 @@ def per_period(keys, ok):
     return out
 
 
+def clue(tid, text):
+    """the words in this statement that set the trick off, as written (empty for tricks without a word pattern)"""
+    pat = REGEX.get(tid) or globals().get('MARK', {}).get(tid)
+    if not pat:
+        return []
+    out = []
+    for m in pat.finditer(text):
+        w = m.group(0).strip()
+        if w and w not in out:
+            out.append(w)
+    return out[:3]
+
+
 def flag_ex(k, lst=None):
     lst = lst or flags_at[k]
     return {'q': k[0], 'year': byid[k[0]]['year'], 'text': textof[k]['text'], 'true': truth[k],
-            'by': [{'trick': TID[t]['title'], 'says': v} for t, v in lst]}
+            'by': [{'trick': TID[t]['title'], 'says': v, 'clue': clue(t, textof[k]['text'])} for t, v in lst]}
 
 
 newest = lambda keys: sorted(keys, key=lambda k: (-byid[k[0]]['year'], byid[k[0]]['num'], k[1]))
@@ -1064,7 +1121,7 @@ def walk_case(q, ids):
     for tid in ids:
         for (qid, i), v in PRED[tid].items():
             if qid == q:
-                raw[i].append((TID[tid]['title'], v))
+                raw[i].append((tid, v))
     d = merged(ids).get(q, {})
     sets = [option_set(o, r['n']) for o in qq['options']]
     says_of = lambda st, i: ((i + 1) in st) != r['neg']   # does this option treat statement i as correct?
@@ -1072,7 +1129,7 @@ def walk_case(q, ids):
     cut = [any(says_of(st, i) != v for i, v in d.items()) for st in sets]
     m = max(sc)
     return {'q': q, 'year': qq['year'], 'neg': r['neg'], 'kind': r['kind'], 'stem': (qq.get('stem') or '').strip().split('\n')[0][:220],
-            'flags': [{'i': i, 'text': textof[(q, i)]['text'], 'by': [{'trick': t, 'says': v} for t, v in raw[i]],
+            'flags': [{'i': i, 'text': textof[(q, i)]['text'], 'by': [{'trick': TID[t]['title'], 'says': v, 'clue': clue(t, textof[(q, i)]['text'])} for t, v in raw[i]],
                        'clash': i not in d, 'true': truth[(q, i)]} for i in sorted(raw)],
             'options': [{'text': o, 'score': sc[j], 'cut': cut[j], 'says': {str(i): says_of(sets[j], i) for i in sorted(raw)}}
                         for j, o in enumerate(qq['options'])],
@@ -1667,6 +1724,16 @@ PLAIN = {
  'longest-name': ('Longest name among the options → not a clue',
    ['Don’t pick an option just because it is the longest or most elaborate name.',
     'It was the answer less often than a random pick; cut options with what you know instead.']),
+ 'helps': ('“Helps” → often true',
+   ['Look for a statement saying something helps or helps in doing something.',
+    'A modest claim of benefit is hard to make false: lean true unless you know otherwise.']),
+ 'cannot': ('“Cannot” → leans false',
+   ['Look for cannot or can not in a statement.',
+    'Ask whether there is any case where it can: there usually is, so lean false.']),
+ 'places-none': ('Matching places → “none” leans right',
+   ['Use it on questions that pair places with a country, river or news reason, or ask how many listed places fit.',
+    'Check the pairs you know. If each one you know is wrong, “none” is the likely answer.',
+    'Few PYQs to go on: use it when stuck, not over what you know.']),
  'term-a': ('“What does this term mean?” → (a) leans right',
    ['Use it on questions like “‘Aerial metagenomics’ best refers to…” where all four options are full sentences.',
     'First cut the options you know are wrong.',

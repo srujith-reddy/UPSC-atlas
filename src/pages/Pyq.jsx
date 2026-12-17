@@ -419,7 +419,7 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
             <span className="pyq-tricks__tag">New</span>
             <span className="pyq-tricks__body">
               <strong>Elimination tricks, tested on these PYQs</strong>
-              <span>47 tricks people use to guess, checked against every GS answer key since 2011: which ones actually work, which option is right most often, and PYQs to practise them on.</span>
+              <span>50 tricks people use to guess, checked against every GS answer key since 2011: which ones actually work, which option is right most often, and PYQs to practise them on.</span>
             </span>
             <Icon name="arrow" size={18} className="pyq-tricks__go" />
           </Link>

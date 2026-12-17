@@ -453,7 +453,8 @@ function StepByStep({ walks }) {
                 {w.flags.map((f) => (
                   <li key={f.i} className={f.clash ? 'is-clash' : ''}>
                     <b>{name(f.i)}</b>
-                    {f.by.map((b, k) => <span key={k} className="tkl__sbs-said">{b.trick} → says <em className={b.says ? 'is-t' : 'is-f'}>{b.says ? 'correct' : 'wrong'}</em></span>)}
+                    <q className="tkl__sbs-text"><Marked text={f.text} marks={[...new Set(f.by.flatMap((b) => b.clue || []))]} /></q>
+                    {f.by.map((b, k) => <span key={k} className="tkl__sbs-said"><Clue words={b.clue} />{b.trick} → says <em className={b.says ? 'is-t' : 'is-f'}>{b.says ? 'correct' : 'wrong'}</em></span>)}
                     {f.clash && <span className="tkl__sbs-note">The tricks disagree, so leave this statement out. Neither wins by default.</span>}
                   </li>
                 ))}
@@ -996,7 +997,7 @@ function OverlapEx({ e, tone, head }) {
     <figure className={`tkl__oex is-${tone}`}>
       <figcaption>{head} · <QLink id={e.q} year={e.year} /></figcaption>
       <p>“{e.text}”</p>
-      <ul>{e.by.map((b, k) => <li key={k}>{b.trick} → <b>{b.says ? 'true' : 'false'}</b></li>)}</ul>
+      <ul>{e.by.map((b, k) => <li key={k}><Clue words={b.clue} />{b.trick} → <b>{b.says ? 'true' : 'false'}</b></li>)}</ul>
       <p className="tkl__oex-key">Answer key: <b className={e.true ? 'is-t' : 'is-f'}>{e.true ? 'true' : 'false'}</b></p>
     </figure>
   )
@@ -1131,6 +1132,12 @@ function Examples({ title, items }) {
       </ul>
     </div>
   )
+}
+
+// the words in a statement that set a trick off, before the trick's name: “every” · Extreme words…
+function Clue({ words }) {
+  if (!words?.length) return null
+  return <><span className="tkl__clue">{words.map((w, k) => <span key={k}>{k > 0 && ', '}“{w}”</span>)}</span>{' · '}</>
 }
 
 // highlight the clue words inside a statement
