@@ -1,306 +1,470 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1284" height="516" viewBox="0 0 1284 516"><title>GS III syllabus pointers and revision themes</title><rect width="100%" height="100%" fill="#0c1421"/>
 <text x="34" y="40" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#ffc67d" font-weight="700">UPSCAtlas    /    MAINS     •     GS III</text>
 <text x="34" y="83" font-family="DejaVu Sans,sans-serif" font-size="28" fill="#ffffff" font-weight="700">Syllabus pointers</text>
-<text x="660" y="83" font-family="DejaVu Sans,sans-serif" font-size="28" fill="#ffffff" font-weight="700">What to analyse</text>
-<rect x="34" y="106" width="555" height="168" rx="10" fill="#17283b" stroke="#324258"/>
-<text x="54" y="151.5" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#ffc67d" font-weight="700">GS3.01</text>
-<text x="54" y="178.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Indian Economy and issues relating to planning,</text>
-<text x="54" y="201.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">mobilization, of resources, growth, development and</text>
-<text x="54" y="224.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">employment.</text>
-<path d="M589 190.0 C624 190.0 624 134.0 660 134.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="660" y="83" font-family="DejaVu Sans,sans-serif" font-size="28" fill="#ffffff" font-weight="700">Recurring micro-themes</text>
+<rect x="34" y="106" width="555" height="336" rx="10" fill="#17283b" stroke="#324258"/>
+<text x="54" y="235.5" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#ffc67d" font-weight="700">GS3.01</text>
+<text x="54" y="262.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Indian Economy and issues relating to planning,</text>
+<text x="54" y="285.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">mobilization, of resources, growth, development and</text>
+<text x="54" y="308.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">employment.</text>
+<path d="M589 274.0 C624 274.0 624 134.0 660 134.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="111.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="134.0" r="4" fill="#ffc67d"/>
-<text x="680" y="140.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Structural change and growth without enough jobs</text>
-<path d="M589 190.0 C624 190.0 624 190.0 660 190.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="140.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Economic planning</text>
+<path d="M589 274.0 C624 274.0 624 190.0 660 190.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="167.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="190.0" r="4" fill="#ffc67d"/>
-<text x="680" y="196.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Credit allocation and resource mobilisation</text>
-<path d="M589 190.0 C624 190.0 624 246.0 660 246.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="196.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Growth measurement</text>
+<path d="M589 274.0 C624 274.0 624 246.0 660 246.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="223.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="246.0" r="4" fill="#ffc67d"/>
-<text x="680" y="252.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Planning priorities and development outcomes</text>
-<rect x="34" y="124" width="555" height="112" rx="10" fill="#17283b" stroke="#324258"/>
-<text x="54" y="164.5" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#ffc67d" font-weight="700">GS3.02</text>
-<text x="54" y="191.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Inclusive growth and issues arising from it.</text>
-<path d="M589 180.0 C624 180.0 624 152.0 660 152.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="252.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Employment and jobless growth</text>
+<path d="M589 274.0 C624 274.0 624 302.0 660 302.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<rect x="660" y="279.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
+<circle cx="660" cy="302.0" r="4" fill="#ffc67d"/>
+<text x="680" y="308.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Savings and capital formation</text>
+<path d="M589 274.0 C624 274.0 624 358.0 660 358.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<rect x="660" y="335.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
+<circle cx="660" cy="358.0" r="4" fill="#ffc67d"/>
+<text x="680" y="364.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Banking and credit</text>
+<path d="M589 274.0 C624 274.0 624 414.0 660 414.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<rect x="660" y="391.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
+<circle cx="660" cy="414.0" r="4" fill="#ffc67d"/>
+<text x="680" y="420.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Inflation and monetary policy</text>
+<rect x="34" y="124" width="555" height="224" rx="10" fill="#17283b" stroke="#324258"/>
+<text x="54" y="220.5" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#ffc67d" font-weight="700">GS3.02</text>
+<text x="54" y="247.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Inclusive growth and issues arising from it.</text>
+<path d="M589 236.0 C624 236.0 624 152.0 660 152.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="129.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="152.0" r="4" fill="#ffc67d"/>
-<text x="680" y="158.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Access to finance and distribution of gains</text>
-<path d="M589 180.0 C624 180.0 624 208.0 660 208.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="158.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Financial inclusion</text>
+<path d="M589 236.0 C624 236.0 624 208.0 660 208.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="185.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="208.0" r="4" fill="#ffc67d"/>
-<text x="680" y="214.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Informality, gender gaps and job quality</text>
-<rect x="34" y="142" width="555" height="112" rx="10" fill="#17283b" stroke="#324258"/>
-<text x="54" y="182.5" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#ffc67d" font-weight="700">GS3.03</text>
-<text x="54" y="209.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Government Budgeting.</text>
-<path d="M589 198.0 C624 198.0 624 170.0 660 170.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="214.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Income inequality</text>
+<path d="M589 236.0 C624 236.0 624 264.0 660 264.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<rect x="660" y="241.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
+<circle cx="660" cy="264.0" r="4" fill="#ffc67d"/>
+<text x="680" y="270.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Informal employment</text>
+<path d="M589 236.0 C624 236.0 624 320.0 660 320.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<rect x="660" y="297.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
+<circle cx="660" cy="320.0" r="4" fill="#ffc67d"/>
+<text x="680" y="326.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Women in the workforce</text>
+<rect x="34" y="142" width="555" height="224" rx="10" fill="#17283b" stroke="#324258"/>
+<text x="54" y="238.5" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#ffc67d" font-weight="700">GS3.03</text>
+<text x="54" y="265.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Government Budgeting.</text>
+<path d="M589 254.0 C624 254.0 624 170.0 660 170.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="147.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="170.0" r="4" fill="#ffc67d"/>
-<text x="680" y="176.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Revenue composition and expenditure priorities</text>
-<path d="M589 198.0 C624 198.0 624 226.0 660 226.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="176.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Tax reforms</text>
+<path d="M589 254.0 C624 254.0 624 226.0 660 226.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="203.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="226.0" r="4" fill="#ffc67d"/>
-<text x="680" y="232.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Fiscal deficits and quality of capital spending</text>
-<rect x="34" y="160" width="555" height="224" rx="10" fill="#17283b" stroke="#324258"/>
-<text x="54" y="210.5" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#ffc67d" font-weight="700">GS3.04</text>
-<text x="54" y="237.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Major crops-cropping patterns in various parts of the</text>
-<text x="54" y="260.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">country, - different types of irrigation and irrigation</text>
-<text x="54" y="283.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">systems storage, transport and marketing of agricultural</text>
-<text x="54" y="306.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">produce and issues and related constraints; e-technology</text>
-<text x="54" y="329.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">in the aid of farmers.</text>
-<path d="M589 272.0 C624 272.0 624 188.0 660 188.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="232.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Government expenditure</text>
+<path d="M589 254.0 C624 254.0 624 282.0 660 282.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<rect x="660" y="259.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
+<circle cx="660" cy="282.0" r="4" fill="#ffc67d"/>
+<text x="680" y="288.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Fiscal deficit and public debt</text>
+<path d="M589 254.0 C624 254.0 624 338.0 660 338.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<rect x="660" y="315.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
+<circle cx="660" cy="338.0" r="4" fill="#ffc67d"/>
+<text x="680" y="344.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Budgeting methods</text>
+<rect x="34" y="160" width="555" height="392" rx="10" fill="#17283b" stroke="#324258"/>
+<text x="54" y="294.5" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#ffc67d" font-weight="700">GS3.04</text>
+<text x="54" y="321.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Major crops-cropping patterns in various parts of the</text>
+<text x="54" y="344.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">country, - different types of irrigation and irrigation</text>
+<text x="54" y="367.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">systems storage, transport and marketing of agricultural</text>
+<text x="54" y="390.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">produce and issues and related constraints; e-technology</text>
+<text x="54" y="413.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">in the aid of farmers.</text>
+<path d="M589 356.0 C624 356.0 624 188.0 660 188.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="165.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="188.0" r="4" fill="#ffc67d"/>
-<text x="680" y="194.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Crop diversification and regional incentives</text>
-<path d="M589 272.0 C624 272.0 624 244.0 660 244.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="194.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Cropping patterns</text>
+<path d="M589 356.0 C624 356.0 624 244.0 660 244.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="221.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="244.0" r="4" fill="#ffc67d"/>
-<text x="680" y="250.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Irrigation efficiency and groundwater depletion</text>
-<path d="M589 272.0 C624 272.0 624 300.0 660 300.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="250.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Crop diversification</text>
+<path d="M589 356.0 C624 356.0 624 300.0 660 300.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="277.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="300.0" r="4" fill="#ffc67d"/>
-<text x="680" y="306.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Storage, transport costs and farm gate prices</text>
-<path d="M589 272.0 C624 272.0 624 356.0 660 356.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="306.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Irrigation systems</text>
+<path d="M589 356.0 C624 356.0 624 356.0 660 356.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="333.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="356.0" r="4" fill="#ffc67d"/>
-<text x="680" y="362.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Digital advisories and farmer adoption</text>
-<rect x="34" y="178" width="555" height="280" rx="10" fill="#17283b" stroke="#324258"/>
-<text x="54" y="256.5" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#ffc67d" font-weight="700">GS3.05</text>
-<text x="54" y="283.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Issues related to direct and indirect farm subsidies and</text>
-<text x="54" y="306.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">minimum support prices; Public Distribution System-</text>
-<text x="54" y="329.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">objectives, functioning, limitations, revamping; issues of</text>
-<text x="54" y="352.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">buffer stocks and food security; Technology missions;</text>
-<text x="54" y="375.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">economics of animal-rearing.</text>
-<path d="M589 318.0 C624 318.0 624 206.0 660 206.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="362.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Farm water efficiency</text>
+<path d="M589 356.0 C624 356.0 624 412.0 660 412.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<rect x="660" y="389.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
+<circle cx="660" cy="412.0" r="4" fill="#ffc67d"/>
+<text x="680" y="418.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Agricultural marketing</text>
+<path d="M589 356.0 C624 356.0 624 468.0 660 468.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<rect x="660" y="445.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
+<circle cx="660" cy="468.0" r="4" fill="#ffc67d"/>
+<text x="680" y="474.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Storage and logistics</text>
+<path d="M589 356.0 C624 356.0 624 524.0 660 524.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<rect x="660" y="501.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
+<circle cx="660" cy="524.0" r="4" fill="#ffc67d"/>
+<text x="680" y="530.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Digital agriculture</text>
+<rect x="34" y="178" width="555" height="392" rx="10" fill="#17283b" stroke="#324258"/>
+<text x="54" y="312.5" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#ffc67d" font-weight="700">GS3.05</text>
+<text x="54" y="339.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Issues related to direct and indirect farm subsidies and</text>
+<text x="54" y="362.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">minimum support prices; Public Distribution System-</text>
+<text x="54" y="385.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">objectives, functioning, limitations, revamping; issues of</text>
+<text x="54" y="408.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">buffer stocks and food security; Technology missions;</text>
+<text x="54" y="431.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">economics of animal-rearing.</text>
+<path d="M589 374.0 C624 374.0 624 206.0 660 206.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="183.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="206.0" r="4" fill="#ffc67d"/>
-<text x="680" y="212.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Subsidies, MSP and distortions in crop choice</text>
-<path d="M589 318.0 C624 318.0 624 262.0 660 262.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="212.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Farm subsidies</text>
+<path d="M589 374.0 C624 374.0 624 262.0 660 262.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="239.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="262.0" r="4" fill="#ffc67d"/>
-<text x="680" y="268.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">PDS targeting, leakage and portability</text>
-<path d="M589 318.0 C624 318.0 624 318.0 660 318.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="268.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">MSP and procurement</text>
+<path d="M589 374.0 C624 374.0 624 318.0 660 318.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="295.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="318.0" r="4" fill="#ffc67d"/>
-<text x="680" y="324.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Buffer stocks and price stabilisation</text>
-<path d="M589 318.0 C624 318.0 624 374.0 660 374.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="324.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Public distribution system</text>
+<path d="M589 374.0 C624 374.0 624 374.0 660 374.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="351.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="374.0" r="4" fill="#ffc67d"/>
-<text x="680" y="380.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Technology missions and farm productivity</text>
-<path d="M589 318.0 C624 318.0 624 430.0 660 430.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="380.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Buffer stocks</text>
+<path d="M589 374.0 C624 374.0 624 430.0 660 430.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="407.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="430.0" r="4" fill="#ffc67d"/>
-<text x="680" y="436.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Livestock economics and household incomes</text>
-<rect x="34" y="196" width="555" height="126" rx="10" fill="#17283b" stroke="#324258"/>
-<text x="54" y="220.5" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#ffc67d" font-weight="700">GS3.06</text>
-<text x="54" y="247.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Food processing and related industries in India- scope’</text>
-<text x="54" y="270.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">and significance, location, upstream and downstream</text>
-<text x="54" y="293.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">requirements, supply chain management.</text>
-<path d="M589 259.0 C624 259.0 624 231.0 660 231.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
-<rect x="660" y="208.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
-<circle cx="660" cy="231.0" r="4" fill="#ffc67d"/>
-<text x="680" y="237.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Processing clusters and location decisions</text>
-<path d="M589 259.0 C624 259.0 624 287.0 660 287.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
-<rect x="660" y="264.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
-<circle cx="660" cy="287.0" r="4" fill="#ffc67d"/>
-<text x="680" y="293.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Cold chains, value addition and market linkages</text>
-<rect x="34" y="214" width="555" height="112" rx="10" fill="#17283b" stroke="#324258"/>
-<text x="54" y="254.5" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#ffc67d" font-weight="700">GS3.07</text>
-<text x="54" y="281.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Land reforms in India.</text>
-<path d="M589 270.0 C624 270.0 624 242.0 660 242.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="436.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Food security</text>
+<path d="M589 374.0 C624 374.0 624 486.0 660 486.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<rect x="660" y="463.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
+<circle cx="660" cy="486.0" r="4" fill="#ffc67d"/>
+<text x="680" y="492.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Agricultural technology missions</text>
+<path d="M589 374.0 C624 374.0 624 542.0 660 542.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<rect x="660" y="519.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
+<circle cx="660" cy="542.0" r="4" fill="#ffc67d"/>
+<text x="680" y="548.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Dairy and livestock economics</text>
+<rect x="34" y="196" width="555" height="168" rx="10" fill="#17283b" stroke="#324258"/>
+<text x="54" y="241.5" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#ffc67d" font-weight="700">GS3.06</text>
+<text x="54" y="268.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Food processing and related industries in India- scope’</text>
+<text x="54" y="291.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">and significance, location, upstream and downstream</text>
+<text x="54" y="314.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">requirements, supply chain management.</text>
+<path d="M589 280.0 C624 280.0 624 224.0 660 224.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<rect x="660" y="201.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
+<circle cx="660" cy="224.0" r="4" fill="#ffc67d"/>
+<text x="680" y="230.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Food processing clusters</text>
+<path d="M589 280.0 C624 280.0 624 280.0 660 280.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<rect x="660" y="257.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
+<circle cx="660" cy="280.0" r="4" fill="#ffc67d"/>
+<text x="680" y="286.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Cold chains</text>
+<path d="M589 280.0 C624 280.0 624 336.0 660 336.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<rect x="660" y="313.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
+<circle cx="660" cy="336.0" r="4" fill="#ffc67d"/>
+<text x="680" y="342.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Value addition and supply chains</text>
+<rect x="34" y="214" width="555" height="168" rx="10" fill="#17283b" stroke="#324258"/>
+<text x="54" y="282.5" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#ffc67d" font-weight="700">GS3.07</text>
+<text x="54" y="309.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Land reforms in India.</text>
+<path d="M589 298.0 C624 298.0 624 242.0 660 242.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="219.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="242.0" r="4" fill="#ffc67d"/>
-<text x="680" y="248.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Tenancy security and redistribution</text>
-<path d="M589 270.0 C624 270.0 624 298.0 660 298.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="248.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Tenancy reforms</text>
+<path d="M589 298.0 C624 298.0 624 298.0 660 298.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="275.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="298.0" r="4" fill="#ffc67d"/>
-<text x="680" y="304.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Fragmented holdings and land consolidation</text>
-<rect x="34" y="232" width="555" height="112" rx="10" fill="#17283b" stroke="#324258"/>
-<text x="54" y="261.0" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#ffc67d" font-weight="700">GS3.08</text>
-<text x="54" y="288.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Effects of liberalization on the economy, changes in</text>
-<text x="54" y="311.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">industrial policy and their effects on industrial growth.</text>
-<path d="M589 288.0 C624 288.0 624 260.0 660 260.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="304.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Land redistribution</text>
+<path d="M589 298.0 C624 298.0 624 354.0 660 354.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<rect x="660" y="331.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
+<circle cx="660" cy="354.0" r="4" fill="#ffc67d"/>
+<text x="680" y="360.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Fragmentation and consolidation</text>
+<rect x="34" y="232" width="555" height="224" rx="10" fill="#17283b" stroke="#324258"/>
+<text x="54" y="317.0" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#ffc67d" font-weight="700">GS3.08</text>
+<text x="54" y="344.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Effects of liberalization on the economy, changes in</text>
+<text x="54" y="367.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">industrial policy and their effects on industrial growth.</text>
+<path d="M589 344.0 C624 344.0 624 260.0 660 260.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="237.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="260.0" r="4" fill="#ffc67d"/>
-<text x="680" y="266.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Trade opening and manufacturing competitiveness</text>
-<path d="M589 288.0 C624 288.0 624 316.0 660 316.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="266.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Liberalisation and trade</text>
+<path d="M589 344.0 C624 344.0 624 316.0 660 316.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="293.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="316.0" r="4" fill="#ffc67d"/>
-<text x="680" y="322.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Industrial incentives and small enterprise growth</text>
-<rect x="34" y="250" width="555" height="112" rx="10" fill="#17283b" stroke="#324258"/>
-<text x="54" y="279.0" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#ffc67d" font-weight="700">GS3.09</text>
-<text x="54" y="306.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Infrastructure: Energy, Ports, Roads, Airports, Railways</text>
-<text x="54" y="329.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">etc.</text>
-<path d="M589 306.0 C624 306.0 624 278.0 660 278.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="322.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Manufacturing policy</text>
+<path d="M589 344.0 C624 344.0 624 372.0 660 372.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<rect x="660" y="349.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
+<circle cx="660" cy="372.0" r="4" fill="#ffc67d"/>
+<text x="680" y="378.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">MSME competitiveness</text>
+<path d="M589 344.0 C624 344.0 624 428.0 660 428.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<rect x="660" y="405.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
+<circle cx="660" cy="428.0" r="4" fill="#ffc67d"/>
+<text x="680" y="434.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Foreign investment</text>
+<rect x="34" y="250" width="555" height="280" rx="10" fill="#17283b" stroke="#324258"/>
+<text x="54" y="363.0" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#ffc67d" font-weight="700">GS3.09</text>
+<text x="54" y="390.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Infrastructure: Energy, Ports, Roads, Airports, Railways</text>
+<text x="54" y="413.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">etc.</text>
+<path d="M589 390.0 C624 390.0 624 278.0 660 278.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="255.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="278.0" r="4" fill="#ffc67d"/>
-<text x="680" y="284.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Power reliability and the energy transition</text>
-<path d="M589 306.0 C624 306.0 624 334.0 660 334.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="284.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Power sector</text>
+<path d="M589 390.0 C624 390.0 624 334.0 660 334.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="311.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="334.0" r="4" fill="#ffc67d"/>
-<text x="680" y="340.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Multimodal transport and logistics bottlenecks</text>
-<rect x="34" y="268" width="555" height="112" rx="10" fill="#17283b" stroke="#324258"/>
-<text x="54" y="308.5" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#ffc67d" font-weight="700">GS3.10</text>
-<text x="54" y="335.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Investment models.</text>
-<path d="M589 324.0 C624 324.0 624 296.0 660 296.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="340.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Renewable energy infrastructure</text>
+<path d="M589 390.0 C624 390.0 624 390.0 660 390.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<rect x="660" y="367.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
+<circle cx="660" cy="390.0" r="4" fill="#ffc67d"/>
+<text x="680" y="396.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Road and rail connectivity</text>
+<path d="M589 390.0 C624 390.0 624 446.0 660 446.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<rect x="660" y="423.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
+<circle cx="660" cy="446.0" r="4" fill="#ffc67d"/>
+<text x="680" y="452.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Ports and inland waterways</text>
+<path d="M589 390.0 C624 390.0 624 502.0 660 502.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<rect x="660" y="479.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
+<circle cx="660" cy="502.0" r="4" fill="#ffc67d"/>
+<text x="680" y="508.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Civil aviation</text>
+<rect x="34" y="268" width="555" height="168" rx="10" fill="#17283b" stroke="#324258"/>
+<text x="54" y="336.5" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#ffc67d" font-weight="700">GS3.10</text>
+<text x="54" y="363.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Investment models.</text>
+<path d="M589 352.0 C624 352.0 624 296.0 660 296.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="273.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="296.0" r="4" fill="#ffc67d"/>
-<text x="680" y="302.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">PPP contracts and allocation of risk</text>
-<path d="M589 324.0 C624 324.0 624 352.0 660 352.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="302.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Public–private partnerships</text>
+<path d="M589 352.0 C624 352.0 624 352.0 660 352.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="329.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="352.0" r="4" fill="#ffc67d"/>
-<text x="680" y="358.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Financing long-term infrastructure projects</text>
-<rect x="34" y="286" width="555" height="168" rx="10" fill="#17283b" stroke="#324258"/>
-<text x="54" y="343.0" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#ffc67d" font-weight="700">GS3.11</text>
-<text x="54" y="370.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Science and Technology- developments and their</text>
-<text x="54" y="393.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">applications and effects in everyday life.</text>
-<path d="M589 370.0 C624 370.0 624 314.0 660 314.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="358.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Infrastructure financing</text>
+<path d="M589 352.0 C624 352.0 624 408.0 660 408.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<rect x="660" y="385.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
+<circle cx="660" cy="408.0" r="4" fill="#ffc67d"/>
+<text x="680" y="414.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Project risk management</text>
+<rect x="34" y="286" width="555" height="224" rx="10" fill="#17283b" stroke="#324258"/>
+<text x="54" y="371.0" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#ffc67d" font-weight="700">GS3.11</text>
+<text x="54" y="398.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Science and Technology- developments and their</text>
+<text x="54" y="421.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">applications and effects in everyday life.</text>
+<path d="M589 398.0 C624 398.0 624 314.0 660 314.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="291.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="314.0" r="4" fill="#ffc67d"/>
-<text x="680" y="320.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Biomedical innovation and health outcomes</text>
-<path d="M589 370.0 C624 370.0 624 370.0 660 370.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="320.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Medical technologies</text>
+<path d="M589 398.0 C624 398.0 624 370.0 660 370.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="347.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="370.0" r="4" fill="#ffc67d"/>
-<text x="680" y="376.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">New materials and energy applications</text>
-<path d="M589 370.0 C624 370.0 624 426.0 660 426.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="376.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Nuclear technology</text>
+<path d="M589 398.0 C624 398.0 624 426.0 660 426.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="403.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="426.0" r="4" fill="#ffc67d"/>
-<text x="680" y="432.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Automation and everyday service delivery</text>
-<rect x="34" y="304" width="555" height="126" rx="10" fill="#17283b" stroke="#324258"/>
-<text x="54" y="328.5" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#ffc67d" font-weight="700">GS3.12</text>
-<text x="54" y="355.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Achievements of Indians in science &amp; technology;</text>
-<text x="54" y="378.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">indigenization of technology and developing new</text>
-<text x="54" y="401.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">technology.</text>
-<path d="M589 367.0 C624 367.0 624 339.0 660 339.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
-<rect x="660" y="316.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
-<circle cx="660" cy="339.0" r="4" fill="#ffc67d"/>
-<text x="680" y="345.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Indigenous research and technology transfer</text>
-<path d="M589 367.0 C624 367.0 624 395.0 660 395.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
-<rect x="660" y="372.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
-<circle cx="660" cy="395.0" r="4" fill="#ffc67d"/>
-<text x="680" y="401.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Domestic capability in strategic industries</text>
-<rect x="34" y="322" width="555" height="280" rx="10" fill="#17283b" stroke="#324258"/>
-<text x="54" y="423.5" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#ffc67d" font-weight="700">GS3.13</text>
-<text x="54" y="450.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Awareness in the fields of IT, Space, Computers, robotics,</text>
-<text x="54" y="473.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">nano-technology, bio-technology and issues relating to</text>
-<text x="54" y="496.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">intellectual property rights.</text>
-<path d="M589 462.0 C624 462.0 624 350.0 660 350.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="432.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Clean energy technologies</text>
+<path d="M589 398.0 C624 398.0 624 482.0 660 482.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<rect x="660" y="459.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
+<circle cx="660" cy="482.0" r="4" fill="#ffc67d"/>
+<text x="680" y="488.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Automation and employment</text>
+<rect x="34" y="304" width="555" height="168" rx="10" fill="#17283b" stroke="#324258"/>
+<text x="54" y="349.5" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#ffc67d" font-weight="700">GS3.12</text>
+<text x="54" y="376.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Achievements of Indians in science &amp; technology;</text>
+<text x="54" y="399.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">indigenization of technology and developing new</text>
+<text x="54" y="422.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">technology.</text>
+<path d="M589 388.0 C624 388.0 624 332.0 660 332.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<rect x="660" y="309.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
+<circle cx="660" cy="332.0" r="4" fill="#ffc67d"/>
+<text x="680" y="338.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Indigenous defence technology</text>
+<path d="M589 388.0 C624 388.0 624 388.0 660 388.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<rect x="660" y="365.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
+<circle cx="660" cy="388.0" r="4" fill="#ffc67d"/>
+<text x="680" y="394.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Research and innovation ecosystem</text>
+<path d="M589 388.0 C624 388.0 624 444.0 660 444.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<rect x="660" y="421.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
+<circle cx="660" cy="444.0" r="4" fill="#ffc67d"/>
+<text x="680" y="450.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Technology transfer</text>
+<rect x="34" y="322" width="555" height="448" rx="10" fill="#17283b" stroke="#324258"/>
+<text x="54" y="507.5" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#ffc67d" font-weight="700">GS3.13</text>
+<text x="54" y="534.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Awareness in the fields of IT, Space, Computers, robotics,</text>
+<text x="54" y="557.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">nano-technology, bio-technology and issues relating to</text>
+<text x="54" y="580.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">intellectual property rights.</text>
+<path d="M589 546.0 C624 546.0 624 350.0 660 350.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="327.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="350.0" r="4" fill="#ffc67d"/>
-<text x="680" y="356.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Space missions and satellite applications</text>
-<path d="M589 462.0 C624 462.0 624 406.0 660 406.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="356.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Space exploration</text>
+<path d="M589 546.0 C624 546.0 624 406.0 660 406.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="383.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="406.0" r="4" fill="#ffc67d"/>
-<text x="680" y="412.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">AI, computing and robotics</text>
-<path d="M589 462.0 C624 462.0 624 462.0 660 462.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="412.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Satellite applications</text>
+<path d="M589 546.0 C624 546.0 624 462.0 660 462.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="439.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="462.0" r="4" fill="#ffc67d"/>
-<text x="680" y="468.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Nanotechnology and material properties</text>
-<path d="M589 462.0 C624 462.0 624 518.0 660 518.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="468.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Artificial intelligence</text>
+<path d="M589 546.0 C624 546.0 624 518.0 660 518.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="495.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="518.0" r="4" fill="#ffc67d"/>
-<text x="680" y="524.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Genetic engineering and biosafety</text>
-<path d="M589 462.0 C624 462.0 624 574.0 660 574.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="524.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Robotics</text>
+<path d="M589 546.0 C624 546.0 624 574.0 660 574.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="551.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="574.0" r="4" fill="#ffc67d"/>
-<text x="680" y="580.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Patent protection versus access to innovation</text>
-<rect x="34" y="340" width="555" height="224" rx="10" fill="#17283b" stroke="#324258"/>
-<text x="54" y="425.0" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#ffc67d" font-weight="700">GS3.14</text>
-<text x="54" y="452.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Conservation, environmental pollution and degradation,</text>
-<text x="54" y="475.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">environmental impact assessment.</text>
-<path d="M589 452.0 C624 452.0 624 368.0 660 368.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="580.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Quantum computing</text>
+<path d="M589 546.0 C624 546.0 624 630.0 660 630.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<rect x="660" y="607.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
+<circle cx="660" cy="630.0" r="4" fill="#ffc67d"/>
+<text x="680" y="636.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Nanotechnology</text>
+<path d="M589 546.0 C624 546.0 624 686.0 660 686.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<rect x="660" y="663.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
+<circle cx="660" cy="686.0" r="4" fill="#ffc67d"/>
+<text x="680" y="692.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Biotechnology and genetic engineering</text>
+<path d="M589 546.0 C624 546.0 624 742.0 660 742.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<rect x="660" y="719.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
+<circle cx="660" cy="742.0" r="4" fill="#ffc67d"/>
+<text x="680" y="748.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Intellectual property rights</text>
+<rect x="34" y="340" width="555" height="504" rx="10" fill="#17283b" stroke="#324258"/>
+<text x="54" y="565.0" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#ffc67d" font-weight="700">GS3.14</text>
+<text x="54" y="592.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Conservation, environmental pollution and degradation,</text>
+<text x="54" y="615.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">environmental impact assessment.</text>
+<path d="M589 592.0 C624 592.0 624 368.0 660 368.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="345.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="368.0" r="4" fill="#ffc67d"/>
-<text x="680" y="374.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Habitat protection and community livelihoods</text>
-<path d="M589 452.0 C624 452.0 624 424.0 660 424.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="374.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Biodiversity conservation</text>
+<path d="M589 592.0 C624 592.0 624 424.0 660 424.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="401.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="424.0" r="4" fill="#ffc67d"/>
-<text x="680" y="430.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Pollution sources and waste management</text>
-<path d="M589 452.0 C624 452.0 624 480.0 660 480.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="430.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Forest and wildlife management</text>
+<path d="M589 592.0 C624 592.0 624 480.0 660 480.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="457.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="480.0" r="4" fill="#ffc67d"/>
-<text x="680" y="486.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Environmental impact assessment and compliance</text>
-<path d="M589 452.0 C624 452.0 624 536.0 660 536.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="486.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Wetlands and coastal ecosystems</text>
+<path d="M589 592.0 C624 592.0 624 536.0 660 536.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="513.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="536.0" r="4" fill="#ffc67d"/>
-<text x="680" y="542.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Climate adaptation and ecosystem resilience</text>
-<rect x="34" y="358" width="555" height="168" rx="10" fill="#17283b" stroke="#324258"/>
-<text x="54" y="426.5" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#ffc67d" font-weight="700">GS3.15</text>
-<text x="54" y="453.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Disaster and disaster management.</text>
-<path d="M589 442.0 C624 442.0 624 386.0 660 386.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="542.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Air pollution</text>
+<path d="M589 592.0 C624 592.0 624 592.0 660 592.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<rect x="660" y="569.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
+<circle cx="660" cy="592.0" r="4" fill="#ffc67d"/>
+<text x="680" y="598.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Water pollution</text>
+<path d="M589 592.0 C624 592.0 624 648.0 660 648.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<rect x="660" y="625.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
+<circle cx="660" cy="648.0" r="4" fill="#ffc67d"/>
+<text x="680" y="654.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Waste management</text>
+<path d="M589 592.0 C624 592.0 624 704.0 660 704.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<rect x="660" y="681.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
+<circle cx="660" cy="704.0" r="4" fill="#ffc67d"/>
+<text x="680" y="710.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Environmental impact assessment</text>
+<path d="M589 592.0 C624 592.0 624 760.0 660 760.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<rect x="660" y="737.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
+<circle cx="660" cy="760.0" r="4" fill="#ffc67d"/>
+<text x="680" y="766.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Climate mitigation</text>
+<path d="M589 592.0 C624 592.0 624 816.0 660 816.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<rect x="660" y="793.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
+<circle cx="660" cy="816.0" r="4" fill="#ffc67d"/>
+<text x="680" y="822.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Climate adaptation</text>
+<rect x="34" y="358" width="555" height="448" rx="10" fill="#17283b" stroke="#324258"/>
+<text x="54" y="566.5" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#ffc67d" font-weight="700">GS3.15</text>
+<text x="54" y="593.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Disaster and disaster management.</text>
+<path d="M589 582.0 C624 582.0 624 386.0 660 386.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="363.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="386.0" r="4" fill="#ffc67d"/>
-<text x="680" y="392.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Exposure, vulnerability and hazard mapping</text>
-<path d="M589 442.0 C624 442.0 624 442.0 660 442.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="392.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Flood management</text>
+<path d="M589 582.0 C624 582.0 624 442.0 660 442.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="419.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="442.0" r="4" fill="#ffc67d"/>
-<text x="680" y="448.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Early warning and community preparedness</text>
-<path d="M589 442.0 C624 442.0 624 498.0 660 498.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="448.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Drought management</text>
+<path d="M589 582.0 C624 582.0 624 498.0 660 498.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="475.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="498.0" r="4" fill="#ffc67d"/>
-<text x="680" y="504.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Recovery and resilient reconstruction</text>
-<rect x="34" y="376" width="555" height="112" rx="10" fill="#17283b" stroke="#324258"/>
-<text x="54" y="416.5" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#ffc67d" font-weight="700">GS3.16</text>
-<text x="54" y="443.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Linkages between development and spread of extremism.</text>
-<path d="M589 432.0 C624 432.0 624 404.0 660 404.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="504.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Cyclone preparedness</text>
+<path d="M589 582.0 C624 582.0 624 554.0 660 554.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<rect x="660" y="531.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
+<circle cx="660" cy="554.0" r="4" fill="#ffc67d"/>
+<text x="680" y="560.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Earthquake resilience</text>
+<path d="M589 582.0 C624 582.0 624 610.0 660 610.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<rect x="660" y="587.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
+<circle cx="660" cy="610.0" r="4" fill="#ffc67d"/>
+<text x="680" y="616.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Landslide risk reduction</text>
+<path d="M589 582.0 C624 582.0 624 666.0 660 666.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<rect x="660" y="643.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
+<circle cx="660" cy="666.0" r="4" fill="#ffc67d"/>
+<text x="680" y="672.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Early warning systems</text>
+<path d="M589 582.0 C624 582.0 624 722.0 660 722.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<rect x="660" y="699.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
+<circle cx="660" cy="722.0" r="4" fill="#ffc67d"/>
+<text x="680" y="728.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Community-based disaster management</text>
+<path d="M589 582.0 C624 582.0 624 778.0 660 778.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<rect x="660" y="755.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
+<circle cx="660" cy="778.0" r="4" fill="#ffc67d"/>
+<text x="680" y="784.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Rehabilitation and reconstruction</text>
+<rect x="34" y="376" width="555" height="168" rx="10" fill="#17283b" stroke="#324258"/>
+<text x="54" y="444.5" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#ffc67d" font-weight="700">GS3.16</text>
+<text x="54" y="471.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Linkages between development and spread of extremism.</text>
+<path d="M589 460.0 C624 460.0 624 404.0 660 404.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="381.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="404.0" r="4" fill="#ffc67d"/>
-<text x="680" y="410.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Displacement, deprivation and extremist recruitment</text>
-<path d="M589 432.0 C624 432.0 624 460.0 660 460.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="410.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Left-wing extremism</text>
+<path d="M589 460.0 C624 460.0 624 460.0 660 460.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="437.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="460.0" r="4" fill="#ffc67d"/>
-<text x="680" y="466.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Development responses to left-wing extremism</text>
-<rect x="34" y="394" width="555" height="112" rx="10" fill="#17283b" stroke="#324258"/>
-<text x="54" y="423.0" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#ffc67d" font-weight="700">GS3.17</text>
-<text x="54" y="450.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Role of external state and non-state actors in creating</text>
-<text x="54" y="473.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">challenges to internal security.</text>
-<path d="M589 450.0 C624 450.0 624 422.0 660 422.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="466.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Development and displacement</text>
+<path d="M589 460.0 C624 460.0 624 516.0 660 516.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<rect x="660" y="493.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
+<circle cx="660" cy="516.0" r="4" fill="#ffc67d"/>
+<text x="680" y="522.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Counter-insurgency and rehabilitation</text>
+<rect x="34" y="394" width="555" height="168" rx="10" fill="#17283b" stroke="#324258"/>
+<text x="54" y="451.0" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#ffc67d" font-weight="700">GS3.17</text>
+<text x="54" y="478.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Role of external state and non-state actors in creating</text>
+<text x="54" y="501.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">challenges to internal security.</text>
+<path d="M589 478.0 C624 478.0 624 422.0 660 422.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="399.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="422.0" r="4" fill="#ffc67d"/>
-<text x="680" y="428.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Proxy groups and cross-border radicalisation</text>
-<path d="M589 450.0 C624 450.0 624 478.0 660 478.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="428.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Cross-border terrorism</text>
+<path d="M589 478.0 C624 478.0 624 478.0 660 478.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="455.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="478.0" r="4" fill="#ffc67d"/>
-<text x="680" y="484.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">External interference and hybrid threats</text>
-<rect x="34" y="412" width="555" height="168" rx="10" fill="#17283b" stroke="#324258"/>
-<text x="54" y="446.0" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#ffc67d" font-weight="700">GS3.18</text>
-<text x="54" y="473.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Challenges to internal security through communication</text>
-<text x="54" y="496.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">networks, role of media and social networking sites in</text>
-<text x="54" y="519.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">internal security challenges, basics of cyber security;</text>
-<text x="54" y="542.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">money-laundering and its prevention.</text>
-<path d="M589 496.0 C624 496.0 624 440.0 660 440.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="484.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Radicalisation</text>
+<path d="M589 478.0 C624 478.0 624 534.0 660 534.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<rect x="660" y="511.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
+<circle cx="660" cy="534.0" r="4" fill="#ffc67d"/>
+<text x="680" y="540.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">State-sponsored security threats</text>
+<rect x="34" y="412" width="555" height="224" rx="10" fill="#17283b" stroke="#324258"/>
+<text x="54" y="474.0" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#ffc67d" font-weight="700">GS3.18</text>
+<text x="54" y="501.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Challenges to internal security through communication</text>
+<text x="54" y="524.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">networks, role of media and social networking sites in</text>
+<text x="54" y="547.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">internal security challenges, basics of cyber security;</text>
+<text x="54" y="570.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">money-laundering and its prevention.</text>
+<path d="M589 524.0 C624 524.0 624 440.0 660 440.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="417.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="440.0" r="4" fill="#ffc67d"/>
-<text x="680" y="446.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Social media, misinformation and public order</text>
-<path d="M589 496.0 C624 496.0 624 496.0 660 496.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="446.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Cybersecurity</text>
+<path d="M589 524.0 C624 524.0 624 496.0 660 496.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="473.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="496.0" r="4" fill="#ffc67d"/>
-<text x="680" y="502.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Network security and critical infrastructure</text>
-<path d="M589 496.0 C624 496.0 624 552.0 660 552.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="502.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Social media and internal security</text>
+<path d="M589 524.0 C624 524.0 624 552.0 660 552.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="529.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="552.0" r="4" fill="#ffc67d"/>
-<text x="680" y="558.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Detecting and preventing money laundering</text>
-<rect x="34" y="430" width="555" height="112" rx="10" fill="#17283b" stroke="#324258"/>
-<text x="54" y="459.0" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#ffc67d" font-weight="700">GS3.19</text>
-<text x="54" y="486.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Security challenges and their management in border</text>
-<text x="54" y="509.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">areas - linkages of organized crime with terrorism.</text>
-<path d="M589 486.0 C624 486.0 624 458.0 660 458.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="558.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Critical information infrastructure</text>
+<path d="M589 524.0 C624 524.0 624 608.0 660 608.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<rect x="660" y="585.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
+<circle cx="660" cy="608.0" r="4" fill="#ffc67d"/>
+<text x="680" y="614.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Money laundering</text>
+<rect x="34" y="430" width="555" height="224" rx="10" fill="#17283b" stroke="#324258"/>
+<text x="54" y="515.0" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#ffc67d" font-weight="700">GS3.19</text>
+<text x="54" y="542.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Security challenges and their management in border</text>
+<text x="54" y="565.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">areas - linkages of organized crime with terrorism.</text>
+<path d="M589 542.0 C624 542.0 624 458.0 660 458.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="435.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="458.0" r="4" fill="#ffc67d"/>
-<text x="680" y="464.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Difficult terrain and border surveillance</text>
-<path d="M589 486.0 C624 486.0 624 514.0 660 514.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="464.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Land border management</text>
+<path d="M589 542.0 C624 542.0 624 514.0 660 514.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="491.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="514.0" r="4" fill="#ffc67d"/>
-<text x="680" y="520.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Smuggling networks and terror financing</text>
-<rect x="34" y="448" width="555" height="112" rx="10" fill="#17283b" stroke="#324258"/>
-<text x="54" y="488.5" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#ffc67d" font-weight="700">GS3.20</text>
-<text x="54" y="515.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Various Security forces and agencies and their mandate.</text>
-<path d="M589 504.0 C624 504.0 624 476.0 660 476.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="520.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Coastal security</text>
+<path d="M589 542.0 C624 542.0 624 570.0 660 570.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<rect x="660" y="547.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
+<circle cx="660" cy="570.0" r="4" fill="#ffc67d"/>
+<text x="680" y="576.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Drug trafficking</text>
+<path d="M589 542.0 C624 542.0 624 626.0 660 626.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<rect x="660" y="603.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
+<circle cx="660" cy="626.0" r="4" fill="#ffc67d"/>
+<text x="680" y="632.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Terror financing and organised crime</text>
+<rect x="34" y="448" width="555" height="168" rx="10" fill="#17283b" stroke="#324258"/>
+<text x="54" y="516.5" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#ffc67d" font-weight="700">GS3.20</text>
+<text x="54" y="543.5" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Various Security forces and agencies and their mandate.</text>
+<path d="M589 532.0 C624 532.0 624 476.0 660 476.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="453.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="476.0" r="4" fill="#ffc67d"/>
-<text x="680" y="482.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Mandates and jurisdiction of security agencies</text>
-<path d="M589 504.0 C624 504.0 624 532.0 660 532.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<text x="680" y="482.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Central armed police forces</text>
+<path d="M589 532.0 C624 532.0 624 532.0 660 532.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
 <rect x="660" y="509.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
 <circle cx="660" cy="532.0" r="4" fill="#ffc67d"/>
-<text x="680" y="538.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Inter-agency coordination during operations</text>
-<text x="34" y="484" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#ffc67d" font-weight="400">Source • UPSCAtlas CSE syllabus transcription     /     Themes are editorial revision prompts.</text></svg>
+<text x="680" y="538.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Intelligence coordination</text>
+<path d="M589 532.0 C624 532.0 624 588.0 660 588.0" fill="none" stroke="#ffc67d" stroke-width="2"/>
+<rect x="660" y="565.0" width="590" height="46" rx="10" fill="#132032" stroke="#324258"/>
+<circle cx="660" cy="588.0" r="4" fill="#ffc67d"/>
+<text x="680" y="594.0" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ecf2ff" font-weight="400">Investigative agencies</text>
+<text x="34" y="484" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#ffc67d" font-weight="400">Source • UPSCAtlas CSE syllabus transcription     /     Themes are editorial revision categories.</text></svg>

@@ -117,6 +117,8 @@ The first pass uses text patterns and source classifications with individual cor
 
 ## Micro-themes
 
+Each syllabus pointer branches directly into recurring revision topics. Specific judgments, events and cases belong in questions or notes. These are editorial categories inspired by the grouping approach in Civilsdaily’s 2025 Mains guide. The year-wise questions have not yet been tagged with these new IDs.
+
 [GS 1](read-1.md) · [GS 2](read-2.md) · [GS 3](read-3.md) · [GS 4](read-4.md)
 
 ## Syllabus flowcharts
