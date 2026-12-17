@@ -116,6 +116,6 @@ The first pass uses text patterns and source classifications with individual cor
 
 ## Syllabus flowcharts
 
-[GS I · 278 questions](gs-1.svg) · [GS II · 319 questions](gs-2.svg) · [GS III · 407 questions](gs-3.svg) · [GS IV · 177 questions](gs-4.svg)
+[GS I](gs-1.svg) · [GS II](gs-2.svg) · [GS III](gs-3.svg) · [GS IV](gs-4.svg)
 
-Each line connects a condensed syllabus pointer to a revision theme. The two legacy questions are excluded.
+Each left node reproduces one item from the [app syllabus](../../../../src/data/cse-syllabus.json). Follow its branches to specific analytical themes. [The mapping](syllabus-pointers.json) gives each branch a unique ID and references its broader revision theme within the same GS paper. The pointer numbers are local identifiers. A broad theme may span several pointers, so its question count cannot be assigned to each branch. The earlier question classifications remain provisional.

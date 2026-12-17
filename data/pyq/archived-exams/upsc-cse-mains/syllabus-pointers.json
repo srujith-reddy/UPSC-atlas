@@ -1,0 +1,1250 @@
+{
+  "source": "https://www.upsc.gov.in/uploads/2026/05/Civil-Services-Preliminary-Examination-2026-Notice-E.pdf",
+  "pointers": [
+    {
+      "id": "GS1.01",
+      "paper": "GS I",
+      "syllabusPointer": "Indian culture will cover the salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "themes": [
+        {
+          "id": "GS1.01.1",
+          "theme": "Patronage and regional styles in temple architecture",
+          "parentThemeId": "mains-architecture-performing-arts-and-material-heritage"
+        },
+        {
+          "id": "GS1.01.2",
+          "theme": "Sculpture, painting and performance as social evidence",
+          "parentThemeId": "mains-architecture-performing-arts-and-material-heritage"
+        },
+        {
+          "id": "GS1.01.3",
+          "theme": "Bhakti, Sufi traditions and vernacular literature",
+          "parentThemeId": "mains-religion-literature-and-cultural-exchange"
+        },
+        {
+          "id": "GS1.01.4",
+          "theme": "Inscriptions and texts as evidence of cultural life",
+          "parentThemeId": "mains-early-indian-societies-and-historical-sources"
+        }
+      ]
+    },
+    {
+      "id": "GS1.02",
+      "paper": "GS I",
+      "syllabusPointer": "Modern Indian history from about the middle of the eighteenth century until the present- significant events, personalities, issues.",
+      "themes": [
+        {
+          "id": "GS1.02.1",
+          "theme": "Colonial revenue systems and rural distress",
+          "parentThemeId": "mains-colonial-rule-and-its-socioeconomic-impact"
+        },
+        {
+          "id": "GS1.02.2",
+          "theme": "Deindustrialisation and changes in livelihoods",
+          "parentThemeId": "mains-colonial-rule-and-its-socioeconomic-impact"
+        },
+        {
+          "id": "GS1.02.3",
+          "theme": "Reform movements and changes in gender relations",
+          "parentThemeId": "mains-social-reform-and-cultural-awakening"
+        }
+      ]
+    },
+    {
+      "id": "GS1.03",
+      "paper": "GS I",
+      "syllabusPointer": "The Freedom Struggle — its various stages and important contributors/contributions from different parts of the country.",
+      "themes": [
+        {
+          "id": "GS1.03.1",
+          "theme": "Evolution from petitions to mass mobilisation",
+          "parentThemeId": "mains-nationalism-resistance-and-freedom-movements"
+        },
+        {
+          "id": "GS1.03.2",
+          "theme": "Regional, tribal and peasant contributions",
+          "parentThemeId": "mains-nationalism-resistance-and-freedom-movements"
+        },
+        {
+          "id": "GS1.03.3",
+          "theme": "Women and competing visions of nationalism",
+          "parentThemeId": "mains-nationalism-resistance-and-freedom-movements"
+        }
+      ]
+    },
+    {
+      "id": "GS1.04",
+      "paper": "GS I",
+      "syllabusPointer": "Post-independence consolidation and reorganization within the country.",
+      "themes": [
+        {
+          "id": "GS1.04.1",
+          "theme": "Accession and integration of princely states",
+          "parentThemeId": "mains-national-integration-and-state-reorganisation"
+        },
+        {
+          "id": "GS1.04.2",
+          "theme": "Linguistic reorganisation and national unity",
+          "parentThemeId": "mains-national-integration-and-state-reorganisation"
+        }
+      ]
+    },
+    {
+      "id": "GS1.05",
+      "paper": "GS I",
+      "syllabusPointer": "History of the world will include events from 18th century such as industrial revolution, world wars, redrawal of national boundaries, colonization, decolonization, political philosophies like communism, capitalism, socialism etc.— their forms and effect on the society.",
+      "themes": [
+        {
+          "id": "GS1.05.1",
+          "theme": "Industrialisation and changing class relations",
+          "parentThemeId": "mains-revolutions-and-global-political-change"
+        },
+        {
+          "id": "GS1.05.2",
+          "theme": "Political ideologies and their social consequences",
+          "parentThemeId": "mains-revolutions-and-global-political-change"
+        },
+        {
+          "id": "GS1.05.3",
+          "theme": "World wars and the redrawing of borders",
+          "parentThemeId": "mains-imperialism-wars-and-decolonisation"
+        },
+        {
+          "id": "GS1.05.4",
+          "theme": "Colonial rule and paths to independence",
+          "parentThemeId": "mains-imperialism-wars-and-decolonisation"
+        }
+      ]
+    },
+    {
+      "id": "GS1.06",
+      "paper": "GS I",
+      "syllabusPointer": "Salient features of Indian Society, Diversity of India.",
+      "themes": [
+        {
+          "id": "GS1.06.1",
+          "theme": "Cultural diversity and shared identities",
+          "parentThemeId": "mains-diversity-identity-and-social-cohesion"
+        },
+        {
+          "id": "GS1.06.2",
+          "theme": "Persistence and change in caste relations",
+          "parentThemeId": "mains-caste-tribes-and-social-mobility"
+        },
+        {
+          "id": "GS1.06.3",
+          "theme": "Changing household and kinship structures",
+          "parentThemeId": "mains-gender-family-and-changing-social-roles"
+        }
+      ]
+    },
+    {
+      "id": "GS1.07",
+      "paper": "GS I",
+      "syllabusPointer": "Role of women and women’s organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies.",
+      "themes": [
+        {
+          "id": "GS1.07.1",
+          "theme": "Women's organisations and collective agency",
+          "parentThemeId": "mains-gender-family-and-changing-social-roles"
+        },
+        {
+          "id": "GS1.07.2",
+          "theme": "Fertility decline, ageing and demographic dividend",
+          "parentThemeId": "mains-migration-urbanisation-and-demographic-change"
+        },
+        {
+          "id": "GS1.07.3",
+          "theme": "Caste, social mobility and intergenerational poverty",
+          "parentThemeId": "mains-caste-tribes-and-social-mobility"
+        },
+        {
+          "id": "GS1.07.4",
+          "theme": "Migration, informal settlements and urban services",
+          "parentThemeId": "mains-migration-urbanisation-and-demographic-change"
+        }
+      ]
+    },
+    {
+      "id": "GS1.08",
+      "paper": "GS I",
+      "syllabusPointer": "Effects of globalization on Indian society.",
+      "themes": [
+        {
+          "id": "GS1.08.1",
+          "theme": "Global markets and changes in family life",
+          "parentThemeId": "mains-globalisation-and-social-transformation"
+        },
+        {
+          "id": "GS1.08.2",
+          "theme": "Cultural homogenisation versus local identities",
+          "parentThemeId": "mains-globalisation-and-social-transformation"
+        }
+      ]
+    },
+    {
+      "id": "GS1.09",
+      "paper": "GS I",
+      "syllabusPointer": "Social empowerment, communalism, regionalism & secularism.",
+      "themes": [
+        {
+          "id": "GS1.09.1",
+          "theme": "Representation and mobility of marginalised groups",
+          "parentThemeId": "mains-caste-tribes-and-social-mobility"
+        },
+        {
+          "id": "GS1.09.2",
+          "theme": "Communal polarisation and Indian secularism",
+          "parentThemeId": "mains-diversity-identity-and-social-cohesion"
+        },
+        {
+          "id": "GS1.09.3",
+          "theme": "Regional aspirations and national cohesion",
+          "parentThemeId": "mains-diversity-identity-and-social-cohesion"
+        }
+      ]
+    },
+    {
+      "id": "GS1.10",
+      "paper": "GS I",
+      "syllabusPointer": "Salient features of world’s physical geography.",
+      "themes": [
+        {
+          "id": "GS1.10.1",
+          "theme": "Plate movements and the formation of landforms",
+          "parentThemeId": "mains-landforms-biomes-and-changing-landscapes"
+        },
+        {
+          "id": "GS1.10.2",
+          "theme": "Atmospheric circulation and monsoon variability",
+          "parentThemeId": "mains-atmospheric-circulation-and-climatic-patterns"
+        },
+        {
+          "id": "GS1.10.3",
+          "theme": "Ocean currents and their climatic effects",
+          "parentThemeId": "mains-oceanography-and-coastal-processes"
+        }
+      ]
+    },
+    {
+      "id": "GS1.11",
+      "paper": "GS I",
+      "syllabusPointer": "Distribution of key natural resources across the world (including South Asia and the Indian sub- continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "themes": [
+        {
+          "id": "GS1.11.1",
+          "theme": "Spatial variation in freshwater availability",
+          "parentThemeId": "mains-water-resources-and-river-systems"
+        },
+        {
+          "id": "GS1.11.2",
+          "theme": "Mineral and energy resource distribution",
+          "parentThemeId": "mains-resources-minerals-and-energy-geography"
+        },
+        {
+          "id": "GS1.11.3",
+          "theme": "Why farms, factories and services cluster or relocate",
+          "parentThemeId": "mains-location-of-economic-activity-and-trade-geography"
+        }
+      ]
+    },
+    {
+      "id": "GS1.12",
+      "paper": "GS I",
+      "syllabusPointer": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "themes": [
+        {
+          "id": "GS1.12.1",
+          "theme": "Earthquakes, volcanism and tsunami formation",
+          "parentThemeId": "mains-landforms-biomes-and-changing-landscapes"
+        },
+        {
+          "id": "GS1.12.2",
+          "theme": "Cyclone development and changing storm tracks",
+          "parentThemeId": "mains-atmospheric-circulation-and-climatic-patterns"
+        },
+        {
+          "id": "GS1.12.3",
+          "theme": "Glacier retreat and downstream river flows",
+          "parentThemeId": "mains-water-resources-and-river-systems"
+        },
+        {
+          "id": "GS1.12.4",
+          "theme": "Habitat shifts and changes in species distribution",
+          "parentThemeId": "mains-landforms-biomes-and-changing-landscapes"
+        }
+      ]
+    },
+    {
+      "id": "GS2.01",
+      "paper": "GS II",
+      "syllabusPointer": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "themes": [
+        {
+          "id": "GS2.01.1",
+          "theme": "Historical influences on constitutional design",
+          "parentThemeId": "mains-constitutional-design-rights-and-safeguards"
+        },
+        {
+          "id": "GS2.01.2",
+          "theme": "Amendment power and basic structure limits",
+          "parentThemeId": "mains-constitutional-design-rights-and-safeguards"
+        },
+        {
+          "id": "GS2.01.3",
+          "theme": "Evolving interpretation of fundamental rights",
+          "parentThemeId": "mains-constitutional-design-rights-and-safeguards"
+        }
+      ]
+    },
+    {
+      "id": "GS2.02",
+      "paper": "GS II",
+      "syllabusPointer": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+      "themes": [
+        {
+          "id": "GS2.02.1",
+          "theme": "Legislative powers and Centre–State disputes",
+          "parentThemeId": "mains-federal-balance-and-intergovernmental-relations"
+        },
+        {
+          "id": "GS2.02.2",
+          "theme": "Tax sharing and fiscal autonomy",
+          "parentThemeId": "mains-federal-balance-and-intergovernmental-relations"
+        },
+        {
+          "id": "GS2.02.3",
+          "theme": "Local bodies and gaps in fiscal devolution",
+          "parentThemeId": "mains-local-democracy-and-devolution"
+        }
+      ]
+    },
+    {
+      "id": "GS2.03",
+      "paper": "GS II",
+      "syllabusPointer": "Separation of powers between various organs dispute redressal mechanisms and institutions.",
+      "themes": [
+        {
+          "id": "GS2.03.1",
+          "theme": "Judicial review versus judicial overreach",
+          "parentThemeId": "mains-judicial-independence-and-access-to-justice"
+        },
+        {
+          "id": "GS2.03.2",
+          "theme": "Tribunals and accessible dispute resolution",
+          "parentThemeId": "mains-judicial-independence-and-access-to-justice"
+        }
+      ]
+    },
+    {
+      "id": "GS2.04",
+      "paper": "GS II",
+      "syllabusPointer": "Comparison of the Indian constitutional scheme with that of other countries.",
+      "themes": [
+        {
+          "id": "GS2.04.1",
+          "theme": "Comparing constitutional safeguards across countries",
+          "parentThemeId": "mains-constitutional-design-rights-and-safeguards"
+        },
+        {
+          "id": "GS2.04.2",
+          "theme": "Parliamentary and presidential checks on power",
+          "parentThemeId": "mains-legislatures-and-executive-accountability"
+        }
+      ]
+    },
+    {
+      "id": "GS2.05",
+      "paper": "GS II",
+      "syllabusPointer": "Parliament and State legislatures—structure, functioning, conduct of business, powers & privileges and issues arising out of these.",
+      "themes": [
+        {
+          "id": "GS2.05.1",
+          "theme": "Anti-defection rules and legislative debate",
+          "parentThemeId": "mains-legislatures-and-executive-accountability"
+        },
+        {
+          "id": "GS2.05.2",
+          "theme": "Committee scrutiny of bills and expenditure",
+          "parentThemeId": "mains-legislatures-and-executive-accountability"
+        },
+        {
+          "id": "GS2.05.3",
+          "theme": "Legislative privilege and accountability",
+          "parentThemeId": "mains-legislatures-and-executive-accountability"
+        }
+      ]
+    },
+    {
+      "id": "GS2.06",
+      "paper": "GS II",
+      "syllabusPointer": "Structure, organization and functioning of the Executive and the Judiciary—Ministries and Departments of the Government; pressure groups and formal/informal associations and their role in the Polity.",
+      "themes": [
+        {
+          "id": "GS2.06.1",
+          "theme": "Ministerial responsibility and departmental control",
+          "parentThemeId": "mains-legislatures-and-executive-accountability"
+        },
+        {
+          "id": "GS2.06.2",
+          "theme": "Judicial appointments, independence and pendency",
+          "parentThemeId": "mains-judicial-independence-and-access-to-justice"
+        },
+        {
+          "id": "GS2.06.3",
+          "theme": "How organised interests shape public decisions",
+          "parentThemeId": "mains-participation-and-civil-society"
+        }
+      ]
+    },
+    {
+      "id": "GS2.07",
+      "paper": "GS II",
+      "syllabusPointer": "Salient features of the Representation of People’s Act.",
+      "themes": [
+        {
+          "id": "GS2.07.1",
+          "theme": "Candidate disqualification and electoral offences",
+          "parentThemeId": "mains-electoral-processes-and-political-representation"
+        },
+        {
+          "id": "GS2.07.2",
+          "theme": "Campaign spending and electoral transparency",
+          "parentThemeId": "mains-electoral-processes-and-political-representation"
+        }
+      ]
+    },
+    {
+      "id": "GS2.08",
+      "paper": "GS II",
+      "syllabusPointer": "Appointment to various Constitutional posts, powers, functions and responsibilities of various Constitutional Bodies.",
+      "themes": [
+        {
+          "id": "GS2.08.1",
+          "theme": "Appointment safeguards and institutional autonomy",
+          "parentThemeId": "mains-oversight-regulatory-and-constitutional-bodies"
+        },
+        {
+          "id": "GS2.08.2",
+          "theme": "Powers and limits of constitutional commissions",
+          "parentThemeId": "mains-oversight-regulatory-and-constitutional-bodies"
+        }
+      ]
+    },
+    {
+      "id": "GS2.09",
+      "paper": "GS II",
+      "syllabusPointer": "Statutory, regulatory and various quasi-judicial bodies.",
+      "themes": [
+        {
+          "id": "GS2.09.1",
+          "theme": "Regulatory independence and accountability",
+          "parentThemeId": "mains-oversight-regulatory-and-constitutional-bodies"
+        },
+        {
+          "id": "GS2.09.2",
+          "theme": "Quasi-judicial powers and procedural fairness",
+          "parentThemeId": "mains-oversight-regulatory-and-constitutional-bodies"
+        }
+      ]
+    },
+    {
+      "id": "GS2.10",
+      "paper": "GS II",
+      "syllabusPointer": "Government policies and interventions for development in various sectors and issues arising out of their design and implementation.",
+      "themes": [
+        {
+          "id": "GS2.10.1",
+          "theme": "Policy design and unintended exclusion",
+          "parentThemeId": "mains-policy-implementation-and-welfare-outcomes"
+        },
+        {
+          "id": "GS2.10.2",
+          "theme": "Implementation gaps across levels of government",
+          "parentThemeId": "mains-policy-implementation-and-welfare-outcomes"
+        }
+      ]
+    },
+    {
+      "id": "GS2.11",
+      "paper": "GS II",
+      "syllabusPointer": "Development processes and the development industry —the role of NGOs, SHGs, various groups and associations, donors, charities, institutional and other stakeholders.",
+      "themes": [
+        {
+          "id": "GS2.11.1",
+          "theme": "Self-help groups and local development",
+          "parentThemeId": "mains-participation-and-civil-society"
+        },
+        {
+          "id": "GS2.11.2",
+          "theme": "NGO accountability and donor influence",
+          "parentThemeId": "mains-participation-and-civil-society"
+        }
+      ]
+    },
+    {
+      "id": "GS2.12",
+      "paper": "GS II",
+      "syllabusPointer": "Welfare schemes for vulnerable sections of the population by the Centre and States and the performance of these schemes; mechanisms, laws, institutions and Bodies constituted for the protection and betterment of these vulnerable sections.",
+      "themes": [
+        {
+          "id": "GS2.12.1",
+          "theme": "Welfare coverage and barriers to access",
+          "parentThemeId": "mains-rights-and-inclusion-of-vulnerable-groups"
+        },
+        {
+          "id": "GS2.12.2",
+          "theme": "Enforcement of safeguards for vulnerable groups",
+          "parentThemeId": "mains-rights-and-inclusion-of-vulnerable-groups"
+        }
+      ]
+    },
+    {
+      "id": "GS2.13",
+      "paper": "GS II",
+      "syllabusPointer": "Issues relating to development and management of Social Sector/Services relating to Health, Education, Human Resources.",
+      "themes": [
+        {
+          "id": "GS2.13.1",
+          "theme": "Primary healthcare capacity and affordability",
+          "parentThemeId": "mains-health-systems-and-nutrition"
+        },
+        {
+          "id": "GS2.13.2",
+          "theme": "Learning outcomes and equitable access",
+          "parentThemeId": "mains-education-skills-and-human-development"
+        },
+        {
+          "id": "GS2.13.3",
+          "theme": "Skills policy and employability",
+          "parentThemeId": "mains-education-skills-and-human-development"
+        }
+      ]
+    },
+    {
+      "id": "GS2.14",
+      "paper": "GS II",
+      "syllabusPointer": "Issues relating to poverty and hunger.",
+      "themes": [
+        {
+          "id": "GS2.14.1",
+          "theme": "Poverty measurement and targeting errors",
+          "parentThemeId": "mains-poverty-hunger-and-social-protection"
+        },
+        {
+          "id": "GS2.14.2",
+          "theme": "Hunger despite adequate food availability",
+          "parentThemeId": "mains-poverty-hunger-and-social-protection"
+        }
+      ]
+    },
+    {
+      "id": "GS2.15",
+      "paper": "GS II",
+      "syllabusPointer": "Important aspects of governance, transparency and accountability, e-governance- applications, models, successes, limitations, and potential; citizens charters, transparency & accountability and institutional and other measures.",
+      "themes": [
+        {
+          "id": "GS2.15.1",
+          "theme": "Digital service delivery and the digital divide",
+          "parentThemeId": "mains-openness-digital-governance-and-accountability"
+        },
+        {
+          "id": "GS2.15.2",
+          "theme": "Citizen charters and enforceable service standards",
+          "parentThemeId": "mains-openness-digital-governance-and-accountability"
+        },
+        {
+          "id": "GS2.15.3",
+          "theme": "Transparency, social audits and accountability",
+          "parentThemeId": "mains-openness-digital-governance-and-accountability"
+        }
+      ]
+    },
+    {
+      "id": "GS2.16",
+      "paper": "GS II",
+      "syllabusPointer": "Role of civil services in a democracy.",
+      "themes": [
+        {
+          "id": "GS2.16.1",
+          "theme": "Political neutrality and democratic responsiveness",
+          "parentThemeId": "mains-administrative-reform-and-public-service-delivery"
+        },
+        {
+          "id": "GS2.16.2",
+          "theme": "Administrative capacity and civil service reform",
+          "parentThemeId": "mains-administrative-reform-and-public-service-delivery"
+        }
+      ]
+    },
+    {
+      "id": "GS2.17",
+      "paper": "GS II",
+      "syllabusPointer": "India and its neighborhood- relations.",
+      "themes": [
+        {
+          "id": "GS2.17.1",
+          "theme": "Shared rivers and cross-border cooperation",
+          "parentThemeId": "mains-neighbourhood-and-cross-border-relations"
+        },
+        {
+          "id": "GS2.17.2",
+          "theme": "Connectivity, security and neighbourhood diplomacy",
+          "parentThemeId": "mains-neighbourhood-and-cross-border-relations"
+        }
+      ]
+    },
+    {
+      "id": "GS2.18",
+      "paper": "GS II",
+      "syllabusPointer": "Bilateral, regional and global groupings and agreements involving India and/or affecting India’s interests.",
+      "themes": [
+        {
+          "id": "GS2.18.1",
+          "theme": "Bilateral agreements and strategic autonomy",
+          "parentThemeId": "mains-regional-blocs-and-strategic-partnerships"
+        },
+        {
+          "id": "GS2.18.2",
+          "theme": "Regional groupings and India's bargaining power",
+          "parentThemeId": "mains-regional-blocs-and-strategic-partnerships"
+        }
+      ]
+    },
+    {
+      "id": "GS2.19",
+      "paper": "GS II",
+      "syllabusPointer": "Effect of policies and politics of developed and developing countries on India’s interests, Indian diaspora.",
+      "themes": [
+        {
+          "id": "GS2.19.1",
+          "theme": "Effects of foreign trade and security policies on India",
+          "parentThemeId": "mains-foreign-policy-and-changing-world-order"
+        },
+        {
+          "id": "GS2.19.2",
+          "theme": "Diaspora influence and protection of Indians abroad",
+          "parentThemeId": "mains-indian-diaspora-and-overseas-interests"
+        }
+      ]
+    },
+    {
+      "id": "GS2.20",
+      "paper": "GS II",
+      "syllabusPointer": "Important International institutions, agencies and fora- their structure, mandate.",
+      "themes": [
+        {
+          "id": "GS2.20.1",
+          "theme": "Representation and reform of global institutions",
+          "parentThemeId": "mains-multilateral-institutions-and-global-governance"
+        },
+        {
+          "id": "GS2.20.2",
+          "theme": "How institutional mandates shape global outcomes",
+          "parentThemeId": "mains-multilateral-institutions-and-global-governance"
+        }
+      ]
+    },
+    {
+      "id": "GS3.01",
+      "paper": "GS III",
+      "syllabusPointer": "Indian Economy and issues relating to planning, mobilization, of resources, growth, development and employment.",
+      "themes": [
+        {
+          "id": "GS3.01.1",
+          "theme": "Structural change and growth without enough jobs",
+          "parentThemeId": "mains-growth-planning-and-structural-change"
+        },
+        {
+          "id": "GS3.01.2",
+          "theme": "Credit allocation and resource mobilisation",
+          "parentThemeId": "mains-money-credit-and-inflation"
+        },
+        {
+          "id": "GS3.01.3",
+          "theme": "Planning priorities and development outcomes",
+          "parentThemeId": "mains-growth-planning-and-structural-change"
+        }
+      ]
+    },
+    {
+      "id": "GS3.02",
+      "paper": "GS III",
+      "syllabusPointer": "Inclusive growth and issues arising from it.",
+      "themes": [
+        {
+          "id": "GS3.02.1",
+          "theme": "Access to finance and distribution of gains",
+          "parentThemeId": "mains-employment-and-inclusive-growth"
+        },
+        {
+          "id": "GS3.02.2",
+          "theme": "Informality, gender gaps and job quality",
+          "parentThemeId": "mains-employment-and-inclusive-growth"
+        }
+      ]
+    },
+    {
+      "id": "GS3.03",
+      "paper": "GS III",
+      "syllabusPointer": "Government Budgeting.",
+      "themes": [
+        {
+          "id": "GS3.03.1",
+          "theme": "Revenue composition and expenditure priorities",
+          "parentThemeId": "mains-government-finances-and-taxation"
+        },
+        {
+          "id": "GS3.03.2",
+          "theme": "Fiscal deficits and quality of capital spending",
+          "parentThemeId": "mains-government-finances-and-taxation"
+        }
+      ]
+    },
+    {
+      "id": "GS3.04",
+      "paper": "GS III",
+      "syllabusPointer": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "themes": [
+        {
+          "id": "GS3.04.1",
+          "theme": "Crop diversification and regional incentives",
+          "parentThemeId": "mains-cropping-systems-farm-productivity-and-irrigation"
+        },
+        {
+          "id": "GS3.04.2",
+          "theme": "Irrigation efficiency and groundwater depletion",
+          "parentThemeId": "mains-cropping-systems-farm-productivity-and-irrigation"
+        },
+        {
+          "id": "GS3.04.3",
+          "theme": "Storage, transport costs and farm gate prices",
+          "parentThemeId": "mains-agricultural-markets-and-food-security"
+        },
+        {
+          "id": "GS3.04.4",
+          "theme": "Digital advisories and farmer adoption",
+          "parentThemeId": "mains-cropping-systems-farm-productivity-and-irrigation"
+        }
+      ]
+    },
+    {
+      "id": "GS3.05",
+      "paper": "GS III",
+      "syllabusPointer": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System- objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "themes": [
+        {
+          "id": "GS3.05.1",
+          "theme": "Subsidies, MSP and distortions in crop choice",
+          "parentThemeId": "mains-agricultural-markets-and-food-security"
+        },
+        {
+          "id": "GS3.05.2",
+          "theme": "PDS targeting, leakage and portability",
+          "parentThemeId": "mains-agricultural-markets-and-food-security"
+        },
+        {
+          "id": "GS3.05.3",
+          "theme": "Buffer stocks and price stabilisation",
+          "parentThemeId": "mains-agricultural-markets-and-food-security"
+        },
+        {
+          "id": "GS3.05.4",
+          "theme": "Technology missions and farm productivity",
+          "parentThemeId": "mains-cropping-systems-farm-productivity-and-irrigation"
+        },
+        {
+          "id": "GS3.05.5",
+          "theme": "Livestock economics and household incomes",
+          "parentThemeId": "mains-food-processing-and-allied-activities"
+        }
+      ]
+    },
+    {
+      "id": "GS3.06",
+      "paper": "GS III",
+      "syllabusPointer": "Food processing and related industries in India- scope’ and significance, location, upstream and downstream requirements, supply chain management.",
+      "themes": [
+        {
+          "id": "GS3.06.1",
+          "theme": "Processing clusters and location decisions",
+          "parentThemeId": "mains-food-processing-and-allied-activities"
+        },
+        {
+          "id": "GS3.06.2",
+          "theme": "Cold chains, value addition and market linkages",
+          "parentThemeId": "mains-food-processing-and-allied-activities"
+        }
+      ]
+    },
+    {
+      "id": "GS3.07",
+      "paper": "GS III",
+      "syllabusPointer": "Land reforms in India.",
+      "themes": [
+        {
+          "id": "GS3.07.1",
+          "theme": "Tenancy security and redistribution",
+          "parentThemeId": "mains-agrarian-structure-and-land-reforms"
+        },
+        {
+          "id": "GS3.07.2",
+          "theme": "Fragmented holdings and land consolidation",
+          "parentThemeId": "mains-agrarian-structure-and-land-reforms"
+        }
+      ]
+    },
+    {
+      "id": "GS3.08",
+      "paper": "GS III",
+      "syllabusPointer": "Effects of liberalization on the economy, changes in industrial policy and their effects on industrial growth.",
+      "themes": [
+        {
+          "id": "GS3.08.1",
+          "theme": "Trade opening and manufacturing competitiveness",
+          "parentThemeId": "mains-liberalisation-trade-and-industrial-policy"
+        },
+        {
+          "id": "GS3.08.2",
+          "theme": "Industrial incentives and small enterprise growth",
+          "parentThemeId": "mains-liberalisation-trade-and-industrial-policy"
+        }
+      ]
+    },
+    {
+      "id": "GS3.09",
+      "paper": "GS III",
+      "syllabusPointer": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "themes": [
+        {
+          "id": "GS3.09.1",
+          "theme": "Power reliability and the energy transition",
+          "parentThemeId": "mains-infrastructure-financing-and-connectivity"
+        },
+        {
+          "id": "GS3.09.2",
+          "theme": "Multimodal transport and logistics bottlenecks",
+          "parentThemeId": "mains-infrastructure-financing-and-connectivity"
+        }
+      ]
+    },
+    {
+      "id": "GS3.10",
+      "paper": "GS III",
+      "syllabusPointer": "Investment models.",
+      "themes": [
+        {
+          "id": "GS3.10.1",
+          "theme": "PPP contracts and allocation of risk",
+          "parentThemeId": "mains-infrastructure-financing-and-connectivity"
+        },
+        {
+          "id": "GS3.10.2",
+          "theme": "Financing long-term infrastructure projects",
+          "parentThemeId": "mains-infrastructure-financing-and-connectivity"
+        }
+      ]
+    },
+    {
+      "id": "GS3.11",
+      "paper": "GS III",
+      "syllabusPointer": "Science and Technology- developments and their applications and effects in everyday life.",
+      "themes": [
+        {
+          "id": "GS3.11.1",
+          "theme": "Biomedical innovation and health outcomes",
+          "parentThemeId": "mains-biotechnology-health-and-life-sciences"
+        },
+        {
+          "id": "GS3.11.2",
+          "theme": "New materials and energy applications",
+          "parentThemeId": "mains-energy-materials-and-nuclear-technology"
+        },
+        {
+          "id": "GS3.11.3",
+          "theme": "Automation and everyday service delivery",
+          "parentThemeId": "mains-digital-technology-ai-and-computing"
+        }
+      ]
+    },
+    {
+      "id": "GS3.12",
+      "paper": "GS III",
+      "syllabusPointer": "Achievements of Indians in science & technology; indigenization of technology and developing new technology.",
+      "themes": [
+        {
+          "id": "GS3.12.1",
+          "theme": "Indigenous research and technology transfer",
+          "parentThemeId": "mains-innovation-indigenous-technology-and-applications"
+        },
+        {
+          "id": "GS3.12.2",
+          "theme": "Domestic capability in strategic industries",
+          "parentThemeId": "mains-innovation-indigenous-technology-and-applications"
+        }
+      ]
+    },
+    {
+      "id": "GS3.13",
+      "paper": "GS III",
+      "syllabusPointer": "Awareness in the fields of IT, Space, Computers, robotics, nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "themes": [
+        {
+          "id": "GS3.13.1",
+          "theme": "Space missions and satellite applications",
+          "parentThemeId": "mains-space-exploration-and-satellite-applications"
+        },
+        {
+          "id": "GS3.13.2",
+          "theme": "AI, computing and robotics",
+          "parentThemeId": "mains-digital-technology-ai-and-computing"
+        },
+        {
+          "id": "GS3.13.3",
+          "theme": "Nanotechnology and material properties",
+          "parentThemeId": "mains-energy-materials-and-nuclear-technology"
+        },
+        {
+          "id": "GS3.13.4",
+          "theme": "Genetic engineering and biosafety",
+          "parentThemeId": "mains-biotechnology-health-and-life-sciences"
+        },
+        {
+          "id": "GS3.13.5",
+          "theme": "Patent protection versus access to innovation",
+          "parentThemeId": "mains-innovation-indigenous-technology-and-applications"
+        }
+      ]
+    },
+    {
+      "id": "GS3.14",
+      "paper": "GS III",
+      "syllabusPointer": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "themes": [
+        {
+          "id": "GS3.14.1",
+          "theme": "Habitat protection and community livelihoods",
+          "parentThemeId": "mains-biodiversity-habitats-and-conservation"
+        },
+        {
+          "id": "GS3.14.2",
+          "theme": "Pollution sources and waste management",
+          "parentThemeId": "mains-pollution-waste-and-environmental-health"
+        },
+        {
+          "id": "GS3.14.3",
+          "theme": "Environmental impact assessment and compliance",
+          "parentThemeId": "mains-environmental-governance-and-sustainability"
+        },
+        {
+          "id": "GS3.14.4",
+          "theme": "Climate adaptation and ecosystem resilience",
+          "parentThemeId": "mains-climate-mitigation-and-adaptation"
+        }
+      ]
+    },
+    {
+      "id": "GS3.15",
+      "paper": "GS III",
+      "syllabusPointer": "Disaster and disaster management.",
+      "themes": [
+        {
+          "id": "GS3.15.1",
+          "theme": "Exposure, vulnerability and hazard mapping",
+          "parentThemeId": "mains-hazard-vulnerability-and-risk-reduction"
+        },
+        {
+          "id": "GS3.15.2",
+          "theme": "Early warning and community preparedness",
+          "parentThemeId": "mains-hazard-vulnerability-and-risk-reduction"
+        },
+        {
+          "id": "GS3.15.3",
+          "theme": "Recovery and resilient reconstruction",
+          "parentThemeId": "mains-hazard-vulnerability-and-risk-reduction"
+        }
+      ]
+    },
+    {
+      "id": "GS3.16",
+      "paper": "GS III",
+      "syllabusPointer": "Linkages between development and spread of extremism.",
+      "themes": [
+        {
+          "id": "GS3.16.1",
+          "theme": "Displacement, deprivation and extremist recruitment",
+          "parentThemeId": "mains-extremism-terrorism-and-development"
+        },
+        {
+          "id": "GS3.16.2",
+          "theme": "Development responses to left-wing extremism",
+          "parentThemeId": "mains-extremism-terrorism-and-development"
+        }
+      ]
+    },
+    {
+      "id": "GS3.17",
+      "paper": "GS III",
+      "syllabusPointer": "Role of external state and non-state actors in creating challenges to internal security.",
+      "themes": [
+        {
+          "id": "GS3.17.1",
+          "theme": "Proxy groups and cross-border radicalisation",
+          "parentThemeId": "mains-extremism-terrorism-and-development"
+        },
+        {
+          "id": "GS3.17.2",
+          "theme": "External interference and hybrid threats",
+          "parentThemeId": "mains-national-security-borders-and-security-forces"
+        }
+      ]
+    },
+    {
+      "id": "GS3.18",
+      "paper": "GS III",
+      "syllabusPointer": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "themes": [
+        {
+          "id": "GS3.18.1",
+          "theme": "Social media, misinformation and public order",
+          "parentThemeId": "mains-cyber-threats-and-information-security"
+        },
+        {
+          "id": "GS3.18.2",
+          "theme": "Network security and critical infrastructure",
+          "parentThemeId": "mains-cyber-threats-and-information-security"
+        },
+        {
+          "id": "GS3.18.3",
+          "theme": "Detecting and preventing money laundering",
+          "parentThemeId": "mains-organised-crime-and-illicit-finance"
+        }
+      ]
+    },
+    {
+      "id": "GS3.19",
+      "paper": "GS III",
+      "syllabusPointer": "Security challenges and their management in border areas - linkages of organized crime with terrorism.",
+      "themes": [
+        {
+          "id": "GS3.19.1",
+          "theme": "Difficult terrain and border surveillance",
+          "parentThemeId": "mains-national-security-borders-and-security-forces"
+        },
+        {
+          "id": "GS3.19.2",
+          "theme": "Smuggling networks and terror financing",
+          "parentThemeId": "mains-organised-crime-and-illicit-finance"
+        }
+      ]
+    },
+    {
+      "id": "GS3.20",
+      "paper": "GS III",
+      "syllabusPointer": "Various Security forces and agencies and their mandate.",
+      "themes": [
+        {
+          "id": "GS3.20.1",
+          "theme": "Mandates and jurisdiction of security agencies",
+          "parentThemeId": "mains-national-security-borders-and-security-forces"
+        },
+        {
+          "id": "GS3.20.2",
+          "theme": "Inter-agency coordination during operations",
+          "parentThemeId": "mains-national-security-borders-and-security-forces"
+        }
+      ]
+    },
+    {
+      "id": "GS4.01",
+      "paper": "GS IV",
+      "syllabusPointer": "Ethics and Human Interface: Essence, determinants and consequences of Ethics in-human actions; dimensions of ethics; ethics - in private and public relationships. Human Values - lessons from the lives and teachings of great leaders, reformers and administrators; role of family society and educational institutions in inculcating values.",
+      "themes": [
+        {
+          "id": "GS4.01.1",
+          "theme": "Intentions, means and consequences of actions",
+          "parentThemeId": "mains-human-values-and-ethical-reasoning"
+        },
+        {
+          "id": "GS4.01.2",
+          "theme": "Private loyalties versus public duties",
+          "parentThemeId": "mains-human-values-and-ethical-reasoning"
+        },
+        {
+          "id": "GS4.01.3",
+          "theme": "Lessons from reformers and administrators",
+          "parentThemeId": "mains-human-values-and-ethical-reasoning"
+        },
+        {
+          "id": "GS4.01.4",
+          "theme": "Value formation in families and schools",
+          "parentThemeId": "mains-human-values-and-ethical-reasoning"
+        }
+      ]
+    },
+    {
+      "id": "GS4.02",
+      "paper": "GS IV",
+      "syllabusPointer": "Attitude: content, structure, function; its influence and relation with thought and behaviour; moral and political attitudes; social influence and persuasion.",
+      "themes": [
+        {
+          "id": "GS4.02.1",
+          "theme": "How beliefs influence behaviour",
+          "parentThemeId": "mains-attitudes-influence-and-persuasion"
+        },
+        {
+          "id": "GS4.02.2",
+          "theme": "Political attitudes, prejudice and bias",
+          "parentThemeId": "mains-attitudes-influence-and-persuasion"
+        },
+        {
+          "id": "GS4.02.3",
+          "theme": "Persuasion and behavioural change",
+          "parentThemeId": "mains-attitudes-influence-and-persuasion"
+        }
+      ]
+    },
+    {
+      "id": "GS4.03",
+      "paper": "GS IV",
+      "syllabusPointer": "Aptitude and foundational values for Civil Service, integrity, impartiality and non-partisanship, objectivity, dedication to public service, empathy, tolerance and compassion towards the weaker-sections.",
+      "themes": [
+        {
+          "id": "GS4.03.1",
+          "theme": "Neutrality under political pressure",
+          "parentThemeId": "mains-integrity-and-foundational-service-values"
+        },
+        {
+          "id": "GS4.03.2",
+          "theme": "Integrity, objectivity and dedication to duty",
+          "parentThemeId": "mains-integrity-and-foundational-service-values"
+        },
+        {
+          "id": "GS4.03.3",
+          "theme": "Empathy and fairness towards vulnerable citizens",
+          "parentThemeId": "mains-integrity-and-foundational-service-values"
+        }
+      ]
+    },
+    {
+      "id": "GS4.04",
+      "paper": "GS IV",
+      "syllabusPointer": "Emotional intelligence-concepts, and their utilities and application in administration and governance.",
+      "themes": [
+        {
+          "id": "GS4.04.1",
+          "theme": "Self-awareness and emotional regulation",
+          "parentThemeId": "mains-emotional-intelligence-in-practice"
+        },
+        {
+          "id": "GS4.04.2",
+          "theme": "De-escalation and conflict management at work",
+          "parentThemeId": "mains-emotional-intelligence-in-practice"
+        }
+      ]
+    },
+    {
+      "id": "GS4.05",
+      "paper": "GS IV",
+      "syllabusPointer": "Contributions of moral thinkers and philosophers from India and world.",
+      "themes": [
+        {
+          "id": "GS4.05.1",
+          "theme": "Applying Indian ethical thought to public life",
+          "parentThemeId": "mains-moral-thinkers-and-interpretation-of-quotations"
+        },
+        {
+          "id": "GS4.05.2",
+          "theme": "Comparing duty, virtue and consequences",
+          "parentThemeId": "mains-moral-thinkers-and-interpretation-of-quotations"
+        }
+      ]
+    },
+    {
+      "id": "GS4.06",
+      "paper": "GS IV",
+      "syllabusPointer": "Public/Civil service values and Ethics in Public administration: Status and problems; ethical concerns and dilemmas in government and private institutions; laws, rules, regulations and conscience as sources of ethical guidance; accountability and ethical governance; strengthening of ethical and moral values in governance; ethical issues in international relations and funding; corporate governance.",
+      "themes": [
+        {
+          "id": "GS4.06.1",
+          "theme": "Conscience versus legal compliance",
+          "parentThemeId": "mains-conflicts-of-interest-and-administrative-ethics"
+        },
+        {
+          "id": "GS4.06.2",
+          "theme": "Conflicts of interest and public accountability",
+          "parentThemeId": "mains-conflicts-of-interest-and-administrative-ethics"
+        },
+        {
+          "id": "GS4.06.3",
+          "theme": "Building ethical institutions and work norms",
+          "parentThemeId": "mains-conflicts-of-interest-and-administrative-ethics"
+        },
+        {
+          "id": "GS4.06.4",
+          "theme": "Ethics of diplomacy and international funding",
+          "parentThemeId": "mains-conflicts-of-interest-and-administrative-ethics"
+        },
+        {
+          "id": "GS4.06.5",
+          "theme": "Corporate responsibility and board oversight",
+          "parentThemeId": "mains-conflicts-of-interest-and-administrative-ethics"
+        }
+      ]
+    },
+    {
+      "id": "GS4.07",
+      "paper": "GS IV",
+      "syllabusPointer": "Probity in Governance: Concept of public service; Philosophical basis of governance and probity; Information sharing and transparency in government, Right to Information, Codes of Ethics, Codes of Conduct, Citizen’s Charters, Work culture, Quality of service delivery, Utilization of public funds, challenges of corruption.",
+      "themes": [
+        {
+          "id": "GS4.07.1",
+          "theme": "Public office as a trust",
+          "parentThemeId": "mains-probity-corruption-and-public-trust"
+        },
+        {
+          "id": "GS4.07.2",
+          "theme": "RTI, disclosure and legitimate confidentiality",
+          "parentThemeId": "mains-probity-corruption-and-public-trust"
+        },
+        {
+          "id": "GS4.07.3",
+          "theme": "Codes of ethics versus codes of conduct",
+          "parentThemeId": "mains-probity-corruption-and-public-trust"
+        },
+        {
+          "id": "GS4.07.4",
+          "theme": "Citizen charters, work culture and service quality",
+          "parentThemeId": "mains-probity-corruption-and-public-trust"
+        },
+        {
+          "id": "GS4.07.5",
+          "theme": "Public funds, corruption and whistleblower protection",
+          "parentThemeId": "mains-probity-corruption-and-public-trust"
+        }
+      ]
+    },
+    {
+      "id": "GS4.08",
+      "paper": "GS IV",
+      "syllabusPointer": "Case Studies on above issues.",
+      "themes": [
+        {
+          "id": "GS4.08.1",
+          "theme": "Identify affected parties and competing duties",
+          "parentThemeId": "mains-ethical-decision-making-in-case-studies"
+        },
+        {
+          "id": "GS4.08.2",
+          "theme": "Weigh options against rights and foreseeable harm",
+          "parentThemeId": "mains-ethical-decision-making-in-case-studies"
+        },
+        {
+          "id": "GS4.08.3",
+          "theme": "Justify a decision and propose safeguards",
+          "parentThemeId": "mains-ethical-decision-making-in-case-studies"
+        }
+      ]
+    }
+  ]
+}
