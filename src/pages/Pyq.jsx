@@ -6,6 +6,7 @@ import { useHistoryView } from '../useRouteScroll.js'
 import PyqAnalysis from './PyqAnalysis.jsx'
 import PyqTest from './PyqTest.jsx'
 import TopicPicker from './PyqTopicPicker.jsx'
+import SubtopicSets from './PyqSets.jsx'
 import { useAccount } from '../AccountContext.jsx'
 import BookmarkButton from '../notes/BookmarkButton.jsx'
 import { markRight, pyqBookmarkKey, recordMistake } from '../notes/store.js'
@@ -132,6 +133,30 @@ async function loadTagData() {
   return { labels, catalog: catalog.papers, assignments: index.papers }
 }
 
+// Sub-topic practice sets (scripts/build_pyq_sets.py): question ids per set, mixed across all exams
+let setsRequest = null
+function loadSets() {
+  setsRequest ||= getJson('/data/pyq/sets.json').catch((error) => { setsRequest = null; throw error })
+  return setsRequest
+}
+
+const RANDOM_SIZE = 15
+// the same seed always picks the same questions, so a reload keeps the test
+function seededSample(items, count, seed) {
+  let h = 2166136261
+  for (const ch of String(seed)) h = Math.imul(h ^ ch.charCodeAt(0), 16777619)
+  const rand = () => {
+    h = Math.imul(h ^ (h >>> 15), 2246822507) ^ Math.imul(h ^ (h >>> 13), 3266489909)
+    return ((h ^= h >>> 16) >>> 0) / 4294967296
+  }
+  const pool = [...items]
+  for (let i = pool.length - 1; i > 0; i--) {
+    const j = Math.floor(rand() * (i + 1))
+    ;[pool[i], pool[j]] = [pool[j], pool[i]]
+  }
+  return pool.slice(0, count)
+}
+
 function loadProgress() {
   try { return JSON.parse(localStorage.getItem(STORE)) || {} } catch { return {} }
 }
@@ -162,6 +187,12 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
     only: params.get('id') ?? '',
   }), [paper, params])
   const { years, subjects, section, topic, microTopic, source, query, currentAffairs, only } = filters
+  // a test can be a sub-topic set (?set=<micro id>&n=2) or a random sample (?random=15&seed=x)
+  const setId = takeTest ? params.get('set') ?? '' : ''
+  const setNo = Math.max(1, Number(params.get('n')) || 1)
+  const randomSeed = takeTest && !setId && params.get('random') ? params.get('seed') || 'x' : ''
+  const [setsData, setSetsData] = useState(null)
+  const [setsFailed, setSetsFailed] = useState(false)
   const [data, setData] = useState({})
   const [supplemental, setSupplemental] = useState({})
   const [tags, setTags] = useState(null)
@@ -220,6 +251,13 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
     }).catch(() => { if (active) setTagLoadFailed(true) })
     return () => { active = false }
   }, [])
+
+  useEffect(() => {
+    if (!setId && (showQuestions || takeTest)) return
+    let active = true
+    loadSets().then((d) => { if (active) setSetsData(d) }).catch(() => { if (active) setSetsFailed(true) })
+    return () => { active = false }
+  }, [setId, showQuestions, takeTest])
 
   useEffect(() => saveProgress(guestProgress), [guestProgress])
   useEffect(() => setProgressError(''), [user])
@@ -337,7 +375,19 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
   const dataReady = Boolean(data[paper] && activeBanks.every((exam) => Object.hasOwn(supplemental, exam)))
   const testReady = dataReady && Boolean(tags)
   const countReady = testReady || (dataReady && tagLoadFailed)
-  const testQuestions = useMemo(() => filteredQuestions.filter((q) => !q.unscored), [filteredQuestions])
+  const setIds = setId ? setsData?.papers[paper]?.[setId]?.sets[setNo - 1] : null
+  const testQuestions = useMemo(() => {
+    if (setId) {
+      if (!setIds) return NO_QUESTIONS
+      const byId = new Map(all.map((q) => [q.id, q]))
+      return setIds.map((id) => byId.get(id)).filter((q) => q && !q.unscored)
+    }
+    const scored = filteredQuestions.filter((q) => !q.unscored)
+    return randomSeed ? seededSample(scored, RANDOM_SIZE, randomSeed) : scored
+  }, [setId, setIds, all, filteredQuestions, randomSeed])
+  const testKey = setId ? `${testUrl}&set=${encodeURIComponent(setId)}&n=${setNo}` : randomSeed ? `${testUrl}&random=${RANDOM_SIZE}&seed=${randomSeed}` : testUrl
+  const setCount = setId ? setsData?.papers[paper]?.[setId]?.sets.length ?? 0 : 0
+  const startRandom = () => navigate(`${testUrl}&random=${RANDOM_SIZE}&seed=${Math.random().toString(36).slice(2, 8)}`, { state: fromFilters })
   const questionCount = filteredQuestions.length
   const showBrowse = !showQuestions && !takeTest
   const toggle = (values, value) => values.includes(value) ? values.filter((item) => item !== value) : [...values, value]
@@ -388,11 +438,18 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
               navigate(-1)
             }}>Previous year questions</Link>
           </p>
-          <h1 className="display">{takeTest ? 'Timed test' : 'Questions'}</h1>
-          <p className="lede">{[
+          <h1 className="display">{setId ? 'Sub-topic set' : randomSeed ? `Random ${RANDOM_SIZE}` : takeTest ? 'Timed test' : 'Questions'}</h1>
+          {setId ? (
+            <p className="lede">{[
+              PAPERS.find((item) => item.id === paper).label,
+              tags?.labels.get(setId), setCount > 1 && `Set ${setNo} of ${setCount}`,
+              selectedExams.length > 1 ? `${selectedExams.length} exams mixed` : EXAMS[selectedExams[0]],
+            ].filter(Boolean).join(' · ')}</p>
+          ) : <p className="lede">{[
+            randomSeed && `${RANDOM_SIZE} random questions`,
             PAPERS.find((item) => item.id === paper).label,
             ...selectedExams.map((exam) => EXAMS[exam]), ...years, ...subjects, tags?.labels.get(activeSection), tags?.labels.get(topic), tags?.labels.get(microTopic), currentAffairs && 'Current Affairs',
-          ].filter(Boolean).join(' · ')}</p>
+          ].filter(Boolean).join(' · ')}</p>}
         </section>
       ) : (
         <header className="pyqx__head">
@@ -548,6 +605,10 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
                 {hasSelection && testReady && testQuestions.length > 0 ? (
                   <Link className="btn btn--primary" to={testUrl} state={fromFilters}>Take test</Link>
                 ) : <button className="btn btn--primary" disabled>Take test</button>}
+                <button type="button" className="btn pyqx__random" disabled={!(hasSelection && testReady && testQuestions.length > 0)}
+                  onClick={startRandom} title={`A timed test of ${RANDOM_SIZE} questions picked at random from the questions that match`}>
+                  <Icon name="shuffle" size={14} /> Random {RANDOM_SIZE}
+                </button>
                 {hasSelection && countReady && questionCount > 0 ? (
                   <Link className="btn" to={questionUrl(filters)} state={fromFilters}>View questions</Link>
                 ) : <button className="btn" disabled>View questions</button>}
@@ -556,6 +617,11 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
             </div>
           </aside>
         </section>
+
+        <SubtopicSets paper={paper} catalog={tags?.catalog[paper]} sets={setsData?.papers[paper]} failed={setsFailed || tagLoadFailed}
+          groups={SUBJECT_GROUPS[paper]} subjectLabels={SUBJECT_LABELS} exams={EXAMS}
+          setUrl={(micro, n, exams) => `${pyqUrl(paper, { source: exams.filter((e) => availableExams(paper).includes(e)).join(',') || 'cse' }, '/test')}&set=${encodeURIComponent(micro)}&n=${n}`}
+          fromFilters={fromFilters} />
 
         {all.length > 0 && (
           <PyqAnalysis key={paper} questions={all} years={allYears} subjects={allSubjects}
@@ -573,13 +639,15 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
       {failedBanks.length > 0 && <p className="empty">{failedBanks.map((exam) => EXAMS[exam]).join(", ")} questions could not be loaded. Reload to try again.</p>}
       {takeTest && !tags && !tagLoadFailed && data[paper] && <p className="empty">Loading test filters…</p>}
       {takeTest && tagLoadFailed && <p className="empty">Question tags could not be loaded. Reload to try again.</p>}
-      {takeTest && testReady && !testQuestions.length && (
+      {setId && setsFailed && <p className="empty">This set could not be loaded. Reload to try again.</p>}
+      {setId && setsData && !setIds && <p className="empty"><Link to={pyqUrl(paper, {})}>This set no longer exists. Pick another one.</Link></p>}
+      {takeTest && testReady && !testQuestions.length && !setId && (
         <p className="empty"><Link to={pyqUrl(paper, filters)}>Choose filters that match questions to take a test.</Link></p>
       )}
       {takeTest && testReady && !accountLoading && testQuestions.length > 0 && (
-        <PyqTest key={`${user?.id ?? 'guest'}:${testUrl}`} onMistakes={(answers, attemptId) => {
+        <PyqTest key={`${user?.id ?? 'guest'}:${testKey}`} onMistakes={(answers, attemptId) => {
           for (const q of testQuestions) if (answers[q.id]) noteMistake(q, answers[q.id], paper, `t:${attemptId}`)
-        }} paper={paper} questions={testQuestions} selectionKey={testUrl} browseUrl={pyqUrl(paper, filters)}
+        }} paper={paper} questions={testQuestions} selectionKey={testKey} browseUrl={setId ? pyqUrl(paper, {}) : pyqUrl(paper, filters)}
           renderQuestion={(question, chosen, choose, finished) => (
             <QuestionCard paper={paper} showCurrentAffairs={currentAffairs} key={question.id} q={question} passages={data[paper].passages} chosen={chosen}
               onAnswer={choose} big testMode={finished ? 'review' : 'active'} />

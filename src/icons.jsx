@@ -16,6 +16,7 @@ const PATHS = {
   scale: <><path d="M12 3v18M7 21h10M5 7h14" /><path d="m5 7-3 7a3.5 3.5 0 0 0 6 0zM19 7l-3 7a3.5 3.5 0 0 0 6 0z" /></>,
   play: <path d="M7 4.5v15l12.5-7.5z" />,
   arrow: <path d="M5 12h14m-5-5 5 5-5 5" />,
+  shuffle: <path d="M3 7h3.5c2 0 3.2 1 4.3 2.6l2.4 4.8c1.1 1.6 2.3 2.6 4.3 2.6H21m0 0-3-3m3 3-3 3M3 17h3.5c1.4 0 2.4-.5 3.2-1.3M21 7h-3.5c-1.4 0-2.4.5-3.2 1.3M21 7l-3-3m3 3-3 3" />,
 }
 
 export default function Icon({ name, size = 20, ...rest }) {

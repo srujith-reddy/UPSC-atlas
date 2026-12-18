@@ -721,6 +721,59 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .pyqx__papers button[aria-pressed="true"] { color: var(--on-accent); background: var(--accent-solid); box-shadow: 0 6px 18px -8px rgba(16, 185, 129, 0.8); }
 .pyqx__papers button[aria-pressed="true"] span { color: var(--k31); }
 
+/* random test button */
+.pyqx__random { display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
+/* sub-topic sets */
+.psets {
+  margin-bottom: 20px; padding: 14px 18px 16px; border: 1px solid var(--line-2); border-radius: 18px; background: var(--surface);
+}
+.psets__head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 10px 16px; }
+.psets__sub { margin: 4px 0 0; max-width: 68ch; color: var(--text-2); font-size: 13px; line-height: 1.5; }
+.psets__search {
+  flex: 0 1 240px; min-width: 0; height: 34px; padding: 0 12px; border: 1px solid var(--line-2); border-radius: 999px;
+  background: transparent; color: var(--text); font: inherit; font-size: 13px;
+}
+.psets__search:focus { outline: none; border-color: var(--accent); }
+.psets__msg { display: flex; align-items: center; gap: 8px; margin: 12px 0 0; color: var(--text-2); font-size: 13px; }
+.psets__tabs { display: flex; gap: 6px; margin: 14px 0 10px; overflow-x: auto; padding-bottom: 2px; scrollbar-width: thin; }
+.psets__tab {
+  flex: none; padding: 6px 11px; border: 1px solid var(--line-2); border-radius: 999px; background: transparent;
+  color: var(--text-2); font: 500 12.5px var(--label); cursor: pointer; white-space: nowrap;
+}
+.psets__tab span { margin-left: 4px; color: var(--text-3, var(--text-2)); font-variant-numeric: tabular-nums; opacity: .8; }
+.psets__tab[aria-selected="true"] { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--text); }
+.psets__body { display: grid; gap: 8px; }
+.psets__subject { display: grid; gap: 6px; }
+.psets__subject-h { margin: 8px 0 2px; font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
+.psets__topic { border: 1px solid var(--line-2); border-radius: 12px; }
+.psets__topic > summary {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 10px 14px; cursor: pointer; list-style: none;
+}
+.psets__topic > summary::-webkit-details-marker { display: none; }
+.psets__topic > summary::before { content: '›'; flex: none; color: var(--text-2); transition: transform .15s; }
+.psets__topic[open] > summary::before { transform: rotate(90deg); }
+.psets__topic-name { flex: 1; min-width: 0; font-weight: 600; font-size: 14px; }
+.psets__topic-n { flex: none; color: var(--text-2); font-size: 12px; font-variant-numeric: tabular-nums; }
+.psets__list { list-style: none; margin: 0; padding: 0 14px 8px; }
+.psets__row {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 14px;
+  padding: 9px 0; border-top: 1px solid var(--line-2);
+}
+.psets__name { display: grid; gap: 2px; min-width: 0; flex: 1 1 220px; }
+.psets__name strong { font-weight: 550; font-size: 13.5px; }
+.psets__name span { color: var(--text-2); font-size: 12px; }
+.psets__sets { display: flex; flex-wrap: wrap; gap: 6px; }
+.psets__set {
+  display: inline-flex; align-items: baseline; gap: 6px; padding: 5px 11px; border: 1px solid var(--line-2); border-radius: 8px;
+  color: var(--text); font: 600 12.5px var(--label); text-decoration: none; transition: border-color .15s, background .15s;
+}
+.psets__set span { color: var(--text-2); font-weight: 500; font-size: 11.5px; }
+.psets__set:hover, .psets__set:focus-visible { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, transparent); }
+@media (max-width: 620px) {
+  .psets { padding: 12px; }
+  .psets__search { flex-basis: 100%; }
+  .psets__topic > summary { flex-wrap: wrap; }
+}
 .pyqx {
   display: grid; grid-template-columns: minmax(0, 1fr) 300px; margin-bottom: 20px;
   border: 1px solid var(--line-2); border-radius: 18px; background: var(--surface);
