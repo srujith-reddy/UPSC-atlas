@@ -83,19 +83,22 @@ export function Heatmap({ days, weeks = 53, cell = 11, gap = 3, labels = true })
         {grid.map((col, w) => col.map((c, r) => c && (
           <rect key={c.key} x={left + w * step} y={top + r * step} width={cell} height={cell} rx={2.5}
             className={`hm__c hm__c--${level(score(days[c.key]))}${c.key === localDay() ? ' is-today' : ''}`}
-            onMouseEnter={() => setTip({ c, x: left + w * step, y: top + r * step })}
-            onClick={() => setTip({ c, x: left + w * step, y: top + r * step })} />
+            onMouseEnter={() => setTip({ c, r, x: left + w * step, y: top + r * step })}
+            onClick={() => setTip({ c, r, x: left + w * step, y: top + r * step })} />
         )))}
       </svg>
-      {tip && <Tip tip={tip} day={days[tip.c.key]} width={width} />}
+      {tip && <Tip tip={tip} day={days[tip.c.key]} width={width} cell={cell} />}
     </div>
   )
 }
 
-function Tip({ tip, day, width }) {
+function Tip({ tip, day, width, cell }) {
   const date = tip.c.dt.toLocaleDateString('en-IN', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' })
   const what = !day ? 'No activity' : [day.actions ? `${day.actions} ${day.actions === 1 ? 'activity' : 'activities'}` : '', day.seconds >= 60 ? `${fmtTime(day.seconds)} studied` : ''].filter(Boolean).join(' · ') || 'No activity'
-  return <div className="hm__tip" style={{ left: Math.min(Math.max(tip.x - 70, 0), width - 170), top: tip.y + 16 }}><strong>{what}</strong><span>{date}</span></div>
+  return <div className="hm__tip" style={tip.r >= 3
+    // lower rows open above the cell, upper rows below it, so the box never clips the tip
+    ? { left: Math.min(Math.max(tip.x - 70, 0), width - 170), top: tip.y - 5, transform: 'translateY(-100%)' }
+    : { left: Math.min(Math.max(tip.x - 70, 0), width - 170), top: tip.y + cell + 5 }}><strong>{what}</strong><span>{date}</span></div>
 }
 
 export function Legend() {

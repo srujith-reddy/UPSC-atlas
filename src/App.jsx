@@ -54,7 +54,13 @@ const NAV = [
     ['/prelims/planner', 'Syllabus tracker & planner', 'Status, revisions, daily plan'],
     ['/prelims/syllabus', 'Syllabus', 'Prelims and Mains, paper by paper'],
   ] },
-  { to: '/mains', label: 'Mains', hint: 'GS PYQs 2011–2026 by syllabus, year, theme and subject' },
+  { to: '/mains', label: 'Mains', hint: 'GS PYQs 2011–2026 by syllabus, year, theme and subject', items: [
+    ['/mains', 'Syllabus tree', 'Pointer → micro-theme → questions'],
+    ['/mains?view=year', 'Year-wise', 'Each year in paper order'],
+    ['/mains?view=theme', 'Theme-wise', 'Questions grouped by theme'],
+    ['/mains?view=subject', 'Subject-wise', 'History, polity, economy and more'],
+    ['/prelims/syllabus?stage=mains', 'Mains syllabus', 'GS I–IV, Essay and Optional'],
+  ] },
   { to: '/essentials', label: 'Essentials', hint: 'Maps, timelines, defence', items: [
     ['/essentials/maps/india', 'India Atlas', 'States, rivers, parks, passes'],
     ['/essentials/maps/world', 'World Atlas', 'Countries, straits, seas, places in news'],
@@ -68,8 +74,15 @@ const NAV = [
   { to: '/about', label: 'About', hint: 'About UPSCAtlas' },
 ]
 
+// a dropdown item with a query (e.g. /mains?view=year) is current only when the URL's view matches too
+function dropMatch(to, search) {
+  const [, query = ''] = to.split('?')
+  const want = new URLSearchParams(query), have = new URLSearchParams(search)
+  return [...new Set([...want.keys(), 'view', 'stage'])].every((k) => (want.get(k) ?? '') === (have.get(k) ?? ''))
+}
+
 export default function App() {
-  const { pathname } = useLocation()
+  const { pathname, search } = useLocation()
   useRouteScroll('page')
   useEffect(() => {
     const previous = window.history.scrollRestoration
@@ -124,7 +137,7 @@ export default function App() {
               </NavLink>
               <div className="topnav__drop" role="menu" aria-label={n.label}>
                 {n.items.map(([to, label, note]) => (
-                  <NavLink key={to} to={to} role="menuitem" className={({ isActive }) => `topnav__dropitem${isActive ? ' is-active' : ''}`}
+                  <NavLink key={to} to={to} role="menuitem" className={({ isActive }) => `topnav__dropitem${isActive && dropMatch(to, search) ? ' is-active' : ''}`}
                     onClick={(event) => { setShutMenu(n.to); event.currentTarget.blur() }}>
                     <strong>{label}</strong><span>{note}</span>
                   </NavLink>
