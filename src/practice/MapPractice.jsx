@@ -151,7 +151,7 @@ function Practice({ region }) {
       {stage === 'setup' && (
         <aside className="mpx__panel mpx__setup" aria-label="Map practice setup">
           <div className="mpx__top">
-            <Link to="/essentials/practice" className="crumb">Essentials / Practice</Link>
+            <Link to="/prelims/practice" className="crumb">Prelims / Practice</Link>
             <div className="seg" role="group" aria-label="Region">
               {['india', 'world'].map((r) => (
                 <button key={r} type="button" className={region === r ? 'is-on' : ''} aria-pressed={region === r}

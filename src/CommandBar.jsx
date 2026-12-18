@@ -18,7 +18,7 @@ const NAV = {
   climate: ['/essentials/environment', 'Environment & climate conventions'], environment: ['/essentials/environment', 'Environment & climate conventions'], conventions: ['/essentials/environment?view=list', 'All environment conventions'],
   map: ['/essentials/maps/india', 'India map'], maps: ['/essentials/maps/india', 'India map'], indiamap: ['/essentials/maps/india', 'India map'],
   worldmap: ['/essentials/maps/world', 'World map'],
-  practice: ['/essentials/practice', 'Practice: map and polity rounds'], polity: ['/essentials/practice/polity', 'Polity Recall'],
+  practice: ['/prelims/practice', 'Practice: map and polity rounds'], polity: ['/prelims/practice/polity', 'Polity Recall'],
   mappractice: ['/essentials/maps/india/practice', 'Map practice · India'], indiapractice: ['/essentials/maps/india/practice', 'Map practice · India'],
   worldpractice: ['/essentials/maps/world/practice', 'Map practice · World'],
   recall: ['/prelims/active-recall', 'Active Recall'], activerecall: ['/prelims/active-recall', 'Active Recall'],

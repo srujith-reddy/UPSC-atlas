@@ -42,7 +42,7 @@ const OFFER = [
         text: 'Popular guessing tricks checked against every answer key since 2011: which work, which fail, and which option is right most often.' },
       { to: '/prelims/active-recall', icon: 'recall', title: 'Active Recall', tag: 'Chapter-wise',
         text: 'Questions that make you retrieve, not reread, so revision sticks.' },
-      { to: '/essentials/practice', icon: 'play', title: 'Map games & Polity Recall', tag: 'Timed games',
+      { to: '/prelims/practice', icon: 'play', title: 'Map games & Polity Recall', tag: 'Timed games',
         text: 'Find states, rivers, passes and straits against the clock, and drill every Article, Part and Schedule.' },
     ],
   },

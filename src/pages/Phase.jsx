@@ -16,6 +16,8 @@ const CONTENT = {
         text: '50 Prelims tricks tested on every PYQ since 2011, which option was right most often, and PYQs to practise on.' },
       { label: 'Active Recall', to: '/prelims/active-recall', note: 'Practice', icon: 'recall',
         text: 'Chapter-by-chapter questions to test yourself, so revision sticks instead of fading.' },
+      { label: 'Practice games', to: '/prelims/practice', note: 'Timed', icon: 'play',
+        text: 'Timed map games for India and the World, and Polity Recall for every Article, Amendment, Part and Schedule.' },
     ],
   },
 }

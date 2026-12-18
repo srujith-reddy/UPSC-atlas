@@ -383,7 +383,7 @@ function MyCalendar({ uid }) {
 const BOARDS = [
   ['pyq', 'PYQ practice', 'questions answered', '/prelims/pyq'],
   ['recall', 'Active Recall', 'questions viewed', '/prelims/active-recall'],
-  ['practice', 'Practice', 'points', '/essentials/practice'],
+  ['practice', 'Practice', 'points', '/prelims/practice'],
 ]
 
 function Leaderboards() {

@@ -61,20 +61,6 @@ export default function Essentials() {
             <span className="pill pill--live">Open</span>
           </div>
         </Link>
-        <Link to="/essentials/practice" className="atlas-card atlas-card--practice">
-          <div className="atlas-card__art" aria-hidden>
-            <span className="pq-art">
-              <span className="pq-art__q" />
-              <span className="pq-art__opt" /><span className="pq-art__opt is-ok" />
-              <span className="pq-art__opt" /><span className="pq-art__opt" />
-            </span>
-          </div>
-          <div className="atlas-card__body">
-            <h2>Practice</h2>
-            <p>Timed map games for India and the World, and Polity Recall for every Article, Amendment, Part and Schedule.</p>
-            <span className="pill pill--live">Play</span>
-          </div>
-        </Link>
       </section>
     </div>
   )

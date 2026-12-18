@@ -46,9 +46,23 @@ const MainsPage = lazy(() => import('./mains/MainsPage.jsx'))
 const GroupsPage = lazy(() => import('./groups/GroupsPage.jsx'))
 
 const NAV = [
-  { to: '/prelims', label: 'Prelims', hint: 'PYQs, tests, elimination tricks, planner' },
+  { to: '/prelims', label: 'Prelims', hint: 'PYQs, tests, practice games, tricks, planner', items: [
+    ['/prelims/pyq', 'Previous year questions', 'GS + CSAT, tests and sub-topic sets'],
+    ['/prelims/practice', 'Practice games', 'Map games and Polity Recall'],
+    ['/prelims/active-recall', 'Active Recall', 'Chapter-wise self-test'],
+    ['/prelims/tricks', 'Elimination tricks', '50 tricks tested on PYQs'],
+    ['/prelims/planner', 'Syllabus tracker & planner', 'Status, revisions, daily plan'],
+    ['/prelims/syllabus', 'Syllabus', 'Prelims and Mains, paper by paper'],
+  ] },
   { to: '/mains', label: 'Mains', hint: 'GS PYQs 2011–2026 by syllabus, year, theme and subject' },
-  { to: '/essentials', label: 'Essentials', hint: 'Maps, timelines, practice' },
+  { to: '/essentials', label: 'Essentials', hint: 'Maps, timelines, defence', items: [
+    ['/essentials/maps/india', 'India Atlas', 'States, rivers, parks, passes'],
+    ['/essentials/maps/world', 'World Atlas', 'Countries, straits, seas, places in news'],
+    ['/essentials/timeline', 'Ancient & Medieval timeline', 'Kingdoms with maps'],
+    ['/essentials/modern-history', 'Modern India timeline', '1498 to 1950, year by year'],
+    ['/essentials/environment', 'Environment conventions', 'Summits, treaties and COPs'],
+    ['/essentials/defence', 'Defence technology', 'Missiles, aircraft, navy, space'],
+  ] },
   { to: '/notes', label: 'Notes', hint: 'Your notes and mistakes notebook' },
   { to: '/groups', label: 'Groups', hint: 'Private study groups: progress and resources' },
   { to: '/about', label: 'About', hint: 'About UPSCAtlas' },
@@ -79,6 +93,7 @@ export default function App() {
   const toggleFocus = () => setFocus((on) => !on)
   // phones: the main links sit in a menu; it closes on every page change and on Escape
   const [menu, setMenu] = useState(false)
+  const [shutMenu, setShutMenu] = useState(null)
   useEffect(() => { setMenu(false) }, [pathname])
   useEffect(() => {
     if (!menu) return
@@ -101,7 +116,22 @@ export default function App() {
           <span className="brand__name">UPSCAtlas</span>
         </NavLink>
         <nav className="topnav">
-          {NAV.map((n) => (
+          {NAV.map((n) => n.items ? (
+            // hover or keyboard focus opens a list of the section's pages; it shuts after a pick until the pointer leaves
+            <div key={n.to} className={`topnav__item${shutMenu === n.to ? ' is-shut' : ''}`} onMouseLeave={() => setShutMenu(null)}>
+              <NavLink to={n.to} className={({ isActive }) => `topnav__link ${isActive ? 'is-active' : ''}`} aria-haspopup="true">
+                {n.label}
+              </NavLink>
+              <div className="topnav__drop" role="menu" aria-label={n.label}>
+                {n.items.map(([to, label, note]) => (
+                  <NavLink key={to} to={to} role="menuitem" className={({ isActive }) => `topnav__dropitem${isActive ? ' is-active' : ''}`}
+                    onClick={(event) => { setShutMenu(n.to); event.currentTarget.blur() }}>
+                    <strong>{label}</strong><span>{note}</span>
+                  </NavLink>
+                ))}
+              </div>
+            </div>
+          ) : (
             <NavLink key={n.to} to={n.to} className={({ isActive }) => `topnav__link ${isActive ? 'is-active' : ''}`}>
               {n.label}
             </NavLink>
@@ -153,12 +183,14 @@ export default function App() {
           <Route path="/about" element={<About />} />
           <Route path="/mains" element={<Suspense fallback={<PageLoader label="Loading Mains questions…" />}><MainsPage /></Suspense>} />
           <Route path="/essentials" element={<Essentials />} />
-          <Route path="/essentials/practice" element={<PracticeHub />} />
-          <Route path="/essentials/practice/polity" element={<Suspense fallback={<PageLoader label="Loading Polity Recall…" />}><PolityPractice /></Suspense>} />
+          <Route path="/prelims/practice" element={<PracticeHub />} />
+          <Route path="/prelims/practice/polity" element={<Suspense fallback={<PageLoader label="Loading Polity Recall…" />}><PolityPractice /></Suspense>} />
+          <Route path="/essentials/practice" element={<Navigate to="/prelims/practice" replace />} />
+          <Route path="/essentials/practice/polity" element={<Navigate to="/prelims/practice/polity" replace />} />
           <Route path="/essentials/maps/:region/practice" element={<Suspense fallback={<PageLoader label="Loading map practice…" />}><MapPractice /></Suspense>} />
           <Route path="/essentials/practice/map/:region" element={<OldGameRedirect />} />
-          <Route path="/essentials/games" element={<Navigate to="/essentials/practice" replace />} />
-          <Route path="/essentials/games/polity" element={<Navigate to="/essentials/practice/polity" replace />} />
+          <Route path="/essentials/games" element={<Navigate to="/prelims/practice" replace />} />
+          <Route path="/essentials/games/polity" element={<Navigate to="/prelims/practice/polity" replace />} />
           <Route path="/essentials/maps" element={<ThemedMaps />} />
           <Route path="/essentials/maps/:region" element={<ThemedMaps />} />
           <Route path="/essentials/maps/:region/game" element={<OldGameRedirect />} />

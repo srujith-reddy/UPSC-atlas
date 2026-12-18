@@ -10,7 +10,7 @@ const PRACTICE = [
   { to: '/essentials/maps/world/practice', cov: 'map:world:', icon: 'globe', title: 'Map practice · World',
     text: 'Countries, oceans, seas, straits, gulfs, rivers, lakes and landforms across the world map.',
     tags: ['Identify', 'Type it', 'Locate'] },
-  { to: '/essentials/practice/polity', cov: 'polity:', icon: 'scale', title: 'Polity Recall',
+  { to: '/prelims/practice/polity', cov: 'polity:', icon: 'scale', title: 'Polity Recall',
     text: 'Articles, landmark Amendments, Parts and Schedules of the Constitution, with your own answer timer.',
     tags: ['390+ questions', 'Timed', 'Review'] },
 ]
@@ -34,7 +34,7 @@ export default function PracticeHub() {
   return (
     <div className="page practice-hub">
       <section className="hero hero--sm">
-        <p className="eyebrow"><Link to="/essentials">Essentials</Link></p>
+        <p className="eyebrow"><Link to="/prelims">Prelims</Link></p>
         <h1 className="display">Practice</h1>
         <p className="lede">Short, timed rounds that make maps and the Constitution stick. Every round ends with a review of what you missed.</p>
       </section>

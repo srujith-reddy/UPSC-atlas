@@ -5,6 +5,7 @@
   "routes": [
     { "src": "/assets/(.*)", "headers": { "cache-control": "public, max-age=31536000, immutable" }, "continue": true },
     { "src": "/(data|fonts)/(.*)", "headers": { "cache-control": "public, max-age=86400, stale-while-revalidate=604800" }, "continue": true },
+    { "src": "^/essentials/practice(/polity)?/?$", "status": 308, "headers": { "Location": "/prelims/practice$1" } },
     { "handle": "filesystem" },
     { "src": "/api/.*", "status": 404 },
     { "src": "^/(.*[^/])/?$", "dest": "/$1/index.html", "check": true },
