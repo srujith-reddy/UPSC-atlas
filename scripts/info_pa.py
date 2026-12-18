@@ -11,7 +11,7 @@ NP = {
     "np-northbuttonislandnationalpark": (0.44, "One of three tiny Button Island national parks near Havelock; coral and dugong waters."),
     "np-middlebuttonislandnationalpark": (0.44, "Tiny island park in Ritchie's Archipelago, part of the Button Islands group."),
     "np-southbuttonislandnationalpark": (0.03, "India's smallest national park by area; a rock islet in Ritchie's Archipelago."),
-    "np-papikondanationalpark": (None, "Eastern Ghats park along the Godavari gorge (Papi hills) in East and West Godavari; tiger and gaur habitat, partly affected by the Polavaram reservoir."),
+    "np-papikondanationalpark": (None, "Eastern Ghats park along the Godavari gorge (Papi hills), wholly in Andhra Pradesh (East Godavari, Eluru and Alluri Sitharama Raju districts). Its former Khammam part came to Andhra Pradesh in 2014 with the seven Polavaram mandals. Tiger and gaur habitat, partly affected by the Polavaram reservoir."),
     "np-rajivgandhinationalparkrameswaram": (2.4, "Small park in Kadapa district on the Penna, near the village of Rameswaram (not the Tamil Nadu island town)."),
     "np-srivenkateswaranationalpark": (353.62, "Seshachalam hills around Tirumala; home of red sanders and the endemic slender loris and golden gecko. Core of the Seshachalam Biosphere Reserve."),
     "np-moulingnationalpark": (None, "Siang valley park in Upper Siang; takin, red panda and clouded leopard. Named after the Mouling peak."),

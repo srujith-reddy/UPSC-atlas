@@ -200,7 +200,7 @@ export default function MapsPage() {
     todo.forEach((it) => requested.current.add(it.id))
     const jobs = []
     for (const it of todo) {
-      for (const k of ['poly', 'pts', 'line', 'label_only', 'labels', 'ends']) {
+      for (const k of ['poly', 'pts', 'line', 'label_only', 'labels', 'ends', 'core']) {
         if (it[k]) jobs.push(getJSON(it[k]).then((j) => [it.id, k, applyWhere(j, it.where)]).catch((e) => [it.id, k, null, e]))
       }
     }
@@ -510,7 +510,7 @@ export default function MapsPage() {
       const ids = h.map((x) => x.id).filter((x) => x !== undefined && x !== null)
       const names = h.map((x) => x.name)
       for (const lid of layerIds(it)) {
-        if (lid.endsWith('-hl') || !map.getLayer(lid)) continue
+        if (lid.endsWith('-hl') || lid.includes('-core-') || !map.getLayer(lid)) continue
         if (!(lid in baseFilters.current)) baseFilters.current[lid] = map.getFilter(lid) ?? null
         const parts = [baseFilters.current[lid]]
         if (h.length) {
@@ -607,11 +607,22 @@ export default function MapsPage() {
       const src = d.pts || d.line || d.label_only || d.poly
       const polyById = new Map()
       if (d.poly) for (const f of d.poly.features) polyById.set(f.properties.id ?? f.properties.name, f)
+      // a marker with core areas (elephant reserves) is framed together with its parks
+      const coreBox = new Map()
+      if (d.core) for (const f of d.core.features) {
+        for (const id of String(f.properties.ers || '').split('|').filter(Boolean)) {
+          const b = bboxOf(f.geometry), c = coreBox.get(id)
+          coreBox.set(id, c ? [Math.min(c[0], b[0]), Math.min(c[1], b[1]), Math.max(c[2], b[2]), Math.max(c[3], b[3])] : b)
+        }
+      }
       for (const f of src.features) {
         const p = f.properties
         if (!p?.name || !f.geometry) continue
         const poly = polyById.get(p.id ?? p.name)
-        out.push({ layer: it.id, layerLabel: it.label, color: it.color, props: p, bbox: bboxOf((poly || f).geometry) })
+        let bbox = bboxOf((poly || f).geometry)
+        const cb = coreBox.get(p.id)
+        if (cb) bbox = [Math.min(bbox[0], cb[0]), Math.min(bbox[1], cb[1]), Math.max(bbox[2], cb[2]), Math.max(bbox[3], cb[3])]
+        out.push({ layer: it.id, layerLabel: it.label, color: it.color, props: p, bbox })
       }
     }
     return out.sort((a, b) => a.props.name.localeCompare(b.props.name))
@@ -688,7 +699,7 @@ export default function MapsPage() {
     openInfo({ layer: r.layer, props: r.props })
     if (!map) return
     const [x0, y0, x1, y1] = r.bbox
-    const padding = mapPadding(map, { top: 80, bottom: 80, left: panelOpen ? 380 : 60, right: selStates.length ? 400 : 60 }, 0.36)
+    const padding = mapPadding(map, { top: 80, bottom: 80, left: panelOpen ? 380 : 60, right: 400 }, 0.36)  // the place card opens on the right
     if (x1 - x0 < 0.02 && y1 - y0 < 0.02) {
       const offset = isMobileMap() ? [(padding.left - padding.right) / 2, (padding.top - padding.bottom) / 2] : [0, 0]
       map.flyTo({ center: [x0, y0], zoom: Math.max(map.getZoom(), 8), duration: 900, offset })
@@ -947,6 +958,8 @@ const FIELDS = [
   ['subregion', 'Sub-region'], ['ele_m', 'Elevation (m)'], ['ele', 'Elevation (m)'],
   ['connects', 'Connects'], ['separates', 'Separates'], ['neighbours', 'Bordering countries'], ['waters', 'Coastline on'],
   ['coast_countries', 'Bordering countries'], ['adjoining', 'Adjoining water bodies'], ['lat', 'Latitude'], ['lon', 'Longitude'], ['crosses', 'Passes through'],
+  ['pas', 'Protected areas inside'], ['districts', 'Districts'], ['adjacent', 'Adjoining reserves'], ['notified', 'Notified'],
+  ['height_m', 'Height (m)'], ['district', 'District'], ['marker', 'Marker'], ['source', 'Source'],
   ['ramsar_id', 'Ramsar site no.'], ['mab', 'UNESCO MAB network'], ['note', 'Note'],
   ['ele_high_m', 'Highest elevation (m)'], ['parent', 'Part of'],
   ['years', 'Ruled'], ['company', 'Company'], ['edict', 'Edict group'],

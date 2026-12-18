@@ -1,6 +1,10 @@
 // Picture symbols shared by the map (drawn as SDF icons through Path2D in mapLayers.js) and the
 // layer list (Sign.jsx). 32×32 box. mode: 'fill' or 'stroke' (stroke width w).
 export const SIGN_PATHS = {
+  // nature
+  'sign-elephant': { mode: 'fill', d: 'M3 15 Q4 7 13 7 H18 Q22 4 26 7 Q30 10 29.5 17 V27 H27 V19 Q26 17.5 24.5 18.5 V27 H20.5 V22 H11.5 V27 H7.5 V21 Q3 19 3 15 Z' },
+  'sign-mangrove': { mode: 'stroke', w: 2.3, d: 'M16 3 Q5 4 6 11 Q16 15 26 11 Q27 4 16 3 Z M16 13 V21 M16 17 Q9 19 6 28 M16 17 Q23 19 26 28 M16 21 Q13 24 12 29 M16 21 Q19 24 20 29 M2 29 H30' },
+  'sign-waterfall': { mode: 'stroke', w: 2.3, d: 'M2 5 H13 V29 M17 6 Q19 16 17 27 M22 7 Q24 17 22 27 M27 8 Q29 18 27 27 M13 29 H30' },
   // art & culture
   'sign-brush': { mode: 'fill', d: 'M26 2 L30 6 L16 20 L12 16 Z M11 17 L15 21 L13 23 Q12 28 3 30 Q4 22 9 19 Z' },
   'sign-dancer': { mode: 'stroke', w: 2.6, d: 'M13 5 a3 3 0 1 0 6 0 a3 3 0 1 0 -6 0 M16 9 L15 19 M16 11 Q22 9 27 3 M16 12 Q10 14 5 10 M15 19 L10 29 M15 19 Q22 21 23 28 M8 21 Q15 25 23 21' },

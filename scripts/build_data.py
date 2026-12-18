@@ -180,6 +180,9 @@ NOT_INDIA = {"Altadighi National Park",  # Bangladesh
              "Deva Vatala National Park"}  # declared by Pakistan in PoK (Bhimber); not on India's NP list
 # OSM maps some adjoining parks in two states as one polygon; split them along the state line
 NP_SPLIT = {"Pench National Park"}
+# Parks wholly in one state whose OSM outline spills over the state line (Papikonda: its Khammam part
+# moved to Andhra Pradesh with the Polavaram mandals in 2014; OSM's outline crosses into Telangana by ~30 km2)
+NP_CLIP_STATE = {"Papikonda National Park"}
 # Reserves whose OSM boundary must be split between states (Amrabad = Telangana part of the old NSTR)
 TR_CLIP = {"Nagarjunsagar-Srisailam": "Andhra Pradesh", "Amrabad": "Telangana",
            "Pench (MP)": "Madhya Pradesh", "Pench (Maharashtra)": "Maharashtra"}
@@ -285,6 +288,8 @@ def build_protected(states, india):
                 basis = ", ".join(sorted({x["name"] for x in core}))
         if geom is not None and name.startswith("Pench National Park") and sg is not None:
             geom = geom.intersection(sg)  # OSM maps the two Pench parks as one polygon
+        if geom is not None and name in NP_CLIP_STATE and sg is not None:
+            geom = geom.intersection(sg)
         if geom is not None and not geom.is_empty and name in C.BOUNDARY_RIVERS:
             geom = trim_at_rivers(geom, C.BOUNDARY_RIVERS[name])
             props["trimmed_at"] = ", ".join(C.BOUNDARY_RIVERS[name])

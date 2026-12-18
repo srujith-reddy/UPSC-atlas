@@ -229,6 +229,7 @@ export function layerIds(item) {
   if (item.line && !item.noLineLabel) ids.push(`${item.id}-line`, `${item.id}-line-hit`, `${item.id}-hl`, `${item.id}-label`, `${item.id}-label2`)
   if (item.line && item.flow) ids.push(`${item.id}-arrow`)
   if (item.ends) ids.push(`${item.id}-end`, `${item.id}-endlbl`)
+  if (item.core) ids.push(`${item.id}-core-fill`, `${item.id}-core-line`, `${item.id}-core-label`)
   if (item.pts) ids.push(`${item.id}-pt`, `${item.id}-label`)
   if (item.pts && (item.id === 'w-straits' || item.id === 'w-channels')) ids.push(`${item.id}-hit`)
   if (item.label_only) ids.push(`${item.id}-label`)
@@ -338,6 +339,19 @@ export function addThematic(map, item, data, beforeId) {
         'text-anchor': 'top', 'text-offset': [0, 0.9], 'text-max-width': 9, 'text-padding': 2 },
       paint: { 'text-color': lighten(c), 'text-halo-color': P.halo, 'text-halo-width': 1.3 } })
   }
+  // core: protected areas inside each marker's place (elephant reserves), outlined only when that marker is selected.
+  // Each feature lists its markers' ids in `ers` ("|er-a|er-b|").
+  if (item.core && data.core) {
+    map.addSource(`${item.id}-core`, { type: 'geojson', data: data.core })
+    const none = ['==', ['get', 'ers'], '__none__']
+    add({ id: `${item.id}-core-fill`, type: 'fill', source: `${item.id}-core`, filter: none,
+      paint: { 'fill-color': c, 'fill-opacity': 0.22 } })
+    add({ id: `${item.id}-core-line`, type: 'line', source: `${item.id}-core`, filter: none,
+      paint: { 'line-color': c, 'line-width': ['interpolate', ['linear'], ['zoom'], 4, 1.2, 9, 2.4] } })
+    add({ id: `${item.id}-core-label`, type: 'symbol', source: `${item.id}-core`, filter: none,
+      layout: { 'text-field': ['get', 'name'], 'text-font': FONT.mediumItalic, 'text-size': 11, 'text-max-width': 9, 'text-padding': 2 },
+      paint: { 'text-color': lighten(c), 'text-halo-color': P.halo, 'text-halo-width': 1.3 } })
+  }
   if (item.pts) {
     map.addSource(`${item.id}-pts`, { type: 'geojson', data: data.pts })
     if (isBadge(item)) {
@@ -438,5 +452,10 @@ export function highlight(map, items, sel) {
     if (!map.getLayer(`${it.id}-hl`)) continue
     const match = sel && sel.layer === it.id ? ['==', ['get', sel.key], sel.value] : ['==', ['get', 'id'], '__none__']
     map.setFilter(`${it.id}-hl`, match)
+  }
+  for (const it of items) {
+    if (!it.core || !map.getLayer(`${it.id}-core-fill`)) continue
+    const f = sel && sel.layer === it.id ? ['in', `|${sel.value}|`, ['get', 'ers']] : ['==', ['get', 'ers'], '__none__']
+    for (const part of ['fill', 'line', 'label']) map.setFilter(`${it.id}-core-${part}`, f)
   }
 }
