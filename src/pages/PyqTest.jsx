@@ -156,6 +156,8 @@ export default function PyqTest({ paper, questions, selectionKey, browseUrl, ren
             <button className="btn btn--primary" onClick={submit}>Submit test</button>
           </>
         )}
+        <QuestionPalette questions={questions} answers={attempt.answers} current={index}
+          finished={finished} onGo={(i) => { move(i); window.scrollTo({ top: 0, behavior: 'smooth' }) }} />
       </aside>
       <section className="pyq-test__question" aria-label="Test question">
         {renderQuestion(question, attempt.answers[question.id], choose, finished)}
@@ -169,6 +171,67 @@ export default function PyqTest({ paper, questions, selectionKey, browseUrl, ren
   )
 }
 
+
+// Grid of question numbers: jump to any question, and see at a glance which are answered.
+// After the test it shows right / wrong / skipped instead.
+function QuestionPalette({ questions, answers, current, finished, onGo }) {
+  const [filter, setFilter] = useState('all')
+  const stateOf = (q) => {
+    const a = answers[q.id]
+    if (!finished) return a ? 'answered' : 'open'
+    if (!a) return 'open'
+    if (!q.answer) return 'answered'
+    return a === q.answer ? 'right' : 'wrong'
+  }
+  const items = questions.map((q, i) => ({ i, state: stateOf(q), done: Boolean(answers[q.id]) }))
+  const doneCount = items.filter((item) => item.done).length
+  const filters = [
+    ['all', 'All', items.length],
+    ['done', 'Answered', doneCount],
+    ['open', finished ? 'Skipped' : 'Unanswered', items.length - doneCount],
+  ]
+  const shown = items.filter((item) => filter === 'all' || (filter === 'done') === item.done)
+  const label = { answered: 'answered', open: finished ? 'skipped' : 'not answered', right: 'correct', wrong: 'wrong' }
+  const nextOpen = items.find((item) => !item.done && item.i > current) ?? items.find((item) => !item.done)
+
+  return (
+    <nav className="qpal" aria-label="Questions">
+      <div className="qpal__filters" role="group" aria-label="Show questions">
+        {filters.map(([key, text, count]) => (
+          <button key={key} type="button" className={`qpal__filter${filter === key ? ' is-on' : ''}`}
+            aria-pressed={filter === key} onClick={() => setFilter(key)}>
+            <b>{count}</b>{text}
+          </button>
+        ))}
+      </div>
+      {shown.length ? (
+        <ol className="qpal__grid">
+          {shown.map(({ i, state }) => (
+            <li key={i}>
+              <button type="button" className={`qpal__q is-${state}${i === current ? ' is-current' : ''}`}
+                aria-current={i === current ? 'step' : undefined}
+                aria-label={`Question ${i + 1}, ${label[state]}`} onClick={() => onGo(i)}>{i + 1}</button>
+            </li>
+          ))}
+        </ol>
+      ) : (
+        <p className="qpal__empty">{filter === 'done' ? 'Nothing answered yet.' : 'All questions answered.'}</p>
+      )}
+      {!finished && nextOpen && nextOpen.i !== current && (
+        <button type="button" className="qpal__next" onClick={() => onGo(nextOpen.i)}>
+          Next unanswered: Q{nextOpen.i + 1} →
+        </button>
+      )}
+      <ul className="qpal__legend" aria-hidden="true">
+        {finished ? (
+          <><li><i className="is-right" />Correct</li><li><i className="is-wrong" />Wrong</li><li><i className="is-open" />Skipped</li></>
+        ) : (
+          <><li><i className="is-answered" />Answered</li><li><i className="is-open" />Unanswered</li><li><i className="is-current" />Current</li></>
+        )}
+      </ul>
+    </nav>
+  )
+}
 
 function LeaveTestDialog({ onStay, onLeave, finished }) {
   const dialog = useRef(null)
