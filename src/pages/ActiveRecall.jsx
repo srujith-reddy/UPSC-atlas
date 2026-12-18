@@ -72,7 +72,8 @@ function RecallIndex() {
       </ol>
       {last?.to && (
         <Link className="recall__continue" to={last.to}>
-          <span>Continue where you left off</span><strong>{last.label}</strong><span aria-hidden>→</span>
+          <span className="recall__continue-text"><small>Continue where you left off</small><strong>{last.label}</strong></span>
+          <span className="recall__continue-go" aria-hidden>→</span>
         </Link>
       )}
       <div className="recall__index-bar">
