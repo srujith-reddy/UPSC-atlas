@@ -32,7 +32,8 @@ export default function PyqTestResults({ paper, questions, answers, elapsed, sub
 
   const topics = new Map()
   for (const question of questions) {
-    const id = question.topicId || question.subject || 'unclassified'
+    // group by topic; a question whose topic has no name falls back to its subject, as one row
+    const id = (question.parentTopic && question.topicId) || question.subject || 'unclassified'
     const area = topics.get(id) ?? {
       label: question.parentTopic || question.subject || 'Unclassified',
       subject: question.parentTopic ? question.subject : '',
