@@ -20,8 +20,16 @@ export default function SheetGrip({ label, peek = 96 }) {
   }, [])
 
   const limits = (sheet) => {
-    const box = sheet.offsetParent?.getBoundingClientRect()
-    const room = (box?.height ?? window.innerHeight) - 64 // keep the top tools reachable
+    const parent = sheet.offsetParent
+    const box = parent?.getBoundingClientRect()
+    // keep the top tools reachable: a full sheet stops below the lowest of them (the Read / Practice
+    // switch sits under the region tools), so its handle never hides under the switch
+    let reserve = 64
+    for (const tool of parent?.querySelectorAll('.mode-switch, .atlas__mobile-tools') ?? []) {
+      const r = tool.getBoundingClientRect()
+      if (r.height && box) reserve = Math.max(reserve, Math.round(r.bottom - box.top) + 16)
+    }
+    const room = (box?.height ?? window.innerHeight) - reserve
     return { min: Math.min(peek, room), half: Math.max(peek, Math.round(room * 0.5)), max: room }
   }
 

@@ -369,6 +369,26 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
   }, [questionsInYears, hasSelection, subjects, activeSection, topic, microTopic, keyword, currentAffairs, only, all])
 
   const list = showQuestions ? filteredQuestions : NO_QUESTIONS
+  // Practice view: → or > for the next question, ← or < for the previous one (not while typing)
+  const practiceKeys = showQuestions && mode === 'practice' && list.length > 0
+  useEffect(() => {
+    if (!practiceKeys) return
+    const onKey = (event) => {
+      if (event.ctrlKey || event.metaKey || event.altKey || event.defaultPrevented) return
+      if (event.target.closest?.('input, textarea, select, [contenteditable="true"], [role="dialog"]')) return
+      const step = event.key === 'ArrowRight' || event.key === '>' ? 1 : event.key === 'ArrowLeft' || event.key === '<' ? -1 : 0
+      if (!step) return
+      event.preventDefault()
+      setQuestionView((current) => {
+        const at = Math.min(current.idx, list.length - 1)
+        const next = Math.max(0, Math.min(list.length - 1, at + step))
+        return next === current.idx ? current : { ...current, idx: next }
+      })
+      window.scrollTo({ top: 0, behavior: 'smooth' })
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [practiceKeys, list.length]) // eslint-disable-line react-hooks/exhaustive-deps
 
 
   const updateFilters = (changes) => {
@@ -701,9 +721,9 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
               <QuestionCard paper={paper} showCurrentAffairs={currentAffairs} q={list[Math.min(idx, list.length - 1)]} passages={data[paper].passages}
                 chosen={progress[list[Math.min(idx, list.length - 1)].id]} onAnswer={answer} big />
               <div className="practice__nav">
-                <button className="btn" disabled={idx === 0} onClick={() => setIdx(-1)}>Previous</button>
+                <button className="btn" disabled={idx === 0} onClick={() => setIdx(-1)} title="Previous question (← key)">Previous</button>
                 <span>{Math.min(idx, list.length - 1) + 1} / {list.length}</span>
-                <button className="btn btn--primary" disabled={idx >= list.length - 1} onClick={() => setIdx(1)}>Next</button>
+                <button className="btn btn--primary" disabled={idx >= list.length - 1} onClick={() => setIdx(1)} title="Next question (→ key)">Next</button>
               </div>
             </div>
           )}

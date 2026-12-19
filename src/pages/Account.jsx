@@ -301,7 +301,7 @@ function Progress() {
         <Stat label="Best test score" value={stats.best ? `${stats.best.pct}%` : '–'} note={stats.best ? `${stats.best.label}, UPSC marking` : 'after your first test'} />
       </section>
 
-      <Activity answered={answered} />
+      <Activity answered={answered + done.reduce((sum, t) => sum + (t.attempted || 0), 0)} />
       <MyCalendar uid={user.id} />
       <Leaderboards />
 
@@ -359,7 +359,7 @@ function Activity({ answered }) {
       <Stat label="Active Recall" value={recall.toLocaleString('en-IN')} note="questions viewed" />
       <Stat label="Practice rounds" value={rounds.toLocaleString('en-IN')} note="map games and Polity Recall" />
       <Stat label="Practice points" value={points.toLocaleString('en-IN')} note={total ? `${Math.round((correct / total) * 100)}% correct of ${total.toLocaleString('en-IN')}` : 'play a round to start'} />
-      <Stat label="PYQs answered" value={answered.toLocaleString('en-IN')} note="counts towards the PYQ board" />
+      <Stat label="PYQs answered" value={answered.toLocaleString('en-IN')} note="practice and tests; counts towards the PYQ board" />
     </section>
   )
 }
@@ -381,7 +381,7 @@ function MyCalendar({ uid }) {
 }
 
 const BOARDS = [
-  ['pyq', 'PYQ practice', 'questions answered', '/prelims/pyq'],
+  ['pyq', 'PYQs', 'questions answered in practice and tests', '/prelims/pyq'],
   ['recall', 'Active Recall', 'questions viewed', '/prelims/active-recall'],
   ['practice', 'Practice', 'points', '/prelims/practice'],
 ]

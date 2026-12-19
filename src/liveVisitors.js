@@ -22,8 +22,11 @@ function visitorKey() {
   }
 }
 
+// only visitors on the real site count: local dev servers, Vercel previews and other copies stay out
+const LIVE_HOSTS = ['upscatlas.in', 'www.upscatlas.in']
+
 export function joinLiveVisitors() {
-  if (joined || !supabase) return
+  if (joined || !supabase || !LIVE_HOSTS.includes(window.location.hostname)) return
   joined = true
   const channel = supabase.channel('live-visitors', { config: { presence: { key: visitorKey() } } })
   channel

@@ -1,11 +1,13 @@
 import { useEffect, useRef, useState } from 'react'
-import { useBlocker } from 'react-router-dom'
+import { Link, useBlocker } from 'react-router-dom'
 import PyqTestResults from './PyqTestResults.jsx'
 import { useAccount } from '../AccountContext.jsx'
 import { recordTestAnswers } from '../planner/store.js'
+import { GUEST_TEST_LIMIT, countGuestAttempt, guestAnswered } from './guestTestLimit.js'
 
 const SECONDS_PER_QUESTION = { gs: 72, csat: 90 }
 const PREVIOUS_SECONDS_PER_QUESTION = { gs: 90, csat: 72 }
+const PAPER_NAMES = { gs: 'GS Paper I', csat: 'CSAT' }
 
 function attemptId() {
   return Array.from(crypto.getRandomValues(new Uint8Array(18)), (byte) => byte.toString(16).padStart(2, '0')).join('')
@@ -39,7 +41,7 @@ function formatTime(seconds) {
 export default function PyqTest({ paper, questions, selectionKey, browseUrl, renderQuestion, onMistakes }) {
   const total = questions.length
   const duration = total * SECONDS_PER_QUESTION[paper]
-  const { user, saveTest } = useAccount()
+  const { user, saveTest, loading, configured } = useAccount()
   const accountId = user?.id
   const storageKey = accountId ? `pyq-test-v1:${accountId}:${selectionKey}` : `pyq-test-v1:${selectionKey}`
   const [saveError, setSaveError] = useState('')
@@ -51,19 +53,24 @@ export default function PyqTest({ paper, questions, selectionKey, browseUrl, ren
   const finished = attempt.submitted || remaining === 0
   const index = Math.max(0, Math.min(attempt.index, total - 1))
   const question = questions[index]
+  // a guest past the free limit for this paper may finish a test already under way, but not start a new one
+  const guest = configured && !user
+  const [limitPopup, setLimitPopup] = useState(false)
+  const overLimit = guest && guestAnswered(paper) >= GUEST_TEST_LIMIT
+  const gated = overLimit && !finished && Object.keys(attempt.answers).length === 0
   const blocker = useBlocker(({ currentLocation, nextLocation }) =>
-    !finished && (currentLocation.pathname !== nextLocation.pathname || currentLocation.search !== nextLocation.search),
+    !finished && !gated && (currentLocation.pathname !== nextLocation.pathname || currentLocation.search !== nextLocation.search),
   )
 
   useEffect(() => {
-    if (finished) return
+    if (finished || gated) return
     const warnOnUnload = (event) => {
       event.preventDefault()
       event.returnValue = ''
     }
     window.addEventListener('beforeunload', warnOnUnload)
     return () => window.removeEventListener('beforeunload', warnOnUnload)
-  }, [finished])
+  }, [finished, gated])
 
   const leaveTest = () => {
     if (!finished) {
@@ -94,6 +101,12 @@ export default function PyqTest({ paper, questions, selectionKey, browseUrl, ren
     : null
   // the answers feed the planner's accuracy for each subtopic, signed in or not
   useEffect(() => { if (finished) recordTestAnswers(attempt.answers) }, [finished, attempt.answers])
+  // guests: count this test's answers towards the free limit, and say so once it is reached
+  useEffect(() => {
+    if (!finished || !guest || loading) return
+    const answeredNow = questions.filter(({ id }) => attempt.answers[id]).length
+    if (answeredNow > 0 && countGuestAttempt(paper, attempt.id, answeredNow) >= GUEST_TEST_LIMIT) setLimitPopup(true)
+  }, [finished, guest, loading, attempt.id]) // eslint-disable-line react-hooks/exhaustive-deps
   // wrong answers go to the mistakes notebook in Notes (once per attempt, even if this page is reopened)
   useEffect(() => { if (finished) onMistakes?.(attempt.answers, attempt.id) }, [finished, attempt.id]) // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => {
@@ -129,10 +142,18 @@ export default function PyqTest({ paper, questions, selectionKey, browseUrl, ren
     <LeaveTestDialog onStay={blocker.reset} onLeave={leaveTest} finished={finished} />
   )
 
+  if (gated) {
+    if (loading) return <p className="empty">Loading…</p>
+    return <TestSignInGate paper={paper} browseUrl={browseUrl} />
+  }
+
+  const popup = limitPopup && !user && <LimitPopup paper={paper} onClose={() => setLimitPopup(false)} />
+
   if (finished && !review) {
     return (
       <>
         {leaveDialog}
+        {popup}
         {saveError && <p role="alert">Test history could not be saved. {saveError}{' '}
           <button className="link" onClick={() => setSaveRetry((value) => value + 1)}>Retry save</button>
         </p>}
@@ -253,5 +274,61 @@ function LeaveTestDialog({ onStay, onLeave, finished }) {
         <button className="btn" onClick={onLeave}>Leave test</button>
       </div>
     </dialog>
+  )
+}
+
+const signInPerks = (
+  <ul className="nudge__perks">
+    <li>Unlimited timed tests in GS Paper I and CSAT</li>
+    <li>Test history, accuracy and weak sub-topics on every device</li>
+    <li>Your notes, planner and mistakes notebook synced</li>
+  </ul>
+)
+
+// Shown over the results of the test that used up a guest's free questions for this paper.
+function LimitPopup({ paper, onClose }) {
+  useEffect(() => {
+    const onKey = (e) => { if (e.key === 'Escape') onClose() }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [onClose])
+  return (
+    <div className="nudge" role="presentation" onClick={(e) => { if (e.target === e.currentTarget) onClose() }}>
+      <section className="nudge__card" role="dialog" aria-modal="true" aria-labelledby="limit-title">
+        <button type="button" className="nudge__x" aria-label="Close" onClick={onClose}>×</button>
+        <p className="nudge__eyebrow">Test complete</p>
+        <h2 id="limit-title" className="nudge__title">You’ve used your {GUEST_TEST_LIMIT} free {PAPER_NAMES[paper]} test questions</h2>
+        <p className="nudge__text">
+          Your results are below. To take more timed {PAPER_NAMES[paper]} tests, sign in with a free account.
+          Browsing and practising questions stay open to everyone.
+        </p>
+        {signInPerks}
+        <div className="nudge__actions">
+          <Link className="btn btn--primary" to="/account?signup=1">Create a free account</Link>
+          <button type="button" className="btn" onClick={onClose}>See my results</button>
+        </div>
+        <p className="nudge__small">Already have one? <Link to="/account">Sign in</Link></p>
+      </section>
+    </div>
+  )
+}
+
+// In place of a new test, once a guest has used up the free questions for this paper.
+function TestSignInGate({ paper, browseUrl }) {
+  return (
+    <section className="test-gate" aria-labelledby="gate-title">
+      <p className="nudge__eyebrow">Free limit reached</p>
+      <h2 id="gate-title" className="nudge__title">Sign in to take more {PAPER_NAMES[paper]} tests</h2>
+      <p className="nudge__text">
+        You’ve answered {GUEST_TEST_LIMIT}+ {PAPER_NAMES[paper]} questions in timed tests as a guest.
+        A free account unlocks unlimited tests and keeps your results safe.
+      </p>
+      {signInPerks}
+      <div className="nudge__actions">
+        <Link className="btn btn--primary" to="/account?signup=1">Create a free account</Link>
+        <Link className="btn" to="/account">Sign in</Link>
+      </div>
+      {browseUrl && <p className="nudge__small">Or keep practising without a timer: <Link to={browseUrl}>view these questions</Link></p>}
+    </section>
   )
 }

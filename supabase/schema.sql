@@ -135,7 +135,8 @@ returns table (pyq bigint, recall bigint, rounds bigint, points bigint, correct 
 language sql stable security invoker set search_path = ''
 as $$
   select
-    (select count(*) from public.practice p where p.user_id = (select auth.uid())),
+    (select count(*) from public.practice p where p.user_id = (select auth.uid()))
+      + (select coalesce(sum(t.attempted), 0)::bigint from public.tests t where t.user_id = (select auth.uid())),
     (select count(*) from public.recall_seen r where r.user_id = (select auth.uid())),
     (select count(*) from public.practice_rounds g where g.user_id = (select auth.uid())),
     (select coalesce(sum(g.points), 0) from public.practice_rounds g where g.user_id = (select auth.uid())),
@@ -143,7 +144,7 @@ as $$
     (select coalesce(sum(g.total), 0) from public.practice_rounds g where g.user_id = (select auth.uid()));
 $$;
 
--- Leaderboards for signed-in users: 'pyq' (PYQs answered), 'recall' (Active Recall questions viewed),
+-- Leaderboards for signed-in users: 'pyq' (PYQs answered in practice plus questions attempted in timed tests), 'recall' (Active Recall questions viewed),
 -- 'practice' (Practice points). Shows the top 20 and the caller's own row, with a short name only
 -- (first name and initial). Users who choose "hide me" (user metadata leaderboard = 'hidden') are left out.
 create or replace function public.leaderboard(board text)
@@ -151,7 +152,11 @@ returns table (rank bigint, name text, value bigint, is_me boolean)
 language sql stable security definer set search_path = ''
 as $$
   with totals as (
-    select p.user_id, count(*)::bigint as value from public.practice p where board = 'pyq' group by p.user_id
+    select q.user_id, sum(q.n)::bigint as value from (
+      select p.user_id, count(*)::bigint as n from public.practice p where board = 'pyq' group by p.user_id
+      union all
+      select t.user_id, sum(t.attempted)::bigint from public.tests t where board = 'pyq' group by t.user_id
+    ) q group by q.user_id
     union all
     select r.user_id, count(*)::bigint from public.recall_seen r where board = 'recall' group by r.user_id
     union all
