@@ -230,7 +230,7 @@ export function layerIds(item) {
   if (blocks(item)) ids.push(`${item.id}-block`)
   if (isBadge(item)) ids.push(`${item.id}-bg`)
   if (item.line && item.noLineLabel) ids.push(`${item.id}-axis`)
-  if (item.poly) ids.push(`${item.id}-fill`, `${item.id}-line`, `${item.id}-hl`)
+  if (item.poly) ids.push(`${item.id}-fill`, `${item.id}-case`, `${item.id}-line`, `${item.id}-hl`)
   if (item.line && !item.noLineLabel) ids.push(`${item.id}-line`, `${item.id}-line-hit`, `${item.id}-hl`, `${item.id}-label`, `${item.id}-label2`)
   if (item.line && item.flow) ids.push(`${item.id}-arrow`)
   if (item.ends) ids.push(`${item.id}-end`, `${item.id}-endlbl`)
@@ -265,11 +265,20 @@ export function addThematic(map, item, data, beforeId) {
 
   if (item.poly) {
     map.addSource(`${item.id}-poly`, { type: 'geojson', data: data.poly })
+    // small areas (parks, reserves, wetlands, lakes): a dark casing and a thick outline, so the real shape of a
+    // park a few km across shows at the national view instead of a speck
+    const small = !item.waterPoly && !item.regionPoly && !item.rangePoly
     add({ id: `${item.id}-fill`, type: 'fill', source: `${item.id}-poly`,
-      paint: { 'fill-color': cc, 'fill-opacity': item.fillOpacity ?? (item.rangePoly ? (item.id === 'hills' ? 0.16 : 0.12) : item.waterPoly ? 0 : item.regionPoly ? 0.11 : item.waterFill ? 0.6 : 0.3) } })
+      paint: { 'fill-color': cc, 'fill-opacity': item.fillOpacity ?? (item.rangePoly ? (item.id === 'hills' ? 0.16 : 0.12) : item.waterPoly ? 0 : item.regionPoly ? 0.11
+        : item.waterFill ? 0.6 : 0.3) } })
+    if (small) add({ id: `${item.id}-case`, type: 'line', source: `${item.id}-poly`,
+      layout: { 'line-join': 'round' },
+      paint: { 'line-color': P.halo, 'line-opacity': 0.7, 'line-width': ['interpolate', ['linear'], ['zoom'], 3, 3.6, 6, 3.4, 9, 3.6] } })
     add({ id: `${item.id}-line`, type: 'line', source: `${item.id}-poly`,
-      paint: { 'line-color': cc, 'line-opacity': item.regionPoly ? 0.4 : item.waterPoly ? 0.45 : 0.85,
-        'line-width': ['interpolate', ['linear'], ['zoom'], 1, item.waterPoly ? 0.6 : 0.9, 4, item.waterPoly ? 0.9 : 1.3, 9, 2],
+      ...(small ? { layout: { 'line-join': 'round' } } : {}),
+      paint: { 'line-color': cc, 'line-opacity': item.regionPoly ? 0.4 : item.waterPoly ? 0.45 : 0.95,
+        'line-width': small ? ['interpolate', ['linear'], ['zoom'], 3, 1.8, 6, 1.6, 9, 2]
+          : ['interpolate', ['linear'], ['zoom'], 1, item.waterPoly ? 0.6 : 0.9, 4, item.waterPoly ? 0.9 : 1.3, 9, 2],
         ...(item.dashed || item.waterPoly ? { 'line-dasharray': [2, 1.5] } : {}) } })
     add({ id: `${item.id}-hl`, type: 'line', source: `${item.id}-poly`, filter: noMatch,
       paint: { 'line-color': P.hl, 'line-width': 2.5 } })
@@ -382,9 +391,10 @@ export function addThematic(map, item, data, beforeId) {
       add({ id: `${item.id}-pt`, type: 'circle', source: `${item.id}-pts`,
         paint: {
           'circle-radius': ['interpolate', ['linear'], ['zoom'], 1, always ? 3.5 : 3, 8, always ? 6.5 : 5.5],
-          'circle-color': hasPoly ? ['case', POINT_ONLY, P.badge, c] : c,
+          // a place that has a shape is shown by its outline alone; only places with no shape keep a marker
+          'circle-color': hasPoly ? ['case', POINT_ONLY, P.badge, 'rgba(0,0,0,0)'] : c,
           'circle-stroke-color': c,
-          'circle-stroke-width': hasPoly ? ['case', POINT_ONLY, 1.8, 0.8] : 0.8,
+          'circle-stroke-width': hasPoly ? ['case', POINT_ONLY, 1.8, 0] : 0.8,
           'circle-opacity': hasPoly ? fadeOut : 1,
           'circle-stroke-opacity': hasPoly ? fadeOut : 1,
         } })
