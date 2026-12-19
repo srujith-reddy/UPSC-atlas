@@ -34,6 +34,14 @@ const POINT_ONLY = ['in', ['get', 'src'], ['literal', ['approx', 'official-point
 const EARLY = 1.2
 const labelZoom = (z) => Math.max(0, z - EARLY)
 
+// Zoomed out, long official suffixes are shortened ("Mudumalai National Park" -> "Mudumalai NP"): a one-line name
+// takes a third of the space, so neighbouring parks (Bandipur / Mudumalai) both get named. Full names from zoom 10
+const SHORT = [[' National Park', ' NP'], [' Tiger Reserve', ' TR'], [' Wildlife Sanctuary', ' WLS'],
+  [' Biosphere Reserve', ' BR'], [' Elephant Reserve', ' ER'], [' Bird Sanctuary', ' BS']]
+const shortName = SHORT.reduceRight((rest, [suf, ab]) => ['let', 'i', ['index-of', suf, ['get', 'name']],
+  ['case', ['>=', ['var', 'i'], 0], ['concat', ['slice', ['get', 'name'], 0, ['var', 'i']], ab], rest]], ['get', 'name'])
+const SHORT_NAME_FIELD = ['step', ['zoom'], shortName, 10, ['get', 'name']]
+
 export function baseStyle(region) {
   usePalette()
   const sources = {
@@ -424,7 +432,7 @@ export function addThematic(map, item, data, beforeId) {
         ...(isRegion ? { 'symbol-sort-key': ['coalesce', ['get', 'rank'], 5] } : {}),
         ...(item.sign && isRegion ? { 'icon-image': item.sign, 'icon-size': ['interpolate', ['linear'], ['zoom'], 2, 0.45, 7, 0.7],
           'icon-anchor': 'bottom', 'icon-offset': [0, -2], 'text-anchor': 'top', 'icon-allow-overlap': true } : {}),
-        'text-field': ['get', 'name'],
+        'text-field': isRegion ? ['get', 'name'] : SHORT_NAME_FIELD,
         'text-font': isRegion ? FONT.mediumItalic : FONT.medium,
         'text-size': isRegion ? ['interpolate', ['linear'], ['zoom'], 3, 11, 7, 14.5] : ['interpolate', ['linear'], ['zoom'], 3, 11.5, 7, 13],
         'text-max-width': isRegion ? 9 : 10,
@@ -444,8 +452,9 @@ export function addThematic(map, item, data, beforeId) {
           'symbol-sort-key': ['-', 0, ['coalesce', ['get', 'n'], 1]] }
         : isBadge(item) ? { 'text-anchor': 'top', 'text-offset': ['interpolate', ['linear'], ['zoom'], 3, ['literal', [0, 0.85]], 5, ['literal', [0, 1.0]],
           8, ['literal', [0, 1.3]], 12, ['literal', [0, 1.5]]] }
-          : item.pts && !isRegion ? { 'text-variable-anchor': ['top', 'bottom', 'left', 'right'], 'text-radial-offset': 0.8,
-            'text-optional': true } : {}),
+          // a name always sits in the same place under its place (no hopping to another side as you zoom);
+          // when it has no room it waits for the next zoom step instead of moving
+          : item.pts && !isRegion ? { 'text-anchor': 'top', 'text-offset': [0, 0.7], 'text-optional': true } : {}),
         'text-padding': 2,
         ...(!isRegion && item.poly ? { 'symbol-sort-key': ['-', 0, ['coalesce', ['get', 'area_km2'], 0]] } : {}),
       },
