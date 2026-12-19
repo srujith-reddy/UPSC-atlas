@@ -363,6 +363,13 @@ function RecallPractice({ storageKey, cards, next, prev, where }) {
   })
   const [finished, setFinished] = useState(false)
   const scoreId = useId()
+  const footerRef = useRef(null)
+
+  useEffect(() => {
+    if (!finished) return
+    const smooth = !window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    footerRef.current?.scrollIntoView({ block: 'center', behavior: smooth ? 'smooth' : 'auto' })
+  }, [finished])
 
   useEffect(() => {
     if (!finished || !nextUrl) return
@@ -460,18 +467,21 @@ function RecallPractice({ storageKey, cards, next, prev, where }) {
           </li>
         ))}
       </ol>
-      <div className="recall__footer">
-        <div className="recall__footer-row">
-          {prev ? (
-            <Link className="recall__pager recall__pager--prev" to={prev.url}>
-              <small>← Previous topic</small><span>{prev.title}</span>
-            </Link>
-          ) : <span />}
-          <button type="button" className="btn btn--primary recall__finish" onClick={() => setFinished(true)}
-            aria-expanded={finished} aria-controls={scoreId} disabled={finished}>
-            {next ? <>Done, next topic <span className="recall__finish-next">· {next.title}</span> →</> : 'Done with this subject'}
-          </button>
-        </div>
+      <div className="recall__footer" ref={footerRef}>
+        {!finished && (
+          <div className="recall__footer-row">
+            {prev ? (
+              <Link className="recall__pager recall__pager--prev" to={prev.url}>
+                <small>← Previous topic</small><span>{prev.title}</span>
+              </Link>
+            ) : <span />}
+            <button type="button" className="btn btn--primary recall__finish" onClick={() => setFinished(true)}
+              aria-expanded={finished} aria-controls={scoreId}>
+              {next ? <>Done, next topic <span className="recall__finish-next">· {next.title}</span> →</> : 'Done with this subject'}
+            </button>
+          </div>
+        )}
+        {/* the report takes the button's place, so it shows where the reader already is */}
         <div id={scoreId} role="status">
           {finished && (
             <div className="recall__score">

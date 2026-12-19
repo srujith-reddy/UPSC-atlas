@@ -11,6 +11,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 TAXONOMY = ROOT / "data/pyq/tag-taxonomy.json"
 STRUCTURE = ROOT / "data/pyq/topic-structure.json"
+# Hand-reviewed sub-topics for the 1991-2010 archive questions: {question id: structured micro-topic id}
+ARCHIVE_REVIEW = ROOT / "data/pyq/archive-review.json"
 PUBLIC = ROOT / "public/data/pyq"
 
 
@@ -67,6 +69,20 @@ def apply_structure(subjects, assignments, texts):
                  "microTopics": [{"id": m["id"], "label": m["label"]} for m in t["microTopics"]]}
                 for t in structure[subject["id"]]
             ]
+
+
+def apply_archive_review(subjects, assignments, counts):
+    """Overwrite archive questions' sub-topics with the hand-reviewed ones."""
+    if not ARCHIVE_REVIEW.exists():
+        return
+    owner = {m["id"]: (s["id"], t["id"]) for s in subjects for t in s["topics"] for m in t["microTopics"]}
+    for qid, micro in read_json(ARCHIVE_REVIEW).items():
+        if qid not in assignments or micro not in owner:
+            raise ValueError(f"Archive review refers to a missing question or sub-topic: {qid} ({micro})")
+        counts[assignments[qid]["method"]] -= 1
+        counts["reviewed"] += 1
+        subject_id, topic_id = owner[micro]
+        assignments[qid].update(subjectId=subject_id, topicId=topic_id, microTopicId=micro, method="reviewed")
 
 
 def build_tags():
@@ -185,6 +201,7 @@ def build_tags():
 
         if paper == "gs":
             apply_structure(catalog[paper], assignments[paper], texts)
+            apply_archive_review(catalog[paper], assignments[paper], counts)
         print(f"{paper}: {len(assignments[paper])} questions, {len(parent_ids)} topics, {len(tags)} micro-topics, {dict(counts)}")
 
     if unused := set(overrides) - used_overrides:

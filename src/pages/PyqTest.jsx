@@ -188,7 +188,7 @@ function QuestionPalette({ questions, answers, current, finished, onGo }) {
   const filters = [
     ['all', 'All', items.length],
     ['done', 'Answered', doneCount],
-    ['open', finished ? 'Skipped' : 'Unanswered', items.length - doneCount],
+    ['open', finished ? 'Skipped' : 'Pending', items.length - doneCount],
   ]
   const shown = items.filter((item) => filter === 'all' || (filter === 'done') === item.done)
   const label = { answered: 'answered', open: finished ? 'skipped' : 'not answered', right: 'correct', wrong: 'wrong' }
@@ -199,8 +199,8 @@ function QuestionPalette({ questions, answers, current, finished, onGo }) {
       <div className="qpal__filters" role="group" aria-label="Show questions">
         {filters.map(([key, text, count]) => (
           <button key={key} type="button" className={`qpal__filter${filter === key ? ' is-on' : ''}`}
-            aria-pressed={filter === key} onClick={() => setFilter(key)}>
-            <b>{count}</b>{text}
+            aria-pressed={filter === key} title={key === 'open' && !finished ? 'Questions not answered yet' : undefined} onClick={() => setFilter(key)}>
+            <b>{count}</b><span>{text}</span>
           </button>
         ))}
       </div>

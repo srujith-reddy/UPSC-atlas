@@ -164,6 +164,12 @@ function saveProgress(p) {
   try { localStorage.setItem(STORE, JSON.stringify(p)) } catch { /* private mode: progress not kept */ }
 }
 
+function yearTitle(scored, total) {
+  return total > scored
+    ? `${scored} questions with an answer key, in tests (${total - scored} more without an official answer, in View questions)`
+    : `${scored} questions`
+}
+
 export default function Pyq({ showQuestions = false, takeTest = false }) {
   const [params, setParams] = useSearchParams()
   const { pathname, search, state } = useLocation()
@@ -285,15 +291,18 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
       }
     })
   }, [paper, questions, tags, supplemental, source])
-  const { yearCounts, yearLabels } = useMemo(() => {
+  const { yearCounts, yearTotals, yearLabels } = useMemo(() => {
+    // the chip shows the questions a test on that year will have: those with an answer key
     const yearCounts = new Map()
+    const yearTotals = new Map()
     const yearLabels = new Map()
-    for (const { year, yearLabel = String(year) } of all) {
-      yearCounts.set(year, (yearCounts.get(year) ?? 0) + 1)
+    for (const { year, yearLabel = String(year), unscored } of all) {
+      yearTotals.set(year, (yearTotals.get(year) ?? 0) + 1)
+      yearCounts.set(year, (yearCounts.get(year) ?? 0) + (unscored ? 0 : 1))
       const previousLabel = yearLabels.get(year)
       yearLabels.set(year, !previousLabel || previousLabel === yearLabel ? yearLabel : String(year))
     }
-    return { yearCounts, yearLabels }
+    return { yearCounts, yearTotals, yearLabels }
   }, [all])
   const allYears = useMemo(() => [...yearCounts.keys()].sort((a, b) => b - a), [yearCounts])
   const allSubjects = useMemo(() => {
@@ -389,6 +398,7 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
   const setCount = setId ? setsData?.papers[paper]?.[setId]?.sets.length ?? 0 : 0
   const startRandom = () => navigate(`${testUrl}&random=${RANDOM_SIZE}&seed=${Math.random().toString(36).slice(2, 8)}`, { state: fromFilters })
   const questionCount = filteredQuestions.length
+  const noKeyCount = filteredQuestions.reduce((n, q) => n + (q.unscored ? 1 : 0), 0)
   const showBrowse = !showQuestions && !takeTest
   const toggle = (values, value) => values.includes(value) ? values.filter((item) => item !== value) : [...values, value]
 
@@ -522,7 +532,7 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
                         {list.map((year) => (
                           <button key={year} type="button" className="ychip" aria-pressed={years.includes(year)}
                             aria-label={countReady ? `${yearLabels.get(year)} (${yearCounts.get(year) ?? 0} questions)` : yearLabels.get(year)}
-                            title={countReady ? `${yearCounts.get(year) ?? 0} questions` : undefined}
+                            title={countReady ? yearTitle(yearCounts.get(year) ?? 0, yearTotals.get(year) ?? 0) : undefined}
                             onClick={() => updateFilters({ years: toggle(years, year) })}>
                             <span className="ychip__y">{yearLabels.get(year)}</span>
                             {countReady && <span className="ychip__n">{yearCounts.get(year) ?? 0}</span>}
@@ -598,12 +608,15 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
                   <><span className="pyqx__count-k">Counting…</span></>
                 ) : (
                   <><strong className="pyqx__count-n">{questionCount.toLocaleString('en-IN')}</strong>
-                    <span className="pyqx__count-t">{!hasFilters ? 'questions in total' : questionCount === 1 ? 'question matches' : 'questions match'}</span></>
+                    <span className="pyqx__count-t">{!hasFilters ? 'questions in total' : questionCount === 1 ? 'question matches' : 'questions match'}</span>
+                    {noKeyCount > 0 && (
+                      <span className="pyqx__count-note">{(questionCount - noKeyCount).toLocaleString('en-IN')} have an answer key and go into the test. The other {noKeyCount.toLocaleString('en-IN')} (no official answer) are only in View questions.</span>
+                    )}</>
                 )}
               </div>
               <div className="pyqx__actions">
                 {hasSelection && testReady && testQuestions.length > 0 ? (
-                  <Link className="btn btn--primary" to={testUrl} state={fromFilters}>Take test</Link>
+                  <Link className="btn btn--primary" to={testUrl} state={fromFilters}>Take test{noKeyCount > 0 && !setId && !randomSeed ? ` (${testQuestions.length})` : ''}</Link>
                 ) : <button className="btn btn--primary" disabled>Take test</button>}
                 <button type="button" className="btn pyqx__random" disabled={!(hasSelection && testReady && testQuestions.length > 0)}
                   onClick={startRandom} title={`A timed test of ${RANDOM_SIZE} questions picked at random from the questions that match`}>
