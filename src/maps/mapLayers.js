@@ -40,7 +40,7 @@ const SHORT = [[' National Park', ' NP'], [' Tiger Reserve', ' TR'], [' Wildlife
   [' Biosphere Reserve', ' BR'], [' Elephant Reserve', ' ER'], [' Bird Sanctuary', ' BS']]
 const shortName = SHORT.reduceRight((rest, [suf, ab]) => ['let', 'i', ['index-of', suf, ['get', 'name']],
   ['case', ['>=', ['var', 'i'], 0], ['concat', ['slice', ['get', 'name'], 0, ['var', 'i']], ab], rest]], ['get', 'name'])
-const SHORT_NAME_FIELD = ['step', ['zoom'], shortName, 10, ['get', 'name']]
+const SHORT_NAME_FIELD = ['step', ['zoom'], ['coalesce', ['get', 'short'], shortName], 10, ['get', 'name']]
 
 export function baseStyle(region) {
   usePalette()

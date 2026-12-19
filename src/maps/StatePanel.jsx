@@ -73,7 +73,7 @@ const cover = (km2, pct) => (km2 ? `${fmt(km2)} km²${pct !== undefined && pct !
 
 // Curated layers listed per state (features tagged with the state in `st`, scripts/tag_states.py)
 const EXTRA = ['species', 'dance_classical', 'dance_folk', 'paintings', 'martial_arts', 'theatre',
-  'nuclear', 'thermal', 'solar', 'wind', 'ports_major', 'ports_minor', 'waterways', 'volcanoes',
+  'nuclear', 'hydro', 'thermal', 'solar', 'wind', 'ports_major', 'ports_minor', 'waterways', 'volcanoes',
   'coalfields', 'ores', 'minerals_other', 'oil_gas', 'crops_food', 'crops_cash', 'crops_plantation']
 
 function useExtra(name) {
@@ -211,8 +211,8 @@ export default function StatePanel({ name, onBack, onPick, onOpenState, backLabe
             <div key={t} className="sp-sub-sec"><h4>{t}</h4><List items={l} onPick={onPick} detail={(it) => it.season} /></div>
           ))}
         </Section>
-        <Section title="Power plants" count={n(ex.nuclear) + n(ex.thermal) + n(ex.solar) + n(ex.wind)}>
-          {[['Nuclear', ex.nuclear], ['Thermal (coal)', ex.thermal], ['Solar', ex.solar], ['Wind', ex.wind]].filter(([, l]) => l?.length).map(([t, l]) => (
+        <Section title="Power plants" count={n(ex.nuclear) + n(ex.hydro) + n(ex.thermal) + n(ex.solar) + n(ex.wind)}>
+          {[['Nuclear', ex.nuclear], ['Hydroelectric', ex.hydro], ['Thermal (coal)', ex.thermal], ['Solar', ex.solar], ['Wind', ex.wind]].filter(([, l]) => l?.length).map(([t, l]) => (
             <div key={t} className="sp-sub-sec"><h4>{t}</h4>
               <List items={l} onPick={onPick} detail={(it) => [it.capacity_mw ? `${fmt(it.capacity_mw)} MW` : '', it.status && it.status !== 'Operating' ? it.status : ''].filter(Boolean).join(' · ')} />
             </div>

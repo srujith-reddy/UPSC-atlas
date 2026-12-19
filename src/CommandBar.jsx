@@ -72,7 +72,7 @@ function buildNames() {
   S('coalfield', ['coalfields'], 'Coalfields & lignite'); S('oil', ['oil-gas'], 'Oil & gas fields'); S('gas', ['oil-gas'], 'Oil & gas fields')
   S('crop', ['crops-food', 'crops-cash', 'crops-plantation'], 'Crops (all)'); S('agri', ['crops-food', 'crops-cash', 'crops-plantation'], 'Crops (all)')
   S('plantation', ['crops-plantation'], 'Plantation & horticulture')
-  S('power', ['nuclear', 'thermal', 'solar', 'wind'], 'Power plants (all)'); S('culture', ['whs', 'dance-classical', 'dance-folk', 'paintings', 'martial', 'theatre'], 'Art & culture (all)')
+  S('power', ['nuclear', 'hydro', 'thermal', 'solar', 'wind'], 'Power plants (all)'); S('hydel', ['hydro'], 'Hydroelectric power plants'); S('flyway', ['w-flyways'], 'Migratory bird flyways'); S('current', ['w-currents'], 'Ocean currents (warm & cold)'); S('culture', ['whs', 'dance-classical', 'dance-folk', 'paintings', 'martial', 'theatre'], 'Art & culture (all)')
   S('hillshade', ['__hillshade'], 'Relief shading'); S('shading', ['__hillshade'], 'Relief shading'); S('terrain', ['__hillshade'], 'Relief shading')
   // every layer: its id ("w-straits" -> straits) and its full label ("Tiger Reserves", "Dams & barrages")
   for (const it of ITEMS) {

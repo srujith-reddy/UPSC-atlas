@@ -11,6 +11,8 @@ export const SIGN_PATHS = {
   'sign-fight': { mode: 'stroke', w: 2.6, d: 'M5 6 a3 3 0 1 0 6 0 a3 3 0 1 0 -6 0 M9 10 L13 19 M13 19 L29 12 M13 19 L10 30 M10 13 L3 17 M11 14 L19 10' },
   // energy
   'sign-dome': { mode: 'fill', d: 'M5 26 V17 A11 11 0 0 1 27 17 V26 Z M2 27 H30 V30 H2 Z' },
+  'sign-hydro': { mode: 'fill', d: 'M3 4 H10 L14 28 H3 Z M17 9 Q20 11 23 9 Q26 7 29 9 V12 Q26 10 23 12 Q20 14 17 12 Z M17 17 Q20 19 23 17 Q26 15 29 17 V20 Q26 18 23 20 Q20 22 17 20 Z M2 28 H30 V30 H2 Z' },
+  'sign-wave': { mode: 'fill', d: 'M2 10 Q6 6 10 10 Q14 14 18 10 Q22 6 26 10 L30 10 V14 Q26 10 22 14 Q18 18 14 14 Q10 10 6 14 Q4 16 2 14 Z M2 19 Q6 15 10 19 Q14 23 18 19 Q22 15 26 19 L30 19 V23 Q26 19 22 23 Q18 27 14 23 Q10 19 6 23 Q4 25 2 23 Z' },
   'sign-solar-panel': { mode: 'stroke', w: 2.2, d: 'M4 18 L10 6 H28 L22 18 Z M7 12 H25 M16 6 L10 18 M22 6 L16 18 M13 18 V27 M8 28 H18' },
   'sign-coal': { mode: 'fill', d: 'M2 28 L5 19 L11 17 L14 22 L12 28 Z M14 28 L16 21 L22 16 L28 19 L30 28 Z M8 15 L12 9 L18 8 L21 13 L15 17 Z' },
   // minerals

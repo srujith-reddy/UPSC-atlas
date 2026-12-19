@@ -83,6 +83,7 @@ export const INDIA_LAYERS = [
     items: [
       { id: 'spr', label: 'Strategic Petroleum Reserves', color: '#f59e0b', icon: 'sign-storage', pts: 'india/spr.geojson', on: false, minzoom: 4 },
       { id: 'nuclear', label: 'Nuclear power plants', color: '#e879f9', icon: 'sign-dome', pts: 'india/nuclear.geojson', on: false, minzoom: 4 },
+      { id: 'hydro', label: 'Hydroelectric power plants', color: '#38bdf8', icon: 'sign-hydro', pts: 'india/hydro.geojson', on: false, minzoom: 4 },
       { id: 'thermal', label: 'Thermal (coal) power plants', color: '#a8a29e', icon: 'sign-coal', pts: 'india/thermal.geojson', on: false, minzoom: 4.5 },
       { id: 'solar', label: 'Solar parks', color: '#fde047', icon: 'sign-solar-panel', pts: 'india/solar.geojson', on: false, minzoom: 4.5 },
       { id: 'wind', label: 'Wind farms', color: '#5eead4', icon: 'sign-wind', pts: 'india/wind.geojson', on: false, minzoom: 4.5 },
@@ -187,6 +188,7 @@ export const WORLD_LAYERS = [
       marine('w-straits', 'Straits', ['strait'], '#f472b6', false, 1.2),
       marine('w-channels', 'Channels & sounds', ['channel', 'sound'], '#c084fc', false, 1.2),
       marine('w-other-water', 'Fjords, lagoons & reefs', ['fjord', 'lagoon', 'reef', 'river'], '#7dd3fc', false),
+      { id: 'w-currents', label: 'Ocean currents (warm & cold)', color: '#f87171', colorBy: 'col', sign: 'sign-wave', line: 'world/currents.geojson', labels: 'world/currents_labels.geojson', flow: true, on: false, minzoom: 1 },
     ],
   },
   {
@@ -225,6 +227,12 @@ export const WORLD_LAYERS = [
       { id: 'w-winds', label: 'Planetary winds (trades, westerlies, easterlies)', color: '#fbbf24', colorBy: 'col', sign: 'sign-arrow', line: 'world/winds.geojson', labels: 'world/winds_labels.geojson', flow: 'wide', on: false, minzoom: 1 },
       { id: 'w-monsoon', label: 'Monsoon winds (south-west & north-east)', color: '#fb923c', colorBy: 'col', sign: 'sign-rain', line: 'world/monsoon.geojson', labels: 'world/monsoon_labels.geojson', flow: 'wide', on: false, minzoom: 1 },
       { id: 'w-localwinds', label: 'Local winds (Loo, Chinook, Mistral…)', color: '#f97316', colorBy: 'col', icon: 'sign-gust', pts: 'world/local_winds.geojson', line: 'world/local_winds_lines.geojson', flow: true, noLineText: true, on: false, minzoom: 1.5 },
+    ],
+  },
+  {
+    group: 'Wildlife',
+    items: [
+      { id: 'w-flyways', label: 'Migratory bird flyways', color: '#22c55e', colorBy: 'col', sign: 'sign-bird', line: 'world/flyways.geojson', labels: 'world/flyways_labels.geojson', flow: true, on: false, minzoom: 1 },
     ],
   },
   {
