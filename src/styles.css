@@ -333,7 +333,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 }
 /* invisible bridge so the pointer can travel from the link to the list */
 .topnav__drop::before { content: ''; position: absolute; left: 0; right: 0; top: -8px; height: 8px; }
-.topnav__item:hover .topnav__drop, .topnav__item:focus-within .topnav__drop {
+/* hover for the mouse; keyboard focus only (focus-visible), so a clicked link does not keep its menu open */
+.topnav__item:hover .topnav__drop, .topnav__item:has(:focus-visible) .topnav__drop {
   opacity: 1; visibility: visible; transform: translate(-50%, 0); transition: opacity .14s, transform .14s, visibility 0s;
 }
 .topnav__item.is-shut .topnav__drop { opacity: 0; visibility: hidden; }
