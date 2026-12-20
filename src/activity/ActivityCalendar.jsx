@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
+import { createPortal } from 'react-dom'
 import { localDay } from '../studyTime.js'
 import './activity.css'
 
@@ -52,6 +53,15 @@ export function Heatmap({ days, weeks = 53, cell = 11, gap = 3, labels = true })
   const box = useRef(null)
   // on narrow screens the newest weeks (right end) show first
   useEffect(() => { if (box.current) box.current.scrollLeft = box.current.scrollWidth }, [weeks])
+  // the tip is drawn on the page body (the grid scrolls sideways and would clip it), so close it when anything scrolls
+  useEffect(() => {
+    if (!tip) return
+    const close = () => setTip(null)
+    window.addEventListener('scroll', close, true)
+    window.addEventListener('resize', close)
+    return () => { window.removeEventListener('scroll', close, true); window.removeEventListener('resize', close) }
+  }, [tip])
+  const show = (c) => (e) => setTip({ c, at: e.currentTarget.getBoundingClientRect() })
   const grid = useMemo(() => {
     const end = new Date()
     const start = new Date(end); start.setDate(end.getDate() - end.getDay() - (weeks - 1) * 7)
@@ -83,22 +93,25 @@ export function Heatmap({ days, weeks = 53, cell = 11, gap = 3, labels = true })
         {grid.map((col, w) => col.map((c, r) => c && (
           <rect key={c.key} x={left + w * step} y={top + r * step} width={cell} height={cell} rx={2.5}
             className={`hm__c hm__c--${level(score(days[c.key]))}${c.key === localDay() ? ' is-today' : ''}`}
-            onMouseEnter={() => setTip({ c, r, x: left + w * step, y: top + r * step })}
-            onClick={() => setTip({ c, r, x: left + w * step, y: top + r * step })} />
+            onMouseEnter={show(c)} onClick={show(c)} />
         )))}
       </svg>
-      {tip && <Tip tip={tip} day={days[tip.c.key]} width={width} cell={cell} />}
+      {tip && createPortal(<Tip tip={tip} day={days[tip.c.key]} />, document.body)}
     </div>
   )
 }
 
-function Tip({ tip, day, width, cell }) {
+const TIP_W = 170
+function Tip({ tip, day }) {
   const date = tip.c.dt.toLocaleDateString('en-IN', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' })
   const what = !day ? 'No activity' : [day.actions ? `${day.actions} ${day.actions === 1 ? 'activity' : 'activities'}` : '', day.seconds >= 60 ? `${fmtTime(day.seconds)} studied` : ''].filter(Boolean).join(' · ') || 'No activity'
-  return <div className="hm__tip" style={tip.r >= 3
-    // lower rows open above the cell, upper rows below it, so the box never clips the tip
-    ? { left: Math.min(Math.max(tip.x - 70, 0), width - 170), top: tip.y - 5, transform: 'translateY(-100%)' }
-    : { left: Math.min(Math.max(tip.x - 70, 0), width - 170), top: tip.y + cell + 5 }}><strong>{what}</strong><span>{date}</span></div>
+  const { left, top, bottom, width } = tip.at
+  const x = Math.min(Math.max(left + width / 2 - TIP_W / 2, 6), window.innerWidth - TIP_W - 6)
+  // opens above the cell when there is room under the top bar, otherwise below it
+  const above = top > 120
+  return <div className="hm__tip" style={above
+    ? { left: x, top: top - 6, transform: 'translateY(-100%)' }
+    : { left: x, top: bottom + 6 }}><strong>{what}</strong><span>{date}</span></div>
 }
 
 export function Legend() {

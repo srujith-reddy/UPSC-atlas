@@ -296,15 +296,15 @@ function LimitPopup({ paper, onClose }) {
     <div className="nudge" role="presentation" onClick={(e) => { if (e.target === e.currentTarget) onClose() }}>
       <section className="nudge__card" role="dialog" aria-modal="true" aria-labelledby="limit-title">
         <button type="button" className="nudge__x" aria-label="Close" onClick={onClose}>×</button>
-        <p className="nudge__eyebrow">Test complete</p>
-        <h2 id="limit-title" className="nudge__title">You’ve used your {GUEST_TEST_LIMIT} free {PAPER_NAMES[paper]} test questions</h2>
+        <p className="nudge__eyebrow">Nice work 🎉</p>
+        <h2 id="limit-title" className="nudge__title">You’re doing well! Want to keep practising?</h2>
         <p className="nudge__text">
-          Your results are below. To take more timed {PAPER_NAMES[paper]} tests, sign in with a free account.
-          Browsing and practising questions stay open to everyone.
+          You’ve finished {GUEST_TEST_LIMIT}+ {PAPER_NAMES[paper]} questions already. Sign up and take as many timed tests as you like,
+          completely <strong>FREE</strong>. It takes a few seconds.
         </p>
         {signInPerks}
         <div className="nudge__actions">
-          <Link className="btn btn--primary" to="/account?signup=1">Create a free account</Link>
+          <Link className="btn btn--primary" to="/account?signup=1">Sign up free</Link>
           <button type="button" className="btn" onClick={onClose}>See my results</button>
         </div>
         <p className="nudge__small">Already have one? <Link to="/account">Sign in</Link></p>
@@ -317,15 +317,15 @@ function LimitPopup({ paper, onClose }) {
 function TestSignInGate({ paper, browseUrl }) {
   return (
     <section className="test-gate" aria-labelledby="gate-title">
-      <p className="nudge__eyebrow">Free limit reached</p>
-      <h2 id="gate-title" className="nudge__title">Sign in to take more {PAPER_NAMES[paper]} tests</h2>
+      <p className="nudge__eyebrow">You’re on a roll 🎉</p>
+      <h2 id="gate-title" className="nudge__title">Want to practise more {PAPER_NAMES[paper]} tests for FREE?</h2>
       <p className="nudge__text">
-        You’ve answered {GUEST_TEST_LIMIT}+ {PAPER_NAMES[paper]} questions in timed tests as a guest.
-        A free account unlocks unlimited tests and keeps your results safe.
+        You’re doing well: {GUEST_TEST_LIMIT}+ questions done already! Sign up to keep going with unlimited timed tests,
+        completely free, and your scores are saved for you.
       </p>
       {signInPerks}
       <div className="nudge__actions">
-        <Link className="btn btn--primary" to="/account?signup=1">Create a free account</Link>
+        <Link className="btn btn--primary" to="/account?signup=1">Sign up free</Link>
         <Link className="btn" to="/account">Sign in</Link>
       </div>
       {browseUrl && <p className="nudge__small">Or keep practising without a timer: <Link to={browseUrl}>view these questions</Link></p>}
