@@ -161,7 +161,14 @@ export function ActivityPanel({ days, extraToday = 0, error }) {
         </dl>
       </div>
       <div className="act__map"><Heatmap days={all} /></div>
-      <p className="lb__note">A day is active when you answer a PYQ, finish a test or Practice round, view Active Recall, update a planner topic, or study here for 5 minutes. Study time counts reading only: time on a study page once you have stayed 10 seconds, not while scrolling or moving between pages, and not on the home, account or group pages; it pauses after 2 idle minutes. Consistency is the share of the last 30 days you were active.</p>
+      <details className="dash__how">
+        <summary>How is this counted?</summary>
+        <ul>
+          <li><strong>Active day:</strong> you answer a PYQ, finish a test or Practice round, view Active Recall, update a planner topic, or study for 5 minutes.</li>
+          <li><strong>Study time:</strong> reading time on study pages, after the first 10 seconds. Scrolling, moving between pages, and the home, account and group pages don’t count; it pauses after 2 idle minutes.</li>
+          <li><strong>Consistency:</strong> the share of the last 30 days you were active.</li>
+        </ul>
+      </details>
     </section>
   )
 }

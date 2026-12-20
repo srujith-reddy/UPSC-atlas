@@ -64,7 +64,7 @@ export default function About() {
         </div>
       </section>
 
-      <p className="about__sign">Made with care by Srujith Reddy, for everyone walking the long road to the Civil Services.</p>
+      <p className="about__sign">Built with love <span aria-hidden="true">❤️</span> by <strong>Srujith</strong>, for every aspirant on the long road to the Civil Services.</p>
     </div>
   )
 }

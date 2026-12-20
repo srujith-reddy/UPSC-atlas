@@ -2073,7 +2073,28 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
 .dash__out { flex: none; align-self: flex-start; }
 
 .dash__stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
-.stat { display: grid; gap: 4px; padding: 16px 18px; border: 1px solid var(--line-2); border-radius: 14px; background: var(--surface); }
+.stat { display: grid; align-content: start; gap: 4px; padding: 16px 18px; border: 1px solid var(--line-2); border-radius: 14px; background: var(--surface); }
+.stat__top { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 4px; }
+.stat__icon { flex: none; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 10px; color: var(--hue); background: color-mix(in srgb, var(--hue) 14%, transparent); }
+.stat__icon--green { --hue: #10b981; }
+.stat__icon--blue { --hue: #3b82f6; }
+.stat__icon--amber { --hue: #f59e0b; }
+.stat__icon--rose { --hue: #f43f5e; }
+.stat__icon--violet { --hue: #8b5cf6; }
+.stat__icon--teal { --hue: #14b8a6; }
+@media (max-width: 480px) {
+  .stat { padding: 13px 13px; }
+  .stat__icon { width: 26px; height: 26px; border-radius: 8px; }
+  .stat__icon svg { width: 15px; height: 15px; }
+  .stat__label { font-size: 12px; }
+  .stat__value { font-size: 24px; }
+}
+.dash__group { margin: 6px 0 -8px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-3); }
+.dash__how { margin-top: 12px; border-top: 1px solid var(--line); padding-top: 10px; font-size: 13px; color: var(--text-2); }
+.dash__how summary { cursor: pointer; width: max-content; max-width: 100%; color: var(--text-2); font-weight: 500; }
+.dash__how summary:hover { color: var(--text); }
+.dash__how ul { margin: 10px 0 0; padding-left: 18px; display: grid; gap: 6px; line-height: 1.5; }
+.dash__how li strong { color: var(--text); font-weight: 600; }
 .stat__label { color: var(--text-2); font-size: 12.5px; font-weight: 500; }
 .stat__value { font: 600 28px/1.15 var(--numerals); font-variant-numeric: lining-nums tabular-nums; letter-spacing: -0.02em; }
 .stat__note { color: var(--text-3); font-size: 12px; }
@@ -2109,10 +2130,13 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
 .trow__score em { color: var(--text-3); font-style: normal; font-weight: 400; }
 
 .dash__next { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
-.dash__card { display: grid; gap: 4px; padding: 16px 18px; border: 1px solid var(--line-2); border-radius: 14px; background: var(--surface); transition: border-color 0.15s, transform 0.15s; }
+.dash__card { display: flex; align-items: center; gap: 14px; padding: 16px 18px; border: 1px solid var(--line-2); border-radius: 14px; background: var(--surface); transition: border-color 0.15s, transform 0.15s; }
 .dash__card:hover { border-color: rgba(52, 211, 153, 0.5); transform: translateY(-2px); }
-.dash__card strong { font-size: 14.5px; }
-.dash__card span { color: var(--text-2); font-size: 13px; }
+.dash__cardtext { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.dash__cardtext strong { font-size: 14.5px; }
+.dash__cardtext span { color: var(--text-2); font-size: 13px; }
+.dash__cardgo { color: var(--text-3); font-size: 18px; transition: transform 0.15s, color 0.15s; }
+.dash__card:hover .dash__cardgo { color: var(--accent-2); transform: translateX(3px); }
 
 @media (max-width: 760px) {
   .dash__stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -2374,6 +2398,7 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
 .about__sent .btn--sm { height: 32px; padding: 0 12px; font-size: 13px; }
 @media (max-width: 520px) { .about__form-who { grid-template-columns: 1fr; } .about__mail-alt .about__mail-actions { margin-left: 0; } }
 .about__sign { margin: 28px 0 0; color: var(--text-3); font-size: 13.5px; text-align: center; }
+.about__sign strong { color: var(--text-2); font-weight: 600; }
 @media (max-width: 760px) {
   .about__grid, .about__contact { grid-template-columns: 1fr; }
 }
@@ -3229,7 +3254,7 @@ button.px-qreport__row:hover { border-color: var(--line-2); background: var(--su
   .lb__value small { display: block; line-height: 1.2; }
   .lb__name em { margin-left: 6px; }
 }
-.dash__stats--activity { margin-top: -4px; }
+.dash__stats--activity { margin-top: 0; }
 @media (max-width: 760px) { .dash__stats--activity { grid-template-columns: 1fr 1fr; } }
 
 /* ------------------------------------------------------------------ Home hero: pixel field and 3D objects */

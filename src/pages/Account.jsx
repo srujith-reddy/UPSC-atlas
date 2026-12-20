@@ -294,11 +294,12 @@ function Progress() {
       </header>
       {error && <p className="auth__msg auth__msg--error" role="alert">{error}</p>}
 
-      <section className="dash__stats" aria-label="Summary">
-        <Stat label="PYQs practised" value={answered.toLocaleString('en-IN')} note="answered in practice mode" />
-        <Stat label="Timed tests" value={tests ? done.length : '…'} note={stats.last ? `last on ${fmtDate(stats.last)}` : 'none yet'} />
-        <Stat label="Accuracy" value={stats.accuracy === null ? '–' : `${stats.accuracy}%`} note="correct of attempted, in tests" tone={stats.accuracy === null ? '' : stats.accuracy >= 60 ? 'good' : stats.accuracy >= 40 ? 'mid' : 'low'} />
-        <Stat label="Best test score" value={stats.best ? `${stats.best.pct}%` : '–'} note={stats.best ? `${stats.best.label}, UPSC marking` : 'after your first test'} />
+      <h2 className="dash__group">Prelims PYQs</h2>
+      <section className="dash__stats" aria-label="Prelims PYQs">
+        <Stat icon="list" hue="green" label="Practised" value={answered.toLocaleString('en-IN')} note="in practice mode" />
+        <Stat icon="timer" hue="blue" label="Timed tests" value={tests ? done.length : '…'} note={stats.last ? `last on ${fmtDate(stats.last)}` : 'none yet'} />
+        <Stat icon="target" hue="amber" label="Accuracy" value={stats.accuracy === null ? '–' : `${stats.accuracy}%`} note="in timed tests" tone={stats.accuracy === null ? '' : stats.accuracy >= 60 ? 'good' : stats.accuracy >= 40 ? 'mid' : 'low'} />
+        <Stat icon="trophy" hue="rose" label="Best score" value={stats.best ? `${stats.best.pct}%` : '–'} note={stats.best ? `${stats.best.label} · UPSC marking` : 'after your first test'} />
       </section>
 
       <Activity answered={answered + done.reduce((sum, t) => sum + (t.attempted || 0), 0)} />
@@ -326,13 +327,19 @@ function Progress() {
 
       <section className="dash__next" aria-label="Continue">
         <Link to="/prelims/pyq" className="dash__card">
-          <strong>Practise PYQs</strong><span>Prelims questions by year and topic, with answers saved here.</span>
+          <span className="stat__icon stat__icon--green" aria-hidden>{ICONS.list}</span>
+          <span className="dash__cardtext"><strong>Practise PYQs</strong><span>By year and topic, answers saved</span></span>
+          <span className="dash__cardgo" aria-hidden>→</span>
         </Link>
         <Link to="/prelims/pyq/test" className="dash__card">
-          <strong>Timed test</strong><span>GS or CSAT questions against the clock, scored the UPSC way.</span>
+          <span className="stat__icon stat__icon--blue" aria-hidden>{ICONS.timer}</span>
+          <span className="dash__cardtext"><strong>Take a timed test</strong><span>GS or CSAT, scored the UPSC way</span></span>
+          <span className="dash__cardgo" aria-hidden>→</span>
         </Link>
         <Link to="/groups" className="dash__card">
-          <strong>Study groups</strong><span>Private groups: see friends’ progress, share updates and resources.</span>
+          <span className="stat__icon stat__icon--violet" aria-hidden>{ICONS.people}</span>
+          <span className="dash__cardtext"><strong>Study groups</strong><span>Study alongside friends</span></span>
+          <span className="dash__cardgo" aria-hidden>→</span>
         </Link>
       </section>
     </div>
@@ -355,12 +362,15 @@ function Activity({ answered }) {
   const correct = Number(server?.answered ?? 0) >= local.answered ? Number(server?.correct ?? 0) : local.correct
   const total = Math.max(Number(server?.answered ?? 0), local.answered)
   return (
-    <section className="dash__stats dash__stats--activity" aria-label="Practice activity">
-      <Stat label="Active Recall" value={recall.toLocaleString('en-IN')} note="questions viewed" />
-      <Stat label="Practice rounds" value={rounds.toLocaleString('en-IN')} note="map games and Polity Recall" />
-      <Stat label="Practice points" value={points.toLocaleString('en-IN')} note={total ? `${Math.round((correct / total) * 100)}% correct of ${total.toLocaleString('en-IN')}` : 'play a round to start'} />
-      <Stat label="PYQs answered" value={answered.toLocaleString('en-IN')} note="practice and tests; counts towards the PYQ board" />
-    </section>
+    <>
+      <h2 className="dash__group">Practice</h2>
+      <section className="dash__stats dash__stats--activity" aria-label="Practice">
+        <Stat icon="eye" hue="violet" label="Active Recall" value={recall.toLocaleString('en-IN')} note="questions viewed" />
+        <Stat icon="map" hue="teal" label="Practice rounds" value={rounds.toLocaleString('en-IN')} note="map games · Polity Recall" />
+        <Stat icon="star" hue="amber" label="Practice points" value={points.toLocaleString('en-IN')} note={total ? `${Math.round((correct / total) * 100)}% correct` : 'play a round to start'} />
+        <Stat icon="layers" hue="green" label="PYQs answered" value={answered.toLocaleString('en-IN')} note="practice + tests" />
+      </section>
+    </>
   )
 }
 
@@ -477,12 +487,30 @@ function fmtTime(seconds) {
   return h ? `${h} h ${m} min` : `${m} min`
 }
 
-function Stat({ label, value, note, tone = '' }) {
+// small line icons for the stat cards (24×24, drawn with the text colour)
+const ICON_PATHS = {
+  list: 'M9 6h11M9 12h11M9 18h11M3.5 6l1.2 1.2L7 5M3.5 12l1.2 1.2L7 11M3.5 18l1.2 1.2L7 17',
+  timer: 'M12 21a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM12 9v4l2.5 2M9.5 2.5h5',
+  target: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM12 12h.01',
+  trophy: 'M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4zM17 5h3v1.5A3.5 3.5 0 0 1 16.6 10M7 5H4v1.5A3.5 3.5 0 0 0 7.4 10',
+  eye: 'M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12zM12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z',
+  map: 'M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14',
+  star: 'm12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3 6.4 20.2l1.1-6.2L3 9.6l6.2-.9L12 3z',
+  layers: 'm12 3 9 5-9 5-9-5 9-5zM3 13l9 5 9-5',
+  people: 'M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM2 21v-1a6 6 0 0 1 12 0v1M16 3.5a4 4 0 0 1 0 7.5M18 14.5a6 6 0 0 1 4 5.5v1',
+}
+const ICONS = Object.fromEntries(Object.entries(ICON_PATHS).map(([k, d]) => [k,
+  <svg key={k} viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d={d} /></svg>]))
+
+function Stat({ label, value, note, tone = '', icon, hue = 'green' }) {
   return (
     <div className={`stat${tone ? ` stat--${tone}` : ''}`}>
-      <span className="stat__label">{label}</span>
+      <div className="stat__top">
+        <span className="stat__label">{label}</span>
+        {icon && <span className={`stat__icon stat__icon--${hue}`} aria-hidden>{ICONS[icon]}</span>}
+      </div>
       <strong className="stat__value">{value}</strong>
-      <span className="stat__note">{note}</span>
+      {note && <span className="stat__note">{note}</span>}
     </div>
   )
 }
