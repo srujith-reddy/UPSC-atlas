@@ -223,7 +223,7 @@ tricks.append(statement_trick('extremes', 'Extreme words make a statement wrong'
     EXTREME_T, False, exclude=r'\bcontradicts statement\b|\bnot only\b|\ball over\b|\bonly after\b|\bonly when\b|\bonly if\b|\bnext only to\b|\bamong all\b|\bof all\b|\bAll India\b'))
 tricks.append(statement_trick('soft-tone', 'Soft, general wording makes a statement correct',
     'Statements with may, can, generally, usually, often, some, mostly, largely are usually correct.',
-    HEDGE, True, exclude=r'\bcan be defined\b|\bas the case may be\b|\btakes? some time\b'))
+    HEDGE, True, exclude=r'\b(no|none of the) \w+( \w+)? (can|may|could)\b|\bcan be defined\b|\bas the case may be\b|\btakes? some time\b'))
 # "largely", "mainly", "mostly": vague amounts that can't easily be proved wrong, or a claim about which thing is the main one?
 _soft = tricks[-1]
 _lg = [x for x in S if re.search(r'\blargely\b', x['text'], re.I)]
@@ -268,7 +268,7 @@ tricks.append(statement_trick('ministries', 'Ministries and organisations are of
     False, exclude=r'\blaunched by (the )?(PSLV|GSLV|ISRO)|\bHead of the State|\bmarket-driven\b|\bfederal legislature\b'))
 tricks.append(statement_trick('exact-data', 'Exact numbers are wrong',
     'Statements quoting an exact figure, date or percentage are often wrong.',
-    NUM_DATA, False, exclude=r'\d{4} ?[–-] ?\d{2} prices|\bVoyager\b|(?-i:\bIS \d)|' + HEDGED_NUM + r'|\b(Article|Articles|Schedule|Section|Amendment|Part)\s+\d|%|per ?cent|\d+(st|nd|rd|th)\b|\bCorps\b|\bG\d+|\bG-\d+'))
+    NUM_DATA, False, exclude=r'\b\d{1,3} ?[-–] ?\d{3,4} physical|\d{4} ?[–-] ?\d{2} prices|\bVoyager\b|(?-i:\bIS \d)|' + HEDGED_NUM + r'|\b(Article|Articles|Schedule|Section|Amendment|Part)\s+\d|%|per ?cent|\d+(st|nd|rd|th)\b|\bCorps\b|\bG\d+|\bG-\d+'))
 tricks.append(statement_trick('range-data', 'Numbers given as a range (about, up to) are correct',
     'If the figure is hedged (about, approximately, up to, more than), the statement is usually correct.',
     APPROX_NUM, True, exclude=r'\bnot (more|less) than\b|\bnot exceeding\b|\bincome of less than\b|°C isotherm'))
@@ -350,7 +350,7 @@ tricks.append({'id': 'pair-count', 'title': 'Matching pairs: about half to two-t
 
 tricks.append(statement_trick('endemic', 'Endemic to, native to: usually wrong',
     'Statements saying a species is endemic to, native to or found only in a place are often wrong.',
-    r'\b(endemic|native to|indigenous to|found only|only found|naturally found)\b', False, exclude=r'\bendemic (pockets?|areas?|regions?|zones?|diseases?)\b'))
+    r'\b(endemic|native to|indigenous to|found only|only found|naturally found)\b', False, exclude=r'\bendemic (pockets?|areas?|regions?|zones?|diseases?)\b|\bnot (naturally )?(found|native|endemic)\b|^Endemic \w+ and \w+ species'))
 
 
 # ---- question-level tricks (single-answer questions)
@@ -439,7 +439,7 @@ tricks.append(statement_trick('polity-negative', 'Polity: "not / cannot / does n
     NEGATION, False, subjects=['Polity', 'Governance'], exclude=r'not[- ]for[- ]profit|\bnot (less|more) than\b'))
 tricks.append(statement_trick('polity-organic', 'Polity: all / none / no statements are lifted from the bare act',
     'In polity, statements with all, none, no often come straight from the Constitution or Act and are correct.',
-    r'\b((?<!% of )all|none|no(?!-confidence)|every(?! (year|month|week|day|session)\b))\b', True, subjects=['Polity'], exclude=NEGATION + r'|\bmotion of no-confidence\b|\bno-confidence motion\b'))
+    r'\b((?<!% of )all|none|no(?!-confidence)|every(?! (year|month|week|day|session)\b))\b', True, subjects=['Polity'], exclude=NEGATION + r'|\bmotion of no-confidence\b|\bno-confidence motion\b|^\W*(\S+\s+){0,3}\S+\W*$'))
 _techcan = statement_trick('tech-can', 'Future technology: "can" is correct',
     'In science and technology, statements about what a new technology can do are usually correct.',
     r'\b(can|could|(?-i:may)|might|has the potential|is capable)\b', True, subjects=['Science & Tech'])  # not shown: folded into tech-all
@@ -563,7 +563,7 @@ more = [
         r'\bcontemporar(y|ies)\b|\b(disciple|student|teacher|guru) of\b', False),
     statement_trick('imf-world-bank', 'Credited to the IMF or World Bank: check it',
         'A statement that credits an initiative, report or body to the IMF or the World Bank (launched, hosted or run by it) is often wrong: many are run by other bodies.',
-        r'\bIMF\b|International Monetary Fund|World Bank|\bIBRD\b|\bIDA\b', False),
+        r'\b(launched|hosted|run|set up|founded|established|initiative|arm|aegis|programme|project|agency|body|organ|unit|part) (of|by|under|within) (the )?[^.]{0,40}?\b(IMF|International Monetary Fund|World Bank|IBRD|IDA)\b', False),
     statement_trick('un-credit', 'Initiatives credited to the UN are suspect',
         'A specific index, report, database or initiative credited to the UN or a UN agency is often wrong; many are run by other bodies.',
         r'\b(launched|initiated|published|released|hosted|run|set up|created|founded|established|initiative|bureau|agency|body|programme|project|organ|unit|arm)\b '
@@ -1339,12 +1339,60 @@ ev = {}
 for g, vs in GROUPS.items():
     ids = [t['id'] for t in tricks if t['verdict'] in vs and PRED.get(t['id'])]
     ev[g] = {'tricks': len(ids), 'cut': marks(*expected(ids, 'cut')), 'score': marks(*expected(ids, 'score'))}
+
+
+def _count_of(opt, n):
+    o = opt.strip().lower()
+    if re.match(r'^(none|no )', o):
+        return 0
+    if re.match(r'^all\b', o):
+        return n
+    w = {'one': 1, 'two': 2, 'three': 3, 'four': 4, 'five': 5, 'six': 6}
+    m = re.search(r'\b(\d|one|two|three|four|five|six)\b', o)
+    return (int(m.group(1)) if m.group(1).isdigit() else w[m.group(1)]) if m else None
+
+
+def _pick(left, q):
+    # chance of being right if you pick at random among the options left
+    return (ANS[byid[q]['answer']] in left) / len(left) if left else None
+
+
+# tricks that are not about one statement being true or false: the same marks sum, done their own way
+SPECIAL_MARKS = {'pair-count': [], 'contradictory': []}
+for q, r in QS.items():
+    if r['kind'] not in ('pairs', 'pairs-count') or CLAIM7.get(r['n']) is None:
+        continue
+    want = CLAIM7[r['n']]
+    if False:
+        continue
+    opts = byid[q]['options']
+    if r['kind'] == 'pairs-count':
+        left = [k for k, o in enumerate(opts) if _count_of(o, r['n']) == want]   # mark the "only two" option
+    else:
+        left = [k for k, o in enumerate(opts) if len(option_set(o, r['n']) or ()) == want]   # keep the codes with two pairs
+    x = _pick(left, q)
+    if x is not None:
+        SPECIAL_MARKS['pair-count'].append((q, x))
+for q in sorted({c['q'] for c in contra}):
+    r = QS[q]
+    its = [x[0] for x in r['items']]
+    clash = [(its.index(c['a']) + 1, its.index(c['b']) + 1) for c in contra if c['q'] == q]
+    sets = [option_set(o, r['n']) or set() for o in byid[q]['options']]
+    says = lambda st, i: (i in st) != r['neg']
+    left = [k for k, st in enumerate(sets) if not any(says(st, i) and says(st, j) for i, j in clash)]   # cut "both correct"
+    x = _pick(left, q)
+    if x is not None:
+        SPECIAL_MARKS['contradictory'].append((q, x))
+
 per_trick = []
 for t in tricks:
     g = next(k for k, vs in GROUPS.items() if t['verdict'] in vs)
     if not t.get('n'):
         continue
-    if PRED.get(t['id']):
+    if t['id'] in SPECIAL_MARKS:
+        recs = SPECIAL_MARKS[t['id']]
+        n, p = len(recs), sum(x for _, x in recs)
+    elif PRED.get(t['id']):
         n, p = expected([t['id']], 'cut')
     elif t.get('unit') == 'questions':
         # option-picking tricks: you mark the option the trick picks (a pair trick leaves two: pick one of them)
@@ -1354,7 +1402,12 @@ for t in tricks:
     if n:
         # the same sum inside each subject (only subjects where the trick fired at least 3 times)
         subj = []
-        if PRED.get(t['id']):
+        if t['id'] in SPECIAL_MARKS:
+            for sub in sorted({byid[q]['subject'] for q, _ in SPECIAL_MARKS[t['id']]}):
+                rs = [x for q, x in SPECIAL_MARKS[t['id']] if byid[q]['subject'] == sub]
+                if len(rs) >= 3 and sub != 'Misc':
+                    subj.append({'subject': sub, **marks(len(rs), sum(rs))})
+        elif PRED.get(t['id']):
             for sub in sorted({byid[q]['subject'] for q, _ in PRED[t['id']]}):
                 sn, sp = expected([t['id']], 'cut', sub)
                 if sn >= 3 and sub != 'Misc':
@@ -1753,7 +1806,8 @@ PLAIN = {
  'endemic': ('“Found only in” / “native to” → usually false',
    ['Look for endemic to, native to, found only in, exclusively in.',
     'Mark that statement as probably false.',
-    'Cut the options that call it correct.']),
+    'Cut the options that call it correct.',
+    'Only a handful of PYQs make this claim about a species, so treat it as a hint, not a rule.']),
  'best-describes': ('Definitions: the broader option',
    ['In “which best describes” questions, compare how wide each option is.',
     'The broadest, most carefully worded option was the answer in 8 of 15 such questions, against 25% for a random pick: a hint, not a rule. Rule out what you can first.']),

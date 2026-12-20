@@ -140,6 +140,9 @@ def classify(q):
     sets = [option_set(o, n) for o in opts]
     if None in sets:
         return None
+    # "select the correct order / sequence": every option lists every item, so the key gives an order, not true and false
+    if re.search(r'\b(correct|right|chronological|proper)\s+(order|sequence)\b', low) and all(len(st) == n for st in sets):
+        return None
     s = sets[ans]
     truth = {k: ((k in s) != neg) for k in its}
     return {'kind': 'pairs' if is_pair else 'statements', 'n': n, 'correct': sum(truth.values()), 'neg': neg,
