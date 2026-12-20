@@ -15,7 +15,7 @@ export const ANCIENT_4 = [
     },
   },
   {
-    id: 'westganga', name: 'Western Gangas of Talakad', short: 'Western Gangas', era: 'ancient', lane: 'south', start: 350, end: 1000, color: '#0e7490',
+    id: 'westganga', name: 'Western Gangas of Talakad', short: 'Western Gangas', era: 'ancient', lane: 'south', start: 350, end: 1004, color: '#0e7490',
     capital: 'Kolar, then Talakad', founder: 'Konganivarma', ncert: [],
     summary: 'Long-lived dynasty of southern Karnataka (Gangavadi), great patrons of Jainism; their minister built the Gommateshvara.',
     map: { extent: [[76, 13.6], [78.3, 13.4], [78.3, 11.8], [76.2, 11.8], [76, 13.6]], places: [['Talakad', 77.03, 12.19, 'capital'], ['Kolar', 78.13, 13.14, 'capital'], ['Shravanabelagola', 76.48, 12.86, 'temple']] },

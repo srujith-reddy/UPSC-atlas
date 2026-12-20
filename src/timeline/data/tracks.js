@@ -65,7 +65,7 @@ export const SUBTRACKS = {
   ],
   rajput: [
     { id: 'tomara', name: 'Tomaras of Delhi', lane: 'north', start: 736, end: 1152, kings: [['Anangpal I', 736, 754], ['Anangpal II (Lal Kot)', 1051, 1081]] },
-    { id: 'chauhan', name: 'Chahamanas (Chauhans)', lane: 'west', start: 1000, end: 1192, kings: [['Ajayaraja (Ajmer)', 1110, 1135], ['Vigraharaja IV', 1150, 1164], ['Prithviraj III', 1178, 1192]] },
+    { id: 'chauhan', name: 'Chahamanas (Chauhans)', lane: 'west', start: 1000, end: 1301, kings: [['Ajayaraja (Ajmer)', 1110, 1135], ['Vigraharaja IV', 1150, 1164], ['Prithviraj III', 1178, 1192], ['Hammira (Ranthambhor)', 1283, 1301]] },
     { id: 'gahadavala', name: 'Gahadavalas', lane: 'north', start: 1089, end: 1194, kings: [['Chandradeva', 1089, 1103], ['Govindachandra', 1114, 1155], ['Vijayachandra', 1155, 1170], ['Jaichand', 1170, 1194]] },
     { id: 'chandela', name: 'Chandelas', lane: 'north', start: 925, end: 1203, kings: [['Yashovarman', 925, 950], ['Dhanga', 950, 1003], ['Vidyadhara', 1003, 1035], ['Kirtivarman', 1060, 1100], ['Paramardi', 1165, 1203]] },
     { id: 'paramara', name: 'Paramaras of Malwa', lane: 'west', start: 972, end: 1305, kings: [['Munja', 972, 990], ['Sindhuraja', 990, 1010], ['Bhoja', 1010, 1055], ['Later Paramaras', 1055, 1305]] },
@@ -86,7 +86,7 @@ export const SUBTRACKS = {
     { id: 'jaunpur', name: 'Sharqis of Jaunpur', lane: 'north', start: 1394, end: 1479, kings: [['Malik Sarwar', 1394, 1399], ['Mubarak Shah', 1399, 1402], ['Ibrahim Shah', 1402, 1440], ['Mahmud Shah', 1440, 1457], ['Hussain Shah', 1458, 1479]] },
     { id: 'gujarat', name: 'Gujarat Sultanate', lane: 'west', start: 1407, end: 1573, kings: [['Muzaffar Shah', 1407, 1411], ['Ahmad Shah I', 1411, 1442], ['Mahmud Begarha', 1458, 1511], ['Muzaffar II', 1511, 1526], ['Bahadur Shah', 1526, 1537], ['Last sultans', 1537, 1573]] },
     { id: 'malwa', name: 'Malwa Sultanate', lane: 'west', start: 1401, end: 1562, kings: [['Dilawar Khan', 1401, 1406], ['Hoshang Shah', 1406, 1435], ['Mahmud Khalji', 1436, 1469], ['Ghiyas Shah', 1469, 1500], ['Later Khaljis', 1500, 1531], ['Baz Bahadur', 1555, 1562]] },
-    { id: 'mewar', name: 'Mewar (Sisodias)', lane: 'west', start: 1326, end: 1615, kings: [['Hammir', 1326, 1364], ['Lakha', 1382, 1421], ['Mokal', 1421, 1433], ['Kumbha', 1433, 1468], ['Raimal', 1473, 1508], ['Sanga', 1508, 1528], ['Udai Singh II', 1540, 1572], ['Maharana Pratap', 1572, 1597], ['Amar Singh I', 1597, 1615]] },
+    { id: 'mewar', name: 'Mewar (Guhilas, Sisodias)', lane: 'west', start: 1302, end: 1615, kings: [['Ratan Singh (Guhila)', 1302, 1303], ['Hammir', 1326, 1364], ['Lakha', 1382, 1421], ['Mokal', 1421, 1433], ['Kumbha', 1433, 1468], ['Raimal', 1473, 1508], ['Sanga', 1508, 1528], ['Udai Singh II', 1540, 1572], ['Maharana Pratap', 1572, 1597], ['Amar Singh I', 1597, 1615]] },
     { id: 'kashmirsultan', name: 'Kashmir Sultanate', lane: 'nw', start: 1339, end: 1586, kings: [['Shah Mir', 1339, 1342], ['Sikandar', 1389, 1413], ['Zain-ul-Abidin', 1420, 1470], ['Chaks', 1561, 1586]] },
   ],
   bahmani: [

@@ -45,6 +45,7 @@ export const INDIA_LAYERS = [
       { id: 'lakes', label: 'Lakes', color: '#38bdf8', poly: 'india/lakes.geojson', pts: 'india/lakes_pts.geojson', on: false, waterFill: true, minzoom: 5 },
       { id: 'dams', label: 'Dams & barrages', color: '#fb923c', icon: 'square', pts: 'india/dams.geojson', on: false, minzoom: 5 },
       { id: 'waterfalls', label: 'Waterfalls', color: '#67e8f9', icon: 'sign-waterfall', pts: 'india/waterfalls.geojson', on: false, minzoom: 4.4 },
+      { id: 'gorges', label: 'Gorges', color: '#fbbf24', icon: 'sign-gorge', pts: 'india/gorges.geojson', on: false, minzoom: 4.4 },
       { id: 'mangroves', label: 'Mangrove forests', color: '#4ade80', icon: 'sign-mangrove', pts: 'india/mangroves.geojson', on: false, minzoom: 4 },
       { id: 'confluences', label: 'Confluences (prayag / sangam)', color: '#7dd3fc', icon: 'ring', pts: 'india/confluences.geojson', on: false, minzoom: 4.6 },
     ],

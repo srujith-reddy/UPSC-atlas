@@ -11,7 +11,7 @@ export const EXTERNAL = [
   { id: 'x-caliphate', name: 'Umayyad & Abbasid Caliphates', short: 'Caliphate', start: 661, end: 1258, color: '#57534e' },
   { id: 'x-srivijaya', name: 'Srivijaya & Shailendras (Sumatra, Java)', short: 'Srivijaya', start: 650, end: 1377, color: '#57534e' },
   { id: 'x-mongol', name: 'Mongol empire & Chagatai khanate', short: 'Mongols', start: 1206, end: 1370, color: '#57534e' },
-  { id: 'x-timurid', name: 'Timurids (Samarkand, Herat)', short: 'Timurids', start: 1370, end: 1507, color: '#57534e' },
+  { id: 'x-timurid', name: 'Timurids (Samarkand, Herat, Kabul)', short: 'Timurids', start: 1370, end: 1526, color: '#57534e' },
   { id: 'x-safavid', name: 'Safavid & Afsharid Persia', short: 'Persia (Safavid)', start: 1501, end: 1750, color: '#57534e' },
   { id: 'x-europe', name: 'Western travellers, Portuguese and European companies', short: 'Travellers · Europeans', start: 1250, end: 1860, color: '#57534e' },
 ]

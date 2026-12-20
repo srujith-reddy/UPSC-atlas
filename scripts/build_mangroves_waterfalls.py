@@ -1,11 +1,11 @@
-"""Build the Mangroves and Waterfalls point layers (India Atlas).
+"""Build the Mangroves, Waterfalls and Gorges point layers (India Atlas).
 
 Positions: Wikidata coordinates (P625) of each site's article, or the matching Ramsar site / national park /
 OSM protected-area point already in our data (noted per entry). Every point is checked to lie in its state.
 Mangrove cover figures: India State of Forest Report 2021 (Forest Survey of India).
 
 Usage: python scripts/build_mangroves_waterfalls.py
-Writes public/data/india/mangroves.geojson and public/data/india/waterfalls.geojson.
+Writes public/data/india/mangroves.geojson, waterfalls.geojson and gorges.geojson.
 """
 import json, os, re
 from shapely.geometry import shape, Point
@@ -157,6 +157,44 @@ WATERFALLS = [
 ]
 
 
+# Gorges: deep, narrow valleys cut by a river. Points sit on the river at the gorge.
+GORGES = [
+    dict(name="Gandikota Gorge", state="Andhra Pradesh", pt=(78.2869, 14.8159), river="Penna (Pennar)",
+         desc="Called the 'Grand Canyon of India': the Penna cuts a narrow red-sandstone gorge through the Erramala hills in "
+              "Kadapa district, guarded by the medieval Gandikota fort on its rim."),
+    dict(name="Marble Rocks, Bhedaghat", state="Madhya Pradesh", pt=(79.8017, 23.1306), river="Narmada",
+         desc="The Narmada flows through a gorge of white marble cliffs about 3 km long near Jabalpur, just below the Dhuandhar "
+              "falls. The Narmada runs west in a rift valley between the Vindhya and Satpura ranges."),
+    dict(name="Raneh Falls canyon", state="Madhya Pradesh", pt=(80.044, 24.884), river="Ken",
+         desc="A canyon about 5 km long cut in crystalline granite of many colours by the Ken river, near Khajuraho in Chhatarpur "
+              "district. The Ken–Betwa river-linking project draws on the Ken upstream."),
+    dict(name="Satkosia Gorge", state="Odisha", pt=(84.8199, 20.5622), river="Mahanadi",
+         desc="The Mahanadi cuts through the Eastern Ghats in a gorge about 22 km long; 'Satkosia' refers to its length (seven "
+              "kos). It lies in Satkosia Tiger Reserve, home to gharial and mugger crocodiles."),
+    dict(name="Papikonda (Papi Hills) Gorge", state="Andhra Pradesh", pt=(81.48, 17.46), river="Godavari",
+         desc="The Godavari narrows sharply as it cuts through the Papi Hills of the Eastern Ghats before reaching its delta, "
+              "inside Papikonda National Park. The Polavaram dam is built just downstream."),
+    dict(name="Mekedatu", state="Karnataka", pt=(77.448, 12.2685), river="Kaveri (Cauvery)",
+         desc="'Goat's leap': the Kaveri squeezes through a deep, narrow rock gorge near the Karnataka–Tamil Nadu border. "
+              "Karnataka's proposed Mekedatu reservoir here is disputed by Tamil Nadu."),
+    dict(name="Bhakra Gorge", state="Himachal Pradesh", pt=(76.4337, 31.4107), river="Sutlej",
+         desc="Where the Sutlej leaves the Shivalik hills, its narrow gorge was dammed to build the Bhakra dam, one of India's "
+              "highest gravity dams; its reservoir is the Gobind Sagar."),
+    dict(name="Chenab Gorge (Reasi)", state="Jammu & Kashmir", pt=(74.8828, 33.1508), river="Chenab",
+         desc="The Chenab runs through a deep gorge in Reasi district, spanned by the Chenab rail bridge, the world's highest "
+              "railway arch bridge (about 359 m above the river), on the Udhampur–Srinagar–Baramulla line."),
+    dict(name="Zanskar Gorge", state="Ladakh", pt=(77.2, 34.05), river="Zanskar",
+         desc="The Zanskar cuts a deep gorge through the Zanskar range on its way to join the Indus at Nimmu. In winter the "
+              "frozen river becomes the Chadar trek route."),
+    dict(name="Teesta Gorge", state="West Bengal", pt=(88.46, 26.98), river="Teesta",
+         desc="Between Sikkim and the plains at Sevoke, the Teesta flows in a steep, narrow valley through the Darjeeling–Kalimpong "
+              "hills; several hydro projects use the drop. The Teesta's waters are a long-running India–Bangladesh issue."),
+    dict(name="Siang (Dihang) Gorge", state="Arunachal Pradesh", pt=(95.03, 28.63), river="Siang (Brahmaputra)",
+         desc="After its great bend around Namcha Barwa in Tibet (the Yarlung Tsangpo Grand Canyon), the Brahmaputra enters "
+              "India as the Siang (Dihang) and runs through deep gorges in the Himalaya before reaching the plains at Pasighat."),
+]
+
+
 def load(path):
     with open(path, encoding="utf-8") as fh:
         return json.load(fh)
@@ -169,13 +207,14 @@ def slug(s):
 def main():
     states = {f["properties"]["name"]: shape(f["geometry"]).buffer(0.01) for f in load(os.path.join(INDIA, "states.geojson"))["features"]}
     for fn, items, prefix, typ in (("mangroves.geojson", MANGROVES, "mg-", "Mangrove forest"),
-                                   ("waterfalls.geojson", WATERFALLS, "wf-", "Waterfall")):
+                                   ("waterfalls.geojson", WATERFALLS, "wf-", "Waterfall"),
+                                   ("gorges.geojson", GORGES, "gg-", "Gorge")):
         feats = []
         for it in items:
             if it["state"] not in states:
                 raise SystemExit(f"unknown state {it['state']}")
             # coastal sites sit on islands and creeks the simplified state outline can miss: allow ~5 km
-            if states[it["state"]].distance(Point(it["pt"])) > (0.05 if prefix == "mg-" else 0):
+            if states[it["state"]].distance(Point(it["pt"])) > {"mg-": 0.05, "gg-": 0.02}.get(prefix, 0):
                 raise SystemExit(f"{it['name']}: point not in {it['state']}")
             p = {"id": prefix + slug(it["name"]), "name": it["name"], "state": it["state"], "st": f"|{it['state']}|", "desc": it["desc"]}
             if it.get("kind"):
