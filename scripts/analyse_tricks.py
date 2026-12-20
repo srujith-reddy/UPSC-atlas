@@ -208,7 +208,7 @@ HEDGE = r'\b((?-i:may)|can|could|might|generally|usually|often|some|mostly|large
 NEGATION = r"\b(not|cannot|can't|doesn't|does not|do not|is not|are not|was not|were not|shall not|no longer|never)\b"
 NUM_REF = r'(?<!Article )(?<!Articles )(?<!Section )(?<!Schedule )(?<!Part )(?<!Amendment )(?<!No\. )(?<!Rule )(?<!clause )\b\d[\d,.]*\s*(%|per ?cent|percent|crore|lakh|million|billion|km|kilomet|years?|days?|months?|members?|seats?|states?|countries|times|°|degrees?|metres?|meters?|tonnes?|hectares?)?'
 _NAME_BEFORE = ''.join(f'(?<!{w})' for w in ('Act, ', 'Act ', 'Act of ', 'Rules, ', 'Rules ', 'Declaration, ', 'Report, ', 'Commission, ',
-                                              'Instruction, ', 'NH ', 'Web ', 'Majorana ', 'Voyager ', '-', '·'))
+                                              'Instruction, ', 'NH ', 'Web ', 'Majorana ', 'Voyager ', '-', '·', '× ', '×'))
 NUM_DATA = (r'(?<!Article )(?<!Articles )(?<!Section )(?<!Schedule )(?<!Part )(?<!Amendment )(?<!No\. )(?<!Rule )(?<!clause )' + _NAME_BEFORE +
             r'\b(?!24 ?× ?7)\d[\d,.]*(?![A-Za-z\d])(?!-Point)\s*(%|per ?cent|percent|crore|lakh|million|billion|km|kilomet|years?|days?|months?|members?|seats?|states?|countries|times|°|degrees?|metres?|meters?|tonnes?|hectares?)?')
 APPROX_NUM = r'\b(about|approximately|approx\.?|around|nearly|almost|roughly|close to|over|more than|less than|up ?to)\b[^.]{0,25}\d'
@@ -217,7 +217,7 @@ HEDGED_NUM = r'\b(about|approximately|approx\.?|around|nearly|almost|up ?to|over
 tricks = []
 tricks.append(statement_trick('extremes', 'Extreme words make a statement wrong',
     'Statements with only, all, always, never, none, every, entirely, solely, must are usually wrong.',
-    EXTREME_T, False, exclude=r'\bnot only\b|\ball over\b|\bonly after\b|\bonly when\b|\bonly if\b|\bnext only to\b|\bamong all\b|\bof all\b|\bAll India\b'))
+    EXTREME_T, False, exclude=r'\bcontradicts statement\b|\bnot only\b|\ball over\b|\bonly after\b|\bonly when\b|\bonly if\b|\bnext only to\b|\bamong all\b|\bof all\b|\bAll India\b'))
 tricks.append(statement_trick('soft-tone', 'Soft, general wording makes a statement correct',
     'Statements with may, can, generally, usually, often, some, mostly, largely are usually correct.',
     HEDGE, True, exclude=r'\bcan be defined\b'))
@@ -258,17 +258,17 @@ tricks.append(statement_trick('geo-directions', 'Geography: directions and swapp
     'In geography, the examiner swaps directions (east to west, clockwise) or swaps two concepts and their descriptions.',
     r'\b(east|west|north|south|eastward|westward|northward|southward|clockwise|anti-?clockwise|counter-?clockwise|windward|leeward|equatorward|poleward)\w*\b',
     False, subjects=['Geography', 'Environment'],
-    exclude=r'\b(South|North) (Sudan|Africa|Korea|America|Asia|Pole|Island)|\b(South|North)[- ]?east(ern)? (India|Asia)|\bNortheast\b|\bWest Bengal|\b(Western|Eastern) Ghats|\bWest(ern)? (Asia|Africa|Europe)|\bEast(ern)? (Asia|Africa|Europe)|\bSouth[- ]?west monsoon|\bNorth[- ]?east monsoon|\bNorth Atlantic Drift|\bSouth China Sea|\bEast China Sea'))
+    exclude=r'\b(South|North) (Sudan|Africa|Korea|America|Asia|Pole|Island)|\b(South|North)[- ]?east(ern)? (India|Asia)|\bNortheast\b|\bWest Bengal|\b(Western|Eastern) Ghats|\bWest(ern)? (Asia|Africa|Europe)|\bEast(ern)? (Asia|Africa|Europe)|\bSouth[- ]?west monsoon|\bNorth[- ]?east monsoon|\bNorth Atlantic Drift|\bSouth China Sea|\bEast China Sea|\b(South|North) India\b|\bNorth Sea\b|\b(western|eastern|west|east) coast\b|landmasses of the Southern Hemisphere|North-Western region|south-western Indian Ocean'))
 tricks.append(statement_trick('ministries', 'Ministries and organisations are often swapped',
     'Statements naming which ministry, department or body runs a scheme or organisation are often wrong.',
     r'\b(ministry|department of|under the aegis|launched by|set up by|established by|nodal (agency|ministry)|administered by|regulated by|implemented by|comes under|functions under|under the control|is an initiative of|chaired by|headed by)\b',
-    False, exclude=r'\blaunched by (the )?(PSLV|GSLV|ISRO)|\bHead of the State'))
+    False, exclude=r'\blaunched by (the )?(PSLV|GSLV|ISRO)|\bHead of the State|\bmarket-driven\b|\bfederal legislature\b'))
 tricks.append(statement_trick('exact-data', 'Exact numbers are wrong',
     'Statements quoting an exact figure, date or percentage are often wrong.',
     NUM_DATA, False, exclude=r'\d{4} ?[–-] ?\d{2} prices|\bVoyager\b|(?-i:\bIS \d)|' + HEDGED_NUM + r'|\b(Article|Articles|Schedule|Section|Amendment|Part)\s+\d|%|per ?cent|\d+(st|nd|rd|th)\b|\bCorps\b|\bG\d+|\bG-\d+'))
 tricks.append(statement_trick('range-data', 'Numbers given as a range (about, up to) are correct',
     'If the figure is hedged (about, approximately, up to, more than), the statement is usually correct.',
-    APPROX_NUM, True))
+    APPROX_NUM, True, exclude=r'\bnot (more|less) than\b|\bnot exceeding\b|\bincome of less than\b|°C isotherm'))
 
 # ---- 6: contradictory statements
 STOP = set('the a an of in on to and or is are was were be by for with as at from that this which its it their his her has have had not no can cannot does do'.split())
@@ -347,7 +347,7 @@ tricks.append({'id': 'pair-count', 'title': 'Matching pairs: about half to two-t
 
 tricks.append(statement_trick('endemic', 'Endemic to, native to: usually wrong',
     'Statements saying a species is endemic to, native to or found only in a place are often wrong.',
-    r'\b(endemic|native to|indigenous to|found only|only found|naturally found)\b', False))
+    r'\b(endemic|native to|indigenous to|found only|only found|naturally found)\b', False, exclude=r'\bendemic (pockets?|areas?|regions?|zones?|diseases?)\b'))
 
 
 # ---- question-level tricks (single-answer questions)
@@ -391,7 +391,7 @@ def longest(q):
 
 tricks.append(q_trick('best-describes', 'Definitions: pick the broader, more nuanced option',
     'In "best describes" / "refers to" questions, the fuller, more carefully worded option is usually the answer.',
-    [(q, longest(q)) for q in qs if single(q) and BEST.search(q['stem'])]
+    [(q, longest(q)) for q in qs if single(q) and BEST.search(q['stem']) and min(len(o) for o in q['options']) >= 20]
     # place questions where the broad region is the answer next to narrow spots (hand-checked)
     + [(byid['2016-A-022'], 3), (byid['2015-A-038'], 3)],
     note='Tested as: the option that is clearly the longest (at least 15% longer than the next) is the answer. Picking any of the four options at random is right 25% of the time.'))
@@ -433,7 +433,7 @@ tricks.append(statement_trick('constitution-defines', 'The Constitution does not
     False))
 tricks.append(statement_trick('polity-negative', 'Polity: "not / cannot / does not" statements are wrong',
     'In polity, statements built on a negative (not, cannot, does not) are usually wrong.',
-    NEGATION, False, subjects=['Polity', 'Governance'], exclude=r'not[- ]for[- ]profit'))
+    NEGATION, False, subjects=['Polity', 'Governance'], exclude=r'not[- ]for[- ]profit|\bnot (less|more) than\b'))
 tricks.append(statement_trick('polity-organic', 'Polity: all / none / no statements are lifted from the bare act',
     'In polity, statements with all, none, no often come straight from the Constitution or Act and are correct.',
     r'\b((?<!% of )all|none|no(?!-confidence)|every(?! (year|month|week|day|session)\b))\b', True, subjects=['Polity', 'Governance'], exclude=NEGATION + r'|\bmotion of no-confidence\b|\bno-confidence motion\b'))
@@ -500,7 +500,7 @@ found = [
         r'\b(such as|including|e\.g\.|for example|for instance)\b', True),
     statement_trick('helps', 'Statements that say something "helps" are correct',
         'A statement that something helps (helps in, helps to) do something is usually correct: a modest claim of benefit is hard to make false.',
-        r'(?<!self-)\bhelps?\b', True),
+        r'(?<!self-)(?<!taking )\bhelps?\b', True),
     statement_trick('cannot', '"Cannot" statements lean wrong',
         'A statement that something cannot be done or cannot happen is wrong more often than an average statement.',
         r"\b(cannot|can not|can't)\b", False),
@@ -548,10 +548,12 @@ tricks.append(pn)
 more = [
     statement_trick('origin', '"Originated from" claims are wrong',
         'A statement that a concept, body or practice originated in one place or source is usually wrong; most things have a longer, messier history.',
-        r'\b(originated|originates|originate)( and developed)? (in|from|at|with)\b|\b(traces?|traced) (its|their) origins?\b|\b(has|have|had) (its|their) origins? in\b|\bfirst emerged\b|\bwas born out of\b', False),
+        r'\b(originated|originates|originate)( and developed)? (in|from|at|with)\b|\b(traces?|traced) (its|their) origins?\b|\b(has|have|had) (its|their) origins? in\b|\bfirst emerged\b|\bwas born out of\b', False,
+        exclude=r'\b(river|rivers|tributary|stream)\b'),
     statement_trick('connectors', 'Half-true statements joined by while / but / recently',
         'A statement joined by while, but, whereas, therefore or recently often has a correct first half and a wrong second half.',
-        r'\b(while(?! \w+ing\b)|whereas|but|unlike|and therefore|therefore|hence|thus|till recently|until recently|recently)\b', False),
+        r'\b(while(?! \w+ing\b)|whereas|but|unlike|and therefore|therefore|hence|thus|till recently|until recently|recently)\b', False,
+        exclude=r'\bnot \w+ but\b'),
     statement_trick('contemporaries', 'History: "were contemporaries" is wrong',
         'Claims that two historical figures were contemporaries, or one was the teacher or student of the other, are usually wrong.',
         r'\bcontemporar(y|ies)\b|\b(disciple|student|teacher|guru) of\b', False),
@@ -1725,7 +1727,7 @@ PLAIN = {
  'geo-directions': ('Geography directions (north/south, east/west) → swapped?',
    ['Spot a direction or a pair of opposite concepts in a geography statement.',
     'Ask yourself whether the opposite would also sound right.',
-    'This trick did no better than not using it, so trust your knowledge instead.']),
+    'There were too few clear cases to tell either way, so trust your knowledge instead.']),
  'ministries': ('Which ministry runs a scheme → often swapped',
    ['Find a statement that says a scheme or body is run by a named ministry or organisation.',
     'Ask: does this sound like the right ministry, or a look-alike one?',
@@ -1749,7 +1751,7 @@ PLAIN = {
     'Cut the options that call it correct.']),
  'best-describes': ('Definitions: the broader option',
    ['In “which best describes” questions, compare how wide each option is.',
-    'The broadest, most carefully worded option was the answer in 8 of 18 such questions, against 25% for a random pick: a hint, not a rule. Rule out what you can first.']),
+    'The broadest, most carefully worded option was the answer in 8 of 15 such questions, against 25% for a random pick: a hint, not a rule. Rule out what you can first.']),
  'counter-question': ('“Does not contain X” → check the opposite',
    ['Flip the statement around and ask whether the opposite is true.',
     'Too few cases to be sure; use it as a hint only.']),
