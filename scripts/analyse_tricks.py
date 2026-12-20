@@ -265,7 +265,7 @@ tricks.append(statement_trick('geo-directions', 'Geography: directions and swapp
 tricks.append(statement_trick('ministries', 'Ministries and organisations are often swapped',
     'Statements naming which ministry, department or body runs a scheme or organisation are often wrong.',
     r'\b(ministry|department of|under the aegis|launched by|set up by|established by|nodal (agency|ministry)|administered by|regulated by|implemented by|comes under|functions under|under the control|is an initiative of|chaired by|headed by)\b',
-    False, exclude=r'\blaunched by (the )?(PSLV|GSLV|ISRO)|\bHead of the State|\bmarket-driven\b|\bfederal legislature\b|\bthe first [^,.]{0,30}set up by\b|\bestablished by an Act\b|\bby an executive order\b'))
+    False, exclude=r'\blaunched by (the )?(PSLV|GSLV|ISRO)|\bHead of the State|\bmarket-driven\b|\bfederal legislature\b|\bthe first [^,.]{0,30}set up by\b|\bestablished by an Act\b|\bby an executive order\b|^\W*(The )?(Union )?(Ministry|Department) of (?-i:[A-Z][\w,&-]*( ([A-Z][\w,&-]*|and|of|for|the))*)\W*$'))
 tricks.append(statement_trick('exact-data', 'Exact numbers are wrong',
     'Statements quoting an exact year, date or count lean slightly wrong.',
     NUM_DATA, False, exclude=r'\b\d{1,3} ?[-–] ?\d{3,4} physical|\d{4} ?[–-] ?\d{2} prices|\bVoyager\b|(?-i:\bIS \d)|' + HEDGED_NUM + r'|\b(Article|Articles|Schedule|Section|Amendment|Part)\s+\d|%|per ?cent|\d+(st|nd|rd|th)\b|\bCorps\b|\bG\d+|\bG-\d+'))
@@ -357,10 +357,17 @@ tricks.append(statement_trick('endemic', 'Endemic to, native to: usually wrong',
 META_OPT = re.compile(r"\bstatements?\b|\bviews? of\b|^\W*(only one|only two|only three|all three|all four|all of the|none|neither|both)\b", re.I)
 
 
+CODE_OPT = re.compile(r"^\W*((\d+|[IVX]+)( ?, ?(\d+|[IVX]+))*( and (\d+|[IVX]+))?( only)?|(Only|All) (one|two|three|four|the \w+)( \w+)?|None( of the \w+)?|Both \S+ and \S+|Neither \S+ nor \S+)\W*$", re.I)
+NUM_OPT = re.compile(r"^[\s₹$\d,.·%\-–]+(crores?|lakhs?|billion|million|km|years?|per cent|percent)?\.?$|^₹", re.I)
+
+
 def single(q):
-    # options like "There is no correct statement" or "Both Statement II and III are correct" are about statements, not answers in their own right
+    # options like "There is no correct statement" or "Both Statement II and III are correct" are about statements, not answers in their own right;
+    # code options ("1 and 2 only"), sequences ("3-1-2-4") and worked-out amounts say nothing through their wording either
     return (q['id'] not in QS and len(q['options']) == 4
-            and sum(bool(META_OPT.search(o)) for o in q['options']) < 3)
+            and sum(bool(META_OPT.search(o)) for o in q['options']) < 3
+            and sum(bool(CODE_OPT.match(o)) for o in q['options']) < 2
+            and sum(bool(NUM_OPT.match(o)) for o in q['options']) < 3)
 
 
 QPICK = {}  # trick id -> [(question id, picked option)] for question-level tricks
@@ -405,9 +412,10 @@ tricks.append(q_trick('best-describes', 'Definitions: pick the broader, more nua
     note='Tested as: the option that is clearly the longest (at least 15% longer than the next) is the answer. Picking any of the four options at random is right 25% of the time.'))
 
 tricks.append(statement_trick('counter-question', 'Ask the counter question: "contains no X" is risky',
-    'A statement that something is absent (contains no, is free of, does not contain) is usually wrong; even a trace makes the opposite true.',
-    r'\b(contains? no|does not contain|do not contain|free (of|from)|devoid of|no trace|absence of|is absent|are absent|without any)\b', False,
-    exclude=r'free of (cost|charge)|free from (debt|tax)'))
+    'A statement that something is absent (there is no, has no, contains no, is free of) is usually wrong; one example or a trace makes the opposite true.',
+    r'\b(contains? no|does not contain|do not contain|free (of|from)|devoid of|no trace|absence of|is absent|are absent|without any)\b'
+    r'|\bthere (is|are|was|were) no\b|\b(has|have|had) no\b|\bno (evidence|mention)\b', False,
+    exclude=r'free of (cost|charge)|free from (debt|tax)|\bno bar\b'))
 
 # ---- 11: history odd option, by how often each option shows up across all PYQs
 corpus = ' '.join((q['stem'] + ' ' + ' '.join(q['options'])).lower() for q in qs)
@@ -433,7 +441,7 @@ tricks.append(statement_trick('trend-words', 'Steadily / consistently increasing
 tricks.append(statement_trick('polity-offices', 'Polity: PM, President, Governor, CM are swapped',
     'In polity, the examiner swaps one office for another (President for Governor, PM for CM).',
     r'\b(prime minister|president|governor|chief minister|speaker|chairman of the rajya sabha|vice[- ]president|attorney[- ]general|chief justice|comptroller)\b',
-    False, subjects=['Polity', 'Governance'], exclude=r"Prime Minister's \d+-Point|\b[Rr]eport of the Comptroller\b"))
+    False, subjects=['Polity', 'Governance'], exclude=r"Prime Minister's \d+-Point|\b[Rr]eport of the Comptroller\b|\bincluding the (Prime Minister|President|Governor|Chief Minister|Speaker)\b|\b(Governor|President|Prime Minister)'s office\b"))
 tricks.append(statement_trick('constitution-defines', 'The Constitution does not define everything',
     'Statements that "the Constitution defines / provides for / mentions" something are often wrong.',
     r'\bconstitution(al)?\b[^.]{0,40}\b(defines?|defined|provides? for|mentions?|mentioned|lays? down|specif(y|ies)|prescribes?|explicitly|expressly)\b'
@@ -441,7 +449,7 @@ tricks.append(statement_trick('constitution-defines', 'The Constitution does not
     False))
 tricks.append(statement_trick('polity-negative', 'Polity: "not / cannot / does not" statements are wrong',
     'In polity, statements built on a negative (not, cannot, does not) are usually wrong.',
-    NEGATION, False, subjects=['Polity', 'Governance'], exclude=r'not[- ]for[- ]profit|\bnot (less|more) than\b|^(When|If) [^,]*\b(does|do|is|are) not\b[^,]*, (?![^.]*\b(not|cannot|never)\b)'))
+    NEGATION, False, subjects=['Polity', 'Governance'], exclude=r'not[- ]for[- ]profit|\bnot (less|more) than\b|^(When|If) [^,]*\b(does|do|is|are) not\b[^,]*, (?![^.]*\b(not|cannot|never)\b)|^(?:(?!\bnot\b|cannot|n.t\b).)*\beven (if|though) [^,.]*?\bnot\b(?:(?!\bnot\b|cannot|n.t\b).)*$'))
 tricks.append(statement_trick('polity-organic', 'Polity: all / none / no statements are lifted from the bare act',
     'In polity, statements with all, none, no often come straight from the Constitution or Act and are correct.',
     r'\b((?<!% of )all|none|no(?!-confidence)|every(?! (year|month|week|day|session)\b))\b', True, subjects=['Polity'], exclude=NEGATION + r'|\bmotion of no-confidence\b|\bno-confidence motion\b|^\W*(\S+\s+){0,3}\S+\W*$'))
@@ -454,7 +462,7 @@ for _k in ('tech-can',):
 tricks.append(statement_trick('binding', 'International agreements: binding / mandatory is wrong',
     'Statements calling an international agreement binding, mandatory or compulsory are usually wrong.',
     r'(?=[^.]*\b(convention|treaty|agreement|protocol|accord|declaration|summit|charter|United Nations|UN|UNEP|UNDP|UNESCO|UNFCCC|WTO|IMF|World Bank|international|global|multilateral|intergovernmental|member (states|countries)|forum|alliance|dialogue|process)\b)[^.]*\b(legally binding|binding|mandatory|obligatory|compulsory|enforceable|obliged)\b|\b(legally binding|binding|mandatory|obligatory|compulsory|enforceable|obliged)\b(?=[^.]*\b(convention|treaty|agreement|protocol|accord|declaration|summit|charter|United Nations|UN|UNEP|UNDP|UNESCO|UNFCCC|WTO|IMF|World Bank|international|global|multilateral|intergovernmental|member (states|countries)|forum|alliance|dialogue|process)\b)', False,
-    exclude=r'non-binding|not binding|not legally|Government of India|Constitution|Parliament|Act,? \d{4}|\bRBI\b|Reserve Bank'))
+    exclude=r'non-binding|not binding|not legally|not create any binding|Constitution|Parliament|Act,? \d{4}|\bRBI\b|Reserve Bank'))
 tricks.append(statement_trick('soft-ir', 'International bodies: encourage / promote / influence is correct',
     'Statements saying a body or treaty encourages, promotes, influences or aims to do something are usually correct.',
     r'(?=[^.]*\b(convention|treaty|agreement|protocol|accord|declaration|summit|charter|United Nations|UN|UNEP|UNDP|UNESCO|UNFCCC|WTO|IMF|World Bank|international|global|multilateral|intergovernmental|member (states|countries)|forum|alliance|dialogue|process)\b)[^.]*\b(encourag|promot|influenc|inspir|facilitat|aims? to|seeks? to|voluntary|non-binding|advisory|recommend)\w*|\b(encourag|promot|influenc|inspir|facilitat|aims? to|seeks? to|voluntary|non-binding|advisory|recommend)\w*(?=[^.]*\b(convention|treaty|agreement|protocol|accord|declaration|summit|charter|United Nations|UN|UNEP|UNDP|UNESCO|UNFCCC|WTO|IMF|World Bank|international|global|multilateral|intergovernmental|member (states|countries)|forum|alliance|dialogue|process)\b)', True,
@@ -462,6 +470,10 @@ tricks.append(statement_trick('soft-ir', 'International bodies: encourage / prom
 
 
 def favourite(q):
+    if re.search(r'\bnot (correct|true|correctly)\b|\bincorrect\b', q['stem'], re.I):
+        return None   # the answer is the wrong statement: a name in it says nothing about the name being the answer
+    if any(len(o.split()) > 8 for o in q['options']):
+        return None   # full-sentence options: a port or a ruler named inside a sentence is not that name being the answer
     hits = [k for k, o in enumerate(q['options']) if re.search(r'\bports?\b|akbar|ashoka|asoka|vijay?anagar', o, re.I)]
     return hits[0] if len(hits) == 1 else None
 
@@ -469,7 +481,7 @@ def favourite(q):
 tricks.append(q_trick('favourites', 'UPSC favourites: ports, Akbar, Ashoka, Vijayanagara',
     'At 50:50, an option naming a port, Akbar, Ashoka or Vijayanagara is more often right.',
     [(q, favourite(q)) for q in qs if single(q)],
-    note='Tested on single-answer questions where exactly one option names one of these. Picking any of the four options at random is right 25% of the time.'))
+    note='Tested on single-answer questions with short options (eight words or fewer) where exactly one option names one of these, leaving out “which is not correct” questions, where the answer is the wrong statement. Picking any of the four options at random is right 25% of the time.'))
 tricks.append(statement_trick('motto-theme', 'Mottos and themes are usually wrong',
     'Statements giving the motto, theme or slogan of a scheme, event or body are usually wrong.',
     r'\b(motto|theme|slogan|tagline|tag line|mascot)\b', False))
@@ -496,9 +508,12 @@ found = [
         'A statement that quotes a percentage (a share, a growth rate, a target) is usually wrong.',
         r'(\d[\d.,·]*\s*|\b(one|two|three|four|five|ten|fifty|hundred)\s+)(%|per ?cent\b|percent\b)', False),
     statement_trick('membership', 'Membership claims lean wrong',
-        'People say a claim that a country is a member of, party to or signatory of a group or treaty is usually wrong. In the PYQs it was not: such claims were true about as often as they were false.',
-        r'\b(is|are|was|were|became|become|not|been) (now )?(a |an |the )?(founding |full |permanent |non-permanent |associate )?(member|members|signator(y|ies)|party|parties|observer)s? ((states|countries|nations) )?(of|to|in)\b|\bratified\b|\bsignatory\b', False,
+        'People say a claim that a country is a member of, party to or signatory of a group or treaty (or that all UN members signed it) is usually wrong. In the PYQs it was not: such claims were true about as often as they were false.',
+        r'\b(is|are|was|were|became|become|not|been) (now )?(a |an |the )?(founding |full |permanent |non-permanent |associate )?(member|members|signator(y|ies)|party|parties|observer)s? ((states|countries|nations) )?(of|to|in)\b|\bratified\b|\bsignator(y|ies)\b|\bbecomes a member\b|\bjoined [^.]{0,40}\bas a member\b|\b(includes|signed by) all the member (countries|states|nations)\b|\bparticipates as (an )?observer\b', False,
         exclude=r'\b(legislature|house|parliament|assembly|lok sabha|rajya sabha|council of ministers|committee|bench)\b|member (states|countries) (take|must|shall)'),
+    statement_trick('acts', 'Statements that name an Act are usually right',
+        'People say a statement that cites an Act (the Forest Rights Act, 2006; the RTE Act) is usually right, because the examiner copies the law. In the PYQs it was not: such statements were right about as often as any statement.',
+        r'(?-i:\bActs?\b)', True, exclude=r'(?-i:\bAct East\b)'),
     statement_trick('superlatives', 'Firsts and superlatives are risky',
         'Statements claiming the first, largest, highest, longest or "world\'s" are wrong far more often than an average statement.',
         r"\b(first|largest|highest|biggest|longest|oldest|smallest|lowest|most populous|tallest)\b|\bworld's (first|largest|highest|biggest|longest|oldest|smallest|deepest|tallest|youngest|fastest)\b", False,
@@ -509,7 +524,7 @@ found = [
         exclude=r'\bincluding the (Prime Minister|President|Governor|Chief Minister|Speaker)\b'),
     statement_trick('helps', 'Statements that say something "helps" are correct',
         'A statement that something helps (helps in, helps to) do something is usually correct: a modest claim of benefit is hard to make false.',
-        r'(?<!self-)(?<!taking )\bhelps?\b', True),
+        r'(?<!self-)(?<!taking )(?<!\bto )\bhelps?\b', True),
     statement_trick('cannot', '"Cannot" statements lean wrong',
         'A statement that something cannot be done or cannot happen is wrong more often than an average statement.',
         r"\b(cannot|can not|can't)\b", False),
@@ -555,43 +570,56 @@ tricks.append(pn)
 
 # ------------------------------------------------- more tricks aspirants use (from shared notes), tested the same way
 more = [
-    statement_trick('origin', '"Originated from" claims are wrong',
-        'A statement that a concept, body or practice originated in one place or source is usually wrong; most things have a longer, messier history.',
-        r'\b(originated|originates|originate)( and developed)? (in|from|at|with)\b|\b(traces?|traced) (its|their) origins?\b|\b(has|have|had) (its|their) origins? in\b|\bfirst emerged\b|\bwas born out of\b', False,
-        exclude=r'\b(river|rivers|tributary|stream)\b'),
+    statement_trick('origin', 'Fixing where something began: "originated in", "introduced by", "founder of"',
+        'A statement that pins the beginning of something on one place, source, person or event (it originated in, is Buddhist in origin, was introduced by, X was the founder of) is usually wrong: '
+        'most things have a longer, messier history, so a single neat starting point is an extreme claim.',
+        r'\b(originated|originates|originate)( and developed)? (in|from|at|with)\b|\b(traces?|traced) (its|their) origins?\b|\b(has|have|had) (its|their) origins? in\b'
+        r'|\b\w+ in origin\b|\bancient indigenous\b|\bfirst emerged\b|\bwas born out of\b|\bintroduc(e|ed|es|tion of)\b|\bfounder of\b|\bfounded by\b|\binvent(ed|or of)\b', False,
+        # a Bill or motion "introduced" in a House is procedure, not a beginning; so are genes introduced into cells and plans to introduce something
+        exclude=r'\b(river|rivers|tributary|stream)\b|\b(bill|motion|amendment|resolution)s?\b[^.]{0,30}\bintroduc|\bintroduc\w*( of)? (a |an |the )?(\w+ )?(bill|motion)\b'
+                r'|\bcan be introduced in the cells\b|\bintroducing new\b|\bconcern\b|\broadmap for the introduction\b'),
     statement_trick('connectors', 'Half-true statements joined by while / but / therefore',
         'A statement that joins two facts with while, but, whereas, unlike or therefore often has a correct first half and a wrong second half.',
         # "recently" on its own dates one fact and joins nothing; "thus exhibiting" only describes the same fact
         r'\b(while(?! \w+ing\b)|whereas|but|unlike|and therefore|therefore|hence|thus(?! \w+ing\b)|till recently|until recently)\b', False,
         exclude=r'\bnot (\w+ ){0,2}\w+,? but\b|\b\w+est but \w+est\b|\bnot\b[^,.]{0,40}, but only\b|\bnot\b[^,.]{0,40} but only\b'),
     statement_trick('contemporaries', 'History: "were contemporaries" is wrong',
-        'Claims that two historical figures were contemporaries, or one was the teacher or student of the other, are usually wrong.',
-        r'\bcontemporar(y|ies)\b|\b(disciple|student|teacher|guru) of\b', False),
+        'Claims that two historical figures were contemporaries, that one was the teacher or student of the other, or that an event happened during the reign of a particular ruler, are usually wrong: UPSC shifts events to the wrong reign.',
+        r'\bcontemporar(y|ies)\b|\b(disciple|student|teacher|guru) of\b|\bduring the reign of\b', False),
     statement_trick('imf-world-bank', 'Credited to the IMF or World Bank: check it',
         'A statement that credits an initiative, report or body to the IMF or the World Bank (launched, hosted or run by it) is often wrong: many are run by other bodies.',
         r'\b(launched|hosted|run|set up|founded|established|initiative|arm|aegis|programme|project|agency|body|organ|unit|part) (of|by|under|within) (the )?[^.]{0,40}?\b(IMF|International Monetary Fund|World Bank|IBRD|IDA)\b', False),
     statement_trick('un-credit', 'Initiatives credited to the UN are suspect',
         'A specific index, report, database or initiative credited to the UN or a UN agency is often wrong; many are run by other bodies.',
-        r'\b(launched|initiated|published|released|hosted|run|set up|created|founded|established|initiative|bureau|agency|body|programme|project|organ|unit|arm)\b '
-        r'(by|of|under|within) (the )?(UN|UNEP|UNDP|UNESCO|UNICEF|UNCDF|UNFCCC|UNCTAD|UN-Habitat|United Nations( \w+ Programme)?)\b(?! (Climate|General Assembly|Conference|members))', False),
+        r'\b(launched|initiated|published|released|hosted|run|set up|created|founded|established|declared|issued|initiative|bureau|agency|agencies|body|programme|project|organ|unit|arm|aegis)\b '
+        r'(by|of|under|within) (the )?(UN|UNEP|UNDP|UNESCO|UNICEF|UNCDF|UNFCCC|UNCTAD|UN-Habitat|FAO|Food and Agriculture Organi[sz]ation|United Nations( \w+ Programme)?)\b(?! (Climate|General Assembly|Conference|members))'
+        r'|\b(the )?UN-Habitat monitors\b', False),
     statement_trick('rbi-sebi', 'RBI and SEBI roles are swapped',
-        'A statement about who regulates, supervises or registers something, RBI or SEBI, is often wrong: UPSC swaps the two (credit rating agencies and BRSR reports come under SEBI, not RBI).',
-        r'\b(regulat\w*|supervis\w*|registered with|register with|mandates?|governed by|under the (control|purview)|oversees?)\b[^.]{0,60}\b(RBI|Reserve Bank|SEBI|Securities and Exchange Board)\b|\b(RBI|Reserve Bank|SEBI|Securities and Exchange Board)\b[^.]{0,40}\b(regulat\w*|supervis\w*|mandates?|registers?|oversees?)\b', False),
+        'A statement about what RBI or SEBI regulates, issues, runs or chairs is often wrong: UPSC swaps the bodies (credit rating agencies and BRSR reports come under SEBI, not RBI; CDSL was promoted by BSE and banks, not RBI).',
+        r'\b(regulat\w*|supervis\w*|registered with|register with|mandates?|governed by|under the (control|purview)|oversees?)\b[^.]{0,60}\b(RBI|Reserve Bank|SEBI|Securities and Exchange Board)\b|\b(RBI|Reserve Bank|SEBI|Securities and Exchange Board)\b[^.]{0,40}\b(regulat\w*|supervis\w*|mandates?|registers?|oversees?)\b'
+        r'|\b(issued|promoted|managed|run|operated) by (the )?(RBI|Reserve Bank|SEBI)\b|\bplatform of the (RBI|Reserve Bank)|\bGovernor of (the )?RBI is the Chairman\b|\b(Reserve Bank of India|RBI|SEBI) manages\b', False),
 ]
 
 
+def _toks(o):
+    return collections.Counter(re.findall(r"[a-z0-9]+(?:'[a-z]+)?", o.lower()))
+
+
 def twins(q):
-    """the two options most alike in wording, if clearly alike"""
-    best = (0, None)
+    """a mirror pair: two options worded the same except for one swapped element (Arctic / Antarctic, easy / tight money,
+    increase / slow down the speed), whose shared wording the other two options do not have. Only when exactly one such pair exists:
+    if every option follows the same pattern (Lok Sabha / Rajya Sabha x simple / special majority), no pair stands out."""
+    pairs = []
     for i in range(4):
         for j in range(i + 1, 4):
-            a, b = words(q['options'][i]), words(q['options'][j])
-            if len(a) < 2 or len(b) < 2:
+            a, b = _toks(q['options'][i]), _toks(q['options'][j])
+            x, y, same = sum((a - b).values()), sum((b - a).values()), sum((a & b).values())
+            if same < 2 or x + y == 0 or max(x, y) > 2 or same < 2 * max(x, y):
                 continue
-            jac = len(a & b) / len(a | b)
-            if jac > best[0]:
-                best = (jac, (i, j))
-    return best[1] if best[0] >= 0.6 else None
+            common = a & b
+            if all(sum((common & _toks(q['options'][m])).values()) <= sum(common.values()) / 2 for m in range(4) if m not in (i, j)):
+                pairs.append((i, j))
+    return pairs[0] if len(pairs) == 1 else None
 
 
 tw = [(q, twins(q)) for q in qs if single(q)]
@@ -599,8 +627,10 @@ tw = [(q, p) for q, p in tw if p]
 tw_held = [(q, p) for q, p in tw if ANS[q['answer']] in p]
 tw_rate = len(tw_held) / len(tw) if tw else 0
 more.append({'id': 'mirror-options', 'title': 'Two look-alike options: one of them is the answer', 'unit': 'questions',
-    'claim': 'When two options are worded almost the same (or exactly opposite), the answer is usually one of those two.',
-    'note': 'Tested on single-answer questions where two options share at least 60% of their words. Picking one of two options at random is right 50% of the time.',
+    'claim': 'When two options are the same except for one swapped word (Arctic / Antarctic Circle, easy / tight money policy) and the other two options are worded differently, the answer is usually one of that pair.',
+    'note': 'Tested on single-answer questions where exactly one pair of options differs by one swapped word or phrase, and the other two options do not share the pair’s wording. '
+            'If all four options follow one pattern (Lok Sabha / Rajya Sabha by simple / special majority), no pair stands out and the trick does not apply. '
+            'Picking one of two options at random is right 50% of the time.',
     'predicts': 'one of the pair', 'n': len(tw), 'held': len(tw_held), 'failed': len(tw) - len(tw_held), 'rate': pct(len(tw_held), len(tw)),
     'base': 50.0, 'verdict': verdict(tw_rate, 0.5, len(tw)), 'by_subject': [],
     'examples_held': [{'q': q['id'], 'year': q['year'], 'text': q['stem'].split('\n')[0][:200], 'option': f"{q['options'][p[0]]} / {q['options'][p[1]]}", 'right': True}
@@ -834,7 +864,7 @@ def term_q(q):
 
 
 term = q_trick('term-a', 'Term questions: option (a) is right more often',
-    'In "what does this term mean" questions with four explanatory options (like "\'Aerial metagenomics\' best refers to…"), option (a) is the answer more often than any other.',
+    'In questions on what a term, concept or scheme means or is for, with four explanatory options (like "\'Aerial metagenomics\' best refers to…"), option (a) is the answer more often than any other.',
     [(q, 0) for q in qs if term_q(q)],
     note='Tested on single-answer questions about a term, concept or scheme where every option is a full sentence. Picking any of the four options at random is right 25% of the time.')
 tq = [q for q in qs if term_q(q)]
@@ -858,7 +888,7 @@ INITIALS = re.compile(r"\b(?:[A-Z]\.\s?){1,3}[A-Z][a-z]{2,}")
 DETAIL = re.compile(r"\b\d{1,2}(?:st|nd|rd|th)?\s(?:January|February|March|April|May|June|July|August|September|October|November|December)\b"
                     r"|\b(?:January|February|March|April|May|June|July|August|September|October|November|December),?\s\d{4}"
                     r"|\b(?:Act|Rules|Convention|Protocol|Agreement),?\s(?:of\s)?\d{4}"
-                    r"|(?<=[a-z,]\s)[A-Z][a-z]+(?:\s[A-Z][a-z]+){2,}\b(?!\s[A-Z])(?<!Judges)(?<!Banks)(?<!Price)(?<!Product)(?<!Legislative Assembly)(?<!Securities)(?<!Ratio)(?<!Rate)(?<!Index)(?<!Bonds)(?<!Societies)(?<!Institutions)(?<!Bodies)(?<!Countries)(?<!Women)(?<!Groups)(?<!Committees)(?<!Commissions)(?<!Investors)(?<!Governors)(?<!Systems)(?<!Material)(?<!Network)(?<!Test)(?<!Conferences)(?<!Classes)(?<!Trusts)(?<!Elements)(?<!Facility)(?<!Region)(?<!Tournament)")
+                    r"|(?<=[a-z,]\s)[A-Z][a-z]+(?:\s[A-Z][a-z]+){2,}\b(?!\s[A-Z])(?<!Judges)(?<!Banks)(?<!Price)(?<!Product)(?<!Legislative Assembly)(?<!Securities)(?<!Ratio)(?<!Rate)(?<!Index)(?<!Bonds)(?<!Societies)(?<!Institutions)(?<!Bodies)(?<!Countries)(?<!Women)(?<!Groups)(?<!Committees)(?<!Commissions)(?<!Investors)(?<!Governors)(?<!Systems)(?<!Material)(?<!Network)(?<!Test)(?<!Conferences)(?<!Classes)(?<!Trusts)(?<!Elements)(?<!Facility)(?<!Region)(?<!Tournament)(?<!Development)(?<!Protection)")
 REGEX['detail-names'] = DETAIL
 det_hits = [x for x in S if x['q'] not in NOT_FACTS and DETAIL.search(x['text'])]
 init_hits = [x for x in S if INITIALS.search(x['text'])]
@@ -1055,7 +1085,7 @@ SIMPLE = {
     'pair-count': 'In match-the-pairs, usually about two pairs are right',
     'endemic': '“Found only in” or “native to” is usually wrong',
     'best-describes': '“Which best describes”: pick the broader answer',
-    'counter-question': '“Does not contain X”: check the opposite',
+    'counter-question': '“There is no X”: check the opposite',
     'odd-one-history': 'History: the least-known option is not the answer',
     'trend-words': '“Steadily rising” or “always falling” is wrong',
     'polity-offices': 'PM / President / Governor mix-ups: not a useful sign',
@@ -1070,15 +1100,16 @@ SIMPLE = {
     'word-association': 'Same word in question and option: not a useful sign',
     'percentages': 'Statements with percentages are usually wrong',
     'membership': '“X is a member of Y”: no clear lean',
+    'acts': 'A statement that names an Act: no clear lean',
     'superlatives': '“First”, “largest”, “highest”: not a useful sign',
     'examples': 'Statements with “such as” are often right',
-    'origin': '“Originated in” is often wrong',
+    'origin': '“Originated in”, “introduced by”, “founder of”: often wrong',
     'connectors': 'Two facts joined by “while” or “but”: often wrong',
-    'contemporaries': '“Lived at the same time” is often wrong',
+    'contemporaries': '“Lived at the same time”, “during the reign of”: often wrong',
     'imf-world-bank': 'Something credited to the IMF or World Bank: check it',
-    'un-credit': 'Something credited to the UN: check it',
-    'rbi-sebi': 'Who regulates it, RBI or SEBI: a common swap',
-    'mirror-options': 'Two options that look alike: not a useful sign',
+    'un-credit': 'Something credited to the UN: often wrong',
+    'rbi-sebi': 'What RBI or SEBI regulates, issues or runs: often wrong',
+    'mirror-options': 'Two options that differ by one word: the answer is often one of them',
     'eu': 'European Union as the answer',
     'tech-all': 'Uses of a new technology: “all of them” is often right',
     'option-count-3': 'A statement in 3 of the 4 options is probably right',
@@ -1087,7 +1118,7 @@ SIMPLE = {
     'pairs-coin': 'Matched pairs are right only half the time: check each',
     'shortest-option': 'The shortest option: a tiny edge',
     'odd-option': 'The option that looks different or least familiar is a trap',
-    'term-a': '“What does this term mean?”: (a) is right a bit more often',
+    'term-a': '“What is this term or scheme about?”: (a) is right a bit more often',
     'helps': 'Statements saying something “helps” are usually right',
     'cannot': '“Cannot” statements lean wrong',
     'places-none': 'Matching places: “none” is often the answer',
@@ -1206,9 +1237,19 @@ def per_period(keys, ok):
     return out
 
 
+# tricks whose pattern needs the whole sentence to decide (a global body and a soft verb, say): highlight only the key words
+CLUE_WORDS = {
+    'binding': rx(r'\b(legally )?(non-)?binding\b'),
+    'soft-ir': rx(r'\b(encourag|promot|influenc|inspir|facilitat|aims? to|seeks? to|voluntary|non-binding|advisory|recommend)\w*'),
+    'imf-world-bank': rx(r'\b(IMF|International Monetary Fund|World Bank)\b'),
+    'un-credit': rx(r'(?-i:\b(United Nations( [A-Z]\w+)*|UN( [A-Z]\w+)*|UNEP|UNESCO|UNDP|UNFCCC)\b)'),
+    'rbi-sebi': rx(r'\b(RBI|Reserve Bank( of India)?|SEBI|Securities and Exchange Board( of India)?)\b'),
+}
+
+
 def clue(tid, text):
     """the words in this statement that set the trick off, as written (empty for tricks without a word pattern)"""
-    pat = REGEX.get(tid) or globals().get('MARK', {}).get(tid)
+    pat = CLUE_WORDS.get(tid) or REGEX.get(tid) or globals().get('MARK', {}).get(tid)
     if not pat:
         return []
     out = []
@@ -1804,6 +1845,7 @@ PLAIN = {
  'exact-data': ('Exact years, dates and counts → lean slightly wrong',
    ['Exact years, dates and counts (like 1856, 13 elements or 1,200 km) are true about half the time, less often than the 62% of all statements.',
     'Treat a precise number as a reason to check, not as proof that the statement is false: it was right about as often as it was wrong.',
+    'Watch for two parallel statements with swapped numbers: in 2025 the Kho Kho World Cup finals had the men’s and women’s scores exchanged (men won 54-36, women 78-40), so both were wrong. This exact swap shows up only once in 2011–2026, so it is not a rule.',
     'Percentages lean wrong much more clearly. See “Statements with percentages are usually wrong”.']),
  'range-data': ('“About”, “up to” numbers → not safe (trap)',
    ['Don’t assume a statement is true because it says about, nearly, up to or around.',
@@ -1822,9 +1864,10 @@ PLAIN = {
  'best-describes': ('Definitions: the broader option',
    ['In “which best describes” questions, compare how wide each option is.',
     'The broadest, most carefully worded option was the answer in 8 of 15 such questions, against 25% for a random pick: a hint, not a rule. Rule out what you can first.']),
- 'counter-question': ('“Does not contain X” → check the opposite',
-   ['Flip the statement around and ask whether the opposite is true.',
-    'Too few cases to be sure; use it as a hint only.']),
+ 'counter-question': ('“There is no X” → check the opposite',
+   ['Look for a statement that says something is absent: “there is no…”, “has no…”, “contains no…”, “is free of…”.',
+    'Flip it and ask: can I think of one example? “There are no parables in Upanishads” and “There is no National Seeds Policy” were wrong because one example exists.',
+    'Rules written into law are the exception: “The Rajya Sabha has no power to reject a Money Bill” is true. Lean false on facts about the world, not on legal rules you know.']),
  'odd-one-history': ("History: the rarest option → trap; look for a real odd one out",
    ["Don’t pick an option just because you have seen it least often. That was never the answer in 12 questions.",
     "Look instead for a real odd one out: one option that differs on a fact you know, such as country, region or period. In 2025 Q18, Delhi, Gwalior and Ujjain are in India today and Lahore is not. Lahore was the answer.",
@@ -1869,34 +1912,43 @@ PLAIN = {
     'Mark it as probably false.',
     'Cut the options that call it correct, unless you know the figure.',
     'This is about percentages only. Years, dates and counts are no clue either way.']),
- 'membership': ('“X is a member of Y” → often false',
-   ['Look for claims that a country is a member of a group.',
-    'Too few cases to be sure; use it as a hint.']),
+ 'acts': ('Names an Act → no clear lean',
+   ['Statements that cite an Act (“as per the RTE Act”, “the Forest Rights Act, 2006 allows…”) were right about as often as any statement.',
+    'The examiner changes what the Act says just as freely as any other fact. Check the provision itself; don’t trust a statement because it quotes a law.']),
+ 'membership': ('“X is a member of Y” → no clear lean',
+   ['Claims that a country is a member, party or signatory (India joined X as a member, signed by all UN members) were right about as often as wrong.',
+    'Too few cases to be sure; check the fact rather than lean either way.']),
  'superlatives': ('“First”, “largest”, “highest” → not a clue',
    ['Superlatives were true about as often as any statement.',
     'Judge them on facts.']),
  'examples': ('Statements with “such as” → often true',
    ['Look for such as, including, for example.',
     'Too few cases to be sure; lean true only when stuck.']),
- 'origin': ('“Originated in” → often false',
-   ['Use it only on a claim about where or from what something began, such as “Dhrupad originated in…”.',
-    'Too few cases to be sure; use it as a hint.']),
+ 'origin': ('Pinning down where something began → often false',
+   ['Look for a statement that fixes the start of something on one source: “originated in”, “is Buddhist in origin”, “was introduced by”, “X was the founder of”.',
+    'A single neat beginning is an extreme claim, like “only”: most practices, ideas and bodies grew out of something older. “The concept of Stupa is Buddhist in origin” (2023) was wrong: stupas began as burial mounds before the Buddha. '
+    '“The arrival of Babur led to the introduction of gunpowder in the subcontinent” (2015) was wrong: gunpowder was known in India before him. “Dhrupad originated in the Rajput kingdoms” (2012) was wrong too.',
+    'Lean false unless you know the origin for sure. A Bill or motion “introduced” in a House is procedure, not an origin claim: the trick does not apply to it.']),
  'connectors': ('Two facts joined by “while” / “but” → often false',
    ['Look for one statement made of two facts joined by while, but, whereas, unlike or therefore.',
     'Check each half separately: often one half is wrong.',
     'If either half looks off, mark the statement false.']),
- 'contemporaries': ('“Were contemporaries” → often false',
-   ['Too few cases to be sure; use it as a hint.']),
+ 'contemporaries': ('“Were contemporaries”, “during the reign of” → often false',
+   ['Look for a claim that ties two people, or an event and a ruler, to the same time: “were contemporaries”, “disciple of”, “it was during the reign of X that…”.',
+    'Check the dates: UPSC often moves an event to a neighbouring reign (Taimur’s invasion put under Muhammad bin Tughluq instead of Nasir-ud-din Mahmud). Too few cases to be sure; use it as a hint.']),
  'imf-world-bank': ('Credited to the IMF or World Bank → check',
    ['Look for an initiative, report or body said to be launched, hosted or run by the IMF or World Bank.',
     'Ask who really runs it. Too few cases to be sure; use it as a hint.']),
- 'un-credit': ('Initiative credited to the UN → check',
-   ['Too few cases to be sure; use it as a hint.']),
- 'rbi-sebi': ('Who regulates it: RBI or SEBI → check',
-   ['Look for a statement that RBI or SEBI regulates, supervises or registers something.',
-    'Ask whether it is a banking matter (RBI) or a securities-market matter (SEBI). Too few cases to be sure; use it as a hint.']),
- 'mirror-options': ('Two look-alike options → not a clue',
-   ['Two options that look almost the same are not more likely to hold the answer.']),
+ 'un-credit': ('Something credited to the UN → often false',
+   ['Look for an index, report, mark, summit or day said to be run, issued or held by the UN or a UN agency (“under the aegis of the United Nations”, “issued by the FAO”).',
+    'Ask who really runs it: AGMARK is India’s own mark, the Nuclear Security Summits were US-led. Lean false unless you know the UN link.']),
+ 'rbi-sebi': ('What RBI or SEBI does → often false',
+   ['Look for a statement that RBI or SEBI regulates, supervises, registers, issues, runs or chairs something.',
+    'Ask whether it is a banking matter (RBI) or a securities-market matter (SEBI), and whether that body really does it. Lean false when unsure.']),
+ 'mirror-options': ('Two options differ by one word → the answer is often one of them',
+   ['Look for two options that are the same except for one swapped word: Arctic / Antarctic Circle, easy / tight money policy, ultraviolet / infrared part of the radiation.',
+    'Check the other two options: if they are worded differently, the examiner probably built the pair around the answer. Narrow down to that pair, then decide.',
+    'If all four options follow one pattern (Lok Sabha / Rajya Sabha by simple / special majority), no pair stands out: don’t use it.']),
  'eu': ('European Union as the answer',
    ['Too few cases to be sure; don’t rely on it.']),
  'tech-all': ('Uses of a new technology: “all of them” leans right',
@@ -1941,8 +1993,8 @@ PLAIN = {
    ['Use it on questions that pair places with a country, river or news reason, or ask how many listed places fit.',
     'Check the pairs you know. If each one you know is wrong, “none” is the likely answer.',
     'Few PYQs to go on: use it when stuck, not over what you know.']),
- 'term-a': ('“What does this term mean?” → (a) leans right',
-   ['Use it on questions like “‘Aerial metagenomics’ best refers to…” where all four options are full sentences.',
+ 'term-a': ('“What is this term or scheme about?” → (a) leans right',
+   ['Use it on questions that ask what a term, concept or scheme means, does or is for (like “‘Aerial metagenomics’ best refers to…” or “what is the implication of…”), where all four options are full sentences.',
     'First cut the options you know are wrong.',
     'If you are stuck and (a) is still in, pick (a).']),
  'past-answer': ('An option that was an earlier PYQ’s answer → leans right',
@@ -2007,7 +2059,7 @@ def flag_item(qid, pred, tid=None, words=None):
     item = {'q': qid, 'flags': sorted(pred), 'says': {str(i): v for i, v in pred.items()}}
     if r.get('neg'):
         item['neg'] = True
-    pat = words or REGEX.get(tid) or MARK.get(tid)
+    pat = words or CLUE_WORDS.get(tid) or REGEX.get(tid) or MARK.get(tid)
     if pat:
         texts = r.get('texts') or [t for t, _ in r.get('items', [])]
         marks = {str(i): sorted({m.group(0) for m in pat.finditer(texts[i])}) for i in pred if i < len(texts)}

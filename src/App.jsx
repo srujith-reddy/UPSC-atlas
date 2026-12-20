@@ -50,7 +50,7 @@ const NAV = [
     ['/prelims/pyq', 'Previous year questions', 'GS + CSAT, tests and sub-topic sets'],
     ['/prelims/practice', 'Practice games', 'Map games and Polity Recall'],
     ['/prelims/active-recall', 'Active Recall', 'Chapter-wise self-test'],
-    ['/prelims/tricks', 'Elimination tricks', '48 tricks tested on PYQs'],
+    ['/prelims/tricks', 'Elimination tricks', '49 tricks tested on PYQs'],
     ['/prelims/planner', 'Syllabus tracker & planner', 'Status, revisions, daily plan'],
     ['/prelims/syllabus', 'Syllabus', 'Prelims and Mains, paper by paper'],
   ] },

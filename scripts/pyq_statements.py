@@ -28,7 +28,7 @@ def items(stem):
         m = re.match(r'^(\d{1,2})[.)]\s+(.*)', l)
         r = re.match(r'^(I{1,3}|IV|V|VI{0,2})[.)]\s+(.*)', l)
         if m:
-            arabic[int(m.group(1))] = m.group(2).strip()
+            arabic[int(m.group(1))] = m.group(2).strip().lstrip(': ').strip()   # '1. : R.N. Malhotra Committee : …' (a Sl. No. column)
         elif r:
             roman[ROMAN[r.group(1)]] = r.group(2).strip()
         elif not arabic and not roman:
