@@ -151,7 +151,9 @@ export default function App() {
           ))}
           {focusable && <FocusButton on={focus} toggle={toggleFocus} />}
           <ThemeSwitch />
-          <Link to="/account" className="topnav__link topnav__account">{user ? <><span className="topnav__long">My progress</span><span className="topnav__short">Progress</span></> : 'Sign in'}</Link>
+          <Link to="/account" className={`topnav__link topnav__account${user ? ' is-user' : ''}`}>{user
+            ? <><span className="topnav__avatar" aria-hidden>{(user.name || user.email || '?').trim()[0].toUpperCase()}</span><span className="topnav__long">My progress</span><span className="topnav__short">Progress</span></>
+            : 'Sign in'}</Link>
           <MenuButton open={menu} toggle={() => setMenu((m) => !m)} />
         </nav>
         {menu && (

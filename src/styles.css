@@ -1981,7 +1981,19 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
 .tp-study.is-nomap { grid-template-columns: minmax(0, 960px); }
 
 /* ------------------------------------------------------------------ accounts */
-.topnav__account { color: var(--accent-2); }
+/* account button: a bordered pill; signed in it carries the user's initial */
+.topnav .topnav__account {
+  display: inline-flex; align-items: center; gap: 8px; margin-left: 4px; padding: 6px 16px;
+  border-radius: 999px; border: 1px solid var(--line-2); background: var(--surface);
+  color: var(--text); font-weight: 600; white-space: nowrap;
+  transition: border-color 0.15s, background 0.15s, box-shadow 0.15s;
+}
+.topnav .topnav__account:hover { border-color: color-mix(in srgb, var(--accent) 55%, var(--line-2)); background: var(--surface-2); box-shadow: 0 4px 14px -8px color-mix(in srgb, var(--accent) 70%, transparent); }
+.topnav .topnav__account.is-user { padding: 4px 14px 4px 4px; }
+.topnav__avatar {
+  display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; flex: none;
+  font-size: 12px; font-weight: 700; color: #03140d; background: linear-gradient(135deg, #34d399, #0ea5e9);
+}
 .account { max-width: 1040px; padding-block: clamp(20px, 5vh, 56px) 64px; }
 .account [role="alert"] { margin: 0; }
 .account__form { display: grid; gap: 14px; margin: 18px 0 0; }
@@ -2163,6 +2175,12 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
 }
 .topnav__short { display: none; }
 @media (max-width: 400px) { .topnav__long { display: none; } .topnav__short { display: inline; } }
+/* tablets: all the links are still in the bar, so the account pill uses the short label */
+@media (min-width: 721px) and (max-width: 960px) {
+  .topnav__long { display: none; } .topnav__short { display: inline; }
+  .topnav > .topnav__link:not(.topnav__account), .topnav__item > .topnav__link { padding-inline: 9px; }
+}
+@media (min-width: 721px) and (max-width: 800px) { .topbar .brand__name { display: none; } }
 @media (max-width: 370px) { .topnav__link { padding-inline: 3px; font-size: 11.5px; } }
 
 /* ---------- phones: the main links move into a menu, so the bar never overlaps or spills */
@@ -2173,7 +2191,9 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
   .topnav { gap: 6px; align-items: center; min-width: 0; }
   .topnav > .topnav__link:not(.topnav__account) { display: none; }
   .topnav > .topnav__item { display: none; }
-  .topnav__account { padding: 7px 10px; font-size: 13px; white-space: nowrap; }
+  .topnav .topnav__account { padding: 5px 12px; font-size: 13px; margin-left: 0; }
+  .topnav .topnav__account.is-user { padding: 3px 11px 3px 3px; gap: 6px; }
+  .topnav__avatar { width: 24px; height: 24px; font-size: 11px; }
   .topnav .theme-switch, .topnav .focus-switch { margin: 0; }
   .menu-switch {
     display: grid; place-items: center; width: 36px; height: 36px; flex: none; padding: 0;
