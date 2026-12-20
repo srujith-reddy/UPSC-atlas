@@ -13,7 +13,7 @@ const CONTENT = {
       { label: 'Previous year questions', to: '/prelims/pyq', note: 'GS + CSAT', icon: 'questions',
         text: 'Filter by year, subject and topic, practise with answers, or take a timed test marked the UPSC way.' },
       { label: 'Elimination tricks', to: '/prelims/tricks', note: 'New', icon: 'target',
-        text: '50 Prelims tricks tested on every PYQ since 2011, which option was right most often, and PYQs to practise on.' },
+        text: '48 Prelims tricks tested on every PYQ since 2011, which option was right most often, and PYQs to practise on.' },
       { label: 'Active Recall', to: '/prelims/active-recall', note: 'Practice', icon: 'recall',
         text: 'Chapter-by-chapter questions to test yourself, so revision sticks instead of fading.' },
       { label: 'Practice games', to: '/prelims/practice', note: 'Timed', icon: 'play',

@@ -78,7 +78,7 @@ const OFFER = [
 
 const FACTS = [
   ['5,400+', 'Prelims PYQs, 1991–2026'],
-  ['50', 'guessing tricks tested on real keys'],
+  ['48', 'guessing tricks tested on real keys'],
   ['India + World', 'interactive maps & games'],
   ['Free', 'no sign-up to start'],
 ]

@@ -18,7 +18,7 @@ const STEPS = [
   { target: nav('/prelims'), title: 'Prelims PYQs & timed tests', icon: '📝', to: '/prelims/pyq',
     text: 'Every UPSC Prelims GS and CSAT question from 1991 to 2026 (5,400+), sorted by year, subject and topic. Practise with answers and explanations, or take a timed test marked the UPSC way, with negative marking, and review every answer afterwards.' },
   { target: nav('/prelims'), title: 'Elimination tricks, tested', icon: '🎯', to: '/prelims/tricks',
-    text: '50 popular guessing tricks, such as “statements with absolute words like only or always are wrong”, checked against every answer key since 2011: which ones work, which fail, and which option is right most often.' },
+    text: '48 popular guessing tricks, such as “statements with absolute words like only or always are wrong”, checked against every answer key since 2011: which ones work, which fail, and which option is right most often.' },
   { target: nav('/prelims'), title: 'Active Recall', icon: '🧠', to: '/prelims/active-recall',
     text: 'Chapter-wise questions that make you pull facts out of memory instead of rereading. Questions you have seen are marked, so revision picks up where you stopped.' },
   { target: nav('/prelims'), title: 'Syllabus tracker & planner', icon: '🗓️', to: '/prelims/planner',

@@ -21,7 +21,7 @@ const PAGES = [
   ['/prelims/pyq', 'UPSC Prelims previous year questions from 1991 to 2026 with answers and explanations. Filter by subject, topic and year, or take a timed test. Free.', 0.9],
   ['/prelims/pyq/questions', 'Browse UPSC Prelims PYQs from 1991 to 2026 by subject, topic and year, with the official answer and an explanation for each question.', 0.7],
   ['/prelims/pyq/test', 'Take a timed UPSC Prelims mock test built from real previous year questions, then review every answer with explanations and a topic-wise report card.', 0.7],
-  ['/prelims/tricks', 'Which UPSC Prelims guessing tricks actually work? 50 popular elimination tricks checked against every answer key from 2011 to 2026, with PYQs to practise.', 0.9],
+  ['/prelims/tricks', 'Which UPSC Prelims guessing tricks actually work? 48 popular elimination tricks checked against every answer key from 2011 to 2026, with PYQs to practise.', 0.9],
   ['/prelims/syllabus', 'The full UPSC CSE syllabus for Prelims (GS Paper I and CSAT) and Mains, laid out topic by topic so you can see what to study.', 0.7],
   ['/prelims/planner', 'Track your UPSC Prelims syllabus: tick off all 460 subtopics, see your progress by subject and count down the days to the exam.', 0.6],
   ['/prelims/active-recall', 'Active recall for UPSC Prelims: read a question, answer it in your head, then check. Polity, Geography, Ancient History and Environment, topic by topic.', 0.7],
