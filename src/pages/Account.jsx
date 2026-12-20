@@ -380,10 +380,11 @@ function MyCalendar({ uid }) {
   return <ActivityPanel days={days} extraToday={extra} error={error} />
 }
 
+// id, tab name, unit beside each number (kept short so names fit on phones), what the board counts
 const BOARDS = [
-  ['pyq', 'PYQs', 'questions answered in practice and tests', '/prelims/pyq'],
-  ['recall', 'Active Recall', 'questions viewed', '/prelims/active-recall'],
-  ['practice', 'Practice', 'points', '/prelims/practice'],
+  ['pyq', 'PYQs', 'answered', '/prelims/pyq', 'PYQs answered in practice and timed tests'],
+  ['recall', 'Active Recall', 'viewed', '/prelims/active-recall', 'Active Recall questions viewed'],
+  ['practice', 'Practice', 'points', '/prelims/practice', 'Points from map games and Polity Recall'],
 ]
 
 function Leaderboards() {
@@ -401,7 +402,7 @@ function Leaderboards() {
       .catch(() => { if (active) setFailed((x) => ({ ...x, [board]: true })) })
     return () => { active = false }
   }, [board]) // eslint-disable-line react-hooks/exhaustive-deps
-  const [, label, unit, to] = BOARDS.find(([id]) => id === board)
+  const [, label, unit, to, about] = BOARDS.find(([id]) => id === board)
   const list = rows[board]
   async function toggleHidden() {
     setBusy(true); setError('')
@@ -422,6 +423,7 @@ function Leaderboards() {
           <button key={id} type="button" role="tab" aria-selected={board === id} className={board === id ? 'is-on' : ''} onClick={() => setBoard(id)}>{name}</button>
         ))}
       </div>
+      <p className="lb__about">{about}</p>
       {error && <p className="auth__msg auth__msg--error" role="alert">{error}</p>}
       {failed[board] ? <p className="dash__empty">Leaderboards are not available yet. Your own counts above are still kept.</p>
         : !list ? <p className="dash__empty" role="status"><span className="acct-spinner" aria-hidden /> Loading…</p>
