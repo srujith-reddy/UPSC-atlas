@@ -111,7 +111,7 @@ PRACTICE_N = 24  # questions to practise per trick
 REGEX = {}  # trick id -> pattern, used to highlight the clue words in walkthroughs
 # judgment questions (ethics case studies, statements about other statements): their statements are choices, not facts,
 # so wording tricks about how facts are written don't apply. They still count in the 62% base and the option-count tricks.
-NOT_FACTS = {'2026-A-052', '2026-A-053', '2026-A-035'}
+NOT_FACTS = {'2026-A-052', '2026-A-053', '2026-A-035', '2012-A-006'}   # 2012 Q6: every item is a real DPSP; true means 'Gandhian'
 STRICK = {}  # trick id -> (pattern, exclude, subjects, predicts) for tricks that flag statements by their wording
 
 
@@ -265,7 +265,7 @@ tricks.append(statement_trick('geo-directions', 'Geography: directions and swapp
 tricks.append(statement_trick('ministries', 'Ministries and organisations are often swapped',
     'Statements naming which ministry, department or body runs a scheme or organisation are often wrong.',
     r'\b(ministry|department of|under the aegis|launched by|set up by|established by|nodal (agency|ministry)|administered by|regulated by|implemented by|comes under|functions under|under the control|is an initiative of|chaired by|headed by)\b',
-    False, exclude=r'\blaunched by (the )?(PSLV|GSLV|ISRO)|\bHead of the State|\bmarket-driven\b|\bfederal legislature\b'))
+    False, exclude=r'\blaunched by (the )?(PSLV|GSLV|ISRO)|\bHead of the State|\bmarket-driven\b|\bfederal legislature\b|\bthe first [^,.]{0,30}set up by\b|\bestablished by an Act\b|\bby an executive order\b'))
 tricks.append(statement_trick('exact-data', 'Exact numbers are wrong',
     'Statements quoting an exact figure, date or percentage are often wrong.',
     NUM_DATA, False, exclude=r'\b\d{1,3} ?[-–] ?\d{3,4} physical|\d{4} ?[–-] ?\d{2} prices|\bVoyager\b|(?-i:\bIS \d)|' + HEDGED_NUM + r'|\b(Article|Articles|Schedule|Section|Amendment|Part)\s+\d|%|per ?cent|\d+(st|nd|rd|th)\b|\bCorps\b|\bG\d+|\bG-\d+'))
@@ -310,7 +310,7 @@ for qid, r in QS.items():
     for i in range(len(its)):
         for j in range(i + 1, len(its)):
             a, b = its[i], its[j]
-            if mirror(a[0], b[0]):
+            if min(len(a[0].split()), len(b[0].split())) >= 5 and mirror(a[0], b[0]):   # whole statements, not list items like 'Hot mix asphalt'
                 contra.append({'q': qid, 'year': byid[qid]['year'], 'a': a[0], 'b': b[0], 'both_true': a[1] and b[1],
                                'one_true': a[1] != b[1]})
 c_held = [c for c in contra if not c['both_true']]
@@ -497,7 +497,7 @@ found = [
     statement_trick('superlatives', 'Firsts and superlatives are risky',
         'Statements claiming the first, largest, highest, longest or "world\'s" are wrong far more often than an average statement.',
         r"\b(first|largest|highest|biggest|longest|oldest|smallest|lowest|most populous|tallest)\b|\bworld's (first|largest|highest|biggest|longest|oldest|smallest|deepest|tallest|youngest|fastest)\b", False,
-        exclude=r'first instance|first meeting|first time|at first|first stage|first and (second|third) stages|first phase|first year|first session|first Lok Sabha|highest probability|lowest common|first schedule|first reading'),
+        exclude=r'first instance|first meeting|first time|at first|first stage|first and (second|third) stages|first phase|first year|first session|first Lok Sabha|\bwas first \w+ (at|in|by|on|during)\b|highest probability|lowest common|first schedule|first reading'),
     statement_trick('examples', 'Statements giving examples ("such as", "including") are correct',
         'A statement that lists examples with such as, including or for example is usually correct.',
         r'\b(such as|including|e\.g\.|for example|for instance)\b', True),
@@ -819,8 +819,11 @@ TERM = rx(r"(refers? to|best describes?|best reflects?|is best described|which o
 QUOTED = rx(r"[‘'\"“].{2,60}?[’'\"”]")
 
 
+WHO_Q = rx(r"\b(following launched|belongs? to|which (one )?of the following (organi[sz]ations?|countries|bodies|institutions?)|who among|which organi[sz]ation|which country)\b")   # asks for a body or person, not a meaning
+
+
 def term_q(q):
-    return (single(q) and all(len(o.split()) >= 5 for o in q['options']) and len(q['stem']) < 260
+    return (single(q) and all(len(o.split()) >= 5 for o in q['options']) and len(q['stem']) < 260 and not WHO_Q.search(q['stem'])
             and (TERM.search(q['stem']) or QUOTED.search(q['stem'])))
 
 
@@ -875,7 +878,9 @@ def longest_name(q):
     return ln.index(m) if ln.count(m) == 1 else None
 
 
-short_q = [q for q in qs if single(q) and all(len(o.split()) <= 5 for o in q['options'])]
+NOT_NAME = re.compile(r'^[\s\dA-D,.:\-–]+$|₹|\bcrores?\b')   # match codes, orders and amounts are not names
+short_q = [q for q in qs if single(q) and all(len(o.split()) <= 5 and not NOT_NAME.search(o) for o in q['options'])
+           and not re.match(r"\W*(Mr|Ms|Mrs)\.? ?'?X\b", q['stem'])]   # ethics case studies list values, not names
 ln_t = q_trick('longest-name', 'Short name options: the longest name is the answer',
     'When all four options are short names (ragas, gharanas, bonds, places), the longest one, like “Dheera Shankarabharanam” or “Jaipur-Atrauli Gharana”, is the answer.',
     [(q, longest_name(q)) for q in short_q],
