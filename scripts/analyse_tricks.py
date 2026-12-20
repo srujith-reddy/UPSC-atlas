@@ -603,7 +603,9 @@ more.append(q_trick('eu', 'The European Union is a frequent answer',
 # with an "all of them" option. General statement questions about a technology are a different thing and are left out.
 TECH_USES = ['2025-A-045', '2024-A-034', '2024-A-036', '2023-A-020', '2020-A-038', '2020-A-045', '2019-A-032', '2019-A-095',
              '2018-A-055', '2018-A-084', '2017-A-045', '2017-A-074', '2015-A-023', '2015-A-071', '2014-A-066', '2013-A-005',
-             '2012-A-014', '2013-A-096']
+             '2012-A-014', '2013-A-096',
+             # use questions whose "used / can be used / carried out" wording sits in the middle of the stem (rechecked by hand)
+             '2023-A-054', '2023-A-060', '2023-A-099', '2020-A-041', '2020-A-042', '2020-A-044', '2020-A-088']
 tech_q, tech_miss = [], []
 for qid in TECH_USES:
     q, r = byid[qid], QS[qid]
@@ -631,7 +633,7 @@ more.append({'id': 'tech-all', 'title': 'Uses of a new technology: "all of the a
     'note': f'Tested on the {tech_all} Science & Tech PYQs that ask what a technology is used for or can do and offer an "all of them" option. '
             'Picking one of four options at random is right 25% of the time.',
     'extra_line': (f'Up to 2019 “all of them” was the answer in {sum(byid[x]["year"] <= 2019 for x in tech_q)} of {sum(byid[x]["year"] <= 2019 for x in TECH_USES)} such questions; '
-                   f'from 2020 on it was the answer in {sum(byid[x]["year"] >= 2020 for x in tech_q)} of {sum(byid[x]["year"] >= 2020 for x in TECH_USES)}. UPSC now mixes real uses with made-up ones, so check each use. '
+                   f'from 2020 on it was the answer in {sum(byid[x]["year"] >= 2020 for x in tech_q)} of {sum(byid[x]["year"] >= 2020 for x in TECH_USES)}. It still works, but less often, because UPSC now mixes real uses with made-up ones (hydrogels in air-conditioning, AI transmitting power wirelessly), so check the uses you know first. '
                    f'Single statements that a technology “can” do something are a different matter: they were true {_tc["held"]} of {_tc["n"]} times ({round(_tc["rate"])}%), '
                    f'about the same as any Science & Tech statement ({round(_st_true)}%), so the word “can” alone is no clue.'),
     'predicts': 'all correct', 'n': tech_all, 'held': tech_right, 'failed': tech_all - tech_right, 'rate': pct(tech_right, tech_all),
@@ -1819,7 +1821,7 @@ PLAIN = {
  'tech-all': ('Uses of a new technology: “all of them” leans right',
    ['Use it only when the question lists uses or applications of a technology (“in which of the following can GPS be used?”).',
     'Check each use you know. If every one you know is a real use, lean towards “all of them”.',
-    'Since 2020 UPSC has mixed in made-up uses, so never pick “all” without checking the ones you know.']),
+    'Since 2020 it has worked less often, as UPSC mixes in made-up uses, so never pick “all” without checking the ones you know.']),
  'option-count-3': ('Statement in 3 of the 4 options → probably true',
    ['Look at the four options and count how many include statement 1, then 2, then 3.',
     'A statement that appears in three of the four options is probably true.',
