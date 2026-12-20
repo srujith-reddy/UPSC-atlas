@@ -157,6 +157,20 @@ export default function Tricks() {
           <div className="tkl__grid" role="tabpanel">
             {shown.map((t) => <TrickCard key={t.id} {...cardProps(t)} />)}
           </div>
+          {(() => {
+            // at the end of a section, go straight to the next one (none after the last)
+            const next = TABS.slice(TABS.findIndex((x) => x.id === tab) + 1).find((x) => inTab(x.id).length)
+            return next && (
+              <div className="tkl__nexttab">
+                <button type="button" className="btn btn--primary" onClick={() => {
+                  setTab(next.id)
+                  document.getElementById('tricks')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+                }}>
+                  Next section: {next.label} <span aria-hidden="true">→</span>
+                </button>
+              </div>
+            )
+          })()}
         </>
       ) : (
         <BySubject data={data} sorted={sorted} subject={subject} setSubject={setSubject} cardProps={cardProps} />
