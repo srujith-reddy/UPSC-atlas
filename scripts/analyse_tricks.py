@@ -111,7 +111,7 @@ PRACTICE_N = 24  # questions to practise per trick
 REGEX = {}  # trick id -> pattern, used to highlight the clue words in walkthroughs
 # judgment questions (ethics case studies, statements about other statements): their statements are choices, not facts,
 # so wording tricks about how facts are written don't apply. They still count in the 62% base and the option-count tricks.
-NOT_FACTS = {'2026-A-052', '2026-A-053', '2026-A-035', '2012-A-006'}   # 2012 Q6: every item is a real DPSP; true means 'Gandhian'
+NOT_FACTS = {'2026-A-052', '2026-A-053', '2026-A-035', '2012-A-006', '2025-A-061'}   # 2025 Q61: deficits worked out from given figures   # 2012 Q6: every item is a real DPSP; true means 'Gandhian'
 STRICK = {}  # trick id -> (pattern, exclude, subjects, predicts) for tricks that flag statements by their wording
 
 
@@ -204,7 +204,7 @@ def custom(tid, title, claim, hits, predicts, base_pool=None, note='', extra=Non
 # ------------------------------------------------------------------------------------- tricks
 EXTREME = r'\b(only|all|always|never|none|every|entirely|completely|solely|exclusively|sole|invariably|must|whatsoever)\b'
 # for the extremes trick: "every year" is a frequency, "only some" a hedge, "one and all" / "shelter for all" set phrases
-EXTREME_T = (r'\b(only(?! (some|a few)\b)|(?<!one and )(?<!shelter for )all(?! (legitimate|sentient|it contained)\b)|always|never|none'
+EXTREME_T = (r'\b(only(?! (some|a few)\b)|(?<!one and )(?<!shelter for )all(?! (legitimate|sentient|it contained|two|three|four|five|six)\b)|always|never|none'
              r'|every(?! (year|month|week|day|season|few)\b)|entirely|completely|solely|exclusively|sole|invariably|must|whatsoever'
              r'|permanently|forever|under any circumstances|at all times|without exception)\b')
 HEDGE = r'\b((?-i:may)|can|could|might|generally|usually|often|some|mostly|largely|mainly|tends? to|likely|(?:is|are|it is|it was) possible|in some)\b'
@@ -223,7 +223,7 @@ tricks.append(statement_trick('extremes', 'Extreme words make a statement wrong'
     EXTREME_T, False, exclude=r'\bcontradicts statement\b|\bnot only\b|\ball over\b|\bonly after\b|\bonly when\b|\bonly if\b|\bnext only to\b|\bamong all\b|\bof all\b|\bAll India\b'))
 tricks.append(statement_trick('soft-tone', 'Soft, general wording makes a statement correct',
     'Statements with may, can, generally, usually, often, some, mostly, largely are usually correct.',
-    HEDGE, True, exclude=r'\b(no|none of the) \w+( \w+)? (can|may|could)\b|\bcan be defined\b|\bas the case may be\b|\btakes? some time\b'))
+    HEDGE, True, exclude=r'\b(only|alone|any)\b|\ball types\b|\b(and|but) not\b|\beven (though|if) \w+ may\b|\bas the \w+ may\b|\bif some\b|\b(no|none of the) (\w+ ){0,4}(can|may|could)\b|\bcan be defined\b|\bas the case may be\b|\btakes? some time\b'))
 # "largely", "mainly", "mostly": vague amounts that can't easily be proved wrong, or a claim about which thing is the main one?
 _soft = tricks[-1]
 _lg = [x for x in S if re.search(r'\blargely\b', x['text'], re.I)]
@@ -261,13 +261,13 @@ tricks.append(statement_trick('geo-directions', 'Geography: directions and swapp
     'In geography, the examiner swaps directions (east to west, clockwise) or swaps two concepts and their descriptions.',
     r'\b(east|west|north|south|eastward|westward|northward|southward|clockwise|anti-?clockwise|counter-?clockwise|windward|leeward|equatorward|poleward)\w*\b',
     False, subjects=['Geography', 'Environment'],
-    exclude=r'\b(South|North) (Sudan|Africa|Korea|America|Asia|Pole|Island)|\b(South|North)[- ]?east(ern)? (India|Asia)|\bNortheast\b|\bWest Bengal|\b(Western|Eastern) Ghats|\bWest(ern)? (Asia|Africa|Europe)|\bEast(ern)? (Asia|Africa|Europe)|\bSouth[- ]?west monsoon|\bNorth[- ]?east monsoon|\bNorth Atlantic Drift|\bSouth China Sea|\bEast China Sea|\b(South|North) India\b|\bNorth Sea\b|\b(western|eastern|west|east) coast\b|landmasses of the Southern Hemisphere|North-Western region|south-western Indian Ocean'))
+    exclude=r'\b(South|North) (Sudan|Africa|Korea|America|Asia|Pole|Island)|\b(South|North)[- ]?east(ern)? (India|Asia)|\bNortheast\b|\bWest Bengal|\b(Western|Eastern) Ghats|\bWest(ern)? (Asia|Africa|Europe)|\bEast(ern)? (Asia|Africa|Europe)|\bSouth[- ]?west monsoon|\bNorth[- ]?east monsoon|\bNorth Atlantic Drift|\bSouth China Sea|\bEast China Sea|\b(South|North) India\b|\bNorth Sea\b|\b(western|eastern|west|east) coast\b|landmasses of the Southern Hemisphere|over the landmasses in the Northern Hemisphere|North-Western region|south-western Indian Ocean'))
 tricks.append(statement_trick('ministries', 'Ministries and organisations are often swapped',
     'Statements naming which ministry, department or body runs a scheme or organisation are often wrong.',
     r'\b(ministry|department of|under the aegis|launched by|set up by|established by|nodal (agency|ministry)|administered by|regulated by|implemented by|comes under|functions under|under the control|is an initiative of|chaired by|headed by)\b',
     False, exclude=r'\blaunched by (the )?(PSLV|GSLV|ISRO)|\bHead of the State|\bmarket-driven\b|\bfederal legislature\b|\bthe first [^,.]{0,30}set up by\b|\bestablished by an Act\b|\bby an executive order\b'))
 tricks.append(statement_trick('exact-data', 'Exact numbers are wrong',
-    'Statements quoting an exact figure, date or percentage are often wrong.',
+    'Statements quoting an exact year, date or count lean slightly wrong.',
     NUM_DATA, False, exclude=r'\b\d{1,3} ?[-–] ?\d{3,4} physical|\d{4} ?[–-] ?\d{2} prices|\bVoyager\b|(?-i:\bIS \d)|' + HEDGED_NUM + r'|\b(Article|Articles|Schedule|Section|Amendment|Part)\s+\d|%|per ?cent|\d+(st|nd|rd|th)\b|\bCorps\b|\bG\d+|\bG-\d+'))
 tricks.append(statement_trick('range-data', 'Numbers given as a range (about, up to) are correct',
     'If the figure is hedged (about, approximately, up to, more than), the statement is usually correct.',
@@ -354,8 +354,13 @@ tricks.append(statement_trick('endemic', 'Endemic to, native to: usually wrong',
 
 
 # ---- question-level tricks (single-answer questions)
+META_OPT = re.compile(r"\bstatements?\b|\bviews? of\b|^\W*(only one|only two|only three|all three|all four|all of the|none|neither|both)\b", re.I)
+
+
 def single(q):
-    return q['id'] not in QS and len(q['options']) == 4
+    # options like "There is no correct statement" or "Both Statement II and III are correct" are about statements, not answers in their own right
+    return (q['id'] not in QS and len(q['options']) == 4
+            and sum(bool(META_OPT.search(o)) for o in q['options']) < 3)
 
 
 QPICK = {}  # trick id -> [(question id, picked option)] for question-level tricks
@@ -428,7 +433,7 @@ tricks.append(statement_trick('trend-words', 'Steadily / consistently increasing
 tricks.append(statement_trick('polity-offices', 'Polity: PM, President, Governor, CM are swapped',
     'In polity, the examiner swaps one office for another (President for Governor, PM for CM).',
     r'\b(prime minister|president|governor|chief minister|speaker|chairman of the rajya sabha|vice[- ]president|attorney[- ]general|chief justice|comptroller)\b',
-    False, subjects=['Polity', 'Governance']))
+    False, subjects=['Polity', 'Governance'], exclude=r"Prime Minister's \d+-Point|\b[Rr]eport of the Comptroller\b"))
 tricks.append(statement_trick('constitution-defines', 'The Constitution does not define everything',
     'Statements that "the Constitution defines / provides for / mentions" something are often wrong.',
     r'\bconstitution(al)?\b[^.]{0,40}\b(defines?|defined|provides? for|mentions?|mentioned|lays? down|specif(y|ies)|prescribes?|explicitly|expressly)\b'
@@ -436,7 +441,7 @@ tricks.append(statement_trick('constitution-defines', 'The Constitution does not
     False))
 tricks.append(statement_trick('polity-negative', 'Polity: "not / cannot / does not" statements are wrong',
     'In polity, statements built on a negative (not, cannot, does not) are usually wrong.',
-    NEGATION, False, subjects=['Polity', 'Governance'], exclude=r'not[- ]for[- ]profit|\bnot (less|more) than\b'))
+    NEGATION, False, subjects=['Polity', 'Governance'], exclude=r'not[- ]for[- ]profit|\bnot (less|more) than\b|^(When|If) [^,]*\b(does|do|is|are) not\b[^,]*, (?![^.]*\b(not|cannot|never)\b)'))
 tricks.append(statement_trick('polity-organic', 'Polity: all / none / no statements are lifted from the bare act',
     'In polity, statements with all, none, no often come straight from the Constitution or Act and are correct.',
     r'\b((?<!% of )all|none|no(?!-confidence)|every(?! (year|month|week|day|session)\b))\b', True, subjects=['Polity'], exclude=NEGATION + r'|\bmotion of no-confidence\b|\bno-confidence motion\b|^\W*(\S+\s+){0,3}\S+\W*$'))
@@ -497,10 +502,11 @@ found = [
     statement_trick('superlatives', 'Firsts and superlatives are risky',
         'Statements claiming the first, largest, highest, longest or "world\'s" are wrong far more often than an average statement.',
         r"\b(first|largest|highest|biggest|longest|oldest|smallest|lowest|most populous|tallest)\b|\bworld's (first|largest|highest|biggest|longest|oldest|smallest|deepest|tallest|youngest|fastest)\b", False,
-        exclude=r'first instance|first meeting|first time|at first|first stage|first and (second|third) stages|first phase|first year|first session|first Lok Sabha|\bwas first \w+ (at|in|by|on|during)\b|highest probability|lowest common|first schedule|first reading'),
+        exclude=r'first instance|first meeting|first time|at first|first stage|first and (second|third) stages|first phase|first year|first session|first Lok Sabha|\b(was|were) first \w+ (at|in|by|on|during)\b|\bfirst attempt\b|\beven the (smallest|largest|tiniest)\b|highest probability|lowest common|first schedule|first reading'),
     statement_trick('examples', 'Statements giving examples ("such as", "including") are correct',
         'A statement that lists examples with such as, including or for example is usually correct.',
-        r'\b(such as|including|e\.g\.|for example|for instance)\b', True),
+        r'\b(such as|including|e\.g\.|for example|for instance)\b', True,
+        exclude=r'\bincluding the (Prime Minister|President|Governor|Chief Minister|Speaker)\b'),
     statement_trick('helps', 'Statements that say something "helps" are correct',
         'A statement that something helps (helps in, helps to) do something is usually correct: a modest claim of benefit is hard to make false.',
         r'(?<!self-)(?<!taking )\bhelps?\b', True),
@@ -557,7 +563,7 @@ more = [
         'A statement that joins two facts with while, but, whereas, unlike or therefore often has a correct first half and a wrong second half.',
         # "recently" on its own dates one fact and joins nothing; "thus exhibiting" only describes the same fact
         r'\b(while(?! \w+ing\b)|whereas|but|unlike|and therefore|therefore|hence|thus(?! \w+ing\b)|till recently|until recently)\b', False,
-        exclude=r'\bnot \w+ but\b|\bnot\b[^,.]{0,40}, but only\b|\bnot\b[^,.]{0,40} but only\b'),
+        exclude=r'\bnot (\w+ ){0,2}\w+,? but\b|\b\w+est but \w+est\b|\bnot\b[^,.]{0,40}, but only\b|\bnot\b[^,.]{0,40} but only\b'),
     statement_trick('contemporaries', 'History: "were contemporaries" is wrong',
         'Claims that two historical figures were contemporaries, or one was the teacher or student of the other, are usually wrong.',
         r'\bcontemporar(y|ies)\b|\b(disciple|student|teacher|guru) of\b', False),
@@ -852,7 +858,7 @@ INITIALS = re.compile(r"\b(?:[A-Z]\.\s?){1,3}[A-Z][a-z]{2,}")
 DETAIL = re.compile(r"\b\d{1,2}(?:st|nd|rd|th)?\s(?:January|February|March|April|May|June|July|August|September|October|November|December)\b"
                     r"|\b(?:January|February|March|April|May|June|July|August|September|October|November|December),?\s\d{4}"
                     r"|\b(?:Act|Rules|Convention|Protocol|Agreement),?\s(?:of\s)?\d{4}"
-                    r"|(?<=[a-z,]\s)[A-Z][a-z]+(?:\s[A-Z][a-z]+){2,}")
+                    r"|(?<=[a-z,]\s)[A-Z][a-z]+(?:\s[A-Z][a-z]+){2,}\b(?!\s[A-Z])(?<!Judges)(?<!Banks)(?<!Price)(?<!Product)(?<!Legislative Assembly)(?<!Securities)(?<!Ratio)(?<!Rate)(?<!Index)(?<!Bonds)(?<!Societies)(?<!Institutions)(?<!Bodies)(?<!Countries)(?<!Women)(?<!Groups)(?<!Committees)(?<!Commissions)(?<!Investors)(?<!Governors)(?<!Systems)(?<!Material)(?<!Network)(?<!Test)(?<!Conferences)(?<!Classes)(?<!Trusts)(?<!Elements)(?<!Facility)(?<!Region)(?<!Tournament)")
 REGEX['detail-names'] = DETAIL
 det_hits = [x for x in S if x['q'] not in NOT_FACTS and DETAIL.search(x['text'])]
 init_hits = [x for x in S if INITIALS.search(x['text'])]
@@ -1022,8 +1028,8 @@ drop_examples('word-association', {'2026-A-054', '2026-A-059'})
 
 # exact numbers vs percentages: one rule, two tricks that do not clash
 TID_['exact-data']['note'] = ('Counts exact years, dates, counts and amounts. Percentages are left out here: they have their own trick, “Statements with percentages are usually wrong”, '
-    'because a share or rate is easy to change by a few points while a year or a count usually comes straight from the source.')
-TID_['percentages']['note'] = ('Only percentages lean wrong. Other exact numbers (years, dates, counts) were wrong about as often as any statement: see “Exact numbers tell you nothing”.')
+    'which leans wrong much more clearly. Calculation questions, where the figures are worked out from numbers given in the question, are left out too.')
+TID_['percentages']['note'] = ('Percentages lean wrong clearly. Other exact numbers (years, dates, counts) lean wrong only a little: see “Exact years, dates and counts lean slightly wrong”.')
 
 # the option that looks different / the least-known option: one trick, tested two ways
 _oh = TID_['odd-one-history']
@@ -1043,7 +1049,7 @@ SIMPLE = {
     'many-facts': 'A statement packed with facts is a little riskier',
     'geo-directions': 'North/south or east/west mix-ups: not a useful sign',
     'ministries': 'Who set it up or runs it: the wrong body is a common trap',
-    'exact-data': 'Exact years, dates and counts tell you nothing',
+    'exact-data': 'Exact years, dates and counts lean slightly wrong',
     'range-data': '“About” or “up to” does not mean right',
     'contradictory': 'Two statements that clash can’t both be right',
     'pair-count': 'In match-the-pairs, usually about two pairs are right',
@@ -1795,10 +1801,10 @@ PLAIN = {
    ['Find a statement that says a scheme or body is run by a named ministry or organisation.',
     'Ask: does this sound like the right ministry, or a look-alike one?',
     'If you aren’t sure, mark it as probably false and cut options that call it correct.']),
- 'exact-data': ('Exact years, dates and counts → not a clue',
-   ['Exact years, dates and counts (like 1856, 13 elements or 1,200 km) are true about as often as any statement.',
-    'Don’t mark a statement false just because it has a precise number.',
-    'Percentages are the exception: they lean wrong. See “Statements with percentages are usually wrong”.']),
+ 'exact-data': ('Exact years, dates and counts → lean slightly wrong',
+   ['Exact years, dates and counts (like 1856, 13 elements or 1,200 km) are true about half the time, less often than the 62% of all statements.',
+    'Treat a precise number as a reason to check, not as proof that the statement is false: it was right about as often as it was wrong.',
+    'Percentages lean wrong much more clearly. See “Statements with percentages are usually wrong”.']),
  'range-data': ('“About”, “up to” numbers → not safe (trap)',
    ['Don’t assume a statement is true because it says about, nearly, up to or around.',
     'These were true less often than statements in general, so judge them on facts.']),
@@ -1827,7 +1833,7 @@ PLAIN = {
     "The strongest version: an option that was itself the answer to an earlier PYQ. Lahore, Jainism (2018 and 2023) and Ajanta had all been answers before."]),
  'trend-words': ('“Steadily” / “consistently” rising or falling → false',
    ['Look for steadily, consistently, continuously or drastically next to a rise or fall.',
-    'Real data goes up and down, so mark the statement false.',
+    'Real data goes up and down, and real effects are rarely drastic, so mark the statement false.',
     'Cut the options that call it correct.']),
  'polity-offices': ('PM / President / Governor swapped → not a clue',
    ['Statements about who holds a power were true about as often as any statement.',
