@@ -109,6 +109,9 @@ def eliminate(qid, predicted):
 
 PRACTICE_N = 24  # questions to practise per trick
 REGEX = {}  # trick id -> pattern, used to highlight the clue words in walkthroughs
+# judgment questions (ethics case studies, statements about other statements): their statements are choices, not facts,
+# so wording tricks about how facts are written don't apply. They still count in the 62% base and the option-count tricks.
+NOT_FACTS = {'2026-A-052', '2026-A-053', '2026-A-035'}
 STRICK = {}  # trick id -> (pattern, exclude, subjects, predicts) for tricks that flag statements by their wording
 
 
@@ -117,7 +120,7 @@ def statement_trick(tid, title, claim, pattern, predicts, subjects=None, exclude
     REGEX[tid] = p
     ex = rx(exclude) if exclude else None
     STRICK[tid] = (p, ex, subjects, predicts)
-    hits = [s for s in S if subject_ok(s, subjects) and p.search(s['text']) and not (ex and ex.search(s['text']))]
+    hits = [s for s in S if s['q'] not in NOT_FACTS and subject_ok(s, subjects) and p.search(s['text']) and not (ex and ex.search(s['text']))]
     pool = [s for s in S if subject_ok(s, subjects)]
     out = custom(tid, title, claim, hits, predicts, base_pool=pool, note=note)
     out['subjects'] = subjects or []
@@ -220,7 +223,7 @@ tricks.append(statement_trick('extremes', 'Extreme words make a statement wrong'
     EXTREME_T, False, exclude=r'\bcontradicts statement\b|\bnot only\b|\ball over\b|\bonly after\b|\bonly when\b|\bonly if\b|\bnext only to\b|\bamong all\b|\bof all\b|\bAll India\b'))
 tricks.append(statement_trick('soft-tone', 'Soft, general wording makes a statement correct',
     'Statements with may, can, generally, usually, often, some, mostly, largely are usually correct.',
-    HEDGE, True, exclude=r'\bcan be defined\b'))
+    HEDGE, True, exclude=r'\bcan be defined\b|\bas the case may be\b|\btakes? some time\b'))
 # "largely", "mainly", "mostly": vague amounts that can't easily be proved wrong, or a claim about which thing is the main one?
 _soft = tricks[-1]
 _lg = [x for x in S if re.search(r'\blargely\b', x['text'], re.I)]
@@ -436,7 +439,7 @@ tricks.append(statement_trick('polity-negative', 'Polity: "not / cannot / does n
     NEGATION, False, subjects=['Polity', 'Governance'], exclude=r'not[- ]for[- ]profit|\bnot (less|more) than\b'))
 tricks.append(statement_trick('polity-organic', 'Polity: all / none / no statements are lifted from the bare act',
     'In polity, statements with all, none, no often come straight from the Constitution or Act and are correct.',
-    r'\b((?<!% of )all|none|no(?!-confidence)|every(?! (year|month|week|day|session)\b))\b', True, subjects=['Polity', 'Governance'], exclude=NEGATION + r'|\bmotion of no-confidence\b|\bno-confidence motion\b'))
+    r'\b((?<!% of )all|none|no(?!-confidence)|every(?! (year|month|week|day|session)\b))\b', True, subjects=['Polity'], exclude=NEGATION + r'|\bmotion of no-confidence\b|\bno-confidence motion\b'))
 _techcan = statement_trick('tech-can', 'Future technology: "can" is correct',
     'In science and technology, statements about what a new technology can do are usually correct.',
     r'\b(can|could|(?-i:may)|might|has the potential|is capable)\b', True, subjects=['Science & Tech'])  # not shown: folded into tech-all
@@ -550,10 +553,11 @@ more = [
         'A statement that a concept, body or practice originated in one place or source is usually wrong; most things have a longer, messier history.',
         r'\b(originated|originates|originate)( and developed)? (in|from|at|with)\b|\b(traces?|traced) (its|their) origins?\b|\b(has|have|had) (its|their) origins? in\b|\bfirst emerged\b|\bwas born out of\b', False,
         exclude=r'\b(river|rivers|tributary|stream)\b'),
-    statement_trick('connectors', 'Half-true statements joined by while / but / recently',
-        'A statement joined by while, but, whereas, therefore or recently often has a correct first half and a wrong second half.',
-        r'\b(while(?! \w+ing\b)|whereas|but|unlike|and therefore|therefore|hence|thus|till recently|until recently|recently)\b', False,
-        exclude=r'\bnot \w+ but\b'),
+    statement_trick('connectors', 'Half-true statements joined by while / but / therefore',
+        'A statement that joins two facts with while, but, whereas, unlike or therefore often has a correct first half and a wrong second half.',
+        # "recently" on its own dates one fact and joins nothing; "thus exhibiting" only describes the same fact
+        r'\b(while(?! \w+ing\b)|whereas|but|unlike|and therefore|therefore|hence|thus(?! \w+ing\b)|till recently|until recently)\b', False,
+        exclude=r'\bnot \w+ but\b|\bnot\b[^,.]{0,40}, but only\b|\bnot\b[^,.]{0,40} but only\b'),
     statement_trick('contemporaries', 'History: "were contemporaries" is wrong',
         'Claims that two historical figures were contemporaries, or one was the teacher or student of the other, are usually wrong.',
         r'\bcontemporar(y|ies)\b|\b(disciple|student|teacher|guru) of\b', False),
@@ -772,7 +776,8 @@ hm_rows = [{'items': n, 'questions': hm_n[n], 'dist': [[k, hm[(n, k)]] for k in 
 letters = collections.Counter(q['answer'] for q in qs)
 
 # e. superlatives / firsts
-sup = [s for s in S if re.search(r'\b(first|largest|highest|biggest|longest|oldest|only country|world\'s|smallest|lowest|most populous|tallest)\b', s['text'], re.I)]
+_sp, _sx = STRICK['superlatives'][:2]  # the same rule as the superlatives card, so the two numbers agree
+sup = [s for s in S if _sp.search(s['text']) and not (_sx and _sx.search(s['text']))]
 
 # f. position of the statement
 pos = collections.defaultdict(lambda: [0, 0])
@@ -846,7 +851,7 @@ DETAIL = re.compile(r"\b\d{1,2}(?:st|nd|rd|th)?\s(?:January|February|March|April
                     r"|\b(?:Act|Rules|Convention|Protocol|Agreement),?\s(?:of\s)?\d{4}"
                     r"|(?<=[a-z,]\s)[A-Z][a-z]+(?:\s[A-Z][a-z]+){2,}")
 REGEX['detail-names'] = DETAIL
-det_hits = [x for x in S if DETAIL.search(x['text'])]
+det_hits = [x for x in S if x['q'] not in NOT_FACTS and DETAIL.search(x['text'])]
 init_hits = [x for x in S if INITIALS.search(x['text'])]
 det = custom('detail-names', 'Full names and exact details make a statement correct',
     'A statement that spells things out in full (a full name like “Mohandas Karamchand Gandhi” instead of “M.K. Gandhi”, an exact date, '
@@ -1647,7 +1652,7 @@ for t in sorted(tricks, key=lambda t: order[t['verdict']]):
 final.sort(key=lambda x: (byid[x['q']]['year'], byid[x['q']]['num']))
 # ------------------------------------------------ a worked walkthrough on one real PYQ for each trick
 MARK = {  # tricks built without a single pattern: words to highlight
-    'connectors': rx(r'\b(while|whereas|but|recently|however|although)\b'),
+    'connectors': rx(r'\b(while|whereas|but|unlike|therefore|hence|thus|till recently|until recently)\b'),
     'percentages': rx(r'\d+(\.\d+)?\s?(%|per ?cent)'),
     'trend-words': rx(r'\b(steadily|consistently|continuously|drastically|constantly)\b'),
 }
@@ -1812,7 +1817,7 @@ PLAIN = {
    ['Use it only on a claim about where or from what something began, such as “Dhrupad originated in…”.',
     'Too few cases to be sure; use it as a hint.']),
  'connectors': ('Two facts joined by “while” / “but” → often false',
-   ['Look for one statement made of two facts joined by while, but, whereas or recently.',
+   ['Look for one statement made of two facts joined by while, but, whereas, unlike or therefore.',
     'Check each half separately: often one half is wrong.',
     'If either half looks off, mark the statement false.']),
  'contemporaries': ('“Were contemporaries” → often false',
@@ -1976,7 +1981,7 @@ def count_items(tid):
     p, ex, subjects, predicts = STRICK[tid]
     out = []
     for qid, r in QS.items():
-        if r['kind'] not in ('count', 'pairs-count') or not 2 <= r['n'] <= 5:
+        if r['kind'] not in ('count', 'pairs-count') or not 2 <= r['n'] <= 5 or qid in NOT_FACTS:
             continue
         if not subject_ok({'subject': byid[qid]['subject']}, subjects):
             continue
@@ -2097,7 +2102,7 @@ for qid, r in QS.items():
         full_items.append(pick_item(qid, fk[0]))
 NEWP['all-correct'] = {'rule': 'When one option says every statement is correct, give it a fair chance: it was the answer about as often as any other option.',
                        'items': mix([x for x in full_items if x['outcome'] == 'hit'], [x for x in full_items if x['outcome'] == 'miss'], n=9, bad_first=True)}
-SUP = rx(r"\b(first|largest|highest|biggest|longest|oldest|only country|world's|smallest|lowest|most populous|tallest)\b")
+SUP = _sp
 perq = collections.defaultdict(dict)
 for x in sup:
     if x['kind'] in ('statements', 'pairs'):
