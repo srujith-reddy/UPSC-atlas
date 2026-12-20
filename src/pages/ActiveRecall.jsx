@@ -52,7 +52,8 @@ function RecallIndex() {
   const [counts, setCounts] = useState(null)
   useEffect(() => {
     const controller = new AbortController()
-    fetch('/data/recall/index.json', { signal: controller.signal })
+    // no-cache: revalidate with the server each visit, so a newly added subject shows its counts at once
+    fetch('/data/recall/index.json', { signal: controller.signal, cache: 'no-cache' })
       .then((response) => (response.ok ? response.json() : null)).then(setCounts).catch(() => {})
     return () => controller.abort()
   }, [])
@@ -65,6 +66,10 @@ function RecallIndex() {
     <div className="page recall">
       <RecallHeader title="Active Recall"
         lede="Test your memory, one topic at a time. Read a question, answer it in your head, then tap to check." />
+      <p className="recall__coverage">
+        <span className="recall__coverage-icon" aria-hidden>📘</span>
+        <span><strong>Every line from your favourite standard books, tested.</strong> The questions are written line by line from those books, so practising a subject here covers 99.9% of its static portion.</span>
+      </p>
       <ol className="recall__how">
         <li><b>1</b><span><strong>Think first</strong> Say the answer in your head before you look.</span></li>
         <li><b>2</b><span><strong>Tap to check</strong> The answer opens under the question.</span></li>

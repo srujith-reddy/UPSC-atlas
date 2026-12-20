@@ -4453,6 +4453,13 @@ html.pl-locked { overflow: hidden; } /* on html: body is height 100%, so locking
 @keyframes nudge-in { from { opacity: 0; } }
 
 /* ---------------------------------------------------------------- Active Recall, lighter (v2) */
+.recall__coverage { display: flex; gap: 18px; align-items: center; max-width: 900px; margin: 4px 0 22px; padding: 20px 24px; border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--border)); border-radius: 16px; background: linear-gradient(135deg, color-mix(in srgb, var(--accent) 14%, var(--surface)), color-mix(in srgb, #0ea5e9 8%, var(--surface))); color: var(--text-2); font-size: 15.5px; line-height: 1.55; }
+.recall__coverage strong { display: block; margin-bottom: 4px; color: var(--text); font-size: clamp(20px, 2.4vw, 26px); font-weight: 700; line-height: 1.25; letter-spacing: -0.01em; }
+.recall__coverage-icon { flex: none; display: grid; place-items: center; width: 56px; height: 56px; border-radius: 14px; background: color-mix(in srgb, var(--accent) 18%, transparent); font-size: 30px; line-height: 1; }
+@media (max-width: 480px) {
+  .recall__coverage { gap: 14px; padding: 16px; align-items: flex-start; font-size: 14.5px; }
+  .recall__coverage-icon { width: 44px; height: 44px; font-size: 24px; border-radius: 12px; }
+}
 .recall__how { list-style: none; margin: 0 0 18px; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; max-width: 900px; }
 .recall__how li { display: flex; gap: 10px; align-items: flex-start; font-size: 13.5px; color: var(--text-2); line-height: 1.45; }
 .recall__how b { flex: none; display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; font-size: 12px;
