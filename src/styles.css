@@ -904,7 +904,6 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .pyqx__count-n { font: 600 30px/1 var(--numerals); font-variant-numeric: tabular-nums; letter-spacing: -0.03em; color: var(--text); }
 .pyqx__count-k { color: var(--accent-2); font-size: 13px; font-weight: 600; }
 .pyqx__count-t { color: var(--text-2); font-size: 13px; }
-.pyqx__count-note { margin-top: 4px; color: var(--text-3); font-size: 11.5px; line-height: 1.4; }
 .pyqx__actions { display: grid; gap: 6px; }
 .pyqx__actions .btn { width: 100%; justify-content: center; height: 36px; }
 .pyqx__actions .btn--primary { font-weight: 600; }
@@ -930,15 +929,23 @@ button { font: inherit; color: inherit; cursor: pointer; }
   .pyqx__selects { padding: 0 14px 14px; }
   .pyqx__result {
     position: sticky; bottom: 0; z-index: 5; margin: 0; padding: 12px 14px calc(12px + env(safe-area-inset-bottom));
-    grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 8px 12px;
+    grid-template-columns: minmax(0, 1fr); align-items: center; gap: 8px;
     background: var(--k28); backdrop-filter: blur(8px); border-top: 1px solid var(--line-2); border-radius: 0 0 18px 18px;
   }
-  .pyqx__count { min-height: 0; gap: 1px; }
-  .pyqx__count-t { font-size: 11.5px; line-height: 1.25; }
+  /* the count on its own line ("100 questions match"), the three buttons in a row under it */
+  .pyqx__count { min-height: 0; display: flex; align-items: baseline; flex-wrap: wrap; gap: 2px 6px; }
+  .pyqx__count-t { font-size: 12.5px; line-height: 1.25; }
+
   .pyqx__count-n { font-size: 24px; }
-  .pyqx__actions { grid-auto-flow: column; }
-  .pyqx__actions .btn { padding: 0 12px; height: 38px; font-size: 13px; }
+  .pyqx__actions { grid-template-columns: auto auto minmax(0, 1fr); }
+  .pyqx__actions .btn { min-width: 0; padding: 0 10px; height: 38px; font-size: 13px; white-space: nowrap; }
   .pyqx__clear { grid-column: 1 / -1; justify-self: start; }
+}
+
+/* small phones: Take test across the bar, Random and View questions side by side under it */
+@media (max-width: 370px) {
+  .pyqx__actions { grid-template-columns: 1fr 1fr; }
+  .pyqx__actions > :first-child { grid-column: 1 / -1; }
 }
 
 .pyq-test {

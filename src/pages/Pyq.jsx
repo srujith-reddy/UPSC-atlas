@@ -418,7 +418,6 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
   const setCount = setId ? setsData?.papers[paper]?.[setId]?.sets.length ?? 0 : 0
   const startRandom = () => navigate(`${testUrl}&random=${RANDOM_SIZE}&seed=${Math.random().toString(36).slice(2, 8)}`, { state: fromFilters })
   const questionCount = filteredQuestions.length
-  const noKeyCount = filteredQuestions.reduce((n, q) => n + (q.unscored ? 1 : 0), 0)
   const showBrowse = !showQuestions && !takeTest
   const toggle = (values, value) => values.includes(value) ? values.filter((item) => item !== value) : [...values, value]
 
@@ -628,15 +627,12 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
                   <><span className="pyqx__count-k">Counting…</span></>
                 ) : (
                   <><strong className="pyqx__count-n">{questionCount.toLocaleString('en-IN')}</strong>
-                    <span className="pyqx__count-t">{!hasFilters ? 'questions in total' : questionCount === 1 ? 'question matches' : 'questions match'}</span>
-                    {noKeyCount > 0 && (
-                      <span className="pyqx__count-note">{(questionCount - noKeyCount).toLocaleString('en-IN')} have an answer key and go into the test. The other {noKeyCount.toLocaleString('en-IN')} (no official answer) are only in View questions.</span>
-                    )}</>
+                    <span className="pyqx__count-t">{!hasFilters ? 'questions in total' : questionCount === 1 ? 'question matches' : 'questions match'}</span></>
                 )}
               </div>
               <div className="pyqx__actions">
                 {hasSelection && testReady && testQuestions.length > 0 ? (
-                  <Link className="btn btn--primary" to={testUrl} state={fromFilters}>Take test{noKeyCount > 0 && !setId && !randomSeed ? ` (${testQuestions.length})` : ''}</Link>
+                  <Link className="btn btn--primary" to={testUrl} state={fromFilters}>Take test</Link>
                 ) : <button className="btn btn--primary" disabled>Take test</button>}
                 <button type="button" className="btn pyqx__random" disabled={!(hasSelection && testReady && testQuestions.length > 0)}
                   onClick={startRandom} title={`A timed test of ${RANDOM_SIZE} questions picked at random from the questions that match`}>
