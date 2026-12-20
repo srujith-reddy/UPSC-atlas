@@ -28,6 +28,7 @@ const PAGES = [
   ['/prelims/active-recall/polity', 'Active recall questions for UPSC Polity: Constitution, Parliament, judiciary, federalism and governance, topic by topic.', 0.5],
   ['/prelims/active-recall/geography', 'Active recall questions for UPSC Geography: physical, Indian and world geography, topic by topic.', 0.5],
   ['/prelims/active-recall/ancient-history', 'Active recall questions for UPSC Ancient History, from the Stone Age to the early medieval kingdoms, topic by topic.', 0.5],
+  ['/prelims/active-recall/modern-history', 'Practise UPSC Modern History with chapter-wise questions on colonial rule, social reform, the freedom struggle and independence.', 0.5],
   ['/prelims/active-recall/environment', 'Active recall questions for UPSC Environment and Ecology, topic by topic.', 0.5],
   ['/essentials', 'Interactive India and World maps, history and environment timelines, defence technology and map games for UPSC preparation. Free.', 0.8],
   ['/essentials/maps/india', 'Interactive map of India for UPSC: states, rivers, mountain passes, national parks and more, with a profile for every state.', 0.8],

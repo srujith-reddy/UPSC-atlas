@@ -13,7 +13,7 @@ const SUBJECTS = [
   { id: 'geography', title: 'Geography', file: '/data/recall/geography.json', blurb: 'Physical, Indian and world geography' },
   { id: 'ancient-history', title: 'Ancient History', file: '/data/recall/ancient-history.json', blurb: 'From the Stone Age to the early medieval kingdoms' },
   { id: 'medieval-history', title: 'Medieval History' },
-  { id: 'modern-history', title: 'Modern History' },
+  { id: 'modern-history', title: 'Modern History', file: '/data/recall/modern-history.json', blurb: 'From European trading companies to independence and Partition' },
   { id: 'art-and-culture', title: 'Art & Culture' },
   { id: 'environment', title: 'Environment', file: '/data/recall/environment.json', blurb: 'Ecology, biodiversity, climate and conservation' },
   { id: 'science-and-technology', title: 'Science & Technology' },
@@ -294,7 +294,7 @@ function RecallWorkspace({ subject, chapters, showChapters, setShowChapters }) {
                   setOpenChapters((current) => ({ ...current, [item.id]: { expanded: true, routeKey } }))
                   setShowChapters(false)
                 }}>
-                  <span>{item.title}</span>
+                  <span>{subject.id === "modern-history" && `${item.number}. `}{item.title}</span>
                   <small className="recall__nav-muted">{total}</small>
                 </Link>
               </div>
@@ -317,7 +317,7 @@ function RecallWorkspace({ subject, chapters, showChapters, setShowChapters }) {
       <section ref={questionsPane} className="recall__questions" aria-label="Questions" tabIndex={0}>
         <header className="recall__qhead">
           <p className="recall__qkicker">
-            <span>{chapter?.title}</span>
+            <span>{subject.id === "modern-history" && chapter && `Chapter ${chapter.number} · `}{chapter?.title}</span>
             {section && <span>Topic {topicNo} of {chapter.sections.length}</span>}
           </p>
           <h2>{section?.title ?? chapter?.title ?? 'Questions'}</h2>

@@ -7,12 +7,22 @@ import { readFileSync, writeFileSync } from 'node:fs'
 
 const tree = JSON.parse(readFileSync('src/data/syllabus-tree.json', 'utf8'))
 const N = new Map(tree.nodes.map((n) => [n.id, n]))
-const SUBJECTS = { 'gs/polity': 'polity', 'gs/geography': 'geography', 'gs/ancient-history': 'ancient-history', 'gs/environment': 'environment' }
+const SUBJECTS = { 'gs/polity': 'polity', 'gs/geography': 'geography', 'gs/ancient-history': 'ancient-history', 'gs/environment': 'environment', 'gs/modern-history': 'modern-history' }
 const STOP = new Set('the of and in on to a an for its their with by from as at or is are india indian other others its into under related general basic types type role'.split(' '))
 const stem = (w) => w.replace(/(ies)$/, 'y').replace(/(es|s)$/, '').slice(0, 7)
 const words = (t) => [...new Set(String(t || '').toLowerCase().replace(/[^a-z0-9 ]+/g, ' ').split(/\s+/).filter((w) => w.length > 2 && !STOP.has(w)).map(stem))]
 // Hand-checked fixes: a subtopic either gets these sections (chapter title, words in the section title) or, with [], none.
 const FIX = {
+  'gs/modern-history/governors-general': [],
+  'gs/modern-history/administration-general': [["Law and Administration in British India","Bengal revenue and parliamentary control"],["Law and Administration in British India","Entry into the higher civil services"],["Law and Administration in British India","Provincial powers and revenue sharing"]],
+  'gs/modern-history/tribal-movements': [["People’s Resistance Against British Rule Before 1857","Kol, Ho and Munda resistance in Chhotanagpur"],["People’s Resistance Against British Rule Before 1857","The Santhal Hul and the Khond hills"],["People’s Resistance Against British Rule Before 1857","Koyas, Bhils, Kolis and Ramosis"]],
+  'gs/modern-history/civil-disobedience': [["Civil Disobedience and the Round Table Talks","Sabarmati to Dandi"],["Civil Disobedience and the Round Table Talks","Salt campaigns in the south and on the east coast"],["Civil Disobedience and the Round Table Talks","Civil disobedience resumes under Willingdon"]],
+  'gs/modern-history/early-satyagrahas': [["Gandhi and the Rise of Mass Politics","Champaran and the indigo cultivators"],["Gandhi and the Rise of Mass Politics","Ahmedabad and the cotton mill wage dispute"],["Gandhi and the Rise of Mass Politics","Kheda and the refusal to pay land revenue"]],
+  'gs/modern-history/cripps-cabinet-mission': [["Bose, Congress and the War, 1938–42","Why Britain sent Stafford Cripps"],["India after the War, 1945–47","The Cabinet Mission arrives"]],
+  'gs/modern-history/ina-and-bose': [["Quit India, the Pakistan Demand and the INA","Bose’s route from Calcutta to Berlin"],["Quit India, the Pakistan Demand and the INA","Rash Behari Bose and the transfer of leadership"],["Quit India, the Pakistan Demand and the INA","Azad Hind and the campaign on Indian soil"]],
+  'gs/modern-history/quit-india': [["Quit India, the Pakistan Demand and the INA","Wardha, Bombay and the August resolution"],["Quit India, the Pakistan Demand and the INA","The arrests and the first wave of protest"],["Quit India, the Pakistan Demand and the INA","Ballia, Tamluk and Satara"]],
+  'gs/modern-history/constitutional-development-general': [["Law and Administration in British India","Central lawmaking and the transfer to the Crown"],["Law and Administration in British India","Nomination, indirect election and communal seats"],["Law and Administration in British India","The 1919 settlement and its review"]],
+  'gs/modern-history/councils-acts': [["Law and Administration in British India","Nomination, indirect election and communal seats"]],
   'gs/polity/political-concepts': [], 'gs/polity/criminal-justice': [], 'gs/polity/statutory-bodies': [],
   'gs/polity/president': [['President', 'powers'], ['President', 'Assent and veto'], ['President', 'Ordinance']],
   'gs/polity/houses-of-parliament': [['Parliament', 'Composition'], ['Parliament', 'MPs'], ['Parliament', 'Powers of Parliament']],
