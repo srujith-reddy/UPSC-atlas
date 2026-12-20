@@ -2837,7 +2837,7 @@ a.tool-card:hover .tool-card__go { color: var(--accent-2); transform: translateX
 .px-results__ring circle { fill: none; stroke-width: 3; stroke: var(--line-2); }
 .px-results__ring circle + circle { stroke: var(--accent); stroke-dasharray: 100; stroke-linecap: round; transition: stroke-dashoffset 0.8s ease; }
 .px-results__ring span { position: absolute; inset: 0; display: grid; place-content: center; text-align: center; }
-.px-results__ring strong { font: 700 26px var(--display); }
+.px-results__ring strong { font: 700 24px var(--display); letter-spacing: -0.02em; line-height: 1.1; }
 .px-results__ring small { font-size: 11px; color: var(--text-3); }
 .px-results__stats { flex: 1; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(96px, 1fr)); gap: 10px; }
 .px-results__stats div { padding: 10px 12px; border-radius: 10px; background: var(--surface); border: 1px solid var(--line); }
@@ -3013,6 +3013,8 @@ a.tool-card:hover .tool-card__go { color: var(--accent-2); transform: translateX
 /* report: a panel on the right, the map shows the selected question */
 .mpx__report { top: 12px; right: 12px; bottom: 12px; width: min(520px, calc(100% - 24px)); overflow-y: auto; overscroll-behavior: contain; padding: 18px; }
 .mpx__report .px-results__ring { width: 92px; height: 92px; }
+.mpx__report .px-results__ring strong { font-size: 19px; }
+.mpx__report .px-results__ring small { font-size: 10px; }
 .mpx__report .px-results__head { gap: 16px; }
 
 @media (max-width: 820px) {

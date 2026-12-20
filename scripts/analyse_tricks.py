@@ -200,16 +200,24 @@ def custom(tid, title, claim, hits, predicts, base_pool=None, note='', extra=Non
 
 # ------------------------------------------------------------------------------------- tricks
 EXTREME = r'\b(only|all|always|never|none|every|entirely|completely|solely|exclusively|sole|invariably|must|whatsoever)\b'
+# for the extremes trick: "every year" is a frequency, "only some" a hedge, "one and all" / "shelter for all" set phrases
+EXTREME_T = (r'\b(only(?! (some|a few)\b)|(?<!one and )(?<!shelter for )all(?! (legitimate|sentient|it contained)\b)|always|never|none'
+             r'|every(?! (year|month|week|day|season|few)\b)|entirely|completely|solely|exclusively|sole|invariably|must|whatsoever'
+             r'|permanently|forever|under any circumstances|at all times|without exception)\b')
 HEDGE = r'\b((?-i:may)|can|could|might|generally|usually|often|some|mostly|largely|mainly|tends? to|likely|(?:is|are|it is|it was) possible|in some)\b'
 NEGATION = r"\b(not|cannot|can't|doesn't|does not|do not|is not|are not|was not|were not|shall not|no longer|never)\b"
 NUM_REF = r'(?<!Article )(?<!Articles )(?<!Section )(?<!Schedule )(?<!Part )(?<!Amendment )(?<!No\. )(?<!Rule )(?<!clause )\b\d[\d,.]*\s*(%|per ?cent|percent|crore|lakh|million|billion|km|kilomet|years?|days?|months?|members?|seats?|states?|countries|times|°|degrees?|metres?|meters?|tonnes?|hectares?)?'
+_NAME_BEFORE = ''.join(f'(?<!{w})' for w in ('Act, ', 'Act ', 'Act of ', 'Rules, ', 'Rules ', 'Declaration, ', 'Report, ', 'Commission, ',
+                                              'Instruction, ', 'NH ', 'Web ', 'Majorana ', 'Voyager ', '-', '·'))
+NUM_DATA = (r'(?<!Article )(?<!Articles )(?<!Section )(?<!Schedule )(?<!Part )(?<!Amendment )(?<!No\. )(?<!Rule )(?<!clause )' + _NAME_BEFORE +
+            r'\b(?!24 ?× ?7)\d[\d,.]*(?![A-Za-z\d])(?!-Point)\s*(%|per ?cent|percent|crore|lakh|million|billion|km|kilomet|years?|days?|months?|members?|seats?|states?|countries|times|°|degrees?|metres?|meters?|tonnes?|hectares?)?')
 APPROX_NUM = r'\b(about|approximately|approx\.?|around|nearly|almost|roughly|close to|over|more than|less than|up ?to)\b[^.]{0,25}\d'
 HEDGED_NUM = r'\b(about|approximately|approx\.?|around|nearly|almost|up ?to|over|more than|less than|at least|at most|roughly|largely|close to|above|below|exceeds?|within)\b[^.]{0,25}\d'
 
 tricks = []
 tricks.append(statement_trick('extremes', 'Extreme words make a statement wrong',
     'Statements with only, all, always, never, none, every, entirely, solely, must are usually wrong.',
-    EXTREME, False, exclude=r'\bnot only\b|\ball over\b|\bonly after\b|\bonly when\b|\bonly if\b|\bnext only to\b|\bamong all\b|\bof all\b|\bAll India\b'))
+    EXTREME_T, False, exclude=r'\bnot only\b|\ball over\b|\bonly after\b|\bonly when\b|\bonly if\b|\bnext only to\b|\bamong all\b|\bof all\b|\bAll India\b'))
 tricks.append(statement_trick('soft-tone', 'Soft, general wording makes a statement correct',
     'Statements with may, can, generally, usually, often, some, mostly, largely are usually correct.',
     HEDGE, True, exclude=r'\bcan be defined\b'))
@@ -248,16 +256,16 @@ tricks.append(custom('many-facts', 'Too many facts packed into one sentence',
 
 tricks.append(statement_trick('geo-directions', 'Geography: directions and swapped concepts',
     'In geography, the examiner swaps directions (east to west, clockwise) or swaps two concepts and their descriptions.',
-    r'\b(east|west|north|south|eastward|westward|northward|southward|clockwise|anti-?clockwise|counter-?clockwise|windward|leeward)\w*\b',
+    r'\b(east|west|north|south|eastward|westward|northward|southward|clockwise|anti-?clockwise|counter-?clockwise|windward|leeward|equatorward|poleward)\w*\b',
     False, subjects=['Geography', 'Environment'],
     exclude=r'\b(South|North) (Sudan|Africa|Korea|America|Asia|Pole|Island)|\b(South|North)[- ]?east(ern)? (India|Asia)|\bNortheast\b|\bWest Bengal|\b(Western|Eastern) Ghats|\bWest(ern)? (Asia|Africa|Europe)|\bEast(ern)? (Asia|Africa|Europe)|\bSouth[- ]?west monsoon|\bNorth[- ]?east monsoon|\bNorth Atlantic Drift|\bSouth China Sea|\bEast China Sea'))
 tricks.append(statement_trick('ministries', 'Ministries and organisations are often swapped',
     'Statements naming which ministry, department or body runs a scheme or organisation are often wrong.',
-    r'\b(ministry|department of|under the aegis|launched by|set up by|established by|nodal (agency|ministry)|administered by|regulated by|implemented by|comes under|functions under|under the control)\b',
-    False))
+    r'\b(ministry|department of|under the aegis|launched by|set up by|established by|nodal (agency|ministry)|administered by|regulated by|implemented by|comes under|functions under|under the control|is an initiative of|chaired by|headed by)\b',
+    False, exclude=r'\blaunched by (the )?(PSLV|GSLV|ISRO)|\bHead of the State'))
 tricks.append(statement_trick('exact-data', 'Exact numbers are wrong',
     'Statements quoting an exact figure, date or percentage are often wrong.',
-    NUM_REF, False, exclude=HEDGED_NUM + r'|\b(Article|Articles|Schedule|Section|Amendment|Part)\s+\d|%|per ?cent|\d+(st|nd|rd|th)\b|\bCorps\b|\bG\d+|\bG-\d+'))
+    NUM_DATA, False, exclude=r'\d{4} ?[–-] ?\d{2} prices|\bVoyager\b|(?-i:\bIS \d)|' + HEDGED_NUM + r'|\b(Article|Articles|Schedule|Section|Amendment|Part)\s+\d|%|per ?cent|\d+(st|nd|rd|th)\b|\bCorps\b|\bG\d+|\bG-\d+'))
 tricks.append(statement_trick('range-data', 'Numbers given as a range (about, up to) are correct',
     'If the figure is hedged (about, approximately, up to, more than), the statement is usually correct.',
     APPROX_NUM, True))
@@ -372,7 +380,7 @@ def q_trick(tid, title, claim, picked, note='', unit='questions', subjects=None)
             'practice': [{'q': q['id'], 'opt': k} for q, k in sorted(held, key=lambda x: -x[0]['year'])[:PRACTICE_N]]}
 
 
-BEST = rx(r'best (describes?|reflects?|explains?|defines?)|most appropriate|correctly (describes?|defines?)|refers? to|is meant by|what is .* (concept|term)|best summari[sz]es|is the (best|most) (suitable|apt)|describes? the term|which one of the following statements (best|most)')
+BEST = rx(r'best (describes?|reflects?|explains?|defines?)|most appropriate|correctly (describes?|defines?)|refers? to|is meant by|what is .* (concept|term)|best summari[sz]es|is the (best|most) (suitable|apt)|describes? the term|best description|what does .{0,60} mean|which one of the following statements (best|most)')
 
 
 def longest(q):
@@ -420,14 +428,15 @@ tricks.append(statement_trick('polity-offices', 'Polity: PM, President, Governor
     False, subjects=['Polity', 'Governance']))
 tricks.append(statement_trick('constitution-defines', 'The Constitution does not define everything',
     'Statements that "the Constitution defines / provides for / mentions" something are often wrong.',
-    r'\bconstitution(al)?\b[^.]{0,40}\b(defines?|defined|provides? for|mentions?|mentioned|lays? down|specif(y|ies)|prescribes?|explicitly|expressly)\b',
+    r'\bconstitution(al)?\b[^.]{0,40}\b(defines?|defined|provides? for|mentions?|mentioned|lays? down|specif(y|ies)|prescribes?|explicitly|expressly)\b'
+    r'|\b(defined|laid down|prescribed|mentioned|specified|enumerated) (in|by|under) the Constitution\b',
     False))
 tricks.append(statement_trick('polity-negative', 'Polity: "not / cannot / does not" statements are wrong',
     'In polity, statements built on a negative (not, cannot, does not) are usually wrong.',
     NEGATION, False, subjects=['Polity', 'Governance'], exclude=r'not[- ]for[- ]profit'))
 tricks.append(statement_trick('polity-organic', 'Polity: all / none / no statements are lifted from the bare act',
     'In polity, statements with all, none, no often come straight from the Constitution or Act and are correct.',
-    r'\b(all|none|no|every)\b', True, subjects=['Polity', 'Governance'], exclude=NEGATION))
+    r'\b((?<!% of )all|none|no(?!-confidence)|every(?! (year|month|week|day|session)\b))\b', True, subjects=['Polity', 'Governance'], exclude=NEGATION + r'|\bmotion of no-confidence\b|\bno-confidence motion\b'))
 _techcan = statement_trick('tech-can', 'Future technology: "can" is correct',
     'In science and technology, statements about what a new technology can do are usually correct.',
     r'\b(can|could|(?-i:may)|might|has the potential|is capable)\b', True, subjects=['Science & Tech'])  # not shown: folded into tech-all
@@ -477,7 +486,7 @@ tricks.append(q_trick('word-association', 'Word association',
 found = [
     statement_trick('percentages', 'Percentages are usually wrong',
         'A statement that quotes a percentage (a share, a growth rate, a target) is usually wrong.',
-        r'(%|per ?cent\b|percent\b)', False),
+        r'(\d[\d.,·]*\s*|\b(one|two|three|four|five|ten|fifty|hundred)\s+)(%|per ?cent\b|percent\b)', False),
     statement_trick('membership', 'Membership claims lean wrong',
         'People say a claim that a country is a member of, party to or signatory of a group or treaty is usually wrong. In the PYQs it was not: such claims were true about as often as they were false.',
         r'\b(is|are|was|were|became|become|not|been) (now )?(a |an |the )?(founding |full |permanent |non-permanent |associate )?(member|members|signator(y|ies)|party|parties|observer)s? ((states|countries|nations) )?(of|to|in)\b|\bratified\b|\bsignatory\b', False,
@@ -485,13 +494,13 @@ found = [
     statement_trick('superlatives', 'Firsts and superlatives are risky',
         'Statements claiming the first, largest, highest, longest or "world\'s" are wrong far more often than an average statement.',
         r"\b(first|largest|highest|biggest|longest|oldest|smallest|lowest|most populous|tallest)\b|\bworld's (first|largest|highest|biggest|longest|oldest|smallest|deepest|tallest|youngest|fastest)\b", False,
-        exclude=r'first instance|first meeting|first time|at first|first stage|first phase|first year|highest probability|lowest common|first schedule|first reading'),
+        exclude=r'first instance|first meeting|first time|at first|first stage|first and (second|third) stages|first phase|first year|first session|first Lok Sabha|highest probability|lowest common|first schedule|first reading'),
     statement_trick('examples', 'Statements giving examples ("such as", "including") are correct',
         'A statement that lists examples with such as, including or for example is usually correct.',
         r'\b(such as|including|e\.g\.|for example|for instance)\b', True),
     statement_trick('helps', 'Statements that say something "helps" are correct',
         'A statement that something helps (helps in, helps to) do something is usually correct: a modest claim of benefit is hard to make false.',
-        r'\bhelps?\b', True),
+        r'(?<!self-)\bhelps?\b', True),
     statement_trick('cannot', '"Cannot" statements lean wrong',
         'A statement that something cannot be done or cannot happen is wrong more often than an average statement.',
         r"\b(cannot|can not|can't)\b", False),
@@ -542,7 +551,7 @@ more = [
         r'\b(originated|originates|originate)( and developed)? (in|from|at|with)\b|\b(traces?|traced) (its|their) origins?\b|\b(has|have|had) (its|their) origins? in\b|\bfirst emerged\b|\bwas born out of\b', False),
     statement_trick('connectors', 'Half-true statements joined by while / but / recently',
         'A statement joined by while, but, whereas, therefore or recently often has a correct first half and a wrong second half.',
-        r'\b(while|whereas|but|and therefore|therefore|hence|thus|till recently|until recently|recently)\b', False),
+        r'\b(while(?! \w+ing\b)|whereas|but|unlike|and therefore|therefore|hence|thus|till recently|until recently|recently)\b', False),
     statement_trick('contemporaries', 'History: "were contemporaries" is wrong',
         'Claims that two historical figures were contemporaries, or one was the teacher or student of the other, are usually wrong.',
         r'\bcontemporar(y|ies)\b|\b(disciple|student|teacher|guru) of\b', False),
@@ -551,8 +560,8 @@ more = [
         r'\bIMF\b|International Monetary Fund|World Bank|\bIBRD\b|\bIDA\b', False),
     statement_trick('un-credit', 'Initiatives credited to the UN are suspect',
         'A specific index, report, database or initiative credited to the UN or a UN agency is often wrong; many are run by other bodies.',
-        r'\b(UN|UNEP|UNDP|UNESCO|UNICEF|UNCDF|UNFCCC|UNCTAD|UN-Habitat|United Nations)\b[^.]{0,60}\b(launch\w*|initiative|publish\w*|releas\w*|report|award|index|database|programme|program|campaign)\b'
-        r'|\b(launch\w*|publish\w*|releas\w*)\b[^.]{0,40}\b(UN|UNEP|UNDP|UNESCO|UNICEF|United Nations)\b', False),
+        r'\b(launched|initiated|published|released|hosted|run|set up|created|founded|established|initiative|bureau|agency|body|programme|project|organ|unit|arm)\b '
+        r'(by|of|under|within) (the )?(UN|UNEP|UNDP|UNESCO|UNICEF|UNCDF|UNFCCC|UNCTAD|UN-Habitat|United Nations( \w+ Programme)?)\b(?! (Climate|General Assembly|Conference|members))', False),
     statement_trick('rbi-sebi', 'RBI and SEBI roles are swapped',
         'A statement about who regulates, supervises or registers something, RBI or SEBI, is often wrong: UPSC swaps the two (credit rating agencies and BRSR reports come under SEBI, not RBI).',
         r'\b(regulat\w*|supervis\w*|registered with|register with|mandates?|governed by|under the (control|purview)|oversees?)\b[^.]{0,60}\b(RBI|Reserve Bank|SEBI|Securities and Exchange Board)\b|\b(RBI|Reserve Bank|SEBI|Securities and Exchange Board)\b[^.]{0,40}\b(regulat\w*|supervis\w*|mandates?|registers?|oversees?)\b', False),
@@ -1740,7 +1749,7 @@ PLAIN = {
     'Cut the options that call it correct.']),
  'best-describes': ('Definitions: the broader option',
    ['In “which best describes” questions, compare how wide each option is.',
-    'There were too few cases to prove this; use it only as a last resort.']),
+    'The broadest, most carefully worded option was the answer in 8 of 18 such questions, against 25% for a random pick: a hint, not a rule. Rule out what you can first.']),
  'counter-question': ('“Does not contain X” → check the opposite',
    ['Flip the statement around and ask whether the opposite is true.',
     'Too few cases to be sure; use it as a hint only.']),
@@ -2180,6 +2189,9 @@ if os.environ.get('TRICKS_CASES'):
             for (qid, i), v in sorted(PRED[tid].items(), key=lambda x: (-byid[x[0][0]]['year'], byid[x[0][0]]['num'], x[0][1])):
                 x = textof[(qid, i)]
                 row = {'q': qid, 'text': x['text'], 'note': f"trick says {'correct' if v else 'wrong'}; key: {'correct' if x['true'] else 'wrong'}"}
+                _p = REGEX.get(tid) or MARK.get(tid)
+                if _p:
+                    row['clue'] = sorted({m.group(0).lower() for m in _p.finditer(x['text'])})
                 (worked if x['true'] == v else failed).append(row)
         elif tid in QPICK:
             for qid, k in sorted(QPICK[tid], key=lambda x: (-byid[x[0]]['year'], byid[x[0]]['num'])):

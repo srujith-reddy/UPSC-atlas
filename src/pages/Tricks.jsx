@@ -97,7 +97,7 @@ export default function Tricks() {
           </div>
           <div>
             <p>
-              We checked all {meta.statements.toLocaleString('en-IN')} statements in UPSC Prelims papers from 2011 to 2026 against the answer keys, and found
+              We checked {meta.statements.toLocaleString('en-IN')} statements in UPSC Prelims papers from 2011 to 2026, every one whose answer key tells you if it is true or false, and found
               that <b className="is-t">{Math.round(meta.base_true)}% are true</b> and <b className="is-f">{guessWrong}% are false</b>. Picture it as 100 statements:
               about {Math.round(meta.base_true)} true, {guessWrong} false.
             </p>
