@@ -7,6 +7,7 @@ Writes public/data/pyq/tricks.json.  Run: python scripts/analyse_tricks.py
 """
 import collections
 import json
+import os
 import math
 import re
 import sys
@@ -1126,6 +1127,21 @@ SIMPLE = {
     'longest-name': 'The longest name in the options: not a useful sign',
     'past-answer': 'An old PYQ’s answer is often right again',
 }
+# ------------------------------------------------ tricks moved to High risk by hand
+# Their overall numbers beat chance, but they rest on a narrow set of PYQs and the recent papers don't back them,
+# so they sit with the High-risk tricks and stay out of the working-trick sums.
+RISKY = {
+    'places-none': 'High risk: 8 of its 9 questions are from 2023–26, so it rests on a single recent habit of UPSC; in 2023–26 alone it was right 5 of 8 times. '
+                   'Rule out the pairs you know first, and lean to “none” only when you are left unsure.',
+    'tech-all': 'High risk: it was right 5 of 6 times in 2015–18, but only 7 of 15 times since 2019, as UPSC now mixes made-up uses into the list. '
+                'Check every use you know before picking “all of them”.',
+}
+for t in tricks:
+    if t['id'] in RISKY:
+        t['verdict'] = 'too-few'
+        t['verdict_note'] = RISKY[t['id']]
+
+
 # ------------------------------------------------ combining tricks
 TID = {t['id']: t for t in tricks}
 truth = {(x['q'], x['i']): x['true'] for x in S}
@@ -2278,7 +2294,32 @@ for t in tricks:
                 f'that option was the answer only {sum(lone)} of {len(lone)} times ({pct(sum(lone), len(lone))}%; a random pick gets 25%). Too few to be a rule, but lean away from it.')
         t['extra_line'] = (t.get('extra_line', '') + ' ' + line).strip()
 
-out = {'meta': meta, 'tricks': tricks, 'new': new, 'final': final, 'combine': combine}
+# ------------------------------------------------ statement tone: good news, bad news or neither
+# Every statement was read by hand, without looking at the key, and labelled (scripts/tone_labels.json):
+#   P (positive)  it says something good happens or is the aim: a benefit, growth, help, protection, a success
+#   N (negative)  it says something bad happens: harm, damage, decline, failure, disease, conflict, a crisis
+#   neutral       a plain fact, definition or mechanism with no good or bad news (anything not clearly P or N)
+TONE_LAB = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tone_labels.json'), encoding='utf-8'))
+tone_of = lambda x: {'P': 'positive', 'N': 'negative'}.get(TONE_LAB.get(f"{x['q']}#{x['i']}"), 'neutral')
+tone = {'rows': [], 'periods': [], 'total': len(S), 'base': pct(sum(x['true'] for x in S), len(S))}
+for k in ('positive', 'negative', 'neutral'):
+    xs = [x for x in S if tone_of(x) == k]
+    tr = sum(x['true'] for x in xs)
+    ex = {}
+    for v in (True, False):
+        pool = sorted([x for x in xs if x['true'] == v and len(x['text']) <= 130 and len(x['text'].split()) >= 6 and x['kind'] != 'pairs' and ' : ' not in x['text'] and ' — ' not in x['text']
+                       and not x['text'].startswith('Statement')], key=lambda x: (-x['year'], x['q'], x['i']))
+        seen, pick = set(), []
+        for x in pool:  # one example per question
+            if x['q'] not in seen and len(pick) < 2:
+                seen.add(x['q']); pick.append(x)
+        ex['right' if v else 'wrong'] = [{'q': x['q'], 'year': x['year'], 'text': x['text']} for x in pick]
+    tone['rows'].append({'tone': k, 'n': len(xs), 'right': tr, 'wrong': len(xs) - tr, 'rate': pct(tr, len(xs)), 'examples': ex})
+    tone['periods'].append({'tone': k, 'blocks': [{'from': a, 'to': b, 'n': len(p), 'rate': pct(sum(x['true'] for x in p), len(p))}
+                                                  for a, b in PERIODS for p in [[x for x in xs if a <= x['year'] <= b]]]})
+print('tone', [(r['tone'], r['right'], r['wrong'], r['rate']) for r in tone['rows']])
+
+out = {'meta': meta, 'tricks': tricks, 'new': new, 'final': final, 'combine': combine, 'tone': tone}
 text = json.dumps(out, ensure_ascii=False, separators=(',', ':'))
 for t in out['tricks']:
     if t['id'] in SIMPLE and t['title'] != SIMPLE[t['id']]:

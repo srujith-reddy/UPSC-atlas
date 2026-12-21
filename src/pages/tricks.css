@@ -721,3 +721,17 @@
 /* step 2: the statement with its clue words marked, and each trick line led by the words that set it off */
 .tkl__sbs-text { display: block; margin: 3px 0 4px; font-size: 13.5px; line-height: 1.5; color: var(--text-2); quotes: "“" "”"; }
 .tkl__clue { font-weight: 700; color: var(--text); }
+
+/* statement tone matrix */
+.tkl__tone .tkl__overlap-table { margin: 12px 0; }
+.tkl__tone td small { color: var(--text-3); font-size: 12px; }
+.tkl__tone td.is-p b { color: var(--tk-good); }
+.tkl__tone td.is-m b { color: var(--tk-bad); }
+.tkl__marks-notes p { margin: 10px 0; line-height: 1.55; }
+.tkl__tone-ex { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); margin-top: 14px; }
+.tkl__tone-row { border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+.tkl__tone-row h4 { margin: 0 0 8px; font-size: 14px; }
+.tkl__tone-row h4 small { display: block; font-weight: 400; color: var(--text-3); font-size: 12px; margin-top: 2px; }
+.tkl__tone-row p { margin: 6px 0; font-size: 13.5px; line-height: 1.5; }
+.tkl__tone-row small.is-t { color: var(--tk-good); font-weight: 600; }
+.tkl__tone-row small.is-f { color: var(--tk-bad); font-weight: 600; }

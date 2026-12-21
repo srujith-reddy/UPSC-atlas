@@ -23,7 +23,7 @@ const TABS = [
   { id: 'use', label: 'Use these', hint: 'They do clearly better than not using a trick at all.' },
   { id: 'careful', label: 'Be careful', hint: 'A hint at best. Don’t cut options on these alone.' },
   { id: 'skip', label: 'Last resort', hint: 'Popular, but the answer keys say they barely beat a blind guess, and the ones marked “Backfires” do worse. Use them only when nothing else is left.' },
-  { id: 'unclear', label: 'High risk', hint: 'UPSC has used these too rarely to judge. Some look good, but on so few PYQs that could be luck. Using them is a gamble.' },
+  { id: 'unclear', label: 'High risk', hint: 'UPSC has used these too rarely to judge, or the recent papers no longer back them. Some look good, but that could be luck. Using them is a gamble.' },
 ]
 const SOURCE = (t) => (t.found ? 'Found in the data' : 'Common trick')
 const LETTER = ['a', 'b', 'c', 'd']
@@ -180,6 +180,7 @@ export default function Tricks() {
       {data.combine?.marks && <Marks m={data.combine.marks} score={data.combine.score_wording} />}
       {data.combine?.knowledge && <Knowledge k={data.combine.knowledge} use={data.combine.marks?.groups?.use?.cut?.per10} />}
       {data.combine?.knowledge?.feel && <Feel f={data.combine.knowledge.feel} />}
+      {data.tone && <Tone t={data.tone} />}
       <IfUpscChanges ext={ext} scoreByYear={data.combine?.score_by_year} base={meta.base_true} />
 
       <section className="tkl__final" id="practice">
@@ -578,7 +579,7 @@ const GROUP_SAY = {
   use: 'Every one of these is in profit on its own. The big ones, “only / all / never” and “statement in 3 of the 4 options”, are the ones to learn first because they come up most.',
   careful: 'Still in profit, but by less, and each is right only a little more often than not. Use them to choose between two options you can’t separate, never to cut on their own.',
   skip: 'Most sit near zero and several are below it. Using them is close to guessing blind: you add risk, not marks.',
-  unclear: 'Some numbers look big, but nearly all rest on fewer than 20 questions. One or two lucky questions can make them. Wait until UPSC has used them more.',
+  unclear: 'Some numbers look big, but nearly all rest on fewer than 20 questions, and one or two lucky questions can make them. Two have more questions behind them (“none” for matching places, “all of them” for uses of a new technology) but sit here because the recent papers don’t back them. Wait until UPSC has used them more.',
 }
 
 // a few plain-words lines about the subject table: where the working tricks pay most and least
@@ -1316,6 +1317,81 @@ function YearBars({ rows, base }) {
 function ElimQs({ list }) {
   if (!list?.length) return null
   return <span className="tk__elim-qs"><span className="tk__eg">e.g.</span>{list.map((x) => <QLink key={x.q} id={x.q} year={x.year} />)}</span>
+}
+
+// statement tone: every statement read by hand (without the key) and sorted into good news, bad news or neither
+const TONE_NAME = { positive: 'Positive tone', negative: 'Negative tone', neutral: 'Neutral' }
+const TONE_SAYS = {
+  positive: 'good news: a benefit, growth, help, protection or success',
+  negative: 'bad news: harm, damage, decline, failure, disease or conflict',
+  neutral: 'a plain fact, name, number or mechanism, with no good or bad news',
+}
+function Tone({ t }) {
+  const row = Object.fromEntries(t.rows.map((r) => [r.tone, r]))
+  const p = row.positive, n = row.negative, z = row.neutral
+  const fmt = (v) => v.toLocaleString('en-IN')
+  const share = (r) => Math.round((r.n / t.total) * 100)
+  return (
+    <section className="tkl__marks tkl__tone" id="tone">
+      <h2 className="tk__h2">Good news or bad news: does the tone give it away?</h2>
+      <p className="tk__sub">
+        We read all {fmt(t.total)} statements by hand, without looking at the answer key, and sorted each one by its tone. A statement has a
+        <b> positive tone</b> if it says something good happens or is the aim (it helps, protects, improves, promotes, succeeds), and a
+        <b> negative tone</b> if it says something bad happens (harm, damage, decline, failure, disease, conflict). Anything that isn’t clearly
+        one or the other, like a name, a date, a place or how something works, is <b>neutral</b>.
+      </p>
+
+      <div className="tkl__overlap-table">
+        <table>
+          <thead><tr><th scope="col">Statement</th><th scope="col">Statement was right</th><th scope="col">Statement was wrong</th><th scope="col">Right</th></tr></thead>
+          <tbody>
+            {t.rows.map((r) => (
+              <tr key={r.tone}>
+                <td><b>{TONE_NAME[r.tone]}</b><br /><small>{fmt(r.n)} statements ({share(r)}%)</small></td>
+                <td>{fmt(r.right)}</td>
+                <td>{fmt(r.wrong)}</td>
+                <td className={r.rate >= t.base + 5 ? 'is-p' : r.rate <= t.base - 5 ? 'is-m' : ''}><b>{Math.round(r.rate)}%</b></td>
+              </tr>
+            ))}
+            <tr className="is-ref"><td>All statements</td><td>{fmt(t.rows.reduce((a, r) => a + r.right, 0))}</td><td>{fmt(t.rows.reduce((a, r) => a + r.wrong, 0))}</td><td><b>{Math.round(t.base)}%</b></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div className="tkl__marks-notes">
+        <p><b>Tone is not a sign that a statement is wrong.</b> Statements with a positive tone were right {Math.round(p.rate)}% of the time and those with a
+          negative tone {Math.round(n.rate)}%, both above the {Math.round(t.base)}% of all statements. Plain, neutral facts were right only {Math.round(z.rate)}%.</p>
+        <p><b>A likely reason:</b> UPSC usually makes a statement wrong by changing a name, a number, a place or who does what, and those are neutral facts. A statement
+          about what something is for, or what harm it does, is the part the examiner copies from the source, so it tends to survive.</p>
+        <p><b>How to use it:</b> don’t mark a statement false because it sounds too good or too gloomy. If you have nothing else to go on, a statement with a clear
+          tone leans true. Spend your doubt on the plain facts inside it.</p>
+        <p><b>How sure is this?</b> The positive-tone lean held in every four-year block ({t.periods.find((x) => x.tone === 'positive').blocks.map((b) => `${Math.round(b.rate)}%`).join(', ')}).
+          The negative-tone number rests on only {n.n} statements, so treat it as a hint. Only {Math.round(((p.n + n.n) / t.total) * 100)}% of statements have a clear tone at all; the rest are neutral.</p>
+      </div>
+
+      <div className="tkl__overlap-table">
+        <table>
+          <thead><tr><th scope="col">Right, by years</th>{t.periods[0].blocks.map((b) => <th scope="col" key={b.from}>{b.from}–{String(b.to).slice(2)}</th>)}</tr></thead>
+          <tbody>
+            {t.periods.map((r) => (
+              <tr key={r.tone}><td>{TONE_NAME[r.tone]}</td>{r.blocks.map((b) => <td key={b.from}>{b.rate != null ? `${Math.round(b.rate)}%` : '–'} <small>of {b.n}</small></td>)}</tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <div className="tkl__tone-ex">
+        {t.rows.map((r) => (
+          <div key={r.tone} className="tkl__tone-row">
+            <h4>{TONE_NAME[r.tone]} <small>{TONE_SAYS[r.tone]}</small></h4>
+            {['right', 'wrong'].map((k) => r.examples[k].map((e) => (
+              <p key={e.q + k}><QLink id={e.q} year={e.year} /> “{e.text}” <small className={k === 'right' ? 'is-t' : 'is-f'}>{k === 'right' ? 'right' : 'wrong'}</small></p>
+            )))}
+          </div>
+        ))}
+      </div>
+    </section>
+  )
 }
 
 function QLink({ id, year }) {
