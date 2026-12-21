@@ -8,7 +8,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import vm from 'node:vm'
-import { gsQuestionPath, gsQuestionTitle, gsYearTitle, GS_PAGE_YEARS } from '../src/pyqLinks.js'
+import { PAPER_NAME, questionPath, questionTitle, yearPath, yearTitle, GS_PAGE_YEARS } from '../src/pyqLinks.js'
 
 const SITE = 'https://upscatlas.in'
 const DIST = path.resolve('dist')
@@ -115,12 +115,11 @@ fs.writeFileSync(path.join(DIST, 'app.html'), shell
 for (const [route, description] of PAGES) write(route, page(route, description))
 for (const [route, description] of NOINDEX) write(route, page(route, description, { noindex: true }))
 
-// ---- one page per GS question (2011 onwards) and one per year's paper ----
+// ---- one page per question (GS and CSAT, 2011 onwards) and one per year's paper ----
 // The page's own HTML carries the question, options, answer and explanation, so search engines can read it
 // without running the app; the app then loads over it and shows the same question.
 const PYQ_DIR = path.resolve('public/data/pyq')
-const gsAll = (() => { const j = JSON.parse(fs.readFileSync(path.join(PYQ_DIR, 'gs.json'), 'utf8')); return Array.isArray(j) ? j : j.questions })()
-const gs = gsAll.filter((q) => gsQuestionPath(q.id)).sort((a, b) => b.year - a.year || a.num - b.num)
+const readPaper = (file) => { const j = JSON.parse(fs.readFileSync(path.join(PYQ_DIR, file), 'utf8')); return Array.isArray(j) ? { questions: j } : j }
 const explain = {}
 for (let y = GS_PAGE_YEARS[0]; y <= GS_PAGE_YEARS[1]; y++) {
   const f = path.join(PYQ_DIR, `explanations-${y}.json`)
@@ -131,7 +130,7 @@ const LETTERS = ['a', 'b', 'c', 'd', 'e']
 const flat = (t) => String(t).replace(/\s+/g, ' ').trim()
 const cut = (t, n) => (t.length > n ? `${t.slice(0, t.lastIndexOf(' ', n - 1) > n * 0.6 ? t.lastIndexOf(' ', n - 1) : n - 1)}…` : t)
 const paras = (t) => String(t).split(/\r?\n/).map((x) => x.trim()).filter(Boolean)
-const SSR_CSS = '<style>.ssr{max-width:760px;margin:0 auto;padding:24px 18px;font:16px/1.6 system-ui,sans-serif}.ssr nav{font-size:14px;margin-bottom:12px}.ssr h1{font-size:24px;line-height:1.3}.ssr ol{padding-left:24px}.ssr li{margin:4px 0}.ssr .ssr-ans{font-weight:600}</style>'
+const SSR_CSS = '<style>.ssr{max-width:760px;margin:0 auto;padding:24px 18px;font:16px/1.6 system-ui,sans-serif}.ssr nav{font-size:14px;margin-bottom:12px}.ssr h1{font-size:24px;line-height:1.3}.ssr ol{padding-left:24px}.ssr li{margin:4px 0}.ssr .ssr-ans{font-weight:600}.ssr img{max-width:100%;height:auto}.ssr table{border-collapse:collapse}.ssr td,.ssr th{border:1px solid #999;padding:4px 8px}.ssr blockquote{margin:12px 0;padding-left:14px;border-left:3px solid #999}</style>'
 
 function shellWith({ title, description, url, body, jsonld, noindex = false }) {
   const tags = [
@@ -161,61 +160,81 @@ const crumbs = (items) => ({
   itemListElement: items.map(([name, route], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE + route })),
 })
 const crumbHtml = (items) => `<nav aria-label="Breadcrumb">${items.map(([name, route]) => `<a href="${route}">${esc(name)}</a>`).join(' › ')}</nav>`
+const tableHtml = (t) => `<table><thead><tr>${t.columns.map((c) => `<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${t.rows.map((r) => `<tr>${r.map((c) => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`
 
-const byYear = {}
-for (const q of gs) (byYear[q.year] ??= []).push(q)
-const questionRoutes = []
-for (const [year, list] of Object.entries(byYear)) {
-  list.sort((a, b) => a.num - b.num)
-  list.forEach((q, i) => {
-    const route = gsQuestionPath(q.id)
-    const url = SITE + route
-    const ans = LETTERS.indexOf(q.answer)
-    const ex = explain[q.id]
-    const exParas = ex ? (Array.isArray(ex) ? ex : [ex]).flatMap(paras) : []
-    const trail = [['UPSCAtlas', '/'], ['Prelims PYQs', '/prelims/pyq'], [`${year} paper`, `/prelims/pyq/${year}`], [`Question ${q.num}`, route]]
-    const prev = list[i - 1], next = list[i + 1]
-    const body = `<article class="ssr">${crumbHtml(trail.slice(0, 3))}
-<h1>UPSC Prelims ${year}, GS Paper I, Question ${q.num}</h1>
+// writes every question page and year page of one paper; returns [question routes to index, year routes]
+function writePaper(paper, file) {
+  const data = readPaper(file)
+  const passages = data.passages || {}
+  const csat = paper === 'csat'
+  const label = csat ? ' CSAT' : ''
+  const byYear = {}
+  for (const q of data.questions) if (questionPath(q.id)) (byYear[q.year] ??= []).push(q)
+  const years = Object.keys(byYear).sort((a, b) => b - a)
+  const questionRoutes = []
+  const paperCrumb = csat ? ['CSAT PYQs', '/prelims/pyq?paper=csat'] : ['Prelims PYQs', '/prelims/pyq']
+  for (const year of years) {
+    const list = byYear[year].sort((a, b) => a.num - b.num)
+    const yearRoute = yearPath(year, paper)
+    list.forEach((q, i) => {
+      const route = questionPath(q.id)
+      const ans = LETTERS.indexOf(q.answer)
+      const ex = explain[q.id]
+      const exParas = ex ? (Array.isArray(ex) ? ex : [ex]).flatMap(paras) : []
+      const passage = q.passage && passages[q.passage]
+      const trail = [['UPSCAtlas', '/'], paperCrumb, [`${year}${label} paper`, yearRoute], [`Question ${q.num}`, route]]
+      const prev = list[i - 1], next = list[i + 1]
+      const source = q.answer_note || `Source: ${KEY_LABEL[q.answer_src] || 'answer key'}.`
+      const body = `<article class="ssr">${crumbHtml(trail.slice(0, 3))}
+<h1>UPSC Prelims ${year}, ${PAPER_NAME[paper]}, Question ${q.num}</h1>
 <p>${esc([q.subject, q.topic].filter(Boolean).join(' · '))}</p>
-${paras(q.stem).map((x) => `<p>${esc(x)}</p>`).join('\n')}
+${passage ? `<h2>Passage</h2>\n<blockquote>${paras(passage).map((x) => `<p>${esc(x)}</p>`).join('\n')}</blockquote>\n` : ''}${paras(q.stem).map((x) => `<p>${esc(x)}</p>`).join('\n')}
+${q.table ? tableHtml(q.table) : ''}${q.img ? `<p><img src="/data/pyq/${esc(q.img)}" alt="Figure for UPSC Prelims ${year}${label} question ${q.num}" loading="lazy" /></p>` : ''}
 <ol type="a">${q.options.map((o) => `<li>${esc(flat(o))}</li>`).join('')}</ol>
-${ans >= 0 ? `<p class="ssr-ans">Answer: (${q.answer}) ${esc(flat(q.options[ans]))}</p><p><small>Source: ${KEY_LABEL[q.answer_src] || 'answer key'}.</small></p>` : '<p>The answer key for this question is not available.</p>'}
+${ans >= 0 ? `<p class="ssr-ans">Answer: (${q.answer}) ${esc(flat(q.options[ans]))}</p><p><small>${esc(source)}</small></p>` : `<p>${esc(q.answer_note || 'The answer key for this question is not available.')}</p>`}
 ${exParas.length ? `<h2>Explanation</h2>\n${exParas.map((x) => `<p>${esc(x)}</p>`).join('\n')}` : ''}
-<p>${prev ? `<a href="${gsQuestionPath(prev.id)}">← Question ${prev.num}</a> · ` : ''}<a href="/prelims/pyq/${year}">All ${year} questions</a>${next ? ` · <a href="${gsQuestionPath(next.id)}">Question ${next.num} →</a>` : ''}</p>
+<p>${prev ? `<a href="${questionPath(prev.id)}">← Question ${prev.num}</a> · ` : ''}<a href="${yearRoute}">All ${year}${label} questions</a>${next ? ` · <a href="${questionPath(next.id)}">Question ${next.num} →</a>` : ''}</p>
 </article>`
-    const description = `${cut(flat(q.stem), 150)} Answer and explanation for UPSC Prelims ${year} Q${q.num}.`
-    write(route, shellWith({ title: gsQuestionTitle(q), description, url, body, jsonld: crumbs(trail), noindex: ans < 0 }))
-    if (ans >= 0) questionRoutes.push(route)
-  })
-  const route = `/prelims/pyq/${year}`
-  const others = Object.keys(byYear).sort((a, b) => b - a)
-  const body = `<article class="ssr">${crumbHtml([['UPSCAtlas', '/'], ['Prelims PYQs', '/prelims/pyq']])}
-<h1>UPSC Prelims ${year} Question Paper: GS Paper I</h1>
-<p>All ${list.length} questions from the ${year} UPSC Civil Services Prelims General Studies Paper I, each with the answer and an explanation.</p>
-<ol>${list.map((q) => `<li value="${q.num}"><a href="${gsQuestionPath(q.id)}">${esc(cut(flat(q.stem), 110))}</a> <small>${esc(q.subject || '')}</small></li>`).join('\n')}</ol>
-<p>Other years: ${others.filter((y) => y !== year).map((y) => `<a href="/prelims/pyq/${y}">${y}</a>`).join(' · ')}</p>
+      // a comprehension question's own words are generic ("Which of the following is the most logical inference…"): add the passage's start
+      const lead = flat(q.stem).length < 90 && passage ? `${flat(q.stem)} Passage: ${cut(flat(passage), 100)}` : cut(flat(q.stem), 150)
+      const description = `${lead} Answer and explanation for UPSC Prelims ${year}${label} Q${q.num}.`
+      write(route, shellWith({ title: questionTitle(q), description, url: SITE + route, body, jsonld: crumbs(trail), noindex: ans < 0 }))
+      if (ans >= 0) questionRoutes.push(route)
+    })
+    const body = `<article class="ssr">${crumbHtml([['UPSCAtlas', '/'], paperCrumb])}
+<h1>UPSC Prelims ${year}${label} Question Paper: ${PAPER_NAME[paper]}</h1>
+<p>All ${list.length} questions from the ${year} UPSC Civil Services Prelims ${csat ? 'Civil Services Aptitude Test (CSAT, GS Paper II)' : 'General Studies Paper I'}, each with the answer and an explanation.</p>
+<ol>${list.map((q) => `<li value="${q.num}"><a href="${questionPath(q.id)}">${esc(cut(flat(q.stem), 110))}</a> <small>${esc([q.subject, csat ? q.topic : ''].filter(Boolean).join(', '))}</small></li>`).join('\n')}</ol>
+<p>Other years: ${years.filter((y) => y !== year).map((y) => `<a href="${yearPath(y, paper)}">${y}</a>`).join(' · ')}</p>
+<p><a href="${yearPath(year, csat ? 'gs' : 'csat')}">${year} ${csat ? 'GS Paper I' : 'CSAT'} questions</a></p>
 </article>`
-  write(route, shellWith({
-    title: gsYearTitle(year), url: SITE + route, body,
-    description: `All ${list.length} questions from the UPSC Prelims ${year} GS Paper I, with answers and explanations, topic by topic. Free.`,
-    jsonld: crumbs([['UPSCAtlas', '/'], ['Prelims PYQs', '/prelims/pyq'], [`${year} paper`, route]]),
-  }))
+    write(yearRoute, shellWith({
+      title: yearTitle(year, paper), url: SITE + yearRoute, body,
+      description: `All ${list.length} questions from the UPSC Prelims ${year} ${csat ? 'CSAT (GS Paper II)' : 'GS Paper I'}, with answers and explanations, topic by topic. Free.`,
+      jsonld: crumbs([['UPSCAtlas', '/'], paperCrumb, [`${year}${label} paper`, yearRoute]]),
+    }))
+  }
+  return [questionRoutes, years.map((y) => yearPath(y, paper))]
 }
-const yearRoutes = Object.keys(byYear).map((y) => `/prelims/pyq/${y}`)
+const [gsRoutes, gsYears] = writePaper('gs', 'gs.json')
+const [csatRoutes, csatYears] = writePaper('csat', 'csat.json')
 
-// ---- sitemaps: an index pointing to one file for the main pages and one for the GS question pages ----
+// ---- sitemaps: an index pointing to one file for the main pages and one per paper's question pages ----
 const today = new Date().toISOString().slice(0, 10)
 const urlset = (rows) => '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
   rows.map(([route, priority]) => `  <url><loc>${SITE}${route}</loc><lastmod>${today}</lastmod><priority>${priority.toFixed(1)}</priority></url>`).join('\n') + '\n</urlset>\n'
-fs.writeFileSync(path.join(DIST, 'sitemap-pages.xml'), urlset([...PAGES.map(([route, , priority]) => [route, priority]), ...yearRoutes.map((r) => [r, 0.7])]))
-fs.writeFileSync(path.join(DIST, 'sitemap-gs-questions.xml'), urlset(questionRoutes.map((r) => [r, 0.5])))
+const MAPS = {
+  'sitemap-pages.xml': [...PAGES.map(([route, , priority]) => [route, priority]), ...[...gsYears, ...csatYears].map((r) => [r, 0.7])],
+  'sitemap-gs-questions.xml': gsRoutes.map((r) => [r, 0.5]),
+  'sitemap-csat-questions.xml': csatRoutes.map((r) => [r, 0.5]),
+}
+for (const [f, rows] of Object.entries(MAPS)) fs.writeFileSync(path.join(DIST, f), urlset(rows))
 fs.writeFileSync(path.join(DIST, 'sitemap.xml'),
   '<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-  ['sitemap-pages.xml', 'sitemap-gs-questions.xml'].map((f) => `  <sitemap><loc>${SITE}/${f}</loc><lastmod>${today}</lastmod></sitemap>`).join('\n') +
+  Object.keys(MAPS).map((f) => `  <sitemap><loc>${SITE}/${f}</loc><lastmod>${today}</lastmod></sitemap>`).join('\n') +
   '\n</sitemapindex>\n')
 
 fs.writeFileSync(path.join(DIST, 'robots.txt'),
   `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`)
 
-console.log(`seo: ${PAGES.length} pages, ${NOINDEX.length} noindex pages, ${yearRoutes.length} year papers, ${questionRoutes.length} question pages, sitemaps, robots.txt`)
+console.log(`seo: ${PAGES.length} pages, ${NOINDEX.length} noindex pages, ${gsYears.length}+${csatYears.length} year papers, ${gsRoutes.length} GS + ${csatRoutes.length} CSAT question pages, sitemaps, robots.txt`)

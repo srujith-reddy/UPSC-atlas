@@ -7,7 +7,7 @@ import Essentials from './pages/Essentials.jsx'
 import PracticeHub from './practice/PracticeHub.jsx'
 import Spinner from './Spinner.jsx'
 import Pyq from './pages/Pyq.jsx'
-import { GS_PAGE_YEARS } from './pyqLinks.js'
+import { GS_PAGE_YEARS, questionId } from './pyqLinks.js'
 import CommandBar from './CommandBar.jsx'
 import Timer from './Timer.jsx'
 import Account from './pages/Account.jsx'
@@ -191,6 +191,9 @@ export default function App() {
           <Route path="/prelims/pyq" element={<Pyq />} />
           <Route path="/prelims/pyq/questions" element={<Pyq showQuestions />} />
           <Route path="/prelims/pyq/test" element={<Pyq takeTest />} />
+          <Route path="/prelims/pyq/csat" element={<Navigate to="/prelims/pyq?paper=csat" replace />} />
+          <Route path="/prelims/pyq/csat/:year/:q" element={<PyqQuestionPage paper="csat" />} />
+          <Route path="/prelims/pyq/csat/:year" element={<PyqYearPage paper="csat" />} />
           <Route path="/prelims/pyq/:year/:q" element={<PyqQuestionPage />} />
           <Route path="/prelims/pyq/:year" element={<PyqYearPage />} />
           <Route path="/notes/:pageId?" element={<Suspense fallback={<PageLoader label="Loading your notes…" />}><NotesPage /></Suspense>} />
@@ -296,25 +299,27 @@ function ThemedMaps() {
   return <Suspense fallback={<PageLoader label="Loading the Atlas…" />}><MapsPage key={theme} /></Suspense>
 }
 
-// Shown while a section's code is downloading
-// one GS question (/prelims/pyq/2024/q49) or one year's GS paper (/prelims/pyq/2024): pages Google can index
-function gsYear(y) {
+// one question (/prelims/pyq/2024/q49, /prelims/pyq/csat/2024/q49) or one year's paper (/prelims/pyq/2024,
+// /prelims/pyq/csat/2024): pages Google can index
+function pageYear(y) {
   const n = /^\d{4}$/.test(y || '') ? Number(y) : 0
   return n >= GS_PAGE_YEARS[0] && n <= GS_PAGE_YEARS[1] ? n : 0
 }
-function PyqQuestionPage() {
+function PyqQuestionPage({ paper = 'gs' }) {
   const { year, q } = useParams()
-  const y = gsYear(year)
+  const y = pageYear(year)
   const m = /^q(\d{1,3})$/.exec(q || '')
-  if (!y || !m || Number(m[1]) < 1 || Number(m[1]) > 100) return <Navigate to="/prelims/pyq" replace />
-  return <Pyq showQuestions onlyId={`${y}-A-${m[1].padStart(3, '0')}`} />
+  const most = paper === 'csat' ? 80 : 100
+  if (!y || !m || Number(m[1]) < 1 || Number(m[1]) > most) return <Navigate to={`/prelims/pyq?paper=${paper}`} replace />
+  return <Pyq showQuestions fixedPaper={paper} onlyId={questionId(y, m[1], paper)} />
 }
-function PyqYearPage() {
-  const y = gsYear(useParams().year)
-  if (!y) return <Navigate to="/prelims/pyq" replace />
-  return <Pyq showQuestions yearPage={y} />
+function PyqYearPage({ paper = 'gs' }) {
+  const y = pageYear(useParams().year)
+  if (!y) return <Navigate to={`/prelims/pyq?paper=${paper}`} replace />
+  return <Pyq showQuestions fixedPaper={paper} yearPage={y} />
 }
 
+// Shown while a section's code is downloading
 function PageLoader({ label }) {
   return <div className="page-loader" role="status"><Spinner size={26} /><span>{label}</span></div>
 }

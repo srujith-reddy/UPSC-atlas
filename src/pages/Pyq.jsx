@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import Spinner from '../Spinner.jsx'
 import Icon from '../icons.jsx'
 import { Link, useLocation, useNavigate, useSearchParams } from 'react-router-dom'
-import { gsQuestionPath, gsQuestionTitle } from '../pyqLinks.js'
+import { PAPER_NAME, questionPath, questionTitle, yearPath } from '../pyqLinks.js'
 import { useHistoryView } from '../useRouteScroll.js'
 import PyqAnalysis from './PyqAnalysis.jsx'
 import PyqTest from './PyqTest.jsx'
@@ -171,14 +171,15 @@ function yearTitle(scored, total) {
     : `${scored} questions`
 }
 
-// onlyId / yearPage: the address itself names one GS question (/prelims/pyq/2024/q49) or one year's paper (/prelims/pyq/2024)
-export default function Pyq({ showQuestions = false, takeTest = false, onlyId = '', yearPage = 0 }) {
+// onlyId / yearPage: the address itself names one question (/prelims/pyq/2024/q49, /prelims/pyq/csat/2024/q49)
+// or one year's paper (/prelims/pyq/2024, /prelims/pyq/csat/2024); fixedPaper says which paper
+export default function Pyq({ showQuestions = false, takeTest = false, onlyId = '', yearPage = 0, fixedPaper = 'gs' }) {
   const [params, setParams] = useSearchParams()
   const { pathname, search, state } = useLocation()
   const navigate = useNavigate()
   const fromFilters = { fromPyqFilters: pathname + search }
   const fixed = Boolean(onlyId || yearPage)
-  const paper = fixed ? 'gs' : params.get('paper') === 'csat' ? 'csat' : 'gs'
+  const paper = fixed ? fixedPaper : params.get('paper') === 'csat' ? 'csat' : 'gs'
   const fp = useMemo(() => (fixed ? new URLSearchParams() : params), [fixed, params])  // a fixed page ignores any ?filters
   const filters = useMemo(() => ({
     source: parseSource(fp.get('source'), paper),
@@ -376,15 +377,16 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
   // Practice view: → or > for the next question, ← or < for the previous one (not while typing)
   // an old ?id= link to a GS question that now has its own page goes there instead
   useEffect(() => {
-    if (fixed || !showQuestions || paper !== 'gs' || source !== 'cse') return
-    const to = gsQuestionPath(only)
+    if (fixed || !showQuestions || source !== 'cse') return
+    const to = questionPath(only)
     if (to) navigate(to, { replace: true })
   }, [fixed, showQuestions, paper, source, only]) // eslint-disable-line react-hooks/exhaustive-deps
   // a question page names its question in the tab title (the first load already has it from the page's HTML)
   useEffect(() => {
     if (!onlyId || !list[0]) return
     const q = list[0]
-    if (!document.title.startsWith(`UPSC Prelims ${q.year} Q${q.num}:`)) document.title = gsQuestionTitle(q)
+    const t = questionTitle(q)
+    if (!document.title.startsWith(t.slice(0, t.indexOf(':') + 1))) document.title = t
   }, [onlyId, list])
   const practiceKeys = showQuestions && mode === 'practice' && list.length > 0
   useEffect(() => {
@@ -720,7 +722,7 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
           </div>
 
           {only && onlyId && list[0] && (
-            <p className="pyq__only">UPSC Prelims {list[0].year}, GS Paper I, question {list[0].num}. <Link className="link" to={`${PYQ_PATH}/${list[0].year}`}>All {list[0].year} questions</Link></p>
+            <p className="pyq__only">UPSC Prelims {list[0].year}, {PAPER_NAME[paper]}, question {list[0].num}. <Link className="link" to={yearPath(list[0].year, paper)}>All {list[0].year} {paper === 'csat' ? 'CSAT ' : ''}questions</Link></p>
           )}
           {only && !onlyId && (
             <p className="pyq__only">Showing one bookmarked question. <button type="button" className="link" onClick={() => updateFilters({})}>Show all questions</button></p>
@@ -806,7 +808,7 @@ export function QuestionCard({ q, paper, passages, chosen, onAnswer, big, testMo
       <header className="qcard__head">
         {q.num != null && (() => {
           // outside a test, the number links to the question's own page (GS 2011 onwards)
-          const own = !testMode && paper === 'gs' && (!q.exam || q.exam === 'cse') && gsQuestionPath(q.id)
+          const own = !testMode && (!q.exam || q.exam === 'cse') && questionPath(q.id)
           return own ? <Link className="qcard__num" to={own} title="Open this question on its own page">Q{q.num}</Link> : <span className="qcard__num">Q{q.num}</span>
         })()}
         <span className="tag tag--year">{q.yearLabel ?? q.year}</span>
@@ -882,7 +884,7 @@ function pyqBookmark(q, paper, examLabel) {
     kind: 'pyq',
     text: text.length > 320 ? `${text.slice(0, 318)}…` : text,
     meta: [`${examLabel ?? 'UPSC CSE'} ${q.yearLabel ?? q.year}`, q.num != null ? `Q${q.num}` : '', paper === 'csat' ? 'CSAT' : 'GS Paper I', q.subject].filter(Boolean).join(' · '),
-    to: (paper === 'gs' && (!q.exam || q.exam === 'cse') && gsQuestionPath(q.id)) || `${PYQ_PATH}/questions?${params}`,
+    to: ((!q.exam || q.exam === 'cse') && questionPath(q.id)) || `${PYQ_PATH}/questions?${params}`,
   }
 }
 

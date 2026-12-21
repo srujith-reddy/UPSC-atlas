@@ -40,6 +40,8 @@
     if (EXACT[p]) return p === '/' ? EXACT[p] : EXACT[p] + ' · ' + SITE
     var m
     // one GS question / one year's GS paper (src/pyqLinks.js has the same wording)
+    if ((m = p.match(/^\/prelims\/pyq\/csat\/(\d{4})\/q(\d{1,3})$/))) return 'UPSC Prelims ' + m[1] + ' CSAT Q' + Number(m[2]) + ' · ' + SITE
+    if ((m = p.match(/^\/prelims\/pyq\/csat\/(\d{4})$/))) return 'UPSC Prelims ' + m[1] + ' CSAT Question Paper (GS Paper II) with Answers · ' + SITE
     if ((m = p.match(/^\/prelims\/pyq\/(\d{4})\/q(\d{1,3})$/))) return 'UPSC Prelims ' + m[1] + ' Q' + Number(m[2]) + ' · ' + SITE
     if ((m = p.match(/^\/prelims\/pyq\/(\d{4})$/))) return 'UPSC Prelims ' + m[1] + ' Question Paper (GS Paper I) with Answers · ' + SITE
     if ((m = p.match(/^\/essentials\/maps\/([^/]+)\/practice$/))) return words(m[1]) + ' Map Practice · ' + SITE
@@ -56,8 +58,8 @@
       var path = new URL(url == null ? location.href : url, location.href).pathname
       var t = titleFor(path)
       // a question page's own HTML carries a fuller title ("UPSC Prelims 2024 Q49: Polity, Bills · UPSCAtlas"): keep it
-      var qm = path.match(/^\/prelims\/pyq\/(\d{4})\/q(\d{1,3})\/?$/)
-      if (qm && document.title.indexOf('UPSC Prelims ' + qm[1] + ' Q' + Number(qm[2]) + ':') === 0) { seo(path); return }
+      var qm = path.match(/^\/prelims\/pyq\/(csat\/)?(\d{4})\/q(\d{1,3})\/?$/)
+      if (qm && document.title.indexOf('UPSC Prelims ' + qm[2] + (qm[1] ? ' CSAT' : '') + ' Q' + Number(qm[3]) + ':') === 0) { seo(path); return }
       // keep a running test timer's "⏱ 12:34 · " prefix
       var timer = (document.title.match(/^⏱ \S+ · /) || [''])[0]
       document.title = timer + t
