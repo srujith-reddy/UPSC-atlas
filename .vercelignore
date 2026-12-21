@@ -1,0 +1,11 @@
+# files the Vercel CLI must not upload (it reads this instead of .gitignore)
+node_modules
+dist
+data/raw
+.prepverse/
+.vercel
+.env*
+!.env.example
+.claude/
+promo/
+tricks-every-case.pdf
