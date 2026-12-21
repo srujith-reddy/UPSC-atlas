@@ -7,7 +7,7 @@ import Essentials from './pages/Essentials.jsx'
 import PracticeHub from './practice/PracticeHub.jsx'
 import Spinner from './Spinner.jsx'
 import Pyq from './pages/Pyq.jsx'
-import { GS_PAGE_YEARS, questionId } from './pyqLinks.js'
+import { PAGE_YEARS, questionId } from './pyqLinks.js'
 import CommandBar from './CommandBar.jsx'
 import Timer from './Timer.jsx'
 import Account from './pages/Account.jsx'
@@ -301,20 +301,18 @@ function ThemedMaps() {
 
 // one question (/prelims/pyq/2024/q49, /prelims/pyq/csat/2024/q49) or one year's paper (/prelims/pyq/2024,
 // /prelims/pyq/csat/2024): pages Google can index
-function pageYear(y) {
+function pageYear(y, paper) {
   const n = /^\d{4}$/.test(y || '') ? Number(y) : 0
-  return n >= GS_PAGE_YEARS[0] && n <= GS_PAGE_YEARS[1] ? n : 0
+  return n >= PAGE_YEARS[paper][0] && n <= PAGE_YEARS[paper][1] ? n : 0
 }
 function PyqQuestionPage({ paper = 'gs' }) {
   const { year, q } = useParams()
-  const y = pageYear(year)
-  const m = /^q(\d{1,3})$/.exec(q || '')
-  const most = paper === 'csat' ? 80 : 100
-  if (!y || !m || Number(m[1]) < 1 || Number(m[1]) > most) return <Navigate to={`/prelims/pyq?paper=${paper}`} replace />
-  return <Pyq showQuestions fixedPaper={paper} onlyId={questionId(y, m[1], paper)} />
+  const id = questionId(year, q, paper)
+  if (!id) return <Navigate to={`/prelims/pyq?paper=${paper}`} replace />
+  return <Pyq showQuestions fixedPaper={paper} onlyId={id} />
 }
 function PyqYearPage({ paper = 'gs' }) {
-  const y = pageYear(useParams().year)
+  const y = pageYear(useParams().year, paper)
   if (!y) return <Navigate to={`/prelims/pyq?paper=${paper}`} replace />
   return <Pyq showQuestions fixedPaper={paper} yearPage={y} />
 }

@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import Spinner from '../Spinner.jsx'
 import Icon from '../icons.jsx'
 import { Link, useLocation, useNavigate, useSearchParams } from 'react-router-dom'
-import { PAPER_NAME, questionPath, questionTitle, yearPath } from '../pyqLinks.js'
+import { paperName, questionPath, questionTitle, yearPath } from '../pyqLinks.js'
 import { useHistoryView } from '../useRouteScroll.js'
 import PyqAnalysis from './PyqAnalysis.jsx'
 import PyqTest from './PyqTest.jsx'
@@ -722,7 +722,7 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
           </div>
 
           {only && onlyId && list[0] && (
-            <p className="pyq__only">UPSC Prelims {list[0].year}, {PAPER_NAME[paper]}, question {list[0].num}. <Link className="link" to={yearPath(list[0].year, paper)}>All {list[0].year} {paper === 'csat' ? 'CSAT ' : ''}questions</Link></p>
+            <p className="pyq__only">UPSC Prelims {list[0].year}, {paperName(paper, list[0].year)}{list[0].num != null ? `, question ${list[0].num}` : ''}. <Link className="link" to={yearPath(list[0].year, paper)}>All {list[0].year} {paper === 'csat' ? 'CSAT ' : ''}questions</Link></p>
           )}
           {only && !onlyId && (
             <p className="pyq__only">Showing one bookmarked question. <button type="button" className="link" onClick={() => updateFilters({})}>Show all questions</button></p>

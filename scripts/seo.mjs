@@ -8,7 +8,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import vm from 'node:vm'
-import { PAPER_NAME, questionPath, questionTitle, yearPath, yearTitle, GS_PAGE_YEARS } from '../src/pyqLinks.js'
+import { subjectName, paperName, questionPath, questionTitle, yearPath, yearTitle, PAGE_YEARS } from '../src/pyqLinks.js'
 
 const SITE = 'https://upscatlas.in'
 const DIST = path.resolve('dist')
@@ -62,7 +62,7 @@ ctx.window.addEventListener = () => {}
 vm.runInNewContext(fs.readFileSync('public/page-titles.js', 'utf8'), ctx)
 const titleFor = ctx.__pageTitleFor
 
-const esc = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
 
 const shell = fs.readFileSync(path.join(DIST, 'index.html'), 'utf8')
 if (!shell.includes('<!--seo-->')) throw new Error('dist/index.html has no <!--seo--> marker: run vite build first (npm run build does both)')
@@ -121,11 +121,25 @@ for (const [route, description] of NOINDEX) write(route, page(route, description
 const PYQ_DIR = path.resolve('public/data/pyq')
 const readPaper = (file) => { const j = JSON.parse(fs.readFileSync(path.join(PYQ_DIR, file), 'utf8')); return Array.isArray(j) ? { questions: j } : j }
 const explain = {}
-for (let y = GS_PAGE_YEARS[0]; y <= GS_PAGE_YEARS[1]; y++) {
+for (let y = PAGE_YEARS.gs[0]; y <= PAGE_YEARS.gs[1]; y++) {
   const f = path.join(PYQ_DIR, `explanations-${y}.json`)
   if (fs.existsSync(f)) Object.assign(explain, JSON.parse(fs.readFileSync(f, 'utf8')))
 }
-const KEY_LABEL = { official: 'official UPSC answer key', provisional: 'provisional UPSC answer key', editorial: 'answer worked out by UPSCAtlas (no official key)' }
+const KEY_LABEL = {
+  official: 'official UPSC answer key', provisional: 'provisional UPSC answer key', editorial: 'answer worked out by UPSCAtlas (no official key)',
+  archive: 'unofficial answer key (no official UPSC key available)', reviewed: 'answer reviewed by UPSCAtlas (no official key)',
+}
+// subject and topic names as the app shows them, for questions whose data carries only a tag id
+const TAGS = (() => {
+  const catalog = JSON.parse(fs.readFileSync(path.join(PYQ_DIR, 'tags.json'), 'utf8'))
+  const index = JSON.parse(fs.readFileSync(path.join(PYQ_DIR, 'question-tags.json'), 'utf8'))
+  const labels = new Map()
+  for (const subjects of Object.values(catalog.papers)) for (const subject of subjects) {
+    labels.set(subject.id, subject.label)
+    for (const topic of subject.topics) { labels.set(topic.id, topic.label); for (const micro of topic.microTopics) labels.set(micro.id, micro.label) }
+  }
+  return { labels, assignments: index.papers }
+})()
 const LETTERS = ['a', 'b', 'c', 'd', 'e']
 const flat = (t) => String(t).replace(/\s+/g, ' ').trim()
 const cut = (t, n) => (t.length > n ? `${t.slice(0, t.lastIndexOf(' ', n - 1) > n * 0.6 ? t.lastIndexOf(' ', n - 1) : n - 1)}…` : t)
@@ -163,18 +177,26 @@ const crumbHtml = (items) => `<nav aria-label="Breadcrumb">${items.map(([name, r
 const tableHtml = (t) => `<table><thead><tr>${t.columns.map((c) => `<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${t.rows.map((r) => `<tr>${r.map((c) => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`
 
 // writes every question page and year page of one paper; returns [question routes to index, year routes]
-function writePaper(paper, file) {
-  const data = readPaper(file)
-  const passages = data.passages || {}
+function writePaper(paper, files, otherYears = new Set()) {
+  const parts = files.map(readPaper)
+  const data = { questions: parts.flatMap((p) => p.questions) }
+  const passages = Object.assign({}, ...parts.map((p) => p.passages || {}))
+  // the same subject and topic the app shows: its tag file first, the question's own fields after
+  for (const q of data.questions) {
+    const tag = TAGS.assignments[paper]?.[q.id]
+    q.subject = TAGS.labels.get(tag?.subjectId) || q.subject || ''
+    q.topic = TAGS.labels.get(tag?.microTopicId || q.microTopicId) || q.topic || ''
+  }
   const csat = paper === 'csat'
   const label = csat ? ' CSAT' : ''
   const byYear = {}
   for (const q of data.questions) if (questionPath(q.id)) (byYear[q.year] ??= []).push(q)
   const years = Object.keys(byYear).sort((a, b) => b - a)
   const questionRoutes = []
+  const yearRoutes = []
   const paperCrumb = csat ? ['CSAT PYQs', '/prelims/pyq?paper=csat'] : ['Prelims PYQs', '/prelims/pyq']
   for (const year of years) {
-    const list = byYear[year].sort((a, b) => a.num - b.num)
+    const list = byYear[year].sort((a, b) => (a.num ?? 1e9) - (b.num ?? 1e9))  // unnumbered ones keep their order
     const yearRoute = yearPath(year, paper)
     list.forEach((q, i) => {
       const route = questionPath(q.id)
@@ -182,42 +204,50 @@ function writePaper(paper, file) {
       const ex = explain[q.id]
       const exParas = ex ? (Array.isArray(ex) ? ex : [ex]).flatMap(paras) : []
       const passage = q.passage && passages[q.passage]
-      const trail = [['UPSCAtlas', '/'], paperCrumb, [`${year}${label} paper`, yearRoute], [`Question ${q.num}`, route]]
+      const qName = (x) => (x.num != null ? `Question ${x.num}` : 'question')
+      const trail = [['UPSCAtlas', '/'], paperCrumb, [`${year}${label} paper`, yearRoute], [q.num != null ? `Question ${q.num}` : 'Question', route]]
       const prev = list[i - 1], next = list[i + 1]
       const source = q.answer_note || `Source: ${KEY_LABEL[q.answer_src] || 'answer key'}.`
       const body = `<article class="ssr">${crumbHtml(trail.slice(0, 3))}
-<h1>UPSC Prelims ${year}, ${PAPER_NAME[paper]}, Question ${q.num}</h1>
-<p>${esc([q.subject, q.topic].filter(Boolean).join(' · '))}</p>
+<h1>UPSC Prelims ${year}, ${paperName(paper, year)}${q.num != null ? `, Question ${q.num}` : ''}</h1>
+<p>${esc([subjectName(q.subject), q.topic].filter(Boolean).join(' · '))}</p>
 ${passage ? `<h2>Passage</h2>\n<blockquote>${paras(passage).map((x) => `<p>${esc(x)}</p>`).join('\n')}</blockquote>\n` : ''}${paras(q.stem).map((x) => `<p>${esc(x)}</p>`).join('\n')}
 ${q.table ? tableHtml(q.table) : ''}${q.img ? `<p><img src="/data/pyq/${esc(q.img)}" alt="Figure for UPSC Prelims ${year}${label} question ${q.num}" loading="lazy" /></p>` : ''}
 <ol type="a">${q.options.map((o) => `<li>${esc(flat(o))}</li>`).join('')}</ol>
 ${ans >= 0 ? `<p class="ssr-ans">Answer: (${q.answer}) ${esc(flat(q.options[ans]))}</p><p><small>${esc(source)}</small></p>` : `<p>${esc(q.answer_note || 'The answer key for this question is not available.')}</p>`}
 ${exParas.length ? `<h2>Explanation</h2>\n${exParas.map((x) => `<p>${esc(x)}</p>`).join('\n')}` : ''}
-<p>${prev ? `<a href="${questionPath(prev.id)}">← Question ${prev.num}</a> · ` : ''}<a href="${yearRoute}">All ${year}${label} questions</a>${next ? ` · <a href="${questionPath(next.id)}">Question ${next.num} →</a>` : ''}</p>
+<p>${prev ? `<a href="${questionPath(prev.id)}">← Previous ${qName(prev)}</a> · ` : ''}<a href="${yearRoute}">All ${year}${label} questions</a>${next ? ` · <a href="${questionPath(next.id)}">Next ${qName(next)} →</a>` : ''}</p>
 </article>`
       // a comprehension question's own words are generic ("Which of the following is the most logical inference…"): add the passage's start
       const lead = flat(q.stem).length < 90 && passage ? `${flat(q.stem)} Passage: ${cut(flat(passage), 100)}` : cut(flat(q.stem), 150)
-      const description = `${lead} Answer and explanation for UPSC Prelims ${year}${label} Q${q.num}.`
+      const description = `${lead} Answer and explanation for UPSC Prelims ${year}${label}${q.num != null ? ` Q${q.num}` : ''}.`
       write(route, shellWith({ title: questionTitle(q), description, url: SITE + route, body, jsonld: crumbs(trail), noindex: ans < 0 }))
       if (ans >= 0) questionRoutes.push(route)
     })
+    // 1991-1994 survive only in part; a year with only a handful of questions is too thin to put forward to Google
+    const partial = paper === 'gs' && Number(year) < 1995
+    const whole = csat ? 'Civil Services Aptitude Test (CSAT, GS Paper II)' : Number(year) < 2011 ? 'General Studies paper' : 'General Studies Paper I'
     const body = `<article class="ssr">${crumbHtml([['UPSCAtlas', '/'], paperCrumb])}
-<h1>UPSC Prelims ${year}${label} Question Paper: ${PAPER_NAME[paper]}</h1>
-<p>All ${list.length} questions from the ${year} UPSC Civil Services Prelims ${csat ? 'Civil Services Aptitude Test (CSAT, GS Paper II)' : 'General Studies Paper I'}, each with the answer and an explanation.</p>
-<ol>${list.map((q) => `<li value="${q.num}"><a href="${questionPath(q.id)}">${esc(cut(flat(q.stem), 110))}</a> <small>${esc([q.subject, csat ? q.topic : ''].filter(Boolean).join(', '))}</small></li>`).join('\n')}</ol>
+<h1>UPSC Prelims ${year}${label} Question Paper: ${paperName(paper, year)}</h1>
+<p>${partial ? `The ${list.length} questions we have from the ${year} UPSC Civil Services Prelims ${whole} (the archive for 1991–1994 is incomplete)` : `All ${list.length} questions from the ${year} UPSC Civil Services Prelims ${whole}`}, each with the answer and an explanation where one is known.</p>
+<ol>${list.map((q) => `<li${q.num != null ? ` value="${q.num}"` : ''}><a href="${questionPath(q.id)}">${esc(cut(flat(q.stem), 110))}</a> <small>${esc([subjectName(q.subject), csat ? q.topic : ''].filter(Boolean).join(', '))}</small></li>`).join('\n')}</ol>
 <p>Other years: ${years.filter((y) => y !== year).map((y) => `<a href="${yearPath(y, paper)}">${y}</a>`).join(' · ')}</p>
-<p><a href="${yearPath(year, csat ? 'gs' : 'csat')}">${year} ${csat ? 'GS Paper I' : 'CSAT'} questions</a></p>
+${otherYears.has(year) ? `<p><a href="${yearPath(year, csat ? 'gs' : 'csat')}">${year} ${csat ? 'GS Paper I' : 'CSAT'} questions</a></p>` : ''}
 </article>`
+    const thin = list.length < 20
     write(yearRoute, shellWith({
-      title: yearTitle(year, paper), url: SITE + yearRoute, body,
-      description: `All ${list.length} questions from the UPSC Prelims ${year} ${csat ? 'CSAT (GS Paper II)' : 'GS Paper I'}, with answers and explanations, topic by topic. Free.`,
+      title: yearTitle(year, paper), url: SITE + yearRoute, body, noindex: thin,
+      description: `${partial ? `${list.length} questions` : `All ${list.length} questions`} from the UPSC Prelims ${year} ${csat ? 'CSAT (GS Paper II)' : paperName(paper, year)}, with answers and explanations, topic by topic. Free.`,
       jsonld: crumbs([['UPSCAtlas', '/'], paperCrumb, [`${year}${label} paper`, yearRoute]]),
     }))
+    if (!thin) yearRoutes.push(yearRoute)
   }
-  return [questionRoutes, years.map((y) => yearPath(y, paper))]
+  return [questionRoutes, yearRoutes]
 }
-const [gsRoutes, gsYears] = writePaper('gs', 'gs.json')
-const [csatRoutes, csatYears] = writePaper('csat', 'csat.json')
+const yearsOf = (file) => new Set(readPaper(file).questions.map((q) => String(q.year)))
+const [gsRoutes, gsYears] = writePaper('gs', ['gs.json', 'cse-1995-2010.json'], yearsOf('csat.json'))
+const [csatRoutes, csatYears] = writePaper('csat', ['csat.json'], yearsOf('gs.json'))
+const before2011 = (r) => Number(r.split('/')[3]) < 2011
 
 // ---- sitemaps: an index pointing to one file for the main pages and one per paper's question pages ----
 const today = new Date().toISOString().slice(0, 10)
@@ -225,7 +255,8 @@ const urlset = (rows) => '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns=
   rows.map(([route, priority]) => `  <url><loc>${SITE}${route}</loc><lastmod>${today}</lastmod><priority>${priority.toFixed(1)}</priority></url>`).join('\n') + '\n</urlset>\n'
 const MAPS = {
   'sitemap-pages.xml': [...PAGES.map(([route, , priority]) => [route, priority]), ...[...gsYears, ...csatYears].map((r) => [r, 0.7])],
-  'sitemap-gs-questions.xml': gsRoutes.map((r) => [r, 0.5]),
+  'sitemap-gs-questions.xml': gsRoutes.filter((r) => !before2011(r)).map((r) => [r, 0.5]),
+  'sitemap-gs-1991-2010-questions.xml': gsRoutes.filter(before2011).map((r) => [r, 0.4]),
   'sitemap-csat-questions.xml': csatRoutes.map((r) => [r, 0.5]),
 }
 for (const [f, rows] of Object.entries(MAPS)) fs.writeFileSync(path.join(DIST, f), urlset(rows))
@@ -237,4 +268,4 @@ fs.writeFileSync(path.join(DIST, 'sitemap.xml'),
 fs.writeFileSync(path.join(DIST, 'robots.txt'),
   `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`)
 
-console.log(`seo: ${PAGES.length} pages, ${NOINDEX.length} noindex pages, ${gsYears.length}+${csatYears.length} year papers, ${gsRoutes.length} GS + ${csatRoutes.length} CSAT question pages, sitemaps, robots.txt`)
+console.log(`seo: ${PAGES.length} pages, ${NOINDEX.length} noindex pages, ${gsYears.length}+${csatYears.length} year papers, ${gsRoutes.filter((r) => !before2011(r)).length} GS 2011+ + ${gsRoutes.filter(before2011).length} GS 1991-2010 + ${csatRoutes.length} CSAT question pages to index, sitemaps, robots.txt`)

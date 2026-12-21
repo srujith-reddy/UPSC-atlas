@@ -43,7 +43,8 @@
     if ((m = p.match(/^\/prelims\/pyq\/csat\/(\d{4})\/q(\d{1,3})$/))) return 'UPSC Prelims ' + m[1] + ' CSAT Q' + Number(m[2]) + ' · ' + SITE
     if ((m = p.match(/^\/prelims\/pyq\/csat\/(\d{4})$/))) return 'UPSC Prelims ' + m[1] + ' CSAT Question Paper (GS Paper II) with Answers · ' + SITE
     if ((m = p.match(/^\/prelims\/pyq\/(\d{4})\/q(\d{1,3})$/))) return 'UPSC Prelims ' + m[1] + ' Q' + Number(m[2]) + ' · ' + SITE
-    if ((m = p.match(/^\/prelims\/pyq\/(\d{4})$/))) return 'UPSC Prelims ' + m[1] + ' Question Paper (GS Paper I) with Answers · ' + SITE
+    if ((m = p.match(/^\/prelims\/pyq\/(\d{4})\/id-[0-9a-f]{16}$/))) return 'UPSC Prelims ' + m[1] + ' General Studies question · ' + SITE
+    if ((m = p.match(/^\/prelims\/pyq\/(\d{4})$/))) return 'UPSC Prelims ' + m[1] + (Number(m[1]) < 2011 ? ' General Studies Question Paper' : ' Question Paper (GS Paper I)') + ' with Answers · ' + SITE
     if ((m = p.match(/^\/essentials\/maps\/([^/]+)\/practice$/))) return words(m[1]) + ' Map Practice · ' + SITE
     if ((m = p.match(/^\/essentials\/maps\/([^/]+)$/))) return words(m[1]) + ' Atlas · ' + SITE
     if ((m = p.match(/^\/prelims\/active-recall(?:\/([^/]+))?/))) return 'Active Recall' + (m[1] ? ' · ' + words(m[1]) : '') + ' · ' + SITE
@@ -60,6 +61,8 @@
       // a question page's own HTML carries a fuller title ("UPSC Prelims 2024 Q49: Polity, Bills · UPSCAtlas"): keep it
       var qm = path.match(/^\/prelims\/pyq\/(csat\/)?(\d{4})\/q(\d{1,3})\/?$/)
       if (qm && document.title.indexOf('UPSC Prelims ' + qm[2] + (qm[1] ? ' CSAT' : '') + ' Q' + Number(qm[3]) + ':') === 0) { seo(path); return }
+      var im = path.match(/^\/prelims\/pyq\/(\d{4})\/id-[0-9a-f]{16}\/?$/)
+      if (im && document.title.indexOf('UPSC Prelims ' + im[1] + ':') === 0) { seo(path); return }
       // keep a running test timer's "⏱ 12:34 · " prefix
       var timer = (document.title.match(/^⏱ \S+ · /) || [''])[0]
       document.title = timer + t
