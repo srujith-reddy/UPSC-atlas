@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
+import { pyqQuestionLink } from '../pyqLinks.js'
 import Spinner from '../Spinner.jsx'
 
 // Which option was right, how often: answer letters, statement combinations, the 2022+ "how many" options and the
@@ -219,7 +220,7 @@ function Rule({ big, title, text, ex }) {
           <span>For example</span>
           <ul>{ex.slice(0, 2).map((e) => (
             <li key={e.q}>
-              <Link to={`/prelims/pyq/questions?paper=gs&id=${encodeURIComponent(e.q)}`}>{e.year} Q{Number(e.q.split('-').pop())}</Link>{' '}
+              <Link to={pyqQuestionLink(e.q)}>{e.year} Q{Number(e.q.split('-').pop())}</Link>{' '}
               {e.line.length > 110 ? `${e.line.slice(0, 108)}…` : e.line} <em>Answer: {shortAnswer(e.answer)}</em>
             </li>
           ))}</ul>

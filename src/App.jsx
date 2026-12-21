@@ -7,6 +7,7 @@ import Essentials from './pages/Essentials.jsx'
 import PracticeHub from './practice/PracticeHub.jsx'
 import Spinner from './Spinner.jsx'
 import Pyq from './pages/Pyq.jsx'
+import { GS_PAGE_YEARS } from './pyqLinks.js'
 import CommandBar from './CommandBar.jsx'
 import Timer from './Timer.jsx'
 import Account from './pages/Account.jsx'
@@ -190,6 +191,8 @@ export default function App() {
           <Route path="/prelims/pyq" element={<Pyq />} />
           <Route path="/prelims/pyq/questions" element={<Pyq showQuestions />} />
           <Route path="/prelims/pyq/test" element={<Pyq takeTest />} />
+          <Route path="/prelims/pyq/:year/:q" element={<PyqQuestionPage />} />
+          <Route path="/prelims/pyq/:year" element={<PyqYearPage />} />
           <Route path="/notes/:pageId?" element={<Suspense fallback={<PageLoader label="Loading your notes…" />}><NotesPage /></Suspense>} />
           <Route path="/account" element={<Account />} />
           <Route path="/groups" element={<Suspense fallback={<PageLoader label="Loading study groups…" />}><GroupsPage view="list" /></Suspense>} />
@@ -294,6 +297,24 @@ function ThemedMaps() {
 }
 
 // Shown while a section's code is downloading
+// one GS question (/prelims/pyq/2024/q49) or one year's GS paper (/prelims/pyq/2024): pages Google can index
+function gsYear(y) {
+  const n = /^\d{4}$/.test(y || '') ? Number(y) : 0
+  return n >= GS_PAGE_YEARS[0] && n <= GS_PAGE_YEARS[1] ? n : 0
+}
+function PyqQuestionPage() {
+  const { year, q } = useParams()
+  const y = gsYear(year)
+  const m = /^q(\d{1,3})$/.exec(q || '')
+  if (!y || !m || Number(m[1]) < 1 || Number(m[1]) > 100) return <Navigate to="/prelims/pyq" replace />
+  return <Pyq showQuestions onlyId={`${y}-A-${m[1].padStart(3, '0')}`} />
+}
+function PyqYearPage() {
+  const y = gsYear(useParams().year)
+  if (!y) return <Navigate to="/prelims/pyq" replace />
+  return <Pyq showQuestions yearPage={y} />
+}
+
 function PageLoader({ label }) {
   return <div className="page-loader" role="status"><Spinner size={26} /><span>{label}</span></div>
 }

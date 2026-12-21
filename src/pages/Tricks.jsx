@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useNavigationType } from 'react-router-dom'
+import { pyqQuestionLink } from '../pyqLinks.js'
 import { useHistoryView } from '../useRouteScroll.js'
 import Spinner from '../Spinner.jsx'
 import { QuestionTable, noteMistake } from './Pyq.jsx'
@@ -1395,7 +1396,7 @@ function Tone({ t }) {
 }
 
 function QLink({ id, year }) {
-  return <Link className="tk__q" to={`/prelims/pyq/questions?paper=gs&id=${encodeURIComponent(id)}`}>{year} Q{Number(id.split('-').pop())}</Link>
+  return <Link className="tk__q" to={pyqQuestionLink(id)}>{year} Q{Number(id.split('-').pop())}</Link>
 }
 
 function PairTable({ rows }) {

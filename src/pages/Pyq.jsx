@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import Spinner from '../Spinner.jsx'
 import Icon from '../icons.jsx'
 import { Link, useLocation, useNavigate, useSearchParams } from 'react-router-dom'
+import { gsQuestionPath, gsQuestionTitle } from '../pyqLinks.js'
 import { useHistoryView } from '../useRouteScroll.js'
 import PyqAnalysis from './PyqAnalysis.jsx'
 import PyqTest from './PyqTest.jsx'
@@ -170,28 +171,31 @@ function yearTitle(scored, total) {
     : `${scored} questions`
 }
 
-export default function Pyq({ showQuestions = false, takeTest = false }) {
+// onlyId / yearPage: the address itself names one GS question (/prelims/pyq/2024/q49) or one year's paper (/prelims/pyq/2024)
+export default function Pyq({ showQuestions = false, takeTest = false, onlyId = '', yearPage = 0 }) {
   const [params, setParams] = useSearchParams()
   const { pathname, search, state } = useLocation()
   const navigate = useNavigate()
   const fromFilters = { fromPyqFilters: pathname + search }
-  const paper = params.get('paper') === 'csat' ? 'csat' : 'gs'
+  const fixed = Boolean(onlyId || yearPage)
+  const paper = fixed ? 'gs' : params.get('paper') === 'csat' ? 'csat' : 'gs'
+  const fp = useMemo(() => (fixed ? new URLSearchParams() : params), [fixed, params])  // a fixed page ignores any ?filters
   const filters = useMemo(() => ({
-    source: parseSource(params.get('source'), paper),
-    years: params.getAll('year').filter((year) => /^\d{4}$/.test(year)).map(Number),
-    subjects: [...new Set(params.getAll('subject').flatMap((subject) => (
+    source: parseSource(fp.get('source'), paper),
+    years: yearPage ? [yearPage] : fp.getAll('year').filter((year) => /^\d{4}$/.test(year)).map(Number),
+    subjects: [...new Set(fp.getAll('subject').flatMap((subject) => (
       paper === 'gs' && subject === 'History & Culture'
         ? ['Ancient History', 'Medieval History', 'Modern History', 'Art & Culture']
         : [subject]
     )))].filter((subject) => Object.hasOwn(SUBJECT_GROUPS[paper], subject)),
-    section: params.get('section') ?? '',
-    topic: params.get('topic') ?? '',
-    microTopic: params.get('micro') ?? '',
-    query: params.get('q') ?? '',
-    currentAffairs: paper === 'gs' && params.get('currentAffairs') === '1',
+    section: fp.get('section') ?? '',
+    topic: fp.get('topic') ?? '',
+    microTopic: fp.get('micro') ?? '',
+    query: fp.get('q') ?? '',
+    currentAffairs: paper === 'gs' && fp.get('currentAffairs') === '1',
     // one question, opened from the Bookmarks page in Notes
-    only: params.get('id') ?? '',
-  }), [paper, params])
+    only: onlyId || (fp.get('id') ?? ''),
+  }), [paper, fp, onlyId, yearPage])
   const { years, subjects, section, topic, microTopic, source, query, currentAffairs, only } = filters
   // a test can be a sub-topic set (?set=<micro id>&n=2) or a random sample (?random=15&seed=x)
   const setId = takeTest ? params.get('set') ?? '' : ''
@@ -370,6 +374,18 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
 
   const list = showQuestions ? filteredQuestions : NO_QUESTIONS
   // Practice view: → or > for the next question, ← or < for the previous one (not while typing)
+  // an old ?id= link to a GS question that now has its own page goes there instead
+  useEffect(() => {
+    if (fixed || !showQuestions || paper !== 'gs' || source !== 'cse') return
+    const to = gsQuestionPath(only)
+    if (to) navigate(to, { replace: true })
+  }, [fixed, showQuestions, paper, source, only]) // eslint-disable-line react-hooks/exhaustive-deps
+  // a question page names its question in the tab title (the first load already has it from the page's HTML)
+  useEffect(() => {
+    if (!onlyId || !list[0]) return
+    const q = list[0]
+    if (!document.title.startsWith(`UPSC Prelims ${q.year} Q${q.num}:`)) document.title = gsQuestionTitle(q)
+  }, [onlyId, list])
   const practiceKeys = showQuestions && mode === 'practice' && list.length > 0
   useEffect(() => {
     if (!practiceKeys) return
@@ -392,7 +408,9 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
 
 
   const updateFilters = (changes) => {
-    setParams(pyqParams(paper, { ...filters, ...changes }), { replace: true, state })
+    // a question or year page has a fixed address: changing a filter moves to the general questions view
+    if (fixed) navigate(`${PYQ_PATH}/questions?${pyqParams(paper, { ...filters, ...changes })}`)
+    else setParams(pyqParams(paper, { ...filters, ...changes }), { replace: true, state })
   }
   const questionUrl = (selection) => pyqUrl(paper, { ...selection, source }, '/questions')
   const testUrl = pyqUrl(paper, {
@@ -701,7 +719,10 @@ export default function Pyq({ showQuestions = false, takeTest = false }) {
             </div>
           </div>
 
-          {only && (
+          {only && onlyId && list[0] && (
+            <p className="pyq__only">UPSC Prelims {list[0].year}, GS Paper I, question {list[0].num}. <Link className="link" to={`${PYQ_PATH}/${list[0].year}`}>All {list[0].year} questions</Link></p>
+          )}
+          {only && !onlyId && (
             <p className="pyq__only">Showing one bookmarked question. <button type="button" className="link" onClick={() => updateFilters({})}>Show all questions</button></p>
           )}
           {!hasSelection ? <p className="empty"><Link to={pyqUrl(paper)}>Choose a year, subject, or topic</Link> or search by keyword.</p>
@@ -783,7 +804,11 @@ export function QuestionCard({ q, paper, passages, chosen, onAnswer, big, testMo
   return (
     <article className={`qcard ${big ? 'qcard--big' : ''} ${testMode === 'active' ? 'qcard--test' : ''}`}>
       <header className="qcard__head">
-        {q.num != null && <span className="qcard__num">Q{q.num}</span>}
+        {q.num != null && (() => {
+          // outside a test, the number links to the question's own page (GS 2011 onwards)
+          const own = !testMode && paper === 'gs' && (!q.exam || q.exam === 'cse') && gsQuestionPath(q.id)
+          return own ? <Link className="qcard__num" to={own} title="Open this question on its own page">Q{q.num}</Link> : <span className="qcard__num">Q{q.num}</span>
+        })()}
         <span className="tag tag--year">{q.yearLabel ?? q.year}</span>
         {q.exam && <span className={`tag tag--exam tag--exam-${q.exam === 'cse' ? 'cse' : 'other'}`}>{examLabel}</span>}
         {showCurrentAffairs && q.currentAffairs && <span className="tag">Current Affairs</span>}
@@ -857,7 +882,7 @@ function pyqBookmark(q, paper, examLabel) {
     kind: 'pyq',
     text: text.length > 320 ? `${text.slice(0, 318)}…` : text,
     meta: [`${examLabel ?? 'UPSC CSE'} ${q.yearLabel ?? q.year}`, q.num != null ? `Q${q.num}` : '', paper === 'csat' ? 'CSAT' : 'GS Paper I', q.subject].filter(Boolean).join(' · '),
-    to: `${PYQ_PATH}/questions?${params}`,
+    to: (paper === 'gs' && (!q.exam || q.exam === 'cse') && gsQuestionPath(q.id)) || `${PYQ_PATH}/questions?${params}`,
   }
 }
 
