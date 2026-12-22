@@ -809,13 +809,37 @@
         "microTopicId": "gs/geography/rivers-and-drainage",
         "answer": "b",
         "answer_src": "reviewed",
-        "stem": "Match List-I with List-II and select the correct answer using the code given below the Lists:\nList-I (River): A. Indus, B. Ghaghra, C. Brahmaputra, D. Kaveri\nList-II (Tributary): 1. Seti, 2. Dhansiri, 3. Bhavani, 4. Nubra",
+        "stem": "Match List-I with List-II and select the correct answer using the code given below the Lists:",
         "options": [
           "A-3, B-1, C-2, D-4",
           "A-4, B-1, C-2, D-3",
           "A-3, B-2, C-1, D-4",
           "A-4, B-2, C-1, D-3"
-        ]
+        ],
+        "table": {
+          "columns": [
+            "List-I (River)",
+            "List-II (Tributary)"
+          ],
+          "rows": [
+            [
+              "A. Indus",
+              "1. Seti"
+            ],
+            [
+              "B. Ghaghra",
+              "2. Dhansiri"
+            ],
+            [
+              "C. Brahmaputra",
+              "3. Bhavani"
+            ],
+            [
+              "D. Kaveri",
+              "4. Nubra"
+            ]
+          ]
+        }
       },
       {
         "id": "cbi-gs-2023-057",
@@ -860,13 +884,37 @@
         "microTopicId": "gs/geography/climatic-and-natural-regions",
         "answer": "c",
         "answer_src": "reviewed",
-        "stem": "Match List-I with List-II and select the correct answer using the code given below the Lists:\nList-I (Koppen's type of climate): A. Amw, B. Cwg, C. As, D. BWhw\nList-II (Area of occurrence): 1. Coromandel Coast, 2. West Coast of India, 3. West Rajasthan, 4. Ganga Plain",
+        "stem": "Match List-I with List-II and select the correct answer using the code given below the Lists:",
         "options": [
           "A-3, B-4, C-1, D-2",
           "A-3, B-1, C-4, D-2",
           "A-2, B-4, C-1, D-3",
           "A-2, B-1, C-4, D-3"
-        ]
+        ],
+        "table": {
+          "columns": [
+            "List-I (Koppen's type of climate)",
+            "List-II (Area of occurrence)"
+          ],
+          "rows": [
+            [
+              "A. Amw",
+              "1. Coromandel Coast"
+            ],
+            [
+              "B. Cwg",
+              "2. West Coast of India"
+            ],
+            [
+              "C. As",
+              "3. West Rajasthan"
+            ],
+            [
+              "D. BWhw",
+              "4. Ganga Plain"
+            ]
+          ]
+        }
       },
       {
         "id": "cbi-gs-2023-060",

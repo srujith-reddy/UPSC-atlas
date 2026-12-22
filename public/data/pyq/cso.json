@@ -31,7 +31,7 @@
         "stem": "Who has the right to information under the Right to Information Act, 2005?",
         "options": [
           "All individuals in India including the foreigners residing in India",
-          "All individuals in India, agencies of the State and the foreigners~ residing in India",
+          "All individuals in India, agencies of the State and the foreigners residing in India",
           "All citizens of India",
           "All agencies of the State"
         ],
@@ -64,7 +64,7 @@
         "yearLabel": "2016–2017",
         "microTopicId": "gs/governance/rti-rights",
         "answer": "b",
-        "stem": "Right to information\" under the Right to Information Act, 2005 does not include",
+        "stem": "\"Right to information\" under the Right to Information Act, 2005 does not include",
         "options": [
           "inspection of official documents",
           "obtaining information relating to Border Roads Development Board",
@@ -82,7 +82,7 @@
         "yearLabel": "2016–2017",
         "microTopicId": "gs/governance/rti-rights",
         "answer": "a",
-        "stem": "Competent authority\" under the Right to Information Act, 2005 does not mean",
+        "stem": "\"Competent authority\" under the Right to Information Act, 2005 does not mean",
         "options": [
           "Chief Minister of Delhi",
           "Speaker in case of Legislative Assembly of Delhi",
@@ -100,7 +100,7 @@
         "yearLabel": "2016–2017",
         "microTopicId": "gs/governance/rti-rights",
         "answer": "b",
-        "stem": "Information\" under the Right to Information Act, 2005 does not include",
+        "stem": "\"Information\" under the Right to Information Act, 2005 does not include",
         "options": [
           "records as defined under the Right to Information Act, 2005",
           "any information relating to a private body which cannot be accessed by a public authority",
@@ -136,7 +136,7 @@
         "yearLabel": "2016–2017",
         "microTopicId": "gs/art-culture/festivals-and-traditions",
         "answer": "b",
-        "stem": "The 51° edition of International Film Festival of India (IFFI) was held from 16 January to 24 January 2021 in",
+        "stem": "The 51st edition of International Film Festival of India (IFFI) was held from 16 January to 24 January 2021 in",
         "options": [
           "Mumbai",
           "Goa",
@@ -193,9 +193,9 @@
         "stem": "World Braille Day is observed globally on",
         "options": [
           "4 January",
-          "74 February",
-          "4** March",
-          "7* April"
+          "4 February",
+          "4 March",
+          "4 April"
         ],
         "answer_src": "archive"
       },
@@ -211,9 +211,9 @@
         "stem": "In India, the National Girl Child Day (NGCD) is observed annually on",
         "options": [
           "24 January",
-          "27> February",
+          "24 February",
           "24 March",
-          "27*® April"
+          "24 April"
         ],
         "answer_src": "archive"
       },
@@ -244,7 +244,7 @@
         "yearLabel": "2016–2017",
         "microTopicId": "gs/polity/fundamental-rights-and-duties",
         "answer": "a",
-        "stem": "According to the Constitution of India, which one of the following in not prohibited?",
+        "stem": "According to the Constitution of India, which one of the following is not prohibited?",
         "options": [
           "Conferment of a military title by the State",
           "An Indian citizen accepting any title from a foreign State",
@@ -298,7 +298,7 @@
         "yearLabel": "2016–2017",
         "microTopicId": "gs/polity/president",
         "answer": "a",
-        "stem": "Which of the following statements is/are correct? The President of India can proclaim emergency t. on the ground of war, aggression or armed rebellion. 24 only if the decision of the Union Council of Ministers is communicated to him in writing.\n\n3. only if both houses of Parliament approve the proclamation after its promulgation.\n\nSelect the correct answer using the code given below :",
+        "stem": "Which of the following statements is/are correct? The President of India can proclaim emergency\n1. on the ground of war, aggression or armed rebellion.\n2. only if the decision of the Union Council of Ministers is communicated to him in writing.\n3. only if both houses of Parliament approve the proclamation after its promulgation.\nSelect the correct answer using the code given below :",
         "options": [
           "1 only",
           "1 and 2 only",
@@ -355,9 +355,9 @@
         "stem": "Which one of the following statements is not correct with regard to quorum of Lok Sabha / Parliamentary Committees?",
         "options": [
           "Quorum of the House is one-tenth of the total members of the House.",
-          "Quorum of.a Parliamentary Committee is, as near as may be, one-third of its total members.",
+          "Quorum of a Parliamentary Committee is, as near as may be, one-third of its total members.",
           "The House/Committee cannot commence its sitting without ensuring quorum.",
-          "Quorum is-.ensured only when it is pointed out by a member."
+          "Quorum is ensured only when it is pointed out by a member."
         ],
         "answer_src": "archive"
       },
@@ -459,14 +459,15 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-4-1.pdf",
         "yearLabel": "2016–2017",
         "microTopicId": "gs/polity/bills",
-        "answer": null,
-        "stem": "Which of the following statements is/are correct with regard to the effect of dissolution of Lok Sabha? a Supplementary Demands for grants do not lapse.\n\n2. A motion given in pursuance of Section 3(1) of Judges (Inquiry) Act, 1968 for presenting an address to the President praying for removal of a Judge, if admitted, will not lapse on the dissolution of the Lok Sabha.\n\n3. Anything said or done during the existence of a House, can be raised as a privilege issue after that House has been dissolved.\n\nSelect the correct answer using the code given below :",
+        "answer": "c",
+        "stem": "Which of the following statements is/are correct with regard to the effect of dissolution of Lok Sabha?\n\n1. Supplementary Demands for grants do not lapse.\n\n2. A motion given in pursuance of Section 3(1) of Judges (Inquiry) Act, 1968 for presenting an address to the President praying for removal of a Judge, if admitted, will not lapse on the dissolution of the Lok Sabha.\n\n3. Anything said or done during the existence of a House, can be raised as a privilege issue after that House has been dissolved.\n\nSelect the correct answer using the code given below :",
         "options": [
           "1, 2 and 3",
           "1 and 2 only",
           "2 only",
           "1 and 3 only"
-        ]
+        ],
+        "answer_src": "editorial"
       },
       {
         "id": "cso-gs-2016-2017-027",
@@ -516,7 +517,7 @@
         "stem": "World Economic Forum, an International Organization for Public Private Cooperation, is headquartered at",
         "options": [
           "Cologny, Geneva, Switzerland",
-          "Davos-Klosters, Graubiinden, Switzerland",
+          "Davos-Klosters, Graubünden, Switzerland",
           "Dalian, China",
           "Abu Dhabi, United Arab Emirates"
         ],
@@ -603,7 +604,7 @@
         "yearLabel": "2016–2017",
         "microTopicId": "gs/economics/taxes-and-gst",
         "answer": "d",
-        "stem": "Which of the following statements is/are correct? Tax expenditure is the revenue foregone by the Government due to 1 exemptions under corporation tax.\n\n2. deductions allowed on account of accelerated depreciations.\n\n3. deductions on export profits earned by the SEZ units.\n\nSelect the correct answer using the code given below :",
+        "stem": "Which of the following statements is/are correct? Tax expenditure is the revenue foregone by the Government due to\n\n1. exemptions under corporation tax.\n\n2. deductions allowed on account of accelerated depreciations.\n\n3. deductions on export profits earned by the SEZ units.\n\nSelect the correct answer using the code given below :",
         "options": [
           "1 only",
           "1 and 2 only",
@@ -621,7 +622,7 @@
         "yearLabel": "2016–2017",
         "microTopicId": "gs/governance/rti-exemptions",
         "answer": "a",
-        "stem": "According to the provisions of the Right to Information Act, 2005, which one of the following statements is no¢t correct?",
+        "stem": "According to the provisions of the Right to Information Act, 2005, which one of the following statements is not correct?",
         "options": [
           "An application for information must be made only in English or in Hindi.",
           "An application seeking information must accompany prescribed fee except for persons below poverty line.",
@@ -657,7 +658,7 @@
         "yearLabel": "2016–2017",
         "microTopicId": "gs/governance/rti-appeals-and-penalties",
         "answer": "d",
-        "stem": "Which of the following statements is/are correct under the Right to Information Act, 2005? a It is not necessary to supply all kinds of information.\n\n2. Information pertaining to corruption in Central Reserve Police Force must be supplied. :\n\n3. Information pertaining to violation of human rights in Intelligence Bureau must be supplied.\n\nSelect the correct answer using the code given below :",
+        "stem": "Which of the following statements is/are correct under the Right to Information Act, 2005?\n\n1. It is not necessary to supply all kinds of information.\n\n2. Information pertaining to corruption in Central Reserve Police Force must be supplied.\n\n3. Information pertaining to violation of human rights in Intelligence Bureau must be supplied.\n\nSelect the correct answer using the code given below :",
         "options": [
           "1 only",
           "1 and 2 only",
@@ -678,7 +679,7 @@
         "stem": "Information under the Right to Information Act, 2005 cannot be denied on which one of the following grounds/cases?",
         "options": [
           "Information relating to copyright subsisting in the State",
-          "Information is likely to impede investigation or apprehension of an offender :",
+          "Information is likely to impede investigation or apprehension of an offender",
           "Information is a trade secret",
           "Personal information affecting privacy of an individual"
         ],
@@ -693,7 +694,7 @@
         "yearLabel": "2016–2017",
         "microTopicId": "gs/science-tech/defence",
         "answer": "b",
-        "stem": "Indian Air Force and French Air and Space Force have conducted a bilateral Air exercise, Ex Desert Knight-21” in",
+        "stem": "Indian Air Force and French Air and Space Force have conducted a bilateral Air exercise, \"Ex Desert Knight-21\" in",
         "options": [
           "Maharashtra",
           "Rajasthan",
@@ -731,10 +732,10 @@
         "answer": "a",
         "stem": "World Unani Day is observed every year on",
         "options": [
-          "11% February",
-          "11%\" March",
+          "11 February",
+          "11 March",
           "17 February",
-          "17% March"
+          "17 March"
         ],
         "answer_src": "archive"
       },
@@ -787,7 +788,7 @@
         "options": [
           "1 only",
           "2 only",
-          "Both1 and 2",
+          "Both 1 and 2",
           "Neither 1 nor 2"
         ],
         "answer_src": "archive"
@@ -804,7 +805,7 @@
         "stem": "The right to religious freedom under the Constitution of India does not mean",
         "options": [
           "freedom to practice and profess a religion of one's own choice",
-          "carrying of Kirpan by a person ~ professing Sikh religion",
+          "carrying of Kirpan by a person professing Sikh religion",
           "preventing the State from making any law regulating economic activity associated with any religion",
           "freedom to establish and maintain institutions for religious and charitable purposes"
         ],
@@ -963,7 +964,7 @@
         "yearLabel": "2016–2017",
         "microTopicId": "gs/environment/environmental-laws-and-policies",
         "answer": "a",
-        "stem": "Which one of the following Acts is noé directly related to the protection of Intellectual Property Rights?",
+        "stem": "Which one of the following Acts is not directly related to the protection of Intellectual Property Rights?",
         "options": [
           "The Transfer of Property Act, 1882",
           "The Semiconductor Integrated Circuits Layout Designs Act, 2000",
@@ -1002,7 +1003,7 @@
         "stem": "Which one of the following statements is correct with regard to dissolution of the Lok Sabha?",
         "options": [
           "Both the Speaker and the Deputy Speaker hold their offices.",
-          "Only the Deputy Speaker vacates his office. :",
+          "Only the Deputy Speaker vacates his office.",
           "Both the Speaker and the Deputy Speaker vacate their offices.",
           "Both the Speaker and the Deputy Speaker continue to be Members of Lok Sabha."
         ],
@@ -1039,7 +1040,7 @@
         "options": [
           "The Speaker may be removed from his office by the President on a resolution of Lok Sabha passed by a majority of all the then Members of the House.",
           "The Speaker may be removed from his office by a resolution of Lok Sabha passed by a majority of all the then Members of the House.",
-          "At least 21 days' notice has to be given to move a resolution to remove the Speaker. :",
+          "At least 21 days' notice has to be given to move a resolution to remove the Speaker.",
           "In computing the period of notice for removing the Speaker, both the terminal days are included."
         ],
         "answer_src": "archive"
@@ -1074,7 +1075,7 @@
         "stem": "Which one of the following statements with regard to Constitutional Amendments is correct?",
         "options": [
           "The Constitutional provisions relating to the election of the President of India can be amended simply by obtaining a special majority.",
-          "Amendment of a List in the VII Schedule shall be effected only after obtaining the ratification by one-half of the States, in addition to fulfilling the special majority’ provision.",
+          "Amendment of a List in the VII Schedule shall be effected only after obtaining the ratification by one-half of the States, in addition to fulfilling the special majority provision.",
           "A bill seeking to establish a new State and alteration of areas, boundaries or names of existing ones require to be passed by a special majority in both the Houses of Parliament.",
           "For creation or abolition of Legislative Councils in the States the concerned bill has to be passed in both the Houses of Parliament by a special majority."
         ],
@@ -1143,7 +1144,7 @@
         "yearLabel": "2016–2017",
         "microTopicId": "gs/geography/economic-and-human-geography",
         "answer": "c",
-        "stem": "Which of the following socio-economic factors tend to keep birth rate in India significantly high? nie Poverty\n\n2. Joint family system\n\n3. Urbanisation\n\n4. Universal marriage\n\nSelect the correct answer using the code given below :",
+        "stem": "Which of the following socio-economic factors tend to keep birth rate in India significantly high?\n\n1. Poverty\n\n2. Joint family system\n\n3. Urbanisation\n\n4. Universal marriage\n\nSelect the correct answer using the code given below :",
         "options": [
           "1 and 2 only",
           "3 and 4 only",
@@ -1161,7 +1162,7 @@
         "yearLabel": "2016–2017",
         "microTopicId": "gs/economics/poverty-and-employment",
         "answer": "c",
-        "stem": "Consider the following statements : 1? Human Development Report, 2015 focuses on work instead of job. or employment.\n\n2. The Human Development Index is a composite indicator composed of three equally weighted measures for education, health and income.\n\nWhich of the above statements is/are correct?",
+        "stem": "Consider the following statements :\n\n1. Human Development Report, 2015 focuses on work instead of job or employment.\n\n2. The Human Development Index is a composite indicator composed of three equally weighted measures for education, health and income.\n\nWhich of the above statements is/are correct?",
         "options": [
           "1 only",
           "2 only",
@@ -1179,7 +1180,7 @@
         "yearLabel": "2016–2017",
         "microTopicId": "gs/governance/education-and-skill-schemes",
         "answer": "d",
-        "stem": "Which one of the following types of schools is not covered under the Mid Day Meal Scheme NP-MDMS) ?",
+        "stem": "Which one of the following types of schools is not covered under the Mid Day Meal Scheme (NP-MDMS) ?",
         "options": [
           "Government schools",
           "Government aided schools",
@@ -1199,7 +1200,7 @@
         "answer": "b",
         "stem": "Which one of following statements is not correct under the Right to Information Act, 2005?",
         "options": [
-          "No specifte qualifications have been prescribed for appointment as Information Commissioner.",
+          "No specific qualifications have been prescribed for appointment as Information Commissioner.",
           "An Information Commissioner holds office at the pleasure of the President.",
           "No person can be appointed as Information Commissioner unless he is a person of eminence in public life.",
           "An Information Commissioner must have wide knowledge and experience in law, science, and technology, social service, management, journalism, mass media or administration and governance."
@@ -1215,7 +1216,7 @@
         "yearLabel": "2016–2017",
         "microTopicId": "gs/polity/urban-local-bodies",
         "answer": "d",
-        "stem": "Which of the following statements relating to the Constitution (74** Amendment) Act is/are correct?\n\n1. It was passed to constitute Municipalities.\n\n2. It provides for elections to Municipalities.\n\n3. It has inserted Part IX A.\n\nSelect the correct answer using the code given below :",
+        "stem": "Which of the following statements relating to the Constitution (74th Amendment) Act is/are correct?\n\n1. It was passed to constitute Municipalities.\n\n2. It provides for elections to Municipalities.\n\n3. It has inserted Part IX A.\n\nSelect the correct answer using the code given below :",
         "options": [
           "1 only",
           "2 only",
@@ -1251,12 +1252,12 @@
         "yearLabel": "2016–2017",
         "microTopicId": "gs/polity/citizenship",
         "answer": "a",
-        "stem": "Which of the following statements relating to the citizenship of India is/are correct?\n\n1. A person born outside India on or after January 26, 1950, but before 10* day of December 1992, if his/her father is a citizen of India at the time of his/her birth shall be a citizen of India by descent.\n\n2. A foreigner who is being illegal migrant can acquire Indian citizenship, on application for naturalization to the Government of India.\n\nSelect the correct answer using the code given below :",
+        "stem": "Which of the following statements relating to the citizenship of India is/are correct?\n\n1. A person born outside India on or after January 26, 1950, but before 10th day of December 1992, if his/her father is a citizen of India at the time of his/her birth shall be a citizen of India by descent.\n\n2. A foreigner who is being illegal migrant can acquire Indian citizenship, on application for naturalization to the Government of India.\n\nSelect the correct answer using the code given below :",
         "options": [
           "1 only",
           "2 only",
-          "Both1 and 2",
-          "Neither 1 nor 2 SA\\)"
+          "Both 1 and 2",
+          "Neither 1 nor 2"
         ],
         "answer_src": "archive"
       },
@@ -1341,7 +1342,7 @@
         "yearLabel": "2016–2017",
         "microTopicId": "gs/science-tech/defence",
         "answer": "b",
-        "stem": "Defence Research and Development Organisation has successfully carried out joint. user trials of indigenously developed Helina and Dhruvastra Anti-Tank Guided Missiles ATGM) from the Advanced Light Helicopter in",
+        "stem": "Defence Research and Development Organisation has successfully carried out joint user trials of indigenously developed Helina and Dhruvastra Anti-Tank Guided Missiles (ATGM) from the Advanced Light Helicopter in",
         "options": [
           "Odisha",
           "Rajasthan",
@@ -1362,7 +1363,7 @@
         "stem": "Which one of the following statements is correct?",
         "options": [
           "Any citizen of India above eighteen years of age can be appointed as the Prime Minister.",
-          "The Union Council of Ministers is collectively. responsible to the Parliament.",
+          "The Union Council of Ministers is collectively responsible to the Parliament.",
           "While deciding any question regarding the age of a judge of a High Court, the President shall take advice of the Chief Justice of India.",
           "While deciding any question regarding disqualification of a Member of Parliament, the President has power to decide the question after consulting the Supreme Court."
         ],
@@ -1454,7 +1455,7 @@
           "the Ministry/Department concerned",
           "the Ministry of Law and Justice",
           "the Cabinet Secretariat",
-          "the Ministry of Home Affiairs"
+          "the Ministry of Home Affairs"
         ],
         "answer_src": "archive"
       },
@@ -1466,14 +1467,15 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-4-1.pdf",
         "yearLabel": "2016–2017",
         "microTopicId": "gs/governance/allocation-of-business",
-        "answer": null,
+        "answer": "a",
         "stem": "Bharat Wagon and Engineering Company Limited, Burn Standard Company Limited and the Lagan Jute Machinery Company Limited are subsidiary companies under the administrative control of which one of the following Ministries?",
         "options": [
           "Ministry of Railways",
           "Ministry of Textiles",
           "Ministry of Micro, Small and Medium Enterprises",
           "Ministry of Heavy Industries and Public Enterprises"
-        ]
+        ],
+        "answer_src": "editorial"
       },
       {
         "id": "cso-gs-2016-2017-083",
@@ -1538,7 +1540,7 @@
         "yearLabel": "2016–2017",
         "microTopicId": "gs/science-tech/communication-tech",
         "answer": "d",
-        "stem": "Centre for Development of Telematics C-DOT) is",
+        "stem": "Centre for Development of Telematics (C-DOT) is",
         "options": [
           "non-existent",
           "a private sector entity",
@@ -1664,7 +1666,7 @@
         "yearLabel": "2016–2017",
         "microTopicId": "gs/polity/parliamentary-procedure",
         "answer": "c",
-        "stem": "Consider the following statements : i: Making and subscribing oath is not a proceeding of the House if the person administering the oath is other than a Presiding officer.\n\n2. Oath administered in a sitting is a part of the proceedings of the House.\n\n3. Oath cannot be taken by a member outside the Chamber of Lok Sabha/Rajya Sabha.\n\nWhich of the above statements is/are correct?",
+        "stem": "Consider the following statements :\n\n1. Making and subscribing oath is not a proceeding of the House if the person administering the oath is other than a Presiding officer.\n\n2. Oath administered in a sitting is a part of the proceedings of the House.\n\n3. Oath cannot be taken by a member outside the Chamber of Lok Sabha/Rajya Sabha.\n\nWhich of the above statements is/are correct?",
         "options": [
           "1 only",
           "2 only",
@@ -1718,7 +1720,7 @@
         "yearLabel": "2016–2017",
         "microTopicId": "gs/polity/parliamentary-procedure",
         "answer": "a",
-        "stem": "Which ‘one of the following statements is correct with regard to right of Members before taking oath in Lok Sabha?",
+        "stem": "Which one of the following statements is correct with regard to right of Members before taking oath in Lok Sabha?",
         "options": [
           "A Member can resign and seek leave of absence.",
           "A Member is entitled to sit and vote in the House.",
@@ -1739,7 +1741,7 @@
         "stem": "Which one of the following statements is not correct with regard to leave of absence by MPs?",
         "options": [
           "If for a period of 60 days, an MP remains absent, without permission of the House, from all meetings thereof, his seat may be declared vacant by the House.",
-          "in computing the period of sixty days, account is taken of any period during which the House is prorogued or is adjourned.",
+          "In computing the period of sixty days, account is taken of any period during which the House is prorogued or is adjourned.",
           "The period of sixty days means a single unbroken period of sixty days.",
           "The constitutional provisions are only directory and not mandatory and seat may be declared vacant unless there is a contumacious disregard of duty as an MP."
         ],
@@ -1793,7 +1795,7 @@
         "stem": "Climate change is",
         "options": [
           "a positive good as ice-capped lands are clearing",
-          "anegative good as sea water is rising",
+          "a negative good as sea water is rising",
           "a global negative externality caused by Green House Gas emissions",
           "a local positive externality caused by afforestation"
         ],
@@ -1844,7 +1846,7 @@
         "yearLabel": "2016–2017",
         "microTopicId": "gs/polity/right-to-life-and-personal-liberty",
         "answer": "b",
-        "stem": "In the case of surrogacy, according tc recommendations made by Law Commission of India, birth certificate would bear the name of",
+        "stem": "In the case of surrogacy, according to recommendations made by Law Commission of India, birth certificate would bear the name of",
         "options": [
           "biological mother carrying baby",
           "commissioning parents only",
@@ -1879,14 +1881,15 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-4-1.pdf",
         "yearLabel": "2016–2017",
         "microTopicId": "gs/economics/poverty-and-employment",
-        "answer": null,
+        "answer": "a",
         "stem": "Percentage of skilled workforce (with formal vocational training) to the total workforce (20 to 24 years age group) in India is",
         "options": [
-          "less than 5% :",
+          "less than 5%",
           "more than 5% but less than 10%",
           "more than 10% but less than 15%",
           "more than 15% but less than 20%"
-        ]
+        ],
+        "answer_src": "editorial"
       },
       {
         "id": "cso-gs-2016-2017-106",
@@ -1932,14 +1935,15 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-4-1.pdf",
         "yearLabel": "2016–2017",
         "microTopicId": "gs/polity/governor-and-state-executive",
-        "answer": null,
+        "answer": "c",
         "stem": "Which of the following statements relating to the Governor is not correct?",
         "options": [
           "The Governor has no diplomatic or military powers like the President.",
           "The Governor possesses executive, legislative and judicial powers analogous to those of the President.",
           "the Governor has equal power with that of the President to appoint judges of the State High Court.",
           "The Governor has the power to nominate one member of Anglo-Indian community to the Legislative Assembly, if he is satisfied that they are not adequately represented."
-        ]
+        ],
+        "answer_src": "editorial"
       },
       {
         "id": "cso-gs-2016-2017-109",
@@ -1952,9 +1956,9 @@
         "answer": "a",
         "stem": "Which of the following statements is not correct?",
         "options": [
-          "All executive action of the Government of a State shall be expressed to be taker in the name of the Chief Minister.",
-          "It is the duty of the Chief Minister tc communicate to the Governor of the State all the decisions of Council o Ministers relating to the administratior of the State.",
-          "The Governor makes rules for the more convenient transaction of the business o: the Government of the State.",
+          "All executive action of the Government of a State shall be expressed to be taken in the name of the Chief Minister.",
+          "It is the duty of the Chief Minister to communicate to the Governor of the State all the decisions of Council of Ministers relating to the administration of the State.",
+          "The Governor makes rules for the more convenient transaction of the business of the Government of the State.",
           "The validity of rules made by the Governor shall not be called in question."
         ],
         "answer_src": "archive"
@@ -2021,7 +2025,7 @@
         "yearLabel": "2016–2017",
         "microTopicId": "gs/governance/allocation-of-business",
         "answer": null,
-        "stem": "Matters relating to Himalayan expeditions are handled by which one: of the following Ministries?",
+        "stem": "Matters relating to Himalayan expeditions are handled by which one of the following Ministries?",
         "options": [
           "Ministry of Home Affairs",
           "Ministry of Human Resource Development",
@@ -2038,7 +2042,7 @@
         "yearLabel": "2016–2017",
         "microTopicId": "gs/governance/allocation-of-business",
         "answer": "b",
-        "stem": "Matters related to which one of the following subjects are not handled by the Ministry of External Affairs? :",
+        "stem": "Matters related to which one of the following subjects are not handled by the Ministry of External Affairs?",
         "options": [
           "Notification regarding commencement or cessation of a state of war",
           "World Health Organisation",
@@ -2074,7 +2078,7 @@
         "yearLabel": "2016–2017",
         "microTopicId": "gs/polity/bills",
         "answer": "b",
-        "stem": "Consider the following statements :\n\n1. The Financial Bills of category B if enacted and brought into operation, would involve expenditure from the Consolidated Fund of India.\n\n2. Financial Bills of category A can be introduced only in Lok Sabha.\n\n8. Financial Bill of category B require recommendation of the President for its introduction.\n\nWhich of the above statements is/are correct?",
+        "stem": "Consider the following statements :\n\n1. The Financial Bills of category B if enacted and brought into operation, would involve expenditure from the Consolidated Fund of India.\n\n2. Financial Bills of category A can be introduced only in Lok Sabha.\n\n3. Financial Bill of category B require recommendation of the President for its introduction.\n\nWhich of the above statements is/are correct?",
         "options": [
           "1 only",
           "1 and 2 only",
@@ -2095,7 +2099,7 @@
         "stem": "Which one of the following is not correct with regard to the Railway Convention Committee?",
         "options": [
           "It is a Committee constituted by the Minister of Railways.",
-          "itis an ad hoc Committee of Parliament to review the rate of dividend which is payable by the Railways to the general revenues.",
+          "It is an ad hoc Committee of Parliament to review the rate of dividend which is payable by the Railways to the general revenues.",
           "It suggests the level of appropriation to various Railway funds.",
           "Minister of Finance is a nominated member of the Railway Convention Committee."
         ],
@@ -2128,9 +2132,9 @@
         "yearLabel": "2016–2017",
         "microTopicId": "gs/governance/finance-and-insurance-schemes",
         "answer": "a",
-        "stem": "In the context of direct benefit transfers DBT), the JAM is the abbreviation for",
+        "stem": "In the context of direct benefit transfers (DBT), the JAM is the abbreviation for",
         "options": [
-          "Jandhan Yojana, Aadhar Yojana and Use of Mobile Techonology :",
+          "Jandhan Yojana, Aadhar Yojana and Use of Mobile Technology",
           "Janata Janardan Awas Money Transfer",
           "Jansewa Aasaan Monitoring",
           "Jandhan Yojana, Awas Yojana and MNREGA"
@@ -2146,7 +2150,7 @@
         "yearLabel": "2016–2017",
         "microTopicId": "gs/geography/weather-and-climatology",
         "answer": "a",
-        "stem": "The India Meteorological Department (IMD) has announced to set up the first Thunderstorm Research Testbed' of the country in",
+        "stem": "The India Meteorological Department (IMD) has announced to set up the first 'Thunderstorm Research Testbed' of the country in",
         "options": [
           "Odisha",
           "Andhra Pradesh",
@@ -2183,9 +2187,9 @@
         "stem": "Which one of the following statements is not correct regarding the power and procedure for Constitutional amendment in India?",
         "options": [
           "Parliament must preserve the basic framework of the Constitution.",
-          "Schedule I of the Constitution of India can be amended by an_ ordinary legislation.",
+          "Schedule I of the Constitution of India can be amended by an ordinary legislation.",
           "A Constitution amendment Bill must be passed by majority prescribed under Article 368 of the Constitution of India.",
-          "The process of Constitutional amendment can.be initiated by a State legislature."
+          "The process of Constitutional amendment can be initiated by a State legislature."
         ],
         "answer_src": "archive"
       },
@@ -2269,7 +2273,7 @@
         "options": [
           "Article 172A",
           "Article 184A",
-          "Article 258A :",
+          "Article 258A",
           "Article 281A"
         ],
         "answer_src": "archive"
@@ -2298,14 +2302,15 @@
         "exam": "cso",
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/polity/parts-and-schedules",
-        "answer": null,
+        "answer": "a",
         "stem": "In the First Schedule to the Constitution of India, Daman and Diu is listed at present as",
         "options": [
           "the fourth Union Territory",
           "the sixth Union Territory",
           "the seventh Union Territory",
           "the eighth Union Territory"
-        ]
+        ],
+        "answer_src": "editorial"
       },
       {
         "id": "cso-gs-2018-010",
@@ -2317,7 +2322,7 @@
         "answer": "d",
         "stem": "Consider the following statements : Acts of Parliament shall not apply to Nagaland unless so decided by a resolution by the Legislative Assembly of Nagaland with regard to\n\n1. religious or social practices of the Nagas.\n\n2. Naga customary law and procedure.\n\n3. ownership and transfer of land and its resources.\n\nWhich of the above statements are correct?",
         "options": [
-          "1 and 2 only ~",
+          "1 and 2 only",
           "2 and 3 only",
           "1 and 3 only",
           "1, 2 and 3"
@@ -2351,7 +2356,7 @@
         "answer": "c",
         "stem": "Which one of the following schedules of the Constitution of India has been amended to include ‘Sindhi’ as one of the languages?",
         "options": [
-          "Fourth Schedule é",
+          "Fourth Schedule",
           "Sixth Schedule",
           "Eighth Schedule",
           "Tenth Schedule"
@@ -2371,7 +2376,7 @@
           "omitted Articles 291 and 362",
           "substituted Article 365",
           "amended Article 367",
-          "substituted Article 373 :"
+          "substituted Article 373"
         ],
         "answer_src": "archive"
       },
@@ -2419,7 +2424,7 @@
         "answer": "c",
         "stem": "In Article 164 of the Constitution of India, after Clause (1), which one of the following clauses has been inserted?",
         "options": [
-          "The total number of Ministers, including the Chief Minister, in the Council of Ministers in a State shall not exceed ten percent of the total number of members of the Legislative Assembly of that State. :",
+          "The total number of Ministers, including the Chief Minister, in the Council of Ministers in a State shall not exceed ten percent of the total number of members of the Legislative Assembly of that State.",
           "The total number of Ministers, including the Chief Minister, in the Council of Ministers in a State shall not exceed thirty percent of the total number of members of the Legislative Assembly of that State.",
           "The total number of Ministers, including the Chief Minister, in the Council of Ministers in a State shall not exceed fifteen percent of the total number of members of the Legislative Assembly of that State.",
           "The total number of Ministers, including the Chief Minister, in the Council of Ministers in a State shall not exceed twenty percent of the total number of members of the Legislative Assembly of that State."
@@ -2434,7 +2439,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/polity/dpsp",
         "answer": "a",
-        "stem": "Consider the following statements regarding principles of policy to be followed by the State : The State shall, in particular, direct its policy towards securing\n\n1. that the citizens, men and women edie equally, have the right to an adequate means of livelihood.\n\n2. that the ownership and control of the material resources of the community are so distributed as best to subserve the common good.\n\n3. that the operation of the economic system results in the concentration of wealth and means of production to the common detriment.\n\nWhich of the above statements are correct?",
+        "stem": "Consider the following statements regarding principles of policy to be followed by the State : The State shall, in particular, direct its policy towards securing\n\n1. that the citizens, men and women equally, have the right to an adequate means of livelihood.\n\n2. that the ownership and control of the material resources of the community are so distributed as best to subserve the common good.\n\n3. that the operation of the economic system results in the concentration of wealth and means of production to the common detriment.\n\nWhich of the above statements are correct?",
         "options": [
           "1 and 2 only",
           "2 and 3 only",
@@ -2472,7 +2477,7 @@
         "options": [
           "1 only",
           "2 only",
-          "Bothland2",
+          "Both 1 and 2",
           "Neither 1 nor 2"
         ],
         "answer_src": "archive"
@@ -2485,11 +2490,11 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/polity/president",
         "answer": "a",
-        "stem": "Consider the following statements regarding the time of holding election to fill vacancy in the office of President and the term of office of person elected to fill casual vacancy :\n\n1. An election to fill ‘a vacancy caused by the expiration of the term of office of President shall be completed before the expiration of the term.\n\n2. An election to fill a vacancy in the office of President occurring by reason of his death, resignation or removal, or otherwise shall be held as soon as possible after, and in no case later than six months from, the date of occurrence : of the vacancy.\n\n3. The person elected to fill the vacancy shall, subject to the provisions of Article 52, be entitled to hold office for the full term of five years from the date on which he enters upon his office.\n\nWhich of the above statements are correct?",
+        "stem": "Consider the following statements regarding the time of holding election to fill vacancy in the office of President and the term of office of person elected to fill casual vacancy :\n\n1. An election to fill a vacancy caused by the expiration of the term of office of President shall be completed before the expiration of the term.\n\n2. An election to fill a vacancy in the office of President occurring by reason of his death, resignation or removal, or otherwise shall be held as soon as possible after, and in no case later than six months from, the date of occurrence of the vacancy.\n\n3. The person elected to fill the vacancy shall, subject to the provisions of Article 52, be entitled to hold office for the full term of five years from the date on which he enters upon his office.\n\nWhich of the above statements are correct?",
         "options": [
           "1 and 2 only",
           "2 and 3 only",
-          "1 and 3 only.",
+          "1 and 3 only",
           "1, 2 and 3"
         ],
         "answer_src": "archive"
@@ -2502,7 +2507,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/polity/speaker-and-chairman",
         "answer": "d",
-        "stem": "Consider the following statements regarding the election of Deputy Speaker of the House :\n\n1. The election of a Deputy Speaker shall be held on such date as the Speaker may fix, and the Secretary-General shall send to every member notice of this date.\n\n2. At any time before noon on the day preceding the date so fixed, any member may give notice in writing, addressed to the Secretary-General, of a motion that another member be chosen as_ the Deputy Speaker of the House.\n\n3. The notice shall be seconded by a third member and shall be accompanied by a statement by the member whose name is proposed in the notice that the member proposed is willing to serve as Deputy Speaker.\n\nWhich of the above statements are correct?",
+        "stem": "Consider the following statements regarding the election of Deputy Speaker of the House :\n\n1. The election of a Deputy Speaker shall be held on such date as the Speaker may fix, and the Secretary-General shall send to every member notice of this date.\n\n2. At any time before noon on the day preceding the date so fixed, any member may give notice in writing, addressed to the Secretary-General, of a motion that another member be chosen as the Deputy Speaker of the House.\n\n3. The notice shall be seconded by a third member and shall be accompanied by a statement by the member whose name is proposed in the notice that the member proposed is willing to serve as Deputy Speaker.\n\nWhich of the above statements are correct?",
         "options": [
           "1 and 2 only",
           "2 and 3 only",
@@ -2521,7 +2526,7 @@
         "answer": "c",
         "stem": "The Speaker of the House may allot time for the discussion of the matters referred to in the President’s address under which one of the following Articles of the Constitution of India?",
         "options": [
-          "Article 82(1) :",
+          "Article 82(1)",
           "Article 84(1)",
           "Article 86(1)",
           "Article 88(1)"
@@ -2536,7 +2541,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/polity/parliamentary-procedure",
         "answer": "d",
-        "stem": "Consider the following statements : f In the House of the People, the last two and a half hours of a sitting on Friday shall be allotted for the transaction of private members’ business : sb Provided that the Speaker may allot different Fridays for the disposal of different classes of such business and on Fridays so allotted for any particular class of business, business of that class shall have precedence. 2 Provided further that the Speaker may, in consultation with the Leader of the House, allot any day other than a Friday for the transaction of private members' business.\n\n3. Provided further that if there is no sitting of the House on a Friday, the Speaker may direct that two and a half ~ hours on any other day in the week may be allotted for private members’ business.\n\nWhich of the above statements are correct?",
+        "stem": "Consider the following statements :\n\n1. In the House of the People, the last two and a half hours of a sitting on Friday shall be allotted for the transaction of private members’ business :\nProvided that the Speaker may allot different Fridays for the disposal of different classes of such business and on Fridays so allotted for any particular class of business, business of that class shall have precedence.\n\n2. Provided further that the Speaker may, in consultation with the Leader of the House, allot any day other than a Friday for the transaction of private members' business.\n\n3. Provided further that if there is no sitting of the House on a Friday, the Speaker may direct that two and a half hours on any other day in the week may be allotted for private members’ business.\n\nWhich of the above statements are correct?",
         "options": [
           "1 and 2 only",
           "2 and 3 only",
@@ -2553,12 +2558,12 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/polity/parliamentary-procedure",
         "answer": "c",
-        "stem": "Consider the following statements regarding the limit of number of starred questions in the House of the People : a Not more than one question distinguished by an asterisk by the same member and not more than twenty questions in all shall be placed on the list of questions for oral answer on any one day.\n\n2. When a question is postponed or transferred from one list of questions for oral answer to another, more than one question may stand in the name of one member and the total number of questions may exceed by such postponed or transferred question.\n\nWhich of the above statements is/are correct?",
+        "stem": "Consider the following statements regarding the limit of number of starred questions in the House of the People :\n\n1. Not more than one question distinguished by an asterisk by the same member and not more than twenty questions in all shall be placed on the list of questions for oral answer on any one day.\n\n2. When a question is postponed or transferred from one list of questions for oral answer to another, more than one question may stand in the name of one member and the total number of questions may exceed by such postponed or transferred question.\n\nWhich of the above statements is/are correct?",
         "options": [
           "1 only",
           "2 only",
           "Both 1 and 2",
-          "Neither 1 nor 2 i)"
+          "Neither 1 nor 2"
         ],
         "answer_src": "archive"
       },
@@ -2570,11 +2575,11 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/polity/parliamentary-procedure",
         "answer": "c",
-        "stem": "Consider the following statements regarding the Speaker to decide admissibility of the questions under the Rules of Procedure and Conduct of Business in the House of the People :\n\n1. The Speaker shall decide whether a question, or a part thereof, is or is not admissible under these rules and may disallow any question, or a part thereof, when in the opinion of the Speaker, it is an abuse of the right of questioning or is calculated to obstruct or prejudicially affect the procedure of the House or is in contravention of these rules.\n\n2. Subject to the provisions of Rule 38, the Speaker may direct that a question be placed on the list of questions for answer on a date later than that specified by a member in the notice if the Speaker is of the opinion that a longer period is i necessary to decide whether the question is or is not admissible.\n\nWhich of the above statements is/are correct?",
+        "stem": "Consider the following statements regarding the Speaker to decide admissibility of the questions under the Rules of Procedure and Conduct of Business in the House of the People :\n\n1. The Speaker shall decide whether a question, or a part thereof, is or is not admissible under these rules and may disallow any question, or a part thereof, when in the opinion of the Speaker, it is an abuse of the right of questioning or is calculated to obstruct or prejudicially affect the procedure of the House or is in contravention of these rules.\n\n2. Subject to the provisions of Rule 38, the Speaker may direct that a question be placed on the list of questions for answer on a date later than that specified by a member in the notice if the Speaker is of the opinion that a longer period is necessary to decide whether the question is or is not admissible.\n\nWhich of the above statements is/are correct?",
         "options": [
           "1 only",
           "2 only",
-          "Both1iand2",
+          "Both 1 and 2",
           "Neither 1 nor 2"
         ],
         "answer_src": "archive"
@@ -2587,7 +2592,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/polity/parliamentary-procedure",
         "answer": "c",
-        "stem": "Notice of an adjournment motion shall be given by 10.00 hours on the day on which the motion ‘is proposed to be made to the Secretary-General and copies thereof shall be endorsed among others, to",
+        "stem": "Notice of an adjournment motion shall be given by 10.00 hours on the day on which the motion is proposed to be made to the Secretary-General and copies thereof shall be endorsed among others, to",
         "options": [
           "the President of India",
           "the Prime Minister",
@@ -2625,8 +2630,8 @@
         "options": [
           "abolish or reduce the limits of the tax proposed in the bill or amendment",
           "decrease such tax up to the limits of an existing tax",
-          "increase such tax up to the limits of a proposed tax :",
-          "decrease such tax up to the limits of a proposed tax ;"
+          "increase such tax up to the limits of a proposed tax",
+          "decrease such tax up to the limits of a proposed tax"
         ],
         "answer_src": "archive"
       },
@@ -2655,7 +2660,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/polity/bills",
         "answer": "c",
-        "stem": "Ifa bill other than a money bill passed by the House and transmitted to the Council is passed by the Council without amendment, the message received from the Council to that effect shall be reported by",
+        "stem": "If a bill other than a money bill passed by the House and transmitted to the Council is passed by the Council without amendment, the message received from the Council to that effect shall be reported by",
         "options": [
           "the Speaker of the House if in session or published in the bulletin for the information of the members if the House is not in session.",
           "the concerned Minister if the House is in session or published in the bulletin for the information of the members if the House is not in session.",
@@ -2691,7 +2696,7 @@
         "answer": "a",
         "stem": "After the amended Bill has been laid on the table, any minister in the case of a Government Bill, or, in any other case, any member may, after giving",
         "options": [
-          "one day notice or with the consent of the Speaker without notice, move that the amendments be taken into consideration. 3",
+          "one day notice or with the consent of the Speaker without notice, move that the amendments be taken into consideration.",
           "two days’ notice or with the consent of the Speaker without notice, move that the amendments be taken into consideration.",
           "three days’ notice or with the consent of the Speaker without notice, move that the amendments be taken into consideration.",
           "four days’ notice or with the consent of the Speaker without notice, move that the amendments be taken into consideration."
@@ -2723,7 +2728,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/polity/bills",
         "answer": "a",
-        "stem": "If the Bill is returned to the House with a} message that the Council insists on an amendment or amendments to which the House has disagreed, the Houses shall be",
+        "stem": "If the Bill is returned to the House with a message that the Council insists on an amendment or amendments to which the House has disagreed, the Houses shall be",
         "options": [
           "deemed to have finally disagreed as to the amendment or amendments.",
           "insisted to vote for majority",
@@ -2742,7 +2747,7 @@
         "answer": "c",
         "stem": "A petition, dealing with any of the matters specified in sub-clauses (a) to (f) of Clause (1) of Article 110 of the Constitution of India or involving expenditure from the Consolidated Fund of India, shall not be presented to the House unless recommended by",
         "options": [
-          "the Prime Minister.",
+          "the Prime Minister",
           "the Vice President",
           "the President",
           "the Finance Minister"
@@ -2777,7 +2782,7 @@
         "stem": "If the Speaker is satisfied, after calling for such information from the member who has given notice and from the Minister as the Speaker may consider necessary, that the matter is urgent and is of sufficient importance to be raised in the House at an early date, the Speaker may admit the notice provided that",
         "options": [
           "if an early opportunity is otherwise available for the discussion of the matter the Speaker may admit the notice.",
-          "if an early opportunity is otherwise available for the discussion of the matter the Speaker may refuse to admit the notice. °",
+          "if an early opportunity is otherwise available for the discussion of the matter the Speaker may refuse to admit the notice.",
           "allow such time for discussion not exceeding four hours at or before the end of the sitting.",
           "allow such time for discussion not exceeding three hours at or before the end of the sitting."
         ],
@@ -2844,7 +2849,7 @@
         "answer": "b",
         "stem": "The business of the Government of India allocated to Cabinet Secretariat is and, shall always be deemed to have been, allotted to",
         "options": [
-          "the President’",
+          "the President",
           "the Prime Minister",
           "the Home Minister",
           "the Vice President"
@@ -2858,14 +2863,15 @@
         "exam": "cso",
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/polity/centre-state-relations",
-        "answer": null,
+        "answer": "c",
         "stem": "Which one of the following subjects does not fall within List-I of the Seventh Schedule to the Constitution of India under the control of Department of Agricultural Research and Education?",
         "options": [
-          "Cess for financing to the Indian Council of Agricultural Research and_ the Commodity Research Programmes other than those relating to tea, coffee and rubber",
+          "Cess for financing to the Indian Council of Agricultural Research and the Commodity Research Programmes other than those relating to tea, coffee and rubber",
           "Coordination and determination of standards in institutions for higher education or research and scientific and technical institutions in so far as they relate to food and agriculture including animal husbandry, dairying and fisheries",
           "Liaison and cooperation with international organizations in matters relating to livestock, poultry and fisheries development",
           "Sugarcane research"
-        ]
+        ],
+        "answer_src": "editorial"
       },
       {
         "id": "cso-gs-2018-043",
@@ -2891,11 +2897,11 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/governance/allocation-of-business",
         "answer": "c",
-        "stem": "Which one of the following subjects does not fall’ under the control of Department of Chemicals and Petrochemicals?",
+        "stem": "Which one of the following subjects does not fall under the control of Department of Chemicals and Petrochemicals?",
         "options": [
           "Synthetic rubber",
-          "Plastics including fabrications of plastic and moulded goods :",
-          "Administrative responsibility for the Indian Potash‘Limited",
+          "Plastics including fabrications of plastic and moulded goods",
+          "Administrative responsibility for the Indian Potash Limited",
           "Dye-stuffs and dye-intermediates"
         ],
         "answer_src": "archive"
@@ -2913,7 +2919,7 @@
           "Administrative responsibility for fertilizer production of Indian Farmers Cooperative Limited",
           "Industries relating to production of non-cellulosic synthetic fibres",
           "Allocation and supply linkages for movement and distribution of urea in terms of assessment made by the Department of Agriculture, Cooperation and Farmers Welfare",
-          "Planning for fertilizer production including. import of fertilizer through a designated canalising agency a.)"
+          "Planning for fertilizer production including import of fertilizer through a designated canalising agency"
         ],
         "answer_src": "archive"
       },
@@ -2925,7 +2931,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/governance/allocation-of-business",
         "answer": "d",
-        "stem": "Which one of the following subjects does not fall under the control of: Department of Pharmaceuticals?",
+        "stem": "Which one of the following subjects does not fall under the control of Department of Pharmaceuticals?",
         "options": [
           "Promotion and coordination of basic, applied and other research in areas related to the Pharmaceutical sector",
           "Development of infrastructure, manpower and skills for the pharmaceutical sector and management of related information",
@@ -2941,14 +2947,15 @@
         "exam": "cso",
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/governance/allocation-of-business",
-        "answer": null,
+        "answer": "c",
         "stem": "Which one of the following subjects does not fall under the control of Ministry of Civil Aviation?",
         "options": [
           "Public Air Transport (including Cargo) Industry",
           "Commonwealth Air Transport Council",
           "International Air Transport Association",
           "International Civil Aviation Organisation"
-        ]
+        ],
+        "answer_src": "editorial"
       },
       {
         "id": "cso-gs-2018-048",
@@ -2963,7 +2970,7 @@
           "Execution of works, including purchase of land debitable to the Capital Budget pertaining to the Department of Posts",
           "Promotion of feasibility survey, research and development in the field of activities allotted to the Department",
           "Commonwealth Postal Communications Union",
-          "Post Office Life Insurance Fund Administration)"
+          "Post Office Life Insurance Fund Administration"
         ]
       },
       {
@@ -2974,9 +2981,9 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/governance/allocation-of-business",
         "answer": "b",
-        "stem": "Which one of the following subjects does not fall under the control of Ministry of Corporate : Affairs?",
+        "stem": "Which one of the following subjects does not fall under the control of Ministry of Corporate Affairs?",
         "options": [
-          "Administration of “Insolvency and Bankruptcy Code",
+          "Administration of Insolvency and Bankruptcy Code",
           "Administration of Competition Act, 1932",
           "Competition Commission of India",
           "Collection of Statistics relating to Companies"
@@ -2996,7 +3003,7 @@
           "Aeronautical Development Agency",
           "Apprising, assessing and advising Raksha Mantri on the influence on National Security of emerging developments in Science and Technology",
           "Formulation and execution of programmes of scientific research and design, development, test and evaluation, in fields of relevance to national security",
-          "To deal with reference made under Section 25 of the Patents Act, 1960 :"
+          "To deal with reference made under Section 25 of the Patents Act, 1960"
         ],
         "answer_src": "archive"
       },
@@ -3029,7 +3036,7 @@
         "options": [
           "Promotion of Internet, IT and IT enabled services",
           "Electronics and Computer Council of India",
-          "Promotion of Information Technology education and Information Technology-based education.",
+          "Promotion of Information Technology education and Information Technology-based education",
           "Matters relating to Cyber Laws"
         ],
         "answer_src": "archive"
@@ -3078,8 +3085,8 @@
         "answer": "d",
         "stem": "Which one of the following subjects does not fall under the control of Ministry of Health and Family Welfare, with which the Central Government deals in a legislative capacity only for the Union and in both legislative and executive capacities for all Union Territories?",
         "options": [
-          "The medical profession and medical education :",
-          "Mental health :",
+          "The medical profession and medical education",
+          "Mental health",
           "Drugs standards",
           "National Commission on Population"
         ],
@@ -3109,14 +3116,15 @@
         "exam": "cso",
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/governance/allocation-of-business",
-        "answer": null,
+        "answer": "d",
         "stem": "Which one of the following subjects does not fall under the control of the Department of Official Language?",
         "options": [
           "Implementation of the provisions of the Constitution relating to Official Language",
           "Matters relating to Kendriya Hindi Samiti including its up-samitis",
           "Constitution and Cadre management of the Central Secretariat Official Language Service",
-          "Implementation of model rules of business in Official Language for State Governments/Union Territory Administrations 5)"
-        ]
+          "Implementation of model rules of business in Official Language for State Governments/Union Territory Administrations"
+        ],
+        "answer_src": "editorial"
       },
       {
         "id": "cso-gs-2018-058",
@@ -3126,10 +3134,10 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/governance/allocation-of-business",
         "answer": "c",
-        "stem": "Which one of the following subjects does not fall under the control of the Department o: Justice? :",
+        "stem": "Which one of the following subjects does not fall under the control of the Department of Justice?",
         "options": [
           "Legal aid to the poor",
-          "Court fees and Stamp duties in th Union Territories",
+          "Court fees and Stamp duties in the Union Territories",
           "Trusts and Trustees, Administrators General and Official Trustees",
           "Creation of All India Judicial Service"
         ],
@@ -3142,14 +3150,15 @@
         "exam": "cso",
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/governance/allocation-of-business",
-        "answer": null,
-        "stem": "Which one of the following subjects does no fall under the control of Ministry of Mines?",
+        "answer": "d",
+        "stem": "Which one of the following subjects does not fall under the control of Ministry of Mines?",
         "options": [
           "Geological Survey of India",
           "Indian Bureau of Mines",
           "Metallurgical Grade Silicon",
-          "National Mines and Small Industrie Corporation Limited"
-        ]
+          "National Mines and Small Industries Corporation Limited"
+        ],
+        "answer_src": "editorial"
       },
       {
         "id": "cso-gs-2018-060",
@@ -3159,12 +3168,12 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/governance/allocation-of-business",
         "answer": "d",
-        "stem": "Which one of the following subjects does m fall under the control.of Ministry of Minori Affairs?",
+        "stem": "Which one of the following subjects does not fall under the control of Ministry of Minority Affairs?",
         "options": [
-          "All matters relating to minori communities except matters relating law and order",
-          "Matters relating to the Nation Commission for Minorities Act",
-          "District Minorities Planning Committe",
-          "Representation of the Anglo-Indi Community"
+          "All matters relating to minority communities except matters relating law and order",
+          "Matters relating to the National Commission for Minorities Act",
+          "District Minorities Planning Committee",
+          "Representation of the Anglo-Indian Community"
         ],
         "answer_src": "archive"
       },
@@ -3176,7 +3185,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/governance/rti-rights",
         "answer": "d",
-        "stem": "Designation of Central Assistant Public Information Officers by the public authorities is provided under which one. of the following sections of the RTI Act, 2005?",
+        "stem": "Designation of Central Assistant Public Information Officers by the public authorities is provided under which one of the following sections of the RTI Act, 2005?",
         "options": [
           "Section 3(1)",
           "Section 3(2)",
@@ -3193,7 +3202,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/governance/rti-obligations",
         "answer": "b",
-        "stem": "The purpose of suo motu disclosures under which one of the following sections of the RTI Act, 2005 is to place a large amount of information in public domain on a proactive basis to make the functioning of the public authorities more transparent and also to ~ reduce the need for individual RTI applications?",
+        "stem": "The purpose of suo motu disclosures under which one of the following sections of the RTI Act, 2005 is to place a large amount of information in public domain on a proactive basis to make the functioning of the public authorities more transparent and also to reduce the need for individual RTI applications?",
         "options": [
           "Section 2",
           "Section 4",
@@ -3210,7 +3219,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/governance/rti-rights",
         "answer": "c",
-        "stem": "Refusal to accept an application on the ground that the demand draft/bankers cheque/IPO submitted by the applicant has been drawn in the name of the accounts officer may amount to refusal to accept the application. It may result into imposition of penalty by the Central Information Commission on the concerned Central Public Information Officer under which one of the following Sections of RTI Act, 2005? i",
+        "stem": "Refusal to accept an application on the ground that the demand draft/bankers cheque/IPO submitted by the applicant has been drawn in the name of the accounts officer may amount to refusal to accept the application. It may result into imposition of penalty by the Central Information Commission on the concerned Central Public Information Officer under which one of the following Sections of RTI Act, 2005?",
         "options": [
           "Section 16",
           "Section 18",
@@ -3229,7 +3238,7 @@
         "answer": "a",
         "stem": "Which one of the following Sections of RTI Act, 2005 enables the Government to prescribe application fee for supply of information?",
         "options": [
-          "Section.6(1)",
+          "Section 6(1)",
           "Section 8(1)",
           "Section 10(1)",
           "Section 12(1)"
@@ -3244,9 +3253,9 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/governance/rti-rights",
         "answer": "b",
-        "stem": "Which of the following sections of RTI Act, 2005 provide that a_ public information officer may seek the assistance of any other officer for proper discharge of his/her duties?",
+        "stem": "Which of the following sections of RTI Act, 2005 provide that a public information officer may seek the assistance of any other officer for proper discharge of his/her duties?",
         "options": [
-          "Sub-sections (3) and (4) of Section 4 :",
+          "Sub-sections (3) and (4) of Section 4",
           "Sub-sections (4) and (5) of Section 5",
           "Sub-sections (5) and (6) of Section 6",
           "Sub-sections (6) and (7) of Section 7"
@@ -3261,7 +3270,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/governance/rti-obligations",
         "answer": "d",
-        "stem": "Consider the following statements regarding the functions of RTI cell :\n\n1. The cell will-be a single reference point to receive applications, appeals, complaints and decisions of Central Information Commission.\n\n2. The cell will ensure uploading of all applications and appeals received by it on the RTI-MIS.\n\n3. The cell will: ensure uploading of all complaints and decisions of CIC on the computerised diary system).\n\nWhich of the above statements are correct?",
+        "stem": "Consider the following statements regarding the functions of RTI cell :\n\n1. The cell will be a single reference point to receive applications, appeals, complaints and decisions of Central Information Commission.\n\n2. The cell will ensure uploading of all applications and appeals received by it on the RTI-MIS.\n\n3. The cell will ensure uploading of all complaints and decisions of CIC on the computerised diary system.\n\nWhich of the above statements are correct?",
         "options": [
           "1 and 2 only",
           "2 and 3 only",
@@ -3277,14 +3286,15 @@
         "exam": "cso",
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/governance/rti-obligations",
-        "answer": null,
-        "stem": "Consider the following statements regarding the monitoring of RTI applications and appeals : 3 Annual reports as prescribed by the CIC.\n\n2. A quarterly report regarding disposal and receipts including CPIO-wise analysis of disposal.\n\n3. A bi-monthly report of all RTI requests received and disposed off during the period with a comparative picture.\n\nWhich of the above statements are correct?",
+        "answer": "a",
+        "stem": "Consider the following statements regarding the monitoring of RTI applications and appeals :\n\n1. Annual reports as prescribed by the CIC.\n\n2. A quarterly report regarding disposal and receipts including CPIO-wise analysis of disposal.\n\n3. A bi-monthly report of all RTI requests received and disposed off during the period with a comparative picture.\n\nWhich of the above statements are correct?",
         "options": [
           "1 and 2 only",
           "2 and 3 only",
-          "1land3 only",
+          "1 and 3 only",
           "1, 2 and 3"
-        ]
+        ],
+        "answer_src": "editorial"
       },
       {
         "id": "cso-gs-2018-068",
@@ -3294,12 +3304,12 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/governance/rti-rights",
         "answer": "a",
-        "stem": "According to which one of the following sections of RTI Act, 2005, if an application is received by a public authority seeking an information which is held by another public authority or which is more closely connected with the subject matter relating to another public.authority, the public authority receiving the application should transfer the application to the concerned public authority?",
+        "stem": "According to which one of the following sections of RTI Act, 2005, if an application is received by a public authority seeking an information which is held by another public authority or which is more closely connected with the subject matter relating to another public authority, the public authority receiving the application should transfer the application to the concerned public authority?",
         "options": [
           "Sub-section (3) of Section 6",
           "Sub-section (4) of Section 5",
           "Sub-section (5) of Section 4",
-          "Sub-section (6) of Section 3 295) :"
+          "Sub-section (6) of Section 3"
         ],
         "answer_src": "archive"
       },
@@ -3328,7 +3338,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/governance/rti-rights",
         "answer": "d",
-        "stem": "According to which one of the following sections of RTI Act, 2005, ‘information’ means any material in any form’ ?",
+        "stem": "According to which one of the following sections of RTI Act, 2005, ‘information’ means any material in any form?",
         "options": [
           "Section 2(a)",
           "Section 2(c)",
@@ -3348,7 +3358,7 @@
         "stem": "According to which one of the following sections of RTI Act, 2005, any complaint made against an officer of the Government and any possible action the authorities might have taken on the complaint, qualifies as personal information within the meaning of the section?",
         "options": [
           "Section 6(2)(a)",
-          "Section 8(1)G)",
+          "Section 8(1)(j)",
           "Section 9(1)(d)",
           "Section 10(2)(f)"
         ],
@@ -3366,7 +3376,7 @@
         "options": [
           "1 only",
           "2 only",
-          "Both1 and 2",
+          "Both 1 and 2",
           "Neither 1 nor 2"
         ],
         "answer_src": "archive"
@@ -3379,7 +3389,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/governance/rti-obligations",
         "answer": "a",
-        "stem": "Which one of the following sections of RTI Act, 2005 casts a responsibility on the Government of States to develop and organize educational programmes to. advance the understanding of the public about exercise of their right to information?",
+        "stem": "Which one of the following sections of RTI Act, 2005 casts a responsibility on the Government of States to develop and organize educational programmes to advance the understanding of the public about exercise of their right to information?",
         "options": [
           "Section 26(1)(a)",
           "Section 28(1)(c)",
@@ -3396,11 +3406,11 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/governance/rti-appeals-and-penalties",
         "answer": "b",
-        "stem": "Which one of the following. sections of RTI Act, 2005, provides that the first appellate authority should dispose off the appeal within thirty days of the receipt of the appeal?",
+        "stem": "Which one of the following sections of RTI Act, 2005, provides that the first appellate authority should dispose off the appeal within thirty days of the receipt of the appeal?",
         "options": [
           "Section 17(a)",
           "Section 19(6)",
-          "Section 22(4) . :",
+          "Section 22(4)",
           "Section 24(3)"
         ],
         "answer_src": "archive"
@@ -3447,7 +3457,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/governance/rti-obligations",
         "answer": "a",
-        "stem": "In compliance with the provisions of which one of the following sections of the RTI Act, 2005, is it advised that public authorities may proactively disclose the details of foreign and domestic official tours undertaken’ by minister(s) and officials of the rank of Joint Secretary to the Government of India and above and the heads of the Departments, since 1St January 2012?",
+        "stem": "In compliance with the provisions of which one of the following sections of the RTI Act, 2005, is it advised that public authorities may proactively disclose the details of foreign and domestic official tours undertaken by minister(s) and officials of the rank of Joint Secretary to the Government of India and above and the heads of the Departments, since 1st January 2012?",
         "options": [
           "Section 4",
           "Section 5",
@@ -3469,7 +3479,7 @@
           "Section 2(1)(a)",
           "Section 3(1)(c)",
           "Section 4(1)(b)",
-          "Section 5(1)(d) -"
+          "Section 5(1)(d)"
         ],
         "answer_src": "archive"
       },
@@ -3481,7 +3491,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/governance/rti-exemptions",
         "answer": "b",
-        "stem": "The disclosure of information may be made keeping in mind the provisions of which o' the following Sections of the RTI Act, 2005?",
+        "stem": "The disclosure of information may be made keeping in mind the provisions of which one of the following Sections of the RTI Act, 2005?",
         "options": [
           "Sections 5 to 7",
           "Sections 8 to 11",
@@ -3520,7 +3530,7 @@
           "Net Domestic Product = Gross Domestic Product + Depreciation",
           "Net Domestic Product = Gross Domestic Product — Depreciation",
           "Net Domestic Product = Gross Domestic Product/Depreciation",
-          "Net Domestic Product = Gross Domestic Product x Depreciation."
+          "Net Domestic Product = Gross Domestic Product x Depreciation"
         ],
         "answer_src": "archive"
       },
@@ -3534,10 +3544,10 @@
         "answer": "a",
         "stem": "The dilemma of measuring the developmental level of economies was solved once the United Nations Development Programme (UNDP) published its first Human Development Report (HDR) in",
         "options": [
-          "1990 :",
+          "1990",
           "1992",
           "1994",
-          "1996 :"
+          "1996"
         ],
         "answer_src": "archive"
       },
@@ -3551,10 +3561,10 @@
         "answer": "d",
         "stem": "As per their achievements, the countries were broadly classified into different categories with a range of points on the index. Which one of the following is not correct?",
         "options": [
-          "High Human Development Countries : 0-800 — 1-000 points on the index",
-          "Medium Human Development Countries : 0-500 — 0-799 points on the index",
-          "Low Human Development Countries : 0-000 — 0-499 points on the index",
-          "Very Low Human Development Countries : 0-000 — 0-004 points on the index"
+          "High Human Development Countries : 0.800 — 1.000 points on the index",
+          "Medium Human Development Countries : 0.500 — 0.799 points on the index",
+          "Low Human Development Countries : 0.000 — 0.499 points on the index",
+          "Very Low Human Development Countries : 0.000 — 0.004 points on the index"
         ],
         "answer_src": "archive"
       },
@@ -3588,7 +3598,7 @@
           "People’s behaviour does not get influenced by social and religious norms.",
           "Beneficial norms can be used as positive influencers (friends and neighbours as role models) to modify people’s behaviour.",
           "As people have an inclination to go for default’ option in their actions, changing the default can be a very effective policy.",
-          "Policy of reminders and_ repeated reinforcements help sustained change in behaviour as people find it difficult to sustain good habits."
+          "Policy of reminders and repeated reinforcements help sustained change in behaviour as people find it difficult to sustain good habits."
         ],
         "answer_src": "archive"
       },
@@ -3617,7 +3627,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/governance/government-bodies",
         "answer": "c",
-        "stem": "Consider the following statements regarding the NITI Aayog : The State Governments and the local bodies must be made equal partners in the development process through the following changes :\n\n1. Understanding and supporting their developmental needs and aspirations.\n\n2. Incorporating varied local realities into national policies and programmes with the required flexibility. i\n\nWhich of the above statements is/are correct?",
+        "stem": "Consider the following statements regarding the NITI Aayog : The State Governments and the local bodies must be made equal partners in the development process through the following changes :\n\n1. Understanding and supporting their developmental needs and aspirations.\n\n2. Incorporating varied local realities into national policies and programmes with the required flexibility.\n\nWhich of the above statements is/are correct?",
         "options": [
           "1 only",
           "2 only",
@@ -3634,7 +3644,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/economics/industry",
         "answer": "d",
-        "stem": "The process of reforms in India has to be completed via which of the following processes?\n\n1. Liberalisation\n\n2. Privatisation\n\n3. Globalisation,\n\nSelect the correct answer using the code given below :",
+        "stem": "The process of reforms in India has to be completed via which of the following processes?\n\n1. Liberalisation\n\n2. Privatisation\n\n3. Globalisation\n\nSelect the correct answer using the code given below :",
         "options": [
           "1 and 2 only",
           "2 and 3 only",
@@ -3653,10 +3663,10 @@
         "answer": "a",
         "stem": "The rate of inflation is the rate of change of general price level which is measured as",
         "options": [
-          "Rate of inflation (year x) = Price level year x) — Price level (year x — 1) / Price level (year x — 1) x 100",
-          "Rate of inflation (year x) = Price level year x) — Price level (year x + 1) / Price level (year x +1) x 100",
-          "Rate of inflation (year x) = Price level year x) + Price level (year x — 1) / Price level (year x — 1) x 100",
-          "Rate of inflation (year x) = Price level year x) + Price level (year x + 1) / Price level (year x + 1) x 100"
+          "Rate of inflation (year x) = Price level (year x) — Price level (year x — 1) / Price level (year x — 1) x 100",
+          "Rate of inflation (year x) = Price level (year x) — Price level (year x + 1) / Price level (year x +1) x 100",
+          "Rate of inflation (year x) = Price level (year x) + Price level (year x — 1) / Price level (year x — 1) x 100",
+          "Rate of inflation (year x) = Price level (year x) + Price level (year x + 1) / Price level (year x + 1) x 100"
         ],
         "answer_src": "archive"
       },
@@ -3668,11 +3678,11 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/economics/infrastructure",
         "answer": "d",
-        "stem": "Consider the following statements : With an overall objective of bringing transparency in the Indian real estate market, the housing price index is expected to serve some highly important and timely purposes :\n\n1. Whether a broker is quoting too high a price for houses in the cities.\n\n2. Banks/housing finance bodies will be able to estimate only if the loan applications. are realistic for the properties.\n\n3. This will also show the level of performing assets in the housing sector.\n\nWhich of the above statements are correct?",
+        "stem": "Consider the following statements : With an overall objective of bringing transparency in the Indian real estate market, the housing price index is expected to serve some highly important and timely purposes :\n\n1. Whether a broker is quoting too high a price for houses in the cities.\n\n2. Banks/housing finance bodies will be able to estimate only if the loan applications are realistic for the properties.\n\n3. This will also show the level of performing assets in the housing sector.\n\nWhich of the above statements are correct?",
         "options": [
           "1 and 2 only",
           "2 and 3 only",
-          "1land3 only",
+          "1 and 3 only",
           "1, 2 and 3"
         ],
         "answer_src": "archive"
@@ -3685,7 +3695,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/economics/economic-concepts",
         "answer": "d",
-        "stem": "Consider the following statements : The major traits of depression could be as given below : Le an extremely low aggregate demand in the economy causes activities to decelerate\n\n2. the inflation being comparatively lower :\n\n3. the employment avenues start shrinking forcing unemployment rate to grow fast\n\nWhich of the above statements are correct?",
+        "stem": "Consider the following statements : The major traits of depression could be as given below :\n\n1. an extremely low aggregate demand in the economy causes activities to decelerate\n\n2. the inflation being comparatively lower\n\n3. the employment avenues start shrinking forcing unemployment rate to grow fast\n\nWhich of the above statements are correct?",
         "options": [
           "1 and 2 only",
           "2 and 3 only",
@@ -3702,7 +3712,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/agriculture/farming-methods-and-irrigation",
         "answer": "c",
-        "stem": "Out of the many reasons forwarded by the experts responsible for the failure of the land reforms in India, the following could be considered the most important ones :\n\n1. Land in India is considered a symbol of social prestige, status and identity unlike the other economies which succeeded in their land reform programmes, where it is seen as just an economic asset for income-earning.\n\n2. Political will which was required to affect land reforms and make it a successful programme.\n\n8. Rampant corruption in public’ life, political hypocrisy and leadership failure in the Indian democratic system.\n\nSelect the correct answer using the code given below :",
+        "stem": "Out of the many reasons forwarded by the experts responsible for the failure of the land reforms in India, the following could be considered the most important ones :\n\n1. Land in India is considered a symbol of social prestige, status and identity unlike the other economies which succeeded in their land reform programmes, where it is seen as just an economic asset for income-earning.\n\n2. Political will which was required to affect land reforms and make it a successful programme.\n\n3. Rampant corruption in public life, political hypocrisy and leadership failure in the Indian democratic system.\n\nSelect the correct answer using the code given below :",
         "options": [
           "1 and 2 only",
           "2 and 3 only",
@@ -3719,11 +3729,11 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/agriculture/minimum-support-prices",
         "answer": "b",
-        "stem": "The MSPs are fixed at incentive level, to fulfil the following purposes : 4 to induce less investment by farmers in the farm sector.\n\n2. to motivate farmers to adopt improved crop production technologies.\n\n3. to enhance production and thereby farmers’ income.\n\nSelect the correct answer using the code given below:",
+        "stem": "The MSPs are fixed at incentive level, to fulfil the following purposes :\n\n1. to induce less investment by farmers in the farm sector.\n\n2. to motivate farmers to adopt improved crop production technologies.\n\n3. to enhance production and thereby farmers’ income.\n\nSelect the correct answer using the code given below:",
         "options": [
           "1 and 2 only",
           "2 and 3 only",
-          "1land3 only",
+          "1 and 3 only",
           "1, 2 and 3"
         ],
         "answer_src": "archive"
@@ -3740,7 +3750,7 @@
         "options": [
           "1 only",
           "2 only",
-          "Both1 and 2",
+          "Both 1 and 2",
           "Neither 1 nor 2"
         ],
         "answer_src": "archive"
@@ -3753,12 +3763,12 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/economics/infrastructure",
         "answer": "d",
-        "stem": "Supply chain activities cover everything, such as\n\n1. Product development\n\n2. Sourcing\n\n3. Production 4, Logistics\n\nSelect the correct answer using the code given below :",
+        "stem": "Supply chain activities cover everything, such as\n\n1. Product development\n\n2. Sourcing\n\n3. Production\n\n4. Logistics\n\nSelect the correct answer using the code given below :",
         "options": [
-          "1,2 and 3 only,",
+          "1, 2 and 3 only",
           "2, 3 and 4 only",
           "1 and 4 only",
-          "1, 2, 3 and 4 :"
+          "1, 2, 3 and 4"
         ],
         "answer_src": "archive"
       },
@@ -3772,10 +3782,10 @@
         "answer": "b",
         "stem": "The first Industrial Policy Statement of India was announced on",
         "options": [
-          "88 March, 1948",
-          "8\" April, 1948",
+          "6th March, 1948",
+          "6th April, 1948",
           "6 March, 1949",
-          "6\" April, 1949"
+          "6th April, 1949"
         ],
         "answer_src": "archive"
       },
@@ -3787,12 +3797,12 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/economics/industry",
         "answer": "d",
-        "stem": "Some portions of the disinvestment proceeds should be used :\n\n1. in the divested PSU itself for upgrading purposes\n\n2. in the turn-around of the other PSUs\n\n38. in the public debt repayment/ pre-payment : 4, in the social infrastructure (education, healthcare, etc.)\n\nSelect the correct answer using the code given below :",
+        "stem": "Some portions of the disinvestment proceeds should be used :\n\n1. in the divested PSU itself for upgrading purposes\n\n2. in the turn-around of the other PSUs\n\n3. in the public debt repayment/pre-payment\n\n4. in the social infrastructure (education, healthcare, etc.)\n\nSelect the correct answer using the code given below :",
         "options": [
           "1, 2 and 3 only",
           "2, 3 and 4 only",
           "1 and 4 only",
-          "1,2,3 and 4 ; eA"
+          "1, 2, 3 and 4"
         ],
         "answer_src": "archive"
       },
@@ -3808,7 +3818,7 @@
         "options": [
           "Foreign Direct Investment",
           "Ease of doing business",
-          "Make in India :",
+          "Make in India",
           "Start-up India"
         ],
         "answer_src": "archive"
@@ -3855,9 +3865,9 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/governance/health-schemes",
         "answer": "b",
-        "stem": "Which one among the following Union Ministries launched the ‘Services e-Health Assistance. and Teleconsultation (SeHAT)’ initiative in India?",
+        "stem": "Which one among the following Union Ministries launched the ‘Services e-Health Assistance and Teleconsultation (SeHAT)’ initiative in India?",
         "options": [
-          "Ministry of Electronics and Information Technology :",
+          "Ministry of Electronics and Information Technology",
           "Ministry of Defence",
           "Ministry of Science and Technology",
           "Ministry of Health and Family Welfare"
@@ -3891,10 +3901,10 @@
         "answer": "b",
         "stem": "Which park among the following has been declared as the India’s first “Other Effective area-based Conservation Measures” (OECM) site?",
         "options": [
-          "The Corbett National Park —- Uttarakhand",
-          "The Aravalli Biodiversity Park —- Haryana",
+          "The Corbett National Park — Uttarakhand",
+          "The Aravalli Biodiversity Park — Haryana",
           "The Ranthambore National Park — Rajasthan",
-          "The Bandipur National Park -—- Karnataka"
+          "The Bandipur National Park — Karnataka"
         ],
         "answer_src": "archive"
       },
@@ -3906,7 +3916,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/governance/mgnrega-and-rural-employment",
         "answer": "c",
-        "stem": "The Parliamentary Standing Committee report strongly recommended and proposed for guaranteed number of days of work’ in MGNREG scheme from",
+        "stem": "The Parliamentary Standing Committee report strongly recommended and proposed for guaranteed number of days of work in MGNREG scheme from",
         "options": [
           "60 days to 90 days",
           "100 days to 120 days",
@@ -3923,12 +3933,12 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/international-relations/india-s-bilateral-relations",
         "answer": "a",
-        "stem": "The 15‘ India-European Union Summit which endorsed “India-EU Strategic Partnership : A Roadmap to 2025” was held on",
+        "stem": "The 15th India-European Union Summit which endorsed “India-EU Strategic Partnership : A Roadmap to 2025” was held on",
         "options": [
           "15 July, 2020",
           "20 December, 2021",
-          "15% July, 2022",
-          "20\" December, 2022"
+          "15th July, 2022",
+          "20th December, 2022"
         ],
         "answer_src": "archive"
       },
@@ -3957,7 +3967,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/governance/allocation-of-business",
         "answer": "c",
-        "stem": "Ministry of Law and Justice’ being the oldest limb of the Government of India, was the outcome of which Charter Act enacted by the British Parliament?",
+        "stem": "Ministry of Law and Justice being the oldest limb of the Government of India, was the outcome of which Charter Act enacted by the British Parliament?",
         "options": [
           "The Charter Act, 1793",
           "The Charter Act, 1813",
@@ -3974,7 +3984,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/polity/supreme-court-and-high-courts",
         "answer": "a",
-        "stem": "Supreme Court Rules, 2013 replacing the 1966 Rules, have been framed under which Article of the Constitution of India.?",
+        "stem": "Supreme Court Rules, 2013 replacing the 1966 Rules, have been framed under which Article of the Constitution of India?",
         "options": [
           "Article 145",
           "Article 144",
@@ -4007,14 +4017,15 @@
         "exam": "cso",
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/governance/welfare-schemes",
-        "answer": null,
-        "stem": "Which one of the following is not a correct mission of “Ek Bharat Shreshtha Bharat” ? :",
+        "answer": "d",
+        "stem": "Which one of the following is not a correct mission of “Ek Bharat Shreshtha Bharat”?",
         "options": [
-          "To create an environment hind promotes learning between States by sharing best practices and experiences",
+          "To create an environment which promotes learning between States by sharing best practices and experiences",
           "To establish long-term engagements",
           "To showcase the rich heritage and culture, customs and traditions of States",
           "To foster the feeling of nationhood"
-        ]
+        ],
+        "answer_src": "editorial"
       },
       {
         "id": "cso-gs-2018-111",
@@ -4024,11 +4035,11 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/governance/welfare-schemes",
         "answer": "d",
-        "stem": "Which among the following is not the area of the concern of social defense under the Ministry of Social Justice and Empowerment ”",
+        "stem": "Which among the following is not the area of the concern of social defense under the Ministry of Social Justice and Empowerment?",
         "options": [
           "Substance abuse prevention",
           "Care of older persons",
-          "Beggary prevention and welfare of transgenders.",
+          "Beggary prevention and welfare of transgenders",
           "Minimum wages of labour"
         ],
         "answer_src": "archive"
@@ -4058,12 +4069,12 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/geography/places-in-india",
         "answer": "b",
-        "stem": "In which city of India is the institution by the name ‘National Water Academy’ (NWA) : established? :",
+        "stem": "In which city of India is the institution by the name ‘National Water Academy’ (NWA) established?",
         "options": [
           "Bengaluru",
           "Pune",
           "Hyderabad",
-          "Kochi ara"
+          "Kochi"
         ],
         "answer_src": "archive"
       },
@@ -4078,9 +4089,9 @@
         "stem": "Who among the following, first established the Modern Postal System in India during 1766?",
         "options": [
           "Warren Hastings",
-          "Lord Clive —",
-          "Sir John Macpherson :",
-          "Lord Auckland ~"
+          "Lord Clive",
+          "Sir John Macpherson",
+          "Lord Auckland"
         ],
         "answer_src": "archive"
       },
@@ -4092,7 +4103,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/governance/digital-and-other-programmes",
         "answer": "a",
-        "stem": "Which Union Ministry has initiated the Vikaspedia’ (India Development Gateway) to empower the poor (rural and urban) ?",
+        "stem": "Which Union Ministry has initiated the ‘Vikaspedia’ (India Development Gateway) to empower the poor (rural and urban) ?",
         "options": [
           "Ministry of Electronics and Information Technology",
           "Ministry of Home Affairs",
@@ -4126,7 +4137,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/international-relations/economic-groupings-and-treaties",
         "answer": "b",
-        "stem": "Which among the following is not from ‘The G7. informal forum of the leading : industrialized nations’ ?",
+        "stem": "Which among the following is not from ‘The G7 informal forum of the leading industrialized nations’ ?",
         "options": [
           "France",
           "Indonesia",
@@ -4143,12 +4154,12 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/misc/public-observances",
         "answer": "b",
-        "stem": "The International Dance Day (IDD) is observed every year on 29\" April to celebrate the birth anniversary of",
+        "stem": "The International Dance Day (IDD) is observed every year on 29th April to celebrate the birth anniversary of",
         "options": [
-          "3 Anna Pavlova",
-          "Jean-Georges Noverre :",
+          "Anna Pavlova",
+          "Jean-Georges Noverre",
           "Mikhail Baryshnikov",
-          "Rudolf Nureyev :"
+          "Rudolf Nureyev"
         ],
         "answer_src": "archive"
       },
@@ -4159,14 +4170,15 @@
         "exam": "cso",
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-3-1.pdf",
         "microTopicId": "gs/geography/economic-and-human-geography",
-        "answer": null,
+        "answer": "d",
         "stem": "Which country has the largest number of paid newspapers in the world?",
         "options": [
           "China",
           "USA",
           "UK",
           "India"
-        ]
+        ],
+        "answer_src": "editorial"
       },
       {
         "id": "cso-gs-2018-120",
@@ -4195,7 +4207,7 @@
         "answer": "c",
         "stem": "Which part of the Constitution of India deals with the Government in the States?",
         "options": [
-          "PartIV",
+          "Part IV",
           "Part V",
           "Part VI",
           "Part IX"
@@ -4244,11 +4256,11 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/polity/emergency",
         "answer": "a",
-        "stem": "The National Emergency proclaimed under Article 352 of the Constitution of India affects which of the following?\n\n1. Fundamental Rights iz. Directive Principles of State Policy\n\nSelect the correct answer using the code given below :",
+        "stem": "The National Emergency proclaimed under Article 352 of the Constitution of India affects which of the following?\n1. Fundamental Rights\n2. Directive Principles of State Policy\nSelect the correct answer using the code given below :",
         "options": [
           "1 only",
           "2 only",
-          "Both1 and 2",
+          "Both 1 and 2",
           "Neither 1 nor 2"
         ],
         "answer_src": "archive"
@@ -4265,7 +4277,7 @@
         "options": [
           "Part I",
           "Part II",
-          "Pariilt",
+          "Part III",
           "Part V"
         ],
         "answer_src": "archive"
@@ -4314,10 +4326,10 @@
         "answer": "d",
         "stem": "The Directive Principles of State Policy are enshrined in which one of the following parts of the Constitution of India?",
         "options": [
-          "PartI",
+          "Part I",
           "Part II",
-          "Part Ii",
-          "PartIV"
+          "Part III",
+          "Part IV"
         ],
         "answer_src": "archive"
       },
@@ -4329,11 +4341,11 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/polity/parts-and-schedules",
         "answer": "b",
-        "stem": "Which one of the following parts of the Constitution of India deals with official : language?",
+        "stem": "Which one of the following parts of the Constitution of India deals with official language?",
         "options": [
           "Part XVI",
           "Part XVII",
-          "PartX",
+          "Part X",
           "Part XV"
         ],
         "answer_src": "archive"
@@ -4431,7 +4443,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/international-relations/asean-regional-cooperation",
         "answer": "d",
-        "stem": "Where was the 4° Joint Committee meeting for the review of AITIGA (ASEAN-India Trade in Goods Agreement) held?",
+        "stem": "Where was the 4th Joint Committee meeting for the review of AITIGA (ASEAN-India Trade in Goods Agreement) held?",
         "options": [
           "New Delhi, India",
           "Jurong, Singapore",
@@ -4464,14 +4476,15 @@
         "exam": "cso",
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/polity/criminal-justice-and-prisons",
-        "answer": null,
-        "stem": "Where was ‘India’s Progressive Path in the Administration of Criminal Justice System’ Conference held on 18\" — 19‘ May, 2024?",
+        "answer": "c",
+        "stem": "Where was ‘India’s Progressive Path in the Administration of Criminal Justice System’ Conference held on 18th–19th May, 2024?",
         "options": [
           "Chennai",
           "New Delhi",
           "Guwahati",
           "Bhopal"
-        ]
+        ],
+        "answer_src": "editorial"
       },
       {
         "id": "cso-gs-2024-018",
@@ -4514,14 +4527,15 @@
         "exam": "cso",
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/environment/threatened-species-and-conservation",
-        "answer": null,
+        "answer": "a",
         "stem": "An endangered species, the Red Panda was spotted in which one of the following wildlife sanctuaries of Arunachal Pradesh?",
         "options": [
           "Talley Valley Wildlife Sanctuary",
           "Kamlang Wildlife Sanctuary",
           "Eaglenest Wildlife Sanctuary",
           "Dibang Wildlife Sanctuary"
-        ]
+        ],
+        "answer_src": "editorial"
       },
       {
         "id": "cso-gs-2024-021",
@@ -4547,14 +4561,15 @@
         "exam": "cso",
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/environment/waste-and-its-disposal",
-        "answer": null,
+        "answer": "a",
         "stem": "Which one of the following ministries of the Government of India has taken a significant step towards promoting cleanliness and environmental sustainability by launching Swachhata Pakhwada?",
         "options": [
           "Ministry of Development of North Eastern Region",
           "Ministry of Health and Family Welfare",
           "Ministry of Environment, Forest and Climate Change",
           "Ministry of Rural Development"
-        ]
+        ],
+        "answer_src": "editorial"
       },
       {
         "id": "cso-gs-2024-023",
@@ -4581,7 +4596,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/science-tech/india-s-space-programme",
         "answer": "a",
-        "stem": "NICES Programme’ is operated by which one of the following organizations?",
+        "stem": "‘NICES Programme’ is operated by which one of the following organizations?",
         "options": [
           "ISRO",
           "DRDO",
@@ -4600,9 +4615,9 @@
         "answer": "c",
         "stem": "LEADS Programme 2024 is launched by which one of the following organizations?",
         "options": [
-          "Federation of Indian Chambers of Commerce and Industry (FICCI) and d Reserve Bank of India (RBI)",
-          "Indian Space Research Organisation ISRO)",
-          "Indian National Science Academy INSA) and National Centre for Good Governance (NCGG)",
+          "Federation of Indian Chambers of Commerce and Industry (FICCI) and Reserve Bank of India (RBI)",
+          "Indian Space Research Organisation (ISRO)",
+          "Indian National Science Academy (INSA) and National Centre for Good Governance (NCGG)",
           "National Bank for Agriculture and Rural Development (NABARD)"
         ],
         "answer_src": "archive"
@@ -4632,7 +4647,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/economics/banks-and-banking",
         "answer": "c",
-        "stem": "Why were Banks nationalised in India?\n\n1. To borrow money from USA\n\n2. To follow the IMF guidelines\n\n3. To provide the Government of India more control of credit delivery\n\nSelect the correct answer using the code given below :",
+        "stem": "Why were Banks nationalised in India?\n1. To borrow money from USA\n2. To follow the IMF guidelines\n3. To provide the Government of India more control of credit delivery\nSelect the correct answer using the code given below :",
         "options": [
           "1 only",
           "2 and 3 only",
@@ -4734,7 +4749,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/economics/industry",
         "answer": "d",
-        "stem": "How does agriculture fuel Indian industrial development?\n\n1. By opening up market for industrial products\n\n2. By providing food and clothing to labourers\n\n3. By supplying raw materials\n\nSelect the correct answer using the code given below :",
+        "stem": "How does agriculture fuel Indian industrial development?\n1. By opening up market for industrial products\n2. By providing food and clothing to labourers\n3. By supplying raw materials\nSelect the correct answer using the code given below :",
         "options": [
           "1 only",
           "2 and 3 only",
@@ -4751,7 +4766,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/agriculture/farming-methods-and-irrigation",
         "answer": "d",
-        "stem": "The purpose of land reforms was : i Increase in production\n\n2. Increase the purchasing power of the rural population\n\n3. Ensure’ distributive justice with economic growth\n\nSelect the correct answer using the code given below :",
+        "stem": "The purpose of land reforms was :\n1. Increase in production\n2. Increase the purchasing power of the rural population\n3. Ensure distributive justice with economic growth\nSelect the correct answer using the code given below :",
         "options": [
           "1 and 2 only",
           "2 and 3 only",
@@ -4785,7 +4800,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/polity/budget-in-parliament",
         "answer": "b",
-        "stem": "Consider the following statements regarding various funds in India :\n\n1. Article 266 deals with Contingency Fund of India.\n\n2. For operating Public Account of India and Contingency Fund of India, parliamentary approval is not needed.\n\nWhich of the above statements is/are correct?",
+        "stem": "Consider the following statements regarding various funds in India :\n1. Article 266 deals with Contingency Fund of India.\n2. For operating Public Account of India and Contingency Fund of India, parliamentary approval is not needed.\nWhich of the above statements is/are correct?",
         "options": [
           "1 only",
           "2 only",
@@ -4804,9 +4819,9 @@
         "answer": "b",
         "stem": "Which one of the following pairs is correctly matched?",
         "options": [
-          "Supplementary -— Granted for a Grant special purpose",
+          "Supplementary Grant — Granted for a special purpose",
           "Excess Grant — Voted by the Lok Sabha after the financial year",
-          "VoteofCredit -— Funds can be made available by re-appropriation",
+          "Vote of Credit — Funds can be made available by re-appropriation",
           "Token Grant — Blank cheque"
         ],
         "answer_src": "archive"
@@ -4836,7 +4851,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/polity/budget-in-parliament",
         "answer": "c",
-        "stem": "Consider the following statements :\n\n1. The term ‘budget’ has nowhere been used in the Constitution.\n\n2. Article 112 of the Constitution of India deals with the budget.\n\nWhich of the above statements is/are correct?",
+        "stem": "Consider the following statements :\n1. The term ‘budget’ has nowhere been used in the Constitution.\n2. Article 112 of the Constitution of India deals with the budget.\nWhich of the above statements is/are correct?",
         "options": [
           "1 only",
           "2 only",
@@ -4853,7 +4868,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/polity/houses-of-parliament",
         "answer": "b",
-        "stem": "Consider the following statements : (\n\nI. The Chairman of Rajya Sabha heads a joint sitting of both houses only if Speaker, Deputy Speaker and panel of Speakers are absent.\n\n2. Only the President can summon joint sitting.\n\nWhich of the above statements is/are correct?",
+        "stem": "Consider the following statements :\n1. The Chairman of Rajya Sabha heads a joint sitting of both houses only if Speaker, Deputy Speaker and panel of Speakers are absent.\n2. Only the President can summon joint sitting.\nWhich of the above statements is/are correct?",
         "options": [
           "1 only",
           "2 only",
@@ -4870,7 +4885,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/polity/money-bills",
         "answer": "b",
-        "stem": "Consider the following statements :\n\n1. Article 117 deals with all the 3 types of financial bills.\n\n2. Financial bill (I) can be amended or rejected by the Rajya Sabha.\n\n3. All financial bills are not money bills.\n\nWhich of the above statements are correct?",
+        "stem": "Consider the following statements :\n1. Article 117 deals with all the 3 types of financial bills.\n2. Financial bill (I) can be amended or rejected by the Rajya Sabha.\n3. All financial bills are not money bills.\nWhich of the above statements are correct?",
         "options": [
           "1 and 2 only",
           "2 and 3 only",
@@ -4887,7 +4902,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/polity/money-bills",
         "answer": "a",
-        "stem": "Consider the following statements regarding Money bills :\n\n1. They can be introduced only after the President’s recommendation.\n\n2. Money bill can be introduced only by a Minister.\n\n3. Speaker’s decision to decide whether a bill is a money bill or not cannot be questioned in the courts.\n\nWhich of the above statements are correct?",
+        "stem": "Consider the following statements regarding Money bills :\n1. They can be introduced only after the President’s recommendation.\n2. Money bill can be introduced only by a Minister.\n3. Speaker’s decision to decide whether a bill is a money bill or not cannot be questioned in the courts.\nWhich of the above statements are correct?",
         "options": [
           "1 and 2 only",
           "2 and 3 only",
@@ -4904,7 +4919,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/polity/money-bills",
         "answer": "d",
-        "stem": "Consider the following statements :\n\n1. Money bills cannot be sent back for reconsideration by the President.\n\n2. Money bills have no provision for joint sittings.\n\n3. Defeat of ordinary bill when introduced by a minister may lead to the resignation of the Government.\n\nWhich of the above statements are correct?",
+        "stem": "Consider the following statements :\n1. Money bills cannot be sent back for reconsideration by the President.\n2. Money bills have no provision for joint sittings.\n3. Defeat of ordinary bill when introduced by a minister may lead to the resignation of the Government.\nWhich of the above statements are correct?",
         "options": [
           "1 and 2 only",
           "2 and 3 only",
@@ -4921,7 +4936,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/polity/bills",
         "answer": "d",
-        "stem": "Consider the following statements regarding public and private bills :\n\n1. Passing of public bill and private bill is governed by same process.\n\n2. Minister cannot introduce a private bill.\n\n3. One month notice is needed to introduce a private bill in the House.\n\nWhich of the above statements are correct?",
+        "stem": "Consider the following statements regarding public and private bills :\n1. Passing of public bill and private bill is governed by same process.\n2. Minister cannot introduce a private bill.\n3. One month notice is needed to introduce a private bill in the House.\nWhich of the above statements are correct?",
         "options": [
           "1 and 2 only",
           "2 and 3 only",
@@ -4938,11 +4953,11 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/polity/parliamentary-procedure",
         "answer": "a",
-        "stem": "Consider the following statements regarding resolutions in Parliament :\n\n1. All resolutions are motions.\n\n2. Not all resolutions are to be voted.\n\nWhich of the above statements is/are correct?",
+        "stem": "Consider the following statements regarding resolutions in Parliament :\n1. All resolutions are motions.\n2. Not all resolutions are to be voted.\nWhich of the above statements is/are correct?",
         "options": [
           "1 only",
           "2 only",
-          "Both 1 and 2 :",
+          "Both 1 and 2",
           "Neither 1 nor 2"
         ],
         "answer_src": "archive"
@@ -5094,8 +5109,8 @@
         "stem": "Which one the following parts of the Constitution of India deals with the provisions relating to citizenship?",
         "options": [
           "Part II",
-          "PartIV",
-          "PartV",
+          "Part IV",
+          "Part V",
           "Part VI"
         ],
         "answer_src": "archive"
@@ -5108,7 +5123,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/polity/anti-defection-law",
         "answer": "a",
-        "stem": "What does the 10 Schedule of the Constitution of India contain?",
+        "stem": "What does the 10th Schedule of the Constitution of India contain?",
         "options": [
           "Provisions relating to disqualification on the ground of defection",
           "Administration and control of tribal areas of North-eastern States",
@@ -5142,7 +5157,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/governance/rti-rights",
         "answer": "d",
-        "stem": "Consider the following statements: As per Section 2(h) of the RTI Act, 2005, public authority” means any authority or body or institution of self-government established or constituted : Si by any other law made by the Parliament.\n\n2. by any other law made by State legislature.\n\n3. by notification issued or order made by the appropriate Government.\n\nWhich of the above statements are correct?",
+        "stem": "Consider the following statements: As per Section 2(h) of the RTI Act, 2005, “public authority” means any authority or body or institution of self-government established or constituted :\n1. by any other law made by the Parliament.\n2. by any other law made by State legislature.\n3. by notification issued or order made by the appropriate Government.\nWhich of the above statements are correct?",
         "options": [
           "1 and 2 only",
           "2 and 3 only",
@@ -5158,14 +5173,15 @@
         "exam": "cso",
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/governance/rti-exemptions",
-        "answer": null,
-        "stem": "Consider the following statements : RTI Act, 2005 is not applicable to 1 all non-Government organisations substantially financed by political parties.\n\n2. all bodies owned, controlled or substantially financed by the appropriate Government.\n\nWhich of the above statements is/are correct?",
+        "answer": "a",
+        "stem": "Consider the following statements : RTI Act, 2005 is not applicable to\n1. all non-Government organisations substantially financed by political parties.\n2. all bodies owned, controlled or substantially financed by the appropriate Government.\nWhich of the above statements is/are correct?",
         "options": [
           "1 only",
           "2 only",
           "Both 1 and 2",
-          "Neither I nor 2"
-        ]
+          "Neither 1 nor 2"
+        ],
+        "answer_src": "editorial"
       },
       {
         "id": "cso-gs-2024-059",
@@ -5175,7 +5191,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/governance/rti-rights",
         "answer": "d",
-        "stem": "Consider the following statements : As per Section 2(i) of RTI Act, 2005, “record” includes\n\n1. any microfilm, microfiche and facsimile copy of a document\n\n2. any reproduction of image or images embodied in such microfilm\n\n3. any other material produced by a computer or any other device\n\nWhich of the above statements are correct?",
+        "stem": "Consider the following statements : As per Section 2(i) of RTI Act, 2005, “record” includes\n1. any microfilm, microfiche and facsimile copy of a document\n2. any reproduction of image or images embodied in such microfilm\n3. any other material produced by a computer or any other device\nWhich of the above statements are correct?",
         "options": [
           "1 and 2 only",
           "2 and 3 only",
@@ -5192,7 +5208,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/governance/rti-appeals-and-penalties",
         "answer": "d",
-        "stem": "Consider the following statements about an inquiry carried out by an Information Commission :\n\n1. It may examine any record to which the RTI Act, 2005 applies.\n\n2. No such record can be withheld from it irrespective of any provision of any Act passed by the Parliament or the State legislature).\n\n3. Information Commission has the powers of a civil court trying a suit under the code of civil procedure.\n\nWhich of the above statements are correct?",
+        "stem": "Consider the following statements about an inquiry carried out by an Information Commission :\n1. It may examine any record to which the RTI Act, 2005 applies.\n2. No such record can be withheld from it irrespective of any provision of any Act passed by the Parliament or the State legislature.\n3. Information Commission has the powers of a civil court trying a suit under the code of civil procedure.\nWhich of the above statements are correct?",
         "options": [
           "1 and 2 only",
           "2 and 3 only",
@@ -5209,11 +5225,11 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/governance/rti-rights",
         "answer": "c",
-        "stem": "Consider the following statements : The RTI Act, 2005 stipulates that a Public Authority should transfer an RTI application or a part thereof to another Public Authority if the application or a part of it pertains to information\n\n1. held by another Public Authority.\n\n2. which is more closely connected with the functions of another Public Authority.\n\nWhich of the above statements is/are correct?",
+        "stem": "Consider the following statements : The RTI Act, 2005 stipulates that a Public Authority should transfer an RTI application or a part thereof to another Public Authority if the application or a part of it pertains to information\n1. held by another Public Authority.\n2. which is more closely connected with the functions of another Public Authority.\nWhich of the above statements is/are correct?",
         "options": [
           "1 only",
           "2 only",
-          "Both1 and 2",
+          "Both 1 and 2",
           "Neither 1 nor 2"
         ],
         "answer_src": "archive"
@@ -5226,7 +5242,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/governance/rti-rights",
         "answer": "a",
-        "stem": "Consider the following statements : aL; Public Information Officer at the administrative unit level will receive the applications under the RTI Act, 2005.\n\n2. Assistant Public Information Officer at the sub-district, sub-divisional levels will receive the applications under the RTI Act, 2005.\n\n8. Any officer of a public authority, who is available in the authority’s office when the application is made, will receive the applications under the RTI Act, 2005.\n\nWhich of the above statements are correct?",
+        "stem": "Consider the following statements :\n1. Public Information Officer at the administrative unit level will receive the applications under the RTI Act, 2005.\n2. Assistant Public Information Officer at the sub-district, sub-divisional levels will receive the applications under the RTI Act, 2005.\n3. Any officer of a public authority, who is available in the authority’s office when the application is made, will receive the applications under the RTI Act, 2005.\nWhich of the above statements are correct?",
         "options": [
           "1 and 2 only",
           "2 and 3 only",
@@ -5243,7 +5259,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/governance/rti-rights",
         "answer": "c",
-        "stem": "Consider the following statements : An applicant making request for information under RTI Act, 2005\n\n1. shall give the reason why the information is sought for.\n\n2. shall give his/her personal details.\n\n3. shall not give any reason for requesting the information or any other personal details except those that may be necessary for contacting him.\n\nWhich of the above statements is/are correct?",
+        "stem": "Consider the following statements : An applicant making request for information under RTI Act, 2005\n1. shall give the reason why the information is sought for.\n2. shall give his/her personal details.\n3. shall not give any reason for requesting the information or any other personal details except those that may be necessary for contacting him.\nWhich of the above statements is/are correct?",
         "options": [
           "1 only",
           "2 only",
@@ -5294,7 +5310,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/polity/parliamentary-procedure",
         "answer": "d",
-        "stem": "Consider the following statements :\n\n1. The Rajya Sabha does not have a device called Special Mention.\n\n2. Short duration discussion was introduced in the Parliament post-1991.\n\nWhich of the above statements is/are correct?",
+        "stem": "Consider the following statements :\n1. The Rajya Sabha does not have a device called Special Mention.\n2. Short duration discussion was introduced in the Parliament post-1991.\nWhich of the above statements is/are correct?",
         "options": [
           "1 only",
           "2 only",
@@ -5311,7 +5327,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/polity/parliamentary-procedure",
         "answer": "c",
-        "stem": "Consider the following statements regarding censure and no-confidence motions :\n\n5. No-confidence motion needs the support of 50 members to be admitted.\n\n2. There is a need to state reason for moving the no-confidence motion.\n\n3. Censure motion can be moved against individual minister.\n\nWhich of the above statements are correct?",
+        "stem": "Consider the following statements regarding censure and no-confidence motions :\n1. No-confidence motion needs the support of 50 members to be admitted.\n2. There is a need to state reason for moving the no-confidence motion.\n3. Censure motion can be moved against individual minister.\nWhich of the above statements are correct?",
         "options": [
           "1 and 2 only",
           "2 and 3 only",
@@ -5328,7 +5344,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/polity/parliamentary-procedure",
         "answer": "c",
-        "stem": "Consider the following statements regarding various motions in Parliament : is Calling Attention Motion is an Indian innovation.\n\n2. The Rajya Sabha can make use of Adjournment Motion.\n\n3. Motion of Thanks is voted.\n\nWhich of the above statements are correct?",
+        "stem": "Consider the following statements regarding various motions in Parliament :\n1. Calling Attention Motion is an Indian innovation.\n2. The Rajya Sabha can make use of Adjournment Motion.\n3. Motion of Thanks is voted.\nWhich of the above statements are correct?",
         "options": [
           "1 and 2 only",
           "2 and 3 only",
@@ -5345,11 +5361,11 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/polity/parliamentary-procedure",
         "answer": "d",
-        "stem": "Consider the following statements :\n\n1. Subsidiary motion by itself has no meaning.\n\n2. In Kangaroo closure, only important clauses are debated and voted.\n\n3. Removal of the President of India comes under substantive motion.\n\nWhich of the above statements are correct?",
+        "stem": "Consider the following statements :\n1. Subsidiary motion by itself has no meaning.\n2. In Kangaroo closure, only important clauses are debated and voted.\n3. Removal of the President of India comes under substantive motion.\nWhich of the above statements are correct?",
         "options": [
           "1 and 2 only",
           "2 and 3 only",
-          "1land3 only",
+          "1 and 3 only",
           "1, 2 and 3"
         ],
         "answer_src": "archive"
@@ -5362,7 +5378,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/polity/parliamentary-procedure",
         "answer": "a",
-        "stem": "Consider the following statements regarding question hour and zero hour :\n\n1. Zero hour is not mentioned in the Rules of Procedure.\n\n2. Un-starred questions can have supplementary questions.\n\nWhich of the above statements is/are correct?",
+        "stem": "Consider the following statements regarding question hour and zero hour :\n1. Zero hour is not mentioned in the Rules of Procedure.\n2. Un-starred questions can have supplementary questions.\nWhich of the above statements is/are correct?",
         "options": [
           "1 only",
           "2 only",
@@ -5379,11 +5395,11 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/governance/rti-rights",
         "answer": "d",
-        "stem": "How could a Public Information Officer receive applications? i Those submitted by an applicant by hand.\n\n2. Those sent by an applicant by E-Mail.\n\n3. Transferred by another Public Authority.\n\n4. Forwarded by an Assistant Public Information Officer.\n\nSelect the correct answer using the code given below :",
+        "stem": "How could a Public Information Officer receive applications?\n1. Those submitted by an applicant by hand.\n2. Those sent by an applicant by E-Mail.\n3. Transferred by another Public Authority.\n4. Forwarded by an Assistant Public Information Officer.\nSelect the correct answer using the code given below :",
         "options": [
           "1, 2 and 3 only",
           "1 and 4 only",
-          "2, 8 and 4 only",
+          "2, 3 and 4 only",
           "1, 2, 3 and 4"
         ],
         "answer_src": "archive"
@@ -5396,7 +5412,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/governance/rti-appeals-and-penalties",
         "answer": "c",
-        "stem": "Consider the following statements : A first appeal against the decision of a PIO can be preferred by\n\n1. an applicant.\n\n2. a person from within the Public Authority. 37 a person outside the Public Authority to whom the information pertains.\n\nWhich of the above statements are correct?",
+        "stem": "Consider the following statements : A first appeal against the decision of a PIO can be preferred by\n1. an applicant.\n2. a person from within the Public Authority.\n3. a person outside the Public Authority to whom the information pertains.\nWhich of the above statements are correct?",
         "options": [
           "1 and 2 only",
           "2 and 3 only",
@@ -5413,7 +5429,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/governance/rti-appeals-and-penalties",
         "answer": "d",
-        "stem": "Consider the following statements : A Public Information Officer will be liable t be imposed a monetary penalty for\n\n1. refusal to receive an informatior application.\n\n2. not providing information withi specified time limits.\n\n3. destroying information.\n\nWhich of the above statements are correct?",
+        "stem": "Consider the following statements : A Public Information Officer will be liable to be imposed a monetary penalty for\n1. refusal to receive an information application.\n2. not providing information within specified time limits.\n3. destroying information.\nWhich of the above statements are correct?",
         "options": [
           "1 and 2 only",
           "2 and 3 only",
@@ -5430,7 +5446,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/governance/rti-appeals-and-penalties",
         "answer": "d",
-        "stem": "Consider the following statements : While inquiring into a complaint, Informatio Commissions have the power to\n\n1. summon and enforce attendance « persons.\n\n2. compel them to give evidence on oat and produce documents or things.\n\n3. require discovery and inspection documents.\n\nWhich of the above statements is/are correct",
+        "stem": "Consider the following statements : While inquiring into a complaint, Information Commissions have the power to\n1. summon and enforce attendance of persons.\n2. compel them to give evidence on oath and produce documents or things.\n3. require discovery and inspection of documents.\nWhich of the above statements is/are correct?",
         "options": [
           "1 only",
           "2 only",
@@ -5447,7 +5463,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/governance/rti-rights",
         "answer": "b",
-        "stem": "Consider the following statements :\n\n1. APIO has to offer reasonable assistan to the person making the request oral to record the same in writing.\n\n2. A PIO is under no obligation to provi requested information to non-BI category persons without the payment application / initial fees.\n\n3. A PIO is under no obligation to provi the requested information to non-B category persons without the payment further fees as specified by her / him.\n\nWhich of the above statements are correct?",
+        "stem": "Consider the following statements :\n1. APIO has to offer reasonable assistance to the person making the request orally to record the same in writing.\n2. A PIO is under no obligation to provide requested information to non-BPL category persons without the payment of application / initial fees.\n3. A PIO is under no obligation to provide the requested information to non-BPL category persons without the payment of further fees as specified by her / him.\nWhich of the above statements are correct?",
         "options": [
           "1 and 2 only",
           "2 and 3 only",
@@ -5549,12 +5565,12 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/economics/foreign-investment",
         "answer": "d",
-        "stem": "A Non-Resident Indian wants to get approva under Government route for FDI in ‘Singl Brand’ product retailing in India. Whic! among the following would be the appropriat agency to approach for this application?",
+        "stem": "A Non-Resident Indian wants to get approval under Government route for FDI in ‘Single Brand’ product retailing in India. Which among the following would be the appropriate agency to approach for this application?",
         "options": [
-          "Regional Office of Reserve Bank of Indi",
+          "Regional Office of Reserve Bank of India",
           "Head Office of Reserve Bank of India",
           "Department of Economic Affairs",
-          "Department of Industrial Policy an Promotion"
+          "Department of Industrial Policy and Promotion"
         ],
         "answer_src": "archive"
       },
@@ -5583,7 +5599,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/economics/monetary-policy-instruments",
         "answer": "c",
-        "stem": "Which one of the following is a qualitative tc of monetary policy?",
+        "stem": "Which one of the following is a qualitative tool of monetary policy?",
         "options": [
           "Bank Rate",
           "Credit Ceiling",
@@ -5600,7 +5616,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/economics/taxes-and-gst",
         "answer": "a",
-        "stem": "Consider the following taxes :\n\n1. Stamp Duty\n\n2. Property Tax\n\n3. Excise Duty\n\nWhich of the above is/are the production taxes?",
+        "stem": "Consider the following taxes :\n1. Stamp Duty\n2. Property Tax\n3. Excise Duty\nWhich of the above is/are the production taxes?",
         "options": [
           "1 and 2 only",
           "2 and 3 only",
@@ -5617,7 +5633,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/economics/fiscal-deficit-and-public-borrowing",
         "answer": "a",
-        "stem": "Which of the following would be advisable to curb the revenue deficit?\n\n1. Cutting expenditures on subsidy\n\n2. Cutting social expenditures\n\n3. Imposing import controls\n\nSelect the correct answer using the code given below :",
+        "stem": "Which of the following would be advisable to curb the revenue deficit?\n1. Cutting expenditures on subsidy\n2. Cutting social expenditures\n3. Imposing import controls\nSelect the correct answer using the code given below :",
         "options": [
           "1 and 2 only",
           "2 and 3 only",
@@ -5719,7 +5735,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/polity/dpsp",
         "answer": "a",
-        "stem": "Which one of the following Articles of the. Constitution of India states the Directive Principles of State Policy on ‘Promotion of international peace and security’ ?",
+        "stem": "Which one of the following Articles of the Constitution of India states the Directive Principles of State Policy on ‘Promotion of international peace and security’ ?",
         "options": [
           "Article 51",
           "Article 57",
@@ -5806,9 +5822,9 @@
         "answer": "b",
         "stem": "INS Vikrant is",
         "options": [
-          "asubmarine",
+          "a submarine",
           "an aircraft carrier",
-          "atanker",
+          "a tanker",
           "a frigate"
         ],
         "answer_src": "archive"
@@ -5840,10 +5856,10 @@
         "answer": "b",
         "stem": "According to OECD report, what is the expected growth rate of India’s economy in 2024-25?",
         "options": [
-          "5:5%",
-          "66%",
-          "7:2%",
-          "78%"
+          "5.5%",
+          "6.6%",
+          "7.2%",
+          "7.8%"
         ],
         "answer_src": "archive"
       },
@@ -5872,7 +5888,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/science-tech/india-s-space-programme",
         "answer": "a",
-        "stem": "Which one of the following organizations successfully conducted the first Pre-Burner Ignition trial for a semi-cryogenic engine SCE)-200?",
+        "stem": "Which one of the following organizations successfully conducted the first Pre-Burner Ignition trial for a semi-cryogenic engine (SCE-200)?",
         "options": [
           "ISRO",
           "DRDO",
@@ -5942,7 +5958,7 @@
         "answer": "a",
         "stem": "Which of the following countries are involved in the ‘TAPI Pipeline’ project to transfer natural gas?",
         "options": [
-          "Turkmenistan — Afghanistan — Pakistan India",
+          "Turkmenistan — Afghanistan — Pakistan — India",
           "Turkey — Azerbaijan — Philippines — Indonesia",
           "Tajikistan — Afghanistan — Pakistan — India",
           "Thailand — Azerbaijan — Philippines — Indonesia"
@@ -5974,7 +5990,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/polity/houses-of-parliament",
         "answer": "a",
-        "stem": "Consider the following statements :\n\n1. Presiding officer of a House does not vote in the first instance.\n\n2. Presiding officer can permit a member to address the House in his/her mother tongue.\n\n3. Attorney General can take part in proceedings as well as vote in both Houses due to constitutional nature of the post.\n\nWhich of the above statements are correct?",
+        "stem": "Consider the following statements :\n1. Presiding officer of a House does not vote in the first instance.\n2. Presiding officer can permit a member to address the House in his/her mother tongue.\n3. Attorney General can take part in proceedings as well as vote in both Houses due to constitutional nature of the post.\nWhich of the above statements are correct?",
         "options": [
           "1 and 2 only",
           "2 and 3 only",
@@ -6008,7 +6024,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/polity/houses-of-parliament",
         "answer": "b",
-        "stem": "Consider the following statements :\n\n1. The maximum gap between two sessions of Parliament cannot be more than four months.\n\n2. Presiding officer can call a sitting of the House at any time after the House has been adjourned sine die.\n\nWhich of the above statements is/are correct?",
+        "stem": "Consider the following statements :\n1. The maximum gap between two sessions of Parliament cannot be more than four months.\n2. Presiding officer can call a sitting of the House at any time after the House has been adjourned sine die.\nWhich of the above statements is/are correct?",
         "options": [
           "1 only",
           "2 only",
@@ -6025,7 +6041,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/polity/budget-in-parliament",
         "answer": "b",
-        "stem": "Consider the following statements :\n\n1. Economy cut motion asks the demand of grant be reduced by = 100.\n\n2. The Rajya Sabha cannot move cut motions.\n\n3. Disapproval of policy cut motion states that the amount of the demand be reduced to = 1.\n\nWhich of the above statements are correct?",
+        "stem": "Consider the following statements :\n1. Economy cut motion asks the demand of grant be reduced by ₹100.\n2. The Rajya Sabha cannot move cut motions.\n3. Disapproval of policy cut motion states that the amount of the demand be reduced to ₹1.\nWhich of the above statements are correct?",
         "options": [
           "1 and 2 only",
           "2 and 3 only",
@@ -6042,12 +6058,12 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/polity/budget-in-parliament",
         "answer": "d",
-        "stem": "Consider the following statements regarding enactment of budget in the Parliament :\n\n1. Railway Budget used to be presented before the General Budget.\n\n2. The Finance bill must be enacted within 75 days of its introduction.\n\nWhich of the above statements is/are correct?",
+        "stem": "Consider the following statements regarding enactment of budget in the Parliament :\n1. Railway Budget used to be presented before the General Budget.\n2. The Finance bill must be enacted within 75 days of its introduction.\nWhich of the above statements is/are correct?",
         "options": [
           "1 only",
           "2 only",
           "Neither 1 nor 2",
-          "Both1 and 2"
+          "Both 1 and 2"
         ],
         "answer_src": "archive"
       },
@@ -6059,7 +6075,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/science-tech/communication-tech",
         "answer": "c",
-        "stem": "Which one of the following ministries of the Government of India launched the Digital Intelligence Platform and ‘Chakshuw’ facility on Sanchar Saathi portal?",
+        "stem": "Which one of the following ministries of the Government of India launched the Digital Intelligence Platform and ‘Chakshu’ facility on Sanchar Saathi portal?",
         "options": [
           "Ministry of Power",
           "Ministry of Civil Aviation",
@@ -6127,10 +6143,10 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/science-tech/genetics-and-biotechnology",
         "answer": "b",
-        "stem": "Genetic Engineering Appraisal Committee GEAC) works under which one of the following ministries of the Government of India?",
+        "stem": "Genetic Engineering Appraisal Committee (GEAC) works under which one of the following ministries of the Government of India?",
         "options": [
           "Ministry of Agriculture and Farmers Welfare",
-          "Ministry of Environment, Forest and Climate Change :",
+          "Ministry of Environment, Forest and Climate Change",
           "Ministry of Science and Technology",
           "Ministry of Rural Development"
         ],
@@ -6178,7 +6194,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/governance/rti-exemptions",
         "answer": "a",
-        "stem": "Consider the following statements : The Second Schedule of the RTI Act, 2005 lists\n\n1. <., the intelligence and security organizations established by the Central Government that are exempted from the purview of the RTI Act, 2005.\n\n2. all the Government organisations come under the purview of RTI Act, 2005.\n\n3. all departmental information of Central and State Governments.\n\nWhich of the above statements is/are correct?",
+        "stem": "Consider the following statements : The Second Schedule of the RTI Act, 2005 lists\n1. the intelligence and security organizations established by the Central Government that are exempted from the purview of the RTI Act, 2005.\n2. all the Government organisations come under the purview of RTI Act, 2005.\n3. all departmental information of Central and State Governments.\nWhich of the above statements is/are correct?",
         "options": [
           "1 only",
           "2 only",
@@ -6195,7 +6211,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/governance/rti-exemptions",
         "answer": "a",
-        "stem": "Consider the following statements : According to the RTI Act, 2005, as far as exempted organizations are concerned, the exemption applies to def certain organizations of the Central Government as listed in the Second Schedule and to the information submitted by these organizations to Central Government.\n\n2. certain organizations of the State Governments as may be notified by them in the Official Gazette, but not to the information furnished by these organisations to the respective State Governments.\n\nWhich of the above statements is/are correct?",
+        "stem": "Consider the following statements : According to the RTI Act, 2005, as far as exempted organizations are concerned, the exemption applies to\n1. certain organizations of the Central Government as listed in the Second Schedule and to the information submitted by these organizations to Central Government.\n2. certain organizations of the State Governments as may be notified by them in the Official Gazette, but not to the information furnished by these organisations to the respective State Governments.\nWhich of the above statements is/are correct?",
         "options": [
           "1 only",
           "2 only",
@@ -6212,7 +6228,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/paper-i-1-1.pdf",
         "microTopicId": "gs/governance/rti-appeals-and-penalties",
         "answer": "d",
-        "stem": "Consider the following statements : While inquiring into a complaint, Information Commissions have the power a to receive evidence on affidavit.\n\n2. to requisition any public records or copies thereof from any court or office.\n\n3. to issue summons for examination of witnesses or documents.\n\nWhich of the above statements are correct?",
+        "stem": "Consider the following statements : While inquiring into a complaint, Information Commissions have the power\n1. to receive evidence on affidavit.\n2. to requisition any public records or copies thereof from any court or office.\n3. to issue summons for examination of witnesses or documents.\nWhich of the above statements are correct?",
         "options": [
           "1 and 2 only",
           "2 and 3 only",
@@ -6246,7 +6262,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/polity/citizenship",
         "answer": null,
-        "stem": "Consider the following statements regarding citizenship at the commencement of the Constitution of India :\n\n1. Every person who has his domicile in the territory of India, shall be a citizen of India.\n\n2. Either of whose parents was born in the | territory of India, shall be a citizen of India.\n\n3. Who has been ordinarily a resident in the territory of India for not less than five years immediately preceding such commencement, shall be a citizen of India.\n\nWhich of the above statements are correct?",
+        "stem": "Consider the following statements regarding citizenship at the commencement of the Constitution of India :\n1. Every person who has his domicile in the territory of India, shall be a citizen of India.\n2. Either of whose parents was born in the territory of India, shall be a citizen of India.\n3. Who has been ordinarily a resident in the territory of India for not less than five years immediately preceding such commencement, shall be a citizen of India.\nWhich of the above statements are correct?",
         "options": [
           "1 and 2 only",
           "2 and 3 only",
@@ -6262,7 +6278,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/polity/equality-and-non-discrimination",
         "answer": "d",
-        "stem": "Consider the following statements regarding the Right to Equality :\n\n1. The State has. the powers to make any special provision for women and children.\n\n2. The State can make any special provision for the advancement of any socially and educationally backward classes of citizens or for SC and ST.\n\n3. The State can make any special provision for the advancement of any economically weaker sections of citizens other than any socially and educationally backward classes of citizens or for SC and ST. -\n\nWhich of the above statements are correct?",
+        "stem": "Consider the following statements regarding the Right to Equality :\n1. The State has the powers to make any special provision for women and children.\n2. The State can make any special provision for the advancement of any socially and educationally backward classes of citizens or for SC and ST.\n3. The State can make any special provision for the advancement of any economically weaker sections of citizens other than any socially and educationally backward classes of citizens or for SC and ST.\nWhich of the above statements are correct?",
         "options": [
           "1 and 2 only",
           "2 and 3 only",
@@ -6330,7 +6346,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/polity/parts-and-schedules",
         "answer": "c",
-        "stem": "Which of the following languages were inserted in the 8th Schedule of the Constitution of India by the 92\"? Amendment Act? ia Bodo\n\n2. Manipuri\n\n3. Maithili\n\nSelect the correct answer using the code given below :",
+        "stem": "Which of the following languages were inserted in the 8th Schedule of the Constitution of India by the 92nd Amendment Act?\n1. Bodo\n2. Manipuri\n3. Maithili\nSelect the correct answer using the code given below :",
         "options": [
           "1 and 2 only",
           "2 and 3 only",
@@ -6347,7 +6363,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/polity/anti-defection-law",
         "answer": "b",
-        "stem": "The 10‘ Schedule of the Constitution of India contains provisions regarding anti-defection laws. Which one of the following Amendment Acts added the 10 Schedule to the Constitution of India? :",
+        "stem": "The 10th Schedule of the Constitution of India contains provisions regarding anti-defection laws. Which one of the following Amendment Acts added the 10th Schedule to the Constitution of India?",
         "options": [
           "42nd Amendment Act",
           "52nd Amendment Act",
@@ -6398,7 +6414,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/polity/elections-and-political-parties",
         "answer": "c",
-        "stem": "Which of the following Articles of the Constitution of India provide(s) for the representation of the Anglo-Indian community in the Legislative Assemblies of the States?\n\n1. Article 333.\n\n2. Article 331\n\n3. Article 332\n\n4. — Article 330\n\nSelect the correct answer using the code given below :",
+        "stem": "Which of the following Articles of the Constitution of India provide(s) for the representation of the Anglo-Indian community in the Legislative Assemblies of the States?\n1. Article 333\n2. Article 331\n3. Article 332\n4. Article 330\nSelect the correct answer using the code given below :",
         "options": [
           "1, 2 and 3",
           "1, 2 and 4",
@@ -6434,10 +6450,10 @@
         "answer": "b",
         "stem": "Which one of the following Amendment Acts in the Constitution of India deals with the local urban bodies and Nagarpalikas?",
         "options": [
-          "73° Amendment Act",
-          "74. Amendment Act",
-          "724 Amendment Act",
-          "75** Amendment Act"
+          "73rd Amendment Act",
+          "74th Amendment Act",
+          "72nd Amendment Act",
+          "75th Amendment Act"
         ],
         "answer_src": "archive"
       },
@@ -6466,7 +6482,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/polity/fundamental-rights-and-duties",
         "answer": "b",
-        "stem": "Which of the following Articles of the Constitution of India authorise the Parliament to protect persons in the service of the Union or a State in respect of any action taken by them during martial law to maintain or restore order?\n\n1. Article 33\n\n2. Article 34\n\n3. Article 35\n\n4. Article 32\n\nSelect the correct answer using the code given below :",
+        "stem": "Which of the following Articles of the Constitution of India authorise the Parliament to protect persons in the service of the Union or a State in respect of any action taken by them during martial law to maintain or restore order?\n1. Article 33\n2. Article 34\n3. Article 35\n4. Article 32\nSelect the correct answer using the code given below :",
         "options": [
           "1 and 2",
           "2 and 3",
@@ -6636,7 +6652,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/polity/parliamentary-procedure",
         "answer": "c",
-        "stem": "The Speaker of the House may disallow any question, or a part thereof when in the opinion of the Speaker, : i It is an abuse of the right of questioning.\n\n2. It is calculated to obstruct or prejudicially affect the procedure of the House.\n\n3. It is in contravention of these rules.\n\n4. It is the matter of public importance. Choose the correct option/s from the above :",
+        "stem": "The Speaker of the House may disallow any question, or a part thereof when in the opinion of the Speaker :\n1. It is an abuse of the right of questioning.\n2. It is calculated to obstruct or prejudicially affect the procedure of the House.\n3. It is in contravention of these rules.\n4. It is the matter of public importance.\nChoose the correct option/s from the above :",
         "options": [
           "1 only",
           "1 and 2 only",
@@ -6670,7 +6686,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/polity/parliamentary-procedure",
         "answer": "b",
-        "stem": "How much time may the Speaker allot on three sittings in a week, for arising discussion on a matter of sufficient public importance, which has been the subject of a recent question and the answer: to which needs elucidation on a matter of fact?",
+        "stem": "How much time may the Speaker allot on three sittings in a week, for arising discussion on a matter of sufficient public importance, which has been the subject of a recent question and the answer to which needs elucidation on a matter of fact?",
         "options": [
           "15 minutes",
           "Half an hour",
@@ -6772,9 +6788,9 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/polity/parliamentary-procedure",
         "answer": "b",
-        "stem": "Consider the following conditions applied to admit a resolution in the Lok Sabha : A: It shall be clearly and precisely expressed.\n\n2. It shall raise substantially one definite issue.\n\n3. It shall contain arguments and inferences.\n\n4. It shall relate to any matter which is under adjudication by a court of law having jurisdiction in any part of India.\n\nWhich of the above conditions is/are correct?",
+        "stem": "Consider the following conditions applied to admit a resolution in the Lok Sabha :\n1. It shall be clearly and precisely expressed.\n2. It shall raise substantially one definite issue.\n3. It shall contain arguments and inferences.\n4. It shall relate to any matter which is under adjudication by a court of law having jurisdiction in any part of India.\nWhich of the above conditions is/are correct?",
         "options": [
-          "1 only ~",
+          "1 only",
           "1 and 2 only",
           "1, 2 and 3 only",
           "1, 2, 3 and 4"
@@ -6788,14 +6804,15 @@
         "exam": "cso",
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/polity/parliamentary-procedure",
-        "answer": null,
+        "answer": "c",
         "stem": "According to Rule 178 of the Rules of Procedure and Conduct of Business in Lok Sabha, what is the time limit permitted for the speech on resolution by the Speaker?",
         "options": [
           "Shall not exceed five minutes in duration",
           "Shall not exceed ten minutes in duration",
           "Shall not exceed fifteen minutes in duration",
-          "Shall not exceed. twenty minutes in duration"
-        ]
+          "Shall not exceed twenty minutes in duration"
+        ],
+        "answer_src": "editorial"
       },
       {
         "id": "cso-gs-2025-035",
@@ -6858,8 +6875,8 @@
         "answer": "d",
         "stem": "Which one of the following is correct about the discussion on Budget on the day which it is presented to the House?",
         "options": [
-          "Discussion with the permission o Speaker on Budget on the day on whict it is presented to the House",
-          "Discussion with the permission o: Deputy Speaker on Budget on the day on which it is presented to the House",
+          "Discussion with the permission of Speaker on Budget on the day on which it is presented to the House",
+          "Discussion with the permission of Deputy Speaker on Budget on the day on which it is presented to the House",
           "Discussion on Budget after getting consent from the Secretary-General on the day on which it is presented to the House",
           "No discussion of the Budget on the day on which it is presented to the House"
         ],
@@ -6889,14 +6906,15 @@
         "exam": "cso",
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/polity/parliamentary-procedure",
-        "answer": null,
-        "stem": "Under which one of the following Rules of Procedure and Conduct of Business in Lok Sabha, the Speaker | is empowered to give directions about the question of privilege?",
+        "answer": "d",
+        "stem": "Under which one of the following Rules of Procedure and Conduct of Business in Lok Sabha, the Speaker is empowered to give directions about the question of privilege?",
         "options": [
           "Rule 225",
           "Rule 226",
           "Rule 227",
           "Rule 228"
-        ]
+        ],
+        "answer_src": "editorial"
       },
       {
         "id": "cso-gs-2025-041",
@@ -6906,7 +6924,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/environment/waste-and-its-disposal",
         "answer": "c",
-        "stem": "Which one of the following Ministries has launched the ‘Safai Apnao, Bimaari Bhagao’ SABB) campaign from 1% to 31%* July, 2025?",
+        "stem": "Which one of the following Ministries has launched the ‘Safai Apnao, Bimaari Bhagao’ (SABB) campaign from 1st to 31st July, 2025?",
         "options": [
           "Ministry of Home Affairs",
           "Ministry of Rural Development",
@@ -6923,9 +6941,9 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/governance/education-and-skill-schemes",
         "answer": "b",
-        "stem": "PM POSHAN Scheme’ is an initiative of which one of the following Ministries?",
+        "stem": "‘PM POSHAN Scheme’ is an initiative of which one of the following Ministries?",
         "options": [
-          "Ministry of Women and_ Child Development",
+          "Ministry of Women and Child Development",
           "Ministry of Education",
           "Ministry of Health and Family Welfare",
           "Ministry of Finance"
@@ -6940,7 +6958,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/governance/health-schemes",
         "answer": "a",
-        "stem": "Which institution hosted the Shalyacon 2025, the 3° National Conference on Shalya Tantra?",
+        "stem": "Which institution hosted the Shalyacon 2025, the 3rd National Conference on Shalya Tantra?",
         "options": [
           "All India Institute of Ayurveda (AIIA), New Delhi",
           "Central Council for Research in Ayurvedic Sciences (CCRAS), New Delhi",
@@ -6977,7 +6995,7 @@
         "stem": "Poshan Tracker app was launched by which one of the following Ministries?",
         "options": [
           "Ministry of Health and Family Welfare",
-          "Ministry of Women and_ Child Development",
+          "Ministry of Women and Child Development",
           "Ministry of Science and Technology",
           "Ministry of Rural Development"
         ],
@@ -6993,7 +7011,7 @@
         "answer": "c",
         "stem": "Which one of the following Ministries has launched India’s first Digital Threat Report 2024 in April 2025?",
         "options": [
-          "Ministry of Finance.",
+          "Ministry of Finance",
           "Ministry of Defence",
           "Ministry of Electronics and Information Technology",
           "Ministry of Home Affairs"
@@ -7025,7 +7043,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/governance/health-schemes",
         "answer": "c",
-        "stem": "Which one of the following Ministries is the nodal Ministry for the National Medical Register (NMR), a_ centralized digital database?",
+        "stem": "Which one of the following Ministries is the nodal Ministry for the National Medical Register (NMR), a centralized digital database?",
         "options": [
           "Ministry of Education",
           "Ministry of Science and Technology",
@@ -7041,14 +7059,15 @@
         "exam": "cso",
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/governance/rural-and-farm-schemes",
-        "answer": null,
+        "answer": "c",
         "stem": "Which one of the following states has emerged as the top-performing state in implementing the Agriculture Infrastructure Fund (AIF) scheme?",
         "options": [
           "Haryana",
           "Gujarat",
           "Punjab",
           "Jharkhand"
-        ]
+        ],
+        "answer_src": "editorial"
       },
       {
         "id": "cso-gs-2025-050",
@@ -7075,7 +7094,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/agriculture/prices-subsidies-and-markets",
         "answer": "b",
-        "stem": "Which one of the following Ministries is associated with the Nutrient Based Subsidy NBS) scheme?",
+        "stem": "Which one of the following Ministries is associated with the Nutrient Based Subsidy (NBS) scheme?",
         "options": [
           "Ministry of Science and Technology",
           "Ministry of Chemical and Fertilizers",
@@ -7092,7 +7111,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/governance/health-schemes",
         "answer": "b",
-        "stem": "Desh Ka Prakriti Parikshan Abhiyaan’ is an. . initiative of which one of the following Ministries?",
+        "stem": "‘Desh Ka Prakriti Parikshan Abhiyaan’ is an initiative of which one of the following Ministries?",
         "options": [
           "Ministry of Science and Technology",
           "Ministry of AYUSH",
@@ -7114,7 +7133,7 @@
           "Ministry of Commerce and Industry",
           "Ministry of Finance",
           "Ministry of Information and Broadcasting",
-          "Ministry of Culture cA)"
+          "Ministry of Culture"
         ],
         "answer_src": "archive"
       },
@@ -7164,7 +7183,7 @@
         "options": [
           "West Bengal",
           "Tamil Nadu",
-          "Rajasthan :",
+          "Rajasthan",
           "Gujarat"
         ],
         "answer_src": "archive"
@@ -7194,7 +7213,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/governance/government-bodies",
         "answer": "a",
-        "stem": "Central Consumer Protection Authority CCPA) functions under administrative control of which one of the following Ministries?",
+        "stem": "Central Consumer Protection Authority (CCPA) functions under administrative control of which one of the following Ministries?",
         "options": [
           "Ministry of Consumer Affairs, Food and Public Distribution",
           "Ministry of Law and Justice",
@@ -7210,14 +7229,15 @@
         "exam": "cso",
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/science-tech/computing-and-it",
-        "answer": null,
+        "answer": "c",
         "stem": "Which one of the following institutions has recently released the ‘India’s Data Imperative’ report?",
         "options": [
-          "Securities and Exchange Board of India SEBI)",
+          "Securities and Exchange Board of India (SEBI)",
           "Reserve Bank of India (RBI)",
           "NITI Aayog",
           "Ministry of Commerce and Industry"
-        ]
+        ],
+        "answer_src": "editorial"
       },
       {
         "id": "cso-gs-2025-060",
@@ -7231,7 +7251,7 @@
         "options": [
           "Department of Science & Technology and Indian Council of Medical Research (ICMR)",
           "Department of Science & Technology and National Innovation Foundation (NIF) India",
-          "National Science Foundation (NSF) and Department of Economic Affairs :",
+          "National Science Foundation (NSF) and Department of Economic Affairs",
           "Department of Economic Affairs and Indian Space Research Organisation (ISRO)"
         ],
         "answer_src": "archive"
@@ -7244,7 +7264,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/governance/rti-rights",
         "answer": "d",
-        "stem": "Consider the following statements regarding RTI Act, 2005 : Right to Information’ under the RTI Act, 2005 includes the right to :\n\n1. Taking notes, extracts, or certified copies of documents or records.\n\n2. Inspection of work, document, records.\n\n3. Taking certified samples of material.\n\n4. Obtaining information in any electronic mode.\n\nWhich of the above statements are correct?",
+        "stem": "Consider the following statements regarding RTI Act, 2005 : ‘Right to Information’ under the RTI Act, 2005 includes the right to :\n1. Taking notes, extracts, or certified copies of documents or records.\n2. Inspection of work, document, records.\n3. Taking certified samples of material.\n4. Obtaining information in any electronic mode.\nWhich of the above statements are correct?",
         "options": [
           "1, 2 and 3 only",
           "2, 3 and 4 only",
@@ -7261,7 +7281,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/governance/rti-rights",
         "answer": "d",
-        "stem": "Consider the following statements regarding an application for obtaining information : 18 An applicant has to make a request in writing or through electronic means in English or Hindi or in the official language of the area.\n\n2. Where such request cannot be made in writing, the Central Public Information Officer or State Public Information Officer, as the case may be, shall render all reasonable assistance to the person making the request orally to reduce the same in writing.\n\n3. Where an application is made to a public authority requesting for an information which is held by another public authority, the public authority to which such application is made, shall transfer the application or such part of it as may be appropriate to that other public authority and inform the applicant immediately about such transfer.\n\nWhich of the above statements are correct?",
+        "stem": "Consider the following statements regarding an application for obtaining information :\n1. An applicant has to make a request in writing or through electronic means in English or Hindi or in the official language of the area.\n2. Where such request cannot be made in writing, the Central Public Information Officer or State Public Information Officer, as the case may be, shall render all reasonable assistance to the person making the request orally to reduce the same in writing.\n3. Where an application is made to a public authority requesting for an information which is held by another public authority, the public authority to which such application is made, shall transfer the application or such part of it as may be appropriate to that other public authority and inform the applicant immediately about such transfer.\nWhich of the above statements are correct?",
         "options": [
           "1 and 2 only",
           "2 and 3 only",
@@ -7278,7 +7298,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/governance/rti-rights",
         "answer": "c",
-        "stem": "Which one the following sections of the RTI Act, 2005 deals with third party information?",
+        "stem": "Which one of the following sections of the RTI Act, 2005 deals with third party information?",
         "options": [
           "Section 8",
           "Section 10",
@@ -7295,7 +7315,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/governance/rti-rights",
         "answer": "a",
-        "stem": "Consider the following statements regarding disposal of request for obtaining information under the RTI Act, 2005 :\n\n1. The information sought shall be provided within fifteen days of the receipt of the request.\n\n2. The information sought that concerns the life or liberty of a person shall be provided within forty-eight hours of the receipt of the request.\n\n3. The information sought shall be provided on payment of such fee as may be prescribed or reject the request for reasons specified.\n\nWhich of the above statements is/are not correct?",
+        "stem": "Consider the following statements regarding disposal of request for obtaining information under the RTI Act, 2005 :\n1. The information sought shall be provided within fifteen days of the receipt of the request.\n2. The information sought that concerns the life or liberty of a person shall be provided within forty-eight hours of the receipt of the request.\n3. The information sought shall be provided on payment of such fee as may be prescribed or reject the request for reasons specified.\nWhich of the above statements is/are not correct?",
         "options": [
           "1 only",
           "2 only",
@@ -7312,12 +7332,12 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/governance/rti-rights",
         "answer": "d",
-        "stem": "If a request for obtaining information gets rejected, the Public Information Officer shall communicate to the person making the request :\n\n1. The reason for such rejection\n\n2. The period within which an appeal against such rejection may be preferred\n\n3. The particulars of the appellate authority\n\n4. No such communication is required\n\nWhich of the above statements is not correct?",
+        "stem": "If a request for obtaining information gets rejected, the Public Information Officer shall communicate to the person making the request :\n1. The reason for such rejection\n2. The period within which an appeal against such rejection may be preferred\n3. The particulars of the appellate authority\n4. No such communication is required\nWhich of the above statements is not correct?",
         "options": [
           "1 only",
           "2 only",
           "3 only",
-          "4 only =)"
+          "4 only"
         ],
         "answer_src": "archive"
       },
@@ -7367,7 +7387,7 @@
         "options": [
           "Section 14",
           "Section 15",
-          "Section 16 :",
+          "Section 16",
           "Section 17"
         ],
         "answer_src": "archive"
@@ -7380,7 +7400,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/governance/rti-information-commissions",
         "answer": "a",
-        "stem": "Consider the following statements regarding the State Chief Information Commissioner : s\n\n1. The State Chief Information Commissioner shall hold office till he attains the age of 65 years.\n\n2. The State Chief Information Commissioner may by writing under his hand addressed to the Governor, resign from his office.\n\n3. The State Chief Information Commissioner shall be eligible for reappointment.\n\nWhich of the above statements are correct? :",
+        "stem": "Consider the following statements regarding the State Chief Information Commissioner :\n1. The State Chief Information Commissioner shall hold office till he attains the age of 65 years.\n2. The State Chief Information Commissioner may by writing under his hand addressed to the Governor, resign from his office.\n3. The State Chief Information Commissioner shall be eligible for reappointment.\nWhich of the above statements are correct?",
         "options": [
           "1 and 2 only",
           "2 and 3 only",
@@ -7397,7 +7417,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/governance/rti-appeals-and-penalties",
         "answer": "b",
-        "stem": "Consider the following statements regarding the appellate authority for the decisions of Central Public Information Officer : : a ES Any person, who does not receive decision within time specified, may appeal within thirty days from the receipt of such decision.\n\n2. A second appeal against the decision shall lie within ninety days from the date of receipt of the decision.\n\n3. An appeal against the decision of the Central Public Information Officer shall be preferred to an officer who is senior in rank to the Central Public Information Officer.\n\nWhich of the above statements are correct?",
+        "stem": "Consider the following statements regarding the appellate authority for the decisions of Central Public Information Officer :\n1. Any person, who does not receive decision within time specified, may appeal within thirty days from the receipt of such decision.\n2. A second appeal against the decision shall lie within ninety days from the date of receipt of the decision.\n3. An appeal against the decision of the Central Public Information Officer shall be preferred to an officer who is senior in rank to the Central Public Information Officer.\nWhich of the above statements are correct?",
         "options": [
           "1 and 2 only",
           "2 and 3 only",
@@ -7414,7 +7434,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/governance/rti-appeals-and-penalties",
         "answer": "a",
-        "stem": "Consider the following statements regarding an appeal against the decisions of the Central Public Information Officer :\n\n1. An appeal against the decisions of the Central Public Information Officer is preferred in the Supreme Court.\n\n2. The first appeal against the decision of the Central Public Information Officer shall be made within thirty days from the date of the order.\n\n3. The second appeal against the decision of the Central Public Information Officer shall lie within ninety days from the receipt of the decision.\n\nWhich of the above statements is/are not correct?",
+        "stem": "Consider the following statements regarding an appeal against the decisions of the Central Public Information Officer :\n1. An appeal against the decisions of the Central Public Information Officer is preferred in the Supreme Court.\n2. The first appeal against the decision of the Central Public Information Officer shall be made within thirty days from the date of the order.\n3. The second appeal against the decision of the Central Public Information Officer shall lie within ninety days from the receipt of the decision.\nWhich of the above statements is/are not correct?",
         "options": [
           "1 only",
           "2 only",
@@ -7465,7 +7485,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/governance/rti-information-commissions",
         "answer": "d",
-        "stem": "Consider the following statements regarding the Central Information Commission : i The Central Information Commission can require the public authority to publish certain information.\n\n2. The Central Information Commission can require the public authority to compensate the complainant.\n\n3. The Central Information Commission can reject.the application.\n\nWhich of the above statements are correct?",
+        "stem": "Consider the following statements regarding the Central Information Commission :\n1. The Central Information Commission can require the public authority to publish certain information.\n2. The Central Information Commission can require the public authority to compensate the complainant.\n3. The Central Information Commission can reject the application.\nWhich of the above statements are correct?",
         "options": [
           "1 and 2 only",
           "2 and 3 only",
@@ -7482,7 +7502,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/governance/rti-information-commissions",
         "answer": "c",
-        "stem": "Consider the following statements regarding powers of the Central Information Commission : a The Central Information Commission shall give notice of its decisions to the complainant and the public authority.\n\n2. The Central Information Commission can direct the public authority to preserve the information for larger period than period provided under the rules and regulations of the public authority.\n\nWhich of the above statements is/are correct?",
+        "stem": "Consider the following statements regarding powers of the Central Information Commission :\n1. The Central Information Commission shall give notice of its decisions to the complainant and the public authority.\n2. The Central Information Commission can direct the public authority to preserve the information for larger period than period provided under the rules and regulations of the public authority.\nWhich of the above statements is/are correct?",
         "options": [
           "1 only",
           "2 only",
@@ -7499,7 +7519,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/governance/rti-appeals-and-penalties",
         "answer": "b",
-        "stem": "Consider the following acts causing the imposition of penalty by the Central Information Commission on the Central Public Information Officer (CPIO) :\n\n1. If the CPIO fails to furnish information within specified time.\n\n2. If the CPIO refuses with. a reasonable cause to receive an application of information.\n\n3. If the CPIO malafidely denies the request for information.\n\nWhich of the above acts is/are not correct?",
+        "stem": "Consider the following acts causing the imposition of penalty by the Central Information Commission on the Central Public Information Officer (CPIO) :\n1. If the CPIO fails to furnish information within specified time.\n2. If the CPIO refuses with a reasonable cause to receive an application of information.\n3. If the CPIO malafidely denies the request for information.\nWhich of the above acts is/are not correct?",
         "options": [
           "1 only",
           "2 only",
@@ -7516,11 +7536,11 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/governance/rti-exemptions",
         "answer": "b",
-        "stem": "Consider the following statements regarding the RTI Act, 2005 :\n\n1. The RTI Act is applicable to all organizations including the intelligence and security organizations specified in the Second Schedule.\n\n2. No suit, prosecution or other legal proceedings shall lie against any person for anything which is in good faith done or intended to be done under this Act or any rule made thereunder.\n\nWhich of the above statements is/are correct?",
+        "stem": "Consider the following statements regarding the RTI Act, 2005 :\n1. The RTI Act is applicable to all organizations including the intelligence and security organizations specified in the Second Schedule.\n2. No suit, prosecution or other legal proceedings shall lie against any person for anything which is in good faith done or intended to be done under this Act or any rule made thereunder.\nWhich of the above statements is/are correct?",
         "options": [
-          "1 only :",
+          "1 only",
           "2 only",
-          "Both1 and 2",
+          "Both 1 and 2",
           "Neither 1 nor 2"
         ],
         "answer_src": "archive"
@@ -7533,7 +7553,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/governance/rti-exemptions",
         "answer": "b",
-        "stem": "Consider the following statements regarding the application of the RTI Act, 2005 :\n\n1. The RTI Act, 2005 shall apply to the intelligence and security organizations established by the State Governments.\n\n2. The information pertaining to the allegations of corruption and human rights violations shall not be excluded under the provisions of the RTI Act, 2005.\n\nWhich of the above statements is/are correct?",
+        "stem": "Consider the following statements regarding the application of the RTI Act, 2005 :\n1. The RTI Act, 2005 shall apply to the intelligence and security organizations established by the State Governments.\n2. The information pertaining to the allegations of corruption and human rights violations shall not be excluded under the provisions of the RTI Act, 2005.\nWhich of the above statements is/are correct?",
         "options": [
           "1 only",
           "2 only",
@@ -7550,7 +7570,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/governance/rti-exemptions",
         "answer": "d",
-        "stem": "Consider the following organizations regarding Forces falling under the intelligence and security organizations specified in the Second Schedule of the RTI Act, 2005 :\n\n1. Border Security Force\n\n2. Central Reserve Police Force\n\n3. Assam Rifles\n\nWhich of the above organizations are correct?",
+        "stem": "Consider the following organizations regarding Forces falling under the intelligence and security organizations specified in the Second Schedule of the RTI Act, 2005 :\n1. Border Security Force\n2. Central Reserve Police Force\n3. Assam Rifles\nWhich of the above organizations are correct?",
         "options": [
           "1 and 2 only",
           "2 and 3 only",
@@ -7567,12 +7587,12 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/governance/rti-exemptions",
         "answer": "b",
-        "stem": "Which one of the following provisions of the RTI Act, 2005 deals with the intelligence and : security organizations established by the Central Government?",
+        "stem": "Which one of the following provisions of the RTI Act, 2005 deals with the intelligence and security organizations established by the Central Government?",
         "options": [
           "Section 23 Schedule II",
-          "Section 24 Schedule IT",
+          "Section 24 Schedule II",
           "Section 25 Schedule II",
-          "Section 26 Schedule II A) :"
+          "Section 26 Schedule II"
         ],
         "answer_src": "archive"
       },
@@ -7584,7 +7604,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/geography/world-water-bodies",
         "answer": "a",
-        "stem": "The Grand Ethiopian Renaissance Dam GERD) is built on which river?",
+        "stem": "The Grand Ethiopian Renaissance Dam (GERD) is built on which river?",
         "options": [
           "Blue Nile River",
           "Yangtze River",
@@ -7618,7 +7638,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/international-relations/united-nations-and-its-agencies",
         "answer": "a",
-        "stem": "Which one of the following organizations has released the Sustainable Development Goals SDG) Report 2025?",
+        "stem": "Which one of the following organizations has released the Sustainable Development Goals (SDG) Report 2025?",
         "options": [
           "United Nations (UN)",
           "World Bank",
@@ -7635,10 +7655,10 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/international-relations/united-nations-and-its-agencies",
         "answer": "d",
-        "stem": "Which one of the following countries has been appointed to the United Nations ISAR for the period 2025 — 2027 in April 2025?",
+        "stem": "Which one of the following countries has been appointed to the United Nations ISAR for the period 2025–2027 in April 2025?",
         "options": [
           "Nepal",
-          "Bhutan.",
+          "Bhutan",
           "Myanmar",
           "India"
         ],
@@ -7651,14 +7671,15 @@
         "exam": "cso",
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/economics/industry",
-        "answer": null,
+        "answer": "a",
         "stem": "Which one of the following companies has become India’s First Unicorn of 2025?",
         "options": [
           "Juspay",
           "Razorpay",
           "Paypal",
           "BharatPe"
-        ]
+        ],
+        "answer_src": "editorial"
       },
       {
         "id": "cso-gs-2025-086",
@@ -7673,7 +7694,7 @@
           "Asian Development Bank (ADB)",
           "World Bank",
           "International Monetary Fund (IMF)",
-          "United Nations Development Programme UNDP)"
+          "United Nations Development Programme (UNDP)"
         ],
         "answer_src": "archive"
       },
@@ -7724,7 +7745,7 @@
           "National Housing Bank (NHB)",
           "Reserve Bank of India (RBI)",
           "National Bank for Agriculture and Rural Development (NABARD)",
-          "Securities and Exchange Board of India SEBI)"
+          "Securities and Exchange Board of India (SEBI)"
         ],
         "answer_src": "archive"
       },
@@ -7753,11 +7774,11 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/governance/welfare-schemes",
         "answer": "b",
-        "stem": "The Palna Scheme supports which one of the following Sustainable Development Goals SDG) ?",
+        "stem": "The Palna Scheme supports which one of the following Sustainable Development Goals (SDG)?",
         "options": [
-          "SDG3-— Good Health and Well-being",
-          "SDG5-— Gender Equality",
-          "SDG4- Quality Education",
+          "SDG 3 — Good Health and Well-being",
+          "SDG 5 — Gender Equality",
+          "SDG 4 — Quality Education",
           "SDG 8 — Decent Work and Economic Growth"
         ],
         "answer_src": "archive"
@@ -7842,7 +7863,7 @@
         "options": [
           "National Income",
           "Aggregate Supply",
-          "Employment :",
+          "Employment",
           "Consumer’s Equilibrium"
         ],
         "answer_src": "archive"
@@ -7872,7 +7893,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/economics/economic-concepts",
         "answer": "a",
-        "stem": "Which one of the following is correct about Net Investment’ in an economy?",
+        "stem": "Which one of the following is correct about ‘Net Investment’ in an economy?",
         "options": [
           "Net Investment = Gross investment — Depreciation",
           "Net Investment = Gross investment — Inflation",
@@ -7888,14 +7909,15 @@
         "exam": "cso",
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/economics/trade-and-balance-of-payments",
-        "answer": null,
-        "stem": "Which of the following benefits are provided under the IT SEZ scheme? ai 100% income tax exemption on export income\n\n2. Duty-free import\n\n3. Accelerated depreciation\n\nSelect the correct answer using the code given below :",
+        "answer": "c",
+        "stem": "Which of the following benefits are provided under the IT SEZ scheme?\n1. 100% income tax exemption on export income\n2. Duty-free import\n3. Accelerated depreciation\nSelect the correct answer using the code given below :",
         "options": [
           "1, 2 and 3",
           "1 and 3 only",
           "1 and 2 only",
           "2 and 3 only"
-        ]
+        ],
+        "answer_src": "editorial"
       },
       {
         "id": "cso-gs-2025-100",
@@ -7905,7 +7927,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/economics/trade-and-balance-of-payments",
         "answer": "d",
-        "stem": "Consider the following statements : Imposing an Import quota helps in :\n\n1. correcting unfavourable balance of payments.\n\n2. improving balance of trade.\n\n3. protecting domestic industries.\n\nWhich of the above statements are correct?",
+        "stem": "Consider the following statements : Imposing an import quota helps in :\n1. correcting unfavourable balance of payments.\n2. improving balance of trade.\n3. protecting domestic industries.\nWhich of the above statements are correct?",
         "options": [
           "1 and 2 only",
           "1 and 3 only",
@@ -7921,7 +7943,7 @@
         "exam": "cso",
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/misc/public-observances",
-        "answer": "a",
+        "answer": "c",
         "stem": "What is the theme of National Doctor’s Day 2025?",
         "options": [
           "Celebrating Resilience and Healing Hands",
@@ -7929,7 +7951,7 @@
           "Behind the Mask : Who Heals the Healers?",
           "Zero tolerance to violence against doctors"
         ],
-        "answer_src": "archive"
+        "answer_src": "editorial"
       },
       {
         "id": "cso-gs-2025-102",
@@ -7941,7 +7963,7 @@
         "answer": "d",
         "stem": "Namdapha National Park is located in which one of the following States?",
         "options": [
-          "Sikkim {",
+          "Sikkim",
           "Assam",
           "Manipur",
           "Arunachal Pradesh"
@@ -7989,14 +8011,15 @@
         "exam": "cso",
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/governance/health-schemes",
-        "answer": null,
+        "answer": "a",
         "stem": "Which one of the following States/UTs has become the first in India to include screening for tuberculosis (TB) patients under the initiative of “Family Adoption Programme” ?",
         "options": [
           "Puducherry",
           "Bihar",
           "Jammu and Kashmir",
           "Uttarakhand"
-        ]
+        ],
+        "answer_src": "editorial"
       },
       {
         "id": "cso-gs-2025-106",
@@ -8022,14 +8045,15 @@
         "exam": "cso",
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/misc/public-observances",
-        "answer": null,
+        "answer": "a",
         "stem": "What is the theme for International Cooperatives Day 2025?",
         "options": [
           "Cooperatives Build a Better World",
           "Cooperatives for Sustainable Development",
           "Cooperatives Rebuild Better Together",
           "Cooperatives for Climate Action"
-        ]
+        ],
+        "answer_src": "editorial"
       },
       {
         "id": "cso-gs-2025-108",
@@ -8127,7 +8151,7 @@
         "options": [
           "Indian Institute of Science (IISc), Bengaluru",
           "Indian Institute of Technology (IIT), Delhi",
-          "Bhabha Atomic Research Centre BARC), Mumbai",
+          "Bhabha Atomic Research Centre (BARC), Mumbai",
           "Indian Institute of Technology (IIT), Madras"
         ],
         "answer_src": "archive"
@@ -8140,7 +8164,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/science-tech/defence",
         "answer": "a",
-        "stem": "What is the name of the global circumnavigation expedition: undertaken by INSV Tarini?",
+        "stem": "What is the name of the global circumnavigation expedition undertaken by INSV Tarini?",
         "options": [
           "Navika Sagar Parikrama II",
           "Ocean Warriors Mission",
@@ -8195,7 +8219,7 @@
         "options": [
           "Microsoft",
           "Meta",
-          "OpenAl",
+          "OpenAI",
           "Amazon"
         ],
         "answer_src": "archive"
@@ -8208,7 +8232,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/geography/places-in-india",
         "answer": "d",
-        "stem": "Where was the Bharat Calling Conference 2025 organized? ¢",
+        "stem": "Where was the Bharat Calling Conference 2025 organized?",
         "options": [
           "New Delhi",
           "Hyderabad",
@@ -8225,7 +8249,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/geography/places-in-india",
         "answer": null,
-        "stem": "Where was the National Agriculture- Renewable Energy Summit 2025 held?",
+        "stem": "Where was the National Agriculture-Renewable Energy Summit 2025 held?",
         "options": [
           "Hyderabad",
           "New Delhi",
@@ -8241,7 +8265,7 @@
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/QP-SO-25-Steno19-21-PAPER-I-151225.pdf",
         "microTopicId": "gs/international-relations/reports-indices-and-summits",
         "answer": "a",
-        "stem": "The Global Education Monitoring (GEM) Report 2024 — 25 was released by which one of the following organizations?",
+        "stem": "The Global Education Monitoring (GEM) Report 2024–25 was released by which one of the following organizations?",
         "options": [
           "United Nations Educational, Scientific and Cultural Organization (UNESCO)",
           "United Nations Development Programme (UNDP)",

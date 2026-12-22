@@ -118,7 +118,7 @@
         "answer": "b",
         "answer_src": "ghanachakra-key",
         "sourcePage": 189,
-        "stem": "In the contexts of Indian history, which of the following statements is/are correct regarding Vaikom Satyagraha?\n1. It was a satyagraha against untouchability and caste discrimination.\n2. Mahatma Gandhi participated in this Satyagraha. Select the correct answer using the codes given below. Codes :",
+        "stem": "In the contexts of Indian history, which of the following statements is/are correct regarding Vaikom Satyagraha?\n1. It was a satyagraha against untouchability and caste discrimination.\n2. Mahatma Gandhi participated in this Satyagraha.\nSelect the correct answer using the codes given below.",
         "options": [
           "1 only",
           "2 only",
@@ -246,10 +246,10 @@
         "sourcePage": 649,
         "stem": "Small drops of the same size are charged to V volts each. If n such drops coalesce to form a single large drop, its potential will be :",
         "options": [
-          "n2/3 V",
-          "n1/3 V",
+          "n^(2/3) V",
+          "n^(1/3) V",
           "n V",
-          "N–1 V"
+          "n^(-1) V"
         ],
         "session": "Mains"
       },
@@ -496,7 +496,7 @@
         "answer": "b",
         "answer_src": "ghanachakra-key",
         "sourcePage": 20,
-        "stem": "At which place did Mahatma Buddha give his ‘Dham- machakkhapavathana’?",
+        "stem": "At which place did Mahatma Buddha give his ‘Dhammachakkhapavathana’?",
         "options": [
           "Lumbini",
           "Sarnath",
@@ -606,10 +606,10 @@
         "sourcePage": 161,
         "stem": "Which one of the following is correctly matched?",
         "options": [
-          "Brahmo Samaj of India -Raja Ram Mohan Roy",
+          "Brahmo Samaj of India - Raja Ram Mohan Roy",
           "Tatvabodhini Sabha - Keshav Chandra Sen",
-          "The Satyashodhak - Devendranath Tagore Samaj",
-          "The Servants of India - Gopal Krishna Gokhale Society"
+          "The Satyashodhak Samaj - Devendranath Tagore",
+          "The Servants of India Society - Gopal Krishna Gokhale"
         ],
         "session": "Prelims"
       },
@@ -640,7 +640,7 @@
         "answer": "a",
         "answer_src": "ghanachakra-key",
         "sourcePage": 266,
-        "stem": "Why is the Government of IndiaAct, 1935 important?",
+        "stem": "Why is the Government of India Act, 1935 important?",
         "options": [
           "It is the main source of the Constitution of India",
           "It gave Independence to India",
@@ -676,14 +676,38 @@
         "answer": "c",
         "answer_src": "ghanachakra-key",
         "sourcePage": 276,
-        "stem": "Match List-I with List-II and select the correct answer using the code given below the Lists: List -I List -II\nA. Article 323-A 1. Election\nB. Article 324 2. Administrative Tribunals\nC. Article 330 3. Functions of Public Service Commissions\nD. Article 320 4. Reservation of seats for SC and ST in Lok Sabha Code : A B C D",
+        "stem": "Match List-I with List-II and select the correct answer using the code given below the Lists:",
         "options": [
-          "1 2 3 4",
-          "4 3 2 1",
-          "2 1 4 3",
-          "3 4 1 2"
+          "A B C D: 1 2 3 4",
+          "A B C D: 4 3 2 1",
+          "A B C D: 2 1 4 3",
+          "A B C D: 3 4 1 2"
         ],
-        "session": "Prelims"
+        "session": "Prelims",
+        "table": {
+          "columns": [
+            "List-I",
+            "List-II"
+          ],
+          "rows": [
+            [
+              "A. Article 323-A",
+              "1. Election"
+            ],
+            [
+              "B. Article 324",
+              "2. Administrative Tribunals"
+            ],
+            [
+              "C. Article 330",
+              "3. Functions of Public Service Commissions"
+            ],
+            [
+              "D. Article 320",
+              "4. Reservation of seats for SC and ST in Lok Sabha"
+            ]
+          ]
+        }
       },
       {
         "id": "up-lower-subordinate-prelims-2015-gc-eb4b71c07934fe28",
@@ -697,9 +721,9 @@
         "stem": "In the Indian Constitution, the right to equality is granted by five Articles, They are:",
         "options": [
           "Article 16 to Article 20",
-          "Article 15 toArticle 19",
+          "Article 15 to Article 19",
           "Article 14 to Article 18",
-          "Article 13 toArticle 17"
+          "Article 13 to Article 17"
         ],
         "session": "Prelims"
       },
@@ -928,14 +952,38 @@
         "answer": "d",
         "answer_src": "ghanachakra-key",
         "sourcePage": 572,
-        "stem": "Match List-I with List-II and select the correct answer using the codes given below the lists: List - I List - II (City) (River)\nA. London 1. Rhine\nB. Antwerp 2. Scheldt\nC. Rotterdam 3. Thames\nD. Hamburg 4. Elbe Code : A B C D",
+        "stem": "Match List-I with List-II and select the correct answer using the codes given below the lists:",
         "options": [
-          "3 2 4 1",
-          "3 4 2 1",
-          "3 1 2 4",
-          "3 2 1 4"
+          "A B C D: 3 2 4 1",
+          "A B C D: 3 4 2 1",
+          "A B C D: 3 1 2 4",
+          "A B C D: 3 2 1 4"
         ],
-        "session": "Prelims"
+        "session": "Prelims",
+        "table": {
+          "columns": [
+            "List-I (City)",
+            "List-II (River)"
+          ],
+          "rows": [
+            [
+              "A. London",
+              "1. Rhine"
+            ],
+            [
+              "B. Antwerp",
+              "2. Scheldt"
+            ],
+            [
+              "C. Rotterdam",
+              "3. Thames"
+            ],
+            [
+              "D. Hamburg",
+              "4. Elbe"
+            ]
+          ]
+        }
       },
       {
         "id": "up-lower-subordinate-prelims-2015-gc-fe630e0e8cda3c57",
@@ -1018,7 +1066,7 @@
         "answer": "b",
         "answer_src": "ghanachakra-key",
         "sourcePage": 660,
-        "stem": "Supercomputer‘Magic Cube’inaugurated recently has been prepared by which of the following countries?",
+        "stem": "Supercomputer ‘Magic Cube’ inaugurated recently has been prepared by which of the following countries?",
         "options": [
           "U.S.A.",
           "China",
@@ -1108,7 +1156,7 @@
         "answer": "c",
         "answer_src": "ghanachakra-key",
         "sourcePage": 718,
-        "stem": "Which one of the following is not correctly matched? Cultivation NomenclatureofCultivation",
+        "stem": "Which one of the following is not correctly matched?\n(Cultivation - Nomenclature of Cultivation)",
         "options": [
           "Flower Cultivation - Floriculture",
           "Crop Cultivation - Agronomy",
@@ -1198,14 +1246,38 @@
         "answer": "b",
         "answer_src": "ghanachakra-key",
         "sourcePage": 780,
-        "stem": "Match List-I with List-II and select the correct answer using the codes given below the lists :\nList-I List-II\nA. Skin cancer 1. Chloro-fluorocarbons\nB. Noise pollution 2. Ultraviolet Rays\nC. Global warming 3. Decibel\nD. Ozone hole 4. Carbon dioxide Code : A B C D",
+        "stem": "Match List-I with List-II and select the correct answer using the codes given below the lists:",
         "options": [
-          "1 2 3 4",
-          "2 3 4 1",
-          "2 3 1 4",
-          "4 3 2 1"
+          "A B C D: 1 2 3 4",
+          "A B C D: 2 3 4 1",
+          "A B C D: 2 3 1 4",
+          "A B C D: 4 3 2 1"
         ],
-        "session": "Prelims"
+        "session": "Prelims",
+        "table": {
+          "columns": [
+            "List-I",
+            "List-II"
+          ],
+          "rows": [
+            [
+              "A. Skin cancer",
+              "1. Chloro-fluorocarbons"
+            ],
+            [
+              "B. Noise pollution",
+              "2. Ultraviolet Rays"
+            ],
+            [
+              "C. Global warming",
+              "3. Decibel"
+            ],
+            [
+              "D. Ozone hole",
+              "4. Carbon dioxide"
+            ]
+          ]
+        }
       },
       {
         "id": "up-lower-subordinate-prelims-2015-gc-610c72876a5fc27c",
@@ -1342,7 +1414,7 @@
         "answer": "a",
         "answer_src": "ghanachakra-key",
         "sourcePage": 1054,
-        "stem": "Consider the following in relation to causes of urbani- zation and select the correct answer from the codes given below :\n1. High rate of migration from rural to urban areas.\n2.  Increasing number of educational institutions in cities.\n3. High rate of industrialization.\n4. High standard of living in rural areas. Codes :",
+        "stem": "Consider the following in relation to causes of urbanization and select the correct answer from the codes given below:\n1. High rate of migration from rural to urban areas.\n2. Increasing number of educational institutions in cities.\n3. High rate of industrialization.\n4. High standard of living in rural areas.",
         "options": [
           "1, 2 and 3 are correct",
           "2, 3 and 4 are correct",
@@ -1435,7 +1507,7 @@
         "stem": "As per Mahatma Gandhi politics meant –",
         "options": [
           "Religionless politics",
-          "Activityforpublicwelfare",
+          "Activity for public welfare",
           "Truthless politics",
           "None of the above"
         ],
@@ -1452,8 +1524,8 @@
         "sourcePage": 186,
         "stem": "Which one of the following statements is not correct about Gandhian economy?",
         "options": [
-          "He laid emphasis on the economy based on non- violence.",
-          "Centralisation lead to exploitation and inequality, hence centralisation is opponent of formation of non- violent society",
+          "He laid emphasis on the economy based on non-violence.",
+          "Centralisation lead to exploitation and inequality, hence centralisation is opponent of formation of non-violent society",
           "He was not in favour of mechanisation in India",
           "He did not favour mechanisation in U.S.A."
         ],
@@ -1486,7 +1558,7 @@
         "answer": "d",
         "answer_src": "ghanachakra-key",
         "sourcePage": 186,
-        "stem": "According to M.K. Gandhi socio-economic improve- ment of untouchables can be brought about :",
+        "stem": "According to M.K. Gandhi socio-economic improvement of untouchables can be brought about :",
         "options": [
           "By their temple entry",
           "By providing grant-in-aid",
@@ -1540,7 +1612,7 @@
         "answer": "c",
         "answer_src": "ghanachakra-key",
         "sourcePage": 282,
-        "stem": "In which Schedule of the Indian Constitution Anti- defection Law is placed?",
+        "stem": "In which Schedule of the Indian Constitution Anti-defection Law is placed?",
         "options": [
           "Sixth Schedule",
           "Ninth Schedule",
@@ -1684,7 +1756,7 @@
         "answer": "a",
         "answer_src": "ghanachakra-key",
         "sourcePage": 663,
-        "stem": "AProgram that controls a computer's basic functions?",
+        "stem": "A Program that controls a computer's basic functions?",
         "options": [
           "Operating System",
           "Motherboard",
@@ -1843,8 +1915,8 @@
         "exam": "up-lower-subordinate",
         "microTopicId": "gs/environment/climate-change",
         "tag_method": "source",
-        "answer": "d",
-        "answer_src": "ghanachakra-key",
+        "answer": "b",
+        "answer_src": "editorial",
         "sourcePage": 813,
         "stem": "Which one of the following gases is both harmful and beneficial to life on Earth?",
         "options": [
@@ -1886,8 +1958,8 @@
         "options": [
           "Lord Dalhousie - Annexation of Awadh",
           "Lord Dufferin - Establishment of Indian National Congress",
-          "Lord William - Passing of the Charter Act, Bentinck 1833",
-          "Lord Lytton - Beginning of first Anglo- Afghan War"
+          "Lord William Bentinck - Passing of the Charter Act, 1833",
+          "Lord Lytton - Beginning of first Anglo-Afghan War"
         ],
         "session": "Prelims"
       },
@@ -2044,7 +2116,7 @@
         "answer": "b",
         "answer_src": "ghanachakra-key",
         "sourcePage": 404,
-        "stem": "Which of the following have been covered by 73rd Amendment of the Constitution?\n1. Zila Panchayat 2. Kshetra Panchayat\n3. Gram Panchayat 4. Nagar Panchayat Select the correct answer using the code given below: Code :",
+        "stem": "Which of the following have been covered by 73rd Amendment of the Constitution?\n1. Zila Panchayat\n2. Kshetra Panchayat\n3. Gram Panchayat\n4. Nagar Panchayat\nSelect the correct answer using the code given below:",
         "options": [
           "Only 1 and 2",
           "Only 1, 2 and 3",
@@ -2134,14 +2206,38 @@
         "answer": "a",
         "answer_src": "ghanachakra-key",
         "sourcePage": 435,
-        "stem": "Match List – I with List – II and select the correct answer from the code given below : List – I List – II (Tribe) (Region)\nA. Birhor 1. AndamanandNicobarIslands\nB. Bhutia 2. Tamil Nadu\nC. Toda 3. Sikkim\nD. Sentinelese 4. Jharkhand Code : A B C D",
+        "stem": "Match List – I with List – II and select the correct answer from the code given below :",
         "options": [
-          "4 3 2 1",
-          "2 4 1 3",
-          "3 2 4 1",
-          "4 1 3 2"
+          "A B C D: 4 3 2 1",
+          "A B C D: 2 4 1 3",
+          "A B C D: 3 2 4 1",
+          "A B C D: 4 1 3 2"
         ],
-        "session": "Prelims"
+        "session": "Prelims",
+        "table": {
+          "columns": [
+            "List – I (Tribe)",
+            "List – II (Region)"
+          ],
+          "rows": [
+            [
+              "A. Birhor",
+              "1. Andaman and Nicobar Islands"
+            ],
+            [
+              "B. Bhutia",
+              "2. Tamil Nadu"
+            ],
+            [
+              "C. Toda",
+              "3. Sikkim"
+            ],
+            [
+              "D. Sentinelese",
+              "4. Jharkhand"
+            ]
+          ]
+        }
       },
       {
         "id": "up-lower-subordinate-prelims-2013-gc-db81bad1956e92d6",
@@ -2188,14 +2284,38 @@
         "answer": "b",
         "answer_src": "ghanachakra-key",
         "sourcePage": 595,
-        "stem": "Match List - I with List - II and select the correct answer using the codes given below the lists : List - I List - II\nA. Cocoa 1. Ivory Coast\nB. Coffee 2. Kenya\nC. Tea 3. South Africa\nD. Sugarcane 4. Ghana Code : A B C D",
+        "stem": "Match List - I with List - II and select the correct answer using the codes given below the lists :",
         "options": [
-          "3 2 1 4",
-          "4 1 2 3",
-          "1 4 3 2",
-          "2 3 4 1"
+          "A B C D: 3 2 1 4",
+          "A B C D: 4 1 2 3",
+          "A B C D: 1 4 3 2",
+          "A B C D: 2 3 4 1"
         ],
-        "session": "Prelims"
+        "session": "Prelims",
+        "table": {
+          "columns": [
+            "List - I",
+            "List - II"
+          ],
+          "rows": [
+            [
+              "A. Cocoa",
+              "1. Ivory Coast"
+            ],
+            [
+              "B. Coffee",
+              "2. Kenya"
+            ],
+            [
+              "C. Tea",
+              "3. South Africa"
+            ],
+            [
+              "D. Sugarcane",
+              "4. Ghana"
+            ]
+          ]
+        }
       },
       {
         "id": "up-lower-subordinate-prelims-2013-gc-23ee8015fcad0977",
@@ -2422,14 +2542,38 @@
         "answer": "d",
         "answer_src": "ghanachakra-key",
         "sourcePage": 1058,
-        "stem": "Match List - I with List - II and select the correct answer by using the codes given below the lists : List -I List - II\nA. Most urbanized State 1. Delhi\nB. State having largest 2. Arunachal urban population Pradesh\nC. Most densely 3. Maharashtra populated State\nD. Least densely 4. Tamil Nadu populated State Codes : A B C D",
+        "stem": "Match List - I with List - II and select the correct answer by using the codes given below the lists :",
         "options": [
-          "1 2 3 4",
-          "4 3 2 1",
-          "3 2 1 4",
-          "4 3 1 2"
+          "A B C D: 1 2 3 4",
+          "A B C D: 4 3 2 1",
+          "A B C D: 3 2 1 4",
+          "A B C D: 4 3 1 2"
         ],
-        "session": "Prelims"
+        "session": "Prelims",
+        "table": {
+          "columns": [
+            "List - I",
+            "List - II"
+          ],
+          "rows": [
+            [
+              "A. Most urbanized State",
+              "1. Delhi"
+            ],
+            [
+              "B. State having largest urban population",
+              "2. Arunachal Pradesh"
+            ],
+            [
+              "C. Most densely populated State",
+              "3. Maharashtra"
+            ],
+            [
+              "D. Least densely populated State",
+              "4. Tamil Nadu"
+            ]
+          ]
+        }
       },
       {
         "id": "up-lower-subordinate-prelims-2013-gc-7963971a93d4a117",
@@ -2458,12 +2602,12 @@
         "answer": "d",
         "answer_src": "ghanachakra-key",
         "sourcePage": 1066,
-        "stem": "Consider the following statements :\n1. Uttar Pradesh is not known as a State having longest road length in India.\n2. Reserve Bank of India sanctions exchange for import of goods.\n3. Urbanization is characterized by migration of people from rural areas to urban areas.\n4. Indus Project was the joint project of the Labour Departments of India and Canada. Which of these statements are correct ?",
+        "stem": "Consider the following statements :\n1. Uttar Pradesh is not known as a State having longest road length in India.\n2. Reserve Bank of India sanctions exchange for import of goods.\n3. Urbanization is characterized by migration of people from rural areas to urban areas.\n4. Indus Project was the joint project of the Labour Departments of India and Canada.\nWhich of these statements are correct ?",
         "options": [
           "Only 1 and 2",
           "Only 2 and 3",
           "Only 1, 2 and 4",
-          "Only 1, 2 and .3"
+          "Only 1, 2 and 3"
         ],
         "session": "Prelims"
       },
@@ -2563,17 +2707,41 @@
         "exam": "up-lower-subordinate",
         "microTopicId": "gs/geography/minerals-and-energy-resources",
         "tag_method": "source",
-        "answer": "c",
-        "answer_src": "ghanachakra-key",
+        "answer": "d",
+        "answer_src": "editorial",
         "sourcePage": 505,
-        "stem": "Match List-I with List-II and select the correct answer using the codes given below the lists: List- I List- II\nA. Mineral Oil 1. Odisha\nB. Gypsum 2. Karnataka\nC. Gold 3. Gujarat\nD. Bauxite 4. Rajasthan Code : A B C D",
+        "stem": "Match List-I with List-II and select the correct answer using the codes given below the lists:",
         "options": [
-          "3 2 1 4",
-          "2 1 4 3",
-          "4 3 1 2",
-          "3 4 2 1"
+          "A B C D: 3 2 1 4",
+          "A B C D: 2 1 4 3",
+          "A B C D: 4 3 1 2",
+          "A B C D: 3 4 2 1"
         ],
-        "session": "Prelims"
+        "session": "Prelims",
+        "table": {
+          "columns": [
+            "List- I",
+            "List- II"
+          ],
+          "rows": [
+            [
+              "A. Mineral Oil",
+              "1. Odisha"
+            ],
+            [
+              "B. Gypsum",
+              "2. Karnataka"
+            ],
+            [
+              "C. Gold",
+              "3. Gujarat"
+            ],
+            [
+              "D. Bauxite",
+              "4. Rajasthan"
+            ]
+          ]
+        }
       },
       {
         "id": "up-lower-subordinate-prelims-2009-gc-b2090ece0b110450",
@@ -2584,7 +2752,7 @@
         "answer": "a",
         "answer_src": "ghanachakra-key",
         "sourcePage": 28,
-        "stem": "Whobuilt“Gommateshwara”statueat Sravanabelagola?",
+        "stem": "Who built “Gommateshwara” statue at Sravanabelagola?",
         "options": [
           "Chamundraya",
           "Krishan-I",
@@ -2694,7 +2862,7 @@
         "sourcePage": 302,
         "stem": "Which one of the following is not correctly matched?",
         "options": [
-          "Article 23 - Prohibition of traffic in human and forced labour",
+          "Article 23 - Prohibition of traffic in human beings and forced labour",
           "Article 24 - Prohibition of employment of children in factories",
           "Article 26 - Freedom to manage religious affairs",
           "Article 29 - Freedom of establishment and administration of educational institutions by minorities"
@@ -2710,7 +2878,7 @@
         "answer": "d",
         "answer_src": "ghanachakra-key",
         "sourcePage": 313,
-        "stem": "Which one of the following is not correctly matched? Parts of the - Subject Constitution",
+        "stem": "Which one of the following is not correctly matched?\nParts of the Constitution - Subject",
         "options": [
           "Part II - Citizenship",
           "Part III - Fundamental Rights",
@@ -2746,7 +2914,7 @@
         "answer": "b",
         "answer_src": "ghanachakra-key",
         "sourcePage": 388,
-        "stem": "The word ‘National’in Indian National Congress was influenced by-",
+        "stem": "The word ‘National’ in Indian National Congress was influenced by-",
         "options": [
           "Ancient Indian precedents",
           "Reaction against British rule",
@@ -2800,7 +2968,7 @@
         "answer": "c",
         "answer_src": "ghanachakra-key",
         "sourcePage": 426,
-        "stem": "Which of the following options represents correct order of mountain Passes from west to east\nI. Shipki La II. Nathu La\nIII. Bomdi La IV. Lipulekh Code :",
+        "stem": "Which of the following options represents correct order of mountain Passes from west to east\nI. Shipki La\nII. Nathu La\nIII. Bomdi La\nIV. Lipulekh\nCode :",
         "options": [
           "I, II, III, IV",
           "II, III, IV, I",
@@ -2841,7 +3009,7 @@
           "Atlantic Ocean",
           "Ghana",
           "Morocco",
-          "Pacefic Ocean"
+          "Pacific Ocean"
         ],
         "session": "Prelims"
       },
@@ -2874,7 +3042,7 @@
         "sourcePage": 549,
         "stem": "Desert is defined as the area where –",
         "options": [
-          "Temperature remains more than 420 C",
+          "Temperature remains more than 42°C",
           "No plants are found",
           "Annual rain occurs less than 25 cm",
           "Prominence of sand barrows"
@@ -2890,7 +3058,7 @@
         "answer": "b",
         "answer_src": "ghanachakra-key",
         "sourcePage": 557,
-        "stem": "Which of the following countries is trans-Continental?\n1. Laos 2. Georgia\n3. Turkey 4. Tunisia Select the correct answer from the codes given below:",
+        "stem": "Which of the following countries is trans-Continental?\n1. Laos\n2. Georgia\n3. Turkey\n4. Tunisia\nSelect the correct answer from the codes given below:",
         "options": [
           "1 and 2",
           "2 and 3",
@@ -3232,7 +3400,7 @@
         "answer": "b",
         "answer_src": "ghanachakra-key",
         "sourcePage": 6,
-        "stem": "The earliest evidence of agriculture in Indian sub- continent comes from –",
+        "stem": "The earliest evidence of agriculture in Indian sub-continent comes from –",
         "options": [
           "Koldihwa",
           "Lahuradeva",
@@ -3268,7 +3436,7 @@
         "answer": "b",
         "answer_src": "ghanachakra-key",
         "sourcePage": 23,
-        "stem": "Which of the following laid the foundation of idol wor- ship in the country?",
+        "stem": "Which of the following laid the foundation of idol worship in the country?",
         "options": [
           "Jainism",
           "Buddhism",
@@ -3322,7 +3490,7 @@
         "answer": "b",
         "answer_src": "ghanachakra-key",
         "sourcePage": 36,
-        "stem": "Which of the followingAshokan inscriptions is devoted to the principle of religious tolerance completely ?",
+        "stem": "Which of the following Ashokan inscriptions is devoted to the principle of religious tolerance completely ?",
         "options": [
           "Rock edict XIII",
           "Rock edict XII",
@@ -3466,7 +3634,7 @@
         "answer": "d",
         "answer_src": "ghanachakra-key",
         "sourcePage": 77,
-        "stem": "Who was the first Sultan of Delhi to have levied ‘Haqq- i-Sharb’ or irrigation tax ?",
+        "stem": "Who was the first Sultan of Delhi to have levied ‘Haqq-i-Sharb’ or irrigation tax ?",
         "options": [
           "Alauddin Khalji",
           "Ghiyasuddin Tughluq",
@@ -3556,7 +3724,7 @@
         "answer": "d",
         "answer_src": "ghanachakra-key",
         "sourcePage": 150,
-        "stem": "Which of the following newspapers advocated revolutionary terrorism during the period of Indian freedom struggle ?’\n1. Sandhya 2. Yugantar\n3. Kaal Choose the correct answer from the code given below: Code :",
+        "stem": "Which of the following newspapers advocated revolutionary terrorism during the period of Indian freedom struggle ?\n1. Sandhya\n2. Yugantar\n3. Kaal\nChoose the correct answer from the code given below:",
         "options": [
           "1, 2",
           "1, 3",
@@ -3592,14 +3760,38 @@
         "answer": "a",
         "answer_src": "ghanachakra-key",
         "sourcePage": 153,
-        "stem": "Match List-I with List-II and choose the correct answer from the codes given below the Lists:\nList I List II\nA. Abul Kalam Azad 1. Bombay Chronicle\nB. Feroz Shah Mehta 2. Al-Hilal\nC. Annie Besant 3. Young India\nD. Mahatma Gandhi 4. New India Code : A B C D",
+        "stem": "Match List-I with List-II and choose the correct answer from the codes given below the Lists:",
         "options": [
-          "2 1 4 3",
-          "1 2 3 4",
-          "2 1 3 4",
-          "3 2 1 4"
+          "A B C D: 2 1 4 3",
+          "A B C D: 1 2 3 4",
+          "A B C D: 2 1 3 4",
+          "A B C D: 3 2 1 4"
         ],
-        "session": "Prelims"
+        "session": "Prelims",
+        "table": {
+          "columns": [
+            "List I",
+            "List II"
+          ],
+          "rows": [
+            [
+              "A. Abul Kalam Azad",
+              "1. Bombay Chronicle"
+            ],
+            [
+              "B. Feroz Shah Mehta",
+              "2. Al-Hilal"
+            ],
+            [
+              "C. Annie Besant",
+              "3. Young India"
+            ],
+            [
+              "D. Mahatma Gandhi",
+              "4. New India"
+            ]
+          ]
+        }
       },
       {
         "id": "up-lower-subordinate-prelims-2008-gc-ea4e08ad74b9c50b",
@@ -3628,7 +3820,7 @@
         "answer": "d",
         "answer_src": "ghanachakra-key",
         "sourcePage": 163,
-        "stem": "Which of the following pairs do not match? Find your answer with the help of given code:\n1. British India Society - London\n2. East India Association - Calcutta\n3. National Indian Association - London\n4. Indian Association - Bombay Code :",
+        "stem": "Which of the following pairs do not match? Find your answer with the help of given code:\n1. British India Society - London\n2. East India Association - Calcutta\n3. National Indian Association - London\n4. Indian Association - Bombay\nCode :",
         "options": [
           "1 and 2",
           "3 and 4",
@@ -3646,14 +3838,38 @@
         "answer": "d",
         "answer_src": "ghanachakra-key",
         "sourcePage": 164,
-        "stem": "Match the List-I with List-II:\nA. India League 1. Shishir Kumar Ghosh\nB. Indian Association 2. Anand Mohan Bose\nC. India National Liberal 3. Syed Ahmad Khan Federation\nD. United Indian Patriotic 4. Surendranath Association Bannerjee Code : A B C D",
+        "stem": "Match the List-I with List-II:",
         "options": [
-          "1 3 4 2",
-          "2 1 4 3",
-          "3 2 4 1",
-          "1 2 4 3"
+          "A B C D: 1 3 4 2",
+          "A B C D: 2 1 4 3",
+          "A B C D: 3 2 4 1",
+          "A B C D: 1 2 4 3"
         ],
-        "session": "Prelims"
+        "session": "Prelims",
+        "table": {
+          "columns": [
+            "List-I",
+            "List-II"
+          ],
+          "rows": [
+            [
+              "A. India League",
+              "1. Shishir Kumar Ghosh"
+            ],
+            [
+              "B. Indian Association",
+              "2. Anand Mohan Bose"
+            ],
+            [
+              "C. India National Liberal Federation",
+              "3. Syed Ahmad Khan"
+            ],
+            [
+              "D. United Indian Patriotic Association",
+              "4. Surendranath Bannerjee"
+            ]
+          ]
+        }
       },
       {
         "id": "up-lower-subordinate-prelims-2008-gc-9b3637f0fe93f906",
@@ -3722,7 +3938,7 @@
         "options": [
           "He wrote a book ‘Poverty and Un-British Rule in India.’",
           "He worked as a Professor of Gujarati in the University College, London",
-          "Helaidthefoundationofwoman’seducationinBombay",
+          "He laid the foundation of woman’s education in Bombay",
           "He was elected as a member of British Parliament on the ticket of the Conservative Party"
         ],
         "session": "Prelims"
@@ -3794,7 +4010,7 @@
         "options": [
           "24th Amendment",
           "25th Amendment",
-          "42th Amendment",
+          "42nd Amendment",
           "44th Amendment"
         ],
         "session": "Prelims"
@@ -3808,7 +4024,7 @@
         "answer": "b",
         "answer_src": "ghanachakra-key",
         "sourcePage": 286,
-        "stem": "The cardinal features of political system in India are –\n1. It is a democratic republic.\n2. It has a Parliamentary form of government.\n3. The supreme power vests in People of India.\n4. It provides for a unified authority. Select the correct answer from the code given below : Code :",
+        "stem": "The cardinal features of political system in India are –\n1. It is a democratic republic.\n2. It has a Parliamentary form of government.\n3. The supreme power vests in People of India.\n4. It provides for a unified authority.\nSelect the correct answer from the code given below :",
         "options": [
           "1 and 2",
           "1, 2 and 3",
@@ -3916,7 +4132,7 @@
         "answer": "d",
         "answer_src": "ghanachakra-key",
         "sourcePage": 503,
-        "stem": "To insulate the country from disruptions in supply of crude oil, India has established \"India Strategic\nPetroleumReservesLtd\".Itwillconstructunderground storages at three places. Identify the place which has not been selected for the purpose.",
+        "stem": "To insulate the country from disruptions in supply of crude oil, India has established \"India Strategic Petroleum Reserves Ltd\". It will construct underground storages at three places. Identify the place which has not been selected for the purpose.",
         "options": [
           "Visakhapatnam",
           "Mangalore",
@@ -3934,14 +4150,38 @@
         "answer": "c",
         "answer_src": "ghanachakra-key",
         "sourcePage": 516,
-        "stem": "Match List-I with List-II and select the correct answer using the codes given below the lists: List- I List- II\nA. Brajraj Nagar 1. Cement\nB. Kaimur 2. Fertilizer\nC. Haldia 3. Petrochemical\nD. Phulpur 4. Paper Code : A B C D",
+        "stem": "Match List-I with List-II and select the correct answer using the codes given below the lists:",
         "options": [
-          "1 2 3 4",
-          "3 4 1 2",
-          "4 1 3 2",
-          "4 3 2 1"
+          "A B C D: 1 2 3 4",
+          "A B C D: 3 4 1 2",
+          "A B C D: 4 1 3 2",
+          "A B C D: 4 3 2 1"
         ],
-        "session": "Prelims"
+        "session": "Prelims",
+        "table": {
+          "columns": [
+            "List- I",
+            "List- II"
+          ],
+          "rows": [
+            [
+              "A. Brajraj Nagar",
+              "1. Cement"
+            ],
+            [
+              "B. Kaimur",
+              "2. Fertilizer"
+            ],
+            [
+              "C. Haldia",
+              "3. Petrochemical"
+            ],
+            [
+              "D. Phulpur",
+              "4. Paper"
+            ]
+          ]
+        }
       },
       {
         "id": "up-lower-subordinate-prelims-2008-gc-526409d177a3be9a",
@@ -4024,14 +4264,38 @@
         "answer": "b",
         "answer_src": "ghanachakra-key",
         "sourcePage": 619,
-        "stem": "Match List-I with List-II and select the correct answer using the codes given below the lists. List - I List - II\nA. Cusec 1. Pressure\nB. Byte 2.IntensityofEarthquake\nC. Richter 3. Rate of flow\nD. Bar 4. Computer Code : A B C D",
+        "stem": "Match List-I with List-II and select the correct answer using the codes given below the lists.",
         "options": [
-          "1 2 3 4",
-          "3 4 2 1",
-          "4 3 2 1",
-          "3 4 1 2"
+          "A B C D: 1 2 3 4",
+          "A B C D: 3 4 2 1",
+          "A B C D: 4 3 2 1",
+          "A B C D: 3 4 1 2"
         ],
-        "session": "Prelims"
+        "session": "Prelims",
+        "table": {
+          "columns": [
+            "List - I",
+            "List - II"
+          ],
+          "rows": [
+            [
+              "A. Cusec",
+              "1. Pressure"
+            ],
+            [
+              "B. Byte",
+              "2. Intensity of Earthquake"
+            ],
+            [
+              "C. Richter",
+              "3. Rate of flow"
+            ],
+            [
+              "D. Bar",
+              "4. Computer"
+            ]
+          ]
+        }
       },
       {
         "id": "up-lower-subordinate-prelims-2008-gc-1d3411f4d23a6601",
@@ -4309,10 +4573,10 @@
         "exam": "up-lower-subordinate",
         "microTopicId": "gs/ancient-history/prehistoric-cultures-and-sites",
         "tag_method": "source",
-        "answer": "b",
-        "answer_src": "ghanachakra-key",
+        "answer": "c",
+        "answer_src": "editorial",
         "sourcePage": 6,
-        "stem": "The earliest evidence of agriculture in Indian sub- continent comes from –",
+        "stem": "The earliest evidence of agriculture in Indian subcontinent comes from –",
         "options": [
           "Koldihwa",
           "Lahuradeva",
@@ -4798,7 +5062,7 @@
         "answer": "b",
         "answer_src": "ghanachakra-key",
         "sourcePage": 334,
-        "stem": "The first Speaker against whom a Motion of No- confidence was moved in the Lok Sabha was –",
+        "stem": "The first Speaker against whom a Motion of No-confidence was moved in the Lok Sabha was –",
         "options": [
           "B.R. Jakhad",
           "G.V. Mavalankar",
@@ -5464,7 +5728,7 @@
         "answer": "b",
         "answer_src": "ghanachakra-key",
         "sourcePage": 820,
-        "stem": "Which of the following is not true about chlorofluoro- carbon?",
+        "stem": "Which of the following is not true about chlorofluorocarbon?",
         "options": [
           "It is used as a refrigerant.",
           "Is not responsible for the greenhouse effect",
@@ -5482,7 +5746,7 @@
         "answer": "d",
         "answer_src": "ghanachakra-key",
         "sourcePage": 843,
-        "stem": "Which of the following energy source is most eco- friendly?",
+        "stem": "Which of the following energy source is most eco-friendly?",
         "options": [
           "Petroleum Product",
           "Forest Product",
@@ -5515,8 +5779,8 @@
         "exam": "up-lower-subordinate",
         "microTopicId": "gs/economics/inflation",
         "tag_method": "source",
-        "answer": "c",
-        "answer_src": "ghanachakra-key",
+        "answer": "b",
+        "answer_src": "editorial",
         "sourcePage": 932,
         "stem": "The most common measure of estimating inflation in India is :",
         "options": [
@@ -5590,14 +5854,38 @@
         "answer": "c",
         "answer_src": "ghanachakra-key",
         "sourcePage": 86,
-        "stem": "Match List-I with List -II and select the correct answer by using the codes given below :\nList-I List-II\nA. Battle of Plassey 1. 261 BC\nB. Battle of Kalinga 2. 1576 AD\nC. Battle of Haldighati 3. 1192 AD\nD. Battle of Tarain 4. 1757 AD Code: A B C D",
+        "stem": "Match List-I with List-II and select the correct answer by using the codes given below :",
         "options": [
-          "1 2 3 4",
-          "2 1 3 4",
-          "4 1 2 3",
-          "3 4 1 2"
+          "A B C D: 1 2 3 4",
+          "A B C D: 2 1 3 4",
+          "A B C D: 4 1 2 3",
+          "A B C D: 3 4 1 2"
         ],
-        "session": "Prelims"
+        "session": "Prelims",
+        "table": {
+          "columns": [
+            "List-I",
+            "List-II"
+          ],
+          "rows": [
+            [
+              "A. Battle of Plassey",
+              "1. 261 BC"
+            ],
+            [
+              "B. Battle of Kalinga",
+              "2. 1576 AD"
+            ],
+            [
+              "C. Battle of Haldighati",
+              "3. 1192 AD"
+            ],
+            [
+              "D. Battle of Tarain",
+              "4. 1757 AD"
+            ]
+          ]
+        }
       },
       {
         "id": "up-lower-subordinate-prelims-2003-gc-e4c3560744d1d910",
@@ -5644,14 +5932,38 @@
         "answer": "d",
         "answer_src": "ghanachakra-key",
         "sourcePage": 152,
-        "stem": "Match list-I with List-II and select the correct answer from the codes given below:\nList-I List-II (Newspapers) (Editors)\nA. Hindu 1. Dadabhai Nauroji\nB. Sudharak 2. Gopal Krishna Gokhale\nC. Voice of India 3. G. Subramaniya Iyer\nD. Bengalee 4. Surendra Nath Banerjee Code: A B C D",
+        "stem": "Match List-I with List-II and select the correct answer from the codes given below:",
         "options": [
-          "1 2 3 4",
-          "1 3 2 4",
-          "2 3 1 4",
-          "3 2 1 4"
+          "A B C D: 1 2 3 4",
+          "A B C D: 1 3 2 4",
+          "A B C D: 2 3 1 4",
+          "A B C D: 3 2 1 4"
         ],
-        "session": "Prelims"
+        "session": "Prelims",
+        "table": {
+          "columns": [
+            "List-I (Newspapers)",
+            "List-II (Editors)"
+          ],
+          "rows": [
+            [
+              "A. Hindu",
+              "1. Dadabhai Nauroji"
+            ],
+            [
+              "B. Sudharak",
+              "2. Gopal Krishna Gokhale"
+            ],
+            [
+              "C. Voice of India",
+              "3. G. Subramaniya Iyer"
+            ],
+            [
+              "D. Bengalee",
+              "4. Surendra Nath Banerjee"
+            ]
+          ]
+        }
       },
       {
         "id": "up-lower-subordinate-prelims-2003-gc-7c901a8f8eea9612",
@@ -5752,7 +6064,7 @@
         "answer": "c",
         "answer_src": "ghanachakra-key",
         "sourcePage": 410,
-        "stem": "World’s main languages are –\n(1) Chinese\n(2) English\n(3) Hindi\n(4) Spanish Which one of the given languages is not an official language of United Nations, choose correct answer using code below – Code:",
+        "stem": "World’s main languages are –\n(1) Chinese\n(2) English\n(3) Hindi\n(4) Spanish\nWhich one of the given languages is not an official language of United Nations, choose correct answer using code below –",
         "options": [
           "Chinese",
           "English",
@@ -5914,7 +6226,7 @@
         "answer": "d",
         "answer_src": "ghanachakra-key",
         "sourcePage": 850,
-        "stem": "Which of the following is the reason behind the maxi- mum noise pollution?",
+        "stem": "Which of the following is the reason behind the maximum noise pollution?",
         "options": [
           "Heavy Traffic",
           "Election Meetings",
@@ -5932,7 +6244,7 @@
         "answer": "a",
         "answer_src": "ghanachakra-key",
         "sourcePage": 911,
-        "stem": "Consider the following budget deficits of Central Government :\n1. Primary deficit\n2. Fiscal deficit\n3. Revenue deficit The correct descending order of their values is : Code :",
+        "stem": "Consider the following budget deficits of Central Government :\n1. Primary deficit\n2. Fiscal deficit\n3. Revenue deficit\nThe correct descending order of their values is :",
         "options": [
           "2, 3, 1",
           "1, 2, 3",
@@ -6004,7 +6316,7 @@
         "answer": "d",
         "answer_src": "ghanachakra-key",
         "sourcePage": 1055,
-        "stem": "Which of the following statements is correct according to the Census 2001?\nI. Total urban population of India is 285 million.\nII. Contribution of urban population in the total population of India is 27.78 percent.\nIII. Urban population of India is more than the total population of USA.\nIV. Indian urbanization is basically self-reliant urbanization. Select the correct answer from the codes given below: Codes :",
+        "stem": "Which of the following statements is correct according to the Census 2001?\nI. Total urban population of India is 285 million.\nII. Contribution of urban population in the total population of India is 27.78 percent.\nIII. Urban population of India is more than the total population of USA.\nIV. Indian urbanization is basically self-reliant urbanization.\nSelect the correct answer from the codes given below:",
         "options": [
           "I And II",
           "II and III",
@@ -6022,7 +6334,7 @@
         "answer": "c",
         "answer_src": "ghanachakra-key",
         "sourcePage": 1065,
-        "stem": "Which of the following metros has the highest sex- ratio?",
+        "stem": "Which of the following metros has the highest sex-ratio?",
         "options": [
           "Mumbai",
           "Kolkata",
@@ -6130,14 +6442,38 @@
         "answer": "b",
         "answer_src": "ghanachakra-key",
         "sourcePage": 64,
-        "stem": "Match the List- I with List- II and select the correct answer using the codes given below the lists:\nList-I List-II\nA. Sarvavarma 1. Mitakshara\nB. Sudraka 2. Rajtarangini\nC. Vigyaneshwara 3. Mrichchhakatikam\nD. Kalhana 4. Katantra Code : A B C D",
+        "stem": "Match List-I with List-II and select the correct answer using the codes given below the lists:",
         "options": [
-          "3 4 2 1",
-          "4 3 1 2",
-          "2 1 4 3",
-          "4 2 1 3"
+          "A B C D: 3 4 2 1",
+          "A B C D: 4 3 1 2",
+          "A B C D: 2 1 4 3",
+          "A B C D: 4 2 1 3"
         ],
-        "session": "Prelims"
+        "session": "Prelims",
+        "table": {
+          "columns": [
+            "List-I",
+            "List-II"
+          ],
+          "rows": [
+            [
+              "A. Sarvavarma",
+              "1. Mitakshara"
+            ],
+            [
+              "B. Sudraka",
+              "2. Rajtarangini"
+            ],
+            [
+              "C. Vigyaneshwara",
+              "3. Mrichchhakatikam"
+            ],
+            [
+              "D. Kalhana",
+              "4. Katantra"
+            ]
+          ]
+        }
       },
       {
         "id": "up-lower-subordinate-prelims-2002-gc-ebbaef5d1d9e124c",
@@ -6166,7 +6502,7 @@
         "answer": "c",
         "answer_src": "ghanachakra-key",
         "sourcePage": 68,
-        "stem": "Which were the three dynasties who were engaged in a Tripartite struggle for Kannauj?\n1. Chola 2. Pala\n3. Gurjara 4. Rashtrakuta\nChoose the correct answer from the codes given below :",
+        "stem": "Which were the three dynasties who were engaged in a Tripartite struggle for Kannauj?\n1. Chola\n2. Pala\n3. Gurjara\n4. Rashtrakuta\nChoose the correct answer from the codes given below :",
         "options": [
           "1, 2, 3",
           "1, 2, 4",
@@ -6202,7 +6538,7 @@
         "answer": "b",
         "answer_src": "ghanachakra-key",
         "sourcePage": 85,
-        "stem": "What is the sequence of arrival of these travellers ?\n1. Ibn Battuta 2. Tavernier\n3. Al-Biruni 4. Manucci Code :",
+        "stem": "What is the sequence of arrival of these travellers ?\n1. Ibn Battuta\n2. Tavernier\n3. Al-Biruni\n4. Manucci",
         "options": [
           "1, 2, 3, 4",
           "3, 1, 2, 4",
@@ -6220,14 +6556,38 @@
         "answer": "c",
         "answer_src": "ghanachakra-key",
         "sourcePage": 86,
-        "stem": "Match List-I with List -II and select the correct answer by using the codes given below :\nList-I List-II\nA. Battle of Plassey 1. 261 BC\nB. Battle of Kalinga 2. 1576 AD\nC. Battle of Haldighati 3. 1192 AD\nD. Battle of Tarain 4. 1757 AD Code: A B C D",
+        "stem": "Match List-I with List-II and select the correct answer by using the codes given below :",
         "options": [
-          "1 2 3 4",
-          "2 1 3 4",
-          "4 1 2 3",
-          "3 4 1 2"
+          "A B C D: 1 2 3 4",
+          "A B C D: 2 1 3 4",
+          "A B C D: 4 1 2 3",
+          "A B C D: 3 4 1 2"
         ],
-        "session": "Prelims"
+        "session": "Prelims",
+        "table": {
+          "columns": [
+            "List-I",
+            "List-II"
+          ],
+          "rows": [
+            [
+              "A. Battle of Plassey",
+              "1. 261 BC"
+            ],
+            [
+              "B. Battle of Kalinga",
+              "2. 1576 AD"
+            ],
+            [
+              "C. Battle of Haldighati",
+              "3. 1192 AD"
+            ],
+            [
+              "D. Battle of Tarain",
+              "4. 1757 AD"
+            ]
+          ]
+        }
       },
       {
         "id": "up-lower-subordinate-prelims-2002-gc-f1a6e11ffb56c4ca",
@@ -6274,7 +6634,7 @@
         "answer": "b",
         "answer_src": "ghanachakra-key",
         "sourcePage": 113,
-        "stem": "Arrange the chronological order of the following options and find out the correct answer with the help of the given codes :\n1. Ahilya Bai 2. Durgawati\n3. Padmini 4. Tara Bai Code :",
+        "stem": "Arrange the chronological order of the following options and find out the correct answer with the help of the given codes :\n1. Ahilya Bai\n2. Durgawati\n3. Padmini\n4. Tara Bai",
         "options": [
           "1, 2, 3, 4",
           "3, 2, 4, 1",
@@ -6328,14 +6688,38 @@
         "answer": "d",
         "answer_src": "ghanachakra-key",
         "sourcePage": 152,
-        "stem": "Match list-I with List-II and select the correct answer from the codes given below:\nList-I List-II (Newspapers) (Editors)\nA. Hindu 1. Dadabhai Nauroji\nB. Sudharak 2. Gopal Krishna Gokhale\nC. Voice of India 3. G. Subramaniya Iyer\nD. Bengalee 4. Surendra Nath Banerjee Code: A B C D",
+        "stem": "Match List-I with List-II and select the correct answer from the codes given below:",
         "options": [
-          "1 2 3 4",
-          "1 3 2 4",
-          "2 3 1 4",
-          "3 2 1 4"
+          "A B C D: 1 2 3 4",
+          "A B C D: 1 3 2 4",
+          "A B C D: 2 3 1 4",
+          "A B C D: 3 2 1 4"
         ],
-        "session": "Prelims"
+        "session": "Prelims",
+        "table": {
+          "columns": [
+            "List-I (Newspapers)",
+            "List-II (Editors)"
+          ],
+          "rows": [
+            [
+              "A. Hindu",
+              "1. Dadabhai Nauroji"
+            ],
+            [
+              "B. Sudharak",
+              "2. Gopal Krishna Gokhale"
+            ],
+            [
+              "C. Voice of India",
+              "3. G. Subramaniya Iyer"
+            ],
+            [
+              "D. Bengalee",
+              "4. Surendra Nath Banerjee"
+            ]
+          ]
+        }
       },
       {
         "id": "up-lower-subordinate-prelims-2002-gc-7c901a8f8eea9612",
@@ -6418,14 +6802,38 @@
         "answer": "a",
         "answer_src": "ghanachakra-key",
         "sourcePage": 261,
-        "stem": "Match the following : (A) Kuchipudi (1) Orissa (B) Bharatnatyam (2) Uttar Pradesh (C) Kathak (3) Tamil Nadu (D) Odissi (4) Andhra Pradesh Code : A B C D",
+        "stem": "Match the following :",
         "options": [
-          "4 3 2 1",
-          "3 4 1 2",
-          "2 1 4 3",
-          "3 1 4 2"
+          "A B C D: 4 3 2 1",
+          "A B C D: 3 4 1 2",
+          "A B C D: 2 1 4 3",
+          "A B C D: 3 1 4 2"
         ],
-        "session": "Prelims"
+        "session": "Prelims",
+        "table": {
+          "columns": [
+            "List-I",
+            "List-II"
+          ],
+          "rows": [
+            [
+              "A. Kuchipudi",
+              "1. Orissa"
+            ],
+            [
+              "B. Bharatnatyam",
+              "2. Uttar Pradesh"
+            ],
+            [
+              "C. Kathak",
+              "3. Tamil Nadu"
+            ],
+            [
+              "D. Odissi",
+              "4. Andhra Pradesh"
+            ]
+          ]
+        }
       },
       {
         "id": "up-lower-subordinate-prelims-2002-gc-e84b0e385b0c41f8",
@@ -6436,14 +6844,42 @@
         "answer": "a",
         "answer_src": "ghanachakra-key",
         "sourcePage": 276,
-        "stem": "Match List-I with List-II and select the correct answer using the code given below the lists:\nList-I (Article of the Constitution)\nA. Article 54 B. Article 75\nC. Article 155 D. Article 164\nList-II (Content)\n1. Election of the President of India\n2. Appointment of the Prime Minister and cabinet\n3. Appointment of the Governor of State\n4. Appointment of the Chief Minister and Council of Ministers of a State\n5. Composition of Legislative Assemblies Code : A B C D",
+        "stem": "Match List-I with List-II and select the correct answer using the code given below the lists:",
         "options": [
-          "1 2 3 4",
-          "1 2 4 5",
-          "2 1 3 5",
-          "2 1 4 3"
+          "A B C D: 1 2 3 4",
+          "A B C D: 1 2 4 5",
+          "A B C D: 2 1 3 5",
+          "A B C D: 2 1 4 3"
         ],
-        "session": "Prelims"
+        "session": "Prelims",
+        "table": {
+          "columns": [
+            "List-I (Article of the Constitution)",
+            "List-II (Content)"
+          ],
+          "rows": [
+            [
+              "A. Article 54",
+              "1. Election of the President of India"
+            ],
+            [
+              "B. Article 75",
+              "2. Appointment of the Prime Minister and cabinet"
+            ],
+            [
+              "C. Article 155",
+              "3. Appointment of the Governor of State"
+            ],
+            [
+              "D. Article 164",
+              "4. Appointment of the Chief Minister and Council of Ministers of a State"
+            ],
+            [
+              "",
+              "5. Composition of Legislative Assemblies"
+            ]
+          ]
+        }
       },
       {
         "id": "up-lower-subordinate-prelims-2002-gc-64fd6529b5f1ebdd",
@@ -6562,7 +6998,7 @@
         "answer": "c",
         "answer_src": "ghanachakra-key",
         "sourcePage": 410,
-        "stem": "World’s main languages are –\n(1) Chinese\n(2) English\n(3) Hindi\n(4) Spanish Which one of the given languages is not an official language of United Nations, choose correct answer using code below – Code:",
+        "stem": "World’s main languages are –\n1. Chinese\n2. English\n3. Hindi\n4. Spanish\nWhich one of the given languages is not an official language of United Nations, choose correct answer using code below –",
         "options": [
           "Chinese",
           "English",
@@ -6580,7 +7016,7 @@
         "answer": "d",
         "answer_src": "ghanachakra-key",
         "sourcePage": 412,
-        "stem": "Which among the following is/are correct : High Courts hold their office till the age of 62 years.\n2. Apolitical party, which has been recognized in four or more states, is national party.\n3. The speaker of the Lok Sabha decides whether a Bills is a Money Bill or not.\n4. Cognizable offence is an offence, for which one can be arrested without any warrant.",
+        "stem": "Which among the following is/are correct :\n1. High Courts hold their office till the age of 62 years.\n2. A political party, which has been recognized in four or more states, is national party.\n3. The speaker of the Lok Sabha decides whether a Bills is a Money Bill or not.\n4. Cognizable offence is an offence, for which one can be arrested without any warrant.",
         "options": [
           "1 and 2",
           "1 and 3",
@@ -6670,7 +7106,7 @@
         "answer": "a",
         "answer_src": "ghanachakra-key",
         "sourcePage": 428,
-        "stem": "Which of the following city is/are located on western coast of India.\n1. Janjira 2. Udupi\n3. Auroville 4. Tuticorin Code :",
+        "stem": "Which of the following city is/are located on western coast of India.\n1. Janjira\n2. Udupi\n3. Auroville\n4. Tuticorin",
         "options": [
           "1 and 2",
           "2 and 3",
@@ -6688,14 +7124,38 @@
         "answer": "b",
         "answer_src": "ghanachakra-key",
         "sourcePage": 434,
-        "stem": "Match List-I with List-II and select the correct answer from the code given below:\nList-I List –II (Tribe) (Habitat)\nA. Bhil 1. Sikkim\nB. Santhal 2. Uttarakhand\nC. Raji 3. Jharkhand\nD. Lepcha 4. Rajasthan. Code : A B C D",
+        "stem": "Match List-I with List-II and select the correct answer from the code given below:",
         "options": [
-          "1 2 3 4",
-          "4 3 2 1",
-          "4 2 3 1",
-          "3 4 1 2"
+          "A B C D: 1 2 3 4",
+          "A B C D: 4 3 2 1",
+          "A B C D: 4 2 3 1",
+          "A B C D: 3 4 1 2"
         ],
-        "session": "Prelims"
+        "session": "Prelims",
+        "table": {
+          "columns": [
+            "List-I (Tribe)",
+            "List-II (Habitat)"
+          ],
+          "rows": [
+            [
+              "A. Bhil",
+              "1. Sikkim"
+            ],
+            [
+              "B. Santhal",
+              "2. Uttarakhand"
+            ],
+            [
+              "C. Raji",
+              "3. Jharkhand"
+            ],
+            [
+              "D. Lepcha",
+              "4. Rajasthan"
+            ]
+          ]
+        }
       },
       {
         "id": "up-lower-subordinate-prelims-2002-gc-abc1da3a0f32ed4d",
@@ -6706,14 +7166,38 @@
         "answer": "b",
         "answer_src": "ghanachakra-key",
         "sourcePage": 435,
-        "stem": "Match List –I with List –II and select the correct answer from code given below:\nList-I List-II Tribe Habitat\nA. Jaunsari 1. Jharkhand\nB. Santhal 2. Madhya Pradesh\nC. Bhil 3. Uttarakhand\nD. Lepcha 4. Sikkim. Code : A B C D",
+        "stem": "Match List-I with List-II and select the correct answer from code given below:",
         "options": [
-          "1 2 3 4",
-          "3 1 2 4",
-          "1 3 4 2",
-          "4 3 2 1"
+          "A B C D: 1 2 3 4",
+          "A B C D: 3 1 2 4",
+          "A B C D: 1 3 4 2",
+          "A B C D: 4 3 2 1"
         ],
-        "session": "Prelims"
+        "session": "Prelims",
+        "table": {
+          "columns": [
+            "List-I (Tribe)",
+            "List-II (Habitat)"
+          ],
+          "rows": [
+            [
+              "A. Jaunsari",
+              "1. Jharkhand"
+            ],
+            [
+              "B. Santhal",
+              "2. Madhya Pradesh"
+            ],
+            [
+              "C. Bhil",
+              "3. Uttarakhand"
+            ],
+            [
+              "D. Lepcha",
+              "4. Sikkim"
+            ]
+          ]
+        }
       },
       {
         "id": "up-lower-subordinate-prelims-2002-gc-202225192c2fbceb",
@@ -6724,7 +7208,7 @@
         "answer": "a",
         "answer_src": "ghanachakra-key",
         "sourcePage": 441,
-        "stem": "Which of the following quays of Indian rivers have water deficiency ? Select the correct answer using codes given below.\n(1) Sabarmati (2) Tapti\n(3) Krishna (4) Cauvery Code:",
+        "stem": "Which of the following quays of Indian rivers have water deficiency ? Select the correct answer using codes given below.\n1. Sabarmati\n2. Tapti\n3. Krishna\n4. Cauvery",
         "options": [
           "1 and 2",
           "2 and 3",
@@ -7030,14 +7514,38 @@
         "answer": "b",
         "answer_src": "ghanachakra-key",
         "sourcePage": 677,
-        "stem": "Match List-I with List-II and select the correct answer using the codes given below.\nList-I List- II\nA. Prithvi 1. Multi-barrel rocket launcher\nB. Trishul 2. A remote operated battlefield inspection vehicle\nC. Pinaka 3. Surface-to-surface missile\nD. Nishant 4. Surface to Air Missile\nCode : A B C D",
+        "stem": "Match List-I with List-II and select the correct answer using the codes given below.",
         "options": [
-          "1 2 3 4",
-          "3 4 1 2",
-          "3 4 2 1",
-          "2 3 4 1"
+          "A B C D: 1 2 3 4",
+          "A B C D: 3 4 1 2",
+          "A B C D: 3 4 2 1",
+          "A B C D: 2 3 4 1"
         ],
-        "session": "Prelims"
+        "session": "Prelims",
+        "table": {
+          "columns": [
+            "List-I",
+            "List-II"
+          ],
+          "rows": [
+            [
+              "A. Prithvi",
+              "1. Multi-barrel rocket launcher"
+            ],
+            [
+              "B. Trishul",
+              "2. A remote operated battlefield inspection vehicle"
+            ],
+            [
+              "C. Pinaka",
+              "3. Surface-to-surface missile"
+            ],
+            [
+              "D. Nishant",
+              "4. Surface to Air Missile"
+            ]
+          ]
+        }
       },
       {
         "id": "up-lower-subordinate-prelims-2002-gc-46b8e24fbcbb9c05",
@@ -7048,14 +7556,38 @@
         "answer": "d",
         "answer_src": "ghanachakra-key",
         "sourcePage": 694,
-        "stem": "Match List-I with List-II and select the correct answer using the codes given below the lists :\nList-I List-II\nA. Best conductor of 1. Gold heat and electricity\nB. Metal found in highest 2. Lead amount\nC. Most flexible metal and able 3. Aluminium to increase by bang\nD. Minimum heat conducting 4. Silver Codes : A B C D",
+        "stem": "Match List-I with List-II and select the correct answer using the codes given below the lists :",
         "options": [
-          "1 3 2 4",
-          "2 3 4 1",
-          "3 2 4 1",
-          "4 3 1 2"
+          "A B C D: 1 3 2 4",
+          "A B C D: 2 3 4 1",
+          "A B C D: 3 2 4 1",
+          "A B C D: 4 3 1 2"
         ],
-        "session": "Prelims"
+        "session": "Prelims",
+        "table": {
+          "columns": [
+            "List-I",
+            "List-II"
+          ],
+          "rows": [
+            [
+              "A. Best conductor of heat and electricity",
+              "1. Gold"
+            ],
+            [
+              "B. Metal found in highest amount",
+              "2. Lead"
+            ],
+            [
+              "C. Most flexible metal and able to increase by bang",
+              "3. Aluminium"
+            ],
+            [
+              "D. Minimum heat conducting",
+              "4. Silver"
+            ]
+          ]
+        }
       },
       {
         "id": "up-lower-subordinate-prelims-2002-gc-f12ea39eeacafb4b",
@@ -7084,14 +7616,38 @@
         "answer": "b",
         "answer_src": "ghanachakra-key",
         "sourcePage": 701,
-        "stem": "Match the following lists by using codes given below. Select the correct answer?\nList-I List - II\nA. Washing soda 1. Sodium Hydroxide\nB. Caustic soda 2. Copper Sulphate\nC. Neela thotha 3. Sodium Thiosulphate\nD. Hypo 4. Sodium Carbonate Code : A B C D",
+        "stem": "Match the following lists by using codes given below. Select the correct answer?",
         "options": [
-          "1 3 4 2",
-          "4 1 2 3",
-          "4 2 3 1",
-          "3 2 1 4"
+          "A B C D: 1 3 4 2",
+          "A B C D: 4 1 2 3",
+          "A B C D: 4 2 3 1",
+          "A B C D: 3 2 1 4"
         ],
-        "session": "Prelims"
+        "session": "Prelims",
+        "table": {
+          "columns": [
+            "List-I",
+            "List-II"
+          ],
+          "rows": [
+            [
+              "A. Washing soda",
+              "1. Sodium Hydroxide"
+            ],
+            [
+              "B. Caustic soda",
+              "2. Copper Sulphate"
+            ],
+            [
+              "C. Neela thotha",
+              "3. Sodium Thiosulphate"
+            ],
+            [
+              "D. Hypo",
+              "4. Sodium Carbonate"
+            ]
+          ]
+        }
       },
       {
         "id": "up-lower-subordinate-prelims-2002-gc-6b0506008e68533a",
@@ -7102,7 +7658,7 @@
         "answer": "d",
         "answer_src": "ghanachakra-key",
         "sourcePage": 713,
-        "stem": "Which of the following is correctly matched?\nList-I List - II\n1. Biogas - Insecticide\n2. Electrocardiography - Heart disorder\n3. D.D.T. - Cow-dung\n4. Nicotine - Tobacco Code :",
+        "stem": "Which of the following is correctly matched?\n1. Biogas - Insecticide\n2. Electrocardiography - Heart disorder\n3. D.D.T. - Cow-dung\n4. Nicotine - Tobacco",
         "options": [
           "1, 2 and 4",
           "2, 3 and 4",
@@ -7138,14 +7694,38 @@
         "answer": "b",
         "answer_src": "ghanachakra-key",
         "sourcePage": 737,
-        "stem": "Match List- I with List- II and select the correct answer from the code given below the lists :\nList I List II\nA. Retinol 1. Pernicious anaemia\nB. Tocopherol 2. Mental illness\nC. Cyanocobalamin 3. Conjunctivitis\nD. Pyridoxine 4. Sterility/infertility Code : A B C D",
+        "stem": "Match List-I with List-II and select the correct answer from the code given below the lists :",
         "options": [
-          "1 2 3 4",
-          "3 4 1 2",
-          "4 3 2 1",
-          "3 4 2 1"
+          "A B C D: 1 2 3 4",
+          "A B C D: 3 4 1 2",
+          "A B C D: 4 3 2 1",
+          "A B C D: 3 4 2 1"
         ],
-        "session": "Prelims"
+        "session": "Prelims",
+        "table": {
+          "columns": [
+            "List-I",
+            "List-II"
+          ],
+          "rows": [
+            [
+              "A. Retinol",
+              "1. Pernicious anaemia"
+            ],
+            [
+              "B. Tocopherol",
+              "2. Mental illness"
+            ],
+            [
+              "C. Cyanocobalamin",
+              "3. Conjunctivitis"
+            ],
+            [
+              "D. Pyridoxine",
+              "4. Sterility/infertility"
+            ]
+          ]
+        }
       },
       {
         "id": "up-lower-subordinate-prelims-2002-gc-c2aef6c6353c1126",
@@ -7189,8 +7769,8 @@
         "exam": "up-lower-subordinate",
         "microTopicId": "gs/science-tech/diseases",
         "tag_method": "source",
-        "answer": "b",
-        "answer_src": "ghanachakra-key",
+        "answer": "a",
+        "answer_src": "editorial",
         "sourcePage": 767,
         "stem": "Which one among these is related to the deficiency of potassium ?",
         "options": [
@@ -7246,7 +7826,7 @@
         "answer": "a",
         "answer_src": "ghanachakra-key",
         "sourcePage": 833,
-        "stem": "Considerthe following statements and select the correct answer from codes given below –\n1. Similipal National Park is situated in Odisha.\n2. Thailand was known as Siam during ancient time.\n3. Astadiggajas was the gem of the court of Shivaji\n4. Astachap was a group of devotees who were a disciple of Adi Shankara. Codes :",
+        "stem": "Consider the following statements and select the correct answer from codes given below –\n1. Similipal National Park is situated in Odisha.\n2. Thailand was known as Siam during ancient time.\n3. Astadiggajas was the gem of the court of Shivaji\n4. Astachap was a group of devotees who were a disciple of Adi Shankara.",
         "options": [
           "1 and 2",
           "2 and 3",
@@ -7264,7 +7844,7 @@
         "answer": "a",
         "answer_src": "ghanachakra-key",
         "sourcePage": 911,
-        "stem": "Consider the following budget deficits of Central Government :\n1. Primary deficit\n2. Fiscal deficit\n3. Revenue deficit The correct descending order of their values is : Code :",
+        "stem": "Consider the following budget deficits of Central Government :\n1. Primary deficit\n2. Fiscal deficit\n3. Revenue deficit\nThe correct descending order of their values is :",
         "options": [
           "2, 3, 1",
           "1, 2, 3",
@@ -7354,7 +7934,7 @@
         "answer": "d",
         "answer_src": "ghanachakra-key",
         "sourcePage": 1055,
-        "stem": "Which of the following statements is correct according to the Census 2001?\nI. Total urban population of India is 285 million.\nII. Contribution of urban population in the total population of India is 27.78 percent.\nIII. Urban population of India is more than the total population of USA.\nIV. Indian urbanization is basically self-reliant urbanization. Select the correct answer from the codes given below: Codes :",
+        "stem": "Which of the following statements is correct according to the Census 2001?\nI. Total urban population of India is 285 million.\nII. Contribution of urban population in the total population of India is 27.78 percent.\nIII. Urban population of India is more than the total population of USA.\nIV. Indian urbanization is basically self-reliant urbanization.\nSelect the correct answer from the codes given below:",
         "options": [
           "I And II",
           "II and III",
@@ -7372,7 +7952,7 @@
         "answer": "c",
         "answer_src": "ghanachakra-key",
         "sourcePage": 1065,
-        "stem": "Which of the following metros has the highest sex- ratio?",
+        "stem": "Which of the following metros has the highest sex-ratio?",
         "options": [
           "Mumbai",
           "Kolkata",
@@ -7444,14 +8024,38 @@
         "answer": "b",
         "answer_src": "ghanachakra-key",
         "sourcePage": 737,
-        "stem": "Match List- I with List- II and select the correct answer from the code given below the lists :\nList I List II\nA. Retinol 1. Pernicious anaemia\nB. Tocopherol 2. Mental illness\nC. Cyanocobalamin 3. Conjunctivitis\nD. Pyridoxine 4. Sterility/infertility Code : A B C D",
+        "stem": "Match List-I with List-II and select the correct answer from the code given below the lists :",
         "options": [
-          "1 2 3 4",
-          "3 4 1 2",
-          "4 3 2 1",
-          "3 4 2 1"
+          "A B C D: 1 2 3 4",
+          "A B C D: 3 4 1 2",
+          "A B C D: 4 3 2 1",
+          "A B C D: 3 4 2 1"
         ],
-        "session": "Prelims"
+        "session": "Prelims",
+        "table": {
+          "columns": [
+            "List-I",
+            "List-II"
+          ],
+          "rows": [
+            [
+              "A. Retinol",
+              "1. Pernicious anaemia"
+            ],
+            [
+              "B. Tocopherol",
+              "2. Mental illness"
+            ],
+            [
+              "C. Cyanocobalamin",
+              "3. Conjunctivitis"
+            ],
+            [
+              "D. Pyridoxine",
+              "4. Sterility/infertility"
+            ]
+          ]
+        }
       },
       {
         "id": "up-lower-subordinate-prelims-1998-gc-e7e5bc1ebf02ad3c",
@@ -7498,7 +8102,7 @@
         "answer": "c",
         "answer_src": "ghanachakra-key",
         "sourcePage": 93,
-        "stem": "Who of the following saints were Sufi-\n1. Rahim\n2. Nizamuddin Auliya\n3. Muinuddin Chishti\n4. Raskhan Choose your answer from the codes given below-",
+        "stem": "Who of the following saints were Sufi-\n1. Rahim\n2. Nizamuddin Auliya\n3. Muinuddin Chishti\n4. Raskhan\nChoose your answer from the codes given below-",
         "options": [
           "1 and 3",
           "1, 2 and 3",
@@ -7552,14 +8156,38 @@
         "answer": "d",
         "answer_src": "ghanachakra-key",
         "sourcePage": 161,
-        "stem": "Match List-I with List-II and select the correct answer from the codes given below-\nA. Raja Ram Mohan Roy 1. Said that Brahmovad should be made the religion of the world.\nB. Keshav Chandra Sen 2. Identified Hinduism with religion instituted in Vedas. C Dayanand Saraswati 3. Emphasized that there areseveralwaystoreach God.\nD. Ramakrishna 4. PurestformofHinduism Paramhansa is contained in Upanishads Code : A B C D",
+        "stem": "Match List-I with List-II and select the correct answer from the codes given below-",
         "options": [
-          "1 4 2 3",
-          "1 4 3 2",
-          "4 1 3 2",
-          "4 1 2 3"
+          "A B C D: 1 4 2 3",
+          "A B C D: 1 4 3 2",
+          "A B C D: 4 1 3 2",
+          "A B C D: 4 1 2 3"
         ],
-        "session": "Prelims"
+        "session": "Prelims",
+        "table": {
+          "columns": [
+            "List-I",
+            "List-II"
+          ],
+          "rows": [
+            [
+              "A. Raja Ram Mohan Roy",
+              "1. Said that Brahmovad should be made the religion of the world."
+            ],
+            [
+              "B. Keshav Chandra Sen",
+              "2. Identified Hinduism with religion instituted in Vedas."
+            ],
+            [
+              "C. Dayanand Saraswati",
+              "3. Emphasized that there are several ways to reach God."
+            ],
+            [
+              "D. Ramakrishna Paramhansa",
+              "4. Purest form of Hinduism is contained in Upanishads"
+            ]
+          ]
+        }
       },
       {
         "id": "up-lower-subordinate-prelims-1998-gc-760427b363994e56",
@@ -7606,7 +8234,7 @@
         "answer": "b",
         "answer_src": "ghanachakra-key",
         "sourcePage": 234,
-        "stem": "What is the correct sequence of the following events?\n1. The Lucknow Pact\n2. The Introduction of Dyarchy\n3. The Rowlatt Act\n4. The Partition of Bengal Code :",
+        "stem": "What is the correct sequence of the following events?\n1. The Lucknow Pact\n2. The Introduction of Dyarchy\n3. The Rowlatt Act\n4. The Partition of Bengal",
         "options": [
           "1, 3, 2, 4",
           "4, 1, 3, 2",
@@ -7624,7 +8252,7 @@
         "answer": "b",
         "answer_src": "ghanachakra-key",
         "sourcePage": 316,
-        "stem": "Consider the following statements about the President of India-\n(1) He should be citizen of India by birth\n(2) He should have completed the age of 35 years\n(3) He should be qualified for election as a member of Parliament Which of these statement is/are correct –",
+        "stem": "Consider the following statements about the President of India-\n1. He should be citizen of India by birth\n2. He should have completed the age of 35 years\n3. He should be qualified for election as a member of Parliament\nWhich of these statement is/are correct –",
         "options": [
           "Only 1",
           "Only 2",
@@ -7678,14 +8306,38 @@
         "answer": "a",
         "answer_src": "ghanachakra-key",
         "sourcePage": 515,
-        "stem": "Match List-I with List-II and select the correct answer using the codes given below the lists: List- I List- II\nA. Heavy Engineering 1. Sindri Industries\nB. Machinery Instruments 2. Renukoot\nC. Aluminium 3. Ranchi\nD. Fertilizers 4. Pinjore Code : A B C D",
+        "stem": "Match List-I with List-II and select the correct answer using the codes given below the lists:",
         "options": [
-          "3 4 2 1",
-          "4 3 1 2",
-          "4 3 2 1",
-          "1 2 3 4"
+          "A B C D: 3 4 2 1",
+          "A B C D: 4 3 1 2",
+          "A B C D: 4 3 2 1",
+          "A B C D: 1 2 3 4"
         ],
-        "session": "Prelims"
+        "session": "Prelims",
+        "table": {
+          "columns": [
+            "List-I",
+            "List-II"
+          ],
+          "rows": [
+            [
+              "A. Heavy Engineering Industries",
+              "1. Sindri"
+            ],
+            [
+              "B. Machinery Instruments",
+              "2. Renukoot"
+            ],
+            [
+              "C. Aluminium",
+              "3. Ranchi"
+            ],
+            [
+              "D. Fertilizers",
+              "4. Pinjore"
+            ]
+          ]
+        }
       },
       {
         "id": "up-lower-subordinate-prelims-1998-gc-e64e528cca50158c",
@@ -7750,7 +8402,7 @@
         "answer": "a",
         "answer_src": "ghanachakra-key",
         "sourcePage": 598,
-        "stem": "Sacramento-SanJoaquinValley,renownedforvitreous & citrus fruit production in America, is located at :",
+        "stem": "Sacramento-San Joaquin Valley, renowned for vitreous & citrus fruit production in America, is located at :",
         "options": [
           "California",
           "Alaska",
@@ -7842,10 +8494,10 @@
         "sourcePage": 660,
         "stem": "The world’s fastest computer has been able to perform (as of Dec. 1996) :",
         "options": [
-          "106 operations per second",
-          "109 operations per second",
-          "1012 operations per second",
-          "1015 operations per second"
+          "10⁶ operations per second",
+          "10⁹ operations per second",
+          "10¹² operations per second",
+          "10¹⁵ operations per second"
         ],
         "session": "Prelims"
       },
@@ -7876,14 +8528,38 @@
         "answer": "b",
         "answer_src": "ghanachakra-key",
         "sourcePage": 731,
-        "stem": "Match List-I with List-II and select the correct answer by using the codes given below :\nList I List II\nA. Vitamin 1. Pepsin\nB. Enzyme 2. Carotene\nC. Hormone 3. Keratin\nD. Protein 4.Testosterone/Progesterone Code : A B C D",
+        "stem": "Match List-I with List-II and select the correct answer by using the codes given below :",
         "options": [
-          "1 2 3 4",
-          "2 1 4 3",
-          "2 1 3 4",
-          "1 2 4 3"
+          "A B C D: 1 2 3 4",
+          "A B C D: 2 1 4 3",
+          "A B C D: 2 1 3 4",
+          "A B C D: 1 2 4 3"
         ],
-        "session": "Prelims"
+        "session": "Prelims",
+        "table": {
+          "columns": [
+            "List-I",
+            "List-II"
+          ],
+          "rows": [
+            [
+              "A. Vitamin",
+              "1. Pepsin"
+            ],
+            [
+              "B. Enzyme",
+              "2. Carotene"
+            ],
+            [
+              "C. Hormone",
+              "3. Keratin"
+            ],
+            [
+              "D. Protein",
+              "4. Testosterone/Progesterone"
+            ]
+          ]
+        }
       },
       {
         "id": "up-lower-subordinate-prelims-1998-gc-dbfcc75ef783ceec",
@@ -8020,7 +8696,7 @@
         "answer": "c",
         "answer_src": "ghanachakra-key",
         "sourcePage": 231,
-        "stem": "Arrange the following in chronological orderand select the correct answer from the code given below:\n1. Dandi March 2. Simon Commission\n3. Poona Pact 4. Gandhi-Irwin Pact Code :",
+        "stem": "Arrange the following in chronological order and select the correct answer from the code given below:\n1. Dandi March\n2. Simon Commission\n3. Poona Pact\n4. Gandhi-Irwin Pact",
         "options": [
           "2, 1, 3, 4",
           "4, 3, 1, 2",
@@ -8038,14 +8714,38 @@
         "answer": "a",
         "answer_src": "ghanachakra-key",
         "sourcePage": 274,
-        "stem": "Match List-I with List-II and select the correct answer from the code given below: List - I List - II (A) Formation of new 1. Part-2oftheConstitution states of India (B) Citizenship 2. Art.3 of the Constitution of India (C) Fundamental Rights 3. Art.323-A of the Constitution of India (D) Setting of Administra 4. Part-3 of the -tive Tribunals Constitution of India Code : A B C D",
+        "stem": "Match List-I with List-II and select the correct answer from the code given below:",
         "options": [
-          "2 1 4 3",
-          "1 2 3 4",
-          "3 4 1 2",
-          "4 2 2 3"
+          "A B C D: 2 1 4 3",
+          "A B C D: 1 2 3 4",
+          "A B C D: 3 4 1 2",
+          "A B C D: 4 2 2 3"
         ],
-        "session": "Mains"
+        "session": "Mains",
+        "table": {
+          "columns": [
+            "List-I",
+            "List-II"
+          ],
+          "rows": [
+            [
+              "A. Formation of new states of India",
+              "1. Part-2 of the Constitution"
+            ],
+            [
+              "B. Citizenship",
+              "2. Art.3 of the Constitution of India"
+            ],
+            [
+              "C. Fundamental Rights",
+              "3. Art.323-A of the Constitution of India"
+            ],
+            [
+              "D. Setting of Administrative Tribunals",
+              "4. Part-3 of the Constitution of India"
+            ]
+          ]
+        }
       },
       {
         "id": "up-lower-subordinate-mains-2015-gc-f1bcef2dfe84abde",
@@ -8056,7 +8756,7 @@
         "answer": "d",
         "answer_src": "ghanachakra-key",
         "sourcePage": 348,
-        "stem": "The Protection of Women from Domestic ViolenceAct came into force on –",
+        "stem": "The Protection of Women from Domestic Violence Act came into force on –",
         "options": [
           "20th September, 2005",
           "30th September, 2006",
@@ -8097,7 +8797,7 @@
           "Swami Vivekananda",
           "Ranade",
           "Raja Ram Mohan Roy",
-          "RamakrishnaParamahansa"
+          "Ramakrishna Paramahansa"
         ],
         "session": "Prelims"
       },
@@ -8125,8 +8825,8 @@
         "exam": "up-lower-subordinate",
         "microTopicId": "gs/polity/making-of-the-constitution-and-preamble",
         "tag_method": "source",
-        "answer": "d",
-        "answer_src": "ghanachakra-key",
+        "answer": "c",
+        "answer_src": "editorial",
         "sourcePage": 271,
         "stem": "The idea of Concurrent List in the Indian Constitution has been borrowed from-",
         "options": [
@@ -8218,7 +8918,7 @@
         "answer": "a",
         "answer_src": "ghanachakra-key",
         "sourcePage": 460,
-        "stem": "Given below are two statements. One is Assertion (A) and the other is\nReason (R) : Assertion (A) : O ne of the major sources of irrigation in Peninsular India is a pond. Reason (A) : Most of the rivers in the Peninsular region are seasonal. Code :",
+        "stem": "Given below are two statements. One is Assertion (A) and the other is Reason (R):\nAssertion (A): One of the major sources of irrigation in Peninsular India is a pond.\nReason (R): Most of the rivers in the Peninsular region are seasonal.\nCode:",
         "options": [
           "Both (A) and (R) are correct and (R) explains (A).",
           "Both (A) and (R) are correct but (R) does not explain (A).",
@@ -8308,11 +9008,11 @@
         "answer": "a",
         "answer_src": "ghanachakra-key",
         "sourcePage": 568,
-        "stem": "Which of the following rivers crosses the Equatortwice?",
+        "stem": "Which of the following rivers crosses the Equator twice?",
         "options": [
           "Zaire",
           "Niger",
-          "Nil",
+          "Nile",
           "Amazon"
         ],
         "session": "Prelims"
@@ -8470,14 +9170,38 @@
         "answer": "a",
         "answer_src": "ghanachakra-key",
         "sourcePage": 839,
-        "stem": "Match List-I with List-II and select the correct answer from codes given below the lists :\nList-I List-II (Wild Life Sanctuary) (State)\nA. Namdapha 1. Karnataka\nB. Bandipur 2. Arunachal Pradesh\nC. Periyar 3. Manipur\nD. Lamjao 4. Kerala Codes : A B C D",
+        "stem": "Match List-I with List-II and select the correct answer from codes given below the lists:",
         "options": [
-          "2 1 4 3",
-          "4 3 2 1",
-          "4 2 1 3",
-          "2 4 3 1"
+          "A B C D: 2 1 4 3",
+          "A B C D: 4 3 2 1",
+          "A B C D: 4 2 1 3",
+          "A B C D: 2 4 3 1"
         ],
-        "session": "Prelims"
+        "session": "Prelims",
+        "table": {
+          "columns": [
+            "List-I (Wild Life Sanctuary)",
+            "List-II (State)"
+          ],
+          "rows": [
+            [
+              "A. Namdapha",
+              "1. Karnataka"
+            ],
+            [
+              "B. Bandipur",
+              "2. Arunachal Pradesh"
+            ],
+            [
+              "C. Periyar",
+              "3. Manipur"
+            ],
+            [
+              "D. Lamjao",
+              "4. Kerala"
+            ]
+          ]
+        }
       },
       {
         "id": "up-lower-subordinate-prelims-2015-gc-bce8425ef0a5a69a",
@@ -8488,14 +9212,38 @@
         "answer": "b",
         "answer_src": "ghanachakra-key",
         "sourcePage": 861,
-        "stem": "Match List-I with List-II and select the correct answer from codes given below : List – I List – II\nA. Skin Cancer 1. Chlorofluorocarbon\nB. Noise Pollution 2. Ultraviolet Light\nC. Global Warming 3. Decibel\nD. Ozone Hole 4. Carbon dioxide Codes : A B C D",
+        "stem": "Match List-I with List-II and select the correct answer from codes given below:",
         "options": [
-          "1 2 3 4",
-          "2 3 4 1",
-          "2 3 1 4",
-          "4 3 2 1"
+          "A B C D: 1 2 3 4",
+          "A B C D: 2 3 4 1",
+          "A B C D: 2 3 1 4",
+          "A B C D: 4 3 2 1"
         ],
-        "session": "Prelims"
+        "session": "Prelims",
+        "table": {
+          "columns": [
+            "List-I",
+            "List-II"
+          ],
+          "rows": [
+            [
+              "A. Skin Cancer",
+              "1. Chlorofluorocarbon"
+            ],
+            [
+              "B. Noise Pollution",
+              "2. Ultraviolet Light"
+            ],
+            [
+              "C. Global Warming",
+              "3. Decibel"
+            ],
+            [
+              "D. Ozone Hole",
+              "4. Carbon dioxide"
+            ]
+          ]
+        }
       },
       {
         "id": "up-lower-subordinate-prelims-2015-gc-e0426be920263213",
@@ -8596,7 +9344,7 @@
         "answer": "c",
         "answer_src": "ghanachakra-key",
         "sourcePage": 309,
-        "stem": "Given below are two statements, one labelled as Assertion (A) and the other as\nReason (R) : Assertion (A) : MGNREGA is providing employment to at least one member of the eligible household fora minimum period of 100 days in a year.\nReason (R) : Right to employment is enumerated in Part III of the Constitution. Select the correct answer from the code given below: Code :",
+        "stem": "Given below are two statements, one labelled as Assertion (A) and the other as Reason (R):\nAssertion (A): MGNREGA is providing employment to at least one member of the eligible household for a minimum period of 100 days in a year.\nReason (R): Right to employment is enumerated in Part III of the Constitution.\nSelect the correct answer from the code given below:\nCode:",
         "options": [
           "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
           "Both (A) and (R) are true, but (R) is not a correct explanation of (A).",
@@ -8614,14 +9362,38 @@
         "answer": "c",
         "answer_src": "ghanachakra-key",
         "sourcePage": 319,
-        "stem": "Match List-I with List-II and select the correct answer using the code given below the list:\nList-I List-II (President) (Term)\nA. Fakhruddhin 1. 1969-1974 Ali Ahmed\nB. N. Sanjiva Reddy 2. 1974-1977\nC. Dr. Zakir Hussain 3. 1977-1982\nD. V.V. Giri 4. 1967-1969 Code : A B C D",
+        "stem": "Match List-I with List-II and select the correct answer using the code given below the list:",
         "options": [
-          "3 2 1 4",
-          "2 3 1 4",
-          "2 3 4 1",
-          "4 3 2 1"
+          "A B C D: 3 2 1 4",
+          "A B C D: 2 3 1 4",
+          "A B C D: 2 3 4 1",
+          "A B C D: 4 3 2 1"
         ],
-        "session": "Mains"
+        "session": "Mains",
+        "table": {
+          "columns": [
+            "List-I (President)",
+            "List-II (Term)"
+          ],
+          "rows": [
+            [
+              "A. Fakhruddin Ali Ahmed",
+              "1. 1969-1974"
+            ],
+            [
+              "B. N. Sanjiva Reddy",
+              "2. 1974-1977"
+            ],
+            [
+              "C. Dr. Zakir Hussain",
+              "3. 1977-1982"
+            ],
+            [
+              "D. V.V. Giri",
+              "4. 1967-1969"
+            ]
+          ]
+        }
       },
       {
         "id": "up-lower-subordinate-mains-2013-gc-a180bf26fd32736f",
@@ -8632,7 +9404,7 @@
         "answer": "a",
         "answer_src": "ghanachakra-key",
         "sourcePage": 338,
-        "stem": "The Parliament of India consists of –\n(i) President (ii) Rajya Sabha (iii)Lok Sabha (iv) Vice-President Select the correct answer using the code given below : Code :",
+        "stem": "The Parliament of India consists of –\n(i) President\n(ii) Rajya Sabha\n(iii) Lok Sabha\n(iv) Vice-President\nSelect the correct answer using the code given below:\nCode:",
         "options": [
           "(i), (ii) and (iii)",
           "(ii) and (iii)",
@@ -8704,7 +9476,7 @@
         "answer": "a",
         "answer_src": "ghanachakra-key",
         "sourcePage": 387,
-        "stem": "Given below are two statements, one labelled as Assertion (A) and the other as\nReason (R) : Assertion (A): The system of proportional repre- sentation may solve the problem of minority representation to some extent.\nReason (R) : The system of proportional representa- tion enables due representation to all type of groups based on ethnicity, gender, interests, and ideologies. Choose the correct answer from the code given below: Code :",
+        "stem": "Given below are two statements, one labelled as Assertion (A) and the other as Reason (R):\nAssertion (A): The system of proportional representation may solve the problem of minority representation to some extent.\nReason (R): The system of proportional representation enables due representation to all type of groups based on ethnicity, gender, interests, and ideologies.\nChoose the correct answer from the code given below:\nCode:",
         "options": [
           "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
           "Both (A) and (R) are true, but (R) is not a correct explanation of (A).",
@@ -8725,7 +9497,7 @@
         "stem": "Which of the following is not correct with respect to the composition of Panchayat?",
         "options": [
           "The Legislature of a State may by law make provision with respect to the composition of Panchayat.",
-          "AGram Sabha shall exercise it’s powers at the village level.",
+          "A Gram Sabha shall exercise it’s powers at the village level.",
           "Each State will constitute Panchayat at the village, intermediate and district level.",
           "Panchayat at the intermediate level shall not be constituted in a State having a population not exceeding twenty lakhs."
         ],
@@ -8740,14 +9512,38 @@
         "answer": "c",
         "answer_src": "ghanachakra-key",
         "sourcePage": 403,
-        "stem": "Match List-I with List-II and select the correct answer from the code given below the lists :\nList-I List-II (Committees) (Suggestion)\nA. Balwant Rai Mehta 1. Two-tier system\nB. Ashok Mehta 2. Three-tier System\nC. L.M. Singhvi 3. Improvement in representativecharacter\nD. G . V. K. Rao 4. Local Self-government System Code : A B C D",
+        "stem": "Match List-I with List-II and select the correct answer from the code given below the lists:",
         "options": [
-          "1 2 3 4",
-          "4 3 2 1",
-          "2 1 4 3",
-          "3 4 1 2"
+          "A B C D: 1 2 3 4",
+          "A B C D: 4 3 2 1",
+          "A B C D: 2 1 4 3",
+          "A B C D: 3 4 1 2"
         ],
-        "session": "Mains"
+        "session": "Mains",
+        "table": {
+          "columns": [
+            "List-I (Committees)",
+            "List-II (Suggestion)"
+          ],
+          "rows": [
+            [
+              "A. Balwant Rai Mehta",
+              "1. Two-tier system"
+            ],
+            [
+              "B. Ashok Mehta",
+              "2. Three-tier System"
+            ],
+            [
+              "C. L.M. Singhvi",
+              "3. Improvement in representative character"
+            ],
+            [
+              "D. G.V.K. Rao",
+              "4. Local Self-government System"
+            ]
+          ]
+        }
       },
       {
         "id": "up-lower-subordinate-mains-2013-gc-f04dfadbc6882b41",
@@ -8920,7 +9716,7 @@
         "answer": "a",
         "answer_src": "ghanachakra-key",
         "sourcePage": 209,
-        "stem": "Consider the following reports connected with Muslim grievances in the Congress administered provinces:\n1. Pirpur Report\n2. Shareef Report\n3. Muslim sufferings under Congress rule. Select the correct chronological order of the reports from the code given below: Code :",
+        "stem": "Consider the following reports connected with Muslim grievances in the Congress administered provinces:\n1. Pirpur Report\n2. Shareef Report\n3. Muslim sufferings under Congress rule.\nSelect the correct chronological order of the reports from the code given below:\nCode:",
         "options": [
           "1, 2, 3",
           "2, 1, 3",
@@ -8938,7 +9734,7 @@
         "answer": "d",
         "answer_src": "ghanachakra-key",
         "sourcePage": 321,
-        "stem": "The Vice-President of India :\n1. Is the second highest dignitary of India.\n2. Has no formal function attached to his office\n3. Discharges the functions of the President during his absence.\n4. Acts as the President if the President resigns, oris removed or dies. Select the correct answer from the code given below : Code :",
+        "stem": "The Vice-President of India:\n1. Is the second highest dignitary of India.\n2. Has no formal function attached to his office\n3. Discharges the functions of the President during his absence.\n4. Acts as the President if the President resigns, or is removed or dies.\nSelect the correct answer from the code given below:\nCode:",
         "options": [
           "1 and 2",
           "1,2 and 3",
@@ -8956,7 +9752,7 @@
         "answer": "d",
         "answer_src": "ghanachakra-key",
         "sourcePage": 338,
-        "stem": "The Officers of the Parliament include –\n1. Speaker, Lok Sabha\n2. Deputy Speaker, Lok Sabha\n3. Secretary-General, Lok Sabha\n4. Chairman of the Rajya Sabha Select the correct answer from the codes given below: Code :",
+        "stem": "The Officers of the Parliament include –\n1. Speaker, Lok Sabha\n2. Deputy Speaker, Lok Sabha\n3. Secretary-General, Lok Sabha\n4. Chairman of the Rajya Sabha\nSelect the correct answer from the codes given below:\nCode:",
         "options": [
           "1 and 2",
           "1, 2 and 3",
@@ -9100,7 +9896,7 @@
         "answer": "b",
         "answer_src": "ghanachakra-key",
         "sourcePage": 982,
-        "stem": "Which among the following committee’s recommend- ations are used for estimating the poverty line in India ?",
+        "stem": "Which among the following committee’s recommendations are used for estimating the poverty line in India?",
         "options": [
           "Dutt Committee",
           "Lakdawala Committee",
@@ -9118,7 +9914,7 @@
         "answer": "a",
         "answer_src": "ghanachakra-key",
         "sourcePage": 1024,
-        "stem": "Consider the following statements :\n1. The Gandhian Economy is based on the principle of trusteeship.\n2. The Uttar Pradesh Zamindari Abolition and Land Reforms Act, 1950 is included in Ninth Schedule.\n3. The 60th Constitutional Amendment reduced the voting age of citizens in India from 21 years to 18 years.\n4. In 1982, ‘Shetkari Sangthan’ was organized by Medha Patekar. Of these statements :",
+        "stem": "Consider the following statements:\n1. The Gandhian Economy is based on the principle of trusteeship.\n2. The Uttar Pradesh Zamindari Abolition and Land Reforms Act, 1950 is included in Ninth Schedule.\n3. The 60th Constitutional Amendment reduced the voting age of citizens in India from 21 years to 18 years.\n4. In 1982, ‘Shetkari Sangthan’ was organized by Medha Patekar.\nOf these statements:",
         "options": [
           "Only 1 and 2 are correct.",
           "Only 2 and 3 are correct.",
@@ -9190,7 +9986,7 @@
         "answer": "a",
         "answer_src": "ghanachakra-key",
         "sourcePage": 96,
-        "stem": "Who amongst the following got ‘Purana Quila’of Delhi built in the present form?",
+        "stem": "Who amongst the following got ‘Purana Quila’ of Delhi built in the present form?",
         "options": [
           "Sher Shah Suri",
           "Akbar",
@@ -9262,7 +10058,7 @@
         "answer": "c",
         "answer_src": "ghanachakra-key",
         "sourcePage": 177,
-        "stem": "Who among the following were the critics of Swadeshi' movement and pleaded for a better understanding between the East and the West?",
+        "stem": "Who among the following were the critics of ‘Swadeshi’ movement and pleaded for a better understanding between the East and the West?",
         "options": [
           "W.C. Banerjee",
           "S.N. Bannerjee",
@@ -9298,7 +10094,7 @@
         "answer": "c",
         "answer_src": "ghanachakra-key",
         "sourcePage": 212,
-        "stem": "Which one of the following had supported the Quit India Resolution’ of 1942?",
+        "stem": "Which one of the following had supported the ‘Quit India Resolution’ of 1942?",
         "options": [
           "A.K. Azad",
           "Rajendra Prasad",
@@ -9338,7 +10134,7 @@
         "options": [
           "West Bengal, Punjab, Tamilnadu and Odisha",
           "West Bengal, Uttar Pradesh, Punjab, and Andhra Pradesh",
-          "Uttar Pradesh, West Bengal, Chhattisgarh andAssam",
+          "Uttar Pradesh, West Bengal, Chhattisgarh and Assam",
           "Punjab, Andhra Pradesh, Bihar and Odisha."
         ],
         "session": "Prelims"
@@ -9352,7 +10148,7 @@
         "answer": "a",
         "answer_src": "ghanachakra-key",
         "sourcePage": 639,
-        "stem": "Assertion (A) : Apiece of ice added to the drink, cools it.\nReason (R) :  Ice takes latent heat from the drink for melting resulting in the cooling of the drink. Select the correct answer using the codes given below:",
+        "stem": "Assertion (A): A piece of ice added to the drink, cools it.\nReason (R): Ice takes latent heat from the drink for melting resulting in the cooling of the drink.\nSelect the correct answer using the codes given below:",
         "options": [
           "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
           "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
@@ -9424,7 +10220,7 @@
         "answer": "a",
         "answer_src": "ghanachakra-key",
         "sourcePage": 1059,
-        "stem": "Arrange the following States in descending order of the percentage of urban population, as per provisional 2011 Census data released in July 2011, and select the correct answer from the codes given below :\n1. Gujarat 2. Kerala\n3. Maharashtra 4. Tamil Nadu Codes :",
+        "stem": "Arrange the following States in descending order of the percentage of urban population, as per provisional 2011 Census data released in July 2011, and select the correct answer from the codes given below:\n1. Gujarat\n2. Kerala\n3. Maharashtra\n4. Tamil Nadu\nCodes:",
         "options": [
           "4, 2, 3, 1",
           "2, 4, 1, 3",
@@ -9532,7 +10328,7 @@
         "answer": "d",
         "answer_src": "ghanachakra-key",
         "sourcePage": 181,
-        "stem": "Abomb was thrown on the occasion of his State entry into Delhi :",
+        "stem": "A bomb was thrown on the occasion of his State entry into Delhi:",
         "options": [
           "Lord Curzon",
           "Lord Mayo",
@@ -9568,7 +10364,7 @@
         "answer": "c",
         "answer_src": "ghanachakra-key",
         "sourcePage": 208,
-        "stem": "Who was the Convenor ofAll India Congress Socialist Party at Patna in 1934?",
+        "stem": "Who was the Convenor of All India Congress Socialist Party at Patna in 1934?",
         "options": [
           "Acharya Narendra Dev",
           "Achyuta Patvardhan",
@@ -9676,7 +10472,7 @@
         "answer": "d",
         "answer_src": "ghanachakra-key",
         "sourcePage": 647,
-        "stem": "Of the two bulbs in a house, one glows brighterthan the other. In this context which of the following statements is correct ?",
+        "stem": "Of the two bulbs in a house, one glows brighter than the other. In this context which of the following statements is correct?",
         "options": [
           "The brightness does not depend on the resistance.",
           "Both the bulbs have same the resistance.",
@@ -9730,7 +10526,7 @@
         "answer": "a",
         "answer_src": "ghanachakra-key",
         "sourcePage": 729,
-        "stem": "The bones are held togetherby elastic tissues are called–",
+        "stem": "The bones are held together by elastic tissues are called–",
         "options": [
           "Ligaments",
           "Fibrous tissues",
@@ -9838,7 +10634,7 @@
         "answer": "c",
         "answer_src": "ghanachakra-key",
         "sourcePage": 69,
-        "stem": "Assertion (A) : Mohd. Ghazni invaded India seventeen times.\nReason (R) : He wanted to establish permanent Muslim Empire in India. Select the correct answer from the given codes : Code :",
+        "stem": "Assertion (A): Mohd. Ghazni invaded India seventeen times.\nReason (R): He wanted to establish permanent Muslim Empire in India.\nSelect the correct answer from the given codes:\nCode:",
         "options": [
           "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
           "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
@@ -9987,7 +10783,7 @@
           "Aurobindo Ghosh",
           "Krishna Kumar Mitra",
           "Motilal Ghosh",
-          "SatishChandraMukherjee"
+          "Satish Chandra Mukherjee"
         ],
         "session": "Prelims"
       },
@@ -10018,7 +10814,7 @@
         "answer": "d",
         "answer_src": "ghanachakra-key",
         "sourcePage": 194,
-        "stem": "The person who onApril 4, 1919, delivered a speech on Hindu-Muslim unity from the pulpit of Jama Masjid in Delhi was –",
+        "stem": "The person who on April 4, 1919, delivered a speech on Hindu-Muslim unity from the pulpit of Jama Masjid in Delhi was –",
         "options": [
           "Mahatma Gandhi",
           "Mahamana Malviya",
@@ -10036,7 +10832,7 @@
         "answer": "b",
         "answer_src": "ghanachakra-key",
         "sourcePage": 196,
-        "stem": "The title given by the British Government to Mahatma Gandhi which he surrendered during the Non- Cooperation Movement was:",
+        "stem": "The title given by the British Government to Mahatma Gandhi which he surrendered during the Non-Cooperation Movement was:",
         "options": [
           "Hind Kesari",
           "Kaiser-i-Hind",
@@ -10126,7 +10922,7 @@
         "answer": "a",
         "answer_src": "ghanachakra-key",
         "sourcePage": 390,
-        "stem": "Consider the following statements: Assertion (A) : There is no fixed party system in India.\nReason (R) : There are too many political parties. Select the correct answer from code given below: Code:",
+        "stem": "Consider the following statements:\nAssertion (A) : There is no fixed party system in India.\nReason (R) : There are too many political parties.\nSelect the correct answer from code given below:",
         "options": [
           "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
           "Both (A) and (R) are true, but (R) is not a correct explanation of (A).",
@@ -10144,7 +10940,7 @@
         "answer": "d",
         "answer_src": "ghanachakra-key",
         "sourcePage": 456,
-        "stem": "Assertion (A) : The Himalayan soils are rich in humus.\nReason (R) : The Himalayas have the largest area under forest cover. Code :",
+        "stem": "Assertion (A) : The Himalayan soils are rich in humus.\nReason (R) : The Himalayas have the largest area under forest cover.",
         "options": [
           "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
           "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
@@ -10202,7 +10998,7 @@
         "options": [
           "West Bengal, Punjab, Tamilnadu and Odisha",
           "West Bengal, Uttar Pradesh, Punjab, and Andhra Pradesh",
-          "Uttar Pradesh, West Bengal, Chhattisgarh andAssam",
+          "Uttar Pradesh, West Bengal, Chhattisgarh and Assam",
           "Punjab, Andhra Pradesh, Bihar and Odisha."
         ],
         "session": "Prelims"
@@ -10306,7 +11102,7 @@
         "answer": "c",
         "answer_src": "ghanachakra-key",
         "sourcePage": 717,
-        "stem": "Assertion (A) : A dry cell cannot be charged.\nReason (R) : Dry cell has a reversible reaction.\nCode :",
+        "stem": "Assertion (A) : A dry cell cannot be charged.\nReason (R) : Dry cell has a reversible reaction.",
         "options": [
           "Both (A) and (R) are true and (R) is the correct explanation of (A).",
           "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
@@ -10450,7 +11246,7 @@
         "answer": "c",
         "answer_src": "ghanachakra-key",
         "sourcePage": 847,
-        "stem": "Assertion : During winter, air pollution in Delhi reaches to the maximum level. Reason : Combustion process in motor vehicles increases during winter.",
+        "stem": "Assertion (A) : During winter, air pollution in Delhi reaches to the maximum level.\nReason (R) : Combustion process in motor vehicles increases during winter.",
         "options": [
           "Both (A) and (R) are true and (R) is the correct explanation of (A).",
           "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
@@ -10486,14 +11282,38 @@
         "answer": "d",
         "answer_src": "ghanachakra-key",
         "sourcePage": 856,
-        "stem": "Match List-I with List-II and select the correct answer from codes given below : List – I List – II (Institute) (Place)\nA. National Institute of Nutrition 1. Pune\nB. Wild Life Institute of India 2. Jaipur\nC. National Institute of Ayurveda 3. Dehradun\nD. National Institute of Naturopathy 4. Hyderabad Codes : A B C D",
+        "stem": "Match List-I with List-II and select the correct answer from codes given below:",
         "options": [
-          "1 2 3 4",
-          "2 3 4 1",
-          "3 4 1 2",
-          "4 3 2 1"
+          "A B C D: 1 2 3 4",
+          "A B C D: 2 3 4 1",
+          "A B C D: 3 4 1 2",
+          "A B C D: 4 3 2 1"
         ],
-        "session": "Prelims"
+        "session": "Prelims",
+        "table": {
+          "columns": [
+            "List-I (Institute)",
+            "List-II (Place)"
+          ],
+          "rows": [
+            [
+              "A. National Institute of Nutrition",
+              "1. Pune"
+            ],
+            [
+              "B. Wild Life Institute of India",
+              "2. Jaipur"
+            ],
+            [
+              "C. National Institute of Ayurveda",
+              "3. Dehradun"
+            ],
+            [
+              "D. National Institute of Naturopathy",
+              "4. Hyderabad"
+            ]
+          ]
+        }
       },
       {
         "id": "up-lower-subordinate-prelims-2004-gc-32e678d297913414",
@@ -10612,7 +11432,7 @@
         "answer": "c",
         "answer_src": "ghanachakra-key",
         "sourcePage": 180,
-        "stem": "Consider the following statements – Statement (A) : League refused to accept the Congress Muslim people rights together with the aim being to achieve.\nReason (R) : Only the Muslim League has the right of such type. Code :",
+        "stem": "Consider the following statements –\nStatement (A) : League refused to accept the Congress Muslim people rights together with the aim being to achieve.\nReason (R) : Only the Muslim League has the right of such type.",
         "options": [
           "Both (A) and (R) are correct, and (R) is correct explanation of (A).",
           "Both (A) and (R) are correct, and (R) is not correct explanation of (A).",
@@ -10630,7 +11450,7 @@
         "answer": "a",
         "answer_src": "ghanachakra-key",
         "sourcePage": 193,
-        "stem": "Select the correct sequence of the following events by using the codes given below:\n1. Jallianwala Bagh Massacre\n2. Dr. Satyapal’s incarceration\n3. Amritsar Congress Session, 1919 Code :",
+        "stem": "Select the correct sequence of the following events by using the codes given below:\n1. Jallianwala Bagh Massacre\n2. Dr. Satyapal’s incarceration\n3. Amritsar Congress Session, 1919",
         "options": [
           "2, 1, 3",
           "1, 2, 3",
@@ -10648,7 +11468,7 @@
         "answer": "a",
         "answer_src": "ghanachakra-key",
         "sourcePage": 219,
-        "stem": "Assertion (A) : Britain made India free in 1947.\nReason (R) : Britain had become weak during the second World War. In the context of the above two statements, which of the following is/are correct? Code :",
+        "stem": "Assertion (A) : Britain made India free in 1947.\nReason (R) : Britain had become weak during the second World War.\nIn the context of the above two statements, which of the following is/are correct?",
         "options": [
           "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
           "Both (A) and (R) are true, but (R) is not a correct explanation of (A).",
@@ -10666,7 +11486,7 @@
         "answer": "a",
         "answer_src": "ghanachakra-key",
         "sourcePage": 644,
-        "stem": "Assertion (A) : Reverberation mainly feels in large churches and in other large buildings.\nReason (R) : The walls, roof and ground may cause multiple sound reflections. Code :",
+        "stem": "Assertion (A) : Reverberation mainly feels in large churches and in other large buildings.\nReason (R) : The walls, roof and ground may cause multiple sound reflections.",
         "options": [
           "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
           "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
@@ -10738,14 +11558,38 @@
         "answer": "c",
         "answer_src": "ghanachakra-key",
         "sourcePage": 767,
-        "stem": "Match List- I and List- II and select the correct answer using the code given below:\nList I List II (Radioisotope) (Diagnostic use)\nA. Arsenic -74 1. Activity of thyroid gland\nB. Cobalt - 60 2. Blood disorder\nC. Iodine – 131 3. Tumour\nD. Sodium -24 4. Cancer Code : A B C D",
+        "stem": "Match List-I and List-II and select the correct answer using the code given below:",
         "options": [
-          "1 2 3 4",
-          "4 3 1 2",
-          "3 4 1 2",
-          "4 3 2 1"
+          "A B C D: 1 2 3 4",
+          "A B C D: 4 3 1 2",
+          "A B C D: 3 4 1 2",
+          "A B C D: 4 3 2 1"
         ],
-        "session": "Prelims"
+        "session": "Prelims",
+        "table": {
+          "columns": [
+            "List-I (Radioisotope)",
+            "List-II (Diagnostic use)"
+          ],
+          "rows": [
+            [
+              "A. Arsenic-74",
+              "1. Activity of thyroid gland"
+            ],
+            [
+              "B. Cobalt-60",
+              "2. Blood disorder"
+            ],
+            [
+              "C. Iodine-131",
+              "3. Tumour"
+            ],
+            [
+              "D. Sodium-24",
+              "4. Cancer"
+            ]
+          ]
+        }
       },
       {
         "id": "up-lower-subordinate-prelims-2003-gc-80890d5cfff0b38d",
@@ -10792,7 +11636,7 @@
         "answer": "d",
         "answer_src": "ghanachakra-key",
         "sourcePage": 21,
-        "stem": "Four Buddhist Councils were held in the following places. Arrange them in chronological order by using the code given below :\n1. Vaishali 2. Rajgriha\n3. Kundalavana 4. Pataliputra Code :",
+        "stem": "Four Buddhist Councils were held in the following places. Arrange them in chronological order by using the code given below:\n1. Vaishali\n2. Rajgriha\n3. Kundalavana\n4. Pataliputra",
         "options": [
           "1, 2, 3, 4",
           "4, 3, 2, 1",
@@ -10828,7 +11672,7 @@
         "answer": "a",
         "answer_src": "ghanachakra-key",
         "sourcePage": 37,
-        "stem": "Assertion (A) : Ashoka annexed Kalinga to the Mauryan Empire.\nReason (R) : Kalinga controlled the land and sea routes to South India. Select the correct answer using the codes given below: Code :",
+        "stem": "Assertion (A) : Ashoka annexed Kalinga to the Mauryan Empire.\nReason (R) : Kalinga controlled the land and sea routes to South India.\nSelect the correct answer using the codes given below:",
         "options": [
           "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
           "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
@@ -10864,7 +11708,7 @@
         "answer": "d",
         "answer_src": "ghanachakra-key",
         "sourcePage": 52,
-        "stem": "Ellora cave temples are related to–\n1. Hinduism 2. Buddhism\n3. Jainism Choose right answer from codes:",
+        "stem": "Ellora cave temples are related to–\n1. Hinduism\n2. Buddhism\n3. Jainism\nChoose right answer from codes:",
         "options": [
           "only 1",
           "only 2",
@@ -10882,14 +11726,38 @@
         "answer": "b",
         "answer_src": "ghanachakra-key",
         "sourcePage": 64,
-        "stem": "Match the List- I with List - II and select the correct answer using the codes given below the lists: List – I (Compositions) List – II (Subject)\nA. Ashtanga - Samgraha 1. Play\nB. Das rupaka 2. Grammar\nC. Lilavati 3. Maths\nD. Mahabhasya 4. Medical Code : A B C D",
+        "stem": "Match the List-I with List-II and select the correct answer using the codes given below the lists:",
         "options": [
-          "3 2 1 4",
-          "4 1 3 2",
-          "2 3 4 1",
-          "1 4 2 3"
+          "A B C D: 3 2 1 4",
+          "A B C D: 4 1 3 2",
+          "A B C D: 2 3 4 1",
+          "A B C D: 1 4 2 3"
         ],
-        "session": "Prelims"
+        "session": "Prelims",
+        "table": {
+          "columns": [
+            "List-I (Compositions)",
+            "List-II (Subject)"
+          ],
+          "rows": [
+            [
+              "A. Ashtanga-Samgraha",
+              "1. Play"
+            ],
+            [
+              "B. Dasarupaka",
+              "2. Grammar"
+            ],
+            [
+              "C. Lilavati",
+              "3. Maths"
+            ],
+            [
+              "D. Mahabhasya",
+              "4. Medical"
+            ]
+          ]
+        }
       },
       {
         "id": "up-lower-subordinate-prelims-2002-gc-60d23bd8193ca167",
@@ -10918,14 +11786,38 @@
         "answer": "d",
         "answer_src": "ghanachakra-key",
         "sourcePage": 87,
-        "stem": "Match List- I with List- II and select the correct answer by using the codes given below : List- I List- II\nA. Adil Shahi 1. Ahmednagar\nB. Qutb Shahi 2. Bijapur\nC. Nizam Shahi 3. Golconda\nD. Sharqi Shahi 4. Jaunpur Code: A B C D",
+        "stem": "Match List-I with List-II and select the correct answer by using the codes given below:",
         "options": [
-          "1 2 3 4",
-          "2 3 4 1",
-          "3 4 1 2",
-          "2 3 1 4"
+          "A B C D: 1 2 3 4",
+          "A B C D: 2 3 4 1",
+          "A B C D: 3 4 1 2",
+          "A B C D: 2 3 1 4"
         ],
-        "session": "Prelims"
+        "session": "Prelims",
+        "table": {
+          "columns": [
+            "List-I",
+            "List-II"
+          ],
+          "rows": [
+            [
+              "A. Adil Shahi",
+              "1. Ahmednagar"
+            ],
+            [
+              "B. Qutb Shahi",
+              "2. Bijapur"
+            ],
+            [
+              "C. Nizam Shahi",
+              "3. Golconda"
+            ],
+            [
+              "D. Sharqi Shahi",
+              "4. Jaunpur"
+            ]
+          ]
+        }
       },
       {
         "id": "up-lower-subordinate-prelims-2002-gc-669e876e1c9fe755",
@@ -10972,7 +11864,7 @@
         "answer": "c",
         "answer_src": "ghanachakra-key",
         "sourcePage": 180,
-        "stem": "Consider the following statements – Statement (A) : League refused to accept the Congress Muslim people rights together with the aim being to achieve.\nReason (R) : Only the Muslim League has the right of such type. Code :",
+        "stem": "Consider the following statements –\nStatement (A) : League refused to accept the Congress Muslim people rights together with the aim being to achieve.\nReason (R) : Only the Muslim League has the right of such type.",
         "options": [
           "Both (A) and (R) are correct, and (R) is correct explanation of (A).",
           "Both (A) and (R) are correct, and (R) is not correct explanation of (A).",
@@ -10990,7 +11882,7 @@
         "answer": "a",
         "answer_src": "ghanachakra-key",
         "sourcePage": 193,
-        "stem": "Select the correct sequence of the following events by using the codes given below:\n1. Jallianwala Bagh Massacre\n2. Dr. Satyapal’s incarceration\n3. Amritsar Congress Session, 1919 Code :",
+        "stem": "Select the correct sequence of the following events by using the codes given below:\n1. Jallianwala Bagh Massacre\n2. Dr. Satyapal’s incarceration\n3. Amritsar Congress Session, 1919",
         "options": [
           "2, 1, 3",
           "1, 2, 3",
@@ -11102,7 +11994,7 @@
         "options": [
           "Egypt",
           "Iran",
-          "Afganistan",
+          "Afghanistan",
           "Turkey"
         ],
         "session": "Prelims"
@@ -11134,14 +12026,38 @@
         "answer": "b",
         "answer_src": "ghanachakra-key",
         "sourcePage": 609,
-        "stem": "Match list-I with list-II and select correct answer using the codes given below :\nList-I List-II (Cities) (Industry)\nA. Anshan 1. Cotton Textile\nB. Detroit 2. Cigar\nC. Hawana 3. Automobile\nD. Nagoya 4. Iron and steel Code : A B C D",
+        "stem": "Match list-I with list-II and select correct answer using the codes given below:",
         "options": [
-          "1 2 3 4",
-          "4 3 2 1",
-          "3 4 1 2",
-          "2 4 1 3"
+          "A B C D: 1 2 3 4",
+          "A B C D: 4 3 2 1",
+          "A B C D: 3 4 1 2",
+          "A B C D: 2 4 1 3"
         ],
-        "session": "Prelims"
+        "session": "Prelims",
+        "table": {
+          "columns": [
+            "List-I (Cities)",
+            "List-II (Industry)"
+          ],
+          "rows": [
+            [
+              "A. Anshan",
+              "1. Cotton Textile"
+            ],
+            [
+              "B. Detroit",
+              "2. Cigar"
+            ],
+            [
+              "C. Havana",
+              "3. Automobile"
+            ],
+            [
+              "D. Nagoya",
+              "4. Iron and steel"
+            ]
+          ]
+        }
       },
       {
         "id": "up-lower-subordinate-prelims-2002-gc-53f6b9e2bdeb8a03",
@@ -11152,7 +12068,7 @@
         "answer": "a",
         "answer_src": "ghanachakra-key",
         "sourcePage": 644,
-        "stem": "Assertion (A) : Reverberation mainly feels in large churches and in other large buildings.\nReason (R) : The walls, roof and ground may cause multiple sound reflections. Code :",
+        "stem": "Assertion (A) : Reverberation mainly feels in large churches and in other large buildings.\nReason (R) : The walls, roof and ground may cause multiple sound reflections.",
         "options": [
           "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
           "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
@@ -11170,7 +12086,7 @@
         "answer": "a",
         "answer_src": "ghanachakra-key",
         "sourcePage": 695,
-        "stem": "Statement (A) : Galvanized iron does not rust. Statement (R) : Zinc has the efficiency of oxidation. Code :",
+        "stem": "Statement (A) : Galvanized iron does not rust.\nStatement (R) : Zinc has the efficiency of oxidation.",
         "options": [
           " Both (A) and (R) is correct, and (R) is right clarification of (A).",
           " Both (A) and (R) is correct, but (R) is not the right classification of (A).",
@@ -11314,7 +12230,7 @@
         "answer": "c",
         "answer_src": "ghanachakra-key",
         "sourcePage": 42,
-        "stem": "Read these statements– Assertion (A) : Kushans traded through Gulf of Persian and Red sea.\nReason (R) : Their well organised naval force base was highly qualified. In context to the above which is the correct answer : Code :",
+        "stem": "Read these statements–\nAssertion (A) : Kushans traded through Gulf of Persian and Red sea.\nReason (R) : Their well organised naval force base was highly qualified.\nIn context to the above which is the correct answer:",
         "options": [
           "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
           "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
@@ -11350,7 +12266,7 @@
         "answer": "b",
         "answer_src": "ghanachakra-key",
         "sourcePage": 198,
-        "stem": "For which of the following reason/reasons, Swaraj party founded in India –\n1. Withdraw of non-cooperation movement by Mahatma Gandhi.\n2. Entering in the council and resection the Government of India’s Act of 1919 by don’t let them work.\n3. Repression by the British Government.\n4. It is believed by the Indian’s that they should feel the experience of administration. Code :",
+        "stem": "For which of the following reason/reasons, Swaraj party founded in India –\n1. Withdraw of non-cooperation movement by Mahatma Gandhi.\n2. Entering in the council and resection the Government of India’s Act of 1919 by don’t let them work.\n3. Repression by the British Government.\n4. It is believed by the Indian’s that they should feel the experience of administration.",
         "options": [
           "only 1",
           "1 and 2",
@@ -11404,7 +12320,7 @@
         "answer": "c",
         "answer_src": "ghanachakra-key",
         "sourcePage": 205,
-        "stem": "Which of the following leaders participated in 2nd Round Table Conference\n1. Mahatma Gandhi 2. Sarojini Naidu\n3. Madan Mohan Malviya 4. Maulana Azad Select correct answer using code given below: Code :",
+        "stem": "Which of the following leaders participated in 2nd Round Table Conference\n1. Mahatma Gandhi\n2. Sarojini Naidu\n3. Madan Mohan Malviya\n4. Maulana Azad\nSelect correct answer using code given below:",
         "options": [
           "1 and 2",
           "1 and 3",
@@ -11422,7 +12338,7 @@
         "answer": "d",
         "answer_src": "ghanachakra-key",
         "sourcePage": 211,
-        "stem": "Sir Stafford Cripps came to India with a draft declaration of proposals of British Government which included that :\n1. India should be given a dominion status.\n2. All provinces and States must be merged to make the Indian Union.\n3. Any province or the State can take the decision to live outside of the Indian Union.\n4. Indian Constitution must be constituted by the people of India. Choose the correct answer from the code given below – Code :",
+        "stem": "Sir Stafford Cripps came to India with a draft declaration of proposals of British Government which included that :\n1. India should be given a dominion status.\n2. All provinces and States must be merged to make the Indian Union.\n3. Any province or the State can take the decision to live outside of the Indian Union.\n4. Indian Constitution must be constituted by the people of India.\nChoose the correct answer from the code given below –",
         "options": [
           "1, 2 and 3",
           "1, 2 and 4",
@@ -11476,7 +12392,7 @@
         "answer": "d",
         "answer_src": "ghanachakra-key",
         "sourcePage": 284,
-        "stem": "The goal of Constitution is to secure/assure all its citizens-\n1. Justice Social and Economic\n2. Liberty of Thought and Expression\n3. Equality of Opportunity\n4. Dignity of the Individual Choose the correct answer by using code :",
+        "stem": "The goal of Constitution is to secure/assure all its citizens-\n1. Justice Social and Economic\n2. Liberty of Thought and Expression\n3. Equality of Opportunity\n4. Dignity of the Individual\nChoose the correct answer by using code :",
         "options": [
           "1 and 2",
           "1,2 and 3",
@@ -11494,7 +12410,7 @@
         "answer": "c",
         "answer_src": "ghanachakra-key",
         "sourcePage": 314,
-        "stem": "Consider the following statements- Assertion (A) : President of India is different from the British King.\nReason (R) : Office of Indian President is similar to that of America. Code :",
+        "stem": "Consider the following statements-\nAssertion (A) : President of India is different from the British King.\nReason (R) : Office of Indian President is similar to that of America.",
         "options": [
           "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
           "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
@@ -11512,7 +12428,7 @@
         "answer": "b",
         "answer_src": "ghanachakra-key",
         "sourcePage": 390,
-        "stem": "Consider the following statements – Assertion (A) : The coalition government led by Bharatiya Janata Party contains some policy guidance in the National agenda, some promises and few guiding principles for its governance.\nReason (R) : It discusses a lot of things in detail. Which one of the following is correct in context to above statements. Codes :",
+        "stem": "Consider the following statements –\nAssertion (A) : The coalition government led by Bharatiya Janata Party contains some policy guidance in the National agenda, some promises and few guiding principles for its governance.\nReason (R) : It discusses a lot of things in detail.\nWhich one of the following is correct in context to above statements.",
         "options": [
           "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
           "Both (A) and (R) are true, but (R) is not a correct explanation of (A).",
@@ -11530,7 +12446,7 @@
         "answer": "a",
         "answer_src": "ghanachakra-key",
         "sourcePage": 402,
-        "stem": "Consider the following statements - Assertion(A):Political interference in the management of rural matters is now decreased at the local level.\nReason(R) : The Rural local governance institutions have been rejuvenated by the 73rd amendment to Constitution. Select the correct answer using code given below: Code :",
+        "stem": "Consider the following statements -\nAssertion (A) : Political interference in the management of rural matters is now decreased at the local level.\nReason (R) : The Rural local governance institutions have been rejuvenated by the 73rd amendment to Constitution.\nSelect the correct answer using code given below:",
         "options": [
           "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
           "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
@@ -11548,7 +12464,7 @@
         "answer": "a",
         "answer_src": "ghanachakra-key",
         "sourcePage": 448,
-        "stem": "Assertion(A) : India is a Monsoonal Country.\nReason (R) : The high Himalayas impart it climatic distinctiveness. Code :",
+        "stem": "Assertion (A) : India is a Monsoonal Country.\nReason (R) : The high Himalayas impart it climatic distinctiveness.",
         "options": [
           "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
           "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
@@ -11584,7 +12500,7 @@
         "answer": "c",
         "answer_src": "ghanachakra-key",
         "sourcePage": 691,
-        "stem": "Give a thought to these statements : Statement (A) : Temperature below 0o C is achieved by the mixture of salt and ice.\nReason (R) : Salt increases the freezing point of ice. In the context of above statements which one of the following is correct:",
+        "stem": "Give a thought to these statements :\nStatement (A) : Temperature below 0°C is achieved by the mixture of salt and ice.\nReason (R) : Salt increases the freezing point of ice.\nIn the context of above statements which one of the following is correct:",
         "options": [
           "(A) and (R) both correct, and (R) is the correct explanation of (A).",
           "(A) and (R) both correct, but (R) is not the correct explanation of (A).",
@@ -11602,7 +12518,7 @@
         "answer": "c",
         "answer_src": "ghanachakra-key",
         "sourcePage": 695,
-        "stem": "Consider these statements and choose the right answer from the given code : Statement (A) : Normally it has been seen that iron goods covered with a brown powder called rust when they are unsheltered in the atmosphere. Statement (R) : Rust or the brown powder is the result of deposition of tannin. Code :",
+        "stem": "Consider these statements and choose the right answer from the given code :\nStatement (A) : Normally it has been seen that iron goods covered with a brown powder called rust when they are unsheltered in the atmosphere.\nStatement (R) : Rust or the brown powder is the result of deposition of tannin.",
         "options": [
           "Both (A) and (R) is correct, and (R) is right explanation of (A).",
           "Both (A) and (R) is correct, but (R) is not the right explanation of (A).",
@@ -11620,7 +12536,7 @@
         "answer": "a",
         "answer_src": "ghanachakra-key",
         "sourcePage": 711,
-        "stem": "Assertion (A):  Chemical fertilizers are necessary for the phosphorus need of plants.\nReason (R) : One metric ton of organic manure can barely supply 2 or 3 kg of phosphorus. From the above statement, which are is correct :",
+        "stem": "Assertion (A) : Chemical fertilizers are necessary for the phosphorus need of plants.\nReason (R) : One metric ton of organic manure can barely supply 2 or 3 kg of phosphorus.\nFrom the above statement, which are is correct :",
         "options": [
           "Both (A) and (R) are true and (R) is the correct explanation of (A).",
           "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
@@ -11638,14 +12554,38 @@
         "answer": "b",
         "answer_src": "ghanachakra-key",
         "sourcePage": 718,
-        "stem": "Match the following List-I to List-II and by using the given codes in below list. Choose the correct answer. List -I List- II\nA. Birds 1. Palaeobiology\nB. Inheritance 2. Ecology\nC. Environment 3. Ornithology\nD. Fossil 4. Genetics Code : A B C D",
+        "stem": "Match the following List-I to List-II and by using the given codes in below list. Choose the correct answer.",
         "options": [
-          "1 3 4 2",
-          "3 4 2 1",
-          "4 2 1 3",
-          "2 4 1 3"
+          "A B C D: 1 3 4 2",
+          "A B C D: 3 4 2 1",
+          "A B C D: 4 2 1 3",
+          "A B C D: 2 4 1 3"
         ],
-        "session": "Prelims"
+        "session": "Prelims",
+        "table": {
+          "columns": [
+            "List-I",
+            "List-II"
+          ],
+          "rows": [
+            [
+              "A. Birds",
+              "1. Palaeobiology"
+            ],
+            [
+              "B. Inheritance",
+              "2. Ecology"
+            ],
+            [
+              "C. Environment",
+              "3. Ornithology"
+            ],
+            [
+              "D. Fossil",
+              "4. Genetics"
+            ]
+          ]
+        }
       },
       {
         "id": "up-lower-subordinate-prelims-1998-gc-8ba5f52fb4804bd2",
@@ -11656,7 +12596,7 @@
         "answer": "c",
         "answer_src": "ghanachakra-key",
         "sourcePage": 724,
-        "stem": "Read the given statements– Assertion (A) :  The root systems of desert plants are longer.\nReason (R) :  High temperature of soil encourages the growth of roots. Referencing above, which one is the right answer? Code :",
+        "stem": "Read the given statements–\nAssertion (A) : The root systems of desert plants are longer.\nReason (R) : High temperature of soil encourages the growth of roots.\nReferencing above, which one is the right answer?",
         "options": [
           "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
           "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
@@ -11692,7 +12632,7 @@
         "answer": "a",
         "answer_src": "ghanachakra-key",
         "sourcePage": 983,
-        "stem": "Consider the following statements : Assertion (A) : There is a need to consider the people below poverty line as an identified group.\nReason (R) : It facilitates targeting of program agencies. With reference to the above, which one of the following is the correct answer : Code :",
+        "stem": "Consider the following statements :\nAssertion (A) : There is a need to consider the people below poverty line as an identified group.\nReason (R) : It facilitates targeting of program agencies.\nWith reference to the above, which one of the following is the correct answer :",
         "options": [
           "A and R both are true and R is the correct explanation of A.",
           "A and R both are true but R is not the correct explanation of A.",
@@ -11710,7 +12650,7 @@
         "answer": "d",
         "answer_src": "ghanachakra-key",
         "sourcePage": 1013,
-        "stem": "Consider the following statements – Statement (A) : Under the WTO obligations, it is not necessary to reduce subsidy in India's agriculture sector.\nReason (R) : India is a developing country. With reference to the above which of the following is the correct answer – Code:",
+        "stem": "Consider the following statements –\nStatement (A) : Under the WTO obligations, it is not necessary to reduce subsidy in India's agriculture sector.\nReason (R) : India is a developing country.\nWith reference to the above which of the following is the correct answer –",
         "options": [
           "A and R both are true and (R) is the correct explanation of (A).",
           "A and R both are true but (R) is not the correct explanation of (A).",
@@ -11818,14 +12758,38 @@
         "answer": "b",
         "answer_src": "ghanachakra-key",
         "sourcePage": 779,
-        "stem": "Match List-I with List-II and select the correct answer from the code given below the lists :\nList-I List-II\nA. Acetic Acid 1. Butter\nB. Lactic acid 2. Lemon\nC. Butyric acid 3. Vinegar\nD. Citric acid 4. Milk Code : A B C D",
+        "stem": "Match List-I with List-II and select the correct answer from the code given below the lists:",
         "options": [
-          "3 4 2 1",
-          "3 4 1 2",
-          "4 3 1 2",
-          "1 2 3 4"
+          "A B C D: 3 4 2 1",
+          "A B C D: 3 4 1 2",
+          "A B C D: 4 3 1 2",
+          "A B C D: 1 2 3 4"
         ],
-        "session": "Mains"
+        "session": "Mains",
+        "table": {
+          "columns": [
+            "List-I",
+            "List-II"
+          ],
+          "rows": [
+            [
+              "A. Acetic Acid",
+              "1. Butter"
+            ],
+            [
+              "B. Lactic acid",
+              "2. Lemon"
+            ],
+            [
+              "C. Butyric acid",
+              "3. Vinegar"
+            ],
+            [
+              "D. Citric acid",
+              "4. Milk"
+            ]
+          ]
+        }
       },
       {
         "id": "up-lower-subordinate-prelims-2013-gc-e13798920824632e",
@@ -12016,7 +12980,7 @@
         "answer": "a",
         "answer_src": "ghanachakra-key",
         "sourcePage": 930,
-        "stem": "Consider the following statements : Statement (A) : ' Bottom-up Planning' is a goal that is yet to be achieved.\nReason (R) : Village as a unit is very suitable for economic viability. With reference to above which one of the following is the correct answer :",
+        "stem": "Consider the following statements :\nStatement (A) : 'Bottom-up Planning' is a goal that is yet to be achieved.\nReason (R) : Village as a unit is very suitable for economic viability.\nWith reference to above which one of the following is the correct answer :",
         "options": [
           "Both (A) and (R) are true and (R) is the correct explanation of (A)",
           "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",

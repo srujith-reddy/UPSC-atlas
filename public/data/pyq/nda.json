@@ -839,13 +839,37 @@
         "microTopicId": "gs/modern-history/social-and-religious-reform",
         "answer": "a",
         "answer_src": "reviewed",
-        "stem": "Match the events to their years.\n1. Passing of the Age of Consent Bill\n2. Establishment of the Arya Samaj\n3. Death of Dayanand Saraswati\n4. Foundation of the Nagari Pracharini Sabha\nA. 1893\nB. 1883\nC. 1875\nD. 1891",
+        "stem": "Match the events to their years.",
         "options": [
           "1–D, 2–C, 3–B, 4–A",
           "1–C, 2–D, 3–A, 4–B",
           "1–D, 2–C, 3–A, 4–B",
           "1–C, 2–D, 3–B, 4–A"
-        ]
+        ],
+        "table": {
+          "columns": [
+            "Event",
+            "Year"
+          ],
+          "rows": [
+            [
+              "1. Passing of the Age of Consent Bill",
+              "A. 1893"
+            ],
+            [
+              "2. Establishment of the Arya Samaj",
+              "B. 1883"
+            ],
+            [
+              "3. Death of Dayanand Saraswati",
+              "C. 1875"
+            ],
+            [
+              "4. Foundation of the Nagari Pracharini Sabha",
+              "D. 1891"
+            ]
+          ]
+        }
       },
       {
         "id": "nda-gs-2026-2-128",
@@ -1233,8 +1257,8 @@
         "paperUrl": "https://pyq-project.in/pyq/q_2d5a3867ea078dfc4db1cebefcfad66adcf7d3a686e8651ac5dddecf0b8d5541-maize-makka-was-introduced-into-india-in-the-seventeenth",
         "microTopicId": "gs/modern-history/expansion-of-british-rule",
         "tag_method": "source",
-        "answer": "a",
-        "answer_src": "archive",
+        "answer": "b",
+        "answer_src": "editorial",
         "stem": "Maize (makka) was introduced into India in the seventeenth century via",
         "options": [
           "Portugal",
@@ -1253,13 +1277,37 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "Match List I with List II and select the answer using the code given below the Lists: List I (Five Year Plan) — List II (Objective) A. Fifth Five Year Plan —\n1. Towards Faster and More Inclusive Growth B. Seventh Five Year Plan —\n2. Garibi Hatao (Removal of Poverty) C. Ninth Five Year Plan —\n3. Food, Work and Productivity D. Eleventh Five Year Plan —\n4. Growth with Social Justice and Equality Code: A B C D",
+        "stem": "Match List I with List II and select the answer using the code given below the Lists:",
         "options": [
-          "1 4 3 2",
-          "2 3 1 4",
-          "2 4 3 1",
-          "1 3 4 2"
-        ]
+          "A B C D: 1 4 3 2",
+          "A B C D: 2 3 1 4",
+          "A B C D: 2 4 3 1",
+          "A B C D: 1 3 4 2"
+        ],
+        "table": {
+          "columns": [
+            "List I (Five Year Plan)",
+            "List II (Objective)"
+          ],
+          "rows": [
+            [
+              "A. Fifth Five Year Plan",
+              "1. Towards Faster and More Inclusive Growth"
+            ],
+            [
+              "B. Seventh Five Year Plan",
+              "2. Garibi Hatao (Removal of Poverty)"
+            ],
+            [
+              "C. Ninth Five Year Plan",
+              "3. Food, Work and Productivity"
+            ],
+            [
+              "D. Eleventh Five Year Plan",
+              "4. Growth with Social Justice and Equality"
+            ]
+          ]
+        }
       },
       {
         "id": "nda-gs-2025-pyqp-q_736b3be045e02360fa828b81ccb3987a8e990b20e1522274960c0e162ef0ab7f",
@@ -1379,7 +1427,7 @@
         "tag_method": "source",
         "answer": "a",
         "answer_src": "archive",
-        "stem": "Consider the following features:\n1. Consent of the governed\n2. Political equality\n3. Accountability of the ruled to the ruler Which of the above feature/features outline democratic rule?",
+        "stem": "Consider the following features:\n1. Consent of the governed\n2. Political equality\n3. Accountability of the ruled to the ruler\nWhich of the above feature/features outline democratic rule?",
         "options": [
           "1 and 2 only",
           "2 and 3 only",
@@ -1395,8 +1443,8 @@
         "paperUrl": "https://pyq-project.in/pyq/q_a56cdde6ad735d897a6a3b27822310a91ea0cc3a701c89cdc999be6cefab3555-placing-the-earliest-first-arrange-the-following-countries",
         "microTopicId": "gs/polity/elections-and-political-parties",
         "tag_method": "source",
-        "answer": "a",
-        "answer_src": "archive",
+        "answer": "b",
+        "answer_src": "editorial",
         "stem": "Placing the earliest first, arrange the following countries in the chronological order in which they granted universal adult franchise:\n1. USA\n2. Sri Lanka\n3. Japan\n4. India\nSelect the answer using the code given below:",
         "options": [
           "1, 2, 3, 4",
@@ -1595,13 +1643,37 @@
         "tag_method": "source",
         "answer": "a",
         "answer_src": "archive",
-        "stem": "Match List I with List II and select the answer using the code given below the Lists: List I (Chemical Name) — List II (Chemical Formula) A. Washing soda —\n1. CaOCl₂ B. Baking soda —\n2. NaHCO₃ C. Bleaching powder —\n3. Na₂CO₃·10H₂O D. Gypsum —\n4. CaSO₄·2H₂O",
+        "stem": "Match List I with List II and select the answer using the code given below the Lists:",
         "options": [
           "A-3, B-2, C-1, D-4",
           "A-2, B-3, C-4, D-1",
           "A-1, B-4, C-3, D-2",
           "A-4, B-1, C-2, D-3"
-        ]
+        ],
+        "table": {
+          "columns": [
+            "List I (Chemical Name)",
+            "List II (Chemical Formula)"
+          ],
+          "rows": [
+            [
+              "A. Washing soda",
+              "1. CaOCl₂"
+            ],
+            [
+              "B. Baking soda",
+              "2. NaHCO₃"
+            ],
+            [
+              "C. Bleaching powder",
+              "3. Na₂CO₃·10H₂O"
+            ],
+            [
+              "D. Gypsum",
+              "4. CaSO₄·2H₂O"
+            ]
+          ]
+        }
       },
       {
         "id": "nda-gs-2025-pyqp-q_788c3e18790dbb083154f580666d5aeaf461a522b2cf374e0544e312cff1d89a",
@@ -1649,13 +1721,37 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "Match List I with List II and select the answer using the code given below the Lists: List I (Physical Quantity) — List II (SI Unit) A. Temperature —\n1. Kelvin B. Weight —\n2. Kilogram C. Mass —\n3. Pascal D. Pressure —\n4. Newton Code: A B C D",
+        "stem": "Match List I with List II and select the answer using the code given below the Lists:",
         "options": [
-          "1 2 4 3",
-          "3 4 2 1",
-          "1 4 2 3",
-          "3 2 4 1"
-        ]
+          "A B C D: 1 2 4 3",
+          "A B C D: 3 4 2 1",
+          "A B C D: 1 4 2 3",
+          "A B C D: 3 2 4 1"
+        ],
+        "table": {
+          "columns": [
+            "List I (Physical Quantity)",
+            "List II (SI Unit)"
+          ],
+          "rows": [
+            [
+              "A. Temperature",
+              "1. Kelvin"
+            ],
+            [
+              "B. Weight",
+              "2. Kilogram"
+            ],
+            [
+              "C. Mass",
+              "3. Pascal"
+            ],
+            [
+              "D. Pressure",
+              "4. Newton"
+            ]
+          ]
+        }
       },
       {
         "id": "nda-gs-2025-pyqp-q_bbaea5103baad32e46a917b5be7a44ee21e25508bdb46951684518220010b32b",
@@ -1685,7 +1781,7 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "Consider the following lines of Longitude and Latitude:\n1. Prime Meridian\n2. Tropic of Cancer\n3. Equator Which of the above lines is/are a Great Circle?",
+        "stem": "Consider the following lines of Longitude and Latitude:\n1. Prime Meridian\n2. Tropic of Cancer\n3. Equator\nWhich of the above lines is/are a Great Circle?",
         "options": [
           "1, 2 and 3",
           "1 and 2 only",
@@ -1773,8 +1869,8 @@
         "paperUrl": "https://pyq-project.in/pyq/q_43c937732c26db77c2bf147ce83521ee72b8d73321f2ebb65a6021d158cd0ee0-which-of-the-following-statements-with-reference-to",
         "microTopicId": "gs/geography/coriolis-force",
         "tag_method": "rule",
-        "answer": "a",
-        "answer_src": "archive",
+        "answer": "c",
+        "answer_src": "editorial",
         "stem": "Which of the following statements with reference to Coriolis force is/are correct?\n1. Coriolis force acts perpendicular to the pressure gradient force\n2. At the equator, the Coriolis force is zero and the wind blows perpendicular to the isobars\nSelect the answer using the code given below:",
         "options": [
           "1 only",
@@ -1809,8 +1905,8 @@
         "paperUrl": "https://pyq-project.in/pyq/q_7b382a123ef5008750122b3f3daace1a6d3bac3bee6e75761f53b4c4b29519b7-humid-subtropical-climate-is-not-experienced-in-which-one",
         "microTopicId": "gs/geography/climatic-and-natural-regions",
         "tag_method": "source",
-        "answer": "a",
-        "answer_src": "archive",
+        "answer": "d",
+        "answer_src": "editorial",
         "stem": "Humid Subtropical Climate is NOT experienced in which one among the following regions?",
         "options": [
           "Coastal South Africa",
@@ -1937,7 +2033,7 @@
         "tag_method": "source",
         "answer": "b",
         "answer_src": "archive",
-        "stem": "Consider the following statements with regard to a steel plant:\nI. It was setup in 1964 with Russian collaboration\nII. It receives iron ore from the Rourkela region\nIII. Water and Hydel power is supplied by the Damodar Valley Corporation Identify the Steel Plant on the basis of the above facts:",
+        "stem": "Consider the following statements with regard to a steel plant:\nI. It was setup in 1964 with Russian collaboration\nII. It receives iron ore from the Rourkela region\nIII. Water and Hydel power is supplied by the Damodar Valley Corporation\nIdentify the Steel Plant on the basis of the above facts:",
         "options": [
           "Bhilai Steel Plant",
           "Bokaro Steel Plant",
@@ -1971,8 +2067,8 @@
         "paperUrl": "https://pyq-project.in/pyq/q_31abaf31f192e9331fe152db614d1dda56169350fa46faf6d4141073fa3cf968-as-per-the-india-state-of-forest-report-2021-which-one-of",
         "microTopicId": "gs/environment/forests-and-vegetation",
         "tag_method": "source",
-        "answer": "c",
-        "answer_src": "archive",
+        "answer": "a",
+        "answer_src": "editorial",
         "stem": "As per the India State of Forest Report 2021, which one of the following Himalayan states has the highest percentage of its geographical area under forest?",
         "options": [
           "Arunachal Pradesh",
@@ -2567,7 +2663,7 @@
         "tag_method": "source",
         "answer": "b",
         "answer_src": "archive",
-        "stem": "When a solid body is partially or completely immersed in a fluid, the fluid exerts an upward force on the body. The magnitude of the force is equal to\n1. the mass of the body\n2. the weight of the displaced fluid by the body Which of the above is/are correct?",
+        "stem": "When a solid body is partially or completely immersed in a fluid, the fluid exerts an upward force on the body. The magnitude of the force is equal to\n1. the mass of the body\n2. the weight of the displaced fluid by the body\nWhich of the above is/are correct?",
         "options": [
           "1 only",
           "2 only",
@@ -2637,8 +2733,8 @@
         "paperUrl": "https://pyq-project.in/pyq/q_b56fe4f5e044522d896c1fe0286d8bff169f738ed3ab51e4eac9608b4cbe5360-a-current-through-a-horizontal-power-line-flows-in-east-to",
         "microTopicId": "gs/science-tech/physics",
         "tag_method": "source",
-        "answer": "b",
-        "answer_src": "archive",
+        "answer": "a",
+        "answer_src": "editorial",
         "stem": "A current through a horizontal power line flows in east to west direction. What will be the direction of magnetic field at a point directly below it when viewed from east end?",
         "options": [
           "Clockwise in a plane perpendicular to the wire",
@@ -2891,7 +2987,7 @@
         "tag_method": "source",
         "answer": "a",
         "answer_src": "archive",
-        "stem": "Consider the following UN Declarations/Covenants:\n1. Universal Declaration of Human Rights\n2. Convention on the Elimination of All Forms of Discrimination Against Women\n3. International Covenant of Economic, Social and Cultural Rights\n4. Convention on Refugees Which one of the following is the correct chronological order (starting with the earliest) of the above?",
+        "stem": "Consider the following UN Declarations/Covenants:\n1. Universal Declaration of Human Rights\n2. Convention on the Elimination of All Forms of Discrimination Against Women\n3. International Covenant of Economic, Social and Cultural Rights\n4. Convention on Refugees\nWhich one of the following is the correct chronological order (starting with the earliest) of the above?",
         "options": [
           "1, 4, 3, 2",
           "1, 2, 3, 4",
@@ -3035,13 +3131,37 @@
         "tag_method": "source",
         "answer": "a",
         "answer_src": "archive",
-        "stem": "Match List-I with List-II and select the correct answer using the code given below the Lists: List-I (Allotrope of Carbon) — List-II (Property) A. Graphite —\n1. Thinnest and strongest material B. Diamond —\n2. Hardest natural substance C. Fullerene —\n3. Very light and strong material D. Graphene —\n4. Soft and slippery material",
+        "stem": "Match List-I with List-II and select the correct answer using the code given below the Lists:",
         "options": [
-          "A-4, B-2, C-3, D-1",
-          "A-4, B-3, C-2, D-1",
-          "A-1, B-3, C-2, D-4",
-          "A-1, B-2, C-3, D-4"
-        ]
+          "A B C D: 4 2 3 1",
+          "A B C D: 4 3 2 1",
+          "A B C D: 1 3 2 4",
+          "A B C D: 1 2 3 4"
+        ],
+        "table": {
+          "columns": [
+            "List-I (Allotrope of Carbon)",
+            "List-II (Property)"
+          ],
+          "rows": [
+            [
+              "A. Graphite",
+              "1. Thinnest and strongest material"
+            ],
+            [
+              "B. Diamond",
+              "2. Hardest natural substance"
+            ],
+            [
+              "C. Fullerene",
+              "3. Very light and strong material"
+            ],
+            [
+              "D. Graphene",
+              "4. Soft and slippery material"
+            ]
+          ]
+        }
       },
       {
         "id": "nda-gs-2024-pyqp-q_a0a1bbd11fd77ffbb6f058dffc4e0e7c77aa63e06cce0e05d1cc9f8876aac912",
@@ -3179,7 +3299,7 @@
         "tag_method": "source",
         "answer": "b",
         "answer_src": "archive",
-        "stem": "Consider the following characteristics of a grassland:\n1. An extensive area of mid latitude grasslands are devoid of trees and shrubs.\n2. The climate is characterised by hot summers, cold winters and relatively low rainfall occurring mainly in spring and summer.\n3. In humid parts, grasses grow to a meter or more in height. On the basis of the above characteristics, select the correct grassland from the options given below:",
+        "stem": "Consider the following characteristics of a grassland:\n1. An extensive area of mid latitude grasslands are devoid of trees and shrubs.\n2. The climate is characterised by hot summers, cold winters and relatively low rainfall occurring mainly in spring and summer.\n3. In humid parts, grasses grow to a meter or more in height.\nOn the basis of the above characteristics, select the correct grassland from the options given below:",
         "options": [
           "Steppes",
           "Prairies",
@@ -3303,8 +3423,8 @@
         "paperUrl": "https://pyq-project.in/pyq/q_aee6ae44eecbcf570fc3af6e1c2dce6c451f0d9647647a0ff15680b10c9b9cb4-a-uniform-meter-scale-of-mass-0-24-kg-is-made-of-steel-it",
         "microTopicId": "gs/science-tech/physics",
         "tag_method": "source",
-        "answer": "d",
-        "answer_src": "archive",
+        "answer": "c",
+        "answer_src": "editorial",
         "stem": "A uniform meter scale of mass 0.24 kg is made of steel. It is kept on two wedges, W₁ and W₂, in a horizontal position. W₁ is at a distance of 0.2 m from one of its ends, while W₂ is at distance of 0.4 m from the other end. If the force on the scale is N₁ due to W₁ and N₂ due to W₂, then: (take g = 10.0 m/s²)",
         "options": [
           "N₁ = 16 N and N₂ = 0.8 N",
@@ -3413,7 +3533,7 @@
         "tag_method": "source",
         "answer": "a",
         "answer_src": "archive",
-        "stem": "Consider the two statements given below: Statement-1: Infrared waves are also called heat waves. Statement-2: Water molecules readily absorb infrared waves. Select the correct answer using the code given below:",
+        "stem": "Consider the two statements given below:\nStatement-1: Infrared waves are also called heat waves.\nStatement-2: Water molecules readily absorb infrared waves.\nSelect the correct answer using the code given below:",
         "options": [
           "Both the statements are individually true and Statement-2 is the correct explanation of Statement-1.",
           "Both the statements are individually true, but Statement-2 is not the correct explanation of Statement-1.",
@@ -3449,13 +3569,37 @@
         "tag_method": "source",
         "answer": "a",
         "answer_src": "archive",
-        "stem": "Match List-I with List-II and select the correct answer using the code given below the Lists: List-I (Unit in use in early India) | List-II (Content) A. Muhurta |\n1. Measure of weight B. Raktika |\n2. Measure of time C. Angula |\n3. Metre of poetry D. Pada |\n4. Measure of length",
+        "stem": "Match List-I with List-II and select the correct answer using the code given below the Lists:",
         "options": [
-          "A-2, B-1, C-4, D-3",
-          "A-2, B-4, C-1, D-3",
-          "A-3, B-4, C-1, D-2",
-          "A-3, B-1, C-4, D-2"
-        ]
+          "A B C D: 2 1 4 3",
+          "A B C D: 2 4 1 3",
+          "A B C D: 3 4 1 2",
+          "A B C D: 3 1 4 2"
+        ],
+        "table": {
+          "columns": [
+            "List-I (Unit in use in early India)",
+            "List-II (Content)"
+          ],
+          "rows": [
+            [
+              "A. Muhurta",
+              "1. Measure of weight"
+            ],
+            [
+              "B. Raktika",
+              "2. Measure of time"
+            ],
+            [
+              "C. Angula",
+              "3. Metre of poetry"
+            ],
+            [
+              "D. Pada",
+              "4. Measure of length"
+            ]
+          ]
+        }
       },
       {
         "id": "nda-gs-2024-pyqp-q_5d376960918dad4506b7e43e1cf387c6860636b11cbb20ff0d2e9284c083f48b",
@@ -3503,7 +3647,7 @@
         "tag_method": "source",
         "answer": "b",
         "answer_src": "archive",
-        "stem": "Consider the following events:\n1. Launch of Non-Cooperation Movement\n2. All-India Khilafat Conference in Delhi\n3. Passing of the Rowlatt Act\n4. Jallianwala Bagh incident Which one of the following is the correct chronological order of the given events (earliest to latest)?",
+        "stem": "Consider the following events:\n1. Launch of Non-Cooperation Movement\n2. All-India Khilafat Conference in Delhi\n3. Passing of the Rowlatt Act\n4. Jallianwala Bagh incident\nWhich one of the following is the correct chronological order of the given events (earliest to latest)?",
         "options": [
           "1, 2, 3, 4",
           "3, 4, 2, 1",
@@ -3521,13 +3665,37 @@
         "tag_method": "source",
         "answer": "a",
         "answer_src": "archive",
-        "stem": "Match List-I with List-II and select the correct answer using the code given below the Lists: List-I (System/Category): A. Upari, B. Pattadar, C. Mirasidar, D. Inam lands List-II (Description):\n1. Peasants directly responsible for the payment of revenue,\n2. Category of tenancy tenure held under the Marathas,\n3. Gifts of land or land revenue,\n4. Co-parcenary title holder and designated revenue payer in southern India Code: A B C D",
+        "stem": "Match List-I with List-II and select the correct answer using the code given below the Lists:",
         "options": [
-          "2 1 4 3",
-          "2 4 1 3",
-          "3 4 1 2",
-          "3 1 4 2"
-        ]
+          "A B C D: 2 1 4 3",
+          "A B C D: 2 4 1 3",
+          "A B C D: 3 4 1 2",
+          "A B C D: 3 1 4 2"
+        ],
+        "table": {
+          "columns": [
+            "List-I (System/Category)",
+            "List-II (Description)"
+          ],
+          "rows": [
+            [
+              "A. Upari",
+              "1. Peasants directly responsible for the payment of revenue"
+            ],
+            [
+              "B. Pattadar",
+              "2. Category of tenancy tenure held under the Marathas"
+            ],
+            [
+              "C. Mirasidar",
+              "3. Gifts of land or land revenue"
+            ],
+            [
+              "D. Inam lands",
+              "4. Co-parcenary title holder and designated revenue payer in southern India"
+            ]
+          ]
+        }
       },
       {
         "id": "nda-gs-2024-pyqp-q_e5d79077c67b88e306c819657e61a12ead2f91483916cadbe96d6f71b3e246b5",
@@ -3573,8 +3741,8 @@
         "paperUrl": "https://pyq-project.in/pyq/q_6480ba98825ef7cff29f7e714a32a4cd63f60c256050b3056f760ee4f3939460-human-body-works-in-the-ph-range-of",
         "microTopicId": "gs/science-tech/cells-and-microorganisms",
         "tag_method": "source",
-        "answer": "a",
-        "answer_src": "archive",
+        "answer": "b",
+        "answer_src": "editorial",
         "stem": "Human body works in the pH range of:",
         "options": [
           "6.8 – 7.2",
@@ -3827,7 +3995,7 @@
         "tag_method": "source",
         "answer": "a",
         "answer_src": "archive",
-        "stem": "Identify the sea-port in India on the basis of the given characteristics: • It is more than a century old port on the west coast of India. • It is a natural harbour protected by a breakwater and also by a mole. • A deep draft channel of about 14 metres depth permits large vessels to enter the harbour. Select the correct sea-port from the options given below:",
+        "stem": "Identify the sea-port in India on the basis of the given characteristics:\n• It is more than a century old port on the west coast of India.\n• It is a natural harbour protected by a breakwater and also by a mole.\n• A deep draft channel of about 14 metres depth permits large vessels to enter the harbour.\nSelect the correct sea-port from the options given below:",
         "options": [
           "Mormugao Port",
           "Deendayal Port",
@@ -3845,7 +4013,7 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "Identify the Iron and Steel Plant on the basis of the given characteristics: • It receives coal from Jharia and iron-ore from Sundargarh and Kendujhar. • Power for the electric furnaces is procured from Hirakud. • Water is obtained from Koel and Sankh rivers. Select the correct Iron and Steel Plant from the options given below:",
+        "stem": "Identify the Iron and Steel Plant on the basis of the given characteristics:\n• It receives coal from Jharia and iron-ore from Sundargarh and Kendujhar.\n• Power for the electric furnaces is procured from Hirakud.\n• Water is obtained from Koel and Sankh rivers.\nSelect the correct Iron and Steel Plant from the options given below:",
         "options": [
           "Bhilai Steel Plant",
           "Durgapur Steel Plant",
@@ -3935,7 +4103,7 @@
         "tag_method": "source",
         "answer": "b",
         "answer_src": "archive",
-        "stem": "Identify the land biome on the basis of the given characteristics: • Their climates are characterised by high rainfall and temperatures that vary from cold to mild. • These forests contain primarily deciduous trees — including maple, oak, hickory and beechwood. • Raccoons, opossums, bats and squirrels are found in the trees. Select the correct land biome from the options given below:",
+        "stem": "Identify the land biome on the basis of the given characteristics:\n• Their climates are characterised by high rainfall and temperatures that vary from cold to mild.\n• These forests contain primarily deciduous trees — including maple, oak, hickory and beechwood.\n• Raccoons, opossums, bats and squirrels are found in the trees.\nSelect the correct land biome from the options given below:",
         "options": [
           "Tropical forest",
           "Temperate forest",
@@ -4149,8 +4317,8 @@
         "paperUrl": "https://pyq-project.in/pyq/q_c517af27a5cb0e471d5abef00efcc271a52bdcae6e290d45e8a6ee698e10f54d-which-of-the-following-were-features-of-the-postal-system",
         "microTopicId": "gs/medieval-history/medieval-foreign-travellers",
         "tag_method": "source",
-        "answer": "d",
-        "answer_src": "archive",
+        "answer": "a",
+        "answer_src": "editorial",
         "stem": "Which of the following were features of the postal system of India as described by Ibn Battuta?\n1. The foot post carries a ringing bell in one hand.\n2. The horse post is called uluq, stationed at a distance of every four miles.\n3. The foot post or dawa has one station at every four kos of distance.\n4. The foot post is quicker than horse post.\nSelect the correct answer using the code given below:",
         "options": [
           "1, 2 and 4",
@@ -4205,7 +4373,7 @@
         "tag_method": "source",
         "answer": "d",
         "answer_src": "archive",
-        "stem": "Consider the following Women's Associations and their important associates in early twentieth century India:\n1. Women's Indian Association of 1917 – Margaret Cousins\n2. National Council of Women in India of 1925 – Sarala Devi Chaudhurani\n3. Bharat Stree Mahamandal of 1910 – Lady Meherbai Tata Which of the above pairs is/are correctly matched?",
+        "stem": "Consider the following Women's Associations and their important associates in early twentieth century India:\n1. Women's Indian Association of 1917 – Margaret Cousins\n2. National Council of Women in India of 1925 – Sarala Devi Chaudhurani\n3. Bharat Stree Mahamandal of 1910 – Lady Meherbai Tata\nWhich of the above pairs is/are correctly matched?",
         "options": [
           "1, 2 and 3",
           "2 and 3 only",
@@ -4293,8 +4461,8 @@
         "paperUrl": "https://pyq-project.in/pyq/q_10ab0b3e145d0d14fb16ef39f02219dd4e0e9b63ddea057f9a2654468bd197d7-exercise-desert-cyclone-is-a-joint-military-exercise",
         "microTopicId": "gs/international-relations/india-s-bilateral-relations",
         "tag_method": "source",
-        "answer": "b",
-        "answer_src": "archive",
+        "answer": "c",
+        "answer_src": "editorial",
         "stem": "Exercise Desert Cyclone is a joint military exercise between India and:",
         "options": [
           "Kuwait",
@@ -4329,8 +4497,8 @@
         "paperUrl": "https://pyq-project.in/pyq/q_337a02d6fc7f8b30702d44ccdb6b5d6ca31d0373922013b9cd8b15656f0e8c4f-recently-the-ministry-of-environment-forest-and-climate",
         "microTopicId": "gs/environment/ramsar-wetlands",
         "tag_method": "rule",
-        "answer": "a",
-        "answer_src": "archive",
+        "answer": "d",
+        "answer_src": "editorial",
         "stem": "Recently the Ministry of Environment, Forest and Climate Change has submitted three nominations from India for Wetland City Accreditation (WCA) under the Ramsar Convention on Wetlands. Which one among the following cities is not one among them?",
         "options": [
           "Indore",
@@ -5049,8 +5217,8 @@
         "paperUrl": "https://pyq-project.in/pyq/q_e0041eab153cf306a0a1631d384a4f6a4f43c446b57b1b9b016b30499c3aab13-a-vehicle-starts-moving-along-a-straight-line-path-from",
         "microTopicId": "gs/science-tech/physics",
         "tag_method": "source",
-        "answer": "c",
-        "answer_src": "archive",
+        "answer": "a",
+        "answer_src": "editorial",
         "stem": "A vehicle starts moving along a straight line path from rest. In first t seconds it moves with an acceleration of 2 m/s² and then in next 10 seconds it moves with an acceleration of 5 m/s². The total distance travelled by the vehicle is 550 m. The value of time t is:",
         "options": [
           "10 s",
@@ -5339,13 +5507,37 @@
         "tag_method": "source",
         "answer": "b",
         "answer_src": "archive",
-        "stem": "Match List I with List II and select the correct answer using the code given below the Lists: List I (Hydroelectric Power Plant): A. Doyang, B. Gomuti, C. Kapili, D. Ranganadi List II (State):\n1. Arunachal Pradesh,\n2. Tripura,\n3. Assam,\n4. Nagaland",
+        "stem": "Match List I with List II and select the correct answer using the code given below the Lists:",
         "options": [
-          "A-4, B-3, C-2, D-1",
-          "A-4, B-2, C-3, D-1",
-          "A-1, B-2, C-3, D-4",
-          "A-1, B-3, C-2, D-4"
-        ]
+          "A B C D: 4 3 2 1",
+          "A B C D: 4 2 3 1",
+          "A B C D: 1 2 3 4",
+          "A B C D: 1 3 2 4"
+        ],
+        "table": {
+          "columns": [
+            "List I (Hydroelectric Power Plant)",
+            "List II (State)"
+          ],
+          "rows": [
+            [
+              "A. Doyang",
+              "1. Arunachal Pradesh"
+            ],
+            [
+              "B. Gomuti",
+              "2. Tripura"
+            ],
+            [
+              "C. Kapili",
+              "3. Assam"
+            ],
+            [
+              "D. Ranganadi",
+              "4. Nagaland"
+            ]
+          ]
+        }
       },
       {
         "id": "nda-gs-2024-pyqp-q_c9c203fc1212f35c355c8a6b444e8a6afeda8653bdf3b8aa9cd7dfd018723773",
@@ -5357,13 +5549,37 @@
         "tag_method": "source",
         "answer": "a",
         "answer_src": "archive",
-        "stem": "Match List I with List II and select the correct answer using the code given below the Lists: List I (Tropical Cyclone): A. Hurricanes, B. Willy Willy, C. Baguio, D. Typhoons List II (Country):\n1. China,\n2. Philippines,\n3. Australia,\n4. USA",
+        "stem": "Match List I with List II and select the correct answer using the code given below the Lists:",
         "options": [
-          "A-4, B-3, C-2, D-1",
-          "A-1, B-2, C-3, D-4",
-          "A-2, B-3, C-4, D-1",
-          "A-4, B-1, C-3, D-2"
-        ]
+          "A B C D: 4 3 2 1",
+          "A B C D: 1 2 3 4",
+          "A B C D: 2 3 4 1",
+          "A B C D: 4 1 3 2"
+        ],
+        "table": {
+          "columns": [
+            "List I (Tropical Cyclone)",
+            "List II (Country)"
+          ],
+          "rows": [
+            [
+              "A. Hurricanes",
+              "1. China"
+            ],
+            [
+              "B. Willy Willy",
+              "2. Philippines"
+            ],
+            [
+              "C. Baguio",
+              "3. Australia"
+            ],
+            [
+              "D. Typhoons",
+              "4. USA"
+            ]
+          ]
+        }
       },
       {
         "id": "nda-gs-2024-pyqp-q_f7729ef10e0d9108d4ccbfee8eebf1b19b1a033e90402ccf0ae30b2eac14c0d2",
@@ -5627,7 +5843,7 @@
         "tag_method": "source",
         "answer": "b",
         "answer_src": "archive",
-        "stem": "Given below are the four cases in which certain heat transfer is taking place: • Ice is melting in a glass full of water • Water is boiling in an open container • A metal rod is heated in a furnace • A cup of coffee is allowed to cool on a table In which of the above cases, the Newton's Law of Cooling is applicable?",
+        "stem": "Given below are the four cases in which certain heat transfer is taking place:\n1. Ice is melting in a glass full of water\n2. Water is boiling in an open container\n3. A metal rod is heated in a furnace\n4. A cup of coffee is allowed to cool on a table\nIn which of the above cases, the Newton's Law of Cooling is applicable?",
         "options": [
           "1 only",
           "4 only",
@@ -5717,7 +5933,7 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "Consider the following statements: • The duties of the Attorney General of India are to give advice to the Government of India upon such legal matters, and to perform such other duties of a legal character, as may from time to time be referred to or assigned to him by the President of India • The Solicitor General of India is the secondary Law Officer of the country, who assists the Attorney General, and is himself assisted by several Additional Solicitor Generals of India Which of the statements given above is/are correct?",
+        "stem": "Consider the following statements:\n1. The duties of the Attorney General of India are to give advice to the Government of India upon such legal matters, and to perform such other duties of a legal character, as may from time to time be referred to or assigned to him by the President of India\n2. The Solicitor General of India is the secondary Law Officer of the country, who assists the Attorney General, and is himself assisted by several Additional Solicitor Generals of India\nWhich of the statements given above is/are correct?",
         "options": [
           "1 only",
           "2 only",
@@ -5735,7 +5951,7 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "Which of the following Committees does NOT consist of Members from the Upper House of the Parliament? • Public Accounts Committee • Estimates Committee • Committee on Public Undertakings Select the answer using the code given below:",
+        "stem": "Which of the following Committees does NOT consist of Members from the Upper House of the Parliament?\n1. Public Accounts Committee\n2. Estimates Committee\n3. Committee on Public Undertakings\nSelect the answer using the code given below:",
         "options": [
           "1 and 2",
           "1 and 3",
@@ -5967,8 +6183,8 @@
         "paperUrl": "https://pyq-project.in/pyq/q_fe8296f179a08b922cd118592a3ffeaf64a98d74ba029b7e4140fdcf3a4ba931-consider-the-following-statements-1-kozhikode-has-been",
         "microTopicId": "gs/art-culture/unesco-heritage",
         "tag_method": "source",
-        "answer": "c",
-        "answer_src": "archive",
+        "answer": "b",
+        "answer_src": "editorial",
         "stem": "Consider the following statements:\n1. Kozhikode has been included in UNESCO's creative cities network as the 'City of Music'\n2. Garba of Gujarat has been declared by UNESCO as an intangible cultural heritage\n3. Gwalior has been included in UNESCO's creative cities network as the 'City of Literature'\nHow many of the above statements is/are correct?",
         "options": [
           "None",
@@ -6095,7 +6311,7 @@
         "tag_method": "source",
         "answer": "b",
         "answer_src": "archive",
-        "stem": "Consider the following statements:\n1. India has secured 10th rank in International Shipment category in World Bank's Logistics Performance Index Report–2023\n2. Global Maritime India Summit–2023 was held in Vishakhapatnam 3. 'Maritime Amrit Kaal Vision 2047' was launched during Global Maritime India Summit–2023\nHow many of the above statements is/are correct?",
+        "stem": "Consider the following statements:\n1. India has secured 10th rank in International Shipment category in World Bank's Logistics Performance Index Report–2023\n2. Global Maritime India Summit–2023 was held in Vishakhapatnam\n3. 'Maritime Amrit Kaal Vision 2047' was launched during Global Maritime India Summit–2023\nHow many of the above statements is/are correct?",
         "options": [
           "None",
           "1",
@@ -6309,8 +6525,8 @@
         "paperUrl": "https://pyq-project.in/pyq/q_04a910d0a2e8534cfb89fee07c3b050b8d604bfac9cd7bce918ee48937f04534-which-one-of-the-following-apparatus-is-used-for-separating",
         "microTopicId": "gs/science-tech/chemistry-and-materials",
         "tag_method": "source",
-        "answer": "d",
-        "answer_src": "archive",
+        "answer": "c",
+        "answer_src": "editorial",
         "stem": "Which one of the following apparatus is used for separating benzene and water mixture?",
         "options": [
           "Round bottom flask",
@@ -6579,8 +6795,8 @@
         "paperUrl": "https://pyq-project.in/pyq/q_fabd608bd8b068209657fabf3b6ee05729656eb07e726d4d4e867a9fc413a79a-consider-the-following-statements-1-distance-between-the",
         "microTopicId": "gs/geography/latitudes-longitudes-and-time",
         "tag_method": "source",
-        "answer": "c",
-        "answer_src": "archive",
+        "answer": "d",
+        "answer_src": "editorial",
         "stem": "Consider the following statements:\n1. Distance between the longitudes becomes zero on North Pole and South Pole.\n2. Distance between the longitudes is maximum on the Equator.\n3. Number of longitudes is more than number of latitudes.\nWhich of the statements given above is/are correct?",
         "options": [
           "1 only",
@@ -6597,8 +6813,8 @@
         "paperUrl": "https://pyq-project.in/pyq/q_d337d3359f94d0571699fd74697b61ad4cafbedc612e08fc7d7b628fdfd08382-which-one-among-the-following-states-is-the-leading",
         "microTopicId": "gs/geography/minerals-and-energy-resources",
         "tag_method": "source",
-        "answer": "d",
-        "answer_src": "archive",
+        "answer": "a",
+        "answer_src": "editorial",
         "stem": "Which one among the following states is the leading producer of Manganese in India?",
         "options": [
           "Madhya Pradesh",
@@ -6669,8 +6885,8 @@
         "paperUrl": "https://pyq-project.in/pyq/q_ccfe79b0547bd74ccd4d850f1e99f82066e82a9d5825cb33f31d569988f2124d-the-4th-edition-of-joint-military-exercise-dustlik-between",
         "microTopicId": "gs/international-relations/security-and-arms-control",
         "tag_method": "source",
-        "answer": "a",
-        "answer_src": "archive",
+        "answer": "c",
+        "answer_src": "editorial",
         "stem": "The 4th edition of joint military exercise 'DUSTLIK' between the Indian Army and the Uzbekistan Army was held in:",
         "options": [
           "Ranikhet",
@@ -7625,13 +7841,37 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "Match List I with List II and select the correct answer using the code given below the Lists: List I (Chemical process) — List II (Reaction) A. Electrolysis of water —\n1. Double displacement reaction B. Burning of coal —\n2. Combination reaction C. Iron nail immersed in copper sulphate solution —\n3. Decomposition reaction D. Addition of barium chloride solution to aluminium sulphate solution —\n4. Displacement reaction",
+        "stem": "Match List I with List II and select the correct answer using the code given below the Lists:",
         "options": [
-          "A-3, B-4, C-2, D-1",
-          "A-4, B-2, C-1, D-3",
-          "A-3, B-2, C-4, D-1",
-          "A-4, B-1, C-2, D-3"
-        ]
+          "A B C D: 3 4 2 1",
+          "A B C D: 4 2 1 3",
+          "A B C D: 3 2 4 1",
+          "A B C D: 4 1 2 3"
+        ],
+        "table": {
+          "columns": [
+            "List I (Chemical process)",
+            "List II (Reaction)"
+          ],
+          "rows": [
+            [
+              "A. Electrolysis of water",
+              "1. Double displacement reaction"
+            ],
+            [
+              "B. Burning of coal",
+              "2. Combination reaction"
+            ],
+            [
+              "C. Iron nail immersed in copper sulphate solution",
+              "3. Decomposition reaction"
+            ],
+            [
+              "D. Addition of barium chloride solution to aluminium sulphate solution",
+              "4. Displacement reaction"
+            ]
+          ]
+        }
       },
       {
         "id": "nda-gs-2023-pyqp-q_ee081181e1638fe79eec304eeba6786984996d10ea896151babeff72930c0668",
@@ -7949,7 +8189,7 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "A geographical grid has: • Lines that run east to west around the globe to mark latitude • Lines that run north to south from north pole to south pole indicate longitude Which of the statements given above is/are correct?",
+        "stem": "A geographical grid has:\n1. Lines that run east to west around the globe to mark latitude\n2. Lines that run north to south from north pole to south pole indicate longitude\nWhich of the statements given above is/are correct?",
         "options": [
           "1 only",
           "2 only",
@@ -8039,7 +8279,7 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "Which of the following statements are correct about the electrical resistance and resistivity of a wire? • Both quantities depend on the area of cross-section of the wire • Both depend on the temperature • Resistance of the wire is directly proportional to the resistivity of the wire • Resistivity of the wire is directly proportional to the length of the wire",
+        "stem": "Which of the following statements are correct about the electrical resistance and resistivity of a wire?\n1. Both quantities depend on the area of cross-section of the wire\n2. Both depend on the temperature\n3. Resistance of the wire is directly proportional to the resistivity of the wire\n4. Resistivity of the wire is directly proportional to the length of the wire",
         "options": [
           "1 and 2",
           "1 and 3",
@@ -8147,13 +8387,37 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "Match List I with List II and select the correct answer using the code given below the Lists: List I (Process) A. Separation of acetone and water from their mixture B. Separation of water and kerosene oil from their mixture C. Separation of cream from milk D. Separation of pigments from plant extract List II (Separation method)\n1. Chromatography\n2. Centrifugation\n3. Distillation\n4. Separating funnel Code: A B C D",
+        "stem": "Match List I with List II and select the correct answer using the code given below the Lists:",
         "options": [
-          "3 2 4 1",
-          "4 2 1 3",
-          "3 4 2 1",
-          "4 1 2 3"
-        ]
+          "A B C D: 3 2 4 1",
+          "A B C D: 4 2 1 3",
+          "A B C D: 3 4 2 1",
+          "A B C D: 4 1 2 3"
+        ],
+        "table": {
+          "columns": [
+            "List I (Process)",
+            "List II (Separation method)"
+          ],
+          "rows": [
+            [
+              "A. Separation of acetone and water from their mixture",
+              "1. Chromatography"
+            ],
+            [
+              "B. Separation of water and kerosene oil from their mixture",
+              "2. Centrifugation"
+            ],
+            [
+              "C. Separation of cream from milk",
+              "3. Distillation"
+            ],
+            [
+              "D. Separation of pigments from plant extract",
+              "4. Separating funnel"
+            ]
+          ]
+        }
       },
       {
         "id": "nda-gs-2023-pyqp-q_7be81c2b6b6f8e6fa9cf48225c08e5f88972a1fcefb43a8ae284e0fdfe0368c6",
@@ -8307,8 +8571,8 @@
         "paperUrl": "https://pyq-project.in/pyq/q_43736e64d09c7302f0c0fffe0239f4e5170e876ef2fb914333d567c2ac2136b1-consider-the-following-statements-regarding-the-royal",
         "microTopicId": "gs/medieval-history/vijayanagara-state-and-society",
         "tag_method": "rule",
-        "answer": "a",
-        "answer_src": "archive",
+        "answer": "c",
+        "answer_src": "editorial",
         "stem": "Consider the following statements regarding the royal center in Vijayanagara Empire:\n1. The royal center was located in the south-western part of the settlement.\n2. It included over 60 temples.\n3. About 30 building complexes at the site have been identified as palaces.\nWhich of the statements given above is/are correct?",
         "options": [
           "1 only",
@@ -8541,8 +8805,8 @@
         "paperUrl": "https://pyq-project.in/pyq/q_a290bc43cc3436997cd272058204cf06d9cf870cf10928d856d369f858138f83-consider-the-following-statements-1-terracotta-models-of",
         "microTopicId": "gs/ancient-history/indus-valley-civilisation",
         "tag_method": "source",
-        "answer": "a",
-        "answer_src": "archive",
+        "answer": "c",
+        "answer_src": "editorial",
         "stem": "Consider the following statements:\n1. Terracotta models of the plough have been found at sites in Cholistan and at Banawali (Haryana).\n2. There is evidence of a ploughed field at Kalibangan associated with the mature phase of the Harappan civilization.\n3. The ploughed field at Kalibangan had two sets of furrows crossing at right angles to each other suggesting two different crops were grown together in it.\nWhich of the statements given above are correct?",
         "options": [
           "1, 2 and 3",
@@ -8559,8 +8823,8 @@
         "paperUrl": "https://pyq-project.in/pyq/q_e90d22b67e814253fcc503ec6d667489c7ac482a3c2d15e780f39fff980645ab-which-of-the-following-statements-about-the-technological",
         "microTopicId": "gs/modern-history/expansion-of-british-rule",
         "tag_method": "source",
-        "answer": "a",
-        "answer_src": "archive",
+        "answer": "b",
+        "answer_src": "editorial",
         "stem": "Which of the following statements about the technological innovations during the Industrial Revolution are correct?\n1. Mule was the nickname for a machine invented in 1779, that allowed the spinning of strong and fine yarn.\n2. Water Frame, invented in 1769 by Richard Arkwright, made it possible to weave pure cotton clothes.\n3. Power loom, invented by Edmund Cartwright in 1787, could be used to weave any kind of materials.\nSelect the correct answer using the code given below:",
         "options": [
           "1 only",
@@ -8901,8 +9165,8 @@
         "paperUrl": "https://pyq-project.in/pyq/q_4751fcbfa50f7bfd7d197619fb6b5001f541db9f3fb80c0a9c7e79a056fd8712-consider-the-following-statements-1-england-is-the-only",
         "microTopicId": "gs/misc/sports",
         "tag_method": "source",
-        "answer": "a",
-        "answer_src": "archive",
+        "answer": "b",
+        "answer_src": "editorial",
         "stem": "Consider the following statements:\n1. England is the only country that won the ICC T20 World Cup twice.\n2. Virat Kohli is the only player to be adjudged as the Player of the Series in the ICC T20 World Cup twice.\nWhich of the statements given above is/are correct?",
         "options": [
           "1 only",
@@ -9243,8 +9507,8 @@
         "paperUrl": "https://pyq-project.in/pyq/q_cd5b6c373b9ff2c7d587d4b82ecc380dbbd65ddda52a5e3f77caf0a1046a8c21-if-the-current-through-an-electrical-machine-running-on",
         "microTopicId": "gs/science-tech/physics",
         "tag_method": "source",
-        "answer": "c",
-        "answer_src": "archive",
+        "answer": "d",
+        "answer_src": "editorial",
         "stem": "If the current through an electrical machine running on direct current is 15 A and the machine runs for 10 minutes, the charge that passes through the machine during this time is:",
         "options": [
           "1.50 C",
@@ -9299,7 +9563,7 @@
         "tag_method": "source",
         "answer": "a",
         "answer_src": "archive",
-        "stem": "Statement-I : Marine animals remain alive in winter and move near the bottom of lakes despite frozen water on the surface. Statement-II : The density of water is maximum at 4°C and water at the bottom of lakes remains warm in winter. Which one of the following is correct in respect of the above statements ?",
+        "stem": "Statement-I : Marine animals remain alive in winter and move near the bottom of lakes despite frozen water on the surface.\nStatement-II : The density of water is maximum at 4°C and water at the bottom of lakes remains warm in winter.\nWhich one of the following is correct in respect of the above statements ?",
         "options": [
           "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
           "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I",
@@ -9461,13 +9725,37 @@
         "tag_method": "source",
         "answer": "d",
         "answer_src": "archive",
-        "stem": "Consider the following pairs : | | Chemical Reaction | Type of Chemical Reaction | | --- | --- | --- | |\nI. | Fe(s) + CuSO₄ (aq.) → FeSO₄ (aq.) + Cu(s) | Displacement reaction | |\nII. | Na₂SO₄ (aq.) + BaCl₂ (aq.) → BaSO₄(s) + 2NaCl (aq.) | Double displacement reaction | |\nIII. | Fe₂O₃(s) + 3CO(g) → 2Fe(s) + 3CO₂(g) | Redox reaction | |\nIV. | 2KClO₃(s) → 2KCl(s) + 3O₂(g) | Thermal decomposition reaction | How many of the pairs given above are correctly matched ?",
+        "stem": "Consider the following pairs :\nHow many of the pairs given above are correctly matched ?",
         "options": [
           "One",
           "Two",
           "Three",
           "All four"
-        ]
+        ],
+        "table": {
+          "columns": [
+            "Chemical Reaction",
+            "Type of Chemical Reaction"
+          ],
+          "rows": [
+            [
+              "I. Fe(s) + CuSO₄ (aq.) → FeSO₄ (aq.) + Cu(s)",
+              "Displacement reaction"
+            ],
+            [
+              "II. Na₂SO₄ (aq.) + BaCl₂ (aq.) → BaSO₄(s) + 2NaCl (aq.)",
+              "Double displacement reaction"
+            ],
+            [
+              "III. Fe₂O₃(s) + 3CO(g) → 2Fe(s) + 3CO₂(g)",
+              "Redox reaction"
+            ],
+            [
+              "IV. 2KClO₃(s) → 2KCl(s) + 3O₂(g)",
+              "Thermal decomposition reaction"
+            ]
+          ]
+        }
       },
       {
         "id": "nda-2026-pyqp-70f58aecb6b72b10",
@@ -9569,13 +9857,37 @@
         "tag_method": "source",
         "answer": "d",
         "answer_src": "archive",
-        "stem": "Consider the following pairs : | | Example of Colloid | Type of Colloid | | --- | --- | --- | |\nI. | Cloud | Aerosol | |\nII. | Mud | Sol | |\nIII. | Milk | Emulsion | |\nIV. | Rubber | Foam | How many of the pairs given above are correctly matched ?",
+        "stem": "Consider the following pairs :\nHow many of the pairs given above are correctly matched ?",
         "options": [
           "One",
           "Two",
           "Three",
           "All four"
-        ]
+        ],
+        "table": {
+          "columns": [
+            "Example of Colloid",
+            "Type of Colloid"
+          ],
+          "rows": [
+            [
+              "I. Cloud",
+              "Aerosol"
+            ],
+            [
+              "II. Mud",
+              "Sol"
+            ],
+            [
+              "III. Milk",
+              "Emulsion"
+            ],
+            [
+              "IV. Rubber",
+              "Foam"
+            ]
+          ]
+        }
       },
       {
         "id": "nda-2026-pyqp-b7fdd9b62e98853f",
@@ -9767,7 +10079,7 @@
         "tag_method": "source",
         "answer": "d",
         "answer_src": "archive",
-        "stem": "Consider the following States :\nI. Tripura\nII. Chhattisgarh\nIII. Assam\nIV. Odisha How many of the States given above have jute mills ?",
+        "stem": "Consider the following States :\nI. Tripura\nII. Chhattisgarh\nIII. Assam\nIV. Odisha\nHow many of the States given above have jute mills ?",
         "options": [
           "One",
           "Two",
@@ -10001,7 +10313,7 @@
         "tag_method": "source",
         "answer": "d",
         "answer_src": "archive",
-        "stem": "Consider the following oceanic currents :\nI. Oyashio\nII. Canaries\nIII. Labrador\nIV. Kuroshio V. Benguela VI. Alaska VII. Humboldt\nHow many of the above are Pacific Ocean currents ?",
+        "stem": "Consider the following oceanic currents :\nI. Oyashio\nII. Canaries\nIII. Labrador\nIV. Kuroshio\nV. Benguela\nVI. Alaska\nVII. Humboldt\nHow many of the above are Pacific Ocean currents ?",
         "options": [
           "One",
           "Two",
@@ -10019,7 +10331,7 @@
         "tag_method": "source",
         "answer": "d",
         "answer_src": "archive",
-        "stem": "Consider the following :\nI. Abrasion\nII. Attrition\nIII. Hydraulic action\nIV. Solution Which of the above are the main types of river erosion ?",
+        "stem": "Consider the following :\nI. Abrasion\nII. Attrition\nIII. Hydraulic action\nIV. Solution\nWhich of the above are the main types of river erosion ?",
         "options": [
           "I, II and III only",
           "I, III and IV only",
@@ -10199,13 +10511,37 @@
         "tag_method": "source",
         "answer": "a",
         "answer_src": "archive",
-        "stem": "Match List I with List II : | List I (Event) | List II (Year) | | --- | --- | |\nI. Passing of the Age of Consent Bill | A. 1893 | |\nII. Establishment of the Arya Samaj | B. 1883 | |\nIII. Death of Dayanand Saraswati | C. 1875 | |\nIV. Foundation of the Nagari Pracharini Sabha | D. 1891 |\nSelect the answer using the code given below :",
+        "stem": "Match List I with List II :\nSelect the answer using the code given below :",
         "options": [
           "I-D, II-C, III-B, IV-A",
           "I-C, II-D, III-A, IV-B",
           "I-D, II-C, III-A, IV-B",
           "I-C, II-D, III-B, IV-A"
-        ]
+        ],
+        "table": {
+          "columns": [
+            "List I (Event)",
+            "List II (Year)"
+          ],
+          "rows": [
+            [
+              "I. Passing of the Age of Consent Bill",
+              "A. 1893"
+            ],
+            [
+              "II. Establishment of the Arya Samaj",
+              "B. 1883"
+            ],
+            [
+              "III. Death of Dayanand Saraswati",
+              "C. 1875"
+            ],
+            [
+              "IV. Foundation of the Nagari Pracharini Sabha",
+              "D. 1891"
+            ]
+          ]
+        }
       },
       {
         "id": "nda-2026-pyqp-a943c5285bba458e",
@@ -10289,13 +10625,37 @@
         "tag_method": "source",
         "answer": "b",
         "answer_src": "archive",
-        "stem": "Consider the following pairs with reference to the Constitution of India : | | Part | Subject | | --- | --- | --- | |\nI. | Part V | The Union | |\nII. | Part X | The Scheduled and Tribal Areas | |\nIII. | Part XII | Relations between the Union and the States | |\nIV. | Part XIV | Amendment of the Constitution | How many of the pairs given above are correctly matched ?",
+        "stem": "Consider the following pairs with reference to the Constitution of India :\nHow many of the pairs given above are correctly matched ?",
         "options": [
           "One",
           "Two",
           "Three",
           "All four"
-        ]
+        ],
+        "table": {
+          "columns": [
+            "Part",
+            "Subject"
+          ],
+          "rows": [
+            [
+              "I. Part V",
+              "The Union"
+            ],
+            [
+              "II. Part X",
+              "The Scheduled and Tribal Areas"
+            ],
+            [
+              "III. Part XII",
+              "Relations between the Union and the States"
+            ],
+            [
+              "IV. Part XIV",
+              "Amendment of the Constitution"
+            ]
+          ]
+        }
       },
       {
         "id": "nda-2026-pyqp-b14a0ac93607f24e",
@@ -10631,7 +10991,7 @@
         "tag_method": "source",
         "answer": "a",
         "answer_src": "archive",
-        "stem": "A railway wagon (open at the top) of mass M₁ is moving with speed v along a straight track. As a result of rain, after some time it gets partially filled with water so that the mass of the wagon becomes M₁ and speed becomes v₁. Taking the rain to be falling vertically and water stationary inside the wagon, the relation between the two speeds v and v₁ is:",
+        "stem": "A railway wagon (open at the top) of mass M is moving with speed v along a straight track. As a result of rain, after some time it gets partially filled with water so that the mass of the wagon becomes M₁ and speed becomes v₁. Taking the rain to be falling vertically and water stationary inside the wagon, the relation between the two speeds v and v₁ is:",
         "options": [
           "Mv = M₁v₁",
           "Mv < M₁v₁",
@@ -10665,8 +11025,8 @@
         "paperUrl": "https://pyq-project.in/pyq/q_45f517664b75824f10d9b377a3c49f1133952b6b16b83d789a2e126594c3b041-a-block-of-wood-dimensions-40-cm-20-cm-10-cm-is-kept-on-a",
         "microTopicId": "gs/science-tech/physics",
         "tag_method": "source",
-        "answer": "c",
-        "answer_src": "archive",
+        "answer": "a",
+        "answer_src": "editorial",
         "stem": "A block of wood (dimensions: 40 cm × 20 cm × 10 cm) is kept on a tabletop in three different positions: (a) with its side of dimensions 20 cm × 10 cm; (b) with its side of dimensions 10 cm × 40 cm; and (c) with its side of dimensions 40 cm × 20 cm. The pressure exerted by the wooden block on the tabletop in these positions is represented by P₁, P₂ and P₃, respectively. The pressure follows the trend",
         "options": [
           "PA > PB > PC",
@@ -10759,10 +11119,10 @@
         "answer_src": "archive",
         "stem": "One parsec in astronomical units (A.U.) is about",
         "options": [
-          "2 × 103 A.U.",
-          "2 × 104 A.U.",
-          "2 × 105 A.U.",
-          "2 × 106 A.U."
+          "2 × 10³ A.U.",
+          "2 × 10⁴ A.U.",
+          "2 × 10⁵ A.U.",
+          "2 × 10⁶ A.U."
         ]
       },
       {
@@ -12521,7 +12881,7 @@
         "microTopicId": "gs/geography/universe-and-solar-system",
         "answer": "a",
         "answer_src": "archive",
-        "stem": "In a group discussion on shape and size of the Earth, three students stated the following points:\n• Student 1: The shape of the Earth is basically an oblate spheroid.\n• Student 2: The polar diameter of the Earth is more than the equatorial diameter.\n• Student 3: Bulge along the equatorial region is due to revolution of the Earth. Who among the above students is/are correct?",
+        "stem": "In a group discussion on shape and size of the Earth, three students stated the following points:\n• Student 1: The shape of the Earth is basically an oblate spheroid.\n• Student 2: The polar diameter of the Earth is more than the equatorial diameter.\n• Student 3: Bulge along the equatorial region is due to revolution of the Earth.\nWho among the above students is/are correct?",
         "options": [
           "Student 1 only",
           "Student 1 and Student 2 only",
@@ -13727,13 +14087,37 @@
         "microTopicId": "gs/economics/infrastructure",
         "answer": "b",
         "answer_src": "archive",
-        "stem": "Match List-I with List-II and select the correct answer using the code given below the Lists :\nList-I (Railway Zone)\nA. East Central\nB. North Eastern\nC. Northeast Frontier\nD. North Western\nList-II (Headquarters)\n1. Gorakhpur\n2. Jaipur\n3. Hajipur\n4. Maligaon",
+        "stem": "Match List-I with List-II and select the correct answer using the code given below the Lists :",
         "options": [
-          "A-3, B-4, C-1, D-2",
-          "A-3, B-1, C-4, D-2",
-          "A-2, B-1, C-4, D-3",
-          "A-2, B-4, C-1, D-3"
-        ]
+          "A B C D: 3 4 1 2",
+          "A B C D: 3 1 4 2",
+          "A B C D: 2 1 4 3",
+          "A B C D: 2 4 1 3"
+        ],
+        "table": {
+          "columns": [
+            "List-I (Railway Zone)",
+            "List-II (Headquarters)"
+          ],
+          "rows": [
+            [
+              "A. East Central",
+              "1. Gorakhpur"
+            ],
+            [
+              "B. North Eastern",
+              "2. Jaipur"
+            ],
+            [
+              "C. Northeast Frontier",
+              "3. Hajipur"
+            ],
+            [
+              "D. North Western",
+              "4. Maligaon"
+            ]
+          ]
+        }
       },
       {
         "id": "nda-gs-2022-2-100",
@@ -14413,10 +14797,10 @@
         "answer_src": "archive",
         "stem": "Which one of the following regarding density of water at atmospheric pressure is correct ?",
         "options": [
-          "Density of water at 4°C is 1000 kg/m3.",
-          "Density of water at 0°C is 1000 kg/m3.",
-          "Density of water at 0°C is 100 kg/m3.",
-          "Density of water at 4°C is 10 kg/m3."
+          "Density of water at 4°C is 1000 kg/m³.",
+          "Density of water at 0°C is 1000 kg/m³.",
+          "Density of water at 0°C is 100 kg/m³.",
+          "Density of water at 4°C is 10 kg/m³."
         ]
       },
       {
@@ -14900,7 +15284,7 @@
         "stem": "Which one of the following conclusions could not be derived from Rutherford’s α-particle scattering experiment ?",
         "options": [
           "Most of the space in the atom is empty.",
-          "The radius of the atom is about 105 times the radius of the nucleus.",
+          "The radius of the atom is about 10⁵ times the radius of the nucleus.",
           "Electrons move in a circular path of fixed energy called orbits.",
           "Nearly all the mass of the atom resides in the nucleus."
         ]
@@ -15833,13 +16217,37 @@
         "microTopicId": "gs/economics/infrastructure",
         "answer": "b",
         "answer_src": "archive",
-        "stem": "Match List I with List II and select the correct answer using the code given below the lists:\nList I (Place) — List II (Feature)\nA. Mumbai — 1. Queen of the Arabian Sea\nB. Visakhapatnam — 2. Biggest port of India\nC. Chennai — 3. Land-locked harbour\nD. Kochi — 4. Oldest port on the Eastern Coast",
+        "stem": "Match List I with List II and select the correct answer using the code given below the lists:",
         "options": [
-          "A-2, B-4, C-3, D-1",
-          "A-2, B-3, C-4, D-1",
-          "A-1, B-3, C-4, D-2",
-          "A-1, B-4, C-3, D-2"
-        ]
+          "A B C D: 2 4 3 1",
+          "A B C D: 2 3 4 1",
+          "A B C D: 1 3 4 2",
+          "A B C D: 1 4 3 2"
+        ],
+        "table": {
+          "columns": [
+            "List I (Place)",
+            "List II (Feature)"
+          ],
+          "rows": [
+            [
+              "A. Mumbai",
+              "1. Queen of the Arabian Sea"
+            ],
+            [
+              "B. Visakhapatnam",
+              "2. Biggest port of India"
+            ],
+            [
+              "C. Chennai",
+              "3. Land-locked harbour"
+            ],
+            [
+              "D. Kochi",
+              "4. Oldest port on the Eastern Coast"
+            ]
+          ]
+        }
       },
       {
         "id": "nda-gs-2021-2-053",
@@ -16373,13 +16781,37 @@
         "microTopicId": "gs/geography/rivers-and-drainage",
         "answer": "a",
         "answer_src": "archive",
-        "stem": "Match List I with List II and select the correct answer using the code given below the lists:\nList I (Dam) — List II (State)\nA. Hirakud — 1. Gujarat\nB. Panchet — 2. Bihar\nC. Kosi — 3. Odisha\nD. Ukai — 4. Jharkhand",
+        "stem": "Match List I with List II and select the correct answer using the code given below the lists:",
         "options": [
-          "A-3, B-4, C-2, D-1",
-          "A-3, B-2, C-4, D-1",
-          "A-1, B-2, C-4, D-3",
-          "A-1, B-4, C-2, D-3"
-        ]
+          "A B C D: 3 4 2 1",
+          "A B C D: 3 2 4 1",
+          "A B C D: 1 2 4 3",
+          "A B C D: 1 4 2 3"
+        ],
+        "table": {
+          "columns": [
+            "List I (Dam)",
+            "List II (State)"
+          ],
+          "rows": [
+            [
+              "A. Hirakud",
+              "1. Gujarat"
+            ],
+            [
+              "B. Panchet",
+              "2. Bihar"
+            ],
+            [
+              "C. Kosi",
+              "3. Odisha"
+            ],
+            [
+              "D. Ukai",
+              "4. Jharkhand"
+            ]
+          ]
+        }
       },
       {
         "id": "nda-gs-2021-2-085",
@@ -17255,13 +17687,37 @@
         "microTopicId": "gs/economics/growth-and-national-income",
         "answer": "b",
         "answer_src": "archive",
-        "stem": "Match List I with List II and select the correct answer using the code given below the Lists:\nList I (Major Objective) — List II (Five Year Plan)\nA. Faster and more inclusive growth — 1. First\nB. Faster, more inclusive and sustainable growth — 2. Fifth\nC. Correction of distortions caused by Second World War — 3. Eleventh\nD. Attaining self-reliance — 4. Twelfth",
+        "stem": "Match List I with List II and select the correct answer using the code given below the Lists:",
         "options": [
-          "A-3, B-1, C-4, D-2",
-          "A-3, B-4, C-1, D-2",
-          "A-2, B-4, C-1, D-3",
-          "A-2, B-1, C-4, D-3"
-        ]
+          "A B C D: 3 1 4 2",
+          "A B C D: 3 4 1 2",
+          "A B C D: 2 4 1 3",
+          "A B C D: 2 1 4 3"
+        ],
+        "table": {
+          "columns": [
+            "List I (Major Objective)",
+            "List II (Five Year Plan)"
+          ],
+          "rows": [
+            [
+              "A. Faster and more inclusive growth",
+              "1. First"
+            ],
+            [
+              "B. Faster, more inclusive and sustainable growth",
+              "2. Fifth"
+            ],
+            [
+              "C. Correction of distortions caused by Second World War",
+              "3. Eleventh"
+            ],
+            [
+              "D. Attaining self-reliance",
+              "4. Twelfth"
+            ]
+          ]
+        }
       },
       {
         "id": "nda-gs-2020-1-057",
@@ -18153,8 +18609,8 @@
         "session": "I",
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-ability-test-11.pdf",
         "microTopicId": "gs/modern-history/cripps-mission",
-        "answer": "c",
-        "answer_src": "archive",
+        "answer": "b",
+        "answer_src": "editorial",
         "stem": "The principle that the framing of the new Constitution for independent India should be primarily (though not solely) the responsibility of Indians themselves, was for the first time conceded in the",
         "options": [
           "Government of India Act, 1935",
@@ -18909,8 +19365,8 @@
         "session": "I",
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-ability-test-13.pdf",
         "microTopicId": "gs/geography/weather-and-climatology",
-        "answer": "d",
-        "answer_src": "archive",
+        "answer": "a",
+        "answer_src": "editorial",
         "stem": "\"Inversion of Rainfall\" is associated with",
         "options": [
           "Orographic rainfall",
@@ -19215,8 +19671,8 @@
         "session": "I",
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-ability-test-13.pdf",
         "microTopicId": "gs/geography/universe-and-solar-system",
-        "answer": "a",
-        "answer_src": "archive",
+        "answer": "c",
+        "answer_src": "editorial",
         "stem": "Which of the following is/are environmental effects of Rotation of the Earth?\n1. Daily or diurnal rhythm in daylight and air temperature\n2. Flow path of both air and water are turned consistently in a sideward direction\n3. The movement of the tides\nSelect the correct answer using the code given below:",
         "options": [
           "1 and 2 only",
@@ -19647,8 +20103,8 @@
         "session": "I",
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-ability-test-13.pdf",
         "microTopicId": "gs/geography/places-in-india",
-        "answer": "a",
-        "answer_src": "archive",
+        "answer": "d",
+        "answer_src": "editorial",
         "stem": "Which one of the following Union Territories of India is the smallest in terms of geographical area?",
         "options": [
           "Daman and Diu",
@@ -19809,8 +20265,8 @@
         "session": "I",
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-ability-test-13.pdf",
         "microTopicId": "gs/international-relations/security-and-arms-control",
-        "answer": "b",
-        "answer_src": "archive",
+        "answer": "d",
+        "answer_src": "editorial",
         "stem": "IMBEX is a joint exercise conducted regularly between Armies of India and",
         "options": [
           "Malaysia",
@@ -19881,8 +20337,8 @@
         "session": "I",
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/07/general-ability-test-13.pdf",
         "microTopicId": "gs/geography/places-in-india",
-        "answer": "b",
-        "answer_src": "archive",
+        "answer": "d",
+        "answer_src": "editorial",
         "stem": "Which of the following pairs of old names and new names of islands in India is/are correctly matched?\n1. Ross Island : Shaheed Dweep\n2. Neil Island : Netaji Subhas Chandra Bose Dweep\n3. Havelock Island : Swaraj Dweep\nSelect the correct answer using the code given below:",
         "options": [
           "1, 2 and 3",
@@ -22349,7 +22805,7 @@
         "microTopicId": "gs/medieval-history/medieval-foreign-travellers",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "Which of the following pairs are correctly matched ? Traveller — Country from\n1. Marco Polo — Italy\n2. Ibn Battuta — Morocco\n3. Nikitin — Russia\n4. Seydi Ali Reis — Turkey\nSelect the correct answer using the code given below :",
+        "stem": "Which of the following pairs are correctly matched ?\nTraveller — Country from\n1. Marco Polo — Italy\n2. Ibn Battuta — Morocco\n3. Nikitin — Russia\n4. Seydi Ali Reis — Turkey\nSelect the correct answer using the code given below :",
         "options": [
           "1, 2 and 3 only",
           "2 and 3 only",
@@ -23195,13 +23651,37 @@
         "microTopicId": "gs/geography/rivers-and-drainage",
         "answer": "b",
         "answer_src": "archive",
-        "stem": "Match List-I with List-II and select the correct answer using the code given below the Lists :\nList-I (River Basin)\nA. Bhagirathi\nB. Alaknanda\nC. Nayar\nD. Ganga\nList-II (Town)\n1. Lansdowne\n2. Narendra Nagar\n3. Uttarkashi\n4. Pauri",
+        "stem": "Match List-I with List-II and select the correct answer using the code given below the Lists :",
         "options": [
-          "A–3, B–1, C–4, D–2",
-          "A–3, B–4, C–1, D–2",
-          "A–2, B–4, C–1, D–3",
-          "A–2, B–1, C–4, D–3"
-        ]
+          "A B C D: 3 1 4 2",
+          "A B C D: 3 4 1 2",
+          "A B C D: 2 4 1 3",
+          "A B C D: 2 1 4 3"
+        ],
+        "table": {
+          "columns": [
+            "List-I (River Basin)",
+            "List-II (Town)"
+          ],
+          "rows": [
+            [
+              "A. Bhagirathi",
+              "1. Lansdowne"
+            ],
+            [
+              "B. Alaknanda",
+              "2. Narendra Nagar"
+            ],
+            [
+              "C. Nayar",
+              "3. Uttarkashi"
+            ],
+            [
+              "D. Ganga",
+              "4. Pauri"
+            ]
+          ]
+        }
       },
       {
         "id": "nda-gs-2018-2-097",
@@ -23213,13 +23693,37 @@
         "microTopicId": "gs/geography/weather-and-climatology",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "Match List-I with List-II and select the correct answer using the code given below the Lists :\nList-I (Local Wind)\nA. Yamo\nB. Black Roller\nC. Bise\nD. Haboob\nList-II (Place)\n1. Sudan\n2. France\n3. Japan\n4. North America",
+        "stem": "Match List-I with List-II and select the correct answer using the code given below the Lists :",
         "options": [
-          "A–1, B–4, C–2, D–3",
-          "A–1, B–2, C–4, D–3",
-          "A–3, B–4, C–2, D–1",
-          "A–3, B–2, C–4, D–1"
-        ]
+          "A B C D: 1 4 2 3",
+          "A B C D: 1 2 4 3",
+          "A B C D: 3 4 2 1",
+          "A B C D: 3 2 4 1"
+        ],
+        "table": {
+          "columns": [
+            "List-I (Local Wind)",
+            "List-II (Place)"
+          ],
+          "rows": [
+            [
+              "A. Yamo",
+              "1. Sudan"
+            ],
+            [
+              "B. Black Roller",
+              "2. France"
+            ],
+            [
+              "C. Bise",
+              "3. Japan"
+            ],
+            [
+              "D. Haboob",
+              "4. North America"
+            ]
+          ]
+        }
       },
       {
         "id": "nda-gs-2018-2-098",
@@ -23285,13 +23789,37 @@
         "microTopicId": "gs/economics/infrastructure",
         "answer": "b",
         "answer_src": "archive",
-        "stem": "Match List-I with List-II and select the correct answer using the code given below the Lists :\nList-I (Major Port)\nA. Kolkata\nB. Mormugao\nC. Visakhapatnam\nD. Paradip\nList-II (Location)\n1. Landlocked area\n2. In the delta region\n3. On the riverside\n4. On the entrance of the estuary",
+        "stem": "Match List-I with List-II and select the correct answer using the code given below the Lists :",
         "options": [
-          "A–3, B–1, C–4, D–2",
-          "A–3, B–4, C–1, D–2",
-          "A–2, B–4, C–1, D–3",
-          "A–2, B–1, C–4, D–3"
-        ]
+          "A B C D: 3 1 4 2",
+          "A B C D: 3 4 1 2",
+          "A B C D: 2 4 1 3",
+          "A B C D: 2 1 4 3"
+        ],
+        "table": {
+          "columns": [
+            "List-I (Major Port)",
+            "List-II (Location)"
+          ],
+          "rows": [
+            [
+              "A. Kolkata",
+              "1. Landlocked area"
+            ],
+            [
+              "B. Mormugao",
+              "2. In the delta region"
+            ],
+            [
+              "C. Visakhapatnam",
+              "3. On the riverside"
+            ],
+            [
+              "D. Paradip",
+              "4. On the entrance of the estuary"
+            ]
+          ]
+        }
       },
       {
         "id": "nda-gs-2018-2-102",
@@ -23429,13 +23957,37 @@
         "microTopicId": "gs/geography/climatic-and-natural-regions",
         "answer": "a",
         "answer_src": "archive",
-        "stem": "Match List-I with List-II and select the correct answer using the code given below the Lists :\nList-I (Köppen's Climatic Type)\nA. Tropical wet\nB. Mid-latitude desert\nC. Mediterranean\nD. Humid continental\nList-II (Letter Code)\n1. Af\n2. Cs\n3. Df\n4. BWk",
+        "stem": "Match List-I with List-II and select the correct answer using the code given below the Lists :",
         "options": [
-          "A–1, B–4, C–2, D–3",
-          "A–1, B–2, C–4, D–3",
-          "A–3, B–2, C–4, D–1",
-          "A–3, B–4, C–2, D–1"
-        ]
+          "A B C D: 1 4 2 3",
+          "A B C D: 1 2 4 3",
+          "A B C D: 3 2 4 1",
+          "A B C D: 3 4 2 1"
+        ],
+        "table": {
+          "columns": [
+            "List-I (Köppen's Climatic Type)",
+            "List-II (Letter Code)"
+          ],
+          "rows": [
+            [
+              "A. Tropical wet",
+              "1. Af"
+            ],
+            [
+              "B. Mid-latitude desert",
+              "2. Cs"
+            ],
+            [
+              "C. Mediterranean",
+              "3. Df"
+            ],
+            [
+              "D. Humid continental",
+              "4. BWk"
+            ]
+          ]
+        }
       },
       {
         "id": "nda-gs-2018-2-116",
@@ -23447,13 +23999,37 @@
         "microTopicId": "gs/economics/infrastructure",
         "answer": "d",
         "answer_src": "archive",
-        "stem": "Match List-I with List-II and select the correct answer using the code given below the Lists :\nList-I (Railway Zone)\nA. West Central\nB. South East Central\nC. East Central\nD. North Eastern\nList-II (Headquarters)\n1. Jabalpur\n2. Gorakhpur\n3. Bilaspur\n4. Hajipur",
+        "stem": "Match List-I with List-II and select the correct answer using the code given below the Lists :",
         "options": [
-          "A–2, B–3, C–4, D–1",
-          "A–1, B–4, C–3, D–2",
-          "A–2, B–4, C–3, D–1",
-          "A–1, B–3, C–4, D–2"
-        ]
+          "A B C D: 2 3 4 1",
+          "A B C D: 1 4 3 2",
+          "A B C D: 2 4 3 1",
+          "A B C D: 1 3 4 2"
+        ],
+        "table": {
+          "columns": [
+            "List-I (Railway Zone)",
+            "List-II (Headquarters)"
+          ],
+          "rows": [
+            [
+              "A. West Central",
+              "1. Jabalpur"
+            ],
+            [
+              "B. South East Central",
+              "2. Gorakhpur"
+            ],
+            [
+              "C. East Central",
+              "3. Bilaspur"
+            ],
+            [
+              "D. North Eastern",
+              "4. Hajipur"
+            ]
+          ]
+        }
       },
       {
         "id": "nda-gs-2018-2-117",
@@ -23609,7 +24185,7 @@
         "microTopicId": "gs/medieval-history/bhakti-and-sufi",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "Which one of the following pairs is correctly matched? Bhakti Saint : Philosophy",
+        "stem": "Which one of the following pairs is correctly matched?\nBhakti Saint : Philosophy",
         "options": [
           "Shankara : Avadhuta",
           "Ramananda : Kevaladvaita",
@@ -23681,13 +24257,37 @@
         "microTopicId": "gs/modern-history/freedom-movement-personalities",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "Match List-I with List-II and select the correct answer using the code given below the Lists :\nList-I (Author)\nA. Bal Gangadhar Tilak\nB. Dadabhai Naoroji\nC. Mahatma Gandhi\nD. Jawaharlal Nehru\nList-II (Book)\n1. The Arctic Home in the Vedas\n2. Hind Swaraj\n3. The Discovery of India\n4. Poverty and Un-British Rule in India",
+        "stem": "Match List-I with List-II and select the correct answer using the code given below the Lists :",
         "options": [
-          "A–3, B–4, C–2, D–1",
-          "A–3, B–2, C–4, D–1",
-          "A–1, B–4, C–2, D–3",
-          "A–1, B–2, C–4, D–3"
-        ]
+          "A B C D: 3 4 2 1",
+          "A B C D: 3 2 4 1",
+          "A B C D: 1 4 2 3",
+          "A B C D: 1 2 4 3"
+        ],
+        "table": {
+          "columns": [
+            "List-I (Author)",
+            "List-II (Book)"
+          ],
+          "rows": [
+            [
+              "A. Bal Gangadhar Tilak",
+              "1. The Arctic Home in the Vedas"
+            ],
+            [
+              "B. Dadabhai Naoroji",
+              "2. Hind Swaraj"
+            ],
+            [
+              "C. Mahatma Gandhi",
+              "3. The Discovery of India"
+            ],
+            [
+              "D. Jawaharlal Nehru",
+              "4. Poverty and Un-British Rule in India"
+            ]
+          ]
+        }
       },
       {
         "id": "nda-gs-2018-2-134",
@@ -24275,13 +24875,37 @@
         "microTopicId": "gs/economics/industry",
         "answer": "a",
         "answer_src": "reviewed",
-        "stem": "Match List I with List II and select the correct answer using the code given below the Lists:\nList I: A. Petrochemical; B. Aircraft; C. Machine tools; D. Cotton textiles\nList II: 1. Coimbatore; 2. Pinjore; 3. Bengaluru; 4. Bongaigaon",
+        "stem": "Match List I with List II and select the correct answer using the code given below the Lists:",
         "options": [
-          "A-4, B-3, C-2, D-1",
-          "A-4, B-2, C-3, D-1",
-          "A-1, B-2, C-3, D-4",
-          "A-1, B-3, C-2, D-4"
-        ]
+          "A B C D: 4 3 2 1",
+          "A B C D: 4 2 3 1",
+          "A B C D: 1 2 3 4",
+          "A B C D: 1 3 2 4"
+        ],
+        "table": {
+          "columns": [
+            "List I",
+            "List II"
+          ],
+          "rows": [
+            [
+              "A. Petrochemical",
+              "1. Coimbatore"
+            ],
+            [
+              "B. Aircraft",
+              "2. Pinjore"
+            ],
+            [
+              "C. Machine tools",
+              "3. Bengaluru"
+            ],
+            [
+              "D. Cotton textiles",
+              "4. Bongaigaon"
+            ]
+          ]
+        }
       },
       {
         "id": "nda-gs-2017-1-072",
@@ -24419,13 +25043,37 @@
         "microTopicId": "gs/science-tech/optics",
         "answer": "a",
         "answer_src": "reviewed",
-        "stem": "Match List I with List II and select the correct answer using the code given below the Lists:\nList I: A. Hypermetropia; B. Presbyopia; C. Myopia; D. Cataract\nList II: 1. Concave lens; 2. Bifocal lens; 3. Surgery; 4. Convex lens",
+        "stem": "Match List I with List II and select the correct answer using the code given below the Lists:",
         "options": [
-          "A-4, B-2, C-1, D-3",
-          "A-4, B-1, C-2, D-3",
-          "A-3, B-1, C-2, D-4",
-          "A-3, B-2, C-1, D-4"
-        ]
+          "A B C D: 4 2 1 3",
+          "A B C D: 4 1 2 3",
+          "A B C D: 3 1 2 4",
+          "A B C D: 3 2 1 4"
+        ],
+        "table": {
+          "columns": [
+            "List I",
+            "List II"
+          ],
+          "rows": [
+            [
+              "A. Hypermetropia",
+              "1. Concave lens"
+            ],
+            [
+              "B. Presbyopia",
+              "2. Bifocal lens"
+            ],
+            [
+              "C. Myopia",
+              "3. Surgery"
+            ],
+            [
+              "D. Cataract",
+              "4. Convex lens"
+            ]
+          ]
+        }
       },
       {
         "id": "nda-gs-2017-1-089",
@@ -24509,13 +25157,37 @@
         "microTopicId": "gs/science-tech/chemistry-and-materials",
         "answer": "d",
         "answer_src": "reviewed",
-        "stem": "Match List I with List II and select the correct answer using the code given below the Lists:\n(Noble gas / Use)\nList I: A. Argon; B. Neon; C. Krypton; D. Xenon\nList II: 1. In lights for advertising display; 2. Airport landing lights and in light houses; 3. Light in photographer's flash gun; 4. In tungsten filament to last longer",
+        "stem": "Match List I with List II and select the correct answer using the code given below the Lists:",
         "options": [
-          "A-3, B-1, C-2, D-4",
-          "A-3, B-2, C-1, D-4",
-          "A-4, B-2, C-1, D-3",
-          "A-4, B-1, C-2, D-3"
-        ]
+          "A B C D: 3 1 2 4",
+          "A B C D: 3 2 1 4",
+          "A B C D: 4 2 1 3",
+          "A B C D: 4 1 2 3"
+        ],
+        "table": {
+          "columns": [
+            "List I (Noble gas)",
+            "List II (Use)"
+          ],
+          "rows": [
+            [
+              "A. Argon",
+              "1. In lights for advertising display"
+            ],
+            [
+              "B. Neon",
+              "2. Airport landing lights and in light houses"
+            ],
+            [
+              "C. Krypton",
+              "3. Light in photographer's flash gun"
+            ],
+            [
+              "D. Xenon",
+              "4. In tungsten filament to last longer"
+            ]
+          ]
+        }
       },
       {
         "id": "nda-gs-2017-1-095",
@@ -24761,13 +25433,37 @@
         "microTopicId": "gs/polity/amendments",
         "answer": "b",
         "answer_src": "reviewed",
-        "stem": "Match List I with List II and select the correct answer using the code given below the Lists:\n(Amendment to the Constitution of India / Subject)\nList I: A. 52nd Amendment Act, 1985; B. 73rd Amendment Act, 1992; C. 61st Amendment Act, 1988; D. 86th Amendment Act, 2002\nList II: 1. Reduction of voting age from 21 to 18; 2. Right to Education; 3. Panchayati Raj; 4. Disqualification on grounds of defection",
+        "stem": "Match List I with List II and select the correct answer using the code given below the Lists:",
         "options": [
-          "A-4, B-1, C-3, D-2",
-          "A-4, B-3, C-1, D-2",
-          "A-2, B-3, C-1, D-4",
-          "A-2, B-1, C-3, D-4"
-        ]
+          "A B C D: 4 1 3 2",
+          "A B C D: 4 3 1 2",
+          "A B C D: 2 3 1 4",
+          "A B C D: 2 1 3 4"
+        ],
+        "table": {
+          "columns": [
+            "List I (Amendment to the Constitution of India)",
+            "List II (Subject)"
+          ],
+          "rows": [
+            [
+              "A. 52nd Amendment Act, 1985",
+              "1. Reduction of voting age from 21 to 18"
+            ],
+            [
+              "B. 73rd Amendment Act, 1992",
+              "2. Right to Education"
+            ],
+            [
+              "C. 61st Amendment Act, 1988",
+              "3. Panchayati Raj"
+            ],
+            [
+              "D. 86th Amendment Act, 2002",
+              "4. Disqualification on grounds of defection"
+            ]
+          ]
+        }
       },
       {
         "id": "nda-gs-2017-1-113",
@@ -24815,13 +25511,37 @@
         "microTopicId": "gs/geography/minerals-and-energy-resources",
         "answer": "c",
         "answer_src": "reviewed",
-        "stem": "Match List I with List II and select the correct answer using the code given below the Lists:\n(Place / Mineral)\nList I: A. Lakwa; B. Malanjkhand; C. Kalakot; D. Zawar\nList II: 1. Copper; 2. Petroleum; 3. Zinc; 4. Coal",
+        "stem": "Match List I with List II and select the correct answer using the code given below the Lists:",
         "options": [
-          "A-3, B-4, C-1, D-2",
-          "A-3, B-1, C-4, D-2",
-          "A-2, B-1, C-4, D-3",
-          "A-2, B-4, C-1, D-3"
-        ]
+          "A B C D: 3 4 1 2",
+          "A B C D: 3 1 4 2",
+          "A B C D: 2 1 4 3",
+          "A B C D: 2 4 1 3"
+        ],
+        "table": {
+          "columns": [
+            "List I (Place)",
+            "List II (Mineral)"
+          ],
+          "rows": [
+            [
+              "A. Lakwa",
+              "1. Copper"
+            ],
+            [
+              "B. Malanjkhand",
+              "2. Petroleum"
+            ],
+            [
+              "C. Kalakot",
+              "3. Zinc"
+            ],
+            [
+              "D. Zawar",
+              "4. Coal"
+            ]
+          ]
+        }
       },
       {
         "id": "nda-gs-2017-1-116",
@@ -25103,13 +25823,37 @@
         "microTopicId": "gs/geography/minerals-and-energy-resources",
         "answer": "c",
         "answer_src": "reviewed",
-        "stem": "Match List I with List II and select the correct answer using the code given below the Lists:\n(Mineral deposit / State)\nList I: A. Gypsum; B. Graphite; C. Fluorspar; D. Nickel\nList II: 1. Odisha; 2. Gujarat; 3. Arunachal Pradesh; 4. Rajasthan",
+        "stem": "Match List I with List II and select the correct answer using the code given below the Lists:",
         "options": [
-          "A-1, B-3, C-2, D-4",
-          "A-1, B-2, C-3, D-4",
-          "A-4, B-3, C-2, D-1",
-          "A-4, B-2, C-3, D-1"
-        ]
+          "A B C D: 1 3 2 4",
+          "A B C D: 1 2 3 4",
+          "A B C D: 4 3 2 1",
+          "A B C D: 4 2 3 1"
+        ],
+        "table": {
+          "columns": [
+            "List I (Mineral deposit)",
+            "List II (State)"
+          ],
+          "rows": [
+            [
+              "A. Gypsum",
+              "1. Odisha"
+            ],
+            [
+              "B. Graphite",
+              "2. Gujarat"
+            ],
+            [
+              "C. Fluorspar",
+              "3. Arunachal Pradesh"
+            ],
+            [
+              "D. Nickel",
+              "4. Rajasthan"
+            ]
+          ]
+        }
       },
       {
         "id": "nda-gs-2017-1-141",

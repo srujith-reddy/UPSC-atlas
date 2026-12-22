@@ -537,7 +537,7 @@
         "tag_method": "source",
         "answer": "d",
         "answer_src": "archive",
-        "stem": "Consider the following eras in early India:\n1. Shaka era\n2. Kalachuri era\n3. Vikrama era\n4. Harsha era\n5. Gupta era Which one of the following is the correct chronological order of the above eras starting with the earliest?",
+        "stem": "Consider the following eras in early India:\n1. Shaka era\n2. Kalachuri era\n3. Vikrama era\n4. Harsha era\n5. Gupta era\nWhich one of the following is the correct chronological order of the above eras starting with the earliest?",
         "options": [
           "1-2-3-4-5",
           "3-1-5-2-4",
@@ -605,7 +605,7 @@
         "tag_method": "source",
         "answer": "d",
         "answer_src": "archive",
-        "stem": "Which of the following statements about the economy of Assam in the medieval period is/are correct? 5. Ahoms cast excellent matchlocks and made first rate gunpowder and artillery pieces 6. Assam adopted new crafts of brass-casting and making granulated sugar during this period 7. Sarthebari village (in Kamrup) was known for its skill in metal casting Select the answer using the code given below:",
+        "stem": "Which of the following statements about the economy of Assam in the medieval period is/are correct?\n1. Ahoms cast excellent matchlocks and made first rate gunpowder and artillery pieces\n2. Assam adopted new crafts of brass-casting and making granulated sugar during this period\n3. Sarthebari village (in Kamrup) was known for its skill in metal casting\nSelect the answer using the code given below:",
         "options": [
           "1 only",
           "1 and 2 only",
@@ -622,7 +622,7 @@
         "tag_method": "rule",
         "answer": "a",
         "answer_src": "archive",
-        "stem": "Consider the following statements about Mahanavami dibba, a massive platform:\n1. It is situated on one of the highest points in the city of Vijayanagara\n2. Virupaksha temple is located on it Which of the above statements is/are correct?",
+        "stem": "Consider the following statements about Mahanavami dibba, a massive platform:\n1. It is situated on one of the highest points in the city of Vijayanagara\n2. Virupaksha temple is located on it\nWhich of the above statements is/are correct?",
         "options": [
           "1 only",
           "2 only",
@@ -843,13 +843,37 @@
         "tag_method": "rule",
         "answer": "d",
         "answer_src": "archive",
-        "stem": "Match List I with List II and select the correct answer using the code given below the Lists: | List I (Ocean Current) | List II (Location) | |---|---| | A. Kuroshio Current |\n1. Antarctic Ocean | | B. Agulhas Current |\n2. Pacific Ocean | | C. East Wind Drift |\n3. Atlantic Ocean | | D. Antilles Current |\n4. Indian Ocean | Code: A B C D",
+        "stem": "Match List I with List II and select the correct answer using the code given below the Lists:",
         "options": [
-          "3 4 1 2",
-          "3 1 4 2",
-          "2 1 4 3",
-          "2 4 1 3"
-        ]
+          "A B C D: 3 4 1 2",
+          "A B C D: 3 1 4 2",
+          "A B C D: 2 1 4 3",
+          "A B C D: 2 4 1 3"
+        ],
+        "table": {
+          "columns": [
+            "List I (Ocean Current)",
+            "List II (Location)"
+          ],
+          "rows": [
+            [
+              "A. Kuroshio Current",
+              "1. Antarctic Ocean"
+            ],
+            [
+              "B. Agulhas Current",
+              "2. Pacific Ocean"
+            ],
+            [
+              "C. East Wind Drift",
+              "3. Atlantic Ocean"
+            ],
+            [
+              "D. Antilles Current",
+              "4. Indian Ocean"
+            ]
+          ]
+        }
       },
       {
         "id": "capf-gs-2024-pyqp-q-3174",
@@ -860,7 +884,7 @@
         "tag_method": "rule",
         "answer": "b",
         "answer_src": "archive",
-        "stem": "Consider the following characteristics of a type of wind :\n1. They occur at upper levels in the atmosphere\n2. They are subjected to two forces, a pressure gradient force and the Coriolis force\n3. When the forces balance, air moves at right angles to the pressure gradient, parallel to the isobars Identify the type of wind on the basis of the given characteristics:",
+        "stem": "Consider the following characteristics of a type of wind :\n1. They occur at upper levels in the atmosphere\n2. They are subjected to two forces, a pressure gradient force and the Coriolis force\n3. When the forces balance, air moves at right angles to the pressure gradient, parallel to the isobars\nIdentify the type of wind on the basis of the given characteristics:",
         "options": [
           "Jet Stream",
           "Geostrophic Wind",
@@ -911,7 +935,7 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "Consider the following statements regarding the temperature of the Earth’s surface:\n1. The temperature of a surface is determined by net radiation\n2. Net radiation produces a radiant energy flow that can heat or cool a surface\n3. Net radiation balance is usually positive during the daytime and negative during night time\n3. Soil surface loses energy as temperature increases during the daytime\nWhich of the statements given above are correct?",
+        "stem": "Consider the following statements regarding the temperature of the Earth’s surface:\n1. The temperature of a surface is determined by net radiation\n2. Net radiation produces a radiant energy flow that can heat or cool a surface\n3. Net radiation balance is usually positive during the daytime and negative during night time\n4. Soil surface loses energy as temperature increases during the daytime\nWhich of the statements given above are correct?",
         "options": [
           "1 and 2 only",
           "3 and 4 only",
@@ -928,7 +952,7 @@
         "tag_method": "source",
         "answer": "a",
         "answer_src": "archive",
-        "stem": "With reference to ‘South Coast of Australia’ which of the following statements is/are correct? 4. It is situated along the Indian Ocean 5. It experiences rain during its winter months of December and January Select the answer using the code given below:",
+        "stem": "With reference to ‘South Coast of Australia’ which of the following statements is/are correct?\n1. It is situated along the Indian Ocean\n2. It experiences rain during its winter months of December and January\nSelect the answer using the code given below:",
         "options": [
           "1 only",
           "2 only",
@@ -945,7 +969,7 @@
         "tag_method": "source",
         "answer": "a",
         "answer_src": "archive",
-        "stem": "Consider the following statements:\n1. Black soil is considered suitable for growing rain-fed crops\n2. Black soil can retain moisture for a prolonged period, aiding crops to survive even in dry seasons With regard to the statements given above which of the following is/are correct?",
+        "stem": "Consider the following statements:\n1. Black soil is considered suitable for growing rain-fed crops\n2. Black soil can retain moisture for a prolonged period, aiding crops to survive even in dry seasons\nWith regard to the statements given above which of the following is/are correct?",
         "options": [
           "Both the statements are correct and statement 2 is the correct explanation of statement 1",
           "Both the statements are correct and statement 2 is NOT the correct explanation of statement 1",
@@ -1030,13 +1054,37 @@
         "tag_method": "source",
         "answer": "a",
         "answer_src": "archive",
-        "stem": "Match List I with List II and select the correct answer using the code given below the Lists: | List I (Commission/ Committee) | List II (Suggested Reform in Civil Service Examination) | |---|---| | A. Kothari Commission |\n1. Inclusion of Medical and Engineering subjects | | B. Satish Chandra Committee |\n2. Entrance Examination for Civil Service after Class XII | | C. P. C. Hota Committee |\n3. Objective methodology for personality assessment | | D. Prof. Y. K. Alagh Committee |\n4. Civil Services Mains examination (Written and Interview) | Code:",
+        "stem": "Match List I with List II and select the correct answer using the code given below the Lists:",
         "options": [
-          "A-4, B-1, C-2, D-3",
-          "A-4, B-2, C-1, D-3",
-          "A-3, B-1, C-2, D-4",
-          "A-3, B-2, C-1, D-4"
-        ]
+          "A B C D: 4 1 2 3",
+          "A B C D: 4 2 1 3",
+          "A B C D: 3 1 2 4",
+          "A B C D: 3 2 1 4"
+        ],
+        "table": {
+          "columns": [
+            "List I (Commission/ Committee)",
+            "List II (Suggested Reform in Civil Service Examination)"
+          ],
+          "rows": [
+            [
+              "A. Kothari Commission",
+              "1. Inclusion of Medical and Engineering subjects"
+            ],
+            [
+              "B. Satish Chandra Committee",
+              "2. Entrance Examination for Civil Service after Class XII"
+            ],
+            [
+              "C. P. C. Hota Committee",
+              "3. Objective methodology for personality assessment"
+            ],
+            [
+              "D. Prof. Y. K. Alagh Committee",
+              "4. Civil Services Mains examination (Written and Interview)"
+            ]
+          ]
+        }
       },
       {
         "id": "capf-gs-2024-pyqp-q-4779",
@@ -1472,13 +1520,37 @@
         "tag_method": "source",
         "answer": "a",
         "answer_src": "archive",
-        "stem": "Match List I with List II and select the correct answer using the code given below the Lists: | List I (Pigment in paint) | List II (Example) | |---|---| | A. Natural pigment |\n1. Chalk | | B. Synthetic pigment |\n2. White lead | | C. Reactive pigment |\n3. Red lead | | D. Inert pigment |\n4. Titanium |",
+        "stem": "Match List I with List II and select the correct answer using the code given below the Lists:",
         "options": [
-          "A-1, B-2, C-3, D-4",
-          "A-1, B-3, C-2, D-4",
-          "A-4, B-3, C-2, D-1",
-          "A-4, B-2, C-3, D-1"
-        ]
+          "A B C D: 1 2 3 4",
+          "A B C D: 1 3 2 4",
+          "A B C D: 4 3 2 1",
+          "A B C D: 4 2 3 1"
+        ],
+        "table": {
+          "columns": [
+            "List I (Pigment in paint)",
+            "List II (Example)"
+          ],
+          "rows": [
+            [
+              "A. Natural pigment",
+              "1. Chalk"
+            ],
+            [
+              "B. Synthetic pigment",
+              "2. White lead"
+            ],
+            [
+              "C. Reactive pigment",
+              "3. Red lead"
+            ],
+            [
+              "D. Inert pigment",
+              "4. Titanium"
+            ]
+          ]
+        }
       },
       {
         "id": "capf-gs-2024-pyqp-q-6859",
@@ -1710,13 +1782,37 @@
         "tag_method": "source",
         "answer": "d",
         "answer_src": "archive",
-        "stem": "Match List I with List II and select the correct answer using the code given below the Lists: | List (Climate Conference) | List II (Country) | |---|---| | A. COP-26 |\n1. Egypt | | B. COP-27 |\n2. Azerbaijan | | C. COP-28 |\n3. United Kingdom | | D. COP-29 |\n4. UAE |",
+        "stem": "Match List I with List II and select the correct answer using the code given below the Lists:",
         "options": [
-          "A-3, B-4, C-1, D-2",
-          "A-2, B-1, C-4, D-3",
-          "A-2, B-4, C-1, D-3",
-          "A-3, B-1, C-4, D-2"
-        ]
+          "A B C D: 3 4 1 2",
+          "A B C D: 2 1 4 3",
+          "A B C D: 2 4 1 3",
+          "A B C D: 3 1 4 2"
+        ],
+        "table": {
+          "columns": [
+            "List I (Climate Conference)",
+            "List II (Country)"
+          ],
+          "rows": [
+            [
+              "A. COP-26",
+              "1. Egypt"
+            ],
+            [
+              "B. COP-27",
+              "2. Azerbaijan"
+            ],
+            [
+              "C. COP-28",
+              "3. United Kingdom"
+            ],
+            [
+              "D. COP-29",
+              "4. UAE"
+            ]
+          ]
+        }
       },
       {
         "id": "capf-gs-2024-pyqp-q-8030",
@@ -1747,7 +1843,7 @@
         "stem": "Which one among the following statements with regard to the United Nations Climate Change Conference (COP28) is NOT correct?",
         "options": [
           "The ‘Global Stocktake’ is the central outcome of COP28",
-          "It recognized the need to limit global warming to 1-5°C",
+          "It recognized the need to limit global warming to 1.5°C",
           "It directed the developing countries to lead the transition away from fossil fuel",
           "It emphasized accelerated phasedown of coal-power"
         ]
@@ -1761,13 +1857,37 @@
         "tag_method": "source",
         "answer": "a",
         "answer_src": "archive",
-        "stem": "Match List-I with List-II and select the correct answer using the code given below the Lists: | List-I (Harappan Site) | List-II (Location) | |---|---| | A. Nageshwar |\n1. Uttar Pradesh | | B. Alamgirpur |\n2. Rajasthan | | C. Kalibangan |\n3. Saurashtra | | D. Rakhigarhi |\n4. Haryana | Code:",
+        "stem": "Match List-I with List-II and select the correct answer using the code given below the Lists:",
         "options": [
-          "A-3, B-1, C-2, D-4",
-          "A-4, B-2, C-1, D-3",
-          "A-4, B-1, C-2, D-3",
-          "A-3, B-2, C-1, D-4"
-        ]
+          "A B C D: 3 1 2 4",
+          "A B C D: 4 2 1 3",
+          "A B C D: 4 1 2 3",
+          "A B C D: 3 2 1 4"
+        ],
+        "table": {
+          "columns": [
+            "List-I (Harappan Site)",
+            "List-II (Location)"
+          ],
+          "rows": [
+            [
+              "A. Nageshwar",
+              "1. Uttar Pradesh"
+            ],
+            [
+              "B. Alamgirpur",
+              "2. Rajasthan"
+            ],
+            [
+              "C. Kalibangan",
+              "3. Saurashtra"
+            ],
+            [
+              "D. Rakhigarhi",
+              "4. Haryana"
+            ]
+          ]
+        }
       },
       {
         "id": "capf-gs-2023-pyqp-q-241",
@@ -1863,13 +1983,37 @@
         "tag_method": "source",
         "answer": "b",
         "answer_src": "archive",
-        "stem": "Consider the following pairs with reference to textiles in Southern India: | Tax | Meaning | |---|---| |\n1. Panjupeeli | on cotton yarn | |\n2. Nulayam | on cotton thread | |\n3. Tari kadamai | on silk clothes | |\n4. Sella | on silk thread |\nWhich of the pairs given above is/are correct?",
+        "stem": "Consider the following pairs with reference to textiles in Southern India:\nWhich of the pairs given above is/are correct?",
         "options": [
           "1 only",
           "1 and 2 only",
           "2, 3 and 4 only",
           "1, 2, 3 and 4"
-        ]
+        ],
+        "table": {
+          "columns": [
+            "Tax",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "1. Panjupeeli",
+              "on cotton yarn"
+            ],
+            [
+              "2. Nulayam",
+              "on cotton thread"
+            ],
+            [
+              "3. Tari kadamai",
+              "on silk clothes"
+            ],
+            [
+              "4. Sella",
+              "on silk thread"
+            ]
+          ]
+        }
       },
       {
         "id": "capf-gs-2023-pyqp-q-374",
@@ -1897,7 +2041,7 @@
         "tag_method": "source",
         "answer": "d",
         "answer_src": "archive",
-        "stem": "Consider the following observations about the largest stupa at Sanchi:\n1. Going by information available from the inscriptions on the railings of the stupa, the construction of part of one of its gateways was financed by the Guild of Ivory workers.\n2. In its original early form, this stupa was plain except for the stone railings and the gateways, which were richly carved.\n3. The panels on the four gateways contain sculptures only in the front and have no sculptures on the rear side.\n4. In 1918, when the stupa was discovered, all of its four gates were intact but the mound was in poor condition.\n5. Art historians have established clear connections between the sculptures of the stupa with events described in Jataka Tales.\n6. War scenes have also been depicted in these sculptures. Which of the observations given above are correct?",
+        "stem": "Consider the following observations about the largest stupa at Sanchi:\n1. Going by information available from the inscriptions on the railings of the stupa, the construction of part of one of its gateways was financed by the Guild of Ivory workers.\n2. In its original early form, this stupa was plain except for the stone railings and the gateways, which were richly carved.\n3. The panels on the four gateways contain sculptures only in the front and have no sculptures on the rear side.\n4. In 1918, when the stupa was discovered, all of its four gates were intact but the mound was in poor condition.\n5. Art historians have established clear connections between the sculptures of the stupa with events described in Jataka Tales.\n6. War scenes have also been depicted in these sculptures.\nWhich of the observations given above are correct?",
         "options": [
           "1, 2, 3 and 4 only",
           "2, 3, 4 and 5 only",
@@ -1914,13 +2058,45 @@
         "tag_method": "source",
         "answer": "d",
         "answer_src": "archive",
-        "stem": "Which of the following pairs are correctly matched? | Inscription/Event | Time Period | |---|---| |\n1. Prayag Prashasti by Harishena | 4th century CE | |\n2. Chinese traveller Fa Xian’s Account | 6th century CE | |\n3. Mudrarakshasa of Vishakhadatta | 5th century CE | |\n4. Harshacharita of Banabhatta | 6th century CE | |\n5. Aihole Prashasti of Ravikirti | 7th century CE | |\n6. Kavirajamarga of Amoghavarsha | 8th century CE |\nSelect the correct answer using the code given below:",
+        "stem": "Which of the following pairs are correctly matched?\nSelect the correct answer using the code given below:",
         "options": [
           "1, 2 and 3 only",
           "2, 3 and 4 only",
           "4, 5 and 6 only",
           "1, 3 and 5 only"
-        ]
+        ],
+        "table": {
+          "columns": [
+            "Inscription/Event",
+            "Time Period"
+          ],
+          "rows": [
+            [
+              "1. Prayag Prashasti by Harishena",
+              "4th century CE"
+            ],
+            [
+              "2. Chinese traveller Fa Xian’s Account",
+              "6th century CE"
+            ],
+            [
+              "3. Mudrarakshasa of Vishakhadatta",
+              "5th century CE"
+            ],
+            [
+              "4. Harshacharita of Banabhatta",
+              "6th century CE"
+            ],
+            [
+              "5. Aihole Prashasti of Ravikirti",
+              "7th century CE"
+            ],
+            [
+              "6. Kavirajamarga of Amoghavarsha",
+              "8th century CE"
+            ]
+          ]
+        }
       },
       {
         "id": "capf-gs-2023-pyqp-q-959",
@@ -2088,7 +2264,7 @@
         "options": [
           "Keshub Chandra Sen",
           "Gopal Hari Deshmukh",
-          "M.G, Ranade",
+          "M.G. Ranade",
           "Gopal Ganesh Agarkar"
         ]
       },
@@ -2254,13 +2430,37 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "Match List-I with List-II and select the correct answer using the code given below the Lists: | List-I (Temperate Grassland) | List-II (Region) | |---|---| | A. Prairies |\n1. Eurasia | | B. Steppes |\n2. South Africa | | C. Pampas |\n3. North America | | D. Veldt |\n4. South America | Code:",
+        "stem": "Match List-I with List-II and select the correct answer using the code given below the Lists:",
         "options": [
           "A-2, B-1, C-4, D-3",
           "A-2, B-4, C-1, D-3",
           "A-3, B-1, C-4, D-2",
           "A-3, B-4, C-1, D-2"
-        ]
+        ],
+        "table": {
+          "columns": [
+            "List-I (Temperate Grassland)",
+            "List-II (Region)"
+          ],
+          "rows": [
+            [
+              "A. Prairies",
+              "1. Eurasia"
+            ],
+            [
+              "B. Steppes",
+              "2. South Africa"
+            ],
+            [
+              "C. Pampas",
+              "3. North America"
+            ],
+            [
+              "D. Veldt",
+              "4. South America"
+            ]
+          ]
+        }
       },
       {
         "id": "capf-gs-2023-pyqp-q-3517",
@@ -2271,7 +2471,7 @@
         "tag_method": "source",
         "answer": "a",
         "answer_src": "archive",
-        "stem": "Consider the following statements: 2. The Great Northern Plains are formed by basins of three distinct river systems the Indus, the Ganga and the Brahmaputra. 3. They are one of the most densely populated areas on Earth. 4. Between the Yamuna at Delhi and the Bay of Bengal, nearly 1600 km away, there is a drop of only 200 metres in elevation. Which of the statements given above are correct?",
+        "stem": "Consider the following statements:\n1. The Great Northern Plains are formed by basins of three distinct river systems the Indus, the Ganga and the Brahmaputra.\n2. They are one of the most densely populated areas on Earth.\n3. Between the Yamuna at Delhi and the Bay of Bengal, nearly 1600 km away, there is a drop of only 200 metres in elevation.\nWhich of the statements given above are correct?",
         "options": [
           "1, 2 and 3",
           "2 and 3 only",
@@ -2407,7 +2607,7 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "Which of the following statements about National Emergency is/are correct?\n1. A Proclamation of Emergency may be made by the President only when the security of India or any part thereof is threatened by war or external aggression or armed rebellion.\n2. The Government of India acquires power to give directions to a State on any matter.\n3. The Proclamation of Emergency does not suspend the State legislature.\n3. The Proclamation of Emergency can continue for a maximum period of six months at a time only if approved by resolutions of both the Houses of Parliament.\nSelect the correct answer using the code given below:",
+        "stem": "Which of the following statements about National Emergency is/are correct?\n1. A Proclamation of Emergency may be made by the President only when the security of India or any part thereof is threatened by war or external aggression or armed rebellion.\n2. The Government of India acquires power to give directions to a State on any matter.\n3. The Proclamation of Emergency does not suspend the State legislature.\n4. The Proclamation of Emergency can continue for a maximum period of six months at a time only if approved by resolutions of both the Houses of Parliament.\nSelect the correct answer using the code given below:",
         "options": [
           "1 only",
           "1 and 2 only",
@@ -2611,7 +2811,7 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "Which of the following is/are not correct about the Mother’s Absolute Affection Programme? 3. Allows all pregnant women to absolutely free and no-expense delivery in public health institutions. 4. Provides assured, comprehensive and quality antenatal care. 5. Promotes undiluted focus on breastfeeding. 6. Provides medical and nutritional care to severely acute malnourished children. Select the correct answer using the code given below:",
+        "stem": "Which of the following is/are not correct about the Mother’s Absolute Affection Programme?\n1. Allows all pregnant women to absolutely free and no-expense delivery in public health institutions.\n2. Provides assured, comprehensive and quality antenatal care.\n3. Promotes undiluted focus on breastfeeding.\n4. Provides medical and nutritional care to severely acute malnourished children.\nSelect the correct answer using the code given below:",
         "options": [
           "1, 2 and 3 only",
           "2 and 3 only",
@@ -2696,7 +2896,7 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "Using the code given below identify the type of farming on the basis of given characteristics:\n1. The produce is consumed entirely on mainly by the family who work the land or tend the livestock.\n2. Ifa small surplus is produced, it may be sold or bartered.\n3. It is generally small scale and labour intensive with little or no technological input.",
+        "stem": "Using the code given below identify the type of farming on the basis of given characteristics:\n1. The produce is consumed entirely or mainly by the family who work the land or tend the livestock.\n2. If a small surplus is produced, it may be sold or bartered.\n3. It is generally small scale and labour intensive with little or no technological input.",
         "options": [
           "Extensive farming",
           "Intensive farming",
@@ -3040,7 +3240,7 @@
         "options": [
           "It moves with a uniform velocity.",
           "It moves with a uniform speed.",
-          "It moves with acceleration. a non-uniform",
+          "It moves with a non-uniform acceleration.",
           "It moves with a uniform acceleration."
         ]
       },
@@ -3090,7 +3290,7 @@
         "stem": "NISAR satellite is manufactured jointly by Indian Space Research Organisation and:",
         "options": [
           "Japan Aerospace Exploration Agency",
-          "National Aeronautics Administration and Space",
+          "National Aeronautics and Space Administration",
           "Russian Federal Space Agency",
           "European Space Agency"
         ]
@@ -3206,7 +3406,7 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "Which of the following statements is/ are correct about ‘Action for Climate Empowerment’ (ACE)? 3. It is a term adopted by the UN Framework Convention on Climate Change. 2. This term is related to the Paris Agreement. Select the correct answer using the code given below:",
+        "stem": "Which of the following statements is/are correct about ‘Action for Climate Empowerment’ (ACE)?\n1. It is a term adopted by the UN Framework Convention on Climate Change.\n2. This term is related to the Paris Agreement.\nSelect the correct answer using the code given below:",
         "options": [
           "1 only",
           "2 only",
@@ -3223,7 +3423,7 @@
         "tag_method": "source",
         "answer": "b",
         "answer_src": "archive",
-        "stem": "What is ‘Climate Neutral Now’ initiative?\n1. It encourages organizations and other interested stakeholders to act now in order to achieve’a carbon neutral world by 2030.\n2. It derives its aims from the Paris Agreement.\nSelect the correct answer using the code given below:",
+        "stem": "What is ‘Climate Neutral Now’ initiative?\n1. It encourages organizations and other interested stakeholders to act now in order to achieve a carbon neutral world by 2030.\n2. It derives its aims from the Paris Agreement.\nSelect the correct answer using the code given below:",
         "options": [
           "1 only",
           "2 only",
@@ -3240,13 +3440,37 @@
         "tag_method": "source",
         "answer": "d",
         "answer_src": "archive",
-        "stem": "Match List-I with List-II and select the correct answer using the code given below the Lists: | List-I (International Convention) | List-II (Theme) | |---|---| | A. Stockholm Convention |\n1. Hazardous chemicals and pesticides in international trade | | B. Minamata Convention |\n2. Persistent organic pollutants | | C. Basel Convention |\n3. Binding instrument on mercury | | D. Rotterdam Convention |\n4. Transboundary movement of hazardous wastes and their disposal |",
+        "stem": "Match List-I with List-II and select the correct answer using the code given below the Lists:",
         "options": [
           "A-1, B-4, C-3, D-2",
           "A-1, B-3, C-4, D-2",
           "A-2, B-4, C-3, D-1",
           "A-2, B-3, C-4, D-1"
-        ]
+        ],
+        "table": {
+          "columns": [
+            "List-I (International Convention)",
+            "List-II (Theme)"
+          ],
+          "rows": [
+            [
+              "A. Stockholm Convention",
+              "1. Hazardous chemicals and pesticides in international trade"
+            ],
+            [
+              "B. Minamata Convention",
+              "2. Persistent organic pollutants"
+            ],
+            [
+              "C. Basel Convention",
+              "3. Binding instrument on mercury"
+            ],
+            [
+              "D. Rotterdam Convention",
+              "4. Transboundary movement of hazardous wastes and their disposal"
+            ]
+          ]
+        }
       },
       {
         "id": "capf-gs-2022-pyqp-q-960",
@@ -3262,7 +3486,7 @@
           "Brahmi",
           "Sharada",
           "Kharoshthi",
-          "Greek- Aramaic"
+          "Greek-Aramaic"
         ]
       },
       {
@@ -3323,8 +3547,8 @@
         "paperUrl": "https://pyq-project.in/pyq/q-1180-who-among-the-following-is-credited-with-the-introduction",
         "microTopicId": "gs/art-culture/music",
         "tag_method": "source",
-        "answer": "b",
-        "answer_src": "archive",
+        "answer": "a",
+        "answer_src": "editorial",
         "stem": "Who among the following is credited with the introduction and popularization of Dhrupad form of music?",
         "options": [
           "Raja Man Singh Tomar of Gwalior",
@@ -3342,7 +3566,7 @@
         "tag_method": "source",
         "answer": "d",
         "answer_src": "archive",
-        "stem": "Which one of the following statements about coins struck during 200 BCE to 300 CE in the Indian sub - continent is not correct?",
+        "stem": "Which one of the following statements about coins struck during 200 BCE to 300 CE in the Indian sub-continent is not correct?",
         "options": [
           "The Indo-Greeks introduced bilingual and biscript legends on their coins.",
           "The Kushanas minted large quantities of gold coins as well as copper coins of low denomination.",
@@ -3357,8 +3581,8 @@
         "paperUrl": "https://pyq-project.in/pyq/q-1580-which-of-the-following-statements-about-agency-houses-is",
         "microTopicId": "gs/modern-history/british-economic-policy-and-land-revenue",
         "tag_method": "source",
-        "answer": "c",
-        "answer_src": "archive",
+        "answer": "a",
+        "answer_src": "editorial",
         "stem": "Which of the following statements about ‘Agency Houses’ is/are correct?\n1. They were important commercial formations in the late eighteenth and nineteenth century India.\n2. The operation of managing agencies remained confined to Calcutta.\nSelect the correct answer using the code given below.",
         "options": [
           "1 only",
@@ -3376,7 +3600,7 @@
         "tag_method": "source",
         "answer": "b",
         "answer_src": "archive",
-        "stem": "Consider the following historical events in India carefully:\n1. The Indian press failed to protest against the Vernacular Press Act of 1878.\n2. The Vernacular Press Act of 1878 was introduced by Viceroy Lytton against the counsel of his own Law Member. Which of the above is/are correct?",
+        "stem": "Consider the following historical events in India carefully:\n1. The Indian press failed to protest against the Vernacular Press Act of 1878.\n2. The Vernacular Press Act of 1878 was introduced by Viceroy Lytton against the counsel of his own Law Member.\nWhich of the above is/are correct?",
         "options": [
           "1 only",
           "2 only",
@@ -3563,7 +3787,7 @@
         "tag_method": "source",
         "answer": "a",
         "answer_src": "archive",
-        "stem": "Arrange the following passes from West to East direction: 3. Bara Lacha La 4. Shipki La 5. Jelep La 4. Bomdi La Select the correct answer using the code given below:",
+        "stem": "Arrange the following passes from West to East direction:\n1. Bara Lacha La\n2. Shipki La\n3. Jelep La\n4. Bomdi La\nSelect the correct answer using the code given below:",
         "options": [
           "1-2-3-4",
           "1-3-2-4",
@@ -3580,13 +3804,37 @@
         "tag_method": "source",
         "answer": "b",
         "answer_src": "archive",
-        "stem": "Match List-I with List-II and select the correct answer using the code given below the Lists: | List-I (Type of plain) | List-II (Characteristic feature) | |---|---| | A. Bhabar |\n1. Marsh | | B. Bhangar |\n2. Silt | | C. Khadar |\n3. Gravels | | D. Delta |\n4. Kankar | Code:",
+        "stem": "Match List-I with List-II and select the correct answer using the code given below the Lists:",
         "options": [
           "A-3, B-2, C-4, D-1",
           "A-3, B-4, C-2, D-1",
           "A-1, B-4, C-2, D-3",
           "A-1, B-2, C-4, D-3"
-        ]
+        ],
+        "table": {
+          "columns": [
+            "List-I (Type of plain)",
+            "List-II (Characteristic feature)"
+          ],
+          "rows": [
+            [
+              "A. Bhabar",
+              "1. Marsh"
+            ],
+            [
+              "B. Bhangar",
+              "2. Silt"
+            ],
+            [
+              "C. Khadar",
+              "3. Gravels"
+            ],
+            [
+              "D. Delta",
+              "4. Kankar"
+            ]
+          ]
+        }
       },
       {
         "id": "capf-gs-2022-pyqp-q-3681",
@@ -3648,7 +3896,7 @@
         "tag_method": "source",
         "answer": "d",
         "answer_src": "archive",
-        "stem": "Which of the following is/are source/sources of Law in India? 11. Constitution of India 12. Statutes 13. Customary Law 14. Case Law Select the correct answer using the code given below.",
+        "stem": "Which of the following is/are source/sources of Law in India?\n1. Constitution of India\n2. Statutes\n3. Customary Law\n4. Case Law\nSelect the correct answer using the code given below.",
         "options": [
           "1 only",
           "1, 2 and 4 only",
@@ -3852,7 +4100,7 @@
         "tag_method": "source",
         "answer": "b",
         "answer_src": "archive",
-        "stem": "Consider the following missiles: 3. Agni-I 4. BrahMos 5. Dhanush Which of the above is/are cruise missile/ missiles?",
+        "stem": "Consider the following missiles:\n1. Agni-I\n2. BrahMos\n3. Dhanush\nWhich of the above is/are cruise missile/missiles?",
         "options": [
           "1 and 2",
           "2 only",
@@ -3903,7 +4151,7 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "The principle of ‘common but respective capabilities’, often talked differentiated responsibilities and about in media, refers to",
+        "stem": "The principle of ‘common but differentiated responsibilities and respective capabilities’, often talked about in media, refers to",
         "options": [
           "WHO’s COVID-19 Global Vaccination Drive",
           "Contributions to the International Monetary Fund",
@@ -4141,7 +4389,7 @@
         "tag_method": "source",
         "answer": "b",
         "answer_src": "archive",
-        "stem": "Initially, what was the purpose of setting up of the hill stations during the colonial period in India? [CAPE 2021]",
+        "stem": "Initially, what was the purpose of setting up of the hill stations during the colonial period in India?",
         "options": [
           "To serve as winter capitals for the British",
           "To serve the needs of the British army",
@@ -4243,7 +4491,7 @@
         "tag_method": "source",
         "answer": "d",
         "answer_src": "archive",
-        "stem": "Which of the following statements about tropical rain forests are correct?\n1. The soils of tropical rain forests are quite infertile.\n2. The vegetation is evergreen, enabling photosynthesis to take place year around.\n3. They have been described as ‘deserts covered by trees’.\n3. They are most productive land-based ecosystem.\nSelect the correct answer using the codes given below.",
+        "stem": "Which of the following statements about tropical rain forests are correct?\n1. The soils of tropical rain forests are quite infertile.\n2. The vegetation is evergreen, enabling photosynthesis to take place year around.\n3. They have been described as ‘deserts covered by trees’.\n4. They are most productive land-based ecosystem.\nSelect the correct answer using the codes given below.",
         "options": [
           "2 and 4",
           "1, 3 and 4",
@@ -4277,13 +4525,37 @@
         "tag_method": "source",
         "answer": "d",
         "answer_src": "archive",
-        "stem": "Match List-I with List-II and select the correct answer using the codes given below the lists: | List-I (Tributary) | List-II (River) | |---|---| | A. Sutlej |\n1. Yamuna | | B. Kosi |\n2. Brahmaputra | | C. Teesta |\n3. Ganga | | D. Chambal |\n4. Indus | Codes:",
+        "stem": "Match List-I with List-II and select the correct answer using the codes given below the lists:",
         "options": [
-          "A-1, B-3, C-2, D-4",
-          "A-1, B-2, C-3, D-4",
-          "A-4, B-2, C-1, D-3",
-          "A-4, B-3, C-2, D-1"
-        ]
+          "A B C D: 1 3 2 4",
+          "A B C D: 1 2 3 4",
+          "A B C D: 4 2 1 3",
+          "A B C D: 4 3 2 1"
+        ],
+        "table": {
+          "columns": [
+            "List-I (Tributary)",
+            "List-II (River)"
+          ],
+          "rows": [
+            [
+              "A. Sutlej",
+              "1. Yamuna"
+            ],
+            [
+              "B. Kosi",
+              "2. Brahmaputra"
+            ],
+            [
+              "C. Teesta",
+              "3. Ganga"
+            ],
+            [
+              "D. Chambal",
+              "4. Indus"
+            ]
+          ]
+        }
       },
       {
         "id": "capf-gs-2021-pyqp-q-3525",
@@ -4345,7 +4617,7 @@
         "tag_method": "source",
         "answer": "b",
         "answer_src": "archive",
-        "stem": "Which of the following factors are needed for the growth of corals?\n1. Freshwater\n2. Clear shallow salt water\n3. Plenty of sunlight for photosynthesis\n3. Warm water between 23°C and 25°C\nSelect the correct answer using the codes given below:",
+        "stem": "Which of the following factors are needed for the growth of corals?\n1. Freshwater\n2. Clear shallow salt water\n3. Plenty of sunlight for photosynthesis\n4. Warm water between 23°C and 25°C\nSelect the correct answer using the codes given below:",
         "options": [
           "1, 3 and 4 only",
           "2, 3 and 4 only",
@@ -4498,7 +4770,7 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "The Electoral College for electing the President of India does not include which of the following?\n1. All elected members of the Rajya Sabha.\n2. All elected members of the Legislative Assemblies of States.\n2. All members of the Legislative Councils of States.\nSelect the correct answer using the codes given below.",
+        "stem": "The Electoral College for electing the President of India does not include which of the following?\n1. All elected members of the Rajya Sabha.\n2. All elected members of the Legislative Assemblies of States.\n3. All members of the Legislative Councils of States.\nSelect the correct answer using the codes given below.",
         "options": [
           "1 and 2",
           "2 and 3",
@@ -4906,7 +5178,7 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "Which of the following are prescribed as the duties of Vaishyas according to the Dharmashastras? 17. Studying the Vedas 18. Engaging in trade Select the correct answer using the code given below:",
+        "stem": "Which of the following are prescribed as the duties of Vaishyas according to the Dharmashastras?\n1. Studying the Vedas\n2. Engaging in trade\nSelect the correct answer using the code given below:",
         "options": [
           "1 only",
           "2 only",
@@ -4923,7 +5195,7 @@
         "tag_method": "source",
         "answer": "a",
         "answer_src": "archive",
-        "stem": "Which of the following statements is/are correct? 19. The Satavahanas ruled over parts of western India and the Deccan. 20. The Satavahanas repaired and rebuilt Sudarshana Lake. Select the correct answer using the codes given below:",
+        "stem": "Which of the following statements is/are correct?\n1. The Satavahanas ruled over parts of western India and the Deccan.\n2. The Satavahanas repaired and rebuilt Sudarshana Lake.\nSelect the correct answer using the codes given below:",
         "options": [
           "1 only",
           "2 only",
@@ -4940,7 +5212,7 @@
         "tag_method": "source",
         "answer": "b",
         "answer_src": "archive",
-        "stem": "Consider the following statements about sulh-i kul :\n1. It means ‘absolute peace’.\n2. It provided for freedom of expression to all religions and schools of thought.\n3. The ideal of sulh-i kul was implemented through state policies. Which of the statement(s) given above is/are correct?",
+        "stem": "Consider the following statements about sulh-i kul :\n1. It means ‘absolute peace’.\n2. It provided for freedom of expression to all religions and schools of thought.\n3. The ideal of sulh-i kul was implemented through state policies.\nWhich of the statement(s) given above is/are correct?",
         "options": [
           "1 and 2 only",
           "1, 2 and 3",
@@ -5093,7 +5365,7 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "Consider the following statements about the Treaty of Amritsar (1809) :\n1. The Treaty fixed the Sutlej as the boundary between the Punjab and British India.\n2. It was after this treaty that Maharaja Ranjit Singh was able to annex Jammu, Multan and Kashmir to his domains.\nWhich of the statements given about is/are correct?",
+        "stem": "Consider the following statements about the Treaty of Amritsar (1809) :\n1. The Treaty fixed the Sutlej as the boundary between the Punjab and British India.\n2. It was after this treaty that Maharaja Ranjit Singh was able to annex Jammu, Multan and Kashmir to his domains.\nWhich of the statements given above is/are correct?",
         "options": [
           "1 only",
           "2 only",
@@ -5110,7 +5382,7 @@
         "tag_method": "source",
         "answer": "b",
         "answer_src": "archive",
-        "stem": "Which of the following statement(s) is/are correct? 1. Parmahansa Mandali was founded in Bengal by Swami Vivekananda. 4. Prarthana Samaj was started in Maharashtra with the aim of reforming Hindu religious thought and practice. Select the correct answer using the codes given below",
+        "stem": "Which of the following statement(s) is/are correct?\n1. Parmahansa Mandali was founded in Bengal by Swami Vivekananda.\n2. Prarthana Samaj was started in Maharashtra with the aim of reforming Hindu religious thought and practice.\nSelect the correct answer using the codes given below",
         "options": [
           "1 only",
           "2 only",
@@ -5127,7 +5399,7 @@
         "tag_method": "source",
         "answer": "d",
         "answer_src": "archive",
-        "stem": "Which one of the following is NOT correct about Mahatma Gandhi’s Dandi Yatra or Salt Match?",
+        "stem": "Which one of the following is NOT correct about Mahatma Gandhi’s Dandi Yatra or Salt March?",
         "options": [
           "It was the first national activity in which women participated in large numbers.",
           "Gandhiji allowed the women's participation at the request of Kamaladevi Chattopadhyay.",
@@ -5382,7 +5654,7 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "Which of the following statement(s) regarding passing a law under the State list is/are correct? 1. Even in the sphere (State list) exclusively reserved for the States, Parliament can legislate under certain circumstances. 27. Parliament cannot legislate a subject under the State list under any circumstances. 28. A resolution supported by two-thirds of the members present and voting is required to be passed by Rajya Sabha to pass a law under the State list Select the correct answer using the codes given below:",
+        "stem": "Which of the following statement(s) regarding passing a law under the State list is/are correct?\n1. Even in the sphere (State list) exclusively reserved for the States, Parliament can legislate under certain circumstances.\n2. Parliament cannot legislate a subject under the State list under any circumstances.\n3. A resolution supported by two-thirds of the members present and voting is required to be passed by Rajya Sabha to pass a law under the State list\nSelect the correct answer using the codes given below:",
         "options": [
           "1, 2 and 3",
           "2 and 3 only",
@@ -5416,13 +5688,37 @@
         "tag_method": "source",
         "answer": "a",
         "answer_src": "archive",
-        "stem": "Match List I with List II and select the correct answer using the codes given below the lists: | List I (Concept) | List II (Explanation/Aim) | |---|---| | A. Pluralist democracy |\n1. Power is always exercised by a privileged few | | B. People’s democracy |\n2. Highest and harmonious development of individual capabilities | | C. Developmental democracy |\n3. Social equality through common ownership of wealth | | D. Elitist democracy |\n4. Capacity of groups to ensure Governmental responsiveness |",
+        "stem": "Match List I with List II and select the correct answer using the codes given below the lists:",
         "options": [
-          "A-4, B-3, C-2, D-1",
-          "A-4, B-2, C-3, D-1",
-          "A-1, B-2, C-3, D-4",
-          "A-1, B-3, C-2, D-4"
-        ]
+          "A B C D: 4 3 2 1",
+          "A B C D: 4 2 3 1",
+          "A B C D: 1 2 3 4",
+          "A B C D: 1 3 2 4"
+        ],
+        "table": {
+          "columns": [
+            "List I (Concept)",
+            "List II (Explanation/Aim)"
+          ],
+          "rows": [
+            [
+              "A. Pluralist democracy",
+              "1. Power is always exercised by a privileged few"
+            ],
+            [
+              "B. People’s democracy",
+              "2. Highest and harmonious development of individual capabilities"
+            ],
+            [
+              "C. Developmental democracy",
+              "3. Social equality through common ownership of wealth"
+            ],
+            [
+              "D. Elitist democracy",
+              "4. Capacity of groups to ensure Governmental responsiveness"
+            ]
+          ]
+        }
       },
       {
         "id": "capf-gs-2020-pyqp-q-4606",
@@ -5535,7 +5831,7 @@
         "tag_method": "source",
         "answer": "d",
         "answer_src": "archive",
-        "stem": "Which of the following statements are correct with regard to Speaker/Deputy Speaker of the Lok Sabha?\n1. On dissolution of the Lok Sabha, both the Speaker and Deputy Speaker cease to be members of the House.\n2. Both Speaker and Deputy Speaker vacate their office on dissolution of the Lok Sabha.\n2. Only Deputy Speaker vacates his office and Speaker shall not vacate his office until immediately before the first meeting of the Lok Sabha after dissolution.",
+        "stem": "Which of the following statements are correct with regard to Speaker/Deputy Speaker of the Lok Sabha?\n1. On dissolution of the Lok Sabha, both the Speaker and Deputy Speaker cease to be members of the House.\n2. Both Speaker and Deputy Speaker vacate their office on dissolution of the Lok Sabha.\n3. Only Deputy Speaker vacates his office and Speaker shall not vacate his office until immediately before the first meeting of the Lok Sabha after dissolution.",
         "options": [
           "1 only",
           "1, 2 and 3",
@@ -5654,13 +5950,37 @@
         "tag_method": "source",
         "answer": "a",
         "answer_src": "archive",
-        "stem": "Match List I with List II and select the correct answer using the codes given below the lists: | List I (Concept) | List II (Explanation/Aim) | |---|---| | A. Pluralist democracy |\n1. Power is always exercised by a privileged few | | B. People’s democracy |\n2. Highest and harmonious development of indi- vidual capabilities | | C. Developmental democracy |\n3. Social equality through common ownership of wealth | | D. Elitist democracy |\n4. Capacity of groups to ensure Governmental responsiveness | Codes A B C D",
+        "stem": "Match List I with List II and select the correct answer using the codes given below the lists:",
         "options": [
-          "4 3 2 1",
-          "4 2 3 1",
-          "1 2 3 4",
-          "1 3 2 4"
-        ]
+          "A B C D: 4 3 2 1",
+          "A B C D: 4 2 3 1",
+          "A B C D: 1 2 3 4",
+          "A B C D: 1 3 2 4"
+        ],
+        "table": {
+          "columns": [
+            "List I (Concept)",
+            "List II (Explanation/Aim)"
+          ],
+          "rows": [
+            [
+              "A. Pluralist democracy",
+              "1. Power is always exercised by a privileged few"
+            ],
+            [
+              "B. People’s democracy",
+              "2. Highest and harmonious development of individual capabilities"
+            ],
+            [
+              "C. Developmental democracy",
+              "3. Social equality through common ownership of wealth"
+            ],
+            [
+              "D. Elitist democracy",
+              "4. Capacity of groups to ensure Governmental responsiveness"
+            ]
+          ]
+        }
       },
       {
         "id": "capf-gs-2020-pyqp-q-5083",
@@ -5737,8 +6057,8 @@
         "paperUrl": "https://pyq-project.in/pyq/q-6162-in-which-of-the-following-states-high-yielding-varieties-of",
         "microTopicId": "gs/agriculture/farming-methods-and-irrigation",
         "tag_method": "source",
-        "answer": "b",
-        "answer_src": "archive",
+        "answer": "a",
+        "answer_src": "editorial",
         "stem": "In which of the following states, high yielding varieties of food grains were introduced as part of the first phase of Green Revolution (1966-72)?\n1. Andhra Pradesh\n2. Tamil Nadu\n3. Punjab\n4. Haryana\nSelect the correct answer using the codes given below:",
         "options": [
           "1, 2 and 3",
@@ -6096,7 +6416,7 @@
         "tag_method": "source",
         "answer": "b",
         "answer_src": "archive",
-        "stem": "Which of the following statements about the Arya Samaj, which emerged in the late 19th century are correct?\n1. Had a very strong support base amongst the trading castes.\n2. Introduced ‘Shuddhi’ or mass purification.\n3. The moderates in the Arya Samaj were headed by Hans Raj and Lajpat Rai and set up a chain of Dayanand Anglo-Vedic colleges.\n3. The Arya Samaj had fewer members than the Brahmo Samaj.\nSelect the correct answer using the code given below:",
+        "stem": "Which of the following statements about the Arya Samaj, which emerged in the late 19th century are correct?\n1. Had a very strong support base amongst the trading castes.\n2. Introduced ‘Shuddhi’ or mass purification.\n3. The moderates in the Arya Samaj were headed by Hans Raj and Lajpat Rai and set up a chain of Dayanand Anglo-Vedic colleges.\n4. The Arya Samaj had fewer members than the Brahmo Samaj.\nSelect the correct answer using the code given below:",
         "options": [
           "1 and 2",
           "1, 2 and 3",
@@ -6113,7 +6433,7 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "Which of the following statements about Prarthana Samaj are correct? 4. Its aim was to reform the Hindu society. 5. It was based in Maharashtra. 6. It believed in Monotheism. 7. It had greatly influenced the Brahmo Samaj. Select the correct answer using the code given below:",
+        "stem": "Which of the following statements about Prarthana Samaj are correct?\n1. Its aim was to reform the Hindu society.\n2. It was based in Maharashtra.\n3. It believed in Monotheism.\n4. It had greatly influenced the Brahmo Samaj.\nSelect the correct answer using the code given below:",
         "options": [
           "1 and 2",
           "2 and 3",
@@ -6130,7 +6450,7 @@
         "tag_method": "source",
         "answer": "d",
         "answer_src": "archive",
-        "stem": "Consider the following events: 8. Foundation of the Ramakrishna Mission 2. Foundation of the Arya Samaj 9. Foundation of the Brahmo Samaj 10. Foundation of the Paramhans Mandali Which one of the following is the correct chronological order of the above?",
+        "stem": "Consider the following events:\n1. Foundation of the Ramakrishna Mission\n2. Foundation of the Arya Samaj\n3. Foundation of the Brahmo Samaj\n4. Foundation of the Paramhans Mandali\nWhich one of the following is the correct chronological order of the above?",
         "options": [
           "1, 2, 3, 4",
           "2, 3, 4, 1",
@@ -6164,7 +6484,7 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "Which among the following statements about the Jallianwala Bagh massacre is/ are correct?\n1. In Jallianwala Bagh troops opened fire upon an unarmed crowd.\n2. The troops were under the command of General Dyer.\n2. The troops did not issue any warning to the people before opening fire.\nSelect the correct answer using the code given below:",
+        "stem": "Which among the following statements about the Jallianwala Bagh massacre is/ are correct?\n1. In Jallianwala Bagh troops opened fire upon an unarmed crowd.\n2. The troops were under the command of General Dyer.\n3. The troops did not issue any warning to the people before opening fire.\nSelect the correct answer using the code given below:",
         "options": [
           "Only 1",
           "1 and 2",
@@ -6183,7 +6503,7 @@
         "answer_src": "archive",
         "stem": "Who among the following were jailed in the Kanpur Bolshevik Conspiracy case in 1924?",
         "options": [
-          "Muzaffar Ahmad, SA Dange. Shaukat Usmani, Nalini Gupta",
+          "Muzaffar Ahmad, SA Dange, Shaukat Usmani, Nalini Gupta",
           "Muhammad Ali and Shaukat Usmani",
           "SA Dange and SV Ghate",
           "Muzaffar Ahmad and SS Mirajkar"
@@ -6249,7 +6569,7 @@
         "tag_method": "rule",
         "answer": "d",
         "answer_src": "archive",
-        "stem": "Which among the following statements about Mahatma Gandhi's Satyagraha is/are correct?\n1. It was during the course of his campaign against racialism in South Africa that Gandhiji first applied Satyagraha.\n2. The two vital ingredients of Satyagraha are ‘truth’ and ‘non-violence.\n2. The Satyagrahi resists evil by inflicting suffering on himself and not by inflicting suffering on the opponent.\n3. In India, Satyagraha was first tried by Gandhiji in Champaran.\nSelect the correct answer using the code given below:",
+        "stem": "Which among the following statements about Mahatma Gandhi's Satyagraha is/are correct?\n1. It was during the course of his campaign against racialism in South Africa that Gandhiji first applied Satyagraha.\n2. The two vital ingredients of Satyagraha are ‘truth’ and ‘non-violence.\n3. The Satyagrahi resists evil by inflicting suffering on himself and not by inflicting suffering on the opponent.\n4. In India, Satyagraha was first tried by Gandhiji in Champaran.\nSelect the correct answer using the code given below:",
         "options": [
           "1 and 4",
           "Only 2",
@@ -6300,7 +6620,7 @@
         "tag_method": "source",
         "answer": "d",
         "answer_src": "archive",
-        "stem": "Which of the following statements about Bhagat Singh is/are not true?\n1. Bhagat Singh was influenced by socialist ideas\n2. He was a member’ of the Hindustan Socialist Republican Association\n3. Bhagat Singh threw a bomb in the Central Legislative Assembly in 1929 with the objective to kill as many people as possible.\nSelect the correct answer using the code given below:",
+        "stem": "Which of the following statements about Bhagat Singh is/are not true?\n1. Bhagat Singh was influenced by socialist ideas\n2. He was a member of the Hindustan Socialist Republican Association\n3. Bhagat Singh threw a bomb in the Central Legislative Assembly in 1929 with the objective to kill as many people as possible.\nSelect the correct answer using the code given below:",
         "options": [
           "1 and 3",
           "2 and 3",
@@ -6317,7 +6637,7 @@
         "tag_method": "source",
         "answer": "a",
         "answer_src": "archive",
-        "stem": "Which of the following statements about Ishwarchandra Vidyasagar is/are not correct? 1. Vidyasagar’s writings significantly helped to develop the Bengali language. 4. He received the title ‘Vidyasagar’ from Presidency Sanskrit College, Calcutta. 5. He was enthusiastic about the spread of women’s education. 4. Vidyasagar defended widow marriage without being convinced about scriptural support. Select the correct answer using the code given below:",
+        "stem": "Which of the following statements about Ishwarchandra Vidyasagar is/are not correct?\n1. Vidyasagar’s writings significantly helped to develop the Bengali language.\n2. He received the title ‘Vidyasagar’ from Presidency Sanskrit College, Calcutta.\n3. He was enthusiastic about the spread of women’s education.\n4. Vidyasagar defended widow marriage without being convinced about scriptural support.\nSelect the correct answer using the code given below:",
         "options": [
           "2 and 4",
           "1 and 2",
@@ -6368,13 +6688,37 @@
         "tag_method": "source",
         "answer": "a",
         "answer_src": "archive",
-        "stem": "Match List I with List II and select the correct answer using the code given below the lists. | List I (Landform) | List II (Agent) | |---|---| | A. Loess |\n1. Wind deposited | | B. Tombolo |\n2. Glacier deposited | | C. Point bars |\n3. River Deposited | | D. Moraines |\n4. Sea deposited | Codes :",
+        "stem": "Match List I with List II and select the correct answer using the code given below the lists.",
         "options": [
           "A-1, B-4, C-3, D-2",
           "A-1, B-3, C-4, D-2",
           "A-2, B-3, C-4, D-1",
           "A-2, B-4, C-3, D-1"
-        ]
+        ],
+        "table": {
+          "columns": [
+            "List I (Landform)",
+            "List II (Agent)"
+          ],
+          "rows": [
+            [
+              "A. Loess",
+              "1. Wind deposited"
+            ],
+            [
+              "B. Tombolo",
+              "2. Glacier deposited"
+            ],
+            [
+              "C. Point bars",
+              "3. River Deposited"
+            ],
+            [
+              "D. Moraines",
+              "4. Sea deposited"
+            ]
+          ]
+        }
       },
       {
         "id": "capf-gs-2019-pyqp-q-2964",
@@ -6453,7 +6797,7 @@
         "tag_method": "source",
         "answer": "b",
         "answer_src": "archive",
-        "stem": "Which of the following pairs of list and contents is/are correctly matched? 29. State List: Public health and sanitation 30. Union List: Citizenship, naturalization and aliens 31. Concurrent List: Legal, medical and other professions Select the correct answer using the code given below:",
+        "stem": "Which of the following pairs of list and contents is/are correctly matched?\n1. State List: Public health and sanitation\n2. Union List: Citizenship, naturalization and aliens\n3. Concurrent List: Legal, medical and other professions\nSelect the correct answer using the code given below:",
         "options": [
           "1 only",
           "1, 2 and 3",
@@ -6572,7 +6916,7 @@
         "tag_method": "source",
         "answer": "b",
         "answer_src": "archive",
-        "stem": "Consider the following statements relating to short notice questions asked in the Legislature\n1. These relate to matters of urgent public importance and can be asked for oral answer at a notice less than 10 days.\n2. Short notice questions can be admissible if the Minister concerned agrees to answer to it.\n2. Short notice questions are asked during question hour.\nWhich of the statements given above are correct?",
+        "stem": "Consider the following statements relating to short notice questions asked in the Legislature\n1. These relate to matters of urgent public importance and can be asked for oral answer at a notice less than 10 days.\n2. Short notice questions can be admissible if the Minister concerned agrees to answer to it.\n3. Short notice questions are asked during question hour.\nWhich of the statements given above are correct?",
         "options": [
           "1, 2 and 3",
           "1 and 2 only",
@@ -6963,7 +7307,7 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "Examine these two statements carefully and select the correct answer using the codes given below: Statement I: For early societies, historians retrieve information about elite families mostly from inscriptions. Statement II: Satavahana inscriptions mention the names of rulers' sons or descendants, They often mention the names of their rulers followed by the word Putra, a Prakrit word meaning 'son.' Codes:",
+        "stem": "Examine these two statements carefully and select the correct answer using the codes given below:\nStatement I: For early societies, historians retrieve information about elite families mostly from inscriptions.\nStatement II: Satavahana inscriptions mention the names of rulers' sons or descendants, They often mention the names of their rulers followed by the word Putra, a Prakrit word meaning 'son.'",
         "options": [
           "Both the statements are individually true and Statements II is the correct explanation of Statement I.",
           "Both the statements are individually true but Statement II is not the correct explanation of Statement I.",
@@ -6980,7 +7324,7 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "Examine these two statements carefully and select the correct answer using the codes given below: Statement I - For early societies, historians retrieve information about elite families mostly from inscriptions. Statement II - Satavahana inscriptions generally end with the term Putra, a Prakrit word meaning ‘son.’ Codes:",
+        "stem": "Examine these two statements carefully and select the correct answer using the codes given below:\nStatement I - For early societies, historians retrieve information about elite families mostly from inscriptions.\nStatement II - Satavahana inscriptions generally end with the term Putra, a Prakrit word meaning ‘son.’",
         "options": [
           "Both the statements are individually true and Statements II is the correct explanation of Statement I",
           "Both the statements are individually true but Statement II is not the correct explanation of Statement I",
@@ -6997,7 +7341,7 @@
         "tag_method": "source",
         "answer": "a",
         "answer_src": "archive",
-        "stem": "Examine these two statements carefully and select the correct answer using the codes given below. Statement I: Towards the beginning of the 20th century, a new hybrid architectural style developed which combined the Indian style with the European style. Statement II: By integrating Indian and European styles in public architecture, the British wanted to prove that they were legitimate rulers of India. Codes:",
+        "stem": "Examine these two statements carefully and select the correct answer using the codes given below.\nStatement I: Towards the beginning of the 20th century, a new hybrid architectural style developed which combined the Indian style with the European style.\nStatement II: By integrating Indian and European styles in public architecture, the British wanted to prove that they were legitimate rulers of India.",
         "options": [
           "Both the statements are individually true and Statements II is the correct explanation of Statement I",
           "Both the statements are individually true but Statement II is not the correct explanation of Statement I",
@@ -7048,7 +7392,7 @@
         "tag_method": "source",
         "answer": "a",
         "answer_src": "archive",
-        "stem": "Which of the following statements about Bodhisattas is/are correct? 4. They were perceived as deeply compassionate beings who accumulated merit through their efforts. 5. They made attempt to attain Nibbana. Select the correct answer using the codes given below:",
+        "stem": "Which of the following statements about Bodhisattas is/are correct?\n1. They were perceived as deeply compassionate beings who accumulated merit through their efforts.\n2. They made attempt to attain Nibbana.\nSelect the correct answer using the codes given below:",
         "options": [
           "1 only",
           "2 only",
@@ -7099,7 +7443,7 @@
         "tag_method": "source",
         "answer": "a",
         "answer_src": "archive",
-        "stem": "Examine these two statements carefully and select the correct answer using the codes given below. Statement I: In 1856, Nawab Wajid Ali Shah was dethroned and exiled to Calcutta on the plea that the region was being misgoverned. Statement II: The Nawab was accused of being unable to control the rebellious chiefs and Taluqdars.",
+        "stem": "Examine these two statements carefully and select the correct answer using the codes given below.\nStatement I: In 1856, Nawab Wajid Ali Shah was dethroned and exiled to Calcutta on the plea that the region was being misgoverned.\nStatement II: The Nawab was accused of being unable to control the rebellious chiefs and Taluqdars.",
         "options": [
           "Both the statements are individually true and Statements II is the correct explanation of Statement I",
           "Both the statements are individually true but Statement II is not the correct explanation of Statement I",
@@ -7133,7 +7477,7 @@
         "tag_method": "rule",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "Examine these two statements carefully and select the correct answer using the codes given below. Statement I The Permanent Settlement was rarely extended to any region beyond Bengal. Statement II After 1810, the agricultural prices declined affecting adversely the income of the Bengal Zamindars. Codes:",
+        "stem": "Examine these two statements carefully and select the correct answer using the codes given below.\nStatement I The Permanent Settlement was rarely extended to any region beyond Bengal.\nStatement II After 1810, the agricultural prices declined affecting adversely the income of the Bengal Zamindars.",
         "options": [
           "Both the statements are individually true and Statements II is the correct explanation of Statement I",
           "Both the statements are individually true but Statement II is not the correct explanation of Statement I",
@@ -7439,7 +7783,7 @@
         "tag_method": "source",
         "answer": "b",
         "answer_src": "archive",
-        "stem": "Which of the following statements about the Constitution of India is/are correct? 32. The ‘Objectives Resolution’ was moved by Sardar Vallabhbhai Patel. 33. Dr. BR Ambedkar served as the Chairman of the Drafting Committee in his capacity as the Law Minister. Select the correct answer using the codes given below.",
+        "stem": "Which of the following statements about the Constitution of India is/are correct?\n1. The ‘Objectives Resolution’ was moved by Sardar Vallabhbhai Patel.\n2. Dr. BR Ambedkar served as the Chairman of the Drafting Committee in his capacity as the Law Minister.\nSelect the correct answer using the codes given below.",
         "options": [
           "1 only",
           "2 only",
@@ -7626,7 +7970,7 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "The following item consists of two statements, Statement I and Statement II. Examine these two statements carefully and select the correct answer using the codes given below Statement I: In India, a majority of the members of the Rajya Sabha are elected by the elected members of the State Legislatures. Statement II: Members of the Rajya Sabha elected by the State Legislative Assemblies need to have their domicile in the concerned State.",
+        "stem": "The following item consists of two statements, Statement I and Statement II. Examine these two statements carefully and select the correct answer using the codes given below\nStatement I: In India, a majority of the members of the Rajya Sabha are elected by the elected members of the State Legislatures.\nStatement II: Members of the Rajya Sabha elected by the State Legislative Assemblies need to have their domicile in the concerned State.",
         "options": [
           "Both the statements are individually true and Statements II is the correct explanation of Statement I",
           "Both the statements are individually true but Statement II is not the correct explanation of Statement I",
@@ -7660,7 +8004,7 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "Over which of the following, the Lok Sabha and the Rajya Sabha held joint sittings to resolve their differences?\n1. The Dowry Prohibition Bill, 1959\n2. The Banking Service Commission (Repeal) Bill, 1978\n3. The Prevention of Terrorism Bill, 2002\n3. The Land Acquisition, Rehabilitation and Resettlement Act, 2013\nSelect the correct answer using the codes given below:",
+        "stem": "Over which of the following, the Lok Sabha and the Rajya Sabha held joint sittings to resolve their differences?\n1. The Dowry Prohibition Bill, 1959\n2. The Banking Service Commission (Repeal) Bill, 1978\n3. The Prevention of Terrorism Bill, 2002\n4. The Land Acquisition, Rehabilitation and Resettlement Act, 2013\nSelect the correct answer using the codes given below:",
         "options": [
           "1, 2, 3 and 4",
           "3 and 4 only",
@@ -7949,7 +8293,7 @@
         "tag_method": "source",
         "answer": "d",
         "answer_src": "archive",
-        "stem": "The following items consist of two statements, Statement I and Statement II. Examine these two statements carefully and select the correct answer using the codes given below. Statement I - Sound wave can travel through vacuum. Statement II - Light is an electromagnetic wave and can travel through vacuum. Codes:",
+        "stem": "The following items consist of two statements, Statement I and Statement II. Examine these two statements carefully and select the correct answer using the codes given below.\nStatement I: Sound wave can travel through vacuum.\nStatement II: Light is an electromagnetic wave and can travel through vacuum.",
         "options": [
           "Both the statements are individually true, and Statements II is the correct explanation of Statement I",
           "Both the statements are individually true, but Statement II is not the correct explanation of Statement I",
@@ -7966,7 +8310,7 @@
         "tag_method": "source",
         "answer": "a",
         "answer_src": "archive",
-        "stem": "The following item consists of two statements, Statement I and Statement II. Examine these two statements carefully and select the correct answer using the codes given below. Statement I - A compass needle placed near a current-carrying wire will get deflected. Statement II - A current-carrying wire creates magnetic field around it. Codes:",
+        "stem": "The following item consists of two statements, Statement I and Statement II. Examine these two statements carefully and select the correct answer using the codes given below.\nStatement I: A compass needle placed near a current-carrying wire will get deflected.\nStatement II: A current-carrying wire creates magnetic field around it.",
         "options": [
           "Both the statements are individually true, and Statements II is the correct explanation of Statement I",
           "Both the statements are individually true, but Statement II is not the correct explanation of Statement I",
@@ -8021,7 +8365,7 @@
         "options": [
           "Sharaf Qai was a minister of Allauddin Khilji.",
           "Under Giyasuddin Tughluq Muqtis were warned not to ill-treat any of their officials for small amounts taken over and above their salaries.",
-          "The Arabic work masalik-i-Absar gives description of the functioning of Iqta system under Muhammad-bin- Tughluq.",
+          "The Arabic work masalik-i-Absar gives description of the functioning of Iqta system under Muhammad-bin-Tughluq.",
           "Marco Polo has not mentioned about Pearl Fishery of Tuticorin in South India."
         ]
       },
@@ -8085,7 +8429,7 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "Examine these two statements carefully and select the correct answer using the code given below. Statement I : The British legal scholars relied on Indian Pandits and Maulavis for understanding of canons of authoritative texts. Statement II: British codified the Hindu Laws in 1783 and the Muslim Laws in 1785.",
+        "stem": "Examine these two statements carefully and select the correct answer using the code given below.\nStatement I: The British legal scholars relied on Indian Pandits and Maulavis for understanding of canons of authoritative texts.\nStatement II: British codified the Hindu Laws in 1783 and the Muslim Laws in 1785.",
         "options": [
           "Both the statements are individually true and statement II is the correct explanation of statement I.",
           "Both the statements are individually true, but statement II is not the correct explanation of statement I.",
@@ -8106,7 +8450,7 @@
         "options": [
           "It was signed in the year 1765.",
           "The Mughal Emperor by a Farman formally granted the Diwani of Bengal, Bihar and Orissa to the East India Company.",
-          "Awadh was restored to ‘its Nawab on payment of 50 lakhs.",
+          "Awadh was restored to its Nawab on payment of 50 lakhs.",
           "Banaras and the Surrounding tracts were detached from Awadh and handed over to Shah Alam II."
         ]
       },
@@ -8136,7 +8480,7 @@
         "tag_method": "source",
         "answer": "b",
         "answer_src": "archive",
-        "stem": "Examine these two statements carefully and select the correct answer using the code given below. Statement I: Dadabhai Naoroji argued that what was being drained ont was ‘potential surplus’ that could generate more economic development in India if invested in India. Statement II: Imperialists believed that India was brought into the large capitalist world market and that was in itself a progress towards modernisation. Code:",
+        "stem": "Examine these two statements carefully and select the correct answer using the code given below.\nStatement I: Dadabhai Naoroji argued that what was being drained out was ‘potential surplus’ that could generate more economic development in India if invested in India.\nStatement II: Imperialists believed that India was brought into the large capitalist world market and that was in itself a progress towards modernisation.",
         "options": [
           "Both the statements are individually true and statement II is the correct explanation of statement I.",
           "Both the statements are individually true, but statement II is not the correct explanation of statement I.",
@@ -8157,7 +8501,7 @@
         "options": [
           "In March 1942, Cripps persuaded War Cabinet to agree to a draft declaration",
           "Jawaharlal Nehru and Sardar Patel represented Congress to negotiate with the mission",
-          "The mission offered Domination status after the war",
+          "The mission offered Dominion status after the war",
           "The mission offered formation of Constitution making body after the war"
         ]
       },
@@ -8255,7 +8599,7 @@
         "tag_method": "source",
         "answer": "a",
         "answer_src": "archive",
-        "stem": "Examine these two statements carefully and select the correct answer using the code . given below. Statement I: Nationalism in India, which was assigned a privileged position by its western educated political leadership, was ‘different’ but a derivative discourse’ from the West. Statement II: Indian nationalism as a response to western imperialism was ‘like all such responses, shaped by what it was responding to. Code:",
+        "stem": "Examine these two statements carefully and select the correct answer using the code given below.\nStatement I: Nationalism in India, which was assigned a privileged position by its western educated political leadership, was ‘different’ but a ‘derivative discourse’ from the West.\nStatement II: Indian nationalism as a response to western imperialism was, ‘like all such responses, shaped by what it was responding to’.",
         "options": [
           "Both the statements are individually true and statement II is the correct explanation of statement I.",
           "Both the statements are individually true, but statement II is not the correct explanation of statement I.",
@@ -8289,7 +8633,7 @@
         "tag_method": "source",
         "answer": "b",
         "answer_src": "archive",
-        "stem": "Consider the following statements about ‘Ring of Fire’:\n1. It is also known as Circum-Pacific belt of volcanoes\n2. It is an active seismic zone\n3. It is a zone of divergent place margin\nSelect the correct answer using the code given below:",
+        "stem": "Consider the following statements about ‘Ring of Fire’:\n1. It is also known as Circum-Pacific belt of volcanoes\n2. It is an active seismic zone\n3. It is a zone of divergent plate margin\nSelect the correct answer using the code given below:",
         "options": [
           "Only 1",
           "1 and 2",
@@ -8306,13 +8650,37 @@
         "tag_method": "source",
         "answer": "a",
         "answer_src": "archive",
-        "stem": "Match List I with List II and select the correct answer using the code given blow the Lists: | List-I (Vegetation) | List-II (Region) | |---|---| | A. Chaparrals | North America | | B. Maquis | Southern Europe | | C. Fynbos | South Africa | | D. Malle scrubs | Australia | Codes:",
+        "stem": "Match List-I with List-II and select the correct answer using the code given below the Lists:",
         "options": [
           "A-1, B-2, C-3, D-4",
           "A-1, B-3, C-2, D-4",
           "A-4, B-3, C-2, D-1",
           "A-4, B-2, C-3, D-1"
-        ]
+        ],
+        "table": {
+          "columns": [
+            "List-I (Vegetation)",
+            "List-II (Region)"
+          ],
+          "rows": [
+            [
+              "A. Chaparrals",
+              "North America"
+            ],
+            [
+              "B. Maquis",
+              "Southern Europe"
+            ],
+            [
+              "C. Fynbos",
+              "South Africa"
+            ],
+            [
+              "D. Malle scrubs",
+              "Australia"
+            ]
+          ]
+        }
       },
       {
         "id": "capf-gs-2017-pyqp-q-3189",
@@ -8357,7 +8725,7 @@
         "tag_method": "source",
         "answer": "a",
         "answer_src": "archive",
-        "stem": "Consider the following statements:\n1. Areas where rainfall exceeds 250 cm.\n2. Annual temperature 25-27° C.\n3. Average humidity exceeds 75%.\n4. Trees do not shed the leaves. To which one of the following types of vegetation does the above represent?",
+        "stem": "Consider the following statements:\n1. Areas where rainfall exceeds 250 cm.\n2. Annual temperature 25-27° C.\n3. Average humidity exceeds 75%.\n4. Trees do not shed the leaves.\nTo which one of the following types of vegetation does the above represent?",
         "options": [
           "Tropical wet evergreen",
           "Tropical semi-evergreen",
@@ -8408,7 +8776,7 @@
         "tag_method": "source",
         "answer": "b",
         "answer_src": "archive",
-        "stem": "The Bum-La Passis located in",
+        "stem": "The Bum-La Pass is located in",
         "options": [
           "Sikkim",
           "Arunachal Pradesh",
@@ -8425,13 +8793,37 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "Match List I with List II and select the correct answer using the code given below the Lists: | List I (Mineral) | List II (Mine) | |---|---| | A. Zinc | 1 . Amjhore | | B. Gold | 2 . Sukinda | | C. Chromite | 3 . Zawar | | D. Pyrite | 4 . Hutti | Codes : A B C D",
+        "stem": "Match List-I with List-II and select the correct answer using the code given below the Lists:",
         "options": [
-          "1 2 4 3",
-          "3 2 4 1",
-          "3 4 2 1",
-          "1 4 2 3"
-        ]
+          "A B C D: 1 2 4 3",
+          "A B C D: 3 2 4 1",
+          "A B C D: 3 4 2 1",
+          "A B C D: 1 4 2 3"
+        ],
+        "table": {
+          "columns": [
+            "List-I (Mineral)",
+            "List-II (Mine)"
+          ],
+          "rows": [
+            [
+              "A. Zinc",
+              "1. Amjhore"
+            ],
+            [
+              "B. Gold",
+              "2. Sukinda"
+            ],
+            [
+              "C. Chromite",
+              "3. Zawar"
+            ],
+            [
+              "D. Pyrite",
+              "4. Hutti"
+            ]
+          ]
+        }
       },
       {
         "id": "capf-gs-2017-pyqp-q-3688",
@@ -8442,7 +8834,7 @@
         "tag_method": "rule",
         "answer": "a",
         "answer_src": "archive",
-        "stem": "Which of the following are the necessary conditions for the growth of coral reefs?\n1. Photic conditions\n2. Clean and sediment-free water\n3. Sea salinity of 6% 4 . Tropical Sea water with temperature of 20°C - 21 °C\nSelect the correct answer using the code given below:",
+        "stem": "Which of the following are the necessary conditions for the growth of coral reefs?\n1. Photic conditions\n2. Clean and sediment-free water\n3. Sea salinity of 6%\n4. Tropical Sea water with temperature of 20°C - 21°C\nSelect the correct answer using the code given below:",
         "options": [
           "1, 2 and 4",
           "2 and 4",
@@ -8629,7 +9021,7 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "Which of the following most suitably captures the meaning and essence of ‘globalization’? 4. It is about conducting external relations between two or more States of the world. 5. It is a process of coming together of world-wide social relations bypassing territories. 6. It refers to thinking trans territorially about global risks affecting people. 4, It has a wishful vision of suprastate governance Select the correct answer using the code given below:",
+        "stem": "Which of the following most suitably captures the meaning and essence of ‘globalization’?\n1. It is about conducting external relations between two or more States of the world.\n2. It is a process of coming together of world-wide social relations bypassing territories.\n3. It refers to thinking trans territorially about global risks affecting people.\n4. It has a wishful vision of suprastate governance.\nSelect the correct answer using the code given below:",
         "options": [
           "1 and 4 only",
           "2 and 3 only",
@@ -8646,13 +9038,37 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "Match List I with List II and select the correct answer using the code given below the Lists: | List I (Committee) | List II (Subject) | |---|---| | A. Rangarajan Committee |\n1. Tax Reform | | B. Narsimhan Committee |\n2. Insurance Reform | | C. Kelkar Committee |\n3. Disinvestment of shares in PSEs | | D. Malhotra Committee |\n4. Banking Sector Reform |",
+        "stem": "Match List-I with List-II and select the correct answer using the code given below the Lists:",
         "options": [
           "A-2, B-1, C-4, D-3",
           "A-2, B-4, C-1, D-3",
           "A-3, B-4, C-1, D-2",
           "A-3, B-1, C-4, D-2"
-        ]
+        ],
+        "table": {
+          "columns": [
+            "List-I (Committee)",
+            "List-II (Subject)"
+          ],
+          "rows": [
+            [
+              "A. Rangarajan Committee",
+              "1. Tax Reform"
+            ],
+            [
+              "B. Narsimhan Committee",
+              "2. Insurance Reform"
+            ],
+            [
+              "C. Kelkar Committee",
+              "3. Disinvestment of shares in PSEs"
+            ],
+            [
+              "D. Malhotra Committee",
+              "4. Banking Sector Reform"
+            ]
+          ]
+        }
       },
       {
         "id": "capf-gs-2017-pyqp-q-5796",
@@ -8680,7 +9096,7 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "The following item consists of two statements, statement I and statement II. Examine these two statements carefully and select the correct answer using the code given below. Statement I: Plantation farming has mostly been practiced in humid tropics. Statement II The soil of humid tropics is highly fertile.",
+        "stem": "The following item consists of two statements, statement I and statement II. Examine these two statements carefully and select the correct answer using the code given below.\nStatement I: Plantation farming has mostly been practiced in humid tropics.\nStatement II: The soil of humid tropics is highly fertile.",
         "options": [
           "Both the statements are individually true and statement II is the correct explanation of statement I.",
           "Both the statements are individually true, but statement II is not the correct explanation of statement I.",
@@ -8714,7 +9130,7 @@
         "tag_method": "source",
         "answer": "b",
         "answer_src": "archive",
-        "stem": "The following item consists of two statements, statement I and statement II. Examine these two statements carefully and select the correct answer using the code given below. Statement I: Occasionally we see two rainbows together, the primary rainbow with another less intense secondary rainbow about 10° away. Statement II: The secondary rainbow appears due to refraction after a reflection of sunlight from the water droplets. Code:",
+        "stem": "The following item consists of two statements, statement I and statement II. Examine these two statements carefully and select the correct answer using the code given below.\nStatement I: Occasionally we see two rainbows together, the primary rainbow with another less intense secondary rainbow about 10° away.\nStatement II: The secondary rainbow appears due to refraction after a reflection of sunlight from the water droplets.",
         "options": [
           "Both the statements are individually true and statement II is the correct explanation of statement I.",
           "Both the statements are individually true, but statement II is not the correct explanation of statement I.",
@@ -8901,7 +9317,7 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "The following item consists of two statements, statement I and statement II. Examine these two statements carefully and select the correct answer using the code given below: Statement I: Chameleon changes its skin colour to match with the colour of the surroundings. Statement II: The skin of chameleon emits light of the colour of the surroundings through fluorescence. Code:",
+        "stem": "The following item consists of two statements, statement I and statement II. Examine these two statements carefully and select the correct answer using the code given below:\nStatement I: Chameleon changes its skin colour to match with the colour of the surroundings.\nStatement II: The skin of chameleon emits light of the colour of the surroundings through fluorescence.",
         "options": [
           "Both the statements are individually true and statement II is the correct explanation of statement I.",
           "Both the statements are individually true, but statement II is not the correct explanation of statement I.",
@@ -9020,7 +9436,7 @@
         "tag_method": "source",
         "answer": "d",
         "answer_src": "archive",
-        "stem": "Consider the following statements about the Santhal Hool of 1855-56.\n1. The Santhals were in a desperate situation as tribal lands were leased out.\n2. The Santhal rebels were treated very leniently by British officials.\n3. Santhal inhabited areas were eventually constituted into separate administrative units called Santhal parganas.\n3. The Santhal rebellion was the only major rebellion in mid 19th century India.\nWhich of the statements given above is/are correct?",
+        "stem": "Consider the following statements about the Santhal Hool of 1855-56.\n1. The Santhals were in a desperate situation as tribal lands were leased out.\n2. The Santhal rebels were treated very leniently by British officials.\n3. Santhal inhabited areas were eventually constituted into separate administrative units called Santhal parganas.\n4. The Santhal rebellion was the only major rebellion in mid 19th century India.\nWhich of the statements given above is/are correct?",
         "options": [
           "1 only",
           "2 and 3",
@@ -9037,7 +9453,7 @@
         "tag_method": "rule",
         "answer": "d",
         "answer_src": "archive",
-        "stem": "Which of the following statements about the Swadeshi Movement in Bengal in 1905 are correct?\n1. It was marked by the mass mobilisation through the organisation of ‘Samitis’\n2. It was marked by the mass mobilisation through labour strikes.\n3. It advocated a constructive programme of self help or ‘atmashakti’.\n4. In the sphere of education, national schools were established.\nSelect the correct answer using the code givenbelow.",
+        "stem": "Which of the following statements about the Swadeshi Movement in Bengal in 1905 are correct?\n1. It was marked by the mass mobilisation through the organisation of ‘Samitis’\n2. It was marked by the mass mobilisation through labour strikes.\n3. It advocated a constructive programme of self help or ‘atmashakti’.\n4. In the sphere of education, national schools were established.\nSelect the correct answer using the code given below.",
         "options": [
           "1, 2 and 3 only",
           "1 and 4 only",
@@ -9088,7 +9504,7 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "Which of the following was/were the features of the Quit India Movement?\n1. From the very beginning, it was a rural revolt.\n2. It was essentially a moderate movement.\n3. It was marked by the unprecedented use of violence.\n3. It was marked by acute state repression.\nSelect the correct answer using the code given below.",
+        "stem": "Which of the following was/were the features of the Quit India Movement?\n1. From the very beginning, it was a rural revolt.\n2. It was essentially a moderate movement.\n3. It was marked by the unprecedented use of violence.\n4. It was marked by acute state repression.\nSelect the correct answer using the code given below.",
         "options": [
           "1 only",
           "1 and 2 only",
@@ -9156,7 +9572,7 @@
         "tag_method": "source",
         "answer": "a",
         "answer_src": "archive",
-        "stem": "Who among the following British ethnographers launched the Survey of India project in the 1860s? [CAPE 2016]",
+        "stem": "Who among the following British ethnographers launched the Survey of India project in the 1860s?",
         "options": [
           "Hunter",
           "Dufferin",
@@ -9173,7 +9589,7 @@
         "tag_method": "source",
         "answer": "b",
         "answer_src": "archive",
-        "stem": "Which of the following statements about ‘Barnaparichay’, a mid 19th century Bengali text is/are correct? I. “Tt was written by Raja Rammohan Roy. 2. It was the most widely used Bengali primer of the time. Select correct answer using the code given below.",
+        "stem": "Which of the following statements about ‘Barnaparichay’, a mid 19th century Bengali text is/are correct?\n1. It was written by Raja Rammohan Roy.\n2. It was the most widely used Bengali primer of the time.\nSelect correct answer using the code given below.",
         "options": [
           "Only 1",
           "Only 2",
@@ -9309,7 +9725,7 @@
         "tag_method": "source",
         "answer": "a",
         "answer_src": "archive",
-        "stem": "Which of the following statements relating to Dharwar geological system are correct?\n1. They belong to Archaean geological period\n2. They are metamorphosed sedimentary rocks.\n2. They are of great economic importance for its mineral resources.\n3. They are found predominantly in Karnataka, Tamil Nadu, Odisha and Jharkhand.\nSelect the correct answer using the code given below.",
+        "stem": "Which of the following statements relating to Dharwar geological system are correct?\n1. They belong to Archaean geological period.\n2. They are metamorphosed sedimentary rocks.\n3. They are of great economic importance for its mineral resources.\n4. They are found predominantly in Karnataka, Tamil Nadu, Odisha and Jharkhand.\nSelect the correct answer using the code given below.",
         "options": [
           "1, 2, 3 and 4",
           "2, 3 and 4 only",
@@ -9360,13 +9776,37 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "Match list I with list II and select the correct answer using the code given below the lists. | List I (Climate type in letter code) | List II (Major area) | |---|---| | A. Aw |\n1. Central California | | B. Af |\n2. India Subcontinent | | C. Cs |\n3. North and South of Amazon Forests | | D. Am |\n4. Western Equatorial Africa |",
+        "stem": "Match List-I with List-II and select the correct answer using the code given below the Lists.",
         "options": [
           "A-3, B-1, C-4, D-2",
           "A-2, B-4, C-1, D-3",
           "A-3, B-4, C-1, D-2",
           "A-2, B-1, C-4, D-3"
-        ]
+        ],
+        "table": {
+          "columns": [
+            "List-I (Climate type in letter code)",
+            "List-II (Major area)"
+          ],
+          "rows": [
+            [
+              "A. Aw",
+              "1. Central California"
+            ],
+            [
+              "B. Af",
+              "2. India Subcontinent"
+            ],
+            [
+              "C. Cs",
+              "3. North and South of Amazon Forests"
+            ],
+            [
+              "D. Am",
+              "4. Western Equatorial Africa"
+            ]
+          ]
+        }
       },
       {
         "id": "capf-gs-2016-pyqp-q-3894",
@@ -9394,7 +9834,7 @@
         "tag_method": "source",
         "answer": "d",
         "answer_src": "archive",
-        "stem": "Which of the following statements regarding the Constituent Assembly are correct?\n1. It was not based on an adult franchise.\n2. It resulted from direct election.\n3. It was a multi-party body.\n4. It worked through several committees. Select correct answer using the code given below.",
+        "stem": "Which of the following statements regarding the Constituent Assembly are correct?\n1. It was not based on an adult franchise.\n2. It resulted from direct election.\n3. It was a multi-party body.\n4. It worked through several committees.\nSelect correct answer using the code given below.",
         "options": [
           "1, 2 and 4",
           "2 and 3",
@@ -9581,7 +10021,7 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "Nhat is meant by Social Equality?",
+        "stem": "What is meant by Social Equality?",
         "options": [
           "Each person should perform the functions according to his status",
           "No effort should be made to modify the existing social system",
@@ -9603,7 +10043,7 @@
           "Human Rights derive their inspiration from moral principles",
           "They are applicable subject to their adoption by States",
           "The International Covenant on Civil and Political Rights was adopted by the United Nations in the year 1948",
-          "The universalism of Human challenged by the cultural relativists Rights is challenged by thecultural relativists"
+          "The universalism of Human Rights is challenged by the cultural relativists"
         ]
       },
       {
@@ -9924,7 +10364,7 @@
         "stem": "Which one of the following statements regarding Zika virus is not correct?",
         "options": [
           "It was first isolated from a monkey in the Zika forest of Uganda",
-          "It is transmitted by daytime- active Aedes mosquitoes",
+          "It is transmitted by daytime-active Aedes mosquitoes",
           "It does not cause mother to child infection",
           "Zika virus in pregnant women results in abnormal brain development of the fetus"
         ]
@@ -9940,10 +10380,10 @@
         "answer_src": "archive",
         "stem": "Which one of the following is the correct taxonomic hierarchy?",
         "options": [
-          "Kingdom-Phylum-Order-Genus-Family-Class- Species",
-          "Kingdom-Order-Class-Phylum-Family-Genus- Species",
+          "Kingdom-Phylum-Order-Genus-Family-Class-Species",
+          "Kingdom-Order-Class-Phylum-Family-Genus-Species",
           "Kingdom-Class-Order-Phylum-Family-Species-Genus",
-          "Kingdom-Phylum-Class-Order-Family-Genus — Species"
+          "Kingdom-Phylum-Class-Order-Family-Genus-Species"
         ]
       },
       {
@@ -10023,13 +10463,37 @@
         "tag_method": "rule",
         "answer": "a",
         "answer_src": "archive",
-        "stem": "Match List I with List II and select the correct answer using the code given below the lists: | List I (Peasant Movement) | List II (Leader/Follower) | |---|---| | A. Bakasht Land Movement |\n1. Baba Ramchandra | | B. Eka Movement |\n2. Kunhammed Haji | | C. Mappila Rebellion |\n3. Madari Pasi | | D. Avadh Kisan Sabha Movement |\n4. Karyanand Sharma | Codes:",
+        "stem": "Match List I with List II and select the correct answer using the code given below the lists:",
         "options": [
           "A-4, B-3, C-2, D-1",
           "A-4, B-2, C-3, D-1",
           "A-1, B-2, C-3, D-4",
           "A-1, B-3, C-2, D-4"
-        ]
+        ],
+        "table": {
+          "columns": [
+            "List I (Peasant Movement)",
+            "List II (Leader/Follower)"
+          ],
+          "rows": [
+            [
+              "A. Bakasht Land Movement",
+              "1. Baba Ramchandra"
+            ],
+            [
+              "B. Eka Movement",
+              "2. Kunhammed Haji"
+            ],
+            [
+              "C. Mappila Rebellion",
+              "3. Madari Pasi"
+            ],
+            [
+              "D. Avadh Kisan Sabha Movement",
+              "4. Karyanand Sharma"
+            ]
+          ]
+        }
       },
       {
         "id": "capf-gs-2015-pyqp-q-1745",
@@ -10040,13 +10504,37 @@
         "tag_method": "rule",
         "answer": "b",
         "answer_src": "archive",
-        "stem": "Match List I with List II and select the correct answer using the code given below the lists: | List I (Movement) | List II (Mass base/Following) | |---|---| | A. Bardoli Satyagraha |\n1. Bargadars | | B. Tebhaga |\n2. Kaliparaj | | C. Satyasodhak Samaj |\n3. Mundas | | D. Ulgulan |\n4. Kunbi peasantry | Codes:",
+        "stem": "Match List I with List II and select the correct answer using the code given below the lists:",
         "options": [
           "A-2, B-4, C-1, D-3",
           "A-2, B-1, C-4, D-3",
           "A-3, B-4, C-1, D-2",
           "A-3, B-1, C-4, D-2"
-        ]
+        ],
+        "table": {
+          "columns": [
+            "List I (Movement)",
+            "List II (Mass base/Following)"
+          ],
+          "rows": [
+            [
+              "A. Bardoli Satyagraha",
+              "1. Bargadars"
+            ],
+            [
+              "B. Tebhaga",
+              "2. Kaliparaj"
+            ],
+            [
+              "C. Satyasodhak Samaj",
+              "3. Mundas"
+            ],
+            [
+              "D. Ulgulan",
+              "4. Kunbi peasantry"
+            ]
+          ]
+        }
       },
       {
         "id": "capf-gs-2015-pyqp-q-1746",
@@ -10055,9 +10543,9 @@
         "paperUrl": "https://pyq-project.in/pyq/q-1746-in-1893-there-occurred-a-split-in-the-arya-samaj-on-the",
         "microTopicId": "gs/modern-history/social-and-religious-reform",
         "tag_method": "source",
-        "answer": "a",
-        "answer_src": "archive",
-        "stem": "In 1893, there occurred a split in the Arya Samaj on the issue(s) of\n1. Meat-eating vs vegetarianism.\n2. Caste system and widow remarriage.\n2. Shuddhi of converts.\n4. Anglicised vs Sanskrit-based education.\nSelect the correct answer using the code given below.",
+        "answer": "c",
+        "answer_src": "editorial",
+        "stem": "In 1893, there occurred a split in the Arya Samaj on the issue(s) of\n1. Meat-eating vs vegetarianism.\n2. Caste system and widow remarriage.\n3. Shuddhi of converts.\n4. Anglicised vs Sanskrit-based education.\nSelect the correct answer using the code given below.",
         "options": [
           "1, 3 and 4",
           "2 and 4 only",
@@ -10074,7 +10562,7 @@
         "tag_method": "source",
         "answer": "b",
         "answer_src": "archive",
-        "stem": "Who among the following were well known as champions of women’s education in colonial India? 3. Sister Subbalaksmi 2. Begum Rokeya Sakhawat Hossain 3. Keshub Chandra Sen 4. Ananda Coomaraswamy Select the correct answer using the code given below.",
+        "stem": "Who among the following were well known as champions of women’s education in colonial India?\n1. Sister Subbalakshmi\n2. Begum Rokeya Sakhawat Hossain\n3. Keshub Chandra Sen\n4. Ananda Coomaraswamy\nSelect the correct answer using the code given below.",
         "options": [
           "1, 2, 3 and 4",
           "1, 2 and 3 only",
@@ -10108,7 +10596,7 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "Which of the following represents the main phases of the Quit India Movement? 4. Strikes, boycotts and picketing in urban centres. 5. Widespread attacks in rural areas on the many symbols and means of colonial rule and authority. e.g., railways, telegraph lines and Government buildings. 3. Formation of Home Rule leagues. 6. The Karnataka method. Select the correct answer using the code given below.",
+        "stem": "Which of the following represents the main phases of the Quit India Movement?\n1. Strikes, boycotts and picketing in urban centres.\n2. Widespread attacks in rural areas on the many symbols and means of colonial rule and authority, e.g., railways, telegraph lines and Government buildings.\n3. Formation of Home Rule leagues.\n4. The Karnataka method.\nSelect the correct answer using the code given below.",
         "options": [
           "1 and 2 only",
           "2, 3 and 4",
@@ -10125,7 +10613,7 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "Which of the following was/were NOT part/ parts of the RIN Mutiny? 7. Indian National Army 2. HMIS Talwar 8. Hunger strike by naval ratings 9. Lord Irwin Select the correct answer using the code given below.",
+        "stem": "Which of the following was/were NOT part/parts of the RIN Mutiny?\n1. Indian National Army\n2. HMIS Talwar\n3. Hunger strike by naval ratings\n4. Lord Irwin\nSelect the correct answer using the code given below.",
         "options": [
           "1 and 2",
           "2 and 3",
@@ -10142,7 +10630,7 @@
         "tag_method": "source",
         "answer": "b",
         "answer_src": "archive",
-        "stem": "The proposals of the Cabinet Mission did NOT include 10. a three-tier structure for the Union of India, with both the Provinces and the Princely States. 11. formation of a Constituent Assembly. 12. creation of a sovereign Pakistan with sit Muslim-majority provinces. Select the correct answer using the code giver below.",
+        "stem": "The proposals of the Cabinet Mission did NOT include\n1. a three-tier structure for the Union of India, with both the Provinces and the Princely States.\n2. formation of a Constituent Assembly.\n3. creation of a sovereign Pakistan with six Muslim-majority provinces.\nSelect the correct answer using the code given below.",
         "options": [
           "1 and 3",
           "3 only",
@@ -10208,8 +10696,8 @@
         "paperUrl": "https://pyq-project.in/pyq/q-2412-which-of-the-following-statements-with-regard-to",
         "microTopicId": "gs/modern-history/british-economic-policy-and-land-revenue",
         "tag_method": "source",
-        "answer": "d",
-        "answer_src": "archive",
+        "answer": "b",
+        "answer_src": "editorial",
         "stem": "Which of the following statements with regard to construction of railways in colonial India by the British companies is/ are NOT true?\n1. The companies were guaranteed a return of 5% on their investment by Government of India.\n2. The railways were to be managed mainly by the Government.\n3. There was no system of preferential freight charges.\n4. The companies were to get the land free from the Government.\nSelect the correct answer using the code given below.",
         "options": [
           "1 and 3 only",
@@ -10227,7 +10715,7 @@
         "tag_method": "source",
         "answer": "a",
         "answer_src": "archive",
-        "stem": "Bal Gangadhar Tilak was associated with 3. Poona Sarvajanik Sabha 4. The Age of Consent Bill 5. Gaurakshini Sabha 6. Atmiya Sabha Select the correct answer using the code given below.",
+        "stem": "Bal Gangadhar Tilak was associated with\n1. Poona Sarvajanik Sabha\n2. The Age of Consent Bill\n3. Gaurakshini Sabha\n4. Atmiya Sabha\nSelect the correct answer using the code given below.",
         "options": [
           "1 and 2 only",
           "1, 2 and 4",
@@ -10295,13 +10783,37 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "Match List I with List Il and select the correct answer using the code given below the lists. | List I (Person) | List II (Political Party) | |---|---| | A. BR Ambedkar |\n1. Independent Labour Party | | B. Sikander Hayat Khan |\n2. Unionist Party | | C. Fazlul Huq |\n3. Krishak Praja Party | | D. Khaliquzzaman |\n4. Pakistan Muslim League | Code:",
+        "stem": "Match List I with List II and select the correct answer using the code given below the lists.",
         "options": [
           "A-4, B-2, C-3, D-1",
           "A-4, B-3, C-2, D-1",
           "A-1, B-2, C-3, D-4",
           "A-1, B-3, C-2, D-4"
-        ]
+        ],
+        "table": {
+          "columns": [
+            "List I (Person)",
+            "List II (Political Party)"
+          ],
+          "rows": [
+            [
+              "A. BR Ambedkar",
+              "1. Independent Labour Party"
+            ],
+            [
+              "B. Sikander Hayat Khan",
+              "2. Unionist Party"
+            ],
+            [
+              "C. Fazlul Huq",
+              "3. Krishak Praja Party"
+            ],
+            [
+              "D. Khaliquzzaman",
+              "4. Pakistan Muslim League"
+            ]
+          ]
+        }
       },
       {
         "id": "capf-gs-2015-pyqp-q-2969",
@@ -10329,13 +10841,37 @@
         "tag_method": "source",
         "answer": "d",
         "answer_src": "archive",
-        "stem": "Match List I with List II and select the correct answer using the code given below the lists. | List I (Volcano Type) | List II (Location) | |---|---| | A. Shield Volcano |\n1. Indonesia | | B. Composite Volcano |\n2. India | | C. Caldera |\n3. Hawaii | | D. Flood Basalt Provinces |\n4. Philippines | Codes:",
+        "stem": "Match List I with List II and select the correct answer using the code given below the lists.",
         "options": [
           "A-2, B-4, C-1, D-3",
           "A-2, B-1, C-4, D-3",
           "A-3, B-1, C-4, D-2",
           "A-3, B-4, C-1, D-2"
-        ]
+        ],
+        "table": {
+          "columns": [
+            "List I (Volcano Type)",
+            "List II (Location)"
+          ],
+          "rows": [
+            [
+              "A. Shield Volcano",
+              "1. Indonesia"
+            ],
+            [
+              "B. Composite Volcano",
+              "2. India"
+            ],
+            [
+              "C. Caldera",
+              "3. Hawaii"
+            ],
+            [
+              "D. Flood Basalt Provinces",
+              "4. Philippines"
+            ]
+          ]
+        }
       },
       {
         "id": "capf-gs-2015-pyqp-q-2971",
@@ -10346,13 +10882,37 @@
         "tag_method": "source",
         "answer": "d",
         "answer_src": "archive",
-        "stem": "Match List I with List II and select the correct answer using the code given below the lists. | List I (Tropical cyclone) | List II (Location) | |---|---| | A. Cyclones |\n1. USA | | B. Hurricanes |\n2. East Asia | | C. Typhoons |\n3. Australia | | D. Willy-willies |\n4. India | Codes :",
+        "stem": "Match List I with List II and select the correct answer using the code given below the lists.",
         "options": [
           "A-2, B-4, C-1, D-3",
           "A-2, B-1, C-4, D-3",
           "A-3, B-1, C-4, D-2",
           "A-4, B-1, C-2, D-3"
-        ]
+        ],
+        "table": {
+          "columns": [
+            "List I (Tropical cyclone)",
+            "List II (Location)"
+          ],
+          "rows": [
+            [
+              "A. Cyclones",
+              "1. USA"
+            ],
+            [
+              "B. Hurricanes",
+              "2. East Asia"
+            ],
+            [
+              "C. Typhoons",
+              "3. Australia"
+            ],
+            [
+              "D. Willy-willies",
+              "4. India"
+            ]
+          ]
+        }
       },
       {
         "id": "capf-gs-2015-pyqp-q-2972",
@@ -10533,7 +11093,7 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "According to Article 3 of the Constitution of India, the Parliament may by law\n1. declare war on any country.\n2. alter the boundaries of any State.\n2. increase the area of any State\n4. establish an Autonomous Council within any State.\nSelect the correct answer using the code given below.",
+        "stem": "According to Article 3 of the Constitution of India, the Parliament may by law\n1. declare war on any country.\n2. alter the boundaries of any State.\n3. increase the area of any State.\n4. establish an Autonomous Council within any State.\nSelect the correct answer using the code given below.",
         "options": [
           "Only 3",
           "1, 2 and 4",
@@ -10550,7 +11110,7 @@
         "tag_method": "source",
         "answer": "d",
         "answer_src": "archive",
-        "stem": "Which of the following are provided in India by the Right to Education Act? 1. Right of children to free and compulsory education till completion of elementary education in a neighborhood school. 3. Prohibition of deployment of teachers for non-educational works, other than decennial census, elections to local authority like State Legislatures, Parliament and disaster relief. 4. Right of minorities to establish and administer education institution. 4. No citizen shall be denied admission into any educational institution maintained by the State or receiving aid out of State funds on grounds only of religion, race, caste, language or any of them. Select the correct answer using the code given below.",
+        "stem": "Which of the following are provided in India by the Right to Education Act?\n1. Right of children to free and compulsory education till completion of elementary education in a neighborhood school.\n2. Prohibition of deployment of teachers for non-educational works, other than decennial census, elections to local authority like State Legislatures, Parliament and disaster relief.\n3. Right of minorities to establish and administer education institution.\n4. No citizen shall be denied admission into any educational institution maintained by the State or receiving aid out of State funds on grounds only of religion, race, caste, language or any of them.\nSelect the correct answer using the code given below.",
         "options": [
           "1, 2 and 4",
           "1 and 3",
@@ -10603,7 +11163,7 @@
         "answer_src": "archive",
         "stem": "Under Article 355 of the Constitution of India, it is the duty of the Union to",
         "options": [
-          "protect Sates against external aggression and internal disturbance",
+          "protect States against external aggression and internal disturbance",
           "allow the extension of executive powers of the Union to any Sate",
           "declare that the powers of the Legislature of a State shall be exercisable by or under the authority of the Parliament",
           "allow the Parliament to include or exclude any caste, race or tribe into the list of the Scheduled Castes or Scheduled Tribes"
@@ -10618,7 +11178,7 @@
         "tag_method": "source",
         "answer": "d",
         "answer_src": "archive",
-        "stem": "The 2nd Administrative Reforms Commission has produced Reports on.\n1. Ethics in Governance.\n2. Local Governance.\n3. Combating Terrorism.\n3. Eradication of Corruption.\nSelect the correct answer using the code given below.",
+        "stem": "The 2nd Administrative Reforms Commission has produced Reports on\n1. Ethics in Governance.\n2. Local Governance.\n3. Combating Terrorism.\n4. Eradication of Corruption.\nSelect the correct answer using the code given below.",
         "options": [
           "1, 3 and 4",
           "2, 3 and 4",
@@ -10657,7 +11217,7 @@
           "14 days",
           "15 days",
           "30 days",
-          "18 day’"
+          "18 days"
         ]
       },
       {
@@ -10686,7 +11246,7 @@
         "tag_method": "source",
         "answer": "b",
         "answer_src": "archive",
-        "stem": "Which one of the following is under the control of the-Ministry of Defence?",
+        "stem": "Which one of the following is under the control of the Ministry of Defence?",
         "options": [
           "Indo-Tibetan Border Police",
           "Rashtriya Rifles",
@@ -10703,7 +11263,7 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "‘The provision under Article 350A of the Constitution of India relates to the",
+        "stem": "The provision under Article 350A of the Constitution of India relates to the",
         "options": [
           "right of any section of the citizens to preserve its distinct language and culture",
           "right of the Sikh community to carrying and wearing of kirpans",
@@ -10720,7 +11280,7 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "74, Which of the following committees submitted reports on Electoral reforms?\n1. Dinesh Goswami Committee\n2. Tarkunde Committee\n3. Indrajit Gupta Committee\n4. Balwantrai Mehta Committee\nSelect the correct answer using the code given below.",
+        "stem": "Which of the following committees submitted reports on Electoral reforms?\n1. Dinesh Goswami Committee\n2. Tarkunde Committee\n3. Indrajit Gupta Committee\n4. Balwantrai Mehta Committee\nSelect the correct answer using the code given below.",
         "options": [
           "1, 3 and 4",
           "2 and 4 only",
@@ -10771,7 +11331,7 @@
         "tag_method": "source",
         "answer": "b",
         "answer_src": "archive",
-        "stem": "Regur soil is most suitable for the cultivation of-",
+        "stem": "Regur soil is most suitable for the cultivation of",
         "options": [
           "Groundnut",
           "Cotton",
@@ -10822,13 +11382,37 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "Match List I with List II and select the correct answer using the code given below the lists. | List I (Element) | List II (Application) | |---|---| | A. Isotope of Uranium |\n1. Treatment of cancer | | B. Isotope of Cobalt |\n2. Treatment of goiters | | C. Isotope of Iodine |\n3. Treatment of secondary cancer | | D. Isotope of Radium |\n4. Nuclear fuel |",
+        "stem": "Match List I with List II and select the correct answer using the code given below the lists.",
         "options": [
           "A-3, B-2, C-1, D-4",
           "A-4, B-2, C-1, D-3",
           "A-4, B-1, C-2, D-3",
           "A-3, B-1, C-2, D-4"
-        ]
+        ],
+        "table": {
+          "columns": [
+            "List I (Element)",
+            "List II (Application)"
+          ],
+          "rows": [
+            [
+              "A. Isotope of Uranium",
+              "1. Treatment of cancer"
+            ],
+            [
+              "B. Isotope of Cobalt",
+              "2. Treatment of goiters"
+            ],
+            [
+              "C. Isotope of Iodine",
+              "3. Treatment of secondary cancer"
+            ],
+            [
+              "D. Isotope of Radium",
+              "4. Nuclear fuel"
+            ]
+          ]
+        }
       },
       {
         "id": "capf-gs-2015-pyqp-q-6949",
@@ -10941,7 +11525,7 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "Which of the following statements is/are correct?\n1. Humayun invented Taj-i-izzat. 2. ‘Taj-i-izzat was a head gear, composed of a cap and a wrapping cloth.\nSelect the correct answer using the codes given below.",
+        "stem": "Which of the following statements is/are correct?\n1. Humayun invented Taj-i-izzat.\n2. Taj-i-izzat was a head gear, composed of a cap and a wrapping cloth.\nSelect the correct answer using the codes given below.",
         "options": [
           "Only 1",
           "Only 2",
@@ -10975,7 +11559,7 @@
         "tag_method": "source",
         "answer": "b",
         "answer_src": "archive",
-        "stem": "The following item consists of two Statements I and\nII. You are to examine these two statements carefully and select the answer to these items using the code given below. Statements:\nI. James Prinsep, an officer in the mint of the East India Company, deciphered Brahmi and Kharosthi scripts which were used in the earliest inscriptions and coins.\nII. James Prinsep found that most of the scripts mentioned a king referred to as Piyadassi-meaning ‘pleasant to behold’. Codes:",
+        "stem": "The following item consists of two Statements I and II. You are to examine these two statements carefully and select the answer to these items using the code given below.\nStatement I: James Prinsep, an officer in the mint of the East India Company, deciphered Brahmi and Kharosthi scripts which were used in the earliest inscriptions and coins.\nStatement II: James Prinsep found that most of the scripts mentioned a king referred to as Piyadassi-meaning ‘pleasant to behold’.",
         "options": [
           "Both the statements are individually true and Statement II is the correct explanation of Statement I",
           "Both the statements are individually true but Statement II is not the correct explanation of Statement I",
@@ -10992,7 +11576,7 @@
         "tag_method": "source",
         "answer": "a",
         "answer_src": "archive",
-        "stem": "The following item consists of two Statements I and\nII. You are to examine these two statements carefully and select the answer to these items using the code given below. Statements\nI. The rich sculptural tradition of Mathura is distinguished by its principal medium, the white spotted red sandstone.\nII. The white spotted red sandstone is locally available in Mathura region. Codes:",
+        "stem": "The following item consists of two Statements I and II. You are to examine these two statements carefully and select the answer to these items using the code given below.\nStatement I: The rich sculptural tradition of Mathura is distinguished by its principal medium, the white spotted red sandstone.\nStatement II: The white spotted red sandstone is locally available in Mathura region.",
         "options": [
           "Both the statements are individually true and Statement II is the correct explanation of Statement I",
           "Both the statements are individually true but Statement II is not the correct explanation of Statement I",
@@ -11012,7 +11596,7 @@
         "stem": "Composition of the biography of the Buddha occupies a special place in Buddhist literature. Which one among the following is a full-fledged biography of the Buddha?",
         "options": [
           "Lalitavistara",
-          "Mliind Panho",
+          "Milind Panho",
           "Sariputra-Prakarana",
           "Avadanasatka"
         ]
@@ -11063,9 +11647,9 @@
         "stem": "Which one among the following explains the meaning of the Safety Valve Theory in the context of Indian National Movement?",
         "options": [
           "A theory that argued that the Congress was formed as a safe outlet to the discontented educated Indians.",
-          "A theory that argued that the Congress was formed as a sale outlet to the hostile attitude of the British towards the Indian people.",
-          "A theory which beloved that the British and the ex-rebels of 1857 should amicably resolve their differences against each other.",
-          "As idea aimed at promoting goodwill among the Indian people."
+          "A theory that argued that the Congress was formed as a safe outlet to the hostile attitude of the British towards the Indian people.",
+          "A theory which believed that the British and the ex-rebels of 1857 should amicably resolve their differences against each other.",
+          "An idea aimed at promoting goodwill among the Indian people."
         ]
       },
       {
@@ -11179,7 +11763,7 @@
         "tag_method": "source",
         "answer": "a",
         "answer_src": "archive",
-        "stem": "The following item consists of two Statements I and\nII. You are to examine these two statements carefully and select the answer to these items using the code given below. Statements:\nI. The Doldrums is a low-pressure area around the Equator where the prevailing winds are calm.\nII. Low pressure is caused by the heat at the Equator which makes the air rise and travel both Northwards and Southwards. Codes:",
+        "stem": "The following item consists of two Statements I and II. You are to examine these two statements carefully and select the answer to these items using the code given below.\nStatement I: The Doldrums is a low-pressure area around the Equator where the prevailing winds are calm.\nStatement II: Low pressure is caused by the heat at the Equator which makes the air rise and travel both Northwards and Southwards.",
         "options": [
           "Both the statements are individually true and Statement II is the correct explanation of Statement I.",
           "Both the statements are individually true but Statement II is not the correct explanation of Statement I.",
@@ -11196,7 +11780,7 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "The following item consists of two Statements I and II. You are to examine these two statements carefully and select the answer to these items using the code given below. Statements I: Roaring Forties are strong Westerly winds found in the Southern Hemisphere, generally between the latitudes of 40° and 50°. Statements II: The strong East to West air currents are caused by the combination of air being displaced from the Equator towards the South Pole and the Earth’s rotation and there are few landmasses to serve as wind breaks. Codes",
+        "stem": "The following item consists of two Statements I and II. You are to examine these two statements carefully and select the answer to these items using the code given below.\nStatement I: Roaring Forties are strong Westerly winds found in the Southern Hemisphere, generally between the latitudes of 40° and 50°.\nStatement II: The strong East to West air currents are caused by the combination of air being displaced from the Equator towards the South Pole and the Earth’s rotation and there are few landmasses to serve as wind breaks.",
         "options": [
           "Both the statements are individually true and Statement II is the correct explanation of Statement I.",
           "Both the statements are individually true but Statement II is not the correct explanation of Statement I.",
@@ -11383,7 +11967,7 @@
         "tag_method": "source",
         "answer": "a",
         "answer_src": "archive",
-        "stem": "Consider the following statements about Constitutional Government. 1. It is a form of limited government. 4. One where the Constitution is the basis of public authority. 5. One where the Monarch is the formal head of the state. 4. One where there is always a universal adult franchise. Which of the statements given above are correct?",
+        "stem": "Consider the following statements about Constitutional Government.\n1. It is a form of limited government.\n2. One where the Constitution is the basis of public authority.\n3. One where the Monarch is the formal head of the state.\n4. One where there is always a universal adult franchise.\nWhich of the statements given above are correct?",
         "options": [
           "1 and 2",
           "2 and 4",
@@ -11400,7 +11984,7 @@
         "tag_method": "source",
         "answer": "d",
         "answer_src": "archive",
-        "stem": "Which of the following does not relate to the Fundamental Rights as enshrined in the Constitution of India? 1. Free and compulsory education for all children of the age of 6-14 yr. 5. Prohibition of trafficking in human beings and forced labour. 3. Improvement of Public health and prohibition of intoxicating drinks. 6. Promotion of the educational and economic interests of the weaker sections of the people, especially the Scheduled Castes and Scheduled Tribes. Select the correct answer using the codes given below.",
+        "stem": "Which of the following does not relate to the Fundamental Rights as enshrined in the Constitution of India?\n1. Free and compulsory education for all children of the age of 6-14 yr.\n2. Prohibition of trafficking in human beings and forced labour.\n3. Improvement of Public health and prohibition of intoxicating drinks.\n4. Promotion of the educational and economic interests of the weaker sections of the people, especially the Scheduled Castes and Scheduled Tribes.\nSelect the correct answer using the codes given below.",
         "options": [
           "1 and 2",
           "2 and 4",
@@ -11417,7 +12001,7 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "Which of the following are related to Right to Equality under the provisions of Articles 14-18 of the Constitution of India? 7. Prohibition of discrimination on grounds of religion, race, caste, sex or place of birth. 8. Equality of opportunity in matters of public employment. 9. Educational and cultural rights to minorities. 10. Abolition of untouchability. Select the correct answer using the codes given below.",
+        "stem": "Which of the following are related to Right to Equality under the provisions of Articles 14-18 of the Constitution of India?\n1. Prohibition of discrimination on grounds of religion, race, caste, sex or place of birth.\n2. Equality of opportunity in matters of public employment.\n3. Educational and cultural rights to minorities.\n4. Abolition of untouchability.\nSelect the correct answer using the codes given below.",
         "options": [
           "1, 2 and 3",
           "3 and 4",
@@ -11468,7 +12052,7 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "Which of the following statements about the Presidential system is/are correct? 1. The Head of Government is also the Head of State. 5. The Executive can veto Legislative acts. Select the correct answer using the codes given below.",
+        "stem": "Which of the following statements about the Presidential system is/are correct?\n1. The Head of Government is also the Head of State.\n2. The Executive can veto Legislative acts.\nSelect the correct answer using the codes given below.",
         "options": [
           "Only 1",
           "Only 2",
@@ -11757,13 +12341,37 @@
         "tag_method": "source",
         "answer": "d",
         "answer_src": "archive",
-        "stem": "Match List I With List II and select the correct answer using the code given below the lists. | List I (Hormone) | List II (Function) | |---|---| | A. Aldosterone |\n1. Maintains female secondary sex characteristics | | B. Oestrogen |\n2. Controls circadian rhythm | | C. Melatonin |\n3. Salt-retaining hormone | | D. Progesterone |\n4. Sustains the pregnancy |",
+        "stem": "Match List I with List II and select the correct answer using the code given below the lists.",
         "options": [
           "A-4, B-2, C-1, D-3",
           "A-4, B-1, C-2, D-3",
           "A-3, B-2, C-1, D-4",
           "A-3, B-1, C-2, D-4"
-        ]
+        ],
+        "table": {
+          "columns": [
+            "List I (Hormone)",
+            "List II (Function)"
+          ],
+          "rows": [
+            [
+              "A. Aldosterone",
+              "1. Maintains female secondary sex characteristics"
+            ],
+            [
+              "B. Oestrogen",
+              "2. Controls circadian rhythm"
+            ],
+            [
+              "C. Melatonin",
+              "3. Salt-retaining hormone"
+            ],
+            [
+              "D. Progesterone",
+              "4. Sustains the pregnancy"
+            ]
+          ]
+        }
       },
       {
         "id": "capf-gs-2014-pyqp-q-6952",
@@ -11808,13 +12416,37 @@
         "tag_method": "source",
         "answer": "b",
         "answer_src": "archive",
-        "stem": "Match List I With List II and select the correct answer using the codes given below the lists. | List I (Cell Type) | List II (Function) | |---|---| | A. Red Blood Cell |\n1. Help blood to clot | | B. While Blood Cell |\n2. Fight infection | | C. The Platelets |\n3. Carrier of dissolved substances | | D. The Plasma |\n4. Transport oxygen |",
+        "stem": "Match List I with List II and select the correct answer using the codes given below the lists.",
         "options": [
           "A-1, B-2, C-3, D-4",
           "A-2, B-1, C-4, D-3",
           "A-2, B-1, C-3, D-4",
           "A-1, B-2, C-4, D-3"
-        ]
+        ],
+        "table": {
+          "columns": [
+            "List I (Cell Type)",
+            "List II (Function)"
+          ],
+          "rows": [
+            [
+              "A. Red Blood Cell",
+              "1. Help blood to clot"
+            ],
+            [
+              "B. White Blood Cell",
+              "2. Fight infection"
+            ],
+            [
+              "C. The Platelets",
+              "3. Carrier of dissolved substances"
+            ],
+            [
+              "D. The Plasma",
+              "4. Transport oxygen"
+            ]
+          ]
+        }
       },
       {
         "id": "capf-gs-2014-pyqp-q-6955",
@@ -11842,13 +12474,37 @@
         "tag_method": "source",
         "answer": "d",
         "answer_src": "archive",
-        "stem": "Match List I with List II and select the correct answer using the codes given below the Lists. | List I (Explanation) | List II (Term) | |---|---| | A. Colour of an opaque object |\n1. Fluorescence | | B. Colour observed through a coloured glass |\n2. Reflection | | C. Bending of the image of a rod partially dipped in water |\n3. Transmission | | D. Shining observed when one steps on an earthworm |\n4. Refraction |",
+        "stem": "Match List I with List II and select the correct answer using the codes given below the Lists.",
         "options": [
           "A-1, B-3, C-4, D-2",
           "A-1, B-4, C-3, D-2",
           "A-2, B-4, C-3, D-1",
           "A-2, B-3, C-4, D-1"
-        ]
+        ],
+        "table": {
+          "columns": [
+            "List I (Explanation)",
+            "List II (Term)"
+          ],
+          "rows": [
+            [
+              "A. Colour of an opaque object",
+              "1. Fluorescence"
+            ],
+            [
+              "B. Colour observed through a coloured glass",
+              "2. Reflection"
+            ],
+            [
+              "C. Bending of the image of a rod partially dipped in water",
+              "3. Transmission"
+            ],
+            [
+              "D. Shining observed when one steps on an earthworm",
+              "4. Refraction"
+            ]
+          ]
+        }
       },
       {
         "id": "capf-gs-2014-pyqp-q-6957",
@@ -11876,7 +12532,7 @@
         "tag_method": "source",
         "answer": "c",
         "answer_src": "archive",
-        "stem": "Consider the following statements describing the functions of plants\n1. Photosynthesis is a process to convert light energy from the Sun into chemical energy i.e., Carbohydrates are synthesized from carbon dioxide and water using sunlight.\n2. Fermentation of Zymology is a metabolic process that converts carbohydrates to alcohols and carbon dioxide.\nWhich of the statements given above is/are correct?",
+        "stem": "Consider the following statements describing the functions of plants\n1. Photosynthesis is a process to convert light energy from the Sun into chemical energy i.e., Carbohydrates are synthesized from carbon dioxide and water using sunlight.\n2. Fermentation or Zymology is a metabolic process that converts carbohydrates to alcohols and carbon dioxide.\nWhich of the statements given above is/are correct?",
         "options": [
           "Only 1",
           "Only 2",
@@ -12063,7 +12719,7 @@
         "microTopicId": "gs/economics/banks-and-banking",
         "answer": "c",
         "answer_src": "reviewed",
-        "stem": "Which among the following agencies disbursed maximum credit to tile agricultural sector in India between 2006-0J-and 2011-12?",
+        "stem": "Which among the following agencies disbursed maximum credit to the agricultural sector in India between 2006-07 and 2011-12?",
         "options": [
           "Cooperative banks",
           "Regional rural banks",
@@ -12097,10 +12753,10 @@
         "microTopicId": "gs/economics/exchange-rate",
         "answer": "b",
         "answer_src": "reviewed",
-        "stem": "Which of the following statements is correct with respect to the' convertibility of Indian rupee?",
+        "stem": "Which of the following statements is correct with respect to the convertibility of Indian rupee?",
         "options": [
           "It is convertible on capital account",
-          "It is convertible on' current account",
+          "It is convertible on current account",
           "It is convertible both on current and capital account",
           "None of the above"
         ]
@@ -12165,12 +12821,12 @@
         "microTopicId": "gs/science-tech/chemistry-and-materials",
         "answer": "d",
         "answer_src": "reviewed",
-        "stem": "Diamond is a polymorph of graphite. Both contain carbon atoms, but, they have extremely different properties because of the condition' in which they' are formed. Diamond is obtained after applying",
+        "stem": "Diamond is a polymorph of graphite. Both contain carbon atoms, but, they have extremely different properties because of the conditions in which they are formed. Diamond is obtained after applying",
         "options": [
           "very high pressure and low temperature",
           "very low pressure and high temperature",
           "very low pressure and low temperature",
-          "very 'high pressure and high temperature"
+          "very high pressure and high temperature"
         ]
       },
       {
@@ -12182,7 +12838,7 @@
         "microTopicId": "gs/science-tech/astronomy",
         "answer": "a",
         "answer_src": "reviewed",
-        "stem": "Diamond Ring God's Eye and Baily's Beads are the parts of which one among the following natural phenomena?",
+        "stem": "Diamond Ring, God's Eye and Baily's Beads are the parts of which one among the following natural phenomena?",
         "options": [
           "Solar eclipse",
           "Aurora",
@@ -12199,7 +12855,7 @@
         "microTopicId": "gs/science-tech/computing-and-it",
         "answer": "d",
         "answer_src": "reviewed",
-        "stem": "Turing Machine' serves as",
+        "stem": "'Turing Machine' serves as",
         "options": [
           "a machine to identify explosives",
           "an indicator to inform about forest fire",
@@ -12218,8 +12874,8 @@
         "answer_src": "reviewed",
         "stem": "The logo of which of the following famous organizations is a Giant Panda?",
         "options": [
-          "World Wildlife Fund or World Wide Fund for Nature (WWF) .",
-          "International Union for Conservation of 'Nature and Natural Resources (IUCN)",
+          "World Wildlife Fund or World Wide Fund for Nature (WWF)",
+          "International Union for Conservation of Nature and Natural Resources (IUCN)",
           "United Nations Educational, Scientific and Cultural Organization (UNESCO)",
           "United Nations Environment Programme (UNEP)"
         ]
@@ -12233,7 +12889,7 @@
         "microTopicId": "gs/economics/poverty-and-employment",
         "answer": "a",
         "answer_src": "reviewed",
-        "stem": "Which one among the following sectors in India' has the highest share of employment?",
+        "stem": "Which one among the following sectors in India has the highest share of employment?",
         "options": [
           "Agriculture and allied activities",
           "Manufacturing",
@@ -12267,7 +12923,7 @@
         "microTopicId": "gs/international-relations/world-trade-organization-and-trade-rules",
         "answer": "d",
         "answer_src": "reviewed",
-        "stem": "Which one among the following is the latest nation to join the World Trade Organization (as on March. 2013)?",
+        "stem": "Which one among the following is the latest nation to join the World Trade Organization (as on March, 2013)?",
         "options": [
           "North Korea",
           "China",
@@ -12284,7 +12940,7 @@
         "microTopicId": "gs/international-relations/india-s-bilateral-relations",
         "answer": "a",
         "answer_src": "reviewed",
-        "stem": "In February, 2013 the International Court of \"Arbitration at the Hague ruled in favour of India's position on' the diversion of Kishanganga water setting aside the objections raised by",
+        "stem": "In February, 2013 the International Court of Arbitration at the Hague ruled in favour of India's position on the diversion of Kishanganga water setting aside the objections raised by",
         "options": [
           "Pakistan",
           "China",
@@ -12318,13 +12974,37 @@
         "microTopicId": "gs/geography/places-in-the-world",
         "answer": "c",
         "answer_src": "reviewed",
-        "stem": "Match List I with List II and select the correct answer using the code given below the lists\nList I Continent\nA. Asia\nB. Africa\nC. North America\nD. South America\nList II Desert\n1. Atacama\n2. Mojave\n3. Kalahari\n4. Gobi",
+        "stem": "Match List I with List II and select the correct answer using the code given below the lists",
         "options": [
           "A-4, B-2, C-3, D-1",
           "A-1, B-3, C-2, D-4",
           "A-4, B-3, C-2, D-1",
           "A-1, B-2, C-3, D-4"
-        ]
+        ],
+        "table": {
+          "columns": [
+            "List I (Continent)",
+            "List II (Desert)"
+          ],
+          "rows": [
+            [
+              "A. Asia",
+              "1. Atacama"
+            ],
+            [
+              "B. Africa",
+              "2. Mojave"
+            ],
+            [
+              "C. North America",
+              "3. Kalahari"
+            ],
+            [
+              "D. South America",
+              "4. Gobi"
+            ]
+          ]
+        }
       },
       {
         "id": "capf-gs-2013-079",
@@ -12354,7 +13034,7 @@
         "answer_src": "reviewed",
         "stem": "The Wallace's Line distinguishes or separates the flora and fauna between",
         "options": [
-          "Canada and DSA",
+          "Canada and USA",
           "Taiga region and Tundra region",
           "Mexico and Central America",
           "South-East Asia and Australasia"
@@ -12386,9 +13066,9 @@
         "microTopicId": "gs/ancient-history/indus-valley-civilisation",
         "answer": "d",
         "answer_src": "reviewed",
-        "stem": "Various causes have been suggested for the decline of Harappan Culture: Consider the causes mentioned below and 'identify the weakest of them.",
+        "stem": "Various causes have been suggested for the decline of Harappan Culture: Consider the causes mentioned below and identify the weakest of them.",
         "options": [
-          "Due to constant incident of naturally 'occurring floods",
+          "Due to constant incident of naturally occurring floods",
           "Due to increase in the salinity of the soil, fertility decreased there",
           "Earthquakes caused changes in the course of the Indus, which led to inundation",
           "The Aryans invaded and destroyed the Harappan Culture"
@@ -12590,7 +13270,7 @@
         "microTopicId": "gs/science-tech/optics",
         "answer": "b",
         "answer_src": "reviewed",
-        "stem": "The formation, of colours in soap bubbles is due to the phenomenon of",
+        "stem": "The formation of colours in soap bubbles is due to the phenomenon of",
         "options": [
           "dispersion of light",
           "interference of light",
@@ -12641,9 +13321,9 @@
         "microTopicId": "gs/science-tech/computing-and-it",
         "answer": "d",
         "answer_src": "reviewed",
-        "stem": "Which one among the following statements about/modem' is correct?",
+        "stem": "Which one among the following statements about 'modem' is correct?",
         "options": [
-          "Modern is a software",
+          "Modem is a software",
           "Modem helps in stabilizing the voltage.",
           "Modem is an operating system.",
           "Modem converts the analog signal into digital signal and vice-versa."
@@ -12695,7 +13375,7 @@
         "stem": "Which one among the following statements is not correct?",
         "options": [
           "Shillong Plateau is an outlier of Peninsular Plateau of India.",
-          "Aravalli Mountain is the' oldest mountain chain of India.",
+          "Aravalli Mountain is the oldest mountain chain of India.",
           "Vindhyans are examples of fold mountain",
           "Rajmahal Highlands are composed of lava deposits."
         ]
@@ -12712,7 +13392,7 @@
         "stem": "Which one among the following systems contains the oldest rock formation of India?",
         "options": [
           "Aravalli System",
-          "Archean, System",
+          "Archean System",
           "Cuddapah System",
           "Vindhyan System"
         ]
@@ -12726,11 +13406,11 @@
         "microTopicId": "gs/agriculture/soils",
         "answer": "d",
         "answer_src": "reviewed",
-        "stem": "Which one· among the following is not correct regarding the black soils of Peninsular India?",
+        "stem": "Which one among the following is not correct regarding the black soils of Peninsular India?",
         "options": [
-          "Rich in iron, lime .and potash",
+          "Rich in iron, lime and potash",
           "Retentive in moisture",
-          "Fertile and well-suited for rowing sugarcane",
+          "Fertile and well-suited for growing sugarcane",
           "Rich in phosphorus and organic matter"
         ]
       },
@@ -12746,7 +13426,7 @@
         "stem": "Which one among the following places in India is nearest to the Tropic of Cancer?",
         "options": [
           "Aizawl",
-          "Rajkottc",
+          "Rajkot",
           "Kolkata",
           "Imphal"
         ]
@@ -12760,13 +13440,37 @@
         "microTopicId": "gs/geography/places-in-the-world",
         "answer": "b",
         "answer_src": "reviewed",
-        "stem": "Match List I with List II and select the correct answer using the code given below the lists.\nList I River\nA. Spree\nB. Rhine\nC. Seine\nD. Elbe\nList II City\n1. Bonn\n2. Hamburg\n3. Paris\n4. Berlin",
+        "stem": "Match List I with List II and select the correct answer using the code given below the lists.",
         "options": [
           "A-4, B-3, C-1, D-2",
           "A-4, B-1, C-3, D-2",
           "A-2, B-1, C-3, D-4",
           "A-2, B-3, C-1, D-4"
-        ]
+        ],
+        "table": {
+          "columns": [
+            "List I (River)",
+            "List II (City)"
+          ],
+          "rows": [
+            [
+              "A. Spree",
+              "1. Bonn"
+            ],
+            [
+              "B. Rhine",
+              "2. Hamburg"
+            ],
+            [
+              "C. Seine",
+              "3. Paris"
+            ],
+            [
+              "D. Elbe",
+              "4. Berlin"
+            ]
+          ]
+        }
       },
       {
         "id": "capf-gs-2013-124",
@@ -12947,12 +13651,12 @@
         "microTopicId": "gs/medieval-history/vijayanagara-and-bahmani",
         "answer": "a",
         "answer_src": "reviewed",
-        "stem": "Who among the following was described as Jagadguru by his subjects for his patronage ofthe Hindus in his State?",
+        "stem": "Who among the following was described as Jagadguru by his subjects for his patronage of the Hindus in his State?",
         "options": [
           "Ibrahim Adil Shah II of Bijapur",
           "Mahmud II of Malwa",
           "Hussain Shah of Bengal",
-          "Mahmud 8egara of Gujarat"
+          "Mahmud Begara of Gujarat"
         ]
       },
       {
@@ -12964,7 +13668,7 @@
         "microTopicId": "gs/art-culture/languages-and-literature",
         "answer": "b",
         "answer_src": "reviewed",
-        "stem": "Vidyapati Thakur, a contemporary Chandidas (end of 17 century to early 15th century), was a native of",
+        "stem": "Vidyapati Thakur, a contemporary Chandidas (end of 14th century to early 15th century), was a native of",
         "options": [
           "Bengal",
           "Mithila",
@@ -12981,7 +13685,7 @@
         "microTopicId": "gs/geography/weather-and-climatology",
         "answer": "c",
         "answer_src": "reviewed",
-        "stem": "Whenever a tropical cyclone moves to land much of its severity is reduced. This is because\n1. its source of moisture is cut off\n2. the friction over land kills tropical cyclones.\nSelect the correct answer using the code giver below.",
+        "stem": "Whenever a tropical cyclone moves to land much of its severity is reduced. This is because\n1. its source of moisture is cut off\n2. the friction over land kills tropical cyclones.\nSelect the correct answer using the code given below.",
         "options": [
           "Only 1",
           "Only 2",
@@ -13052,8 +13756,8 @@
         "stem": "Overseas Citizens of India (as per Overseas Citizenship of India Scheme as operational from December 2005) shall not be entitled to",
         "options": [
           "multiple entry multipurpose life-long visa to India",
-          "exemption from reporting ponce authorities for any length of stay in India",
-          "panty with NRI's in financial, economic and educational fields except in the question of agricultural or plantation properties",
+          "exemption from reporting police authorities for any length of stay in India",
+          "parity with NRI's in financial, economic and educational fields except in the question of agricultural or plantation properties",
           "voting rights in India"
         ]
       },
@@ -13121,7 +13825,7 @@
         "options": [
           "Methane",
           "Ozone",
-          "Chlorothoro carbon",
+          "Chlorofluoro carbon",
           "Sulphur dioxide"
         ]
       },
@@ -13168,7 +13872,7 @@
         "microTopicId": "gs/geography/coriolis-force",
         "answer": "a",
         "answer_src": "reviewed",
-        "stem": "Hurricanes rarely form or move with 5 degrees of the equator, because",
+        "stem": "Hurricanes rarely form or move within 5 degrees of the equator, because",
         "options": [
           "coriolis effect is weakest here",
           "coriolis effect is strongest here",
@@ -13185,7 +13889,7 @@
         "microTopicId": "gs/geography/latitudes-longitudes-and-time",
         "answer": "c",
         "answer_src": "reviewed",
-        "stem": "What do you call the total system of parallels and meridians that form a network of intersecting tines?",
+        "stem": "What do you call the total system of parallels and meridians that form a network of intersecting lines?",
         "options": [
           "Geographic pattern",
           "Geographic arrangement",
@@ -13219,7 +13923,7 @@
         "microTopicId": "gs/geography/weather-and-climatology",
         "answer": "d",
         "answer_src": "reviewed",
-        "stem": "Which one among the following forces in most powerful in determining movement of wind including its velocity?",
+        "stem": "Which one among the following forces is most powerful in determining movement of wind including its velocity?",
         "options": [
           "Gravitational force",
           "Centrifugal force",
@@ -13253,13 +13957,37 @@
         "microTopicId": "gs/geography/rivers-and-drainage",
         "answer": "a",
         "answer_src": "reviewed",
-        "stem": "Match List I with List II and select the correct answer using the codes given below the lists\nList I (River)\nA. Godavari\nB. Krishna\nC. Yamuna\nD. Ganga\nList II (Tributary)\n1. Son\n2. Chambal\n3. Bhima\n4. Manjira",
+        "stem": "Match List I with List II and select the correct answer using the codes given below the lists",
         "options": [
           "A-4, B-3, C-2, D-1",
           "A-4, B-2, C-3, D-1",
           "A-1, B-2, C-3, D-4",
           "A-1, B-3, C-2, D-4"
-        ]
+        ],
+        "table": {
+          "columns": [
+            "List I (River)",
+            "List II (Tributary)"
+          ],
+          "rows": [
+            [
+              "A. Godavari",
+              "1. Son"
+            ],
+            [
+              "B. Krishna",
+              "2. Chambal"
+            ],
+            [
+              "C. Yamuna",
+              "3. Bhima"
+            ],
+            [
+              "D. Ganga",
+              "4. Manjira"
+            ]
+          ]
+        }
       },
       {
         "id": "capf-gs-2011-014",
@@ -13423,7 +14151,7 @@
         "microTopicId": "gs/geography/mountains-and-landforms",
         "answer": "a",
         "answer_src": "reviewed",
-        "stem": "Arrange the following hills of southern India from North to South?\n(a) Nilgiri\n(b) Cardamom\n(c) Nallamala\n(d) Anaimalai\nSelect the correct answer using the codes given below",
+        "stem": "Arrange the following hills of southern India from North to South?\n1. Nilgiri\n2. Cardamom\n3. Nallamala\n4. Anaimalai\nSelect the correct answer using the codes given below",
         "options": [
           "3, 1, 4, 2",
           "4, 3, 1, 2",
@@ -13561,10 +14289,10 @@
         "answer_src": "reviewed",
         "stem": "ASEAN (Association of South-East Asian Nations) Regional Block consists of a number of countries. Which one of the following groups of countries is a part of this block?",
         "options": [
-          "India, Pakistan, Sri Lanka, Bangladesh, Thailand,Myanmar",
+          "India, Pakistan, Sri Lanka, Bangladesh, Thailand, Myanmar",
           "Brunei Darussalam, Indonesia, Malaysia, Singapore, Thailand, Vietnam",
-          "Indonesia, Malaysia, New Zealand, Australia,Philippines, China",
-          "Indonesia, Maldives, Bhutan, Nepal, China,Myanmar"
+          "Indonesia, Malaysia, New Zealand, Australia, Philippines, China",
+          "Indonesia, Maldives, Bhutan, Nepal, China, Myanmar"
         ]
       },
       {
