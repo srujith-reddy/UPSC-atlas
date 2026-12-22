@@ -4657,3 +4657,104 @@ html.pl-locked { overflow: hidden; } /* on html: body is height 100%, so locking
 /* in place of a timed PYQ test once a guest has used the free questions */
 .test-gate { max-width: 480px; margin: 24px auto; padding: 24px; border: 1px solid var(--line-2); border-radius: 16px; background: var(--bg-2); }
 .test-gate .nudge__actions .btn { flex: 1; justify-content: center; }
+
+/* ------------------------------------------------------------------ timed test: start screen, phone bar, review tools */
+.pyq--test .hero { padding: 0 0 14px; }
+.pyq--test .hero .display { font-size: clamp(26px, 4.4vw, 38px); margin-bottom: 6px; }
+.pyq--test .hero .lede { font-size: 15px; }
+.test-start {
+  max-width: 680px; padding: 24px; border: 1px solid var(--line-2); border-radius: var(--radius); background: var(--surface);
+}
+.test-start__eyebrow { margin: 0 0 6px; font: 600 12px var(--label); letter-spacing: .08em; text-transform: uppercase; color: var(--accent-2); }
+.test-start h2 { margin: 0 0 10px; font: 700 clamp(22px, 3.4vw, 28px)/1.2 var(--display); letter-spacing: -0.01em; }
+.test-start__note { margin: 0 0 14px; color: var(--warn); font-size: 14px; line-height: 1.5; }
+.test-start__lengths { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 18px; }
+.test-start__len {
+  display: grid; justify-items: start; gap: 1px; min-width: 92px; padding: 9px 12px; border: 1px solid var(--line-2); border-radius: 10px;
+  background: var(--bg-2); color: var(--text); cursor: pointer; text-align: left; font: inherit;
+}
+.test-start__len b { font: 700 18px var(--display); font-variant-numeric: tabular-nums; }
+.test-start__len span { font-size: 12px; color: var(--text-2); }
+.test-start__len small { font-size: 11px; color: var(--accent-2); font-weight: 600; }
+.test-start__len:hover { border-color: var(--accent); }
+.test-start__len.is-paper { border-color: color-mix(in srgb, var(--accent) 55%, var(--line-2)); }
+.test-start__len-note { flex-basis: 100%; font-size: 12px; color: var(--text-3); }
+.test-start__rules { margin: 0 0 12px; padding: 0 0 0 18px; display: grid; gap: 7px; color: var(--text-2); font-size: 14px; line-height: 1.5; }
+.test-start__rules b { color: var(--text); font-weight: 600; }
+.test-start__keys, .pyq-test__keys { margin: 0 0 16px; font-size: 12.5px; color: var(--text-3); }
+.pyq-test__keys { margin: 12px 0 0; }
+.test-start kbd, .pyq-test__keys kbd {
+  display: inline-block; min-width: 18px; padding: 0 4px; border: 1px solid var(--line-2); border-bottom-width: 2px; border-radius: 4px;
+  font: 600 11px var(--mono); color: var(--text-2); text-align: center; background: var(--bg-2);
+}
+.test-start__btn { min-width: 180px; padding: 12px 22px; font-size: 16px; }
+@media (max-width: 620px) {
+  .test-start { padding: 18px 16px; }
+  .test-start__btn { width: 100%; }
+  .test-start__keys { display: none; }
+}
+
+/* timer warnings */
+.pyq-test__timer.is-low { color: var(--warn); }
+.pyq-test__timer.is-last { color: #ef4444; animation: pyq-blink 1s steps(2, start) infinite; }
+@keyframes pyq-blink { to { opacity: .55; } }
+@media (prefers-reduced-motion: reduce) { .pyq-test__timer.is-last { animation: none; } }
+.pyq-test__warn { color: var(--warn) !important; font-weight: 600; }
+
+/* mark for review / clear */
+.pyq-test__tools { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 0; }
+.pyq-test__tool {
+  display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px; border: 1px solid var(--line-2); border-radius: 999px;
+  background: transparent; color: var(--text-2); font: 500 13px var(--sans); cursor: pointer;
+}
+.pyq-test__tool:hover:not(:disabled) { color: var(--text); border-color: var(--text-3); }
+.pyq-test__tool:disabled { opacity: .45; cursor: default; }
+.pyq-test__tool.is-on { color: #c4b5fd; border-color: #8b5cf6; background: rgba(139, 92, 246, .12); }
+[data-theme="light"] .pyq-test__tool.is-on { color: #6d28d9; background: #f5f3ff; }
+.qpal__filters { grid-template-columns: repeat(auto-fit, minmax(84px, 1fr)); }
+.qpal__q.is-marked { box-shadow: inset 0 0 0 2px #8b5cf6; position: relative; }
+.qpal__q.is-marked::after { content: ''; position: absolute; top: 3px; right: 3px; width: 6px; height: 6px; border-radius: 50%; background: #a78bfa; }
+.qpal__legend i.is-marked { border: 2px solid #8b5cf6; }
+.pyq-test__sum { list-style: none; margin: 0 0 12px; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(90px, 1fr)); gap: 8px; }
+.pyq-test__sum li { display: grid; padding: 8px 10px; border: 1px solid var(--line-2); border-radius: 10px; font-size: 12px; color: var(--text-2); }
+.pyq-test__sum b { font: 700 18px var(--display); color: var(--text); font-variant-numeric: tabular-nums; }
+.pyq-test__sum li.is-open b { color: var(--warn); }
+.pyq-test__sum li.is-marked b { color: #a78bfa; }
+.pyq-test__nav { margin-top: 14px; }
+.pyq-test__question { scroll-margin-top: 72px; }
+
+/* phone bar and question sheet: hidden on wide screens */
+.pyq-test__bar, .pyq-test__sheet-head, .pyq-test__scrim { display: none; }
+@media (max-width: 900px) {
+  .pyq-test { grid-template-columns: minmax(0, 1fr) !important; grid-template-areas: "bar" "question" !important; gap: 10px; }
+  .pyq-test__bar {
+    grid-area: bar; position: sticky; top: 58px; z-index: 15; display: flex; align-items: center; gap: 8px;
+    margin: 0 -4px; padding: 8px 10px; border: 1px solid var(--line-2); border-radius: 12px;
+    background: color-mix(in srgb, var(--surface) 92%, transparent); backdrop-filter: blur(12px);
+  }
+  .pyq-test__bar .pyq-test__timer { margin: 0; font-size: 20px; }
+  .pyq-test__bar-q {
+    display: inline-flex; align-items: center; gap: 4px; margin-left: auto; padding: 6px 10px; border: 1px solid var(--line-2); border-radius: 10px;
+    background: var(--bg-2); color: var(--text-2); font: 500 13px var(--sans); cursor: pointer; font-variant-numeric: tabular-nums;
+  }
+  .pyq-test__bar-q b { color: var(--text); }
+  .pyq-test__bar-q small { margin: 0 4px 0 6px; color: var(--text-3); font-size: 11.5px; }
+  .pyq-test__bar-submit { padding: 7px 14px; }
+  .pyq-test__sidebar { display: none; }
+  .pyq-test__sidebar.is-open {
+    display: block; position: fixed; left: 0; right: 0; bottom: 0; top: auto; z-index: 60; max-height: 78vh; overflow-y: auto;
+    border-radius: 18px 18px 0 0; padding: 14px 16px calc(16px + env(safe-area-inset-bottom)); box-shadow: 0 -10px 40px rgba(0, 0, 0, .35); z-index: 1001;
+    animation: pyq-sheet .18s ease-out;
+  }
+  @keyframes pyq-sheet { from { transform: translateY(24px); opacity: 0; } }
+  .pyq-test__sidebar .pyq-test__status { display: none; }
+  .pyq-test__sheet-head { display: flex; align-items: center; justify-content: space-between; margin: 0 0 4px; }
+  .pyq-test__sheet-head .nudge__x { position: static; }
+  .pyq-test__scrim { display: block; position: fixed; inset: 0; z-index: 1000; background: rgba(0, 0, 0, .45); }
+  .pyq-test__sidebar .qpal { margin-top: 6px; border-top: 0; padding-top: 0; }
+  .pyq-test__sidebar .qpal__grid { max-height: 46vh; grid-template-columns: repeat(auto-fill, minmax(40px, 1fr)); }
+  .pyq-test__keys { display: none; }
+  .pyq-test__question { scroll-margin-top: 130px; }
+  .pyq-test__nav { position: sticky; bottom: 0; z-index: 10; margin: 14px -4px 0; padding: 10px 6px calc(10px + env(safe-area-inset-bottom));
+    background: linear-gradient(to top, var(--bg) 70%, transparent); }
+}

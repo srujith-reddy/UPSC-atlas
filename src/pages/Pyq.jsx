@@ -202,6 +202,8 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
   const setId = takeTest ? params.get('set') ?? '' : ''
   const setNo = Math.max(1, Number(params.get('n')) || 1)
   const randomSeed = takeTest && !setId && params.get('random') ? params.get('seed') || 'x' : ''
+  // ?random=<n>: how many questions a random test has (15 from the Random button, or a length picked on the start screen)
+  const randomSize = Math.max(5, Math.min(200, Number(params.get('random')) || RANDOM_SIZE))
   const [setsData, setSetsData] = useState(null)
   const [setsFailed, setSetsFailed] = useState(false)
   const [data, setData] = useState({})
@@ -432,9 +434,12 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
       return setIds.map((id) => byId.get(id)).filter((q) => q && !q.unscored)
     }
     const scored = filteredQuestions.filter((q) => !q.unscored)
-    return randomSeed ? seededSample(scored, RANDOM_SIZE, randomSeed) : scored
-  }, [setId, setIds, all, filteredQuestions, randomSeed])
-  const testKey = setId ? `${testUrl}&set=${encodeURIComponent(setId)}&n=${setNo}` : randomSeed ? `${testUrl}&random=${RANDOM_SIZE}&seed=${randomSeed}` : testUrl
+    return randomSeed ? seededSample(scored, randomSize, randomSeed) : scored
+  }, [setId, setIds, all, filteredQuestions, randomSeed, randomSize])
+  const poolSize = useMemo(() => (setId ? 0 : filteredQuestions.filter((q) => !q.unscored).length), [setId, filteredQuestions])
+  const testKey = setId ? `${testUrl}&set=${encodeURIComponent(setId)}&n=${setNo}` : randomSeed ? `${testUrl}&random=${randomSize}&seed=${randomSeed}` : testUrl
+  // the start screen's length buttons: a random set of that size from the same filters
+  const pickLength = (n) => navigate(`${testUrl}&random=${n}&seed=${Math.random().toString(36).slice(2, 8)}`, { replace: true, state: { ...state, startTest: true } })
   const setCount = setId ? setsData?.papers[paper]?.[setId]?.sets.length ?? 0 : 0
   const startRandom = () => navigate(`${testUrl}&random=${RANDOM_SIZE}&seed=${Math.random().toString(36).slice(2, 8)}`, { state: fromFilters })
   const questionCount = filteredQuestions.length
@@ -477,7 +482,7 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
   const span = allYears.length ? `${allYears.at(-1)}–${allYears[0]}` : ''
 
   return (
-    <div className={showBrowse ? 'page pyq pyq--browse' : 'page pyq'}>
+    <div className={showBrowse ? 'page pyq pyq--browse' : takeTest ? 'page pyq pyq--test' : 'page pyq'}>
       {!showBrowse ? (
         <section className="hero hero--sm">
           <p className="eyebrow">
@@ -487,7 +492,7 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
               navigate(-1)
             }}>Previous year questions</Link>
           </p>
-          <h1 className="display">{setId ? 'Sub-topic set' : randomSeed ? `Random ${RANDOM_SIZE}` : takeTest ? 'Timed test' : 'Questions'}</h1>
+          <h1 className="display">{setId ? 'Sub-topic set' : randomSeed ? `Random ${randomSize}` : takeTest ? 'Timed test' : 'Questions'}</h1>
           {setId ? (
             <p className="lede">{[
               PAPERS.find((item) => item.id === paper).label,
@@ -495,7 +500,7 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
               selectedExams.length > 1 ? `${selectedExams.length} exams mixed` : EXAMS[selectedExams[0]],
             ].filter(Boolean).join(' · ')}</p>
           ) : <p className="lede">{[
-            randomSeed && `${RANDOM_SIZE} random questions`,
+            randomSeed && `${randomSize} random questions`,
             PAPERS.find((item) => item.id === paper).label,
             ...selectedExams.map((exam) => EXAMS[exam]), ...years, ...subjects, tags?.labels.get(activeSection), tags?.labels.get(topic), tags?.labels.get(microTopic), currentAffairs && 'Current Affairs',
           ].filter(Boolean).join(' · ')}</p>}
@@ -697,6 +702,8 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
         <PyqTest key={`${user?.id ?? 'guest'}:${testKey}`} onMistakes={(answers, attemptId) => {
           for (const q of testQuestions) if (answers[q.id]) noteMistake(q, answers[q.id], paper, `t:${attemptId}`)
         }} paper={paper} questions={testQuestions} selectionKey={testKey} browseUrl={setId ? pyqUrl(paper, {}) : pyqUrl(paper, filters)}
+          title={setId ? tags?.labels.get(setId) : [...years, ...subjects, tags?.labels.get(topic), tags?.labels.get(microTopic)].filter(Boolean).join(', ')}
+          poolSize={poolSize} onPickLength={setId ? undefined : pickLength} autoStart={Boolean(state?.startTest)}
           renderQuestion={(question, chosen, choose, finished) => (
             <QuestionCard paper={paper} showCurrentAffairs={currentAffairs} key={question.id} q={question} passages={data[paper].passages} chosen={chosen}
               onAnswer={choose} big testMode={finished ? 'review' : 'active'} />
@@ -814,9 +821,10 @@ export function QuestionCard({ q, paper, passages, chosen, onAnswer, big, testMo
         <span className="tag tag--year">{q.yearLabel ?? q.year}</span>
         {q.exam && <span className={`tag tag--exam tag--exam-${q.exam === 'cse' ? 'cse' : 'other'}`}>{examLabel}</span>}
         {showCurrentAffairs && q.currentAffairs && <span className="tag">Current Affairs</span>}
-        {q.subject && <span className="tag tag--subject">{q.subject}</span>}
-        {q.parentTopic && <span className="tag tag--muted">{q.parentTopic}</span>}
-        {q.topic && <span className="tag tag--muted">{q.topic}</span>}
+        {/* during a test the subject and topic would give the answer away, so they show only afterwards */}
+        {testMode !== 'active' && q.subject && <span className="tag tag--subject">{q.subject}</span>}
+        {testMode !== 'active' && q.parentTopic && <span className="tag tag--muted">{q.parentTopic}</span>}
+        {testMode !== 'active' && q.topic && <span className="tag tag--muted">{q.topic}</span>}
         {paper && <BookmarkButton className="qcard__bmk" bookmarkKey={pyqBookmarkKey(q.id)} item={() => pyqBookmark(q, paper, examLabel)} />}
       </header>
       {passageText && (

@@ -13,15 +13,18 @@ function attemptId() {
   return Array.from(crypto.getRandomValues(new Uint8Array(18)), (byte) => byte.toString(16).padStart(2, '0')).join('')
 }
 
+// a new attempt waits on the start screen: the clock starts only when the aspirant presses Start
 function newAttempt(duration) {
-  return { id: attemptId(), deadline: Date.now() + duration * 1000, duration, answers: {}, index: 0, submitted: false }
+  return { id: attemptId(), deadline: null, duration, answers: {}, marked: {}, index: 0, submitted: false }
 }
 
 function loadAttempt(key, duration, previousDuration) {
   try {
     const saved = JSON.parse(sessionStorage.getItem(key))
-    if (Number.isFinite(saved?.deadline) && Number.isInteger(saved.index) && saved.answers) {
+    if ((saved?.deadline === null || Number.isFinite(saved?.deadline)) && Number.isInteger(saved.index) && saved.answers) {
       saved.id ??= attemptId()
+      saved.marked ??= {}
+      if (saved.deadline === null) return { ...saved, duration }
       if (saved.duration !== undefined) return saved
       // Keep elapsed time when adjusting a pending attempt created with the old rates.
       const active = !saved.submitted && saved.deadline > Date.now()
@@ -38,7 +41,9 @@ function formatTime(seconds) {
   return hours ? `${hours}:${String(minutes).padStart(2, '0')}:${rest}` : `${minutes}:${rest}`
 }
 
-export default function PyqTest({ paper, questions, selectionKey, browseUrl, renderQuestion, onMistakes }) {
+const isTyping = (target) => target?.closest?.('input, textarea, select, [contenteditable="true"]')
+
+export default function PyqTest({ paper, questions, selectionKey, browseUrl, renderQuestion, onMistakes, title, poolSize = 0, onPickLength, autoStart = false }) {
   const total = questions.length
   const duration = total * SECONDS_PER_QUESTION[paper]
   const { user, saveTest, loading, configured } = useAccount()
@@ -49,8 +54,12 @@ export default function PyqTest({ paper, questions, selectionKey, browseUrl, ren
   const [attempt, setAttempt] = useState(() => loadAttempt(storageKey, duration, total * PREVIOUS_SECONDS_PER_QUESTION[paper]))
   const [now, setNow] = useState(Date.now)
   const [review, setReview] = useState(false)
-  const remaining = Math.max(0, Math.ceil((attempt.deadline - now) / 1000))
-  const finished = attempt.submitted || remaining === 0
+  const [confirming, setConfirming] = useState(false)
+  const [sheet, setSheet] = useState(false)   // the question grid on a phone
+  const questionTop = useRef(null)
+  const started = attempt.deadline !== null
+  const remaining = started ? Math.max(0, Math.ceil((attempt.deadline - now) / 1000)) : attempt.duration
+  const finished = attempt.submitted || (started && remaining === 0)
   const index = Math.max(0, Math.min(attempt.index, total - 1))
   const question = questions[index]
   // a guest past the free limit for this paper may finish a test already under way, but not start a new one
@@ -59,18 +68,18 @@ export default function PyqTest({ paper, questions, selectionKey, browseUrl, ren
   const overLimit = guest && guestAnswered(paper) >= GUEST_TEST_LIMIT
   const gated = overLimit && !finished && Object.keys(attempt.answers).length === 0
   const blocker = useBlocker(({ currentLocation, nextLocation }) =>
-    !finished && !gated && (currentLocation.pathname !== nextLocation.pathname || currentLocation.search !== nextLocation.search),
+    started && !finished && !gated && (currentLocation.pathname !== nextLocation.pathname || currentLocation.search !== nextLocation.search),
   )
 
   useEffect(() => {
-    if (finished || gated) return
+    if (!started || finished || gated) return
     const warnOnUnload = (event) => {
       event.preventDefault()
       event.returnValue = ''
     }
     window.addEventListener('beforeunload', warnOnUnload)
     return () => window.removeEventListener('beforeunload', warnOnUnload)
-  }, [finished, gated])
+  }, [started, finished, gated])
 
   const leaveTest = () => {
     if (!finished) {
@@ -80,7 +89,7 @@ export default function PyqTest({ paper, questions, selectionKey, browseUrl, ren
   }
 
   useEffect(() => {
-    if (finished) return
+    if (!started || finished) return
     const tick = () => setNow(Date.now())
     const interval = window.setInterval(tick, 250)
     document.addEventListener('visibilitychange', tick)
@@ -88,13 +97,14 @@ export default function PyqTest({ paper, questions, selectionKey, browseUrl, ren
       window.clearInterval(interval)
       document.removeEventListener('visibilitychange', tick)
     }
-  }, [finished])
+  }, [started, finished])
 
   useEffect(() => {
     try { sessionStorage.setItem(storageKey, JSON.stringify(attempt)) } catch { /* storage may be unavailable */ }
   }, [attempt, storageKey])
 
   const answered = questions.filter(({ id }) => attempt.answers[id]).length
+  const markedCount = questions.filter(({ id }) => attempt.marked?.[id]).length
   const endedAt = attempt.submitted ? attempt.submittedAt : attempt.deadline
   const elapsed = Number.isFinite(endedAt)
     ? Math.max(0, Math.min(attempt.duration, attempt.duration - (attempt.deadline - endedAt) / 1000))
@@ -122,21 +132,71 @@ export default function PyqTest({ paper, questions, selectionKey, browseUrl, ren
     return () => { active = false }
   }, [finished, accountId, attempt.id, attempt.answers, paper, questions, total, answered, elapsed, saveRetry])
 
+  const start = () => {
+    setNow(Date.now())
+    setAttempt((current) => (current.deadline !== null ? current : { ...current, deadline: Date.now() + current.duration * 1000 }))
+    window.scrollTo(0, 0)
+  }
+  // a length picked on the start screen is the go-ahead: that test starts at once
+  useEffect(() => { if (autoStart && !started && !gated) start() }, []) // eslint-disable-line react-hooks/exhaustive-deps
   const retake = () => {
     setReview(false)
     setNow(Date.now())
-    setAttempt(newAttempt(duration))
+    setAttempt({ ...newAttempt(duration), deadline: Date.now() + duration * 1000 })
   }
-  const submit = () => setAttempt((current) => {
-    const submittedAt = Date.now()
-    if (current.submitted || submittedAt >= current.deadline) return current
-    return { ...current, submitted: true, submittedAt }
+  const submit = () => {
+    setConfirming(false)
+    setAttempt((current) => {
+      const submittedAt = Date.now()
+      if (current.submitted || submittedAt >= current.deadline) return current
+      return { ...current, submitted: true, submittedAt }
+    })
+  }
+  const live = (current) => !current.submitted && current.deadline !== null && Date.now() < current.deadline
+  // moving to a question brings its top into view (on a phone, Next is far below it)
+  const move = (next) => {
+    setAttempt((current) => ({ ...current, index: next }))
+    setSheet(false)
+  }
+  const shownIndex = useRef(index)
+  useEffect(() => {
+    if (shownIndex.current === index) return
+    shownIndex.current = index
+    const el = questionTop.current
+    const bar = parseFloat(getComputedStyle(el ?? document.body).scrollMarginTop) || 72
+    if (el && el.getBoundingClientRect().top < bar) el.scrollIntoView({ block: 'start' })
+  }, [index])
+  const choose = (id, letter) => setAttempt((current) => (live(current) ? { ...current, answers: { ...current.answers, [id]: letter } } : current))
+  const clear = (id) => setAttempt((current) => {
+    if (!live(current) || !current.answers[id]) return current
+    const answers = { ...current.answers }
+    delete answers[id]
+    return { ...current, answers }
   })
-  const move = (next) => setAttempt((current) => ({ ...current, index: next }))
-  const choose = (id, letter) => setAttempt((current) => {
-    if (current.submitted || Date.now() >= current.deadline) return current
-    return { ...current, answers: { ...current.answers, [id]: letter } }
-  })
+  const toggleMark = (id) => setAttempt((current) => (live(current) ? { ...current, marked: { ...current.marked, [id]: !current.marked?.[id] } } : current))
+
+  // keyboard: A–D or 1–4 to answer, ← → to move, M to mark for review
+  const active = started && !finished && !gated && !confirming && blocker.state !== 'blocked'
+  useEffect(() => {
+    if (!active && !(finished && review)) return
+    const onKey = (event) => {
+      if (event.ctrlKey || event.metaKey || event.altKey || event.defaultPrevented || isTyping(event.target)) return
+      const key = event.key.toLowerCase()
+      if (key === 'escape' && sheet) { setSheet(false); return }
+      const step = key === 'arrowright' ? 1 : key === 'arrowleft' ? -1 : 0
+      if (step) {
+        const next = index + step
+        if (next >= 0 && next < total) { event.preventDefault(); move(next) }
+        return
+      }
+      if (!active) return
+      const pick = 'abcd'.indexOf(key) >= 0 ? 'abcd'.indexOf(key) : '1234'.indexOf(key)
+      if (pick >= 0 && pick < (question.options?.length ?? 4) && !question.unscored) { event.preventDefault(); choose(question.id, 'abcd'[pick]) }
+      else if (key === 'm') { event.preventDefault(); toggleMark(question.id) }
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }) // eslint-disable-line react-hooks/exhaustive-deps
 
   const leaveDialog = blocker.state === 'blocked' && (
     <LeaveTestDialog onStay={blocker.reset} onLeave={leaveTest} finished={finished} />
@@ -148,6 +208,10 @@ export default function PyqTest({ paper, questions, selectionKey, browseUrl, ren
   }
 
   const popup = limitPopup && !user && <LimitPopup paper={paper} onClose={() => setLimitPopup(false)} />
+
+  if (!started) {
+    return <StartScreen paper={paper} title={title} total={total} duration={duration} poolSize={poolSize} onPickLength={onPickLength} onStart={start} />
+  }
 
   if (finished && !review) {
     return (
@@ -163,39 +227,168 @@ export default function PyqTest({ paper, questions, selectionKey, browseUrl, ren
     )
   }
 
+  const low = !finished && remaining <= 300
+  const timeClass = `pyq-test__timer${low ? ' is-low' : ''}${!finished && remaining <= 60 ? ' is-last' : ''}`
+  const isMarked = Boolean(attempt.marked?.[question.id])
+  const isLast = index >= total - 1
+  const unanswered = total - answered
+  const firstOpen = questions.findIndex(({ id }) => !attempt.answers[id])
+
   return (
     <div className="pyq-test">
       {leaveDialog}
-      <aside className="pyq-test__sidebar" aria-label="Test status">
+      {confirming && (
+        <SubmitDialog answered={answered} total={total} marked={markedCount} remaining={remaining}
+          onStay={() => setConfirming(false)} onSubmit={submit}
+          onGoOpen={firstOpen >= 0 ? () => { setConfirming(false); move(firstOpen) } : null} />
+      )}
+
+      {/* a phone: one slim bar that stays on screen while scrolling */}
+      <div className="pyq-test__bar" role="group" aria-label="Test status">
+        {finished ? (
+          <button type="button" className="btn" onClick={() => setReview(false)}>Back to results</button>
+        ) : (
+          <span className={timeClass} role="timer" aria-label="Time remaining">{formatTime(remaining)}</span>
+        )}
+        <button type="button" className="pyq-test__bar-q" onClick={() => setSheet(true)} aria-haspopup="dialog">
+          <b>{index + 1}</b>/{total}<small>{finished ? 'Questions' : `${answered} done`}</small>
+          <GridIcon />
+        </button>
+        {!finished && <button type="button" className="btn btn--primary pyq-test__bar-submit" onClick={() => setConfirming(true)}>Submit</button>}
+      </div>
+
+      {sheet && <div className="pyq-test__scrim" onClick={() => setSheet(false)} aria-hidden="true" />}
+      <aside className={`pyq-test__sidebar${sheet ? ' is-open' : ''}`} aria-label="Test status">
+        <div className="pyq-test__sheet-head">
+          <b>Questions</b>
+          <button type="button" className="nudge__x" aria-label="Close" onClick={() => setSheet(false)}>×</button>
+        </div>
         {finished ? (
           <button className="btn" onClick={() => setReview(false)}>Back to results</button>
         ) : (
-          <>
+          <div className="pyq-test__status">
             <p className="pyq-test__timer-label">Time remaining</p>
-            <div className="pyq-test__timer" role="timer" aria-label="Time remaining">{formatTime(remaining)}</div>
-            <p>{answered} of {total} answered</p>
-            <button className="btn btn--primary" onClick={submit}>Submit test</button>
-          </>
+            <div className={timeClass} role="timer" aria-label="Time remaining">{formatTime(remaining)}</div>
+            {low && <p className="pyq-test__warn" role="status">{remaining <= 60 ? 'Under a minute left' : 'Last 5 minutes'}</p>}
+            <p>{answered} of {total} answered{markedCount ? ` · ${markedCount} marked` : ''}</p>
+            <button className="btn btn--primary" onClick={() => setConfirming(true)}>Submit test</button>
+          </div>
         )}
-        <QuestionPalette questions={questions} answers={attempt.answers} current={index}
-          finished={finished} onGo={(i) => { move(i); window.scrollTo({ top: 0, behavior: 'smooth' }) }} />
+        <QuestionPalette questions={questions} answers={attempt.answers} marked={attempt.marked ?? {}} current={index}
+          finished={finished} onGo={(i) => move(i)} />
+        {!finished && <p className="pyq-test__keys">Keys: <kbd>A</kbd>–<kbd>D</kbd> answer · <kbd>←</kbd> <kbd>→</kbd> move · <kbd>M</kbd> mark</p>}
       </aside>
-      <section className="pyq-test__question" aria-label="Test question">
+
+      <section className="pyq-test__question" aria-label="Test question" ref={questionTop}>
         {renderQuestion(question, attempt.answers[question.id], choose, finished)}
-        <div className="practice__nav">
+        {!finished && (
+          <div className="pyq-test__tools">
+            <button type="button" className={`pyq-test__tool${isMarked ? ' is-on' : ''}`} aria-pressed={isMarked} onClick={() => toggleMark(question.id)}>
+              <FlagIcon /> {isMarked ? 'Marked for review' : 'Mark for review'}
+            </button>
+            <button type="button" className="pyq-test__tool" disabled={!attempt.answers[question.id]} onClick={() => clear(question.id)}>Clear answer</button>
+          </div>
+        )}
+        <div className="practice__nav pyq-test__nav">
           <button className="btn" disabled={index === 0} onClick={() => move(index - 1)}>Previous</button>
           <span aria-label={`Question ${index + 1} of ${total}`}>{index + 1} / {total}</span>
-          <button className="btn btn--primary" disabled={index >= total - 1} onClick={() => move(index + 1)}>Next</button>
+          {isLast && !finished ? (
+            <button className="btn btn--primary" onClick={() => setConfirming(true)}>Finish{unanswered ? ` (${unanswered} left)` : ''}</button>
+          ) : (
+            <button className="btn btn--primary" disabled={isLast} onClick={() => move(index + 1)}>Next</button>
+          )}
         </div>
       </section>
     </div>
   )
 }
 
+const GridIcon = () => (
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+    <rect x="4" y="4" width="6" height="6" rx="1" /><rect x="14" y="4" width="6" height="6" rx="1" /><rect x="4" y="14" width="6" height="6" rx="1" /><rect x="14" y="14" width="6" height="6" rx="1" />
+  </svg>
+)
+const FlagIcon = () => (
+  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
+    <path d="M5 21V4M5 4h11l-2 4 2 4H5" />
+  </svg>
+)
+
+const MARKS = { gs: 2, csat: 2.5 }
+const LENGTHS = [15, 25, 50, 100]
+function durationText(seconds) {
+  const m = Math.round(seconds / 60)
+  return m >= 60 ? `${Math.floor(m / 60)} h${m % 60 ? ` ${m % 60} min` : ''}` : `${m} min`
+}
+
+// Before the clock starts: what the test is, how it is marked, and a sensible length to pick.
+function StartScreen({ paper, title, total, duration, poolSize, onPickLength, onStart }) {
+  const perQ = SECONDS_PER_QUESTION[paper]
+  const marks = MARKS[paper]
+  const lengths = onPickLength ? LENGTHS.filter((n) => n < poolSize) : []
+  const long = total > 100
+  return (
+    <section className="test-start" aria-labelledby="test-start-title">
+      <p className="test-start__eyebrow">{PAPER_NAMES[paper]}{title ? ` · ${title}` : ''}</p>
+      <h2 id="test-start-title">{total.toLocaleString('en-IN')} {total === 1 ? 'question' : 'questions'} · {durationText(duration)}</h2>
+      {long && <p className="test-start__note">That is a long test. Most aspirants practise in shorter sets — pick a length below, or take all {total.toLocaleString('en-IN')} if you have the time.</p>}
+
+      {lengths.length > 0 && (
+        <div className="test-start__lengths" role="group" aria-label="Test length">
+          {lengths.map((n) => (
+            <button key={n} type="button" className={`test-start__len${n === 100 ? ' is-paper' : ''}`} onClick={() => onPickLength(n)}>
+              <b>{n}</b><span>{durationText(n * perQ)}</span>{n === 100 && <small>Full paper</small>}
+            </button>
+          ))}
+          <span className="test-start__len-note">random questions from the {poolSize.toLocaleString('en-IN')} that match</span>
+        </div>
+      )}
+
+      <ul className="test-start__rules">
+        <li><b>Timer</b> starts when you press Start: {durationText(duration)} in all, about {perQ >= 60 ? `${Math.floor(perQ / 60)} min ${perQ % 60 ? `${perQ % 60} s` : ''}` : `${perQ} s`} a question, the real exam’s pace.</li>
+        <li><b>Marking</b> like UPSC: +{marks} for a right answer, −{Math.round((marks / 3) * 100) / 100} for a wrong one, 0 if you leave it.</li>
+        <li><b>Move freely</b>: skip, come back, <em>mark for review</em> and clear an answer at any time. Nothing is scored until you submit.</li>
+        <li><b>Safe</b>: a reload or a dropped connection keeps your answers and the clock.</li>
+      </ul>
+      <p className="test-start__keys">On a keyboard: <kbd>A</kbd>–<kbd>D</kbd> to answer, <kbd>←</kbd> <kbd>→</kbd> to move, <kbd>M</kbd> to mark.</p>
+      <div className="test-start__go">
+        <button type="button" className="btn btn--primary test-start__btn" onClick={onStart} autoFocus>Start test</button>
+      </div>
+    </section>
+  )
+}
+
+function SubmitDialog({ answered, total, marked, remaining, onStay, onSubmit, onGoOpen }) {
+  const dialog = useRef(null)
+  useEffect(() => {
+    const element = dialog.current
+    element.showModal()
+    return () => element.close()
+  }, [])
+  const open = total - answered
+  return (
+    <dialog ref={dialog} className="pyq-test__leave" aria-labelledby="pyq-submit-title"
+      onCancel={(event) => { event.preventDefault(); onStay() }}>
+      <h2 id="pyq-submit-title">Submit the test?</h2>
+      <ul className="pyq-test__sum">
+        <li><b>{answered}</b>answered</li>
+        <li className={open ? 'is-open' : ''}><b>{open}</b>not answered</li>
+        {marked > 0 && <li className="is-marked"><b>{marked}</b>marked for review</li>}
+        <li><b>{formatTime(remaining)}</b>left</li>
+      </ul>
+      <p>{open ? 'Unanswered questions score 0. ' : ''}Once submitted, you can’t change answers.</p>
+      <div className="pyq-test__leave-actions">
+        <button className="btn btn--primary" onClick={onSubmit}>Submit</button>
+        <button className="btn" autoFocus onClick={onStay}>Keep going</button>
+        {open > 0 && onGoOpen && <button className="link" onClick={onGoOpen}>Go to the first unanswered</button>}
+      </div>
+    </dialog>
+  )
+}
 
 // Grid of question numbers: jump to any question, and see at a glance which are answered.
 // After the test it shows right / wrong / skipped instead.
-function QuestionPalette({ questions, answers, current, finished, onGo }) {
+function QuestionPalette({ questions, answers, marked = {}, current, finished, onGo }) {
   const [filter, setFilter] = useState('all')
   const stateOf = (q) => {
     const a = answers[q.id]
@@ -204,14 +397,16 @@ function QuestionPalette({ questions, answers, current, finished, onGo }) {
     if (!q.answer) return 'answered'
     return a === q.answer ? 'right' : 'wrong'
   }
-  const items = questions.map((q, i) => ({ i, state: stateOf(q), done: Boolean(answers[q.id]) }))
+  const items = questions.map((q, i) => ({ i, state: stateOf(q), done: Boolean(answers[q.id]), marked: Boolean(marked[q.id]) }))
   const doneCount = items.filter((item) => item.done).length
+  const markedCount = items.filter((item) => item.marked).length
   const filters = [
     ['all', 'All', items.length],
     ['done', 'Answered', doneCount],
     ['open', finished ? 'Skipped' : 'Pending', items.length - doneCount],
+    ...(markedCount ? [['marked', 'Marked', markedCount]] : []),
   ]
-  const shown = items.filter((item) => filter === 'all' || (filter === 'done') === item.done)
+  const shown = items.filter((item) => filter === 'all' || (filter === 'marked' ? item.marked : (filter === 'done') === item.done))
   const label = { answered: 'answered', open: finished ? 'skipped' : 'not answered', right: 'correct', wrong: 'wrong' }
   const nextOpen = items.find((item) => !item.done && item.i > current) ?? items.find((item) => !item.done)
 
@@ -227,16 +422,16 @@ function QuestionPalette({ questions, answers, current, finished, onGo }) {
       </div>
       {shown.length ? (
         <ol className="qpal__grid">
-          {shown.map(({ i, state }) => (
+          {shown.map(({ i, state, marked: flagged }) => (
             <li key={i}>
-              <button type="button" className={`qpal__q is-${state}${i === current ? ' is-current' : ''}`}
+              <button type="button" className={`qpal__q is-${state}${i === current ? ' is-current' : ''}${flagged ? ' is-marked' : ''}`}
                 aria-current={i === current ? 'step' : undefined}
-                aria-label={`Question ${i + 1}, ${label[state]}`} onClick={() => onGo(i)}>{i + 1}</button>
+                aria-label={`Question ${i + 1}, ${label[state]}${flagged ? ', marked for review' : ''}`} onClick={() => onGo(i)}>{i + 1}</button>
             </li>
           ))}
         </ol>
       ) : (
-        <p className="qpal__empty">{filter === 'done' ? 'Nothing answered yet.' : 'All questions answered.'}</p>
+        <p className="qpal__empty">{filter === 'done' ? 'Nothing answered yet.' : filter === 'marked' ? 'Nothing marked.' : 'All questions answered.'}</p>
       )}
       {!finished && nextOpen && nextOpen.i !== current && (
         <button type="button" className="qpal__next" onClick={() => onGo(nextOpen.i)}>
@@ -247,7 +442,7 @@ function QuestionPalette({ questions, answers, current, finished, onGo }) {
         {finished ? (
           <><li><i className="is-right" />Correct</li><li><i className="is-wrong" />Wrong</li><li><i className="is-open" />Skipped</li></>
         ) : (
-          <><li><i className="is-answered" />Answered</li><li><i className="is-open" />Unanswered</li><li><i className="is-current" />Current</li></>
+          <><li><i className="is-answered" />Answered</li><li><i className="is-open" />Unanswered</li><li><i className="is-marked" />Marked</li><li><i className="is-current" />Current</li></>
         )}
       </ul>
     </nav>

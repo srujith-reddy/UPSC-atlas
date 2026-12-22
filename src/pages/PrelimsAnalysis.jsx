@@ -741,7 +741,7 @@ export default function PrelimsAnalysis() {
         <div className="pa__card">
           <CutoffChart data={d.cutoffs} tipBind={tipBind} />
           <DataTable caption="General category cut-off" head={['Year', 'Cut-off / 200']} rows={d.cutoffs.map((c) => [c.year, c.general])} />
-          <p className="pa__note" style={{ marginTop: 10 }}>Harder papers pull the cut-off down: the specialist-heavy, “how many”-heavy 2023 paper had the lowest cut-off of the decade. Sources: <a href="https://www.upsc.gov.in/examinations/cutoff-marks/archives-" target="_blank" rel="noreferrer">UPSC cut-off archive</a>, <a href="https://www.clearias.com/cut-off-marks-for-upsc-civil-services-exam-2017/" target="_blank" rel="noreferrer">ClearIAS</a>, <a href="https://news.careers360.com/upsc-prelims-cut-off-trends-over-5-years-category-wise-will-2025-surpass-92-51-record-result-date-mains-qualifying-marks/amp" target="_blank" rel="noreferrer">Careers360</a>. The 2026 cut-off is published only after the final result.</p>
+          <p className="pa__note" style={{ marginTop: 10 }}>Harder papers pull the cut-off down: the specialist-heavy, “how many”-heavy 2023 paper had the lowest cut-off of the decade. The 2026 cut-off is published only after the final result.</p>
         </div>
       </section>
 
