@@ -27,6 +27,7 @@ import Tour from './tour/Tour.jsx'
 
 const ActiveRecall = lazy(() => import('./pages/ActiveRecall.jsx'))
 const Tricks = lazy(() => import('./pages/Tricks.jsx'))
+const PrelimsAnalysis = lazy(() => import('./pages/PrelimsAnalysis.jsx'))
 // the map library is large: it loads with the map pages, and is fetched quietly once the first page is idle
 const loadMaps = () => import('./maps/MapsPage.jsx')
 const MapsPage = lazy(loadMaps)
@@ -52,6 +53,7 @@ const NAV = [
     ['/prelims/practice', 'Practice games', 'Map games and Polity Recall'],
     ['/prelims/active-recall', 'Active Recall', 'Chapter-wise self-test'],
     ['/prelims/tricks', 'Elimination tricks', '49 tricks tested on PYQs'],
+    ['/prelims/analysis', 'PYQ trend analysis', 'Weightage, static vs current, micro-topics'],
     ['/prelims/planner', 'Syllabus tracker & planner', 'Status, revisions, daily plan'],
     ['/prelims/syllabus', 'Syllabus', 'Prelims and Mains, paper by paper'],
   ] },
@@ -188,6 +190,7 @@ export default function App() {
           <Route path="/prelims/active-recall/:subject?/:chapter?/:section?" element={<Suspense fallback={<PageLoader label="Loading Active Recall…" />}><ActiveRecall /></Suspense>} />
           <Route path="/prelims/planner" element={<Suspense fallback={<PageLoader label="Loading the planner…" />}><Planner /></Suspense>} />
           <Route path="/prelims/tricks" element={<Suspense fallback={<PageLoader label="Loading the tricks…" />}><Tricks /></Suspense>} />
+          <Route path="/prelims/analysis" element={<Suspense fallback={<PageLoader label="Loading the analysis…" />}><PrelimsAnalysis /></Suspense>} />
           <Route path="/prelims/pyq" element={<Pyq />} />
           <Route path="/prelims/pyq/questions" element={<Pyq showQuestions />} />
           <Route path="/prelims/pyq/test" element={<Pyq takeTest />} />

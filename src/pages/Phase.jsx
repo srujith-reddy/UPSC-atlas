@@ -12,6 +12,8 @@ const CONTENT = {
         text: 'Every Prelims subtopic with one-tap status, revision dates, PYQ accuracy, a coverage heatmap and a daily plan.' },
       { label: 'Previous year questions', to: '/prelims/pyq', note: 'GS + CSAT', icon: 'questions',
         text: 'Filter by year, subject and topic, practise with answers, or take a timed test marked the UPSC way.' },
+      { label: 'PYQ trend analysis', to: '/prelims/analysis', note: 'New', icon: 'questions',
+        text: 'All 1,600 GS questions of 2011–2026 analysed: subject weightage, static vs current, micro-topics, how questions are framed and where the paper is heading.' },
       { label: 'Elimination tricks', to: '/prelims/tricks', note: 'New', icon: 'target',
         text: '49 Prelims tricks tested on every PYQ since 2011, which option was right most often, and PYQs to practise on.' },
       { label: 'Active Recall', to: '/prelims/active-recall', note: 'Practice', icon: 'recall',

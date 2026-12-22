@@ -14,6 +14,7 @@
     '/prelims/syllabus': 'Prelims Syllabus',
     '/prelims/planner': 'Syllabus Tracker',
     '/prelims/tricks': 'Prelims Tricks',
+    '/prelims/analysis': 'Prelims PYQ Analysis 2011–2026',
     '/prelims/pyq': 'Prelims PYQs',
     '/prelims/pyq/questions': 'Prelims PYQs · Questions',
     '/prelims/pyq/test': 'Prelims PYQ Test',
