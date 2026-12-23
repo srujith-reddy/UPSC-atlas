@@ -67,12 +67,14 @@ function Hub() {
     const id = `${year}-${String(i + 1).padStart(2, '0')}`
     return { id, label: new Date(year, i, 1).toLocaleDateString('en-IN', { month: 'long' }), live: data.months.find((m) => m.id === id) }
   })
+  const latest = data.months[data.months.length - 1]
   return (
     <div className="page ca">
       <section className="hero hero--sm">
         <p className="eyebrow">Essentials · Current affairs</p>
         <h1 className="display">Current affairs for Prelims 2027</h1>
         <p className="lede">Month by month, only the news that UPSC tends to ask about. Each item gives what happened, the static concept behind it and the facts most likely to be tested, so you don’t need a second source. Each month ends with practice questions in the Prelims format.</p>
+        {latest && <p className="ca__cta"><Link className="btn btn--primary" to={`/essentials/current-affairs/${latest.id}`}>Open the latest: {latest.label} →</Link></p>}
       </section>
 
       <div className="ca__why">
@@ -83,7 +85,7 @@ function Hub() {
       <div className="ca__months">
         {months.map((m) => m.live ? (
           <Link key={m.id} to={`/essentials/current-affairs/${m.id}`} className="ca__month is-live">
-            <b>{m.label}</b>
+            <b>{m.label} {m.id === latest?.id && <em className="ca__new">Latest</em>}</b>
             <span>{m.live.items} items · {m.live.questions} questions</span>
           </Link>
         ) : (
@@ -125,13 +127,13 @@ function Month({ id }) {
 
   return (
     <div className="page ca">
+      <MonthBar months={index?.months ?? []} id={id} year={data.year} />
       <section className="hero hero--sm">
         <p className="eyebrow"><Link to="/essentials/current-affairs">Current affairs</Link> · {data.year}</p>
         <h1 className="display">{data.label}</h1>
         <p className="lede">{data.items.length} news items that matter for Prelims, each with the static concept behind it and the facts most likely to be asked, plus {data.questions.length} practice questions.</p>
         <p className="ca__progress"><span style={{ width: `${(doneHere / data.items.length) * 100}%` }} /><em>{doneHere} of {data.items.length} revised</em></p>
       </section>
-      <MonthNav months={index?.months ?? []} id={id} />
 
       <div className="ca__tabs" role="tablist" aria-label="View">
         {[['read', 'Read'], ['revise', 'Quick revision'], ['practice', `Practice (${data.questions.length})`]].map(([k, label]) => (
@@ -184,18 +186,37 @@ function Month({ id }) {
       )}
 
       {tab === 'practice' && <Practice questions={data.questions} items={data.items} />}
+      <MonthNav months={index?.months ?? []} id={id} />
     </div>
   )
 }
 
+// all twelve months of the year in one row: published months are links, the open one is highlighted
+function MonthBar({ months, id, year }) {
+  const live = new Set(months.map((m) => m.id))
+  return (
+    <nav className="ca__monthbar" aria-label="Months">
+      <Link to="/essentials/current-affairs" className="ca__mb-all">All months</Link>
+      {Array.from({ length: 12 }, (_, i) => {
+        const mid = `${year}-${String(i + 1).padStart(2, '0')}`
+        const name = new Date(year, i, 1).toLocaleDateString('en-IN', { month: 'short' })
+        if (mid === id) return <span key={mid} className="ca__mb is-on" aria-current="page">{name}</span>
+        if (live.has(mid)) return <Link key={mid} to={`/essentials/current-affairs/${mid}`} className="ca__mb">{name}</Link>
+        return <span key={mid} className="ca__mb is-soon" title="Coming soon">{name}</span>
+      })}
+    </nav>
+  )
+}
+
+// previous / next month, at the end of the page
 function MonthNav({ months, id }) {
   const i = months.findIndex((m) => m.id === id)
   if (i < 0 || months.length < 2) return null
   const prev = months[i - 1], next = months[i + 1]
   return (
-    <nav className="ca__monthnav" aria-label="Other months">
-      {prev ? <Link to={`/essentials/current-affairs/${prev.id}`}>← {prev.label}</Link> : <span />}
-      {next ? <Link to={`/essentials/current-affairs/${next.id}`}>{next.label} →</Link> : <span />}
+    <nav className="ca__monthnav" aria-label="Previous and next month">
+      {prev ? <Link to={`/essentials/current-affairs/${prev.id}`} onClick={() => window.scrollTo(0, 0)}><small>Previous month</small>← {prev.label}</Link> : <span />}
+      {next ? <Link to={`/essentials/current-affairs/${next.id}`} onClick={() => window.scrollTo(0, 0)} className="is-next"><small>Next month</small>{next.label} →</Link> : <span />}
     </nav>
   )
 }
