@@ -14,6 +14,8 @@ const CONTENT = {
         text: 'Filter by year, subject and topic, practise with answers, or take a timed test marked the UPSC way.' },
       { label: 'PYQ trend analysis', to: '/prelims/analysis', note: 'New', icon: 'questions',
         text: 'All 1,600 GS questions of 2011–2026 analysed: subject weightage, static vs current, micro-topics, how questions are framed and where the paper is heading.' },
+      { label: 'Current affairs', to: '/prelims/current-affairs', note: 'New', icon: 'book',
+        text: 'Month by month: what happened, the static concept behind it and the facts likely to be asked, with Prelims-style practice questions.' },
       { label: 'Elimination tricks', to: '/prelims/tricks', note: 'New', icon: 'target',
         text: '49 Prelims tricks tested on every PYQ since 2011, which option was right most often, and PYQs to practise on.' },
       { label: 'Active Recall', to: '/prelims/active-recall', note: 'Practice', icon: 'recall',

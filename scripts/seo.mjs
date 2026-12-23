@@ -23,6 +23,8 @@ const PAGES = [
   ['/prelims/pyq/questions', 'Browse UPSC Prelims PYQs from 1991 to 2026 by subject, topic and year, with the official answer and an explanation for each question.', 0.7],
   ['/prelims/pyq/test', 'Take a timed UPSC Prelims mock test built from real previous year questions, then review every answer with explanations and a topic-wise report card.', 0.7],
   ['/prelims/tricks', 'Which UPSC Prelims guessing tricks actually work? 49 popular elimination tricks checked against every answer key from 2011 to 2026, with PYQs to practise.', 0.9],
+  ['/prelims/current-affairs', 'Current affairs for UPSC Prelims 2027, month by month: what happened, the static concept behind it, the facts likely to be asked and practice questions.', 0.9],
+  ['/prelims/current-affairs/2026-01', 'January 2026 current affairs for UPSC Prelims: polity, economy, environment, science, IR and culture, with the concept behind each item and practice questions.', 0.8],
   ['/prelims/analysis', 'UPSC Prelims PYQ analysis 2011–2026: subject weightage by year, static vs current affairs, micro-topic trends, question formats and where the paper is heading.', 0.9],
   ['/prelims/syllabus', 'The full UPSC CSE syllabus for Prelims (GS Paper I and CSAT) and Mains, laid out topic by topic so you can see what to study.', 0.7],
   ['/prelims/planner', 'Track your UPSC Prelims syllabus: tick off all 460 subtopics, see your progress by subject and count down the days to the exam.', 0.6],

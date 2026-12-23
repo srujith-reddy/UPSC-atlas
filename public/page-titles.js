@@ -15,6 +15,7 @@
     '/prelims/planner': 'Syllabus Tracker',
     '/prelims/tricks': 'Prelims Tricks',
     '/prelims/analysis': 'Prelims PYQ Analysis 2011–2026',
+    '/prelims/current-affairs': 'Current Affairs for UPSC Prelims 2027',
     '/prelims/pyq': 'Prelims PYQs',
     '/prelims/pyq/questions': 'Prelims PYQs · Questions',
     '/prelims/pyq/test': 'Prelims PYQ Test',
@@ -48,6 +49,7 @@
     if ((m = p.match(/^\/prelims\/pyq\/(\d{4})$/))) return 'UPSC Prelims ' + m[1] + (Number(m[1]) < 2011 ? ' General Studies Question Paper' : ' Question Paper (GS Paper I)') + ' with Answers · ' + SITE
     if ((m = p.match(/^\/essentials\/maps\/([^/]+)\/practice$/))) return words(m[1]) + ' Map Practice · ' + SITE
     if ((m = p.match(/^\/essentials\/maps\/([^/]+)$/))) return words(m[1]) + ' Atlas · ' + SITE
+    if ((m = p.match(/^\/prelims\/current-affairs\/(\d{4})-(\d{2})$/))) return ['January','February','March','April','May','June','July','August','September','October','November','December'][Number(m[2]) - 1] + ' ' + m[1] + ' Current Affairs for UPSC Prelims · ' + SITE
     if ((m = p.match(/^\/prelims\/active-recall(?:\/([^/]+))?/))) return 'Active Recall' + (m[1] ? ' · ' + words(m[1]) : '') + ' · ' + SITE
     if (/^\/notes(\/|$)/.test(p)) return 'Notes · ' + SITE
     if (/^\/groups\/join\//.test(p)) return 'Study Group Invite · ' + SITE
