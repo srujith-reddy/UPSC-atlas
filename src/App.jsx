@@ -28,6 +28,7 @@ import Tour from './tour/Tour.jsx'
 const ActiveRecall = lazy(() => import('./pages/ActiveRecall.jsx'))
 const Tricks = lazy(() => import('./pages/Tricks.jsx'))
 const PrelimsAnalysis = lazy(() => import('./pages/PrelimsAnalysis.jsx'))
+const CsatGuide = lazy(() => import('./pages/CsatGuide.jsx'))
 // the map library is large: it loads with the map pages, and is fetched quietly once the first page is idle
 const loadMaps = () => import('./maps/MapsPage.jsx')
 const MapsPage = lazy(loadMaps)
@@ -54,6 +55,7 @@ const NAV = [
     ['/prelims/active-recall', 'Active Recall', 'Chapter-wise self-test'],
     ['/prelims/tricks', 'Elimination tricks', '49 tricks tested on PYQs'],
     ['/prelims/analysis', 'PYQ trend analysis', 'Weightage, static vs current, micro-topics'],
+    ['/prelims/csat', 'CSAT guide', 'How the paper changed, a method for each type'],
     ['/prelims/planner', 'Syllabus tracker & planner', 'Status, revisions, daily plan'],
     ['/prelims/syllabus', 'Syllabus', 'Prelims and Mains, paper by paper'],
   ] },
@@ -191,6 +193,7 @@ export default function App() {
           <Route path="/prelims/planner" element={<Suspense fallback={<PageLoader label="Loading the planner…" />}><Planner /></Suspense>} />
           <Route path="/prelims/tricks" element={<Suspense fallback={<PageLoader label="Loading the tricks…" />}><Tricks /></Suspense>} />
           <Route path="/prelims/analysis" element={<Suspense fallback={<PageLoader label="Loading the analysis…" />}><PrelimsAnalysis /></Suspense>} />
+          <Route path="/prelims/csat" element={<Suspense fallback={<PageLoader label="Loading the CSAT guide…" />}><CsatGuide /></Suspense>} />
           {/* current affairs was removed (Dec 2026): old links go to Essentials */}
           <Route path="/essentials/current-affairs/*" element={<Navigate to="/essentials" replace />} />
           <Route path="/prelims/current-affairs/*" element={<Navigate to="/essentials" replace />} />
