@@ -36,6 +36,20 @@ by_format = collections.defaultdict(collections.Counter)
 for q in qs:
     by_format[F[q['id']]][q['answer']] += 1
 overall = collections.Counter(q['answer'] for q in qs)
+# the same subject split, kept apart by format: statement questions (codes, pairs, how many, Statement I/II) and single-answer
+# questions lean differently, and mixing them hides it (history statement questions lean hard to (b); single-answer ones don't)
+HISTORY = {'Ancient History', 'Medieval History', 'Modern History', 'Art & Culture'}
+by_subject_format = {'statements': collections.defaultdict(collections.Counter), 'single': collections.defaultdict(collections.Counter)}
+for q in qs:
+    k = 'single' if F[q['id']] == 'single' else 'statements'
+    by_subject_format[k][q['subject']][q['answer']] += 1
+    if q['subject'] in HISTORY:
+        by_subject_format[k]['History (all four)'][q['answer']] += 1
+
+
+def subject_rows(d, least=20):
+    rows = [{'subject': s, 'n': [c[x] for x in L]} for s, c in d.items() if sum(c.values()) >= least and s != 'Misc']
+    return sorted(rows, key=lambda r: (r['subject'] != 'History (all four)', -sum(r['n'])))
 
 # runs: same letter as the question before
 same_prev, pairs_n, longest = 0, 0, {}
@@ -243,6 +257,7 @@ out = {
         'by_year': [{'year': y, 'n': [by_year[y][x] for x in L]} for y in years],
         'by_subject': sorted([{'subject': s, 'n': [c[x] for x in L]} for s, c in by_subject.items() if sum(c.values()) >= 30],
                              key=lambda r: -sum(r['n'])),
+        'by_subject_format': {k: subject_rows(v) for k, v in by_subject_format.items()},
         'by_format': [{'format': f, 'n': [by_format[f][x] for x in L]} for f in ('single', 'statements', 'pairs', 'how-many', 'statement-i-ii') if by_format[f]],
         'same_as_previous': {'same': same_prev, 'pairs': pairs_n, 'rate': pct(same_prev, pairs_n)},
         'longest_run': [{'year': y, **longest[y]} for y in years],

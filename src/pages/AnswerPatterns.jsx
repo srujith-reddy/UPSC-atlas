@@ -86,7 +86,7 @@ export default function AnswerPatterns() {
         <h3 className="ap__h3">Year by year</h3>
         <Heatmap rows={letters.by_year.map((r) => ({ label: r.year, n: r.n }))} total={{ label: 'All years', n: letters.overall }} />
         <h3 className="ap__h3">By subject</h3>
-        <Heatmap rows={letters.by_subject.map((r) => ({ label: r.subject, n: r.n }))} share />
+        <SubjectLetters letters={letters} />
       </section>
 
       {/* ------------------------------------------------------------ 2 statements */}
@@ -271,6 +271,43 @@ function StackRows({ rows }) {
 }
 
 // rows x letters; cell shade = share of that row (one hue, light to dark)
+// subject x letter, for all questions or one kind at a time: statement questions and single-answer questions lean differently,
+// and the all-questions view hides it (history statement questions lean to (b); history single-answer ones don't)
+const SUBJECT_VIEWS = [['all', 'All questions'], ['statements', 'Statement questions'], ['single', 'Single answer']]
+function SubjectLetters({ letters }) {
+  const [view, setView] = useState('all')
+  const sf = letters.by_subject_format
+  const rows = view === 'all' || !sf ? letters.by_subject : sf[view]
+  const hist = sf?.statements?.find((r) => r.subject === 'History (all four)')
+  const histSingle = sf?.single?.find((r) => r.subject === 'History (all four)')
+  const share = (r, k) => Math.round((100 * r.n[k]) / sum(r.n))
+  return (
+    <>
+      {sf && (
+        <div className="tkl__sbs-tabs" role="tablist" aria-label="Which questions">
+          {SUBJECT_VIEWS.map(([id, label]) => (
+            <button key={id} type="button" role="tab" aria-selected={view === id} onClick={() => setView(id)}>{label}</button>
+          ))}
+        </div>
+      )}
+      <Heatmap rows={rows.map((r) => ({ label: `${r.subject} (${sum(r.n)})`, n: r.n }))} share />
+      {view === 'statements' && hist && (
+        <Takeaway>
+          History statement questions lean hard to (b): {share(hist, 1)}% across {sum(hist.n)} questions, against {share(hist, 0)}% for (a) and {share(hist, 3)}% for (d).
+          That comes from how UPSC orders the codes (the middle-sized combination usually sits at (b)), so read it as “expect a middle-sized answer”, and use the letter only as a last tie-break.
+          Science &amp; Tech leans the other way, to (c) and (d), where “all of them” usually sits.
+        </Takeaway>
+      )}
+      {view === 'single' && histSingle && (
+        <Takeaway>
+          Single-answer questions have no letter worth betting on in any subject: history’s (b) lean disappears here ({share(histSingle, 1)}% across {sum(histSingle.n)} questions).
+          Rule out an option instead; that is worth far more than any letter.
+        </Takeaway>
+      )}
+    </>
+  )
+}
+
 function Heatmap({ rows, total, share }) {
   const all = total ? [...rows, { ...total, total: true }] : rows
   return (
