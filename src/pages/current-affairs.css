@@ -69,3 +69,6 @@
 .ca__exp { margin-top: 12px; padding: 10px 12px; background: var(--surface); border-radius: 10px; font-size: 14px; line-height: 1.55; }
 .ca__exp p { margin: 0 0 6px; }
 .ca__from { color: var(--text-3); font-size: 13px; margin-top: 8px !important; }
+
+/* previous / next month */
+.ca__monthnav { display: flex; justify-content: space-between; gap: 10px; margin: -6px 0 16px; font-size: 14px; }

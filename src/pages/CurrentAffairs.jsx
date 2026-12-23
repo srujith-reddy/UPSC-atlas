@@ -97,11 +97,13 @@ function Hub() {
 // ---------- one month ----------
 function Month({ id }) {
   const { data, error } = useJson(`/data/ca/${encodeURIComponent(id)}.json`)
+  const { data: index } = useJson('/data/ca/index.json')
   const [tab, setTab] = useState('read')
   const [subject, setSubject] = useState('all')
   const [query, setQuery] = useState('')
   const [mustOnly, setMustOnly] = useState(false)
   const [done, toggleDone] = useDone()
+  useEffect(() => { setTab('read'); setSubject('all'); setQuery(''); setMustOnly(false) }, [id])
 
   const groups = useMemo(() => {
     if (!data) return []
@@ -129,6 +131,7 @@ function Month({ id }) {
         <p className="lede">{data.items.length} news items that matter for Prelims, each with the static concept behind it and the facts most likely to be asked, plus {data.questions.length} practice questions.</p>
         <p className="ca__progress"><span style={{ width: `${(doneHere / data.items.length) * 100}%` }} /><em>{doneHere} of {data.items.length} revised</em></p>
       </section>
+      <MonthNav months={index?.months ?? []} id={id} />
 
       <div className="ca__tabs" role="tablist" aria-label="View">
         {[['read', 'Read'], ['revise', 'Quick revision'], ['practice', `Practice (${data.questions.length})`]].map(([k, label]) => (
@@ -182,6 +185,18 @@ function Month({ id }) {
 
       {tab === 'practice' && <Practice questions={data.questions} items={data.items} />}
     </div>
+  )
+}
+
+function MonthNav({ months, id }) {
+  const i = months.findIndex((m) => m.id === id)
+  if (i < 0 || months.length < 2) return null
+  const prev = months[i - 1], next = months[i + 1]
+  return (
+    <nav className="ca__monthnav" aria-label="Other months">
+      {prev ? <Link to={`/essentials/current-affairs/${prev.id}`}>← {prev.label}</Link> : <span />}
+      {next ? <Link to={`/essentials/current-affairs/${next.id}`}>{next.label} →</Link> : <span />}
+    </nav>
   )
 }
 
