@@ -110,9 +110,22 @@ const subjects = subjectIds.map((id) => {
       micro,
     }
   }).sort((a, b) => b.total - a.total)
+  // for the subject deep dive: the full profile per period, and the latest questions from each big topic
+  const periods = Object.fromEntries(PERIODS.map((p) => {
+    const { n, hook, k, d, sc, format, total } = summary(list.filter((r) => periodOf(r.year) === p.id))
+    return [p.id, { total, n, hook, k, d, sc, format }]
+  }))
+  const samples = topics.slice(0, 8).map((t) => ({
+    topic: t.id,
+    qs: list.filter((r) => r.topic === t.id).sort((a, b) => b.year - a.year || a.num - b.num).slice(0, 3).map((r) => {
+      // the whole stem on one line, so a bare "Consider the following statements:" still shows what is asked
+      const first = r.stem.replace(/\s+/g, ' ').trim()
+      return { id: r.id, year: r.year, num: r.num, micro: labels.get(r.micro) ?? null, n: r.n, d: r.d, format: r.format, text: first.length > 170 ? first.slice(0, 167) + '…' : first }
+    }),
+  }))
   return {
     id, label: labels.get(id) ?? id, total: list.length, byYear, byPeriod,
-    ...summary(list), topics,
+    ...summary(list), topics, periods, samples,
     nByPeriod: Object.fromEntries(PERIODS.map((p) => [p.id, summary(list.filter((r) => periodOf(r.year) === p.id)).n])),
   }
 }).sort((a, b) => b.total - a.total)

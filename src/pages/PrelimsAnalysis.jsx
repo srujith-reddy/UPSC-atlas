@@ -362,6 +362,108 @@ function microStatus(m) {
   return null
 }
 
+// ---------- subject deep dive ----------
+// One subject at a time: how big it is now vs 2011–15, which topics grew or shrank, how its questions are framed,
+// how deep they go, what news feeds it and the latest questions from each of its big topics.
+function SubjectDeepDive({ s, all, periods, years, tipBind }) {
+  const [p1, , p3] = periods
+  const P1 = s.periods.p1, P3 = s.periods.p3
+  const per1 = per(s.byPeriod.p1, papersIn(p1)), per3 = per(s.byPeriod.p3, papersIn(p3))
+  const rankIn = (pid) => [...all].sort((a, b) => b.byPeriod[pid] - a.byPeriod[pid]).findIndex((x) => x.id === s.id) + 1
+  const r1 = rankIn('p1'), r3 = rankIn('p3')
+  const share = (o, keys) => pct(keys.reduce((t, k) => t + (o?.[k] ?? 0), 0), sum(o))
+  const news1 = share(P1.n, ['D', 'C']), news3 = share(P3.n, ['D', 'C'])
+  const niche1 = share(P1.d, ['3']), niche3 = share(P3.d, ['3'])
+  const think1 = share(P1.k, ['U', 'A']), think3 = share(P3.k, ['U', 'A'])
+  const values = years.map((y) => s.byYear[y] ?? 0)
+  const avg = sum(s.byYear) / years.length
+  const hi = years[values.indexOf(Math.max(...values))], lo = years[values.indexOf(Math.min(...values))]
+  // topics as questions a paper, 2011–15 vs since 2021
+  const topicRows = s.topics.filter((t) => !/: other$|^Unclassified/.test(t.label)).slice(0, 10).map((t) => ({
+    id: t.id, label: t.label, a: per(t.byPeriod.p1, papersIn(p1)), b: per(t.byPeriod.p3, papersIn(p3)),
+  }))
+  const maxTopic = Math.max(...topicRows.flatMap((r) => [r.a, r.b]), 1)
+  const moved = [...topicRows].sort((a, b) => (b.b - b.a) - (a.b - a.a))
+  const up = moved[0], down = moved.at(-1)
+  const fmtTop = FORMATS.map((f) => ({ f, c: formatCount(P3.format, f) })).sort((a, b) => b.c - a.c)[0]
+  const hooks = Object.entries(s.hook ?? {}).filter(([k]) => HOOKS[k] && k !== 'other').sort((a, b) => b[1] - a[1])
+  const byLabel = new Map(s.topics.map((t) => [t.id, t.label]))
+  const arrow = (a, b, unit = '') => `${a}${unit} → ${b}${unit}`
+  const rowsByPeriod = (key, series) => periods.map((p) => ({ key: p.id, label: p.label, value: s.periods[p.id].total, values: Object.fromEntries(series.map((x) => [x.id, key === 'format' ? formatCount(s.periods[p.id].format, x) : s.periods[p.id][key]?.[x.id] ?? 0])) }))
+
+  return (
+    <>
+      <div className="pa__tiles">
+        <div className="pa__tile"><b>{fmt1(per3)}</b><span>questions a paper since 2021 ({fmt1(per1)} in {p1.label}); {r3 === r1 ? `still no. ${r3}` : `no. ${r1} → no. ${r3}`} of {all.length} subjects</span></div>
+        <div className="pa__tile"><b>{news3}%</b><span>came from the news since 2021 ({news1}% in {p1.label})</span></div>
+        <div className="pa__tile"><b>{niche3}%</b><span>needed specialist or niche knowledge since 2021 ({niche1}% in {p1.label})</span></div>
+        <div className="pa__tile"><b>{think3}%</b><span>test understanding or reasoning, not just recall ({think1}% in {p1.label})</span></div>
+      </div>
+      <ul className="pa__insights">
+        <li><b>Year to year:</b> {fmt1(avg)} questions a paper on average; most in {hi} ({s.byYear[hi]}), fewest in {lo} ({s.byYear[lo]}).</li>
+        {up && up.b - up.a > 0.2 && <li><b>Growing:</b> {up.label}, {arrow(fmt1(up.a), fmt1(up.b))} questions a paper.</li>}
+        {down && down.b - down.a < -0.2 && <li><b>Shrinking:</b> {down.label}, {arrow(fmt1(down.a), fmt1(down.b))} questions a paper.</li>}
+        {fmtTop?.c > 0 && <li><b>Usual format since 2021:</b> {fmtTop.f.label.toLowerCase()} ({pct(fmtTop.c, P3.total)}% of its questions).</li>}
+        {hooks[0] && <li><b>When it comes from the news,</b> the hook is most often {HOOKS[hooks[0][0]].toLowerCase()} ({hooks[0][1]} questions since 2011){hooks[1] ? `, then ${HOOKS[hooks[1][0]].toLowerCase()} (${hooks[1][1]})` : ''}.</li>}
+      </ul>
+
+      <div className="pa__grid2">
+        <div className="pa__card">
+          <h3>Questions each year, 2011–2026</h3>
+          <p className="pa__note">Dashed line: the 16-paper average ({fmt1(avg)})</p>
+          <div className="pa__spark pa__spark--wide"><Spark values={values} years={years} max={Math.max(...values, 1)} avg={avg} tipBind={tipBind} label={s.label} /></div>
+          <div className="pa__xaxis" aria-hidden="true">{years.filter((_, i) => i % 3 === 0).map((y) => <span key={y}>{y}</span>)}</div>
+          <DataTable caption={`${s.label} questions per year`} head={['Year', 'Questions']} rows={years.map((y) => [y, s.byYear[y] ?? 0])} />
+        </div>
+        <div className="pa__card">
+          <h3>Topics, then and now</h3>
+          <p className="pa__note">Questions a paper: {p1.label} vs {p3.label}</p>
+          <Dumbbell rows={topicRows} max={maxTopic} from={p1.label} to={p3.label} tipBind={tipBind} />
+          <DataTable caption={`${s.label} topics per paper`} head={['Topic', p1.label, p3.label]} rows={topicRows.map((r) => [r.label, fmt1(r.a), fmt1(r.b)])} />
+        </div>
+      </div>
+
+      <div className="pa__grid3">
+        <div className="pa__card">
+          <h3>How it is asked</h3>
+          <StackRows tipBind={tipBind} series={FORMATS} rows={rowsByPeriod('format', FORMATS)} />
+        </div>
+        <div className="pa__card">
+          <h3>How deep it goes</h3>
+          <StackRows tipBind={tipBind} series={DEPTH} rows={rowsByPeriod('d', DEPTH)} />
+        </div>
+        <div className="pa__card">
+          <h3>Static or from the news</h3>
+          <StackRows tipBind={tipBind} series={NATURE} rows={rowsByPeriod('n', NATURE)} />
+        </div>
+      </div>
+
+      <div className="pa__card">
+        <h3>Latest questions from each big topic</h3>
+        <p className="pa__note">The three most recent PYQs from each of the subject’s largest topics. Open one to attempt it.</p>
+        <div className="pa__dd-samples">
+          {s.samples.filter((g) => g.qs.length && !/: other$|^Unclassified/.test(byLabel.get(g.topic) ?? '')).map((g) => (
+            <div className="pa__dd-topic" key={g.topic}>
+              <h4>{byLabel.get(g.topic)}</h4>
+              <ul>
+                {g.qs.map((q) => (
+                  <li key={q.id}>
+                    <Link to={pyqQuestionLink(q.id, 'gs')}>
+                      <span className="pa__tag">{q.year} · Q{q.num}</span>
+                      {q.micro && <span className="pa__muted"> {q.micro}</span>}
+                      <span className="pa__dd-q">{q.text}</span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </div>
+    </>
+  )
+}
+
 // ---------- page ----------
 export default function PrelimsAnalysis() {
   const [d, setD] = useState(null)
@@ -403,7 +505,7 @@ export default function PrelimsAnalysis() {
 
   const TOC = [
     ['overview', 'Overview'], ['weightage', 'Subject weightage'], ['shift', 'What changed'], ['nature', 'Static vs current'],
-    ['news', 'What the news hooks are'], ['style', 'How questions are asked'], ['micro', 'Micro-topics'], ['repeat', 'Most repeated'],
+    ['news', 'What the news hooks are'], ['style', 'How questions are asked'], ['deep', 'Subject deep dives'], ['micro', 'Micro-topics'], ['repeat', 'Most repeated'],
     ['trend', 'Rising and quiet'], ['focus', 'Where to focus'], ['outlook', 'Where it’s heading'], ['csat', 'CSAT'], ['cutoff', 'Cut-offs'], ['method', 'How this was made'],
   ]
 
@@ -582,6 +684,22 @@ export default function PrelimsAnalysis() {
             <p><b>The world map matters more.</b> Questions about the world alone went from {pct(bp.p1.sc.W ?? 0, sum(bp.p1.sc))}% in {p1.label} to {pct(bp.p3.sc.W ?? 0, sum(bp.p3.sc))}% in {p3.label}.</p>
           </div>
         </div>
+      </section>
+
+      {/* ---------------- subject deep dive ---------------- */}
+      <section className="pa__section" id="deep">
+        <h2>Subject deep dives</h2>
+        <p className="pa__sub">Pick a subject to see its whole profile: how big it is now against 2011–15, which of its topics grew or shrank, how its questions are framed, how deep they go, how much comes from the news, and its latest questions topic by topic. The micro-topic explorer below follows the same choice.</p>
+        <div className="pa__card">
+          <div className="pa__chips" role="tablist" aria-label="Subject for the deep dive">
+            {d.subjects.filter((s) => s.id !== 'gs/misc').map((s) => (
+              <button key={s.id} type="button" role="tab" aria-selected={subject === s.id} className={`pa__chip ${subject === s.id ? 'is-on' : ''}`} onClick={() => setSubject(s.id)}>{s.label}</button>
+            ))}
+          </div>
+          <h3 style={{ marginTop: 12 }}>{curSubject.label} <span className="pa__muted" style={{ fontWeight: 400 }}>· {curSubject.total} questions since 2011</span>
+            {' '}<Link style={{ fontSize: 13, fontWeight: 500 }} to={`/prelims/pyq/questions?paper=gs&subject=${encodeURIComponent(PYQ_SUBJECT[curSubject.id] ?? '')}`}>Practise them →</Link></h3>
+        </div>
+        <SubjectDeepDive key={curSubject.id} s={curSubject} all={subj} periods={d.periods} years={years} tipBind={tipBind} />
       </section>
 
       {/* ---------------- micro ---------------- */}
