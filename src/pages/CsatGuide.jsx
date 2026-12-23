@@ -5,6 +5,7 @@ import { useHistoryView } from '../useRouteScroll.js'
 import Spinner from '../Spinner.jsx'
 import { METHODS, SECTIONS } from './csatMethods.js'
 import CsatReadingTricks from './CsatReadingTricks.jsx'
+import { LESSONS } from './csatLessons/index.js'
 import './csat.css'
 
 // CSAT (GS Paper II): how the paper has changed since 2011, what to practise first, and a method card for every question
@@ -252,6 +253,11 @@ function MethodCard({ c, meta }) {
         <span className="cs__card-n"><b>{c.new}</b> a paper since {meta.new_years[0]} · {c.total} PYQs in all</span>
       </header>
       <p className="cs__looks"><b>Looks like:</b> {m.looks}</p>
+      {LESSONS[c.id] && (
+        <Link className="cs__learn" to={`/prelims/csat/learn/${c.id}`}>
+          <b>Learn it step by step</b><span>From the basics to the hardest PYQs: {LESSONS[c.id]} solved, easy to hard</span>
+        </Link>
+      )}
       <h4>How to solve it</h4>
       <ol className="cs__steps">{m.steps.map((s) => <li key={s}>{s}</li>)}</ol>
       <p className="cs__trap"><b>The usual trap:</b> {m.trap}</p>

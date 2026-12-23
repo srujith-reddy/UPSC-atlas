@@ -47,6 +47,7 @@
     if ((m = p.match(/^\/prelims\/pyq\/(\d{4})\/q(\d{1,3})$/))) return 'UPSC Prelims ' + m[1] + ' Q' + Number(m[2]) + ' · ' + SITE
     if ((m = p.match(/^\/prelims\/pyq\/(\d{4})\/id-[0-9a-f]{16}$/))) return 'UPSC Prelims ' + m[1] + ' General Studies question · ' + SITE
     if ((m = p.match(/^\/prelims\/pyq\/(\d{4})$/))) return 'UPSC Prelims ' + m[1] + (Number(m[1]) < 2011 ? ' General Studies Question Paper' : ' Question Paper (GS Paper I)') + ' with Answers · ' + SITE
+    if ((m = p.match(/^\/prelims\/csat\/learn\/([^/]+)$/))) return 'CSAT Lesson · ' + words(m[1]) + ' · ' + SITE
     if ((m = p.match(/^\/essentials\/maps\/([^/]+)\/practice$/))) return words(m[1]) + ' Map Practice · ' + SITE
     if ((m = p.match(/^\/essentials\/maps\/([^/]+)$/))) return words(m[1]) + ' Atlas · ' + SITE
     if ((m = p.match(/^\/prelims\/active-recall(?:\/([^/]+))?/))) return 'Active Recall' + (m[1] ? ' · ' + words(m[1]) : '') + ' · ' + SITE

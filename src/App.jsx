@@ -29,6 +29,7 @@ const ActiveRecall = lazy(() => import('./pages/ActiveRecall.jsx'))
 const Tricks = lazy(() => import('./pages/Tricks.jsx'))
 const PrelimsAnalysis = lazy(() => import('./pages/PrelimsAnalysis.jsx'))
 const CsatGuide = lazy(() => import('./pages/CsatGuide.jsx'))
+const CsatLesson = lazy(() => import('./pages/CsatLesson.jsx'))
 // the map library is large: it loads with the map pages, and is fetched quietly once the first page is idle
 const loadMaps = () => import('./maps/MapsPage.jsx')
 const MapsPage = lazy(loadMaps)
@@ -194,6 +195,7 @@ export default function App() {
           <Route path="/prelims/tricks" element={<Suspense fallback={<PageLoader label="Loading the tricks…" />}><Tricks /></Suspense>} />
           <Route path="/prelims/analysis" element={<Suspense fallback={<PageLoader label="Loading the analysis…" />}><PrelimsAnalysis /></Suspense>} />
           <Route path="/prelims/csat" element={<Suspense fallback={<PageLoader label="Loading the CSAT guide…" />}><CsatGuide /></Suspense>} />
+          <Route path="/prelims/csat/learn/:id" element={<Suspense fallback={<PageLoader label="Loading the lesson…" />}><CsatLesson /></Suspense>} />
           {/* current affairs was removed (Dec 2026): old links go to Essentials */}
           <Route path="/essentials/current-affairs/*" element={<Navigate to="/essentials" replace />} />
           <Route path="/prelims/current-affairs/*" element={<Navigate to="/essentials" replace />} />
