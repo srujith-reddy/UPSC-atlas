@@ -3,7 +3,7 @@
 // (public/data/pyq/csat-guide.json); the card ids here match the ids there.
 
 export const SECTIONS = [
-  { id: 'reading', label: 'Reading', hint: 'Passages with inference, assumption, main-idea and implication questions.' },
+  { id: 'reading', label: 'Reading', hint: 'Passages with inference, assumption, main-idea and implication questions. The tested reading tricks above work on all of them.' },
   { id: 'reasoning', label: 'Reasoning', hint: 'Data sufficiency, statements, puzzles, coding, series, directions, clocks and figures.' },
   { id: 'maths', label: 'Maths & data', hint: 'Number system, remainders, counting, percentages, ratios, speed, work, geometry and charts.' },
 ]

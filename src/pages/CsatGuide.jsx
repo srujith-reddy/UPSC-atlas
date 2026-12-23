@@ -4,6 +4,7 @@ import { questionPath } from '../pyqLinks.js'
 import { useHistoryView } from '../useRouteScroll.js'
 import Spinner from '../Spinner.jsx'
 import { METHODS, SECTIONS } from './csatMethods.js'
+import CsatReadingTricks from './CsatReadingTricks.jsx'
 import './csat.css'
 
 // CSAT (GS Paper II): how the paper has changed since 2011, what to practise first, and a method card for every question
@@ -64,6 +65,8 @@ export default function CsatGuide() {
       <PaperShift data={data} />
 
       <Priorities data={data} onOpen={open} />
+
+      <CsatReadingTricks />
 
       <section className="cs__sec" id="methods">
         <h2 className="cs__h2">How to solve each type</h2>

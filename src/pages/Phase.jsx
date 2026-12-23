@@ -15,7 +15,7 @@ const CONTENT = {
       { label: 'PYQ trend analysis', to: '/prelims/analysis', note: 'New', icon: 'questions',
         text: 'All 1,600 GS questions of 2011–2026 analysed: subject weightage, static vs current, micro-topics, how questions are framed and where the paper is heading.' },
       { label: 'CSAT guide', to: '/prelims/csat', note: 'New', icon: 'questions',
-        text: 'How the CSAT paper has changed since 2011, what to practise first, and a method for each of 24 question types, worked on a real PYQ.' },
+        text: 'How the CSAT paper has changed since 2011, what to practise first, reading tricks tested on every passage, and a method for each of 24 question types.' },
       { label: 'Elimination tricks', to: '/prelims/tricks', note: 'New', icon: 'target',
         text: '49 Prelims tricks tested on every PYQ since 2011, which option was right most often, and PYQs to practise on.' },
       { label: 'Active Recall', to: '/prelims/active-recall', note: 'Practice', icon: 'recall',
