@@ -48,6 +48,12 @@ const NotesPage = lazy(() => import('./notes/NotesPage.jsx'))
 const MainsPage = lazy(() => import('./mains/MainsPage.jsx'))
 const GroupsPage = lazy(() => import('./groups/GroupsPage.jsx'))
 
+// the section began under Prelims; old links go to its place in Essentials
+function CurrentAffairsMoved() {
+  const { month } = useParams()
+  return <Navigate to={`/essentials/current-affairs${month ? `/${month}` : ''}`} replace />
+}
+
 const NAV = [
   { to: '/prelims', label: 'Prelims', hint: 'PYQs, tests, practice games, tricks, planner', items: [
     ['/prelims/pyq', 'Previous year questions', 'GS + CSAT, tests and sub-topic sets'],
@@ -55,7 +61,6 @@ const NAV = [
     ['/prelims/active-recall', 'Active Recall', 'Chapter-wise self-test'],
     ['/prelims/tricks', 'Elimination tricks', '49 tricks tested on PYQs'],
     ['/prelims/analysis', 'PYQ trend analysis', 'Weightage, static vs current, micro-topics'],
-    ['/prelims/current-affairs', 'Current affairs', 'Monthly, with the concept behind each item'],
     ['/prelims/planner', 'Syllabus tracker & planner', 'Status, revisions, daily plan'],
     ['/prelims/syllabus', 'Syllabus', 'Prelims and Mains, paper by paper'],
   ] },
@@ -66,13 +71,14 @@ const NAV = [
     ['/mains?view=subject', 'Subject-wise', 'History, polity, economy and more'],
     ['/prelims/syllabus?stage=mains', 'Mains syllabus', 'GS I–IV, Essay and Optional'],
   ] },
-  { to: '/essentials', label: 'Essentials', hint: 'Maps, timelines, defence', items: [
+  { to: '/essentials', label: 'Essentials', hint: 'Maps, timelines, defence, current affairs', items: [
     ['/essentials/maps/india', 'India Atlas', 'States, rivers, parks, passes'],
     ['/essentials/maps/world', 'World Atlas', 'Countries, straits, seas, places in news'],
     ['/essentials/timeline', 'Ancient & Medieval timeline', 'Kingdoms with maps'],
     ['/essentials/modern-history', 'Modern India timeline', '1498 to 1950, year by year'],
     ['/essentials/environment', 'Environment conventions', 'Summits, treaties and COPs'],
     ['/essentials/defence', 'Defence technology', 'Missiles, aircraft, navy, space'],
+    ['/essentials/current-affairs', 'Current affairs', 'Monthly, with the concept behind each item'],
   ] },
   { to: '/notes', label: 'Notes', hint: 'Your notes and mistakes notebook' },
   { to: '/groups', label: 'Groups', hint: 'Private study groups: progress and resources' },
@@ -193,7 +199,8 @@ export default function App() {
           <Route path="/prelims/planner" element={<Suspense fallback={<PageLoader label="Loading the planner…" />}><Planner /></Suspense>} />
           <Route path="/prelims/tricks" element={<Suspense fallback={<PageLoader label="Loading the tricks…" />}><Tricks /></Suspense>} />
           <Route path="/prelims/analysis" element={<Suspense fallback={<PageLoader label="Loading the analysis…" />}><PrelimsAnalysis /></Suspense>} />
-          <Route path="/prelims/current-affairs/:month?" element={<Suspense fallback={<PageLoader label="Loading current affairs…" />}><CurrentAffairs /></Suspense>} />
+          <Route path="/essentials/current-affairs/:month?" element={<Suspense fallback={<PageLoader label="Loading current affairs…" />}><CurrentAffairs /></Suspense>} />
+          <Route path="/prelims/current-affairs/:month?" element={<CurrentAffairsMoved />} />
           <Route path="/prelims/pyq" element={<Pyq />} />
           <Route path="/prelims/pyq/questions" element={<Pyq showQuestions />} />
           <Route path="/prelims/pyq/test" element={<Pyq takeTest />} />

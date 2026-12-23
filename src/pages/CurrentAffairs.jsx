@@ -3,7 +3,7 @@ import { Link, useParams } from 'react-router-dom'
 import Spinner from '../Spinner.jsx'
 import './current-affairs.css'
 
-// Monthly current affairs for Prelims (/prelims/current-affairs and /prelims/current-affairs/:month).
+// Monthly current affairs for Prelims (/essentials/current-affairs and /essentials/current-affairs/:month).
 // Data: public/data/ca/index.json (the months) and public/data/ca/<yyyy-mm>.json (items + practice questions).
 
 // subject groups, in the order a month is read
@@ -70,7 +70,7 @@ function Hub() {
   return (
     <div className="page ca">
       <section className="hero hero--sm">
-        <p className="eyebrow">Prelims · Current affairs</p>
+        <p className="eyebrow">Essentials · Current affairs</p>
         <h1 className="display">Current affairs for Prelims 2027</h1>
         <p className="lede">Month by month, only the news that UPSC tends to ask about. Each item gives what happened, the static concept behind it and the facts most likely to be tested, so you don’t need a second source. Each month ends with practice questions in the Prelims format.</p>
       </section>
@@ -82,7 +82,7 @@ function Hub() {
       <h2 className="ca__h2">{year}</h2>
       <div className="ca__months">
         {months.map((m) => m.live ? (
-          <Link key={m.id} to={`/prelims/current-affairs/${m.id}`} className="ca__month is-live">
+          <Link key={m.id} to={`/essentials/current-affairs/${m.id}`} className="ca__month is-live">
             <b>{m.label}</b>
             <span>{m.live.items} items · {m.live.questions} questions</span>
           </Link>
@@ -114,7 +114,7 @@ function Month({ id }) {
     })).filter((g) => g.items.length)
   }, [data, subject, query, mustOnly])
 
-  if (error) return <div className="page"><p className="empty">This month could not be loaded. <Link to="/prelims/current-affairs">See all months</Link>.</p></div>
+  if (error) return <div className="page"><p className="empty">This month could not be loaded. <Link to="/essentials/current-affairs">See all months</Link>.</p></div>
   if (!data) return <div className="page"><Spinner label="Loading current affairs…" /></div>
 
   const counts = Object.fromEntries(CA_SUBJECTS.map((g) => [g.id, data.items.filter((it) => groupOf(it.subject).id === g.id).length]))
@@ -124,7 +124,7 @@ function Month({ id }) {
   return (
     <div className="page ca">
       <section className="hero hero--sm">
-        <p className="eyebrow"><Link to="/prelims/current-affairs">Current affairs</Link> · {data.year}</p>
+        <p className="eyebrow"><Link to="/essentials/current-affairs">Current affairs</Link> · {data.year}</p>
         <h1 className="display">{data.label}</h1>
         <p className="lede">{data.items.length} news items that matter for Prelims, each with the static concept behind it and the facts most likely to be asked, plus {data.questions.length} practice questions.</p>
         <p className="ca__progress"><span style={{ width: `${(doneHere / data.items.length) * 100}%` }} /><em>{doneHere} of {data.items.length} revised</em></p>

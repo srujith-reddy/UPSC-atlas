@@ -4535,6 +4535,15 @@ html.pl-locked { overflow: hidden; } /* on html: body is height 100%, so locking
     var(--k3);
 }
 
+/* Current affairs (Essentials card): lines of a news page */
+.essentials .atlas-card--ca .atlas-card__art {
+  background:
+    linear-gradient(var(--accent-2), var(--accent-2)) 18% 26% / 40% 6px no-repeat,
+    repeating-linear-gradient(to bottom, var(--line-2) 0 3px, transparent 3px 14px) 18% 78% / 64% 46% no-repeat,
+    linear-gradient(var(--line-2), var(--line-2)) 82% 26% / 18% 6px no-repeat,
+    var(--k3);
+}
+
 
 /* Home: study groups banner */
 .home-groups { display: flex; align-items: center; gap: 16px; margin: 20px 0 8px; padding: 16px 20px; border-radius: 14px; border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line-2)); background: linear-gradient(100deg, color-mix(in srgb, var(--accent) 14%, var(--surface)), var(--surface) 70%); transition: border-color 0.15s, transform 0.15s; }

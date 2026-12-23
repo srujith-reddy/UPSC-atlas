@@ -61,6 +61,14 @@ export default function Essentials() {
             <span className="pill pill--live">Open</span>
           </div>
         </Link>
+        <Link to="/essentials/current-affairs" className="atlas-card atlas-card--ca">
+          <div className="atlas-card__art" aria-hidden />
+          <div className="atlas-card__body">
+            <h2>Current Affairs</h2>
+            <p>Month by month for Prelims 2027: what happened, the static concept behind it and the facts likely to be asked, with Prelims-style practice questions. January 2026 is out.</p>
+            <span className="pill pill--live">Open</span>
+          </div>
+        </Link>
       </section>
     </div>
   )

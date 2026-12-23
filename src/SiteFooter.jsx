@@ -4,7 +4,7 @@ import { startTour } from './tour/Tour.jsx'
 
 const COLUMNS = [
   { title: 'Prelims', links: [['/prelims/syllabus', 'Syllabus'], ['/prelims/planner', 'Syllabus tracker'], ['/prelims/pyq', 'Previous year questions'], ['/prelims/active-recall', 'Active Recall'], ['/prelims/practice', 'Practice games']] },
-  { title: 'Essentials', links: [['/essentials/maps/india', 'India Atlas'], ['/essentials/maps/world', 'World Atlas'], ['/essentials/timeline', 'History timeline']] },
+  { title: 'Essentials', links: [['/essentials/maps/india', 'India Atlas'], ['/essentials/maps/world', 'World Atlas'], ['/essentials/timeline', 'History timeline'], ['/essentials/current-affairs', 'Current affairs']] },
   { title: 'UPSCAtlas', links: [['/about', 'About'], ['/account', 'My progress'], ['/mains', 'Mains PYQs']] },
 ]
 
