@@ -569,6 +569,18 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
               <div className="pyqx__row pyqx__row--years">
                 <span className="pyqx__label" id="pyq-years">Year</span>
                 <div className="pyqx__decades" role="group" aria-labelledby="pyq-years">
+                  <div className="pyqx__allyears">
+                    {(() => {
+                      const allOn = years.length > 0 && allYears.every((year) => years.includes(year))
+                      return (
+                        <button type="button" className="pchip" aria-pressed={allOn}
+                          title={allOn ? 'Clear the year selection' : 'Select every year at once'}
+                          onClick={() => updateFilters({ years: allOn ? [] : [...allYears] })}>
+                          All years ({span})
+                        </button>
+                      )
+                    })()}
+                  </div>
                   {decades.map(({ decade, years: list }) => (
                     <div className="pyqx__decade" key={decade}>
                       <span className="pyqx__decade-label">{decade}s</span>
