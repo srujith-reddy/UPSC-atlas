@@ -61,7 +61,6 @@ const rows = gs.map((q) => {
   }
 })
 const recent = rows.filter((r) => r.year >= 2011)
-const older = rows.filter((r) => r.year >= 1995 && r.year <= 2010)
 
 function summary(list) {
   const s = { total: list.length, n: {}, hook: {}, k: {}, d: {}, sc: {}, format: {} }
@@ -103,7 +102,6 @@ const subjects = subjectIds.map((id) => {
         yearsAsked: yearsAsked.length, last: yearsAsked.at(-1),
         recent5: ml.filter((r) => r.year >= 2022).length,
         nShare: summary(ml).n,
-        older: older.filter((r) => r.micro === mid).length,
       }
     }).sort((a, b) => b.total - a.total)
     return {
@@ -114,7 +112,6 @@ const subjects = subjectIds.map((id) => {
   }).sort((a, b) => b.total - a.total)
   return {
     id, label: labels.get(id) ?? id, total: list.length, byYear, byPeriod,
-    older: older.filter((r) => r.subject === id).length,
     ...summary(list), topics,
     nByPeriod: Object.fromEntries(PERIODS.map((p) => [p.id, summary(list.filter((r) => periodOf(r.year) === p.id)).n])),
   }
@@ -133,21 +130,6 @@ for (const key of Object.keys(hookExamples)) {
   hookExamples[key] = hookExamples[key].sort((a, b) => b.year - a.year || a.num - b.num).filter((q) => (perYear[q.year] = (perYear[q.year] ?? 0) + 1) <= 2).slice(0, 12)
 }
 
-// micro-topics UPSC asked often before 2011 but rarely since
-const dormant = [...microParent.keys()].map((mid) => ({
-  id: mid, label: labels.get(mid), subject: microParent.get(mid).subject,
-  older: older.filter((r) => r.micro === mid).length,
-  recent: recent.filter((r) => r.micro === mid).length,
-  last: recent.filter((r) => r.micro === mid).map((r) => r.year).sort().at(-1) ?? null,
-})).filter((m) => m.subject !== 'gs/before-csat' && m.older >= 4 && m.recent <= 2).sort((a, b) => b.older - a.older).slice(0, 24)
-
-// long view: subject shares 1995–2010 vs 2011–26
-const longView = subjectIds.concat(['gs/before-csat']).map((id) => ({
-  id, label: id === 'gs/before-csat' ? 'Mental ability (pre-CSAT)' : labels.get(id) ?? id,
-  older: older.filter((r) => r.subject === id).length,
-  recent: recent.filter((r) => r.subject === id).length,
-}))
-
 // CSAT
 const csatYears = YEARS.map((year) => {
   const list = csat.filter((q) => q.year === year)
@@ -162,15 +144,12 @@ const out = {
   generated: new Date().toISOString().slice(0, 10),
   years: YEARS,
   periods: PERIODS,
-  totals: { recent: recent.length, older: older.length, labelled: recent.filter((r) => r.n).length },
+  totals: { recent: recent.length, labelled: recent.filter((r) => r.n).length },
   overall: summary(recent),
-  olderOverall: summary(older),
   byPeriod: Object.fromEntries(PERIODS.map((p) => [p.id, summary(recent.filter((r) => periodOf(r.year) === p.id))])),
   yearly: years,
   subjects,
   hookExamples,
-  dormant,
-  longView,
   csat: {
     years: csatYears,
     topics: Object.entries(csatTopics).sort((a, b) => b[1] - a[1]).map(([t, c]) => ({ t, c })),
@@ -184,4 +163,4 @@ const out = {
 }
 
 writeFileSync(new URL('prelims-analysis.json', dir), JSON.stringify(out))
-console.log(`prelims-analysis.json: ${recent.length} questions 2011–26 (${out.totals.labelled} labelled), ${older.length} from 1995–2010`)
+console.log(`prelims-analysis.json: ${recent.length} questions 2011–26 (${out.totals.labelled} labelled)`)

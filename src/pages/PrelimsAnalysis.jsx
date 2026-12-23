@@ -111,7 +111,6 @@ const PYQ_SUBJECT = {
 
 // ---------- small helpers ----------
 const pct = (n, total) => (total ? Math.round((n / total) * 100) : 0)
-const pct1 = (n, total) => (total ? ((n / total) * 100).toFixed(1) : '0')
 const sum = (obj = {}) => Object.values(obj).reduce((a, b) => a + b, 0)
 const per = (n, papers) => (papers ? n / papers : 0)
 const fmt1 = (x) => (Math.round(x * 10) / 10).toString()
@@ -401,7 +400,6 @@ export default function PrelimsAnalysis() {
   const firstHowMany = d.yearly.find((y) => (y.format.howmany ?? 0) > 0)?.year
   const peakHowMany = d.yearly.reduce((m, y) => ((y.format.howmany ?? 0) > (m.format.howmany ?? 0) ? y : m), d.yearly[0])
   const last = d.yearly.at(-1)
-  const olderTotalNoMa = d.longView.filter((r) => r.id !== 'gs/before-csat').reduce((s, r) => s + r.older, 0)
 
   const TOC = [
     ['overview', 'Overview'], ['weightage', 'Subject weightage'], ['shift', 'What changed'], ['nature', 'Static vs current'],
@@ -414,7 +412,7 @@ export default function PrelimsAnalysis() {
       <section className="hero hero--sm">
         <p className="eyebrow">Prelims · PYQ analysis</p>
         <h1 className="display">What UPSC Prelims actually asks <span className="muted">2011–2026</span></h1>
-        <p className="lede">Every GS Paper I question of the last 16 papers ({d.totals.recent.toLocaleString('en-IN')} questions), read one by one: subject, micro-topic, whether it is static or current, what news it came from, how deep it goes and how it is framed. The {d.totals.older.toLocaleString('en-IN')} questions of 1995–2010 are used as the long view.</p>
+        <p className="lede">Every GS Paper I question of the last 16 papers ({d.totals.recent.toLocaleString('en-IN')} questions), read one by one: subject, micro-topic, whether it is static or current, what news it came from, how deep it goes and how it is framed.</p>
       </section>
 
       <ul className="pa__toc">{TOC.map(([id, label]) => <li key={id}><a href={`#${id}`}>{label}</a></li>)}</ul>
@@ -469,24 +467,16 @@ export default function PrelimsAnalysis() {
       <section className="pa__section" id="shift">
         <h2>What changed: early CSAT era vs the last six papers</h2>
         <p className="pa__sub">Average questions per paper in {p1.label} against {p3.label}. Green numbers grew, red shrank.</p>
-        <div className="pa__grid2">
-          <div className="pa__card">
-            <h3>{p1.label} → {p3.label}</h3>
-            <p className="pa__note">Questions per paper</p>
-            <Dumbbell from={p1.label} to={p3.label} max={22} tipBind={tipBind}
-              rows={[...d.subjects].map((s) => ({ id: s.id, label: s.label, a: per(s.byPeriod.p1, papersIn(p1)), b: per(s.byPeriod.p3, papersIn(p3)) })).sort((a, b) => (b.b - b.a) - (a.b - a.a))} />
-            <DataTable caption="Questions per paper by period" head={['Subject', p1.label, p2.label, p3.label]}
-              rows={d.subjects.map((s) => [s.label, fmt1(per(s.byPeriod.p1, papersIn(p1))), fmt1(per(s.byPeriod.p2, papersIn(p2))), fmt1(per(s.byPeriod.p3, papersIn(p3)))])} />
-          </div>
-          <div className="pa__card">
-            <h3>The long view: 1995–2010 → 2011–2026</h3>
-            <p className="pa__note">Share of the paper, %; the change is in percentage points. Before 2011 the single GS paper also had mental-ability questions (now in CSAT), left out here so the shares compare.</p>
-            <Dumbbell from="1995–2010" to="2011–26" max={20} unit=" pts" tipBind={tipBind}
-              rows={d.longView.filter((r) => r.id !== 'gs/before-csat' && r.id !== 'gs/misc').map((r) => ({ id: r.id, label: r.label, a: (r.older / olderTotalNoMa) * 100, b: (r.recent / d.totals.recent) * 100 })).sort((a, b) => (b.b - b.a) - (a.b - a.a))} />
-          </div>
+        <div className="pa__card">
+          <h3>{p1.label} → {p3.label}</h3>
+          <p className="pa__note">Questions per paper</p>
+          <Dumbbell from={p1.label} to={p3.label} max={22} tipBind={tipBind}
+            rows={[...d.subjects].map((s) => ({ id: s.id, label: s.label, a: per(s.byPeriod.p1, papersIn(p1)), b: per(s.byPeriod.p3, papersIn(p3)) })).sort((a, b) => (b.b - b.a) - (a.b - a.a))} />
+          <DataTable caption="Questions per paper by period" head={['Subject', p1.label, p2.label, p3.label]}
+            rows={d.subjects.map((s) => [s.label, fmt1(per(s.byPeriod.p1, papersIn(p1))), fmt1(per(s.byPeriod.p2, papersIn(p2))), fmt1(per(s.byPeriod.p3, papersIn(p3)))])} />
         </div>
         <div className="pa__card pa__prose">
-          <p><b>The big movers.</b> Environment is the story of the CSAT era: about {pct1(d.longView.find((r) => r.id === 'gs/environment').older, olderTotalNoMa)}% of the paper before 2011, about 16% since, though it is being trimmed back now. Polity, economics and governance also took a larger share. Science and technology, geography, international relations and modern history all hold a smaller share than before 2011, when school physics and chemistry, “persons in the news” and world affairs were common. Within the CSAT era, though, international relations and science have been rising again, and geography came back after halving in 2016–20.</p>
+          <p><b>The big movers.</b> Environment is the story of the CSAT era, at about 16% of the paper since 2011, though it is being trimmed back now. International relations and science and technology have been rising, and geography came back after halving in 2016–20.</p>
           <p><b>The slow ones.</b> Polity and economics hardly move year to year on average, which makes them the safest place to put study hours. History in total ({['gs/ancient-history', 'gs/medieval-history', 'gs/modern-history', 'gs/art-culture'].map((id) => d.subjects.find((s) => s.id === id)?.total ?? 0).reduce((a, b) => a + b, 0)} questions since 2011) is steady, but the mix moved from modern to ancient.</p>
         </div>
       </section>
@@ -563,7 +553,7 @@ export default function PrelimsAnalysis() {
         <p className="pa__sub">The framing, the depth of knowledge needed and the kind of thinking each question tests.</p>
         <div className="pa__card">
           <h3>Question format</h3>
-          <p className="pa__note">Share of each paper. Before 2011, {pct(d.olderOverall.format.direct ?? 0, d.olderOverall.total)}% of questions were direct and {d.olderOverall.format.assertion ?? 0} were Assertion–Reason, a format UPSC dropped in 2011; Statement I / II is its successor.</p>
+          <p className="pa__note">Share of each paper.</p>
           <StackCols tipBind={tipBind} series={FORMATS} rows={d.yearly.map((y) => ({ key: y.year, label: String(y.year), short: `’${String(y.year).slice(2)}`, values: Object.fromEntries(FORMATS.map((f) => [f.id, formatCount(y.format, f)])) }))} />
         </div>
         <div className="pa__grid2">
@@ -605,20 +595,20 @@ export default function PrelimsAnalysis() {
             ))}
           </div>
           <p className="pa__note" style={{ marginBottom: 10 }}>
-            {curSubject.label}: {curSubject.total} questions since 2011 ({fmt1(curSubject.total / 16)} a paper), {curSubject.older} in 1995–2010. {share(curSubject, 'S')}% static, {share(curSubject, 'D')}% static + news hook, {share(curSubject, 'C')}% current affairs.
+            {curSubject.label}: {curSubject.total} questions since 2011 ({fmt1(curSubject.total / 16)} a paper). {share(curSubject, 'S')}% static, {share(curSubject, 'D')}% static + news hook, {share(curSubject, 'C')}% current affairs.
             {' '}<Link to={`/prelims/pyq/questions?paper=gs&subject=${encodeURIComponent(PYQ_SUBJECT[curSubject.id] ?? '')}`}>Practise {PYQ_SUBJECT[curSubject.id] ?? 'these'} PYQs</Link>
           </p>
           <Legend series={[...NATURE]} />
           <div className="pa__table-wrap">
             <table className="pa__table">
               <thead>
-                <tr><th>Micro-topic</th><th className="num">Since 2011</th><th>2011 → 2026</th><th className="num">Years</th><th className="num">Last</th><th>Static / news</th><th className="num">1995–2010</th><th>Trend</th></tr>
+                <tr><th>Micro-topic</th><th className="num">Since 2011</th><th>2011 → 2026</th><th className="num">Years</th><th className="num">Last</th><th>Static / news</th><th>Trend</th></tr>
               </thead>
               <tbody>
                 {curSubject.topics.map((t) => (
                   <Fragment key={t.id}>
                     <tr>
-                      <td colSpan={8} style={{ fontWeight: 600, background: 'var(--surface)' }}>{t.label} <span className="pa__muted" style={{ fontWeight: 400 }}>· {t.total} questions · {d.periods.map((p) => `${p.label}: ${t.byPeriod[p.id]}`).join(' · ')}</span></td>
+                      <td colSpan={7} style={{ fontWeight: 600, background: 'var(--surface)' }}>{t.label} <span className="pa__muted" style={{ fontWeight: 400 }}>· {t.total} questions · {d.periods.map((p) => `${p.label}: ${t.byPeriod[p.id]}`).join(' · ')}</span></td>
                     </tr>
                     {t.micro.map((m) => {
                       const st = microStatus(m)
@@ -630,7 +620,6 @@ export default function PrelimsAnalysis() {
                           <td className="num">{m.yearsAsked}</td>
                           <td className="num">{m.last}</td>
                           <td><NatureSplit n={m.nShare} /></td>
-                          <td className="num pa__muted">{m.older}</td>
                           <td>{st && <span className={`pa__tag ${st.id === 'hot' ? 'is-hot' : st.id === 'due' ? 'is-due' : ''}`}>{st.label}</span>}</td>
                         </tr>
                       )
@@ -656,7 +645,7 @@ export default function PrelimsAnalysis() {
 
       {/* ---------------- trend ---------------- */}
       <section className="pa__section" id="trend">
-        <h2>Rising, quiet and forgotten</h2>
+        <h2>Rising and quiet</h2>
         <div className="pa__grid2">
           <div className="pa__card">
             <h3>Rising since 2022</h3>
@@ -668,17 +657,6 @@ export default function PrelimsAnalysis() {
             <p className="pa__note">Questions since 2011 · regular once, but not asked since the year shown. Quiet topics often return.</p>
             <Bars className="pa__bars--val" tipBind={tipBind} color="var(--pa-s4)" items={quiet.map((m) => ({ key: m.id, label: m.label, value: m.total, display: `${m.total} · last ${m.last}`, tip: <><b>{m.label}</b>{m.subject}<br />{m.total} questions in {m.yearsAsked} papers, last in {m.last}</> }))} />
           </div>
-        </div>
-        <div className="pa__card">
-          <h3>Big before 2011, almost gone since</h3>
-          <p className="pa__note">Micro-topics with 4 or more questions in 1995–2010 and at most 2 since</p>
-          <div className="pa__table-wrap">
-            <table className="pa__table">
-              <thead><tr><th>Micro-topic</th><th>Subject</th><th className="num">1995–2010</th><th className="num">Since 2011</th><th className="num">Last asked</th></tr></thead>
-              <tbody>{d.dormant.map((m) => <tr key={m.id}><td>{m.label}</td><td className="pa__muted">{d.subjects.find((s) => s.id === m.subject)?.label ?? m.subject}</td><td className="num">{m.older}</td><td className="num">{m.recent}</td><td className="num">{m.last ?? '–'}</td></tr>)}</tbody>
-            </table>
-          </div>
-          <p className="pa__note" style={{ marginTop: 10 }}>“Persons in the news” was the most common current-affairs question before 2011 and has not been asked since. School physics and chemistry (planets, atoms, sound, electricity) have mostly given way to technology questions.</p>
         </div>
       </section>
 
@@ -749,7 +727,7 @@ export default function PrelimsAnalysis() {
       <section className="pa__section" id="method">
         <h2>How this was made</h2>
         <div className="pa__card pa__method">
-          <p>Every GS Paper I question from 2011 to 2026 (16 papers × 100) and 1995 to 2010 is tagged on UPSCAtlas with a subject, topic and micro-topic; those tags drive the weightage, micro-topic and trend charts. Each question was also read and labelled for its nature (static, static with a news hook, or current affairs), the type of news behind it, the depth of knowledge needed, what it tests and whether it is about India or the world. For 2011–2026 two separate readings were made and a third settled the {pct(337, 1600)}% of questions where they disagreed; these labels involve judgement, so treat small differences between years with care. Question formats are detected from the wording.</p>
+          <p>Every GS Paper I question from 2011 to 2026 (16 papers × 100) is tagged on UPSCAtlas with a subject, topic and micro-topic; those tags drive the weightage, micro-topic and trend charts. Each question was also read and labelled for its nature (static, static with a news hook, or current affairs), the type of news behind it, the depth of knowledge needed, what it tests and whether it is about India or the world. For 2011–2026 two separate readings were made and a third settled the {pct(337, 1600)}% of questions where they disagreed; these labels involve judgement, so treat small differences between years with care. Question formats are detected from the wording.</p>
           <p>Counts can differ by a few from other analyses because some questions span two subjects and each is counted once, under its main subject. <Link to="/prelims/pyq">Browse and practise all the PYQs</Link> or see <Link to="/prelims/tricks">which elimination tricks work</Link>.</p>
         </div>
       </section>
