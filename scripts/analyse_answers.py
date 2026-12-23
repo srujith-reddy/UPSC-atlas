@@ -166,6 +166,7 @@ howmany_out = {
 # --------------------------------------------------------------------- 4. Statement-I / II
 SI = collections.Counter()
 SI3 = collections.Counter()
+SI_YEAR = collections.defaultdict(collections.Counter)   # two-statement form, year by year: the favourite answer changes
 si_years = collections.Counter()
 for q in qs:
     low = q['stem'].lower()
@@ -189,15 +190,21 @@ for q in qs:
     if o.startswith('both statement i and statement ii are correct'):
         if re.search(r'does not explain|is not the correct explanation|not explain', o):
             SI['Both correct, II does not explain I'] += 1
+            SI_YEAR[q['year']]['Both correct, II does not explain I'] += 1
         else:
             SI['Both correct, II explains I'] += 1
+            SI_YEAR[q['year']]['Both correct, II explains I'] += 1
     elif 'statement i is correct but statement ii is incorrect' in o:
         SI['I correct, II incorrect'] += 1
+        SI_YEAR[q['year']]['I correct, II incorrect'] += 1
     elif 'statement i is incorrect but statement ii is correct' in o:
         SI['I incorrect, II correct'] += 1
+        SI_YEAR[q['year']]['I incorrect, II correct'] += 1
     else:
         SI['Other'] += 1
     si_years[q['year']] += 1
+
+SI_ORDER = ['Both correct, II explains I', 'Both correct, II does not explain I', 'I correct, II incorrect', 'I incorrect, II correct']
 
 # --------------------------------------------------------------------- 5. formats by year
 fmt_year = {y: collections.Counter(F[q['id']] for q in qs if q['year'] == y) for y in years}
@@ -266,7 +273,8 @@ out = {
     'all_position': [{'letter': x, 'offered': allpos[x][0], 'right': allpos[x][1], 'rate': pct(allpos[x][1], allpos[x][0])} for x in L],
     'howmany': howmany_out,
     'statement_i_ii': {'two': [[k, v] for k, v in SI.most_common()], 'three': [[k, v] for k, v in SI3.most_common()],
-                       'by_year': [[y, si_years[y]] for y in sorted(si_years)]},
+                       'by_year': [[y, si_years[y]] for y in sorted(si_years)],
+                       'two_by_year': [{'year': y, 'n': [SI_YEAR[y][k] for k in SI_ORDER]} for y in sorted(SI_YEAR)], 'two_order': SI_ORDER},
     'formats_by_year': [{'year': y, **{f: fmt_year[y][f] for f in ('single', 'statements', 'pairs', 'how-many', 'statement-i-ii')}} for y in years],
 }
 json.dump(out, open('public/data/pyq/answer-patterns.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))

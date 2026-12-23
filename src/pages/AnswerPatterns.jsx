@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { Fragment, useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { pyqQuestionLink } from '../pyqLinks.js'
 import Spinner from '../Spinner.jsx'
@@ -171,6 +171,7 @@ export default function AnswerPatterns() {
             <WinRows rows={si.three.map(([option, right]) => ({ option: arLabel(option), right, offered: sum(si.three.map((x) => x[1])), rate: pct(right, sum(si.three.map((x) => x[1]))) }))} />
           </>
         )}
+        {si.two_by_year?.length > 1 && <SiByYear si={si} latest={d.meta.years[1]} />}
       </section>
 
       {/* ------------------------------------------------------------ formats */}
@@ -308,12 +309,37 @@ function SubjectLetters({ letters }) {
   )
 }
 
-function Heatmap({ rows, total, share }) {
+// Assertion-Reason (two statements), year by year: which answer UPSC favoured has changed
+const SI_SHORT = {
+  'Both correct, II explains I': 'Both right, explains', 'Both correct, II does not explain I': 'Both right, doesn’t explain',
+  'I correct, II incorrect': 'Assertion right, reason wrong', 'I incorrect, II correct': 'Assertion wrong, reason right',
+}
+function SiByYear({ si, latest }) {
+  const rows = si.two_by_year
+  const top = (r) => si.two_order[r.n.indexOf(Math.max(...r.n))]
+  const last = rows[rows.length - 1]
+  return (
+    <>
+      <h3 className="ap__h3">Year by year (two statements)</h3>
+      <Heatmap rows={rows.map((r) => ({ label: `${r.year} (${sum(r.n)})`, n: r.n }))} cols={si.two_order.map((k) => SI_SHORT[k] || k)} />
+      <Takeaway>
+        The favourite answer has kept changing:{' '}
+        {rows.map((r, k) => (
+          <Fragment key={r.year}>{k > 0 && (k === rows.length - 1 ? ', then ' : ', ')}“{(SI_SHORT[top(r)] || top(r)).toLowerCase()}” in {r.year} ({Math.max(...r.n)} of {sum(r.n)})</Fragment>
+        ))}.
+        The one steady pattern: “both right, but the reason doesn’t explain” has almost never been the answer. With so few questions a year, don’t bet on any one year’s favourite.
+        {last.year < latest && <> There were none after {last.year}.</>}
+      </Takeaway>
+    </>
+  )
+}
+
+function Heatmap({ rows, total, share, cols }) {
   const all = total ? [...rows, { ...total, total: true }] : rows
   return (
     <div className="ap__heat" role="table">
       <div className="ap__heat-row ap__heat-row--head" role="row">
-        <span role="columnheader" />{LETTERS.map((l) => <span key={l} role="columnheader">({l})</span>)}
+        <span role="columnheader" />{(cols || LETTERS.map((l) => `(${l})`)).map((l) => <span key={l} role="columnheader">{l}</span>)}
       </div>
       {all.map((r) => {
         const t = sum(r.n)
@@ -326,7 +352,7 @@ function Heatmap({ rows, total, share }) {
               // shade from 18% share (lightest) to 36% (darkest)
               const a = Math.max(0, Math.min(1, (s - 0.16) / 0.2))
               return (
-                <span key={k} role="cell" className={v === m ? 'is-max' : ''} title={`${r.label}, (${LETTERS[k]}): ${v} of ${t} (${pct(v, t)}%)`}
+                <span key={k} role="cell" className={v === m ? 'is-max' : ''} title={`${r.label}, ${cols ? cols[k] : `(${LETTERS[k]})`}: ${v} of ${t} (${pct(v, t)}%)`}
                   style={{ background: `color-mix(in srgb, var(--ap-seq) ${Math.round(12 + a * 70)}%, transparent)` }}>
                   {share ? `${Math.round(100 * s)}%` : v}
                 </span>
