@@ -125,7 +125,7 @@ function SubjectRecall({ subject }) {
   useEffect(() => {
     if (!subject.file) return
     const controller = new AbortController()
-    fetch(subject.file, { signal: controller.signal }).then((response) => {
+    fetch(subject.file, { signal: controller.signal, cache: 'no-cache' }).then((response) => {
       if (!response.ok) throw new Error('Recall data unavailable')
       return response.json()
     }).then((data) => setResult(data)).catch(() => {
@@ -169,7 +169,7 @@ function RecallTopicSearch({ subject, chapters, onPick }) {
     if (subject || !searching || catalog) return
     const controller = new AbortController()
     Promise.all(SUBJECTS.filter((item) => item.file).map(async (item) => {
-      const response = await fetch(item.file, { signal: controller.signal })
+      const response = await fetch(item.file, { signal: controller.signal, cache: 'no-cache' })
       if (!response.ok) throw new Error('Recall topics unavailable')
       return { subject: item, chapters: (await response.json()).chapters }
     })).then((banks) => setCatalog({ banks })).catch(() => {
