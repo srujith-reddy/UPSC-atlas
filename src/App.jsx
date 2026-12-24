@@ -25,7 +25,7 @@ import { recordPage } from './recents.js'
 
 const {
   Pyq, ActiveRecall, Tricks, PrelimsAnalysis, CsatGuide, CsatLesson, Planner, Syllabus, PracticeHub, PolityPractice, MainsPage,
-  MapPractice, MapsPage, TimelinePage, EnvTimeline, ModernTimeline, DefencePage, NotesPage, GroupsPage, Account, About,
+  Geography, MapPractice, MapsPage, TimelinePage, EnvTimeline, ModernTimeline, DefencePage, NotesPage, GroupsPage, Account, About,
 } = Page
 
 // a dropdown item with a query (e.g. /mains?view=year) is current only when the URL's view matches too
@@ -176,7 +176,7 @@ const Pages = memo(function Pages({ shown, plain }) {
       <p className="sr-only" role="status">{heard}</p>
       <main className="main" id="main" tabIndex={-1} ref={box}>
         {/* Back sits at the top of the page, not in the navbar; full-screen tools keep their own controls */}
-        {pathname !== '/' && !plain && <div className="backrow"><BackButton pathname={pathname} /></div>}
+        {pathname !== '/' && pathname !== '/essentials/geography' && !plain && <div className="backrow"><BackButton pathname={pathname} /></div>}
         <Suspense fallback={<PageLoader label="Loading…" />}>
         <Routes>
           <Route path="/" element={<Home />} />
@@ -206,6 +206,7 @@ const Pages = memo(function Pages({ shown, plain }) {
           <Route path="/groups/:id" element={<GroupsPage view="group" />} />
           <Route path="/about" element={<About />} />
           <Route path="/mains" element={<MainsPage />} />
+          <Route path="/essentials/geography" element={<Geography />} />
           <Route path="/essentials" element={<Essentials />} />
           <Route path="/prelims/practice" element={<PracticeHub />} />
           <Route path="/prelims/practice/polity" element={<PolityPractice />} />

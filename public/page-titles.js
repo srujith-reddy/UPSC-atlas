@@ -30,6 +30,7 @@
     '/essentials/timeline': 'History Timeline · Ancient & Medieval',
     '/essentials/environment': 'Environment & Climate Conventions',
     '/essentials/modern-history': 'Modern India Timeline',
+    '/essentials/geography': 'Geography in 3D · Inside a volcano',
     '/essentials/defence': 'Defence Technology for UPSC Prelims',
   }
 

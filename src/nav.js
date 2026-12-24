@@ -18,6 +18,7 @@ export const NAV = [
     ['/prelims/syllabus?stage=mains', 'Mains syllabus', 'GS I–IV, Essay and Optional'],
   ] },
   { to: '/essentials', label: 'Essentials', hint: 'Maps, timelines, defence', items: [
+    ['/essentials/geography', 'Geography in 3D', 'Volcanoes, field notes and PYQs'],
     ['/essentials/maps/india', 'India Atlas', 'States, rivers, parks, passes'],
     ['/essentials/maps/world', 'World Atlas', 'Countries, straits, seas, places in news'],
     ['/essentials/timeline', 'Ancient & Medieval timeline', 'Kingdoms with maps'],

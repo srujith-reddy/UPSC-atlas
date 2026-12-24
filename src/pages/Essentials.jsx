@@ -19,6 +19,14 @@ export default function Essentials() {
         )}
       </section>
       <section className="atlas-grid">
+        <Link to="/essentials/geography" className="atlas-card">
+          <div className="atlas-card__art" style={{background:'center / cover url(/art/geography/volcano.webp)'}} />
+          <div className="atlas-card__body">
+            <h2>Geography in 3D</h2>
+            <p>Look inside a volcano, follow rising magma and test your understanding with real UPSC questions.</p>
+            <span className="pill pill--live">Explore</span>
+          </div>
+        </Link>
         <Link to="/essentials/maps" className="atlas-card atlas-card--india">
           <div className="atlas-card__art" aria-hidden>
             <img className="atlas-card__outline" src="/art/essentials-world.svg" alt="" />

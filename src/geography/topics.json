@@ -1,0 +1,862 @@
+{
+  "topics": [
+    {
+      "slug": "earth-and-universe",
+      "label": "The Universe and the Earth",
+      "units": [
+        {
+          "name": "Latitudes, longitudes and time",
+          "ids": [
+            "2025-A-076",
+            "2024-A-015",
+            "2019-A-020",
+            "2018-A-029",
+            "2009-archive-079",
+            "2008-archive-052",
+            "2008-archive-050",
+            "2007-archive-144",
+            "2006-archive-035",
+            "2003-archive-041",
+            "2003-archive-024",
+            "2001-archive-077",
+            "2000-archive-006",
+            "1999-archive-007",
+            "1999-archive-003",
+            "1998-archive-057",
+            "1997-archive-064",
+            "1995-archive-011",
+            "cse-1994-pyqp-94bdf40a9f22d7a6",
+            "cse-1994-pyqp-6cfe44a46a40836d"
+          ]
+        },
+        {
+          "name": "Earth's rotation, revolution and seasons",
+          "ids": [
+            "2025-A-033",
+            "2022-A-029",
+            "2013-A-014",
+            "2006-archive-037",
+            "cse-1993-pyqp-7b20d1ca32e54c95"
+          ]
+        },
+        {
+          "name": "Earth's interior and magnetism",
+          "ids": [
+            "2018-A-057",
+            "2009-archive-080",
+            "2005-archive-095",
+            "1997-archive-104"
+          ]
+        },
+        {
+          "name": "Solar system, planets and the Moon",
+          "ids": [
+            "2009-archive-006",
+            "2008-archive-082",
+            "2007-archive-137",
+            "2006-archive-018",
+            "2005-archive-032",
+            "2005-archive-031",
+            "2003-archive-126",
+            "2002-archive-128",
+            "2002-archive-027",
+            "1998-archive-105",
+            "1997-archive-070",
+            "1997-archive-061",
+            "1996-archive-126",
+            "cse-1993-pyqp-b607b67b09b97f49",
+            "cse-1993-pyqp-217e80f4128de62c"
+          ]
+        },
+        {
+          "name": "Stars, galaxies and the universe",
+          "ids": [
+            "2025-A-077",
+            "2012-A-085",
+            "2012-A-063",
+            "2008-archive-047",
+            "2001-archive-072",
+            "1999-archive-110",
+            "1998-archive-115",
+            "1997-archive-068"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "geomorphology",
+      "label": "Geomorphology",
+      "units": [
+        {
+          "name": "Plate tectonics and continental drift",
+          "ids": [
+            "2025-A-025",
+            "2013-A-018",
+            "1995-archive-067"
+          ]
+        },
+        {
+          "name": "Earthquakes, volcanoes and tsunamis",
+          "ids": [
+            "2026-A-031",
+            "2024-A-003",
+            "2006-archive-087",
+            "2005-archive-026",
+            "2004-archive-087",
+            "2001-archive-062",
+            "2001-archive-059",
+            "2001-archive-055"
+          ]
+        },
+        {
+          "name": "Rocks and rock cycle",
+          "ids": [
+            "2025-A-028",
+            "2024-A-007",
+            "2001-archive-122",
+            "2001-archive-088"
+          ]
+        },
+        {
+          "name": "Weathering, erosion and landforms",
+          "ids": [
+            "2012-A-048"
+          ]
+        },
+        {
+          "name": "Mountains, plateaus and plains",
+          "ids": [
+            "2024-A-010",
+            "2022-A-025",
+            "1995-archive-093",
+            "1995-archive-083"
+          ]
+        },
+        {
+          "name": "Geomorphic processes and concepts",
+          "ids": [
+            "2023-A-065",
+            "2023-A-005",
+            "1995-archive-045",
+            "1995-archive-015"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "climatology",
+      "label": "Climatology",
+      "units": [
+        {
+          "name": "El Niño, La Niña and the Indian Ocean Dipole",
+          "ids": [
+            "2017-A-066",
+            "2010-archive-004",
+            "2002-archive-012",
+            "1998-archive-022"
+          ]
+        },
+        {
+          "name": "Indian monsoon and climate of India",
+          "ids": [
+            "2026-A-033",
+            "2015-A-080",
+            "2014-A-043",
+            "2012-A-088",
+            "2004-archive-068",
+            "2002-archive-101",
+            "1996-archive-045",
+            "1995-archive-007"
+          ]
+        },
+        {
+          "name": "Atmosphere: composition and layers",
+          "ids": [
+            "2024-A-002",
+            "2011-A-095",
+            "2011-A-027",
+            "2004-archive-071",
+            "1998-archive-109",
+            "1996-archive-036"
+          ]
+        },
+        {
+          "name": "Insolation, heat budget and temperature",
+          "ids": [
+            "2025-A-029",
+            "2025-A-027",
+            "2024-A-004",
+            "2024-A-001",
+            "2023-A-064",
+            "2023-A-063",
+            "2023-A-062",
+            "2022-A-081",
+            "2020-A-099",
+            "2019-A-044",
+            "2013-A-060",
+            "2012-A-049",
+            "2010-archive-074",
+            "2008-archive-044",
+            "2002-archive-136",
+            "2001-archive-111",
+            "2001-archive-079",
+            "1997-archive-010",
+            "1995-archive-071",
+            "cse-1994-pyqp-a2ad9bb8e8ba0050",
+            "cse-1993-pyqp-e9e16cc887f177fc",
+            "cse-1993-pyqp-aa6914512be5fe75"
+          ]
+        },
+        {
+          "name": "Pressure belts and winds",
+          "ids": [
+            "2025-A-026",
+            "2024-A-014",
+            "2015-A-066",
+            "2015-A-005",
+            "2011-A-094",
+            "2011-A-089",
+            "2010-archive-107",
+            "2009-archive-083",
+            "2007-archive-039",
+            "2006-archive-059",
+            "2005-archive-035",
+            "2002-archive-149",
+            "2002-archive-146",
+            "2001-archive-112",
+            "2001-archive-027",
+            "2000-archive-042",
+            "1995-archive-053",
+            "cse-1994-pyqp-31766d9c893654cf"
+          ]
+        },
+        {
+          "name": "Humidity, clouds and precipitation",
+          "ids": [
+            "2024-A-013",
+            "2021-A-061",
+            "2021-A-060",
+            "2013-A-072",
+            "2013-A-065",
+            "2012-A-089",
+            "2005-archive-012",
+            "2004-archive-064",
+            "2003-archive-113",
+            "2003-archive-109",
+            "2002-archive-009",
+            "1996-archive-042",
+            "1995-archive-019",
+            "cse-1993-pyqp-fec357269c68276b",
+            "cse-1993-pyqp-c493de529c0a50b8",
+            "cse-1993-pyqp-44f2c3a49292c52a"
+          ]
+        },
+        {
+          "name": "Air masses, fronts and cyclones",
+          "ids": [
+            "2009-archive-037",
+            "2005-archive-053",
+            "1999-archive-025"
+          ]
+        },
+        {
+          "name": "Climatic regions and biomes of the world",
+          "ids": [
+            "2022-A-077",
+            "2015-A-073",
+            "2010-archive-096",
+            "2010-archive-001",
+            "2003-archive-110",
+            "2002-archive-125",
+            "2001-archive-014",
+            "1999-archive-029",
+            "1998-archive-055",
+            "1997-archive-082"
+          ]
+        },
+        {
+          "name": "Weather and climate: other concepts",
+          "ids": [
+            "2026-A-084",
+            "2024-A-012",
+            "2000-archive-014",
+            "1997-archive-087",
+            "1997-archive-003"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "oceanography",
+      "label": "Oceanography",
+      "units": [
+        {
+          "name": "Ocean currents and upwelling",
+          "ids": [
+            "2015-A-014",
+            "2013-A-054",
+            "2012-A-045",
+            "2011-A-022",
+            "2002-archive-082",
+            "1999-archive-017",
+            "1997-archive-030"
+          ]
+        },
+        {
+          "name": "Tides and waves",
+          "ids": [
+            "2015-A-070",
+            "2004-archive-066",
+            "2001-archive-032",
+            "2000-archive-012",
+            "1999-archive-021"
+          ]
+        },
+        {
+          "name": "Ocean floor relief",
+          "ids": [
+            "2006-archive-026"
+          ]
+        },
+        {
+          "name": "Temperature and salinity of the oceans",
+          "ids": [
+            "2007-archive-046",
+            "1995-archive-022"
+          ]
+        },
+        {
+          "name": "Oceans and seas: other concepts",
+          "ids": [
+            "2021-A-058",
+            "2021-A-056",
+            "2020-A-093",
+            "2011-A-052",
+            "2010-archive-073"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "physical-india",
+      "label": "Physical Geography of India",
+      "units": [
+        {
+          "name": "The Himalayas and northern mountains",
+          "ids": [
+            "2010-archive-109",
+            "2003-archive-013",
+            "cse-1994-pyqp-5f194fefd421ecae"
+          ]
+        },
+        {
+          "name": "Mountain passes",
+          "ids": [
+            "2007-archive-111"
+          ]
+        },
+        {
+          "name": "Islands of India",
+          "ids": [
+            "1996-archive-048"
+          ]
+        },
+        {
+          "name": "Peninsular plateau, Ghats and hills",
+          "ids": [
+            "2026-A-034",
+            "2023-A-009",
+            "2014-A-048",
+            "2008-archive-023",
+            "2007-archive-081",
+            "2007-archive-048",
+            "2005-archive-029",
+            "2004-archive-061",
+            "2001-archive-049"
+          ]
+        },
+        {
+          "name": "Physiographic divisions and other features",
+          "ids": [
+            "2008-archive-142"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "drainage",
+      "label": "Rivers, Lakes and Drainage",
+      "units": [
+        {
+          "name": "Drainage patterns and river processes",
+          "ids": [
+            "2026-A-025",
+            "2000-archive-020",
+            "cse-1994-pyqp-20f4f298a983434d"
+          ]
+        },
+        {
+          "name": "Lakes, waterfalls and reservoirs",
+          "ids": [
+            "2024-A-009",
+            "2023-A-001",
+            "2019-A-042",
+            "2014-A-046",
+            "2010-archive-095",
+            "2008-archive-051",
+            "2005-archive-028",
+            "2004-archive-062",
+            "2003-archive-150"
+          ]
+        },
+        {
+          "name": "Rivers of the world",
+          "ids": [
+            "2011-A-097",
+            "2007-archive-040",
+            "2004-archive-019",
+            "1997-archive-019"
+          ]
+        },
+        {
+          "name": "Peninsular rivers",
+          "ids": [
+            "2022-A-024",
+            "2021-A-055",
+            "2019-A-023",
+            "2016-A-085",
+            "2015-A-036",
+            "2013-A-015",
+            "2010-archive-094",
+            "2008-archive-128",
+            "2008-archive-024",
+            "2007-archive-148",
+            "2007-archive-041",
+            "2006-archive-116",
+            "2005-archive-027",
+            "2004-archive-070",
+            "2003-archive-078",
+            "2002-archive-089",
+            "2000-archive-052",
+            "1998-archive-067",
+            "1997-archive-023",
+            "1996-archive-096",
+            "1996-archive-019"
+          ]
+        },
+        {
+          "name": "Himalayan rivers",
+          "ids": [
+            "2026-A-011",
+            "2024-A-006",
+            "2021-A-053",
+            "2019-A-038",
+            "2017-A-030",
+            "2016-A-028",
+            "2014-A-045",
+            "2010-archive-075",
+            "2009-archive-086",
+            "2009-archive-073",
+            "2008-archive-049",
+            "2006-archive-036",
+            "1997-archive-076",
+            "1997-archive-033"
+          ]
+        },
+        {
+          "name": "Rivers and drainage: other",
+          "ids": [
+            "2009-archive-111",
+            "2009-archive-088",
+            "2007-archive-001",
+            "2000-archive-087",
+            "1997-archive-038"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "population-settlement",
+      "label": "Population, Settlement and Society",
+      "units": [
+        {
+          "name": "Census, population and demography",
+          "ids": [
+            "2024-A-067",
+            "2024-A-041",
+            "2012-A-038",
+            "2009-archive-107",
+            "2009-archive-085",
+            "2008-archive-109",
+            "2008-archive-092",
+            "2008-archive-065",
+            "2008-archive-012",
+            "2007-archive-037",
+            "2006-archive-072",
+            "2005-archive-120",
+            "2005-archive-052",
+            "2005-archive-047",
+            "2004-archive-133",
+            "2003-archive-147",
+            "2003-archive-100",
+            "2003-archive-089",
+            "2003-archive-074",
+            "2002-archive-097",
+            "2001-archive-084",
+            "2001-archive-024",
+            "2001-archive-003",
+            "2000-archive-089",
+            "2000-archive-078",
+            "1999-archive-101",
+            "1999-archive-084",
+            "1999-archive-081",
+            "1999-archive-075",
+            "1998-archive-018",
+            "1997-archive-021",
+            "1997-archive-012",
+            "1997-archive-001",
+            "1996-archive-022",
+            "1996-archive-007",
+            "1995-archive-008",
+            "cse-1994-pyqp-a67456e1a4b955ab",
+            "cse-1993-pyqp-46728f7398a04234",
+            "cse-1993-pyqp-2e943399a2c9c9ec"
+          ]
+        },
+        {
+          "name": "Migration and urbanisation",
+          "ids": [
+            "2010-archive-068",
+            "2008-archive-097",
+            "2000-archive-077",
+            "2000-archive-055"
+          ]
+        },
+        {
+          "name": "Tribes and ethnic groups",
+          "ids": [
+            "2014-A-039",
+            "2013-A-073",
+            "2009-archive-126",
+            "2009-archive-099",
+            "2005-archive-087",
+            "2004-archive-014",
+            "2000-archive-076",
+            "1999-archive-082",
+            "1997-archive-057",
+            "1997-archive-011",
+            "1996-archive-024"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "economic-geography",
+      "label": "Economic Geography",
+      "units": [
+        {
+          "name": "Power plants and energy projects",
+          "ids": [
+            "2023-A-066",
+            "2012-A-084",
+            "2009-archive-064",
+            "2008-archive-072",
+            "2008-archive-053",
+            "2005-archive-116",
+            "2004-archive-042",
+            "2003-archive-142",
+            "1999-archive-064",
+            "1996-archive-054",
+            "1995-archive-025",
+            "cse-1993-pyqp-a009654eecdfb18e"
+          ]
+        },
+        {
+          "name": "Coal, petroleum and natural gas",
+          "ids": [
+            "2020-A-053",
+            "2019-A-048",
+            "2018-A-027",
+            "2016-A-074",
+            "2014-A-038",
+            "2013-A-063",
+            "2013-A-061",
+            "2011-A-031",
+            "2010-archive-092",
+            "2008-archive-040",
+            "2007-archive-014",
+            "2006-archive-112",
+            "2005-archive-061",
+            "2005-archive-036",
+            "1999-archive-124",
+            "1999-archive-040",
+            "1999-archive-016",
+            "1998-archive-075",
+            "cse-1993-pyqp-ce03c785b9643b55"
+          ]
+        },
+        {
+          "name": "Metallic and non-metallic minerals",
+          "ids": [
+            "2026-A-095",
+            "2025-A-081",
+            "2025-A-079",
+            "2025-A-006",
+            "2023-A-006",
+            "2022-A-028",
+            "2020-A-092",
+            "2019-A-062",
+            "2012-A-086",
+            "2010-archive-047",
+            "2009-archive-106",
+            "2009-archive-105",
+            "2008-archive-048",
+            "2007-archive-118",
+            "2007-archive-036",
+            "2006-archive-120",
+            "2006-archive-100",
+            "2004-archive-131",
+            "2001-archive-063",
+            "1999-archive-103",
+            "1999-archive-065",
+            "cse-1993-pyqp-b9bf2db137cdc2e2"
+          ]
+        },
+        {
+          "name": "Industries and industrial regions",
+          "ids": [
+            "2023-A-007",
+            "2010-archive-072",
+            "2005-archive-083",
+            "2002-archive-042",
+            "1998-archive-095",
+            "1997-archive-050"
+          ]
+        },
+        {
+          "name": "Transport, ports and trade routes",
+          "ids": [
+            "2000-archive-069",
+            "2000-archive-032",
+            "1995-archive-026"
+          ]
+        },
+        {
+          "name": "Agricultural geography",
+          "ids": [
+            "2023-A-004",
+            "2010-archive-133",
+            "2006-archive-021",
+            "2003-archive-103",
+            "2002-archive-003"
+          ]
+        },
+        {
+          "name": "Economic geography: other",
+          "ids": [
+            "2019-A-034",
+            "2005-archive-015",
+            "2002-archive-047",
+            "1995-archive-014"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "india-mapping",
+      "label": "Places in India",
+      "units": [
+        {
+          "name": "States, capitals and boundaries",
+          "ids": [
+            "2026-A-026",
+            "2007-archive-044",
+            "2006-archive-090",
+            "2006-archive-010",
+            "2005-archive-007",
+            "2004-archive-045",
+            "2003-archive-025"
+          ]
+        },
+        {
+          "name": "Location and west-to-east / north-to-south order",
+          "ids": [
+            "2012-A-043",
+            "2010-archive-111",
+            "2007-archive-042",
+            "2005-archive-059",
+            "2000-archive-038",
+            "1999-archive-085",
+            "1996-archive-052",
+            "cse-1993-pyqp-31847beaae8f4697"
+          ]
+        },
+        {
+          "name": "Places in India: other",
+          "ids": [
+            "2022-A-070",
+            "2022-A-030",
+            "2021-A-054",
+            "2020-A-096",
+            "2018-A-085",
+            "2018-A-077",
+            "2017-A-058",
+            "2017-A-049",
+            "2017-A-019",
+            "2016-A-094",
+            "2015-A-069",
+            "2015-A-015",
+            "2015-A-006",
+            "2014-A-009",
+            "2014-A-003",
+            "2011-A-098",
+            "2006-archive-031",
+            "2004-archive-021",
+            "2003-archive-021",
+            "2000-archive-074",
+            "1996-archive-084",
+            "1995-archive-072",
+            "cse-1993-pyqp-beaffc26838dde91"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "world-mapping",
+      "label": "Places in the World",
+      "units": [
+        {
+          "name": "Straits, seas, gulfs and canals",
+          "ids": [
+            "2026-A-039",
+            "2026-A-030",
+            "2024-A-089",
+            "2024-A-008",
+            "2022-A-026",
+            "2020-A-068",
+            "2019-A-036",
+            "2018-A-013",
+            "2017-A-054",
+            "2015-A-077",
+            "2014-A-051",
+            "2011-A-090",
+            "2010-archive-093",
+            "2008-archive-032",
+            "2007-archive-119",
+            "2007-archive-045",
+            "2005-archive-106",
+            "2004-archive-103",
+            "2003-archive-116",
+            "2002-archive-120",
+            "2001-archive-093",
+            "1997-archive-095"
+          ]
+        },
+        {
+          "name": "Lakes and rivers of the world",
+          "ids": [
+            "2025-A-023",
+            "2022-A-023",
+            "2021-A-062",
+            "2013-A-016",
+            "2009-archive-081",
+            "2006-archive-099",
+            "2000-archive-048"
+          ]
+        },
+        {
+          "name": "Islands and peninsulas",
+          "ids": [
+            "2002-archive-013",
+            "1997-archive-045",
+            "cse-1994-pyqp-35c5ec25bb2a5499"
+          ]
+        },
+        {
+          "name": "Countries, capitals and borders",
+          "ids": [
+            "2025-A-080",
+            "2025-A-022",
+            "2024-A-079",
+            "2023-A-061",
+            "2022-A-027",
+            "2009-archive-075",
+            "2009-archive-041",
+            "2008-archive-091",
+            "2008-archive-061",
+            "2006-archive-084",
+            "2006-archive-057",
+            "2006-archive-034",
+            "2006-archive-009",
+            "2005-archive-129",
+            "2005-archive-123",
+            "2005-archive-121",
+            "2005-archive-108",
+            "2005-archive-105",
+            "2005-archive-051",
+            "2005-archive-018",
+            "2004-archive-051",
+            "2003-archive-077",
+            "2003-archive-039",
+            "2001-archive-021",
+            "2000-archive-044",
+            "1996-archive-068",
+            "1996-archive-023",
+            "1995-archive-003"
+          ]
+        },
+        {
+          "name": "Places in the world: other",
+          "ids": [
+            "2024-A-016",
+            "2023-A-008",
+            "2017-A-098",
+            "2014-A-052",
+            "2013-A-003",
+            "2011-A-039",
+            "2009-archive-070",
+            "2007-archive-068",
+            "2006-archive-146",
+            "2005-archive-127",
+            "2005-archive-126",
+            "2005-archive-124",
+            "2005-archive-107",
+            "2004-archive-132",
+            "2004-archive-058",
+            "1999-archive-057",
+            "1999-archive-044",
+            "1997-archive-101",
+            "1997-archive-074",
+            "1996-archive-076",
+            "1996-archive-017",
+            "cse-1994-pyqp-b15ceabdfb77be31"
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "2024-A-003",
+      "stem": "Consider the following :\n1. Pyroclastic debris\n2. Ash and dust\n3. Nitrogen compounds\n4. Sulphur compounds\nHow many of the above are products of volcanic eruptions ?",
+      "options": [
+        "Only one",
+        "Only two",
+        "Only three",
+        "All four"
+      ],
+      "answer": "d"
+    },
+    {
+      "id": "2018-A-085",
+      "stem": "Consider the following statements :\n1. The Barren Island volcano is an active volcano located in the Indian territory.\n2. Barren Island lies about 140 km east of Great Nicobar.\n3. The last time the Barren Island volcano erupted was in 1991 and it has remained inactive since then.\nWhich of the statements given above is/are correct ?",
+      "options": [
+        "1 only",
+        "2 and 3",
+        "3 only",
+        "1 and 3"
+      ],
+      "answer": "a"
+    }
+  ]
+}
