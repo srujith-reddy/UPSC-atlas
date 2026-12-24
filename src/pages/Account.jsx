@@ -4,6 +4,7 @@ import { useAccount } from '../AccountContext.jsx'
 import { loadLeaderboard, loadMyActivity, loadMyCalendar, localActivity } from '../progress.js'
 import { ActivityPanel, toDays } from '../activity/ActivityCalendar.jsx'
 import { unsavedToday } from '../studyTime.js'
+import { groupProgress, myGroups } from '../groups/api.js'
 import { OPTIONAL_LITERATURES, OPTIONAL_SUBJECTS } from '../optionals.js'
 
 export default function Account() {
@@ -397,11 +398,28 @@ const BOARDS = [
   ['practice', 'Practice', 'points', '/prelims/practice', 'Points from map games and Polity Recall'],
 ]
 
+// what each board counts, from a group member's progress row (the same totals as the public boards)
+const GROUP_VALUE = {
+  pyq: (m) => Number(m.pyq) + Number(m.test_attempted),
+  recall: (m) => Number(m.recall),
+  practice: (m) => Number(m.points),
+}
+
+// a group's members ranked for one board: the top 20 and the user, equal totals sharing a rank
+function rankMembers(members, board) {
+  const list = members.map((m) => ({ id: m.user_id, name: m.name, is_me: m.is_me, value: GROUP_VALUE[board](m) }))
+    .filter((m) => m.value > 0).sort((a, b) => b.value - a.value)
+  return list.map((m) => ({ ...m, rank: list.findIndex((x) => x.value === m.value) + 1 })).filter((m) => m.rank <= 20 || m.is_me)
+}
+
 function Leaderboards() {
   const { user, setLeaderboardHidden } = useAccount()
   const [board, setBoard] = useState('pyq')
   const [rows, setRows] = useState({})
   const [failed, setFailed] = useState({})
+  const [groups, setGroups] = useState(null)   // the user's study groups; null until loaded (or if they can't be)
+  const [scope, setScope] = useState('all')    // 'all' or a group's id
+  const [members, setMembers] = useState({})   // group id -> its members' progress, or 'failed'
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState('')
   useEffect(() => {
@@ -412,8 +430,23 @@ function Leaderboards() {
       .catch(() => { if (active) setFailed((x) => ({ ...x, [board]: true })) })
     return () => { active = false }
   }, [board]) // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => {
+    let active = true
+    myGroups().then((g) => { if (active) setGroups(g || []) }).catch(() => {})
+    return () => { active = false }
+  }, [])
+  useEffect(() => {
+    if (scope === 'all' || (members[scope] && members[scope] !== 'failed')) return
+    let active = true
+    setMembers((x) => ({ ...x, [scope]: undefined }))
+    groupProgress(scope).then((m) => { if (active) setMembers((x) => ({ ...x, [scope]: m || [] })) })
+      .catch(() => { if (active) setMembers((x) => ({ ...x, [scope]: 'failed' })) })
+    return () => { active = false }
+  }, [scope]) // eslint-disable-line react-hooks/exhaustive-deps
   const [, label, unit, to, about] = BOARDS.find(([id]) => id === board)
-  const list = rows[board]
+  const group = scope === 'all' ? null : groups?.find((g) => g.id === scope)
+  const isFailed = group ? members[scope] === 'failed' : failed[board]
+  const list = !group ? rows[board] : Array.isArray(members[scope]) ? rankMembers(members[scope], board) : null
   async function toggleHidden() {
     setBusy(true); setError('')
     try { await setLeaderboardHidden(!user.leaderboardHidden); setRows({}); setFailed({}) } catch (e) { setError(e.message) }
@@ -428,21 +461,28 @@ function Leaderboards() {
           <span>Show me ({shortName(user.name)})</span>
         </label>
       </div>
+      {groups?.length > 0 && (
+        <div className="lb__scope" role="group" aria-label="Who to compare with">
+          {[{ id: 'all', name: 'Everyone' }, ...groups].map((g) => (
+            <button key={g.id} type="button" aria-pressed={scope === g.id} className={scope === g.id ? 'is-on' : ''} onClick={() => setScope(g.id)}>{g.name}</button>
+          ))}
+        </div>
+      )}
       <div className="lb__tabs" role="tablist" aria-label="Leaderboard">
         {BOARDS.map(([id, name]) => (
           <button key={id} type="button" role="tab" aria-selected={board === id} className={board === id ? 'is-on' : ''} onClick={() => setBoard(id)}>{name}</button>
         ))}
       </div>
-      <p className="lb__about">{about}</p>
+      <p className="lb__about">{about}{group && <> · <Link to={`/groups/${group.id}`}>Open group</Link></>}</p>
       {error && <p className="auth__msg auth__msg--error" role="alert">{error}</p>}
-      {failed[board] ? <p className="dash__empty">Leaderboards are not available yet. Your own counts above are still kept.</p>
+      {isFailed ? <p className="dash__empty">{group ? 'This group’s board could not be loaded. Please try again in a moment.' : 'Leaderboards are not available yet. Your own counts above are still kept.'}</p>
         : !list ? <p className="dash__empty" role="status"><span className="acct-spinner" aria-hidden /> Loading…</p>
         : !list.length ? (
-          <div className="dash__empty"><p>No one is on the {label} board yet. Be the first.</p><Link className="btn btn--primary" to={to}>Start</Link></div>
+          <div className="dash__empty"><p>No one {group ? `in ${group.name}` : ''} is on the {label} board yet. Be the first.</p><Link className="btn btn--primary" to={to}>Start</Link></div>
         ) : (
           <ol className="lb__list">
             {list.map((r) => (
-              <li key={`${r.rank}-${r.name}-${r.is_me}`} className={`lb__row${r.is_me ? ' is-me' : ''}${r.rank <= 3 ? ` is-top is-top${r.rank}` : ''}`}>
+              <li key={r.id || `${r.rank}-${r.name}-${r.is_me}`} className={`lb__row${r.is_me ? ' is-me' : ''}${r.rank <= 3 ? ` is-top is-top${r.rank}` : ''}`}>
                 <span className="lb__rank">{r.rank <= 3 ? ['🥇', '🥈', '🥉'][r.rank - 1] : `#${r.rank}`}</span>
                 <span className="lb__name">{r.name}{r.is_me && <em>You</em>}</span>
                 <span className="lb__value">{Number(r.value).toLocaleString('en-IN')} <small>{unit}</small></span>
@@ -450,7 +490,11 @@ function Leaderboards() {
             ))}
           </ol>
         )}
-      <p className="lb__note">Boards show a first name and initial only. {user.leaderboardHidden ? 'You are hidden from them.' : 'Untick “Show me” to leave them.'}</p>
+      <p className="lb__note">
+        {group ? 'Only members of this group can see this board. “Show me” is for the Everyone board.'
+          : <>Boards show a first name and initial only. {user.leaderboardHidden ? 'You are hidden from them.' : 'Untick “Show me” to leave them.'}</>}
+        {groups?.length === 0 && <> <Link to="/groups">Make a study group</Link> to see a board with just your friends.</>}
+      </p>
     </section>
   )
 }

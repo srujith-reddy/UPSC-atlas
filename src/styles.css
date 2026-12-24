@@ -3272,6 +3272,11 @@ button.px-qreport__row:hover { border-color: var(--line-2); background: var(--su
 .lb__tabs { display: flex; gap: 4px; margin: 10px 0 12px; padding: 3px; border-radius: 10px; background: var(--bg); border: 1px solid var(--line); width: max-content; max-width: 100%; overflow-x: auto; }
 .lb__tabs button { border: 0; background: none; padding: 7px 14px; border-radius: 7px; color: var(--text-2); font: 500 13px var(--sans); cursor: pointer; white-space: nowrap; }
 .lb__tabs button.is-on { background: var(--surface-2, var(--bg-2)); color: var(--text); box-shadow: inset 0 0 0 1px var(--line-2); }
+.lb__scope { display: flex; gap: 6px; margin: 12px 0 0; overflow-x: auto; scrollbar-width: none; }
+.lb__scope button { flex: none; max-width: 220px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; padding: 7px 14px; border: 1px solid var(--line-2); border-radius: 99px; background: none; color: var(--text-2); font: 500 13px var(--sans); cursor: pointer; }
+.lb__scope button:hover { color: var(--text); }
+.lb__scope button.is-on { border-color: color-mix(in srgb, var(--accent) 60%, var(--line-2)); background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--text); }
+.lb__about a, .lb__note a { color: var(--accent-2); }
 .lb__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
 .lb__row { display: grid; grid-template-columns: 48px minmax(0, 1fr) auto; align-items: center; gap: 10px; padding: 9px 12px; border-radius: 10px; border: 1px solid transparent; font-size: 14px; }
 .lb__row:nth-child(odd) { background: var(--bg-2); }
