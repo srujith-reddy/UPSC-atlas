@@ -1,3 +1,4 @@
+import { explanationFile } from '../pyqExplanations.js'
 import { useEffect, useMemo, useState } from 'react'
 import Spinner from '../Spinner.jsx'
 import { getData } from '../getData.js'
@@ -798,25 +799,25 @@ function QuestionSearch({ value, onChange, found }) {
 }
 
 // written explanations for some papers, loaded once on first use: question id -> paragraphs
-const EXPLAINED = Object.fromEntries(Array.from({ length: 36 }, (_, i) => 1991 + i).map((y) => [y, `/data/pyq/explanations-${y}.json`]))
 const explainCache = {}
-function loadExplanations(year) {
-  if (!EXPLAINED[year]) return null
-  explainCache[year] ??= fetch(EXPLAINED[year]).then((r) => (r.ok ? r.json() : {})).catch(() => { delete explainCache[year]; return {} })
-  return explainCache[year]
+function loadExplanations(file) {
+  explainCache[file] ??= fetch(file).then((r) => {
+    if (!r.ok) throw new Error('Explanation bank unavailable')
+    return r.json()
+  }).catch(() => { delete explainCache[file]; return {} })
+  return explainCache[file]
 }
 
 function useExplanation(q, wanted) {
-  const [text, setText] = useState(null)
-  const eligible = wanted && (!q.exam || q.exam === 'cse') && EXPLAINED[q.year]
+  const [bank, setBank] = useState(null)
+  const file = wanted && explanationFile(q)
   useEffect(() => {
-    setText(null)
-    if (!eligible) return
+    if (!file) return
     let live = true
-    loadExplanations(q.year)?.then((all) => { if (live) setText(all[q.id] || null) })
+    loadExplanations(file).then((data) => { if (live) setBank({ file, data }) })
     return () => { live = false }
-  }, [q.id, q.year, eligible])
-  return text
+  }, [file])
+  return file && bank?.file === file ? bank.data[q.id] : null
 }
 
 export function QuestionCard({ q, paper, passages, chosen, onAnswer, big, testMode, showCurrentAffairs }) {
