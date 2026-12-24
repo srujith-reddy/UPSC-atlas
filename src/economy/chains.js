@@ -24,7 +24,7 @@ export const CHAINS = [
       ['Inflation', -1, 'Sellers can’t raise prices easily when buyers are few.', 'With more buyers for the same goods, prices rise faster.'],
     ],
     but: 'It works slowly. Banks take months to change their loan rates. And if prices rise because of a bad monsoon or costly oil, a higher repo rate can’t bring more food or oil.',
-    trap: 'The repo rate is what banks pay RBI. It is not the rate you pay the bank. The rates are decided by the Monetary Policy Committee: 6 members, headed by the RBI Governor, not by the Finance Minister.',
+    trap: 'The repo rate is what banks pay RBI. It is not the rate you pay the bank. It is decided by the Monetary Policy Committee, not by the Finance Minister. The committee has 6 members: 3 from RBI, with the Governor as chairperson, and 3 appointed by the central government.',
     pyq: ['2020-A-057', '2017-A-011', '2014-A-061', '2023-A-022', '2013-A-043'],
   },
   {
@@ -292,7 +292,7 @@ export const CHAINS = [
   },
   {
     id: 'reer', group: 'world', name: 'NEER and REER', up: 'Prices rise faster in India than abroad', down: 'Prices rise more slowly in India than abroad',
-    start: 'NEER is the average value of the rupee against many currencies. REER is the same, but corrected for prices at home and abroad. Here the exchange rate itself does not move.',
+    start: 'NEER is the average value of the rupee against the currencies of our trading partners. A partner with more trade counts more. REER is NEER adjusted for the difference in prices at home and abroad. Here the exchange rate itself does not move.',
     steps: [
       ['NEER', 0, 'The exchange rates have not moved.', 'The exchange rates have not moved.'],
       ['REER', 1, 'Our goods cost more than before, at the same exchange rate.', 'Our goods cost less than theirs, at the same exchange rate.'],
@@ -349,7 +349,7 @@ export const CHAINS = [
   },
   {
     id: 'npa', group: 'market', name: 'Bad loans in banks', up: 'More loans go bad', down: 'Bad loans are recovered',
-    start: 'A loan becomes a non-performing asset (NPA) when interest or principal is not paid for more than 90 days. For crop loans the rule is different.',
+    start: 'A loan becomes a non-performing asset (NPA) when interest or principal is overdue for more than 90 days. Crop loans go by seasons: overdue for two crop seasons for short-duration crops, and one crop season for long-duration crops (more than 12 months).',
     steps: [
       ['Money banks set aside for losses', 1, 'Rules make the bank keep money against each bad loan. This is called provisioning.', 'The bank can take back part of the money it had set aside.'],
       ['Profit of the bank', -1, 'Provisions come out of the profit.', 'The profit goes up.'],
@@ -402,7 +402,7 @@ export const WORDS = [
   ['Repo rate', 'Interest banks pay RBI for short loans against government securities.'],
   ['Standing Deposit Facility (SDF)', 'Banks park spare money with RBI and earn interest. RBI gives no securities for it. It is the floor of the band around the repo rate.'],
   ['Marginal Standing Facility (MSF)', 'Emergency overnight loans to banks, costlier than repo. It is the ceiling of the band.'],
-  ['Bank rate', 'RBI’s standard rate for giving money to banks against their bills and papers. It moves together with the MSF rate. If a bank falls short on CRR or SLR, the penalty is based on it.'],
+  ['Bank rate', 'The standard rate at which RBI is ready to buy or rediscount bills of exchange and other commercial papers (RBI Act, Section 49). It is kept in line with the MSF rate. The penalty for falling short on CRR or SLR is worked out from it.'],
   ['Money supply', 'Cash with people plus their deposits in banks.'],
   ['Money multiplier', 'How many rupees of money supply come out of each rupee that RBI creates.'],
   ['Government securities (G-secs)', 'Loans to the government that can be bought and sold. Short ones are Treasury Bills, long ones are bonds.'],
