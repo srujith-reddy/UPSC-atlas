@@ -1,0 +1,17 @@
+// Picks the Active Recall cards shown under each 3D story. Run again after editing geography.json: node scripts/geo/recall.mjs
+import { readFileSync, writeFileSync } from 'node:fs'
+
+const PICK = {
+  volcano: { 'How it begins': ['C2-072', 'C2-073', 'C2-083'], 'What comes out': ['C2-075', 'C2-077', 'C2-078', 'C2-082'], 'Where': ['C2-080', 'C2-081', 'C2-086'] },
+  'volcano-types': { 'Quiet or violent': ['C2-104', 'C2-074', 'C2-071'], 'Shape': ['C2-088', 'C2-090', 'C2-091', 'C2-092'], 'The rock it leaves': ['C4-047', 'C4-044', 'C4-040'] },
+  'latitude-longitude': { 'Lines': ['C1-004', 'C1-008', 'C1-013', 'C1-018', 'C1-131'], 'Sun and seasons': ['C1-043', 'C1-049', 'C1-050', 'C1-134', 'C1-048'], 'Time and date': ['C1-064', 'C1-066', 'C1-067', 'C1-059', 'C1-071'], 'India': ['C15-085', 'C15-012', 'C15-027'] },
+  'magma-bodies': { 'Name the body': ['C2-087', 'C2-093', 'C2-094'], 'Seeing them today': ['C2-095', 'C2-097', 'C2-098'], 'Read the rock': ['C2-096', 'C4-036', 'C4-041', 'C4-045', 'C4-048'] },
+}
+const cards = new Map()
+for (const c of JSON.parse(readFileSync('public/data/recall/geography.json', 'utf8')).chapters) for (const s of c.sections) for (const k of s.cards) cards.set(k.id.slice(4), k)
+const out = {}
+for (const [world, groups] of Object.entries(PICK)) out[world] = Object.entries(groups).map(([name, ids]) => [name, ids.map((id) => {
+  if (!cards.has(id)) throw new Error(`No card ${id}`)
+  return [cards.get(id).question, cards.get(id).answer]
+})])
+writeFileSync('src/geo/recall.json', JSON.stringify(out, null, 1) + '\n')

@@ -25,7 +25,7 @@ import { recordPage } from './recents.js'
 
 const {
   Pyq, ActiveRecall, Tricks, PrelimsAnalysis, CsatGuide, CsatLesson, CsatFacts, Planner, Syllabus, PracticeHub, PolityPractice, MainsPage,
-  MapPractice, MapsPage, TimelinePage, EnvTimeline, ModernTimeline, DefencePage, EconomyPage, PolityPage, LookalikesPage, NotesPage, GroupsPage, Account, About,
+  MapPractice, MapsPage, TimelinePage, EnvTimeline, ModernTimeline, DefencePage, EconomyPage, PolityPage, GeoWorld, LookalikesPage, NotesPage, GroupsPage, Account, About,
 } = Page
 
 // a dropdown item with a query (e.g. /mains?view=year) is current only when the URL's view matches too
@@ -55,6 +55,7 @@ export default function App() {
   useStudyTimer(user?.id)
   const notes = pathname === '/notes' || pathname.startsWith('/notes/')
   const fullBleed = pathname.startsWith('/essentials/maps') || pathname.startsWith('/essentials/timeline') || pathname.startsWith('/essentials/environment') || pathname.startsWith('/essentials/modern-history') || pathname.startsWith('/prelims/active-recall/')
+  const geo = pathname.startsWith('/geography/') // full width, but it scrolls
   // Focus mode: the timelines can hide their own top bars to give the reading area more room.
   // Every section opens in normal mode; focus lasts only while you stay in the section where you turned it on.
   const focusPage = FOCUS_PAGES.find((p) => pathname.startsWith(p))
@@ -143,8 +144,8 @@ export default function App() {
       <SignupNudge />
       <Tour />
       <Timer />
-      <Pages shown={shown} plain={fullBleed || notes} />
-      {!fullBleed && !notes && <MessageBar />}
+      <Pages shown={shown} plain={fullBleed || notes || geo} />
+      {!fullBleed && !notes && !geo && <MessageBar />}
       {!fullBleed && !notes && <SiteFooter />}
     </div>
   )
@@ -224,6 +225,7 @@ const Pages = memo(function Pages({ shown, plain }) {
           <Route path="/essentials/modern-history" element={<ModernTimeline />} />
           <Route path="/essentials/defence" element={<DefencePage />} />
           <Route path="/essentials/economy" element={<EconomyPage />} />
+          <Route path="/geography/:world" element={<GeoWorld />} />
           <Route path="/essentials/polity" element={<PolityPage />} />
           <Route path="/essentials/look-alikes" element={<LookalikesPage />} />
           <Route path="*" element={<Home />} />

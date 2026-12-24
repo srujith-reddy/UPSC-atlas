@@ -24,6 +24,7 @@ const PAGES = [
   [/^\/essentials\/environment/, 'EnvTimeline', () => import('./climate/EnvTimeline.jsx')],
   [/^\/essentials\/modern-history/, 'ModernTimeline', () => import('./history/ModernTimeline.jsx')],
   [/^\/essentials\/economy/, 'EconomyPage', () => import('./economy/EconomyPage.jsx')],
+  [/^\/geography\//, 'GeoWorld', () => import('./geo/WorldPage.jsx')],
   [/^\/essentials\/polity/, 'PolityPage', () => import('./polity/PolityPage.jsx')],
   [/^\/essentials\/look-alikes/, 'LookalikesPage', () => import('./lookalikes/LookalikesPage.jsx')],
   [/^\/essentials\/defence/, 'DefencePage', () => import('./defence/DefencePage.jsx')],
