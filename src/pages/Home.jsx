@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 import { readRecents } from '../recents.js'
 import { startTour } from '../tour/Tour.jsx'
 import Icon from '../icons.jsx'
-import { HeroObjects, PixelField } from '../HeroArt.jsx'
+import { HeroSigns, LightFall } from '../HeroArt.jsx'
 
 const PHASES = [
   {
@@ -109,13 +109,15 @@ export default function Home() {
   return (
     <div className="page home">
       <section className="hero hero--art">
-        <PixelField />
+        <LightFall />
+        <HeroSigns />
         <div className="hero__text">
         <p className="eyebrow">Free for every UPSC aspirant</p>
         <h1 className="display">
-          Prepare smart.
+          <span className="lit" style={{ '--n': 0 }}>Prepare</span> <span className="lit" style={{ '--n': 1 }}>smart.</span>
           <br />
-          <span className="muted">Map it all.</span>
+          <span className="lit lit--2" style={{ '--n': 2 }}>Map</span> <span className="lit lit--2" style={{ '--n': 3 }}>it</span>{' '}
+          <span className="lit lit--2" style={{ '--n': 4 }}>all.</span>
         </h1>
         <p className="lede">
           Every Prelims PYQ since 1991 with timed tests, elimination tricks tested on real answer keys, interactive India and
@@ -128,7 +130,6 @@ export default function Home() {
           <a href="#home-offer" className="hero__more">Everything inside ↓</a>
         </div>
         </div>
-        <HeroObjects />
       </section>
 
       <Resume />
