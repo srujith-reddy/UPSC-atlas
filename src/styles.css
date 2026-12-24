@@ -1359,13 +1359,7 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
 
 /* ================================================================ History timeline */
 .atlas-card--timeline { grid-column: auto; }
-.atlas-card--timeline .atlas-card__art {
-  background:
-    linear-gradient(90deg, transparent 8%, #be185d 8% 24%, transparent 24% 30%, #ea580c 30% 46%, transparent 46% 60%, #0ea5e9 60% 78%, #16a34a 78% 96%, transparent 96%) 0 24% / 100% 9px no-repeat,
-    linear-gradient(90deg, transparent 18%, #16a34a 18% 34%, transparent 34% 44%, var(--k55) 44% 62%, #dc2626 62% 74%, transparent 74% 80%, #d97706 80% 92%, transparent 92%) 0 50% / 100% 9px no-repeat,
-    linear-gradient(90deg, transparent 4%, #d97706 4% 12%, transparent 12% 40%, #2563eb 40% 50%, #7c3aed 50% 62%, transparent 62% 70%, #059669 70% 86%, #f59e0b 86% 98%) 0 76% / 100% 9px no-repeat,
-    var(--k3);
-}
+.atlas-card--timeline .atlas-card__art { background: url('/art/card-ancient.svg') center / cover no-repeat; }
 
 .tp { flex: 1; min-height: 0; display: flex; flex-direction: column; background: var(--bg); position: relative; }
 /* top bar: mode switch, contents, where am I, prev / next */
@@ -3493,15 +3487,7 @@ button.px-qreport__row:hover { border-color: var(--line-2); background: var(--su
 .tp__summary:hover .tp__cta { background: rgba(16, 185, 129, 0.24); }
 
 /* ================================================================ Environment & climate conventions */
-.atlas-card--env .atlas-card__art {
-  background:
-    radial-gradient(circle at 22% 30%, #38bdf8 0 5px, transparent 6px), radial-gradient(circle at 50% 52%, #f97316 0 5px, transparent 6px),
-    radial-gradient(circle at 78% 30%, #34d399 0 5px, transparent 6px), radial-gradient(circle at 50% 80%, #eab308 0 5px, transparent 6px),
-    linear-gradient(32deg, transparent 47%, var(--line-2) 47% 53%, transparent 53%) 22% 30% / 30% 24% no-repeat,
-    linear-gradient(-32deg, transparent 47%, var(--line-2) 47% 53%, transparent 53%) 51% 30% / 30% 24% no-repeat,
-    linear-gradient(90deg, transparent 48%, var(--line-2) 48% 52%, transparent 52%) 50% 64% / 20% 26% no-repeat,
-    var(--k3);
-}
+.atlas-card--env .atlas-card__art { background: url('/art/card-environment.svg') center / cover no-repeat; }
 .env { flex: 1; min-height: 0; display: flex; flex-direction: column; background: var(--bg); }
 .env-bar { flex: none; display: flex; align-items: center; gap: 16px; padding: 10px 18px; border-bottom: 1px solid var(--line); background: var(--bg-2); flex-wrap: wrap; }
 .env-bar__title { flex: 1; min-width: 240px; }
@@ -3771,14 +3757,7 @@ button.px-qreport__row:hover { border-color: var(--line-2); background: var(--su
 @media (max-width: 900px) { .env-lanes--cols.is-narrow .env-chip:not(.is-off) { height: 30px; font-size: 12.5px; padding: 0 10px; } .env-lanes--cols.is-narrow .env-chip span { white-space: nowrap; } }
 
 /* ================================================================ Modern Indian history timeline */
-.atlas-card--modern .atlas-card__art {
-  background:
-    linear-gradient(90deg, transparent 18%, var(--line-2) 18% 20%, transparent 20%),
-    radial-gradient(circle at 40% 25%, #38bdf8 0 5px, transparent 6px), radial-gradient(circle at 62% 45%, #f87171 0 5px, transparent 6px),
-    radial-gradient(circle at 84% 62%, #818cf8 0 5px, transparent 6px), radial-gradient(circle at 40% 78%, #facc15 0 5px, transparent 6px),
-    repeating-linear-gradient(180deg, transparent 0 18px, var(--line) 18px 19px),
-    var(--k3);
-}
+.atlas-card--modern .atlas-card__art { background: url('/art/card-modern.svg') center / cover no-repeat; }
 .mh { --mh-row: color-mix(in srgb, var(--surface) 35%, var(--bg)); flex: 1; min-height: 0; display: flex; flex-direction: column; background: var(--bg); }
 
 /* title bar */
@@ -4606,28 +4585,20 @@ html.pl-locked { overflow: hidden; } /* on html: body is height 100%, so locking
 .rc__more { margin-top: 10px; font-size: 13px; }
 
 /* ================================================================ Defence technology (Essentials card) */
-.essentials .atlas-card--defence .atlas-card__art {
-  background:
-    radial-gradient(circle at 74% 34%, #f97316 0 4px, transparent 5px),
-    radial-gradient(circle at 50% 100%, transparent 0 28%, var(--line-2) 28% 29%, transparent 29% 48%, var(--line-2) 48% 49%, transparent 49% 68%, var(--line-2) 68% 69%, transparent 69%),
-    conic-gradient(from -90deg at 50% 100%, transparent 0deg, rgba(52, 211, 153, .22) 40deg, transparent 41deg),
-    var(--k3);
-}
+.essentials .atlas-card--defence .atlas-card__art { background: url('/art/card-defence.svg') center / cover no-repeat; }
 
 
-/* Economy (Essentials card): a chain of rises and falls */
+/* Economy, Polity and Look-alikes (Essentials cards): like the others, pictures drawn by scripts/card_art.py */
 .essentials .atlas-card--economy .atlas-card__art {
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='90' fill='none' stroke-width='2'%3E%3Cpath d='M55 45h36M129 45h42M209 45h36' stroke='%2364748b'/%3E%3Ccircle cx='36' cy='45' r='18' stroke='%2334d399'/%3E%3Ccircle cx='110' cy='45' r='18' stroke='%2360a5fa'/%3E%3Ccircle cx='190' cy='45' r='18' stroke='%23f59e0b'/%3E%3Ccircle cx='264' cy='45' r='18' stroke='%2360a5fa'/%3E%3Cpath d='M36 53V37m-6 6 6-6 6 6' stroke='%2334d399'/%3E%3Cpath d='M110 53V37m-6 6 6-6 6 6' stroke='%2360a5fa'/%3E%3Cpath d='M190 37v16m-6-6 6 6 6-6' stroke='%23f59e0b'/%3E%3Cpath d='M264 53V37m-6 6 6-6 6 6' stroke='%2360a5fa'/%3E%3C/svg%3E") center / min(88%, 300px) auto no-repeat, var(--k3);
+  background: url('/art/card-economy.svg') center / cover no-repeat;
 }
 
-/* Polity (Essentials card): a House and its steps */
 .essentials .atlas-card--polity .atlas-card__art {
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='92' fill='none' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M20 80h92M28 80V48M47 80V48M66 80V48M85 80V48M104 80V48M20 48h92M36 48a30 26 0 0 1 60 0M66 22V10' stroke='%2360a5fa'/%3E%3Cpath d='M128 62h22M182 62h22' stroke='%2364748b'/%3E%3Ccircle cx='166' cy='62' r='14' stroke='%23f59e0b'/%3E%3Ccircle cx='222' cy='62' r='14' stroke='%2334d399'/%3E%3Cpath d='M160 62h12M216 62l5 5 8-10'  stroke='%2334d399'/%3E%3C/svg%3E") center / min(88%, 260px) auto no-repeat, var(--k3);
+  background: url('/art/card-polity.svg') center / cover no-repeat;
 }
 
-/* Look-alikes (Essentials card): two temples, almost the same */
 .essentials .atlas-card--lookalikes .atlas-card__art {
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='92' fill='none' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M22 84h76M34 84V62c2-26 12-42 22-50h8c10 8 20 24 22 50v22M60 12V5' stroke='%2360a5fa'/%3E%3Cpath d='M162 84h76M172 84V66h56v18M178 66V50h44v16M185 50V35h30v15M192 35a8 9 0 0 1 16 0M200 26v-7' stroke='%23f59e0b'/%3E%3Cpath d='M122 44h16m-5-5 5 5-5 5M138 60h-16m5-5-5 5 5 5' stroke='%2364748b'/%3E%3C/svg%3E") center / min(88%, 260px) auto no-repeat, var(--k3);
+  background: url('/art/card-look-alikes.svg') center / cover no-repeat;
 }
 
 /* Home: study groups banner */
