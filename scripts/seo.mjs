@@ -25,6 +25,7 @@ const PAGES = [
   ['/prelims/tricks', 'Which UPSC Prelims guessing tricks actually work? 49 popular elimination tricks checked against every answer key from 2011 to 2026, with PYQs to practise.', 0.9],
   ['/prelims/analysis', 'UPSC Prelims PYQ analysis 2011–2026: subject weightage by year, static vs current affairs, micro-topic trends, question formats and where the paper is heading.', 0.9],
   ['/prelims/csat', 'UPSC CSAT 2011–2026: how the paper has changed, which question types to practise first, and a method for each type worked on a real PYQ.', 0.9],
+  ['/prelims/csat/facts', 'CSAT facts and formulas to know by heart: primes up to 100, factors of 1001, digit counts, squares and cubes, clock angles, painted cubes and more. Free.', 0.8],
   ['/prelims/syllabus', 'The full UPSC CSE syllabus for Prelims (GS Paper I and CSAT) and Mains, laid out topic by topic so you can see what to study.', 0.7],
   ['/prelims/planner', 'Track your UPSC Prelims syllabus: tick off all 460 subtopics, see your progress by subject and count down the days to the exam.', 0.6],
   ['/prelims/active-recall', 'Active recall for UPSC Prelims: read a question, answer it in your head, then check. Polity, Geography, Ancient History and Environment, topic by topic.', 0.7],

@@ -77,6 +77,7 @@ export default function CsatGuide() {
         <p className="cs__sub">{CSAT_LESSONS.length} lessons, one for each question type. Each starts from zero and ends with the hardest PYQs. Tap one to open it.</p>
         {last && <Link className="cs-m__last" to={`/prelims/csat/learn/${last[0]}`}><small>Continue where you left off</small><b>{last[1]} →</b></Link>}
         <LessonList cards={data.cards} />
+        <Link className="cs__learn cs__learn--facts" to="/prelims/csat/facts"><b>Facts to know by heart</b><span>Primes, digit counts, squares, fractions, clock angles, painted cubes: the lists that save time in the exam, all on one page</span></Link>
       </section>
 
       <PassMark />

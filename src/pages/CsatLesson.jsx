@@ -7,6 +7,8 @@ import { CSAT_LESSONS } from '../nav.js'
 import { loadLesson } from './csatLessons/index.js'
 import { METHODS } from './csatMethods.js'
 import Paper from './Paper.jsx'
+import { FactLists } from './CsatFacts.jsx'
+import { FACTS } from './csatFacts.js'
 import { LessonMenu, rememberLesson } from './CsatLessonMenu.jsx'
 import './csat.css'
 
@@ -19,6 +21,7 @@ const LEVELS = [
   ['level-0', 'Level 0', 'The basics'],
   ['level-1', 'Level 1', 'Spot it'],
   ['level-2', 'Level 2', 'The tools'],
+  ['by-heart', 'By heart', 'Ready facts'], // only in lessons with lists in csatFacts.js
   ['level-3', 'Level 3', 'Solve PYQs'],
   ['level-4', 'Level 4', 'Traps'],
 ]
@@ -96,7 +99,7 @@ export default function CsatLesson() {
       <div className="cs-l__bar">
         <LessonMenu cards={guide.cards} current={id} />
         <nav className="cs-l__nav" aria-label="Levels">
-          {LEVELS.map(([anchor, n, label]) => <a key={anchor} href={`#${anchor}`}><b>{n}</b>{label}</a>)}
+          {LEVELS.filter(([anchor]) => anchor !== 'by-heart' || FACTS[id]).map(([anchor, n, label]) => <a key={anchor} href={`#${anchor}`}><b>{n}</b>{label}</a>)}
         </nav>
       </div>
 
@@ -188,6 +191,15 @@ export default function CsatLesson() {
           })}
         </div>
       </section>
+
+      {/* ---------------------------------------------------------- facts to know by heart */}
+      {FACTS[id] && (
+        <section className="cs__sec" id="by-heart">
+          <h2 className="cs__h2"><span className="cs-l__lv">By heart</span>Ready facts that save time</h2>
+          <p className="cs__sub">Learn these, and you can write the result down instead of working it out. Read a list, hide the answers, and test yourself.</p>
+          <FactLists key={id} id={id} />
+        </section>
+      )}
 
       {/* ---------------------------------------------------------- level 3 */}
       <section className="cs__sec" id="level-3">

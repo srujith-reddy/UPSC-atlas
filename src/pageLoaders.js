@@ -12,6 +12,7 @@ const PAGES = [
   [/^\/prelims\/analysis/, 'PrelimsAnalysis', () => import('./pages/PrelimsAnalysis.jsx'), [`${D}/prelims-analysis.json`]],
   [/^\/prelims\/csat$/, 'CsatGuide', () => import('./pages/CsatGuide.jsx'), [`${D}/csat-guide.json`]],
   [/^\/prelims\/csat\/learn/, 'CsatLesson', () => import('./pages/CsatLesson.jsx'), [`${D}/csat.json`, `${D}/csat-guide.json`]],
+  [/^\/prelims\/csat\/facts/, 'CsatFacts', () => import('./pages/CsatFacts.jsx')],
   [/^\/prelims\/planner/, 'Planner', () => import('./planner/Planner.jsx')],
   [/^\/prelims\/syllabus/, 'Syllabus', () => import('./pages/Syllabus.jsx')],
   [/^\/prelims\/practice$/, 'PracticeHub', () => import('./practice/PracticeHub.jsx')],

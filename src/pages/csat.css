@@ -258,3 +258,42 @@ span.cs-m__step { opacity: .35; }
 .cs-l__around a:hover { border-color: var(--accent-2); }
 .cs-l__around small { color: var(--text-3); font-size: 12.5px; }
 .cs-l__around strong { font-size: 15px; line-height: 1.35; }
+
+/* facts to know by heart: in each lesson, and all together on /prelims/csat/facts */
+.cs-f__lists { columns: 2; column-gap: 12px; }
+.cs-f__list { break-inside: avoid; margin: 0 0 12px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg-2); }
+.cs-f__list h3 { font-family: var(--display); font-size: 16.5px; margin: 0 0 4px; }
+.cs-f__list p { margin: 0 0 10px; font-size: 14px; line-height: 1.55; color: var(--text-2); }
+.cs-f__scroll { overflow-x: auto; }
+.cs-f__list table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.45; font-variant-numeric: tabular-nums; }
+.cs-f__list th, .cs-f__list td { padding: 6px 8px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); overflow-wrap: break-word; }
+.cs-f__list th { color: var(--text-3); font-weight: 500; font-size: 12.5px; }
+.cs-f__list tbody tr:last-child td { border-bottom: 0; }
+.cs-f__key { color: var(--text-2); }
+.cs-f__list td:not(.cs-f__key) { font-weight: 600; color: var(--text); }
+.cs-f__list td button { min-width: 44px; min-height: 28px; border: 1px dashed var(--line-2); border-radius: 7px; background: var(--surface); color: var(--text-3); font: inherit; cursor: pointer; }
+.cs-f__list td button:hover, .cs-f__eg button:hover { border-color: var(--accent); color: var(--accent); }
+.cs-f__list .cs-f__eg { margin: 10px 0 0; padding: 8px 10px; border-radius: 8px; background: var(--surface); }
+.cs-f__eg b { color: var(--text); }
+.cs-f__eg button { min-height: 28px; padding: 0 10px; border: 1px dashed var(--line-2); border-radius: 7px; background: none; color: var(--text-2); font: inherit; font-size: 13px; cursor: pointer; }
+.cs-f__list .cs-f__pyq { display: flex; flex-wrap: wrap; gap: 4px 12px; margin: 10px 0 0; font-size: 13px; }
+.cs-f__pyq span { color: var(--text-3); }
+.cs-f__pyq a, .cs-f__tools a, .cs-l .cs__sub a { color: var(--accent); }
+.cs-f__tools { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin: 0 0 14px; font-size: 14px; }
+.cs-f__test { min-height: 38px; padding: 0 14px; border: 1px solid var(--line-2); border-radius: 9px; background: var(--surface); color: var(--text); font: 600 13.5px var(--sans); cursor: pointer; white-space: nowrap; }
+.cs-f__test:hover, .cs-f__test[aria-pressed='true'] { border-color: var(--accent); }
+.cs-f__bar { position: sticky; top: 64px; z-index: 6; display: flex; gap: 10px; padding: 8px 0; margin: 0 0 12px; background: var(--bg); border-bottom: 1px solid var(--line); }
+.cs-f__bar input { flex: 1; min-width: 0; height: 38px; padding: 0 12px; border: 1px solid var(--line-2); border-radius: 9px; background: var(--surface); color: var(--text); font: 16px var(--sans); }
+.cs-f__jump { display: flex; flex-wrap: wrap; gap: 6px; }
+.cs-f__jump a { padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--text-2); font-size: 13.5px; text-decoration: none; }
+.cs-f__jump a:hover { color: var(--text); border-color: var(--line-2); }
+@media (max-width: 860px) { .cs-f__lists { columns: 1; } }
+@media (max-width: 720px) {
+  .cs-f__bar { top: 56px; flex-wrap: wrap; }
+  .cs-f__bar input { flex: 1 0 100%; }
+  .cs-f__jump { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  .cs-f__jump a { flex: none; }
+  .cs-f__list { padding: 12px; }
+  .cs-f__list th, .cs-f__list td { padding: 6px 5px; }
+  .cs-f__wide { font-size: 13px !important; }
+}

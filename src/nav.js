@@ -79,6 +79,7 @@ export const SITE_PAGES = [
   { to: '/essentials/maps/india/practice', title: 'Map practice: India', note: 'Timed map game', words: 'game quiz locate' },
   { to: '/essentials/maps/world/practice', title: 'Map practice: World', note: 'Timed map game', words: 'game quiz locate' },
   { to: '/account', title: 'My progress', note: 'Tests, accuracy, streaks, leaderboards', words: 'account sign in login profile streak leaderboard rank' },
+  { to: '/prelims/csat/facts', title: 'CSAT facts to know by heart', note: 'Primes, squares, digit counts, clocks, cubes', words: 'csat formula formulas shortcuts maths tables fractions percentages prime numbers calendar' },
   ...CSAT_LESSONS.map(([id, title]) => ({ to: `/prelims/csat/learn/${id}`, title, note: 'CSAT lesson', words: 'csat lesson' })),
 ]
 

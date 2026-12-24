@@ -16,6 +16,7 @@
     '/prelims/tricks': 'Prelims Tricks',
     '/prelims/analysis': 'Prelims PYQ Analysis 2011–2026',
     '/prelims/csat': 'CSAT Guide: Trends and Methods',
+    '/prelims/csat/facts': 'CSAT Facts and Formulas to Know by Heart',
     '/prelims/pyq': 'Prelims PYQs',
     '/prelims/pyq/questions': 'Prelims PYQs · Questions',
     '/prelims/pyq/test': 'Prelims PYQ Test',
