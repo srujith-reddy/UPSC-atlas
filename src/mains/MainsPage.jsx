@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
+import { FRESH, getData } from '../getData.js'
 import { Link, useSearchParams } from 'react-router-dom'
 import './mains.css'
 
@@ -15,7 +16,7 @@ function useMains() {
   const [error, setError] = useState('')
   useEffect(() => {
     if (cache) return
-    fetch('/data/mains/mains.json').then((r) => { if (!r.ok) throw new Error(); return r.json() })
+    getData('/data/mains/mains.json', FRESH)
       .then((d) => { cache = index(d); setData(cache) }).catch(() => setError('The Mains questions could not be loaded. Check your connection and reload.'))
   }, [])
   return { data, error }

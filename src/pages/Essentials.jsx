@@ -6,10 +6,10 @@ export default function Essentials() {
   return (
     <div className="page essentials">
       <section className="hero hero--sm">
-        <p className="eyebrow">Essentials</p>
-        <h1 className="display">Atlas</h1>
+        <p className="eyebrow">Maps and timelines</p>
+        <h1 className="display">Essentials</h1>
         <p className="lede">
-          Interactive maps and historical timelines for India and the World.
+          Interactive maps, history and environment timelines, and a defence handbook.
         </p>
         {live > 0 && (
           <p className="live-count" aria-live="polite">

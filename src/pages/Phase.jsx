@@ -5,23 +5,29 @@ const CONTENT = {
   prelims: {
     title: 'Prelims',
     lede: 'Objective-stage preparation: breadth, recall and elimination.',
-    live: [
-      { label: 'Syllabus', to: '/prelims/syllabus', note: 'Prelims + Mains', icon: 'book',
-        text: 'The official UPSC CSE syllabus for both stages, laid out paper by paper.' },
-      { label: 'Syllabus tracker & planner', to: '/prelims/planner', note: 'New', icon: 'target',
-        text: 'Every Prelims subtopic with one-tap status, revision dates, PYQ accuracy, a coverage heatmap and a daily plan.' },
-      { label: 'Previous year questions', to: '/prelims/pyq', note: 'GS + CSAT', icon: 'questions',
+    groups: [
+      { title: 'Practise', lead: 'Questions, tests and games', items: [
+        { label: 'Previous year questions', to: '/prelims/pyq', note: 'GS + CSAT', icon: 'questions',
         text: 'Filter by year, subject and topic, practise with answers, or take a timed test marked the UPSC way.' },
-      { label: 'PYQ trend analysis', to: '/prelims/analysis', note: 'New', icon: 'questions',
-        text: 'All 1,600 GS questions of 2011–2026 analysed: subject weightage, static vs current, micro-topics, how questions are framed and where the paper is heading.' },
-      { label: 'CSAT guide', to: '/prelims/csat', note: 'New', icon: 'questions',
-        text: 'How the CSAT paper has changed since 2011, what to practise first, reading tricks tested on every passage, and a method for each of 24 question types.' },
-      { label: 'Elimination tricks', to: '/prelims/tricks', note: 'New', icon: 'target',
-        text: '49 Prelims tricks tested on every PYQ since 2011, which option was right most often, and PYQs to practise on.' },
-      { label: 'Active Recall', to: '/prelims/active-recall', note: 'Practice', icon: 'recall',
+        { label: 'Active Recall', to: '/prelims/active-recall', note: 'Practice', icon: 'recall',
         text: 'Chapter-by-chapter questions to test yourself, so revision sticks instead of fading.' },
-      { label: 'Practice games', to: '/prelims/practice', note: 'Timed', icon: 'play',
+        { label: 'Practice games', to: '/prelims/practice', note: 'Timed', icon: 'play',
         text: 'Timed map games for India and the World, and Polity Recall for every Article, Amendment, Part and Schedule.' },
+      ] },
+      { title: 'Learn the method', lead: 'How to solve, guess and study smart', items: [
+        { label: 'CSAT guide', to: '/prelims/csat', note: 'New', icon: 'questions',
+        text: 'How the CSAT paper has changed since 2011, what to practise first, reading tricks tested on every passage, and a step-by-step lesson for each of 24 question types.' },
+        { label: 'Elimination tricks', to: '/prelims/tricks', note: '49 tested', icon: 'target',
+        text: '49 Prelims tricks tested on every PYQ since 2011, which option was right most often, and PYQs to practise on.' },
+        { label: 'PYQ trend analysis', to: '/prelims/analysis', note: '2011–2026', icon: 'questions',
+        text: 'All 1,600 GS questions of 2011–2026 analysed: subject weightage, static vs current, micro-topics, how questions are framed and where the paper is heading.' },
+      ] },
+      { title: 'Plan', lead: 'What to study, and what is left', items: [
+        { label: 'Syllabus tracker & planner', to: '/prelims/planner', note: 'Daily plan', icon: 'target',
+        text: 'Every Prelims subtopic with one-tap status, revision dates, PYQ accuracy, a coverage heatmap and a daily plan.' },
+        { label: 'Syllabus', to: '/prelims/syllabus', note: 'Prelims + Mains', icon: 'book',
+        text: 'The official UPSC CSE syllabus for both stages, laid out paper by paper.' },
+      ] },
     ],
   },
 }
@@ -31,32 +37,28 @@ export default function Phase({ phase }) {
   return (
     <div className="page">
       <section className="hero hero--sm">
-        <p className="eyebrow">Phase</p>
+        <p className="eyebrow">Stage 1</p>
         <h1 className="display">{c.title}</h1>
         <p className="lede">{c.lede}</p>
       </section>
 
-      <section className="tool-grid tool-grid--phase">
-        {(c.live || []).map((m) => (
-          <Link key={m.to + m.label} to={m.to} className="tool-card">
-            <span className="tool-card__icon"><Icon name={m.icon} /></span>
-            <span className="tool-card__body">
-              <strong>{m.label} <span className="pill pill--live">{m.note}</span></strong>
-              <span>{m.text}</span>
-            </span>
-            <Icon name="arrow" size={18} className="tool-card__go" />
-          </Link>
-        ))}
-        {c.modules?.map((m) => (
-          <div key={m.label} className="tool-card is-soon" aria-disabled="true">
-            <span className="tool-card__icon"><Icon name={m.icon} /></span>
-            <span className="tool-card__body">
-              <strong>{m.label} <span className="pill">Coming soon</span></strong>
-              <span>{m.text}</span>
-            </span>
+      {c.groups.map((g) => (
+        <section key={g.title} className="hub" aria-label={g.title}>
+          <h2 className="hub__h">{g.title} <span>{g.lead}</span></h2>
+          <div className="tool-grid tool-grid--phase">
+            {g.items.map((m) => (
+              <Link key={m.to} to={m.to} className="tool-card">
+                <span className="tool-card__icon"><Icon name={m.icon} /></span>
+                <span className="tool-card__body">
+                  <strong>{m.label} <span className="pill pill--live">{m.note}</span></strong>
+                  <span>{m.text}</span>
+                </span>
+                <Icon name="arrow" size={18} className="tool-card__go" />
+              </Link>
+            ))}
           </div>
-        ))}
-      </section>
+        </section>
+      ))}
 
       <Link to="/essentials" className="crosslink">
         <Icon name="compass" size={18} />

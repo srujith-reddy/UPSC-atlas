@@ -1,0 +1,100 @@
+// The site's pages: the top menu, the phone menu and the search all read this list.
+export const NAV = [
+  { to: '/prelims', label: 'Prelims', hint: 'PYQs, tests, practice games, tricks, planner', items: [
+    ['/prelims/pyq', 'Previous year questions', 'GS + CSAT, tests and sub-topic sets'],
+    ['/prelims/practice', 'Practice games', 'Map games and Polity Recall'],
+    ['/prelims/active-recall', 'Active Recall', 'Chapter-wise self-test'],
+    ['/prelims/tricks', 'Elimination tricks', '49 tricks tested on PYQs'],
+    ['/prelims/analysis', 'PYQ trend analysis', 'Weightage, static vs current, micro-topics'],
+    ['/prelims/csat', 'CSAT guide', '24 lessons, reading tricks, how the paper changed'],
+    ['/prelims/planner', 'Syllabus tracker & planner', 'Status, revisions, daily plan'],
+    ['/prelims/syllabus', 'Syllabus', 'Prelims and Mains, paper by paper'],
+  ] },
+  { to: '/mains', label: 'Mains', hint: 'GS PYQs 2011–2026 by syllabus, year, theme and subject', items: [
+    ['/mains', 'Syllabus tree', 'Pointer → micro-theme → questions'],
+    ['/mains?view=year', 'Year-wise', 'Each year in paper order'],
+    ['/mains?view=theme', 'Theme-wise', 'Questions grouped by theme'],
+    ['/mains?view=subject', 'Subject-wise', 'History, polity, economy and more'],
+    ['/prelims/syllabus?stage=mains', 'Mains syllabus', 'GS I–IV, Essay and Optional'],
+  ] },
+  { to: '/essentials', label: 'Essentials', hint: 'Maps, timelines, defence', items: [
+    ['/essentials/maps/india', 'India Atlas', 'States, rivers, parks, passes'],
+    ['/essentials/maps/world', 'World Atlas', 'Countries, straits, seas, places in news'],
+    ['/essentials/timeline', 'Ancient & Medieval timeline', 'Kingdoms with maps'],
+    ['/essentials/modern-history', 'Modern India timeline', '1498 to 1950, year by year'],
+    ['/essentials/environment', 'Environment conventions', 'Summits, treaties and COPs'],
+    ['/essentials/defence', 'Defence technology', 'Missiles, aircraft, navy, space'],
+  ] },
+  { to: '/notes', label: 'Notes', hint: 'Your notes and mistakes notebook' },
+  { to: '/groups', label: 'Groups', hint: 'Private study groups: progress and resources' },
+  { to: '/about', label: 'About', hint: 'About UPSCAtlas' },
+]
+
+// CSAT lessons in the order of the guide (titles as in csatLessons/<id>.js; checked by scripts/check_csat_lessons.mjs)
+export const CSAT_LESSONS = [
+  ['inference', 'Inference'], ['assumption', 'Assumption'], ['main-idea', 'Main idea, message and tone'],
+  ['implication', 'Implication and practical suggestion'],
+  ['data-sufficiency', 'Data sufficiency'], ['statements', 'Statements, conclusions, syllogisms and inequalities'],
+  ['puzzles', 'Puzzles, ranking and arrangements'], ['coding', 'Coding and decoding'], ['series', 'Number and letter series'],
+  ['relations-directions', 'Blood relations and directions'], ['clocks-calendars', 'Clocks and calendars'],
+  ['non-verbal', 'Cubes, cuts and figures'],
+  ['digits', 'Digits and forming numbers'], ['number-system', 'Number system and properties'],
+  ['divisibility', 'Divisibility, remainders, HCF and LCM'], ['unit-digits', 'Unit digits and powers'],
+  ['counting', 'Counting, arrangements and probability'], ['equations', 'Equations and simplification'],
+  ['percentages', 'Percentages, profit and interest'], ['ratio-average', 'Ratios, averages, ages and mixtures'],
+  ['speed', 'Speed, time and distance'], ['work', 'Time and work, pipes and tanks'],
+  ['geometry', 'Geometry, area and units'], ['data', 'Charts and tables'],
+]
+
+// other words people type for a page
+const WORDS = {
+  '/prelims/pyq': 'pyq pyqs previous year papers test mock quiz question bank gs csat',
+  '/prelims/practice': 'game games map polity quiz play',
+  '/prelims/active-recall': 'recall revision flashcards questions chapter polity geography history environment',
+  '/prelims/tricks': 'elimination guess guessing tricks logic',
+  '/prelims/analysis': 'trend analysis weightage pattern cutoff',
+  '/prelims/csat': 'csat aptitude maths reasoning comprehension paper 2',
+  '/prelims/planner': 'planner tracker plan timetable revision today schedule progress',
+  '/prelims/syllabus': 'syllabus optional topics',
+  '/mains': 'mains answer writing gs1 gs2 gs3 gs4 ethics',
+  '/essentials/maps/india': 'map maps atlas rivers national parks states passes ramsar tiger reserves dams',
+  '/essentials/maps/world': 'map maps atlas countries straits seas places in news',
+  '/essentials/timeline': 'history timeline dynasties kings kingdoms mughal gupta maurya',
+  '/essentials/modern-history': 'history timeline freedom struggle british governor general acts congress',
+  '/essentials/environment': 'climate cop unfccc cbd conventions treaties summit',
+  '/essentials/defence': 'defence defense missiles drdo aircraft submarine navy army space',
+  '/notes': 'notes bookmarks mistakes notebook',
+  '/groups': 'friends group study together',
+}
+
+export const SITE_PAGES = [
+  { to: '/', title: 'Home', note: '' },
+  ...NAV.flatMap((n) => [
+    ...(n.items ? [{ to: n.to, title: n.label, note: n.hint }] : [{ to: n.to, title: n.label, note: n.hint, words: WORDS[n.to] }]),
+    ...(n.items || []).map(([to, title, note]) => ({
+      to, title: n.to === '/mains' && title !== 'Mains syllabus' ? `Mains PYQs: ${title.toLowerCase()}` : title, note, words: WORDS[to],
+    })),
+  ]),
+  { to: '/prelims/practice/polity', title: 'Polity Recall', note: 'Articles, Amendments, Parts, Schedules', words: 'constitution article amendment schedule part game' },
+  { to: '/essentials/maps/india/practice', title: 'Map practice: India', note: 'Timed map game', words: 'game quiz locate' },
+  { to: '/essentials/maps/world/practice', title: 'Map practice: World', note: 'Timed map game', words: 'game quiz locate' },
+  { to: '/account', title: 'My progress', note: 'Tests, accuracy, streaks, leaderboards', words: 'account sign in login profile streak leaderboard rank' },
+  ...CSAT_LESSONS.map(([id, title]) => ({ to: `/prelims/csat/learn/${id}`, title, note: 'CSAT lesson', words: 'csat lesson' })),
+]
+
+// pages that match what was typed: every word must start a word of the title, note or the extra words; titles first
+export function searchPages(query, limit = 7) {
+  const q = query.toLowerCase().split(/[^a-z0-9]+/).filter(Boolean)
+  if (!q.length) return []
+  const has = (text, w) => ` ${text.toLowerCase().replace(/[^a-z0-9]+/g, ' ')}`.includes(` ${w}`)
+  return SITE_PAGES.map((p, i) => {
+    let score = 0
+    for (const w of q) {
+      if (has(p.title, w)) score += 3
+      else if (p.words && has(p.words, w)) score += 2
+      else if (has(p.note, w)) score += 1
+      else return null
+    }
+    return { p, score: score / q.length, i }
+  }).filter(Boolean).sort((a, b) => b.score - a.score || a.i - b.i).slice(0, limit).map((x) => x.p)
+}

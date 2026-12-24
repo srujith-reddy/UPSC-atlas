@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { FRESH, useData } from '../getData.js'
 import { Link } from 'react-router-dom'
 import { questionPath } from '../pyqLinks.js'
 
@@ -57,11 +57,7 @@ function Example({ t }) {
 }
 
 export default function CsatReadingTricks() {
-  const [d, setD] = useState(null)
-  const [failed, setFailed] = useState(false)
-  useEffect(() => {
-    fetch('/data/pyq/csat-tricks.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : Promise.reject())).then(setD).catch(() => setFailed(true))
-  }, [])
+  const [d, failed] = useData('/data/pyq/csat-tricks.json', FRESH)
   if (failed) return <section className="cs__sec" id="reading-tricks"><p className="empty">The reading tricks could not be loaded. Reload to try again.</p></section>
   if (!d) return null
   const { meta, combined, statement_kinds: kinds } = d

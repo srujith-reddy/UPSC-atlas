@@ -1,4 +1,6 @@
+import { useState } from 'react'
 import { Link } from 'react-router-dom'
+import { readRecents } from '../recents.js'
 import { startTour } from '../tour/Tour.jsx'
 import Icon from '../icons.jsx'
 import { HeroObjects, PixelField } from '../HeroArt.jsx'
@@ -83,6 +85,26 @@ const FACTS = [
   ['Free', 'no sign-up to start'],
 ]
 
+// for a returning reader: the last pages opened on this device, one tap away
+function Resume() {
+  const [recent] = useState(() => readRecents().slice(0, 3))
+  if (!recent.length) return null
+  return (
+    <section className="resume" aria-labelledby="resume-title">
+      <h2 id="resume-title" className="section-title">Pick up where you left off</h2>
+      <div className="resume__list">
+        {recent.map((r) => (
+          <Link key={r.key} to={r.to} className="resume__card">
+            <span className="offer__icon"><Icon name={r.icon} /></span>
+            <span className="resume__body"><strong>{r.title}</strong>{r.note && <small>{r.note}</small>}</span>
+            <Icon name="arrow" size={16} className="offer__go" />
+          </Link>
+        ))}
+      </div>
+    </section>
+  )
+}
+
 export default function Home() {
   return (
     <div className="page home">
@@ -108,6 +130,8 @@ export default function Home() {
         </div>
         <HeroObjects />
       </section>
+
+      <Resume />
 
       <dl className="facts">
         {FACTS.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}

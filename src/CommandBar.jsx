@@ -1,8 +1,11 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useLocation, useNavigate } from 'react-router-dom'
 import { INDIA_LAYERS, WORLD_LAYERS } from './maps/config.js'
+import { SITE_PAGES, searchPages } from './nav.js'
+import { readRecents } from './recents.js'
 
-// Command bar (Ctrl+Space)
+// Search and command bar (Ctrl+Space, or the search button in the top bar)
+//   Plain words find pages, lessons, states and PYQs. A “/” at the start gives a command:
 //   Pages:     /prelims /mains /essentials /pyq /india /world /timeline /home
 //   Layers:    /river-tr   /rivers+tr+br-ramsar   /np tr lakes   /national parks - ramsar sites
 //              /onlyriver  /only water   /all  /fill (every layer, boundaries and relief too)  /none  /reset
@@ -397,6 +400,32 @@ function completions(value) {
   return out.slice(0, 7)
 }
 
+// Plain words: pages and lessons, state profiles, places on the open map, then the words in Prelims questions.
+// Rows are [text, note, group, address, command]; with neither an address nor a command, the text itself is the command.
+const STARTERS = ['/prelims/pyq', '/prelims/csat', '/mains', '/prelims/active-recall', '/essentials/maps/india', '/prelims/planner', '/notes']
+function searchSite(value) {
+  const q = value.trim()
+  if (!q) {
+    const last = readRecents().slice(0, 4).map((r, i) => [r.title, r.note, i === 0 ? 'Recent' : null, r.to])
+    const seen = new Set(last.map((r) => r[3]))
+    const pages = STARTERS.filter((to) => !seen.has(to)).map((to) => SITE_PAGES.find((p) => p.to === to)).map((p, i) => [p.title, p.note, i === 0 ? 'Go to' : null, p.to])
+    return [...last, ...pages, ['/help', 'Every map and timer command', 'Commands']]
+  }
+  const pages = searchPages(q).map((p) => [p.title, p.note, null, p.to])
+  const k = key(q)
+  const states = k.length >= 2 ? STATES.filter((n) => key(n).startsWith(k) || STATE_ALIASES[k] === n).slice(0, 3).map((n) => [n, 'State profile on the map', null, null, `/${n.toLowerCase()}`]) : []
+  const places = []
+  if (window.__atlasIndex) {
+    for (const r of matchFeatures(window.__atlasIndex, q)) {
+      if (places.length >= 4) break
+      if (!places.some(([c]) => c === r.props.name)) places.push([r.props.name, `${r.layerLabel} · on the map`, null, null, `/show ${r.props.name}`])
+    }
+  }
+  const find = (paper) => `/prelims/pyq/questions?${new URLSearchParams({ paper, q })}`
+  const pyqs = q.length < 3 ? [] : [[`Prelims GS questions with “${q}”`, 'PYQs', null, find('gs')], [`CSAT questions with “${q}”`, 'PYQs', null, find('csat')]]
+  return [...pages, ...states, ...places, ...pyqs].slice(0, 12)
+}
+
 export default function CommandBar() {
   const [open, setOpen] = useState(false)
   const [pos, setPos] = useState(() => {
@@ -407,7 +436,8 @@ export default function CommandBar() {
     return clampPos({ x: window.innerWidth - CUBE - 22, y: window.innerHeight - CUBE - 150 })
   })
 
-  const [value, setValue] = useState('/')
+  const [value, setValue] = useState('')
+  const [docked, setDocked] = useState(true) // true: at the top of the screen; false: beside the cube
   const [pick, setPick] = useState(-1)   // -1: nothing highlighted, Enter runs exactly what was typed
   const [msg, setMsg] = useState(null)
   const navigate = useNavigate()
@@ -417,11 +447,11 @@ export default function CommandBar() {
     const onKey = (e) => {
       if (e.ctrlKey && (e.code === 'Space' || e.key === ' ' )) {
         e.preventDefault()
-        setValue('/'); setPick(-1)
+        setValue(''); setPick(-1); setDocked(true)
         setOpen((o) => !o)
       } else if (e.key === 'Escape') setOpen(false)
     }
-    const onOpen = () => { setValue('/'); setPick(-1); setOpen(true) }
+    const onOpen = () => { setValue(''); setPick(-1); setDocked(true); setOpen(true) }
     const onMsg = (e) => setMsg(e.detail)   // results reported back by the map
     window.addEventListener('keydown', onKey)
     window.addEventListener('commandbar:open', onOpen)
@@ -438,8 +468,10 @@ export default function CommandBar() {
     return () => clearTimeout(t)
   }, [msg])
 
-  const parsed = useMemo(() => (value.trim().length > 1 && !['/help', '/?'].includes(value.trim().toLowerCase()) ? parseCommand(value) : null), [value])
+  const parsed = useMemo(() => (value.trim().startsWith('/') && value.trim().length > 1 && !['/help', '/?'].includes(value.trim().toLowerCase()) ? parseCommand(value) : null), [value])
+  const words = !value.trim().startsWith('/')
   const sugg = useMemo(() => {
+    if (!value.trim().startsWith('/')) return open ? searchSite(value) : []
     const fm = value.match(/^\/\s*(show|hide)\s+(.*)$/i)
     if (fm) {
       if (!fm[2].trim()) return SHOW_HIDE[fm[1].toLowerCase()]
@@ -479,13 +511,20 @@ export default function CommandBar() {
     const hints = HINTS.filter(([c]) => c.startsWith(q) && c !== q && !pages.some(([p]) => p === c))
     const found = [...pages, ...states, ...completions(value), ...hints].slice(0, 8)
     return found.length ? found : didYouMean(q)
-  }, [value, pathname])
+  }, [value, pathname, open])
+
+  function choose([text, , , to, cmd]) {
+    const c = cmd || text
+    if (to) { setOpen(false); setValue(''); navigate(to) }
+    else if (c.endsWith(' ') || c === '/help') { setValue(c); setPick(-1) }
+    else run(c)
+  }
 
   function run(cmdText) {
     const r = parseCommand(cmdText)
     if (r.error) { setMsg({ tone: 'err', text: r.error }); return }
     setOpen(false)
-    setValue('/')
+    setValue('')
     if (r.nav) { navigate(r.nav); setMsg({ tone: 'ok', text: r.text }); return }
     if (r.timer) { window.dispatchEvent(new CustomEvent('atlas:timer', { detail: r.timer })); setMsg({ tone: 'ok', text: r.text }); return }
     if (r.states) {
@@ -521,10 +560,11 @@ export default function CommandBar() {
     else if (e.key === 'Tab') {
       e.preventDefault()
       const s = sugg[pick >= 0 ? pick : 0]
-      if (s) { setValue(s[0]); setPick(-1) }
+      if (s && !s[3] && !s[4]) { setValue(s[0]); setPick(-1) }
     } else if (e.key === 'Enter') {
       e.preventDefault()
-      if (pick >= 0 && sugg[pick]) { run(sugg[pick][0]); return }  // a suggestion picked with the arrows
+      if (pick >= 0 && sugg[pick]) { choose(sugg[pick]); return }  // a suggestion picked with the arrows
+      if (words) { if (value.trim() && sugg[0]) choose(sugg[0]); return }  // plain words: the best match
       if (['/', '/help', '/?'].includes(value.trim().toLowerCase())) return
       run(value)                                                       // otherwise exactly what was typed
     }
@@ -534,12 +574,12 @@ export default function CommandBar() {
     <>
       {open && (
         <div className="cmdk" onMouseDown={(e) => { if (e.target === e.currentTarget) setOpen(false) }}>
-          <div className="cmdk__box" role="dialog" aria-label="Command bar" style={barPlacement(pos)}>
+          <div className="cmdk__box" role="dialog" aria-label="Search and commands" style={docked ? undefined : barPlacement(pos)}>
             <div className="cmdk__field">
               <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden><path fill="currentColor" d="M8.5 3a5.5 5.5 0 1 0 3.4 9.83l3.63 3.64 1.06-1.06-3.63-3.64A5.5 5.5 0 0 0 8.5 3Zm0 1.5a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z" /></svg>
               <input autoFocus value={value} onChange={(e) => { setValue(e.target.value); setPick(-1) }} onKeyDown={onKeyDown}
-                spellCheck={false} autoComplete="off" placeholder="Type a command: /show rivers, /clean, /reset, /pyq…" />
-              <kbd>Esc</kbd>
+                spellCheck={false} autoComplete="off" autoCapitalize="off" enterKeyHint="go" className={words ? '' : 'is-cmd'} aria-label="Search" placeholder="Search pages, lessons, states, PYQs…" />
+              <button type="button" className="cmdk__x" onClick={() => setOpen(false)} aria-label="Close search">Esc</button>
             </div>
             {parsed && (
               /^\/\s*(show|hide)\s*$/i.test(value)
@@ -550,26 +590,27 @@ export default function CommandBar() {
             )}
             {sugg.length > 0 && (
               <ul className="cmdk__list">
-                {sugg.map(([c, d, group], i) => [
+                {sugg.map(([c, d, group, to, cmd], i) => [
                   group && <li key={'g' + group} className="cmdk__group" aria-hidden>{group}</li>,
                   <li key={c + i}>
-                    <button className={i === pick ? 'is-on' : ''} onMouseEnter={() => setPick(i)} onMouseLeave={() => setPick(-1)}
-                      onClick={() => (c.endsWith(' ') ? setValue(c) : run(c))}>
-                      <code>{c}</code><span>{d}</span>
+                    <button className={i === pick || (words && value.trim() && pick < 0 && i === 0) ? 'is-on' : ''} onMouseEnter={() => setPick(i)} onMouseLeave={() => setPick(-1)}
+                      onClick={() => choose([c, d, group, to, cmd])}>
+                      {to || cmd ? <b>{c}</b> : <code>{c}</code>}<span>{d}</span>
                     </button>
                   </li>,
                 ])}
               </ul>
             )}
+            {words && value.trim() && sugg.length === 0 && <p className="cmdk__none">Nothing found for “{value.trim()}”. Try a shorter word, or type / for commands.</p>}
             <div className="cmdk__foot">
-              <span><kbd>↑</kbd><kbd>↓</kbd> pick</span><span><kbd>Tab</kbd> complete</span><span><kbd>↵</kbd> run</span>
-              <span><code>/help</code> all commands · <code>+</code> show · <code>-</code> hide</span>
+              <span><kbd>↑</kbd><kbd>↓</kbd> pick</span>{!words && <span><kbd>Tab</kbd> complete</span>}<span><kbd>↵</kbd> {words ? 'open' : 'run'}</span>
+              {words ? <span>Type <code>/</code> for map and timer commands</span> : <span><code>/help</code> all commands · <code>+</code> show · <code>-</code> hide</span>}
             </div>
           </div>
         </div>
       )}
       {msg && <div className={`cmdk-toast cmdk-toast--${msg.tone}`}>{msg.text}</div>}
-      <Cube pos={pos} setPos={setPos} open={open} onOpen={() => { setValue('/'); setPick(-1); setOpen(true) }} />
+      <Cube pos={pos} setPos={setPos} open={open} onOpen={() => { setValue(''); setPick(-1); setDocked(false); setOpen(true) }} />
     </>
   )
 }
@@ -636,7 +677,7 @@ function Cube({ open, onOpen, pos, setPos }) {
     <button className={`cmd-cube${open ? ' is-open' : ''}${drag.current?.moved ? ' is-dragging' : ''}`} style={{ left: pos.x, top: pos.y }}
       onPointerDown={onPointerDown} onPointerMove={onPointerMove} onPointerUp={onPointerUp} onPointerCancel={() => { drag.current = null }}
       onKeyDown={onKeyDown} onClick={(e) => { if (e.detail === 0) onOpen() }}
-      aria-label="Open command bar (Ctrl+Space). Drag to move." title="Commands · Ctrl+Space · drag to move">
+      aria-label="Search and commands (Ctrl+Space). Drag to move." title="Search and commands · Ctrl+Space · drag to move">
       <svg viewBox="0 0 32 32" width="22" height="22" aria-hidden>
         <path d="M16 3 L28 9.5 L16 16 L4 9.5 Z" fill="#6ee7b7" />
         <path d="M4 9.5 L16 16 L16 29 L4 22.5 Z" fill="#10b981" />

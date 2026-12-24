@@ -2,6 +2,8 @@ import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { questionPath } from '../pyqLinks.js'
 import Spinner from '../Spinner.jsx'
+import { FRESH, useData } from '../getData.js'
+import { CSAT_LESSONS } from '../nav.js'
 import { loadLesson } from './csatLessons/index.js'
 import { METHODS } from './csatMethods.js'
 import Paper from './Paper.jsx'
@@ -54,19 +56,13 @@ function Table({ columns, rows }) {
 export default function CsatLesson() {
   const { id } = useParams()
   const [lesson, setLesson] = useState(undefined)
-  const [bank, setBank] = useState(null)
-  const [guide, setGuide] = useState(null)
+  const [bank, bankFailed] = useData('/data/pyq/csat.json', FRESH)
+  const [guide, guideFailed] = useData('/data/pyq/csat-guide.json', FRESH)
   const [error, setError] = useState(false)
   useEffect(() => {
     let live = true
     setLesson(undefined)
-    loadLesson(id).then((l) => {
-      if (!live) return
-      setLesson(l)
-      if (!l) return
-      return Promise.all(['/data/pyq/csat.json', '/data/pyq/csat-guide.json'].map((u) => fetch(u).then((r) => (r.ok ? r.json() : Promise.reject()))))
-        .then(([b, g]) => { if (live) { setBank(b); setGuide(g) } })
-    }).catch(() => live && setError(true))
+    loadLesson(id).then((l) => { if (live) setLesson(l) }).catch(() => live && setError(true))
     return () => { live = false }
   }, [id])
   if (lesson === null) {
@@ -74,9 +70,11 @@ export default function CsatLesson() {
       <div className="page"><p className="empty">This lesson doesn’t exist yet. <Link to="/prelims/csat#methods">See all CSAT question types</Link>.</p></div>
     )
   }
-  if (error) return <div className="page"><p className="empty">The lesson could not be loaded. Reload to try again.</p></div>
+  if (error || bankFailed || guideFailed) return <div className="page"><p className="empty">The lesson could not be loaded. Reload to try again.</p></div>
   if (!lesson || !bank || !guide) return <div className="page"><Spinner label="Loading the lesson…" /></div>
   const card = guide.cards.find((c) => c.id === id)
+  const at = CSAT_LESSONS.findIndex(([x]) => x === id)
+  const around = [['Previous lesson', CSAT_LESSONS[at - 1]], ['Next lesson', CSAT_LESSONS[at + 1]]]
   const byId = new Map(bank.questions.map((q) => [q.id, q]))
   const toolName = Object.fromEntries(lesson.tools.map((t) => [t.id, t.name]))
   return (
@@ -223,6 +221,11 @@ export default function CsatLesson() {
             {card.parts.map((p) => <Link key={p.micro} to={practiseLink(p)}>{p.label} <i>{p.n}</i></Link>)}
           </div>
         )}
+        <nav className="cs-l__around" aria-label="Other lessons">
+          {around.map(([label, l]) => (l
+            ? <Link key={label} to={`/prelims/csat/learn/${l[0]}`}><small>{label}</small><strong>{l[1]}</strong></Link>
+            : <span key={label} />))}
+        </nav>
         <p className="cs__note"><Link to={`/prelims/csat#csat-${id}`}>Back to the {METHODS[id]?.title || 'CSAT'} card</Link> · <Link to="/prelims/csat#methods">All CSAT question types</Link></p>
       </section>
     </div>

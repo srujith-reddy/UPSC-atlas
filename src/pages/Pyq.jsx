@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import Spinner from '../Spinner.jsx'
+import { getData } from '../getData.js'
 import Icon from '../icons.jsx'
 import { Link, useLocation, useNavigate, useSearchParams } from 'react-router-dom'
 import { paperName, questionPath, questionTitle, yearPath } from '../pyqLinks.js'
@@ -61,7 +62,7 @@ const supplementalRequests = new Map()
 
 function loadSupplemental(exam) {
   if (!supplementalRequests.has(exam)) {
-    const request = getJson(`/data/pyq/${exam}.json`).then(({ papers }) => papers).catch((error) => {
+    const request = getData(`/data/pyq/${exam}.json`).then(({ papers }) => papers).catch((error) => {
       supplementalRequests.delete(exam)
       throw error
     })
@@ -101,23 +102,13 @@ const STORE = 'pyq-progress-v1'
 const LETTERS = ['a', 'b', 'c', 'd', 'e']
 const NO_QUESTIONS = []
 
-// fetch JSON, retrying a flaky network twice before giving up
-async function getJson(url, tries = 3) {
-  for (let i = 0; ; i++) {
-    try {
-      const response = await fetch(url)
-      if (!response.ok) throw new Error(`${url}: ${response.status}`)
-      return await response.json()
-    } catch (error) {
-      if (i >= tries - 1) throw error
-      await new Promise((r) => setTimeout(r, 600 * (i + 1)))
-    }
-  }
-}
+// what earlier visits to the page already loaded: a return starts with it, without a loading state
+const loaded = { banks: {}, exams: {}, tags: null }
 
 async function loadTagData() {
+  if (loaded.tags) return loaded.tags
   const [catalog, index] = await Promise.all(['tags', 'question-tags'].map(async (file) => {
-    return getJson(`/data/pyq/${file}.json`)
+    return getData(`/data/pyq/${file}.json`)
   }))
   if (catalog.version !== 2 || catalog.version !== index.version) throw new Error('PYQ tag versions do not match')
 
@@ -131,13 +122,14 @@ async function loadTagData() {
       }
     }
   }
-  return { labels, catalog: catalog.papers, assignments: index.papers }
+  loaded.tags = { labels, catalog: catalog.papers, assignments: index.papers }
+  return loaded.tags
 }
 
 // Sub-topic practice sets (scripts/build_pyq_sets.py): question ids per set, mixed across all exams
 let setsRequest = null
 function loadSets() {
-  setsRequest ||= getJson('/data/pyq/sets.json').catch((error) => { setsRequest = null; throw error })
+  setsRequest ||= getData('/data/pyq/sets.json').catch((error) => { setsRequest = null; throw error })
   return setsRequest
 }
 
@@ -206,9 +198,9 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
   const randomSize = Math.max(5, Math.min(200, Number(params.get('random')) || RANDOM_SIZE))
   const [setsData, setSetsData] = useState(null)
   const [setsFailed, setSetsFailed] = useState(false)
-  const [data, setData] = useState({})
-  const [supplemental, setSupplemental] = useState({})
-  const [tags, setTags] = useState(null)
+  const [data, setData] = useState(() => ({ ...loaded.banks }))
+  const [supplemental, setSupplemental] = useState(() => ({ ...loaded.exams }))
+  const [tags, setTags] = useState(loaded.tags)
   const [tagLoadFailed, setTagLoadFailed] = useState(false)
   const [loadFailed, setLoadFailed] = useState({})   // paper id -> true when its question file could not be loaded
   const [reloadKey, setReloadKey] = useState(0)
@@ -226,11 +218,11 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
     if (data[paper]) return
     let active = true
     setLoadFailed((f) => ({ ...f, [paper]: false }))
-    getJson(p.file)
+    getData(p.file)
       .then(async (bank) => {
         if (paper !== 'gs') return bank
         try {
-          const archive = await getJson('/data/pyq/cse-1995-2010.json')
+          const archive = await getData('/data/pyq/cse-1995-2010.json')
           return {
             ...bank,
             questions: [...bank.questions, ...archive.questions],
@@ -240,7 +232,7 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
         }
       })
       // a failed load is not cached as "no questions": it shows a retry button instead
-      .then((j) => setData((d) => ({ ...d, [paper]: j })))
+      .then((j) => { if (!j.archiveUnavailable) loaded.banks[paper] = j; setData((d) => ({ ...d, [paper]: j })) })
       .catch(() => { if (active) setLoadFailed((f) => ({ ...f, [paper]: true })) })
     return () => { active = false }
   }, [paper, data, reloadKey])
@@ -249,6 +241,7 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
     let active = true
     for (const exam of source.split(',').filter((id) => SUPPLEMENTAL_EXAMS.includes(id))) {
       loadSupplemental(exam).then((papers) => {
+        loaded.exams[exam] = papers
         if (active) setSupplemental((current) => ({ ...current, [exam]: papers }))
       }).catch(() => {
         if (active) setSupplemental((current) => ({ ...current, [exam]: null }))

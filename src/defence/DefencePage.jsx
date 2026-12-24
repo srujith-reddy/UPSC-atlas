@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
+import { getData } from '../getData.js'
 import { Link } from 'react-router-dom'
 import { UPDATED, SOURCES } from './content.js'
 import { SECTIONS } from './chapters.js'
@@ -20,7 +21,7 @@ export default function DefencePage() {
 
   useEffect(() => {
     let live = true
-    fetch('/data/pyq/defence.json').then((r) => r.json()).then((d) => { if (live) setPyqs(d) }).catch(() => {})
+    getData('/data/pyq/defence.json').then((d) => { if (live) setPyqs(d) }).catch(() => {})
     return () => { live = false }
   }, [])
 

@@ -1,7 +1,8 @@
-import { Fragment, useEffect, useState } from 'react'
+import { Fragment, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { pyqQuestionLink } from '../pyqLinks.js'
 import Spinner from '../Spinner.jsx'
+import { FRESH, useData } from '../getData.js'
 
 // Which option was right, how often: answer letters, statement combinations, the 2022+ "how many" options and the
 // Statement-I / II format. Numbers from scripts/analyse_answers.py (public/data/pyq/answer-patterns.json).
@@ -15,11 +16,7 @@ const pct = (a, b) => (b ? Math.round((1000 * a) / b) / 10 : 0)
 const sum = (xs) => xs.reduce((s, x) => s + x, 0)
 
 export default function AnswerPatterns() {
-  const [d, setD] = useState(null)
-  const [error, setError] = useState(false)
-  useEffect(() => {
-    fetch('/data/pyq/answer-patterns.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : Promise.reject())).then(setD).catch(() => setError(true))
-  }, [])
+  const [d, error] = useData('/data/pyq/answer-patterns.json', FRESH)
   if (error) return <p className="empty">The answer patterns could not be loaded. Reload to try again.</p>
   if (!d) return <Spinner label="Loading answer patterns…" />
   const { letters } = d

@@ -1,8 +1,9 @@
 import { useEffect, useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Link, useLocation } from 'react-router-dom'
 import { questionPath } from '../pyqLinks.js'
 import { useHistoryView } from '../useRouteScroll.js'
 import Spinner from '../Spinner.jsx'
+import { FRESH, useData } from '../getData.js'
 import { METHODS, SECTIONS } from './csatMethods.js'
 import CsatReadingTricks from './CsatReadingTricks.jsx'
 import { LESSONS } from './csatLessons/index.js'
@@ -20,22 +21,29 @@ const SECTION_LABEL = Object.fromEntries(SECTIONS.map((s) => [s.id, s.label]))
 const fmt = (n) => (Math.round(n * 100) / 100).toLocaleString('en-IN')
 const practiseLink = (p) => `/prelims/pyq/questions?${new URLSearchParams({ paper: 'csat', topic: p.topic, micro: p.micro })}`
 
+const MOVES = ['wheel', 'touchstart', 'keydown', 'pointerdown']
+const jumped = new Set()  // history entries whose card link has been followed: Back returns to where the reader was
+
 export default function CsatGuide() {
-  const [data, setData] = useState(null)
-  const [error, setError] = useState(false)
+  const [data, error] = useData('/data/pyq/csat-guide.json', FRESH)
+  const { key } = useLocation()
   const [tab, setTab] = useHistoryView('csat-tab', 'maths', true)
-  useEffect(() => {
-    fetch('/data/pyq/csat-guide.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : Promise.reject())).then(setData).catch(() => setError(true))
-  }, [])
   // a link to #csat-<card id> opens that card's tab
   useEffect(() => {
     if (!data) return
     const id = decodeURIComponent(window.location.hash.replace('#csat-', ''))
     const card = data.cards.find((c) => c.id === id)
-    if (card) {
-      setTab(card.section)
-      setTimeout(() => document.getElementById(`csat-${id}`)?.scrollIntoView({ block: 'start' }), 50)
-    }
+    if (!card || jumped.has(key)) return
+    const mark = setTimeout(() => jumped.add(key))
+    setTab(card.section)
+    // the parts above the cards load a moment later and push them down, so keep the card at the top until the reader moves
+    const show = () => document.getElementById(`csat-${id}`)?.scrollIntoView({ block: 'start', behavior: 'instant' })
+    const watch = new ResizeObserver(show)
+    const stop = () => { watch.disconnect(); clearTimeout(timer); clearTimeout(mark); MOVES.forEach((e) => window.removeEventListener(e, stop)) }
+    const timer = setTimeout(stop, 4000)
+    MOVES.forEach((e) => window.addEventListener(e, stop, { passive: true }))
+    watch.observe(document.querySelector('.main'))
+    return stop
   }, [data]) // eslint-disable-line react-hooks/exhaustive-deps
   if (error) return <div className="page"><p className="empty">The CSAT guide could not be loaded. Reload to try again.</p></div>
   if (!data) return <div className="page"><Spinner label="Loading the CSAT guide…" /></div>

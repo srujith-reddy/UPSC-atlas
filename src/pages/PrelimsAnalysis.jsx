@@ -1,7 +1,8 @@
-import { Fragment, useEffect, useMemo, useState } from 'react'
+import { Fragment, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { pyqQuestionLink } from '../pyqLinks.js'
 import Spinner from '../Spinner.jsx'
+import { FRESH, useData } from '../getData.js'
 import './prelims-analysis.css'
 
 // ---------- labels and colours ----------
@@ -466,14 +467,10 @@ function SubjectDeepDive({ s, all, periods, years, tipBind }) {
 
 // ---------- page ----------
 export default function PrelimsAnalysis() {
-  const [d, setD] = useState(null)
-  const [error, setError] = useState(false)
+  const [d, error] = useData('/data/pyq/prelims-analysis.json', FRESH)
   const [subject, setSubject] = useState('gs/environment')
   const [hook, setHook] = useState('scitech')
   const [tipBind, tipNode] = useTip()
-  useEffect(() => {
-    fetch('/data/pyq/prelims-analysis.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : Promise.reject())).then(setD).catch(() => setError(true))
-  }, [])
 
   const calc = useMemo(() => {
     if (!d) return null

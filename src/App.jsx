@@ -1,17 +1,12 @@
-import { lazy, Suspense, useEffect, useState } from 'react'
-import { Link, Navigate, NavLink, Route, Routes, useLocation, useNavigate, useParams } from 'react-router-dom'
+import { memo, Suspense, useContext, useDeferredValue, useEffect, useLayoutEffect, useRef, useState } from 'react'
+import { Link, Navigate, NavLink, Route, Routes, UNSAFE_LocationContext as LocationContext, useNavigate, useParams } from 'react-router-dom'
 import Home from './pages/Home.jsx'
 import Phase from './pages/Phase.jsx'
-import Syllabus from './pages/Syllabus.jsx'
 import Essentials from './pages/Essentials.jsx'
-import PracticeHub from './practice/PracticeHub.jsx'
 import Spinner from './Spinner.jsx'
-import Pyq from './pages/Pyq.jsx'
 import { PAGE_YEARS, questionId } from './pyqLinks.js'
 import CommandBar from './CommandBar.jsx'
 import Timer from './Timer.jsx'
-import Account from './pages/Account.jsx'
-import About from './pages/About.jsx'
 import { useRouteScroll } from './useRouteScroll.js'
 import { useAccount } from './AccountContext.jsx'
 import { joinLiveVisitors } from './liveVisitors.js'
@@ -24,61 +19,14 @@ import { usePlannerSync } from './planner/sync.js'
 import { useNotesSync } from './notes/sync.js'
 import { useStudyTimer } from './studyTime.js'
 import Tour from './tour/Tour.jsx'
+import { NAV } from './nav.js'
+import { Page } from './pageLoaders.js'
+import { recordPage } from './recents.js'
 
-const ActiveRecall = lazy(() => import('./pages/ActiveRecall.jsx'))
-const Tricks = lazy(() => import('./pages/Tricks.jsx'))
-const PrelimsAnalysis = lazy(() => import('./pages/PrelimsAnalysis.jsx'))
-const CsatGuide = lazy(() => import('./pages/CsatGuide.jsx'))
-const CsatLesson = lazy(() => import('./pages/CsatLesson.jsx'))
-// the map library is large: it loads with the map pages, and is fetched quietly once the first page is idle
-const loadMaps = () => import('./maps/MapsPage.jsx')
-const MapsPage = lazy(loadMaps)
-if (typeof window !== 'undefined') {
-  const warm = () => loadMaps().catch(() => {})
-  if ('requestIdleCallback' in window) window.requestIdleCallback(warm, { timeout: 6000 })
-  else setTimeout(warm, 3000)
-}
-const PolityPractice = lazy(() => import('./practice/PolityPractice.jsx'))
-const MapPractice = lazy(() => import('./practice/MapPractice.jsx'))
-const TimelinePage = lazy(() => import('./timeline/TimelinePage.jsx'))
-const EnvTimeline = lazy(() => import('./climate/EnvTimeline.jsx'))
-const ModernTimeline = lazy(() => import('./history/ModernTimeline.jsx'))
-const DefencePage = lazy(() => import('./defence/DefencePage.jsx'))
-const Planner = lazy(() => import('./planner/Planner.jsx'))
-const NotesPage = lazy(() => import('./notes/NotesPage.jsx'))
-const MainsPage = lazy(() => import('./mains/MainsPage.jsx'))
-const GroupsPage = lazy(() => import('./groups/GroupsPage.jsx'))
-
-const NAV = [
-  { to: '/prelims', label: 'Prelims', hint: 'PYQs, tests, practice games, tricks, planner', items: [
-    ['/prelims/pyq', 'Previous year questions', 'GS + CSAT, tests and sub-topic sets'],
-    ['/prelims/practice', 'Practice games', 'Map games and Polity Recall'],
-    ['/prelims/active-recall', 'Active Recall', 'Chapter-wise self-test'],
-    ['/prelims/tricks', 'Elimination tricks', '49 tricks tested on PYQs'],
-    ['/prelims/analysis', 'PYQ trend analysis', 'Weightage, static vs current, micro-topics'],
-    ['/prelims/csat', 'CSAT guide', 'How the paper changed, a method for each type'],
-    ['/prelims/planner', 'Syllabus tracker & planner', 'Status, revisions, daily plan'],
-    ['/prelims/syllabus', 'Syllabus', 'Prelims and Mains, paper by paper'],
-  ] },
-  { to: '/mains', label: 'Mains', hint: 'GS PYQs 2011–2026 by syllabus, year, theme and subject', items: [
-    ['/mains', 'Syllabus tree', 'Pointer → micro-theme → questions'],
-    ['/mains?view=year', 'Year-wise', 'Each year in paper order'],
-    ['/mains?view=theme', 'Theme-wise', 'Questions grouped by theme'],
-    ['/mains?view=subject', 'Subject-wise', 'History, polity, economy and more'],
-    ['/prelims/syllabus?stage=mains', 'Mains syllabus', 'GS I–IV, Essay and Optional'],
-  ] },
-  { to: '/essentials', label: 'Essentials', hint: 'Maps, timelines, defence', items: [
-    ['/essentials/maps/india', 'India Atlas', 'States, rivers, parks, passes'],
-    ['/essentials/maps/world', 'World Atlas', 'Countries, straits, seas, places in news'],
-    ['/essentials/timeline', 'Ancient & Medieval timeline', 'Kingdoms with maps'],
-    ['/essentials/modern-history', 'Modern India timeline', '1498 to 1950, year by year'],
-    ['/essentials/environment', 'Environment conventions', 'Summits, treaties and COPs'],
-    ['/essentials/defence', 'Defence technology', 'Missiles, aircraft, navy, space'],
-  ] },
-  { to: '/notes', label: 'Notes', hint: 'Your notes and mistakes notebook' },
-  { to: '/groups', label: 'Groups', hint: 'Private study groups: progress and resources' },
-  { to: '/about', label: 'About', hint: 'About UPSCAtlas' },
-]
+const {
+  Pyq, ActiveRecall, Tricks, PrelimsAnalysis, CsatGuide, CsatLesson, Planner, Syllabus, PracticeHub, PolityPractice, MainsPage,
+  MapPractice, MapsPage, TimelinePage, EnvTimeline, ModernTimeline, DefencePage, NotesPage, GroupsPage, Account, About,
+} = Page
 
 // a dropdown item with a query (e.g. /mains?view=year) is current only when the URL's view matches too
 function dropMatch(to, search) {
@@ -88,8 +36,13 @@ function dropMatch(to, search) {
 }
 
 export default function App() {
-  const { pathname, search } = useLocation()
-  useRouteScroll('page')
+  // The address changes at once, but the page on screen stays until the next one is ready to show in full
+  // (its code may still be downloading); a thin bar at the top shows that it is coming.
+  const live = useContext(LocationContext)
+  const late = useDeferredValue(live)
+  const shown = late.location.pathname === live.location.pathname ? live : late
+  const { search } = live.location
+  const { pathname } = shown.location
   useEffect(() => {
     const previous = window.history.scrollRestoration
     window.history.scrollRestoration = 'manual'
@@ -113,7 +66,7 @@ export default function App() {
   // phones: the main links sit in a menu; it closes on every page change and on Escape
   const [menu, setMenu] = useState(false)
   const [shutMenu, setShutMenu] = useState(null)
-  useEffect(() => { setMenu(false) }, [pathname])
+  useEffect(() => { setMenu(false) }, [live.location])
   useEffect(() => {
     if (!menu) return
     const onKey = (e) => { if (e.key === 'Escape') setMenu(false) }
@@ -127,6 +80,8 @@ export default function App() {
   }, [focusable, focus])
   return (
     <div className={`app ${fullBleed ? 'app--full' : ''}`}>
+      <a href="#main" className="skip" onClick={(e) => { e.preventDefault(); document.getElementById('main')?.focus() }}>Skip to the page</a>
+      {shown !== live && <div className="going" role="progressbar" aria-label="Loading the page" />}
       <header className="topbar">
         <NavLink to="/" className="brand">
           <span className="brand__mark" aria-hidden>
@@ -156,26 +111,17 @@ export default function App() {
             </NavLink>
           ))}
           {focusable && <FocusButton on={focus} toggle={toggleFocus} />}
+          <button type="button" className="theme-switch search-switch" onClick={() => window.dispatchEvent(new Event('commandbar:open'))}
+            aria-label="Search the site" title="Search · Ctrl+Space">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden><circle cx="11" cy="11" r="6.5" /><path d="m16 16 4.5 4.5" /></svg>
+          </button>
           <ThemeSwitch />
           <Link to="/account" className={`topnav__link topnav__account${user ? ' is-user' : ''}`}>{user
             ? <><span className="topnav__avatar" aria-hidden>{(user.name || user.email || '?').trim()[0].toUpperCase()}</span><span className="topnav__long">My progress</span><span className="topnav__short">Progress</span></>
             : 'Sign in'}</Link>
           <MenuButton open={menu} toggle={() => setMenu((m) => !m)} />
         </nav>
-        {menu && (
-          <>
-            <nav className="mnav" id="mobile-menu" aria-label="Main menu">
-              {NAV.map((n) => (
-                <NavLink key={n.to} to={n.to} className={({ isActive }) => `mnav__link ${isActive ? 'is-active' : ''}`}>
-                  <span>{n.label}</span><small>{n.hint}</small>
-                </NavLink>
-              ))}
-              <NavLink to="/account" className={({ isActive }) => `mnav__link ${isActive ? 'is-active' : ''}`}>
-                <span>{user ? 'My progress' : 'Sign in'}</span><small>{user ? 'Your tests, notes and plan' : 'Save progress across devices'}</small>
-              </NavLink>
-            </nav>
-          </>
-        )}
+        {menu && <PhoneMenu pathname={live.location.pathname} search={search} user={user} close={() => setMenu(false)} />}
       </header>
       {menu && <button type="button" className="mnav__scrim" aria-label="Close menu" onClick={() => setMenu(false)} />}
       <CommandBar />
@@ -183,19 +129,51 @@ export default function App() {
       <SignupNudge />
       <Tour />
       <Timer />
-      <main className="main">
+      <Pages shown={shown} plain={fullBleed || notes} />
+      {!fullBleed && !notes && <MessageBar />}
+      {!fullBleed && !notes && <SiteFooter />}
+    </div>
+  )
+}
+
+// The page itself. It reads `shown`, not the live address (see App), and draws again only when that changes.
+const Pages = memo(function Pages({ shown, plain }) {
+  const { pathname } = shown.location
+  const box = useRef(null)
+  const before = useRef(null)
+  const [heard, setHeard] = useState('')
+  // a new page fades in; moving inside one tool (a note, a chapter, a question) does not
+  useLayoutEffect(() => {
+    const family = pathname.split('/').slice(0, pathname.startsWith('/prelims/csat') ? 5 : 3).join('/')
+    const prior = before.current
+    before.current = { family, pathname }
+    if (!prior || prior.pathname === pathname) return
+    setHeard(window.__pageTitleFor?.(pathname) || '')
+    if (prior.family !== family && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      box.current?.animate([{ opacity: 0.25 }, { opacity: 1 }], { duration: 180, easing: 'ease-out' })
+    }
+  }, [pathname])
+  useEffect(() => {
+    const t = setTimeout(() => recordPage(shown.location), 1500) // a page only passed through is not remembered
+    return () => clearTimeout(t)
+  }, [shown])
+  return (
+    <LocationContext.Provider value={shown}>
+      <p className="sr-only" role="status">{heard}</p>
+      <main className="main" id="main" tabIndex={-1} ref={box}>
         {/* Back sits at the top of the page, not in the navbar; full-screen tools keep their own controls */}
-        {pathname !== '/' && !fullBleed && !notes && <div className="backrow"><BackButton pathname={pathname} /></div>}
+        {pathname !== '/' && !plain && <div className="backrow"><BackButton pathname={pathname} /></div>}
+        <Suspense fallback={<PageLoader label="Loading…" />}>
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/prelims" element={<Phase phase="prelims" />} />
           <Route path="/prelims/syllabus" element={<Syllabus />} />
-          <Route path="/prelims/active-recall/:subject?/:chapter?/:section?" element={<Suspense fallback={<PageLoader label="Loading Active Recall…" />}><ActiveRecall /></Suspense>} />
-          <Route path="/prelims/planner" element={<Suspense fallback={<PageLoader label="Loading the planner…" />}><Planner /></Suspense>} />
-          <Route path="/prelims/tricks" element={<Suspense fallback={<PageLoader label="Loading the tricks…" />}><Tricks /></Suspense>} />
-          <Route path="/prelims/analysis" element={<Suspense fallback={<PageLoader label="Loading the analysis…" />}><PrelimsAnalysis /></Suspense>} />
-          <Route path="/prelims/csat" element={<Suspense fallback={<PageLoader label="Loading the CSAT guide…" />}><CsatGuide /></Suspense>} />
-          <Route path="/prelims/csat/learn/:id" element={<Suspense fallback={<PageLoader label="Loading the lesson…" />}><CsatLesson /></Suspense>} />
+          <Route path="/prelims/active-recall/:subject?/:chapter?/:section?" element={<ActiveRecall />} />
+          <Route path="/prelims/planner" element={<Planner />} />
+          <Route path="/prelims/tricks" element={<Tricks />} />
+          <Route path="/prelims/analysis" element={<PrelimsAnalysis />} />
+          <Route path="/prelims/csat" element={<CsatGuide />} />
+          <Route path="/prelims/csat/learn/:id" element={<CsatLesson />} />
           {/* current affairs was removed (Dec 2026): old links go to Essentials */}
           <Route path="/essentials/current-affairs/*" element={<Navigate to="/essentials" replace />} />
           <Route path="/prelims/current-affairs/*" element={<Navigate to="/essentials" replace />} />
@@ -207,35 +185,75 @@ export default function App() {
           <Route path="/prelims/pyq/csat/:year" element={<PyqYearPage paper="csat" />} />
           <Route path="/prelims/pyq/:year/:q" element={<PyqQuestionPage />} />
           <Route path="/prelims/pyq/:year" element={<PyqYearPage />} />
-          <Route path="/notes/:pageId?" element={<Suspense fallback={<PageLoader label="Loading your notes…" />}><NotesPage /></Suspense>} />
+          <Route path="/notes/:pageId?" element={<NotesPage />} />
           <Route path="/account" element={<Account />} />
-          <Route path="/groups" element={<Suspense fallback={<PageLoader label="Loading study groups…" />}><GroupsPage view="list" /></Suspense>} />
-          <Route path="/groups/join/:code" element={<Suspense fallback={<PageLoader label="Opening the invite…" />}><GroupsPage view="join" /></Suspense>} />
-          <Route path="/groups/:id" element={<Suspense fallback={<PageLoader label="Loading the group…" />}><GroupsPage view="group" /></Suspense>} />
+          <Route path="/groups" element={<GroupsPage view="list" />} />
+          <Route path="/groups/join/:code" element={<GroupsPage view="join" />} />
+          <Route path="/groups/:id" element={<GroupsPage view="group" />} />
           <Route path="/about" element={<About />} />
-          <Route path="/mains" element={<Suspense fallback={<PageLoader label="Loading Mains questions…" />}><MainsPage /></Suspense>} />
+          <Route path="/mains" element={<MainsPage />} />
           <Route path="/essentials" element={<Essentials />} />
           <Route path="/prelims/practice" element={<PracticeHub />} />
-          <Route path="/prelims/practice/polity" element={<Suspense fallback={<PageLoader label="Loading Polity Recall…" />}><PolityPractice /></Suspense>} />
+          <Route path="/prelims/practice/polity" element={<PolityPractice />} />
           <Route path="/essentials/practice" element={<Navigate to="/prelims/practice" replace />} />
           <Route path="/essentials/practice/polity" element={<Navigate to="/prelims/practice/polity" replace />} />
-          <Route path="/essentials/maps/:region/practice" element={<Suspense fallback={<PageLoader label="Loading map practice…" />}><MapPractice /></Suspense>} />
+          <Route path="/essentials/maps/:region/practice" element={<MapPractice />} />
           <Route path="/essentials/practice/map/:region" element={<OldGameRedirect />} />
           <Route path="/essentials/games" element={<Navigate to="/prelims/practice" replace />} />
           <Route path="/essentials/games/polity" element={<Navigate to="/prelims/practice/polity" replace />} />
           <Route path="/essentials/maps" element={<ThemedMaps />} />
           <Route path="/essentials/maps/:region" element={<ThemedMaps />} />
           <Route path="/essentials/maps/:region/game" element={<OldGameRedirect />} />
-          <Route path="/essentials/timeline" element={<Suspense fallback={<PageLoader label="Loading the timeline…" />}><TimelinePage /></Suspense>} />
-          <Route path="/essentials/environment" element={<Suspense fallback={<PageLoader label="Loading the conventions timeline…" />}><EnvTimeline /></Suspense>} />
-          <Route path="/essentials/modern-history" element={<Suspense fallback={<PageLoader label="Loading the modern history timeline…" />}><ModernTimeline /></Suspense>} />
-          <Route path="/essentials/defence" element={<Suspense fallback={<PageLoader label="Loading Defence Technology…" />}><DefencePage /></Suspense>} />
+          <Route path="/essentials/timeline" element={<TimelinePage />} />
+          <Route path="/essentials/environment" element={<EnvTimeline />} />
+          <Route path="/essentials/modern-history" element={<ModernTimeline />} />
+          <Route path="/essentials/defence" element={<DefencePage />} />
           <Route path="*" element={<Home />} />
         </Routes>
+        </Suspense>
       </main>
-      {!fullBleed && !notes && <MessageBar />}
-      {!fullBleed && !notes && <SiteFooter />}
-    </div>
+      <PageScroll />
+    </LocationContext.Provider>
+  )
+})
+
+function PageScroll() {
+  useRouteScroll('page')
+  return null
+}
+
+// Phones: every section opens to its own pages, so any tool is two taps away
+function PhoneMenu({ pathname, search, user, close }) {
+  const [open, setOpen] = useState(() => NAV.find((n) => n.items && (pathname === n.to || pathname.startsWith(`${n.to}/`)))?.to ?? null)
+  return (
+    <nav className="mnav" id="mobile-menu" aria-label="Main menu">
+      {NAV.map((n) => (
+        <div key={n.to} className="mnav__sec">
+          <div className="mnav__row">
+            {/* the page already open: a tap only closes the menu */}
+            <NavLink to={n.to} className={({ isActive }) => `mnav__link ${isActive ? 'is-active' : ''}`} onClick={close}>
+              <span>{n.label}</span><small>{n.hint}</small>
+            </NavLink>
+            {n.items && (
+              <button type="button" className={`mnav__more${open === n.to ? ' is-on' : ''}`} aria-expanded={open === n.to}
+                aria-label={`${open === n.to ? 'Hide' : 'Show'} the pages in ${n.label}`} onClick={() => setOpen(open === n.to ? null : n.to)}>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="m6 9 6 6 6-6" /></svg>
+              </button>
+            )}
+          </div>
+          {open === n.to && (
+            <div className="mnav__sub">
+              {n.items.map(([to, label]) => (
+                <NavLink key={to} to={to} onClick={close} className={({ isActive }) => (isActive && dropMatch(to, search) ? 'is-active' : '')}>{label}</NavLink>
+              ))}
+            </div>
+          )}
+        </div>
+      ))}
+      <NavLink to="/account" onClick={close} className={({ isActive }) => `mnav__link ${isActive ? 'is-active' : ''}`}>
+        <span>{user ? 'My progress' : 'Sign in'}</span><small>{user ? 'Your tests, notes and plan' : 'Save progress across devices'}</small>
+      </NavLink>
+    </nav>
   )
 }
 
@@ -307,7 +325,7 @@ function ThemeSwitch() {
 // The map's base colours are baked into its style, so it is rebuilt when the theme changes
 function ThemedMaps() {
   const [theme] = useTheme()
-  return <Suspense fallback={<PageLoader label="Loading the Atlas…" />}><MapsPage key={theme} /></Suspense>
+  return <MapsPage key={theme} />
 }
 
 // one question (/prelims/pyq/2024/q49, /prelims/pyq/csat/2024/q49) or one year's paper (/prelims/pyq/2024,
@@ -328,7 +346,7 @@ function PyqYearPage({ paper = 'gs' }) {
   return <Pyq showQuestions fixedPaper={paper} yearPage={y} />
 }
 
-// Shown while a section's code is downloading
+// Shown while the first page's code is downloading (later pages load behind the page on screen)
 function PageLoader({ label }) {
   return <div className="page-loader" role="status"><Spinner size={26} /><span>{label}</span></div>
 }

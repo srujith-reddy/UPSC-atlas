@@ -2,6 +2,7 @@
 // and the answer the solution reaches matches it; every tool a question or cue points to exists; the index count is right.
 // Run: node scripts/check_csat_lessons.mjs
 import { readFileSync, readdirSync } from 'node:fs'
+import { CSAT_LESSONS } from '../src/nav.js'
 import { markUp, statementsIn, walk } from '../src/pages/paperMath.js'
 
 const dir = new URL('../src/pages/csatLessons/', import.meta.url)
@@ -58,6 +59,7 @@ for (const f of readdirSync(dir).filter((f) => f.endsWith('.js') && f !== 'index
   const l = (await import(new URL(f, dir).href)).default
   const tools = new Set(l.tools.map((t) => t.id))
   console.log(`${id}: ${l.basics.length} basics, ${l.spot.cues.length} cues, ${l.tools.length} tools, ${l.ladder.length} PYQs, ${l.traps.length} traps`)
+  if (CSAT_LESSONS.find(([x]) => x === id)?.[1] !== l.title) fail(id, 'title differs from CSAT_LESSONS in nav.js')
   if (counts[id] !== l.ladder.length) fail(id, `index says ${counts[id]} PYQs, lesson has ${l.ladder.length}`)
   for (const [, , t] of l.spot.cues) if (!tools.has(t)) fail(id, `cue points to missing tool ${t}`)
   for (const b of l.basics) { if (b.paper) checkPaper(b.h, b.paper); if (b.check?.paper) checkPaper(b.h, b.check.paper) }

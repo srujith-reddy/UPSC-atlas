@@ -218,3 +218,10 @@
 .cs-l__think .pp { margin-top: 6px; }
 .cs-l__check .pp { margin-bottom: 10px; }
 .cs-l__words summary { cursor: pointer; padding: 10px 0 2px; font-size: 13.5px; color: var(--text-3); }
+
+.cs-l__around { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 26px 0 14px; }
+.cs-l__around a { display: grid; gap: 3px; padding: 14px 16px; border: 1px solid var(--line-2); border-radius: 12px; background: var(--bg-2); color: var(--text); text-decoration: none; }
+.cs-l__around a:last-child { text-align: right; }
+.cs-l__around a:hover { border-color: var(--accent-2); }
+.cs-l__around small { color: var(--text-3); font-size: 12.5px; }
+.cs-l__around strong { font-size: 15px; line-height: 1.35; }

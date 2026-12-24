@@ -3,6 +3,7 @@ import { Link, useNavigationType } from 'react-router-dom'
 import { pyqQuestionLink } from '../pyqLinks.js'
 import { useHistoryView } from '../useRouteScroll.js'
 import Spinner from '../Spinner.jsx'
+import { FRESH, getData, useData } from '../getData.js'
 import { QuestionTable, noteMistake } from './Pyq.jsx'
 import AnswerPatterns from './AnswerPatterns.jsx'
 import './tricks.css'
@@ -32,8 +33,7 @@ const qn = (n) => (n === 1 ? 'question' : 'questions')
 const times = (n) => (n === 1 ? 'time' : 'times')
 
 export default function Tricks() {
-  const [data, setData] = useState(null)
-  const [error, setError] = useState(false)
+  const [data, error] = useData('/data/pyq/tricks.json', FRESH)
   // The tab and any open popup (step by step, practice) belong to this history entry, so Back from a question
   // link brings the page back exactly as it was, popup and step included (the page's scroll is restored by App).
   const [tab, setTab] = useHistoryView('tricks-tab', 'use', true)
@@ -42,9 +42,6 @@ export default function Tricks() {
   // null | { kind: 'walk', id, step } | { kind: 'practice' | 'newp', id, idx, cut, shown } | { kind: 'mixed', idx, cut, shown }
   const [open, setOpen] = useHistoryView('tricks-open', null)
   const returning = useNavigationType() === 'POP' && (window.history.state?.idx ?? 0) > 0
-  useEffect(() => {
-    fetch('/data/pyq/tricks.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : Promise.reject())).then(setData).catch(() => setError(true))
-  }, [])
   // a link to #trick-<id> opens the tab that trick is in
   useEffect(() => {
     if (!data) return
@@ -1452,7 +1449,7 @@ function NewPatterns({ items, onPractise }) {
 // "Try it on PYQs": one question at a time. First see what the trick says, then cross out options, then reveal the answer.
 let gsCache = null
 function loadGs() {
-  gsCache ??= fetch('/data/pyq/gs.json').then((r) => r.json()).then((d) => Object.fromEntries(d.questions.map((q) => [q.id, q])))
+  gsCache ??= getData('/data/pyq/gs.json').then((d) => Object.fromEntries(d.questions.map((q) => [q.id, q])))
   return gsCache
 }
 
