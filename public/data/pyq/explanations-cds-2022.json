@@ -54,5 +54,909 @@
     "Option A mismatches Cirrus → High fog \"Low Ceiling\" · Cumulus → Storm clouds · Nimbostratus → Fair-weather clouds · Stratus → Entirely of ice particles.",
     "Option B mismatches Cirrus → High fog \"Low Ceiling\" · Stratus → Entirely of ice particles.",
     "Option D mismatches Cumulus → Storm clouds · Nimbostratus → Fair-weather clouds."
+  ],
+  "cds-gs-2022-1-cav-001": [
+    "Magnification equals image height divided by object height. The plus sign tells us the image is upright. The number 2 tells us it is twice as tall as the object.",
+    "For a single lens viewing a real object, an upright image is virtual. An inverted image would have negative magnification and a smaller image would have magnitude below one."
+  ],
+  "cds-gs-2022-1-002": [
+    "Resistivity measures how strongly a material opposes current for a given shape. Silver conducts exceptionally well. Nichrome resists current enough to generate useful heat in heating elements.",
+    "Glass is an insulator with very few mobile charge carriers at room temperature. Place silver first, nichrome between the two and glass last in increasing resistivity."
+  ],
+  "cds-gs-2022-1-cav-003": [
+    "A short circuit creates a very low resistance path across the supply. From I = V/R, reducing resistance sharply at roughly constant voltage produces a large current.",
+    "The surge can heat wires and trip a breaker. Current may drop to zero after protection operates, but the immediate effect is a surge. Regular fluctuations are unnecessary."
+  ],
+  "cds-gs-2022-1-cav-004": [
+    "Green or green-and-yellow insulation conventionally identifies protective earth. A live conductor carries the supply voltage. Confusing the two makes the last statement incorrect.",
+    "A motor produces motion from electricity. A generator uses electromagnetic induction. Around the centre of a current-carrying coil the field is approximately uniform, so nearby field lines look straight and parallel."
+  ],
+  "cds-gs-2022-1-cav-005": [
+    "Convert the time to seconds. Three minutes and 45 seconds gives 225 seconds. At 30 seconds per lap that is 7½ laps. Seven complete laps bring the boy back to the start.",
+    "The extra half lap leaves him directly opposite. Displacement measures the straight line between those points, the 200 m diameter. The 100 m radius reaches only the centre."
+  ],
+  "cds-gs-2022-1-cav-006": [
+    "Gravitational force is proportional to the product of masses divided by distance squared. Doubling one mass multiplies the force by two. Doubling separation divides it by four.",
+    "Combine the changes to get 2/4 = 1/2. The factors would cancel only if distance appeared to the first power. The force therefore halves."
+  ],
+  "cds-gs-2022-1-cav-007": [
+    "Balance carbon and hydrogen first. One glucose molecule, C₆H₁₂O₆, yields six CO₂ and six H₂O molecules on complete combustion. Those products contain 12 + 6 = 18 oxygen atoms.",
+    "Glucose supplies six oxygen atoms. The remaining twelve come from six O₂ molecules. The same ratio applies in moles, so twelve counts individual atoms rather than pairs."
+  ],
+  "cds-gs-2022-1-cav-008": [
+    "Barium ions and sulphate ions form insoluble white barium sulphate. Barium remains at +2 and sulphate remains at −2. The ions rearrange without electron transfer, giving a precipitation reaction.",
+    "Oxidation can make butter rancid. Iron oxidises when rust forms, and oxidation of ethanol to acetic acid makes wine sour. These explain the other observations."
+  ],
+  "cds-gs-2022-1-cav-009": [
+    "Methanoic acid is the systematic name for formic acid. The name comes from formica, Latin for ant. Certain ants release it as a chemical defence.",
+    "Muscle metabolism is commonly associated with lactate, and urine carries urea and uric acid. The brain is not the characteristic source in this comparison. The ant clue identifies formic acid."
+  ],
+  "cds-gs-2022-1-cav-010": [
+    "Helium gas consists of single He atoms. Its molar mass is approximately 4 g/mol. Divide the sample mass by the mass of one mole to obtain 104 ÷ 4 = 26 mol.",
+    "Using the atomic number 2 gives 52 incorrectly. Doubling the molar mass as if helium were a diatomic gas gives 13. The check is 26 × 4 = 104 g."
+  ],
+  "cds-gs-2022-1-cav-011": [
+    "Yellow light comes from glowing carbon particles and the black smoke contains soot. Both indicate incomplete combustion. Unsaturated hydrocarbons often have a higher proportion of carbon and tend to burn sootily in air.",
+    "That tendency explains B. Limited oxygen can also make saturated fuels smoke, so the flame alone cannot establish saturation. Complete combustion would avoid soot, and moisture is unnecessary."
+  ],
+  "cds-gs-2022-1-cav-012": [
+    "Draw cyclohexane as a hexagon. Its six sides are six single carbon–carbon bonds. Each carbon also bonds to two hydrogen atoms, giving another 6 × 2 = 12 single bonds.",
+    "Together there are 18 single bonds and no double or triple bonds. Closing a ring does not create a double bond. The structure differs from benzene."
+  ],
+  "cds-gs-2022-1-cav-013": [
+    "The intended rule concerns oxides of non-metals. Many such oxides are acidic. For example, carbon dioxide reacts with water to form carbonic acid, while sulphur dioxide gives an acidic solution.",
+    "Simply dissolving an element need not produce an oxide. Some oxides, such as carbon monoxide, are neutral. Basic oxides and hydroxide formation are more characteristic of reactive metals."
+  ],
+  "cds-gs-2022-1-cav-014": [
+    "Genetic modification can change microbes and animals as well as plants. Bacteria engineered to produce human insulin provide a direct counterexample to the claim that applications are confined to crops.",
+    "Transgenesis may transfer an isolated gene. Pollen can carry a trait into compatible wild relatives. Introducing genetic material into an early embryo is one way to produce a transgenic animal."
+  ],
+  "cds-gs-2022-1-cav-015": [
+    "Food rubs against the mouth and oesophagus. Several layers of cells protect these surfaces, with flattened cells on top. This protective lining is stratified squamous epithelium.",
+    "Cuboidal epithelium commonly lines small ducts and kidney tubules. Smooth and striated muscles help move food, but they lie beneath the exposed lining."
+  ],
+  "cds-gs-2022-1-cav-016": [
+    "The cell membrane is a flexible lipid bilayer containing proteins. It can curve around material and enclose it in a small sac during endocytosis. Amoeba taking in food illustrates the process.",
+    "Cellulose belongs to plant cell walls. The membrane is selectively permeable, so unrestricted passage is false. Small gases such as oxygen and carbon dioxide can diffuse through it."
+  ],
+  "cds-gs-2022-1-cav-017": [
+    "Photosynthesis uses light energy to build sugars from carbon dioxide and water. Chloroplasts capture the light and provide the energy needed to fix carbon into organic molecules.",
+    "Respiration releases usable energy by breaking down fuels such as glucose. Degradation also means breakdown. Roots supply water and minerals, but mineral uptake alone cannot build a sugar molecule."
+  ],
+  "cds-gs-2022-1-cav-018": [
+    "Vitamin D promotes intestinal absorption of calcium and phosphate. When too little is available, growing bones mineralise poorly and may bend under body weight. This childhood disorder is rickets.",
+    "Vitamin C deficiency causes scurvy. Vitamin A deficiency can cause night blindness. B vitamin deficiencies include disorders such as beriberi. These lack the characteristic growth-plate problem."
+  ],
+  "cds-gs-2022-1-cav-020": [
+    "Sunlight includes visible and short-wave near-infrared radiation that ordinary glass can transmit. Cooler plants and soil emit longer-wave thermal infrared, much of which glass absorbs. A best describes this difference.",
+    "Glass neither transmits nor blocks all infrared wavelengths equally. A real greenhouse also stays warm because its enclosure restricts the escape of heated air by convection."
+  ],
+  "cds-gs-2022-1-cav-021": [
+    "Weight is the force W = mg. Moving the object leaves its mass unchanged. If gravity becomes nine times stronger, multiply the original weight of 9 N by nine to get 81 N.",
+    "The question offers the factor of change, so choose nine times. Dividing by nine would describe weaker gravity. Constant mass does not imply constant weight."
+  ],
+  "cds-gs-2022-1-cav-022": [
+    "Air layers at different temperatures and densities bend light by different amounts. As turbulent air moves, the light reaching the eye from a distant point-like star continually changes in intensity.",
+    "This changing refraction produces twinkling. Reflection would bounce light off a surface. Neither rapid movement of the entire star nor the ordinary oscillation of the light wave explains the effect."
+  ],
+  "cds-gs-2022-1-cav-023": [
+    "A converging lens gives an equal-sized real image when the object is twice the focal length away. With f = 15 cm, the object and inverted image each lie 30 cm from the lens on opposite sides.",
+    "At 15 cm rays emerge parallel. At 10 cm the image is virtual and enlarged. At 40 cm the real image is smaller."
+  ],
+  "cds-gs-2022-1-cav-024": [
+    "Microorganisms break down dung and other organic waste without oxygen, producing gas rich in methane. Fresh biological waste can continually replenish the feedstock. Calling biogas non-renewable is therefore the false statement.",
+    "Methane supplies most of its heating value. A properly adjusted burner gives little visible smoke and leaves no solid fuel ash. The slurry remains in the digester."
+  ],
+  "cds-gs-2022-1-cav-025": [
+    "Parietal cells in the stomach lining secrete hydrochloric acid. The low pH helps activate pepsinogen into pepsin, which breaks down proteins, and inhibits many swallowed microbes.",
+    "Lactic acid is associated with fermentation, uric acid with purine breakdown and methanoic acid with certain ants. These are organic acids. The gastric mineral acid is HCl."
+  ],
+  "cds-gs-2022-1-cav-026": [
+    "Litmus is a mixture of dyes obtained from certain lichens. A lichen is a partnership between a fungus and a photosynthetic partner such as an alga or cyanobacterium.",
+    "The dyes turn red in acid and blue in alkali. Protozoa and viruses are different biological groups. Saccharomyces is a yeast used in fermentation."
+  ],
+  "cds-gs-2022-1-cav-027": [
+    "Sulphur dioxide and nitrogen oxides react with atmospheric oxidants and water to form sulphuric and nitric acids. Rain carries these acids to the ground, lowering its pH.",
+    "Ordinary dissolved minerals, soil and dust do not generally account for this strong acidity. Some mineral dust even neutralises acids. The characteristic pollutants are the sulphur and nitrogen oxides."
+  ],
+  "cds-gs-2022-1-cav-028": [
+    "A mutation is a change in the sequence of genetic material. Depending on the virus, that material is DNA or RNA. A copying error during replication can alter even one nucleotide.",
+    "A mutation may later change a viral protein’s shape, but visible shape alone cannot define a mutation. Viruses lack cellular structure, and colour is irrelevant to inheritance."
+  ],
+  "cds-gs-2022-1-cav-029": [
+    "Baker’s yeast, Saccharomyces cerevisiae, is a single-celled fungus. It ferments sugars and releases carbon dioxide. Gas trapped in dough causes bread to rise.",
+    "Having one cell does not automatically make an organism a protist or protozoan. Yeast has a true nucleus, ruling out the prokaryotes grouped under Monera in the older classification."
+  ],
+  "cds-gs-2022-1-cav-030": [
+    "Hyphae are fine, branching filaments forming the body of many fungi. A network of them is called a mycelium. The large surface area helps a fungus absorb dissolved nutrients.",
+    "Spores are reproductive units. Some yeasts can form filaments, but typical budding yeast is unicellular. Preventing water loss in wet conditions does not define a hypha."
+  ],
+  "cds-gs-2022-1-cav-031": [
+    "In the modern urbanisation sequence used in school geography, London reached about one million inhabitants around 1800. Paris and New York crossed that threshold later. Washington was then a newly established capital.",
+    "The qualification matters. Ancient Rome and other early cities may already have reached a million according to some estimates. London is the intended answer among the listed modern cities."
+  ],
+  "cds-gs-2022-1-cav-032": [
+    "Western Rajasthan lies in the hot, very dry Thar Desert. In the notation used here B indicates a dry climate, W a desert and h high temperatures. The final w indicates winter dryness.",
+    "Amw and Aw describe tropical monsoon or savanna conditions with appreciably more rain. Cwg describes a winter-dry subtropical climate. Only the desert code fits the western fringe."
+  ],
+  "cds-gs-2022-1-cav-033": [
+    "Bermuda lies in the North Atlantic east of the United States, roughly opposite the southeastern coast. Its subtropical conditions and tourism links sometimes cause confusion with Caribbean islands.",
+    "The Caribbean lies farther south. The Gulf of Mexico is west of Florida. The Mediterranean is enclosed by Europe, Africa and Asia. None contains Bermuda."
+  ],
+  "cds-gs-2022-1-cav-034": [
+    "Divide forest cover by total geographical area rather than comparing square kilometres. In the 2021 forest assessment, Lakshadweep had about 90% cover, ahead of Mizoram at about 85%.",
+    "Arunachal Pradesh has far more forest in absolute area, but a smaller percentage. Nagaland also ranks below Lakshadweep. Including Union Territories changes the comparison with a states-only ranking."
+  ],
+  "cds-gs-2022-1-cav-035": [
+    "The 1921 census marks the Great Divide in India’s population history. After earlier fluctuations, deaths began declining while births remained high. This produced steady growth through 1951.",
+    "The 1911–21 decade saw a slight decline. Growth accelerated sharply from 1951 to 1981. Later decades showed a gradual slowing of the growth rate despite continuing population increase."
+  ],
+  "cds-gs-2022-1-cav-036": [
+    "At Manikaran in the Parvati valley, groundwater circulates through heated rocks and returns to the surface as hot springs. The source of heat is inside Earth, hence the term geothermal.",
+    "Solar collectors obtain sunlight, wind turbines use moving air and bioenergy comes from organic material. None accounts for naturally hot groundwater at this location."
+  ],
+  "cds-gs-2022-1-cav-037": [
+    "Keynes argued that when private demand collapses, government spending financed by borrowing can sustain incomes and employment. A public works payment becomes household income and can generate further spending.",
+    "Governments borrowed before Keynes. The exam refers to the modern demand-management argument. Smith is associated with classical economics, Marshall with marginal analysis and Friedman with monetarism."
+  ],
+  "cds-gs-2022-1-cav-038": [
+    "Nature supplies inputs such as water, timber and minerals. Ecosystems sustain life by cycling nutrients, maintaining breathable air and supporting pollination. These establish the first two functions.",
+    "People also derive pleasure and recreation from landscapes. These aesthetic services count even without a market price. All three are environmental functions."
+  ],
+  "cds-gs-2022-1-cav-039": [
+    "Dadabhai Naoroji estimated the cost of minimum necessities and compared it with income per person. This gave poverty a measurable benchmark in colonial India and complemented his critique of the drain of wealth.",
+    "R. C. Dutt analysed colonial economic policy. V. K. R. V. Rao developed later national income estimates. Ranade wrote on economic reform. Naoroji’s early subsistence estimate distinguishes him."
+  ],
+  "cds-gs-2022-1-cav-040": [
+    "Buildings, tools and machines last across production cycles and form fixed capital. Raw materials are used up and cash finances daily operations. These form working capital.",
+    "The textbook groups both under physical capital. Either narrower category omits half the question. Human capital refers to workers’ skills, knowledge and health."
+  ],
+  "cds-gs-2022-1-cav-041": [
+    "Farming typically needs fields in proportion to the crops grown. A repair shop, small dairy processing unit or tailoring business can operate from a much smaller plot. Land is the input being compared.",
+    "Non-farm enterprises may still require substantial labour, machinery, cash or materials. Their common advantage here is that they can operate without extensive agricultural acreage."
+  ],
+  "cds-gs-2022-1-cav-042": [
+    "The Act guarantees at least 100 days of wage employment per financial year to a rural household whose adult members volunteer for unskilled manual work. The unit is the household.",
+    "There is no general 175-day individual guarantee. Equal wages apply to women and men, and the statutory entitlement covers unskilled labour. Its rural scope makes D correct."
+  ],
+  "cds-gs-2022-1-cav-043": [
+    "Article 352 covers national emergency, Article 356 addresses failure of constitutional government in a state and Article 360 covers financial emergency. The first three options correspond to these provisions.",
+    "Authorities may respond to epidemics through public health or disaster legislation. Such action does not create a separate constitutional category called Health Emergency."
+  ],
+  "cds-gs-2022-1-cav-044": [
+    "Article 110 covers Union taxation, custody of the Consolidated and Contingency Funds, and appropriation from the Consolidated Fund. A bill exclusively covering the specified financial matters can qualify as a Money Bill.",
+    "Article 110(2) excludes fines or monetary penalties as a sufficient basis by themselves. It also excludes local taxation for local purposes. The local fine is the exception."
+  ],
+  "cds-gs-2022-1-cav-045": [
+    "Petrol is among the specified petroleum products for which GST collection awaits a separate commencement decision. In 2022 petrol sales remained subject to central excise and state taxes.",
+    "Cosmetics, medical oxygen and jewellery fall within GST arrangements even though their rates and concessions differ. A reduced tax rate still leaves an item within the tax system."
+  ],
+  "cds-gs-2022-1-cav-046": [
+    "The Estimates Committee is a standing financial committee with a continuing function. Its members are elected periodically, but changing membership does not make the committee ad hoc.",
+    "The Railway Convention Committee was constituted for a specific task concerning railway finances and general revenues. It was ad hoc. The statements interchange the two classifications, so neither holds."
+  ],
+  "cds-gs-2022-1-cav-047": [
+    "Democratic socialism seeks redistribution through democratic institutions. Nehruvian socialism stresses planned development and a mixed economy. Communitarian approaches emphasise cooperation and community ownership.",
+    "The classification used in this question treats radical socialism as the exception. Political labels vary across authors, so this classification should not be taken to mean that radical socialist movements never existed in India."
+  ],
+  "cds-gs-2022-1-cav-048": [
+    "In 2022 BRICS consisted of Brazil, Russia, India, China and South Africa. The common description was five major emerging economies cooperating on development and global economic governance.",
+    "They were neither all nuclear-armed nor all advanced industrial economies. Russia and China already had permanent Security Council seats. The five-member description predates later expansion."
+  ],
+  "cds-gs-2022-1-cav-049": [
+    "The Constitution established India as a Union of States. Its authority rests on the Constitution adopted in the name of the people, rather than a compact requiring consent from previously sovereign constituent states.",
+    "Parliament has residuary legislative power under Article 248. India has single citizenship and extensive Union and Concurrent Lists. Those three characteristics reflect the Union’s strong position."
+  ],
+  "cds-gs-2022-1-cav-050": [
+    "A woman grasping a tree branch on a Sanchi gateway represents the Shalabhanjika. The image draws on older beliefs connecting a woman’s touch with flowering and fertility. That explains 1 and 3.",
+    "Lotuses and elephants pouring water over a female figure characterise the Gajalakshmi motif. It is a different composition, making 2 the incorrect identification."
+  ],
+  "cds-gs-2022-1-cav-051": [
+    "In the standard communications chronology, the Indo-European telegraph connection became operational in 1865. It enabled messages between India and Europe to travel electrically across linked telegraph routes.",
+    "1851 and 1854 concern early telegraph development within India, including the Calcutta region. Later cable improvements should be distinguished from this first functioning international link."
+  ],
+  "cds-gs-2022-1-cav-052": [
+    "Basavanna was the central figure in the twelfth-century Virashaiva or Lingayat movement in Karnataka. His Kannada vachanas stressed devotion to Shiva, dignity of labour and criticism of caste distinctions.",
+    "Appar, Sambandar and Sundarar were earlier Tamil Shaiva poet-saints of the Nayanar tradition. Their shared devotion to Shiva makes the regional and chronological clues important."
+  ],
+  "cds-gs-2022-1-cav-053": [
+    "Colin Mackenzie surveyed the ruins of Vijayanagara at Hampi around 1800. He prepared an early survey map and gathered local accounts, including information from temple priests.",
+    "James Prinsep is associated with deciphering Brahmi, William Jones with the Asiatic Society and James Rennell with mapping Bengal. Mackenzie conducted the specific Hampi survey."
+  ],
+  "cds-gs-2022-1-cav-054": [
+    "Amuktamalyada is Krishnadevaraya’s Telugu poem about Andal. It also discusses administration, revenue and a ruler’s responsibilities, explaining why a devotional work appears in a question on statecraft.",
+    "Jambavati Kalyanam is a Sanskrit drama. Rayavachakamu concerns the Vijayanagara court, but it is a separate prose account. The combination of royal authorship, Telugu and political instruction identifies Amuktamalyada."
+  ],
+  "cds-gs-2022-1-cav-056": [
+    "Streams emerging from desert mountains lose speed and spread sediment into fan shapes. Adjacent fans can merge into a sloping apron along the mountain front. This depositional belt is the bajada identified here.",
+    "An inselberg is an isolated residual hill. Zeugen are wind-eroded ridges. A playa is the floor of a closed basin that may temporarily hold water. None describes merging fans."
+  ],
+  "cds-gs-2022-1-cav-057": [
+    "Runny basaltic lava can travel far before cooling. Each eruption lays down a relatively thin sheet. Many overlapping sheets gradually produce a broad mountain with gentle slopes resembling a shield.",
+    "Composite volcano and stratovolcano describe the same general type, built from alternating lava and fragmental deposits. A cinder cone builds up through loose ejected fragments around a vent."
+  ],
+  "cds-gs-2022-1-cav-058": [
+    "Iso means equal and haline refers to salt. An isohaline joins points where water has the same salinity. Such lines can show freshwater diluting seawater near a river mouth.",
+    "Equal temperature gives isotherms, equal pressure gives isobars and equal rainfall gives isohyets. All use the same prefix, so the second part identifies what is measured."
+  ],
+  "cds-gs-2022-1-cav-059": [
+    "Establishing an institution in India creates a lasting operating presence under foreign ownership or influence. This is an example of greenfield direct investment, where the investor sets up a new operation.",
+    "The three share purchases describe ordinary portfolio transactions without specifying a significant stake. A listed share purchase can also qualify as FDI if the relevant ownership threshold is reached."
+  ],
+  "cds-gs-2022-1-cav-060": [
+    "Buyers respond to the good’s own price and prices of related goods. Costlier petrol can reduce demand for petrol cars, while costlier tea can increase demand for coffee as a substitute.",
+    "Input prices first change producers’ costs and supply. They can affect purchases indirectly if selling prices change. Holding selling prices constant, they are outside the usual household demand determinants."
+  ],
+  "cds-gs-2022-1-cav-061": [
+    "Infant mortality measures deaths before the first birthday per 1,000 live births. Around the examination period India’s rate was above 20 per 1,000, whereas China, Sri Lanka and the US each recorded single-digit rates.",
+    "Even the closest of these countries had a substantially lower rate. The comparison therefore gives none of the above. Using total deaths would distort the comparison because populations differ."
+  ],
+  "cds-gs-2022-1-cav-062": [
+    "Think of many restaurants selling similar meals with different recipes, locations or service. Customers have many sellers to choose from, but each business has some discretion over price because its product differs.",
+    "The standard model assumes relatively free entry. Strong barriers are inconsistent with it, while homogeneous products suggest perfect competition when sellers are numerous. Only 1 and 2 fit."
+  ],
+  "cds-gs-2022-1-cav-063": [
+    "Article 19(1)(a) protects speech and expression, clause (b) protects peaceful unarmed assembly and clause (d) protects movement throughout India. Statements 1, 2 and 4 remain in the Article.",
+    "The 44th Amendment removed the old property clause. Property still has constitutional protection under Article 300A, but acquiring and disposing of it is no longer a freedom listed in Article 19."
+  ],
+  "cds-gs-2022-1-cav-064": [
+    "Article 324 requires the Chief Election Commissioner’s recommendation before another Election Commissioner can be removed. B denies this safeguard, so it is the incorrect statement.",
+    "The President appoints the Commissioners. The Commission supervises the Vice-Presidential election. When the Commission requests necessary staff, the President or concerned Governor must make them available."
+  ],
+  "cds-gs-2022-1-cav-065": [
+    "The Preamble promises equality of both status and opportunity. Its original fraternity clause referred to the unity of the Nation. The 42nd Amendment in 1976 added integrity.",
+    "Thus unity appeared from the beginning, while the complete expression “unity and integrity” came later. This distinction makes both statements true."
+  ],
+  "cds-gs-2022-1-cav-066": [
+    "Article 51A(f) asks citizens to value and preserve the rich heritage of India’s composite culture. Composite recognises several cultural strands. Replacing it with unitary changes the constitutional meaning.",
+    "National service when called upon, renunciation of practices insulting women’s dignity, and development of inquiry and reform all appear among the Fundamental Duties."
+  ],
+  "cds-gs-2022-1-cav-067": [
+    "Mughal Indo-Persian records used raiyat and muzarian for cultivators. Asami could also identify a peasant or holding in agrarian accounts. The first three therefore belong to the vocabulary of cultivation.",
+    "Majur ordinarily refers to a labourer working for wages. A labourer might work in agriculture, but the word by itself does not identify the cultivator holding or managing the plot."
+  ],
+  "cds-gs-2022-1-cav-068": [
+    "Binodini Dasi, a pioneering Bengali stage actress, recounted her theatrical career and social experiences in Amar Katha. The serialisation dates identify this account of life on the public stage.",
+    "Rashsundari Debi wrote Amar Jiban, a similar title. Begum Rokeya wrote Sultana’s Dream. Kailashbashini Debi addressed the condition of women in social essays. The theatre memoir belongs to Binodini."
+  ],
+  "cds-gs-2022-1-cav-069": [
+    "Gandhi took up the indigo cultivators’ grievances in Champaran in 1917. The Ahmedabad textile wage dispute followed in 1918. He founded the Satyagraha Sabha in February 1919 to oppose the Rowlatt legislation.",
+    "The Jallianwala Bagh massacre occurred on 13 April 1919. Even within 1919 the Sabha preceded the massacre. The resulting order is 2, 1, 3, 4."
+  ],
+  "cds-gs-2022-1-cav-070": [
+    "Tilak and Annie Besant established separate Home Rule Leagues during 1916. In December the Congress met at Lucknow, where moderates and extremists reunited.",
+    "The Congress and Muslim League also agreed on common constitutional demands in the Lucknow Pact. The session and pact were distinct developments in the same year. All three entries belong."
+  ],
+  "cds-gs-2022-1-cav-072": [
+    "The Ten Degree Channel takes its name from its position near latitude 10° north. It separates the Andaman group on the north from the Nicobar group on the south.",
+    "Little Andaman faces Car Nicobar across this channel. A and B pair islands within the Andamans. D pairs two islands within the Nicobars."
+  ],
+  "cds-gs-2022-1-cav-074": [
+    "El Niño weakens the usual Pacific trade winds and changes the equatorial Walker circulation. Warm water shifts east, changing evaporation and rainfall. Weaker upwelling off Peru can reduce nutrients, plankton and fish catches.",
+    "The southeast trades normally carry surface water westwards across the tropical Pacific. A new flow towards the Indian Ocean is not the defining El Niño response. B is the exception."
+  ],
+  "cds-gs-2022-1-cav-075": [
+    "Article 54 restricts voting to elected members of both Houses of Parliament and elected members of state legislative assemblies, including Delhi and Puducherry for this purpose. Nominated members and state legislative councillors are excluded.",
+    "C’s word “all” makes it wrong. Article 53 vests Union executive power in the President and allows statutory functions for other authorities. Article 57 permits re-election."
+  ],
+  "cds-gs-2022-1-cav-076": [
+    "Article 78 requires the Prime Minister to communicate Council decisions on administration and proposed legislation to the President and supply information the President calls for.",
+    "Article 74 concerns ministerial aid and advice. Article 75 covers appointment, tenure and responsibility of ministers. Article 81 describes Lok Sabha composition. Only 78 specifies the communication duty."
+  ],
+  "cds-gs-2022-1-cav-077": [
+    "Article 76 requires the Attorney General to qualify for appointment as a Supreme Court judge. High Court eligibility alone is insufficient, which explains the key’s selection of B.",
+    "C is also wrong as displayed. Article 75(1A) sets a 15% ceiling including the Prime Minister. Union executive actions run in the President’s name, and reconsidered ministerial advice is binding."
+  ],
+  "cds-gs-2022-1-cav-078": [
+    "In Naz Foundation in 2009 the Delhi High Court examined Section 377 against equality, non-discrimination and personal liberty. It read the provision down for consensual adult relations in private. The Supreme Court later settled the issue in Navtej Singh Johar in 2018.",
+    "Shreya Singhal concerned online speech, Vishakha workplace sexual harassment and Shayara Bano instant triple talaq. They address different rights disputes."
+  ],
+  "cds-gs-2022-1-cav-079": [
+    "Habeas corpus directs the custodian to produce a detained person so a court can examine whether detention is lawful. Its Latin wording gives the clue about producing the body.",
+    "Mandamus commands performance of a duty. Certiorari can quash an unlawful decision. Quo warranto asks by what authority someone holds public office."
+  ],
+  "cds-gs-2022-1-cav-080": [
+    "Carey, Marshman and Ward are remembered as the Serampore Trio. Their Baptist mission in Bengal combined education, translation and printing. William Ward’s printing work helped circulate translated texts.",
+    "David Hare supported educational institutions in Calcutta, including Hindu College. That shared interest in education did not make him part of the missionary trio. Include 1, 2 and 3."
+  ],
+  "cds-gs-2022-1-cav-081": [
+    "Heavy debts and fears of losing land made creditors and grain dealers targets of peasant resistance. Loan records mattered because creditors used them to establish claims against cultivators.",
+    "At Supa in May 1875 villagers attacked shops and moneylenders’ property and destroyed account books. This episode in the Deccan Riots illustrates the wider pattern in statement 1. Both hold."
+  ],
+  "cds-gs-2022-1-cav-082": [
+    "Saptanga literally means seven limbs. Kautilya identified the ruler, ministers, territory and people, fort, treasury, armed force and ally as constituent elements of the state.",
+    "Amatya means minister, janapada the inhabited territory and durga the fort. Dhamma refers to moral conduct and is especially associated with Ashoka’s edicts. It is outside the seven limbs."
+  ],
+  "cds-gs-2022-1-cav-083": [
+    "The Rummindei inscription records Ashoka visiting the Buddha’s birthplace at Lumbini. Nigali Sagar records enlargement of the stupa of the earlier Buddha Konakamana. Both provide direct evidence of Buddhist devotion.",
+    "Minor Rock Edict I describes becoming more zealous after closer contact with the Sangha. The key reads this as a change in religious commitment. It does not establish an instantaneous first conversion."
+  ],
+  "cds-gs-2022-1-cav-084": [
+    "Read the vertical axis of a population pyramid for successive age groups. The horizontal length of each bar shows how many people, or what share of the population, fall into that group.",
+    "The two sides conventionally represent males and females. One can compare both the age distribution and the sex composition at each age. Neither variable alone captures the chart."
+  ],
+  "cds-gs-2022-1-cav-086": [
+    "Ordinarily warmer surface air rises and carries pollutants upward. During a temperature inversion, warmer air sits above cooler ground-level air. This stable layer acts as a lid and allows pollution to accumulate.",
+    "Long nights can encourage inversions and emission sources supply pollutants. A rapid decrease of temperature with height favours mixing. The inversion explains why emissions remain concentrated near the surface."
+  ],
+  "cds-gs-2022-1-cav-087": [
+    "Mount Thullier rises to about 642 metres on Great Nicobar, in the southern part of the archipelago. It is the high point of the Nicobar group.",
+    "The first three options are all in the Andaman group to the north. Saddle Peak on North Andaman is the higher summit of the entire Union Territory, a different distinction."
+  ],
+  "cds-gs-2022-1-cav-088": [
+    "Albedo is the fraction of incoming sunlight a surface reflects. Clean snow scatters much of the light that strikes it, making a snow-covered mountain the strongest reflector listed.",
+    "Pale desert sand can reflect appreciable light but generally less than fresh snow. Exposed rock and the dark, shaded canopy of mangrove forests absorb a larger share."
+  ],
+  "cds-gs-2022-1-cav-089": [
+    "Audi alteram partem means hear the other side. Natural justice requires that a person affected by an adverse decision receive a fair chance to know and answer the case.",
+    "Autrefois acquit and autrefois convict refer to a previous acquittal or conviction. Non bis in idem expresses protection against being proceeded against twice for the same matter. Those concern repeated proceedings."
+  ],
+  "cds-gs-2022-1-cav-090": [
+    "Under Article 94 the Speaker sends a signed resignation to the Deputy Speaker. The Deputy Speaker in turn resigns to the Speaker. The President is the wrong recipient.",
+    "The House can remove the Speaker by a majority of all its then members. The Deputy Speaker normally acts during a vacancy. Loss of membership ordinarily ends tenure, with special continuity on dissolution."
+  ],
+  "cds-gs-2022-1-cav-091": [
+    "Article 368 requires a constitutional amendment to pass each House separately with the prescribed special majority. A joint sitting cannot combine votes to overcome disagreement between the Houses.",
+    "Either House of Parliament can introduce the bill without prior presidential sanction. State legislatures may need to ratify specified federal changes, but cannot themselves introduce an Article 368 bill."
+  ],
+  "cds-gs-2022-1-cav-092": [
+    "Article 55 expressly combines proportional representation with the single transferable vote. Electors rank candidates by preference and their ballots have assigned vote values. Transfers allow later preferences to count if a candidate is eliminated.",
+    "First-past-the-post simply rewards the largest initial total. It involves no such transfers. Option A gives only part of the constitutionally specified method."
+  ],
+  "cds-gs-2022-1-cav-093": [
+    "Vajji was a confederacy centred on Vaishali. Leading families, including the Licchavis, shared authority through assemblies. This limited group of decision-makers explains the term oligarchy.",
+    "Magadha, Avanti and Kosala are familiar examples of kingdoms ruled by monarchs during the Mahajanapada period. Vajji stands out for collective rule by clan leaders."
+  ],
+  "cds-gs-2022-1-cav-094": [
+    "The Indian Councils Act 1909, associated with Morley and Minto, introduced separate Muslim electorates. Muslim voters elected representatives for the seats set apart under that arrangement.",
+    "The 1919 reforms extended communal representation. The 1932 Communal Award and the 1935 Act came later. The question asks when the provision first appeared."
+  ],
+  "cds-gs-2022-1-cav-095": [
+    "The September 1928 reorganisation of the Hindustan Republican Association at Feroz Shah Kotla gave socialism an explicit place in its programme. Bhagat Singh was central to this change. The key groups Jatindranath and Ajoy Ghosh with him.",
+    "Distinguish association with the revolutionary network from attendance at the founding meeting. Phanindranath Ghosh is also linked to accounts of the meeting. The precise founders’ list is disputed, so treat the keyed exclusion cautiously."
+  ],
+  "cds-gs-2022-1-cav-096": [
+    "No-Changers supported continued boycott of legislative councils and constructive work after Non-Cooperation. M. A. Ansari, Rajagopalachari and Kasturi Ranga Iyengar belonged to this side of the debate.",
+    "Vithalbhai Patel supported entering the councils through the Swaraj Party. He later became President of the Central Legislative Assembly. Distinguish him from Vallabhbhai Patel."
+  ],
+  "cds-gs-2022-1-cav-097": [
+    "The Ghadar movement operated from the Yugantar Ashram in San Francisco. The headquarters also served as a printing centre for the Ghadar newspaper, which circulated among Indian migrants abroad.",
+    "Portland was important in early organising and Lala Har Dayal had Stanford connections. Neither identifies the headquarters. Florida lies far from the movement’s Pacific Coast base."
+  ],
+  "cds-gs-2022-1-cav-098": [
+    "Voice of India is associated with Dadabhai Naoroji. Assigning it to Gopal Krishna Gokhale creates the incorrect pair. Gokhale is especially remembered for the Servants of India Society.",
+    "Gandhi edited Navajivan. Tilak was associated with the English-language Mahratta and the Marathi Kesari. Surendranath Banerjea edited The Bengalee. Those associations explain why the other pairs stand."
+  ],
+  "cds-gs-2022-1-cav-099": [
+    "Wellesley offered British military protection in exchange for a permanent contingent supported by the allied ruler’s revenue or territory. The arrangement allowed the Company to station troops at the ally’s expense.",
+    "The ruler surrendered important powers over foreign relations. Independent treaties and warfare required British approval. B gives precisely the freedom the alliance curtailed."
+  ],
+  "cds-gs-2022-1-cav-100": [
+    "Usable freshwater can run short when withdrawal or pollution outpaces replenishment. Rainfall, river flow and groundwater recharge can renew it. Both depletion and replenishment are possible on human timescales.",
+    "Incoming solar energy is effectively inexhaustible at this scale. Topsoil forms very slowly, and a transformed natural landscape may be difficult to restore. Water best demonstrates the two properties together."
+  ],
+  "cds-gs-2022-1-cav-101": [
+    "The OECD/G20 tax agreement has two pillars. Pillar One allocates some taxing rights over large multinational profits to market jurisdictions. Pillar Two sets a 15% global minimum effective tax framework for covered multinational groups.",
+    "The corporate tax option identifies the second pillar and hence the package. Energy, cybercrime reporting and money laundering are separate fields of international cooperation."
+  ],
+  "cds-gs-2022-1-cav-102": [
+    "Covaxin uses an inactivated whole coronavirus. Sputnik V uses adenovirus vectors that carry instructions for making a coronavirus antigen. These support pairs 1 and 3.",
+    "Covishield also uses a viral vector, specifically a modified chimpanzee adenovirus. An mRNA vaccine delivers messenger RNA directly. Calling Covishield an mRNA vaccine confuses those delivery systems."
+  ],
+  "cds-gs-2022-1-cav-103": [
+    "A unicorn is a privately held startup valued at about US$1 billion or more. The valuation estimates what the company is worth. It need not have earned a billion dollars in revenue or profit.",
+    "A merger between public enterprises, privatisation of a state firm and a foreign joint venture describe ownership transactions. None by itself establishes the startup valuation criterion."
+  ],
+  "cds-gs-2022-1-cav-104": [
+    "Read the two thirties as a proportion and a deadline. The aim is effective conservation of at least 30% of terrestrial and inland water areas and of coastal and marine areas by 2030.",
+    "The initiative concerns biodiversity and habitats. Organic cultivation, renewable energy and poverty reduction each have their own indicators. None defines the conservation target called 30 by 30."
+  ],
+  "cds-gs-2022-1-cav-105": [
+    "LOFAR combines signals from many ground-based antennas spread across several countries. Processing them together creates a powerful low-frequency radio telescope capable of studying faint astronomical sources.",
+    "A identifies the right technology, although power rankings depend on frequency and measurement. LOFAR is neither a NASA spacecraft nor a satellite navigation constellation or mobile phone service."
+  ],
+  "cds-gs-2022-1-cav-106": [
+    "The group is also called I2U2. The two I countries are India and Israel. The two U countries are the United Arab Emirates and the United States.",
+    "With India supplied in the stem, Israel, UAE and USA remain. Egypt, Saudi Arabia and the United Kingdom are outside this particular grouping."
+  ],
+  "cds-gs-2022-1-cav-107": [
+    "Pinaka and Smerch are multiple-launch rocket systems associated with army artillery. Pinaka was developed in India, while Smerch is of Soviet origin. The shared classification is what the question tests.",
+    "Cruise missiles are a different class of projectile. Nuclear submarines are naval platforms and drones are uncrewed aircraft. Neither name denotes either type of vehicle."
+  ],
+  "cds-gs-2022-1-cav-108": [
+    "India formally recognised Bangladesh on 6 December 1971. The surrender in Dhaka on 16 December marked liberation ten days later. Comparing those dates confirms the first statement.",
+    "During the March 2021 summit the two countries agreed to observe 6 December as Maitri Diwas, or Friendship Day. It commemorates recognition, while 16 December is Victory Day."
+  ],
+  "cds-gs-2022-1-cav-109": [
+    "The December 2021 agreement covered production of over six lakh AK-203 rifles through an Indo-Russian joint venture at Korwa in Amethi, Uttar Pradesh. The foreign partner was Russia.",
+    "The manufacturing site is Indian, which is consistent with joint production. Canada, France and Israel were not parties to this particular Kalashnikov agreement."
+  ],
+  "cds-gs-2022-1-cav-110": [
+    "The Bundestag elected Social Democrat Olaf Scholz in December 2021. He had served as finance minister and vice-chancellor under Merkel before leading the new coalition.",
+    "Annalena Baerbock became foreign minister. Armin Laschet was the conservative candidate for chancellor. Jana Puglierin is a foreign policy analyst. None succeeded Merkel."
+  ],
+  "cds-gs-2022-1-cav-113": [
+    "Gaganyaan is India’s human spaceflight programme. Its objective is to carry an Indian crew into low Earth orbit and return them safely. The 2023 date was an early projection, not an accomplished launch.",
+    "Vyommitra is the humanoid associated with uncrewed testing. Vikram is a lunar lander and Chandrayaan-3 a robotic lunar mission. Neither names the crewed programme."
+  ],
+  "cds-gs-2022-1-cav-115": [
+    "Khijadiya near Jamnagar in Gujarat lies close to the Gulf of Kachchh. Freshwater and saline habitats occur side by side, attracting a wide range of waterbirds.",
+    "Its recognition as a wetland of international importance was announced in early 2022. Statement 1 fits that news. Locating the sanctuary in Uttar Pradesh makes statement 2 false."
+  ],
+  "cds-gs-2022-1-cav-116": [
+    "New Zealand’s Smokefree Aotearoa 2025 programme aimed to bring daily smoking prevalence below 5% across population groups. The combination of that threshold and the year identifies the policy.",
+    "England’s smokefree ambition used a 2030 horizon. Germany and Russia are outside this named initiative. The question asks which country announced the goal, without assuming it achieved it."
+  ],
+  "cds-gs-2022-1-cav-118": [
+    "Bhindawas and Sultanpur are in Haryana. Thol and Wadhwana are in Gujarat. All four gained Ramsar recognition in 2021 and support resident or migratory birds, confirming 1 and 3.",
+    "Bhindawas is a human-made wetland. Thol and Wadhwana also have reservoir or irrigation origins. One artificial example is enough to defeat the assertion that all four formed naturally."
+  ],
+  "cds-gs-2022-1-cav-119": [
+    "NASA launched Lucy in 2021 to explore Trojan asteroids that share Jupiter’s path around the Sun. Large solar arrays provide electricity despite the weak sunlight at that distance.",
+    "Cassini explored Saturn using radioisotope power. MAVEN studies Mars’s atmosphere much closer to the Sun. New Horizons used radioisotope power to explore Pluto and the Kuiper Belt. Those missions do not match Lucy."
+  ],
+  "cds-gs-2022-1-cav-120": [
+    "Rice and soil from a burial urn at Sivakalai in Tamil Nadu’s Thamirabarani valley were dated to around 1155 BCE. This is the basis for the approximate 1200 BCE reference and evidence of local rice cultivation.",
+    "The Raichur Doab lies between the Krishna and Tungabhadra. The Krishna delta and Vamsadhara basin are farther northeast. Locate Sivakalai in southern Tamil Nadu to identify the relevant report."
+  ],
+  "cds-gs-2022-2-cav-001": [
+    "Singareni’s mining operations trace back to the nineteenth century. The company took its present name in 1920 and the Hyderabad government acquired control in 1945. That history places it ahead of the alternatives.",
+    "Neyveli Lignite Corporation dates from 1956, Coal India from 1975 and Mahanadi Coalfields from 1992. Current production size and historical seniority are different comparisons."
+  ],
+  "cds-gs-2022-2-cav-002": [
+    "The Barak rises in Manipur and drains westwards towards Assam. Dhaleswari, also associated with the Tlawng river system, belongs to its tributary network. The intended distinction is basin membership.",
+    "Subansiri, Dhansiri and Manas join the Brahmaputra system. The wording is geographically loose because the Dhaleswari connection with the Barak is downstream in Assam, outside Manipur."
+  ],
+  "cds-gs-2022-2-cav-003": [
+    "Start in Bikaner in the Thar Desert. Moving east, increasing moisture permits thorn scrub and then deciduous forest. The final coastal zone in Odisha supports mangroves in suitable tidal habitats.",
+    "C starts in the wrong climate. A reverses desert and thorn scrub. D places tidal mangroves before the inland forest belt. The sequence describes broad regions, not every roadside stand."
+  ],
+  "cds-gs-2022-2-cav-004": [
+    "Lacustrine means deposited in a lake. Sediments accumulated in the former Kashmir lake basin during the Pleistocene and survive as elevated terraces, including along the lower Pir Panjal slopes.",
+    "These karewas support saffron cultivation, famously near Pampore, and horticulture including almonds and walnuts. Geological origin, location and crops all fit, so the count is three."
+  ],
+  "cds-gs-2022-2-cav-005": [
+    "Chrysotile asbestos deposits in the Kadapa region point to Andhra Pradesh. The Neelam Sanjiva Reddy Sagar project at Srisailam on the Krishna supplies a second geographical clue.",
+    "Jharkhand, Rajasthan and Chhattisgarh are also mineral-rich. Rajasthan’s asbestos associations make it tempting, but the question specifies chrysotile and the Srisailam project. Together they identify Andhra Pradesh."
+  ],
+  "cds-gs-2022-2-cav-006": [
+    "In the national accounts estimates used for this paper, the combined electricity, gas, water supply and other utilities category showed positive real growth in 2020–21. Essential services continued operating through restrictions.",
+    "Mining, the combined finance and real estate category, and public administration with other services recorded contraction in that data vintage. Compare whole categories for the full financial year, since quarterly outcomes varied."
+  ],
+  "cds-gs-2022-2-cav-007": [
+    "A microfinance loan under the RBI framework is collateral-free. A borrower need not pledge property to get one. The negative wording in C implies that the borrower must agree to pledge security, contradicting the definition.",
+    "Income eligibility and repayment capacity constrain lending. D is also misleading. Borrowers can decline offered terms, and lenders must disclose pricing. The rules do not force acceptance of any interest rate."
+  ],
+  "cds-gs-2022-2-cav-008": [
+    "Lending is a central activity of many NBFCs. For example, a vehicle finance company can advance a loan to a buyer and collect instalments. B incorrectly denies this power.",
+    "NBFCs cannot accept demand deposits or issue cheques drawn on themselves like banks. Even permitted NBFC deposits lack DICGC cover. These restrictions concern banking functions, not ordinary lending."
+  ],
+  "cds-gs-2022-2-cav-009": [
+    "The eight industries are coal, crude oil, natural gas, refinery products, fertilisers, steel, cement and electricity. Their output supplies key inputs to the wider economy.",
+    "Coal, refinery products and cement all appear explicitly. Rubber products may enter broader industrial production statistics without being one of the eight separately tracked core sectors."
+  ],
+  "cds-gs-2022-2-cav-010": [
+    "Smaller businesses can employ many people through numerous workshops and service units. They often need less initial investment than large factories, making production feasible in regions with limited industrial infrastructure.",
+    "Employment and geographically dispersed enterprises can expand local incomes and opportunities. That supports the third statement on socio-economic development as well. All three describe sector-wide tendencies."
+  ],
+  "cds-gs-2022-2-cav-011": [
+    "The school chemistry example associates nettle stings with methanoic acid, also known as formic acid. Tiny hairs break on contact and release an irritating mixture into the skin.",
+    "Tartaric acid is associated with tamarind. Hydrochloric and sulphuric acids are strong mineral acids. The textbook answer simplifies real nettle chemistry, which also involves substances such as histamine."
+  ],
+  "cds-gs-2022-2-cav-012": [
+    "Milk of magnesia is a suspension of sparingly soluble magnesium hydroxide. It neutralises excess stomach acid to form magnesium chloride and water. Its limited solubility helps explain its mild antacid action.",
+    "An acid would add to the acidity. A highly soluble caustic base would be unsuitable for this purpose. The description mild base fits the preparation as used."
+  ],
+  "cds-gs-2022-2-cav-013": [
+    "Silver and copper transfer heat rapidly because mobile electrons carry energy through the metal. Both have exceptionally high thermal conductivity at room temperature. Copper is widely used where rapid heat transfer matters.",
+    "Lead and mercury conduct heat considerably less effectively. Every other pair includes at least one of these poorer conductors. The question requires both members to conduct very well."
+  ],
+  "cds-gs-2022-2-cav-014": [
+    "A bell vibrates when struck and produces a ringing sound that persists briefly. The property of producing this clear sound is sonority. Metals suitable for bells are described as sonorous.",
+    "Malleability permits hammering into sheets, ductility permits drawing into wire and lustre describes reflected light. None names the acoustic property."
+  ],
+  "cds-gs-2022-2-cav-015": [
+    "Tincture of iodine is an antiseptic preparation containing a small percentage of iodine. Alcohol helps dissolve iodine, which is poorly soluble in water alone. A common formulation uses an alcohol–water mixture.",
+    "The low concentration distinguishes the preparation from concentrated iodine. Its purpose, solvent and dilute composition all match the three statements."
+  ],
+  "cds-gs-2022-2-cav-016": [
+    "Isoelectronic species have equal electron counts. Chlorine has 17 protons and Cl⁻ has gained one electron, giving 18. K⁺ has 19 − 1 = 18, S²⁻ has 16 + 2 = 18 and P³⁻ has 15 + 3 = 18.",
+    "Magnesium has atomic number 12. Mg²⁺ has lost two electrons, leaving 10. It is the only ion with a different count."
+  ],
+  "cds-gs-2022-2-cav-017": [
+    "The nuclear envelope surrounds the chromosomes and separates the nucleus from the cytoplasm. Each chloroplast has a separate envelope enclosing the structures responsible for photosynthesis. Both envelopes consist of two membranes.",
+    "A and C each deny one envelope. D denies both. The outer cell membrane surrounds the entire cell and does not replace these internal boundaries."
+  ],
+  "cds-gs-2022-2-cav-018": [
+    "Plants commonly store surplus glucose as starch in plastids. Animals store glucose as glycogen, especially in liver and skeletal muscle. Both are large molecules made by linking many glucose units.",
+    "Glycogen has more frequent branches, helping cells mobilise glucose rapidly. The options placing both reserves in the same cell type overlook the standard plant–animal distinction."
+  ],
+  "cds-gs-2022-2-cav-019": [
+    "Chlorophyll captures light. In the light reactions, water loses electrons and oxygen is released. The resulting energy carriers and reducing power support conversion of carbon dioxide into carbohydrates.",
+    "Water undergoes oxidation and carbon dioxide undergoes reduction. Reversing either process is an error. Photosynthesis stores energy chemically, rather than converting light primarily into bulk motion."
+  ],
+  "cds-gs-2022-2-cav-020": [
+    "Kwashiorkor is classically linked to inadequate dietary protein and is recognised by swelling from fluid accumulation. A child may have substantial oedema despite loss of muscle tissue.",
+    "Vitamin and mineral deficiencies can coexist, but neither alone gives the standard exam answer. Fat deficiency alone also misses the association. Severe malnutrition in practice involves multiple nutritional and medical factors."
+  ],
+  "cds-gs-2022-2-cav-021": [
+    "Trypsin digests proteins in the mildly alkaline small intestine. Salivary amylase breaks down starch most effectively near neutral pH and loses activity in strongly acidic stomach contents.",
+    "Pepsin is adapted to the acidic stomach. Every alternative to C includes pepsin, so each contains an enzyme that does work in acid. The pair without pepsin is decisive."
+  ],
+  "cds-gs-2022-2-cav-022": [
+    "Proteins break down into amino acids. When amino groups are removed, their nitrogen can generate toxic ammonia. The liver converts this nitrogen into urea for safer transport to the kidneys and excretion.",
+    "Ordinary carbohydrates and storage fats contain carbon, hydrogen and oxygen without the amino nitrogen needed here. Including carbohydrates as a second direct nitrogen source is therefore incorrect."
+  ],
+  "cds-gs-2022-2-cav-023": [
+    "Iron forms part of haemoglobin, the oxygen-carrying protein in red blood cells. Insufficient iron reduces haemoglobin production and can cause fatigue and pallor through iron-deficiency anaemia.",
+    "Scurvy follows vitamin C deficiency and rickets commonly follows vitamin D deficiency. Cholera is an infection caused by Vibrio cholerae. These three have different causes."
+  ],
+  "cds-gs-2022-2-cav-024": [
+    "Momentum equals mass times velocity. Its magnitude is 10 × 10 = 100 kg m/s, equivalent to 100 N·s. Kinetic energy equals half the mass times speed squared.",
+    "Substitute to get ½ × 10 × 10² = 500 J. A value of 1,000 J drops the half. A momentum of 200 doubles the given product without justification."
+  ],
+  "cds-gs-2022-2-cav-026": [
+    "Frequency tells us how many vibrations occur each second. A sound with more vibrations per second generally has a higher perceived pitch. For example, doubling a musical note’s frequency raises it by an octave.",
+    "Amplitude mainly affects loudness. Wave speed describes how quickly the disturbance travels through a medium. Neither loudness nor speed counts oscillations per second."
+  ],
+  "cds-gs-2022-2-cav-027": [
+    "Electric current is charge passing a point per second and is measured in amperes. An ammeter is connected in series so the current being measured passes through it. Its resistance is kept low.",
+    "A voltmeter measures potential difference across components. A motor produces mechanical motion and a generator produces electrical energy. Neither is a current meter."
+  ],
+  "cds-gs-2022-2-cav-028": [
+    "Wire resistance is R = ρL/A. The material and length stay fixed, so only cross-sectional area changes. A circular wire has area πd²/4.",
+    "Doubling diameter multiplies area by four. Four times the area gives one quarter the resistance, R/4. R/2 would follow from doubling area alone. Greater thickness makes resistance smaller."
+  ],
+  "cds-gs-2022-2-cav-029": [
+    "The Digital Communications Commission, formerly the Telecom Commission, is responsible for implementing Union policy on telecommunications. Its remit also includes policy formulation and preparation of the department’s budget.",
+    "TRAI regulates the sector and makes recommendations. An advisory committee provides advice, while Telecommunications Consultants India Limited provides engineering and consultancy services. The policy implementation mandate identifies the Commission."
+  ],
+  "cds-gs-2022-2-cav-030": [
+    "Webb’s primary mirror spans about 6.5 metres and its sunshield is roughly tennis-court sized. At launch it was described as the largest space telescope ever deployed. That is the intended sense of observatory here.",
+    "NASA led the project with the European and Canadian space agencies. Their contributions include instruments, guidance systems and launch services. Both the scale and partnership statements apply."
+  ],
+  "cds-gs-2022-2-cav-031": [
+    "Petrol blending creates a large fuel market for ethanol. Indian sugar mills can obtain ethanol from molasses and sugarcane juice, giving them another outlet for cane and helping manage sugar surpluses.",
+    "Maize and cassava can also supply fermentable starch. The early expansion to 10% blending in India was closely tied to sugar mills. Beverage wine production is a separate activity."
+  ],
+  "cds-gs-2022-2-cav-032": [
+    "In 2022 the RBI raised the limit for government-issued e-RUPI vouchers to ₹1 lakh per voucher. A beneficiary can receive a voucher without holding a bank account. The higher ceiling had a specific government-scheme context.",
+    "A voucher can arrive by SMS as well as through a QR code. An internet-enabled smartphone is therefore unnecessary for receipt. Keep statements 1 and 2."
+  ],
+  "cds-gs-2022-2-cav-033": [
+    "A hydrogen fuel cell converts chemical energy into electricity to drive a motor. Hydrogen combines with oxygen according to 2H₂ + O₂ → 2H₂O. Water is the reaction product leaving the vehicle.",
+    "Hydrogen peroxide has a different formula. Oxygen is consumed and nitrogen is largely a spectator in air. The tailpipe claim is separate from emissions during hydrogen production."
+  ],
+  "cds-gs-2022-2-cav-034": [
+    "The 21st Constitutional Amendment of 1967 added Sindhi to the Eighth Schedule. It increased the recognised list from the original fourteen languages to fifteen.",
+    "Kashmiri and Urdu were already among the original fourteen. Khasi was not added by this amendment. Associating the 21st Amendment with Sindhi resolves the date clue."
+  ],
+  "cds-gs-2022-2-cav-035": [
+    "Manigramam and Nanadesi were associations of merchants involved in trade across settlements and regions. Such guilds organised commercial networks, facilitated transactions and sometimes made collective donations recorded in inscriptions.",
+    "Their defining activity was trade. Tax-exempt village grants concern land revenue, village assemblies concern local governance and literary societies concern scholarship. None describes these commercial associations."
+  ],
+  "cds-gs-2022-2-cav-036": [
+    "In 1741 Marthanda Varma defeated the Dutch East India Company at Colachel on the southwest coast. The victory checked Dutch political influence in Travancore. Dutch officer De Lannoy later served Travancore.",
+    "Wandiwash involved the British and French. Rakshasi-Tangadi is another name for Talikota, associated with Vijayanagara’s defeat. Pullalur involved the Pallavas and Chalukyas."
+  ],
+  "cds-gs-2022-2-cav-037": [
+    "Kumarila Bhatta and Prabhakara headed two interpretive traditions within Purva Mimamsa. This school studied Vedic injunctions and how duties could be understood from ritual texts.",
+    "Uttara Mimamsa, or Vedanta, focuses on the Upanishads. Lokayata is materialist and Madhyamika is a Buddhist tradition associated with Nagarjuna. The shared Vedic interpretation identifies Purva Mimamsa."
+  ],
+  "cds-gs-2022-2-cav-038": [
+    "Tolkappiyam is an early Tamil grammatical treatise. It examines sounds and letters, words, meaning and conventions of poetry. The sections on literary themes explain why historians also use it to study society.",
+    "Its primary purpose separates it from moral instruction, court praise of Rajendra Chola and a dramatic work. A text discussing poetry need not itself be a royal poem."
+  ],
+  "cds-gs-2022-2-cav-039": [
+    "Ancient Mahishmati belonged to the Narmada valley and is commonly associated with Maheshwar in present-day Madhya Pradesh. The river provides the geographical link across alternative site identifications.",
+    "The Sarayu is associated with Ayodhya. The Son flows towards the Ganga and the Godavari drains the Deccan eastwards. None identifies this settlement in the Narmada corridor."
+  ],
+  "cds-gs-2022-2-cav-040": [
+    "The Speaker of the Lok Sabha appoints the PAC chairperson from among the members. The committee does not elect its own chair. This distinction makes C incorrect.",
+    "The PAC examines Finance Accounts. Fifteen members come from the Lok Sabha and seven from the Rajya Sabha. The Speaker also decides the stated question of continuing on another government committee."
+  ],
+  "cds-gs-2022-2-cav-041": [
+    "M. A. Ayyangar succeeded G. V. Mavalankar in 1956. G. S. Dhillon took office in 1969. Balram Jakhar served through most of the 1980s and P. A. Sangma served from 1996 to 1998.",
+    "Each held the Lok Sabha speakership. Ayyangar’s earlier service as Deputy Speaker does not exclude him. Counting the four separate tenures gives four."
+  ],
+  "cds-gs-2022-2-cav-042": [
+    "The First Schedule lists states and Union Territories. The Third gives forms of oaths and affirmations. Rajya Sabha seat allocation belongs to the Fourth. Thus the first two pairs are misplaced.",
+    "The Fifth covers Scheduled Areas and Scheduled Tribes. Specified northeastern tribal areas come under the Sixth. The Ninth lists laws linked to Article 31B. Only pair 3 matches, so the count is one."
+  ],
+  "cds-gs-2022-2-cav-043": [
+    "Article 30(1) identifies minorities based on religion or language and protects their right to establish and administer educational institutions of their choice. This matches C.",
+    "Article 21A covers ages six to fourteen. Article 26 is subject to public order, morality and health. Article 32(3) allows Parliament to empower other courts within local limits. Each alternative overlooks an express qualification."
+  ],
+  "cds-gs-2022-2-cav-044": [
+    "Uneven solar heating creates density and pressure differences. Winds drag surface water, and Earth’s rotation deflects moving water through the Coriolis effect. These help explain persistent patterns of ocean circulation.",
+    "The key separates this circulation from astronomical tides driven by lunar and solar gravity. Taken literally, C needs qualification because tides themselves produce tidal currents."
+  ],
+  "cds-gs-2022-2-cav-045": [
+    "Geyserite forms when silica-rich hot spring or geyser water deposits dissolved silica as a solid. This precipitation makes it a chemical sedimentary deposit.",
+    "Sandstone contains accumulated sand grains. Conglomerate includes rounded gravel and pebbles. Loess consists mainly of wind-deposited silt. Their particles are transported and laid down mechanically."
+  ],
+  "cds-gs-2022-2-cav-046": [
+    "During an inversion, air within a layer becomes warmer with increasing height. A long clear winter night lets the ground lose heat through radiation and chill the air immediately above it.",
+    "Cold polar surfaces also produce inversions, sometimes lasting long periods. The assertion that inversions exclude the poles and are always short-lived fails. The first two statements stand."
+  ],
+  "cds-gs-2022-2-cav-047": [
+    "Tsomgo, also called Changu Lake, is a high-altitude glacial lake on the route from Gangtok towards Nathu La in eastern Sikkim. The road connection provides a quick location clue.",
+    "Ladakh, Himachal Pradesh and Uttarakhand all have glacial lakes. Their shared Himalayan setting is insufficient. Gangtok and Nathu La together pinpoint Sikkim."
+  ],
+  "cds-gs-2022-2-cav-048": [
+    "The textbook contrast begins with a high, rocky western margin where waves can cut cliffs and other erosional features. These processes explain why statements 1 and 2 go together.",
+    "Large east-flowing rivers deliver sediment and build broad deltas along the low eastern margin. This supports 3. Local western beaches and eastern rocky sections are exceptions to the broad regional pattern."
+  ],
+  "cds-gs-2022-2-cav-049": [
+    "Compare the mapped area of actual reefs. The Andaman and Nicobar archipelago has numerous islands edged by fringing reefs, giving it the greatest combined reef area in the classification used here.",
+    "Lakshadweep is famous for coral atolls, but much of their enclosed area is lagoon water. Gujarat’s Gulf of Kachchh and Tamil Nadu’s Gulf of Mannar have smaller reef extents in this comparison."
+  ],
+  "cds-gs-2022-2-cav-050": [
+    "An agency function means a bank acts on another party’s behalf. When an authorised bank collects income tax and credits the government, it serves as a collection agent.",
+    "Taking deposits and extending overdrafts are core banking activities. Investing surplus funds manages the bank’s own resources. Only the tax payment example clearly involves collection for a principal."
+  ],
+  "cds-gs-2022-2-cav-051": [
+    "M3, or broad money, adds time deposits with the banking system to M1. It captures currency and readily spendable deposits as well as savings held for longer terms. It is the widely tracked Indian monetary aggregate.",
+    "M1 is narrower. M2 adds post office savings deposits to M1. M4 adds a wider group of post office deposits to M3. Wider coverage alone does not make M4 the usual headline measure."
+  ],
+  "cds-gs-2022-2-cav-052": [
+    "Goa became the first state reported under Jal Jeevan Mission to provide tap connections to all rural households in 2020. Har Ghar Jal is the programme milestone behind the question.",
+    "The programme’s coverage measure concerns rural households. Gujarat and Andhra Pradesh did not reach that reported milestone first. Delhi is a Union Territory and is outside the stated state comparison."
+  ],
+  "cds-gs-2022-2-cav-053": [
+    "The Factories Act and Plantations Labour Act regulate workplace conditions, including safety, welfare facilities and hours. Their shared subject explains their consolidation under the Occupational Safety, Health and Working Conditions Code 2020.",
+    "Industrial Relations deals with unions and disputes. The Wages Code deals with remuneration. Social Security covers benefits such as insurance and provident funds. The workplace clue distinguishes the intended code."
+  ],
+  "cds-gs-2022-2-cav-054": [
+    "The question asks which pattern is unlikely. Urban life expectancy generally exceeds rural life expectancy in Indian life tables, consistent with differences in living conditions and healthcare access. Statement 1 is therefore a likely observation.",
+    "Women generally live longer than men in recent aggregate Indian data. Statement 2 reverses this broad pattern. Variation between states does not change the intended comparison."
+  ],
+  "cds-gs-2022-2-cav-055": [
+    "The 2022–23 Union Budget specified crop assessment, digitisation of land records and spraying of insecticides and nutrients. Aerial imagery supports both crop surveys and land mapping. Statements 2 and 3 follow directly.",
+    "The first statement substitutes weedicides for the named inputs. Although drones can have other spraying uses, the question tests the specific announcement. That explains the narrower keyed pair."
+  ],
+  "cds-gs-2022-2-cav-056": [
+    "Jan Samarth brings government credit-linked schemes onto one online platform. An applicant can check eligibility, identify suitable programmes and connect with lending institutions. The common feature is access to credit.",
+    "A general health information portal, a farming advisory site and a broad e-government gateway have different purposes. A farmer may use Jan Samarth, but its services extend beyond farming."
+  ],
+  "cds-gs-2022-2-cav-057": [
+    "The International Liquid Mirror Telescope is at Devasthal Observatory near Nainital in Uttarakhand. A rotating pool of liquid forms the curved reflecting surface used to observe the sky overhead.",
+    "Ladakh’s Hanle observatory makes it a plausible astronomy alternative. The identifying site here is Devasthal. Neither Himachal Pradesh nor Arunachal Pradesh contains this observatory."
+  ],
+  "cds-gs-2022-2-cav-058": [
+    "The National Tribal Research Institute was inaugurated in New Delhi in June 2022. It serves as an apex centre supporting tribal research, policy work and coordination with state institutions.",
+    "Bilaspur, Raipur and Ranchi are in regions with substantial tribal populations. The question concerns the national institute’s location, which is distinct from state-level research centres."
+  ],
+  "cds-gs-2022-2-cav-060": [
+    "Venus has a dense atmosphere dominated by carbon dioxide. Suspended droplets of sulphuric acid form its thick cloud decks. The gas composing most of the atmosphere and the substance making up the clouds are different.",
+    "Sulphur compounds react through atmospheric chemistry to produce these droplets. Chlorine, bromine and nitric acid are not the principal cloud material. The exact yellowish colour also involves light absorption."
+  ],
+  "cds-gs-2022-2-cav-061": [
+    "Barium strongly attenuates X-rays, making the outline of the digestive tract visible. Barium sulphate is extremely insoluble, so a medically prepared suspension can pass through the gut with little absorption.",
+    "Soluble barium chloride releases toxic barium ions. Magnesium chloride does not give comparable contrast. Strontium sulphate is not the standard barium meal contrast agent."
+  ],
+  "cds-gs-2022-2-cav-062": [
+    "Liquid nitrogen boils at about −196°C at atmospheric pressure. Such low temperatures greatly slow biochemical reactions, making it useful for cryopreserving selected cells, tissues and reproductive samples.",
+    "Dry ice is much warmer at about −78.5°C. Liquid helium is colder but costly, and liquid air is a variable mixture. Routine blood and transplant organ storage uses specific protocols, not universal immersion in nitrogen."
+  ],
+  "cds-gs-2022-2-cav-063": [
+    "In thermite welding, aluminium has a strong affinity for oxygen. It removes oxygen from iron oxide, forming aluminium oxide and releasing enough heat for molten iron to fill the rail joint.",
+    "Zinc, copper and tin are outside the standard aluminium–iron oxide thermite combination. Copper and tin in particular are less reactive than iron. The key chemical role is aluminium’s oxidation."
+  ],
+  "cds-gs-2022-2-cav-064": [
+    "A munjaniq was a siege engine used to throw projectiles mechanically. Historical translations commonly call it a catapult or trebuchet. Its purpose was to hurl objects against fortifications.",
+    "A cannon relies on expanding gases, while a gun carriage supports a gun. An armoury stores equipment. None of those terms describes the mechanical throwing engine."
+  ],
+  "cds-gs-2022-2-cav-066": [
+    "The Rigveda describes Sudas of the Bharatas defeating a coalition of kings on the Parushni. The ancient name corresponds to the modern Ravi in the Punjab river system.",
+    "Shutudri refers to the Sutlej. Sarasvati and Drishadvati are other Vedic rivers associated with early settlement. The particular battle narrative identifies the Ravi rather than these rivers."
+  ],
+  "cds-gs-2022-2-cav-067": [
+    "Crop failure created a severe shortage in Bengal in 1769–70. Heavy revenue demands continued to burden cultivators, leaving households with fewer resources to purchase grain or survive the failure of their harvest.",
+    "The question asks about an aggravating economic factor. Disease also claimed lives during famine, but locusts, rats and disease do not explain the pressure from Company revenue collection."
+  ],
+  "cds-gs-2022-2-cav-068": [
+    "Ashvaghosha is associated with Buddhacharita, a poetic life of the Buddha, and Saundarananda, about Nanda’s spiritual transformation. Fragments of the drama Sariputraprakarana are also attributed to him.",
+    "Manjushrimulakalpa belongs to the Buddhist ritual and tantric literature associated with Manjushri. Its Buddhist subject alone does not establish Ashvaghosha’s authorship. It is the outlier."
+  ],
+  "cds-gs-2022-2-cav-069": [
+    "Adipocytes store energy as triglycerides in large lipid droplets. Groups of these specialised cells form adipose tissue beneath the skin and around organs, where they also provide insulation and cushioning.",
+    "Muscles contain small fuel stores but chiefly contract. Red blood cells transport gases and epithelial tissue lines surfaces. Adipose tissue is the main specialised fat depot."
+  ],
+  "cds-gs-2022-2-cav-070": [
+    "Phospholipids have water-attracting heads and water-avoiding tails. In an animal cell membrane they arrange in two layers with tails facing inward. Proteins sit in or on this layer, and cholesterol helps regulate fluidity.",
+    "B reverses the roles of proteins and lipids. Neutral storage fats lack the polar heads needed for this arrangement. A model without proteins would also omit transport channels and receptors."
+  ],
+  "cds-gs-2022-2-cav-071": [
+    "The small intestine extends for several metres through the duodenum, jejunum and ileum. Its length and folded lining provide a large area for digestion and absorption.",
+    "Small refers to diameter. The large intestine is wider but typically about 1.5 metres long. The rectum is only its terminal portion and the stomach is a shorter muscular sac."
+  ],
+  "cds-gs-2022-2-cav-072": [
+    "The four IPEF negotiating areas were trade, supply chains, clean economy and fair economy. Clean energy and infrastructure fit the clean pillar. Tax and anti-corruption fit the fair pillar.",
+    "Supply chains form a pillar directly. Defence cooperation and intelligence sharing fall outside these economic negotiations. Other Indo-Pacific partnerships may discuss security, which makes B a plausible distractor."
+  ],
+  "cds-gs-2022-2-cav-073": [
+    "Donetsk and Luhansk are regions in the Donbas of eastern Ukraine near Russia. Armed separatist movements became prominent there in 2014. They remained internationally recognised as Ukrainian territory in the examination context.",
+    "Ethiopia, Sudan and Yemen have also experienced internal conflict, but the Donbas is in eastern Europe. Its location rules out both African countries and Yemen on the Arabian Peninsula."
+  ],
+  "cds-gs-2022-2-cav-074": [
+    "FATF placed Turkey under increased monitoring in October 2021 and the United Arab Emirates in March 2022. This status is commonly called the grey list. Both therefore fit the September 2022 paper.",
+    "The remaining pairs were not both on that list at the time. Mozambique entered later in October 2022. FATF removed the UAE and Turkey in 2024, so the answer is historical."
+  ],
+  "cds-gs-2022-2-cav-075": [
+    "The IMF’s Extended Fund Facility assists countries facing prolonged balance-of-payments difficulties linked to structural problems. It supports a multi-year programme of reforms and provides a longer repayment horizon than a standard short-term arrangement.",
+    "IFAD concentrates on rural development. IBRD is a World Bank lending institution. UNDP supports development programmes. The specific name Extended Fund Facility identifies the IMF."
+  ],
+  "cds-gs-2022-2-cav-076": [
+    "Ethereum, Solana and Polkadot are blockchain networks whose native assets are Ether, SOL and DOT. Tether’s USDT is a stablecoin designed to track the US dollar. The cryptocurrency category covers the intended association.",
+    "The question uses network and asset names loosely. Their common context is digital assets, which distinguishes them from Earth-observation spacecraft, missile systems and VPN providers."
+  ],
+  "cds-gs-2022-2-cav-077": [
+    "In the historical counts used for the 2022 examination, Manipur had experienced more separate spells of President’s Rule under Article 356 than Bihar, Karnataka or Punjab.",
+    "Count the occasions on which central rule began. A single long period may involve extensions without becoming several separate impositions. Punjab’s prolonged spell therefore does not necessarily put it first by frequency."
+  ],
+  "cds-gs-2022-2-cav-078": [
+    "The Election Commission launched its nationwide Electors Photo Identity Card programme in 1993. The photograph helps polling officials verify that the person presenting the card is the elector named on the roll.",
+    "Earlier proposals and later expansion across constituencies can give different dates. The question uses the national rollout year. A card by itself cannot substitute for inclusion on the electoral roll."
+  ],
+  "cds-gs-2022-2-cav-079": [
+    "Presidential electors rank candidates on a ballot carrying a prescribed vote value. If the necessary quota is not reached initially, votes can transfer according to later preferences after an elimination.",
+    "Article 55 describes proportional representation by means of the single transferable vote. Proportional representation alone is incomplete. First-past-the-post uses no preference transfers, and a party list is irrelevant to this single office."
+  ],
+  "cds-gs-2022-2-cav-080": [
+    "A Money Bill originates in Lok Sabha. Rajya Sabha may discuss it and return recommendations within fourteen days. Lok Sabha can accept or reject those recommendations, so discussion does not amount to a binding amendment.",
+    "Rajya Sabha cannot veto the bill. Article 110 assigns the classification decision to the Speaker. D goes too far by denying the upper House even the power to discuss it."
+  ],
+  "cds-gs-2022-2-cav-081": [
+    "A bicameral state has a directly elected Legislative Assembly and a second chamber called the Legislative Council. In 2022 Andhra Pradesh, Telangana, Bihar and Uttar Pradesh each had both chambers.",
+    "A proposal to abolish a council does not immediately end its existence. Parliament must pass the necessary law under Article 169. Counting the four functioning councils gives all four states."
+  ],
+  "cds-gs-2022-2-cav-082": [
+    "The 86th Amendment Act 2002 inserted Article 21A, requiring the State to provide free and compulsory education for children aged six to fourteen. It also revised Article 45 and added a parental duty.",
+    "The 83rd Amendment dealt with Panchayat reservations in Arunachal Pradesh, the 84th with delimitation and the 85th with consequential seniority in promotions. The education provision belongs to the 86th."
+  ],
+  "cds-gs-2022-2-cav-083": [
+    "Near Earth’s surface and ignoring air resistance, a dropped object gains about 9.8 m/s of downward velocity every second. Equal changes in velocity over equal times mean constant acceleration.",
+    "Increasing speed raises both momentum and kinetic energy. Decreasing height lowers gravitational potential energy. The energy changes form while acceleration stays approximately uniform."
+  ],
+  "cds-gs-2022-2-cav-084": [
+    "A convex lens brings incoming parallel rays to its focus. Reverse the light path. Rays starting at the focus emerge parallel after passing through the lens.",
+    "Parallel rays never meet at a finite distance, so the image is described as being at infinity. An object very far away would produce an image at the opposite focus, which reverses the setup here."
+  ],
+  "cds-gs-2022-2-cav-085": [
+    "Aperture describes the effective diameter through which light can pass. The radius of curvature describes the shape of a lens surface. Covering the outer rim reduces the usable aperture while leaving the surface curvature unchanged.",
+    "That example establishes independence. Focal length describes where parallel rays converge, and there is no requirement that aperture equal it, half of it or the surface radius."
+  ],
+  "cds-gs-2022-2-cav-086": [
+    "Liquid water behaves unusually just above freezing. Between 0°C and about 4°C some of its open molecular arrangement collapses and the same mass occupies less volume.",
+    "Density equals mass divided by volume. A smaller volume means higher density, reaching a maximum near 4°C. The familiar decrease on heating starts above that point, outside the stated interval."
+  ],
+  "cds-gs-2022-2-cav-087": [
+    "For a spherical Earth the gravitational force at the surface is GMm/R². Divide by the test object’s mass m to get g = GM/R². Earth’s mass M and radius R both remain.",
+    "At fixed radius a larger mass increases g. At fixed mass a larger radius decreases it. Either factor by itself is insufficient because both appear in the same expression."
+  ],
+  "cds-gs-2022-2-cav-088": [
+    "Sholas are patches of evergreen montane forest in sheltered folds of the high southern Western Ghats. In the Nilgiris they form a distinctive mosaic with open grasslands on exposed slopes.",
+    "The Himalayas have extensive temperate forests, but the regional term shola refers to the southern uplands. The Vindhyas and Satpuras are central Indian ranges outside that characteristic setting."
+  ],
+  "cds-gs-2022-2-cav-089": [
+    "A pingo is a mound with a core of ice. In permafrost terrain, freezing groundwater can build an ice body that pushes the overlying soil upward. Such ground-freezing processes are called periglacial.",
+    "Glacial landforms result directly from moving ice. Aeolian landforms involve wind and fluvial ones running water. A pingo can form without a glacier passing over the site."
+  ],
+  "cds-gs-2022-2-cav-091": [
+    "Hydration incorporates water into a mineral’s structure. For example, anhydrite takes up water to form gypsum. The increase in volume can press against neighbouring grains and help fracture the rock.",
+    "Hydrolysis chemically breaks down minerals through reactions with water. Oxidation changes oxidation states, while carbonation involves carbonic acid. Expansion by water uptake specifically indicates hydration."
+  ],
+  "cds-gs-2022-2-cav-092": [
+    "Marine sedimentary rocks and fossils near Jaisalmer indicate that parts of present-day western Rajasthan were covered by shallow seas during the Jurassic. The Jurassic belongs to the Mesozoic era.",
+    "The Cenozoic followed the Mesozoic. The Palaeozoic and Precambrian preceded it. The fossils establish a marine phase in the region, without implying every part stayed submerged for the entire era."
+  ],
+  "cds-gs-2022-2-cav-093": [
+    "Traditional classifications distinguish Dhurtta and Sushikshita strands within Charvaka materialism. The names distinguish versions of the materialist position in philosophical accounts. These correspond to 1 and 3.",
+    "Nyaya develops logic and means of valid knowledge. Vaisheshika analyses categories of reality and atoms. Both are independent orthodox systems. Their interest in reasoning or matter does not make them Charvaka branches."
+  ],
+  "cds-gs-2022-2-cav-094": [
+    "Medieval Sanskrit writers often described newcomers through regional or ethnic labels. Turushka referred to Turks, Tajika to Arabs in many contexts, and Parashika to Persians. Such terms could identify Muslim groups without naming their religion directly.",
+    "Kardamaka was a dynastic name associated with the Western Kshatrapas of an earlier period. It does not belong to this set. Keep 1, 2 and 3."
+  ],
+  "cds-gs-2022-2-cav-095": [
+    "Dholavira on Khadir Bet in the Rann of Kachchh faced highly seasonal water availability. Its inhabitants channelled runoff into large reservoirs and rock-cut cisterns integrated with the fortified settlement.",
+    "Mohenjodaro is famous for the Great Bath and many wells. Banawali and Rakhigarhi are Haryana sites. The extensive reservoir system in the arid island setting points to Dholavira."
+  ],
+  "cds-gs-2022-2-cav-096": [
+    "Stirrups give mounted riders supports for their feet. Together with a saddle they improve balance, particularly for an armoured rider. This is the mechanical advantage described in statement 1.",
+    "Improved support also helps a rider remain seated when sudden forces act during a charge. Statement 2 describes that benefit. Both claims concern greater stability, without guaranteeing that a rider can never fall."
+  ],
+  "cds-gs-2022-2-cav-097": [
+    "British officials feared that Russian influence in Central Asia could threaten the northwestern approaches to India. They sought a friendly Afghan government capable of keeping a rival power away from the Indian frontier.",
+    "A buffer serves this purpose while remaining formally separate. Promoting Russian influence or straightforward annexation would conflict with that aim. The key stresses a viable buffer, though British intervention also sought political control."
+  ],
+  "cds-gs-2022-2-cav-098": [
+    "In June 2022 the United Nations accepted Turkey’s request to use Türkiye in its official communications. The change concerned the international form of the country’s name, already used domestically in Turkish.",
+    "Algeria, Jordan and Morocco were outside this particular request. The older English name in the options therefore identifies the country now listed by the UN as Türkiye."
+  ],
+  "cds-gs-2022-2-cav-099": [
+    "SWIFT connects financial institutions through standardised secure messages. A bank can use it to instruct a correspondent bank to make a payment. The banks then settle the balances through their accounts or payment systems.",
+    "C is the closest shorthand for the payment service it supports. SWIFT itself does not move or hold money. Its primary function is neither intelligence gathering, terrorism detection nor stock-price distribution."
+  ],
+  "cds-gs-2022-2-cav-100": [
+    "Project 75 India concerns the Indian Navy’s procurement and domestic construction of conventional diesel-electric submarines. The “I” identifies the follow-on Indian submarine project.",
+    "Nuclear-powered submarines use a different propulsion category. Aircraft carriers are surface warships and field guns belong to artillery. The programme concerns conventional underwater vessels."
+  ],
+  "cds-gs-2022-2-cav-101": [
+    "The name is Terminal High Altitude Area Defense, abbreviated THAAD. The word “Thermal” in the question is a transcription error. The system is classified by its defensive role against incoming ballistic missiles.",
+    "An air-launched cruise missile and aircraft navigation equipment have different purposes. Surface-to-air is a broader description. Anti-missile system is the most specific answer to the identification question."
+  ],
+  "cds-gs-2022-2-cav-102": [
+    "The paper uses the original BrahMos specification, commonly described as roughly 290 km range and Mach 2.8 speed. Mach 2.8 means 2.8 times the local speed of sound. These figures support statements 1 and 2.",
+    "The standard published description places maximum cruising altitude below 30 km, excluding 3. Longer-range variants explain why a newer description may give a different range from this historical question."
+  ],
+  "cds-gs-2022-2-cav-103": [
+    "Article 80 allows the President to nominate twelve Rajya Sabha members with special knowledge or practical experience in literature, science, art or social service.",
+    "The wording of the last category matters. Social service concerns work for society. State service means government employment and is not separately named. The first three choices repeat constitutional categories."
+  ],
+  "cds-gs-2022-2-cav-104": [
+    "Median age divides the population into two equally sized groups, one younger and one older. Around 2022 India’s median age was in the high twenties, approximately 28 years.",
+    "That places it above 25 and below 30. The percentage of Indians under a particular age, the average age and life expectancy at birth are different statistics."
+  ],
+  "cds-gs-2022-2-cav-105": [
+    "Blue Helmets is a familiar name for United Nations peacekeepers. The distinctive blue helmets and berets identify personnel serving under the UN flag, including contingents contributed by member states.",
+    "A peacekeeping mandate differs from the independent action of an armed non-state group. Civil society and environmental organisations may work alongside UN missions, but the nickname refers to the peacekeepers."
+  ],
+  "cds-gs-2022-2-cav-106": [
+    "In the textbook capitalist model, productive assets are predominantly privately owned. Firms produce goods for sale and market prices guide decisions about production and consumption. These features account for A, B and C.",
+    "Economy-wide central planning as the principal way to allocate resources characterises a planned economy. Private firms still make plans and governments may intervene. D describes a different organising principle."
+  ],
+  "cds-gs-2022-2-cav-107": [
+    "A second chamber can reconsider hasty legislation, scrutinise ministers and require a majority in the first chamber to address constitutional concerns. These are familiar arguments in favour of bicameralism.",
+    "An unelected or indirectly elected chamber may also frustrate decisions supported by directly elected representatives. That democratic legitimacy objection is a criticism, which is why D answers the negative question."
+  ],
+  "cds-gs-2022-2-cav-108": [
+    "The Insolvency and Bankruptcy Board of India was established on 1 October 2016 under the Insolvency and Bankruptcy Code 2016. It regulates insolvency professionals, their agencies and information utilities.",
+    "The earlier years relate to the reform process before enactment. Implementation continued into 2017, but that later activity does not change the Board’s establishment date."
+  ],
+  "cds-gs-2022-2-cav-109": [
+    "The focus is the point inside Earth where an earthquake rupture begins. Hypocentre is another name for that point. Its depth is measured below the surface.",
+    "The epicentre is the point on the surface directly above the focus. If an earthquake starts 20 km below a town, the underground point is the hypocentre. Isocentre and principal point are not the terms used here."
+  ],
+  "cds-gs-2022-2-cav-110": [
+    "Lhotse rises beside Everest on the Nepal–Tibet border in the Himalayas. It is the only listed peak outside the Andaman and Nicobar island chain.",
+    "Saddle Peak lies on North Andaman, Mount Diavolo on Middle Andaman and Mount Thuillier on Great Nicobar. The first and last are the high points of their respective island groups."
+  ],
+  "cds-gs-2022-2-cav-112": [
+    "For the 2022 examination, Saturn led the known moon count with over 80 recognised satellites compared with Jupiter’s 79. Mars had two moons and Neptune had fourteen in the catalogues used then.",
+    "The question counts confirmed natural satellites, excluding individual ring particles. The order between Saturn and Jupiter has changed as discoveries were confirmed, so anchor the comparison to the exam year."
+  ],
+  "cds-gs-2022-2-cav-113": [
+    "Harshavardhana died around 647 CE without a secure successor. Accounts of the ensuing conflict describe Arunashva, also rendered Arjuna, seizing power at Kanyakubja, modern Kannauj.",
+    "Adityasena belonged to the Later Guptas of Magadha. Shashanka of Gauda was an earlier rival of Harsha. Lalitaditya ruled Kashmir in the following century. None fits the immediate succession crisis."
+  ],
+  "cds-gs-2022-2-cav-114": [
+    "In the chronology followed by this question, the Vishnu Purana gives the early connected account of Prahlada’s devotion to Vishnu despite his father Hiranyakashipu’s opposition.",
+    "The Bhagavata Purana contains a particularly famous later narration, which makes it tempting. The Vamana and Agni Puranas are not the early account identified here. Purana texts developed in layers, so exact priority needs caution."
+  ],
+  "cds-gs-2022-2-cav-115": [
+    "In the Smriti account used here, sons shared paternal property and women retained specified marriage gifts called stridhana. These gifts were recognised as the woman’s own property and could pass to her children.",
+    "Some texts restricted certain independent dealings with property during marriage. D transfers that restriction to inheritance by children, incorrectly making the husband’s permission a general prerequisite. Rules varied among texts."
+  ],
+  "cds-gs-2022-2-cav-116": [
+    "Sarala Devi Chaudhurani is chiefly associated with nationalist mobilisation and women’s organisation through the Bharat Stree Mahamandal. She is the exception in this list of strike organisers.",
+    "Ushabai Dange was active among Bombay workers. Prabhabati Devi organised labour in Bengal and Anasuya Sarabhai helped build Ahmedabad’s textile labour movement. Those three have direct trade union associations."
+  ],
+  "cds-gs-2022-2-cav-117": [
+    "The social market economy developed in post-war West Germany. Alfred Müller-Armack coined the term in the 1940s and Ludwig Erhard promoted policies combining market competition with social protection during reconstruction.",
+    "The 1950s refer to its prominent application. France used indicative planning, Britain expanded welfare provision and the US retained its own market institutions. The specific named model is German."
+  ],
+  "cds-gs-2022-2-cav-118": [
+    "Kautilya’s Arthashastra discusses famine relief through measures including work on public projects in return for subsistence. This links immediate access to food with employment when ordinary livelihoods have collapsed.",
+    "Aryabhata is known for mathematics and astronomy, Chandragomin for grammar and Buddhist scholarship, and Prabhakara for Mimamsa philosophy. Kautilya’s work directly treats state responsibility during scarcity."
+  ],
+  "cds-gs-2022-2-cav-119": [
+    "The Ramsar Convention was adopted at Ramsar in Iran in 1971. It promotes conservation and wise use of wetlands, including the designation of Wetlands of International Importance. Lakes, marshes and estuaries can qualify.",
+    "Forests may occur within wetlands, but general afforestation is outside the treaty’s defining purpose. Climate change and desertification have separate UN conventions."
+  ],
+  "cds-gs-2022-2-cav-120": [
+    "Our Common Future, issued in 1987 by the World Commission on Environment and Development chaired by Gro Harlem Brundtland, gave the familiar definition balancing present needs against future generations’ ability to meet theirs.",
+    "Agenda 21 was a later action plan adopted at Rio in 1992. The Human Development Reports focus on human well-being and capabilities. The 2006 OECD brief also postdates the defining report."
   ]
 }
