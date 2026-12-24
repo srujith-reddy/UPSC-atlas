@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { questionPath } from './pyqLinks.js'
 
-// Shared by “Polity: how it works” and “Science: how it works”. An item has id, name, group and check: [[statement, true or false, why]].
+// Used by “Polity: how it works”. An item has id, name, group and check: [[statement, true or false, why]].
 // The ec- and po- classes are in economy.css and polity.css.
 
 export function Pyqs({ ids }) {

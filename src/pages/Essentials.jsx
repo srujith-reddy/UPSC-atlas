@@ -9,7 +9,7 @@ export default function Essentials() {
         <p className="eyebrow">Maps and timelines</p>
         <h1 className="display">Essentials</h1>
         <p className="lede">
-          Interactive maps, history and environment timelines, a defence handbook, economy, polity and science step by step, and look-alikes that UPSC swaps.
+          Interactive maps, history and environment timelines, a defence handbook, economy and polity step by step, and look-alikes that UPSC swaps.
         </p>
         {live > 0 && (
           <p className="live-count" aria-live="polite">
@@ -74,14 +74,6 @@ export default function Essentials() {
           <div className="atlas-card__body">
             <h2>Polity: how it works</h2>
             <p>How does a Bill pass, a judge go, or an Emergency begin? 29 processes, step by step, with the Article, the majority and a real case beside each step. Plus a vote calculator and a quick test.</p>
-            <span className="pill pill--live">Open</span>
-          </div>
-        </Link>
-        <Link to="/essentials/science" className="atlas-card atlas-card--science">
-          <div className="atlas-card__art" aria-hidden />
-          <div className="atlas-card__body">
-            <h2>Science: how it works</h2>
-            <p>How does a vaccine teach the body, a chatbot answer, or a satellite stay up? 37 topics in moving pictures, step by step, with what each can and can’t do, India’s projects, the trap and a quick test.</p>
             <span className="pill pill--live">Open</span>
           </div>
         </Link>

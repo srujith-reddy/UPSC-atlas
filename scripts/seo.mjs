@@ -44,7 +44,6 @@ const PAGES = [
   ['/essentials/environment', 'Environment and climate conventions for UPSC, from 1945 to COP31: every summit, treaty and COP on a timeline, with a flowchart and a comparison table.', 0.8],
   ['/essentials/economy', 'Economy for UPSC Prelims, step by step: what happens when the repo rate, CRR, oil price, rupee or US rates change, with the reason for each step and PYQs.', 0.9],
   ['/essentials/polity', 'Polity for UPSC Prelims, step by step: how a Bill, an amendment, an election, a removal or an emergency works, with Articles, majorities, real cases and PYQs.', 0.9],
-  ['/essentials/science', 'Science and technology for UPSC Prelims in moving pictures: vaccines, CRISPR, chips, AI, 5G, NavIC, orbits, nuclear and hydrogen, with limits, India’s projects and PYQs.', 0.9],
   ['/essentials/look-alikes', 'Terms that UPSC Prelims swaps, compared in pictures: bills, writs, FDI and FPI, LPG and LNG, temple styles, hydrogen colours. With PYQs and a quick game.', 0.9],
   ['/essentials/defence', 'Defence technology for UPSC Prelims: missiles, aircraft, drones, stealth, warships, exercises and arms control, with every PYQ and 2024–26 current affairs.', 0.9],
   ['/prelims/practice', 'Short, timed practice rounds for UPSC: map games for India and the World and Polity Recall for Articles, Amendments, Parts and Schedules.', 0.7],
