@@ -3,7 +3,7 @@ import { Link, useNavigate, useParams } from 'react-router-dom'
 import maplibregl from 'maplibre-gl'
 import { FONT, INDIA_LAYERS, VIEWS, WORLD_LAYERS } from '../maps/config.js'
 import { baseStyle } from '../maps/mapLayers.js'
-import { distanceToFeature, emptyFeatures, loadFeatures, nearest, normalizeName, pathFeature, pinFeature } from '../maps/mapGameData.js'
+import { distanceToFeature, emptyFeatures, focusBox, loadFeatures, nearest, normalizeName, pathFeature, pinFeature } from '../maps/mapGameData.js'
 import { shuffle } from '../shuffle.js'
 import { useTheme } from '../theme.js'
 import Spinner from '../Spinner.jsx'
@@ -473,7 +473,9 @@ function PracticeMap({ region, run, round, onClick, onUnavailable }) {
   const el = useRef(null)
   const mref = useRef(null)
   const marker = useRef(null)
-  const framed = useRef(null)   // the round the camera was last framed for
+  const framed = useRef(null)   // the question (and step) the camera was last moved for
+  const refocus = useRef(null)  // moves the camera back to the feature being asked
+  const [moved, setMoved] = useState(false)   // the player has dragged or zoomed since then
   const cb = useRef({})
   cb.current = { onClick, onUnavailable }
   const [ready, setReady] = useState(false)
@@ -495,6 +497,8 @@ function PracticeMap({ region, run, round, onClick, onUnavailable }) {
     const ro = new ResizeObserver(() => map.resize())
     ro.observe(el.current)
     map.on('click', (e) => cb.current.onClick?.(e, map))
+    map.on('dragstart', () => setMoved(true))
+    map.on('zoomstart', (e) => { if (e.originalEvent) setMoved(true) })
     map.once('load', () => {
       const [hi, fill] = ACCENT[theme]
       const halo = theme === 'light' ? '#ffffff' : '#05070a'
@@ -554,7 +558,7 @@ function PracticeMap({ region, run, round, onClick, onUnavailable }) {
       type: 'Feature', properties: { name: t.name, role }, geometry: { type: 'Point', coordinates: t.center } })) })
     if (map.getLayer('g-state-labels')) map.setLayoutProperty('g-state-labels', 'visibility', mode === 'state' && !answered ? 'none' : 'visible')
 
-    // a soft pulse on a point or a small feature, so it is found at a glance without moving the map
+    // a soft pulse on a point or a small feature, so it is found at a glance
     marker.current?.remove(); marker.current = null
     const small = target && Math.max(target.box[2] - target.box[0], target.box[3] - target.box[1]) < (region === 'india' ? 1.5 : 5)
     if (target && (target.isPoint || small) && (!answered || reviewItem)) {
@@ -563,8 +567,9 @@ function PracticeMap({ region, run, round, onClick, onUnavailable }) {
       marker.current = new maplibregl.Marker({ element: dot }).setLngLat(target.center).addTo(map)
     }
 
-    // camera: framed once when a round starts (around every feature it can ask about), then left where it is:
-    // questions never move the map, only the player does. Reviewing a report row shows that question.
+    // camera: each new question glides to its highlighted feature, centred in the space the question card leaves free;
+    // after that the map is the player's to drag and zoom. When the place itself is the answer (Where is it? Which state?)
+    // the map shows the whole round first and goes to the feature only once it is answered.
     const fit = (boxes, opts) => {
       const b = boxes.reduce((acc, x) => [Math.min(acc[0], x[0]), Math.min(acc[1], x[1]), Math.max(acc[2], x[2]), Math.max(acc[3], x[3])])
       map.fitBounds([[b[0], b[1]], [b[2], b[3]]], { padding: clearArea(el.current), duration: 600, ...opts })
@@ -578,16 +583,39 @@ function PracticeMap({ region, run, round, onClick, onUnavailable }) {
       return
     }
     if (round) {
-      if (framed.current === run.rounds) return
-      framed.current = run.rounds
-      const boxes = run.rounds.flatMap((r) => [r.item.box, ...(r.options || []).map((o) => o.box)])
-      fit(boxes, { maxZoom: region === 'india' ? 6.5 : 4.5 })
+      const toFeature = () => {
+        const [x0, y0, x1, y1] = focusBox(round.item)
+        const [mx, my] = [(x1 - x0) * 0.2, (y1 - y0) * 0.2]   // some of the surroundings, to place it by
+        const boxes = [[x0 - mx, Math.max(-80, y0 - my), x1 + mx, Math.min(83, y1 + my)]]
+        if (run.answer?.pin) boxes.push([...run.answer.pin, ...run.answer.pin])
+        fit(boxes, { maxZoom: round.item.isPoint ? (region === 'india' ? 5.8 : 3.6) : region === 'india' ? 6.4 : 4.4, duration: 900 })
+        setMoved(false)
+      }
+      refocus.current = showTarget ? toFeature : null
+      const last = framed.current
+      const step = showTarget ? 'feature' : 'all'
+      const same = last?.rounds === run.rounds && last.index === run.index && last.step === step
+      framed.current = { rounds: run.rounds, index: run.index, step }
+      if (!same) {
+        if (showTarget) toFeature()
+        else { fit(run.rounds.map((r) => r.item.box), { maxZoom: region === 'india' ? 6.5 : 4.5 }); setMoved(false) }
+      } else if (answered && !moved) {
+        // the card grows when it shows the answer: keep the feature above it
+        const box = el.current.getBoundingClientRect(), pad = clearArea(el.current, 0)
+        const [x0, y0, x1] = focusBox(round.item)
+        if (map.project([(x0 + x1) / 2, y0]).y > box.height - pad.bottom) toFeature()
+      }
       return
     }
+    refocus.current = null
     if (run) return   // the report: stay put
     framed.current = null
     if (region === 'india') map.fitBounds(VIEWS.india.bounds, { padding: clearArea(el.current, 10), duration: 500 })
-    else map.easeTo({ center: [20, 18], zoom: 1.2, duration: 500, padding: clearArea(el.current, 0) })
+    else {
+      // an offset, not padding: easeTo would keep the padding and push every later question off centre
+      const p = clearArea(el.current, 0)
+      map.easeTo({ center: [20, 18], zoom: 1.2, duration: 500, offset: [(p.left - p.right) / 2, (p.top - p.bottom) / 2] })
+    }
   }, [ready, round, showTarget, answered, mode, region, reviewItem]) // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => {
@@ -606,6 +634,7 @@ function PracticeMap({ region, run, round, onClick, onUnavailable }) {
       <div ref={el} className="mpx__canvas" aria-label={pickable ? 'Map: tap to answer' : 'Practice map'} />
       {!ready && <div className="mpx__loading"><Spinner /> Loading map…</div>}
       {pickable && <div className="mpx__maptip">{mode === 'locate' ? 'Tap to drop your pin' : 'Tap a State or UT'}</div>}
+      {round && showTarget && moved && <button type="button" className="mpx__refocus" onClick={() => refocus.current?.()}>Back to the feature</button>}
     </div>
   )
 }

@@ -2924,6 +2924,9 @@ a.tool-card:hover .tool-card__go { color: var(--accent-2); transform: translateX
 .mpx__map { position: absolute; inset: 0; }
 .mpx__canvas { position: absolute; inset: 0; }
 .mpx__map.is-picking canvas { cursor: crosshair; }
+.mpx__refocus { position: absolute; z-index: 4; top: 64px; left: 50%; transform: translateX(-50%); padding: 8px 15px; border: 1px solid var(--line-2); border-radius: 999px;
+  background: var(--k9); backdrop-filter: blur(12px); color: var(--text); font-size: 13px; font-weight: 600; white-space: nowrap; box-shadow: 0 8px 24px -10px rgba(0, 0, 0, 0.5); }
+.mpx__refocus:hover { border-color: var(--accent-2); color: var(--accent-2); }
 .mpx__loading { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; gap: 10px; color: var(--text-3); font-size: 14px; background: var(--bg); }
 .mpx__maptip { position: absolute; top: 64px; left: 50%; transform: translateX(-50%); padding: 6px 14px; border-radius: 999px; font-size: 12.5px; font-weight: 500;
   color: var(--text); background: var(--k9); backdrop-filter: blur(10px); border: 1px solid var(--line-2); pointer-events: none; white-space: nowrap; }

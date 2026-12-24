@@ -110,6 +110,43 @@ function insideRing(ring, [lng, lat]) {
   return inside
 }
 
+// The part of a feature the camera should centre on. A country's mainland counts, not a territory an ocean away, and
+// a shape cut by the date line (Russia, Fiji) stays in one piece; longitudes may then run past 180.
+export function focusBox(item) {
+  const parts = []
+  const add = (line) => {
+    let x = line[0][0], area = 0
+    const b = [x, line[0][1], x, line[0][1]]
+    for (let i = 1; i < line.length; i++) {
+      const nx = x + deltaLongitude(line[i][0], line[i - 1][0])
+      area += x * line[i][1] - nx * line[i - 1][1]
+      x = nx
+      b[0] = Math.min(b[0], x); b[2] = Math.max(b[2], x); b[1] = Math.min(b[1], line[i][1]); b[3] = Math.max(b[3], line[i][1])
+    }
+    parts.push({ b, area: Math.abs(area) / 2 })
+  }
+  let areas = false
+  for (const { geometry: { type, coordinates: c } } of item.feature.features) {
+    if (type === 'Polygon') { areas = true; add(c[0]) }
+    else if (type === 'MultiPolygon') { areas = true; c.forEach((p) => add(p[0])) }
+    else if (type === 'LineString') add(c)
+    else if (type === 'MultiLineString') c.forEach(add)
+    else return item.box
+  }
+  if (!parts.length) return item.box
+  const main = parts.reduce((m, p) => (areas ? p.area > m.area : p.b[2] - p.b[0] + p.b[3] - p.b[1] > m.b[2] - m.b[0] + m.b[3] - m.b[1]) ? p : m)
+  const mid = (main.b[0] + main.b[2]) / 2
+  const out = [...main.b]
+  for (const { b, area } of parts) {
+    const turn = Math.round((mid - (b[0] + b[2]) / 2) / 360) * 360
+    const [x0, x1] = [b[0] + turn, b[2] + turn]
+    const gap = Math.max(main.b[0] - x1, x0 - main.b[2], main.b[1] - b[3], b[1] - main.b[3])
+    if (areas && gap > 4 && area < main.area * 0.25) continue
+    out[0] = Math.min(out[0], x0); out[1] = Math.min(out[1], b[1]); out[2] = Math.max(out[2], x1); out[3] = Math.max(out[3], b[3])
+  }
+  return out
+}
+
 function geometryDistance({ type, coordinates }, pin) {
   switch (type) {
     case 'Point': return kmBetween(coordinates, pin)
