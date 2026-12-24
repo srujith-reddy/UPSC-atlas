@@ -110,7 +110,33 @@ const Aqi = ({ cuts, first, last, t }) => {
 // yearly PM2.5 limits, to one scale: 2 units for 1 µg/m³
 const Limit = ({ v, other, t, who }) => <><Axes /><rect x="70" y={132 - v * 2} width="52" height={v * 2} className="t" /><rect x="164" y={132 - other * 2} width="52" height={other * 2} className="gs" /><T x={96} y={124 - v * 2} k="b" s={15}>{v}</T><T x={190} y={124 - other * 2} s={12}>{other}</T><T x={96} y={148} k="b" s={11.5}>{who[0]}</T><T x={190} y={148} s={11.5}>{who[1]}</T><T x={143} y={18} s={11.5}>{t}</T></>
 
+// ten kinds of goods: full = duty gone, half = duty cut, grey = the duty stays
+const Goods = ({ cut, y = 34, h = 50, zero }) => Array.from({ length: 10 }, (_, i) => <g key={i}><rect x={8 + i * 25} y={y} width="20" height={h} rx="3" className="gs" />{i < cut && (zero ? <rect x={8 + i * 25} y={y} width="20" height={h} rx="3" className="t" /> : <rect x={8 + i * 25} y={y + h * 0.45} width="20" height={h * 0.55} rx="3" className="t" />)}</g>)
+const Parts = ({ rows, t, who }) => <>{rows.map(([n, k], i) => <Box key={n} x={6 + (i % 3) * 84} y={12 + Math.floor(i / 3) * 40} w={80} h={34} t={n} k={k} s={11.5} />)}<T x={130} y={114} s={11.5}>{who}</T><T x={130} y={142} k="b">{t}</T></>
+const Bloc = ({ step }) => (
+  <>
+    {step === 3 && <rect x="52" y="24" width="156" height="76" rx="14" className="ts" />}{step > 0 && <rect x="52" y="24" width="156" height="76" rx="14" className="l" fill="none" strokeWidth="4" />}
+    {[92, 168].map((x, i) => <g key={x}><circle cx={x} cy="62" r="25" className={step ? 'gs' : 'ts'} />{step === 0 && <circle cx={x} cy="62" r="25" className="l" strokeWidth={i ? 6 : 2.5} />}<T x={x} y={step > 1 ? 54 : 66} k="b">{'AB'[i]}</T></g>)}
+    <Ar p={[119, 58, 141, 58]} /><Ar p={[141, 66, 119, 66]} /><T x={130} y={42} s={11}>0%</T>
+    {step > 1 && <><Man x={86} y={78} z={0.75} /><Man x={162} y={78} z={0.75} /><T x={101} y={78} s={12} k="b">₹</T><T x={177} y={78} s={12} k="b">₹</T></>}
+    <Ar p={[8, 62, step ? 46 : 60, 62]} k="lg" /><Ar p={[252, 62, step ? 214 : 200, 62]} k="lg" /><T x={24} y={54} s={11.5}>{step ? '10%' : '5%'}</T><T x={234} y={54} s={11.5}>{step ? '10%' : '20%'}</T>
+    <T x={2} y={16} a="start" s={11}>Outsiders</T><T x={258} y={16} a="end" s={11}>Outsiders</T>
+    {step === 3 && <T x={130} y={94} s={11} k="b">One policy</T>}
+    <T x={130} y={120} s={11.5}>{['Each has its own duty outside', 'One duty wall outside', 'People and money cross too', 'All this, and one policy'][step]}</T>
+    <T x={130} y={144} k="b">{['Only goods are free inside', '+ the same outer duty', '+ workers and capital', '+ money, budget, rules'][step]}</T>
+  </>
+)
+
 export const MORE = {
+  tradedeals: [
+    () => <><rect x="8" y="42" width="66" height="44" rx="7" className="t" /><T x={41} y={69} k="on">India</T>{['Country A', 'Country B', 'Country C'].map((c, i) => <g key={c}><Ar p={[178, 28 + i * 36, 82, 52 + i * 12]} /><Box x={184} y={14 + i * 36} w={72} h={28} t={c} k="gs" s={11} /><rect x="122" y={29 + i * 27} width="30" height="16" rx="8" className="hole" /><T x={137} y={41 + i * 27} s={11} k="b">10%</T></g>)}<T x={130} y={142} k="b">Same duty for all, no favourite</T></>,
+    () => <><rect x="4" y="38" width="74" height="54" rx="8" className="gs" /><T x={41} y={62} s={11.5}>Rich</T><T x={41} y={77} s={11.5}>country</T><rect x="182" y="38" width="74" height="54" rx="8" className="t" /><T x={219} y={62} s={11.5} k="on">Developing</T><T x={219} y={77} s={11.5} k="on">country</T><Ar p={[176, 52, 84, 52]} /><T x={130} y={43} s={11.5} k="b">pays 0%</T><Ar p={[84, 80, 176, 80]} k="lg" /><T x={130} y={97} s={11.5}>pays full duty</T><T x={130} y={140} k="b">A gift, only one way</T></>,
+    () => <><T x={8} y={22} a="start" s={11.5}>Ten kinds of goods</T><Goods cut={3} /><T x={45} y={102} s={11.5}>Duty cut</T><T x={170} y={102} s={11.5}>Full duty stays</T><T x={130} y={140} k="b">Some goods, a lower duty</T></>,
+    () => <><T x={8} y={22} a="start" s={11.5}>Ten kinds of goods</T><Goods cut={9} zero /><T x={110} y={102} s={11.5}>Duty is zero</T><T x={256} y={102} a="end" s={11.5}>Left out</T><T x={130} y={140} k="b">Most goods, no duty</T></>,
+    () => <Parts rows={[['Goods', 't'], ['Services', 't'], ['Investment', 't'], ['Cooperation', 'ts']]} who="Singapore, Malaysia" t="FTA + services + investment" />,
+    () => <Parts rows={[['Goods', 't'], ['Services', 't'], ['Investment', 't'], ['Patents', 'ts'], ['Digital', 'ts'], ['Govt buying', 'ts']]} who="Japan, South Korea, UAE, Oman" t="All that, and often more rules" />,
+  ],
+  tradeblocs: [() => <Bloc step={0} />, () => <Bloc step={1} />, () => <Bloc step={2} />, () => <Bloc step={3} />],
   airindex: [
     () => <Aqi cuts={[0, 50, 100, 200, 300, 400, 500]} first={400} last="Severe" t="8 pollutants, the worst one decides" />,
     () => <Aqi cuts={[0, 50, 100, 150, 200, 300, 500]} first={300} last="Hazardous" t="Another scale, so another number" />,

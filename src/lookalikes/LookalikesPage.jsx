@@ -120,9 +120,12 @@ function Learn({ p, go, best, onScore }) {
             ))}</tbody>
           </table>
           <div className="lk-side">
-            <div className="lk-trap">
-              <h3>UPSC trap</h3><p>{p.trap}</p>
-              <p className="lk-pyq">{p.pyq.map((id) => <Link key={id} to={questionPath(id)}>UPSC {id.slice(0, 4)}, Q{Number(id.slice(-3))}</Link>)}</p>
+            <div className="lk-notes">
+              <div className="lk-trap">
+                <h3>UPSC trap</h3><p>{p.trap}</p>
+                <p className="lk-pyq">{p.pyq.map((id) => <Link key={id} to={questionPath(id)}>UPSC {id.slice(0, 4)}, Q{Number(id.slice(-3))}</Link>)}</p>
+              </div>
+              <div className="lk-know"><h3>Also remember</h3><ul>{p.know.map((k) => <li key={k}>{k}</li>)}</ul></div>
             </div>
             <Check key={p.id} p={p} onScore={(n) => onScore(p.id, n)} />
           </div>

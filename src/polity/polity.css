@@ -1,0 +1,81 @@
+/* Polity: how it works (/essentials/polity). The layout comes from economy.css */
+.po { --ec-tone: var(--accent); }
+.po h3 { font: 600 15.5px var(--sans); margin: 0; }
+.ec .po-law { display: inline-block; margin: 12px 18px 0 0; padding: 4px 11px; border-radius: 99px; background: var(--surface-2); color: var(--text-2); font-size: 13.5px; }
+.po .ec-mode { margin-top: 8px; }
+.po .ec-node svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.po-by { display: block; margin-top: 1px; }
+.po-flow li p { max-width: 70ch; }
+.po-case { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 9px; margin: 14px 0 0; font-size: 15px; }
+.po-case span { color: var(--ec-ok); font-weight: 600; }
+.po-flow li .po-eg, .po-calc .po-eg { margin-top: 8px; padding: 9px 13px; border-radius: 11px; background: color-mix(in srgb, var(--ec-ok) 11%, transparent); color: var(--text); font-size: 14.5px; line-height: 1.55; }
+.po-flow li .po-vote { margin-top: 7px; font-size: 14px; }
+.po-vote b { display: inline-block; margin-right: 8px; padding: 1px 9px; border-radius: 7px; background: color-mix(in srgb, var(--accent) 16%, transparent); color: var(--text); font-weight: 600; }
+.po-flow li .po-fail { margin-top: 7px; font-size: 14.5px; }
+.po-fail b { color: var(--ec-no); }
+.po .ec-notes { grid-template-columns: minmax(0, 1fr); }
+.po-more { padding: 14px 16px; border-radius: 13px; background: var(--surface); font-size: 14.5px; line-height: 1.55; }
+.po-more dl { margin: 0; }
+.po-more dt { margin-top: 8px; font-weight: 600; }
+.po-more dd { margin: 0; color: var(--text-2); }
+.po-check { margin-top: 20px; }
+.po-check ol { margin: 6px 0 0; padding: 0; list-style: none; }
+.po-check li { padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 15px; line-height: 1.5; }
+.po-check li strong { font-weight: 500; }
+.po-check li p { margin: 5px 0 0; font-size: 14.5px; color: var(--text-2); }
+.po-tf { grid-template-columns: 1fr 1fr; max-width: 260px; }
+.po-tf button { min-height: 44px; }
+.po-tf button:hover { border-color: var(--accent); }
+.po .ec-ask strong { display: block; font-weight: 600; line-height: 1.5; }
+.po .ec-ask .po-tf { margin-top: 14px; }
+
+.po-calc { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 28px; align-items: start; }
+.po-calc .ec-ways { margin-top: 0; }
+.po-house { display: flex; gap: 2px; height: 34px; margin: 16px 0 18px; border-radius: 9px; overflow: hidden; }
+.po-house i { flex: 0 1 0; background: var(--line-2); }
+.po-house .is-yes, .po-need i { background: var(--ec-ok); }
+.po-house .is-no { background: var(--ec-no); }
+.po-house .is-empty { background: repeating-linear-gradient(45deg, var(--line-2) 0 3px, transparent 3px 6px); }
+.po-slide { display: block; margin-bottom: 8px; font-size: 14.5px; }
+.po-slide span { display: flex; justify-content: space-between; }
+.po-slide b { font-variant-numeric: tabular-nums; }
+.po-slide input { width: 100%; height: 32px; margin: 0; accent-color: var(--accent-solid); cursor: pointer; }
+.po-slide.is-yes input { accent-color: var(--ec-ok); }
+.po-slide.is-no input { accent-color: var(--ec-no); }
+.po-away { margin: 4px 0 20px; color: var(--text-2); font-size: 14.5px; }
+.po-real { display: grid; gap: 7px; margin-top: 8px; }
+.po-real button { min-height: 44px; padding: 8px 14px; border: 1px solid var(--line-2); border-radius: 11px; background: none; color: var(--text); font-size: 14.5px; text-align: left; }
+.po-real button:hover, .po-real [aria-pressed="true"] { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 9%, transparent); }
+.po-rules { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.po-rules article { padding: 16px 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--bg-2); }
+.po-rules .is-used { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+.po-rules h3 { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 10px; }
+.po-rules .is-ok h3 span { color: var(--ec-ok); }
+.po-rules .is-no h3 span { color: var(--ec-no); }
+.po-rules p { margin: 6px 0; font-size: 14.5px; line-height: 1.5; color: var(--text-2); }
+.po-rules p b { color: var(--text); }
+.po-rules small { display: block; line-height: 1.5; }
+.po-need { position: relative; height: 10px; margin: 12px 0; border-radius: 6px; background: var(--surface-2); }
+.po-need i { display: block; height: 100%; border-radius: 6px; }
+.po-need em { position: absolute; top: -4px; width: 3px; height: 18px; margin-left: -1px; border-radius: 2px; background: var(--text); }
+
+.po-table { overflow-x: auto; border: 1px solid var(--line); border-radius: 14px; background: var(--bg-2); }
+.po-table table { width: 100%; border-collapse: collapse; font-size: 14.5px; line-height: 1.5; }
+.po-table th, .po-table td { padding: 12px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.po-table tr:last-child > * { border-bottom: 0; }
+.po-table thead th { font-size: 13.5px; font-weight: 600; color: var(--text-3); }
+.po-table tbody th small { display: block; font-weight: 400; }
+.po-table td { color: var(--text-2); }
+.po-table td:nth-of-type(3) { color: var(--text); font-weight: 600; }
+@media (max-width: 1000px) { .po-calc { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 860px) {
+  .po-tabs button { font-size: 13.5px; line-height: 1.25; }
+  .po-rules { grid-template-columns: minmax(0, 1fr); }
+  .po-table { border: 0; background: none; }
+  .po-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .po-table table, .po-table tbody, .po-table tr, .po-table th, .po-table td { display: block; }
+  .po-table tr { margin-bottom: 12px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
+  .po-table tbody th { padding: 0 0 6px; border: 0; font-size: 16px; }
+  .po-table td { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 10px; padding: 4px 0; border: 0; }
+  .po-table td::before { content: attr(data-k); color: var(--text-3); font-weight: 400; }
+}

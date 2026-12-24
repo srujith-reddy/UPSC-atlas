@@ -123,6 +123,10 @@
 .lk-trap, .lk-check { padding: 14px 16px; border-radius: 14px; }
 .lk-trap { background: color-mix(in srgb, var(--warn) 12%, transparent); }
 .lk-trap p { margin: 0; font-size: 14.5px; line-height: 1.55; color: var(--text-2); }
+.lk-notes { display: grid; gap: 14px; }
+.lk-know { padding: 14px 16px; border: 1px solid var(--line); border-radius: 14px; }
+.lk-know ul { margin: 0; padding-left: 18px; font-size: 14.5px; line-height: 1.55; color: var(--text-2); }
+.lk-know li + li { margin-top: 7px; }
 .lk-trap .lk-pyq { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 9px; }
 .lk-pyq a { color: var(--accent); font-size: 14px; }
 .lk-check { border: 1px solid var(--line); background: var(--bg-2); }

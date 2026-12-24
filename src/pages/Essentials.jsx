@@ -9,7 +9,7 @@ export default function Essentials() {
         <p className="eyebrow">Maps and timelines</p>
         <h1 className="display">Essentials</h1>
         <p className="lede">
-          Interactive maps, history and environment timelines, a defence handbook, economy step by step, and look-alikes that UPSC swaps.
+          Interactive maps, history and environment timelines, a defence handbook, economy and polity step by step, and look-alikes that UPSC swaps.
         </p>
         {live > 0 && (
           <p className="live-count" aria-live="polite">
@@ -69,11 +69,19 @@ export default function Essentials() {
             <span className="pill pill--live">Open</span>
           </div>
         </Link>
+        <Link to="/essentials/polity" className="atlas-card atlas-card--polity">
+          <div className="atlas-card__art" aria-hidden />
+          <div className="atlas-card__body">
+            <h2>Polity: how it works</h2>
+            <p>How does a Bill pass, a judge go, or an Emergency begin? 29 processes, step by step, with the Article, the majority and a real case beside each step. Plus a vote calculator and a quick test.</p>
+            <span className="pill pill--live">Open</span>
+          </div>
+        </Link>
         <Link to="/essentials/look-alikes" className="atlas-card atlas-card--lookalikes">
           <div className="atlas-card__art" aria-hidden />
           <div className="atlas-card__body">
             <h2>Look-alikes</h2>
-            <p>Money Bill or Finance Bill? El Niño or La Niña? Chaitya or vihara? 50 sets that UPSC swaps, side by side in pictures: bills, writs, temples, LPG and LNG, the colours of hydrogen. With a line to remember, the trap and a quick game.</p>
+            <p>Money Bill or Finance Bill? El Niño or La Niña? Chaitya or vihara? 52 sets that UPSC swaps, side by side in pictures: bills, writs, temples, LPG and LNG, the colours of hydrogen. With a line to remember, the trap and a quick game.</p>
             <span className="pill pill--live">Open</span>
           </div>
         </Link>
