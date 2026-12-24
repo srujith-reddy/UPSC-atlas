@@ -22,7 +22,7 @@
 .ec-panel > .ec-small { margin: 14px 0 0; font-size: 13.5px; color: var(--text-3); }
 
 .ec-main { display: grid; grid-template-columns: 252px minmax(0, 1fr); gap: 24px; align-items: start; }
-.ec-list { position: sticky; top: 76px; max-height: calc(100vh - 92px); overflow-y: auto; overscroll-behavior: contain; padding: 0 6px 12px 0; scrollbar-width: thin; }
+.ec-list { position: sticky; top: 76px; max-height: calc(100vh - 92px); overflow-y: auto; overscroll-behavior: contain; padding: 0 6px 12px 0; scrollbar-width: thin; scrollbar-color: var(--line-2) transparent; }
 .ec-tried { margin: 0 0 14px; padding: 0 10px; font-size: 13px; color: var(--text-2); }
 .ec-tried span { display: block; height: 4px; margin-top: 7px; border-radius: 4px; background: var(--surface-2); overflow: hidden; }
 .ec-tried span i { display: block; height: 100%; background: var(--accent); transition: width .3s; }
@@ -147,6 +147,17 @@
 .ec-miss em { flex: none; font-style: normal; color: var(--accent); font-size: 14px; }
 .ec-miss + .ec-next, .ec-test > p + .ec-next { margin-top: 10px; }
 
+/* wide screens: the page uses the room at the sides */
+.page.ec { max-width: 1640px; padding-inline: clamp(20px, 4vw, 56px); }
+body:has(.page.ec) .backrow { max-width: 1640px; padding-inline: clamp(20px, 4vw, 56px); }
+.ec-test { max-width: 760px; }
+@media (min-width: 1180px) {
+  .ec-body { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(300px, 1fr); gap: 34px; align-items: start; }
+  .ec-body aside { position: sticky; top: 86px; margin-top: 14px; }
+  .ec-body .ec-notes { grid-template-columns: minmax(0, 1fr); margin-top: 0; }
+  .ec-words { columns: 3; }
+  .ec-plays { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
 @keyframes ec-in { from { opacity: 0; transform: translateY(4px); } }
 @keyframes ec-up { from { transform: translateY(40px); opacity: 0; } }
 @media (max-width: 860px) {

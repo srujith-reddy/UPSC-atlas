@@ -9,7 +9,7 @@ export default function Essentials() {
         <p className="eyebrow">Maps and timelines</p>
         <h1 className="display">Essentials</h1>
         <p className="lede">
-          Interactive maps, history and environment timelines, a defence handbook, and economy step by step.
+          Interactive maps, history and environment timelines, a defence handbook, economy step by step, and look-alikes that UPSC swaps.
         </p>
         {live > 0 && (
           <p className="live-count" aria-live="polite">
@@ -66,6 +66,14 @@ export default function Essentials() {
           <div className="atlas-card__body">
             <h2>Economy: what leads to what</h2>
             <p>RBI raises the repo rate, the rupee falls, the monsoon fails: what happens next? 26 changes, step by step and both ways, with the reason for each step, UPSC’s traps and a quick test.</p>
+            <span className="pill pill--live">Open</span>
+          </div>
+        </Link>
+        <Link to="/essentials/look-alikes" className="atlas-card atlas-card--lookalikes">
+          <div className="atlas-card__art" aria-hidden />
+          <div className="atlas-card__body">
+            <h2>Look-alikes</h2>
+            <p>Money Bill or Finance Bill? El Niño or La Niña? Chaitya or vihara? 50 sets that UPSC swaps, side by side in pictures: bills, writs, temples, LPG and LNG, the colours of hydrogen. With a line to remember, the trap and a quick game.</p>
             <span className="pill pill--live">Open</span>
           </div>
         </Link>

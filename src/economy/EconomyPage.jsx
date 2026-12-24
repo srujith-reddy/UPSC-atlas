@@ -80,7 +80,7 @@ function Words({ c }) {
 }
 
 // The steps on one line. In guess mode each step opens when the one before it is answered.
-function Flow({ c, way, guess, onScore }) {
+function Flow({ c, way, guess, onScore, children }) {
   const [picked, setPicked] = useState([])
   const list = useRef(null)
   const total = c.steps.length
@@ -99,7 +99,8 @@ function Flow({ c, way, guess, onScore }) {
     at?.closest('li, .ec-score')?.scrollIntoView({ block: 'nearest' })
   }, [picked.length, done])
   return (
-    <div ref={list}>
+    <div ref={list} className="ec-body">
+      <div>
       <ol className="ec-flow">
         <li className="ec-flow__first"><i className="ec-node" aria-hidden /><strong>{c[way]}</strong></li>
         {c.steps.slice(0, guess ? picked.length + 1 : total).map((step, i) => {
@@ -123,12 +124,16 @@ function Flow({ c, way, guess, onScore }) {
         </p>
       )}
       {guess && !done && <p className="ec-left">Step {picked.length + 1} of {total}</p>}
+      </div>
+      <aside>
       {done && (
         <div className="ec-notes">
           <p><b>But in real life</b>{c.but}</p>
           <p className="ec-trap"><b>UPSC trap</b>{c.trap}</p>
         </div>
       )}
+      {children}
+      </aside>
     </div>
   )
 }
@@ -171,9 +176,10 @@ function Learn({ c, way, go, best, onScore, guess, setGuess }) {
           {['up', 'down'].map((w) => <button key={w} type="button" aria-pressed={way === w} onClick={() => go({ chain: c.id, way: w })}>{c[w]}</button>)}
         </div>
         <label className="ec-mode"><input type="checkbox" role="switch" checked={guess} onChange={(e) => setGuess(e.target.checked)} /><i aria-hidden /><span>Let me guess each step</span></label>
-        <Flow key={guess ? `${c.id}-${way}` : c.id} c={c} way={way} guess={guess} onScore={(n) => onScore(c.id, n)} />
-        <Words key={`w-${c.id}`} c={c} />
-        <Pyqs ids={c.pyq} />
+        <Flow key={guess ? `${c.id}-${way}` : c.id} c={c} way={way} guess={guess} onScore={(n) => onScore(c.id, n)}>
+          <Words key={`w-${c.id}`} c={c} />
+          <Pyqs ids={c.pyq} />
+        </Flow>
         <footer>
           {prev ? <button type="button" className="ec-prev" aria-label={`Previous: ${prev.name}`} onClick={() => open(prev.id)}>← Previous</button> : <span />}
           {next
