@@ -546,6 +546,18 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
             <div className="pyqx__row">
               <span className="pyqx__label" id="pyq-exam">Exam</span>
               <div className="pyqx__chips" role="group" aria-labelledby="pyq-exam">
+                {availableExams(paper).length > 1 && (() => {
+                  const allOn = availableExams(paper).every((exam) => selectedExams.includes(exam))
+                  return (
+                    <button type="button" className="pchip" aria-pressed={allOn}
+                      title={allOn ? `Go back to ${EXAMS.cse} only` : 'Select every exam at once'}
+                      onClick={() => updateFilters(allOn
+                        ? { source: 'cse', currentAffairs: false }
+                        : { source: parseSource(availableExams(paper).join(','), paper) })}>
+                      All exams
+                    </button>
+                  )
+                })()}
                 {availableExams(paper).map((exam) => (
                   <button key={exam} type="button" className="pchip" aria-pressed={selectedExams.includes(exam)} onClick={() => toggleExam(exam)}>
                     {EXAMS[exam]}

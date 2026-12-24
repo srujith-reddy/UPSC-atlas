@@ -195,9 +195,9 @@ export default function CsatLesson() {
                     <p><b>2. Which tool?</b> <a href={`#tool-${x.tool}`}>{toolName[x.tool]}</a></p>
                     {x.paper ? (
                       <div>
-                        <b>3. On your rough sheet</b>
-                        <Paper work={x.paper} />
-                        <details className="cs-l__words"><summary>Explain it in words</summary><ol className="cs__steps cs__steps--worked">{x.steps.map((s) => <li key={s}>{s}</li>)}</ol></details>
+                        <b>3. On your {x.steps ? 'rough sheet' : 'question paper'}</b>
+                        <Paper work={x.paper} q={{ ...q, passage: bank.passages?.[q.passage] }} />
+                        {x.steps && <details className="cs-l__words"><summary>Explain it in words</summary><ol className="cs__steps cs__steps--worked">{x.steps.map((s) => <li key={s}>{s}</li>)}</ol></details>}
                       </div>
                     ) : <div><b>3. Step by step</b><ol className="cs__steps cs__steps--worked">{x.steps.map((s) => <li key={s}>{s}</li>)}</ol></div>}
                     <p><b>4. Check:</b> {x.check}</p>

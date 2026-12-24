@@ -29,6 +29,10 @@ export const LESSONS = {
   'relations-directions': 11,
   'clocks-calendars': 10,
   'non-verbal': 9,
+  inference: 12,
+  assumption: 11,
+  'main-idea': 12,
+  implication: 12,
 }
 
 const files = import.meta.glob('./*.js', { import: 'default' })

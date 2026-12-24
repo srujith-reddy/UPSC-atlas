@@ -50,3 +50,20 @@ export function walk(moves) {
   for (const [d, len] of moves) { x += DIR[d][0] * len; y += DIR[d][1] * len; pts.push([x, y]) }
   return { pts, x, y, dist: Math.hypot(x, y) }
 }
+
+// Reading questions. The numbered statements in a stem: { 1: '…', 2: '…' } (or I, II)
+export const statementsIn = (stem) => Object.fromEntries([...stem.matchAll(/^\s*(\d|I{1,3}|IV)\s*\.\s+(.+)$/gm)].map((m) => [m[1], m[2].trim()]))
+// a passage cut at the marked phrases, in passage order: [{ t }, { t, k, note }, …]; null if a phrase is not in it word for word
+const straight = (t) => t.replace(/[‘’]/g, "'").replace(/[“”]/g, '"')
+export function markUp(text, marks) {
+  const flat = straight(text)
+  const found = marks.map(([phrase, note]) => ({ at: flat.indexOf(straight(phrase)), len: phrase.length, note })).sort((a, b) => a.at - b.at)
+  const out = []
+  let end = 0
+  for (const [i, f] of found.entries()) {
+    if (f.at < end) return null
+    out.push({ t: text.slice(end, f.at) }, { t: text.slice(f.at, f.at + f.len), k: i + 1, note: f.note })
+    end = f.at + f.len
+  }
+  return [...out, { t: text.slice(end) }]
+}

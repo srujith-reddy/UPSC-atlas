@@ -1,5 +1,5 @@
 import { Fragment } from 'react'
-import { DIR, ladder, longDivision, walk } from './paperMath.js'
+import { DIR, ladder, longDivision, walk, markUp, statementsIn } from './paperMath.js'
 import './paper.css'
 
 // A student's rough sheet: the working for a question the way it would be written with a pen in the exam.
@@ -16,6 +16,8 @@ import './paper.css'
 //   { slots: ['3', '2'], under: ['1st', '2nd'] }        boxes in a row: seats, places, number of ways
 //   { clock: [4, 25] }                  clock face (hands computed)
 //   { venn: { names: ['Tea', 'Coffee'], n: [60, 15, 45], out: '10' } }   two overlapping groups: only first, both, only second
+//   { mark: [['phrase', 'note'], …], text }   the printed passage with phrases underlined (text: own passage; else the question's)
+//   { judge: { a: '✗ why', b: '✓ why' }, items }   options or statements struck out or ticked, with the reason
 //   { draw: { w, h, lines: [[x1, y1, x2, y2]], dash: [[…]], circles: [[x, y, r]], text: [[x, y, 'label']] } }   any other sketch
 // Inside text: ~~cancelled~~  ((ringed))  __underlined__  {a/b} fraction; ✓ and ✗ are coloured; ² ³ ⁿ become raised.
 
@@ -227,17 +229,48 @@ function Column({ rows, carry }) {
   )
 }
 
-function Block({ b }) {
+// the printed passage with key phrases underlined by hand, and what each one tells you
+function Marked({ text, marks }) {
+  const parts = markUp(text, marks)
+  if (!parts) return null
+  return (
+    <div className="pp__fig">
+      <p className="pp__print">{parts.map((x, i) => (x.k ? <Fragment key={i}><mark>{x.t}</mark><i>{x.k}</i></Fragment> : <Fragment key={i}>{x.t}</Fragment>))}</p>
+      <ol className="pp__marks">{parts.filter((x) => x.k).map((x) => <li key={x.k}><i>{x.k}</i><span><Ink t={x.note} /></span></li>)}</ol>
+    </div>
+  )
+}
+
+// options or statements judged one by one: wrong ones struck out, each with its reason
+function Judge({ verdicts, items }) {
+  return (
+    <ul className="pp__fig pp__judge">
+      {Object.entries(verdicts).map(([k, why]) => {
+        const no = why.startsWith('✗')
+        return (
+          <li key={k}>
+            <p className="pp__print"><b>{/^[a-d]$/.test(k) ? `(${k})` : `${k}.`}</b> {no ? <s>{items[k]}</s> : items[k]}</p>
+            <p><Ink t={why} /></p>
+          </li>
+        )
+      })}
+    </ul>
+  )
+}
+
+function Block({ b, q }) {
   if (typeof b === 'string') return <p className="pp__l"><Ink t={b} /></p>
   if (Array.isArray(b)) return <p className="pp__l"><span><Ink t={b[0]} /></span><span className="pp__n"><Ink t={b[1]} /></span></p>
   if (b.ans) return <p className="pp__l pp__a">∴ <span className="pp__ring"><Ink t={b.ans} /></span></p>
-  if (b.row) return <div className="pp__row">{b.row.map((w, i) => <div key={i}>{w.map((x, j) => <Block key={j} b={x} />)}</div>)}</div>
+  if (b.row) return <div className="pp__row">{b.row.map((w, i) => <div key={i}>{w.map((x, j) => <Block key={j} b={x} q={q} />)}</div>)}</div>
   if (b.factor) return <Ladder kind="factor" nums={[b.factor]} />
   if (b.lcm) return <Ladder kind="lcm" nums={b.lcm} />
   if (b.hcf) return <Ladder kind="hcf" nums={b.hcf} />
   if (b.div) return <LongDivision n={b.div[0]} d={b.div[1]} />
   if (b.path) return <PathSketch {...b} />
   if (b.tree) return <Tree {...b.tree} />
+  if (b.mark) return <Marked text={b.text || q.passage} marks={b.mark} />
+  if (b.judge) return <Judge verdicts={b.judge} items={b.items || (b.judge.a ? Object.fromEntries(q.options.map((o, i) => ['abcd'[i], o])) : statementsIn(q.stem))} />
   if (b.clock) return <Clock h={b.clock[0]} m={b.clock[1]} />
   if (b.venn) return <Venn {...b.venn} />
   if (b.draw) return <Draw {...b.draw} />
@@ -260,6 +293,7 @@ function Block({ b }) {
   return null
 }
 
-export default function Paper({ work, small }) {
-  return <div className={`pp${small ? ' pp--sm' : ''}`}>{work.map((b, i) => <Block key={i} b={b} />)}</div>
+// q: the question a reading sheet marks up: { stem, options, passage (its text) }
+export default function Paper({ work, small, q }) {
+  return <div className={`pp${small ? ' pp--sm' : ''}`}>{work.map((b, i) => <Block key={i} b={b} q={q} />)}</div>
 }

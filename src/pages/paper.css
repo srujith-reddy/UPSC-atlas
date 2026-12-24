@@ -75,3 +75,14 @@
   .pp__slots { gap: 3px; }
   .pp__slots b { min-width: 26px; padding: 3px 5px; }
 }
+.pp p.pp__print, .cs-l__block .pp p.pp__print, .cs-l__tool .pp p.pp__print, .cs-l__think .pp p.pp__print { font-family: Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.75; color: #23262f; }
+.pp__fig > p.pp__print { background: #fff; border: 1px solid #ddd8c8; border-radius: 3px; padding: 10px 14px; }
+.pp mark { background: none; color: inherit; text-decoration: underline 2.5px var(--ink); text-underline-offset: 4px; }
+.pp__print i, .pp__marks i { font: 700 12px/17px 'Kalam', cursive; color: #fff; background: var(--ink); border-radius: 50%; display: inline-block; width: 17px; text-align: center; margin: 0 2px 0 3px; vertical-align: 3px; }
+.pp ol.pp__marks, .pp ul.pp__judge { list-style: none; padding: 0; }
+.pp ol.pp__marks { margin: 6px 0 0; }
+.pp__marks li { display: flex; gap: 7px; align-items: baseline; line-height: 1.5; margin: 3px 0; font-size: .92em; }
+.pp__marks i { flex: none; }
+.pp__judge li { margin: 0 0 10px; background: #fdfbf3; }
+.pp__judge li p:last-child { line-height: 1.45; padding-left: 22px; }
+.pp p.pp__print s { opacity: .7; }
