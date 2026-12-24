@@ -9,7 +9,7 @@ export default function Essentials() {
         <p className="eyebrow">Maps and timelines</p>
         <h1 className="display">Essentials</h1>
         <p className="lede">
-          Interactive maps, history and environment timelines, and a defence handbook.
+          Interactive maps, history and environment timelines, a defence handbook, and economy step by step.
         </p>
         {live > 0 && (
           <p className="live-count" aria-live="polite">
@@ -58,6 +58,14 @@ export default function Essentials() {
           <div className="atlas-card__body">
             <h2>Defence Technology</h2>
             <p>Missiles, air defence, aircraft, radar, drones, warship projects, DRDO labs, partnerships and arms control: dense reference tables with every PYQ and 2024–26 current affairs.</p>
+            <span className="pill pill--live">Open</span>
+          </div>
+        </Link>
+        <Link to="/essentials/economy" className="atlas-card atlas-card--economy">
+          <div className="atlas-card__art" aria-hidden />
+          <div className="atlas-card__body">
+            <h2>Economy: what leads to what</h2>
+            <p>RBI raises the repo rate, the rupee falls, the monsoon fails: what happens next? 26 changes, step by step and both ways, with the reason for each step, UPSC’s traps and a quick test.</p>
             <span className="pill pill--live">Open</span>
           </div>
         </Link>

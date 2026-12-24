@@ -32,6 +32,7 @@
     '/essentials/environment': 'Environment & Climate Conventions',
     '/essentials/modern-history': 'Modern India Timeline',
     '/essentials/defence': 'Defence Technology for UPSC Prelims',
+    '/essentials/economy': 'Economy Cause and Effect for UPSC Prelims',
   }
 
   function words(slug) {

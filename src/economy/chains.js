@@ -1,0 +1,420 @@
+// Economy cause and effect (/essentials/economy): one change, and what follows from it, step by step.
+//   { id, group, up, down, start, steps: [[what, 1 | -1 | 0, why, why the other way round]], but, trap, pyq }
+// `up` and `down` are the two ways the change can go. The arrows are written for `up`; for `down` every arrow turns round,
+// and the second reason is shown. 0 means "stays the same" both ways. pyq: ids in gs.json. Checked by scripts/check_economy.mjs.
+
+export const GROUPS = [
+  ['rbi', 'RBI and money'],
+  ['govt', 'Government spending and tax'],
+  ['prices', 'Prices'],
+  ['world', 'Rupee and the world'],
+  ['market', 'Markets and banks'],
+]
+
+export const CHAINS = [
+  // ---------------------------------------------------------------- RBI and money
+  {
+    id: 'repo', group: 'rbi', name: 'Repo rate', up: 'RBI raises the repo rate', down: 'RBI cuts the repo rate',
+    start: 'The repo rate is the interest banks pay when they borrow from RBI for a short time, giving government securities as security.',
+    steps: [
+      ['Cost of money for banks', 1, 'Banks now pay more to borrow from RBI.', 'Banks now pay less to borrow from RBI.'],
+      ['Interest on your loan', 1, 'Banks pass the cost on. Home, car and business loans get costlier.', 'Banks pass the saving on. Loans get cheaper.'],
+      ['Loans taken', -1, 'People and companies put off borrowing.', 'More people and companies want to borrow.'],
+      ['Spending in the economy', -1, 'Fewer loans mean fewer houses, cars and factories being bought or built.', 'More loans mean more houses, cars and factories being bought or built.'],
+      ['Inflation', -1, 'Sellers can’t raise prices easily when buyers are few.', 'With more buyers for the same goods, prices rise faster.'],
+    ],
+    but: 'It works slowly. Banks take months to change their loan rates. And if prices rise because of a bad monsoon or costly oil, a higher repo rate can’t bring more food or oil.',
+    trap: 'The repo rate is what banks pay RBI. It is not the rate you pay the bank. The rates are decided by the Monetary Policy Committee: 6 members, headed by the RBI Governor, not by the Finance Minister.',
+    pyq: ['2020-A-057', '2017-A-011', '2014-A-061', '2023-A-022', '2013-A-043'],
+  },
+  {
+    id: 'crr', group: 'rbi', name: 'Cash Reserve Ratio (CRR)', up: 'RBI raises the CRR', down: 'RBI cuts the CRR',
+    start: 'The CRR is the share of deposits that a bank must keep as cash with RBI. The bank earns no interest on it.',
+    steps: [
+      ['Money locked with RBI', 1, 'Out of every ₹100 deposited, more goes to RBI.', 'Out of every ₹100 deposited, less goes to RBI.'],
+      ['Money banks can lend', -1, 'Less of each deposit is left to lend.', 'More of each deposit is left to lend.'],
+      ['Money multiplier', -1, 'A loan is spent, comes back as a deposit, and is lent again. Now each round is smaller.', 'A loan is spent, comes back as a deposit, and is lent again. Now each round is bigger.'],
+      ['Money supply', -1, 'Smaller rounds of lending create fewer deposits.', 'Bigger rounds of lending create more deposits.'],
+      ['Inflation', -1, 'Less money chases the same goods.', 'More money chases the same goods.'],
+    ],
+    but: 'If banks already have a lot of spare cash and few people want loans, a small change in the CRR may do little.',
+    trap: 'A higher CRR lowers the money multiplier. A higher SLR does too. Statements often say the opposite.',
+    pyq: ['2021-A-011', '2019-A-090'],
+  },
+  {
+    id: 'slr', group: 'rbi', name: 'Statutory Liquidity Ratio (SLR)', up: 'RBI raises the SLR', down: 'RBI cuts the SLR',
+    start: 'The SLR is the share of deposits that a bank must hold in safe assets: government securities, gold or cash. The bank keeps these with itself.',
+    steps: [
+      ['Bank money in government securities', 1, 'Banks have to buy more of them to reach the new limit.', 'Banks no longer have to hold so many.'],
+      ['Money banks can lend to others', -1, 'What goes into securities can’t go into loans.', 'The money set free can go into loans.'],
+      ['Interest on loans', 1, 'Less money to lend, so its price goes up.', 'More money to lend, so banks may cut their rates.'],
+      ['Loans to private business', -1, 'Loans are fewer and costlier.', 'Loans are easier to get and cheaper.'],
+    ],
+    but: 'Banks often hold more securities than the rule asks for. Then a small cut in the SLR changes little.',
+    trap: 'CRR is only cash, is kept with RBI, and earns nothing. SLR is kept by the bank itself, and the securities earn interest.',
+    pyq: ['2015-A-022', '2020-A-057'],
+  },
+  {
+    id: 'omo', group: 'rbi', name: 'Open market operations', up: 'RBI sells government securities', down: 'RBI buys government securities',
+    start: 'RBI buys and sells government securities in the market. Ask one question: which way does the money move?',
+    steps: [
+      ['Money with banks', -1, 'Buyers pay RBI, so money leaves the market.', 'RBI pays the sellers, so money enters the market.'],
+      ['Money supply', -1, 'Banks have less to lend.', 'Banks have more to lend.'],
+      ['Interest rates', 1, 'Money is scarce, so its price rises.', 'Money is easy to get, so its price falls.'],
+      ['Spending and loans', -1, 'Costlier loans cool down buying.', 'Cheaper loans push up buying.'],
+      ['Inflation', -1, 'Weaker demand slows the rise in prices.', 'Stronger demand speeds up the rise in prices.'],
+    ],
+    but: 'RBI also does this just to keep daily cash in the banks steady. Then the aim is not inflation.',
+    trap: 'When inflation is high, RBI sells securities. It does not buy them. In “sterilisation”, RBI uses open market operations to take back the rupees it released when it bought dollars.',
+    pyq: ['2022-A-003', '2023-A-024', '2013-A-075', '2012-A-077', '2015-A-086'],
+  },
+  {
+    id: 'habit', group: 'rbi', name: 'Banking habit of people', up: 'People use banks more', down: 'People keep more cash at home',
+    start: 'Cash at home can’t be lent. Cash in a bank can.',
+    steps: [
+      ['Deposits in banks', 1, 'People put their cash into accounts.', 'People keep notes instead of deposits.'],
+      ['Money banks can lend', 1, 'Every new deposit can be lent, after CRR and SLR.', 'Fewer deposits leave less to lend.'],
+      ['Money multiplier', 1, 'More of each loan comes back to a bank and is lent again.', 'Part of each loan stays as cash and drops out of the round.'],
+      ['Money supply', 1, 'More rounds of lending create more deposits.', 'Fewer rounds of lending create fewer deposits.'],
+    ],
+    but: 'The banks must also want to lend, and people must want to borrow.',
+    trap: 'This was asked twice, in 2019 and 2021, in almost the same words. The growth of population does not raise the money multiplier.',
+    pyq: ['2021-A-011', '2019-A-090'],
+  },
+  {
+    id: 'withdraw', group: 'rbi', name: 'Cash taken out of a bank', up: 'You withdraw ₹1 lakh in cash', down: 'You deposit ₹1 lakh in cash',
+    start: 'Money supply counts two things: cash with people, and their deposits in banks.',
+    steps: [
+      ['Your bank deposit', -1, 'Your account is smaller by ₹1 lakh.', 'Your account is bigger by ₹1 lakh.'],
+      ['Cash with the public', 1, 'You now hold ₹1 lakh more in notes.', 'You now hold ₹1 lakh less in notes.'],
+      ['Money supply, at once', 0, 'One part went down and the other went up by the same amount.', 'One part went up and the other went down by the same amount.'],
+    ],
+    but: 'This is only the immediate effect. Later the bank has less to lend, so fewer new deposits are created (or more, if you deposited).',
+    trap: 'Look for the word “immediate”. It changes the answer.',
+    pyq: ['2020-A-050', '2012-A-077'],
+  },
+
+  // ---------------------------------------------------------------- government
+  {
+    id: 'spend', group: 'govt', name: 'Government spending', up: 'Government spends more on public works', down: 'Government cuts spending on public works',
+    start: 'One person’s spending is another person’s income. In a slowdown people stop spending, so the government steps in. This is a fiscal stimulus.',
+    steps: [
+      ['Jobs and wages', 1, 'Workers and suppliers of roads, dams and houses get paid.', 'Fewer workers and suppliers are hired.'],
+      ['Money people spend', 1, 'They spend their wages at shops, and the shops order more.', 'They buy less, and shops order less.'],
+      ['Output of factories', 1, 'With more orders, idle machines start again.', 'With fewer orders, machines stand idle.'],
+      ['Fiscal deficit', 1, 'The government spends before new taxes come in, so it borrows.', 'The government needs to borrow less.'],
+      ['Inflation', 1, 'If factories are already full, more demand only raises prices.', 'Less demand cools down prices.'],
+    ],
+    but: 'In a deep slowdown there is spare capacity. Then output rises more than prices. When factories are full, it is the other way round.',
+    trap: 'In a recession the right step is more public spending, and not a rise in tax or in interest rates.',
+    pyq: ['2021-A-003', '2011-A-008', '2021-A-012'],
+  },
+  {
+    id: 'tax', group: 'govt', name: 'Income tax rates', up: 'Government cuts income tax', down: 'Government raises income tax',
+    start: 'A tax cut leaves more money in your pocket. It is the second way to give a fiscal stimulus.',
+    steps: [
+      ['Money left in your hand', 1, 'You keep more of your salary.', 'You keep less of your salary.'],
+      ['Household spending', 1, 'People spend a part of the extra money, and save the rest.', 'People cut back on buying.'],
+      ['Demand for goods', 1, 'More buying, so companies sell more.', 'Less buying, so companies sell less.'],
+      ['Tax collected, at first', -1, 'The government gets a smaller share of each salary.', 'The government gets a larger share of each salary.'],
+      ['Fiscal deficit', 1, 'Less tax with the same spending means more borrowing.', 'More tax with the same spending means less borrowing.'],
+    ],
+    but: 'If people save the extra money, demand hardly moves. Later, tax collection may recover if incomes grow.',
+    trap: 'A tax cut together with a rise in interest rates pulls in two directions. It is not the usual step in a recession.',
+    pyq: ['2021-A-003', '2021-A-012'],
+  },
+  {
+    id: 'crowding', group: 'govt', name: 'Crowding out', up: 'Government borrows much more from the market', down: 'Government borrows much less from the market',
+    start: 'The government and private companies borrow from the same pool of savings.',
+    steps: [
+      ['Demand for loans', 1, 'One very big borrower has joined the queue.', 'One big borrower has left the queue.'],
+      ['Interest rates', 1, 'Many want the same savings, so lenders can ask for more.', 'Savings are easier to get, so rates fall.'],
+      ['Cost of loans for companies', 1, 'A company must pay at least as much as the safe government does, and a little more.', 'Companies can borrow at lower rates.'],
+      ['Private investment', -1, 'Some projects no longer make a profit, and are dropped.', 'More projects now make a profit. This is called crowding in.'],
+    ],
+    but: 'When there are plenty of idle savings, as in a slowdown, government borrowing may not crowd out anybody. Good roads and ports can even bring in private investment.',
+    trap: 'Crowding out works through higher interest rates. It is about private investment going down, and not up.',
+    pyq: ['2026-A-094', '2022-A-010'],
+  },
+  {
+    id: 'print', group: 'govt', name: 'Paying the deficit with new money', up: 'More new money is created to pay for the deficit', down: 'Less new money is created to pay for the deficit',
+    start: 'The government can borrow from people, from banks, or from RBI. When RBI lends, it creates new money.',
+    steps: [
+      ['New money in the economy', 1, 'RBI adds the amount to the government’s account. Nobody else has less.', 'RBI adds less new money.'],
+      ['Money supply', 1, 'The government pays workers and suppliers, and they put the money into banks.', 'Less new money reaches the banks.'],
+      ['Demand for goods', 1, 'More people have money to spend.', 'Fewer people have extra money to spend.'],
+      ['Goods available, at first', 0, 'New money does not make more wheat or steel by itself.', 'The amount of wheat or steel does not change by itself.'],
+      ['Inflation', 1, 'More money for the same goods means higher prices.', 'With less extra money, prices rise more slowly.'],
+    ],
+    but: 'The effect is smaller when factories and workers are idle.',
+    trap: 'From the least to the most inflationary: borrowing from the public, borrowing from banks, creating new money. Under the FRBM Act, RBI normally can’t buy new government securities directly from the government.',
+    pyq: ['2021-A-010', '2013-A-084', '2012-A-077', '2013-A-044'],
+  },
+  {
+    id: 'subsidy', group: 'govt', name: 'Subsidies', up: 'Government cuts a subsidy', down: 'Government raises a subsidy',
+    start: 'A subsidy is money the government pays so that you get something cheaper. It counts as revenue expenditure.',
+    steps: [
+      ['Price you pay for that item', 1, 'You now pay a larger share of the real cost.', 'The government pays a larger share of the real cost.'],
+      ['Revenue expenditure', -1, 'The subsidy bill is smaller.', 'The subsidy bill is bigger.'],
+      ['Revenue deficit', -1, 'Less revenue spending with the same income.', 'More revenue spending with the same income.'],
+      ['Fiscal deficit', -1, 'The government needs to borrow less.', 'The government needs to borrow more.'],
+      ['Interest to pay in later years', -1, 'Smaller loans today mean less interest tomorrow.', 'Bigger loans today mean more interest tomorrow.'],
+    ],
+    but: 'If the money saved is spent on something else, the deficit does not fall.',
+    trap: '“Rationalising subsidies” and “reducing revenue expenditure” lower the deficit. New welfare schemes and lower import duties raise it.',
+    pyq: ['2016-A-003', '2015-A-098'],
+  },
+
+  // ---------------------------------------------------------------- prices
+  {
+    id: 'inflation', group: 'prices', name: 'Who gains from inflation', up: 'Inflation is higher than people expected', down: 'Inflation is lower than people expected',
+    start: 'Old loans, bonds and salaries are fixed in rupees. When prices rise, those rupees buy less.',
+    steps: [
+      ['What ₹100 can buy', -1, 'Each rupee buys fewer goods.', 'Each rupee buys more than people had planned for.'],
+      ['Real burden of old loans', -1, 'Borrowers pay back in rupees that are worth less. They gain.', 'Borrowers pay back in rupees that are worth more. They lose.'],
+      ['Real return for lenders', -1, 'Banks and bondholders get back rupees that buy less. They lose.', 'Banks and bondholders get back rupees that buy more. They gain.'],
+      ['Real value of a fixed pension', -1, 'The amount is the same, but the shopping bag is smaller.', 'The same amount fills a bigger shopping bag.'],
+      ['Demand for inflation-indexed bonds', 1, 'People want bonds that pay more when prices rise.', 'Such protection is less needed.'],
+    ],
+    but: 'If everyone saw the inflation coming, lenders had already asked for a higher rate. Then they lose little.',
+    trap: 'Inflation helps debtors and hurts bondholders. The government is a big debtor, so it gains too.',
+    pyq: ['2013-A-066', '2022-A-005'],
+  },
+  {
+    id: 'demand', group: 'prices', name: 'Demand-pull inflation', up: 'People’s buying power rises fast', down: 'People’s buying power falls',
+    start: 'Demand pulls prices up when buyers have more money but the goods are the same.',
+    steps: [
+      ['Demand for goods', 1, 'More people want to buy, and they can pay.', 'Fewer people can buy.'],
+      ['Stock in the shops', -1, 'Goods sell faster than they are made.', 'Goods stay on the shelf.'],
+      ['Inflation', 1, 'Sellers find that buyers will pay more.', 'Sellers give discounts to clear the stock.'],
+      ['Orders to factories', 1, 'Shops order more to fill the shelves.', 'Shops order less.'],
+    ],
+    but: 'When factories can quickly make more, prices rise only a little.',
+    trap: 'Causes: easy monetary policy, fiscal stimulus, wages linked to inflation, more purchasing power. Rising interest rates reduce demand, so they are not a cause.',
+    pyq: ['2021-A-012', '2013-A-082', '2015-A-087'],
+  },
+  {
+    id: 'oil', group: 'prices', name: 'World oil price', up: 'World oil price rises', down: 'World oil price falls',
+    start: 'India buys most of its crude oil from other countries, and pays mainly in dollars. This is the classic cost-push story.',
+    steps: [
+      ['India’s import bill', 1, 'The same oil now costs more dollars.', 'The same oil now costs fewer dollars.'],
+      ['Current account deficit', 1, 'More dollars go out than before.', 'Fewer dollars go out than before.'],
+      ['Value of the rupee', -1, 'Oil companies buy more dollars, so the rupee weakens.', 'Oil companies need fewer dollars, so the rupee gets support.'],
+      ['Transport and factory costs', 1, 'Diesel, fertiliser and plastics get costlier.', 'Diesel, fertiliser and plastics get cheaper.'],
+      ['Inflation', 1, 'Sellers pass the higher cost on to buyers.', 'Lower costs slow down the rise in prices.'],
+    ],
+    but: 'If the government cuts fuel tax, or oil companies keep pump prices the same, you feel it less. Then the government or the companies carry the loss.',
+    trap: 'This is cost-push, not demand-pull. A higher repo rate can’t make oil cheaper.',
+    pyq: ['2013-A-082'],
+  },
+  {
+    id: 'monsoon', group: 'prices', name: 'Monsoon and food prices', up: 'The monsoon fails', down: 'The monsoon is good',
+    start: 'Much of India’s farm land still depends on rain.',
+    steps: [
+      ['Farm output', -1, 'Less rain means a smaller harvest.', 'Good rain means a bigger harvest.'],
+      ['Food prices', 1, 'Less food for the same number of people.', 'More food for the same number of people.'],
+      ['Consumer price inflation (CPI)', 1, 'Food has a large weight in the CPI, so it moves the whole index.', 'Food has a large weight in the CPI, so it pulls the whole index down.'],
+      ['Income of most farmers', -1, 'The crop is smaller, and many small farmers must buy food too.', 'There is more to sell.'],
+      ['Demand from villages', -1, 'Fewer tractors, two-wheelers and soaps are sold.', 'Villages buy more tractors, two-wheelers and soaps.'],
+    ],
+    but: 'Food stocks, imports and irrigation can soften the blow. And after a very big harvest, prices may fall so much that farmers earn less.',
+    trap: 'RBI’s target is the CPI, and not the WPI. The WPI leaves out services. UPSC 2020 also used this: food has more weight in the CPI than in the WPI. Both indices got a new base year in 2026, so check the new weights.',
+    pyq: ['2020-A-067', '2011-A-004', '2013-A-082'],
+  },
+  {
+    id: 'base', group: 'prices', name: 'Base effect', up: 'Last year’s prices were unusually low', down: 'Last year’s prices were unusually high',
+    start: 'Inflation compares this year’s prices with last year’s. So it depends on both.',
+    steps: [
+      ['The number we compare with', -1, 'The base is small.', 'The base is big.'],
+      ['This year’s prices', 0, 'Nothing special needs to happen this year.', 'Nothing special needs to happen this year.'],
+      ['This year’s inflation rate', 1, 'The same price looks like a big jump from a small base.', 'The same price looks like a small rise from a big base.'],
+    ],
+    but: 'It fades after a year, when the unusual month is no longer in the comparison.',
+    trap: 'Example: a price goes 100, 80, 104. The last rise is 30%. But over two years the price is up by only 4%.',
+    pyq: ['2011-A-013'],
+  },
+
+  // ---------------------------------------------------------------- rupee and the world
+  {
+    id: 'rupee', group: 'world', name: 'Value of the rupee', up: 'The rupee gets weaker (₹80 → ₹90 a dollar)', down: 'The rupee gets stronger (₹90 → ₹80 a dollar)',
+    start: 'When the market does it, it is called depreciation. When a government fixes a lower rate, it is devaluation.',
+    steps: [
+      ['Price of Indian goods abroad', -1, 'A ₹900 shirt cost $11.25. Now it costs $10.', 'A ₹900 shirt cost $10. Now it costs $11.25.'],
+      ['Demand for our exports', 1, 'Cheaper shirts sell better abroad.', 'Costlier shirts sell less abroad.'],
+      ['Price of imports in rupees', 1, 'Oil, gold and phones cost more rupees.', 'Oil, gold and phones cost fewer rupees.'],
+      ['Burden of dollar loans', 1, 'A company needs more rupees to pay back each dollar.', 'A company needs fewer rupees to pay back each dollar.'],
+      ['Inflation', 1, 'Costlier imports push up prices at home.', 'Cheaper imports hold down prices at home.'],
+    ],
+    but: 'The trade balance does not always improve. If we can’t do without the imports, like oil, the bill may even go up. Exports also take time to grow.',
+    trap: 'The word “necessarily” is the trap. A weaker currency makes exports more competitive, but it does not necessarily improve the trade balance. It also raises the risk of foreign loans.',
+    pyq: ['2021-A-008', '2022-A-061', '2011-A-010'],
+  },
+  {
+    id: 'fed', group: 'world', name: 'US interest rates', up: 'The US raises its interest rates', down: 'The US cuts its interest rates',
+    start: 'Big investors move money to where it earns more for the same risk.',
+    steps: [
+      ['Return on US bonds', 1, 'Safe US bonds now pay more.', 'Safe US bonds now pay less.'],
+      ['Foreign money in India', -1, 'Some investors sell their Indian shares and bonds, and go back.', 'Investors look for better returns in countries like India.'],
+      ['Value of the rupee', -1, 'They sell rupees and buy dollars to leave.', 'They bring dollars and buy rupees to enter.'],
+      ['Yield on Indian bonds', 1, 'Fewer buyers push bond prices down, so yields go up.', 'More buyers push bond prices up, so yields go down.'],
+      ['RBI’s dollar reserves', -1, 'RBI sells dollars to slow the fall of the rupee.', 'RBI is likely to buy the extra dollars.'],
+    ],
+    but: 'If India is growing fast, or RBI also raises its rates, much of the money may stay.',
+    trap: 'Indian bond yields are moved by the US Federal Reserve, by RBI, and by inflation: all three. Tight policy in the US can lead to capital flight here.',
+    pyq: ['2022-A-061', '2021-A-006', '2022-A-003'],
+  },
+  {
+    id: 'dollars', group: 'world', name: 'RBI in the dollar market', up: 'RBI sells dollars', down: 'RBI buys dollars',
+    start: 'RBI does not fix the value of the rupee. It steps in when the rupee moves too fast.',
+    steps: [
+      ['Dollars in the market', 1, 'RBI adds dollars from its reserves.', 'RBI takes dollars out of the market.'],
+      ['Value of the rupee', 1, 'With more dollars around, each costs fewer rupees.', 'With fewer dollars around, each costs more rupees.'],
+      ['RBI’s dollar reserves', -1, 'The dollars came from there.', 'The dollars go there.'],
+      ['Rupees with banks', -1, 'Buyers pay RBI in rupees, so rupees leave the market.', 'RBI pays in rupees, so new rupees enter the market.'],
+    ],
+    but: 'If RBI wants the rupees in the market to stay the same, it does an open market operation in the other direction. That is sterilisation.',
+    trap: 'If the rupee is falling fast, RBI sells dollars. An easy (expansionary) monetary policy does not help the rupee: lower rates send money out.',
+    pyq: ['2022-A-003', '2019-A-086', '2023-A-024'],
+  },
+  {
+    id: 'inflow', group: 'world', name: 'Foreign investment', up: 'More foreign investment comes in', down: 'Foreign investment dries up',
+    start: 'Foreign direct investment (FDI) builds or controls a business. Portfolio investment buys shares and bonds, and can leave quickly.',
+    steps: [
+      ['Dollars coming into India', 1, 'Investors bring dollars, and need rupees.', 'Fewer dollars come in.'],
+      ['Value of the rupee', 1, 'Many want rupees, so the rupee gets stronger.', 'Fewer want rupees, so the rupee gets weaker.'],
+      ['RBI’s dollar reserves', 1, 'RBI often buys the extra dollars, so that the rupee does not rise too fast.', 'RBI may have to sell dollars to support the rupee.'],
+      ['Rupees with banks', 1, 'RBI pays for those dollars with new rupees.', 'RBI takes in rupees when it sells dollars.'],
+      ['Money to pay for a current account deficit', 1, 'The dollars that go out for imports come back as investment.', 'The gap must be paid from reserves or loans.'],
+    ],
+    but: 'A rupee that gets too strong hurts exporters. So a flood of foreign money is not all good news.',
+    trap: 'Investment comes in the capital account, and not in the current account. FDI is largely non-debt: nobody has to pay it back like a loan.',
+    pyq: ['2011-A-010', '2020-A-051', '2013-A-056', '2023-A-024', '2011-A-028'],
+  },
+  {
+    id: 'reer', group: 'world', name: 'NEER and REER', up: 'Prices rise faster in India than abroad', down: 'Prices rise more slowly in India than abroad',
+    start: 'NEER is the average value of the rupee against many currencies. REER is the same, but corrected for prices at home and abroad. Here the exchange rate itself does not move.',
+    steps: [
+      ['NEER', 0, 'The exchange rates have not moved.', 'The exchange rates have not moved.'],
+      ['REER', 1, 'Our goods cost more than before, at the same exchange rate.', 'Our goods cost less than theirs, at the same exchange rate.'],
+      ['Our edge in exports', -1, 'Foreign buyers find cheaper sellers.', 'Foreign buyers find us cheaper.'],
+      ['Imports', 1, 'Foreign goods now look cheap to us.', 'Home goods now look cheap to us.'],
+      ['Trade deficit', 1, 'We sell less abroad, and buy more.', 'We sell more abroad, and buy less.'],
+    ],
+    but: 'In real life the rupee usually weakens after some time, and this brings the REER down again.',
+    trap: 'A rise in NEER means that the rupee has appreciated. A rise in REER means that we have become less competitive, and not more. Higher inflation at home widens the gap between the two.',
+    pyq: ['2022-A-002'],
+  },
+  {
+    id: 'duty', group: 'world', name: 'Import duty', up: 'Government raises an import duty', down: 'Government cuts an import duty',
+    start: 'An import duty is a tax on goods that come from abroad. It is also called a customs duty or a tariff.',
+    steps: [
+      ['Price of the imported good', 1, 'The tax is added to the price.', 'The tax in the price is smaller.'],
+      ['Imports of that good', -1, 'Some buyers turn to Indian makers, or don’t buy.', 'More people buy the foreign good.'],
+      ['Sales of Indian makers', 1, 'They face less competition.', 'They face more competition.'],
+      ['What buyers pay', 1, 'Indian makers can raise their prices too.', 'Indian makers must keep their prices low too.'],
+      ['Cost for factories that use it as an input', 1, 'A duty on steel makes cars costlier to build.', 'Cheaper steel makes cars cheaper to build.'],
+    ],
+    but: 'Other countries may answer with duties on our goods. And the government may collect less in all if imports fall a lot.',
+    trap: 'To reduce the budget deficit, cutting import duty is the wrong step: it usually brings in less revenue.',
+    pyq: ['2016-A-003', '2019-A-086'],
+  },
+
+  // ---------------------------------------------------------------- markets and banks
+  {
+    id: 'bond', group: 'market', name: 'Bond price and yield', up: 'Market interest rates rise', down: 'Market interest rates fall',
+    start: 'Say you hold an old bond of ₹100 that pays ₹7 every year. That ₹7 never changes.',
+    steps: [
+      ['What new bonds pay', 1, 'New bonds now pay, say, ₹8 on ₹100.', 'New bonds now pay, say, ₹6 on ₹100.'],
+      ['Demand for your old bond', -1, 'Nobody wants ₹7 when ₹8 is on offer.', 'Everybody wants ₹7 when only ₹6 is on offer.'],
+      ['Price of your old bond', -1, 'You must sell it for less than ₹100.', 'You can sell it for more than ₹100.'],
+      ['Yield of your old bond', 1, 'The buyer pays less and still gets ₹7, so the return is higher.', 'The buyer pays more and still gets ₹7, so the return is lower.'],
+      ['Government’s cost of new borrowing', 1, 'New securities must offer the higher rate.', 'New securities can offer the lower rate.'],
+    ],
+    but: 'If you keep the bond to the end, you still get your ₹7 a year and the ₹100 back.',
+    trap: 'The price and the yield of a bond always move in opposite directions.',
+    pyq: ['2021-A-006', '2022-A-005'],
+  },
+  {
+    id: 'moneydemand', group: 'market', name: 'Demand for money', up: 'People want to hold more money, and the supply is the same', down: 'People want to hold less money, and the supply is the same',
+    start: 'Think of the interest rate as the price of money.',
+    steps: [
+      ['Money available', 0, 'RBI has not changed the supply.', 'RBI has not changed the supply.'],
+      ['Bonds people sell', 1, 'They sell bonds to get cash.', 'They have spare cash, so they keep or buy bonds.'],
+      ['Bond prices', -1, 'Many sellers and few buyers.', 'Many buyers and few sellers.'],
+      ['Interest rate', 1, 'Money is scarce, so its price goes up.', 'Money is easy to get, so its price goes down.'],
+    ],
+    but: 'If RBI adds money to meet the demand, the rate need not change.',
+    trap: 'The first effect is on the interest rate, and not on the price level.',
+    pyq: ['2013-A-085'],
+  },
+  {
+    id: 'npa', group: 'market', name: 'Bad loans in banks', up: 'More loans go bad', down: 'Bad loans are recovered',
+    start: 'A loan becomes a non-performing asset (NPA) when interest or principal is not paid for more than 90 days. For crop loans the rule is different.',
+    steps: [
+      ['Money banks set aside for losses', 1, 'Rules make the bank keep money against each bad loan. This is called provisioning.', 'The bank can take back part of the money it had set aside.'],
+      ['Profit of the bank', -1, 'Provisions come out of the profit.', 'The profit goes up.'],
+      ['New loans', -1, 'The bank has less capital, and is afraid of new losses.', 'The bank has more capital, and more courage.'],
+      ['Investment by companies', -1, 'Good companies also find it hard to borrow.', 'Good projects get loans again.'],
+      ['Growth', -1, 'Less investment means fewer jobs and less output.', 'More investment means more jobs and more output.'],
+    ],
+    but: 'The government or the market can give a bank fresh capital. Then lending goes on.',
+    trap: 'For a bank, a loan is an asset and your deposit is a liability. Teaser loans, with low rates at first, can turn bad when the rate goes up.',
+    pyq: ['2019-A-072', '2011-A-080', '2019-A-064'],
+  },
+  {
+    id: 'price', group: 'market', name: 'Price of tea, coffee and sugar', up: 'The price of tea rises', down: 'The price of tea falls',
+    start: 'Coffee can take the place of tea: it is a substitute. Sugar goes with tea: it is a complement. Everything else stays the same.',
+    steps: [
+      ['Tea people buy', -1, 'It costs more, so they buy less.', 'It costs less, so they buy more.'],
+      ['Demand for coffee (substitute)', 1, 'Some tea drinkers change to coffee.', 'Some coffee drinkers change to tea.'],
+      ['Demand for sugar (complement)', -1, 'Less tea needs less sugar.', 'More tea needs more sugar.'],
+      ['Tea growers want to sell', 1, 'Each kilo now earns more.', 'Each kilo now earns less.'],
+    ],
+    but: 'For things you must have, like salt or a medicine, people buy nearly the same amount at a higher price.',
+    trap: 'When incomes rise, demand for normal goods goes up, but demand for inferior goods goes down. So “inferior good and income increases” is a wrong reason for higher demand.',
+    pyq: ['2021-A-004'],
+  },
+]
+
+// Which steps fit the problem: [problem, what RBI does, what the government does, the step that is wrong, pyq]
+export const PLAYBOOK = [
+  ['Prices are rising too fast', 'Raise the repo rate, raise the CRR, sell government securities', 'Spend less, release food stocks, cut duty on scarce goods', 'RBI buying government securities', ['2022-A-003', '2015-A-087']],
+  ['The economy is in a recession', 'Cut the repo rate, cut the CRR and SLR, buy government securities', 'Spend more on public works, cut taxes', 'Raising the MSF rate, or cutting public works', ['2021-A-003', '2020-A-057']],
+  ['The rupee is falling fast', 'Sell dollars, keep rates firm', 'Curb non-essential imports, push exports, make foreign borrowing and rupee (Masala) bonds easier', 'An expansionary monetary policy', ['2019-A-086', '2022-A-003']],
+  ['Too many dollars are coming in', 'Buy dollars, then sell securities to take the rupees back (sterilisation)', 'Pay back costly foreign loans early', 'Leaving all the new rupees in the market when prices are rising', ['2023-A-024', '2022-A-003']],
+  ['The current account deficit is large', 'Let the rupee find its level', 'Push exports, curb gold and other non-essential imports, attract FDI to pay for the gap', 'Cutting export incentives', ['2011-A-010', '2016-A-071']],
+  ['The budget deficit is there every year', 'RBI can’t solve this', 'Cut revenue expenditure, rationalise subsidies, collect more tax', 'New welfare schemes, or lower import duty', ['2016-A-003', '2015-A-098']],
+]
+
+// The deficits, on the numbers of UPSC 2025 (GS, Q61): in ₹ crore
+export const DEFICITS = {
+  given: [['Revenue expenditure', 80000], ['Revenue receipts', 60000], ['Borrowings', 10000], ['Interest payments', 6000]],
+  rows: [
+    ['Revenue deficit', 'Revenue expenditure − revenue receipts', '80,000 − 60,000', 20000, 'The government can’t pay its daily bills from its income.'],
+    ['Fiscal deficit', 'All spending − all receipts except borrowings', 'equal to the borrowings', 10000, 'How much it has to borrow this year.'],
+    ['Primary deficit', 'Fiscal deficit − interest payments', '10,000 − 6,000', 4000, 'How much it borrows for this year’s needs, and not for old loans.'],
+  ],
+  pyq: ['2025-A-061', '2025-A-065', '2025-A-010'],
+}
+
+// Words used above, in plain language
+export const WORDS = [
+  ['Repo rate', 'Interest banks pay RBI for short loans against government securities.'],
+  ['Standing Deposit Facility (SDF)', 'Banks park spare money with RBI and earn interest. RBI gives no securities for it. It is the floor of the band around the repo rate.'],
+  ['Marginal Standing Facility (MSF)', 'Emergency overnight loans to banks, costlier than repo. It is the ceiling of the band.'],
+  ['Bank rate', 'RBI’s standard rate for giving money to banks against their bills and papers. It moves together with the MSF rate. If a bank falls short on CRR or SLR, the penalty is based on it.'],
+  ['Money supply', 'Cash with people plus their deposits in banks.'],
+  ['Money multiplier', 'How many rupees of money supply come out of each rupee that RBI creates.'],
+  ['Government securities (G-secs)', 'Loans to the government that can be bought and sold. Short ones are Treasury Bills, long ones are bonds.'],
+  ['Yield', 'What a bond earns for you in a year, compared with the price you paid.'],
+  ['Expansionary or easy policy', 'More money, lower rates, more spending. It is used in a slowdown.'],
+  ['Contractionary or tight policy', 'Less money, higher rates, less spending. It is used against inflation.'],
+  ['Current account', 'Trade in goods and services, plus remittances and income from abroad.'],
+  ['Capital account', 'Investment and loans that come in or go out.'],
+  ['Appreciation, depreciation', 'The market makes the currency stronger, or weaker.'],
+  ['Devaluation', 'The government or central bank fixes a lower value for the currency.'],
+  ['Sterilisation', 'RBI takes back the rupees that entered the market when it bought dollars.'],
+  ['CPI and WPI', 'CPI: prices that families pay, services included. WPI: wholesale prices, without services.'],
+  ['Stagflation', 'High inflation, low growth and unemployment at the same time.'],
+  ['ECB', 'External Commercial Borrowing: a loan that an Indian company takes from abroad.'],
+]

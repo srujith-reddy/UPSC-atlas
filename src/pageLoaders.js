@@ -23,6 +23,7 @@ const PAGES = [
   [/^\/essentials\/timeline/, 'TimelinePage', () => import('./timeline/TimelinePage.jsx')],
   [/^\/essentials\/environment/, 'EnvTimeline', () => import('./climate/EnvTimeline.jsx')],
   [/^\/essentials\/modern-history/, 'ModernTimeline', () => import('./history/ModernTimeline.jsx')],
+  [/^\/essentials\/economy/, 'EconomyPage', () => import('./economy/EconomyPage.jsx')],
   [/^\/essentials\/defence/, 'DefencePage', () => import('./defence/DefencePage.jsx')],
   [/^\/notes/, 'NotesPage', () => import('./notes/NotesPage.jsx')],
   [/^\/groups/, 'GroupsPage', () => import('./groups/GroupsPage.jsx')],

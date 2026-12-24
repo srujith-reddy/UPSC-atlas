@@ -25,7 +25,7 @@ import { recordPage } from './recents.js'
 
 const {
   Pyq, ActiveRecall, Tricks, PrelimsAnalysis, CsatGuide, CsatLesson, CsatFacts, Planner, Syllabus, PracticeHub, PolityPractice, MainsPage,
-  MapPractice, MapsPage, TimelinePage, EnvTimeline, ModernTimeline, DefencePage, NotesPage, GroupsPage, Account, About,
+  MapPractice, MapsPage, TimelinePage, EnvTimeline, ModernTimeline, DefencePage, EconomyPage, NotesPage, GroupsPage, Account, About,
 } = Page
 
 // a dropdown item with a query (e.g. /mains?view=year) is current only when the URL's view matches too
@@ -223,6 +223,7 @@ const Pages = memo(function Pages({ shown, plain }) {
           <Route path="/essentials/environment" element={<EnvTimeline />} />
           <Route path="/essentials/modern-history" element={<ModernTimeline />} />
           <Route path="/essentials/defence" element={<DefencePage />} />
+          <Route path="/essentials/economy" element={<EconomyPage />} />
           <Route path="*" element={<Home />} />
         </Routes>
         </Suspense>
