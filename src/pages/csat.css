@@ -156,8 +156,9 @@
 .cs__learn:hover { background: color-mix(in srgb, var(--accent) 16%, transparent); }
 
 /* lesson page (/prelims/csat/learn/:id) */
-.cs-l__nav { position: sticky; top: 64px; z-index: 5; display: flex; gap: 6px; overflow-x: auto; padding: 8px 0; margin: 0 0 8px;
-  background: var(--bg); border-bottom: 1px solid var(--line); scrollbar-width: none; }
+.cs-l__bar { position: sticky; top: 64px; z-index: 6; display: flex; align-items: center; gap: 10px; padding: 8px 0; margin: 0 0 8px;
+  background: var(--bg); border-bottom: 1px solid var(--line); }
+.cs-l__nav { flex: 1; min-width: 0; display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; }
 .cs-l__nav a { flex: none; display: inline-flex; align-items: baseline; gap: 6px; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line);
   background: var(--surface); color: var(--text-2); font-size: 13.5px; text-decoration: none; }
 .cs-l__nav a b { font-size: 11.5px; color: var(--accent); font-weight: 700; }
@@ -177,7 +178,7 @@
 .cs-l__table th { color: var(--text-3); font-weight: 500; font-size: 12.5px; }
 .cs-l__check { border-radius: 8px; padding: 0 10px; background: var(--surface); }
 .cs-l__check summary { cursor: pointer; padding: 8px 0; font-size: 14px; }
-.cs-l__check p { margin: 0; padding: 0 0 10px; color: var(--text); }
+.cs-l__check > p { margin: 0; padding: 0 0 10px; color: var(--text); }
 .cs-l__cues { display: grid; gap: 2px; max-width: 900px; font-size: 14px; }
 .cs-l__cue { display: grid; grid-template-columns: 1fr 230px; gap: 12px; padding: 8px 10px; border-radius: 8px; background: var(--bg-2); border: 1px solid var(--line); }
 .cs-l__cue--head { background: none; border: 0; padding-bottom: 2px; color: var(--text-3); font-size: 12.5px; }
@@ -202,7 +203,7 @@
 @media (max-width: 720px) {
   .cs-l__cue { grid-template-columns: 1fr; gap: 2px; }
   .cs-l__cue--head { display: none; }
-  .cs-l__nav { top: 56px; }
+  .cs-l__bar { top: 56px; }
 }
 .cs-l .cs__stem { white-space: normal; display: grid; gap: 8px; }
 .cs-l .cs__stem p { margin: 0; white-space: pre-line; }
@@ -217,7 +218,39 @@
 .cs-l__egp > p { color: var(--text) !important; }
 .cs-l__think .pp { margin-top: 6px; }
 .cs-l__check .pp { margin-bottom: 10px; }
-.cs-l__words summary { cursor: pointer; padding: 10px 0 2px; font-size: 13.5px; color: var(--text-3); }
+.cs-l__q { scroll-margin-top: 130px; }
+.cs-l__tool h4, .cs-l__think h4 { margin: 14px 0 6px; font-size: 14px; color: var(--text); }
+.cs-l__more { display: block; margin-top: 2px; font-size: 13.5px; line-height: 1.55; color: var(--text-2); }
+.cs-l__tool .cs-l__egp { margin-top: 14px; }
+.cs-l__used { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 12px 0 0 !important; font-size: 13px !important; }
+.cs-l__used a { padding: 3px 10px; border: 1px solid var(--line-2); border-radius: 99px; color: var(--text-2); text-decoration: none; }
+.cs-l__used a:hover { color: var(--text); border-color: var(--accent); }
+
+/* the list of lessons: on the guide, and in the menu inside a lesson */
+.cs-m { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.cs-m h3 { display: flex; align-items: center; gap: 8px; margin: 0 0 6px; font: 600 14px var(--sans); color: var(--text); }
+.cs-m h3 i { width: 9px; height: 9px; border-radius: 3px; }
+.cs-m ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.cs-m a { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 40px; padding: 7px 12px; border: 1px solid var(--line); border-radius: 9px;
+  background: var(--bg-2); color: var(--text); font-size: 14px; line-height: 1.35; text-decoration: none; }
+.cs-m a:hover { border-color: var(--accent); }
+.cs-m a[aria-current] { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, var(--bg-2)); font-weight: 600; }
+.cs-m small { flex: none; color: var(--text-3); font-size: 12px; font-weight: 400; }
+.cs-m__last { display: inline-grid; gap: 2px; margin: 0 0 16px; padding: 10px 16px; border-radius: 10px; border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent);
+  background: color-mix(in srgb, var(--accent) 10%, transparent); color: var(--text); text-decoration: none; }
+.cs-m__last small { color: var(--text-2); font-size: 12.5px; }
+.cs-m__bar { flex: none; display: flex; gap: 6px; }
+.cs-m__open { height: 34px; padding: 0 12px; border: 0; border-radius: 9px; background: var(--accent-solid); color: #fff; font: 600 13.5px var(--sans); cursor: pointer; white-space: nowrap; }
+.cs-m__open b { margin-left: 4px; font-weight: 500; }
+.cs-m__step { display: grid; place-items: center; width: 34px; height: 34px; border: 1px solid var(--line-2); border-radius: 9px; color: var(--text); font-size: 20px; line-height: 1; text-decoration: none; }
+a.cs-m__step:hover { border-color: var(--accent); }
+span.cs-m__step { opacity: .35; }
+.cs-m__pop { position: absolute; top: calc(100% + 6px); left: 0; right: 0; max-height: calc(100dvh - 140px); overflow-y: auto; overscroll-behavior: contain; padding: 16px;
+  border: 1px solid var(--line-2); border-radius: 14px; background: var(--surface); box-shadow: 0 18px 50px rgb(0 0 0 / .35); }
+@media (max-width: 860px) {
+  .cs-m { grid-template-columns: minmax(0, 1fr); }
+  .cs-m__open b { display: none; }
+}
 
 .cs-l__around { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 26px 0 14px; }
 .cs-l__around a { display: grid; gap: 3px; padding: 14px 16px; border: 1px solid var(--line-2); border-radius: 12px; background: var(--bg-2); color: var(--text); text-decoration: none; }

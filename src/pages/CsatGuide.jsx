@@ -7,6 +7,8 @@ import { FRESH, useData } from '../getData.js'
 import { METHODS, SECTIONS } from './csatMethods.js'
 import CsatReadingTricks from './CsatReadingTricks.jsx'
 import { LESSONS } from './csatLessons/index.js'
+import { LessonList, lastLesson } from './CsatLessonMenu.jsx'
+import { CSAT_LESSONS } from '../nav.js'
 import './csat.css'
 
 // CSAT (GS Paper II): how the paper has changed since 2011, what to practise first, and a method card for every question
@@ -48,6 +50,7 @@ export default function CsatGuide() {
   if (error) return <div className="page"><p className="empty">The CSAT guide could not be loaded. Reload to try again.</p></div>
   if (!data) return <div className="page"><Spinner label="Loading the CSAT guide…" /></div>
   const { meta } = data
+  const last = lastLesson()
   const open = (id, section) => {
     setTab(section)
     setTimeout(() => document.getElementById(`csat-${id}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 30)
@@ -67,6 +70,13 @@ export default function CsatGuide() {
           <span><b>−{fmt(PENALTY)}</b> for a wrong answer</span>
           <span><b>{PASS}</b> of 200 to qualify (33%)</span>
         </div>
+      </section>
+
+      <section className="cs__sec" id="lessons">
+        <h2 className="cs__h2">Step-by-step lessons</h2>
+        <p className="cs__sub">{CSAT_LESSONS.length} lessons, one for each question type. Each starts from zero and ends with the hardest PYQs. Tap one to open it.</p>
+        {last && <Link className="cs-m__last" to={`/prelims/csat/learn/${last[0]}`}><small>Continue where you left off</small><b>{last[1]} →</b></Link>}
+        <LessonList cards={data.cards} />
       </section>
 
       <PassMark />

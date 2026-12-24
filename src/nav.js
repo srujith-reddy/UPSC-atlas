@@ -30,20 +30,20 @@ export const NAV = [
   { to: '/about', label: 'About', hint: 'About UPSCAtlas' },
 ]
 
-// CSAT lessons in the order of the guide (titles as in csatLessons/<id>.js; checked by scripts/check_csat_lessons.mjs)
+// CSAT lessons in the order of the lesson list: maths, reasoning, reading (titles as in csatLessons/<id>.js; checked by scripts/check_csat_lessons.mjs)
 export const CSAT_LESSONS = [
-  ['inference', 'Inference'], ['assumption', 'Assumption'], ['main-idea', 'Main idea, message and tone'],
-  ['implication', 'Implication and practical suggestion'],
-  ['data-sufficiency', 'Data sufficiency'], ['statements', 'Statements, conclusions, syllogisms and inequalities'],
-  ['puzzles', 'Puzzles, ranking and arrangements'], ['coding', 'Coding and decoding'], ['series', 'Number and letter series'],
-  ['relations-directions', 'Blood relations and directions'], ['clocks-calendars', 'Clocks and calendars'],
-  ['non-verbal', 'Cubes, cuts and figures'],
   ['digits', 'Digits and forming numbers'], ['number-system', 'Number system and properties'],
   ['divisibility', 'Divisibility, remainders, HCF and LCM'], ['unit-digits', 'Unit digits and powers'],
   ['counting', 'Counting, arrangements and probability'], ['equations', 'Equations and simplification'],
   ['percentages', 'Percentages, profit and interest'], ['ratio-average', 'Ratios, averages, ages and mixtures'],
   ['speed', 'Speed, time and distance'], ['work', 'Time and work, pipes and tanks'],
   ['geometry', 'Geometry, area and units'], ['data', 'Charts and tables'],
+  ['data-sufficiency', 'Data sufficiency'], ['statements', 'Statements, conclusions, syllogisms and inequalities'],
+  ['puzzles', 'Puzzles, ranking and arrangements'], ['coding', 'Coding and decoding'],
+  ['series', 'Number and letter series'], ['relations-directions', 'Blood relations and directions'],
+  ['clocks-calendars', 'Clocks and calendars'], ['non-verbal', 'Cubes, cuts and figures'],
+  ['inference', 'Inference'], ['assumption', 'Assumption'],
+  ['main-idea', 'Main idea, message and tone'], ['implication', 'Implication and practical suggestion'],
 ]
 
 // other words people type for a page

@@ -86,3 +86,26 @@
 .pp__judge li { margin: 0 0 10px; background: #fdfbf3; }
 .pp__judge li p:last-child { line-height: 1.45; padding-left: 22px; }
 .pp p.pp__print s { opacity: .7; }
+/* a sheet with the reason beside every line: one ruled row per step */
+.pp--why, .pp--why.pp--sm { list-style: none; margin: 0; padding: 6px 0;
+  background: linear-gradient(90deg, transparent 33px, #e9a3a3 33px, #e9a3a3 34px, transparent 34px), #fdfbf3; }
+.pp--why > li { display: grid; grid-template-columns: minmax(0, 9fr) minmax(0, 11fr); column-gap: 24px; align-items: start; margin: 0; padding: 7px 18px 7px 46px; }
+.pp--why > li + li { border-top: 1px solid #cfdcec; }
+.pp--why > .pp__wide { grid-template-columns: minmax(0, 1fr); }
+.pp--why > li > div { min-width: 0; overflow: auto hidden; }
+.pp--why > li > div:first-child { padding: 3px 0; }
+.pp--why p.pp__l:not(.pp__a) { display: block; }
+.pp--why + .cs__trap { margin-top: 14px; }
+.pp--why > li > div > p { margin: 0 !important; padding-bottom: 0; }
+.pp--why .pp__fig { margin: 2px 0; }
+.pp__why { padding: 4px 0; }
+.pp .pp__why p { font: 400 14.5px/1.55 system-ui, -apple-system, 'Segoe UI', sans-serif; color: #3f4351; }
+.pp .pp__why p + p { margin-top: 5px; }
+.pp__why b { font-weight: 600; color: var(--ink); }
+.pp__why .pp__frac { font-size: .84em; }
+@media (max-width: 640px) {
+  .pp--why, .pp--why.pp--sm { padding: 4px 0;
+    background: linear-gradient(90deg, transparent 15px, #e9a3a3 15px, #e9a3a3 16px, transparent 16px), #fdfbf3; }
+  .pp--why > li { grid-template-columns: minmax(0, 1fr); padding: 6px 12px 7px 26px; }
+  .pp__why { padding: 0 0 2px; }
+}

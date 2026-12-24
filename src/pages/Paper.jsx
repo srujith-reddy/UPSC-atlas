@@ -32,7 +32,7 @@ if (typeof document !== 'undefined' && !document.getElementById('paper-font')) {
 const SUP = '⁰¹²³⁴⁵⁶⁷⁸⁹ⁿᵐ⁺⁻'
 const PLAIN = '0123456789nm+−'
 const TOKEN = /(~~.+?~~|\(\(.+?\)\)|__.+?__|\{[^{}/]+\/[^{}/]+\}|[⁰¹²³⁴⁵⁶⁷⁸⁹ⁿᵐ⁺⁻]+|[✓✗])/
-function Ink({ t }) {
+export function Ink({ t }) {
   return String(t).split(TOKEN).map((s, i) => {
     if (!s) return null
     if (i % 2 === 0) return <Fragment key={i}>{s}</Fragment>
@@ -294,6 +294,28 @@ function Block({ b, q }) {
 }
 
 // q: the question a reading sheet marks up: { stem, options, passage (its text) }
-export default function Paper({ work, small, q }) {
-  return <div className={`pp${small ? ' pp--sm' : ''}`}>{work.map((b, i) => <Block key={i} b={b} q={q} />)}</div>
+// why a line is written: a sentence, or a list of sentences and [part of the working, sentence]
+function Why({ of }) {
+  if (!of) return null
+  return [].concat(typeof of === 'string' ? [of] : of).map((w, i) => (
+    <p key={i}>{typeof w === 'string' ? <Ink t={w} /> : <><b><Ink t={w[0]} /></b> <Ink t={w[1]} /></>}</p>
+  ))
+}
+
+// work: the lines. why: one reason per line, shown beside it (else the line’s own note, or `why` on a figure)
+export default function Paper({ work, small, q, why }) {
+  if (!why) return <div className={`pp${small ? ' pp--sm' : ''}`}>{work.map((b, i) => <Block key={i} b={b} q={q} />)}</div>
+  return (
+    <ol className={`pp pp--why${small ? ' pp--sm' : ''}`}>
+      {work.map((b, i) => {
+        const note = why[i] || b.why || (Array.isArray(b) && b[1])
+        return (
+          <li key={i} className={b.row || b.mark || b.judge || b.grid?.[0].length > 5 ? 'pp__wide' : undefined}>
+            <div><Block b={Array.isArray(b) ? b[0] : b} q={q} /></div>
+            {note && <div className="pp__why"><Why of={note} /></div>}
+          </li>
+        )
+      })}
+    </ol>
+  )
 }

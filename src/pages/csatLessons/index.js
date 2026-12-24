@@ -4,6 +4,12 @@
 //   tools   Level 2  each tool step by step: [{ id, name, when, steps[], eg }]
 //   ladder  Level 3  real PYQs easy to hard, solved from the first thought: [{ id, level, tool, notice, steps[], check }]
 //   traps   Level 4  [[trap, fix]], plus speed (a sentence on timing)
+// detail/<id>.js adds fuller explanations, joined on by loadLesson:
+//   tools   { tool id: { why, steps[] (one per step), words[], more: { q, paper }, slip, try: { q, a, paper } } }
+//   why     { question id: [] }
+//   basics  { '0p' or '0c': [] } reasons for the sheet (p) or the check-yourself sheet (c) of a Level 0 idea, by its number
+// words and why hold one reason per line of the sheet they explain, in order: a sentence, or a list of sentences and
+// [part of the working, sentence]. In more and try the reason sits in the paper: [line, reason], or `why` on a figure.
 // Question text, options and keys come from public/data/pyq/csat.json; every ladder answer is checked against the key
 // by scripts/check_csat_lessons.mjs.
 
@@ -36,4 +42,9 @@ export const LESSONS = {
 }
 
 const files = import.meta.glob('./*.js', { import: 'default' })
-export const loadLesson = (id) => (LESSONS[id] && files[`./${id}.js`] ? files[`./${id}.js`]() : Promise.resolve(null))
+const details = import.meta.glob('./detail/*.js', { import: 'default' })
+export async function loadLesson(id) {
+  if (!LESSONS[id] || !files[`./${id}.js`]) return null
+  const [lesson, detail] = await Promise.all([files[`./${id}.js`](), details[`./detail/${id}.js`]?.()])
+  return { ...lesson, detail }
+}

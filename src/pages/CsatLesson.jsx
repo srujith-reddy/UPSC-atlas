@@ -7,6 +7,7 @@ import { CSAT_LESSONS } from '../nav.js'
 import { loadLesson } from './csatLessons/index.js'
 import { METHODS } from './csatMethods.js'
 import Paper from './Paper.jsx'
+import { LessonMenu, rememberLesson } from './CsatLessonMenu.jsx'
 import './csat.css'
 
 // One CSAT question type taught from zero (/prelims/csat/learn/:id): the basics, how to spot which tool a question needs,
@@ -62,7 +63,7 @@ export default function CsatLesson() {
   useEffect(() => {
     let live = true
     setLesson(undefined)
-    loadLesson(id).then((l) => { if (live) setLesson(l) }).catch(() => live && setError(true))
+    loadLesson(id).then((l) => { if (live) setLesson(l); if (l) rememberLesson(id) }).catch(() => live && setError(true))
     return () => { live = false }
   }, [id])
   if (lesson === null) {
@@ -92,16 +93,19 @@ export default function CsatLesson() {
         )}
       </section>
 
-      <nav className="cs-l__nav" aria-label="Levels">
-        {LEVELS.map(([anchor, n, label]) => <a key={anchor} href={`#${anchor}`}><b>{n}</b>{label}</a>)}
-      </nav>
+      <div className="cs-l__bar">
+        <LessonMenu cards={guide.cards} current={id} />
+        <nav className="cs-l__nav" aria-label="Levels">
+          {LEVELS.map(([anchor, n, label]) => <a key={anchor} href={`#${anchor}`}><b>{n}</b>{label}</a>)}
+        </nav>
+      </div>
 
       {/* ---------------------------------------------------------- level 0 */}
       <section className="cs__sec" id="level-0">
         <h2 className="cs__h2"><span className="cs-l__lv">Level 0</span>The basics, from zero</h2>
         <p className="cs__sub">Learn these basics first. Already know a topic? Answer its “Check yourself” question. If you get it right, skip to the next topic.</p>
         <div className="cs-l__basics">
-          {lesson.basics.map((b) => (
+          {lesson.basics.map((b, i) => (
             <article key={b.h} className="cs-l__block">
               <h3>{b.h}</h3>
               {b.text?.slice(0, b.table ? 0 : undefined).map((t) => <p key={t}>{t}</p>)}
@@ -112,11 +116,11 @@ export default function CsatLesson() {
                 </table>
               )}
               {b.table && b.text?.map((t) => <p key={t}>{t}</p>)}
-              {b.paper && <Paper work={b.paper} small />}
+              {b.paper && <Paper work={b.paper} small why={lesson.detail && (lesson.detail.basics?.[`${i}p`] || [])} />}
               {b.check && (
                 <details className="cs-l__check">
                   <summary><b>Check yourself:</b> {b.check.q}</summary>
-                  {b.check.paper ? <Paper work={b.check.paper} small /> : <p>{b.check.a}</p>}
+                  {b.check.paper ? <Paper work={b.check.paper} small why={lesson.detail && (lesson.detail.basics?.[`${i}c`] || [])} /> : <p>{b.check.a}</p>}
                 </details>
               )}
             </article>
@@ -145,18 +149,43 @@ export default function CsatLesson() {
       {/* ---------------------------------------------------------- level 2 */}
       <section className="cs__sec" id="level-2">
         <h2 className="cs__h2"><span className="cs-l__lv">Level 2</span>The tools, one at a time</h2>
-        <p className="cs__sub">Each tool: when to use it, the steps, and a tiny example to try in your head.</p>
+        <p className="cs__sub">
+          {lesson.detail
+            ? 'Each tool: when to use it, why it works, the steps, two examples with the reason for every line, the usual mistake, and one for you to try.'
+            : 'Each tool: when to use it, the steps, and a tiny example to try in your head.'}
+        </p>
         <div className="cs-l__tools">
-          {lesson.tools.map((t, k) => (
+          {lesson.tools.map((t, k) => {
+            const d = lesson.detail?.tools[t.id]
+            const used = lesson.ladder.map((x, i) => ({ ...x, i, q: byId.get(x.id) })).filter((x) => x.tool === t.id && x.q)
+            return (
             <article key={t.id} id={`tool-${t.id}`} className="cs-l__tool">
               <h3><span>{k + 1}</span>{t.name}</h3>
               <p className="cs-l__when"><b>Use it when:</b> {t.when}</p>
-              <ol className="cs__steps">{t.steps.map((s) => <li key={s}>{s}</li>)}</ol>
+              {d && <><h4>Why it works</h4><p>{d.why}</p><h4>The steps</h4></>}
+              <ol className="cs__steps">{t.steps.map((s, i) => <li key={s}>{s}{d && <span className="cs-l__more">{d.steps[i]}</span>}</li>)}</ol>
               {t.paper ? (
-                <div className="cs-l__egp"><p><b>Tiny example:</b> {t.eg}</p><Paper work={t.paper} small /></div>
+                <div className="cs-l__egp"><p><b>{d ? 'Example 1' : 'Tiny example'}:</b> {t.eg}</p><Paper work={t.paper} small why={d?.words} /></div>
               ) : <p className="cs-l__eg"><b>Tiny example:</b> {t.eg}</p>}
+              {d && (
+                <>
+                  <div className="cs-l__egp"><p><b>Example 2:</b> {d.more.q}</p><Paper work={d.more.paper} small why={[]} /></div>
+                  <p className="cs__trap"><b>The usual mistake:</b> {d.slip}</p>
+                  <details className="cs-l__check">
+                    <summary><b>Your turn:</b> {d.try.q}</summary>
+                    <Paper work={d.try.paper} small why={[]} />
+                    <p>{d.try.a}</p>
+                  </details>
+                </>
+              )}
+              {used.length > 0 && (
+                <p className="cs-l__used"><span>PYQs that use this tool:</span>
+                  {used.map((x) => <a key={x.id} href={`#pyq-${x.i + 1}`}>UPSC {x.q.year}, Q{x.q.num}</a>)}
+                </p>
+              )}
             </article>
-          ))}
+            )
+          })}
         </div>
       </section>
 
@@ -172,7 +201,7 @@ export default function CsatLesson() {
             if (!q) return null
             const path = questionPath(q.id)
             return (
-              <article key={x.id} className="cs-l__q">
+              <article key={x.id} id={`pyq-${k + 1}`} className="cs-l__q">
                 <header>
                   <span className={`cs-l__diff cs-l__diff--${x.level.toLowerCase()}`}>{x.level}</span>
                   <span className="cs-l__qn">Question {k + 1} of {lesson.ladder.length} · UPSC {q.year}, Q{q.num}</span>
@@ -193,9 +222,9 @@ export default function CsatLesson() {
                     <p><b>2. Which tool?</b> <a href={`#tool-${x.tool}`}>{toolName[x.tool]}</a></p>
                     {x.paper ? (
                       <div>
-                        <b>3. On your {x.steps ? 'rough sheet' : 'question paper'}</b>
-                        <Paper work={x.paper} q={{ ...q, passage: bank.passages?.[q.passage] }} />
-                        {x.steps && <details className="cs-l__words"><summary>Explain it in words</summary><ol className="cs__steps cs__steps--worked">{x.steps.map((s) => <li key={s}>{s}</li>)}</ol></details>}
+                        <b>3. On your {x.steps ? 'rough sheet' : 'question paper'}{lesson.detail && ', with the reason for each line'}</b>
+                        <Paper work={x.paper} q={{ ...q, passage: bank.passages?.[q.passage] }} why={lesson.detail?.why[x.id]} />
+                        {!lesson.detail && x.steps && <><h4>In words</h4><ol className="cs__steps cs__steps--worked">{x.steps.map((s) => <li key={s}>{s}</li>)}</ol></>}
                       </div>
                     ) : <div><b>3. Step by step</b><ol className="cs__steps cs__steps--worked">{x.steps.map((s) => <li key={s}>{s}</li>)}</ol></div>}
                     <p><b>4. Check:</b> {x.check}</p>
