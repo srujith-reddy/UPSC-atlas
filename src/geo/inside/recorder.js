@@ -1,0 +1,34 @@
+import * as THREE from 'three'
+import { random } from '../scenery.js'
+
+// A seismograph. The heavy weight hangs on a spring and stays still; the ground, the stand and the paper drum shake. So the pen, fixed to the weight, draws the shaking.
+const R = 3.1, H = 4.4, PEN = .78, TURN = 2.45 // radius and height of the drum, the angle where the pen touches, how far the drum turns in one record
+export const ARRIVE = { p: .17, s: .40, l: .62 } // when each wave arrives, 0–1
+export function buildRecorder() {
+  const g = new THREE.Group(), shake = new THREE.Group(), rnd = random(5); g.add(shake)
+  const n = 3000, sig = new Float32Array(n + 1), up = (t, a, w) => t < a ? 0 : Math.min(1, (t - a) / w)
+  for (let i = 0; i <= n; i++) { const t = i / n, j = (rnd() - .5) * .5 + Math.sin(i * .9) * .3; sig[i] = .012 * j + .10 * up(t, ARRIVE.p, .006) * Math.exp(-Math.max(0, t - ARRIVE.p) * 5) * (Math.sin(t * 330) * .7 + Math.sin(t * 455 + 1) * .4) + .30 * up(t, ARRIVE.s, .008) * Math.exp(-Math.max(0, t - ARRIVE.s) * 6) * (Math.sin(t * 205) * .75 + Math.sin(t * 290) * .3) + .74 * up(t, ARRIVE.l, .05) * Math.exp(-Math.max(0, t - ARRIVE.l - .06) * 6.5) * (Math.sin(t * 104) * .85 + Math.sin(t * 135 + 1) * .3) }
+  const read = (t) => { const x = Math.min(n, Math.max(0, t * n)), i = Math.floor(x); return sig[i] + (sig[Math.min(n, i + 1)] - sig[i]) * (x - i) }
+  const cv = (draw) => { const c = Object.assign(document.createElement('canvas'), { width: 4096, height: 1024 }), x = c.getContext('2d'); draw(x); const t = new THREE.CanvasTexture(c); t.anisotropy = 8; return t }
+  const AMP = 1.75, span = TURN / (2 * Math.PI)
+  const paper = cv((x) => { x.fillStyle = '#f1ead8'; x.fillRect(0, 0, 4096, 1024); for (let i = 0; i < 4000; i++) { x.fillStyle = rnd() < .5 ? 'rgba(120,90,50,.05)' : 'rgba(255,255,255,.10)'; x.fillRect(rnd() * 4096, rnd() * 1024, 3 + rnd() * 9, 2) } for (let i = 0; i <= 128; i++) { x.fillStyle = i % 8 ? 'rgba(196,112,84,.20)' : 'rgba(186,84,58,.50)'; x.fillRect(i * 32, 0, i % 8 ? 1.5 : 3, 1024) } for (let i = 0; i <= 32; i++) { x.fillStyle = i % 8 ? 'rgba(196,112,84,.20)' : 'rgba(186,84,58,.50)'; x.fillRect(0, i * 32, 4096, i % 8 ? 1.5 : 3) } }); paper.colorSpace = THREE.SRGBColorSpace
+  const ink = cv((x) => { x.fillStyle = '#000'; x.fillRect(0, 0, 4096, 1024); x.strokeStyle = '#fff'; x.lineWidth = 6; x.lineJoin = 'round'; x.beginPath(); for (let i = 0; i <= n; i++) { const a = 60 + (i / n) * span * 4096 * .985, b = 512 - sig[i] * AMP / H * 1024; if (i) x.lineTo(a, b); else x.moveTo(a, b) } x.stroke() })
+  const uPen = { value: 0 }, roll = new THREE.MeshStandardMaterial({ map: paper, roughness: .8 }); roll.onBeforeCompile = (s) => { s.uniforms.uInk = { value: ink }; s.uniforms.uPen = uPen; s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\nuniform sampler2D uInk; uniform float uPen;').replace('#include <map_fragment>', '#include <map_fragment>\ndiffuseColor.rgb = mix(diffuseColor.rgb, vec3(.012,.03,.11), smoothstep(.2,.7,texture2D(uInk,vMapUv).r)*step(vMapUv.x,uPen));') }
+  const plank = cv((x) => { x.fillStyle = '#5a321a'; x.fillRect(0, 0, 4096, 1024); for (let i = 0; i < 1500; i++) { const y = rnd() * 1024, a = rnd() * 6, w = rnd() * 9; x.strokeStyle = rnd() < .6 ? `rgba(28,12,4,${.05 + rnd() * .16})` : `rgba(190,120,70,${.03 + rnd() * .09})`; x.lineWidth = .6 + rnd() * 3; x.beginPath(); for (let k = 0; k <= 4096; k += 128) { const v = y + Math.sin(k * .0016 + a) * (8 + w) + Math.sin(k * .006 + a * 2) * 3; if (k) x.lineTo(k, v); else x.moveTo(k, v) } x.stroke() } }); plank.colorSpace = THREE.SRGBColorSpace
+  const std = (color, roughness, metalness = 0) => new THREE.MeshStandardMaterial({ color, roughness, metalness }), brass = std(0xb98a3c, .28, 1), steel = std(0xaab2ba, .25, 1), dark = std(0x22262b, .45, .7), wood = new THREE.MeshStandardMaterial({ map: plank, roughness: .42 }), lead = std(0x565c63, .38, .9)
+  const add = (geo, mat, x, y, z, to = shake) => { const m = new THREE.Mesh(geo, mat); m.position.set(x, y, z); to.add(m); return m }, cyl = (a, h, b = a) => new THREE.CylinderGeometry(a, b, h, 48)
+  const drum = new THREE.Group(); drum.position.set(-1.6, 0, 0); shake.add(drum); add(new THREE.CylinderGeometry(R, R, H, 128, 1, true), roll, 0, 0, 0, drum); for (const s of [-1, 1]) { add(cyl(R + .1, .16), brass, 0, s * (H / 2 + .06), 0, drum); add(cyl(R * .92, .04), dark, 0, s * (H / 2 + .15), 0, drum); for (let i = 0; i < 6; i++) { const m = add(new THREE.BoxGeometry(R * 1.7, .05, .16), brass, 0, s * (H / 2 + .18), 0, drum); m.rotation.y = i * Math.PI / 6 } } add(cyl(.2, H + 1.7), steel, -1.6, .1, 0)
+  add(new THREE.BoxGeometry(13, .5, 7.6), wood, .7, -H / 2 - 1.0, 0); add(new THREE.BoxGeometry(13.4, .16, 8), wood, .7, -H / 2 - 1.3, 0); add(cyl(1.1, .5, 1.4), dark, -1.6, -H / 2 - .5, 0); for (const x of [-5.3, 6.7]) for (const z of [-3.3, 3.3]) add(cyl(.16, .14), brass, x, -H / 2 - .7, z)
+  const PX = 5.1, PZ = 1.6; add(cyl(.17, 8.2), steel, PX + 1.1, .9, PZ - 1); add(cyl(.42, .2), brass, PX + 1.1, -H / 2 - .65, PZ - 1); { const m = add(cyl(.13, 2), steel, PX + .5, 4.85, PZ - .5); m.rotation.set(Math.PI / 2, 0, 0); m.lookAt(0, 0, 0); m.rotation.set(0, .69, Math.PI / 2) } add(new THREE.SphereGeometry(.26, 24, 16), brass, PX + 1.1, 5, PZ - 1)
+  const coil = new THREE.CatmullRomCurve3(Array.from({ length: 140 }, (_, i) => new THREE.Vector3(Math.cos(i * .55) * .24, -i / 139, Math.sin(i * .55) * .24))), spring = add(new THREE.TubeGeometry(coil, 420, .045, 8), steel, PX, 4.8, PZ, g)
+  const weight = add(cyl(.95, 1.5), lead, PX, 0, PZ, g); add(cyl(.98, .1), brass, PX, .6, PZ, g); add(cyl(.98, .1), brass, PX, -.6, PZ, g); add(cyl(.06, .7), steel, PX, 1.05, PZ, g); weight.name = 'weight'
+  const tip = [-1.6 + Math.sin(PEN) * (R + .03), 0, Math.cos(PEN) * (R + .03)], a = new THREE.Vector3(PX, 0, PZ), b = new THREE.Vector3(...tip).add(new THREE.Vector3(.16, 0, .22)), arm = add(cyl(.05, a.distanceTo(b)), steel, 0, 0, 0, g); arm.position.copy(a).add(b).multiplyScalar(.5); arm.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), b.clone().sub(a).normalize()); const nib = add(new THREE.ConeGeometry(.07, .34, 16), dark, 0, 0, 0, g); nib.position.set(...tip).add(new THREE.Vector3(.08, 0, .11)); nib.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), new THREE.Vector3(-.59, 0, -.81))
+  let now = 0
+  const uAt = (t) => (60 / 4096) + t * span * .985
+  return {
+    group: g,
+    frame(t) { now = t; const y = -read(t) * AMP; shake.position.y = y; uPen.value = uAt(t); drum.rotation.y = PEN - uAt(t) * 2 * Math.PI; const top = 4.8 + y; spring.position.y = top; spring.scale.y = top - 1.3 },
+    // where a moment of the record is now; null when it has gone behind the drum or is not drawn yet
+    spot(t, y) { if (t > now + .001) return null; const a = PEN - (uAt(now) - uAt(t)) * 2 * Math.PI; return a < -1.3 ? null : [-1.6 + Math.sin(a) * (R + .05), y + shake.position.y, Math.cos(a) * (R + .05)] },
+  }
+}

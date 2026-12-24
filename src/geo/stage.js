@@ -82,13 +82,14 @@ export async function mountStage(canvas, build, { onProgress, onReady, onLabels 
     vertexShader: 'varying vec3 vD; void main(){ vD = position; gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.); }',
     fragmentShader: /* glsl */`
       varying vec3 vD; uniform sampler2D uNoise; uniform float uTime, uDark; uniform vec3 uSun;
+      vec2 fold(vec2 p){ return abs(fract(p*.5+.25)*2.-1.); } // the picture does not join at its edges, so it is mirrored there
       void main(){
         vec3 d = normalize(vD); float h = d.y;
         vec3 c = mix(vec3(.24,.52,.84), vec3(.026,.17,.55), smoothstep(-.12,.17,h)); c = mix(c, vec3(.004,.035,.22), smoothstep(.12,.6,h));
         c = mix(c, vec3(.045,.25,.62), smoothstep(-.12,-.45,h)); c = mix(c, vec3(.012,.10,.38), smoothstep(-.35,-.95,h));
         vec2 p = d.xz/(abs(h)+.16); float t = uTime*.0012;
-        float a = texture2D(uNoise, p*.055+t).r*.62 + texture2D(uNoise, p*.17-t).r*.28 + texture2D(uNoise, p*.45).b*.14;
-        float k = smoothstep(.53,.78,a)*smoothstep(.02,.2,abs(h)); float b = texture2D(uNoise, p*.055+t+vec2(.012,.02)).r;
+        float a = texture2D(uNoise, fold(p*.055+t)).r*.62 + texture2D(uNoise, fold(p*.17-t)).r*.28 + texture2D(uNoise, fold(p*.45)).b*.14;
+        float k = smoothstep(.53,.78,a)*smoothstep(.02,.2,abs(h)); float b = texture2D(uNoise, fold(p*.055+t+vec2(.012,.02))).r;
         c = mix(c, mix(vec3(.55,.70,.88), vec3(.98), smoothstep(.72,.42,b)), k*(h>0.?.72:.9));
         c += vec3(1.,.86,.62)*pow(max(dot(d,uSun),0.),40.)*.5;
         vec3 n = mix(vec3(.105,.045,.05), vec3(.014,.017,.036), smoothstep(-.5,.45,h)); n += vec3(.30,.07,.02)*pow(max(-h,0.),1.6)*.7;
@@ -118,6 +119,7 @@ export async function mountStage(canvas, build, { onProgress, onReady, onLabels 
       const t = cam.turn + user.turn, gap = (s.turn - t + Math.PI) % (2 * Math.PI)
       from = { at: cam.at.clone().add(user.pan), turn: s.turn - ((gap + 2 * Math.PI) % (2 * Math.PI) - Math.PI), tilt: cam.tilt + user.tilt, far: cam.far * user.zoom }
     } else from = null
+    if (from && view && !jump && view.at.distanceTo(V(s.at)) > 150) from = { at: V(s.at), turn: s.turn - .3, tilt: s.tilt + .08, far: s.far * 1.3 } // another scene, far away: cut to it and glide in
     view = { at: V(s.at), turn: s.turn, tilt: s.tilt, far: s.far, tall: s.tall ?? 1 }
     fly = from ? 0 : 1
     level(); shown = s; part = -1
@@ -238,14 +240,22 @@ export async function mountStage(canvas, build, { onProgress, onReady, onLabels 
     renderer.render(scene, camera)
     markAge += dt
     if (shown?.stages) { const v = now[shown.track], k = shown.stages.findIndex((x) => v < x[0]), on = k < 0 ? shown.stages.length : k; if (on !== part) { part = on; canvas.parentElement.querySelectorAll('[data-part]').forEach((el, i) => { el.classList.toggle('is-now', i === on); el.classList.toggle('is-past', i < on) }) } }
+    const taken = []
     marks.forEach((m, i) => {
       const el = canvas.parentElement.querySelector(`[data-mark="${i}"]`); if (!el) return
       const spot = world.where?.(m) ?? m.at, lost = blocked(spot)
       p.set(...spot).project(camera)
       const x = (p.x * .5 + .5) * W, y = (-p.y * .5 + .5) * H
       el.style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0)`
-      el.classList.toggle('is-on', markAge > (from ? 1.5 : .5) + i * .16 && !lost && (!m.when || (now[shown.track] >= m.when[0] && now[shown.track] < m.when[1])) && x > 0 && x < W && y > 0 && y < H)
-      el.classList.toggle('is-left', (m.left && x > 32 + el.lastChild.offsetWidth) || x > W - ((shift[1] ? y < 210 : y > H - 200) ? 66 : 34) - el.lastChild.offsetWidth); el.classList.toggle('is-low', y < 60)
+      const on = !(m.wide && shift[1]) && markAge > (from ? 1.5 : .5) + i * .16 && !lost && (!m.when || (now[shown.track] >= m.when[0] && now[shown.track] < m.when[1])) && x > 0 && x < W && y > 0 && y < H; el.classList.toggle('is-on', on)
+      let left = !!((m.left && x > 32 + el.lastChild.offsetWidth) || x > W - ((shift[1] ? y < 210 : y > H - 200) ? 66 : 34) - el.lastChild.offsetWidth), low = y < 60
+      if (on && !m.cal) { // a label takes the first side where it covers no other label; it stays there while that side is free
+        const w = el.lastChild.offsetWidth, h = el.lastChild.offsetHeight, side = (l, d) => { const a = l ? x - 28 - w : x + 28, b = d ? y + 12 : m.kind ? y - 10 - h : y - 42; return [a, b, a + w, b + h] }
+        const free = ([a, b, c, d]) => a > 4 && c < W - 4 && b > 4 && d < H - 4 && taken.every((t) => c < t[0] || a > t[2] || d < t[1] || b > t[3]) && !(shift[1] && c > W - 60 && b < 170)
+        const over = ([a, b, c, d]) => taken.reduce((n, t) => n + Math.max(0, Math.min(c, t[2]) - Math.max(a, t[0])) * Math.max(0, Math.min(d, t[3]) - Math.max(b, t[1])), (Math.max(0, 4 - a) + Math.max(0, c - W + 4)) * 300)
+        const ways = [[left, low], [left, !low], [!left, low], [!left, !low]]; if (m.way) ways.unshift(m.way); const way = ways.find((k) => free(side(...k))) ?? ways.map((k) => [k, over(side(...k))]).sort((p, q) => p[1] - q[1])[0][0]; m.way = way; [left, low] = way; taken.push(side(left, low))
+      }
+      el.classList.toggle('is-left', left); el.classList.toggle('is-low', low)
     })
     if (first) { first = false; onReady?.() }
     // sharpness follows the speed of the device

@@ -7,6 +7,7 @@ import './geo.css'
 // every world brings { name, wait, steps, build, More }
 const WORLDS = {
   'earth-and-sun': () => import('./orbit/index.jsx'),
+  'inside-the-earth': () => import('./inside/index.jsx'),
   volcano: () => import('./volcano/index.jsx'),
   'volcano-types': () => import('./types/index.jsx'),
   'latitude-longitude': () => import('./globe/index.jsx'),
@@ -14,6 +15,8 @@ const WORLDS = {
 }
 
 // One world of the geography section: a 3D scene that fills the screen, told step by step (?step=), and more to read below it.
+// labels come in kinds, each with its own look, so that a layer is never mistaken for a boundary
+const KEY = { layer: 'Layer', line: 'Boundary between layers', wave: 'Wave', point: 'Place', zone: 'Zone', move: 'Movement' }, TAGS = { line: 'Boundary' }
 const rich = (t) => t.split('**').map((x, i) => (i % 2 ? <b key={i}>{x}</b> : x))
 const wide = () => window.innerWidth > 900
 
@@ -64,12 +67,13 @@ function World({ id, name, wait, steps: STEPS, build, More, kinds }) {
   }, [setParams])
   // on a phone the row of kinds is wider than the screen: bring the chosen one into view
   useEffect(() => { const a = box.current.querySelector('.geo-kinds [aria-current]'), n = a?.parentElement; if (n) n.scrollLeft = a.offsetLeft - (n.clientWidth - a.offsetWidth) / 2 }, [STEPS[at].kind])
-  const s = STEPS[at], last = at === STEPS.length - 1
+  const s = STEPS[at], looks = Object.keys(KEY).filter((k) => s.marks.some((m) => m.kind === k)), last = at === STEPS.length - 1
   return (
     <div className="geo">
       <section ref={box} className="geo-stage" aria-label={`${name}, in 3D`}>
         <canvas ref={canvas} role="img" aria-label={`3D scene. Step ${at + 1}: ${s.title}`} />
-        <div className="geo-marks" aria-hidden key={at}>{s.marks.map((m, i) => <span key={m.text} data-mark={i} className={m.cal ? `is-cal is-${m.cal[4]}` : m.big ? 'is-big' : undefined}><i /><b>{m.cal ? <><u>{m.cal[0]}</u><em>{m.cal[1]}</em>{m.cal[2]}<small>{m.cal[3]}</small></> : m.text}</b></span>)}</div>
+        <div className="geo-marks" aria-hidden key={at}>{s.marks.map((m, i) => <span key={m.text} data-mark={i} className={m.cal ? `is-cal is-${m.cal[4]}` : m.big ? 'is-big' : m.kind ? `is-kind is-${m.kind}` : undefined} style={m.c ? { '--c': m.c } : undefined}><i /><b>{m.cal ? <><u>{m.cal[0]}</u><em>{m.cal[1]}</em>{m.cal[2]}<small>{m.cal[3]}</small></> : m.kind ? <>{TAGS[m.kind] && <u>{TAGS[m.kind]}</u>}{m.text}{m.sub && <small>{m.sub}</small>}</> : m.text}</b></span>)}</div>
+        {looks.length > 1 && <ul className="geo-key" aria-label="What the labels mean">{looks.map((k) => <li key={k} className={`is-${k}`}><i />{KEY[k]}</li>)}</ul>}
         <div className="geo-back"><BackButton pathname={`/geography/${id}`} /></div>
         <div ref={card} className="geo-card">
           <div className="geo-top"><BackButton pathname={`/geography/${id}`} />
@@ -77,7 +81,7 @@ function World({ id, name, wait, steps: STEPS, build, More, kinds }) {
           <div key={at} className="geo-words" aria-live="polite">
             {at === 0 ? <h1><small>{name}</small>{s.title}</h1> : <h2><small>Step {at + 1} of {STEPS.length}</small>{s.title}</h2>}
             {s.text.map((t) => <p key={t}>{rich(t)}</p>)}
-            {s.stages && <div className="geo-parts"><ol>{s.stages.map(([, t], i) => <li key={t} data-part={i}>{t}</li>)}</ol><button type="button" onClick={() => stage.current?.replay()}>Play it again</button></div>}
+            {s.stages && <div className="geo-parts"><ol>{s.stages.map(([, t], i) => <li key={t} data-part={i}><span>{rich(t)}</span></li>)}</ol><button type="button" onClick={() => stage.current?.replay()}>Play it again</button></div>}
             {s.next && <Link className="geo-next" to={s.next[1]}>{s.next[0]}</Link>}
             <p className="geo-like"><b>Real examples</b>{rich(s.eg)}</p>
             <div className="geo-exam"><b>For Prelims</b><ul><li><strong>{s.exam}</strong></li>{s.facts.map((f) => <li key={f}>{rich(f)}</li>)}</ul></div>

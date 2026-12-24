@@ -1,4 +1,98 @@
 {
+ "inside-the-earth": [
+  [
+   "How we know",
+   [
+    [
+     "Why do we depend on indirect evidence to study the mantle and core?",
+     "Mines and boreholes reach only a small part of the crust. Volcanoes bring up material from some deeper regions, while earthquake waves pass through much more of Earth."
+    ],
+    [
+     "What does Earth’s average density tell us when we compare it with the density of crustal rocks?",
+     "Earth as a whole is denser than most crustal rocks. This tells us that the rocks and metals deeper inside Earth must, on average, be denser."
+    ],
+    [
+     "Why is gravity generally stronger at Earth’s poles than at the equator?",
+     "The poles are closer to Earth’s centre because Earth bulges at the equator. The effect of Earth’s rotation also reduces apparent gravity most at the equator."
+    ]
+   ]
+  ],
+  [
+   "Layers",
+   [
+    [
+     "Name Earth’s three main layers. How does the lithosphere fit into this division?",
+     "The three main layers are the crust, mantle and core. The lithosphere is the rigid outer part made up of the crust and the uppermost mantle. It is divided into plates."
+    ],
+    [
+     "Compare the thickness, composition and density of oceanic and continental crust.",
+     "Oceanic crust is usually about 5–10 km thick. It is mainly basaltic and is denser.\n\nContinental crust averages about 30–40 km in thickness. It is generally richer in silica and is less dense. It is thicker beneath major mountain ranges."
+    ],
+    [
+     "What is the asthenosphere? Is it a layer of liquid rock?",
+     "The asthenosphere is a weak part of the upper mantle beneath the lithosphere. It is mainly solid, but hot rock there can slowly change shape and flow over long periods."
+    ],
+    [
+     "Put Conrad, Moho, Gutenberg and the inner-core Lehmann boundary in order from the surface to the centre. Which is found within a layer?",
+     "Conrad, Moho, Gutenberg, then Lehmann.\n\nConrad lies within the continental crust where it is present. Moho separates crust and mantle. Gutenberg separates mantle and outer core. Lehmann separates outer and inner core."
+    ],
+    [
+     "Why is the inner core solid even though it is hotter than the outer core?",
+     "Pressure is much higher in the inner core. This raises the temperature at which its iron-rich material melts. The inner core remains below that melting temperature."
+    ],
+    [
+     "How is Earth’s magnetic field linked to the outer core?",
+     "The outer core contains moving liquid metal. Its movement helps produce Earth’s main magnetic field."
+    ]
+   ]
+  ],
+  [
+   "Earthquakes",
+   [
+    [
+     "How are earthquakes grouped by the depth of their focus?",
+     "Shallow — less than about 70 km. Intermediate — about 70–300 km. Deep — about 300–700 km. The deepest earthquakes occur in cold plates that sink into the mantle."
+    ],
+    [
+     "How do earthquake magnitude and intensity differ? Which scales are used for them?",
+     "Magnitude gives the size of the earthquake at its source. The Richter scale is a measure of magnitude, and moment magnitude is commonly used for large earthquakes.\n\nIntensity describes the shaking and its effects at a place. The Modified Mercalli scale is one measure. A single earthquake can have different intensities in different places."
+    ],
+    [
+     "What does an increase of one unit on the Richter scale tell us about wave amplitude and energy?",
+     "It means ten times the recorded wave amplitude after allowing for distance. The estimated energy released is about 32 times greater."
+    ],
+    [
+     "Why can a tsunami pass almost unnoticed by a ship in deep water yet flood a coast?",
+     "In deep water, a tsunami travels fast with a very long wavelength and often little height. Near the coast, it slows and its wavelength shortens. The water can rise sharply and rush inland."
+    ]
+   ]
+  ],
+  [
+   "Waves",
+   [
+    [
+     "How does the time gap between P and S waves help locate an earthquake?",
+     "P waves travel faster, so they reach the station before S waves. The farther the station is from the earthquake, the larger the gap usually is. Records from several stations help locate the epicentre."
+    ],
+    [
+     "Compare P and S waves by arrival order, particle movement and the materials they travel through.",
+     "P waves arrive first. They make particles move back and forth in the direction of travel. They can pass through solids, liquids and gases.\n\nS waves arrive later. They move particles at right angles to the direction of travel. They pass through solids, but not through liquids or gases."
+    ],
+    [
+     "An exam diagram marks 105° and 145° from the epicentre. Use those marks to show the P- and S-wave shadow zones, and explain what creates each.",
+     "Direct P waves are largely absent from 105° to 145° because they bend strongly at the outer core. Direct S waves are absent beyond about 105° because they cannot cross the liquid outer core as S waves. These limits are rounded."
+    ],
+    [
+     "Stations 90°, 120° and 160° from a quake are listening for direct P and S waves. Using the simplified shadow zones, which wave types should each record?",
+     "90°: both direct P and S waves. 120°: neither. 160°: P waves reappear, but direct S waves remain absent. The P shadow is roughly 105°–145°. The direct S shadow begins near 105°."
+    ],
+    [
+     "One surface wave moves the ground side to side horizontally; another makes it roll in a vertical plane. Name both and distinguish them from S waves in the interior.",
+     "Love waves move the ground horizontally from side to side. Rayleigh waves produce a rolling motion. Both travel along the surface. S waves are shear waves that travel through solid material inside Earth."
+    ]
+   ]
+  ]
+ ],
  "earth-and-sun": [
   [
    "Planets",
