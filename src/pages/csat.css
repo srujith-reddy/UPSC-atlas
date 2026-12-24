@@ -166,7 +166,7 @@
 .cs-l__lv { display: inline-block; margin-right: 10px; padding: 2px 9px; border-radius: 6px; font-size: 13px; vertical-align: 3px;
   color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, transparent); }
 .cs-l__h3 { font-family: var(--display); font-size: 16px; margin: 18px 0 8px; }
-.cs-l__basics, .cs-l__tools, .cs-l__ladder { display: grid; gap: 12px; max-width: 900px; }
+.cs-l__basics, .cs-l__tools, .cs-l__ladder { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; max-width: 900px; }
 .cs-l__block, .cs-l__tool, .cs-l__q { border: 1px solid var(--line); border-radius: 12px; background: var(--bg-2); padding: 14px 16px; }
 .cs-l__block h3, .cs-l__tool h3 { font-family: var(--display); font-size: 16.5px; margin: 0 0 8px; display: flex; align-items: center; gap: 8px; }
 .cs-l__tool h3 span { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; font-size: 12.5px; background: var(--surface-2); color: var(--text-2); }
@@ -213,3 +213,8 @@
 .cs-l__passage { margin: 0 0 10px; padding: 0 12px; border-radius: 8px; background: var(--surface); border: 1px solid var(--line); }
 .cs-l__passage summary { cursor: pointer; padding: 8px 0; font-size: 13px; color: var(--text-3); font-weight: 600; }
 .cs-l__passage p { margin: 0 0 12px; font-size: 14.5px; line-height: 1.65; }
+
+.cs-l__egp > p { color: var(--text) !important; }
+.cs-l__think .pp { margin-top: 6px; }
+.cs-l__check .pp { margin-bottom: 10px; }
+.cs-l__words summary { cursor: pointer; padding: 10px 0 2px; font-size: 13.5px; color: var(--text-3); }

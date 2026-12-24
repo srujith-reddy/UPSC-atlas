@@ -4,6 +4,7 @@ import { questionPath } from '../pyqLinks.js'
 import Spinner from '../Spinner.jsx'
 import { loadLesson } from './csatLessons/index.js'
 import { METHODS } from './csatMethods.js'
+import Paper from './Paper.jsx'
 import './csat.css'
 
 // One CSAT question type taught from zero (/prelims/csat/learn/:id): the basics, how to spot which tool a question needs,
@@ -108,15 +109,16 @@ export default function CsatLesson() {
               {b.text?.slice(0, b.table ? 0 : undefined).map((t) => <p key={t}>{t}</p>)}
               {b.table && (
                 <table className="cs-l__table">
-                  <thead><tr><th>Divisible by</th><th>Rule</th></tr></thead>
+                  {b.head && <thead><tr>{b.head.map((h) => <th key={h}>{h}</th>)}</tr></thead>}
                   <tbody>{b.table.map(([n, r]) => <tr key={n}><td>{n}</td><td>{r}</td></tr>)}</tbody>
                 </table>
               )}
               {b.table && b.text?.map((t) => <p key={t}>{t}</p>)}
+              {b.paper && <Paper work={b.paper} small />}
               {b.check && (
                 <details className="cs-l__check">
                   <summary><b>Check yourself:</b> {b.check.q}</summary>
-                  <p>{b.check.a}</p>
+                  {b.check.paper ? <Paper work={b.check.paper} small /> : <p>{b.check.a}</p>}
                 </details>
               )}
             </article>
@@ -152,7 +154,9 @@ export default function CsatLesson() {
               <h3><span>{k + 1}</span>{t.name}</h3>
               <p className="cs-l__when"><b>Use it when:</b> {t.when}</p>
               <ol className="cs__steps">{t.steps.map((s) => <li key={s}>{s}</li>)}</ol>
-              <p className="cs-l__eg"><b>Tiny example:</b> {t.eg}</p>
+              {t.paper ? (
+                <div className="cs-l__egp"><p><b>Tiny example:</b> {t.eg}</p><Paper work={t.paper} small /></div>
+              ) : <p className="cs-l__eg"><b>Tiny example:</b> {t.eg}</p>}
             </article>
           ))}
         </div>
@@ -189,7 +193,13 @@ export default function CsatLesson() {
                   <div className="cs-l__think">
                     <p><b>1. What do you notice?</b> {x.notice}</p>
                     <p><b>2. Which tool?</b> <a href={`#tool-${x.tool}`}>{toolName[x.tool]}</a></p>
-                    <div><b>3. Step by step</b><ol className="cs__steps cs__steps--worked">{x.steps.map((s) => <li key={s}>{s}</li>)}</ol></div>
+                    {x.paper ? (
+                      <div>
+                        <b>3. On your rough sheet</b>
+                        <Paper work={x.paper} />
+                        <details className="cs-l__words"><summary>Explain it in words</summary><ol className="cs__steps cs__steps--worked">{x.steps.map((s) => <li key={s}>{s}</li>)}</ol></details>
+                      </div>
+                    ) : <div><b>3. Step by step</b><ol className="cs__steps cs__steps--worked">{x.steps.map((s) => <li key={s}>{s}</li>)}</ol></div>}
                     <p><b>4. Check:</b> {x.check}</p>
                   </div>
                   <p className="cs__ans">Answer: ({q.answer}) {q.options[LETTER.indexOf(q.answer)]}{path && <> · <Link to={path}>Open this question</Link></>}</p>

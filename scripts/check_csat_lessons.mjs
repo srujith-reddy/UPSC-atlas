@@ -2,6 +2,7 @@
 // and the answer the solution reaches matches it; every tool a question or cue points to exists; the index count is right.
 // Run: node scripts/check_csat_lessons.mjs
 import { readFileSync, readdirSync } from 'node:fs'
+import { walk } from '../src/pages/paperMath.js'
 
 const dir = new URL('../src/pages/csatLessons/', import.meta.url)
 const bank = JSON.parse(readFileSync(new URL('../public/data/pyq/csat.json', import.meta.url), 'utf8'))
@@ -9,6 +10,32 @@ const byId = new Map(bank.questions.map((q) => [q.id, q]))
 const indexSrc = readFileSync(new URL('index.js', dir), 'utf8')
 const counts = Object.fromEntries([...indexSrc.matchAll(/^\s+'?([a-z-]+)'?: (\d+),$/gm)].map((m) => [m[1], Number(m[2])]))
 let bad = 0
+let sums = 0
+const bare = []
+// rough-sheet working: every numeric line must be true (51 × 27 = 1377), sketch distances must match the moves,
+// and the ringed answer must be the lesson's answer
+const SUP = '⁰¹²³⁴⁵⁶⁷⁸⁹'
+const KINDS = ['ans', 'factor', 'lcm', 'hcf', 'div', 'path', 'tree', 'grid', 'col', 'slots', 'clock', 'venn', 'draw']
+const value = (t) => {
+  const e = t.replace(/₹\s?/g, '').replace(/(\d+(?:\.\d+)?)% of /g, '$1/100*').replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹]+/g, (m) => `**${[...m].map((c) => SUP.indexOf(c)).join('')}`).replace(/√(\d+)/g, 'Math.sqrt($1)')
+    .replace(/×/g, '*').replace(/÷/g, '/').replace(/−/g, '-').replace(/,(?=\d)/g, '').trim()
+  try {
+    return /^[\d\s*/+().-]*(Math\.sqrt\(\d+\)[\d\s*/+().-]*)*$/.test(e) && /\d/.test(e) ? Function(`return (${e})`)() : null
+  } catch { return null }
+}
+function checkPaper(id, work, answer) {
+  for (const b of work) {
+    if (b.row) { for (const w of b.row) checkPaper(id, w); continue }
+    if (!Array.isArray(b) && typeof b === 'object' && !Object.keys(b).some((k) => KINDS.includes(k))) fail(id, `unknown working: ${Object.keys(b)}`)
+    const t = Array.isArray(b) ? b[0] : typeof b === 'string' ? b : b.ans
+    if (b.path && /^\d/.test(b.join || '') && Math.abs(walk(b.path).dist - parseFloat(b.join)) > 0.01) fail(id, `sketch says ${b.join}, moves give ${walk(b.path).dist}`)
+    if (!t) continue
+    const line = t.replace(/~~|__|\(\(|\)\)/g, '').replace(/^[^:=]*:\s*/, '').replace(/^.*→/, '').replace(/[✓✗].*$/, '').replace(/\{([^{}/]+)\/([^{}/]+)\}/g, '(($1)/($2))')
+    const sides = line.split('=').map(value)
+    for (let i = 1; i < sides.length; i++) if (sides[i] !== null && sides[i - 1] !== null) { sums++; if (Math.abs(sides[i] - sides[i - 1]) > 1e-6) fail(id, `wrong sum on the sheet: ${t}`) }
+  }
+  if (answer && !work.some((b) => b.ans?.startsWith(`(${answer})`))) fail(id, `the sheet does not end at (${answer})`)
+}
 const fail = (id, msg) => { bad++; console.log(`  ✗ ${id}: ${msg}`) }
 for (const f of readdirSync(dir).filter((f) => f.endsWith('.js') && f !== 'index.js').sort()) {
   const id = f.slice(0, -3)
@@ -17,6 +44,9 @@ for (const f of readdirSync(dir).filter((f) => f.endsWith('.js') && f !== 'index
   console.log(`${id}: ${l.basics.length} basics, ${l.spot.cues.length} cues, ${l.tools.length} tools, ${l.ladder.length} PYQs, ${l.traps.length} traps`)
   if (counts[id] !== l.ladder.length) fail(id, `index says ${counts[id]} PYQs, lesson has ${l.ladder.length}`)
   for (const [, , t] of l.spot.cues) if (!tools.has(t)) fail(id, `cue points to missing tool ${t}`)
+  for (const b of l.basics) { if (b.paper) checkPaper(b.h, b.paper); if (b.check?.paper) checkPaper(b.h, b.check.paper) }
+  for (const t of l.tools) if (!t.paper) bare.push(`${id} tool ${t.id}`)
+  for (const t of l.tools) if (t.paper) checkPaper(t.id, t.paper)
   const seen = new Set()
   for (const x of l.ladder) {
     const q = byId.get(x.id)
@@ -27,7 +57,11 @@ for (const f of readdirSync(dir).filter((f) => f.endsWith('.js') && f !== 'index
     if (!['official', 'provisional'].includes(q.answer_src)) fail(id, `${x.id} key is ${q.answer_src}`)
     if (x.answer !== q.answer) fail(id, `${x.id} solution reaches (${x.answer}), key says (${q.answer})`)
     if (q.img) fail(id, `${x.id} needs a figure`)
+    if (!x.paper) bare.push(x.id)
+    if (x.paper) checkPaper(x.id, x.paper, x.answer)
   }
 }
+if (bare.length) console.log(`without a rough sheet (${bare.length}): ${bare.slice(0, 12).join(', ')}`)
+console.log(`${sums} sums on rough sheets checked`)
 console.log(bad ? `${bad} problem(s)` : 'all ok')
 process.exit(bad ? 1 : 0)
