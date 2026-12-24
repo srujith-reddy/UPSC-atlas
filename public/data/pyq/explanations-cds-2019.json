@@ -1,0 +1,44 @@
+{
+  "cds-gs-2019-1-cav-051": [
+    "Count regions of electron density around the central atom. A multiple bond counts as one region. Methane has four bonds, formaldehyde has three regions and hydrogen cyanide has two. Ammonia has four regions but one is a lone pair, leaving three atoms in a pyramid.",
+    "The keyed pairs are CH₄ → Tetrahedral · HCHO → Trigonal planar · HCN → Linear · NH₃ → Trigonal pyramidal.",
+    "Option A mismatches HCHO → Linear · HCN → Trigonal planar.",
+    "Option B mismatches CH₄ → Linear · HCHO → Trigonal pyramidal · HCN → Trigonal planar · NH₃ → Tetrahedral.",
+    "Option C mismatches CH₄ → Trigonal planar · HCHO → Tetrahedral · HCN → Trigonal pyramidal · NH₃ → Linear."
+  ],
+  "cds-gs-2019-1-cav-074": [
+    "Detroit grew around the American automobile industry. Antwerp developed a specialist diamond trading and processing district. Tokyo Bay’s coastal yards suit ship construction. Harbin belongs to northeast China’s heavy industrial belt. These are historical associations rather than exclusive industries.",
+    "The keyed pairs are Detroit → Motorcar · Antwerp → Diamond cutting · Tokyo → Shipbuilding · Harbin → Steel.",
+    "Option A mismatches Detroit → Steel · Antwerp → Shipbuilding · Tokyo → Diamond cutting · Harbin → Motorcar.",
+    "Option B mismatches Detroit → Steel · Harbin → Motorcar.",
+    "Option D mismatches Tokyo → Steel · Harbin → Shipbuilding."
+  ],
+  "cds-gs-2019-1-cav-097": [
+    "Identify the process that made the basin. A meteorite impact excavated Lonar in basalt. Ice shaped Gangabal below Harmukh. A cut-off river bend produced the oxbow at Purbasthali. The classification used here associates the Bhimtal depression with crustal movement.",
+    "The keyed pairs are Tectonic → Bhimtal Lake · Crater → Lonar Lake · Glacial → Gangabal Lake · Fluvial → Purbasthali Lake.",
+    "Option B mismatches Crater → Gangabal Lake · Glacial → Lonar Lake.",
+    "Option C mismatches Tectonic → Purbasthali Lake · Fluvial → Bhimtal Lake.",
+    "Option D mismatches Tectonic → Purbasthali Lake · Crater → Gangabal Lake · Glacial → Lonar Lake · Fluvial → Bhimtal Lake."
+  ],
+  "cds-gs-2019-1-cav-109": [
+    "Distinguish scale and subject. Bandyopadhyay surveys modern India over centuries. Gopal’s multi-volume work follows Nehru’s life. Hardiman examines Gandhi’s continuing significance. Pandey narrows the focus to Congress organisation and politics in one province between the wars.",
+    "The keyed pairs are Sekhar Bandyopadhyay → From Plassey to Partition: A History of Modern India · Sarvepalli Gopal → Jawaharlal Nehru: A Biography, Vol-I, 1889-1947 · David Hardiman → Gandhi in His Time and Ours · Gyanendra Pandey → The Ascendancy of the Congress in Uttar Pradesh, 1926-1934.",
+    "Option A mismatches Sarvepalli Gopal → Gandhi in His Time and Ours · David Hardiman → Jawaharlal Nehru: A Biography, Vol-I, 1889-1947.",
+    "Option C mismatches Sekhar Bandyopadhyay → The Ascendancy of the Congress in Uttar Pradesh, 1926-1934 · Gyanendra Pandey → From Plassey to Partition: A History of Modern India.",
+    "Option D mismatches Sekhar Bandyopadhyay → The Ascendancy of the Congress in Uttar Pradesh, 1926-1934 · Sarvepalli Gopal → Gandhi in His Time and Ours · David Hardiman → Jawaharlal Nehru: A Biography, Vol-I, 1889-1947 · Gyanendra Pandey → From Plassey to Partition: A History of Modern India."
+  ],
+  "cds-gs-2019-2-cav-066": [
+    "Anamudi rises in Kerala’s high Western Ghats. Doddabetta overlooks Ooty. Dhupgarh stands near Pachmarhi in central India, and Guru Shikhar rises above Mount Abu in Rajasthan. These last two landmarks separate the central and northwestern ranges.",
+    "The keyed pairs are Anaimudi → Annamalai · Doddabetta → Nilgiri · Dhupgarh → Satpura · Guru Shikhar → Aravalli.",
+    "Option A mismatches Anaimudi → Aravalli · Doddabetta → Satpura · Dhupgarh → Nilgiri · Guru Shikhar → Annamalai.",
+    "Option B mismatches Anaimudi → Aravalli · Guru Shikhar → Annamalai.",
+    "Option D mismatches Doddabetta → Satpura · Dhupgarh → Nilgiri."
+  ],
+  "cds-gs-2019-2-cav-103": [
+    "The name Vertisol hints at turning soil. Expanding clay swells when wet and cracks as it dries. Histosols accumulate partly decomposed plant material. Oxisols are deeply weathered and oxide-rich, whereas young Entisols show little development of diagnostic horizons.",
+    "The keyed pairs are Oxisols → Very old and highly weathered · Vertisols → Rich in clay content and highly basic · Histosols → Very rich in organic matter · Entisols → Soil lacking horizons.",
+    "Option A mismatches Vertisols → Very rich in organic matter · Histosols → Rich in clay content and highly basic.",
+    "Option C mismatches Oxisols → Soil lacking horizons · Vertisols → Very rich in organic matter · Histosols → Rich in clay content and highly basic · Entisols → Very old and highly weathered.",
+    "Option D mismatches Oxisols → Soil lacking horizons · Entisols → Very old and highly weathered."
+  ]
+}
