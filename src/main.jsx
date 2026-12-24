@@ -6,6 +6,7 @@ import './styles.css'
 import App from './App.jsx'
 import { AccountProvider } from './AccountContext.jsx'
 import ErrorPage, { reloadOnce } from './ErrorPage.jsx'
+import SiteAnalytics from './SiteAnalytics.jsx'
 
 // after a deploy, an open tab may ask for page files that are gone: reload once to get the new version
 window.addEventListener('vite:preloadError', (e) => { if (reloadOnce()) e.preventDefault() })
@@ -15,5 +16,6 @@ const router = createBrowserRouter([{ path: '*', element: <AccountProvider><App 
 createRoot(document.getElementById('root')).render(
   <React.StrictMode>
     <RouterProvider router={router} />
+    <SiteAnalytics />
   </React.StrictMode>,
 )
