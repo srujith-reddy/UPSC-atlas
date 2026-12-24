@@ -101,7 +101,7 @@ export default function CsatLesson() {
       {/* ---------------------------------------------------------- level 0 */}
       <section className="cs__sec" id="level-0">
         <h2 className="cs__h2"><span className="cs-l__lv">Level 0</span>The basics, from zero</h2>
-        <p className="cs__sub">Everything the questions assume you know. If you already know a part, try its check and move on.</p>
+        <p className="cs__sub">Learn these basics first. Already know a topic? Answer its “Check yourself” question. If you get it right, skip to the next topic.</p>
         <div className="cs-l__basics">
           {lesson.basics.map((b) => (
             <article key={b.h} className="cs-l__block">
