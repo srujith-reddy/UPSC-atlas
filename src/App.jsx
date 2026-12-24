@@ -67,6 +67,15 @@ export default function App() {
   const [menu, setMenu] = useState(false)
   const [shutMenu, setShutMenu] = useState(null)
   useEffect(() => { setMenu(false) }, [live.location])
+  // Home: at the very top the bar is clear, so the hero's light starts behind it; it turns to glass on scroll
+  const [atTop, setAtTop] = useState(true)
+  useEffect(() => {
+    if (pathname !== '/') return
+    const onScroll = () => setAtTop(window.scrollY < 12)
+    onScroll()
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => window.removeEventListener('scroll', onScroll)
+  }, [pathname])
   useEffect(() => {
     if (!menu) return
     const onKey = (e) => { if (e.key === 'Escape') setMenu(false) }
@@ -82,19 +91,21 @@ export default function App() {
     <div className={`app ${fullBleed ? 'app--full' : ''}`}>
       <a href="#main" className="skip" onClick={(e) => { e.preventDefault(); document.getElementById('main')?.focus() }}>Skip to the page</a>
       {shown !== live && <div className="going" role="progressbar" aria-label="Loading the page" />}
-      <header className="topbar">
+      <header className={`topbar${pathname === '/' && atTop && !menu ? ' is-clear' : ''}`}>
         <NavLink to="/" className="brand">
           <span className="brand__mark" aria-hidden>
             <svg viewBox="0 0 32 32" width="22" height="22"><path d="M7 24 L16 7 L25 24 Z" fill="currentColor" /></svg>
           </span>
           <span className="brand__name">UPSCAtlas</span>
         </NavLink>
-        <nav className="topnav">
+        <nav className="topnav" aria-label="Site">
+          <div className="topnav__links">
           {NAV.map((n) => n.items ? (
             // hover or keyboard focus opens a list of the section's pages; it shuts after a pick until the pointer leaves
             <div key={n.to} className={`topnav__item${shutMenu === n.to ? ' is-shut' : ''}`} onMouseLeave={() => setShutMenu(null)}>
               <NavLink to={n.to} className={({ isActive }) => `topnav__link ${isActive ? 'is-active' : ''}`} aria-haspopup="true">
                 {n.label}
+                <svg className="topnav__chev" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="m6 9 6 6 6-6" /></svg>
               </NavLink>
               <div className="topnav__drop" role="menu" aria-label={n.label}>
                 {n.items.map(([to, label, note]) => (
@@ -110,6 +121,8 @@ export default function App() {
               {n.label}
             </NavLink>
           ))}
+          </div>
+          <div className="topnav__tools">
           {focusable && <FocusButton on={focus} toggle={toggleFocus} />}
           <button type="button" className="theme-switch search-switch" onClick={() => window.dispatchEvent(new Event('commandbar:open'))}
             aria-label="Search the site" title="Search · Ctrl+Space">
@@ -120,6 +133,7 @@ export default function App() {
             ? <><span className="topnav__avatar" aria-hidden>{(user.name || user.email || '?').trim()[0].toUpperCase()}</span><span className="topnav__long">My progress</span><span className="topnav__short">Progress</span></>
             : 'Sign in'}</Link>
           <MenuButton open={menu} toggle={() => setMenu((m) => !m)} />
+          </div>
         </nav>
         {menu && <PhoneMenu pathname={live.location.pathname} search={search} user={user} close={() => setMenu(false)} />}
       </header>
