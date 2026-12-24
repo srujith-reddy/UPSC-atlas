@@ -60,7 +60,7 @@ export default function PolityPractice() {
       <header className="px-head">
         <p className="eyebrow"><Link to="/prelims/practice">Practice</Link>{run && <> · Polity Recall</>}</p>
         {!run && <h1 className="display">Polity Recall</h1>}
-        {!run && <p className="lede">Every Article, all 106 Amendments, the Parts, the Schedules and the Preamble. Catch the right
+        {!run && <p className="lede">Every Article, all 107 Amendments, the Parts, the Schedules and the Preamble. Catch the right
           bubble before it lands; the wrong ones are the neighbouring provisions people actually confuse.</p>}
       </header>
 

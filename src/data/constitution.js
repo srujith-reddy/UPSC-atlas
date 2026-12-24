@@ -440,7 +440,7 @@ export const PARTS = [
     ['332A', 'Reservation of seats for women in the Legislative Assemblies of the States'],
     ['333', 'Representation of the Anglo-Indian community in the Legislative Assemblies of the States'],
     ['334', 'Reservation of seats and special representation to cease after a certain period'],
-    ['334A', 'Reservation of seats for women to take effect (after the delimitation following the next census)'],
+    ['334A', 'Reservation of seats for women to take effect (after the first delimitation under the 107th Amendment, 2026)'],
     ['335', 'Claims of SCs and STs to services and posts'],
     ['336', 'Special provision for the Anglo-Indian community in certain services'],
     ['337', 'Special provision with respect to educational grants for the benefit of the Anglo-Indian community'],
@@ -626,6 +626,7 @@ export const AMENDMENTS = [
   [104, 2020, 'Extended SC and ST seat reservation to 2030 and ended the nomination of Anglo-Indians'],
   [105, 2021, 'Restored the power of States to prepare their own lists of socially and educationally backward classes'],
   [106, 2023, 'Reserved one-third of seats for women in the Lok Sabha, State Assemblies and the Delhi Assembly'],
+  [107, 2026, 'Raised the maximum strength of the Lok Sabha to 850 and of an Assembly to 650, and moved the freeze on seats to 2051'],
 ]
 
 // What each Amendment Act changed, one provision per line, for Acts that did more than one thing.
@@ -807,7 +808,14 @@ export const AMENDMENT_PROVISIONS = {
   ],
   106: [
     'Reserved one-third of seats in the Lok Sabha, State Assemblies and the Delhi Assembly for women, including seats reserved for SCs and STs (Articles 239AA, 330A and 332A)',
-    'Made the women’s reservation take effect after the delimitation that follows the next census, for 15 years',
+    'Made the women’s reservation take effect after the delimitation that follows the next census, for 15 years (this timing was changed by the 107th Amendment)',
+  ],
+  107: [
+    'Raised the maximum strength of the Lok Sabha to 850: 815 from the States and 35 from the Union territories (Article 81)',
+    'Raised the maximum strength of a State Assembly from 500 to 650 (Article 170)',
+    'Moved the freeze on the readjustment of seats from the first census after 2026 to the year 2051 (Articles 55, 81, 82 and 170)',
+    'Named Jammu and Kashmir, with Delhi and Puducherry, in the Explanation to Article 54 on the election of the President',
+    'Made the women’s reservation begin after the first delimitation under this Act, with a 50 per cent rise in seats (new Article 334A)',
   ],
 }
 

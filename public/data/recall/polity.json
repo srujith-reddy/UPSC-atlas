@@ -11762,12 +11762,12 @@
             {
               "id": "POL-C17-004",
               "question": "Who are the members of the electoral college for the President?",
-              "answer": "• Elected members of both Houses of Parliament.\n• Elected members of the state legislative assemblies.\n• Elected members of the legislative assemblies of Delhi and Puducherry."
+              "answer": "• Elected members of both Houses of Parliament.\n• Elected members of the state legislative assemblies.\n• Elected members of the legislative assemblies of Delhi, Puducherry and J&K (Explanation to Article 54, as replaced by the 107th Amendment, 2026)."
             },
             {
               "id": "POL-C17-005",
               "question": "When were Delhi and Puducherry MLAs added to the electoral college, and what about the UT of J&K?",
-              "answer": "• By the 70th Amendment Act, 1992, effective from 1 June 1995.\n• The J&K Reorganisation Act, 2019 includes elected members of the UT of Jammu and Kashmir's assembly."
+              "answer": "• By the 70th Amendment Act, 1992, effective from 1 June 1995.\n• J&K was included by the J&K Reorganisation Act, 2019, and is now named in the Explanation to Article 54 itself (107th Amendment, 2026)."
             },
             {
               "id": "POL-C17-006",
@@ -11797,7 +11797,7 @@
             {
               "id": "POL-C17-011",
               "question": "Which census population is used for vote values, and until when?",
-              "answer": "The 1971 census, until figures of the first census after 2026 are published (84th Amendment, 2001)."
+              "answer": "• The 1971 census, until the year 2051 (107th Amendment, 2026).\n• Earlier the limit was the first census after 2026 (84th Amendment, 2001)."
             },
             {
               "id": "POL-C17-012",
@@ -14358,12 +14358,12 @@
             {
               "id": "POL-C22-021",
               "question": "What is the maximum strength of the Lok Sabha under the Constitution?",
-              "answer": "550 elected members: 530 from states and 20 from UTs (it was 552, including two Anglo-Indian nominees)."
+              "answer": "• 850 elected members: 815 from states and 35 from UTs (107th Amendment, 2026).\n• Before that it was 550: 530 from states and 20 from UTs."
             },
             {
               "id": "POL-C22-022",
               "question": "What is the present strength of the Lok Sabha?",
-              "answer": "543: 530 from states and 13 from UTs."
+              "answer": "• 543: 530 from states and 13 from UTs.\n• It stays so until the present House is dissolved, even though the maximum is now 850."
             },
             {
               "id": "POL-C22-023",
@@ -14400,7 +14400,7 @@
             {
               "id": "POL-C22-462",
               "question": "Compare the composition of the Rajya Sabha and the Lok Sabha.",
-              "answer": "• Rajya Sabha: maximum 250 (238 elected by state and UT legislatures, 12 nominated); now 245.\n• Lok Sabha: maximum 550 elected (530 states, 20 UTs); now 543; the two Anglo-Indian nominations ended with the 104th Amendment.",
+              "answer": "• Rajya Sabha: maximum 250 (238 elected by state and UT legislatures, 12 nominated); now 245.\n• Lok Sabha: maximum 850 elected (815 states, 35 UTs) after the 107th Amendment, 2026; now 543. The two Anglo-Indian nominations ended with the 104th Amendment.",
               "level": "apply"
             },
             {
@@ -14458,7 +14458,7 @@
             {
               "id": "POL-C22-036",
               "question": "What did the 84th Amendment (2001) do?",
-              "answer": "• Extended the freeze to 2026.\n• Allowed readjustment and rationalisation of constituency boundaries on the 1991 census."
+              "answer": "• Extended the freeze to the first census after 2026 (the 107th Amendment, 2026, has since moved it to 2051).\n• Allowed readjustment and rationalisation of constituency boundaries on the 1991 census."
             },
             {
               "id": "POL-C22-037",
@@ -14493,7 +14493,7 @@
             {
               "id": "POL-C22-043",
               "question": "What does the 106th Amendment (2023) provide on women's reservation?",
-              "answer": "• One-third of seats reserved for women in the Lok Sabha, state assemblies and the Delhi assembly, including within SC/ST seats.\n• Takes effect after delimitation following the next census, for 15 years."
+              "answer": "• One-third of seats reserved for women in the Lok Sabha, state assemblies and the Delhi assembly, including within SC/ST seats.\n• As first written, it waited for a delimitation after the next census. The 107th Amendment (2026) replaced Article 334A: it now starts after the first delimitation under that Act.\n• It ends 15 years after the start of the 106th Amendment, unless Parliament extends it by law."
             },
             {
               "id": "POL-C22-044",
@@ -14538,8 +14538,8 @@
             },
             {
               "id": "POL-C22-464",
-              "question": "Consider the following statements about Lok Sabha seats:\n1. Seats are allotted to states by the 1971 census until after 2026.\n2. Constituency boundaries were last redrawn on the 2001 census.\n3. Seats reserved for SCs and STs were re-worked on the 2001 census.\nWhich are correct?",
-              "answer": "• All three (84th and 87th Amendments).",
+              "question": "Consider the following statements about Lok Sabha seats:\n1. Seats are allotted to states by the 1971 census even after the 107th Amendment (2026).\n2. Constituency boundaries were last redrawn on the 2001 census.\n3. Seats reserved for SCs and STs were re-worked on the 2001 census.\nWhich are correct?",
+              "answer": "• 2 and 3 only.\n• Statement 1 was true until December 2026. The 107th Amendment replaced the census-of-1971 rule with a 50 per cent rise in the seats of each state (Article 334A), and set the next readjustment after 2051.",
               "level": "apply"
             }
           ]
@@ -21548,7 +21548,7 @@
             {
               "id": "POL-C33-019",
               "question": "What are the maximum and minimum strengths of an assembly?",
-              "answer": "Maximum 500, minimum 60, according to the state's population."
+              "answer": "• Maximum 650, minimum 60, according to the state’s population.\n• The maximum was 500 before the 107th Amendment, 2026."
             },
             {
               "id": "POL-C33-020",
@@ -21588,7 +21588,7 @@
             {
               "id": "POL-C33-027",
               "question": "What did the 84th Amendment (2001) do?",
-              "answer": "• Extended the freeze until 2026, to encourage population control.\n• Allowed readjustment and rationalisation of constituencies on the 1991 census."
+              "answer": "• Extended the freeze until the first census after 2026, to encourage population control (now 2051, by the 107th Amendment).\n• Allowed readjustment and rationalisation of constituencies on the 1991 census."
             },
             {
               "id": "POL-C33-028",
@@ -35846,7 +35846,7 @@
             {
               "id": "POL-C68-023",
               "question": "Which census is used for seat calculations?",
-              "answer": "The last published census; the 2001 census, until figures of the first census after 2026 are published."
+              "answer": "• The latest census published when the 107th Amendment began (12 December 2026), that is, the 2011 census. This holds until 2051.\n• Before that it was the 2001 census."
             },
             {
               "id": "POL-C68-024",
@@ -35911,7 +35911,7 @@
             {
               "id": "POL-C68-036",
               "question": "When does women's reservation take effect?",
-              "answer": "After delimitation based on the first census taken after the Act's commencement."
+              "answer": "After the first delimitation done under the 107th Amendment, 2026. For this, the seats of each state and UT in the Lok Sabha and the assemblies rise by 50 per cent."
             },
             {
               "id": "POL-C68-037",
@@ -35934,7 +35934,7 @@
             {
               "id": "POL-C68-077",
               "question": "Compare the 104th and 106th Amendments.",
-              "answer": "• 104th (2019): SC/ST reservation to 2030; ended Anglo-Indian nomination.\n• 106th (2023): one-third of seats for women in the Lok Sabha and assemblies, including within SC/ST seats; after the next delimitation.",
+              "answer": "• 104th (2019): SC/ST reservation to 2030; ended Anglo-Indian nomination.\n• 106th (2023): one-third of seats for women in the Lok Sabha and assemblies, including within SC/ST seats; starts after the first delimitation under the 107th Amendment, 2026.",
               "level": "apply"
             }
           ]
@@ -36839,17 +36839,17 @@
             {
               "id": "POL-C72-026",
               "question": "Did it change the total seats per state?",
-              "answer": "No; totals stay frozen on the 1971 census."
+              "answer": "• No; totals stayed on the 1971 census.\n• This changed only with the 107th Amendment, 2026, which raises them by 50 per cent."
             },
             {
               "id": "POL-C72-027",
               "question": "Which amendments froze seats and switched boundaries to the 2001 census?",
-              "answer": "• 84th: froze seat totals until the first census after 2026.\n• 87th: based boundary readjustment on the 2001 census."
+              "answer": "• 84th: froze seat totals until the first census after 2026 (moved to 2051 by the 107th, 2026).\n• 87th: based boundary readjustment on the 2001 census."
             },
             {
               "id": "POL-C72-028",
               "question": "Does the year 2026 itself end the freeze?",
-              "answer": "No; it ends on publication of figures of the first census after 2026."
+              "answer": "No. The 107th Amendment (2026) moved the end of the freeze to the year 2051, with one delimitation in between that adds 50 per cent to every state’s seats."
             },
             {
               "id": "POL-C72-029",
@@ -36894,19 +36894,19 @@
             {
               "id": "POL-C72-037",
               "question": "After the 2002 Delimitation Act, which changed: the number of Lok Sabha seats per state, the boundaries of constituencies, or the number of SC/ST reserved seats?",
-              "answer": "• Boundaries changed (based on the 2001 census).\n• SC/ST reserved seats were re-fixed on the 2001 census.\n• The number of seats per state did not change; it stays frozen on the 1971 census until the first census after 2026 (84th Amendment, 2001).",
+              "answer": "• Boundaries changed (based on the 2001 census).\n• SC/ST reserved seats were re-fixed on the 2001 census.\n• The number of seats per state did not change; it stayed frozen on the 1971 census (84th Amendment, 2001) until the 107th Amendment, 2026.",
               "level": "apply"
             },
             {
               "id": "POL-C72-092",
               "question": "Consider the following statements about the Delimitation Act, 2002:\n1. It redrew constituencies on the 2001 census.\n2. It changed the number of Lok Sabha seats of each state.\n3. Its orders cannot be challenged in court.\nWhich are correct?",
-              "answer": "• 1 and 3 only.\n• Seat totals stay frozen on the 1971 census until the first census after 2026.",
+              "answer": "• 1 and 3 only.\n• Under the 2002 Act, seat totals stayed frozen on the 1971 census.",
               "level": "apply"
             },
             {
               "id": "POL-C72-093",
               "question": "Match the amendment with its effect: (a) 42nd; (b) 84th; (c) 87th.",
-              "answer": "• (a) Froze seat allocation on the 1971 census until 2000.\n• (b) Extended the freeze till the first census after 2026; allowed readjustment on the 1991 census.\n• (c) Based readjustment of constituencies on the 2001 census.",
+              "answer": "• (a) Froze seat allocation on the 1971 census until 2000.\n• (b) Extended the freeze till the first census after 2026; allowed readjustment on the 1991 census.\n• (c) Based readjustment of constituencies on the 2001 census.\n• The 107th Amendment (2026) later moved the freeze to 2051.",
               "level": "apply"
             }
           ]

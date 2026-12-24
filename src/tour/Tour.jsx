@@ -28,7 +28,7 @@ const STEPS = [
   { target: nav('/essentials'), title: 'India & World Atlas', icon: '🗺️', to: '/essentials/maps/india',
     text: 'Interactive maps with layers for states, rivers, passes, national parks, tiger reserves, Ramsar and UNESCO sites, seas, straits and HQs. Tap any place for exam-ready notes.' },
   { target: nav('/prelims'), title: 'Practice games', icon: '🎮', to: '/prelims/practice',
-    text: 'Map games for India and the World: identify, locate, pick the state or type the name, against the clock. Polity Recall drills every Article, all 106 Amendments, the Parts and the Schedules. Each answer is marked straight away.' },
+    text: 'Map games for India and the World: identify, locate, pick the state or type the name, against the clock. Polity Recall drills every Article, all 107 Amendments, the Parts and the Schedules. Each answer is marked straight away.' },
   { target: nav('/essentials'), title: 'Timelines', icon: '⏳', to: '/essentials/timeline',
     text: 'Ancient & Medieval India with kingdom maps, Modern India from 1498 to 1950 year by year, and every environment summit, treaty and COP from 1945 to COP31. Use Focus mode to hide the top bar while you read.' },
   { target: nav('/essentials'), title: 'Defence technology', icon: '🛡️', to: '/essentials/defence',

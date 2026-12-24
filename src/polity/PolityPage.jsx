@@ -1,6 +1,6 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
-import { questionPath } from '../pyqLinks.js'
+import { Check, Pyqs, Test, Topics } from '../essentials-parts.jsx'
 import { ACTORS, GROUPS, MAJORITY, PROCESSES, REMOVALS, USED_FOR, VOTES } from './data.js'
 import '../economy/economy.css'
 import './polity.css'
@@ -32,66 +32,6 @@ const ICON = {
 const NOTE = /^(If |Even |Without |A |There |Things |The President can )/
 const Icon = ({ who }) => <svg viewBox="0 0 24 24" aria-hidden="true"><path d={ICON[who]} /></svg>
 
-function Pyqs({ ids }) {
-  if (!ids.length) return null
-  return (
-    <p className="ec-pyq"><span>Asked in</span>
-      {ids.map((id) => <Link key={id} to={questionPath(id)}>UPSC {id.slice(0, 4)}, Q{Number(id.slice(-3))}</Link>)}
-    </p>
-  )
-}
-
-function TrueFalse({ onPick }) {
-  return (
-    <div className="ec-guess po-tf" role="group" aria-label="True or false?">
-      {[true, false].map((v) => <button key={String(v)} type="button" onClick={() => onPick(v)}>{v ? 'True' : 'False'}</button>)}
-    </div>
-  )
-}
-
-const Verdict = ({ pick, line: [, answer, why] }) => (
-  <p><b className={pick === answer ? 'is-right' : 'is-wrong'}>{pick === answer ? 'Right.' : 'Not right.'} It is {answer ? 'true' : 'false'}.</b> {why}</p>
-)
-
-function Topics({ now, best, onPick }) {
-  return GROUPS.map(([id, label]) => (
-    <div key={id} className="ec-group">
-      <h3>{label}</h3>
-      {PROCESSES.filter((x) => x.group === id).map((x) => (
-        <button key={x.id} type="button" aria-current={x.id === now ? 'true' : undefined} onClick={() => onPick(x.id)}>
-          <span>{x.name}</span>
-          {best[x.id] != null && <small className={best[x.id] === x.check.length ? 'is-right' : ''} aria-label={`Best score ${best[x.id]} of ${x.check.length}`}>{best[x.id]}/{x.check.length}</small>}
-        </button>
-      ))}
-    </div>
-  ))
-}
-
-function Check({ p, onScore }) {
-  const [picks, setPicks] = useState({})
-  const n = p.check.length
-  const pick = (i, v) => {
-    const next = { ...picks, [i]: v }
-    setPicks(next)
-    if (Object.keys(next).length === n) onScore(p.check.filter((c, k) => c[1] === next[k]).length)
-  }
-  const done = Object.keys(picks).length === n
-  return (
-    <section className="po-check">
-      <h3>Check yourself</h3>
-      <ol>
-        {p.check.map((line, i) => (
-          <li key={line[0]} aria-live="polite">
-            <strong>{line[0]}</strong>
-            {picks[i] == null ? <TrueFalse onPick={(v) => pick(i, v)} /> : <Verdict pick={picks[i]} line={line} />}
-          </li>
-        ))}
-      </ol>
-      {done && <p className="ec-score"><b>{p.check.filter((c, k) => c[1] === picks[k]).length} of {n} right.</b><button type="button" className="ec-link" onClick={() => setPicks({})}>Try again</button></p>}
-    </section>
-  )
-}
-
 function Learn({ p, go, best, onScore, real, setReal }) {
   const card = useRef(null)
   const sheet = useRef(null)
@@ -114,7 +54,7 @@ function Learn({ p, go, best, onScore, real, setReal }) {
     <div className="ec-main">
       <aside className="ec-list" ref={list} aria-label="All processes">
         <p className="ec-tried">{tried ? `You checked ${tried} of ${PROCESSES.length}` : `${PROCESSES.length} processes`}<span><i style={{ width: `${(tried / PROCESSES.length) * 100}%` }} /></span></p>
-        <Topics now={p.id} best={best} onPick={open} />
+        <Topics groups={GROUPS} items={PROCESSES} now={p.id} best={best} onPick={open} />
       </aside>
 
       <article className="ec-chain" ref={card}>
@@ -163,7 +103,7 @@ function Learn({ p, go, best, onScore, real, setReal }) {
       <dialog ref={sheet} className="ec-sheet" aria-label="All processes" onClick={(e) => { if (e.target === sheet.current) sheet.current.close() }}>
         <div>
           <p className="ec-sheet__top"><b>Pick a process</b><button type="button" onClick={() => sheet.current.close()}>Close</button></p>
-          <Topics now={p.id} best={best} onPick={open} />
+          <Topics groups={GROUPS} items={PROCESSES} now={p.id} best={best} onPick={open} />
         </div>
       </dialog>
     </div>
@@ -253,54 +193,6 @@ function Removal() {
   )
 }
 
-const ROUND = 10
-// ten statements, each from a different process
-const newRound = () => PROCESSES.map((p) => [Math.random(), p]).sort((a, b) => a[0] - b[0]).slice(0, ROUND)
-  .map(([, p]) => ({ p, line: p.check[Math.floor(Math.random() * p.check.length)] }))
-
-function Test({ onOpen }) {
-  const [round, setRound] = useState(newRound)
-  const [picks, setPicks] = useState([])
-  const [at, setAt] = useState(0)
-  const go = useRef(null)
-  const answered = picks.length > at
-  useEffect(() => { if (answered) go.current?.focus({ preventScroll: true }) }, [answered])
-  const ok = (i) => picks[i] === round[i].line[1]
-  const missed = useMemo(() => round.filter((x, i) => i < picks.length && picks[i] !== x.line[1]), [round, picks])
-  const bar = <div className="ec-bar" aria-hidden>{round.map((_, i) => <i key={i} className={i < picks.length ? (ok(i) ? 'is-ok' : 'is-no') : i === at ? 'is-now' : ''} />)}</div>
-  if (at === ROUND) {
-    return (
-      <div className="ec-test">
-        {bar}
-        <h2>{ROUND - missed.length} of {ROUND}</h2>
-        <p>{missed.length ? 'Look at these again. Each one opens its full process.' : 'All right. You know how it works.'}</p>
-        {missed.map(({ p, line }) => (
-          <button key={p.id} type="button" className="ec-miss" onClick={() => onOpen(p.id)}><span><small>{p.name}</small>{line[0]}</span><em>Open →</em></button>
-        ))}
-        <button type="button" className="ec-next" onClick={() => { setRound(newRound()); setPicks([]); setAt(0) }}>Ten new statements</button>
-      </div>
-    )
-  }
-  const { p, line } = round[at]
-  return (
-    <div className="ec-test">
-      {bar}
-      <small>Statement {at + 1} of {ROUND} · {p.name}</small>
-      <h2>True or false?</h2>
-      <div key={at} className="ec-ask" aria-live="polite">
-        <strong>{line[0]}</strong>
-        {answered ? <Verdict pick={picks[at]} line={line} /> : <TrueFalse onPick={(x) => setPicks([...picks, x])} />}
-      </div>
-      {answered && (
-        <div className="ec-test__go">
-          <button ref={go} type="button" className="ec-next" onClick={() => setAt(at + 1)}>{at + 1 === ROUND ? 'See the score' : 'Next statement'}</button>
-          <button type="button" className="ec-link" onClick={() => onOpen(p.id)}>See the whole process</button>
-        </div>
-      )}
-    </div>
-  )
-}
-
 export default function PolityPage() {
   const [params, setParams] = useSearchParams()
   const [real, setReal] = useState(true)
@@ -338,7 +230,7 @@ export default function PolityPage() {
       </>)}
       {panel('votes', <Votes />)}
       {panel('removal', <Removal />)}
-      {panel('test', <Test onOpen={(id) => { setFromTest(true); go({ p: id }) }} />)}
+      {panel('test', <Test items={PROCESSES} word="process" onOpen={(id) => { setFromTest(true); go({ p: id }) }} />)}
     </div>
   )
 }

@@ -34,6 +34,7 @@
     '/essentials/defence': 'Defence Technology for UPSC Prelims',
     '/essentials/economy': 'Economy Cause and Effect for UPSC Prelims',
     '/essentials/polity': 'Polity: How It Works, for UPSC Prelims',
+    '/essentials/science': 'Science and Tech: How It Works, for UPSC Prelims',
     '/essentials/look-alikes': 'Look-alikes: Confusing Terms for UPSC Prelims',
   }
 

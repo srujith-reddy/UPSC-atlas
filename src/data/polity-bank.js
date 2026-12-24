@@ -7,7 +7,7 @@ import { AMENDMENTS, AMENDMENT_PROVISIONS, PARTS, PART_LIST, PREAMBLE, SCHEDULES
 
 const ARTICLE = { label: 'Article', ask: 'Which Article provides for this?', reverse: (a) => `Article ${a} deals with` }
 
-const amendmentChapters = [[1, 25], [26, 50], [51, 75], [76, 106]].map(([from, to]) => [
+const amendmentChapters = [[1, 25], [26, 50], [51, 75], [76, 107]].map(([from, to]) => [
   `am-${from}`, `Amendments ${ordinal(from)}–${ordinal(to)}`, `${AMENDMENTS.find(([n]) => n === from)[1]}–${AMENDMENTS.find(([n]) => n === to)[1]}`,
   // one item per change the Act made: the 42nd alone is asked about nineteen of them
   AMENDMENTS.filter(([n]) => n >= from && n <= to)
@@ -20,7 +20,7 @@ export const POLITY_MODULES = [
     chapters: PARTS,
   },
   {
-    id: 'amendments', name: 'Amendments', blurb: 'All 106 Amendment Acts, with each change an Act made asked on its own.',
+    id: 'amendments', name: 'Amendments', blurb: 'All 107 Amendment Acts, with each change an Act made asked on its own.',
     label: '', ask: 'Which Amendment did this?', reverse: (a) => `The ${a} Amendment Act`,
     chapters: amendmentChapters,
   },
