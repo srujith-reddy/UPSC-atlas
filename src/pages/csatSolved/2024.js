@@ -1,0 +1,215 @@
+// Solved CSAT 2024: maths and reasoning questions that are not in a lesson. Format: see ./index.js.
+
+export default {
+  '2024-A-008': {
+    see: 'X is the fastest, so use X as often as the rule allows: every second hour.',
+    paper: [
+      { lcm: [6, 8, 8], why: 'Take the work as 24 units, because 6 and 8 both divide it.' },
+      ['X = 4,  Y = 3,  Z = 3 units an hour', '24 ÷ 6 and 24 ÷ 8.'],
+      { grid: [['hour', '1', '2', '3', '4', '5', '6', '7'], ['who', 'X', 'Y', 'X', 'Z', 'X', 'Y', 'X'], ['done', '4', '7', '11', '14', '18', '21', '24']], why: 'Nobody works two hours in a row, so X takes hours 1, 3, 5 and 7. Both Y and Z get a turn, because all are engaged.' },
+      ['after 6 hours: 24 − 21 = 3 left', 'Hour 7 will not be needed fully.'],
+      ['{3/4} hour = 45 min', 'X does 4 units an hour.'],
+      { ans: '(c) 6 hours 45 minutes' },
+    ],
+  },
+  '2024-A-010': {
+    see: 'He saves 1, 3, 5, 7 … These are odd numbers, and their sum is always a square.',
+    paper: [
+      ['1 = 1²,  1 + 3 = 2²,  1 + 3 + 5 = 3²', 'After n days the total is n².'],
+      ['so every day gives a square', 'We only have to look for a cube.'],
+      ['1, 4, 9, 16, 25, 36, 49, ((64))', 'The totals day by day. Which of them is also a cube?'],
+      ['64 = 8² = 4³ ✓', 'It is on the 8th day. (On day 1 the total is 1, also both, but 1st January is not an option.)'],
+      { ans: '(b) 8th January' },
+    ],
+  },
+  '2024-A-015': {
+    see: 'Break 222 and 333 into primes, and look for what both have.',
+    paper: [
+      ['222 = 2 × 3 × 37', 'Break the first.'],
+      ['333 = 3 × 3 × 37', 'Break the second.'],
+      ['3 ✓  37 ✓', 'Both parts of the sum have a 3 and a 37. So the sum has them too.'],
+      ['even + odd = odd → 2 ✗', 'A power of 222 is even, and a power of 333 is odd. An odd number can’t be divided by 2.'],
+      { ans: '(b) 3 and 37 but not 2' },
+    ],
+  },
+  '2024-A-018': {
+    see: 'If the remainder is 1, take the 1 away, and the number divides exactly.',
+    paper: [
+      ['421 − 1 = 420,   427 − 1 = 426', 'The divisor must divide both of these.'],
+      ['426 − 420 = 6', 'A number that divides both also divides their difference.'],
+      ['6 divides 420 ✓', '420 ÷ 6 = 70. So every factor of 6 divides both.'],
+      ['1, 2, 3, 6 → drop 1', 'Dividing by 1 leaves 0 and never 1.'],
+      ['2, 3, 6 → 3 numbers', 'Count them.'],
+      { ans: '(c) 3' },
+    ],
+  },
+  '2024-A-024': {
+    see: 'There are 20 places. Cut them into blocks and compare.',
+    paper: [
+      { grid: [['A', '?', 'B', 'C', 'D'], ['?', 'B', 'B', 'C', 'D'], ['A', 'B', 'C', '?', 'D'], ['A', 'B', 'C', '?', 'D']], why: 'Try 4 blocks of 5. Every block has A, B, C, D, and one letter more.' },
+      ['2nd block: A __B__ __B__ C D', 'Here B is doubled.'],
+      ['1st: __A__ __A__ B C D', 'So the first block doubles A.'],
+      ['3rd: A B __C__ __C__ D', 'The third doubles C.'],
+      ['4th: A B C __D__ __D__', 'And the fourth doubles D. The doubled letter moves on by one each time.'],
+      ['blanks: A, A, C, D', 'Read the filled letters in order.'],
+      { ans: '(c) A, A, C, D' },
+    ],
+  },
+  '2024-A-025': {
+    see: 'Profit is shared by money × time. First find the two shares.',
+    paper: [
+      ['{2000 + 400/2} = 1200', 'P’s share. The total is 2000 and P gets 400 more, so half of 2400.'],
+      ['Q: 2000 − 1200 = 800', 'The rest.'],
+      ['shares 1200 : 800 = 3 : 2', 'Make the ratio small.'],
+      ['8P : 10Q = 3 : 2', 'Money × months for both.'],
+      ['16P = 30Q → P : Q = 15 : 8', 'Cross-multiply, and then divide by 2.'],
+      ['15 − 8 = 7 parts = 14000 → 1 part = 2000', 'P put in 14,000 more than Q.'],
+      ['P = 15 × 2000 = 30000', 'P has 15 parts.'],
+      { ans: '(a) ₹30,000' },
+    ],
+  },
+  '2024-A-035': {
+    see: 'A number and its reverse add up to 11 × the sum of the digits.',
+    paper: [
+      ['(10a + b) + (10b + a) = 11(a + b)', 'Write both with place value.'],
+      ['11(a + b) = 99 → a + b = 9', '99 is the greatest two-digit number.'],
+      ['18, 27, 36, 45, 54, 63, 72, 81', 'All two-digit numbers whose digits make 9.'],
+      ['90 ✗', 'Turned round it is 09, which is not a two-digit number.'],
+      { ans: '(d) 8' },
+    ],
+  },
+  '2024-A-046': {
+    see: 'After the first 1, each group counts down: 1 / 2, 1 / 3, 2, 1 / 4, 3, 2, 1 …',
+    paper: [
+      ['1 | 1 | 2 1 | 3 2 1 | 4 3 2 1 | …', 'Cut the sequence into groups. The first 1 stands alone.'],
+      ['1 + (1 + 2 + 3 + 4 + 5 + 6) = 22 terms', 'Count the terms up to the end of the group that starts with 6.'],
+      ['28 − 22 = 6 → 7, 6, 5, 4, 3, 2', 'Six more terms from the next group.'],
+      ['groups add up to 1, 3, 6, 10, 15, 21', '2 + 1 = 3, 3 + 2 + 1 = 6, and so on.'],
+      ['1 + 1 + 3 + 6 + 10 + 15 + 21 = 57', 'The first 22 terms, with the lonely 1.'],
+      ['7 + 6 + 5 + 4 + 3 + 2 = 27', 'The last six terms.'],
+      ['57 + 27 = 84', 'Add both.'],
+      { ans: '(b) 84' },
+    ],
+  },
+  '2024-A-048': {
+    see: 'Look at the tens column. C is added, and C is also in the answer.',
+    paper: [
+      { col: [' AB', '+CD', '1CE'], why: 'Write it as a column sum.' },
+      ['A + C + carry = 10 + C', 'The tens column gives C and sends a 1 to the hundreds.'],
+      ['A + carry = 10', 'C cancels.'],
+      ['carry = 1 → A = 9', 'The carry from B + D is 0 or 1. With 0, A would be 10, which is not a digit.'],
+      ['like 95 + 47 = 142 ✓', 'An example that works, with all letters different.'],
+      { ans: '(a) 9' },
+    ],
+  },
+  '2024-A-049': {
+    see: 'x is at most 7. So start with the smallest z and go up.',
+    paper: [
+      ['z = 1:  2y > 3 → y = 2, 3, …', '3z is 3. So y must be at least 2.'],
+      ['y = 2:  x > 4 → 5, 6, 7', 'Three triplets.'],
+      ['y = 3:  x > 6 → 7', 'One triplet.'],
+      ['y = 4:  x > 8 ✗', 'x can’t be more than 7.'],
+      ['z = 2:  2y > 6 → y = 4 or more ✗', 'Then x must be more than 8 again.'],
+      ['3 + 1 = 4', 'Add them.'],
+      { ans: '(d) four' },
+    ],
+  },
+  '2024-A-050': {
+    see: 'Three unknowns but only one equation. So make it short, and compare with the statements.',
+    paper: [
+      ['4o + 6m + 8a = 2(o + 2m + 5a)', 'Write the given line with letters.'],
+      ['4o + 6m + 8a = 2o + 4m + 10a', 'Open the bracket.'],
+      ['2o + 2m = 2a → o + m = a', 'Take the smaller amounts away from both sides, and halve. This is just statement 2 ✓.'],
+      ['3o + 5m + 9a  and  4o + 6m + 8a', 'Now compare the two sides of statement 1.'],
+      ['difference: a  and  o + m → equal ✓', 'The left has one more apple, and the right has one more orange and mango. They cost the same.'],
+      { ans: '(c) both' },
+    ],
+  },
+  '2024-A-054': {
+    see: '32 is a power of 2. So write both with 2.',
+    paper: [
+      ['32⁵ = 2²⁵', '32 is 2⁵, and 5 × 5 = 25.'],
+      ['2²⁵ + 2²⁷ = 2²⁵ × (1 + 4)', 'Take out the smaller power. 2²⁷ is 2²⁵ × 2².'],
+      ['= 2²⁵ × 5', 'So the only primes in it are 2 and 5.'],
+      ['2 × 5 = 10 ✓', 'It can be divided by 10. There is no 3, 7 or 11 in it.'],
+      { ans: '(c) 10' },
+    ],
+  },
+  '2024-A-055': {
+    see: 'Find the first total that can be made in two ways.',
+    paper: [
+      ['3 = 1 + 2', 'Just one way, as p must be smaller than q.'],
+      ['4 = 1 + 3', 'One way. 2 + 2 is not allowed.'],
+      ['5 = 1 + 4 = 2 + 3', 'Two ways. So 5 does not fix p and q.'],
+      { ans: '(c) 5' },
+    ],
+  },
+  '2024-A-059': {
+    see: 'A product is usually bigger than a sum. The sum wins only when one of them is 1.',
+    paper: [
+      ['I:  n = 1 → m + 1 > m ✓', 'With 1, the product is just m, so the sum is bigger.'],
+      ['n = 2, m = 3 → 5 > 6 ✗', 'From 2 upwards it fails. So n = 1, but m can be anything. Not enough.'],
+      ['II:  24 = 24 × 1 = 12 × 2 = 8 × 3 = 6 × 4', 'Many pairs. Not enough.'],
+      ['I + II:  n = 1 → m = 24 ✓', 'Only one pair has a 1, and m is the bigger one.'],
+      { ans: '(c) both together' },
+    ],
+  },
+  '2024-A-069': {
+    see: '“Not more than” both ways round means equal.',
+    paper: [
+      ['p + r = 50 − 16 = 34', 'Take q away from the total.'],
+      ['I:  p ≤ r', 'p can be 17, or 16.5 and so on. No single price.'],
+      ['II:  r ≤ p', 'In the same way, not enough alone.'],
+      ['I + II:  p = r', 'If neither is more than the other, they are equal.'],
+      ['{34/2} = 17 ✓', 'So p costs ₹17.'],
+      { ans: '(c) both together' },
+    ],
+  },
+  '2024-A-070': {
+    see: 'Find what both statements say together. Then try numbers, to see whether P and Q are fixed.',
+    paper: [
+      ['P + Q = R + S', 'Statement I.'],
+      ['P + S > Q + R', 'Statement II.'],
+      ['add: 2P > 2R → P > R', 'Q and S are on both sides, so they cancel. This tells us about P and R, and not about P and Q.'],
+      ['P 5, Q 4, R 3, S 6 → P > Q', 'Check: 9 = 9 ✓ and 11 > 7 ✓.'],
+      ['P 4, Q 5, R 3, S 6 → P < Q', 'Check: 9 = 9 ✓ and 10 > 8 ✓. Two different answers, though both statements are true.'],
+      { ans: '(d) not even with both' },
+    ],
+  },
+  '2024-A-073': {
+    see: 'Write the ages as 10a + b and 10b + a. Sum and difference then become short.',
+    paper: [
+      ['sum = 11(a + b),  difference = 9(a − b)', 'This is always so for a number and its reverse.'],
+      ['I:  only a > b ✗', 'Many ages fit. Not enough.'],
+      ['II:  11(a + b) = {11/6} × 9(a − b)', 'Put both into the statement.'],
+      ['2(a + b) = 3(a − b)', 'Cancel 11, and 9/6 is 3/2.'],
+      ['a = 5b → a = 5, b = 1', 'a must be one digit, so b can only be 1.'],
+      ['51 − 15 = 36 ✓', 'One single answer. So statement II alone is enough.'],
+      { ans: '(a) one statement alone (II)' },
+    ],
+  },
+  '2024-A-076': {
+    see: 'First turn the letters into signs. “Not greater” is ≤, and “not less” is ≥.',
+    paper: [
+      ['1:  2x ≥ 3y  and  3x = 4z', 'Write the first statement with signs.'],
+      ['6x ≥ 9y  and  6x = 8z', 'Make x the same in both: multiply the first by 3 and the second by 2.'],
+      ['8z ≥ 9y', 'So 9y is not greater than 8z. The statement says that it is ✗.'],
+      ['2:  x < 2y  and  y ≤ z → x ≤ z ?', 'Write the second one.'],
+      ['y = 2, z = 2, x = 3 ✗', '3 is less than 4 ✓ and 2 ≤ 2 ✓. But 3 is not ≤ 2. One such case is enough.'],
+      { ans: '(d) neither' },
+    ],
+  },
+  '2024-A-080': {
+    see: 'Q − S = 2S means that Q is 3 times S. Only a few numbers can do that.',
+    paper: [
+      ['Q = 3S → (12, 4) or (15, 5)', 'From 4, 5, 10, 12 and 15.'],
+      ['S = 4:  T = R + 7', 'T = R + S + 3. The numbers left are 5, 10 and 15.'],
+      ['5 + 7 = 12,  10 + 7 = 17 ✗', 'Neither of them is left. So S is not 4.'],
+      ['S = 5:  T = R + 8', 'The numbers left are 4, 10 and 12.'],
+      ['4 + 8 = 12 ✓ → R = 4, T = 12', 'It works.'],
+      ['P = 10', 'The last number.'],
+      ['10 + 4 − 12 = 2', 'P + R − T.'],
+      { ans: '(b) 2' },
+    ],
+  },
+}

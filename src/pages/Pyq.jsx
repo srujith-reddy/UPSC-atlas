@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react'
+import { Suspense, lazy, useEffect, useMemo, useState } from 'react'
 import Spinner from '../Spinner.jsx'
 import { getData } from '../getData.js'
 import Icon from '../icons.jsx'
@@ -12,6 +12,9 @@ import SubtopicSets from './PyqSets.jsx'
 import { useAccount } from '../AccountContext.jsx'
 import BookmarkButton from '../notes/BookmarkButton.jsx'
 import { markRight, pyqBookmarkKey, recordMistake } from '../notes/store.js'
+import { SOLVED_YEARS } from './csatSolved/years.js'
+
+const CsatSolution = lazy(() => import('./CsatSolution.jsx'))
 
 const PAPERS = [
   { id: 'gs', label: 'General Studies', number: 'Paper I', file: '/data/pyq/gs.json' },
@@ -827,6 +830,15 @@ export function QuestionCard({ q, paper, passages, chosen, onAnswer, big, testMo
   const examLabel = q.session ? `${EXAMS[q.exam]} ${q.session}` : EXAMS[q.exam]
   const passageText = passages?.[q.passage]
   const explanation = useExplanation(q, (show || !q.answer) && testMode !== 'active')
+  // CSAT maths and reasoning questions are worked out on a rough sheet; the written explanation stays for the rest
+  const sheet = paper === 'csat' && (show || !q.answer) && testMode !== 'active' && !passageText && (!q.exam || q.exam === 'cse') && SOLVED_YEARS.includes(q.year)
+  const written = explanation && testMode !== 'active' && (
+    <section className="qcard__explain" aria-label="Explanation">
+      <h4>{q.answer ? `Why (${q.answer})` : 'Why there is no answer'}</h4>
+      {explanation.map((para, i) => <p key={i}>{para}</p>)}
+      {q.answer_src === 'provisional' && <p className="qcard__explain-note">Based on the provisional answer key. The final key may change an answer.</p>}
+    </section>
+  )
   return (
     <article className={`qcard ${big ? 'qcard--big' : ''} ${testMode === 'active' ? 'qcard--test' : ''}`}>
       <header className="qcard__head">
@@ -878,13 +890,7 @@ export function QuestionCard({ q, paper, passages, chosen, onAnswer, big, testMo
         {show && q.answer_src === 'editorial' && <span className="qcard__src">Editorial</span>}
         {show && q.answer_src === 'archive' && <span className="qcard__src">Unofficial</span>}
       </footer>}
-      {explanation && testMode !== 'active' && (
-        <section className="qcard__explain" aria-label="Explanation">
-          <h4>{q.answer ? `Why (${q.answer})` : 'Why there is no answer'}</h4>
-          {explanation.map((para, i) => <p key={i}>{para}</p>)}
-          {q.answer_src === 'provisional' && <p className="qcard__explain-note">Based on the provisional answer key. The final key may change an answer.</p>}
-        </section>
-      )}
+      {sheet ? <Suspense fallback={null}><CsatSolution q={q} otherwise={written} /></Suspense> : written}
     </article>
   )
 }

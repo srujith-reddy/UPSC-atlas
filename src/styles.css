@@ -4591,6 +4591,11 @@ html.pl-locked { overflow: hidden; } /* on html: body is height 100%, so locking
 .qcard__explain p { margin: 0 0 6px; }
 .qcard__explain p:last-child { margin-bottom: 0; }
 .qcard__explain .qcard__explain-note { font-size: 12px; color: var(--text-3); }
+.qcard__sheet { margin-top: 14px; font-size: 14.5px; line-height: 1.55; color: var(--text-2); }
+.qcard__sheet > p { margin: 0 0 8px; }
+.qcard__sheet > h4 { margin: 12px 0 8px; font: 600 12px var(--label); letter-spacing: .06em; text-transform: uppercase; color: var(--k16); }
+.qcard__sheet > .pp { margin-bottom: 12px; }
+.qcard__sheet > .qcard__explain-note { font-size: 12px; color: var(--text-3); }
 .rc__more { margin-top: 10px; font-size: 13px; }
 
 /* ================================================================ Defence technology (Essentials card) */
