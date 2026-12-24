@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { readRecents } from '../recents.js'
 import { startTour } from '../tour/Tour.jsx'
 import Icon from '../icons.jsx'
+import { TELEGRAM_URL } from '../telegram.js'
 import { HeroSigns, LightFall } from '../HeroArt.jsx'
 
 const PHASES = [
@@ -119,9 +120,10 @@ export default function Home() {
           <span className="lit lit--2" style={{ '--n': 2 }}>Map</span> <span className="lit lit--2" style={{ '--n': 3 }}>it</span>{' '}
           <span className="lit lit--2" style={{ '--n': 4 }}>all.</span>
         </h1>
-        <p className="lede">
-          Every Prelims PYQ since 1991 with timed tests, elimination tricks tested on real answer keys, interactive India and
-          World maps, history and environment timelines, active recall, map games and a syllabus planner. All in one place, all free.
+        <p className="lede hero__lines">
+          <span>Every Prelims question since 1991. 49 tricks put to the test.</span>
+          <span>Maps you play. Timelines you see. Revision that sticks.</span>
+          <strong>One app. Zero fees.</strong>
         </p>
         <div className="hero__cta">
           <Link to="/prelims/pyq" className="btn btn--primary">Practise Prelims PYQs</Link>
@@ -134,10 +136,6 @@ export default function Home() {
 
       <Resume />
 
-      <dl className="facts">
-        {FACTS.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}
-      </dl>
-
       <Link to="/groups" className="home-groups">
         <span className="home-groups__new">New</span>
         <span className="home-groups__body">
@@ -146,6 +144,15 @@ export default function Home() {
         </span>
         <span className="btn btn--primary home-groups__cta">Start a group</span>
       </Link>
+
+      <a href={TELEGRAM_URL} target="_blank" rel="noopener" className="home-groups home-groups--tg">
+        <span className="offer__icon"><Icon name="telegram" /></span>
+        <span className="home-groups__body">
+          <strong>Current affairs on Telegram</strong>
+          <span>Short, exam-focused updates with GS paper tags, plus quizzes, on our free channel Target UPSC 2027.</span>
+        </span>
+        <span className="btn home-groups__cta">Join our Telegram</span>
+      </a>
 
       <section className="home__section" id="home-offer" aria-labelledby="home-offer-title">
         <h2 id="home-offer-title" className="section-title">Everything inside, free</h2>
@@ -169,6 +176,10 @@ export default function Home() {
           ))}
         </div>
       </section>
+
+      <dl className="facts">
+        {FACTS.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}
+      </dl>
 
       <section className="home__section" aria-labelledby="home-phases">
         <h2 id="home-phases" className="section-title">Your preparation, by stage</h2>

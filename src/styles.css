@@ -2367,7 +2367,7 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
 .msgbar__icon--ok { font-weight: 700; }
 .msgbar__text { flex: 1; min-width: 0; margin: 0; color: var(--text-2); font-size: 14px; }
 .msgbar__text strong { color: var(--text); font-weight: 600; }
-.msgbar__open { flex: none; }
+.msgbar__open { flex: none; gap: 8px; }
 .msgbar__form { display: grid; gap: 10px; max-width: 720px; margin: 0 auto; }
 .msgbar__formhead { display: flex; align-items: center; justify-content: space-between; }
 .msgbar__x { width: 30px; height: 30px; border: 0; border-radius: 8px; background: none; color: var(--text-2); font-size: 20px; line-height: 1; }
@@ -2513,6 +2513,7 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
   display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 0 0 56px;
   border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg-2); overflow: hidden;
 }
+.home .facts { margin-top: 40px; }
 .facts > div { padding: 18px 22px; }
 .facts > div + div { border-left: 1px solid var(--line); }
 .facts dt { font: 600 20px/1.2 var(--sans); letter-spacing: -0.02em; color: var(--text); }
@@ -3300,6 +3301,9 @@ button.px-qreport__row:hover { border-color: var(--line-2); background: var(--su
 .hero--art::before { display: none; }
 .hero__text { max-width: 760px; min-width: 0; }   /* no stacking context: the words blend with the light behind */
 .hero--art .lede { margin: 0 auto; max-width: 640px; text-wrap: balance; }
+.hero__lines > * { display: block; text-wrap: balance; }
+.hero__lines > * + * { margin-top: 4px; }
+.hero__lines strong { margin-top: 10px; font-weight: 650; color: var(--accent-2); }
 .hero--art .eyebrow { display: inline-block; margin-bottom: 14px; padding: 9px 15px; border-radius: 99px; font-weight: 600; color: #fff;
   background: rgba(3, 20, 14, 0.78); border: 1px solid rgba(167, 243, 208, 0.35); }
 :root[data-theme='light'] .hero--art .eyebrow { color: #065f46; background: rgba(255, 255, 255, 0.88); border-color: rgba(4, 120, 87, 0.28); }
@@ -4597,6 +4601,7 @@ html.pl-locked { overflow: hidden; } /* on html: body is height 100%, so locking
 /* Home: study groups banner */
 .home-groups { display: flex; align-items: center; gap: 16px; margin: 20px 0 8px; padding: 16px 20px; border-radius: 14px; border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line-2)); background: linear-gradient(100deg, color-mix(in srgb, var(--accent) 14%, var(--surface)), var(--surface) 70%); transition: border-color 0.15s, transform 0.15s; }
 .home-groups:hover { border-color: var(--accent); transform: translateY(-1px); }
+.home-groups--tg { margin: 0 0 28px; border-color: var(--line-2); background: var(--surface); }
 .home-groups__new { flex: none; padding: 3px 9px; border-radius: 999px; font: 700 11px var(--sans); letter-spacing: 0.06em; text-transform: uppercase; color: var(--on-accent); background: var(--accent-solid); }
 .home-groups__body { flex: 1; min-width: 0; display: grid; gap: 3px; }
 .home-groups__body strong { font-size: 16px; }

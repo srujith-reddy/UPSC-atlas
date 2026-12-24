@@ -4,6 +4,8 @@ import { useState } from 'react'
 import { useLocation } from 'react-router-dom'
 import { supabase } from './supabase.js'
 import { useAccount } from './AccountContext.jsx'
+import Icon from './icons.jsx'
+import { TELEGRAM_URL } from './telegram.js'
 
 const WAIT_MS = 30_000 // between two messages from the same browser
 
@@ -51,6 +53,7 @@ export default function MessageBar() {
           <div className="msgbar__row">
             <span className="msgbar__icon" aria-hidden><ChatIcon /></span>
             <p className="msgbar__text"><strong>Feedback, a mistake, or an idea?</strong> Send a message straight to the creator of UPSCAtlas.</p>
+            <a className="btn msgbar__open" href={TELEGRAM_URL} target="_blank" rel="noopener"><Icon name="telegram" size={17} /> Join our Telegram</a>
             <button type="button" className="btn btn--primary msgbar__open" onClick={() => { setOpen(true); reset() }}>Write a message</button>
           </div>
         ) : sent ? (
