@@ -14,7 +14,7 @@ export default function Recall({ world }) {
           <div className="geo-sums">{cards.map(([q, a]) => <details key={q}><summary>{q}</summary>{a.split('\n').filter(Boolean).map((p) => <p key={p}>{p}</p>)}</details>)}</div>
         </div>
       ))}
-      <Link className="geo-all" to="/prelims/active-recall/geography">All geography questions</Link>
+      <Link className="geo-all" to="/prelims/active-recall/geography">All geography questions</Link> <Link className="geo-all" to="/geography">More 3D stories</Link>
     </section>
   )
 }

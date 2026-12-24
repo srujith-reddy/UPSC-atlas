@@ -9,7 +9,7 @@ export default function Essentials() {
         <p className="eyebrow">Maps and timelines</p>
         <h1 className="display">Essentials</h1>
         <p className="lede">
-          Interactive maps, history and environment timelines, a defence handbook, economy and polity step by step, and look-alikes that UPSC swaps.
+          Interactive maps, history and environment timelines, a defence handbook, geography in 3D, economy and polity step by step, and look-alikes that UPSC swaps.
         </p>
         {live > 0 && (
           <p className="live-count" aria-live="polite">
@@ -19,6 +19,14 @@ export default function Essentials() {
         )}
       </section>
       <section className="atlas-grid">
+        <Link to="/geography" className="atlas-card atlas-card--geography">
+          <div className="atlas-card__art" aria-hidden />
+          <div className="atlas-card__body">
+            <h2>Geography in 3D</h2>
+            <p>Open a volcano, follow lava down its side, watch magma harden below the ground, and turn the Earth to see latitude, longitude and time. Step by step, in simple English.</p>
+            <span className="pill pill--live">Open</span>
+          </div>
+        </Link>
         <Link to="/essentials/maps" className="atlas-card atlas-card--india">
           <div className="atlas-card__art" aria-hidden>
             <img className="atlas-card__outline" src="/art/essentials-world.svg" alt="" />

@@ -25,9 +25,11 @@ import { recordPage } from './recents.js'
 
 const {
   Pyq, ActiveRecall, Tricks, PrelimsAnalysis, CsatGuide, CsatLesson, CsatFacts, Planner, Syllabus, PracticeHub, PolityPractice, MainsPage,
-  MapPractice, MapsPage, TimelinePage, EnvTimeline, ModernTimeline, DefencePage, EconomyPage, PolityPage, GeoWorld, LookalikesPage, NotesPage, GroupsPage, Account, About,
+  MapPractice, MapsPage, TimelinePage, EnvTimeline, ModernTimeline, DefencePage, EconomyPage, PolityPage, GeoHome, GeoWorld, LookalikesPage, NotesPage, GroupsPage, Account, About,
 } = Page
 
+// Geography is listed under Essentials but has its own address
+const inSection = (n, pathname) => [n.to, n.to === '/essentials' ? '/geography' : n.to].some((to) => pathname === to || pathname.startsWith(`${to}/`))
 // a dropdown item with a query (e.g. /mains?view=year) is current only when the URL's view matches too
 function dropMatch(to, search) {
   const [, query = ''] = to.split('?')
@@ -104,7 +106,7 @@ export default function App() {
           {NAV.map((n) => n.items ? (
             // hover or keyboard focus opens a list of the section's pages; it shuts after a pick until the pointer leaves
             <div key={n.to} className={`topnav__item${n.items.length > 6 ? ' is-wide' : ''}${shutMenu === n.to ? ' is-shut' : ''}`} onMouseLeave={() => setShutMenu(null)}>
-              <NavLink to={n.to} className={({ isActive }) => `topnav__link ${isActive ? 'is-active' : ''}`} aria-haspopup="true">
+              <NavLink to={n.to} className={({ isActive }) => `topnav__link ${isActive || inSection(n, pathname) ? 'is-active' : ''}`} aria-haspopup="true">
                 {n.label}
                 <svg className="topnav__chev" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="m6 9 6 6 6-6" /></svg>
               </NavLink>
@@ -225,6 +227,7 @@ const Pages = memo(function Pages({ shown, plain }) {
           <Route path="/essentials/modern-history" element={<ModernTimeline />} />
           <Route path="/essentials/defence" element={<DefencePage />} />
           <Route path="/essentials/economy" element={<EconomyPage />} />
+          <Route path="/geography" element={<GeoHome />} />
           <Route path="/geography/:world" element={<GeoWorld />} />
           <Route path="/essentials/polity" element={<PolityPage />} />
           <Route path="/essentials/look-alikes" element={<LookalikesPage />} />
@@ -244,14 +247,14 @@ function PageScroll() {
 
 // Phones: every section opens to its own pages, so any tool is two taps away
 function PhoneMenu({ pathname, search, user, close }) {
-  const [open, setOpen] = useState(() => NAV.find((n) => n.items && (pathname === n.to || pathname.startsWith(`${n.to}/`)))?.to ?? null)
+  const [open, setOpen] = useState(() => NAV.find((n) => n.items && inSection(n, pathname))?.to ?? null)
   return (
     <nav className="mnav" id="mobile-menu" aria-label="Main menu">
       {NAV.map((n) => (
         <div key={n.to} className="mnav__sec">
           <div className="mnav__row">
             {/* the page already open: a tap only closes the menu */}
-            <NavLink to={n.to} className={({ isActive }) => `mnav__link ${isActive ? 'is-active' : ''}`} onClick={close}>
+            <NavLink to={n.to} className={({ isActive }) => `mnav__link ${isActive || (n.items && inSection(n, pathname)) ? 'is-active' : ''}`} onClick={close}>
               <span>{n.label}</span><small>{n.hint}</small>
             </NavLink>
             {n.items && (

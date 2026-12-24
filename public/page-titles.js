@@ -34,6 +34,11 @@
     '/essentials/defence': 'Defence Technology for UPSC Prelims',
     '/essentials/economy': 'Economy Cause and Effect for UPSC Prelims',
     '/essentials/polity': 'Polity: How It Works, for UPSC Prelims',
+    '/geography': 'Geography in 3D for UPSC Prelims',
+    '/geography/volcano': 'How a Volcano Works, in 3D, for UPSC',
+    '/geography/volcano-types': 'Types of Volcanoes in 3D for UPSC',
+    '/geography/magma-bodies': 'Batholith, Dyke, Sill, Laccolith in 3D for UPSC',
+    '/geography/latitude-longitude': 'Latitude, Longitude and Time in 3D for UPSC',
     '/essentials/look-alikes': 'Look-alikes: Confusing Terms for UPSC Prelims',
   }
 

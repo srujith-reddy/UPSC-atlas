@@ -4918,3 +4918,6 @@ a, button, summary, label { -webkit-tap-highlight-color: transparent; }
   .going { animation: going-in 0s 0.12s forwards; }
   :is(.tool-card, .offer__card, .phase-card, .atlas-card, .resume__card, .practice-card, .btn, .pchip, .ychip):active { transform: none; }
 }
+
+/* Geography (Essentials card): a picture from the volcano story */
+.essentials .atlas-card--geography .atlas-card__art { background: url('/geo/cards/volcano.webp') center 22% / cover no-repeat; }
