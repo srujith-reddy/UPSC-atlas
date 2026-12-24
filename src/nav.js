@@ -86,6 +86,7 @@ export const SITE_PAGES = [
   { to: '/prelims/practice/polity', title: 'Polity Recall', note: 'Articles, Amendments, Parts, Schedules', words: 'constitution article amendment schedule part game' },
   { to: '/essentials/maps/india/practice', title: 'Map practice: India', note: 'Timed map game', words: 'game quiz locate' },
   { to: '/essentials/maps/world/practice', title: 'Map practice: World', note: 'Timed map game', words: 'game quiz locate' },
+  { to: '/geography/earth-and-sun', title: 'The Earth and the Sun', note: 'Geography in 3D', words: 'solar system planets rotation revolution tilt axis seasons orbit perihelion aphelion leap year day night' },
   { to: '/geography/latitude-longitude', title: 'Latitude, longitude and time', note: 'Geography in 3D', words: 'globe equator tropic cancer capricorn meridian greenwich ist time zone date line solstice equinox seasons' },
   { to: '/geography/volcano', title: 'How a volcano works', note: 'Geography in 3D', words: 'volcanoes magma lava eruption ring of fire barren island ash crater' },
   { to: '/geography/volcano-types', title: 'Kinds of volcano', note: 'Geography in 3D', words: 'types volcanoes shield composite cinder cone lava dome caldera fissure deccan traps basalt' },

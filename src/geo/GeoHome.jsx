@@ -3,7 +3,8 @@ import './home.css'
 
 // The front page of Geography: one card for each 3D story.
 const STORIES = [
-  ['latitude-longitude', 'Latitude, longitude and time', 'Cut the Earth open, see what the angles mean, then work out time zones, the date line and the seasons.', 16],
+  ['earth-and-sun', 'The Earth and the Sun', 'Start here. See the planets, why the Earth leans, how it spins and goes round the Sun, and why seasons come.', 11],
+  ['latitude-longitude', 'Latitude, longitude and time', 'Cut the Earth open, see what the angles mean, then work out time zones, the date line and the seasons.', 20],
   ['volcano', 'How a volcano works', 'Open a mountain, watch magma form and rise, and see it erupt. With volcanoes to know on the map.', 11],
   ['volcano-types', 'Kinds of volcano', 'Shield, composite, cinder cone, lava dome, caldera and fissure. See how runny and sticky lava move.', 17],
   ['magma-bodies', 'Magma below the ground', 'How a batholith, dyke, sill, laccolith, lopolith and phacolith form, and how rain brings them to light.', 11],

@@ -1,10 +1,12 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link, Navigate, useParams, useSearchParams } from 'react-router-dom'
+import BackButton from '../BackButton.jsx'
 import { mountStage } from './stage.js'
 import './geo.css'
 
 // every world brings { name, wait, steps, build, More }
 const WORLDS = {
+  'earth-and-sun': () => import('./orbit/index.jsx'),
   volcano: () => import('./volcano/index.jsx'),
   'volcano-types': () => import('./types/index.jsx'),
   'latitude-longitude': () => import('./globe/index.jsx'),
@@ -22,7 +24,7 @@ export default function WorldPage() {
   return w?.id === world ? <World key={world} {...w} /> : <div className="geo"><section className="geo-stage" /></div>
 }
 
-function World({ name, wait, steps: STEPS, build, More, kinds }) {
+function World({ id, name, wait, steps: STEPS, build, More, kinds }) {
   const box = useRef(null), canvas = useRef(null), card = useRef(null), stage = useRef(null)
   const [params, setParams] = useSearchParams()
   const at = Math.max(1, Math.min(STEPS.length, Number(params.get('step')) || 1)) - 1
@@ -67,15 +69,17 @@ function World({ name, wait, steps: STEPS, build, More, kinds }) {
     <div className="geo">
       <section ref={box} className="geo-stage" aria-label={`${name}, in 3D`}>
         <canvas ref={canvas} role="img" aria-label={`3D scene. Step ${at + 1}: ${s.title}`} />
-        <div className="geo-marks" aria-hidden key={at}>{s.marks.map((m, i) => <span key={m.text} data-mark={i}><i /><b>{m.text}</b></span>)}</div>
+        <div className="geo-marks" aria-hidden key={at}>{s.marks.map((m, i) => <span key={m.text} data-mark={i} className={m.cal ? `is-cal is-${m.cal[4]}` : m.big ? 'is-big' : undefined}><i /><b>{m.cal ? <><u>{m.cal[0]}</u><em>{m.cal[1]}</em>{m.cal[2]}<small>{m.cal[3]}</small></> : m.text}</b></span>)}</div>
+        <div className="geo-back"><BackButton pathname={`/geography/${id}`} /></div>
         <div ref={card} className="geo-card">
-          <div className="geo-rail" role="group" aria-label="Steps">{STEPS.map((x, i) => <button key={x.title} type="button" className={i < at ? 'is-done' : ''} aria-current={i === at ? 'step' : undefined} aria-label={`Step ${i + 1}: ${x.title}`} title={x.title} onClick={() => go(i)}><i /></button>)}</div>
+          <div className="geo-top"><BackButton pathname={`/geography/${id}`} />
+          <div className="geo-rail" role="group" aria-label="Steps">{STEPS.map((x, i) => <button key={x.title} type="button" className={i < at ? 'is-done' : ''} aria-current={i === at ? 'step' : undefined} aria-label={`Step ${i + 1}: ${x.title}`} title={x.title} onClick={() => go(i)}><i /></button>)}</div></div>
           <div key={at} className="geo-words" aria-live="polite">
             {at === 0 ? <h1><small>{name}</small>{s.title}</h1> : <h2><small>Step {at + 1} of {STEPS.length}</small>{s.title}</h2>}
             {s.text.map((t) => <p key={t}>{rich(t)}</p>)}
             {s.stages && <div className="geo-parts"><ol>{s.stages.map(([, t], i) => <li key={t} data-part={i}>{t}</li>)}</ol><button type="button" onClick={() => stage.current?.replay()}>Play it again</button></div>}
             {s.next && <Link className="geo-next" to={s.next[1]}>{s.next[0]}</Link>}
-            <p className="geo-like"><b>Real examples</b>{s.eg}</p>
+            <p className="geo-like"><b>Real examples</b>{rich(s.eg)}</p>
             <div className="geo-exam"><b>For Prelims</b><ul><li><strong>{s.exam}</strong></li>{s.facts.map((f) => <li key={f}>{rich(f)}</li>)}</ul></div>
           </div>
           <div className="geo-go">

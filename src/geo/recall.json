@@ -1,4 +1,77 @@
 {
+ "earth-and-sun": [
+  [
+   "Planets",
+   [
+    [
+     "Arrange the planets outward from the Sun. Which two have no natural satellites, and which planet has the hottest mean surface?",
+     "Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune. Mercury and Venus have no natural satellites. Venus is hottest because of its strong greenhouse effect."
+    ],
+    [
+     "How do Jupiter and Saturn differ from Uranus and Neptune in the usual planet grouping? Does Saturn alone have rings?",
+     "Jupiter and Saturn are gas giants. Uranus and Neptune are ice giants. All four giant planets have ring systems."
+    ],
+    [
+     "What defines a dwarf planet in the Solar System, and why is Pluto in that category?",
+     "It orbits the Sun, is nearly round, is not a satellite and has not cleared its orbital neighbourhood. Pluto meets those conditions."
+    ],
+    [
+     "Name the terrestrial planets and explain two physical differences between this group and the giant planets.",
+     "Mercury, Venus, Earth and Mars. They are smaller and generally denser, with solid, rocky surfaces. The giant planets have deep atmospheres and lack a comparable solid surface."
+    ],
+    [
+     "What is the circumstellar habitable zone? Does being in it establish that a planet has surface water?",
+     "It is the region where a rocky planet with suitable atmospheric conditions could sustain liquid water at the surface. Actual surface water also depends on the atmosphere and the planet's properties."
+    ]
+   ]
+  ],
+  [
+   "Spin and lean",
+   [
+    [
+     "Which movement produces the daily cycle of light and darkness, and which combines with axial tilt to produce the annual seasonal cycle?",
+     "Rotation produces the daily cycle. Revolution around the Sun, together with axial tilt, produces the annual seasonal cycle."
+    ],
+    [
+     "A student says the Sun’s apparent east-to-west motion implies that Earth rotates east to west. Which direction does Earth rotate?",
+     "West to east. Earth’s rotation produces the Sun’s apparent motion in the opposite direction."
+    ],
+    [
+     "Earth’s axis makes an angle of about 66.5° with its orbital plane. What angle does it make with the perpendicular to that plane?",
+     "About 23.5°. The two angles are complementary."
+    ],
+    [
+     "Why is a solar day about four minutes longer than a sidereal day?",
+     "During one rotation relative to distant stars, Earth advances in its orbit. It must rotate a little farther before the Sun returns to the local meridian. A mean solar day is 24 hours and a sidereal day is about 23 hours 56 minutes."
+    ]
+   ]
+  ],
+  [
+   "The year",
+   [
+    [
+     "When do perihelion and aphelion normally occur? Which is closer to the Sun?",
+     "Perihelion is closest and normally occurs in early January. Aphelion is farthest and normally occurs in early July."
+    ],
+    [
+     "Is Earth moving faster around the Sun at perihelion or aphelion? Which part of the orbit has the shorter Earth–Sun distance?",
+     "Earth moves faster at perihelion, where the distance is shorter."
+    ],
+    [
+     "Earth is closest to the Sun in early January. What season is it in each hemisphere, and what explains the difference?",
+     "It is winter in the Northern Hemisphere and summer in the Southern Hemisphere. Axial tilt changes both the angle of sunlight and the length of daylight in each hemisphere."
+    ],
+    [
+     "What does parallelism of Earth's axis mean over one orbit? How does this contribute to opposite seasons in the two hemispheres?",
+     "The axis keeps nearly the same orientation in space through the year. As Earth moves around the Sun, the hemisphere tilted towards it changes."
+    ],
+    [
+     "If Earth had zero axial tilt and kept its present orbit, which annual variation would disappear: the migration of the overhead Sun or the change in Earth–Sun distance?",
+     "The migration of the overhead Sun would disappear. The elliptical orbit would still produce a change in distance."
+    ]
+   ]
+  ]
+ ],
  "volcano": [
   [
    "How it begins",

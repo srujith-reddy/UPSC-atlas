@@ -15,7 +15,7 @@
 .geo-words small { display: block; margin-bottom: 5px; font: 600 14px var(--sans); letter-spacing: 0; color: #ffbe7d; }
 .geo-words p { margin: 0 0 11px; font-size: 16.5px; line-height: 1.58; color: rgba(255, 255, 255, .88); }
 .geo-words p b { color: #ffc98d; font-weight: 700; }
-.geo-words .geo-like b, .geo-exam > b { display: block; margin-bottom: 2px; font-size: 14px; color: #ffbe7d; }
+.geo-words .geo-like > b:first-child, .geo-exam > b { display: block; margin-bottom: 2px; font-size: 14px; color: #ffbe7d; }
 .geo-parts { margin: 4px 0 14px; } .geo-parts ol { margin: 0; padding: 0; list-style: none; counter-reset: p; }
 .geo-parts li { position: relative; padding: 7px 0 7px 42px; font-size: 16px; line-height: 1.5; color: rgba(255, 255, 255, .58); transition: color .4s; counter-increment: p; }
 .geo-parts li::before { content: counter(p); position: absolute; left: 0; top: 6px; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: rgba(255, 255, 255, .13); color: #fff; font: 700 14px var(--sans); transition: background .4s, color .4s; }
@@ -93,3 +93,13 @@
 .geo-credit { margin: 40px 0 0; font-size: 14px; opacity: .7; }
 .geo-recall { margin-top: 26px; } .geo-recall h3 { margin: 0 0 4px; font-size: 18px; color: #ffb866; } .geo-recall .geo-sums { margin-top: 8px; }
 .geo-all { display: inline-flex; align-items: center; min-height: 46px; margin-top: 22px; padding: 0 20px; border-radius: 13px; background: rgba(255, 255, 255, .1); color: #fff; font-weight: 700; text-decoration: none; } .geo-all:hover { background: rgba(255, 255, 255, .18); }
+/* a calendar page that stands on the globe, and larger labels for arrows */
+.geo-marks span.is-cal::before { left: -1px; top: -26px; width: 2px; height: 26px; transform: none; }
+.geo-marks span.is-cal b, .geo-marks span.is-cal.is-left b, .geo-marks span.is-cal.is-low b { left: 0; right: auto; top: auto; bottom: 24px; min-width: 118px; padding: 0 12px 9px; overflow: hidden; border-radius: 14px; text-align: center; transform: translateX(-50%); font-size: 15px; }
+.is-cal u { display: block; margin: 0 -12px; padding: 5px 0; background: #1769d1; color: #fff; font-size: 13px; text-decoration: none; } .is-late u { background: #c65300; }
+.is-cal em { display: block; font: 800 44px/1.08 var(--display); } .is-cal small { display: block; margin-top: 2px; font-size: 12.5px; font-weight: 600; color: #475467; }
+.geo-marks span.is-big b { font-size: 16px; background: #0b1830; color: #fff; box-shadow: 0 0 0 1.500px rgba(255, 255, 255, .55), 0 8px 22px -6px rgba(0, 0, 0, .6); }
+@media (max-width: 900px) { .geo-marks span.is-cal b, .geo-marks span.is-cal.is-left b, .geo-marks span.is-cal.is-low b { min-width: 88px; padding: 0 8px 6px; font-size: 13px; } .is-cal u { margin: 0 -8px; padding: 3px 0; font-size: 12px; } .is-cal em { font-size: 28px; } .is-cal small { font-size: 11.5px; } .geo-marks span.is-big b { font-size: 13.5px; } }
+/* back to the page before: in the card on a laptop, over the picture on a phone */
+.geo-top { display: flex; align-items: center; gap: 14px; margin-bottom: 10px; } .geo-top .geo-rail { margin: 0; } .geo-top .geo-rail { flex: 1; min-width: 0; } .geo .backbtn { color: #fff; background: rgba(6, 12, 24, .62); border-color: rgba(255, 255, 255, .22); } .geo .backbtn:hover { background: rgba(40, 56, 84, .9); } .geo-back { display: none; }
+@media (max-width: 900px) { .geo-top .backbtn { display: none; } .geo-back { display: block; position: absolute; z-index: 3; left: 12px; top: 12px; } .geo-back .backbtn { min-height: 44px; } .geo-kinds ~ .geo-back, .geo-stage:has(.geo-kinds) .geo-back { top: 74px; } .geo-note.is-first { top: 66px; } .geo-kinds ~ .geo-note.is-first { top: 128px; } }

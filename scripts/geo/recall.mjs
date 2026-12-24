@@ -2,6 +2,7 @@
 import { readFileSync, writeFileSync } from 'node:fs'
 
 const PICK = {
+  'earth-and-sun': { 'Planets': ['C1-106', 'C1-107', 'C1-108', 'C1-097', 'C1-109'], 'Spin and lean': ['C1-034', 'C1-035', 'C1-031', 'C1-039'], 'The year': ['C1-033', 'C1-036', 'C1-030', 'C1-037', 'C1-053'] },
   volcano: { 'How it begins': ['C2-072', 'C2-073', 'C2-083'], 'What comes out': ['C2-075', 'C2-077', 'C2-078', 'C2-082'], 'Where': ['C2-080', 'C2-081', 'C2-086'] },
   'volcano-types': { 'Quiet or violent': ['C2-104', 'C2-074', 'C2-071'], 'Shape': ['C2-088', 'C2-090', 'C2-091', 'C2-092'], 'The rock it leaves': ['C4-047', 'C4-044', 'C4-040'] },
   'latitude-longitude': { 'Lines': ['C1-004', 'C1-008', 'C1-013', 'C1-018', 'C1-131'], 'Sun and seasons': ['C1-043', 'C1-049', 'C1-050', 'C1-134', 'C1-048'], 'Time and date': ['C1-064', 'C1-066', 'C1-067', 'C1-059', 'C1-071'], 'India': ['C15-085', 'C15-012', 'C15-027'] },

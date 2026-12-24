@@ -118,7 +118,7 @@ export async function mountStage(canvas, build, { onProgress, onReady, onLabels 
       const t = cam.turn + user.turn, gap = (s.turn - t + Math.PI) % (2 * Math.PI)
       from = { at: cam.at.clone().add(user.pan), turn: s.turn - ((gap + 2 * Math.PI) % (2 * Math.PI) - Math.PI), tilt: cam.tilt + user.tilt, far: cam.far * user.zoom }
     } else from = null
-    view = { at: V(s.at), turn: s.turn, tilt: s.tilt, far: s.far }
+    view = { at: V(s.at), turn: s.turn, tilt: s.tilt, far: s.far, tall: s.tall ?? 1 }
     fly = from ? 0 : 1
     level(); shown = s; part = -1
     marks = s.marks || []
@@ -185,6 +185,7 @@ export async function mountStage(canvas, build, { onProgress, onReady, onLabels 
   watch.observe(canvas.parentElement)
 
   const focus = new THREE.Vector3()
+  let tall = 1
   const place = (dt) => {
     if (fly < 1) fly = Math.min(1, fly + dt / 2.1)
     const t = ease(fly), a = from || view
@@ -196,8 +197,9 @@ export async function mountStage(canvas, build, { onProgress, onReady, onLabels 
     user.zoom += (user.zoomTo - user.zoom) * quick; user.pan.lerp(user.panTo, quick); focus.copy(cam.at).add(user.pan)
     const sway = calm ? 0 : Math.sin(uniforms.uTime.value * .13) * .035 * Math.min(1, user.zoom)
     const turn = cam.turn + user.turn + sway, tilt = cam.tilt + user.tilt
+    tall += (view.tall - tall) * (first ? 1 : 1 - Math.exp(-dt * 2)) // on a phone some steps are seen from farther away
     const usable = (W * (1 - 2 * Math.abs(shift[0]))) / H
-    let far = cam.far * user.zoom * (shift[1] ? 1.02 * H / W : Math.max(.8, 1.78 / usable))
+    let far = cam.far * user.zoom * (shift[1] ? 1.02 * tall * H / W : Math.max(.8, 1.78 / usable))
     ray.set(Math.sin(turn) * Math.cos(tilt), Math.sin(tilt), Math.cos(turn) * Math.cos(tilt))
     for (let i = 0; i < 60; i++, far += .25) { camera.position.copy(focus).addScaledVector(ray, far); const c = camera.position; if (!world.solid?.(c.x, c.y - .35, c.z, now)) break } // never inside the rock
     camera.lookAt(focus)
@@ -242,8 +244,8 @@ export async function mountStage(canvas, build, { onProgress, onReady, onLabels 
       p.set(...spot).project(camera)
       const x = (p.x * .5 + .5) * W, y = (-p.y * .5 + .5) * H
       el.style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0)`
-      el.classList.toggle('is-on', markAge > (from ? 1.5 : .5) + i * .16 && !lost && x > 0 && x < W && y > 0 && y < H)
-      el.classList.toggle('is-left', (m.left && x > 60 + el.lastChild.offsetWidth) || x > W - 60 - el.lastChild.offsetWidth); el.classList.toggle('is-low', y < 60)
+      el.classList.toggle('is-on', markAge > (from ? 1.5 : .5) + i * .16 && !lost && (!m.when || (now[shown.track] >= m.when[0] && now[shown.track] < m.when[1])) && x > 0 && x < W && y > 0 && y < H)
+      el.classList.toggle('is-left', (m.left && x > 32 + el.lastChild.offsetWidth) || x > W - ((shift[1] ? y < 210 : y > H - 200) ? 66 : 34) - el.lastChild.offsetWidth); el.classList.toggle('is-low', y < 60)
     })
     if (first) { first = false; onReady?.() }
     // sharpness follows the speed of the device
