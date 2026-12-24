@@ -102,12 +102,12 @@ export default function App() {
           <div className="topnav__links">
           {NAV.map((n) => n.items ? (
             // hover or keyboard focus opens a list of the section's pages; it shuts after a pick until the pointer leaves
-            <div key={n.to} className={`topnav__item${shutMenu === n.to ? ' is-shut' : ''}`} onMouseLeave={() => setShutMenu(null)}>
+            <div key={n.to} className={`topnav__item${n.items.length > 6 ? ' is-wide' : ''}${shutMenu === n.to ? ' is-shut' : ''}`} onMouseLeave={() => setShutMenu(null)}>
               <NavLink to={n.to} className={({ isActive }) => `topnav__link ${isActive ? 'is-active' : ''}`} aria-haspopup="true">
                 {n.label}
                 <svg className="topnav__chev" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="m6 9 6 6 6-6" /></svg>
               </NavLink>
-              <div className="topnav__drop" role="menu" aria-label={n.label}>
+              <div className="topnav__drop" role="menu" aria-label={n.label} style={{ '--rows': Math.ceil(n.items.length / 2) }}>
                 {n.items.map(([to, label, note]) => (
                   <NavLink key={to} to={to} role="menuitem" className={({ isActive }) => `topnav__dropitem${isActive && dropMatch(to, search) ? ' is-active' : ''}`}
                     onClick={(event) => { setShutMenu(n.to); event.currentTarget.blur() }}>
