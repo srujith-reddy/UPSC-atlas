@@ -8,6 +8,7 @@ import './geo.css'
 const WORLDS = {
   'earth-and-sun': () => import('./orbit/index.jsx'),
   'inside-the-earth': () => import('./inside/index.jsx'),
+  plates: () => import('./plates/index.jsx'),
   volcano: () => import('./volcano/index.jsx'),
   'volcano-types': () => import('./types/index.jsx'),
   'latitude-longitude': () => import('./globe/index.jsx'),
@@ -27,11 +28,18 @@ export default function WorldPage() {
   return w?.id === world ? <World key={world} {...w} /> : <div className="geo"><section className="geo-stage" /></div>
 }
 
-function World({ id, name, wait, steps: STEPS, build, More, kinds }) {
+function World({ id, name, wait, steps: STEPS, build, More, kinds, film }) {
+  // a story that explains itself inside the picture starts with its notes folded away
+  const [slim, setSlim] = useState(!!film), [open, setOpen] = useState(null), [play, setPlay] = useState(true), [hand, setHand] = useState(false)
+  const run = (on) => { setPlay(on); stage.current?.halt(!on) }, read = (m) => { setOpen(m); run(!m); if (!m) stage.current?.untap() }
   const box = useRef(null), canvas = useRef(null), card = useRef(null), stage = useRef(null)
   const [params, setParams] = useSearchParams()
   const at = Math.max(1, Math.min(STEPS.length, Number(params.get('step')) || 1)) - 1
   const [load, setLoad] = useState(0), [ready, setReady] = useState(false), [failed, setFailed] = useState(false)
+  const [mix, setMix] = useState(['sea', 'land', 'together'])
+  // in the Plate Lab the student builds the step: two plates and the way they move
+  const stepOf = (i, m = mix) => { const l = STEPS[i].lab; if (!l) return STEPS[i]; const [a, b, how] = m; return { ...STEPS[i], ...l[how === 'past' ? how : `${a === 'sea' ? a : b}|${a === 'sea' ? b : a}|${how}`] } }
+  const choose = (k, v) => { setMix((o) => o.map((x, i) => (i === k ? v : x))); setOpen(null); run(true) }
   const now = useRef(at)
   const go = (i) => {
     const k = Math.max(0, Math.min(STEPS.length - 1, i))
@@ -40,25 +48,30 @@ function World({ id, name, wait, steps: STEPS, build, More, kinds }) {
   // the scene keeps clear of the card: to the right of it, or above it on a phone
   const fit = () => {
     const s = stage.current; if (!s) return
-    if (wide()) s.shift((card.current.offsetLeft + card.current.offsetWidth) / 2 / box.current.offsetWidth, 0)
+    if (film) s.shift(0, 0) // the picture has its own place
+    else if (wide()) s.shift((card.current.offsetLeft + card.current.offsetWidth) / 2 / box.current.offsetWidth, 0)
     else s.shift(0, -card.current.offsetHeight / 2 / box.current.offsetHeight)
   }
   useEffect(() => {
     let gone = false
-    mountStage(canvas.current, build, { onProgress: (p) => !gone && setLoad(p), onReady: () => !gone && setReady(true) }).then((s) => {
+    // one moment later: in development React mounts everything twice, and two stages on one canvas would spoil each other's pictures
+    const begin = setTimeout(() => mountStage(canvas.current, build, { opening: stepOf(now.current), movable: !!film, onTap: (m) => { setOpen(m); run(false) }, onProgress: (p) => !gone && setLoad(p), onReady: () => !gone && setReady(true) }).then((s) => {
       if (gone) { s.dispose(); return }
       stage.current = s
-      if (import.meta.env.DEV) window.__geo = s
-      fit(); s.goTo(STEPS[now.current], true); s.start()
-    }).catch((e) => { console.error(e); if (!gone) setFailed(true) })
+      if (import.meta.env.DEV || import.meta.env.VITE_PROBE) window.__geo = s
+      fit(); s.goTo(stepOf(now.current), true); s.start()
+    }).catch((e) => { console.error(e); if (!gone) setFailed(true) }), 0)
     const watch = new ResizeObserver(fit)
     watch.observe(card.current); watch.observe(box.current)
-    return () => { gone = true; watch.disconnect(); stage.current?.dispose(); stage.current = null }
+    return () => { gone = true; clearTimeout(begin); watch.disconnect(); stage.current?.dispose(); stage.current = null }
   }, [])
-  useEffect(() => { if (now.current !== at) { now.current = at; stage.current?.goTo(STEPS[at]) } }, [at])
+  useEffect(() => { if (now.current !== at) { now.current = at; setOpen(null); setPlay(true); const s = stage.current, next = stepOf(at), late = s?.prepare(next); if (!late) { if (s) { s.goTo(next); setReady(true) } return } setReady(false); late.then(() => { if (now.current === at) { s.goTo(next); setReady(true) } }) } }, [at])
+  useEffect(() => { if (STEPS[now.current].lab) stage.current?.goTo(stepOf(now.current)) }, [mix.join()])
+  useEffect(fit, [slim, at])
   useEffect(() => {
     const key = (e) => {
       if (e.ctrlKey || e.metaKey || e.altKey || e.target.closest?.('input,textarea,select,[contenteditable]') || box.current.getBoundingClientRect().bottom < 200) return
+      if (e.key === 'Escape') read(null)
       if (e.key === 'ArrowRight') go(now.current + 1); else if (e.key === 'ArrowLeft') go(now.current - 1)
       else if (e.key === '+' || e.key === '=') stage.current?.zoom(.8); else if (e.key === '-') stage.current?.zoom(1.25)
     }
@@ -67,19 +80,42 @@ function World({ id, name, wait, steps: STEPS, build, More, kinds }) {
   }, [setParams])
   // on a phone the row of kinds is wider than the screen: bring the chosen one into view
   useEffect(() => { const a = box.current.querySelector('.geo-kinds [aria-current]'), n = a?.parentElement; if (n) n.scrollLeft = a.offsetLeft - (n.clientWidth - a.offsetWidth) / 2 }, [STEPS[at].kind])
-  const s = STEPS[at], looks = Object.keys(KEY).filter((k) => s.marks.some((m) => m.kind === k)), last = at === STEPS.length - 1
+  const s = stepOf(at), key_ = s.lab ? at + mix.join() : at, looks = Object.keys(KEY).filter((k) => s.marks.some((m) => m.kind === k)), last = at === STEPS.length - 1
+  // the picture and what stands on it. A story that explains itself keeps all its words beside the picture, never on top of it
+  const view = <>
+        <canvas ref={canvas} role="img" aria-label={`3D scene. Step ${at + 1}: ${s.title}`} />
+        <div className="geo-marks" aria-hidden={!film} key={key_}>{s.marks.map((m, i) => <span key={m.text} data-mark={i} className={m.cal ? `is-cal is-${m.cal[4]}` : m.big ? 'is-big' : m.kind ? `is-kind is-${m.kind}${m.more ? ' is-more' : ''}` : undefined} style={m.c ? { '--c': m.c } : undefined}><i /><b {...(m.more ? { role: 'button', tabIndex: 0, onClick: () => read(m), onKeyDown: (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); read(m) } } } : {})}>{m.cal ? <><u>{m.cal[0]}</u><em>{m.cal[1]}</em>{m.cal[2]}<small>{m.cal[3]}</small></> : m.kind ? <>{!film && TAGS[m.kind] && <u>{TAGS[m.kind]}</u>}{m.text}{m.sub && !film && <small>{m.sub}</small>}</> : m.text}</b></span>)}</div>
+        {s.chain && <div className="geo-say" key={'say' + key_}><i className="geo-say-line" /><i className="geo-say-ring" /><button type="button" className="geo-tag" onClick={(e) => { const m = s.marks.find((x) => x.text === e.currentTarget.textContent); if (m?.more) read(m) }} /></div>}
+        <div className="geo-back"><BackButton pathname={`/geography/${id}`} /></div>
+        <div className="geo-zoom" role="group" aria-label={film ? 'Move and zoom' : 'Zoom'}>
+          {film && <button type="button" aria-label="Move the picture" title={hand ? 'Dragging moves the picture. Press to turn it again' : 'Move the picture (or drag with the right mouse button)'} aria-pressed={hand} onClick={() => { setHand(!hand); stage.current?.hand(!hand) }}><svg viewBox="0 0 24 24" aria-hidden><path d="M12 3v18M3 12h18M9 6l3-3 3 3M9 18l3 3 3-3M6 9l-3 3 3 3M18 9l3 3-3 3" /></svg></button>}
+          <button type="button" aria-label="Zoom in" onClick={() => stage.current?.zoom(.8)}><svg viewBox="0 0 24 24" aria-hidden><path d="M12 5v14M5 12h14" /></svg></button>
+          <button type="button" aria-label="Zoom out" onClick={() => stage.current?.zoom(1.25)}><svg viewBox="0 0 24 24" aria-hidden><path d="M5 12h14" /></svg></button>
+          <button type="button" aria-label="Back to the first view" title="Back to the first view" onClick={() => stage.current?.home()}><svg viewBox="0 0 24 24" aria-hidden><path d="M5 11a7.500 7.500 0 1 1 1 5M5 5v6h6" /></svg></button>
+        </div>
+        <p className={`geo-note${at ? '' : ' is-first'}`}><span className="is-mouse">{film ? 'Drag to turn. Right-drag to move. Scroll to zoom.' : 'Drag to turn. Scroll to zoom in.'}</span><span className="is-touch">{film ? 'Drag to turn. Two fingers to move and zoom.' : 'Drag to turn. Pinch to zoom.'}</span> Not to scale.</p>
+        <div className={`geo-load${ready ? ' is-gone' : ''}`} aria-hidden={ready}><p>{failed ? 'The 3D view could not open here. The story below still works.' : wait}</p>{!failed && <i><b style={{ transform: `scaleX(${load})` }} /></i>}</div>
+  </>
   return (
     <div className="geo">
-      <section ref={box} className="geo-stage" aria-label={`${name}, in 3D`}>
-        <canvas ref={canvas} role="img" aria-label={`3D scene. Step ${at + 1}: ${s.title}`} />
-        <div className="geo-marks" aria-hidden key={at}>{s.marks.map((m, i) => <span key={m.text} data-mark={i} className={m.cal ? `is-cal is-${m.cal[4]}` : m.big ? 'is-big' : m.kind ? `is-kind is-${m.kind}` : undefined} style={m.c ? { '--c': m.c } : undefined}><i /><b>{m.cal ? <><u>{m.cal[0]}</u><em>{m.cal[1]}</em>{m.cal[2]}<small>{m.cal[3]}</small></> : m.kind ? <>{TAGS[m.kind] && <u>{TAGS[m.kind]}</u>}{m.text}{m.sub && <small>{m.sub}</small>}</> : m.text}</b></span>)}</div>
-        {looks.length > 1 && <ul className="geo-key" aria-label="What the labels mean">{looks.map((k) => <li key={k} className={`is-${k}`}><i />{KEY[k]}</li>)}</ul>}
-        <div className="geo-back"><BackButton pathname={`/geography/${id}`} /></div>
-        <div ref={card} className="geo-card">
+      <section ref={box} className={`geo-stage${hand ? ' is-hand' : ''}${film ? ' is-film' : ''}`} aria-label={`${name}, in 3D`}>
+        {film ? <div className="geo-view">{view}</div> : view}
+        {(s.clock || s.legend) && <div className="geo-bar">
+        {s.clock && <label className="geo-clock"><b>{s.clock.say(0)}</b><span>{s.clock.ends[0]}<input type="range" min="0" max="1" step="0.001" defaultValue="0" aria-label={s.clock.name} onChange={(e) => { run(false); stage.current?.seek(+e.target.value) }} />{s.clock.ends[1]}</span></label>}
+        {s.legend && <ul className="geo-legend">{s.legend.map(([c, t]) => <li key={t} style={{ '--c': c }}>{t}</li>)}</ul>}
+        </div>}
+        {open && <div className="geo-open" role="dialog" aria-label={open.text} style={{ '--c': open.c }}><button type="button" aria-label="Close" onClick={() => read(null)}><svg viewBox="0 0 24 24" aria-hidden><path d="M6 6l12 12M18 6L6 18" /></svg></button><h3>{open.text}</h3>{open.more.map(([k, t]) => <p key={k}><b>{k}</b>{rich(t)}</p>)}</div>}
+        {looks.length > 1 && !film && <ul className="geo-key" aria-label="What the labels mean">{looks.map((k) => <li key={k} className={`is-${k}`}><i />{KEY[k]}</li>)}</ul>}
+        <div ref={card} className={`geo-card${slim ? ' is-slim' : ''}`}>
           <div className="geo-top"><BackButton pathname={`/geography/${id}`} />
           <div className="geo-rail" role="group" aria-label="Steps">{STEPS.map((x, i) => <button key={x.title} type="button" className={i < at ? 'is-done' : ''} aria-current={i === at ? 'step' : undefined} aria-label={`Step ${i + 1}: ${x.title}`} title={x.title} onClick={() => go(i)}><i /></button>)}</div></div>
           <div key={at} className="geo-words" aria-live="polite">
-            {at === 0 ? <h1><small>{name}</small>{s.title}</h1> : <h2><small>Step {at + 1} of {STEPS.length}</small>{s.title}</h2>}
+            {at === 0 ? <h1><small>{film ? `Step 1 of ${STEPS.length}` : name}</small>{s.title}</h1> : <h2><small>Step {at + 1} of {STEPS.length}</small>{s.title}</h2>}
+            {s.lab && <div className="geo-lab">{[['First plate', 0, [['sea', 'Sea'], ['land', 'Land']]], ['Second plate', 1, [['sea', 'Sea'], ['land', 'Land']]], ['They move', 2, [['together', 'Together'], ['apart', 'Apart'], ['past', 'Past']]]].map(([t, k, list]) => <fieldset key={t}><legend>{t}</legend><div>{list.map(([v, l]) => <button key={v} type="button" aria-pressed={mix[k] === v} onClick={() => choose(k, v)}>{l}</button>)}</div></fieldset>)}</div>}
+            {s.chain && <div className="geo-segs" aria-hidden="true">{s.chain.map(([v, t], i) => <button key={t} type="button" tabIndex={-1} data-link={i} onClick={() => { setOpen(null); run(true); stage.current?.seek(v) }}><i /></button>)}</div>}
+            {s.chain && <ol key={key_} className={`geo-plot${s.lab ? ' is-lab' : ''}`} aria-label="What happens, in order">{s.chain.map(([v, t, words, to, , term], i) => { const m = typeof to === 'string' && s.marks.find((x) => x.text === to); return <li key={t} data-link={i}><button type="button" onClick={() => { setOpen(null); run(true); stage.current?.seek(v) }}><i /><span>{t}</span></button><div className="geo-tell"><div><p>{rich(words)}</p>{term && <p className="geo-term"><span>In exams</span><b>{term}</b></p>}{m?.more && <button type="button" className="geo-ask" onClick={() => read(m)}>More about this<svg viewBox="0 0 24 24" aria-hidden><path d="M9 5l7 7-7 7" /></svg></button>}</div></div></li> })}</ol>}
+            {film && <div className="geo-tools"><button type="button" aria-label={play ? 'Pause' : 'Play'} title={play ? 'Pause' : 'Play'} onClick={() => { setOpen(null); run(!play) }}><svg viewBox="0 0 24 24" aria-hidden>{play ? <path d="M9 6v12M15 6v12" /> : <path d="M8 5.500l10 6.500-10 6.500z" />}</svg></button><button type="button" aria-label="Start again" title="Start again" onClick={() => { read(null); stage.current?.replay() }}><svg viewBox="0 0 24 24" aria-hidden><path d="M5 12a7 7 0 1 0 2.200-5.100L5 9M5 4.500V9h4.500" /></svg></button></div>}
+            {film && <button type="button" className="geo-fold" aria-expanded={!slim} onClick={() => setSlim(!slim)}>{slim ? 'Read the notes' : 'Close the notes'}<svg viewBox="0 0 24 24" aria-hidden><path d={slim ? 'M6 9l6 6 6-6' : 'M6 15l6-6 6 6'} /></svg></button>}
             {s.text.map((t) => <p key={t}>{rich(t)}</p>)}
             {s.stages && <div className="geo-parts"><ol>{s.stages.map(([, t], i) => <li key={t} data-part={i}><span>{rich(t)}</span></li>)}</ol><button type="button" onClick={() => stage.current?.replay()}>Play it again</button></div>}
             {s.next && <Link className="geo-next" to={s.next[1]}>{s.next[0]}</Link>}
@@ -92,13 +128,6 @@ function World({ id, name, wait, steps: STEPS, build, More, kinds }) {
           </div>
         </div>
         {kinds && <nav className="geo-kinds" aria-label="Kinds of volcano"><Link to="/geography/volcano" aria-current={s.kind ? undefined : 'true'}>How it works</Link>{kinds.map(([k, t, n]) => <Link key={k} to={`/geography/volcano-types${n > 1 ? `?step=${n}` : ''}`} replace={!!s.kind} preventScrollReset aria-current={s.kind === k ? 'true' : undefined}>{t}</Link>)}</nav>}
-        <div className="geo-zoom" role="group" aria-label="Zoom">
-          <button type="button" aria-label="Zoom in" onClick={() => stage.current?.zoom(.8)}><svg viewBox="0 0 24 24" aria-hidden><path d="M12 5v14M5 12h14" /></svg></button>
-          <button type="button" aria-label="Zoom out" onClick={() => stage.current?.zoom(1.25)}><svg viewBox="0 0 24 24" aria-hidden><path d="M5 12h14" /></svg></button>
-          <button type="button" aria-label="Back to the first view" title="Back to the first view" onClick={() => stage.current?.home()}><svg viewBox="0 0 24 24" aria-hidden><path d="M5 11a7.500 7.500 0 1 1 1 5M5 5v6h6" /></svg></button>
-        </div>
-        <p className={`geo-note${at ? '' : ' is-first'}`}><span className="is-mouse">Drag to turn. Scroll to zoom in.</span><span className="is-touch">Drag to turn. Pinch to zoom.</span> Not to scale.</p>
-        <div className={`geo-load${ready ? ' is-gone' : ''}`} aria-hidden={ready}><p>{failed ? 'The 3D view could not open here. The story below still works.' : wait}</p>{!failed && <i><b style={{ transform: `scaleX(${load})` }} /></i>}</div>
       </section>
       <More />
     </div>
