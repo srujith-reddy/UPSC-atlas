@@ -93,6 +93,416 @@
    ]
   ]
  ],
+ "minerals": [
+  [
+   "What a mineral is",
+   [
+    [
+     "Could a quartz crystal, granite and obsidian all be classified as minerals? Use their structure or composition to decide.",
+     "Quartz is a mineral with an ordered structure and a defined composition. Granite is a rock made of several minerals. Obsidian is volcanic glass without an ordered crystal structure."
+    ],
+    [
+     "How can minerals form from magma, water and changes in solid rock?",
+     "Minerals can grow as magma cools, form when dissolved substances come out of water, or grow within solid rock when heat, pressure or fluids change it."
+    ],
+    [
+     "What does crystal form tell us about a mineral? Why do some crystals have poorly formed faces?",
+     "Crystal form is the outward shape that reflects the regular arrangement inside a mineral. A crystal may lack clear faces if it grew in a small space or against other grains."
+    ],
+    [
+     "Are all minerals equally common in rocks? Which elements and mineral group are especially common in Earth’s crust?",
+     "A small group of minerals makes up much of the crust. Oxygen and silicon are the two most abundant elements in the crust by weight. Minerals containing silicon and oxygen are called silicates. Feldspars are the most abundant group of rock-forming minerals."
+    ]
+   ]
+  ],
+  [
+   "How to test it",
+   [
+    [
+     "A pale mineral scratches glass but breaks in curved surfaces without cleavage. Another also scratches glass but has two obvious cleavage planes. Which clues suggest quartz and feldspar?",
+     "Quartz is harder, has no cleavage and commonly breaks with curved fracture. Feldspar has two cleavages and can also scratch ordinary glass. Colour alone is not decisive."
+    ],
+    [
+     "How does cleavage differ from fracture? Give one example of each.",
+     "Cleavage is the tendency to split along flat planes, as when mica splits into sheets. Fracture is the break that does not follow a cleavage plane. Quartz commonly breaks along curved surfaces."
+    ],
+    [
+     "A dark metallic mineral gives a reddish-brown mark on unglazed porcelain. Which colour is the streak, and why is it more diagnostic than the surface colour?",
+     "The reddish-brown powder is its streak and suggests hematite. Surface colour can vary with weathering or impurities. Powder colour is often more consistent."
+    ],
+    [
+     "What scale did Friedrich Mohs propose? Put its ten minerals in order from softest to hardest.",
+     "The Mohs scale of hardness. The order is talc, gypsum, calcite, fluorite, apatite, orthoclase feldspar, quartz, topaz, corundum and diamond."
+    ],
+    [
+     "An unknown mineral scratches calcite but is scratched by quartz. What can we infer about its hardness?",
+     "Its hardness is greater than 3 and less than 7 on the Mohs scale. This narrows the list but does not identify the mineral on its own."
+    ],
+    [
+     "Three unknown minerals have hardness values of 3, 6 and 7. Which are consistent with calcite, feldspar and quartz, and which should scratch ordinary glass?",
+     "Calcite is 3, common feldspar about 6 and quartz 7 on the Mohs scale. Feldspar and quartz can scratch ordinary glass, which is about 5.5."
+    ]
+   ]
+  ],
+  [
+   "Name the mineral",
+   [
+    [
+     "A mineral breaks into thin, flexible sheets. Which property have you observed, and which common mineral does it suggest?",
+     "You have observed cleavage in one main direction. Thin, flexible sheets suggest mica."
+    ],
+    [
+     "What are feldspars? Where are they commonly found and why are they useful?",
+     "Feldspars are a group of common silicate minerals. Potassium feldspar and plagioclase are examples. They occur in rocks such as granite and basalt and are used in making ceramics and glass."
+    ],
+    [
+     "Which mineral fizzes in dilute acid and is the main constituent of limestone and marble?",
+     "Calcite, a mineral made of calcium carbonate. It is the same mineral in both rocks, while limestone and marble form in different ways."
+    ],
+    [
+     "How are graphite and diamond alike, and why are their properties so different?",
+     "Both are made of carbon. Their atoms are joined in different ways. Graphite has layers that can slide over one another, making it soft. The atoms in diamond form a strong network, making it very hard."
+    ]
+   ]
+  ],
+  [
+   "Ores",
+   [
+    [
+     "A red-brown powder marks one iron mineral, and a second is strongly magnetic. Which minerals fit? Does identification establish that mining is economical?",
+     "Hematite commonly gives a reddish-brown streak, while magnetite is strongly magnetic. Ore status also depends on grade, quantity, costs and extraction conditions."
+    ],
+    [
+     "What is the difference between a mineral deposit and an ore?",
+     "A deposit is a natural concentration of mineral material. An ore is material from which something valuable, usually a metal, can be extracted economically. The value of an ore depends on grade, cost and available technology."
+    ],
+    [
+     "What do ferrous, non-ferrous and precious mean when grouping metallic mineral resources?",
+     "Ferrous refers to iron-bearing resources and, in many economic groupings, minerals used in iron and steel. Non-ferrous metals include copper and aluminium. Precious metals include gold, silver and platinum."
+    ],
+    [
+     "Name two iron ores and the principal ores of aluminium, copper and chromium.",
+     "Hematite and magnetite are important iron ores. Bauxite is the principal aluminium ore, chalcopyrite is a common copper ore, and chromite is the principal chromium ore."
+    ],
+    [
+     "Why do the Dharwar and Singhbhum shield regions often appear on maps of metallic minerals? How does this differ from the setting of coal in the Damodar Valley?",
+     "Old rocks and past geological activity in shield regions produced or preserved deposits of metals such as iron, copper and other minerals. Coal in the Damodar Valley accumulated from buried vegetation in younger sedimentary basins."
+    ],
+    [
+     "Can an ore and a mineral be the same substance? Use bauxite, hematite and quartz to explain why an ore is an economic category.",
+     "Hematite is a mineral and can be an iron ore where it can be worked economically. Bauxite is a rock rich in aluminium minerals and is an aluminium ore. Quartz is a mineral and its presence alone does not make a deposit an ore."
+    ]
+   ]
+  ]
+ ],
+ "igneous": [
+  [
+   "What they are",
+   [
+    [
+     "What are igneous rocks? Why are they sometimes called primary rocks?",
+     "Igneous rocks form when magma or lava cools and becomes solid. They are called primary rocks because they form directly from molten material and can provide material for other rocks."
+    ],
+    [
+     "How do intrusive and extrusive igneous rocks differ in place of formation, cooling and grain size?",
+     "Intrusive rocks cool below the surface. Slow cooling usually gives crystals time to grow, as in granite.\n\nExtrusive rocks form at or near the surface. Rapid cooling usually gives small crystals or a glassy texture, as in basalt or obsidian."
+    ],
+    [
+     "Why are fossils uncommon in igneous rocks?",
+     "The heat of magma or lava usually destroys remains. Fossils are more often preserved in sediment deposited between or around lava flows."
+    ]
+   ]
+  ],
+  [
+   "Read the grains",
+   [
+    [
+     "Two basaltic bodies have similar chemistry. One is coarse-grained below ground and the other is fine-grained at the surface. Name them and explain the contrast.",
+     "Gabbro and basalt. Slow cooling underground allows larger crystals. Fast cooling at the surface makes a finer texture."
+    ],
+    [
+     "A rock has visible grains of quartz, feldspar and mica. What is the likely rock, and what does its texture tell you?",
+     "It is likely granite. Its large grains point to slow cooling below the surface."
+    ],
+    [
+     "A dark rock has crystals too small to see easily and came from a lava flow. What is it likely to be?",
+     "Basalt. It commonly forms when dark, iron- and magnesium-rich lava cools quickly at the surface."
+    ],
+    [
+     "Compare granite with its fine-grained equivalent and basalt with its coarse-grained equivalent.",
+     "Granite and rhyolite have broadly similar silica-rich composition. Granite is coarse and intrusive. Rhyolite is fine and extrusive.\n\nBasalt and gabbro have broadly similar composition. Basalt is fine and extrusive. Gabbro is coarse and intrusive."
+    ],
+    [
+     "Why can a volcanic rock contain both large and small crystals?",
+     "Some crystals grew while magma was cooling slowly below the surface. After the magma rose or erupted, the remaining melt cooled faster and formed much smaller crystals around them."
+    ],
+    [
+     "Granite and rhyolite can have similar compositions, yet one has larger crystals. Which is which, and what do they tell you about the place of cooling?",
+     "Granite has larger crystals because it cools slowly underground. Rhyolite cools quickly at or near the surface and usually has fine crystals."
+    ]
+   ]
+  ],
+  [
+   "Light and dark",
+   [
+    [
+     "How do granite and basalt generally differ in colour, composition and density?",
+     "Granite is usually lighter-coloured, richer in silica and less dense. Basalt is usually darker, richer in iron and magnesium and denser. Colour is a clue and should be checked with other properties."
+    ],
+    [
+     "What do felsic, intermediate, mafic and ultramafic tell us about an igneous rock?",
+     "These words describe composition. Felsic rocks such as granite are rich in silica. Diorite and andesite are intermediate. Basalt and gabbro are mafic, with more iron and magnesium. Peridotite is ultramafic and is common in the upper mantle."
+    ]
+   ]
+  ],
+  [
+   "Special rocks",
+   [
+    [
+     "What features distinguish pegmatite, obsidian, pumice and tuff?",
+     "Pegmatite has very large crystals. Obsidian is volcanic glass formed by very fast cooling.\n\nPumice is full of holes left by gas bubbles and can be very light. Tuff forms when volcanic ash builds up and becomes rock."
+    ],
+    [
+     "How can molten rock form a coarse-grained body at depth, a sheet between rock layers or a sheet across rock layers?",
+     "Slow cooling inside a large body of magma can form a coarse-grained mass. A sill forms when magma spreads between existing layers. A dyke forms when it cuts across layers."
+    ],
+    [
+     "What rock is typical of the Deccan Traps, how did it form, and which important soil can develop on it?",
+     "Basalt. Repeated lava flows spread over a large area and hardened. Their weathering helped form black soil, also called regur or black cotton soil."
+    ],
+    [
+     "Assess two claims: (1) anthracite is a silica-rich volcanic rock, and (2) a sample labelled andesite can be common in a volcanic arc. Name the rock or material behind each term.",
+     "1 is incorrect. Anthracite is high-rank coal. Claim 2 is correct. Andesite is a volcanic rock with intermediate silica content and commonly occurs in volcanic arcs."
+    ]
+   ]
+  ]
+ ],
+ "sedimentary": [
+  [
+   "From sand to stone",
+   [
+    [
+     "How does exposed rock become a sedimentary rock? Give the main steps in order.",
+     "Existing rock breaks down by weathering. Material may then be removed and carried by water, wind, ice or gravity. It settles as sediment. Burial can compact the grains, and minerals can cement them together. This change into solid rock is called lithification."
+    ],
+    [
+     "How can you tell compaction from cementation?",
+     "Compaction presses grains together and often reduces the spaces between them. Cementation happens when minerals fill some of those spaces and bind the grains."
+    ],
+    [
+     "Why do many sedimentary rocks form layers? What do bedding, ripples and fossils tell us?",
+     "Layers can form when material is laid down at different times or under different conditions. Bedding marks the layers. Ripples can show past water or wind movement. Fossils give clues to the age and environment in which the sediment collected."
+    ],
+    [
+     "In a sequence of sedimentary layers that has not been overturned, which layers are older? What can cross-bedding tell us about the original environment?",
+     "Lower layers are generally older than those above. Cross-bedding forms when ripples or dunes move and build sloping layers. It can help show the direction of the old current or wind."
+    ]
+   ]
+  ],
+  [
+   "Three groups",
+   [
+    [
+     "What are mechanically formed, organically formed and chemically formed sedimentary rocks? Give examples.",
+     "Mechanically formed rocks are made of pieces of older rock, as in sandstone and conglomerate.\n\nOrganically formed rocks come from plant or animal remains, as in coal and chalk.\n\nChemically formed rocks grow when dissolved minerals come out of water, as in rock salt and some limestones."
+    ],
+    [
+     "What do conglomerate and breccia have in common, and how do you tell them apart?",
+     "Both contain large rock fragments. Conglomerate has mainly rounded fragments. Breccia has mainly sharp-edged fragments. Rounded fragments often point to more wearing down during transport."
+    ],
+    [
+     "Identify the usual rock formed from sand and from fine mud. Which fine-grained rock splits easily along thin layers?",
+     "Sand commonly becomes sandstone. Fine mud can become mudstone or shale. Shale commonly splits along thin layers."
+    ],
+    [
+     "A limestone contains shell fragments and an adjacent bed consists of rock salt. Compare the two depositional processes.",
+     "Shell-rich limestone accumulates biological carbonate remains that become cemented. Rock salt precipitates as water evaporates and dissolved halite reaches saturation."
+    ],
+    [
+     "How can limestone form in more than one way? Where does chalk fit?",
+     "Some limestone forms from shells and skeletons that build up on a sea floor. Some forms when calcium carbonate comes out of water. Chalk is a soft, fine limestone made mainly from the remains of tiny marine organisms."
+    ],
+    [
+     "Which minerals may be left when salty water evaporates, and what are the rocks called?",
+     "As water evaporates, dissolved minerals can form layers of gypsum, halite and other salts, including some potassium salts. These are called evaporites."
+    ]
+   ]
+  ],
+  [
+   "Coal and salt",
+   [
+    [
+     "How does coal form, and how does its origin differ from that of rock salt?",
+     "Coal forms from buried plant remains that change under pressure and heat over long periods. Rock salt forms when dissolved salt is left behind as water evaporates."
+    ],
+    [
+     "Put peat, lignite, bituminous coal and anthracite in order of increasing rank. What usually happens to moisture and carbon content along the sequence?",
+     "Peat is a precursor, followed by lignite, bituminous coal and anthracite. With continued coal formation, the material generally loses moisture and its proportion of fixed carbon increases."
+    ],
+    [
+     "How can a dry inland lake basin leave mineral deposits behind? Give an Indian example.",
+     "Water carries dissolved substances into a basin with little or no outlet. When it evaporates, salts are left behind. Sambhar Lake in Rajasthan is an example of a salt-producing inland lake."
+    ]
+   ]
+  ],
+  [
+   "Life in stone",
+   [
+    [
+     "Why are fossils usually better preserved in sedimentary rocks than in metamorphic or igneous rocks?",
+     "Sediment can bury remains without melting them or greatly changing them. The heat of magma and the heat and pressure of metamorphism can destroy or blur fossils."
+    ]
+   ]
+  ],
+  [
+   "Water and oil",
+   [
+    [
+     "How do porosity and permeability differ? Why can clay hold water but let little water pass through?",
+     "Porosity is the share of a rock or sediment made up of spaces. Permeability is how easily those spaces let water pass. Clay can have many tiny spaces, but water moves very slowly through them."
+    ],
+    [
+     "How can chalk hold and transmit groundwater while clay usually slows its movement?",
+     "Chalk can contain pores and cracks that store water. Connected cracks can let water move through it. Clay has very small openings, so it commonly holds water but passes it slowly."
+    ],
+    [
+     "How do rocks in an oil or gas field act as a source, a store and a seal?",
+     "An organic-rich rock such as shale may produce oil or gas. A porous and permeable rock such as sandstone can store it. A layer that water and gas pass through very slowly, such as shale or salt, can trap it below."
+    ]
+   ]
+  ]
+ ],
+ "metamorphic": [
+  [
+   "What changes a rock",
+   [
+    [
+     "What is metamorphism? What happens when the original rock melts completely?",
+     "In metamorphism, a rock changes under heat, pressure or the action of fluids while remaining mainly solid. If it melts and later hardens, the new rock is igneous."
+    ],
+    [
+     "What kinds of rock can become metamorphic? What is a parent rock?",
+     "Igneous, sedimentary and older metamorphic rocks can all change. The parent rock is the original rock before the change."
+    ],
+    [
+     "What is recrystallisation in a metamorphic rock?",
+     "Minerals can grow again or form new crystals while the rock stays solid. For example, small calcite grains in limestone can grow and fit tightly together as marble forms."
+    ]
+   ]
+  ],
+  [
+   "Where it happens",
+   [
+    [
+     "What separate evidence would favour contact metamorphism or regional metamorphism?",
+     "A narrow baked zone around an intrusion favours contact metamorphism. Widespread foliation and mineral changes across a mountain belt favour regional heat, pressure and deformation."
+    ],
+    [
+     "How do contact, regional and dynamic metamorphism differ?",
+     "Contact metamorphism occurs near hot magma and is mainly caused by heat.\n\nRegional metamorphism affects large areas, often during mountain building, where rocks face heat and pressure.\n\nDynamic metamorphism occurs mainly where rocks are strongly broken or changed by movement along faults."
+    ],
+    [
+     "Why does rock next to an intrusion often show stronger metamorphic change than rock farther away?",
+     "The rock next to the magma receives more heat. The altered band around the intrusion is often strongest close to it and weaker farther away."
+    ]
+   ]
+  ],
+  [
+   "Sheets and bands",
+   [
+    [
+     "Distinguish foliation and banding. Why do some metamorphic rocks show neither?",
+     "Foliation is a sheet-like arrangement of minerals or grains. Banding is separation into visible layers rich in different minerals, as in gneiss. Some rocks, such as many marbles and quartzites, have grains that do not line up in sheets."
+    ],
+    [
+     "Place slate, phyllite, schist and gneiss in order of increasing metamorphic grade along one common path from shale.",
+     "Slate, then phyllite, schist and gneiss. Slate splits along smooth planes. Phyllite has a slight sheen. Schist commonly shows larger visible mica grains. Gneiss often has light and dark bands."
+    ],
+    [
+     "What simple clues distinguish slate, sandstone and granite in hand specimens?",
+     "Slate splits along smooth planes. Sandstone commonly shows grains of sand joined together and may show bedding. Granite has visible crystals that grew together, usually including quartz and feldspar."
+    ]
+   ]
+  ],
+  [
+   "Parents and children",
+   [
+    [
+     "What do limestone and quartz-rich sandstone commonly become under metamorphism? Name the parent rocks when given only marble and quartzite.",
+     "Limestone becomes marble. Quartz-rich sandstone becomes quartzite. In the reverse direction, marble points to a carbonate parent and quartzite to a quartz-rich sandstone parent."
+    ],
+    [
+     "Which rock can form from basalt or gabbro during metamorphism, and which rock can form from granite under strong metamorphism?",
+     "Basalt or gabbro can become amphibolite under suitable heat and pressure. Granite can become gneiss. Gneiss can also form from other parent rocks."
+    ],
+    [
+     "How do you tell a piece of marble and a piece of quartzite apart if both are light-coloured and lack visible layers?",
+     "Marble commonly fizzes with dilute acid and is softer. Quartzite usually does not fizz and is hard enough to scratch glass."
+    ],
+    [
+     "Classify granite, shale, slate and quartzite by how they formed. Which pair is a parent-to-product relationship?",
+     "Granite: cooled magma. Shale: lithified mud. Slate: metamorphosed fine-grained sedimentary rock such as shale. Quartzite: metamorphosed quartz sandstone. Shale–slate is the parent–product pair."
+    ],
+    [
+     "A limestone and a sandstone undergo metamorphism. What rocks can form, and which new rock can still react readily with dilute acid?",
+     "Limestone becomes marble. Quartz-rich sandstone becomes quartzite. Calcite-rich marble still fizzes with dilute acid; pure quartzite does not."
+    ]
+   ]
+  ]
+ ],
+ "rock-cycle": [
+  [
+   "The circle",
+   [
+    [
+     "What is the rock cycle? Why does it have no fixed starting point?",
+     "It is the set of changes by which rocks form and change over time. Any rock type can be exposed and worn down, buried and changed, or heated until it melts. The route depends on what happens to the rock."
+    ],
+    [
+     "Who is commonly credited with an early account of rocks being repeatedly formed, worn down and renewed? What idea is associated with James Hutton?",
+     "James Hutton described Earth as changing through repeated processes over long periods. His work helped lay the foundation for the modern idea of the rock cycle."
+    ],
+    [
+     "How do uplift, burial and plate movement keep the rock cycle going?",
+     "Uplift brings deep rock to the surface, where weathering and erosion act on it. Burial presses and heats sediment and rock. Plate movement can lift land, bury material and help form magma."
+    ],
+    [
+     "Is the rock cycle the same as weathering? Where does weathering fit in it?",
+     "Weathering is the breaking down or chemical change of rock where it lies. It is one part of the rock cycle and can supply fragments or dissolved material for later deposition."
+    ]
+   ]
+  ],
+  [
+   "Many ways",
+   [
+    [
+     "Can a sedimentary rock become an igneous rock without passing through a recognisable metamorphic rock stage? What process must occur?",
+     "Yes. It must melt and then crystallise or solidify. Weathering, burial and other steps depend on the route through the rock cycle."
+    ],
+    [
+     "Can igneous rock become metamorphic without first becoming sedimentary? Can sedimentary rock become igneous without a separate named metamorphic stage?",
+     "Yes to both. Heat and pressure can change an igneous rock directly into metamorphic rock. Sedimentary rock can melt, and the melt can cool to form igneous rock."
+    ],
+    [
+     "Trace one possible route from granite to sandstone and then quartzite.",
+     "Weathering and erosion can release quartz grains from granite. They can be carried, deposited and cemented into sandstone. Heat and pressure can then turn the sandstone into quartzite."
+    ],
+    [
+     "Trace a limestone rock along three routes, one ending in marble, one in new sediment and one in dissolved material.",
+     "Buried limestone can change into marble under heat and pressure. Exposed limestone can break into fragments that are carried away. Slightly acidic water can also dissolve calcium carbonate and carry it in solution."
+    ]
+   ]
+  ],
+  [
+   "Words",
+   [
+    [
+     "How does petrology differ from mineralogy?",
+     "Petrology studies rocks, including their composition and origin. Mineralogy studies minerals, including how they form, their structure and how to identify them."
+    ]
+   ]
+  ]
+ ],
  "plates": [
   [
    "Continents that moved",

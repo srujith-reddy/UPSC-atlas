@@ -1,0 +1,15 @@
+/* the lines of the story: large, short, one at a time; the word that matters is gold */
+.geo-caps { position: absolute; inset: 0; pointer-events: none; -webkit-user-select: none; user-select: none; }
+.geo-caps::before { content: ''; position: absolute; left: 0; top: 0; width: min(760px, 90%); height: 300px; background: radial-gradient(farthest-side at 0 0, rgba(3, 8, 22, .72), rgba(3, 8, 22, .36) 50%, transparent); }
+.geo-caps p { position: absolute; left: 34px; top: 28px; text-wrap: balance; width: max-content; max-width: min(440px, 54%); margin: 0; font: 800 clamp(27px, 2.7vw, 42px)/1.1 var(--display); letter-spacing: -.03em; color: #fff; }
+.geo-caps span { display: inline-block; opacity: 0; filter: blur(9px); transform: translateY(.55em); text-shadow: 0 2px 26px rgba(2, 7, 20, .65); transition: opacity .3s, filter .3s, transform .35s ease-in; }
+.geo-caps .is-past span { transform: translateY(-.35em); }
+.geo-caps .is-now span { opacity: 1; filter: none; transform: none; transition: opacity .7s ease, filter .8s ease, transform .9s cubic-bezier(.16, .8, .2, 1); transition-delay: calc(.32s + var(--i) * .11s); }
+.geo-caps em { display: inline-block; font-style: normal; background: linear-gradient(100deg, #ffe2ae, #ffb04f 60%, #ff8a3a); -webkit-background-clip: text; background-clip: text; color: transparent; text-shadow: none; padding-bottom: .12em; margin-bottom: -.12em; }
+@media (max-width: 900px) {
+  .geo-caps p { left: 68px; top: 15px; max-width: calc(100% - 136px); font-size: 21px; }
+  .geo-caps::before { height: 170px; width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .geo-caps span { filter: none; transform: none !important; }
+}

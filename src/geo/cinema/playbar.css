@@ -1,0 +1,41 @@
+/* the play bar, and what makes room for it (.has-bar) */
+.geo-play { position: absolute; z-index: 2; left: 50%; bottom: 18px; display: flex; align-items: center; gap: 14px; width: min(520px, calc(100% - 170px)); padding: 8px 10px 8px 8px; border-radius: 99px; background: rgba(6, 13, 28, .66); -webkit-backdrop-filter: blur(16px) saturate(1.4); backdrop-filter: blur(16px) saturate(1.4); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .16), 0 14px 40px -12px rgba(0, 0, 0, .7); transform: translateX(-50%); }
+.geo-play button { display: grid; place-items: center; flex: none; padding: 0; border: 0; background: none; color: #fff; cursor: pointer; }
+.geo-play svg, .geo-pulse svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.geo-play .is-main { width: 54px; height: 54px; border-radius: 50%; background: linear-gradient(180deg, #ffa24a, #f4701c); color: #1c0d02; box-shadow: 0 6px 20px -4px rgba(255, 125, 35, .7); transition: transform .2s; }
+.geo-play .is-main:hover { transform: scale(1.06); }
+.geo-play .is-main svg { width: 27px; height: 27px; }
+.geo-play .is-again { width: 42px; height: 42px; border-radius: 50%; }
+.geo-play .is-again:hover { background: rgba(255, 255, 255, .14); }
+.geo-play button:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.geo-play .is-line { display: flex; flex: 1; gap: 5px; min-width: 0; }
+.geo-play .is-line button { flex: 1 1 0; min-width: 0; height: 40px; }
+.geo-play .is-line i { position: relative; display: block; width: 100%; height: 5px; border-radius: 5px; background: rgba(255, 255, 255, .24); overflow: hidden; transition: height .2s; }
+.geo-play .is-line button:hover i { height: 9px; }
+.geo-play .is-line i::after { content: ''; position: absolute; inset: 0; background: #ffb56b; transform: scaleX(0); transform-origin: 0 0; }
+.geo-play .is-past i::after { transform: none; }
+.geo-play .is-now i::after { transform: scaleX(var(--p, 0)); }
+.geo-pulse { position: absolute; z-index: 1; left: 50%; top: 47%; display: grid; place-items: center; width: 92px; height: 92px; margin: -46px 0 0 -46px; border-radius: 50%; background: rgba(6, 13, 28, .6); color: #fff; pointer-events: none; opacity: 0; animation: geo-pulse .75s ease-out; }
+.geo-pulse svg { width: 42px; height: 42px; }
+@keyframes geo-pulse { 0% { opacity: 0; transform: scale(.7); } 25% { opacity: 1; transform: none; } 100% { opacity: 0; transform: scale(1.35); } }
+.has-bar.is-film .geo-words small { margin-right: 0; }
+.has-bar .geo-note.is-first { animation: geo-hint 9s forwards; }
+@keyframes geo-hint { 85% { opacity: 1; } 100% { opacity: 0; visibility: hidden; } }
+@media (max-width: 900px) {
+  .geo-play { bottom: 10px; width: calc(100% - 20px); gap: 10px; padding: 5px 6px 5px 5px; }
+  .geo-play .is-main { width: 50px; height: 50px; }
+  .has-bar .geo-note.is-first { left: 14px; right: 66px; top: auto; bottom: 78px; }
+  .has-bar .geo-plot { min-height: 128px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .geo-pulse { animation: none; }
+}
+.geo-play .is-again:disabled { visibility: hidden; }
+@media (max-width: 900px) {
+  .has-bar.is-film .geo-zoom button:not(:last-child) { display: none; }
+  .has-bar .geo-note.is-first { right: 14px; }
+}
+.has-bar .geo-note.is-first { top: auto; bottom: 88px; right: 74px; }
+@media (max-width: 900px) {
+  .has-bar .geo-note.is-first { right: 14px; bottom: 78px; }
+}

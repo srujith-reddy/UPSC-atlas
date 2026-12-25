@@ -24,11 +24,11 @@ float melt(vec2 p, vec2 v, float crust){ // two copies of the noise slide along 
   return mix(.56+(n.r-.5)*1.05+(m.b-.5)*.35-(1.-smoothstep(.0,.2,n.g))*.0+smoothstep(.5,.0,n.g)*.16, .16+edge*.72+(n.r-.5)*.5+(m.r-.5)*.25, crust);
 }`
 
-export async function mountStage(canvas, build, { onProgress, onReady, onLabels, onTap, opening, movable = false } = {}) {
+export async function mountStage(canvas, build, { onProgress, onReady, onLabels, onTap, onPress, onEnd, layers = [], opening, movable = false } = {}) {
   const small = Math.min(window.innerWidth, window.innerHeight) < 560
   const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' })
-  let sharp = Math.min(window.devicePixelRatio || 1, small ? 1.6 : 1.5)
+  let sharp = Math.min(window.devicePixelRatio || 1, small ? 1.6 : 1.5), rough = 0
   renderer.toneMapping = THREE.ACESFilmicToneMapping
   renderer.toneMappingExposure = .95
   renderer.shadowMap.enabled = true
@@ -162,7 +162,7 @@ export async function mountStage(canvas, build, { onProgress, onReady, onLabels,
   }
   const zoom = (k, x, y) => {
     touch()
-    const old = user.zoomTo, z = user.zoomTo = Math.min(1.35, Math.max(near, old * k)), q = z / old
+    const old = user.zoomTo, z = user.zoomTo = Math.min(1.35, Math.max(world.nearest?.() ?? near, old * k)), q = z / old
     if (z >= 1) { if (!movable || (k > 1 && old < 1)) user.panTo.set(0, 0, 0) }
     else if (q > 1) user.panTo.multiplyScalar(Math.max(0, (1 - z) / (1 - old)))
     else if (x != null && !world.eye?.() && reach(x, y)) user.panTo.add(cam.at).sub(spot).multiplyScalar(q).add(spot).sub(cam.at)
@@ -194,7 +194,7 @@ export async function mountStage(canvas, build, { onProgress, onReady, onLabels,
     } else if (slide) pan(dx, dy)
     else { touch(); const k = .35 + .65 * Math.min(1, user.zoom), way = world.eye?.() ? -.55 : 1; user.vTurn = -dx * .0052 * k * way; user.turn += user.vTurn; user.tilt += dy * .004 * k * way }
   }
-  const up = (e) => { if (world.tap && press && e.type === 'pointerup' && Math.hypot(e.clientX - press[0], e.clientY - press[1]) < 6 && performance.now() - press[2] < 500) { const s = reach(...inBox(e)), card = s && world.tap(s); if (card) onTap?.(card) } press = null; touches.delete(e.pointerId); pinch = 0; mid = null }
+  const up = (e) => { if (onPress && press && e.type === 'pointerup' && e.button === 0 && Math.hypot(e.clientX - press[0], e.clientY - press[1]) < 6 && performance.now() - press[2] < 400) onPress(); if (world.tap && press && e.type === 'pointerup' && Math.hypot(e.clientX - press[0], e.clientY - press[1]) < 6 && performance.now() - press[2] < 500) { const s = reach(...inBox(e)), card = s && world.tap(s); if (card) onTap?.(card) } press = null; touches.delete(e.pointerId); pinch = 0; mid = null }
   const twice = (e) => zoom(.5, ...inBox(e))
   // the wheel goes into the scene and back out; once it is fully out, it scrolls the page as usual
   const wheel = (e) => {
@@ -275,9 +275,9 @@ export async function mountStage(canvas, build, { onProgress, onReady, onLabels,
   // the words stand beside the picture; in the picture a ring marks the thing they speak of, with its name next to it
   let sayBox = null, tagAt = null, tagBad = 0, tagText = ''
   const find = (id) => root.querySelector(id)
-  const subject = (i) => { const t = shown.chain[i][3]; return typeof t === 'string' ? marks.find((m) => m.text === t) : t }
+  const subject = (i) => { const t = [shown.chain[i][3]].flat()[0]; return typeof t === 'string' ? marks.find((m) => m.text === t) : t }
   const say = (dt) => {
-    const holder = find('.geo-say'); if (!holder) return
+    const holder = find('.geo-say'); if (!holder && !layers.length && !onEnd) return
     const on = beat(), fresh = on !== link, c = shown.chain, to = c[on + 1]?.[0], m = subject(on), all = root.querySelectorAll('[data-link]'); if (all.length < c.length) return
     if (fresh) {
       link = on; viewTo = aimAt(on); tagAt = null
@@ -286,6 +286,7 @@ export async function mountStage(canvas, build, { onProgress, onReady, onLabels,
     }
     const p1 = (to ? Math.min(1, (now[shown.track] - c[on][0]) / (to - c[on][0])) : 1).toFixed(3); all.forEach((el) => { if (el.classList.contains('is-now')) el.style.setProperty('--p', p1) })
     const clock = find('.geo-clock'); if (clock && shown.clock) { const v = now[shown.track], k = clock.querySelector('input'); if (document.activeElement !== k || !halt) k.value = v; const t = shown.clock.say(v), b = clock.querySelector('b'); if (b.textContent !== t) b.textContent = t }
+    const e = !told(); if (e !== ended) { ended = e; onEnd?.(e) } for (const f of drawn) f(dt, on, fresh); if (!holder) return
     const tag = holder.querySelector('.geo-tag'), text = m?.text ?? c[on][1]; if (tagText !== text || !tag.textContent) { tag.textContent = tagText = text; tag.classList.toggle('is-more', !!m?.more) }
     const at = m && (world.where?.(m) ?? m.at); sayBox = null
     let ok = !!at && markAge > .7 && fly > .8 && !blocked(at)
@@ -301,6 +302,13 @@ export async function mountStage(canvas, build, { onProgress, onReady, onLabels,
     }
     holder.classList.toggle('is-tied', ok)
   }
+  // what stands on the picture comes in layers that know nothing of each other (see cinema/). A layer gets these tools and is called in every picture: (dt, beat, fresh)
+  let ended = null
+  const drawn = layers.map((make) => make({
+    find, size: () => [W, H], marks: () => marks, step: () => shown, touched: () => touches.size > 0,
+    spot: (m) => { p.set(...(world.where?.(m) ?? m.at)).project(camera); const x = (p.x * .5 + .5) * W, y = (-p.y * .5 + .5) * H; return [x, y, p.z < 1 && x > 8 && x < W - 8 && y > 8 && y < H - 8] },
+    speed: () => (fly > .85 ? Math.hypot(drift.x, drift.y, drift.z) / view.far + Math.abs(drift.turn) + Math.abs(drift.far) / view.far : 9),
+  }))
   // beside the card only the names of the last two things stay, never the one the card speaks of
   const whisper = () => { const v = now[shown.track], me = subject(link); return new Set(marks.filter((m) => m !== me && (!m.when || (v >= m.when[0] && v < m.when[1]))).sort((a, b) => (b.when?.[0] ?? 0) - (a.when?.[0] ?? 0)).slice(0, W < 700 ? 1 : 2)) }
   const draw = (ms) => {
@@ -313,7 +321,7 @@ export async function mountStage(canvas, build, { onProgress, onReady, onLabels,
       const rate = world.rates?.[k] ?? 1.7, d = aim[k] - now[k], even = k === shown?.track && world.even?.[k] // what this step shows forming moves at a steady pace; the rest just catches up
       if (even && shown.chain && fly > .55) {
         if (halt || movable && !calm && (touches.size || led < .6 && away())) { pace *= Math.exp(-dt * 5); now[k] = Math.min(aim[k], now[k] + pace * dt); continue }
-        const i = beat(), next = shown.chain[i + 1]; if (!next) continue
+        const i = beat(), next = shown.chain[i + 1] ?? (world.toEnd && d > .0005 ? [aim[k]] : null); if (!next) continue
         const v = (next[0] - shown.chain[i][0]) / Math.max(wait(shown.chain[i]), (next[0] - shown.chain[i][0]) / even); pace += (v - pace) * (1 - Math.exp(-dt * 2.5)); now[k] = Math.min(aim[k], now[k] + pace * (calm ? 1.5 : 1) * dt); continue
       }
       if (even && fly > .55 && Math.abs(d) > .0005) { now[k] += Math.sign(d) * Math.min(Math.abs(d), even * dt * (calm ? 3 : 1)); continue }
@@ -350,7 +358,9 @@ export async function mountStage(canvas, build, { onProgress, onReady, onLabels,
     })
     if (first) { first = false; onReady?.() }
     // sharpness follows the speed of the device
-    if (fly === 1 && raw < 400) { slow = slow * .94 + raw * .06; if (++frames > 70) { frames = 0; if (slow > 38 && sharp > .7) { sharp = Math.max(.7, sharp * .82); size() } } }
+    if (fly === 1 && raw < 400) { slow = slow * .94 + raw * .06; if (++frames > 70) { frames = 0; const least = world.crisp ? .85 : .7; if (!rough && slow > 38 && sharp > least) { sharp = Math.max(least, sharp * .82); size() } } }
+    // zoomed in: the student looks at the details, so every point of the screen is drawn
+    if (world.crisp) { const near = user.zoomTo < .72, full = Math.min(window.devicePixelRatio || 1, 1.5); if (near !== !!rough) { if (near) { rough = sharp; sharp = Math.max(sharp, full) } else { sharp = rough; rough = 0 } size() } }
   }
   const eye = new IntersectionObserver(([e]) => { seen = e.isIntersecting })
   eye.observe(canvas)
