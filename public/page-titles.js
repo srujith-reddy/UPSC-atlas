@@ -37,6 +37,7 @@
     '/geography': 'Geography in 3D for UPSC Prelims',
     '/geography/earth-and-sun': 'Earth, Sun and Seasons in 3D for UPSC',
     '/geography/inside-the-earth': 'Interior of the Earth in 3D for UPSC',
+    '/geography/plates': 'Plate Tectonics and Mountains in 3D for UPSC',
     '/geography/volcano': 'How a Volcano Works, in 3D, for UPSC',
     '/geography/volcano-types': 'Types of Volcanoes in 3D for UPSC',
     '/geography/magma-bodies': 'Batholith, Dyke, Sill, Laccolith in 3D for UPSC',

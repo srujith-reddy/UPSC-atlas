@@ -23,7 +23,7 @@ export default function Essentials() {
           <div className="atlas-card__art" aria-hidden />
           <div className="atlas-card__body">
             <h2>Geography in 3D</h2>
-            <p>Open a volcano, follow lava down its side, watch magma harden below the ground, and turn the Earth to see latitude, longitude and time. Step by step, in simple English.</p>
+            <p>Watch continents drift and an ocean open, follow lava down a volcano, feel an earthquake, and turn the Earth to see latitude, longitude and time. Step by step, in simple English.</p>
             <span className="pill pill--live">Open</span>
           </div>
         </Link>

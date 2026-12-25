@@ -18,7 +18,7 @@ export const NAV = [
     ['/prelims/syllabus?stage=mains', 'Mains syllabus', 'GS I–IV, Essay and Optional'],
   ] },
   { to: '/essentials', label: 'Essentials', hint: 'Maps, timelines, defence', items: [
-    ['/geography', 'Geography in 3D', 'Volcanoes, magma, latitude and longitude'],
+    ['/geography', 'Geography in 3D', 'Plates, volcanoes, earthquakes, latitude'],
     ['/essentials/maps/india', 'India Atlas', 'States, rivers, parks, passes'],
     ['/essentials/maps/world', 'World Atlas', 'Countries, straits, seas, places in news'],
     ['/essentials/timeline', 'Ancient & Medieval timeline', 'Kingdoms with maps'],
@@ -89,6 +89,7 @@ export const SITE_PAGES = [
   { to: '/geography/earth-and-sun', title: 'The Earth and the Sun', note: 'Geography in 3D', words: 'solar system planets rotation revolution tilt axis seasons orbit perihelion aphelion leap year day night' },
   { to: '/geography/latitude-longitude', title: 'Latitude, longitude and time', note: 'Geography in 3D', words: 'globe equator tropic cancer capricorn meridian greenwich ist time zone date line solstice equinox seasons' },
   { to: '/geography/inside-the-earth', title: 'Inside the Earth', note: 'Geography in 3D', words: 'interior layers crust mantle core lithosphere asthenosphere moho gutenberg lehmann earthquake seismic waves shadow zone richter mercalli focus epicentre magnetic field' },
+  { to: '/geography/plates', title: 'Moving continents and plates', note: 'Geography in 3D', words: 'plate tectonics continental drift wegener pangaea sea floor spreading convection divergent convergent transform boundary subduction trench rift valley graben fault fold block dome mountains himalayas island arc hotspot hawaii mesosaurus' },
   { to: '/geography/volcano', title: 'How a volcano works', note: 'Geography in 3D', words: 'volcanoes magma lava eruption ring of fire barren island ash crater' },
   { to: '/geography/volcano-types', title: 'Kinds of volcano', note: 'Geography in 3D', words: 'types volcanoes shield composite cinder cone lava dome caldera fissure deccan traps basalt' },
   { to: '/geography/magma-bodies', title: 'Magma below the ground', note: 'Geography in 3D', words: 'intrusive landforms batholith dyke sill laccolith lopolith phacolith granite igneous' },
