@@ -1,1 +1,28 @@
-<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='#10b981'/><path d='M9 22 L16 8 L23 22 Z' fill='#07090d'/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="512" height="512">
+  <defs>
+    <linearGradient id="edge" x2=".42" y2="1">
+      <stop stop-color="#effffb"/><stop offset=".24" stop-color="#65ecc2"/>
+      <stop offset=".5" stop-color="#07544a"/><stop offset=".7" stop-color="#8cfbdd"/>
+      <stop offset="1" stop-color="#03352e"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1=".24" x2="1" y2=".76">
+      <stop stop-color="#087762"/><stop offset=".16" stop-color="#21bf94"/>
+      <stop offset=".31" stop-color="#abffe0"/><stop offset=".43" stop-color="#52e6b2"/>
+      <stop offset=".66" stop-color="#09906f"/><stop offset=".84" stop-color="#35cba1"/>
+      <stop offset="1" stop-color="#91ffe1"/>
+    </linearGradient>
+    <linearGradient id="inset" x2=".24" y2="1">
+      <stop stop-color="#010c10"/><stop offset=".76" stop-color="#08232a"/>
+      <stop offset="1" stop-color="#021015"/>
+    </linearGradient>
+    <pattern id="grain" width="128" height="2" patternUnits="userSpaceOnUse">
+      <path d="M0 .5H128" stroke="white" stroke-opacity=".09"/>
+      <path d="M0 1.5H128" stroke="#003e30" stroke-opacity=".09"/>
+    </pattern>
+  </defs>
+  <rect width="128" height="128" rx="32" fill="url(#edge)"/>
+  <rect x="3" y="3" width="122" height="121" rx="29" fill="url(#metal)"/>
+  <rect x="3" y="3" width="122" height="121" rx="29" fill="url(#grain)"/>
+  <path d="M29 94 64 26 99 94Z" fill="url(#inset)" stroke="url(#edge)" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M30 94H98" stroke="#c4ffeb" stroke-width="2.3" stroke-linecap="round"/>
+</svg>

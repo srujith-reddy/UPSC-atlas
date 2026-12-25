@@ -14,9 +14,7 @@ export default function SiteFooter() {
       <div className="site-footer__inner">
         <div className="site-footer__brand">
           <Link to="/" className="brand">
-            <span className="brand__mark" aria-hidden>
-              <svg viewBox="0 0 32 32" width="22" height="22"><path d="M7 24 L16 7 L25 24 Z" fill="currentColor" /></svg>
-            </span>
+            <img className="brand__mark" src="/favicon.svg" width="30" height="30" alt="" />
             <span className="brand__name">UPSCAtlas</span>
           </Link>
           <p>A free, focused workspace for UPSC Civil Services aspirants.</p>

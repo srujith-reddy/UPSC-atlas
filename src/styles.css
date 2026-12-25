@@ -316,11 +316,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 }
 .topbar.is-clear::before { opacity: 0; }
 .brand { display: flex; align-items: center; gap: 10px; justify-self: start; font-weight: 700; font-size: 16px; letter-spacing: -0.02em; }
-.brand__mark {
-  display: grid; place-items: center; width: 30px; height: 30px; border-radius: 9px;
-  background: linear-gradient(140deg, #34d399, #0d9488); color: #04110c;
-  box-shadow: 0 0 18px -4px rgba(52, 211, 153, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.35);
-}
+.brand__mark { display: block; width: 30px; height: 30px; filter: drop-shadow(0 2px 4px #001e1940); }
 .brand__tag {
   font: 500 10px/1 var(--label); letter-spacing: 0.12em; color: var(--text-3);
   border: 1px solid var(--line-2); border-radius: 6px; padding: 4px 6px;
