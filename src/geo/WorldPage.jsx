@@ -1,3 +1,5 @@
+import { lazy, Suspense } from "react"
+const Atmosphere = lazy(() => import("./air/Atmosphere.jsx"))
 import { useEffect, useRef, useState } from 'react'
 import { Link, Navigate, useParams, useSearchParams } from 'react-router-dom'
 import BackButton from '../BackButton.jsx'
@@ -24,6 +26,7 @@ const wide = () => window.innerWidth > 900
 export default function WorldPage() {
   const { world } = useParams(), [w, setW] = useState(null)
   useEffect(() => { let gone = false; setW(null); WORLDS[world]?.().then((m) => !gone && setW({ id: world, ...m.default })); return () => { gone = true } }, [world])
+  if (world === "atmosphere") return <Suspense fallback={<div className="geo-stage" />}><Atmosphere /></Suspense>
   if (!WORLDS[world]) return <Navigate to="/geography/volcano" replace />
   return w?.id === world ? <World key={world} {...w} /> : <div className="geo"><section className="geo-stage" /></div>
 }

@@ -7,6 +7,7 @@ const STORIES = [
   ['latitude-longitude', 'Latitude, longitude and time', 'Cut the Earth open, see what the angles mean, then work out time zones, the date line and the seasons.', 20],
   ['inside-the-earth', 'Inside the Earth', 'Cut the Earth open and meet its layers. Then feel an earthquake, and see how its waves found the liquid core.', 17],
   ['plates', 'Moving continents and plates', 'See the continents drift, stand in Kenya as the ground splits, and watch how mountains, volcanoes, islands and oceans are made.', 28],
+  ['atmosphere', 'Layers of the atmosphere', 'Climb from rain clouds to the aurora. Follow the air as it thins and discover why temperature changes direction three times.', 12],
   ['volcano', 'How a volcano works', 'Open a mountain, watch magma form and rise, and see it erupt. With volcanoes to know on the map.', 11],
   ['volcano-types', 'Kinds of volcano', 'Shield, composite, cinder cone, lava dome, caldera and fissure. See how runny and sticky lava move.', 17],
   ['magma-bodies', 'Magma below the ground', 'How a batholith, dyke, sill, laccolith, lopolith and phacolith form, and how rain brings them to light.', 11],
