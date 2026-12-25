@@ -1,25 +1,7 @@
 import * as T from 'three'
-import { sky } from './sky'
-import { stops } from './story'
-
-// One texture atlas for the lettering wrapped around the visible limb.
-function lettering(){
-  const c=document.createElement('canvas')
-  c.width=1024;c.height=12*96
-  const g=c.getContext('2d')
-  g.textAlign='center'
-  g.textBaseline='middle'
-  g.font='600 58px sans-serif'
-  g.fillStyle='#fff'
-  g.shadowColor='#001333'
-  g.shadowBlur=10
-  stops.forEach(([,name],i)=>{
-    const word=name.toUpperCase().split('').join(' ')
-    g.fillText(word,512,96*i+48,970)
-  })
-  return new T.CanvasTexture(c)
-}
-
+import {sky,terrainVertex,terrainFragment} from './sky'
+import {exhibits} from './exhibits'
+import {pose,station} from './flight'
 function balloon(){
   const group=new T.Group()
   function mesh(geo,color,x,y,z,roughness=.55){
@@ -44,77 +26,132 @@ function balloon(){
   mesh(new T.CylinderGeometry(.004,.003,.25),0xcccccc,.04,-1.2,0)
   return group
 }
-export function fly(canvas,pin,start,reduced){
-  const renderer=new T.WebGLRenderer({canvas,antialias:true,alpha:false})
-  const scene=new T.Scene(),camera=new T.PerspectiveCamera(48,1,.01,100)
-  camera.position.z=5
-  const probe=balloon()
-  const sun=new T.DirectionalLight(0xffdd99,4.2)
-  sun.position.set(4,1.4,-1)
-  scene.add(probe,sun,new T.HemisphereLight(0xb4deff,0x815041,1.64))
-  let dirty=true
-  function map(path){
-    const tex=new T.TextureLoader().load('/geo/'+path,()=>{dirty=true})
-    tex.wrapS=tex.wrapT=T.RepeatWrapping
-    return tex
+
+function volumeNoise(){
+  const data=new Uint8Array(256*256*2)
+  let seed=2945
+  for(let i=0;i<data.length;i+=2){
+    seed=Math.imul(1664525,seed)+1013904223|0
+    data[i]=seed>>>24
   }
-  const u={letters:{value:lettering()},earth:{value:map('globe/day.webp')},clouds:{value:map('air/clouds.png')},stage:{value:start},t:{value:0},yaw:{value:0},zoom:{value:1},aspect:{value:1}}
+  for(let i=0;i<65536;i++)data[2*i+1]=data[2*(((i+37)&255)+((i+4352)&65280))]
+  const tex=new T.DataTexture(data,256,256,T.RGFormat)
+  tex.minFilter=tex.magFilter=T.LinearFilter
+  tex.wrapS=tex.wrapT=T.RepeatWrapping
+  tex.needsUpdate=true
+  return tex
+}
+export function fly(canvas,pin,start,reduced){
+  const renderer=new T.WebGLRenderer({canvas,antialias:true})
+  const scene=new T.Scene(),camera=new T.PerspectiveCamera(48,1,.003,6000)
+  const sun=new T.DirectionalLight(0xffe5ad,4.1)
+  sun.position.set(4,2,1)
+  scene.add(sun,new T.HemisphereLight(0xc9ebff,0x695b52,1.9))
+  let dirty=true
+  function map(path,repeat=false){
+    const tex=new T.TextureLoader().load('/geo/'+path,()=>{dirty=true})
+    if(repeat)tex.wrapS=tex.wrapT=T.RepeatWrapping
+    return {value:tex}
+  }
+  const u={eye:{value:camera.matrixWorld},lens:{value:camera.projectionMatrixInverse},
+    grain:{value:volumeNoise()},earth:map('globe/day.webp',true),clouds:map('air/clouds.png',true),
+    panorama:map('plates/rift-sky.webp',true),elevation:map('plates/rift-now.webp'),
+    cone:map('plates/rift-old.webp'),photo:map('plates/rift-far.webp'),detail:map('plates/rift-near.webp'),
+    stage:{value:start},t:{value:0}}
   const back=new T.Mesh(new T.PlaneGeometry(2,2),new T.ShaderMaterial({
     uniforms:u,depthWrite:false,depthTest:false,fragmentShader:sky,
     vertexShader:'varying vec2 uv0;void main(){uv0=uv;gl_Position=vec4(position.xy,1.,1.);}'
   }))
-  back.renderOrder=-100
-  scene.add(back)
-  let frame,last=0,visible=true,paused=reduced,from=start,to=start,elapsed=2,drag=null
+  back.frustumCulled=false;back.renderOrder=-100
+  const land=new T.Mesh(new T.PlaneGeometry(1,1,300,240),new T.ShaderMaterial({
+    uniforms:u,vertexShader:terrainVertex,fragmentShader:terrainFragment,transparent:true,depthWrite:false
+  }))
+  land.frustumCulled=false;land.renderOrder=-1
+  const probe=balloon()
+  const launch=station(0,2.65,.244,0)
+  probe.position.copy(launch)
+  probe.scale.setScalar(.68)
+  const instrument=probe.children[3]
+  scene.add(back,land,probe)
+  const demo=exhibits(scene,u)
+  demo.anchors[0]=instrument
+  let frame,last=0,visible=true,paused=reduced,from=start,to=start,elapsed=1,drag=null
+  let yaw=0,tilt=0,zoom=1,targetZoom=1,duration=3
   const resize=new ResizeObserver(()=>{
     const w=canvas.clientWidth,h=canvas.clientHeight
     if(!h||!w)return
-    renderer.setPixelRatio(Math.min(devicePixelRatio,1.6,1900/w))
+    renderer.setPixelRatio(Math.min(devicePixelRatio,1.4,1550/w))
     renderer.setSize(w,h,false)
-    camera.aspect=u.aspect.value=w/h
-    camera.updateProjectionMatrix()
+    camera.aspect=w/h
     dirty=true
   })
   resize.observe(canvas)
   const io=new IntersectionObserver(([e])=>{visible=e.isIntersecting;dirty=true})
   io.observe(canvas)
-  canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);drag=e.clientX}
+  canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY]}
   canvas.onlostpointercapture=()=>{drag=null}
   canvas.onpointermove=e=>{
-    if(drag===null)return
-    u.yaw.value=T.MathUtils.clamp(u.yaw.value+(e.clientX-drag)/canvas.clientWidth,-.64,.64)
-    drag=e.clientX;dirty=true
+    if(!drag)return
+    const dx=e.clientX-drag[0],dy=e.clientY-drag[1]
+    yaw=T.MathUtils.clamp(yaw-dx*.07,-38,38)
+    tilt=T.MathUtils.clamp(tilt-dy*.07,-19,19)
+    drag=[e.clientX,e.clientY];dirty=true
   }
-  const point=new T.Vector3()
+  const p=new T.Vector3(),lift=new T.Vector3(.15,1,.03)
+  function label(s){
+    const anchor=demo.anchors[to]
+    if(!anchor||Math.abs(s-to)>.045||(to===8&&anchor.children[0].material.opacity<.5)){pin.hidden=true;return}
+    anchor.getWorldPosition(p)
+    p.project(camera)
+    const w=canvas.clientWidth,h=canvas.clientHeight
+    const x=(p.x+1)*w/2,y=(1-p.y)*h/2
+    pin.hidden=p.z>1||p.z< -1||x<w*(w>900?.45:.04)||x>w*.94||y<(to===6||to===1?158:105)||y>h-64
+    if(pin.hidden)return
+    pin.classList.toggle('flip',(to===8&&x>160)||x>w-(w>900?256:172))
+    pin.style.setProperty('--rise',to===6||to===1||to===2||to===3||to===4?'88px':'48px')
+    pin.style.transform='translate3d('+x+'px,'+y+'px,0)'
+  }
   function tick(now){
     frame=requestAnimationFrame(tick)
-    if(!visible||document.hidden||(!dirty&&elapsed>=1&&paused)||(!dirty&&now-last<30))return
-    const dt=Math.min(.1,(now-last)/1000)
+    if(!visible||document.hidden||(!dirty&&elapsed>=1&&paused&&zoom===targetZoom)||(!dirty&&now-last<30))return
+    const dt=Math.min(.35,(now-last)/1000)
     last=now;dirty=false
-    elapsed=Math.min(1,elapsed+dt/1.65)
-    const stage=u.stage.value=T.MathUtils.lerp(from,to,T.MathUtils.smoothstep(elapsed,0,1))
+    elapsed=Math.min(1,elapsed+dt/duration)
+    const f=elapsed*elapsed*elapsed*(10+elapsed*(-15+6*elapsed))
+    const s=u.stage.value=T.MathUtils.lerp(from,to,f)
     if(!paused)u.t.value+=dt
     const t=u.t.value
-    probe.visible=stage<6.95
-    const away=T.MathUtils.smoothstep(stage,0,1)
-    probe.scale.setScalar((1-.85*away)*Math.min(1,camera.aspect*.92)*(.86+.11*Math.sin(stage*1.35)+.27*Math.max(0,stage-5))*u.zoom.value*(1-T.MathUtils.smoothstep(stage,6.36,6.95)))
-    probe.position.set(away*camera.aspect*.72+(camera.aspect>1?.62:0)*camera.aspect+.09*Math.sin(t*.37)-u.yaw.value,away*1.26+.04+.08*Math.sin(t*.84)+.13*Math.sin(stage*1.3),0)
-    probe.rotation.z=.042*Math.sin(t*.92)
-    probe.rotation.y=t*.08+u.yaw.value
+    if(elapsed<1){yaw*=Math.exp(-dt*4);tilt*=Math.exp(-dt*4)}
+    zoom=reduced||Math.abs(zoom-targetZoom)<.001?targetZoom:T.MathUtils.damp(zoom,targetZoom,6,dt)
+    pose(camera,s,yaw,zoom,tilt)
+    land.visible=s<5.2
+    probe.visible=s<1.15
+    // A single rigid rig rises with its tether under tension. The camera passes
+    // the instrument on the way into the molecular close-up.
+    probe.position.copy(launch).addScaledVector(lift,s*.95)
+    probe.rotation.y=.028*Math.sin(t*.22)
+    probe.rotation.z=.008*Math.sin(t*.57)
+    demo.update(s,t)
     renderer.render(scene,camera)
-    point.set(0,-1,0).applyMatrix4(probe.matrixWorld).project(camera)
-    pin.style.transform='translate('+((point.x+1)*canvas.clientWidth/2)+'px,'+((1-point.y)*canvas.clientHeight/2)+'px)'
+    label(s)
   }
   frame=requestAnimationFrame(tick)
   return {
-    visit(n){from=u.stage.value;to=n;elapsed=reduced?1:0;dirty=true},
+    visit(n){
+      from=u.stage.value;to=n;targetZoom=1
+      duration=3.35*Math.sqrt(Math.max(.2,Math.abs(to-from)))
+      elapsed=reduced||to===from?1:0
+      if(reduced){yaw=0;tilt=0}
+      dirty=true
+    },
     pause(v){paused=v;dirty=true},
-    zoom(k){u.zoom.value=k?T.MathUtils.clamp(u.zoom.value*k,.77,1.35):1;if(!k)u.yaw.value=0;dirty=true},
+    zoom(k){targetZoom=k?T.MathUtils.clamp(targetZoom*k,.78,1.45):1;if(!k)yaw=tilt=0;dirty=true},
     dispose(){
       cancelAnimationFrame(frame);io.disconnect();resize.disconnect()
       canvas.onpointermove=canvas.onpointerdown=canvas.onlostpointercapture=null
       scene.traverse(m=>{m.geometry?.dispose();m.material?.dispose()})
-      u.letters.value.dispose();u.clouds.value.dispose();u.earth.value.dispose();renderer.dispose()
+      Object.values(u).forEach(({value})=>value?.dispose?.())
+      renderer.dispose()
     }
   }
 }

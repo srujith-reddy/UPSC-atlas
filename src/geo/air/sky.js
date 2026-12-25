@@ -1,87 +1,94 @@
-// A ray from the eye intersects concentric spheres. The composition compresses
-// altitude and exaggerates curvature to keep the horizon in view throughout.
+// All sky, ground and cloud intersections use the same world rays as the meshes.
 export const sky = `
-uniform sampler2D earth, clouds, letters;
-uniform float t, stage, yaw, zoom, aspect;
+uniform sampler2D earth, clouds, panorama;
+uniform mat4 eye, lens;
+uniform float t, stage;
 varying vec2 uv0;
-float hash(vec2 p){ return fract(sin(dot(mod(p,300.),vec2(41.3,289.1)))*43758.5); }
+float hash(vec2 p){return fract(sin(dot(mod(p,300.),vec2(41.3,289.1)))*43758.5);}
 float noise(vec2 p){
  vec2 f=fract(p),i=floor(p); f=f*f*(3.-2.*f);
  return mix(mix(hash(i),hash(i+vec2(1,0)),f.x),mix(hash(i+vec2(0,1)),hash(i+1.),f.x),f.y);
 }
-float event(float i){return 1.-smoothstep(.05,.85,abs(stage-i));}
 vec2 sphere(vec3 p){
  p=normalize(p);
- float a=.82+yaw+.012*stage;
- p=vec3(p.x,cos(a)*p.y+sin(a)*p.z,-sin(a)*p.y+cos(a)*p.z);
- return vec2(.73+atan(p.x,-p.z)/6.283, .5+asin(clamp(p.y,-1.,1.))/3.14159);
+ return vec2(.601+atan(p.x,p.y)/6.283,.497-asin(clamp(p.z,-1.,1.))/3.14159);
 }
 float cover(vec2 q){
- return texture2D(clouds,q).a*.98+texture2D(clouds,q*3.4).a*.58+texture2D(clouds,q*14.).a*.34;
+ return texture2D(clouds,q).a*.94+texture2D(clouds,q*4.4).a*.42+texture2D(clouds,q*17.).a*.27;
 }
 void main(){
- float high=smoothstep(0.,9.,stage), space=smoothstep(5.,10.,stage);
- vec2 p=(uv0-.5)*vec2(aspect,1.)/zoom;
- float r=1.035+.012*stage+.24*pow(stage/11.,4.)+.61*smoothstep(10.,11.,stage);
- float angle=acos(1./r)-.11+.22*smoothstep(8.,11.,stage);
- vec3 ray=normalize(vec3(p.x,p.y*cos(angle)-sin(angle),-cos(angle)-p.y*sin(angle)));
- float b=-r*ray.y, d=b*b-r*r+1., h=ray.y+sqrt(1.-1./(r*r));
- vec2 sun=vec2(min(.3*aspect,.52)-yaw*.36,.055+.13*space);
- float dist=length(p-sun);
- float lit=exp(-dist*2.);
- vec3 zen=mix(vec3(.025,.19,.48),vec3(.003,.009,.039),smoothstep(0.,7.,stage));
- vec3 edge=mix(vec3(.18,.76,1.),vec3(.04,.32,.92),high);
- vec3 c=mix(zen,edge,exp(-max(h,0.)*(5.+high*18.)));
- c+=vec3(.36,.67,.95)*exp(-abs(h)*50.);
- vec2 stars=(p+vec2(yaw,stage*.02))*330.;
- c+=step(.996,hash(floor(stars)))*exp(-18.*dot(fract(stars)-.5,fract(stars)-.5))*smoothstep(.06,.3,h)*(.24+high);
+ vec3 ray=normalize(mat3(eye)*(lens*vec4(uv0*2.-1.,1.,1.)).xyz);
+ vec3 origin=eye[3].xyz;
+ float r=length(origin), b=-dot(origin,ray),d=b*b-r*r+1000000.;
+ float h=ray.y;
+ float edge=(sqrt(max(0.,r*r-1000000.))-b)/r;
+ float high=smoothstep(1.,7.,stage),orbit=smoothstep(5.,9.,stage);
+ vec3 sun=normalize(vec3(.44,.16,-1.));
+ float light=length(ray-sun);
+ vec3 dawn=mix(vec3(.94,.71,.5),vec3(.45,.78,1.),smoothstep(.1,1.2,light));
+ vec3 blue=mix(vec3(.06,.35,.72),vec3(.003,.009,.034),high);
+ vec3 rim=mix(dawn,vec3(.035,.35,.99),high);
+ float falloff=4.+high*11.+orbit*26.+100.*smoothstep(9.,11.,stage);
+ vec3 c=mix(blue,rim,exp(-max(0.,edge)*falloff));
+ vec2 skyUV=vec2(.5+atan(ray.x,-ray.z)/6.283,.45+asin(clamp(h,-1.,1.))*.98);
+ vec3 sk=texture2D(panorama,vec2(skyUV.x,clamp(skyUV.y,.02,.99))).rgb;
+ c=mix(c,sk*vec3(.82,1.,1.12),.77*smoothstep(.0,.23,edge)*(1.-smoothstep(0.,3.,stage)));
+ vec2 stars=ray.xy/(abs(ray.z)+1.)*880.;
+ c+=step(.996,hash(floor(stars)))*exp(-16.*dot(fract(stars)-.5,fract(stars)-.5))*high*smoothstep(.03,.18,edge);
  if(d>0.&&b>0.){
-  vec3 pt=vec3(0,r,0)+ray*(b-sqrt(d));
+  vec3 pt=origin+ray*(b-sqrt(d));
   vec2 q=sphere(pt);
-  float day=1.-.33*space;
   vec3 ground=texture2D(earth,q).rgb;
-  bool ocean=ground.b>ground.r*1.25;
-  if(ocean)ground=ground*vec3(.36,1.18,1.18)+vec3(.0,.09,.13);
-  float spec=exp(-abs(p.x-sun.x)*16.)*exp(-abs(h)*6.);
-  if(ocean)ground+=vec3(1.,.62,.24)*spec*(.5+noise(q*900.)*.6);
-  float dc=d+.006;
-  vec2 qc=sphere(vec3(0,r,0)+ray*(b-sqrt(dc)))+vec2(.00013*t,0.);
-  float detail=noise(qc*820.)*.24+noise(qc*2160.)*.12+noise(qc*6220.)*.06;
-  float cl=cover(qc)+detail-.14,shade=cover(qc+vec2(.002,-.001))+.25*noise(qc*820.+1.);
-  vec3 cloud=mix(vec3(.29,.47,.65),vec3(1.,.99,.96),smoothstep(.06,.69,cl+.4*(cl-shade)));
-  cloud+=lit*vec3(.54,.19,.02);
-  c=mix(ground*(1.-shade*.64),cloud,smoothstep(.04,.51,cl))*day;
-  c=mix(c,edge*.87,exp(h*(8.+high*24.))*.83);
-  c+=vec3(.5,.8,1.)*exp(h*95.);
+  float fine=noise(q*700.)*.4+noise(q*1700.)*.27+noise(q*4150.)*.19+noise(q*9040.)*.14;
+  ground*=1.+(fine-.5)*.85*(1.-orbit);
+  ground=mix(ground,vec3(.055,.25,.36),.19*(1.-orbit));
+  if(ground.b>ground.r*1.25)ground=ground*vec3(.45,1.5,1.35)+vec3(.0,.075,.14);
+  vec2 qc=sphere(origin+ray*(b-sqrt(d+5500.)))+vec2(.00006*t,0.);
+  float cl=cover(qc)+noise(qc*890.)*.17+noise(qc*2620.)*.12-.1;
+  float towers=noise(qc*130.)*.43+noise(qc*440.)*.26+noise(qc*1110.)*.17+noise(qc*3670.)*.1+noise(qc*8100.)*.04;
+  cl+=max(0.,towers-.48)*1.9*(1.-orbit);
+  float shade=cover(qc+vec2(.0015,-.001));
+  vec3 cloud=mix(vec3(.33,.49,.65),vec3(1.,.98,.95),smoothstep(.1,.8,cl+.5*(cl-shade)));
+  c=mix(ground*(1.-shade*.6),cloud,smoothstep(.04,.56,cl)*smoothstep(2.,4.,stage));
+  float daylight=dot(normalize(pt),normalize(vec3(.9,.6,.06)));
+  c*=mix(1.,.09+1.04*smoothstep(-.27,.35,daylight),orbit);
+  c=mix(c,rim,exp(edge*falloff*1.6)*.78);
  }
- float warm=(1.-space*.89);
- c=mix(c,vec3(1.,.55,.25),warm*exp(-abs(h)*10.)*lit*.92);
- c+=warm*vec3(1.,.57,.22)*(.019/(dist+.012)+.42*exp(-abs(p.y-sun.y)*250.-dist*4.));
- c+=vec3(1.,.94,.83)*(1.-smoothstep(.021,.025,dist))*(1.-space);
- c+=event(6.)*vec3(.35,.08,.57)*exp(-abs(h-.067)*43.);
- if(stage>8.&&stage<10.){
-  float x=p.x+yaw, w=h-.05-.07*sin(x*8.+t*.34)-.07*noise(vec2(x*11.,t*.26));
-  float curtain=(.34+.66*noise(vec2(x*174.+w*6.,t*.3)))*smoothstep(-.04,.01,w)*exp(-max(0.,w)*8.);
-  c+=event(9.)*mix(vec3(.02,1.38,.75),vec3(.57,.16,1.),smoothstep(.03,.18,w))*curtain;
- }
- if(stage>7.&&stage<9.){
-  vec2 dir=normalize(vec2(.85,.53));
-  vec2 m=p-vec2(.08,.095)-dir*(.24-.55*fract(t*.21))*(min(aspect,1.));
-  float along=dot(m,dir),side=abs(dot(m,vec2(-dir.y,dir.x)));
-  c+=event(8.)*(vec3(.46,.81,1.)*.009/(length(m)+.002)+vec3(1.,.57,.22)*exp(-side*230.-abs(along)*5.)*step(0.,along));
- }
- // Longitude follows camera turns. Height is relative to the horizon ray,
- // so the baseline bends with Earth rather than sliding over a flat screen.
- float row=floor(stage+.5);
- if(row>=4.){
-  float scale=min(1.,aspect);
-  float off=row==11.?.115:-.057;
-  float x=(p.x-(aspect>1.25?.13*aspect:0.)+.28*yaw)/(.54*scale)+.5;
-  float y=(h-off)/(.05*scale)+.5;
-  if(x>0.&&x<1.&&y>0.&&y<1.){
-    vec4 ink=texture2D(letters,vec2(x,(11.-row+y)/12.));
-    c=mix(c,ink.rgb,ink.a*(1.-smoothstep(.03,.36,abs(stage-row))));
-  }
- }
- gl_FragColor=vec4(c+(hash(gl_FragCoord.xy)-.5)/240.,1.);
+ c+=vec3(.42,.73,.99)*exp(-abs(edge)*falloff*3.)*high;
+ c+=vec3(.32,.09,.61)*exp(-abs(edge-.056)*60.)*(1.-smoothstep(.0,.9,abs(stage-6.)));
+ if(edge>0.)c+=(1.-orbit)*(vec3(1.,.62,.25)*(.033/(light+.012)+.29*exp(-abs(ray.y-sun.y)*220.-light*5.))+vec3(1.,.94,.83)*(1.-smoothstep(.022,.026,light)));
+ gl_FragColor=vec4(c+(hash(gl_FragCoord.xy)-.5)/255.,1.);
+}`
+
+export const terrainVertex=`
+uniform sampler2D elevation,cone;
+varying vec2 q;
+varying vec3 world;
+void main(){
+ q=uv;
+ vec2 raw=texture2D(elevation,q).rg;
+ float y=dot(raw,vec2(256.,1.))/257.*6.-2.+texture2D(cone,q).b*1.6;
+ vec2 xy=(q-.5)*vec2(200.,-160.);
+ world=vec3(xy.x,1000.+y*2.-dot(xy,xy)*.0005,xy.y);
+ gl_Position=projectionMatrix*viewMatrix*vec4(world,1.);
+}`
+export const terrainFragment=`
+uniform sampler2D photo,detail;
+uniform float stage;
+varying vec2 q;
+varying vec3 world;
+void main(){
+ vec4 land=texture2D(photo,q);
+ vec2 uv=(q-vec2(.4,0.))*vec2(2.25,1.8);
+ vec2 border=min(uv,1.-uv);
+ land=mix(land,texture2D(detail,uv),smoothstep(0.,.04,min(border.x,border.y)));
+ vec3 n=normalize(cross(dFdx(world),dFdy(world)));
+ float sun=clamp(dot(n,normalize(vec3(1.,.72,-.5))),0.,1.);
+ vec3 c=land.rgb*(.35+.73*land.a)*(.47+.85*sun);
+ float dist=distance(cameraPosition,world);
+ c*=.86+.3*texture2D(detail,world.xz*.21).g;
+ c=mix(c,vec3(.13,.31,.38),.13);
+ vec3 haze=mix(vec3(.39,.66,.9),vec3(.97,.76,.51),smoothstep(.72,1.,dot(normalize(world-cameraPosition),normalize(vec3(.44,.16,-1.)))));
+ c=mix(c,haze,1.-exp(-dist*.026));
+ gl_FragColor=vec4(c,(1.-smoothstep(43.,78.,dist))*(1.-smoothstep(3.5,5.2,stage)));
 }`

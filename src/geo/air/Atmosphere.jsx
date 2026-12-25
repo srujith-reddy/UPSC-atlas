@@ -4,22 +4,6 @@ import {fly} from './render'
 import {stops,notes,quiz} from './story'
 import './air.css'
 
-function Visual({i}){
-  if(i===1)return <div className="air-sample">{Array.from({length:100},(_,j)=><i key={j}/>)}<span>78 N₂　21 O₂　1 other</span></div>
-  if(i===3)return <div className="air-drop"><b>Salt</b>{Array.from({length:12},(_,j)=><i key={j} style={{'--a':j*30+'deg'}}/>)}</div>
-  if(i===5)return <div className="air-diagram">
-    <svg viewBox="0 0 360 200"><path d="M20 138Q180 30 340 138" strokeDasharray="5 5"/><path d="M20 186Q180 154 340 186" />
-    <text x="180" y="45">Equator · 18 km</text><text x="180" y="67">−80°C</text><text x="55" y="90">Pole · 8 km</text><text x="55" y="111">−45°C</text>
-    <path d="M180 159V99l-6 9m6-9 6 9"/></svg></div>
-  if(![2,4,6,7,10].includes(i))return null
-  return <div className="air-diagram"><svg viewBox="0 0 360 220">
-    {i===2&&<><path className="flow" d="M270 12L215 173" stroke="#ffe29c"/><path className="flow" stroke="#ff9759" d="M190 173L130 64 M130 64L56 168 M130 64L96 12"/><text x="78" y="49">CO₂</text><text x="268" y="193">Sunlight</text><text x="103" y="193">Infrared</text></>}
-    {i===4&&<><path d="M94 32V186M86 32H102M86 186H102"/><text x="182" y="112">+165 m</text><text x="182" y="138">≈ 1°C cooler</text></>}
-    {i===6&&<><path stroke="#cdabff" className="flow" d="M130 16L88 120M209 16L167 120M288 16L246 120"/><path stroke="#c9bcff" strokeWidth="8" d="M30 139Q180 104 330 139"/><text x="180" y="91">UV</text><text x="180" y="165">O₃ absorbs ultraviolet</text></>}
-    {i===7&&<><text x="180" y="60">32 km</text><path d="M20 81H340" strokeDasharray="4 4"/><text x="180" y="112">99% of air mass below</text><path d="M180 128V183l-7-10m7 10 7-10"/></>}
-    {i===10&&<><path stroke="#66ffc9" d="M10 88Q180 18 350 88"/><path className="flow" d="M36 189Q180 -80 324 189"/><text x="180" y="35">Ionosphere</text><text x="57" y="212">Send</text><text x="295" y="212">Receive</text></>}
-  </svg></div>
-}
 function Review({visit}){
   return <div className="air-review" id="air-review">
     <small>01　 /　 Vertical profile</small><h2>Read the sky from the ground up</h2>
@@ -43,7 +27,7 @@ function Review({visit}){
     {notes.map(([q,a])=><details key={q}><summary>{q}</summary><p>{a}</p></details>)}
     <small>03　 /　 Active recall</small><h2>Can you explain it?</h2>
     {quiz.map(([q,a],j)=><details key={q}><summary>{j+1}. {q}</summary><p>{a}</p></details>)}
-    <p>Cloud texture from the <a href="https://github.com/mrdoob/three.js/blob/dev/examples/textures/planets/earth_clouds_1024.png">Three.js examples</a>. Earth imagery from the UPSCAtlas globe.</p>
+    <p>Kenya terrain from Copernicus DEM and Sentinel-2 cloudless 2016 by EOX (CC BY 4.0), with exaggerated relief. Cloud texture from the <a href="https://github.com/mrdoob/three.js/blob/dev/examples/textures/planets/earth_clouds_1024.png">Three.js examples</a>. Earth imagery from the UPSCAtlas globe.</p>
     <p>Based on <a href="https://philoid.com/ncert/chapter/kegy207">NCERT Class XI · Fundamentals of Physical Geography · Composition and Structure of Atmosphere</a>. Boundaries vary. The flight compresses distance and time. The meteor, aurora and radio paths are illustrations.</p>
     <button onClick={()=>visit(0)}>↑ Return to launch</button>　<Link to="/geography">More 3D lessons →</Link>
   </div>
@@ -79,8 +63,7 @@ export default function Atmosphere(){
     <section className="air-stage" aria-label="Layers of the atmosphere" ref={box} onKeyDown={e=>{if(e.key==='Escape'){mode(false);more(false)}}}>
       <div className="air-view">
         {still?<img src={'/geo/air/'+i+'.webp'} alt={label}/>:<canvas ref={canvas} aria-label="Earth and atmosphere. Drag horizontally to look around."/>}
-        <div ref={pin} className="air-pin" hidden={still||i!==0}><span>Radiosonde</span></div>
-        <Visual key={i} i={i}/>
+        <div ref={pin} className="air-pin" hidden><span>{["Radiosonde","Nitrogen · N₂","Carbon dioxide","Salt crystal","Rising air","Tropopause","Ozone · O₃","Stratopause","Meteor","Aurora","Radio signal",""][i]}</span></div>
       </div>
       <div className="air-top">
         <Link to="/geography">←　Geography</Link>

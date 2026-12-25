@@ -32,27 +32,8 @@
 .air-tools{right:4%;padding:4px 8px;gap:0}
 .air-tools button{height:34px;width:40px;font-size:19px}
 .air-pin{position:absolute;left:0;top:0;pointer-events:none}
-.air-pin span{position:absolute;left:44px;top:19px;font-size:14px;font-weight:650;text-shadow:0 2px 5px #061632,0 0 12px #000}
-.air-pin:before{content:'';position:absolute;left:0;top:0;width:45px;border-top:1px solid;transform:rotate(39deg);transform-origin:left}
-.air-pin:after{content:'';position:absolute;left:-6px;top:-6px;width:12px;height:12px;border:1px solid white;border-radius:100%}
-.air-diagram,.air-sample,.air-drop{position:absolute;top:48%;left:65%;transform:translate(-50%,-50%);width:min(31vw,510px);pointer-events:none;filter:drop-shadow(0 2px 4px #061327);animation:arrive .65s 1.1s both}
-.air-diagram svg{width:100%;height:auto;display:block;overflow:visible}
-.air-diagram path{fill:none;stroke-width:2}
-.air-diagram path:not([stroke]){stroke:#94faff}
-.air-diagram text{fill:white;text-anchor:middle;font-weight:700}
-.air-diagram .flow{stroke-dasharray:9 5;animation:flow 1.1s infinite linear}
-@keyframes flow{to{stroke-dashoffset:-56}}
-.air-sample{display:grid;grid-template-columns:repeat(10,1fr);gap:9px;width:min(23vw,270px)}
-.air-sample i{background:radial-gradient(circle at 32% 30%,white,#53e4ff 32%,#09699f);border-radius:50%;aspect-ratio:1}
-.air-sample i:nth-child(n+79){background:radial-gradient(circle at 32% 30%,white,#ffbc55 32%,#ba470d)}
-.air-sample i:nth-child(100){background:white}
-.air-sample span{grid-column:1/-1;text-align:center;font-size:14px}
-.air-drop{width:100px;height:100px;border-radius:50%;background:radial-gradient(circle at 24% 27%,#fff,#6cfcff4f 12%,#04355682 66%,#9efbff);box-shadow:inset 0 0 8px white;display:grid;place-items:center}
-.air-drop i{position:absolute;width:10px;height:10px;background:#b7fbff;border-radius:50%;animation:condense 3s infinite}
-@keyframes condense{from{transform:rotate(var(--a)) translateX(120px);opacity:0}50%{opacity:1}to{transform:rotate(var(--a)) translateX(38px);opacity:0}}
 .air-enter{animation:arrive .55s both}
 @keyframes arrive{from{opacity:0;translate:0 10px}to{opacity:1;translate:0 0}}
-.air.frozen :is(.flow,.air-drop i){animation-play-state:paused}
 .air-review{width:min(90%,800px);margin:auto;padding:60px 0 100px;scroll-margin-top:60px}
 .air-review h2{font-size:clamp(36px,4vw,62px)}
 .air-review svg{width:100%;fill:white;font-size:18px;font-weight:600}
@@ -83,17 +64,9 @@
 .air-caption span{font-size:16px}
 .air-tools{padding:0}
 .air-tools button{width:30px;height:29px;font-size:14px}
-.air-diagram,.air-sample,.air-drop{left:46%;top:49%}
-.air-diagram{width:min(78vw,340px)}
-.air-sample{width:180px;gap:4px}
-.air-sample span{font-size:11px}
-.air-pin span{left:auto;right:26px;top:12px;font-size:11px}
-.air-pin:before{transform:rotate(145deg);width:30px}
 }
 @media(prefers-reduced-motion:reduce){.air *{animation:none!important}}
 .air-actions button:nth-child(2):hover{color:#11182a;filter:brightness(1.08)}
-.air-diagram text,.air-sample span{paint-order:stroke;stroke:#12254299;stroke-width:3;stroke-linejoin:round;text-shadow:0 2px 6px #071936}
-.air-diagram path{filter:drop-shadow(0 1px 2px #091631)}
 .air-track{right:5%}
 @media(max-width:900px){.air-track{right:auto}.air-actions button:nth-child(2){padding:12px 16px}.air-actions button:last-child{margin:0}.air-copy{margin-right:5%}}
 .air.cinema .air-stage:before{z-index:-1}
@@ -110,3 +83,24 @@ body:has(.air.cinema) .cmd-cube{display:none}
 .air.cinema .air-top{position:fixed;top:8px}
 .air.cinema .air-stage:before{background:linear-gradient(0deg,#050e20 calc(100% - 53svh),transparent calc(100% - 36svh))}
 }
+.air-pin{color:white;filter:drop-shadow(0 1px 4px #061729);z-index:2}
+.air-pin:before{content:'';position:absolute;width:7px;height:7px;left:-3.5px;top:-3.5px;background:#fff;border-radius:50%;box-shadow:0 0 0 4px #ffffff45}
+.air-pin:after{content:'';position:absolute;width:58px;height:1px;background:#fff;transform-origin:left;transform:rotate(-42deg)}
+.air-pin span{position:absolute;left:43px;top:-60px;font:650 14px/1.4 var(--sans);white-space:nowrap;border-bottom:1px solid #fff;letter-spacing:.02em;text-shadow:0 1px 4px #001532}
+.air-pin.flip:after{transform:rotate(-138deg)}
+.air-pin.flip span{right:43px;left:auto}
+.air-view{isolation:isolate}
+.air-pin:after{width:var(--rise);transform:rotate(-45deg);top:0;left:0}
+.air-pin span{left:calc(var(--rise)*.7071);top:calc(-.7071 * var(--rise) - 20px)}
+.air-pin.flip:after{transform:rotate(-135deg)}
+.air-pin.flip span{right:calc(var(--rise)*.7071)}
+.air-pin:not([hidden]){animation:air-reveal .32s ease-out}
+@keyframes air-reveal{from{opacity:0}to{opacity:1}}
+.air-stage:before{background:linear-gradient(90deg,#030c1ff5,#041631bc 28%,transparent 57%,transparent 84%,#04163159),linear-gradient(0deg,#021021be,transparent 23%,transparent 80%,#030e216e)}
+@media(max-width:900px){
+.air-stage:before{background:linear-gradient(0deg,#050e20 calc(100% - 53svh),transparent calc(100% - 36svh)),linear-gradient(#030a2177,transparent 16%)}
+.air-view img{object-position:82% 50%}
+.air-pin span{font-size:12px}
+}
+.air-track button{color:#f5fbff;text-shadow:0 1px 4px #061532,0 1px 12px #00142a}
+.air-pin span{background:linear-gradient(0deg,#08132844,transparent)}
