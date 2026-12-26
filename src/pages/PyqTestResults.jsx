@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Link, useLocation, useNavigate } from 'react-router-dom'
+import { useGoodScore } from '../support.js'
 
 const MARKS_PER_QUESTION = { gs: 2, csat: 2.5 }
 const AREA_THRESHOLD = 70
@@ -9,7 +10,7 @@ const EXPLAINED_YEARS = [2020, 2021, 2022, 2023, 2024, 2025, 2026]
 const clock = (t) => { const s = Math.max(0, Math.round(t)); return s >= 3600 ? `${Math.floor(s / 3600)}h ${Math.floor((s % 3600) / 60)}m` : `${Math.floor(s / 60)}m ${String(s % 60).padStart(2, '0')}s` }
 const fmt = (n) => (Number.isInteger(n) ? String(n) : n.toFixed(2))
 
-export default function PyqTestResults({ paper, questions, answers, elapsed, submitted, browseUrl, onReview, onRetake }) {
+export default function PyqTestResults({ paper, questions, answers, elapsed, endedAt, submitted, browseUrl, onReview, onRetake }) {
   const { state } = useLocation()
   const navigate = useNavigate()
   const backUrl = state?.fromPyqFilters
@@ -25,6 +26,7 @@ export default function PyqTestResults({ paper, questions, answers, elapsed, sub
   const max = keyed.length * marks
   const lost = Math.round((incorrect / 3) * marks * 100) / 100
   const pct = max ? Math.max(0, Math.min(100, (100 * score) / max)) : 0
+  useGoodScore(pct, endedAt)
   const accuracy = scored.length ? Math.round((100 * correct) / scored.length) : null
   const attemptRate = questions.length ? Math.floor((100 * answered) / questions.length) : null
   const average = answered && elapsed !== null ? Math.round(elapsed / answered) : null

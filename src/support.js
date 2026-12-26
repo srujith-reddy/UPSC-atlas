@@ -1,0 +1,75 @@
+import { useEffect, useSyncExternalStore } from 'react'
+
+// When the "Buy me a coffee" card appears. Only time with the tab in view counts, added up across pages and visits:
+//  - first after 5 minutes, then every 45 minutes after it is closed
+//  - after a click on any coffee button: quiet for 30 days, then 5 minutes, then every 45 minutes again
+//  - right after a test scored above 45%
+//  - never while a timed test or a timed practice round is running, nor in the minute after it (useQuiet)
+export const COFFEE_URL = 'https://buymeacoffee.com/srujithredp'
+const MIN = 60 * 1000
+const DAY = 24 * 60 * MIN
+export const FIRST_MS = 5 * MIN
+export const EVERY_MS = 45 * MIN
+const CLICK_QUIET_MS = 30 * DAY
+const GOOD_SCORE = 45
+const SHOW_SCORE_FIRST_MS = 4000 // the score is seen before the card slides in
+
+export const LEFT_KEY = 'upscatlas.support.left' // visible time left before the next card
+const CLICK_KEY = 'upscatlas.support.quietUntil'
+const TEST_KEY = 'upscatlas.support.lastTest'
+const OLD_TIME = 'upscatlas.support.time'
+const OLD_HIDE = 'upscatlas.support.hideUntil'
+
+// private mode can refuse storage: the values then last until the page is closed
+const spare = {}
+const read = (key) => { try { return localStorage.getItem(key) ?? spare[key] ?? null } catch { return spare[key] ?? null } }
+const write = (key, value) => { spare[key] = String(value); try { localStorage.setItem(key, String(value)) } catch { /* kept in spare */ } }
+
+// The first version hid the card for 7 days after closing and 60 after a click; someone who clicked keeps 30 days.
+try {
+  const hide = Number(localStorage.getItem(OLD_HIDE)) || 0
+  if (hide > Date.now() + 7 * DAY && !localStorage.getItem(CLICK_KEY)) localStorage.setItem(CLICK_KEY, String(hide - 30 * DAY))
+  localStorage.removeItem(OLD_HIDE)
+  localStorage.removeItem(OLD_TIME)
+} catch { /* storage refused */ }
+
+export const timeLeft = () => { const v = read(LEFT_KEY); return v === null || !Number.isFinite(Number(v)) ? FIRST_MS : Number(v) }
+export const setTimeLeft = (ms) => write(LEFT_KEY, Math.max(0, ms))
+export const clickedLately = () => Number(read(CLICK_KEY)) > Date.now()
+
+// a small store: what the card should show now
+let state = { due: null, quiet: 0 } // due: null | { score: number | null }
+const listeners = new Set()
+const set = (next) => { state = { ...state, ...next }; listeners.forEach((fn) => fn()) }
+export const useSupport = () => useSyncExternalStore((fn) => { listeners.add(fn); return () => listeners.delete(fn) }, () => state)
+export const isQuiet = () => state.quiet > 0
+
+export const showSupport = (score = null) => set({ due: { score } })
+export const dropSupport = () => set({ due: null })
+export function closeSupport() { setTimeLeft(EVERY_MS); dropSupport() }
+export function coffeeClicked() { write(CLICK_KEY, Date.now() + CLICK_QUIET_MS); setTimeLeft(FIRST_MS); dropSupport() }
+
+/** Keeps the card away while something timed is running. */
+export function useQuiet(on) {
+  useEffect(() => {
+    if (!on) return
+    set({ quiet: state.quiet + 1 })
+    return () => {
+      set({ quiet: state.quiet - 1 })
+      if (timeLeft() < MIN) setTimeLeft(MIN) // time that ran out meanwhile: not the moment the score appears
+    }
+  }, [on])
+}
+
+/** A finished test: one card for a score above 45%, once for each test. */
+export function useGoodScore(pct, endedAt) {
+  useEffect(() => {
+    if (!(pct > GOOD_SCORE) || !Number.isFinite(endedAt)) return
+    const id = setTimeout(() => {
+      if (clickedLately() || endedAt <= Number(read(TEST_KEY))) return
+      write(TEST_KEY, endedAt)
+      showSupport(Math.floor(pct))
+    }, SHOW_SCORE_FIRST_MS)
+    return () => clearTimeout(id)
+  }, [pct, endedAt])
+}

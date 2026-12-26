@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { POLITY_MODULES, CONSTITUTION_PDF } from '../data/polity-bank.js'
 import { shuffle } from '../shuffle.js'
 import { CoverageBar, recordAsked, sumCoverage, useCoverage } from './coverage.jsx'
+import { useQuiet } from '../support.js'
 import { Chips, CountField, Report, TIME_CHOICES, TimerBar, getBest, useAnswerKeys, useCountdown, useStored } from './kit.jsx'
 
 const STYLES = [['mixed', 'Mixed'], ['forward', 'Find the Article'], ['reverse', 'Find the provision']]
@@ -48,6 +49,8 @@ export default function PolityPractice() {
   const [style, setStyle] = useStored('upscatlas.polity.style', 'mixed')
   const module = POLITY_MODULES.find((m) => m.id === moduleId) || POLITY_MODULES[0]
   const [run, setRun] = useState(null)   // { set, questions, index, score, streak, log, picked }
+
+  useQuiet(!!run && run.index < run.questions.length && seconds > 0) // no support card during a timed round
 
   function start(chapters, questions) {
     const set = { chapters, key: `polity:${module.id}:${chapters.length > 1 ? 'all' : chapters[0].id}` }

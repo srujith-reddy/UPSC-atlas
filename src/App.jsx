@@ -12,6 +12,8 @@ import { useAccount } from './AccountContext.jsx'
 import { joinLiveVisitors } from './liveVisitors.js'
 import MessageBar from './MessageBar.jsx'
 import SupportPopup from './SupportPopup.jsx'
+import { COFFEE_URL, coffeeClicked } from './support.js'
+import Icon from './icons.jsx'
 import SignupNudge from './SignupNudge.jsx'
 import SiteFooter from './SiteFooter.jsx'
 import { useTheme } from './theme.js'
@@ -128,6 +130,9 @@ export default function App() {
           </div>
           <div className="topnav__tools">
           {focusable && <FocusButton on={focus} toggle={toggleFocus} />}
+          <a className="coffee-link" href={COFFEE_URL} target="_blank" rel="noopener noreferrer" onClick={coffeeClicked} aria-label="Buy me a coffee" title="Buy me a coffee">
+            <Icon name="coffee" size={17} /><span>Buy me a coffee</span>
+          </a>
           <button type="button" className="theme-switch search-switch" onClick={() => window.dispatchEvent(new Event('commandbar:open'))}
             aria-label="Search the site" title="Search · Ctrl+Space">
             <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden><circle cx="11" cy="11" r="6.5" /><path d="m16 16 4.5 4.5" /></svg>
@@ -277,6 +282,9 @@ function PhoneMenu({ pathname, search, user, close }) {
       <NavLink to="/account" onClick={close} className={({ isActive }) => `mnav__link ${isActive ? 'is-active' : ''}`}>
         <span>{user ? 'My progress' : 'Sign in'}</span><small>{user ? 'Your tests, notes and plan' : 'Save progress across devices'}</small>
       </NavLink>
+      <a className="coffee-link mnav__coffee" href={COFFEE_URL} target="_blank" rel="noopener noreferrer" onClick={() => { coffeeClicked(); close() }}>
+        <Icon name="coffee" size={18} /><span>Buy me a coffee</span>
+      </a>
     </nav>
   )
 }

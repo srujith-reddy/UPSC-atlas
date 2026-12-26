@@ -6,6 +6,7 @@ import { baseStyle } from '../maps/mapLayers.js'
 import { distanceToFeature, emptyFeatures, focusBox, loadFeatures, nearest, normalizeName, pathFeature, pinFeature } from '../maps/mapGameData.js'
 import { shuffle } from '../shuffle.js'
 import { useTheme } from '../theme.js'
+import { useQuiet } from '../support.js'
 import Spinner from '../Spinner.jsx'
 import { Chips, CountField, Report, TIME_CHOICES, TimerBar, getBest, useAnswerKeys, useCountdown, useStored } from './kit.jsx'
 import ModeSwitch from '../maps/ModeSwitch.jsx'
@@ -133,6 +134,7 @@ function Practice({ region }) {
 
   const round = run && run.index < run.rounds.length ? run.rounds[run.index] : null
   const done = run && !round
+  useQuiet(!!round && run.seconds > 0) // no support card during a timed round
   const stage = !run ? 'setup' : round ? 'play' : 'report'
 
   return (

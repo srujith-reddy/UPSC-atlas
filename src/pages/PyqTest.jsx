@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { Link, useBlocker } from 'react-router-dom'
 import PyqTestResults from './PyqTestResults.jsx'
 import { useAccount } from '../AccountContext.jsx'
+import { useQuiet } from '../support.js'
 import { recordTestAnswers } from '../planner/store.js'
 import { GUEST_TEST_LIMIT, countGuestAttempt, guestAnswered } from './guestTestLimit.js'
 
@@ -60,6 +61,7 @@ export default function PyqTest({ paper, questions, selectionKey, browseUrl, ren
   const started = attempt.deadline !== null
   const remaining = started ? Math.max(0, Math.ceil((attempt.deadline - now) / 1000)) : attempt.duration
   const finished = attempt.submitted || (started && remaining === 0)
+  useQuiet(!finished) // no support card before or during a test
   const index = Math.max(0, Math.min(attempt.index, total - 1))
   const question = questions[index]
   // a guest past the free limit for this paper may finish a test already under way, but not start a new one
@@ -221,7 +223,7 @@ export default function PyqTest({ paper, questions, selectionKey, browseUrl, ren
         {saveError && <p role="alert">Test history could not be saved. {saveError}{' '}
           <button className="link" onClick={() => setSaveRetry((value) => value + 1)}>Retry save</button>
         </p>}
-        <PyqTestResults paper={paper} questions={questions} answers={attempt.answers} elapsed={elapsed}
+        <PyqTestResults paper={paper} questions={questions} answers={attempt.answers} elapsed={elapsed} endedAt={endedAt}
           submitted={attempt.submitted} browseUrl={browseUrl} onReview={(i = 0) => { move(i); setReview(true); window.scrollTo(0, 0) }} onRetake={retake} />
       </>
     )
