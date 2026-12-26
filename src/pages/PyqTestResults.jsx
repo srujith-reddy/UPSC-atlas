@@ -27,7 +27,7 @@ export default function PyqTestResults({ paper, questions, answers, elapsed, sub
   const accuracy = scored.length ? Math.round((100 * correct) / scored.length) : null
   const attemptRate = questions.length ? Math.floor((100 * answered) / questions.length) : null
   const average = answered && elapsed !== null ? Math.round(elapsed / answered) : null
-  const explained = paper === 'gs' && questions.some((q) => explanationFile(q))
+  const explained = questions.some((q) => explanationFile(q))
 
   const topics = new Map()
   for (const question of questions) {

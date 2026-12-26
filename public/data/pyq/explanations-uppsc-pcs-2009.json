@@ -1,0 +1,310 @@
+{
+  "uppsc-pcs-2009-pyqp-45223a7cfd1b6e1a": [
+    "Among SAARC countries the Maldives has the highest population density, because a small land area of islands holds a relatively large population. The stored key is Maldives. The same item appears in the 2008 set.",
+    "Bangladesh is the most densely populated large country of South Asia, but its density is lower than that of the Maldives. India and Sri Lanka are less dense than both. The stored key is Maldives."
+  ],
+  "uppsc-pcs-2009-pyqp-1797cb9b235b4930": [
+    "The stored key names Odisha as the largest coal-producing state. The explanation follows that stored key.",
+    "Official coal statistics for 2008–09, the year relevant to this 2009 paper, placed Chhattisgarh first, Odisha second and Jharkhand third. A later UPPSC item on the two largest producers in 2008–09 keyed Chhattisgarh and Odisha. The stored key of Odisha therefore disagrees with the production ranking of that year, and the disagreement is noted here. Chhattisgarh, Jharkhand and Madhya Pradesh are the other options."
+  ],
+  "uppsc-pcs-2009-gc-b56d90efd12d756d": [
+    "Mehrgarh in Balochistan shows a long sequence from the aceramic Neolithic through later Chalcolithic levels that lead toward the Early Harappan. It is the site that yields cultural remains from the Stone Age farming stage to the Harappan civilisation.",
+    "Amri and Kot Diji are Early Harappan sites, and Kalibangan is a Mature Harappan site with an Early Harappan layer. They do not show the full run from the Stone Age farming village to the Harappan city. The stored key is Mehrgarh."
+  ],
+  "uppsc-pcs-2009-gc-c6455c1c1ebc716d": [
+    "The Indus or Harappan civilisation grew on the Indus and its Punjab tributaries. Sites lie on the Sindhu, the Chenab and the Jhelum, as well as on the Ravi, Beas and Sutlej. The stored code accepts Sindhu, Chenab and Jhelum.",
+    "The Ganga belongs to a different river system and was not a core river of the Indus civilisation, though some late Harappan sites reached the upper Ganga–Yamuna doab. Codes that include the Ganga, or that drop the Sindhu, fail. The stored key is 1, 2 and 3."
+  ],
+  "uppsc-pcs-2009-gc-b6dae6d2bdde5e5f": [
+    "The traditional count of the Mahapuranas is eighteen. They include the Vishnu, Bhagavata, Shiva, Matsya, Markandeya and other Puranas, and there is also a parallel set of eighteen Upapuranas.",
+    "Sixteen, nineteen and twenty-one are not the standard count. The stored key is 18."
+  ],
+  "uppsc-pcs-2009-gc-9865a3646940894b": [
+    "Buddhism spread because its teaching was simple, it appealed to groups excluded by Brahmanical rank, it had a missionary sangha, and it used the language of the people rather than Sanskrit. The stored key accepts statements 1, 2, 3 and 4.",
+    "Statement 5, the soundness of the Vedic spirit, is not a reason for the expansion of Buddhism. Buddhism grew in part as an alternative to Vedic ritual. Codes that include statement 5, or that drop simplicity or regional language, fail. The stored key is 1, 2, 3 and 4."
+  ],
+  "uppsc-pcs-2009-gc-1dc2ea375dde6b07": [
+    "The ancient name of Ujjain was Avantika, or Ujjayini, capital of the mahajanapada of Avanti. It was a major city on the trade route from the Ganga valley to the western ports.",
+    "Taxila was the capital of Gandhara, and Indraprastha was the capital of the Kurus. The stored key is Avantika."
+  ],
+  "uppsc-pcs-2009-gc-b374114911c9b091": [
+    "The earliest stone inscriptions of India are the edicts of Ashoka, written mainly in Prakrit and in the Brahmi script. Prakrit was the spoken language of the people, and Ashoka used it so that his messages could be widely understood. The stored key is Prakrit.",
+    "Pali is the language of the Buddhist canon, not of the earliest stone edicts. Sanskrit appears on stone later, as in the Junagadh inscription of Rudradaman. Brahmi is a script, not a language. The stored key is Prakrit."
+  ],
+  "uppsc-pcs-2009-gc-df37be1464a7b240": [
+    "The stored key names Samudragupta as the first Gupta ruler to assume the title Paramabhagavata. Some older accounts cite the Nalanda and Gaya copper plates, which call Samudragupta parama-bhagavata. The explanation follows the stored key.",
+    "Standard epigraphic treatment treats those two plates as spurious. Authentic coins and inscriptions give the title Paramabhagavata to Chandragupta II and his successors, not to Samudragupta. UPPSC’s own later key for the same question has been reported as Chandragupta II. The stored key of Samudragupta therefore disagrees with the stronger evidence, and that disagreement is noted here. Chandragupta I and Srigupta are not associated with this title."
+  ],
+  "uppsc-pcs-2009-gc-30fbbde327472cf5": [
+    "Tradition credits Amir Khusrau with introducing the tabla, by dividing the older mridanga or pakhawaj into two drums. Whether or not the instrument took its later form at once, UPPSC treatment attributes the tabla to Khusrau.",
+    "Adil Shah was a Deccan sultan, not the inventor of the tabla. Tansen and Baiju Bawra were singers of the Mughal and pre-Mughal age. The stored key is Amir Khusrau."
+  ],
+  "uppsc-pcs-2009-gc-55e94fb6492dc7ba": [
+    "Aurobindo Ghosh was a leading supporter of Swadeshi and of the boycott of British goods during the agitation that followed the Partition of Bengal in 1905. He belonged to the assertive nationalist group that used Swadeshi as a political weapon.",
+    "Pherozeshah Mehta and Dadabhai Naoroji were Moderate Congress leaders who criticised aspects of the boycott. Subhas Chandra Bose belonged to a later generation. The stored key is Aurobindo Ghosh. The stem’s spelling Feroz Shah Mehta is the form used in the paper."
+  ],
+  "uppsc-pcs-2009-gc-6959cc098c6df347": [
+    "The Gandhi–Irwin Pact was signed on 5 March 1931. Bhagat Singh, Sukhdev and Rajguru were executed on 23 March 1931. The Karachi session of the Congress met at the end of March 1931. The Second Round Table Conference was held in London from September to December 1931. The chronological order is therefore 4, 3, 2, 1.",
+    "The other codes place the Round Table Conference or the Karachi session before the Pact, or put the execution after Karachi. Those sequences contradict the dates. The stored key is 4, 3, 2, 1."
+  ],
+  "uppsc-pcs-2009-gc-516a94f8b563790a": [
+    "Aruna Asaf Ali was a leading underground organiser of the Quit India Movement after the arrest of the Congress leadership in August 1942. She hoisted the Congress flag at Gowalia Tank in Bombay and then worked from hiding to keep the movement alive.",
+    "She was not a major organiser of Non-Cooperation, Civil Disobedience or Swadeshi, which belonged to earlier phases. The stored key is the Quit India Movement."
+  ],
+  "uppsc-pcs-2009-gc-a3f8939d17f34600": [
+    "Rabindranath Tagore called Subhas Chandra Bose Deshnayak, leader of the nation, in a public tribute in 1939 after Bose’s conflict with the Congress high command. The title recognised Bose’s standing among younger nationalists.",
+    "Gandhi, Lohia and Patel did not confer this title. Gandhi later called Bose a patriot, but Deshnayak is Tagore’s word. The stored key is Rabindranath Tagore."
+  ],
+  "uppsc-pcs-2009-gc-5b0041a908dddc85": [
+    "The Presidents of India from the beginning were Rajendra Prasad, S. Radhakrishnan, Zakir Husain and V. V. Giri. Rajendra Prasad served two terms, Radhakrishnan succeeded him in 1962, Zakir Husain in 1967, and V. V. Giri in 1969 after the acting presidency of Giri and Hidayatullah.",
+    "C. Rajagopalachari was the last Governor-General, not a President. Codes that place V. V. Giri before Zakir Husain, or that insert Fakhruddin Ali Ahmad too early, break the sequence. The stored key is Rajendra Prasad, S. Radhakrishnan, Zakir Hussain, V. V. Giri."
+  ],
+  "uppsc-pcs-2009-gc-eedf27ab16f40871": [
+    "The Indian Councils Act, 1909 embodied the Morley–Minto Reforms. The Government of India Act, 1919 embodied the Montagu–Chelmsford Reforms. The Government of India Act, 1935 drew on the Simon Commission report and the Joint Select Committee. The Indian Independence Act, 1947 gave effect to the Mountbatten Plan. The stored code is 4, 3, 2, 1.",
+    "The other codes assign the Mountbatten Plan to 1909 or the Morley–Minto Reforms to 1919. Those swaps contradict the legislative history. The stored key is A-4, B-3, C-2, D-1."
+  ],
+  "uppsc-pcs-2009-gc-4a9d46e94adaeb81": [
+    "The Non-Cooperation Movement began in 1920, Civil Disobedience in 1930, Congress ministries were formed after the 1937 elections, and Quit India was launched in 1942. The stored code is 4, 3, 2, 1.",
+    "The other codes reverse the years or assign 1942 to Non-Cooperation. Those pairings contradict the chronology of the freedom struggle. The stored key is Non-Cooperation–1920, Civil Disobedience–1930, Congress ministries–1937, Quit India–1942."
+  ],
+  "uppsc-pcs-2009-gc-f6503090ce169aeb": [
+    "Stock exchanges are a Union subject, listed in the Union List, not the Concurrent List. The pair stock exchange–Concurrent is therefore the incorrect match. After the Forty-second Amendment, forests were moved to the Concurrent List, post office savings banks remain a Union subject, and public health is a State subject.",
+    "Forest–Concurrent, Post Office Saving Bank–Union and Public Health–State are treated as correctly matched for this paper. The stored key is stock exchange–Concurrent."
+  ],
+  "uppsc-pcs-2009-gc-2851c87884d9a1b5": [
+    "India is a democratic republic, it has a parliamentary form of government, and supreme power is vested in the people. Statements 1, 2 and 3 are therefore correct. The stored code is 1, 2 and 3.",
+    "Statement 4 is wrong because India does not provide for a single unified authority. Power is divided between the Union and the States, and the Constitution is federal with a unitary bias. Codes that include statement 4, or that drop any of the first three, fail. The stored key is 1, 2 and 3."
+  ],
+  "uppsc-pcs-2009-gc-21da5d6d6bd9a3cd": [
+    "Sikkim became a full state in 1975, Arunachal Pradesh in 1987, and Chhattisgarh and Jharkhand in 2000. Chhattisgarh was formed on 1 November 2000 and Jharkhand on 15 November 2000, so Chhattisgarh comes before Jharkhand. The chronological order is 4, 2, 1, 3.",
+    "The other codes place Jharkhand before Chhattisgarh, or put the 2000 states before Sikkim or Arunachal Pradesh. Those sequences contradict the dates of statehood. The stored key is Sikkim, Arunachal Pradesh, Chhattisgarh, Jharkhand."
+  ],
+  "uppsc-pcs-2009-gc-4aeb7afb99b3533c": [
+    "Centre–State relations rest on the constitutional division of powers, on conventions and practices that grow around those provisions, on judicial interpretation by the Supreme Court, and on forums of dialogue such as the Inter-State Council and the National Development Council. The stored key accepts all four.",
+    "Codes that drop conventions, judicial interpretation or dialogue leave out working parts of the federal relationship. The stored key is all the four."
+  ],
+  "uppsc-pcs-2009-gc-e329a5eaeb45a911": [
+    "Saddle Peak on North Andaman is the highest peak of the Andaman and Nicobar Islands, at 732 metres. It lies in Saddle Peak National Park.",
+    "Mount Thuillier is the highest peak of Great Nicobar, and Mount Diavolo and Mount Koyob are lower Andaman hills. The stored key is Saddle Peak. The stem’s Mount Koyale is the form used in the paper."
+  ],
+  "uppsc-pcs-2009-gc-9aa0632dadc7a442": [
+    "The Gonds are the largest tribal group of India. They live mainly in Madhya Pradesh, Chhattisgarh, Maharashtra, Odisha, Andhra Pradesh and Telangana, and their numbers exceed those of the Bhils and Santhals.",
+    "Bhils are numerous in western India, Santhals in eastern India, and Tharus in the terai. None of these groups is as large as the Gonds. The stored key is Gonds."
+  ],
+  "uppsc-pcs-2009-gc-42b6b4f61a1d1b05": [
+    "The Jaunsaris of Jaunsar-Bawar in Uttarakhand and the Todas of the Nilgiris have practised fraternal polyandry. The stored code therefore takes statements 3 and 4.",
+    "Gonds and Nagas are not the groups cited for polyandry in this question. Codes that include Gonds or Nagas, or that drop Jaunsaris or Todas, fail. The stored key is 3 and 4."
+  ],
+  "uppsc-pcs-2009-gc-dc199d243dd2841a": [
+    "Among the four rivers listed, the Godavari has the largest catchment. It drains a large part of the Deccan, from the Western Ghats across Maharashtra, Telangana and Andhra Pradesh, and is the longest peninsular river.",
+    "The Krishna, Narmada and Cauvery have smaller basins than the Godavari. The Ganga has a still larger basin, but it is not among the options. The stored key is Godavari."
+  ],
+  "uppsc-pcs-2009-gc-bd9a4b31dee50dd4": [
+    "Kunchikal Falls on the Varahi river in Karnataka is the highest waterfall in India, with a height of about 455 metres. It is a tiered fall in the Western Ghats.",
+    "Jog Falls is higher in fame but lower in total height, about 253 metres. Barehipani in Odisha and Meenmutty in Kerala are also lower than Kunchikal. The stored key is Kunchikal Falls. The stem’s Barchipani is the form used for Barehipani."
+  ],
+  "uppsc-pcs-2009-gc-293aaa9fc8a3a3f2": [
+    "Tamil Nadu receives the bulk of its annual rain from the north-east monsoon between October and December. The Coromandel coast faces the retreating monsoon winds that pick up moisture over the Bay of Bengal.",
+    "Assam, West Bengal and Odisha receive most of their rain from the south-west monsoon. The stored key is Tamil Nadu."
+  ],
+  "uppsc-pcs-2009-gc-c843a9041c36be0b": [
+    "Leh lies in the rain-shadow of the Greater Himalaya and receives only a few centimetres of rain in a year. Among the places listed it is the driest. The same item appeared in the 2008 set with the same key.",
+    "Bikaner and Jaisalmer are arid but wetter than Leh. Cherrapunji is one of the wettest places in the world. The stored key is Leh."
+  ],
+  "uppsc-pcs-2009-gc-641d4ed0d7ef2f32": [
+    "The Baglihar hydroelectric project is built on the Chenab in Jammu and Kashmir. Pakistan objected that the design violated the Indus Waters Treaty and took the dispute to a World Bank-appointed Neutral Expert.",
+    "The Jhelum, Indus and Sutlej are also Indus-system rivers, but Baglihar is on the Chenab. The stored key is Chenab."
+  ],
+  "uppsc-pcs-2009-gc-9f324de30a7fc6a4": [
+    "The stored key says that about one-third of India’s cattle population is found in Bihar, Maharashtra and Uttar Pradesh. Uttar Pradesh has the largest cattle herd, and the three states together hold a very large share of the national total. The same item appeared in the 2008 set.",
+    "The other combinations name important livestock states but are not the keyed trio. The stored key is Bihar, Maharashtra and Uttar Pradesh."
+  ],
+  "uppsc-pcs-2009-gc-947bb9e125a7e05d": [
+    "Japan launched SELENE, also called Kaguya, in September 2007. It was then the largest lunar mission since Apollo and made Japan the first Asian country to place such a comprehensive explorer in lunar orbit. The stored key is Japan.",
+    "China’s Chang’e-1 also reached the Moon in 2007, but SELENE is the mission named in the question, and the keyed country is Japan. India launched Chandrayaan-1 in 2008. Pakistan has not sent a lunar orbiter. The stored key is Japan."
+  ],
+  "uppsc-pcs-2009-gc-ccd7590100908f9a": [
+    "Kilauea on the island of Hawaii is one of the most continuously active volcanoes on earth. It has erupted frequently for decades and is the standard example of an active shield volcano.",
+    "Cotopaxi and Vesuvius are famous but less continuously active. Fujiyama, or Mount Fuji, has been dormant since 1707. The stored key is Kilauea."
+  ],
+  "uppsc-pcs-2009-gc-86f90376ff05b37c": [
+    "Afghanistan, Hungary and Switzerland have no seacoast. They are land-locked countries. The stored code is 1, 2 and 4.",
+    "Malaysia has a long coastline on the Malay Peninsula and on Borneo, so statement 3 is false. Codes that include Malaysia, or that drop any of the three land-locked countries, fail. The stored key is 1, 2 and 4."
+  ],
+  "uppsc-pcs-2009-gc-102b6ba2b71fd250": [
+    "By 2009 Kazakhstan had become the world’s leading producer of uranium, overtaking Canada and Australia through large low-cost mines. The stored key is Kazakhstan.",
+    "Australia has the largest known uranium resources, and Canada was long the top producer, but the production lead had passed to Kazakhstan. India is a small producer. The stored key is Kazakhstan."
+  ],
+  "uppsc-pcs-2009-gc-7c02b6d94d8fadc7": [
+    "A body remains stable while the vertical line through its centre of gravity falls within its base. The Leaning Tower of Pisa leans, but that vertical line still falls inside the foundation, so the tower does not topple. The stored key states this condition.",
+    "Tapering, a large base and a low centre of gravity can help stability, but they are not the precise reason given. The decisive test is whether the line of the centre of gravity falls within the base. The stored key is the fourth option."
+  ],
+  "uppsc-pcs-2009-gc-b0f1a8586d43b015": [
+    "Inside water a bucket is partly supported by buoyant force, so it feels lighter. Once it is lifted above the surface, buoyancy disappears and the full weight is felt. The bucket therefore seems to become heavier above the water.",
+    "It does not become lighter above water, and it does not gain mass. Loss of stability is not the feeling described. The stored key is that the bucket becomes heavier above the surface of water."
+  ],
+  "uppsc-pcs-2009-gc-b3406198508576e1": [
+    "A refrigerator keeps the air inside dry because moisture condenses on the cold coils. Soggy biscuits lose extra water to that dry air and become crisp. The stored key says that humidity inside the fridge is low and extra moisture is absorbed.",
+    "Cooling alone does not dry the biscuits, and the fridge does not have high humidity or high pressure that releases moisture. The stored key is the second option."
+  ],
+  "uppsc-pcs-2009-gc-17ef003b59fca95a": [
+    "The stored key is ‘none of these’. A fluorescent tube is preferred mainly because it is more efficient: a larger share of the electrical energy becomes light, and less is wasted as heat. None of the first three statements states that reason correctly.",
+    "A tube does not glow because of a larger outer surface, it is affected by voltage, and it does not convert almost all electrical energy into light. The stored key is none of these."
+  ],
+  "uppsc-pcs-2009-gc-2c7d99985533e2ab": [
+    "The stored key names the neutrino as the particle claimed to have rebutted Einstein’s theory of relativity. The stem is badly damaged: it says a particle was ‘claimed to have invented which rebut’ the theory. The intended item is the claim that neutrinos travel faster than light, which would challenge special relativity. The explanation follows the stored key and notes the OCR damage.",
+    "A microwave photon, a liquid crystal and a light-emitting diode are not particles put forward as a challenge to relativity. The stored key is neutrino."
+  ],
+  "uppsc-pcs-2009-gc-ef9982824b0ae4dc": [
+    "Stars shine because hydrogen nuclei fuse into helium in their cores. The lost mass appears as energy according to E = mc². That fusion is the source of a star’s energy for most of its life.",
+    "Helium does not turn back into hydrogen. Radioactive decay and burning in oxygen are not the stellar energy source. The stored key is hydrogen changing into helium. The stem’s ‘renewable’ is loose wording for a long-lasting source."
+  ],
+  "uppsc-pcs-2009-gc-9736754dedffa493": [
+    "Natural uranium is mostly U-238, with only about 0.7 per cent fissile U-235. Enriched uranium is natural uranium in which the share of U-235 has been raised artificially, usually by gaseous diffusion or centrifugation.",
+    "Uranium rods, a mixture with thorium, and chromium-coated sticks describe fuel hardware or other materials, not enrichment. The stored key is the second option."
+  ],
+  "uppsc-pcs-2009-gc-d355e4cdb0055575": [
+    "PARAM 10,000 is an Indian supercomputer developed by C-DAC, not a land-to-land missile. The pair PARAM 10,000–land to land missile is therefore unmatched.",
+    "Y2K was the year-2000 computer problem, arthritis is linked with uric acid in gout, and noise is measured in decibels. Those three pairs are correctly matched. The stored key is the fourth pair."
+  ],
+  "uppsc-pcs-2009-gc-8e074e68075cdde6": [
+    "Laser printers use a semiconductor laser diode. The beam writes the image on a photosensitive drum, and toner then transfers that image to paper.",
+    "Dye lasers, excimer lasers and many gas lasers are used in medicine, industry or research, not in ordinary office laser printers. The stored key is semiconductor laser."
+  ],
+  "uppsc-pcs-2009-gc-7039218a74442d1e": [
+    "A gravity tractor is a spacecraft concept in which a craft hovers near an asteroid and uses its own gravitational pull to tug the asteroid slowly off a collision course with Earth. The stored key identifies it as a spacecraft meant to check asteroids from hitting the Earth.",
+    "The other options describe a public-transport vehicle, a road sweeper and a magnetically driven train. None of these is a gravity tractor. The stored key is the fourth option."
+  ],
+  "uppsc-pcs-2009-gc-7ed1647db2a2fcf6": [
+    "A jet engine takes oxygen from the surrounding air, so it cannot work in space. Statement 1 is correct. A rocket does carry its own oxidiser and fuel, but the oxidiser is usually liquid oxygen or a solid compound, not oxygen stored as a gas. Statement 2 is therefore not accepted, and the stored key is 1 only.",
+    "Codes that accept statement 2, or that reject statement 1, fail. The stored key is 1 only."
+  ],
+  "uppsc-pcs-2009-gc-ec2aab1f5a089931": [
+    "The third allotrope of carbon, fullerene or buckminsterfullerene, was discovered by Harold Kroto, Robert Curl and Richard Smalley, who received the Nobel Prize in Chemistry in 1996. The person named Faimen was not on that team. The stored key is Faimen.",
+    "Kroto, Curl and Smalley are the three laureates. The spelling Faimen in the stem is the form used in the paper and does not match any of the three. The stored key is Faimen."
+  ],
+  "uppsc-pcs-2009-gc-b8d3112b9a18590a": [
+    "Vinegar is a dilute solution of acetic acid, usually about 4 to 8 per cent, produced by fermentation of ethanol. The sour taste and smell come from acetic acid.",
+    "Oxalic acid occurs in some plants, citric acid in citrus fruit, and hydrochloric acid in gastric juice and industry. None of these is vinegar. The stored key is acetic acid."
+  ],
+  "uppsc-pcs-2009-gc-34663862609b21d6": [
+    "Nitrogen-use efficiency rises when fertiliser is applied in splits that match crop demand, when nitrification or urease inhibitors slow loss, and when slow-release fertilisers feed the crop over a longer period. The stored key accepts all three methods.",
+    "Each method alone helps, but the question asks how efficiency can be increased, and the keyed answer is all of the above."
+  ],
+  "uppsc-pcs-2009-gc-824b25f0fa458929": [
+    "Chilgoza is the edible seed of the pine Pinus gerardiana, which grows in the dry temperate forests of the north-western Himalaya, including Kinnaur and parts of Kashmir. The stored key is pine.",
+    "Palm, cycas and cedar yield other products, but chilgoza is a pine nut. The stored key is pine."
+  ],
+  "uppsc-pcs-2009-gc-f4ac73e0b2695225": [
+    "Colour blindness is an X-linked recessive trait. A colour-blind man passes his X chromosome to all his daughters, who become carriers if the mother is normal. A carrier daughter can then pass the allele to her sons, who express the trait because they have only one X. The stored key is sons of daughters.",
+    "Sons of a colour-blind man receive his Y chromosome, not his X, so they are not affected through him. Daughters are usually carriers, not colour-blind, if the mother is normal. Sons of sons inherit the unaffected paternal line. The stored key is sons of daughters."
+  ],
+  "uppsc-pcs-2009-gc-f26393bda2edb1d5": [
+    "Tree cover, in the Forest Survey of India sense, means trees outside recorded forest, in patches smaller than one hectare. Assessments around the time of this paper placed the largest tree cover in the East Deccan physiographic region. The stored key is East Deccan.",
+    "The Northern Plains, West Coast and East Coast have trees, but the keyed region is East Deccan. Forest cover and tree cover are different measures, and the question asks for tree cover. The stored key is East Deccan."
+  ],
+  "uppsc-pcs-2009-gc-a1c0cf4ed8a4fd23": [
+    "The incorrect statement is that additional central assistance under Rashtriya Krishi Vikas Yojana would be an 80 per cent grant. RKVY was launched in 2007–08 as a 100 per cent grant scheme to the states, with an outlay of Rs 25,000 crore for the Eleventh Plan, covering food crops, mechanisation, rainfed farming and related activities.",
+    "Statements about the launch year, the outlay and the listed activities are correct. The stored key is the third statement, which misstates the grant share."
+  ],
+  "uppsc-pcs-2009-gc-fcc64a7098890eeb": [
+    "The official poverty line in India has been based on household consumption expenditure, converted into a per capita monthly figure and a calorie norm. Planning Commission estimates used National Sample Survey consumption data.",
+    "Per capita state income, average household income and the size of the slum population are not the official basis of the poverty line. The stored key is household consumption expenditure."
+  ],
+  "uppsc-pcs-2009-gc-f684321ec6b8a5dc": [
+    "In the years before this paper India drew large foreign investment into life insurance after the sector was opened, into banking, and into automobiles. The stored code accepts statements 1, 2 and 3.",
+    "Film making and medical tourism attracted interest, but they were not the sectors named in the keyed inflow of large foreign investment. Codes that drop insurance, banking or automobiles, or that rest on film and medical tourism, fail. The stored key is 1, 2 and 3."
+  ],
+  "uppsc-pcs-2009-gc-77379da8f2f242c6": [
+    "The National Agricultural Innovation Project, implemented by ICAR with World Bank credit, had four components: ICAR as a catalyst of change in the national agricultural research system, research on production-to-consumption systems, research on sustainable rural livelihood security, and basic and strategic research in frontier agricultural sciences. The stored key is four components.",
+    "One, two or three components understate the project design. The stored key is four components."
+  ],
+  "uppsc-pcs-2009-gc-c040d4be325e7994": [
+    "Census 2001 populations were Puducherry 974,345, Chandigarh 900,635, Mizoram 888,573 and Sikkim 540,851. The descending order is therefore Puducherry, Chandigarh, Mizoram, Sikkim.",
+    "The other codes put Chandigarh ahead of Puducherry, or Sikkim ahead of Mizoram. Those orders contradict the 2001 totals. The stored key is Puducherry–Chandigarh–Mizoram–Sikkim."
+  ],
+  "uppsc-pcs-2009-gc-63a2df83026d8fd5": [
+    "In Census 2001 Tamil Nadu was the most urbanised among the larger states, Maharashtra had the largest urban population, Delhi was the most densely populated unit in the list, and Arunachal Pradesh was the least densely populated state. The stored code is 4, 3, 1, 2.",
+    "The other codes give Delhi the urbanisation rank, or give Arunachal Pradesh the density rank of Delhi. Those swaps contradict the 2001 census. The stored key is most urbanised–Tamil Nadu, largest urban population–Maharashtra, most dense–Delhi, least dense–Arunachal Pradesh. Delhi is a Union Territory, but the question’s list treats it as the density entry."
+  ],
+  "uppsc-pcs-2009-gc-1632cb7c94af03cb": [
+    "Assertion A is true in the classic account of urban growth: a settlement begins to pass from village to town when traders and manufacturers appear and non-farm work becomes important. Reason R is false: traders and manufacturers do not depend wholly on village resources. They draw on wider markets, craft production and urban exchange. Because R is false, it cannot explain A.",
+    "Codes that treat R as true fail on this point. The stored key is that A is true but R is false."
+  ],
+  "uppsc-pcs-prelims-2009-gc-e44a02f91b53c1d0": [
+    "The saying ‘Let no man ask a man’s sect or caste’ is attributed to Ramananda, the bhakti saint of Banaras who taught in the vernacular and opened his following to people of every caste. The stored key is Ramananda.",
+    "Kabir was Ramananda’s disciple and preached against caste, but the dictum in this question is credited to Ramananda. Ramanuja and Chaitanya belong to other bhakti traditions. The stored key is Ramananda."
+  ],
+  "uppsc-pcs-prelims-2009-gc-561dc639fdeafd0c": [
+    "Aurangzeb was crowned twice. He first proclaimed himself emperor in 1658 during the war of succession, and he held a second, more formal coronation in 1659 after the defeat of his brothers. The stored key is Aurangzeb.",
+    "Akbar, Jahangir and Shah Jahan each had one accession ceremony. The stored key is Aurangzeb."
+  ],
+  "uppsc-pcs-prelims-2009-gc-b117916eac996399": [
+    "The followers of Swami Haridas established five centres of music worship, or sangeet archana kendras. Haridas was a dhrupad master of the Braj tradition, and Tansen, Baiju Bawra and Gopal Nayak are named among those trained in his circle.",
+    "Four, three and two are not the number given in the UPPSC key. The stored key is 5."
+  ],
+  "uppsc-pcs-prelims-2009-gc-6256fcd240cd7b51": [
+    "The Objectives Resolution moved by Jawaharlal Nehru became the basis of the Preamble, so statement 1 is accepted. The Preamble is non-justiciable, so statement 2 is correct. The Preamble cannot override a specific provision of the Constitution, so statement 4 is correct. Statement 3 is wrong because the Preamble can be amended; the Forty-second Amendment changed it. The stored code is 1, 2 and 4.",
+    "Codes that include statement 3 treat the Preamble as unamendable, which Kesavananda Bharati and the Forty-second Amendment both contradict. Codes that drop statement 1, 2 or 4 leave out a correct statement. The stored key is only 1, 2 and 4."
+  ],
+  "uppsc-pcs-prelims-2009-gc-2ba50a84a4b47a6c": [
+    "The stored key treats both statements as true and Reason R as the explanation of Assertion A. Political parties organise elections, form governments and connect citizens with the state, so they are called the life-blood of democracy. People also commonly blame parties for bad governance. The explanation follows the stored key.",
+    "The logical link is weak: public blame for bad governance does not explain why parties are the life-blood of democracy. A better reason would be that parties recruit leaders, frame choices and run representative government. That weakness is noted here. The stored key is that both are true and R explains A."
+  ],
+  "uppsc-pcs-prelims-2009-gc-6fc81d49dafc64dd": [
+    "The stored key treats both statements as true and R as the explanation of A. India produces a large quantity of pulses, yet demand is so high that there is a shortage. Protein is available from milk, cereals and other foods, so the shortage is of pulses rather than of every protein source. High priority in demand for pulses is the keyed reason for that shortage.",
+    "The wording of A is loose, because many households do face protein shortage, and R does not by itself prove that protein is adequate. Those difficulties are noted here. The stored key is that both are correct and R explains A."
+  ],
+  "uppsc-pcs-prelims-2009-gc-8ef5b68139582152": [
+    "The Eskimo, or Inuit, live in the Arctic, including Canada. The Maasai live in Kenya and Tanzania. Bedouins are Arab pastoralists of the deserts, including Saudi Arabia. Bushmen, or San, live in southern Africa, including Botswana. The stored code is 3, 4, 2, 1.",
+    "The other codes assign the Eskimo to Botswana or the Bushmen to Canada. Those swaps contradict the homelands of the four peoples. The stored key is Eskimo–Canada, Maasai–Kenya, Bedouins–Saudi Arabia, Bushman–Botswana."
+  ],
+  "uppsc-pcs-prelims-2009-gc-48b232bfe8b9eb24": [
+    "One barrel of crude oil is equal to 42 US gallons, which is about 159 litres. That conversion is the standard figure used in petroleum statistics.",
+    "131, 179 and 201 litres are not the barrel conversion. The stored key is 159 litres."
+  ],
+  "uppsc-pcs-prelims-2009-gc-62558ac587113acf": [
+    "Household bulbs are connected in parallel, so each receives the same voltage. Brightness depends on power, and power is V squared divided by resistance. The brighter bulb therefore has the smaller resistance and draws more current. The dim bulb has the larger resistance.",
+    "Brightness does depend on resistance, the two bulbs need not have the same resistance, and the bright bulb does not have the larger resistance. The stored key is that the dim bulb has larger resistance."
+  ],
+  "uppsc-pcs-prelims-2009-gc-cad7404ef9537781": [
+    "The stored key treats both statements as true and R as the explanation of A. In ordinary experience a candle flame is drawn upward because hot gases rise under gravity. In the weightlessness of space that convective pull is absent, and the keyed claim is that lighting a candle does not produce a flame. The explanation follows the stored key.",
+    "Standard physics is more precise: a candle can burn in microgravity, but the flame is spherical and dim because oxygen reaches it only by diffusion. The stored assertion that no flame is produced is therefore stronger than the scientific account. That disagreement is noted here. The stored key is that both are true and R explains A."
+  ],
+  "uppsc-pcs-prelims-2009-gc-4877d22b7d9fe49e": [
+    "Nutraceuticals are products that combine nutritional value with a medicinal or health effect. The word joins nutrient and pharmaceutical. The stored key is nutrient and medicinal effect.",
+    "Vitamins, minerals, proteins and fatty acids may be present, but those lists do not define the class. A toxic effect is not part of the definition. The stored key is nutrient and medicinal effect."
+  ],
+  "uppsc-pcs-prelims-2009-gc-dbcc07427021ba6b": [
+    "Peppermint oil is distilled mainly from the leaves, which hold the highest percentage of essential oil. Menthol and related compounds are concentrated in the leaf glands.",
+    "The root, stem and flower contain much less oil. The stored key is leaf."
+  ],
+  "uppsc-pcs-prelims-2009-gc-5200bad744107331": [
+    "Natural vegetation reflects climate, so assertion A is true. Water-loving plants grow in a moist climate, so reason R is true. R is a concrete instance of the rule that vegetation follows climate, and it therefore explains A.",
+    "The other codes either deny one statement or say that R does not explain A. The stored key is that both are true and R explains A."
+  ],
+  "uppsc-pcs-prelims-2009-gc-af453b81a0434922": [
+    "A non-performing asset is a loan or advance on which interest or principal has remained overdue beyond the period fixed by the Reserve Bank, so that the bank is not recovering the dues. NPAs weaken bank income and capital.",
+    "Uninvested deposits, unused capital assets and low-interest loans are different ideas. The stored key is loans in which interest or principal is not recovered."
+  ],
+  "uppsc-pcs-prelims-2009-gc-acbf914376fdbbea": [
+    "The balance of payments records all economic transactions between residents and the rest of the world. It includes visible trade in goods, invisible trade in services, and capital items such as borrowings. The stored key is all of the above.",
+    "Visible trade alone is only the merchandise account. Invisibles and borrowings are also part of the balance of payments. The stored key is all of the above."
+  ],
+  "uppsc-pcs-prelims-2009-gc-77c257de3b4c1de9": [
+    "Packaging protects a product in storage and transport, makes it attractive to the buyer, and supports credibility by showing the brand, quantity and quality. The stored key is that it provides all of the above.",
+    "Protection, attractiveness and credibility are each real functions of packaging, so a code that names only one of them is incomplete. The stored key is all the above."
+  ],
+  "uppsc-pcs-prelims-2009-gc-d1497bae6256e491": [
+    "In Census 2001, the last census before this 2009 paper, Puducherry had more females than males, with a sex ratio of about 1,001. Among the options it is the unit where females outnumbered males.",
+    "Delhi, Chandigarh and Lakshadweep all had fewer females than males in 2001. Kerala also had more females, but Kerala is not among the options. The stored key is Puducherry."
+  ],
+  "uppsc-pcs-prelims-2009-gc-fc22d370ca2693d1": [
+    "Tamasha is the folk musical theatre of Maharashtra. It combines song, dance, humour and drama, and the female performer, the nachi, is central to the form.",
+    "Uttar Pradesh is known for Nautanki, Punjab for forms such as bhangra and naqqal in other contexts, and Bihar for its own folk theatre. The stored key is Maharashtra."
+  ],
+  "uppsc-pcs-prelims-2009-gc-cbf8091a4deacdbc": [
+    "Radioactive pollution can cause hereditary change by damaging genetic material, so statement 1 is correct. It can hinder blood circulation by injuring blood-forming tissue and vessels, so statement 3 is accepted. It causes carcinogenesis, so statement 4 is correct. The stored code is 1, 3 and 4.",
+    "Statement 2, a disbalance among soil minerals, is not treated as a standard effect of radioactive pollution in this key. Codes that include statement 2, or that drop statement 1 or 4, fail. The stored key is 1, 3 and 4."
+  ]
+}
