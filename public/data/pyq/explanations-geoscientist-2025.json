@@ -1,0 +1,482 @@
+{
+  "geoscientist-gs-2025-001": [
+    "The magnetic field is given as B = 0.3 cos(ky − 10^8 t) î tesla, so the angular frequency is ω = 10^8 rad/s. In a non-magnetic dielectric of refractive index 2 the wave speed is v = c/n = 3.0 × 10^8 / 2 = 1.5 × 10^8 m/s. The wave number is then k = ω/v = 10^8 / 1.5 × 10^8 = 2/3 m^−1, and the wavelength is λ = 2π/k = 3π m. That is option (b).",
+    "Option (a), 6π m, is the wavelength the same wave would have in vacuum, where v = c and k = 1/3 m^−1. Option (c), 0.3 m, merely copies the amplitude of B and has no relation to the wavelength. Option (d), (2π/3) m, is the reciprocal mix-up that uses k itself as if it were already 1/λ without the factor 2π."
+  ],
+  "geoscientist-gs-2025-002": [
+    "The figure shows a spherical conductor of outer radius a with a concentric cavity of radius b and a charge +q at the centre. In electrostatics the electric field inside the conducting material is zero, so for b < r < a the field is zero. Outside the conductor the Gaussian surface encloses the full charge q, so for r > a the field is q/(4πε₀ r²) directed outward. That pair is option (c).",
+    "Option (a) invents fields that depend on a and b rather than on r, and it reverses the two regions. Option (b) puts a Coulomb field inside the metal and a zero field outside, which is the opposite of the conductor’s behaviour. Option (d) would be true only if the net enclosed charge were zero; the central +q induces −q on the cavity wall and +q on the outer surface, so the exterior field is not zero."
+  ],
+  "geoscientist-gs-2025-003": [
+    "The figure is a Wheatstone bridge. Arm AB is R, arm BC is 2R, arm AD is 2R and arm DC is R₀, with the galvanometer between B and D and the battery between A and C. No current flows through G when the bridge is balanced, which requires R / 2R = 2R / R₀. That ratio gives 1/2 = 2R / R₀, so R₀ = 4R. The keyed choice is (d).",
+    "Option (a), R₀ = 0, would short the lower-right arm and unbalance the bridge. Option (b), R₀ = R, would make the two right-hand arms equal while the left-hand arms are in the ratio 1 : 2. Option (c), R₀ = 2R, equalises the two lower arms but still leaves the ratios R/2R and 2R/2R unequal."
+  ],
+  "geoscientist-gs-2025-004": [
+    "A cyclotron keeps a charged particle in resonance when the oscillator frequency equals the cyclotron frequency, f = qB / (2πm). Solving for the field gives B = 2π m f / q. Substituting m = 3.34 × 10^−27 kg, f = 12 × 10^6 Hz and q = 1.6 × 10^−19 C yields B ≈ 1.573 T, which is option (a). The dee radius of 21 inches sets the maximum orbit and the final energy; it is not needed to find the resonant field.",
+    "Option (b), 157.3 T, is the same calculation with a misplaced decimal, larger by a factor of 100. Option (c), 15.73 T, is likewise a factor-of-ten slip. Option (d), 0.157 T, is a factor-of-ten error in the other direction. None of those values satisfies f = qB / (2πm) for the given deuteron."
+  ],
+  "geoscientist-gs-2025-005": [
+    "In a glass prism the refractive index is larger for shorter wavelengths, so violet and blue bend more than red. Among the four colours listed, green has the shortest wavelength, then yellow, then orange, then red. The angle of deviation is therefore highest for green, which is option (b).",
+    "Yellow, option (a), is deviated less than green because its wavelength is longer. Orange, option (c), is still longer in wavelength and is deviated less than yellow. Red, option (d), has the longest wavelength in the visible band and the smallest deviation of the four."
+  ],
+  "geoscientist-gs-2025-006": [
+    "A hydraulic machine works by Pascal’s law: pressure applied to a confined fluid is transmitted equally through the fluid. Liquids are nearly incompressible, so the applied pressure appears at the other piston with little loss of volume. That combination is why a liquid is preferred, and it is option (b).",
+    "Option (a) reverses the facts: gases are the compressible fluids, and liquids are not. Option (c) correctly calls liquids nearly incompressible but then denies that they transfer the applied pressure, which would make the machine useless. Option (d) wrongly calls liquids compressible and then claims they still transmit pressure; compressibility would waste the applied force in changing the fluid volume."
+  ],
+  "geoscientist-gs-2025-007": [
+    "Einstein’s photoelectric equation gives the maximum kinetic energy of an emitted electron as K_max = h(ν − ν₀). Here ν − ν₀ = 1.2 × 10^15 − 1.1 × 10^15 = 0.1 × 10^15 Hz, so K_max = 6.62 × 10^−34 × 1.0 × 10^14 = 6.62 × 10^−20 J. Dividing by 1.6 × 10^−19 C converts this to 0.414 eV, which is option (a).",
+    "Option (b), 4.14 eV, is ten times too large. Option (c), 41.4 eV, is a hundred times too large. Option (d), 0.828 eV, is twice the correct value and would correspond to a frequency excess of 0.2 × 10^15 Hz rather than the given 0.1 × 10^15 Hz."
+  ],
+  "geoscientist-gs-2025-008": [
+    "The photon must supply the mass deficit of the split ⁴He → ³H + ¹H. The product masses are 3.016056 + 1.007276 = 4.023332 u, while the alpha particle is 4.002603 u, so Δm = 0.020729 u. With 1 u equivalent to 931 MeV, the threshold energy is 0.020729 × 931 ≈ 19.30 MeV. That is option (a).",
+    "Option (b), 0.931 MeV, is the energy equivalent of 0.001 u and is far too small. Option (c), 0.021 MeV, treats the mass deficit in atomic mass units as if it were already in MeV. Option (d), 0.194 MeV, is another under-estimate that does not match 0.020729 × 931."
+  ],
+  "geoscientist-gs-2025-009": [
+    "A 10 keV electron has kinetic energy 1.6 × 10^−15 J. Its speed from ½mv² = K is about 5.93 × 10^7 m/s. Entering the Earth’s field of 5 × 10^−5 T at right angles, it circles with Larmor radius r = mv / (qB). Substituting m = 9.1 × 10^−31 kg, q = 1.6 × 10^−19 C and B = 5 × 10^−5 T gives r ≈ 6.75 m. The keyed answer is (d).",
+    "Option (a), 5.93 km, and option (c), 6.75 km, attach the wrong unit and a thousand-fold error. Option (b), 5.93 m, uses the numerical value of the speed in units of 10^7 m/s as if it were already the radius. Only 6.75 m matches mv/(qB)."
+  ],
+  "geoscientist-gs-2025-010": [
+    "The maximum line-of-sight range between two antennas is d = √(2 R h_T) + √(2 R h_R). With R = 6400 km = 6.4 × 10^6 m, h_T = 32 m and h_R = 128 m, the two terms are about 20 239 m and 40 477 m. Their sum is about 60 715 m, so the keyed choice is (c).",
+    "Option (a), 45 254 km, and option (d), 60 715 km, use kilometres where the formula with these heights yields metres. Option (b), 45 254 m, is a partial or mis-added range that does not equal the sum of the two horizon distances."
+  ],
+  "geoscientist-gs-2025-011": [
+    "Average speed is total distance divided by total time. The first kilometre at 6 km/h takes 1/6 hour, and the second kilometre at 8 km/h takes 1/8 hour. The total time is 7/24 hour, so the average speed is 2 ÷ (7/24) = 48/7 ≈ 6.86 km/h. That is option (a).",
+    "Option (b), 14 km/h, adds the two speeds. Option (c), 3.5 km/h, is half of 7 and is not a time-weighted average. Option (d), 1.4 km/h, is far too small and does not follow from the two legs of the walk. The arithmetic mean of 6 and 8 would be 7 km/h, which is also wrong because the slower kilometre takes longer."
+  ],
+  "geoscientist-gs-2025-012": [
+    "The linear speed is v = 2t, so at t = 3 s the speed is 6 m/s. Tangential acceleration is a_t = dv/dt = 2 m/s². Radial acceleration is a_r = v²/r = 36 / 0.2 = 180 m/s². The ratio a_t : a_r is therefore 2 : 180 = 1 : 90, which is option (b).",
+    "Option (a), 1 : 1, would require the two accelerations to be equal, which they are not at t = 3 s. Option (c), 1 : 9, understates the radial term. Option (d), 1 : 10, is likewise too small. Only 1 : 90 matches 2 m/s² against 180 m/s²."
+  ],
+  "geoscientist-gs-2025-013": [
+    "A tangent to the curved surface of a solid cylinder, taken parallel to the cylinder axis, is a distance R from the centre. The parallel-axis theorem then gives I_cyl = (1/2)MR² + MR² = (3/2)MR². A tangent to a solid sphere is also a distance R from the centre, so I_sph = (2/5)MR² + MR² = (7/5)MR². The sum is (3/2 + 7/5)MR² = (29/10)MR², which is option (d).",
+    "Option (a), (17/5)MR², overstates the cylinder contribution. Option (b), 2MR², is only the sum of the two parallel-axis shifts MR² + MR² and omits the centre-of-mass moments. Option (c), (12/5)MR², is too small and does not equal (3/2)MR² + (7/5)MR²."
+  ],
+  "geoscientist-gs-2025-014": [
+    "The figure is a meniscus: both centres of curvature lie on the same side of the lens, with OC₁ = 15 cm and OC₂ = 30 cm. With light incident from the left, the first surface is convex and the second is concave, so the Cartesian radii are R₁ = +15 cm and R₂ = +30 cm. The lens-maker formula is 1/f = (n − 1)(1/R₁ − 1/R₂) = (0.5)(1/15 − 1/30) = 1/60. The focal length is therefore 60 cm, option (c).",
+    "Option (a), 45 cm, does not follow from those radii. Option (b), 10 cm, is what one would get by treating the lens as biconvex with |R₁| = 15 cm and |R₂| = 30 cm and adding the curvatures. Option (d), 6 cm, has no basis in the lens-maker calculation for this meniscus."
+  ],
+  "geoscientist-gs-2025-015": [
+    "At 50 percent relative humidity the partial pressure of water vapour is half the saturation value, so p = 1.8 kPa = 1800 Pa. For one cubic metre, the ideal-gas law gives n = pV / RT = 1800 / (8.3 × 300) ≈ 0.723 mol. Multiplying by the molar mass 18 g/mol gives about 13 g of vapour per cubic metre. The keyed answer is (a).",
+    "Option (b), 26 g, is the mass at saturation, corresponding to 100 percent relative humidity. Option (c), 52 g, doubles that saturated mass. Option (d), 39 g, is three-quarters of the saturated mass and does not match 50 percent humidity."
+  ],
+  "geoscientist-gs-2025-016": [
+    "The table asks for approximate temperatures. Benzene freezes near 5.5 °C, which is about 279 K, so A matches 3. Ordinary room temperature is about 27 °C, or 300 K, so B matches 1. Normal human body temperature is 37 °C, or 310 K, so C matches 4. Lead melts near 327 °C, which is about 600 K, so D matches 2. The sequence A–3, B–1, C–4, D–2 is option (d).",
+    "Option (a) swaps the room-temperature and body-temperature entries and also misplaces lead. Option (b) assigns benzene to 600 K and room temperature to 300 K in the wrong slots. Option (c) again puts benzene at 600 K and body temperature at 300 K. Only option (d) keeps each phenomenon with its listed kelvin value."
+  ],
+  "geoscientist-gs-2025-017": [
+    "Electrostatic potential at a distance r from a point charge is V = q / (4πε₀ r). It depends on charge and distance, and the masses printed in the stem do not enter. The proton and the electron have charges of equal magnitude, and both distances are 1 Å, so the magnitudes of the two potentials are equal. The ratio is 1 : 1, which is option (a).",
+    "Option (b), 1.67 : 9.1, uses the given masses, which are irrelevant to potential. Option (c), 1.67 : 0.00091, is the same mass ratio written in mixed units. Option (d), 1 : 2, has no basis in V = q/(4πε₀ r). If signed potentials were compared the ratio would be +1 : −1, which is not among the options; the listed 1 : 1 is the magnitude ratio."
+  ],
+  "geoscientist-gs-2025-018": [
+    "This bank has no stored answer key. The glass bar and the surrounding liquid have the same refractive index, 1.5. Reflection and refraction at a boundary are caused by a change in optical speed, that is, by a discontinuity in refractive index. When the two indices are equal there is no optical discontinuity: the interface does not bend the ray, and the Fresnel reflection coefficients vanish. Light is therefore transmitted without reflection at every angle of incidence, including 30°, 45°, 60° and 75°.",
+    "None of the four listed angles is uniquely required. Option (b), 45°, is sometimes chosen by habit from Brewster-angle or critical-angle questions. Brewster’s law, tan θ_B = n₂/n₁, does give 45° when n₂ = n₁, but that construction assumes a real interface between unlike media and describes the angle at which one polarisation is not reflected. Here the indices match, so the Brewster construction has nothing to act on, and 45° is not a special transmission angle. The critical-angle formula likewise needs n_glass > n_liquid, which is not the case. Options (a), (c) and (d) fail for the same reason: no single angle is selected by the physics of this immersion."
+  ],
+  "geoscientist-gs-2025-019": [
+    "A sound wave in air is a longitudinal disturbance. As it travels, the medium is alternately compressed and rarefied, so the wave consists of compression and rarefaction pulses following one another. That description is option (b).",
+    "Option (a) places a compression and a rarefaction a full wavelength apart; neighbouring compression and rarefaction are separated by half a wavelength, and a travelling wave is a repeating train rather than a single pair. Option (c) keeps only rarefactions, and option (d) keeps only compressions. A sound wave needs both, in alternation."
+  ],
+  "geoscientist-gs-2025-020": [
+    "The question asks for the statement that is not true. In circular motion the net acceleration equals the vector sum of the tangential and radial parts. Only when the speed is constant does the tangential part vanish and the net acceleration point along the radius toward the centre. Statement (d) says the net acceleration is always radial, which is false for non-uniform circular motion.",
+    "Statement (a) is true: the centripetal, or radial, acceleration is directed toward the centre. Statement (b) is the definition of uniform circular motion. Statement (c) is true for any path: the velocity is tangent to the trajectory. Those three statements stand, so the exception is (d)."
+  ],
+  "geoscientist-gs-2025-021": [
+    "The Bohr radius of the first stationary orbit of hydrogen is a₀ = 0.529 Å. Since 1 Å = 100 pm, this is 52.9 pm. The keyed choice is (b).",
+    "Option (a), 5.0 Å, is about ten times too large. Option (c), 5.29 pm, is ten times too small. Option (d), 0.529 pm, is a hundred times too small and confuses the angstrom value with picometres."
+  ],
+  "geoscientist-gs-2025-022": [
+    "An olfactory indicator is a substance whose smell changes in acidic and basic media. Onion, vanilla and clove oil are the standard school examples: their characteristic smell is destroyed or altered by a base. Onion is therefore option (d).",
+    "Litmus, option (a), is a dye that changes colour, so it is a visual indicator. Methyl orange, option (b), and phenolphthalein, option (c), are likewise colour indicators used in titrations. None of those three is identified by smell."
+  ],
+  "geoscientist-gs-2025-023": [
+    "The table pairs naturally occurring acids with their main sources. Methanoic acid, also called formic acid, is the irritant in an ant sting, so A matches 3. Citric acid is abundant in oranges and other citrus fruit, so B matches 1. Tartaric acid is the characteristic acid of tamarind, so C matches 4. Oxalic acid occurs in tomato and in leafy vegetables such as spinach, so D matches 2. The code A–3, B–1, C–4, D–2 is option (a).",
+    "Option (b) assigns methanoic acid to tomato and citric acid to tamarind. Option (c) keeps the ant-sting pairing but swaps orange and tamarind. Option (d) places methanoic acid in tomato and citric acid in orange, which splits the citrus pairing. Only option (a) keeps all four textbook sources."
+  ],
+  "geoscientist-gs-2025-024": [
+    "Portland cement contains several calcium compounds that hydrate at different rates. Tricalcium aluminate, C₃A, hydrates rapidly and is responsible for the initial set of the paste. That is why option (c) is keyed.",
+    "Calcium sulphate, option (a), is added as gypsum to retard the flash set caused by C₃A. Dicalcium silicate, option (b), hydrates slowly and contributes mainly to later strength. Tetracalcium aluminoferrite, option (d), hydrates at a moderate rate and is not the constituent named for initial setting."
+  ],
+  "geoscientist-gs-2025-025": [
+    "The pigment table is a standard colour list. Lead monoxide, PbO, is yellow litharge, so A matches 1. Red lead, Pb₃O₄, is red, so B matches 2. Chromium(III) oxide, Cr₂O₃, is green, so C matches 3. Graphite is black, so D matches 4. The code A–1, B–2, C–3, D–4 is option (b).",
+    "Option (a) reverses the whole list, pairing PbO with black and graphite with yellow. Option (c) keeps PbO yellow and graphite black but swaps the red and green oxides. Option (d) again starts with black for PbO and misplaces the other three colours."
+  ],
+  "geoscientist-gs-2025-026": [
+    "Liquid water has its maximum density at 4 °C. On the kelvin scale that temperature is 277 K, which is option (b). The anomaly comes from the open hydrogen-bonded structure of ice and the collapse of that structure as ice melts and the liquid is warmed from 0 °C to 4 °C.",
+    "Option (a), 273 K, is the freezing point, where ice and water are in equilibrium, and the liquid density is still rising. Option (c), 373 K, is the normal boiling point. Option (d), 298 K, is ordinary room temperature, well above the density maximum."
+  ],
+  "geoscientist-gs-2025-027": [
+    "Mendeleev arranged the elements in order of increasing atomic mass and grouped them by recurring chemical properties. Atomic mass is therefore the property named in option (b).",
+    "Atomic volume, option (a), was used by Lothar Meyer in his contemporaneous curves, not as the basis of Mendeleev’s table. Atomic number, option (c), became the modern ordering principle after Moseley. Vapour density, option (d), is used to find molecular mass and was not Mendeleev’s periodic criterion."
+  ],
+  "geoscientist-gs-2025-028": [
+    "The question asks which statement about a metal and nitric acid is not correct. Nitric acid is an oxidising acid, and the nitrogen-containing products depend on the metal and on the concentration of the acid. Dilute acid commonly gives nitric oxide, concentrated acid gives nitrogen dioxide, and some reactions give nitrous oxide or ammonium nitrate. Gaseous nitrogen is not always the final product, so statement (c) is the exception.",
+    "Statement (a) is correct: nitric acid oxidises the metal. Statement (b) is correct for most metals: any hydrogen that would be liberated is oxidised to water. Statement (d) is also accepted: magnesium and manganese can liberate hydrogen from very dilute nitric acid. Those three statements stand, which leaves (c)."
+  ],
+  "geoscientist-gs-2025-029": [
+    "The oxide table follows the usual acid–base classification. Water is a neutral oxide, so A matches 3. Sodium oxide is a basic oxide, so B matches 4. Aluminium oxide reacts with both acids and bases, so it is amphoteric and C matches 1. Carbon dioxide is an acidic oxide, so D matches 2. The code A–3, B–4, C–1, D–2 is option (a).",
+    "Option (b) calls water acidic and sodium oxide neutral. Option (c) keeps water neutral but then treats sodium oxide as amphoteric. Option (d) swaps the neutral and basic labels and also misplaces aluminium oxide. Only option (a) matches each compound to its oxide type."
+  ],
+  "geoscientist-gs-2025-030": [
+    "Aerobic respiration oxidises glucose to carbon dioxide and water: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O. That equation is option (b).",
+    "Option (a) is the combustion of hydrogen. Option (c) is the combustion of methane. Option (d) is not a respiration equation; it invents a hydrated glucose product and free hydrogen. Only (b) is the biological oxidation of glucose."
+  ],
+  "geoscientist-gs-2025-031": [
+    "The question asks which statement is not correct. During vaporisation at the boiling point and at constant pressure, the temperature of the liquid stays constant while latent heat is absorbed. Statement (d) says the temperature of water varies during vaporisation, which is false.",
+    "Statement (a) is correct: water at 0 °C has absorbed the latent heat of fusion, so it has more energy than ice at 0 °C. Statement (b) is correct: during melting the temperature remains at the melting point until the ice is gone. Statement (c) is correct: vapour at 100 °C has absorbed the latent heat of vaporisation and has more energy than water at 100 °C."
+  ],
+  "geoscientist-gs-2025-032": [
+    "Isotopes of uranium have the same atomic number and the same electron configuration, so they undergo the same chemical reactions. A chemical separation therefore cannot distinguish U-235 from U-238. Physical methods that depend on mass, such as gaseous diffusion or centrifugation, are required. That is option (b).",
+    "Option (a) cites danger, which is a handling issue rather than the reason a chemical method fails. Option (c) is true—the isotopes differ in neutron number—but that mass difference is why a physical method works, not why a chemical method is avoided. Option (d) states the low natural abundance of U-235, which makes enrichment necessary but does not explain the choice of a physical method."
+  ],
+  "geoscientist-gs-2025-033": [
+    "Gastric juice contains hydrochloric acid, secreted by the parietal cells of the stomach lining. The acid activates pepsin and helps kill ingested microbes. The compound produced in the human stomach is therefore option (c).",
+    "Milk of magnesia, option (a), is magnesium hydroxide, an antacid taken to neutralise excess stomach acid. Nitric acid, option (b), is a laboratory and industrial acid, not a gastric secretion. Citric acid, option (d), occurs in citrus fruit and in the citric-acid cycle, not as the acid of the stomach."
+  ],
+  "geoscientist-gs-2025-034": [
+    "Evaporation is faster when vapour can leave the surface and stay away from it. High humidity means the air already holds much water vapour, so the net escape of molecules from the liquid slows. The rate of evaporation therefore decreases with an increase in humidity, which is option (c).",
+    "A larger surface area, option (a), exposes more molecules and increases the rate. A higher temperature, option (b), raises the fraction of molecules with enough energy to escape. A higher wind speed, option (d), carries vapour away and increases the rate. Those three changes speed evaporation; only humidity slows it."
+  ],
+  "geoscientist-gs-2025-035": [
+    "At 25 °C and 1 atm, bromine is a liquid and mercury is a liquid. Phosphorus is a solid at that temperature; white phosphorus melts near 44 °C. Radon is a noble gas. Exactly two of the four elements are liquids, so the count is 2 and the keyed choice is (b).",
+    "Option (a), 1, under-counts by dropping either bromine or mercury. Option (c), 3, would require phosphorus or radon to be liquid as well. Option (d), 4, would require all four to be liquid, which the melting and boiling points do not support."
+  ],
+  "geoscientist-gs-2025-036": [
+    "Mutualism is an interaction in which both partners benefit. Mycorrhizae are associations of fungi and the roots of higher plants: the fungus gains carbohydrates and the plant gains mineral absorption. Lichens are associations of a fungus and a photosynthetic alga or cyanobacterium, again with mutual benefit. Pollination of mustard by honeybees feeds the bee and fertilises the flower. All three associations are mutualistic, so the keyed choice is (c), 1, 2 and 3.",
+    "Option (a) keeps only mycorrhizae. Option (b) drops mycorrhizae. Option (d) drops lichens. Each of those combinations leaves out a textbook example of mutualism."
+  ],
+  "geoscientist-gs-2025-037": [
+    "Allen’s rule records that mammals in colder climates tend to have shorter ears and limbs, which reduces the surface area from which heat is lost. That adaptive statement is option (a).",
+    "Option (b) reverses the polar adaptation: seals in cold seas have thick, not thin, blubber. Option (c) reverses the desert plant habit: desert plants typically have reduced or modified leaves, not broader and more elaborate ones. Option (d) reverses the altitude response: at high altitude the body produces more red blood cells to carry oxygen in thin air."
+  ],
+  "geoscientist-gs-2025-038": [
+    "Xerophytes live where water is scarce. A thick cuticle on the leaf surface reduces cuticular transpiration and is a standard adaptation of plants of hot arid regions. That is option (a).",
+    "Option (b) has the stomatal timing wrong for many xerophytes: CAM plants open stomata at night, not only during the day. Option (c), photosynthetic roots, is not a general xerophytic character. Option (d), leaves only in winter, describes a drought-deciduous habit of some plants but is not the adaptation the question is built around; the thick cuticle is the clear match."
+  ],
+  "geoscientist-gs-2025-039": [
+    "Interphase is the long growth period of the cell cycle. During interphase the cell grows and replicates its DNA in preparation for division. That matching is option (a).",
+    "Option (b) places the separation of DNA in interphase; separation of sister chromatids occurs in the mitotic phase. Option (c) assigns growth and DNA replication to the mitotic phase, which is the work of interphase. Option (d) says each daughter cell receives double the DNA; after mitosis and cytokinesis each daughter has the same DNA content as the parent cell before replication."
+  ],
+  "geoscientist-gs-2025-040": [
+    "Polygenic disorders are influenced by several genes together with the environment. Hypertension, coronary heart disease and diabetes mellitus are the standard examples of such multifactorial conditions. That set is option (b).",
+    "Option (a) includes sickle-cell anaemia and haemophilia, which are single-gene disorders, even though hypertension is polygenic. Option (c) includes Duchenne muscular dystrophy and colour blindness, both Mendelian, together with diabetes. Option (d) lists achondroplasia, cystic fibrosis and Tay-Sachs disease, all single-gene disorders."
+  ],
+  "geoscientist-gs-2025-041": [
+    "The question asks what is not associated with jhum cultivation in the Northeastern States. Jhum is a form of shifting, slash-and-burn agriculture: a patch of forest is cleared and burned, cropped for a few years, and then left fallow. Conservation of natural habitats of wild flora and fauna is the opposite of that practice, so option (b) is the exception.",
+    "Deforestation, option (a), follows from repeated clearing. Slash-and-burn agriculture, option (c), is another name for the same method. Shifting agriculture, option (d), is the wider category to which jhum belongs. Those three are associated with jhum; habitat conservation is not."
+  ],
+  "geoscientist-gs-2025-042": [
+    "The Montreal Protocol on Substances that Deplete the Ozone Layer was signed in 1987. It set schedules for reducing and then phasing out chlorofluorocarbons and other ozone-depleting substances. That treaty is option (b).",
+    "The Kyoto Protocol, option (a), is a 1997 climate agreement on greenhouse-gas emissions. The Nagoya Protocol, option (c), concerns access to genetic resources and benefit sharing under the Convention on Biological Diversity. The Cartagena Protocol, option (d), concerns the transboundary movement of living modified organisms. None of those three is the 1987 ozone agreement."
+  ],
+  "geoscientist-gs-2025-043": [
+    "Ultraviolet radiation is divided into UV-A, UV-B and UV-C. The cornea absorbs UV-B strongly, which is why statement (b) is the correct choice. The remaining ultraviolet that reaches the lens is largely absorbed there, protecting the retina.",
+    "Statement (a) is wrong because UV-B does damage DNA and can cause mutation. Statement (c) is wrong because UV-A, whose wavelengths are longer than those of UV-B, is not completely absorbed by the atmosphere and reaches the Earth’s surface. Statement (d) is wrong because UV-B is a cause of snow blindness, photokeratitis, rather than a treatment for it."
+  ],
+  "geoscientist-gs-2025-044": [
+    "COVID-19 is caused by the coronavirus named SARS-CoV-2, severe acute respiratory syndrome coronavirus 2. That identification is option (a).",
+    "SARS-CoV-19, option (b), and SARS-CoV-20, option (c), are invented names. SARS-CoV-1, option (d), is the virus of the 2002–2004 SARS outbreak, a related but distinct coronavirus."
+  ],
+  "geoscientist-gs-2025-045": [
+    "CRISPR, Clustered Regularly Interspaced Short Palindromic Repeats, is the bacterial sequence system that was adapted into a gene-editing method. A guide RNA directs the Cas nuclease to a matching DNA site, where a cut can disable or replace a gene. The association asked for is therefore option (a).",
+    "Option (b) says guide DNA; the working guide in CRISPR-Cas editing is RNA. Option (c) names Norman Myers and Stanley Cohen, who are not the scientists of the CRISPR discovery; Myers is known for biodiversity hotspots, and Cohen for recombinant DNA with Boyer. Option (d) speaks of template-guided RNA repair; the usual repair after a CRISPR double-strand break uses DNA repair pathways, including homology-directed repair with a DNA template."
+  ],
+  "geoscientist-gs-2025-046": [
+    "A blizzard is an extremely cold wind carrying dry snow and ice crystals, with sub-freezing temperatures and a heavy load of blowing snow. The two descriptive sentences in the stem match that wind, so the keyed answer is (d).",
+    "The Harmattan, option (a), is a dry, dusty trade wind of West Africa. The Tramontane, option (b), is a cold wind of the western Mediterranean. The Chinook, option (c), is a warm, dry wind on the lee of the Rockies. None of those three is a snow-laden polar gale."
+  ],
+  "geoscientist-gs-2025-047": [
+    "The Tropic of Capricorn, at about 23.5° S, crosses South America through Chile, Argentina, Paraguay and Brazil. Uruguay lies entirely south of that line, so the tropic does not pass through Uruguay. That is option (a).",
+    "Paraguay, option (b), is crossed by the tropic in the west of the country. Chile, option (c), is crossed in the north, through the Atacama. Brazil, option (d), is crossed through the south-east, including the state of São Paulo. Those three countries therefore remain on the list of places the tropic does pass through."
+  ],
+  "geoscientist-gs-2025-048": [
+    "Llamas are South American camelids reared on the high plateaus of the Andes, especially in Peru, Bolivia and neighbouring highland regions. They serve as pack animals and as a source of wool and meat. The typical rearing region is option (c).",
+    "The Arctic, option (a), is the home of animals such as reindeer, not llamas. The sub-Saharan region, option (b), and the Great Karoo, option (d), are African environments associated with other livestock. Neither is a llama-rearing region."
+  ],
+  "geoscientist-gs-2025-049": [
+    "Coffee cultivation in India is traditionally traced to the Baba Budan Hills of Karnataka, where Baba Budan is said to have planted seeds brought from Yemen in the seventeenth century. The crop introduced there is coffee, option (b).",
+    "Tea, option (a), was developed later as a plantation crop, mainly in Assam, the Nilgiris and other hill districts. Apple, option (c), is a temperate fruit of the Himalayan valleys. Pineapple, option (d), is a tropical fruit of the humid lowlands and north-east. None of those three is the crop of the Baba Budan story."
+  ],
+  "geoscientist-gs-2025-050": [
+    "Among the gases listed, hydrogen is the least abundant in dry air by volume. Its mixing ratio is only about half a part per million. Argon is nearly one percent of the atmosphere, neon is about 18 parts per million, and helium is about 5 parts per million. Hydrogen is therefore option (a).",
+    "Argon, option (b), is the third most abundant atmospheric gas after nitrogen and oxygen. Helium, option (c), is scarcer than neon but still more abundant than hydrogen. Neon, option (d), is the most abundant of the three noble gases named after argon. Each of those three exceeds hydrogen in volume percentage."
+  ],
+  "geoscientist-gs-2025-051": [
+    "Temperature rises with height in the stratosphere, where ozone absorbs ultraviolet radiation, and again in the thermosphere, where short-wave solar radiation is absorbed by sparse gases. The pair in which temperature increases with height is therefore stratosphere and thermosphere, option (c).",
+    "Option (a) includes the mesosphere, where temperature falls with height. Option (b) pairs the stratosphere with the mesosphere and again includes a cooling layer. Option (d) pairs the troposphere, where temperature generally falls with height, with the mesosphere. Only (c) names two layers that warm upward."
+  ],
+  "geoscientist-gs-2025-052": [
+    "The Scotia Plate lies in the South Atlantic and the Southern Ocean, between the South American and Antarctic plates, and carries the Scotia Arc. It is outside the Pacific Ocean, so the keyed answer is (d).",
+    "The Nazca Plate, option (a), underlies the eastern Pacific west of South America. The Cocos Plate, option (b), lies in the eastern Pacific off Central America. The Juan de Fuca Plate, option (c), is a small Pacific plate off the north-west coast of North America. Those three are Pacific plates."
+  ],
+  "geoscientist-gs-2025-053": [
+    "Earth is closest to the Sun at perihelion, in early January, when the distance is about 147 million kilometres. That orbital point is option (a).",
+    "Aphelion, option (b), is the farthest point, about 152 million kilometres, in early July. The vernal equinox, option (c), and the autumnal equinox, option (d), are dates when day and night are nearly equal; they are not the points of least Sun–Earth distance."
+  ],
+  "geoscientist-gs-2025-054": [
+    "The Damodar rises in the Chota Nagpur plateau and joins the Hooghly in West Bengal. It is therefore a tributary of the Hooghly, option (c).",
+    "The Padma, option (a), is the main Ganga channel in Bangladesh. The Jamuna, option (b), is the Brahmaputra in Bangladesh. The Meghna, option (d), is the combined lower course that those rivers join before entering the Bay of Bengal. None of those three is a tributary of the Hooghly."
+  ],
+  "geoscientist-gs-2025-055": [
+    "The NRCS description matches Histosols. These soils form where drainage is poor, they consist largely of slowly decomposing plant remains, and they are common in tundra and other cold, wet landscapes as peat. The identified soil is option (c).",
+    "Entisols, option (a), are young soils with little horizon development. Inceptisols, option (b), are weakly developed mineral soils. Andisols, option (d), form from volcanic ash. None of those three is defined by thick organic accumulation in poorly drained tundra."
+  ],
+  "geoscientist-gs-2025-056": [
+    "Exfoliation is the peeling of curved sheets from a rock surface. In the school treatment used for this paper, the forces that produce it are physical: repeated expansion and contraction as temperature changes, together with unloading. Among the three listed causes, only temperature change belongs to that account, so the keyed code is (c), 3 only.",
+    "Carbonation, statement 1, is chemical weathering in which carbonic acid dissolves carbonate minerals. Oxidation, statement 2, is chemical weathering in which minerals combine with oxygen. Those two processes alter or weaken rock, but they are not the forces named for exfoliation in this question. Codes (a), (b) and (d) all include at least one of those chemical processes."
+  ],
+  "geoscientist-gs-2025-057": [
+    "Nephanalysis is the analysis of clouds, especially from satellite or synoptic charts, to map cloud type, amount and distribution. The term is option (b).",
+    "Albedo analysis, option (a), concerns the reflectivity of a surface. Analysis of pollution in water, option (c), and of nitrogen in soil, option (d), are chemical or environmental assays. None of those three is nephanalysis."
+  ],
+  "geoscientist-gs-2025-058": [
+    "The Harmattan is a dry, dusty north-easterly wind that blows from the Sahara across West Africa in the dry season. Because it replaced the humid coastal air, it was popularly called the Doctor’s wind. That local wind is option (c).",
+    "The Chinook, option (a), is a warm lee wind of the Rockies. The Khamsin, option (b), is a hot, dry wind of Egypt and the eastern Mediterranean. The Nor’wester, option (d), is a pre-monsoon storm wind of eastern India and Bangladesh. None of those three carries the West African nickname."
+  ],
+  "geoscientist-gs-2025-059": [
+    "The transcontinental Canadian railways link the Pacific and Atlantic sides of the country through cities such as Vancouver, and they serve Ottawa and Montreal in the east. Yellowknife, the capital of the Northwest Territories, lies far north of those lines and is not connected by the Trans-Canadian railway. The city asked for is option (d).",
+    "Vancouver, option (a), is the Pacific terminus of the historic transcontinental route. Ottawa, option (b), and Montreal, option (c), lie on the eastern rail network that forms part of the same national system. Those three cities are connected; Yellowknife is not."
+  ],
+  "geoscientist-gs-2025-060": [
+    "The Govind Ballabh Pant National Institute of Himalayan Environment has its headquarters at Kosi-Katarmal, Almora, in Uttarakhand. The headquarters town named in the options is Almora, option (c).",
+    "Leh, option (a), Gangtok, option (b), and Itanagar, option (d), are Himalayan towns, but they are not the headquarters of this institute. Regional centres of the institute exist elsewhere in the Himalaya; the headquarters remains at Almora."
+  ],
+  "geoscientist-gs-2025-061": [
+    "The Deccan Riots of 1875 were an uprising of peasants in the Poona and Ahmednagar countryside against moneylenders, the sahukars who held their bonds and seized land when debts could not be paid. The class named is option (c).",
+    "Zamindars, option (a), were the revenue intermediaries of the Permanent Settlement areas, not the principal target in the ryotwari Deccan. British officials at Poona, option (b), were the colonial authority, but the riots were directed at the sahukars’ houses and documents. Patels or village headmen, option (d), were local officers; they were not the class against whom the riots were aimed."
+  ],
+  "geoscientist-gs-2025-062": [
+    "Gandhi at first planned the Salt March as a protest by men. Kamaladevi Chattopadhyay argued that women should take part, and she persuaded him not to restrict the march to men. Women then joined the salt satyagraha in large numbers. The person named is option (a).",
+    "Sarojini Naidu, option (c), later led the raid on Dharasana and was a prominent woman satyagrahi, but the persuasion described in the question is attributed to Kamaladevi. Avantika Bai Gokhale, option (b), and Mithuben Petit, option (d), were also active in the national movement; they are not the person identified as having changed Gandhi’s restriction."
+  ],
+  "geoscientist-gs-2025-063": [
+    "The first INA trial at the Red Fort in 1945 was of Prem Sahgal, Gurbaksh Singh Dhillon and Shah Nawaz Khan. Mohan Singh, who had organised the first Indian National Army in 1942, was not among the officers tried in that Red Fort case. The commander asked for is option (c).",
+    "P. K. Sahgal, option (a), G. S. Dhillon, option (b), and Shah Nawaz Khan, option (d), were the three defendants of the first Red Fort trial. Their names therefore do not answer a question that asks who was not tried there."
+  ],
+  "geoscientist-gs-2025-064": [
+    "The question asks which founder pairing is not correctly matched. The Bombay Association of 1852 was founded by Jagannath Shankarsheth and other Bombay notables. Sucheta Kripalani was a twentieth-century freedom fighter and later Chief Minister of Uttar Pradesh; she did not found the Bombay Association. The mismatched pair is option (c).",
+    "The British Indian Association, option (a), was founded in Calcutta in 1851, with Radhakanta Deb as president and Debendranath Tagore as secretary. The Indian League, option (b), was started by Shishir Kumar Ghose in 1875. The Indian Association, option (d), was founded by Surendranath Banerjee and Ananda Mohan Bose in 1876. Those three pairings stand."
+  ],
+  "geoscientist-gs-2025-065": [
+    "The Virashaiva, or Lingayat, movement in twelfth-century Karnataka was led by Basavanna, so statement 1 is correct. Virashaivas worship Shiva in the form of the linga, which they wear, so statement 2 is correct. The vachanas, free-verse Kannada sayings of Basavanna and other sharanas, are the principal texts of the tradition, so statement 3 is correct. All three statements hold, which is option (d).",
+    "Option (a) drops the vachanas. Option (b) drops linga worship. Option (c) keeps only linga worship and drops Basavanna and the vachanas. Each of those codes leaves out a correct statement."
+  ],
+  "geoscientist-gs-2025-066": [
+    "Krishnadeva Raya built the Krishna temple at Hampi after the Udayagiri campaign, so statement 1 is correct. The Hazara Rama temple and the Vitthala, or Vitthalaswami, temple are also associated with his reign, so statements 2 and 3 are accepted in the standard account. The historically better-supported choice is therefore option (b), 1, 2 and 3 only. This bank currently marks option (c).",
+    "Statement 4 is the weak claim. The Tiruvengalanatha temple at Hampi is also called the Achyutaraya temple and was built in 1534 under Achyuta Raya, Krishnadeva Raya’s successor. Option (a) drops the Krishna temple. Option (c) keeps Tiruvengalanatha and drops Hazara Rama and Vitthala. Option (d) includes all four temples, including the later Achyutaraya foundation."
+  ],
+  "geoscientist-gs-2025-067": [
+    "In Shivaji’s Ashtapradhan, most ministers held military commands as well as civil office. The Pandit Rao, who looked after religious affairs and charitable grants, was one of the two ministers, with the Nyayadhish, who did not command troops. Among the four offices listed, only the Pandit Rao lacked a military command, so the keyed code is (d), 4 only.",
+    "The Peshwa, statement 1, was the chief minister and also led campaigns. The Amatya, statement 2, kept the finances and likewise held military responsibility. The Sumant, statement 3, handled foreign affairs and also commanded when required. Codes (a), (b) and (c) therefore either spare an officer who did hold command or omit the Pandit Rao."
+  ],
+  "geoscientist-gs-2025-068": [
+    "The Battle of Chinhat, fought on 30 June 1857 near Lucknow, was an engagement between the rebels of 1857 and British forces under Henry Lawrence. The rebels won, and the British withdrew into the Lucknow Residency. That identification is option (c).",
+    "Option (a) places a battle between Shivaji and the Mughals at Naneghat in 1676, which is not Chinhat. Option (b) refers to fighting before the Third Battle of Panipat in 1761, not to Chinhat. Option (d) names Tipu Sultan and the Nizam in 1794, a different conflict. Only (c) matches the 1857 battle."
+  ],
+  "geoscientist-gs-2025-069": [
+    "Indra is the god most often invoked in the Rig Veda. About 250 hymns are addressed to him as the warrior who releases the waters and defeats Vritra. The keyed answer is (a).",
+    "Agni, option (b), is the second most frequently invoked god, as the fire of the sacrifice. Surya, option (c), and Varuna, option (d), receive important hymns, but far fewer than Indra. Frequency of invocation, not later theological rank, decides this question."
+  ],
+  "geoscientist-gs-2025-070": [
+    "The question asks which Bhakti pairing is not correctly matched. Tulsidas wrote the Ramcharitmanas in Awadhi. The Adhyatma Ramayana is a Sanskrit work embedded in the Brahmanda Purana and is not Tulsidas’s composition. The mismatched pair is option (d).",
+    "Jnaneshvara wrote the Bhavartha Deepika, the Jnaneshwari commentary on the Gita, so option (a) is matched. Jayadeva wrote the Gita Govinda, so option (b) is matched. Eknath wrote the Bhavartha Ramayana, so option (c) is matched. Those three pairs stand."
+  ],
+  "geoscientist-gs-2025-071": [
+    "The Sexual Harassment of Women at Workplace Act, 2013, was enacted to give statutory form to the guidelines laid down by the Supreme Court in Vishaka v. State of Rajasthan in 1997. Statement 1 is therefore correct, and the keyed code is (a), 1 only.",
+    "Statement 2 is wrong: an Internal Committee is required where ten or more employees work, not where there are only two. Statement 3 is wrong: Vishaka is the name of a women’s organisation that filed the petition; the complainant in the underlying case was Bhanwari Devi. Codes (b), (c) and (d) all include at least one of those false statements."
+  ],
+  "geoscientist-gs-2025-072": [
+    "Article 16(4) states that nothing in Article 16 shall prevent the State from making provision for the reservation of appointments or posts in favour of any backward class of citizens which, in the opinion of the State, is not adequately represented in the services. Statement 1 follows that clause, so the keyed code is (a), 1 only.",
+    "Statement 2 is wrong: pregnancy is not a lawful ground for denying a woman appointment as a doctor; such a bar would offend equality. Statement 3 is wrong: the creamy layer among backward classes is identified by social and educational advancement, in which income is one indicator among others, including the posts held by parents, and is not an income test alone. Codes (b), (c) and (d) include at least one of those false statements."
+  ],
+  "geoscientist-gs-2025-073": [
+    "Article 61 provides that when a President is to be impeached for violation of the Constitution, the charge shall be preferred by either House of Parliament. The other House then investigates the charge. The charging House may therefore be either House, which is option (c).",
+    "Option (a) limits the charge to the Lok Sabha, and option (b) limits it to the Rajya Sabha. Option (d) invents a sequence in which the Lok Sabha must charge first and the Rajya Sabha afterwards. The Constitution allows either House to prefer the charge."
+  ],
+  "geoscientist-gs-2025-074": [
+    "Article 66 provides that the Vice-President is elected by the members of an electoral college consisting of the members of both Houses of Parliament. The Vice-President is also the ex-officio Chairman of the Rajya Sabha, but the electors are the members of both Houses. That college is option (b).",
+    "Option (a) restricts the college to the Rajya Sabha alone. Option (c) adds members of State Legislative Councils, who do not vote in this election. Option (d) adds members of State and Union Territory Assemblies, who vote for the President, not for the Vice-President."
+  ],
+  "geoscientist-gs-2025-075": [
+    "South Africa held the G20 Presidency for 2025, the first African chair of the group, after Brazil in 2024 and before the United States in 2026. The chair named for 2025 is option (d).",
+    "China, option (a), chaired the G20 in 2016. Brazil, option (b), chaired it in 2024. Russia, option (c), chaired it in 2013. None of those three was the 2025 chair."
+  ],
+  "geoscientist-gs-2025-076": [
+    "The Constitution (One Hundred and Sixth Amendment) Act, 2023, the Nari Shakti Vandan Adhiniyam, reserves one-third of seats for women in the Lok Sabha, the State Legislative Assemblies and the Delhi Assembly. The reservation is to last for fifteen years from the commencement of the Act, and it can be extended by Parliament. The period is option (c).",
+    "Ten years, option (a), twelve years, option (b), and twenty years, option (d), are not the period written into the 2023 amendment. The fifteen-year term is the figure the question asks for."
+  ],
+  "geoscientist-gs-2025-077": [
+    "Article 109 requires that a Money Bill passed by the Lok Sabha be transmitted to the Rajya Sabha, and that the Rajya Sabha return it within fourteen days with its recommendations. Statement 1 matches that rule, so the keyed code is (a), 1 only.",
+    "Statement 2 is wrong: the Lok Sabha may accept or reject any Rajya Sabha recommendation; it is not obliged to agree. If the Bill is not returned in fourteen days, it is deemed passed by both Houses. Statement 3 is wrong: the Finance Minister does not have absolute power to pass a Money Bill; the Bill must still be passed by the Lok Sabha and assented to by the President. Codes (b), (c) and (d) include at least one of those false statements."
+  ],
+  "geoscientist-gs-2025-078": [
+    "The Fundamental Duties were added by the Forty-second Amendment on the recommendations of the Swaran Singh Committee. Statement 2 is correct, and the keyed code is (b), 2 only.",
+    "Statement 1 is wrong: the idea of Fundamental Duties was drawn from the Constitution of the USSR, while the Irish Constitution is the source cited for the Directive Principles. Statement 3 is wrong: Fundamental Duties are not enforceable by writ in the way Fundamental Rights are. Codes (a), (c) and (d) include at least one of those false statements."
+  ],
+  "geoscientist-gs-2025-079": [
+    "The question asks which statement about the Directive Principles is not correct. Article 37 says that the Directive Principles shall not be enforceable by any court, yet they are fundamental in the governance of the country. Statement (b) says they are enforceable by courts and therefore fundamental, which is false.",
+    "Statement (a) correctly records that the Principles are not enforceable by any court. Statement (c) matches Article 38, which directs the State to minimise inequalities of income. Statement (d) matches Article 39(d), equal pay for equal work for men and women. Those three statements stand, so the exception is (b)."
+  ],
+  "geoscientist-gs-2025-080": [
+    "The Election Commission of India superintends, directs and controls elections to Parliament and to the State Legislatures, and it also conducts the elections of the President and the Vice-President. That full set is option (a).",
+    "Option (b) stops at Parliament and the State Legislatures and omits the presidential and vice-presidential elections. Option (c) limits the Commission to Parliament alone. Option (d) includes Parliament and the State Legislatures but again omits the President and Vice-President. Only (a) lists every election named in the constitutional charge."
+  ],
+  "geoscientist-gs-2025-081": [
+    "Article 44 of the Constitution, a Directive Principle, says that the State shall endeavour to secure for the citizens a uniform civil code throughout the territory of India. That article is the constitutional mandate named in the question, option (b).",
+    "Article 41, option (a), concerns the right to work, education and public assistance. Article 47, option (c), concerns nutrition, the standard of living and public health. Article 51, option (d), concerns the promotion of international peace and security. None of those three directs the State to secure a uniform civil code."
+  ],
+  "geoscientist-gs-2025-082": [
+    "The Padmaja Naidu Himalayan Zoological Park is at Darjeeling in West Bengal. It is known for high-altitude species such as the red panda and the snow leopard. The State is option (d).",
+    "Tamil Nadu, option (a), Karnataka, option (b), and Chhattisgarh, option (c), have their own zoological parks, but Padmaja Naidu Zoological Park is not in those States."
+  ],
+  "geoscientist-gs-2025-083": [
+    "Part IXB of the Constitution, inserted by the Ninety-seventh Amendment, deals with cooperative societies. That statement is option (b).",
+    "Part IX, option (a), deals with the Panchayats; municipalities are in Part IXA. Part XV, option (c), deals with elections; tribunals are in Part XIVA. Part XVI, option (d), deals with special provisions relating to certain classes, not with elections. Only (b) matches the Part to its subject."
+  ],
+  "geoscientist-gs-2025-084": [
+    "The Appiko movement began in 1983 in the Uttara Kannada district of Karnataka. Villagers hugged trees to prevent commercial felling, on the model of Chipko. The State is option (c).",
+    "Maharashtra, option (a), Madhya Pradesh, option (b), and Rajasthan, option (d), have their own forest and environmental campaigns, including the Bishnoi tradition in Rajasthan, but Appiko as a named tree-hugging movement began in Karnataka."
+  ],
+  "geoscientist-gs-2025-085": [
+    "The opening of statement 1 is garbled, but the recoverable claim is that India’s Five-Year Plans were inspired by Soviet planning, which NCERT names as the pioneer of national planning. Statement 2 is correct: the Planning Commission was established in 1950. Statement 3 is also correct: NCERT states that the Five-Year Plans were supposed to provide the basis for the perspective plans. All three statements hold, so the better-supported choice is option (c). This bank currently marks option (a).",
+    "Option (a) drops statement 3 even though the textbook links the Five-Year Plans to the perspective plan. Option (b) drops statement 1. Option (d) keeps only statement 1. The Planning Commission’s 1950 establishment and the Soviet inspiration of Indian planning are both standard facts, and the perspective-plan statement matches the NCERT wording."
+  ],
+  "geoscientist-gs-2025-086": [
+    "In the binomial Mangifera indica L., Mangifera is the genus and indica is the specific epithet. Together they form the species name. The word indica itself is the specific epithet, option (d). The L. records Linnaeus as the author.",
+    "The generic name, option (a), is Mangifera, not indica. A general name, option (b), is the ordinary language name, here mango. The species name, option (c), is the full binomial Mangifera indica, not the second word alone."
+  ],
+  "geoscientist-gs-2025-087": [
+    "In the cohesion-tension-transpiration pull model, water evaporating from mesophyll cells creates tension that is transmitted down the continuous water column in the xylem. Transpiration is the process that generates that pull, so it is the main driver named in option (b).",
+    "Evapotranspiration, option (a), is the combined loss from soil and vegetation to the atmosphere; the plant-internal driver is transpiration. Cohesion, option (c), holds the water column together so that the pull can be transmitted, but it does not itself start the ascent. Surface tension, option (d), acts at curved air–water interfaces in the leaf and contributes to the tension, yet the question asks for the main driver of the model, which is transpiration."
+  ],
+  "geoscientist-gs-2025-088": [
+    "The structural elements of cells and the essential components of carbohydrates, lipids, proteins and nucleic acids are carbon, hydrogen, oxygen and nitrogen. Those four elements make up the bulk of living matter, which is option (a).",
+    "Magnesium and phosphorus, option (b), are essential minerals, but they are not the four structural elements of biomolecules. Iron, zinc and manganese, option (c), are micronutrients. Calcium, potassium and sulphur, option (d), are macronutrients with specialised roles; sulphur is part of some amino acids, but the combination asked for is C, H, O and N."
+  ],
+  "geoscientist-gs-2025-089": [
+    "Fungi are heterotrophs. They lack chlorophyll and other photosynthetic pigments and obtain food by absorption. The category without photosynthetic pigments is option (b).",
+    "Algae, option (a), angiosperms, option (c), and gymnosperms, option (d), all contain chlorophyll and carry out photosynthesis. Those three categories therefore do have photosynthetic pigments."
+  ],
+  "geoscientist-gs-2025-090": [
+    "Detritivores, such as earthworms, ingest dead organic matter, digest it internally and absorb the nutrients. That feeding mode is option (a).",
+    "Saprotrophs, option (b), secrete enzymes onto dead matter and absorb the digested products from outside the body; they do not ingest the material. Option (c) therefore wrongly includes saprotrophs. Chemotrophs, option (d), obtain energy from chemical reactions, often inorganic, and are not defined by ingesting detritus."
+  ],
+  "geoscientist-gs-2025-091": [
+    "The question asks which statement about ecosystems is not correct. An ecosystem is a self-sustaining functional unit in which organisms interact with one another and with the physical environment, cycling nutrients and passing energy. Statement (a) says ecosystems are not self-sustaining, which is false.",
+    "Statement (b) is correct: nutrient cycling returns inorganic nutrients to producers. Statement (c) is correct: most ecosystem energy flow begins with sunlight captured by producers. Statement (d) is correct: ecosystems support communities of organisms. Those three statements stand, so the exception is (a)."
+  ],
+  "geoscientist-gs-2025-092": [
+    "Air bubbles trapped in Antarctic ice preserve samples of the ancient atmosphere, and the isotopic composition of the ice itself records temperature. Cores from the Antarctic Plateau, including the EPICA record, extend this archive to about eight lakh years. That source is option (d).",
+    "Fossil fuel, option (a), is a carbon store, not a dated climate archive of that length. Tree rings, option (b), give annual resolution but cover centuries to a few millennia. Ice cores from tropical mountain peaks, option (c), exist, but they are shorter and less continuous than the Antarctic plateau records used for the eight-lakh-year series."
+  ],
+  "geoscientist-gs-2025-093": [
+    "The stem is OCR-garbled, but the recoverable meaning is that in Germany the spring date on which new leaves appear on horse chestnut trees has been recorded every year since 1951. The systematic recording of such seasonal events in plants and animals is phenology. The scientists who keep those records are phenologists, option (b).",
+    "Physiologists, option (a), study the internal functions of organisms. Taxonomists, option (c), classify organisms. Ecologists, option (d), study interactions with the environment; they may use phenological data, but the specialists who record leafing, flowering and similar calendar events are phenologists."
+  ],
+  "geoscientist-gs-2025-094": [
+    "The stem is slightly garbled, but it asks on which factor the ability of corals to make their skeletons primarily depends. Coral skeletons are calcium carbonate. Calcification depends on the carbonate chemistry of seawater, which is governed by pH: when pH falls, carbonate ions become scarcer and skeleton building is harder. The keyed factor is therefore pH, option (b).",
+    "Temperature, option (a), strongly affects bleaching and growth, but the chemical ability to precipitate the skeleton is tied to carbonate saturation and pH. Carbon dioxide concentration, option (c), matters because dissolved CO₂ lowers pH; the immediate control asked for is still the pH of the water. Salt concentration, option (d), is relatively stable in the open ocean and is not the primary control named here."
+  ],
+  "geoscientist-gs-2025-095": [
+    "Linnaeus published Species Plantarum in 1753, and that work is taken as the starting point of botanical nomenclature. The International Botanical Congress of 1892 therefore fixed 1753 as the reference year. The book is option (b).",
+    "Genera Plantarum, option (a), is a later or different work and is not the 1753 starting point. Systema Naturae, option (c), began earlier, with the first edition in 1735, and is the zoological landmark rather than the botanical date chosen in 1892. Philosophia Botanica, option (d), appeared in 1751 and is a treatise on botanical principles, not the nomenclatural starting book."
+  ],
+  "geoscientist-gs-2025-096": [
+    "A biofilm is a cooperative community of microorganisms attached to a surface and held in a matrix that the cells secrete. Signalling among the cells, often called quorum sensing, helps the colony form and persist. That phenomenon is option (c).",
+    "A biopile, option (a), is an engineered heap used in bioremediation of contaminated soil. A biomarker, option (b), is a measurable indicator of a biological state or process. Biomass, option (d), is the mass of living material. None of those three is the surface colony described in the stem."
+  ],
+  "geoscientist-gs-2025-097": [
+    "Jatinga, a village in the Dima Hasao district of Assam, is known for a seasonal phenomenon in which birds, disoriented on foggy nights, fly toward lights and are killed. The episode has been popularly called bird suicide. The place is option (c).",
+    "Diphu, option (a), is the district headquarters nearby, but the named village is Jatinga. Tura, option (b), is in the Garo Hills of Meghalaya. Dirang, option (d), is in Arunachal Pradesh. None of those three is the site of the alleged bird falls."
+  ],
+  "geoscientist-gs-2025-098": [
+    "An ecological niche is the unique set of environmental requirements of a species, together with its functional role and its position in the habitat at a given time. That definition is option (d).",
+    "An ecological equivalent, option (a), is a different species that fills a similar niche in another region. Niche overlap, option (b), is the sharing of resources by two species. Niche expansion, option (c), is the widening of a species’ resource use when competitors are absent. Those three terms describe relations or changes; the unique requirement-and-role itself is the niche."
+  ],
+  "geoscientist-gs-2025-099": [
+    "Gause cultured Paramecium caudatum and Paramecium aurelia together and found that one species was eliminated. Two species competing for the same limiting resource cannot coexist indefinitely; the superior competitor excludes the other. That is the competitive exclusion principle, option (c).",
+    "Niche expansion, option (a), is the opposite situation, in which a species uses more resources when a competitor is removed. Niche replacement, option (b), is not the name of Gause’s law. Adaptive radiation, option (d), is the diversification of a lineage into many niches, as in Darwin’s finches, not the laboratory exclusion of one Paramecium by another."
+  ],
+  "geoscientist-gs-2025-100": [
+    "A keystone species has an effect on community structure that is large in proportion to its abundance. Removing it changes the ecosystem far more than its numbers alone would suggest. That disproportionate effect is option (d).",
+    "An umbrella species, option (a), is chosen because protecting it also protects many other species. A flagship species, option (b), is a popular symbol used to rally conservation support. A priority species, option (c), is one selected for conservation attention. Those three labels concern conservation strategy; the ecological role of disproportionate influence is the keystone."
+  ],
+  "geoscientist-gs-2025-101": [
+    "Nepenthes khasiana, the Indian pitcher plant, is endemic to the Khasi, Jaintia and Garo hills of Meghalaya. It is the endemic species among the four names, option (b).",
+    "Prosopis juliflora, option (a), is an introduced mesquite that has spread widely as an invasive tree. Lantana camara, option (c), and Parthenium hysterophorus, option (d), are also invasive alien plants in India. None of those three is an endemic Indian species."
+  ],
+  "geoscientist-gs-2025-102": [
+    "Rachel Carson’s Silent Spring, published in 1962, documented the harm done by indiscriminate use of DDT and other pesticides. The book helped bring agricultural DDT under ban in many countries. That work is option (c).",
+    "Walden, option (a), is Thoreau’s account of life at Walden Pond. Half-Earth, option (b), is E. O. Wilson’s later plea to set aside half the planet for nature. The End of Nature, option (d), is Bill McKibben’s book on climate change. None of those three is the DDT book."
+  ],
+  "geoscientist-gs-2025-103": [
+    "The question asks which statement about nature reserves is not correct. Reserve design does not require that a reserve always be small. Larger reserves generally hold more species and more viable populations, which is the lesson of island biogeography applied to habitat fragments. Statement (b) is therefore the exception.",
+    "Statement (a) is correct: reserves are established to protect biodiversity. Statement (c) is correct as a design rule of thumb: a circular reserve has less edge than a long strip of the same area, so interior habitat is better protected. Statement (d) is correct: corridors can link reserves and allow movement between them."
+  ],
+  "geoscientist-gs-2025-104": [
+    "The question asks which Ramsar pairing is not correctly matched. Bakhira Wildlife Sanctuary is a Ramsar site in Sant Kabir Nagar district of Uttar Pradesh. Pairing it with Sikkim is wrong, so the mismatched pair is option (c).",
+    "Khijadia Wildlife Sanctuary, option (a), is in Gujarat. Rudrasagar Lake, option (b), is in Tripura. Haiderpur Wetland, option (d), is in Uttar Pradesh. Those three State pairings are correct."
+  ],
+  "geoscientist-gs-2025-105": [
+    "The phosphorus cycle is sedimentary. Phosphorus has no significant gaseous phase; it weathers from rock, moves through soil, water and organisms, and returns to sediments. That cycle is option (d).",
+    "The carbon cycle, option (a), the nitrogen cycle, option (b), and the oxygen cycle, option (c), all have large atmospheric reservoirs and are gaseous cycles. They are not classed as sedimentary."
+  ],
+  "geoscientist-gs-2025-106": [
+    "The Purvodaya initiative announced in the Union Budget 2024–25 is a plan for the all-round development of the eastern region. It covers Bihar, Jharkhand, West Bengal, Odisha and Andhra Pradesh. All five States listed in the stem are included, so the keyed code is (d).",
+    "Option (a) drops Andhra Pradesh. Option (b) keeps only Odisha and West Bengal. Option (c) drops Odisha and West Bengal and keeps Andhra Pradesh. Each of those codes omits at least one State named in the Purvodaya coverage."
+  ],
+  "geoscientist-gs-2025-107": [
+    "California has the largest number of electoral votes in the United States Electoral College, so statement 1 is correct. In 2016 Hillary Clinton received a larger share of the national popular vote than Donald Trump, so statement 2 is correct. The keyed code is (a), 1 and 2 only.",
+    "Statement 3 is wrong: a candidate can win the presidency by winning the Electoral College without winning the popular vote, as happened in 2000 and 2016. Codes (b), (c) and (d) all include statement 3, and (d) also drops the two true statements."
+  ],
+  "geoscientist-gs-2025-108": [
+    "The Nobel Peace Prize for 2024 was awarded to Nihon Hidankyo, the Japanese organisation of atomic-bomb survivors, for its efforts to achieve a world free of nuclear weapons. The laureate is option (c).",
+    "The World Food Programme, option (a), received the Peace Prize in 2020. Dmitry Muratov, option (b), shared the 2021 prize. Ales Bialiatski, option (d), shared the 2022 prize. None of those three is the 2024 laureate."
+  ],
+  "geoscientist-gs-2025-109": [
+    "The 19th East Asia Summit was held in Vientiane, Laos, in October 2024, during Laos’s ASEAN chairmanship. The host city is option (d).",
+    "Phnom Penh, option (a), hosted the 2022 summit when Cambodia chaired ASEAN. Jakarta, option (b), hosted the 2023 summit. Bandar Seri Begawan, option (c), is the capital of Brunei and was not the 2024 venue. The 19th summit was in Vientiane."
+  ],
+  "geoscientist-gs-2025-110": [
+    "The inaugural Kho Kho World Cup was held in India in January 2025, in New Delhi. The host country is option (b).",
+    "Bangladesh, option (a), and Pakistan, option (c), did not host the inaugural edition. Option (d) proposes a joint India–Bangladesh hosting, which was not the arrangement. India hosted the first World Cup alone."
+  ],
+  "geoscientist-gs-2025-111": [
+    "The IUCN Species Survival Commission conferred the Harry Messel Award for Conservation Leadership in 2024 on Bibhab Kumar Talukdar, for his work on Asian rhinos and wider species conservation. The recipient is option (c).",
+    "Jadav Payeng, option (a), is known for planting forest on a Brahmaputra sandbar. Krithi Karanth, option (b), is a conservation scientist working on human–wildlife relations. Kinkri Devi, option (d), campaigned against limestone mining in Himachal Pradesh. None of those three received the 2024 Harry Messel Award."
+  ],
+  "geoscientist-gs-2025-112": [
+    "At the 70th National Film Awards, announced in 2024, Kutch Express received the award for Best Feature Film Promoting National, Social and Environmental Values. That film is option (b).",
+    "Gulmohar, option (a), Uunchai, option (c), and Kaberi Antardhan, option (d), were recognised in other categories or years; they did not take this particular 2024 award. The film named for national, social and environmental values is Kutch Express."
+  ],
+  "geoscientist-gs-2025-113": [
+    "Naseem Al Bahr is the bilateral maritime exercise between the Indian Navy and the Royal Navy of Oman. The October 2024 edition continued that series. The partner navy is Oman, option (c).",
+    "India’s exercise with Indonesia, option (a), is Samudra Shakti. Azerbaijan, option (b), and Qatar, option (d), are not the partners of Naseem Al Bahr. The exercise named in the question is the India–Oman drill."
+  ],
+  "geoscientist-gs-2025-114": [
+    "The Quad Leaders’ Summit of 2024 was hosted by the United States at Wilmington, Delaware, in September 2024. The host country is option (c).",
+    "India, option (a), hosted a Quad summit in 2021 and later meetings, but not the 2024 leaders’ summit. Australia, option (b), and Japan, option (d), are Quad members and have hosted earlier meetings; the 2024 summit was in the United States."
+  ],
+  "geoscientist-gs-2025-115": [
+    "In the Vazhachal forest division of Kerala, members of the Kadar tribe have been engaged to remove invasive plants from the forest. The tribe named is option (b).",
+    "The Katkari, option (a), are a Particularly Vulnerable Tribal Group of Maharashtra and neighbouring areas. The Bamcha, option (c), and the Bhil, option (d), are communities of central and western India. None of those three is the Vazhachal community described in the question."
+  ],
+  "geoscientist-gs-2025-116": [
+    "The National Maritime Heritage Complex is being developed at Lothal in Gujarat, beside the Harappan dockyard site. The place is option (a).",
+    "Porbandar, option (b), Kandla, option (c), and Okha, option (d), are Gujarati ports or coastal towns, but the Complex is sited at Lothal, where the ancient dock is the heritage anchor."
+  ],
+  "geoscientist-gs-2025-117": [
+    "Tele MANAS, Tele Mental Health Assistance and Networking Across States, is a national tele-mental-health programme. Its mobile application supports people seeking help for mental-health issues and links them to counselling services. That description is option (c).",
+    "Option (a) wrongly assigns the app to the Ministry of Home Affairs and to the safety of the girl child. Option (b) invents a nutrition-reporting function for parents. Option (d) wrongly assigns the app to the Ministry of Education for curricular development. The app is a mental-health support service."
+  ],
+  "geoscientist-gs-2025-118": [
+    "NABARD’s second All India Rural Financial Inclusion Survey, covering 2021–22 against the 2016–17 baseline, reported that the average monthly income of rural households rose over the five years. Statement 1 is correct, so the keyed code is (a), 1 only.",
+    "Statement 2 is wrong: the same survey reported that average monthly expenditure of rural households also rose, rather than declining. Codes (b) and (d) deny the income rise, and code (c) accepts the false expenditure claim together with the true income statement."
+  ],
+  "geoscientist-gs-2025-119": [
+    "Kerala and Karnataka, then Mysore, were formed on 1 November 1956 under the States Reorganisation. Chhattisgarh was formed on 1 November 2000. Those three States celebrate Foundation Day on 1 November, so the keyed code is (c), 1, 2 and 3.",
+    "Bihar, statement 4, celebrates its formation on 22 March 1912, when it was separated from the Bengal Presidency. Codes (b) and (d) include Bihar. Code (a) drops Chhattisgarh. Only (c) keeps Kerala, Karnataka and Chhattisgarh and leaves Bihar out."
+  ],
+  "geoscientist-gs-2025-120": [
+    "Kaveri Meets Ganga was a cultural programme that opened the Amrit Parampara series, presenting dance and music of southern and northern traditions together. Statement 1 is correct, so the keyed code is (a), 1 only.",
+    "Statement 2 is wrong: the programme is a cultural event, not a river-interlinking project of the Ministry of Jal Shakti. Codes (b) and (c) accept that false description, and code (d) rejects the true cultural statement as well."
+  ]
+}
