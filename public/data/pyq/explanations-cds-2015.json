@@ -1,10 +1,11 @@
 {
-  "cds-gs-2015-pyqp-q-555": [
-    "Shashanka ruled Gauda from Karnasuvarna. Kharavela’s Hathigumpha inscription locates him in ancient Kalinga. Simuka founded the Deccan’s Satavahana dynasty. Harsha’s ally Bhaskaravarman ruled Kamarupa in the Brahmaputra valley.",
-    "The keyed pairs are Shashanka → Bengal · Kharavela → Odisha · Simuka → Maharashtra · Bhaskara Varman → Assam.",
-    "Option A mismatches Kharavela → Maharashtra · Simuka → Odisha.",
-    "Option B mismatches Shashanka → Assam · Bhaskara Varman → Bengal.",
-    "Option D mismatches Shashanka → Assam · Kharavela → Maharashtra · Simuka → Odisha · Bhaskara Varman → Bengal."
+  "cds-gs-2015-2-002": [
+    "India's position between the Asian landmass and the Indian Ocean gives summer winds access to moisture. Land heats faster than the ocean, creating seasonal pressure contrasts that help reverse the prevailing winds. This explains location and thermal contrast, 1 and 2.",
+    "Seasonal changes in upper-air winds, including the jet streams, accompany monsoon onset and withdrawal. The Himalayas obstruct cold northern air and force moist currents to rise, influencing rainfall. Omitting 3 or 4 would leave out important parts of the circulation."
+  ],
+  "cds-gs-2015-pyqp-q-1170": [
+    "Rihla is an Arabic word for a journey or account of travel. The Moroccan traveller Ibn Battuta visited India in the fourteenth century during Muhammad bin Tughlaq's reign. He later dictated his account in Arabic to Ibn Juzayy.",
+    "Abdur Razzaq wrote in Persian about his fifteenth-century travels, including Vijayanagara. Marco Polo was a different traveller of the thirteenth century. Pairing Ibn Battuta with thirteenth-century Persian writing gets both language and century wrong."
   ],
   "cds-gs-2015-pyqp-q-1171": [
     "Somadeva compiled an ocean of stories. Kalidasa dramatised the romance of the Shunga ruler Agnimitra. Bhasa’s play concerns Udayana and Vasavadatta. The fifty love verses are traditionally attributed to Bilhana.",
@@ -13,12 +14,104 @@
     "Option C mismatches Kalidasa → Svapnavasavadatta · Bhasa → Malavikagnimitra.",
     "Option D mismatches Somadeva → Chaurapanchasika · Bilhana → Kathasaritsagara."
   ],
+  "cds-gs-2015-pyqp-q-1172": [
+    "As Mughal patronage weakened, musicians sought work in regional courts such as Lucknow, Rampur and Gwalior. Statement 2 reverses this important movement away from Delhi, making it the incorrect statement.",
+    "Sadarang, the pen name of Niyamat Khan, helped establish khyal at Muhammad Shah's court. Khyal had earlier roots, so “introduced” here means popularised the developed form. Distinct regional lineages of training and performance, called gharanas, also emerged. This supports 1 and 3."
+  ],
+  "cds-gs-2015-pyqp-q-1173": [
+    "Thanjavur and the Kaveri delta were major centres of Carnatic music. Tyagaraja, Muthuswami Dikshitar and Syama Sastri developed the kriti, a composed song combining text, melody and rhythm. Their work gives statement 3 its importance.",
+    "Arcot had patrons, but statement 1 overlooks the central role of Thanjavur. Statement 2 reverses the later shift. Madras increasingly attracted performers and audiences as court patronage declined. Only 3 fits."
+  ],
+  "cds-gs-2015-pyqp-q-1759": [
+    "Jyotirao Phule founded the Satyashodhak Samaj in 1873 to challenge caste hierarchy and priestly authority. He argued that Brahmins descended from incoming Aryans who had subordinated earlier inhabitants. Statement 2 describes Phule's political interpretation of history.",
+    "The movement's work among Kunbi cultivators helped give Maratha identity greater prominence in later non-Brahmin mobilisation. The key treats 3 as this longer development. Phule died in 1890, so references to the 1890s concern the movement and its successors."
+  ],
+  "cds-gs-2015-pyqp-q-1760": [
+    "A drum announced Ahmadullah Shah's arrival, giving him the popular name Danka Shah. He was also among the rebel leaders at Chinhat near Lucknow, where the British force led by Henry Lawrence was defeated in June 1857.",
+    "Lawrence died from injuries in July 1857. Ahmadullah Shah was killed at Powayan in 1858 by the local ruler's side. Lawrence therefore could not have commanded troops that killed him. Retain 1 and 2."
+  ],
+  "cds-gs-2015-pyqp-q-1761": [
+    "The Sannyasi and Fakir uprisings involved repeated clashes with the East India Company in late eighteenth-century Bengal. Restrictions on travel along pilgrimage routes and customary collections disrupted the livelihoods of itinerant religious groups. Statements 1 and 2 fit.",
+    "The 1773 proclamation attributed to Warren Hastings belongs to this campaign of exclusion and suppression, supporting 3. The Non-Cooperation Movement began in 1920, nearly a century and a half later. That time gap eliminates 4."
+  ],
+  "cds-gs-2015-pyqp-q-1979": [
+    "The first Congress session took place in Bombay in December 1885 under W. C. Bonnerjee, a lawyer from Bengal. Thus 4 is correct and 1 gets both the city and the president wrong. Choosing an outsider helped emphasise the national character of a session, contradicting 3.",
+    "William Wedderburn's biography of A. O. Hume supplied material for the safety-valve interpretation, according to which an organised forum could channel political discontent. Statement 2 concerns the origin of this interpretation. Accepting it does not require accepting the theory as a complete explanation."
+  ],
+  "cds-gs-2015-pyqp-q-2181": [
+    "Bhagat Singh and his associates founded the Naujawan Bharat Sabha in Lahore in 1926. It sought to draw young people, peasants and workers into organised, secular opposition to colonial rule.",
+    "Spreading revolutionary ideas among students and discussing imperialism with workers each describe only part of the effort. Building trade unions would narrow it to industrial labour. The first choice captures both the social range and political purpose."
+  ],
+  "cds-gs-2015-pyqp-q-2394": [
+    "Warren Hastings's judicial plan provided district civil courts called Diwani Adalats and criminal courts called Faujdari Adalats. Pandits and Muslim legal specialists advised on the applicable rules of Hindu and Islamic law. Both 1 and 2 hold.",
+    "The Sadar Diwani Adalat heard civil appeals. Restricting its main role to large commercial cases misstates its purpose. The arrangement of district courts, records and appeals also introduced procedural changes, contradicting 4."
+  ],
+  "cds-gs-2015-pyqp-q-2395": [
+    "Muhammad Ali's English Comrade and Urdu Hamdard, Zafar Ali Khan's Zamindar and Abul Kalam Azad's Al-Hilal all helped articulate anti-colonial and pan-Islamic concerns associated with educated Muslim opinion. The four-title choice captures the full group.",
+    "The first pair alone omits two influential publications. Hindustan Times and Muslim Voice do not complete the intended set. Read the association broadly. Al-Hilal was suppressed in 1914, so its influence preceded the formal postwar Khilafat campaign."
+  ],
+  "cds-gs-2015-pyqp-q-2671": [
+    "Muslim merchants were central to Gandhi's early work in South Africa. His legal assignment for Dada Abdulla took him there, and merchant networks helped organise resistance to discriminatory laws. Statement 1 is well supported.",
+    "The 1906 protest against compulsory registration centred on the Transvaal and a mass meeting in Johannesburg. Cape Town is the wrong location. Gandhi's early work included opposing disenfranchisement in Natal, not a Cape Town tax campaign. As written, only 1 is accurate."
+  ],
+  "cds-gs-2015-pyqp-q-2672": [
+    "Marxist analysis treats people as shaped by their relationships with others, especially through work and ownership. Alienation describes a condition in which workers lose control over their activity or its products. Marx criticised this condition rather than presenting isolated individuals as the ideal. Statement 1 fits.",
+    "Statement 2 imports the classical liberal idea of rights inherent in individuals independently of social conditions. Marx criticised abstract accounts of such rights for ignoring material inequality and property relations. Select 1 alone."
+  ],
+  "cds-gs-2015-pyqp-q-2673": [
+    "The Kirti Kisan Party in Punjab organised workers and peasants and drew on communist ideas spread by activists linked to the Kirti movement. Its agricultural base did not place it outside communist politics.",
+    "The Labour Swaraj Party emerged in Bengal in 1925 and developed into a workers' and peasants' organisation associated with early communists. The word “Swaraj” signals anti-colonial politics but does not rule out a socialist programme. Include both groups."
+  ],
+  "cds-gs-2015-pyqp-q-2674": [
+    "Roy came from a landed and revenue-connected Bengali family. The Permanent Settlement recognised zamindars as proprietors and created opportunities for sections of the landed gentry. Some estates did change hands, but describing Roy's social base simply as a class stripped of power is misleading.",
+    "He explored both Vedantic monism and Christian Unitarian thought, translated Upanishadic texts into Bengali and founded the Atmiya Sabha in Calcutta in 1815. Those biographical details make A the intended false statement."
+  ],
+  "cds-gs-2015-pyqp-q-2812": [
+    "Gravity concentrates much of the atmosphere close to Earth's surface. As height increases, there is less air pressing down from above and gas molecules generally become farther apart. The outermost atmosphere merges gradually into space.",
+    "Operational boundaries such as the Kármán line are useful conventions. They do not mark a surface beyond which every atmospheric particle disappears. This rules out both a definite upper edge and the two choices suggesting that air thickens upwards."
+  ],
+  "cds-gs-2015-pyqp-q-2813": [
+    "The meridians lie on opposite sides of Greenwich, so add 82°30′ and 82° to get 164°30′. Earth turns 15° per hour. At four minutes per degree, 164.5 × 4 = 658 minutes, or 10 hours 58 minutes.",
+    "Florida lies west, so subtract that interval from Sunday 6 am. The result is Saturday 7:02 pm. No option gives it. The archived A gets the day right but gives 6:58 pm. B has the correct clock reading on the wrong day."
+  ],
+  "cds-gs-2015-pyqp-q-2814": [
+    "A sidereal day measures Earth's turn relative to distant stars and lasts about 23 hours 56 minutes. A mean solar day lasts 24 hours. Earth advances nearly one degree along its orbit during a turn, so it must turn a little farther to bring the Sun back to the meridian.",
+    "Statement II correctly names orbital motion “revolution”. It does not say that orbital movement is in the same sense as rotation or that this requires an extra turn of nearly one degree. Both statements are true, but the definition alone leaves out the explanation."
+  ],
+  "cds-gs-2015-pyqp-q-2815": [
+    "The familiar daily sunrise, sunset and alternation of day and night come from Earth's rotation. Without it, those daily events would cease. The question treats 1 and 2 in this everyday sense.",
+    "If Earth still orbited the Sun with its orientation fixed in space, the Sun would move across the sky over a year. Thus “no sunrise” is too absolute. Axial tilt and revolution would still change seasonal illumination, so 3 does not follow."
+  ],
+  "cds-gs-2015-pyqp-q-2942": [
+    "In the standard school table of major crustal elements by mass, oxygen contributes roughly 47%, silicon 28%, calcium 3.6%, sodium 2.8% and magnesium about 2%. Oxygen is abundant because it combines with metals and silicon in common rocks.",
+    "Among the listed elements, oxygen is highest and magnesium lowest in that table. Silicon is actually second in abundance. The qualification matters because many trace elements occur in much smaller quantities than magnesium."
+  ],
   "cds-gs-2015-pyqp-q-2943": [
     "Oxidation changes the minerals chemically. A thickening root forces cracks apart physically. Melting ice leaves unsorted sediment called till. In limestone caves, dripping water loses carbon dioxide and deposits calcite on the ceiling.",
     "The keyed pairs are Chemical weathering → Oxidation · Mechanical weathering → Plant roots · Glacial deposits → Till · Deposition by ground water → Stalactite.",
     "Option B mismatches Mechanical weathering → Till · Glacial deposits → Plant roots.",
     "Option C mismatches Chemical weathering → Stalactite · Mechanical weathering → Till · Glacial deposits → Plant roots · Deposition by ground water → Oxidation.",
     "Option D mismatches Chemical weathering → Stalactite · Deposition by ground water → Oxidation."
+  ],
+  "cds-gs-2015-pyqp-q-2944": [
+    "Imagine a fault where several adjacent sections have ruptured in major earthquakes but one segment has remained quiet for a comparatively long interval. That segment is a seismic gap. If it is locked while plates keep moving, strain may accumulate.",
+    "Repeated recent rupture describes the opposite pattern. Tsunami frequency and absence of volcanism do not define a gap. A gap can suggest a hazard worth studying, but it cannot by itself predict when an earthquake will occur."
+  ],
+  "cds-gs-2015-pyqp-q-3016": [
+    "The Kuroshio carries warm subtropical water northwards past Taiwan and Japan along the western side of the North Pacific basin. A current off Asia's east coast can therefore be a western boundary current. Statement I is correct.",
+    "Sunlight heats surface waters at low latitudes. Large-scale wind-driven circulation transports that heat polewards. Submarine volcanoes may warm local water, but they do not supply the heat carried by the Kuroshio. Statement II is false."
+  ],
+  "cds-gs-2015-pyqp-q-3017": [
+    "The Labrador Current carries cold northern water along eastern Canada towards Newfoundland. Near the Grand Banks it encounters warmer Atlantic water associated with the Gulf Stream. Mixing and the shallow continental shelf help sustain a productive food web.",
+    "This is the northwestern Atlantic, which identifies B. The question overstates the effect by saying fishing would disappear altogether. The northeastern Atlantic has other productive systems, and removing this current alone would not make the entire coast semi-arid."
+  ],
+  "cds-gs-2015-pyqp-q-3163": [
+    "Near the ground the pressure gradient pulls air towards the low-pressure centre. Earth's rotation deflects moving air to its right in the Northern Hemisphere. Together these effects produce anticlockwise circulation around the low.",
+    "Surface friction reduces wind speed and allows air to cross pressure contours inwards. Thus “away” fails even when the rotation is correct. Clockwise inward circulation would describe the Southern Hemisphere counterpart."
+  ],
+  "cds-gs-2015-pyqp-q-3164": [
+    "A cold front generally advances faster than a warm front in a developing mid-latitude depression. Dense cold air advances beneath the warm sector, progressively narrowing the distance between the fronts.",
+    "When the cold front catches the warm front, warm air is lifted away from the ground and an occluded front forms. This familiar stage rules out both the slower-cold-front choices and the claim that a faster cold front cannot catch up."
   ],
   "cds-gs-2015-pyqp-q-3165": [
     "Follow the vegetation gradient. Ebony thrives in humid evergreen forests. Shisham sheds its leaves seasonally in riverine forests. Walnut grows in cool temperate mountain belts. Birch reaches the upper tree line near alpine meadows.",
@@ -41,12 +134,28 @@
     "Option B mismatches Llanos → Australia · Downs → Venezuela.",
     "Option C mismatches Prairies → Argentina · Pampas → USA."
   ],
+  "cds-gs-2015-pyqp-q-3168": [
+    "The Moon and Sun exert slightly different gravitational pulls on different parts of Earth. The resulting tidal forces redistribute ocean water, and Earth's rotation helps determine when a coast experiences high and low water. Statement I describes this process.",
+    "Earth rotates eastward relative to the Sun in about 24 hours on average. That confirms II, but neither the direction nor the period alone explains the unequal gravitational pull that creates tides. Thus both are true without II explaining I."
+  ],
   "cds-gs-2015-pyqp-q-3506": [
     "Rewa is a landmark for Baghelkhand. Kuttanad is known for low-lying paddy fields in the backwaters. Saurashtra occupies the Kathiawar peninsula. Rarh lies in western Bengal between the plateau fringe and the alluvial plains.",
     "The keyed pairs are Baghelkhand → Madhya Pradesh · Kuttanad → Kerala · Saurashtra → Gujrat · Rarh → West Bengal.",
     "Option B mismatches Kuttanad → Gujrat · Saurashtra → Kerala.",
     "Option C mismatches Baghelkhand → West Bengal · Kuttanad → Madhya Pradesh · Rarh → Kerala.",
     "Option D mismatches Baghelkhand → West Bengal · Kuttanad → Gujrat · Saurashtra → Kerala · Rarh → Madhya Pradesh."
+  ],
+  "cds-gs-2015-pyqp-q-3507": [
+    "India's position between the Asian landmass and the Indian Ocean gives summer winds access to moisture. Land heats faster than the ocean, creating seasonal pressure contrasts that help reverse the prevailing winds. This explains location and thermal contrast, 1 and 2.",
+    "Seasonal changes in upper-air winds, including the jet streams, accompany monsoon onset and withdrawal. The Himalayas obstruct cold northern air and force moist currents to rise, influencing rainfall. Omitting 3 or 4 would leave out important parts of the circulation."
+  ],
+  "cds-gs-2015-pyqp-q-3508": [
+    "A large vessel needs enough water below its hull along the entire route. Shallow stretches and shoals in the Palk Strait–Palk Bay region and around Adam's Bridge prevent ordinary deep-draught ships from passing directly into the Gulf of Mannar.",
+    "Small craft can navigate parts of these waters. For a large ship the longer route around Sri Lanka provides the needed depth. The obstacle is physical, independent of the political or religious explanations suggested in the other choices."
+  ],
+  "cds-gs-2015-pyqp-q-3509": [
+    "Northern India's inland plains lack the sea's strong moderating effect, so the land can cool sharply in winter. After a western disturbance passes, cold northwesterly winds and snow in nearby Himalayan regions can help temperatures fall. Statements 1 and 2 describe these influences.",
+    "Northern India itself has no polar region. The Himalayan barrier also limits direct incursions of very cold continental air from farther north. Statement 3 misidentifies the source, leaving 1 and 2."
   ],
   "cds-gs-2015-pyqp-q-3510": [
     "The Sharavathi flows over Jog Falls. The Mahanadi cuts the Satkosia gorge. Pirotan belongs to the marine park in the Gulf of Kachchh. Bhagwan Mahaveer Sanctuary surrounds the Mollem area of the Western Ghats.",
@@ -55,6 +164,141 @@
     "Option B mismatches Satkosia Gorge → Gujarat · Pirotan Island → Odisha.",
     "Option D mismatches Sharavath Valley → Goa · Bhagwan Mahaveer → Karnataka."
   ],
+  "cds-gs-2015-pyqp-q-3511": [
+    "The first statement reflects the historical concentration of Indian marine fishing in nearshore waters. Working farther offshore requires suitable vessels, navigation, storage and landing facilities. Limited access to these can leave deep-sea potential underused.",
+    "The archive accepts II as the reason, but India's coast includes the gulfs of Kachchh and Khambhat, many estuaries and Kerala's backwaters. These coastal features also say little about deep-water fleet capacity. I is defensible in the period's context, while II is weak as a generalisation and as a cause."
+  ],
+  "cds-gs-2015-pyqp-q-3714": [
+    "Kalinganagar is in Jajpur district of Odisha, giving A–3. The Vijayanagar steel works at Toranagallu are in Karnataka, giving B–4. These two similar-sounding industrial locations are the easiest pair to interchange.",
+    "Salem Steel Plant in Tamil Nadu is known for stainless steel, so C–2. Durgapur is in the Damodar industrial belt of West Bengal, so D–1. Read in order, the code is 3, 4, 2, 1."
+  ],
+  "cds-gs-2015-pyqp-q-3715": [
+    "Salt pans work by evaporating water from brine until salt crystallises. Gujarat's long hot, dry periods sustain evaporation and reduce dilution by rain. Statement 2 is the climatic advantage singled out by the archive.",
+    "A long coastline alone does not guarantee salt production. Nevertheless Gujarat's coastline and the tidal flats around its gulfs also provide brine and suitable sites. Because the question asks for contributing factors broadly, 1 and 3 have merit too. B is narrower than the wording suggests."
+  ],
+  "cds-gs-2015-pyqp-q-4069": [
+    "Articles 14 and 15 protect equality and prohibit specified forms of discrimination, including discrimination by the state against citizens on grounds of religion. Article 25 protects freedom of conscience and the profession, practice and propagation of religion, subject to constitutional limits.",
+    "Religious affiliation does not take individuals outside the protection of equality. This supports 1, 3 and 4. India has no constitutionally established official religion, so 2 alone is the exception sought by the negative wording."
+  ],
+  "cds-gs-2015-pyqp-q-4070": [
+    "Members of the provincial legislative assemblies elected in 1946 indirectly elected the provincial representatives to the Constituent Assembly. Seats were also set aside for princely states, whose representatives participated. Thus 1 holds and 2 fails.",
+    "The publication of the draft Constitution invited comments and amendments. Public submissions gave people outside the Assembly a way to influence deliberations. Statement 4 reflects this consultation, while 3 denies it. Choose 1 and 4."
+  ],
+  "cds-gs-2015-pyqp-q-4071": [
+    "Article 9 excludes a person who voluntarily acquired foreign citizenship from claiming citizenship at commencement through Articles 5, 6 or 8. The first statement closely follows this rule. The word “voluntarily” matters.",
+    "Article 11 gives Parliament power to regulate acquisition, termination and other citizenship matters. The Citizenship Act, 1955 is an exercise of this power. The first provision addresses constitutional eligibility and the second authorises subsequent legislation. Both hold."
+  ],
+  "cds-gs-2015-pyqp-q-4072": [
+    "The First Amendment introduced Article 31B and the Ninth Schedule in 1951, initially to protect land-reform laws. Statement 1 is true. The 42nd Amendment came much later, and national security was not the Schedule's original focus. Therefore 3 and 4 are wrong.",
+    "The archive selects 3 and 4, treating 2 as shorthand for the protection originally intended. Today 2 is too absolute. In I.R. Coelho the Court confirmed that additions after 24 April 1973 can be reviewed for damage to the basic structure. No choice lists all three qualifications."
+  ],
+  "cds-gs-2015-pyqp-q-4291": [
+    "Look at who is protected. Article 14 guarantees equality before law to any person. Article 21 likewise protects the life and personal liberty of any person. Foreign nationals therefore receive both protections while within India's jurisdiction.",
+    "The specific guarantees in Articles 15 and 16 concerning discrimination on listed grounds and equal opportunity in public employment refer to citizens. A non-citizen can still invoke Article 14, but that does not extend these separate guarantees. Choose 1 and 4."
+  ],
+  "cds-gs-2015-pyqp-q-4292": [
+    "Article 32 guarantees the right to approach the Supreme Court to enforce Fundamental Rights. High Courts receive their independent writ jurisdiction from Article 226. Giving both courts their powers under Article 32 is the error in A.",
+    "Article 32 is itself in Part III and was described by Ambedkar as the Constitution's heart and soul. Its purpose is enforcement of Fundamental Rights. An ordinary legal claim without a Fundamental Rights issue may instead fall under the wider Article 226 jurisdiction."
+  ],
+  "cds-gs-2015-pyqp-q-4294": [
+    "Habeas corpus requires the authority holding someone to justify the detention before a court. Where detention lacks legal authority or violates mandatory procedure, the court can order release. Statement 1 supplies that essential ground.",
+    "A criminal charge or a valid contempt order does not alone establish unlawful detention. The writ is not a routine appeal against a competent court's order. A jurisdictional defect could change the analysis, but 2 and 3 specify none. Select 1 alone."
+  ],
+  "cds-gs-2015-pyqp-q-4295": [
+    "Article 33 empowers Parliament to restrict specified Fundamental Rights where necessary for discipline and proper performance of duties. Armed forces personnel are expressly covered. This explains the archive's choice of A.",
+    "The wording fails to isolate one group. Public-order forces and personnel working on communications for the specified forces can also fall under Article 33. Ordinary national communications staff do not qualify merely because of their occupation. If the question intends the group outside the special rule, C fits better."
+  ],
+  "cds-gs-2015-pyqp-q-4456": [
+    "In I. C. Golaknath v State of Punjab (1967), the Supreme Court treated a constitutional amendment as law within Article 13 and held that Parliament could not abridge Fundamental Rights by amendment. The question asks for that historical ruling.",
+    "Kesavananda Bharati later permitted amendment subject to the basic structure limit. Minerva Mills reaffirmed limited amending power, while Maneka Gandhi developed the requirement of fair procedure under Article 21. Do not apply the later doctrine to the earlier case."
+  ],
+  "cds-gs-2015-pyqp-q-4848": [
+    "Under Article 95(1), when both presiding offices are vacant, the President appoints a Lok Sabha member to perform the Speaker's duties. After a general election this temporary presiding officer is known as the Speaker pro tem.",
+    "An experienced member is usually chosen by convention, but seniority alone does not confer office. The House elects its regular Speaker later. The Chief Justice has no role in making this appointment."
+  ],
+  "cds-gs-2015-pyqp-q-5118": [
+    "Article 329(a) bars ordinary court challenges to the validity of laws concerning delimitation or allocation of seats made or purportedly made under Articles 327 and 328. The claim of a general Supreme Court power to scrutinise such laws overlooks this specific bar.",
+    "Article 324 places election supervision with the Election Commission. Article 325 provides one general electoral roll for each territorial constituency. Article 327 gives Parliament legislative authority over electoral matters, including delimitation. Each of the first three statements has a separate constitutional basis."
+  ],
+  "cds-gs-2015-pyqp-q-5254": [
+    "A natural monopoly exists where one supplier can serve the market at a lower total cost than several parallel suppliers. A water utility must build an expensive network of mains, pumping stations and connections. Duplicating those pipes for rival firms would be wasteful.",
+    "Delhi Jal Board illustrates this network advantage. Competing airlines can use the same airport, buses can share roads and different firms can produce steel. Government ownership by itself does not create a natural monopoly."
+  ],
+  "cds-gs-2015-pyqp-q-5255": [
+    "Price discrimination occurs when a seller charges different buyers different prices for essentially the same product in a way not explained by cost differences. A student discount for the same cinema screening is a simple example.",
+    "A price rising or falling over time can reflect changing market conditions for everyone. A government subsidy can lower the price for all buyers. Neither necessarily involves a seller distinguishing between customers."
+  ],
+  "cds-gs-2015-pyqp-q-5256": [
+    "A pure public good is non-rival and non-excludable. One person's enjoyment leaves the benefit available to others, and it is difficult to keep non-payers out. National defence illustrates why the benefits are described as spreading across the community.",
+    "A government can produce private goods such as metered electricity. A targeted welfare scheme can exclude ineligible households. A popular product can still be privately owned and consumed. Shared benefits, rather than producer or popularity, identify the intended choice."
+  ],
+  "cds-gs-2015-pyqp-q-5257": [
+    "The early nineteenth-century export pattern highlighted here centres on raw silk, opium, cotton and indigo. Raw jute became much more important as overseas demand and mechanised processing expanded around the middle of the century. B projects that later importance over the whole period.",
+    "Indigo had to be processed into usable dye and silk cocoons reeled into raw silk. European commercial capital helped finance these operations. The question concerns which commodities dominated, so some earlier jute exports would not establish that jute was already a fifth leading staple."
+  ],
+  "cds-gs-2015-pyqp-q-5258": [
+    "An inferior good has negative income elasticity of demand. Holding prices and other influences fixed, households buy less as income rises. A family that switches from kerosene to LPG or electricity illustrates statement 1.",
+    "“Inferior” describes the income–demand relationship, so it says nothing about the fuel deteriorating in quality. Subsidy policy also depends on affordability, access and other objectives. Neither 2 nor 3 follows from the economic definition."
+  ],
+  "cds-gs-2015-pyqp-q-5259": [
+    "Perfect substitutes can replace one another at a constant rate without changing the consumer's satisfaction. A person indifferent between two otherwise identical brands of bottled water might exchange one bottle for the other at any quantity.",
+    "Perfect complements are used together in fixed proportions, like left and right shoes. Giffen and Veblen goods concern unusual demand responses to price changes. Neither term describes interchangeability between two goods."
+  ],
+  "cds-gs-2015-pyqp-q-5260": [
+    "Suppose one kilogram costs ₹20 and then ₹25. The kilogram commands more rupees, while one rupee buys only 40 grams instead of 50. Expressed relative to one another, the commodity has gained value and the currency has lost purchasing power over it.",
+    "This reciprocal comparison explains D. The options mentioning just one side overlook the inverse relationship. A rise in the price of this one product does not establish general inflation or a fall in the currency's foreign exchange value."
+  ],
+  "cds-gs-2015-pyqp-q-5261": [
+    "The Twelfth Five Year Plan for 2012–17 used the title “Faster, More Inclusive and Sustainable Growth”. Faster corresponds to 2, more inclusive to 3 and sustainable to 4. This gives the combination 2, 3 and 4.",
+    "The placement of the word “more” matters. It qualifies inclusion, which concerns who benefits from growth. Sustainability concerns whether growth can continue without exhausting the resources it depends on. The title uses “sustainable” alone, so exclude 5 and the unqualified “inclusive” in 1."
+  ],
+  "cds-gs-2015-pyqp-q-5262": [
+    "With price on the vertical axis and quantity on the horizontal axis, a normal demand curve falls as one moves right. An exceptional positive relationship means a higher price accompanies a greater quantity demanded, producing an upward slope to the right.",
+    "A horizontal line represents perfectly elastic demand at one price. Rising towards the left is another way to describe falling towards the right. A Giffen good is a standard theoretical example of the upward-sloping exception."
+  ],
+  "cds-gs-2015-pyqp-q-5263": [
+    "The choices use socialism in its Marxist sense. Historical materialism links social development to material production. Dialectical materialism emphasises change through contradictions, while alienation and class struggle concern work and relations between classes.",
+    "Individual freedom understood as the primacy of the isolated individual is more characteristic of classical liberalism, which explains D. Many socialist traditions also value personal freedom. The distinction concerns what anchors the theory, rather than whether freedom matters at all."
+  ],
+  "cds-gs-2015-pyqp-q-5264": [
+    "An inclusion strategy seeks to bring groups excluded from economic opportunities into growth. Reducing poverty and inequality directly serves that aim. Diversifying tribal livelihoods can improve access to income and reduce dependence on a single vulnerable source.",
+    "Bringing poorer countries closer together describes international cooperation or convergence among economies. It does not directly specify how underserved people within the country gain access to opportunities. D is the outlier."
+  ],
+  "cds-gs-2015-pyqp-q-5351": [
+    "A progressive tax takes a larger percentage of income as income rises. If someone earning ₹2 lakh pays ₹10,000, the effective rate is 5%. Someone earning ₹10 lakh and paying ₹1.5 lakh faces 15%. The share rises as well as the amount.",
+    "An unchanged percentage is proportional taxation. A falling percentage is regressive. Charging every household the same rupee amount also imposes a larger income share on poorer households. Comparing percentages avoids confusing larger payments with progressivity."
+  ],
+  "cds-gs-2015-pyqp-q-5352": [
+    "The United Service Institution of India is an autonomous professional institution supported through sources such as membership and its own institutional resources. It is the exception in the paper's comparison of regular Defence Ministry budget support.",
+    "The Himalayan Mountaineering Institute received government support, the Institute for Defence Studies and Analyses received Defence Ministry funding, and the Armed Forces Tribunal was supported as a statutory body. Occasional collaboration with a ministry is different from regular budgetary provision."
+  ],
+  "cds-gs-2015-pyqp-q-554": [
+    "Alauddin Khalji appointed the shahna-i-mandi to supervise the market, enforce prices and check dealers. This administrative supervision supports 1. Fixed prices would mean little if merchants could withhold grain and create shortages.",
+    "Direct revenue collection in the fertile Doab, including grain collected in kind, helped maintain supplies and government stocks for Delhi. This supports 2. The two policies worked together by controlling both market conduct and availability."
+  ],
+  "cds-gs-2015-pyqp-q-555": [
+    "Shashanka ruled Gauda from Karnasuvarna. Kharavela’s Hathigumpha inscription locates him in ancient Kalinga. Simuka founded the Deccan’s Satavahana dynasty. Harsha’s ally Bhaskaravarman ruled Kamarupa in the Brahmaputra valley.",
+    "The keyed pairs are Shashanka → Bengal · Kharavela → Odisha · Simuka → Maharashtra · Bhaskara Varman → Assam.",
+    "Option A mismatches Kharavela → Maharashtra · Simuka → Odisha.",
+    "Option B mismatches Shashanka → Assam · Bhaskara Varman → Bengal.",
+    "Option D mismatches Shashanka → Assam · Kharavela → Maharashtra · Simuka → Odisha · Bhaskara Varman → Bengal."
+  ],
+  "cds-gs-2015-pyqp-q-5698": [
+    "The initial Vanbandhu Kalyan Yojana pilot covered selected tribal blocks in ten states, with ₹10 crore for each selected block. Statement 1 incorrectly extends the allocation to every state and Union Territory.",
+    "Statement 2 identifies the aim. The scheme sought to close gaps in infrastructure and outcomes such as health and education between Scheduled Tribes and other groups. A targeted pilot can pursue that wider objective without universal funding."
+  ],
+  "cds-gs-2015-pyqp-q-5699": [
+    "The National AYUSH Mission addressed both training and service delivery. Upgrading educational institutions helps prepare practitioners. Providing hospitals and dispensaries with staff and medicines helps patients actually obtain treatment. These are the distinct goals in 1 and 2.",
+    "Statement 3 concerns the supply chain. Reliable cultivation and supply of quality medicinal plants support consistent production of medicines. Training, access and raw-material availability all belong to the mission."
+  ],
+  "cds-gs-2015-pyqp-q-5784": [
+    "The standard three-sector classification places construction in the secondary sector. It converts inputs such as cement, bricks and steel into physical assets such as houses, roads and bridges.",
+    "Transport moves people or goods, hotels and restaurants provide hospitality, and insurance covers financial risk. These are tertiary activities. Hiring a contractor to provide a service in everyday language can obscure the economic classification of the resulting construction."
+  ],
+  "cds-gs-2015-pyqp-q-5785": [
+    "A cluster brings related enterprises and supporting suppliers together. Small firms can share testing facilities, training and specialised machinery, which can help them adopt technology and compete more effectively.",
+    "Handloom and handicraft centres as well as modern manufacturing groups illustrate the approach. Different ministries administer schemes for different sectors. Many producers sharing resources does not imply a single seller controls the market, so monopoly promotion is the exception."
+  ],
   "cds-gs-2015-pyqp-q-5786": [
     "Bhilai Steel Plant rolls long rails for trains. Vehicle Factory Jabalpur manufactures military vehicles. Kochi’s sheltered harbour supports a major shipyard. Ludhiana’s engineering workshops supply cycles and components.",
     "The keyed pairs are Railway equipment → Bhilai · Automobile → Jabalpur · Ship-building → Cochin · Bicycle → Ludhiana.",
@@ -62,11 +306,191 @@
     "Option C mismatches Railway equipment → Ludhiana · Automobile → Cochin · Ship-building → Jabalpur · Bicycle → Bhilai.",
     "Option D mismatches Railway equipment → Ludhiana · Bicycle → Bhilai."
   ],
+  "cds-gs-2015-pyqp-q-5925": [
+    "With a flexible exchange rate, demand for foreign currency and its supply in the market chiefly determine its price. For instance, more demand for dollars to pay for imports can raise their rupee price if supply is unchanged.",
+    "A central bank can intervene in a managed float, but fixing a parity is a different arrangement. A weighted currency index measures movements against a basket. The WTO deals with trade rules and does not set national exchange rates."
+  ],
+  "cds-gs-2015-pyqp-q-5926": [
+    "The archive marks D, but the WTO Agreement on Agriculture and the Agreement on Textiles and Clothing both took effect in 1995. The textiles agreement completed its transition in 2005. Continued disputes over subsidies and access do not mean these sectors were excluded.",
+    "GATT was signed in 1947 and applied from 1948. The WTO succeeded the old institutional arrangement in 1995 while retaining GATT rules for goods. Most-favoured-nation treatment normally extends an advantage to all members, subject to exceptions such as qualifying free-trade agreements. The choices do not provide a clean exception."
+  ],
+  "cds-gs-2015-pyqp-q-5927": [
+    "SAFTA aims to reduce trade barriers among participating South Asian countries. It entered into force in 2006. Reducing internal tariffs can be a step towards deeper integration, although a customs union would additionally require a common external tariff.",
+    "The agreement does not automatically override every arrangement a member has with outside countries. Members can maintain external trade relationships. This blanket claim of precedence makes D the exception."
+  ],
+  "cds-gs-2015-pyqp-q-5928": [
+    "The UN General Assembly adopted CEDAW in 1979. The Beijing Platform for Action came in 1995 and established gender mainstreaming as a global strategy. Saying CEDAW followed that initiative reverses the order.",
+    "Mainstreaming means assessing how policies affect women and men across sectors. A transport department, for example, would examine access and safety when planning routes. This explains why the UN strategy, Beijing commitment and cross-sector policy review all fit."
+  ],
+  "cds-gs-2015-pyqp-q-6189": [
+    "Suppose harvesting by hand becomes more expensive and workers are unavailable during the short harvest window. Hiring a machine can then cost less and avoid crop losses from delay. Rising wages and a tighter labour market directly encourage labour-saving investment.",
+    "Greater productivity can result from mechanisation, but it does not itself explain why farmers substitute machines for labour. Inequality and debt relief can affect who can afford equipment without explaining why labour-saving equipment becomes relatively attractive."
+  ],
+  "cds-gs-2015-pyqp-q-6795": [
+    "As the body loses height, its gravitational potential energy falls. Gravity accelerates it, so its kinetic energy rises by exactly the amount of potential energy lost. In a vacuum there is no air resistance to dissipate mechanical energy.",
+    "Near Earth's surface the sum mgh + ½mv² stays constant. Neither term stays fixed separately. The falling body's momentum changes because gravity exerts a force on it. Momentum conservation for a larger isolated system is a different question."
+  ],
+  "cds-gs-2015-pyqp-q-6796": [
+    "X-rays are electromagnetic radiation. Their photons carry no electric charge, so ordinary applied electric and magnetic fields do not bend an X-ray beam as they would a beam of electrons.",
+    "An electric field exerts a force on charge, and a magnetic field can deflect moving charge. X-rays lack the charge required for either effect. Their ability to transfer energy or ionise matter does not make them charged particles."
+  ],
+  "cds-gs-2015-pyqp-q-6797": [
+    "Temperature measures the average energy of random molecular motion. For an ideal gas, mean translational kinetic energy per molecule is 3kT/2, where k is Boltzmann's constant and T is absolute temperature. The gas species does not appear in this expression.",
+    "Light molecules typically move faster than heavy ones at the same temperature. Their masses, speeds and momenta therefore need not agree. The equality concerns the average translational energy, not every molecule's instantaneous energy."
+  ],
+  "cds-gs-2015-pyqp-q-6798": [
+    "Newtonian mechanics is an excellent approximation when an object's speed is small compared with the speed of light. That covers objects at rest as well as ordinary moving objects, including vehicles we might informally describe as very fast.",
+    "At a substantial fraction of light speed, relativistic momentum and the relation between space and time differ appreciably from their Newtonian approximations. The comparison with light speed makes D more precise than the vague phrase “high velocity”."
+  ],
+  "cds-gs-2015-pyqp-q-6799": [
+    "Mass measures inertia in kilograms. Weight is a force in newtons, given by W = mg. At sea level on Earth a mass of 1 kg weighs approximately 9.8 N. D equates quantities with different dimensions.",
+    "Taking the same body to another planet changes local gravity and therefore weight, while mass remains the same. The third option is imprecise. Apparent weightlessness means zero support force and can occur in free fall even when gravity is acting."
+  ],
+  "cds-gs-2015-pyqp-q-6800": [
+    "Neglect air resistance and take gravitational acceleration as uniform over the two-kilometre drop. From the instant of release the brick has a downward acceleration of about 9.8 m/s², irrespective of the aircraft's motion.",
+    "Its velocity changes continuously, so neither constant velocity nor constant speed describes the fall. There is no initial interval during which gravity waits to act. Any inherited horizontal velocity merely adds a horizontal component to the path."
+  ],
+  "cds-gs-2015-pyqp-q-6801": [
+    "A convex side mirror curves outwards and lets the driver see a wider area behind the vehicle. It forms an upright, virtual, diminished image. Because a smaller image often suggests greater distance, drivers may underestimate how close the vehicle is.",
+    "A plane mirror produces an image of the same size as the object. A concave mirror can magnify nearby objects or invert distant ones. Changing its focal length does not give the consistently upright, reduced view needed here."
+  ],
+  "cds-gs-2015-pyqp-q-6802": [
+    "Ordinary positive masses attract gravitationally. Electric charges attract when unlike and repel when alike. Magnetic poles likewise attract or repel according to their orientation. The possible direction of force is the distinction in B.",
+    "Gravity is very weak compared with electromagnetic interaction between elementary particles. Both gravity and electromagnetic fields can act over long distances, so neither of the proposed short-range classifications works."
+  ],
+  "cds-gs-2015-pyqp-q-6803": [
+    "Conservation of mass-energy means an isolated system cannot gain matter or energy from nothing. Energy can become particle mass and mass can supply other forms of energy, but the total energy accounting must balance.",
+    "Constant and multiple proportions concern the mass ratios in chemical combinations. Momentum conservation constrains motion. Two particles could have opposite momenta summing to zero and still require energy to create, so momentum alone cannot answer this question."
+  ],
+  "cds-gs-2015-pyqp-q-6804": [
+    "A series circuit gives charge just one path, so the same current flows through both wires. Resistance is ρL/A. With equal length and material, doubling the cross-sectional area halves the resistance.",
+    "For a given time the heat released is I²Rt. The thinner wire has twice the resistance and therefore generates twice the heat. The thicker wire would carry more current only if each wire separately had the same voltage across it."
+  ],
+  "cds-gs-2015-pyqp-q-6805": [
+    "A pressure gradient starts air moving from higher towards lower pressure. Earth's rotation introduces the Coriolis deflection, which changes the wind's direction. These account for 1 and 3.",
+    "Near the surface, friction with terrain and vegetation slows the air. This weakens the Coriolis effect and lets wind cross pressure contours towards lower pressure. Because the question specifies surface circulation, include friction as well."
+  ],
+  "cds-gs-2015-pyqp-q-6806": [
+    "Before the event the combined system is at rest, so its total momentum is zero. Neglecting external impulses and escaping gases, the two objects gain momenta of equal magnitude in opposite directions.",
+    "Momentum is mass times velocity. For the same momentum magnitude, the more massive object must move more slowly. That is why the heavier gun recoils at a much lower speed. II directly explains I."
+  ],
+  "cds-gs-2015-pyqp-q-6807": [
+    "Red phosphorus is more stable at ordinary temperatures than highly reactive white phosphorus. This makes it suitable for the separate striking surface of a safety-match box and reduces the chance of accidental ignition during normal handling.",
+    "The purpose has nothing to do with glowing in the dark. The assertions that phosphorus forms can never interconvert or that red phosphorus cannot react with halogens are also false. Lower reactivity does not mean complete chemical inertness."
+  ],
+  "cds-gs-2015-pyqp-q-6808": [
+    "Ice floats because ordinary ice has a lower density than liquid water. Hydrogen bonds arrange water molecules into an open crystal structure, so the same mass occupies more space upon freezing. D reverses that relationship.",
+    "Boiling occurs when vapour pressure equals the external pressure. Water dissolves enough substances to earn the nickname “universal solvent”, although it cannot dissolve everything. Calcium and magnesium chlorides and sulphates cause hardness that ordinary boiling does not remove."
+  ],
+  "cds-gs-2015-pyqp-q-6809": [
+    "In diamond each carbon atom bonds to four neighbours in a rigid three-dimensional network. Strong bonds in every direction explain its hardness and its usefulness in grinding and sharpening hard tools.",
+    "A common solid lubricant needs surfaces that slide easily over one another. Graphite has weakly bound layers that can slide, whereas diamond lacks such layers. The lubricant description belongs to graphite in this comparison."
+  ],
+  "cds-gs-2015-pyqp-q-6810": [
+    "Coal forms from buried plant material transformed over millions of years. Burning a deposit uses it far faster than natural processes can replace it. That mismatch makes coal non-renewable on a human timescale.",
+    "Sunlight arrives continuously. Water circulates through evaporation and precipitation, and fish populations can reproduce. Local water stocks can be depleted and fisheries overexploited, but both have renewal processes operating on much shorter timescales."
+  ],
+  "cds-gs-2015-pyqp-q-6811": [
+    "The conventional gas-welding process referred to here is oxyacetylene welding. Acetylene produces a highly concentrated hot flame suited to melting metal along a joint.",
+    "LPG, methane and other fuel gases also have industrial heating applications, and some serve in brazing or cutting. Ethylene is another combustible gas. Acetylene is the standard textbook answer for this particular fusion-welding process."
+  ],
   "cds-gs-2015-pyqp-q-6812": [
     "Ultraviolet radiation releases chlorine from CFCs, allowing repeated ozone destruction. Sulphur dioxide forms acids in moist air. Lead damages developing nervous systems. Carbon dioxide is the leading long-lived contributor to human-caused warming. Water vapour matters greatly in the natural greenhouse effect.",
     "The keyed pairs are Chloroflouro carbon → Depletion in ozone layer in the atmosphere · Sulphur dioxide → Acid Rain · Lead compound → Harmful for human nervous system · Carbon dioxide → Topmost contribution in greenhouse effect.",
     "Option B mismatches Chloroflouro carbon → Topmost contribution in greenhouse effect · Sulphur dioxide → Harmful for human nervous system · Lead compound → Acid Rain · Carbon dioxide → Depletion in ozone layer in the atmosphere.",
     "Option C mismatches Lead compound → Topmost contribution in greenhouse effect · Carbon dioxide → Harmful for human nervous system.",
     "Option D mismatches Chloroflouro carbon → Topmost contribution in greenhouse effect · Sulphur dioxide → Harmful for human nervous system · Lead compound → Depletion in ozone layer in the atmosphere · Carbon dioxide → Acid Rain."
+  ],
+  "cds-gs-2015-pyqp-q-6813": [
+    "Lithium-ion cells store substantial energy for their weight and can be recharged repeatedly. Lithium ions move between electrode materials as a phone battery charges and discharges.",
+    "Copper can serve as a current collector, and nickel occurs in some electrode compounds and older battery types. Zinc is familiar from common dry cells. The defining mobile-phone battery technology among these choices is lithium-ion."
+  ],
+  "cds-gs-2015-pyqp-q-6814": [
+    "Untreated sewage carries pathogens and organic waste. As microbes decompose the waste, they consume dissolved oxygen needed by aquatic animals. Treatment reduces this load and can remove pathogens before discharge.",
+    "Burning plastic can release toxic fumes, while burning leaves produces smoke and fine particles. Composting is a better use for leaves. Fertilisers can improve yields, but excess nutrients can pollute water. Sewage treatment directly addresses a pollution source."
+  ],
+  "cds-gs-2015-pyqp-q-6815": [
+    "Pencil cores contain graphite mixed with clay. Carbon atoms are strongly bonded within each graphite sheet, but the sheets slide apart relatively easily. Drawing a pencil across paper leaves thin dark flakes behind.",
+    "Charcoal also makes marks, but it is used in a different drawing medium. Coke is a carbon-rich industrial fuel and carbon black a fine pigment. The name “lead pencil” survives even though its ordinary core contains graphite."
+  ],
+  "cds-gs-2015-pyqp-q-6816": [
+    "Sodium reacts readily with moisture and atmospheric oxygen. A covering of suitable dry kerosene keeps the metal away from both because the hydrocarbon liquid is comparatively unreactive towards sodium under ordinary storage conditions.",
+    "Water and hydrochloric acid react vigorously with sodium. Alcohol also reacts with it, even though it may appear less reactive than water. None provides the protective barrier required here."
+  ],
+  "cds-gs-2015-pyqp-q-6817": [
+    "Think of the plate as fitting tightly inside the rim. Heating enlarges the opening in the vessel as well as the plate. If the opening expands more than the plate, clearance develops and the plate comes free.",
+    "Different metals can have different coefficients of thermal expansion. Equal fractional expansion would preserve the tight fit. The explanation requires neither a plate that stays unchanged nor one that contracts when heated."
+  ],
+  "cds-gs-2015-pyqp-q-6818": [
+    "Penicillin interferes with formation of the cross-links that strengthen peptidoglycan, the mesh surrounding many bacterial cells. A growing cell with a weakened wall has difficulty resisting internal pressure.",
+    "This explains why the target is cell-wall synthesis. Other antibacterial medicines can act on ribosomes, RNA production or DNA replication. Those are separate processes. Human cells lack a peptidoglycan wall."
+  ],
+  "cds-gs-2015-pyqp-q-6819": [
+    "Two common targets are the bacterial cell wall and the machinery that makes proteins. Weakening the wall undermines structural support. Disrupting ribosomes prevents the cell from making proteins it needs. Both 1 and 2 apply.",
+    "Bacteria are prokaryotes. Their DNA is not enclosed by a nuclear membrane, and they lack mitochondria. They can produce energy using their cell membrane, so the absence of mitochondria does not mean an absence of respiration. Reject 3 and 4."
+  ],
+  "cds-gs-2015-pyqp-q-6820": [
+    "Vitamin B₁₂ is called cobalamin because a cobalt atom sits at the centre of its ring structure. It helps maintain nerve function and supports the formation of healthy red blood cells.",
+    "The blood connection can make haemoglobin tempting, but haemoglobin's oxygen-binding metal is iron. Growth hormone is a peptide, and intestinal enzymes are a varied group without a defining cobalt centre. B₁₂ gives the specific association."
+  ],
+  "cds-gs-2015-pyqp-q-6821": [
+    "Kidney tubules return much of the water in the filtrate to the bloodstream. This is called reabsorption because the water had already been filtered from blood. The large intestine recovers water from material left after digestion. These are sites 1 and 3.",
+    "Liver cells chiefly process nutrients and produce bile. Pancreatic ducts supply a watery, bicarbonate-rich secretion to the intestine. Movement of water across their cells is different from the major recovery functions tested here."
+  ],
+  "cds-gs-2015-pyqp-q-6822": [
+    "Plants require manganese in small quantities for enzyme activity and for the reactions that split water during photosynthesis. A micronutrient is essential even though the amount needed is very small.",
+    "Potassium is a primary macronutrient, while calcium and magnesium are secondary macronutrients. Magnesium is particularly easy to confuse with manganese. Magnesium forms the centre of chlorophyll, and plants require it in larger quantities."
+  ],
+  "cds-gs-2015-pyqp-q-6823": [
+    "Both plant and animal cells have a plasma membrane that controls movement into and out of the cell. A plant cell also has a wall outside that membrane, so the wall does not replace it.",
+    "Prokaryotes have DNA without a membrane-bound nucleus. Eukaryotes include cells with mitochondria and plant cells with chromoplasts. Both prokaryotes and eukaryotes use ribosomes to make proteins. These facts eliminate A, C and D."
+  ],
+  "cds-gs-2015-pyqp-q-6824": [
+    "Mammals have two atria and two ventricles. The four chambers keep oxygen-rich blood returning from the lungs separate from oxygen-poor blood returning from the body. The three-chamber claim is false.",
+    "Mammals have hair at least at some stage of development, even when very little is visible. The platypus and echidnas lay eggs, and whales and dolphins live in water. Each of the remaining statements has a real mammalian example."
+  ],
+  "cds-gs-2015-pyqp-q-736": [
+    "Shivaji died in 1680. His elder son Sambhaji faced a succession challenge from the faction supporting his younger half-brother Rajaram. Sambhaji prevailed and took the throne.",
+    "Shivaji's widow Soyarabai played a leading part in promoting her son Rajaram, which makes her a plausible distraction. The competing claimants were the two sons. Bajirao I belonged to a later generation and became Peshwa in 1720."
+  ],
+  "cds-gs-2015-pyqp-q-737": [
+    "The intended setting is Vijayanagara. Nicolo de Conti and Abdur Razzaq described its capital in the fifteenth century. Fernao Nuniz recorded its history and society in the sixteenth. The timing rules out the earlier Kannauj, Hoysala and Rashtrakuta powers.",
+    "Afanasy Nikitin requires a qualification. His best-documented Deccan travels concern the Bahmani kingdom, especially Bidar, and his references to Vijayanagara need not establish a personal visit to its capital. The other three accounts make B identifiable."
+  ],
+  "cds-gs-2015-pyqp-q-738": [
+    "Local chiefs and revenue holders retained considerable power in the eighteenth-century Carnatic, supporting the description of Arcot as decentralised. Mysore also emerged as a major regional power, especially under Haidar Ali and Tipu Sultan. Thus 3 and 4 fit.",
+    "Daud Khan Panni preceded Saadatullah Khan as a Mughal administrator. Treating them as joint founders of a single hereditary dynasty conflates successive officeholders. The prolonged European rivalry in the Carnatic was chiefly English–French, not English–Dutch. Exclude 1 and 2."
+  ],
+  "cds-gs-2015-pyqp-q-7402": [
+    "Genetic screening looks for inherited features associated with a condition or an increased risk. In a DNA-based screen, the laboratory usually looks for a particular variant rather than simply checking whether a common gene exists. A is the closest description.",
+    "A study of gene frequencies in a population asks a broader question. A pedigree traces family history and can suggest inheritance without directly testing DNA. Infertility evaluation has many possible causes and is only one setting in which genetic testing may be used."
+  ],
+  "cds-gs-2015-pyqp-q-7403": [
+    "Sexual reproduction shuffles inherited DNA through recombination and the union of gametes. Mutations can change the DNA sequence itself. Asexual reproduction ordinarily copies the parental sequence, although mutations can still arise while copying. Thus 1 and 3 are clear sources of DNA variation.",
+    "The archive includes 4 because some epigenetic marks can be inherited and affect gene activity. Such marks need not change the DNA sequence. If “genetic material” means nucleotide sequence strictly, 1 and 3 alone are the better choice. The distinction is sequence change versus altered gene expression."
+  ],
+  "cds-gs-2015-pyqp-q-7404": [
+    "Measles is caused by the measles virus, a member of the morbillivirus group. Typical features include fever, cough, red eyes and a spreading rash. The measles component of the MMR vaccine targets this virus.",
+    "Bacteria, protozoa and worms are different types of infectious agents. A bacterial illness may complicate measles, but it does not cause the original infection. This is why antibiotics do not treat the measles virus itself."
+  ],
+  "cds-gs-2015-pyqp-q-7405": [
+    "DOTS was a WHO strategy for tuberculosis control. The directly observed component provides support and checks that prescribed medicines are taken consistently, including after symptoms improve. Completing treatment reduces the risk of relapse and drug resistance.",
+    "“Short-course” refers to a defined treatment regimen. It does not mean stopping as soon as a person feels better. A clinical trial is not required for each patient, and vaccination is a preventive measure separate from completing treatment."
+  ],
+  "cds-gs-2015-pyqp-q-7522": [
+    "Water can pass from a river into permeable ground and recharge an aquifer. Elsewhere groundwater emerges through springs or seeps into a river, helping it flow between rains. Both directions illustrate the connection in D.",
+    "Plants release water vapour through transpiration, so they contribute to atmospheric moisture alongside evaporation from oceans, lakes and soil. Rain can infiltrate and percolate down to the water table. Each of the first three statements incorrectly excludes a real pathway."
+  ],
+  "cds-gs-2015-pyqp-q-7654": [
+    "Smoke contains fine solid particles and liquid droplets suspended in air. This particulate component makes smoke an aerosol and explains why it is the exception among the listed gaseous pollutants.",
+    "Sulphur dioxide and nitrogen oxides occur as gases, as do volatile hydrocarbons. A plume of smoke can also contain gases, but its visible particles distinguish the mixture from the individual gas categories."
+  ],
+  "cds-gs-2015-pyqp-q-7863": [
+    "Mushrooms are fungi. They release enzymes into their surroundings and absorb nutrients from organic matter. They are heterotrophs, so the pairing with autotrophs, organisms that make their own organic food, fails.",
+    "Sandalwood photosynthesises but taps host roots for water and minerals. Cuscuta draws resources from host plants through specialised connections. Nepenthes traps insects in pitchers to supplement mineral nutrition. These three pairings are sound."
+  ],
+  "cds-gs-2015-pyqp-q-953": [
+    "Artists trained in regional traditions adapted to European patrons in Calcutta, using watercolours for landscapes, portraits and natural history studies. Zayn al-Din, Bhawani Das and Ram Das painted birds and animals for the Impey household, a prominent example of Company-period patronage.",
+    "The key groups 1–3 together. In 3 the patrons were individuals connected with colonial administration rather than a general Company appointment. European painters such as Tilly Kettle also worked at Indian courts, disproving the blanket claim in 4."
   ]
 }
