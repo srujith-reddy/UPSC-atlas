@@ -50202,7 +50202,7 @@
         "answer_src": "reviewed",
         "stem": "Before X-ray examination (coloured X-ray) of the stomach, patients are given suitable salt of barium because",
         "options": [
-          "Barium salts white in colour and this helps stomach to appear clearly",
+          "Barium salts are white in colour and this helps stomach to appear clearly",
           "Barium is a good absorber of X-rays and helps stomach to appear clearly",
           "Barium salts are easily available",
           "Barium allows X-rays to pass through the stomach"
@@ -50329,7 +50329,7 @@
         "stem": "National income ignores",
         "options": [
           "Sales of a firm",
-          "Sales of employees",
+          "Salaries of employees",
           "Exports of the IT sector",
           "Sales of land"
         ]
@@ -50380,7 +50380,7 @@
         "microTopicId": "gs/science-tech/atomic-structure-and-periodic-table",
         "answer": "a",
         "answer_src": "reviewed",
-        "stem": "The element of a group in the periodic table",
+        "stem": "The elements of a group in the periodic table",
         "options": [
           "Have similar chemical properties",
           "Have consecutive atomic numbers",
@@ -50416,7 +50416,7 @@
         "microTopicId": "gs/international-relations/neighbourhood-and-regional-groupings",
         "answer": "d",
         "answer_src": "reviewed",
-        "stem": "In February 2011, which among the following countries has elected Mr. Thein Sein, a military general-turned-civilian leader, as its firsts President?",
+        "stem": "In February 2011, which among the following countries has elected Mr. Thein Sein, a military general-turned-civilian leader, as its first President?",
         "options": [
           "Malaysia",
           "Costa Rica",
@@ -50454,7 +50454,7 @@
         "answer_src": "reviewed",
         "stem": "Which one among the following statement is not correct?",
         "options": [
-          "Trophic dynamics represents the transfer of energy from one tropic level of another in a food chain",
+          "Trophic dynamics represents the transfer of energy from one trophic level to another in a food chain",
           "In deeper parts of oceans, primary production remains almost nil",
           "The primary consumers are called autotrophs",
           "The decomposers are called always higher"
@@ -50583,7 +50583,7 @@
           "The World Bank",
           "The Reserve Bank of India",
           "The World Trade Organization",
-          "The International Monetary fund"
+          "The International Monetary Fund"
         ]
       },
       {
@@ -50962,7 +50962,7 @@
         "microTopicId": "gs/modern-history/india-after-1947",
         "answer": "d",
         "answer_src": "reviewed",
-        "stem": "The Operation Polo was associated with the annexation of which one among the following Princely States into India Union?",
+        "stem": "The Operation Polo was associated with the annexation of which one among the following Princely States into the Indian Union?",
         "options": [
           "Kashmir",
           "Junagadh",
@@ -51160,10 +51160,10 @@
         "microTopicId": "gs/polity/making-of-the-constitution-and-preamble",
         "answer": "a",
         "answer_src": "reviewed",
-        "stem": "The Preamble of out Constitution reads: India is a",
+        "stem": "The Preamble of our Constitution reads: India is a",
         "options": [
           "Sovereign, socialist, secular, democratic republic",
-          "Sovereign, democratic. Socialist, secular republic",
+          "Sovereign, democratic, Socialist, secular republic",
           "Socialist, democratic, secular republic",
           "Democratic, sovereign, secular, socialist republic"
         ]
@@ -51181,9 +51181,9 @@
         "stem": "Which one of the following is not true about the powers of Rajya Sabha?",
         "options": [
           "Money Bill cannot be introduced in the Rajya Sabha",
-          "Rajya Sabha cannot and take any amendment in money bill",
-          "Rajya Sabha cannot disuss Budget",
-          "Rajya Sabha has no right to vote on Grant-demand"
+          "Rajya Sabha cannot itself amend a Money Bill",
+          "Rajya Sabha cannot discuss Budget",
+          "Rajya Sabha has no right to vote on demands for grants"
         ]
       },
       {
@@ -51196,12 +51196,12 @@
         "microTopicId": "gs/polity/emergency",
         "answer": "c",
         "answer_src": "reviewed",
-        "stem": "While a proclamation of emergency is in operation, the duration of the Lok Sabha can extended for a period",
+        "stem": "While a proclamation of emergency is in operation, the duration of the Lok Sabha can be extended for a period",
         "options": [
           "Not exceeding three months",
           "Not exceeding nine months",
           "of one year at a time",
-          "of two year at a time"
+          "of two years at a time"
         ]
       },
       {
@@ -51296,8 +51296,8 @@
         "options": [
           "It refers to sudden and copious rainfall over a small area which often lasts for only a few minutes",
           "It refers to 50 min rain over a period of time",
-          "If is caused by rapid condensation of very high clouds",
-          "If is refers to a thunderstorm with little rain"
+          "It is caused by rapid condensation of very high clouds",
+          "It refers to a thunderstorm with little rain"
         ]
       },
       {
@@ -51472,7 +51472,7 @@
         "microTopicId": "gs/science-tech/other-space-missions",
         "answer": "a",
         "answer_src": "reviewed",
-        "stem": "In the year 2011, NASA launched a mission to study the Moon form ‘crust to core’ through its?",
+        "stem": "In the year 2011, NASA launched a mission to study the Moon from ‘crust to core’ through its?",
         "options": [
           "Gravity Recovery and Interior Laboratory",
           "Fast Auroral Snapshot Explorer spacecraft",
@@ -51508,7 +51508,7 @@
         "microTopicId": "gs/environment/biodiversity",
         "answer": "d",
         "answer_src": "reviewed",
-        "stem": "The variability among living organisms from all sources including terrestrial, marine and other ecosystem and the ecological includes diversity within species, between species of ecosystem refers to",
+        "stem": "Which term describes the variability among living organisms from terrestrial, marine and other aquatic ecosystems, including diversity within species, between species and among ecosystems?",
         "options": [
           "Geographical diversity",
           "Zoological diversity",
@@ -51580,7 +51580,7 @@
         "microTopicId": "gs/science-tech/defence",
         "answer": "a",
         "answer_src": "reviewed",
-        "stem": "INS Vikaramaditya, scheduled for induction into the Indian Navy soon, is the name given to",
+        "stem": "INS Vikramaditya, scheduled for induction into the Indian Navy soon, is the name given to",
         "options": [
           "An aircraft carrier",
           "A nuclear submarine",
@@ -51634,7 +51634,7 @@
         "microTopicId": "gs/science-tech/defence",
         "answer": "c",
         "answer_src": "reviewed",
-        "stem": "The Indian Army undertook operation Meghdoot to establish India control over",
+        "stem": "The Indian Army undertook operation Meghdoot to establish Indian control over",
         "options": [
           "Sir Creek",
           "Aksai Chin",
@@ -51690,7 +51690,7 @@
         "answer_src": "reviewed",
         "stem": "The expression ‘South Asia’ usually includes",
         "options": [
-          "Bangladesh, Bhutan, India, Maldives, Nepal, Pakistan and Sari Lanka",
+          "Bangladesh, Bhutan, India, Maldives, Nepal, Pakistan and Sri Lanka",
           "Nepal, Bhutan, India, Afghanistan, China, Pakistan and Sri Lanka",
           "Bangladesh, India, China, Nepal , Japan, Pakistan and Maldives",
           "Bangladesh, Bhutan, China, Maldives, Nepal, Pakistan and Sri Lanka"
@@ -51706,7 +51706,7 @@
         "microTopicId": "gs/polity/elections-and-political-parties",
         "answer": "b",
         "answer_src": "reviewed",
-        "stem": "Delimitation of constituencies an determination of constituencies reserved for SCs and STs are done by",
+        "stem": "Delimitation of constituencies and determination of constituencies reserved for SCs and STs are done by",
         "options": [
           "Election commission",
           "Delimitation commission",
@@ -51729,7 +51729,7 @@
           "One Veto can stall a Security Council resolution",
           "It is a kind of positive vote power",
           "The Secretary General uses this power when not satisfied with any decision of the council",
-          "All the members of the Security Council posses the Veto Power"
+          "All the members of the Security Council possess the Veto Power"
         ]
       },
       {
@@ -51778,7 +51778,7 @@
         "microTopicId": "gs/international-relations/asean-regional-cooperation",
         "answer": "d",
         "answer_src": "reviewed",
-        "stem": "The year 2002 Code of Conduct related to territorial an maritime dispute in the South China Sea was signed between China and",
+        "stem": "The year 2002 Code of Conduct related to territorial and maritime dispute in the South China Sea was signed between China and",
         "options": [
           "Philippines",
           "Vietnam",
@@ -52024,7 +52024,7 @@
         "microTopicId": "gs/polity/fundamental-rights-and-duties",
         "answer": "d",
         "answer_src": "reviewed",
-        "stem": "Which one among the following in not included in the Fundamental Rights embodied in the Constitution of India?",
+        "stem": "Which one among the following is not included in the Fundamental Rights embodied in the Constitution of India?",
         "options": [
           "Right to Equality",
           "Right to Freedom",
@@ -52096,7 +52096,7 @@
         "microTopicId": "gs/science-tech/astronomy",
         "answer": "b",
         "answer_src": "reviewed",
-        "stem": "During the recent Venus transit (June 2012), the plant appeared as a tiny black circle moving on the Sun. The black colour on the Sun is because the planet.",
+        "stem": "During the recent Venus transit (June 2012), the planet appeared as a tiny black circle moving on the Sun. The black colour on the Sun is because the planet",
         "options": [
           "Is black in colour",
           "Obstructed all light from the Sun",
@@ -52132,7 +52132,7 @@
         "microTopicId": "gs/modern-history/advent-of-europeans",
         "answer": "d",
         "answer_src": "reviewed",
-        "stem": "Industrial Revolution, in this early phase from C. 1760 to C. 1850, was largely dependent for its success on",
+        "stem": "Industrial Revolution, in its early phase from C. 1760 to C. 1850, was largely dependent for its success on",
         "options": [
           "Machine power that replaced the labour on a large scale",
           "Elaborate road network for transportation of industrial products",
@@ -52153,7 +52153,7 @@
         "stem": "Dalhousie has been regarded as the maker of modern India because he brought about reforms and made a beginning in many fields. Which one among the following was not one of his schemes of reforms?",
         "options": [
           "Educational reforms",
-          "Constructional of railways and introduction of telegraph and postal services",
+          "Construction of railways and introduction of telegraph and postal services",
           "Establishment of a public works department",
           "Factories act to improve the condition of Indian Labour"
         ]
@@ -52168,7 +52168,7 @@
         "microTopicId": "gs/modern-history/education-press-and-administration",
         "answer": "c",
         "answer_src": "reviewed",
-        "stem": "The suppression of India language newspapers under the Vernacular Press Act of 1878 was caused by the criticism of",
+        "stem": "The suppression of Indian-language newspapers under the Vernacular Press Act of 1878 was caused by the criticism of",
         "options": [
           "Lavish lifestyle of the English officials",
           "Ill-treatment given to indigo workers by their English masters",
@@ -52209,7 +52209,7 @@
           "Current more than the input current",
           "Current less than the input current",
           "Current equal to the input current",
-          "Voltage more that the input voltage"
+          "Voltage more than the input voltage"
         ]
       },
       {
@@ -52225,9 +52225,9 @@
         "stem": "When ice melts, its",
         "options": [
           "Volume decreases",
-          "Volume increase",
+          "Volume increases",
           "Volume and mass both decrease",
-          "Volume decrease while mass increases"
+          "Volume decreases while mass increases"
         ]
       },
       {
@@ -52261,7 +52261,7 @@
         "stem": "Why do we have a leap year every four years ?",
         "options": [
           "The Earth gets shifted out of orbit every four years",
-          "The revolution shows down a little once every four years",
+          "The revolution slows down a little once every four years",
           "The length of a year is not an integer number of days",
           "It is a convention"
         ]
@@ -52320,7 +52320,7 @@
         "answer_src": "reviewed",
         "stem": "The main aim of watershed management strategy of India is",
         "options": [
-          "Promoting silviclture",
+          "Promoting silviculture",
           "Hill slope management",
           "Arid land management",
           "Soil conservation"
@@ -52449,7 +52449,7 @@
           "A place where animals were kept",
           "A place where intellectual debates among Buddhist mendicants took place",
           "A place where weapons were stored",
-          "A place to sleeps"
+          "A place to sleep"
         ]
       },
       {
@@ -52482,10 +52482,10 @@
         "answer_src": "reviewed",
         "stem": "Which one among the following pairs is not properly matched?",
         "options": [
-          "Megasthenes : Indicia",
-          "Ashvaghosa : Buddacharita",
+          "Megasthenes : Indica",
+          "Ashvaghosa : Buddhacharita",
           "Panini : Mahabhashya",
-          "Vishkhadatta : Mudrarakshasa"
+          "Vishakhadatta : Mudrarakshasa"
         ]
       },
       {
@@ -52534,12 +52534,12 @@
         "microTopicId": "gs/agriculture/soils",
         "answer": "b",
         "answer_src": "reviewed",
-        "stem": "Farmers are requests to mix lime with soil while farming their fields. This is because",
+        "stem": "Farmers are requested to mix lime with soil while farming their fields. This is because",
         "options": [
           "Lime is very helpful in maintaining the water content in the soil",
           "Lime decreases the acidity of soil",
           "Lime decreases the basicity of soil",
-          "High concentration of limes is necessary for the plant growth"
+          "High concentration of lime is necessary for the plant growth"
         ]
       },
       {
@@ -52570,7 +52570,7 @@
         "microTopicId": "gs/environment/forests-and-vegetation",
         "answer": "c",
         "answer_src": "reviewed",
-        "stem": "Consider the following statements :\n1. Rural forestry aims to raise the tree on community land and on privately owned land.\n2. Farm forestry encourages individual farmers to plant trees on their own farmland to meet the domestic need of the family.\nWhich of the statements given above is/are correct ?",
+        "stem": "Consider the following statements :\n1. Rural forestry aims to raise trees on community land and on privately owned land.\n2. Farm forestry encourages individual farmers to plant trees on their own farmland to meet the domestic need of the family.\nWhich of the statements given above is/are correct ?",
         "options": [
           "1 only",
           "2 only",
@@ -52588,7 +52588,7 @@
         "microTopicId": "gs/geography/places-in-india",
         "answer": "c",
         "answer_src": "reviewed",
-        "stem": "Which one among the following cities a called the ‘zero-mile centre’ of India?",
+        "stem": "Which one among the following cities is called the ‘zero-mile centre’ of India?",
         "options": [
           "Kanpur",
           "Allahabad",
@@ -52807,7 +52807,7 @@
         "stem": "Which one among the following statements is not true of the Jajmani system?",
         "options": [
           "It was a non-market exchange system",
-          "It was practised in many village and regions during the pre colonial period",
+          "It was practised in many villages and regions during the pre colonial period",
           "It was introduced under pressure from the colonial regime",
           "It was incorporated into wider networks of exchange through which agricultural products and other goods circulated"
         ]
