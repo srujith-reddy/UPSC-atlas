@@ -30,11 +30,14 @@ const KEY = { layer: 'Layer', line: 'Boundary between layers', wave: 'Wave', poi
 const rich = (t) => t.split('**').map((x, i) => (i % 2 ? <b key={i}>{x}</b> : x))
 const wide = () => window.innerWidth > 900
 
+// when something did not arrive: say what helps, with a button that does it
+const Reload = ({ late }) => <><p>{late ? 'This is taking longer than usual. If it does not open, please reload the page.' : 'The 3D animation did not load. Please reload the page.'}</p><button type="button" onClick={() => location.reload()}>Reload the page</button></>
+
 export default function WorldPage() {
-  const { world } = useParams(), [w, setW] = useState(null)
-  useEffect(() => { let gone = false; setW(null); WORLDS[world]?.().then((m) => !gone && setW({ id: world, ...m.default })); return () => { gone = true } }, [world])
+  const { world } = useParams(), [w, setW] = useState(null), [lost, setLost] = useState(false)
+  useEffect(() => { let gone = false; setW(null); setLost(false); WORLDS[world]?.().then((m) => !gone && setW({ id: world, ...m.default })).catch((e) => { console.error(e); if (!gone) setLost(true) }); return () => { gone = true } }, [world])
   if (!WORLDS[world]) return <Navigate to="/geography/volcano" replace />
-  return w?.id === world ? <World key={world} {...w} /> : <div className="geo"><section className="geo-stage" /></div>
+  return w?.id === world ? <World key={world} {...w} /> : <div className="geo"><section className="geo-stage">{lost && <div className="geo-load"><Reload /></div>}</section></div>
 }
 
 function World({ id, name, wait, steps: STEPS, build, More, kinds, film, cinema }) {
@@ -49,7 +52,9 @@ function World({ id, name, wait, steps: STEPS, build, More, kinds, film, cinema 
   const box = useRef(null), canvas = useRef(null), card = useRef(null), stage = useRef(null)
   const [params, setParams] = useSearchParams()
   const at = Math.max(1, Math.min(STEPS.length, Number(params.get('step')) || 1)) - 1
-  const [load, setLoad] = useState(0), [ready, setReady] = useState(false), [failed, setFailed] = useState(false)
+  const [load, setLoad] = useState(0), [ready, setReady] = useState(false), [failed, setFailed] = useState(false), [late, setLate] = useState(false)
+  // a picture that takes very long: say what helps
+  useEffect(() => { setLate(false); if (ready || failed) return; const t = setTimeout(() => setLate(true), 25000); return () => clearTimeout(t) }, [ready, failed])
   const [mix, setMix] = useState(['sea', 'land', 'together'])
   // in the Plate Lab the student builds the step: two plates and the way they move
   const stepOf = (i, m = mix) => { const l = STEPS[i].lab; if (!l) return STEPS[i]; const [a, b, how] = m; return { ...STEPS[i], ...l[how === 'past' ? how : `${a === 'sea' ? a : b}|${a === 'sea' ? b : a}|${how}`] } }
@@ -112,7 +117,7 @@ function World({ id, name, wait, steps: STEPS, build, More, kinds, film, cinema 
         </div>
         <p className={`geo-note${at ? '' : ' is-first'}`}><span className="is-mouse">{film ? 'Drag to turn. Right-drag to move. Scroll to zoom.' : 'Drag to turn. Scroll to zoom in.'}</span><span className="is-touch">{film ? 'Drag to turn. Two fingers to move and zoom.' : 'Drag to turn. Pinch to zoom.'}</span> Not to scale.</p>
         {bar && <PlayBar id={key_} chain={s.chain} play={play} ended={ended} pulse={pulse} onToggle={() => toggle.current()} onSeek={(v) => { setOpen(null); run(true); stage.current?.seek(v) }} onAgain={() => { read(null); stage.current?.replay() }} />}
-        <div className={`geo-load${ready ? ' is-gone' : ''}`} aria-hidden={ready}><p>{failed ? 'The 3D view could not open here. The story below still works.' : wait}</p>{!failed && <i><b style={{ transform: `scaleX(${load})` }} /></i>}</div>
+        <div className={`geo-load${ready ? ' is-gone' : ''}`} aria-hidden={ready}>{(failed || late) && !ready ? <Reload late={!failed} /> : <p>{wait}</p>}{!failed && <i><b style={{ transform: `scaleX(${load})` }} /></i>}</div>
   </>
   return (
     <div className="geo">

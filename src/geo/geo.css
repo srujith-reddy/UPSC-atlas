@@ -45,6 +45,8 @@
 .geo-marks span.is-low::before { transform: rotate(38deg); } .geo-marks span.is-low.is-left::before { transform: rotate(142deg); } .geo-marks span.is-low b { top: 12px; }
 .geo-marks b { position: absolute; left: 28px; top: -42px; padding: 6px 12px; border-radius: 10px; background: #fff; color: #101828; font: 700 14px/1.3 var(--sans); white-space: nowrap; box-shadow: 0 8px 22px -6px rgba(0, 0, 0, .6); }
 .geo-load { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 16px; padding: 30px; text-align: center; background: linear-gradient(#0c3a7a, #0b1424); font: 700 20px var(--display); transition: opacity .9s; }
+.geo-load p { max-width: 460px; } .geo-load button { min-height: 46px; padding: 0 24px; border: 0; border-radius: 99px; background: linear-gradient(180deg, #ffa24a, #f4701c); color: #1c0d02; font: 800 16px var(--display); cursor: pointer; } .geo-load button:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+@media (min-width: 901px) { .geo-stage:not(.is-film) > .geo-load:not(:only-child):has(button) { padding-left: min(480px, 40vw); } } @media (max-width: 900px) { .geo-stage > .geo-load:has(button) { align-content: start; padding-top: 130px; } }
 .geo-load.is-gone { opacity: 0; pointer-events: none; }
 .geo-load p { margin: 0; } .geo-load i { width: 220px; height: 5px; border-radius: 9px; background: rgba(255, 255, 255, .18); overflow: hidden; } .geo-load i b { display: block; height: 100%; background: var(--fire); transform-origin: 0 0; transition: transform .3s; }
 

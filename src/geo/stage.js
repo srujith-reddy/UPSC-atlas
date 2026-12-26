@@ -38,13 +38,15 @@ export async function mountStage(canvas, build, { onProgress, onReady, onLabels,
   // loading, with progress
   let asked = 0, done = 0
   const step = (p) => { asked++; return p.then((v) => { onProgress?.(++done / asked); return v }) }
-  const texture = (src, { color = false, repeat = false } = {}) => step(new Promise((ok, no) => new THREE.TextureLoader().load(src, (t) => {
+  // a file that did not arrive is asked for again before we give up
+  const patient = (get, left = 2) => get().catch((e) => { if (!left) throw e; return new Promise((r) => setTimeout(r, left > 1 ? 600 : 1800)).then(() => patient(get, left - 1)) })
+  const texture = (src, { color = false, repeat = false } = {}) => step(patient(() => new Promise((ok, no) => new THREE.TextureLoader().load(src, (t) => {
     t.colorSpace = color ? THREE.SRGBColorSpace : THREE.NoColorSpace
     t.anisotropy = Math.min(small ? 4 : 8, renderer.capabilities.getMaxAnisotropy())
     if (repeat) t.wrapS = t.wrapT = THREE.RepeatWrapping
     ok(t)
-  }, undefined, no)))
-  const binary = (src) => step(fetch(src).then((r) => { if (!r.ok) throw new Error(src); return r.arrayBuffer() }))
+  }, undefined, no))))
+  const binary = (src) => step(patient(() => fetch(src).then((r) => { if (!r.ok) throw new Error(src); return r.arrayBuffer() })))
 
   const scene = new THREE.Scene()
   const camera = new THREE.PerspectiveCamera(30, 1, 0.25, 400)
@@ -53,7 +55,7 @@ export async function mountStage(canvas, build, { onProgress, onReady, onLabels,
 
   const [noise, smoke, grain, hdr] = await Promise.all([
     texture(COMMON + 'noise.webp', { repeat: true }), texture(COMMON + 'smoke.webp'), texture(COMMON + 'detail.webp', { repeat: true }),
-    step(new RGBELoader().loadAsync(COMMON + 'sky.hdr')),
+    step(patient(() => new RGBELoader().loadAsync(COMMON + 'sky.hdr'))),
   ])
   uniforms.uNoise.value = noise; uniforms.uGrain = { value: grain }
   kit.smoke = smoke
