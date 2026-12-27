@@ -119,7 +119,7 @@ function DailyCard() {
       <span className="offer__icon"><Icon name="target" /></span>
       <span className="home-groups__body">
         <strong>Daily 10</strong>
-        <span>{done ? quitLine(done, dayNumber(today())) : score == null ? 'Ten questions a day, the same for everyone. See where you stand on today’s leaderboard.' : `You got ${score} of 10 today. A new set comes at midnight.`}</span>
+        <span>{done ? quitLine(done, dayNumber(today())) : score == null ? 'Ten questions a day, and then it roasts your score. Warning: get 0 or 1 and you will be emotionally damaged. 🔥' : `You got ${score} of 10 today. A new set comes at midnight.`}</span>
       </span>
       <span className="btn btn--primary home-groups__cta">{done ? 'Finish the set' : score == null ? 'Play today’s set' : 'See the leaderboard'}</span>
     </Link>

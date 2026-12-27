@@ -2,7 +2,7 @@
 export const NAV = [
   { to: '/prelims', label: 'Prelims', hint: 'PYQs, tests, practice games, tricks, planner', items: [
     ['/prelims/pyq', 'Previous year questions', 'GS + CSAT, tests and sub-topic sets'],
-    ['/prelims/daily', 'Daily 10', 'Ten questions a day, with a leaderboard'],
+    ['/prelims/daily', 'Daily 10', 'Ten questions a day. Then it roasts your score'],
     ['/prelims/practice', 'Practice games', 'Map games and Polity Recall'],
     ['/prelims/active-recall', 'Active Recall', 'Chapter-wise self-test'],
     ['/prelims/tricks', 'Elimination tricks', '49 tricks tested on PYQs'],

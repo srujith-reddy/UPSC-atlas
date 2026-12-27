@@ -83,7 +83,7 @@ function Shell({ date, intro, children }) {
         <p className="eyebrow"><Link to="/prelims">Prelims</Link></p>
         <h1 className="display">Daily 10</h1>
         <p className="d10-when">No. {dayNumber(date)} · {longDate(date)}</p>
-        {intro && <p className="lede">Ten questions, the same for everyone today: seven from past Prelims papers, two on the Constitution and one on the map. Your first tap is your answer.</p>}
+        {intro && <p className="lede">Ten questions, the same for everyone today: seven from past Prelims papers, two on the Constitution and one on the map. Your first tap is your answer, and your score gets roasted at the end.</p>}
       </header>
       {children}
     </div>
@@ -180,16 +180,30 @@ function Result({ date, set, ids, user, onNewDay }) {
   const mins = Math.ceil(wait / 6e4), over = today() !== date
   return (
     <>
-      <section className="d10-score">
-        <p className="d10-score__n"><strong>{right}</strong> of {SIZE}</p>
-        <ol className="d10-marks" aria-hidden>{marks.map((m, i) => <li key={i} className={m ? 'is-right' : 'is-wrong'} />)}</ol>
-        <p className="d10-roast">{line}</p>
-        <p className="d10-score__more">{streak > 1 ? `${streak} days in a row. ` : ''}{over ? 'A new set is ready.' : `Next set in ${mins >= 60 ? `${Math.floor(mins / 60)} h ` : ''}${mins % 60} min.`}</p>
+      <section className="d10-score" aria-label="Your result">
+        <div className="d10-score__top">
+          <Ring right={right} />
+          <div>
+            <p className="d10-score__k">Your result</p>
+            <p className="d10-roast">{line}</p>
+          </div>
+        </div>
+        <dl className="d10-stats">
+          <div><dt>Correct</dt><dd>{right}</dd></div>
+          <div><dt>Wrong</dt><dd>{SIZE - right}</dd></div>
+          <div><dt>Streak</dt><dd>{streak} <small>{streak === 1 ? 'day' : 'days'}</small></dd></div>
+          <div><dt>Next set</dt><dd>{over ? 'Ready' : <>{mins >= 60 && <>{Math.floor(mins / 60)} <small>h</small> </>}{mins % 60} <small>min</small></>}</dd></div>
+        </dl>
+        {now?.ids === ids && (
+          <ul className="d10-areas" aria-label="Result by subject">
+            {set.map((q, i) => <li key={q.id}><Tick ok={marks[i]} />{q.type === 'pyq' ? q.q.subject : q.tag}</li>)}
+          </ul>
+        )}
         <div className="d10-score__acts">
           {over && <button type="button" className="btn btn--primary" onClick={onNewDay}>Play today’s set</button>}
           <button type="button" className={over ? 'btn' : 'btn btn--primary'} onClick={share}>Share result</button>
+          {copied && <span className="d10-note" role="status">{copied}</span>}
         </div>
-        {copied && <p className="d10-note" role="status">{copied}</p>}
       </section>
 
       <Board date={date} user={user} refresh={sent} />
@@ -204,12 +218,31 @@ function Result({ date, set, ids, user, onNewDay }) {
   )
 }
 
+function Ring({ right }) {
+  return (
+    <div className="d10-ring" role="img" aria-label={`${right} of ${SIZE} correct`}>
+      <svg viewBox="0 0 100 100" aria-hidden>
+        <circle cx="50" cy="50" r="44" />
+        {right > 0 && <circle className="is-on" cx="50" cy="50" r="44" pathLength="100" strokeDasharray={`${right * (100 / SIZE)} 100`} transform="rotate(-90 50 50)" />}
+      </svg>
+      <p aria-hidden><strong>{right}</strong><small>of {SIZE}</small></p>
+    </div>
+  )
+}
+
+const Tick = ({ ok }) => (
+  <span className={`d10-tick ${ok ? 'is-right' : 'is-wrong'}`}>
+    <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden><path d={ok ? 'M3.5 8.5l3 3 6-7' : 'M4.5 4.5l7 7m0-7-7 7'} fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg>
+    <span className="sr-only">{ok ? 'Right' : 'Wrong'}</span>
+  </span>
+)
+
 function Review({ q, n, pick }) {
   const [open, setOpen] = useState(false)
   const line = q.type === 'pyq' ? q.q.stem.replace(/\s+/g, ' ') : [q.prompt, q.statement].filter(Boolean).join(' ')
   return (
     <details onToggle={(e) => setOpen(e.currentTarget.open)}>
-      <summary><span className={`d10-tick ${pick === q.right ? 'is-right' : 'is-wrong'}`}>{pick === q.right ? '✓' : '✗'}<span className="sr-only">{pick === q.right ? 'Right' : 'Wrong'}</span></span><span className="d10-review__q">{n}. {line}</span></summary>
+      <summary><Tick ok={pick === q.right} /><span className="d10-review__q">{n}. {line}</span></summary>
       {open && <Card q={q} pick={pick} onPick={() => {}} />}
     </details>
   )

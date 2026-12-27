@@ -5,8 +5,8 @@ import { CoverageBar, sumCoverage, useCoverage } from './coverage.jsx'
 
 const PRACTICE = [
   { to: '/prelims/daily', cov: 'daily:', icon: 'target', title: 'Daily 10',
-    text: 'Ten questions a day, the same for everyone: past Prelims questions, the Constitution and the map, with a leaderboard.',
-    tags: ['New set at midnight', 'Leaderboard'] },
+    text: 'Ten questions a day, the same for everyone: past Prelims questions, the Constitution and the map. Warning: it roasts your score, and 0 or 1 will hurt.',
+    tags: ['New set at midnight', 'Leaderboard', 'Roasts included 🔥'] },
   { to: '/essentials/maps/india/practice', cov: 'map:india:', icon: 'map', title: 'Map practice · India',
     text: 'National parks, tiger reserves, rivers, passes, ranges, dams, power plants, crops and more, on their real boundaries.',
     tags: ['Identify', 'Type it', 'Locate', 'Which state'] },
