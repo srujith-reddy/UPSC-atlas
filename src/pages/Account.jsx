@@ -1,3 +1,4 @@
+import logo from '../logo.svg'
 import { useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useAccount } from '../AccountContext.jsx'
@@ -18,17 +19,22 @@ export default function Account() {
 }
 
 // Sign-in, sign-up and password screens: a brand panel beside the form.
-export function AuthShell({ children }) {
+// pitch: what the left side says; the study groups page brings its own
+const PITCH = {
+  eyebrow: 'UPSCAtlas account',
+  title: 'Your preparation, saved and in sync.',
+  points: ['PYQ practice answers on every device', 'History of every timed test', 'Free. Only your name and email'],
+}
+
+export function AuthShell({ children, pitch = PITCH }) {
   return (
     <div className="auth">
       <aside className="auth__brand" aria-hidden>
-        <span className="auth__mark"><svg viewBox="0 0 32 32" width="18" height="18"><path d="M7 24 L16 7 L25 24 Z" fill="currentColor" /></svg></span>
-        <p className="auth__eyebrow">UPSCAtlas account</p>
-        <h2 className="auth__pitch">Your preparation, saved and in sync.</h2>
+        <span className="auth__mark"><img src={logo} width="36" height="36" alt="" /></span>
+        <p className="auth__eyebrow">{pitch.eyebrow}</p>
+        <h2 className="auth__pitch">{pitch.title}</h2>
         <ul className="auth__points">
-          <li><Check />PYQ practice answers on every device</li>
-          <li><Check />History of every timed test</li>
-          <li><Check />Free. Only your name and email</li>
+          {pitch.points.map((p) => <li key={p}><Check />{p}</li>)}
         </ul>
         <img className="auth__art" src="/art/essentials-world.svg" alt="" />
       </aside>

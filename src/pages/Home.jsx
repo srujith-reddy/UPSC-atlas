@@ -1,5 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
+import { today } from '../daily/day.js'
+import { readDaily } from '../daily/store.js'
 import { readRecents } from '../recents.js'
 import { startTour } from '../tour/Tour.jsx'
 import Icon from '../icons.jsx'
@@ -106,6 +108,20 @@ function Resume() {
   )
 }
 
+function DailyCard() {
+  const [score] = useState(() => readDaily().days[today()])
+  return (
+    <Link to="/prelims/daily" className="home-groups">
+      <span className="offer__icon"><Icon name="target" /></span>
+      <span className="home-groups__body">
+        <strong>Daily 10</strong>
+        <span>{score == null ? 'Ten questions a day, the same for everyone. See where you stand on today’s leaderboard.' : `You got ${score} of 10 today. A new set comes at midnight.`}</span>
+      </span>
+      <span className="btn btn--primary home-groups__cta">{score == null ? 'Play today’s set' : 'See the leaderboard'}</span>
+    </Link>
+  )
+}
+
 export default function Home() {
   return (
     <div className="page home">
@@ -135,6 +151,8 @@ export default function Home() {
       </section>
 
       <Resume />
+
+      <DailyCard />
 
       <Link to="/groups" className="home-groups">
         <span className="home-groups__new">New</span>

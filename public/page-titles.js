@@ -25,6 +25,7 @@
     '/about': 'About',
     '/mains': 'Mains PYQs 2011–2026',
     '/essentials': 'Essentials',
+    '/prelims/daily': 'Daily 10: Ten UPSC Prelims Questions a Day',
     '/prelims/practice': 'Practice',
     '/prelims/practice/polity': 'Polity Recall',
     '/essentials/maps': 'Atlas',

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<defs>
+<linearGradient id="r" x1="10" y1="0" x2="54" y2="64" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#d6fbec"/><stop offset="0.2" stop-color="#5fd6a9"/><stop offset="0.5" stop-color="#0d7455"/><stop offset="0.78" stop-color="#043526"/><stop offset="1" stop-color="#3fbd90"/></linearGradient>
+<linearGradient id="i" x1="10" y1="2" x2="54" y2="62" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#054c38"/><stop offset="0.55" stop-color="#2aa57d"/><stop offset="1" stop-color="#b6f4dc"/></linearGradient>
+<linearGradient id="f" x1="8" y1="2" x2="56" y2="62" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3ecb9b"/><stop offset="0.18" stop-color="#1fae80"/><stop offset="0.34" stop-color="#8aebc7"/><stop offset="0.44" stop-color="#37c896"/><stop offset="0.68" stop-color="#0d8a66"/><stop offset="0.86" stop-color="#076a4e"/><stop offset="1" stop-color="#159370"/></linearGradient>
+<linearGradient id="a" x1="14" y1="48" x2="32" y2="12" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#08231a"/><stop offset="0.6" stop-color="#174536"/><stop offset="1" stop-color="#4b8a75"/></linearGradient>
+<linearGradient id="b" x1="34" y1="12" x2="48" y2="49" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0a2219"/><stop offset="1" stop-color="#010705"/></linearGradient>
+<clipPath id="c"><rect x="3" y="3" width="58" height="58" rx="15.2"/></clipPath>
+</defs>
+<rect width="64" height="64" rx="18" fill="url(#r)"/>
+<rect x="2" y="2" width="60" height="60" rx="16.2" fill="url(#i)"/>
+<rect x="3" y="3" width="58" height="58" rx="15.2" fill="url(#f)"/>
+<g clip-path="url(#c)" stroke-width=".35"><path d="M3 17.2h58M3 9.8h58M3 26.2h58M3 12.7h58M3 7.7h58M3 26.5h58M3 55.4h58M3 48.8h58M3 46.8h58M3 16.4h58M3 34.1h58M3 19.5h58M3 13.7h58M3 9.9h58M3 16.0h58M3 55.9h58M3 50.4h58M3 49.2h58M3 48.8h58M3 14.8h58M3 21.4h58M3 39.1h58M3 45.0h58M3 51.9h58M3 53.3h58M3 8.9h58" stroke="#fff" stroke-opacity=".1"/><path d="M3 37.9h58M3 41.6h58M3 32.3h58M3 14.0h58M3 30.5h58M3 9.0h58M3 56.3h58M3 52.5h58M3 34.7h58M3 20.8h58M3 54.9h58M3 36.1h58M3 53.4h58M3 51.5h58M3 32.5h58M3 27.2h58M3 37.5h58M3 28.1h58M3 13.0h58M3 21.1h58M3 49.5h58M3 6.4h58M3 6.6h58M3 39.1h58M3 19.7h58M3 33.9h58" stroke="#00241a" stroke-opacity=".1"/></g>
+<path d="M12.5 50.2 32 12.7 51.5 50.2Z" fill="#c4f8e4" fill-opacity=".6"/>
+<path d="M12.5 49 32 11.5V49Z" fill="url(#a)"/>
+<path d="M51.5 49 32 11.5V49Z" fill="url(#b)"/>
+<path d="M14.6 45.8 31.5 13.3" stroke="#b9f3dc" stroke-opacity=".75" stroke-width=".9"/>
+</svg>

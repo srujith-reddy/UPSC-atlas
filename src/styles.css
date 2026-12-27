@@ -59,10 +59,11 @@
 .focus-switch:hover { color: var(--text); border-color: var(--text-3); }
 .focus-switch:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 2px; }
 .focus-switch.is-on { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 55%, var(--line-2)); background: color-mix(in srgb, var(--accent) 12%, var(--surface)); }
-@media (max-width: 640px) { .focus-switch { width: 36px; padding: 0; justify-content: center; } .focus-switch__t { display: none; } }
-@media (max-width: 440px) { .focus-switch { width: 32px; height: 32px; } }
-@media (max-width: 370px) { .focus-switch, .theme-switch { width: 29px; height: 29px; border-radius: 8px; } }
-html[data-focus="on"] :is(.tp-bar, .tl__bar, .mh-bar, .mh-tools, .mh-chips, .env-bar, .env-tools) { display: none !important; }
+.focus-switch.is-on { position: fixed; left: 14px; bottom: calc(30px + env(safe-area-inset-bottom)); z-index: 60; margin: 0; border-radius: 999px; background: var(--surface); box-shadow: 0 4px 16px rgb(0 0 0 / 0.22); }
+@media (max-width: 640px) { .focus-switch.is-on { bottom: calc(92px + env(safe-area-inset-bottom)); } .focus-switch:not(.is-on) { width: 36px; padding: 0; justify-content: center; } .focus-switch:not(.is-on) .focus-switch__t { display: none; } }
+@media (max-width: 440px) { .focus-switch:not(.is-on) { width: 32px; height: 32px; } }
+@media (max-width: 370px) { .focus-switch:not(.is-on), .theme-switch { width: 29px; height: 29px; border-radius: 8px; } }
+html[data-focus="on"] :is(.topbar, .tp-bar, .tl__bar, .mh-bar, .mh-tools, .mh-chips, .env-bar, .env-tools) { display: none !important; }
 /* colours that change with the theme (generated from the dark originals) */
 :root {
   --k1: rgba(7, 9, 13, 0.82);
@@ -316,11 +317,9 @@ button { font: inherit; color: inherit; cursor: pointer; }
 }
 .topbar.is-clear::before { opacity: 0; }
 .brand { display: flex; align-items: center; gap: 10px; justify-self: start; font-weight: 700; font-size: 16px; letter-spacing: -0.02em; }
-.brand__mark {
-  display: grid; place-items: center; width: 30px; height: 30px; border-radius: 9px;
-  background: linear-gradient(140deg, #34d399, #0d9488); color: #04110c;
-  box-shadow: 0 0 18px -4px rgba(52, 211, 153, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.35);
-}
+/* the logo is src/logo.svg; public/favicon.* are made from it */
+.brand__mark { flex: none; width: 30px; height: 30px; border-radius: 28%; box-shadow: 0 0 18px -4px rgba(52, 211, 153, 0.55); }
+.brand__mark img, .auth__mark img { display: block; width: 100%; height: 100%; }
 .brand__tag {
   font: 500 10px/1 var(--label); letter-spacing: 0.12em; color: var(--text-3);
   border: 1px solid var(--line-2); border-radius: 6px; padding: 4px 6px;
@@ -2034,7 +2033,7 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
     linear-gradient(160deg, var(--k92), var(--k93));
   border-right: 1px solid var(--line);
 }
-.auth__mark { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 10px; color: var(--on-accent); background: var(--accent-solid); box-shadow: 0 8px 24px -6px rgba(16, 185, 129, 0.6); }
+.auth__mark { flex: none; width: 36px; height: 36px; border-radius: 28%; box-shadow: 0 8px 24px -6px rgba(16, 185, 129, 0.6); }
 .auth__eyebrow { margin: 10px 0 0; color: var(--accent-2); font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
 .auth__pitch { margin: 0; font-size: clamp(24px, 2.6vw, 30px); line-height: 1.2; letter-spacing: -0.02em; }
 .auth__points { display: grid; gap: 10px; margin: 8px 0 0; padding: 0; list-style: none; color: var(--text-2); font-size: 14px; }
@@ -2211,6 +2210,25 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
 @media (max-width: 1240px) { .topbar .topnav__tools > .coffee-link { width: 36px; padding: 0; } .topnav__tools > .coffee-link span { display: none; } }
 @media (max-width: 800px) { .topbar .topnav__tools > .coffee-link { display: none; } }
 @media (max-width: 720px) { .mnav__coffee { height: 46px; margin: 8px 2px 2px; font-size: 15px; } }
+
+/* the bar's parts are small and light beside the page; on phones they stay finger-sized */
+@media (min-width: 721px) {
+  .topbar .brand { gap: 8px; font-size: 15px; }
+  .topbar .brand__mark { width: 28px; height: 28px; }
+  .topnav__links { gap: 1px; padding: 3px; }
+  .topnav__links .topnav__link { padding: 4px 11px; font-size: 13px; }
+  .topnav__chev { display: none; }
+  .topnav__tools { gap: 6px; }
+  .topbar :is(.theme-switch, .menu-switch) { width: 30px; height: 30px; }
+  .topbar :is(.theme-switch, .focus-switch, .coffee-link) svg { width: 15px; height: 15px; }
+  .topbar .focus-switch { height: 30px; font-size: 12.5px; }
+  .topbar .coffee-link { height: 30px; padding: 0 11px; gap: 6px; font-size: 12.5px; }
+  .topnav .topnav__account { height: 30px; padding: 0 12px; font-size: 12.5px; }
+  .topnav .topnav__account.is-user { padding: 0 11px 0 4px; gap: 6px; }
+  .topnav__avatar { width: 22px; height: 22px; font-size: 11px; }
+}
+@media (min-width: 721px) and (max-width: 1240px) { .topbar .topnav__tools > .coffee-link { width: 30px; } }
+@media (min-width: 721px) and (max-width: 1060px) { .topbar .focus-switch { width: 30px; } }
 
 /* ---------- phones: the main links move into a menu, so the bar never overlaps or spills */
 .menu-switch, .mnav, .mnav__scrim { display: none; }
@@ -2795,7 +2813,7 @@ a.tool-card:hover .tool-card__go { color: var(--accent-2); transform: translateX
   color: var(--text-3); font-size: 14px; }
 
 /* ------------------------------------------------------------------ practice: hub and Essentials banner */
-.practice-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-bottom: 40px; }
+.practice-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 40px; }
 .practice-card { position: relative; display: flex; flex-direction: column; gap: 10px; padding: 22px; border-radius: var(--radius);
   border: 1px solid var(--line); background: var(--bg-2); color: var(--text); overflow: hidden; transition: border-color 0.2s, transform 0.2s; }
 .practice-card::before { content: ''; position: absolute; inset: 0 0 auto; height: 3px; background: linear-gradient(90deg, var(--accent), transparent); opacity: 0.7; }

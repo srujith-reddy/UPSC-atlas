@@ -59,6 +59,7 @@ const PAGES = [
   ['/geography/volcano-types', 'Shield, composite, cinder cone, lava dome, caldera and fissure volcanoes in 3D for UPSC: how lava flows, what each one builds and examples.', 0.9],
   ['/geography/magma-bodies', 'Batholith, dyke, sill, laccolith, lopolith and phacolith in 3D for UPSC: how each one forms and how it reaches the surface, with examples.', 0.9],
   ['/essentials/defence', 'Defence technology for UPSC Prelims: missiles, aircraft, drones, stealth, warships, exercises and arms control, with every PYQ and 2024–26 current affairs.', 0.9],
+  ['/prelims/daily', 'Daily 10 for UPSC Prelims: ten questions a day, the same for everyone. Seven past Prelims questions, two on the Constitution and one on the map, with explanations and a leaderboard.', 0.8],
   ['/prelims/practice', 'Short, timed practice rounds for UPSC: map games for India and the World and Polity Recall for Articles, Amendments, Parts and Schedules.', 0.7],
   ['/prelims/practice/polity', 'Polity Recall for UPSC: a game covering every Article, all 107 Amendments, the Parts, the Schedules and the Preamble.', 0.7],
   ['/mains', 'UPSC Mains GS PYQs 2011–2026: every question by syllabus pointer, micro-theme, year, theme and subject.', 0.8],

@@ -33,12 +33,26 @@ export function recordRound(game, correct, total, points) {
   a.answered = (a.answered || 0) + total
   a.points = (a.points || 0) + Math.max(0, points)
   write(a)
-  signedIn().then((uid) => {
-    if (!uid) return
-    return supabase.from('practice_rounds').insert({
+  sendRound(game, correct, total, points)
+}
+
+// the same round to the signed-in user's account only; true once it is saved there
+export function sendRound(game, correct, total, points) {
+  return signedIn().then(async (uid) => {
+    if (!uid) return false
+    const { error } = await supabase.from('practice_rounds').insert({
       game: String(game || 'practice').slice(0, 120), correct, total, points: Math.min(total * 100, Math.max(0, Math.round(points))),
     })
-  }).catch(() => { /* kept locally */ })
+    return !error
+  }).catch(() => false) // kept locally
+}
+
+// one day's Daily 10 scores: everyone, or the members of a study group
+export async function loadDailyBoard(day, group) {
+  if (!supabase) return null
+  const { data, error } = await supabase.rpc('daily_board', { p_day: day, gid: group })
+  if (error) throw error
+  return data
 }
 
 export function isRecallSeen(id) { return Boolean(read().recallSeen?.[id]) }

@@ -22,8 +22,8 @@ const total = (c) => c.pyq + c.recall + c.practice
 function readHide() {
   try { return JSON.parse(localStorage.getItem(HIDE_KEY)) || null } catch { return null }
 }
-// never interrupt a timed test, a game in progress, or the sign-in page itself
-const quietPath = (path) => path.startsWith('/prelims/pyq/test') || path.startsWith('/account') || /\/(game|practice)(\/|$)/.test(path)
+// never interrupt a timed test, a game in progress, Daily 10 (its board asks by itself), or the sign-in page
+const quietPath = (path) => path.startsWith('/prelims/pyq/test') || path.startsWith('/prelims/daily') || path.startsWith('/account') || /\/(game|practice)(\/|$)/.test(path)
 
 export default function SignupNudge() {
   const { user, loading } = useAccount()

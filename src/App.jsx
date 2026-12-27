@@ -12,7 +12,8 @@ import { useAccount } from './AccountContext.jsx'
 import { joinLiveVisitors } from './liveVisitors.js'
 import MessageBar from './MessageBar.jsx'
 import SupportPopup from './SupportPopup.jsx'
-import { COFFEE_URL, coffeeClicked } from './support.js'
+import logo from './logo.svg'
+import { COFFEE_URL, coffeeClicked, useQuiet } from './support.js'
 import Icon from './icons.jsx'
 import SignupNudge from './SignupNudge.jsx'
 import SiteFooter from './SiteFooter.jsx'
@@ -27,7 +28,7 @@ import { Page } from './pageLoaders.js'
 import { recordPage } from './recents.js'
 
 const {
-  Pyq, ActiveRecall, Tricks, PrelimsAnalysis, CsatGuide, CsatLesson, CsatFacts, Planner, Syllabus, PracticeHub, PolityPractice, MainsPage,
+  Pyq, ActiveRecall, Tricks, PrelimsAnalysis, CsatGuide, CsatLesson, CsatFacts, Planner, Syllabus, PracticeHub, PolityPractice, DailyPage, MainsPage,
   MapPractice, MapsPage, TimelinePage, EnvTimeline, ModernTimeline, DefencePage, EconomyPage, PolityPage, GeoHome, GeoWorld, LookalikesPage, NotesPage, GroupsPage, Account, About,
 } = Page
 
@@ -61,14 +62,28 @@ export default function App() {
   const notes = pathname === '/notes' || pathname.startsWith('/notes/')
   const fullBleed = pathname.startsWith('/essentials/maps') || pathname.startsWith('/essentials/timeline') || pathname.startsWith('/essentials/environment') || pathname.startsWith('/essentials/modern-history') || pathname.startsWith('/prelims/active-recall/')
   const geo = pathname.startsWith('/geography/') // full width, but it scrolls
-  // Focus mode: the timelines can hide their own top bars to give the reading area more room.
+  // Focus mode: a timeline fills the whole screen, without the site's bar, its own bars or the browser's.
+  // Where a browser has no full screen (iPhone), it still fills the page.
   // Every section opens in normal mode; focus lasts only while you stay in the section where you turned it on.
   const focusPage = FOCUS_PAGES.find((p) => pathname.startsWith(p))
   const focusable = !!focusPage
   const [focus, setFocus] = useState(false)
   useEffect(() => { setFocus(false) }, [focusPage])
   useEffect(() => { try { localStorage.removeItem('upscatlas.focus') } catch { /* private mode */ } }, [])
-  const toggleFocus = () => setFocus((on) => !on)
+  const toggleFocus = () => {
+    if (!focus) document.documentElement.requestFullscreen?.().catch(() => {}) // asked here: it needs the click itself
+    setFocus(!focus)
+  }
+  useQuiet(focus) // no support card over the timeline
+  useEffect(() => {
+    if (!focus) return
+    const onChange = () => { if (!document.fullscreenElement) setFocus(false) } // Esc, or the phone's Back
+    document.addEventListener('fullscreenchange', onChange)
+    return () => {
+      document.removeEventListener('fullscreenchange', onChange)
+      if (document.fullscreenElement) document.exitFullscreen().catch(() => {})
+    }
+  }, [focus])
   // phones: the main links sit in a menu; it closes on every page change and on Escape
   const [menu, setMenu] = useState(false)
   const [shutMenu, setShutMenu] = useState(null)
@@ -100,7 +115,7 @@ export default function App() {
       <header className={`topbar${pathname === '/' && atTop && !menu ? ' is-clear' : ''}`}>
         <NavLink to="/" className="brand">
           <span className="brand__mark" aria-hidden>
-            <svg viewBox="0 0 32 32" width="22" height="22"><path d="M7 24 L16 7 L25 24 Z" fill="currentColor" /></svg>
+            <img src={logo} width="30" height="30" alt="" />
           </span>
           <span className="brand__name">UPSCAtlas</span>
         </NavLink>
@@ -129,7 +144,7 @@ export default function App() {
           ))}
           </div>
           <div className="topnav__tools">
-          {focusable && <FocusButton on={focus} toggle={toggleFocus} />}
+          {focusable && !focus && <FocusButton on={false} toggle={toggleFocus} />}
           <a className="coffee-link" href={COFFEE_URL} target="_blank" rel="noopener noreferrer" onClick={coffeeClicked} aria-label="Buy me a coffee" title="Buy me a coffee">
             <Icon name="coffee" size={17} /><span>Buy me a coffee</span>
           </a>
@@ -147,6 +162,7 @@ export default function App() {
         {menu && <PhoneMenu pathname={live.location.pathname} search={search} user={user} close={() => setMenu(false)} />}
       </header>
       {menu && <button type="button" className="mnav__scrim" aria-label="Close menu" onClick={() => setMenu(false)} />}
+      {focusable && focus && <FocusButton on toggle={toggleFocus} />}
       <CommandBar />
       <SupportPopup />
       <SignupNudge />
@@ -217,6 +233,7 @@ const Pages = memo(function Pages({ shown, plain }) {
           <Route path="/about" element={<About />} />
           <Route path="/mains" element={<MainsPage />} />
           <Route path="/essentials" element={<Essentials />} />
+          <Route path="/prelims/daily" element={<DailyPage />} />
           <Route path="/prelims/practice" element={<PracticeHub />} />
           <Route path="/prelims/practice/polity" element={<PolityPractice />} />
           <Route path="/essentials/practice" element={<Navigate to="/prelims/practice" replace />} />
@@ -297,7 +314,7 @@ const FOCUS_PAGES = ['/essentials/timeline', '/essentials/modern-history', '/ess
 function FocusButton({ on, toggle }) {
   return (
     <button type="button" className={`focus-switch${on ? ' is-on' : ''}`} onClick={toggle} aria-pressed={on}
-      title={on ? 'Show the page’s top bar again' : 'Focus mode: hide the top bar for more reading space'}>
+      title={on ? 'Leave the whole screen · Esc' : 'Focus mode: the timeline fills the whole screen'}>
       <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
         {on
           ? <path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5" />

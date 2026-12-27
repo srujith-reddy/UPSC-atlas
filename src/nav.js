@@ -2,6 +2,7 @@
 export const NAV = [
   { to: '/prelims', label: 'Prelims', hint: 'PYQs, tests, practice games, tricks, planner', items: [
     ['/prelims/pyq', 'Previous year questions', 'GS + CSAT, tests and sub-topic sets'],
+    ['/prelims/daily', 'Daily 10', 'Ten questions a day, with a leaderboard'],
     ['/prelims/practice', 'Practice games', 'Map games and Polity Recall'],
     ['/prelims/active-recall', 'Active Recall', 'Chapter-wise self-test'],
     ['/prelims/tricks', 'Elimination tricks', '49 tricks tested on PYQs'],
@@ -53,6 +54,7 @@ export const CSAT_LESSONS = [
 // other words people type for a page
 const WORDS = {
   '/prelims/pyq': 'pyq pyqs previous year papers test mock quiz question bank gs csat',
+  '/prelims/daily': 'daily quiz today ten questions challenge streak leaderboard',
   '/prelims/practice': 'game games map polity quiz play',
   '/prelims/active-recall': 'recall revision flashcards questions chapter polity geography history environment',
   '/prelims/tricks': 'elimination guess guessing tricks logic',

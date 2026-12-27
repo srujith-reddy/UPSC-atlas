@@ -4,6 +4,9 @@ import { POLITY_MODULES } from '../data/polity-bank.js'
 import { CoverageBar, sumCoverage, useCoverage } from './coverage.jsx'
 
 const PRACTICE = [
+  { to: '/prelims/daily', cov: 'daily:', icon: 'target', title: 'Daily 10',
+    text: 'Ten questions a day, the same for everyone: past Prelims questions, the Constitution and the map, with a leaderboard.',
+    tags: ['New set at midnight', 'Leaderboard'] },
   { to: '/essentials/maps/india/practice', cov: 'map:india:', icon: 'map', title: 'Map practice · India',
     text: 'National parks, tiger reserves, rivers, passes, ranges, dams, power plants, crops and more, on their real boundaries.',
     tags: ['Identify', 'Type it', 'Locate', 'Which state'] },

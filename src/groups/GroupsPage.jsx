@@ -1,15 +1,16 @@
-import { useCallback, useEffect, useMemo, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { useAccount } from '../AccountContext.jsx'
 import { AccountForm, AuthShell } from '../pages/Account.jsx'
 import * as api from './api.js'
 import { ConsistencyMeter, Heatmap, Legend, fmtTime, summarise, toDays } from '../activity/ActivityCalendar.jsx'
+import Icon from '../icons.jsx'
 import './groups.css'
 
 // Study groups: private groups of students who see each other's progress and share updates and resources.
 // /groups lists your groups and lets you make or join one; /groups/:id is a group; /groups/join/:code an invite.
 
-const PRIVACY = 'Members see your first name and initial and your progress totals: PYQs answered, timed tests, Practice points, Active Recall questions and planner topics. Nobody outside the group can see the group or anything in it.'
+const PRIVACY = 'Members see your first name and initial and your progress totals: PYQs answered, timed tests, Practice points, Active Recall questions and planner topics. Other students can’t see the group. The site admin can see the group’s name and its members’ names.'
 
 export default function GroupsPage({ view }) {
   const { user, loading, configured } = useAccount()
@@ -23,15 +24,20 @@ export default function GroupsPage({ view }) {
   return <div className="page grp">{body}</div>
 }
 
+const PITCH = {
+  eyebrow: 'UPSCAtlas groups',
+  title: 'Prepare together, not alone.',
+  points: ['See each other’s weekly progress', 'Share notes, links and updates', 'Invite friends with one link'],
+}
+
 function SignInFirst({ view }) {
   return (
     <>
       <header className="grp-hero">
-        <p className="grp-eyebrow">Study groups</p>
-        <h1>{view === 'join' ? 'You have been invited to a study group' : 'Prepare together, in private groups'}</h1>
-        <p>Sign in or create a free account to {view === 'join' ? 'see the group and join it' : 'make a group, invite friends with a link, track each other’s progress and share resources'}.</p>
+        <h1>{view === 'join' ? 'You have been invited to a study group' : 'Study groups'}</h1>
+        <p>Sign in or create a free account to {view === 'join' ? 'see the group and join it' : 'start a group or join one'}.</p>
       </header>
-      <AuthShell><AccountForm /></AuthShell>
+      <AuthShell pitch={PITCH}><AccountForm /></AuthShell>
     </>
   )
 }
@@ -50,27 +56,30 @@ function MyGroups() {
   return (
     <>
       <header className="grp-hero">
-        <p className="grp-eyebrow">Study groups</p>
-        <h1>Prepare together</h1>
-        <p>Make a private group for your study circle. See who is keeping up, post what you finished today and share notes and links.</p>
+        <h1>Study groups</h1>
+        <p>Private groups for your study circle. See everyone’s progress, post what you finished and share notes and links.</p>
       </header>
       {error && <p className="auth__msg auth__msg--error" role="alert">{error}</p>}
       <div className="grp-home">
         <section className="grp-panel" aria-labelledby="grp-mine">
-          <h2 id="grp-mine">Your groups</h2>
+          <div className="grp-board__bar">
+            <h2 id="grp-mine">Your groups</h2>
+            {groups?.length > 0 && <small className="grp-muted">{groups.length} of 10</small>}
+          </div>
           {!groups ? <p className="grp-muted" role="status"><span className="acct-spinner" aria-hidden /> Loading…</p>
-            : !groups.length ? <p className="grp-muted">You are not in a group yet. Make one, or join with an invite code from a friend.</p>
+            : !groups.length ? <Empty title="No groups yet">Create one for your study circle, or join with an invite code from a friend.</Empty>
             : (
               <ul className="grp-list">
                 {groups.map((g) => (
                   <li key={g.id}>
                     <Link to={`/groups/${g.id}`} className="grp-item">
-                      <span className="grp-item__mark" aria-hidden>{initials(g.name)}</span>
+                      <span className="grp-mark" aria-hidden>{initials(g.name)}</span>
                       <span className="grp-item__body">
                         <strong>{g.name}</strong>
-                        <small>{plural(g.members, 'member')}{g.role === 'owner' ? ' · you own it' : ''}{g.last_post ? ` · last post ${ago(g.last_post)}` : ''}</small>
+                        <small>{plural(g.members, 'member')}{g.last_post ? ` · last post ${ago(g.last_post)}` : ''}</small>
                       </span>
-                      <span aria-hidden className="grp-item__go">→</span>
+                      {g.role === 'owner' ? <span className="grp-tag">Owner</span> : <span />}
+                      <span className="grp-item__go"><Icon name="arrow" size={18} /></span>
                     </Link>
                   </li>
                 ))}
@@ -82,7 +91,7 @@ function MyGroups() {
           <JoinForm />
         </div>
       </div>
-      <p className="grp-fine">{PRIVACY} A group holds up to 50 members; you can be in up to 10 groups.</p>
+      <p className="grp-fine grp-fine--foot"><Icon name="lock" size={16} /><span>{PRIVACY} A group holds up to 50 members; you can be in up to 10 groups.</span></p>
     </>
   )
 }
@@ -90,23 +99,44 @@ function MyGroups() {
 function CreateForm({ onDone }) {
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState('')
-  async function submit(e) {
+  const form = useRef(null)
+  const notice = useRef(null)
+  // the notice comes first; the group is made only after "Create group" there
+  function ask(e) {
     e.preventDefault()
-    const f = new FormData(e.currentTarget)
-    setBusy(true); setError('')
+    setError('')
+    notice.current.showModal()
+  }
+  async function create() {
+    notice.current.close()
+    const f = new FormData(form.current)
+    setBusy(true)
     try { onDone(await api.createGroup(String(f.get('name')).trim(), String(f.get('about') || '').trim())) } catch (x) { setError(x.message); setBusy(false) }
   }
   return (
     <section className="grp-panel">
-      <h2>Make a group</h2>
-      <form className="grp-form" onSubmit={submit}>
+      <h2>Create a group</h2>
+      <form ref={form} className="grp-form" onSubmit={ask}>
         <label className="field"><span className="field__label">Group name</span>
           <input name="name" required minLength={2} maxLength={60} placeholder="e.g. Prelims 2027 · Hyderabad" /></label>
         <label className="field"><span className="field__label">About <em>optional</em></span>
           <input name="about" maxLength={300} placeholder="e.g. 2 PYQ sets a day, weekly test on Sunday" /></label>
         {error && <p className="auth__msg auth__msg--error" role="alert">{error}</p>}
-        <button className="btn btn--primary" disabled={busy}>{busy ? 'Making…' : 'Make group'}</button>
+        <button className="btn btn--primary" disabled={busy}>{busy ? 'Creating…' : 'Create group'}</button>
       </form>
+      <dialog ref={notice} className="grp-notice" aria-labelledby="grp-notice-title" onClick={(e) => { if (e.target === e.currentTarget) e.currentTarget.close() }}>
+        <div className="grp-notice__in">
+          <h2 id="grp-notice-title">Before you create a group</h2>
+          <dl>
+            <div><dt><Icon name="users" size={18} />The site admin can see</dt><dd>The group’s name and its members’ names.</dd></div>
+            <div><dt><Icon name="lock" size={18} />Not on the admin’s list</dt><dd>Your posts, shared links, email addresses and study progress.</dd></div>
+          </dl>
+          <div className="grp-actions">
+            <button type="button" className="btn btn--primary" onClick={create}>Create group</button>
+            <button type="button" className="btn" onClick={() => notice.current.close()}>Go back</button>
+          </div>
+        </div>
+      </dialog>
     </section>
   )
 }
@@ -163,10 +193,11 @@ function Join() {
           </>
         ) : (
           <>
-            <p className="grp-eyebrow">Study group invite</p>
+            <span className="grp-mark grp-mark--lg" aria-hidden>{initials(group.name)}</span>
+            <p className="grp-muted">You are invited to join</p>
             <h1>{group.name}</h1>
             {group.about && <p className="grp-about">{group.about}</p>}
-            <p className="grp-muted">{plural(group.members, 'member')}</p>
+            <p className="grp-meta"><span><Icon name="users" size={16} />{plural(group.members, 'member')}</span><span><Icon name="lock" size={16} />Private group</span></p>
             {group.is_member ? <Link className="btn btn--primary" to={`/groups/${group.id}`}>Open the group</Link> : (
               <>
                 <p className="grp-consent">{PRIVACY}</p>
@@ -185,7 +216,7 @@ function Join() {
 
 /* ------------------------------------------------------------------ a group */
 
-const TABS = [['progress', 'Progress'], ['feed', 'Updates & resources'], ['members', 'Members']]
+const TABS = [['progress', 'Progress', 'chart'], ['feed', 'Posts', 'pen'], ['members', 'Members', 'users']]
 
 function Group() {
   const { id } = useParams()
@@ -220,21 +251,21 @@ function Group() {
 
   return (
     <>
+      <Link className="grp-back" to="/groups">All groups</Link>
       <header className="grp-head">
-        <span className="grp-head__mark" aria-hidden>{initials(group.name)}</span>
+        <span className="grp-mark grp-mark--lg" aria-hidden>{initials(group.name)}</span>
         <div className="grp-head__who">
-          <p className="grp-eyebrow"><Link to="/groups">Study groups</Link> · private</p>
           <h1>{group.name}</h1>
           {group.about && <p className="grp-about">{group.about}</p>}
-          <p className="grp-muted">{plural(members.length, 'member')}{owner ? ' · you own this group' : ''}</p>
+          <p className="grp-meta"><span><Icon name="users" size={16} />{plural(members.length, 'member')}</span><span><Icon name="lock" size={16} />Private</span>{owner && <span className="grp-tag">Owner</span>}</p>
         </div>
-        <button className="btn btn--primary grp-head__invite" onClick={() => setInvite((v) => !v)} aria-expanded={invite}>Invite</button>
+        <button className="btn btn--primary grp-head__invite" onClick={() => setInvite((v) => !v)} aria-expanded={invite}>{invite ? 'Close' : 'Invite members'}</button>
       </header>
       {invite && <Invite group={group} owner={owner} onReset={(code) => setGroup({ ...group, invite_code: code })} />}
 
-      <div className="lb__tabs grp-tabs" role="tablist" aria-label="Group">
-        {TABS.map(([k, label]) => (
-          <button key={k} type="button" role="tab" aria-selected={tab === k} className={tab === k ? 'is-on' : ''} onClick={() => setTab(k)}>{label}</button>
+      <div className="grp-tabs" role="tablist" aria-label="Group">
+        {TABS.map(([k, label, icon]) => (
+          <button key={k} type="button" role="tab" aria-selected={tab === k} className={tab === k ? 'is-on' : ''} onClick={() => setTab(k)}><Icon name={icon} size={17} />{label}</button>
         ))}
       </div>
 
@@ -263,6 +294,7 @@ function Invite({ group, owner, onReset }) {
   }
   return (
     <section className="grp-panel grp-share">
+      <h2>Invite members</h2>
       <p className="grp-share__lead">Anyone with this link or code can join, once they sign in. Share it only with people you want in the group.</p>
       <div className="grp-share__row">
         <input readOnly value={link} onFocus={(e) => e.target.select()} aria-label="Invite link" />
@@ -280,11 +312,11 @@ function Invite({ group, owner, onReset }) {
 
 const RANGES = [[7, 'This week'], [30, 'This month'], [null, 'All time']]
 const SORTS = {
-  pyq: ['PYQs answered', (r) => n(r.pyq), 'PYQs answered'],
-  tests: ['Timed tests', (r) => n(r.tests), 'timed tests'],
-  points: ['Practice points', (r) => n(r.points), 'Practice points'],
-  recall: ['Active Recall', (r) => n(r.recall), 'Active Recall'],
-  topics: ['Topics revised', (r) => n(r.revised) * 1000 + n(r.read), 'topics revised'],
+  pyq: ['PYQs answered', (r) => n(r.pyq)],
+  tests: ['Timed tests', (r) => n(r.tests)],
+  points: ['Practice points', (r) => n(r.points)],
+  recall: ['Active Recall', (r) => n(r.recall)],
+  topics: ['Topics revised', (r) => n(r.revised) * 1000 + n(r.read)],
   active: ['Last active', (r) => (r.last_active ? Date.parse(r.last_active) : 0)],
 }
 
@@ -301,43 +333,49 @@ function Board({ gid, allTime }) {
   }, [gid, days]) // eslint-disable-line react-hooks/exhaustive-deps
   const list = rows[days]
   const sorted = useMemo(() => list && [...list].sort((a, b) => SORTS[sort][1](b) - SORTS[sort][1](a)), [list, sort])
-  const top = sorted?.[0]
+  const total = (k) => list.reduce((sum, r) => sum + n(r[k]), 0)
   return (
     <section className="grp-panel">
       <div className="grp-board__bar">
+        <h2>Progress</h2>
         <div className="seg seg--inline" role="group" aria-label="Period">
           {RANGES.map(([d, label]) => <button key={label} type="button" className={days === d ? 'is-on' : ''} aria-pressed={days === d} onClick={() => setDays(d)}>{label}</button>)}
         </div>
-        <label className="grp-sort">Sort by
-          <select value={sort} onChange={(e) => setSort(e.target.value)}>
-            {Object.entries(SORTS).map(([k, [label]]) => <option key={k} value={k}>{label}</option>)}
-          </select>
-        </label>
       </div>
       {error && <p className="auth__msg auth__msg--error" role="alert">{error}</p>}
       {!sorted ? <p className="grp-muted" role="status"><span className="acct-spinner" aria-hidden /> Loading…</p> : (
         <>
-          {top && SORTS[sort][1](top) > 0 && sort !== 'active' && (
-            <p className="grp-lead">🏅 <strong>{top.is_me ? 'You' : top.name}</strong> {top.is_me ? 'lead' : 'leads'} on {SORTS[sort][2]} {days === 7 ? 'this week' : days === 30 ? 'this month' : 'overall'}.</p>
-          )}
+          <dl className="grp-stats" aria-label="The whole group">
+            {[['PYQs answered', total('pyq')], ['Timed tests', total('tests')], ['Practice points', total('points')], ['Active Recall', total('recall')]].map(([label, value]) => (
+              <div key={label}><dt>{label}</dt><dd>{fmt(value)}</dd></div>
+            ))}
+          </dl>
+          <div className="grp-board__bar grp-board__bar--sub">
+            <h3>Members</h3>
+            <label className="grp-sort">Sort by
+              <select value={sort} onChange={(e) => setSort(e.target.value)}>
+                {Object.entries(SORTS).map(([k, [label]]) => <option key={k} value={k}>{label}</option>)}
+              </select>
+            </label>
+          </div>
           <div className="grp-table" role="table" aria-label="Members' progress">
             <div className="grp-tr grp-tr--head" role="row">
               <span role="columnheader">Member</span>
               <span role="columnheader">PYQs</span>
               <span role="columnheader">Timed tests</span>
-              <span role="columnheader">Practice</span>
+              <span role="columnheader">Practice points</span>
               <span role="columnheader">Active Recall</span>
-              <span role="columnheader">Topics</span>
+              <span role="columnheader">Topics read</span>
               <span role="columnheader">Last active</span>
             </div>
             {sorted.map((r) => (
               <div key={r.user_id} className={`grp-tr${r.is_me ? ' is-me' : ''}`} role="row">
-                <span role="cell" className="grp-td-name">{r.name}{r.is_me && <em>You</em>}{r.role === 'owner' && <small> owner</small>}</span>
+                <span role="cell" className="grp-td-name"><span className="grp-mark grp-mark--sm" aria-hidden>{initials(r.name)}</span><span className="grp-name">{r.name}</span>{r.is_me && <em className="grp-you">You</em>}</span>
                 <span role="cell" data-l="PYQs"><b>{fmt(r.pyq)}</b></span>
-                <span role="cell" data-l="Timed tests"><b>{fmt(r.tests)}</b>{n(r.test_attempted) > 0 && <small> · {pct(r.test_correct, r.test_attempted)} correct</small>}</span>
-                <span role="cell" data-l="Practice"><b>{fmt(r.points)}</b> <small>pts{n(r.answered) > 0 && ` · ${pct(r.correct, r.answered)}`}</small></span>
+                <span role="cell" data-l="Timed tests"><b>{fmt(r.tests)}</b>{n(r.test_attempted) > 0 && <small>{pct(r.test_correct, r.test_attempted)} correct</small>}</span>
+                <span role="cell" data-l="Practice points"><b>{fmt(r.points)}</b>{n(r.answered) > 0 && <small>{pct(r.correct, r.answered)} correct</small>}</span>
                 <span role="cell" data-l="Active Recall"><b>{fmt(r.recall)}</b></span>
-                <span role="cell" data-l="Topics"><b>{fmt(r.read)}</b> <small>read · {fmt(r.revised)} revised</small></span>
+                <span role="cell" data-l="Topics read"><b>{fmt(r.read)}</b>{n(r.revised) > 0 && <small>{fmt(r.revised)} revised</small>}</span>
                 <span role="cell" data-l="Last active" className="grp-td-when">{r.last_active ? ago(r.last_active) : '–'}</span>
               </div>
             ))}
@@ -371,7 +409,7 @@ function Consistency({ gid, members }) {
   return (
     <section className="grp-panel">
       <div className="grp-board__bar">
-        <h2>Consistency · last 12 weeks</h2>
+        <h2>Consistency <small className="grp-muted">last 12 weeks</small></h2>
         <Legend />
       </div>
       {error && <p className="grp-muted">{error}</p>}
@@ -382,7 +420,7 @@ function Consistency({ gid, members }) {
               <ConsistencyMeter value={s.consistency} size={64} label={false} />
               <div className="grp-cons__who">
                 <strong>{m.name}{m.is_me && <em className="grp-you">You</em>}</strong>
-                <small>{s.current ? `🔥 ${s.current}-day streak` : 'No streak'} · {s.last30}/30 days active</small>
+                <small>{s.current ? `${s.current}-day streak` : 'No streak'} · {s.last30} of 30 days active</small>
                 <small>{fmtTime(s.week)} this week · {fmtTime(s.today)} today</small>
               </div>
               <div className="grp-cons__map"><Heatmap days={days} weeks={12} cell={10} gap={3} labels={false} /></div>
@@ -431,11 +469,13 @@ function Feed({ gid, names, me, owner }) {
         </div>
         {error && <p className="auth__msg auth__msg--error" role="alert">{error}</p>}
         {!shown ? <p className="grp-muted" role="status"><span className="acct-spinner" aria-hidden /> Loading…</p>
-          : !shown.length ? <p className="grp-muted">Nothing here yet. Post what you finished today, or share a good resource.</p>
+          : !shown.length ? <Empty icon="pen" title="No posts yet">Post what you finished today, or share a good resource.</Empty>
           : (
             <ul className="grp-posts">
               {shown.map((p) => (
-                <li key={p.id} className={`grp-post grp-post--${p.kind}`}>
+                <li key={p.id} className="grp-post">
+                  <span className="grp-mark grp-mark--sm" aria-hidden>{initials(names[p.user_id] || '?')}</span>
+                  <div className="grp-post__main">
                   <div className="grp-post__meta">
                     <strong>{p.user_id === me?.user_id ? 'You' : names[p.user_id] || 'Former member'}</strong>
                     <span className="grp-post__kind">{KINDS.find(([k]) => k === p.kind)?.[1]}</span>
@@ -446,6 +486,7 @@ function Feed({ gid, names, me, owner }) {
                   {p.kind === 'link' && <a className="grp-post__link" href={p.url} target="_blank" rel="noopener noreferrer nofollow ugc">{p.title || p.url}<span aria-hidden> ↗</span><small>{host(p.url)}</small></a>}
                   {p.kind !== 'link' && p.title && <p className="grp-post__title">{p.title}</p>}
                   {p.body && <p className="grp-post__body">{p.body}</p>}
+                  </div>
                 </li>
               ))}
             </ul>
@@ -531,8 +572,9 @@ function Members({ group, members, owner, reload, onGone, onRenamed }) {
         <ul className="grp-members">
           {sorted.map((m) => (
             <li key={m.user_id}>
-              <span className="grp-item__mark grp-item__mark--sm" aria-hidden>{initials(m.name)}</span>
-              <span className="grp-item__body"><strong>{m.name}{m.is_me && <em className="grp-you">You</em>}</strong><small>{m.role === 'owner' ? 'Owner · ' : ''}joined {new Date(m.joined_at).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' })}</small></span>
+              <span className="grp-mark grp-mark--sm" aria-hidden>{initials(m.name)}</span>
+              <span className="grp-item__body"><strong>{m.name}{m.is_me && <em className="grp-you">You</em>}</strong><small>Joined {new Date(m.joined_at).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' })}</small></span>
+              {m.role === 'owner' && <span className="grp-tag">Owner</span>}
               {owner && !m.is_me && <ConfirmButton className="grp-linkbtn" busy={busy} label="Remove" confirm={`Remove ${m.name}?`} onConfirm={() => act(async () => { await api.removeMember(group.id, m.user_id); await reload() })} />}
             </li>
           ))}
@@ -557,6 +599,16 @@ function Members({ group, members, owner, reload, onGone, onRenamed }) {
           {owner && <ConfirmButton className="btn grp-btn-danger" busy={busy} label="Delete group" confirm="Delete it for everyone?" onConfirm={() => act(async () => { await api.deleteGroup(group.id); onGone() })} />}
         </div>
       </section>
+    </div>
+  )
+}
+
+function Empty({ icon = 'users', title, children }) {
+  return (
+    <div className="grp-none">
+      <span className="grp-mark" aria-hidden><Icon name={icon} size={20} /></span>
+      <strong>{title}</strong>
+      <p className="grp-muted">{children}</p>
     </div>
   )
 }

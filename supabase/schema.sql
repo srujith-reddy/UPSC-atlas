@@ -294,6 +294,14 @@ create policy "own timeline events: remove" on public.timeline_events for delete
 -- and share updates and resources. Everything is private to the group's members: row level security lets only
 -- members read a group, its member list and its posts, and every change to membership goes through the
 -- functions below, which check who is asking. Joining a group shares your progress totals with its members.
+-- The site admin sees group and member names only (the site says so before a group is made). In the SQL Editor:
+--   select g.name as group_name, count(m.user_id) as members,
+--     string_agg(coalesce(nullif(btrim(u.raw_user_meta_data ->> 'name'), ''), 'No name')
+--       || case when m.role = 'owner' then ' (owner)' else '' end, ', ' order by m.role desc, m.joined_at) as member_names
+--   from public.study_groups g
+--   left join public.group_members m on m.group_id = g.id
+--   left join auth.users u on u.id = m.user_id
+--   group by g.id, g.name, g.created_at order by g.created_at desc;
 create table if not exists public.study_groups (
   id uuid primary key default gen_random_uuid(),
   name text not null check (char_length(btrim(name)) between 2 and 60),
@@ -537,6 +545,36 @@ revoke all on function public.is_group_member(uuid), public.is_group_owner(uuid)
 grant execute on function public.is_group_member(uuid), public.is_group_owner(uuid), public.my_groups(), public.create_group(text, text),
   public.group_preview(text), public.join_group(text), public.leave_group(uuid), public.remove_member(uuid, uuid),
   public.update_group(uuid, text, text), public.reset_invite(uuid), public.delete_group(uuid), public.group_progress(uuid, integer) to authenticated;
+
+-- Daily 10 (/prelims/daily): one day's scores, best first. A set is saved as a practice round named daily:<date>, and
+-- only the first one of the day counts. Without a group: the top 20 and the caller, leaving out people hidden from
+-- the leaderboards. With a group: its members only, and only for a member.
+create or replace function public.daily_board(p_day date, gid uuid default null)
+returns table (rank bigint, name text, correct integer, is_me boolean, players bigint)
+language sql stable security definer set search_path = ''
+as $$
+  with firsts as (
+    select distinct on (r.user_id) r.user_id, r.correct, r.completed_at
+    from public.practice_rounds r
+    where r.game = 'daily:' || to_char(p_day, 'YYYY-MM-DD') and r.total = 10
+    order by r.user_id, r.completed_at, r.id
+  ), ranked as (
+    select f.*, rank() over (order by f.correct desc) as rank, count(*) over () as players
+    from firsts f join auth.users u on u.id = f.user_id
+    where case when gid is null then coalesce(u.raw_user_meta_data ->> 'leaderboard', '') <> 'hidden'
+      else exists (select 1 from public.group_members me where me.group_id = gid and me.user_id = (select auth.uid()))
+        and exists (select 1 from public.group_members m where m.group_id = gid and m.user_id = f.user_id) end
+  ), listed as (
+    select k.*, row_number() over (order by k.rank, k.completed_at) as place from ranked k
+  )
+  select l.rank, public.short_name(l.user_id), l.correct, l.user_id = (select auth.uid()), l.players
+  from listed l
+  where gid is not null or l.place <= 20 or l.user_id = (select auth.uid())
+  order by l.place;
+$$;
+revoke all on function public.daily_board(date, uuid) from public, anon;
+grant execute on function public.daily_board(date, uuid) to authenticated;
+create index if not exists practice_rounds_daily_idx on public.practice_rounds (game) where game like 'daily:%';
 
 -- Study time and the activity calendar (My progress and study groups). study_days keeps, for each user and day,
 -- the seconds the app was open and in use (counted in the browser while the tab is visible and the user is active).

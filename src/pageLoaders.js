@@ -15,6 +15,7 @@ const PAGES = [
   [/^\/prelims\/csat\/facts/, 'CsatFacts', () => import('./pages/CsatFacts.jsx')],
   [/^\/prelims\/planner/, 'Planner', () => import('./planner/Planner.jsx')],
   [/^\/prelims\/syllabus/, 'Syllabus', () => import('./pages/Syllabus.jsx')],
+  [/^\/prelims\/daily/, 'DailyPage', () => import('./daily/DailyPage.jsx'), [`${D}/gs.json`, '/data/daily/map.json']],
   [/^\/prelims\/practice$/, 'PracticeHub', () => import('./practice/PracticeHub.jsx')],
   [/^\/prelims\/practice\/polity/, 'PolityPractice', () => import('./practice/PolityPractice.jsx')],
   [/^\/mains/, 'MainsPage', () => import('./mains/MainsPage.jsx'), ['/data/mains/mains.json']],
