@@ -2,7 +2,8 @@ import { useEffect, useSyncExternalStore } from 'react'
 
 // When the "Buy me a coffee" card appears. Only time with the tab in view counts, added up across pages and visits:
 //  - first after 5 minutes, then every 45 minutes after it is closed
-//  - after a click on any coffee button: quiet for 30 days, then 5 minutes, then every 45 minutes again
+//  - after a visit of 15 seconds or more to the coffee page: quiet for 30 days, then 5 minutes, then every 45 minutes again
+//  - back within 15 seconds: too short to pay, so nothing changes; a click on the card itself then counts as closing it
 //  - right after a test scored above 45%
 //  - never while a timed test or a timed practice round is running, nor in the minute after it (useQuiet)
 export const COFFEE_URL = 'https://buymeacoffee.com/srujithredp'
@@ -11,11 +12,13 @@ const DAY = 24 * 60 * MIN
 export const FIRST_MS = 5 * MIN
 export const EVERY_MS = 45 * MIN
 const CLICK_QUIET_MS = 30 * DAY
+const PAY_MS = 15 * 1000 // nobody can pay faster than this
 const GOOD_SCORE = 45
 const SHOW_SCORE_FIRST_MS = 4000 // the score is seen before the card slides in
 
 export const LEFT_KEY = 'upscatlas.support.left' // visible time left before the next card
 const CLICK_KEY = 'upscatlas.support.quietUntil'
+const TRIP_KEY = 'upscatlas.support.trip' // on the way to the coffee page: '1', then the time the site was left
 const TEST_KEY = 'upscatlas.support.lastTest'
 const OLD_TIME = 'upscatlas.support.time'
 const OLD_HIDE = 'upscatlas.support.hideUntil'
@@ -47,7 +50,23 @@ export const isQuiet = () => state.quiet > 0
 export const showSupport = (score = null) => set({ due: { score } })
 export const dropSupport = () => set({ due: null })
 export function closeSupport() { setTimeLeft(EVERY_MS); dropSupport() }
-export function coffeeClicked() { write(CLICK_KEY, Date.now() + CLICK_QUIET_MS); setTimeLeft(FIRST_MS); dropSupport() }
+// A click alone does not prove anything: how long the person is away decides (see below).
+export function coffeeClicked() { write(TRIP_KEY, 1); if (state.due) closeSupport() }
+
+const left = () => { if (Number(read(TRIP_KEY)) === 1) write(TRIP_KEY, Date.now()) }
+const back = () => {
+  const since = Number(read(TRIP_KEY))
+  if (!(since > 1)) return
+  write(TRIP_KEY, 0)
+  if (Date.now() - since < PAY_MS) return
+  write(CLICK_KEY, Date.now() + CLICK_QUIET_MS)
+  setTimeLeft(FIRST_MS)
+  dropSupport()
+}
+if (typeof document !== 'undefined') {
+  document.addEventListener('visibilitychange', () => (document.visibilityState === 'hidden' ? left() : back()))
+  if (document.visibilityState === 'visible') back() // the tab was closed on the way, and the site is opened again
+}
 
 /** Keeps the card away while something timed is running. */
 export function useQuiet(on) {
