@@ -10,6 +10,8 @@ import { useQuiet } from '../support.js'
 import Spinner from '../Spinner.jsx'
 import { dayNumber, msToNext, SIZE, today } from './day.js'
 import { dailySet } from './pick.js'
+import { abandonedLine, quitLine } from './quit.js'
+import { roast } from './roast.js'
 import { readDaily, streakOf, writeDaily } from './store.js'
 import './daily.css'
 
@@ -29,6 +31,8 @@ function Day({ date, onNewDay }) {
   const set = useMemo(() => (bank && map ? dailySet(date, bank, map) : null), [bank, map, date])
   const [picks, setPicks] = useState(() => { const { now } = readDaily(); return now?.date === date ? now.picks : [] })
   const [at, setAt] = useState(() => picks.length)   // the question on screen; SIZE = the result
+  const [left] = useState(() => leftLine(date))   // a word for whoever walked out halfway
+  const [start] = useState(at)
   useQuiet(at < SIZE)   // no support card over the answers
   const ids = set?.map((q) => q.id).join()
 
@@ -58,10 +62,18 @@ function Day({ date, onNewDay }) {
   if (at >= SIZE) return <Shell date={date}><Result date={date} set={set} ids={ids} user={user} onNewDay={onNewDay} /></Shell>
   return (
     <Shell date={date} intro={at === 0}>
+      {left && at === start && <p className="d10-quit">{left}</p>}
       <Marks picks={picks} set={set} at={at} />
       <Question key={at} q={set[at]} pick={picks[at]} onPick={answer} onNext={next} last={at === SIZE - 1} />
     </Shell>
   )
+}
+
+// today's set left open, or the last one never finished
+function leftLine(date) {
+  const { now } = readDaily(), n = now?.picks.length
+  if (!n || n >= SIZE) return ''
+  return (now.date === date ? quitLine : abandonedLine)(n, dayNumber(date))
 }
 
 function Shell({ date, intro, children }) {
@@ -148,6 +160,7 @@ function Result({ date, set, ids, user, onNewDay }) {
   const [sent, setSent] = useState(Boolean(now?.sent))
   const marks = now?.marks || [], right = days[date] ?? marks.filter(Boolean).length
   const streak = streakOf(days, date)
+  const line = roast(right, dayNumber(date))
   const [wait, setWait] = useState(() => msToNext())
   const [copied, setCopied] = useState('')
   useEffect(() => { const t = setInterval(() => setWait(msToNext()), 20_000); return () => clearInterval(t) }, [])
@@ -158,7 +171,7 @@ function Result({ date, set, ids, user, onNewDay }) {
   }, [user, sent]) // eslint-disable-line react-hooks/exhaustive-deps
 
   async function share() {
-    const text = `UPSCAtlas Daily 10, No. ${dayNumber(date)}: ${right}/${SIZE}\n${marks.map((m) => (m ? '🟩' : '🟥')).join('')}\nhttps://upscatlas.in/prelims/daily`
+    const text = `UPSCAtlas Daily 10, No. ${dayNumber(date)}: ${right}/${SIZE}\n${marks.map((m) => (m ? '🟩' : '🟥')).join('')}\n${line}\nhttps://upscatlas.in/prelims/daily`
     try {
       if (navigator.share && matchMedia('(pointer: coarse)').matches) await navigator.share({ text })
       else { await navigator.clipboard.writeText(text); setCopied('Copied. Paste it in your group.') }
@@ -170,6 +183,7 @@ function Result({ date, set, ids, user, onNewDay }) {
       <section className="d10-score">
         <p className="d10-score__n"><strong>{right}</strong> of {SIZE}</p>
         <ol className="d10-marks" aria-hidden>{marks.map((m, i) => <li key={i} className={m ? 'is-right' : 'is-wrong'} />)}</ol>
+        <p className="d10-roast">{line}</p>
         <p className="d10-score__more">{streak > 1 ? `${streak} days in a row. ` : ''}{over ? 'A new set is ready.' : `Next set in ${mins >= 60 ? `${Math.floor(mins / 60)} h ` : ''}${mins % 60} min.`}</p>
         <div className="d10-score__acts">
           {over && <button type="button" className="btn btn--primary" onClick={onNewDay}>Play today’s set</button>}
