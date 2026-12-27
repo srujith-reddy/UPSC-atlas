@@ -14,13 +14,6 @@ const FEATURES = [
   { title: 'Active recall', text: 'Test yourself chapter by chapter, so revision sticks instead of fading.', to: '/prelims' },
 ]
 
-// pictures from 3D stories that are not on the site yet; the first one is shown large
-const SHOTS = [
-  ['erosion', 'Erosion', 'A red block of rock beside a clear river, below the cliff it fell from', 1194, 597],
-  ['unloading', 'Unloading', 'A dome of granite below the ground, with the rock above it worn away', 640, 480],
-  ['solution', 'Solution', 'Water breaking a grain of salt apart', 640, 480],
-  ['biological', 'Biological weathering', 'Soil cut open below a meadow, with a tree root and solid rock underneath', 640, 480],
-]
 const NEXT = [
   { title: 'Places in news', text: 'The places making headlines, each one on the map, with the rivers, borders and seas around it and the facts worth remembering.',
     icon: <><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z" /><circle cx="12" cy="10" r="2.4" /></> },
@@ -63,24 +56,6 @@ export default function About() {
           <h2 id="cooking-title">What’s cooking</h2>
           <p>Here is what I am building for you next.</p>
         </div>
-
-        <article className="cooking__geo">
-          <div className="cooking__text">
-            <span className="cooking__state is-on">In progress</span>
-            <h3>All of Geography, in 3D</h3>
-            <p>Every geography concept you need, from the inside of the Earth to the monsoon, as a 3D story you can turn, zoom and
-              follow one step at a time. The first stories are ready, and these scenes are coming next.</p>
-            <Link className="btn btn--primary" to="/geography">Explore Geography in 3D</Link>
-          </div>
-          <div className="cooking__shots">
-            {SHOTS.map(([id, name, alt, w, h]) => (
-              <figure key={id}>
-                <img src={`/about/${id}.webp`} width={w} height={h} alt={alt} loading="lazy" decoding="async" />
-                <figcaption>{name}</figcaption>
-              </figure>
-            ))}
-          </div>
-        </article>
 
         <div className="cooking__next">
           {NEXT.map((n) => (

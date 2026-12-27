@@ -2452,29 +2452,15 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
 .cooking h3 { margin: 0; letter-spacing: -0.01em; }
 .cooking__state { display: inline-flex; align-items: center; gap: 7px; color: var(--text-2); font-size: 13px; font-weight: 600; }
 .cooking__state::before { content: ''; width: 7px; height: 7px; border: 1.5px solid currentColor; border-radius: 50%; }
-.cooking__state.is-on { color: var(--accent-2); }
-.cooking__state.is-on::before { background: currentColor; }
-.cooking__geo { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 36px; align-items: center; padding-bottom: 36px; }
-.cooking__text { display: grid; justify-items: start; gap: 12px; }
-.cooking__text h3 { font-size: clamp(21px, 2.6vw, 26px); line-height: 1.2; }
-.cooking__text p { margin: 0 0 8px; color: var(--text-2); }
-.cooking__shots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
-.cooking__shots figure { margin: 0; position: relative; overflow: hidden; border-radius: 10px; color: #fff; }
-.cooking__shots figure:first-child { grid-column: 1 / -1; border-radius: 16px; }
-.cooking__shots img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
-.cooking__shots figure:first-child img { aspect-ratio: 2 / 1; }
-.cooking__shots figcaption { position: absolute; inset: auto 0 0; padding: 26px 11px 9px; background: linear-gradient(transparent, rgba(4, 8, 14, 0.82)); font-size: 12.5px; font-weight: 600; line-height: 1.3; }
-.cooking__shots figure:first-child figcaption { padding: 40px 16px 13px; font-size: 14px; }
-.cooking__next { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px; padding-top: 28px; border-top: 1px solid var(--line-2); }
+.cooking__next { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px; }
 .cooking__next article { display: grid; grid-template-columns: 30px minmax(0, 1fr); gap: 16px; }
 .cooking__next svg { width: 30px; height: 30px; color: var(--accent-2); }
 .cooking__next h3 { margin: 6px 0; font-size: 19px; }
 .cooking__next p { margin: 0; color: var(--text-2); font-size: 14.5px; }
 @media (max-width: 760px) {
   .cooking { margin: 48px 0; }
-  .cooking__geo, .cooking__next { grid-template-columns: 1fr; gap: 26px; }
+  .cooking__next { grid-template-columns: 1fr; gap: 26px; }
 }
-@media (max-width: 420px) { .cooking__shots figcaption { padding: 20px 8px 7px; font-size: 11.5px; } }
 .about__sign { margin: 28px 0 0; color: var(--text-3); font-size: 13.5px; text-align: center; }
 .about__sign strong { color: var(--text-2); font-weight: 600; }
 @media (max-width: 760px) {
