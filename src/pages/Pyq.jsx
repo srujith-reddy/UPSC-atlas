@@ -11,6 +11,7 @@ import PyqTest from './PyqTest.jsx'
 import TopicPicker from './PyqTopicPicker.jsx'
 import SubtopicSets from './PyqSets.jsx'
 import { useAccount } from '../AccountContext.jsx'
+import { guestDid } from '../visitor.js'
 import BookmarkButton from '../notes/BookmarkButton.jsx'
 import { markRight, pyqBookmarkKey, recordMistake } from '../notes/store.js'
 import { SOLVED_YEARS } from './csatSolved/years.js'
@@ -458,7 +459,11 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
     if (accountLoading) return
     noteMistake(all.find((x) => x.id === id), letter, paper, `p:${letter}:${new Date().toDateString()}`)
     if (user) saveAccountPractice({ questionId: id, answer: letter })
-    else setGuestProgress((current) => ({ ...current, [id]: letter }))
+    else {
+      const q = all.find((x) => x.id === id)
+      if (!progress[id] && q?.answer) guestDid('pyq', 1, q.answer === letter ? 1 : 0) // the first answer counts
+      setGuestProgress((current) => ({ ...current, [id]: letter }))
+    }
   }
   const reset = () => {
     const ids = list.map(({ id }) => id)

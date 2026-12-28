@@ -1,5 +1,6 @@
 import { supabase } from './supabase.js'
 import { timeZone } from './studyTime.js'
+import { guestDid } from './visitor.js'
 
 // Practice activity outside the PYQ bank: Practice rounds (map games, Polity Recall) and Active Recall questions viewed.
 // Kept in this browser for everyone; for a signed-in user it is also saved to their account, which feeds the leaderboards.
@@ -34,6 +35,7 @@ export function recordRound(game, correct, total, points) {
   a.points = (a.points || 0) + Math.max(0, points)
   write(a)
   sendRound(game, correct, total, points)
+  signedIn().then((uid) => { if (!uid) guestDid(String(game).startsWith('daily:') ? 'daily' : 'game', total, correct) }).catch(() => {})
 }
 
 // the same round to the signed-in user's account only; true once it is saved there
@@ -86,7 +88,7 @@ async function flushRecall() {
   if (!ids.length) return
   try {
     const uid = await signedIn()
-    if (!uid) return
+    if (!uid) { guestDid('recall', ids.length); return }
     await supabase.from('recall_seen').upsert(ids.map((question_id) => ({ question_id })), { onConflict: 'user_id,question_id', ignoreDuplicates: true })
   } catch { /* kept locally */ }
 }

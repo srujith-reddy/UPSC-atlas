@@ -1,7 +1,8 @@
 import { supabase } from './supabase.js'
 
-// Counting visitors for the owner's page. A visitor is a random number kept in this browser: people can be counted, not named.
-const ID = 'upscatlas.visitor', OWNER = 'upscatlas.owner', TODAY = 'upscatlas.visits'
+// Counting visitors for the owner's page. A visitor is a random number kept in this browser;
+// for someone who is signed in, the database adds their account by itself.
+const ID = 'upscatlas.visitor', OWNER = 'upscatlas.owner'
 const spare = {}
 const read = (k) => { try { return localStorage.getItem(k) ?? spare[k] ?? null } catch { return spare[k] ?? null } }
 const write = (k, v) => { spare[k] = v; try { localStorage.setItem(k, v) } catch { /* kept in spare until the page is closed */ } }
@@ -17,7 +18,7 @@ export const markOwner = () => write(OWNER, '1')
 
 // [address, id in the database, name on the owner's page]
 export const SECTIONS = [
-  [/^\/$/, 'home', 'Home'],
+  [/^\/$/, 'home', 'Home'], [/^\/(prelims|essentials)\/?$/, 'menus', 'Prelims and Essentials menus'],
   [/^\/prelims\/pyq/, 'pyq', 'Previous year questions'], [/^\/prelims\/daily/, 'daily', 'Daily 10'],
   [/^\/(prelims|essentials)\/practice|^\/essentials\/maps\/[^/]+\/practice/, 'games', 'Practice games'], [/^\/prelims\/active-recall/, 'recall', 'Active Recall'],
   [/^\/prelims\/tricks/, 'tricks', 'Elimination tricks'], [/^\/prelims\/analysis/, 'analysis', 'PYQ trend analysis'], [/^\/prelims\/csat/, 'csat', 'CSAT guide'],
@@ -30,19 +31,68 @@ export const SECTIONS = [
   [/^\/account/, 'account', 'My progress and sign-in'], [/^\/about/, 'about', 'About'],
 ]
 
-// One row for each browser, section and day; a page left within 3 seconds, or never in view, does not count.
-let timer
+// iPads call themselves Macs, but no Mac has a touch screen; Android tablets leave out the word "Mobile"
+export function deviceKind(ua = navigator.userAgent, touch = navigator.maxTouchPoints) {
+  if (/iPad|Tablet|Silk/i.test(ua) || (/Macintosh/.test(ua) && touch > 1) || (/Android/.test(ua) && !/Mobile/.test(ua))) return 'tablet'
+  return /Mobi|iPhone|iPod|Android/.test(ua) ? 'mobile' : 'laptop'
+}
+
+/** The page without what is private or too fine: no note or group ids, a year instead of a single question, a chapter instead of its parts. */
+export function pageOf(path) {
+  const p = (path.toLowerCase().replace(/\/+$/, '') || '/')
+    .replace(/^\/(notes|groups)\/.*/, '/$1')
+    .replace(/^(\/prelims\/pyq\/(?:csat\/)?\d{4})\/.*/, '$1')
+    .replace(/^(\/prelims\/active-recall\/[^/]+\/[^/]+)\/.*/, '$1')
+  return /^\/[a-z0-9/_-]{0,118}$/.test(p) ? p : null
+}
+
+// the state the visitor is in, as the server sees it (api/where.js); asked once a visit
+let place
+const where = () => (place ??= fetch('/api/where').then((r) => (r.ok ? r.json() : {})).then((d) => d.region || null).catch(() => null))
+
+// An open page reports itself after 3 seconds, then about once a minute while it is in view and in use, and once more when it
+// is left: the page, seconds and clicks since the last report. supabase/admin.sql has the other side (visit_ping).
+const SETTLE = 3000, EVERY = 60, IDLE = 3 * 60_000, TICK = 5
+let at = null, settled = false, seconds = 0, clicks = 0, answers = {}, used = 0, timer, watching = false
+
+/** What a guest answered: a kind the owner's page knows (pyq, test, daily, game, recall), how many questions, how many right. It goes with the next report. */
+export function guestDid(kind, answered, right = 0) {
+  if (!answered || !counted()) return
+  const a = (answers[kind] ??= [0, 0])
+  a[0] += answered; a[1] += right
+}
+
+function report() {
+  const { page, section } = at, s = Math.round(seconds), c = clicks, done = Object.keys(answers).length ? answers : null
+  seconds = 0; clicks = 0; answers = {}
+  where().then((region) => supabase.rpc('visit_ping', { p_visitor: visitorId(), p_section: section, p_page: page, p_device: deviceKind(), p_region: region, p_seconds: s, p_clicks: c, p_answers: done }))
+    .then(() => {}, () => {}) // counting must never get in the way
+}
+const leave = () => { if (at && ((settled && seconds >= 1) || clicks || Object.keys(answers).length)) report() }
+const inView = () => document.visibilityState === 'visible'
+
+function watch() {
+  if (watching) return
+  watching = true
+  const use = () => { used = Date.now() }
+  for (const e of ['pointerdown', 'pointermove', 'keydown', 'scroll']) window.addEventListener(e, use, { passive: true, capture: true })
+  document.addEventListener('click', () => { clicks++ }, true)
+  document.addEventListener('visibilitychange', () => { if (!inView()) leave(); else { use(); if (at && settled) report() } })
+  setInterval(() => {
+    if (!at || !settled || !inView() || Date.now() - used > IDLE || !counted()) return
+    seconds += TICK
+    if (seconds >= EVERY) report()
+  }, TICK * 1000)
+}
+
 export function countVisit(path) {
+  const section = SECTIONS.find(([re]) => re.test(path))?.[1], page = pageOf(path)
+  if (at && at.page === page) return
   clearTimeout(timer)
-  const section = SECTIONS.find(([re]) => re.test(path))?.[1]
-  if (!section || !supabase || !counted()) return
-  timer = setTimeout(() => {
-    if (document.visibilityState !== 'visible') return
-    const day = new Date(Date.now() + 5.5 * 3600e3).toISOString().slice(0, 10) // the day in India
-    let seen; try { seen = JSON.parse(read(TODAY)) } catch { /* start again */ }
-    if (seen?.day !== day) seen = { day, list: [] }
-    if (seen.list.includes(section)) return
-    supabase.rpc('record_visit', { p_visitor: visitorId(), p_section: section, p_phone: window.matchMedia('(max-width: 768px)').matches })
-      .then(({ error }) => { if (!error) write(TODAY, JSON.stringify({ day, list: [...seen.list, section] })) }, () => {})
-  }, 3000)
+  if (supabase && counted()) leave()
+  at = null; settled = false; seconds = 0; clicks = 0
+  if (!section || !page || !supabase || !counted()) return
+  watch()
+  at = { page, section }; used = Date.now()
+  timer = setTimeout(() => { settled = true; if (inView()) report() }, SETTLE)
 }

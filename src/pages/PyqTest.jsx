@@ -117,7 +117,8 @@ export default function PyqTest({ paper, questions, selectionKey, browseUrl, ren
   useEffect(() => {
     if (!finished || !guest || loading) return
     const answeredNow = questions.filter(({ id }) => attempt.answers[id]).length
-    if (answeredNow > 0 && countGuestAttempt(paper, attempt.id, answeredNow) >= GUEST_TEST_LIMIT) setLimitPopup(true)
+    const right = questions.filter(({ id, answer }) => answer && attempt.answers[id] === answer).length
+    if (answeredNow > 0 && countGuestAttempt(paper, attempt.id, answeredNow, right) >= GUEST_TEST_LIMIT) setLimitPopup(true)
   }, [finished, guest, loading, attempt.id]) // eslint-disable-line react-hooks/exhaustive-deps
   // wrong answers go to the mistakes notebook in Notes (once per attempt, even if this page is reopened)
   useEffect(() => { if (finished) onMistakes?.(attempt.answers, attempt.id) }, [finished, attempt.id]) // eslint-disable-line react-hooks/exhaustive-deps
