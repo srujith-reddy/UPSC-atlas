@@ -27,6 +27,7 @@
     '/essentials': 'Essentials',
     '/prelims/daily': 'Daily 10: Ten UPSC Prelims Questions a Day',
     '/prelims/practice': 'Practice',
+    '/prelims/open-mocks': 'Open Mocks for UPSC Prelims Across India',
     '/prelims/practice/polity': 'Polity Recall',
     '/prelims/practice/which-box': 'Which box? Economy Game',
     '/essentials/maps': 'Atlas',

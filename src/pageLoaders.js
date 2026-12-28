@@ -19,6 +19,7 @@ const PAGES = [
   [/^\/prelims\/practice$/, 'PracticeHub', () => import('./practice/PracticeHub.jsx')],
   [/^\/prelims\/practice\/polity/, 'PolityPractice', () => import('./practice/PolityPractice.jsx')],
   [/^\/prelims\/practice\/which-box/, 'BoxGame', () => import('./practice/BoxGame.jsx')],
+  [/^\/prelims\/open-mocks/, 'OpenMocksPage', () => import('./openMocks/OpenMocksPage.jsx')],
   [/^\/mains/, 'MainsPage', () => import('./mains/MainsPage.jsx'), ['/data/mains/mains.json']],
   [/^\/essentials\/maps\/[^/]+\/practice/, 'MapPractice', () => import('./practice/MapPractice.jsx')],
   [/^\/essentials\/maps(\/[^/]+)?$/, 'MapsPage', () => import('./maps/MapsPage.jsx')],

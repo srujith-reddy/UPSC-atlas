@@ -23,7 +23,7 @@ export const SECTIONS = [
   [/^\/$/, 'home', 'Home'], [/^\/(prelims|essentials)\/?$/, 'menus', 'Prelims and Essentials menus'],
   [/^\/prelims\/pyq/, 'pyq', 'Previous year questions'], [/^\/prelims\/daily/, 'daily', 'Daily 10'],
   [/^\/(prelims|essentials)\/practice|^\/essentials\/maps\/[^/]+\/practice/, 'games', 'Practice games'], [/^\/prelims\/active-recall/, 'recall', 'Active Recall'],
-  [/^\/prelims\/tricks/, 'tricks', 'Elimination tricks'], [/^\/prelims\/analysis/, 'analysis', 'PYQ trend analysis'], [/^\/prelims\/csat/, 'csat', 'CSAT guide'],
+  [/^\/prelims\/open-mocks/, 'open-mocks', 'Open mocks'], [/^\/prelims\/tricks/, 'tricks', 'Elimination tricks'], [/^\/prelims\/analysis/, 'analysis', 'PYQ trend analysis'], [/^\/prelims\/csat/, 'csat', 'CSAT guide'],
   [/^\/prelims\/(planner|syllabus)/, 'planner', 'Syllabus and planner'], [/^\/mains/, 'mains', 'Mains questions'],
   [/^\/essentials\/maps/, 'maps', 'India and World maps'], [/^\/essentials\/(timeline|modern-history)/, 'timelines', 'History timelines'],
   [/^\/essentials\/environment/, 'environment', 'Environment conventions'], [/^\/essentials\/defence/, 'defence', 'Defence technology'],

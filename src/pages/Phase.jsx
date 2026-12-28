@@ -13,6 +13,8 @@ const CONTENT = {
         text: 'Chapter-by-chapter questions to test yourself, so revision sticks instead of fading.' },
         { label: 'Practice games', to: '/prelims/practice', note: 'Timed', icon: 'play',
         text: 'Timed map games for India and the World, and Polity Recall for every Article, Amendment, Part and Schedule.' },
+        { label: 'Open mocks', to: '/prelims/open-mocks', note: 'New', icon: 'map',
+        text: 'Full-length mocks that institutes hold across India: dates, GS and CSAT timings, and the cities with a centre. Add one you know of.' },
       ] },
       { title: 'Learn the method', lead: 'How to solve, guess and study smart', items: [
         { label: 'CSAT guide', to: '/prelims/csat', note: 'New', icon: 'questions',
