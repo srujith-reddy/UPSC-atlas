@@ -4649,16 +4649,21 @@ html.pl-locked { overflow: hidden; } /* on html: body is height 100%, so locking
   background: url('/art/card-look-alikes.svg') center / cover no-repeat;
 }
 
-/* Home: study groups banner */
-.home-groups { display: flex; align-items: center; gap: 16px; margin: 20px 0 8px; padding: 16px 20px; border-radius: 14px; border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line-2)); background: linear-gradient(100deg, color-mix(in srgb, var(--accent) 14%, var(--surface)), var(--surface) 70%); transition: border-color 0.15s, transform 0.15s; }
-.home-groups:hover { border-color: var(--accent); transform: translateY(-1px); }
-.home-groups--tg { margin: 0 0 28px; border-color: var(--line-2); background: var(--surface); }
-.home-groups__new { flex: none; padding: 3px 9px; border-radius: 999px; font: 700 11px var(--sans); letter-spacing: 0.06em; text-transform: uppercase; color: var(--on-accent); background: var(--accent-solid); }
-.home-groups__body { flex: 1; min-width: 0; display: grid; gap: 3px; }
-.home-groups__body strong { font-size: 16px; }
-.home-groups__body span { color: var(--text-2); font-size: 13.5px; }
-.home-groups__cta { flex: none; }
-@media (max-width: 640px) { .home-groups { flex-wrap: wrap; } .home-groups__body { flex-basis: calc(100% - 70px); } .home-groups__cta { width: 100%; justify-content: center; } }
+/* Home, under the hero: a quiet list with hairlines, no boxes */
+.now { margin: 0 0 44px; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.now li { border-bottom: 1px solid var(--line); }
+.now a { display: flex; align-items: center; gap: 16px; padding: 15px 4px; color: var(--text); transition: background-color .15s; }
+.now a:hover { background: color-mix(in srgb, var(--surface) 55%, transparent); }
+.now__icon { flex: none; color: var(--text-3); transition: color .15s; }
+.now a:hover .now__icon { color: var(--accent-2); }
+.now__body { flex: 1; min-width: 0; display: grid; grid-template-columns: 220px minmax(0, 1fr); align-items: baseline; gap: 2px 20px; }
+.now__body strong { font-size: 15px; font-weight: 600; }
+.now__body span { color: var(--text-2); font-size: 14px; line-height: 1.5; }
+.now__go { flex: none; display: inline-flex; align-items: center; gap: 7px; color: var(--accent-2); font-size: 14px; font-weight: 600; white-space: nowrap; }
+.now__go svg { transition: transform .2s; }
+.now a:hover .now__go svg { transform: translateX(3px); }
+@media (max-width: 860px) { .now__body { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 640px) { .now a { flex-wrap: wrap; align-items: flex-start; gap: 6px 13px; padding: 14px 0; } .now__body { flex-basis: calc(100% - 40px); } .now__go { margin-left: 33px; } }
 
 /* practice coverage: how much of a topic has been asked (light) and answered right (solid) */
 .cov { display: inline-flex; align-items: center; gap: 8px; min-width: 0; font-size: 12px; color: var(--text-3); font-variant-numeric: tabular-nums; }
@@ -4889,21 +4894,17 @@ html.pl-locked { overflow: hidden; } /* on html: body is height 100%, so locking
 .page-loader, .acct-loading { animation: late-in 0.15s 0.2s backwards; }
 @keyframes late-in { from { opacity: 0; } }
 a, button, summary, label { -webkit-tap-highlight-color: transparent; }
-:is(.tool-card, .offer__card, .phase-card, .atlas-card, .resume__card, .practice-card, .btn, .pchip, .ychip):active { transform: scale(.985); }
+:is(.tool-card, .offer__card, .phase-card, .atlas-card, .practice-card, .btn, .pchip, .ychip):active { transform: scale(.985); }
 
 .hub + .hub { margin-top: 34px; }
 @media (min-width: 1000px) { .hub .tool-grid:has(> :nth-child(3):last-child) { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .hub__h { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin: 0 0 12px; font: 700 18px var(--display); letter-spacing: -0.01em; }
 .hub__h span { font: 400 14px var(--sans); letter-spacing: 0; color: var(--text-3); }
-.resume { margin: 0 0 32px; }
-.resume__list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
-.resume__card { display: flex; align-items: center; gap: 12px; min-width: 0; padding: 12px 14px; border-radius: 12px; border: 1px solid color-mix(in srgb, var(--accent) 30%, var(--line));
-  background: color-mix(in srgb, var(--accent) 6%, var(--bg-2)); color: var(--text); transition: border-color .15s, transform .15s; }
-.resume__card:hover { border-color: var(--accent-2); }
-.resume__card .offer__go { flex: none; margin-left: auto; }
-.resume__body { display: grid; gap: 1px; min-width: 0; }
-.resume__body strong { font-size: 14.5px; font-weight: 600; line-height: 1.35; }
-.resume__body small { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--text-3); font-size: 12.5px; }
+.resume { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 26px; margin: 0 0 18px; padding: 0 4px; }
+.resume h2 { margin: 0; font: 500 14px var(--sans); color: var(--text-3); }
+.resume a { display: inline-flex; align-items: center; gap: 8px; min-width: 0; padding: 4px 0; color: var(--text-2); font-size: 14px; font-weight: 500; transition: color .15s; }
+.resume a svg { flex: none; color: var(--text-3); transition: color .15s; }
+.resume a:hover, .resume a:hover svg { color: var(--accent-2); }
 
 /* search (command bar opened from the top bar or with the keyboard) */
 .cmdk__box:not([style]) { position: absolute; top: 66px; left: 50%; margin-left: calc(min(640px, 100vw - 24px) / -2); width: min(640px, calc(100vw - 24px)); max-height: calc(100dvh - 86px); }
@@ -4913,7 +4914,8 @@ a, button, summary, label { -webkit-tap-highlight-color: transparent; }
 .cmdk__none { margin: 0; padding: 16px; color: var(--text-2); font-size: 14px; }
 
 @media (max-width: 760px) {
-  .resume__list { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .resume { gap: 4px 18px; padding: 0; }
+  .resume h2 { flex-basis: 100%; }
   .cmdk__list button:has(b) { display: grid; gap: 1px; justify-items: start; }
 }
 @media (max-width: 720px) {
@@ -4935,7 +4937,7 @@ a, button, summary, label { -webkit-tap-highlight-color: transparent; }
 }
 @media (prefers-reduced-motion: reduce) {
   .going { animation: going-in 0s 0.12s forwards; }
-  :is(.tool-card, .offer__card, .phase-card, .atlas-card, .resume__card, .practice-card, .btn, .pchip, .ychip):active { transform: none; }
+  :is(.tool-card, .offer__card, .phase-card, .atlas-card, .practice-card, .btn, .pchip, .ychip):active { transform: none; }
 }
 
 /* Geography (Essentials card): a picture from the volcano story */

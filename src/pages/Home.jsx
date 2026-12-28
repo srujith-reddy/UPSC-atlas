@@ -94,32 +94,33 @@ function Resume() {
   const [recent] = useState(() => readRecents().slice(0, 3))
   if (!recent.length) return null
   return (
-    <section className="resume" aria-labelledby="resume-title">
-      <h2 id="resume-title" className="section-title">Pick up where you left off</h2>
-      <div className="resume__list">
-        {recent.map((r) => (
-          <Link key={r.key} to={r.to} className="resume__card">
-            <span className="offer__icon"><Icon name={r.icon} /></span>
-            <span className="resume__body"><strong>{r.title}</strong>{r.note && <small>{r.note}</small>}</span>
-            <Icon name="arrow" size={16} className="offer__go" />
-          </Link>
-        ))}
-      </div>
-    </section>
+    <nav className="resume" aria-labelledby="resume-title">
+      <h2 id="resume-title">Continue</h2>
+      {recent.map((r) => (
+        <Link key={r.key} to={r.to} title={r.note || undefined}><Icon name={r.icon} size={16} /><span>{r.title}</span></Link>
+      ))}
+    </nav>
   )
 }
 
-function DailyCard() {
+// one row of the quiet list under the hero: what it is, one line about it, and where it leads
+function Row({ to, href, icon, title, text, action }) {
+  const inner = (
+    <>
+      <Icon name={icon} size={20} className="now__icon" />
+      <span className="now__body"><strong>{title}</strong><span>{text}</span></span>
+      <span className="now__go">{action}<Icon name="arrow" size={15} /></span>
+    </>
+  )
+  return <li>{href ? <a href={href} target="_blank" rel="noopener">{inner}</a> : <Link to={to}>{inner}</Link>}</li>
+}
+
+function DailyRow() {
   const { score, done } = useDaily()   // done: a set left halfway
   return (
-    <Link to="/prelims/daily" className="home-groups">
-      <span className="offer__icon"><Icon name="target" /></span>
-      <span className="home-groups__body">
-        <strong>Daily 10</strong>
-        <span>{done ? quitLine(done, dayNumber(today())) : score == null ? 'Ten questions a day, and then it roasts your score. Warning: get 0 or 1 and you will be emotionally damaged. 🔥' : `You got ${score} of 10 today. A new set comes at midnight.`}</span>
-      </span>
-      <span className="btn btn--primary home-groups__cta">{done ? 'Finish the set' : score == null ? 'Play today’s set' : 'See the leaderboard'}</span>
-    </Link>
+    <Row to="/prelims/daily" icon="target" title="Daily 10"
+      text={done ? quitLine(done, dayNumber(today())) : score == null ? 'Ten questions a day, and then it roasts your score. Warning: get 0 or 1 and you will be emotionally damaged. 🔥' : `You got ${score} of 10 today. A new set comes at midnight.`}
+      action={done ? 'Finish the set' : score == null ? 'Play today’s set' : 'Leaderboard'} />
   )
 }
 
@@ -153,25 +154,11 @@ export default function Home() {
 
       <Resume />
 
-      <DailyCard />
-
-      <Link to="/groups" className="home-groups">
-        <span className="home-groups__new">New</span>
-        <span className="home-groups__body">
-          <strong>Study groups: prepare with your friends</strong>
-          <span>Make a private group, invite friends with a link, see each other’s PYQs, tests and revision, and share notes and resources.</span>
-        </span>
-        <span className="btn btn--primary home-groups__cta">Start a group</span>
-      </Link>
-
-      <a href={TELEGRAM_URL} target="_blank" rel="noopener" className="home-groups home-groups--tg">
-        <span className="offer__icon"><Icon name="telegram" /></span>
-        <span className="home-groups__body">
-          <strong>Current affairs on Telegram</strong>
-          <span>Short, exam-focused updates with GS paper tags, plus quizzes, on our free channel Target UPSC 2027.</span>
-        </span>
-        <span className="btn home-groups__cta">Join our Telegram</span>
-      </a>
+      <ul className="now">
+        <DailyRow />
+        <Row to="/groups" icon="users" title="Study groups" text="Prepare with friends: see each other’s progress and share notes." action="Start a group" />
+        <Row href={TELEGRAM_URL} icon="telegram" title="Current affairs and updates" text="Short notes with GS paper tags, quizzes and what’s new here, on our free Telegram channel." action="Join Telegram" />
+      </ul>
 
       <section className="home__section" id="home-offer" aria-labelledby="home-offer-title">
         <h2 id="home-offer-title" className="section-title">Everything inside, free</h2>
