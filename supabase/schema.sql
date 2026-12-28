@@ -690,3 +690,5 @@ create policy "anyone: send a review" on public.reviews for insert to anon, auth
 drop policy if exists "anyone: record a coffee click" on public.coffee_clicks;
 create policy "anyone: record a coffee click" on public.coffee_clicks for insert to anon, authenticated
   with check (user_id is null or user_id = (select auth.uid()));
+
+-- The owner's numbers page and the visit counter are set up by a file of their own: supabase/admin.sql

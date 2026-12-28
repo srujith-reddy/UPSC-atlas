@@ -14,5 +14,5 @@ export function cleanUrl(href) {
 }
 
 export default function SiteAnalytics() {
-  return LIVE ? <Analytics beforeSend={(e) => ({ ...e, url: cleanUrl(e.url) })} /> : null
+  return LIVE && window.location.pathname !== '/adminassrujith' ? <Analytics beforeSend={(e) => ({ ...e, url: cleanUrl(e.url) })} /> : null
 }

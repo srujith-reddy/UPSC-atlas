@@ -1,5 +1,6 @@
 import { useEffect, useSyncExternalStore } from 'react'
 import { supabase } from './supabase.js'
+import { counted, visitorId } from './visitor.js'
 
 // When the "Buy me a coffee" card appears. Only time with the tab in view counts, added up across pages and visits:
 //  - first after 5 minutes, then every 45 minutes after it is closed
@@ -55,13 +56,10 @@ export function closeSupport() { setTimeLeft(EVERY_MS); dropSupport() }
 export function coffeeClicked(event) { write(TRIP_KEY, 1); countClick(event?.currentTarget); if (state.due) closeSupport() }
 
 // One row for each click (table coffee_clicks). The visitor is a random number kept in this browser, so people can be counted, not named.
-const VISITOR_KEY = 'upscatlas.visitor'
 function countClick(link) {
-  if (!supabase || !/(^|\.)upscatlas\.in$/.test(window.location.hostname)) return // the live site only
-  let visitor = read(VISITOR_KEY)
-  if (!visitor) write(VISITOR_KEY, visitor = crypto.randomUUID())
+  if (!supabase || !counted()) return
   const place = link?.closest('.support') ? 'card' : link?.closest('.site-footer') ? 'footer' : link?.closest('.topbar') ? 'top bar' : 'phone menu'
-  supabase.from('coffee_clicks').insert({ visitor, place }).then(() => {}, () => {}) // counting must never get in the way
+  supabase.from('coffee_clicks').insert({ visitor: visitorId(), place }).then(() => {}, () => {}) // counting must never get in the way
 }
 
 const left = () => { if (Number(read(TRIP_KEY)) === 1) write(TRIP_KEY, Date.now()) }
