@@ -1,15 +1,19 @@
 // The Art & Culture museum: a 3D walk through the halls, with the text of each exhibit beside it.
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
 import { MUSEUM } from '../index.js'
 import { PHOTOS } from '../photos.js'
 import { SIZES } from '../sizes.js'
 import { POINTS } from './points.js'
+import { MAPS, sitesMap } from './maps.js'
 import { pyqQuestionLink } from '../../pyqLinks.js'
 import './museum.css'
 
+const MuseumMap = lazy(() => import('./MuseumMap.jsx'))
 const base = '/essentials/museum'
-const Arrow = ({ back }) => <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d={back ? 'M15 5l-7 7 7 7' : 'M9 5l7 7-7 7'} /></svg>
+const photoOf = (m) => m?.exhibits.find((e) => e.photo && SIZES[e.photo])?.photo
+const MapIcon = () => <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0C18.5 15.4 12 21 12 21z" /><circle cx="12" cy="10" r="2.3" /></svg>
+const Arrow = ({ back, up, down }) => <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d={up ? 'M5 15l7-7 7 7' : down ? 'M5 9l7 7 7-7' : back ? 'M15 5l-7 7 7 7' : 'M9 5l7 7-7 7'} /></svg>
 
 function Credit({ photo, note }) {
   const p = PHOTOS[photo]
@@ -19,13 +23,30 @@ function Credit({ photo, note }) {
 
 const Rows = ({ rows }) => <dl className="mu-rows">{rows.map(([k, v]) => <div key={k + v}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
 
-function Exhibit({ x, i, n, pointed }) {
+// everything in this hall, by room. It stays shut until the tab at the left edge is pressed
+function HallList({ hall, at, onPick, onClose }) {
+  const box = useRef(null)
+  useEffect(() => { const el = box.current; (el.querySelector('[aria-current]') || el.querySelector('button')).focus({ preventScroll: true }); el.querySelector('[aria-current]')?.scrollIntoView({ block: 'center' }) }, [])
+  const rooms = []
+  hall.exhibits.forEach((x, i) => { if (!rooms.length || rooms.at(-1).name !== x.room) rooms.push({ name: x.room, items: [] }); rooms.at(-1).items.push([x.title, i + 1]) })
+  const n = hall.exhibits.length
+  return (
+    <div className="mu-list" id="mu-list" ref={box}>
+      <header><h2>In this hall</h2><button type="button" onClick={onClose}>Close</button></header>
+      {rooms.map((g) => <section key={g.items[0][1]}>{g.name && <h3>{g.name}</h3>}<ol>{g.items.map(([t, i]) => <li key={i}><button type="button" aria-current={i === at ? 'true' : undefined} onClick={() => onPick(i)}><span>{i}</span>{t}</button></li>)}</ol></section>)}
+      <section><h3>End of the hall</h3><ol><li><button type="button" aria-current={at === n + 1 ? 'true' : undefined} onClick={() => onPick(n + 1)}><span aria-hidden>•</span>Small facts, places and past questions</button></li></ol></section>
+    </div>
+  )
+}
+
+function Exhibit({ x, i, n, pointed, onMap }) {
   const rest = (x.labels || []).filter((_, k) => !pointed?.[k]) // what has no line on the photo is told here
   return (
     <>
       <p className="mu-where">{x.room ? `${x.room} · ` : ''}{i + 1} of {n}</p>
       <h1>{x.title}</h1>
       <Rows rows={x.facts} />
+      {onMap && <button type="button" className="mu-mapgo" onClick={onMap}><MapIcon />See it on the map</button>}
       {x.about.map((t) => <p key={t.slice(0, 40)}>{t}</p>)}
       <p className="mu-hook">{x.hook}</p>
       {x.photo && rest.length > 0 && <><h2>Look for</h2><Rows rows={rest} /></>}
@@ -45,7 +66,7 @@ function Question({ q }) {
   )
 }
 
-function HallEnd({ hall }) {
+function HallEnd({ hall, onMap }) {
   const [part, setPart] = useState('facts')
   const [qs, setQs] = useState(null)
   useEffect(() => { let on = true; fetch('/museum/questions.json').then((r) => r.json()).then((d) => on && setQs(d[hall.id])).catch(() => {}); return () => { on = false } }, [hall.id])
@@ -63,7 +84,7 @@ function HallEnd({ hall }) {
         {c && <><h2>{c.title}</h2><div className="mu-table"><table><thead><tr>{c.head.map((t, i) => <th key={i}>{t}</th>)}</tr></thead><tbody>{c.rows.map((r) => <tr key={r[0]}>{r.map((t, i) => i ? <td key={i}>{t}</td> : <th key={i} scope="row">{t}</th>)}</tr>)}</tbody></table></div></>}
         {hall.small.map(([t, rows]) => <section key={t}><h2>{t}</h2><Rows rows={rows} /></section>)}
       </>}
-      {part === 'places' && <Rows rows={(hall.sites || []).map(([a, b, d]) => [a, d ? `${b}. ${d}` : b])} />}
+      {part === 'places' && <><button type="button" className="mu-mapgo" onClick={onMap}><MapIcon />See them on the map</button><Rows rows={(hall.sites || []).map(([a, b, d]) => [a, d ? `${b}. ${d}` : b])} /></>}
       {part === 'q' && (!qs ? <p>Loading the questions…</p> : <>
         {qs.pyq.length > 0 && <><h2>Prelims</h2><ol className="mu-qs">{qs.pyq.map((q) => <Question key={q.id} q={q} />)}</ol></>}
         {qs.mains.length > 0 && <><h2>Mains</h2><ul className="mu-mains">{qs.mains.map((q) => <li key={q.id}>{q.q} <span>{q.y}</span></li>)}</ul></>}
@@ -72,6 +93,9 @@ function HallEnd({ hall }) {
     </>
   )
 }
+
+const STEPS = { ArrowUp: 'go', KeyW: 'go', ArrowDown: 'back', KeyS: 'back', ArrowLeft: 'left', ArrowRight: 'right', KeyA: 'sideL', KeyD: 'sideR' }
+const TURN = ['ArrowLeft', 'ArrowRight'] // in the guided walk these two go to the previous and next work
 
 export default function MuseumPage() {
   const { hall: id } = useParams()
@@ -84,34 +108,56 @@ export default function MuseumPage() {
   const [open, setOpen] = useState(false) // phone: the text sheet is pulled up
   const [flat, setFlat] = useState(false) // this device cannot draw 3D
   const [dark, setDark] = useState(true)  // curtain between halls
+  const [roam, setRoam] = useState(false) // walking freely, without the guide
+  const [walked, setWalked] = useState(false) // the walking hint goes away after the first steps
+  const [ahead, setAhead] = useState(0)   // while walking: the work in front of the visitor
+  const [list, setList] = useState(false) // the list of this hall is open
+  const [map, setMap] = useState(null)
+  const through = useRef(null)            // walked through a doorway: 1 forward, -1 back
   const box = useRef(null), canvas = useRef(null), panel = useRef(null), tabs = useRef(null), lines = useRef(null), marks = useRef([])
   const eng = useRef(null), now = useRef({}), startAt = useRef(0)
   const n = hall?.exhibits.length || 0
   const x = at >= 1 && at <= n ? hall?.exhibits[at - 1] : null
   const pts = x?.photo && POINTS[hall.id]?.[x.id]
+  const ownMap = x && MAPS[hall.id]?.[x.id]
   const spec = useMemo(() => hall
-    ? { id: hall.id, name: hall.name, next: MUSEUM[h + 1] ? { id: MUSEUM[h + 1].id, name: MUSEUM[h + 1].name, photo: MUSEUM[h + 1].exhibits.find((e) => e.photo && SIZES[e.photo])?.photo } : null, exhibits: hall.exhibits.map((e) => ({ title: e.title, room: e.room, photo: e.photo && SIZES[e.photo] ? e.photo : null, facts: e.facts, points: e.photo && !!POINTS[hall.id]?.[e.id] })) }
-    : { lobby: true, doors: MUSEUM.slice(0, 2).map((m) => ({ name: m.name, photo: m.exhibits.find((e) => e.photo).photo })) }, [hall, h])
+    ? { id: hall.id, name: hall.name, next: MUSEUM[h + 1] ? { id: MUSEUM[h + 1].id, name: MUSEUM[h + 1].name, photo: photoOf(MUSEUM[h + 1]) } : null, prev: MUSEUM[h - 1] ? { name: MUSEUM[h - 1].name, photo: photoOf(MUSEUM[h - 1]) } : null, exhibits: hall.exhibits.map((e) => ({ title: e.title, room: e.room, photo: e.photo && SIZES[e.photo] ? e.photo : null, facts: e.facts, points: e.photo && !!POINTS[hall.id]?.[e.id] })) }
+    : { lobby: true, doors: MUSEUM.slice(0, 1).map((m) => ({ name: m.name, photo: m.exhibits.find((e) => e.photo).photo })) }, [hall, h])
 
   const specRef = useRef(spec); specRef.current = spec
   const enter = useCallback((k) => { setDark(true); setTimeout(() => nav(k ? `${base}/${k}` : base), 380) }, [nav])
+  const pass = useCallback((way) => { // through a doorway on foot
+    const { h: ix, hall: H } = now.current
+    through.current = way
+    enter(H ? MUSEUM[ix + way]?.id : MUSEUM[0].id)
+  }, [enter])
   const go = useCallback((i) => {
-    const { hall: H, n: N, h: ix, at: cur } = now.current
-    if (!H) { eng.current?.go(i); setAt(i); setTimeout(() => enter(MUSEUM[i - 1].id), 1500); return }
+    const { hall: H, n: N, h: ix, at: cur, roam: free } = now.current
+    setList(false); setMap(null)
+    if (free) {
+      if (H ? i > N + 1 || i < 0 : i > 0) return pass(i < 0 ? -1 : 1) // a doorway pressed while walking: keep walking on the other side
+      setRoam(false); setAhead(0)
+      if (H) { setAt(i); setNear(false); setMoving(true); eng.current?.go(i); if (panel.current) panel.current.scrollTop = 0; return }
+    }
+    if (!H) { eng.current?.go(i); setAt(i); if (!i) return; setTimeout(() => enter(MUSEUM[i - 1].id), 1500); return }
     if (i > N + 1) return enter(MUSEUM[ix + 1]?.id)
     if (i < 0) return enter(MUSEUM[ix - 1]?.id)
     if (i === cur) { setNear((v) => { eng.current?.look(!v); return !v }); return }
     setAt(i); setNear(false); setMoving(true); eng.current?.go(i)
     if (panel.current) panel.current.scrollTop = 0
-  }, [enter])
-  now.current = { hall, n, h, at, x, pts, near, go }
+  }, [enter, pass])
+  const free = () => { setList(false); setMap(null); eng.current?.roam() }
+  const back = () => go(hall ? eng.current?.nearest() || 1 : 0)
+  const showMap = (m) => { if (near) { setNear(false); eng.current?.look(false) } setList(false); setMap(m) }
+  now.current = { hall, n, h, at, x, pts, near, go, pass, roam, ahead, list, walked, free, back }
 
   // the 3D engine: made once, kept while the visitor walks from hall to hall
   useEffect(() => {
     let off = false, e
     import('./museum3d.js').then(({ mountMuseum }) => {
       if (off) return
-      try { e = mountMuseum(canvas.current, { onFrame: draw, onArrive: () => setMoving(false), onPick: (i) => now.current.go(i) }) } catch { setFlat(true); setDark(false); return }
+      try { e = mountMuseum(canvas.current, { onFrame: draw, onArrive: () => setMoving(false), onPick: (i) => now.current.go(i), onDoor: (way) => now.current.pass(way),
+        onRoam: () => { setRoam(true); setNear(false); setOpen(false); setMoving(false) } }) } catch { setFlat(true); setDark(false); return }
       eng.current = e
       if (import.meta.env.DEV) window.__museum = e
       setFlat((v) => v); measure(); start()
@@ -121,8 +167,9 @@ export default function MuseumPage() {
 
   function start() {
     if (!eng.current) return
-    setNear(false); setMoving(true); setAt(0); setOpen(false)
-    document.fonts.ready.then(() => { eng.current?.show(specRef.current, 0); measure(); requestAnimationFrame(() => setDark(false)) })
+    const way = through.current; through.current = null
+    setNear(false); setMoving(!way); setAt(0); setOpen(false); setRoam(!!way); setAhead(0); setList(false); setMap(null)
+    document.fonts.ready.then(() => { eng.current?.show(specRef.current, 0, true, specRef.current.lobby && way > 0 ? null : way); if (specRef.current.lobby && way > 0) setRoam(false); measure(); requestAnimationFrame(() => setDark(false)) })
   }
   useEffect(() => { start() }, [spec]) // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -134,14 +181,16 @@ export default function MuseumPage() {
     if (b.width >= 900) eng.current.setFree({ x: 0.015, y: top / b.height, w: (b.width - p.width - 40) / b.width, h: (b.height - top - 84) / b.height })
     else eng.current.setFree({ x: 0.04, y: top / b.height, w: 0.92, h: Math.max(0.2, (b.height * 0.52 - top) / b.height) })
   }, [])
-  const hasPanel = !!hall && at > 0
+  const hasPanel = !!hall && at > 0 && !roam
   useEffect(() => { measure(); window.addEventListener('resize', measure); return () => window.removeEventListener('resize', measure) }, [measure, hasPanel, near])
 
   // labels: a name at the side of the photo and a thin line to the very thing it names
-  function draw({ moving: m, at: i, project }) {
-    const { x: ex, pts: P, near: z } = now.current, svg = lines.current
+  function draw({ moving: m, at: i, project, roam: free, ahead: a0, walking }) {
+    const { x: ex, pts: P, ahead: was, walked: done } = now.current, svg = lines.current
+    if (free && a0 !== was) { now.current.ahead = a0; setAhead(a0) }
+    if (free && walking && !done) { now.current.walked = true; setWalked(true) }
     if (!svg) return
-    const show = ex && P && !m && !z && box.current.clientWidth >= 900 && now.current.at === i
+    const show = ex && P && !m && !free && box.current.clientWidth >= 900 && now.current.at === i
     svg.parentElement.classList.toggle('is-on', !!show)
     if (!show) return
     const a = project(i - 1, 0, 0), b = project(i - 1, 1, 1)
@@ -171,22 +220,39 @@ export default function MuseumPage() {
   useEffect(() => {
     const key = (e) => {
       if (e.target.closest?.('input, textarea, [role="dialog"]') || e.ctrlKey || e.metaKey || e.altKey) return
-      const { hall: H, at: a, go: g, near: z } = now.current
+      const { hall: H, at: a, go: g, near: z, roam: on, ahead: front, list: shown, free: start0, back: leave } = now.current
+      if (e.key === 'Escape' && shown) return setList(false)
+      if (e.target.closest?.('.mu-panel, .mu-list, .mu-map')) return
+      const way = STEPS[e.code]
+      if (way && (on || !TURN.includes(e.code))) { // walking keys start the free walk by themselves
+        e.preventDefault(); if (!on) start0()
+        eng.current?.hold(way, true); eng.current?.hold('fast', e.shiftKey); return
+      }
+      if (on) { if (e.key === 'Escape') leave(); if (e.key === 'Enter' && front && !e.target.closest?.('button, a')) g(front); return }
       if (!H) return
       if (e.key === 'ArrowRight') { e.preventDefault(); g(a + 1) }
       if (e.key === 'ArrowLeft') { e.preventDefault(); g(a - 1) }
       if (e.key === 'Escape' && z) g(a)
     }
-    window.addEventListener('keydown', key)
-    return () => window.removeEventListener('keydown', key)
+    const lift = (e) => { const way = STEPS[e.code]; if (way) eng.current?.hold(way, false); if (e.key === 'Shift') eng.current?.hold('fast', false) }
+    const stop = () => eng.current?.release()
+    window.addEventListener('keydown', key); window.addEventListener('keyup', lift); window.addEventListener('blur', stop)
+    return () => { window.removeEventListener('keydown', key); window.removeEventListener('keyup', lift); window.removeEventListener('blur', stop) }
   }, [])
   const wheel = useRef(0)
   const onWheel = (e) => { // one turn of the wheel over the hall is one step of the walk
+    if (roam) return eng.current?.nudge(Math.max(-1.6, Math.min(1.6, e.deltaY * 0.012)))
     if (!hall || Math.abs(e.deltaY) < 12 || e.timeStamp - wheel.current < 900) return
     wheel.current = e.timeStamp; go(at + (e.deltaY > 0 ? 1 : -1))
   }
   useEffect(() => { document.title = id && hall ? `${hall.name}: Art & Culture Museum · UPSCAtlas` : 'Art & Culture Museum in 3D for UPSC · UPSCAtlas' }, [id, hall])
   useEffect(() => { const t = tabs.current, el = t?.querySelector('[aria-current]'); if (el) t.scrollTo({ left: el.offsetLeft - t.clientWidth / 2 + el.clientWidth / 2, behavior: 'smooth' }) }, [id])
+
+  const hold = (way) => { // a button that walks for as long as it is held
+    const off = () => eng.current?.hold(way, false)
+    return { onPointerDown: (e) => { e.currentTarget.setPointerCapture(e.pointerId); eng.current?.hold(way, true) }, onPointerUp: off, onPointerCancel: off, onLostPointerCapture: off, onContextMenu: (e) => e.preventDefault(),
+      onKeyDown: (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); eng.current?.hold(way, true) } }, onKeyUp: off }
+  }
 
   return (
     <div className="mu" ref={box}>
@@ -200,23 +266,37 @@ export default function MuseumPage() {
         <button type="button" aria-current={hall ? undefined : 'page'} onClick={() => hall && enter('')}>Entrance</button>
         {MUSEUM.map((m) => <button key={m.id} type="button" aria-current={m.id === id ? 'page' : undefined} onClick={() => m.id !== id && enter(m.id)}>{m.name}</button>)}
       </nav>
-      {!hall && <div className="mu-hello">
-        <p>Walk through {MUSEUM.length} halls of Indian art and culture. Start at the first door, or choose any hall above.</p>
-        <button type="button" className="mu-go" onClick={() => go(1)}>Enter {MUSEUM[0].name}<Arrow /></button>
+      {!hall && !roam && <div className="mu-hello">
+        <p>Walk through {MUSEUM.length} halls of Indian art and culture. Start at the door, or choose any hall above.</p>
+        <div className="mu-ways"><button type="button" className="mu-go" onClick={() => go(1)}>Enter {MUSEUM[0].name}<Arrow /></button><button type="button" className="mu-free" onClick={free}>Walk freely</button></div>
       </div>}
-      {hall && at === 0 && <div className={`mu-title${moving ? '' : ' is-on'}`}>
+      {hall && at === 0 && !roam && <div className={`mu-title${moving ? '' : ' is-on'}`}>
         <p className="mu-where">Hall {h + 1} · {hall.when}</p>
         <h1>{hall.name}</h1>
         <p>{hall.opening}</p>
-        <button type="button" className="mu-go" onClick={() => go(1)}>Start the walk<Arrow /></button>
+        <div className="mu-ways"><button type="button" className="mu-go" onClick={() => go(1)}>Start the walk<Arrow /></button><button type="button" className="mu-free" onClick={free}>Walk freely</button></div>
       </div>}
       {hasPanel && <aside className={`mu-panel${open ? ' is-open' : ''}${near ? ' is-near' : ''}`} ref={panel}>
         <button type="button" className="mu-pull" onClick={() => setOpen((v) => !v)} aria-expanded={open}>{open ? 'Show the hall' : 'Read more'}</button>
-        {x ? <Exhibit key={x.id} x={x} i={at - 1} n={n} pointed={window.innerWidth >= 900 ? pts : null} /> : <HallEnd key={hall.id} hall={hall} />}
+        {x ? <Exhibit key={x.id} x={x} i={at - 1} n={n} pointed={window.innerWidth >= 900 ? pts : null} onMap={ownMap ? () => showMap(ownMap) : null} /> : <HallEnd key={hall.id} hall={hall} onMap={() => showMap(sitesMap(hall))} />}
       </aside>}
-      {hall && at > 0 && <div className={`mu-walk${near ? ' is-near' : ''}`}>
+      {roam && <div className="mu-roam">
+        {ahead > 0 && hall?.exhibits[ahead - 1] && <button type="button" className="mu-go" onClick={() => go(ahead)}>Read: {hall.exhibits[ahead - 1].title}</button>}
+        {!walked && <p>{matchMedia('(pointer: coarse)').matches ? 'Tap the floor to walk there. Drag to look around.' : 'Click the floor, or use the arrow keys, to walk. Drag to look around.'}</p>}
+        <div>
+          <button type="button" aria-label="Walk back" {...hold('back')}><Arrow down /></button>
+          <button type="button" aria-label="Walk forward" {...hold('go')}><Arrow up /></button>
+          <button type="button" onClick={back}>{hall ? 'Guided walk' : 'Back to the front'}</button>
+        </div>
+      </div>}
+      {hall && !map && <button type="button" className="mu-edge" aria-expanded={list} aria-controls="mu-list" onClick={() => { setMap(null); setList((v) => !v) }}>In this hall</button>}
+      {hall && list && <HallList hall={hall} at={roam ? ahead : at} onClose={() => setList(false)} onPick={(i) => { if (i === at && !roam) setList(false); else go(i) }} />}
+      {map && <Suspense fallback={null}><MuseumMap key={map.title} map={map} onClose={() => setMap(null)} /></Suspense>}
+      {hall && at > 0 && !roam && <div className={`mu-walk${near ? ' is-near' : ''}`}>
         <button type="button" onClick={() => go(at - 1)} aria-label={at === 1 ? 'Back to the door of the hall' : 'Previous exhibit'}><Arrow back /></button>
         {x?.photo && <button type="button" className="mu-near" onClick={() => go(at)} aria-pressed={near}>{near ? 'Step back' : 'Look closer'}</button>}
+        {ownMap && <button type="button" className="mu-mapbtn" aria-label="Map" onClick={() => showMap(ownMap)}><MapIcon /><span>Map</span></button>}
+        <button type="button" className="mu-freebtn" onClick={free}>Walk freely</button>
         <button type="button" className="mu-next" onClick={() => go(at + 1)}>{at <= n - 1 ? 'Next' : at === n ? 'Finish the hall' : MUSEUM[h + 1] ? `Go to ${MUSEUM[h + 1].name}` : 'Back to the entrance'}<Arrow /></button>
       </div>}
       <div className={`mu-curtain${dark ? ' is-on' : ''}`} aria-hidden />
