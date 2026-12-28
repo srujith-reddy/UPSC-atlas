@@ -41,7 +41,7 @@ const gameName = (id) => { const [kind, name] = id.split(':'); return kind === '
 
 const MAIN = [['visitors', 'Visitors', num, 'visitors', 'Everyone who opened the site, signed in or not. One browser is one visitor.'], ['accounts', 'New accounts', num, 'new accounts', 'People who signed up.'], ['learners', 'Learners', num, 'learners', 'Signed-in people who answered a question or spent time studying. Guests are not in this number.'], ['seconds', 'Minutes studied', minutes, 'minutes studied', 'Study time of signed-in people. Time of guests is under People, Guests.']]
 const ASKED = [['pyq', 'PYQs in practice', num, 'PYQs answered'], ['test', 'In timed tests', num, 'test questions answered'], ['daily', 'Daily 10', num, 'Daily 10 questions'], ['game', 'Practice games', num, 'game questions'], ['recall', 'Active Recall', num, 'recall cards opened']]
-const TABS = [['overview', 'Overview'], ['live', 'Live now'], ['sections', 'Sections'], ['signups', 'Sign-ups'], ['retention', 'Coming back'], ['questions', 'Questions'], ['people', 'People'], ['mocks', 'Open mocks'], ['reviews', 'Reviews'], ['messages', 'Messages']]
+const TABS = [['overview', 'Overview'], ['live', 'Live now'], ['sections', 'Sections'], ['signups', 'Sign-ups'], ['retention', 'Coming back'], ['questions', 'Questions'], ['people', 'People'], ['mocks', 'Open mocks'], ['reviews', 'Reviews'], ['messages', 'Messages'], ['news', 'Announcements']]
 const FILTERED = ['overview', 'live', 'sections', 'signups'] // the other parts come from accounts, not from visits
 const NONE = { who: '', device: '', region: '' }
 
@@ -337,6 +337,37 @@ function Mocks({ list, problem, reload }) {
   </>
 }
 
+// what the bell in the site's top bar shows (supabase/announcements.sql)
+function News() {
+  const [list, setList] = useState(null), [f, setF] = useState({ title: '', body: '', link: '' }), [busy, setBusy] = useState(false), [note, setNote] = useState('')
+  const say = (error) => setNote(error.code === 'PGRST202' ? 'Run supabase/announcements.sql in the Supabase SQL Editor first.' : error.code === '23514' ? 'Check the link: a page of this site starts with /, any other with https://' : `The database answered: ${error.message}`)
+  const load = useCallback(() => supabase.rpc('announcements_list').then(({ data, error }) => { if (error) say(error); else setList(data) }), [])
+  useEffect(() => { load() }, [load])
+  const act = async (name, args) => {
+    setBusy(true); setNote('')
+    const { error } = await supabase.rpc(name, args)
+    if (error) say(error); else await load()
+    setBusy(false)
+    return !error
+  }
+  const set = (k) => (e) => setF({ ...f, [k]: e.target.value })
+  return <>
+    <Card title="Write an announcement" note="Everyone sees it at once under the bell in the top bar, with a dot until they open it.">
+      <form className="ad-form" onSubmit={async (e) => { e.preventDefault(); if (await act('admin_announce', { p_title: f.title, p_body: f.body, p_link: f.link })) { setF({ title: '', body: '', link: '' }); setNote('Posted.') } }}>
+        <label>Title<input value={f.title} onChange={set('title')} required minLength={2} maxLength={80} /></label>
+        <label>Text (optional)<textarea rows="3" value={f.body} onChange={set('body')} maxLength={500} /></label>
+        <label>Link (optional)<input value={f.link} onChange={set('link')} maxLength={300} placeholder="/prelims/open-mocks or https://" /></label>
+        <button className="ad-go" disabled={busy}>Post</button>
+        {note && <p className="ad-note" role="status">{note}</p>}
+      </form>
+    </Card>
+    <Card title="Under the bell now" note="The latest 10.">
+      {list?.length ? <ul className="ad-words ad-mocks">{list.map((n) => <li key={n.id}><div><small>{date(n.at)}</small><p><b>{n.title}</b></p>{n.body && <p>{n.body}</p>}{n.link && <p>{n.link}</p>}</div>
+        <div><button type="button" className="ad-no" disabled={busy} onClick={() => { if (window.confirm(`Remove “${n.title}” for everyone? This cannot be undone.`)) act('admin_announcement_remove', { p_id: n.id }) }}>Remove</button></div></li>)}</ul> : <p className="ad-none">{list ? 'Nothing posted yet.' : 'Not loaded.'}</p>}
+    </Card>
+  </>
+}
+
 function Report({ r: all, days, live }) {
   const [tab, setTab] = useState('overview'), [f, setF] = useState(NONE)
   const [visits, setVisits] = useState(null), [insights, setInsights] = useState(null), [problem, setProblem] = useState(''), [busy, setBusy] = useState(false)
@@ -378,6 +409,7 @@ function Report({ r: all, days, live }) {
     {tab === 'questions' && <Questions r={all} days={days} />}
     {tab === 'people' && <People r={{ ...all, clickers: visits && !filtered ? visits.clickers : all.clickers }} days={days} />}
     {tab === 'mocks' && <Mocks list={mocks} problem={mocksProblem} reload={loadMocks} />}
+    {tab === 'news' && <News />}
     {tab === 'reviews' && <>
       <div className="ad-two">
         <Card title="Stars for each section" note={`${num(r.reviews)} reviews, all time.`}><Ranked max={5} rows={r.stars.map((s) => ({ name: RATED[s.id] || s.id, value: Number(s.stars), text: `${Number(s.stars).toFixed(1)} ★ · ${num(s.votes)}` }))} empty="No ratings yet." /></Card>

@@ -25,6 +25,7 @@ import { useStudyTimer } from './studyTime.js'
 import Tour from './tour/Tour.jsx'
 import { NAV } from './nav.js'
 import BackButton from './BackButton.jsx'
+import Bell from './news/Bell.jsx'
 import { Page } from './pageLoaders.js'
 import { recordPage } from './recents.js'
 
@@ -153,6 +154,7 @@ export default function App() {
             aria-label="Search the site" title="Search · Ctrl+Space">
             <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden><circle cx="11" cy="11" r="6.5" /><path d="m16 16 4.5 4.5" /></svg>
           </button>
+          <Bell />
           <ThemeSwitch />
           <Link to="/account" className={`topnav__link topnav__account${user ? ' is-user' : ''}`}>{user
             ? <><span className="topnav__avatar" aria-hidden>{(user.name || user.email || '?').trim()[0].toUpperCase()}</span><span className="topnav__long">My progress</span><span className="topnav__short">Progress</span></>

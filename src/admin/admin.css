@@ -90,6 +90,11 @@
 .ad-mocks .ad-go, .ad .ad-no { min-height: 40px; padding: 0 16px; border-radius: 10px; }
 .ad .ad-no { border: 1px solid var(--line-2); background: none; }
 .ad-mocks button:disabled { opacity: .5; }
+.ad-form { display: grid; gap: 14px; max-width: 620px; margin-top: 14px; }
+.ad-form label { display: grid; gap: 5px; color: var(--text-2); font-size: 14px; }
+.ad-form :is(input, textarea) { width: 100%; padding: 10px 12px; border: 1px solid var(--line-2); border-radius: 10px; background: var(--bg); color: var(--text); font: inherit; font-size: 15px; resize: vertical; }
+.ad-form :is(input, textarea):focus-visible { outline: 2px solid var(--accent-2); outline-offset: 1px; }
+.ad-form .ad-go { justify-self: start; } .ad-form .ad-go:disabled { opacity: .5; }
 .ad-title { margin: 0 0 14px; font: 650 22px/1.2 var(--display); }
 .ad-spark { display: block; width: 100%; height: 27px; margin: 6px 0 4px; }
 .ad-spark polyline { fill: none; stroke: var(--accent-2); stroke-width: 1.5; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
