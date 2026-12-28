@@ -4939,4 +4939,5 @@ a, button, summary, label { -webkit-tap-highlight-color: transparent; }
 }
 
 /* Geography (Essentials card): a picture from the volcano story */
+.essentials .atlas-card--museum .atlas-card__art { background: url('/art/card-museum.webp') center / cover no-repeat; }
 .essentials .atlas-card--geography .atlas-card__art { background: url('/geo/cards/volcano.webp') center 22% / cover no-repeat; }

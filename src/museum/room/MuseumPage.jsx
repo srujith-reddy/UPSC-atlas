@@ -190,11 +190,12 @@ export default function MuseumPage() {
     if (free && a0 !== was) { now.current.ahead = a0; setAhead(a0) }
     if (free && walking && !done) { now.current.walked = true; setWalked(true) }
     if (!svg) return
-    const show = ex && P && !m && !free && box.current.clientWidth >= 900 && now.current.at === i
+    const wide = box.current.clientWidth, may = ex && P && !m && !free && wide >= 900 && now.current.at === i
+    const a = may && project(i - 1, 0, 0), b = may && project(i - 1, 1, 1), other = may && project(i - 1, 0, 1), last = may && project(i - 1, 1, 0)
+    // when the visitor looks away and the picture leaves the view, its labels leave too
+    const show = a && b && other && last && Math.min(a[0], b[0]) > -20 && Math.max(a[0], b[0]) < wide + 20
     svg.parentElement.classList.toggle('is-on', !!show)
-    if (!show) return
-    const a = project(i - 1, 0, 0), b = project(i - 1, 1, 1)
-    if (!a) return
+    if (!show) { svg.querySelectorAll('path').forEach((p) => p.setAttribute('d', '')); return }
     const cols = { l: [], r: [] }
     P.forEach((p, k) => { if (p) { const [sx, sy] = project(i - 1, p[0], p[1]); cols[p[0] < 0.5 ? 'l' : 'r'].push({ k, sx, sy }) } })
     // keep the two sides even

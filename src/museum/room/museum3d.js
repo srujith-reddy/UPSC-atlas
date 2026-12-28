@@ -3,6 +3,9 @@
 import * as THREE from 'three'
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js'
 import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js'
+import { FontLoader } from 'three/addons/loaders/FontLoader.js'
+import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js'
+import { FACE, PLACES, WIDE, CAP } from './letters.js'
 import { surface, tile, lampOf, lampLight, softShadow, print, rockPlane, onTexture, freeMaps } from './surfaces.js'
 import { lookOf } from './looks.js'
 import { SIZES } from '../sizes.js'
@@ -193,6 +196,57 @@ export function mountMuseum(canvas, { onFrame, onArrive, onPick, onRoam, onDoor 
     return h
   }
 
+  // the gate of the museum: two stone piers carry an arch of wedge-shaped blocks, and the name stands out of its face
+  function stoneGate(h, z) {
+    const half = 3.3, foot = 3.3, crown = 4.9, band = 0.68, deep = 0.3, rise = crown - foot
+    const R = (half * half + rise * rise) / (2 * rise), cy = crown - R, open = Math.asin(half / R), out = R + band / 2, inn = R - band / 2
+    const lean = Math.sin(open) * R, low = cy + Math.cos(open) * inn - 0.02, seat = low + 0.18 // the arch sits flat on the caps of the piers
+    const endOut = Math.acos((seat - cy) / out), endIn = Math.acos((seat - cy) / inn)
+    const lit = (geo, x, y, side) => { // light from the upper left, the sides of a stone stay in shade
+      const n = geo.attributes.normal, p = geo.attributes.position
+      lampOf(geo, new THREE.Vector3(x * 0.96 - 0.5, y + 1.1, z + 2.1), new THREE.Vector3(x, y, z + deep))
+      for (let i = 0; i < p.count; i++) if (n.getZ(i) < 0.35) geo.attributes.lamp.setW(i, side)
+      return geo
+    }
+    const scan = (geo, size) => { const p = geo.attributes.position, n = geo.attributes.normal, uv = geo.attributes.uv; for (let i = 0; i < p.count; i++) { const e = Math.abs(n.getZ(i)) > 0.6 ? 0 : p.getZ(i); uv.setXY(i, (p.getX(i) + e) / size, (p.getY(i) + e) / size) } return geo }
+    const bevel = (t, size, depth) => ({ depth, bevelEnabled: true, bevelThickness: t, bevelSize: size, bevelOffset: -size, bevelSegments: 3, curveSegments: 10 })
+    const c = document.createElement('canvas'), g = c.getContext('2d'), px = 90, cw = 9, ch = 5.9; c.width = cw * px; c.height = ch * px
+    g.filter = 'blur(8px)'; g.fillStyle = 'rgba(0,0,0,.85)'
+    const blocks = [], count = 17
+    for (let i = 0; i < count; i++) {
+      const a0 = -open + (i / count) * open * 2, a1 = -open + ((i + 1) / count) * open * 2, pts = []
+      const o0 = i ? a0 : -endOut, i0 = i ? a0 : -endIn, o1 = i < count - 1 ? a1 : endOut, i1 = i < count - 1 ? a1 : endIn
+      for (let k = 0; k <= 4; k++) { const t = lerp(o0, o1, k / 4); pts.push(new THREE.Vector2(Math.sin(t) * out, cy + Math.cos(t) * out)) }
+      for (let k = 4; k >= 0; k--) { const t = lerp(i0, i1, k / 4); pts.push(new THREE.Vector2(Math.sin(t) * inn, cy + Math.cos(t) * inn)) }
+      const m = (a0 + a1) / 2, geo = new THREE.ExtrudeGeometry(new THREE.Shape(pts), bevel(0.014, 0.012, deep - 0.014 - (i % 2 ? 0.012 : 0)))
+      blocks.push(lit(scan(geo, 2.6), Math.sin(m) * R, cy + Math.cos(m) * R, 0.35))
+      g.beginPath(); pts.forEach((v, k) => g[k ? 'lineTo' : 'moveTo']((v.x + cw / 2) * px, (ch - v.y) * px)); g.fill()
+    }
+    // the piers: a foot, four courses and a cap the arch rests on
+    for (const s of [-1, 1]) {
+      const x = s * lean, box = (w, y0, y1, d) => { const geo = new RoundedBoxGeometry(w, y1 - y0, d, 2, 0.016).toNonIndexed(); geo.translate(x, (y0 + y1) / 2, d / 2); blocks.push(lit(scan(geo, 2.6), x, Math.max(1.5, (y0 + y1) / 2), 0.35)) }
+      box(0.98, 0, 0.3, 0.42); const step = (low - 0.24 - 0.3) / 4
+      for (let i = 0; i < 4; i++) box(0.74, 0.3 + step * i, 0.3 + step * (i + 1), i % 2 ? 0.3 : 0.285)
+      box(1, low - 0.24, low + 0.2, 0.4)
+      g.fillRect((x - 0.4 + cw / 2) * px, (ch - low - 0.2) * px, 0.8 * px, (low + 0.2) * px)
+    }
+    const under = mesh(h, new THREE.PlaneGeometry(cw, ch), keep(h, new THREE.MeshBasicMaterial({ map: keep(h, new THREE.CanvasTexture(c)), transparent: true, depthWrite: false, toneMapped: false })), 0.05, ch / 2 - 0.1, z + 0.012); under.renderOrder = 2
+    for (const x of blocks) { x.clearGroups(); x.deleteAttribute('uv1') }
+    mesh(h, mergeGeometries(blocks), keep(h, surface('rock_face_03', '#a08c78', { flat: true, relief: 0.6, sky: 0.42 })), 0, 0, z)
+    // the letters grow out of the stone: their backs are inside the arch
+    const font = new FontLoader().parse(FACE), em = (R * open * 2 - 0.62) / WIDE * 1000, base = R - CAP / 2000 * em, letters = []
+    for (const [chr, at0] of PLACES) {
+      const adv = FACE.glyphs[chr].ha / 1000 * em, turnBy = (at0 / 1000 * em + adv / 2 - WIDE / 2000 * em) / R
+      const geo = new THREE.ExtrudeGeometry(font.generateShapes(chr, em), { ...bevel(0.022, 0.014, 0.1), bevelOffset: -0.004 }), p = geo.attributes.position
+      geo.translate(-adv / 2, base, 0); geo.rotateZ(-turnBy); geo.translate(0, cy, deep - 0.05)
+      for (let i = 0; i < p.count; i++) { const X = p.getX(i), Y = p.getY(i); p.setXY(i, X + Math.sin(X * 47 + Y * 31) * 0.003, Y + Math.sin(X * 29 - Y * 61) * 0.003) }
+      geo.computeVertexNormals(); geo.clearGroups()
+      letters.push(lit(scan(geo, 2.4), Math.sin(turnBy) * R, cy + Math.cos(turnBy) * R, 0.12))
+    }
+    mesh(h, mergeGeometries(letters), keep(h, surface('rock_face_03', '#fff4e4', { flat: true, relief: 0.6, sky: 0.55 })), 0, 0, z)
+    for (const x of [...blocks, ...letters]) x.dispose()
+  }
+
   function buildLobby(spec) { // the entrance hall: one lit door, the first hall of the walk
     const h = start('lobby'), width = 11, height = 5.6, len = 13, z0 = 8
     h.id = 'lobby'
@@ -200,8 +254,7 @@ export function mountMuseum(canvas, { onFrame, onArrive, onPick, onRoam, onDoor 
     for (const s of [-1, 1]) mesh(h, lampOf(tile(new THREE.PlaneGeometry(width / 2, height), width / 2, height, size, s < 0 ? 0 : width / 2), new THREE.Vector3(s * 1.9, height - 0.3, back + 2.2), new THREE.Vector3(s * 1.9, 2.7, back)), wallM, s * width / 4, height / 2, back)
     for (const s of [-1, 1]) { const m = mesh(h, lampOf(tile(new THREE.PlaneGeometry(width / 2, height), width / 2, height, size), new THREE.Vector3(s * 2.4, height - 0.3, z0 - 2.2), new THREE.Vector3(s * 2.4, 2.4, z0)), wallM, s * width / 4, height / 2, z0); m.rotation.y = Math.PI }
     h.walk = { x: 3.5, far: back + 0.9, near: z0 - 0.9, door: 1.4, back: false }
-    const t = keep(h, print([{ text: 'Art & Culture Museum', size: 96, weight: 700, max: 1 }], { w: 1400, h: 150, top: 4 }))
-    mesh(h, new THREE.PlaneGeometry(5.4, 0.58), keep(h, new THREE.MeshBasicMaterial({ map: t, transparent: true, toneMapped: false })), 0, 4.55, back + 0.03)
+    stoneGate(h, back)
     spec.doors.forEach((d, i) => {
       const x = 0, dw = 3, dh = 3.2, g = new THREE.Group(); g.position.set(x, 0, back); h.group.add(g)
       for (const s of [-1, 1]) mesh(h, new RoundedBoxGeometry(0.16, dh + 0.16, 0.36, 2, 0.02), h.frame, s * (dw / 2 + 0.08), (dh + 0.16) / 2, 0.1, g)
@@ -363,7 +416,9 @@ export function mountMuseum(canvas, { onFrame, onArrive, onPick, onRoam, onDoor 
   function project(i, x, y) { // a point of photo i on the screen, in pixels
     const f = hall?.frames[i]
     if (!f?.g || !f.w) return null
-    v.set((x - 0.5) * f.w, (0.5 - y) * f.h, 0.03); f.g.localToWorld(v); v.project(camera)
+    v.set((x - 0.5) * f.w, (0.5 - y) * f.h, 0.03); f.g.localToWorld(v)
+    if (v.clone().applyMatrix4(camera.matrixWorldInverse).z > -0.2) return null // behind the visitor
+    v.project(camera)
     return [(v.x + 1) / 2 * size.w, (1 - v.y) / 2 * size.h]
   }
   function frame(now) {

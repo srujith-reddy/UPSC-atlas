@@ -9,7 +9,7 @@ export default function Essentials() {
         <p className="eyebrow">Maps and timelines</p>
         <h1 className="display">Essentials</h1>
         <p className="lede">
-          Interactive maps, history and environment timelines, a defence handbook, geography in 3D, economy and polity step by step, and look-alikes that UPSC swaps.
+          A 3D art and culture museum, interactive maps, history and environment timelines, a defence handbook, geography in 3D, economy and polity step by step, and look-alikes that UPSC swaps.
         </p>
         {live > 0 && (
           <p className="live-count" aria-live="polite">
@@ -19,6 +19,14 @@ export default function Essentials() {
         )}
       </section>
       <section className="atlas-grid">
+        <Link to="/essentials/museum" className="atlas-card atlas-card--museum">
+          <div className="atlas-card__art" aria-hidden />
+          <div className="atlas-card__body">
+            <h2>Art &amp; Culture museum</h2>
+            <p>Walk through 19 halls in 3D, from Bhimbetka’s rock paintings to modern art. 255 exhibits with labels on the photos, maps of Ashoka’s edicts and the Buddha’s journey, and past questions.</p>
+            <span className="pill pill--live">Open</span>
+          </div>
+        </Link>
         <Link to="/geography" className="atlas-card atlas-card--geography">
           <div className="atlas-card__art" aria-hidden />
           <div className="atlas-card__body">
