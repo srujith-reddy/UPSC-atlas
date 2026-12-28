@@ -12,6 +12,7 @@ import { useAccount } from './AccountContext.jsx'
 import { joinLiveVisitors } from './liveVisitors.js'
 import MessageBar from './MessageBar.jsx'
 import SupportPopup from './SupportPopup.jsx'
+import ReviewCard from './ReviewCard.jsx'
 import logo from './logo.svg'
 import { COFFEE_URL, coffeeClicked, useQuiet } from './support.js'
 import Icon from './icons.jsx'
@@ -165,6 +166,7 @@ export default function App() {
       {focusable && focus && <FocusButton on toggle={toggleFocus} />}
       <CommandBar />
       <SupportPopup />
+      <ReviewCard />
       <SignupNudge />
       <Tour />
       <Timer />
