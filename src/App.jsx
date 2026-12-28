@@ -29,7 +29,7 @@ import { recordPage } from './recents.js'
 
 const {
   Pyq, ActiveRecall, Tricks, PrelimsAnalysis, CsatGuide, CsatLesson, CsatFacts, Planner, Syllabus, PracticeHub, PolityPractice, BoxGame, DailyPage, MainsPage,
-  MapPractice, MapsPage, TimelinePage, EnvTimeline, ModernTimeline, DefencePage, EconomyPage, PolityPage, GeoHome, GeoWorld, LookalikesPage, NotesPage, GroupsPage, Account, About,
+  MapPractice, MapsPage, TimelinePage, EnvTimeline, ModernTimeline, DefencePage, EconomyPage, MuseumPage, PolityPage, GeoHome, GeoWorld, LookalikesPage, NotesPage, GroupsPage, Account, About,
 } = Page
 
 // Geography is listed under Essentials but has its own address
@@ -60,7 +60,7 @@ export default function App() {
   useNotesSync(user?.id)
   useStudyTimer(user?.id)
   const notes = pathname === '/notes' || pathname.startsWith('/notes/')
-  const fullBleed = pathname.startsWith('/essentials/maps') || pathname.startsWith('/essentials/timeline') || pathname.startsWith('/essentials/environment') || pathname.startsWith('/essentials/modern-history') || pathname.startsWith('/prelims/active-recall/')
+  const fullBleed = pathname.startsWith('/essentials/maps') || pathname.startsWith('/essentials/museum') || pathname.startsWith('/essentials/timeline') || pathname.startsWith('/essentials/environment') || pathname.startsWith('/essentials/modern-history') || pathname.startsWith('/prelims/active-recall/')
   const geo = pathname.startsWith('/geography/') // full width, but it scrolls
   // Focus mode: a timeline fills the whole screen, without the site's bar, its own bars or the browser's.
   // Where a browser has no full screen (iPhone), it still fills the page.
@@ -251,6 +251,7 @@ const Pages = memo(function Pages({ shown, plain }) {
           <Route path="/essentials/modern-history" element={<ModernTimeline />} />
           <Route path="/essentials/defence" element={<DefencePage />} />
           <Route path="/essentials/economy" element={<EconomyPage />} />
+          <Route path="/essentials/museum/:hall?" element={<MuseumPage />} />
           <Route path="/geography" element={<GeoHome />} />
           <Route path="/geography/:world" element={<GeoWorld />} />
           <Route path="/essentials/polity" element={<PolityPage />} />

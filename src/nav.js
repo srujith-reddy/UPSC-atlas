@@ -27,6 +27,7 @@ export const NAV = [
     ['/essentials/environment', 'Environment conventions', 'Summits, treaties and COPs'],
     ['/essentials/defence', 'Defence technology', 'Missiles, aircraft, navy, space'],
     ['/essentials/economy', 'Economy: what leads to what', 'Repo, CRR, rupee, inflation, step by step'],
+    ['/essentials/museum', 'Art & Culture museum', 'Walk through 19 halls in 3D'],
     ['/essentials/polity', 'Polity: how it works', 'Bills, elections, emergencies, step by step'],
     ['/essentials/look-alikes', 'Look-alikes', 'What UPSC swaps, compared in pictures'],
   ] },

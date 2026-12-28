@@ -42,6 +42,7 @@ const PAGES = [
   ['/essentials/timeline', 'Ancient and medieval Indian history timeline for UPSC: kingdoms, rulers and events with maps and study notes.', 0.8],
   ['/essentials/modern-history', 'Modern Indian history timeline for UPSC, 1498 to 1950, year by year: Governors-General, wars, Acts, reformers, Congress sessions and the freedom struggle.', 0.8],
   ['/essentials/environment', 'Environment and climate conventions for UPSC, from 1945 to COP31: every summit, treaty and COP on a timeline, with a flowchart and a comparison table.', 0.8],
+  ['/essentials/museum', 'Walk through 19 halls of Indian art and culture in 3D: Harappan art, stupas, Buddhism, Jainism, temples, murals, bronzes, miniatures, music and dance, with labels on the photos and past UPSC questions.', 0.9],
   ['/essentials/economy', 'Economy for UPSC Prelims, step by step: what happens when the repo rate, CRR, oil price, rupee or US rates change, with the reason for each step and PYQs.', 0.9],
   ['/essentials/polity', 'Polity for UPSC Prelims, step by step: how a Bill, an amendment, an election, a removal or an emergency works, with Articles, majorities, real cases and PYQs.', 0.9],
   ['/essentials/look-alikes', 'Terms that UPSC Prelims swaps, compared in pictures: bills, writs, FDI and FPI, LPG and LNG, temple styles, hydrogen colours. With PYQs and a quick game.', 0.9],

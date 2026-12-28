@@ -1,0 +1,99 @@
+/* The Art & Culture museum. The hall is dark in both themes, so the page always uses the site's own dark colours. */
+.mu { --bg: #07090d; --surface: #11161e; --surface-2: #161c26; --line: #1f2733; --line-2: #2a3442; --text: #e6e9ee; --text-2: #a2abb8;
+  --accent-2: #34d399; --accent-solid: #047857; --accent-solid-2: #065f46; --on-accent: #ffffff; --glass: rgba(12, 16, 22, .96);
+  position: relative; height: 100%; min-height: 440px; overflow: hidden; background: #07090d; color: var(--text); user-select: none; }
+.mu canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: pan-y; cursor: grab; }
+.mu canvas:active { cursor: grabbing; }
+.mu button { font: 600 15px/1.3 var(--sans); color: var(--text); cursor: pointer; }
+.mu button:focus-visible, .mu a:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 2px; }
+.mu h1 { margin: 0; font: 700 25px/1.22 var(--display); color: var(--text); text-wrap: balance; }
+
+.mu-tabs { position: absolute; z-index: 4; inset: 0 0 auto; display: flex; gap: 2px; padding: 9px 14px; overflow-x: auto; scrollbar-width: none; background: linear-gradient(rgba(7, 9, 13, .88), rgba(7, 9, 13, .5) 72%, transparent); }
+.mu-tabs::-webkit-scrollbar { display: none; }
+.mu-tabs button { flex: none; padding: 9px 13px; border: 0; border-radius: 9px; background: none; color: var(--text-2); font-weight: 500; font-size: 14.5px; transition: color .15s, background .15s; }
+.mu-tabs button:hover { color: var(--text); background: rgba(148, 163, 184, .14); }
+.mu-tabs [aria-current] { color: var(--on-accent); background: var(--accent-solid); font-weight: 650; }
+.mu-tabs [aria-current]:hover { color: var(--on-accent); background: var(--accent-solid); }
+
+.mu-panel { position: absolute; z-index: 3; top: 66px; right: 16px; bottom: 16px; width: min(400px, 36vw); padding: 22px 24px 26px; overflow-y: auto; overscroll-behavior: contain; border: 1px solid var(--line-2); border-radius: 16px; background: var(--glass); user-select: text; transition: transform .45s cubic-bezier(.2, .7, .2, 1), opacity .3s; scrollbar-color: rgba(162, 171, 184, .4) transparent; }
+.mu-panel > * { animation: mu-in .5s both; }
+@keyframes mu-in { from { opacity: 0; transform: translateY(8px); } }
+.mu-panel h2 { margin: 24px 0 8px; font: 650 16px/1.35 var(--display); color: var(--accent-2); }
+.mu-panel p { margin: 12px 0 0; font-size: 16px; line-height: 1.6; color: var(--text); }
+.mu .mu-where { margin: 0 0 6px; font-size: 14px; line-height: 1.4; color: var(--accent-2); }
+.mu-rows { margin: 14px 0 0; }
+.mu-rows > div { display: grid; grid-template-columns: minmax(96px, 34%) 1fr; gap: 12px; padding: 7px 0; border-top: 1px solid var(--line-2); font-size: 15px; line-height: 1.45; }
+.mu-rows dt { color: var(--text-2); }
+.mu-rows dd { margin: 0; }
+.mu-panel .mu-hook { margin-top: 18px; padding: 12px 14px; border-radius: 10px; font-weight: 600; background: rgba(16, 185, 129, .12); color: #a7f3d0; }
+.mu-panel .mu-credit { margin-top: 18px; font-size: 13px; line-height: 1.5; color: var(--text-2); overflow-wrap: anywhere; }
+.mu-panel a { color: var(--accent-2); }
+.mu-pull { display: none; }
+
+.mu-parts { display: flex; gap: 4px; margin: 16px 0 4px; padding: 4px; border-radius: 11px; background: rgba(148, 163, 184, .1); }
+.mu-parts button { flex: 1; padding: 8px 6px; border: 0; border-radius: 8px; background: none; font-size: 14px; color: var(--text-2); }
+.mu-parts [aria-selected="true"] { color: var(--on-accent); background: var(--accent-solid); }
+.mu-must { margin: 0; padding-left: 18px; font-size: 15.5px; line-height: 1.55; }
+.mu-must li + li { margin-top: 6px; }
+.mu-table { overflow-x: auto; }
+.mu-table table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.4; }
+.mu-table th, .mu-table td { padding: 7px 8px 7px 0; text-align: left; vertical-align: top; border-top: 1px solid var(--line-2); }
+.mu-table th { font-weight: 500; color: var(--text-2); }
+.mu-qs { margin: 0; padding-left: 20px; }
+.mu-qs > li { padding: 10px 0 14px; }
+.mu-panel .mu-q { margin: 0; font-size: 15.5px; white-space: pre-line; }
+.mu-q span, .mu-mains span { color: var(--accent-2); font-size: 14px; }
+.mu-qs ol { margin: 8px 0; padding-left: 22px; font-size: 15px; line-height: 1.5; }
+.mu-qs .is-right { font-weight: 700; color: #6ee7b7; }
+.mu .mu-link { padding: 0; border: 0; background: none; color: var(--accent-2); text-decoration: underline; text-underline-offset: 3px; }
+.mu-qs a { font-size: 15px; }
+.mu-mains { margin: 0; padding-left: 18px; font-size: 15.5px; line-height: 1.55; }
+.mu-mains li + li { margin-top: 10px; }
+
+.mu-walk { position: absolute; z-index: 3; left: calc((100% - min(400px, 36vw) - 16px) / 2); bottom: 20px; transform: translateX(-50%); display: flex; gap: 8px; }
+.mu-walk.is-near { left: 50%; }
+.mu-panel.is-near { transform: translateX(calc(100% + 24px)); opacity: 0; pointer-events: none; }
+.mu-walk button, .mu-go { display: inline-flex; align-items: center; gap: 8px; min-height: 46px; padding: 0 18px; border: 1px solid var(--line-2); border-radius: 12px; background: var(--glass); white-space: nowrap; transition: background .15s, border-color .15s; }
+.mu-walk button:hover { border-color: #3a4658; }
+.mu .mu-next, .mu .mu-go { color: var(--on-accent); background: var(--accent-solid); border-color: transparent; }
+.mu .mu-next:hover, .mu .mu-go:hover { background: var(--accent-solid-2); }
+
+.mu-title, .mu-hello { position: absolute; z-index: 3; left: 0; right: 0; bottom: 0; display: grid; justify-items: center; gap: 12px; padding: 120px 24px 40px; text-align: center; pointer-events: none; background: linear-gradient(transparent, rgba(7, 9, 13, .82) 46%); }
+.mu-title > *, .mu-hello > * { pointer-events: auto; margin: 0; }
+.mu-title { opacity: 0; transform: translateY(14px); transition: opacity .7s, transform .9s cubic-bezier(.2, .7, .2, 1); }
+.mu-title.is-on { opacity: 1; transform: none; }
+.mu-title h1 { font-size: clamp(30px, 4.4vw, 52px); letter-spacing: -.01em; }
+.mu-title p:not(.mu-where), .mu-hello p { max-width: 620px; font-size: 18px; line-height: 1.55; color: var(--text); text-wrap: balance; }
+.mu-go { margin-top: 6px !important; }
+
+.mu-marks { position: absolute; inset: 0; z-index: 2; pointer-events: none; opacity: 0; transition: opacity .25s; }
+.mu-marks.is-on { opacity: 1; transition: opacity .6s .1s; }
+.mu-marks svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.mu-marks path { fill: none; stroke: #ecfdf5; stroke-width: 1.4; }
+.mu-marks .mu-under { stroke: rgba(0, 0, 0, .55); stroke-width: 3.6; }
+.mu-marks circle { fill: #34d399; stroke: rgba(0, 0, 0, .7); stroke-width: 1.6; }
+.mu-mark { position: absolute; left: 0; top: 0; width: 0; height: 0; margin: 0; }
+.mu-mark > * { position: absolute; width: 158px; text-shadow: 0 1px 3px #000, 0 0 12px #000; }
+.mu-mark b { top: 0; transform: translateY(-50%); font: 650 15px/1.25 var(--sans); color: #ffffff; }
+.mu-mark:has(span) b { top: auto; bottom: -9px; transform: none; }
+.mu-mark span { top: 12px; font-size: 13.5px; line-height: 1.35; color: #d5dbe3; }
+.mu-mark.is-l > * { right: 8px; text-align: right; }
+.mu-mark.is-r > * { left: 8px; }
+
+.mu-curtain { position: absolute; inset: 0; z-index: 5; background: #07090d; opacity: 0; pointer-events: none; transition: opacity .7s; }
+.mu-curtain.is-on { opacity: 1; transition: opacity .36s; }
+.mu-flat { position: absolute; left: 4%; top: 80px; max-width: 55%; max-height: calc(100% - 180px); object-fit: contain; }
+
+@media (max-width: 899px) {
+  .mu-panel { left: 0; right: 0; top: auto; bottom: 0; width: auto; height: 48%; padding: 12px 18px 84px; border-radius: 18px 18px 0 0; border-width: 1px 0 0; transition: height .35s cubic-bezier(.2, .7, .2, 1); }
+  .mu-panel.is-near { transform: translateY(100%); }
+  .mu-panel.is-open { height: calc(100% - 62px); }
+  .mu-panel .mu-pull { display: block; margin: 0 auto 8px; padding: 8px 16px; border: 0; border-radius: 999px; background: rgba(148, 163, 184, .14); font-size: 14px; color: var(--text-2); }
+  .mu-panel h1 { font-size: 22px; }
+  .mu-walk, .mu-walk.is-near { left: 0; right: 0; bottom: 0; padding: 10px 12px 12px; transform: none; background: #0c1016; }
+  .mu-walk .mu-next { flex: 1; justify-content: center; overflow: hidden; text-overflow: ellipsis; }
+  .mu-title, .mu-hello { padding: 90px 20px 30px; }
+  .mu-title p:not(.mu-where), .mu-hello p { font-size: 17px; }
+}
+@media (prefers-reduced-motion: reduce) { .mu * { animation: none !important; transition: none !important; } }
+.app--full:has(.mu) ~ .cmd-cube, body:has(.mu) .cmd-cube { display: none; } /* the search button at the top of the page still opens search */

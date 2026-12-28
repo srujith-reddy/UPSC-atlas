@@ -1,0 +1,25 @@
+// All museum halls, in walking order.
+import { HALLS as FIRST } from './halls.js'
+import { MAURYAN } from './mauryan.js'
+import { STUPAS } from './stupas.js'
+import { FAITHS } from './faiths.js'
+import { TEMPLES } from './temples.js'
+import { MURALS } from './murals.js'
+import { BRONZES } from './bronzes.js'
+import { BHAKTI } from './bhakti.js'
+import { FORTS } from './forts.js'
+import { MINIATURES } from './miniatures.js'
+import { REVOLT } from './revolt.js'
+import { STAGE } from './stage.js'
+import { WORDS } from './words.js'
+import { LIVING } from './living.js'
+import { SCREEN } from './screen.js'
+import { ICONOGRAPHY } from './iconography.js'
+import { BUDDHISM } from './buddhism.js'
+import { JAINISM } from './jainism.js'
+import { GAPS } from './gaps.js'
+import { EXTRA } from './extra.js'
+import { LABELS } from './labels.js'
+
+export const MUSEUM = [...FIRST, MAURYAN, STUPAS, BUDDHISM, JAINISM, ICONOGRAPHY, FAITHS, TEMPLES, MURALS, BRONZES, BHAKTI, FORTS, MINIATURES, REVOLT, STAGE, WORDS, LIVING, SCREEN]
+  .map(h => ({ ...h, exhibits: h.exhibits.map(x => ({ ...x, labels: x.labels || (x.photo && LABELS[h.id]?.[x.id]) || [] })), small: [...(h.small || []), ...(EXTRA[h.id] || []), ...(GAPS[h.id] || [])] }))

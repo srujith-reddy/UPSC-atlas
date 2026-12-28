@@ -1,0 +1,31 @@
+// Hall: a small hall for old science, cinema and honours. Kept short on purpose: these are rarely asked.
+export const SCREEN = {
+  id: 'screen', name: 'Old science, cinema, honours', when: 'A small hall',
+  opening: 'A dot on birch bark, a sundial as tall as a house, and a white sheet with moving pictures.',
+  intro: 'This hall is short on purpose. Learn the few lines here and move on.',
+  exhibits: [
+    { id: 'science', room: 'Old science', title: 'Numbers, stars and medicine', photo: 'bakhshali', photoNote: 'A leaf of the Bakhshali manuscript',
+      facts: [['Baudhayana', 'Geometry of fire altars; the rule we call Pythagoras'], ['Aryabhata', 'Aryabhatiya, 499; the earth turns'], ['Brahmagupta', '628; rules for zero'], ['Bhaskara II', 'Lilavati'], ['Charaka', 'Medicine'], ['Sushruta', 'Surgery']],
+      labels: [['Birch bark', 'broken at the edges'], ['Dot', 'used in the book for zero']],
+      about: ['Varahamihira wrote the Brihat Samhita. It speaks of rain, earthquakes and finding water by watching termite hills. Madhava of Kerala worked on infinite series.', 'Wootz steel from the south made the famous Damascus blades. The iron pillar of Mehrauli has stood for 1,600 years with little rust.'],
+      hook: 'Charaka heals, Sushruta cuts, Brahmagupta rules zero.' },
+    { id: 'jantar', room: 'Old science', title: 'Jantar Mantar', photo: 'jantar', photoNote: 'Samrat Yantra, Jaipur',
+      facts: [['Built by', 'Sawai Jai Singh II, 18th century'], ['Five places', 'Delhi, Jaipur, Ujjain, Mathura, Varanasi'], ['World Heritage', 'Jaipur, 2010']],
+      about: ['He built instruments as large as houses, to read the sky with the naked eye. The one at Mathura is gone.'],
+      hook: 'Five by Jai Singh; Jaipur is on the World Heritage list.' },
+    { id: 'cinema', room: 'Cinema', title: 'Cinema in one look', photo: 'pather', photoNote: 'Pather Panchali',
+      facts: [['Raja Harishchandra', '1913, Dadasaheb Phalke; first full Indian feature'], ['Alam Ara', '1931, Ardeshir Irani; first with sound'], ['Pather Panchali', '1955, Satyajit Ray'], ['Dadasaheb Phalke Award', 'The highest in cinema; since 1969']],
+      about: ['Parallel cinema wanted real streets and real hunger in place of dreams and songs. Its big names are Satyajit Ray, Ritwik Ghatak and Mrinal Sen.'],
+      hook: '1913 silent, 1931 sound.' },
+    { id: 'honours', room: 'Honours', title: 'Honours', photo: null,
+      facts: [['Bharat Ratna', '1954; carries no money; not a title (Article 18)'], ['Padma awards', 'Vibhushan, Bhushan, Shri'], ['Jnanpith', 'Writers; given by a private trust'], ['Sahitya Akademi', '24 languages; a national body']],
+      about: ['In 1996 the Supreme Court said that these awards do not break Article 18, but no one may use them before or after a name.'],
+      hook: 'Honour yes, title no.' },
+  ],
+  small: [
+    ['Old science, small facts', [['Kanada', 'Atoms, anu'], ['Mahaviracharya', 'Ganita Sara Sangraha, 9th century'], ['Vagbhata', 'Ashtanga Hridaya'], ['Nagarjuna the chemist', 'Rasaratnakara'], ['Zawar', 'Rajasthan; zinc was distilled here'], ['Yuktikalpataru', 'Ships; linked with King Bhoja'], ['Faizi', 'Put Lilavati into Persian']]],
+  ],
+  sites: [['Jaipur', 'Rajasthan', 'Jantar Mantar'], ['Zawar', 'Rajasthan', 'Zinc']],
+  must: ['Bharat Ratna carries no money and is not a title.', 'Brahmagupta gave the rules for zero.'],
+  pyq: [], mains: [],
+}
