@@ -3,6 +3,7 @@
 // involved. Without Supabase configured the count stays null and nothing is shown.
 import { useSyncExternalStore } from 'react'
 import { supabase } from './supabase.js'
+import { isRobot } from './visitor.js'
 
 const listeners = new Set()
 let count = null
@@ -25,7 +26,8 @@ function visitorKey() {
 // only visitors on the real site count: local dev servers, Vercel previews and other copies stay out
 const LIVE_HOSTS = ['upscatlas.in', 'www.upscatlas.in']
 
-export function joinLiveVisitors() {
+/** watchOnly: see the count without being part of it (the owner's page). Robots are never part of it. */
+export function joinLiveVisitors(watchOnly = false) {
   if (joined || !supabase || !LIVE_HOSTS.includes(window.location.hostname)) return
   joined = true
   const channel = supabase.channel('live-visitors', { config: { presence: { key: visitorKey() } } })
@@ -35,7 +37,7 @@ export function joinLiveVisitors() {
       listeners.forEach((notify) => notify())
     })
     .subscribe((status) => {
-      if (status === 'SUBSCRIBED') channel.track({ since: new Date().toISOString() })
+      if (status === 'SUBSCRIBED' && !watchOnly && !navigator.webdriver && !isRobot()) channel.track({ since: new Date().toISOString() })
     })
 }
 

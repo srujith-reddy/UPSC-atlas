@@ -3,6 +3,7 @@ import { useAccount } from '../AccountContext.jsx'
 import { supabase } from '../supabase.js'
 import { PARTS } from '../review.js'
 import { SECTIONS, markOwner } from '../visitor.js'
+import { joinLiveVisitors, useLiveVisitors } from '../liveVisitors.js'
 import './admin.css'
 
 // The owner's numbers. Everything comes from admin_report (supabase/admin.sql), which answers only accounts in the admins table.
@@ -86,10 +87,12 @@ const Card = ({ title, note, children }) => <section className="ad-card"><h2>{ti
 
 // people on the site at this moment; asked again every 30 seconds while the tab is in view
 function Live({ list: now }) {
+  const open = useLiveVisitors()
+  useEffect(() => { joinLiveVisitors(true) }, [])
   if (!now) return <p className="ad-none">Loading…</p>
   const count = (f) => Object.entries(now.reduce((a, p) => { const k = f(p); a[k] = (a[k] || 0) + 1; return a }, {})).sort((a, b) => b[1] - a[1]).map(([name, n]) => ({ name, value: n, text: num(n) }))
   return <>
-    <Card title={now.length === 1 ? '1 person is here now' : `${num(now.length)} people are here now`} note="Seen in the last two and a half minutes. The list renews itself every 30 seconds.">
+    <Card title={now.length === 1 ? '1 person is active now' : `${num(now.length)} people are active now`} note={`Using the site in the last few minutes, without you. ${open === null ? '' : `The site is open in ${num(open)} ${open === 1 ? 'browser' : 'browsers'}, the number on the Essentials page: it also counts tabs left open in the background, and you. `}The list renews itself every 30 seconds.`}>
       <Table head={['Who', 'Page', 'Region', 'Device', 'Here for']} empty="Nobody has the site open at this moment."
         rows={now.map((p) => [p.id, <Person p={p} />, pageName(p.page), regionName(p.region), DEVICES[p.device || 'unknown'], `${minutes(p.seconds)} min`])} />
     </Card>
