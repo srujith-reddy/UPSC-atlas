@@ -15,7 +15,7 @@ const PRACTICE = [
     tags: ['390+ questions', 'Timed', 'Review'] },
 ]
 const ELSEWHERE = [
-  { to: '/prelims/pyq', icon: 'questions', title: 'Prelims PYQs', text: 'Timed tests from 1991 to 2026, marked the UPSC way.' },
+  { to: '/prelims/pyq', icon: 'questions', title: 'Prelims PYQs', text: 'Timed tests using questions with available keys from 1990 to 2026.' },
   { to: '/prelims/active-recall', icon: 'recall', title: 'Active Recall', text: 'Chapter-wise questions for every subject.' },
 ]
 

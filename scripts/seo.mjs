@@ -17,10 +17,10 @@ const OG_IMAGE = `${SITE}/og.png`
 // Public pages, with the description search engines and link previews show.
 // Keep descriptions under about 160 characters.
 const PAGES = [
-  ['/', 'Free UPSC Prelims preparation: every PYQ since 1991 with explanations and timed tests, tested guessing tricks, India and World maps, timelines and recall.', 1.0],
+  ['/', 'Free UPSC Prelims preparation: past questions from 1990 with answers where available and timed tests, tested guessing tricks, India and World maps, timelines and recall.', 1.0],
   ['/prelims', 'Everything for UPSC Prelims in one place: PYQs, elimination tricks, active recall, the syllabus and a syllabus tracker. Free, no sign-up needed.', 0.8],
-  ['/prelims/pyq', 'UPSC Prelims previous year questions from 1991 to 2026 with answers and explanations. Filter by subject, topic and year, or take a timed test. Free.', 0.9],
-  ['/prelims/pyq/questions', 'Browse UPSC Prelims PYQs from 1991 to 2026 by subject, topic and year, with the official answer and an explanation for each question.', 0.7],
+  ['/prelims/pyq', 'UPSC Prelims previous year questions from 1990 to 2026 with available answers and explanations. Filter by subject, topic and year, or take a timed test. Free.', 0.9],
+  ['/prelims/pyq/questions', 'Browse UPSC Prelims PYQs from 1990 to 2026 by subject, topic and year, with answer sources and explanations where available.', 0.7],
   ['/prelims/pyq/test', 'Take a timed UPSC Prelims mock test built from real previous year questions, then review every answer with explanations and a topic-wise report card.', 0.7],
   ['/prelims/tricks', 'Which UPSC Prelims guessing tricks actually work? 49 popular elimination tricks checked against every answer key from 2011 to 2026, with PYQs to practise.', 0.9],
   ['/prelims/analysis', 'UPSC Prelims PYQ analysis 2011–2026: subject weightage by year, static vs current affairs, micro-topic trends, question formats and where the paper is heading.', 0.9],
@@ -222,16 +222,16 @@ ${exParas.length ? `<h2>Explanation</h2>\n${exParas.map((x) => `<p>${esc(x)}</p>
 </article>`
       // a comprehension question's own words are generic ("Which of the following is the most logical inference…"): add the passage's start
       const lead = flat(q.stem).length < 90 && passage ? `${flat(q.stem)} Passage: ${cut(flat(passage), 100)}` : cut(flat(q.stem), 150)
-      const description = `${lead} Answer and explanation for UPSC Prelims ${year}${label}${q.num != null ? ` Q${q.num}` : ''}.`
+      const description = `${lead} UPSC Prelims ${year}${label}${q.num != null ? ` Q${q.num}` : ''}.${ans >= 0 ? ' Answer available.' : ''}${exParas.length ? ' Explanation available.' : ''}`
       write(route, shellWith({ title: questionTitle(q), description, url: SITE + route, body, jsonld: crumbs(trail), noindex: ans < 0 }))
       if (ans >= 0) questionRoutes.push(route)
     })
-    // 1991-1994 survive only in part; a year with only a handful of questions is too thin to put forward to Google
-    const partial = paper === 'gs' && Number(year) < 1995
+    // Some early years have partial coverage; the Catalyst 1990–1992 papers have 150 numbered records, plus preserved earlier unnumbered records.
+    const partial = paper === 'gs' && Number(year) < 2011 && list.filter((q) => q.num != null).length < 150
     const whole = csat ? 'Civil Services Aptitude Test (CSAT, GS Paper II)' : Number(year) < 2011 ? 'General Studies paper' : 'General Studies Paper I'
     const body = `<article class="ssr">${crumbHtml([['UPSCAtlas', '/'], paperCrumb])}
 <h1>UPSC Prelims ${year}${label} Question Paper: ${paperName(paper, year)}</h1>
-<p>${partial ? `The ${list.length} questions we have from the ${year} UPSC Civil Services Prelims ${whole} (the archive for 1991–1994 is incomplete)` : `All ${list.length} questions from the ${year} UPSC Civil Services Prelims ${whole}`}, each with the answer and an explanation where one is known.</p>
+<p>${partial ? `The ${list.length} questions we have from the ${year} UPSC Civil Services Prelims ${whole} (this year’s archive is incomplete)` : `${list.length} stored questions from the ${year} UPSC Civil Services Prelims ${whole}`}, each with the answer and an explanation where one is known.</p>
 <ol>${list.map((q) => `<li${q.num != null ? ` value="${q.num}"` : ''}><a href="${questionPath(q.id)}">${esc(cut(flat(q.stem), 110))}</a> <small>${esc([subjectName(q.subject), csat ? q.topic : ''].filter(Boolean).join(', '))}</small></li>`).join('\n')}</ol>
 <p>Other years: ${years.filter((y) => y !== year).map((y) => `<a href="${yearPath(y, paper)}">${y}</a>`).join(' · ')}</p>
 ${otherYears.has(year) ? `<p><a href="${yearPath(year, csat ? 'gs' : 'csat')}">${year} ${csat ? 'GS Paper I' : 'CSAT'} questions</a></p>` : ''}
@@ -239,7 +239,7 @@ ${otherYears.has(year) ? `<p><a href="${yearPath(year, csat ? 'gs' : 'csat')}">$
     const thin = list.length < 20
     write(yearRoute, shellWith({
       title: yearTitle(year, paper), url: SITE + yearRoute, body, noindex: thin,
-      description: `${partial ? `${list.length} questions` : `All ${list.length} questions`} from the UPSC Prelims ${year} ${csat ? 'CSAT (GS Paper II)' : paperName(paper, year)}, with answers and explanations, topic by topic. Free.`,
+      description: `${list.length} stored questions from the UPSC Prelims ${year} ${csat ? 'CSAT (GS Paper II)' : paperName(paper, year)}, with available answers and explanations. Free.`,
       jsonld: crumbs([['UPSCAtlas', '/'], paperCrumb, [`${year}${label} paper`, yearRoute]]),
     }))
     if (!thin) yearRoutes.push(yearRoute)
@@ -270,4 +270,4 @@ fs.writeFileSync(path.join(DIST, 'sitemap.xml'),
 fs.writeFileSync(path.join(DIST, 'robots.txt'),
   `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`)
 
-console.log(`seo: ${PAGES.length} pages, ${NOINDEX.length} noindex pages, ${gsYears.length}+${csatYears.length} year papers, ${gsRoutes.filter((r) => !before2011(r)).length} GS 2011+ + ${gsRoutes.filter(before2011).length} GS 1991-2010 + ${csatRoutes.length} CSAT question pages to index, sitemaps, robots.txt`)
+console.log(`seo: ${PAGES.length} pages, ${NOINDEX.length} noindex pages, ${gsYears.length}+${csatYears.length} year papers, ${gsRoutes.filter((r) => !before2011(r)).length} GS 2011+ + ${gsRoutes.filter(before2011).length} GS 1990-2010 + ${csatRoutes.length} CSAT question pages to index, sitemaps, robots.txt`)

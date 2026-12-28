@@ -1,12 +1,12 @@
 // Addresses and titles for single questions and year papers:
 //   GS 2011+      /prelims/pyq/2024/q49        (id 2024-A-049)
-//   GS 1995-2010  /prelims/pyq/2005/q4         (id 2005-archive-004)
-//   GS 1991-1994  /prelims/pyq/1993/id-<hash>  (id cse-1993-pyqp-<hash>; these have no question number)
+//   GS 1990–1992 and 1995–2010  /prelims/pyq/1990/q4  (id 1990-archive-004)
+//   Other early archived records  /prelims/pyq/1993/id-<hash> (unnumbered historical IDs remain valid)
 //   CSAT 2011+    /prelims/pyq/csat/2024/q1    (id csat-2024-A-001)
 //   year papers   /prelims/pyq/2024, /prelims/pyq/csat/2024
 // Shared by the app and by scripts/seo.mjs, which writes a real HTML page for each one, so the two always agree.
 
-export const PAGE_YEARS = { gs: [1991, 2026], csat: [2011, 2026] }
+export const PAGE_YEARS = { gs: [1990, 2026], csat: [2011, 2026] }
 
 const base = (paper) => (paper === 'csat' ? '/prelims/pyq/csat' : '/prelims/pyq')
 const inRange = (y, paper) => Number(y) >= PAGE_YEARS[paper][0] && Number(y) <= PAGE_YEARS[paper][1]
@@ -38,7 +38,7 @@ export function questionId(year, slug, paper = 'gs') {
     const pad = String(n).padStart(3, '0')
     if (paper === 'csat') return n >= 1 && n <= 80 ? `csat-${y}-A-${pad}` : ''
     if (y >= 2011) return n >= 1 && n <= 100 ? `${y}-A-${pad}` : ''
-    return y >= 1995 && n >= 1 && n <= 150 ? `${y}-archive-${pad}` : ''
+    return (y <= 1992 || y >= 1995) && n >= 1 && n <= 150 ? `${y}-archive-${pad}` : ''
   }
   if (paper === 'gs' && y < 1995 && (m = /^id-([0-9a-f]{16})$/.exec(slug || ''))) return `cse-${y}-pyqp-${m[1]}`
   return ''
@@ -55,7 +55,7 @@ export const subjectName = (subject) => (subject === 'BeforeCSAT' ? 'General Men
 export function questionTitle(q) {
   const csat = /^csat-/.test(q.id)
   if (q.num == null) {
-    // 1991-1994 questions have no number, so the topic alone would repeat: add how the question begins
+    // For unnumbered early archive questions, add how the question begins to distinguish titles.
     const words = String(q.stem || '').split('\n')[0].replace(/\s+/g, ' ').trim()
     const start = words.length > 48 ? `${words.slice(0, words.lastIndexOf(' ', 47))}…` : words
     return `UPSC Prelims ${q.year}: ${[q.topic || subjectName(q.subject), start].filter(Boolean).join(' · ')} · UPSCAtlas`

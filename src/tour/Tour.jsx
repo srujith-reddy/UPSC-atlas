@@ -14,9 +14,9 @@ const nav = (path) => [`.topnav a.topnav__link[href="${path}"]`, '.menu-switch']
 
 const STEPS = [
   { title: 'Welcome to UPSCAtlas', icon: '👋',
-    text: 'A free workspace for UPSC Civil Services preparation: every Prelims PYQ, timed tests, maps, timelines, games, a planner, notes and study groups. This tour shows you everything in about two minutes.' },
+    text: 'A free workspace for UPSC Civil Services preparation: Prelims PYQs, timed tests, maps, timelines, games, a planner, notes and study groups. This tour shows you everything in about two minutes.' },
   { target: nav('/prelims'), title: 'Prelims PYQs & timed tests', icon: '📝', to: '/prelims/pyq',
-    text: 'Every UPSC Prelims GS and CSAT question from 1991 to 2026 (5,400+), sorted by year, subject and topic. Practise with answers and explanations, or take a timed test marked the UPSC way, with negative marking, and review every answer afterwards.' },
+    text: 'UPSC Prelims GS and CSAT questions from 1990 to 2026 (5,900+), sorted by year, subject and topic. Practise with available answers and explanations, or take a timed test with negative marking.' },
   { target: nav('/prelims'), title: 'Elimination tricks, tested', icon: '🎯', to: '/prelims/tricks',
     text: '49 popular guessing tricks, such as “statements with absolute words like only or always are wrong”, checked against every answer key since 2011: which ones work, which fail, and which option is right most often.' },
   { target: nav('/prelims'), title: 'Active Recall', icon: '🧠', to: '/prelims/active-recall',
