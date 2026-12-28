@@ -1,8 +1,8 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { SIZE, dayNumber, today } from '../daily/day.js'
+import { dayNumber, today } from '../daily/day.js'
 import { quitLine } from '../daily/quit.js'
-import { readDaily } from '../daily/store.js'
+import { useDaily } from '../daily/useDaily.js'
 import { readRecents } from '../recents.js'
 import { startTour } from '../tour/Tour.jsx'
 import Icon from '../icons.jsx'
@@ -110,10 +110,7 @@ function Resume() {
 }
 
 function DailyCard() {
-  const [{ score, done }] = useState(() => {
-    const { days, now } = readDaily(), date = today()
-    return { score: days[date], done: now?.date === date && now.picks.length < SIZE ? now.picks.length : 0 } // done: a set left halfway
-  })
+  const { score, done } = useDaily()   // done: a set left halfway
   return (
     <Link to="/prelims/daily" className="home-groups">
       <span className="offer__icon"><Icon name="target" /></span>

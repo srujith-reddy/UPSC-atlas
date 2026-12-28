@@ -55,6 +55,15 @@ export async function loadDailyBoard(day, group) {
   return data
 }
 
+// the signed-in user's own Daily 10 scores by date; the first finished set of a day counts, as on the board
+export async function loadMyDaily() {
+  if (!supabase) return {}
+  const { data, error } = await supabase.from('practice_rounds').select('game, correct').like('game', 'daily:%').eq('total', 10)
+    .order('completed_at', { ascending: false }).order('id', { ascending: false }).limit(500)
+  if (error) throw error
+  return Object.fromEntries(data.map((r) => [r.game.slice(6), r.correct]))   // newest first, so the day's first set is written last
+}
+
 export function isRecallSeen(id) { return Boolean(read().recallSeen?.[id]) }
 
 // an Active Recall question shown to the user (counted once per question)

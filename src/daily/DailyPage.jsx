@@ -13,6 +13,7 @@ import { dailySet } from './pick.js'
 import { abandonedLine, quitLine } from './quit.js'
 import { roast } from './roast.js'
 import { readDaily, streakOf, writeDaily } from './store.js'
+import { useDaily } from './useDaily.js'
 import './daily.css'
 
 const L = 'abcd'
@@ -26,6 +27,7 @@ export default function DailyPage() {
 
 function Day({ date, onNewDay }) {
   const { user } = useAccount()
+  const { saved, ready } = useDaily()
   const [bank, bankFailed] = useData('/data/pyq/gs.json')
   const [map, mapFailed] = useData(MAP)
   const set = useMemo(() => (bank && map ? dailySet(date, bank, map) : null), [bank, map, date])
@@ -44,7 +46,9 @@ function Day({ date, onNewDay }) {
   }, [ids, date])
 
   if (bankFailed || mapFailed) return <Shell date={date}><p className="d10-note" role="alert">Today’s questions could not be loaded. Check your connection and <button type="button" className="link" onClick={() => location.reload()}>try again</button>.</p></Shell>
-  if (!set) return <Shell date={date}><Spinner /></Shell>
+  // played already, on this device or on another one: straight to the result
+  const played = at < SIZE && (saved[date] != null || (!picks.length && readDaily().days[date] != null))
+  if (!set || (!ready && at < SIZE && !picks.length)) return <Shell date={date}><Spinner /></Shell>
 
   function answer(i) {
     if (picks[at] != null || at >= SIZE) return
@@ -59,7 +63,7 @@ function Day({ date, onNewDay }) {
   }
   const next = () => { setAt((n) => n + 1); window.scrollTo({ top: 0 }) }
 
-  if (at >= SIZE) return <Shell date={date}><Result date={date} set={set} ids={ids} user={user} onNewDay={onNewDay} /></Shell>
+  if (at >= SIZE || played) return <Shell date={date}><Result date={date} set={set} ids={ids} user={user} saved={saved} onNewDay={onNewDay} /></Shell>
   return (
     <Shell date={date} intro={at === 0}>
       {left && at === start && <p className="d10-quit">{left}</p>}
@@ -155,10 +159,13 @@ function IndiaMap({ x, y }) {
   )
 }
 
-function Result({ date, set, ids, user, onNewDay }) {
-  const [{ days, now }] = useState(readDaily)
+function Result({ date, set, ids, user, saved, onNewDay }) {
+  const [local] = useState(readDaily)
+  const days = { ...local.days, ...saved }
+  const now = local.now?.date === date && local.now.picks.length === SIZE ? local.now : null   // null: the set was played elsewhere
   const [sent, setSent] = useState(Boolean(now?.sent))
   const marks = now?.marks || [], right = days[date] ?? marks.filter(Boolean).length
+  const same = marks.filter(Boolean).length === right && now   // this device's answers are the ones that count
   const streak = streakOf(days, date)
   const line = roast(right, dayNumber(date))
   const [wait, setWait] = useState(() => msToNext())
@@ -166,12 +173,12 @@ function Result({ date, set, ids, user, onNewDay }) {
   useEffect(() => { const t = setInterval(() => setWait(msToNext()), 20_000); return () => clearInterval(t) }, [])
   // finished signed out, then signed in: the score joins the board now
   useEffect(() => {
-    if (!user || sent || !now || right == null) return
+    if (!user || sent || !now || right == null || saved[date] != null) return
     sendRound(`daily:${date}`, right, SIZE, right * 10).then((ok) => { if (ok) { writeDaily({ now: { ...now, sent: true } }); setSent(true) } })
   }, [user, sent]) // eslint-disable-line react-hooks/exhaustive-deps
 
   async function share() {
-    const text = `UPSCAtlas Daily 10, No. ${dayNumber(date)}: ${right}/${SIZE}\n${marks.map((m) => (m ? '🟩' : '🟥')).join('')}\n${line}\nhttps://upscatlas.in/prelims/daily`
+    const text = `UPSCAtlas Daily 10, No. ${dayNumber(date)}: ${right}/${SIZE}\n${same ? `${marks.map((m) => (m ? '🟩' : '🟥')).join('')}\n` : ''}${line}\nhttps://upscatlas.in/prelims/daily`
     try {
       if (navigator.share && matchMedia('(pointer: coarse)').matches) await navigator.share({ text })
       else { await navigator.clipboard.writeText(text); setCopied('Copied. Paste it in your group.') }
@@ -194,7 +201,8 @@ function Result({ date, set, ids, user, onNewDay }) {
           <div><dt>Streak</dt><dd>{streak} <small>{streak === 1 ? 'day' : 'days'}</small></dd></div>
           <div><dt>Next set</dt><dd>{over ? 'Ready' : <>{mins >= 60 && <>{Math.floor(mins / 60)} <small>h</small> </>}{mins % 60} <small>min</small></>}</dd></div>
         </dl>
-        {now?.ids === ids && (
+        {!now && <p className="d10-note d10-else">You played today’s set on another device, so your answers are not shown here.</p>}
+        {same && now.ids === ids && (
           <ul className="d10-areas" aria-label="Result by subject">
             {set.map((q, i) => <li key={q.id}><Tick ok={marks[i]} />{q.type === 'pyq' ? q.q.subject : q.tag}</li>)}
           </ul>

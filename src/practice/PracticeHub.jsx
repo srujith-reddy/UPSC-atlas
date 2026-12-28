@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import Icon from '../icons.jsx'
 import { POLITY_MODULES } from '../data/polity-bank.js'
+import { useDaily } from '../daily/useDaily.js'
 import { CoverageBar, sumCoverage, useCoverage } from './coverage.jsx'
 
 const PRACTICE = [
@@ -34,6 +35,7 @@ function HubCoverage({ prefix }) {
 }
 
 export default function PracticeHub() {
+  const { score, done } = useDaily()
   return (
     <div className="page practice-hub">
       <section className="hero hero--sm">
@@ -46,10 +48,10 @@ export default function PracticeHub() {
           <Link key={p.to} to={p.to} className="practice-card">
             <span className="practice-card__icon"><Icon name={p.icon} size={22} /></span>
             <span className="practice-card__title">{p.title}</span>
-            <span className="practice-card__text">{p.text}</span>
+            <span className="practice-card__text">{p.cov === 'daily:' && score != null ? `You got ${score} of 10 today. A new set comes at midnight.` : p.text}</span>
             <HubCoverage prefix={p.cov} />
             <span className="practice-card__tags">{p.tags.map((t) => <span key={t}>{t}</span>)}</span>
-            <span className="practice-card__go">Start <Icon name="arrow" size={16} /></span>
+            <span className="practice-card__go">{p.cov !== 'daily:' ? 'Start' : score != null ? 'See your result' : done ? 'Finish the set' : 'Start'} <Icon name="arrow" size={16} /></span>
           </Link>
         ))}
       </section>
