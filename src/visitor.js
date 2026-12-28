@@ -12,8 +12,10 @@ export function visitorId() {
   if (!id) write(ID, id = crypto.randomUUID())
   return id
 }
-/** Only the live site is counted, and never the owner's own browser. */
-export const counted = () => /(^|\.)upscatlas\.in$/.test(window.location.hostname) && !read(OWNER)
+// search engines and AI crawlers open pages like a browser does, mostly from the United States (Cubot is a phone, not a robot)
+export const isRobot = (ua = navigator.userAgent) => /bot|crawl|spider|slurp|headless|lighthouse|facebookexternalhit|https?:\/\//i.test(ua.replace(/cubot/gi, ''))
+/** Only people on the live site are counted, and never the owner's own browser. */
+export const counted = () => /(^|\.)upscatlas\.in$/.test(window.location.hostname) && !navigator.webdriver && !isRobot() && !read(OWNER)
 export const markOwner = () => write(OWNER, '1')
 
 // [address, id in the database, name on the owner's page]
