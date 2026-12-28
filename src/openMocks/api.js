@@ -24,6 +24,6 @@ export async function call(name, args) {
   throw new Error(code ? MESSAGES[code] : error.code === 'PGRST202' ? 'This page is being set up. Please try again a little later.' : 'That did not work. Check your connection and try again.')
 }
 
-const clock = (t) => { const [h, m] = t.split(':').map(Number); return `${h % 12 || 12}:${String(m).padStart(2, '0')} ${h < 12 ? 'am' : 'pm'}` }
+export const clock = (t) => { const [h, m] = t.split(':').map(Number); return `${h % 12 || 12}:${String(m).padStart(2, '0')} ${h < 12 ? 'am' : 'pm'}` }
 export const hours = (a, b) => (a ? `${clock(a)} to ${clock(b)}` : 'No fixed time')
 export const MODES = { online: 'Online', offline: 'Offline', both: 'Online and offline' }

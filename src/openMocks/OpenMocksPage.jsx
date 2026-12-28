@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { useAccount } from '../AccountContext.jsx'
 import { AccountForm, AuthShell } from '../pages/Account.jsx'
 import { MODES, call, hours } from './api.js'
+import { DatePicker, TimePicker } from './Pickers.jsx'
 import './openMocks.css'
 
 // Open mocks of institutes across India. People send them through a form; the owner approves each before it shows (/adminassrujith).
@@ -36,10 +37,18 @@ const EMPTY = { institute: '', date: '', gs: true, csat: true, gs_start: '', gs_
 function Form({ onSent, onClose }) {
   const [f, setF] = useState(EMPTY), [busy, setBusy] = useState(false), [error, setError] = useState('')
   const set = (k) => (e) => setF({ ...f, [k]: e.target.type === 'checkbox' ? e.target.checked : e.target.value })
+  const put = (k) => (x) => setF((now) => ({ ...now, [k]: x }))
   const offline = f.mode === 'offline' || f.mode === 'both', first = todayIST()
   async function send(e) {
     e.preventDefault()
     if (busy) return
+    // the calendar and the clocks are not form fields of the browser, so what is missing there is said here
+    const missing = !f.date ? ['date', 'Choose the date of the mock.'] : ['gs', 'csat'].filter((p) => f[p]).flatMap((p) => {
+      const a = f[`${p}_start`], b = f[`${p}_end`], name = p.toUpperCase()
+      if (!a && !b && !offline) return []
+      return !a ? [[`${p}_start`, `Choose when the ${name} paper starts.`]] : !b ? [[`${p}_end`, `Choose when the ${name} paper ends.`]] : b <= a ? [[`${p}_end`, `The ${name} paper must end after it starts.`]] : []
+    })[0]
+    if (missing) { setError(missing[1]); const box = document.getElementById(`om-${missing[0]}`); box.scrollIntoView({ block: 'center' }); box.focus({ preventScroll: true }); return }
     setBusy(true); setError('')
     const t = (paper, k) => (f[paper] && f[k]) || null
     try {
@@ -54,8 +63,7 @@ function Form({ onSent, onClose }) {
     <fieldset className="om-paper">
       <label className="om-tick"><input type="checkbox" checked={f[id]} onChange={set(id)} /> {name}</label>
       {f[id] && <div className="field__row">
-        <label className="field"><span className="field__label">Starts</span><input type="time" value={f[`${id}_start`]} onChange={set(`${id}_start`)} required={offline || !!f[`${id}_end`]} /></label>
-        <label className="field"><span className="field__label">Ends</span><input type="time" value={f[`${id}_end`]} onChange={set(`${id}_end`)} required={offline || !!f[`${id}_start`]} /></label>
+        {[['start', 'Starts'], ['end', 'Ends']].map(([k, t]) => <TimePicker key={k} id={`om-${id}_${k}`} label={t} paper={name} value={f[`${id}_${k}`]} onChange={put(`${id}_${k}`)} />)}
       </div>}
     </fieldset>
   )
@@ -65,7 +73,7 @@ function Form({ onSent, onClose }) {
       <p className="om-soft">Only full-length Prelims mocks open to everyone. We check each one before it shows on this page.</p>
       <div className="field__row">
         <label className="field"><span className="field__label">Institute conducting it</span><input value={f.institute} onChange={set('institute')} required minLength={2} maxLength={80} autoComplete="off" /></label>
-        <label className="field"><span className="field__label">Date of the mock</span><input type="date" value={f.date} onChange={set('date')} required min={first} max={later(first, 400)} /></label>
+        <DatePicker id="om-date" label="Date of the mock" value={f.date} onChange={put('date')} min={first} max={later(first, 400)} />
       </div>
       <div className="om-papers" role="group" aria-label="Papers and timings">{paper('gs', 'GS paper')}{paper('csat', 'CSAT paper')}</div>
       <fieldset className="om-mode">
