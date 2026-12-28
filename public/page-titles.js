@@ -28,6 +28,7 @@
     '/prelims/daily': 'Daily 10: Ten UPSC Prelims Questions a Day',
     '/prelims/practice': 'Practice',
     '/prelims/practice/polity': 'Polity Recall',
+    '/prelims/practice/which-box': 'Which box? Economy Game',
     '/essentials/maps': 'Atlas',
     '/essentials/timeline': 'History Timeline · Ancient & Medieval',
     '/essentials/environment': 'Environment & Climate Conventions',

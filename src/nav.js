@@ -3,7 +3,7 @@ export const NAV = [
   { to: '/prelims', label: 'Prelims', hint: 'PYQs, tests, practice games, tricks, planner', items: [
     ['/prelims/pyq', 'Previous year questions', 'GS + CSAT, tests and sub-topic sets'],
     ['/prelims/daily', 'Daily 10', 'Ten questions a day. Then it roasts your score'],
-    ['/prelims/practice', 'Practice games', 'Map games and Polity Recall'],
+    ['/prelims/practice', 'Practice games', 'Maps, Polity and Economy'],
     ['/prelims/active-recall', 'Active Recall', 'Chapter-wise self-test'],
     ['/prelims/tricks', 'Elimination tricks', '49 tricks tested on PYQs'],
     ['/prelims/analysis', 'PYQ trend analysis', 'Weightage, static vs current, micro-topics'],
@@ -86,6 +86,7 @@ export const SITE_PAGES = [
     })),
   ]),
   { to: '/prelims/practice/polity', title: 'Polity Recall', note: 'Articles, Amendments, Parts, Schedules', words: 'constitution article amendment schedule part game' },
+  { to: '/prelims/practice/which-box', title: 'Which box?', note: 'Economy card game', words: 'economy game budget revenue capital receipt expenditure current account capital account balance of payments gdp bank asset liability direct indirect tax sort' },
   { to: '/essentials/maps/india/practice', title: 'Map practice: India', note: 'Timed map game', words: 'game quiz locate' },
   { to: '/essentials/maps/world/practice', title: 'Map practice: World', note: 'Timed map game', words: 'game quiz locate' },
   { to: '/geography/earth-and-sun', title: 'The Earth and the Sun', note: 'Geography in 3D', words: 'solar system planets rotation revolution tilt axis seasons orbit perihelion aphelion leap year day night' },

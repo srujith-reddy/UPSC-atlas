@@ -28,7 +28,7 @@ import { Page } from './pageLoaders.js'
 import { recordPage } from './recents.js'
 
 const {
-  Pyq, ActiveRecall, Tricks, PrelimsAnalysis, CsatGuide, CsatLesson, CsatFacts, Planner, Syllabus, PracticeHub, PolityPractice, DailyPage, MainsPage,
+  Pyq, ActiveRecall, Tricks, PrelimsAnalysis, CsatGuide, CsatLesson, CsatFacts, Planner, Syllabus, PracticeHub, PolityPractice, BoxGame, DailyPage, MainsPage,
   MapPractice, MapsPage, TimelinePage, EnvTimeline, ModernTimeline, DefencePage, EconomyPage, PolityPage, GeoHome, GeoWorld, LookalikesPage, NotesPage, GroupsPage, Account, About,
 } = Page
 
@@ -236,6 +236,7 @@ const Pages = memo(function Pages({ shown, plain }) {
           <Route path="/prelims/daily" element={<DailyPage />} />
           <Route path="/prelims/practice" element={<PracticeHub />} />
           <Route path="/prelims/practice/polity" element={<PolityPractice />} />
+          <Route path="/prelims/practice/which-box" element={<BoxGame />} />
           <Route path="/essentials/practice" element={<Navigate to="/prelims/practice" replace />} />
           <Route path="/essentials/practice/polity" element={<Navigate to="/prelims/practice/polity" replace />} />
           <Route path="/essentials/maps/:region/practice" element={<MapPractice />} />

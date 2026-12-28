@@ -17,6 +17,9 @@ const PRACTICE = [
   { to: '/prelims/practice/polity', cov: 'polity:', icon: 'scale', title: 'Polity Recall',
     text: 'Articles, landmark Amendments, Parts and Schedules of the Constitution, with your own answer timer.',
     tags: ['390+ questions', 'Timed', 'Review'] },
+  { to: '/prelims/practice/which-box', cov: 'box:', icon: 'layers', title: 'Which box?',
+    text: 'An economy card game. Drop each card in the right box: revenue or capital, current or capital account, asset or liability.',
+    tags: ['60 cards', 'Drag or tap', 'Full explanations'] },
 ]
 const ELSEWHERE = [
   { to: '/prelims/pyq', icon: 'questions', title: 'Prelims PYQs', text: 'Timed tests from 1991 to 2026, marked the UPSC way.' },
@@ -25,13 +28,15 @@ const ELSEWHERE = [
 
 // Polity chapters are known up front; map topics count once they have been played
 const POLITY_TOTALS = Object.fromEntries(POLITY_MODULES.flatMap((m) => m.chapters.map((c) => [`polity:${m.id}:${c.id}`, c.items.length])))
+const BOX_TOTALS = Object.fromEntries(['budget', 'bop', 'gdp', 'bank', 'tax'].map((id) => [`box:${id}`, 12]))
 
 function HubCoverage({ prefix }) {
   const cov = useCoverage()
-  const keys = prefix === 'polity:' ? Object.keys(POLITY_TOTALS) : Object.keys(cov).filter((k) => k.startsWith(prefix))
-  const c = sumCoverage(cov, keys, prefix === 'polity:' ? POLITY_TOTALS : {})
+  const boxes = prefix === 'box:'
+  const keys = boxes ? Object.keys(BOX_TOTALS) : prefix === 'polity:' ? Object.keys(POLITY_TOTALS) : Object.keys(cov).filter((k) => k.startsWith(prefix))
+  const c = sumCoverage(cov, keys, boxes ? BOX_TOTALS : prefix === 'polity:' ? POLITY_TOTALS : {})
   if (!c.asked) return null
-  return <CoverageBar c={c} label={prefix === 'polity:' ? 'items asked' : `features asked in ${keys.length} played ${keys.length === 1 ? 'topic' : 'topics'}`} />
+  return <CoverageBar c={c} label={boxes ? 'cards played' : prefix === 'polity:' ? 'items asked' : `features asked in ${keys.length} played ${keys.length === 1 ? 'topic' : 'topics'}`} />
 }
 
 export default function PracticeHub() {
@@ -41,7 +46,7 @@ export default function PracticeHub() {
       <section className="hero hero--sm">
         <p className="eyebrow"><Link to="/prelims">Prelims</Link></p>
         <h1 className="display">Practice</h1>
-        <p className="lede">Short, timed rounds that make maps and the Constitution stick. Every round ends with a review of what you missed.</p>
+        <p className="lede">Short rounds that make maps, the Constitution and economy basics stick. Every round ends with a review of what you missed.</p>
       </section>
       <section className="practice-grid" aria-label="Practice sets">
         {PRACTICE.map((p) => (
