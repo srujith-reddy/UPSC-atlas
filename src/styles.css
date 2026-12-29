@@ -2772,6 +2772,20 @@ a.tool-card:hover .tool-card__go { color: var(--accent-2); transform: translateX
   .tl__navfit { height: 30px; padding: 0 9px; font-size: 12px; }
   .tl__navgrip { width: 14px; height: 30px; }
 }
+/* phones: the bar of kingdoms ruling in the year keeps one height, so the chart above it does not jump while
+   swiping; a long list scrolls inside it. On its side a phone has room for one line, which scrolls sideways. */
+@media (max-width: 600px) {
+  .tl--touch .tl__now { height: 76px; max-height: none; align-content: flex-start; overflow-y: auto; overscroll-behavior: contain; }
+  .tl--touch .tl__now span { white-space: normal; }
+  .tl--touch .tl__now i { flex: none; }
+  .tl--touch .tl__nav { bottom: 86px; }
+  .tl--touch .tl__zoom-tip { bottom: 136px; }
+  .tl--touch .tl__player { bottom: 82px; }
+}
+@media (max-height: 480px) and (min-width: 601px) {
+  .tl--touch .tl__now { height: 30px; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  .tl--touch .tl__now > * { flex: none; }
+}
 
 /* ------------------------------------------------------------------ light theme: specific fixes */
 [data-theme="light"] .btn:not(.btn--primary) { background: #fff; }
