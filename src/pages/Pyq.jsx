@@ -641,20 +641,11 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
           <aside className="pyqx__side" aria-label="Topic and actions">
             <div className="pyqx__selects">
               {sections.length > 0 && (
-                <div className="tsec" role="group" aria-label="Section">
-                  <span className="tpick__label">Section</span>
-                  <div className="tsec__tabs">
-                    {[{ id: '', label: 'Both' }, ...sections].map((item) => (
-                      <button key={item.id || 'all'} type="button" className="tsec__tab" aria-pressed={activeSection === item.id}
-                        onClick={() => updateFilters({ section: item.id, topic: '', microTopic: '' })}>
-                        {item.label}
-                        {countReady && <span className="tsec__n">
-                          {(item.id ? sectionCounts.get(item.id) ?? 0 : subjectCounts.get(subjects[0]) ?? 0).toLocaleString('en-IN')}
-                        </span>}
-                      </button>
-                    ))}
-                  </div>
-                </div>
+                <TopicPicker label="Section" value={activeSection} allLabel="All sections"
+                  groups={[{ id: 'section', label: '', items: sections.map((item) => ({
+                    id: item.id, label: item.label, count: countReady ? sectionCounts.get(item.id) ?? 0 : undefined,
+                  })) }]}
+                  onChange={(id) => updateFilters({ section: id, topic: '', microTopic: '' })} />
               )}
               <TopicPicker label="Topic" value={topic} disabled={!topicGroups.length} allLabel="All topics" placeholder="No topics"
                 groups={topicGroups.map((group) => ({
