@@ -77,7 +77,7 @@
   ],
   "capf-gs-2024-pyqp-q-2821": [
     "The intended answer assumes daytime in mainland New Zealand. In December it observes UTC+13, while Hawaii uses UTC−10 and most of Alaska UTC−9. At noon on 31 December in New Zealand, it is 1 pm in Hawaii and 2 pm in most of Alaska on 30 December.",
-    "The date alone is insufficient. At 11:30 pm in New Zealand, both places have already reached 31 December. The stored choice is possible for most of the day, but the question needs a clock time for a unique answer."
+    "The date alone is insufficient. At 11:30 pm in New Zealand, both places have already reached 31 December. The answer key's choice is possible for most of the day, but the question needs a clock time for a unique answer."
   ],
   "capf-gs-2024-pyqp-q-2948": [
     "Lithification turns loose sediment into sedimentary rock through compaction and cementation. For instance, grains of sand pressed and cemented together form sandstone. Metamorphism changes an existing rock through heat and pressure while it remains largely solid.",
@@ -216,7 +216,7 @@
     "Heating a solid generally increases particle vibration. Steam at 100°C has absorbed the latent heat needed to turn liquid into vapour, giving it greater energy than liquid water at that temperature. Direct conversion of gas to solid, as in frost formation, is deposition."
   ],
   "capf-gs-2024-pyqp-q-6854": [
-    "Cobalt-60 emits penetrating gamma rays. In external-beam radiotherapy, carefully directed radiation damages the DNA of tumour cells and reduces their ability to reproduce. This standard textbook example explains the stored answer, cobalt.",
+    "Cobalt-60 emits penetrating gamma rays. In external-beam radiotherapy, carefully directed radiation damages the DNA of tumour cells and reduces their ability to reproduce. This standard textbook example explains the correct answer, cobalt.",
     "The wording permits another valid answer. Iodine-131 treats certain thyroid cancers because thyroid tissue concentrates iodine. Fluorine-18 is mainly associated with PET imaging, and uranium is best known as nuclear fuel. Specifying cobalt-based external gamma therapy would remove the ambiguity."
   ],
   "capf-gs-2024-pyqp-q-6855": [
