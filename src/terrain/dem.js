@@ -3,29 +3,48 @@
 export const N = 64          // squares along one side of a tile's mesh
 const S = 256
 
-// a request that hangs (nothing arrives for a while) is dropped and asked again; the last try may take its time
-async function fetchTile(url, signal) {
-  for (const wait of [5000, 9000, 0]) {
-    const stop = new AbortController(), pass = () => stop.abort()
-    let late = 0
-    const alive = () => { clearTimeout(late); if (wait) late = setTimeout(pass, wait) }
-    alive()
-    if (signal?.aborted) pass()
-    signal?.addEventListener('abort', pass)
-    try {
-      const r = await fetch(url, { signal: stop.signal })
-      if (!r.ok) throw new Error(`${r.status} ${url}`)
-      const parts = [], body = r.body?.getReader()
-      if (!body) return await r.blob()
-      for (;;) { alive(); const { done, value } = await body.read(); if (done) return new Blob(parts, { type: 'image/png' }); parts.push(value) }
-    } catch (e) {
-      if (signal?.aborted || !wait || !stop.signal.aborted) throw e
-    } finally { clearTimeout(late); signal?.removeEventListener('abort', pass) }
-  }
+// Asks for one tile. `urls` are addresses of the same file on different hosts. When one is silent for a while the next is
+// asked as well, and the first to arrive wins: a dead connection costs seconds, not the tile. Every request has an end.
+const QUIET = 3000, LIMIT = 15000 // ms without anything arriving: ask elsewhere too; give this one up
+function fetchTile(urls, signal) {
+  return new Promise((ok, no) => {
+    const running = new Set()
+    let asked = 0, quiet = 0, over = false
+    const end = (done, value) => { if (over) return; over = true; clearTimeout(quiet); signal?.removeEventListener('abort', quit); for (const c of running) c.abort(); done(value) }
+    const quit = () => end(no, new Error('stopped'))
+    const listen = () => { clearTimeout(quiet); quiet = setTimeout(ask, QUIET) }
+    async function ask() {
+      if (over || asked >= urls.length) return
+      const url = urls[asked++], stop = new AbortController()
+      let late = 0
+      const alive = () => { clearTimeout(late); late = setTimeout(() => stop.abort(), LIMIT) }
+      running.add(stop); alive(); listen()
+      try {
+        const r = await fetch(url, { signal: stop.signal })
+        if (!r.ok) throw new Error(`${r.status} ${url}`)
+        const parts = [], body = r.body?.getReader()
+        if (!body) return end(ok, await r.blob())
+        for (;;) {
+          const { done, value } = await body.read()
+          if (done) break
+          alive(); listen(); parts.push(value)
+        }
+        end(ok, new Blob(parts, { type: 'image/png' }))
+      } catch (e) {
+        running.delete(stop)
+        if (over) return
+        if (asked < urls.length) ask()
+        else if (!running.size) end(no, e)
+      } finally { clearTimeout(late) }
+    }
+    if (signal?.aborted) return quit()
+    signal?.addEventListener('abort', quit)
+    ask()
+  })
 }
 
-export async function loadDem(url, z, y, signal) {
-  const bmp = await createImageBitmap(await fetchTile(url, signal), { colorSpaceConversion: 'none', premultiplyAlpha: 'none' })
+export async function loadDem(urls, z, y, signal) {
+  const bmp = await createImageBitmap(await fetchTile(urls, signal), { colorSpaceConversion: 'none', premultiplyAlpha: 'none' })
   const cv = typeof OffscreenCanvas !== 'undefined' ? new OffscreenCanvas(S, S) : Object.assign(document.createElement('canvas'), { width: S, height: S })
   const ctx = cv.getContext('2d', { willReadFrequently: true })
   ctx.drawImage(bmp, 0, 0)

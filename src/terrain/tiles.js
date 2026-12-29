@@ -2,7 +2,6 @@ import * as THREE from 'three'
 import { BOX, C, OX, OY, stretch, xToWx, zToWy } from './geo.js'
 import { loadDem, N } from './dem.js'
 import { GHOST_FRAG } from './shaders.js'
-import { DEM } from '../maps/config.js'
 
 // The land: a tree of square tiles. Near the eye they are small and detailed (to about 38 m, close to the detail of the heights themselves), far away large and
 // coarse. A tile is replaced by its four children only once all of them have arrived, so no hole ever shows.
@@ -40,24 +39,26 @@ export function makeTiles({ scene, material, lines, small, renderer, onChange, o
         waiting.delete(data.id)
         if (!p) return
         // a browser whose workers can't draw does this work on the page instead
-        if (data.error && /OffscreenCanvas|createImageBitmap|document|getContext/.test(data.error)) loadDem(p.url, p.z, p.y).then(p.ok, p.no)
+        if (data.error && /OffscreenCanvas|createImageBitmap|document|getContext/.test(data.error)) loadDem(p.urls, p.z, p.y).then(p.ok, p.no)
         else if (data.error) p.no(new Error(data.error))
         else p.ok(data.d)
       }
-      w.onerror = () => { for (const [id, p] of waiting) if (p.w === w) { waiting.delete(id); loadDem(p.url, p.z, p.y).then(p.ok, p.no) } workers = workers.filter((o) => o !== w) }
+      w.onerror = () => { for (const [id, p] of waiting) if (p.w === w) { waiting.delete(id); loadDem(p.urls, p.z, p.y).then(p.ok, p.no) } workers = workers.filter((o) => o !== w) }
       return w
     })
   } catch { workers = [] }
-  // the same store under its two addresses: a browser keeps at most six downloads open to each
-  const second = DEM.replace('https://s3.amazonaws.com/elevation-tiles-prod/', 'https://elevation-tiles-prod.s3.amazonaws.com/')
+  // The same store under several addresses, as a browser keeps at most six downloads open to each. None is the one the flat
+  // map uses: right after it, its connections may still be busy or dead. The coarsest heights come with the site.
+  const HOSTS = ['https://elevation-tiles-prod.s3.us-east-1.amazonaws.com/terrarium/', 'https://s3.us-east-1.amazonaws.com/elevation-tiles-prod/terrarium/', 'https://s3.dualstack.us-east-1.amazonaws.com/elevation-tiles-prod/terrarium/']
   const dem = (z, x, y, t) => {
-    const url = ((x + y) % 2 ? second : DEM).replace('{z}', z).replace('{x}', x).replace('{y}', y)
-    if (!workers.length) return loadDem(url, z, y)
+    const first = (x + y) % 2, urls = [first, 1 - first, 2].map((k) => `${HOSTS[k]}${z}/${x}/${y}.png`)
+    if (z <= 5) urls.unshift(`${IMAGES}dem/${z}_${x}_${y}.png`)
+    if (!workers.length) return loadDem(urls, z, y)
     return new Promise((ok, no) => {
       const id = nextId++, w = workers[id % workers.length]
-      waiting.set(id, { ok, no, url, z, y, w })
+      waiting.set(id, { ok, no, urls, z, y, w })
       t.stop = () => { t.stop = null; t.stopped = true; w.postMessage({ id, stop: true }) }
-      w.postMessage({ id, url, z, y })
+      w.postMessage({ id, urls, z, y })
     })
   }
 
@@ -70,13 +71,18 @@ export function makeTiles({ scene, material, lines, small, renderer, onChange, o
     let im = images.get(at.key)
     if (!im) {
       im = { uses: 0 }
-      im.ready = new Promise((ok, no) => new THREE.TextureLoader().load(`${IMAGES}${at.key}.webp`, (t) => {
-        t.flipY = false
-        t.colorSpace = THREE.SRGBColorSpace
-        t.anisotropy = Math.min(small ? 2 : 8, renderer.capabilities.getMaxAnisotropy())
-        im.t = t
-        ok(t)
-      }, undefined, () => { images.delete(at.key); no(new Error(at.key)) }))
+      im.ready = new Promise((ok, no) => {
+        const lost = () => { clearTimeout(late); if (images.get(at.key) === im) images.delete(at.key); no(new Error(at.key)) }
+        const late = setTimeout(lost, 20000) // a picture that hangs is asked for again
+        new THREE.TextureLoader().load(`${IMAGES}${at.key}.webp`, (t) => {
+          clearTimeout(late)
+          t.flipY = false
+          t.colorSpace = THREE.SRGBColorSpace
+          t.anisotropy = Math.min(small ? 2 : 8, renderer.capabilities.getMaxAnisotropy())
+          im.t = t
+          ok(t)
+        }, undefined, lost)
+      })
       images.set(at.key, im)
     }
     return im
@@ -312,11 +318,12 @@ export function makeTiles({ scene, material, lines, small, renderer, onChange, o
     return 0
   }
 
-  fetch(`${IMAGES}index.json`).then((r) => { if (!r.ok) throw new Error('index'); return r.json() }).then((j) => {
+  const index = (tries) => fetch(`${IMAGES}index.json`, { signal: AbortSignal.timeout?.(8000) }).then((r) => { if (!r.ok) throw new Error('index'); return r.json() }).then((j) => {
     have = new Set()
     for (const z in j) for (const y in j[z]) for (const [a, b] of j[z][y]) for (let x = a; x <= b; x++) have.add(`${z}/${x}_${y}`)
     onChange()
-  }).catch(() => onError?.())
+  }).catch(() => { if (stopped) return; if (tries) index(tries - 1); else onError?.() })
+  index(2)
 
   return {
     update, ground,
