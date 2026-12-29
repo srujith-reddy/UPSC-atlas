@@ -91,14 +91,15 @@ export function splitHits(text, q) {
     let at = nt.indexOf(k)
     while (at >= 0) { for (let i = at; i < at + k.length; i++) marks[i] = true; at = nt.indexOf(k, at + k.length) }
   }
+  // mark the original letters; a dot or accent that norm() dropped stays with the letter before it
+  const hit = new Array(text.length).fill(null)
+  map.forEach((oi, i) => { hit[oi] = hit[oi] || marks[i] })
   const parts = []
-  let cur = '', on = false, last = -1
-  for (let i = 0; i < nt.length; i++) {
-    const oi = map[i]
-    if (oi === last) continue
-    last = oi
-    if (marks[i] !== on) { parts.push(cur); cur = ''; on = marks[i] }
-    cur += text[oi]
+  let cur = '', on = false
+  for (let i = 0; i < text.length; i++) {
+    const h = hit[i] ?? on
+    if (h !== on) { parts.push(cur); cur = ''; on = h }
+    cur += text[i]
   }
   parts.push(cur)
   return parts // even index = plain, odd = match

@@ -19,8 +19,8 @@ function loadFonts() {
 async function loadHindi() {
   loadFonts()
   if (!dict) {
-    const [text, ui, places] = await Promise.all([import('./hi/text.json'), import('./hi/ui.json'), import('./hi/places.json')])
-    dict = { ...places.default, ...text.default, ...ui.default }
+    const [notes, places, text, ui] = await Promise.all([import('./hi/notes.json'), import('./hi/places.json'), import('./hi/text.json'), import('./hi/ui.json')])
+    dict = { ...notes.default, ...places.default, ...text.default, ...ui.default }
   }
   tell()
 }

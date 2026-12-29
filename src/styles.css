@@ -1369,6 +1369,8 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
   --display: 'Plus Jakarta Sans', var(--sans);
   --serif: var(--sans); /* one clear, open face for headings and reading text: thin serif strokes are hard to read in Hindi */
   --label: var(--sans);
+  --numerals: var(--sans); /* dates carry Hindi letters: "1526 ई." */
+  font-family: var(--sans); /* text that only inherits its font, such as the notes, needs the Hindi face too */
 }
 .tp--hi, .tp--hi * { letter-spacing: 0 !important; }
 /* Devanagari needs larger letters and more line height than Latin at the same size */
@@ -1384,6 +1386,9 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
 .tp--hi .tp-study .tp-parts { row-gap: 8px; }
 .tp--hi .tp-study .tp-contemp button { font-size: 15.5px; line-height: 1.5; }
 .tp--hi .tp-context { font-size: 16.5px; line-height: 1.8; }
+.tp--hi .tp-study .tp-block ul { font-size: 16.5px; line-height: 1.8; }
+.tp--hi .tp-study .tp-terms dt { font: 600 16.5px/1.6 var(--sans); }
+.tp--hi .tp-study .tp-terms dd { font-size: 15.5px; line-height: 1.7; }
 .tp--hi .tp__places { font-size: 14.5px; line-height: 1.6; color: var(--text); }
 .tp--hi .tp-study .tp__places { font-size: 16px; }
 .tp--hi .hmap__legend { font-size: 14px; line-height: 1.55; gap: 6px; }
@@ -1391,7 +1396,6 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
 .tp--hi .hmap__kinds i { margin-top: 0; }
 .tp--hi .hmap__legend .is-river i { margin-top: 9px; }
 .tp--hi .hmap__pick button { font-size: 13px; line-height: 1.3; }
-.tp-ennote { margin: 18px 0 0; padding: 10px 14px; font: 500 13.5px/1.6 var(--sans); color: var(--text-2); border: 1px solid var(--line-2); border-radius: 10px; background: var(--surface); }
 .tp-bar__contents { font: 600 13px var(--sans); color: var(--text); background: var(--surface); border: 1px solid var(--line-2); border-radius: 9px; padding: 7px 12px; cursor: pointer; }
 .tp-bar__contents:hover, .tp-bar__nav button:hover:not(:disabled) { border-color: var(--accent); }
 .tp-bar__where { flex: 1; min-width: 0; display: flex; align-items: baseline; gap: 8px; white-space: nowrap; overflow: hidden; font-size: 14px; }

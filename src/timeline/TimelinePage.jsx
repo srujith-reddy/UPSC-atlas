@@ -46,7 +46,7 @@ function splitTop(text, sep = ';') {
 }
 // "A (x), B (y), C (z)." -> ["A (x)", "B (y)", "C (z)"]: three or more "name (meaning)" items, else null
 function bracketList(text) {
-  const items = splitTop(text.replace(/\.$/, ''), ',')
+  const items = splitTop(text.replace(/[.।]$/, ''), ',')
   return items.length >= 3 && items.every((x) => /^[^()]{1,60}\(.+\)$/s.test(x)) ? items : null
 }
 // Break a text into points: { text, kids? }.
@@ -79,7 +79,7 @@ function expand(str) {
   return [{ text: str }]
 }
 // "Iqta: assignment of ..." -> ["Iqta", "assignment of ..."]; only a short lead-in with no brackets or full stop
-const LABEL = /^([^:.()\[\]]{2,48}):\s+(.+)$/s
+const LABEL = /^([^:.।()\[\]]{2,48}):\s+(.+)$/s
 const cap = (t) => t.replace(/^[a-z]/, (c) => c.toUpperCase())
 
 function Nodes({ nodes, q, bare }) {
@@ -119,8 +119,8 @@ function Points({ block, q, num, from = 0 }) {
   if (!block) return null
   return Object.entries(block).map(([head, pts], hi) => (
     <div key={head} className="tp-block">
-      <h4>{num != null && <span className="tp-num">{num}.{from + hi + 1}</span>}<Hl text={head.replace(/\s*;\s*/g, ', ')} q={q} /></h4>
-      <ul>{pts.map((p, i) => <li key={i}><Point text={p} q={q} /></li>)}</ul>
+      <h4>{num != null && <span className="tp-num">{num}.{from + hi + 1}</span>}<Hl text={tr(head).replace(/\s*;\s*/g, ', ')} q={q} /></h4>
+      <ul>{pts.map((p, i) => <li key={i}><Point text={tr(p)} q={q} /></li>)}</ul>
     </div>
   ))
 }
@@ -129,7 +129,7 @@ function Terms({ terms, q }) {
   if (!terms) return null
   return (
     <dl className="tp-terms">
-      {Object.entries(terms).map(([k, v]) => (<div key={k}><dt><Hl text={k} q={q} /></dt><dd><Lines text={v} q={q} /></dd></div>))}
+      {Object.entries(terms).map(([k, v]) => (<div key={k}><dt><Hl text={tr(k)} q={q} /></dt><dd><Lines text={tr(v)} q={q} /></dd></div>))}
     </dl>
   )
 }
@@ -548,10 +548,6 @@ export default function TimelinePage() {
               </section>
             )}
 
-            {lang === 'hi' && dimsHere.some((d) => d.id !== 'events' && d.id !== 'links') && (
-              <p className="tp-ennote">{tr('The detailed notes below are in English for now.')}</p>
-            )}
-
             {DIMS.map((d) => {
               const pd = part?.dims?.[d.id], ed = entry.dims?.[d.id]
               if (!pd && !ed) return null
@@ -560,7 +556,7 @@ export default function TimelinePage() {
               return (
                 <section key={d.id} id={`dim-${d.id}`} className="tp-sec">
                   <h3><span className="tp-num">{n}</span>{tr(d.label)}</h3>
-                  {ctx && <p className="tp-context"><Rich text={ctx} q={q} /></p>}
+                  {ctx && <p className="tp-context"><Rich text={tr(ctx)} q={q} /></p>}
                   {pd && (d.id === 'terms' ? <Terms terms={pd} q={q} /> : (
                     <div className="tp-sub"><p className="tp-subhead">{tr(part.name)}</p><Points block={pd} q={q} num={n} /></div>
                   ))}
