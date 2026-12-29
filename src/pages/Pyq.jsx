@@ -912,7 +912,7 @@ export function QuestionCard({ q, paper, passages, chosen, onAnswer, big, testMo
         {show && q.answer_src === 'editorial' && <span className="qcard__src">Editorial</span>}
         {show && q.answer_src === 'archive' && <span className="qcard__src">Unofficial</span>}
       </footer>}
-      {sheet ? <Suspense fallback={null}><CsatSolution q={q} otherwise={written} /></Suspense> : written}
+      {sheet ? <Suspense fallback={null}><CsatSolution q={q} hi={hi} otherwise={written} /></Suspense> : written}
     </article>
   )
 }
