@@ -170,7 +170,7 @@ void main(){
   float s1 = stroke(l.g, mix(1.7, 1.05, high), k, 1.)*uShow.y, s0 = stroke(l.g, mix(4.2, 2.4, high), k, 1.6)*uShow.y;
   float r1 = max(stroke(l.b, mix(2.6, 1.3, high), k, 1.), stroke(l.a, mix(1.7, .9, high), k, 1.)*mix(1., .7, high))*uShow.z;
   float o1 = stroke(l.r, mix(3.9, 2.1, high), k, 1.)*uShow.x;
-  lit = mix(lit, vec3(.035,.19,.46), r1*.94*quiet);
+  lit = mix(lit, vec3(.025,.32,.86), r1*.97*quiet);
   lit *= 1.-s0*.42*quiet; lit = mix(lit, vec3(.93,.95,.98), s1*.85*quiet);
   // India's boundary: a bright core in a blue glow, on a darker ground so that it reads on snow and sand
   float od = l.r <= .003 ? 99. : kmFrom(l.r)/k, glow = pow(clamp(1.-od/mix(12., 8., high), 0., 1.), 2.)*smoothstep(0., .22, l.r)*uShow.x;

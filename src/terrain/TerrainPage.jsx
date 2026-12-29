@@ -125,7 +125,7 @@ export default function TerrainPage() {
   const offRef = useRef(off)
   const [open, setOpen] = useState({})            // layer id -> its places are listed
   const [lifted, setLifted] = useState(null)      // the state that is raised off the land
-  const [style, setStyle] = useState({})         // layer id -> { fill: 0..1, names: false }
+  const [style, setStyle] = useState({})         // layer id -> { fill: 0..1, names: false, icons: false }
   const [view, setView] = useState(null)          // one of VIEWS
   const [heights, setHeights] = useState(1.5)
   const [mode, setMode] = useState('move')
@@ -200,7 +200,7 @@ export default function TerrainPage() {
   useEffect(() => { if (finding) load(ITEMS) }, [finding])
 
   useEffect(() => {
-    const list = ITEMS.filter((i) => on[i.id]).flatMap((i) => (i.timeSlider ? (marks[i.id] || []).filter((m) => shownIn(i, m.props, year)) : marks[i.id] || []).filter((m) => !off[i.id]?.[m.key]).map((m) => (style[i.id]?.names === false ? { ...m, mute: true } : m)))
+    const list = ITEMS.filter((i) => on[i.id]).flatMap((i) => (i.timeSlider ? (marks[i.id] || []).filter((m) => shownIn(i, m.props, year)) : marks[i.id] || []).filter((m) => !off[i.id]?.[m.key]).map((m) => (style[i.id]?.names === false || style[i.id]?.icons === false ? { ...m, mute: style[i.id].names === false, bare: style[i.id].icons === false } : m)))
     if (card && !list.some((m) => m.key === card.key)) list.push(card)
     world.current?.setMarks(list)
     world.current?.choose(card && card.props.name !== lifted?.properties.name ? card.key : null)
@@ -378,6 +378,7 @@ export default function TerrainPage() {
   const closeTips = () => { setTips(false); try { localStorage.setItem(TIPS, '1') } catch { /* private mode */ } }
 
   const chosen = ITEMS.filter((it) => on[it.id] && it.id !== 'outline')
+  const withIcons = chosen.filter((it) => marks[it.id]?.some((m) => !m.area)), noIcons = withIcons.every((it) => style[it.id]?.icons === false)
   // "only this layer", as on the flat map: borders stay, and pressing it again brings the others back
   const before = useRef(null)
   const BASE = ['outline', 'states'], plainOn = ITEMS.filter((i) => on[i.id] && !BASE.includes(i.id)), soloId = plainOn.length === 1 ? plainOn[0].id : null
@@ -477,7 +478,7 @@ export default function TerrainPage() {
                 <section className="layer-group t3-inpanel"><h3>View</h3>{options}</section>
                 <p className="t3-key"><i /> Mapped border <i className="is-soft" /> Approximate border</p>
                 <section className="layer-group t3-active">
-                  <div className="t3-active__head"><h3>Layers on the map</h3></div>
+                  <div className="t3-active__head"><h3>Layers on the map</h3>{withIcons.length > 0 && <button type="button" aria-pressed={!noIcons} onClick={() => setStyle((s) => ({ ...s, ...Object.fromEntries(withIcons.map((it) => [it.id, { ...s[it.id], icons: noIcons }])) }))}>All icons {noIcons ? 'off' : 'on'}</button>}</div>
                   {!chosen.length && <p className="t3-note">No layers are on. Choose some under Layers, and they have their settings here.</p>}
                   {chosen.map((it) => (
                     <div key={it.id} className="t3-act" style={{ '--c': it.color }}>
@@ -488,6 +489,7 @@ export default function TerrainPage() {
                       <div className="t3-act__row">
                         <button type="button" onClick={() => goLayer(it)}>Zoom to layer</button>
                         {marks[it.id]?.length > 0 && <button type="button" aria-pressed={style[it.id]?.names !== false} onClick={() => setStyle((s) => ({ ...s, [it.id]: { ...s[it.id], names: s[it.id]?.names === false } }))}>Names {style[it.id]?.names === false ? 'off' : 'on'}</button>}
+                        {withIcons.includes(it) && <button type="button" aria-pressed={style[it.id]?.icons !== false} onClick={() => setStyle((s) => ({ ...s, [it.id]: { ...s[it.id], icons: s[it.id]?.icons === false } }))}>Icons {style[it.id]?.icons === false ? 'off' : 'on'}</button>}
                         {it.shape && <label>Colour<input type="range" min="0" max="1" step="0.05" disabled={!colours} value={style[it.id]?.fill ?? 0.5} aria-label={`Strength of the colour of ${it.label}`} onChange={(e) => { const fill = Number(e.target.value); setStyle((s) => ({ ...s, [it.id]: { ...s[it.id], fill } })) }} /></label>}
                       </div>
                     </div>

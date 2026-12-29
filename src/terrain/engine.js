@@ -333,7 +333,7 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
   let marks = [], shown = [], rest = [], turn = 0, chosen = null, lastNames = 0
   const pool = [], most = small ? 36 : 110
   let TALL = 58 // px, the size of a model's picture; smaller from high up
-  const tall = (m) => TALL * topOf(m) * (m.key === chosen ? 1.5 : 1)
+  const tall = (m) => m.bare ? 0 : TALL * topOf(m) * (m.key === chosen ? 1.5 : 1)
   const models = makeModels(400, () => { dirty = true })
   const v3 = new THREE.Vector3()
   // which places are on the lifted state; the others step back
@@ -372,6 +372,7 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
       if (out.length >= most) break
       if (m.mute && m.key !== chosen) continue
       const w = m.name.length * (m.area ? 7.8 : 6.4) + (m.area ? (m.icon ? 26 : 10) : 34 + (m.sub ? m.sub.length * 6 : 0)), h = m.area ? 18 : 28 + tall(m), x0 = m.sx - w / 2, y0 = m.sy - (m.area ? h / 2 : h)
+      if (m.key !== chosen && !m.line && (x0 < 2 || x0 + w > W - 2)) continue // no name is cut off at the edge
       if (m.key !== chosen && taken.some((b) => x0 < b[2] && x0 + w > b[0] && y0 < b[3] && y0 + h > b[1])) continue
       if (m.key !== chosen && hidden(m)) continue
       taken.push([x0 - 3, y0 - 2, x0 + w + 3, y0 + h + 2])
@@ -381,7 +382,7 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
     rest = []
     if (turn >= cand.length) turn = 0
     cand.forEach(([, m], i) => {
-      if (now.has(m) || m.state || m.line || m.key === chosen) return
+      if (now.has(m) || m.bare || m.state || m.line || m.key === chosen) return
       if (eye.y > 60 * ex) m.behind = false
       else if (m.behind === undefined || (i >= turn && looks < 60)) { m.behind = hidden(m); looks++; if (i >= turn) turn = i + 1 }
       if (!m.behind) rest.push(m)
@@ -505,7 +506,7 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
       if (now - lastNames > 140) { chooseNames(); lastNames = now } else later()
       renderer.render(scene, camera)
       for (const m of shown) m.y = heightOf(m)
-      models.draw(renderer, camera, shown, chosen, TALL, W, H, rest, TALL * 0.68)
+      models.draw(renderer, camera, shown, chosen, TALL, W, H, rest, TALL * (0.68 - 0.22 * THREE.MathUtils.smoothstep(rest.length, 60, 260))) // smaller where many crowd the view
       placeNames()
       // a slow device moves with a softer picture rather than a jerky one
       if (moving && ++frames > 20) slow = slow * 0.95 + (real > 0.0215 && real < 0.4 ? 0.05 : 0)

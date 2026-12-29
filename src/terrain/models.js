@@ -75,7 +75,7 @@ export function makeModels(most, onReady) {
         if (s.list.length < most) s.list.push([deep, m, m.key === chosen ? size * 1.5 : size])
       }
       for (const m of rest) put(m, small)
-      for (const m of list) if (!m.area) put(m, px)
+      for (const m of list) if (!m.area && !m.bare) put(m, px)
       const side = ((Math.round((camera.rotation.y / (Math.PI * 2)) * SIDES) % SIDES) + SIDES) % SIDES
       for (const [kind, s] of sets) {
         s.list.sort((a, b) => b[0] - a[0]) // the nearest last, on top

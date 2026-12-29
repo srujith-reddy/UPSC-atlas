@@ -3,16 +3,21 @@
 export const N = 64          // squares along one side of a tile's mesh
 const S = 256
 
-// a request that hangs is dropped and asked again; the last try may take its time
+// a request that hangs (nothing arrives for a while) is dropped and asked again; the last try may take its time
 async function fetchTile(url, signal) {
   for (const wait of [5000, 9000, 0]) {
-    const stop = new AbortController(), pass = () => stop.abort(), late = wait && setTimeout(pass, wait)
+    const stop = new AbortController(), pass = () => stop.abort()
+    let late = 0
+    const alive = () => { clearTimeout(late); if (wait) late = setTimeout(pass, wait) }
+    alive()
     if (signal?.aborted) pass()
     signal?.addEventListener('abort', pass)
     try {
       const r = await fetch(url, { signal: stop.signal })
       if (!r.ok) throw new Error(`${r.status} ${url}`)
-      return await r.blob()
+      const parts = [], body = r.body?.getReader()
+      if (!body) return await r.blob()
+      for (;;) { alive(); const { done, value } = await body.read(); if (done) return new Blob(parts, { type: 'image/png' }); parts.push(value) }
     } catch (e) {
       if (signal?.aborted || !wait || !stop.signal.aborted) throw e
     } finally { clearTimeout(late); signal?.removeEventListener('abort', pass) }
