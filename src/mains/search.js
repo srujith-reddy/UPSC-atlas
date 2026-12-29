@@ -4,7 +4,7 @@
 
 const plain = (s) => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
   .normalize('NFC') // Hindi vowel signs go back on their letters
-  .replace(/[\u200c\u200d]/g, '').replace(/\u093c/g, '') // Hindi: with or without joiners and nuqta (ज़/ज, ड़/ड)
+  .replace(/[\u200c\u200d]/g, '').replace(/\u093c/g, '').replace(/\u0901/g, '\u0902') // Hindi: with or without joiners and nuqta (ज़/ज, ड़/ड), पहुँच/पहुंच
   .replace(/[‘’']s\b/g, '').replace(/[‘’'“”".]/g, '').replace(/\bco-(?=op|or)/g, 'co')
 
 const fold = (w) => w.replace(/(?!^)z/g, 's').replace(/ou/g, 'o').replace(/aa/g, 'a').replace(/enc(?=e|$)/g, 'ens').replace(/programme/g, 'program')
