@@ -42,7 +42,7 @@ const OFFER = [
     group: 'Practise',
     lead: 'Questions, tests and the tricks behind them',
     items: [
-      { to: '/prelims/pyq', icon: 'questions', title: 'Prelims PYQs & timed tests', tag: '5,900+ questions',
+      { to: '/prelims/pyq', icon: 'questions', title: 'Prelims PYQs & timed tests', tag: '5,800+ questions',
         text: 'Every UPSC Prelims GS and CSAT question from 1990 to 2026, by year, subject and topic. Practise with answers or take a test marked the UPSC way.' },
       { to: '/prelims/tricks', icon: 'target', title: 'Elimination tricks, tested', tag: '49 tricks · New',
         text: 'Popular guessing tricks checked against every answer key since 2011: which work, which fail, and which option is right most often.' },
@@ -83,7 +83,7 @@ const OFFER = [
 ]
 
 const FACTS = [
-  ['5,900+', 'Prelims PYQs, 1990–2026'],
+  ['5,800+', 'Prelims PYQs, 1990–2026'],
   ['49', 'guessing tricks tested on real keys'],
   ['India + World', 'interactive maps & games'],
   ['Free', 'no sign-up to start'],

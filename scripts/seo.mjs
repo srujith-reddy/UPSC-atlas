@@ -249,8 +249,8 @@ ${exParas.length ? `<h2>Explanation</h2>\n${exParas.map((x) => `<p>${esc(x)}</p>
     })
     // 1993 and 1994 survive only in part; a year with only a handful of questions is too thin to put forward to Google
     const partial = paper === 'gs' && ['1993', '1994'].includes(String(year))
-    // 1991 and 1992 hold the full numbered paper and a few more questions without a number
-    const all = list.every((q) => q.num != null) ? `All ${list.length} questions` : `${list.length} questions`
+    // 1990-1992 leave out the questions held in data/pyq/held-1990-1992.json, so they are not "all" of the paper
+    const all = csat || Number(year) > 1994 ? `All ${list.length} questions` : `${list.length} questions`
     const whole = csat ? 'Civil Services Aptitude Test (CSAT, GS Paper II)' : Number(year) < 2011 ? 'General Studies paper' : 'General Studies Paper I'
     const body = `<article class="ssr">${crumbHtml([['UPSCAtlas', '/'], paperCrumb])}
 <h1>UPSC Prelims ${year}${label} Question Paper: ${paperName(paper, year)}</h1>
