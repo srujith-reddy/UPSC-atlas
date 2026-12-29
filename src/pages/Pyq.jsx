@@ -594,7 +594,7 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
                         <button type="button" className="pchip" aria-pressed={allOn}
                           title={allOn ? 'Clear the year selection' : 'Select every year at once'}
                           onClick={() => updateFilters({ years: allOn ? [] : [...allYears] })}>
-                          All years ({span})
+                          {say('All years', 'सभी वर्ष')} ({span})
                         </button>
                       )
                     })()}
@@ -621,19 +621,19 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
 
             {allSubjects.length > 0 && (
               <div className="pyqx__row">
-                <span className="pyqx__label" id="pyq-subjects">Subject</span>
+                <span className="pyqx__label" id="pyq-subjects">{say('Subject', 'विषय-क्षेत्र')}</span>
                 <div className="pyqx__chips" role="group" aria-labelledby="pyq-subjects">
                   {(currentAffairsCount > 0 || currentAffairs) && (
                     <button type="button" className="pchip pchip--subject" aria-pressed={currentAffairs}
                       onClick={() => updateFilters({ currentAffairs: !currentAffairs })}>
-                      Current Affairs <span className="pchip__n">{currentAffairsCount}</span>
+                      {say('Current Affairs', 'समसामयिकी')} <span className="pchip__n">{currentAffairsCount}</span>
                     </button>
                   )}
                   {allSubjects.map((subject) => (
                     <button key={subject} type="button" className="pchip pchip--subject" aria-pressed={subjects.includes(subject)}
                       aria-label={countReady ? `${subject} (${subjectCounts.get(subject) ?? 0} questions)` : undefined}
                       onClick={() => updateFilters({ subjects: toggle(subjects, subject), section: '', topic: '', microTopic: '' })}>
-                      {SUBJECT_LABELS[subject] ?? subject}
+                      {hi ? nameOf(subject) : SUBJECT_LABELS[subject] ?? subject}
                       {countReady && <span className="pchip__n">{subjectCounts.get(subject) ?? 0}</span>}
                     </button>
                   ))}
@@ -645,22 +645,22 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
           <aside className="pyqx__side" aria-label="Topic and actions">
             <div className="pyqx__selects">
               {sections.length > 0 && (
-                <TopicPicker label="Section" value={activeSection} allLabel="All sections"
+                <TopicPicker label={say('Section', 'खंड')} value={activeSection} allLabel={say('All sections', 'सभी खंड')}
                   groups={[{ id: 'section', label: '', items: sections.map((item) => ({
-                    id: item.id, label: item.label, count: countReady ? sectionCounts.get(item.id) ?? 0 : undefined,
+                    id: item.id, label: nameOf(item.label), count: countReady ? sectionCounts.get(item.id) ?? 0 : undefined,
                   })) }]}
                   onChange={(id) => updateFilters({ section: id, topic: '', microTopic: '' })} />
               )}
-              <TopicPicker label="Topic" value={topic} disabled={!topicGroups.length} allLabel="All topics" placeholder="No topics"
+              <TopicPicker label={say('Topic', 'विषय')} value={topic} disabled={!topicGroups.length} allLabel={say('All topics', 'सभी विषय')} placeholder={say('No topics', 'कोई विषय नहीं')}
                 groups={topicGroups.map((group) => ({
-                  id: group.id, label: topicGroups.length > 1 ? group.label : '',
-                  items: group.topics.map((item) => ({ id: item.id, label: item.label, count: countReady ? topicCounts.get(item.id) ?? 0 : undefined })),
+                  id: group.id, label: topicGroups.length > 1 ? nameOf(group.label) : '',
+                  items: group.topics.map((item) => ({ id: item.id, label: nameOf(item.label), count: countReady ? topicCounts.get(item.id) ?? 0 : undefined })),
                 }))}
                 onChange={(id) => updateFilters({ topic: id, microTopic: '' })} />
-              <TopicPicker label="Sub-topic" value={microTopic} disabled={!availableMicroTopics.length} allLabel="All sub-topics"
-                placeholder="Choose a topic first"
+              <TopicPicker label={say('Sub-topic', 'उप-विषय')} value={microTopic} disabled={!availableMicroTopics.length} allLabel={say('All sub-topics', 'सभी उप-विषय')}
+                placeholder={say('Choose a topic first', 'पहले विषय चुनें')}
                 groups={[{ id: 'micro', label: '', items: availableMicroTopics.map((item) => ({
-                  id: item.id, label: item.label, count: countReady ? microTopicCounts.get(item.id) ?? 0 : undefined,
+                  id: item.id, label: nameOf(item.label), count: countReady ? microTopicCounts.get(item.id) ?? 0 : undefined,
                 })) }]}
                 onChange={(id) => updateFilters({ microTopic: id })} />
             </div>
@@ -668,27 +668,27 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
             <div className="pyqx__result">
               <div className="pyqx__count" role="status">
                 {!hasSelection ? (
-                  <><span className="pyqx__count-k">Start here</span><span className="pyqx__count-t">Pick a year, subject or topic, or search by keyword.</span></>
+                  <><span className="pyqx__count-k">{say('Start here', 'यहाँ से शुरू करें')}</span><span className="pyqx__count-t">{say('Pick a year, subject or topic, or search by keyword.', 'वर्ष, विषय-क्षेत्र या विषय चुनें, या किसी शब्द से खोजें।')}</span></>
                 ) : !countReady ? (
                   <><span className="pyqx__count-k">Counting…</span></>
                 ) : (
                   <><strong className="pyqx__count-n">{questionCount.toLocaleString('en-IN')}</strong>
-                    <span className="pyqx__count-t">{!hasFilters ? 'questions in total' : questionCount === 1 ? 'question matches' : 'questions match'}</span></>
+                    <span className="pyqx__count-t">{!hasFilters ? say('questions in total', 'कुल प्रश्न') : questionCount === 1 ? say('question matches', 'प्रश्न मिला') : say('questions match', 'प्रश्न मिले')}</span></>
                 )}
               </div>
               <div className="pyqx__actions">
                 {hasSelection && testReady && testQuestions.length > 0 ? (
-                  <Link className="btn btn--primary" to={testUrl} state={fromFilters}>Take test</Link>
-                ) : <button className="btn btn--primary" disabled>Take test</button>}
+                  <Link className="btn btn--primary" to={testUrl} state={fromFilters}>{say('Take test', 'टेस्ट दें')}</Link>
+                ) : <button className="btn btn--primary" disabled>{say('Take test', 'टेस्ट दें')}</button>}
                 <button type="button" className="btn pyqx__random" disabled={!(hasSelection && testReady && testQuestions.length > 0)}
                   onClick={startRandom} title={`A timed test of ${RANDOM_SIZE} questions picked at random from the questions that match`}>
-                  <Icon name="shuffle" size={14} /> Random {RANDOM_SIZE}
+                  <Icon name="shuffle" size={14} /> {say('Random', 'कोई भी')} {RANDOM_SIZE}
                 </button>
                 {hasSelection && countReady && questionCount > 0 ? (
-                  <Link className="btn" to={questionUrl(filters)} state={fromFilters}>View questions</Link>
-                ) : <button className="btn" disabled>View questions</button>}
+                  <Link className="btn" to={questionUrl(filters)} state={fromFilters}>{say('View questions', 'प्रश्न देखें')}</Link>
+                ) : <button className="btn" disabled>{say('View questions', 'प्रश्न देखें')}</button>}
               </div>
-              {hasFilters && <button type="button" className="link pyqx__clear" onClick={() => setParams({ paper }, { replace: true })}>Clear all filters</button>}
+              {hasFilters && <button type="button" className="link pyqx__clear" onClick={() => setParams({ paper }, { replace: true })}>{say('Clear all filters', 'सभी फ़िल्टर हटाएँ')}</button>}
             </div>
           </aside>
         </section>
@@ -888,6 +888,7 @@ export function QuestionCard({ q, paper, passages, chosen, onAnswer, big, testMo
         </details>
       )}
       {hi && !inHi && <p className="qcard__nohi" lang="hi">यह प्रश्न अभी केवल अंग्रेज़ी में उपलब्ध है।</p>}
+      {inHi?.translated && <p className="qcard__nohi qcard__trans" lang="hi">अनुवाद: यह हिंदी पाठ हमारा अनुवाद है, UPSC के मूल हिंदी प्रश्न-पत्र का नहीं।</p>}
       <QuestionStem text={inHi?.stem ?? q.stem} lang={inHi ? 'hi' : undefined} />
       {q.table && <QuestionTable table={inHi?.table ?? q.table} />}
       {q.img && <img className="qcard__img" src={`/data/pyq/${q.img}`} alt={`Figure for ${q.year} question ${q.num}`} loading="lazy" />}
