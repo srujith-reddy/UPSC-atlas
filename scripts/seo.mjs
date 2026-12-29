@@ -22,7 +22,7 @@ const PAGES = [
   ['/prelims/pyq', 'UPSC Prelims previous year questions from 1990 to 2026 with answers and explanations. Filter by subject, topic and year, or take a timed test. Free.', 0.9],
   ['/prelims/pyq/questions', 'Browse UPSC Prelims PYQs from 1990 to 2026 by subject, topic and year, with the official answer and an explanation for each question.', 0.7],
   ['/prelims/pyq/test', 'Take a timed UPSC Prelims mock test built from real previous year questions, then review every answer with explanations and a topic-wise report card.', 0.7],
-  ['/prelims/tricks', 'Which UPSC Prelims guessing tricks actually work? 49 popular elimination tricks checked against every answer key from 2011 to 2026, with PYQs to practise.', 0.9],
+  ['/prelims/tricks', 'Which UPSC Prelims guessing tricks actually work? 48 popular elimination tricks checked against every answer key from 2011 to 2026, with PYQs to practise.', 0.9],
   ['/prelims/analysis', 'UPSC Prelims PYQ analysis 2011–2026: subject weightage by year, static vs current affairs, micro-topic trends, question formats and where the paper is heading.', 0.9],
   ['/prelims/csat', 'UPSC CSAT 2011–2026: how the paper has changed, which question types to practise first, and a method for each type worked on a real PYQ.', 0.9],
   ['/prelims/csat/facts', 'CSAT facts and formulas to know by heart: primes up to 100, factors of 1001, digit counts, squares and cubes, clock angles, painted cubes and more. Free.', 0.8],

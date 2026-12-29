@@ -15,8 +15,8 @@ import './tricks.css'
 const VERDICT = {
   strong: { label: 'Use it', tone: 'good', group: 'use', text: 'Works most of the time.' },
   useful: { label: 'Tie-breaker', tone: 'ok', group: 'use', text: 'Works more often than not. Use it when you’re stuck between two options.' },
-  signal: { label: 'Just a hint', tone: 'warn', group: 'careful', text: 'Makes a statement a bit suspicious, but it’s still wrong about half the time. Don’t cut an option on this alone.' },
-  weak: { label: 'Last resort', tone: 'muted', group: 'skip', text: 'Barely better than a blind guess. Use it only when nothing else is left.' },
+  signal: { label: 'Just a hint', tone: 'warn', group: 'careful', text: 'It beats not using a trick, but it still fails at least half the time. Don’t cut an option on this alone.' },
+  weak: { label: 'Last resort', tone: 'muted', group: 'skip', text: 'No real gain over not using it. Don’t cut an option because of this.' },
   fails: { label: 'Backfires', tone: 'bad', group: 'skip', text: 'You’d do better without it. Avoid it.' },
   'too-few': { label: 'High risk', tone: 'risk', group: 'unclear', text: 'UPSC has used this pattern too rarely to trust. Even where the numbers look good, a few lucky questions could explain them, so leaning on it is a gamble.' },
 }
@@ -24,8 +24,8 @@ const ORDER = ['strong', 'useful', 'signal', 'weak', 'fails', 'too-few']
 const TABS = [
   { id: 'use', label: 'Use these', hint: 'They do clearly better than not using a trick at all.' },
   { id: 'careful', label: 'Be careful', hint: 'A hint at best. Don’t cut options on these alone.' },
-  { id: 'skip', label: 'Last resort', hint: 'Popular, but the answer keys say they barely beat a blind guess, and the ones marked “Backfires” do worse. Use them only when nothing else is left.' },
-  { id: 'unclear', label: 'High risk', hint: 'UPSC has used these too rarely to judge, or the recent papers no longer back them. Some look good, but that could be luck. Using them is a gamble.' },
+  { id: 'skip', label: 'Last resort', hint: 'Popular, but the answer keys show no real gain from them, some have stopped working in recent papers, and the ones marked “Backfires” do worse than not using a trick.' },
+  { id: 'unclear', label: 'High risk', hint: 'UPSC has used these too rarely to judge, or they rest on one recent habit or have got weaker lately. Some look good, but that could be luck. Using them is a gamble.' },
 ]
 const SOURCE = (t) => (t.found ? 'Found in the data' : 'Common trick')
 const LETTER = ['a', 'b', 'c', 'd']
@@ -81,7 +81,7 @@ export default function Tricks() {
         <div className="tkl__stats">
           <span><b>{meta.questions.toLocaleString('en-IN')}</b> PYQs checked</span>
           <span><b>{inTab('use').length}</b> tricks that work</span>
-          <span><b>{inTab('careful').length}</b> just hints</span>
+          <span><b>{inTab('careful').length}</b> just {inTab('careful').length === 1 ? 'a hint' : 'hints'}</span>
           <span><b>{inTab('skip').length}</b> last resorts</span>
           <span><b>{inTab('unclear').length}</b> high risk</span>
         </div>
@@ -109,12 +109,13 @@ export default function Tricks() {
             </p>
             <p className="tkl__itself">
               <b>This is a trick in itself.</b> When you have no idea about a statement and no other trick applies, lean towards <b>true</b>.
-              You’ll be right about {Math.round(meta.base_true / 10)} times in 10.
+              You’ll be right about {Math.round(meta.base_true / 10)} times in 10. This is for judging one statement. It is not a reason to mark “all of them are correct”:
+              calling every statement true picks the answer only {Math.round(data.combine?.knowledge?.fill?.by_known?.[0]?.true?.chance ?? 25)}% of the time, the same as a blind guess.
             </p>
             <p className="tkl__know-small">
               On each card, <b>“without the trick”</b> is the number that trick has to beat. It changes from card to card because each trick is
               measured against its own group: “false” tricks against {guessWrong}%, “true” tricks against {Math.round(meta.base_true)}%, tricks used on one
-              subject against that subject’s own share (for example, Science &amp; Tech statements are true more often), and option-picking tricks against 25%.
+              subject against that subject’s own share (for example, Polity statements are true a little less often), and option-picking tricks against 25%.
               Tap “Why?” on any card to see where its number comes from.
             </p>
           </div>
@@ -305,12 +306,12 @@ function Feel({ f }) {
         })}
       </div>
       <div className="tkl__marks-say">
-        <p><b>With no real feel (a coin flip), it is a small minus when you know nothing</b> ({sign(k0['50'].per10)} per 10), and adds nothing on top of what you know:
+        <p><b>With no real feel (a coin flip), you earn about nothing when you know nothing</b> ({sign(k0['50'].per10)} per 10), and adds nothing on top of what you know:
           sure of one statement, you get {sign(k1['50'].per10)} per 10 either way. All of that comes from the fact.</p>
         <p><b>A feel that is right even 60% of the time is worth having.</b> It turns a blind question into {sign(k0['60'].per10)} per 10 and lifts “sure of one” to {sign(k1['60'].per10)}.
           Every 10 points of accuracy adds roughly 3 marks per 10 questions. So the answer is: plus, <i>if</i> your feel is better than a coin flip; otherwise you are only adding risk.</p>
         <p><b>How good is your feel?</b> A feel that comes from half-remembered reading can beat a coin flip; a pure guess is a coin flip. Test yours:
-          in practice tests, mark the questions you answered on feel, and count how many were right. Below 6 in 10, don’t attempt on feel alone.</p>
+          in practice tests, mark the questions you answered on feel, and count how many were right. Anything above a coin flip is a small plus on average, but below 6 in 10 the gain is too thin to be worth the risk.</p>
         <p><b>Isn’t “call everything true” a 62% feel?</b> For one statement, yes. But UPSC nearly always puts a wrong statement in the question, so the guesses fail together, not one by one.
          </p>
       </div>
@@ -342,26 +343,26 @@ function Example({ t }) {
 
 // using several tricks on one question
 function Combine({ c }) {
-  const cut = c.cut_wording
   return (
     <section className="tkl__combine" id="combine">
       <h2 className="tk__h2">Using more than one trick on a question</h2>
-      <p className="tk__sub">Many questions trigger two or three tricks at once. How you combine them matters more than which tricks you use. Below the two boxes, both ways are worked through step by step on real PYQs.</p>
+      <p className="tk__sub">Some questions trigger two or three tricks at once. With one trick, cutting and scoring come to the same thing. The difference shows when two or more statements are flagged. Below the two boxes, both ways are worked through step by step on real PYQs.</p>
 
       <div className="tkl__vs">
         <div className="tkl__way is-bad">
-          <h3>✗ Cut every option a trick disagrees with</h3>
+          <h3>✗ Several flags: don’t cut with all of them</h3>
           <p>
-            Every trick slips sometimes, and when you cut with several, any one slip throws out the right answer.
-            Across {cut.questions} questions where the working tricks flag something, this threw out the right answer <b>{cut.misled} times ({Math.round((100 * cut.misled) / cut.questions)}%)</b>.
+            “Cross out the options” on a card is fine when that is the only trick you are using. With two or more flagged statements, any one slip throws out the right answer.
+            In {c.fair.more.n} such questions, cutting with every trick lost the answer <b>{c.fair.more.cut_lost} times</b>, and {c.fair.more.cut_none} times it crossed out all four options.
           </p>
         </div>
         <div className="tkl__way is-good">
-          <h3>✓ Score the options instead</h3>
+          <h3>✓ Several flags: score the options</h3>
           <p>
             Give each option +1 for every trick it agrees with and −1 for every trick it goes against. Pick the highest score.
-            This picked the right answer <b>{c.score_wording.right} times out of {c.score_wording.questions} ({Math.round(c.score_wording.rate)}%)</b>, more than twice
-            the 25% of a random pick. When two or more of the strongest tricks flag the question, it was right <b>{c.score_strong2.right} of {c.score_strong2.questions}</b>.
+            In the same {c.fair.more.n} questions the answer dropped out of the top score {c.fair.more.score_lost} times, and you always have something to mark. The gain is small:
+            right {Math.round(c.fair.more.score)}% of the time against {Math.round(c.fair.more.cut)}% for cutting. Where one option clearly scores highest, it was the answer
+            {' '}<b>{c.score_wording.right} times out of {c.score_wording.questions} ({Math.round(c.score_wording.rate)}%)</b>, against 25% for a random pick.
           </p>
         </div>
       </div>
@@ -373,7 +374,8 @@ function Combine({ c }) {
       {c.fights?.length > 0 && (
         <div className="tkl__fights" id="disagree">
           <h3>When two tricks disagree</h3>
-          <p className="tk__sub">Sometimes one trick says true and another says false about the same statement. Here’s which one was usually right.</p>
+          <p className="tk__sub">The usual clash is a word trick calling a statement wrong while three of the four options include it.
+            Such statements were true {c.word_vs_count.true} of {c.word_vs_count.n} times, close to a coin flip, so neither side wins by default. The pairs that met at least 8 times:</p>
           <div className="tkl__fight-list">
             {c.fights.map((f, k) => (
               <div key={k} className="tkl__fight">
@@ -425,7 +427,7 @@ function StepByStep({ walks }) {
   return (
     <div className="tkl__sbs" id="step-by-step">
       <h3>See both ways, step by step</h3>
-      <p className="tk__sub">Real PYQs, worked out both ways. Start with “The basics”, then see what goes wrong when you cut.</p>
+      <p className="tk__sub">Real PYQs, worked out both ways. Start with “The basics”, then see what goes wrong when you cut with several tricks at once.</p>
       <div className="tkl__sbs-tabs" role="tablist" aria-label="Worked examples">
         {walks.map((x, k) => (
           <button key={x.q} type="button" role="tab" aria-selected={k === at} onClick={() => pick(k)}>
@@ -569,15 +571,15 @@ const WALK_LESSON = {
   three: 'With every statement flagged, scoring gives a clear winner. Even so, read the statements: if you know one fact, it beats every trick.',
   clash: 'When two tricks say opposite things about the same statement, leave that statement out of the scores and let the other flags decide.',
   neg: 'In a “NOT correct” question, flip it: the statements the tricks call wrong are the ones the answer should list.',
-  miss: 'The only trick that fired slipped, so both ways failed. One trick on its own is a hint, not proof. That is why scoring is right about half the time, not every time.',
+  miss: 'The only trick that fired slipped, so both ways failed. A trick is a lean, not proof. That is why scoring is right about half the time, not every time.',
 }
 
 const GROUP_TABS = [['use', 'Use these'], ['careful', 'Be careful'], ['skip', 'Last resort'], ['unclear', 'High risk']]
 const GROUP_SAY = {
-  use: 'Every one of these is in profit on its own. The big ones, “only / all / never” and “statement in 3 of the 4 options”, are the ones to learn first because they come up most.',
-  careful: 'Still in profit, but by less, and each is right only a little more often than not. Use them to choose between two options you can’t separate, never to cut on their own.',
-  skip: 'Most sit near zero and several are below it. Using them is close to guessing blind: you add risk, not marks.',
-  unclear: 'Some numbers look big, but nearly all rest on fewer than 20 questions, and one or two lucky questions can make them. Two have more questions behind them (“none” for matching places, “all of them” for uses of a new technology) but sit here because the recent papers don’t back them. Wait until UPSC has used them more.',
+  use: 'Every one of these is in profit on its own. Where few questions were flagged, the lean itself is clear but the exact marks are a rough figure. The big ones, “only / all / never” and “statement in 3 of the 4 options”, are the ones to learn first because they come up most.',
+  careful: 'Still in profit, but by less, and each fails at least half the time. Use them to choose between two options you can’t separate, never to cut on their own.',
+  skip: 'Most sit near zero and several are below it. The few that look better were carried by older papers or by luck. Using them is close to guessing blind: you add risk, not marks.',
+  unclear: 'Some numbers look big, but nearly all rest on fewer than 20 questions, and one or two lucky questions can make them. “All of them” for uses of a new technology has more behind it, but it has got weaker since 2019. Wait until UPSC has used them more.',
 }
 
 // a few plain-words lines about the subject table: where the working tricks pay most and least
@@ -647,7 +649,7 @@ function Marks({ m, score }) {
         <p><b>High-risk tricks:</b> {sign(g.unclear.cut.per10)} per 10 looks good, but it comes from only {g.unclear.cut.questions} questions over 16 years. A handful of lucky
           questions can make that number. Treat them like last resorts until UPSC has used them more.</p>
         <p><b>What beats both:</b> real knowledge that rules out even one option. With one option gone, a guess among three earns about +2.2 per 10 questions;
-          with two gone, a guess between two earns about +6.7. That is more than any last-resort or unproven trick.</p>
+          with two gone, a guess between two earns about +6.7. That is more than any group of tricks earns. A few single tricks show a bigger number, but on a handful of questions.</p>
       </div>
 
       <h3 className="tkl__marks-h">Each group, trick by trick</h3>
@@ -659,17 +661,17 @@ function Marks({ m, score }) {
       </div>
       <div className="tkl__marks-group">
         <p className="tkl__marks-sum">
-          <b>{GROUP_TABS.find(([k]) => k === grp)[1]}, together:</b> {g[grp] ? <>{sign(g[grp].cut.per10)} marks per 10 questions on {g[grp].cut.questions} statement questions. </> : null}
+          <b>{GROUP_TABS.find(([k]) => k === grp)[1]}, together:</b> {g[grp]?.cut?.questions ? <>{sign(g[grp].cut.per10)} marks per 10 questions on {g[grp].cut.questions} statement questions. </> : null}
           {GROUP_SAY[grp]}
         </p>
         <ul className="tkl__marks-rows">{m.per_trick.filter((x) => x.group === grp).map((x) => (
           <li key={x.trick} className={x.questions < 20 ? 'is-few' : ''}>
-            <span>{x.trick}<small>{x.questions} {qn(x.questions)}, right {Math.round(x.rate)}%{x.questions < 20 ? ' · too few to trust' : ''}</small></span>
+            <span>{x.trick}<small>{x.questions} {qn(x.questions)}, right {Math.round(x.rate)}%{x.questions < 20 ? ' · rough figure' : ''}</small></span>
             <i className="tkl__marks-bar" aria-hidden="true"><em className={x.per10 >= 0 ? 'is-p' : 'is-m'} style={{ width: `${Math.min(100, Math.abs(x.per10) * 5)}%` }} /></i>
             <b className={x.per10 > 0 ? 'is-p' : x.per10 < 0 ? 'is-m' : ''}>{sign(x.per10)}</b>
           </li>
         ))}</ul>
-        <p className="tk__note">Marks per 10 questions. Option-picking tricks count the option they pick; statement tricks cut and guess among the rest. Below 20 questions, the number is mostly luck.</p>
+        <p className="tk__note">Marks per 10 questions. Option-picking tricks count the option they pick; statement tricks cut and guess among the rest. Below 20 questions, take the marks as a rough figure.</p>
       </div>
 
       {m.by_subject?.length > 0 && (
@@ -801,7 +803,7 @@ function Knowledge({ k, use }) {
     <section className="tkl__marks tkl__know2" id="knowledge">
       <h2 className="tk__h2">How knowing even one fact raises your chances</h2>
       <p className="tk__sub">
-        You rarely know every statement in a question. But being sure of just one or two, and crossing out the options that disagree with them, changes the odds far more than any trick.
+        You rarely know every statement in a question. But being sure of just one or two, and crossing out the options that disagree with them, changes the odds far more than the tricks do.
       </p>
 
       <h3 className="tkl__marks-h">Step 1: every option you rule out counts</h3>
@@ -845,7 +847,7 @@ function Knowledge({ k, use }) {
       <div className="tkl__marks-say">
         {fmt === 'which' ? (
           <>
-            {w3 && <p><b>One sure statement out of three</b> lifts you from 25% to {Math.round(w3.chance)}%: {sign(w3.per10)} marks per 10 questions, more than every working trick put together.
+            {w3 && <p><b>One sure statement out of three</b> lifts you from 25% to {Math.round(w3.chance)}%: {sign(w3.per10)} marks per 10 questions, more than the working tricks earn together.
               {w32 && <> Sure of two out of three, and it is {Math.round(w32.chance)}%; about half the time ({Math.round(w32.outright)}%) only the answer is left.</>}</p>}
             <p><b>Why it works so well:</b> UPSC builds the four options from combinations like “1 only”, “1 and 2”, “2 and 3”, “1, 2 and 3”. Each statement is in some options and
               not others, so knowing it splits the options roughly in half.</p>
@@ -855,7 +857,9 @@ function Knowledge({ k, use }) {
             <p><b>“How many” questions are different.</b> The options are just counts (only one, only two, all, none), so knowing one statement removes at most one count.
               {h41 && <> With four statements, being sure of one leaves you at {Math.round(h41.chance)}%, no better than a blind guess.</>} You need to be sure of all but one or two statements
               before it pays.</p>
-            <p><b>What to do:</b> in a “how many” question, attempt it only if you are sure of most statements. In a “which” question, one sure statement is already enough to attempt.</p>
+            <p><b>What to do:</b> in a “how many” question, knowing one or two statements is not enough by itself.
+              The one exception is a question with four items: “Only two” was the answer about half the time (see “Which option is usually right?” below), so lean to it if what you know allows it.
+              In a “which” question, one sure statement is already enough to attempt.</p>
           </>
         )}
       </div>
@@ -920,9 +924,9 @@ function IfUpscChanges({ ext, scoreByYear, base }) {
         <div>
           <h4>3. Change the format so options can’t be cut</h4>
           <p>This has already happened. In 2023, “how many of the above are correct” took 47 of 100 questions and the new Statement I / II (assertion–reason) format took 18.
-            Neither lets you cut options using one statement, so tricks help less.</p>
+            In a “how many” question, one statement rarely rules out more than one option, so tricks help less. (In Statement I / II questions, one statement you know is wrong still settles most of it.)</p>
           <p className="tkl__change-so"><b>What followed:</b> by 2026 the paper swung back to classic “which statements” questions (63 of 100). Scoring the options was right
-            {' '}{late ? `${Math.round(late.rate)}% in ${late.from}–${String(late.to).slice(2)}` : 'less often'}{mid ? `, down from ${Math.round(mid.rate)}% in ${mid.from}–${String(mid.to).slice(2)}` : ''},
+            {' '}{late ? `${Math.round(late.rate)}% in ${late.from}–${String(late.to).slice(2)}` : 'less often'}{mid ? `, against ${Math.round(mid.rate)}% in ${mid.from}–${String(mid.to).slice(2)}` : ''},
             still well above the 25% of a blind guess.</p>
         </div>
         <div>
@@ -936,7 +940,8 @@ function IfUpscChanges({ ext, scoreByYear, base }) {
       <h3>How to stay safe either way</h3>
       <ul className="tkl__rules">
         <li><b>The page re-checks every year.</b> Each card’s “See the proof” shows how the trick did in each four-year block, and new answer keys are added when they come out.
-          If a trick drops toward its “without the trick” number ({Math.round(base)}% for “lean true”), it has stopped working.</li>
+          If a trick drops to its “without the trick” number ({Math.round(base)}% for “lean true”), it has stopped working. That has already happened to
+          exact years and dates and to statements packed with facts, so they are now under “Last resort”.</li>
         <li><b>Tricks tied to how facts are written last longest.</b> Absolute words being rarely exactly true is a fact about knowledge, not a UPSC habit. Habits like letter
           patterns and option length are the first to go, and most of them already don’t work.</li>
         <li><b>Never let a trick overrule what you know.</b> If UPSC flips a pattern, the student who used tricks only as a tie-breaker loses a mark or two;
@@ -955,13 +960,14 @@ function Overlap({ o, score, byYear }) {
     <div className="tkl__overlap">
       <h3>How often tricks meet on one question</h3>
       <p className="tk__sub">
-        Out of {o.statement_questions} statement questions since 2011, at least one working trick flags a statement in <b>{o.q_one} ({pc(o.q_one, o.statement_questions)}%)</b>.
+        Out of {o.statement_questions} statement questions since 2011, at least one working word trick flags a statement in <b>{o.q_one} ({pc(o.q_one, o.statement_questions)}%)</b>.
         Two or more tricks flag the same question in <b>{o.q_two} ({pc(o.q_two, o.statement_questions)}%)</b>, and three or more in {o.q_three}.
+        The two tricks that count options (“in 3 of the 4”, “in only 1”) are left out here, because they flag most statements and are right 75% of the time by chance alone.
       </p>
       <div className="tkl__agree">
         <div className="is-ok"><b>{Math.round(o.one.rate)}%</b><span>right when <b>one</b> working trick flags a statement<small>{o.one.n.toLocaleString('en-IN')} statements</small></span></div>
         <div className="is-good"><b>{Math.round(o.agree.rate)}%</b><span>right when <b>two or more agree</b> on the same statement<small>{o.agree.n} statements</small></span></div>
-        <div className="is-bad"><b>{Math.round(o.clash.rate_true)}%</b><span>true when tricks <b>disagree</b> (one says true, one false)<small>{o.clash.n} statements: close to a coin flip</small></span></div>
+        <div className="is-bad"><b>{Math.round(o.clash.rate_true)}%</b><span>true when tricks <b>disagree</b> (one says true, one false)<small>{o.clash.n} statements: too few to pick a side</small></span></div>
       </div>
 
       <h4>Over the years</h4>
@@ -992,14 +998,14 @@ function Overlap({ o, score, byYear }) {
 
       <h4>How to combine tricks, and when to stop trusting them</h4>
       <ul className="tkl__rules">
-        <li><b>One trick is a hint; two agreeing tricks are much stronger.</b> One trick alone was right {Math.round(o.one.rate)}% of the time; two agreeing on the same statement, {Math.round(o.agree.rate)}%.</li>
-        <li><b>Score the options, don’t cut with every trick.</b> Give +1 or −1 per trick, pick the top score. Cutting with every trick threw out the answer far more often.</li>
-        <li><b>When two tricks disagree, neither wins by default.</b> Those statements were true only {Math.round(o.clash.rate_true)}% of the time. Check “When two tricks disagree” below for the pair you have; if it isn’t listed, judge the fact.</li>
+        <li><b>Two agreeing tricks are stronger than one.</b> One trick alone was right {Math.round(o.one.rate)}% of the time; two agreeing on the same statement, {Math.round(o.agree.rate)}%.</li>
+        <li><b>One flag: cut. Several flags: score.</b> With several, give +1 or −1 per trick and pick the top score. Cutting with every trick threw out the answer more often.</li>
+        <li><b>When two tricks disagree, neither wins by default.</b> Leave that statement out of the score and judge the fact. “When two tricks disagree” below shows how each pair went.</li>
         <li><b>Even agreeing tricks miss about 1 time in {Math.max(2, Math.round(100 / (100 - o.agree.rate)))}.</b> If you actually know the fact, the fact wins.</li>
         <li><b>Flip it for “NOT correct” questions.</b> The statements the tricks call false are the ones the answer should include.</li>
         {rates.length > 1 && <li><b>Scoring is uneven from period to period.</b> The best-scored option was right between {Math.min(...rates)}% and {Math.max(...rates)}% of the time
           in four-year blocks ({Math.round(score.rate)}% overall, against 25% for a random pick). Use it to break a tie between two options, not to answer a question you haven’t read.</li>}
-        <li><b>Stop when only “Last resort” tricks fire.</b> They do little better than not using a trick, so adding them to the score adds noise. See “Can tricks alone still earn marks?” below.</li>
+        <li><b>Stop when only “Last resort” tricks fire.</b> They add nothing to the score but noise. See “Can tricks alone still earn marks?” below.</li>
       </ul>
     </div>
   )
@@ -1032,7 +1038,7 @@ function TrickCard({ t, sub, onPractise, walk, setWalk }) {
         <Verdict v={t.verdict} />
       </div>
       <h3>{t.title}</h3>
-      <p className="tkl__claim">{t.claim}</p>
+      <p className="tkl__claim">{t.tested_claim && <b>The claim we tested: </b>}{t.claim}</p>
       {sub && <p className="tkl__card-sub">In {sub.subject}: right <b>{Math.round(sub.rate)}%</b> of {sub.n} {sub.n === 1 ? 'time' : 'times'}{sub.n < 15 ? ' (too few to trust)' : ''}</p>}
 
       {t.rate != null && t.n > 0 && (
@@ -1401,7 +1407,7 @@ function PairTable({ rows }) {
     <div className="tk__pairs">
       <h4>How many pairs were correct</h4>
       <table>
-        <thead><tr><th scope="col">Pairs in the question</th><th scope="col">Questions</th><th scope="col">Correct pairs (how often)</th><th scope="col">Your rule</th></tr></thead>
+        <thead><tr><th scope="col">Pairs in the question</th><th scope="col">Questions</th><th scope="col">Correct pairs (how often)</th><th scope="col">The popular rule</th></tr></thead>
         <tbody>
           {rows.map((r) => (
             <tr key={r.pairs}>
@@ -1517,11 +1523,11 @@ function Practice({ title, items, trick, mixed, view, setView, onClose }) {
         {!qs ? <Spinner label="Loading questions…" /> : !q ? <p className="empty">No questions to practise.</p> : (
           <>
             {group === 'skip' && (
-              <p className="tkp__warn">This trick is a “Last resort”. Apply it the way people usually do, then reveal the answer and see how often it lets you down.</p>
+              <p className="tkp__warn">This trick is a “Last resort”. Apply it the way people usually do, then reveal the answer. These questions are picked to show where it lets you down.</p>
             )}
             <div className="tkp__steps"><div className="tkp__step is-on">
               <b>1 · What the trick says here</b>
-              {t?.claim && <p className="tkp__claim">Trick: {t.claim}</p>}
+              {t?.claim && <p className="tkp__claim">{t.tested_claim ? 'The claim we tested' : 'Trick'}: {t.claim}</p>}
               <TrickSays it={it} q={q} t={t} />
             </div></div>
             <TryQuestion q={q} it={it} t={t} cut={cut} shown={shown} trickCut={shown ? trickCuts(it) : []} onToggle={toggle} />

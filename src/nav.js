@@ -6,7 +6,7 @@ export const NAV = [
     ['/prelims/practice', 'Practice games', 'Maps, Polity and Economy'],
     ['/prelims/open-mocks', 'Open mocks', 'Institutes’ mocks near you: dates, timings, cities'],
     ['/prelims/active-recall', 'Active Recall', 'Chapter-wise self-test'],
-    ['/prelims/tricks', 'Elimination tricks', '49 tricks tested on PYQs'],
+    ['/prelims/tricks', 'Elimination tricks', '48 tricks tested on PYQs'],
     ['/prelims/analysis', 'PYQ trend analysis', 'Weightage, static vs current, micro-topics'],
     ['/prelims/csat', 'CSAT guide', '24 lessons, reading tricks, how the paper changed'],
     ['/prelims/planner', 'Syllabus tracker & planner', 'Status, revisions, daily plan'],

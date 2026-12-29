@@ -103,6 +103,22 @@ for n in (2, 3, 4):
             for k in sorted(offered, key=lambda k: (-right[k], -offered[k]))]
     combos[n] = {'questions': total, 'rows': rows, 'correct_count': [[k, ncorrect[k]] for k in range(0, n + 1)]}
 
+# three statements, one known to be wrong: is the option naming exactly the other two the answer?
+ow = [0, 0, 0.0]
+for q in qs:
+    r = C[q['id']]
+    if not r or r['kind'] not in ('statements', 'pairs') or r['n'] != 3 or r['neg']:
+        continue
+    sets, truth = [option_set(o, 3) for o in q['options']], [v for _, v in r['items']]
+    for i in range(3):
+        left = [k for k, st in enumerate(sets) if i + 1 not in st]
+        two = [k for k in left if len(sets[k]) == 2]
+        if not truth[i] and two and len(left) > 1:
+            ow[0] += 1
+            ow[1] += ANS[q['answer']] in two
+            ow[2] += len(two) / len(left)
+one_wrong = {'n': ow[0], 'right': ow[1], 'rate': pct(ow[1], ow[0]), 'chance': pct(ow[2], ow[0])}
+
 # position of the "all correct" option and how it did there
 allpos = collections.defaultdict(lambda: [0, 0])
 for q in qs:
@@ -270,6 +286,7 @@ out = {
         'longest_run': [{'year': y, **longest[y]} for y in years],
     },
     'combos': combos,
+    'one_wrong': one_wrong,
     'all_position': [{'letter': x, 'offered': allpos[x][0], 'right': allpos[x][1], 'rate': pct(allpos[x][1], allpos[x][0])} for x in L],
     'howmany': howmany_out,
     'statement_i_ii': {'two': [[k, v] for k, v in SI.most_common()], 'three': [[k, v] for k, v in SI3.most_common()],

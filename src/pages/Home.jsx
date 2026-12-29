@@ -44,7 +44,7 @@ const OFFER = [
     items: [
       { to: '/prelims/pyq', icon: 'questions', title: 'Prelims PYQs & timed tests', tag: '5,800+ questions',
         text: 'Every UPSC Prelims GS and CSAT question from 1990 to 2026, by year, subject and topic. Practise with answers or take a test marked the UPSC way.' },
-      { to: '/prelims/tricks', icon: 'target', title: 'Elimination tricks, tested', tag: '49 tricks · New',
+      { to: '/prelims/tricks', icon: 'target', title: 'Elimination tricks, tested', tag: '48 tricks · New',
         text: 'Popular guessing tricks checked against every answer key since 2011: which work, which fail, and which option is right most often.' },
       { to: '/prelims/active-recall', icon: 'recall', title: 'Active Recall', tag: 'Chapter-wise',
         text: 'Questions that make you retrieve, not reread, so revision sticks.' },
@@ -84,7 +84,7 @@ const OFFER = [
 
 const FACTS = [
   ['5,800+', 'Prelims PYQs, 1990–2026'],
-  ['49', 'guessing tricks tested on real keys'],
+  ['48', 'guessing tricks tested on real keys'],
   ['India + World', 'interactive maps & games'],
   ['Free', 'no sign-up to start'],
 ]
@@ -139,7 +139,7 @@ export default function Home() {
           <span className="lit lit--2" style={{ '--n': 4 }}>all.</span>
         </h1>
         <p className="lede hero__lines">
-          <span>Every Prelims question since 1990. 49 tricks put to the test.</span>
+          <span>Every Prelims question since 1990. 48 tricks put to the test.</span>
           <span>Maps you play. Timelines you see. Revision that sticks.</span>
           <strong>One app. Zero fees.</strong>
         </p>

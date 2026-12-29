@@ -38,16 +38,16 @@ export default function AnswerPatterns() {
 
       <div className="ap__rules">
         <Rule big={`${pct(c3.correct_count[2][1], c3.questions)}%`} title="Three statements? Usually two are right."
-          text={`Exactly two were correct in ${c3.correct_count[2][1]} of ${c3.questions} questions. None correct: just ${c3.correct_count[0][1]} times. So once you spot one wrong statement, lean towards the other two being right.`}
+          text={`Exactly two were correct in ${c3.correct_count[2][1]} of ${c3.questions} questions. None correct: just ${c3.correct_count[0][1]} times. But this doesn’t help you finish: once you know one statement is wrong, “the other two are right” was the answer only ${d.one_wrong.right} of ${d.one_wrong.n} times, hardly better than guessing among what is left (${Math.round(d.one_wrong.chance)}%).`}
           ex={d.examples?.three_two} />
         <Rule big={`${pct(c4.correct_count[2][1] + c4.correct_count[3][1], c4.questions)}%`} title="Four statements? Two or three are right."
-          text={`All four correct happened ${c4.correct_count[4][1]} times in ${c4.questions}; none correct, never. Be wary of “1 only” and “all four”.`}
+          text={`All four correct happened ${c4.correct_count[4][1]} times in ${c4.questions}; none correct, never. Be wary of “1 only” and “all four”: both won less often than a random pick when they were offered.`}
           ex={d.examples?.four_mid} />
         {hm4 && <Rule big={`${hm4.rate}%`} title="“How many” with four items? Bet on “Only two”."
           text={`It was the answer ${hm4.right} times in ${hm4.offered}. “Only one” won just ${hm.by_items.find((b) => b.items === 4)?.rows.find((r) => r.option === 'Only one')?.right ?? 0} times.`}
           ex={d.examples?.hm4_two} />}
         <Rule big={`${siTotal - (si.two.find((x) => x[0].startsWith('Both correct, II does not'))?.[1] ?? 0)}/${siTotal}`} title="Assertion and Reason both look right? The Reason explains it."
-          text={`In assertion–reason questions, Statement I is the assertion and Statement II the reason. “Both correct, but the reason does not explain the assertion” was the answer only ${si.two.find((x) => x[0].startsWith('Both correct, II does not'))?.[1] ?? 0} times in ${siTotal}. And the single most common answer was “assertion wrong, reason right”, so check the assertion (Statement I) hardest.`}
+          text={`In assertion–reason questions, Statement I is the assertion and Statement II the reason. “Both correct, but the reason does not explain the assertion” was the answer only ${si.two.find((x) => x[0].startsWith('Both correct, II does not'))?.[1] ?? 0} times in ${siTotal}. The other three answers came up about equally often, so check both statements.`}
           ex={d.examples?.si_explains} />
         <Rule big={`${pct(c2.rows.find((r) => r.option === 'Both 1 and 2')?.right, c2.questions)}%`} title="Two statements? “Both” wins, slightly."
           text={`“Both 1 and 2” was right most often; “1 only” least (${pct(c2.rows.find((r) => r.option === '1 only')?.right, c2.questions)}%). A small lean, only for a true coin-toss.`}
@@ -75,7 +75,7 @@ export default function AnswerPatterns() {
         <Takeaway>
           Overall the letters are close to even, and the sequence follows no pattern: never pick a letter because “there have been too many (c)s”.
           The real skews come from the format, not the letter: in “how many” questions (b) wins because (b) is usually “Only two”, and
-          assertion–reason (Statement I / II) answers lean to (a), where UPSC puts “both correct, and the reason explains the assertion”. Read the option, not the letter.
+          assertion–reason (Statement I / II) answers are rarely (b), where UPSC puts “both correct, but the reason does not explain the assertion”. Read the option, not the letter.
         </Takeaway>
         <Legend items={LETTERS.map((l, k) => [`(${l})`, `var(--ap-${k + 1})`])} />
         <h3 className="ap__h3">By question format</h3>
@@ -103,7 +103,8 @@ export default function AnswerPatterns() {
         <CountDist title="How many of the three statements were correct" rows={c3.correct_count} n={c3.questions} />
         <Takeaway>
           Two of three statements were correct in {pct(c3.correct_count[2][1], c3.questions)}% of questions; none correct in only {c3.correct_count[0][1]} of {c3.questions}.
-          If you have found one wrong statement, the other two are probably correct. “None of them” is almost never the answer.
+          Knowing that one is wrong doesn’t settle the other two: “the other two” was the answer {d.one_wrong.right} of {d.one_wrong.n} times, against {Math.round(d.one_wrong.chance)}% for a random pick among the options left.
+          “None of them” is rarely the answer because it is rarely offered; when it is, it wins about as often as any other option, so don’t rule it out.
         </Takeaway>
         <h3 className="ap__h3">Each option: how often offered, how often right</h3>
         <WinRows rows={c3.rows} />
@@ -159,8 +160,8 @@ export default function AnswerPatterns() {
         <WinRows rows={si.two.map(([option, right]) => ({ option: arLabel(option), right, offered: siTotal, rate: pct(right, siTotal) }))} />
         <Takeaway>
           “Both correct, but the reason does not explain the assertion” was the answer only {si.two.find((x) => x[0].startsWith('Both correct, II does not'))?.[1] ?? 0} times in {siTotal}.
-          When the assertion and the reason both look correct, UPSC almost always means the reason explains the assertion. The most common answer was
-          “assertion (I) incorrect, reason (II) correct”: check the assertion hardest, since that is where UPSC plants the error.
+          When the assertion and the reason both look correct, UPSC almost always means the reason explains the assertion. The other three answers
+          came up {si.two.filter((x) => !x[0].startsWith('Both correct, II does not')).map((x) => x[1]).join(', ')} times, too close to favour one: the error is planted in the reason about as often as in the assertion.
         </Takeaway>
         {si.three.length > 0 && (
           <>

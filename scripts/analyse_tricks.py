@@ -18,6 +18,15 @@ from pyq_statements import load, classify, option_set, count_option, items, ANS 
 qs = [q for q in load() if q.get('answer_src') in ('official', 'provisional') and q.get('answer') in ANS]
 byid = {q['id']: q for q in qs}
 
+# a trick must still beat "without the trick" in the recent papers: from 2019 on (10+ cases) and in the latest block (15+ cases)
+def faded(t):
+    by, base = t.get('by_year') or [], t.get('base')
+    if len(by) < 4 or base is None:
+        return False
+    n, held = sum(b['n'] for b in by[2:]), sum(b['held'] for b in by[2:])
+    return (n >= 10 and 100 * held / n <= base) or (by[3]['n'] >= 15 and by[3]['rate'] <= base)
+
+
 # ----------------------------------------------------------------------------------- statements
 S = []          # every statement / pair whose truth the key gives
 QS = {}         # question id -> classify() result
@@ -113,16 +122,18 @@ REGEX = {}  # trick id -> pattern, used to highlight the clue words in walkthrou
 # judgment questions (ethics case studies, statements about other statements): their statements are choices, not facts,
 # so wording tricks about how facts are written don't apply. They still count in the 62% base and the option-count tricks.
 NOT_FACTS = {'2026-A-052', '2026-A-053', '2026-A-035', '2012-A-006', '2025-A-061'}   # 2025 Q61: deficits worked out from given figures   # 2012 Q6: every item is a real DPSP; true means 'Gandhian'
+SKIP_SUBJ = {}  # trick id -> subjects the trick is not used on
 STRICK = {}  # trick id -> (pattern, exclude, subjects, predicts) for tricks that flag statements by their wording
 
 
-def statement_trick(tid, title, claim, pattern, predicts, subjects=None, exclude=None, note=''):
+def statement_trick(tid, title, claim, pattern, predicts, subjects=None, exclude=None, note='', skip_subjects=()):
     p = rx(pattern)
     REGEX[tid] = p
     ex = rx(exclude) if exclude else None
     STRICK[tid] = (p, ex, subjects, predicts)
-    hits = [s for s in S if s['q'] not in NOT_FACTS and subject_ok(s, subjects) and p.search(s['text']) and not (ex and ex.search(s['text']))]
-    pool = [s for s in S if subject_ok(s, subjects)]
+    SKIP_SUBJ[tid] = set(skip_subjects)
+    hits = [s for s in S if s['q'] not in NOT_FACTS and s['subject'] not in SKIP_SUBJ[tid] and subject_ok(s, subjects) and p.search(s['text']) and not (ex and ex.search(s['text']))]
+    pool = [s for s in S if subject_ok(s, subjects) and s['subject'] not in SKIP_SUBJ[tid]]
     out = custom(tid, title, claim, hits, predicts, base_pool=pool, note=note)
     out['subjects'] = subjects or []
     return out
@@ -208,8 +219,10 @@ EXTREME = r'\b(only|all|always|never|none|every|entirely|completely|solely|exclu
 EXTREME_T = (r'\b(only(?! (some|a few)\b)|(?<!one and )(?<!shelter for )all(?! (legitimate|sentient|it contained|two|three|four|five|six)\b)|always|never|none'
              r'|every(?! (year|month|week|day|season|few)\b)|entirely|completely|solely|exclusively|sole|invariably|must|whatsoever'
              r'|permanently|forever|under any circumstances|at all times|without exception)\b')
-HEDGE = r'\b((?-i:may)|can|could|might|generally|usually|often|some|mostly|largely|mainly|tends? to|likely|(?:is|are|it is|it was) possible|in some)\b'
+HEDGE = r'\b((?-i:may)|can|could|might|generally|usually|often|some|tends? to|likely|(?:is|are|it is|it was) possible|in some)\b'
 NEGATION = r"\b(not|cannot|can't|doesn't|does not|do not|is not|are not|was not|were not|shall not|no longer|never)\b"
+# without "cannot" and "never": those have their own tricks (cannot, extremes)
+NEGATION_PLAIN = r"\b(not|doesn't|does not|do not|is not|are not|was not|were not|shall not|no longer)\b(?! only)"
 NUM_REF = r'(?<!Article )(?<!Articles )(?<!Section )(?<!Schedule )(?<!Part )(?<!Amendment )(?<!No\. )(?<!Rule )(?<!clause )\b\d[\d,.]*\s*(%|per ?cent|percent|crore|lakh|million|billion|km|kilomet|years?|days?|months?|members?|seats?|states?|countries|times|°|degrees?|metres?|meters?|tonnes?|hectares?)?'
 _NAME_BEFORE = ''.join(f'(?<!{w})' for w in ('Act, ', 'Act ', 'Act of ', 'Rules, ', 'Rules ', 'Declaration, ', 'Report, ', 'Commission, ',
                                               'Instruction, ', 'NH ', 'Web ', 'Majorana ', 'Voyager ', '-', '·', '× ', '×'))
@@ -223,7 +236,7 @@ tricks.append(statement_trick('extremes', 'Extreme words make a statement wrong'
     'Statements with only, all, always, never, none, every, entirely, solely, must are usually wrong.',
     EXTREME_T, False, exclude=r'\bcontradicts statement\b|\bnot only\b|\ball over\b|\bonly after\b|\bonly when\b|\bonly if\b|\bnext only to\b|\bamong all\b|\bof all\b|\bAll India\b'))
 tricks.append(statement_trick('soft-tone', 'Soft, general wording makes a statement correct',
-    'Statements with may, can, generally, usually, often, some, mostly, largely are usually correct.',
+    'Statements with may, can, could, generally, usually, often or some are usually correct.',
     HEDGE, True, exclude=r'\b(only|alone|any)\b|\ball types\b|\b(and|but) not\b|\beven (though|if) \w+ may\b|\bas the \w+ may\b|\bif some\b|\b(no|none of the) (\w+ ){0,4}(can|may|could)\b|\bcan be defined\b|\bas the case may be\b|\btakes? some time\b'))
 # "largely", "mainly", "mostly": vague amounts that can't easily be proved wrong, or a claim about which thing is the main one?
 _soft = tricks[-1]
@@ -233,7 +246,7 @@ _soft['extra_line'] = (
     f'“Largely”, “mainly”, “mostly”: the idea is that nobody can pin down how much is “large”, so such a statement is hard to prove wrong. '
     f'That held for “largely”: {sum(x["true"] for x in _lg)} of {len(_lg)} statements were true, too few to be sure. But “mainly”, “mostly”, “primarily” '
     f'and “predominantly” were true only {sum(x["true"] for x in _mn)} of {len(_mn)} times ({pct(sum(x["true"] for x in _mn), len(_mn))}%), less than the '
-    f'{round(100 * BASE_TRUE)}% of all statements. They still say which thing is the main one, and UPSC swaps exactly that: “asteroids are found mostly '
+    f'{round(100 * BASE_TRUE)}% of all statements. These words still say which thing is the main one, so they are not counted in this trick, and UPSC swaps exactly that: “asteroids are found mostly '
     f'between Mars and Jupiter, while comets are found mostly between Venus and Mercury” (2011) is wrong.')
 
 
@@ -343,11 +356,33 @@ for n in sorted(pc):
                   'mode': pc[n].most_common(1)[0][0]})
 pair_practice = sorted([qid for qid, r in QS.items() if r['kind'] in ('pairs', 'pairs-count') and CLAIM7.get(r['n']) == r['correct']],
                        key=lambda x: -byid[x]['year'])[:PRACTICE_N]
+def _pair_chance(qid):
+    # chance that a random option has the count the rule expects
+    r, want = QS[qid], CLAIM7[QS[qid]['n']]
+    opts = byid[qid]['options']
+    if r['kind'] == 'pairs-count':
+        c = [count_option(o, r['n']) for o in opts]
+    else:
+        c = [len(option_set(o, r['n'])) for o in opts]
+        c = [r['n'] - x for x in c] if r['neg'] else c
+    return sum(x == want for x in c) / 4
+
+
+_pq = [q for q, r in QS.items() if r['kind'] in ('pairs', 'pairs-count') and r['n'] in CLAIM7]
+_pbase = sum(_pair_chance(q) for q in _pq) / len(_pq)
+_phit = lambda kind: (sum(QS[q]['correct'] == CLAIM7[QS[q]['n']] for q in _pq if QS[q]['kind'] == kind), sum(QS[q]['kind'] == kind for q in _pq))
+_pc, _pp = _phit('pairs-count'), _phit('pairs')
+_ps = [x for x in S if x['kind'] in ('pairs', 'pairs-count')]
 tricks.append({'id': 'pair-count', 'title': 'Matching pairs: about half to two-thirds are correct', 'unit': 'pair questions',
     'claim': 'With 4 pairs, usually 2 are correct; with 5, 3; with 7, 5.',
-    'note': 'Your rule had no figure for 3 pairs; we tested "2 of 3" for it, as the nearest share. UPSC has not set a 7-pair question since 2011, so that part could not be tested.',
-    'predicts': 'that count', 'n': n7, 'held': held7, 'failed': n7 - held7, 'rate': pct(held7, n7), 'base': None,
-    'verdict': verdict(held7 / n7, 0.33, n7) if n7 else 'too-few', 'table': rows7, 'practice': [{'q': x, 'pairs': QS[x]['n'], 'expect': CLAIM7[QS[x]['n']]} for x in pair_practice], 'by_subject': []})
+    'note': 'The popular rule has no figure for 3 pairs; we tested "2 of 3", the nearest share. UPSC has not set a 7-pair question since 2011, so that part could not be tested.',
+    'extra_line': (f'It earns its keep in “how many pairs” questions: right {_pc[0]} of {_pc[1]} times, where a random pick gets 25%. In “which pairs” questions, where most options already '
+                   f'name two pairs, it was right {_pp[0]} of {_pp[1]} times, about what a random pick gets there. Taken one at a time, a pair is a coin flip: {sum(x["true"] for x in _ps)} of {len(_ps)} pairs were correct, '
+                   f'so judge each pair on facts.'),
+    'predicts': 'that count', 'n': n7, 'held': held7, 'failed': n7 - held7, 'rate': pct(held7, n7), 'base': pct(_pbase, 1),
+    'base_why': 'Many options name exactly that many pairs, so picking an option at random gives the expected count this often.',
+    'by_year': by_period([(byid[q]['year'], QS[q]['correct'] == CLAIM7[QS[q]['n']]) for q in _pq]),
+    'verdict': verdict(held7 / n7, _pbase, n7) if n7 else 'too-few', 'table': rows7, 'practice': [{'q': x, 'pairs': QS[x]['n'], 'expect': CLAIM7[QS[x]['n']]} for x in pair_practice], 'by_subject': []})
 
 tricks.append(statement_trick('endemic', 'Endemic to, native to: usually wrong',
     'Statements saying a species is endemic to, native to or found only in a place are often wrong.',
@@ -407,15 +442,14 @@ def longest(q):
 
 tricks.append(q_trick('best-describes', 'Definitions: pick the broader, more nuanced option',
     'In "best describes" / "refers to" questions, the fuller, more carefully worded option is usually the answer.',
-    [(q, longest(q)) for q in qs if single(q) and BEST.search(q['stem']) and min(len(o) for o in q['options']) >= 20]
-    # place questions where the broad region is the answer next to narrow spots (hand-checked)
-    + [(byid['2016-A-022'], 3), (byid['2015-A-038'], 3)],
+    [(q, longest(q)) for q in qs if single(q) and BEST.search(q['stem']) and min(len(o) for o in q['options']) >= 20],
     note='Tested as: the option that is clearly the longest (at least 15% longer than the next) is the answer. Picking any of the four options at random is right 25% of the time.'))
 
 tricks.append(statement_trick('counter-question', 'Ask the counter question: "contains no X" is risky',
     'A statement that something is absent (there is no, has no, contains no, is free of) is usually wrong; one example or a trace makes the opposite true.',
     r'\b(contains? no|does not contain|do not contain|free (of|from)|devoid of|no trace|absence of|is absent|are absent|without any)\b'
     r'|\bthere (is|are|was|were) no\b|\b(has|have|had) no\b|\bno (evidence|mention)\b', False,
+    skip_subjects={'Polity'},   # in polity "there is no…" is usually a legal rule: see polity-organic, which says the opposite there
     exclude=r'free of (cost|charge)|free from (debt|tax)|\bno bar\b'))
 
 # ---- 11: history odd option, by how often each option shows up across all PYQs
@@ -448,12 +482,12 @@ tricks.append(statement_trick('constitution-defines', 'The Constitution does not
     r'\bconstitution(al)?\b[^.]{0,40}\b(defines?|defined|provides? for|mentions?|mentioned|lays? down|specif(y|ies)|prescribes?|explicitly|expressly)\b'
     r'|\b(defined|laid down|prescribed|mentioned|specified|enumerated) (in|by|under) the Constitution\b',
     False))
-tricks.append(statement_trick('polity-negative', 'Polity: "not / cannot / does not" statements are wrong',
-    'In polity, statements built on a negative (not, cannot, does not) are usually wrong.',
-    NEGATION, False, subjects=['Polity', 'Governance'], exclude=r'not[- ]for[- ]profit|\bnot (less|more) than\b|^(When|If) [^,]*\b(does|do|is|are) not\b[^,]*, (?![^.]*\b(not|cannot|never)\b)|^(?:(?!\bnot\b|cannot|n.t\b).)*\beven (if|though) [^,.]*?\bnot\b(?:(?!\bnot\b|cannot|n.t\b).)*$'))
-tricks.append(statement_trick('polity-organic', 'Polity: all / none / no statements are lifted from the bare act',
-    'In polity, statements with all, none, no often come straight from the Constitution or Act and are correct.',
-    r'\b((?<!% of )all|none|no(?!-confidence)|every(?! (year|month|week|day|session)\b))\b', True, subjects=['Polity'], exclude=NEGATION + r'|\bmotion of no-confidence\b|\bno-confidence motion\b|^\W*(\S+\s+){0,3}\S+\W*$'))
+tricks.append(statement_trick('polity-negative', 'Polity: "not / does not" statements are wrong',
+    'In polity, statements built on “not” or “does not” are usually wrong.',
+    NEGATION_PLAIN, False, subjects=['Polity', 'Governance'], exclude=r'not[- ]for[- ]profit|\bnot (less|more) than\b|^(When|If) [^,]*\b(does|do|is|are) not\b[^,]*, (?![^.]*\b(not|cannot|never)\b)|^(?:(?!\bnot\b|cannot|n.t\b).)*\beven (if|though) [^,.]*?\bnot\b(?:(?!\bnot\b|cannot|n.t\b).)*$'))
+tricks.append(statement_trick('polity-organic', 'Polity: "no…" statements are lifted from the bare act',
+    'In polity, a flat “no” (no criminal proceedings, no amount can be withdrawn, no provision for) often comes straight from the Constitution or an Act and is correct.',
+    r'\bno(?!-confidence)\b', True, subjects=['Polity'], exclude=NEGATION + '|' + EXTREME_T + r'|\bmotion of no-confidence\b|\bno-confidence motion\b|^\W*(\S+\s+){0,3}\S+\W*$'))
 _techcan = statement_trick('tech-can', 'Future technology: "can" is correct',
     'In science and technology, statements about what a new technology can do are usually correct.',
     r'\b(can|could|(?-i:may)|might|has the potential|is capable)\b', True, subjects=['Science & Tech'])  # not shown: folded into tech-all
@@ -516,7 +550,7 @@ found = [
         'People say a statement that cites an Act (the Forest Rights Act, 2006; the RTE Act) is usually right, because the examiner copies the law. In the PYQs it was not: such statements were right about as often as any statement.',
         r'(?-i:\bActs?\b)', True, exclude=r'(?-i:\bAct East\b)'),
     statement_trick('superlatives', 'Firsts and superlatives are risky',
-        'Statements claiming the first, largest, highest, longest or "world\'s" are wrong far more often than an average statement.',
+        'Statements claiming the first, largest, highest, longest or "world\'s" are usually wrong.',
         r"\b(first|largest|highest|biggest|longest|oldest|smallest|lowest|most populous|tallest)\b|\bworld's (first|largest|highest|biggest|longest|oldest|smallest|deepest|tallest|youngest|fastest)\b", False,
         exclude=r'first instance|first meeting|first time|at first|first stage|first and (second|third) stages|first phase|first year|first session|first Lok Sabha|\b(was|were) first \w+ (at|in|by|on|during)\b|\bfirst attempt\b|\beven the (smallest|largest|tiniest)\b|highest probability|lowest common|first schedule|first reading'),
     statement_trick('examples', 'Statements giving examples ("such as", "including") are correct',
@@ -530,6 +564,9 @@ found = [
         'A statement that something cannot be done or cannot happen is wrong more often than an average statement.',
         r"\b(cannot|can not|can't)\b", False),
 ]
+_mw = [x for x in S if re.search(r'\bmember\b', x['text'], re.I)]
+next(t for t in found if t['id'] == 'membership')['extra_line'] = (
+    f'This is about claims that a country is a member. The word “member” anywhere in a statement is a different thing: such statements were true only {sum(x["true"] for x in _mw)} of {len(_mw)} times.')
 for t in found:
     t['found'] = True
 tricks.extend(found)
@@ -728,15 +765,10 @@ mined_tricks = [
 Lsorted = sorted(len(x['text']) for x in S)
 LONG = Lsorted[2 * len(Lsorted) // 3]
 mined_tricks.append(custom('long-statements', 'Long statements are wrong more often',
-    'The longest statements (the top third by length) are wrong more often than short ones: more words, more places to plant an error.',
+    'The longest statements (the top third by length) are usually wrong: more words, more places to plant an error.',
     [x for x in S if len(x['text']) >= LONG], False,
     note=f'Long here means {LONG} characters or more, about {LONG // 6} words. Short statements (bottom third) were correct '
          f'{pct(sum(x["true"] for x in S if len(x["text"]) < Lsorted[len(Lsorted) // 3]), sum(1 for x in S if len(x["text"]) < Lsorted[len(Lsorted) // 3]))}% of the time.'))
-mined_tricks.append(custom('pairs-coin', 'Matched pairs are a coin flip',
-    'In "which pairs are correctly matched" questions, each pair is correct only about half the time, far less than ordinary statements.',
-    [x for x in S if x['kind'] in ('pairs', 'pairs-count')], False,
-    note='So do not assume a pair is right because it looks familiar: UPSC mismatches about half of them.'))
-
 
 def shortest(q):
     L = [len(o) for o in q['options']]
@@ -754,7 +786,7 @@ def oddest(q):
 mined_tricks.append(q_trick('shortest-option', 'Single-answer questions: the shortest option',
     'In single-answer questions, the shortest option is the answer a little more often than a random pick.',
     [(q, shortest(q)) for q in qs if single(q)],
-    note='Tested on every single-answer question with one clearly shortest option. Picking an option at random is right 25% of the time. A tie-breaker only.'))
+    note='Tested on every single-answer question with one clearly shortest option. Picking an option at random is right 25% of the time.'))
 mined_tricks.append(q_trick('odd-option', 'Do not pick the option that is worded unlike the rest',
     'The option whose wording shares least with the other three is the answer less often than a random pick.',
     [(q, oddest(q)) for q in qs if single(q)],
@@ -780,8 +812,9 @@ for w, (n, t) in wc.items():
         z = z_score(t, n, BASE_TRUE)
         mined.append((z, w, n, t))
 mined.sort()
-false_words = [{'word': w, 'n': n, 'true_rate': pct(t, n)} for z, w, n, t in mined[:12] if z < -2.2]
-true_words = [{'word': w, 'n': n, 'true_rate': pct(t, n)} for z, w, n, t in mined[::-1][:12] if z > 2.2]
+WORD_Z = 3.0   # about 70 words are checked at once, so a smaller gap turns up by luck alone
+false_words = [{'word': w, 'n': n, 'true_rate': pct(t, n)} for z, w, n, t in mined[:12] if z < -WORD_Z]
+true_words = [{'word': w, 'n': n, 'true_rate': pct(t, n)} for z, w, n, t in mined[::-1][:12] if z > WORD_Z]
 
 # b. "all correct" / "none correct" options
 allq = noneq = alla = nonea = 0
@@ -828,9 +861,9 @@ for s in S:
 hm_year = collections.Counter(byid[qid]['year'] for qid, r in QS.items() if r['kind'] in ('count', 'pairs-count'))
 
 new.append({'id': 'mined-words', 'title': 'Words the data flags', 'kind': 'words',
-            'text': f'Every word used in 20 or more statements was checked. On average {pct(BASE_TRUE, 1)}% of statements are correct; these words move that a lot.',
+            'text': f'Every word used in 20 or more statements was checked. On average {pct(BASE_TRUE, 1)}% of statements are correct; only the words below differ from that by more than luck would explain.',
             'false_words': false_words, 'true_words': true_words})
-new.append({'id': 'all-correct', 'title': '"All of them are correct" is the answer more often than you think', 'kind': 'stat',
+new.append({'id': 'all-correct', 'title': '"All of them are correct" is as likely as any other option', 'kind': 'stat',
             'text': f'Where one option says every statement is correct ("1, 2 and 3", "All three"), it was the answer in {alla} of {allq} questions ({pct(alla, allq)}%). '
                     f'Where an option says none are correct, it was the answer in {nonea} of {noneq} ({pct(nonea, noneq)}%). Picking one of four options at random is right 25% of the time.',
             'n': allq, 'rate': pct(alla, allq)})
@@ -1022,7 +1055,7 @@ TID_['cannot']['extra_line'] = (
     f'and {_eco[1] - _eco[0]} of {_eco[1]} such statements were true. In Science & Tech, Environment and International Relations it was wrong {_oth[0]} of {_oth[1]} times, too few to judge.')
 
 # "originated in": only statements about where or from what something began
-TID_['origin']['note'] = 'Counted only when a statement says where or from what something began (originated in, originates from, traces its origin to). Phrases such as “rivers of Himalayan origin” or “countries of labour origin and destination” are not origin claims and are left out.'
+TID_['origin']['note'] = 'Counted when a statement says where, from what or through whom something began (originated in, traces its origin to, introduced by, founder of). Phrases such as “rivers of Himalayan origin” or “countries of labour origin and destination” are not origin claims and are left out.'
 
 # a statement packed with facts: show the most packed ones
 _dense_set = {(x['q'], x['i']) for x in dense}
@@ -1041,26 +1074,13 @@ def _densest(lst, k=5):
 TID_['many-facts']['examples_held'] = _densest([x for x in _dk if not x['true']])
 TID_['many-facts']['examples_failed'] = _densest([x for x in _dk if x['true']])
 
-# "which best describes": lead with the broad-region answers; 2024 Q48 (a single term, metaverse) does not test breadth
-_bd = TID_['best-describes']
-for _q in ('2015-A-038', '2016-A-022'):
-    if not any(e['q'] == _q for e in _bd['examples_held']):
-        _qq = byid[_q]
-        _bd['examples_held'].insert(0, {'q': _q, 'year': _qq['year'], 'text': _qq['stem'].split('\n')[0][:200], 'option': _qq['options'][3], 'right': True})
-first_examples('best-describes', ['2016-A-022', '2015-A-038'])
-_bd['examples_held'] = _bd['examples_held'][:5]
-drop_examples('best-describes', {'2024-A-048'})
-TID_['best-describes']['note'] = ('Tested as: the option that is clearly the longest (at least 15% longer than the next) is the answer, in “best describes / refers to” questions. '
-    'Two place questions are added where the broad region was the answer beside narrow spots: the Great Indian Hornbill (2016: Western Ghats) and a mix of mangrove, '
-    'evergreen and deciduous forest (2015: Andaman and Nicobar Islands). Picking any of the four options at random is right 25% of the time.')
-
 # same word in question and option: 2026 Q54 and Q59 share words only by chance, so they say nothing about the trick
 drop_examples('word-association', {'2026-A-054', '2026-A-059'})
 
 # exact numbers vs percentages: one rule, two tricks that do not clash
 TID_['exact-data']['note'] = ('Counts exact years, dates, counts and amounts. Percentages are left out here: they have their own trick, “Statements with percentages are usually wrong”, '
-    'which leans wrong much more clearly. Calculation questions, where the figures are worked out from numbers given in the question, are left out too.')
-TID_['percentages']['note'] = ('Percentages lean wrong clearly. Other exact numbers (years, dates, counts) lean wrong only a little: see “Exact years, dates and counts lean slightly wrong”.')
+    'which leans wrong clearly. Calculation questions, where the figures are worked out from numbers given in the question, are left out too.')
+TID_['percentages']['note'] = ('Percentages lean wrong clearly. Other exact numbers (years, dates, counts) are not a sign either way: see “Exact years, dates and counts: no longer a sign”.')
 
 # the option that looks different / the least-known option: one trick, tested two ways
 _oh = TID_['odd-one-history']
@@ -1077,22 +1097,22 @@ del TID_['odd-one-history']
 SIMPLE = {
     'extremes': '“Only”, “all”, “never” usually mean wrong',
     'soft-tone': '“May”, “can”, “generally” usually mean right',
-    'many-facts': 'A statement packed with facts is a little riskier',
+    'many-facts': 'A statement packed with facts: no longer a sign',
     'geo-directions': 'North/south or east/west mix-ups: not a useful sign',
     'ministries': 'Who set it up or runs it: the wrong body is a common trap',
-    'exact-data': 'Exact years, dates and counts lean slightly wrong',
+    'exact-data': 'Exact years, dates and counts: no longer a sign',
     'range-data': '“About” or “up to” does not mean right',
     'contradictory': 'Two statements that clash can’t both be right',
     'pair-count': 'In match-the-pairs, usually about two pairs are right',
     'endemic': '“Found only in” or “native to” is usually wrong',
-    'best-describes': '“Which best describes”: pick the broader answer',
-    'counter-question': '“There is no X”: check the opposite',
+    'best-describes': '“Which best describes”: the longest answer',
+    'counter-question': '“There is no X” (outside polity): check the opposite',
     'odd-one-history': 'History: the least-known option is not the answer',
     'trend-words': '“Steadily rising” or “always falling” is wrong',
     'polity-offices': 'PM / President / Governor mix-ups: not a useful sign',
     'constitution-defines': '“The Constitution defines X” is often wrong',
-    'polity-negative': 'Polity “cannot” or “does not”: not a useful sign',
-    'polity-organic': 'Polity: sounding like the law’s exact words is a trap',
+    'polity-negative': 'Polity “not” or “does not”: not a useful sign',
+    'polity-organic': 'Polity: a flat “no…” is often a real legal rule',
     'tech-can': 'New tech “can do X”: not a useful sign',
     'binding': '“Legally binding” international deals: often wrong',
     'soft-ir': 'Global bodies that “encourage” or “promote”: lean right',
@@ -1116,10 +1136,9 @@ SIMPLE = {
     'option-count-3': 'A statement in 3 of the 4 options is probably right',
     'option-count-1': 'A statement in only 1 option is probably wrong',
     'long-statements': 'Long statements: not a useful sign',
-    'pairs-coin': 'Matched pairs are right only half the time: check each',
-    'shortest-option': 'The shortest option: a tiny edge',
+    'shortest-option': 'The shortest option: not a useful sign',
     'odd-option': 'The option that looks different or least familiar is a trap',
-    'term-a': '“What is this term or scheme about?”: (a) is right a bit more often',
+    'term-a': '“What is this term about?”: picking (a) is not a useful sign',
     'helps': 'Statements saying something “helps” are usually right',
     'cannot': '“Cannot” statements lean wrong',
     'places-none': 'Matching places: “none” is often the answer',
@@ -1128,14 +1147,45 @@ SIMPLE = {
     'past-answer': 'An old PYQ’s answer is often right again',
 }
 # ------------------------------------------------ tricks moved to High risk by hand
-# Their overall numbers beat chance, but they rest on a narrow set of PYQs and the recent papers don't back them,
+# Their overall numbers beat chance, but one rests on a single recent habit and the other has got clearly weaker,
 # so they sit with the High-risk tricks and stay out of the working-trick sums.
 RISKY = {
     'places-none': 'High risk: 8 of its 9 questions are from 2023–26, so it rests on a single recent habit of UPSC; in 2023–26 alone it was right 5 of 8 times. '
                    'Rule out the pairs you know first, and lean to “none” only when you are left unsure.',
-    'tech-all': 'High risk: it was right 5 of 6 times in 2015–18, but only 7 of 15 times since 2019, as UPSC now mixes made-up uses into the list. '
+    'tech-all': 'High risk: it was right 5 of 6 times in 2015–18 but 7 of 15 times since 2019. That still beats 25%, but it now fails more often than it works, as UPSC mixes made-up uses into the list. '
                 'Check every use you know before picking “all of them”.',
 }
+# option (a) in term questions: right 35 of 96 times since 2011, but 5 of 38 in 1993-2010, the worst letter of the four. A letter
+# lean that flips between periods is luck, and it would contradict "never pick a letter" further down the page.
+_sg = [q for q in ARCH if sum(bool(META_OPT.search(o)) for o in q['options']) < 3 and sum(bool(CODE_OPT.match(o)) for o in q['options']) < 2
+       and sum(bool(NUM_OPT.match(o)) for o in q['options']) < 3 and not re.search(r'consider the following|match list|assertion', q['stem'], re.I)]
+_ta = [q['answer'] for q in _sg if all(len(o.split()) >= 5 for o in q['options']) and len(q['stem']) < 260 and not WHO_Q.search(q['stem'])
+       and (TERM.search(q['stem']) or QUOTED.search(q['stem']))]
+TID_ = {t['id']: t for t in tricks}
+TID_['term-a']['verdict'] = 'weak'
+TID_['term-a']['verdict_note'] = (f'Looks good since 2011, but in the 1993–2010 papers (a) was right only {_ta.count("a")} of {len(_ta)} times in the same kind of question, the worst letter of the four. '
+                                  'A lean that flips like that is luck. Don’t pick by letter.')
+_sh = [(q, shortest(q)) for q in _sg]
+_sh = [ANS[q['answer']] == k for q, k in _sh if k is not None]
+TID_['shortest-option']['extra_line'] = f'In the 1993–2010 papers it was right {sum(_sh)} of {len(_sh)} times ({pct(sum(_sh), len(_sh))}%), no better than a random pick, so the small edge since 2011 looks like luck.'
+_tw0 = [ANS[q['answer']] in twins(q) for q in _sg if twins(q)]
+TID_['mirror-options']['extra_line'] = f'In the 1993–2010 papers the answer was one of the pair {sum(_tw0)} of {len(_tw0)} times ({pct(sum(_tw0), len(_tw0))}%), a smaller lean the same way.'
+# two statements that say opposite things can't both be true: logic, not a habit of UPSC, so few cases don't make it a gamble
+# polity was taken out of this one after seeing that it fails there, so its score is a little flattering: keep it a tie-breaker
+TID_['counter-question']['verdict'] = 'useful'
+TID_['contradictory']['verdict'] = 'useful'
+TID_['contradictory']['verdict_note'] = ('This one is logic, not a guess: if two statements really are opposites, an option that calls both correct must be wrong. '
+                                         'Make sure they truly clash, and remember that both can still be wrong. It just comes up rarely.')
+for t in tricks:
+    if t['verdict'] in ('strong', 'useful', 'signal') and faded(t):
+        t['verdict'] = 'weak'
+        by = t['by_year'][2:]
+        n_, h_ = sum(b['n'] for b in by), sum(b['held'] for b in by)
+        t['verdict_note'] = (f'It used to lean this way, but not any more: right {h_} of {n_} times since 2019 ({round(100 * h_ / n_)}%) and {by[1]["held"]} of {by[1]["n"]} since 2023 '
+                             f'({round(by[1]["rate"])}%), against {round(t["base"])}% without the trick.')
+    # these cards state a popular claim that the data did not back: the page labels it as the claim we tested
+    if t['verdict'] in ('weak', 'fails') and t['id'] not in ('acts', 'odd-option') or t['id'] == 'geo-directions':
+        t['tested_claim'] = True
 for t in tricks:
     if t['id'] in RISKY:
         t['verdict'] = 'too-few'
@@ -1207,7 +1257,7 @@ combine['example'] = EX
 # when two tricks disagree about one statement: which one was right
 TRUE_T = [t for t in PRED if PRED[t] and TID[t]['predicts'] == 'correct']
 FALSE_T = [t for t in PRED if PRED[t] and TID[t]['predicts'] == 'wrong']
-INTEREST = set(WORK) | {'soft-ir', 'polity-organic', 'range-data', 'superlatives'}
+INTEREST = set(WORK)
 fights = []
 for a in TRUE_T:
     for b in FALSE_T:
@@ -1225,10 +1275,41 @@ for a in TRUE_T:
                        'example': ex and {'q': ex[0], 'year': byid[ex[0]]['year'], 'text': textof[ex]['text'], 'true': truth[ex]}})
 fights.sort(key=lambda r: -r['n'])
 combine['fights'] = fights
+# a word trick says wrong, yet the statement sits in three of the four options
+_oc = {k for t in WORDING for k, v in PRED[t].items() if not v and freq.get(k) == 3}
+combine['word_vs_count'] = {'n': len(_oc), 'true': sum(truth[k] for k in _oc)}
+
+
+def fair(ids):
+    """cut and score on the SAME questions, both guessing at random among what they leave (all four if cutting leaves none)"""
+    out = {k: collections.Counter() for k in ('one', 'more', 'all')}
+    for q, d in merged(ids).items():
+        r = QS[q]
+        if r['kind'] not in ('statements', 'pairs') or not d:
+            continue
+        sets, ans = [option_set(o, r['n']) for o in byid[q]['options']], ANS[byid[q]['answer']]
+        agrees = [[(((i + 1) in st) != r['neg']) == v for i, v in d.items()] for st in sets]
+        cut = [k for k, a in enumerate(agrees) if all(a)]
+        top = max(sum(a) for a in agrees)
+        best = [k for k, a in enumerate(agrees) if sum(a) == top]
+        for g in ('one' if len(d) == 1 else 'more', 'all'):
+            c = out[g]
+            c['n'] += 1
+            c['cut'] += (ans in cut) / len(cut) if cut else 0.25
+            c['score'] += (ans in best) / len(best)
+            c['cut_lost'] += ans not in cut
+            c['score_lost'] += ans not in best
+            c['cut_none'] += not cut
+    return {g: {'n': c['n'], 'cut': pct(c['cut'], c['n']), 'score': pct(c['score'], c['n']), 'cut_lost': c['cut_lost'], 'score_lost': c['score_lost'], 'cut_none': c['cut_none']} for g, c in out.items()}
+
+
+combine['fair'] = fair(WORDING)
 
 # how often several working tricks land on the same statement / question, whether they agree, and how that went
 flags_at = collections.defaultdict(list)   # (question, statement) -> [(trick id, predicted truth)]
-for tid in WORK:
+# the two option-counting tricks are left out here: they flag most statements, and they are right 75% of the time by chance alone,
+# so mixing them in makes every number look better than the tricks are
+for tid in WORDING:
     for k, v in PRED[tid].items():
         flags_at[k].append((tid, v))
 stq = [q for q, r in QS.items() if r['kind'] in ('statements', 'pairs') and r.get('items')]
@@ -1841,15 +1922,14 @@ PLAIN = {
     'Mark that statement as probably false.',
     'Cross out every option that says this statement is correct.']),
  'soft-tone': ('Mild words like “may”, “can”, “generally” → usually true',
-   ['Look for softening words: may, can, could, generally, usually, often, some, help to.',
+   ['Look for softening words: may, can, could, generally, usually, often, some.',
     'Mark that statement as probably true.',
     'Prefer the options that include this statement.',
-    '“Largely” works the same way: nobody can say how much is “large”, so it is hard to prove wrong. But “mainly”, “mostly” and “primarily” '
-    'are different: they claim which thing is the main one, and that can be swapped. Check that claim instead of trusting the word.']),
+    '“Mainly”, “mostly” and “primarily” don’t count '
+    'as soft words: they claim which thing is the main one, and that can be swapped. Check that claim instead of trusting the word.']),
  'many-facts': ('Statement packed with many facts → slightly risky',
-   ['Count the separate facts in one statement (names, dates, numbers, places).',
-    'If there are three or more, treat it as a bit suspicious.',
-    'Don’t cut on this alone; use it only to break a tie.']),
+   ['Count the separate facts in one statement (names, dates, numbers, places) and check each on its own.',
+    'The number of facts tells you nothing by itself any more: in recent papers, packed statements were wrong no more often than others.']),
  'geo-directions': ('Geography directions (north/south, east/west) → swapped?',
    ['Spot a direction or a pair of opposite concepts in a geography statement.',
     'Ask yourself whether the opposite would also sound right.',
@@ -1859,10 +1939,10 @@ PLAIN = {
     'Ask: does this sound like the right ministry, or a look-alike one?',
     'If you aren’t sure, mark it as probably false and cut options that call it correct.']),
  'exact-data': ('Exact years, dates and counts → lean slightly wrong',
-   ['Exact years, dates and counts (like 1856, 13 elements or 1,200 km) are true about half the time, less often than the 62% of all statements.',
-    'Treat a precise number as a reason to check, not as proof that the statement is false: it was right about as often as it was wrong.',
+   ['Exact years, dates and counts (like 1856, 13 elements or 1,200 km) leaned wrong up to 2018. Since 2019 they have been true about as often as any statement.',
+    'Treat a precise number as something to check, not as a sign that the statement is false.',
     'Watch for two parallel statements with swapped numbers: in 2025 the Kho Kho World Cup finals had the men’s and women’s scores exchanged (men won 54-36, women 78-40), so both were wrong. This exact swap shows up only once in 2011–2026, so it is not a rule.',
-    'Percentages lean wrong much more clearly. See “Statements with percentages are usually wrong”.']),
+    'Percentages are different: they still lean wrong. See “Statements with percentages are usually wrong”.']),
  'range-data': ('“About”, “up to” numbers → not safe (trap)',
    ['Don’t assume a statement is true because it says about, nearly, up to or around.',
     'These were true less often than statements in general, so judge them on facts.']),
@@ -1871,19 +1951,19 @@ PLAIN = {
     'If so, cut the options that say both are correct.']),
  'pair-count': ('Match-the-pairs: about two pairs are usually right',
    ['In “how many pairs are correctly matched” questions, count the pairs you are sure of.',
-    'If you are stuck, lean towards “only two”, which was the answer most often.']),
+    'If you are stuck, lean towards “only two”, which was the answer most often.',
+    'In “which pairs” questions the count helps little; judge the pairs themselves.']),
  'endemic': ('“Found only in” / “native to” → usually false',
    ['Look for endemic to, native to, found only in, exclusively in.',
     'Mark that statement as probably false.',
-    'Cut the options that call it correct.',
-    'Only a handful of PYQs make this claim about a species, so treat it as a hint, not a rule.']),
- 'best-describes': ('Definitions: the broader option',
-   ['In “which best describes” questions, compare how wide each option is.',
-    'The broadest, most carefully worded option was the answer in 8 of 15 such questions, against 25% for a random pick: a hint, not a rule. Rule out what you can first.']),
+    'Only a handful of PYQs make this claim about a species, so on “native to” and “endemic” treat it as a hint. If the statement says “only”, the “only / all / never” trick applies too, and that one is well tested.']),
+ 'best-describes': ('Definitions: the longest option',
+   ['In “which best describes” or “refers to” questions, the longest option was the answer a little under half the time, against 25% for a random pick.',
+    'There are too few such questions to trust it. Rule out what you can first, and use length only to break a tie.']),
  'counter-question': ('“There is no X” → check the opposite',
    ['Look for a statement that says something is absent: “there is no…”, “has no…”, “contains no…”, “is free of…”.',
     'Flip it and ask: can I think of one example? “There are no parables in Upanishads” and “There is no National Seeds Policy” were wrong because one example exists.',
-    'Rules written into law are the exception: “The Rajya Sabha has no power to reject a Money Bill” is true. Lean false on facts about the world, not on legal rules you know.']),
+    'Don’t use it in polity: “The Rajya Sabha has no power to reject a Money Bill” is true, because legal rules really do say “no”. Polity statements are left out of the score here.']),
  'odd-one-history': ("History: the rarest option → trap; look for a real odd one out",
    ["Don’t pick an option just because you have seen it least often. That was never the answer in 12 questions.",
     "Look instead for a real odd one out: one option that differs on a fact you know, such as country, region or period. In 2025 Q18, Delhi, Gwalior and Ujjain are in India today and Lahore is not. Lahore was the answer.",
@@ -1901,20 +1981,20 @@ PLAIN = {
    ['Look for a statement saying the Constitution defines or mentions a term.',
     'Many terms are not defined in it, so mark it as probably false.',
     'Cut the options that call it correct, unless you know the article.']),
- 'polity-negative': ('Polity “cannot / does not” → not a clue',
-   ['Negative polity statements were true about as often as any statement.',
-    'Judge them on the facts.']),
- 'polity-organic': ('Polity: sounds like the bare act → trap',
-   ['Don’t assume a polity statement is true because it sounds official.',
-    'These were true less often than statements in general.']),
+ 'polity-negative': ('Polity “not / does not” → not a clue',
+   ['Polity statements with “not” or “does not” were true about as often as any statement.',
+    '“Cannot” and “never” are separate: they do lean wrong. See their own cards.']),
+ 'polity-organic': ('Polity: flat “no…” → leans right',
+   ['Look for a flat legal “no” in polity: “no criminal proceedings”, “no amount can be withdrawn”, “no provision for joint sitting”.',
+    'These lean right, unlike “only”, “all” and “never”, which lean wrong in polity too. Too few cases to be sure; use it as a hint.']),
  'tech-can': ('New technology “can do X” → not a clue',
    ['“Can” in a tech statement does not make it true.',
     'If it also says all or every, the “only/all” trick wins: mark it false.']),
  'binding': ('International deals “binding / mandatory” → often false',
    ['Look for legally binding, mandatory or obligatory about an international agreement.',
     'Too few cases to be sure; use it as a hint.']),
- 'soft-ir': ('Global bodies “encourage / promote” → not a clue',
-   ['Soft verbs about international bodies were true about as often as any statement.',
+ 'soft-ir': ('Global bodies “encourage / promote” → leans right',
+   ['Look for a treaty or global body that encourages, promotes, aims to or recommends something. Every such statement was right, but there have been only a handful.',
     'If “all” or “only” appears too, mark it false instead.']),
  'favourites': ('UPSC favourite topics',
    ['Too few cases to test; don’t rely on it.']),
@@ -1927,15 +2007,15 @@ PLAIN = {
    ['Look for a statement with a percentage (like 30% or 50 per cent).',
     'Mark it as probably false.',
     'Cut the options that call it correct, unless you know the figure.',
-    'This is about percentages only. Years, dates and counts are no clue either way.']),
+    'This is about percentages only. Years, dates and counts are not a sign either way.']),
  'acts': ('Names an Act → no clear lean',
    ['Statements that cite an Act (“as per the RTE Act”, “the Forest Rights Act, 2006 allows…”) were right about as often as any statement.',
     'The examiner changes what the Act says just as freely as any other fact. Check the provision itself; don’t trust a statement because it quotes a law.']),
  'membership': ('“X is a member of Y” → no clear lean',
    ['Claims that a country is a member, party or signatory (India joined X as a member, signed by all UN members) were right about as often as wrong.',
-    'Too few cases to be sure; check the fact rather than lean either way.']),
+    'Check the fact rather than lean either way.']),
  'superlatives': ('“First”, “largest”, “highest” → not a clue',
-   ['Superlatives were true about as often as any statement.',
+   ['They were wrong a little more often than other statements overall, but not in the papers since 2023, so the word itself tells you little.',
     'Judge them on facts.']),
  'examples': ('Statements with “such as” → often true',
    ['Look for such as, including, for example.',
@@ -1981,12 +2061,9 @@ PLAIN = {
     'Cut that option, unless you know the statement is true.']),
  'long-statements': ('Long statements → not a clue',
    ['Length alone doesn’t make a statement false.']),
- 'pairs-coin': ('Matched pairs → judge each one',
-   ['In match-the-pairs, each pair is close to a coin flip.',
-    'Judge each pair on facts; use the “about two are right” tip only when stuck.']),
- 'shortest-option': ('Shortest option → tiny edge',
-   ['In single-answer questions, the shortest option wins slightly more often.',
-    'Use it only to choose between two options you can’t separate.']),
+ 'shortest-option': ('Shortest option → not a clue',
+   ['It won slightly more often than a random pick since 2011, but not in the older papers.',
+    'Don’t pick an option for its length; rule options out on facts.']),
  'odd-option': ('Option that stands out or feels unfamiliar → trap',
    ['Don’t pick the option whose wording stands out from the other three.',
     'In history, don’t pick the option you have seen least often either: that was never the answer in 12 questions.',
@@ -2009,10 +2086,9 @@ PLAIN = {
    ['Use it on questions that pair places with a country, river or news reason, or ask how many listed places fit.',
     'Check the pairs you know. If each one you know is wrong, “none” is the likely answer.',
     'Few PYQs to go on: use it when stuck, not over what you know.']),
- 'term-a': ('“What is this term or scheme about?” → (a) leans right',
-   ['Use it on questions that ask what a term, concept or scheme means, does or is for (like “‘Aerial metagenomics’ best refers to…” or “what is the implication of…”), where all four options are full sentences.',
-    'First cut the options you know are wrong.',
-    'If you are stuck and (a) is still in, pick (a).']),
+ 'term-a': ('“What is this term about?” → don’t pick (a) blindly',
+   ['Letters carry no information. Read what each option says.',
+    'Cut the options you know are wrong, then choose between the rest on meaning.']),
  'past-answer': ('An option that was an earlier PYQ’s answer → leans right',
    ['Read the options. Does one of them ring a bell as the answer to an older PYQ (WTO, Western Ghats, Andaman and Nicobar…)?',
     'If you are stuck between two options and one of them was an earlier answer, lean towards it.',
@@ -2026,7 +2102,7 @@ for t in tricks:
 # why the "without the trick" number is what it is, card by card
 for t in tricks:
     b = t.get('base')
-    if b is None:
+    if b is None or t.get('base_why'):
         continue
     b = round(b)
     if t['id'] in ('option-count-3', 'option-count-1'):
@@ -2037,6 +2113,9 @@ for t in tricks:
         t['base_why'] = 'Two options out of four: a random pick lands on one of them 2 times in 4, so 50%.'
     elif t['unit'] == 'questions':
         t['base_why'] = 'There are four options, so a random pick is right 1 time in 4: 25%.'
+    elif SKIP_SUBJ.get(t['id']):
+        side = 'true' if t['predicts'] == 'correct' else 'false'
+        t['base_why'] = f"{b}% of all statements outside polity are {side}. So calling every one of them {side} already gets you {b}%."
     elif t.get('subjects'):
         side = 'true' if t['predicts'] == 'correct' else 'false'
         t['base_why'] = (f"This trick is only used on {' and '.join(t['subjects'])} statements, and {b}% of those are {side}. "
@@ -2116,7 +2195,7 @@ def count_items(tid):
     for qid, r in QS.items():
         if r['kind'] not in ('count', 'pairs-count') or not 2 <= r['n'] <= 5 or qid in NOT_FACTS:
             continue
-        if not subject_ok({'subject': byid[qid]['subject']}, subjects):
+        if byid[qid]['subject'] in SKIP_SUBJ[tid] or not subject_ok({'subject': byid[qid]['subject']}, subjects):
             continue
         pred = {i: predicts for i, t in enumerate(r['texts']) if p.search(t) and not (ex and ex.search(t))}
         if pred:
@@ -2197,7 +2276,7 @@ for t in tricks:
                 tw = list(twins(q))
                 its.append({'q': q['id'], 'twins': tw, 'cuts': [k for k in range(4) if k not in tw],
                             'outcome': 'narrowed' if ANS[q['answer']] in tw else 'misled'})
-        t['practice'] = mix([x for x in its if x['outcome'] == 'narrowed'], [x for x in its if x['outcome'] == 'misled'], bad_first=True)
+        t['practice'] = mix([x for x in its if x['outcome'] == 'narrowed'], [x for x in its if x['outcome'] == 'misled'])
 for it in final:
     if it.get('flags') and (it['q'], it['flags'][0]) in PRED.get(it['trick'], {}):
         it.update(flag_item(it['q'], {i: PRED[it['trick']][(it['q'], i)] for i in it['flags']}, it['trick']))
@@ -2241,7 +2320,7 @@ for x in sup:
     if x['kind'] in ('statements', 'pairs'):
         perq[x['q']][x['i']] = False
 it_s = [flag_item(qid, pred, words=SUP) for qid, pred in perq.items()]
-NEWP['superlatives'] = {'rule': 'A statement claiming a first, largest or highest is a little more likely to be wrong than an ordinary one, but only a little.',
+NEWP['superlatives'] = {'rule': 'A statement claiming a first, largest or highest was wrong a little more often than an ordinary one overall, but not since 2023. See how weak a sign it is.',
                         'items': mix([x for x in it_s if x['outcome'] in ('decisive', 'narrowed')], [x for x in it_s if x['outcome'] == 'misled'])}
 perq = {}
 for qid, r in QS.items():
