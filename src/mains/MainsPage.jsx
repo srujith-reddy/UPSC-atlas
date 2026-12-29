@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { FRESH, getData } from '../getData.js'
 import { Link, useSearchParams } from 'react-router-dom'
+import { search, wordSet } from './search.js'
 import './mains.css'
 
 // Mains: every GS question from 2011 to 2026, by syllabus tree (paper → syllabus pointer → micro-theme), by year
@@ -9,6 +10,7 @@ import './mains.css'
 const VIEWS = [['tree', 'Syllabus tree'], ['year', 'Year-wise'], ['theme', 'Theme-wise'], ['subject', 'Subject-wise']]
 const PAPERS = [[0, 'All papers'], [1, 'GS I'], [2, 'GS II'], [3, 'GS III'], [4, 'GS IV']]
 const ROMAN = ['', 'I', 'II', 'III', 'IV']
+const PAGE = 40 // search results shown at a time
 
 let cache = null
 function useMains() {
@@ -25,17 +27,23 @@ function useMains() {
 function index(d) {
   const theme = Object.fromEntries(d.themes.map((t) => [t.id, t]))
   const micro = Object.fromEntries(d.micro.map((m) => [m.id, m]))
-  const byMicro = {}, byTheme = {}
+  const old = new Set(d.papers.filter((p) => p.old).map((p) => `${p.year}-${p.paper}`))
+  const byMicro = {}, byTheme = {}, byPointer = {} // byPointer: questions on a pointer that none of its micro-themes covers
+  const entries = []
   for (const q of d.questions) {
     for (const m of q.mt || []) (byMicro[m] ||= []).push(q)
+    for (const p of q.pt || []) (byPointer[p] ||= []).push(q)
     if (q.t) (byTheme[q.t] ||= []).push(q)
+    // 2011 and 2012 had two GS papers with a different split, so there the paper filter goes by the topic's paper today
+    q.old = old.has(`${q.y}-${q.p}`)
+    q.in = q.old ? theme[q.t]?.paper || 0 : q.p
+    entries.push({ q, text: wordSet(q.q), topics: wordSet([theme[q.t]?.name, ...(q.mt || []).map((m) => micro[m]?.name)].join(' ')) })
   }
   const years = [...new Set(d.questions.map((q) => q.y))].sort((a, b) => b - a)
-  return { ...d, theme, microById: micro, byMicro, byTheme, years }
+  return { ...d, theme, microById: micro, byMicro, byTheme, byPointer, entries, years, loose: d.questions.filter((q) => !q.t) }
 }
 
-const newest = (a, b) => b.y - a.y || a.p - b.p || a.n - b.n
-const norm = (s) => s.toLowerCase()
+const newest = (a, b) => b.y - a.y || a.p - b.p || a.n - b.n || (a.s || '').localeCompare(b.s || '')
 
 export default function MainsPage() {
   const { data, error } = useMains()
@@ -45,10 +53,8 @@ export default function MainsPage() {
   const [query, setQuery] = useState('')
   const set = (k, v) => { const p = new URLSearchParams(params); if (v) p.set(k, v); else p.delete(k); setParams(p, { replace: true }) }
 
-  const match = useMemo(() => {
-    const words = norm(query).split(/\s+/).filter(Boolean)
-    return (q) => (!paper || q.p === paper) && (!words.length || words.every((w) => norm(q.q).includes(w)))
-  }, [query, paper])
+  const searching = Boolean(query.trim())
+  const match = useMemo(() => (q) => !paper || q.in === paper, [paper])
 
   return (
     <div className="page mains">
@@ -69,62 +75,121 @@ export default function MainsPage() {
 
       <div className="mains__bar">
         <div className="lb__tabs" role="tablist" aria-label="View">
-          {VIEWS.map(([k, label]) => <button key={k} type="button" role="tab" aria-selected={view === k} className={view === k ? 'is-on' : ''} onClick={() => set('view', k === 'tree' ? '' : k)}>{label}</button>)}
+          {VIEWS.map(([k, label]) => <button key={k} type="button" role="tab" aria-selected={!searching && view === k} className={!searching && view === k ? 'is-on' : ''} onClick={() => { setQuery(''); set('view', k === 'tree' ? '' : k) }}>{label}</button>)}
         </div>
         <div className="seg seg--inline mains__papers" role="group" aria-label="Paper">
           {PAPERS.map(([p, label]) => <button key={p} type="button" className={paper === p ? 'is-on' : ''} aria-pressed={paper === p} onClick={() => set('paper', p ? String(p) : '')}>{label}</button>)}
         </div>
-        <input className="mains__search" type="search" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Search questions, e.g. federalism" aria-label="Search questions" />
+        <input className="mains__search" type="search" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Search all years, e.g. federalism" aria-label="Search questions from all years" />
       </div>
 
       {error && <p className="auth__msg auth__msg--error" role="alert">{error}</p>}
       {!data ? !error && <p className="acct-loading" role="status"><span className="acct-spinner" aria-hidden /> Loading Mains questions…</p> : (
         <>
-          {view === 'tree' && <Tree data={data} paper={paper} match={match} searching={Boolean(query.trim())} />}
-          {view === 'year' && <Years data={data} paper={paper} match={match} />}
-          {view === 'theme' && <Themes data={data} paper={paper} match={match} searching={Boolean(query.trim())} />}
-          {view === 'subject' && <Subjects data={data} paper={paper} match={match} searching={Boolean(query.trim())} />}
-          <p className="mains__note">Questions for 2013–2026 come from transcriptions of the papers; 2011 and 2012 (the older two-paper pattern) are shown from scans, with machine-read text that may contain errors. Themes, micro-themes and subjects are study aids: micro-themes are matched to questions automatically, and a question appears under a micro-theme only when its wording clearly fits. Check the official UPSC paper before relying on exact wording.</p>
+          {searching ? <Results key={`${query}|${paper}`} data={data} paper={paper} match={match} query={query} /> : (
+            <>
+              {view === 'tree' && <Tree data={data} paper={paper} match={match} />}
+              {view === 'year' && <Years data={data} paper={paper} match={match} />}
+              {view === 'theme' && <Themes data={data} paper={paper} match={match} />}
+              {view === 'subject' && <Subjects data={data} paper={paper} match={match} />}
+            </>
+          )}
+          <p className="mains__note">Questions for 2013–2026 come from transcriptions of the papers; 2011 and 2012 (the older two-paper pattern) were typed from the scanned papers, which are linked in the year-wise view. Marks and word limits were checked against published copies of the papers, not the official UPSC files. Themes, micro-themes and subjects are study aids, not official. Check the official UPSC paper before relying on exact wording.</p>
         </>
       )}
     </div>
   )
 }
 
-/* ------------------------------------------------------------------ syllabus tree */
+/* ------------------------------------------------------------------ search */
 
-function Tree({ data, paper, match, searching }) {
-  const papers = paper ? [paper] : [1, 2, 3, 4]
-  return papers.map((p) => {
-    const pointers = data.pointers.filter((x) => x.paper === p)
+function Results({ data, paper, match, query }) {
+  const [limit, setLimit] = useState(PAGE)
+  const { byText, byTopic } = useMemo(() => {
+    const found = search(data.entries.filter((e) => match(e.q)), query)
+    return { byText: found.byText.sort(newest), byTopic: found.byTopic.sort(newest) }
+  }, [data, match, query])
+  const total = byText.length + byTopic.length
+  const where = paper ? `in GS ${ROMAN[paper]}` : 'in all papers'
+  if (!total) {
     return (
-      <section key={p} className="mains__paper">
-        <h2 className="mains__paperhead">GS Paper {ROMAN[p]} <small>{pointers.length} syllabus pointers</small></h2>
-        <ol className="tree">
-          {pointers.map((pt) => <Pointer key={pt.id} pt={pt} data={data} match={match} searching={searching} />)}
-        </ol>
-      </section>
+      <p className="mains__empty" role="status">
+        No question {where} matches “{query.trim()}”. {paper ? 'Try All papers, or use fewer words.' : 'Try fewer words, or a different one.'}
+      </p>
     )
-  })
+  }
+  const text = byText.slice(0, limit)
+  const topic = byTopic.slice(0, Math.max(0, limit - byText.length))
+  return (
+    <section className="mains__paper" aria-label="Search results">
+      <h2 className="mains__paperhead" role="status">{total} {total === 1 ? 'question' : 'questions'} <small>{where}, 2011–2026, newest first</small></h2>
+      {text.length > 0 && <QuestionList qs={text} data={data} />}
+      {topic.length > 0 && <h3 className="mains__sub">{byText.length ? 'Also on this topic, without the exact words' : 'On this topic, without the exact words'}</h3>}
+      {topic.length > 0 && <QuestionList qs={topic} data={data} />}
+      {limit < total && <button type="button" className="mains__more" onClick={() => setLimit(limit + PAGE)}>Show {Math.min(PAGE, total - limit)} more of {total}</button>}
+    </section>
+  )
 }
 
-function Pointer({ pt, data, match, searching }) {
+/* ------------------------------------------------------------------ syllabus tree */
+
+const elsewhere = (paper) => `Asked in GS ${ROMAN[paper]}, on a topic from another paper`
+
+const onPointer = (pt, data) => [...pt.micro.flatMap((id) => data.byMicro[id] || []), ...(data.byPointer[pt.id] || [])]
+
+function Tree({ data, paper, match }) {
+  const papers = paper ? [paper] : [1, 2, 3, 4]
+  const others = paper ? data.pointers.filter((x) => x.paper !== paper && onPointer(x, data).some(match)) : []
+  const loose = data.loose.filter(match)
+  return (
+    <>
+      {papers.map((p) => {
+        const pointers = data.pointers.filter((x) => x.paper === p)
+        return (
+          <section key={p} className="mains__paper">
+            <h2 className="mains__paperhead">GS Paper {ROMAN[p]} <small>{pointers.length} syllabus pointers</small></h2>
+            <ol className="tree">{pointers.map((pt) => <Pointer key={pt.id} pt={pt} data={data} match={match} />)}</ol>
+          </section>
+        )
+      })}
+      {others.length > 0 && (
+        <section className="mains__paper">
+          <h2 className="mains__paperhead">{elsewhere(paper)}</h2>
+          <ol className="tree">{others.map((pt) => <Pointer key={pt.id} pt={pt} data={data} match={match} onlyAsked />)}</ol>
+        </section>
+      )}
+      {loose.length > 0 && <Loose qs={loose} data={data} />}
+    </>
+  )
+}
+
+// questions that no topic on the current syllabus covers; all of them are from the old 2011 and 2012 papers
+function Loose({ qs, data }) {
+  return (
+    <section className="mains__paper">
+      <h2 className="mains__paperhead">Not on today’s GS syllabus</h2>
+      <ul className="mains__groups"><Group title="Statistics, first aid and names in the news (2011 and 2012)" qs={qs} data={data} years={data.years} /></ul>
+    </section>
+  )
+}
+
+function Pointer({ pt, data, match, onlyAsked }) {
   const [open, setOpen] = useState(false)
   const micros = pt.micro.map((id) => ({ m: data.microById[id], qs: (data.byMicro[id] || []).filter(match) }))
-  const total = new Set(micros.flatMap((x) => x.qs.map((q) => q.id))).size
-  if (searching && !total) return null
-  const shown = open || (searching && total > 0)
+  const rest = (data.byPointer[pt.id] || []).filter(match)
+  const total = new Set([...micros.flatMap((x) => x.qs), ...rest].map((q) => q.id)).size
   return (
-    <li className={`tree__pointer${shown ? ' is-open' : ''}`}>
-      <button type="button" className="tree__ptbtn" onClick={() => setOpen(!open)} aria-expanded={shown}>
+    <li className={`tree__pointer${open ? ' is-open' : ''}`}>
+      <button type="button" className="tree__ptbtn" onClick={() => setOpen(!open)} aria-expanded={open}>
         <span className="tree__id">{pt.id.replace('GS', '').replace('.', '·')}</span>
         <span className="tree__text">{pt.text}</span>
         <span className="tree__count">{total} <small>Qs</small></span>
         <span className="tree__chev" aria-hidden>▸</span>
       </button>
-      {shown && (
+      {open && (
         <ul className="tree__micros">
-          {micros.map(({ m, qs }) => (!searching || qs.length > 0) && <Micro key={m.id} m={m} qs={qs} data={data} />)}
+          {micros.map(({ m, qs }) => (!onlyAsked || qs.length > 0) && <Micro key={m.id} m={m} qs={qs} data={data} />)}
+          {rest.length > 0 && <Micro m={{ id: pt.id, name: 'Other questions on this pointer' }} qs={rest} data={data} />}
         </ul>
       )}
     </li>
@@ -139,7 +204,7 @@ function Micro({ m, qs, data }) {
       <button type="button" className="tree__mbtn" onClick={() => setOpen(!open)} aria-expanded={open} disabled={!qs.length}>
         <span className="tree__dot" aria-hidden />
         <span className="tree__mname">{m.name}</span>
-        <span className="tree__mmeta">{qs.length ? `${qs.length} ${qs.length === 1 ? 'question' : 'questions'} · ${years.size} ${years.size === 1 ? 'year' : 'years'}` : 'not asked yet'}</span>
+        <span className="tree__mmeta">{qs.length ? `${qs.length} ${qs.length === 1 ? 'question' : 'questions'} · ${years.size} ${years.size === 1 ? 'year' : 'years'}` : 'no question found'}</span>
       </button>
       {open && <QuestionList qs={[...qs].sort(newest)} data={data} hideMicro={m.id} />}
     </li>
@@ -150,82 +215,109 @@ function Micro({ m, qs, data }) {
 
 function Years({ data, paper, match }) {
   const [year, setYear] = useState(data.years[0])
-  const papers = data.papers.filter((p) => p.year === year && (!paper || p.paper === paper || p.scan))
+  const papers = data.papers.filter((p) => p.year === year)
+    .map((p) => ({ ...p, qs: data.questions.filter((q) => q.y === year && q.p === p.paper && match(q)) })).filter((p) => p.qs.length)
   return (
     <>
       <div className="mains__years" role="group" aria-label="Year">
         {data.years.map((y) => <button key={y} type="button" className={year === y ? 'is-on' : ''} aria-pressed={year === y} onClick={() => setYear(y)}>{y}</button>)}
       </div>
       {papers.map((p) => {
-        const qs = data.questions.filter((q) => q.y === year && q.p === p.paper && (p.scan ? true : match(q)))
         const scans = data.scans.filter((f) => f.startsWith(`${year}-${p.paper}-`))
         return (
           <section key={p.paper} className="mains__paper">
-            <h2 className="mains__paperhead">{year} · {p.scan ? `General Studies Paper ${ROMAN[p.paper]} (old pattern)` : `GS Paper ${ROMAN[p.paper]}`} <small>{p.count} questions</small></h2>
-            {p.scan && (
-              <p className="mains__scan">Until 2012 Mains had two GS papers. These questions are machine-read from the scanned paper and may contain errors: read the scan for exact wording.
+            <h2 className="mains__paperhead">{year} · {p.old ? `General Studies Paper ${ROMAN[p.paper]} (old pattern)` : `GS Paper ${ROMAN[p.paper]}`} <small>{p.qs.length} questions</small></h2>
+            {p.old && (
+              <p className="mains__scan">Until 2012 Mains had two GS papers, with a choice inside most questions.{paper > 0 && ` Showing only the questions on today’s GS ${ROMAN[paper]} topics.`} Typed from the scanned paper:
                 {' '}{scans.map((f, i) => <a key={f} href={`/data/mains/scans/${f}`} target="_blank" rel="noopener noreferrer">page {i + 1}</a>).reduce((a, b) => [a, ' · ', b])}</p>
             )}
-            {qs.length ? <QuestionList qs={qs} data={data} numbered /> : <p className="mains__empty">No question in this paper matches your search.</p>}
+            {p.groups ? p.groups.map((g) => {
+              const qs = p.qs.filter((q) => q.n === g.n)
+              return qs.length > 0 && (
+                <div key={g.n} className="mains__section">
+                  <h3 className="mains__instr"><b>Q{g.n}</b> {g.text}</h3>
+                  <QuestionList qs={qs} data={data} numbered />
+                </div>
+              )
+            }) : <QuestionList qs={p.qs} data={data} numbered />}
           </section>
         )
       })}
+      {!papers.length && <p className="mains__empty">No {year} question is on a GS {ROMAN[paper]} topic.</p>}
     </>
   )
 }
 
 /* ------------------------------------------------------------------ theme-wise and subject-wise */
 
-function Themes({ data, paper, match, searching }) {
+function Themes({ data, paper, match }) {
   const papers = paper ? [paper] : [1, 2, 3, 4]
-  return papers.map((p) => {
-    const sections = [...new Set(data.themes.filter((t) => t.paper === p).map((t) => t.section))]
-    return (
-      <section key={p} className="mains__paper">
-        <h2 className="mains__paperhead">GS Paper {ROMAN[p]}</h2>
-        {sections.map((s) => (
-          <div key={s} className="mains__section">
-            <h3>{s}</h3>
-            <ul className="mains__groups">
-              {data.themes.filter((t) => t.paper === p && t.section === s).map((t) => (
-                <Group key={t.id} title={t.name} qs={(data.byTheme[t.id] || []).filter(match)} data={data} searching={searching} years={data.years} />
-              ))}
-            </ul>
-          </div>
-        ))}
-      </section>
-    )
-  })
-}
-
-function Subjects({ data, paper, match, searching }) {
-  const subjects = useMemo(() => {
-    const out = new Map()
-    for (const t of data.themes) {
-      if (!t.paper || (paper && t.paper !== paper)) continue
-      const key = `${t.paper}|${t.section}`
-      if (!out.has(key)) out.set(key, { paper: t.paper, name: t.section, qs: [] })
-      out.get(key).qs.push(...(data.byTheme[t.id] || []))
-    }
-    return [...out.values()].sort((a, b) => a.paper - b.paper) // stable: keeps syllabus order within a paper
-  }, [data, paper])
+  const group = (t) => <Group key={t.id} title={t.name} tag={paper && t.paper !== paper ? `GS ${ROMAN[t.paper]}` : ''} qs={(data.byTheme[t.id] || []).filter(match)} data={data} years={data.years} />
+  const others = paper ? data.themes.filter((t) => t.paper && t.paper !== paper && (data.byTheme[t.id] || []).some(match)) : []
+  const loose = data.loose.filter(match)
   return (
-    <ul className="mains__groups mains__groups--subjects">
-      {subjects.map((s) => <Group key={`${s.paper}${s.name}`} title={s.name} tag={`GS ${ROMAN[s.paper]}`} qs={s.qs.filter(match)} data={data} searching={searching} years={data.years} />)}
-    </ul>
+    <>
+      {papers.map((p) => {
+        const sections = [...new Set(data.themes.filter((t) => t.paper === p).map((t) => t.section))]
+        return (
+          <section key={p} className="mains__paper">
+            <h2 className="mains__paperhead">GS Paper {ROMAN[p]}</h2>
+            {sections.map((s) => (
+              <div key={s} className="mains__section">
+                <h3>{s}</h3>
+                <ul className="mains__groups">{data.themes.filter((t) => t.paper === p && t.section === s).map(group)}</ul>
+              </div>
+            ))}
+          </section>
+        )
+      })}
+      {others.length > 0 && (
+        <section className="mains__paper">
+          <h2 className="mains__paperhead">{elsewhere(paper)}</h2>
+          <ul className="mains__groups">{others.map(group)}</ul>
+        </section>
+      )}
+      {loose.length > 0 && <Loose qs={loose} data={data} />}
+    </>
   )
 }
 
-function Group({ title, tag, qs, data, searching, years }) {
+function Subjects({ data, paper, match }) {
+  const subjects = useMemo(() => {
+    const out = new Map()
+    for (const t of data.themes) {
+      if (!t.paper) continue
+      const key = `${t.paper}|${t.section}`
+      if (!out.has(key)) out.set(key, { paper: t.paper, name: t.section, qs: [] })
+      out.get(key).qs.push(...(data.byTheme[t.id] || []).filter(match))
+    }
+    return [...out.values()].sort((a, b) => a.paper - b.paper) // stable: keeps syllabus order within a paper
+  }, [data, match])
+  const group = (s) => <Group key={`${s.paper}${s.name}`} title={s.name} tag={`GS ${ROMAN[s.paper]}`} qs={s.qs} data={data} years={data.years} />
+  const others = paper ? subjects.filter((s) => s.paper !== paper && s.qs.length) : []
+  const loose = data.loose.filter(match)
+  return (
+    <>
+      <ul className="mains__groups mains__groups--subjects">{subjects.filter((s) => !paper || s.paper === paper).map(group)}</ul>
+      {others.length > 0 && (
+        <section className="mains__paper">
+          <h2 className="mains__paperhead">{elsewhere(paper)}</h2>
+          <ul className="mains__groups">{others.map(group)}</ul>
+        </section>
+      )}
+      {loose.length > 0 && <Loose qs={loose} data={data} />}
+    </>
+  )
+}
+
+function Group({ title, tag, qs, data, years }) {
   const [open, setOpen] = useState(false)
-  if (searching && !qs.length) return null
   const per = Object.fromEntries(years.map((y) => [y, 0]))
   for (const q of qs) per[q.y]++
   const max = Math.max(1, ...Object.values(per))
-  const shown = open || (searching && qs.length > 0 && qs.length <= 12)
   return (
-    <li className={`mains__group${shown ? ' is-open' : ''}`}>
-      <button type="button" className="mains__gbtn" onClick={() => setOpen(!open)} aria-expanded={shown}>
+    <li className={`mains__group${open ? ' is-open' : ''}`}>
+      <button type="button" className="mains__gbtn" onClick={() => setOpen(!open)} aria-expanded={open}>
         <span className="mains__gname">{tag && <em>{tag}</em>}{title}</span>
         <span className="mains__spark" aria-label="Questions per year, 2011 to 2026">
           {[...years].reverse().map((y) => <i key={y} title={`${y}: ${per[y]}`} style={{ height: `${Math.max(8, (per[y] / max) * 100)}%` }} className={per[y] ? '' : 'is-zero'} />)}
@@ -233,24 +325,26 @@ function Group({ title, tag, qs, data, searching, years }) {
         <span className="tree__count">{qs.length} <small>Qs</small></span>
         <span className="tree__chev" aria-hidden>▸</span>
       </button>
-      {shown && <QuestionList qs={[...qs].sort(newest)} data={data} />}
+      {open && <QuestionList qs={[...qs].sort(newest)} data={data} />}
     </li>
   )
 }
 
 /* ------------------------------------------------------------------ questions */
 
+const label = (q) => `Q${q.n}${q.s ? `(${q.s})` : ''}`
+
 function QuestionList({ qs, data, numbered, hideMicro }) {
   return (
     <ol className={`mq${numbered ? ' mq--numbered' : ''}`}>
       {qs.map((q) => (
-        <li key={q.id} className={`mq__item${q.scan ? ' is-scan' : ''}`}>
-          {numbered && <span className="mq__n">Q{q.n}</span>}
+        <li key={q.id} className="mq__item">
+          {numbered && <span className="mq__n">{label(q)}</span>}
           <div className="mq__body">
-            <p className="mq__text">{q.q}</p>
+            <QuestionText text={q.q} />
             <p className="mq__meta">
-              {!numbered && <span className="mq__src">{q.y} · GS {ROMAN[q.p]} · Q{q.n}</span>}
-              {q.m && <span>{q.m} marks</span>}
+              {!numbered && <span className="mq__src">{q.y} · {q.old ? 'old ' : ''}GS {ROMAN[q.p]} · {label(q)}</span>}
+              {(q.m || q.w) && <span className="mq__marks">{[q.m && `${q.m} ${q.m === 1 ? 'mark' : 'marks'}`, q.w && (typeof q.w === 'number' ? `${q.w} words` : q.w)].filter(Boolean).join(' · ')}</span>}
               {q.t && data.theme[q.t] && <span className="mq__chip">{data.theme[q.t].name}</span>}
               {(q.mt || []).filter((id) => id !== hideMicro).map((id) => <span key={id} className="mq__chip mq__chip--micro">{data.microById[id]?.name}</span>)}
             </p>
@@ -259,4 +353,25 @@ function QuestionList({ qs, data, numbered, hideMicro }) {
       ))}
     </ol>
   )
+}
+
+// Lines that start with "|" are table rows; the first row of each table is its heading.
+function QuestionText({ text }) {
+  if (!text.includes('\n|') && !text.startsWith('|')) return <p className="mq__text">{text}</p>
+  const blocks = []
+  for (const line of text.split('\n')) {
+    const table = line.startsWith('|')
+    const last = blocks[blocks.length - 1]
+    if (last && last.table === table) last.lines.push(line)
+    else blocks.push({ table, lines: [line] })
+  }
+  const cells = (line) => line.replace(/^\||\|$/g, '').split('|').map((c) => c.trim())
+  return blocks.map((b, i) => (b.table ? (
+    <div key={i} className="mq__tablewrap">
+      <table className="mq__table">
+        <thead><tr>{cells(b.lines[0]).map((c, j) => <th key={j} scope="col">{c}</th>)}</tr></thead>
+        <tbody>{b.lines.slice(1).map((l, k) => <tr key={k}>{cells(l).map((c, j) => <td key={j}>{c}</td>)}</tr>)}</tbody>
+      </table>
+    </div>
+  ) : <p key={i} className="mq__text">{b.lines.join('\n')}</p>))
 }
