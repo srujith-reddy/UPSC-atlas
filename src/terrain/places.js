@@ -42,7 +42,7 @@ export const BORDER = {
 // What the 3D terrain can name: every place layer of the India atlas that has positions, in the atlas's own groups.
 export const GROUPS = [
   { group: 'Lines', items: [
-    { id: 'outline', label: 'India’s boundary', color: '#ffb629', line: 'india/outline.geojson', on: true },
+    { id: 'outline', label: 'India’s boundary', color: '#38a8ff', line: 'india/outline.geojson', on: true },
     { id: 'states', label: 'State / UT boundaries', color: '#e2e8f0', line: 'india/states.geojson', labels: 'india/state_labels.geojson', on: true },
     { id: 'stateTint', label: 'Colour each state', color: '#a78bfa', on: false, shape: { file: 'india/states.geojson', fill: 0.34, approx: () => false, colour: (p) => STATE_COLOURS[p.name] || '#94a3b8' } },
     { id: 'rivers', label: 'Rivers', color: '#60a5fa', line: 'india/rivers.geojson', labels: 'india/river_labels.geojson', on: true },
@@ -114,5 +114,3 @@ export const VIEWS = [
   { name: 'Barren Island', lon: 93.858, lat: 12.278, far: 13, yaw: deg(15), pitch: deg(-24), note: 'India’s only active volcano, in the Andaman Sea.' },
 ]
 
-export const LEGEND = ['states', 'ranges', 'peaks', 'passes', 'plateaus', 'plains', 'deserts', 'rivers', 'lakes', 'glaciers', 'np', 'coasts'].map((id) => ITEMS.find((i) => i.id === id))
-export const SHORT = { states: 'States', ranges: 'Ranges', np: 'National parks', passes: 'Passes', plains: 'Plains' }

@@ -20,7 +20,7 @@ vec3 space(vec3 d){
 vec3 skyColour(vec3 d){
   float up = smoothstep(90., 620., uAlt), h = max(d.y, 0.);
   // (haze over far land turns dark up there too)
-  vec3 low = mix(vec3(.66,.77,.87), vec3(.005,.010,.020), up), high = mix(vec3(.045,.17,.42), vec3(.0022,.0036,.0075), up);
+  vec3 low = mix(vec3(.17,.33,.56), vec3(.005,.010,.020), up), high = mix(vec3(.022,.085,.26), vec3(.0022,.0036,.0075), up);
   vec3 c = mix(low, high, 1.-exp(-h*mix(4.2, 11., up)));
   float s = max(dot(d, uSun), 0.);
   c += vec3(1.,.72,.42)*(pow(s, 6.)*.13+pow(s, 60.)*.25)*(1.-up*.95);
@@ -36,7 +36,7 @@ vec3 haze(vec3 c, vec3 eye, vec3 p){
   vec3 v = p-eye; float len = length(v), H = 8.5*uEx;
   float a = max(eye.y, 0.)/H, b = max(p.y, 0.)/H, k = b-a;
   float mean = abs(k) < .001 ? exp(-a) : (exp(-a)-exp(-b))/k;
-  float t = exp(-len*mean*.0023);
+  float t = exp(-len*mean*.0005);
   vec3 d = v/len; d.y = .015;
   return mix(skyColour(normalize(d))*.93, c, clamp(t, 0., 1.));
 }`
@@ -159,10 +159,14 @@ void main(){
   vec4 l = texture2D(uLines, vUv);
   float s1 = stroke(l.g, mix(1.7, 1.05, high), k, 1.)*uShow.y, s0 = stroke(l.g, mix(4.2, 2.4, high), k, 1.6)*uShow.y;
   float r1 = max(stroke(l.b, mix(2.6, 1.3, high), k, 1.), stroke(l.a, mix(1.7, .9, high), k, 1.)*mix(1., .7, high))*uShow.z;
-  float o1 = stroke(l.r, mix(3.9, 2.1, high), k, 1.)*uShow.x, o0 = stroke(l.r, mix(8.5, 5., high), k, 2.4)*uShow.x;
+  float o1 = stroke(l.r, mix(3.9, 2.1, high), k, 1.)*uShow.x;
   lit = mix(lit, vec3(.10,.36,.70), r1*.9*quiet);
   lit *= 1.-s0*.42*quiet; lit = mix(lit, vec3(.93,.95,.98), s1*.85*quiet);
-  lit = mix(lit, vec3(.035,.018,.006), o0*.72); lit = mix(lit, vec3(1.,.56,.02), o1); // dark on both sides, so that it reads on snow
+  // India's boundary: a bright core in a blue glow, on a darker ground so that it reads on snow and sand
+  float od = l.r <= .003 ? 99. : kmFrom(l.r)/k, glow = pow(clamp(1.-od/mix(17., 11., high), 0., 1.), 2.)*smoothstep(0., .22, l.r)*uShow.x;
+  lit *= 1.-.55*glow;
+  lit += vec3(.02,.30,1.)*glow*.95;
+  lit = mix(lit, vec3(.22,.66,1.), o1); lit = mix(lit, vec3(.80,.95,1.), stroke(l.r, mix(1.7, 1.1, high), k, 1.)*uShow.x);
   if (uShowMore.x+uShowMore.y+uShowMore.z > 0.) {
     vec3 m = texture2D(uMore, vUv).rgb;
     vec3 w = vec3(stroke(m.r, 3., k, 1.), stroke(m.g, 2.2, k, 1.), stroke(m.b, 2.2, k, 1.))*uShowMore*quiet;
@@ -195,7 +199,7 @@ void main(){
   vec3 v = vP-cameraPosition; float far = length(v), k = pixelKm(far, v/far), r = texture2D(uLines, vUv).r;
   float o1 = stroke(r, 2.2, k, 1.), o0 = stroke(r, 5.5, k, 2.), a = max(o1*.5, o0*.25)*uShow.x*smoothstep(-.02, .0, vH);
   if (a < .02) discard;
-  gl_FragColor = vec4(mix(vec3(.05,.03,.01), vec3(1.,.58,.05), o1/max(o1+.4*o0*(1.-o1), .001)), a);
+  gl_FragColor = vec4(mix(vec3(.01,.04,.10), vec3(.15,.58,1.), o1/max(o1+.4*o0*(1.-o1), .001)), a);
   #include <colorspace_fragment>
 }`
 

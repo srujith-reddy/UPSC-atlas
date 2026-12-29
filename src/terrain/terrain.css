@@ -1,10 +1,13 @@
 /* 3D terrain of India. The panel, the place card and the map switch are the atlas's own (styles.css). */
 .t3-stage { isolation: isolate; /* nothing drawn on the map may cover a panel */ overflow: hidden; background: #0b1524; }
+/* no frosted glass over a moving map: it looks milky on bright land, and costs a third of the frames */
+.t3 :is(.atlas__panel, .info, .mode-switch, .panel-toggle, .mx, .mx-tab, .t3-tips), body:has(.t3) .cmd-cube { backdrop-filter: none !important; background: var(--bg-2) !important; }
+.t3 .mode-switch, .t3:is(.has-browser, .has-info) .mode-switch { left: 50%; }
 .t3-stage canvas { display: block; width: 100%; height: 100%; touch-action: none; cursor: grab; outline: none; }
 .t3-stage canvas:active { cursor: grabbing; }
-.t3 { --glass: rgba(9, 15, 26, 0.72); --edge: rgba(255, 255, 255, 0.14); --ink: #eef2f7; }
+.t3 { --glass: rgba(9, 15, 26, 0.9); --edge: rgba(255, 255, 255, 0.14); --ink: #eef2f7; }
 .t3-stage::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse at 50% 45%, transparent 62%, rgba(4, 8, 18, 0.34)); }
-.t3-stage > :is(.t3-pad, .t3-quick, .t3-opts, .t3-legend, .t3-fly) { z-index: 3; }
+.t3-stage > :is(.t3-pad, .t3-quick, .t3-opts, .t3-fly) { z-index: 3; }
 .t3-names { position: absolute; inset: 0; z-index: 1; overflow: hidden; pointer-events: none; }
 
 /* names: a dark pill with its kind's symbol for places, lettering on the land for areas */
@@ -24,19 +27,10 @@
 .t3-mark.is-area.is-on { color: #fff; opacity: 1; text-shadow: 0 0 3px #04101c, 0 0 10px var(--c), 0 0 22px var(--c); }
 
 /* the kinds on the map, each with its colour and symbol; press one to hide or show it */
-.t3-legend { position: absolute; top: 62px; left: 14px; max-height: calc(100% - 160px); display: flex; flex-flow: column wrap; align-items: flex-start; align-content: flex-start; gap: 5px; pointer-events: none; }
-.t3.has-browser .t3-legend { left: 366px; }
-.t3-kind { pointer-events: auto; display: flex; align-items: center; gap: 6px; min-height: 30px; padding: 3px 11px 3px 5px; border-radius: 999px; border: 1px solid var(--edge); background: var(--glass); backdrop-filter: blur(12px); color: #a9b4c4; font: 500 12px/1 var(--sans); white-space: nowrap; cursor: pointer; transition: color 0.15s, border-color 0.15s; }
-.t3-kind :is(svg, i) { box-sizing: border-box; flex: none; width: 19px; height: 19px; padding: 3px; border-radius: 50%; background: rgba(255, 255, 255, 0.1); color: var(--c); }
-.t3-kind i { background: linear-gradient(var(--c), var(--c)) center / 11px 2.5px no-repeat, rgba(255, 255, 255, 0.1); }
-.t3-kind.is-on { color: var(--ink); border-color: color-mix(in srgb, var(--c) 60%, transparent); }
-.t3-kind.is-on svg { background: var(--c); color: #0a101c; }
-.t3-kind:not(.is-on) { opacity: 0.86; }
-.t3-kind:is(:hover, :focus-visible) { color: #fff; border-color: var(--c); outline: none; }
 
 /* moving about */
 .t3-pad { position: absolute; right: 14px; bottom: 14px; display: flex; align-items: flex-end; gap: 8px; }
-.t3-group, .t3-quick, .t3-opts .seg { border: 1px solid var(--edge); background: var(--glass); backdrop-filter: blur(14px); box-shadow: 0 10px 30px rgba(2, 6, 14, 0.38), inset 0 1px 0 rgba(255, 255, 255, 0.07); }
+.t3-group, .t3-quick, .t3-opts .seg { border: 1px solid var(--edge); background: var(--glass); box-shadow: 0 10px 30px rgba(2, 6, 14, 0.38), inset 0 1px 0 rgba(255, 255, 255, 0.07); }
 .t3-group { display: grid; justify-items: center; gap: 3px; padding: 5px 5px 6px; border-radius: 16px; }
 .t3-group > div { display: grid; gap: 4px; }
 .t3-group > span, .t3-quick span, .t3-fly > span { font: 500 11px/1.2 var(--sans); color: #b9c4d3; }
@@ -64,17 +58,25 @@
 .t3-read { position: absolute; z-index: 2; left: 14px; bottom: 62px; color: #e2e8f0; font: 500 11.5px/1.4 var(--sans); font-variant-numeric: tabular-nums; padding: 3px 9px; border-radius: 8px; background: var(--glass); pointer-events: none; }
 .t3.has-browser .t3-read { left: 366px; }
 .t3-active { display: grid; gap: 6px; }
+.t3-active__head { display: flex; align-items: center; justify-content: space-between; } .t3-active__head h3 { margin: 0; }
+.t3-active__head button { display: flex; align-items: center; gap: 6px; min-height: 30px; padding: 0 9px; border: 1px solid var(--line-2); border-radius: 8px; background: none; color: var(--text-2); font-size: 12px; cursor: pointer; }
+.t3-active__head button:hover { color: var(--text); border-color: var(--accent); }
+.t3-n { margin-left: 6px; padding: 1px 6px; border-radius: 999px; background: var(--surface); color: var(--text-2); font-size: 11px; font-variant-numeric: tabular-nums; }
+.t3-row { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 4px; border-bottom: 1px solid var(--line); font-size: 13.5px; }
+.t3-row b { flex: 1; font-weight: 500; } .t3-row small { color: var(--text-3); font-variant-numeric: tabular-nums; } .t3-row i { width: 20px; border-top: 3px solid var(--c); }
+.t3-row button { display: grid; place-items: center; width: 34px; height: 34px; padding: 0; border: 1px solid var(--line-2); border-radius: 9px; background: none; color: var(--accent); cursor: pointer; }
+.t3-row button:hover { color: #f87171; border-color: currentColor; }
+.t3 .tabs button { padding-inline: 9px; }
 .t3-act { padding: 8px 10px 9px; border: 1px solid var(--line); border-left: 3px solid var(--c); border-radius: 10px; background: var(--surface); }
 .t3-act__top { display: flex; align-items: center; gap: 8px; font-size: 13.5px; }
 .t3-act__top b { flex: 1; font-weight: 600; } .t3-act__top small { color: var(--text-3); font-variant-numeric: tabular-nums; }
 .t3-act__top i { width: 14px; border-top: 3px solid var(--c); } .t3-act__sign { display: grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: var(--c); color: #0a101c; }
-.t3-act__top button { width: 28px; height: 28px; border: 0; border-radius: 8px; background: none; color: var(--text-3); font-size: 18px; cursor: pointer; }
+.t3-act__top button { display: grid; place-items: center; width: 30px; height: 30px; padding: 0; border: 1px solid var(--line-2); border-radius: 8px; background: none; color: var(--accent); cursor: pointer; }
 .t3-act__row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 6px; }
 .t3-act__row button { padding: 4px 9px; border: 1px solid var(--line-2); border-radius: 8px; background: none; color: var(--text-2); font-size: 12px; cursor: pointer; }
 .t3-act__row button:hover, .t3-act__top button:hover { color: var(--text); border-color: var(--accent); }
 .t3-act__row label { flex: 1; min-width: 120px; display: flex; align-items: center; gap: 7px; font-size: 12px; color: var(--text-3); }
 .t3-act__row input { flex: 1; min-width: 60px; accent-color: var(--accent); }
-.t3-more { padding-left: 12px; color: var(--ink); font-weight: 600; }
 .t3 .mx, .t3.has-browser .mx { left: 14px; right: auto; bottom: 98px; width: min(420px, calc(100% - 480px)); }
 .t3.has-browser .mx { left: 366px; width: min(420px, calc(100% - 800px)); min-width: 280px; }
 .t3 .mx-tab { bottom: 290px; }
@@ -126,14 +128,11 @@ body:has(.t3) .cmd-cube { left: auto !important; right: 14px !important; top: au
   .t3-opts, .t3-read { display: none; }
   .t3-inpanel { display: block; }
   .t3-act__row button { min-height: 36px; } .t3-act__top button { width: 40px; height: 40px; }
-  .t3-legend, .t3.has-browser .t3-legend { top: 58px; left: 0; right: 0; max-height: none; flex-flow: row nowrap; overflow-x: auto; padding: 2px 10px 6px; scrollbar-width: none; pointer-events: auto; touch-action: pan-x; }
-  .t3-legend::-webkit-scrollbar { display: none; }
-  .t3-kind { flex: none; min-height: 36px; }
   .t3 .mx, .t3.has-browser .mx { left: 10px; width: calc(100% - 20px); bottom: 170px; }
   .t3.has-browser .mx { display: none; }
   .t3-pad { right: 10px; bottom: calc(12px + env(safe-area-inset-bottom)); gap: 5px; }
   .t3-group { padding: 4px 4px 5px; }
-  .t3-quick { right: 10px; bottom: auto; top: 108px; flex-direction: column; }
+  .t3-quick { right: 10px; bottom: auto; top: 62px; flex-direction: column; }
   .t3-quick button { min-width: 48px; min-height: 46px; padding: 3px 4px; }
   .t3-quick span { font-size: 10.5px; }
   .t3-busy { display: none; }
@@ -149,7 +148,7 @@ body:has(.t3) .cmd-cube { left: auto !important; right: 14px !important; top: au
   .t3-tips ul { display: grid; grid-template-columns: 1fr 1fr; column-gap: 18px; }
   .t3-tips li + li { border: 0; }
   .t3.has-browser .t3-tips { display: none; }
-  body:has(.t3) .cmd-cube { left: 10px !important; right: auto !important; top: calc(var(--topbar-h, 56px) + 162px) !important; bottom: auto !important; }
+  body:has(.t3) .cmd-cube { left: 10px !important; right: auto !important; top: calc(var(--topbar-h, 56px) + 116px) !important; bottom: auto !important; }
 }
 /* brown names, lifted so that they read on brown land */
 .t3-mark.is-ranges.is-area { color: color-mix(in srgb, var(--c) 30%, #ffe9d2); }

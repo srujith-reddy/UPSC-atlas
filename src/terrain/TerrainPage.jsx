@@ -7,7 +7,7 @@ import Sign from '../maps/Sign.jsx'
 import Icon from '../icons.jsx'
 import Spinner from '../Spinner.jsx'
 import { mountTerrain } from './engine.js'
-import { BORDER, GROUPS, HOME, HOME_TALL, iconOf, ITEMS, LEGEND, SHORT, toMark, viewOf, VIEWS } from './places.js'
+import { BORDER, GROUPS, HOME, HOME_TALL, iconOf, ITEMS, toMark, viewOf, VIEWS } from './places.js'
 import './terrain.css'
 
 // India in 3D: real heights and satellite colour, with the atlas's own borders, rivers and places on top.
@@ -99,7 +99,7 @@ export default function TerrainPage() {
   const [ready, setReady] = useState(false)
   const [busy, setBusy] = useState(true)
   const [panel, setPanel] = useState(() => !isPhone())
-  const [tab, setTab] = useState('views')
+  const [tab, setTab] = useState('layers') // layers, chosen, views
   const [query, setQuery] = useState('')
   const [on, setOn] = useState(() => Object.fromEntries(ITEMS.map((i) => [i.id, i.on])))
   const [marks, setMarks] = useState({})          // layer id -> its places
@@ -130,6 +130,8 @@ export default function TerrainPage() {
       </div>
     </>
   )
+  const aim = useRef(null) // where to, last asked for
+  const go = (...to) => { aim.current = to; world.current?.goTo(...to) }
   const home = () => (canvas.current.clientWidth < canvas.current.clientHeight ? HOME_TALL : HOME)
 
   useEffect(() => {
@@ -157,7 +159,7 @@ export default function TerrainPage() {
     w.setInset(panel && !isPhone() ? 352 : 0)
     // opens from high above and settles into place
     w.goTo({ ...home(), far: home().far * 1.3, yaw: -0.22, pitch: -1.3 }, { jump: true })
-    setTimeout(() => { if (world.current === w && !flying.current) w.goTo(home()) }, 120)
+    setTimeout(() => { if (world.current === w) w.goTo(...(aim.current || [home()])) }, 120) // a place chosen before the land was there is flown to now
     for (const id of ['outline', 'states', 'rivers']) getJSON(ITEMS.find((i) => i.id === id).line).then((fc) => { if (world.current === w) w.lines(id, fc) }).catch(() => {})
     return () => { world.current = null; w.dispose() }
   }, [])
@@ -247,7 +249,7 @@ export default function TerrainPage() {
     setCard(m); setView(null)
     if (isPhone()) setPanel(false)
     const turn = ++flying.current // only the last place asked for counts
-    Promise.race([boxOf(m).catch(() => null), new Promise((r) => { setTimeout(r, 1500) })]).then((box) => { if (turn === flying.current) world.current?.goTo(viewOf(m, box), { see: true }) })
+    Promise.race([boxOf(m).catch(() => null), new Promise((r) => { setTimeout(r, 1500) })]).then((box) => { if (turn === flying.current) go(viewOf(m, box), { see: true }) })
   }
   const goLayer = (it) => { // the view that takes in every place of a layer
     const ms = (marks[it.id] || []).filter((m) => shownIn(it, m.props, year))
@@ -258,13 +260,13 @@ export default function TerrainPage() {
     flying.current++
     if (isPhone()) setPanel(false)
     const to = viewOf({ ...ms[0], area: true, lon: (b[0] + b[2]) / 2, lat: (b[1] + b[3]) / 2 }, [b[0] - 0.2, b[1] - 0.2, b[2] + 0.2, b[3] + 0.2])
-    world.current?.goTo({ ...to, far: isPhone() ? Math.min(3300, to.far * 1.6) : to.far })
+    go({ ...to, far: isPhone() ? Math.min(3300, to.far * 1.6) : to.far })
   }
   const goView = (v) => {
     flying.current++
     setCard(null); setView(v.home ? null : v)
     if (isPhone()) setPanel(false)
-    world.current?.goTo(v.home ? home() : v)
+    go(v.home ? home() : v)
   }
   const [border, setBorder] = useState(null)      // where the border of the chosen place comes from
   useEffect(() => {
@@ -282,6 +284,7 @@ export default function TerrainPage() {
   useEffect(() => { world.current?.nudge() }, [tips, info, panel, on]) // names make room for what has opened
   const closeTips = () => { setTips(false); try { localStorage.setItem(TIPS, '1') } catch { /* private mode */ } }
 
+  const chosen = ITEMS.filter((it) => on[it.id] && it.id !== 'outline')
   return (
     <div className={`atlas t3${panel ? ' has-browser' : ''}${info ? ' has-info' : ''}${view && !card ? ' has-view' : ''}${touch ? ' is-touch' : ''}`}>
       <div className="atlas__mobile-tools" role="group" aria-label="Map controls">
@@ -317,8 +320,10 @@ export default function TerrainPage() {
         ) : (
           <>
             <div className="tabs">
-              <button className={tab === 'views' ? 'is-on' : ''} onClick={() => setTab('views')}>Fly to</button>
               <button className={tab === 'layers' ? 'is-on' : ''} onClick={() => setTab('layers')}>Layers</button>
+              <button className={tab === 'chosen' ? 'is-on' : ''} onClick={() => setTab('chosen')}>Selected<span className="t3-n">{chosen.length}</span></button>
+              <button className={tab === 'views' ? 'is-on' : ''} onClick={() => setTab('views')}>Fly to</button>
+              <button className={tab === 'settings' ? 'is-on' : ''} onClick={() => setTab('settings')}>Settings</button>
             </div>
             {tab === 'views' ? (
               <div className="results t3-views">
@@ -328,18 +333,30 @@ export default function TerrainPage() {
                   </button>
                 ))}
               </div>
-            ) : (
+            ) : tab === 'chosen' ? (
+              <div className="layers"><section className="layer-group">
+                <div className="t3-active__head"><h3>On the map</h3>{chosen.length > 0 && <button type="button" onClick={() => setOn((o) => ({ outline: o.outline }))}><Power />Turn all off</button>}</div>
+                {!chosen.length && <p className="t3-note">No layers are on. Choose some under Layers, and they appear here.</p>}
+                {chosen.map((it) => (
+                  <div key={it.id} className="t3-row" style={{ '--c': it.color }}>
+                    {iconOf(it) ? <span className="t3-act__sign"><Sign name={iconOf(it)} color="currentColor" size={13} /></span> : <i />}
+                    <b>{it.label}</b><small>{marks[it.id]?.length || ''}</small>
+                    <button type="button" onClick={() => setOn((o) => ({ ...o, [it.id]: false }))} aria-label={`Turn off ${it.label}`} title="Turn off"><Power /></button>
+                  </div>
+                ))}
+              </section></div>
+            ) : tab === 'settings' ? (
               <div className="layers">
                 <section className="layer-group t3-inpanel"><h3>View</h3>{options}</section>
                 <p className="t3-key"><i /> Mapped border <i className="is-soft" /> Approximate border</p>
                 <section className="layer-group t3-active">
-                  <h3>On the map</h3>
-                  {ITEMS.filter((it) => on[it.id] && it.id !== 'outline').map((it) => (
+                  <div className="t3-active__head"><h3>Layers on the map</h3></div>
+                  {!chosen.length && <p className="t3-note">No layers are on. Choose some under Layers, and they have their settings here.</p>}
+                  {chosen.map((it) => (
                     <div key={it.id} className="t3-act" style={{ '--c': it.color }}>
                       <div className="t3-act__top">
                         {iconOf(it) ? <span className="t3-act__sign"><Sign name={iconOf(it)} color="currentColor" size={13} /></span> : <i />}
                         <b>{it.label}</b><small>{marks[it.id]?.length || ''}</small>
-                        <button type="button" onClick={() => setOn((o) => ({ ...o, [it.id]: false }))} aria-label={`Take ${it.label} off the map`} title="Take off the map">×</button>
                       </div>
                       <div className="t3-act__row">
                         <button type="button" onClick={() => goLayer(it)}>Zoom to layer</button>
@@ -349,6 +366,9 @@ export default function TerrainPage() {
                     </div>
                   ))}
                 </section>
+              </div>
+            ) : (
+              <div className="layers">
                 {GROUPS.map((g) => (
                   <section key={g.group} className="layer-group">
                     <h3>{g.group}</h3>
@@ -380,17 +400,6 @@ export default function TerrainPage() {
         {!broken && ready && <div className="t3-read" ref={readout} />}
         {!broken && <Navigate3D world={world} needle={needle} touch={touch} onHome={() => goView(VIEWS[0])} onHelp={() => { if (tips && !info) closeTips(); else { setCard(null); setView(null); setTips(true) } }} />}
         {!broken && <div className="t3-opts">{options}</div>}
-        {!broken && (
-          <div className="t3-legend" role="group" aria-label="Kinds of feature on the map">
-            {LEGEND.map((it) => (
-              <button key={it.id} type="button" className={`t3-kind${on[it.id] ? ' is-on' : ''}`} style={{ '--c': it.color }} aria-pressed={!!on[it.id]} title={on[it.id] ? `Hide ${it.label.toLowerCase()}` : `Show ${it.label.toLowerCase()}`}
-                onClick={() => setOn((o) => ({ ...o, [it.id]: !o[it.id] }))}>
-                {iconOf(it) ? <Sign name={iconOf(it)} color="currentColor" size={13} /> : <i />}{SHORT[it.id] || it.label}
-              </button>
-            ))}
-            <button type="button" className="t3-kind t3-more" onClick={() => { setTab('layers'); setQuery(''); setPanel(true) }}>All {ITEMS.length} layers</button>
-          </div>
-        )}
         {on['h-kingdoms'] && <YearSlider year={year} setYear={setYear} kingdoms={marks['h-kingdoms']?.map((m) => ({ properties: m.props }))}
           onFocus={(type) => { const m = (marks['h-kingdoms'] || []).find((x) => x.props.type === type && x.props.from <= year && x.props.to >= year); if (m) goMark(m) }} />}
         <div ref={signs} hidden>{SIGNS.map((n) => <span key={n} data-sign={n}><Sign name={n} color="currentColor" size={13} /></span>)}</div>
@@ -430,6 +439,8 @@ export default function TerrainPage() {
     </div>
   )
 }
+
+const Power = () => <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden><path d="M12 3v9M7 6.3a8 8 0 1 0 10 0" /></svg>
 
 // How to move: only what works on this device, one short line for each
 const MOUSE = { // a mouse with the part in use lit, and which way it goes

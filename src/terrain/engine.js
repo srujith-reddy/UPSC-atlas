@@ -348,7 +348,7 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
     cand.sort((a, b) => a[0] - b[0])
     // names keep clear of the buttons that lie over the map
     const o = canvas.getBoundingClientRect(), out = []
-    const taken = [...layer.closest('.t3').querySelectorAll('.t3-kind, .t3-pad, .t3-quick, .t3-opts, .t3-read, .t3-tips, .t3-fly, .mx, .info, .mode-switch, .atlas__panel:not(.is-collapsed)')].map((n) => n.getBoundingClientRect()).filter((r) => r.width).map((r) => [r.left - o.left, r.top - o.top, r.right - o.left, r.bottom - o.top])
+    const taken = [...layer.closest('.t3').querySelectorAll('.t3-pad, .t3-quick, .t3-opts, .t3-read, .t3-tips, .t3-fly, .mx, .info, .mode-switch, .atlas__panel:not(.is-collapsed)')].map((n) => n.getBoundingClientRect()).filter((r) => r.width).map((r) => [r.left - o.left, r.top - o.top, r.right - o.left, r.bottom - o.top])
     for (const [, m] of cand) {
       if (out.length >= most) break
       if (m.mute && m.key !== chosen) continue
