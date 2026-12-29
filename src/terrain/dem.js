@@ -3,10 +3,24 @@
 export const N = 64          // squares along one side of a tile's mesh
 const S = 256
 
+// a request that hangs is dropped and asked again; the last try may take its time
+async function fetchTile(url, signal) {
+  for (const wait of [5000, 9000, 0]) {
+    const stop = new AbortController(), pass = () => stop.abort(), late = wait && setTimeout(pass, wait)
+    if (signal?.aborted) pass()
+    signal?.addEventListener('abort', pass)
+    try {
+      const r = await fetch(url, { signal: stop.signal })
+      if (!r.ok) throw new Error(`${r.status} ${url}`)
+      return await r.blob()
+    } catch (e) {
+      if (signal?.aborted || !wait || !stop.signal.aborted) throw e
+    } finally { clearTimeout(late); signal?.removeEventListener('abort', pass) }
+  }
+}
+
 export async function loadDem(url, z, y, signal) {
-  const r = await fetch(url, { signal })
-  if (!r.ok) throw new Error(`${r.status} ${url}`)
-  const bmp = await createImageBitmap(await r.blob(), { colorSpaceConversion: 'none', premultiplyAlpha: 'none' })
+  const bmp = await createImageBitmap(await fetchTile(url, signal), { colorSpaceConversion: 'none', premultiplyAlpha: 'none' })
   const cv = typeof OffscreenCanvas !== 'undefined' ? new OffscreenCanvas(S, S) : Object.assign(document.createElement('canvas'), { width: S, height: S })
   const ctx = cv.getContext('2d', { willReadFrequently: true })
   ctx.drawImage(bmp, 0, 0)

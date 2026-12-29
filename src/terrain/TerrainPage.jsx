@@ -7,7 +7,7 @@ import Sign from '../maps/Sign.jsx'
 import Icon from '../icons.jsx'
 import Spinner from '../Spinner.jsx'
 import { mountTerrain } from './engine.js'
-import { BORDER, GROUPS, HOME, HOME_TALL, iconOf, ITEMS, toMark, viewOf, VIEWS } from './places.js'
+import { BORDER, GROUPS, HOME, HOME_TALL, iconOf, ITEMS, sameAs, toMark, viewOf, VIEWS } from './places.js'
 import './terrain.css'
 
 // India in 3D: real heights and satellite colour, with the atlas's own borders, rivers and places on top.
@@ -55,12 +55,13 @@ const spread = (g) => { // rough size, to prefer the smaller of two areas that o
   return Math.abs(n)
 }
 // what lies under a point of the land: a river close by, else the smallest area there that is switched on
-async function under(at, on, year) {
+async function under(at, on, year, off) {
   const kx = 111.3 * Math.cos((at.lat * Math.PI) / 180)
   if (on.rivers) {
     let best = null, near = at.km
     const pad = at.km / 90, it = ITEMS.find((i) => i.id === 'rivers')
     for (const f of (await getJSON(it.line)).features) {
+      if (sameAs(off.rivers, 'rivers', f.properties)) continue
       if ((f.properties.lk || 0) < 600 && at.far > 450) continue // not drawn from this far
       for (const l of f.geometry.type === 'LineString' ? [f.geometry.coordinates] : f.geometry.coordinates) for (let i = 1; i < l.length; i++) {
         const a = l[i - 1], b = l[i]
@@ -76,11 +77,25 @@ async function under(at, on, year) {
   for (const it of ITEMS) {
     if (!on[it.id] || !it.shape || it.id === 'stateTint') continue
     for (const f of (await getJSON(it.shape.file).catch(() => ({ features: [] }))).features) {
-      if (!/Polygon/.test(f.geometry?.type) || (it.shape.kind && f.properties.kind !== it.shape.kind) || (!it.shape.kind && !shownIn(it, f.properties, year))) continue
+      if (!/Polygon/.test(f.geometry?.type) || (it.shape.kind && f.properties.kind !== it.shape.kind) || (!it.shape.kind && !shownIn(it, f.properties, year)) || sameAs(off[it.id], it.id, f.properties)) continue
       if (within(f.geometry, at.lon, at.lat)) { const s = spread(f.geometry); if (s < size) { size = s; best = { it, f } } }
     }
   }
   return best
+}
+// the state or union territory at a point of the land; close by will do for the smallest
+async function stateAt(at) {
+  const fs = (await getJSON('india/states.geojson')).features, dy = at.km / 111.3, dx = dy / Math.cos((at.lat * Math.PI) / 180)
+  for (const [x, y] of [[0, 0], [1, 0], [-1, 0], [0, 1], [0, -1]]) {
+    const f = fs.filter((s) => within(s.geometry, at.lon + x * dx, at.lat + y * dy)).sort((a, b) => spread(a.geometry) - spread(b.geometry))[0]
+    if (f) return f
+  }
+  return null
+}
+const inGroups = (ms) => { // as in the index of the flat map: by state, or by what the place belongs to
+  const g = {}
+  for (const m of ms) (g[m.props.state || m.props.system || m.props.region || m.props.country || m.props.kind || ''] ||= []).push(m)
+  return Object.entries(g).sort(([a], [b]) => a.localeCompare(b)).map(([k, l]) => [k, l.sort((a, b) => a.props.name.localeCompare(b.props.name))])
 }
 const FACTS = [['desc', 'About'], ['years', 'Years'], ['capital', 'Capital'], ['lat', 'Latitude'], ['crosses', 'Crosses'], ['route', 'Route'], ['status', 'Status'], ['type', 'Type'], ['ele_m', 'Elevation (m)'], ['ele_high_m', 'Highest elevation (m)'], ['height_m', 'Height (m)'], ['range', 'Range'], ['river', 'River'], ['rises', 'Rises at'],
   ['mouth', 'Ends in'], ['length_km', 'Length (km)'], ['connects', 'Connects'], ['state', 'State / UT'], ['region', 'Region'], ['area_km2', 'Area (km²)'], ['note', 'Note']]
@@ -93,7 +108,7 @@ const km = (v) => (v >= 100 ? Math.round(v).toLocaleString('en-IN') : v.toFixed(
 export default function TerrainPage() {
   const navigate = useNavigate()
   const signs = useRef(null), pickRef = useRef(null), drawn = useRef(new Set()), picking = useRef(0)
-  const canvas = useRef(null), names = useRef(null), world = useRef(null), needle = useRef(null), readout = useRef(null)
+  const canvas = useRef(null), names = useRef(null), dblRef = useRef(null), world = useRef(null), needle = useRef(null), readout = useRef(null)
   const [broken, setBroken] = useState(null)      // 'webgl' | 'lost'
   const [offline, setOffline] = useState(false)
   const [ready, setReady] = useState(false)
@@ -106,6 +121,10 @@ export default function TerrainPage() {
   const [card, setCard] = useState(null)          // the place that was tapped or searched
   const [year, setYear] = useState(-250)          // of "Kingdoms through time"
   const [colours, setColours] = useState(true)    // areas filled with colour, or only their borders
+  const [off, setOff] = useState({})              // layer id -> { place key: true }, the places taken off one by one
+  const offRef = useRef(off)
+  const [open, setOpen] = useState({})            // layer id -> its places are listed
+  const [lifted, setLifted] = useState(null)      // the state that is raised off the land
   const [style, setStyle] = useState({})         // layer id -> { fill: 0..1, names: false }
   const [view, setView] = useState(null)          // one of VIEWS
   const [heights, setHeights] = useState(1.5)
@@ -151,6 +170,7 @@ export default function TerrainPage() {
           if (readout.current) readout.current.textContent = `${Math.abs(v.lat).toFixed(2)}°N ${v.lon.toFixed(2)}°E · ground ${v.ground.toLocaleString('en-IN')} m · ${km(v.above)} km up · facing ${compass(v.yaw)}`
         },
         onPick: (m, at) => pickRef.current(m, at),
+        onDouble: (at) => dblRef.current(at),
         onLost: () => setBroken('lost'),
       })
     } catch (e) { console.warn(e); setBroken('webgl'); return }
@@ -175,23 +195,29 @@ export default function TerrainPage() {
   useEffect(() => { if (finding) load(ITEMS) }, [finding])
 
   useEffect(() => {
-    const list = ITEMS.filter((i) => on[i.id]).flatMap((i) => (i.timeSlider ? (marks[i.id] || []).filter((m) => shownIn(i, m.props, year)) : marks[i.id] || []).map((m) => (style[i.id]?.names === false ? { ...m, mute: true } : m)))
+    const list = ITEMS.filter((i) => on[i.id]).flatMap((i) => (i.timeSlider ? (marks[i.id] || []).filter((m) => shownIn(i, m.props, year)) : marks[i.id] || []).filter((m) => !off[i.id]?.[m.key]).map((m) => (style[i.id]?.names === false ? { ...m, mute: true } : m)))
     if (card && !list.some((m) => m.key === card.key)) list.push(card)
     world.current?.setMarks(list)
-    world.current?.choose(card?.key ?? null)
-  }, [on, marks, card, year, style])
+    world.current?.choose(card && card.props.name !== lifted?.properties.name ? card.key : null)
+  }, [on, marks, card, year, style, off, lifted])
+  useEffect(() => { world.current?.raise(lifted && [lifted], lifted?.properties.name) }, [lifted])
+  useEffect(() => { // rivers and borders without those taken off
+    const was = offRef.current
+    offRef.current = off
+    for (const it of ITEMS) if (it.line && off[it.id] !== was[it.id]) getJSON(it.line).then((fc) => { if (offRef.current === off) world.current?.lines(it.id, { features: fc.features.filter((f) => shownIn(it, f.properties, year) && !sameAs(off[it.id], it.id, f.properties)) }) }).catch(() => {})
+  }, [off])
   useEffect(() => { // only the picked river, area or place glows
-    if (!card) { world.current?.glow(null); return }
+    if (!card || (card.state && card.props.name === lifted?.properties.name)) { world.current?.glow(null); return }
     let old = false
     shapeOf(card).catch(() => []).then((fs) => { if (!old) world.current?.glow(fs, card.layer === 'rivers' ? '#38c8ff' : card.state ? '#ffd45e' : card.color) })
     return () => { old = true }
-  }, [card])
+  }, [card, lifted])
   useEffect(() => {
     world.current?.show(on)
     for (const id of ['waterways', 'ref-tropic', 'ref-meridian']) if (on[id] && !drawn.current.has(id)) {
       const it = ITEMS.find((i) => i.id === id)
       drawn.current.add(id)
-      getJSON(it.line).then((fc) => world.current?.lines(id, { features: fc.features.filter((f) => shownIn(it, f.properties)) })).catch(() => drawn.current.delete(id))
+      getJSON(it.line).then((fc) => world.current?.lines(id, { features: fc.features.filter((f) => shownIn(it, f.properties) && !sameAs(offRef.current[id], id, f.properties)) })).catch(() => drawn.current.delete(id))
     }
   }, [on])
   // the shapes of the areas that are switched on, largest kinds lowest
@@ -200,11 +226,11 @@ export default function TerrainPage() {
     const list = [...ITEMS].filter((i) => on[i.id] && i.shape).sort((a, b) => ORDER.indexOf(a.id) - ORDER.indexOf(b.id))
     Promise.all(list.map((it) => getJSON(it.shape.file).then((fc) => {
       const { kind, fill, approx, colour } = it.shape
-      const fs = fc.features.filter((f) => (!kind || f.properties.kind === kind) && (kind || shownIn(it, f.properties, year)))
+      const fs = fc.features.filter((f) => (!kind || f.properties.kind === kind) && (kind || shownIn(it, f.properties, year)) && !sameAs(off[it.id], it.id, f.properties))
       return { fc: { features: fs }, fill: colours ? Math.max(0.02, fill * 2 * (style[it.id]?.fill ?? 0.5)) : 0.02, approx, colour: colour || ((p) => (it.colorBy && p[it.colorBy]) || it.color) }
     }).catch(() => null))).then((l) => { if (!old) world.current?.tints(l.filter(Boolean)) })
     return () => { old = true }
-  }, [on, year, colours, style])
+  }, [on, year, colours, style, off])
   useEffect(() => { world.current?.setHeights(heights) }, [heights])
   useEffect(() => { world.current?.setMode(mode) }, [mode])
   useEffect(() => {
@@ -232,8 +258,9 @@ export default function TerrainPage() {
   // a click: on a name, or on the land where a river or an area is drawn; on empty land it lets go
   pickRef.current = async (m, at) => {
     const turn = ++picking.current
+    if (lifted && (m ? !world.current?.onRaised(m) : !at || !world.current?.onRaised(at))) { setLifted(null); setCard(null); return } // a click elsewhere lets the state down
     if (!m && at) {
-      const got = await under(at, on, year).catch(() => null)
+      const got = await under(at, on, year, off).catch(() => null)
       if (turn !== picking.current) return
       if (got) {
         const p = got.f.properties, all = got.it.id === 'er' ? (await marksOf(got.it)).filter((x) => p.ers?.includes(`|${x.props.id}|`)) : (await marksOf(got.it)).filter((x) => idOf(x.props) === idOf(p) || x.props.name === p.name)
@@ -245,7 +272,28 @@ export default function TerrainPage() {
     setCard(m || null)
     if (m) { setView(null); if (isPhone()) setPanel(false) }
   }
+  // two clicks on a state lift it off the land; true when they did
+  dblRef.current = (at) => {
+    if (lifted && world.current?.onRaised(at)) return false
+    const turn = ++picking.current
+    if (at.lon < 67 || at.lon > 98 || at.lat < 5 || at.lat > 38) return false
+    stateAt(at).then(async (f) => {
+      if (turn !== picking.current || !f) return
+      const m = (await marksOf(ITEMS.find((i) => i.id === 'states')).catch(() => [])).find((x) => x.props.name === f.properties.name)
+      if (turn !== picking.current) return
+      setLifted(f); setCard(m || null); setView(null)
+      if (isPhone()) setPanel(false)
+    }).catch(() => {})
+    return true
+  }
+  useEffect(() => {
+    if (!lifted) return
+    const esc = (e) => { if (e.key === 'Escape') { setLifted(null); setCard(null) } }
+    window.addEventListener('keydown', esc)
+    return () => window.removeEventListener('keydown', esc)
+  }, [lifted])
   const goMark = (m) => {
+    if (lifted && !world.current?.onRaised(m)) setLifted(null)
     setCard(m); setView(null)
     if (isPhone()) setPanel(false)
     const turn = ++flying.current // only the last place asked for counts
@@ -264,7 +312,7 @@ export default function TerrainPage() {
   }
   const goView = (v) => {
     flying.current++
-    setCard(null); setView(v.home ? null : v)
+    setCard(null); setLifted(null); setView(v.home ? null : v)
     if (isPhone()) setPanel(false)
     go(v.home ? home() : v)
   }
@@ -337,13 +385,35 @@ export default function TerrainPage() {
               <div className="layers"><section className="layer-group">
                 <div className="t3-active__head"><h3>On the map</h3>{chosen.length > 0 && <button type="button" onClick={() => setOn((o) => ({ outline: o.outline }))}><Power />Turn all off</button>}</div>
                 {!chosen.length && <p className="t3-note">No layers are on. Choose some under Layers, and they appear here.</p>}
-                {chosen.map((it) => (
-                  <div key={it.id} className="t3-row" style={{ '--c': it.color }}>
-                    {iconOf(it) ? <span className="t3-act__sign"><Sign name={iconOf(it)} color="currentColor" size={13} /></span> : <i />}
-                    <b>{it.label}</b><small>{marks[it.id]?.length || ''}</small>
-                    <button type="button" onClick={() => setOn((o) => ({ ...o, [it.id]: false }))} aria-label={`Turn off ${it.label}`} title="Turn off"><Power /></button>
-                  </div>
-                ))}
+                {chosen.map((it) => {
+                  const rows = (marks[it.id] || []).filter((m) => shownIn(it, m.props, year)), h = off[it.id] || {}
+                  const gone = rows.filter((m) => h[m.key]).length, wide = !!open[it.id]
+                  return (
+                    <div key={it.id}>
+                      <div className="t3-row" style={{ '--c': it.color }}>
+                        <button type="button" className="t3-row__open" disabled={!rows.length} aria-expanded={wide} onClick={() => setOpen((o) => ({ ...o, [it.id]: !wide }))}>
+                          <span className="index__caret" aria-hidden>{rows.length ? (wide ? '▾' : '▸') : ''}</span>
+                          {iconOf(it) ? <span className="t3-act__sign"><Sign name={iconOf(it)} color="currentColor" size={13} /></span> : <i />}
+                          <b>{it.label}</b><small>{gone ? `${rows.length - gone}/${rows.length}` : rows.length || ''}</small>
+                        </button>
+                        {rows.length > 0 && <input type="checkbox" className={`group-switch${gone && gone < rows.length ? ' is-mixed' : ''}`} checked={!gone} aria-label={`Show every place of ${it.label}`} title={gone ? 'Show all' : 'Hide all'}
+                          onChange={() => setOff((o) => ({ ...o, [it.id]: gone ? {} : Object.fromEntries(rows.map((m) => [m.key, true])) }))} />}
+                        <button type="button" className="t3-row__off" onClick={() => setOn((o) => ({ ...o, [it.id]: false }))} aria-label={`Turn off ${it.label}`} title="Turn off"><Power /></button>
+                      </div>
+                      {wide && inGroups(rows).map(([k, ms]) => (
+                        <div key={k} className="index__group">
+                          {k && <h4>{k}</h4>}
+                          {ms.map((m, i) => (
+                            <div key={i} className={`index__row${h[m.key] ? ' is-off' : ''}`}>
+                              <input type="checkbox" checked={!h[m.key]} aria-label={`Show ${m.props.name}`} onChange={(e) => { const hide = !e.target.checked; if (hide && card?.key === m.key) setCard(null); setOff((o) => ({ ...o, [it.id]: { ...o[it.id], [m.key]: hide } })) }} />
+                              <button type="button" className="index__name" onClick={() => goMark(m)}>{m.props.name}</button>
+                            </div>
+                          ))}
+                        </div>
+                      ))}
+                    </div>
+                  )
+                })}
               </section></div>
             ) : tab === 'settings' ? (
               <div className="layers">
@@ -369,9 +439,15 @@ export default function TerrainPage() {
               </div>
             ) : (
               <div className="layers">
-                {GROUPS.map((g) => (
+                {GROUPS.map((g) => {
+                  const n = g.items.filter((it) => on[it.id]).length, all = n === g.items.length
+                  return (
                   <section key={g.group} className="layer-group">
-                    <h3>{g.group}</h3>
+                    <div className="layer-group__head">
+                      <h3>{g.group}</h3>
+                      <input type="checkbox" className={`group-switch${n && !all ? ' is-mixed' : ''}`} checked={all} aria-label={`Show all ${g.group}`} title={all ? 'Hide all' : 'Show all'}
+                        onChange={() => setOn((o) => ({ ...o, ...Object.fromEntries(g.items.map((it) => [it.id, !all])) }))} />
+                    </div>
                     {g.items.map((it) => (
                       <label key={it.id} className="layer">
                         <input type="checkbox" checked={!!on[it.id]} onChange={(e) => setOn((o) => ({ ...o, [it.id]: e.target.checked }))} />
@@ -382,14 +458,15 @@ export default function TerrainPage() {
                       </label>
                     ))}
                   </section>
-                ))}
+                  )
+                })}
               </div>
             )}
           </>
         )}
         <p className="t3-credit">
           Heights: <a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noreferrer">Terrain Tiles</a> (Mapzen, AWS). Colour:{' '}
-          <a href="https://esa-worldcover.org" target="_blank" rel="noreferrer">© ESA WorldCover</a> project, contains modified Copernicus Sentinel data (2021), CC BY 4.0. Natural regions: Natural Earth and <a href="https://ecoregions.appspot.com" target="_blank" rel="noreferrer">RESOLVE Ecoregions 2017</a>, CC BY 4.0. Other borders and places: as on the India map.
+          <a href="https://esa-worldcover.org" target="_blank" rel="noreferrer">© ESA WorldCover</a> project, contains modified Copernicus Sentinel data (2021), CC BY 4.0. Natural regions: Natural Earth and <a href="https://ecoregions.appspot.com" target="_blank" rel="noreferrer">RESOLVE Ecoregions 2017</a>, CC BY 4.0. Some marker models: <a href="https://polyfork.dev" target="_blank" rel="noreferrer">Polyfork</a>, <a href="/data/terrain/models/CREDITS.md" target="_blank" rel="noreferrer">CC BY 4.0, changed</a>, and Poly Haven. Other borders and places: as on the India map.
         </p>
       </aside>
       <button className="panel-toggle" onClick={() => setPanel((o) => !o)} aria-label="Toggle panel" aria-expanded={panel} aria-controls="t3-browser">{panel ? '‹' : '›'}</button>
@@ -420,7 +497,7 @@ export default function TerrainPage() {
         <div className="info">
           <SheetGrip label="Place details" peek={104} />
           <div className="info__bar"><span className="info__kind" style={{ color: card?.color || 'var(--accent-2)' }}>{card ? (card.state ? 'State / UT' : card.label) : 'View'}</span>
-            <button className="info__x" onClick={() => { setCard(null); setView(null) }} aria-label="Close">×</button></div>
+            <button className="info__x" onClick={() => { if (card?.state) setLifted(null); setCard(null); setView(null) }} aria-label="Close">×</button></div>
           <h2>{card ? card.props.name : view.name}</h2>
           {view && !card ? <p className="t3-note">{view.note}</p> : (
             <>

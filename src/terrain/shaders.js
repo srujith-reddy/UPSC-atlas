@@ -51,13 +51,16 @@ float pixelKm(float far, vec3 dir){ return far*uPix/sqrt(clamp(abs(dir.y)*1.15, 
 
 export const LAND_VERT = /* glsl */`
 attribute float aH;
-uniform float uSize, uWy0, uEx2;
+uniform float uSize, uWy0, uEx2, uLift;
 varying vec2 vUv; varying vec3 vP; varying float vH;
 void main(){
   vUv = position.xz;
   float s = cosh(3.14159265*(1.-2.*(uWy0+position.z*uSize/40075.017)));
   vH = aH;
   vec3 p = vec3(position.x*uSize, aH*s*uEx2, position.z*uSize);
+  #ifdef CAP
+  p.y += uLift;
+  #endif
   vP = (modelMatrix*vec4(p, 1.)).xyz;
   gl_Position = projectionMatrix*modelViewMatrix*vec4(p, 1.);
 }`
@@ -67,13 +70,16 @@ precision highp float;
 varying vec2 vUv; varying vec3 vP; varying float vH;
 uniform sampler2D uImg, uSlope, uLines, uTint, uEdge, uGlow, uMore, uGrain, uIndia;
 uniform vec3 uShowMore, uImgAt; uniform vec4 uBox; uniform vec3 uShow; uniform vec2 uKm;
-uniform float uBoost, uSize, uFocus, uRim, uPick;
+uniform float uBoost, uSize, uFocus, uRim, uPick, uRaise; // uRaise: 0 to 1 while a state is lifted off the land (CAP: its top)
 uniform vec3 uPickColour; // uPick: 0 nothing is picked, 1 something is, and all else steps back
 ${AIR}
 ${LINES}
 float bump(vec2 p){ return texture2D(uGrain, p).b; }
 float dec(float v){ v = (v*255.-127.5)/127.; return v*abs(v)*2.5; }
 void main(){
+  #ifdef CAP
+  if (texture2D(uGlow, vUv).a < .5) discard;
+  #endif
   vec3 base = texture2D(uImg, uImgAt.xy+vUv*uImgAt.z).rgb;
   vec4 sl = texture2D(uSlope, vUv); vec2 slope = vec2(dec(sl.x), dec(sl.y));
   vec3 eye = cameraPosition; float far = distance(eye, vP);
@@ -135,11 +141,11 @@ void main(){
   vec2 rim = vec2(0.); vec3 own = vec3(0.);
   if (tint.a > .012) {
     own = tint.rgb/tint.a;
-    base = mix(base, own, (1.-.75*uPick)*min(tint.a/1.8, .8)*mix(.9, .62, high)*mix(1., mix(.3, 1., smoothstep(15., 220., far)), step(tint.a, .7)));
+    base = mix(base, mix(own*own, own, .45)*(.42+2.9*dot(base, vec3(.3,.59,.11)))+own*.08, (1.-.75*uPick)*min(tint.a*1.25, .86)*mix(1., .85, high)*mix(1., mix(.3, 1., smoothstep(15., 220., far)), step(tint.a, .7)));
     vec2 v = texture2D(uEdge, vUv).rg;
     rim.x = stroke(v.r, mix(3.6, 2., high), k/uRim, 1.);
     float g = v.g <= .003 ? 0. : clamp(1.-kmFrom(v.g)*uRim/(k*mix(9., 6., high)), 0., 1.);
-    rim.y = g*g*mix(.36, .34, high);
+    rim.y = g*g*mix(.62, .55, high);
   }
 
   // seen from far away the relief is drawn stronger, or the mountains would vanish
@@ -152,13 +158,13 @@ void main(){
     vec2 w = (texture2D(uGrain, k*.35).rg-.5)*.10*(1.-smoothstep(20., 400., far));
     vec3 wn = normalize(vec3(w.x, 1., w.y)), r = reflect(d, wn); r.y = abs(r.y);
     float f = .02+.6*pow(1.-max(dot(-d, wn), 0.), 5.);
-    lit = mix(lit, mix(base*1.05, skyColour(r), f*.8)+vec3(1.,.85,.6)*pow(max(dot(r, uSun), 0.), 90.)*.35, water);
+    lit = mix(lit, mix(base*1.05, skyColour(r), f*.8)+vec3(.8,.9,1.)*pow(max(dot(r, uSun), 0.), 90.)*.12, water);
   }
 
   float quiet = 1.-.62*uPick;
   vec4 pick = uPick > 0. ? texture2D(uGlow, vUv) : vec4(0.);
   lit *= 1.-.34*uPick*(1.-pick.g);
-  lit = mix(lit, own*1.15, max(rim.x*.92, rim.y)*quiet);
+  lit = mix(lit, own*1.15, max(rim.x*.92, rim.y)*quiet)+own*(rim.y*.16+rim.x*.10)*quiet; // and a trace of light
 
   vec4 l = texture2D(uLines, vUv);
   float s1 = stroke(l.g, mix(1.7, 1.05, high), k, 1.)*uShow.y, s0 = stroke(l.g, mix(4.2, 2.4, high), k, 1.6)*uShow.y;
@@ -184,6 +190,17 @@ void main(){
     lit = mix(lit, mix(uPickColour, vec3(1.), .72)*1.1, (1.-smoothstep(1.1, 2.2, px))*uPick);
   }
 
+  if (uRaise > 0.) {
+    vec4 up = texture2D(uGlow, vUv); float ed = up.b <= .003 ? 99. : kmFrom(up.b)*uRim/k;
+    #ifdef CAP
+    lit *= 1.+.10*uRaise;
+    lit = mix(lit, vec3(.86,.94,1.), (1.-smoothstep(1., 2.4, ed))*.9*uRaise);
+    #else
+    lit = mix(lit, vec3(dot(lit, vec3(.3,.59,.11))), .45*uRaise)*(1.-.58*uRaise); // all else steps back
+    lit *= 1.-.55*uRaise*pow(clamp(1.-ed/26., 0., 1.), 1.5); // its shadow
+    #endif
+  }
+
   lit = haze(lit, eye, vP);
   // the land melts into the haze where the picture ends
   vec2 e = min(q, 1.-q); float edge = smoothstep(.0, .13, min(e.x, e.y));
@@ -197,11 +214,11 @@ void main(){
 export const GHOST_FRAG = /* glsl */`
 precision highp float;
 varying vec2 vUv; varying vec3 vP; varying float vH;
-uniform sampler2D uLines; uniform vec3 uShow; uniform float uSize, uPix;
+uniform sampler2D uLines; uniform vec3 uShow; uniform float uSize, uPix, uRaise;
 ${LINES}
 void main(){
   vec3 v = vP-cameraPosition; float far = length(v), k = pixelKm(far, v/far), r = texture2D(uLines, vUv).r;
-  float o1 = stroke(r, 2.2, k, 1.), o0 = stroke(r, 5.5, k, 2.), a = max(o1*.5, o0*.25)*uShow.x*smoothstep(-.02, .0, vH);
+  float o1 = stroke(r, 2.2, k, 1.), o0 = stroke(r, 5.5, k, 2.), a = max(o1*.5, o0*.25)*uShow.x*smoothstep(-.02, .0, vH)*(1.-uRaise);
   if (a < .02) discard;
   gl_FragColor = vec4(mix(vec3(.01,.04,.10), vec3(.15,.58,1.), o1/max(o1+.4*o0*(1.-o1), .001)), a);
   #include <colorspace_fragment>

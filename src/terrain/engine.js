@@ -3,7 +3,8 @@ import { BOX, stretch, toX, toZ, wxToLon, wyToLat, xToWx, zToWy } from './geo.js
 import { LAND_FRAG, LAND_VERT, SKY_FRAG, SKY_VERT } from './shaders.js'
 import { makeLines, REACH } from './lines.js'
 import { makeTiles } from './tiles.js'
-import { makeModels } from './models.js'
+import { makeModels, topOf } from './models.js'
+import { makeRaise } from './raise.js'
 
 // The 3D terrain: a camera that moves freely over the land, and names pinned to places.
 // Moving: drag slides the land under the pointer; the right button (or Ctrl) turns the view round the spot under it;
@@ -14,7 +15,7 @@ const turnBy = (a, b) => ((b - a + Math.PI * 3) % (Math.PI * 2)) - Math.PI // th
 const DOWN = -Math.PI / 2 + 0.02, SKYWARD = 1.0
 const TOP = 5000 // km
 
-export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, onLost }) {
+export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, onDouble, onLost }) {
   const small = Math.min(window.innerWidth, window.innerHeight) < 560
   const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' })
@@ -36,7 +37,7 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
   const material = new THREE.ShaderMaterial({
     vertexShader: LAND_VERT, fragmentShader: LAND_FRAG,
     uniforms: { ...air, uEx2: air.uEx, uBoost: { value: 1 }, uFocus: { value: 1 }, uGrain: { value: grain }, uIndia: { value: india },
-      uBox: { value: new THREE.Vector4(BOX.x0, BOX.z0, BOX.x1, BOX.z1) }, uShow: { value: new THREE.Vector3(1, 1, 0) }, uShowMore: { value: new THREE.Vector3() }, uKeep: { value: REACH / (small ? 192 : 256) }, uPick: { value: 0 }, uPickColour: { value: new THREE.Color('#fff') }, uRim: { value: small ? 1.5 : 2 } },
+      uBox: { value: new THREE.Vector4(BOX.x0, BOX.z0, BOX.x1, BOX.z1) }, uShow: { value: new THREE.Vector3(1, 1, 0) }, uShowMore: { value: new THREE.Vector3() }, uKeep: { value: REACH / (small ? 192 : 256) }, uPick: { value: 0 }, uRaise: { value: 0 }, uLift: { value: 0 }, uPickColour: { value: new THREE.Color('#fff') }, uRim: { value: small ? 1.5 : 2 } },
   })
   const sky = new THREE.Mesh(new THREE.SphereGeometry(1, 48, 32), new THREE.ShaderMaterial({ vertexShader: SKY_VERT, fragmentShader: SKY_FRAG, uniforms: air, side: THREE.BackSide, depthWrite: false }))
   sky.frustumCulled = false
@@ -48,6 +49,10 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
   const lines = makeLines(small)
   const tiles = makeTiles({ scene, material, lines, small, renderer, onChange: () => { dirty = true }, onError: () => onLoading?.({ failed: true }) })
 
+  const raise = makeRaise(scene, { uEx: air.uEx, uLift: material.uniforms.uLift }, sun, (x, z) => tiles.ground(x, z))
+  let raised = 0, raisedName = null, settled = -1, settledAt = 0 // raised: 1 while a state is lifted off the land
+  // so much higher is it drawn; less as the eye comes near
+  const liftNow = () => { const s = material.uniforms.uRaise.value; return s * s * (3 - 2 * s) * Math.min(Math.max(0.05, camera.position.y - floor(camera.position.x, camera.position.z)) * 0.034, raise.span * 0.09) }
   // ---- the eye
   const eye = { x: toX(79.5), y: 2600, z: toZ(4), yaw: 0, pitch: -1.05 }
   let ex = 1.5, tallness = 1.5 // heights drawn this many times larger
@@ -90,9 +95,10 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
   // the point of the ground under a point of the screen, or null for the sky
   const ray = new THREE.Vector3()
   const aim = (px, py) => ray.set((px / W) * 2 - 1, 1 - (py / H) * 2, 0.5).unproject(camera).sub(camera.position).normalize()
-  function hit(px, py) {
+  function hit(px, py, lifted) {
     aim(px, py)
-    const o = camera.position, top = 9 * 1.25 * ex
+    const lift = lifted ? material.uniforms.uLift.value : 0, floor = (x, z) => tiles.ground(x, z) * ex + (lift && raise.inside(x, z) ? lift : 0)
+    const o = camera.position, top = 9 * 1.25 * ex + lift
     let t = 0
     if (o.y > top) { if (ray.y > -0.001) return null; t = (o.y - top) / -ray.y }
     let last = t
@@ -187,11 +193,16 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
     }
     grab.x = x; grab.y = y
   }
-  let touchy = false
+  let touchy = false, tapped = null
   const up = (e) => {
     if (!touches.delete(e.pointerId)) return
     touchy = e.pointerType === 'touch'
-    if (press && performance.now() - press[2] < 400) pick(press[0], press[1])
+    if (press && performance.now() - press[2] < 400) {
+      const now = performance.now(), twice = tapped && now - tapped[2] < 380 && Math.hypot(press[0] - tapped[0], press[1] - tapped[1]) < (touchy ? 28 : 8)
+      tapped = twice ? null : [press[0], press[1], now]
+      if (twice) double(press[0], press[1])
+      else pick(press[0], press[1])
+    }
     else if (grab?.kind === 'move' && performance.now() - grab.t < 60 && !calm) glide = grab.v.clone()
     press = null; grab = null; two = null
     if (touches.size === 1) { const [id, [x, y]] = [...touches][0]; startOne(id, x, y) }
@@ -204,7 +215,8 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
     zoomLeft = clamp(zoomLeft + step, -1.4, 1.4)
     dirty = true
   }
-  const dbl = (e) => { const p = hit(...at(e)); if (p) goTo({ x: p.x, z: p.z, far: Math.max(3, camera.position.distanceTo(p) * 0.4), yaw: eye.yaw, pitch: Math.min(eye.pitch, -0.35) }) }
+  // twice on a state lifts it; anywhere else, or on the lifted one, it goes nearer
+  const double = (x, y) => { const p = hit(x, y, true); if (p && !onDouble?.(spot(p))) goTo({ x: p.x, z: p.z, far: Math.max(3, camera.position.distanceTo(p) * 0.4), yaw: eye.yaw, pitch: Math.min(eye.pitch, -0.35) }) }
   const menu = (e) => e.preventDefault()
   const FLY = { KeyW: 'f', ArrowUp: 'f', KeyS: 'b', ArrowDown: 'b', KeyA: 'l', KeyD: 'r', ArrowLeft: 'tl', ArrowRight: 'tr', KeyE: 'u', PageUp: 'u', KeyQ: 'd', PageDown: 'd', KeyR: 'pu', KeyF: 'pd' }
   const typing = (t) => t?.closest?.('input, textarea, select, [contenteditable], [role="dialog"]')
@@ -318,11 +330,16 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
   // ---- names
   let marks = [], shown = [], rest = [], turn = 0, chosen = null, lastNames = 0
   const pool = [], most = small ? 36 : 110
-  let TALL = 38 // px, the height of a model; smaller from high up
-  const models = makeModels(400)
+  let TALL = 58 // px, the size of a model's picture; smaller from high up
+  const tall = (m) => TALL * topOf(m) * (m.key === chosen ? 1.5 : 1)
+  const models = makeModels(400, () => { dirty = true })
   const v3 = new THREE.Vector3()
+  // which places are on the lifted state; the others step back
+  const sideMarks = () => { for (const m of marks) { m.up = !!raised && (m.state ? m.props.name === raisedName : raise.inside(m.x, m.z)); m.out = !!raised && !m.up } }
+  const heightOf = (m) => floor(m.x, m.z) + 0.02 * ex + (m.up ? material.uniforms.uLift.value : 0)
   function setMarks(list) {
     marks = list.map((m) => ({ ...m, x: toX(m.lon), z: toZ(m.lat) }))
+    sideMarks()
     lastNames = 0
     dirty = true
   }
@@ -339,7 +356,7 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
       const d = Math.hypot(m.x - eye.x, eye.y, m.z - eye.z)
       // every place of a layer that is on is there at every distance; from low down, those beyond the haze are left out
       if (d > (m.state || m.layer === 'rivers' ? m.reach : Math.max(m.reach, 700 + eye.y * 14)) && m.key !== chosen) continue
-      m.y = floor(m.x, m.z) + 0.02 * ex
+      m.y = heightOf(m)
       v3.set(m.x, m.y, m.z).project(camera)
       if (v3.z > 1 || Math.abs(v3.x) > 1.02 || Math.abs(v3.y) > 1.02) continue
       m.sx = (v3.x * 0.5 + 0.5) * W; m.sy = (0.5 - v3.y * 0.5) * H
@@ -352,7 +369,7 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
     for (const [, m] of cand) {
       if (out.length >= most) break
       if (m.mute && m.key !== chosen) continue
-      const w = m.name.length * (m.area ? 7.8 : 6.4) + (m.area ? (m.icon ? 26 : 10) : 34 + (m.sub ? m.sub.length * 6 : 0)), h = m.area ? 18 : 28 + TALL, x0 = m.sx - w / 2, y0 = m.sy - (m.area ? h / 2 : h)
+      const w = m.name.length * (m.area ? 7.8 : 6.4) + (m.area ? (m.icon ? 26 : 10) : 34 + (m.sub ? m.sub.length * 6 : 0)), h = m.area ? 18 : 28 + tall(m), x0 = m.sx - w / 2, y0 = m.sy - (m.area ? h / 2 : h)
       if (m.key !== chosen && taken.some((b) => x0 < b[2] && x0 + w > b[0] && y0 < b[3] && y0 + h > b[1])) continue
       if (m.key !== chosen && hidden(m)) continue
       taken.push([x0 - 3, y0 - 2, x0 + w + 3, y0 + h + 2])
@@ -378,7 +395,7 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
       el.replaceChildren(...(pic ? [pic] : []), m.name)
       if (m.sub) el.appendChild(Object.assign(document.createElement('small'), { textContent: m.sub }))
     }
-    for (const m of out) m.el.classList.toggle('is-on', m.key === chosen)
+    for (const m of out) { m.el.classList.toggle('is-on', m.key === chosen); m.el.classList.toggle('is-out', !!m.out) }
     shown = out
   }
   function placeNames() {
@@ -393,9 +410,10 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
         if (a > Math.PI / 2) a -= Math.PI; else if (a < -Math.PI / 2) a += Math.PI
         along = ` rotate(${a.toFixed(3)}rad)`
       }
-      m.el.style.transform = v3.z > 1 ? 'translate(-999px,-999px)' : `translate(${m.sx.toFixed(1)}px,${m.sy.toFixed(1)}px) translate(-50%,${m.area ? '-50%' : `calc(-100% - ${(m.key === chosen ? TALL * 1.5 : TALL).toFixed(1)}px)`})${along}`
+      m.el.style.transform = v3.z > 1 ? 'translate(-999px,-999px)' : `translate(${m.sx.toFixed(1)}px,${m.sy.toFixed(1)}px) translate(-50%,${m.area ? '-50%' : `calc(-100% - ${tall(m).toFixed(1)}px)`})${along}`
     }
   }
+  const spot = (p) => ({ lon: wxToLon(xToWx(p.x)), lat: wyToLat(zToWy(p.z)), far: camera.position.distanceTo(p), km: (camera.position.distanceTo(p) * air.uPix.value * (small || touchy ? 22 : 11)) / stretch(p.z) })
   let picked = 0 // 1 while something is picked; the light fades in and out
   function pick(x, y) {
     let best = null, near = 1e9
@@ -403,7 +421,7 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
       if (m.state) continue
       // the name's own plate, or the small model under it
       const box = (cx, cy, w, h) => Math.hypot(Math.max(0, Math.abs(x - cx) - w), Math.max(0, Math.abs(y - cy) - h))
-      const d = m.area ? box(m.sx, m.sy, m.name.length * 3.6 + (m.icon ? 12 : 2), 8) : Math.min(box(m.sx, m.sy - 13 - TALL, m.name.length * 3.4 + 14, 12), box(m.sx, m.sy - TALL / 2, TALL * 0.3, TALL / 2))
+      const d = m.area ? box(m.sx, m.sy, m.name.length * 3.6 + (m.icon ? 12 : 2), 8) : Math.min(box(m.sx, m.sy - 13 - tall(m), m.name.length * 3.4 + 14, 12), box(m.sx, m.sy - tall(m) / 2, TALL * 0.32, tall(m) / 2))
       const far = d + Math.abs(x - m.sx) * 0.01
       if (d < (m.area ? (small || touchy ? 6 : 2) : 7) && far < near) { near = far; best = m }
     }
@@ -416,8 +434,8 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
         if (d < near) { near = d; best = m }
       }
     }
-    const p = best ? null : hit(x, y) // not on a name: the ground there, and how far off a finger may be
-    onPick?.(best, p && { lon: wxToLon(xToWx(p.x)), lat: wyToLat(zToWy(p.z)), far: camera.position.distanceTo(p), km: (camera.position.distanceTo(p) * air.uPix.value * (small || touchy ? 22 : 11)) / stretch(p.z) })
+    const p = best ? null : hit(x, y, true) // not on a name: the ground there, and how far off a finger may be
+    onPick?.(best, p && spot(p))
   }
 
   // ---- frames
@@ -458,17 +476,28 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
       dirty = true
       if (!u.value) lines.setGlow(null)
     }
+    const r = material.uniforms.uRaise
+    if (r.value !== raised) {
+      r.value = calm ? raised : clamp(r.value + Math.sign(raised - r.value) * dt * 2.6, 0, 1)
+      dirty = true
+      if (!r.value) { raise.set(null); lines.setRaise(null) }
+    }
+    if (r.value) {
+      const l = liftNow()
+      if (l !== material.uniforms.uLift.value) { material.uniforms.uLift.value = l; dirty = true }
+      if (settled !== tiles.arrived && now - settledAt > 300) { settled = tiles.arrived; settledAt = now; raise.settle(); dirty = true }
+    }
     if (!dirty && !pending && sharp === full) return
     if (dirty || now - told > 250) pending = tiles.update(camera, H, ex, 1, flight && flight.t < 0.9 ? aheadOf(flight) : null)
     const moving = now - movedAt < 260, ratio = moving ? quick : full
     if (ratio !== sharp) { sharp = ratio; renderer.setPixelRatio(sharp); dirty = true }
     if (dirty) {
       dirty = tiles.late
-      TALL = (small ? 32 : 38) * (1 - 0.32 * THREE.MathUtils.smoothstep(eye.y, 350, 2200))
+      TALL = (small ? 50 : 64) * (1 - (small ? 0.24 : 0.14) * THREE.MathUtils.smoothstep(eye.y, 350, 2200))
       if (now - lastNames > 140) { chooseNames(); lastNames = now } else later()
       renderer.render(scene, camera)
-      for (const m of shown) m.y = floor(m.x, m.z) + 0.02 * ex
-      models.draw(renderer, camera, shown, chosen, TALL, H, rest, TALL * 0.55)
+      for (const m of shown) m.y = heightOf(m)
+      models.draw(renderer, camera, shown, chosen, TALL, W, H, rest, TALL * 0.68)
       placeNames()
       // a slow device moves with a softer picture rather than a jerky one
       if (moving && ++frames > 20) slow = slow * 0.95 + (real > 0.0215 && real < 0.4 ? 0.05 : 0)
@@ -490,7 +519,6 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
   canvas.addEventListener('pointerup', up)
   canvas.addEventListener('pointercancel', up)
   canvas.addEventListener('wheel', wheel, { passive: false })
-  canvas.addEventListener('dblclick', dbl)
   canvas.addEventListener('contextmenu', menu)
   canvas.addEventListener('webglcontextlost', lost)
   window.addEventListener('keydown', kd)
@@ -525,6 +553,16 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
       if (features) { lines.setGlow(features); material.uniforms.uPickColour.value.set(colour) }
       dirty = true
     },
+    // lifts a state off the land and dims the rest; null lets it down
+    raise(features, name) {
+      raised = features ? 1 : 0
+      raisedName = name
+      if (features) { material.uniforms.uRaise.value = calm ? 1 : 0; raise.set(features); lines.setRaise(features); settled = -1 }
+      sideMarks()
+      lastNames = 0
+      dirty = true
+    },
+    onRaised(at) { return !!raised && raise.inside(toX(at.lon), toZ(at.lat)) },
     choose(key) { chosen = key; layer.classList.toggle('has-pick', !!key); lastNames = 0; dirty = true },
     show({ outline, states, rivers, waterways, 'ref-tropic': tropic, 'ref-meridian': meridian }) { material.uniforms.uShowMore.value.set(waterways ? 1 : 0, tropic ? 1 : 0, meridian ? 1 : 0); material.uniforms.uShow.value.set(outline ? 1 : 0, states ? 1 : 0, rivers ? 1 : 0); dirty = true },
     lines(name, fc) {
@@ -548,7 +586,7 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
     // for tests: is a place on the screen, and not behind the land?
     probe(lon, lat) {
       const m = { x: toX(lon), z: toZ(lat) }
-      m.y = floor(m.x, m.z) + 0.02 * ex
+      m.y = floor(m.x, m.z) + 0.02 * ex + (raised && raise.inside(m.x, m.z) ? material.uniforms.uLift.value : 0)
       v3.set(m.x, m.y, m.z).project(camera)
       return { sx: (v3.x * 0.5 + 0.5), sy: 0.5 - v3.y * 0.5, front: v3.z < 1, hidden: hidden(m), far: Math.hypot(m.x - eye.x, m.y - eye.y, m.z - eye.z), flying: !!flight, pending }
     },
@@ -557,8 +595,9 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
       stopped = true
       clearTimeout(laterId)
       ro.disconnect()
-      for (const [n, f] of [['pointerdown', down], ['pointermove', drag], ['pointerup', up], ['pointercancel', up], ['wheel', wheel], ['dblclick', dbl], ['contextmenu', menu], ['webglcontextlost', lost]]) canvas.removeEventListener(n, f)
+      for (const [n, f] of [['pointerdown', down], ['pointermove', drag], ['pointerup', up], ['pointercancel', up], ['wheel', wheel], ['contextmenu', menu], ['webglcontextlost', lost]]) canvas.removeEventListener(n, f)
       window.removeEventListener('keydown', kd); window.removeEventListener('keyup', ku); window.removeEventListener('blur', blur)
+      raise.dispose()
       tiles.dispose()
       grain.dispose(); india.dispose(); material.dispose(); sky.geometry.dispose(); sky.material.dispose()
       models.dispose()

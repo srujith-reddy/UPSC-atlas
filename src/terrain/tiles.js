@@ -97,7 +97,7 @@ export function makeTiles({ scene, material, lines, small, renderer, onChange, o
   const none = new THREE.DataTexture(new Uint8Array(4), 1, 1)
   none.needsUpdate = true
   const stale = (t) => t.painted !== lines.version || t.tinted !== lines.tintVersion
-  const glow = (t) => { t.lit = lines.glowVersion; lay(t.mesh.material.uniforms.uGlow, lines.paintGlow(t.z, t.x, t.y)) }
+  const glow = (t) => { t.lit = lines.glowVersion; const g = lines.paintGlow(t.z, t.x, t.y); t.up = !!g?.up; lay(t.mesh.material.uniforms.uGlow, g?.px) }
   const paint = (t) => {
     const u = t.mesh.material.uniforms
     if (t.painted !== lines.version) { t.painted = lines.version; const l = lines.paint(t.z, t.x, t.y); lay(u.uLines, l?.px); lay(u.uMore, lines.paintMore(t.z, t.x, t.y)); t.edged = !!l?.outline }
@@ -163,6 +163,12 @@ export function makeTiles({ scene, material, lines, small, renderer, onChange, o
       t.ghost.frustumCulled = t.ghost.visible = t.ghost.matrixAutoUpdate = false
       t.ghost.updateMatrix()
       scene.add(t.ghost)
+      // the top of a state that is lifted off the land
+      t.cap = new THREE.Mesh(g, new THREE.ShaderMaterial({ defines: { CAP: 1 }, vertexShader: material.vertexShader, fragmentShader: material.fragmentShader, uniforms: m.uniforms }))
+      t.cap.position.copy(t.mesh.position)
+      t.cap.frustumCulled = t.cap.visible = t.cap.matrixAutoUpdate = false
+      t.cap.updateMatrix()
+      scene.add(t.cap)
       const s = Math.max(stretch(t.z0), stretch(t.z0 + t.size)) / 1000
       Object.assign(t, { half: d.half, min: d.min * s, max: d.max * s, sea: d.max < 0.5, state: 'ready' })
       paint(t)
@@ -191,7 +197,8 @@ export function makeTiles({ scene, material, lines, small, renderer, onChange, o
       u.uSlope.value.dispose()
       for (const k of ['uLines', 'uTint', 'uEdge', 'uGlow', 'uMore']) if (u[k].value !== none) u[k].value.dispose()
       t.mesh.material.dispose()
-      scene.remove(t.ghost)
+      scene.remove(t.ghost, t.cap)
+      t.cap.material.dispose()
       t.ghost.geometry.deleteAttribute('position')
       t.ghost.geometry.setIndex(null)
       t.ghost.geometry.dispose()
@@ -225,7 +232,7 @@ export function makeTiles({ scene, material, lines, small, renderer, onChange, o
       box.max.set(t.x0 + t.size, flat ? g * ex : t.max * ex + 0.1, t.z0 + t.size)
       return box
     }
-    for (const t of tiles.values()) if (t.mesh) t.mesh.visible = t.ghost.visible = false
+    for (const t of tiles.values()) if (t.mesh) t.mesh.visible = t.ghost.visible = t.cap.visible = false
     // Walks down the tree and returns the tiles that draw this square, or null when it can't be drawn whole yet.
     // Every level is asked for at once, not one after another: that saves a trip to the server per level.
     const visit = (t, cam, first, deepest) => {
@@ -275,6 +282,7 @@ export function makeTiles({ scene, material, lines, small, renderer, onChange, o
       t.mesh.visible = true
       t.ghost.visible = !!t.edged
       if (t.lit !== lines.glowVersion) glow(t) // everywhere at once
+      t.cap.visible = t.up
       if (stale(t)) { if (performance.now() - began < (ahead ? 3 : 6)) paint(t); else late++ }
     }
 

@@ -23,7 +23,7 @@ export const SHAPES = {
   lakes: { file: 'india/lakes.geojson', fill: 0.55, approx: () => false },
 }
 // The map opens as the satellite sees it: only lines and names. An area takes its colour once its layer is chosen
-const COLOUR = { ranges: '#a9683a' } // brown, as mountains are on a printed atlas
+const COLOUR = { ranges: '#c4722f' } // brown, as mountains are on a printed atlas
 const ON = []
 // neighbours never share a colour (six colours)
 const SIX = ['#f472b6', '#60a5fa', '#facc15', '#4ade80', '#a78bfa', '#fb923c']
@@ -40,19 +40,19 @@ export const BORDER = {
 }
 
 // What the 3D terrain can name: every place layer of the India atlas that has positions, in the atlas's own groups.
-export const GROUPS = [
-  { group: 'Lines', items: [
-    { id: 'outline', label: 'India’s boundary', color: '#38a8ff', line: 'india/outline.geojson', on: true },
-    { id: 'states', label: 'State / UT boundaries', color: '#e2e8f0', line: 'india/states.geojson', labels: 'india/state_labels.geojson', on: true },
-    { id: 'stateTint', label: 'Colour each state', color: '#a78bfa', on: false, shape: { file: 'india/states.geojson', fill: 0.34, approx: () => false, colour: (p) => STATE_COLOURS[p.name] || '#94a3b8' } },
-    { id: 'rivers', label: 'Rivers', color: '#60a5fa', line: 'india/rivers.geojson', labels: 'india/river_labels.geojson', on: true },
-  ] },
-  ...['Relief', 'Lowlands & coasts', 'Water', 'Protected areas', 'Protected flora & fauna', 'Energy', 'Minerals & ores', 'Agriculture', 'Transport', 'Art & culture', 'History', 'Reference lines'].map((name) => {
-    const g = INDIA_LAYERS.find((x) => x.group === name)
-    return { group: name, items: (g?.items || []).filter((it) => (it.pts || it.label_only || it.line) && it.id !== 'rivers')
-      .map((it) => ({ ...it, color: COLOUR[it.id] || it.color, on: ON.includes(it.id), shape: SHAPES[it.id] })) }
-  }).filter((g) => g.items.length),
-]
+// The order of groups and layers is the flat map's.
+const OWN = {
+  rivers: { id: 'rivers', label: 'Rivers', color: '#60a5fa', line: 'india/rivers.geojson', labels: 'india/river_labels.geojson', on: true },
+  states: { id: 'states', label: 'State / UT boundaries', color: '#e2e8f0', line: 'india/states.geojson', labels: 'india/state_labels.geojson', on: true },
+}
+const EXTRA = { Political: [
+  { id: 'stateTint', label: 'Colour each state', color: '#a78bfa', on: false, shape: { file: 'india/states.geojson', fill: 0.34, approx: () => false, colour: (p) => STATE_COLOURS[p.name] || '#94a3b8' } },
+  { id: 'outline', label: 'India’s boundary', color: '#38a8ff', line: 'india/outline.geojson', on: true },
+] }
+export const GROUPS = INDIA_LAYERS.map((g) => ({ group: g.group, items: [
+  ...g.items.filter((it) => OWN[it.id] || it.pts || it.label_only || it.line).map((it) => OWN[it.id] || { ...it, color: COLOUR[it.id] || it.color, on: ON.includes(it.id), shape: SHAPES[it.id] }),
+  ...(EXTRA[g.group] || []),
+] })).filter((g) => g.items.length)
 export const ITEMS = GROUPS.flatMap((g) => g.items)
 
 // from how far away a name takes part (km; a layer's markers always do), and which names win when space is short
@@ -72,6 +72,8 @@ export function viewOf(m, box) {
   const far = Math.min(3300, box ? Math.max(m.area ? 40 : near, span * 1.45) : near)
   return { lon, lat, far, yaw: 0, pitch: far > 500 ? -0.95 : m.area ? -0.65 : -0.42 }
 }
+// rivers and reserves are known by id in one file and by name in another
+export const sameAs = (off, layer, p) => !!off && (!!off[keyOf(layer, p)] || !!off[`${layer}:${p.name}`] || (layer === 'er' && !!p.ers && p.ers.split('|').filter(Boolean).every((id) => off[`er:${id}`])))
 export const keyOf = (layer, p) => `${layer}:${p.id ?? p.name}`
 
 export function toMark(it, f) {
