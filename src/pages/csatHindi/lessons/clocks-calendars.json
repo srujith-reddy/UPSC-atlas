@@ -37,7 +37,7 @@
  "100 = 7 × 14 + 2 → 2 odd days": "100 = 7 × 14 + 2 → 2 विषम दिन",
  "Mon → Tue → Wed": "सोम → मंगल → बुध",
  "Wednesday": "बुधवार",
- "Leap year rule": "लीप वर्ष का नियम",
+ "Leap year rule": "लीप वर्ष (अधिवर्ष) का नियम",
  "A year is a leap year if it divides by 4. Century years (1900, 2100) must divide by 400. So 2000 was a leap year, 2100 will not be.": "जो वर्ष 4 से विभाज्य हो वह लीप वर्ष है। शताब्दी वर्ष (1900, 2100) 400 से विभाज्य होने चाहिए। इसलिए 2000 लीप वर्ष था, 2100 नहीं होगा।",
  "Is 2100 a leap year?": "क्या 2100 लीप वर्ष है?",
  "No. It is a century year not divisible by 400.": "नहीं। यह शताब्दी वर्ष है और 400 से विभाज्य नहीं है।",

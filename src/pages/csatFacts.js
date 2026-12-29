@@ -833,7 +833,7 @@ export const FACTS = {
       use: 'L is the place from the left, and R the place from the right.',
       head: ['You want', 'Formula'],
       rows: [
-        ['Total', 'L + R − 1, for the same person'], ['Place from the other end', 'total − place + 1'], ['People between two (both from the left)', 'gap of the places − 1'],
+        ['Total in the row', 'L + R − 1, for the same person'], ['Place from the other end', 'total − place + 1'], ['People between two (both from the left)', 'gap of the places − 1'],
         ['A from the left, B from the right, not crossing', 'between = total − (L + R)'], ['A from the left, B from the right, crossing', 'between = L + R − total − 2'],
         ['Middle place of n (n odd)', '(n + 1) ÷ 2'],
       ],
@@ -938,7 +938,7 @@ export const FACTS = {
       head: ['Words', 'Means'],
       rows: [
         ['Mother’s or father’s brother', 'uncle'], ['Mother’s or father’s sister', 'aunt'], ['Father’s or mother’s father', 'grandfather'], ['Uncle’s or aunt’s child', 'cousin'], ['Brother’s or sister’s son', 'nephew'],
-        ['Brother’s or sister’s daughter', 'niece'], ['Son’s wife', 'daughter-in-law'], ['Daughter’s husband', 'son-in-law'], ['Husband’s or wife’s brother', 'brother-in-law'], ['Sister’s husband', 'brother-in-law'],
+        ['Brother’s or sister’s daughter', 'niece'], ['Son’s wife', 'daughter-in-law'], ['Daughter’s husband', 'son-in-law'], ['Husband’s or wife’s brother', 'brother-in-law'], ['Sister’s husband', 'also brother-in-law'],
         ['The only son of my father (a man speaks)', 'himself'], ['The only daughter of my mother (a woman speaks)', 'herself'], ['My father’s wife', 'my mother (if nothing else is said)'], ['The only child of my grandfather', 'my father or my mother'],
       ],
       eg: ['“He is the son of the only son of my father,” says a man. Who is he?', 'The only son of my father is the speaker. So it is his son.'],
