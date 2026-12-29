@@ -65,8 +65,8 @@ void main(){
 export const LAND_FRAG = /* glsl */`
 precision highp float;
 varying vec2 vUv; varying vec3 vP; varying float vH;
-uniform sampler2D uImg, uSlope, uLines, uTint, uEdge, uGlow, uGrain, uIndia;
-uniform vec3 uImgAt; uniform vec4 uBox; uniform vec3 uShow; uniform vec2 uKm;
+uniform sampler2D uImg, uSlope, uLines, uTint, uEdge, uGlow, uMore, uGrain, uIndia;
+uniform vec3 uShowMore, uImgAt; uniform vec4 uBox; uniform vec3 uShow; uniform vec2 uKm;
 uniform float uBoost, uSize, uFocus, uRim, uPick;
 uniform vec3 uPickColour; // uPick: 0 nothing is picked, 1 something is, and all else steps back
 ${AIR}
@@ -87,7 +87,7 @@ void main(){
 
   // richer than the raw satellite picture: stronger colour (least where it is already strong) and a little more contrast
   float grey = dot(base, vec3(.3,.59,.11)), strong = max(max(base.r, base.g), base.b)-min(min(base.r, base.g), base.b);
-  base = max(mix(vec3(grey), base, mix(1.5-.42*smoothstep(.05, .3, strong), .45, white)), 0.);
+  base = max(mix(vec3(grey), base, mix(1.34-.3*smoothstep(.05, .3, strong), .6, white)), 0.);
   // what the ground is made of, read from its colour, height and slope, and its texture as the eye comes near
   float near = 1.-smoothstep(10., 90., far), closer = 1.-smoothstep(2.5, 22., far), closest = 1.-smoothstep(.6, 6., far);
   vec2 rough = vec2(0.);
@@ -107,7 +107,7 @@ void main(){
     float beds = sin((vH*26.+g1*2.2)*6.2831)*.5+sin((vH*71.+g2*2.)*6.2831)*.3;
     base *= 1.+rock*(g*.55+beds*.13*closer)+forest*g*.75+sand*g*.22+field*g*.35+white*g*.08;
   }
-  base = mix(base, base*base*(3.-2.*base)*1.28, .38*(1.-white));
+  base = mix(base, base*base*(3.-2.*base)*1.32, .42*(1.-white));
 
   // ridges catch light, hollows and valley floors keep shade
   vec2 rise = (sl.ba-.5)*2.;
@@ -118,7 +118,7 @@ void main(){
   vec2 q = (vP.xz-uBox.xy)/(uBox.zw-uBox.xy);
   float india = texture2D(uIndia, q).r;
   base = mix(base, mix(vec3(dot(base, vec3(.3,.59,.11)))*vec3(.92,.98,1.08), base, .28)*.42, (1.-india)*uFocus*(1.-water));
-  base *= 1.+.22*india*uFocus;
+  base *= 1.+.3*india*uFocus;
   // the sea: deep ink far out, teal over the shallows and round India's coast
   float shoal = smoothstep(.03, .22, base.g), shelf = texture2D(uIndia, q).g;
   vec3 sea = mix(vec3(.004,.020,.044), vec3(.012,.085,.125), shelf*shelf*1.3);
@@ -141,7 +141,7 @@ void main(){
   // seen from far away the relief is drawn stronger, or the mountains would vanish
   vec3 n = normalize(vec3(-slope.x-rough.x, 1./(uEx*uBoost), -slope.y-rough.y));
   float sun = max(dot(n, uSun), 0.)/uSun.y;
-  vec3 lit = base*(vec3(.27,.34,.47)*(.55+.45*n.y)*relief+vec3(.98,.88,.72)*sun*mix(1., relief, .6));
+  vec3 lit = base*(vec3(.36,.37,.40)*(.55+.45*n.y)*relief+vec3(.95,.93,.89)*sun*mix(1., relief, .6));
 
   if (water > 0.) {
     vec3 d = normalize(vP-eye); vec2 k = uKm+vUv*uSize;
@@ -158,11 +158,17 @@ void main(){
 
   vec4 l = texture2D(uLines, vUv);
   float s1 = stroke(l.g, mix(1.7, 1.05, high), k, 1.)*uShow.y, s0 = stroke(l.g, mix(4.2, 2.4, high), k, 1.6)*uShow.y;
-  float r1 = max(stroke(l.b, mix(2.6, 1.3, high), k, 1.), stroke(l.a, 1.7, k, 1.)*(1.-smoothstep(260., 620., far)))*uShow.z;
+  float r1 = max(stroke(l.b, mix(2.6, 1.3, high), k, 1.), stroke(l.a, mix(1.7, .9, high), k, 1.)*mix(1., .7, high))*uShow.z;
   float o1 = stroke(l.r, mix(3.9, 2.1, high), k, 1.)*uShow.x, o0 = stroke(l.r, mix(8.5, 5., high), k, 2.4)*uShow.x;
-  lit = mix(lit, vec3(.05,.34,.92), r1*.95*quiet);
+  lit = mix(lit, vec3(.10,.36,.70), r1*.9*quiet);
   lit *= 1.-s0*.42*quiet; lit = mix(lit, vec3(.93,.95,.98), s1*.85*quiet);
   lit = mix(lit, vec3(.035,.018,.006), o0*.72); lit = mix(lit, vec3(1.,.56,.02), o1); // dark on both sides, so that it reads on snow
+  if (uShowMore.x+uShowMore.y+uShowMore.z > 0.) {
+    vec3 m = texture2D(uMore, vUv).rgb;
+    vec3 w = vec3(stroke(m.r, 3., k, 1.), stroke(m.g, 2.2, k, 1.), stroke(m.b, 2.2, k, 1.))*uShowMore*quiet;
+    lit *= 1.-.45*max(stroke(m.r, 6., k, 2.)*uShowMore.x, max(stroke(m.g, 5., k, 2.)*uShowMore.y, stroke(m.b, 5., k, 2.)*uShowMore.z));
+    lit = mix(mix(mix(lit, vec3(.86,.42,.97), w.r), vec3(.97,.50,.03), w.g), vec3(.93,.17,.17), w.b);
+  }
   if (uPick > 0.) { // a bright core, and light that spreads over the land on both sides
     float px = pick.r <= .003 ? 99. : kmFrom(pick.r)*uRim/k, halo = pow(clamp(1.-px/13., 0., 1.), 2.2);
     lit = mix(lit, lit*1.12+uPickColour*.10, pick.g*uPick);

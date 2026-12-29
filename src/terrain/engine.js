@@ -20,7 +20,7 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' })
   // while the view moves the picture may be a little softer, to stay smooth; at rest it is drawn at full sharpness
   const full = Math.min(window.devicePixelRatio || 1, 2)
-  let quick = Math.min(full, small ? 1.4 : 1.5), sharp = full, movedAt = 0
+  let quick = Math.min(full, small ? 1.25 : 1.1), sharp = full, movedAt = 0
   const scene = new THREE.Scene()
   const camera = new THREE.PerspectiveCamera(48, 1, 0.1, 9000)
   camera.rotation.order = 'YXZ'
@@ -36,7 +36,7 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
   const material = new THREE.ShaderMaterial({
     vertexShader: LAND_VERT, fragmentShader: LAND_FRAG,
     uniforms: { ...air, uEx2: air.uEx, uBoost: { value: 1 }, uFocus: { value: 1 }, uGrain: { value: grain }, uIndia: { value: india },
-      uBox: { value: new THREE.Vector4(BOX.x0, BOX.z0, BOX.x1, BOX.z1) }, uShow: { value: new THREE.Vector3(1, 1, 0) }, uKeep: { value: REACH / (small ? 192 : 256) }, uPick: { value: 0 }, uPickColour: { value: new THREE.Color('#fff') }, uRim: { value: small ? 1.5 : 2 } },
+      uBox: { value: new THREE.Vector4(BOX.x0, BOX.z0, BOX.x1, BOX.z1) }, uShow: { value: new THREE.Vector3(1, 1, 0) }, uShowMore: { value: new THREE.Vector3() }, uKeep: { value: REACH / (small ? 192 : 256) }, uPick: { value: 0 }, uPickColour: { value: new THREE.Color('#fff') }, uRim: { value: small ? 1.5 : 2 } },
   })
   const sky = new THREE.Mesh(new THREE.SphereGeometry(1, 48, 32), new THREE.ShaderMaterial({ vertexShader: SKY_VERT, fragmentShader: SKY_FRAG, uniforms: air, side: THREE.BackSide, depthWrite: false }))
   sky.frustumCulled = false
@@ -316,9 +316,10 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
   }
 
   // ---- names
-  let marks = [], shown = [], chosen = null, lastNames = 0
-  const pool = [], most = small ? 30 : 75, TALL = small ? 32 : 38 // px, the height of a model
-  const models = makeModels(most)
+  let marks = [], shown = [], rest = [], turn = 0, chosen = null, lastNames = 0
+  const pool = [], most = small ? 36 : 110
+  let TALL = 38 // px, the height of a model; smaller from high up
+  const models = makeModels(400)
   const v3 = new THREE.Vector3()
   function setMarks(list) {
     marks = list.map((m) => ({ ...m, x: toX(m.lon), z: toZ(m.lat) }))
@@ -333,9 +334,11 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
   }
   function chooseNames() {
     const cand = []
+    let looks = 0 // how many places may be checked for land in front of them this time
     for (const m of marks) {
       const d = Math.hypot(m.x - eye.x, eye.y, m.z - eye.z)
-      if (d > m.reach && m !== chosen && m.key !== chosen) continue
+      // every place of a layer that is on is there at every distance; from low down, those beyond the haze are left out
+      if (d > (m.state || m.layer === 'rivers' ? m.reach : Math.max(m.reach, 700 + eye.y * 14)) && m.key !== chosen) continue
       m.y = floor(m.x, m.z) + 0.02 * ex
       v3.set(m.x, m.y, m.z).project(camera)
       if (v3.z > 1 || Math.abs(v3.x) > 1.02 || Math.abs(v3.y) > 1.02) continue
@@ -348,6 +351,7 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
     const taken = [...layer.parentElement.querySelectorAll('.t3-kind, .t3-pad, .t3-quick, .t3-opts, .t3-read')].map((n) => n.getBoundingClientRect()).filter((r) => r.width).map((r) => [r.left - o.left, r.top - o.top, r.right - o.left, r.bottom - o.top])
     for (const [, m] of cand) {
       if (out.length >= most) break
+      if (m.mute && m.key !== chosen) continue
       const w = m.name.length * (m.area ? 7.8 : 6.4) + (m.area ? (m.icon ? 26 : 10) : 34 + (m.sub ? m.sub.length * 6 : 0)), h = m.area ? 18 : 28 + TALL, x0 = m.sx - w / 2, y0 = m.sy - (m.area ? h / 2 : h)
       if (m.key !== chosen && taken.some((b) => x0 < b[2] && x0 + w > b[0] && y0 < b[3] && y0 + h > b[1])) continue
       if (m.key !== chosen && hidden(m)) continue
@@ -355,6 +359,15 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
       out.push(m)
     }
     const now = new Set(out)
+    rest = []
+    if (turn >= cand.length) turn = 0
+    cand.forEach(([, m], i) => {
+      if (now.has(m) || m.state || m.line || m.key === chosen) return
+      if (eye.y > 60 * ex) m.behind = false
+      else if (m.behind === undefined || (i >= turn && looks < 60)) { m.behind = hidden(m); looks++; if (i >= turn) turn = i + 1 }
+      if (!m.behind) rest.push(m)
+    })
+    if (looks >= 60) later()
     for (const m of shown) if (!now.has(m)) { m.el.className = 't3-mark'; m.el.style.display = 'none'; pool.push(m.el); m.el = null }
     for (const m of out) if (!m.el) {
       const el = m.el = pool.pop() || layer.appendChild(document.createElement('div'))
@@ -380,7 +393,7 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
         if (a > Math.PI / 2) a -= Math.PI; else if (a < -Math.PI / 2) a += Math.PI
         along = ` rotate(${a.toFixed(3)}rad)`
       }
-      m.el.style.transform = v3.z > 1 ? 'translate(-999px,-999px)' : `translate(${m.sx.toFixed(1)}px,${m.sy.toFixed(1)}px) translate(-50%,${m.area ? '-50%' : `calc(-100% - ${m.key === chosen ? TALL * 1.5 : TALL}px)`})${along}`
+      m.el.style.transform = v3.z > 1 ? 'translate(-999px,-999px)' : `translate(${m.sx.toFixed(1)}px,${m.sy.toFixed(1)}px) translate(-50%,${m.area ? '-50%' : `calc(-100% - ${(m.key === chosen ? TALL * 1.5 : TALL).toFixed(1)}px)`})${along}`
     }
   }
   let picked = 0 // 1 while something is picked; the light fades in and out
@@ -388,9 +401,20 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
     let best = null, near = 1e9
     for (const m of shown) {
       if (m.state) continue
-      const w = m.name.length * 3.4 + 14, h = m.area ? 12 : 12 + TALL / 2, dx = Math.max(0, Math.abs(x - m.sx) - w), dy = Math.max(0, Math.abs(y - (m.area ? m.sy : m.sy - 12 - TALL / 2)) - h)
-      const d = Math.hypot(dx, dy)
-      if (d < 8 && d + Math.abs(x - m.sx) * 0.01 < near) { near = d + Math.abs(x - m.sx) * 0.01; best = m }
+      // the name's own plate, or the small model under it
+      const box = (cx, cy, w, h) => Math.hypot(Math.max(0, Math.abs(x - cx) - w), Math.max(0, Math.abs(y - cy) - h))
+      const d = m.area ? box(m.sx, m.sy, m.name.length * 3.6 + (m.icon ? 12 : 2), 8) : Math.min(box(m.sx, m.sy - 13 - TALL, m.name.length * 3.4 + 14, 12), box(m.sx, m.sy - TALL / 2, TALL * 0.3, TALL / 2))
+      const far = d + Math.abs(x - m.sx) * 0.01
+      if (d < (m.area ? (small || touchy ? 6 : 2) : 7) && far < near) { near = far; best = m }
+    }
+    if (!best || near > 3) { // a small marker without its name
+      near = Math.min(near, small || touchy ? 20 : 13)
+      for (const m of rest) {
+        v3.set(m.x, m.y, m.z).project(camera)
+        if (v3.z > 1) continue
+        const d = Math.hypot((v3.x * 0.5 + 0.5) * W - x, (0.5 - v3.y * 0.5) * H - 9 - y)
+        if (d < near) { near = d; best = m }
+      }
     }
     const p = best ? null : hit(x, y) // not on a name: the ground there, and how far off a finger may be
     onPick?.(best, p && { lon: wxToLon(xToWx(p.x)), lat: wyToLat(zToWy(p.z)), far: camera.position.distanceTo(p), km: (camera.position.distanceTo(p) * air.uPix.value * (small || touchy ? 22 : 11)) / stretch(p.z) })
@@ -440,14 +464,15 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
     if (ratio !== sharp) { sharp = ratio; renderer.setPixelRatio(sharp); dirty = true }
     if (dirty) {
       dirty = tiles.late
+      TALL = (small ? 32 : 38) * (1 - 0.32 * THREE.MathUtils.smoothstep(eye.y, 350, 2200))
       if (now - lastNames > 140) { chooseNames(); lastNames = now } else later()
       renderer.render(scene, camera)
       for (const m of shown) m.y = floor(m.x, m.z) + 0.02 * ex
-      models.draw(renderer, camera, shown, chosen, TALL, H)
+      models.draw(renderer, camera, shown, chosen, TALL, H, rest, TALL * 0.55)
       placeNames()
       // a slow device moves with a softer picture rather than a jerky one
-      if (moving && ++frames > 20) slow = slow * 0.95 + (real > 0.029 && real < 0.4 ? 0.05 : 0)
-      if (slow > 0.6 && quick > 0.75) { quick = Math.max(0.75, quick * 0.8); slow = 0; frames = 0 }
+      if (moving && ++frames > 20) slow = slow * 0.95 + (real > 0.0215 && real < 0.4 ? 0.05 : 0)
+      if (slow > 0.6 && quick > 0.7) { quick = Math.max(0.7, quick * 0.85); slow = 0; frames = 0 }
     }
     if (now - told > 120) { told = now; tell() }
   }
@@ -500,7 +525,7 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
       dirty = true
     },
     choose(key) { chosen = key; layer.classList.toggle('has-pick', !!key); lastNames = 0; dirty = true },
-    show({ outline, states, rivers }) { material.uniforms.uShow.value.set(outline ? 1 : 0, states ? 1 : 0, rivers ? 1 : 0); dirty = true },
+    show({ outline, states, rivers, waterways, 'ref-tropic': tropic, 'ref-meridian': meridian }) { material.uniforms.uShowMore.value.set(waterways ? 1 : 0, tropic ? 1 : 0, meridian ? 1 : 0); material.uniforms.uShow.value.set(outline ? 1 : 0, states ? 1 : 0, rivers ? 1 : 0); dirty = true },
     lines(name, fc) {
       lines.set(name, fc)
       if (name === 'outline') { // the shape of India, as a soft picture: the land around it is drawn quieter
@@ -526,7 +551,7 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
       v3.set(m.x, m.y, m.z).project(camera)
       return { sx: (v3.x * 0.5 + 0.5), sy: 0.5 - v3.y * 0.5, front: v3.z < 1, hidden: hidden(m), far: Math.hypot(m.x - eye.x, m.y - eye.y, m.z - eye.z), flying: !!flight, pending }
     },
-    get eye() { return { ...eye, ex, pending, arrived: tiles.arrived, sharp, tris: renderer.info.render.triangles, calls: renderer.info.render.calls, names: shown.map((m) => m.name), textures: renderer.info.memory.textures } },
+    get eye() { return { ...eye, ex, pending, arrived: tiles.arrived, sharp, tris: renderer.info.render.triangles, calls: renderer.info.render.calls, names: shown.map((m) => m.name), rest: rest.map((m) => [m.name, m.lon, m.lat]), textures: renderer.info.memory.textures } },
     dispose() {
       stopped = true
       clearTimeout(laterId)

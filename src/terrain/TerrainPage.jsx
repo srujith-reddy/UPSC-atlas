@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import ModeSwitch from '../maps/ModeSwitch.jsx'
+import { YearSlider } from '../maps/MapExtras.jsx'
 import SheetGrip from '../maps/SheetGrip.jsx'
 import Sign from '../maps/Sign.jsx'
 import Icon from '../icons.jsx'
@@ -41,6 +42,8 @@ async function boxOf(m) {
   for (const f of await shapeOf(m)) eat(f.geometry.coordinates)
   return b[0] < b[2] ? b : null
 }
+// is this one of the layer's things, and does it stand in the chosen year?
+const shownIn = (it, p, year) => (!it.where || it.where.values.includes(p[it.where.key])) && (!it.timeSlider || (p.from <= year && p.to >= year))
 const within = (g, x, y) => {
   let inside = false
   for (const p of g.type === 'Polygon' ? [g.coordinates] : g.coordinates) for (const r of p) for (let i = 0, j = r.length - 1; i < r.length; j = i++) if (r[i][1] > y !== r[j][1] > y && x < ((r[j][0] - r[i][0]) * (y - r[i][1])) / (r[j][1] - r[i][1]) + r[i][0]) inside = !inside
@@ -52,7 +55,7 @@ const spread = (g) => { // rough size, to prefer the smaller of two areas that o
   return Math.abs(n)
 }
 // what lies under a point of the land: a river close by, else the smallest area there that is switched on
-async function under(at, on) {
+async function under(at, on, year) {
   const kx = 111.3 * Math.cos((at.lat * Math.PI) / 180)
   if (on.rivers) {
     let best = null, near = at.km
@@ -73,15 +76,15 @@ async function under(at, on) {
   for (const it of ITEMS) {
     if (!on[it.id] || !it.shape || it.id === 'stateTint') continue
     for (const f of (await getJSON(it.shape.file).catch(() => ({ features: [] }))).features) {
-      if (!/Polygon/.test(f.geometry?.type) || (it.shape.kind && f.properties.kind !== it.shape.kind) || (!it.shape.kind && it.where && !it.where.values.includes(f.properties[it.where.key]))) continue
+      if (!/Polygon/.test(f.geometry?.type) || (it.shape.kind && f.properties.kind !== it.shape.kind) || (!it.shape.kind && !shownIn(it, f.properties, year))) continue
       if (within(f.geometry, at.lon, at.lat)) { const s = spread(f.geometry); if (s < size) { size = s; best = { it, f } } }
     }
   }
   return best
 }
-const FACTS = [['desc', 'About'], ['type', 'Type'], ['ele_m', 'Elevation (m)'], ['ele_high_m', 'Highest elevation (m)'], ['height_m', 'Height (m)'], ['range', 'Range'], ['river', 'River'], ['rises', 'Rises at'],
+const FACTS = [['desc', 'About'], ['years', 'Years'], ['capital', 'Capital'], ['lat', 'Latitude'], ['crosses', 'Crosses'], ['route', 'Route'], ['status', 'Status'], ['type', 'Type'], ['ele_m', 'Elevation (m)'], ['ele_high_m', 'Highest elevation (m)'], ['height_m', 'Height (m)'], ['range', 'Range'], ['river', 'River'], ['rises', 'Rises at'],
   ['mouth', 'Ends in'], ['length_km', 'Length (km)'], ['connects', 'Connects'], ['state', 'State / UT'], ['region', 'Region'], ['area_km2', 'Area (km²)'], ['note', 'Note']]
-const ORDER = ['stateTint', 'soils', 'plains', 'plateaus', 'deserts', 'coasts', 'h-mahajanapadas', 'ranges', 'hills', 'br', 'er', 'tr', 'np', 'ramsar', 'glaciers', 'lakes']
+const ORDER = ['stateTint', 'soils', 'plains', 'plateaus', 'deserts', 'coasts', 'h-kingdoms', 'h-mahajanapadas', 'ranges', 'hills', 'br', 'er', 'tr', 'np', 'ramsar', 'glaciers', 'lakes']
 const SIGNS = [...new Set(ITEMS.map(iconOf).filter(Boolean))]
 const plain = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
 const compass = (yaw) => ['N', 'NE', 'E', 'SE', 'S', 'SW', 'W', 'NW'][Math.round((((-yaw * 180) / Math.PI) % 360 + 360) / 45) % 8]
@@ -89,7 +92,7 @@ const km = (v) => (v >= 100 ? Math.round(v).toLocaleString('en-IN') : v.toFixed(
 
 export default function TerrainPage() {
   const navigate = useNavigate()
-  const signs = useRef(null), pickRef = useRef(null), picking = useRef(0)
+  const signs = useRef(null), pickRef = useRef(null), drawn = useRef(new Set()), picking = useRef(0)
   const canvas = useRef(null), names = useRef(null), world = useRef(null), needle = useRef(null), readout = useRef(null)
   const [broken, setBroken] = useState(null)      // 'webgl' | 'lost'
   const [offline, setOffline] = useState(false)
@@ -101,6 +104,9 @@ export default function TerrainPage() {
   const [on, setOn] = useState(() => Object.fromEntries(ITEMS.map((i) => [i.id, i.on])))
   const [marks, setMarks] = useState({})          // layer id -> its places
   const [card, setCard] = useState(null)          // the place that was tapped or searched
+  const [year, setYear] = useState(-250)          // of "Kingdoms through time"
+  const [colours, setColours] = useState(true)    // areas filled with colour, or only their borders
+  const [style, setStyle] = useState({})         // layer id -> { fill: 0..1, names: false }
   const [view, setView] = useState(null)          // one of VIEWS
   const [heights, setHeights] = useState(1.5)
   const [mode, setMode] = useState('move')
@@ -109,6 +115,11 @@ export default function TerrainPage() {
   const info = card || view
   const options = (
     <>
+      <div className="seg" role="group" aria-label="Colours of areas">
+        <span>Area colours</span>
+        <button aria-pressed={!colours} className={colours ? '' : 'is-on'} onClick={() => setColours(false)}>Off</button>
+        <button aria-pressed={colours} className={colours ? 'is-on' : ''} onClick={() => setColours(true)}>On</button>
+      </div>
       <div className="seg" role="group" aria-label="What dragging does">
         <button aria-pressed={mode === 'move'} className={mode === 'move' ? 'is-on' : ''} onClick={() => setMode('move')}>Drag to move</button>
         <button aria-pressed={mode === 'look'} className={mode === 'look' ? 'is-on' : ''} onClick={() => setMode('look')}>Drag to look</button>
@@ -146,7 +157,7 @@ export default function TerrainPage() {
     w.setInset(panel && !isPhone() ? 352 : 0)
     // opens from high above and settles into place
     w.goTo({ ...home(), far: home().far * 1.3, yaw: -0.22, pitch: -1.3 }, { jump: true })
-    setTimeout(() => { if (world.current === w) w.goTo(home()) }, 120)
+    setTimeout(() => { if (world.current === w && !flying.current) w.goTo(home()) }, 120)
     for (const id of ['outline', 'states', 'rivers']) getJSON(ITEMS.find((i) => i.id === id).line).then((fc) => { if (world.current === w) w.lines(id, fc) }).catch(() => {})
     return () => { world.current = null; w.dispose() }
   }, [])
@@ -162,37 +173,44 @@ export default function TerrainPage() {
   useEffect(() => { if (finding) load(ITEMS) }, [finding])
 
   useEffect(() => {
-    const list = ITEMS.filter((i) => on[i.id]).flatMap((i) => marks[i.id] || [])
+    const list = ITEMS.filter((i) => on[i.id]).flatMap((i) => (i.timeSlider ? (marks[i.id] || []).filter((m) => shownIn(i, m.props, year)) : marks[i.id] || []).map((m) => (style[i.id]?.names === false ? { ...m, mute: true } : m)))
     if (card && !list.some((m) => m.key === card.key)) list.push(card)
     world.current?.setMarks(list)
     world.current?.choose(card?.key ?? null)
-  }, [on, marks, card])
+  }, [on, marks, card, year, style])
   useEffect(() => { // only the picked river, area or place glows
     if (!card) { world.current?.glow(null); return }
     let old = false
     shapeOf(card).catch(() => []).then((fs) => { if (!old) world.current?.glow(fs, card.layer === 'rivers' ? '#38c8ff' : card.state ? '#ffd45e' : card.color) })
     return () => { old = true }
   }, [card])
-  useEffect(() => { world.current?.show(on) }, [on])
+  useEffect(() => {
+    world.current?.show(on)
+    for (const id of ['waterways', 'ref-tropic', 'ref-meridian']) if (on[id] && !drawn.current.has(id)) {
+      const it = ITEMS.find((i) => i.id === id)
+      drawn.current.add(id)
+      getJSON(it.line).then((fc) => world.current?.lines(id, { features: fc.features.filter((f) => shownIn(it, f.properties)) })).catch(() => drawn.current.delete(id))
+    }
+  }, [on])
   // the shapes of the areas that are switched on, largest kinds lowest
   useEffect(() => {
     let old = false
     const list = [...ITEMS].filter((i) => on[i.id] && i.shape).sort((a, b) => ORDER.indexOf(a.id) - ORDER.indexOf(b.id))
     Promise.all(list.map((it) => getJSON(it.shape.file).then((fc) => {
       const { kind, fill, approx, colour } = it.shape
-      const fs = fc.features.filter((f) => (!kind || f.properties.kind === kind) && (kind || !it.where || it.where.values.includes(f.properties[it.where.key])))
-      return { fc: { features: fs }, fill, approx, colour: colour || ((p) => (it.colorBy && p[it.colorBy]) || it.color) }
+      const fs = fc.features.filter((f) => (!kind || f.properties.kind === kind) && (kind || shownIn(it, f.properties, year)))
+      return { fc: { features: fs }, fill: colours ? Math.max(0.02, fill * 2 * (style[it.id]?.fill ?? 0.5)) : 0.02, approx, colour: colour || ((p) => (it.colorBy && p[it.colorBy]) || it.color) }
     }).catch(() => null))).then((l) => { if (!old) world.current?.tints(l.filter(Boolean)) })
     return () => { old = true }
-  }, [on])
+  }, [on, year, colours, style])
   useEffect(() => { world.current?.setHeights(heights) }, [heights])
   useEffect(() => { world.current?.setMode(mode) }, [mode])
   useEffect(() => {
-    const fit = () => world.current?.setInset(isPhone() ? 0 : (panel ? 352 : 0) - (info ? 332 : 0))
+    const fit = () => world.current?.setInset(isPhone() ? 0 : panel ? 352 : 0)
     fit()
     window.addEventListener('resize', fit)
     return () => window.removeEventListener('resize', fit)
-  }, [panel, !!info])
+  }, [panel])
 
   const results = useMemo(() => {
     const q = plain(query.trim())
@@ -213,7 +231,7 @@ export default function TerrainPage() {
   pickRef.current = async (m, at) => {
     const turn = ++picking.current
     if (!m && at) {
-      const got = await under(at, on).catch(() => null)
+      const got = await under(at, on, year).catch(() => null)
       if (turn !== picking.current) return
       if (got) {
         const p = got.f.properties, all = got.it.id === 'er' ? (await marksOf(got.it)).filter((x) => p.ers?.includes(`|${x.props.id}|`)) : (await marksOf(got.it)).filter((x) => idOf(x.props) === idOf(p) || x.props.name === p.name)
@@ -230,6 +248,17 @@ export default function TerrainPage() {
     if (isPhone()) setPanel(false)
     const turn = ++flying.current // only the last place asked for counts
     Promise.race([boxOf(m).catch(() => null), new Promise((r) => { setTimeout(r, 1500) })]).then((box) => { if (turn === flying.current) world.current?.goTo(viewOf(m, box), { see: true }) })
+  }
+  const goLayer = (it) => { // the view that takes in every place of a layer
+    const ms = (marks[it.id] || []).filter((m) => shownIn(it, m.props, year))
+    if (!ms.length || it.id === 'states') { goView(VIEWS[0]); return }
+    const b = [180, 90, -180, -90]
+    for (const m of ms) { b[0] = Math.min(b[0], m.lon); b[1] = Math.min(b[1], m.lat); b[2] = Math.max(b[2], m.lon); b[3] = Math.max(b[3], m.lat) }
+    if (b[2] - b[0] > 16 || b[3] - b[1] > 18) { goView(VIEWS[0]); return } // spread over the whole country
+    flying.current++
+    if (isPhone()) setPanel(false)
+    const to = viewOf({ ...ms[0], area: true, lon: (b[0] + b[2]) / 2, lat: (b[1] + b[3]) / 2 }, [b[0] - 0.2, b[1] - 0.2, b[2] + 0.2, b[3] + 0.2])
+    world.current?.goTo({ ...to, far: isPhone() ? Math.min(3300, to.far * 1.6) : to.far })
   }
   const goView = (v) => {
     flying.current++
@@ -302,6 +331,23 @@ export default function TerrainPage() {
               <div className="layers">
                 <section className="layer-group t3-inpanel"><h3>View</h3>{options}</section>
                 <p className="t3-key"><i /> Mapped border <i className="is-soft" /> Approximate border</p>
+                <section className="layer-group t3-active">
+                  <h3>On the map</h3>
+                  {ITEMS.filter((it) => on[it.id] && it.id !== 'outline').map((it) => (
+                    <div key={it.id} className="t3-act" style={{ '--c': it.color }}>
+                      <div className="t3-act__top">
+                        {iconOf(it) ? <span className="t3-act__sign"><Sign name={iconOf(it)} color="currentColor" size={13} /></span> : <i />}
+                        <b>{it.label}</b><small>{marks[it.id]?.length || ''}</small>
+                        <button type="button" onClick={() => setOn((o) => ({ ...o, [it.id]: false }))} aria-label={`Take ${it.label} off the map`} title="Take off the map">×</button>
+                      </div>
+                      <div className="t3-act__row">
+                        <button type="button" onClick={() => goLayer(it)}>Zoom to layer</button>
+                        {marks[it.id]?.length > 0 && <button type="button" aria-pressed={style[it.id]?.names !== false} onClick={() => setStyle((s) => ({ ...s, [it.id]: { ...s[it.id], names: s[it.id]?.names === false } }))}>Names {style[it.id]?.names === false ? 'off' : 'on'}</button>}
+                        {it.shape && <label>Colour<input type="range" min="0" max="1" step="0.05" disabled={!colours} value={style[it.id]?.fill ?? 0.5} aria-label={`Strength of the colour of ${it.label}`} onChange={(e) => { const fill = Number(e.target.value); setStyle((s) => ({ ...s, [it.id]: { ...s[it.id], fill } })) }} /></label>}
+                      </div>
+                    </div>
+                  ))}
+                </section>
                 {GROUPS.map((g) => (
                   <section key={g.group} className="layer-group">
                     <h3>{g.group}</h3>
@@ -341,8 +387,11 @@ export default function TerrainPage() {
                 {iconOf(it) ? <Sign name={iconOf(it)} color="currentColor" size={13} /> : <i />}{SHORT[it.id] || it.label}
               </button>
             ))}
+            <button type="button" className="t3-kind t3-more" onClick={() => { setTab('layers'); setQuery(''); setPanel(true) }}>All {ITEMS.length} layers</button>
           </div>
         )}
+        {on['h-kingdoms'] && <YearSlider year={year} setYear={setYear} kingdoms={marks['h-kingdoms']?.map((m) => ({ properties: m.props }))}
+          onFocus={(type) => { const m = (marks['h-kingdoms'] || []).find((x) => x.props.type === type && x.props.from <= year && x.props.to >= year); if (m) goMark(m) }} />}
         <div ref={signs} hidden>{SIGNS.map((n) => <span key={n} data-sign={n}><Sign name={n} color="currentColor" size={13} /></span>)}</div>
       </div>
 

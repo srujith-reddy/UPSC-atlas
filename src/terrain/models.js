@@ -81,7 +81,7 @@ export function makeModels(most) {
   }
   return {
     // stands a model at every named place; drawn over the land, since names behind a mountain are already left out
-    draw(renderer, camera, list, chosen, px, height) {
+    draw(renderer, camera, list, chosen, px, height, rest, small) { // rest: places without room for their name, drawn smaller
       for (const s of sets.values()) s.count = 0
       const { x: pitch, y: yaw } = camera.rotation, tall = (2 * Math.tan((camera.fov * Math.PI) / 360)) / height
       const ahead = camera.getWorldDirection(new THREE.Vector3())
@@ -90,16 +90,17 @@ export function makeModels(most) {
       // seen from above it leans back, so that its shape can still be read
       lean.setFromAxisAngle(right, -Math.max(0, -pitch - 0.45)).multiply(turn)
       sun.position.copy(X).multiplyScalar(-1.1).addScaledVector(Y, 1.5).add(new THREE.Vector3(0, 0, 1.2)).applyAxisAngle(Y, yaw)
-      for (const m of list) {
-        if (m.area) continue
+      const put = (m, tallPx) => {
         const deep = at.set(m.x, m.y, m.z).sub(camera.position).dot(ahead)
-        if (deep <= 0) continue
+        if (deep <= 0) return
         const s = setOf(m)
-        if (s.count >= most) continue
-        size.setScalar(deep * tall * px * (m.key === chosen ? 1.5 : 1))
+        if (s.count >= most) return
+        size.setScalar(deep * tall * tallPx * (m.key === chosen ? 1.5 : 1))
         s.setMatrixAt(s.count++, m4.compose(at.set(m.x, m.y, m.z), lean, size))
         s.instanceMatrix.needsUpdate = true
       }
+      for (const m of rest) put(m, small)
+      for (const m of list) if (!m.area) put(m, px)
       renderer.autoClear = false
       renderer.clearDepth()
       renderer.render(scene, camera)

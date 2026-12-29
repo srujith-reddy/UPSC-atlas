@@ -12,6 +12,7 @@ export const SHAPES = {
   coasts: { file: 'india/physio_shapes.geojson', kind: 'coast', fill: 0.22, approx: loose },
   ranges: { file: 'india/ranges.geojson', fill: 0.09, approx: loose },
   hills: { file: 'india/ranges.geojson', fill: 0.14, approx: loose },
+  'h-kingdoms': { file: 'india/kingdoms.geojson', fill: 0.26, approx: loose },
   'h-mahajanapadas': { file: 'india/mahajanapadas.geojson', fill: 0.2, approx: loose },
   br: { file: 'india/br.geojson', fill: 0.2, approx: partly },
   er: { file: 'india/er_core.geojson', fill: 0.2, approx: loose },
@@ -21,7 +22,8 @@ export const SHAPES = {
   glaciers: { file: 'india/glaciers.geojson', fill: 0.3, approx: () => false },
   lakes: { file: 'india/lakes.geojson', fill: 0.55, approx: () => false },
 }
-const ON = ['ranges', 'peaks', 'passes', 'plateaus', 'plains', 'deserts', 'np', 'lakes', 'glaciers']
+// The map opens as the satellite sees it: only lines and names. An area takes its colour once its layer is chosen
+const ON = []
 // neighbours never share a colour (six colours)
 const SIX = ['#f472b6', '#60a5fa', '#facc15', '#4ade80', '#a78bfa', '#fb923c']
 const STATE_COLOURS = Object.fromEntries(Object.entries({
@@ -44,15 +46,15 @@ export const GROUPS = [
     { id: 'stateTint', label: 'Colour each state', color: '#a78bfa', on: false, shape: { file: 'india/states.geojson', fill: 0.34, approx: () => false, colour: (p) => STATE_COLOURS[p.name] || '#94a3b8' } },
     { id: 'rivers', label: 'Rivers', color: '#60a5fa', line: 'india/rivers.geojson', labels: 'india/river_labels.geojson', on: true },
   ] },
-  ...['Relief', 'Lowlands & coasts', 'Water', 'Protected areas', 'Protected flora & fauna', 'Energy', 'Minerals & ores', 'Agriculture', 'Transport', 'Art & culture', 'History'].map((name) => {
+  ...['Relief', 'Lowlands & coasts', 'Water', 'Protected areas', 'Protected flora & fauna', 'Energy', 'Minerals & ores', 'Agriculture', 'Transport', 'Art & culture', 'History', 'Reference lines'].map((name) => {
     const g = INDIA_LAYERS.find((x) => x.group === name)
-    return { group: name, items: (g?.items || []).filter((it) => (it.pts || it.label_only) && !it.timeSlider && !it.line)
+    return { group: name, items: (g?.items || []).filter((it) => (it.pts || it.label_only || it.line) && it.id !== 'rivers')
       .map((it) => ({ ...it, on: ON.includes(it.id), shape: SHAPES[it.id] })) }
   }).filter((g) => g.items.length),
 ]
 export const ITEMS = GROUPS.flatMap((g) => g.items)
 
-// how far away a name is still shown (km), and which names win when space is short
+// from how far away a name takes part (km; a layer's markers always do), and which names win when space is short
 const REACH = { np: 650, lakes: 320, glaciers: 260, ranges: 5200, plateaus: 5200, plains: 5200, deserts: 5200, coasts: 5200, peaks: 1500, passes: 700, hills: 900, otherhills: 900 }
 const RANK = { np: 6.5, glaciers: 7, lakes: 7.5, ranges: 2, plateaus: 2, plains: 2, deserts: 2, coasts: 2, hills: 3, otherhills: 3, peaks: 4, passes: 5 }
 const SIGN = { np: 'sign-tree', lakes: 'sign-drop' } // these have no symbol of their own on the flat map
@@ -76,12 +78,14 @@ export function toMark(it, f) {
   const m = { key: keyOf(it.id, p), name: p.short || p.name, layer: it.id, label: it.label, color: (it.colorBy && p[it.colorBy]) || it.color, lon, lat, props: p,
     reach: REACH[it.id] ?? 1100, rank: RANK[it.id] ?? 6, icon: iconOf(it), area: !!(it.label_only || it.labelStyle) }
   if (it.id === 'states') Object.assign(m, { state: true, area: true, color: '#f8fafc', reach: p.area_km2 > 20000 ? 5200 : 1100, rank: p.area_km2 > 80000 ? 1 : 2.6 })
-  if (it.id === 'rivers') Object.assign(m, { area: true, reach: (p.lk || 0) > 700 ? 2400 : (p.lk || 0) > 250 ? 900 : 350, rank: 3.5 - Math.min(0.9, (p.lk || 0) / 3000) })
+  if (it.id === 'rivers') Object.assign(m, { line: true, area: true, reach: (p.lk || 0) > 700 ? 2400 : (p.lk || 0) > 250 ? 900 : 350, rank: 3.5 - Math.min(0.9, (p.lk || 0) / 3000) })
   if (p.ele_m && ['peaks', 'passes'].includes(it.id)) m.sub = `${Number(p.ele_m).toLocaleString('en-IN')} m`
   if (it.id === 'rivers') m.rot = p.rot
   if (['Deccan Plateau', 'Thar Desert', 'Indo-Gangetic Plain', 'Western Ghats (Sahyadri)', 'Eastern Ghats', 'Aravalli Range'].includes(p.name)) m.rank = 0.8 // the big shapes are named before the states
   else if (it.id === 'ranges') m.rank -= Math.min(0.9, (p.area_km2 || 0) / 60000)
   if (p.name.startsWith('Dadra and')) m.name = 'DNH & DD'
+  if (it.line && it.id !== 'states' && it.id !== 'rivers') Object.assign(m, { line: true, area: true, rot: p.rot, icon: null, reach: 5200, rank: 1.5 })
+  if (it.timeSlider) Object.assign(m, { area: true, reach: 5200, rank: 1 })
   if (it.id === 'np') m.name = p.name.replace(' National Park', ' NP')
   if (it.id === 'peaks') m.rank -= Number(p.ele_m || 0) / 10000
   if (it.id === 'peaks' && Number(p.ele_m) < 3000) m.reach = 900

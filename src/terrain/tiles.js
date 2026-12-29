@@ -100,7 +100,7 @@ export function makeTiles({ scene, material, lines, small, renderer, onChange, o
   const glow = (t) => { t.lit = lines.glowVersion; lay(t.mesh.material.uniforms.uGlow, lines.paintGlow(t.z, t.x, t.y)) }
   const paint = (t) => {
     const u = t.mesh.material.uniforms
-    if (t.painted !== lines.version) { t.painted = lines.version; const l = lines.paint(t.z, t.x, t.y); lay(u.uLines, l?.px); t.edged = !!l?.outline }
+    if (t.painted !== lines.version) { t.painted = lines.version; const l = lines.paint(t.z, t.x, t.y); lay(u.uLines, l?.px); lay(u.uMore, lines.paintMore(t.z, t.x, t.y)); t.edged = !!l?.outline }
     if (t.tinted !== lines.tintVersion) { t.tinted = lines.tintVersion; const a = lines.paintTint(t.z, t.x, t.y); lay(u.uTint, a?.fill); lay(u.uEdge, a?.edge) }
     if (t.lit !== lines.glowVersion) glow(t)
   }
@@ -141,7 +141,7 @@ export function makeTiles({ scene, material, lines, small, renderer, onChange, o
       const k = 2 ** (t.z - at.z)
       const m = new THREE.ShaderMaterial({ vertexShader: material.vertexShader, fragmentShader: material.fragmentShader, uniforms: {
         ...material.uniforms, // shared: one change reaches every tile
-        uImg: { value: img }, uSlope: { value: slope }, uLines: { value: none }, uTint: { value: none }, uEdge: { value: none }, uGlow: { value: none }, uSize: { value: t.size }, uWy0: { value: t.y / 2 ** t.z },
+        uImg: { value: img }, uSlope: { value: slope }, uLines: { value: none }, uTint: { value: none }, uEdge: { value: none }, uGlow: { value: none }, uMore: { value: none }, uSize: { value: t.size }, uWy0: { value: t.y / 2 ** t.z },
         uImgAt: { value: new THREE.Vector3((t.x - at.x * k) / k, (t.y - at.y * k) / k, 1 / k) },
         uKm: { value: new THREE.Vector2(wrap(t.x0), wrap(t.z0)) },
       } })
@@ -189,7 +189,7 @@ export function makeTiles({ scene, material, lines, small, renderer, onChange, o
       t.mesh.geometry.dispose()
       const u = t.mesh.material.uniforms
       u.uSlope.value.dispose()
-      for (const k of ['uLines', 'uTint', 'uEdge', 'uGlow']) if (u[k].value !== none) u[k].value.dispose()
+      for (const k of ['uLines', 'uTint', 'uEdge', 'uGlow', 'uMore']) if (u[k].value !== none) u[k].value.dispose()
       t.mesh.material.dispose()
       scene.remove(t.ghost)
       t.ghost.geometry.deleteAttribute('position')

@@ -29,7 +29,7 @@ export const REACH = 9 // how far from a line the distance is kept, in pixels of
 
 export function makeLines(small) {
   const LS = small ? 192 : 256, ES = 128, TS = small ? 192 : 320
-  const sets = { outline: [], states: [], rivers: [] }
+  const sets = { outline: [], states: [], rivers: [], waterways: [], 'ref-tropic': [], 'ref-meridian': [] }
   const tcv = document.createElement('canvas')
   tcv.width = tcv.height = TS
   const tctx = tcv.getContext('2d', { willReadFrequently: true })
@@ -135,6 +135,13 @@ export function makeLines(small) {
       }
       return { fill, edge }
     },
+    // the same for lines that are off at first (red: waterways, green: tropic, blue: meridian)
+    paintMore(z, x, y) {
+      const n = 2 ** z, a = x / n, b = y / n, s = 1 / n, pad = (s * REACH) / LS
+      let out = null
+      ;['waterways', 'ref-tropic', 'ref-meridian'].forEach((k, ch) => { for (const c of sets[k]) if (!outside(c, a, b, s, pad)) near(out ||= new Uint8Array(LS * LS * 4), LS, ch, c.p, a, b, LS / s) })
+      return out
+    },
     // the distances of one tile, or null when no line comes near it
     paint(z, x, y) {
       const n = 2 ** z, a = x / n, b = y / n, s = 1 / n, pad = (s * REACH) / LS
@@ -150,7 +157,7 @@ export function makeLines(small) {
       }
       draw(sets.outline, 0)
       draw(sets.states, 1)
-      draw(sets.rivers, (len) => (len >= 600 ? 2 : z < 7 ? -1 : 3)) // short rivers fade in as the eye comes closer
+      draw(sets.rivers, (len) => (len >= 600 ? 2 : 3))
       return out && { px: out, outline }
     },
   }

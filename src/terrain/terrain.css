@@ -53,8 +53,8 @@
 .t3.has-browser .t3-opts { left: 366px; }
 :is(.t3-opts, .t3-inpanel) .seg { display: flex; align-items: center; }
 :is(.t3-opts, .t3-inpanel) .seg button { padding: 6px 10px; font-size: 12.5px; white-space: nowrap; }
-.t3-opts .seg button:not(.is-on), .t3-opts .t3-heights span { color: #b9c4d3; }
-.t3-heights span { padding: 0 6px 0 8px; font-size: 12px; color: var(--text-3); }
+.t3-opts .seg button:not(.is-on), .t3-opts .seg span { color: #b9c4d3; }
+:is(.t3-opts, .t3-inpanel) .seg span { padding: 0 6px 0 8px; font-size: 12px; color: var(--text-3); }
 .t3-inpanel { display: none; }
 .t3-inpanel .seg { width: fit-content; margin: 0 0 8px; }
 .t3-inpanel .seg button { min-height: 40px; }
@@ -63,6 +63,21 @@
 .t3-key i.is-soft { margin-left: 8px; height: 8px; border: 0; border-radius: 4px; background: linear-gradient(rgba(52, 211, 153, 0.75), transparent); }
 .t3-read { position: absolute; z-index: 2; left: 14px; bottom: 62px; color: #e2e8f0; font: 500 11.5px/1.4 var(--sans); font-variant-numeric: tabular-nums; padding: 3px 9px; border-radius: 8px; background: var(--glass); pointer-events: none; }
 .t3.has-browser .t3-read { left: 366px; }
+.t3-active { display: grid; gap: 6px; }
+.t3-act { padding: 8px 10px 9px; border: 1px solid var(--line); border-left: 3px solid var(--c); border-radius: 10px; background: var(--surface); }
+.t3-act__top { display: flex; align-items: center; gap: 8px; font-size: 13.5px; }
+.t3-act__top b { flex: 1; font-weight: 600; } .t3-act__top small { color: var(--text-3); font-variant-numeric: tabular-nums; }
+.t3-act__top i { width: 14px; border-top: 3px solid var(--c); } .t3-act__sign { display: grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: var(--c); color: #0a101c; }
+.t3-act__top button { width: 28px; height: 28px; border: 0; border-radius: 8px; background: none; color: var(--text-3); font-size: 18px; cursor: pointer; }
+.t3-act__row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 6px; }
+.t3-act__row button { padding: 4px 9px; border: 1px solid var(--line-2); border-radius: 8px; background: none; color: var(--text-2); font-size: 12px; cursor: pointer; }
+.t3-act__row button:hover, .t3-act__top button:hover { color: var(--text); border-color: var(--accent); }
+.t3-act__row label { flex: 1; min-width: 120px; display: flex; align-items: center; gap: 7px; font-size: 12px; color: var(--text-3); }
+.t3-act__row input { flex: 1; min-width: 60px; accent-color: var(--accent); }
+.t3-more { padding-left: 12px; color: var(--ink); font-weight: 600; }
+.t3 .mx, .t3.has-browser .mx { left: 14px; right: auto; bottom: 98px; width: min(420px, calc(100% - 480px)); }
+.t3.has-browser .mx { left: 366px; width: min(420px, calc(100% - 800px)); min-width: 280px; }
+.t3 .mx-tab { bottom: 290px; }
 body:has(.t3) .cmd-cube { left: auto !important; right: 14px !important; top: auto !important; bottom: 218px !important; }
 .t3-busy { position: absolute; z-index: 5; top: 16px; right: 14px; display: flex; align-items: center; gap: 7px; padding: 5px 10px; border-radius: 999px; background: rgba(8, 13, 22, 0.62); color: #e2e8f0; font: 500 12px var(--sans); pointer-events: none; }
 .t3 .info { bottom: auto; max-height: calc(100% - 300px); }
@@ -100,9 +115,12 @@ body:has(.t3) .cmd-cube { left: auto !important; right: 14px !important; top: au
 @media (max-width: 820px) {
   .t3-opts, .t3-read { display: none; }
   .t3-inpanel { display: block; }
+  .t3-act__row button { min-height: 36px; } .t3-act__top button { width: 40px; height: 40px; }
   .t3-legend, .t3.has-browser .t3-legend { top: 58px; left: 0; right: 0; max-height: none; flex-flow: row nowrap; overflow-x: auto; padding: 2px 10px 6px; scrollbar-width: none; pointer-events: auto; touch-action: pan-x; }
   .t3-legend::-webkit-scrollbar { display: none; }
   .t3-kind { flex: none; min-height: 36px; }
+  .t3 .mx, .t3.has-browser .mx { left: 10px; width: calc(100% - 20px); bottom: 170px; }
+  .t3.has-browser .mx { display: none; }
   .t3-pad { right: 10px; bottom: calc(12px + env(safe-area-inset-bottom)); gap: 5px; }
   .t3-group { padding: 4px 4px 5px; }
   .t3-quick { right: 10px; bottom: auto; top: 108px; flex-direction: column; }
