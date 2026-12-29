@@ -378,7 +378,7 @@ export default function TerrainPage() {
   const closeTips = () => { setTips(false); try { localStorage.setItem(TIPS, '1') } catch { /* private mode */ } }
 
   const chosen = ITEMS.filter((it) => on[it.id] && it.id !== 'outline')
-  const withIcons = chosen.filter((it) => marks[it.id]?.some((m) => !m.area)), noIcons = withIcons.every((it) => style[it.id]?.icons === false)
+  const withIcons = chosen.filter((it) => marks[it.id]?.some((m) => !m.state && !m.line)), noIcons = withIcons.every((it) => style[it.id]?.icons === false)
   // "only this layer", as on the flat map: borders stay, and pressing it again brings the others back
   const before = useRef(null)
   const BASE = ['outline', 'states'], plainOn = ITEMS.filter((i) => on[i.id] && !BASE.includes(i.id)), soloId = plainOn.length === 1 ? plainOn[0].id : null

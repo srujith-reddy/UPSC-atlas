@@ -8,7 +8,7 @@ const KIND = {
   peaks: 'peaks', passes: 'passes', ranges: 'ranges', hills: 'hills', otherhills: 'hills', plateaus: 'mesa', plains: 'plain', deserts: 'dunes', coasts: 'coast', glaciers: 'ice', volcanoes: 'volcano', gorges: 'gorge',
   np: 'park', br: 'park', mangroves: 'mangrove', tr: 'tiger', species: 'tiger', er: 'elephant', 'pa-new': 'deer', ramsar: 'reeds', lakes: 'boat', dams: 'dam', hydro: 'dam', waterfalls: 'falls', confluences: 'confluence',
   nuclear: 'nuclear', thermal: 'thermal', solar: 'solar', wind: 'wind', 'oil-gas': 'derrick', spr: 'derrick', coalfields: 'coal', ores: 'iron', 'crit-min': 'crystal', 'minerals-other': 'crystal', soils: 'soil',
-  'crops-food': 'wheat', 'crops-cash': 'cane', 'crops-plantation': 'palms', 'ports-major': 'crane', 'ports-minor': 'ship', whs: 'stupa', 'whs-parts': 'stupa', 'h-ashoka': 'pillar', 'h-mahajanapadas': 'fort', 'h-factories': 'tallship',
+  'crops-food': 'wheat', 'crops-cash': 'cane', 'crops-plantation': 'palms', 'ports-major': 'crane', 'ports-minor': 'ship', whs: 'stupa', 'whs-parts': 'stupa', 'h-ashoka': 'pillar', 'h-mahajanapadas': 'fort', 'h-kingdoms': 'fort', 'h-factories': 'tallship',
   'dance-classical': 'lamp', 'dance-folk': 'lamp', theatre: 'lamp', paintings: 'frame', martial: 'shield',
 }
 // a World Heritage Site by what it is: a fort, a forest, a tomb or grand building, a stupa, or else a temple
