@@ -31,7 +31,7 @@ import { recordPage } from './recents.js'
 
 const {
   Pyq, ActiveRecall, Tricks, PrelimsAnalysis, CsatGuide, CsatLesson, CsatFacts, Planner, Syllabus, PracticeHub, PolityPractice, BoxGame, DailyPage, OpenMocksPage, MainsPage,
-  MapPractice, MapsPage, TimelinePage, EnvTimeline, ModernTimeline, DefencePage, EconomyPage, MuseumPage, PolityPage, GeoHome, GeoWorld, LookalikesPage, NotesPage, GroupsPage, Account, About,
+  MapPractice, MapsPage, TerrainPage, TimelinePage, EnvTimeline, ModernTimeline, DefencePage, EconomyPage, MuseumPage, PolityPage, GeoHome, GeoWorld, LookalikesPage, NotesPage, GroupsPage, Account, About,
 } = Page
 
 // Geography is listed under Essentials but has its own address
@@ -248,6 +248,7 @@ const Pages = memo(function Pages({ shown, plain }) {
           <Route path="/essentials/games" element={<Navigate to="/prelims/practice" replace />} />
           <Route path="/essentials/games/polity" element={<Navigate to="/prelims/practice/polity" replace />} />
           <Route path="/essentials/maps" element={<ThemedMaps />} />
+          <Route path="/essentials/maps/india/3d" element={<TerrainPage />} />
           <Route path="/essentials/maps/:region" element={<ThemedMaps />} />
           <Route path="/essentials/maps/:region/game" element={<OldGameRedirect />} />
           <Route path="/essentials/timeline" element={<TimelinePage />} />

@@ -1,0 +1,282 @@
+import * as THREE from 'three'
+import { BOX, C, OX, OY, stretch, xToWx, zToWy } from './geo.js'
+import { loadDem, N } from './dem.js'
+import { DEM } from '../maps/config.js'
+
+// The land: a tree of square tiles. Near the eye they are small and detailed (to about 38 m), far away large and
+// coarse. A tile is replaced by its four children only once all of them have arrived, so no hole ever shows.
+const IMAGES = '/data/terrain/'
+const ZMIN = 4, ZMAX = 12
+const wrap = (v) => ((v % 80) + 80) % 80 // where the grain starts; it repeats, so small numbers keep it sharp
+
+function meshShape() {
+  const M = N + 1, pos = new Float32Array((M * M + 4 * M) * 3), idx = []
+  const put = (k, i, j) => { pos[k * 3] = i / N; pos[k * 3 + 2] = j / N }
+  for (let j = 0; j < M; j++) for (let i = 0; i < M; i++) put(j * M + i, i, j)
+  for (let i = 0; i < M; i++) { put(M * M + i, i, 0); put(M * M + M + i, i, N); put(M * M + 2 * M + i, 0, i); put(M * M + 3 * M + i, N, i) }
+  for (let j = 0; j < N; j++) for (let i = 0; i < N; i++) { const a = j * M + i; idx.push(a, a + M, a + 1, a + 1, a + M, a + M + 1) }
+  for (let i = 0; i < N; i++) for (const [top, low] of [[(k) => k, M * M], [(k) => N * M + k, M * M + M], [(k) => k * M, M * M + 2 * M], [(k) => k * M + N, M * M + 3 * M]]) {
+    idx.push(top(i), low + i, top(i + 1), top(i + 1), low + i, low + i + 1)
+  }
+  return { pos: new THREE.BufferAttribute(pos, 3), idx: new THREE.BufferAttribute(new Uint16Array(idx), 1) }
+}
+
+export function makeTiles({ scene, material, lines, small, renderer, onChange, onError }) {
+  const shape = meshShape()
+  const keep = small ? 130 : 260, atOnce = small ? 6 : 12
+  const tiles = new Map(), images = new Map()
+  let have = null, stamp = 0, stopped = false, failures = 0, arrived = 0
+
+  // ---- elevation, worked out away from the page's own thread
+  let workers = []
+  const waiting = new Map()
+  let nextId = 1
+  try {
+    workers = Array.from({ length: small ? 2 : 3 }, () => {
+      const w = new Worker(new URL('./demWorker.js', import.meta.url), { type: 'module' })
+      w.onmessage = ({ data }) => {
+        const p = waiting.get(data.id)
+        waiting.delete(data.id)
+        if (!p) return
+        // a browser whose workers can't draw does this work on the page instead
+        if (data.error && /OffscreenCanvas|createImageBitmap|document|getContext/.test(data.error)) loadDem(p.url, p.z, p.y).then(p.ok, p.no)
+        else if (data.error) p.no(new Error(data.error))
+        else p.ok(data.d)
+      }
+      w.onerror = () => { for (const [id, p] of waiting) if (p.w === w) { waiting.delete(id); loadDem(p.url, p.z, p.y).then(p.ok, p.no) } workers = workers.filter((o) => o !== w) }
+      return w
+    })
+  } catch { workers = [] }
+  const dem = (z, x, y) => {
+    const url = DEM.replace('{z}', z).replace('{x}', x).replace('{y}', y)
+    if (!workers.length) return loadDem(url, z, y)
+    return new Promise((ok, no) => {
+      const id = nextId++, w = workers[id % workers.length]
+      waiting.set(id, { ok, no, url, z, y, w })
+      w.postMessage({ id, url, z, y })
+    })
+  }
+
+  // ---- satellite pictures
+  const imageKey = (z, x, y) => { // the most detailed picture there is of this square
+    for (; z >= 2; z--, x >>= 1, y >>= 1) if (have.has(`${z}/${x}_${y}`)) return { key: `${z}/${x}_${y}`, z, x, y }
+    return null
+  }
+  const loadImage = (at) => {
+    let im = images.get(at.key)
+    if (!im) {
+      im = { uses: 0 }
+      im.ready = new Promise((ok, no) => new THREE.TextureLoader().load(`${IMAGES}${at.key}.webp`, (t) => {
+        t.flipY = false
+        t.colorSpace = THREE.SRGBColorSpace
+        t.anisotropy = Math.min(small ? 2 : 8, renderer.capabilities.getMaxAnisotropy())
+        im.t = t
+        ok(t)
+      }, undefined, () => { images.delete(at.key); no(new Error(at.key)) }))
+      images.set(at.key, im)
+    }
+    return im
+  }
+
+  // ---- tiles
+  const make = (z, x, y) => {
+    const n = 2 ** z, size = C / n
+    return { z, x, y, size, key: `${z}/${x}/${y}`, x0: (x / n - OX) * C, z0: (y / n - OY) * C, state: 'new', seen: 0, tries: 0, min: 0, max: 9 }
+  }
+  const get = (z, x, y) => {
+    const key = `${z}/${x}/${y}`
+    let t = tiles.get(key)
+    if (!t) tiles.set(key, t = make(z, x, y))
+    return t
+  }
+  const empty = new THREE.DataTexture(new Uint8Array([0, 0, 0, 255]), 1, 1)
+  empty.needsUpdate = true
+
+  const paint = (t) => {
+    const px = lines.paint(t.z, t.x, t.y), u = t.mesh.material.uniforms.uLines
+    if (u.value !== empty) u.value.dispose()
+    u.value = empty
+    t.painted = lines.version
+    if (!px) return
+    const s = Math.sqrt(px.length / 4), tx = new THREE.DataTexture(px, s, s)
+    tx.minFilter = THREE.LinearMipmapLinearFilter
+    tx.magFilter = THREE.LinearFilter
+    tx.generateMipmaps = true
+    tx.anisotropy = small ? 2 : 4
+    tx.needsUpdate = true
+    u.value = tx
+  }
+
+  async function load(t) {
+    t.state = 'loading'
+    t.tries++
+    const at = imageKey(t.z, t.x, t.y)
+    const im = loadImage(at)
+    im.uses++
+    t.im = im
+    try {
+      const [d, img] = await Promise.all([dem(t.z, t.x, t.y), im.ready])
+      if (stopped) return
+      const g = new THREE.BufferGeometry()
+      g.setAttribute('position', shape.pos)
+      g.setAttribute('aH', new THREE.BufferAttribute(d.verts, 1))
+      g.setIndex(shape.idx)
+      const slope = new THREE.DataTexture(d.slope, 256, 256, THREE.RGFormat)
+      slope.minFilter = THREE.LinearMipmapLinearFilter
+      slope.magFilter = THREE.LinearFilter
+      slope.generateMipmaps = true
+      slope.anisotropy = small ? 1 : 4
+      slope.unpackAlignment = 2
+      slope.needsUpdate = true
+      const k = 2 ** (t.z - at.z)
+      const m = new THREE.ShaderMaterial({ vertexShader: material.vertexShader, fragmentShader: material.fragmentShader, uniforms: {
+        ...material.uniforms, // shared: one change reaches every tile
+        uImg: { value: img }, uSlope: { value: slope }, uLines: { value: empty }, uSize: { value: t.size }, uWy0: { value: t.y / 2 ** t.z },
+        uImgAt: { value: new THREE.Vector3((t.x - at.x * k) / k, (t.y - at.y * k) / k, 1 / k) },
+        uKm: { value: new THREE.Vector2(wrap(t.x0), wrap(t.z0)) },
+      } })
+      t.mesh = new THREE.Mesh(g, m)
+      t.mesh.position.set(t.x0, 0, t.z0)
+      t.mesh.frustumCulled = false // done here, with the tile's real heights
+      t.mesh.visible = false
+      t.mesh.matrixAutoUpdate = false
+      t.mesh.updateMatrix()
+      scene.add(t.mesh)
+      const s = Math.max(stretch(t.z0), stretch(t.z0 + t.size)) / 1000
+      Object.assign(t, { half: d.half, min: d.min * s, max: d.max * s, sea: d.max < 0.5, state: 'ready' })
+      paint(t)
+      arrived++
+      failures = 0
+    } catch {
+      if (stopped) return
+      im.uses--
+      t.im = null
+      t.state = t.tries < 3 ? 'new' : 'failed' // a tile that never comes leaves its parent on screen
+      t.after = performance.now() + 1500 * t.tries
+      if (++failures === 12) onError?.()
+    }
+    onChange()
+  }
+
+  const drop = (t) => {
+    if (t.mesh) {
+      scene.remove(t.mesh)
+      t.mesh.geometry.deleteAttribute('position') // shared by every tile
+      t.mesh.geometry.setIndex(null)
+      t.mesh.geometry.dispose()
+      const u = t.mesh.material.uniforms
+      u.uSlope.value.dispose()
+      if (u.uLines.value !== empty) u.uLines.value.dispose()
+      t.mesh.material.dispose()
+    }
+    if (t.im) t.im.uses--
+    tiles.delete(t.key)
+  }
+
+  const roots = []
+  const n0 = 2 ** ZMIN
+  for (let y = Math.floor(zToWy(BOX.z0) * n0); y <= Math.floor(zToWy(BOX.z1) * n0); y++) {
+    for (let x = Math.floor(xToWx(BOX.x0) * n0); x <= Math.floor(xToWx(BOX.x1) * n0); x++) roots.push([x, y])
+  }
+
+  const frustum = new THREE.Frustum(), mat = new THREE.Matrix4(), box = new THREE.Box3()
+  const inBox = (z, x, y) => {
+    const s = C / 2 ** z, a = (x / 2 ** z - OX) * C, b = (y / 2 ** z - OY) * C
+    return a < BOX.x1 && a + s > BOX.x0 && b < BOX.z1 && b + s > BOX.z0
+  }
+
+  // choose the tiles for this view; returns how many are still on their way
+  function update(camera, height, ex, sharp) {
+    if (!have) return 1
+    stamp++
+    mat.multiplyMatrices(camera.projectionMatrix, camera.matrixWorldInverse)
+    frustum.setFromProjectionMatrix(mat)
+    const eye = camera.position, scale = height / (2 * Math.tan((camera.fov * Math.PI) / 360)), want = []
+    const limit = (small ? 330 : 400) / sharp
+    const seen = (t) => {
+      box.min.set(t.x0, Math.min(0, t.min * ex) - 0.1, t.z0)
+      box.max.set(t.x0 + t.size, t.max * ex + 0.1, t.z0 + t.size)
+      return frustum.intersectsBox(box)
+    }
+    for (const t of tiles.values()) if (t.mesh) t.mesh.visible = false
+    const visit = (t) => { // draws this square; false when nothing of it can be drawn yet
+      t.seen = stamp
+      const px = (t.size / Math.max(box.distanceToPoint(eye), t.size * 0.02, 0.05)) * scale
+      if (t.state === 'new' && !(t.after > performance.now())) want.push([px * (t.z === ZMIN ? 1e4 : 1), t])
+      if (t.state !== 'ready') return false
+      if (px > limit && t.z < ZMAX && !(t.sea && t.z >= 6)) {
+        const kids = []
+        let all = true
+        for (let k = 0; k < 4; k++) {
+          const x = t.x * 2 + (k & 1), y = t.y * 2 + (k >> 1)
+          if (!inBox(t.z + 1, x, y)) continue
+          const c = get(t.z + 1, x, y)
+          c.seen = stamp
+          if (c.state !== 'ready') { c.min = t.min; c.max = t.max }
+          if (!seen(c)) continue
+          kids.push(c)
+        }
+        const boxes = kids.map((c) => { seen(c); return box.clone() })
+        for (let i = 0; i < kids.length; i++) {
+          if (kids[i].state === 'ready') continue
+          all = false
+          box.copy(boxes[i])
+          visit(kids[i])
+        }
+        if (all) {
+          for (let i = 0; i < kids.length; i++) { box.copy(boxes[i]); visit(kids[i]) }
+          return true
+        }
+      }
+      t.mesh.visible = true
+      if (t.painted !== lines.version) { if (performance.now() - began < 9) paint(t); else late++ }
+      return true
+    }
+    let late = 0
+    const began = performance.now()
+    for (const [x, y] of roots) { const t = get(ZMIN, x, y); t.seen = stamp; if (seen(t) || t.state === 'new') visit(t) }
+
+    let busy = 0
+    for (const t of tiles.values()) if (t.state === 'loading') busy++
+    want.sort((a, b) => b[0] - a[0])
+    for (const [, t] of want) { if (busy >= atOnce) break; busy++; load(t) }
+
+    if (tiles.size > keep) {
+      const old = [...tiles.values()].filter((t) => t.seen < stamp && t.z > ZMIN && t.state !== 'loading').sort((a, b) => a.seen - b.seen)
+      for (const t of old.slice(0, tiles.size - keep)) drop(t)
+      if (images.size > keep / 2) for (const [k, im] of images) if (im.uses <= 0 && im.t) { im.t.dispose(); images.delete(k) }
+    }
+    return want.length + late
+  }
+
+  // height of the ground, km on screen before the exaggeration; from the best tile that has arrived
+  function ground(x, z) {
+    const wx = xToWx(x), wy = zToWy(z)
+    for (let l = ZMAX; l >= ZMIN; l--) {
+      const n = 2 ** l, fx = wx * n, fy = wy * n, t = tiles.get(`${l}/${Math.floor(fx)}/${Math.floor(fy)}`)
+      if (!t?.half) continue
+      const u = Math.min(254.999, Math.max(0, (fx % 1) * 256 - 0.5)), v = Math.min(254.999, Math.max(0, (fy % 1) * 256 - 0.5))
+      const i = u | 0, j = v | 0, a = u - i, b = v - j, h = t.half, k = j * 256 + i
+      return ((h[k] * (1 - a) + h[k + 1] * a) * (1 - b) + (h[k + 256] * (1 - a) + h[k + 257] * a) * b) / 2000 * stretch(z)
+    }
+    return 0
+  }
+
+  fetch(`${IMAGES}index.json`).then((r) => { if (!r.ok) throw new Error('index'); return r.json() }).then((j) => {
+    have = new Set()
+    for (const z in j) for (const y in j[z]) for (const [a, b] of j[z][y]) for (let x = a; x <= b; x++) have.add(`${z}/${x}_${y}`)
+    onChange()
+  }).catch(() => onError?.())
+
+  return {
+    update, ground,
+    get arrived() { return arrived },
+    dispose() {
+      stopped = true
+      workers.forEach((w) => w.terminate())
+      for (const t of [...tiles.values()]) drop(t)
+      for (const im of images.values()) im.t?.dispose()
+      empty.dispose()
+    },
+  }
+}

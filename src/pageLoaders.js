@@ -22,6 +22,7 @@ const PAGES = [
   [/^\/prelims\/open-mocks/, 'OpenMocksPage', () => import('./openMocks/OpenMocksPage.jsx')],
   [/^\/mains/, 'MainsPage', () => import('./mains/MainsPage.jsx'), ['/data/mains/mains.json']],
   [/^\/essentials\/maps\/[^/]+\/practice/, 'MapPractice', () => import('./practice/MapPractice.jsx')],
+  [/^\/essentials\/maps\/india\/3d/, 'TerrainPage', () => import('./terrain/TerrainPage.jsx')],
   [/^\/essentials\/maps(\/[^/]+)?$/, 'MapsPage', () => import('./maps/MapsPage.jsx')],
   [/^\/essentials\/timeline/, 'TimelinePage', () => import('./timeline/TimelinePage.jsx')],
   [/^\/essentials\/environment/, 'EnvTimeline', () => import('./climate/EnvTimeline.jsx')],

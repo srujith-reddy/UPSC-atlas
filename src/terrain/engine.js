@@ -1,0 +1,424 @@
+import * as THREE from 'three'
+import { BOX, stretch, toX, toZ, wxToLon, wyToLat, xToWx, zToWy } from './geo.js'
+import { LAND_FRAG, LAND_VERT, SKY_FRAG, SKY_VERT } from './shaders.js'
+import { makeLines } from './lines.js'
+import { makeTiles } from './tiles.js'
+
+// The 3D terrain: a camera that moves freely over the land, and names pinned to places.
+// Moving: drag slides the land under the pointer; the right button (or Ctrl) turns the view round the spot under it;
+// the wheel goes towards the pointer; two fingers zoom, turn and tilt; keys and the on-screen stick fly.
+const UP = new THREE.Vector3(0, 1, 0)
+const clamp = (v, a, b) => Math.min(b, Math.max(a, v))
+const turnBy = (a, b) => ((b - a + Math.PI * 3) % (Math.PI * 2)) - Math.PI // the short way round
+const DOWN = -Math.PI / 2 + 0.02, SKYWARD = 1.0
+const TOP = 5000 // km
+
+export function mountTerrain({ canvas, layer, onLoading, onView, onPick, onLost }) {
+  const small = Math.min(window.innerWidth, window.innerHeight) < 560
+  const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' })
+  let sharp = Math.min(window.devicePixelRatio || 1, small ? 1.6 : 1.75)
+  const scene = new THREE.Scene()
+  const camera = new THREE.PerspectiveCamera(48, 1, 0.1, 9000)
+  camera.rotation.order = 'YXZ'
+
+  const sun = new THREE.Vector3(-0.62, 0.62, -0.42).normalize() // from the north-west: the way maps are lit
+  const tex = (src) => { const t = new THREE.TextureLoader().load(src, () => { dirty = true }); t.wrapS = t.wrapT = THREE.MirroredRepeatWrapping; return t }
+  const grain = tex('/geo/common/noise.webp')
+  const indiaPic = document.createElement('canvas')
+  indiaPic.width = indiaPic.height = 1024
+  const india = new THREE.CanvasTexture(indiaPic)
+  india.flipY = false
+  const air = { uSun: { value: sun }, uEx: { value: 1.5 }, uAlt: { value: 1000 } }
+  const material = new THREE.ShaderMaterial({
+    vertexShader: LAND_VERT, fragmentShader: LAND_FRAG,
+    uniforms: { ...air, uEx2: air.uEx, uBoost: { value: 1 }, uFocus: { value: 1 }, uGrain: { value: grain }, uIndia: { value: india },
+      uBox: { value: new THREE.Vector4(BOX.x0, BOX.z0, BOX.x1, BOX.z1) }, uShow: { value: new THREE.Vector3(1, 1, 0) } },
+  })
+  const sky = new THREE.Mesh(new THREE.SphereGeometry(1, 48, 32), new THREE.ShaderMaterial({ vertexShader: SKY_VERT, fragmentShader: SKY_FRAG, uniforms: air, side: THREE.BackSide, depthWrite: false }))
+  sky.frustumCulled = false
+  sky.renderOrder = 10
+  scene.add(sky)
+
+  let dirty = true, W = 1, H = 1, inset = 0, // px covered on the left by the panel, less those covered on the right by a card
+    stopped = false, pending = 1
+  const lines = makeLines(small ? 256 : 512)
+  const tiles = makeTiles({ scene, material, lines, small, renderer, onChange: () => { dirty = true }, onError: () => onLoading?.({ failed: true }) })
+
+  // ---- the eye
+  const eye = { x: toX(79.5), y: 2600, z: toZ(4), yaw: 0, pitch: -1.05 }
+  let ex = 1.5 // heights drawn this many times larger
+  const floor = (x, z) => tiles.ground(x, z) * ex
+  const look = (yaw, pitch, out = new THREE.Vector3()) => out.set(-Math.sin(yaw) * Math.cos(pitch), Math.sin(pitch), -Math.cos(yaw) * Math.cos(pitch))
+  const place = () => {
+    eye.x = clamp(eye.x, BOX.x0, BOX.x1)
+    eye.z = clamp(eye.z, BOX.z0, BOX.z1 + 900)
+    const g = floor(eye.x, eye.z)
+    eye.y = clamp(eye.y, g + 0.18 * Math.max(1, ex * 0.6), TOP)
+    eye.pitch = clamp(eye.pitch, DOWN, SKYWARD)
+    camera.position.set(eye.x, eye.y, eye.z)
+    camera.rotation.set(eye.pitch, eye.yaw, 0)
+    const up = eye.y - g
+    camera.near = clamp(up * 0.08, 0.02, 40)
+    camera.far = Math.max(900, Math.min(9000, 700 + eye.y * 6))
+    camera.updateProjectionMatrix()
+    camera.updateMatrixWorld()
+    air.uAlt.value = eye.y
+    material.uniforms.uBoost.value = 1 + 3.2 * THREE.MathUtils.smoothstep(Math.log10(Math.max(1, up)), 1.8, 3.3)
+    dirty = true
+  }
+
+  // the point of the ground under a point of the screen, or null for the sky
+  const ray = new THREE.Vector3()
+  const aim = (px, py) => ray.set((px / W) * 2 - 1, 1 - (py / H) * 2, 0.5).unproject(camera).sub(camera.position).normalize()
+  function hit(px, py) {
+    aim(px, py)
+    const o = camera.position, top = 9 * 1.25 * ex
+    let t = 0
+    if (o.y > top) { if (ray.y > -0.001) return null; t = (o.y - top) / -ray.y }
+    let last = t
+    for (let i = 0; i < 260; i++) {
+      const x = o.x + ray.x * t, y = o.y + ray.y * t, z = o.z + ray.z * t, gap = y - floor(x, z)
+      if (gap <= 0) {
+        let a = last, b = t
+        for (let k = 0; k < 14; k++) { const m = (a + b) / 2; if (o.y + ray.y * m - floor(o.x + ray.x * m, o.z + ray.z * m) > 0) a = m; else b = m }
+        return new THREE.Vector3(o.x + ray.x * b, o.y + ray.y * b, o.z + ray.z * b)
+      }
+      if (y > top + 1 && ray.y >= 0) return null
+      last = t
+      t += Math.max(gap * 0.45, 0.05, t * 0.004)
+      if (t > 7000) return null
+    }
+    return null
+  }
+  const centre = () => hit(W / 2 + inset / 2, H / 2) || (() => { // looking at the sky: a spot ahead on the ground
+    const d = look(eye.yaw, 0), r = Math.max(5, (eye.y - floor(eye.x, eye.z)) * 4), x = eye.x + d.x * r, z = eye.z + d.z * r
+    return new THREE.Vector3(x, floor(x, z), z)
+  })()
+
+  // turn round a point, which stays where it is on the screen
+  function orbit(p, dYaw, dPitch) {
+    const pitch = clamp(eye.pitch + dPitch, DOWN, -0.03)
+    if (eye.pitch > -0.03) { eye.yaw += dYaw; eye.pitch = clamp(eye.pitch + dPitch, DOWN, SKYWARD); return place() }
+    const v = new THREE.Vector3(eye.x, eye.y, eye.z).sub(p)
+    const side = new THREE.Vector3(Math.cos(eye.yaw), 0, -Math.sin(eye.yaw))
+    v.applyAxisAngle(side, pitch - eye.pitch).applyAxisAngle(UP, dYaw)
+    eye.pitch = pitch
+    eye.yaw += dYaw
+    eye.x = p.x + v.x; eye.y = Math.max(p.y + v.y, floor(p.x + v.x, p.z + v.z)); eye.z = p.z + v.z
+    place()
+  }
+  const reach = (p, k) => { // nearer to or farther from a point
+    const d = Math.hypot(eye.x - p.x, eye.y - p.y, eye.z - p.z)
+    k = clamp(k, (0.35 * Math.max(1, ex * 0.6)) / d, Math.max(1, (TOP - p.y) / Math.max(1, eye.y - p.y)))
+    eye.x = p.x + (eye.x - p.x) * k; eye.y = p.y + (eye.y - p.y) * k; eye.z = p.z + (eye.z - p.z) * k
+    place()
+  }
+
+  // ---- fingers, mouse, keys
+  let mode = 'move', grab = null, glide = null, zoomLeft = 0, zoomAt = null, press = null, two = null, flight = null
+  const touches = new Map(), keys = new Set(), stick = { x: 0, y: 0, up: 0 }
+  const at = (e) => { const r = canvas.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top] }
+  const halt = () => { flight = null; glide = null; zoomLeft = 0 }
+  const startOne = (id, x, y, turn) => {
+    const p = hit(x, y)
+    grab = { id, x, y, p, kind: turn ? 'orbit' : mode === 'look' || !p ? 'look' : 'move', pivot: turn ? centre() : null, t: performance.now(), v: new THREE.Vector2() }
+  }
+  const pair = () => { const [a, b] = [...touches.values()]; return { x: (a[0] + b[0]) / 2, y: (a[1] + b[1]) / 2, d: Math.hypot(a[0] - b[0], a[1] - b[1]) || 1, a: Math.atan2(b[1] - a[1], b[0] - a[0]) } }
+  const down = (e) => {
+    if (e.target !== canvas) return
+    canvas.setPointerCapture?.(e.pointerId)
+    halt()
+    const [x, y] = at(e)
+    touches.set(e.pointerId, [x, y])
+    if (touches.size === 1) {
+      press = [x, y, performance.now()]
+      startOne(e.pointerId, x, y, e.button === 2 || e.button === 1 || e.ctrlKey || e.metaKey || e.shiftKey)
+    } else if (touches.size === 2) { grab = null; press = null; two = pair(); two.p = hit(two.x, two.y) || centre() }
+  }
+  const drag = (e) => {
+    if (!touches.has(e.pointerId)) return
+    const [x, y] = at(e)
+    touches.set(e.pointerId, [x, y])
+    if (press && Math.hypot(x - press[0], y - press[1]) > 6) press = null
+    if (two && touches.size === 2) {
+      const n = pair()
+      reach(two.p, two.d / n.d)
+      orbit(two.p, turnBy(two.a, n.a), clamp((two.y - n.y) * 0.0045, -0.1, 0.1))
+      two = { ...n, p: two.p }
+      return
+    }
+    if (!grab || grab.id !== e.pointerId) return
+    const dx = x - grab.x, dy = y - grab.y
+    if (grab.kind === 'orbit') orbit(grab.pivot, -dx * 0.005, -dy * 0.004)
+    else if (grab.kind === 'look') { eye.yaw += dx * 0.0032; eye.pitch += dy * 0.0032; place() }
+    else {
+      // slide the land so that the grabbed point follows the pointer; far points move no faster than ten times the near ones
+      aim(x, y)
+      const o = camera.position, far = o.distanceTo(grab.p), t = ray.y < -0.02 ? Math.min((grab.p.y - o.y) / ray.y, far * 3) : far * 3
+      const mx = clamp(grab.p.x - (o.x + ray.x * t), -far, far), mz = clamp(grab.p.z - (o.z + ray.z * t), -far, far)
+      const over = Math.max(0.2, eye.y - floor(eye.x, eye.z))
+      eye.x += mx; eye.z += mz
+      const under = floor(eye.x, eye.z)
+      if (over < 12) eye.y = Math.max(eye.y, under + Math.min(over, 0.6)) // low over the ground: rise with it
+      place()
+      const now = performance.now(), dt = Math.max(8, now - grab.t) / 1000
+      grab.v.lerp(new THREE.Vector2(mx / dt, mz / dt), 0.4)
+      grab.t = now
+    }
+    grab.x = x; grab.y = y
+  }
+  const up = (e) => {
+    if (!touches.delete(e.pointerId)) return
+    if (press && performance.now() - press[2] < 400) pick(press[0], press[1])
+    else if (grab?.kind === 'move' && performance.now() - grab.t < 60 && !calm) glide = grab.v.clone()
+    press = null; grab = null; two = null
+    if (touches.size === 1) { const [id, [x, y]] = [...touches][0]; startOne(id, x, y) }
+  }
+  const wheel = (e) => {
+    e.preventDefault()
+    flight = null; glide = null
+    const [x, y] = at(e), step = clamp(e.deltaY * (e.deltaMode === 1 ? 24 : e.deltaMode === 2 ? 300 : 1) * (e.ctrlKey ? 5 : 1), -240, 240) * 0.0016
+    if (!zoomAt || Math.hypot(x - zoomAt.sx, y - zoomAt.sy) > 4 || Math.abs(zoomLeft) < 0.01) zoomAt = Object.assign(hit(x, y) || centre(), { sx: x, sy: y })
+    zoomLeft = clamp(zoomLeft + step, -1.4, 1.4)
+    dirty = true
+  }
+  const dbl = (e) => { const p = hit(...at(e)); if (p) goTo({ x: p.x, z: p.z, far: Math.max(3, camera.position.distanceTo(p) * 0.4), yaw: eye.yaw, pitch: Math.min(eye.pitch, -0.35) }) }
+  const menu = (e) => e.preventDefault()
+  const FLY = { KeyW: 'f', ArrowUp: 'f', KeyS: 'b', ArrowDown: 'b', KeyA: 'l', KeyD: 'r', ArrowLeft: 'tl', ArrowRight: 'tr', KeyE: 'u', PageUp: 'u', KeyQ: 'd', PageDown: 'd', KeyR: 'pu', KeyF: 'pd' }
+  const typing = (t) => t?.closest?.('input, textarea, select, [contenteditable], [role="dialog"]')
+  const kd = (e) => {
+    if (typing(e.target) || e.ctrlKey || e.metaKey || e.altKey) return
+    if (e.code.startsWith('Shift')) keys.add('fast')
+    const k = FLY[e.code]
+    if (!k) return
+    e.preventDefault()
+    keys.add(k); halt(); dirty = true
+  }
+  const ku = (e) => { if (e.code.startsWith('Shift')) keys.delete('fast'); keys.delete(FLY[e.code]) }
+  const blur = () => { keys.clear(); Object.assign(stick, { x: 0, y: 0, up: 0 }) }
+
+  function fly(dt) {
+    const k = (n) => (keys.has(n) ? 1 : 0)
+    const f = k('f') - k('b') + stick.y, s = k('r') - k('l') + stick.x, u = k('u') - k('d') + stick.up
+    const t = k('tl') - k('tr'), p = k('pu') - k('pd')
+    if (!f && !s && !u && !t && !p) return
+    const over = Math.max(0.3, eye.y - floor(eye.x, eye.z)), v = clamp(over * 0.9, 0.5, 900) * (k('fast') ? 3 : 1) * dt
+    const g0 = floor(eye.x, eye.z)
+    eye.x += (-Math.sin(eye.yaw) * f + Math.cos(eye.yaw) * s) * v
+    eye.z += (-Math.cos(eye.yaw) * f - Math.sin(eye.yaw) * s) * v
+    if (over < 6) eye.y += Math.max(0, floor(eye.x, eye.z) - g0) // follow rising ground
+    eye.y += u * v
+    eye.yaw += t * dt * 0.9
+    eye.pitch += p * dt * 0.7
+    place()
+  }
+
+  // ---- fly to a place: rise, cross, come down
+  function goTo(to, { jump = false, onDone } = {}) {
+    halt()
+    const x = to.x ?? toX(to.lon), z = to.z ?? toZ(to.lat)
+    const c = centre(), far0 = camera.position.distanceTo(c)
+    const gap = Math.hypot(x - c.x, z - c.z)
+    const bump = Math.max(0, Math.log(Math.max(1, (gap * 0.75) / Math.max(far0, to.far))))
+    flight = { a: { x: c.x, z: c.z, far: far0, yaw: eye.yaw, pitch: eye.pitch }, b: { x, z, far: to.far, yaw: to.yaw ?? 0, pitch: to.pitch ?? -0.5 },
+      y0: c.y, bump, t: 0, d: jump || calm ? 0.001 : clamp(1.4 + gap / 700 + Math.abs(Math.log(far0 / to.far)) * 0.35, 1.4, 5), onDone }
+    dirty = true
+  }
+  function flyOn(dt) {
+    const f = flight
+    f.t = Math.min(1, f.t + dt / f.d)
+    const e = f.t < 0.5 ? 4 * f.t ** 3 : 1 - (-2 * f.t + 2) ** 3 / 2
+    const x = f.a.x + (f.b.x - f.a.x) * e, z = f.a.z + (f.b.z - f.a.z) * e, g = floor(x, z)
+    const y = f.y0 + (g - f.y0) * Math.min(1, e * 1.5)
+    const far = Math.exp(Math.log(f.a.far) + (Math.log(f.b.far) - Math.log(f.a.far)) * e + f.bump * Math.sin(Math.PI * e))
+    eye.yaw = f.a.yaw + turnBy(f.a.yaw, f.b.yaw) * e
+    eye.pitch = f.a.pitch + (f.b.pitch - f.a.pitch) * e
+    const d = look(eye.yaw, eye.pitch)
+    eye.x = x - d.x * far; eye.y = y - d.y * far; eye.z = z - d.z * far
+    place()
+    // the ground there may still be arriving: hold the view until it has settled
+    if (f.t >= 1 && (pending === 0 || (f.hold = (f.hold || 0) + dt) > 6)) { flight = null; f.onDone?.() }
+  }
+
+  // ---- names
+  let marks = [], shown = [], chosen = null, lastNames = 0
+  const pool = []
+  const v3 = new THREE.Vector3()
+  function setMarks(list) {
+    marks = list.map((m) => ({ ...m, x: toX(m.lon), z: toZ(m.lat) }))
+    lastNames = 0
+    dirty = true
+  }
+  const hidden = (m) => { // is a mountain in the way?
+    const o = camera.position, dx = m.x - o.x, dy = m.y - o.y, dz = m.z - o.z, len = Math.hypot(dx, dy, dz)
+    if (o.y > 60 * ex) return false
+    for (let i = 1; i < 26; i++) { const t = (i / 26) ** 0.8 * 0.985; if (o.y + dy * t + 0.05 * ex + len * 0.0006 < floor(o.x + dx * t, o.z + dz * t)) return true }
+    return false
+  }
+  function chooseNames() {
+    const cand = []
+    for (const m of marks) {
+      const d = Math.hypot(m.x - eye.x, eye.y, m.z - eye.z)
+      if (d > m.reach && m !== chosen && m.key !== chosen) continue
+      m.y = floor(m.x, m.z) + 0.02 * ex
+      v3.set(m.x, m.y, m.z).project(camera)
+      if (v3.z > 1 || Math.abs(v3.x) > 1.02 || Math.abs(v3.y) > 1.02) continue
+      m.sx = (v3.x * 0.5 + 0.5) * W; m.sy = (0.5 - v3.y * 0.5) * H
+      cand.push([m.key === chosen ? -1e9 : m.rank * 1000 + d, m])
+    }
+    cand.sort((a, b) => a[0] - b[0])
+    const taken = [], out = [], most = small ? 28 : 60
+    for (const [, m] of cand) {
+      if (out.length >= most) break
+      const w = m.name.length * (m.area ? 7.6 : 6.4) + (m.area ? 10 : 24), h = m.area ? 18 : 24, x0 = m.sx - w / 2, y0 = m.sy - (m.area ? h / 2 : h + 14)
+      if (taken.some((b) => x0 < b[2] && x0 + w > b[0] && y0 < b[3] && y0 + h > b[1])) continue
+      if (m.key !== chosen && hidden(m)) continue
+      taken.push([x0 - 3, y0 - 2, x0 + w + 3, y0 + h + 2])
+      out.push(m)
+    }
+    const now = new Set(out)
+    for (const m of shown) if (!now.has(m)) { m.el.className = 't3-mark'; m.el.style.display = 'none'; pool.push(m.el); m.el = null }
+    for (const m of out) if (!m.el) {
+      const el = m.el = pool.pop() || layer.appendChild(document.createElement('div'))
+      el.className = `t3-mark${m.area ? ' is-area' : ''}${m.state ? ' is-state' : ''}`
+      el.style.display = ''
+      el.style.setProperty('--c', m.color)
+      el.textContent = m.name
+    }
+    for (const m of out) m.el.classList.toggle('is-on', m.key === chosen)
+    shown = out
+  }
+  function placeNames() {
+    for (const m of shown) {
+      v3.set(m.x, m.y, m.z).project(camera)
+      m.sx = (v3.x * 0.5 + 0.5) * W; m.sy = (0.5 - v3.y * 0.5) * H
+      m.el.style.transform = v3.z > 1 ? 'translate(-999px,-999px)' : `translate(${m.sx.toFixed(1)}px,${m.sy.toFixed(1)}px) translate(-50%,${m.area ? '-50%' : '-100%'})`
+    }
+  }
+  function pick(x, y) {
+    let best = null, near = 1e9
+    for (const m of shown) {
+      if (m.state) continue
+      const w = m.name.length * 3.4 + 14, h = m.area ? 12 : 22, dx = Math.max(0, Math.abs(x - m.sx) - w), dy = Math.max(0, Math.abs(y - (m.area ? m.sy : m.sy - 22)) - h)
+      const d = Math.hypot(dx, dy)
+      if (d < 8 && d + Math.abs(x - m.sx) * 0.01 < near) { near = d + Math.abs(x - m.sx) * 0.01; best = m }
+    }
+    onPick?.(best)
+  }
+
+  // ---- frames
+  const size = () => {
+    const r = canvas.parentElement.getBoundingClientRect()
+    W = Math.max(1, r.width); H = Math.max(1, r.height)
+    renderer.setPixelRatio(sharp)
+    renderer.setSize(W, H, false)
+    camera.aspect = W / H
+    camera.fov = W < H ? 58 : 48
+    if (inset) camera.setViewOffset(W, H, -inset / 2, 0, W, H) // the middle of the view is the middle of what is left free
+    else camera.clearViewOffset()
+    place()
+  }
+  let last = performance.now(), slow = 0, told = 0, frames = 0
+  function frame(now) {
+    if (stopped) return
+    requestAnimationFrame(frame)
+    const real = (now - last) / 1000, dt = Math.min(0.1, real)
+    last = now
+    if (document.hidden) return
+    if (flight) flyOn(dt)
+    else {
+      fly(dt)
+      if (glide) {
+        eye.x += glide.x * dt; eye.z += glide.y * dt
+        glide.multiplyScalar(Math.exp(-dt * 4.5))
+        if (glide.length() < 0.01 * Math.max(0.2, eye.y)) glide = null
+        place()
+      }
+      if (Math.abs(zoomLeft) > 0.002 && zoomAt) { const k = zoomLeft * (1 - Math.exp(-dt * 11)); zoomLeft -= k; reach(zoomAt, Math.exp(k)) }
+    }
+    if (!dirty && !pending) return
+    if (dirty || now - told > 250) pending = tiles.update(camera, H, ex, 1)
+    if (dirty) {
+      dirty = false
+      if (now - lastNames > 140) { chooseNames(); lastNames = now } else later()
+      renderer.render(scene, camera)
+      placeNames()
+      // a slow device gets a softer picture rather than a jerky one
+      if (++frames > 20) slow = slow * 0.95 + (real > 0.04 && real < 0.4 ? 0.05 : 0)
+      if (slow > 0.6 && sharp > 0.8) { sharp = Math.max(0.8, sharp * 0.8); slow = 0; frames = 0; size() }
+    }
+    if (now - told > 120) { told = now; tell() }
+  }
+  let laterId = 0
+  const later = () => { clearTimeout(laterId); laterId = setTimeout(() => { dirty = true }, 150) }
+  function tell() {
+    const c = centre(), wx = xToWx(c.x), wy = zToWy(c.z), g = tiles.ground(eye.x, eye.z)
+    onLoading?.({ pending, arrived: tiles.arrived })
+    onView?.({ lat: wyToLat(wy), lon: wxToLon(wx), ground: Math.round((c.y / ex / stretch(c.z)) * 1000), above: (eye.y - g * ex) / stretch(eye.z), yaw: eye.yaw, pitch: eye.pitch, flying: !!flight })
+  }
+
+  const lost = (e) => { e.preventDefault(); onLost?.() }
+  canvas.addEventListener('pointerdown', down)
+  canvas.addEventListener('pointermove', drag)
+  canvas.addEventListener('pointerup', up)
+  canvas.addEventListener('pointercancel', up)
+  canvas.addEventListener('wheel', wheel, { passive: false })
+  canvas.addEventListener('dblclick', dbl)
+  canvas.addEventListener('contextmenu', menu)
+  canvas.addEventListener('webglcontextlost', lost)
+  window.addEventListener('keydown', kd)
+  window.addEventListener('keyup', ku)
+  window.addEventListener('blur', blur)
+  const ro = new ResizeObserver(size)
+  ro.observe(canvas.parentElement)
+  size()
+  requestAnimationFrame(frame)
+
+  return {
+    goTo, setMarks, small,
+    stick(x, y) { stick.x = x; stick.y = y; if (x || y) { halt(); dirty = true } },
+    rise(u) { stick.up = u; if (u) { halt(); dirty = true } },
+    zoom(k) { flight = null; glide = null; zoomAt = Object.assign(centre(), { sx: -1, sy: -1 }); zoomLeft = clamp(zoomLeft + k, -1.4, 1.4); dirty = true },
+    north() { const c = centre(), a = eye.yaw; if (calm) return orbit(c, turnBy(a, 0), 0); goTo({ x: c.x, z: c.z, far: camera.position.distanceTo(c), yaw: 0, pitch: Math.min(-0.05, eye.pitch) }) },
+    setMode(m) { mode = m },
+    setInset(px) { if (px !== inset) { inset = px; size() } },
+    setHeights(k) { // keep the same clearance above the ground
+      const g = tiles.ground(eye.x, eye.z)
+      eye.y += g * (k - ex)
+      ex = k; air.uEx.value = k
+      lastNames = 0
+      place()
+    },
+    choose(key) { chosen = key; lastNames = 0; dirty = true },
+    show({ outline, states, rivers }) { material.uniforms.uShow.value.set(outline ? 1 : 0, states ? 1 : 0, rivers ? 1 : 0); dirty = true },
+    lines(name, fc) {
+      lines.set(name, fc)
+      if (name === 'outline') { // the shape of India, as a soft picture: the land around it is drawn quieter
+        const ctx = indiaPic.getContext('2d'), n = indiaPic.width
+        ctx.fillStyle = '#000'; ctx.fillRect(0, 0, n, n)
+        ctx.fillStyle = '#fff'; ctx.beginPath()
+        for (const f of fc.features) for (const p of f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates) for (const r of p) {
+          r.forEach(([lo, la], i) => { const x = ((toX(lo) - BOX.x0) / (BOX.x1 - BOX.x0)) * n, y = ((toZ(la) - BOX.z0) / (BOX.z1 - BOX.z0)) * n; i ? ctx.lineTo(x, y) : ctx.moveTo(x, y) })
+          ctx.closePath()
+        }
+        ctx.fill('evenodd')
+        india.needsUpdate = true
+      }
+      dirty = true
+    },
+    // for tests
+    get eye() { return { ...eye, ex, pending, arrived: tiles.arrived, sharp, tris: renderer.info.render.triangles, calls: renderer.info.render.calls, names: shown.map((m) => m.name), textures: renderer.info.memory.textures } },
+    dispose() {
+      stopped = true
+      clearTimeout(laterId)
+      ro.disconnect()
+      for (const [n, f] of [['pointerdown', down], ['pointermove', drag], ['pointerup', up], ['pointercancel', up], ['wheel', wheel], ['dblclick', dbl], ['contextmenu', menu], ['webglcontextlost', lost]]) canvas.removeEventListener(n, f)
+      window.removeEventListener('keydown', kd); window.removeEventListener('keyup', ku); window.removeEventListener('blur', blur)
+      tiles.dispose()
+      grain.dispose(); india.dispose(); material.dispose(); sky.geometry.dispose(); sky.material.dispose()
+      renderer.dispose()
+      layer.replaceChildren()
+    },
+  }
+}
