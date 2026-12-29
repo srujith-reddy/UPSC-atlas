@@ -22,8 +22,7 @@
 .mains__paperhead small { margin-left: 8px; font-size: 12.5px; font-weight: 400; color: var(--text-3); }
 .mains__section h3 { margin: 10px 0 6px; font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-3); }
 .mains__note, .mains__empty { margin: 8px 0 0; color: var(--text-3); font-size: 12.5px; line-height: 1.5; }
-.mains__scan { margin: 0; padding: 9px 12px; border-radius: 10px; background: var(--bg-2); border: 1px solid var(--line); color: var(--text-2); font-size: 13px; }
-.mains__scan a { color: var(--accent-2); }
+.mains__old { margin: 0; padding: 9px 12px; border-radius: 10px; background: var(--bg-2); border: 1px solid var(--line); color: var(--text-2); font-size: 13px; }
 .mains__section .mains__instr { margin: 12px 0 6px; font-size: 13.5px; font-weight: 500; letter-spacing: 0; text-transform: none; color: var(--text-2); }
 .mains__instr b { margin-right: 6px; color: var(--accent-2); }
 .mains__sub { margin: 12px 0 0; font-size: 14px; font-weight: 600; color: var(--text-2); }
@@ -75,6 +74,10 @@
 .mq__n { flex: none; min-width: 34px; color: var(--accent-2); font-weight: 700; font-size: 13px; font-variant-numeric: tabular-nums; }
 .mq__body { min-width: 0; display: grid; gap: 6px; }
 .mq__text { margin: 0; font-size: 14.5px; line-height: 1.6; white-space: pre-line; overflow-wrap: anywhere; }
+.mains [lang="hi"] { font-family: var(--hindi); letter-spacing: 0; }
+.mq__hi { display: grid; gap: 6px; }
+.mq__hi .mq__text { font-size: 15.5px; line-height: 1.75; }
+.mq__nohi { margin: 0; color: var(--text-3); font-size: 12.5px; }
 .mq__marks { white-space: nowrap; color: var(--text-2); }
 .mq__tablewrap { overflow-x: auto; }
 .mq__table { border-collapse: collapse; font-size: 13.5px; font-variant-numeric: tabular-nums; }

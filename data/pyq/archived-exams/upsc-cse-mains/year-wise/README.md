@@ -23,12 +23,20 @@ Each year lists papers in order. Each question has a stable ID and printed numbe
 | [2012](2012.json) | 35 | 30 | — | — | 65 |
 | [2011](2011.json) | 43 | 56 | — | — | 99 |
 
-## Sources and verification
+## Checks
 
-- 2013–2026 uses [WriteUPSC](https://www.writeupsc.app/upsc-mains-pyq) paper transcriptions. The importer checked continuous numbering and the listed order. Wording and order have not been independently verified against every official UPSC PDF.
-- 2011–2012 follows the two-paper format. The text, tables, marks and word limits were typed from [Vasavi Academy's paper scans](https://vasaviacademy.com/upsc-previous-mains), page by page. `groups` holds the printed instruction of each question. Lines that start with `|` are table rows, the first one being the heading. The bar chart in 2012 Paper II Q6(c) is not redrawn: it repeats the table above it.
-- 2023 GS IV Q4(b) was missing from the source and was added from two coaching sites that print the paper.
-- Each paper includes its source URL. No inferred theme labels have been used to determine paper or position.
+- 2013–2026: numbering is continuous and in printed order. The English wording has not been compared word by word with every official paper.
+- 2011–2012 follow the two-paper format. Text, tables, marks and word limits were typed page by page. `groups` holds the printed instruction of each question. Lines that start with `|` are table rows, the first one being the heading. The bar chart in 2012 Paper II Q6(c) is not redrawn: it repeats the table above it.
+
+## Hindi
+
+`hindi/<year>.json` holds the Hindi text of the same 1,202 questions, as UPSC printed it, by question ID (`questions`) and, for 2011–2012, the printed instruction of each question (`groups`). It is not a translation.
+
+- 2011–2012 and 2014–2026 were read from the printed pages twice, the readings compared, and words that differed settled on the page image. 2013 has not been checked against the printed paper.
+- Obvious printing slips (a wrong vowel sign, a repeated word) are corrected. Where the Hindi and English of a paper differ in meaning, the Hindi is left as printed, for example 2013 GS III Q13, which has no Hindi for the last English sentence.
+- The "answer in 150 words" lines are left out because the word limit is shown separately.
+
+[../syllabus-hindi.json](../syllabus-hindi.json) holds the Hindi of everything else: the 60 syllabus pointers in UPSC's own Hindi wording, our Hindi names for the 301 micro-themes, 72 themes and their sections, the other lines of the full Mains syllabus, and the name and page of each optional subject. `node scripts/mains.mjs` writes both to `public/data/mains/hindi.json`, which the page loads only when Hindi is chosen, and stops if any topic has no Hindi name.
 
 ## Topics
 
@@ -38,7 +46,4 @@ Each year lists papers in order. Each question has a stable ID and printed numbe
 
 ## Marks and word limits
 
-[marks.json](marks.json) gives `[marks, words]` for every 2013–2026 question. Each paper adds up to 250 marks.
-
-- 2016–2026: every question compared with [upsckata](https://upsckata.com/pyq-mains), which transcribes the official UPSC PDFs and links each one.
-- 2013–2015 are not on that site. The figures come from published copies of the papers. The points on which copies differed (2013 GS III Q14–15, 2013 GS IV Q5–6, 2015 GS IV Q14) were settled by at least two copies that agree and by the 250 total.
+[marks.json](marks.json) gives `[marks, words]` for every 2013–2026 question. Each paper adds up to 250 marks. Where published copies differed (2013 GS III Q14–15, 2013 GS IV Q5–6, 2015 GS IV Q14), the figure is the one that at least two copies agree on and that fits the 250 total.
