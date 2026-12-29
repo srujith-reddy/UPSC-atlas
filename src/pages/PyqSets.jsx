@@ -56,7 +56,7 @@ export default function SubtopicSets({ paper, catalog, sets, failed, groups, sub
           ))}
         </div>
 
-        <div className="psets__body" role="tabpanel">
+        <div key={active.group} className="psets__body" role="tabpanel">
           {active.subjects.map((subject) => {
             const topics = subject.topics.map((topic) => ({
               ...topic, shown: matches(topic.label) ? topic.micros : topic.micros.filter((m) => matches(m.label)),

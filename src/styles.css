@@ -786,7 +786,11 @@ button { font: inherit; color: inherit; cursor: pointer; }
 }
 .psets__tab span { margin-left: 4px; color: var(--text-3, var(--text-2)); font-variant-numeric: tabular-nums; opacity: .8; }
 .psets__tab[aria-selected="true"] { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--text); }
-.psets__body { display: grid; gap: 8px; }
+/* a long list scrolls inside the box; at either end the page takes over the scroll */
+.psets__body {
+  display: grid; gap: 8px; align-content: start; max-height: min(560px, 70vh); overflow-y: auto; margin: 0 -8px -4px; padding: 2px 8px 4px;
+  scrollbar-width: thin; scrollbar-color: var(--line-2) transparent;
+}
 .psets__subject { display: grid; gap: 6px; }
 .psets__subject-h { margin: 8px 0 2px; font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
 .psets__topic { border: 1px solid var(--line-2); border-radius: 12px; }
