@@ -48,8 +48,20 @@ export function DatePicker({ id, label, value, onChange, min, max }) {
   </Box>
 }
 
-function Calendar({ value, min, max, pick }) {
-  const [at, setAt] = useState(value || min), [keys, setKeys] = useState(false) // at: the day the arrow keys stand on
+/** Several dates: a tap adds a day or takes it away, and the calendar stays open until Done. value: sorted days. */
+export function DatesPicker({ id, label, value, onChange, min, max, most }) {
+  const [open, setOpen] = useState(false)
+  const toggle = (d) => onChange(value.includes(d) ? value.filter((x) => x !== d) : [...value, d].sort())
+  const text = value.length === 1 ? '1 date chosen' : `${value.length} dates chosen`
+  return <Box id={id} label={label} name={label} value={value.length ? text : ''} empty="Choose the dates" icon={CALENDAR} open={open} setOpen={setOpen}>
+    <Calendar value={value} min={min} max={max} pick={toggle} full={value.length >= most} />
+    <footer className="pk-foot"><span className="pk-count" aria-live="polite">{value.length >= most ? `${most} dates is the most` : value.length ? text : 'Tap each date'}</span><button type="button" className="btn btn--primary" disabled={!value.length} onClick={() => setOpen(false)}>Done</button></footer>
+  </Box>
+}
+
+function Calendar({ value, min, max, pick, full }) {
+  const chosen = [value].flat()
+  const [at, setAt] = useState(chosen[0] || min), [keys, setKeys] = useState(false) // at: the day the arrow keys stand on
   const grid = useRef(null)
   const [y, m] = at.split('-').map(Number), month = at.slice(0, 7), lead = new Date(Date.UTC(y, m - 1, 1)).getUTCDay(), count = new Date(Date.UTC(y, m, 0)).getUTCDate()
   const inside = (d) => (d < min ? min : d > max ? max : d)
@@ -67,8 +79,8 @@ function Calendar({ value, min, max, pick }) {
     <header className="pk-month">{arrow(-1, 'Month before', month <= min.slice(0, 7))}<strong aria-live="polite">{say(`${month}-01`, { month: 'long', year: 'numeric' })}</strong>{arrow(1, 'Next month', month >= max.slice(0, 7))}</header>
     <div className="pk-days" ref={grid} onKeyDown={move}>
       {['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].map((d) => <small key={d} aria-hidden>{d}</small>)}
-      {Array.from({ length: count }, (_, i) => { const d = `${month}-${p2(i + 1)}`; return <button key={d} type="button" style={i ? undefined : { gridColumnStart: lead + 1 }} disabled={d < min || d > max} tabIndex={d === at ? 0 : -1} data-first={d === at || undefined}
-        className={d === min ? 'is-today' : ''} aria-pressed={d === value} aria-label={say(d, { weekday: 'long', day: 'numeric', month: 'long' })} onClick={() => pick(d)}>{i + 1}</button> })}
+      {Array.from({ length: count }, (_, i) => { const d = `${month}-${p2(i + 1)}`; return <button key={d} type="button" style={i ? undefined : { gridColumnStart: lead + 1 }} disabled={d < min || d > max || (full && !chosen.includes(d))} tabIndex={d === at ? 0 : -1} data-first={d === at || undefined}
+        className={d === min ? 'is-today' : ''} aria-pressed={chosen.includes(d)} aria-label={say(d, { weekday: 'long', day: 'numeric', month: 'long' })} onClick={() => pick(d)}>{i + 1}</button> })}
     </div>
   </>
 }

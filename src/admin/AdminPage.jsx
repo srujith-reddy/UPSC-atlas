@@ -4,7 +4,7 @@ import { supabase } from '../supabase.js'
 import { PARTS } from '../review.js'
 import { SECTIONS, markOwner } from '../visitor.js'
 import { joinLiveVisitors, useLiveVisitors } from '../liveVisitors.js'
-import { MODES, hours } from '../openMocks/api.js'
+import { MODES, datesOf, hours } from '../openMocks/api.js'
 import './admin.css'
 
 // The owner's numbers. Everything comes from admin_report (supabase/admin.sql), admin_visits and admin_insights (admin-filters.sql),
@@ -321,7 +321,7 @@ function Mocks({ list, problem, reload }) {
   }
   const items = (status) => <ul className="ad-words ad-mocks">{list.filter((m) => m.status === status).map((m) => <li key={m.id}>
     <div>
-      <p><b>{m.institute}</b>, {date(m.date, { weekday: 'short', year: 'numeric' })}</p>
+      <p><b>{m.institute}</b>, {datesOf(m).map((d) => date(d, { weekday: 'short', year: 'numeric' })).join(' · ')}</p>
       <p>{[m.gs && `GS: ${hours(m.gs_start, m.gs_end)}`, m.csat && `CSAT: ${hours(m.csat_start, m.csat_end)}`, MODES[m.mode] + (m.places.length ? `: ${m.places.join(', ')}` : '')].filter(Boolean).join(' · ')}</p>
       {m.info && <p>{m.info}</p>}
       {m.link && <p><a href={m.link} target="_blank" rel="noopener noreferrer nofollow">{m.link}</a></p>}
@@ -333,7 +333,7 @@ function Mocks({ list, problem, reload }) {
   return <>
     {failed && <p className="ad-none" role="alert">{failed}</p>}
     <Card title="Waiting for you" note="Nobody sees these until you approve them. Check the date and the link with the institute first.">{waiting ? items('waiting') : <p className="ad-none">Nothing is waiting.</p>}</Card>
-    <Card title="On the site" note="Each one leaves the page by itself after its date.">{showing ? items('approved') : <p className="ad-none">No open mock is showing.</p>}</Card>
+    <Card title="On the site" note="Each one leaves the page by itself after its last date.">{showing ? items('approved') : <p className="ad-none">No open mock is showing.</p>}</Card>
   </>
 }
 
