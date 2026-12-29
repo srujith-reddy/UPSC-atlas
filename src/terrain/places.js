@@ -56,7 +56,7 @@ export const GROUPS = [
 export const ITEMS = GROUPS.flatMap((g) => g.items)
 
 // from how far away a name takes part (km; a layer's markers always do), and which names win when space is short
-const REACH = { np: 650, lakes: 320, glaciers: 260, ranges: 5200, plateaus: 5200, plains: 5200, deserts: 5200, coasts: 5200, peaks: 1500, passes: 700, hills: 900, otherhills: 900 }
+const REACH = { np: 650, lakes: 320, glaciers: 260, ranges: 9000, plateaus: 9000, plains: 9000, deserts: 9000, coasts: 9000, peaks: 1500, passes: 700, hills: 900, otherhills: 900 }
 const RANK = { np: 6.5, glaciers: 7, lakes: 7.5, ranges: 2, plateaus: 2, plains: 2, deserts: 2, coasts: 2, hills: 3, otherhills: 3, peaks: 4, passes: 5 }
 const SIGN = { np: 'sign-tree', lakes: 'sign-drop' } // these have no symbol of their own on the flat map
 export const iconOf = (it) => SIGN[it.id] || it.icon || it.sign
@@ -78,15 +78,15 @@ export function toMark(it, f) {
   const p = f.properties, [lon, lat] = f.geometry.coordinates
   const m = { key: keyOf(it.id, p), name: p.short || p.name, layer: it.id, label: it.label, color: (it.colorBy && p[it.colorBy]) || it.color, lon, lat, props: p,
     reach: REACH[it.id] ?? 1100, rank: RANK[it.id] ?? 6, icon: iconOf(it), area: !!(it.label_only || it.labelStyle) }
-  if (it.id === 'states') Object.assign(m, { state: true, area: true, color: '#f8fafc', reach: p.area_km2 > 20000 ? 5200 : 1100, rank: p.area_km2 > 80000 ? 1 : 2.6 })
+  if (it.id === 'states') Object.assign(m, { state: true, area: true, color: '#f8fafc', reach: p.area_km2 > 20000 ? 9000 : 1100, rank: p.area_km2 > 80000 ? 1 : 2.6 })
   if (it.id === 'rivers') Object.assign(m, { line: true, area: true, reach: (p.lk || 0) > 700 ? 2400 : (p.lk || 0) > 250 ? 900 : 350, rank: 3.5 - Math.min(0.9, (p.lk || 0) / 3000) })
   if (p.ele_m && ['peaks', 'passes'].includes(it.id)) m.sub = `${Number(p.ele_m).toLocaleString('en-IN')} m`
   if (it.id === 'rivers') m.rot = p.rot
   if (['Deccan Plateau', 'Thar Desert', 'Indo-Gangetic Plain', 'Western Ghats (Sahyadri)', 'Eastern Ghats', 'Aravalli Range'].includes(p.name)) m.rank = 0.8 // the big shapes are named before the states
   else if (it.id === 'ranges') m.rank -= Math.min(0.9, (p.area_km2 || 0) / 60000)
   if (p.name.startsWith('Dadra and')) m.name = 'DNH & DD'
-  if (it.line && it.id !== 'states' && it.id !== 'rivers') Object.assign(m, { line: true, area: true, rot: p.rot, icon: null, reach: 5200, rank: 1.5 })
-  if (it.timeSlider) Object.assign(m, { area: true, reach: 5200, rank: 1 })
+  if (it.line && it.id !== 'states' && it.id !== 'rivers') Object.assign(m, { line: true, area: true, rot: p.rot, icon: null, reach: 9000, rank: 1.5 })
+  if (it.timeSlider) Object.assign(m, { area: true, reach: 9000, rank: 1 })
   if (it.id === 'np') m.name = p.name.replace(' National Park', ' NP')
   if (it.id === 'peaks') m.rank -= Number(p.ele_m || 0) / 10000
   if (it.id === 'peaks' && Number(p.ele_m) < 3000) m.reach = 900

@@ -1,10 +1,10 @@
 /* 3D terrain of India. The panel, the place card and the map switch are the atlas's own (styles.css). */
-.t3-stage { overflow: hidden; background: #0b1524; }
+.t3-stage { isolation: isolate; /* nothing drawn on the map may cover a panel */ overflow: hidden; background: #0b1524; }
 .t3-stage canvas { display: block; width: 100%; height: 100%; touch-action: none; cursor: grab; outline: none; }
 .t3-stage canvas:active { cursor: grabbing; }
 .t3 { --glass: rgba(9, 15, 26, 0.72); --edge: rgba(255, 255, 255, 0.14); --ink: #eef2f7; }
 .t3-stage::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse at 50% 45%, transparent 62%, rgba(4, 8, 18, 0.34)); }
-.t3-stage > :is(.t3-pad, .t3-quick, .t3-opts, .t3-legend, .t3-fly, .t3-tips, .t3-busy) { z-index: 3; }
+.t3-stage > :is(.t3-pad, .t3-quick, .t3-opts, .t3-legend, .t3-fly) { z-index: 3; }
 .t3-names { position: absolute; inset: 0; z-index: 1; overflow: hidden; pointer-events: none; }
 
 /* names: a dark pill with its kind's symbol for places, lettering on the land for areas */
@@ -90,13 +90,23 @@ body:has(.t3) .cmd-cube { left: auto !important; right: 14px !important; top: au
 .t3-broken { display: grid; gap: 10px; justify-items: center; text-align: center; }
 .t3-broken p { margin: 0; }
 
-.t3-stage > .t3-tips { z-index: 8; }
-.t3-tips { position: absolute; left: 50%; bottom: 70px; transform: translateX(-50%); width: min(460px, calc(100% - 32px)); padding: 16px 20px 18px; border-radius: 16px; background: var(--k7); backdrop-filter: blur(16px);
-  border: 1px solid var(--line-2); box-shadow: 0 20px 60px var(--k8); }
-.t3.has-browser .t3-tips { left: calc(50% + 176px); }
-.t3-tips h2 { margin: 0 0 8px; font: 600 18px var(--display); }
-.t3-tips ul { margin: 0 0 14px; padding: 0; list-style: none; display: grid; gap: 7px; font-size: 13.5px; line-height: 1.45; color: var(--text-2); }
-.t3-tips b { color: var(--text); font-weight: 600; }
+.t3-tips { position: absolute; z-index: 6; top: 12px; right: 14px; width: 236px; padding: 8px 14px 6px; border-radius: 14px; border: 1px solid var(--line-2); background: var(--bg-2, var(--surface)); box-shadow: 0 14px 40px rgba(2, 6, 14, 0.42); }
+.t3-tips header { display: flex; align-items: center; justify-content: space-between; margin: 0 -4px 4px 0; }
+.t3-tips h2 { margin: 0; font: 600 15px/1.3 var(--display); }
+.t3-tips header button { display: grid; place-items: center; width: 32px; height: 32px; border: 0; border-radius: 8px; background: none; color: var(--text-3); cursor: pointer; }
+.t3-tips header button:hover { background: var(--surface); color: var(--text); }
+.t3-tips header svg { width: 18px; height: 18px; }
+.t3-tips ul { margin: 0; padding: 0; list-style: none; }
+.t3-tips li { display: flex; align-items: center; gap: 10px; min-height: 32px; font-size: 13px; white-space: nowrap; color: var(--text-2); }
+.t3-tips li + li { border-top: 1px solid var(--line); }
+.t3-tips li svg { flex: none; overflow: visible; color: var(--text-3); }
+.t3-tips .is-lit { fill: var(--accent); stroke: none; }
+.t3-tips li b { margin-left: auto; color: var(--text); font-weight: 600; }
+.t3-tips details { margin-top: 4px; border-top: 1px solid var(--line); }
+.t3-tips summary { padding: 8px 0; font-size: 13px; font-weight: 600; color: var(--text-2); cursor: pointer; }
+.t3-tips summary:hover { color: var(--text); }
+.t3-tips__keys { display: flex; gap: 4px; }
+.t3-tips kbd { display: grid; place-items: center; min-width: 24px; height: 24px; padding: 0 6px; border: 1px solid var(--line-2); border-bottom-width: 2px; border-radius: 6px; background: var(--surface); color: var(--text); font: 600 11.5px var(--sans); }
 
 .t3-fly { position: absolute; left: 14px; bottom: calc(14px + env(safe-area-inset-bottom)); display: grid; justify-items: center; gap: 6px; }
 .t3-fly > span { text-shadow: 0 0 4px #050a14, 0 0 8px #050a14; color: #fff; }
@@ -134,7 +144,11 @@ body:has(.t3) .cmd-cube { left: auto !important; right: 14px !important; top: au
   .t3.has-view .info { top: 106px !important; bottom: auto !important; height: auto !important; }
   .t3.has-view .info .sheet-grip { visibility: hidden; height: 6px; }
   .t3-credit { font-size: 10px; padding: 6px 12px 8px; }
-  .t3-tips, .t3.has-browser .t3-tips { left: 50%; bottom: 20px; }
+  .t3-tips { top: auto; left: 10px; right: 10px; bottom: calc(10px + env(safe-area-inset-bottom)); width: auto; }
+  .t3-tips header button { width: 44px; height: 44px; margin: -6px -6px -6px 0; }
+  .t3-tips ul { display: grid; grid-template-columns: 1fr 1fr; column-gap: 18px; }
+  .t3-tips li + li { border: 0; }
+  .t3.has-browser .t3-tips { display: none; }
   body:has(.t3) .cmd-cube { left: 10px !important; right: auto !important; top: calc(var(--topbar-h, 56px) + 162px) !important; bottom: auto !important; }
 }
 /* brown names, lifted so that they read on brown land */

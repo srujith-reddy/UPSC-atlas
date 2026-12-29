@@ -348,7 +348,7 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
     cand.sort((a, b) => a[0] - b[0])
     // names keep clear of the buttons that lie over the map
     const o = canvas.getBoundingClientRect(), out = []
-    const taken = [...layer.parentElement.querySelectorAll('.t3-kind, .t3-pad, .t3-quick, .t3-opts, .t3-read')].map((n) => n.getBoundingClientRect()).filter((r) => r.width).map((r) => [r.left - o.left, r.top - o.top, r.right - o.left, r.bottom - o.top])
+    const taken = [...layer.closest('.t3').querySelectorAll('.t3-kind, .t3-pad, .t3-quick, .t3-opts, .t3-read, .t3-tips, .t3-fly, .mx, .info, .mode-switch, .atlas__panel:not(.is-collapsed)')].map((n) => n.getBoundingClientRect()).filter((r) => r.width).map((r) => [r.left - o.left, r.top - o.top, r.right - o.left, r.bottom - o.top])
     for (const [, m] of cand) {
       if (out.length >= most) break
       if (m.mute && m.key !== chosen) continue
@@ -505,6 +505,7 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
     goTo, setMarks, small,
     stick(x, y) { stick.x = x; stick.y = y; if (x || y) { halt(); dirty = true } },
     // a button held down: f b l r move, ol or turn, ou od tilt, zi zo zoom
+    nudge() { dirty = true; later() },
     hold(k, on) { if (on) { halt(); keys.add(k) } else keys.delete(k); dirty = true },
     tints(list) { lines.setTints(list); dirty = true },
     north() { const c = centre(), a = eye.yaw; if (calm) return orbit(c, turnBy(a, 0), 0); goTo({ x: c.x, z: c.z, far: camera.position.distanceTo(c), yaw: 0, pitch: Math.min(-0.05, eye.pitch) }) },

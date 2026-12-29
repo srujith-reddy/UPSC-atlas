@@ -279,6 +279,7 @@ export default function TerrainPage() {
     }).catch(() => {})
     return () => { old = true }
   }, [card])
+  useEffect(() => { world.current?.nudge() }, [tips, info, panel, on]) // names make room for what has opened
   const closeTips = () => { setTips(false); try { localStorage.setItem(TIPS, '1') } catch { /* private mode */ } }
 
   return (
@@ -377,7 +378,7 @@ export default function TerrainPage() {
         <canvas ref={canvas} aria-label="3D terrain of India. Drag to move, scroll to zoom, right-drag to turn." />
         <div ref={names} className="t3-names" aria-hidden />
         {!broken && ready && <div className="t3-read" ref={readout} />}
-        {!broken && <Navigate3D world={world} needle={needle} touch={touch} onHome={() => goView(VIEWS[0])} onHelp={() => setTips(true)} />}
+        {!broken && <Navigate3D world={world} needle={needle} touch={touch} onHome={() => goView(VIEWS[0])} onHelp={() => { if (tips && !info) closeTips(); else { setCard(null); setView(null); setTips(true) } }} />}
         {!broken && <div className="t3-opts">{options}</div>}
         {!broken && (
           <div className="t3-legend" role="group" aria-label="Kinds of feature on the map">
@@ -425,28 +426,68 @@ export default function TerrainPage() {
         </div>
       )}
 
-      {tips && !broken && ready && (
-        <div className="t3-tips" role="dialog" aria-label="How to move">
-          <h2>Move freely</h2>
-          {touch ? (
-            <ul>
-              <li><b>One finger</b> slides the land</li>
-              <li><b>Two fingers</b> pinch to zoom, twist to turn, slide up or down to tilt</li>
-              <li><b>The round stick</b> flies over the land; the buttons zoom, turn and tilt</li>
-              <li><b>Double tap</b> flies closer</li>
-            </ul>
-          ) : (
-            <ul>
-              <li><b>Drag</b> slides the land, <b>scroll</b> zooms to the pointer</li>
-              <li><b>Right-drag</b> (or Ctrl + drag) turns and tilts</li>
-              <li><b>W A S D</b> flies, <b>Q / E</b> goes down and up, <b>← →</b> turns, <b>R / F</b> looks up and down, <b>Shift</b> is faster</li>
-              <li><b>Double-click</b> flies closer; click a name to read about it</li>
-            </ul>
-          )}
-          <button className="btn btn--primary" onClick={closeTips}>Start exploring</button>
-        </div>
-      )}
+      {tips && !info && !broken && ready && <MoveHelp touch={touch} onClose={closeTips} onResize={() => world.current?.nudge()} />}
     </div>
+  )
+}
+
+// How to move: only what works on this device, one short line for each
+const MOUSE = { // a mouse with the part in use lit, and which way it goes
+  drag: <path className="is-lit" d="M7 10V8a5 5 0 0 1 5-5v7z" />,
+  wheel: <><path className="is-lit" d="M10.8 6.2h2.4v4.6h-2.4z" /><path d="m19.5 9 1.8-2 1.8 2M19.5 15l1.8 2 1.8-2" /></>,
+  right: <path className="is-lit" d="M17 10V8a5 5 0 0 0-5-5v7z" />,
+  twice: <><path className="is-lit" d="M7 10V8a5 5 0 0 1 5-5v7z" /><path d="M4.4 6.6A8 8 0 0 1 6 3.4M1.8 5.8A11 11 0 0 1 4 1.6" /></>,
+}
+const dot = (x, y) => <circle className="is-lit" cx={x} cy={y} r="2.6" />
+const TOUCH = {
+  one: <>{dot(12, 12)}<path d="M12 6V2.5M12 21.5V18M6 12H2.5M21.5 12H18" /></>,
+  pinch: <>{dot(7.5, 16.5)}{dot(16.5, 7.5)}<path d="M17 3h4v4M7 21H3v-4" /></>,
+  twist: <>{dot(8, 12)}{dot(16, 12)}<path d="M4.5 7.5A8.8 8.8 0 0 1 18 5.4M18.6 2v3.8h-3.8M19.5 16.5A8.8 8.8 0 0 1 6 18.6M5.4 22v-3.800h3.8" /></>,
+  tilt: <>{dot(8, 12)}{dot(16, 12)}<path d="m9.5 5 2.5-2.500L14.5 5M9.5 19l2.5 2.5 2.5-2.5" /></>,
+  twice: <>{dot(12, 12)}<circle cx="12" cy="12" r="5.6" /><circle cx="12" cy="12" r="9" /></>,
+}
+const Pic = ({ children }) => <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden>{children}</svg>
+const Mouse = ({ part }) => <Pic><rect x="7" y="3" width="10" height="18" rx="5" />{MOUSE[part]}</Pic>
+function MoveHelp({ touch, onClose, onResize }) {
+  useEffect(() => {
+    const esc = (e) => { if (e.key === 'Escape') onClose() }
+    window.addEventListener('keydown', esc)
+    return () => window.removeEventListener('keydown', esc)
+  }, [])
+  const row = (pic, how, what) => <li key={how}>{pic}<span>{how}</span><b>{what}</b></li>
+  const keys = (list, what) => <li key={what}><span className="t3-tips__keys">{list.map((k) => <kbd key={k}>{k}</kbd>)}</span><b>{what}</b></li>
+  return (
+    <section className="t3-tips" role="dialog" aria-label="How to move">
+      <header><h2>Controls</h2><button type="button" onClick={onClose} aria-label="Close controls" title="Close"><Pic><path d="m7 7 10 10M17 7 7 17" /></Pic></button></header>
+      {touch ? (
+        <ul>
+          {row(<Pic>{TOUCH.one}</Pic>, 'One finger', 'Move')}
+          {row(<Pic>{TOUCH.pinch}</Pic>, 'Pinch', 'Zoom')}
+          {row(<Pic>{TOUCH.twist}</Pic>, 'Twist', 'Turn')}
+          {row(<Pic>{TOUCH.tilt}</Pic>, 'Two fingers up', 'Tilt')}
+          {row(<Pic>{TOUCH.twice}</Pic>, 'Double tap', 'Closer')}
+        </ul>
+      ) : (
+        <>
+          <ul>
+            {row(<Mouse part="drag" />, 'Drag', 'Move')}
+            {row(<Mouse part="wheel" />, 'Scroll', 'Zoom')}
+            {row(<Mouse part="right" />, 'Right-drag', 'Turn and tilt')}
+            {row(<Mouse part="twice" />, 'Double-click', 'Fly closer')}
+          </ul>
+          <details onToggle={onResize}>
+            <summary>Keyboard</summary>
+            <ul>
+              {keys(['W', 'A', 'S', 'D'], 'Fly')}
+              {keys(['Q', 'E'], 'Down, up')}
+              {keys(['←', '→'], 'Turn')}
+              {keys(['R', 'F'], 'Look up, down')}
+              {keys(['Shift'], 'Faster')}
+            </ul>
+          </details>
+        </>
+      )}
+    </section>
   )
 }
 
