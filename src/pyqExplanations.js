@@ -21,3 +21,9 @@ export function explanationFile(q) {
   }
   return null
 }
+
+// Hindi solutions of the Civil Services GS paper, by year; a question without one shows its English solution
+const HINDI_YEARS = [2026]
+export function hindiExplanationFile(q) {
+  return (!q.exam || q.exam === 'cse') && HINDI_YEARS.includes(q.year) ? `/data/pyq/explanations-${q.year}-hindi.json` : null
+}
