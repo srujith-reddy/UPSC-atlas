@@ -4,9 +4,9 @@ import { FONT, GLYPHS } from '../maps/config.js'
 import { TRACKS } from './data/index.js'
 import { REGIONS } from './data/regions.js'
 import { fmtYear } from './scale.js'
-import { riversFor } from './rivers.js'
+import { RIVER_NAMES, riversFor } from './rivers.js'
 import { useTheme } from '../theme.js'
-import { tr } from './lang.js'
+import { tr, useLang } from './lang.js'
 import Spinner from '../Spinner.jsx'
 
 const EMPTY = { type: 'FeatureCollection', features: [] }
@@ -24,6 +24,38 @@ const PALETTE = ['#f59e0b', '#22d3ee', '#c084fc', '#f472b6', '#4ade80', '#fb7185
 
 let shapesP = null
 const loadShapes = () => (shapesP ||= Promise.all(['/data/history/regions.geojson', '/data/history/region_labels.geojson'].map((u) => fetch(u).then((r) => r.json()))))
+
+// Hindi labels: MapLibre places letters one by one, which breaks joined Devanagari letters, so the browser draws each
+// label as a picture. A label's picture is named "hi|size|text colour|halo colour|widest line|text" and is drawn when first needed.
+const hindiLabel = (size, color, halo, wide, text) => ['concat', 'hi|', ['to-string', size], '|', color, `|${halo}|${wide}|`, text]
+const HINDI_FONT = "'Inter', 'Noto Sans Devanagari', 'Nirmala UI', 'Kohinoor Devanagari', sans-serif"
+function drawHindiLabel(m, id) {
+  if (!id.startsWith('hi|') || m.hasImage(id)) return
+  const [, size, color, halo, wide, ...rest] = id.split('|')
+  const text = rest.join('|')
+  const px = +size, ratio = Math.max(2, Math.ceil(window.devicePixelRatio || 1)), pad = 3, line = Math.round(px * 1.4)
+  const ctx = document.createElement('canvas').getContext('2d')
+  const font = `600 ${px}px ${HINDI_FONT}`
+  ctx.font = font
+  const lines = []
+  for (const w of text.split(' ')) {
+    const joined = lines.length ? `${lines[lines.length - 1]} ${w}` : w
+    if (lines.length && ctx.measureText(joined).width <= +wide) lines[lines.length - 1] = joined
+    else lines.push(w)
+  }
+  const W = Math.ceil(Math.max(1, ...lines.map((l) => ctx.measureText(l).width))) + pad * 2
+  const H = line * lines.length + pad * 2
+  ctx.canvas.width = W * ratio
+  ctx.canvas.height = H * ratio
+  ctx.scale(ratio, ratio)
+  Object.assign(ctx, { font, textAlign: 'center', textBaseline: 'alphabetic', lineJoin: 'round', lineWidth: 3, strokeStyle: halo, fillStyle: color })
+  lines.forEach((l, i) => {
+    const y = pad + line * i + px * 1.05
+    ctx.strokeText(l, W / 2, y)
+    ctx.fillText(l, W / 2, y)
+  })
+  m.addImage(id, ctx.getImageData(0, 0, W * ratio, H * ratio), { pixelRatio: ratio })
+}
 
 const mid = (v) => (v.from + v.to) / 2
 // the version of a row's outline for a year; with no year, its peak (or the latest)
@@ -89,6 +121,7 @@ export default function HistoryMap({ entry, part, map: spec, color, route, route
   const mref = useRef(null)
   const [theme] = useTheme()
   const T = MAP_TONES[theme]
+  const hindi = useLang() === 'hi'
   const [ready, setReady] = useState(false)
   const [shapes, setShapes] = useState(null)
   const [focus, setFocus] = useState(null)
@@ -99,6 +132,10 @@ export default function HistoryMap({ entry, part, map: spec, color, route, route
   useEffect(() => { loadShapes().then(setShapes).catch(() => setShapes([EMPTY, EMPTY])) }, [])
 
   useEffect(() => {
+    // the words of a label: letters from the map's font, or a picture of them in Hindi
+    const words = (text, size, color, wide, latin, picture) => (hindi
+      ? { 'icon-image': hindiLabel(size, color, T.halo, wide, text), 'icon-padding': 1, ...picture }
+      : { 'text-field': text, 'text-font': FONT.medium, ...latin })
     const m = new maplibregl.Map({
       container: el.current,
       style: {
@@ -130,20 +167,24 @@ export default function HistoryMap({ entry, part, map: spec, color, route, route
           { id: 'rivers', type: 'line', source: 'rivers', filter: ['in', ['get', 'name'], ['literal', []]],
             paint: { 'line-color': T.river, 'line-width': ['interpolate', ['linear'], ['zoom'], 3, 1.1, 7, 2.2], 'line-opacity': 0.95 } },
           { id: 'river-labels', type: 'symbol', source: 'rivers', filter: ['in', ['get', 'name'], ['literal', []]],
-            layout: { 'symbol-placement': 'line', 'text-field': ['get', 'name'], 'text-font': FONT.medium, 'text-size': 10.5, 'symbol-spacing': 260, 'text-letter-spacing': 0.04 },
+            layout: { 'symbol-placement': 'line', 'symbol-spacing': 260,
+              ...words(hindi ? ['match', ['get', 'name'], ...Object.keys(RIVER_NAMES).flatMap((n) => [n, tr(n)]), ''] : ['get', 'name'], 12, T.riverLabel, 200,
+                { 'text-size': 10.5, 'text-letter-spacing': 0.04 }, { 'icon-keep-upright': true }) },
             paint: { 'text-color': T.riverLabel, 'text-halo-color': T.halo, 'text-halo-width': 1.4 } },
           { id: 'route', type: 'line', source: 'route', layout: { 'line-cap': 'round', 'line-join': 'round' },
             paint: { 'line-color': ['get', 'c'], 'line-width': 2.6, 'line-dasharray': [1.2, 1.2] } },
           { id: 'region-labels', type: 'symbol', source: 'labels',
-            layout: { 'text-field': ['get', 'n'], 'text-font': FONT.medium, 'text-size': ['match', ['get', 'role'], 'own', 12, 10],
-              'text-max-width': 9, 'text-padding': 2, 'symbol-sort-key': ['match', ['get', 'role'], 'own', 0, 1], 'text-letter-spacing': 0.02 },
+            layout: { 'symbol-sort-key': ['match', ['get', 'role'], 'own', 0, 1],
+              ...words(['get', 'n'], ['match', ['get', 'role'], 'own', 13.5, 12], ['get', 'c'], 120,
+                { 'text-size': ['match', ['get', 'role'], 'own', 12, 10], 'text-max-width': 9, 'text-padding': 2, 'text-letter-spacing': 0.02 }) },
             paint: { 'text-color': ['get', 'c'], 'text-halo-color': T.halo, 'text-halo-width': 1.6 } },
           { id: 'places', type: 'circle', source: 'places',
             paint: { 'circle-radius': ['case', ['==', ['get', 'kind'], 'capital'], 5, 4], 'circle-color': ['get', 'c'],
               'circle-stroke-color': T.halo, 'circle-stroke-width': 1.5 } },
           { id: 'place-labels', type: 'symbol', source: 'places',
-            layout: { 'text-field': ['get', 'name'], 'text-font': FONT.medium, 'text-size': 11, 'text-anchor': 'top',
-              'text-offset': [0, 0.6], 'text-max-width': 8, 'text-padding': 1 },
+            layout: words(['get', 'name'], 13, T.place, 110,
+              { 'text-size': 11, 'text-anchor': 'top', 'text-offset': [0, 0.6], 'text-max-width': 8, 'text-padding': 1 },
+              { 'icon-anchor': 'top', 'icon-offset': [0, 4] }),
             paint: { 'text-color': T.place, 'text-halo-color': T.halo, 'text-halo-width': 1.3 } },
         ],
       },
@@ -152,12 +193,16 @@ export default function HistoryMap({ entry, part, map: spec, color, route, route
     m.touchZoomRotate.disableRotation()
     m.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'bottom-right')
     setReady(false)
-    m.on('load', () => setReady(true))
+    let gone = false
+    m.on('styleimagemissing', (e) => drawHindiLabel(m, e.id))
+    // in Hindi, wait for the font: a label drawn before it arrives would stay in another font
+    const font = hindi ? document.fonts.load('600 13px "Noto Sans Devanagari"', 'हिंदी').catch(() => {}) : null
+    m.on('load', () => (font ? font.then(() => { if (!gone) setReady(true) }) : setReady(true)))
     const ro = new ResizeObserver(() => m.resize())
     ro.observe(el.current)
     mref.current = m
-    return () => { ro.disconnect(); m.remove() }
-  }, [theme]) // eslint-disable-line react-hooks/exhaustive-deps
+    return () => { gone = true; ro.disconnect(); m.remove() }
+  }, [theme, hindi]) // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => {
     const m = mref.current
@@ -176,8 +221,9 @@ export default function HistoryMap({ entry, part, map: spec, color, route, route
       .filter((f) => ownKeys.has(key(f)) || mutedKeys.has(key(f)) || otherKeys.has(key(f)))
       .map((f) => {
         const mine = ownKeys.has(key(f))
-        const short = f.properties.n.replace(/\s*\(.*?\)\s*/g, ' ').trim()
-        return { ...f, properties: { n: mine ? f.properties.n : short, role: mine ? 'own' : 'other', c: mine ? T.own : T.otherLabel } }
+        const full = tr(f.properties.n)
+        const short = full.replace(/\s*\(.*?\)\s*/g, ' ').trim()
+        return { ...f, properties: { n: mine ? full : short, role: mine ? 'own' : 'other', c: mine ? T.own : T.otherLabel } }
       })
     m.getSource('own').setData({ type: 'FeatureCollection', features: own })
     m.getSource('others').setData({ type: 'FeatureCollection', features: others })
@@ -187,7 +233,7 @@ export default function HistoryMap({ entry, part, map: spec, color, route, route
     m.getSource('extent').setData({ type: 'FeatureCollection', features: ext.map((ring) => ({
       type: 'Feature', properties: { c: color }, geometry: { type: 'Polygon', coordinates: [[...ring, ring[0]]] } })) })
     m.getSource('places').setData({ type: 'FeatureCollection', features: (s.places || []).map(([name, lon, lat, kind = 'city']) => ({
-      type: 'Feature', properties: { name, kind, c: T.kind[kind] || T.place }, geometry: { type: 'Point', coordinates: [lon, lat] } })) })
+      type: 'Feature', properties: { name: tr(name), kind, c: T.kind[kind] || T.place }, geometry: { type: 'Point', coordinates: [lon, lat] } })) })
     // only the rivers this page needs
     const rv = ['in', ['get', 'name'], ['literal', rivers]]
     m.setFilter('rivers', rv)
@@ -203,7 +249,7 @@ export default function HistoryMap({ entry, part, map: spec, color, route, route
     if (s.center) m.flyTo({ center: s.center, zoom: s.zoom ?? 3.6, duration: 900 })
     else if (b) m.fitBounds(b, { padding: 34, maxZoom: 6.2, duration: 900 })
     else m.flyTo({ center: [80, 22], zoom: 3.2, duration: 900 })
-  }, [plan, spec, color, route, routeColor, ready, shapes, rivers])
+  }, [plan, spec, color, route, routeColor, ready, shapes, rivers, hindi])
 
   return (
     <div className="hmap">
@@ -217,10 +263,10 @@ export default function HistoryMap({ entry, part, map: spec, color, route, route
       )}
       <div className="hmap__legend">
         {plan.legend.length > 0 ? plan.legend.map((l) => (
-          <span key={`${l.k}${l.vi}${l.si}`} className={l.tone === 'sphere' ? 'is-sphere' : ''}><i style={{ background: l.color || color, '--c': l.color || color }} />{l.n}</span>
+          <span key={`${l.k}${l.vi}${l.si}`} className={l.tone === 'sphere' ? 'is-sphere' : ''}><i style={{ background: l.color || color, '--c': l.color || color }} />{tr(l.n)}</span>
         )) : <span><i style={{ background: color, opacity: 0.6 }} />{tr('Approx. extent')}</span>}
         {plan.others.length > 0 && <span className="is-other"><i />{tr('Other kingdoms, c. {year}', { year: fmtYear(Math.round(plan.ref)) })}</span>}
-        {rivers.length > 0 && <span className="is-river"><i />{rivers.length === 1 ? tr('{name} river', { name: rivers[0] }) : tr('Rivers: {names}', { names: rivers.join(', ') })}</span>}
+        {rivers.length > 0 && <span className="is-river"><i />{rivers.length === 1 ? tr('{name} river', { name: tr(rivers[0]) }) : tr('Rivers: {names}', { names: rivers.map((n) => tr(n)).join(', ') })}</span>}
         <span className="hmap__kinds">
           <em><i style={{ background: KIND_COLOR.capital }} />{tr('Capital')}</em>
           <em><i style={{ background: KIND_COLOR.battle }} />{tr('Battle')}</em>

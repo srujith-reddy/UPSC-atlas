@@ -1,13 +1,16 @@
 // Checks the Hindi of the Ancient & Medieval timeline (src/timeline/hi). Run: node scripts/check_timeline_hindi.mjs
 //   - every name, event, arrow and overview on the timeline has Hindi, and no Hindi is left over from old English text
+//   - every place, kingdom and river name on the maps has Hindi
 //   - every button and label passed to tr() has Hindi
 //   - every number in the English is in the Hindi
 //   - one spelling for each word (no ख़ ग़ क़, "।" at the end, no half-Latin words)
 import fs from 'node:fs'
 import { ENTRIES, TRACKS, EVENTS, EVENT_TYPES, LINKS, LINK_TYPES, LANES, DIMS, ERAS } from '../src/timeline/data/index.js'
+import { REGIONS } from '../src/timeline/data/regions.js'
+import { RIVER_NAMES } from '../src/timeline/rivers.js'
 
 const read = (f) => JSON.parse(fs.readFileSync(new URL(`../src/timeline/hi/${f}.json`, import.meta.url), 'utf8'))
-const text = read('text'), ui = read('ui')
+const text = read('text'), ui = read('ui'), places = read('places')
 const bad = []
 
 const used = new Set()
@@ -18,6 +21,13 @@ for (const ev of EVENTS) { need(ev.title); need(ev.text) }
 for (const l of LINKS) need(l.label)
 for (const s of used) if (!Object.hasOwn(text, s) && !Object.hasOwn(ui, s)) bad.push(`no Hindi: ${s}`)
 for (const s of Object.keys(text)) if (!used.has(s)) bad.push(`English text no longer on the timeline: ${s}`)
+
+const onMaps = new Set([...Object.keys(RIVER_NAMES),
+  ...Object.values(REGIONS).flatMap((versions) => versions.flatMap((v) => v.shapes.map(([n]) => n))),
+  ...ENTRIES.flatMap((e) => [e, ...(e.parts || [])]).flatMap((x) => (x.map?.places || []).map(([n]) => n))])
+for (const s of onMaps) if (![places, text, ui].some((d) => Object.hasOwn(d, s))) bad.push(`no Hindi on the map: ${s}`)
+for (const s of Object.keys(places)) if (!onMaps.has(s)) bad.push(`English name no longer on the maps: ${s}`)
+for (const s of Object.keys(places)) for (const d of [text, ui]) if (Object.hasOwn(d, s) && d[s] !== places[s]) bad.push(`two Hindi names: ${s}: ${places[s]} / ${d[s]}`)
 
 const labels = new Set([...EVENT_TYPES, ...LINK_TYPES, ...LANES, ...DIMS].flatMap((x) => [x.label, x.short]).concat(Object.values(ERAS)).filter(Boolean))
 for (const f of ['timeline/TimelinePage.jsx', 'timeline/TimelineBar.jsx', 'timeline/TimelineFind.jsx', 'timeline/HistoryMap.jsx', 'timeline/quiz.js', 'timeline/search.js', 'quiz/Quiz.jsx']) {
@@ -39,7 +49,7 @@ function sameNumbers(en, hi) {
   }
   return !left.length
 }
-for (const [en, hi] of [...Object.entries(text), ...Object.entries(ui)]) {
+for (const [en, hi] of [text, ui, places].flatMap((d) => Object.entries(d))) {
   if (en !== '.' && !hi) bad.push(`empty: ${en}`)
   if (/[कखग]\u093c/.test(hi.normalize('NFD'))) bad.push(`dotted क ख ग: ${hi}`)
   if (/[a-zA-Z]/.test(hi.replace(LATIN_OK, ''))) bad.push(`Latin letters: ${hi}`)
@@ -48,5 +58,5 @@ for (const [en, hi] of [...Object.entries(text), ...Object.entries(ui)]) {
   if (/।\s*।|\s[।,;:]|  /.test(hi)) bad.push(`stray mark or space: ${hi}`)
   if (!sameNumbers(en, hi)) bad.push(`numbers differ: ${en}\n    ${hi}`)
 }
-console.log(`${Object.keys(text).length} texts and ${Object.keys(ui).length} labels in Hindi`)
+console.log(`${Object.keys(text).length} texts and ${Object.keys(ui).length} labels in Hindi, ${Object.keys(places).length} map names`)
 if (bad.length) { console.log(bad.join('\n')); process.exitCode = 1 } else console.log('All checks passed.')

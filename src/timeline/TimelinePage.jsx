@@ -607,7 +607,7 @@ export default function TimelinePage() {
               <div className="tp__card">
                 <h3>{tr('Key places')}</h3>
                 <ul className="tp__places">
-                  {mapSpec.places.map(([n, , , k], i) => <li key={`${n}-${i}`}><i className={`k-${k || 'city'}`} />{n}</li>)}
+                  {mapSpec.places.map(([n, , , k], i) => <li key={`${n}-${i}`}><i className={`k-${k || 'city'}`} />{tr(n)}</li>)}
                 </ul>
               </div>
             )}

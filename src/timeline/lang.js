@@ -10,7 +10,7 @@ const listeners = new Set()
 const tell = () => { for (const fn of listeners) fn() }
 const current = () => (want === 'hi' && dict ? 'hi' : 'en')
 
-const FONTS = 'https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@400;600&display=swap'
+const FONTS = 'https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap'
 function loadFonts() {
   if (document.getElementById('hindi-fonts')) return
   document.head.append(Object.assign(document.createElement('link'), { id: 'hindi-fonts', rel: 'stylesheet', href: FONTS }))
@@ -19,8 +19,8 @@ function loadFonts() {
 async function loadHindi() {
   loadFonts()
   if (!dict) {
-    const [text, ui] = await Promise.all([import('./hi/text.json'), import('./hi/ui.json')])
-    dict = { ...text.default, ...ui.default }
+    const [text, ui, places] = await Promise.all([import('./hi/text.json'), import('./hi/ui.json'), import('./hi/places.json')])
+    dict = { ...places.default, ...text.default, ...ui.default }
   }
   tell()
 }
