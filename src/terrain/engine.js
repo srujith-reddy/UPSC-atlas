@@ -233,7 +233,7 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
   const FLY = { KeyW: 'f', ArrowUp: 'f', KeyS: 'b', ArrowDown: 'b', KeyA: 'l', KeyD: 'r', ArrowLeft: 'tl', ArrowRight: 'tr', KeyE: 'u', PageUp: 'u', KeyQ: 'd', PageDown: 'd', KeyR: 'pu', KeyF: 'pd' }
   const typing = (t) => t?.closest?.('input, textarea, select, [contenteditable], [role="dialog"]')
   const kd = (e) => {
-    if (typing(e.target) || e.ctrlKey || e.metaKey || e.altKey) return
+    if (e.defaultPrevented || typing(e.target) || e.ctrlKey || e.metaKey || e.altKey) return
     if (e.code.startsWith('Shift')) keys.add('fast')
     const k = FLY[e.code]
     if (!k) return
