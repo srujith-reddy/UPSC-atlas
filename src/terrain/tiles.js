@@ -4,10 +4,10 @@ import { loadDem, N } from './dem.js'
 import { GHOST_FRAG } from './shaders.js'
 import { DEM } from '../maps/config.js'
 
-// The land: a tree of square tiles. Near the eye they are small and detailed (to about 19 m, finer than most of the heights themselves), far away large and
+// The land: a tree of square tiles. Near the eye they are small and detailed (to about 38 m, close to the detail of the heights themselves), far away large and
 // coarse. A tile is replaced by its four children only once all of them have arrived, so no hole ever shows.
 const IMAGES = '/data/terrain/'
-const ZMIN = 4, ZMAX = 13
+const ZMIN = 4, ZMAX = 12
 const wrap = (v) => ((v % 80) + 80) % 80 // where the grain starts; it repeats, so small numbers keep it sharp
 
 function meshShape() {
@@ -26,7 +26,7 @@ export function makeTiles({ scene, material, lines, small, renderer, onChange, o
   const shape = meshShape()
   const keep = small ? 150 : 320, atOnce = small ? 9 : 14
   const tiles = new Map(), images = new Map()
-  let have = null, stamp = 0, stopped = false, failures = 0, arrived = 0
+  let late = 0, have = null, stamp = 0, stopped = false, failures = 0, arrived = 0
 
   // ---- elevation, worked out away from the page's own thread
   let workers = []
@@ -97,10 +97,12 @@ export function makeTiles({ scene, material, lines, small, renderer, onChange, o
   const none = new THREE.DataTexture(new Uint8Array(4), 1, 1)
   none.needsUpdate = true
   const stale = (t) => t.painted !== lines.version || t.tinted !== lines.tintVersion
+  const glow = (t) => { t.lit = lines.glowVersion; lay(t.mesh.material.uniforms.uGlow, lines.paintGlow(t.z, t.x, t.y)) }
   const paint = (t) => {
     const u = t.mesh.material.uniforms
     if (t.painted !== lines.version) { t.painted = lines.version; const l = lines.paint(t.z, t.x, t.y); lay(u.uLines, l?.px); t.edged = !!l?.outline }
     if (t.tinted !== lines.tintVersion) { t.tinted = lines.tintVersion; const a = lines.paintTint(t.z, t.x, t.y); lay(u.uTint, a?.fill); lay(u.uEdge, a?.edge) }
+    if (t.lit !== lines.glowVersion) glow(t)
   }
   const lay = (u, px) => {
     if (u.value !== none) u.value.dispose()
@@ -139,7 +141,7 @@ export function makeTiles({ scene, material, lines, small, renderer, onChange, o
       const k = 2 ** (t.z - at.z)
       const m = new THREE.ShaderMaterial({ vertexShader: material.vertexShader, fragmentShader: material.fragmentShader, uniforms: {
         ...material.uniforms, // shared: one change reaches every tile
-        uImg: { value: img }, uSlope: { value: slope }, uLines: { value: none }, uTint: { value: none }, uEdge: { value: none }, uSize: { value: t.size }, uWy0: { value: t.y / 2 ** t.z },
+        uImg: { value: img }, uSlope: { value: slope }, uLines: { value: none }, uTint: { value: none }, uEdge: { value: none }, uGlow: { value: none }, uSize: { value: t.size }, uWy0: { value: t.y / 2 ** t.z },
         uImgAt: { value: new THREE.Vector3((t.x - at.x * k) / k, (t.y - at.y * k) / k, 1 / k) },
         uKm: { value: new THREE.Vector2(wrap(t.x0), wrap(t.z0)) },
       } })
@@ -187,7 +189,7 @@ export function makeTiles({ scene, material, lines, small, renderer, onChange, o
       t.mesh.geometry.dispose()
       const u = t.mesh.material.uniforms
       u.uSlope.value.dispose()
-      for (const k of ['uLines', 'uTint', 'uEdge']) if (u[k].value !== none) u[k].value.dispose()
+      for (const k of ['uLines', 'uTint', 'uEdge', 'uGlow']) if (u[k].value !== none) u[k].value.dispose()
       t.mesh.material.dispose()
       scene.remove(t.ghost)
       t.ghost.geometry.deleteAttribute('position')
@@ -265,14 +267,15 @@ export function makeTiles({ scene, material, lines, small, renderer, onChange, o
       }
       return out
     }
-    let late = 0
+    late = 0
     const began = performance.now()
     // on the way to a place, its own land is fetched first; what is only passed over stays coarse
     if (ahead) walk(ahead, 1e6, ZMAX)
     for (const t of walk(camera, 0, ahead ? 8 : ZMAX)) {
       t.mesh.visible = true
       t.ghost.visible = !!t.edged
-      if (stale(t)) { if (performance.now() - began < 9) paint(t); else late++ }
+      if (t.lit !== lines.glowVersion) glow(t) // everywhere at once
+      if (stale(t)) { if (performance.now() - began < (ahead ? 3 : 6)) paint(t); else late++ }
     }
 
     let busy = 0
@@ -309,6 +312,7 @@ export function makeTiles({ scene, material, lines, small, renderer, onChange, o
 
   return {
     update, ground,
+    get late() { return late > 0 }, // some tiles still wait for their lines: draw again soon
     get arrived() { return arrived },
     dispose() {
       stopped = true

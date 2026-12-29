@@ -65,12 +65,13 @@ void main(){
 export const LAND_FRAG = /* glsl */`
 precision highp float;
 varying vec2 vUv; varying vec3 vP; varying float vH;
-uniform sampler2D uImg, uSlope, uLines, uTint, uEdge, uGrain, uIndia;
+uniform sampler2D uImg, uSlope, uLines, uTint, uEdge, uGlow, uGrain, uIndia;
 uniform vec3 uImgAt; uniform vec4 uBox; uniform vec3 uShow; uniform vec2 uKm;
-uniform float uBoost, uSize, uFocus, uRim;
+uniform float uBoost, uSize, uFocus, uRim, uPick;
+uniform vec3 uPickColour; // uPick: 0 nothing is picked, 1 something is, and all else steps back
 ${AIR}
 ${LINES}
-float bump(vec2 p){ return texture2D(uGrain, p).g; }
+float bump(vec2 p){ return texture2D(uGrain, p).b; }
 float dec(float v){ v = (v*255.-127.5)/127.; return v*abs(v)*2.5; }
 void main(){
   vec3 base = texture2D(uImg, uImgAt.xy+vUv*uImgAt.z).rgb;
@@ -95,12 +96,13 @@ void main(){
     float green = smoothstep(.0, .05, base.g-max(base.r, base.b*1.15)), dark = 1.-smoothstep(.10, .24, base.g);
     float forest = green*mix(.35, 1., dark)*(1.-white), rock = smoothstep(.42, .85, steep)*(1.-white*.8), sand = smoothstep(.10, .24, base.r-base.b)*(1.-green)*(1.-rock)*(1.-white);
     float field = (1.-forest)*(1.-rock)*(1.-sand)*(1.-white);
-    // three sizes of unevenness; each is a noise picture read twice to find which way it leans
-    vec2 e = vec2(1./256., 0.);
-    #define LEAN(q) vec2(bump(q+e.xy)-bump(q-e.xy), bump(q+e.yx)-bump(q-e.yx))
-    vec2 a = LEAN(km*.53), b2 = LEAN(km*2.1+.37), c3 = LEAN(km*7.3+.71);
-    rough = a*near*(rock*2.6+forest*.9+white*.55+sand*.8+field*.35)+b2*closer*(rock*2.4+forest*2.4+white*.4+sand*.7+field*.45)+c3*closest*(rock*2.2+forest*2.8+white*.3+sand*.6+field*.6);
-    float g1 = bump(km*.53)-.5, g2 = bump(km*2.1+.37)-.5, g3 = bump(km*7.3+.71)-.5, g = g1*near+g2*closer+g3*closest;
+    // three sizes of unevenness; each is a noise picture, read beside itself to find which way it leans
+    vec2 e = vec2(1./256., 0.); float g1 = 0., g2 = 0., g3 = 0.;
+    #define ROUGH(q, g, w) { float m = bump(q); g = m-.5; rough += vec2(bump(q+e.xy)-m, bump(q+e.yx)-m)*2.*(w); }
+    ROUGH(km*.53, g1, near*(rock*.8+forest*.35+sand*.2+field*.1))
+    if (closer > 0.) ROUGH(km*2.1+.37, g2, closer*(rock*.8+forest*.7+white*.05+sand*.15+field*.15))
+    if (closest > 0.) ROUGH(km*7.3+.71, g3, closest*(rock*.8+forest*.9+white*.05+sand*.15+field*.2))
+    float g = g1*near+g2*closer+g3*closest;
     // rock lies in beds, forest is clumps of crowns with dark gaps, snow and sand stay smooth
     float beds = sin((vH*26.+g1*2.2)*6.2831)*.5+sin((vH*71.+g2*2.)*6.2831)*.3;
     base *= 1.+rock*(g*.55+beds*.13*closer)+forest*g*.75+sand*g*.22+field*g*.35+white*g*.08;
@@ -129,7 +131,7 @@ void main(){
   vec2 rim = vec2(0.); vec3 own = vec3(0.);
   if (tint.a > .012) {
     own = tint.rgb/tint.a;
-    base = mix(base, own, min(tint.a/1.8, .8)*mix(.9, .62, high)*mix(1., mix(.3, 1., smoothstep(15., 220., far)), step(tint.a, .7)));
+    base = mix(base, own, (1.-.75*uPick)*min(tint.a/1.8, .8)*mix(.9, .62, high)*mix(1., mix(.3, 1., smoothstep(15., 220., far)), step(tint.a, .7)));
     vec2 v = texture2D(uEdge, vUv).rg;
     rim.x = stroke(v.r, mix(3.6, 2., high), k/uRim, 1.);
     float g = v.g <= .003 ? 0. : clamp(1.-kmFrom(v.g)*uRim/(k*mix(9., 6., high)), 0., 1.);
@@ -145,19 +147,28 @@ void main(){
     vec3 d = normalize(vP-eye); vec2 k = uKm+vUv*uSize;
     vec2 w = (texture2D(uGrain, k*.35).rg-.5)*.10*(1.-smoothstep(20., 400., far));
     vec3 wn = normalize(vec3(w.x, 1., w.y)), r = reflect(d, wn); r.y = abs(r.y);
-    float f = .03+.97*pow(1.-max(dot(-d, wn), 0.), 5.);
+    float f = .02+.6*pow(1.-max(dot(-d, wn), 0.), 5.);
     lit = mix(lit, mix(base*1.05, skyColour(r), f*.8)+vec3(1.,.85,.6)*pow(max(dot(r, uSun), 0.), 90.)*.35, water);
   }
 
-  lit = mix(lit, own*1.15, max(rim.x*.92, rim.y));
+  float quiet = 1.-.62*uPick;
+  vec4 pick = uPick > 0. ? texture2D(uGlow, vUv) : vec4(0.);
+  lit *= 1.-.34*uPick*(1.-pick.g);
+  lit = mix(lit, own*1.15, max(rim.x*.92, rim.y)*quiet);
 
   vec4 l = texture2D(uLines, vUv);
   float s1 = stroke(l.g, mix(1.7, 1.05, high), k, 1.)*uShow.y, s0 = stroke(l.g, mix(4.2, 2.4, high), k, 1.6)*uShow.y;
   float r1 = max(stroke(l.b, mix(2.6, 1.3, high), k, 1.), stroke(l.a, 1.7, k, 1.)*(1.-smoothstep(260., 620., far)))*uShow.z;
   float o1 = stroke(l.r, mix(3.9, 2.1, high), k, 1.)*uShow.x, o0 = stroke(l.r, mix(8.5, 5., high), k, 2.4)*uShow.x;
-  lit = mix(lit, vec3(.05,.34,.92), r1*.95);
-  lit *= 1.-s0*.42; lit = mix(lit, vec3(.93,.95,.98), s1*.85);
+  lit = mix(lit, vec3(.05,.34,.92), r1*.95*quiet);
+  lit *= 1.-s0*.42*quiet; lit = mix(lit, vec3(.93,.95,.98), s1*.85*quiet);
   lit = mix(lit, vec3(.035,.018,.006), o0*.72); lit = mix(lit, vec3(1.,.56,.02), o1); // dark on both sides, so that it reads on snow
+  if (uPick > 0.) { // a bright core, and light that spreads over the land on both sides
+    float px = pick.r <= .003 ? 99. : kmFrom(pick.r)*uRim/k, halo = pow(clamp(1.-px/13., 0., 1.), 2.2);
+    lit = mix(lit, lit*1.12+uPickColour*.10, pick.g*uPick);
+    lit += uPickColour*halo*.95*uPick;
+    lit = mix(lit, mix(uPickColour, vec3(1.), .72)*1.1, (1.-smoothstep(1.1, 2.2, px))*uPick);
+  }
 
   lit = haze(lit, eye, vP);
   // the land melts into the haze where the picture ends

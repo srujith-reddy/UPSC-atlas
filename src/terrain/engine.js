@@ -36,7 +36,7 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
   const material = new THREE.ShaderMaterial({
     vertexShader: LAND_VERT, fragmentShader: LAND_FRAG,
     uniforms: { ...air, uEx2: air.uEx, uBoost: { value: 1 }, uFocus: { value: 1 }, uGrain: { value: grain }, uIndia: { value: india },
-      uBox: { value: new THREE.Vector4(BOX.x0, BOX.z0, BOX.x1, BOX.z1) }, uShow: { value: new THREE.Vector3(1, 1, 0) }, uKeep: { value: REACH / (small ? 192 : 256) }, uRim: { value: small ? 1.5 : 2 } },
+      uBox: { value: new THREE.Vector4(BOX.x0, BOX.z0, BOX.x1, BOX.z1) }, uShow: { value: new THREE.Vector3(1, 1, 0) }, uKeep: { value: REACH / (small ? 192 : 256) }, uPick: { value: 0 }, uPickColour: { value: new THREE.Color('#fff') }, uRim: { value: small ? 1.5 : 2 } },
   })
   const sky = new THREE.Mesh(new THREE.SphereGeometry(1, 48, 32), new THREE.ShaderMaterial({ vertexShader: SKY_VERT, fragmentShader: SKY_FRAG, uniforms: air, side: THREE.BackSide, depthWrite: false }))
   sky.frustumCulled = false
@@ -187,8 +187,10 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
     }
     grab.x = x; grab.y = y
   }
+  let touchy = false
   const up = (e) => {
     if (!touches.delete(e.pointerId)) return
+    touchy = e.pointerType === 'touch'
     if (press && performance.now() - press[2] < 400) pick(press[0], press[1])
     else if (grab?.kind === 'move' && performance.now() - grab.t < 60 && !calm) glide = grab.v.clone()
     press = null; grab = null; two = null
@@ -289,9 +291,9 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
   }
   function flyOn(dt) {
     const f = flight
-    f.t = Math.min(1, f.t + dt / f.d)
+    f.t = clamp(f.t + dt / f.d, 0, 1)
     if (f.see) { // the ground there becomes known on the way
-      if ((f.sought += dt) > 0.2) { f.sought = 0; seek(f) }
+      if ((f.sought += dt) > 0.5) { f.sought = 0; seek(f) }
       const k = 1 - Math.exp(-dt * 4)
       f.b.yaw += turnBy(f.b.yaw, f.want.yaw) * k; f.b.pitch += (f.want.pitch - f.b.pitch) * k
     }
@@ -341,11 +343,13 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
       cand.push([m.key === chosen ? -1e9 : m.rank * 1000 + d, m])
     }
     cand.sort((a, b) => a[0] - b[0])
-    const taken = [], out = []
+    // names keep clear of the buttons that lie over the map
+    const o = canvas.getBoundingClientRect(), out = []
+    const taken = [...layer.parentElement.querySelectorAll('.t3-kind, .t3-pad, .t3-quick, .t3-opts, .t3-read')].map((n) => n.getBoundingClientRect()).filter((r) => r.width).map((r) => [r.left - o.left, r.top - o.top, r.right - o.left, r.bottom - o.top])
     for (const [, m] of cand) {
       if (out.length >= most) break
       const w = m.name.length * (m.area ? 7.8 : 6.4) + (m.area ? (m.icon ? 26 : 10) : 34 + (m.sub ? m.sub.length * 6 : 0)), h = m.area ? 18 : 28 + TALL, x0 = m.sx - w / 2, y0 = m.sy - (m.area ? h / 2 : h)
-      if (taken.some((b) => x0 < b[2] && x0 + w > b[0] && y0 < b[3] && y0 + h > b[1])) continue
+      if (m.key !== chosen && taken.some((b) => x0 < b[2] && x0 + w > b[0] && y0 < b[3] && y0 + h > b[1])) continue
       if (m.key !== chosen && hidden(m)) continue
       taken.push([x0 - 3, y0 - 2, x0 + w + 3, y0 + h + 2])
       out.push(m)
@@ -379,6 +383,7 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
       m.el.style.transform = v3.z > 1 ? 'translate(-999px,-999px)' : `translate(${m.sx.toFixed(1)}px,${m.sy.toFixed(1)}px) translate(-50%,${m.area ? '-50%' : `calc(-100% - ${m.key === chosen ? TALL * 1.5 : TALL}px)`})${along}`
     }
   }
+  let picked = 0 // 1 while something is picked; the light fades in and out
   function pick(x, y) {
     let best = null, near = 1e9
     for (const m of shown) {
@@ -387,7 +392,8 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
       const d = Math.hypot(dx, dy)
       if (d < 8 && d + Math.abs(x - m.sx) * 0.01 < near) { near = d + Math.abs(x - m.sx) * 0.01; best = m }
     }
-    onPick?.(best)
+    const p = best ? null : hit(x, y) // not on a name: the ground there, and how far off a finger may be
+    onPick?.(best, p && { lon: wxToLon(xToWx(p.x)), lat: wyToLat(zToWy(p.z)), far: camera.position.distanceTo(p), km: (camera.position.distanceTo(p) * air.uPix.value * (small || touchy ? 22 : 11)) / stretch(p.z) })
   }
 
   // ---- frames
@@ -407,7 +413,8 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
   function frame(now) {
     if (stopped) return
     requestAnimationFrame(frame)
-    const real = (now - last) / 1000, dt = Math.min(0.1, real)
+    const real = Math.max(0, now - last) / 1000, // the first frame can carry a time from before the start
+      dt = Math.min(0.1, real)
     last = now
     if (document.hidden) return
     if (flight) flyOn(dt)
@@ -421,19 +428,25 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
       }
       if (Math.abs(zoomLeft) > 0.002 && zoomAt) { const k = zoomLeft * (1 - Math.exp(-dt * 11)); zoomLeft -= k; reach(zoomAt, Math.exp(k)) }
     }
+    const u = material.uniforms.uPick
+    if (u.value !== picked) {
+      u.value = calm ? picked : clamp(u.value + Math.sign(picked - u.value) * dt * 3.5, 0, 1)
+      dirty = true
+      if (!u.value) lines.setGlow(null)
+    }
     if (!dirty && !pending && sharp === full) return
     if (dirty || now - told > 250) pending = tiles.update(camera, H, ex, 1, flight && flight.t < 0.9 ? aheadOf(flight) : null)
     const moving = now - movedAt < 260, ratio = moving ? quick : full
     if (ratio !== sharp) { sharp = ratio; renderer.setPixelRatio(sharp); dirty = true }
     if (dirty) {
-      dirty = false
+      dirty = tiles.late
       if (now - lastNames > 140) { chooseNames(); lastNames = now } else later()
       renderer.render(scene, camera)
       for (const m of shown) m.y = floor(m.x, m.z) + 0.02 * ex
       models.draw(renderer, camera, shown, chosen, TALL, H)
       placeNames()
       // a slow device moves with a softer picture rather than a jerky one
-      if (moving && ++frames > 20) slow = slow * 0.95 + (real > 0.04 && real < 0.4 ? 0.05 : 0)
+      if (moving && ++frames > 20) slow = slow * 0.95 + (real > 0.029 && real < 0.4 ? 0.05 : 0)
       if (slow > 0.6 && quick > 0.75) { quick = Math.max(0.75, quick * 0.8); slow = 0; frames = 0 }
     }
     if (now - told > 120) { told = now; tell() }
@@ -480,7 +493,13 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
       lastNames = 0
       place()
     },
-    choose(key) { chosen = key; lastNames = 0; dirty = true },
+    // makes one thing glow: its shape or its line, if it has one, and its colour; null lets go
+    glow(features, colour) {
+      picked = features ? 1 : 0
+      if (features) { lines.setGlow(features); material.uniforms.uPickColour.value.set(colour) }
+      dirty = true
+    },
+    choose(key) { chosen = key; layer.classList.toggle('has-pick', !!key); lastNames = 0; dirty = true },
     show({ outline, states, rivers }) { material.uniforms.uShow.value.set(outline ? 1 : 0, states ? 1 : 0, rivers ? 1 : 0); dirty = true },
     lines(name, fc) {
       lines.set(name, fc)

@@ -34,7 +34,7 @@ export function makeLines(small) {
   tcv.width = tcv.height = TS
   const tctx = tcv.getContext('2d', { willReadFrequently: true })
   const U = 512 * 4096, UX = lonToWx(80), UY = latToWy(23) // shapes in pixels of zoom 12, counted from the middle of India
-  let tints = []
+  let tints = [], glow = null
   const linear = Float32Array.from({ length: 256 }, (_, i) => (i / 255) ** 2.2)
 
   // writes, into one channel, how near each pixel is to the line p (255 on it, 0 at REACH pixels or more)
@@ -60,7 +60,38 @@ export function makeLines(small) {
   const outside = (c, a, b, s, pad) => c.x1 < a - pad || c.x0 > a + s + pad || c.y1 < b - pad || c.y0 > b + s + pad
 
   return {
-    version: 0, tintVersion: 0,
+    version: 0, tintVersion: 0, glowVersion: 0,
+    // the one thing that was picked: its whole river, or the edge and inside of its area
+    setGlow(features) {
+      this.glowVersion++
+      if (!features?.length) { glow = null; return }
+      const path = new Path2D()
+      for (const f of features) if (/Polygon/.test(f.geometry.type)) for (const p of f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates) for (const r of p) {
+        r.forEach(([lo, la], i) => { const x = (lonToWx(lo) - UX) * U, y = (latToWy(la) - UY) * U; i ? path.lineTo(x, y) : path.moveTo(x, y) })
+        path.closePath()
+      }
+      glow = { path, rim: chunks({ features }), lines: features.some((f) => /Line/.test(f.geometry.type)) }
+    },
+    // red: distance to it, green: inside it
+    paintGlow(z, x, y) {
+      if (!glow) return null
+      const n = 2 ** z, a = x / n, b = y / n, s = 1 / n, pad = (s * REACH) / ES, out = new Uint8Array(ES * ES * 4)
+      let any = false
+      for (const c of glow.rim) if (!outside(c, a, b, s, pad)) { any = true; near(out, ES, 0, c.p, a, b, ES / s) }
+      if (!glow.lines) {
+        const q = TS / (s * U), e = TS / ES
+        tctx.setTransform(1, 0, 0, 1, 0, 0)
+        tctx.globalCompositeOperation = 'source-over'
+        tctx.globalAlpha = 1
+        tctx.clearRect(0, 0, TS, TS)
+        tctx.setTransform(q, 0, 0, q, -(a - UX) * U * q, -(b - UY) * U * q)
+        tctx.fillStyle = '#fff'
+        tctx.fill(glow.path, 'evenodd')
+        const d = tctx.getImageData(0, 0, TS, TS).data
+        for (let j = 0; j < ES; j++) for (let i = 0; i < ES; i++) if (out[(j * ES + i) * 4 + 1] = d[(Math.floor((j + 0.5) * e) * TS + Math.floor((i + 0.5) * e)) * 4 + 3]) any = true
+      }
+      return any ? out : null
+    },
     set(name, fc) { this.version++; sets[name] = chunks(fc, name === 'rivers' ? (p) => p.lk || 0 : null) },
     // list: [{ fc, colour(properties), fill, approx(properties) }], the lowest first. A mapped border is a crisp line; an
     // approximate one is a soft glow that fades inwards

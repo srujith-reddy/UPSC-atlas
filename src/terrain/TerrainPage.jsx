@@ -28,14 +28,56 @@ async function marksOf(it) {
   const fc = await getJSON(path)
   return fc.features.filter((f) => f.geometry?.type === 'Point' && f.properties?.name && (!it.where || it.where.values.includes(f.properties[it.where.key]))).map((f) => toMark(it, f))
 }
-// the box round a place's shape, river or state, if it has one
-async function boxOf(m) {
+// what is drawn of a place on the land: its shape, its whole river, its state
+const idOf = (p) => p.id ?? p.name
+async function shapeOf(m) {
   const it = ITEMS.find((i) => i.id === m.layer), path = it.line || it.shape?.file
-  if (!path) return null
-  const b = [180, 90, -180, -90], id = (p) => p.id ?? p.name
+  if (!path) return []
+  return (await getJSON(path)).features.filter((f) => f.geometry && (m.layer === 'er' ? f.properties.ers?.includes(`|${m.props.id}|`) : idOf(f.properties) === idOf(m.props) || (it.line && f.properties.name === m.props.name)))
+}
+async function boxOf(m) {
+  const b = [180, 90, -180, -90]
   const eat = (c) => { if (typeof c[0] === 'number') { b[0] = Math.min(b[0], c[0]); b[1] = Math.min(b[1], c[1]); b[2] = Math.max(b[2], c[0]); b[3] = Math.max(b[3], c[1]) } else c.forEach(eat) }
-  for (const f of (await getJSON(path)).features) if (m.layer === 'er' ? f.properties.ers?.includes(`|${m.props.id}|`) : id(f.properties) === id(m.props) || (it.line && f.properties.name === m.props.name)) eat(f.geometry.coordinates)
+  for (const f of await shapeOf(m)) eat(f.geometry.coordinates)
   return b[0] < b[2] ? b : null
+}
+const within = (g, x, y) => {
+  let inside = false
+  for (const p of g.type === 'Polygon' ? [g.coordinates] : g.coordinates) for (const r of p) for (let i = 0, j = r.length - 1; i < r.length; j = i++) if (r[i][1] > y !== r[j][1] > y && x < ((r[j][0] - r[i][0]) * (y - r[i][1])) / (r[j][1] - r[i][1]) + r[i][0]) inside = !inside
+  return inside
+}
+const spread = (g) => { // rough size, to prefer the smaller of two areas that overlap
+  let n = 0
+  for (const p of g.type === 'Polygon' ? [g.coordinates] : g.coordinates) for (let r = p[0], i = 0, j = r.length - 1; i < r.length; j = i++) n += (r[j][0] - r[i][0]) * (r[j][1] + r[i][1])
+  return Math.abs(n)
+}
+// what lies under a point of the land: a river close by, else the smallest area there that is switched on
+async function under(at, on) {
+  const kx = 111.3 * Math.cos((at.lat * Math.PI) / 180)
+  if (on.rivers) {
+    let best = null, near = at.km
+    const pad = at.km / 90, it = ITEMS.find((i) => i.id === 'rivers')
+    for (const f of (await getJSON(it.line)).features) {
+      if ((f.properties.lk || 0) < 600 && at.far > 450) continue // not drawn from this far
+      for (const l of f.geometry.type === 'LineString' ? [f.geometry.coordinates] : f.geometry.coordinates) for (let i = 1; i < l.length; i++) {
+        const a = l[i - 1], b = l[i]
+        if (Math.max(a[1], b[1]) < at.lat - pad || Math.min(a[1], b[1]) > at.lat + pad || Math.max(a[0], b[0]) < at.lon - pad || Math.min(a[0], b[0]) > at.lon + pad) continue
+        const ax = (a[0] - at.lon) * kx, ay = (a[1] - at.lat) * 111.3, dx = (b[0] - a[0]) * kx, dy = (b[1] - a[1]) * 111.3
+        const t = Math.max(0, Math.min(1, -(ax * dx + ay * dy) / (dx * dx + dy * dy || 1))), d = Math.hypot(ax + dx * t, ay + dy * t)
+        if (d < near) { near = d; best = f }
+      }
+    }
+    if (best) return { it, f: best }
+  }
+  let best = null, size = Infinity
+  for (const it of ITEMS) {
+    if (!on[it.id] || !it.shape || it.id === 'stateTint') continue
+    for (const f of (await getJSON(it.shape.file).catch(() => ({ features: [] }))).features) {
+      if (!/Polygon/.test(f.geometry?.type) || (it.shape.kind && f.properties.kind !== it.shape.kind) || (!it.shape.kind && it.where && !it.where.values.includes(f.properties[it.where.key]))) continue
+      if (within(f.geometry, at.lon, at.lat)) { const s = spread(f.geometry); if (s < size) { size = s; best = { it, f } } }
+    }
+  }
+  return best
 }
 const FACTS = [['desc', 'About'], ['type', 'Type'], ['ele_m', 'Elevation (m)'], ['ele_high_m', 'Highest elevation (m)'], ['height_m', 'Height (m)'], ['range', 'Range'], ['river', 'River'], ['rises', 'Rises at'],
   ['mouth', 'Ends in'], ['length_km', 'Length (km)'], ['connects', 'Connects'], ['state', 'State / UT'], ['region', 'Region'], ['area_km2', 'Area (km²)'], ['note', 'Note']]
@@ -47,7 +89,7 @@ const km = (v) => (v >= 100 ? Math.round(v).toLocaleString('en-IN') : v.toFixed(
 
 export default function TerrainPage() {
   const navigate = useNavigate()
-  const signs = useRef(null)
+  const signs = useRef(null), pickRef = useRef(null), picking = useRef(0)
   const canvas = useRef(null), names = useRef(null), world = useRef(null), needle = useRef(null), readout = useRef(null)
   const [broken, setBroken] = useState(null)      // 'webgl' | 'lost'
   const [offline, setOffline] = useState(false)
@@ -95,7 +137,7 @@ export default function TerrainPage() {
           if (needle.current) needle.current.style.transform = `rotate(${v.yaw}rad)`
           if (readout.current) readout.current.textContent = `${Math.abs(v.lat).toFixed(2)}°N ${v.lon.toFixed(2)}°E · ground ${v.ground.toLocaleString('en-IN')} m · ${km(v.above)} km up · facing ${compass(v.yaw)}`
         },
-        onPick: (m) => { setCard(m); if (m && isPhone()) setPanel(false) },
+        onPick: (m, at) => pickRef.current(m, at),
         onLost: () => setBroken('lost'),
       })
     } catch (e) { console.warn(e); setBroken('webgl'); return }
@@ -125,6 +167,12 @@ export default function TerrainPage() {
     world.current?.setMarks(list)
     world.current?.choose(card?.key ?? null)
   }, [on, marks, card])
+  useEffect(() => { // only the picked river, area or place glows
+    if (!card) { world.current?.glow(null); return }
+    let old = false
+    shapeOf(card).catch(() => []).then((fs) => { if (!old) world.current?.glow(fs, card.layer === 'rivers' ? '#38c8ff' : card.state ? '#ffd45e' : card.color) })
+    return () => { old = true }
+  }, [card])
   useEffect(() => { world.current?.show(on) }, [on])
   // the shapes of the areas that are switched on, largest kinds lowest
   useEffect(() => {
@@ -161,6 +209,22 @@ export default function TerrainPage() {
   }, [query, marks])
 
   const flying = useRef(0)
+  // a click: on a name, or on the land where a river or an area is drawn; on empty land it lets go
+  pickRef.current = async (m, at) => {
+    const turn = ++picking.current
+    if (!m && at) {
+      const got = await under(at, on).catch(() => null)
+      if (turn !== picking.current) return
+      if (got) {
+        const p = got.f.properties, all = got.it.id === 'er' ? (await marksOf(got.it)).filter((x) => p.ers?.includes(`|${x.props.id}|`)) : (await marksOf(got.it)).filter((x) => idOf(x.props) === idOf(p) || x.props.name === p.name)
+        if (turn !== picking.current) return
+        m = all.sort((a, b) => Math.hypot(a.lon - at.lon, a.lat - at.lat) - Math.hypot(b.lon - at.lon, b.lat - at.lat))[0] || toMark(got.it, { properties: p, geometry: { coordinates: [at.lon, at.lat] } })
+        if (card?.key === m.key) m = null // a second click lets go
+      }
+    }
+    setCard(m || null)
+    if (m) { setView(null); if (isPhone()) setPanel(false) }
+  }
   const goMark = (m) => {
     setCard(m); setView(null)
     if (isPhone()) setPanel(false)
