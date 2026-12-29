@@ -156,7 +156,7 @@ export default function App() {
           </button>
           <Bell />
           <ThemeSwitch />
-          <Link to="/account" className={`topnav__link topnav__account${user ? ' is-user' : ''}`}>{user
+          <Link to="/account" className={`topnav__link topnav__account${user ? ' is-user' : ''}`} aria-label={user ? 'My progress' : 'Sign in'}>{user
             ? <><span className="topnav__avatar" aria-hidden>{(user.name || user.email || '?').trim()[0].toUpperCase()}</span><span className="topnav__long">My progress</span><span className="topnav__short">Progress</span></>
             : 'Sign in'}</Link>
           <MenuButton open={menu} toggle={() => setMenu((m) => !m)} />

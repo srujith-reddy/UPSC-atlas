@@ -17,10 +17,17 @@
 .bell__panel li a { display: inline-block; margin-top: 6px; color: var(--accent-2); font-size: 14.5px; font-weight: 600; }
 .bell__panel .bell__none { margin-top: 10px; }
 @media (max-width: 560px) { .bell__panel { position: fixed; top: 66px; left: 10px; right: 10px; width: auto; } }
-/* phones: the bell takes the room of the word "Progress" (the initial stays), and of the site's name where the bar holds a focus button too */
+/* phones: the bell takes the room of the words on My progress (the initial stays).
+   The long label stays on screen until 400px, so both labels have to hide here: otherwise "My progress" spills out of the 36px pill and pushes the theme switch and menu off the bar. */
 @media (max-width: 480px) {
-  .topbar .topnav__account.is-user { justify-content: center; width: 36px; padding: 0; }
-  .topbar .topnav__account .topnav__short { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-  .topbar:has(.focus-switch) .brand__name { display: none; }
+  .topbar .topnav__account.is-user { position: relative; justify-content: center; width: 36px; padding: 0; }
+  .topbar .topnav__account .topnav__long { display: none; }
+  .topbar .topnav__account .topnav__short {
+    display: inline; position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap;
+  }
+}
+/* timeline pages keep a focus button in the bar; with My progress the site name collides with that button around 480–540px */
+@media (max-width: 540px) {
+  .topbar:has(.focus-switch):has(.topnav__account.is-user) .brand__name { display: none; }
 }
 @media (max-width: 400px) { .topbar .topnav__tools { gap: 5px; } }
