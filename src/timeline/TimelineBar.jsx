@@ -5,7 +5,9 @@ import { useDragDock } from './useDragDock.js'
 import { tr, useLang } from './lang.js'
 import { EVENTS, EVENT_TYPES, LANES, LINK_TYPES, partAt, BY_ID, TRACK_BY_ID } from './data/index.js'
 
-const LABEL_W = 128
+// the column of region names; on phones it is narrower, so the years get the room (Political names break into two lines)
+const labelWidth = (narrow, full) => (!narrow ? 128 : full ? 64 : 88)
+const NARROW = 600
 const AXIS_H = 22
 const OPENING_MS = 5000
 const POLITICAL_OPENING_MS = 3_000
@@ -37,6 +39,8 @@ function pack(tracks) {
   return { rows: Math.max(ends.length, 1), placed }
 }
 
+// "NW & invaders" -> ["NW &", "invaders"]
+const twoLines = (s) => { const i = s.lastIndexOf(' '); return i < 0 ? [s] : [s.slice(0, i), s.slice(i + 1)] }
 // Hindi vowel signs share the width of their letter, so its width is measured and cut between whole letters
 const hindiW = new Map()
 let ruler = null
@@ -112,7 +116,10 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
   const openingDuration = full ? POLITICAL_OPENING_MS : OPENING_MS
   const [openingElapsed, setOpeningElapsed] = useState(null)
   const navDock = useDragDock('upscatlas.tlNavPos')
-  const [width, setWidth] = useState(1000)
+  const [wrapW, setWrapW] = useState(1128)
+  const narrow = wrapW <= NARROW
+  const LABEL_W = labelWidth(narrow, full)
+  const width = Math.max(1, wrapW - LABEL_W)
   const [bodyH, setBodyH] = useState(500)
   const [tip, setTip] = useState(null)
   const [cursor, setCursor] = useState(null)
@@ -129,9 +136,9 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
   const shownTracks = useMemo(() => tracks.filter((t) => !t.ext && SHOWN.some((l) => l.id === t.lane)), [tracks])
 
   useLayoutEffect(() => {
-    setWidth(Math.max(1, wrap.current.clientWidth - LABEL_W))
+    setWrapW(wrap.current.clientWidth)
     setBodyH(body.current.clientHeight)
-    const ro = new ResizeObserver(([en]) => setWidth(Math.max(1, en.contentRect.width - LABEL_W)))
+    const ro = new ResizeObserver(([en]) => setWrapW(en.contentRect.width))
     ro.observe(wrap.current)
     const rb = new ResizeObserver(([en]) => setBodyH(en.contentRect.height))
     rb.observe(body.current)
@@ -786,11 +793,11 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
                       selectEventRow(T.id)
                     }
                   }}
-                  transform={`translate(8,${S.pad + ri * S.erow + S.ebar / 2})`} style={{ '--category-color': T.color }}>
+                  transform={`translate(${narrow ? 4 : 8},${S.pad + ri * S.erow + S.ebar / 2})`} style={{ '--category-color': T.color }}>
                   <title>{tr(T.label)}</title>
-                  <rect x={0.5} y={-(S.erow - 2) / 2} width={LABEL_W - 17} height={S.erow - 2} rx={5} />
-                  <circle cx={10} r={2.75} />
-                  <text x={20} dominantBaseline="central">{tr(T.short || T.label)}</text>
+                  <rect x={0.5} y={-(S.erow - 2) / 2} width={LABEL_W - (narrow ? 9 : 17)} height={S.erow - 2} rx={5} />
+                  <circle cx={narrow ? 8 : 10} r={2.75} />
+                  <text x={narrow ? 15 : 20} dominantBaseline="central">{tr(T.short || T.label)}</text>
                 </g>
               ))}
             </g>
@@ -798,7 +805,9 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
           {lanes.map((l) => (
             <g key={l.id} transform={`translate(0,${l.top})`}>
               <rect width={LABEL_W - 4} height={l.rows * l.rh + S.pad * 2} className="tl__lanelblbg" />
-              <text x={10} y={full ? S.pad + 15 : S.pad + l.rh / 2 + 2} className="tl__lanelbl">{tr(l.label)}</text>
+              {narrow && full
+                ? <text className="tl__lanelbl">{twoLines(tr(l.label)).map((t, i) => <tspan key={i} x={6} y={S.pad + 15 + i * 14}>{t}</tspan>)}</text>
+                : <text x={narrow ? 6 : 10} y={full ? S.pad + 15 : S.pad + l.rh / 2 + 2} className="tl__lanelbl">{tr(l.label)}</text>}
             </g>
           ))}
         </svg>

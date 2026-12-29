@@ -439,7 +439,7 @@ export default function TimelinePage() {
   return (
     <div className={`tp ${lang === 'hi' ? 'tp--hi' : ''}`} lang={lang}>
       <header className="tp-bar">
-        <button className="tp-bar__contents" onClick={() => setDrawer(true)}>☰ {tr('Contents')}</button>
+        <button className="tp-bar__contents" onClick={() => setDrawer(true)} aria-label={tr('Contents')}>☰<span> {tr('Contents')}</span></button>
         <div className="tp-seg" role="tablist">
           <button role="tab" aria-selected={mode === 'tl'} className={mode === 'tl' ? 'is-on' : ''} onClick={() => go(selectedEntry?.id, part?.id, 'tl')}>🕰 {tr('Timeline')}</button>
           <button role="tab" aria-selected={mode === 'study'} className={mode === 'study' ? 'is-on' : ''} onClick={() => go(selectedEntry?.id, part?.id, 'study')}>📖 {tr('Study')}</button>
@@ -449,7 +449,7 @@ export default function TimelinePage() {
         </button>
         <QuizButton quiz={quiz} t={tr} onClick={() => quiz.setOpen(!quiz.open)} />
         <button className="tp-lang" lang={lang === 'hi' ? 'en' : 'hi'} onClick={() => { if (q) clearQ(); setLang(lang === 'hi' ? 'en' : 'hi') }}
-          title={lang === 'hi' ? 'Show the timeline in English' : 'समयरेखा हिंदी में देखें'}>{lang === 'hi' ? 'English' : 'हिंदी'}</button>
+          title={lang === 'hi' ? 'Show the timeline in English' : 'समयरेखा हिंदी में देखें'} aria-label={lang === 'hi' ? 'English' : 'हिंदी'}>{lang === 'hi' ? <>En<span>glish</span></> : 'हिंदी'}</button>
         <div className="tp-bar__where" style={{ '--c': entry.color }}>
           <i /><b>{tr(entry.short || entry.name)}</b>{part && <span>› {tr(part.name)}</span>}
           <em>{fmtRange(span[0], span[1])}</em>
