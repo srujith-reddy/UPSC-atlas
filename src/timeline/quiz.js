@@ -1,4 +1,5 @@
-import { fmtYear } from './scale.js'
+import { circa, fmtYear } from './scale.js'
+import { isHindi, tr } from './lang.js'
 import { BY_ID, ENTRIES, ERAS, EVENTS, EVENT_TYPES } from './data/index.js'
 import { KINGS } from './data/tracks.js'
 import { firstSentence, pickOne, shuffle } from '../quiz/Quiz.jsx'
@@ -14,8 +15,10 @@ export const QUIZ_N = 10
 export const SCOPES = [{ v: '', label: 'All of ancient & medieval' }, ...Object.entries(ERAS).map(([v, label]) => ({ v, label }))]
 const ECOLOR = Object.fromEntries(EVENT_TYPES.map((t) => [t.id, t.color]))
 const nameOf = (e) => e.short || e.name
-const when = (ev) => `${ev.approx ? 'c. ' : ''}${fmtYear(ev.y)}`
-const evWhy = (ev) => ({ when: when(ev), title: ev.title, text: firstSentence(ev.text), color: ECOLOR[ev.t], go: { e: ev.e, p: ev.p }, open: 'Open the notes' })
+const when = (ev) => `${circa(ev.approx)}${fmtYear(ev.y)}`
+// Hindi sentences end in "।"; a full stop there is part of "ई.पू."
+const first = (text) => (isHindi() ? tr(text).match(/^[^।]*।?/)[0] : firstSentence(text))
+const evWhy = (ev) => ({ when: when(ev), title: tr(ev.title), text: first(ev.text), color: ECOLOR[ev.t], go: { e: ev.e, p: ev.p }, open: tr('Open the notes') })
 // a ruler's name as a quiz answer: not "(interregnum)", "Later Mauryas" or "A · B" groupings
 const plainKing = ([n]) => !/[()·]/.test(n) && !/^(Later|Late|Early)\b/.test(n) && !/\bline\b/.test(n)
 
@@ -41,7 +44,7 @@ export function makeRound(scope) {
       const b = pickOne(near)
       used.add(a.title); used.add(b.title)
       const [first, second] = a.y < b.y ? [a, b] : [b, a]
-      out.push({ prompt: [['Which came '], ['first', true], ['?']], opts: shuffle([a, b]).map((x) => ({ v: x.title, label: x.title })), ans: first.title, why: [evWhy(first), evWhy(second)] })
+      out.push({ prompt: isHindi() ? [['इनमें से '], ['पहले', true], [' क्या हुआ?']] : [['Which came '], ['first', true], ['?']], opts: shuffle([a, b]).map((x) => ({ v: x.title, label: tr(x.title) })), ans: first.title, why: [evWhy(first), evWhy(second)] })
     } else if (r < 0.6) {
       // which dynasty or age: the answer and three others of the same kind (kingdom or theme), nearest in time
       const ev = pickOne(events)
@@ -52,9 +55,9 @@ export function makeRound(scope) {
         .sort((x, y) => Math.abs(x.start - home.start) - Math.abs(y.start - home.start)).slice(0, 7)
       if (others.length < 3) continue
       used.add(ev.title)
-      const opts = shuffle([home, ...shuffle(others).slice(0, 3)]).map((x) => ({ v: x.id, label: x.name }))
+      const opts = shuffle([home, ...shuffle(others).slice(0, 3)]).map((x) => ({ v: x.id, label: tr(x.name) }))
       out.push({
-        prompt: [[theme ? 'Which part of history is this from: ' : 'Which dynasty or age is this from: '], [ev.title, true], ['?']],
+        prompt: [[tr(theme ? 'Which part of history is this from: ' : 'Which dynasty or age is this from: ')], [tr(ev.title), true], [isHindi() ? '' : '?']],
         opts, ans: home.id, why: [evWhy(ev)],
       })
     } else if (r < 0.85 && dynasties.length) {
@@ -71,9 +74,10 @@ export function makeRound(scope) {
       used.add(cur[0])
       const d = BY_ID[id]
       out.push({
-        prompt: [['Who ruled '], [nameOf(d), true], [' right after '], [cur[0], true], ['?']],
-        opts: shuffle([next, ...shuffle(pool).slice(0, 3)]).map((x) => ({ v: x[0], label: x[0] })), ans: next[0],
-        why: [cur, next].map(([n, a, b]) => ({ when: `${fmtYear(a)} – ${fmtYear(b)}`, title: n, text: nameOf(d), color: d.color, go: { e: id }, open: `Open ${nameOf(d)}` })),
+        prompt: isHindi() ? [[tr(nameOf(d)), true], [': '], [tr(cur[0]), true], [' के ठीक बाद कौन शासक बना?']]
+          : [['Who ruled '], [nameOf(d), true], [' right after '], [cur[0], true], ['?']],
+        opts: shuffle([next, ...shuffle(pool).slice(0, 3)]).map((x) => ({ v: x[0], label: tr(x[0]) })), ans: next[0],
+        why: [cur, next].map(([n, a, b]) => ({ when: `${fmtYear(a)} – ${fmtYear(b)}`, title: tr(n), text: tr(nameOf(d)), color: d.color, go: { e: id }, open: tr('Open {name}', { name: tr(nameOf(d)) }) })),
       })
     } else {
       // when: an exactly dated event, with years nearby written the same way
@@ -87,7 +91,7 @@ export function makeRound(scope) {
       }
       if (years.size < 4) continue
       used.add(ev.title)
-      out.push({ prompt: [['When: '], [ev.title, true], ['?']], short: true, opts: [...years].sort((a, b) => a - b).map((y) => ({ v: y, label: fmtYear(y) })), ans: ev.y, why: [evWhy(ev)] })
+      out.push({ prompt: isHindi() ? [[tr(ev.title), true], [': यह कब हुआ?']] : [['When: '], [ev.title, true], ['?']], short: true, opts: [...years].sort((a, b) => a - b).map((y) => ({ v: y, label: fmtYear(y) })), ans: ev.y, why: [evWhy(ev)] })
     }
   }
   return kingdoms.length ? out : []

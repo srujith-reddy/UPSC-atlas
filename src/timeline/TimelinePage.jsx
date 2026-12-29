@@ -5,8 +5,9 @@ import Quiz, { QuizButton, useQuiz } from '../quiz/Quiz.jsx'
 import { QUIZ_N, SCOPES, makeRound } from './quiz.js'
 import TimelineBar from './TimelineBar.jsx'
 import HistoryMap from './HistoryMap.jsx'
-import { fmtRange, fmtYear, POLITICAL_OPENING_VIEW, yearToU } from './scale.js'
-import { dimLabel, search, snippet, splitHits } from './search.js'
+import { circa, fmtRange, fmtYear, POLITICAL_OPENING_VIEW, yearToU } from './scale.js'
+import { setLang, tr, useLang } from './lang.js'
+import { dimLabel, fold, search, snippet, splitHits } from './search.js'
 import { keywords } from './keywords.js'
 import { CONTEXT } from './data/context.js'
 import { BY_ID, DIMS, ENTRIES, ERAS, EVENTS, EVENT_TYPES, INVASIONS, LANES, LINK_TYPES, LINKS, THEMES, TRACKS, TRACK_BY_ID, linksFor, partAt } from './data/index.js'
@@ -45,7 +46,7 @@ function splitTop(text, sep = ';') {
 }
 // "A (x), B (y), C (z)." -> ["A (x)", "B (y)", "C (z)"]: three or more "name (meaning)" items, else null
 function bracketList(text) {
-  const items = splitTop(text.replace(/\.$/, ''), ',')
+  const items = splitTop(text.replace(/[.।]$/, ''), ',')
   return items.length >= 3 && items.every((x) => /^[^()]{1,60}\(.+\)$/s.test(x)) ? items : null
 }
 // Break a text into points: { text, kids? }.
@@ -53,7 +54,7 @@ function bracketList(text) {
 //   "A (x), B (y), C (z)"        -> three points
 //   "Wazir (minister; finance)." -> "Wazir" with two sub-points; any text after the bracket becomes a point of its own
 function expand(str) {
-  str = str.trim().replace(/^[,.;:]\s*/, '')
+  str = str.trim().replace(/^[,.;:।]\s*/, '')
   if (!str) return []
   const parts = splitTop(str, ';')
   if (parts.length > 1) return parts.flatMap(expand)
@@ -72,13 +73,13 @@ function expand(str) {
       const after = str.slice(i + 1).trim()
       const kids = inner.flatMap(expand)
       const here = before ? [{ text: before.replace(/[,:]$/, ''), kids }] : kids
-      return after.replace(/^[.,;:\s]+/, '') ? [...here, ...expand(after)] : here
+      return after.replace(/^[.,;:।\s]+/, '') ? [...here, ...expand(after)] : here
     }
   }
   return [{ text: str }]
 }
 // "Iqta: assignment of ..." -> ["Iqta", "assignment of ..."]; only a short lead-in with no brackets or full stop
-const LABEL = /^([^:.()\[\]]{2,48}):\s+(.+)$/s
+const LABEL = /^([^:.।()\[\]]{2,48}):\s+(.+)$/s
 const cap = (t) => t.replace(/^[a-z]/, (c) => c.toUpperCase())
 
 function Nodes({ nodes, q, bare }) {
@@ -118,8 +119,8 @@ function Points({ block, q, num, from = 0 }) {
   if (!block) return null
   return Object.entries(block).map(([head, pts], hi) => (
     <div key={head} className="tp-block">
-      <h4>{num != null && <span className="tp-num">{num}.{from + hi + 1}</span>}<Hl text={head.replace(/\s*;\s*/g, ', ')} q={q} /></h4>
-      <ul>{pts.map((p, i) => <li key={i}><Point text={p} q={q} /></li>)}</ul>
+      <h4>{num != null && <span className="tp-num">{num}.{from + hi + 1}</span>}<Hl text={tr(head).replace(/\s*;\s*/g, ', ')} q={q} /></h4>
+      <ul>{pts.map((p, i) => <li key={i}><Point text={tr(p)} q={q} /></li>)}</ul>
     </div>
   ))
 }
@@ -128,7 +129,7 @@ function Terms({ terms, q }) {
   if (!terms) return null
   return (
     <dl className="tp-terms">
-      {Object.entries(terms).map(([k, v]) => (<div key={k}><dt><Hl text={k} q={q} /></dt><dd><Lines text={v} q={q} /></dd></div>))}
+      {Object.entries(terms).map(([k, v]) => (<div key={k}><dt><Hl text={tr(k)} q={q} /></dt><dd><Lines text={tr(v)} q={q} /></dd></div>))}
     </dl>
   )
 }
@@ -187,8 +188,8 @@ function MapFab({ open, onToggle }) {
       onPointerDown={onDown} onPointerMove={onMove} onPointerUp={onUp} onPointerCancel={() => { drag.current = null }}
       onKeyDown={onKey}
       onClick={(e) => { if (e.detail === 0) onToggle() /* Enter / Space; mouse and touch toggle in onUp */ }}
-      aria-pressed={open} aria-label={open ? 'Close the map' : 'Open the map'}
-      title={`${open ? 'Close' : 'Open'} the map · drag to move`}>
+      aria-pressed={open} aria-label={tr(open ? 'Close the map' : 'Open the map')}
+      title={tr(open ? 'Close the map · drag to move' : 'Open the map · drag to move')}>
       <MapIcon size={20} />
     </button>
   )
@@ -200,9 +201,10 @@ const SearchIcon =({ size = 16 }) => (
 
 // search every word of ancient and medieval history; picking a hit opens its page at that point
 function SearchBox({ initial, onPick, onClose }) {
+  const lang = useLang()
   const [q, setQ] = useState(initial || '')
   const dq = useDeferredValue(q)
-  const res = useMemo(() => search(dq), [dq])
+  const res = useMemo(() => search(dq), [dq, lang]) // eslint-disable-line react-hooks/exhaustive-deps
   const flat = useMemo(() => [...res.names, ...res.notes], [res])
   const [pick, setPick] = useState(0)
   const list = useRef(null)
@@ -216,7 +218,7 @@ function SearchBox({ initial, onPick, onClose }) {
   const row = (h, i) => {
     const { r, entry, part } = h
     const name = r.kind === 'name'
-    const path = [entry.short || entry.name, part && !name ? part.name : null, !name ? dimLabel(r.dim) : null, r.head && r.head !== r.text ? r.head : null].filter(Boolean)
+    const path = [tr(entry.short || entry.name), part && !name ? tr(part.name) : null, !name ? dimLabel(r.dim) : null, r.head && r.head !== r.text ? r.head : null].filter(Boolean)
     return (
       <li key={i}>
         <button className={i === pick ? 'is-on' : ''} onMouseEnter={() => setPick(i)} onClick={() => onPick(h, q)} style={{ '--c': entry.color }}>
@@ -237,29 +239,29 @@ function SearchBox({ initial, onPick, onClose }) {
   }
   return (
     <div className="tp-search" onMouseDown={(ev) => { if (ev.target === ev.currentTarget) onClose() }}>
-      <div className="tp-search__box" role="dialog" aria-label="Search history">
+      <div className="tp-search__box" role="dialog" aria-label={tr('Search history')}>
         <div className="tp-search__field">
           <SearchIcon size={18} />
           <input autoFocus value={q} onChange={(ev) => setQ(ev.target.value)} onKeyDown={onKey} spellCheck={false}
-            placeholder="Search a word, ruler, dynasty, term… e.g. dhamma, iqta, Tarain, Chola navy" />
+            placeholder={tr('Search a word, ruler, dynasty, term… e.g. dhamma, iqta, Tarain, Chola navy')} />
           <kbd>Esc</kbd>
         </div>
         <div className="tp-search__body" ref={list}>
           {dq.trim().length < 2 ? (
             <div className="tp-search__tip">
-              <p>Searches every point, heading, key term, ruler and interaction in ancient and medieval history.</p>
-              <div>{['Ashoka', 'dhamma', 'iqta', 'Tarain', 'Chola navy', 'Sangam', 'zabt', 'Ibn Battuta', 'Nagara', 'Megasthenes'].map((x) => <button key={x} onClick={() => setQ(x)}>{x}</button>)}</div>
+              <p>{tr('Searches every point, heading, key term, ruler and interaction in ancient and medieval history.')}</p>
+              <div>{(lang === 'hi' ? ['अशोक', 'धम्म', 'इक्ता', 'तराइन', 'चोल', 'संगम', 'ज़ब्त', 'इब्न बतूता', 'नागर', 'मेगस्थनीज़'] : ['Ashoka', 'dhamma', 'iqta', 'Tarain', 'Chola navy', 'Sangam', 'zabt', 'Ibn Battuta', 'Nagara', 'Megasthenes']).map((x) => <button key={x} onClick={() => setQ(x)}>{x}</button>)}</div>
             </div>
           ) : flat.length === 0 ? (
-            <div className="tp-search__tip"><p>Nothing found for “{dq}”. Try a shorter word or another spelling.</p></div>
+            <div className="tp-search__tip"><p>{tr('Nothing found for “{q}”. Try a shorter word or another spelling.', { q: dq })}</p></div>
           ) : (
             <>
-              {res.names.length > 0 && <><h3>Dynasties & rulers</h3><ul>{res.names.map((h, i) => row(h, i))}</ul></>}
-              {res.notes.length > 0 && <><h3>In the notes <em>{res.total - res.names.length > res.notes.length ? `first ${res.notes.length} of ${res.total - res.names.length}` : res.notes.length}</em></h3><ul>{res.notes.map((h, i) => row(h, res.names.length + i))}</ul></>}
+              {res.names.length > 0 && <><h3>{tr('Dynasties & rulers')}</h3><ul>{res.names.map((h, i) => row(h, i))}</ul></>}
+              {res.notes.length > 0 && <><h3>{tr('In the notes')} <em>{res.total - res.names.length > res.notes.length ? tr('first {n} of {m}', { n: res.notes.length, m: res.total - res.names.length }) : res.notes.length}</em></h3><ul>{res.notes.map((h, i) => row(h, res.names.length + i))}</ul></>}
             </>
           )}
         </div>
-        <div className="tp-search__foot"><span><kbd>↑</kbd><kbd>↓</kbd> pick</span><span><kbd>↵</kbd> open</span><span>Ctrl + / to search from anywhere on this page</span></div>
+        <div className="tp-search__foot"><span><kbd>↑</kbd><kbd>↓</kbd> {tr('pick')}</span><span><kbd>↵</kbd> {tr('open')}</span><span>{tr('Ctrl + / to search from anywhere on this page')}</span></div>
       </div>
     </div>
   )
@@ -279,15 +281,16 @@ function contemporaries(entryId, a, b) {
 
 function Contents({ current, onPick, onClose }) {
   const [q, setQ] = useState('')
-  const ql = q.trim().toLowerCase()
-  const hit = (e) => !ql || e.name.toLowerCase().includes(ql) || (e.parts || []).some((p) => p.name.toLowerCase().includes(ql))
-  const groups = [...Object.entries(ERAS).map(([id, label]) => [label, ORDER.filter((e) => e.era === id && e.lane !== 'theme')]), ['Themes, art & culture', THEMES]]
+  const ql = fold(q.trim())
+  const has = (name) => fold(name).includes(ql) || fold(tr(name)).includes(ql) // English names are found in Hindi too
+  const hit = (e) => !ql || has(e.name) || (e.parts || []).some((p) => has(p.name))
+  const groups = [...Object.entries(ERAS).map(([id, label]) => [tr(label), ORDER.filter((e) => e.era === id && e.lane !== 'theme')]), [tr('Themes, art & culture'), THEMES]]
   return (
     <div className="tp-drawer" onClick={onClose}>
       <div className="tp-drawer__box" onClick={(ev) => ev.stopPropagation()}>
         <div className="tp-drawer__head">
-          <input autoFocus placeholder="Search a dynasty, ruler or theme…" value={q} onChange={(ev) => setQ(ev.target.value)} />
-          <button onClick={onClose} aria-label="Close">✕</button>
+          <input autoFocus placeholder={tr('Search a dynasty, ruler or theme…')} value={q} onChange={(ev) => setQ(ev.target.value)} />
+          <button onClick={onClose} aria-label={tr('Close')}>✕</button>
         </div>
         <div className="tp-drawer__body">
           {groups.map(([label, list]) => {
@@ -299,10 +302,10 @@ function Contents({ current, onPick, onClose }) {
                 {shown.map((e) => (
                   <div key={e.id} className="tp-drawer__row">
                     <button className={current === e.id ? 'is-on' : ''} onClick={() => onPick(e.id)} style={{ '--c': e.color }}>
-                      <i /><span>{e.name}</span><em>{e.lane === 'theme' ? '' : fmtRange(e.start, e.end)}</em>
+                      <i /><span>{tr(e.name)}</span><em>{e.lane === 'theme' ? '' : fmtRange(e.start, e.end)}</em>
                     </button>
-                    {ql && (e.parts || []).filter((p) => p.name.toLowerCase().includes(ql)).map((p) => (
-                      <button key={p.id} className="tp-drawer__part" onClick={() => onPick(e.id, p.id)}><span>{p.name}</span><em>{fmtRange(p.start, p.end)}</em></button>
+                    {ql && (e.parts || []).filter((p) => has(p.name)).map((p) => (
+                      <button key={p.id} className="tp-drawer__part" onClick={() => onPick(e.id, p.id)}><span>{tr(p.name)}</span><em>{fmtRange(p.start, p.end)}</em></button>
                     ))}
                   </div>
                 ))}
@@ -316,6 +319,7 @@ function Contents({ current, onPick, onClose }) {
 }
 
 export default function TimelinePage() {
+  const lang = useLang()
   const [params, setParams] = useSearchParams()
   const selectedEntry = BY_ID[params.get('e')]
   const entry = selectedEntry || BY_ID.maurya
@@ -339,7 +343,7 @@ export default function TimelinePage() {
   const [finder, setFinder] = useState(false)
   const [mapOpen, setMapOpen] = useState(true) // the map beside the notes: open at first, can be closed and reopened
   // the quiz: progress lasts the visit; open or not belongs to the history entry, so Back from its notes reopens it
-  const quiz = useQuiz('tp-quiz')
+  const quiz = useQuiz(lang === 'hi' ? 'tp-quiz-hi' : 'tp-quiz') // a round is written in one language
   const q = params.get('q') || ''
   const scroller = useRef(null)
   const restoringStudy = useRouteScroll('timeline-study', scroller)
@@ -415,10 +419,10 @@ export default function TimelinePage() {
   const mapSpec = part?.map || entry.map
   const dimsHere = DIMS.filter((d) => part?.dims?.[d.id] || entry.dims?.[d.id])
   const related = useMemo(() => linksFor(entry.id).sort((a, b) => a.y - b.y), [entry.id])
-  if (related.length) dimsHere.push({ id: 'links', label: 'Interactions' })
+  if (related.length) dimsHere.push({ id: 'links', label: tr('Interactions') })
   // events of this page (and of the part open), oldest first
   const pageEvents = EVENTS.filter((ev) => ev.e === entry.id && (!part || !ev.p || ev.p === part.id)).sort((a, b) => a.y - b.y)
-  if (pageEvents.length) dimsHere.unshift({ id: 'events', label: 'Key events' })
+  if (pageEvents.length) dimsHere.unshift({ id: 'events', label: tr('Key events') })
   const numOf = (id) => dimsHere.findIndex((d) => d.id === id) + 1
   const span = [part?.start ?? entry.start, part?.end ?? entry.end]
   const contemp = useMemo(() => (entry.lane === 'theme' ? [] : contemporaries(entry.id, span[0], span[1])), [entry.id, span[0], span[1]]) // eslint-disable-line react-hooks/exhaustive-deps
@@ -433,24 +437,26 @@ export default function TimelinePage() {
   }
 
   return (
-    <div className="tp">
+    <div className={`tp ${lang === 'hi' ? 'tp--hi' : ''}`} lang={lang}>
       <header className="tp-bar">
-        <button className="tp-bar__contents" onClick={() => setDrawer(true)}>☰ Contents</button>
+        <button className="tp-bar__contents" onClick={() => setDrawer(true)} aria-label={tr('Contents')}>☰<span> {tr('Contents')}</span></button>
         <div className="tp-seg" role="tablist">
-          <button role="tab" aria-selected={mode === 'tl'} className={mode === 'tl' ? 'is-on' : ''} onClick={() => go(selectedEntry?.id, part?.id, 'tl')}>🕰 Timeline</button>
-          <button role="tab" aria-selected={mode === 'study'} className={mode === 'study' ? 'is-on' : ''} onClick={() => go(selectedEntry?.id, part?.id, 'study')}>📖 Study</button>
+          <button role="tab" aria-selected={mode === 'tl'} className={mode === 'tl' ? 'is-on' : ''} onClick={() => go(selectedEntry?.id, part?.id, 'tl')}>🕰 {tr('Timeline')}</button>
+          <button role="tab" aria-selected={mode === 'study'} className={mode === 'study' ? 'is-on' : ''} onClick={() => go(selectedEntry?.id, part?.id, 'study')}>📖 {tr('Study')}</button>
         </div>
-        <button className="tp-bar__search" onClick={() => setFinder(true)} title="Search all of ancient and medieval history (Ctrl + /)" aria-label="Search">
-          <SearchIcon /><span>Search</span><kbd>Ctrl /</kbd>
+        <button className="tp-bar__search" onClick={() => setFinder(true)} title={tr('Search all of ancient and medieval history (Ctrl + /)')} aria-label={tr('Search')}>
+          <SearchIcon /><span>{tr('Search')}</span><kbd>Ctrl /</kbd>
         </button>
-        <QuizButton quiz={quiz} onClick={() => quiz.setOpen(!quiz.open)} />
+        <QuizButton quiz={quiz} t={tr} onClick={() => quiz.setOpen(!quiz.open)} />
+        <button className="tp-lang" lang={lang === 'hi' ? 'en' : 'hi'} onClick={() => { if (q) clearQ(); setLang(lang === 'hi' ? 'en' : 'hi') }}
+          title={lang === 'hi' ? 'Show the timeline in English' : 'समयरेखा हिंदी में देखें'} aria-label={lang === 'hi' ? 'English' : 'हिंदी'}>{lang === 'hi' ? <>En<span>glish</span></> : 'हिंदी'}</button>
         <div className="tp-bar__where" style={{ '--c': entry.color }}>
-          <i /><b>{entry.short || entry.name}</b>{part && <span>› {part.name}</span>}
+          <i /><b>{tr(entry.short || entry.name)}</b>{part && <span>› {tr(part.name)}</span>}
           <em>{fmtRange(span[0], span[1])}</em>
         </div>
         <div className="tp-bar__nav">
-          <button disabled={!prev} onClick={() => prev && go(prev.id)} title={prev ? `Previous: ${prev.name}` : ''}>‹ {prev ? (prev.short || prev.name) : ''}</button>
-          <button disabled={!next} onClick={() => next && go(next.id)} title={next ? `Next: ${next.name}` : ''}>{next ? (next.short || next.name) : ''} ›</button>
+          <button disabled={!prev} onClick={() => prev && go(prev.id)} title={prev ? `${tr('Previous')}: ${tr(prev.name)}` : ''}>‹ {prev ? tr(prev.short || prev.name) : ''}</button>
+          <button disabled={!next} onClick={() => next && go(next.id)} title={next ? `${tr('Next')}: ${tr(next.name)}` : ''}>{next ? tr(next.short || next.name) : ''} ›</button>
         </div>
       </header>
 
@@ -464,21 +470,21 @@ export default function TimelinePage() {
         <div className={`tp-study ${mapOpen ? '' : 'is-nomap'}`} ref={scroller}>
           <article className="tp-read" style={{ '--c': entry.color }}>
             <header className="tp-head" style={{ '--c': entry.color }}>
-              <p className="tp-eyebrow">{ERAS[entry.era]}{entry.lane === 'theme' ? ' · Theme' : ''} · {fmtRange(entry.start, entry.end)}</p>
-              <h1>{entry.name}</h1>
+              <p className="tp-eyebrow">{tr(ERAS[entry.era])}{entry.lane === 'theme' ? ` · ${tr('Theme')}` : ''} · {fmtRange(entry.start, entry.end)}</p>
+              <h1>{tr(entry.name)}</h1>
               {(entry.capital || entry.founder) && (
                 <div className="tp-facts">
-                  {entry.founder && <span><b>Founder</b><Lines text={entry.founder} /></span>}
-                  {entry.capital && entry.capital !== '—' && <span><b>Capital</b><Lines text={entry.capital} /></span>}
+                  {entry.founder && <span><b>{tr('Founder')}</b><Lines text={tr(entry.founder)} /></span>}
+                  {entry.capital && entry.capital !== '—' && <span><b>{tr('Capital')}</b><Lines text={tr(entry.capital)} /></span>}
                 </div>
               )}
-              <p className="tp-summary"><Hl text={entry.summary} q={q} /></p>
+              <p className="tp-summary"><Hl text={tr(entry.summary)} q={q} /></p>
               {entry.parts?.length > 0 && (
                 <div className="tp-parts">
-                  <button className={!part ? 'is-on' : ''} onClick={() => select(entry.id)}>Overview</button>
+                  <button className={!part ? 'is-on' : ''} onClick={() => select(entry.id)}>{tr('Overview')}</button>
                   {entry.parts.map((p) => (
                     <button key={p.id} className={part?.id === p.id ? 'is-on' : ''} onClick={() => select(entry.id, p.id)}>
-                      {p.name}<em>{fmtRange(p.start, p.end)}</em>
+                      {tr(p.name)}<em>{fmtRange(p.start, p.end)}</em>
                     </button>
                   ))}
                 </div>
@@ -488,21 +494,21 @@ export default function TimelinePage() {
             {part && (
               <section className="tp-part" style={{ '--c': entry.color }}>
                 <p className="tp-eyebrow">{fmtRange(part.start, part.end)}</p>
-                <h2>{part.title || part.name}</h2>
-                {part.summary && <p className="tp-summary"><Hl text={part.summary} q={q} /></p>}
+                <h2>{tr(part.title || part.name)}</h2>
+                {part.summary && <p className="tp-summary"><Hl text={tr(part.summary)} q={q} /></p>}
               </section>
             )}
 
             {contemp.length > 0 && (
               <details className="tp-contemp" open={!!part}>
-                <summary>Ruling at the same time <em>{fmtRange(span[0], span[1])}</em></summary>
+                <summary>{tr('Ruling at the same time')} <em>{fmtRange(span[0], span[1])}</em></summary>
                 <div className="tp-contemp__grid">
                   {contemp.map(([lane, rows]) => (
                     <div key={lane}>
-                      <h5>{LANE_LABEL[lane]}</h5>
+                      <h5>{tr(LANE_LABEL[lane])}</h5>
                       {rows.map(({ t, kings, mid }) => (
                         <button key={t.id} style={{ '--c': t.color }} onClick={() => select(t.entry, kings.length ? partAt(BY_ID[t.entry], mid) : undefined)}>
-                          <i /><span>{t.name}</span>{kings.length > 0 && <em>{kings.slice(0, 3).join(', ')}{kings.length > 3 ? '…' : ''}</em>}
+                          <i /><span>{tr(t.name)}</span>{kings.length > 0 && <em>{kings.slice(0, 3).map((k) => tr(k)).join(', ')}{kings.length > 3 ? '…' : ''}</em>}
                         </button>
                       ))}
                     </div>
@@ -511,30 +517,30 @@ export default function TimelinePage() {
               </details>
             )}
 
-            <div className="tp-legendkw" aria-label="Colour key for the notes"><span>Marked in the notes:</span><strong className="kw kw--ruler">rulers, dynasties and people</strong><strong className="kw kw--term">key terms and texts</strong><strong className="kw kw--date">dates</strong></div>
+            <div className="tp-legendkw" aria-label={tr('Colour key for the notes')}><span>{tr('Marked in the notes:')}</span><strong className="kw kw--ruler">{tr('rulers, dynasties and people')}</strong><strong className="kw kw--term">{tr('key terms and texts')}</strong><strong className="kw kw--date">{tr('dates')}</strong></div>
             <nav className="tp-dims">
-              {dimsHere.map((d, i) => <button key={d.id} onClick={() => jump(d.id)}><span className="tp-num">{i + 1}</span>{d.label}</button>)}
+              {dimsHere.map((d, i) => <button key={d.id} onClick={() => jump(d.id)}><span className="tp-num">{i + 1}</span>{tr(d.label)}</button>)}
               {q && (
                 <div className="tp-qchip">
-                  <SearchIcon size={13} /><span>Marked: <b>“{q}”</b></span>
-                  <button onClick={() => setFinder(true)}>Search again</button>
-                  <button onClick={clearQ} aria-label="Clear the marks">✕</button>
+                  <SearchIcon size={13} /><span>{tr('Marked:')} <b>“{q}”</b></span>
+                  <button onClick={() => setFinder(true)}>{tr('Search again')}</button>
+                  <button onClick={clearQ} aria-label={tr('Clear the marks')}>✕</button>
                 </div>
               )}
             </nav>
 
             {pageEvents.length > 0 && (
               <section id="dim-events" className="tp-sec">
-                <h3><span className="tp-num">{numOf('events')}</span>Key events in order</h3>
-                <p className="tp-context">The landmarks of this period, oldest first: religion, battles, travellers, coins, monuments, texts and reforms. They also appear on the timeline and in the event player.</p>
+                <h3><span className="tp-num">{numOf('events')}</span>{tr('Key events in order')}</h3>
+                <p className="tp-context">{tr('The landmarks of this period, oldest first: religion, battles, travellers, coins, monuments, texts and reforms. They also appear on the timeline and in the event player.')}</p>
                 <ol className="tp-events">
                   {pageEvents.map((ev, i) => {
                     const T = ETYPE[ev.t]
                     return (
                       <li key={i} style={{ '--c': T.color }}>
-                        <span className="tp-events__year">{ev.approx ? 'c. ' : ''}{fmtYear(ev.y)}</span>
-                        <span className="tp-events__icon" title={T.label}>{T.icon}</span>
-                        <div><b><Hl text={ev.title} q={q} /></b> <Rich text={ev.text} q={q} /></div>
+                        <span className="tp-events__year">{circa(ev.approx)}{fmtYear(ev.y)}</span>
+                        <span className="tp-events__icon" title={tr(T.label)}>{T.icon}</span>
+                        <div><b><Hl text={tr(ev.title)} q={q} /></b> <Rich text={tr(ev.text)} q={q} /></div>
                       </li>
                     )
                   })}
@@ -549,13 +555,13 @@ export default function TimelinePage() {
               const ctx = CONTEXT[entry.id]?.[d.id]
               return (
                 <section key={d.id} id={`dim-${d.id}`} className="tp-sec">
-                  <h3><span className="tp-num">{n}</span>{d.label}</h3>
-                  {ctx && <p className="tp-context"><Rich text={ctx} q={q} /></p>}
+                  <h3><span className="tp-num">{n}</span>{tr(d.label)}</h3>
+                  {ctx && <p className="tp-context"><Rich text={tr(ctx)} q={q} /></p>}
                   {pd && (d.id === 'terms' ? <Terms terms={pd} q={q} /> : (
-                    <div className="tp-sub"><p className="tp-subhead">{part.name}</p><Points block={pd} q={q} num={n} /></div>
+                    <div className="tp-sub"><p className="tp-subhead">{tr(part.name)}</p><Points block={pd} q={q} num={n} /></div>
                   ))}
                   {ed && (d.id === 'terms' ? <Terms terms={ed} q={q} /> : (
-                    <div className="tp-sub">{pd && <p className="tp-subhead">{entry.short || entry.name}: the whole period</p>}<Points block={ed} q={q} num={n} from={pd ? Object.keys(pd).length : 0} /></div>
+                    <div className="tp-sub">{pd && <p className="tp-subhead">{tr('{name}: the whole period', { name: tr(entry.short || entry.name) })}</p>}<Points block={ed} q={q} num={n} from={pd ? Object.keys(pd).length : 0} /></div>
                   ))}
                 </section>
               )
@@ -563,41 +569,41 @@ export default function TimelinePage() {
 
             {related.length > 0 && (
               <section id="dim-links" className="tp-sec">
-                <h3><span className="tp-num">{numOf('links')}</span>Interactions with other kingdoms</h3>
-                <p className="tp-context">How this kingdom dealt with its neighbours and the wider world, in date order: wars, marriages, embassies, trade and religious missions.</p>
+                <h3><span className="tp-num">{numOf('links')}</span>{tr('Interactions with other kingdoms')}</h3>
+                <p className="tp-context">{tr('How this kingdom dealt with its neighbours and the wider world, in date order: wars, marriages, embassies, trade and religious missions.')}</p>
                 <ul className="tp-links">
                   {related.map((l, i) => {
                     const o = otherEnd(l), T = TYPE[l.type]
                     return (
                       <li key={i} style={{ '--c': T.color }}>
-                        <span className="tp-linktype">{T.icon} {T.label}</span>
+                        <span className="tp-linktype">{T.icon} {tr(T.label)}</span>
                         <span className="tp-linkyear">{fmtYear(l.y)}</span>
-                        <span className="tp-linktext"><Lines text={l.label} q={q} /></span>
-                        {o && !o.ext && o.entry !== entry.id ? <button onClick={() => select(o.entry, o.part)}>{o.name} →</button> : <span />}
+                        <span className="tp-linktext"><Lines text={tr(l.label)} q={q} /></span>
+                        {o && !o.ext && o.entry !== entry.id ? <button onClick={() => select(o.entry, o.part)}>{tr(o.name)} →</button> : <span />}
                       </li>
                     )
                   })}
                 </ul>
-                <button className="tp-ghost" onClick={() => go(entry.id, part?.id, 'tl')}>See these as arrows on the timeline →</button>
+                <button className="tp-ghost" onClick={() => go(entry.id, part?.id, 'tl')}>{tr('See these as arrows on the timeline')} →</button>
               </section>
             )}
 
             <footer className="tp-pager">
-              {prev ? <button onClick={() => go(prev.id)}><em>Previous</em>{prev.name}</button> : <span />}
-              {next ? <button onClick={() => go(next.id)}><em>Next</em>{next.name}</button> : <span />}
+              {prev ? <button onClick={() => go(prev.id)}><em>{tr('Previous')}</em>{tr(prev.name)}</button> : <span />}
+              {next ? <button onClick={() => go(next.id)}><em>{tr('Next')}</em>{tr(next.name)}</button> : <span />}
             </footer>
           </article>
 
           {mapOpen && <aside className="tp-aside">
             <div className="tp-mapcard">
-              <button className="tp-mapclose" onClick={() => setMapOpen(false)} title="Close the map (the floating map button opens it again)" aria-label="Close the map">✕</button>
+              <button className="tp-mapclose" onClick={() => setMapOpen(false)} title={tr('Close the map (the floating map button opens it again)')} aria-label={tr('Close the map')}>✕</button>
               <HistoryMap entry={entry} part={part} map={mapSpec} color={entry.color} route={inv?.route} routeColor={inv?.invader.color} />
             </div>
             {mapSpec?.places?.length > 0 && (
               <div className="tp__card">
-                <h3>Key places</h3>
+                <h3>{tr('Key places')}</h3>
                 <ul className="tp__places">
-                  {mapSpec.places.map(([n, , , k], i) => <li key={`${n}-${i}`}><i className={`k-${k || 'city'}`} />{n}</li>)}
+                  {mapSpec.places.map(([n, , , k], i) => <li key={`${n}-${i}`}><i className={`k-${k || 'city'}`} />{tr(n)}</li>)}
                 </ul>
               </div>
             )}
@@ -607,15 +613,15 @@ export default function TimelinePage() {
 
 
       {quiz.open && (
-        <Quiz quiz={quiz} size={QUIZ_N} scopes={SCOPES} scopeLabel="Part"
-          intro="10 quick questions from the timeline: which came first, which dynasty or age an event belongs to, who ruled next, and when. Answer, then open the notes to read more; Back brings you to the same question."
+        <Quiz quiz={quiz} size={QUIZ_N} scopes={SCOPES.map((s) => ({ ...s, label: tr(s.label) }))} scopeLabel={tr('Part')} t={tr}
+          intro={tr('10 quick questions from the timeline: which came first, which dynasty or age an event belongs to, who ruled next, and when. Answer, then open the notes to read more; Back brings you to the same question.')}
           makeRound={makeRound}
           onOpen={({ e, p }) => go(e, p, 'study')}
           frame={({ tag, body, nav }) => (
-            <aside className="mh-detail qz-float" style={{ '--c': 'var(--accent)' }} aria-label="Timeline quiz">
+            <aside className="mh-detail qz-float" style={{ '--c': 'var(--accent)' }} aria-label={tr('Timeline quiz')}>
               <div className="mh-detail__top">
                 <span className="mh-detail__tag"><i />{tag}</span>
-                <button onClick={() => quiz.setOpen(false)} title="Close (Esc)" aria-label="Close">×</button>
+                <button onClick={() => quiz.setOpen(false)} title={tr('Close (Esc)')} aria-label={tr('Close')}>×</button>
               </div>
               {body}
               {nav}

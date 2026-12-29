@@ -1,7 +1,8 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
-import { fmtYear, POLITICAL_OPENING_VIEW, ticks, uToYear, yearToU } from './scale.js'
+import { circa, fmtYear, POLITICAL_OPENING_VIEW, ticks, uToYear, yearToU } from './scale.js'
 import TimelineFind from './TimelineFind.jsx'
 import { useDragDock } from './useDragDock.js'
+import { tr, useLang } from './lang.js'
 import { EVENTS, EVENT_TYPES, LANES, LINK_TYPES, partAt, BY_ID, TRACK_BY_ID } from './data/index.js'
 
 // the column of region names; on phones it is narrower, so the years get the room (Political names break into two lines)
@@ -40,9 +41,33 @@ function pack(tracks) {
 
 // "NW & invaders" -> ["NW &", "invaders"]
 const twoLines = (s) => { const i = s.lastIndexOf(' '); return i < 0 ? [s] : [s.slice(0, i), s.slice(i + 1)] }
-const textW = (s, px = 10.5) => s.length * px * 0.56 + 10
+// Hindi vowel signs share the width of their letter, so its width is measured and cut between whole letters
+const hindiW = new Map()
+let ruler = null
+const letters = new Intl.Segmenter('hi', { granularity: 'grapheme' })
+function hindi(s) {
+  let m = hindiW.get(s)
+  if (!m) {
+    ruler ||= document.createElement('canvas').getContext('2d')
+    ruler.font = "600 100px Inter, 'Noto Sans Devanagari', sans-serif"
+    const cut = [...letters.segment(s)].map((g) => g.segment)
+    hindiW.set(s, m = { em: ruler.measureText(s).width / 100, cut })
+  }
+  return m
+}
+document.fonts?.addEventListener('loadingdone', () => hindiW.clear()) // measured before the Hindi font arrived
+const isHi = (s) => /[\u0900-\u097f]/.test(s)
+const textW = (s, px = 10.5) => (isHi(s) ? hindi(s).em * px : s.length * px * 0.56) + 10
 // shorten a label to fit w px, ending in an ellipsis (empty when not even a few letters fit)
-const fit = (s, w, px = 9.5) => { const n = Math.floor(w / (px * 0.56)); return n >= s.length ? s : n < 3 ? '' : s.slice(0, n - 1).trimEnd() + '…' }
+const fit = (s, w, px = 9.5) => {
+  if (isHi(s)) {
+    const { em, cut } = hindi(s)
+    if (em * px <= w) return s
+    const k = Math.floor((w / (em * px)) * cut.length) - 1
+    return k < 2 ? '' : cut.slice(0, k).join('').trimEnd() + '…'
+  }
+  const n = Math.floor(w / (px * 0.56)); return n >= s.length ? s : n < 3 ? '' : s.slice(0, n - 1).trimEnd() + '…'
+}
 const ALL_EV = new Set(EVENT_TYPES.map((t) => t.id))
 // compact view: the contacts between kingdoms (the arrows of the detailed view) become boxes in the event rows
 const CONTACT = { id: 'contact', label: 'Diplomacy & tribute', short: 'Contacts', icon: '⇋', color: '#a3e635' }
@@ -51,7 +76,9 @@ const ALL_ROWS = new Set(ROW_TYPES.map((t) => t.id))
 const LINK_ROW = { war: 'battle', invasion: 'battle', succession: 'battle', trade: 'coin', religion: 'religion', marriage: 'contact', alliance: 'contact', embassy: 'contact', tribute: 'contact' }
 const linkTitle = (label) => label.split(/:\s|\s\(|;\s|,\s(?=[a-z])/)[0]
 const EV_ITEMS = EVENTS.map((ev) => ({ key: `e${ev.y}${ev.title}`, y: ev.y, approx: ev.approx, title: ev.title, text: ev.text, row: ev.t, ic: ETYPE[ev.t].icon, col: ETYPE[ev.t].color, kindLabel: ETYPE[ev.t].label, ev }))
-const yearLbl = (y, approx) => `${approx ? 'c. ' : ''}${fmtYear(y)}`
+// what an item is called on screen (its own title stays in English: it identifies the item)
+const nameOf = (it) => (it.link ? linkTitle(tr(it.link.label)) : tr(it.title))
+const yearLbl = (y, approx) => `${circa(approx)}${fmtYear(y)}`
 
 // one chronological list for the event player: events plus the contacts between kingdoms
 function sequence(evOn, linkOn, links) {
@@ -73,14 +100,15 @@ function ZoomTip() {
 
   if (!visible) return null
   return (
-    <aside className="tl__zoom-tip" aria-label="Timeline zoom tip">
-      <span role="status">zoom as much as you want, It works</span>
-      <button type="button" onClick={() => setVisible(false)} aria-label="Dismiss zoom tip">×</button>
+    <aside className="tl__zoom-tip" aria-label={tr('Timeline zoom tip')}>
+      <span role="status">{tr('zoom as much as you want, It works')}</span>
+      <button type="button" onClick={() => setVisible(false)} aria-label={tr('Dismiss zoom tip')}>×</button>
     </aside>
   )
 }
 
 export default function TimelineBar({ tracks, links, selected, onSelect, onOpenNotes, mode, onModeChange, view, setView: updateView }) {
+  const lang = useLang()
   const wrap = useRef(null)
   const body = useRef(null)
   const openingFrame = useRef(0)
@@ -173,8 +201,8 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
   const items = useMemo(() => [...EV_ITEMS, ...links.map((l, i) => {
     const T = TYPE[l.type]
     const who = [TRACK_BY_ID[l.from], TRACK_BY_ID[l.to]].map((t) => t?.short || t?.name).filter(Boolean)
-    return { key: `l${i}`, y: l.y, title: linkTitle(l.label), text: `${l.label}${who.length ? ` (${who.join(' → ')})` : ''}`, row: LINK_ROW[l.type] || 'contact', ic: T.icon, col: T.color, kindLabel: T.label, link: l }
-  })], [links])
+    return { key: `l${i}`, y: l.y, title: linkTitle(l.label), text: `${tr(l.label)}${who.length ? ` (${who.map((n) => tr(n)).join(' → ')})` : ''}`, row: LINK_ROW[l.type] || 'contact', ic: T.icon, col: T.color, kindLabel: T.label, link: l }
+  })], [links, lang])
 
   // layout: lanes → sub-rows → y of every track.
   // Compact: events and kingdoms share one chart. Only the event types and sub-rows that have something in the
@@ -199,7 +227,7 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
       const nIn = lanesIn.filter(({ l }) => l.id !== 'abroad').reduce((s, x) => s + x.rows, 0)
       const nExt = lanesIn.find(({ l }) => l.id === 'abroad')?.rows || 0
       const evX = (yr) => ((yearToU(yr) - layoutStart) / (layoutEnd - layoutStart)) * width
-      const want = (it) => Math.min(textW(it.title, 11) + 17, 150)
+      const want = (it) => Math.min(textW(nameOf(it), 11) + 17, 150)
       const packEv = (maxSub) => evTypes.map((T) => {
         const list = items.filter((it) => it.row === T.id).map((it) => ({ it, px: evX(it.y) }))
           .filter(({ px }) => px > -160 && px < width + 12).sort((a, b) => a.px - b.px)
@@ -260,7 +288,7 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
     const rowY = {}
     for (const l of lanes) for (const { t, row } of l.placed) rowY[t.id] = l.top + S.pad + row * l.rh
     return { lanes, rowY, height: y + 3, S, evLane }
-  }, [tracks, items, full, bodyH, full ? 0 : layoutStart, full ? 0 : layoutEnd, full ? 0 : width, evOn]) // eslint-disable-line react-hooks/exhaustive-deps
+  }, [tracks, items, full, bodyH, full ? 0 : layoutStart, full ? 0 : layoutEnd, full ? 0 : width, evOn, lang]) // eslint-disable-line react-hooks/exhaustive-deps
   const { lanes, rowY, height, S, evLane } = layout
   const overflows = height > bodyH + 2
   const barH = (t) => (t.ext ? S.extBar : S.bar)
@@ -440,9 +468,9 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
   const rowOf = (q) => (q.kind === 'event' ? q.t : full ? `link:${q.t}` : LINK_ROW[q.t] || 'contact')
   const rowName = (key) => {
     if (!key) return ''
-    if (key.startsWith('link:')) { const T = TYPE[key.slice(5)]; return T ? `${T.icon} ${T.label}` : '' }
+    if (key.startsWith('link:')) { const T = TYPE[key.slice(5)]; return T ? `${T.icon} ${tr(T.label)}` : '' }
     const T = ROW_TYPES.find((t) => t.id === key)
-    return T ? `${T.icon} ${T.label}` : ''
+    return T ? `${T.icon} ${tr(T.label)}` : ''
   }
   // the index one step on (dir = 1 or -1), within one row when key is given; -1 when there is none
   const stepFrom = (i, dir, key) => {
@@ -517,10 +545,10 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
     for (const l of SHOWN) for (const t of tracks) {
       if (t.lane !== l.id || cursorYear < t.start || cursorYear > t.end) continue
       const k = t.kings?.find(([, a, b]) => cursorYear >= a && cursorYear <= b)
-      out.push({ id: t.id, dyn: t.short || t.name, king: k?.[0], color: t.color })
+      out.push({ id: t.id, dyn: tr(t.short || t.name), king: k && tr(k[0]), color: t.color })
     }
     return out
-  }, [cursorYear, tracks])
+  }, [cursorYear, tracks, lang])
 
   const visLinks = full ? links.filter((l) => types.has(l.type) && rowY[l.from] !== undefined && rowY[l.to] !== undefined) : []
   const toggleArrow = (id) => {
@@ -547,20 +575,20 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
   return (
     <div className={`tl tl--${mode} ${touchScreen ? 'tl--touch' : ''}`} ref={wrap}>
       <div className="tl__bar">
-        <div className="tl__modes" role="radiogroup" aria-label="Timeline view">
-          <button role="radio" aria-checked={full} className={full ? 'is-on' : ''} onClick={() => onModeChange('full')} title="Every king named, with arrows for wars, marriages, embassies and trade. Scroll down for all regions.">
+        <div className="tl__modes" role="radiogroup" aria-label={tr('Timeline view')}>
+          <button role="radio" aria-checked={full} className={full ? 'is-on' : ''} onClick={() => onModeChange('full')} title={tr('Every king named, with arrows for wars, marriages, embassies and trade. Scroll down for all regions.')}>
             <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden><path d="M2 4h7M2 8h5M2 12h9" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" /><path d="M11 3.5c2 1 2 4-1 5" fill="none" stroke="currentColor" strokeWidth="1.3" /><path d="M9.2 7.4l.9 1.3-1.5.4" fill="none" stroke="currentColor" strokeWidth="1.2" /></svg>
-            Political
+            {tr('Political')}
           </button>
-          <button role="radio" aria-checked={!full} className={!full ? 'is-on' : ''} onClick={() => onModeChange('compact')} title="Kingdoms and events in one chart, no arrows; only the rows with something in the years on screen are shown">
+          <button role="radio" aria-checked={!full} className={!full ? 'is-on' : ''} onClick={() => onModeChange('compact')} title={tr('Kingdoms and events in one chart, no arrows; only the rows with something in the years on screen are shown')}>
             <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden><path d="M2 4h9M2 7h6M2 10h10M2 13h7" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" /></svg>
-            Detailed
+            {tr('Detailed')}
           </button>
         </div>
         <div className="tl__zoom">
-          <button onClick={() => setView([0, 1])}>All</button>
+          <button onClick={() => setView([0, 1])}>{tr('All')}</button>
           {[['Harappan–Vedic', -2800, -500], ['Mauryas–Guptas', -400, 600], ['Early medieval', 550, 1220], ['Sultanate', 1180, 1530], ['Mughals', 1500, 1860]].map(([n, a, b]) => (
-            <button key={n} onClick={() => setView([yearToU(a), yearToU(b)])}>{n}</button>
+            <button key={n} onClick={() => setView([yearToU(a), yearToU(b)])}>{tr(n)}</button>
           ))}
         </div>
         <div className="tl__actions">
@@ -574,27 +602,27 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
                 event.currentTarget.querySelector('summary').focus()
               }
             }}>
-              <summary className="tl__findbtn">Arrows <span aria-hidden="true">▾</span></summary>
-              <div className="tl__findpop tl__arrow-options" role="group" aria-label="Arrow types">
+              <summary className="tl__findbtn">{tr('Arrows')} <span aria-hidden="true">▾</span></summary>
+              <div className="tl__findpop tl__arrow-options" role="group" aria-label={tr('Arrow types')}>
                 <label>
                   <input type="checkbox" checked={allArrowsVisible}
                     ref={(input) => { if (input) input.indeterminate = types.size > 0 && !allArrowsVisible }}
                     onChange={(event) => updateArrowTypes(new Set(event.target.checked ? ALL_ARROW_IDS : []))} />
-                  All arrows
+                  {tr('All arrows')}
                 </label>
                 {LINK_TYPES.map((type) => (
                   <label key={type.id} style={{ '--c': type.color }}>
                     <input type="checkbox" checked={types.has(type.id)} onChange={() => toggleArrow(type.id)} />
                     <span className="tl__arrow-icon" aria-hidden="true">{type.icon}</span>
-                    {type.label}
+                    {tr(type.label)}
                   </label>
                 ))}
               </div>
             </details>
           )}
           <TimelineFind tracks={shownTracks} events={EVENTS} eventTypes={EVENT_TYPES} links={links} linkTypes={LINK_TYPES} linkTitle={linkTitle} onPick={onFind} />
-          <button className={`tl__playbtn ${cur ? 'is-on' : ''}`} onClick={() => (cur ? closePlayer() : startPlayer())} title="Step through every event in order with Next and Back (← → keys)">
-            {cur ? '✕ Close player' : '▶ Event player'}
+          <button className={`tl__playbtn ${cur ? 'is-on' : ''}`} onClick={() => (cur ? closePlayer() : startPlayer())} title={tr('Step through every event in order with Next and Back (← → keys)')}>
+            {cur ? `✕ ${tr('Close player')}` : `▶ ${tr('Event player')}`}
           </button>
         </div>
       </div>
@@ -637,11 +665,11 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
                   {row.map(({ it, px, bx }, i) => {
                     const nx = row[i + 1]?.bx ?? Infinity
                     const lead = bx - px
-                    const w = Math.max(5, Math.min(textW(it.title, S.efs) + S.efs + 6, 150, nx - bx - 2)) * barScale
-                    const lbl = fit(it.title, w - S.efs - 9, S.efs)
+                    const w = Math.max(5, Math.min(textW(nameOf(it), S.efs) + S.efs + 6, 150, nx - bx - 2)) * barScale
+                    const lbl = fit(nameOf(it), w - S.efs - 9, S.efs)
                     return (
                       <g key={it.key} className={`tl__evbox ${itemOn(it) ? 'is-on' : ''} ${it.approx ? 'is-approx' : ''} ${it.link ? 'is-link' : ''}`} style={{ '--c': it.col }} transform={`translate(${bx + panX},${y})`}
-                        onMouseEnter={(e) => showTip(e, { title: `${it.ic} ${it.title}`, sub: `${yearLbl(it.y, it.approx)} · ${it.kindLabel}`, text: it.text })}
+                        onMouseEnter={(e) => showTip(e, { title: `${it.ic} ${nameOf(it)}`, sub: `${yearLbl(it.y, it.approx)} · ${tr(it.kindLabel)}`, text: tr(it.text) })}
                         onMouseLeave={() => setTip(null)}
                         onClick={click(() => openAt(itemSeq(it)))}>
                         {lead > 1 && <path d={`M${-lead},${S.ebar} v2 H0`} className="tl__evlead" />}
@@ -666,7 +694,7 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
               const clipId = `tc-${t.id}`
               const bh = barH(t)
               const vis0 = Math.max(a - panX, 0) + panX, vis1 = Math.min(a - panX + w, width) + panX
-              const name = t.short || t.name
+              const name = tr(t.short || t.name)
               // two lines: name on top, kings in a strip below (each named). one line: kings fill the bar, the
               // dynasty name comes first and each king is named after it where there is room
               const two = S.two && !t.ext
@@ -683,7 +711,7 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
                   <clipPath id={clipId}><rect x={a} y={y} width={w} height={bh} rx={full ? 5 : 3} /></clipPath>
                   <rect x={a} y={y} width={w} height={bh} rx={full ? 5 : 3} className="tl__trackbg"
                     onClick={t.ext ? undefined : click(() => onSelect(t.entry, t.part || null))}
-                    onMouseEnter={(e) => showTip(e, { title: t.name, sub: `${fmtYear(t.start)} – ${fmtYear(t.end)}${t.ext ? ' · outside India' : ''}` })}
+                    onMouseEnter={(e) => showTip(e, { title: tr(t.name), sub: `${fmtYear(t.start)} – ${fmtYear(t.end)}${t.ext ? ` · ${tr('outside India')}` : ''}` })}
                     onMouseLeave={() => setTip(null)} />
                   {(t.kings || []).map(([kn, ka, kb], ki) => {
                     const ka_ = a + (xy(ka) - a) * barScale
@@ -696,12 +724,12 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
                       <g key={ki} clipPath={`url(#${clipId})`}>
                         <rect x={ka_} y={kTop} width={kw} height={kH} className={`tl__king ${ki % 2 ? 'is-alt' : ''} ${kOn ? 'is-on' : ''} ${found?.id === t.id && found.k === kn ? 'is-found' : ''}`}
                           onClick={t.ext ? undefined : click(() => onSelect(t.entry, t.part || partAt(BY_ID[t.entry], (ka + kb) / 2) || null))}
-                          onMouseEnter={(e) => showTip(e, { title: kn, sub: `${t.name} · ${fmtYear(ka)}${kb !== ka ? ` – ${fmtYear(kb)}` : ''}` })}
+                          onMouseEnter={(e) => showTip(e, { title: tr(kn), sub: `${tr(t.name)} · ${fmtYear(ka)}${kb !== ka ? ` – ${fmtYear(kb)}` : ''}` })}
                           onMouseLeave={() => setTip(null)} />
                         {(() => {
                           // one-line bars: start after the dynasty name; the king's name is shortened to its strip
                           const lx = Math.max(sx, nameEnd) + 4
-                          const kl = fit(kn, ex - lx - 3, S.fs)
+                          const kl = fit(tr(kn), ex - lx - 3, S.fs)
                           return kl && <text x={lx} y={kingY} className={`tl__kinglbl ${kOn ? 'is-on' : ''} ${two ? '' : 'is-inline'}`} pointerEvents="none">{kl}</text>
                         })()}
                       </g>
@@ -733,10 +761,10 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
               const target = TRACK_BY_ID[l.to]
               const source = TRACK_BY_ID[l.from]
               const go = target && !target.ext ? target : source
-              const endpoints = `${source.name} → ${target.name}`
+              const endpoints = `${tr(source.name)} → ${tr(target.name)}`
               return (
                 <g key={i} transform={`translate(${lx},0)`} className={`tl__link tl__link--${l.type} ${rel ? '' : 'is-faint'} ${playing ? 'is-play' : ''} ${rel && selEntry ? 'is-focus' : ''}`} style={{ '--c': T.color }}
-                  onMouseEnter={(e) => showTip(e, { title: `${T.icon} ${T.label} · ${fmtYear(l.y)}`, sub: `${endpoints} · ${l.label}`, link: true })}
+                  onMouseEnter={(e) => showTip(e, { title: `${T.icon} ${tr(T.label)} · ${fmtYear(l.y)}`, sub: `${endpoints} · ${tr(l.label)}`, link: true })}
                   onMouseLeave={() => setTip(null)}
                   onClick={click(() => go && !go.ext && onSelect(go.entry, go.part || partAt(BY_ID[go.entry], l.y) || null))}>
                   <path d={d} className="tl__linkhit" />
@@ -755,7 +783,7 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
               <line x1={LABEL_W - 0.5} x2={LABEL_W - 0.5} y2={evLane.h} className="tl__eventrail-edge" />
               {evLane.rows.map(({ T, first }, ri) => first && (
                 <g key={T.id} className="tl__eventrail-label" role="button" tabIndex={0}
-                  aria-label={T.short || T.label} aria-pressed={selectedEventRow === T.id}
+                  aria-label={tr(T.short || T.label)} aria-pressed={selectedEventRow === T.id}
                   onPointerDown={(event) => event.stopPropagation()}
                   onClick={() => selectEventRow(T.id)}
                   onKeyDown={(event) => {
@@ -766,10 +794,10 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
                     }
                   }}
                   transform={`translate(${narrow ? 4 : 8},${S.pad + ri * S.erow + S.ebar / 2})`} style={{ '--category-color': T.color }}>
-                  <title>{T.label}</title>
+                  <title>{tr(T.label)}</title>
                   <rect x={0.5} y={-(S.erow - 2) / 2} width={LABEL_W - (narrow ? 9 : 17)} height={S.erow - 2} rx={5} />
                   <circle cx={narrow ? 8 : 10} r={2.75} />
-                  <text x={narrow ? 15 : 20} dominantBaseline="central">{T.short || T.label}</text>
+                  <text x={narrow ? 15 : 20} dominantBaseline="central">{tr(T.short || T.label)}</text>
                 </g>
               ))}
             </g>
@@ -778,8 +806,8 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
             <g key={l.id} transform={`translate(0,${l.top})`}>
               <rect width={LABEL_W - 4} height={l.rows * l.rh + S.pad * 2} className="tl__lanelblbg" />
               {narrow && full
-                ? <text className="tl__lanelbl">{twoLines(l.label).map((t, i) => <tspan key={i} x={6} y={S.pad + 15 + i * 14}>{t}</tspan>)}</text>
-                : <text x={narrow ? 6 : 10} y={full ? S.pad + 15 : S.pad + l.rh / 2 + 2} className="tl__lanelbl">{l.label}</text>}
+                ? <text className="tl__lanelbl">{twoLines(tr(l.label)).map((t, i) => <tspan key={i} x={6} y={S.pad + 15 + i * 14}>{t}</tspan>)}</text>
+                : <text x={narrow ? 6 : 10} y={full ? S.pad + 15 : S.pad + l.rh / 2 + 2} className="tl__lanelbl">{tr(l.label)}</text>}
             </g>
           ))}
         </svg>
@@ -788,25 +816,25 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
       {cur && (
         <div className="tl__player" style={{ '--c': (ETYPE[cur.t] || TYPE[cur.t]).color }} onPointerDown={(e) => e.stopPropagation()}>
           <div className="tl__ptop">
-            <span className="tl__ptype">{(ETYPE[cur.t] || TYPE[cur.t]).icon} {(ETYPE[cur.t] || TYPE[cur.t]).label}</span>
+            <span className="tl__ptype">{(ETYPE[cur.t] || TYPE[cur.t]).icon} {tr((ETYPE[cur.t] || TYPE[cur.t]).label)}</span>
             <span className="tl__pyear">{yearLbl(cur.y, cur.approx)}</span>
             <span className="tl__pcount">{rowOnly
               ? `${seq.slice(0, play + 1).filter((q) => rowOf(q) === rowOnly).length} / ${seq.filter((q) => rowOf(q) === rowOnly).length}`
               : `${play + 1} / ${seq.length}`}</span>
-            <button className="tl__px" onClick={closePlayer} aria-label="Close the player">✕</button>
+            <button className="tl__px" onClick={closePlayer} aria-label={tr('Close the player')}>✕</button>
           </div>
-          <div className="tl__prow" role="radiogroup" aria-label="Which events Next and Back go through">
-            <button role="radio" aria-checked={!!rowOnly} className={rowOnly ? 'is-on' : ''} onClick={() => setRowOnly(rowOf(cur))} title="Next and Back stay in this row (> and < keys)">Only {rowName(rowOf(cur))}</button>
-            <button role="radio" aria-checked={!rowOnly} className={!rowOnly ? 'is-on' : ''} onClick={() => setRowOnly(null)} title="Next and Back go through every event in order">All events</button>
+          <div className="tl__prow" role="radiogroup" aria-label={tr('Which events Next and Back go through')}>
+            <button role="radio" aria-checked={!!rowOnly} className={rowOnly ? 'is-on' : ''} onClick={() => setRowOnly(rowOf(cur))} title={tr('Next and Back stay in this row (> and < keys)')}>{tr('Only {row}', { row: rowName(rowOf(cur)) })}</button>
+            <button role="radio" aria-checked={!rowOnly} className={!rowOnly ? 'is-on' : ''} onClick={() => setRowOnly(null)} title={tr('Next and Back go through every event in order')}>{tr('All events')}</button>
           </div>
-          <b className="tl__ptitle">{cur.title}</b>
-          {cur.text && <p className="tl__ptext">{cur.text}</p>}
-          {cur.kind === 'link' && cur.who.length > 0 && <p className="tl__ptext">{cur.who.join(' → ')}</p>}
+          <b className="tl__ptitle">{tr(cur.title)}</b>
+          {cur.text && <p className="tl__ptext">{tr(cur.text)}</p>}
+          {cur.kind === 'link' && cur.who.length > 0 && <p className="tl__ptext">{cur.who.map((n) => tr(n)).join(' → ')}</p>}
           <div className="tl__pctl">
-            <button onClick={() => step(-1)} disabled={stepFrom(play, -1, rowOnly) < 0} title={rowOnly ? 'Previous in this row (← or <)' : 'Previous event (←)'}>‹ Back</button>
-            <button className="tl__pplay" onClick={() => setAuto((a) => !a)} title="Play / pause (space)">{auto ? '❚❚ Pause' : '▶ Play'}</button>
-            <button onClick={() => step(1)} disabled={stepFrom(play, 1, rowOnly) < 0} title={rowOnly ? 'Next in this row (→ or >)' : 'Next event (→)'}>Next ›</button>
-            {cur.e && <button className="tl__popen" onClick={() => { closePlayer(); onOpenNotes(cur.e, cur.p || null, cur.kind === 'event' ? cur.title : cur.link.label, cur.kind === 'event' ? 'events' : 'links') }}>Open notes →</button>}
+            <button onClick={() => step(-1)} disabled={stepFrom(play, -1, rowOnly) < 0} title={tr(rowOnly ? 'Previous in this row (← or <)' : 'Previous event (←)')}>‹ {tr('Back')}</button>
+            <button className="tl__pplay" onClick={() => setAuto((a) => !a)} title={tr('Play / pause (space)')}>{auto ? `❚❚ ${tr('Pause')}` : `▶ ${tr('Play')}`}</button>
+            <button onClick={() => step(1)} disabled={stepFrom(play, 1, rowOnly) < 0} title={tr(rowOnly ? 'Next in this row (→ or >)' : 'Next event (→)')}>{tr('Next')} ›</button>
+            {cur.e && <button className="tl__popen" onClick={() => { closePlayer(); onOpenNotes(cur.e, cur.p || null, tr(cur.kind === 'event' ? cur.title : cur.link.label), cur.kind === 'event' ? 'events' : 'links') }}>{tr('Open notes')} →</button>}
           </div>
           <div className="tl__pbar"><i style={{ width: `${((play + 1) / seq.length) * 100}%` }} /></div>
         </div>
@@ -814,21 +842,21 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
 
       <div className="tl__nav" {...navDock.dockProps} onPointerDown={(e) => e.stopPropagation()}>
         <span className="tl__navgrip" {...navDock.handleProps}><i /><i /><i /><i /><i /><i /></span>
-        <div className="tl__navgrp" aria-label="Move through time">
-          <button onClick={() => panBy(-0.35)} title="Earlier (shift+scroll up)">◀</button>
-          <button onClick={() => panBy(0.35)} title="Later (shift+scroll down)">▶</button>
+        <div className="tl__navgrp" aria-label={tr('Move through time')}>
+          <button onClick={() => panBy(-0.35)} title={tr('Earlier (shift+scroll up)')}>◀</button>
+          <button onClick={() => panBy(0.35)} title={tr('Later (shift+scroll down)')}>▶</button>
         </div>
-        <div className="tl__navgrp" aria-label="Zoom">
-          <button onClick={() => zoomAt(1 / 1.6)} title="Zoom in (ctrl+scroll or pinch)">＋</button>
-          <button onClick={() => zoomAt(1.6)} title="Zoom out (ctrl+scroll or pinch)">－</button>
+        <div className="tl__navgrp" aria-label={tr('Zoom')}>
+          <button onClick={() => zoomAt(1 / 1.6)} title={tr('Zoom in (ctrl+scroll or pinch)')}>＋</button>
+          <button onClick={() => zoomAt(1.6)} title={tr('Zoom out (ctrl+scroll or pinch)')}>－</button>
         </div>
         {(full || overflows) && (
-          <div className="tl__navgrp" aria-label="Move between regions">
-            <button onClick={() => scrollRows(-220)} title="Up (scroll)">▲</button>
-            <button onClick={() => scrollRows(220)} title="Down (scroll)">▼</button>
+          <div className="tl__navgrp" aria-label={tr('Move between regions')}>
+            <button onClick={() => scrollRows(-220)} title={tr('Up (scroll)')}>▲</button>
+            <button onClick={() => scrollRows(220)} title={tr('Down (scroll)')}>▼</button>
           </div>
         )}
-        <button className="tl__navfit" onClick={() => setView([0, 1])} title="Show all years">Fit all</button>
+        <button className="tl__navfit" onClick={() => setView([0, 1])} title={tr('Show all years')}>{tr('Fit all')}</button>
       </div>
 
       {!full && <ZoomTip />}
@@ -842,10 +870,10 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
             ))}
           </>
         ) : touchScreen && cursorYear !== null ? (
-          <><b>{fmtYear(cursorYear)}</b><span className="tl__hint">No kingdom on the chart in this year</span></>
-        ) : <span className="tl__hint">{full
+          <><b>{fmtYear(cursorYear)}</b><span className="tl__hint">{tr('No kingdom on the chart in this year')}</span></>
+        ) : <span className="tl__hint">{tr(full
           ? 'Hover to see who ruled at the same time · scroll up/down to move between regions · scroll sideways, shift+scroll or drag to move through time · ctrl+scroll or pinch to zoom · click a bar, king, arrow or event'
-          : 'Hover to see who ruled at the same time · scroll sideways, shift+scroll or drag to move through time · scroll up/down to move between rows · ctrl+scroll or pinch to zoom · click a bar, king or event'}</span>}
+          : 'Hover to see who ruled at the same time · scroll sideways, shift+scroll or drag to move through time · scroll up/down to move between rows · ctrl+scroll or pinch to zoom · click a bar, king or event')}</span>}
       </div>
 
       {tip && (
