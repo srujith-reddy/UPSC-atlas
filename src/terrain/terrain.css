@@ -137,3 +137,5 @@ body:has(.t3) .cmd-cube { left: auto !important; right: 14px !important; top: au
   .t3-tips, .t3.has-browser .t3-tips { left: 50%; bottom: 20px; }
   body:has(.t3) .cmd-cube { left: 10px !important; right: auto !important; top: calc(var(--topbar-h, 56px) + 162px) !important; bottom: auto !important; }
 }
+/* brown names, lifted so that they read on brown land */
+.t3-mark.is-ranges.is-area { color: color-mix(in srgb, var(--c) 30%, #ffe9d2); }

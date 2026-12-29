@@ -10,7 +10,7 @@ export const SHAPES = {
   plateaus: { file: 'india/physio_shapes.geojson', kind: 'plateau', fill: 0.1, approx: loose },
   deserts: { file: 'india/physio_shapes.geojson', kind: 'desert', fill: 0.12, approx: loose },
   coasts: { file: 'india/physio_shapes.geojson', kind: 'coast', fill: 0.22, approx: loose },
-  ranges: { file: 'india/ranges.geojson', fill: 0.09, approx: loose },
+  ranges: { file: 'india/ranges.geojson', fill: 0.2, approx: loose },
   hills: { file: 'india/ranges.geojson', fill: 0.14, approx: loose },
   'h-kingdoms': { file: 'india/kingdoms.geojson', fill: 0.26, approx: loose },
   'h-mahajanapadas': { file: 'india/mahajanapadas.geojson', fill: 0.2, approx: loose },
@@ -23,6 +23,7 @@ export const SHAPES = {
   lakes: { file: 'india/lakes.geojson', fill: 0.55, approx: () => false },
 }
 // The map opens as the satellite sees it: only lines and names. An area takes its colour once its layer is chosen
+const COLOUR = { ranges: '#a9683a' } // brown, as mountains are on a printed atlas
 const ON = []
 // neighbours never share a colour (six colours)
 const SIX = ['#f472b6', '#60a5fa', '#facc15', '#4ade80', '#a78bfa', '#fb923c']
@@ -49,7 +50,7 @@ export const GROUPS = [
   ...['Relief', 'Lowlands & coasts', 'Water', 'Protected areas', 'Protected flora & fauna', 'Energy', 'Minerals & ores', 'Agriculture', 'Transport', 'Art & culture', 'History', 'Reference lines'].map((name) => {
     const g = INDIA_LAYERS.find((x) => x.group === name)
     return { group: name, items: (g?.items || []).filter((it) => (it.pts || it.label_only || it.line) && it.id !== 'rivers')
-      .map((it) => ({ ...it, on: ON.includes(it.id), shape: SHAPES[it.id] })) }
+      .map((it) => ({ ...it, color: COLOUR[it.id] || it.color, on: ON.includes(it.id), shape: SHAPES[it.id] })) }
   }).filter((g) => g.items.length),
 ]
 export const ITEMS = GROUPS.flatMap((g) => g.items)
