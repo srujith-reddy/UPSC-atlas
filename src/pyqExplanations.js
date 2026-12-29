@@ -16,7 +16,7 @@ export function explanationFile(q) {
   if (q.exam === 'uppsc-pcs-mains' && UPPSC_PCS_MAINS_YEARS.includes(q.year)) return `/data/pyq/explanations-uppsc-pcs-mains-${q.year}.json`
   if (q.exam === 'up-ro-aro' && UP_RO_ARO_YEARS.includes(q.year)) return `/data/pyq/explanations-up-ro-aro-${q.year}.json`
   if (q.exam === 'up-lower-subordinate' && UP_LOWER_SUBORDINATE_YEARS.includes(q.year)) return `/data/pyq/explanations-up-lower-subordinate-${q.year}.json`
-  if ((!q.exam || q.exam === 'cse') && q.year >= 1991 && q.year <= 2026) {
+  if ((!q.exam || q.exam === 'cse') && q.year >= 1990 && q.year <= 2026) {
     return `/data/pyq/explanations-${q.year}.json`
   }
   return null

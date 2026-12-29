@@ -1,0 +1,899 @@
+{
+ "note": "1990-1992 questions kept off the site because the answer is not certain. Not served: this folder is outside public/. To publish one, move its three parts back into public/data/pyq and run scripts/build_pyq_sets.py.",
+ "questions": [
+  {
+   "question": {
+    "id": "1990-archive-002",
+    "year": 1990,
+    "num": 2,
+    "set": null,
+    "exam": "cse",
+    "stem": "In 1989, Bahadur Prasad broke a two-decade old national athletics record established earlier by",
+    "options": [
+     "Milkha Singh",
+     "Edward Sequeira",
+     "Shriram Singh",
+     "Shivnath Singh"
+    ],
+    "answer": "b",
+    "answer_src": "editorial",
+    "answer_note": "Our answer (UPSCAtlas). There is no official answer key for this question.",
+    "text_src": "pdf-transcribed",
+    "paperUrl": "https://catalystias.org.in/adminpanel/uploads/previous_year_question/17237909061715687678GS%20PAPAR-1%201990.pdf#page=1",
+    "tag_method": "reviewed",
+    "microTopicId": "gs/misc/sports",
+    "subject": "Miscellaneous",
+    "topic": "Sports"
+   },
+   "tags": {
+    "subjectId": "gs/misc",
+    "topicId": "gs/misc/topic/sports",
+    "microTopicId": "gs/misc/sports",
+    "method": "reviewed"
+   },
+   "explanation": [
+    "Answer B. Edward Sequeira dominated Indian middle- and long-distance running in the late 1960s and early 1970s and competed in the 5,000 m at the 1972 Munich Olympics. His marks stood for many years before Bahadur Prasad became the country's leading distance runner at the end of the 1980s.",
+    "Milkha Singh's famous record was in the 400 m, from the 1960 Rome Olympics. Shriram Singh was an 800 m runner whose national record dates from the 1976 Montreal Olympics. Shivnath Singh was a marathon runner.",
+    "Matching each athlete to an event settles the question: only Sequeira's distance events fit both Bahadur Prasad and a gap of about two decades."
+   ]
+  },
+  {
+   "question": {
+    "id": "1990-archive-007",
+    "year": 1990,
+    "num": 7,
+    "set": null,
+    "exam": "cse",
+    "stem": "Consider the following events:\n1. Economic Integration of Europe.\n2. Transfer of Hong Kong to China.\n3. U.S. Presidential Election.\n4. NAM Summit\nThe events expected to take place in 1991 include",
+    "options": [
+     "1, 3 and 4",
+     "1, 2 and 4",
+     "2, 3 and 4",
+     "1, 2 and 3"
+    ],
+    "answer": "a",
+    "answer_src": "editorial",
+    "answer_note": "Our answer (UPSCAtlas). There is no official answer key for this question.",
+    "text_src": "pdf-transcribed",
+    "paperUrl": "https://catalystias.org.in/adminpanel/uploads/previous_year_question/17237909061715687678GS%20PAPAR-1%201990.pdf#page=3",
+    "tag_method": "reviewed",
+    "microTopicId": "gs/international-relations/groupings-summits",
+    "subject": "International Relations",
+    "topic": "G7, G20, BRICS, Quad and summits"
+   },
+   "tags": {
+    "subjectId": "gs/international-relations",
+    "topicId": "gs/international-relations/topic/international-organisations",
+    "microTopicId": "gs/international-relations/groupings-summits",
+    "method": "reviewed"
+   },
+   "explanation": [
+    "Answer A. The transfer of Hong Kong can be removed first. Under the Sino-British Joint Declaration of 1984 it was fixed for 1 July 1997. Options B, C and D all include it, which leaves A.",
+    "The year printed in the question, 1991, does not fit the other events exactly. The European Community's single market was due by the end of 1992, the US presidential election was held in November 1992, and the Non-Aligned Movement held its summit at Jakarta in September 1992.",
+    "All three belong to 1992, so “1991” is probably a printing error. Elimination of Hong Kong gives A in either case."
+   ]
+  },
+  {
+   "question": {
+    "id": "1990-archive-011",
+    "year": 1990,
+    "num": 11,
+    "set": null,
+    "exam": "cse",
+    "stem": "Which one of the following is the main cause of the low productivity of rice in India?",
+    "options": [
+     "Low yielding varieties",
+     "High incidence of pests",
+     "Low fertility of soils",
+     "Low market price"
+    ],
+    "answer": "c",
+    "answer_src": "editorial",
+    "answer_note": "Our answer (UPSCAtlas). There is no official answer key for this question.",
+    "text_src": "pdf-transcribed",
+    "paperUrl": "https://catalystias.org.in/adminpanel/uploads/previous_year_question/17237909061715687678GS%20PAPAR-1%201990.pdf#page=4",
+    "tag_method": "reviewed",
+    "microTopicId": "gs/agriculture/food-crops",
+    "subject": "Agriculture",
+    "topic": "Food grains, pulses and oilseeds"
+   },
+   "tags": {
+    "subjectId": "gs/agriculture",
+    "topicId": "gs/agriculture/topic/crops",
+    "microTopicId": "gs/agriculture/food-crops",
+    "method": "reviewed"
+   },
+   "explanation": [
+    "Answer C. Much of India's rice is grown continuously on the same land with too little manure or fertiliser. Soils in many rice areas are short of nitrogen, phosphorus and organic matter, and this holds down the yield per hectare.",
+    "High-yielding varieties such as IR-8, Jaya and Padma had spread widely by the 1980s, but they give high yields only when nutrients and water are sufficient. Low yields therefore continued even where improved seed was available. Pests cause losses, but not everywhere or every year. Price affects how much farmers invest more than the yield itself.",
+    "Dependence on the monsoon and small holdings are also important reasons, though they are not among the choices."
+   ]
+  },
+  {
+   "question": {
+    "id": "1990-archive-015",
+    "year": 1990,
+    "num": 15,
+    "set": null,
+    "exam": "cse",
+    "stem": "G-7 refers to a group of",
+    "options": [
+     "Less-developed countries within the UNCTAD.",
+     "Developed countries within the World Bank.",
+     "Developed countries within the IMF.",
+     "Less-developed countries within the UN."
+    ],
+    "answer": "c",
+    "answer_src": "editorial",
+    "answer_note": "Our answer (UPSCAtlas). There is no official answer key for this question.",
+    "text_src": "pdf-transcribed",
+    "paperUrl": "https://catalystias.org.in/adminpanel/uploads/previous_year_question/17237909061715687678GS%20PAPAR-1%201990.pdf#page=6",
+    "tag_method": "reviewed",
+    "microTopicId": "gs/international-relations/groupings-summits",
+    "subject": "International Relations",
+    "topic": "G7, G20, BRICS, Quad and summits"
+   },
+   "tags": {
+    "subjectId": "gs/international-relations",
+    "topicId": "gs/international-relations/topic/international-organisations",
+    "microTopicId": "gs/international-relations/groupings-summits",
+    "method": "reviewed"
+   },
+   "explanation": [
+    "Answer C. The Group of Seven brings together leading developed economies: the USA, UK, France, West Germany (now Germany), Italy, Japan and Canada. Their finance ministers and central bank governors coordinated economic and exchange-rate policy, and their combined votes carried great weight in the International Monetary Fund.",
+    "Options A and D are wrong because the members are developed countries. The group of developing countries formed at UNCTAD in 1964 is the G-77.",
+    "B is close, but the G-7's work on currencies and balance of payments ties it more to the IMF than to the World Bank. In fact the G-7 is an informal forum and is not formally part of either institution. Leaders' summits began in 1975."
+   ]
+  },
+  {
+   "question": {
+    "id": "1990-archive-029",
+    "year": 1990,
+    "num": 29,
+    "set": null,
+    "exam": "cse",
+    "stem": "For developing inbred lines in farm animals, following factors are taken into consideration:\n1. The crossbreds should be of outstanding type.\n2. They should not carry any detrimental genes.\n3. Progeny tested animals.\n4. Herd size should be large.\nOf the statements given above, which one of the following combinations of factors is most essential?",
+    "options": [
+     "1 and 3",
+     "2 and 3",
+     "1 and 4",
+     "2 and 4"
+    ],
+    "answer": "b",
+    "answer_src": "editorial",
+    "answer_note": "Our answer (UPSCAtlas). There is no official answer key for this question.",
+    "text_src": "pdf-transcribed",
+    "paperUrl": "https://catalystias.org.in/adminpanel/uploads/previous_year_question/17237909061715687678GS%20PAPAR-1%201990.pdf#page=12",
+    "tag_method": "reviewed",
+    "microTopicId": "gs/agriculture/livestock",
+    "subject": "Agriculture",
+    "topic": "Livestock, dairy and poultry"
+   },
+   "tags": {
+    "subjectId": "gs/agriculture",
+    "topicId": "gs/agriculture/topic/animal-husbandry",
+    "microTopicId": "gs/agriculture/livestock",
+    "method": "reviewed"
+   },
+   "explanation": [
+    "Answer B. An inbred line is developed by mating closely related animals over several generations so that desired traits become fixed. Inbreeding makes offspring more alike genetically, so harmful recessive genes are also more likely to be expressed. The foundation animals must therefore be free from detrimental genes (2).",
+    "The breeder must also be sure that the animals pass on good qualities. Progeny testing judges a parent by the performance of its offspring and gives this proof (3).",
+    "Statement 1 describes crossbreds, which are the result of mating different lines or breeds and not the starting point for an inbred line. A large herd helps selection but is less essential than sound, tested parents."
+   ]
+  },
+  {
+   "question": {
+    "id": "1990-archive-033",
+    "year": 1990,
+    "num": 33,
+    "set": null,
+    "exam": "cse",
+    "stem": "Consider the following public sector undertakings:\n1. Oil and Natural Gas Commission\n2. Indian Oil Corporation\n3. Bharat Heavy Electricals Ltd.\n4. Steel Authority of India Ltd.\nThe correct decreasing order of the sales of these undertakings for the year 1988 is",
+    "options": [
+     "1 — 2 — 3 — 4",
+     "4 — 3 — 2 — 1",
+     "2 — 1 — 4 — 3",
+     "3 — 4 — 1 — 2"
+    ],
+    "answer": "c",
+    "answer_src": "editorial",
+    "answer_note": "Our answer (UPSCAtlas). There is no official answer key for this question.",
+    "text_src": "pdf-transcribed",
+    "paperUrl": "https://catalystias.org.in/adminpanel/uploads/previous_year_question/17237909061715687678GS%20PAPAR-1%201990.pdf#page=14",
+    "tag_method": "reviewed",
+    "microTopicId": "gs/economics/industry-general",
+    "subject": "Economics",
+    "topic": "Industry: other"
+   },
+   "tags": {
+    "subjectId": "gs/economics",
+    "topicId": "gs/economics/topic/industry-infrastructure",
+    "microTopicId": "gs/economics/industry-general",
+    "method": "reviewed"
+   },
+   "explanation": [
+    "Answer C. Indian Oil Corporation refines and markets petroleum products across the country and had by far the largest sales among Indian public enterprises, so 2 comes first. Only option C begins with it.",
+    "Oil and Natural Gas Commission, as producer of crude oil and gas, and Steel Authority of India, with its integrated steel plants, had much larger sales than Bharat Heavy Electricals. BHEL makes power equipment and ranks last of the four. The order is 2, 1, 4, 3.",
+    "The figures relate to the late 1980s. ONGC was then a statutory commission and became a company in 1993."
+   ]
+  },
+  {
+   "question": {
+    "id": "1990-archive-036",
+    "year": 1990,
+    "num": 36,
+    "set": null,
+    "exam": "cse",
+    "stem": "At present, India’s share of the world exports of tea is",
+    "options": [
+     "More than 40%.",
+     "Between 30% and 35%.",
+     "Between 10% and 20%.",
+     "About 10% or less."
+    ],
+    "answer": "c",
+    "answer_src": "editorial",
+    "answer_note": "Our answer (UPSCAtlas). There is no official answer key for this question.",
+    "text_src": "pdf-transcribed",
+    "paperUrl": "https://catalystias.org.in/adminpanel/uploads/previous_year_question/17237909061715687678GS%20PAPAR-1%201990.pdf#page=16",
+    "tag_method": "reviewed",
+    "microTopicId": "gs/geography/agricultural-geography",
+    "subject": "Geography",
+    "topic": "Agricultural geography"
+   },
+   "tags": {
+    "subjectId": "gs/geography",
+    "topicId": "gs/geography/topic/economic-geography",
+    "microTopicId": "gs/geography/agricultural-geography",
+    "method": "reviewed"
+   },
+   "explanation": [
+    "Answer C. Around 1990 India exported about 200 million kg of tea a year, while world exports were a little over 1,100 million kg. That is about 17–18 per cent, which falls between 10 and 20 per cent.",
+    "India was the largest producer of tea, but most of its crop was consumed at home. This is why its share of exports was much lower than its share of production, and why option A is a trap. The Soviet Union was then a major buyer.",
+    "India's share has fallen since then. Kenya, China and Sri Lanka now export more tea than India."
+   ]
+  },
+  {
+   "question": {
+    "id": "1990-archive-043",
+    "year": 1990,
+    "num": 43,
+    "set": null,
+    "exam": "cse",
+    "stem": "Consider the following commodities:\n1. Tea\n2. Cotton cloth\n3. Cereals\n4. Edible oils\n5. Sugarcane\nAmong these, whose per capita availability has remained more or less static between 1980-81 and 1987-88 in India?",
+    "options": [
+     "1, 2 and 3",
+     "1, 2, 3 and 4",
+     "1, 4 and 5",
+     "2, 3, 4 and 5"
+    ],
+    "answer": "a",
+    "answer_src": "editorial",
+    "answer_note": "Our answer (UPSCAtlas). There is no official answer key for this question.",
+    "text_src": "pdf-transcribed",
+    "paperUrl": "https://catalystias.org.in/adminpanel/uploads/previous_year_question/17237909061715687678GS%20PAPAR-1%201990.pdf#page=19",
+    "tag_method": "reviewed",
+    "microTopicId": "gs/economics/growth-general",
+    "subject": "Economics",
+    "topic": "Economic growth and development"
+   },
+   "tags": {
+    "subjectId": "gs/economics",
+    "topicId": "gs/economics/topic/growth-development",
+    "microTopicId": "gs/economics/growth-general",
+    "method": "reviewed"
+   },
+   "explanation": [
+    "Answer A. Between 1980–81 and 1987–88 the amount of tea, cotton cloth and cereals available per person in India changed only a little. Tea stayed close to half a kilogram a year. Cotton cloth remained around 10–12 metres as people shifted to synthetic and blended fabrics. Cereal availability moved up and down with the harvest but showed no strong rise.",
+    "Edible oils rose clearly, helped by large imports, so statement 4 does not fit. Sugar availability also increased as cane production expanded, which rules out 5.",
+    "Options B, C and D each include edible oils or sugarcane, so A is the only choice left."
+   ]
+  },
+  {
+   "question": {
+    "id": "1990-archive-054",
+    "year": 1990,
+    "num": 54,
+    "set": null,
+    "exam": "cse",
+    "stem": "Which one of the following metros (underground railway system) has been adjudged by the Public Broadcasting System of the United States of America as the best in the world?",
+    "options": [
+     "Paris",
+     "Moscow",
+     "London",
+     "Calcutta"
+    ],
+    "answer": "d",
+    "answer_src": "editorial",
+    "answer_note": "Our answer (UPSCAtlas). There is no official answer key for this question.",
+    "text_src": "pdf-transcribed",
+    "paperUrl": "https://catalystias.org.in/adminpanel/uploads/previous_year_question/17237909061715687678GS%20PAPAR-1%201990.pdf#page=25",
+    "tag_method": "reviewed",
+    "microTopicId": "gs/geography/transport-and-ports",
+    "subject": "Geography",
+    "topic": "Transport, ports and trade routes"
+   },
+   "tags": {
+    "subjectId": "gs/geography",
+    "topicId": "gs/geography/topic/economic-geography",
+    "microTopicId": "gs/geography/transport-and-ports",
+    "method": "reviewed"
+   },
+   "explanation": [
+    "Answer D. The question refers to praise for the Calcutta Metro on American public television. Calcutta had India's first underground railway. It opened on 24 October 1984 between Esplanade and Bhowanipore (now Netaji Bhavan), and at the time of this examination it was India's only metro.",
+    "The new system was widely noted for its cleanliness and orderly running, in contrast to the crowded streets above.",
+    "London has the oldest underground railway, opened in 1863. Moscow is famous for its richly decorated stations and Paris for its dense network. These facts make them tempting, but the question asks about a particular news item, not about age or size."
+   ]
+  },
+  {
+   "question": {
+    "id": "1990-archive-068",
+    "year": 1990,
+    "num": 68,
+    "set": null,
+    "exam": "cse",
+    "stem": "Consider the following statements regarding bones in the human body:\n1. They consist of 80% solid matter and 20% water.\n2. Solid matter in the bones is made mainly of cartilage.\n3. Impregnation of salts including carbonates and phosphates of lime imparts hardness to the bones.\n4. In old age, the proportion of lime decreases and bones become brittle and break easily.\nOf these statements:",
+    "options": [
+     "1, 2 and 3 are correct",
+     "2 and 4 are correct",
+     "2 and 3 are correct",
+     "1, 2, 3 and 4 are correct"
+    ],
+    "answer": "c",
+    "answer_src": "editorial",
+    "answer_note": "Our answer (UPSCAtlas). There is no official answer key for this question.",
+    "text_src": "pdf-transcribed",
+    "paperUrl": "https://catalystias.org.in/adminpanel/uploads/previous_year_question/17237909061715687678GS%20PAPAR-1%201990.pdf#page=30",
+    "tag_method": "reviewed",
+    "microTopicId": "gs/science-tech/human-body",
+    "subject": "Science & Tech",
+    "topic": "Human body and physiology"
+   },
+   "tags": {
+    "subjectId": "gs/science-tech",
+    "topicId": "gs/science-tech/topic/biology",
+    "microTopicId": "gs/science-tech/human-body",
+    "method": "reviewed"
+   },
+   "explanation": [
+    "Answer C. Statement 3 is clearly correct. Bone is hard because salts of calcium, mainly phosphate with some carbonate, are deposited in its organic framework.",
+    "Statement 1 is wrong. Older textbooks describe bone as about half water and half solid matter, and living bone is not 80 per cent solid by this account. Statement 4 is wrong in the same scheme, because they explain brittleness in old age by a higher proportion of lime and less animal matter.",
+    "Statement 2 follows the older description, in which the solid part begins as cartilage. Every option contains it, so it has to be accepted here. Modern biology is more precise: the organic part is mainly collagen, and bones in old age also lose mineral, a condition called osteoporosis."
+   ]
+  },
+  {
+   "question": {
+    "id": "1990-archive-119",
+    "year": 1990,
+    "num": 119,
+    "set": null,
+    "exam": "cse",
+    "stem": "A famous painting was sold for nearly Rs. 10 lakh in the auction held in Bombay in 1989. The artist was",
+    "options": [
+     "Anjoli Ela Menon",
+     "Satish Gujral",
+     "Ganesh Pyne",
+     "Maqbool Fida Hussain"
+    ],
+    "answer": "d",
+    "answer_src": "editorial",
+    "answer_note": "Our answer (UPSCAtlas). There is no official answer key for this question.",
+    "text_src": "pdf-transcribed",
+    "paperUrl": "https://catalystias.org.in/adminpanel/uploads/previous_year_question/17237909061715687678GS%20PAPAR-1%201990.pdf#page=49",
+    "tag_method": "reviewed",
+    "microTopicId": "gs/art-culture/modern-painting",
+    "subject": "Art & Culture",
+    "topic": "Painting: other schools and artists"
+   },
+   "tags": {
+    "subjectId": "gs/art-culture",
+    "topicId": "gs/art-culture/topic/painting",
+    "microTopicId": "gs/art-culture/modern-painting",
+    "method": "reviewed"
+   },
+   "explanation": [
+    "Answer D. Maqbool Fida Husain was the highest-priced living Indian painter at the time, and his work is associated with the first big-money art auctions in Bombay in the late 1980s, when a price of about Rs. 10 lakh was a record.",
+    "Husain was a member of the Progressive Artists' Group formed in 1947 with F. N. Souza and S. H. Raza. He is known for his horses, his series on the Mahabharata and Ramayana, and for his later portraits of Mother Teresa.",
+    "Anjolie Ela Menon is known for portraits and nudes in glowing oils, Satish Gujral for murals and sculpture, and Ganesh Pyne for dark, dream-like tempera work of the Bengal School tradition.",
+    "Some unofficial answer keys give A for this question. The reasoning above supports D."
+   ]
+  },
+  {
+   "question": {
+    "id": "1990-archive-122",
+    "year": 1990,
+    "num": 122,
+    "set": null,
+    "exam": "cse",
+    "stem": "Out of the total area, the ‘cultivable plains’ in India constitutes about",
+    "options": [
+     "23 per cent",
+     "36 per cent",
+     "41 per cent",
+     "51 per cent"
+    ],
+    "answer": "c",
+    "answer_src": "archive",
+    "text_src": "pdf-transcribed",
+    "paperUrl": "https://catalystias.org.in/adminpanel/uploads/previous_year_question/17237909061715687678GS%20PAPAR-1%201990.pdf#page=50",
+    "tag_method": "reviewed",
+    "microTopicId": "gs/geography/plains-deserts-coasts",
+    "subject": "Geography",
+    "topic": "Plains, deserts and coasts"
+   },
+   "tags": {
+    "subjectId": "gs/geography",
+    "topicId": "gs/geography/topic/physical-india",
+    "microTopicId": "gs/geography/plains-deserts-coasts",
+    "method": "reviewed"
+   },
+   "explanation": [
+    "Answer C. Plains make up a little over two-fifths of India's area, usually given as about 43 per cent. Mountains and hills account for about 30 per cent and plateaus for about 27 per cent. Of the choices, 41 per cent is the nearest to the share of plains.",
+    "The Great Plains of the north, formed by the alluvium of the Indus, Ganga and Brahmaputra systems, are the largest part, along with the coastal plains. Deep soil, level land and water make them suitable for farming.",
+    "This share of flat land is one reason why India has one of the world's largest areas of arable land, although its total area is only seventh."
+   ]
+  },
+  {
+   "question": {
+    "id": "1990-archive-135",
+    "year": 1990,
+    "num": 135,
+    "set": null,
+    "exam": "cse",
+    "stem": "Consider the following objectives of the Budget proposals:\n1. Encouraging the use of indigenous intermediate products.\n2. Reducing the incidence of indirect taxes.\n3. Simplifying the procedure for collecting indirect taxes.\n4. Integrating all indirect taxes into one coordinated tax.\nMODVAT was introduced to achieve",
+    "options": [
+     "2, 3 and 4",
+     "1, 2 and 3",
+     "2 and 3",
+     "1 and 2"
+    ],
+    "answer": "c",
+    "answer_src": "editorial",
+    "answer_note": "Our answer (UPSCAtlas). There is no official answer key for this question.",
+    "text_src": "pdf-transcribed",
+    "paperUrl": "https://catalystias.org.in/adminpanel/uploads/previous_year_question/17237909061715687678GS%20PAPAR-1%201990.pdf#page=56",
+    "tag_method": "reviewed",
+    "microTopicId": "gs/economics/taxation",
+    "subject": "Economics",
+    "topic": "Taxation"
+   },
+   "tags": {
+    "subjectId": "gs/economics",
+    "topicId": "gs/economics/topic/public-finance",
+    "microTopicId": "gs/economics/taxation",
+    "method": "reviewed"
+   },
+   "explanation": [
+    "Answer C. MODVAT, or Modified Value Added Tax, was introduced in the Budget of 1986–87. A manufacturer could claim credit for the excise duty already paid on inputs, so tax was no longer charged on tax at each stage. This reduced the cascading burden of indirect tax (2) and made excise collection more transparent and rational (3).",
+    "Statement 4 goes too far. MODVAT covered central excise and the matching duty on imported inputs, not sales tax, octroi or customs duty as a whole. A nearly unified indirect tax came only with GST in 2017.",
+    "Statement 1 was not its purpose either, as credit was also given for countervailing duty on imported inputs. MODVAT was renamed CENVAT in 2000.",
+    "Some unofficial answer keys give A for this question. The reasoning above supports C."
+   ]
+  },
+  {
+   "question": {
+    "id": "1990-archive-137",
+    "year": 1990,
+    "num": 137,
+    "set": null,
+    "exam": "cse",
+    "stem": "How many major ports are there at present in India?",
+    "options": [
+     "[Option missing in the available copy]",
+     "10",
+     "12",
+     "15"
+    ],
+    "answer": "b",
+    "answer_src": "editorial",
+    "answer_note": "Our answer (UPSCAtlas). There is no official answer key for this question.",
+    "text_src": "pdf-transcribed",
+    "paperUrl": "https://catalystias.org.in/adminpanel/uploads/previous_year_question/17237909061715687678GS%20PAPAR-1%201990.pdf#page=57",
+    "tag_method": "reviewed",
+    "microTopicId": "gs/geography/transport-and-ports",
+    "subject": "Geography",
+    "topic": "Transport, ports and trade routes"
+   },
+   "tags": {
+    "subjectId": "gs/geography",
+    "topicId": "gs/geography/topic/economic-geography",
+    "microTopicId": "gs/geography/transport-and-ports",
+    "method": "reviewed"
+   },
+   "explanation": [
+    "Answer B. Textbooks of the period listed ten established major ports: Kandla, Bombay, Marmagao, New Mangalore and Cochin on the west coast, and Tuticorin, Madras, Visakhapatnam, Paradip and Calcutta–Haldia on the east.",
+    "Jawaharlal Nehru Port at Nhava Sheva, near Bombay, was opened in May 1989 and became the eleventh, which is why some lists of the time give eleven. That number is not among the visible choices. The first choice is missing from the available copy of the paper.",
+    "Ennore (Kamarajar) was added later, and Port Blair was a major port for a time. Major ports are under the Union List, while other ports are managed by the States."
+   ]
+  },
+  {
+   "question": {
+    "id": "1990-archive-145",
+    "year": 1990,
+    "num": 145,
+    "set": null,
+    "exam": "cse",
+    "stem": "Assertion (A): Equality before the law is not applicable to the President of India.\nReason (R): The President of India enjoys special powers and privileges under the Constitution.",
+    "options": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is not a correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ],
+    "answer": "a",
+    "answer_src": "editorial",
+    "answer_note": "Our answer (UPSCAtlas). There is no official answer key for this question.",
+    "text_src": "pdf-transcribed",
+    "paperUrl": "https://catalystias.org.in/adminpanel/uploads/previous_year_question/17237909061715687678GS%20PAPAR-1%201990.pdf#page=61",
+    "tag_method": "reviewed",
+    "microTopicId": "gs/polity/right-to-equality",
+    "subject": "Polity",
+    "topic": "Right to equality"
+   },
+   "tags": {
+    "subjectId": "gs/polity",
+    "topicId": "gs/polity/topic/rights-duties",
+    "microTopicId": "gs/polity/right-to-equality",
+    "method": "reviewed"
+   },
+   "explanation": [
+    "Answer A. Article 14 guarantees equality before the law, but Article 361 makes an exception for the President and Governors. The President is not answerable to any court for the exercise of official powers. No criminal proceedings can be started against the President during the term of office, and civil suits over personal acts need two months' notice.",
+    "These special privileges are the reason why the ordinary rule does not fully apply, so the Reason explains the Assertion.",
+    "The exception is limited to the term of office. The President can be impeached under Article 61, and the acts of the government can still be challenged in court. Foreign diplomats are another exception to the rule.",
+    "Some unofficial answer keys give D for this question. The reasoning above supports A."
+   ]
+  },
+  {
+   "question": {
+    "id": "1991-archive-037",
+    "year": 1991,
+    "num": 37,
+    "set": null,
+    "exam": "cse",
+    "stem": "Of the various sources of income to the Gram Panchayats, one source is",
+    "options": [
+     "Income tax",
+     "Sales tax",
+     "Professional tax",
+     "Levy duties"
+    ],
+    "answer": "d",
+    "answer_src": "archive",
+    "text_src": "pdf-transcribed",
+    "paperUrl": "https://catalystias.org.in/adminpanel/uploads/previous_year_question/17237909931715687700GS%20PAPAR-1%201991.pdf#page=9",
+    "tag_method": "reviewed",
+    "microTopicId": "gs/polity/panchayati-raj",
+    "subject": "Polity",
+    "topic": "Panchayati Raj"
+   },
+   "tags": {
+    "subjectId": "gs/polity",
+    "topicId": "gs/polity/topic/local-government",
+    "microTopicId": "gs/polity/panchayati-raj",
+    "method": "reviewed"
+   },
+   "explanation": [
+    "Answer D. Village Panchayats raise money through local levies such as house tax, tax on fairs and markets, water and lighting charges, and fees, along with a share of land revenue cess and grants from the State. “Levy duties” is the choice that covers this kind of income.",
+    "Income tax goes to the Union, with a share given to the States. Sales tax was collected by the States. Professional tax is imposed under State law and in many States was not a regular source for Gram Panchayats.",
+    "After the 73rd Amendment, Article 243H allows States to authorise Panchayats to impose taxes, and Article 243-I provides for State Finance Commissions every five years."
+   ]
+  },
+  {
+   "question": {
+    "id": "1991-archive-075",
+    "year": 1991,
+    "num": 75,
+    "set": null,
+    "exam": "cse",
+    "stem": "The fifth district that achieved hundred per cent literacy in India is",
+    "options": [
+     "Satara in Maharashtra",
+     "Shimoga in Karnataka",
+     "Burdwan in West Bengal",
+     "Thanjavur in Tamil Nadu"
+    ],
+    "answer": "c",
+    "answer_src": "archive",
+    "text_src": "pdf-transcribed",
+    "paperUrl": "https://catalystias.org.in/adminpanel/uploads/previous_year_question/17237909931715687700GS%20PAPAR-1%201991.pdf#page=22",
+    "tag_method": "reviewed",
+    "microTopicId": "gs/governance/education-skill-schemes",
+    "subject": "Governance",
+    "topic": "Education and skilling schemes"
+   },
+   "tags": {
+    "subjectId": "gs/governance",
+    "topicId": "gs/governance/topic/welfare-schemes",
+    "microTopicId": "gs/governance/education-skill-schemes",
+    "method": "reviewed"
+   },
+   "explanation": [
+    "Answer C. Burdwan (Bardhaman) in West Bengal was among the first districts covered by the Total Literacy Campaign, and its programme received wide attention in 1990–91. Of the four districts listed, it fits the achievement mentioned in the question.",
+    "The campaign model came from Ernakulam in Kerala, which was declared the first totally literate district in February 1990. The National Literacy Mission, set up in 1988, spread the model through volunteers.",
+    "“Total literacy” did not mean that every person could read. It referred to a very high share, usually of people aged 15–35 or a similar group, reaching a set standard. Burdwan's own evaluation showed less than 100 per cent."
+   ]
+  },
+  {
+   "question": {
+    "id": "1991-archive-106",
+    "year": 1991,
+    "num": 106,
+    "set": null,
+    "exam": "cse",
+    "stem": "Largest producer of diamond and gem in the world is",
+    "options": [
+     "Zaire",
+     "South Africa",
+     "Botswana",
+     "Ghana"
+    ],
+    "answer": "c",
+    "answer_src": "archive",
+    "text_src": "pdf-transcribed",
+    "paperUrl": "https://catalystias.org.in/adminpanel/uploads/previous_year_question/17237909931715687700GS%20PAPAR-1%201991.pdf#page=28",
+    "tag_method": "reviewed",
+    "microTopicId": "gs/geography/metallic-minerals",
+    "subject": "Geography",
+    "topic": "Metallic and non-metallic minerals"
+   },
+   "tags": {
+    "subjectId": "gs/geography",
+    "topicId": "gs/geography/topic/economic-geography",
+    "microTopicId": "gs/geography/metallic-minerals",
+    "method": "reviewed"
+   },
+   "explanation": [
+    "Answer C. Botswana became the leading producer of diamonds by value in this period, because a large part of its output is of gem quality. The rich mines at Orapa and Jwaneng, run by Debswana, a partnership of the government and De Beers, made it one of the fastest-growing economies in Africa.",
+    "The answer depends on how production is measured. By weight, Australia was the largest producer around 1990 and Zaire (now the Democratic Republic of Congo) was second, but most of their stones were of industrial grade. South Africa is famous for Kimberley, yet its output was smaller. Ghana's diamonds are also mostly industrial.",
+    "The words “diamond and gem” point to Botswana."
+   ]
+  },
+  {
+   "question": {
+    "id": "1991-archive-118",
+    "year": 1991,
+    "num": 118,
+    "set": null,
+    "exam": "cse",
+    "stem": "Of the following forest regions, the most suitable wood for paper pulp is available from",
+    "options": [
+     "Hot and humid regions of Amazon",
+     "Savanna",
+     "Equatorial forests of Congo basin",
+     "Forests of Burma"
+    ],
+    "answer": "b",
+    "answer_src": "archive",
+    "text_src": "pdf-transcribed",
+    "paperUrl": "https://catalystias.org.in/adminpanel/uploads/previous_year_question/17237909931715687700GS%20PAPAR-1%201991.pdf#page=31",
+    "tag_method": "reviewed",
+    "microTopicId": "gs/geography/climatic-regions",
+    "subject": "Geography",
+    "topic": "Climatic regions and biomes of the world"
+   },
+   "tags": {
+    "subjectId": "gs/geography",
+    "topicId": "gs/geography/topic/climatology",
+    "microTopicId": "gs/geography/climatic-regions",
+    "method": "reviewed"
+   },
+   "explanation": [
+    "Answer B. Paper pulp needs large supplies of similar wood or plant fibre that are easy to cut and carry. In the savanna, trees are scattered in open grassland, and grasses and planted softer woods can be harvested easily. Of the four regions given, it is the most workable.",
+    "Equatorial forests of the Amazon and Congo have many species mixed together in a small area, mostly very hard and heavy woods, and transport is difficult. The monsoon forests of Burma are valued for teak, used for furniture and ships.",
+    "The world's main source of pulp, the coniferous softwood forest or taiga of Canada, Scandinavia and Russia, is not among the choices."
+   ]
+  },
+  {
+   "question": {
+    "id": "1992-archive-014",
+    "year": 1992,
+    "num": 14,
+    "set": null,
+    "exam": "cse",
+    "stem": "The original inhabitants of India are believed to be of the ethnic type known as",
+    "options": [
+     "Negrito",
+     "Proto-Australoids",
+     "Mongoloids",
+     "Dravidians"
+    ],
+    "answer": "a",
+    "answer_src": "editorial",
+    "answer_note": "Our answer (UPSCAtlas). There is no official answer key for this question.",
+    "text_src": "pdf-transcribed",
+    "paperUrl": "https://catalystias.org.in/adminpanel/uploads/previous_year_question/17237910441715687751GS%20PAPAR-1%201992.pdf#page=4",
+    "tag_method": "reviewed",
+    "microTopicId": "gs/geography/tribes-and-ethnic-groups",
+    "subject": "Geography",
+    "topic": "Tribes and ethnic groups"
+   },
+   "tags": {
+    "subjectId": "gs/geography",
+    "topicId": "gs/geography/topic/population-settlement",
+    "microTopicId": "gs/geography/tribes-and-ethnic-groups",
+    "method": "reviewed"
+   },
+   "explanation": [
+    "Answer A. In B. S. Guha's classification of the peoples of India, the Negritos are regarded as the earliest inhabitants to have come to the subcontinent. The Andamanese groups, such as the Jarawa and Onge, are connected with them, and traces have been suggested among some tribes of the south such as the Kadar.",
+    "The Proto-Australoids came next and form the base of many tribal groups of central and southern India. The Mongoloids are found mainly in the Himalayan region and the north-east. The Dravidian speakers are usually linked with the later Mediterranean type.",
+    "Racial classes of this kind are now considered outdated, and genetic studies show a much more mixed ancestry.",
+    "Some unofficial answer keys give D for this question. The reasoning above supports A."
+   ]
+  },
+  {
+   "question": {
+    "id": "1992-archive-034",
+    "year": 1992,
+    "num": 34,
+    "set": null,
+    "exam": "cse",
+    "stem": "Which one of the following has the highest number of female workers as per the 1990 Economic Census?",
+    "options": [
+     "Delhi",
+     "Kerala",
+     "Maharashtra",
+     "West Bengal"
+    ],
+    "answer": "c",
+    "answer_src": "archive",
+    "text_src": "pdf-transcribed",
+    "paperUrl": "https://catalystias.org.in/adminpanel/uploads/previous_year_question/17237910441715687751GS%20PAPAR-1%201992.pdf#page=10",
+    "tag_method": "reviewed",
+    "microTopicId": "gs/geography/census-and-population",
+    "subject": "Geography",
+    "topic": "Census, population and demography"
+   },
+   "tags": {
+    "subjectId": "gs/geography",
+    "topicId": "gs/geography/topic/population-settlement",
+    "microTopicId": "gs/geography/census-and-population",
+    "method": "reviewed"
+   },
+   "explanation": [
+    "Answer C. Of the four areas, Maharashtra had the largest number of women working in the enterprises covered by the Economic Census of 1990. It has a large population, many towns, and employment for women in cotton mills, bidi making, trade, government and other services.",
+    "Kerala is a likely mistake because of its high female literacy and health standards, but its total population is much smaller and female work participation was not high. West Bengal had low female participation. Delhi is small.",
+    "The Economic Census counts all establishments, except those engaged in crop production, and is different from the ten-yearly population Census. It was first held in 1977."
+   ]
+  },
+  {
+   "question": {
+    "id": "1992-archive-054",
+    "year": 1992,
+    "num": 54,
+    "set": null,
+    "exam": "cse",
+    "stem": "Which one of the following schemes was intended to tap the black money?",
+    "options": [
+     "UTI Bonds",
+     "India Development Bonds",
+     "Long term operations scheme",
+     "SBI Deposit scheme"
+    ],
+    "answer": "b",
+    "answer_src": "archive",
+    "text_src": "pdf-transcribed",
+    "paperUrl": "https://catalystias.org.in/adminpanel/uploads/previous_year_question/17237910441715687751GS%20PAPAR-1%201992.pdf#page=16",
+    "tag_method": "reviewed",
+    "microTopicId": "gs/economics/bonds-and-securities",
+    "subject": "Economics",
+    "topic": "Bonds, securities and money market"
+   },
+   "tags": {
+    "subjectId": "gs/economics",
+    "topicId": "gs/economics/topic/financial-markets",
+    "microTopicId": "gs/economics/bonds-and-securities",
+    "method": "reviewed"
+   },
+   "explanation": [
+    "Answer B. The India Development Bonds were issued through the State Bank of India in 1991, during the payments crisis, to bring in foreign exchange. Buyers were promised that no questions would be asked about the source of the money and were given tax benefits. In this way, unaccounted wealth held abroad could return.",
+    "They raised about 1.6 billion dollars.",
+    "Ordinary UTI units and bank deposits gave no such protection. The best-known scheme aimed directly at black money at home in the same year was the National Housing Bank deposit scheme, but it is not in the list. Earlier attempts were the Special Bearer Bonds of 1981 and the voluntary disclosure schemes."
+   ]
+  },
+  {
+   "question": {
+    "id": "1992-archive-057",
+    "year": 1992,
+    "num": 57,
+    "set": null,
+    "exam": "cse",
+    "stem": "The share of village and small-scale industries in the total output of the manufacturing sector is nearly",
+    "options": [
+     "49%",
+     "35%",
+     "25%",
+     "15%"
+    ],
+    "answer": "a",
+    "answer_src": "archive",
+    "text_src": "pdf-transcribed",
+    "paperUrl": "https://catalystias.org.in/adminpanel/uploads/previous_year_question/17237910441715687751GS%20PAPAR-1%201992.pdf#page=17",
+    "tag_method": "reviewed",
+    "microTopicId": "gs/economics/industry-general",
+    "subject": "Economics",
+    "topic": "Industry: other"
+   },
+   "tags": {
+    "subjectId": "gs/economics",
+    "topicId": "gs/economics/topic/industry-infrastructure",
+    "microTopicId": "gs/economics/industry-general",
+    "method": "reviewed"
+   },
+   "explanation": [
+    "Answer A. Plan documents of the period credited village and small industries with nearly half, about 49 per cent, of the output of the manufacturing sector measured in value added. The sector included modern small units, handlooms, khadi, handicrafts, sericulture and coir.",
+    "It also provided about 80 per cent of industrial employment and about one-third of exports, with much less capital for each job than large industry.",
+    "The modern small-scale sector alone was usually given a share of 35–40 per cent, which makes B tempting. The question speaks of village and small-scale industries together, so the higher figure applies. Definitions have since been changed under the MSMED Act, 2006."
+   ]
+  },
+  {
+   "question": {
+    "id": "1992-archive-107",
+    "year": 1992,
+    "num": 107,
+    "set": null,
+    "exam": "cse",
+    "stem": "Which one of the following is not true regarding the trends during and after the Seventh Five-Year Plan process in India?",
+    "options": [
+     "During this period, gross domestic product (GDP) grew at an average rate of 5.6 per cent per year",
+     "Foodgrain production grew by 3.23 per cent",
+     "To reduce unemployment and consequently the incidence of poverty, special programmes like Jawahar Rozgar Yojana was initiated",
+     "Major objectives of the plan were to achieve self-reliance and adopt measures for raising consumption standard of people living below the poverty line"
+    ],
+    "answer": "d",
+    "answer_src": "archive",
+    "text_src": "pdf-transcribed",
+    "paperUrl": "https://catalystias.org.in/adminpanel/uploads/previous_year_question/17237910441715687751GS%20PAPAR-1%201992.pdf#page=31",
+    "tag_method": "reviewed",
+    "microTopicId": "gs/economics/planning",
+    "subject": "Economics",
+    "topic": "Planning and NITI Aayog"
+   },
+   "tags": {
+    "subjectId": "gs/economics",
+    "topicId": "gs/economics/topic/growth-development",
+    "microTopicId": "gs/economics/planning",
+    "method": "reviewed"
+   },
+   "explanation": [
+    "Answer D. The Seventh Plan (1985–90) put its stress on food, work and productivity, along with modernisation, self-reliance and social justice. It aimed to raise food output, create jobs and reduce poverty through growth and employment. Option D states the aims in a narrower way that does not describe the plan properly.",
+    "The other three statements agree with the figures given at the time: growth of about 5.6 per cent a year, a rise of about 3.23 per cent a year in foodgrain output, and the start of the Jawahar Rozgar Yojana in 1989 by merging NREP and RLEGP.",
+    "The options are close, so this one is best reached by accepting the three statements of fact."
+   ]
+  },
+  {
+   "question": {
+    "id": "1992-archive-112",
+    "year": 1992,
+    "num": 112,
+    "set": null,
+    "exam": "cse",
+    "stem": "Which one of the following has been recently added to the list of exports items in India?",
+    "options": [
+     "Rubber",
+     "Sugar",
+     "Coffee",
+     "Rice"
+    ],
+    "answer": "a",
+    "answer_src": "archive",
+    "text_src": "pdf-transcribed",
+    "paperUrl": "https://catalystias.org.in/adminpanel/uploads/previous_year_question/17237910441715687751GS%20PAPAR-1%201992.pdf#page=32",
+    "tag_method": "reviewed",
+    "microTopicId": "gs/economics/foreign-trade",
+    "subject": "Economics",
+    "topic": "Foreign trade and trade policy"
+   },
+   "tags": {
+    "subjectId": "gs/economics",
+    "topicId": "gs/economics/topic/external-sector",
+    "microTopicId": "gs/economics/foreign-trade",
+    "method": "reviewed"
+   },
+   "explanation": [
+    "Answer A. India had long imported natural rubber because production was less than demand. By 1991–92 output had grown and stocks had piled up in Kerala, so natural rubber was exported on a noticeable scale, about 5,800 tonnes in that year. It could therefore be called a new export item.",
+    "Sugar, coffee and rice had been exported for many years. Coffee and spices are among the oldest exports. Basmati rice was already well known abroad, especially in West Asia.",
+    "Rubber is grown mainly in Kerala, followed by Tripura and Karnataka. The Rubber Board, set up under the Rubber Act of 1947, has its headquarters at Kottayam."
+   ]
+  }
+ ]
+}
