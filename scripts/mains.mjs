@@ -1,7 +1,7 @@
 // Builds public/data/mains/mains.json for the Mains page from the archive in data/pyq/archived-exams/upsc-cse-mains:
 // the year-wise papers (question text, order and numbers), year-wise/tags.json (the topic of every question, set by
 // hand), year-wise/marks.json (marks and word limits) and syllabus-pointers.json (each GS syllabus pointer and its
-// micro-themes), and hindi.json beside it from year-wise/hindi and syllabus-hindi.json. Run: node scripts/mains.mjs
+// micro-themes), and hindi.json beside it from year-wise/hindi and syllabus-hindi.json, and public/data/syllabus-hindi.json for the Syllabus page. Run: node scripts/mains.mjs
 //
 // It stops if a question has no entry in tags.json, or if a tag names something that does not exist, so a new paper
 // cannot be published with questions missing from the topic views.
@@ -85,24 +85,25 @@ for (const f of fs.readdirSync(path.join(SRC, 'year-wise/hindi')).filter((f) => 
   }
 }
 
-// Hindi names of the topics and of the full syllabus page, by their English text. Every one must be there, so a new topic
+// Hindi names of the topics (names) and of every line on the Syllabus page (lines), by their English text. Every one must be there, so a new topic
 // cannot show up in English on the Hindi page.
 const hs = read('syllabus-hindi.json')
 const full = JSON.parse(fs.readFileSync('src/data/cse-syllabus.json', 'utf8'))
-const names = {}
+const names = {}, lines = {}
 const missing = []
-const name = (english, h) => { if (!h) missing.push(english); else if (names[english] && names[english] !== h) missing.push(`${english} (two Hindi names)`); else names[english] = h }
+const put = (to, english, h) => { if (!h) missing.push(english); else if (to[english] && to[english] !== h) missing.push(`${english} (two Hindi names)`); else to[english] = h }
+const name = (english, h) => put(names, english, h)
 for (const p of out.pointers) name(p.text, hs.pointers[p.id])
 for (const m of micro) name(m.name, hs.micro[m.id])
 for (const t of out.themes) { name(t.name, hs.themes[t.id]); name(t.section, hs.sections[t.section]) }
-for (const p of full.mains) {
-  const lines = [p.title, p.meta, ...p.sections.flatMap((s) => [s.title, ...s.items])]
-  for (const l of lines) name(l, names[l] || hs.sections[l] || hs.syllabus[l])
+for (const p of [...full.prelims, ...full.mains]) {
+  for (const l of [p.title, p.meta, ...p.sections.flatMap((s) => [s.title, ...s.items])]) put(lines, l, names[l] || hs.sections[l] || hs.syllabus[l])
 }
 for (const list of ['optionalSubjects', 'optionalLiterature']) for (const { title } of full[list]) if (!hs[list][title]?.page) missing.push(title)
 if (missing.length) { console.error(`mains: no Hindi in syllabus-hindi.json for\n${missing.join('\n')}`); process.exit(1) }
 
-fs.writeFileSync(path.join(OUT, 'hindi.json'), JSON.stringify({ generated: out.generated, text: hindi, names, optional: { ...hs.optionalSubjects, ...hs.optionalLiterature } }))
+fs.writeFileSync(path.join(OUT, 'hindi.json'), JSON.stringify({ generated: out.generated, text: hindi, names }))
+fs.writeFileSync('public/data/syllabus-hindi.json', JSON.stringify({ lines, optional: { ...hs.optionalSubjects, ...hs.optionalLiterature } }))
 const kb = Math.round(fs.statSync(path.join(OUT, 'mains.json')).size / 1024)
 const count = (f) => questions.filter(f).length
-console.log(`mains: ${questions.length} questions, ${papers.length} papers; ${count((q) => q.mt)} with a micro-theme, ${count((q) => q.pt && !q.mt)} on a syllabus pointer only, ${count((q) => !q.t)} outside today's syllabus; ${kb} KB; Hindi for ${questions.filter((q) => hindi[q.id]).length} questions and ${Object.keys(names).length} topic names and syllabus lines`)
+console.log(`mains: ${questions.length} questions, ${papers.length} papers; ${count((q) => q.mt)} with a micro-theme, ${count((q) => q.pt && !q.mt)} on a syllabus pointer only, ${count((q) => !q.t)} outside today's syllabus; ${kb} KB; Hindi for ${questions.filter((q) => hindi[q.id]).length} questions and ${Object.keys(names).length} topic names, ${Object.keys(lines).length} syllabus lines`)

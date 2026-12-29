@@ -2,8 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { FRESH, getData } from '../getData.js'
 import { Link, useSearchParams } from 'react-router-dom'
 import { search, wordSet } from './search.js'
-import LanguageButton from './LanguageButton.jsx'
-import { hindiName, hindiText, nameOf, say, useHindi } from './lang.js'
+import { hindiName, hindiText, nameOf, say, setLang, useHindi } from './lang.js'
 import './mains.css'
 
 // Mains: every GS question from 2011 to 2026, by syllabus tree (paper → syllabus pointer → micro-theme), by year
@@ -99,7 +98,7 @@ export default function MainsPage() {
             <div><dt>{data.micro.length}</dt><dd>{say('micro-themes', 'उप-विषय')}</dd></div>
           </dl>
         )}
-        <p className="mains__links"><Link to="/prelims/syllabus?stage=mains">{say('Full Mains syllabus (GS I–IV, Essay, Optional) →', 'मुख्य परीक्षा का पूरा पाठ्यक्रम (सामान्य अध्ययन I–IV, निबंध, वैकल्पिक विषय) →')}</Link></p>
+        <p className="mains__links"><Link to={`/prelims/syllabus?stage=mains${hi ? '&lang=hi' : ''}`}>{say('Full Mains syllabus (GS I–IV, Essay, Optional) →', 'मुख्य परीक्षा का पूरा पाठ्यक्रम (सामान्य अध्ययन I–IV, निबंध, वैकल्पिक विषय) →')}</Link></p>
       </header>
 
       <div className="mains__bar">
@@ -110,7 +109,8 @@ export default function MainsPage() {
           {[0, 1, 2, 3, 4].map((p) => <button key={p} type="button" className={paper === p ? 'is-on' : ''} aria-pressed={paper === p} onClick={() => set('paper', p ? String(p) : '')}>{p ? gs(p) : say('All papers', 'सभी पेपर')}</button>)}
         </div>
         <input className="mains__search" type="search" value={query} onChange={(e) => setQuery(e.target.value)} placeholder={say('Search all years, e.g. federalism', 'सभी वर्षों में खोजें, जैसे संघवाद')} aria-label={say('Search questions from all years', 'सभी वर्षों के प्रश्नों में खोजें')} />
-        <LanguageButton />
+        <button type="button" className="lang-btn" lang={hi ? 'en' : 'hi'} onClick={() => setLang(hi ? 'en' : 'hi')}
+          title={hi ? 'Show this page in English' : 'यह पेज हिंदी में देखें'}>{hi ? 'English' : 'हिंदी'}</button>
       </div>
 
       {failed && <p className="auth__msg auth__msg--error" role="alert">The Hindi version could not be loaded. Check your connection and try again.</p>}
