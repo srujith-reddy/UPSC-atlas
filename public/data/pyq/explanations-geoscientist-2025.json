@@ -8,7 +8,7 @@
     "Option (a) invents fields that depend on a and b rather than on r, and it reverses the two regions. Option (b) puts a Coulomb field inside the metal and a zero field outside, which is the opposite of the conductor’s behaviour. Option (d) would be true only if the net enclosed charge were zero; the central +q induces −q on the cavity wall and +q on the outer surface, so the exterior field is not zero."
   ],
   "geoscientist-gs-2025-003": [
-    "The figure is a Wheatstone bridge. Arm AB is R, arm BC is 2R, arm AD is 2R and arm DC is R₀, with the galvanometer between B and D and the battery between A and C. No current flows through G when the bridge is balanced, which requires R / 2R = 2R / R₀. That ratio gives 1/2 = 2R / R₀, so R₀ = 4R. The keyed choice is (d).",
+    "The figure is a Wheatstone bridge. Arm AB is R, arm BC is 2R, arm AD is 2R and arm DC is R₀, with the galvanometer between B and D and the battery between A and C. No current flows through G when the bridge is balanced, which requires R / 2R = 2R / R₀. That ratio gives 1/2 = 2R / R₀, so R₀ = 4R. The answer key's choice is (d).",
     "Option (a), R₀ = 0, would short the lower-right arm and unbalance the bridge. Option (b), R₀ = R, would make the two right-hand arms equal while the left-hand arms are in the ratio 1 : 2. Option (c), R₀ = 2R, equalises the two lower arms but still leaves the ratios R/2R and 2R/2R unequal."
   ],
   "geoscientist-gs-2025-004": [
@@ -32,11 +32,11 @@
     "Option (b), 0.931 MeV, is the energy equivalent of 0.001 u and is far too small. Option (c), 0.021 MeV, treats the mass deficit in atomic mass units as if it were already in MeV. Option (d), 0.194 MeV, is another under-estimate that does not match 0.020729 × 931."
   ],
   "geoscientist-gs-2025-009": [
-    "A 10 keV electron has kinetic energy 1.6 × 10^−15 J. Its speed from ½mv² = K is about 5.93 × 10^7 m/s. Entering the Earth’s field of 5 × 10^−5 T at right angles, it circles with Larmor radius r = mv / (qB). Substituting m = 9.1 × 10^−31 kg, q = 1.6 × 10^−19 C and B = 5 × 10^−5 T gives r ≈ 6.75 m. The keyed answer is (d).",
+    "A 10 keV electron has kinetic energy 1.6 × 10^−15 J. Its speed from ½mv² = K is about 5.93 × 10^7 m/s. Entering the Earth’s field of 5 × 10^−5 T at right angles, it circles with Larmor radius r = mv / (qB). Substituting m = 9.1 × 10^−31 kg, q = 1.6 × 10^−19 C and B = 5 × 10^−5 T gives r ≈ 6.75 m. The correct answer is (d).",
     "Option (a), 5.93 km, and option (c), 6.75 km, attach the wrong unit and a thousand-fold error. Option (b), 5.93 m, uses the numerical value of the speed in units of 10^7 m/s as if it were already the radius. Only 6.75 m matches mv/(qB)."
   ],
   "geoscientist-gs-2025-010": [
-    "The maximum line-of-sight range between two antennas is d = √(2 R h_T) + √(2 R h_R). With R = 6400 km = 6.4 × 10^6 m, h_T = 32 m and h_R = 128 m, the two terms are about 20 239 m and 40 477 m. Their sum is about 60 715 m, so the keyed choice is (c).",
+    "The maximum line-of-sight range between two antennas is d = √(2 R h_T) + √(2 R h_R). With R = 6400 km = 6.4 × 10^6 m, h_T = 32 m and h_R = 128 m, the two terms are about 20 239 m and 40 477 m. Their sum is about 60 715 m, so the correct choice is (c).",
     "Option (a), 45 254 km, and option (d), 60 715 km, use kilometres where the formula with these heights yields metres. Option (b), 45 254 m, is a partial or mis-added range that does not equal the sum of the two horizon distances."
   ],
   "geoscientist-gs-2025-011": [
@@ -56,7 +56,7 @@
     "Option (a), 45 cm, does not follow from those radii. Option (b), 10 cm, is what one would get by treating the lens as biconvex with |R₁| = 15 cm and |R₂| = 30 cm and adding the curvatures. Option (d), 6 cm, has no basis in the lens-maker calculation for this meniscus."
   ],
   "geoscientist-gs-2025-015": [
-    "At 50 percent relative humidity the partial pressure of water vapour is half the saturation value, so p = 1.8 kPa = 1800 Pa. For one cubic metre, the ideal-gas law gives n = pV / RT = 1800 / (8.3 × 300) ≈ 0.723 mol. Multiplying by the molar mass 18 g/mol gives about 13 g of vapour per cubic metre. The keyed answer is (a).",
+    "At 50 percent relative humidity the partial pressure of water vapour is half the saturation value, so p = 1.8 kPa = 1800 Pa. For one cubic metre, the ideal-gas law gives n = pV / RT = 1800 / (8.3 × 300) ≈ 0.723 mol. Multiplying by the molar mass 18 g/mol gives about 13 g of vapour per cubic metre. The correct answer is (a).",
     "Option (b), 26 g, is the mass at saturation, corresponding to 100 percent relative humidity. Option (c), 52 g, doubles that saturated mass. Option (d), 39 g, is three-quarters of the saturated mass and does not match 50 percent humidity."
   ],
   "geoscientist-gs-2025-016": [
@@ -68,7 +68,7 @@
     "Option (b), 1.67 : 9.1, uses the given masses, which are irrelevant to potential. Option (c), 1.67 : 0.00091, is the same mass ratio written in mixed units. Option (d), 1 : 2, has no basis in V = q/(4πε₀ r). If signed potentials were compared the ratio would be +1 : −1, which is not among the options; the listed 1 : 1 is the magnitude ratio."
   ],
   "geoscientist-gs-2025-018": [
-    "This bank has no stored answer key. The glass bar and the surrounding liquid have the same refractive index, 1.5. Reflection and refraction at a boundary are caused by a change in optical speed, that is, by a discontinuity in refractive index. When the two indices are equal there is no optical discontinuity: the interface does not bend the ray, and the Fresnel reflection coefficients vanish. Light is therefore transmitted without reflection at every angle of incidence, including 30°, 45°, 60° and 75°.",
+    "We have not marked an answer for this question. The glass bar and the surrounding liquid have the same refractive index, 1.5. Reflection and refraction at a boundary are caused by a change in optical speed, that is, by a discontinuity in refractive index. When the two indices are equal there is no optical discontinuity: the interface does not bend the ray, and the Fresnel reflection coefficients vanish. Light is therefore transmitted without reflection at every angle of incidence, including 30°, 45°, 60° and 75°.",
     "None of the four listed angles is uniquely required. Option (b), 45°, is sometimes chosen by habit from Brewster-angle or critical-angle questions. Brewster’s law, tan θ_B = n₂/n₁, does give 45° when n₂ = n₁, but that construction assumes a real interface between unlike media and describes the angle at which one polarisation is not reflected. Here the indices match, so the Brewster construction has nothing to act on, and 45° is not a special transmission angle. The critical-angle formula likewise needs n_glass > n_liquid, which is not the case. Options (a), (c) and (d) fail for the same reason: no single angle is selected by the physics of this immersion."
   ],
   "geoscientist-gs-2025-019": [
@@ -80,7 +80,7 @@
     "Statement (a) is true: the centripetal, or radial, acceleration is directed toward the centre. Statement (b) is the definition of uniform circular motion. Statement (c) is true for any path: the velocity is tangent to the trajectory. Those three statements stand, so the exception is (d)."
   ],
   "geoscientist-gs-2025-021": [
-    "The Bohr radius of the first stationary orbit of hydrogen is a₀ = 0.529 Å. Since 1 Å = 100 pm, this is 52.9 pm. The keyed choice is (b).",
+    "The Bohr radius of the first stationary orbit of hydrogen is a₀ = 0.529 Å. Since 1 Å = 100 pm, this is 52.9 pm. The correct choice is (b).",
     "Option (a), 5.0 Å, is about ten times too large. Option (c), 5.29 pm, is ten times too small. Option (d), 0.529 pm, is a hundred times too small and confuses the angstrom value with picometres."
   ],
   "geoscientist-gs-2025-022": [
@@ -92,7 +92,7 @@
     "Option (b) assigns methanoic acid to tomato and citric acid to tamarind. Option (c) keeps the ant-sting pairing but swaps orange and tamarind. Option (d) places methanoic acid in tomato and citric acid in orange, which splits the citrus pairing. Only option (a) keeps all four textbook sources."
   ],
   "geoscientist-gs-2025-024": [
-    "Portland cement contains several calcium compounds that hydrate at different rates. Tricalcium aluminate, C₃A, hydrates rapidly and is responsible for the initial set of the paste. That is why option (c) is keyed.",
+    "Portland cement contains several calcium compounds that hydrate at different rates. Tricalcium aluminate, C₃A, hydrates rapidly and is responsible for the initial set of the paste. That is why option (c) is the answer.",
     "Calcium sulphate, option (a), is added as gypsum to retard the flash set caused by C₃A. Dicalcium silicate, option (b), hydrates slowly and contributes mainly to later strength. Tetracalcium aluminoferrite, option (d), hydrates at a moderate rate and is not the constituent named for initial setting."
   ],
   "geoscientist-gs-2025-025": [
@@ -136,11 +136,11 @@
     "A larger surface area, option (a), exposes more molecules and increases the rate. A higher temperature, option (b), raises the fraction of molecules with enough energy to escape. A higher wind speed, option (d), carries vapour away and increases the rate. Those three changes speed evaporation; only humidity slows it."
   ],
   "geoscientist-gs-2025-035": [
-    "At 25 °C and 1 atm, bromine is a liquid and mercury is a liquid. Phosphorus is a solid at that temperature; white phosphorus melts near 44 °C. Radon is a noble gas. Exactly two of the four elements are liquids, so the count is 2 and the keyed choice is (b).",
+    "At 25 °C and 1 atm, bromine is a liquid and mercury is a liquid. Phosphorus is a solid at that temperature; white phosphorus melts near 44 °C. Radon is a noble gas. Exactly two of the four elements are liquids, so the count is 2 and the correct choice is (b).",
     "Option (a), 1, under-counts by dropping either bromine or mercury. Option (c), 3, would require phosphorus or radon to be liquid as well. Option (d), 4, would require all four to be liquid, which the melting and boiling points do not support."
   ],
   "geoscientist-gs-2025-036": [
-    "Mutualism is an interaction in which both partners benefit. Mycorrhizae are associations of fungi and the roots of higher plants: the fungus gains carbohydrates and the plant gains mineral absorption. Lichens are associations of a fungus and a photosynthetic alga or cyanobacterium, again with mutual benefit. Pollination of mustard by honeybees feeds the bee and fertilises the flower. All three associations are mutualistic, so the keyed choice is (c), 1, 2 and 3.",
+    "Mutualism is an interaction in which both partners benefit. Mycorrhizae are associations of fungi and the roots of higher plants: the fungus gains carbohydrates and the plant gains mineral absorption. Lichens are associations of a fungus and a photosynthetic alga or cyanobacterium, again with mutual benefit. Pollination of mustard by honeybees feeds the bee and fertilises the flower. All three associations are mutualistic, so the correct choice is (c), 1, 2 and 3.",
     "Option (a) keeps only mycorrhizae. Option (b) drops mycorrhizae. Option (d) drops lichens. Each of those combinations leaves out a textbook example of mutualism."
   ],
   "geoscientist-gs-2025-037": [
@@ -180,7 +180,7 @@
     "Option (b) says guide DNA; the working guide in CRISPR-Cas editing is RNA. Option (c) names Norman Myers and Stanley Cohen, who are not the scientists of the CRISPR discovery; Myers is known for biodiversity hotspots, and Cohen for recombinant DNA with Boyer. Option (d) speaks of template-guided RNA repair; the usual repair after a CRISPR double-strand break uses DNA repair pathways, including homology-directed repair with a DNA template."
   ],
   "geoscientist-gs-2025-046": [
-    "A blizzard is an extremely cold wind carrying dry snow and ice crystals, with sub-freezing temperatures and a heavy load of blowing snow. The two descriptive sentences in the stem match that wind, so the keyed answer is (d).",
+    "A blizzard is an extremely cold wind carrying dry snow and ice crystals, with sub-freezing temperatures and a heavy load of blowing snow. The two descriptive sentences in the stem match that wind, so the correct answer is (d).",
     "The Harmattan, option (a), is a dry, dusty trade wind of West Africa. The Tramontane, option (b), is a cold wind of the western Mediterranean. The Chinook, option (c), is a warm, dry wind on the lee of the Rockies. None of those three is a snow-laden polar gale."
   ],
   "geoscientist-gs-2025-047": [
@@ -204,7 +204,7 @@
     "Option (a) includes the mesosphere, where temperature falls with height. Option (b) pairs the stratosphere with the mesosphere and again includes a cooling layer. Option (d) pairs the troposphere, where temperature generally falls with height, with the mesosphere. Only (c) names two layers that warm upward."
   ],
   "geoscientist-gs-2025-052": [
-    "The Scotia Plate lies in the South Atlantic and the Southern Ocean, between the South American and Antarctic plates, and carries the Scotia Arc. It is outside the Pacific Ocean, so the keyed answer is (d).",
+    "The Scotia Plate lies in the South Atlantic and the Southern Ocean, between the South American and Antarctic plates, and carries the Scotia Arc. It is outside the Pacific Ocean, so the correct answer is (d).",
     "The Nazca Plate, option (a), underlies the eastern Pacific west of South America. The Cocos Plate, option (b), lies in the eastern Pacific off Central America. The Juan de Fuca Plate, option (c), is a small Pacific plate off the north-west coast of North America. Those three are Pacific plates."
   ],
   "geoscientist-gs-2025-053": [
@@ -220,7 +220,7 @@
     "Entisols, option (a), are young soils with little horizon development. Inceptisols, option (b), are weakly developed mineral soils. Andisols, option (d), form from volcanic ash. None of those three is defined by thick organic accumulation in poorly drained tundra."
   ],
   "geoscientist-gs-2025-056": [
-    "Exfoliation is the peeling of curved sheets from a rock surface. In the school treatment used for this paper, the forces that produce it are physical: repeated expansion and contraction as temperature changes, together with unloading. Among the three listed causes, only temperature change belongs to that account, so the keyed code is (c), 3 only.",
+    "Exfoliation is the peeling of curved sheets from a rock surface. In the school treatment used for this paper, the forces that produce it are physical: repeated expansion and contraction as temperature changes, together with unloading. Among the three listed causes, only temperature change belongs to that account, so the correct code is (c), 3 only.",
     "Carbonation, statement 1, is chemical weathering in which carbonic acid dissolves carbonate minerals. Oxidation, statement 2, is chemical weathering in which minerals combine with oxygen. Those two processes alter or weaken rock, but they are not the forces named for exfoliation in this question. Codes (a), (b) and (d) all include at least one of those chemical processes."
   ],
   "geoscientist-gs-2025-057": [
@@ -260,11 +260,11 @@
     "Option (a) drops the vachanas. Option (b) drops linga worship. Option (c) keeps only linga worship and drops Basavanna and the vachanas. Each of those codes leaves out a correct statement."
   ],
   "geoscientist-gs-2025-066": [
-    "Krishnadeva Raya built the Krishna temple at Hampi after the Udayagiri campaign, so statement 1 is correct. The Hazara Rama temple and the Vitthala, or Vitthalaswami, temple are also associated with his reign, so statements 2 and 3 are accepted in the standard account. The historically better-supported choice is therefore option (b), 1, 2 and 3 only. This bank currently marks option (c).",
+    "Krishnadeva Raya built the Krishna temple at Hampi after the Udayagiri campaign, so statement 1 is correct. The Hazara Rama temple and the Vitthala, or Vitthalaswami, temple are also associated with his reign, so statements 2 and 3 are accepted in the standard account. The historically better-supported choice is therefore option (b), 1, 2 and 3 only. This site currently marks option (c).",
     "Statement 4 is the weak claim. The Tiruvengalanatha temple at Hampi is also called the Achyutaraya temple and was built in 1534 under Achyuta Raya, Krishnadeva Raya’s successor. Option (a) drops the Krishna temple. Option (c) keeps Tiruvengalanatha and drops Hazara Rama and Vitthala. Option (d) includes all four temples, including the later Achyutaraya foundation."
   ],
   "geoscientist-gs-2025-067": [
-    "In Shivaji’s Ashtapradhan, most ministers held military commands as well as civil office. The Pandit Rao, who looked after religious affairs and charitable grants, was one of the two ministers, with the Nyayadhish, who did not command troops. Among the four offices listed, only the Pandit Rao lacked a military command, so the keyed code is (d), 4 only.",
+    "In Shivaji’s Ashtapradhan, most ministers held military commands as well as civil office. The Pandit Rao, who looked after religious affairs and charitable grants, was one of the two ministers, with the Nyayadhish, who did not command troops. Among the four offices listed, only the Pandit Rao lacked a military command, so our code is (d), 4 only.",
     "The Peshwa, statement 1, was the chief minister and also led campaigns. The Amatya, statement 2, kept the finances and likewise held military responsibility. The Sumant, statement 3, handled foreign affairs and also commanded when required. Codes (a), (b) and (c) therefore either spare an officer who did hold command or omit the Pandit Rao."
   ],
   "geoscientist-gs-2025-068": [
@@ -272,7 +272,7 @@
     "Option (a) places a battle between Shivaji and the Mughals at Naneghat in 1676, which is not Chinhat. Option (b) refers to fighting before the Third Battle of Panipat in 1761, not to Chinhat. Option (d) names Tipu Sultan and the Nizam in 1794, a different conflict. Only (c) matches the 1857 battle."
   ],
   "geoscientist-gs-2025-069": [
-    "Indra is the god most often invoked in the Rig Veda. About 250 hymns are addressed to him as the warrior who releases the waters and defeats Vritra. The keyed answer is (a).",
+    "Indra is the god most often invoked in the Rig Veda. About 250 hymns are addressed to him as the warrior who releases the waters and defeats Vritra. The correct answer is (a).",
     "Agni, option (b), is the second most frequently invoked god, as the fire of the sacrifice. Surya, option (c), and Varuna, option (d), receive important hymns, but far fewer than Indra. Frequency of invocation, not later theological rank, decides this question."
   ],
   "geoscientist-gs-2025-070": [
@@ -280,11 +280,11 @@
     "Jnaneshvara wrote the Bhavartha Deepika, the Jnaneshwari commentary on the Gita, so option (a) is matched. Jayadeva wrote the Gita Govinda, so option (b) is matched. Eknath wrote the Bhavartha Ramayana, so option (c) is matched. Those three pairs stand."
   ],
   "geoscientist-gs-2025-071": [
-    "The Sexual Harassment of Women at Workplace Act, 2013, was enacted to give statutory form to the guidelines laid down by the Supreme Court in Vishaka v. State of Rajasthan in 1997. Statement 1 is therefore correct, and the keyed code is (a), 1 only.",
+    "The Sexual Harassment of Women at Workplace Act, 2013, was enacted to give statutory form to the guidelines laid down by the Supreme Court in Vishaka v. State of Rajasthan in 1997. Statement 1 is therefore correct, and the correct code is (a), 1 only.",
     "Statement 2 is wrong: an Internal Committee is required where ten or more employees work, not where there are only two. Statement 3 is wrong: Vishaka is the name of a women’s organisation that filed the petition; the complainant in the underlying case was Bhanwari Devi. Codes (b), (c) and (d) all include at least one of those false statements."
   ],
   "geoscientist-gs-2025-072": [
-    "Article 16(4) states that nothing in Article 16 shall prevent the State from making provision for the reservation of appointments or posts in favour of any backward class of citizens which, in the opinion of the State, is not adequately represented in the services. Statement 1 follows that clause, so the keyed code is (a), 1 only.",
+    "Article 16(4) states that nothing in Article 16 shall prevent the State from making provision for the reservation of appointments or posts in favour of any backward class of citizens which, in the opinion of the State, is not adequately represented in the services. Statement 1 follows that clause, so the correct code is (a), 1 only.",
     "Statement 2 is wrong: pregnancy is not a lawful ground for denying a woman appointment as a doctor; such a bar would offend equality. Statement 3 is wrong: the creamy layer among backward classes is identified by social and educational advancement, in which income is one indicator among others, including the posts held by parents, and is not an income test alone. Codes (b), (c) and (d) include at least one of those false statements."
   ],
   "geoscientist-gs-2025-073": [
@@ -304,11 +304,11 @@
     "Ten years, option (a), twelve years, option (b), and twenty years, option (d), are not the period written into the 2023 amendment. The fifteen-year term is the figure the question asks for."
   ],
   "geoscientist-gs-2025-077": [
-    "Article 109 requires that a Money Bill passed by the Lok Sabha be transmitted to the Rajya Sabha, and that the Rajya Sabha return it within fourteen days with its recommendations. Statement 1 matches that rule, so the keyed code is (a), 1 only.",
+    "Article 109 requires that a Money Bill passed by the Lok Sabha be transmitted to the Rajya Sabha, and that the Rajya Sabha return it within fourteen days with its recommendations. Statement 1 matches that rule, so the answer key's code is (a), 1 only.",
     "Statement 2 is wrong: the Lok Sabha may accept or reject any Rajya Sabha recommendation; it is not obliged to agree. If the Bill is not returned in fourteen days, it is deemed passed by both Houses. Statement 3 is wrong: the Finance Minister does not have absolute power to pass a Money Bill; the Bill must still be passed by the Lok Sabha and assented to by the President. Codes (b), (c) and (d) include at least one of those false statements."
   ],
   "geoscientist-gs-2025-078": [
-    "The Fundamental Duties were added by the Forty-second Amendment on the recommendations of the Swaran Singh Committee. Statement 2 is correct, and the keyed code is (b), 2 only.",
+    "The Fundamental Duties were added by the Forty-second Amendment on the recommendations of the Swaran Singh Committee. Statement 2 is correct, and the correct code is (b), 2 only.",
     "Statement 1 is wrong: the idea of Fundamental Duties was drawn from the Constitution of the USSR, while the Irish Constitution is the source cited for the Directive Principles. Statement 3 is wrong: Fundamental Duties are not enforceable by writ in the way Fundamental Rights are. Codes (a), (c) and (d) include at least one of those false statements."
   ],
   "geoscientist-gs-2025-079": [
@@ -336,7 +336,7 @@
     "Maharashtra, option (a), Madhya Pradesh, option (b), and Rajasthan, option (d), have their own forest and environmental campaigns, including the Bishnoi tradition in Rajasthan, but Appiko as a named tree-hugging movement began in Karnataka."
   ],
   "geoscientist-gs-2025-085": [
-    "The opening of statement 1 is garbled, but the recoverable claim is that India’s Five-Year Plans were inspired by Soviet planning, which NCERT names as the pioneer of national planning. Statement 2 is correct: the Planning Commission was established in 1950. Statement 3 is also correct: NCERT states that the Five-Year Plans were supposed to provide the basis for the perspective plans. All three statements hold, so the better-supported choice is option (c). This bank currently marks option (a).",
+    "The opening of statement 1 is garbled, but the recoverable claim is that India’s Five-Year Plans were inspired by Soviet planning, which NCERT names as the pioneer of national planning. Statement 2 is correct: the Planning Commission was established in 1950. Statement 3 is also correct: NCERT states that the Five-Year Plans were supposed to provide the basis for the perspective plans. All three statements hold, so the better-supported choice is option (c). This site currently marks option (a).",
     "Option (a) drops statement 3 even though the textbook links the Five-Year Plans to the perspective plan. Option (b) drops statement 1. Option (d) keeps only statement 1. The Planning Commission’s 1950 establishment and the Soviet inspiration of Indian planning are both standard facts, and the perspective-plan statement matches the NCERT wording."
   ],
   "geoscientist-gs-2025-086": [
@@ -368,11 +368,11 @@
     "Fossil fuel, option (a), is a carbon store, not a dated climate archive of that length. Tree rings, option (b), give annual resolution but cover centuries to a few millennia. Ice cores from tropical mountain peaks, option (c), exist, but they are shorter and less continuous than the Antarctic plateau records used for the eight-lakh-year series."
   ],
   "geoscientist-gs-2025-093": [
-    "The stem is OCR-garbled, but the recoverable meaning is that in Germany the spring date on which new leaves appear on horse chestnut trees has been recorded every year since 1951. The systematic recording of such seasonal events in plants and animals is phenology. The scientists who keep those records are phenologists, option (b).",
+    "The stem is garbled by scanning errors, but the recoverable meaning is that in Germany the spring date on which new leaves appear on horse chestnut trees has been recorded every year since 1951. The systematic recording of such seasonal events in plants and animals is phenology. The scientists who keep those records are phenologists, option (b).",
     "Physiologists, option (a), study the internal functions of organisms. Taxonomists, option (c), classify organisms. Ecologists, option (d), study interactions with the environment; they may use phenological data, but the specialists who record leafing, flowering and similar calendar events are phenologists."
   ],
   "geoscientist-gs-2025-094": [
-    "The stem is slightly garbled, but it asks on which factor the ability of corals to make their skeletons primarily depends. Coral skeletons are calcium carbonate. Calcification depends on the carbonate chemistry of seawater, which is governed by pH: when pH falls, carbonate ions become scarcer and skeleton building is harder. The keyed factor is therefore pH, option (b).",
+    "The stem is slightly garbled, but it asks on which factor the ability of corals to make their skeletons primarily depends. Coral skeletons are calcium carbonate. Calcification depends on the carbonate chemistry of seawater, which is governed by pH: when pH falls, carbonate ions become scarcer and skeleton building is harder. The answer key's factor is therefore pH, option (b).",
     "Temperature, option (a), strongly affects bleaching and growth, but the chemical ability to precipitate the skeleton is tied to carbonate saturation and pH. Carbon dioxide concentration, option (c), matters because dissolved CO₂ lowers pH; the immediate control asked for is still the pH of the water. Salt concentration, option (d), is relatively stable in the open ocean and is not the primary control named here."
   ],
   "geoscientist-gs-2025-095": [
@@ -420,11 +420,11 @@
     "The carbon cycle, option (a), the nitrogen cycle, option (b), and the oxygen cycle, option (c), all have large atmospheric reservoirs and are gaseous cycles. They are not classed as sedimentary."
   ],
   "geoscientist-gs-2025-106": [
-    "The Purvodaya initiative announced in the Union Budget 2024–25 is a plan for the all-round development of the eastern region. It covers Bihar, Jharkhand, West Bengal, Odisha and Andhra Pradesh. All five States listed in the stem are included, so the keyed code is (d).",
+    "The Purvodaya initiative announced in the Union Budget 2024–25 is a plan for the all-round development of the eastern region. It covers Bihar, Jharkhand, West Bengal, Odisha and Andhra Pradesh. All five States listed in the stem are included, so the correct code is (d).",
     "Option (a) drops Andhra Pradesh. Option (b) keeps only Odisha and West Bengal. Option (c) drops Odisha and West Bengal and keeps Andhra Pradesh. Each of those codes omits at least one State named in the Purvodaya coverage."
   ],
   "geoscientist-gs-2025-107": [
-    "California has the largest number of electoral votes in the United States Electoral College, so statement 1 is correct. In 2016 Hillary Clinton received a larger share of the national popular vote than Donald Trump, so statement 2 is correct. The keyed code is (a), 1 and 2 only.",
+    "California has the largest number of electoral votes in the United States Electoral College, so statement 1 is correct. In 2016 Hillary Clinton received a larger share of the national popular vote than Donald Trump, so statement 2 is correct. The correct code is (a), 1 and 2 only.",
     "Statement 3 is wrong: a candidate can win the presidency by winning the Electoral College without winning the popular vote, as happened in 2000 and 2016. Codes (b), (c) and (d) all include statement 3, and (d) also drops the two true statements."
   ],
   "geoscientist-gs-2025-108": [
@@ -468,15 +468,15 @@
     "Option (a) wrongly assigns the app to the Ministry of Home Affairs and to the safety of the girl child. Option (b) invents a nutrition-reporting function for parents. Option (d) wrongly assigns the app to the Ministry of Education for curricular development. The app is a mental-health support service."
   ],
   "geoscientist-gs-2025-118": [
-    "NABARD’s second All India Rural Financial Inclusion Survey, covering 2021–22 against the 2016–17 baseline, reported that the average monthly income of rural households rose over the five years. Statement 1 is correct, so the keyed code is (a), 1 only.",
+    "NABARD’s second All India Rural Financial Inclusion Survey, covering 2021–22 against the 2016–17 baseline, reported that the average monthly income of rural households rose over the five years. Statement 1 is correct, so the correct code is (a), 1 only.",
     "Statement 2 is wrong: the same survey reported that average monthly expenditure of rural households also rose, rather than declining. Codes (b) and (d) deny the income rise, and code (c) accepts the false expenditure claim together with the true income statement."
   ],
   "geoscientist-gs-2025-119": [
-    "Kerala and Karnataka, then Mysore, were formed on 1 November 1956 under the States Reorganisation. Chhattisgarh was formed on 1 November 2000. Those three States celebrate Foundation Day on 1 November, so the keyed code is (c), 1, 2 and 3.",
+    "Kerala and Karnataka, then Mysore, were formed on 1 November 1956 under the States Reorganisation. Chhattisgarh was formed on 1 November 2000. Those three States celebrate Foundation Day on 1 November, so the correct code is (c), 1, 2 and 3.",
     "Bihar, statement 4, celebrates its formation on 22 March 1912, when it was separated from the Bengal Presidency. Codes (b) and (d) include Bihar. Code (a) drops Chhattisgarh. Only (c) keeps Kerala, Karnataka and Chhattisgarh and leaves Bihar out."
   ],
   "geoscientist-gs-2025-120": [
-    "Kaveri Meets Ganga was a cultural programme that opened the Amrit Parampara series, presenting dance and music of southern and northern traditions together. Statement 1 is correct, so the keyed code is (a), 1 only.",
+    "Kaveri Meets Ganga was a cultural programme that opened the Amrit Parampara series, presenting dance and music of southern and northern traditions together. Statement 1 is correct, so the correct code is (a), 1 only.",
     "Statement 2 is wrong: the programme is a cultural event, not a river-interlinking project of the Ministry of Jal Shakti. Codes (b) and (c) accept that false description, and code (d) rejects the true cultural statement as well."
   ]
 }
