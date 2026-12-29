@@ -48,16 +48,34 @@ export function build(px, z, y) {
     verts[M * M + 3 * M + i] = verts[i * M + N] - drop
   }
   // slopes east and south, kept as signed square roots so that gentle plains keep their detail in 8 bits
-  const slope = new Uint8Array(S * S * 2)
+  // third and fourth: how far each spot stands above or below its surroundings, near (2 px) and wider (8 px), which
+  // draws ridges and valley floors crisply
+  const rise = [2, 8].map((r) => above(h, P, r))
+  const slope = new Uint8Array(S * S * 4)
   const enc = (s) => { const q = Math.sqrt(Math.min(1, Math.abs(s) / 2.5)); return Math.round(127.5 + (s < 0 ? -q : q) * 127) }
   for (let j = 0; j < S; j++) {
     const lat = Math.atan(Math.sinh(Math.PI * (1 - (2 * (y + (j + 0.5) / S)) / 2 ** z)))
     const m = (2 * 40075017 * Math.cos(lat)) / (S * 2 ** z)
     for (let i = 0; i < S; i++) {
       const a = (j + 1) * P + i + 1
-      slope[(j * S + i) * 2] = enc((h[a + 1] - h[a - 1]) / m)
-      slope[(j * S + i) * 2 + 1] = enc((h[a + P] - h[a - P]) / m)
+      const k = (j * S + i) * 4
+      slope[k] = enc((h[a + 1] - h[a - 1]) / m)
+      slope[k + 1] = enc((h[a + P] - h[a - P]) / m)
+      slope[k + 2] = 127.5 + 127 * Math.tanh((rise[0][j * S + i] / m) * 5)
+      slope[k + 3] = 127.5 + 127 * Math.tanh((rise[1][j * S + i] / m) * 2)
     }
   }
   return { half, verts, slope, min, max }
+}
+
+// height above the mean of the square of 2r+1 pixels around each pixel. Past the tile's edge the land is carried on by
+// turning it about the edge point, which keeps slopes going and leaves no seam.
+function above(h, P, r) {
+  const W = S + 2 * r, a = new Float32Array(W * W), t = new Float32Array(W * S), out = new Float32Array(S * S), n = 2 * r + 1
+  const at = (i, j) => h[(j + 1) * P + i + 1]
+  const turn = (f, i) => (i < 0 ? 2 * f(0) - f(-i) : i >= S ? 2 * f(S - 1) - f(2 * S - 2 - i) : f(i))
+  for (let j = 0; j < W; j++) for (let i = 0; i < W; i++) a[j * W + i] = turn((y) => turn((x) => at(x, y), i - r), j - r)
+  for (let j = 0; j < W; j++) { let s = 0; for (let i = 0; i < n - 1; i++) s += a[j * W + i]; for (let i = 0; i < S; i++) { s += a[j * W + i + n - 1]; t[j * S + i] = s; s -= a[j * W + i] } }
+  for (let i = 0; i < S; i++) { let s = 0; for (let j = 0; j < n - 1; j++) s += t[j * S + i]; for (let j = 0; j < S; j++) { s += t[(j + n - 1) * S + i]; out[j * S + i] = at(i, j) - s / (n * n); s -= t[j * S + i] } }
+  return out
 }

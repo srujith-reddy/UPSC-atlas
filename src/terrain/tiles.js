@@ -1,12 +1,13 @@
 import * as THREE from 'three'
 import { BOX, C, OX, OY, stretch, xToWx, zToWy } from './geo.js'
 import { loadDem, N } from './dem.js'
+import { GHOST_FRAG } from './shaders.js'
 import { DEM } from '../maps/config.js'
 
-// The land: a tree of square tiles. Near the eye they are small and detailed (to about 38 m), far away large and
+// The land: a tree of square tiles. Near the eye they are small and detailed (to about 19 m, finer than most of the heights themselves), far away large and
 // coarse. A tile is replaced by its four children only once all of them have arrived, so no hole ever shows.
 const IMAGES = '/data/terrain/'
-const ZMIN = 4, ZMAX = 12
+const ZMIN = 4, ZMAX = 13
 const wrap = (v) => ((v % 80) + 80) % 80 // where the grain starts; it repeats, so small numbers keep it sharp
 
 function meshShape() {
@@ -23,7 +24,7 @@ function meshShape() {
 
 export function makeTiles({ scene, material, lines, small, renderer, onChange, onError }) {
   const shape = meshShape()
-  const keep = small ? 130 : 260, atOnce = small ? 9 : 14
+  const keep = small ? 150 : 320, atOnce = small ? 9 : 14
   const tiles = new Map(), images = new Map()
   let have = null, stamp = 0, stopped = false, failures = 0, arrived = 0
 
@@ -92,14 +93,18 @@ export function makeTiles({ scene, material, lines, small, renderer, onChange, o
     if (!t) tiles.set(key, t = make(z, x, y))
     return t
   }
-  const empty = new THREE.DataTexture(new Uint8Array([0, 0, 0, 255]), 1, 1)
-  empty.needsUpdate = true
 
+  const none = new THREE.DataTexture(new Uint8Array(4), 1, 1)
+  none.needsUpdate = true
+  const stale = (t) => t.painted !== lines.version || t.tinted !== lines.tintVersion
   const paint = (t) => {
-    const px = lines.paint(t.z, t.x, t.y), u = t.mesh.material.uniforms.uLines
-    if (u.value !== empty) u.value.dispose()
-    u.value = empty
-    t.painted = lines.version
+    const u = t.mesh.material.uniforms
+    if (t.painted !== lines.version) { t.painted = lines.version; const l = lines.paint(t.z, t.x, t.y); lay(u.uLines, l?.px); t.edged = !!l?.outline }
+    if (t.tinted !== lines.tintVersion) { t.tinted = lines.tintVersion; const a = lines.paintTint(t.z, t.x, t.y); lay(u.uTint, a?.fill); lay(u.uEdge, a?.edge) }
+  }
+  const lay = (u, px) => {
+    if (u.value !== none) u.value.dispose()
+    u.value = none
     if (!px) return
     const s = Math.sqrt(px.length / 4), tx = new THREE.DataTexture(px, s, s)
     tx.minFilter = THREE.LinearMipmapLinearFilter
@@ -125,17 +130,16 @@ export function makeTiles({ scene, material, lines, small, renderer, onChange, o
       g.setAttribute('position', shape.pos)
       g.setAttribute('aH', new THREE.BufferAttribute(d.verts, 1))
       g.setIndex(shape.idx)
-      const slope = new THREE.DataTexture(d.slope, 256, 256, THREE.RGFormat)
+      const slope = new THREE.DataTexture(d.slope, 256, 256)
       slope.minFilter = THREE.LinearMipmapLinearFilter
       slope.magFilter = THREE.LinearFilter
       slope.generateMipmaps = true
       slope.anisotropy = small ? 1 : 4
-      slope.unpackAlignment = 2
       slope.needsUpdate = true
       const k = 2 ** (t.z - at.z)
       const m = new THREE.ShaderMaterial({ vertexShader: material.vertexShader, fragmentShader: material.fragmentShader, uniforms: {
         ...material.uniforms, // shared: one change reaches every tile
-        uImg: { value: img }, uSlope: { value: slope }, uLines: { value: empty }, uSize: { value: t.size }, uWy0: { value: t.y / 2 ** t.z },
+        uImg: { value: img }, uSlope: { value: slope }, uLines: { value: none }, uTint: { value: none }, uEdge: { value: none }, uSize: { value: t.size }, uWy0: { value: t.y / 2 ** t.z },
         uImgAt: { value: new THREE.Vector3((t.x - at.x * k) / k, (t.y - at.y * k) / k, 1 / k) },
         uKm: { value: new THREE.Vector2(wrap(t.x0), wrap(t.z0)) },
       } })
@@ -146,6 +150,17 @@ export function makeTiles({ scene, material, lines, small, renderer, onChange, o
       t.mesh.matrixAutoUpdate = false
       t.mesh.updateMatrix()
       scene.add(t.mesh)
+      // India's boundary where land stands in front of it: drawn faintly through the land
+      const top = new THREE.BufferGeometry() // the same land without its skirt
+      top.setAttribute('position', shape.pos)
+      top.setAttribute('aH', g.attributes.aH)
+      top.setIndex(shape.idx)
+      top.setDrawRange(0, N * N * 6)
+      t.ghost = new THREE.Mesh(top, new THREE.ShaderMaterial({ vertexShader: material.vertexShader, fragmentShader: GHOST_FRAG, uniforms: m.uniforms, transparent: true, depthWrite: false, depthFunc: THREE.GreaterDepth, side: THREE.DoubleSide }))
+      t.ghost.position.copy(t.mesh.position)
+      t.ghost.frustumCulled = t.ghost.visible = t.ghost.matrixAutoUpdate = false
+      t.ghost.updateMatrix()
+      scene.add(t.ghost)
       const s = Math.max(stretch(t.z0), stretch(t.z0 + t.size)) / 1000
       Object.assign(t, { half: d.half, min: d.min * s, max: d.max * s, sea: d.max < 0.5, state: 'ready' })
       paint(t)
@@ -172,8 +187,13 @@ export function makeTiles({ scene, material, lines, small, renderer, onChange, o
       t.mesh.geometry.dispose()
       const u = t.mesh.material.uniforms
       u.uSlope.value.dispose()
-      if (u.uLines.value !== empty) u.uLines.value.dispose()
+      for (const k of ['uLines', 'uTint', 'uEdge']) if (u[k].value !== none) u[k].value.dispose()
       t.mesh.material.dispose()
+      scene.remove(t.ghost)
+      t.ghost.geometry.deleteAttribute('position')
+      t.ghost.geometry.setIndex(null)
+      t.ghost.geometry.dispose()
+      t.ghost.material.dispose()
     }
     if (t.im) t.im.uses--
     tiles.delete(t.key)
@@ -196,20 +216,22 @@ export function makeTiles({ scene, material, lines, small, renderer, onChange, o
     if (!have) return 1
     stamp++
     const scale = height / (2 * Math.tan((camera.fov * Math.PI) / 360)), want = []
-    const limit = (small ? 330 : 400) / sharp
+    const limit = (small ? 290 : 310) / sharp
     const boxOf = (t, flat) => { // a tile that has not arrived is taken to be as high as the coarser ground there
       const g = flat ? ground(t.x0 + t.size / 2, t.z0 + t.size / 2) : 0
       box.min.set(t.x0, flat ? g * ex : Math.min(0, t.min * ex) - 0.1, t.z0)
       box.max.set(t.x0 + t.size, flat ? g * ex : t.max * ex + 0.1, t.z0 + t.size)
       return box
     }
-    for (const t of tiles.values()) if (t.mesh) t.mesh.visible = false
+    for (const t of tiles.values()) if (t.mesh) t.mesh.visible = t.ghost.visible = false
     // Walks down the tree and returns the tiles that draw this square, or null when it can't be drawn whole yet.
     // Every level is asked for at once, not one after another: that saves a trip to the server per level.
     const visit = (t, cam, first, deepest) => {
       t.seen = stamp
       const there = t.state === 'ready'
-      const px = (t.size / Math.max(boxOf(t, !there).distanceToPoint(cam), t.size * 0.02, 0.05)) * scale
+      const far = Math.max(boxOf(t, !there).distanceToPoint(cam), t.size * 0.02, 0.05)
+      const flat = Math.min(1, Math.max(0.5, 1.35 * Math.sqrt(Math.max(0, cam.y - box.max.y) / far))) // seen at a low angle, a tile covers less of the screen
+      const px = (t.size / far) * scale * flat
       const split = px > limit && t.z < deepest && !(t.sea && t.z >= 6)
       // the levels between the coarsest and the wanted ones are only stand-ins: every second one is enough
       if (t.state === 'new' && !(t.after > performance.now()) && (!split || t.z % 2 === 0)) want.push([(t.z === ZMIN ? 1e9 : first) + (split ? 1e4 : 0) + px, t])
@@ -249,7 +271,8 @@ export function makeTiles({ scene, material, lines, small, renderer, onChange, o
     if (ahead) walk(ahead, 1e6, ZMAX)
     for (const t of walk(camera, 0, ahead ? 8 : ZMAX)) {
       t.mesh.visible = true
-      if (t.painted !== lines.version) { if (performance.now() - began < 9) paint(t); else late++ }
+      t.ghost.visible = !!t.edged
+      if (stale(t)) { if (performance.now() - began < 9) paint(t); else late++ }
     }
 
     let busy = 0
@@ -292,7 +315,7 @@ export function makeTiles({ scene, material, lines, small, renderer, onChange, o
       workers.forEach((w) => w.terminate())
       for (const t of [...tiles.values()]) drop(t)
       for (const im of images.values()) im.t?.dispose()
-      empty.dispose()
+      none.dispose()
     },
   }
 }

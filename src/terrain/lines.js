@@ -1,7 +1,9 @@
 import { latToWy, lonToWx } from './geo.js'
 
-// Borders and rivers from the atlas, painted onto the ground: each tile gets one picture whose red, green and blue
-// hold India's outline, the state lines and the rivers, so each can be shown or hidden without painting again.
+// Borders and rivers from the atlas, laid onto the ground. Each tile gets a small picture of how far every spot is from
+// the nearest line (red: India's outline, green: state lines, blue: long rivers, alpha: short ones). The light programme
+// draws the lines from it, so they keep the same place, shape and thickness on screen however near the eye is, and
+// however coarse the tile. A second picture does the same for the edges of the coloured areas.
 const PART = 24
 function chunks(fc, weight) {
   const out = []
@@ -23,44 +25,102 @@ function chunks(fc, weight) {
   return out
 }
 
-export function makeLines(size) {
-  const cv = document.createElement('canvas')
-  cv.width = cv.height = size
-  const ctx = cv.getContext('2d', { willReadFrequently: true })
-  ctx.lineJoin = ctx.lineCap = 'round'
+export const REACH = 9 // how far from a line the distance is kept, in pixels of the tile's picture
+
+export function makeLines(small) {
+  const LS = small ? 192 : 256, ES = 128, TS = small ? 192 : 320
   const sets = { outline: [], states: [], rivers: [] }
-  const k = size / 512
+  const tcv = document.createElement('canvas')
+  tcv.width = tcv.height = TS
+  const tctx = tcv.getContext('2d', { willReadFrequently: true })
+  const U = 512 * 4096, UX = lonToWx(80), UY = latToWy(23) // shapes in pixels of zoom 12, counted from the middle of India
+  let tints = []
+  const linear = Float32Array.from({ length: 256 }, (_, i) => (i / 255) ** 2.2)
+
+  // writes, into one channel, how near each pixel is to the line p (255 on it, 0 at REACH pixels or more)
+  function near(out, n, ch, p, a, b, k) {
+    let X = (p[0] - a) * k - 0.5, Y = (p[1] - b) * k - 0.5
+    for (let i = 2; i < p.length; i += 2) {
+      const x = (p[i] - a) * k - 0.5, y = (p[i + 1] - b) * k - 0.5, dx = x - X, dy = y - Y, l2 = dx * dx + dy * dy
+      if (l2 < 0.36 && i < p.length - 2) continue // too short to matter at this size
+      const x0 = Math.max(0, Math.ceil(Math.min(x, X) - REACH)), x1 = Math.min(n - 1, Math.floor(Math.max(x, X) + REACH))
+      const y0 = Math.max(0, Math.ceil(Math.min(y, Y) - REACH)), y1 = Math.min(n - 1, Math.floor(Math.max(y, Y) + REACH))
+      const len = Math.sqrt(l2) || 1
+      for (let v = y0; v <= y1; v++) for (let u = x0; u <= x1; u++) {
+        const px = u - X, py = v - Y
+        if (Math.abs(px * dy - py * dx) > REACH * len) continue
+        const t = l2 ? Math.min(1, Math.max(0, (px * dx + py * dy) / l2)) : 0, ex = px - dx * t, ey = py - dy * t, d2 = ex * ex + ey * ey
+        if (d2 >= REACH * REACH) continue
+        const q = 255 * (1 - Math.sqrt(d2) / REACH), at = (v * n + u) * 4 + ch
+        if (q > out[at]) out[at] = q
+      }
+      X = x; Y = y
+    }
+  }
+  const outside = (c, a, b, s, pad) => c.x1 < a - pad || c.x0 > a + s + pad || c.y1 < b - pad || c.y0 > b + s + pad
+
   return {
-    version: 0,
+    version: 0, tintVersion: 0,
     set(name, fc) { this.version++; sets[name] = chunks(fc, name === 'rivers' ? (p) => p.lk || 0 : null) },
-    // the picture of one tile, or null when no line crosses it
+    // list: [{ fc, colour(properties), fill, approx(properties) }], the lowest first. A mapped border is a crisp line; an
+    // approximate one is a soft glow that fades inwards
+    setTints(list) {
+      this.tintVersion++
+      tints = list.flatMap(({ fc, colour, fill, approx }) => fc.features.filter((f) => /Polygon/.test(f.geometry?.type)).map((f) => {
+        const path = new Path2D(), rim = chunks({ features: [f] })
+        for (const p of f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates) for (const r of p) {
+          r.forEach(([lo, la], i) => { const x = (lonToWx(lo) - UX) * U, y = (latToWy(la) - UY) * U; i ? path.lineTo(x, y) : path.moveTo(x, y) })
+          path.closePath()
+        }
+        const of = (k, g) => rim.reduce((m, c) => g(m, c[k]), rim[0][k])
+        return { path, rim, x0: of('x0', Math.min), y0: of('y0', Math.min), x1: of('x1', Math.max), y1: of('y1', Math.max), colour: colour(f.properties), fill, soft: approx(f.properties) }
+      }))
+    },
+    // the colour of the areas on one tile (its strength in alpha, times 1.8), and the distance to their edges
+    paintTint(z, x, y) {
+      const n = 2 ** z, a = x / n, b = y / n, s = 1 / n, pad = (s * REACH) / ES
+      const here = tints.filter((t) => !outside(t, a, b, s, pad))
+      if (!here.length) return null
+      const q = TS / (s * U)
+      tctx.setTransform(1, 0, 0, 1, 0, 0)
+      tctx.clearRect(0, 0, TS, TS)
+      tctx.setTransform(q, 0, 0, q, -(a - UX) * U * q, -(b - UY) * U * q)
+      const edge = new Uint8Array(ES * ES * 4)
+      for (const t of here) { // where areas overlap, the last one shows
+        tctx.globalCompositeOperation = 'destination-out'
+        tctx.globalAlpha = 1
+        tctx.fill(t.path, 'evenodd')
+        tctx.globalCompositeOperation = 'lighter'
+        tctx.globalAlpha = Math.min(1, t.fill * 1.8)
+        tctx.fillStyle = t.colour
+        tctx.fill(t.path, 'evenodd')
+        for (const c of t.rim) if (!outside(c, a, b, s, pad)) near(edge, ES, t.soft ? 1 : 0, c.p, a, b, ES / s)
+      }
+      const d = tctx.getImageData(0, 0, TS, TS).data, fill = new Uint8Array(TS * TS * 4)
+      for (let i = 0; i < d.length; i += 4) {
+        const al = d[i + 3]
+        if (!al) continue
+        fill[i] = linear[d[i]] * al; fill[i + 1] = linear[d[i + 1]] * al; fill[i + 2] = linear[d[i + 2]] * al; fill[i + 3] = al
+      }
+      return { fill, edge }
+    },
+    // the distances of one tile, or null when no line comes near it
     paint(z, x, y) {
-      const n = 2 ** z, a = x / n, b = y / n, s = 1 / n, pad = s * 0.02
-      let any = false
-      ctx.globalCompositeOperation = 'source-over'
-      ctx.fillStyle = '#000'
-      ctx.fillRect(0, 0, size, size)
-      ctx.globalCompositeOperation = 'lighter'
-      const draw = (set, colour, width) => {
-        ctx.strokeStyle = colour
+      const n = 2 ** z, a = x / n, b = y / n, s = 1 / n, pad = (s * REACH) / LS
+      let out = null, outline = false
+      const draw = (set, ch) => {
         for (const c of set) {
-          if (c.x1 < a - pad || c.x0 > a + s + pad || c.y1 < b - pad || c.y0 > b + s + pad) continue
-          const w = width(c.w)
-          if (!w) continue
-          any = true
-          ctx.lineWidth = w * k
-          ctx.beginPath()
-          for (let i = 0; i < c.p.length; i += 2) {
-            const X = ((c.p[i] - a) / s) * size, Y = ((c.p[i + 1] - b) / s) * size
-            i ? ctx.lineTo(X, Y) : ctx.moveTo(X, Y)
-          }
-          ctx.stroke()
+          if (outside(c, a, b, s, pad)) continue
+          const at = typeof ch === 'function' ? ch(c.w) : ch
+          if (at < 0) continue
+          near(out ||= new Uint8Array(LS * LS * 4), LS, at, c.p, a, b, LS / s)
+          if (at === 0) outline = true
         }
       }
-      draw(sets.rivers, '#00f', (len) => (len < [0, 0, 0, 0, 900, 500, 250, 80][z] ? 0 : (len > 900 ? 2.6 : 1.8) * (z < 6 ? 0.8 : 1)))
-      draw(sets.states, '#0f0', () => (z < 6 ? 1.2 : 1.8))
-      draw(sets.outline, '#f00', () => (z < 6 ? 2.4 : 3.2))
-      return any ? new Uint8Array(ctx.getImageData(0, 0, size, size).data.buffer) : null
+      draw(sets.outline, 0)
+      draw(sets.states, 1)
+      draw(sets.rivers, (len) => (len >= 600 ? 2 : z < 7 ? -1 : 3)) // short rivers fade in as the eye comes closer
+      return out && { px: out, outline }
     },
   }
 }
