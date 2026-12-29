@@ -1,10 +1,22 @@
-import { useEffect, useId, useMemo, useRef, useState } from 'react'
+import { useEffect, useId, useLayoutEffect, useMemo, useRef, useState } from 'react'
+
+// Where an open list goes: under its button, or above it when there is too little screen below and more above.
+// room is the height it may take there, so all of it stays on screen and a long list scrolls inside.
+const TOP_BAR = 66   // the site's top bar stays over the page
+function placeList(trigger) {
+  const { top, bottom } = trigger.getBoundingClientRect()
+  const below = window.innerHeight - bottom - 16
+  const above = top - TOP_BAR - 10
+  const up = below < 260 && above > below
+  return { up, room: Math.max(150, Math.floor(up ? above : below)) }
+}
 
 // A dropdown for picking a topic or sub-topic: grouped, searchable, with question counts.
 // groups: [{ id, label, items: [{ id, label, count }] }]; label may be empty for a single group.
 export default function TopicPicker({ label, value, onChange, groups, allLabel, placeholder, disabled }) {
   const [open, setOpen] = useState(false)
   const [search, setSearch] = useState('')
+  const [place, setPlace] = useState({ up: false, room: 400 })
   const root = useRef(null)
   const list = useRef(null)
   const listId = useId()
@@ -30,6 +42,13 @@ export default function TopicPicker({ label, value, onChange, groups, allLabel, 
     const close = (event) => { if (!root.current?.contains(event.target)) setOpen(false) }
     document.addEventListener('pointerdown', close)
     return () => document.removeEventListener('pointerdown', close)
+  }, [open])
+  useLayoutEffect(() => {
+    if (!open) return
+    const update = () => setPlace(placeList(root.current.querySelector('.tpick__trigger')))
+    update()
+    window.addEventListener('resize', update)
+    return () => window.removeEventListener('resize', update)
   }, [open])
   useEffect(() => { if (!open) setSearch('') }, [open])
   useEffect(() => {
@@ -64,7 +83,7 @@ export default function TopicPicker({ label, value, onChange, groups, allLabel, 
         <svg className="tpick__chev" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" /></svg>
       </button>
       {open && (
-        <div className="tpick__pop">
+        <div className={`tpick__pop${place.up ? ' tpick__pop--up' : ''}`} style={{ maxHeight: place.room }}>
           {searchable && (
             <div className="tpick__search">
               <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5" /><path d="M10.5 10.5L14 14" /></svg>
