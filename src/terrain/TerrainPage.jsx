@@ -545,10 +545,13 @@ export default function TerrainPage() {
             )}
           </>
         )}
-        <p className={`t3-credit${tab === 'settings' && !finding ? ' is-here' : ''}`}>
+        <details className={`t3-credit${tab === 'settings' && !finding ? ' is-here' : ''}`}>
+          <summary>Map credits</summary>
+          <p>
           Heights: <a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noreferrer">Terrain Tiles</a> (Mapzen, AWS). Colour:{' '}
           <a href="https://esa-worldcover.org" target="_blank" rel="noreferrer">© ESA WorldCover</a> project, contains modified Copernicus Sentinel data (2021), CC BY 4.0. Natural regions: Natural Earth and <a href="https://ecoregions.appspot.com" target="_blank" rel="noreferrer">RESOLVE Ecoregions 2017</a>, CC BY 4.0. Some marker models: <a href="https://polyfork.dev" target="_blank" rel="noreferrer">Polyfork</a>, <a href="/data/terrain/models/CREDITS.md" target="_blank" rel="noreferrer">CC BY 4.0, changed</a>, and Poly Haven. Other borders and places: as on the India map.
-        </p>
+          </p>
+        </details>
       </aside>
       <button className="panel-toggle" onClick={() => setPanel((o) => !o)} aria-label="Toggle panel" aria-expanded={panel} aria-controls="t3-browser">{panel ? '‹' : '›'}</button>
 
