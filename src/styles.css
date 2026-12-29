@@ -1420,6 +1420,9 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
   .tp-study { grid-template-columns: minmax(0, 1fr); }
   .tp-aside { position: static; order: -1; }
   .tp-bar__nav button { max-width: 130px; }
+  /* where-am-I: a part or date that does not fit is left out whole (it wraps to a hidden line), never cut mid-letter */
+  .tp-bar__where { flex-wrap: wrap; row-gap: 8px; height: 1.5em; line-height: 1.5; }
+  .tp-bar__where b { max-width: calc(100% - 18px); overflow: hidden; text-overflow: ellipsis; }
 }
 /* phones: the bar takes two rows, so search, quiz, where-am-I and previous / next all stay */
 @media (max-width: 720px) {
@@ -1427,10 +1430,13 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
   .tp-bar__contents { padding: 7px 10px; }
   .tp-seg button { padding: 6px 10px; }
   .tp-bar__search { flex: none; min-width: 0; width: 36px; height: 34px; justify-content: center; padding: 0; }
+  .tp-bar::after { content: ''; order: 4; flex: 0 0 100%; margin-top: -8px; } /* the second row starts here */
   .tp-bar__where { order: 5; flex: 1 1 0; font-size: 13px; }
   .tp-bar__nav { order: 6; flex: none; gap: 4px; }
   .tp-bar__nav button { max-width: 96px; padding: 5px 8px; font-size: 12px; }
 }
+@media (max-width: 400px) { .tp-bar { gap: 6px; } .tp-bar::after { margin-top: -6px; } .tp-bar__contents { padding: 7px; } .tp-seg button { padding: 6px; } }
+@media (max-width: 345px) { .tp-bar::after { display: none; } }
 
 /* timeline */
 .tl { position: relative; height: 100%; display: flex; flex-direction: column; user-select: none; font-family: var(--sans); }
@@ -2771,6 +2777,26 @@ a.tool-card:hover .tool-card__go { color: var(--accent-2); transform: translateX
   .tl__navgrp button { width: 30px; height: 30px; }
   .tl__navfit { height: 30px; padding: 0 9px; font-size: 12px; }
   .tl__navgrip { width: 14px; height: 30px; }
+}
+/* phones: the bar of kingdoms ruling in the year keeps one height, so the chart above it does not jump while
+   swiping; a long list scrolls inside it. On its side a phone has room for one line, which scrolls sideways. */
+@media (max-width: 600px) {
+  .tl--touch .tl__now { height: 76px; max-height: none; align-content: flex-start; overflow-y: auto; overscroll-behavior: contain; }
+  .tl--touch .tl__now span { white-space: normal; }
+  .tl--touch .tl__now i { flex: none; }
+  .tl--touch .tl__nav { bottom: 86px; }
+  .tl--touch .tl__zoom-tip { bottom: 136px; }
+  .tl--touch .tl__player { bottom: 82px; }
+  .tl__lanelbl { font-size: 11px; letter-spacing: 0; }
+  .tl--compact .tl__lanelbl { font-size: 10.5px; }
+  .tl__eventrail-label text { font-size: 10.5px; }
+  .tl__player { left: 8px; width: calc(100% - 16px); }
+}
+/* the period buttons (All, Harappan–Vedic...) are left out on phones, upright or on their side: the chart needs the room */
+@media (max-width: 600px), (max-height: 480px) and (hover: none) { .tl__zoom { display: none; } }
+@media (max-height: 480px) and (min-width: 601px) {
+  .tl--touch .tl__now { height: 30px; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  .tl--touch .tl__now > * { flex: none; }
 }
 
 /* ------------------------------------------------------------------ light theme: specific fixes */

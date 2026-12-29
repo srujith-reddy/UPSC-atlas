@@ -4,7 +4,9 @@ import TimelineFind from './TimelineFind.jsx'
 import { useDragDock } from './useDragDock.js'
 import { EVENTS, EVENT_TYPES, LANES, LINK_TYPES, partAt, BY_ID, TRACK_BY_ID } from './data/index.js'
 
-const LABEL_W = 128
+// the column of region names; on phones it is narrower, so the years get the room (Political names break into two lines)
+const labelWidth = (narrow, full) => (!narrow ? 128 : full ? 64 : 88)
+const NARROW = 600
 const AXIS_H = 22
 const OPENING_MS = 5000
 const POLITICAL_OPENING_MS = 3_000
@@ -36,6 +38,8 @@ function pack(tracks) {
   return { rows: Math.max(ends.length, 1), placed }
 }
 
+// "NW & invaders" -> ["NW &", "invaders"]
+const twoLines = (s) => { const i = s.lastIndexOf(' '); return i < 0 ? [s] : [s.slice(0, i), s.slice(i + 1)] }
 const textW = (s, px = 10.5) => s.length * px * 0.56 + 10
 // shorten a label to fit w px, ending in an ellipsis (empty when not even a few letters fit)
 const fit = (s, w, px = 9.5) => { const n = Math.floor(w / (px * 0.56)); return n >= s.length ? s : n < 3 ? '' : s.slice(0, n - 1).trimEnd() + '…' }
@@ -84,10 +88,15 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
   const openingDuration = full ? POLITICAL_OPENING_MS : OPENING_MS
   const [openingElapsed, setOpeningElapsed] = useState(null)
   const navDock = useDragDock('upscatlas.tlNavPos')
-  const [width, setWidth] = useState(1000)
+  const [wrapW, setWrapW] = useState(1128)
+  const narrow = wrapW <= NARROW
+  const LABEL_W = labelWidth(narrow, full)
+  const width = Math.max(1, wrapW - LABEL_W)
   const [bodyH, setBodyH] = useState(500)
   const [tip, setTip] = useState(null)
   const [cursor, setCursor] = useState(null)
+  // a finger cannot hover: on touch screens the year line stays on the chart, in the middle until a tap moves it
+  const [touchScreen, setTouchScreen] = useState(() => window.matchMedia('(hover: none)').matches)
   const [types, setTypes] = useState(() => new Set(ALL_ARROW_IDS))
   const allArrowsVisible = types.size === ALL_ARROW_IDS.length
   const [selectedEventRow, setSelectedEventRow] = useState(null)
@@ -99,9 +108,9 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
   const shownTracks = useMemo(() => tracks.filter((t) => !t.ext && SHOWN.some((l) => l.id === t.lane)), [tracks])
 
   useLayoutEffect(() => {
-    setWidth(Math.max(1, wrap.current.clientWidth - LABEL_W))
+    setWrapW(wrap.current.clientWidth)
     setBodyH(body.current.clientHeight)
-    const ro = new ResizeObserver(([en]) => setWidth(Math.max(1, en.contentRect.width - LABEL_W)))
+    const ro = new ResizeObserver(([en]) => setWrapW(en.contentRect.width))
     ro.observe(wrap.current)
     const rb = new ResizeObserver(([en]) => setBodyH(en.contentRect.height))
     rb.observe(body.current)
@@ -324,6 +333,8 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
     cancelAnimationFrame(glide.current)
     const touch = e.pointerType === 'touch'
     if (touch) {
+      setTouchScreen(true)
+      if (e.isPrimary) touches.current.clear() // first finger down: forget any finger whose lift was never reported
       touches.current.set(e.pointerId, { x: e.clientX, y: e.clientY })
       if (touches.current.size === 2) { startPinch(); return }
     }
@@ -348,6 +359,16 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
       return
     }
     const dx = e.clientX - d.x, dy = e.clientY - d.y
+    if (d.touch && !d.moved) {
+      // a finger is never quite still: small shifts are still a tap, and an up/down swipe is left to the browser
+      if (Math.hypot(dx, dy) < 8) return
+      d.moved = true
+      d.vertical = Math.abs(dy) > Math.abs(dx)
+      setTip(null)
+      // the bar under the finger can leave the chart mid-swipe: let the chart itself follow the finger
+      if (!d.vertical) body.current.setPointerCapture(e.pointerId)
+    }
+    if (d.vertical) return
     if (Math.abs(dx) > 3 || Math.abs(dy) > 3) d.moved = true
     const [a, b] = d.v
     const n0 = Math.min(Math.max(a + (-dx / width) * (b - a), 0), 1 - (b - a))
@@ -365,8 +386,13 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
       drag.current = { x: p.x, y: p.y, top: body.current.scrollTop, v: frame.current.next || [v0, v1], moved: true, touch: true, trail: [] }
       return
     }
+    // a tap moves the year line there
+    if (d?.touch && !d.moved && e?.type === 'pointerup') {
+      const px = e.clientX - body.current.getBoundingClientRect().left - LABEL_W
+      if (px >= 0 && px <= width) setCursor(px)
+    }
     // a flick keeps moving and slows down
-    if (d && !d.pinch && d.touch && e?.type === 'pointerup' && d.trail.length > 1) {
+    if (d && !d.pinch && !d.vertical && d.touch && e?.type === 'pointerup' && d.trail.length > 1) {
       const [x0, t0] = d.trail[0], [x1, t1] = d.trail[d.trail.length - 1]
       let vel = t1 > t0 && e?.timeStamp - t1 < 80 ? (x1 - x0) / (t1 - t0) : 0 // px per ms
       if (Math.abs(vel) > 0.25) {
@@ -382,7 +408,10 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
     }
     setTimeout(() => { drag.current = null }, 0)
   }
-  const onLeave = () => { onUp(); setCursor(null); setTip(null) }
+  const onLeave = (e) => {
+    if (e.pointerType === 'touch') return // lifting a finger also "leaves"; onUp has already handled it
+    onUp(); setCursor(null); setTip(null)
+  }
   const click = (fn) => () => { if (!drag.current?.moved) fn() }
   const showTip = (e, content) => {
     const r = wrap.current.getBoundingClientRect()
@@ -400,6 +429,7 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
     const span = Math.min(b - a, 0.16)
     const n0 = Math.min(Math.max(u - span / 2, 0), 1 - span)
     setView([n0, n0 + span])
+    if (touchScreen) setCursor(((u - n0) / span) * width) // the bar below names who ruled when it happened
     if (full && ev.kind === 'link') {
       const ys = [rowY[ev.link.from], rowY[ev.link.to]].filter((v) => v !== undefined)
       if (ys.length) body.current?.scrollTo({ top: Math.max(0, (Math.min(...ys) + Math.max(...ys)) / 2 - bodyH / 2), behavior: 'smooth' })
@@ -475,9 +505,10 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
   const tickSpan = politicalOpening ? yearToU(650) - yearToU(-650) : v1 - v0
   const tk = ticks(v0, v1, width, tickSpan)
   const selEntry = selected?.entry
-  const showYearZero = !full && cursor === null && v0 <= yearToU(0) && yearToU(0) <= v1
-  const cursorX = showYearZero ? xy(0) : cursor
-  const cursorYear = showYearZero ? 0 : cursor === null ? null : uToYear(v0 + (cursor / width) * (v1 - v0))
+  const line = cursor === null ? (touchScreen ? width / 2 : null) : Math.min(cursor, width)
+  const showYearZero = !full && line === null && v0 <= yearToU(0) && yearToU(0) <= v1
+  const cursorX = showYearZero ? xy(0) : line
+  const cursorYear = showYearZero ? 0 : line === null ? null : uToYear(v0 + (line / width) * (v1 - v0))
 
   // contemporaries at the cursor year
   const contemporaries = useMemo(() => {
@@ -514,7 +545,7 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
   const itemSeq = (it) => seq.find((q) => (it.link ? q.link === it.link : q.kind === 'event' && q.title === it.title && q.y === it.y))
 
   return (
-    <div className={`tl tl--${mode}`} ref={wrap}>
+    <div className={`tl tl--${mode} ${touchScreen ? 'tl--touch' : ''}`} ref={wrap}>
       <div className="tl__bar">
         <div className="tl__modes" role="radiogroup" aria-label="Timeline view">
           <button role="radio" aria-checked={full} className={full ? 'is-on' : ''} onClick={() => onModeChange('full')} title="Every king named, with arrows for wars, marriages, embassies and trade. Scroll down for all regions.">
@@ -734,11 +765,11 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
                       selectEventRow(T.id)
                     }
                   }}
-                  transform={`translate(8,${S.pad + ri * S.erow + S.ebar / 2})`} style={{ '--category-color': T.color }}>
+                  transform={`translate(${narrow ? 4 : 8},${S.pad + ri * S.erow + S.ebar / 2})`} style={{ '--category-color': T.color }}>
                   <title>{T.label}</title>
-                  <rect x={0.5} y={-(S.erow - 2) / 2} width={LABEL_W - 17} height={S.erow - 2} rx={5} />
-                  <circle cx={10} r={2.75} />
-                  <text x={20} dominantBaseline="central">{T.short || T.label}</text>
+                  <rect x={0.5} y={-(S.erow - 2) / 2} width={LABEL_W - (narrow ? 9 : 17)} height={S.erow - 2} rx={5} />
+                  <circle cx={narrow ? 8 : 10} r={2.75} />
+                  <text x={narrow ? 15 : 20} dominantBaseline="central">{T.short || T.label}</text>
                 </g>
               ))}
             </g>
@@ -746,7 +777,9 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
           {lanes.map((l) => (
             <g key={l.id} transform={`translate(0,${l.top})`}>
               <rect width={LABEL_W - 4} height={l.rows * l.rh + S.pad * 2} className="tl__lanelblbg" />
-              <text x={10} y={full ? S.pad + 15 : S.pad + l.rh / 2 + 2} className="tl__lanelbl">{l.label}</text>
+              {narrow && full
+                ? <text className="tl__lanelbl">{twoLines(l.label).map((t, i) => <tspan key={i} x={6} y={S.pad + 15 + i * 14}>{t}</tspan>)}</text>
+                : <text x={narrow ? 6 : 10} y={full ? S.pad + 15 : S.pad + l.rh / 2 + 2} className="tl__lanelbl">{l.label}</text>}
             </g>
           ))}
         </svg>
@@ -808,6 +841,8 @@ export default function TimelineBar({ tracks, links, selected, onSelect, onOpenN
               <span key={c.id}><i style={{ background: c.color }} />{c.dyn}{c.king ? `: ${c.king}` : ''}</span>
             ))}
           </>
+        ) : touchScreen && cursorYear !== null ? (
+          <><b>{fmtYear(cursorYear)}</b><span className="tl__hint">No kingdom on the chart in this year</span></>
         ) : <span className="tl__hint">{full
           ? 'Hover to see who ruled at the same time · scroll up/down to move between regions · scroll sideways, shift+scroll or drag to move through time · ctrl+scroll or pinch to zoom · click a bar, king, arrow or event'
           : 'Hover to see who ruled at the same time · scroll sideways, shift+scroll or drag to move through time · scroll up/down to move between rows · ctrl+scroll or pinch to zoom · click a bar, king or event'}</span>}
