@@ -8,7 +8,7 @@ import { inHindi } from './text.js'
 //   lessons/<id>.json   one lesson    all of them { English text: Hindi }
 // Questions are shown in UPSC's Hindi wording from public/data/pyq/hindi-csat.json; one that is not there stays in English.
 // The files load only when Hindi is chosen, and any text without Hindi is shown in English.
-// Words of the pages themselves are written in both languages where they are used: say('Reading', 'गद्यांश').
+// Words of the pages themselves are written in both languages where they are used: say('Reading', 'परिच्छेद').
 // scripts/check_csat_guide_hindi.mjs lists English text that has no Hindi yet.
 const KEY = 'upscatlas.csatLang'
 let want = 'en', dict = null, bank = null, failed = false, restored = false

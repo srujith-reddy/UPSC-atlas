@@ -254,8 +254,8 @@ function PaperShift({ data }) {
             Reading has shrunk from {avg('reading', o0, o1)} to {avg('reading', n0, n1)}, and reasoning from {avg('reasoning', o0, o1)} to {avg('reasoning', n0, n1)}.
             Old CSAT books lean on reading and charts; recent papers want number work.</>,
           <>{o0}–{o1} में गणित के लगभग {avg('maths', o0, o1)} प्रश्न प्रति पेपर आते थे। {n0}–{n1} में ये {avg('maths', n0, n1)} हो गए, और अब यही सबसे बड़ा खंड है।
-            गद्यांश के प्रश्न {avg('reading', o0, o1)} से घटकर {avg('reading', n0, n1)} और तर्कशक्ति के {avg('reasoning', o0, o1)} से घटकर {avg('reasoning', n0, n1)} रह गए हैं।
-            CSAT की पुरानी किताबें गद्यांश और चार्ट पर ज़ोर देती हैं, जबकि हाल के पेपर संख्याओं के प्रश्न पूछते हैं।</>,
+            परिच्छेद के प्रश्न {avg('reading', o0, o1)} से घटकर {avg('reading', n0, n1)} और तर्कशक्ति के {avg('reasoning', o0, o1)} से घटकर {avg('reasoning', n0, n1)} रह गए हैं।
+            CSAT की पुरानी किताबें परिच्छेद और चार्ट पर ज़ोर देती हैं, जबकि हाल के पेपर संख्याओं के प्रश्न पूछते हैं।</>,
         )}
       </p>
     </section>

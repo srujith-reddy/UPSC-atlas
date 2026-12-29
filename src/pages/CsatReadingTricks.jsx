@@ -71,20 +71,20 @@ function Example({ t }) {
 
 export default function CsatReadingTricks() {
   const [d, failed] = useData('/data/pyq/csat-tricks.json', FRESH)
-  if (failed) return <section className="cs__sec" id="reading-tricks"><p className="empty">{say('The reading tricks could not be loaded. Reload to try again.', 'गद्यांश की ट्रिक लोड नहीं हो सकीं। पेज दोबारा लोड करके देखें।')}</p></section>
+  if (failed) return <section className="cs__sec" id="reading-tricks"><p className="empty">{say('The reading tricks could not be loaded. Reload to try again.', 'परिच्छेद की ट्रिक लोड नहीं हो सकीं। पेज दोबारा लोड करके देखें।')}</p></section>
   if (!d) return null
   const { meta, combined, statement_kinds: kinds } = d
   const tricks = [...d.tricks].sort((a, b) => ORDER.indexOf(a.verdict) - ORDER.indexOf(b.verdict) || b.z - a.z)
   const neither = d.tricks.find((t) => t.id === 'neither')
   return (
     <section className="cs__sec" id="reading-tricks">
-      <h2 className="cs__h2">{say('Reading tricks, tested on every passage', 'गद्यांश की ट्रिक, हर गद्यांश पर परखी हुई')}</h2>
+      <h2 className="cs__h2">{say('Reading tricks, tested on every passage', 'परिच्छेद की ट्रिक, हर परिच्छेद पर परखी हुई')}</h2>
       <p className="cs__sub">
         {say(
           <>We checked {d.tricks.length} common reading-comprehension tricks against the answer keys for {meta.questions} questions from {meta.years[0]} to {meta.years[1]}:
             {' '}{meta.sentence_questions} where you pick one sentence, and {meta.code_questions} where you judge numbered statements ({meta.statements} statements in all).
             About half of those statements ({Math.round(meta.valid_rate)}%) were valid, so a statement trick has to beat a coin toss; an option trick has to beat a blind pick (25%).</>,
-          <>हमने गद्यांश की {d.tricks.length} प्रचलित ट्रिक को {meta.years[0]} से {meta.years[1]} तक के {meta.questions} प्रश्नों की उत्तर कुंजी से मिलाकर जाँचा।
+          <>हमने परिच्छेद की {d.tricks.length} प्रचलित ट्रिक को {meta.years[0]} से {meta.years[1]} तक के {meta.questions} प्रश्नों की उत्तर कुंजी से मिलाकर जाँचा।
             {' '}इनमें {meta.sentence_questions} प्रश्नों में एक वाक्य चुनना था और {meta.code_questions} में क्रमांकित कथनों को परखना था (कुल {meta.statements} कथन)।
             इनमें से लगभग आधे कथन ({Math.round(meta.valid_rate)}%) मान्य थे। इसलिए कथन वाली ट्रिक तभी काम की है जब वह सिक्का उछालने से बेहतर निकले, और विकल्प वाली ट्रिक तब, जब वह बिना सोचे चुनने (25%) से बेहतर निकले।
             ये आँकड़े अंग्रेज़ी पेपर के शब्दों पर आधारित हैं।</>,
@@ -142,8 +142,8 @@ export default function CsatReadingTricks() {
             <>The strongest signal is the wording of a statement: extreme words (“only”, “all”, “must”, “cannot”) usually mean it goes beyond the passage, and careful words
               (“may”, “some”, “often”) usually mean it stays inside it. In sentence questions, cutting every option with an extreme or negative word and picking from
               the rest would be right {Math.round(combined.random_after)}% of the time instead of 25%, but it also cut the right answer in {combined.cut_answer} of {combined.questions} questions. Read the option before you cut it.</>,
-            <>सबसे मज़बूत संकेत कथन की भाषा है। अतिवादी शब्द (“केवल”, “सभी”, “अवश्य”, “नहीं हो सकता”) हों तो कथन अक्सर गद्यांश से आगे निकल जाता है। सँभले हुए शब्द
-              (“सकता है”, “कुछ”, “प्रायः”) हों तो वह अक्सर गद्यांश की सीमा में रहता है। एक वाक्य चुनने वाले प्रश्नों में अतिवादी या नकारात्मक शब्द वाले सभी विकल्प काटकर बाकी में से
+            <>सबसे मज़बूत संकेत कथन की भाषा है। अतिवादी शब्द (“केवल”, “सभी”, “अवश्य”, “नहीं हो सकता”) हों तो कथन अक्सर परिच्छेद से आगे निकल जाता है। सँभले हुए शब्द
+              (“सकता है”, “कुछ”, “प्रायः”) हों तो वह अक्सर परिच्छेद की सीमा में रहता है। एक वाक्य चुनने वाले प्रश्नों में अतिवादी या नकारात्मक शब्द वाले सभी विकल्प काटकर बाकी में से
               चुनें, तो 25% की जगह {Math.round(combined.random_after)}% बार सही होंगे। लेकिन इससे {combined.questions} में से {combined.cut_answer} प्रश्नों में सही उत्तर भी कट गया। इसलिए काटने से पहले विकल्प को पढ़ें।</>,
           )}
         </p>
@@ -159,7 +159,7 @@ export default function CsatReadingTricks() {
             )}
           </p>
         )}
-        <p>{say('Whether an option copies the passage, how long it is, or whether it says “should” tells you nothing. Judge what it claims, not how it looks.', 'विकल्प गद्यांश के शब्द दोहराता है या नहीं, कितना लंबा है, या उसमें “चाहिए” है या नहीं, इससे कुछ पता नहीं चलता। यह परखें कि वह कहता क्या है, न कि दिखता कैसा है।')}</p>
+        <p>{say('Whether an option copies the passage, how long it is, or whether it says “should” tells you nothing. Judge what it claims, not how it looks.', 'विकल्प परिच्छेद के शब्द दोहराता है या नहीं, कितना लंबा है, या उसमें “चाहिए” है या नहीं, इससे कुछ पता नहीं चलता। यह परखें कि वह कहता क्या है, न कि दिखता कैसा है।')}</p>
       </div>
       <p className="cs__note">
         {say(

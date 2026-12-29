@@ -237,7 +237,7 @@ export default function CsatLesson() {
                 {hi && !own && <p className="cs__nohi">यह प्रश्न अभी केवल अंग्रेज़ी में उपलब्ध है।</p>}
                 {q.passage && english && (
                   <details className="cs-l__passage" open>
-                    <summary>{say('Passage', 'गद्यांश')}</summary>
+                    <summary>{say('Passage', 'परिच्छेद')}</summary>
                     <p>{hiPassage || english}</p>
                   </details>
                 )}
