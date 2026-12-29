@@ -931,7 +931,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 }
 @media (max-width: 760px) {
   .pyqx__head { flex-direction: column; align-items: stretch; }
-  .pyqx__papers { display: grid; grid-template-columns: 1fr 1fr; }
+  .pyqx__papers { display: grid; grid-template-columns: 1fr 1fr; flex: 1; }
   .pyqx__papers button { min-width: 0; text-align: center; }
   .pyqx { grid-template-columns: 1fr; overflow: visible; }
   .pyqx__main { padding: 14px; }
@@ -2540,6 +2540,14 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
 .lang-btn:hover { border-color: var(--accent); }
 .lang-icon { flex: none; width: 32px; height: 32px; padding: 0; align-self: center; border-radius: 9px; border: 1px solid var(--line-2); background: var(--surface); color: var(--text); font: 600 15px/1 var(--hindi); cursor: pointer; }
 .lang-icon:hover { border-color: var(--accent); }
+/* Prelims questions in Hindi */
+.qcard [lang="hi"], .qcard__nohi { font-family: var(--hindi); letter-spacing: 0; }
+.qcard__stem[lang="hi"], .qcard__opts[lang="hi"], .passage[lang="hi"] { line-height: 1.75; }
+.qcard__nohi { margin: 0 0 8px; color: var(--text-3); font-size: 13px; }
+.qcard__lang { width: 30px; height: 30px; margin-left: auto; margin-block: -4px; }
+.qcard__lang + .qcard__bmk { margin-left: 0; }
+.pyq__title-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.pyqx__tools { display: flex; align-items: center; gap: 10px; }
 .syllabus__papers { display: grid; gap: 10px; }
 .syllabus__paper { border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg-2); }
 .syllabus__paper summary { cursor: pointer; padding: 12px 16px; font-weight: 650; }
