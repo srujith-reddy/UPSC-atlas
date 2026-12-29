@@ -506,7 +506,7 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
       if (l !== material.uniforms.uLift.value) { material.uniforms.uLift.value = l; dirty = true }
       if (settled !== tiles.arrived && now - settledAt > 300) { settled = tiles.arrived; settledAt = now; raise.settle(); dirty = true }
     }
-    if (!dirty && !pending && sharp === full) return
+    if (!dirty && !pending && sharp === full) { if (said !== `${pending} ${tiles.whole}`) tell(); return } // the last word, that all has arrived, is never left unsaid
     if (dirty || now - told > 250) pending = tiles.update(camera, H, ex, 1, flight && flight.t < 0.9 ? aheadOf(flight) : null)
     const moving = now - movedAt < 260, ratio = moving ? quick : full
     if (ratio !== sharp) { sharp = ratio; renderer.setPixelRatio(sharp); dirty = true }
@@ -516,7 +516,7 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
       if (now - lastNames > 140) { chooseNames(); lastNames = now } else later()
       renderer.render(scene, camera)
       for (const m of shown) m.y = heightOf(m)
-      models.draw(renderer, camera, shown, chosen, TALL, W, H, rest, TALL * (0.68 - 0.22 * THREE.MathUtils.smoothstep(rest.length, 60, 260))) // smaller where many crowd the view
+      if (tiles.whole) models.draw(renderer, camera, shown, chosen, TALL, W, H, rest, TALL * (0.68 - 0.22 * THREE.MathUtils.smoothstep(rest.length, 60, 260))) // smaller where many crowd the view
       placeNames()
       // a slow device moves with a softer picture rather than a jerky one
       if (moving && ++frames > 20) slow = slow * 0.95 + (real > 0.0215 && real < 0.4 ? 0.05 : 0)
@@ -526,9 +526,11 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
   }
   let laterId = 0
   const later = () => { clearTimeout(laterId); laterId = setTimeout(() => { dirty = true }, 150) }
+  let said = ''
   function tell() {
+    said = `${pending} ${tiles.whole}`
     const c = centre(), wx = xToWx(c.x), wy = zToWy(c.z), g = tiles.ground(eye.x, eye.z)
-    onLoading?.({ pending, arrived: tiles.arrived })
+    onLoading?.({ pending, whole: tiles.whole })
     onView?.({ lat: wyToLat(wy), lon: wxToLon(wx), ground: Math.round((c.y / ex / stretch(c.z)) * 1000), above: (eye.y - g * ex) / stretch(eye.z), yaw: eye.yaw, pitch: eye.pitch, flying: !!flight })
   }
 

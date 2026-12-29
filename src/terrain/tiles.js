@@ -1,6 +1,6 @@
 import * as THREE from 'three'
 import { BOX, C, OX, OY, stretch, xToWx, zToWy } from './geo.js'
-import { loadDem, N } from './dem.js'
+import { fetchFile, loadDem, N, own } from './dem.js'
 import { GHOST_FRAG } from './shaders.js'
 
 // The land: a tree of square tiles. Near the eye they are small and detailed (to about 38 m, close to the detail of the heights themselves), far away large and
@@ -52,7 +52,7 @@ export function makeTiles({ scene, material, lines, small, renderer, onChange, o
   const HOSTS = ['https://elevation-tiles-prod.s3.us-east-1.amazonaws.com/terrarium/', 'https://s3.us-east-1.amazonaws.com/elevation-tiles-prod/terrarium/', 'https://s3.dualstack.us-east-1.amazonaws.com/elevation-tiles-prod/terrarium/']
   const dem = (z, x, y, t) => {
     const first = (x + y) % 2, urls = [first, 1 - first, 2].map((k) => `${HOSTS[k]}${z}/${x}/${y}.png`)
-    if (z <= 5) urls.unshift(`${IMAGES}dem/${z}_${x}_${y}.png`)
+    if (z <= 5) urls.unshift(...own(`${IMAGES}dem/${z}_${x}_${y}.png`).slice(0, 2))
     if (!workers.length) return loadDem(urls, z, y)
     return new Promise((ok, no) => {
       const id = nextId++, w = workers[id % workers.length]
@@ -64,6 +64,7 @@ export function makeTiles({ scene, material, lines, small, renderer, onChange, o
 
   // ---- satellite pictures
   const imageKey = (z, x, y) => { // the most detailed picture there is of this square
+    if (!have) return { key: `${z}/${x}_${y}`, z, x, y }
     for (; z >= 2; z--, x >>= 1, y >>= 1) if (have.has(`${z}/${x}_${y}`)) return { key: `${z}/${x}_${y}`, z, x, y }
     return null
   }
@@ -71,18 +72,16 @@ export function makeTiles({ scene, material, lines, small, renderer, onChange, o
     let im = images.get(at.key)
     if (!im) {
       im = { uses: 0 }
-      im.ready = new Promise((ok, no) => {
-        const lost = () => { clearTimeout(late); if (images.get(at.key) === im) images.delete(at.key); no(new Error(at.key)) }
-        const late = setTimeout(lost, 20000) // a picture that hangs is asked for again
-        new THREE.TextureLoader().load(`${IMAGES}${at.key}.webp`, (t) => {
-          clearTimeout(late)
-          t.flipY = false
-          t.colorSpace = THREE.SRGBColorSpace
-          t.anisotropy = Math.min(small ? 2 : 8, renderer.capabilities.getMaxAnisotropy())
-          im.t = t
-          ok(t)
-        }, undefined, lost)
-      })
+      im.ready = fetchFile(own(`${IMAGES}${at.key}.webp`)).then((b) => createImageBitmap(b, { premultiplyAlpha: 'none' })).then((pic) => {
+        if (stopped) { pic.close(); throw new Error('stopped') }
+        const t = new THREE.Texture(pic)
+        t.flipY = false
+        t.colorSpace = THREE.SRGBColorSpace
+        t.anisotropy = Math.min(small ? 2 : 8, renderer.capabilities.getMaxAnisotropy())
+        t.needsUpdate = true
+        return (im.t = t)
+      }).catch((e) => { if (images.get(at.key) === im) images.delete(at.key); throw e })
+      im.ready.catch(() => {})
       images.set(at.key, im)
     }
     return im
@@ -186,8 +185,8 @@ export function makeTiles({ scene, material, lines, small, renderer, onChange, o
       t.im = null
       t.stop = null
       if (t.stopped) { t.state = 'new'; t.tries--; onChange(); return } // no longer needed: out of view
-      t.state = t.tries < 3 ? 'new' : 'failed' // a tile that never comes leaves its parent on screen
-      t.after = performance.now() + 1500 * t.tries
+      t.state = t.tries < 3 || t.z === ZMIN ? 'new' : 'failed' // a tile that never comes leaves its parent on screen; the coarsest have none
+      t.after = performance.now() + 1500 * Math.min(4, t.tries)
       if (++failures === 12) onError?.()
     }
     onChange()
@@ -227,8 +226,13 @@ export function makeTiles({ scene, material, lines, small, renderer, onChange, o
   }
 
   // choose the tiles for this view; returns how many are still on their way
+  let whole = false // are the coarsest tiles all here? Until then nothing is drawn, after that no part of the land can be missing
   function update(camera, height, ex, sharp, ahead) {
-    if (!have) return 1
+    if (!have) { // the coarsest squares all have a picture and need not wait for the list
+      for (const [x, y] of roots) { const t = get(ZMIN, x, y); if (t.state === 'new' && !(t.after > performance.now())) load(t) }
+      return 1
+    }
+    whole ||= roots.every(([x, y]) => get(ZMIN, x, y).state === 'ready')
     stamp++
     const scale = height / (2 * Math.tan((camera.fov * Math.PI) / 360)), want = []
     const limit = (small ? 290 : 310) / sharp
@@ -285,10 +289,10 @@ export function makeTiles({ scene, material, lines, small, renderer, onChange, o
     // on the way to a place, its own land is fetched first; what is only passed over stays coarse
     if (ahead) walk(ahead, 1e6, ZMAX)
     for (const t of walk(camera, 0, ahead ? 8 : ZMAX)) {
-      t.mesh.visible = true
-      t.ghost.visible = !!t.edged
+      t.mesh.visible = whole
+      t.ghost.visible = whole && !!t.edged
       if (t.lit !== lines.glowVersion) glow(t) // everywhere at once
-      t.cap.visible = t.up
+      t.cap.visible = whole && t.up
       if (stale(t)) { if (performance.now() - began < (ahead ? 3 : 6)) paint(t); else late++ }
     }
 
@@ -300,7 +304,7 @@ export function makeTiles({ scene, material, lines, small, renderer, onChange, o
     if (tiles.size > keep) {
       const old = [...tiles.values()].filter((t) => t.seen < stamp && t.z > ZMIN && t.state !== 'loading').sort((a, b) => a.seen - b.seen)
       for (const t of old.slice(0, tiles.size - keep)) drop(t)
-      if (images.size > keep / 2) for (const [k, im] of images) if (im.uses <= 0 && im.t) { im.t.dispose(); images.delete(k) }
+      if (images.size > keep / 2) for (const [k, im] of images) if (im.uses <= 0 && im.t) { im.t.dispose(); im.t.image.close?.(); images.delete(k) }
     }
     return want.length + busy + late
   }
@@ -318,7 +322,7 @@ export function makeTiles({ scene, material, lines, small, renderer, onChange, o
     return 0
   }
 
-  const index = (tries) => fetch(`${IMAGES}index.json`, { signal: AbortSignal.timeout?.(8000) }).then((r) => { if (!r.ok) throw new Error('index'); return r.json() }).then((j) => {
+  const index = (tries) => fetchFile(own(`${IMAGES}index.json`)).then((b) => b.text()).then(JSON.parse).then((j) => {
     have = new Set()
     for (const z in j) for (const y in j[z]) for (const [a, b] of j[z][y]) for (let x = a; x <= b; x++) have.add(`${z}/${x}_${y}`)
     onChange()
@@ -329,11 +333,12 @@ export function makeTiles({ scene, material, lines, small, renderer, onChange, o
     update, ground,
     get late() { return late > 0 }, // some tiles still wait for their lines: draw again soon
     get arrived() { return arrived },
+    get whole() { return whole },
     dispose() {
       stopped = true
       workers.forEach((w) => w.terminate())
       for (const t of [...tiles.values()]) drop(t)
-      for (const im of images.values()) im.t?.dispose()
+      for (const im of images.values()) { im.t?.dispose(); im.t?.image.close?.() }
       none.dispose()
     },
   }

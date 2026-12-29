@@ -3,10 +3,10 @@
 export const N = 64          // squares along one side of a tile's mesh
 const S = 256
 
-// Asks for one tile. `urls` are addresses of the same file on different hosts. When one is silent for a while the next is
+// Asks for one file. `urls` are addresses of the same file on different hosts, or [address, fetch options]. When one is silent for a while the next is
 // asked as well, and the first to arrive wins: a dead connection costs seconds, not the tile. Every request has an end.
-const QUIET = 3000, LIMIT = 15000 // ms without anything arriving: ask elsewhere too; give this one up
-function fetchTile(urls, signal) {
+const QUIET = 2500, LIMIT = 15000 // ms without anything arriving: ask elsewhere too; give this one up
+export function fetchFile(urls, signal) {
   return new Promise((ok, no) => {
     const running = new Set()
     let asked = 0, quiet = 0, over = false
@@ -15,12 +15,12 @@ function fetchTile(urls, signal) {
     const listen = () => { clearTimeout(quiet); quiet = setTimeout(ask, QUIET) }
     async function ask() {
       if (over || asked >= urls.length) return
-      const url = urls[asked++], stop = new AbortController()
+      const [url, how] = [].concat(urls[asked++]), stop = new AbortController()
       let late = 0
       const alive = () => { clearTimeout(late); late = setTimeout(() => stop.abort(), LIMIT) }
       running.add(stop); alive(); listen()
       try {
-        const r = await fetch(url, { signal: stop.signal })
+        const r = await fetch(url, { ...how, signal: stop.signal })
         if (!r.ok) throw new Error(`${r.status} ${url}`)
         const parts = [], body = r.body?.getReader()
         if (!body) return end(ok, await r.blob())
@@ -29,7 +29,7 @@ function fetchTile(urls, signal) {
           if (done) break
           alive(); listen(); parts.push(value)
         }
-        end(ok, new Blob(parts, { type: 'image/png' }))
+        end(ok, new Blob(parts))
       } catch (e) {
         running.delete(stop)
         if (over) return
@@ -44,13 +44,17 @@ function fetchTile(urls, signal) {
 }
 
 export async function loadDem(urls, z, y, signal) {
-  const bmp = await createImageBitmap(await fetchTile(urls, signal), { colorSpaceConversion: 'none', premultiplyAlpha: 'none' })
+  const bmp = await createImageBitmap(await fetchFile(urls, signal), { colorSpaceConversion: 'none', premultiplyAlpha: 'none' })
   const cv = typeof OffscreenCanvas !== 'undefined' ? new OffscreenCanvas(S, S) : Object.assign(document.createElement('canvas'), { width: S, height: S })
   const ctx = cv.getContext('2d', { willReadFrequently: true })
   ctx.drawImage(bmp, 0, 0)
   bmp.close?.()
   return build(ctx.getImageData(0, 0, S, S).data, z, y)
 }
+
+// The same file on our own site three times over: a browser keeps requests without cookies on a connection of their own,
+// so when the first connection has died the second request does not wait on it.
+export const own = (url) => [url, [`${url}?again`, { credentials: 'omit' }], [`${url}?more`, { credentials: 'omit' }]]
 
 export function build(px, z, y) {
   const P = S + 2, h = new Float32Array(P * P), half = new Int16Array(S * S)
