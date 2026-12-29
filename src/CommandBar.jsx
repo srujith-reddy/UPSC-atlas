@@ -650,7 +650,7 @@ function Cube({ open, onOpen, pos, setPos }) {
     if (e.button !== 0) return
     e.currentTarget.setPointerCapture(e.pointerId)
     const at = spot(e.currentTarget)
-    drag.current = { sx: e.clientX, sy: e.clientY, ox: at.x, oy: at.y, moved: false }
+    drag.current = { sx: e.clientX, sy: e.clientY, ox: at.x, oy: at.y, moved: false, was: { pos, parked } }
   }
   const onPointerMove = (e) => {
     const d = drag.current
@@ -665,8 +665,10 @@ function Cube({ open, onOpen, pos, setPos }) {
     const d = drag.current
     drag.current = null
     if (!d) return
-    if (d.moved) setPos((p) => { localStorage.setItem(POS_KEY, JSON.stringify(p)); return p })
-    else onOpen(spot(e.currentTarget)) // the bar opens beside the cube
+    const el = e.currentTarget
+    if (!d.moved) { onOpen(spot(el)); return } // the bar opens beside the cube
+    if (Math.abs(el.offsetLeft - pos.x) > 1 || Math.abs(el.offsetTop - pos.y) > 1) { setPos(d.was.pos); setParked(d.was.parked); return } // the page holds the cube in place for now, so its own spot is kept
+    localStorage.setItem(POS_KEY, JSON.stringify(pos))
   }
   const onKeyDown = (e) => {
     // arrow keys move the cube too (accessibility); Enter / Space open the bar
@@ -684,6 +686,7 @@ function Cube({ open, onOpen, pos, setPos }) {
     <button className={`cmd-cube${open ? ' is-open' : ''}${drag.current?.moved ? ' is-dragging' : ''}${parked ? ' is-parked' : ''}`} style={{ left: pos.x, top: pos.y }}
       onPointerDown={onPointerDown} onPointerMove={onPointerMove} onPointerUp={onPointerUp} onPointerCancel={() => { drag.current = null }}
       onKeyDown={onKeyDown} onClick={(e) => { if (e.detail === 0) onOpen(spot(e.currentTarget)) }}
+      onTouchEnd={(e) => e.preventDefault()} /* no mouse press follows a tap: it would land beside the bar and close it */
       aria-label="Search and commands (Ctrl+Space). Drag to move." title="Search and commands · Ctrl+Space · drag to move">
       <svg viewBox="0 0 32 32" width="22" height="22" aria-hidden>
         <path d="M16 3 L28 9.5 L16 16 L4 9.5 Z" fill="#6ee7b7" />
