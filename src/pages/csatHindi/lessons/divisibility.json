@@ -350,5 +350,6 @@
  "Multiply the remainders, and take the last digit again.": "शेषफलों को गुणा करें, और फिर आखिरी अंक लें।",
  "On the left, take out what both numbers share. On the right, collect everything that either of them needs.": "बाईं ओर वह निकालें जो दोनों संख्याओं में साझा है। दाईं ओर वह सब इकट्ठा करें जो दोनों में से किसी एक को भी चाहिए।",
  "A useful check: HCF × LCM is always the product of the two numbers.": "एक उपयोगी जाँच: म.स.प. × ल.स.प. हमेशा दोनों संख्याओं का गुणनफल होता है।",
- "Divide both by common factors for the HCF, and carry on with what is left for the LCM.": "म.स.प. के लिए दोनों को साझा गुणनखंडों से भाग दें, और ल.स.प. के लिए जो बचे उससे आगे बढ़ें।"
+ "Divide both by common factors for the HCF, and carry on with what is left for the LCM.": "म.स.प. के लिए दोनों को साझा गुणनखंडों से भाग दें, और ल.स.प. के लिए जो बचे उससे आगे बढ़ें।",
+ "12 m": "12 मी"
 }

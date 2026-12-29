@@ -85,7 +85,7 @@ export default function CsatGuide() {
         <h2 className="cs__h2">{say('Step-by-step lessons', 'चरण-दर-चरण पाठ')}</h2>
         <p className="cs__sub">{say(
           <>{CSAT_LESSONS.length} lessons, one for each question type. Each starts from zero and ends with the hardest PYQs. Tap one to open it.</>,
-          <>{CSAT_LESSONS.length} पाठ हैं, हर प्रकार के प्रश्न के लिए एक। हर पाठ बिल्कुल शुरू से चलता है और सबसे कठिन PYQ पर खत्म होता है। खोलने के लिए किसी पाठ पर टैप करें।</>,
+          <>{CSAT_LESSONS.length} पाठ हैं, हर प्रकार के प्रश्न के लिए एक। हर पाठ बिलकुल शुरू से चलता है और सबसे कठिन PYQ पर खत्म होता है। खोलने के लिए किसी पाठ पर टैप करें।</>,
         )}</p>
         {last && <Link className="cs-m__last" to={`/prelims/csat/learn/${last[0]}`}><small>{say('Continue where you left off', 'जहाँ छोड़ा था, वहीं से आगे पढ़ें')}</small><b>{tr(last[1])} →</b></Link>}
         <LessonList cards={data.cards} />

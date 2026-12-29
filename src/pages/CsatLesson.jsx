@@ -114,7 +114,7 @@ export default function CsatLesson() {
 
       {/* ---------------------------------------------------------- level 0 */}
       <section className="cs__sec" id="level-0">
-        <h2 className="cs__h2"><span className="cs-l__lv">{say('Level 0', 'स्तर 0')}</span>{say('The basics, from zero', 'मूल बातें, बिल्कुल शुरू से')}</h2>
+        <h2 className="cs__h2"><span className="cs-l__lv">{say('Level 0', 'स्तर 0')}</span>{say('The basics, from zero', 'मूल बातें, बिलकुल शुरू से')}</h2>
         <p className="cs__sub">{say('Learn these basics first. Already know a topic? Answer its “Check yourself” question. If you get it right, skip to the next topic.', 'पहले ये मूल बातें सीखें। कोई विषय पहले से आता है? तो उसका “खुद को जाँचें” वाला प्रश्न हल करें। उत्तर सही आए तो अगले विषय पर बढ़ जाएँ।')}</p>
         <div className="cs-l__basics">
           {lesson.basics.map((b, i) => (

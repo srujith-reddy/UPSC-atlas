@@ -8,7 +8,7 @@ import { mapText } from '../src/pages/csatHindi/text.js'
 const HINDI = new URL('../src/pages/csatHindi/', import.meta.url), LESSONS = '../src/pages/csatLessons/'
 const READING = ['inference', 'assumption', 'main-idea', 'implication'] // the other lessons take their solved questions from csatSolved/hi
 const read = (file) => JSON.parse(readFileSync(new URL(file, HINDI)))
-const numbers = (s) => (s.replace(/(\d),(?=\d)/g, '$1').match(/\d+(\.\d+)?/g) ?? []).sort()
+const numbers = (s) => (s.replace(/चौथ/g, ' 4 ').replace(/पहल/g, ' 1 ').replace(/दूसर/g, ' 2 ').replace(/तीसर/g, ' 3 ').replace(/(\d),(?=\d)/g, '$1').match(/\d+(\.\d+)?/g) ?? []).sort()
 const count = (s, part) => s.split(part).length
 // the number is a word in the Hindi
 const WORDED = new Set(['All 4 results of two coins.', 'In 3D (a corner of a room): distance² = x² + y² + z².'])
@@ -18,7 +18,9 @@ let total = 0
 function check(name, dict, parts, { extra = false } = {}) {
   const seen = new Set()
   const look = (s) => {
-    if (seen.has(s) || !/[A-Za-z]{2,}/.test(s)) return s
+    if (seen.has(s)) return s
+    seen.add(s)
+    if (!/[A-Za-z]{2,}/.test(s) && !Object.hasOwn(dict, s)) return s
     seen.add(s)
     total++
     const hindi = dict[s]

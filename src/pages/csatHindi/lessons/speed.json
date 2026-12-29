@@ -203,7 +203,7 @@
  "Same direction, so look at the extra laps. A gains 2 laps every hour.": "एक ही दिशा है, इसलिए अतिरिक्त चक्कर देखें। A हर घंटे 2 चक्कर आगे निकलता है।",
  "In 2 hours A gains 4 laps. One pass for each lap gained.": "2 घंटे में A, 4 चक्कर आगे निकलता है। हर चक्कर पर एक बार पार करना।",
  "4 times": "4 बार",
- "Counting the start as a meeting, or rounding up. 3.33 laps gained means 3 passes. The 4th is not finished.": "शुरुआत को भी मिलना गिन लेना, या ऊपर की पूर्ण संख्या ले लेना। 3.33 चक्कर आगे निकलने का मतलब 3 बार पार करना है। 4था अभी पूरा नहीं हुआ।",
+ "Counting the start as a meeting, or rounding up. 3.33 laps gained means 3 passes. The 4th is not finished.": "शुरुआत को भी मिलना गिन लेना, या ऊपर की पूर्ण संख्या ले लेना। 3.33 चक्कर आगे निकलने का मतलब 3 बार पार करना है। चौथा अभी पूरा नहीं हुआ।",
  "Two people walk opposite ways round a park at 3 and 1 laps an hour. How often do they meet?": "दो लोग एक पार्क के चारों ओर विपरीत दिशाओं में, एक घंटे में 3 और 1 चक्कर लगाते हैं। वे कितनी-कितनी देर में मिलते हैं?",
  "Opposite ways, so add the laps: 4 meetings an hour.": "विपरीत दिशाएँ हैं, इसलिए चक्कर जोड़ें: एक घंटे में 4 बार मिलना।",
  "Share the hour among the 4 meetings.": "एक घंटे को 4 बार के मिलने में बाँटें।",
@@ -252,5 +252,10 @@
  "It is less than 25, because he spends more time at the slow speed.": "यह 25 से कम है, क्योंकि धीमी चाल पर ज़्यादा समय बीता।",
  "The lengths are in metres, so change the speed to metres a second.": "लंबाइयाँ मीटर में हैं, इसलिए चाल को मीटर प्रति सेकंड में बदलें।",
  "It has crossed only when its tail leaves the platform.": "ट्रेन तभी पार हुई जब उसका पिछला सिरा प्लेटफ़ॉर्म छोड़ दे।",
- "Distance ÷ speed.": "दूरी ÷ चाल।"
+ "Distance ÷ speed.": "दूरी ÷ चाल।",
+ "54 × 5/18 = 15 m/s.": "54 × 5/18 = 15 मी/से।",
+ "15 m/s": "15 मी/से",
+ "30 s": "30 सेकंड",
+ "12 s": "12 सेकंड",
+ "19 m": "19 मी"
 }
