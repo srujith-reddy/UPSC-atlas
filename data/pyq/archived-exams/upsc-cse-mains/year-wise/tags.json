@@ -1,0 +1,6573 @@
+{
+  "note": "Topic of every question, set by hand. micro: micro-theme ids from syllabus-pointers.json, closest first; the first one decides the broad theme. pointer: the question fits this syllabus pointer but none of its micro-themes; theme is then given. Empty: not on the current GS syllabus.",
+  "questions": {
+    "cse-mains-2011-gs1-01a": {
+      "micro": [
+        "GS2.01.T04"
+      ]
+    },
+    "cse-mains-2011-gs1-01b": {
+      "micro": [
+        "GS2.06.T01"
+      ]
+    },
+    "cse-mains-2011-gs1-01c": {
+      "micro": [
+        "GS2.14.T03"
+      ]
+    },
+    "cse-mains-2011-gs1-01d": {
+      "micro": [
+        "GS2.12.T01"
+      ],
+      "pointer": [
+        "GS1.07"
+      ]
+    },
+    "cse-mains-2011-gs1-02a": {
+      "micro": [
+        "GS1.03.T07"
+      ]
+    },
+    "cse-mains-2011-gs1-02b": {
+      "micro": [
+        "GS1.07.T01",
+        "GS1.03.T06"
+      ]
+    },
+    "cse-mains-2011-gs1-03a": {
+      "micro": [
+        "GS2.14.T02",
+        "GS2.11.T02"
+      ]
+    },
+    "cse-mains-2011-gs1-03b": {
+      "micro": [
+        "GS2.09.T02"
+      ]
+    },
+    "cse-mains-2011-gs1-04a": {
+      "micro": [
+        "GS3.01.T05"
+      ]
+    },
+    "cse-mains-2011-gs1-04b": {
+      "micro": [
+        "GS2.12.T02"
+      ]
+    },
+    "cse-mains-2011-gs1-04c": {
+      "micro": [
+        "GS2.06.T04"
+      ],
+      "pointer": [
+        "GS3.14"
+      ]
+    },
+    "cse-mains-2011-gs1-04d": {
+      "micro": [
+        "GS2.05.T01"
+      ]
+    },
+    "cse-mains-2011-gs1-04e": {
+      "micro": [
+        "GS2.10.T01"
+      ]
+    },
+    "cse-mains-2011-gs1-04f": {
+      "micro": [
+        "GS2.13.T01"
+      ]
+    },
+    "cse-mains-2011-gs1-05a": {
+      "micro": [
+        "GS1.11.T01",
+        "GS3.14.T09"
+      ]
+    },
+    "cse-mains-2011-gs1-05b": {
+      "micro": [
+        "GS3.19.T02"
+      ]
+    },
+    "cse-mains-2011-gs1-05c": {
+      "micro": [
+        "GS1.07.T08"
+      ]
+    },
+    "cse-mains-2011-gs1-05d": {
+      "micro": [
+        "GS2.12.T04",
+        "GS1.09.T02"
+      ]
+    },
+    "cse-mains-2011-gs1-06a": {
+      "micro": [
+        "GS1.03.T05"
+      ]
+    },
+    "cse-mains-2011-gs1-06b": {
+      "micro": [
+        "GS1.03.T05"
+      ]
+    },
+    "cse-mains-2011-gs1-06c": {
+      "micro": [
+        "GS1.03.T05"
+      ]
+    },
+    "cse-mains-2011-gs1-07a": {
+      "micro": [
+        "GS3.14.T02"
+      ]
+    },
+    "cse-mains-2011-gs1-07b": {
+      "micro": [
+        "GS3.01.T06"
+      ]
+    },
+    "cse-mains-2011-gs1-07c": {
+      "pointer": [
+        "GS3.15"
+      ],
+      "theme": "mains-hazard-vulnerability-and-risk-reduction"
+    },
+    "cse-mains-2011-gs1-07d": {
+      "micro": [
+        "GS2.06.T04",
+        "GS4.07.T08"
+      ]
+    },
+    "cse-mains-2011-gs1-07e": {
+      "micro": [
+        "GS2.09.T02"
+      ]
+    },
+    "cse-mains-2011-gs1-07f": {
+      "micro": [
+        "GS2.10.T02",
+        "GS2.11.T03"
+      ]
+    },
+    "cse-mains-2011-gs1-08a": {
+      "pointer": [
+        "GS1.01"
+      ],
+      "theme": "mains-architecture-performing-arts-and-material-heritage"
+    },
+    "cse-mains-2011-gs1-08b": {
+      "micro": [
+        "GS1.01.T06"
+      ]
+    },
+    "cse-mains-2011-gs1-08c": {
+      "pointer": [
+        "GS1.01"
+      ],
+      "theme": "mains-architecture-performing-arts-and-material-heritage"
+    },
+    "cse-mains-2011-gs1-08d": {
+      "micro": [
+        "GS1.01.T06"
+      ]
+    },
+    "cse-mains-2011-gs1-09a": {
+      "micro": [
+        "GS3.14.T06"
+      ]
+    },
+    "cse-mains-2011-gs1-09b": {},
+    "cse-mains-2011-gs1-09c": {
+      "micro": [
+        "GS3.12.T01"
+      ]
+    },
+    "cse-mains-2011-gs1-09d": {
+      "micro": [
+        "GS3.11.T01"
+      ]
+    },
+    "cse-mains-2011-gs1-09e": {
+      "micro": [
+        "GS2.15.T01",
+        "GS2.08.T04"
+      ]
+    },
+    "cse-mains-2011-gs1-10a": {},
+    "cse-mains-2011-gs1-10b": {
+      "micro": [
+        "GS1.01.T06"
+      ]
+    },
+    "cse-mains-2011-gs1-10c": {},
+    "cse-mains-2011-gs1-10d": {},
+    "cse-mains-2011-gs1-10e": {},
+    "cse-mains-2011-gs1-10f": {},
+    "cse-mains-2011-gs1-10g": {},
+    "cse-mains-2011-gs2-01a": {
+      "pointer": [
+        "GS2.18"
+      ],
+      "theme": "mains-regional-blocs-and-strategic-partnerships"
+    },
+    "cse-mains-2011-gs2-01b": {
+      "micro": [
+        "GS2.17.T02",
+        "GS2.17.T05"
+      ]
+    },
+    "cse-mains-2011-gs2-01c": {
+      "micro": [
+        "GS2.18.T06"
+      ]
+    },
+    "cse-mains-2011-gs2-02a": {
+      "micro": [
+        "GS3.11.T02"
+      ],
+      "pointer": [
+        "GS2.18"
+      ]
+    },
+    "cse-mains-2011-gs2-02b": {
+      "micro": [
+        "GS2.17.T02",
+        "GS3.17.T01"
+      ]
+    },
+    "cse-mains-2011-gs2-02c": {
+      "micro": [
+        "GS3.08.T03"
+      ]
+    },
+    "cse-mains-2011-gs2-02d": {
+      "micro": [
+        "GS2.18.T04"
+      ]
+    },
+    "cse-mains-2011-gs2-03a": {
+      "micro": [
+        "GS2.19.T02",
+        "GS2.18.T03"
+      ]
+    },
+    "cse-mains-2011-gs2-03b": {
+      "pointer": [
+        "GS2.19"
+      ],
+      "theme": "mains-foreign-policy-and-changing-world-order"
+    },
+    "cse-mains-2011-gs2-04a": {
+      "micro": [
+        "GS1.12.T06"
+      ],
+      "pointer": [
+        "GS2.19"
+      ],
+      "theme": "mains-foreign-policy-and-changing-world-order"
+    },
+    "cse-mains-2011-gs2-04b": {
+      "micro": [
+        "GS2.19.T01"
+      ]
+    },
+    "cse-mains-2011-gs2-04c": {
+      "micro": [
+        "GS2.18.T05"
+      ]
+    },
+    "cse-mains-2011-gs2-04d": {
+      "micro": [
+        "GS2.19.T02"
+      ]
+    },
+    "cse-mains-2011-gs2-04e": {},
+    "cse-mains-2011-gs2-05a": {
+      "pointer": [
+        "GS3.11"
+      ],
+      "theme": "mains-innovation-indigenous-technology-and-applications"
+    },
+    "cse-mains-2011-gs2-05b": {
+      "micro": [
+        "GS3.14.T06"
+      ]
+    },
+    "cse-mains-2011-gs2-05c": {
+      "pointer": [
+        "GS3.11"
+      ],
+      "theme": "mains-innovation-indigenous-technology-and-applications"
+    },
+    "cse-mains-2011-gs2-05d": {
+      "micro": [
+        "GS3.12.T02"
+      ]
+    },
+    "cse-mains-2011-gs2-05e": {
+      "pointer": [
+        "GS3.13"
+      ],
+      "theme": "mains-space-exploration-and-satellite-applications"
+    },
+    "cse-mains-2011-gs2-05f": {
+      "pointer": [
+        "GS3.11"
+      ],
+      "theme": "mains-innovation-indigenous-technology-and-applications"
+    },
+    "cse-mains-2011-gs2-05g": {
+      "pointer": [
+        "GS3.11"
+      ],
+      "theme": "mains-innovation-indigenous-technology-and-applications"
+    },
+    "cse-mains-2011-gs2-05h": {
+      "micro": [
+        "GS3.14.T01"
+      ]
+    },
+    "cse-mains-2011-gs2-05i": {
+      "pointer": [
+        "GS3.11"
+      ],
+      "theme": "mains-innovation-indigenous-technology-and-applications"
+    },
+    "cse-mains-2011-gs2-05j": {
+      "micro": [
+        "GS3.12.T01"
+      ]
+    },
+    "cse-mains-2011-gs2-05k": {
+      "micro": [
+        "GS3.11.T03",
+        "GS3.09.T02"
+      ]
+    },
+    "cse-mains-2011-gs2-05l": {
+      "pointer": [
+        "GS3.11"
+      ],
+      "theme": "mains-innovation-indigenous-technology-and-applications"
+    },
+    "cse-mains-2011-gs2-05m": {
+      "pointer": [
+        "GS3.11"
+      ],
+      "theme": "mains-innovation-indigenous-technology-and-applications"
+    },
+    "cse-mains-2011-gs2-05n": {
+      "pointer": [
+        "GS3.11"
+      ],
+      "theme": "mains-innovation-indigenous-technology-and-applications"
+    },
+    "cse-mains-2011-gs2-06a": {
+      "pointer": [
+        "GS2.20"
+      ],
+      "theme": "mains-multilateral-institutions-and-global-governance"
+    },
+    "cse-mains-2011-gs2-06b": {
+      "micro": [
+        "GS2.19.T02"
+      ]
+    },
+    "cse-mains-2011-gs2-06c": {
+      "micro": [
+        "GS3.19.T03"
+      ]
+    },
+    "cse-mains-2011-gs2-06d": {
+      "micro": [
+        "GS2.20.T01"
+      ]
+    },
+    "cse-mains-2011-gs2-06e": {},
+    "cse-mains-2011-gs2-07a": {
+      "micro": [
+        "GS3.13.T01"
+      ]
+    },
+    "cse-mains-2011-gs2-07b": {
+      "pointer": [
+        "GS3.11"
+      ],
+      "theme": "mains-innovation-indigenous-technology-and-applications"
+    },
+    "cse-mains-2011-gs2-07c": {
+      "pointer": [
+        "GS3.13"
+      ],
+      "theme": "mains-space-exploration-and-satellite-applications"
+    },
+    "cse-mains-2011-gs2-07d": {
+      "micro": [
+        "GS3.13.T04"
+      ]
+    },
+    "cse-mains-2011-gs2-07e": {
+      "micro": [
+        "GS3.18.T01"
+      ]
+    },
+    "cse-mains-2011-gs2-07f": {
+      "pointer": [
+        "GS3.11"
+      ],
+      "theme": "mains-innovation-indigenous-technology-and-applications"
+    },
+    "cse-mains-2011-gs2-07g": {
+      "pointer": [
+        "GS3.14"
+      ],
+      "theme": "mains-environmental-governance-and-sustainability"
+    },
+    "cse-mains-2011-gs2-07h": {
+      "micro": [
+        "GS1.12.T01"
+      ]
+    },
+    "cse-mains-2011-gs2-07i": {
+      "pointer": [
+        "GS3.11"
+      ],
+      "theme": "mains-innovation-indigenous-technology-and-applications"
+    },
+    "cse-mains-2011-gs2-07j": {
+      "pointer": [
+        "GS3.13"
+      ],
+      "theme": "mains-space-exploration-and-satellite-applications"
+    },
+    "cse-mains-2011-gs2-08a": {},
+    "cse-mains-2011-gs2-08b": {},
+    "cse-mains-2011-gs2-08c": {},
+    "cse-mains-2011-gs2-08d": {},
+    "cse-mains-2011-gs2-08e": {},
+    "cse-mains-2011-gs2-09a": {},
+    "cse-mains-2011-gs2-09b": {},
+    "cse-mains-2011-gs2-09c": {},
+    "cse-mains-2011-gs2-09d": {},
+    "cse-mains-2011-gs2-10a": {},
+    "cse-mains-2011-gs2-10b": {},
+    "cse-mains-2011-gs2-10c": {},
+    "cse-mains-2011-gs2-10d": {},
+    "cse-mains-2012-gs1-01a": {
+      "micro": [
+        "GS3.12.T02"
+      ]
+    },
+    "cse-mains-2012-gs1-01b": {
+      "micro": [
+        "GS3.02.T03"
+      ]
+    },
+    "cse-mains-2012-gs1-01c": {
+      "micro": [
+        "GS1.12.T07"
+      ]
+    },
+    "cse-mains-2012-gs1-01d": {
+      "pointer": [
+        "GS3.14"
+      ],
+      "theme": "mains-environmental-governance-and-sustainability"
+    },
+    "cse-mains-2012-gs1-01e": {
+      "pointer": [
+        "GS1.03"
+      ],
+      "theme": "mains-nationalism-resistance-and-freedom-movements"
+    },
+    "cse-mains-2012-gs1-01f": {
+      "micro": [
+        "GS3.14.T02"
+      ]
+    },
+    "cse-mains-2012-gs1-02a": {
+      "micro": [
+        "GS2.13.T01"
+      ]
+    },
+    "cse-mains-2012-gs1-02b": {
+      "micro": [
+        "GS2.12.T01"
+      ]
+    },
+    "cse-mains-2012-gs1-02c": {
+      "micro": [
+        "GS3.01.T04"
+      ]
+    },
+    "cse-mains-2012-gs1-02d": {
+      "micro": [
+        "GS1.01.T05",
+        "GS1.01.T04"
+      ]
+    },
+    "cse-mains-2012-gs1-02e": {
+      "micro": [
+        "GS2.09.T03"
+      ]
+    },
+    "cse-mains-2012-gs1-02f": {
+      "micro": [
+        "GS2.13.T01",
+        "GS3.11.T01"
+      ]
+    },
+    "cse-mains-2012-gs1-02g": {
+      "micro": [
+        "GS3.09.T02"
+      ]
+    },
+    "cse-mains-2012-gs1-02h": {
+      "pointer": [
+        "GS3.11"
+      ],
+      "theme": "mains-innovation-indigenous-technology-and-applications"
+    },
+    "cse-mains-2012-gs1-03a": {
+      "micro": [
+        "GS2.03.T03",
+        "GS2.06.T04"
+      ]
+    },
+    "cse-mains-2012-gs1-03b": {
+      "micro": [
+        "GS3.08.T02"
+      ]
+    },
+    "cse-mains-2012-gs1-03c": {
+      "pointer": [
+        "GS3.12"
+      ],
+      "theme": "mains-innovation-indigenous-technology-and-applications"
+    },
+    "cse-mains-2012-gs1-03d": {
+      "micro": [
+        "GS2.01.T03"
+      ]
+    },
+    "cse-mains-2012-gs1-03e": {
+      "micro": [
+        "GS2.15.T04"
+      ]
+    },
+    "cse-mains-2012-gs1-03f": {
+      "micro": [
+        "GS2.12.T03"
+      ]
+    },
+    "cse-mains-2012-gs1-03g": {
+      "pointer": [
+        "GS2.13"
+      ],
+      "theme": "mains-education-skills-and-human-development"
+    },
+    "cse-mains-2012-gs1-03h": {
+      "micro": [
+        "GS1.01.T06"
+      ]
+    },
+    "cse-mains-2012-gs1-03i": {
+      "pointer": [
+        "GS1.01"
+      ],
+      "theme": "mains-religion-literature-and-cultural-exchange"
+    },
+    "cse-mains-2012-gs1-03j": {
+      "pointer": [
+        "GS1.01"
+      ],
+      "theme": "mains-architecture-performing-arts-and-material-heritage"
+    },
+    "cse-mains-2012-gs1-03k": {},
+    "cse-mains-2012-gs1-04a": {
+      "micro": [
+        "GS1.03.T02"
+      ]
+    },
+    "cse-mains-2012-gs1-04b": {
+      "micro": [
+        "GS1.01.T06"
+      ]
+    },
+    "cse-mains-2012-gs1-04c": {
+      "micro": [
+        "GS2.06.T01"
+      ]
+    },
+    "cse-mains-2012-gs1-04d": {
+      "micro": [
+        "GS3.13.T01"
+      ]
+    },
+    "cse-mains-2012-gs1-04e": {
+      "pointer": [
+        "GS2.14"
+      ],
+      "theme": "mains-poverty-hunger-and-social-protection"
+    },
+    "cse-mains-2012-gs1-05a": {},
+    "cse-mains-2012-gs1-05b": {},
+    "cse-mains-2012-gs1-05c": {},
+    "cse-mains-2012-gs1-05d": {},
+    "cse-mains-2012-gs1-05e": {},
+    "cse-mains-2012-gs2-01a": {
+      "micro": [
+        "GS2.17.T02"
+      ]
+    },
+    "cse-mains-2012-gs2-01b": {
+      "micro": [
+        "GS3.12.T02"
+      ]
+    },
+    "cse-mains-2012-gs2-01c": {
+      "micro": [
+        "GS2.17.T04"
+      ]
+    },
+    "cse-mains-2012-gs2-01d": {
+      "micro": [
+        "GS3.13.T07",
+        "GS3.05.T05"
+      ]
+    },
+    "cse-mains-2012-gs2-01e": {
+      "micro": [
+        "GS2.17.T01",
+        "GS1.11.T01"
+      ]
+    },
+    "cse-mains-2012-gs2-02a": {
+      "micro": [
+        "GS2.19.T04"
+      ]
+    },
+    "cse-mains-2012-gs2-02b": {
+      "pointer": [
+        "GS1.11"
+      ],
+      "theme": "mains-resources-minerals-and-energy-geography"
+    },
+    "cse-mains-2012-gs2-02c": {
+      "micro": [
+        "GS2.19.T01"
+      ]
+    },
+    "cse-mains-2012-gs2-02d": {
+      "micro": [
+        "GS3.14.T01"
+      ]
+    },
+    "cse-mains-2012-gs2-02e": {
+      "micro": [
+        "GS2.20.T01"
+      ]
+    },
+    "cse-mains-2012-gs2-02f": {
+      "micro": [
+        "GS2.19.T03"
+      ]
+    },
+    "cse-mains-2012-gs2-03a": {
+      "micro": [
+        "GS3.11.T01"
+      ]
+    },
+    "cse-mains-2012-gs2-03b": {
+      "micro": [
+        "GS3.08.T01"
+      ]
+    },
+    "cse-mains-2012-gs2-03c": {
+      "pointer": [
+        "GS3.11"
+      ],
+      "theme": "mains-innovation-indigenous-technology-and-applications"
+    },
+    "cse-mains-2012-gs2-03d": {
+      "micro": [
+        "GS2.18.T07"
+      ]
+    },
+    "cse-mains-2012-gs2-03e": {
+      "micro": [
+        "GS3.13.T01"
+      ]
+    },
+    "cse-mains-2012-gs2-03f": {
+      "micro": [
+        "GS2.19.T03",
+        "GS2.18.T03"
+      ]
+    },
+    "cse-mains-2012-gs2-03g": {
+      "pointer": [
+        "GS3.04"
+      ],
+      "theme": "mains-cropping-systems-farm-productivity-and-irrigation"
+    },
+    "cse-mains-2012-gs2-04a": {
+      "pointer": [
+        "GS3.11"
+      ],
+      "theme": "mains-innovation-indigenous-technology-and-applications"
+    },
+    "cse-mains-2012-gs2-04b": {
+      "micro": [
+        "GS2.18.T07"
+      ]
+    },
+    "cse-mains-2012-gs2-04c": {
+      "micro": [
+        "GS3.11.T01"
+      ]
+    },
+    "cse-mains-2012-gs2-04d": {
+      "micro": [
+        "GS2.17.T02"
+      ]
+    },
+    "cse-mains-2012-gs2-04e": {
+      "pointer": [
+        "GS3.14"
+      ],
+      "theme": "mains-environmental-governance-and-sustainability"
+    },
+    "cse-mains-2012-gs2-04f": {
+      "micro": [
+        "GS3.14.T08"
+      ]
+    },
+    "cse-mains-2012-gs2-05a": {},
+    "cse-mains-2012-gs2-05b": {},
+    "cse-mains-2012-gs2-05c": {},
+    "cse-mains-2012-gs2-06a": {},
+    "cse-mains-2012-gs2-06b": {},
+    "cse-mains-2012-gs2-06c": {},
+    "cse-mains-2013-gs1-01": {
+      "micro": [
+        "GS1.01.T09"
+      ]
+    },
+    "cse-mains-2013-gs1-02": {
+      "micro": [
+        "GS1.01.T06",
+        "GS1.01.T01"
+      ]
+    },
+    "cse-mains-2013-gs1-03": {
+      "micro": [
+        "GS1.03.T06"
+      ]
+    },
+    "cse-mains-2013-gs1-04": {
+      "pointer": [
+        "GS1.03"
+      ],
+      "theme": "mains-nationalism-resistance-and-freedom-movements"
+    },
+    "cse-mains-2013-gs1-05": {
+      "micro": [
+        "GS1.02.T02"
+      ]
+    },
+    "cse-mains-2013-gs1-06": {
+      "micro": [
+        "GS3.07.T02"
+      ]
+    },
+    "cse-mains-2013-gs1-07": {
+      "micro": [
+        "GS1.04.T03"
+      ]
+    },
+    "cse-mains-2013-gs1-08": {
+      "micro": [
+        "GS1.04.T03"
+      ]
+    },
+    "cse-mains-2013-gs1-09": {
+      "micro": [
+        "GS1.04.T03",
+        "GS2.17.T01"
+      ]
+    },
+    "cse-mains-2013-gs1-10": {
+      "micro": [
+        "GS1.04.T03",
+        "GS2.17.T03"
+      ]
+    },
+    "cse-mains-2013-gs1-11": {
+      "micro": [
+        "GS1.05.T01"
+      ]
+    },
+    "cse-mains-2013-gs1-12": {
+      "micro": [
+        "GS1.05.T04"
+      ]
+    },
+    "cse-mains-2013-gs1-13": {
+      "micro": [
+        "GS1.05.T02"
+      ]
+    },
+    "cse-mains-2013-gs1-14": {
+      "pointer": [
+        "GS1.05"
+      ],
+      "theme": "mains-imperialism-wars-and-decolonisation"
+    },
+    "cse-mains-2013-gs1-15": {
+      "micro": [
+        "GS1.07.T07"
+      ]
+    },
+    "cse-mains-2013-gs1-16": {
+      "micro": [
+        "GS1.07.T01"
+      ]
+    },
+    "cse-mains-2013-gs1-17": {
+      "micro": [
+        "GS1.07.T04",
+        "GS1.08.T01"
+      ]
+    },
+    "cse-mains-2013-gs1-18": {
+      "micro": [
+        "GS1.09.T04"
+      ]
+    },
+    "cse-mains-2013-gs1-19": {
+      "micro": [
+        "GS1.10.T01",
+        "GS1.12.T04"
+      ]
+    },
+    "cse-mains-2013-gs1-20": {
+      "micro": [
+        "GS1.10.T02"
+      ]
+    },
+    "cse-mains-2013-gs1-21": {
+      "micro": [
+        "GS1.10.T02",
+        "GS1.12.T07"
+      ]
+    },
+    "cse-mains-2013-gs1-22": {
+      "micro": [
+        "GS1.12.T05",
+        "GS1.12.T06"
+      ]
+    },
+    "cse-mains-2013-gs1-23": {
+      "micro": [
+        "GS1.11.T05"
+      ]
+    },
+    "cse-mains-2013-gs1-24": {
+      "micro": [
+        "GS1.11.T03"
+      ]
+    },
+    "cse-mains-2013-gs1-25": {
+      "micro": [
+        "GS1.11.T03"
+      ]
+    },
+    "cse-mains-2013-gs2-01": {
+      "micro": [
+        "GS2.05.T04",
+        "GS2.05.T06"
+      ]
+    },
+    "cse-mains-2013-gs2-02": {
+      "micro": [
+        "GS2.01.T03",
+        "GS3.18.T02"
+      ]
+    },
+    "cse-mains-2013-gs2-03": {
+      "micro": [
+        "GS2.02.T01"
+      ]
+    },
+    "cse-mains-2013-gs2-04": {
+      "micro": [
+        "GS2.01.T05",
+        "GS2.03.T01"
+      ]
+    },
+    "cse-mains-2013-gs2-05": {
+      "micro": [
+        "GS1.04.T02"
+      ],
+      "pointer": [
+        "GS2.02"
+      ],
+      "theme": "mains-federal-balance-and-intergovernmental-relations"
+    },
+    "cse-mains-2013-gs2-06": {
+      "micro": [
+        "GS2.02.T01"
+      ]
+    },
+    "cse-mains-2013-gs2-07": {
+      "micro": [
+        "GS2.02.T07",
+        "GS2.08.T02"
+      ]
+    },
+    "cse-mains-2013-gs2-08": {
+      "micro": [
+        "GS2.09.T02"
+      ]
+    },
+    "cse-mains-2013-gs2-09": {
+      "micro": [
+        "GS2.14.T03",
+        "GS2.13.T03"
+      ]
+    },
+    "cse-mains-2013-gs2-10": {
+      "micro": [
+        "GS2.06.T05"
+      ]
+    },
+    "cse-mains-2013-gs2-11": {
+      "micro": [
+        "GS2.11.T02",
+        "GS3.02.T01"
+      ]
+    },
+    "cse-mains-2013-gs2-12": {
+      "micro": [
+        "GS2.10.T01",
+        "GS2.02.T03"
+      ]
+    },
+    "cse-mains-2013-gs2-13": {
+      "micro": [
+        "GS2.10.T01",
+        "GS2.15.T01"
+      ]
+    },
+    "cse-mains-2013-gs2-14": {
+      "micro": [
+        "GS2.10.T01"
+      ]
+    },
+    "cse-mains-2013-gs2-15": {
+      "micro": [
+        "GS2.13.T01"
+      ]
+    },
+    "cse-mains-2013-gs2-16": {
+      "micro": [
+        "GS2.15.T03"
+      ]
+    },
+    "cse-mains-2013-gs2-17": {
+      "micro": [
+        "GS2.16.T03",
+        "GS4.07.T08"
+      ]
+    },
+    "cse-mains-2013-gs2-18": {
+      "micro": [
+        "GS2.19.T02"
+      ]
+    },
+    "cse-mains-2013-gs2-19": {
+      "micro": [
+        "GS2.17.T02",
+        "GS2.17.T05"
+      ]
+    },
+    "cse-mains-2013-gs2-20": {
+      "micro": [
+        "GS2.18.T05"
+      ]
+    },
+    "cse-mains-2013-gs2-21": {
+      "micro": [
+        "GS2.17.T03"
+      ]
+    },
+    "cse-mains-2013-gs2-22": {
+      "micro": [
+        "GS2.17.T05"
+      ]
+    },
+    "cse-mains-2013-gs2-23": {
+      "micro": [
+        "GS2.17.T05"
+      ]
+    },
+    "cse-mains-2013-gs2-24": {
+      "pointer": [
+        "GS2.17"
+      ],
+      "theme": "mains-neighbourhood-and-cross-border-relations"
+    },
+    "cse-mains-2013-gs2-25": {
+      "micro": [
+        "GS2.20.T02"
+      ]
+    },
+    "cse-mains-2013-gs3-01": {
+      "micro": [
+        "GS4.06.T07"
+      ],
+      "pointer": [
+        "GS3.02"
+      ],
+      "theme": "mains-employment-and-inclusive-growth"
+    },
+    "cse-mains-2013-gs3-02": {
+      "micro": [
+        "GS3.03.T03"
+      ]
+    },
+    "cse-mains-2013-gs3-03": {
+      "micro": [
+        "GS3.03.T01",
+        "GS3.03.T02"
+      ]
+    },
+    "cse-mains-2013-gs3-04": {
+      "micro": [
+        "GS3.05.T05",
+        "GS2.14.T03"
+      ]
+    },
+    "cse-mains-2013-gs3-05": {
+      "micro": [
+        "GS3.05.T01"
+      ]
+    },
+    "cse-mains-2013-gs3-06": {
+      "micro": [
+        "GS3.05.T07",
+        "GS3.06.T01"
+      ]
+    },
+    "cse-mains-2013-gs3-07": {
+      "micro": [
+        "GS3.08.T01"
+      ]
+    },
+    "cse-mains-2013-gs3-08": {
+      "micro": [
+        "GS3.07.T02"
+      ]
+    },
+    "cse-mains-2013-gs3-09": {
+      "micro": [
+        "GS3.08.T04",
+        "GS3.06.T03"
+      ]
+    },
+    "cse-mains-2013-gs3-10": {
+      "micro": [
+        "GS3.03.T01"
+      ]
+    },
+    "cse-mains-2013-gs3-11": {
+      "micro": [
+        "GS3.09.T02"
+      ]
+    },
+    "cse-mains-2013-gs3-12": {
+      "micro": [
+        "GS3.10.T01"
+      ]
+    },
+    "cse-mains-2013-gs3-13": {
+      "micro": [
+        "GS3.13.T08"
+      ]
+    },
+    "cse-mains-2013-gs3-14": {
+      "micro": [
+        "GS3.11.T01"
+      ]
+    },
+    "cse-mains-2013-gs3-15": {
+      "pointer": [
+        "GS3.11"
+      ],
+      "theme": "mains-innovation-indigenous-technology-and-applications"
+    },
+    "cse-mains-2013-gs3-16": {
+      "pointer": [
+        "GS3.11"
+      ],
+      "theme": "mains-innovation-indigenous-technology-and-applications"
+    },
+    "cse-mains-2013-gs3-17": {
+      "micro": [
+        "GS3.09.T01"
+      ],
+      "pointer": [
+        "GS3.11"
+      ],
+      "theme": "mains-innovation-indigenous-technology-and-applications"
+    },
+    "cse-mains-2013-gs3-18": {
+      "pointer": [
+        "GS3.15"
+      ],
+      "theme": "mains-hazard-vulnerability-and-risk-reduction"
+    },
+    "cse-mains-2013-gs3-19": {
+      "micro": [
+        "GS3.14.T02",
+        "GS1.11.T02"
+      ]
+    },
+    "cse-mains-2013-gs3-20": {
+      "micro": [
+        "GS3.14.T05",
+        "GS3.14.T06"
+      ]
+    },
+    "cse-mains-2013-gs3-21": {
+      "micro": [
+        "GS3.18.T04"
+      ]
+    },
+    "cse-mains-2013-gs3-22": {
+      "micro": [
+        "GS3.18.T02"
+      ]
+    },
+    "cse-mains-2013-gs3-23": {
+      "micro": [
+        "GS3.18.T01"
+      ]
+    },
+    "cse-mains-2013-gs3-24": {
+      "micro": [
+        "GS3.16.T01",
+        "GS2.12.T04"
+      ]
+    },
+    "cse-mains-2013-gs3-25": {
+      "micro": [
+        "GS3.19.T01"
+      ]
+    },
+    "cse-mains-2013-gs4-01": {
+      "micro": [
+        "GS4.01.T01"
+      ]
+    },
+    "cse-mains-2013-gs4-02": {
+      "micro": [
+        "GS4.03.T01",
+        "GS4.03.T04"
+      ],
+      "pointer": [
+        "GS4.03"
+      ],
+      "theme": "mains-integrity-and-foundational-service-values"
+    },
+    "cse-mains-2013-gs4-03": {
+      "micro": [
+        "GS4.01.T01"
+      ]
+    },
+    "cse-mains-2013-gs4-04": {
+      "micro": [
+        "GS4.04.T01",
+        "GS4.04.T02"
+      ]
+    },
+    "cse-mains-2013-gs4-05": {
+      "micro": [
+        "GS4.06.T02"
+      ]
+    },
+    "cse-mains-2013-gs4-06": {
+      "micro": [
+        "GS4.05.T03",
+        "GS4.05.T01",
+        "GS4.05.T02"
+      ]
+    },
+    "cse-mains-2013-gs4-07": {
+      "micro": [
+        "GS4.01.T03"
+      ]
+    },
+    "cse-mains-2013-gs4-08": {
+      "micro": [
+        "GS4.01.T03"
+      ]
+    },
+    "cse-mains-2013-gs4-09": {
+      "micro": [
+        "GS4.08.T02",
+        "GS4.07.T02"
+      ]
+    },
+    "cse-mains-2013-gs4-10": {
+      "micro": [
+        "GS4.08.T02"
+      ]
+    },
+    "cse-mains-2013-gs4-11": {
+      "micro": [
+        "GS4.08.T07",
+        "GS2.12.T01"
+      ]
+    },
+    "cse-mains-2013-gs4-12": {
+      "micro": [
+        "GS4.08.T01",
+        "GS4.06.T01"
+      ]
+    },
+    "cse-mains-2013-gs4-13": {
+      "micro": [
+        "GS4.08.T02",
+        "GS4.06.T01"
+      ]
+    },
+    "cse-mains-2013-gs4-14": {
+      "micro": [
+        "GS4.08.T03"
+      ]
+    },
+    "cse-mains-2014-gs1-01": {
+      "micro": [
+        "GS1.01.T10"
+      ]
+    },
+    "cse-mains-2014-gs1-02": {
+      "micro": [
+        "GS1.01.T04"
+      ]
+    },
+    "cse-mains-2014-gs1-03": {
+      "pointer": [
+        "GS1.01"
+      ],
+      "theme": "mains-early-indian-societies-and-historical-sources"
+    },
+    "cse-mains-2014-gs1-04": {
+      "micro": [
+        "GS1.02.T01"
+      ]
+    },
+    "cse-mains-2014-gs1-05": {
+      "micro": [
+        "GS1.01.T07"
+      ]
+    },
+    "cse-mains-2014-gs1-06": {
+      "micro": [
+        "GS1.02.T03"
+      ]
+    },
+    "cse-mains-2014-gs1-07": {
+      "micro": [
+        "GS1.03.T07"
+      ]
+    },
+    "cse-mains-2014-gs1-08": {
+      "pointer": [
+        "GS1.03"
+      ],
+      "theme": "mains-nationalism-resistance-and-freedom-movements"
+    },
+    "cse-mains-2014-gs1-09": {
+      "micro": [
+        "GS1.05.T06"
+      ]
+    },
+    "cse-mains-2014-gs1-10": {
+      "micro": [
+        "GS1.04.T03",
+        "GS1.05.T03"
+      ]
+    },
+    "cse-mains-2014-gs1-11": {
+      "micro": [
+        "GS1.07.T02"
+      ]
+    },
+    "cse-mains-2014-gs1-12": {
+      "pointer": [
+        "GS1.07"
+      ],
+      "theme": "mains-gender-family-and-changing-social-roles"
+    },
+    "cse-mains-2014-gs1-13": {
+      "micro": [
+        "GS1.06.T03"
+      ]
+    },
+    "cse-mains-2014-gs1-14": {
+      "micro": [
+        "GS1.07.T02",
+        "GS3.02.T04"
+      ]
+    },
+    "cse-mains-2014-gs1-15": {
+      "micro": [
+        "GS1.09.T05"
+      ]
+    },
+    "cse-mains-2014-gs1-16": {
+      "micro": [
+        "GS1.10.T04"
+      ]
+    },
+    "cse-mains-2014-gs1-17": {
+      "micro": [
+        "GS1.12.T01",
+        "GS1.12.T02"
+      ]
+    },
+    "cse-mains-2014-gs1-18": {
+      "micro": [
+        "GS1.12.T01",
+        "GS1.12.T02"
+      ]
+    },
+    "cse-mains-2014-gs1-19": {
+      "micro": [
+        "GS1.12.T04"
+      ]
+    },
+    "cse-mains-2014-gs1-20": {
+      "micro": [
+        "GS1.12.T06",
+        "GS3.14.T09"
+      ]
+    },
+    "cse-mains-2014-gs1-21": {
+      "micro": [
+        "GS1.11.T04"
+      ]
+    },
+    "cse-mains-2014-gs1-22": {
+      "micro": [
+        "GS3.05.T06",
+        "GS1.11.T04"
+      ]
+    },
+    "cse-mains-2014-gs1-23": {
+      "micro": [
+        "GS1.11.T05"
+      ]
+    },
+    "cse-mains-2014-gs1-24": {
+      "micro": [
+        "GS1.11.T02",
+        "GS1.11.T03"
+      ]
+    },
+    "cse-mains-2014-gs1-25": {
+      "micro": [
+        "GS2.18.T04"
+      ]
+    },
+    "cse-mains-2014-gs2-01": {
+      "micro": [
+        "GS2.03.T01",
+        "GS2.01.T05"
+      ]
+    },
+    "cse-mains-2014-gs2-02": {
+      "micro": [
+        "GS2.02.T01"
+      ]
+    },
+    "cse-mains-2014-gs2-03": {
+      "micro": [
+        "GS2.05.T03"
+      ]
+    },
+    "cse-mains-2014-gs2-04": {
+      "micro": [
+        "GS2.01.T03"
+      ]
+    },
+    "cse-mains-2014-gs2-05": {
+      "micro": [
+        "GS2.06.T01"
+      ]
+    },
+    "cse-mains-2014-gs2-06": {
+      "micro": [
+        "GS2.06.T02"
+      ]
+    },
+    "cse-mains-2014-gs2-07": {
+      "micro": [
+        "GS3.08.T04"
+      ]
+    },
+    "cse-mains-2014-gs2-08": {
+      "micro": [
+        "GS2.09.T02",
+        "GS3.09.T03"
+      ]
+    },
+    "cse-mains-2014-gs2-09": {
+      "micro": [
+        "GS2.09.T01"
+      ]
+    },
+    "cse-mains-2014-gs2-10": {
+      "micro": [
+        "GS2.11.T02",
+        "GS2.11.T03"
+      ]
+    },
+    "cse-mains-2014-gs2-11": {
+      "micro": [
+        "GS2.10.T01",
+        "GS2.12.T04"
+      ]
+    },
+    "cse-mains-2014-gs2-12": {
+      "micro": [
+        "GS2.10.T01"
+      ]
+    },
+    "cse-mains-2014-gs2-13": {
+      "micro": [
+        "GS2.13.T04"
+      ]
+    },
+    "cse-mains-2014-gs2-14": {
+      "micro": [
+        "GS2.16.T02"
+      ]
+    },
+    "cse-mains-2014-gs2-15": {
+      "micro": [
+        "GS2.15.T01"
+      ]
+    },
+    "cse-mains-2014-gs2-16": {
+      "micro": [
+        "GS2.17.T02"
+      ]
+    },
+    "cse-mains-2014-gs2-17": {
+      "micro": [
+        "GS2.20.T03",
+        "GS2.19.T03"
+      ]
+    },
+    "cse-mains-2014-gs2-18": {
+      "micro": [
+        "GS2.11.T04",
+        "GS2.20.T02"
+      ]
+    },
+    "cse-mains-2014-gs2-19": {
+      "micro": [
+        "GS2.20.T02"
+      ]
+    },
+    "cse-mains-2014-gs2-20": {
+      "micro": [
+        "GS2.20.T03",
+        "GS3.05.T05"
+      ]
+    },
+    "cse-mains-2014-gs3-01": {
+      "micro": [
+        "GS3.08.T02",
+        "GS1.11.T06"
+      ]
+    },
+    "cse-mains-2014-gs3-02": {
+      "micro": [
+        "GS3.01.T03",
+        "GS2.13.T05"
+      ]
+    },
+    "cse-mains-2014-gs3-03": {
+      "micro": [
+        "GS3.04.T05",
+        "GS3.01.T06"
+      ]
+    },
+    "cse-mains-2014-gs3-04": {
+      "micro": [
+        "GS3.01.T05"
+      ]
+    },
+    "cse-mains-2014-gs3-05": {
+      "pointer": [
+        "GS3.07"
+      ],
+      "theme": "mains-agrarian-structure-and-land-reforms"
+    },
+    "cse-mains-2014-gs3-06": {
+      "micro": [
+        "GS3.02.T02"
+      ]
+    },
+    "cse-mains-2014-gs3-07": {
+      "micro": [
+        "GS3.10.T01",
+        "GS3.10.T03"
+      ]
+    },
+    "cse-mains-2014-gs3-08": {
+      "micro": [
+        "GS1.07.T08"
+      ]
+    },
+    "cse-mains-2014-gs3-09": {
+      "micro": [
+        "GS3.12.T01",
+        "GS3.08.T04"
+      ]
+    },
+    "cse-mains-2014-gs3-10": {
+      "micro": [
+        "GS3.12.T02"
+      ]
+    },
+    "cse-mains-2014-gs3-11": {
+      "micro": [
+        "GS3.11.T01"
+      ]
+    },
+    "cse-mains-2014-gs3-12": {
+      "micro": [
+        "GS3.13.T08"
+      ]
+    },
+    "cse-mains-2014-gs3-13": {
+      "micro": [
+        "GS3.14.T08"
+      ]
+    },
+    "cse-mains-2014-gs3-14": {
+      "micro": [
+        "GS3.15.T02",
+        "GS1.10.T04"
+      ]
+    },
+    "cse-mains-2014-gs3-15": {
+      "micro": [
+        "GS3.14.T07",
+        "GS3.14.T04"
+      ]
+    },
+    "cse-mains-2014-gs3-16": {
+      "micro": [
+        "GS3.17.T02"
+      ]
+    },
+    "cse-mains-2014-gs3-17": {
+      "pointer": [
+        "GS3.17"
+      ],
+      "theme": "mains-national-security-borders-and-security-forces"
+    },
+    "cse-mains-2014-gs3-18": {
+      "micro": [
+        "GS3.19.T01"
+      ]
+    },
+    "cse-mains-2014-gs3-19": {
+      "micro": [
+        "GS3.19.T02"
+      ]
+    },
+    "cse-mains-2014-gs3-20": {
+      "micro": [
+        "GS3.17.T03",
+        "GS2.17.T01"
+      ]
+    },
+    "cse-mains-2014-gs4-01": {
+      "micro": [
+        "GS4.01.T01"
+      ]
+    },
+    "cse-mains-2014-gs4-02": {
+      "micro": [
+        "GS4.01.T03"
+      ],
+      "pointer": [
+        "GS4.07"
+      ],
+      "theme": "mains-probity-corruption-and-public-trust"
+    },
+    "cse-mains-2014-gs4-03": {
+      "micro": [
+        "GS4.03.T01",
+        "GS4.01.T02"
+      ]
+    },
+    "cse-mains-2014-gs4-04": {
+      "micro": [
+        "GS4.01.T04",
+        "GS4.06.T03"
+      ]
+    },
+    "cse-mains-2014-gs4-05": {
+      "micro": [
+        "GS4.07.T08"
+      ]
+    },
+    "cse-mains-2014-gs4-06": {
+      "micro": [
+        "GS4.02.T01",
+        "GS4.02.T03"
+      ]
+    },
+    "cse-mains-2014-gs4-07": {
+      "micro": [
+        "GS4.06.T03"
+      ]
+    },
+    "cse-mains-2014-gs4-08": {
+      "micro": [
+        "GS2.12.T01"
+      ]
+    },
+    "cse-mains-2014-gs4-09": {
+      "micro": [
+        "GS4.08.T05"
+      ]
+    },
+    "cse-mains-2014-gs4-10": {
+      "micro": [
+        "GS4.08.T02",
+        "GS4.07.T08"
+      ]
+    },
+    "cse-mains-2014-gs4-11": {
+      "micro": [
+        "GS4.08.T02",
+        "GS4.07.T05"
+      ]
+    },
+    "cse-mains-2014-gs4-12": {
+      "micro": [
+        "GS4.08.T07",
+        "GS4.07.T08"
+      ]
+    },
+    "cse-mains-2014-gs4-13": {
+      "micro": [
+        "GS4.08.T04",
+        "GS4.07.T08"
+      ]
+    },
+    "cse-mains-2014-gs4-14": {
+      "micro": [
+        "GS1.07.T06"
+      ],
+      "pointer": [
+        "GS4.08"
+      ],
+      "theme": "mains-ethical-decision-making-in-case-studies"
+    },
+    "cse-mains-2015-gs1-01": {
+      "micro": [
+        "GS1.01.T10"
+      ]
+    },
+    "cse-mains-2015-gs1-02": {
+      "micro": [
+        "GS1.01.T02",
+        "GS1.01.T05"
+      ]
+    },
+    "cse-mains-2015-gs1-03": {
+      "micro": [
+        "GS1.03.T04"
+      ]
+    },
+    "cse-mains-2015-gs1-04": {
+      "micro": [
+        "GS1.03.T04",
+        "GS1.09.T01"
+      ]
+    },
+    "cse-mains-2015-gs1-05": {
+      "micro": [
+        "GS2.01.T01"
+      ]
+    },
+    "cse-mains-2015-gs1-06": {
+      "micro": [
+        "GS1.05.T01"
+      ]
+    },
+    "cse-mains-2015-gs1-07": {
+      "micro": [
+        "GS1.05.T05"
+      ]
+    },
+    "cse-mains-2015-gs1-08": {
+      "micro": [
+        "GS1.06.T01"
+      ]
+    },
+    "cse-mains-2015-gs1-09": {
+      "micro": [
+        "GS1.07.T03",
+        "GS1.07.T05"
+      ]
+    },
+    "cse-mains-2015-gs1-10": {
+      "micro": [
+        "GS1.09.T02"
+      ],
+      "pointer": [
+        "GS1.07"
+      ],
+      "theme": "mains-gender-family-and-changing-social-roles"
+    },
+    "cse-mains-2015-gs1-11": {
+      "micro": [
+        "GS1.07.T06"
+      ]
+    },
+    "cse-mains-2015-gs1-12": {
+      "micro": [
+        "GS1.08.T03",
+        "GS1.07.T02"
+      ]
+    },
+    "cse-mains-2015-gs1-13": {
+      "micro": [
+        "GS1.09.T01",
+        "GS1.06.T02"
+      ]
+    },
+    "cse-mains-2015-gs1-14": {
+      "micro": [
+        "GS1.10.T05"
+      ]
+    },
+    "cse-mains-2015-gs1-15": {
+      "micro": [
+        "GS3.14.T04"
+      ]
+    },
+    "cse-mains-2015-gs1-16": {
+      "micro": [
+        "GS1.11.T01"
+      ]
+    },
+    "cse-mains-2015-gs1-17": {
+      "pointer": [
+        "GS3.14"
+      ],
+      "theme": "mains-environmental-governance-and-sustainability"
+    },
+    "cse-mains-2015-gs1-18": {
+      "micro": [
+        "GS1.10.T03"
+      ]
+    },
+    "cse-mains-2015-gs1-19": {
+      "micro": [
+        "GS1.07.T08"
+      ]
+    },
+    "cse-mains-2015-gs1-20": {
+      "micro": [
+        "GS1.11.T03"
+      ]
+    },
+    "cse-mains-2015-gs2-01": {
+      "micro": [
+        "GS2.01.T04"
+      ]
+    },
+    "cse-mains-2015-gs2-02": {
+      "micro": [
+        "GS2.02.T03"
+      ]
+    },
+    "cse-mains-2015-gs2-03": {
+      "micro": [
+        "GS2.02.T05"
+      ]
+    },
+    "cse-mains-2015-gs2-04": {
+      "micro": [
+        "GS2.01.T03"
+      ]
+    },
+    "cse-mains-2015-gs2-05": {
+      "micro": [
+        "GS2.03.T02",
+        "GS2.06.T01"
+      ]
+    },
+    "cse-mains-2015-gs2-06": {
+      "micro": [
+        "GS2.03.T03"
+      ]
+    },
+    "cse-mains-2015-gs2-07": {
+      "micro": [
+        "GS2.01.T03",
+        "GS3.14.T04"
+      ]
+    },
+    "cse-mains-2015-gs2-08": {
+      "micro": [
+        "GS2.11.T04",
+        "GS2.11.T01"
+      ]
+    },
+    "cse-mains-2015-gs2-09": {
+      "micro": [
+        "GS2.11.T02",
+        "GS3.02.T01"
+      ]
+    },
+    "cse-mains-2015-gs2-10": {
+      "micro": [
+        "GS2.11.T01"
+      ]
+    },
+    "cse-mains-2015-gs2-11": {
+      "micro": [
+        "GS2.13.T04"
+      ]
+    },
+    "cse-mains-2015-gs2-12": {
+      "micro": [
+        "GS2.13.T02"
+      ]
+    },
+    "cse-mains-2015-gs2-13": {
+      "micro": [
+        "GS2.14.T01"
+      ]
+    },
+    "cse-mains-2015-gs2-14": {
+      "micro": [
+        "GS4.06.T07"
+      ]
+    },
+    "cse-mains-2015-gs2-15": {
+      "micro": [
+        "GS4.07.T08"
+      ]
+    },
+    "cse-mains-2015-gs2-16": {
+      "micro": [
+        "GS2.09.T02"
+      ]
+    },
+    "cse-mains-2015-gs2-17": {
+      "micro": [
+        "GS2.18.T04"
+      ]
+    },
+    "cse-mains-2015-gs2-18": {
+      "micro": [
+        "GS2.20.T01"
+      ]
+    },
+    "cse-mains-2015-gs2-19": {
+      "micro": [
+        "GS2.17.T05",
+        "GS2.18.T05"
+      ]
+    },
+    "cse-mains-2015-gs2-20": {
+      "micro": [
+        "GS2.17.T01"
+      ]
+    },
+    "cse-mains-2015-gs3-01": {
+      "micro": [
+        "GS3.01.T03"
+      ]
+    },
+    "cse-mains-2015-gs3-02": {
+      "micro": [
+        "GS3.05.T07"
+      ]
+    },
+    "cse-mains-2015-gs3-03": {
+      "micro": [
+        "GS3.07.T01",
+        "GS3.07.T03"
+      ]
+    },
+    "cse-mains-2015-gs3-04": {
+      "micro": [
+        "GS3.04.T07"
+      ]
+    },
+    "cse-mains-2015-gs3-05": {
+      "micro": [
+        "GS3.05.T01"
+      ]
+    },
+    "cse-mains-2015-gs3-06": {
+      "micro": [
+        "GS3.06.T01",
+        "GS3.06.T03"
+      ]
+    },
+    "cse-mains-2015-gs3-07": {
+      "pointer": [
+        "GS3.01"
+      ],
+      "theme": "mains-money-credit-and-inflation"
+    },
+    "cse-mains-2015-gs3-08": {
+      "micro": [
+        "GS3.08.T02",
+        "GS2.13.T05"
+      ]
+    },
+    "cse-mains-2015-gs3-09": {
+      "micro": [
+        "GS3.09.T02",
+        "GS3.09.T01"
+      ]
+    },
+    "cse-mains-2015-gs3-10": {
+      "micro": [
+        "GS3.08.T02"
+      ]
+    },
+    "cse-mains-2015-gs3-11": {
+      "micro": [
+        "GS3.13.T02"
+      ]
+    },
+    "cse-mains-2015-gs3-12": {
+      "micro": [
+        "GS3.13.T04",
+        "GS3.11.T04"
+      ]
+    },
+    "cse-mains-2015-gs3-13": {
+      "micro": [
+        "GS3.18.T01"
+      ]
+    },
+    "cse-mains-2015-gs3-14": {
+      "micro": [
+        "GS3.13.T08"
+      ]
+    },
+    "cse-mains-2015-gs3-15": {
+      "micro": [
+        "GS3.14.T05"
+      ]
+    },
+    "cse-mains-2015-gs3-16": {
+      "micro": [
+        "GS3.15.T04"
+      ]
+    },
+    "cse-mains-2015-gs3-17": {
+      "micro": [
+        "GS3.16.T03"
+      ]
+    },
+    "cse-mains-2015-gs3-18": {
+      "micro": [
+        "GS3.17.T02",
+        "GS3.18.T02"
+      ]
+    },
+    "cse-mains-2015-gs3-19": {
+      "micro": [
+        "GS3.16.T01",
+        "GS3.16.T02"
+      ]
+    },
+    "cse-mains-2015-gs3-20": {
+      "micro": [
+        "GS3.18.T01"
+      ]
+    },
+    "cse-mains-2015-gs4-01": {
+      "micro": [
+        "GS4.01.T01",
+        "GS4.01.T03"
+      ]
+    },
+    "cse-mains-2015-gs4-02": {
+      "micro": [
+        "GS4.05.T03",
+        "GS4.05.T01"
+      ]
+    },
+    "cse-mains-2015-gs4-03": {
+      "micro": [
+        "GS4.06.T02"
+      ],
+      "pointer": [
+        "GS4.03"
+      ]
+    },
+    "cse-mains-2015-gs4-04": {
+      "micro": [
+        "GS4.01.T01",
+        "GS4.07.T02"
+      ]
+    },
+    "cse-mains-2015-gs4-05": {
+      "micro": [
+        "GS4.02.T03"
+      ]
+    },
+    "cse-mains-2015-gs4-06": {
+      "micro": [
+        "GS4.07.T08",
+        "GS4.07.T03"
+      ]
+    },
+    "cse-mains-2015-gs4-07": {
+      "micro": [
+        "GS4.06.T05"
+      ]
+    },
+    "cse-mains-2015-gs4-08": {
+      "micro": [
+        "GS4.06.T01"
+      ]
+    },
+    "cse-mains-2015-gs4-09": {
+      "micro": [
+        "GS4.08.T07"
+      ]
+    },
+    "cse-mains-2015-gs4-10": {
+      "micro": [
+        "GS4.08.T03",
+        "GS1.06.T02"
+      ]
+    },
+    "cse-mains-2015-gs4-11": {
+      "micro": [
+        "GS4.08.T07",
+        "GS4.08.T09"
+      ]
+    },
+    "cse-mains-2015-gs4-12": {
+      "micro": [
+        "GS4.08.T06",
+        "GS4.08.T09"
+      ]
+    },
+    "cse-mains-2015-gs4-13": {
+      "pointer": [
+        "GS4.08"
+      ],
+      "theme": "mains-ethical-decision-making-in-case-studies"
+    },
+    "cse-mains-2015-gs4-14": {
+      "micro": [
+        "GS1.07.T01"
+      ],
+      "pointer": [
+        "GS4.08"
+      ],
+      "theme": "mains-ethical-decision-making-in-case-studies"
+    },
+    "cse-mains-2016-gs1-01": {
+      "micro": [
+        "GS1.01.T08",
+        "GS1.01.T04"
+      ]
+    },
+    "cse-mains-2016-gs1-02": {
+      "micro": [
+        "GS1.01.T09"
+      ]
+    },
+    "cse-mains-2016-gs1-03": {
+      "micro": [
+        "GS1.03.T01",
+        "GS1.02.T02"
+      ]
+    },
+    "cse-mains-2016-gs1-04": {
+      "micro": [
+        "GS1.03.T06",
+        "GS1.03.T04"
+      ]
+    },
+    "cse-mains-2016-gs1-05": {
+      "micro": [
+        "GS1.03.T04",
+        "GS1.03.T05"
+      ]
+    },
+    "cse-mains-2016-gs1-06": {
+      "micro": [
+        "GS1.04.T02"
+      ]
+    },
+    "cse-mains-2016-gs1-07": {
+      "micro": [
+        "GS1.05.T06"
+      ]
+    },
+    "cse-mains-2016-gs1-08": {
+      "micro": [
+        "GS1.08.T02",
+        "GS1.06.T01"
+      ]
+    },
+    "cse-mains-2016-gs1-09": {
+      "micro": [
+        "GS1.07.T05",
+        "GS2.14.T02"
+      ]
+    },
+    "cse-mains-2016-gs1-10": {
+      "micro": [
+        "GS1.09.T02",
+        "GS2.12.T04"
+      ]
+    },
+    "cse-mains-2016-gs1-11": {
+      "micro": [
+        "GS1.07.T08"
+      ]
+    },
+    "cse-mains-2016-gs1-12": {
+      "micro": [
+        "GS1.09.T04"
+      ]
+    },
+    "cse-mains-2016-gs1-13": {
+      "micro": [
+        "GS1.10.T02"
+      ]
+    },
+    "cse-mains-2016-gs1-14": {
+      "micro": [
+        "GS1.12.T05",
+        "GS3.15.T05"
+      ]
+    },
+    "cse-mains-2016-gs1-15": {
+      "micro": [
+        "GS1.11.T01"
+      ]
+    },
+    "cse-mains-2016-gs1-16": {
+      "micro": [
+        "GS2.17.T02"
+      ]
+    },
+    "cse-mains-2016-gs1-17": {
+      "micro": [
+        "GS3.15.T01",
+        "GS1.07.T08"
+      ]
+    },
+    "cse-mains-2016-gs1-18": {
+      "micro": [
+        "GS2.17.T01",
+        "GS1.11.T01"
+      ]
+    },
+    "cse-mains-2016-gs1-19": {
+      "micro": [
+        "GS3.09.T04"
+      ]
+    },
+    "cse-mains-2016-gs1-20": {
+      "micro": [
+        "GS1.11.T01",
+        "GS3.15.T02"
+      ]
+    },
+    "cse-mains-2016-gs2-01": {
+      "micro": [
+        "GS2.02.T01"
+      ]
+    },
+    "cse-mains-2016-gs2-02": {
+      "micro": [
+        "GS2.02.T01"
+      ]
+    },
+    "cse-mains-2016-gs2-03": {
+      "pointer": [
+        "GS2.07"
+      ],
+      "theme": "mains-electoral-processes-and-political-representation"
+    },
+    "cse-mains-2016-gs2-04": {
+      "micro": [
+        "GS2.08.T03"
+      ]
+    },
+    "cse-mains-2016-gs2-05": {
+      "micro": [
+        "GS2.01.T02"
+      ]
+    },
+    "cse-mains-2016-gs2-06": {
+      "micro": [
+        "GS2.03.T01",
+        "GS2.01.T05"
+      ]
+    },
+    "cse-mains-2016-gs2-07": {
+      "micro": [
+        "GS2.01.T01",
+        "GS2.02.T01"
+      ]
+    },
+    "cse-mains-2016-gs2-08": {
+      "micro": [
+        "GS2.09.T03"
+      ]
+    },
+    "cse-mains-2016-gs2-09": {
+      "micro": [
+        "GS2.13.T01",
+        "GS2.13.T03"
+      ]
+    },
+    "cse-mains-2016-gs2-10": {
+      "micro": [
+        "GS2.11.T01"
+      ]
+    },
+    "cse-mains-2016-gs2-11": {
+      "micro": [
+        "GS2.11.T03"
+      ]
+    },
+    "cse-mains-2016-gs2-12": {
+      "micro": [
+        "GS4.07.T08"
+      ]
+    },
+    "cse-mains-2016-gs2-13": {
+      "micro": [
+        "GS3.08.T01"
+      ]
+    },
+    "cse-mains-2016-gs2-14": {
+      "micro": [
+        "GS2.16.T02"
+      ]
+    },
+    "cse-mains-2016-gs2-15": {
+      "micro": [
+        "GS2.12.T01"
+      ]
+    },
+    "cse-mains-2016-gs2-16": {
+      "micro": [
+        "GS2.13.T05",
+        "GS1.07.T04"
+      ]
+    },
+    "cse-mains-2016-gs2-17": {
+      "micro": [
+        "GS2.20.T03"
+      ]
+    },
+    "cse-mains-2016-gs2-18": {
+      "micro": [
+        "GS2.18.T05"
+      ]
+    },
+    "cse-mains-2016-gs2-19": {
+      "micro": [
+        "GS2.18.T06",
+        "GS2.17.T01"
+      ]
+    },
+    "cse-mains-2016-gs2-20": {
+      "micro": [
+        "GS2.20.T01"
+      ]
+    },
+    "cse-mains-2016-gs3-01": {
+      "micro": [
+        "GS3.02.T03",
+        "GS1.08.T03"
+      ]
+    },
+    "cse-mains-2016-gs3-02": {
+      "micro": [
+        "GS3.03.T04"
+      ]
+    },
+    "cse-mains-2016-gs3-03": {
+      "micro": [
+        "GS3.02.T01"
+      ]
+    },
+    "cse-mains-2016-gs3-04": {
+      "micro": [
+        "GS1.07.T08"
+      ]
+    },
+    "cse-mains-2016-gs3-05": {
+      "micro": [
+        "GS3.08.T04"
+      ]
+    },
+    "cse-mains-2016-gs3-06": {
+      "micro": [
+        "GS2.13.T05"
+      ],
+      "pointer": [
+        "GS3.02"
+      ],
+      "theme": "mains-employment-and-inclusive-growth"
+    },
+    "cse-mains-2016-gs3-07": {
+      "micro": [
+        "GS3.04.T04",
+        "GS3.04.T03"
+      ]
+    },
+    "cse-mains-2016-gs3-08": {
+      "micro": [
+        "GS3.04.T01"
+      ]
+    },
+    "cse-mains-2016-gs3-09": {
+      "micro": [
+        "GS3.07.T02"
+      ]
+    },
+    "cse-mains-2016-gs3-10": {
+      "pointer": [
+        "GS3.05"
+      ],
+      "theme": "mains-cropping-systems-farm-productivity-and-irrigation"
+    },
+    "cse-mains-2016-gs3-11": {
+      "micro": [
+        "GS3.09.T02"
+      ]
+    },
+    "cse-mains-2016-gs3-12": {
+      "micro": [
+        "GS3.13.T01",
+        "GS3.13.T02"
+      ]
+    },
+    "cse-mains-2016-gs3-13": {
+      "micro": [
+        "GS3.13.T06"
+      ]
+    },
+    "cse-mains-2016-gs3-14": {
+      "micro": [
+        "GS3.14.T07",
+        "GS3.16.T02"
+      ]
+    },
+    "cse-mains-2016-gs3-15": {
+      "micro": [
+        "GS3.15.T01"
+      ]
+    },
+    "cse-mains-2016-gs3-16": {
+      "micro": [
+        "GS3.15.T01"
+      ]
+    },
+    "cse-mains-2016-gs3-17": {
+      "micro": [
+        "GS3.17.T01"
+      ]
+    },
+    "cse-mains-2016-gs3-18": {
+      "micro": [
+        "GS3.17.T01",
+        "GS3.19.T04"
+      ]
+    },
+    "cse-mains-2016-gs3-19": {
+      "micro": [
+        "GS3.19.T01"
+      ]
+    },
+    "cse-mains-2016-gs3-20": {
+      "micro": [
+        "GS3.18.T02",
+        "GS3.17.T02"
+      ]
+    },
+    "cse-mains-2016-gs4-01": {
+      "micro": [
+        "GS4.03.T02",
+        "GS4.01.T01"
+      ]
+    },
+    "cse-mains-2016-gs4-02": {
+      "micro": [
+        "GS4.05.T01"
+      ],
+      "pointer": [
+        "GS4.07"
+      ],
+      "theme": "mains-probity-corruption-and-public-trust"
+    },
+    "cse-mains-2016-gs4-03": {
+      "micro": [
+        "GS4.05.T02",
+        "GS4.07.T03"
+      ]
+    },
+    "cse-mains-2016-gs4-04": {
+      "micro": [
+        "GS4.07.T08",
+        "GS4.05.T01",
+        "GS4.02.T04"
+      ]
+    },
+    "cse-mains-2016-gs4-05": {
+      "micro": [
+        "GS4.06.T02"
+      ]
+    },
+    "cse-mains-2016-gs4-06": {
+      "micro": [
+        "GS4.02.T01",
+        "GS4.01.T05"
+      ]
+    },
+    "cse-mains-2016-gs4-07": {
+      "micro": [
+        "GS4.04.T02"
+      ]
+    },
+    "cse-mains-2016-gs4-08": {
+      "micro": [
+        "GS4.05.T02",
+        "GS4.01.T03"
+      ]
+    },
+    "cse-mains-2016-gs4-09": {
+      "micro": [
+        "GS4.08.T04",
+        "GS4.08.T05"
+      ]
+    },
+    "cse-mains-2016-gs4-10": {
+      "micro": [
+        "GS4.08.T05",
+        "GS3.16.T02"
+      ]
+    },
+    "cse-mains-2016-gs4-11": {
+      "micro": [
+        "GS4.03.T05"
+      ],
+      "pointer": [
+        "GS4.08"
+      ],
+      "theme": "mains-ethical-decision-making-in-case-studies"
+    },
+    "cse-mains-2016-gs4-12": {
+      "micro": [
+        "GS2.12.T01"
+      ],
+      "pointer": [
+        "GS4.08"
+      ],
+      "theme": "mains-ethical-decision-making-in-case-studies"
+    },
+    "cse-mains-2016-gs4-13": {
+      "micro": [
+        "GS4.08.T05",
+        "GS4.08.T07"
+      ]
+    },
+    "cse-mains-2016-gs4-14": {
+      "micro": [
+        "GS2.11.T01"
+      ],
+      "pointer": [
+        "GS4.08"
+      ],
+      "theme": "mains-ethical-decision-making-in-case-studies"
+    },
+    "cse-mains-2017-gs1-01": {
+      "pointer": [
+        "GS1.01"
+      ],
+      "theme": "mains-architecture-performing-arts-and-material-heritage"
+    },
+    "cse-mains-2017-gs1-02": {
+      "micro": [
+        "GS1.02.T01"
+      ]
+    },
+    "cse-mains-2017-gs1-03": {
+      "micro": [
+        "GS1.03.T03"
+      ]
+    },
+    "cse-mains-2017-gs1-04": {
+      "micro": [
+        "GS1.05.T06"
+      ]
+    },
+    "cse-mains-2017-gs1-05": {
+      "micro": [
+        "GS3.13.T01"
+      ]
+    },
+    "cse-mains-2017-gs1-06": {
+      "micro": [
+        "GS1.11.T03",
+        "GS1.11.T02"
+      ]
+    },
+    "cse-mains-2017-gs1-07": {
+      "micro": [
+        "GS3.04.T02"
+      ]
+    },
+    "cse-mains-2017-gs1-08": {
+      "micro": [
+        "GS1.10.T04",
+        "GS1.12.T06"
+      ]
+    },
+    "cse-mains-2017-gs1-09": {
+      "micro": [
+        "GS1.06.T01",
+        "GS1.09.T04"
+      ]
+    },
+    "cse-mains-2017-gs1-10": {
+      "micro": [
+        "GS2.12.T04",
+        "GS1.09.T02"
+      ]
+    },
+    "cse-mains-2017-gs1-11": {
+      "micro": [
+        "GS1.06.T01"
+      ]
+    },
+    "cse-mains-2017-gs1-12": {
+      "micro": [
+        "GS1.02.T03"
+      ]
+    },
+    "cse-mains-2017-gs1-13": {
+      "pointer": [
+        "GS1.03"
+      ],
+      "theme": "mains-nationalism-resistance-and-freedom-movements"
+    },
+    "cse-mains-2017-gs1-14": {
+      "micro": [
+        "GS1.10.T05"
+      ]
+    },
+    "cse-mains-2017-gs1-15": {
+      "micro": [
+        "GS1.11.T05",
+        "GS1.11.T03"
+      ]
+    },
+    "cse-mains-2017-gs1-16": {
+      "micro": [
+        "GS1.11.T01",
+        "GS3.09.T04"
+      ]
+    },
+    "cse-mains-2017-gs1-17": {
+      "micro": [
+        "GS1.10.T03"
+      ]
+    },
+    "cse-mains-2017-gs1-18": {
+      "micro": [
+        "GS1.02.T04",
+        "GS1.07.T01"
+      ]
+    },
+    "cse-mains-2017-gs1-19": {
+      "micro": [
+        "GS1.09.T03"
+      ]
+    },
+    "cse-mains-2017-gs1-20": {
+      "micro": [
+        "GS1.07.T07"
+      ]
+    },
+    "cse-mains-2017-gs2-01": {
+      "micro": [
+        "GS2.02.T05"
+      ]
+    },
+    "cse-mains-2017-gs2-02": {
+      "micro": [
+        "GS2.06.T03"
+      ]
+    },
+    "cse-mains-2017-gs2-03": {
+      "micro": [
+        "GS2.07.T03"
+      ]
+    },
+    "cse-mains-2017-gs2-04": {
+      "micro": [
+        "GS2.06.T05"
+      ]
+    },
+    "cse-mains-2017-gs2-05": {
+      "micro": [
+        "GS2.05.T01"
+      ]
+    },
+    "cse-mains-2017-gs2-06": {
+      "micro": [
+        "GS2.10.T02",
+        "GS2.10.T01"
+      ]
+    },
+    "cse-mains-2017-gs2-07": {
+      "micro": [
+        "GS2.12.T02"
+      ]
+    },
+    "cse-mains-2017-gs2-08": {
+      "micro": [
+        "GS2.14.T03",
+        "GS2.14.T02"
+      ]
+    },
+    "cse-mains-2017-gs2-09": {
+      "micro": [
+        "GS2.17.T02"
+      ]
+    },
+    "cse-mains-2017-gs2-10": {
+      "micro": [
+        "GS2.20.T01"
+      ]
+    },
+    "cse-mains-2017-gs2-11": {
+      "micro": [
+        "GS3.03.T01",
+        "GS2.02.T02"
+      ]
+    },
+    "cse-mains-2017-gs2-12": {
+      "micro": [
+        "GS2.01.T03"
+      ]
+    },
+    "cse-mains-2017-gs2-13": {
+      "micro": [
+        "GS2.05.T05"
+      ]
+    },
+    "cse-mains-2017-gs2-14": {
+      "micro": [
+        "GS2.07.T03",
+        "GS2.08.T01"
+      ]
+    },
+    "cse-mains-2017-gs2-15": {
+      "micro": [
+        "GS2.09.T01",
+        "GS2.12.T01"
+      ]
+    },
+    "cse-mains-2017-gs2-16": {
+      "micro": [
+        "GS2.11.T02"
+      ]
+    },
+    "cse-mains-2017-gs2-17": {
+      "micro": [
+        "GS2.14.T02"
+      ]
+    },
+    "cse-mains-2017-gs2-18": {
+      "micro": [
+        "GS2.16.T02",
+        "GS2.16.T01"
+      ]
+    },
+    "cse-mains-2017-gs2-19": {
+      "micro": [
+        "GS2.18.T03"
+      ]
+    },
+    "cse-mains-2017-gs2-20": {
+      "micro": [
+        "GS2.19.T04"
+      ]
+    },
+    "cse-mains-2017-gs3-01": {
+      "micro": [
+        "GS3.01.T04"
+      ]
+    },
+    "cse-mains-2017-gs3-02": {
+      "micro": [
+        "GS3.08.T02"
+      ]
+    },
+    "cse-mains-2017-gs3-03": {
+      "micro": [
+        "GS3.09.T05",
+        "GS3.10.T01"
+      ]
+    },
+    "cse-mains-2017-gs3-04": {
+      "micro": [
+        "GS3.05.T06",
+        "GS3.05.T05"
+      ]
+    },
+    "cse-mains-2017-gs3-05": {
+      "micro": [
+        "GS3.06.T01"
+      ]
+    },
+    "cse-mains-2017-gs3-06": {
+      "micro": [
+        "GS3.13.T07",
+        "GS3.11.T01"
+      ]
+    },
+    "cse-mains-2017-gs3-07": {
+      "micro": [
+        "GS3.13.T01"
+      ]
+    },
+    "cse-mains-2017-gs3-08": {
+      "micro": [
+        "GS1.11.T01",
+        "GS3.14.T07"
+      ]
+    },
+    "cse-mains-2017-gs3-09": {
+      "micro": [
+        "GS3.18.T01"
+      ]
+    },
+    "cse-mains-2017-gs3-10": {
+      "micro": [
+        "GS3.16.T03"
+      ]
+    },
+    "cse-mains-2017-gs3-11": {
+      "pointer": [
+        "GS3.03"
+      ],
+      "theme": "mains-government-finances-and-taxation"
+    },
+    "cse-mains-2017-gs3-12": {
+      "micro": [
+        "GS3.08.T02"
+      ]
+    },
+    "cse-mains-2017-gs3-13": {
+      "pointer": [
+        "GS3.02"
+      ],
+      "theme": "mains-employment-and-inclusive-growth"
+    },
+    "cse-mains-2017-gs3-14": {
+      "micro": [
+        "GS3.04.T01",
+        "GS3.04.T02"
+      ]
+    },
+    "cse-mains-2017-gs3-15": {
+      "micro": [
+        "GS3.05.T01",
+        "GS3.04.T01",
+        "GS3.05.T02"
+      ]
+    },
+    "cse-mains-2017-gs3-16": {
+      "micro": [
+        "GS3.11.T02"
+      ]
+    },
+    "cse-mains-2017-gs3-17": {
+      "micro": [
+        "GS3.14.T09"
+      ]
+    },
+    "cse-mains-2017-gs3-18": {
+      "micro": [
+        "GS3.15.T06",
+        "GS1.12.T03"
+      ]
+    },
+    "cse-mains-2017-gs3-19": {
+      "pointer": [
+        "GS3.17"
+      ],
+      "theme": "mains-extremism-terrorism-and-development"
+    },
+    "cse-mains-2017-gs3-20": {
+      "micro": [
+        "GS3.17.T01",
+        "GS3.19.T04"
+      ]
+    },
+    "cse-mains-2017-gs4-01": {
+      "micro": [
+        "GS4.06.T01"
+      ]
+    },
+    "cse-mains-2017-gs4-02": {
+      "micro": [
+        "GS4.07.T02",
+        "GS4.06.T03"
+      ],
+      "pointer": [
+        "GS4.03"
+      ]
+    },
+    "cse-mains-2017-gs4-03": {
+      "micro": [
+        "GS4.01.T03"
+      ]
+    },
+    "cse-mains-2017-gs4-04": {
+      "micro": [
+        "GS4.03.T01",
+        "GS4.06.T07"
+      ]
+    },
+    "cse-mains-2017-gs4-05": {
+      "micro": [
+        "GS4.05.T03",
+        "GS4.01.T05"
+      ]
+    },
+    "cse-mains-2017-gs4-06": {
+      "micro": [
+        "GS4.04.T03",
+        "GS4.06.T05"
+      ]
+    },
+    "cse-mains-2017-gs4-07": {
+      "micro": [
+        "GS4.01.T01"
+      ]
+    },
+    "cse-mains-2017-gs4-08": {
+      "micro": [
+        "GS4.01.T01",
+        "GS4.07.T05"
+      ]
+    },
+    "cse-mains-2017-gs4-09": {
+      "micro": [
+        "GS4.08.T02",
+        "GS4.07.T08"
+      ]
+    },
+    "cse-mains-2017-gs4-10": {
+      "micro": [
+        "GS4.03.T05"
+      ],
+      "pointer": [
+        "GS4.08"
+      ],
+      "theme": "mains-ethical-decision-making-in-case-studies"
+    },
+    "cse-mains-2017-gs4-11": {
+      "micro": [
+        "GS4.08.T07"
+      ]
+    },
+    "cse-mains-2017-gs4-12": {
+      "micro": [
+        "GS4.08.T07"
+      ]
+    },
+    "cse-mains-2017-gs4-13": {
+      "micro": [
+        "GS4.08.T02",
+        "GS4.07.T08"
+      ]
+    },
+    "cse-mains-2017-gs4-14": {
+      "micro": [
+        "GS4.07.T02"
+      ],
+      "pointer": [
+        "GS4.08"
+      ],
+      "theme": "mains-ethical-decision-making-in-case-studies"
+    },
+    "cse-mains-2018-gs1-01": {
+      "pointer": [
+        "GS1.01"
+      ],
+      "theme": "mains-architecture-performing-arts-and-material-heritage"
+    },
+    "cse-mains-2018-gs1-02": {
+      "micro": [
+        "GS1.01.T11"
+      ]
+    },
+    "cse-mains-2018-gs1-03": {
+      "micro": [
+        "GS1.03.T04",
+        "GS4.05.T01"
+      ]
+    },
+    "cse-mains-2018-gs1-04": {
+      "micro": [
+        "GS3.13.T02"
+      ]
+    },
+    "cse-mains-2018-gs1-05": {
+      "micro": [
+        "GS1.11.T03",
+        "GS1.11.T02"
+      ]
+    },
+    "cse-mains-2018-gs1-06": {
+      "micro": [
+        "GS1.12.T02",
+        "GS1.12.T01"
+      ]
+    },
+    "cse-mains-2018-gs1-07": {
+      "micro": [
+        "GS1.10.T06"
+      ]
+    },
+    "cse-mains-2018-gs1-08": {
+      "micro": [
+        "GS1.06.T02"
+      ]
+    },
+    "cse-mains-2018-gs1-09": {
+      "micro": [
+        "GS2.14.T02",
+        "GS1.07.T05"
+      ]
+    },
+    "cse-mains-2018-gs1-10": {
+      "micro": [
+        "GS1.09.T05"
+      ]
+    },
+    "cse-mains-2018-gs1-11": {
+      "micro": [
+        "GS1.01.T07"
+      ]
+    },
+    "cse-mains-2018-gs1-12": {
+      "micro": [
+        "GS1.04.T02",
+        "GS1.09.T04"
+      ]
+    },
+    "cse-mains-2018-gs1-13": {
+      "micro": [
+        "GS1.02.T03",
+        "GS2.19.T04"
+      ]
+    },
+    "cse-mains-2018-gs1-14": {
+      "micro": [
+        "GS1.11.T01"
+      ]
+    },
+    "cse-mains-2018-gs1-15": {
+      "micro": [
+        "GS3.05.T07"
+      ]
+    },
+    "cse-mains-2018-gs1-16": {
+      "micro": [
+        "GS3.08.T02",
+        "GS3.09.T03"
+      ]
+    },
+    "cse-mains-2018-gs1-17": {
+      "micro": [
+        "GS2.10.T02"
+      ]
+    },
+    "cse-mains-2018-gs1-18": {
+      "micro": [
+        "GS1.07.T01"
+      ]
+    },
+    "cse-mains-2018-gs1-19": {
+      "micro": [
+        "GS1.08.T02"
+      ]
+    },
+    "cse-mains-2018-gs1-20": {
+      "micro": [
+        "GS1.09.T03"
+      ]
+    },
+    "cse-mains-2018-gs2-01": {
+      "micro": [
+        "GS2.08.T01"
+      ]
+    },
+    "cse-mains-2018-gs2-02": {
+      "micro": [
+        "GS2.08.T05",
+        "GS2.12.T04",
+        "GS2.12.T05"
+      ]
+    },
+    "cse-mains-2018-gs2-03": {
+      "micro": [
+        "GS2.02.T04"
+      ]
+    },
+    "cse-mains-2018-gs2-04": {
+      "micro": [
+        "GS2.05.T01"
+      ]
+    },
+    "cse-mains-2018-gs2-05": {
+      "micro": [
+        "GS2.08.T03"
+      ]
+    },
+    "cse-mains-2018-gs2-06": {
+      "pointer": [
+        "GS3.14"
+      ],
+      "theme": "mains-environmental-governance-and-sustainability"
+    },
+    "cse-mains-2018-gs2-07": {
+      "micro": [
+        "GS2.13.T01"
+      ]
+    },
+    "cse-mains-2018-gs2-08": {
+      "micro": [
+        "GS2.15.T01"
+      ]
+    },
+    "cse-mains-2018-gs2-09": {
+      "micro": [
+        "GS2.18.T03"
+      ]
+    },
+    "cse-mains-2018-gs2-10": {
+      "pointer": [
+        "GS2.18"
+      ],
+      "theme": "mains-regional-blocs-and-strategic-partnerships"
+    },
+    "cse-mains-2018-gs2-11": {
+      "micro": [
+        "GS2.02.T01"
+      ]
+    },
+    "cse-mains-2018-gs2-12": {
+      "micro": [
+        "GS2.09.T03"
+      ]
+    },
+    "cse-mains-2018-gs2-13": {
+      "micro": [
+        "GS2.04.T02"
+      ]
+    },
+    "cse-mains-2018-gs2-14": {
+      "micro": [
+        "GS2.08.T02"
+      ]
+    },
+    "cse-mains-2018-gs2-15": {
+      "micro": [
+        "GS2.02.T05",
+        "GS2.02.T07"
+      ]
+    },
+    "cse-mains-2018-gs2-16": {
+      "micro": [
+        "GS2.09.T01"
+      ]
+    },
+    "cse-mains-2018-gs2-17": {
+      "micro": [
+        "GS2.14.T03"
+      ]
+    },
+    "cse-mains-2018-gs2-18": {
+      "micro": [
+        "GS2.15.T03"
+      ]
+    },
+    "cse-mains-2018-gs2-19": {
+      "micro": [
+        "GS2.20.T03"
+      ]
+    },
+    "cse-mains-2018-gs2-20": {
+      "micro": [
+        "GS2.19.T03",
+        "GS2.18.T03"
+      ]
+    },
+    "cse-mains-2018-gs3-01": {
+      "micro": [
+        "GS3.09.T01",
+        "GS3.09.T02"
+      ]
+    },
+    "cse-mains-2018-gs3-02": {
+      "micro": [
+        "GS3.03.T01"
+      ]
+    },
+    "cse-mains-2018-gs3-03": {
+      "micro": [
+        "GS3.05.T02"
+      ]
+    },
+    "cse-mains-2018-gs3-04": {
+      "micro": [
+        "GS3.06.T03"
+      ]
+    },
+    "cse-mains-2018-gs3-05": {
+      "pointer": [
+        "GS3.12"
+      ],
+      "theme": "mains-innovation-indigenous-technology-and-applications"
+    },
+    "cse-mains-2018-gs3-06": {
+      "micro": [
+        "GS3.14.T06"
+      ]
+    },
+    "cse-mains-2018-gs3-07": {
+      "micro": [
+        "GS3.14.T03"
+      ]
+    },
+    "cse-mains-2018-gs3-08": {
+      "pointer": [
+        "GS3.04"
+      ],
+      "theme": "mains-cropping-systems-farm-productivity-and-irrigation"
+    },
+    "cse-mains-2018-gs3-09": {
+      "micro": [
+        "GS2.17.T02",
+        "GS2.17.T01"
+      ]
+    },
+    "cse-mains-2018-gs3-10": {
+      "micro": [
+        "GS3.16.T01"
+      ]
+    },
+    "cse-mains-2018-gs3-11": {
+      "micro": [
+        "GS3.01.T01"
+      ]
+    },
+    "cse-mains-2018-gs3-12": {
+      "micro": [
+        "GS3.08.T01",
+        "GS2.19.T03"
+      ]
+    },
+    "cse-mains-2018-gs3-13": {
+      "micro": [
+        "GS3.05.T06"
+      ]
+    },
+    "cse-mains-2018-gs3-14": {
+      "micro": [
+        "GS3.04.T01"
+      ]
+    },
+    "cse-mains-2018-gs3-15": {
+      "micro": [
+        "GS3.13.T07"
+      ]
+    },
+    "cse-mains-2018-gs3-16": {
+      "micro": [
+        "GS3.11.T02"
+      ]
+    },
+    "cse-mains-2018-gs3-17": {
+      "micro": [
+        "GS3.14.T01"
+      ]
+    },
+    "cse-mains-2018-gs3-18": {
+      "pointer": [
+        "GS3.15"
+      ],
+      "theme": "mains-hazard-vulnerability-and-risk-reduction"
+    },
+    "cse-mains-2018-gs3-19": {
+      "micro": [
+        "GS3.18.T01"
+      ]
+    },
+    "cse-mains-2018-gs3-20": {
+      "micro": [
+        "GS3.19.T03",
+        "GS3.19.T04"
+      ]
+    },
+    "cse-mains-2018-gs4-01": {
+      "micro": [
+        "GS4.07.T03"
+      ],
+      "pointer": [
+        "GS4.03"
+      ]
+    },
+    "cse-mains-2018-gs4-02": {
+      "micro": [
+        "GS4.07.T01",
+        "GS4.07.T02"
+      ]
+    },
+    "cse-mains-2018-gs4-03": {
+      "micro": [
+        "GS4.06.T01",
+        "GS4.03.T01",
+        "GS4.05.T03"
+      ]
+    },
+    "cse-mains-2018-gs4-04": {
+      "micro": [
+        "GS4.01.T02",
+        "GS4.06.T02"
+      ]
+    },
+    "cse-mains-2018-gs4-05": {
+      "micro": [
+        "GS4.08.T05"
+      ],
+      "pointer": [
+        "GS4.06"
+      ],
+      "theme": "mains-conflicts-of-interest-and-administrative-ethics"
+    },
+    "cse-mains-2018-gs4-06": {
+      "micro": [
+        "GS4.05.T03",
+        "GS4.05.T01"
+      ]
+    },
+    "cse-mains-2018-gs4-07": {
+      "micro": [
+        "GS4.03.T05"
+      ],
+      "pointer": [
+        "GS4.08"
+      ],
+      "theme": "mains-ethical-decision-making-in-case-studies"
+    },
+    "cse-mains-2018-gs4-08": {
+      "micro": [
+        "GS4.08.T01",
+        "GS4.06.T01"
+      ]
+    },
+    "cse-mains-2018-gs4-09": {
+      "pointer": [
+        "GS4.08"
+      ],
+      "theme": "mains-ethical-decision-making-in-case-studies"
+    },
+    "cse-mains-2018-gs4-10": {
+      "micro": [
+        "GS4.08.T05"
+      ]
+    },
+    "cse-mains-2018-gs4-11": {
+      "pointer": [
+        "GS4.08"
+      ],
+      "theme": "mains-ethical-decision-making-in-case-studies"
+    },
+    "cse-mains-2018-gs4-12": {
+      "micro": [
+        "GS4.08.T04",
+        "GS4.08.T08"
+      ]
+    },
+    "cse-mains-2019-gs1-01": {
+      "micro": [
+        "GS1.01.T04"
+      ]
+    },
+    "cse-mains-2019-gs1-02": {
+      "micro": [
+        "GS1.03.T01",
+        "GS1.03.T02"
+      ]
+    },
+    "cse-mains-2019-gs1-03": {
+      "micro": [
+        "GS1.02.T05"
+      ]
+    },
+    "cse-mains-2019-gs1-04": {
+      "micro": [
+        "GS1.10.T06"
+      ]
+    },
+    "cse-mains-2019-gs1-05": {
+      "micro": [
+        "GS3.14.T03"
+      ]
+    },
+    "cse-mains-2019-gs1-06": {
+      "micro": [
+        "GS1.11.T05",
+        "GS3.08.T02"
+      ]
+    },
+    "cse-mains-2019-gs1-07": {
+      "micro": [
+        "GS3.06.T01",
+        "GS1.11.T05"
+      ]
+    },
+    "cse-mains-2019-gs1-08": {
+      "micro": [
+        "GS1.06.T01"
+      ]
+    },
+    "cse-mains-2019-gs1-09": {
+      "micro": [
+        "GS1.07.T03",
+        "GS1.07.T01"
+      ]
+    },
+    "cse-mains-2019-gs1-10": {
+      "micro": [
+        "GS1.09.T05"
+      ]
+    },
+    "cse-mains-2019-gs1-11": {
+      "micro": [
+        "GS1.03.T04"
+      ]
+    },
+    "cse-mains-2019-gs1-12": {
+      "micro": [
+        "GS1.03.T07"
+      ]
+    },
+    "cse-mains-2019-gs1-13": {
+      "micro": [
+        "GS1.05.T02"
+      ]
+    },
+    "cse-mains-2019-gs1-14": {
+      "micro": [
+        "GS1.11.T01"
+      ]
+    },
+    "cse-mains-2019-gs1-15": {
+      "pointer": [
+        "GS3.14"
+      ],
+      "theme": "mains-environmental-governance-and-sustainability"
+    },
+    "cse-mains-2019-gs1-16": {
+      "micro": [
+        "GS1.07.T08"
+      ]
+    },
+    "cse-mains-2019-gs1-17": {
+      "micro": [
+        "GS1.10.T05",
+        "GS1.10.T06"
+      ]
+    },
+    "cse-mains-2019-gs1-18": {
+      "micro": [
+        "GS1.06.T01"
+      ]
+    },
+    "cse-mains-2019-gs1-19": {
+      "pointer": [
+        "GS1.07"
+      ],
+      "theme": "mains-gender-family-and-changing-social-roles"
+    },
+    "cse-mains-2019-gs1-20": {
+      "micro": [
+        "GS1.08.T02"
+      ]
+    },
+    "cse-mains-2019-gs2-01": {
+      "micro": [
+        "GS2.03.T02"
+      ]
+    },
+    "cse-mains-2019-gs2-02": {
+      "micro": [
+        "GS2.09.T03"
+      ]
+    },
+    "cse-mains-2019-gs2-03": {
+      "micro": [
+        "GS2.06.T05"
+      ]
+    },
+    "cse-mains-2019-gs2-04": {
+      "micro": [
+        "GS2.02.T01"
+      ]
+    },
+    "cse-mains-2019-gs2-05": {
+      "micro": [
+        "GS2.04.T01",
+        "GS1.09.T05"
+      ]
+    },
+    "cse-mains-2019-gs2-06": {
+      "micro": [
+        "GS3.01.T02",
+        "GS2.14.T02"
+      ]
+    },
+    "cse-mains-2019-gs2-07": {
+      "micro": [
+        "GS2.14.T03",
+        "GS2.14.T01"
+      ]
+    },
+    "cse-mains-2019-gs2-08": {
+      "micro": [
+        "GS2.15.T01",
+        "GS2.10.T02"
+      ]
+    },
+    "cse-mains-2019-gs2-09": {
+      "micro": [
+        "GS2.18.T05"
+      ]
+    },
+    "cse-mains-2019-gs2-10": {
+      "micro": [
+        "GS2.20.T01"
+      ]
+    },
+    "cse-mains-2019-gs2-11": {
+      "micro": [
+        "GS2.07.T01"
+      ]
+    },
+    "cse-mains-2019-gs2-12": {
+      "micro": [
+        "GS2.01.T05"
+      ]
+    },
+    "cse-mains-2019-gs2-13": {
+      "micro": [
+        "GS2.02.T05",
+        "GS1.07.T01"
+      ]
+    },
+    "cse-mains-2019-gs2-14": {
+      "pointer": [
+        "GS2.08"
+      ],
+      "theme": "mains-oversight-regulatory-and-constitutional-bodies"
+    },
+    "cse-mains-2019-gs2-15": {
+      "micro": [
+        "GS2.05.T06"
+      ]
+    },
+    "cse-mains-2019-gs2-16": {
+      "micro": [
+        "GS3.01.T01",
+        "GS2.02.T07"
+      ]
+    },
+    "cse-mains-2019-gs2-17": {
+      "pointer": [
+        "GS2.11"
+      ],
+      "theme": "mains-participation-and-civil-society"
+    },
+    "cse-mains-2019-gs2-18": {
+      "micro": [
+        "GS2.10.T02",
+        "GS2.11.T03"
+      ]
+    },
+    "cse-mains-2019-gs2-19": {
+      "pointer": [
+        "GS2.19"
+      ],
+      "theme": "mains-foreign-policy-and-changing-world-order"
+    },
+    "cse-mains-2019-gs2-20": {
+      "micro": [
+        "GS2.18.T01"
+      ]
+    },
+    "cse-mains-2019-gs3-01": {
+      "micro": [
+        "GS3.03.T01"
+      ]
+    },
+    "cse-mains-2019-gs3-02": {
+      "micro": [
+        "GS3.01.T02",
+        "GS3.01.T06"
+      ]
+    },
+    "cse-mains-2019-gs3-03": {
+      "micro": [
+        "GS3.05.T07"
+      ],
+      "pointer": [
+        "GS3.04"
+      ],
+      "theme": "mains-cropping-systems-farm-productivity-and-irrigation"
+    },
+    "cse-mains-2019-gs3-04": {
+      "micro": [
+        "GS3.04.T04"
+      ]
+    },
+    "cse-mains-2019-gs3-05": {
+      "micro": [
+        "GS3.05.T06"
+      ],
+      "pointer": [
+        "GS3.12"
+      ],
+      "theme": "mains-innovation-indigenous-technology-and-applications"
+    },
+    "cse-mains-2019-gs3-06": {
+      "micro": [
+        "GS3.13.T01"
+      ]
+    },
+    "cse-mains-2019-gs3-07": {
+      "micro": [
+        "GS3.14.T03",
+        "GS1.11.T02"
+      ]
+    },
+    "cse-mains-2019-gs3-08": {
+      "pointer": [
+        "GS3.15"
+      ],
+      "theme": "mains-hazard-vulnerability-and-risk-reduction"
+    },
+    "cse-mains-2019-gs3-09": {
+      "micro": [
+        "GS3.17.T01",
+        "GS3.16.T03"
+      ]
+    },
+    "cse-mains-2019-gs3-10": {
+      "micro": [
+        "GS3.18.T01"
+      ]
+    },
+    "cse-mains-2019-gs3-11": {
+      "pointer": [
+        "GS3.02"
+      ],
+      "theme": "mains-employment-and-inclusive-growth"
+    },
+    "cse-mains-2019-gs3-12": {
+      "micro": [
+        "GS3.03.T02",
+        "GS3.03.T04"
+      ]
+    },
+    "cse-mains-2019-gs3-13": {
+      "micro": [
+        "GS3.05.T03"
+      ]
+    },
+    "cse-mains-2019-gs3-14": {
+      "micro": [
+        "GS3.06.T01"
+      ]
+    },
+    "cse-mains-2019-gs3-15": {
+      "micro": [
+        "GS3.13.T08"
+      ]
+    },
+    "cse-mains-2019-gs3-16": {
+      "micro": [
+        "GS3.13.T07"
+      ]
+    },
+    "cse-mains-2019-gs3-17": {
+      "pointer": [
+        "GS3.14"
+      ],
+      "theme": "mains-environmental-governance-and-sustainability"
+    },
+    "cse-mains-2019-gs3-18": {
+      "micro": [
+        "GS3.15.T05"
+      ]
+    },
+    "cse-mains-2019-gs3-19": {
+      "micro": [
+        "GS3.17.T01",
+        "GS3.20.T03"
+      ]
+    },
+    "cse-mains-2019-gs3-20": {
+      "micro": [
+        "GS3.19.T01",
+        "GS2.17.T06"
+      ]
+    },
+    "cse-mains-2019-gs4-01": {
+      "micro": [
+        "GS4.07.T01"
+      ],
+      "pointer": [
+        "GS4.03"
+      ]
+    },
+    "cse-mains-2019-gs4-02": {
+      "micro": [
+        "GS4.07.T07",
+        "GS4.07.T08"
+      ]
+    },
+    "cse-mains-2019-gs4-03": {
+      "micro": [
+        "GS4.06.T02",
+        "GS2.01.T02"
+      ]
+    },
+    "cse-mains-2019-gs4-04": {
+      "micro": [
+        "GS4.07.T04",
+        "GS4.07.T02"
+      ]
+    },
+    "cse-mains-2019-gs4-05": {
+      "micro": [
+        "GS4.04.T01"
+      ],
+      "pointer": [
+        "GS4.07"
+      ],
+      "theme": "mains-probity-corruption-and-public-trust"
+    },
+    "cse-mains-2019-gs4-06": {
+      "micro": [
+        "GS4.05.T03",
+        "GS4.05.T01",
+        "GS4.05.T02"
+      ]
+    },
+    "cse-mains-2019-gs4-07": {
+      "micro": [
+        "GS4.08.T06"
+      ]
+    },
+    "cse-mains-2019-gs4-08": {
+      "micro": [
+        "GS4.06.T03"
+      ],
+      "pointer": [
+        "GS4.08"
+      ],
+      "theme": "mains-ethical-decision-making-in-case-studies"
+    },
+    "cse-mains-2019-gs4-09": {
+      "micro": [
+        "GS4.08.T03",
+        "GS4.08.T07"
+      ]
+    },
+    "cse-mains-2019-gs4-10": {
+      "micro": [
+        "GS4.08.T01",
+        "GS2.16.T01"
+      ]
+    },
+    "cse-mains-2019-gs4-11": {
+      "micro": [
+        "GS4.08.T06",
+        "GS3.19.T03"
+      ]
+    },
+    "cse-mains-2019-gs4-12": {
+      "micro": [
+        "GS4.07.T03"
+      ],
+      "pointer": [
+        "GS4.08"
+      ],
+      "theme": "mains-ethical-decision-making-in-case-studies"
+    },
+    "cse-mains-2020-gs1-01": {
+      "micro": [
+        "GS1.01.T02"
+      ]
+    },
+    "cse-mains-2020-gs1-02": {
+      "micro": [
+        "GS1.01.T08"
+      ]
+    },
+    "cse-mains-2020-gs1-03": {
+      "micro": [
+        "GS1.02.T02",
+        "GS1.03.T03"
+      ]
+    },
+    "cse-mains-2020-gs1-04": {
+      "micro": [
+        "GS1.12.T01",
+        "GS1.12.T02"
+      ]
+    },
+    "cse-mains-2020-gs1-05": {
+      "micro": [
+        "GS1.12.T07"
+      ]
+    },
+    "cse-mains-2020-gs1-06": {
+      "micro": [
+        "GS1.12.T06",
+        "GS1.11.T01"
+      ]
+    },
+    "cse-mains-2020-gs1-07": {
+      "micro": [
+        "GS1.11.T05"
+      ]
+    },
+    "cse-mains-2020-gs1-08": {
+      "micro": [
+        "GS1.06.T02"
+      ]
+    },
+    "cse-mains-2020-gs1-09": {
+      "micro": [
+        "GS1.07.T05"
+      ]
+    },
+    "cse-mains-2020-gs1-10": {
+      "micro": [
+        "GS1.09.T04"
+      ]
+    },
+    "cse-mains-2020-gs1-11": {
+      "pointer": [
+        "GS1.01"
+      ],
+      "theme": "mains-architecture-performing-arts-and-material-heritage"
+    },
+    "cse-mains-2020-gs1-12": {
+      "micro": [
+        "GS1.01.T11",
+        "GS1.01.T09"
+      ]
+    },
+    "cse-mains-2020-gs1-13": {
+      "pointer": [
+        "GS1.03"
+      ],
+      "theme": "mains-nationalism-resistance-and-freedom-movements"
+    },
+    "cse-mains-2020-gs1-14": {
+      "micro": [
+        "GS1.11.T01",
+        "GS3.15.T01"
+      ]
+    },
+    "cse-mains-2020-gs1-15": {
+      "micro": [
+        "GS3.15.T01",
+        "GS1.07.T08"
+      ]
+    },
+    "cse-mains-2020-gs1-16": {
+      "micro": [
+        "GS1.11.T03",
+        "GS3.09.T02"
+      ]
+    },
+    "cse-mains-2020-gs1-17": {
+      "micro": [
+        "GS3.14.T02",
+        "GS3.14.T08"
+      ]
+    },
+    "cse-mains-2020-gs1-18": {
+      "micro": [
+        "GS1.08.T02",
+        "GS1.06.T01"
+      ]
+    },
+    "cse-mains-2020-gs1-19": {
+      "pointer": [
+        "GS1.06"
+      ],
+      "theme": "mains-diversity-identity-and-social-cohesion"
+    },
+    "cse-mains-2020-gs1-20": {
+      "micro": [
+        "GS2.13.T03"
+      ]
+    },
+    "cse-mains-2020-gs2-01": {
+      "micro": [
+        "GS2.07.T01"
+      ]
+    },
+    "cse-mains-2020-gs2-02": {
+      "micro": [
+        "GS2.15.T04"
+      ]
+    },
+    "cse-mains-2020-gs2-03": {
+      "micro": [
+        "GS2.02.T03"
+      ]
+    },
+    "cse-mains-2020-gs2-04": {
+      "pointer": [
+        "GS2.04"
+      ],
+      "theme": "mains-judicial-independence-and-access-to-justice"
+    },
+    "cse-mains-2020-gs2-05": {
+      "micro": [
+        "GS2.05.T02"
+      ]
+    },
+    "cse-mains-2020-gs2-06": {
+      "micro": [
+        "GS2.13.T01",
+        "GS2.12.T03"
+      ]
+    },
+    "cse-mains-2020-gs2-07": {
+      "micro": [
+        "GS2.16.T02"
+      ]
+    },
+    "cse-mains-2020-gs2-08": {
+      "micro": [
+        "GS2.15.T01"
+      ]
+    },
+    "cse-mains-2020-gs2-09": {
+      "micro": [
+        "GS2.20.T04"
+      ]
+    },
+    "cse-mains-2020-gs2-10": {
+      "micro": [
+        "GS2.19.T04"
+      ]
+    },
+    "cse-mains-2020-gs2-11": {
+      "micro": [
+        "GS2.02.T01"
+      ]
+    },
+    "cse-mains-2020-gs2-12": {
+      "micro": [
+        "GS2.03.T01",
+        "GS2.03.T02"
+      ]
+    },
+    "cse-mains-2020-gs2-13": {
+      "micro": [
+        "GS2.02.T05",
+        "GS2.02.T07"
+      ]
+    },
+    "cse-mains-2020-gs2-14": {
+      "micro": [
+        "GS2.05.T05"
+      ]
+    },
+    "cse-mains-2020-gs2-15": {
+      "micro": [
+        "GS2.09.T01"
+      ]
+    },
+    "cse-mains-2020-gs2-16": {
+      "micro": [
+        "GS2.14.T01"
+      ]
+    },
+    "cse-mains-2020-gs2-17": {
+      "micro": [
+        "GS2.11.T02",
+        "GS3.02.T01"
+      ]
+    },
+    "cse-mains-2020-gs2-18": {
+      "micro": [
+        "GS2.13.T03",
+        "GS2.13.T04"
+      ]
+    },
+    "cse-mains-2020-gs2-19": {
+      "micro": [
+        "GS2.18.T05"
+      ]
+    },
+    "cse-mains-2020-gs2-20": {
+      "micro": [
+        "GS2.18.T01",
+        "GS2.18.T02"
+      ]
+    },
+    "cse-mains-2020-gs3-01": {
+      "pointer": [
+        "GS3.02"
+      ],
+      "theme": "mains-employment-and-inclusive-growth"
+    },
+    "cse-mains-2020-gs3-02": {
+      "micro": [
+        "GS3.01.T02"
+      ]
+    },
+    "cse-mains-2020-gs3-03": {
+      "micro": [
+        "GS3.04.T05",
+        "GS3.04.T06"
+      ]
+    },
+    "cse-mains-2020-gs3-04": {
+      "micro": [
+        "GS3.06.T01"
+      ]
+    },
+    "cse-mains-2020-gs3-05": {
+      "micro": [
+        "GS3.13.T06",
+        "GS3.11.T01"
+      ]
+    },
+    "cse-mains-2020-gs3-06": {
+      "micro": [
+        "GS3.05.T06"
+      ]
+    },
+    "cse-mains-2020-gs3-07": {
+      "micro": [
+        "GS3.14.T07"
+      ]
+    },
+    "cse-mains-2020-gs3-08": {
+      "micro": [
+        "GS1.11.T01"
+      ]
+    },
+    "cse-mains-2020-gs3-09": {
+      "micro": [
+        "GS3.18.T01"
+      ]
+    },
+    "cse-mains-2020-gs3-10": {
+      "micro": [
+        "GS3.19.T01"
+      ]
+    },
+    "cse-mains-2020-gs3-11": {
+      "micro": [
+        "GS3.01.T04",
+        "GS3.10.T01"
+      ]
+    },
+    "cse-mains-2020-gs3-12": {
+      "micro": [
+        "GS3.03.T01",
+        "GS2.02.T02"
+      ]
+    },
+    "cse-mains-2020-gs3-13": {
+      "micro": [
+        "GS3.04.T01"
+      ]
+    },
+    "cse-mains-2020-gs3-14": {
+      "micro": [
+        "GS3.04.T03",
+        "GS3.04.T04"
+      ]
+    },
+    "cse-mains-2020-gs3-15": {
+      "micro": [
+        "GS3.11.T01"
+      ]
+    },
+    "cse-mains-2020-gs3-16": {
+      "micro": [
+        "GS3.09.T02"
+      ]
+    },
+    "cse-mains-2020-gs3-17": {
+      "micro": [
+        "GS3.14.T04"
+      ]
+    },
+    "cse-mains-2020-gs3-18": {
+      "pointer": [
+        "GS3.15"
+      ],
+      "theme": "mains-hazard-vulnerability-and-risk-reduction"
+    },
+    "cse-mains-2020-gs3-19": {
+      "micro": [
+        "GS3.16.T01"
+      ]
+    },
+    "cse-mains-2020-gs3-20": {
+      "micro": [
+        "GS3.19.T01",
+        "GS3.20.T01"
+      ]
+    },
+    "cse-mains-2020-gs4-01": {
+      "micro": [
+        "GS4.01.T06"
+      ]
+    },
+    "cse-mains-2020-gs4-02": {
+      "micro": [
+        "GS4.04.T01",
+        "GS4.03.T06"
+      ]
+    },
+    "cse-mains-2020-gs4-03": {
+      "micro": [
+        "GS4.05.T01",
+        "GS4.06.T05"
+      ]
+    },
+    "cse-mains-2020-gs4-04": {
+      "micro": [
+        "GS4.06.T02",
+        "GS4.02.T01"
+      ]
+    },
+    "cse-mains-2020-gs4-05": {
+      "micro": [
+        "GS4.01.T04",
+        "GS4.01.T01"
+      ]
+    },
+    "cse-mains-2020-gs4-06": {
+      "micro": [
+        "GS4.05.T03",
+        "GS4.05.T01",
+        "GS4.05.T02"
+      ]
+    },
+    "cse-mains-2020-gs4-07": {
+      "micro": [
+        "GS4.08.T09",
+        "GS4.07.T07"
+      ]
+    },
+    "cse-mains-2020-gs4-08": {
+      "micro": [
+        "GS4.08.T07",
+        "GS4.06.T05"
+      ]
+    },
+    "cse-mains-2020-gs4-09": {
+      "micro": [
+        "GS2.12.T01"
+      ],
+      "pointer": [
+        "GS4.08"
+      ],
+      "theme": "mains-ethical-decision-making-in-case-studies"
+    },
+    "cse-mains-2020-gs4-10": {
+      "micro": [
+        "GS4.08.T01",
+        "GS4.07.T08"
+      ]
+    },
+    "cse-mains-2020-gs4-11": {
+      "micro": [
+        "GS4.08.T07"
+      ]
+    },
+    "cse-mains-2020-gs4-12": {
+      "micro": [
+        "GS4.08.T06",
+        "GS1.07.T06"
+      ]
+    },
+    "cse-mains-2021-gs1-01": {
+      "micro": [
+        "GS1.01.T07",
+        "GS1.01.T09"
+      ]
+    },
+    "cse-mains-2021-gs1-02": {
+      "micro": [
+        "GS1.02.T04"
+      ]
+    },
+    "cse-mains-2021-gs1-03": {
+      "micro": [
+        "GS1.04.T01"
+      ]
+    },
+    "cse-mains-2021-gs1-04": {
+      "micro": [
+        "GS1.12.T05"
+      ]
+    },
+    "cse-mains-2021-gs1-05": {
+      "micro": [
+        "GS1.11.T02"
+      ]
+    },
+    "cse-mains-2021-gs1-06": {
+      "micro": [
+        "GS3.14.T03",
+        "GS1.07.T08"
+      ]
+    },
+    "cse-mains-2021-gs1-07": {
+      "micro": [
+        "GS1.12.T02"
+      ]
+    },
+    "cse-mains-2021-gs1-08": {
+      "pointer": [
+        "GS1.10"
+      ],
+      "theme": "mains-landforms-biomes-and-changing-landscapes"
+    },
+    "cse-mains-2021-gs1-09": {
+      "micro": [
+        "GS1.09.T02"
+      ]
+    },
+    "cse-mains-2021-gs1-10": {
+      "micro": [
+        "GS1.07.T02",
+        "GS3.02.T04",
+        "GS3.02.T03"
+      ]
+    },
+    "cse-mains-2021-gs1-11": {
+      "micro": [
+        "GS1.03.T03"
+      ]
+    },
+    "cse-mains-2021-gs1-12": {
+      "micro": [
+        "GS1.03.T04"
+      ]
+    },
+    "cse-mains-2021-gs1-13": {
+      "micro": [
+        "GS1.05.T03",
+        "GS1.05.T05"
+      ]
+    },
+    "cse-mains-2021-gs1-14": {
+      "micro": [
+        "GS1.10.T01",
+        "GS1.10.T02"
+      ]
+    },
+    "cse-mains-2021-gs1-15": {
+      "micro": [
+        "GS1.12.T06",
+        "GS1.10.T04"
+      ]
+    },
+    "cse-mains-2021-gs1-16": {
+      "micro": [
+        "GS1.11.T03"
+      ]
+    },
+    "cse-mains-2021-gs1-17": {
+      "micro": [
+        "GS1.07.T07",
+        "GS1.08.T03"
+      ]
+    },
+    "cse-mains-2021-gs1-18": {
+      "micro": [
+        "GS1.07.T03"
+      ]
+    },
+    "cse-mains-2021-gs1-19": {
+      "pointer": [
+        "GS1.08"
+      ],
+      "theme": "mains-globalisation-and-social-transformation"
+    },
+    "cse-mains-2021-gs1-20": {
+      "pointer": [
+        "GS1.06"
+      ],
+      "theme": "mains-diversity-identity-and-social-cohesion"
+    },
+    "cse-mains-2021-gs2-01": {
+      "micro": [
+        "GS2.01.T02"
+      ]
+    },
+    "cse-mains-2021-gs2-02": {
+      "micro": [
+        "GS2.06.T03"
+      ]
+    },
+    "cse-mains-2021-gs2-03": {
+      "micro": [
+        "GS2.08.T02",
+        "GS2.02.T02"
+      ]
+    },
+    "cse-mains-2021-gs2-04": {
+      "micro": [
+        "GS2.05.T06"
+      ]
+    },
+    "cse-mains-2021-gs2-05": {
+      "micro": [
+        "GS2.06.T05"
+      ]
+    },
+    "cse-mains-2021-gs2-06": {
+      "micro": [
+        "GS2.13.T01"
+      ]
+    },
+    "cse-mains-2021-gs2-07": {
+      "micro": [
+        "GS2.13.T05"
+      ]
+    },
+    "cse-mains-2021-gs2-08": {
+      "micro": [
+        "GS2.11.T02",
+        "GS2.14.T03"
+      ]
+    },
+    "cse-mains-2021-gs2-09": {
+      "micro": [
+        "GS2.18.T04"
+      ]
+    },
+    "cse-mains-2021-gs2-10": {
+      "micro": [
+        "GS2.19.T01"
+      ]
+    },
+    "cse-mains-2021-gs2-11": {
+      "micro": [
+        "GS2.02.T01",
+        "GS3.20.T03"
+      ]
+    },
+    "cse-mains-2021-gs2-12": {
+      "micro": [
+        "GS2.09.T01"
+      ]
+    },
+    "cse-mains-2021-gs2-13": {
+      "micro": [
+        "GS2.04.T01"
+      ]
+    },
+    "cse-mains-2021-gs2-14": {
+      "micro": [
+        "GS2.05.T05"
+      ]
+    },
+    "cse-mains-2021-gs2-15": {
+      "micro": [
+        "GS2.05.T01"
+      ]
+    },
+    "cse-mains-2021-gs2-16": {
+      "micro": [
+        "GS2.15.T02"
+      ]
+    },
+    "cse-mains-2021-gs2-17": {
+      "micro": [
+        "GS1.07.T01"
+      ]
+    },
+    "cse-mains-2021-gs2-18": {
+      "micro": [
+        "GS2.11.T01"
+      ]
+    },
+    "cse-mains-2021-gs2-19": {
+      "micro": [
+        "GS2.18.T07"
+      ]
+    },
+    "cse-mains-2021-gs2-20": {
+      "micro": [
+        "GS2.18.T05"
+      ]
+    },
+    "cse-mains-2021-gs3-01": {
+      "micro": [
+        "GS3.01.T02"
+      ]
+    },
+    "cse-mains-2021-gs3-02": {
+      "micro": [
+        "GS3.03.T04"
+      ]
+    },
+    "cse-mains-2021-gs3-03": {
+      "micro": [
+        "GS3.07.T02"
+      ]
+    },
+    "cse-mains-2021-gs3-04": {
+      "micro": [
+        "GS3.04.T04"
+      ]
+    },
+    "cse-mains-2021-gs3-05": {
+      "micro": [
+        "GS3.12.T01"
+      ]
+    },
+    "cse-mains-2021-gs3-06": {
+      "micro": [
+        "GS3.09.T02"
+      ]
+    },
+    "cse-mains-2021-gs3-07": {
+      "micro": [
+        "GS3.14.T04"
+      ]
+    },
+    "cse-mains-2021-gs3-08": {
+      "micro": [
+        "GS3.15.T04"
+      ]
+    },
+    "cse-mains-2021-gs3-09": {
+      "micro": [
+        "GS3.18.T04"
+      ]
+    },
+    "cse-mains-2021-gs3-10": {
+      "micro": [
+        "GS3.18.T01"
+      ]
+    },
+    "cse-mains-2021-gs3-11": {
+      "micro": [
+        "GS3.01.T02"
+      ]
+    },
+    "cse-mains-2021-gs3-12": {
+      "micro": [
+        "GS3.10.T02"
+      ],
+      "pointer": [
+        "GS3.09"
+      ],
+      "theme": "mains-infrastructure-financing-and-connectivity"
+    },
+    "cse-mains-2021-gs3-13": {
+      "micro": [
+        "GS3.05.T05",
+        "GS3.05.T03"
+      ]
+    },
+    "cse-mains-2021-gs3-14": {
+      "micro": [
+        "GS3.04.T02"
+      ]
+    },
+    "cse-mains-2021-gs3-15": {
+      "micro": [
+        "GS3.13.T07"
+      ]
+    },
+    "cse-mains-2021-gs3-16": {
+      "pointer": [
+        "GS3.11"
+      ],
+      "theme": "mains-innovation-indigenous-technology-and-applications"
+    },
+    "cse-mains-2021-gs3-17": {
+      "micro": [
+        "GS3.14.T08"
+      ]
+    },
+    "cse-mains-2021-gs3-18": {
+      "micro": [
+        "GS3.15.T05",
+        "GS1.12.T05"
+      ]
+    },
+    "cse-mains-2021-gs3-19": {
+      "micro": [
+        "GS3.17.T03"
+      ]
+    },
+    "cse-mains-2021-gs3-20": {
+      "micro": [
+        "GS3.17.T01",
+        "GS3.19.T04"
+      ]
+    },
+    "cse-mains-2021-gs4-01": {
+      "pointer": [
+        "GS4.03"
+      ],
+      "theme": "mains-integrity-and-foundational-service-values"
+    },
+    "cse-mains-2021-gs4-02": {
+      "pointer": [
+        "GS4.06"
+      ],
+      "theme": "mains-conflicts-of-interest-and-administrative-ethics"
+    },
+    "cse-mains-2021-gs4-03": {
+      "micro": [
+        "GS4.05.T03",
+        "GS4.05.T01"
+      ]
+    },
+    "cse-mains-2021-gs4-04": {
+      "micro": [
+        "GS4.02.T01",
+        "GS4.04.T03"
+      ]
+    },
+    "cse-mains-2021-gs4-05": {
+      "micro": [
+        "GS4.03.T02",
+        "GS4.06.T05"
+      ]
+    },
+    "cse-mains-2021-gs4-06": {
+      "micro": [
+        "GS4.06.T03",
+        "GS2.15.T05",
+        "GS4.03.T01"
+      ]
+    },
+    "cse-mains-2021-gs4-07": {
+      "micro": [
+        "GS4.07.T08"
+      ],
+      "pointer": [
+        "GS4.08"
+      ],
+      "theme": "mains-ethical-decision-making-in-case-studies"
+    },
+    "cse-mains-2021-gs4-08": {
+      "micro": [
+        "GS4.08.T02"
+      ]
+    },
+    "cse-mains-2021-gs4-09": {
+      "micro": [
+        "GS4.08.T02"
+      ]
+    },
+    "cse-mains-2021-gs4-10": {
+      "micro": [
+        "GS4.08.T09",
+        "GS4.08.T06"
+      ]
+    },
+    "cse-mains-2021-gs4-11": {
+      "micro": [
+        "GS4.08.T07"
+      ]
+    },
+    "cse-mains-2021-gs4-12": {
+      "micro": [
+        "GS4.07.T05"
+      ],
+      "pointer": [
+        "GS4.08"
+      ],
+      "theme": "mains-ethical-decision-making-in-case-studies"
+    },
+    "cse-mains-2022-gs1-01": {
+      "micro": [
+        "GS1.01.T04",
+        "GS1.01.T01"
+      ]
+    },
+    "cse-mains-2022-gs1-02": {
+      "micro": [
+        "GS1.02.T01"
+      ]
+    },
+    "cse-mains-2022-gs1-03": {
+      "micro": [
+        "GS1.02.T03"
+      ]
+    },
+    "cse-mains-2022-gs1-04": {
+      "micro": [
+        "GS1.10.T01"
+      ]
+    },
+    "cse-mains-2022-gs1-05": {
+      "micro": [
+        "GS3.15.T03",
+        "GS3.15.T06"
+      ]
+    },
+    "cse-mains-2022-gs1-06": {
+      "micro": [
+        "GS1.11.T02"
+      ]
+    },
+    "cse-mains-2022-gs1-07": {
+      "micro": [
+        "GS1.11.T03",
+        "GS3.09.T02"
+      ]
+    },
+    "cse-mains-2022-gs1-08": {
+      "micro": [
+        "GS1.06.T03"
+      ]
+    },
+    "cse-mains-2022-gs1-09": {
+      "micro": [
+        "GS1.07.T07",
+        "GS1.08.T02"
+      ]
+    },
+    "cse-mains-2022-gs1-10": {
+      "micro": [
+        "GS1.09.T02"
+      ]
+    },
+    "cse-mains-2022-gs1-11": {
+      "micro": [
+        "GS1.04.T02"
+      ]
+    },
+    "cse-mains-2022-gs1-12": {
+      "pointer": [
+        "GS1.01"
+      ],
+      "theme": "mains-architecture-performing-arts-and-material-heritage"
+    },
+    "cse-mains-2022-gs1-13": {
+      "micro": [
+        "GS1.01.T04"
+      ]
+    },
+    "cse-mains-2022-gs1-14": {
+      "micro": [
+        "GS1.10.T05"
+      ]
+    },
+    "cse-mains-2022-gs1-15": {
+      "micro": [
+        "GS1.11.T04"
+      ]
+    },
+    "cse-mains-2022-gs1-16": {
+      "pointer": [
+        "GS1.11"
+      ],
+      "theme": "mains-location-of-economic-activity-and-trade-geography"
+    },
+    "cse-mains-2022-gs1-17": {
+      "micro": [
+        "GS1.10.T02"
+      ]
+    },
+    "cse-mains-2022-gs1-18": {
+      "pointer": [
+        "GS1.06"
+      ],
+      "theme": "mains-diversity-identity-and-social-cohesion"
+    },
+    "cse-mains-2022-gs1-19": {
+      "micro": [
+        "GS1.09.T05"
+      ]
+    },
+    "cse-mains-2022-gs1-20": {
+      "pointer": [
+        "GS1.08"
+      ],
+      "theme": "mains-globalisation-and-social-transformation"
+    },
+    "cse-mains-2022-gs2-01": {
+      "micro": [
+        "GS2.03.T01",
+        "GS2.01.T03"
+      ]
+    },
+    "cse-mains-2022-gs2-02": {
+      "micro": [
+        "GS2.01.T03"
+      ]
+    },
+    "cse-mains-2022-gs2-03": {
+      "micro": [
+        "GS2.02.T05"
+      ]
+    },
+    "cse-mains-2022-gs2-04": {
+      "micro": [
+        "GS2.05.T02"
+      ]
+    },
+    "cse-mains-2022-gs2-05": {
+      "micro": [
+        "GS2.08.T05"
+      ]
+    },
+    "cse-mains-2022-gs2-06": {
+      "micro": [
+        "GS3.10.T01"
+      ],
+      "pointer": [
+        "GS3.09"
+      ],
+      "theme": "mains-infrastructure-financing-and-connectivity"
+    },
+    "cse-mains-2022-gs2-07": {
+      "micro": [
+        "GS2.12.T02"
+      ]
+    },
+    "cse-mains-2022-gs2-08": {
+      "micro": [
+        "GS2.10.T01",
+        "GS2.15.T01"
+      ]
+    },
+    "cse-mains-2022-gs2-09": {
+      "micro": [
+        "GS2.17.T05"
+      ]
+    },
+    "cse-mains-2022-gs2-10": {
+      "micro": [
+        "GS2.18.T06"
+      ]
+    },
+    "cse-mains-2022-gs2-11": {
+      "micro": [
+        "GS2.07.T03"
+      ]
+    },
+    "cse-mains-2022-gs2-12": {
+      "micro": [
+        "GS2.06.T01"
+      ]
+    },
+    "cse-mains-2022-gs2-13": {
+      "micro": [
+        "GS2.02.T01"
+      ]
+    },
+    "cse-mains-2022-gs2-14": {
+      "micro": [
+        "GS2.04.T02",
+        "GS2.06.T01"
+      ]
+    },
+    "cse-mains-2022-gs2-15": {
+      "micro": [
+        "GS2.08.T01"
+      ]
+    },
+    "cse-mains-2022-gs2-16": {
+      "micro": [
+        "GS2.14.T02",
+        "GS3.01.T06"
+      ]
+    },
+    "cse-mains-2022-gs2-17": {
+      "micro": [
+        "GS2.11.T04",
+        "GS2.11.T03"
+      ]
+    },
+    "cse-mains-2022-gs2-18": {
+      "micro": [
+        "GS2.13.T03"
+      ]
+    },
+    "cse-mains-2022-gs2-19": {
+      "micro": [
+        "GS2.18.T07",
+        "GS2.18.T03"
+      ]
+    },
+    "cse-mains-2022-gs2-20": {
+      "micro": [
+        "GS3.14.T08"
+      ]
+    },
+    "cse-mains-2022-gs3-01": {
+      "micro": [
+        "GS3.10.T01",
+        "GS3.09.T03"
+      ]
+    },
+    "cse-mains-2022-gs3-02": {
+      "micro": [
+        "GS3.02.T01"
+      ]
+    },
+    "cse-mains-2022-gs3-03": {
+      "micro": [
+        "GS3.05.T03"
+      ]
+    },
+    "cse-mains-2022-gs3-04": {
+      "micro": [
+        "GS3.06.T01"
+      ]
+    },
+    "cse-mains-2022-gs3-05": {
+      "micro": [
+        "GS2.13.T01",
+        "GS1.07.T04"
+      ]
+    },
+    "cse-mains-2022-gs3-06": {
+      "pointer": [
+        "GS3.14"
+      ],
+      "theme": "mains-biodiversity-habitats-and-conservation"
+    },
+    "cse-mains-2022-gs3-07": {
+      "micro": [
+        "GS3.14.T04"
+      ]
+    },
+    "cse-mains-2022-gs3-08": {
+      "micro": [
+        "GS1.10.T02",
+        "GS3.15.T01"
+      ]
+    },
+    "cse-mains-2022-gs3-09": {
+      "micro": [
+        "GS3.19.T04"
+      ]
+    },
+    "cse-mains-2022-gs3-10": {
+      "micro": [
+        "GS3.19.T02"
+      ]
+    },
+    "cse-mains-2022-gs3-11": {
+      "micro": [
+        "GS3.01.T03",
+        "GS3.01.T02"
+      ]
+    },
+    "cse-mains-2022-gs3-12": {
+      "micro": [
+        "GS3.09.T02",
+        "GS3.14.T08"
+      ]
+    },
+    "cse-mains-2022-gs3-13": {
+      "micro": [
+        "GS3.04.T05"
+      ]
+    },
+    "cse-mains-2022-gs3-14": {
+      "micro": [
+        "GS3.05.T07"
+      ],
+      "pointer": [
+        "GS3.04"
+      ],
+      "theme": "mains-cropping-systems-farm-productivity-and-irrigation"
+    },
+    "cse-mains-2022-gs3-15": {
+      "micro": [
+        "GS3.13.T01"
+      ]
+    },
+    "cse-mains-2022-gs3-16": {
+      "micro": [
+        "GS3.11.T01"
+      ]
+    },
+    "cse-mains-2022-gs3-17": {
+      "micro": [
+        "GS3.14.T08"
+      ]
+    },
+    "cse-mains-2022-gs3-18": {
+      "micro": [
+        "GS3.14.T03",
+        "GS1.12.T05"
+      ]
+    },
+    "cse-mains-2022-gs3-19": {
+      "micro": [
+        "GS3.18.T01"
+      ]
+    },
+    "cse-mains-2022-gs3-20": {
+      "micro": [
+        "GS3.16.T01"
+      ]
+    },
+    "cse-mains-2022-gs4-01": {
+      "micro": [
+        "GS4.07.T06",
+        "GS4.03.T05"
+      ]
+    },
+    "cse-mains-2022-gs4-02": {
+      "micro": [
+        "GS4.02.T02",
+        "GS4.01.T01"
+      ]
+    },
+    "cse-mains-2022-gs4-03": {
+      "micro": [
+        "GS4.05.T03",
+        "GS4.01.T05"
+      ]
+    },
+    "cse-mains-2022-gs4-04": {
+      "micro": [
+        "GS4.07.T06",
+        "GS2.15.T01"
+      ]
+    },
+    "cse-mains-2022-gs4-05": {
+      "micro": [
+        "GS4.06.T05",
+        "GS4.06.T01"
+      ]
+    },
+    "cse-mains-2022-gs4-06": {
+      "micro": [
+        "GS4.07.T08",
+        "GS4.06.T07"
+      ]
+    },
+    "cse-mains-2022-gs4-07": {
+      "micro": [
+        "GS4.08.T07"
+      ]
+    },
+    "cse-mains-2022-gs4-08": {
+      "micro": [
+        "GS4.08.T01"
+      ]
+    },
+    "cse-mains-2022-gs4-09": {
+      "micro": [
+        "GS4.08.T05",
+        "GS4.07.T08"
+      ]
+    },
+    "cse-mains-2022-gs4-10": {
+      "micro": [
+        "GS4.08.T07"
+      ]
+    },
+    "cse-mains-2022-gs4-11": {
+      "micro": [
+        "GS4.03.T05"
+      ],
+      "pointer": [
+        "GS4.08"
+      ],
+      "theme": "mains-ethical-decision-making-in-case-studies"
+    },
+    "cse-mains-2022-gs4-12": {
+      "micro": [
+        "GS4.08.T05",
+        "GS4.08.T04"
+      ]
+    },
+    "cse-mains-2023-gs1-01": {
+      "pointer": [
+        "GS1.01"
+      ],
+      "theme": "mains-early-indian-societies-and-historical-sources"
+    },
+    "cse-mains-2023-gs1-02": {
+      "micro": [
+        "GS1.03.T04",
+        "GS1.02.T05"
+      ]
+    },
+    "cse-mains-2023-gs1-03": {
+      "micro": [
+        "GS1.05.T01"
+      ]
+    },
+    "cse-mains-2023-gs1-04": {
+      "micro": [
+        "GS3.14.T09",
+        "GS3.05.T05"
+      ]
+    },
+    "cse-mains-2023-gs1-05": {
+      "micro": [
+        "GS1.11.T01"
+      ]
+    },
+    "cse-mains-2023-gs1-06": {
+      "micro": [
+        "GS1.12.T06"
+      ]
+    },
+    "cse-mains-2023-gs1-07": {
+      "micro": [
+        "GS1.10.T03"
+      ]
+    },
+    "cse-mains-2023-gs1-08": {
+      "micro": [
+        "GS1.06.T03"
+      ]
+    },
+    "cse-mains-2023-gs1-09": {
+      "pointer": [
+        "GS1.07"
+      ],
+      "theme": "mains-gender-family-and-changing-social-roles"
+    },
+    "cse-mains-2023-gs1-10": {
+      "micro": [
+        "GS1.06.T03"
+      ]
+    },
+    "cse-mains-2023-gs1-11": {
+      "micro": [
+        "GS1.01.T10"
+      ]
+    },
+    "cse-mains-2023-gs1-12": {
+      "pointer": [
+        "GS1.01"
+      ],
+      "theme": "mains-early-indian-societies-and-historical-sources"
+    },
+    "cse-mains-2023-gs1-13": {
+      "micro": [
+        "GS1.03.T02"
+      ]
+    },
+    "cse-mains-2023-gs1-14": {
+      "micro": [
+        "GS3.15.T03"
+      ],
+      "pointer": [
+        "GS1.11"
+      ],
+      "theme": "mains-resources-minerals-and-energy-geography"
+    },
+    "cse-mains-2023-gs1-15": {
+      "micro": [
+        "GS1.12.T08"
+      ]
+    },
+    "cse-mains-2023-gs1-16": {
+      "micro": [
+        "GS3.01.T02",
+        "GS1.07.T05"
+      ]
+    },
+    "cse-mains-2023-gs1-17": {
+      "micro": [
+        "GS3.05.T06",
+        "GS3.05.T05"
+      ]
+    },
+    "cse-mains-2023-gs1-18": {
+      "micro": [
+        "GS1.07.T07"
+      ]
+    },
+    "cse-mains-2023-gs1-19": {
+      "micro": [
+        "GS1.06.T02"
+      ]
+    },
+    "cse-mains-2023-gs1-20": {
+      "micro": [
+        "GS1.09.T03",
+        "GS1.08.T02"
+      ]
+    },
+    "cse-mains-2023-gs2-01": {
+      "micro": [
+        "GS2.06.T03"
+      ]
+    },
+    "cse-mains-2023-gs2-02": {
+      "micro": [
+        "GS2.06.T04"
+      ]
+    },
+    "cse-mains-2023-gs2-03": {
+      "micro": [
+        "GS2.02.T06"
+      ]
+    },
+    "cse-mains-2023-gs2-04": {
+      "micro": [
+        "GS2.04.T02"
+      ]
+    },
+    "cse-mains-2023-gs2-05": {
+      "micro": [
+        "GS2.05.T02"
+      ]
+    },
+    "cse-mains-2023-gs2-06": {
+      "micro": [
+        "GS2.13.T05"
+      ]
+    },
+    "cse-mains-2023-gs2-07": {
+      "micro": [
+        "GS2.09.T02"
+      ]
+    },
+    "cse-mains-2023-gs2-08": {
+      "micro": [
+        "GS2.15.T01"
+      ]
+    },
+    "cse-mains-2023-gs2-09": {
+      "micro": [
+        "GS2.18.T07"
+      ]
+    },
+    "cse-mains-2023-gs2-10": {
+      "micro": [
+        "GS2.19.T04"
+      ]
+    },
+    "cse-mains-2023-gs2-11": {
+      "micro": [
+        "GS2.01.T03"
+      ]
+    },
+    "cse-mains-2023-gs2-12": {
+      "micro": [
+        "GS2.01.T03",
+        "GS2.12.T01"
+      ]
+    },
+    "cse-mains-2023-gs2-13": {
+      "micro": [
+        "GS2.02.T04"
+      ]
+    },
+    "cse-mains-2023-gs2-14": {
+      "micro": [
+        "GS2.11.T01",
+        "GS1.07.T01"
+      ]
+    },
+    "cse-mains-2023-gs2-15": {
+      "micro": [
+        "GS2.02.T02",
+        "GS3.03.T01"
+      ]
+    },
+    "cse-mains-2023-gs2-16": {
+      "micro": [
+        "GS2.05.T01"
+      ]
+    },
+    "cse-mains-2023-gs2-17": {
+      "micro": [
+        "GS2.10.T01"
+      ]
+    },
+    "cse-mains-2023-gs2-18": {
+      "micro": [
+        "GS2.13.T05"
+      ]
+    },
+    "cse-mains-2023-gs2-19": {
+      "micro": [
+        "GS2.19.T01"
+      ]
+    },
+    "cse-mains-2023-gs2-20": {
+      "pointer": [
+        "GS2.20"
+      ],
+      "theme": "mains-multilateral-institutions-and-global-governance"
+    },
+    "cse-mains-2023-gs3-01": {
+      "micro": [
+        "GS3.08.T03",
+        "GS3.08.T02"
+      ]
+    },
+    "cse-mains-2023-gs3-02": {
+      "micro": [
+        "GS2.15.T02"
+      ],
+      "pointer": [
+        "GS3.01"
+      ],
+      "theme": "mains-growth-planning-and-structural-change"
+    },
+    "cse-mains-2023-gs3-03": {
+      "micro": [
+        "GS3.04.T07",
+        "GS3.04.T05"
+      ]
+    },
+    "cse-mains-2023-gs3-04": {
+      "micro": [
+        "GS3.07.T02"
+      ]
+    },
+    "cse-mains-2023-gs3-05": {
+      "micro": [
+        "GS3.13.T03",
+        "GS3.11.T01"
+      ]
+    },
+    "cse-mains-2023-gs3-06": {
+      "micro": [
+        "GS3.11.T03",
+        "GS3.13.T07"
+      ]
+    },
+    "cse-mains-2023-gs3-07": {
+      "pointer": [
+        "GS3.15"
+      ],
+      "theme": "mains-hazard-vulnerability-and-risk-reduction"
+    },
+    "cse-mains-2023-gs3-08": {
+      "micro": [
+        "GS3.14.T05",
+        "GS1.10.T06"
+      ]
+    },
+    "cse-mains-2023-gs3-09": {
+      "micro": [
+        "GS3.16.T03",
+        "GS3.17.T01"
+      ]
+    },
+    "cse-mains-2023-gs3-10": {
+      "micro": [
+        "GS3.19.T01",
+        "GS3.19.T03"
+      ]
+    },
+    "cse-mains-2023-gs3-11": {
+      "micro": [
+        "GS3.01.T03"
+      ]
+    },
+    "cse-mains-2023-gs3-12": {
+      "micro": [
+        "GS3.02.T04",
+        "GS1.07.T02"
+      ]
+    },
+    "cse-mains-2023-gs3-13": {
+      "micro": [
+        "GS3.04.T01"
+      ]
+    },
+    "cse-mains-2023-gs3-14": {
+      "micro": [
+        "GS3.05.T01",
+        "GS2.20.T03"
+      ]
+    },
+    "cse-mains-2023-gs3-15": {
+      "micro": [
+        "GS3.11.T03",
+        "GS3.14.T08"
+      ]
+    },
+    "cse-mains-2023-gs3-16": {
+      "micro": [
+        "GS3.13.T01"
+      ]
+    },
+    "cse-mains-2023-gs3-17": {
+      "micro": [
+        "GS3.14.T03"
+      ]
+    },
+    "cse-mains-2023-gs3-18": {
+      "micro": [
+        "GS3.14.T09"
+      ]
+    },
+    "cse-mains-2023-gs3-19": {
+      "micro": [
+        "GS3.20.T02",
+        "GS3.20.T03"
+      ]
+    },
+    "cse-mains-2023-gs3-20": {
+      "micro": [
+        "GS3.19.T04"
+      ]
+    },
+    "cse-mains-2023-gs4-01": {
+      "micro": [
+        "GS4.06.T07",
+        "GS4.06.T05",
+        "GS4.06.T06"
+      ]
+    },
+    "cse-mains-2023-gs4-02": {
+      "micro": [
+        "GS4.07.T08",
+        "GS4.02.T04"
+      ]
+    },
+    "cse-mains-2023-gs4-03": {
+      "micro": [
+        "GS4.05.T03",
+        "GS4.05.T01"
+      ]
+    },
+    "cse-mains-2023-gs4-04": {
+      "micro": [
+        "GS4.04.T01"
+      ]
+    },
+    "cse-mains-2023-gs4-05": {
+      "micro": [
+        "GS4.06.T02"
+      ],
+      "pointer": [
+        "GS4.07"
+      ]
+    },
+    "cse-mains-2023-gs4-06": {
+      "micro": [
+        "GS4.05.T01"
+      ]
+    },
+    "cse-mains-2023-gs4-07": {
+      "micro": [
+        "GS4.08.T02"
+      ]
+    },
+    "cse-mains-2023-gs4-08": {
+      "micro": [
+        "GS4.08.T06",
+        "GS4.08.T09"
+      ]
+    },
+    "cse-mains-2023-gs4-09": {
+      "micro": [
+        "GS1.07.T02"
+      ],
+      "pointer": [
+        "GS4.08"
+      ],
+      "theme": "mains-ethical-decision-making-in-case-studies"
+    },
+    "cse-mains-2023-gs4-10": {
+      "micro": [
+        "GS4.08.T01"
+      ]
+    },
+    "cse-mains-2023-gs4-11": {
+      "micro": [
+        "GS4.08.T03"
+      ]
+    },
+    "cse-mains-2023-gs4-12": {
+      "micro": [
+        "GS4.08.T08"
+      ]
+    },
+    "cse-mains-2024-gs1-01": {
+      "micro": [
+        "GS1.01.T10"
+      ]
+    },
+    "cse-mains-2024-gs1-02": {
+      "micro": [
+        "GS1.01.T01",
+        "GS1.01.T09"
+      ]
+    },
+    "cse-mains-2024-gs1-03": {
+      "micro": [
+        "GS1.03.T04"
+      ]
+    },
+    "cse-mains-2024-gs1-04": {
+      "micro": [
+        "GS1.12.T04"
+      ]
+    },
+    "cse-mains-2024-gs1-05": {
+      "micro": [
+        "GS1.07.T06"
+      ]
+    },
+    "cse-mains-2024-gs1-06": {
+      "micro": [
+        "GS1.10.T02"
+      ]
+    },
+    "cse-mains-2024-gs1-07": {
+      "micro": [
+        "GS1.07.T03"
+      ]
+    },
+    "cse-mains-2024-gs1-08": {
+      "micro": [
+        "GS1.07.T01"
+      ]
+    },
+    "cse-mains-2024-gs1-09": {
+      "micro": [
+        "GS1.06.T03",
+        "GS1.06.T02"
+      ]
+    },
+    "cse-mains-2024-gs1-10": {
+      "micro": [
+        "GS2.11.T01"
+      ]
+    },
+    "cse-mains-2024-gs1-11": {
+      "micro": [
+        "GS1.01.T01",
+        "GS1.01.T04"
+      ]
+    },
+    "cse-mains-2024-gs1-12": {
+      "micro": [
+        "GS1.05.T05"
+      ]
+    },
+    "cse-mains-2024-gs1-13": {
+      "micro": [
+        "GS1.02.T03",
+        "GS1.05.T01"
+      ]
+    },
+    "cse-mains-2024-gs1-14": {
+      "micro": [
+        "GS1.11.T01",
+        "GS3.05.T05"
+      ]
+    },
+    "cse-mains-2024-gs1-15": {
+      "micro": [
+        "GS1.10.T02"
+      ]
+    },
+    "cse-mains-2024-gs1-16": {
+      "micro": [
+        "GS1.10.T02"
+      ]
+    },
+    "cse-mains-2024-gs1-17": {
+      "micro": [
+        "GS1.09.T04"
+      ]
+    },
+    "cse-mains-2024-gs1-18": {
+      "micro": [
+        "GS2.12.T04",
+        "GS1.07.T05"
+      ]
+    },
+    "cse-mains-2024-gs1-19": {
+      "micro": [
+        "GS1.08.T01",
+        "GS1.07.T06"
+      ]
+    },
+    "cse-mains-2024-gs1-20": {
+      "micro": [
+        "GS1.06.T01",
+        "GS1.07.T05"
+      ]
+    },
+    "cse-mains-2024-gs2-01": {
+      "micro": [
+        "GS2.07.T03"
+      ]
+    },
+    "cse-mains-2024-gs2-02": {
+      "micro": [
+        "GS2.03.T03"
+      ]
+    },
+    "cse-mains-2024-gs2-03": {
+      "micro": [
+        "GS2.06.T02",
+        "GS2.05.T06"
+      ]
+    },
+    "cse-mains-2024-gs2-04": {
+      "micro": [
+        "GS2.08.T03"
+      ]
+    },
+    "cse-mains-2024-gs2-05": {
+      "micro": [
+        "GS2.02.T05",
+        "GS2.02.T06"
+      ]
+    },
+    "cse-mains-2024-gs2-06": {
+      "micro": [
+        "GS2.11.T01"
+      ]
+    },
+    "cse-mains-2024-gs2-07": {
+      "micro": [
+        "GS2.14.T03"
+      ]
+    },
+    "cse-mains-2024-gs2-08": {
+      "micro": [
+        "GS2.16.T03"
+      ]
+    },
+    "cse-mains-2024-gs2-09": {
+      "micro": [
+        "GS2.19.T01"
+      ]
+    },
+    "cse-mains-2024-gs2-10": {
+      "pointer": [
+        "GS2.18"
+      ],
+      "theme": "mains-regional-blocs-and-strategic-partnerships"
+    },
+    "cse-mains-2024-gs2-11": {
+      "pointer": [
+        "GS2.13"
+      ],
+      "theme": "mains-education-skills-and-human-development"
+    },
+    "cse-mains-2024-gs2-12": {
+      "micro": [
+        "GS2.01.T03"
+      ]
+    },
+    "cse-mains-2024-gs2-13": {
+      "micro": [
+        "GS2.02.T03",
+        "GS2.02.T01"
+      ]
+    },
+    "cse-mains-2024-gs2-14": {
+      "micro": [
+        "GS2.03.T01"
+      ]
+    },
+    "cse-mains-2024-gs2-15": {
+      "micro": [
+        "GS2.04.T01",
+        "GS1.09.T05"
+      ]
+    },
+    "cse-mains-2024-gs2-16": {
+      "micro": [
+        "GS2.15.T03"
+      ]
+    },
+    "cse-mains-2024-gs2-17": {
+      "micro": [
+        "GS2.13.T01",
+        "GS2.13.T02"
+      ]
+    },
+    "cse-mains-2024-gs2-18": {
+      "micro": [
+        "GS2.15.T01"
+      ]
+    },
+    "cse-mains-2024-gs2-19": {
+      "micro": [
+        "GS2.20.T01",
+        "GS3.17.T01"
+      ]
+    },
+    "cse-mains-2024-gs2-20": {
+      "micro": [
+        "GS2.17.T05"
+      ]
+    },
+    "cse-mains-2024-gs3-01": {
+      "micro": [
+        "GS3.03.T02"
+      ]
+    },
+    "cse-mains-2024-gs3-02": {
+      "micro": [
+        "GS3.01.T06"
+      ]
+    },
+    "cse-mains-2024-gs3-03": {
+      "micro": [
+        "GS3.07.T02"
+      ]
+    },
+    "cse-mains-2024-gs3-04": {
+      "micro": [
+        "GS3.05.T05",
+        "GS3.04.T01"
+      ]
+    },
+    "cse-mains-2024-gs3-05": {
+      "micro": [
+        "GS3.13.T08"
+      ]
+    },
+    "cse-mains-2024-gs3-06": {
+      "micro": [
+        "GS3.09.T03"
+      ]
+    },
+    "cse-mains-2024-gs3-07": {
+      "micro": [
+        "GS3.14.T05"
+      ]
+    },
+    "cse-mains-2024-gs3-08": {
+      "micro": [
+        "GS3.14.T07",
+        "GS2.11.T01"
+      ]
+    },
+    "cse-mains-2024-gs3-09": {
+      "micro": [
+        "GS3.19.T03",
+        "GS3.17.T01"
+      ]
+    },
+    "cse-mains-2024-gs3-10": {
+      "micro": [
+        "GS3.18.T01"
+      ]
+    },
+    "cse-mains-2024-gs3-11": {
+      "micro": [
+        "GS3.01.T03",
+        "GS3.02.T03"
+      ]
+    },
+    "cse-mains-2024-gs3-12": {
+      "micro": [
+        "GS3.09.T05"
+      ]
+    },
+    "cse-mains-2024-gs3-13": {
+      "micro": [
+        "GS3.04.T03"
+      ]
+    },
+    "cse-mains-2024-gs3-14": {
+      "micro": [
+        "GS3.05.T04",
+        "GS3.04.T06"
+      ]
+    },
+    "cse-mains-2024-gs3-15": {
+      "micro": [
+        "GS1.11.T01"
+      ],
+      "pointer": [
+        "GS3.11"
+      ],
+      "theme": "mains-innovation-indigenous-technology-and-applications"
+    },
+    "cse-mains-2024-gs3-16": {
+      "pointer": [
+        "GS3.13"
+      ],
+      "theme": "mains-space-exploration-and-satellite-applications"
+    },
+    "cse-mains-2024-gs3-17": {
+      "pointer": [
+        "GS3.15"
+      ],
+      "theme": "mains-hazard-vulnerability-and-risk-reduction"
+    },
+    "cse-mains-2024-gs3-18": {
+      "micro": [
+        "GS3.15.T01"
+      ]
+    },
+    "cse-mains-2024-gs3-19": {
+      "micro": [
+        "GS3.19.T01"
+      ]
+    },
+    "cse-mains-2024-gs3-20": {
+      "micro": [
+        "GS3.18.T02"
+      ]
+    },
+    "cse-mains-2024-gs4-01": {
+      "micro": [
+        "GS4.01.T01"
+      ],
+      "pointer": [
+        "GS4.06"
+      ]
+    },
+    "cse-mains-2024-gs4-02": {
+      "micro": [
+        "GS4.06.T05"
+      ]
+    },
+    "cse-mains-2024-gs4-03": {
+      "micro": [
+        "GS4.05.T03",
+        "GS4.05.T01",
+        "GS4.05.T02"
+      ]
+    },
+    "cse-mains-2024-gs4-04": {
+      "micro": [
+        "GS4.06.T02"
+      ]
+    },
+    "cse-mains-2024-gs4-05": {
+      "micro": [
+        "GS4.07.T03"
+      ]
+    },
+    "cse-mains-2024-gs4-06": {
+      "micro": [
+        "GS4.07.T06",
+        "GS2.16.T02"
+      ]
+    },
+    "cse-mains-2024-gs4-07": {
+      "micro": [
+        "GS4.08.T08",
+        "GS4.08.T05"
+      ]
+    },
+    "cse-mains-2024-gs4-08": {
+      "micro": [
+        "GS3.17.T02"
+      ],
+      "pointer": [
+        "GS4.08"
+      ],
+      "theme": "mains-ethical-decision-making-in-case-studies"
+    },
+    "cse-mains-2024-gs4-09": {
+      "micro": [
+        "GS4.08.T06",
+        "GS3.16.T01"
+      ]
+    },
+    "cse-mains-2024-gs4-10": {
+      "micro": [
+        "GS4.08.T07",
+        "GS4.06.T01"
+      ]
+    },
+    "cse-mains-2024-gs4-11": {
+      "micro": [
+        "GS4.08.T09",
+        "GS4.08.T06"
+      ]
+    },
+    "cse-mains-2024-gs4-12": {
+      "micro": [
+        "GS4.08.T07",
+        "GS4.08.T02"
+      ]
+    },
+    "cse-mains-2025-gs1-01": {
+      "micro": [
+        "GS1.01.T10"
+      ]
+    },
+    "cse-mains-2025-gs1-02": {
+      "pointer": [
+        "GS1.01"
+      ],
+      "theme": "mains-religion-literature-and-cultural-exchange"
+    },
+    "cse-mains-2025-gs1-03": {
+      "micro": [
+        "GS1.01.T04"
+      ]
+    },
+    "cse-mains-2025-gs1-04": {
+      "micro": [
+        "GS3.14.T09"
+      ]
+    },
+    "cse-mains-2025-gs1-05": {
+      "pointer": [
+        "GS1.11"
+      ],
+      "theme": "mains-location-of-economic-activity-and-trade-geography"
+    },
+    "cse-mains-2025-gs1-06": {
+      "micro": [
+        "GS1.11.T03",
+        "GS3.09.T02"
+      ]
+    },
+    "cse-mains-2025-gs1-07": {
+      "micro": [
+        "GS1.12.T03"
+      ]
+    },
+    "cse-mains-2025-gs1-08": {
+      "micro": [
+        "GS1.07.T08",
+        "GS1.07.T05"
+      ]
+    },
+    "cse-mains-2025-gs1-09": {
+      "pointer": [
+        "GS2.16"
+      ],
+      "theme": "mains-administrative-reform-and-public-service-delivery"
+    },
+    "cse-mains-2025-gs1-10": {
+      "micro": [
+        "GS1.08.T02"
+      ]
+    },
+    "cse-mains-2025-gs1-11": {
+      "micro": [
+        "GS1.02.T04",
+        "GS1.09.T01"
+      ]
+    },
+    "cse-mains-2025-gs1-12": {
+      "micro": [
+        "GS1.04.T03"
+      ]
+    },
+    "cse-mains-2025-gs1-13": {
+      "micro": [
+        "GS1.05.T02"
+      ]
+    },
+    "cse-mains-2025-gs1-14": {
+      "micro": [
+        "GS1.11.T03"
+      ]
+    },
+    "cse-mains-2025-gs1-15": {
+      "micro": [
+        "GS3.13.T02",
+        "GS3.13.T03"
+      ]
+    },
+    "cse-mains-2025-gs1-16": {
+      "micro": [
+        "GS1.12.T01",
+        "GS1.10.T01"
+      ]
+    },
+    "cse-mains-2025-gs1-17": {
+      "micro": [
+        "GS1.07.T03",
+        "GS1.11.T01"
+      ]
+    },
+    "cse-mains-2025-gs1-18": {
+      "micro": [
+        "GS1.08.T02",
+        "GS3.06.T01"
+      ]
+    },
+    "cse-mains-2025-gs1-19": {
+      "micro": [
+        "GS1.07.T05"
+      ],
+      "pointer": [
+        "GS3.14"
+      ],
+      "theme": "mains-environmental-governance-and-sustainability"
+    },
+    "cse-mains-2025-gs1-20": {
+      "micro": [
+        "GS1.09.T02",
+        "GS3.16.T02"
+      ]
+    },
+    "cse-mains-2025-gs2-01": {
+      "micro": [
+        "GS2.07.T01"
+      ]
+    },
+    "cse-mains-2025-gs2-02": {
+      "micro": [
+        "GS2.09.T03"
+      ]
+    },
+    "cse-mains-2025-gs2-03": {
+      "micro": [
+        "GS2.06.T01",
+        "GS2.04.T02"
+      ]
+    },
+    "cse-mains-2025-gs2-04": {
+      "micro": [
+        "GS2.02.T01"
+      ]
+    },
+    "cse-mains-2025-gs2-05": {
+      "pointer": [
+        "GS2.08"
+      ],
+      "theme": "mains-oversight-regulatory-and-constitutional-bodies"
+    },
+    "cse-mains-2025-gs2-06": {
+      "micro": [
+        "GS1.07.T01"
+      ]
+    },
+    "cse-mains-2025-gs2-07": {
+      "micro": [
+        "GS2.15.T01"
+      ]
+    },
+    "cse-mains-2025-gs2-08": {
+      "micro": [
+        "GS2.11.T01"
+      ]
+    },
+    "cse-mains-2025-gs2-09": {
+      "micro": [
+        "GS2.18.T04"
+      ]
+    },
+    "cse-mains-2025-gs2-10": {
+      "pointer": [
+        "GS2.19"
+      ],
+      "theme": "mains-foreign-policy-and-changing-world-order"
+    },
+    "cse-mains-2025-gs2-11": {
+      "micro": [
+        "GS2.01.T02",
+        "GS2.06.T03"
+      ]
+    },
+    "cse-mains-2025-gs2-12": {
+      "micro": [
+        "GS2.01.T05"
+      ]
+    },
+    "cse-mains-2025-gs2-13": {
+      "micro": [
+        "GS2.06.T03"
+      ]
+    },
+    "cse-mains-2025-gs2-14": {
+      "micro": [
+        "GS2.02.T02"
+      ]
+    },
+    "cse-mains-2025-gs2-15": {
+      "micro": [
+        "GS2.06.T05"
+      ]
+    },
+    "cse-mains-2025-gs2-16": {
+      "micro": [
+        "GS2.14.T02",
+        "GS3.02.T02"
+      ]
+    },
+    "cse-mains-2025-gs2-17": {
+      "micro": [
+        "GS2.10.T02",
+        "GS2.11.T03"
+      ]
+    },
+    "cse-mains-2025-gs2-18": {
+      "micro": [
+        "GS2.09.T01",
+        "GS2.12.T01"
+      ]
+    },
+    "cse-mains-2025-gs2-19": {
+      "micro": [
+        "GS2.18.T03"
+      ]
+    },
+    "cse-mains-2025-gs2-20": {
+      "micro": [
+        "GS2.20.T01"
+      ]
+    },
+    "cse-mains-2025-gs3-01": {
+      "micro": [
+        "GS3.01.T02",
+        "GS3.02.T02"
+      ]
+    },
+    "cse-mains-2025-gs3-02": {
+      "micro": [
+        "GS3.08.T01",
+        "GS2.19.T03"
+      ]
+    },
+    "cse-mains-2025-gs3-03": {
+      "micro": [
+        "GS3.04.T02"
+      ]
+    },
+    "cse-mains-2025-gs3-04": {
+      "micro": [
+        "GS3.06.T03",
+        "GS3.04.T06"
+      ]
+    },
+    "cse-mains-2025-gs3-05": {
+      "micro": [
+        "GS3.11.T02",
+        "GS3.11.T03"
+      ]
+    },
+    "cse-mains-2025-gs3-06": {
+      "micro": [
+        "GS3.11.T03",
+        "GS3.13.T07"
+      ]
+    },
+    "cse-mains-2025-gs3-07": {
+      "micro": [
+        "GS3.14.T08"
+      ]
+    },
+    "cse-mains-2025-gs3-08": {
+      "micro": [
+        "GS1.11.T01",
+        "GS3.14.T03"
+      ]
+    },
+    "cse-mains-2025-gs3-09": {
+      "micro": [
+        "GS3.17.T01"
+      ]
+    },
+    "cse-mains-2025-gs3-10": {
+      "micro": [
+        "GS3.16.T01"
+      ]
+    },
+    "cse-mains-2025-gs3-11": {
+      "micro": [
+        "GS3.03.T03",
+        "GS2.02.T02"
+      ]
+    },
+    "cse-mains-2025-gs3-12": {
+      "micro": [
+        "GS3.08.T02"
+      ]
+    },
+    "cse-mains-2025-gs3-13": {
+      "micro": [
+        "GS1.11.T01"
+      ]
+    },
+    "cse-mains-2025-gs3-14": {
+      "micro": [
+        "GS3.06.T01"
+      ]
+    },
+    "cse-mains-2025-gs3-15": {
+      "micro": [
+        "GS3.13.T06",
+        "GS3.05.T06"
+      ]
+    },
+    "cse-mains-2025-gs3-16": {
+      "micro": [
+        "GS3.08.T02"
+      ]
+    },
+    "cse-mains-2025-gs3-17": {
+      "micro": [
+        "GS1.11.T02"
+      ],
+      "pointer": [
+        "GS3.14"
+      ],
+      "theme": "mains-environmental-governance-and-sustainability"
+    },
+    "cse-mains-2025-gs3-18": {
+      "micro": [
+        "GS3.14.T08"
+      ]
+    },
+    "cse-mains-2025-gs3-19": {
+      "micro": [
+        "GS3.16.T03"
+      ]
+    },
+    "cse-mains-2025-gs3-20": {
+      "micro": [
+        "GS3.19.T02"
+      ]
+    },
+    "cse-mains-2025-gs4-01": {
+      "micro": [
+        "GS2.01.T02"
+      ],
+      "pointer": [
+        "GS4.01"
+      ],
+      "theme": "mains-human-values-and-ethical-reasoning"
+    },
+    "cse-mains-2025-gs4-02": {
+      "micro": [
+        "GS4.06.T05"
+      ]
+    },
+    "cse-mains-2025-gs4-03": {
+      "micro": [
+        "GS4.05.T03",
+        "GS4.05.T01",
+        "GS4.05.T02"
+      ]
+    },
+    "cse-mains-2025-gs4-04": {
+      "micro": [
+        "GS4.05.T01",
+        "GS4.03.T03"
+      ]
+    },
+    "cse-mains-2025-gs4-05": {
+      "micro": [
+        "GS4.03.T04",
+        "GS4.07.T06"
+      ]
+    },
+    "cse-mains-2025-gs4-06": {
+      "micro": [
+        "GS4.07.T05",
+        "GS4.07.T07"
+      ]
+    },
+    "cse-mains-2025-gs4-07": {
+      "micro": [
+        "GS4.08.T06"
+      ]
+    },
+    "cse-mains-2025-gs4-08": {
+      "micro": [
+        "GS4.08.T05"
+      ]
+    },
+    "cse-mains-2025-gs4-09": {
+      "micro": [
+        "GS4.06.T01"
+      ],
+      "pointer": [
+        "GS4.08"
+      ],
+      "theme": "mains-ethical-decision-making-in-case-studies"
+    },
+    "cse-mains-2025-gs4-10": {
+      "micro": [
+        "GS4.08.T02"
+      ]
+    },
+    "cse-mains-2025-gs4-11": {
+      "micro": [
+        "GS4.08.T02",
+        "GS4.07.T08"
+      ]
+    },
+    "cse-mains-2025-gs4-12": {
+      "micro": [
+        "GS4.08.T06"
+      ]
+    },
+    "cse-mains-2026-gs1-01": {
+      "micro": [
+        "GS1.01.T11"
+      ]
+    },
+    "cse-mains-2026-gs1-02": {
+      "micro": [
+        "GS1.02.T05",
+        "GS1.02.T02"
+      ]
+    },
+    "cse-mains-2026-gs1-03": {
+      "micro": [
+        "GS1.03.T04"
+      ]
+    },
+    "cse-mains-2026-gs1-04": {
+      "micro": [
+        "GS1.12.T04"
+      ]
+    },
+    "cse-mains-2026-gs1-05": {
+      "micro": [
+        "GS1.12.T08"
+      ]
+    },
+    "cse-mains-2026-gs1-06": {
+      "micro": [
+        "GS1.12.T07"
+      ]
+    },
+    "cse-mains-2026-gs1-07": {
+      "micro": [
+        "GS1.11.T01"
+      ]
+    },
+    "cse-mains-2026-gs1-08": {
+      "micro": [
+        "GS1.06.T01",
+        "GS1.09.T03",
+        "GS1.09.T04"
+      ]
+    },
+    "cse-mains-2026-gs1-09": {
+      "micro": [
+        "GS2.12.T02"
+      ]
+    },
+    "cse-mains-2026-gs1-10": {
+      "micro": [
+        "GS2.15.T02"
+      ]
+    },
+    "cse-mains-2026-gs1-11": {
+      "micro": [
+        "GS1.01.T01"
+      ]
+    },
+    "cse-mains-2026-gs1-12": {
+      "micro": [
+        "GS1.04.T02"
+      ]
+    },
+    "cse-mains-2026-gs1-13": {
+      "micro": [
+        "GS3.01.T01",
+        "GS1.04.T03"
+      ]
+    },
+    "cse-mains-2026-gs1-14": {
+      "micro": [
+        "GS1.10.T02"
+      ]
+    },
+    "cse-mains-2026-gs1-15": {
+      "micro": [
+        "GS3.04.T07",
+        "GS3.13.T02"
+      ]
+    },
+    "cse-mains-2026-gs1-16": {
+      "pointer": [
+        "GS1.11"
+      ],
+      "theme": "mains-location-of-economic-activity-and-trade-geography"
+    },
+    "cse-mains-2026-gs1-17": {
+      "pointer": [
+        "GS1.12"
+      ],
+      "theme": "mains-landforms-biomes-and-changing-landscapes"
+    },
+    "cse-mains-2026-gs1-18": {
+      "micro": [
+        "GS1.06.T02"
+      ]
+    },
+    "cse-mains-2026-gs1-19": {
+      "micro": [
+        "GS1.07.T04",
+        "GS1.07.T03"
+      ]
+    },
+    "cse-mains-2026-gs1-20": {
+      "micro": [
+        "GS1.08.T02",
+        "GS1.08.T03"
+      ]
+    },
+    "cse-mains-2026-gs2-01": {
+      "micro": [
+        "GS2.01.T03"
+      ],
+      "pointer": [
+        "GS2.12"
+      ]
+    },
+    "cse-mains-2026-gs2-02": {
+      "micro": [
+        "GS1.07.T01",
+        "GS2.02.T05"
+      ]
+    },
+    "cse-mains-2026-gs2-03": {
+      "micro": [
+        "GS2.05.T02",
+        "GS2.05.T04"
+      ]
+    },
+    "cse-mains-2026-gs2-04": {
+      "micro": [
+        "GS2.08.T01",
+        "GS2.01.T03"
+      ]
+    },
+    "cse-mains-2026-gs2-05": {
+      "micro": [
+        "GS2.08.T05",
+        "GS2.12.T04"
+      ]
+    },
+    "cse-mains-2026-gs2-06": {
+      "micro": [
+        "GS2.12.T04",
+        "GS1.09.T02"
+      ]
+    },
+    "cse-mains-2026-gs2-07": {
+      "micro": [
+        "GS2.14.T03"
+      ]
+    },
+    "cse-mains-2026-gs2-08": {
+      "micro": [
+        "GS2.16.T02"
+      ]
+    },
+    "cse-mains-2026-gs2-09": {
+      "micro": [
+        "GS2.18.T05"
+      ]
+    },
+    "cse-mains-2026-gs2-10": {
+      "micro": [
+        "GS2.18.T07"
+      ]
+    },
+    "cse-mains-2026-gs2-11": {
+      "micro": [
+        "GS2.06.T01",
+        "GS2.02.T01"
+      ]
+    },
+    "cse-mains-2026-gs2-12": {
+      "micro": [
+        "GS2.03.T01"
+      ]
+    },
+    "cse-mains-2026-gs2-13": {
+      "micro": [
+        "GS2.02.T01",
+        "GS1.09.T04"
+      ]
+    },
+    "cse-mains-2026-gs2-14": {
+      "micro": [
+        "GS2.04.T02",
+        "GS2.03.T02"
+      ]
+    },
+    "cse-mains-2026-gs2-15": {
+      "micro": [
+        "GS2.06.T05"
+      ]
+    },
+    "cse-mains-2026-gs2-16": {
+      "pointer": [
+        "GS2.15"
+      ],
+      "theme": "mains-openness-digital-governance-and-accountability"
+    },
+    "cse-mains-2026-gs2-17": {
+      "micro": [
+        "GS2.10.T02"
+      ]
+    },
+    "cse-mains-2026-gs2-18": {
+      "pointer": [
+        "GS2.13"
+      ],
+      "theme": "mains-education-skills-and-human-development"
+    },
+    "cse-mains-2026-gs2-19": {
+      "micro": [
+        "GS2.19.T04"
+      ]
+    },
+    "cse-mains-2026-gs2-20": {
+      "micro": [
+        "GS2.17.T02"
+      ]
+    },
+    "cse-mains-2026-gs3-01": {
+      "micro": [
+        "GS3.01.T05"
+      ]
+    },
+    "cse-mains-2026-gs3-02": {
+      "micro": [
+        "GS3.02.T01"
+      ]
+    },
+    "cse-mains-2026-gs3-03": {
+      "micro": [
+        "GS3.05.T06"
+      ]
+    },
+    "cse-mains-2026-gs3-04": {
+      "micro": [
+        "GS3.04.T05",
+        "GS3.04.T07"
+      ]
+    },
+    "cse-mains-2026-gs3-05": {
+      "micro": [
+        "GS3.13.T07",
+        "GS3.06.T01"
+      ]
+    },
+    "cse-mains-2026-gs3-06": {
+      "micro": [
+        "GS3.11.T02"
+      ]
+    },
+    "cse-mains-2026-gs3-07": {
+      "micro": [
+        "GS3.14.T07"
+      ],
+      "pointer": [
+        "GS3.15"
+      ],
+      "theme": "mains-hazard-vulnerability-and-risk-reduction"
+    },
+    "cse-mains-2026-gs3-08": {
+      "micro": [
+        "GS3.14.T01"
+      ]
+    },
+    "cse-mains-2026-gs3-09": {
+      "micro": [
+        "GS3.18.T02"
+      ]
+    },
+    "cse-mains-2026-gs3-10": {
+      "micro": [
+        "GS3.19.T01"
+      ]
+    },
+    "cse-mains-2026-gs3-11": {
+      "micro": [
+        "GS3.09.T01",
+        "GS1.11.T03"
+      ]
+    },
+    "cse-mains-2026-gs3-12": {
+      "micro": [
+        "GS3.08.T03",
+        "GS3.12.T02"
+      ]
+    },
+    "cse-mains-2026-gs3-13": {
+      "micro": [
+        "GS3.05.T05",
+        "GS3.04.T02"
+      ]
+    },
+    "cse-mains-2026-gs3-14": {
+      "micro": [
+        "GS3.05.T01",
+        "GS2.20.T03"
+      ]
+    },
+    "cse-mains-2026-gs3-15": {
+      "micro": [
+        "GS3.13.T02"
+      ]
+    },
+    "cse-mains-2026-gs3-16": {
+      "micro": [
+        "GS3.13.T03"
+      ]
+    },
+    "cse-mains-2026-gs3-17": {
+      "micro": [
+        "GS3.14.T06"
+      ]
+    },
+    "cse-mains-2026-gs3-18": {
+      "micro": [
+        "GS3.15.T07"
+      ]
+    },
+    "cse-mains-2026-gs3-19": {
+      "micro": [
+        "GS3.16.T03",
+        "GS2.02.T01"
+      ]
+    },
+    "cse-mains-2026-gs3-20": {
+      "micro": [
+        "GS3.19.T04",
+        "GS3.18.T04"
+      ]
+    },
+    "cse-mains-2026-gs4-01": {
+      "micro": [
+        "GS4.03.T01",
+        "GS4.06.T03",
+        "GS4.08.T05"
+      ]
+    },
+    "cse-mains-2026-gs4-02": {
+      "pointer": [
+        "GS4.06"
+      ],
+      "theme": "mains-conflicts-of-interest-and-administrative-ethics"
+    },
+    "cse-mains-2026-gs4-03": {
+      "micro": [
+        "GS4.06.T02",
+        "GS4.07.T01"
+      ]
+    },
+    "cse-mains-2026-gs4-04": {
+      "pointer": [
+        "GS4.01"
+      ],
+      "theme": "mains-human-values-and-ethical-reasoning"
+    },
+    "cse-mains-2026-gs4-05": {
+      "micro": [
+        "GS4.06.T02",
+        "GS4.06.T05"
+      ]
+    },
+    "cse-mains-2026-gs4-06": {
+      "micro": [
+        "GS4.03.T05"
+      ]
+    },
+    "cse-mains-2026-gs4-07": {
+      "micro": [
+        "GS4.08.T02"
+      ]
+    },
+    "cse-mains-2026-gs4-08": {
+      "micro": [
+        "GS4.08.T08"
+      ]
+    },
+    "cse-mains-2026-gs4-09": {
+      "micro": [
+        "GS4.08.T02",
+        "GS4.07.T08"
+      ]
+    },
+    "cse-mains-2026-gs4-10": {
+      "micro": [
+        "GS4.08.T08",
+        "GS4.03.T05"
+      ]
+    },
+    "cse-mains-2026-gs4-11": {
+      "micro": [
+        "GS4.08.T06"
+      ]
+    },
+    "cse-mains-2026-gs4-12": {
+      "micro": [
+        "GS4.06.T05"
+      ],
+      "pointer": [
+        "GS4.08"
+      ],
+      "theme": "mains-ethical-decision-making-in-case-studies"
+    }
+  }
+}
