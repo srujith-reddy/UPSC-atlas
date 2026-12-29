@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { FRESH, getData } from '../getData.js'
 import { Link, useSearchParams } from 'react-router-dom'
 import { search, wordSet } from './search.js'
+import { hindiText, setLang, t, useHindi } from './lang.js'
 import './mains.css'
 
 // Mains: every GS question from 2011 to 2026, by syllabus tree (paper → syllabus pointer → micro-theme), by year
@@ -43,10 +44,17 @@ function index(d) {
   return { ...d, theme, microById: micro, byMicro, byTheme, byPointer, entries, years, loose: d.questions.filter((q) => !q.t) }
 }
 
+const words = new Map()
+function hindiWords(q) {
+  if (!words.has(q.id)) words.set(q.id, wordSet(hindiText(q.id) || ''))
+  return words.get(q.id)
+}
+
 const newest = (a, b) => b.y - a.y || a.p - b.p || a.n - b.n || (a.s || '').localeCompare(b.s || '')
 
 export default function MainsPage() {
   const { data, error } = useMains()
+  const { hi, failed } = useHindi()
   const [params, setParams] = useSearchParams()
   const view = VIEWS.some(([k]) => k === params.get('view')) ? params.get('view') : 'tree'
   const paper = Number(params.get('paper')) || 0
@@ -80,9 +88,12 @@ export default function MainsPage() {
         <div className="seg seg--inline mains__papers" role="group" aria-label="Paper">
           {PAPERS.map(([p, label]) => <button key={p} type="button" className={paper === p ? 'is-on' : ''} aria-pressed={paper === p} onClick={() => set('paper', p ? String(p) : '')}>{label}</button>)}
         </div>
-        <input className="mains__search" type="search" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Search all years, e.g. federalism" aria-label="Search questions from all years" />
+        <input className="mains__search" type="search" value={query} onChange={(e) => setQuery(e.target.value)} placeholder={hi ? 'सभी वर्षों में खोजें, जैसे संघवाद' : 'Search all years, e.g. federalism'} aria-label="Search questions from all years" />
+        <button type="button" className="mains__lang" lang={hi ? 'en' : 'hi'} onClick={() => setLang(hi ? 'en' : 'hi')}
+          title={hi ? 'Show the questions in English' : 'प्रश्न हिंदी में देखें'}>{hi ? 'English' : 'हिंदी'}</button>
       </div>
 
+      {failed && <p className="auth__msg auth__msg--error" role="alert">The Hindi questions could not be loaded. Check your connection and try again.</p>}
       {error && <p className="auth__msg auth__msg--error" role="alert">{error}</p>}
       {!data ? !error && <p className="acct-loading" role="status"><span className="acct-spinner" aria-hidden /> Loading Mains questions…</p> : (
         <>
@@ -94,7 +105,7 @@ export default function MainsPage() {
               {view === 'subject' && <Subjects data={data} paper={paper} match={match} />}
             </>
           )}
-          <p className="mains__note">Questions for 2013–2026 come from transcriptions of the papers; 2011 and 2012 (the older two-paper pattern) were typed from the scanned papers, which are linked in the year-wise view. Marks and word limits were checked against published copies of the papers. Themes, micro-themes and subjects are study aids, not official. Check the official UPSC paper before relying on exact wording.</p>
+          <p className="mains__note">Questions for 2013–2026 come from transcriptions of the papers; 2011 and 2012 (the older two-paper pattern) were typed from the scanned papers, which are linked in the year-wise view. Marks and word limits were checked against published copies of the papers. The Hindi is UPSC’s own Hindi text from the same papers, typed from the scans; no scan was found for 2013, so that year follows published copies. Themes, micro-themes and subjects are study aids, not official. Check the official UPSC paper before relying on exact wording.</p>
         </>
       )}
     </div>
@@ -105,10 +116,11 @@ export default function MainsPage() {
 
 function Results({ data, paper, match, query }) {
   const [limit, setLimit] = useState(PAGE)
+  const { hi } = useHindi()
   const { byText, byTopic } = useMemo(() => {
-    const found = search(data.entries.filter((e) => match(e.q)), query)
+    const found = search(data.entries.filter((e) => match(e.q)).map((e) => (hi ? { ...e, text: [...e.text, ...hindiWords(e.q)] } : e)), query)
     return { byText: found.byText.sort(newest), byTopic: found.byTopic.sort(newest) }
-  }, [data, match, query])
+  }, [data, match, query, hi])
   const total = byText.length + byTopic.length
   const where = paper ? `in GS ${ROMAN[paper]}` : 'in all papers'
   if (!total) {
@@ -235,7 +247,7 @@ function Years({ data, paper, match }) {
               const qs = p.qs.filter((q) => q.n === g.n)
               return qs.length > 0 && (
                 <div key={g.n} className="mains__section">
-                  <h3 className="mains__instr"><b>Q{g.n}</b> {g.text}</h3>
+                  <h3 className="mains__instr"><b>Q{g.n}</b> <Instruction id={`${year}-${p.paper}-${g.n}`} text={g.text} /></h3>
                   <QuestionList qs={qs} data={data} numbered />
                 </div>
               )
@@ -334,17 +346,25 @@ function Group({ title, tag, qs, data, years }) {
 
 const label = (q) => `Q${q.n}${q.s ? `(${q.s})` : ''}`
 
+function Instruction({ id, text }) {
+  const { hi } = useHindi()
+  const h = hi && hindiText(id)
+  return h ? <span lang="hi">{h}</span> : text
+}
+
 function QuestionList({ qs, data, numbered, hideMicro }) {
+  const { hi } = useHindi()
   return (
     <ol className={`mq${numbered ? ' mq--numbered' : ''}`}>
       {qs.map((q) => (
         <li key={q.id} className="mq__item">
           {numbered && <span className="mq__n">{label(q)}</span>}
           <div className="mq__body">
-            <QuestionText text={q.q} />
+            {hi && hindiText(q.id) ? <div className="mq__hi" lang="hi"><QuestionText text={hindiText(q.id)} /></div> : <QuestionText text={q.q} />}
+            {hi && !hindiText(q.id) && <p className="mq__nohi" lang="hi">इस प्रश्न का हिंदी पाठ उपलब्ध नहीं है।</p>}
             <p className="mq__meta">
               {!numbered && <span className="mq__src">{q.y} · {q.old ? 'old ' : ''}GS {ROMAN[q.p]} · {label(q)}</span>}
-              {(q.m || q.w) && <span className="mq__marks">{[q.m && `${q.m} ${q.m === 1 ? 'mark' : 'marks'}`, q.w && (typeof q.w === 'number' ? `${q.w} words` : q.w)].filter(Boolean).join(' · ')}</span>}
+              {(q.m || q.w) && <span className="mq__marks">{[q.m && `${q.m} ${t(q.m === 1 ? 'mark' : 'marks')}`, q.w && (typeof q.w === 'number' ? `${q.w} ${t('words')}` : q.w)].filter(Boolean).join(' · ')}</span>}
               {q.t && data.theme[q.t] && <span className="mq__chip">{data.theme[q.t].name}</span>}
               {(q.mt || []).filter((id) => id !== hideMicro).map((id) => <span key={id} className="mq__chip mq__chip--micro">{data.microById[id]?.name}</span>)}
             </p>

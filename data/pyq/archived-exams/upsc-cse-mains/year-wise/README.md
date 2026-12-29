@@ -30,6 +30,15 @@ Each year lists papers in order. Each question has a stable ID and printed numbe
 - 2023 GS IV Q4(b) was missing from the source and was added from two coaching sites that print the paper.
 - Each paper includes its source URL. No inferred theme labels have been used to determine paper or position.
 
+## Hindi
+
+`hindi/<year>.json` holds the Hindi text of the same 1,202 questions, as UPSC printed it, by question ID (`questions`) and, for 2011–2012, the printed instruction of each question (`groups`). It is not a translation. `node scripts/mains.mjs` writes it to `public/data/mains/hindi.json`, which the page loads only when Hindi is chosen.
+
+- 2011–2012 and 2014–2026 come from scans of the printed papers: Vasavi Academy for 2011–2012, the UPSC PDFs for the later years. Every page was read twice by OCR, the readings were compared with each other and with a typed copy where one exists (IAS Exam Portal to 2022, Drishti IAS for 2024 GS II–IV and 2026), and words that differed were settled on the page image.
+- 2013 has no scan that could be found. The text follows IAS Exam Portal, with doubtful wording settled by two more typed copies (hindiarise.com, hktbharat.com). It has not been checked against the printed paper.
+- Obvious printing slips (a wrong vowel sign, a repeated word) are corrected. Where the Hindi and English of a paper differ in meaning, the Hindi is left as printed, for example 2013 GS III Q13, which has no Hindi for the last English sentence.
+- The "answer in 150 words" lines are left out because the word limit is shown separately.
+
 ## Topics
 
 [tags.json](tags.json) gives the topic of every question, set by hand. `micro` lists micro-themes from `../syllabus-pointers.json`, closest first, and the first one decides the broad theme. `pointer` is used when a question fits a syllabus pointer but none of its micro-themes. 34 items from 2011–2012 (statistics, first aid, names in the news) have no topic because today's GS syllabus does not cover them. A topic may belong to another paper than the one that asked the question.
