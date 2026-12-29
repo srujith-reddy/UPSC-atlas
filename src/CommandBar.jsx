@@ -436,6 +436,7 @@ export default function CommandBar() {
     return clampPos({ x: window.innerWidth - CUBE - 22, y: window.innerHeight - CUBE - 150 })
   })
 
+  const [beside, setBeside] = useState(pos) // where the cube was when it opened the bar
   const [value, setValue] = useState('')
   const [docked, setDocked] = useState(true) // true: at the top of the screen; false: beside the cube
   const [pick, setPick] = useState(-1)   // -1: nothing highlighted, Enter runs exactly what was typed
@@ -574,7 +575,7 @@ export default function CommandBar() {
     <>
       {open && (
         <div className="cmdk" onMouseDown={(e) => { if (e.target === e.currentTarget) setOpen(false) }}>
-          <div className="cmdk__box" role="dialog" aria-label="Search and commands" style={docked ? undefined : barPlacement(pos)}>
+          <div className="cmdk__box" role="dialog" aria-label="Search and commands" style={docked ? undefined : barPlacement(beside)}>
             <div className="cmdk__field">
               <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden><path fill="currentColor" d="M8.5 3a5.5 5.5 0 1 0 3.4 9.83l3.63 3.64 1.06-1.06-3.63-3.64A5.5 5.5 0 0 0 8.5 3Zm0 1.5a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z" /></svg>
               <input autoFocus value={value} onChange={(e) => { setValue(e.target.value); setPick(-1) }} onKeyDown={onKeyDown}
@@ -610,7 +611,7 @@ export default function CommandBar() {
         </div>
       )}
       {msg && <div className={`cmdk-toast cmdk-toast--${msg.tone}`}>{msg.text}</div>}
-      <Cube pos={pos} setPos={setPos} open={open} onOpen={() => { setValue(''); setPick(-1); setDocked(false); setOpen(true) }} />
+      <Cube pos={pos} setPos={setPos} open={open} onOpen={(at) => { setBeside(at); setValue(''); setPick(-1); setDocked(false); setOpen(true) }} />
     </>
   )
 }
@@ -637,6 +638,8 @@ function clampPos(p) {
 }
 function Cube({ open, onOpen, pos, setPos }) {
   const drag = useRef(null)
+  const [parked, setParked] = useState(() => !localStorage.getItem(POS_KEY)) // never moved yet: a page may choose where it waits (the 3D map does)
+  const spot = (el) => (parked ? clampPos({ x: el.offsetLeft, y: el.offsetTop }) : pos)
   useEffect(() => {
     const onResize = () => setPos((p) => clampPos(p))
     window.addEventListener('resize', onResize)
@@ -646,7 +649,8 @@ function Cube({ open, onOpen, pos, setPos }) {
   const onPointerDown = (e) => {
     if (e.button !== 0) return
     e.currentTarget.setPointerCapture(e.pointerId)
-    drag.current = { sx: e.clientX, sy: e.clientY, ox: pos.x, oy: pos.y, moved: false }
+    const at = spot(e.currentTarget)
+    drag.current = { sx: e.clientX, sy: e.clientY, ox: at.x, oy: at.y, moved: false }
   }
   const onPointerMove = (e) => {
     const d = drag.current
@@ -654,14 +658,15 @@ function Cube({ open, onOpen, pos, setPos }) {
     const dx = e.clientX - d.sx, dy = e.clientY - d.sy
     if (!d.moved && Math.hypot(dx, dy) < 4) return   // small wobble still counts as a click
     d.moved = true
+    setParked(false)
     setPos(clampPos({ x: d.ox + dx, y: d.oy + dy }))
   }
-  const onPointerUp = () => {
+  const onPointerUp = (e) => {
     const d = drag.current
     drag.current = null
     if (!d) return
     if (d.moved) setPos((p) => { localStorage.setItem(POS_KEY, JSON.stringify(p)); return p })
-    else onOpen()
+    else onOpen(spot(e.currentTarget)) // the bar opens beside the cube
   }
   const onKeyDown = (e) => {
     // arrow keys move the cube too (accessibility); Enter / Space open the bar
@@ -669,14 +674,16 @@ function Cube({ open, onOpen, pos, setPos }) {
     const mv = { ArrowLeft: [-step, 0], ArrowRight: [step, 0], ArrowUp: [0, -step], ArrowDown: [0, step] }[e.key]
     if (mv) {
       e.preventDefault()
-      setPos((p) => { const n = clampPos({ x: p.x + mv[0], y: p.y + mv[1] }); localStorage.setItem(POS_KEY, JSON.stringify(n)); return n })
+      const at = spot(e.currentTarget)
+      setParked(false)
+      setPos((p) => { const o = parked ? at : p, n = clampPos({ x: o.x + mv[0], y: o.y + mv[1] }); localStorage.setItem(POS_KEY, JSON.stringify(n)); return n })
     }
   }
 
   return (
-    <button className={`cmd-cube${open ? ' is-open' : ''}${drag.current?.moved ? ' is-dragging' : ''}`} style={{ left: pos.x, top: pos.y }}
+    <button className={`cmd-cube${open ? ' is-open' : ''}${drag.current?.moved ? ' is-dragging' : ''}${parked ? ' is-parked' : ''}`} style={{ left: pos.x, top: pos.y }}
       onPointerDown={onPointerDown} onPointerMove={onPointerMove} onPointerUp={onPointerUp} onPointerCancel={() => { drag.current = null }}
-      onKeyDown={onKeyDown} onClick={(e) => { if (e.detail === 0) onOpen() }}
+      onKeyDown={onKeyDown} onClick={(e) => { if (e.detail === 0) onOpen(spot(e.currentTarget)) }}
       aria-label="Search and commands (Ctrl+Space). Drag to move." title="Search and commands · Ctrl+Space · drag to move">
       <svg viewBox="0 0 32 32" width="22" height="22" aria-hidden>
         <path d="M16 3 L28 9.5 L16 16 L4 9.5 Z" fill="#6ee7b7" />

@@ -90,7 +90,7 @@
 .t3 .mx, .t3.has-browser .mx { left: 70px; right: auto; bottom: 98px; width: min(420px, calc(100% - 480px)); }
 .t3.has-browser .mx { left: 416px; width: min(420px, calc(100% - 800px)); min-width: 280px; }
 .t3 .mx-tab { bottom: 290px; }
-@media (min-width: 821px) { body:has(.t3) .cmd-cube { left: 14px !important; right: auto !important; top: calc(var(--topbar-h, 58px) + 260px) !important; bottom: auto !important; } body:has(.t3.has-browser) .cmd-cube { left: 360px !important; } }
+@media (min-width: 821px) { body:has(.t3) .cmd-cube.is-parked { left: 14px !important; right: auto !important; top: calc(var(--topbar-h, 58px) + 260px) !important; bottom: auto !important; } body:has(.t3.has-browser) .cmd-cube.is-parked { left: 360px !important; } }
 .t3-busy { position: absolute; z-index: 5; top: 16px; right: 14px; display: flex; align-items: center; gap: 7px; padding: 5px 10px; border-radius: 999px; background: rgba(8, 13, 22, 0.62); color: #e2e8f0; font: 500 12px var(--sans); pointer-events: none; }
 @media (min-width: 821px) { .t3 .info, .t3 .state-side { width: 360px; height: auto; max-height: none; bottom: 12px; } }
 .t3.has-info .t3-busy { display: none; }
