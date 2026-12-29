@@ -549,7 +549,7 @@ export default function TimelinePage() {
             )}
 
             {lang === 'hi' && dimsHere.some((d) => d.id !== 'events' && d.id !== 'links') && (
-              <p className="tp-ennote">{tr('The detailed notes below and the names on the map are in English for now.')}</p>
+              <p className="tp-ennote">{tr('The detailed notes below are in English for now.')}</p>
             )}
 
             {DIMS.map((d) => {
