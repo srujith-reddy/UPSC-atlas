@@ -4,93 +4,711 @@
     {
       "paper": 1,
       "source": "https://img1.wsimg.com/blobby/go/2d2aeaac-19f4-4224-88e8-87cf07a92ff2/downloads/2012%20G.%20STUDIES-1.pdf?ver=1779384160291",
-      "format": "scan-with-unverified-ocr",
+      "format": "typed-from-scan",
       "questions": [
         {
-          "id": "cse-mains-2012-gs1-01",
+          "id": "cse-mains-2012-gs1-01a",
           "number": 1,
-          "question": "Answer any five of the following in about 250 words\neach : 25x5=125\n(a) What do you understand by the term\n\n“Innovation” ? Discuss the need for launching a\nnational innovation policy in India.\n\n(b) Keeping in view the informal sector’s share in the\ntotal workforce of the country, critically examine\nthe relevant inclusive measures initiated by the\nGovernment of India and their effectiveness.\n\n(c) Examine the causes and the extent of\n‘desertification’ in India and suggest remedial\nmeasures.\n\n(d) In the context of the growing demands for the ban\nof Endosulfan in the country, critically examine the\nissues involved. What, in your view, should be done\nin the matter ?\n\n(e) “The Indian independence movement was a\nmass-based movement that encompassed various\nsections of society. It also underwent the process of\nconstant ideological evolution.” Critically examine.\n\n(f) The issue of tourism in core areas of tiger reserve\nforests in the country is a subject matter of debate.\nCritically examine various aspects of this issue,\nkeeping in view relevant recent judicial\npronouncements.",
+          "part": "a",
+          "question": "What do you understand by the term “Innovation”? Discuss the need for launching a national innovation policy in India.",
+          "marks": 25,
+          "words": 250,
           "scans": [
             "scans/2012-1-02.webp"
           ]
         },
         {
-          "id": "cse-mains-2012-gs1-02",
+          "id": "cse-mains-2012-gs1-01b",
+          "number": 1,
+          "part": "b",
+          "question": "Keeping in view the informal sector’s share in the total workforce of the country, critically examine the relevant inclusive measures initiated by the Government of India and their effectiveness.",
+          "marks": 25,
+          "words": 250,
+          "scans": [
+            "scans/2012-1-02.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs1-01c",
+          "number": 1,
+          "part": "c",
+          "question": "Examine the causes and the extent of ‘desertification’ in India and suggest remedial measures.",
+          "marks": 25,
+          "words": 250,
+          "scans": [
+            "scans/2012-1-02.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs1-01d",
+          "number": 1,
+          "part": "d",
+          "question": "In the context of the growing demands for the ban of Endosulfan in the country, critically examine the issues involved. What, in your view, should be done in the matter?",
+          "marks": 25,
+          "words": 250,
+          "scans": [
+            "scans/2012-1-02.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs1-01e",
+          "number": 1,
+          "part": "e",
+          "question": "“The Indian independence movement was a mass-based movement that encompassed various sections of society. It also underwent the process of constant ideological evolution.” Critically examine.",
+          "marks": 25,
+          "words": 250,
+          "scans": [
+            "scans/2012-1-02.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs1-01f",
+          "number": 1,
+          "part": "f",
+          "question": "The issue of tourism in core areas of tiger reserve forests in the country is a subject matter of debate. Critically examine various aspects of this issue, keeping in view relevant recent judicial pronouncements.",
+          "marks": 25,
+          "words": 250,
+          "scans": [
+            "scans/2012-1-02.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs1-02a",
           "number": 2,
-          "question": "Answer any seven of the following in about 150 words\neach : 15x7=105\n(a) “There is an urgent need for the Planning\n\nCommission to revise the chapter on health in the\n126 Plan document.” Comment.\n\n(b) The Union Cabinet recently cleared the proposal to\nrename and amend the Child Labour (Prohibition\nand Regulation) Act, 1986. What are the salient\nfeatures of the proposed amendments ?\n\n(c) “Domestic resource mobilization, though central to\nthe process of Indian economic growth, is\ncharacterized by several constraints.” Explain.\n\n(d) The ‘flute-playing Krishna’ theme is very popular\nin Indian art. Discuss.\n\n(e) What are the salient features of the Consumer\nProtection (Amendment) Bill, 2011 introduced in\nthe Lok Sabha in December 2011?\n\n(f) What do you understand by the term “Multi-Drug\nResistant Tuberculosis” (MDR-TB) ? What\nmeasures would you advocate for its containment\nand what are the implications of its spread in the\ncommunity ?\n\n(g) Given the accelerated pace of development and\ndemand for energy, would you consider renewable\nenergy as a viable option for India’s future ?\n\n(h) Many food items contain “trans fats”. What do you\nunderstand by this term ? Which Indian food items\ncontain trans fats ? What are the implications of\ntrans fats on human health ?",
+          "part": "a",
+          "question": "“There is an urgent need for the Planning Commission to revise the chapter on health in the 12th Plan document.” Comment.",
+          "marks": 15,
+          "words": 150,
           "scans": [
             "scans/2012-1-04.webp",
             "scans/2012-1-06.webp"
           ]
         },
         {
-          "id": "cse-mains-2012-gs1-03",
+          "id": "cse-mains-2012-gs1-02b",
+          "number": 2,
+          "part": "b",
+          "question": "The Union Cabinet recently cleared the proposal to rename and amend the Child Labour (Prohibition and Regulation) Act, 1986. What are the salient features of the proposed amendments?",
+          "marks": 15,
+          "words": 150,
+          "scans": [
+            "scans/2012-1-04.webp",
+            "scans/2012-1-06.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs1-02c",
+          "number": 2,
+          "part": "c",
+          "question": "“Domestic resource mobilization, though central to the process of Indian economic growth, is characterized by several constraints.” Explain.",
+          "marks": 15,
+          "words": 150,
+          "scans": [
+            "scans/2012-1-04.webp",
+            "scans/2012-1-06.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs1-02d",
+          "number": 2,
+          "part": "d",
+          "question": "The ‘flute-playing Krishna’ theme is very popular in Indian art. Discuss.",
+          "marks": 15,
+          "words": 150,
+          "scans": [
+            "scans/2012-1-04.webp",
+            "scans/2012-1-06.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs1-02e",
+          "number": 2,
+          "part": "e",
+          "question": "What are the salient features of the Consumer Protection (Amendment) Bill, 2011 introduced in the Lok Sabha in December 2011?",
+          "marks": 15,
+          "words": 150,
+          "scans": [
+            "scans/2012-1-04.webp",
+            "scans/2012-1-06.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs1-02f",
+          "number": 2,
+          "part": "f",
+          "question": "What do you understand by the term “Multi-Drug Resistant Tuberculosis” (MDR-TB)? What measures would you advocate for its containment and what are the implications of its spread in the community?",
+          "marks": 15,
+          "words": 150,
+          "scans": [
+            "scans/2012-1-04.webp",
+            "scans/2012-1-06.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs1-02g",
+          "number": 2,
+          "part": "g",
+          "question": "Given the accelerated pace of development and demand for energy, would you consider renewable energy as a viable option for India’s future?",
+          "marks": 15,
+          "words": 150,
+          "scans": [
+            "scans/2012-1-04.webp",
+            "scans/2012-1-06.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs1-02h",
+          "number": 2,
+          "part": "h",
+          "question": "Many food items contain “trans fats”. What do you understand by this term? Which Indian food items contain trans fats? What are the implications of trans fats on human health?",
+          "marks": 15,
+          "words": 150,
+          "scans": [
+            "scans/2012-1-04.webp",
+            "scans/2012-1-06.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs1-03a",
           "number": 3,
-          "question": "Answer the following in about 50 words each : 5x11=55\n\n(a) What is the ‘Parivarik Mahila Lok Adalat’ ?\n\n(b) List the main objectives of the National\nManufacturing Policy (NMP), 2011.\n\n(c) Comment on the significance of Rasarnava in\nstudying the history of Indian Chemistry.\n\n(d) What are the Rights within the ambit of Article 21\nof the Indian Constitution ?\n\n(e) Comment on the significance of the Preamble\ncontained in the Right to Information Act.\n\n(f) To implement one key recommendation of the\nMohini Giri Committee, the Government has\nrecently announced the constitution of a National\nCouncil. Highlight the composition and the\nmandate of this National Council.\n\n(g) Comment on the recent launching of the National\nMission on Libraries (NML).\n\n(h) What are the groups into which musical\ninstruments in India have traditionally been\nclassified ?\n\n(Gi) Comment on the significance of fire in\nZoroastrianism.\n\n(j) Why is Laurie Baker called ‘the conscience keeper\nof Indian architecture’ ?\n\n(k) You are stationed in a small district town in the\nplains of Northern India. The summer has been\nsevere. Suddenly, a colleague, who had been out\nsince morning, returns to the office complaining of\nheadache, restlessness and confusion. Shortly, he\nbecomes unconscious. His body temperature is\n40°C. What first aid steps would you take to revive\nhim ?",
+          "part": "a",
+          "question": "What is the ‘Parivarik Mahila Lok Adalat’?",
+          "marks": 5,
+          "words": 50,
           "scans": [
             "scans/2012-1-06.webp",
             "scans/2012-1-08.webp"
           ]
         },
         {
-          "id": "cse-mains-2012-gs1-04",
+          "id": "cse-mains-2012-gs1-03b",
+          "number": 3,
+          "part": "b",
+          "question": "List the main objectives of the National Manufacturing Policy (NMP), 2011.",
+          "marks": 5,
+          "words": 50,
+          "scans": [
+            "scans/2012-1-06.webp",
+            "scans/2012-1-08.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs1-03c",
+          "number": 3,
+          "part": "c",
+          "question": "Comment on the significance of Rasarnava in studying the history of Indian Chemistry.",
+          "marks": 5,
+          "words": 50,
+          "scans": [
+            "scans/2012-1-06.webp",
+            "scans/2012-1-08.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs1-03d",
+          "number": 3,
+          "part": "d",
+          "question": "What are the Rights within the ambit of Article 21 of the Indian Constitution?",
+          "marks": 5,
+          "words": 50,
+          "scans": [
+            "scans/2012-1-06.webp",
+            "scans/2012-1-08.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs1-03e",
+          "number": 3,
+          "part": "e",
+          "question": "Comment on the significance of the Preamble contained in the Right to Information Act.",
+          "marks": 5,
+          "words": 50,
+          "scans": [
+            "scans/2012-1-06.webp",
+            "scans/2012-1-08.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs1-03f",
+          "number": 3,
+          "part": "f",
+          "question": "To implement one key recommendation of the Mohini Giri Committee, the Government has recently announced the constitution of a National Council. Highlight the composition and the mandate of this National Council.",
+          "marks": 5,
+          "words": 50,
+          "scans": [
+            "scans/2012-1-06.webp",
+            "scans/2012-1-08.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs1-03g",
+          "number": 3,
+          "part": "g",
+          "question": "Comment on the recent launching of the National Mission on Libraries (NML).",
+          "marks": 5,
+          "words": 50,
+          "scans": [
+            "scans/2012-1-06.webp",
+            "scans/2012-1-08.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs1-03h",
+          "number": 3,
+          "part": "h",
+          "question": "What are the groups into which musical instruments in India have traditionally been classified?",
+          "marks": 5,
+          "words": 50,
+          "scans": [
+            "scans/2012-1-06.webp",
+            "scans/2012-1-08.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs1-03i",
+          "number": 3,
+          "part": "i",
+          "question": "Comment on the significance of fire in Zoroastrianism.",
+          "marks": 5,
+          "words": 50,
+          "scans": [
+            "scans/2012-1-06.webp",
+            "scans/2012-1-08.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs1-03j",
+          "number": 3,
+          "part": "j",
+          "question": "Why is Laurie Baker called ‘the conscience keeper of Indian architecture’?",
+          "marks": 5,
+          "words": 50,
+          "scans": [
+            "scans/2012-1-06.webp",
+            "scans/2012-1-08.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs1-03k",
+          "number": 3,
+          "part": "k",
+          "question": "You are stationed in a small district town in the plains of Northern India. The summer has been severe. Suddenly, a colleague, who had been out since morning, returns to the office complaining of headache, restlessness and confusion. Shortly, he becomes unconscious. His body temperature is 40°C. What first aid steps would you take to revive him?",
+          "marks": 5,
+          "words": 50,
+          "scans": [
+            "scans/2012-1-06.webp",
+            "scans/2012-1-08.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs1-04a",
           "number": 4,
-          "question": "Comment on each of the following in about 20 words\neach : 2x5=10 ,\n(a) The significance of Patharughat in the Indian :\n\nfreedom struggle\n\n(b) Bagurumba folk dance\n\n(c) Determining the ‘value’ assigned to the vote of a\nMember of a State Legislative Assembly and of a\nMember of Parliament in the Indian Presidential\nelections\n\n(d) Significance of the SPOT-6 rocket launch for ISRO\n\n(e) Issues highlighted through the work of Palagummi\nSainath",
+          "part": "a",
+          "question": "The significance of Patharughat in the Indian freedom struggle",
+          "marks": 2,
+          "words": 20,
           "scans": [
             "scans/2012-1-08.webp"
           ]
         },
         {
-          "id": "cse-mains-2012-gs1-05",
+          "id": "cse-mains-2012-gs1-04b",
+          "number": 4,
+          "part": "b",
+          "question": "Bagurumba folk dance",
+          "marks": 2,
+          "words": 20,
+          "scans": [
+            "scans/2012-1-08.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs1-04c",
+          "number": 4,
+          "part": "c",
+          "question": "Determining the ‘value’ assigned to the vote of a Member of a State Legislative Assembly and of a Member of Parliament in the Indian Presidential elections",
+          "marks": 2,
+          "words": 20,
+          "scans": [
+            "scans/2012-1-08.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs1-04d",
+          "number": 4,
+          "part": "d",
+          "question": "Significance of the SPOT-6 rocket launch for ISRO",
+          "marks": 2,
+          "words": 20,
+          "scans": [
+            "scans/2012-1-08.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs1-04e",
+          "number": 4,
+          "part": "e",
+          "question": "Issues highlighted through the work of Palagummi Sainath",
+          "marks": 2,
+          "words": 20,
+          "scans": [
+            "scans/2012-1-08.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs1-05a",
           "number": 5,
-          "question": "Why have the following been in the news recently ?\n(Answer to be in one sentence only) 1x5=5\n(a) PV. Sindhu\n(b) Aditya Kumar Mandi\n(c) Cyrus Mistry\n(d) Ashoke Sen\n(e) Mario de Miranda",
+          "part": "a",
+          "question": "P.V. Sindhu",
+          "marks": 1,
+          "words": "one sentence",
           "scans": [
             "scans/2012-1-10.webp"
           ]
+        },
+        {
+          "id": "cse-mains-2012-gs1-05b",
+          "number": 5,
+          "part": "b",
+          "question": "Aditya Kumar Mandi",
+          "marks": 1,
+          "words": "one sentence",
+          "scans": [
+            "scans/2012-1-10.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs1-05c",
+          "number": 5,
+          "part": "c",
+          "question": "Cyrus Mistry",
+          "marks": 1,
+          "words": "one sentence",
+          "scans": [
+            "scans/2012-1-10.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs1-05d",
+          "number": 5,
+          "part": "d",
+          "question": "Ashoke Sen",
+          "marks": 1,
+          "words": "one sentence",
+          "scans": [
+            "scans/2012-1-10.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs1-05e",
+          "number": 5,
+          "part": "e",
+          "question": "Mario de Miranda",
+          "marks": 1,
+          "words": "one sentence",
+          "scans": [
+            "scans/2012-1-10.webp"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "number": 1,
+          "instruction": "Answer any five of the following in about 250 words each: 25×5=125"
+        },
+        {
+          "number": 2,
+          "instruction": "Answer any seven of the following in about 150 words each: 15×7=105"
+        },
+        {
+          "number": 3,
+          "instruction": "Answer the following in about 50 words each: 5×11=55"
+        },
+        {
+          "number": 4,
+          "instruction": "Comment on each of the following in about 20 words each: 2×5=10"
+        },
+        {
+          "number": 5,
+          "instruction": "Why have the following been in the news recently? (Answer to be in one sentence only) 1×5=5"
         }
       ]
     },
     {
       "paper": 2,
       "source": "https://img1.wsimg.com/blobby/go/2d2aeaac-19f4-4224-88e8-87cf07a92ff2/downloads/2012%20G.%20STUDIES-2.pdf?ver=1779384160291",
-      "format": "scan-with-unverified-ocr",
+      "format": "typed-from-scan",
       "questions": [
         {
-          "id": "cse-mains-2012-gs2-01",
+          "id": "cse-mains-2012-gs2-01a",
           "number": 1,
-          "question": "Answer any four of the following in about 250 words\neach : 25x4=100\n(a) Do you think that China’s emergence as one of the\n\nlargest trading partners of India has adversely\naffected the settlement of the outstanding border\nproblem ?\n\n(b) Discuss the globalization of R&D and its impact on\nIndia’s development. Provide an illustration from\nat least one sector such as Information Technology\nor Health.\n\n(c) Discuss the contentious issues that have caused\nthe prolonged constitutional logjam in Nepal.\n\n(d) The human population is slated to grow to 9 billion :\nby 2050. In this context, many scientists predict\nthat plant genomics would play a critical role in\nkeeping out hunger and preserving the\nenvironment. Explain.\n\n(e) “The situation today is far different to that\nprevalent fifty years back when the Indus Water\nTreaty was signed.” Highlight the complexity of\nthe current challenges on both sides of the border\nin this regard. Do you think that a review of the\nTreaty is in India’s best interests ?",
+          "part": "a",
+          "question": "Do you think that China’s emergence as one of the largest trading partners of India has adversely affected the settlement of the outstanding border problem?",
+          "marks": 25,
+          "words": 250,
           "scans": [
             "scans/2012-2-02.webp"
           ]
         },
         {
-          "id": "cse-mains-2012-gs2-02",
+          "id": "cse-mains-2012-gs2-01b",
+          "number": 1,
+          "part": "b",
+          "question": "Discuss the globalization of R&D and its impact on India’s development. Provide an illustration from at least one sector such as Information Technology or Health.",
+          "marks": 25,
+          "words": 250,
+          "scans": [
+            "scans/2012-2-02.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs2-01c",
+          "number": 1,
+          "part": "c",
+          "question": "Discuss the contentious issues that have caused the prolonged constitutional logjam in Nepal.",
+          "marks": 25,
+          "words": 250,
+          "scans": [
+            "scans/2012-2-02.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs2-01d",
+          "number": 1,
+          "part": "d",
+          "question": "The human population is slated to grow to 9 billion by 2050. In this context, many scientists predict that plant genomics would play a critical role in keeping out hunger and preserving the environment. Explain.",
+          "marks": 25,
+          "words": 250,
+          "scans": [
+            "scans/2012-2-02.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs2-01e",
+          "number": 1,
+          "part": "e",
+          "question": "“The situation today is far different to that prevalent fifty years back when the Indus Water Treaty was signed.” Highlight the complexity of the current challenges on both sides of the border in this regard. Do you think that a review of the Treaty is in India’s best interests?",
+          "marks": 25,
+          "words": 250,
+          "scans": [
+            "scans/2012-2-02.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs2-02a",
           "number": 2,
-          "question": "Answer any five of the following in about 150 words\neach : 15x5=75\n(a) Write a short analytical note on Indian Diaspora.\n\nHow is the “New Diaspora” different from the “Old\nDiaspora” ?\n\n(b) Why have the resource rich African and South\nAsian countries remained poor for decades ?\nExplain.\n\n(c) Does Putin’s return as President of Russia mark a\nshift to a confrontationist stance in international\ndiplomacy towards the West 2\n\n(d) Analyse critically the interlinkages between the\nConvention on Biological Diversity and FAO .\nTreaty on Plant Genetic Resources for Food and\nAgriculture. :\n\n(e) Critically review the international concern in\nachieving the targets set for the Millennium\nDevelopment Goals.\n\n(f) Discuss the likely negative impact of the\nprotectionist measures proposed by the US on\nIndia’s software industry.",
+          "part": "a",
+          "question": "Write a short analytical note on Indian Diaspora. How is the “New Diaspora” different from the “Old Diaspora”?",
+          "marks": 15,
+          "words": 150,
           "scans": [
             "scans/2012-2-04.webp"
           ]
         },
         {
-          "id": "cse-mains-2012-gs2-03",
+          "id": "cse-mains-2012-gs2-02b",
+          "number": 2,
+          "part": "b",
+          "question": "Why have the resource rich African and South Asian countries remained poor for decades? Explain.",
+          "marks": 15,
+          "words": 150,
+          "scans": [
+            "scans/2012-2-04.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs2-02c",
+          "number": 2,
+          "part": "c",
+          "question": "Does Putin’s return as President of Russia mark a shift to a confrontationist stance in international diplomacy towards the West?",
+          "marks": 15,
+          "words": 150,
+          "scans": [
+            "scans/2012-2-04.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs2-02d",
+          "number": 2,
+          "part": "d",
+          "question": "Analyse critically the interlinkages between the Convention on Biological Diversity and FAO Treaty on Plant Genetic Resources for Food and Agriculture.",
+          "marks": 15,
+          "words": 150,
+          "scans": [
+            "scans/2012-2-04.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs2-02e",
+          "number": 2,
+          "part": "e",
+          "question": "Critically review the international concern in achieving the targets set for the Millennium Development Goals.",
+          "marks": 15,
+          "words": 150,
+          "scans": [
+            "scans/2012-2-04.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs2-02f",
+          "number": 2,
+          "part": "f",
+          "question": "Discuss the likely negative impact of the protectionist measures proposed by the US on India’s software industry.",
+          "marks": 15,
+          "words": 150,
+          "scans": [
+            "scans/2012-2-04.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs2-03a",
           "number": 3,
-          "question": "Answer any six of the following in not more than\n100 words each : , 10x6=60\n(a) In the context of Assisted Reproductive\n\nTechnologies, India has emerged as a hub of\ncommercial surrogacy. What key biological, legal\nand ethical issues merit consideration while\nframing the regulation to govern surrogacy in\nIndia ?\n\n(b) Why is international trade perceived to have failed\nto act as an “engine of growth” in many developing\ncountries including India ?\n\n(c) Despite strict prohibitory regulations, “doping” has\nbecome increasingly common amongst athletes.\nName five commonly used performance-enhancing\ndrugs. What are the risks associated with their :\nuse ? :\n\n(d) Compare the significance of IBSA and BRICS in\nthe context of India’s multilateral diplomacy.\n\n(e) The safe landing of the “Curiosity” Rover under\nNASA’s space programme has sparked many\npossibilities. What are those and how could\nhumankind benefit from them ?\n\n(f) How have the US sanctions against Iran affected\nIndia’s bilateral relations with Iran ?\n\n(g) What is Permaculture ? Give at least three\ncommon examples where permaculture concepts\nare being put to use.",
+          "part": "a",
+          "question": "In the context of Assisted Reproductive Technologies, India has emerged as a hub of commercial surrogacy. What key biological, legal and ethical issues merit consideration while framing the regulation to govern surrogacy in India?",
+          "marks": 10,
+          "words": 100,
           "scans": [
             "scans/2012-2-06.webp"
           ]
         },
         {
-          "id": "cse-mains-2012-gs2-04",
+          "id": "cse-mains-2012-gs2-03b",
+          "number": 3,
+          "part": "b",
+          "question": "Why is international trade perceived to have failed to act as an “engine of growth” in many developing countries including India?",
+          "marks": 10,
+          "words": 100,
+          "scans": [
+            "scans/2012-2-06.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs2-03c",
+          "number": 3,
+          "part": "c",
+          "question": "Despite strict prohibitory regulations, “doping” has become increasingly common amongst athletes. Name five commonly used performance-enhancing drugs. What are the risks associated with their use?",
+          "marks": 10,
+          "words": 100,
+          "scans": [
+            "scans/2012-2-06.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs2-03d",
+          "number": 3,
+          "part": "d",
+          "question": "Compare the significance of IBSA and BRICS in the context of India’s multilateral diplomacy.",
+          "marks": 10,
+          "words": 100,
+          "scans": [
+            "scans/2012-2-06.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs2-03e",
+          "number": 3,
+          "part": "e",
+          "question": "The safe landing of the “Curiosity” Rover under NASA’s space programme has sparked many possibilities. What are those and how could humankind benefit from them?",
+          "marks": 10,
+          "words": 100,
+          "scans": [
+            "scans/2012-2-06.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs2-03f",
+          "number": 3,
+          "part": "f",
+          "question": "How have the US sanctions against Iran affected India’s bilateral relations with Iran?",
+          "marks": 10,
+          "words": 100,
+          "scans": [
+            "scans/2012-2-06.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs2-03g",
+          "number": 3,
+          "part": "g",
+          "question": "What is Permaculture? Give at least three common examples where permaculture concepts are being put to use.",
+          "marks": 10,
+          "words": 100,
+          "scans": [
+            "scans/2012-2-06.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs2-04a",
           "number": 4,
-          "question": "Answer the following in not more than 50 words\n\neach : 5x6=30\n\n(a) The Sequoia supercomputer was launched this\nyear. What are its specific features and what is its\npurpose ?\n\n(b) What is meant by the G8 +5 group ?\n\n(c) The Human Papilloma Virus vaccine has been\nmaking the headlines in the recent months. Who\nmake the ideal candidates for receiving this\nvaccine and what are its benefits ?\n\n(a) What are India’s stakes in the South China Sea ?\n\n(e) Explain the concepts “Environmental\nSustainability” and “Sustainable Development of\nPeople”.\n\n(f) Explain briefly the “Clean Development\nMechanism” as provided under the United Nations\n\nFramework Convention on Climate Change ’\n(UNFCCC).",
+          "part": "a",
+          "question": "The Sequoia supercomputer was launched this year. What are its specific features and what is its purpose?",
+          "marks": 5,
+          "words": 50,
           "scans": [
             "scans/2012-2-08.webp"
           ]
         },
         {
-          "id": "cse-mains-2012-gs2-05",
+          "id": "cse-mains-2012-gs2-04b",
+          "number": 4,
+          "part": "b",
+          "question": "What is meant by the G8 + 5 group?",
+          "marks": 5,
+          "words": 50,
+          "scans": [
+            "scans/2012-2-08.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs2-04c",
+          "number": 4,
+          "part": "c",
+          "question": "The Human Papilloma Virus vaccine has been making the headlines in the recent months. Who make the ideal candidates for receiving this vaccine and what are its benefits?",
+          "marks": 5,
+          "words": 50,
+          "scans": [
+            "scans/2012-2-08.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs2-04d",
+          "number": 4,
+          "part": "d",
+          "question": "What are India’s stakes in the South China Sea?",
+          "marks": 5,
+          "words": 50,
+          "scans": [
+            "scans/2012-2-08.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs2-04e",
+          "number": 4,
+          "part": "e",
+          "question": "Explain the concepts “Environmental Sustainability” and “Sustainable Development of People”.",
+          "marks": 5,
+          "words": 50,
+          "scans": [
+            "scans/2012-2-08.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs2-04f",
+          "number": 4,
+          "part": "f",
+          "question": "Explain briefly the “Clean Development Mechanism” as provided under the United Nations Framework Convention on Climate Change (UNFCCC).",
+          "marks": 5,
+          "words": 50,
+          "scans": [
+            "scans/2012-2-08.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs2-05a",
           "number": 5,
-          "question": "(a) The following table gives the number of mistakes\nmade by 16 data entry clerks who enter medical\ndata from case report forms. The column Entered\nindicates the number of values entered, and the\ncolumn Errors gives the number of coding errors\nthat were detected among these.\nes\n\n(i) Make a scatter-plot of these data. Which do\nyou choose for the response and which for the\nexplanatory variables ? Describe any\npatterns.\n\nGi) Does the scatter-plot indicate any relation\nbetween the two variables ?\n\nGii) One analyst concluded, “The clerks who enter\nmore values make more mistakes. Evidently\nthey become tired as they enter more values.”\n\nIs this an appropriate conclusion ? 9\n(b) The following table provides the Rural and Urban\npopulation of West Bengal according to the\n\nCensuses of 1921 - 1951:\n\nPopulation (in lakhs)\nCensus year\n1921 139-94 24-32\n1931 147-92 28-97\n1941 171-97 46-79\n1951 200-25 62-82\n\n(i) Construct a suitable diagram to compare the\npopulation figures.\n\n(ii) Comment on the changes in populations. 6\n\n(c) Suppose milk is being sold at the rates of 18, 20,\n22 and 25 rupees per litre in four different months.\nAssuming that equal amounts of money are spent\non milk by a family in the four months, using a\nsuitable measure, determine the average price in\nrupees per litre. 2",
+          "part": "a",
+          "question": "The following table gives the number of mistakes made by 16 data entry clerks who enter medical data from case report forms. The column Entered indicates the number of values entered, and the column Errors gives the number of coding errors that were detected among these.\n|Entered|Errors\n|4,434|35\n|4,841|42\n|6,280|15\n|1,958|28\n|7,749|36\n|2,829|42\n|4,239|18\n|3,303|54\n|5,706|34\n|3,770|40\n|3,363|36\n|1,740|23\n|3,404|27\n|1,640|26\n|3,803|56\n|1,529|20\n(i) Make a scatter-plot of these data. Which do you choose for the response and which for the explanatory variables? Describe any patterns.\n(ii) Does the scatter-plot indicate any relation between the two variables?\n(iii) One analyst concluded, “The clerks who enter more values make more mistakes. Evidently they become tired as they enter more values.” Is this an appropriate conclusion?",
+          "marks": 9,
           "scans": [
             "scans/2012-2-10.webp",
             "scans/2012-2-12.webp",
@@ -98,14 +716,90 @@
           ]
         },
         {
-          "id": "cse-mains-2012-gs2-06",
+          "id": "cse-mains-2012-gs2-05b",
+          "number": 5,
+          "part": "b",
+          "question": "The following table provides the Rural and Urban population of West Bengal according to the Censuses of 1921–1951:\n|Census year|Rural (in lakhs)|Urban (in lakhs)\n|1921|139·94|24·32\n|1931|147·92|28·97\n|1941|171·97|46·79\n|1951|200·25|62·82\n(i) Construct a suitable diagram to compare the population figures.\n(ii) Comment on the changes in populations.",
+          "marks": 6,
+          "scans": [
+            "scans/2012-2-10.webp",
+            "scans/2012-2-12.webp",
+            "scans/2012-2-14.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs2-05c",
+          "number": 5,
+          "part": "c",
+          "question": "Suppose milk is being sold at the rates of 18, 20, 22 and 25 rupees per litre in four different months. Assuming that equal amounts of money are spent on milk by a family in the four months, using a suitable measure, determine the average price in rupees per litre.",
+          "marks": 2,
+          "scans": [
+            "scans/2012-2-10.webp",
+            "scans/2012-2-12.webp",
+            "scans/2012-2-14.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs2-06a",
           "number": 6,
-          "question": "(a) G) Determine the median and mode for the\nfollowing distribution of monthly income for\n580 middle-class people of a country :\n(in & thousands)\n| s-70 | ts\nGi) Also obtain an approximate value of the\nmean income from the values of median and\nmode.\n(iii) Comment on the nature of the income\ndistribution. 8\n(b) From the frequency distribution of height for\n177 Indian adults given below, draw the ‘more than\ntype’ ogive :\n\nHeight (cm)\nClass Interval\n144-55 — 149-55\n149-55 — 154-55\n154-55 — 159-55\n159-55 — 164-55\n16455-16955 | 60 ‘|\n169-55 — 174-55\n174-55 — 179-55\n179-55 — 184-55\nAlso locate the position of the median. 3\n\n(c) Asurvey of 1000 large U.S. companies conducted by\na Research Organisation asked their plans for\noutsourcing high-level white-collar jobs to countries\noutside the U.S. The following table shows the\npercentage that indicated a certain action. The data\nfor 2003 are real, the data for 2008 are speculative.\n\nDo virtually no\n46\nwhite-collar offshoring fos | as |\nOffshore white-collar 33 44\nwork to some extent\nOffshore any\nwhite-collar work 4 10\npossible\nThe following Bar chart with side-by-side columns\nsummarizes the data :\n[: 2003 percentage\n70 7\n2008 percentage\n60\n50\n[7\n30 y j\n20 y g\n0 Z eA\nDo virtually Offshore Offshore any\nno white-collar white-collar white-collar\noffshoring work to work possible\nsome extent\n(i) Does the Bar chart compare the impression\nof any anticipated trend in outsourcing of\nwhite-collar jobs ?\n(ii) Does the mode differ from the median for the\ndistribution of percentages in 2003 and\n2008 ? 7",
+          "part": "a",
+          "question": "(i) Determine the median and mode for the following distribution of monthly income for 580 middle-class people of a country:\n|Monthly Income (in ₹ thousands)|Frequency\n|25–30|53\n|30–35|81\n|35–40|114\n|40–45|195\n|45–50|63\n|50–55|32\n|55–60|20\n|60–65|11\n|65–70|8\n|70–75|3\n(ii) Also obtain an approximate value of the mean income from the values of median and mode.\n(iii) Comment on the nature of the income distribution.",
+          "marks": 8,
           "scans": [
             "scans/2012-2-14.webp",
             "scans/2012-2-16.webp",
             "scans/2012-2-18.webp"
           ]
+        },
+        {
+          "id": "cse-mains-2012-gs2-06b",
+          "number": 6,
+          "part": "b",
+          "question": "From the frequency distribution of height for 177 Indian adults given below, draw the ‘more than type’ ogive:\n|Height (cm)|Frequency\n|144·55–149·55|1\n|149·55–154·55|3\n|154·55–159·55|24\n|159·55–164·55|58\n|164·55–169·55|60\n|169·55–174·55|27\n|174·55–179·55|2\n|179·55–184·55|2\nAlso locate the position of the median.",
+          "marks": 3,
+          "scans": [
+            "scans/2012-2-14.webp",
+            "scans/2012-2-16.webp",
+            "scans/2012-2-18.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2012-gs2-06c",
+          "number": 6,
+          "part": "c",
+          "question": "A survey of 1000 large U.S. companies conducted by a Research Organisation asked their plans for outsourcing high-level white-collar jobs to countries outside the U.S. The following table shows the percentage that indicated a certain action. The data for 2003 are real, the data for 2008 are speculative.\n|Plan to|2003 (%)|2008 (%)\n|Do virtually no white-collar offshoring|63|46\n|Offshore white-collar work to some extent|33|44\n|Offshore any white-collar work possible|4|10\nThe following Bar chart with side-by-side columns summarizes the data: [the printed chart shows the same figures as the table; see the last page of the scan]\n(i) Does the Bar chart compare the impression of any anticipated trend in outsourcing of white-collar jobs?\n(ii) Does the mode differ from the median for the distribution of percentages in 2003 and 2008?",
+          "marks": 7,
+          "scans": [
+            "scans/2012-2-14.webp",
+            "scans/2012-2-16.webp",
+            "scans/2012-2-18.webp"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "number": 1,
+          "instruction": "Answer any four of the following in about 250 words each: 25×4=100"
+        },
+        {
+          "number": 2,
+          "instruction": "Answer any five of the following in about 150 words each: 15×5=75"
+        },
+        {
+          "number": 3,
+          "instruction": "Answer any six of the following in not more than 100 words each: 10×6=60"
+        },
+        {
+          "number": 4,
+          "instruction": "Answer the following in not more than 50 words each: 5×6=30"
+        },
+        {
+          "number": 5,
+          "instruction": "Statistics"
+        },
+        {
+          "number": 6,
+          "instruction": "Statistics"
         }
       ]
     }

@@ -4,169 +4,1091 @@
     {
       "paper": 1,
       "source": "https://img1.wsimg.com/blobby/go/2d2aeaac-19f4-4224-88e8-87cf07a92ff2/downloads/2011%20GENERAL_STUDIES_I.pdf?ver=1779384160308",
-      "format": "scan-with-unverified-ocr",
+      "format": "typed-from-scan",
       "questions": [
         {
-          "id": "cse-mains-2011-gs1-01",
+          "id": "cse-mains-2011-gs1-01a",
           "number": 1,
-          "question": "Answer any three of the following in about\n250 words each : . 20x3=60\n(a) ‘Essentially all that is contained in Part IV-A of\n\nthe Constitution is just a codification of tasks\nintegral to the Indian way of life.’ Critically\nexamine this statement.\n\n(b) ‘The exercise of executive clemency is not a\nprivilege but is based on several principles, and\ndiscretion has to be exercised in public\nconsiderations.’ Analyse this statement in the\ncontext of the judicial powers of the President of\nIndia.\n\n(c) Discuss the extent, causes, and implications of\nthe ‘nutrition transition’ said to be underway in\nIndia.\n\n(d) Bring out the salient features of the PCPNDT\nAct, 1994, and the implications of its amendment\n‘in 2003.",
+          "part": "a",
+          "question": "‘Essentially all that is contained in Part IV-A of the Constitution is just a codification of tasks integral to the Indian way of life.’ Critically examine this statement.",
+          "marks": 20,
+          "words": 250,
           "scans": [
             "scans/2011-1-02.webp"
           ]
         },
         {
-          "id": "cse-mains-2011-gs1-02",
+          "id": "cse-mains-2011-gs1-01b",
+          "number": 1,
+          "part": "b",
+          "question": "‘The exercise of executive clemency is not a privilege but is based on several principles, and discretion has to be exercised in public considerations.’ Analyse this statement in the context of the judicial powers of the President of India.",
+          "marks": 20,
+          "words": 250,
+          "scans": [
+            "scans/2011-1-02.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs1-01c",
+          "number": 1,
+          "part": "c",
+          "question": "Discuss the extent, causes, and implications of the ‘nutrition transition’ said to be underway in India.",
+          "marks": 20,
+          "words": 250,
+          "scans": [
+            "scans/2011-1-02.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs1-01d",
+          "number": 1,
+          "part": "d",
+          "question": "Bring out the salient features of the PCPNDT Act, 1994, and the implications of its amendment in 2003.",
+          "marks": 20,
+          "words": 250,
+          "scans": [
+            "scans/2011-1-02.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs1-02a",
           "number": 2,
-          "question": "Answer one of the following in about 250 words :\n~ 20\n\n(a) Trace the salient sequence of events in the popular\nrevolt that took place in February 1946 in the\nthen ‘Royal Indian Navy’ and bring out its\nsignificance in the freedom struggle. Do you agree\n\nwith the view that the sailors who took part in\nthis revolt were some of the unsung heroes of\nthe freedom struggle ?\n\n(b). Evaluate the influence of the three ‘important\n‘women’s organizations of the early twentieth\ncentury in India on the country’s society and\npolitics. To what extent do you think were the\nsocial objectives of these organizations constrained\nby their political objectives ? .",
+          "part": "a",
+          "question": "Trace the salient sequence of events in the popular revolt that took place in February 1946 in the then ‘Royal Indian Navy’ and bring out its significance in the freedom struggle. Do you agree with the view that the sailors who took part in this revolt were some of the unsung heroes of the freedom struggle?",
+          "marks": 20,
+          "words": 250,
           "scans": [
             "scans/2011-1-02.webp",
             "scans/2011-1-04.webp"
           ]
         },
         {
-          "id": "cse-mains-2011-gs1-03",
+          "id": "cse-mains-2011-gs1-02b",
+          "number": 2,
+          "part": "b",
+          "question": "Evaluate the influence of the three important women’s organizations of the early twentieth century in India on the country’s society and politics. To what extent do you think were the social objectives of these organizations constrained by their political objectives?",
+          "marks": 20,
+          "words": 250,
+          "scans": [
+            "scans/2011-1-02.webp",
+            "scans/2011-1-04.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs1-03a",
           "number": 3,
-          "question": "Answer one of the following in about.250 words - :\n20\n\n(a) Critically examine the.design of the National Rural\nLivelihoods .Mission (NRLM) scheme. Do you\nthink it has’ a better chaiice of success than the\nSwarnajayanti. Gram Swarojgar Yojana (SGSY)\nin achieving its objectives ?\n\n. (b) Highlight the: structure, ‘objectives and role of the\n\nAdvertising Standards Council of India: In what\n\nway has the August 2006 government notification\nmade it more effective ?",
+          "part": "a",
+          "question": "Critically examine the design of the National Rural Livelihoods Mission (NRLM) scheme. Do you think it has a better chance of success than the Swarnajayanti Gram Swarojgar Yojana (SGSY) in achieving its objectives?",
+          "marks": 20,
+          "words": 250,
           "scans": [
             "scans/2011-1-04.webp"
           ]
         },
         {
-          "id": "cse-mains-2011-gs1-04",
+          "id": "cse-mains-2011-gs1-03b",
+          "number": 3,
+          "part": "b",
+          "question": "Highlight the structure, objectives and role of the Advertising Standards Council of India. In what way has the August 2006 government notification made it more effective?",
+          "marks": 20,
+          "words": 250,
+          "scans": [
+            "scans/2011-1-04.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs1-04a",
           "number": 4,
-          "question": "Comment on any five of the following in about\n\n150, words each + - 12x5=60\n\n(a) Salient recommendations. of the RBI-appointed\nDamodaran. committée: on customer. sérvice in,\nBanks.\n\n(b) Deendayal Disabled Rehabilitation Scheme\n(DDRS).\n\n(c) Evolution of ‘Green Benches’ in our higher\njudiciary.\n\n(d) Distinction between ‘Department Related\nParliamentary Standing Committees’ and\n‘Parliamentary Forums’.\n\n(ec) Benefits and potential drawbacks of ‘cash-transfers’\nto ‘Below Poverty Line’ (BPL) households,\n\n(f) New initiatives during the 11\" Five Year Plan in -\nthe National Programme for Control of Blindness\n(NPCB).",
+          "part": "a",
+          "question": "Salient recommendations of the RBI-appointed Damodaran committee on customer service in Banks.",
+          "marks": 12,
+          "words": 150,
           "scans": [
             "scans/2011-1-04.webp",
             "scans/2011-1-06.webp"
           ]
         },
         {
-          "id": "cse-mains-2011-gs1-05",
+          "id": "cse-mains-2011-gs1-04b",
+          "number": 4,
+          "part": "b",
+          "question": "Deendayal Disabled Rehabilitation Scheme (DDRS).",
+          "marks": 12,
+          "words": 150,
+          "scans": [
+            "scans/2011-1-04.webp",
+            "scans/2011-1-06.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs1-04c",
+          "number": 4,
+          "part": "c",
+          "question": "Evolution of ‘Green Benches’ in our higher judiciary.",
+          "marks": 12,
+          "words": 150,
+          "scans": [
+            "scans/2011-1-04.webp",
+            "scans/2011-1-06.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs1-04d",
+          "number": 4,
+          "part": "d",
+          "question": "Distinction between ‘Department Related Parliamentary Standing Committees’ and ‘Parliamentary Forums’.",
+          "marks": 12,
+          "words": 150,
+          "scans": [
+            "scans/2011-1-04.webp",
+            "scans/2011-1-06.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs1-04e",
+          "number": 4,
+          "part": "e",
+          "question": "Benefits and potential drawbacks of ‘cash-transfers’ to ‘Below Poverty Line’ (BPL) households.",
+          "marks": 12,
+          "words": 150,
+          "scans": [
+            "scans/2011-1-04.webp",
+            "scans/2011-1-06.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs1-04f",
+          "number": 4,
+          "part": "f",
+          "question": "New initiatives during the 11th Five Year Plan in the National Programme for Control of Blindness (NPCB).",
+          "marks": 12,
+          "words": 150,
+          "scans": [
+            "scans/2011-1-04.webp",
+            "scans/2011-1-06.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs1-05a",
           "number": 5,
-          "question": "Examine any three of the following in about\n\n150 words each : 12x3=36\n\n(a) The impact of climate change on water resources\nin India.\n\n(b) Measures taken by the Indian government to\ncombat piracy in the Indian Ocean. .\n\n.  (c) The significance of counter-urbanisation in the\nimprovement of metropolitan cities in India.\n\n(d) Problems specific to the denotified and nomadic\ntribes in India.",
+          "part": "a",
+          "question": "The impact of climate change on water resources in India.",
+          "marks": 12,
+          "words": 150,
           "scans": [
             "scans/2011-1-06.webp"
           ]
         },
         {
-          "id": "cse-mains-2011-gs1-06",
+          "id": "cse-mains-2011-gs1-05b",
+          "number": 5,
+          "part": "b",
+          "question": "Measures taken by the Indian government to combat piracy in the Indian Ocean.",
+          "marks": 12,
+          "words": 150,
+          "scans": [
+            "scans/2011-1-06.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs1-05c",
+          "number": 5,
+          "part": "c",
+          "question": "The significance of counter-urbanisation in the improvement of metropolitan cities in India.",
+          "marks": 12,
+          "words": 150,
+          "scans": [
+            "scans/2011-1-06.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs1-05d",
+          "number": 5,
+          "part": "d",
+          "question": "Problems specific to the denotified and nomadic tribes in India.",
+          "marks": 12,
+          "words": 150,
+          "scans": [
+            "scans/2011-1-06.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs1-06a",
           "number": 6,
-          "question": "In the context of the freedom struggle, write short\nnotes (not exceeding 50 words each) on the following :\n5x3=15\n\n(a) ‘Benoy-Badal-Dinesh’ martyrdom\n\n(b) Bharat Naujawan Sabha\n\n(c) ‘Babbar Akali’ movement.",
+          "part": "a",
+          "question": "‘Benoy-Badal-Dinesh’ martyrdom",
+          "marks": 5,
+          "words": 50,
           "scans": [
             "scans/2011-1-06.webp"
           ]
         },
         {
-          "id": "cse-mains-2011-gs1-07",
+          "id": "cse-mains-2011-gs1-06b",
+          "number": 6,
+          "part": "b",
+          "question": "Bharat Naujawan Sabha",
+          "marks": 5,
+          "words": 50,
+          "scans": [
+            "scans/2011-1-06.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs1-06c",
+          "number": 6,
+          "part": "c",
+          "question": "‘Babbar Akali’ movement.",
+          "marks": 5,
+          "words": 50,
+          "scans": [
+            "scans/2011-1-06.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs1-07a",
           "number": 7,
-          "question": "Comment on the following in not more than 50 words\neach : 5x6=30\n\n(a) Phase-IV of the tiger monitoring programme in\nIndia.\n\n(b) Why the Central Statistics Office has notified a\nnew series of Consumer Price Index from this\nyear ? .\n\n(c) Composition and functions of the National\nExecutive Committee of the National Disaster\nManagement Authority.\n\n(d) The-Bihar Special Courts Act, 2009 and why it\nhas been in the news recently ?\n\n(e) The Telecommunications Ministry’s proposed\nSpectrum Management Commission.\n\n(f) The Community-Led Total Sanitation (CLTS)\napproach to sanitation,",
+          "part": "a",
+          "question": "Phase-IV of the tiger monitoring programme in India.",
+          "marks": 5,
+          "words": 50,
           "scans": [
             "scans/2011-1-06.webp",
             "scans/2011-1-08.webp"
           ]
         },
         {
-          "id": "cse-mains-2011-gs1-08",
+          "id": "cse-mains-2011-gs1-07b",
+          "number": 7,
+          "part": "b",
+          "question": "Why the Central Statistics Office has notified a new series of Consumer Price Index from this year?",
+          "marks": 5,
+          "words": 50,
+          "scans": [
+            "scans/2011-1-06.webp",
+            "scans/2011-1-08.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs1-07c",
+          "number": 7,
+          "part": "c",
+          "question": "Composition and functions of the National Executive Committee of the National Disaster Management Authority.",
+          "marks": 5,
+          "words": 50,
+          "scans": [
+            "scans/2011-1-06.webp",
+            "scans/2011-1-08.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs1-07d",
+          "number": 7,
+          "part": "d",
+          "question": "The Bihar Special Courts Act, 2009 and why it has been in the news recently?",
+          "marks": 5,
+          "words": 50,
+          "scans": [
+            "scans/2011-1-06.webp",
+            "scans/2011-1-08.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs1-07e",
+          "number": 7,
+          "part": "e",
+          "question": "The Telecommunications Ministry’s proposed Spectrum Management Commission.",
+          "marks": 5,
+          "words": 50,
+          "scans": [
+            "scans/2011-1-06.webp",
+            "scans/2011-1-08.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs1-07f",
+          "number": 7,
+          "part": "f",
+          "question": "The Community-Led Total Sanitation (CLTS) approach to sanitation.",
+          "marks": 5,
+          "words": 50,
+          "scans": [
+            "scans/2011-1-06.webp",
+            "scans/2011-1-08.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs1-08a",
           "number": 8,
-          "question": "Attempt the following in not more than 50 words\neach : 5x4=20\n(a) Distinguish either between the “Moatsu’ and\n\n“Yemshe’ festivals of Nagaland or the ‘Losar’\nand ‘Khan’ festivals of Arunachal Pradesh.\n(b) Write a sentence each on any five of the following\ntraditional theatre forms :\nGi) Bhand Pather\n(ti) Swang\n(ili) Maach\n(iv) Bhaona\n(v) Mudiyettu\n(vil) Dashavatar. .\n(c) What are the major different styles of unglazed\npottery making in India ?\n\n(d) List the classical dance forms of India as per the\nSangeet Natak Akademi.",
+          "part": "a",
+          "question": "Distinguish either between the ‘Moatsu’ and ‘Yemshe’ festivals of Nagaland or the ‘Losar’ and ‘Khan’ festivals of Arunachal Pradesh.",
+          "marks": 5,
+          "words": 50,
           "scans": [
             "scans/2011-1-08.webp",
             "scans/2011-1-10.webp"
           ]
         },
         {
-          "id": "cse-mains-2011-gs1-09",
+          "id": "cse-mains-2011-gs1-08b",
+          "number": 8,
+          "part": "b",
+          "question": "Write a sentence each on any five of the following traditional theatre forms:\n(i) Bhand Pather\n(ii) Swang\n(iii) Maach\n(iv) Bhaona\n(v) Mudiyettu\n(vi) Dashavatar",
+          "marks": 5,
+          "words": 50,
+          "scans": [
+            "scans/2011-1-08.webp",
+            "scans/2011-1-10.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs1-08c",
+          "number": 8,
+          "part": "c",
+          "question": "What are the major different styles of unglazed pottery making in India?",
+          "marks": 5,
+          "words": 50,
+          "scans": [
+            "scans/2011-1-08.webp",
+            "scans/2011-1-10.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs1-08d",
+          "number": 8,
+          "part": "d",
+          "question": "List the classical dance forms of India as per the Sangeet Natak Akademi.",
+          "marks": 5,
+          "words": 50,
+          "scans": [
+            "scans/2011-1-08.webp",
+            "scans/2011-1-10.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs1-09a",
           "number": 9,
-          "question": "Comment on following in not more than. 50 words\n. each : ' 5x5=25\n\n(a) Nisarga-Runa. technology of BARC.\n\n(b) The first-aid that you can safely administer to a\nperson standing next to you at the bus-stop who |\nsuddenly faints.\n\n(c) The Kaveri K-10 aero-engine,\n\n(d) Molecular Breast Imaging (MBI) technology.\n\n(e) E-governance initiatives by the Union Public\nService Commission (UPSC).",
+          "part": "a",
+          "question": "Nisarga-Runa technology of BARC.",
+          "marks": 5,
+          "words": 50,
           "scans": [
             "scans/2011-1-10.webp"
           ]
         },
         {
-          "id": "cse-mains-2011-gs1-10",
-          "number": 10,
-          "question": "Who are the following and why have they been in the\nnews recently ? (Each answer should not exceed\n\n20 words) _ 2x7=14\n\n(a) Lieutenant Navdeep Singh\n(b) Rahim Fahimuddin Dagar\n(c) Lobsang Sangay\n(d) P. R. Sreejesh\n(e) Nileema Mishra\n(f) V. Tejeswini Bai\n(g) Aishwarya Narkar",
+          "id": "cse-mains-2011-gs1-09b",
+          "number": 9,
+          "part": "b",
+          "question": "The first-aid that you can safely administer to a person standing next to you at the bus-stop who suddenly faints.",
+          "marks": 5,
+          "words": 50,
           "scans": [
             "scans/2011-1-10.webp"
           ]
+        },
+        {
+          "id": "cse-mains-2011-gs1-09c",
+          "number": 9,
+          "part": "c",
+          "question": "The Kaveri K-10 aero-engine.",
+          "marks": 5,
+          "words": 50,
+          "scans": [
+            "scans/2011-1-10.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs1-09d",
+          "number": 9,
+          "part": "d",
+          "question": "Molecular Breast Imaging (MBI) technology.",
+          "marks": 5,
+          "words": 50,
+          "scans": [
+            "scans/2011-1-10.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs1-09e",
+          "number": 9,
+          "part": "e",
+          "question": "E-governance initiatives by the Union Public Service Commission (UPSC).",
+          "marks": 5,
+          "words": 50,
+          "scans": [
+            "scans/2011-1-10.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs1-10a",
+          "number": 10,
+          "part": "a",
+          "question": "Lieutenant Navdeep Singh",
+          "marks": 2,
+          "words": 20,
+          "scans": [
+            "scans/2011-1-10.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs1-10b",
+          "number": 10,
+          "part": "b",
+          "question": "Rahim Fahimuddin Dagar",
+          "marks": 2,
+          "words": 20,
+          "scans": [
+            "scans/2011-1-10.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs1-10c",
+          "number": 10,
+          "part": "c",
+          "question": "Lobsang Sangay",
+          "marks": 2,
+          "words": 20,
+          "scans": [
+            "scans/2011-1-10.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs1-10d",
+          "number": 10,
+          "part": "d",
+          "question": "P. R. Sreejesh",
+          "marks": 2,
+          "words": 20,
+          "scans": [
+            "scans/2011-1-10.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs1-10e",
+          "number": 10,
+          "part": "e",
+          "question": "Nileema Mishra",
+          "marks": 2,
+          "words": 20,
+          "scans": [
+            "scans/2011-1-10.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs1-10f",
+          "number": 10,
+          "part": "f",
+          "question": "V. Tejeswini Bai",
+          "marks": 2,
+          "words": 20,
+          "scans": [
+            "scans/2011-1-10.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs1-10g",
+          "number": 10,
+          "part": "g",
+          "question": "Aishwarya Narkar",
+          "marks": 2,
+          "words": 20,
+          "scans": [
+            "scans/2011-1-10.webp"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "number": 1,
+          "instruction": "Answer any three of the following in about 250 words each: 20×3=60"
+        },
+        {
+          "number": 2,
+          "instruction": "Answer one of the following in about 250 words: 20"
+        },
+        {
+          "number": 3,
+          "instruction": "Answer one of the following in about 250 words: 20"
+        },
+        {
+          "number": 4,
+          "instruction": "Comment on any five of the following in about 150 words each: 12×5=60"
+        },
+        {
+          "number": 5,
+          "instruction": "Examine any three of the following in about 150 words each: 12×3=36"
+        },
+        {
+          "number": 6,
+          "instruction": "In the context of the freedom struggle, write short notes (not exceeding 50 words each) on the following: 5×3=15"
+        },
+        {
+          "number": 7,
+          "instruction": "Comment on the following in not more than 50 words each: 5×6=30"
+        },
+        {
+          "number": 8,
+          "instruction": "Attempt the following in not more than 50 words each: 5×4=20"
+        },
+        {
+          "number": 9,
+          "instruction": "Comment on the following in not more than 50 words each: 5×5=25"
+        },
+        {
+          "number": 10,
+          "instruction": "Who are the following and why have they been in the news recently? (Each answer should not exceed 20 words) 2×7=14"
         }
       ]
     },
     {
       "paper": 2,
       "source": "https://img1.wsimg.com/blobby/go/2d2aeaac-19f4-4224-88e8-87cf07a92ff2/downloads/2011%20GENERAL_STUDIES_II.pdf?ver=1779384160308",
-      "format": "scan-with-unverified-ocr",
+      "format": "typed-from-scan",
       "questions": [
         {
-          "id": "cse-mains-2011-gs2-01",
+          "id": "cse-mains-2011-gs2-01a",
           "number": 1,
-          "question": "Answer any two of the following in about 250 words\neach : 20x2=40\n\n(a) List the Central Asian Republics and identify those\nof particular strategic and economic importance to\nIndia. Examine the opportunities and bottlenecks\nin enhancing relations with these countries.\n\n(b} Critically examine the security and strategic\nimplications of the so-called ‘string of pearls’ theory\nfor India. .\n\n(c) “Compated to the South Asian Free Trade Area\n(SAFTA), the Bay of Bengal Initiative for\nMultisectoral Technical and Economic Cooperation\nFree Trade Area (BIMSTEC FTA) seems to be more\n\n. promising.” Critically evaluate.",
+          "part": "a",
+          "question": "List the Central Asian Republics and identify those of particular strategic and economic importance to India. Examine the opportunities and bottlenecks in enhancing relations with these countries.",
+          "marks": 20,
+          "words": 250,
           "scans": [
             "scans/2011-2-02.webp"
           ]
         },
         {
-          "id": "cse-mains-2011-gs2-02",
+          "id": "cse-mains-2011-gs2-01b",
+          "number": 1,
+          "part": "b",
+          "question": "Critically examine the security and strategic implications of the so-called ‘string of pearls’ theory for India.",
+          "marks": 20,
+          "words": 250,
+          "scans": [
+            "scans/2011-2-02.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-01c",
+          "number": 1,
+          "part": "c",
+          "question": "“Compared to the South Asian Free Trade Area (SAFTA), the Bay of Bengal Initiative for Multisectoral Technical and Economic Cooperation Free Trade Area (BIMSTEC FTA) seems to be more promising.” Critically evaluate.",
+          "marks": 20,
+          "words": 250,
+          "scans": [
+            "scans/2011-2-02.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-02a",
           "number": 2,
-          "question": "Answer any three of the following in about 150 words\neach : 12x3=86\n\n{a) Subsequent to the Nuclear Suppliers’ Group (NSG)\nwaiver in 2008, what are the agreements on\nnuclear energy that India has signed with different\ncountries ?\n\n(b) Trace the progress of India’s efforts for a joint .\ncounter-terrorism strategy with China. What are .\nthe likely implications of the recent Xinjiang |\nviolence on these efforts ? .\n\nB-DTN-L-HTB 2 [Contd J\nhe . > “\n~~\n\n(c) Bring out the importance of the ‘Small and\nMedium Enterprises Expo and Conference’ held in\nDubai last year for Indian business,\n\n(d) What are the salient features of the political and\neconomic relationship between India and South\nAfrica ?",
+          "part": "a",
+          "question": "Subsequent to the Nuclear Suppliers’ Group (NSG) waiver in 2008, what are the agreements on nuclear energy that India has signed with different countries?",
+          "marks": 12,
+          "words": 150,
           "scans": [
             "scans/2011-2-02.webp",
             "scans/2011-2-04.webp"
           ]
         },
         {
-          "id": "cse-mains-2011-gs2-03",
+          "id": "cse-mains-2011-gs2-02b",
+          "number": 2,
+          "part": "b",
+          "question": "Trace the progress of India’s efforts for a joint counter-terrorism strategy with China. What are the likely implications of the recent Xinjiang violence on these efforts?",
+          "marks": 12,
+          "words": 150,
+          "scans": [
+            "scans/2011-2-02.webp",
+            "scans/2011-2-04.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-02c",
+          "number": 2,
+          "part": "c",
+          "question": "Bring out the importance of the ‘Small and Medium Enterprises Expo and Conference’ held in Dubai last year for Indian business.",
+          "marks": 12,
+          "words": 150,
+          "scans": [
+            "scans/2011-2-02.webp",
+            "scans/2011-2-04.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-02d",
+          "number": 2,
+          "part": "d",
+          "question": "What are the salient features of the political and economic relationship between India and South Africa?",
+          "marks": 12,
+          "words": 150,
+          "scans": [
+            "scans/2011-2-02.webp",
+            "scans/2011-2-04.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-03a",
           "number": 3,
-          "question": "Answer either of the following in about 250 words : 20\n\n(a) “The causes and implications of the Jasmine\nRevolution and its spread are as much economic in.\nnature as they are political.” Critically evaluate.\n\n(b) In the context of the ‘Euro-zone’ debt crisis,\nexamine the proposed ‘six-pack’ solution. Do you\nthink that this has a better chance of success than\nthe earlier Stability and Growth Pact ?",
+          "part": "a",
+          "question": "“The causes and implications of the Jasmine Revolution and its spread are as much economic in nature as they are political.” Critically evaluate.",
+          "marks": 20,
+          "words": 250,
           "scans": [
             "scans/2011-2-04.webp"
           ]
         },
         {
-          "id": "cse-mains-2011-gs2-04",
+          "id": "cse-mains-2011-gs2-03b",
+          "number": 3,
+          "part": "b",
+          "question": "In the context of the ‘Euro-zone’ debt crisis, examine the proposed ‘six-pack’ solution. Do you think that this has a better chance of success than the earlier Stability and Growth Pact?",
+          "marks": 20,
+          "words": 250,
+          "scans": [
+            "scans/2011-2-04.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-04a",
           "number": 4,
-          "question": "Answer any four of the following in about 150 words\neach : 12xd=48\n\n(a) “As regards the increasing rates of melting of\nArctic Sea ice, the interests of the Arctic Council .\nnations may not coincide with those of the wider\nworld,” Explain.\n\n: n 1s bd\noy\n\n(b) Is there still a role for'the concept of balance of\npower in contemporary international politics 7\nDiscuss.\n\n(c) “Strategic interests seem to be replacing\ncommercial interests for the host. country with\nregard to Cam Ranh Bay.” Amplify.\n\n(d) To what extent has the withdrawal of al-Shabab\nfrom Mogadishu given peace a real chance in\nSomalia ? Assess.\n\n(e) On a Formula-one (F-1) racing car track,\ninformation to drivers is generally signalled\nthrough the standardized use of flags of different\ncolours. Describe the meanings associated with .\nany six of the flags listed below :\n\n(i) White flag\n(ii) Black flag\n(iii) Yellow flag\n(iv) Blue flag\n(v) Black and white flag divided diagonally ;\n(vi). Chequered flag\n(vii) Yellow and red striped flag ©",
+          "part": "a",
+          "question": "“As regards the increasing rates of melting of Arctic Sea ice, the interests of the Arctic Council nations may not coincide with those of the wider world.” Explain.",
+          "marks": 12,
+          "words": 150,
           "scans": [
             "scans/2011-2-04.webp",
             "scans/2011-2-06.webp"
           ]
         },
         {
-          "id": "cse-mains-2011-gs2-05",
+          "id": "cse-mains-2011-gs2-04b",
+          "number": 4,
+          "part": "b",
+          "question": "Is there still a role for the concept of balance of power in contemporary international politics? Discuss.",
+          "marks": 12,
+          "words": 150,
+          "scans": [
+            "scans/2011-2-04.webp",
+            "scans/2011-2-06.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-04c",
+          "number": 4,
+          "part": "c",
+          "question": "“Strategic interests seem to be replacing commercial interests for the host country with regard to Cam Ranh Bay.” Amplify.",
+          "marks": 12,
+          "words": 150,
+          "scans": [
+            "scans/2011-2-04.webp",
+            "scans/2011-2-06.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-04d",
+          "number": 4,
+          "part": "d",
+          "question": "To what extent has the withdrawal of al-Shabab from Mogadishu given peace a real chance in Somalia? Assess.",
+          "marks": 12,
+          "words": 150,
+          "scans": [
+            "scans/2011-2-04.webp",
+            "scans/2011-2-06.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-04e",
+          "number": 4,
+          "part": "e",
+          "question": "On a Formula-one (F-1) racing car track, information to drivers is generally signalled through the standardized use of flags of different colours. Describe the meanings associated with any six of the flags listed below:\n(i) White flag\n(ii) Black flag\n(iii) Yellow flag\n(iv) Blue flag\n(v) Black and white flag divided diagonally\n(vi) Chequered flag\n(vii) Yellow and red striped flag",
+          "marks": 12,
+          "words": 150,
+          "scans": [
+            "scans/2011-2-04.webp",
+            "scans/2011-2-06.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-05a",
           "number": 5,
-          "question": "Comment on any thirteen of the -following. in about\n50 words each : 5x13=65\n(a) International Year of Chemistry\n(b) The scourge of e-waste\n{c) ‘Designer’ poultry eggs.\n(d) INSPIRE programme of the Department of Science\nand Technology\n(e) The ‘Kessler syndrome’ with reference to space\ndebris\n(f) Omega-3 fatty acids in our food\n(g) Difference between ‘spin-drying’ and\n‘tumble-drying’ technology with reference to drying\nof washed clothes\n(h) The diminishing population of vultures\n(i) ‘Arsenic-bug’ and the significance of its discovery\nGj)  F-22 ‘Raptor’ aircraft\n\" (k) ‘Concentrated’ solar energy and ‘photovoltaic’ solar\nenergy\n(1) Analog, hybrid and IP systems in CCTV technology\n(m) Various applications of Kevlar\n(n) Differences between Compact Dise (CD), Digital\nVersatile Disc (DVD) and Blu-ray Disc",
+          "part": "a",
+          "question": "International Year of Chemistry",
+          "marks": 5,
+          "words": 50,
           "scans": [
             "scans/2011-2-08.webp"
           ]
         },
         {
-          "id": "cse-mains-2011-gs2-06",
+          "id": "cse-mains-2011-gs2-05b",
+          "number": 5,
+          "part": "b",
+          "question": "The scourge of e-waste",
+          "marks": 5,
+          "words": 50,
+          "scans": [
+            "scans/2011-2-08.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-05c",
+          "number": 5,
+          "part": "c",
+          "question": "‘Designer’ poultry eggs",
+          "marks": 5,
+          "words": 50,
+          "scans": [
+            "scans/2011-2-08.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-05d",
+          "number": 5,
+          "part": "d",
+          "question": "INSPIRE programme of the Department of Science and Technology",
+          "marks": 5,
+          "words": 50,
+          "scans": [
+            "scans/2011-2-08.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-05e",
+          "number": 5,
+          "part": "e",
+          "question": "The ‘Kessler syndrome’ with reference to space debris",
+          "marks": 5,
+          "words": 50,
+          "scans": [
+            "scans/2011-2-08.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-05f",
+          "number": 5,
+          "part": "f",
+          "question": "Omega-3 fatty acids in our food",
+          "marks": 5,
+          "words": 50,
+          "scans": [
+            "scans/2011-2-08.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-05g",
+          "number": 5,
+          "part": "g",
+          "question": "Difference between ‘spin-drying’ and ‘tumble-drying’ technology with reference to drying of washed clothes",
+          "marks": 5,
+          "words": 50,
+          "scans": [
+            "scans/2011-2-08.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-05h",
+          "number": 5,
+          "part": "h",
+          "question": "The diminishing population of vultures",
+          "marks": 5,
+          "words": 50,
+          "scans": [
+            "scans/2011-2-08.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-05i",
+          "number": 5,
+          "part": "i",
+          "question": "‘Arsenic-bug’ and the significance of its discovery",
+          "marks": 5,
+          "words": 50,
+          "scans": [
+            "scans/2011-2-08.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-05j",
+          "number": 5,
+          "part": "j",
+          "question": "F-22 ‘Raptor’ aircraft",
+          "marks": 5,
+          "words": 50,
+          "scans": [
+            "scans/2011-2-08.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-05k",
+          "number": 5,
+          "part": "k",
+          "question": "‘Concentrated’ solar energy and ‘photovoltaic’ solar energy",
+          "marks": 5,
+          "words": 50,
+          "scans": [
+            "scans/2011-2-08.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-05l",
+          "number": 5,
+          "part": "l",
+          "question": "Analog, hybrid and IP systems in CCTV technology",
+          "marks": 5,
+          "words": 50,
+          "scans": [
+            "scans/2011-2-08.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-05m",
+          "number": 5,
+          "part": "m",
+          "question": "Various applications of Kevlar",
+          "marks": 5,
+          "words": 50,
+          "scans": [
+            "scans/2011-2-08.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-05n",
+          "number": 5,
+          "part": "n",
+          "question": "Differences between Compact Disc (CD), Digital Versatile Disc (DVD) and Blu-ray Disc",
+          "marks": 5,
+          "words": 50,
+          "scans": [
+            "scans/2011-2-08.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-06a",
           "number": 6,
-          "question": "Comment on the following in about 50° words each :\n5x5=25\n{a) Functions of the World Customs Organisation\n(WCO)\n{b) Success of international intervention in Cote\nd'Ivoire (Ivory Coast)\n(c) Strategies adopted by Colombia to eliminate its\ndrug cartels\n(a) World Food Programme (WFP) of the United\nNations (UN)\n(e) Sculpture of the broken chair in front of the UN.\nbuilding at Geneva",
+          "part": "a",
+          "question": "Functions of the World Customs Organisation (WCO)",
+          "marks": 5,
+          "words": 50,
           "scans": [
             "scans/2011-2-10.webp"
           ]
         },
         {
-          "id": "cse-mains-2011-gs2-07",
+          "id": "cse-mains-2011-gs2-06b",
+          "number": 6,
+          "part": "b",
+          "question": "Success of international intervention in Cote d’Ivoire (Ivory Coast)",
+          "marks": 5,
+          "words": 50,
+          "scans": [
+            "scans/2011-2-10.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-06c",
+          "number": 6,
+          "part": "c",
+          "question": "Strategies adopted by Colombia to eliminate its drug cartels",
+          "marks": 5,
+          "words": 50,
+          "scans": [
+            "scans/2011-2-10.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-06d",
+          "number": 6,
+          "part": "d",
+          "question": "World Food Programme (WFP) of the United Nations (UN)",
+          "marks": 5,
+          "words": 50,
+          "scans": [
+            "scans/2011-2-10.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-06e",
+          "number": 6,
+          "part": "e",
+          "question": "Sculpture of the broken chair in front of the UN building at Geneva",
+          "marks": 5,
+          "words": 50,
+          "scans": [
+            "scans/2011-2-10.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-07a",
           "number": 7,
-          "question": "Why have each of the following been in the news\nrecently ? (Each answer in a sentence or two only)\n2xX10=20\n(a) - Tiangong-1.\n(b) K-computer\n(c) Gliese 581 ¢\n(d) MABEL robot\n(e) ‘Operation Shady Rat’\n() ‘SAGA-220° ;\n(g) ‘Billion Acts of Green’ ‘\nth) L'Aquila earthquake\n(i) OPERA detector at Gran Sasso\nG) Saturn’s Titan",
+          "part": "a",
+          "question": "Tiangong-1",
+          "marks": 2,
+          "words": "one or two sentences",
           "scans": [
             "scans/2011-2-10.webp"
           ]
         },
         {
-          "id": "cse-mains-2011-gs2-08",
+          "id": "cse-mains-2011-gs2-07b",
+          "number": 7,
+          "part": "b",
+          "question": "K-computer",
+          "marks": 2,
+          "words": "one or two sentences",
+          "scans": [
+            "scans/2011-2-10.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-07c",
+          "number": 7,
+          "part": "c",
+          "question": "Gliese 581 g",
+          "marks": 2,
+          "words": "one or two sentences",
+          "scans": [
+            "scans/2011-2-10.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-07d",
+          "number": 7,
+          "part": "d",
+          "question": "MABEL robot",
+          "marks": 2,
+          "words": "one or two sentences",
+          "scans": [
+            "scans/2011-2-10.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-07e",
+          "number": 7,
+          "part": "e",
+          "question": "‘Operation Shady Rat’",
+          "marks": 2,
+          "words": "one or two sentences",
+          "scans": [
+            "scans/2011-2-10.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-07f",
+          "number": 7,
+          "part": "f",
+          "question": "‘SAGA-220’",
+          "marks": 2,
+          "words": "one or two sentences",
+          "scans": [
+            "scans/2011-2-10.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-07g",
+          "number": 7,
+          "part": "g",
+          "question": "‘Billion Acts of Green’",
+          "marks": 2,
+          "words": "one or two sentences",
+          "scans": [
+            "scans/2011-2-10.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-07h",
+          "number": 7,
+          "part": "h",
+          "question": "L’Aquila earthquake",
+          "marks": 2,
+          "words": "one or two sentences",
+          "scans": [
+            "scans/2011-2-10.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-07i",
+          "number": 7,
+          "part": "i",
+          "question": "OPERA detector at Gran Sasso",
+          "marks": 2,
+          "words": "one or two sentences",
+          "scans": [
+            "scans/2011-2-10.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-07j",
+          "number": 7,
+          "part": "j",
+          "question": "Saturn’s Titan",
+          "marks": 2,
+          "words": "one or two sentences",
+          "scans": [
+            "scans/2011-2-10.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-08a",
           "number": 8,
-          "question": "Why have the following been in the news recently ?\n(Each answer in a sentence or two only) 2x5=10\n(a) ‘News International’ newspaper\n(b) Mustafa Abdul-Jalil\n(ec) Abel Kirui\n(d) Natalie Portman\n(e) Nawaf Salam",
+          "part": "a",
+          "question": "‘News International’ newspaper",
+          "marks": 2,
+          "words": "one or two sentences",
           "scans": [
             "scans/2011-2-12.webp"
           ]
         },
         {
-          "id": "cse-mains-2011-gs2-09",
+          "id": "cse-mains-2011-gs2-08b",
+          "number": 8,
+          "part": "b",
+          "question": "Mustafa Abdul-Jalil",
+          "marks": 2,
+          "words": "one or two sentences",
+          "scans": [
+            "scans/2011-2-12.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-08c",
+          "number": 8,
+          "part": "c",
+          "question": "Abel Kirui",
+          "marks": 2,
+          "words": "one or two sentences",
+          "scans": [
+            "scans/2011-2-12.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-08d",
+          "number": 8,
+          "part": "d",
+          "question": "Natalie Portman",
+          "marks": 2,
+          "words": "one or two sentences",
+          "scans": [
+            "scans/2011-2-12.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-08e",
+          "number": 8,
+          "part": "e",
+          "question": "Nawaf Salam",
+          "marks": 2,
+          "words": "one or two sentences",
+          "scans": [
+            "scans/2011-2-12.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-09a",
           "number": 9,
-          "question": "(a) List the requisites of a good table.\nPresent the following in a suitable tabular form : 5\nIn 1980 out of a total of 1750 workers of a factory,\n1200 were members of a union, The. number of\nwomen employed was 200 of which 175 did not\nbelong 'to the union. In 1985 the number of union\nworkers increased to 1580 of which 1290 were\nmen. On the other hand the number of non-union\nworkers fell down to 208 of which 180 were men.\nIn 1990 there were 1800 employees who belonged -\nto the union and 50 who did not belong to the\nunion. Of all the employees in 1990, 300 were\nwomen of which only 8 did not belong to'the union.\na\n(b) Draw an ogive for the following distribution. Read\nthe median from the graph. How.many students get\nbetween 60 and 72? 5\n| so-55 | 6 |\n(c) From the following data calculate the. missing\nfrequency : 4\nee ee\nee ee ee\nThe average number of tablets to cure fever was\n19-9.\n» - .\na\n(d) Life-time of 400 tubes. tested in a company is\ndistributed as follows :\nDetermine : 4\n(i) Relative frequency of sixth class.\n(ii) Percentage of tubes whose life-time does\nnot exceed 600 hours.\n(iii) Percentage of tubes whose life-time is j\ngreater than or equal to 900 hours, |\n(iv) Percentage of tubes whose ‘life-time is at _\nleast 500 but less than 1000 hours. «",
+          "part": "a",
+          "question": "List the requisites of a good table. Present the following in a suitable tabular form:\nIn 1980 out of a total of 1750 workers of a factory, 1200 were members of a union. The number of women employed was 200 of which 175 did not belong to the union. In 1985 the number of union workers increased to 1580 of which 1290 were men. On the other hand the number of non-union workers fell down to 208 of which 180 were men. In 1990 there were 1800 employees who belonged to the union and 50 who did not belong to the union. Of all the employees in 1990, 300 were women of which only 8 did not belong to the union.",
+          "marks": 5,
           "scans": [
             "scans/2011-2-12.webp",
             "scans/2011-2-14.webp",
@@ -174,13 +1096,126 @@
           ]
         },
         {
-          "id": "cse-mains-2011-gs2-10",
+          "id": "cse-mains-2011-gs2-09b",
+          "number": 9,
+          "part": "b",
+          "question": "Draw an ogive for the following distribution. Read the median from the graph. How many students get between 60 and 72?\n|Marks|No. of students\n|50–55|6\n|55–60|10\n|60–65|22\n|65–70|30\n|70–75|16\n|75–80|12\n|80–100|15",
+          "marks": 5,
+          "scans": [
+            "scans/2011-2-12.webp",
+            "scans/2011-2-14.webp",
+            "scans/2011-2-16.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-09c",
+          "number": 9,
+          "part": "c",
+          "question": "From the following data calculate the missing frequency:\n|No. of tablets|No. of persons cured\n|4–8|11\n|8–12|13\n|12–16|16\n|16–20|14\n|20–24|?\n|24–28|9\n|28–32|17\n|32–36|6\n|36–40|4\nThe average number of tablets to cure fever was 19·9.",
+          "marks": 4,
+          "scans": [
+            "scans/2011-2-12.webp",
+            "scans/2011-2-14.webp",
+            "scans/2011-2-16.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-09d",
+          "number": 9,
+          "part": "d",
+          "question": "Life-time of 400 tubes tested in a company is distributed as follows:\n|Life-time (Hours)|No. of tubes\n|300–399|14\n|400–499|46\n|500–599|58\n|600–699|76\n|700–799|68\n|800–899|62\n|900–999|48\n|1000–1099|22\n|1100–1199|6\nDetermine:\n(i) Relative frequency of sixth class.\n(ii) Percentage of tubes whose life-time does not exceed 600 hours.\n(iii) Percentage of tubes whose life-time is greater than or equal to 900 hours.\n(iv) Percentage of tubes whose life-time is at least 500 but less than 1000 hours.",
+          "marks": 4,
+          "scans": [
+            "scans/2011-2-12.webp",
+            "scans/2011-2-14.webp",
+            "scans/2011-2-16.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-10a",
           "number": 10,
-          "question": "(a) Acar travels 25 km at 25 kph, 25 km at 50 kph, 3\nand 25 km at 75 kph. Find the average speed of the\ncar for the entire journey. 4\nB-DTN-L-HTB 16 {Contd.]\na\n(b} The mean of 200 items was 50. Later on it was\nfound that two items were-wrongly.read as 92 and\n8 instead of 192 and 88, Find the correct mean. 4\n(c) Students were asked how lore it took them to walk\nto school on a particular morning. A cumulative\nfrequency distribution was formed.\n\nTime taken (minutes)\nes eee ee\nes ee ee\n\n(i) Draw a cumulative frequency curve.\n(ii) Estimate how many students took less\nthan 18 minutes.\n(iii) 6% of students took x minutes or: longer.\nFind x. 6\n(d) An investor buys ¥ 1200 worth of shares in a x\ncompany each ‘month. During the ‘first five\nmonths he bought the shares at a price of 10,7 12, 3\n% 15, % 20 and 24 per share. After 5 months, what\nis the average price paid for the shares by him? 4",
+          "part": "a",
+          "question": "A car travels 25 km at 25 kph, 25 km at 50 kph, and 25 km at 75 kph. Find the average speed of the car for the entire journey.",
+          "marks": 4,
           "scans": [
             "scans/2011-2-16.webp",
             "scans/2011-2-18.webp"
           ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-10b",
+          "number": 10,
+          "part": "b",
+          "question": "The mean of 200 items was 50. Later on it was found that two items were wrongly read as 92 and 8 instead of 192 and 88. Find the correct mean.",
+          "marks": 4,
+          "scans": [
+            "scans/2011-2-16.webp",
+            "scans/2011-2-18.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-10c",
+          "number": 10,
+          "part": "c",
+          "question": "Students were asked how long it took them to walk to school on a particular morning. A cumulative frequency distribution was formed.\n|Time taken (minutes)|Cumulative frequency\n|<5|28\n|<10|45\n|<15|81\n|<20|143\n|<25|280\n|<30|349\n|<35|374\n|<40|395\n|<45|400\n(i) Draw a cumulative frequency curve.\n(ii) Estimate how many students took less than 18 minutes.\n(iii) 6% of students took x minutes or longer. Find x.",
+          "marks": 6,
+          "scans": [
+            "scans/2011-2-16.webp",
+            "scans/2011-2-18.webp"
+          ]
+        },
+        {
+          "id": "cse-mains-2011-gs2-10d",
+          "number": 10,
+          "part": "d",
+          "question": "An investor buys ₹ 1200 worth of shares in a company each month. During the first five months he bought the shares at a price of ₹ 10, ₹ 12, ₹ 15, ₹ 20 and ₹ 24 per share. After 5 months, what is the average price paid for the shares by him?",
+          "marks": 4,
+          "scans": [
+            "scans/2011-2-16.webp",
+            "scans/2011-2-18.webp"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "number": 1,
+          "instruction": "Answer any two of the following in about 250 words each: 20×2=40"
+        },
+        {
+          "number": 2,
+          "instruction": "Answer any three of the following in about 150 words each: 12×3=36"
+        },
+        {
+          "number": 3,
+          "instruction": "Answer either of the following in about 250 words: 20"
+        },
+        {
+          "number": 4,
+          "instruction": "Answer any four of the following in about 150 words each: 12×4=48"
+        },
+        {
+          "number": 5,
+          "instruction": "Comment on any thirteen of the following in about 50 words each: 5×13=65"
+        },
+        {
+          "number": 6,
+          "instruction": "Comment on the following in about 50 words each: 5×5=25"
+        },
+        {
+          "number": 7,
+          "instruction": "Why have each of the following been in the news recently? (Each answer in a sentence or two only) 2×10=20"
+        },
+        {
+          "number": 8,
+          "instruction": "Why have the following been in the news recently? (Each answer in a sentence or two only) 2×5=10"
+        },
+        {
+          "number": 9,
+          "instruction": "Statistics"
+        },
+        {
+          "number": 10,
+          "instruction": "Statistics"
         }
       ]
     }

@@ -24,6 +24,11 @@
 .mains__note, .mains__empty { margin: 8px 0 0; color: var(--text-3); font-size: 12.5px; line-height: 1.5; }
 .mains__scan { margin: 0; padding: 9px 12px; border-radius: 10px; background: var(--bg-2); border: 1px solid var(--line); color: var(--text-2); font-size: 13px; }
 .mains__scan a { color: var(--accent-2); }
+.mains__section .mains__instr { margin: 12px 0 6px; font-size: 13.5px; font-weight: 500; letter-spacing: 0; text-transform: none; color: var(--text-2); }
+.mains__instr b { margin-right: 6px; color: var(--accent-2); }
+.mains__sub { margin: 12px 0 0; font-size: 14px; font-weight: 600; color: var(--text-2); }
+.mains__more { justify-self: start; padding: 8px 16px; border-radius: 10px; border: 1px solid var(--line-2); background: var(--surface); color: var(--text); font: 500 14px var(--sans); cursor: pointer; }
+.mains__more:hover { background: var(--surface-2); }
 
 /* tree */
 .tree, .tree__micros, .mains__groups { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
@@ -70,7 +75,11 @@
 .mq__n { flex: none; min-width: 34px; color: var(--accent-2); font-weight: 700; font-size: 13px; font-variant-numeric: tabular-nums; }
 .mq__body { min-width: 0; display: grid; gap: 6px; }
 .mq__text { margin: 0; font-size: 14.5px; line-height: 1.6; white-space: pre-line; overflow-wrap: anywhere; }
-.mq__item.is-scan .mq__text { font-size: 13.5px; color: var(--text-2); }
+.mq__marks { white-space: nowrap; color: var(--text-2); }
+.mq__tablewrap { overflow-x: auto; }
+.mq__table { border-collapse: collapse; font-size: 13.5px; font-variant-numeric: tabular-nums; }
+.mq__table th, .mq__table td { padding: 4px 12px; border: 1px solid var(--line-2); text-align: left; }
+.mq__table th { background: var(--surface-2); font-weight: 600; }
 .mq__meta { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; color: var(--text-3); font-size: 12px; }
 .mq__src { font-weight: 600; color: var(--text-2); }
 .mq__chip { padding: 1px 8px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line-2); color: var(--text-2); }

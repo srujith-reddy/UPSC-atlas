@@ -2,7 +2,7 @@
 
 Use these files for paper order. The older topic archive one folder up is a separate view with different IDs and duplicates. Do not concatenate the two datasets.
 
-Each year lists papers in order. Each question has a stable ID and printed number within its paper. Subparts, options and case material stay together. Repeated wording is retained at every numbered position. The total is 1,069 numbered questions across 60 papers.
+Each year lists papers in order. Each question has a stable ID and printed number within its paper. Subparts, options and case material stay together. Repeated wording is retained at every numbered position. The total is 1,202 questions across 60 papers. In 2011 and 2012 each printed question is a set of lettered items with a choice, so every lettered item is counted and has its own ID (`cse-mains-2011-gs1-01a`).
 
 | Year | GS I | GS II | GS III | GS IV | Total |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -20,11 +20,25 @@ Each year lists papers in order. Each question has a stable ID and printed numbe
 | [2015](2015.json) | 20 | 20 | 20 | 14 | 74 |
 | [2014](2014.json) | 25 | 20 | 20 | 14 | 79 |
 | [2013](2013.json) | 25 | 25 | 25 | 14 | 89 |
-| [2012](2012.json) | 5 | 6 | — | — | 11 |
-| [2011](2011.json) | 10 | 10 | — | — | 20 |
+| [2012](2012.json) | 35 | 30 | — | — | 65 |
+| [2011](2011.json) | 43 | 56 | — | — | 99 |
 
 ## Sources and verification
 
 - 2013–2026 uses [WriteUPSC](https://www.writeupsc.app/upsc-mains-pyq) paper transcriptions. The importer checked continuous numbering and the listed order. Wording and order have not been independently verified against every official UPSC PDF.
-- 2011–2012 follows the two-paper format. English question pages from [Vasavi Academy's paper scans](https://vasaviacademy.com/upsc-previous-mains) are the reference. Display the linked scans for these years. OCR is for search only and may misread words, numbers, symbols and tables. Adjacent questions may share pages.
+- 2011–2012 follows the two-paper format. The text, tables, marks and word limits were typed from [Vasavi Academy's paper scans](https://vasaviacademy.com/upsc-previous-mains), page by page. `groups` holds the printed instruction of each question. Lines that start with `|` are table rows, the first one being the heading. The bar chart in 2012 Paper II Q6(c) is not redrawn: it repeats the table above it.
+- 2023 GS IV Q4(b) was missing from the source and was added from two coaching sites that print the paper.
 - Each paper includes its source URL. No inferred theme labels have been used to determine paper or position.
+
+## Topics
+
+[tags.json](tags.json) gives the topic of every question, set by hand. `micro` lists micro-themes from `../syllabus-pointers.json`, closest first, and the first one decides the broad theme. `pointer` is used when a question fits a syllabus pointer but none of its micro-themes. 34 items from 2011–2012 (statistics, first aid, names in the news) have no topic because today's GS syllabus does not cover them. A topic may belong to another paper than the one that asked the question.
+
+`node scripts/mains.mjs` stops if a question has no entry here, so add tags together with any new paper.
+
+## Marks and word limits
+
+[marks.json](marks.json) gives `[marks, words]` for every 2013–2026 question. Each paper adds up to 250 marks.
+
+- 2016–2026: every question compared with [upsckata](https://upsckata.com/pyq-mains), which transcribes the official UPSC PDFs and links each one.
+- 2013–2015 are not on that site. The figures come from published copies of the papers. The points on which copies differed (2013 GS III Q14–15, 2013 GS IV Q5–6, 2015 GS IV Q14) were settled by at least two copies that agree and by the 250 total.
