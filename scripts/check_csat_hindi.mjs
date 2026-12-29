@@ -25,8 +25,9 @@ for (const f of readdirSync(new URL('../src/pages/csatSolved/', import.meta.url)
     // names and coded words come from the question itself; anything else in English is a slip
     const own = `${q.stem} ${q.options.join(' ')} ${JSON.stringify(q.table ?? '')}`.toLowerCase()
     for (const w of words([s.see, s.tip, s.check, s.paper]).join(' ').match(/[A-Za-z]{3,}/g) || []) if (!own.includes(w.toLowerCase()) && !(s.latin || '').includes(w)) fail(key, `English word: ${w}`)
+    for (const m of JSON.stringify(s).match(/.{12}(?<!\d)1।/g) || []) fail(key, `“1।” reads as 11: ${m}`)
     if (/[०-९]/.test(JSON.stringify(s))) fail(key, 'Hindi digits')
-    if (/[\u0900-\u097f]\.(?=[\s"]|$)/.test(JSON.stringify(s).replaceAll("स.प.", ""))) fail(key, "a full stop in place of ।")
+    if (/[\u0900-\u097f]\.(?=[\s"]|$)/.test(JSON.stringify(s).replace(/[लम]\.स\.प\./g, ""))) fail(key, "a full stop in place of ।")
   }
   if (Object.keys(hi).length) console.log(`${f}: ${Object.keys(hi).length} of ${want.length}`)
 }

@@ -36,7 +36,8 @@ const SUP = '⁰¹²³⁴⁵⁶⁷⁸⁹ⁿᵐ⁺⁻'
 const PLAIN = '0123456789nm+−'
 const TOKEN = /(~~.+?~~|\(\(.+?\)\)|__.+?__|\{[^{}/]+\/[^{}/]+\}|[⁰¹²³⁴⁵⁶⁷⁸⁹ⁿᵐ⁺⁻]+|[✓✗])/
 export function Ink({ t }) {
-  return String(t).split(TOKEN).map((s, i) => {
+  // a danda straight after a number looks like one more digit in this hand, so keep them apart
+  return String(t).replace(/(\d[)%]?)।/g, '$1\u00a0।').split(TOKEN).map((s, i) => {
     if (!s) return null
     if (i % 2 === 0) return <Fragment key={i}>{s}</Fragment>
     if (s.startsWith('~~')) return <s key={i}>{s.slice(2, -2)}</s>
