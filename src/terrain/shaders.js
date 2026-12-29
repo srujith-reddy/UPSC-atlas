@@ -83,11 +83,15 @@ void main(){
   float water = step(vH, .004)*smoothstep(1.2, 1.7, base.b/max(base.r, .004));
 
   float white = smoothstep(.45, .75, min(base.r, base.b));
-  base = mix(base, vec3(dot(base, vec3(.4,.45,.15)))*vec3(1.06,.98,.9), smoothstep(.55, 1.15, steep)*.45*(1.-white));
+  base = mix(base, vec3(dot(base, vec3(.4,.45,.15)))*vec3(1.,1.,.94), smoothstep(.55, 1.15, steep)*.45*(1.-white));
 
   // richer than the raw satellite picture: stronger colour (least where it is already strong) and a little more contrast
   float grey = dot(base, vec3(.3,.59,.11)), strong = max(max(base.r, base.g), base.b)-min(min(base.r, base.g), base.b);
   base = max(mix(vec3(grey), base, mix(1.34-.3*smoothstep(.05, .3, strong), .6, white)), 0.);
+  // the satellite sees bare soil and rock much redder than the eye does: red and pink ground is brought to tan and olive
+  float red = max(base.r-base.g*1.10, 0.), bare = smoothstep(-.01, .035, base.r-base.g*.98)*(1.-white)*(1.-water);
+  base = max(base+red*vec3(-.60, .06, .02), 0.);
+  base = mix(base, vec3(dot(base, vec3(.3,.59,.11)))*vec3(1.10,.99,.76), bare*.55);
   // what the ground is made of, read from its colour, height and slope, and its texture as the eye comes near
   float near = 1.-smoothstep(10., 90., far), closer = 1.-smoothstep(2.5, 22., far), closest = 1.-smoothstep(.6, 6., far);
   vec2 rough = vec2(0.);
