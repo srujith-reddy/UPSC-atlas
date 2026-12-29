@@ -24,18 +24,21 @@ export function useQuiz(key) {
   return { state, set: (next) => setProgress(key, next), open, setOpen, inRound: Boolean(state?.qs?.length && !state.done) }
 }
 
-export function QuizButton({ quiz, onClick }) {
+export function QuizButton({ quiz, onClick, t = same }) {
   return (
-    <button className={`mh-quiz-btn${quiz.open ? ' is-on' : ''}`} onClick={onClick} aria-expanded={quiz.open} title="Test yourself on the timeline"
-      aria-label={quiz.inRound ? 'Resume quiz' : 'Quiz'}>
-      <span aria-hidden>?</span><em className="mh-quiz-btn__t">{quiz.inRound ? 'Resume quiz' : 'Quiz'}</em>
+    <button className={`mh-quiz-btn${quiz.open ? ' is-on' : ''}`} onClick={onClick} aria-expanded={quiz.open} title={t('Test yourself on the timeline')}
+      aria-label={t(quiz.inRound ? 'Resume quiz' : 'Quiz')}>
+      <span aria-hidden>?</span><em className="mh-quiz-btn__t">{t(quiz.inRound ? 'Resume quiz' : 'Quiz')}</em>
     </button>
   )
 }
 
+// the page can pass t(text, values) to show these screens in another language
+const same = (s, v) => (v ? s.replace(/\{(\w+)\}/g, (m, k) => v[k] ?? m) : s)
+
 const Prompt = ({ parts }) => parts.map(([t, b], k) => (b ? <b key={k}>{t}</b> : <span key={k}>{t}</span>))
 
-export default function Quiz({ quiz, size = 10, intro, scopes, scopeLabel = 'Period', note, makeRound, onOpen, frame }) {
+export default function Quiz({ quiz, size = 10, intro, scopes, scopeLabel = 'Period', note, makeRound, onOpen, frame, t = same }) {
   const st = quiz.state || {}
   const qs = st.qs || []
   const i = Math.min(st.i || 0, Math.max(0, qs.length - 1))
@@ -49,14 +52,14 @@ export default function Quiz({ quiz, size = 10, intro, scopes, scopeLabel = 'Per
   const body = useRef(null)
   useEffect(() => { body.current?.scrollTo(0, 0) }, [i, st.done, st.qs])
 
-  const tag = !qs.length ? 'Quiz' : st.done ? `Quiz · ${score} of ${qs.length}` : `Quiz · question ${i + 1} of ${qs.length}`
+  const tag = !qs.length ? t('Quiz') : st.done ? t('Quiz · {a} of {b}', { a: score, b: qs.length }) : t('Quiz · question {a} of {b}', { a: i + 1, b: qs.length })
   const label = (q, v) => q.opts.find((o) => o.v === v)?.label
 
   let content
   if (!qs.length) {
     content = (
       <div className="mh-quiz__start">
-        <h2>Test yourself</h2>
+        <h2>{t('Test yourself')}</h2>
         <p>{intro}</p>
         {scopes?.length > 0 && (
           <label className="mh-form__f">
@@ -67,14 +70,14 @@ export default function Quiz({ quiz, size = 10, intro, scopes, scopeLabel = 'Per
           </label>
         )}
         {note && <p className="mh-quiz__note">{note}</p>}
-        {st.tried && <p className="mh-form__err">Not enough to ask about there. Pick another {scopeLabel.toLowerCase()} or show more topics.</p>}
-        <div className="mh-form__acts"><button className="btn btn--primary" onClick={start}>Start {size} questions</button></div>
+        {st.tried && <p className="mh-form__err">{t('Not enough to ask about there. Pick another {scope} or show more topics.', { scope: scopeLabel.toLowerCase() })}</p>}
+        <div className="mh-form__acts"><button className="btn btn--primary" onClick={start}>{t('Start {n} questions', { n: size })}</button></div>
       </div>
     )
   } else if (st.done) {
     content = (
       <div className="mh-quiz__end">
-        <p className="mh-quiz__score"><b>{score}</b> of {qs.length} right</p>
+        <p className="mh-quiz__score"><b>{score}</b> {t('of {n} right', { n: qs.length })}</p>
         <ol className="mh-quiz__review">
           {qs.map((q, k) => (
             <li key={k} className={picks[k] === q.ans ? 'is-right' : 'is-wrong'}>
@@ -85,8 +88,8 @@ export default function Quiz({ quiz, size = 10, intro, scopes, scopeLabel = 'Per
           ))}
         </ol>
         <div className="mh-form__acts">
-          <button className="btn btn--primary" onClick={start}>New round</button>
-          <button className="btn" onClick={restart}>Change {scopeLabel.toLowerCase()}</button>
+          <button className="btn btn--primary" onClick={start}>{t('New round')}</button>
+          <button className="btn" onClick={restart}>{t('Change {scope}', { scope: scopeLabel.toLowerCase() })}</button>
         </div>
       </div>
     )
@@ -98,7 +101,7 @@ export default function Quiz({ quiz, size = 10, intro, scopes, scopeLabel = 'Per
       <div className="mh-quiz__q">
         <div className="mh-quiz__top">
           <div className="mh-quiz__bar"><i style={{ width: `${(answered / qs.length) * 100}%` }} /></div>
-          <button onClick={restart}>Start over</button>
+          <button onClick={restart}>{t('Start over')}</button>
         </div>
         <p className="mh-quiz__prompt"><Prompt parts={q.prompt} /></p>
         <div className={`mh-quiz__opts${q.short ? ' is-years' : ''}`}>
@@ -110,13 +113,13 @@ export default function Quiz({ quiz, size = 10, intro, scopes, scopeLabel = 'Per
           ))}
         </div>
         {done && (<>
-          <p className={`mh-quiz__verdict ${pick === q.ans ? 'is-right' : 'is-wrong'}`}>{pick === q.ans ? 'Right!' : <>Not quite. The answer is <b>{label(q, q.ans)}</b>.</>}</p>
+          <p className={`mh-quiz__verdict ${pick === q.ans ? 'is-right' : 'is-wrong'}`}>{pick === q.ans ? t('Right!') : <>{t('Not quite. The answer is')} <b>{label(q, q.ans)}</b>{t('.')}</>}</p>
           <ul className="mh-quiz__why">
             {q.why.map((w, k) => (
               <li key={k} style={{ '--c': w.color }}>
                 <span className="mh-quiz__y">{w.when}</span>
                 <span><b>{w.title}</b>{w.text && <> · {w.text}</>}</span>
-                {w.go != null && <button onClick={() => onOpen(w.go)}>{w.open || 'Open this event'} →</button>}
+                {w.go != null && <button onClick={() => onOpen(w.go)}>{w.open || t('Open this event')} →</button>}
               </li>
             ))}
           </ul>
@@ -127,11 +130,11 @@ export default function Quiz({ quiz, size = 10, intro, scopes, scopeLabel = 'Per
 
   const nav = qs.length > 0 && !st.done && (
     <div className="mh-detail__nav">
-      <button disabled={i === 0} onClick={() => update({ i: i - 1 })}>← Previous</button>
-      <span>Score<b>{score} of {answered}</b></span>
+      <button disabled={i === 0} onClick={() => update({ i: i - 1 })}>← {t('Previous')}</button>
+      <span>{t('Score')}<b>{t('{a} of {b}', { a: score, b: answered })}</b></span>
       {i < qs.length - 1
-        ? <button onClick={() => update({ i: i + 1 })}>Next →</button>
-        : <button disabled={answered < qs.length} onClick={() => update({ done: true })} title={answered < qs.length ? 'Answer every question first' : ''}>See score</button>}
+        ? <button onClick={() => update({ i: i + 1 })}>{t('Next')} →</button>
+        : <button disabled={answered < qs.length} onClick={() => update({ done: true })} title={answered < qs.length ? t('Answer every question first') : ''}>{t('See score')}</button>}
     </div>
   )
   return frame({ tag, body: <div className="mh-detail__body" ref={body}>{content}</div>, nav })

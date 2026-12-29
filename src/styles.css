@@ -1360,6 +1360,20 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
 .tp-seg { display: inline-flex; background: var(--bg); border: 1px solid var(--line-2); border-radius: 10px; padding: 3px; }
 .tp-seg button { font: 600 13px var(--sans); color: var(--text-2); background: none; border: 0; border-radius: 7px; padding: 6px 14px; cursor: pointer; }
 .tp-seg button.is-on { background: var(--surface-2); color: var(--text); box-shadow: 0 1px 0 var(--k56) inset; }
+.tp-lang { flex: none; height: 32px; font: 600 13px var(--sans); color: var(--text); background: var(--surface); border: 1px solid var(--line-2); border-radius: 9px; padding: 0 11px; cursor: pointer; }
+.tp-lang[lang="hi"] { font-family: 'Inter', 'Noto Sans Devanagari', 'Nirmala UI', 'Kohinoor Devanagari', sans-serif; }
+.tp-lang:hover { border-color: var(--accent); }
+/* Hindi timeline: Devanagari after each Latin font (digits stay in the site's own), and no letter spacing, which would pull joined letters apart */
+.tp--hi {
+  --sans: 'Inter', 'Noto Sans Devanagari', 'Nirmala UI', 'Kohinoor Devanagari', system-ui, sans-serif;
+  --display: 'Plus Jakarta Sans', var(--sans);
+  --serif: 'Source Serif 4', 'Noto Serif Devanagari', 'Nirmala UI', 'Kohinoor Devanagari', Georgia, serif;
+  --label: var(--sans);
+}
+.tp--hi, .tp--hi * { letter-spacing: 0 !important; }
+/* the small labels: Devanagari needs a little more height than capitals to be read */
+.tp--hi :is(.tp-eyebrow, .tp-facts b, .tp-contemp h5, .tp__card h3, .tp-subhead, .tp-linktype, .hmap__kinds, .tp-search h3, .tp-drawer__body h3, .tp-legendkw) { font-size: 12.5px; }
+.tp-ennote { margin: 18px 0 0; padding: 10px 14px; font: 500 13.5px/1.6 var(--sans); color: var(--text-2); border: 1px solid var(--line-2); border-radius: 10px; background: var(--surface); }
 .tp-bar__contents { font: 600 13px var(--sans); color: var(--text); background: var(--surface); border: 1px solid var(--line-2); border-radius: 9px; padding: 7px 12px; cursor: pointer; }
 .tp-bar__contents:hover, .tp-bar__nav button:hover:not(:disabled) { border-color: var(--accent); }
 .tp-bar__where { flex: 1; min-width: 0; display: flex; align-items: baseline; gap: 8px; white-space: nowrap; overflow: hidden; font-size: 14px; }

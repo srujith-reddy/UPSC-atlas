@@ -1,0 +1,52 @@
+// Checks the Hindi of the Ancient & Medieval timeline (src/timeline/hi). Run: node scripts/check_timeline_hindi.mjs
+//   - every name, event, arrow and overview on the timeline has Hindi, and no Hindi is left over from old English text
+//   - every button and label passed to tr() has Hindi
+//   - every number in the English is in the Hindi
+//   - one spelling for each word (no ख़ ग़ क़, "।" at the end, no half-Latin words)
+import fs from 'node:fs'
+import { ENTRIES, TRACKS, EVENTS, EVENT_TYPES, LINKS, LINK_TYPES, LANES, DIMS, ERAS } from '../src/timeline/data/index.js'
+
+const read = (f) => JSON.parse(fs.readFileSync(new URL(`../src/timeline/hi/${f}.json`, import.meta.url), 'utf8'))
+const text = read('text'), ui = read('ui')
+const bad = []
+
+const used = new Set()
+const need = (s) => { if (s && /[A-Za-z]/.test(s)) used.add(s) }
+for (const e of ENTRIES) for (const x of [e, ...(e.parts || [])]) [x.name, x.short, x.title, x.founder, x.capital, x.summary].forEach(need)
+for (const t of TRACKS) { need(t.name); need(t.short); for (const [k] of t.kings || []) need(k) }
+for (const ev of EVENTS) { need(ev.title); need(ev.text) }
+for (const l of LINKS) need(l.label)
+for (const s of used) if (!Object.hasOwn(text, s) && !Object.hasOwn(ui, s)) bad.push(`no Hindi: ${s}`)
+for (const s of Object.keys(text)) if (!used.has(s)) bad.push(`English text no longer on the timeline: ${s}`)
+
+const labels = new Set([...EVENT_TYPES, ...LINK_TYPES, ...LANES, ...DIMS].flatMap((x) => [x.label, x.short]).concat(Object.values(ERAS)).filter(Boolean))
+for (const f of ['timeline/TimelinePage.jsx', 'timeline/TimelineBar.jsx', 'timeline/TimelineFind.jsx', 'timeline/HistoryMap.jsx', 'timeline/quiz.js', 'timeline/search.js', 'quiz/Quiz.jsx']) {
+  const code = fs.readFileSync(new URL(`../src/${f}`, import.meta.url), 'utf8')
+  for (const m of code.matchAll(/\b(?:tr|t)\((?:[^()'?]*\? ?\n? *)?'((?:[^'\\]|\\.)+)'(?:\s*: ?'((?:[^'\\]|\\.)+)')?/g)) for (const s of [m[1], m[2]]) if (s) labels.add(s)
+}
+for (const s of labels) if (!Object.hasOwn(ui, s) && !Object.hasOwn(text, s)) bad.push(`no Hindi label: ${s}`)
+
+const LATIN_OK = /\b(OCP|PGW|NBPW|VOC|Ctrl|ctrl|shift|Esc)\b|\{\w+\}/g
+// Hindi may write 1 to 9 as an ordinal word ("3rd" -> "तीसरी")
+const WORDS = [, /पहल|प्रथम/, /दूसर|द्वितीय/, /तीसर|तृतीय/, /चौथ|चतुर्थ/, /पाँचव/, /छठ/, /सातव/, /आठव/, /नौव/]
+const digits = (s) => s.replace(/(\d),(?=\d)/g, '$1').match(/\d+/g) || []
+function sameNumbers(en, hi) {
+  const left = digits(hi)
+  for (const d of digits(en)) {
+    const at = left.indexOf(d)
+    if (at >= 0) left.splice(at, 1)
+    else if (!WORDS[d]?.test(hi)) return false
+  }
+  return !left.length
+}
+for (const [en, hi] of [...Object.entries(text), ...Object.entries(ui)]) {
+  if (en !== '.' && !hi) bad.push(`empty: ${en}`)
+  if (/[कखग]\u093c/.test(hi.normalize('NFD'))) bad.push(`dotted क ख ग: ${hi}`)
+  if (/[a-zA-Z]/.test(hi.replace(LATIN_OK, ''))) bad.push(`Latin letters: ${hi}`)
+  if (/[०-९]/.test(hi)) bad.push(`Hindi digits: ${hi}`)
+  if (/[^.]\.$/.test(en) && /[a-z]/.test(en) && hi && !/[।]$/.test(hi)) bad.push(`no । at the end: ${hi}`)
+  if (/।\s*।|\s[।,;:]|  /.test(hi)) bad.push(`stray mark or space: ${hi}`)
+  if (!sameNumbers(en, hi)) bad.push(`numbers differ: ${en}\n    ${hi}`)
+}
+console.log(`${Object.keys(text).length} texts and ${Object.keys(ui).length} labels in Hindi`)
+if (bad.length) { console.log(bad.join('\n')); process.exitCode = 1 } else console.log('All checks passed.')

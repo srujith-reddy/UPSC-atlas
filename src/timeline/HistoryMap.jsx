@@ -6,6 +6,7 @@ import { REGIONS } from './data/regions.js'
 import { fmtYear } from './scale.js'
 import { riversFor } from './rivers.js'
 import { useTheme } from '../theme.js'
+import { tr } from './lang.js'
 import Spinner from '../Spinner.jsx'
 
 const EMPTY = { type: 'FeatureCollection', features: [] }
@@ -207,23 +208,23 @@ export default function HistoryMap({ entry, part, map: spec, color, route, route
   return (
     <div className="hmap">
       <div ref={el} className="hmap__map" />
-      {(!ready || !shapes) && <div className="hmap__loading" role="status"><Spinner size={16} /> Loading map…</div>}
+      {(!ready || !shapes) && <div className="hmap__loading" role="status"><Spinner size={16} /> {tr('Loading map…')}</div>}
       {!part && plan.rows.length > 1 && (
-        <div className="hmap__pick" role="tablist" aria-label="Kingdom shown on the map">
-          <button className={!focus ? 'is-on' : ''} onClick={() => setFocus(null)}>All</button>
-          {plan.rows.map((t) => <button key={t.id} className={focus === t.id ? 'is-on' : ''} onClick={() => setFocus(t.id)}>{t.short || t.name}</button>)}
+        <div className="hmap__pick" role="tablist" aria-label={tr('Kingdom shown on the map')}>
+          <button className={!focus ? 'is-on' : ''} onClick={() => setFocus(null)}>{tr('All')}</button>
+          {plan.rows.map((t) => <button key={t.id} className={focus === t.id ? 'is-on' : ''} onClick={() => setFocus(t.id)}>{tr(t.short || t.name)}</button>)}
         </div>
       )}
       <div className="hmap__legend">
         {plan.legend.length > 0 ? plan.legend.map((l) => (
           <span key={`${l.k}${l.vi}${l.si}`} className={l.tone === 'sphere' ? 'is-sphere' : ''}><i style={{ background: l.color || color, '--c': l.color || color }} />{l.n}</span>
-        )) : <span><i style={{ background: color, opacity: 0.6 }} />Approx. extent</span>}
-        {plan.others.length > 0 && <span className="is-other"><i />Other kingdoms, c. {fmtYear(Math.round(plan.ref))}</span>}
-        {rivers.length > 0 && <span className="is-river"><i />{rivers.length === 1 ? `${rivers[0]} river` : `Rivers: ${rivers.join(', ')}`}</span>}
+        )) : <span><i style={{ background: color, opacity: 0.6 }} />{tr('Approx. extent')}</span>}
+        {plan.others.length > 0 && <span className="is-other"><i />{tr('Other kingdoms, c. {year}', { year: fmtYear(Math.round(plan.ref)) })}</span>}
+        {rivers.length > 0 && <span className="is-river"><i />{rivers.length === 1 ? tr('{name} river', { name: rivers[0] }) : tr('Rivers: {names}', { names: rivers.join(', ') })}</span>}
         <span className="hmap__kinds">
-          <em><i style={{ background: KIND_COLOR.capital }} />Capital</em>
-          <em><i style={{ background: KIND_COLOR.battle }} />Battle</em>
-          <em><i style={{ background: KIND_COLOR.site }} />Site</em>
+          <em><i style={{ background: KIND_COLOR.capital }} />{tr('Capital')}</em>
+          <em><i style={{ background: KIND_COLOR.battle }} />{tr('Battle')}</em>
+          <em><i style={{ background: KIND_COLOR.site }} />{tr('Site')}</em>
         </span>
       </div>
     </div>
