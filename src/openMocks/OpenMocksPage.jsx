@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { useAccount } from '../AccountContext.jsx'
 import { AccountForm, AuthShell } from '../pages/Account.jsx'
-import { MODES, MOST_DATES, call, datesOf, hours } from './api.js'
+import { MODES, MOST_DATES, call, datesOf, hours, priceOf } from './api.js'
 import { DatePicker, DatesPicker, TimePicker } from './Pickers.jsx'
 import './openMocks.css'
 
@@ -10,7 +10,7 @@ import './openMocks.css'
 // the coloured tags, which are also the filters: [id, name, does this mock have it]
 const TAGS = [
   ['online', 'Online', (m) => m.mode !== 'offline'], ['offline', 'Offline', (m) => m.mode !== 'online'],
-  ['gs', 'GS', (m) => m.gs], ['csat', 'CSAT', (m) => m.csat],
+  ['gs', 'GS', (m) => m.gs], ['csat', 'CSAT', (m) => m.csat], ['free', 'Free', (m) => m.price === 0],
 ]
 const CITIES = 8 // cities shown before "more"
 const part = (day, options) => new Date(`${day}T00:00`).toLocaleDateString('en-IN', options)
@@ -36,6 +36,7 @@ function Mock({ m, note, tags = [], q = '', onTag, onCity }) {
         <h3>{m.institute}{note && <span className={`om-note om-note--${m.status}`}>{note}</span>}</h3>
         <div className="om-tags">
           {m.mode !== 'offline' && tag('online')}{m.mode !== 'online' && tag('offline')}
+          {m.price === 0 ? tag('free') : priceOf(m) && <span className="om-tag om-tag--paid">{priceOf(m)}</span>}
           {dates.length > 1 && <span className="om-tag om-tag--dates">{dates.length} dates</span>}
         </div>
         {dates.length > 1 && <ul className="om-dates" aria-label="Dates">{dates.map((d) => <li key={d}><time dateTime={d}>{part(d, { weekday: 'short', day: 'numeric', month: 'short' })}</time></li>)}</ul>}
@@ -53,7 +54,7 @@ function Mock({ m, note, tags = [], q = '', onTag, onCity }) {
   )
 }
 
-const EMPTY = { institute: '', many: false, dates: [], gs: true, csat: true, gs_start: '', gs_end: '', csat_start: '', csat_end: '', mode: '', places: '', link: '', info: '' }
+const EMPTY = { institute: '', many: false, dates: [], gs: true, csat: true, gs_start: '', gs_end: '', csat_start: '', csat_end: '', mode: '', fee: '', price: '', places: '', link: '', info: '' }
 
 function Form({ onSent, onClose }) {
   const [f, setF] = useState(EMPTY), [busy, setBusy] = useState(false), [error, setError] = useState('')
@@ -74,7 +75,7 @@ function Form({ onSent, onClose }) {
     const t = (paper, k) => (f[paper] && f[k]) || null
     try {
       onSent(await call('open_mock_add', {
-        p_institute: f.institute, p_date: f.dates[0], ...(f.dates.length > 1 && { p_dates: f.dates }), p_gs: f.gs, p_csat: f.csat, p_mode: f.mode,
+        p_institute: f.institute, p_date: f.dates[0], ...(f.dates.length > 1 && { p_dates: f.dates }), p_gs: f.gs, p_csat: f.csat, p_mode: f.mode, p_price: f.fee === 'free' ? 0 : Number(f.price),
         p_gs_start: t('gs', 'gs_start'), p_gs_end: t('gs', 'gs_end'), p_csat_start: t('csat', 'csat_start'), p_csat_end: t('csat', 'csat_end'),
         p_places: offline ? f.places.split(/[,\n]/).map((x) => x.trim()).filter(Boolean) : [], p_link: f.link.trim() || null, p_info: f.info.trim() || null,
       }))
@@ -107,9 +108,16 @@ function Form({ onSent, onClose }) {
         <div>{Object.entries(MODES).map(([k, t]) => <label key={k}><input type="radio" name="mode" value={k} checked={f.mode === k} onChange={set('mode')} required /><span>{t}</span></label>)}</div>
         {f.mode === 'online' && <p className="om-soft">If it can be taken at any time that day, leave the timings empty.</p>}
       </fieldset>
+      <fieldset className="om-mode">
+        <legend className="field__label">Is it free or paid?</legend>
+        <div>
+          {[['free', 'Free'], ['paid', 'Paid']].map(([k, t]) => <label key={k}><input type="radio" name="fee" value={k} checked={f.fee === k} onChange={set('fee')} required /><span>{t}</span></label>)}
+          {f.fee === 'paid' && <span className="om-price"><i aria-hidden>₹</i><input value={f.price} onChange={(e) => put('price')(e.target.value.replace(/\D/g, ''))} inputMode="numeric" pattern="[1-9][0-9]*" title="The price in rupees, in digits" maxLength={5} required placeholder="Price" aria-label="Price in rupees" autoComplete="off" /></span>}
+        </div>
+      </fieldset>
       {offline && <label className="field"><span className="field__label">Cities with a centre <em>separate them with commas</em></span><textarea rows="2" value={f.places} onChange={set('places')} required maxLength={2000} placeholder="Delhi, Hyderabad, Pune" /></label>}
       <label className="field"><span className="field__label">Link to register <em>optional</em></span><input type="url" value={f.link} onChange={set('link')} maxLength={300} pattern="https://.+" title="The link must start with https://" placeholder="https://" /></label>
-      <label className="field"><span className="field__label">Additional information <em>optional</em></span><textarea rows="3" value={f.info} onChange={set('info')} maxLength={600} placeholder="Fee, last date to register, language, discussion after the test" /></label>
+      <label className="field"><span className="field__label">Additional information <em>optional</em></span><textarea rows="3" value={f.info} onChange={set('info')} maxLength={600} placeholder="Last date to register, language, discussion after the test" /></label>
       {error && <p className="auth__msg auth__msg--error" role="alert">{error}</p>}
       <div className="om-actions"><button className="btn btn--primary" disabled={busy}>{busy ? 'Sending…' : 'Send'}</button><button type="button" className="btn" onClick={onClose}>Cancel</button></div>
     </form>
