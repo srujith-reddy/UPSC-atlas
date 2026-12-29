@@ -3,7 +3,10 @@ import { FRESH, getData } from '../getData.js'
 import { loadHindiFont } from '../mains/lang.js'
 
 // The language of the Prelims questions: English or Hindi, from public/data/pyq/hindi-gs.json and hindi-csat.json:
-//   questions: { [question id]: { stem, options, table? } }   passages: { [passage id]: Hindi }
+//   questions: { [question id]: { stem, options, table?, translated? } }   passages: { [passage id]: Hindi }
+//   names: { [English subject, topic or sub-topic]: Hindi }
+// Question ids, option order and answers are those of the English files. Without translated the wording is that of
+// UPSC's Hindi paper; translated: true marks our own translation, and the card says so.
 // A file loads only when Hindi is chosen. Where a question has no Hindi, its English is shown with a note.
 // Words of the page itself are written in both languages where they are used: say('Next', 'अगला').
 const KEY = 'upscatlas.pyqLang'
