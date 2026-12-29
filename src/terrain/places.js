@@ -98,7 +98,7 @@ export function toMark(it, f) {
 // views worth flying to: yaw 0 looks north, positive turns left; pitch below zero looks down; far in km
 const deg = (d) => (d * Math.PI) / 180
 export const HOME = { lon: 80, lat: 21.6, far: 3850, yaw: 0, pitch: deg(-50) }
-export const HOME_TALL = { lon: 81, lat: 21.8, far: 5700, yaw: 0, pitch: deg(-54) }
+export const HOME_TALL = { lon: 81, lat: 21.8, far: 5500, yaw: 0, pitch: deg(-66) }
 export const VIEWS = [
   { name: 'Whole of India', lon: 80, lat: 22.6, home: true },
   { name: 'Kangchenjunga', lon: 88.147, lat: 27.703, far: 42, yaw: deg(-12), pitch: deg(-16), note: '8,586 m, the third-highest mountain in the world, on the Sikkim–Nepal border.' },

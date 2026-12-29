@@ -44,7 +44,7 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
   sky.renderOrder = 10
   scene.add(sky)
 
-  let dirty = true, W = 1, H = 1, inset = 0, // px covered on the left by the panel, less those covered on the right by a card
+  let dirty = true, W = 1, H = 1, low = 0, lowTo = 0, inset = 0, // low: px covered at the bottom by a sheet, on a phone. inset: px covered on the left by the panel, less those covered on the right by a card
     stopped = false, pending = 1
   const lines = makeLines(small)
   const tiles = makeTiles({ scene, material, lines, small, renderer, onChange: () => { dirty = true }, onError: () => onLoading?.({ failed: true }) })
@@ -116,7 +116,7 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
     }
     return null
   }
-  const centre = () => hit(W / 2 + inset / 2, H / 2) || (() => { // looking at the sky: a spot ahead on the ground
+  const centre = () => hit(W / 2 + inset / 2, H / 2 - low / 2) || (() => { // looking at the sky: a spot ahead on the ground
     const d = look(eye.yaw, 0), r = Math.max(5, (eye.y - floor(eye.x, eye.z)) * 4), x = eye.x + d.x * r, z = eye.z + d.z * r
     return new THREE.Vector3(x, floor(x, z), z)
   })()
@@ -193,14 +193,16 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
     }
     grab.x = x; grab.y = y
   }
-  let touchy = false, tapped = null
+  let touchy = false, tapped = null, single = 0
   const up = (e) => {
     if (!touches.delete(e.pointerId)) return
     touchy = e.pointerType === 'touch'
     if (press && performance.now() - press[2] < 400) {
       const now = performance.now(), twice = tapped && now - tapped[2] < 380 && Math.hypot(press[0] - tapped[0], press[1] - tapped[1]) < (touchy ? 28 : 8)
       tapped = twice ? null : [press[0], press[1], now]
+      clearTimeout(single)
       if (twice) double(press[0], press[1])
+      else if (touchy) { const [x, y] = press; single = setTimeout(() => { if (!stopped) pick(x, y) }, 260) } // a second tap may follow
       else pick(press[0], press[1])
     }
     else if (grab?.kind === 'move' && performance.now() - grab.t < 60 && !calm) glide = grab.v.clone()
@@ -365,7 +367,7 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
     cand.sort((a, b) => a[0] - b[0])
     // names keep clear of the buttons that lie over the map
     const o = canvas.getBoundingClientRect(), out = []
-    const taken = [...layer.closest('.t3').querySelectorAll('.t3-pad, .t3-quick, .t3-opts, .t3-read, .t3-tips, .t3-fly, .mx, .info, .mode-switch, .atlas__panel:not(.is-collapsed)')].map((n) => n.getBoundingClientRect()).filter((r) => r.width).map((r) => [r.left - o.left, r.top - o.top, r.right - o.left, r.bottom - o.top])
+    const taken = [...layer.closest('.t3').querySelectorAll('.t3-pad, .t3-rail > div, .t3-quick, .t3-opts, .t3-read, .t3-tips, .t3-fly, .mx, .info, .state-side:not(.is-aside), .mode-switch, .atlas__panel:not(.is-collapsed)')].map((n) => n.getBoundingClientRect()).filter((r) => r.width).map((r) => [r.left - o.left, r.top - o.top, r.right - o.left, r.bottom - o.top])
     for (const [, m] of cand) {
       if (out.length >= most) break
       if (m.mute && m.key !== chosen) continue
@@ -447,7 +449,7 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
     renderer.setSize(W, H, false)
     camera.aspect = W / H
     camera.fov = W < H ? 58 : 48
-    if (inset) camera.setViewOffset(W, H, -inset / 2, 0, W, H) // the middle of the view is the middle of what is left free
+    if (inset || low) camera.setViewOffset(W, H, -inset / 2, low / 2, W, H) // the middle of the view is the middle of what is left free
     else camera.clearViewOffset()
     place()
   }
@@ -459,6 +461,12 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
       dt = Math.min(0.1, real)
     last = now
     if (document.hidden) return
+    if (low !== lowTo) { // the land moves up as a sheet opens
+      low = calm || Math.abs(lowTo - low) < 1 ? lowTo : low + (lowTo - low) * (1 - Math.exp(-dt * 11))
+      if (inset || low) camera.setViewOffset(W, H, -inset / 2, low / 2, W, H)
+      else camera.clearViewOffset()
+      place()
+    }
     if (flight) flyOn(dt)
     else {
       fly(dt)
@@ -539,6 +547,9 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
     north() { const c = centre(), a = eye.yaw; if (calm) return orbit(c, turnBy(a, 0), 0); goTo({ x: c.x, z: c.z, far: camera.position.distanceTo(c), yaw: 0, pitch: Math.min(-0.05, eye.pitch) }) },
     setMode(m) { mode = m },
     setInset(px) { if (px !== inset) { inset = px; size() } },
+    setLow(px) { lowTo = clamp(px, 0, H * 0.56); dirty = true },
+    // between a slanting view and one from straight above
+    tilt() { const c = centre(); goTo({ x: c.x, z: c.z, far: camera.position.distanceTo(c), yaw: eye.yaw, pitch: eye.pitch < -1.25 ? -0.7 : -1.5 }) },
     setHeights(k) { // keep the same clearance above the ground
       const g = tiles.ground(eye.x, eye.z)
       const was = ex

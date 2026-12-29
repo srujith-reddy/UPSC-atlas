@@ -4,6 +4,8 @@ import ModeSwitch from '../maps/ModeSwitch.jsx'
 import { YearSlider } from '../maps/MapExtras.jsx'
 import SheetGrip from '../maps/SheetGrip.jsx'
 import Sign from '../maps/Sign.jsx'
+import PlaceFacts from '../maps/PlaceFacts.jsx'
+import StatePanel from '../maps/StatePanel.jsx'
 import Icon from '../icons.jsx'
 import Spinner from '../Spinner.jsx'
 import { mountTerrain } from './engine.js'
@@ -97,8 +99,6 @@ const inGroups = (ms) => { // as in the index of the flat map: by state, or by w
   for (const m of ms) (g[m.props.state || m.props.system || m.props.region || m.props.country || m.props.kind || ''] ||= []).push(m)
   return Object.entries(g).sort(([a], [b]) => a.localeCompare(b)).map(([k, l]) => [k, l.sort((a, b) => a.props.name.localeCompare(b.props.name))])
 }
-const FACTS = [['desc', 'About'], ['years', 'Years'], ['capital', 'Capital'], ['lat', 'Latitude'], ['crosses', 'Crosses'], ['route', 'Route'], ['status', 'Status'], ['type', 'Type'], ['ele_m', 'Elevation (m)'], ['ele_high_m', 'Highest elevation (m)'], ['height_m', 'Height (m)'], ['range', 'Range'], ['river', 'River'], ['rises', 'Rises at'],
-  ['mouth', 'Ends in'], ['length_km', 'Length (km)'], ['connects', 'Connects'], ['state', 'State / UT'], ['region', 'Region'], ['area_km2', 'Area (km²)'], ['note', 'Note']]
 const ORDER = ['stateTint', 'soils', 'plains', 'plateaus', 'deserts', 'coasts', 'h-kingdoms', 'h-mahajanapadas', 'ranges', 'hills', 'br', 'er', 'tr', 'np', 'ramsar', 'glaciers', 'lakes']
 const SIGNS = [...new Set(ITEMS.map(iconOf).filter(Boolean))]
 const plain = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
@@ -108,7 +108,7 @@ const km = (v) => (v >= 100 ? Math.round(v).toLocaleString('en-IN') : v.toFixed(
 export default function TerrainPage() {
   const navigate = useNavigate()
   const signs = useRef(null), pickRef = useRef(null), drawn = useRef(new Set()), picking = useRef(0)
-  const canvas = useRef(null), names = useRef(null), dblRef = useRef(null), world = useRef(null), needle = useRef(null), readout = useRef(null)
+  const canvas = useRef(null), names = useRef(null), dblRef = useRef(null), world = useRef(null), needle = useRef(null), needle2 = useRef(null), page = useRef(null), readout = useRef(null)
   const [broken, setBroken] = useState(null)      // 'webgl' | 'lost'
   const [offline, setOffline] = useState(false)
   const [ready, setReady] = useState(false)
@@ -166,7 +166,7 @@ export default function TerrainPage() {
           if (!pending) setOffline(false)
         },
         onView: (v) => {
-          if (needle.current) needle.current.style.transform = `rotate(${v.yaw}rad)`
+          for (const n of [needle, needle2]) if (n.current) n.current.style.transform = `rotate(${v.yaw}rad)`
           if (readout.current) readout.current.textContent = `${Math.abs(v.lat).toFixed(2)}°N ${v.lon.toFixed(2)}°E · ground ${v.ground.toLocaleString('en-IN')} m · ${km(v.above)} km up · facing ${compass(v.yaw)}`
         },
         onPick: (m, at) => pickRef.current(m, at),
@@ -191,6 +191,11 @@ export default function TerrainPage() {
     marksOf(it).then((m) => setMarks((all) => ({ ...all, [it.id]: m }))).catch(() => asked.current.delete(it.id))
   })
   useEffect(() => { load(ITEMS.filter((i) => on[i.id])) }, [on])
+  useEffect(() => { // the rest in the background, for the counts and the search
+    if (!ready) return
+    const t = setTimeout(() => load(ITEMS), 2500)
+    return () => clearTimeout(t)
+  }, [ready])
   const finding = query.trim().length >= 2
   useEffect(() => { if (finding) load(ITEMS) }, [finding])
 
@@ -240,6 +245,21 @@ export default function TerrainPage() {
     return () => window.removeEventListener('resize', fit)
   }, [panel])
 
+  useEffect(() => { // on a phone the view keeps to the part of the map above the open sheet
+    const sheet = page.current?.querySelector(panel ? '.atlas__panel' : info ? '.info' : '.state-side')
+    const tell = () => world.current?.setLow(sheet && isPhone() ? sheet.offsetHeight + 8 : 0)
+    tell()
+    if (!sheet) return
+    const ro = new ResizeObserver(tell)
+    ro.observe(sheet)
+    return () => ro.disconnect()
+  }, [panel, !!info, !!lifted])
+  useEffect(() => { // as on the flat map: open beside the map, closed on a phone
+    const m = window.matchMedia(PHONE), turn = () => setPanel(!m.matches)
+    m.addEventListener('change', turn)
+    return () => m.removeEventListener('change', turn)
+  }, [])
+
   const results = useMemo(() => {
     const q = plain(query.trim())
     if (q.length < 2) return []
@@ -281,8 +301,8 @@ export default function TerrainPage() {
       if (turn !== picking.current || !f) return
       const m = (await marksOf(ITEMS.find((i) => i.id === 'states')).catch(() => [])).find((x) => x.props.name === f.properties.name)
       if (turn !== picking.current) return
-      setLifted(f); setCard(m || null); setView(null)
-      if (isPhone()) setPanel(false)
+      setLifted(f); setCard(null); setView(null)
+      if (isPhone()) { setPanel(false); if (m) boxOf(m).then((box) => { if (turn === picking.current) { const to = viewOf(m, box); go({ ...to, far: Math.min(3300, to.far * 1.7) }) } }).catch(() => {}) }
     }).catch(() => {})
     return true
   }
@@ -292,6 +312,22 @@ export default function TerrainPage() {
     window.addEventListener('keydown', esc)
     return () => window.removeEventListener('keydown', esc)
   }, [lifted])
+  const liftState = (name) => {
+    getJSON('india/states.geojson').then(async (fc) => {
+      const f = fc.features.find((x) => x.properties.name === name)
+      if (!f) return
+      setLifted(f); setCard(null); setView(null)
+      if (isPhone()) setPanel(false)
+      const m = (await marksOf(ITEMS.find((i) => i.id === 'states'))).find((x) => x.props.name === name), box = m && (await boxOf(m)), to = m && viewOf(m, box)
+      if (to) go({ ...to, far: Math.min(3300, to.far * (isPhone() ? 1.7 : 1.25)) })
+    }).catch(() => {})
+  }
+  // a place named in the state's profile: from a layer that is on, if it is in several
+  const pickByName = (name) => {
+    const found = ITEMS.flatMap((it) => (it.id === 'states' ? [] : marks[it.id] || [])).filter((m) => m.props.name === name)
+    const m = found.find((x) => on[x.layer]) || found[0]
+    if (m) goMark(m)
+  }
   const goMark = (m) => {
     if (lifted && !world.current?.onRaised(m)) setLifted(null)
     setCard(m); setView(null)
@@ -316,6 +352,15 @@ export default function TerrainPage() {
     if (isPhone()) setPanel(false)
     go(v.home ? home() : v)
   }
+  const [facts, setFacts] = useState(null)        // what the flat map knows of the chosen line, which its name alone does not carry
+  useEffect(() => {
+    setFacts(null)
+    const it = card && !card.state && ITEMS.find((i) => i.id === card.layer)
+    if (!it?.line) return
+    let old = false
+    shapeOf(card).then(([f]) => { if (!old && f) setFacts(f.properties) }).catch(() => {})
+    return () => { old = true }
+  }, [card])
   const [border, setBorder] = useState(null)      // where the border of the chosen place comes from
   useEffect(() => {
     setBorder(null)
@@ -329,18 +374,30 @@ export default function TerrainPage() {
     }).catch(() => {})
     return () => { old = true }
   }, [card])
-  useEffect(() => { world.current?.nudge() }, [tips, info, panel, on]) // names make room for what has opened
+  useEffect(() => { world.current?.nudge() }, [tips, info, panel, on, lifted]) // names make room for what has opened
   const closeTips = () => { setTips(false); try { localStorage.setItem(TIPS, '1') } catch { /* private mode */ } }
 
   const chosen = ITEMS.filter((it) => on[it.id] && it.id !== 'outline')
+  // "only this layer", as on the flat map: borders stay, and pressing it again brings the others back
+  const before = useRef(null)
+  const BASE = ['outline', 'states'], plainOn = ITEMS.filter((i) => on[i.id] && !BASE.includes(i.id)), soloId = plainOn.length === 1 ? plainOn[0].id : null
+  const solo = (it) => {
+    if (soloId === it.id && before.current) { setOn(before.current); before.current = null; return }
+    before.current = on
+    setOn({ outline: on.outline, states: on.states, [it.id]: true })
+  }
+  const listOf = (it) => {
+    setOn((o) => ({ ...o, [it.id]: true })); setOpen({ [it.id]: true }); setTab('chosen')
+    setTimeout(() => page.current?.querySelector(`#sel-${it.id}`)?.scrollIntoView({ block: 'start' }), 60)
+  }
   return (
-    <div className={`atlas t3${panel ? ' has-browser' : ''}${info ? ' has-info' : ''}${view && !card ? ' has-view' : ''}${touch ? ' is-touch' : ''}`}>
+    <div ref={page} className={`atlas t3${panel ? ' has-browser' : ''}${lifted ? ' has-states' : ''}${info ? ' has-info' : ''}${view && !card ? ' has-view' : ''}${touch ? ' is-touch' : ''}`}>
       <div className="atlas__mobile-tools" role="group" aria-label="Map controls">
         <div className="seg" aria-label="Map region" role="group">
           <button aria-pressed className="is-on">India</button>
           <button aria-pressed={false} onClick={() => navigate('/essentials/maps/world')}>World</button>
         </div>
-        <button className="atlas__browse" aria-expanded={panel} aria-controls="t3-browser" onClick={() => setPanel((o) => !o)}>{panel ? 'Close browser' : 'Places & layers'}</button>
+        <button className="atlas__browse" aria-expanded={panel} aria-controls="t3-browser" onClick={() => setPanel((o) => !o)}>{panel ? 'Close browser' : 'Search & layers'}</button>
       </div>
 
       <aside id="t3-browser" inert={!panel ? '' : undefined} className={`atlas__panel ${panel ? '' : 'is-collapsed'}`}>
@@ -389,7 +446,7 @@ export default function TerrainPage() {
                   const rows = (marks[it.id] || []).filter((m) => shownIn(it, m.props, year)), h = off[it.id] || {}
                   const gone = rows.filter((m) => h[m.key]).length, wide = !!open[it.id]
                   return (
-                    <div key={it.id}>
+                    <div key={it.id} id={`sel-${it.id}`}>
                       <div className="t3-row" style={{ '--c': it.color }}>
                         <button type="button" className="t3-row__open" disabled={!rows.length} aria-expanded={wide} onClick={() => setOpen((o) => ({ ...o, [it.id]: !wide }))}>
                           <span className="index__caret" aria-hidden>{rows.length ? (wide ? '▾' : '▸') : ''}</span>
@@ -455,6 +512,12 @@ export default function TerrainPage() {
                           : <span className={`swatch swatch--${it.line ? 'line' : it.label_only ? 'text' : 'area'}`} style={{ '--c': it.color }} />}
                         <span className="layer__name">{it.label}</span>
                         <span className="layer__count">{it.id === 'outline' ? '' : marks[it.id]?.length ?? ''}</span>
+                        {!BASE.includes(it.id) && it.id !== 'stateTint' && <>
+                          <button type="button" className={`jump-btn solo-btn${soloId === it.id ? ' is-on' : ''}`} aria-pressed={soloId === it.id} title={soloId === it.id ? 'Show the other layers again' : `Show only ${it.label}`} aria-label={soloId === it.id ? 'Show the other layers again' : `Show only ${it.label} on the map`}
+                            onClick={(e) => { e.preventDefault(); e.stopPropagation(); solo(it) }}><svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden><circle cx="8" cy="8" r="5.5" /><circle cx="8" cy="8" r="2" fill="currentColor" /></svg></button>
+                          <button type="button" className="jump-btn" title={`List ${it.label} under Selected`} aria-label={`List ${it.label} under Selected`}
+                            onClick={(e) => { e.preventDefault(); e.stopPropagation(); listOf(it) }}><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round"><path d="M6 4h7M6 8h7M6 12h7M3 4v.01M3 8v.01M3 12v.01" /></svg></button>
+                        </>}
                       </label>
                     ))}
                   </section>
@@ -464,7 +527,7 @@ export default function TerrainPage() {
             )}
           </>
         )}
-        <p className="t3-credit">
+        <p className={`t3-credit${tab === 'settings' && !finding ? ' is-here' : ''}`}>
           Heights: <a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noreferrer">Terrain Tiles</a> (Mapzen, AWS). Colour:{' '}
           <a href="https://esa-worldcover.org" target="_blank" rel="noreferrer">© ESA WorldCover</a> project, contains modified Copernicus Sentinel data (2021), CC BY 4.0. Natural regions: Natural Earth and <a href="https://ecoregions.appspot.com" target="_blank" rel="noreferrer">RESOLVE Ecoregions 2017</a>, CC BY 4.0. Some marker models: <a href="https://polyfork.dev" target="_blank" rel="noreferrer">Polyfork</a>, <a href="/data/terrain/models/CREDITS.md" target="_blank" rel="noreferrer">CC BY 4.0, changed</a>, and Poly Haven. Other borders and places: as on the India map.
         </p>
@@ -475,7 +538,7 @@ export default function TerrainPage() {
         <canvas ref={canvas} aria-label="3D terrain of India. Drag to move, scroll to zoom, right-drag to turn." />
         <div ref={names} className="t3-names" aria-hidden />
         {!broken && ready && <div className="t3-read" ref={readout} />}
-        {!broken && <Navigate3D world={world} needle={needle} touch={touch} onHome={() => goView(VIEWS[0])} onHelp={() => { if (tips && !info) closeTips(); else { setCard(null); setView(null); setTips(true) } }} />}
+        {!broken && <Navigate3D world={world} needle={needle} needle2={needle2} touch={touch} onHome={() => goView(VIEWS[0])} onHelp={() => { if (tips && !info) closeTips(); else { setCard(null); setView(null); setTips(true) } }} />}
         {!broken && <div className="t3-opts">{options}</div>}
         {on['h-kingdoms'] && <YearSlider year={year} setYear={setYear} kingdoms={marks['h-kingdoms']?.map((m) => ({ properties: m.props }))}
           onFocus={(type) => { const m = (marks['h-kingdoms'] || []).find((x) => x.props.type === type && x.props.from <= year && x.props.to >= year); if (m) goMark(m) }} />}
@@ -493,26 +556,36 @@ export default function TerrainPage() {
         </div>
       )}
 
+      {lifted && (
+        <aside className={`state-side${info ? ' is-aside' : ''}`} aria-hidden={info ? true : undefined}>
+          <SheetGrip label="State profile" peek={110} />
+          <div className="state-side__bar">
+            <div className="state-chips"><span className="state-chip is-on"><button onClick={() => liftState(lifted.properties.name)}>{lifted.properties.name}</button><button className="state-chip__x" onClick={() => setLifted(null)} aria-label={`Remove ${lifted.properties.name}`}>×</button></span></div>
+            <button className="state-side__clear" onClick={() => setLifted(null)}>Clear</button>
+          </div>
+          <StatePanel key={lifted.properties.name} name={lifted.properties.name} onPick={pickByName} onOpenState={liftState} />
+        </aside>
+      )}
+
       {info && (
         <div className="info">
           <SheetGrip label="Place details" peek={104} />
           <div className="info__bar"><span className="info__kind" style={{ color: card?.color || 'var(--accent-2)' }}>{card ? (card.state ? 'State / UT' : card.label) : 'View'}</span>
-            <button className="info__x" onClick={() => { if (card?.state) setLifted(null); setCard(null); setView(null) }} aria-label="Close">×</button></div>
+            <button className="info__x" onClick={() => { setCard(null); setView(null) }} aria-label="Close">×</button></div>
           <h2>{card ? card.props.name : view.name}</h2>
           {view && !card ? <p className="t3-note">{view.note}</p> : (
             <>
-              <dl>{FACTS.filter(([k]) => card.props[k] != null && card.props[k] !== '').map(([k, label]) => (
-                <div key={k} className={String(card.props[k]).length > 90 ? 'info__wide' : ''}><dt>{label}</dt><dd>{/^\d{4,}$/.test(card.props[k]) ? Number(card.props[k]).toLocaleString('en-IN') : String(card.props[k])}</dd></div>
-              ))}
-                {border && <div className="info__wide"><dt>Border</dt><dd>{border}</dd></div>}
-              </dl>
               <button className="btn t3-go" onClick={() => goMark(card)}>Fly here</button>
+              <PlaceFacts p={facts || card.props}>
+                {border && <div className="info__wide"><dt>Border</dt><dd>{border}</dd></div>}
+              </PlaceFacts>
+              {card.state && <button className="btn btn--primary info__state" onClick={() => liftState(card.props.name)}>View state profile</button>}
             </>
           )}
         </div>
       )}
 
-      {tips && !info && !broken && ready && <MoveHelp touch={touch} onClose={closeTips} onResize={() => world.current?.nudge()} />}
+      {tips && !info && !lifted && !broken && ready && <MoveHelp touch={touch} onClose={closeTips} onResize={() => world.current?.nudge()} />}
     </div>
   )
 }
@@ -553,7 +626,7 @@ function MoveHelp({ touch, onClose, onResize }) {
           {row(<Pic>{TOUCH.pinch}</Pic>, 'Pinch', 'Zoom')}
           {row(<Pic>{TOUCH.twist}</Pic>, 'Twist', 'Turn')}
           {row(<Pic>{TOUCH.tilt}</Pic>, 'Two fingers up', 'Tilt')}
-          {row(<Pic>{TOUCH.twice}</Pic>, 'Double tap', 'Closer')}
+          {row(<Pic>{TOUCH.twice}</Pic>, 'Double tap', 'Raise a state')}
         </ul>
       ) : (
         <>
@@ -561,7 +634,7 @@ function MoveHelp({ touch, onClose, onResize }) {
             {row(<Mouse part="drag" />, 'Drag', 'Move')}
             {row(<Mouse part="wheel" />, 'Scroll', 'Zoom')}
             {row(<Mouse part="right" />, 'Right-drag', 'Turn and tilt')}
-            {row(<Mouse part="twice" />, 'Double-click', 'Fly closer')}
+            {row(<Mouse part="twice" />, 'Double-click', 'Raise a state')}
           </ul>
           <details onToggle={onResize}>
             <summary>Keyboard</summary>
@@ -595,7 +668,7 @@ function Hold({ world, k, d, label }) {
     </button>
   )
 }
-function Navigate3D({ world, needle, touch, onHome, onHelp }) {
+function Navigate3D({ world, needle, needle2, touch, onHome, onHelp }) {
   const H = (p) => <Hold world={world} {...p} />
   return (
     <>
@@ -605,6 +678,15 @@ function Navigate3D({ world, needle, touch, onHome, onHelp }) {
         </button>
         <button type="button" onClick={onHome} title="Show the whole of India" aria-label="Show the whole of India"><Icon name="map" size={20} /><span>All India</span></button>
         <button type="button" onClick={onHelp} title="How to move" aria-label="How to move"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="M9 9a3 3 0 1 1 4.2 2.8c-.8.4-1.2 1-1.2 2.2M12 17.5v.1" /><circle cx="12" cy="12" r="9.2" /></svg><span>Help</span></button>
+      </div>
+      <div className="t3-rail">{/* on a phone: zoom where the flat map has it, and four small buttons; fingers do the rest */}
+        <div role="group" aria-label="Zoom">{H({ k: 'zi', d: A.plus, label: 'Zoom in' })}{H({ k: 'zo', d: A.minus, label: 'Zoom out' })}</div>
+        <div role="group" aria-label="View">
+          <button type="button" className="t3-b" onClick={() => world.current?.north()} aria-label="Face north"><svg ref={needle2} viewBox="0 0 24 24" width="22" height="22" aria-hidden><path d="M12 2.5 16 12H8z" fill="#f05252" /><path d="M12 21.5 8 12h8z" fill="currentColor" opacity=".5" /></svg></button>
+          <button type="button" className="t3-b" onClick={onHome} aria-label="Show the whole of India"><Icon name="map" size={20} /></button>
+          <button type="button" className="t3-b" onClick={() => world.current?.tilt()} aria-label="Tilt, or look from above"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" aria-hidden><path d="M7.500 8h9L21 17H3z" /><path d="M12 8v9M5.300 12.500h13.400" opacity=".55" /></svg></button>
+          <button type="button" className="t3-b" onClick={onHelp} aria-label="How to move"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" aria-hidden><path d="M9 9a3 3 0 1 1 4.200 2.800c-.8.4-1.200 1-1.200 2.200M12 17.500v.1" /></svg></button>
+        </div>
       </div>
       {touch && <Stick world={world} />}
       <div className="t3-pad" role="group" aria-label="Move the view">
