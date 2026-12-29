@@ -124,9 +124,17 @@ def volcano():
     ball(mat('lava',col=(1.,.22,.02),emit=5),(0,0,.36),.075,(1,1,.15)); s=mat('smoke',col=(.55,.55,.56),rough=1)
     rs=random.Random(2)
     for i in range(9): ball(s,(.018*i*.5+rs.uniform(-.025,.025),rs.uniform(-.03,.03),.5+i*.024),.03+i*.0045)
-def glacier():
-    r=noise(N,21,6,True); ctr=.10*np.sin(yy*5); d=abs(xx-ctr); flow=.12+.28*(.5-yy); h=flow+np.clip(d-.11,0,1)*1.15+.13*(r-.5)*np.clip(d*6,.05,1); ice=np.clip((.15-d)*22,0,1); cre=(np.sin(yy*95+abs(d)*50)*.5+.5)*ice; h-=cre*.016
-    c=mixc(ROCK,SNOW,(h-.40+(r-.5)*.3)*6); c=mixc(c,(.62,.83,.95),ice); c=mixc(c,(.13,.46,.68),(cre-.55)*1.7*ice); c=mixc(c,(.25,.22,.2),1-abs(d-.145)*70); h-=h.min(); h=.02+h*np.clip(1.32-np.hypot(xx,yy)*2.4,0,1)**.8; land(h,c)
+def glacier(): # a tongue of blue ice comes down between two sharp ridges and ends in a cliff above a melt lake
+    r=noise(N,21,6,True); q=noise(N,22,6); ctr=.09*np.sin((yy+.1)*6.); d=abs(xx-ctr); up=np.clip(yy+.5,0,1)
+    w=.115+.05*up; side=np.clip((d-w)/.2,0,1); flow=.05+.30*up**1.15; snout=np.clip((yy+.30)*30,0,1)
+    ice=np.clip((w-d)*45,0,1)*snout; cre=np.clip(np.sin(yy*120+np.cos((xx-ctr)*16)*9+q*5)*1.6-.75,0,1)*ice
+    wall=flow+side**.75*(.20+.36*up)*(.45+1.1*r)+.015*q; bed=.028+.02*q*(d>w*.9)
+    h=np.where(d<w,bed,np.minimum(wall,wall)); h=np.where(d<w,h*(1-ice)+ice*(flow+.045*(1-(d/w)**2)),h); h-=cre*.03
+    front=np.clip((-.30-yy)*9,0,1)*np.clip(1-side*2,0,1); h=h*(1-front)+front*.026
+    g=grad(h); c=mixc((.10,.085,.07),(.30,.26,.22),q*1.6-.3); c=mixc(c,SNOW,(h-.26+.22*(q-.5)-.03*g)*7)
+    c=mixc(c,(.72,.88,.97),ice); c=mixc(c,(.04,.36,.66),cre*1.2); c=mixc(c,(.17,.15,.13),(1-abs(d-w*1.02)*75)*(yy>-.33)); c=mixc(c,(.17,.15,.13),(1-abs(xx-ctr-.02)*110)*ice*.8)
+    c=mixc(c,(.10,.52,.80),np.clip(1-abs(yy+.297)*38,0,1)*(d<w)); lake=(front>.5)&(h<.034); c=np.where(lake[...,None],np.array((.015,.30,.38)),c)
+    t=np.clip((.5-np.hypot(xx,yy))/.17,0,1); h=.02+(h-.02)*(.22+.78*t*t*(3-2*t)); land(h[::-1],c[::-1])
 def hills(k=.42,seed=30,dry=0):
     r=noise(N,seed,5); q=noise(N,seed+1,6,True); h=np.clip(r-.42,0,1)*k*3.2+.04*q; h*=np.clip(1.25-np.hypot(xx,yy)*1.7,0,1); land(h,mixc(mixc(GRASS,(.19,.16,.06),q),ROCK,(grad(h)-.9)*1.6))
 def mesa():
@@ -169,21 +177,25 @@ def elephant(): r=get('elephant-base',1.,soft=1);
 def reeds(): land(.003*noise(N,91),np.ones((N,N,1))*np.array((.02,.16,.22))); get('lotus-flower-cluster',.55,(-.05,-.1,0)); get('cattail-reed',.62,(.15,.16,0)); get('cattail-reed',.52,(.24,.08,0),yaw=2); get('cattail-reed',.58,(.05,.24,0),yaw=1)
 def boat(): 
     h=.006*np.sin(xx*60+4*noise(N,93)); land(h,mixc((.015,.14,.25),(.05,.33,.45),noise(N,94))); get('wooden-rowboat',.72,(0,0,-.03),yaw=.6)
-def dam():
-    con=mat('con','concrete_wall_008',(.95,.93,.9),scale=2.5); wat=mat('wat',col=(.01,.13,.24),rough=.08); n=26; v=[];f=[]
-    for i in range(n+1):
-        a=(i/n-.5)*1.15; R=.82
-        for r,z in ((R,.44),(R-.045,.44),(R-.045,0),(R+.13,0)): v.append((r*math.sin(a),-r*math.cos(a)+.72,z))
-    for i in range(n):
-        for j in range(4): f.append((i*4+j,i*4+(j+1)%4,i*4+4+(j+1)%4,i*4+4+j))
-    mesh(con,v,f); 
-    mesh(wat,[(x*.9,y+.72,.38) for x,y in [((.77)*math.sin((i/n-.5)*1.15),-(.77)*math.cos((i/n-.5)*1.15)) for i in range(n+1)]]+[(.42,.42,.38),(-.42,.42,.38)],[tuple(range(n+3))])
-    wh=mat('foam',col=(.9,.96,1.),rough=.5)
-    for i in (-2,-1,0,1,2):
-        a=i*.11; o=cube(wh,(.90*math.sin(a),-.90*math.cos(a)+.72,.2),(.05,.02,.40),rot=(-.29,0,a),bev=.004); 
-    for i in range(-5,6): a=i*.105; cube(con,(.80*math.sin(a),-.80*math.cos(a)+.72,.46),(.022,.05,.05),rot=(0,0,a))
-    for x,y,s,k in ((-.5,.12,.62,.2),(.5,.12,.62,2.),(-.52,.42,.5,1),(.52,.42,.5,3)): get('namaqualand_boulder_05',s,(x,y,-.03),yaw=k); 
-    cube(wat,(0,-.33,.012),(.62,.3,.02))
+def dam(): # a straight wall across a green valley: a full lake behind it, open gates, white water below
+    r=noise(N,81,6); q=noise(N,82,6,True); s=np.clip((abs(xx)-.27)/.16,0,1); s=s*s*(3-2*s)
+    h=.03+s*(.40+.16*(r-.5))*(.8+.35*q); river=(abs(xx)<.26)&(yy<.02); g=grad(h)
+    c=mixc(mixc((.07,.15,.025),(.17,.24,.05),r),ROCK,(g-1.5)*1.2+(q-.5)); c=np.where(river[...,None],np.array((.02,.20,.27)),c)
+    foam=np.clip((yy+.27)*7,0,1)*(yy<-.02)*np.clip((.2-abs(xx))*30,0,1)*(.35+1.1*r); c=mixc(c,(.93,.97,1.),foam); t=np.clip((.5-np.hypot(xx,yy))/.11,0,1); h=.02+(h-.02)*(.35+.65*t*t*(3-2*t)); land(h[::-1],c[::-1])
+    con=mat('con','concrete_wall_008',(1.15,1.13,1.08),scale=2.2,bump=.3); dark=mat('dk',col=(.05,.055,.06),rough=.6); red=mat('rd',col=(.55,.07,.03),rough=.4); wat=mat('wat',col=(.012,.13,.23),rough=.06); wh=mat('wh',col=(.93,.97,1.),rough=.5)
+    n=20; P=[(0,.02),(.018,.10),(.05,.20),(.10,.30),(.19,.42)] # the sloping face, from the crest down
+    def slab(m,x0,x1,top,off=0.): # the wall between two places, seen from its end: back, crest, and the face that runs out
+        prof=[(.07,.0),(.07,top),(-.0-off,top)]+[(-a-off,top-b*top/.42) for a,b in P]
+        v=[(x,y,max(z,0)) for x in (x0,x1) for y,z in prof]; k=len(prof); f=[tuple(range(k)),tuple(range(2*k-1,k-1,-1))]+[(i,(i+1)%k,k+(i+1)%k,k+i) for i in range(k)]; return mesh(m,v,f)
+    slab(con,-.43,-.20,.40); slab(con,.20,.43,.40); slab(con,-.21,.21,.31)
+    for i in range(6): # piers, and between them the gates with their water
+        x=-.2+i*.08; slab(con,x-.010,x+.010,.40,.022)
+        if i<5: cube(red,(x+.04,.02,.365),(.058,.012,.05),bev=0); slab(wh,x+.014,x+.066,.318,.010)
+    cube(con,(0,.035,.412),(.88,.085,.022)); 
+    for y in (-.004,.074): cube(con,(0,y,.434),(.88,.006,.022),bev=0)
+    for x in (-.235,.235): cube(con,(x,.035,.47),(.05,.07,.10)); cube(red,(x,.035,.526),(.062,.082,.014))
+    mesh(wat,[(.43*math.cos(a)*1.0,.07+.41*math.sin(a),.345) for a in np.linspace(0,math.pi,30)],[tuple(range(30))])
+    A=np.linspace(0,math.pi,30); mesh(wat,[(.43*math.cos(a),.07+.41*math.sin(a),z) for a in A for z in (.0,.345)],[(2*i,2*i+2,2*i+3,2*i+1) for i in range(29)])
 def falls():
     r=noise(N,33,6); rr=noise(N,34,6,True); e=yy+.05-.10*np.cos(np.clip(xx*7,-3.1,3.1))*.6+(r-.5)*.09; h=.56/(1+np.exp(e*42))*(.86+.25*r)+.05*rr; h=h*np.clip(1.5-np.hypot(xx,yy)*1.7,0,1)
     c=mixc((.13,.105,.085),(.30,.25,.20),rr); c=mixc(c,GRASS,(1.6-grad(h))*1.2); pool=np.hypot(xx,yy-.17)<.17; h[pool]=.03; c[pool]=(.02,.22,.30); st=(abs(xx+.02*np.sin(yy*20))<.05)&(yy<.02); c[st]=(.05,.3,.4); h[st&(e<-.06)]-=.02; land(h,c)
@@ -304,13 +316,7 @@ def confluence():
     r=noise(N,101); a=.17*np.clip(.05-yy,0,1)/.55*2; l=np.minimum(abs(xx-a),abs(xx+a)); d=np.where(yy<.05,l,abs(xx)); h=.05+.04*r-.05*np.clip((.075-d)*30,0,1); c=mixc(GRASS,(.3,.26,.1),r*1.4-.5); c=mixc(c,(.62,.5,.32),(.085-d)*60); w=np.clip((.062-d)*90,0,1); c=mixc(c,np.where((xx<0)[...,None],(.03,.30,.36),(.10,.16,.30)),w) ; land(h,c)
 def soil():
     r=noise(N,111,6); land(.10*np.exp(-(xx**2+yy**2)*9)+.05*r,mixc((.10,.055,.03),(.27,.15,.08),r*1.6-.3)); get('fern-plant',.3,(0,0,.12))
-def lamp(): # a brass temple lamp (kuthuvilakku), five wicks lit
-    b=mat('b',col=(.85,.50,.13),rough=.24,metal=1.); f=mat('f',col=(1.,.55,.12),emit=5)
-    lathe(b,[(.23,0),(.23,.02),(.20,.045),(.13,.06),(.07,.09),(.045,.13),(.06,.155),(.045,.18),(.032,.21),(.032,.33),(.055,.35),(.055,.37),(.032,.39),(.030,.52),(.058,.545),(.058,.565),(.032,.59),(.04,.62),(.10,.645),(.19,.675),(.215,.71),(.20,.71),(.17,.69),(.04,.682),(.03,.70),(.028,.76),(.05,.78),(.028,.80),(.045,.83),(.055,.865),(.035,.90),(.012,.93),(.004,.985)])
-    for i in range(5):
-        a=i*1.2566; c,q=math.cos(a),math.sin(a); ball(b,(.215*c,.215*q,.70),.032,(1,1,.5)); ball(f,(.235*c,.235*q,.752),.018,(1,1,2.3))
-def frame():
-    r=get('fancy_picture_frame_01',1.)
+
 def shield(): # a round dhal with brass bosses, over two crossed talwars
     l=mat('l',col=(.13,.035,.02),rough=.35); b=mat('b',col=(.85,.52,.15),rough=.25,metal=1.); t=mat('t',col=(.80,.82,.85),rough=.2,metal=1.)
     tilt=(1.35,0,0); M=Matrix.Rotation(1.35,3,'X'); C=Vector((0,0,.48))
@@ -369,7 +375,63 @@ def tomb(): # a white marble tomb with an onion dome and four minarets
         for z in (.24,.40,.57): cyl(m,(x,y,z),.036,.012)
         dome(.026,x,y,.575)
     cyl(m,(0,0,.415),.145,.09); dome(.165,0,0,.445)
-ALL=dict(temple=temple,tomb=tomb,confluence=confluence,soil=soil,lamp=lamp,frame=frame,shield=shield,peaks=peak,passes=saddle,gorge=gorge,volcano=volcano,ice=glacier,ranges=lambda:peak(1.7,.62),hills=hills,mesa=mesa,plain=plain,dunes=dunes,coast=coast,park=forest,mangrove=mangrove,tiger=tiger,elephant=elephant,deer=deer,reeds=reeds,boat=boat,dam=dam,falls=falls,nuclear=nuclear,thermal=thermal,solar=solar,wind=wind,derrick=derrick,crane=crane,ship=fishing,tallship=tallship,stupa=stupa,pillar=pillar,fort=fort,crystal=crystal,iron=iron,copper=copper,coal=coal,wheat=wheat,cane=cane,palms=palms,pin=pin)
+def ghungroo(): # a dancer's ankle bells
+    b=mat('b',col=(.90,.56,.15),rough=.2,metal=1.); c=mat('c',col=(.45,.02,.03),rough=.85); k=mat('k',col=(.02,.01,.005))
+    lathe(c,[(.315,.02),(.335,.0),(.355,.02),(.355,.46),(.335,.48),(.315,.46),(.315,.02)])
+    for j in range(4):
+        for i in range(20):
+            a=(i+.5*(j%2))*2*math.pi/20; x,y=math.cos(a),math.sin(a); z=.07+j*.113; ball(b,(.392*x,.392*y,z),.054); cube(k,(.442*x,.442*y,z-.016),(.012,.055,.009),rot=(0,0,a),bev=0)
+    for z in (.0,.48): bpy.ops.mesh.primitive_torus_add(major_radius=.338,minor_radius=.022,major_segments=60,minor_segments=10); put(b,(0,0,z))
+def dhol(): # a barrel drum on its side, laced with rope, and its two sticks
+    w=mat('w',col=(.36,.10,.025),rough=.35); sk=mat('s',col=(.86,.76,.58),rough=.7); ro=mat('r',col=(.93,.86,.68),rough=.8); g=mat('g',col=(.92,.60,.14),rough=.25,metal=1.); re_=mat('re',col=(.62,.03,.03),rough=.6)
+    M=Matrix.Translation((0,0,.33))@Matrix.Rotation(1.5708,4,'Y'); parts=[lathe(w,[(.235,-.36),(.29,-.22),(.32,0),(.29,.22),(.235,.36)]),lathe(sk,[(.002,-.372),(.225,-.372),(.245,-.36)]),lathe(sk,[(.245,.36),(.225,.372),(.002,.372)]),lathe(mat('d',col=(.03,.02,.015),rough=.6),[(.002,.376),(.09,.376),(.092,.372)])]
+    for z in (-.345,.345): parts.append(lathe(re_,[(.24,z-.022),(.262,z-.018),(.262,z+.018),(.24,z+.022)]))
+    for z in (-.12,.12): parts.append(lathe(g,[(.30,z-.013),(.318,z-.012),(.318,z+.012),(.30,z+.013)]))
+    for i in range(14):
+        for s_ in (-1,1): # the lacing follows the barrel
+            v=[];f=[]
+            for t in range(9):
+                z=-.34+.68*t/8; a=(i+s_*(t/8-.5)*.5)*2*math.pi/14; R=.25+.078*(1-(z/.36)**2); 
+                for da,dr in ((-.022,0),(0,.012),(.022,0)): v.append((R*1.0*math.cos(a+da)+dr*math.cos(a),R*math.sin(a+da)+dr*math.sin(a),z))
+                if t: q=3*t; f+=[(q-3,q-2,q+1,q),(q-2,q-1,q+2,q+1)]
+            parts.append(mesh(ro,v,f))
+    bpy.context.view_layer.update()
+    for p in parts: p.matrix_world=M@p.matrix_world
+    for s_ in (-1,1): cyl(mat('st',col=(.62,.36,.14),rough=.5),(.02,-.40,.022+.02*(s_>0)),.013,.62,.018,rot=(1.5708,0,1.5708+s_*.35)); 
+def easel(): # a folk painting on an easel
+    w=mat('w',col=(.42,.20,.07),rough=.5); n=150; Y,X=np.mgrid[0:n,0:n]/(n-1.); X=(X-.5)*2; Y=(Y-.5)*2; R=np.hypot(X,Y-.05); A=np.arctan2(Y-.05,X)
+    c=np.ones((n,n,3))*np.array((.90,.76,.50)); pal=dict(r=(.62,.03,.02),b=(.02,.10,.38),g=(.02,.28,.12),y=(.95,.55,.03),k=(.02,.015,.01))
+    def lay(m,k): c[m]=pal[k]
+    pet=.60+.10*np.cos(A*12); lay(R<pet+.02,'k'); lay(R<pet,'r'); pe2=.44+.06*np.cos(A*12+math.pi); lay(R<pe2+.02,'k'); lay(R<pe2,'y'); lay(R<.31,'k'); lay(R<.29,'b'); lay((R<.27)&(np.cos(A*16)>.2),'g'); lay(R<.17,'k'); lay(R<.15,'y'); lay(R<.07,'r')
+    e=np.maximum(abs(X),abs(Y)); lay(e>.80,'k'); lay(e>.82,'g'); lay((e>.84)&(np.sin((X+Y)*26)>0),'y'); lay(e>.95,'r')
+    for sx in (-1,1):
+        for sy in (-1,1): D=np.hypot(X-sx*.66,Y-sy*.66); lay(D<.115,'k'); lay(D<.095,'b'); lay(D<.05,'y')
+    im=bpy.data.images.new('p',n,n); im.colorspace_settings.name='Non-Color'; im.pixels.foreach_set(np.concatenate([c,np.ones((n,n,1))],-1).astype(np.float32).ravel()); im.pack(); m=mat('pic',rough=.7); nt=m.node_tree; t=nt.nodes.new('ShaderNodeTexImage'); t.image=im; nt.links.new(t.outputs[0],nt.nodes['Principled BSDF'].inputs['Base Color'])
+    T=Matrix.Translation((0,0,.62))@Matrix.Rotation(-.16,4,'X'); o=mesh(m,[(-.33,-.022,-.33),(.33,-.022,-.33),(.33,-.022,.33),(-.33,-.022,.33)],[(0,1,2,3)]); uv=o.data.uv_layers.new(); uv.data.foreach_set('uv',[0,0,1,0,1,1,0,1]); parts=[o,cube(mat('cv',col=(.85,.80,.7)),(0,0,0),(.66,.04,.66)),cube(w,(0,-.03,-.355),(.62,.10,.035)),cube(w,(0,.035,.0),(.045,.03,.98)),cube(w,(0,-.02,.35),(.10,.05,.035))]
+    bpy.context.view_layer.update()
+    for p in parts: p.matrix_world=T@p.matrix_world
+    for s_ in (-1,1): cyl(w,(s_*.21,.03,.40),.020,.98,.016,rot=(-.10,-s_*.24,0))
+    cyl(w,(0,.27,.40),.018,.92,.016,rot=(.45,0,0))
+def puppet(): # a Rajasthani string puppet: turban, moustache, long skirt
+    M_=lambda n,c,**k:mat(n,col=c,**k); sk=M_('sk',(.46,.20,.09),rough=.45); red=M_('red',(.66,.02,.03),rough=.6); yl=M_('yl',(.95,.50,.03),rough=.5); gr=M_('gr',(.02,.26,.16),rough=.6); k=M_('k',(.015,.01,.01)); wh=M_('wh',(.95,.93,.88)); g=M_('g',(.95,.62,.15),rough=.22,metal=1.); w=M_('w',(.45,.22,.08),rough=.5)
+    def pleat(m,z0,z1,r0,r1,f=14,amp=.12,n=112):
+        v=[];F=[]
+        for j in range(7):
+            t=j/6; 
+            for i in range(n): a=2*math.pi*i/n; R=(r0+(r1-r0)*t**.8)*(1+amp*(1-t)*math.cos(f*a)); v.append((R*math.cos(a),R*math.sin(a),z0+(z1-z0)*t))
+        for j in range(6):
+            for i in range(n): F.append((j*n+i,j*n+(i+1)%n,(j+1)*n+(i+1)%n,(j+1)*n+i))
+        return mesh(m,v,F,smooth=True)
+    pleat(red,.0,.40,.27,.09); pleat(yl,-.004,.03,.283,.272); pleat(gr,.07,.11,.262,.250); pleat(yl,.13,.145,.246,.242)
+    cyl(gr,(0,0,.46),.092,.17,.105); cyl(g,(0,0,.395),.098,.022); ball(gr,(0,0,.54),.105,(1.15,.85,.5)); 
+    for z in (.44,.48,.52): ball(g,(0,-.10,z),.011)
+    ball(sk,(0,0,.67),.105,(.92,.92,1.12)); lathe(red,[(.10,.715),(.135,.73),(.145,.765),(.125,.80),(.08,.83),(.03,.845),(.002,.848)]); lathe(yl,[(.128,.728),(.148,.742),(.142,.756)]); ball(g,(0,-.137,.785),.022); cyl(yl,(0,-.13,.83),.012,.07,.001)
+    for s_ in (-1,1):
+        ball(wh,(s_*.038,-.088,.685),.022,(1.25,.5,.8)); ball(k,(s_*.038,-.098,.685),.011); cube(k,(s_*.04,-.092,.713),(.045,.012,.008),rot=(0,s_*-.15,0),bev=0); ball(k,(s_*.03,-.098,.632),.022,(1.5,.4,.45)); ball(g,(s_*.098,-.01,.64),.014)
+        o=cyl(gr,(s_*.18,-.02,.50),.030,.20,.040,rot=(0,s_*1.95,0)); ball(sk,(s_*.285,-.02,.46),.034)
+        cyl(wh,(s_*.27,-.012,.79),.0032,.66,rot=(0,s_*-.05,0),n=8); cyl(wh,(s_*.09,0,.98),.0032,.30,rot=(0,0,0),n=8)
+    cube(w,(0,0,1.13),(.60,.034,.026)); cube(w,(0,0,1.145),(.034,.34,.022))
+ALL=dict(ghungroo=ghungroo,dhol=dhol,easel=easel,puppet=puppet,temple=temple,tomb=tomb,confluence=confluence,soil=soil,shield=shield,peaks=peak,passes=saddle,gorge=gorge,volcano=volcano,ice=glacier,ranges=lambda:peak(1.7,.62),hills=hills,mesa=mesa,plain=plain,dunes=dunes,coast=coast,park=forest,mangrove=mangrove,tiger=tiger,elephant=elephant,deer=deer,reeds=reeds,boat=boat,dam=dam,falls=falls,nuclear=nuclear,thermal=thermal,solar=solar,wind=wind,derrick=derrick,crane=crane,ship=fishing,tallship=tallship,stupa=stupa,pillar=pillar,fort=fort,crystal=crystal,iron=iron,copper=copper,coal=coal,wheat=wheat,cane=cane,palms=palms,pin=pin)
 if __name__=='__main__':
     size,smp,yaws=int(sys.argv[1]),int(sys.argv[2]),int(sys.argv[3])
     for n in sys.argv[4:]:

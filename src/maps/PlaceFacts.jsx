@@ -37,7 +37,7 @@ export default function PlaceFacts({ p, children }) {
             {String(v).split('\n').map((line) => { const [n, ...rest] = line.split(' — '); return <li key={n}><b>{n}</b>{rest.length ? ` — ${rest.join(' — ')}` : ''}</li> })}
           </ul></dd></div>)
         }
-        return (<div key={k}><dt>{label}</dt><dd>{String(v)}</dd></div>)
+        return (<div key={k} className={k === 'desc' ? 'info__about' : undefined}><dt>{label}</dt><dd>{String(v)}</dd></div>)
       })}
       {children}
     </dl>

@@ -12,8 +12,9 @@ import { makeRaise } from './raise.js'
 const UP = new THREE.Vector3(0, 1, 0)
 const clamp = (v, a, b) => Math.min(b, Math.max(a, v))
 const turnBy = (a, b) => ((b - a + Math.PI * 3) % (Math.PI * 2)) - Math.PI // the short way round
-const DOWN = -Math.PI / 2 + 0.02, SKYWARD = 1.0
+const DOWN = -Math.PI / 2 + 0.02
 const TOP = 5000 // km
+const LAND = { x0: toX(66.5), x1: toX(98), z0: toZ(37.5), z1: toZ(6) } // the middle of the view stays over this
 
 export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, onDouble, onLost }) {
   const small = Math.min(window.innerWidth, window.innerHeight) < 560
@@ -61,6 +62,7 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
   const stretchAt = (up, k = tallness) => { if (k === 1) return 1; const s = clamp((Math.log10(Math.max(1, up)) - 1.95) / 1.5, 0, 1); return k * (1 + (k > 2 ? 1.8 : 3.6) * s * s * (3 - 2 * s)) }
   const floor = (x, z) => tiles.ground(x, z) * ex
   const look = (yaw, pitch, out = new THREE.Vector3()) => out.set(-Math.sin(yaw) * Math.cos(pitch), Math.sin(pitch), -Math.cos(yaw) * Math.cos(pitch))
+  const spy = new THREE.Vector3()
   const ahead = camera.clone() // where a flight will end, so that the land there can be fetched on the way
   const aheadOf = (f) => {
     const d = look(f.b.yaw, f.b.pitch), y = floor(f.b.x, f.b.z)
@@ -70,13 +72,21 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
     ahead.projectionMatrix.copy(camera.projectionMatrix)
     return ahead
   }
-  const place = () => {
+  // the land never leaves the view: near the ground one may look up at the mountains, from high up only down at the map
+  const skyward = (up) => 0.2 - 0.65 * THREE.MathUtils.smoothstep(Math.log10(Math.max(1, up)), 0, 2.8)
+  const place = (flying) => {
     eye.x = clamp(eye.x, BOX.x0, BOX.x1)
     eye.z = clamp(eye.z, BOX.z0, BOX.z1 + 900)
     ex = air.uEx.value = stretchAt(eye.y)
     const g = floor(eye.x, eye.z)
     eye.y = clamp(eye.y, g + 0.18 * Math.max(1, ex * 0.6), TOP)
-    eye.pitch = clamp(eye.pitch, DOWN, SKYWARD)
+    eye.pitch = clamp(eye.pitch, DOWN, flying ? 1 : skyward(eye.y - g))
+    if (!flying) {
+      const d = look(eye.yaw, eye.pitch, spy), t = (eye.y - g) * Math.min(6, 1 / Math.max(0.01, -d.y)), x = eye.x + d.x * t, z = eye.z + d.z * t
+      const m = Math.min(600, (eye.y - g) * 0.45) // the higher, the closer the middle of the view stays to India
+      eye.x += clamp(x, LAND.x0 + m, LAND.x1 - m) - x; eye.z += clamp(z, LAND.z0 + m, LAND.z1 - m) - z
+      eye.y = Math.max(eye.y, floor(eye.x, eye.z) + 0.18 * Math.max(1, ex * 0.6))
+    }
     camera.position.set(eye.x, eye.y, eye.z)
     camera.rotation.set(eye.pitch, eye.yaw, 0)
     const up = eye.y - g
@@ -123,8 +133,8 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
 
   // turn round a point, which stays where it is on the screen
   function orbit(p, dYaw, dPitch) {
-    const pitch = clamp(eye.pitch + dPitch, DOWN, -0.03)
-    if (eye.pitch > -0.03) { eye.yaw += dYaw; eye.pitch = clamp(eye.pitch + dPitch, DOWN, SKYWARD); return place() }
+    const pitch = clamp(eye.pitch + dPitch, DOWN, Math.min(-0.03, skyward(eye.y - floor(eye.x, eye.z))))
+    if (eye.pitch > -0.03) { eye.yaw += dYaw; eye.pitch += dPitch; return place() }
     const v = new THREE.Vector3(eye.x, eye.y, eye.z).sub(p)
     const side = new THREE.Vector3(Math.cos(eye.yaw), 0, -Math.sin(eye.yaw))
     v.applyAxisAngle(side, pitch - eye.pitch).applyAxisAngle(UP, dYaw)
@@ -322,7 +332,7 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
     for (let i = 0; i < 4; i++) ex = stretchAt(land * ex - d.y * far)
     const y = f.y0 + (land * ex - f.y0) * Math.min(1, e * 1.5)
     eye.x = x - d.x * far + f.off.x * o; eye.y = y - d.y * far + f.off.y * o; eye.z = z - d.z * far + f.off.z * o
-    place()
+    place(true)
     // the ground there may still be arriving: hold the view until it has settled
     if (f.t >= 1 && pending === 0 && settled && f.see && !f.sure) { seek(f); f.sure = true; dirty = true; return } // one last look, now that the ground is all there
     if (pending) f.sure = false
@@ -333,7 +343,7 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
   let marks = [], shown = [], rest = [], turn = 0, chosen = null, lastNames = 0
   const pool = [], most = small ? 36 : 110
   let TALL = 58 // px, the size of a model's picture; smaller from high up
-  const tall = (m) => m.bare ? 0 : TALL * topOf(m) * (m.key === chosen ? 1.5 : 1)
+  const tall = (m) => m.bare ? (m.area ? 0 : 8) : TALL * topOf(m) * (m.key === chosen ? 1.5 : 1)
   const models = makeModels(400, () => { dirty = true })
   const v3 = new THREE.Vector3()
   // which places are on the lifted state; the others step back
@@ -367,7 +377,7 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
     cand.sort((a, b) => a[0] - b[0])
     // names keep clear of the buttons that lie over the map
     const o = canvas.getBoundingClientRect(), out = []
-    const taken = [...layer.closest('.t3').querySelectorAll('.t3-pad, .t3-rail > div, .t3-quick, .t3-opts, .t3-read, .t3-tips, .t3-fly, .mx, .info, .state-side:not(.is-aside), .mode-switch, .atlas__panel:not(.is-collapsed)')].map((n) => n.getBoundingClientRect()).filter((r) => r.width).map((r) => [r.left - o.left, r.top - o.top, r.right - o.left, r.bottom - o.top])
+    const taken = [...layer.closest('.t3').querySelectorAll('.t3-pad, .t3-rail > div, .t3-ctl, .t3-opts, .t3-read, .t3-tips, .t3-fly, .mx, .info, .state-side:not(.is-aside), .mode-switch, .atlas__panel:not(.is-collapsed)')].map((n) => n.getBoundingClientRect()).filter((r) => r.width).map((r) => [r.left - o.left, r.top - o.top, r.right - o.left, r.bottom - o.top])
     for (const [, m] of cand) {
       if (out.length >= most) break
       if (m.mute && m.key !== chosen) continue
@@ -382,7 +392,7 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
     rest = []
     if (turn >= cand.length) turn = 0
     cand.forEach(([, m], i) => {
-      if (now.has(m) || m.bare || m.state || m.line || m.key === chosen) return
+      if (now.has(m) || (m.bare && m.area) || m.state || m.line || m.key === chosen) return
       if (eye.y > 60 * ex) m.behind = false
       else if (m.behind === undefined || (i >= turn && looks < 60)) { m.behind = hidden(m); looks++; if (i >= turn) turn = i + 1 }
       if (!m.behind) rest.push(m)
@@ -433,7 +443,7 @@ export function mountTerrain({ canvas, layer, icon, onLoading, onView, onPick, o
       for (const m of rest) {
         v3.set(m.x, m.y, m.z).project(camera)
         if (v3.z > 1) continue
-        const d = Math.hypot((v3.x * 0.5 + 0.5) * W - x, (0.5 - v3.y * 0.5) * H - 9 - y)
+        const d = Math.hypot((v3.x * 0.5 + 0.5) * W - x, (0.5 - v3.y * 0.5) * H - (m.bare ? 0 : 9) - y)
         if (d < near) { near = d; best = m }
       }
     }

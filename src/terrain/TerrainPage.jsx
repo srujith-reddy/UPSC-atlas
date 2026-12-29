@@ -9,7 +9,7 @@ import StatePanel from '../maps/StatePanel.jsx'
 import Icon from '../icons.jsx'
 import Spinner from '../Spinner.jsx'
 import { mountTerrain } from './engine.js'
-import { BORDER, GROUPS, HOME, HOME_TALL, iconOf, ITEMS, sameAs, toMark, viewOf, VIEWS } from './places.js'
+import { BORDER, GROUPS, HOME, HOME_TALL, iconOf, ITEMS, keyOf, sameAs, toMark, viewOf } from './places.js'
 import './terrain.css'
 
 // India in 3D: real heights and satellite colour, with the atlas's own borders, rivers and places on top.
@@ -50,6 +50,13 @@ const within = (g, x, y) => {
   let inside = false
   for (const p of g.type === 'Polygon' ? [g.coordinates] : g.coordinates) for (const r of p) for (let i = 0, j = r.length - 1; i < r.length; j = i++) if (r[i][1] > y !== r[j][1] > y && x < ((r[j][0] - r[i][0]) * (y - r[i][1])) / (r[j][1] - r[i][1]) + r[i][0]) inside = !inside
   return inside
+}
+// some 200 points spread over a state, to tell which kingdoms and soils lie on it
+const dotted = (g) => {
+  const b = [180, 90, -180, -90], out = []
+  for (const q of g.type === 'Polygon' ? [g.coordinates] : g.coordinates) for (const [x, y] of q[0]) { b[0] = Math.min(b[0], x); b[1] = Math.min(b[1], y); b[2] = Math.max(b[2], x); b[3] = Math.max(b[3], y) }
+  for (let i = 0; i < 20; i++) for (let k = 0; k < 20; k++) { const x = b[0] + ((i + 0.5) / 20) * (b[2] - b[0]), y = b[1] + ((k + 0.5) / 20) * (b[3] - b[1]); if (within(g, x, y)) out.push([x, y]) }
+  return out
 }
 const spread = (g) => { // rough size, to prefer the smaller of two areas that overlap
   let n = 0
@@ -114,7 +121,7 @@ export default function TerrainPage() {
   const [ready, setReady] = useState(false)
   const [busy, setBusy] = useState(true)
   const [panel, setPanel] = useState(() => !isPhone())
-  const [tab, setTab] = useState('layers') // layers, chosen, views
+  const [tab, setTab] = useState('layers') // layers, chosen, settings
   const [query, setQuery] = useState('')
   const [on, setOn] = useState(() => Object.fromEntries(ITEMS.map((i) => [i.id, i.on])))
   const [marks, setMarks] = useState({})          // layer id -> its places
@@ -125,13 +132,12 @@ export default function TerrainPage() {
   const offRef = useRef(off)
   const [open, setOpen] = useState({})            // layer id -> its places are listed
   const [lifted, setLifted] = useState(null)      // the state that is raised off the land
-  const [style, setStyle] = useState({})         // layer id -> { fill: 0..1, names: false, icons: false }
-  const [view, setView] = useState(null)          // one of VIEWS
+  const [style, setStyle] = useState({})         // layer id -> { fill: 0..1, names: false, icons: true }; icons are off until asked for
   const [heights, setHeights] = useState(1.5)
   const [mode, setMode] = useState('move')
   const [tips, setTips] = useState(() => { try { return !localStorage.getItem(TIPS) } catch { return true } })
   const [touch] = useState(() => window.matchMedia('(pointer: coarse)').matches)
-  const info = card || view
+  const info = card
   const options = (
     <>
       <div className="seg" role="group" aria-label="Colours of areas">
@@ -200,8 +206,8 @@ export default function TerrainPage() {
   useEffect(() => { if (finding) load(ITEMS) }, [finding])
 
   useEffect(() => {
-    const list = ITEMS.filter((i) => on[i.id]).flatMap((i) => (i.timeSlider ? (marks[i.id] || []).filter((m) => shownIn(i, m.props, year)) : marks[i.id] || []).filter((m) => !off[i.id]?.[m.key]).map((m) => (style[i.id]?.names === false || style[i.id]?.icons === false ? { ...m, mute: style[i.id].names === false, bare: style[i.id].icons === false } : m)))
-    if (card && !list.some((m) => m.key === card.key)) list.push(card)
+    const list = ITEMS.filter((i) => on[i.id]).flatMap((i) => (i.timeSlider ? (marks[i.id] || []).filter((m) => shownIn(i, m.props, year)) : marks[i.id] || []).filter((m) => !off[i.id]?.[m.key]).map((m) => ({ ...m, mute: style[i.id]?.names === false, bare: !style[i.id]?.icons })))
+    if (card && !list.some((m) => m.key === card.key)) list.push({ ...card, bare: !style[card.layer]?.icons })
     world.current?.setMarks(list)
     world.current?.choose(card && card.props.name !== lifted?.properties.name ? card.key : null)
   }, [on, marks, card, year, style, off, lifted])
@@ -290,7 +296,7 @@ export default function TerrainPage() {
       }
     }
     setCard(m || null)
-    if (m) { setView(null); if (isPhone()) setPanel(false) }
+    if (m) { if (isPhone()) setPanel(false) }
   }
   // two clicks on a state lift it off the land; true when they did
   dblRef.current = (at) => {
@@ -301,7 +307,7 @@ export default function TerrainPage() {
       if (turn !== picking.current || !f) return
       const m = (await marksOf(ITEMS.find((i) => i.id === 'states')).catch(() => [])).find((x) => x.props.name === f.properties.name)
       if (turn !== picking.current) return
-      setLifted(f); setCard(null); setView(null)
+      setLifted(f); setCard(null)
       if (isPhone()) { setPanel(false); if (m) boxOf(m).then((box) => { if (turn === picking.current) { const to = viewOf(m, box); go({ ...to, far: Math.min(3300, to.far * 1.7) }) } }).catch(() => {}) }
     }).catch(() => {})
     return true
@@ -316,11 +322,30 @@ export default function TerrainPage() {
     getJSON('india/states.geojson').then(async (fc) => {
       const f = fc.features.find((x) => x.properties.name === name)
       if (!f) return
-      setLifted(f); setCard(null); setView(null)
+      setLifted(f); setCard(null)
       if (isPhone()) setPanel(false)
       const m = (await marksOf(ITEMS.find((i) => i.id === 'states'))).find((x) => x.props.name === name), box = m && (await boxOf(m)), to = m && viewOf(m, box)
       if (to) go({ ...to, far: Math.min(3300, to.far * (isPhone() ? 1.7 : 1.25)) })
     }).catch(() => {})
+  }
+  // With a state raised, the Selected list holds that state's places alone. As on the flat map they are told by their
+  // `st` tag ("|Gujarat|Rajasthan|"); a place without one, by where it lies or how much of the state its shape covers.
+  const [covers, setCovers] = useState({}) // state -> layer -> keys of the shapes that lie on it
+  useEffect(() => {
+    if (!lifted) return
+    const { name } = lifted.properties
+    for (const it of ITEMS) if (on[it.id] && it.shape && it.id !== 'stateTint' && !covers[name]?.[it.id] && marks[it.id]?.some((m) => !m.props.st)) getJSON(it.shape.file).then((fc) => {
+      const pts = dotted(lifted.geometry), keys = {}
+      for (const f of fc.features) if (pts.filter(([x, y]) => within(f.geometry, x, y)).length > pts.length * 0.03) keys[keyOf(it.id, f.properties)] = true
+      setCovers((c) => ({ ...c, [name]: { ...c[name], [it.id]: keys } }))
+    }).catch(() => {})
+  }, [lifted, on, marks, covers])
+  const inLifted = (it, m) => {
+    if (!lifted || it.refLine) return true
+    const { name } = lifted.properties
+    if (m.state) return m.props.name === name
+    if (m.props.st) return m.props.st.replaceAll(' and ', ' & ').includes(`|${name}|`)
+    return !!covers[name]?.[it.id]?.[m.key] || within(lifted.geometry, m.lon, m.lat)
   }
   // a place named in the state's profile: from a layer that is on, if it is in several
   const pickByName = (name) => {
@@ -329,28 +354,28 @@ export default function TerrainPage() {
     if (m) goMark(m)
   }
   const goMark = (m) => {
-    if (lifted && !world.current?.onRaised(m)) setLifted(null)
-    setCard(m); setView(null)
+    if (lifted && !world.current?.onRaised(m) && !inLifted(ITEMS.find((i) => i.id === m.layer), m)) setLifted(null)
+    setCard(m)
     if (isPhone()) setPanel(false)
     const turn = ++flying.current // only the last place asked for counts
     Promise.race([boxOf(m).catch(() => null), new Promise((r) => { setTimeout(r, 1500) })]).then((box) => { if (turn === flying.current) go(viewOf(m, box), { see: true }) })
   }
   const goLayer = (it) => { // the view that takes in every place of a layer
     const ms = (marks[it.id] || []).filter((m) => shownIn(it, m.props, year))
-    if (!ms.length || it.id === 'states') { goView(VIEWS[0]); return }
+    if (!ms.length || it.id === 'states') { goHome(); return }
     const b = [180, 90, -180, -90]
     for (const m of ms) { b[0] = Math.min(b[0], m.lon); b[1] = Math.min(b[1], m.lat); b[2] = Math.max(b[2], m.lon); b[3] = Math.max(b[3], m.lat) }
-    if (b[2] - b[0] > 16 || b[3] - b[1] > 18) { goView(VIEWS[0]); return } // spread over the whole country
+    if (b[2] - b[0] > 16 || b[3] - b[1] > 18) { goHome(); return } // spread over the whole country
     flying.current++
     if (isPhone()) setPanel(false)
     const to = viewOf({ ...ms[0], area: true, lon: (b[0] + b[2]) / 2, lat: (b[1] + b[3]) / 2 }, [b[0] - 0.2, b[1] - 0.2, b[2] + 0.2, b[3] + 0.2])
     go({ ...to, far: isPhone() ? Math.min(3300, to.far * 1.6) : to.far })
   }
-  const goView = (v) => {
+  const goHome = () => {
     flying.current++
-    setCard(null); setLifted(null); setView(v.home ? null : v)
+    setCard(null); setLifted(null)
     if (isPhone()) setPanel(false)
-    go(v.home ? home() : v)
+    go(home())
   }
   const [facts, setFacts] = useState(null)        // what the flat map knows of the chosen line, which its name alone does not carry
   useEffect(() => {
@@ -378,7 +403,7 @@ export default function TerrainPage() {
   const closeTips = () => { setTips(false); try { localStorage.setItem(TIPS, '1') } catch { /* private mode */ } }
 
   const chosen = ITEMS.filter((it) => on[it.id] && it.id !== 'outline')
-  const withIcons = chosen.filter((it) => marks[it.id]?.some((m) => !m.state && !m.line)), noIcons = withIcons.every((it) => style[it.id]?.icons === false)
+  const withIcons = chosen.filter((it) => marks[it.id]?.some((m) => !m.state && !m.line)), noIcons = withIcons.every((it) => !style[it.id]?.icons)
   // "only this layer", as on the flat map: borders stay, and pressing it again brings the others back
   const before = useRef(null)
   const BASE = ['outline', 'states'], plainOn = ITEMS.filter((i) => on[i.id] && !BASE.includes(i.id)), soloId = plainOn.length === 1 ? plainOn[0].id : null
@@ -392,7 +417,7 @@ export default function TerrainPage() {
     setTimeout(() => page.current?.querySelector(`#sel-${it.id}`)?.scrollIntoView({ block: 'start' }), 60)
   }
   return (
-    <div ref={page} className={`atlas t3${panel ? ' has-browser' : ''}${lifted ? ' has-states' : ''}${info ? ' has-info' : ''}${view && !card ? ' has-view' : ''}${touch ? ' is-touch' : ''}`}>
+    <div ref={page} className={`atlas t3${panel ? ' has-browser' : ''}${lifted ? ' has-states' : ''}${info ? ' has-info' : ''}${touch ? ' is-touch' : ''}`}>
       <div className="atlas__mobile-tools" role="group" aria-label="Map controls">
         <div className="seg" aria-label="Map region" role="group">
           <button aria-pressed className="is-on">India</button>
@@ -407,7 +432,7 @@ export default function TerrainPage() {
           <Link to="/essentials" className="crumb">Essentials / Atlas</Link>
           <div className="search">
             <svg viewBox="0 0 20 20" width="15" height="15" aria-hidden><path fill="currentColor" d="M8.5 3a5.5 5.5 0 1 0 3.4 9.83l3.63 3.64 1.06-1.06-3.63-3.64A5.5 5.5 0 0 0 8.5 3Zm0 1.5a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z" /></svg>
-            <input aria-label="Search places to fly to" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Fly to a peak, pass, river, state…" />
+            <input aria-label="Search places" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Search peaks, rivers, parks, states…" />
             {query && <button className="search__x" onClick={() => setQuery('')} aria-label="Clear">×</button>}
           </div>
         </div>
@@ -428,23 +453,14 @@ export default function TerrainPage() {
             <div className="tabs">
               <button className={tab === 'layers' ? 'is-on' : ''} onClick={() => setTab('layers')}>Layers</button>
               <button className={tab === 'chosen' ? 'is-on' : ''} onClick={() => setTab('chosen')}>Selected<span className="t3-n">{chosen.length}</span></button>
-              <button className={tab === 'views' ? 'is-on' : ''} onClick={() => setTab('views')}>Fly to</button>
               <button className={tab === 'settings' ? 'is-on' : ''} onClick={() => setTab('settings')}>Settings</button>
             </div>
-            {tab === 'views' ? (
-              <div className="results t3-views">
-                {VIEWS.map((v) => (
-                  <button key={v.name} className={`result${view === v ? ' is-on' : ''}`} onClick={() => goView(v)}>
-                    <span className="result__name">{v.name}</span>
-                  </button>
-                ))}
-              </div>
-            ) : tab === 'chosen' ? (
+            {tab === 'chosen' ? (
               <div className="layers"><section className="layer-group">
-                <div className="t3-active__head"><h3>On the map</h3>{chosen.length > 0 && <button type="button" onClick={() => setOn((o) => ({ outline: o.outline }))}><Power />Turn all off</button>}</div>
+                <div className="t3-active__head"><h3>{lifted ? `In ${lifted.properties.name}` : 'On the map'}</h3>{chosen.length > 0 && <button type="button" onClick={() => setOn((o) => ({ outline: o.outline }))}><Power />Turn all off</button>}</div>
                 {!chosen.length && <p className="t3-note">No layers are on. Choose some under Layers, and they appear here.</p>}
                 {chosen.map((it) => {
-                  const rows = (marks[it.id] || []).filter((m) => shownIn(it, m.props, year)), h = off[it.id] || {}
+                  const rows = (marks[it.id] || []).filter((m) => shownIn(it, m.props, year) && inLifted(it, m)), h = off[it.id] || {}
                   const gone = rows.filter((m) => h[m.key]).length, wide = !!open[it.id]
                   return (
                     <div key={it.id} id={`sel-${it.id}`}>
@@ -452,10 +468,10 @@ export default function TerrainPage() {
                         <button type="button" className="t3-row__open" disabled={!rows.length} aria-expanded={wide} onClick={() => setOpen((o) => ({ ...o, [it.id]: !wide }))}>
                           <span className="index__caret" aria-hidden>{rows.length ? (wide ? '▾' : '▸') : ''}</span>
                           {iconOf(it) ? <span className="t3-act__sign"><Sign name={iconOf(it)} color="currentColor" size={13} /></span> : <i />}
-                          <b>{it.label}</b><small>{gone ? `${rows.length - gone}/${rows.length}` : rows.length || ''}</small>
+                          <b>{it.label}</b><small>{gone ? `${rows.length - gone}/${rows.length}` : rows.length || (lifted && marks[it.id]?.length ? 'none' : '')}</small>
                         </button>
                         {rows.length > 0 && <input type="checkbox" className={`group-switch${gone && gone < rows.length ? ' is-mixed' : ''}`} checked={!gone} aria-label={`Show every place of ${it.label}`} title={gone ? 'Show all' : 'Hide all'}
-                          onChange={() => setOff((o) => ({ ...o, [it.id]: gone ? {} : Object.fromEntries(rows.map((m) => [m.key, true])) }))} />}
+                          onChange={() => setOff((o) => ({ ...o, [it.id]: { ...o[it.id], ...Object.fromEntries(rows.map((m) => [m.key, !gone])) } }))} />}
                         <button type="button" className="t3-row__off" onClick={() => setOn((o) => ({ ...o, [it.id]: false }))} aria-label={`Turn off ${it.label}`} title="Turn off"><Power /></button>
                       </div>
                       {wide && inGroups(rows).map(([k, ms]) => (
@@ -489,7 +505,7 @@ export default function TerrainPage() {
                       <div className="t3-act__row">
                         <button type="button" onClick={() => goLayer(it)}>Zoom to layer</button>
                         {marks[it.id]?.length > 0 && <button type="button" aria-pressed={style[it.id]?.names !== false} onClick={() => setStyle((s) => ({ ...s, [it.id]: { ...s[it.id], names: s[it.id]?.names === false } }))}>Names {style[it.id]?.names === false ? 'off' : 'on'}</button>}
-                        {withIcons.includes(it) && <button type="button" aria-pressed={style[it.id]?.icons !== false} onClick={() => setStyle((s) => ({ ...s, [it.id]: { ...s[it.id], icons: s[it.id]?.icons === false } }))}>Icons {style[it.id]?.icons === false ? 'off' : 'on'}</button>}
+                        {withIcons.includes(it) && <button type="button" aria-pressed={!!style[it.id]?.icons} onClick={() => setStyle((s) => ({ ...s, [it.id]: { ...s[it.id], icons: !s[it.id]?.icons } }))}>Icons {style[it.id]?.icons ? 'on' : 'off'}</button>}
                         {it.shape && <label>Colour<input type="range" min="0" max="1" step="0.05" disabled={!colours} value={style[it.id]?.fill ?? 0.5} aria-label={`Strength of the colour of ${it.label}`} onChange={(e) => { const fill = Number(e.target.value); setStyle((s) => ({ ...s, [it.id]: { ...s[it.id], fill } })) }} /></label>}
                       </div>
                     </div>
@@ -510,7 +526,7 @@ export default function TerrainPage() {
                     {g.items.map((it) => (
                       <label key={it.id} className="layer">
                         <input type="checkbox" checked={!!on[it.id]} onChange={(e) => setOn((o) => ({ ...o, [it.id]: e.target.checked }))} />
-                        {it.icon || it.sign ? <span className="swatch swatch--sign"><Sign name={it.icon || it.sign} color={it.color} /></span>
+                        {it.icon || it.sign ? <span className="swatch swatch--sign"><Sign name={iconOf(it)} color={it.color} /></span>
                           : <span className={`swatch swatch--${it.line ? 'line' : it.label_only ? 'text' : 'area'}`} style={{ '--c': it.color }} />}
                         <span className="layer__name">{it.label}</span>
                         <span className="layer__count">{it.id === 'outline' ? '' : marks[it.id]?.length ?? ''}</span>
@@ -540,7 +556,7 @@ export default function TerrainPage() {
         <canvas ref={canvas} aria-label="3D terrain of India. Drag to move, scroll to zoom, right-drag to turn." />
         <div ref={names} className="t3-names" aria-hidden />
         {!broken && ready && <div className="t3-read" ref={readout} />}
-        {!broken && <Navigate3D world={world} needle={needle} needle2={needle2} touch={touch} onHome={() => goView(VIEWS[0])} onHelp={() => { if (tips && !info) closeTips(); else { setCard(null); setView(null); setTips(true) } }} />}
+        {!broken && <Navigate3D world={world} needle={needle} needle2={needle2} touch={touch} onHome={() => goHome()} onHelp={() => { if (tips && !info) closeTips(); else { setCard(null); setTips(true) } }} />}
         {!broken && <div className="t3-opts">{options}</div>}
         {on['h-kingdoms'] && <YearSlider year={year} setYear={setYear} kingdoms={marks['h-kingdoms']?.map((m) => ({ properties: m.props }))}
           onFocus={(type) => { const m = (marks['h-kingdoms'] || []).find((x) => x.props.type === type && x.props.from <= year && x.props.to >= year); if (m) goMark(m) }} />}
@@ -572,18 +588,15 @@ export default function TerrainPage() {
       {info && (
         <div className="info">
           <SheetGrip label="Place details" peek={104} />
-          <div className="info__bar"><span className="info__kind" style={{ color: card?.color || 'var(--accent-2)' }}>{card ? (card.state ? 'State / UT' : card.label) : 'View'}</span>
-            <button className="info__x" onClick={() => { setCard(null); setView(null) }} aria-label="Close">×</button></div>
-          <h2>{card ? card.props.name : view.name}</h2>
-          {view && !card ? <p className="t3-note">{view.note}</p> : (
+          <div className="info__bar"><span className="info__kind" style={{ color: card?.color || 'var(--accent-2)' }}>{card.state ? 'State / UT' : card.label}</span>
+            <button className="info__x" onClick={() => { setCard(null) }} aria-label="Close">×</button></div>
+          <h2>{card.props.name}</h2>
             <>
-              <button className="btn t3-go" onClick={() => goMark(card)}>Fly here</button>
               <PlaceFacts p={facts || card.props}>
                 {border && <div className="info__wide"><dt>Border</dt><dd>{border}</dd></div>}
               </PlaceFacts>
               {card.state && <button className="btn btn--primary info__state" onClick={() => liftState(card.props.name)}>View state profile</button>}
             </>
-          )}
         </div>
       )}
 
@@ -672,26 +685,31 @@ function Hold({ world, k, d, label }) {
 }
 function Navigate3D({ world, needle, needle2, touch, onHome, onHelp }) {
   const H = (p) => <Hold world={world} {...p} />
+  const [open, setOpen] = useState(false)
+  useEffect(() => { world.current?.nudge() }, [open])
   return (
     <>
-      <div className="t3-quick" role="group" aria-label="Quick views">
+      <div className="t3-ctl" role="group" aria-label="View">
         <button type="button" onClick={() => world.current?.north()} title="Face north" aria-label="Face north">
-          <svg ref={needle} viewBox="0 0 24 24" width="22" height="22" aria-hidden><path d="M12 2.5 16 12H8z" fill="#f05252" /><path d="M12 21.5 8 12h8z" fill="currentColor" opacity=".5" /></svg><span>North</span>
+          <svg ref={needle} viewBox="0 0 24 24" width="22" height="22" aria-hidden><path d="M12 2.5 16 12H8z" fill="#f05252" /><path d="M12 21.5 8 12h8z" fill="currentColor" opacity=".5" /></svg>
         </button>
-        <button type="button" onClick={onHome} title="Show the whole of India" aria-label="Show the whole of India"><Icon name="map" size={20} /><span>All India</span></button>
-        <button type="button" onClick={onHelp} title="How to move" aria-label="How to move"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="M9 9a3 3 0 1 1 4.2 2.8c-.8.4-1.2 1-1.2 2.2M12 17.5v.1" /><circle cx="12" cy="12" r="9.2" /></svg><span>Help</span></button>
+        <button type="button" className="is-reset" onClick={onHome} title="Back to the whole map" aria-label="Reset the view to the whole map"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="M4 12a8 8 0 1 0 2.600-5.900M4 4v4.500h4.500" /><circle cx="12" cy="12" r="1.600" fill="currentColor" stroke="none" /></svg><span>Reset</span></button>
+        <button type="button" className={open ? 'is-on' : ''} onClick={() => setOpen((o) => !o)} title={open ? 'Hide the movement controls' : 'Movement controls'} aria-label="Movement controls" aria-expanded={open} aria-controls="t3-pad">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="M12 3v18M3 12h18M9.500 5.500 12 3l2.500 2.500M9.500 18.500 12 21l2.500-2.500M5.500 9.500 3 12l2.500 2.500M18.500 9.500 21 12l-2.500 2.500" /></svg>
+        </button>
+        <button type="button" onClick={onHelp} title="How to move" aria-label="How to move"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="M9 9a3 3 0 1 1 4.2 2.8c-.8.4-1.2 1-1.2 2.2M12 17.5v.1" /></svg></button>
       </div>
       <div className="t3-rail">{/* on a phone: zoom where the flat map has it, and four small buttons; fingers do the rest */}
         <div role="group" aria-label="Zoom">{H({ k: 'zi', d: A.plus, label: 'Zoom in' })}{H({ k: 'zo', d: A.minus, label: 'Zoom out' })}</div>
         <div role="group" aria-label="View">
           <button type="button" className="t3-b" onClick={() => world.current?.north()} aria-label="Face north"><svg ref={needle2} viewBox="0 0 24 24" width="22" height="22" aria-hidden><path d="M12 2.5 16 12H8z" fill="#f05252" /><path d="M12 21.5 8 12h8z" fill="currentColor" opacity=".5" /></svg></button>
-          <button type="button" className="t3-b" onClick={onHome} aria-label="Show the whole of India"><Icon name="map" size={20} /></button>
+          <button type="button" className="t3-b is-reset" onClick={onHome} aria-label="Reset the view to the whole map"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="M4 12a8 8 0 1 0 2.600-5.900M4 4v4.500h4.500" /><circle cx="12" cy="12" r="1.600" fill="currentColor" stroke="none" /></svg><span>Reset</span></button>
           <button type="button" className="t3-b" onClick={() => world.current?.tilt()} aria-label="Tilt, or look from above"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" aria-hidden><path d="M7.500 8h9L21 17H3z" /><path d="M12 8v9M5.300 12.500h13.400" opacity=".55" /></svg></button>
           <button type="button" className="t3-b" onClick={onHelp} aria-label="How to move"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" aria-hidden><path d="M9 9a3 3 0 1 1 4.200 2.800c-.8.4-1.200 1-1.200 2.200M12 17.500v.1" /></svg></button>
         </div>
       </div>
-      {touch && <Stick world={world} />}
-      <div className="t3-pad" role="group" aria-label="Move the view">
+      {open && touch && <Stick world={world} />}
+      {open && <div id="t3-pad" className="t3-pad" role="group" aria-label="Move the view">
         {!touch && (
           <div className="t3-group t3-move"><div>
             {H({ k: 'f', d: A.up, label: 'Move forward' })}{H({ k: 'l', d: A.left, label: 'Move left' })}{H({ k: 'r', d: A.right, label: 'Move right' })}{H({ k: 'b', d: A.down, label: 'Move back' })}
@@ -700,7 +718,7 @@ function Navigate3D({ world, needle, needle2, touch, onHome, onHelp }) {
         <div className="t3-group"><div>{H({ k: 'zi', d: A.plus, label: 'Zoom in' })}{H({ k: 'zo', d: A.minus, label: 'Zoom out' })}</div><span>Zoom</span></div>
         <div className="t3-group"><div>{H({ k: 'or', d: A.turnL, label: 'Turn left' })}{H({ k: 'ol', d: A.turnR, label: 'Turn right' })}</div><span>Turn</span></div>
         <div className="t3-group"><div>{H({ k: 'ou', d: A.flat, label: 'Tilt up, towards the horizon' })}{H({ k: 'od', d: A.top, label: 'Tilt down, to look from above' })}</div><span>Tilt</span></div>
-      </div>
+      </div>}
     </>
   )
 }

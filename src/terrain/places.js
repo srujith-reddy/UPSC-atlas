@@ -58,7 +58,8 @@ export const ITEMS = GROUPS.flatMap((g) => g.items)
 // from how far away a name takes part (km; a layer's markers always do), and which names win when space is short
 const REACH = { np: 650, lakes: 320, glaciers: 260, ranges: 9000, plateaus: 9000, plains: 9000, deserts: 9000, coasts: 9000, peaks: 1500, passes: 700, hills: 900, otherhills: 900 }
 const RANK = { np: 6.5, glaciers: 7, lakes: 7.5, ranges: 2, plateaus: 2, plains: 2, deserts: 2, coasts: 2, hills: 3, otherhills: 3, peaks: 4, passes: 5 }
-const SIGN = { np: 'sign-tree', lakes: 'sign-drop' } // these have no symbol of their own on the flat map
+const SIGN = { whs: 'sign-gopuram', 'whs-parts': 'sign-stupa', 'dance-classical': 'sign-bells', 'dance-folk': 'sign-drum', paintings: 'sign-easel', martial: 'sign-shield', theatre: 'sign-puppet',
+  np: 'sign-tree', lakes: 'sign-drop' } // those below have no symbol of their own on the flat map; the arts each have one like their model
 export const iconOf = (it) => SIGN[it.id] || it.icon || it.sign
 // The view that takes in a place: its point, or the whole of its shape or river when that is known ([west, south, east, north])
 export function viewOf(m, box) {
@@ -95,24 +96,7 @@ export function toMark(it, f) {
   return m
 }
 
-// views worth flying to: yaw 0 looks north, positive turns left; pitch below zero looks down; far in km
+// the whole of India: yaw 0 looks north; pitch below zero looks down; far in km
 const deg = (d) => (d * Math.PI) / 180
 export const HOME = { lon: 80, lat: 21.6, far: 3850, yaw: 0, pitch: deg(-50) }
 export const HOME_TALL = { lon: 81, lat: 21.8, far: 5500, yaw: 0, pitch: deg(-66) }
-export const VIEWS = [
-  { name: 'Whole of India', lon: 80, lat: 22.6, home: true },
-  { name: 'Kangchenjunga', lon: 88.147, lat: 27.703, far: 42, yaw: deg(-12), pitch: deg(-16), note: '8,586 m, the third-highest mountain in the world, on the Sikkim–Nepal border.' },
-  { name: 'K2 and the Karakoram', lon: 76.514, lat: 35.882, far: 48, yaw: deg(-25), pitch: deg(-17), note: '8,611 m, the second-highest mountain in the world. Its glaciers feed the Baltoro.' },
-  { name: 'Siachen Glacier', lon: 77.1, lat: 35.42, far: 62, yaw: deg(38), pitch: deg(-27), note: 'The longest glacier in the Karakoram. Its meltwater feeds the Nubra river.' },
-  { name: 'Nanda Devi', lon: 79.971, lat: 30.376, far: 38, yaw: deg(20), pitch: deg(-18), note: '7,816 m, in Uttarakhand. A ring of peaks closes off the sanctuary around it.' },
-  { name: 'Kashmir Valley', lon: 74.75, lat: 33.95, far: 150, yaw: deg(-42), pitch: deg(-27), note: 'A high basin between the Pir Panjal and the Great Himalaya, drained by the Jhelum.' },
-  { name: 'Brahmaputra’s great bend', lon: 95.05, lat: 29.7, far: 105, yaw: deg(8), pitch: deg(-34), note: 'The Yarlung Tsangpo turns round Namcha Barwa and enters Arunachal Pradesh as the Siang.' },
-  { name: 'Meghalaya’s southern edge', lon: 91.75, lat: 25.27, far: 62, yaw: deg(10), pitch: deg(-22), note: 'The plateau drops sharply to the plains of Bangladesh. Moist monsoon winds rise here over Cherrapunji and Mawsynram.' },
-  { name: 'Narmada valley', lon: 77.6, lat: 22.65, far: 190, yaw: deg(78), pitch: deg(-24), note: 'A rift valley between the Vindhyas and the Satpuras. The Narmada flows west along it.' },
-  { name: 'Aravallis at Mount Abu', lon: 72.78, lat: 24.65, far: 46, yaw: deg(-30), pitch: deg(-21), note: 'Guru Shikhar, 1,722 m, is the highest point of the Aravalli Range.' },
-  { name: 'Western Ghats at Mahabaleshwar', lon: 73.66, lat: 17.93, far: 46, yaw: deg(-62), pitch: deg(-20), note: 'The steep western edge of the Deccan Plateau. The Krishna rises here.' },
-  { name: 'Palghat Gap', lon: 76.65, lat: 10.78, far: 105, yaw: deg(-88), pitch: deg(-24), note: 'The main break in the Western Ghats, between the Nilgiri and Anaimalai hills.' },
-  { name: 'Anamudi', lon: 77.061, lat: 10.17, far: 32, yaw: deg(15), pitch: deg(-19), note: '2,695 m, in Kerala. The highest peak of peninsular India.' },
-  { name: 'Barren Island', lon: 93.858, lat: 12.278, far: 13, yaw: deg(15), pitch: deg(-24), note: 'India’s only active volcano, in the Andaman Sea.' },
-]
-

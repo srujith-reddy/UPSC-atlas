@@ -26,7 +26,7 @@ By Polyfork, https://polyfork.dev
 
 ## CC0
 
-From Poly Haven, https://polyhaven.com: fancy picture frame, Dutch ship,
+From Poly Haven, https://polyhaven.com: Dutch ship,
 boulders, rock, small tree, the surface textures and the sky used for light.
 
 ## Heights

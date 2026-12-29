@@ -2,6 +2,9 @@ import { SIGN_PATHS } from './signPaths.js'
 
 // Small SVG versions of the map symbols (same shapes as the SDF icons in mapLayers.js), used in the layer list.
 const FILL = {
+  'sign-gopuram': 'M12 3 H20 V7 H22 V12 H24 V17 H26 V22 H28 V29 H19 V25 a3 3 0 0 0 -6 0 V29 H4 V22 H6 V17 H8 V12 H10 V7 H12 Z',
+  'sign-stupa': 'M3 26 H29 V29.5 H3 Z M5 24 Q5 10 16 10 Q27 10 27 24 Z M14.7 2 H17.3 V9 H14.7 Z',
+  'sign-bells': 'M23.3 16.0 a3.7 3.7 0 1 0 7.4 0 a3.7 3.7 0 1 0 -7.4 0 M20.1 23.8 a3.7 3.7 0 1 0 7.4 0 a3.7 3.7 0 1 0 -7.4 0 M12.3 27.0 a3.7 3.7 0 1 0 7.4 0 a3.7 3.7 0 1 0 -7.4 0 M4.5 23.8 a3.7 3.7 0 1 0 7.4 0 a3.7 3.7 0 1 0 -7.4 0 M1.3 16.0 a3.7 3.7 0 1 0 7.4 0 a3.7 3.7 0 1 0 -7.4 0 M4.5 8.2 a3.7 3.7 0 1 0 7.4 0 a3.7 3.7 0 1 0 -7.4 0 M12.3 5.0 a3.7 3.7 0 1 0 7.4 0 a3.7 3.7 0 1 0 -7.4 0 M20.1 8.2 a3.7 3.7 0 1 0 7.4 0 a3.7 3.7 0 1 0 -7.4 0',
   triangle: 'M16 4 L28 26 L4 26 Z',
   'tri-down': 'M4 6 L28 6 L16 28 Z',
   diamond: 'M16 3 L29 16 L16 29 L3 16 Z',
@@ -22,6 +25,10 @@ const FILL = {
   'sign-nuclear': 'M13 16 a3 3 0 1 0 6 0 a3 3 0 1 0 -6 0 M11 9 L16 2 L21 9 Z M8 21 L2 26 L10 30 Z M24 21 L30 26 L22 30 Z',
 }
 const STROKE = {
+  'sign-drum': 'M4 9 Q16 3 28 9 V23 Q16 29 4 23 Z M4 9 Q16 15 28 9 M9 12 L13 25 L18 13 L23 24',
+  'sign-easel': 'M5 7 H27 V20 H5 Z M10 20 L7 29 M22 20 L25 29 M16 3 V7 M10 16 L14 12 L17 15 L20 11',
+  'sign-puppet': 'M5 4 H27 M8 4 V17 M24 4 V17 M8 17 L16 17 L24 17 M16 7 a3.4 3.4 0 1 0 0.01 0 M16 15 L9 29 H23 Z',
+  'sign-shield': 'M16 7 a9 9 0 1 0 0.01 0 M16 14.5 a1.5 1.5 0 1 0 0.01 0 M3 3 L8 8 M29 3 L24 8 M3 29 L8 24 M29 29 L24 24',
   ring: 'M16 5 a11 11 0 1 0 0.01 0',
   'sign-desert': 'M2 22 Q9 12 16 22 Q23 12 30 22 M6 29 Q12 22 18 29',
   'sign-plain': 'M3 10 H29 M3 17 H29 M3 24 H29',
