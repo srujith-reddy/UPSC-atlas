@@ -22,7 +22,7 @@ const PRACTICE = [
     tags: ['60 cards', 'Drag or tap', 'Full explanations'] },
 ]
 const ELSEWHERE = [
-  { to: '/prelims/pyq', icon: 'questions', title: 'Prelims PYQs', text: 'Timed tests from 1991 to 2026, marked the UPSC way.' },
+  { to: '/prelims/pyq', icon: 'questions', title: 'Prelims PYQs', text: 'Timed tests from 1990 to 2026, marked the UPSC way.' },
   { to: '/prelims/active-recall', icon: 'recall', title: 'Active Recall', text: 'Chapter-wise questions for every subject.' },
 ]
 
