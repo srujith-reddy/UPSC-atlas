@@ -1360,6 +1360,42 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
 .tp-seg { display: inline-flex; background: var(--bg); border: 1px solid var(--line-2); border-radius: 10px; padding: 3px; }
 .tp-seg button { font: 600 13px var(--sans); color: var(--text-2); background: none; border: 0; border-radius: 7px; padding: 6px 14px; cursor: pointer; }
 .tp-seg button.is-on { background: var(--surface-2); color: var(--text); box-shadow: 0 1px 0 var(--k56) inset; }
+.tp-lang { flex: none; height: 32px; font: 600 13px var(--sans); color: var(--text); background: var(--surface); border: 1px solid var(--line-2); border-radius: 9px; padding: 0 11px; cursor: pointer; }
+.tp-lang[lang="hi"] { font-family: 'Inter', 'Noto Sans Devanagari', 'Nirmala UI', 'Kohinoor Devanagari', sans-serif; }
+.tp-lang:hover { border-color: var(--accent); }
+/* Hindi timeline: Devanagari after each Latin font (digits stay in the site's own), and no letter spacing, which would pull joined letters apart */
+.tp--hi {
+  --sans: 'Inter', 'Noto Sans Devanagari', 'Nirmala UI', 'Kohinoor Devanagari', system-ui, sans-serif;
+  --display: 'Plus Jakarta Sans', var(--sans);
+  --serif: var(--sans); /* one clear, open face for headings and reading text: thin serif strokes are hard to read in Hindi */
+  --label: var(--sans);
+  --numerals: var(--sans); /* dates carry Hindi letters: "1526 ई." */
+  font-family: var(--sans); /* text that only inherits its font, such as the notes, needs the Hindi face too */
+}
+.tp--hi, .tp--hi * { letter-spacing: 0 !important; }
+/* Devanagari needs larger letters and more line height than Latin at the same size */
+.tp--hi :is(.tp-eyebrow, .tp-facts b, .tp-contemp h5, .tp__card h3, .tp-subhead, .tp-linktype, .hmap__kinds, .tp-search h3, .tp-drawer__body h3, .tp-legendkw) { font-size: 13.5px; }
+.tp--hi .tp-study :is(.tp-eyebrow, .tp-facts b, .tp-contemp summary, .tp-contemp h5, .tp-dims button) { font-size: 14px; }
+.tp--hi .tp-study .tp-head h1 { font-size: 42px; font-weight: 600; line-height: 1.3; }
+.tp--hi .tp-study .tp-part h2 { font-size: 26px; font-weight: 600; line-height: 1.4; }
+.tp--hi .tp-study .tp-sec > h3 { font-size: 24px; font-weight: 600; line-height: 1.4; }
+.tp--hi .tp-study .tp-summary { font-size: 18px; line-height: 1.8; color: var(--text); }
+.tp--hi .tp-study .tp-facts { font-size: 16px; line-height: 1.6; }
+.tp--hi .tp-study .tp-parts button { font-size: 15px; line-height: 1.5; color: var(--text-2); }
+.tp--hi .tp-study .tp-parts button em { font-size: 12px; }
+.tp--hi .tp-study .tp-parts { row-gap: 8px; }
+.tp--hi .tp-study .tp-contemp button { font-size: 15.5px; line-height: 1.5; }
+.tp--hi .tp-context { font-size: 16.5px; line-height: 1.8; }
+.tp--hi .tp-study .tp-block ul { font-size: 16.5px; line-height: 1.8; }
+.tp--hi .tp-study .tp-terms dt { font: 600 16.5px/1.6 var(--sans); }
+.tp--hi .tp-study .tp-terms dd { font-size: 15.5px; line-height: 1.7; }
+.tp--hi .tp__places { font-size: 14.5px; line-height: 1.6; color: var(--text); }
+.tp--hi .tp-study .tp__places { font-size: 16px; }
+.tp--hi .hmap__legend { font-size: 14px; line-height: 1.55; gap: 6px; }
+.tp--hi .hmap__legend i { margin-top: 5px; }
+.tp--hi .hmap__kinds i { margin-top: 0; }
+.tp--hi .hmap__legend .is-river i { margin-top: 9px; }
+.tp--hi .hmap__pick button { font-size: 13px; line-height: 1.3; }
 .tp-bar__contents { font: 600 13px var(--sans); color: var(--text); background: var(--surface); border: 1px solid var(--line-2); border-radius: 9px; padding: 7px 12px; cursor: pointer; }
 .tp-bar__contents:hover, .tp-bar__nav button:hover:not(:disabled) { border-color: var(--accent); }
 .tp-bar__where { flex: 1; min-width: 0; display: flex; align-items: baseline; gap: 8px; white-space: nowrap; overflow: hidden; font-size: 14px; }
@@ -1420,17 +1456,26 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
   .tp-study { grid-template-columns: minmax(0, 1fr); }
   .tp-aside { position: static; order: -1; }
   .tp-bar__nav button { max-width: 130px; }
+  /* where-am-I: a part or date that does not fit is left out whole (it wraps to a hidden line), never cut mid-letter */
+  .tp-bar__where { flex-wrap: wrap; row-gap: 8px; height: 1.5em; line-height: 1.5; }
+  .tp-bar__where b { max-width: calc(100% - 18px); overflow: hidden; text-overflow: ellipsis; }
 }
 /* phones: the bar takes two rows, so search, quiz, where-am-I and previous / next all stay */
 @media (max-width: 720px) {
   .tp-bar { flex-wrap: wrap; gap: 8px; padding: 8px 10px; }
   .tp-bar__contents { padding: 7px 10px; }
+  .tp-bar__contents span { display: none; } /* room for the language button in the first row */
+  .tp-lang { height: 34px; padding: 0 9px; }
   .tp-seg button { padding: 6px 10px; }
   .tp-bar__search { flex: none; min-width: 0; width: 36px; height: 34px; justify-content: center; padding: 0; }
+  .tp-bar::after { content: ''; order: 4; flex: 0 0 100%; margin-top: -8px; } /* the second row starts here */
   .tp-bar__where { order: 5; flex: 1 1 0; font-size: 13px; }
   .tp-bar__nav { order: 6; flex: none; gap: 4px; }
   .tp-bar__nav button { max-width: 96px; padding: 5px 8px; font-size: 12px; }
 }
+@media (max-width: 400px) { .tp-bar { gap: 6px; } .tp-bar::after { margin-top: -6px; } .tp-bar__contents { padding: 7px; } .tp-seg button { padding: 6px; } .tp-lang { padding: 0 7px; } }
+@media (max-width: 375px) { .tp-lang span { display: none; } }
+@media (max-width: 345px) { .tp-bar::after { display: none; } }
 
 /* timeline */
 .tl { position: relative; height: 100%; display: flex; flex-direction: column; user-select: none; font-family: var(--sans); }
@@ -2771,6 +2816,26 @@ a.tool-card:hover .tool-card__go { color: var(--accent-2); transform: translateX
   .tl__navgrp button { width: 30px; height: 30px; }
   .tl__navfit { height: 30px; padding: 0 9px; font-size: 12px; }
   .tl__navgrip { width: 14px; height: 30px; }
+}
+/* phones: the bar of kingdoms ruling in the year keeps one height, so the chart above it does not jump while
+   swiping; a long list scrolls inside it. On its side a phone has room for one line, which scrolls sideways. */
+@media (max-width: 600px) {
+  .tl--touch .tl__now { height: 76px; max-height: none; align-content: flex-start; overflow-y: auto; overscroll-behavior: contain; }
+  .tl--touch .tl__now span { white-space: normal; }
+  .tl--touch .tl__now i { flex: none; }
+  .tl--touch .tl__nav { bottom: 86px; }
+  .tl--touch .tl__zoom-tip { bottom: 136px; }
+  .tl--touch .tl__player { bottom: 82px; }
+  .tl__lanelbl { font-size: 11px; letter-spacing: 0; }
+  .tl--compact .tl__lanelbl { font-size: 10.5px; }
+  .tl__eventrail-label text { font-size: 10.5px; }
+  .tl__player { left: 8px; width: calc(100% - 16px); }
+}
+/* the period buttons (All, Harappan–Vedic...) are left out on phones, upright or on their side: the chart needs the room */
+@media (max-width: 600px), (max-height: 480px) and (hover: none) { .tl__zoom { display: none; } }
+@media (max-height: 480px) and (min-width: 601px) {
+  .tl--touch .tl__now { height: 30px; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  .tl--touch .tl__now > * { flex: none; }
 }
 
 /* ------------------------------------------------------------------ light theme: specific fixes */

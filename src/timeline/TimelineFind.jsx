@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { fmtYear } from './scale.js'
-import { norm } from './search.js'
+import { circa, fmtYear } from './scale.js'
+import { fold as norm } from './search.js'
+import { tr, useLang } from './lang.js'
 
 // "Find on the timeline": dynasties, kings, events and contacts between kingdoms. Picking one moves the
 // timeline to it and marks it.
@@ -10,25 +11,26 @@ function build(tracks, events, eventTypes, links, linkTypes, linkTitle) {
   const out = []
   const range = (a, b) => (a === b ? fmtYear(a) : `${fmtYear(a)} – ${fmtYear(b)}`)
   for (const t of tracks) {
-    out.push({ kind: 'track', label: t.name, sub: range(t.start, t.end), color: t.color, t, y0: t.start, y1: t.end })
-    if (t.short && t.short !== t.name) out.push({ kind: 'track', label: t.short, sub: `${t.name} · ${range(t.start, t.end)}`, color: t.color, t, y0: t.start, y1: t.end, alias: true })
-    for (const [kn, ka, kb] of t.kings || []) out.push({ kind: 'king', label: kn, sub: `${t.short || t.name} · ${range(ka, kb)}`, color: t.color, t, k: kn, y0: ka, y1: Math.max(kb, ka) })
+    out.push({ kind: 'track', label: tr(t.name), en: t.name, sub: range(t.start, t.end), color: t.color, t, y0: t.start, y1: t.end })
+    if (t.short && t.short !== t.name) out.push({ kind: 'track', label: tr(t.short), en: t.short, sub: `${tr(t.name)} · ${range(t.start, t.end)}`, color: t.color, t, y0: t.start, y1: t.end, alias: true })
+    for (const [kn, ka, kb] of t.kings || []) out.push({ kind: 'king', label: tr(kn), en: kn, sub: `${tr(t.short || t.name)} · ${range(ka, kb)}`, color: t.color, t, k: kn, y0: ka, y1: Math.max(kb, ka) })
   }
   const ET = Object.fromEntries(eventTypes.map((x) => [x.id, x]))
-  for (const ev of events) out.push({ kind: 'event', label: ev.title, sub: `${ev.approx ? 'c. ' : ''}${fmtYear(ev.y)} · ${ET[ev.t].label}`, icon: ET[ev.t].icon, color: ET[ev.t].color, text: ev.text, ev, y0: ev.y, y1: ev.y })
+  for (const ev of events) out.push({ kind: 'event', label: tr(ev.title), en: ev.title, sub: `${circa(ev.approx)}${fmtYear(ev.y)} · ${tr(ET[ev.t].label)}`, icon: ET[ev.t].icon, color: ET[ev.t].color, text: tr(ev.text), ev, y0: ev.y, y1: ev.y })
   const LT = Object.fromEntries(linkTypes.map((x) => [x.id, x]))
-  for (const l of links) out.push({ kind: 'link', label: linkTitle(l.label), sub: `${fmtYear(l.y)} · ${LT[l.type].label}`, icon: LT[l.type].icon, color: LT[l.type].color, text: l.label, link: l, y0: l.y, y1: l.y })
-  for (const r of out) { r.nl = norm(r.label); r.nt = norm(`${r.label} ${r.sub} ${r.text || ''}`) }
+  for (const l of links) out.push({ kind: 'link', label: linkTitle(tr(l.label)), en: l.label, sub: `${fmtYear(l.y)} · ${tr(LT[l.type].label)}`, icon: LT[l.type].icon, color: LT[l.type].color, text: tr(l.label), link: l, y0: l.y, y1: l.y })
+  for (const r of out) { r.nl = norm(r.label); r.nt = norm(`${r.label} ${r.sub} ${r.text || ''} ${r.en}`) }
   return out
 }
 
 export default function TimelineFind({ tracks, events, eventTypes, links, linkTypes, linkTitle, onPick }) {
+  const lang = useLang()
   const [open, setOpen] = useState(false)
   const [q, setQ] = useState('')
   const [hi, setHi] = useState(0)
   const box = useRef(null)
   const list = useRef(null)
-  const all = useMemo(() => build(tracks, events, eventTypes, links, linkTypes, linkTitle), [tracks, events, eventTypes, links, linkTypes, linkTitle])
+  const all = useMemo(() => build(tracks, events, eventTypes, links, linkTypes, linkTitle), [tracks, events, eventTypes, links, linkTypes, linkTitle, lang]) // eslint-disable-line react-hooks/exhaustive-deps
 
   const res = useMemo(() => {
     const words = norm(q).trim().split(/\s+/).filter(Boolean)
@@ -38,7 +40,7 @@ export default function TimelineFind({ tracks, events, eventTypes, links, linkTy
       if (!words.every((w) => r.nt.includes(w))) continue
       const w0 = words.join(' ')
       // name starts with the words > a word of the name starts with them > the name has them > only the text has them
-      const score = r.nl.startsWith(w0) ? 0 : new RegExp(`(^|[^a-z])${w0.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`).test(r.nl) ? 1 : words.every((w) => r.nl.includes(w)) ? 2 : 3
+      const score = r.nl.startsWith(w0) ? 0 : new RegExp(`(^|[^a-z\\u0900-\\u097f])${w0.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`).test(r.nl) ? 1 : words.every((w) => r.nl.includes(w)) ? 2 : 3
       scored.push([score + (r.alias ? 0.5 : 0) + (r.kind === 'king' || r.kind === 'track' ? 0 : 0.2), r])
     }
     scored.sort((a, b) => a[0] - b[0] || a[1].y0 - b[1].y0)
@@ -68,23 +70,23 @@ export default function TimelineFind({ tracks, events, eventTypes, links, linkTy
 
   return (
     <div className="tl__find" ref={box}>
-      <button className={`tl__findbtn ${open ? 'is-on' : ''}`} onClick={() => setOpen((o) => !o)} title="Find a dynasty, king, event or contact on the timeline">
+      <button className={`tl__findbtn ${open ? 'is-on' : ''}`} onClick={() => setOpen((o) => !o)} title={tr('Find a dynasty, king, event or contact on the timeline')}>
         <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" strokeWidth="2" /><path d="M16 16l4.5 4.5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" /></svg>
-        Find
+        {tr('Find')}
       </button>
       {open && (
-        <div className="tl__findpop" role="dialog" aria-label="Find on the timeline">
+        <div className="tl__findpop" role="dialog" aria-label={tr('Find on the timeline')}>
           <input autoFocus value={q} onChange={(e) => setQ(e.target.value)} onKeyDown={onKey} onFocus={(e) => e.target.select()}
-            placeholder="Dynasty, king, event… e.g. Ashoka, Jain council, Tarain" aria-label="Find on the timeline" />
+            placeholder={tr('Dynasty, king, event… e.g. Ashoka, Jain council, Tarain')} aria-label={tr('Find on the timeline')} />
           <div className="tl__findlist" ref={list}>
-            {!q.trim() && <p className="tl__findtip">Type a name. Picking a result moves the timeline to it and marks it.</p>}
-            {q.trim() && !res.length && <p className="tl__findtip">Nothing on the timeline matches “{q}”. The study notes search (Ctrl /) looks through every point.</p>}
+            {!q.trim() && <p className="tl__findtip">{tr('Type a name. Picking a result moves the timeline to it and marks it.')}</p>}
+            {q.trim() && !res.length && <p className="tl__findtip">{tr('Nothing on the timeline matches “{q}”. The study notes search (Ctrl /) looks through every point.', { q })}</p>}
             {res.map((r, i) => (
               <button key={`${r.kind}${r.label}${r.y0}${i}`} className={`tl__findrow ${i === hi ? 'is-hi' : ''}`} style={{ '--c': r.color }}
                 onMouseEnter={() => setHi(i)} onClick={() => pick(r)}>
                 <i>{r.icon || (r.kind === 'king' ? '♛' : '▬')}</i>
                 <span className="tl__findtxt"><b>{r.label}</b><small>{r.sub}</small></span>
-                <em>{KIND[r.kind]}</em>
+                <em>{tr(KIND[r.kind])}</em>
               </button>
             ))}
           </div>

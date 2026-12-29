@@ -2,18 +2,28 @@
 // and interactions between kingdoms.
 import { DIMS, ENTRIES, ERAS, LINKS, TRACK_BY_ID } from './data/index.js'
 import { fmtRange } from './scale.js'
+import { isHindi, tr } from './lang.js'
 
 const DIM_LABEL = Object.fromEntries(DIMS.map((d) => [d.id, d.label]))
 
 // lower case, accents dropped, curly quotes straightened: "Kālidāsa’s" -> "kalidasa's"
-export const norm = (s) => String(s ?? '').normalize('NFD').replace(/\p{M}/gu, '').replace(/[‘’]/g, "'").toLowerCase()
+// Hindi keeps its vowel signs and loses only the dots people often leave out: "ज़ब्त" -> "जब्त", "चाँद" -> "चांद"
+export const norm = (s) => String(s ?? '').normalize('NFD').replace(/[\u0300-\u036f\u093c\u200c\u200d]/g, '').replace(/\u0901/g, '\u0902').replace(/[‘’]/g, "'").toLowerCase()
+
+// the same for matching a typed name: "हिन्दी" and "हिंदी" are one word
+export const fold = (s) => norm(s).replace(/[ङञणनम]\u094d(?=[क-म])/g, '\u0902')
 
 function build() {
   const out = []
-  const push = (r) => out.push({ ...r, n: norm(`${r.title ?? ''} ${r.text ?? ''}`), nt: norm(r.title) })
+  // in Hindi the English words still find the point
+  const push = (r) => {
+    const en = isHindi() ? ` ${r.title ?? ''} ${r.text ?? ''}` : ''
+    const [title, text, head] = [r.title, r.text, r.head].map((s) => s && tr(s))
+    out.push({ ...r, title, text, head, n: fold(`${title ?? ''} ${text ?? ''}${en}`), nt: fold(title) })
+  }
   for (const e of ENTRIES) {
-    const where = e.lane === 'theme' ? 'Theme' : `${ERAS[e.era]} · ${fmtRange(e.start, e.end)}`
-    push({ kind: 'name', e: e.id, title: e.name, text: [e.short, e.founder, e.capital].filter(Boolean).join(' · '), where })
+    const where = e.lane === 'theme' ? tr('Theme') : `${tr(ERAS[e.era])} · ${fmtRange(e.start, e.end)}`
+    push({ kind: 'name', e: e.id, title: e.name, text: [e.short, e.founder, e.capital].filter(Boolean).map((s) => tr(s)).join(' · '), where })
     push({ kind: 'note', e: e.id, dim: 'summary', title: '', text: e.summary })
     const dims = (owner, p) => {
       for (const [dim, block] of Object.entries(owner.dims || {})) {
@@ -29,7 +39,7 @@ function build() {
     }
     dims(e)
     for (const p of e.parts || []) {
-      push({ kind: 'name', e: e.id, p: p.id, title: p.title || p.name, text: p.name, where: `${e.short || e.name} · ${fmtRange(p.start, p.end)}` })
+      push({ kind: 'name', e: e.id, p: p.id, title: p.title || p.name, text: p.name, where: `${tr(e.short || e.name)} · ${fmtRange(p.start, p.end)}` })
       if (p.summary) push({ kind: 'note', e: e.id, p: p.id, dim: 'summary', title: '', text: p.summary })
       dims(p, p.id)
     }
@@ -43,19 +53,20 @@ function build() {
 }
 
 let INDEX = null
+let INDEX_HI = null
 const BY_E = () => Object.fromEntries(ENTRIES.map((e) => [e.id, e]))
 let ENTRY = null
 
-export const dimLabel = (d) => (d === 'summary' ? 'Overview' : d === 'links' ? 'Interactions' : DIM_LABEL[d] || d)
+export const dimLabel = (d) => tr(d === 'summary' ? 'Overview' : d === 'links' ? 'Interactions' : DIM_LABEL[d] || d)
 
 // { names: [...], notes: [...], total } with each hit: { r, entry, part }
 export function search(q, limit = 80) {
-  const t = norm(q).trim()
+  const t = fold(q).trim()
   if (t.length < 2) return { names: [], notes: [], total: 0 }
-  INDEX ||= build()
+  const index = isHindi() ? (INDEX_HI ||= build()) : (INDEX ||= build())
   ENTRY ||= BY_E()
   const toks = t.split(/\s+/)
-  const hits = INDEX.filter((r) => toks.every((k) => r.n.includes(k)))
+  const hits = index.filter((r) => toks.every((k) => r.n.includes(k)))
   const score = (r) => (r.nt === t ? 0 : r.nt.startsWith(t) ? 1 : r.nt.includes(t) ? 2 : r.n.includes(t) ? 3 : 4)
   const wrap = (r) => ({ r, entry: ENTRY[r.e], part: r.p ? ENTRY[r.e].parts.find((p) => p.id === r.p) : null })
   const names = hits.filter((r) => r.kind === 'name').sort((a, b) => score(a) - score(b)).map(wrap)
@@ -80,14 +91,15 @@ export function splitHits(text, q) {
     let at = nt.indexOf(k)
     while (at >= 0) { for (let i = at; i < at + k.length; i++) marks[i] = true; at = nt.indexOf(k, at + k.length) }
   }
+  // mark the original letters; a dot or accent that norm() dropped stays with the letter before it
+  const hit = new Array(text.length).fill(null)
+  map.forEach((oi, i) => { hit[oi] = hit[oi] || marks[i] })
   const parts = []
-  let cur = '', on = false, last = -1
-  for (let i = 0; i < nt.length; i++) {
-    const oi = map[i]
-    if (oi === last) continue
-    last = oi
-    if (marks[i] !== on) { parts.push(cur); cur = ''; on = marks[i] }
-    cur += text[oi]
+  let cur = '', on = false
+  for (let i = 0; i < text.length; i++) {
+    const h = hit[i] ?? on
+    if (h !== on) { parts.push(cur); cur = ''; on = h }
+    cur += text[i]
   }
   parts.push(cur)
   return parts // even index = plain, odd = match

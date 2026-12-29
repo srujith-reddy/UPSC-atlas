@@ -1,3 +1,5 @@
+import { isHindi } from './lang.js'
+
 // Piecewise-linear year scale: more room where history is dense (years are negative for BCE).
 // u is 0..1 across the whole span.
 export const STOPS = [
@@ -37,19 +39,25 @@ export function uToYear(u) {
 export function fmtYear(y, { short = false } = {}) {
   if (y === undefined || y === null) return ''
   const r = Math.round(y)
+  const hi = isHindi()
+  const BCE = hi ? 'ई.पू.' : 'BCE'
   if (r < 0) {
     const a = -r
-    if (a >= 10000) return `${(a / 1000).toLocaleString('en-IN')}k BCE`
-    return `${a.toLocaleString('en-IN')} BCE`
+    if (a >= 10000) return hi ? `${(a / 1000).toLocaleString('en-IN')} हज़ार ${BCE}` : `${(a / 1000).toLocaleString('en-IN')}k BCE`
+    return `${a.toLocaleString('en-IN')} ${BCE}`
   }
-  return short ? `${r}` : `${r} CE`
+  return short ? `${r}` : `${r} ${hi ? 'ई.' : 'CE'}`
 }
+
+// "c. " before an approximate year
+export const circa = (approx) => (approx ? (isHindi() ? 'लगभग ' : 'c. ') : '')
 
 export function fmtRange(a, b) {
   if (a === undefined) return ''
   if (b === undefined || b === a) return fmtYear(a)
-  if (a < 0 && b < 0) return `${(-Math.round(a)).toLocaleString('en-IN')}–${(-Math.round(b)).toLocaleString('en-IN')} BCE`
-  if (a >= 0) return `${Math.round(a)}–${Math.round(b)} CE`
+  const hi = isHindi()
+  if (a < 0 && b < 0) return `${(-Math.round(a)).toLocaleString('en-IN')}–${(-Math.round(b)).toLocaleString('en-IN')} ${hi ? 'ई.पू.' : 'BCE'}`
+  if (a >= 0) return `${Math.round(a)}–${Math.round(b)} ${hi ? 'ई.' : 'CE'}`
   return `${fmtYear(a)} – ${fmtYear(b)}`
 }
 
