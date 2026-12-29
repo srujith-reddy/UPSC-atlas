@@ -31,6 +31,7 @@
     '/prelims/practice/polity': 'Polity Recall',
     '/prelims/practice/which-box': 'Which box? Economy Game',
     '/essentials/maps': 'Atlas',
+    '/essentials/maps/india/3d': '3D Terrain Map of India for UPSC',
     '/essentials/timeline': 'History Timeline · Ancient & Medieval',
     '/essentials/environment': 'Environment & Climate Conventions',
     '/essentials/modern-history': 'Modern India Timeline',

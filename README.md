@@ -31,6 +31,8 @@ reliable a boundary or position is.
 | Ranges, plateaus, coasts | Curated label positions | Regions without fixed boundaries, so these are labels only |
 | World physical | Natural Earth 1:10m | Rivers, lakes, regions, seas/straits, peaks |
 | Relief shading | AWS Terrain Tiles (Mapzen terrarium) | Contains no borders |
+| 3D terrain (`/essentials/maps/india/3d`) | Heights: AWS Terrain Tiles. Colour: ESA WorldCover Sentinel-2 composite 2021, CC BY 4.0 | Tiles in `public/data/terrain`, built by `scripts/build-terrain-imagery.py`, with shadows worked out from the heights. No outside borders: lines are the atlas's own |
+| Natural regions in the 3D view | Natural Earth (public domain); RESOLVE Ecoregions 2017, CC BY 4.0 | `india/physio_shapes.geojson`, built by `scripts/build-physio-shapes.py`. Approximate, drawn with a soft edge |
 
 Licences: OSM data © OpenStreetMap contributors (ODbL). Natural Earth is public domain. RSIS data
 © Ramsar Convention Secretariat. DataMeet state boundaries are CC BY 4.0, and `india-soi.geojson` is

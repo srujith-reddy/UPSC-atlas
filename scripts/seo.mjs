@@ -36,6 +36,7 @@ const PAGES = [
   ['/prelims/active-recall/environment', 'Active recall questions for UPSC Environment and Ecology, topic by topic.', 0.5],
   ['/essentials', 'Interactive India and World maps, history and environment timelines, defence technology and map games for UPSC preparation. Free.', 0.8],
   ['/essentials/maps/india', 'Interactive map of India for UPSC: states, rivers, mountain passes, national parks and more, with a profile for every state.', 0.8],
+  ['/essentials/maps/india/3d', 'Fly over India in 3D: real heights and satellite colour with states, rivers, mountain ranges, peaks and passes, for UPSC geography. Free.', 0.8],
   ['/essentials/maps/world', 'Interactive world map for UPSC: countries, straits, seas, rivers, lakes and places in the news.', 0.8],
   ['/essentials/maps/india/practice', 'Timed India map practice for UPSC Prelims: find states, rivers, passes and parks on the map, then review what you missed.', 0.6],
   ['/essentials/maps/world/practice', 'Timed world map practice for UPSC Prelims: find countries, straits, seas and rivers on the map, then review what you missed.', 0.6],
