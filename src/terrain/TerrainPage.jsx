@@ -165,11 +165,10 @@ export default function TerrainPage() {
       w = mountTerrain({
         canvas: canvas.current, layer: names.current,
         icon: (name) => signs.current?.querySelector(`[data-sign="${name}"] svg`)?.cloneNode(true),
-        onLoading: ({ failed, pending, arrived }) => {
-          if (failed) { setOffline(true); return }
+        onLoading: ({ failed, pending, whole }) => {
+          if (failed) { setOffline(true); return } // it goes on trying
           setBusy(pending > 0)
-          if (arrived >= 6 || (arrived && !pending)) setReady(true)
-          if (!pending) setOffline(false)
+          if (whole) { setReady(true); setOffline(false) }
         },
         onView: (v) => {
           for (const n of [needle, needle2]) if (n.current) n.current.style.transform = `rotate(${v.yaw}rad)`
@@ -557,7 +556,7 @@ export default function TerrainPage() {
 
       <div className="atlas__map t3-stage">
         <canvas ref={canvas} aria-label="3D terrain of India. Drag to move, scroll to zoom, right-drag to turn." />
-        <div ref={names} className="t3-names" aria-hidden />
+        <div ref={names} className="t3-names" aria-hidden hidden={!ready} />
         {!broken && ready && <div className="t3-read" ref={readout} />}
         {!broken && <Navigate3D world={world} needle={needle} needle2={needle2} touch={touch} onHome={() => goHome()} onHelp={() => { if (tips && !info) closeTips(); else { setCard(null); setTips(true) } }} />}
         {!broken && <div className="t3-opts">{options}</div>}
