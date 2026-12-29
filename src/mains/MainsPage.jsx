@@ -94,7 +94,7 @@ export default function MainsPage() {
               {view === 'subject' && <Subjects data={data} paper={paper} match={match} />}
             </>
           )}
-          <p className="mains__note">Questions for 2013–2026 come from transcriptions of the papers; 2011 and 2012 (the older two-paper pattern) were typed from the scanned papers, which are linked in the year-wise view. Marks and word limits were checked against published copies of the papers, not the official UPSC files. Themes, micro-themes and subjects are study aids, not official. Check the official UPSC paper before relying on exact wording.</p>
+          <p className="mains__note">Questions for 2013–2026 come from transcriptions of the papers; 2011 and 2012 (the older two-paper pattern) were typed from the scanned papers, which are linked in the year-wise view. Marks and word limits were checked against published copies of the papers. Themes, micro-themes and subjects are study aids, not official. Check the official UPSC paper before relying on exact wording.</p>
         </>
       )}
     </div>

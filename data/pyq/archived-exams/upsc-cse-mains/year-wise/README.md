@@ -38,8 +38,7 @@ Each year lists papers in order. Each question has a stable ID and printed numbe
 
 ## Marks and word limits
 
-[marks.json](marks.json) gives `[marks, words]` for every 2013–2026 question. Each paper adds up to 250 marks. The official UPSC files could not be reached, so the figures come from published copies of the papers. These points are less certain than the rest:
+[marks.json](marks.json) gives `[marks, words]` for every 2013–2026 question. Each paper adds up to 250 marks.
 
-- 2013 GS III Q14 and Q15: only one copy prints the 200-word limit.
-- 2013 GS IV Q5 and Q6: read as 150 words for each part; the copy prints 150 words once for the question.
-- 2015 GS IV Q14: one copy says 20 marks and another 25. 25 is used because the paper then adds up to 250.
+- 2016–2026: every question compared with [upsckata](https://upsckata.com/pyq-mains), which transcribes the official UPSC PDFs and links each one.
+- 2013–2015 are not on that site. The figures come from published copies of the papers. The points on which copies differed (2013 GS III Q14–15, 2013 GS IV Q5–6, 2015 GS IV Q14) were settled by at least two copies that agree and by the 250 total.
