@@ -50,6 +50,15 @@ export function mountTerrain({ canvas, layer, onLoading, onView, onPick, onLost 
   let ex = 1.5 // heights drawn this many times larger
   const floor = (x, z) => tiles.ground(x, z) * ex
   const look = (yaw, pitch, out = new THREE.Vector3()) => out.set(-Math.sin(yaw) * Math.cos(pitch), Math.sin(pitch), -Math.cos(yaw) * Math.cos(pitch))
+  const ahead = camera.clone() // where a flight will end, so that the land there can be fetched on the way
+  const aheadOf = (f) => {
+    const d = look(f.b.yaw, f.b.pitch), y = floor(f.b.x, f.b.z)
+    ahead.position.set(f.b.x - d.x * f.b.far, y - d.y * f.b.far, f.b.z - d.z * f.b.far)
+    ahead.rotation.set(f.b.pitch, f.b.yaw, 0)
+    ahead.updateMatrixWorld()
+    ahead.projectionMatrix.copy(camera.projectionMatrix)
+    return ahead
+  }
   const place = () => {
     eye.x = clamp(eye.x, BOX.x0, BOX.x1)
     eye.z = clamp(eye.z, BOX.z0, BOX.z1 + 900)
@@ -338,7 +347,7 @@ export function mountTerrain({ canvas, layer, onLoading, onView, onPick, onLost 
       if (Math.abs(zoomLeft) > 0.002 && zoomAt) { const k = zoomLeft * (1 - Math.exp(-dt * 11)); zoomLeft -= k; reach(zoomAt, Math.exp(k)) }
     }
     if (!dirty && !pending) return
-    if (dirty || now - told > 250) pending = tiles.update(camera, H, ex, 1)
+    if (dirty || now - told > 250) pending = tiles.update(camera, H, ex, 1, flight && flight.t < 0.9 ? aheadOf(flight) : null)
     if (dirty) {
       dirty = false
       if (now - lastNames > 140) { chooseNames(); lastNames = now } else later()

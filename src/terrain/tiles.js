@@ -23,7 +23,7 @@ function meshShape() {
 
 export function makeTiles({ scene, material, lines, small, renderer, onChange, onError }) {
   const shape = meshShape()
-  const keep = small ? 130 : 260, atOnce = small ? 6 : 12
+  const keep = small ? 130 : 260, atOnce = small ? 9 : 14
   const tiles = new Map(), images = new Map()
   let have = null, stamp = 0, stopped = false, failures = 0, arrived = 0
 
@@ -47,12 +47,15 @@ export function makeTiles({ scene, material, lines, small, renderer, onChange, o
       return w
     })
   } catch { workers = [] }
-  const dem = (z, x, y) => {
-    const url = DEM.replace('{z}', z).replace('{x}', x).replace('{y}', y)
+  // the same store under its two addresses: a browser keeps at most six downloads open to each
+  const second = DEM.replace('https://s3.amazonaws.com/elevation-tiles-prod/', 'https://elevation-tiles-prod.s3.amazonaws.com/')
+  const dem = (z, x, y, t) => {
+    const url = ((x + y) % 2 ? second : DEM).replace('{z}', z).replace('{x}', x).replace('{y}', y)
     if (!workers.length) return loadDem(url, z, y)
     return new Promise((ok, no) => {
       const id = nextId++, w = workers[id % workers.length]
       waiting.set(id, { ok, no, url, z, y, w })
+      t.stop = () => { t.stop = null; t.stopped = true; w.postMessage({ id, stop: true }) }
       w.postMessage({ id, url, z, y })
     })
   }
@@ -109,13 +112,14 @@ export function makeTiles({ scene, material, lines, small, renderer, onChange, o
 
   async function load(t) {
     t.state = 'loading'
+    t.stopped = false
     t.tries++
     const at = imageKey(t.z, t.x, t.y)
     const im = loadImage(at)
     im.uses++
     t.im = im
     try {
-      const [d, img] = await Promise.all([dem(t.z, t.x, t.y), im.ready])
+      const [d, img] = await Promise.all([dem(t.z, t.x, t.y, t), im.ready])
       if (stopped) return
       const g = new THREE.BufferGeometry()
       g.setAttribute('position', shape.pos)
@@ -151,6 +155,8 @@ export function makeTiles({ scene, material, lines, small, renderer, onChange, o
       if (stopped) return
       im.uses--
       t.im = null
+      t.stop = null
+      if (t.stopped) { t.state = 'new'; t.tries--; onChange(); return } // no longer needed: out of view
       t.state = t.tries < 3 ? 'new' : 'failed' // a tile that never comes leaves its parent on screen
       t.after = performance.now() + 1500 * t.tries
       if (++failures === 12) onError?.()
@@ -186,67 +192,77 @@ export function makeTiles({ scene, material, lines, small, renderer, onChange, o
   }
 
   // choose the tiles for this view; returns how many are still on their way
-  function update(camera, height, ex, sharp) {
+  function update(camera, height, ex, sharp, ahead) {
     if (!have) return 1
     stamp++
-    mat.multiplyMatrices(camera.projectionMatrix, camera.matrixWorldInverse)
-    frustum.setFromProjectionMatrix(mat)
-    const eye = camera.position, scale = height / (2 * Math.tan((camera.fov * Math.PI) / 360)), want = []
+    const scale = height / (2 * Math.tan((camera.fov * Math.PI) / 360)), want = []
     const limit = (small ? 330 : 400) / sharp
-    const seen = (t) => {
-      box.min.set(t.x0, Math.min(0, t.min * ex) - 0.1, t.z0)
-      box.max.set(t.x0 + t.size, t.max * ex + 0.1, t.z0 + t.size)
-      return frustum.intersectsBox(box)
+    const boxOf = (t, flat) => { // a tile that has not arrived is taken to be as high as the coarser ground there
+      const g = flat ? ground(t.x0 + t.size / 2, t.z0 + t.size / 2) : 0
+      box.min.set(t.x0, flat ? g * ex : Math.min(0, t.min * ex) - 0.1, t.z0)
+      box.max.set(t.x0 + t.size, flat ? g * ex : t.max * ex + 0.1, t.z0 + t.size)
+      return box
     }
     for (const t of tiles.values()) if (t.mesh) t.mesh.visible = false
-    const visit = (t) => { // draws this square; false when nothing of it can be drawn yet
+    // Walks down the tree and returns the tiles that draw this square, or null when it can't be drawn whole yet.
+    // Every level is asked for at once, not one after another: that saves a trip to the server per level.
+    const visit = (t, cam, first, deepest) => {
       t.seen = stamp
-      const px = (t.size / Math.max(box.distanceToPoint(eye), t.size * 0.02, 0.05)) * scale
-      if (t.state === 'new' && !(t.after > performance.now())) want.push([px * (t.z === ZMIN ? 1e4 : 1), t])
-      if (t.state !== 'ready') return false
-      if (px > limit && t.z < ZMAX && !(t.sea && t.z >= 6)) {
-        const kids = []
+      const there = t.state === 'ready'
+      const px = (t.size / Math.max(boxOf(t, !there).distanceToPoint(cam), t.size * 0.02, 0.05)) * scale
+      const split = px > limit && t.z < deepest && !(t.sea && t.z >= 6)
+      // the levels between the coarsest and the wanted ones are only stand-ins: every second one is enough
+      if (t.state === 'new' && !(t.after > performance.now()) && (!split || t.z % 2 === 0)) want.push([(t.z === ZMIN ? 1e9 : first) + (split ? 1e4 : 0) + px, t])
+      if (split) {
+        const out = []
         let all = true
         for (let k = 0; k < 4; k++) {
           const x = t.x * 2 + (k & 1), y = t.y * 2 + (k >> 1)
           if (!inBox(t.z + 1, x, y)) continue
           const c = get(t.z + 1, x, y)
-          c.seen = stamp
           if (c.state !== 'ready') { c.min = t.min; c.max = t.max }
-          if (!seen(c)) continue
-          kids.push(c)
+          c.seen = stamp
+          if (!frustum.intersectsBox(boxOf(c, false))) continue
+          const got = visit(c, cam, first, deepest)
+          if (got) out.push(...got)
+          else all = false
         }
-        const boxes = kids.map((c) => { seen(c); return box.clone() })
-        for (let i = 0; i < kids.length; i++) {
-          if (kids[i].state === 'ready') continue
-          all = false
-          box.copy(boxes[i])
-          visit(kids[i])
-        }
-        if (all) {
-          for (let i = 0; i < kids.length; i++) { box.copy(boxes[i]); visit(kids[i]) }
-          return true
-        }
+        if (all) return out
       }
-      t.mesh.visible = true
-      if (t.painted !== lines.version) { if (performance.now() - began < 9) paint(t); else late++ }
-      return true
+      return there ? [t] : null
+    }
+    const walk = (cam, first, deepest) => {
+      const out = []
+      mat.multiplyMatrices(cam.projectionMatrix, cam.matrixWorldInverse)
+      frustum.setFromProjectionMatrix(mat)
+      for (const [x, y] of roots) {
+        const t = get(ZMIN, x, y)
+        t.seen = stamp
+        if (!frustum.intersectsBox(boxOf(t, false))) { if (t.state === 'new' && !(t.after > performance.now())) want.push([1e8, t]); continue }
+        out.push(...(visit(t, cam.position, first, deepest) || []))
+      }
+      return out
     }
     let late = 0
     const began = performance.now()
-    for (const [x, y] of roots) { const t = get(ZMIN, x, y); t.seen = stamp; if (seen(t) || t.state === 'new') visit(t) }
+    // on the way to a place, its own land is fetched first; what is only passed over stays coarse
+    if (ahead) walk(ahead, 1e6, ZMAX)
+    for (const t of walk(camera, 0, ahead ? 8 : ZMAX)) {
+      t.mesh.visible = true
+      if (t.painted !== lines.version) { if (performance.now() - began < 9) paint(t); else late++ }
+    }
 
     let busy = 0
-    for (const t of tiles.values()) if (t.state === 'loading') busy++
+    for (const t of tiles.values()) if (t.state === 'loading') { if (t.seen < stamp && t.z > ZMIN) t.stop?.(); else busy++ }
     want.sort((a, b) => b[0] - a[0])
-    for (const [, t] of want) { if (busy >= atOnce) break; busy++; load(t) }
+    for (const [, t] of want) { if (busy >= atOnce) break; if (t.state !== 'new') continue; busy++; load(t) }
 
     if (tiles.size > keep) {
       const old = [...tiles.values()].filter((t) => t.seen < stamp && t.z > ZMIN && t.state !== 'loading').sort((a, b) => a.seen - b.seen)
       for (const t of old.slice(0, tiles.size - keep)) drop(t)
       if (images.size > keep / 2) for (const [k, im] of images) if (im.uses <= 0 && im.t) { im.t.dispose(); images.delete(k) }
     }
-    return want.length + late
+    return want.length + busy + late
   }
 
   // height of the ground, km on screen before the exaggeration; from the best tile that has arrived
