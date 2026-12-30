@@ -1,4 +1,4 @@
-import { explanationFile } from '../pyqExplanations.js'
+import { explanationFile, hindiExplanationFile } from '../pyqExplanations.js'
 import { Suspense, lazy, useEffect, useMemo, useState } from 'react'
 import Spinner from '../Spinner.jsx'
 import { getData } from '../getData.js'
@@ -15,6 +15,7 @@ import { guestDid } from '../visitor.js'
 import BookmarkButton from '../notes/BookmarkButton.jsx'
 import { markRight, pyqBookmarkKey, recordMistake } from '../notes/store.js'
 import { SOLVED_YEARS } from './csatSolved/years.js'
+import { HINDI_YEARS, setPyqLang, usePyqHindi } from './pyqHindi.js'
 
 const CsatSolution = lazy(() => import('./CsatSolution.jsx'))
 
@@ -138,6 +139,20 @@ function loadSets() {
   return setsRequest
 }
 
+// The same sets with only the questions in `ids` (Hindi: UPSC CSE in the Hindi years), split again into sets of about
+// equal size. A sub-topic with none of them is left out.
+function setsWithin(sets, size, ids) {
+  const out = {}
+  for (const [micro, { sets: parts }] of Object.entries(sets)) {
+    const kept = parts.flat().filter((id) => ids.has(id))
+    if (!kept.length) continue
+    const each = Math.ceil(kept.length / Math.ceil(kept.length / size))
+    out[micro] = { exams: ['cse'], sets: [] }
+    for (let i = 0; i < kept.length; i += each) out[micro].sets.push(kept.slice(i, i + each))
+  }
+  return out
+}
+
 const RANDOM_SIZE = 15
 // the same seed always picks the same questions, so a reload keeps the test
 function seededSample(items, count, seed) {
@@ -178,9 +193,19 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
   const fixed = Boolean(onlyId || yearPage)
   const paper = fixed ? fixedPaper : params.get('paper') === 'csat' ? 'csat' : 'gs'
   const fp = useMemo(() => (fixed ? new URLSearchParams() : params), [fixed, params])  // a fixed page ignores any ?filters
-  const filters = useMemo(() => ({
-    source: parseSource(fp.get('source'), paper),
-    years: yearPage ? [yearPage] : fp.getAll('year').filter((year) => /^\d{4}$/.test(year)).map(Number),
+  const hindi = usePyqHindi(paper)
+  const { hi, waiting, say, nameOf } = hindi
+  // Hindi offers only UPSC CSE and the years that have Hindi questions. The address keeps what was chosen in English
+  // until a filter changes. A test keeps the questions it started with, so there the address says it (?hindi=1), and
+  // switching language in the middle does not change them. A page of one question or one year stays as it is.
+  const limited = takeTest ? params.get('hindi') === '1' : (hi || waiting) && !fixed && !params.get('id')
+  // The language is chosen on the filter page and holds for every question, solution and test opened from it, so those
+  // pages have no button of their own. Only a question or year page opened straight from a link or a search has one.
+  const langHere = fixed && !(window.history.state?.idx > 0)
+  const chosenFilters = useMemo(() => ({
+    source: limited ? 'cse' : parseSource(fp.get('source'), paper),
+    years: yearPage ? [yearPage] : fp.getAll('year').filter((year) => /^\d{4}$/.test(year)).map(Number)
+      .filter((year) => !limited || HINDI_YEARS.includes(year)),
     subjects: [...new Set(fp.getAll('subject').flatMap((subject) => (
       paper === 'gs' && subject === 'History & Culture'
         ? ['Ancient History', 'Medieval History', 'Modern History', 'Art & Culture']
@@ -190,11 +215,11 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
     topic: fp.get('topic') ?? '',
     microTopic: fp.get('micro') ?? '',
     query: fp.get('q') ?? '',
-    currentAffairs: paper === 'gs' && fp.get('currentAffairs') === '1',
+    currentAffairs: paper === 'gs' && !limited && fp.get('currentAffairs') === '1',
     // one question, opened from the Bookmarks page in Notes
     only: onlyId || (fp.get('id') ?? ''),
-  }), [paper, fp, onlyId, yearPage])
-  const { years, subjects, section, topic, microTopic, source, query, currentAffairs, only } = filters
+  }), [paper, fp, onlyId, yearPage, limited])
+  const { source } = chosenFilters
   // a test can be a sub-topic set (?set=<micro id>&n=2) or a random sample (?random=15&seed=x)
   const setId = takeTest ? params.get('set') ?? '' : ''
   const setNo = Math.max(1, Number(params.get('n')) || 1)
@@ -279,7 +304,7 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
     const selected = source.split(',').flatMap((exam) => (
       (exam === 'cse' ? questions : supplemental[exam]?.[paper] ?? NO_QUESTIONS).map((question) => [question, exam])
     ))
-    return selected.map(([question, exam]) => {
+    return selected.filter(([question]) => !limited || HINDI_YEARS.includes(question.year)).map(([question, exam]) => {
       const assignment = assignments?.[question.id]
       const subject = tags?.labels.get(assignment?.subjectId) ?? question.subject
       const majorSubject = MAJOR_SUBJECTS[paper].get(subject) ?? (paper === 'gs' ? 'Miscellaneous' : subject)
@@ -295,7 +320,20 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
         topic: tags?.labels.get(assignment?.microTopicId) ?? question.topic,
       }
     })
-  }, [paper, questions, tags, supplemental, source])
+  }, [paper, questions, tags, supplemental, source, limited])
+  // a subject or topic chosen in English that has no question in Hindi is dropped too
+  const filters = useMemo(() => {
+    if (!limited || !tags || !all.length) return chosenFilters
+    const has = (key, value) => all.some((x) => x[key] === value)
+    return {
+      ...chosenFilters,
+      subjects: chosenFilters.subjects.filter((subject) => has('majorSubject', subject)),
+      section: has('subjectId', chosenFilters.section) ? chosenFilters.section : '',
+      topic: has('topicId', chosenFilters.topic) ? chosenFilters.topic : '',
+      microTopic: has('microTopicId', chosenFilters.microTopic) ? chosenFilters.microTopic : '',
+    }
+  }, [limited, tags, all, chosenFilters])
+  const { years, subjects, section, topic, microTopic, query, currentAffairs, only } = filters
   const { yearCounts, yearTotals, yearLabels } = useMemo(() => {
     // the chip shows the questions a test on that year will have: those with an answer key
     const yearCounts = new Map()
@@ -370,8 +408,9 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
       (!topic || x.topicId === topic) && (!microTopic || x.microTopicId === microTopic) &&
       (!keyword || x.stem.toLowerCase().includes(keyword) ||
         x.options.some((option) => option.toLowerCase().includes(keyword)) ||
+        (hi && inHindi(hindi.hindiOf(x), keyword)) ||
         x.table?.rows.some((row) => row.some((cell) => String(cell).toLowerCase().includes(keyword)))))
-  }, [questionsInYears, hasSelection, subjects, activeSection, topic, microTopic, keyword, currentAffairs, only, all])
+  }, [questionsInYears, hasSelection, subjects, activeSection, topic, microTopic, keyword, currentAffairs, only, all, hi]) // eslint-disable-line react-hooks/exhaustive-deps
 
   const list = showQuestions ? filteredQuestions : NO_QUESTIONS
   // Practice view: → or > for the next question, ← or < for the previous one (not while typing)
@@ -415,16 +454,23 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
     else setParams(pyqParams(paper, { ...filters, ...changes }), { replace: true, state })
   }
   const questionUrl = (selection) => pyqUrl(paper, { ...selection, source }, '/questions')
+  const forHindi = limited ? '&hindi=1' : ''
   const testUrl = pyqUrl(paper, {
     ...filters, years: [...new Set(years)].sort(), subjects: [...subjects].sort(),
-  }, '/test')
+  }, '/test') + forHindi
   const selectedExams = source === 'none' ? [] : source.split(',')
   const activeBanks = SUPPLEMENTAL_EXAMS.filter((exam) => selectedExams.includes(exam))
   const failedBanks = activeBanks.filter((exam) => supplemental[exam] === null)
   const dataReady = Boolean(data[paper] && activeBanks.every((exam) => Object.hasOwn(supplemental, exam)))
   const testReady = dataReady && Boolean(tags)
   const countReady = testReady || (dataReady && tagLoadFailed)
-  const setIds = setId ? setsData?.papers[paper]?.[setId]?.sets[setNo - 1] : null
+  const paperSets = useMemo(() => {
+    const sets = setsData?.papers[paper]
+    if (!limited || !sets) return sets
+    if (!data[paper]) return undefined
+    return setsWithin(sets, setsData.size, new Set(all.filter((q) => !q.unscored).map((q) => q.id)))
+  }, [setsData, paper, limited, data, all])
+  const setIds = setId ? paperSets?.[setId]?.sets[setNo - 1] : null
   const testQuestions = useMemo(() => {
     if (setId) {
       if (!setIds) return NO_QUESTIONS
@@ -438,7 +484,7 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
   const testKey = setId ? `${testUrl}&set=${encodeURIComponent(setId)}&n=${setNo}` : randomSeed ? `${testUrl}&random=${randomSize}&seed=${randomSeed}` : testUrl
   // the start screen's length buttons: a random set of that size from the same filters
   const pickLength = (n) => navigate(`${testUrl}&random=${n}&seed=${Math.random().toString(36).slice(2, 8)}`, { replace: true, state: { ...state, startTest: true } })
-  const setCount = setId ? setsData?.papers[paper]?.[setId]?.sets.length ?? 0 : 0
+  const setCount = setId ? paperSets?.[setId]?.sets.length ?? 0 : 0
   const startRandom = () => navigate(`${testUrl}&random=${RANDOM_SIZE}&seed=${Math.random().toString(36).slice(2, 8)}`, { state: fromFilters })
   const questionCount = filteredQuestions.length
   const showBrowse = !showQuestions && !takeTest
@@ -494,7 +540,7 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
               navigate(-1)
             }}>Previous year questions</Link>
           </p>
-          <h1 className="display">{setId ? 'Sub-topic set' : randomSeed ? `Random ${randomSize}` : takeTest ? 'Timed test' : 'Questions'}</h1>
+          <div className="pyq__title-row"><h1 className="display">{setId ? 'Sub-topic set' : randomSeed ? `Random ${randomSize}` : takeTest ? 'Timed test' : 'Questions'}</h1>{langHere && <LangButton hi={hi} paper={paper} />}</div>
           {setId ? (
             <p className="lede">{[
               PAPERS.find((item) => item.id === paper).label,
@@ -516,13 +562,13 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
               ? <><strong>{all.length.toLocaleString('en-IN')}</strong> questions{span && <>, {span}</>}. Filter, practise, or take a timed test.</>
               : 'Filter, practise, or take a timed test.'}</p>
           </div>
-          <div className="pyqx__papers" role="group" aria-label="Exam paper">
+          <div className="pyqx__tools"><LangButton hi={hi} paper={paper} /><div className="pyqx__papers" role="group" aria-label="Exam paper">
             {PAPERS.map((p) => (
               <button key={p.id} type="button" aria-pressed={paper === p.id} onClick={() => setParams({ paper: p.id }, { replace: true })}>
                 <strong>{p.id === 'gs' ? 'GS' : 'CSAT'}</strong><span>{p.number}</span>
               </button>
             ))}
-          </div>
+          </div></div>
         </header>
       )}
 
@@ -540,15 +586,15 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
         <section className="pyqx" aria-labelledby="pyq-filter-title">
           <div className="pyqx__main">
             <div className="pyqx__toolbar">
-              <h2 id="pyq-filter-title" className="pyqx__h">Filter questions</h2>
-              <QuestionSearch value={query} onChange={(value) => updateFilters({ query: value })}
+              <h2 id="pyq-filter-title" className="pyqx__h">{say('Filter questions', 'प्रश्न छाँटें')}</h2>
+              <QuestionSearch hi={hi} value={query} onChange={(value) => updateFilters({ query: value })}
                 found={keyword && countReady ? questionCount > 0 : undefined} />
             </div>
 
             <div className="pyqx__row">
-              <span className="pyqx__label" id="pyq-exam">Exam</span>
+              <span className="pyqx__label" id="pyq-exam">{say('Exam', 'परीक्षा')}</span>
               <div className="pyqx__chips" role="group" aria-labelledby="pyq-exam">
-                {availableExams(paper).length > 1 && (() => {
+                {!limited && availableExams(paper).length > 1 && (() => {
                   const allOn = availableExams(paper).every((exam) => selectedExams.includes(exam))
                   return (
                     <button type="button" className="pchip" aria-pressed={allOn}
@@ -560,7 +606,7 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
                     </button>
                   )
                 })()}
-                {availableExams(paper).map((exam) => (
+                {(limited ? ['cse'] : availableExams(paper)).map((exam) => (
                   <button key={exam} type="button" className="pchip" aria-pressed={selectedExams.includes(exam)} onClick={() => toggleExam(exam)}>
                     {EXAMS[exam]}
                   </button>
@@ -581,7 +627,7 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
             )}
             {allYears.length > 0 && (
               <div className="pyqx__row pyqx__row--years">
-                <span className="pyqx__label" id="pyq-years">Year</span>
+                <span className="pyqx__label" id="pyq-years">{say('Year', 'वर्ष')}</span>
                 <div className="pyqx__decades" role="group" aria-labelledby="pyq-years">
                   <div className="pyqx__allyears">
                     {(() => {
@@ -590,7 +636,7 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
                         <button type="button" className="pchip" aria-pressed={allOn}
                           title={allOn ? 'Clear the year selection' : 'Select every year at once'}
                           onClick={() => updateFilters({ years: allOn ? [] : [...allYears] })}>
-                          All years ({span})
+                          {say('All years', 'सभी वर्ष')} ({span})
                         </button>
                       )
                     })()}
@@ -617,19 +663,19 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
 
             {allSubjects.length > 0 && (
               <div className="pyqx__row">
-                <span className="pyqx__label" id="pyq-subjects">Subject</span>
+                <span className="pyqx__label" id="pyq-subjects">{say('Subject', 'विषय-क्षेत्र')}</span>
                 <div className="pyqx__chips" role="group" aria-labelledby="pyq-subjects">
                   {(currentAffairsCount > 0 || currentAffairs) && (
                     <button type="button" className="pchip pchip--subject" aria-pressed={currentAffairs}
                       onClick={() => updateFilters({ currentAffairs: !currentAffairs })}>
-                      Current Affairs <span className="pchip__n">{currentAffairsCount}</span>
+                      {say('Current Affairs', 'समसामयिकी')} <span className="pchip__n">{currentAffairsCount}</span>
                     </button>
                   )}
                   {allSubjects.map((subject) => (
                     <button key={subject} type="button" className="pchip pchip--subject" aria-pressed={subjects.includes(subject)}
                       aria-label={countReady ? `${subject} (${subjectCounts.get(subject) ?? 0} questions)` : undefined}
                       onClick={() => updateFilters({ subjects: toggle(subjects, subject), section: '', topic: '', microTopic: '' })}>
-                      {SUBJECT_LABELS[subject] ?? subject}
+                      {hi ? nameOf(subject) : SUBJECT_LABELS[subject] ?? subject}
                       {countReady && <span className="pchip__n">{subjectCounts.get(subject) ?? 0}</span>}
                     </button>
                   ))}
@@ -641,22 +687,22 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
           <aside className="pyqx__side" aria-label="Topic and actions">
             <div className="pyqx__selects">
               {sections.length > 0 && (
-                <TopicPicker label="Section" value={activeSection} allLabel="All sections"
+                <TopicPicker label={say('Section', 'खंड')} searchLabel={hi ? 'खंड खोजें' : undefined} value={activeSection} allLabel={say('All sections', 'सभी खंड')}
                   groups={[{ id: 'section', label: '', items: sections.map((item) => ({
-                    id: item.id, label: item.label, count: countReady ? sectionCounts.get(item.id) ?? 0 : undefined,
+                    id: item.id, label: nameOf(item.label), count: countReady ? sectionCounts.get(item.id) ?? 0 : undefined,
                   })) }]}
                   onChange={(id) => updateFilters({ section: id, topic: '', microTopic: '' })} />
               )}
-              <TopicPicker label="Topic" value={topic} disabled={!topicGroups.length} allLabel="All topics" placeholder="No topics"
+              <TopicPicker label={say('Topic', 'विषय')} searchLabel={hi ? 'विषय खोजें' : undefined} value={topic} disabled={!topicGroups.length} allLabel={say('All topics', 'सभी विषय')} placeholder={say('No topics', 'कोई विषय नहीं')}
                 groups={topicGroups.map((group) => ({
-                  id: group.id, label: topicGroups.length > 1 ? group.label : '',
-                  items: group.topics.map((item) => ({ id: item.id, label: item.label, count: countReady ? topicCounts.get(item.id) ?? 0 : undefined })),
+                  id: group.id, label: topicGroups.length > 1 ? nameOf(group.label) : '',
+                  items: group.topics.map((item) => ({ id: item.id, label: nameOf(item.label), count: countReady ? topicCounts.get(item.id) ?? 0 : undefined })),
                 }))}
                 onChange={(id) => updateFilters({ topic: id, microTopic: '' })} />
-              <TopicPicker label="Sub-topic" value={microTopic} disabled={!availableMicroTopics.length} allLabel="All sub-topics"
-                placeholder="Choose a topic first"
+              <TopicPicker label={say('Sub-topic', 'उप-विषय')} searchLabel={hi ? 'उप-विषय खोजें' : undefined} value={microTopic} disabled={!availableMicroTopics.length} allLabel={say('All sub-topics', 'सभी उप-विषय')}
+                placeholder={say('Choose a topic first', 'पहले विषय चुनें')}
                 groups={[{ id: 'micro', label: '', items: availableMicroTopics.map((item) => ({
-                  id: item.id, label: item.label, count: countReady ? microTopicCounts.get(item.id) ?? 0 : undefined,
+                  id: item.id, label: nameOf(item.label), count: countReady ? microTopicCounts.get(item.id) ?? 0 : undefined,
                 })) }]}
                 onChange={(id) => updateFilters({ microTopic: id })} />
             </div>
@@ -664,34 +710,34 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
             <div className="pyqx__result">
               <div className="pyqx__count" role="status">
                 {!hasSelection ? (
-                  <><span className="pyqx__count-k">Start here</span><span className="pyqx__count-t">Pick a year, subject or topic, or search by keyword.</span></>
+                  <><span className="pyqx__count-k">{say('Start here', 'यहाँ से शुरू करें')}</span><span className="pyqx__count-t">{say('Pick a year, subject or topic, or search by keyword.', 'वर्ष, विषय-क्षेत्र या विषय चुनें, या किसी शब्द से खोजें।')}</span></>
                 ) : !countReady ? (
-                  <><span className="pyqx__count-k">Counting…</span></>
+                  <><span className="pyqx__count-k">{say('Counting…', 'गिनती हो रही है…')}</span></>
                 ) : (
                   <><strong className="pyqx__count-n">{questionCount.toLocaleString('en-IN')}</strong>
-                    <span className="pyqx__count-t">{!hasFilters ? 'questions in total' : questionCount === 1 ? 'question matches' : 'questions match'}</span></>
+                    <span className="pyqx__count-t">{!hasFilters ? say('questions in total', 'कुल प्रश्न') : questionCount === 1 ? say('question matches', 'प्रश्न मिला') : say('questions match', 'प्रश्न मिले')}</span></>
                 )}
               </div>
               <div className="pyqx__actions">
                 {hasSelection && testReady && testQuestions.length > 0 ? (
-                  <Link className="btn btn--primary" to={testUrl} state={fromFilters}>Take test</Link>
-                ) : <button className="btn btn--primary" disabled>Take test</button>}
+                  <Link className="btn btn--primary" to={testUrl} state={fromFilters}>{say('Take test', 'टेस्ट दें')}</Link>
+                ) : <button className="btn btn--primary" disabled>{say('Take test', 'टेस्ट दें')}</button>}
                 <button type="button" className="btn pyqx__random" disabled={!(hasSelection && testReady && testQuestions.length > 0)}
                   onClick={startRandom} title={`A timed test of ${RANDOM_SIZE} questions picked at random from the questions that match`}>
-                  <Icon name="shuffle" size={14} /> Random {RANDOM_SIZE}
+                  <Icon name="shuffle" size={14} /> {say('Random', 'कोई भी')} {RANDOM_SIZE}
                 </button>
                 {hasSelection && countReady && questionCount > 0 ? (
-                  <Link className="btn" to={questionUrl(filters)} state={fromFilters}>View questions</Link>
-                ) : <button className="btn" disabled>View questions</button>}
+                  <Link className="btn" to={questionUrl(filters)} state={fromFilters}>{say('View questions', 'प्रश्न देखें')}</Link>
+                ) : <button className="btn" disabled>{say('View questions', 'प्रश्न देखें')}</button>}
               </div>
-              {hasFilters && <button type="button" className="link pyqx__clear" onClick={() => setParams({ paper }, { replace: true })}>Clear all filters</button>}
+              {hasFilters && <button type="button" className="link pyqx__clear" onClick={() => setParams({ paper }, { replace: true })}>{say('Clear all filters', 'सभी फ़िल्टर हटाएँ')}</button>}
             </div>
           </aside>
         </section>
 
-        <SubtopicSets paper={paper} catalog={tags?.catalog[paper]} sets={setsData?.papers[paper]} failed={setsFailed || tagLoadFailed}
+        <SubtopicSets paper={paper} catalog={tags?.catalog[paper]} sets={paperSets} cseOnly={limited} failed={setsFailed || tagLoadFailed}
           groups={SUBJECT_GROUPS[paper]} subjectLabels={SUBJECT_LABELS} exams={EXAMS}
-          setUrl={(micro, n, exams) => `${pyqUrl(paper, { source: exams.filter((e) => availableExams(paper).includes(e)).join(',') || 'cse' }, '/test')}&set=${encodeURIComponent(micro)}&n=${n}`}
+          setUrl={(micro, n, exams) => `${pyqUrl(paper, { source: exams.filter((e) => availableExams(paper).includes(e)).join(',') || 'cse' }, '/test')}${forHindi}&set=${encodeURIComponent(micro)}&n=${n}`}
           fromFilters={fromFilters} />
 
         {all.length > 0 && (
@@ -700,7 +746,8 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
         )}
       </>)}
 
-      {!dataReady && <p className="empty">Loading questions…</p>}
+      {(!dataReady || (waiting && !showBrowse)) && <p className="empty">{waiting ? 'प्रश्न लोड हो रहे हैं…' : 'Loading questions…'}</p>}
+      {hindi.failed && <p className="empty" role="alert">हिंदी प्रश्न लोड नहीं हो सके, इसलिए अंग्रेज़ी में दिख रहे हैं। <button type="button" className="link" onClick={() => setPyqLang('hi', paper)}>फिर कोशिश करें</button></p>}
       {dataReady && !all.length && <p className="empty">{source === 'none'
         ? 'Select an exam to see questions.'
         : 'No questions are available for this paper.'}</p>}
@@ -711,24 +758,24 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
       {takeTest && !tags && !tagLoadFailed && data[paper] && <p className="empty">Loading test filters…</p>}
       {takeTest && tagLoadFailed && <p className="empty">Question tags could not be loaded. Reload to try again.</p>}
       {setId && setsFailed && <p className="empty">This set could not be loaded. Reload to try again.</p>}
-      {setId && setsData && !setIds && <p className="empty"><Link to={pyqUrl(paper, {})}>This set no longer exists. Pick another one.</Link></p>}
+      {setId && paperSets && !setIds && <p className="empty"><Link to={pyqUrl(paper, {})}>This set no longer exists. Pick another one.</Link></p>}
       {takeTest && testReady && !testQuestions.length && !setId && (
         <p className="empty"><Link to={pyqUrl(paper, filters)}>Choose filters that match questions to take a test.</Link></p>
       )}
-      {takeTest && testReady && !accountLoading && testQuestions.length > 0 && (
+      {takeTest && testReady && !waiting && !accountLoading && testQuestions.length > 0 && (
         <PyqTest key={`${user?.id ?? 'guest'}:${testKey}`} onMistakes={(answers, attemptId) => {
           for (const q of testQuestions) if (answers[q.id]) noteMistake(q, answers[q.id], paper, `t:${attemptId}`)
         }} paper={paper} questions={testQuestions} selectionKey={testKey} browseUrl={setId ? pyqUrl(paper, {}) : pyqUrl(paper, filters)}
           title={setId ? tags?.labels.get(setId) : [...years, ...subjects, tags?.labels.get(topic), tags?.labels.get(microTopic)].filter(Boolean).join(', ')}
           poolSize={poolSize} onPickLength={setId ? undefined : pickLength} autoStart={Boolean(state?.startTest)}
           renderQuestion={(question, chosen, choose, finished) => (
-            <QuestionCard paper={paper} showCurrentAffairs={currentAffairs} key={question.id} q={question} passages={data[paper].passages} chosen={chosen}
+            <QuestionCard hindi={hindi} paper={paper} showCurrentAffairs={currentAffairs} key={question.id} q={question} passages={data[paper].passages} chosen={chosen}
               onAnswer={choose} big testMode={finished ? 'review' : 'active'} />
           )} />
       )}
-      {showQuestions && data[paper] && (
+      {showQuestions && data[paper] && !waiting && (
         <section className="pyq__question-section" aria-label="Questions">
-          <QuestionSearch value={query} onChange={(value) => updateFilters({ query: value })} />
+          <QuestionSearch hi={hi} value={query} onChange={(value) => updateFilters({ query: value })} />
           {progressError && <p role="alert">{progressError}</p>}
           <div className="pyq__results">
             <div className="pyq__stats">
@@ -754,14 +801,14 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
           {!hasSelection ? <p className="empty"><Link to={pyqUrl(paper)}>Choose a year, subject, or topic</Link> or search by keyword.</p>
             : list.length === 0 ? <p className="empty">No questions match these filters.</p> : mode === 'list' ? (
             <div className="qlist">
-              {list.slice(0, limit).map((x) => <QuestionCard paper={paper} showCurrentAffairs={currentAffairs} key={x.id} q={x} passages={data[paper].passages} chosen={progress[x.id]} onAnswer={answer} />)}
+              {list.slice(0, limit).map((x) => <QuestionCard hindi={hindi} paper={paper} showCurrentAffairs={currentAffairs} key={x.id} q={x} passages={data[paper].passages} chosen={progress[x.id]} onAnswer={answer} />)}
               {list.length > limit && (
                 <button className="btn more" onClick={showMore}>Show more ({list.length - limit} left)</button>
               )}
             </div>
           ) : (
             <div className="practice">
-              <QuestionCard paper={paper} showCurrentAffairs={currentAffairs} q={list[Math.min(idx, list.length - 1)]} passages={data[paper].passages}
+              <QuestionCard hindi={hindi} paper={paper} showCurrentAffairs={currentAffairs} q={list[Math.min(idx, list.length - 1)]} passages={data[paper].passages}
                 chosen={progress[list[Math.min(idx, list.length - 1)].id]} onAnswer={answer} big />
               <div className="practice__nav">
                 <button className="btn" disabled={idx === 0} onClick={() => setIdx(-1)} title="Previous question (← key)">Previous</button>
@@ -776,7 +823,18 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
   )
 }
 
-function QuestionSearch({ value, onChange, found }) {
+// a search word in the Hindi of a question: with or without the dots under letters, पहुँच or पहुंच
+const plainHindi = (s) => s.normalize('NFD').replace(/[\u093c\u200c\u200d]/g, '').replace(/\u0901/g, '\u0902').toLowerCase()
+const inHindi = (h, keyword) => Boolean(h) && plainHindi([h.stem, ...h.options].join(' ')).includes(plainHindi(keyword))
+
+function LangButton({ hi, paper }) {
+  return (
+    <button type="button" className="lang-btn" lang={hi ? 'en' : 'hi'} onClick={() => setPyqLang(hi ? 'en' : 'hi', paper)}
+      title={hi ? 'Show the questions in English' : 'प्रश्न हिंदी में देखें'}>{hi ? 'English' : 'हिंदी'}</button>
+  )
+}
+
+function QuestionSearch({ hi, value, onChange, found }) {
   const [submitted, setSubmitted] = useState(null)
   const showStatus = found !== undefined && submitted === value
   return (
@@ -785,13 +843,13 @@ function QuestionSearch({ value, onChange, found }) {
         event.preventDefault()
         if (value.trim()) setSubmitted(value)
       }}>
-      <input type="search" enterKeyHint="search" aria-label="Search questions" value={value}
+      <input type="search" enterKeyHint="search" aria-label={hi ? 'प्रश्न खोजें' : 'Search questions'} value={value}
         onChange={(event) => {
           setSubmitted(null)
           onChange(event.target.value)
-        }} placeholder="Search questions by keyword…" />
+        }} placeholder={hi ? 'शब्द से प्रश्न खोजें…' : 'Search questions by keyword…'} />
       <span role="status" className={`pyq__search-status ${found ? 'is-found' : 'is-missing'}`}>
-        {showStatus ? found ? 'Found' : 'Not found' : ''}
+        {showStatus ? found ? (hi ? 'मिला' : 'Found') : (hi ? 'नहीं मिला' : 'Not found') : ''}
       </span>
     </form>
   )
@@ -807,9 +865,9 @@ function loadExplanations(file) {
   return explainCache[file]
 }
 
-function useExplanation(q, wanted) {
+function useExplanation(q, wanted, fileOf = explanationFile) {
   const [bank, setBank] = useState(null)
-  const file = wanted && explanationFile(q)
+  const file = wanted && fileOf(q)
   useEffect(() => {
     if (!file) return
     let live = true
@@ -819,21 +877,31 @@ function useExplanation(q, wanted) {
   return file && bank?.file === file ? bank.data[q.id] : null
 }
 
-export function QuestionCard({ q, paper, passages, chosen, onAnswer, big, testMode, showCurrentAffairs }) {
+// hindi: what usePyqHindi returns, on the pages that can switch to Hindi
+export function QuestionCard({ q, paper, passages, chosen, onAnswer, big, testMode, showCurrentAffairs, hindi }) {
   const [reveal, setReveal] = useState(false)
   useEffect(() => setReveal(false), [q.id])
   const done = !!chosen
   const show = testMode === 'review' || (!testMode && (reveal || done))
   const examLabel = q.session ? `${EXAMS[q.exam]} ${q.session}` : EXAMS[q.exam]
-  const passageText = passages?.[q.passage]
-  const explanation = useExplanation(q, (show || !q.answer) && testMode !== 'active')
+  const name = (label) => (hindi ? hindi.nameOf(label) : label)
+  const hi = Boolean(hindi?.hi)
+  const inHi = hi ? hindi.hindiOf(q) : null
+  const say = (english, hindiWords) => (hi ? hindiWords : english)
+  const passageText = (inHi && hindi.passageOf(q.passage)) || passages?.[q.passage]
+  const wantsWhy = (show || !q.answer) && testMode !== 'active'
+  const english = useExplanation(q, wantsWhy)
+  const hindiWhy = useExplanation(q, wantsWhy && hi, hindiExplanationFile)
+  // null: the Hindi file is still loading (undefined: it has none for this question), so English does not show first
+  const explanation = hi && hindiWhy === null && hindiExplanationFile(q) ? null : hindiWhy ?? english
+  const why = (englishWords, hindiWords) => (hindiWhy ? hindiWords : englishWords)
   // CSAT maths and reasoning questions are worked out on a rough sheet; the written explanation stays for the rest
   const sheet = paper === 'csat' && (show || !q.answer) && testMode !== 'active' && !passageText && (!q.exam || q.exam === 'cse') && SOLVED_YEARS.includes(q.year)
   const written = explanation && testMode !== 'active' && (
-    <section className="qcard__explain" aria-label="Explanation">
-      <h4>{q.answer ? `Why (${q.answer})` : 'Why there is no answer'}</h4>
+    <section className="qcard__explain" aria-label={why('Explanation', 'व्याख्या')} lang={hindiWhy ? 'hi' : undefined}>
+      <h4>{q.answer ? why(`Why (${q.answer})`, `(${q.answer}) क्यों सही है`) : why('Why there is no answer', 'कोई उत्तर क्यों नहीं है')}</h4>
       {explanation.map((para, i) => <p key={i}>{para}</p>)}
-      {q.answer_src === 'provisional' && <p className="qcard__explain-note">Based on the provisional answer key. The final key may change an answer.</p>}
+      {q.answer_src === 'provisional' && <p className="qcard__explain-note">{why('Based on the provisional answer key. The final key may change an answer.', 'यह अनंतिम उत्तर कुंजी पर आधारित है। अंतिम कुंजी में कोई उत्तर बदल सकता है।')}</p>}
     </section>
   )
   return (
@@ -848,21 +916,24 @@ export function QuestionCard({ q, paper, passages, chosen, onAnswer, big, testMo
         {q.exam && <span className={`tag tag--exam tag--exam-${q.exam === 'cse' ? 'cse' : 'other'}`}>{examLabel}</span>}
         {showCurrentAffairs && q.currentAffairs && <span className="tag">Current Affairs</span>}
         {/* during a test the subject and topic would give the answer away, so they show only afterwards */}
-        {testMode !== 'active' && q.subject && <span className="tag tag--subject">{q.subject}</span>}
-        {testMode !== 'active' && q.parentTopic && <span className="tag tag--muted">{q.parentTopic}</span>}
-        {testMode !== 'active' && q.topic && <span className="tag tag--muted">{q.topic}</span>}
+        {testMode !== 'active' && q.subject && <span className="tag tag--subject">{name(q.subject)}</span>}
+        {testMode !== 'active' && q.parentTopic && <span className="tag tag--muted">{name(q.parentTopic)}</span>}
+        {testMode !== 'active' && q.topic && <span className="tag tag--muted">{name(q.topic)}</span>}
         {paper && <BookmarkButton className="qcard__bmk" bookmarkKey={pyqBookmarkKey(q.id)} item={() => pyqBookmark(q, paper, examLabel)} />}
       </header>
       {passageText && (
-        <details className="passage" open={big}>
-          <summary>Passage</summary>
+        <details className="passage" open={big} lang={inHi && hindi.passageOf(q.passage) ? 'hi' : undefined}>
+          <summary>{say('Passage', 'परिच्छेद')}</summary>
           <p>{passageText}</p>
         </details>
       )}
-      <QuestionStem text={q.stem} />
-      {q.table && <QuestionTable table={q.table} />}
-      {q.img && <img className="qcard__img" src={`/data/pyq/${q.img}`} alt={`Figure for ${q.year} question ${q.num}`} loading="lazy" />}
-      <ol className="qcard__opts">
+      {hi && !inHi && <p className="qcard__nohi" lang="hi">यह प्रश्न अभी केवल अंग्रेज़ी में उपलब्ध है।</p>}
+      {inHi?.translated && <p className="qcard__nohi qcard__trans" lang="hi">अनुवाद: यह हिंदी पाठ हमारा अनुवाद है, UPSC के मूल हिंदी प्रश्न-पत्र का नहीं।</p>}
+      <QuestionStem text={inHi?.stem ?? q.stem} lang={inHi ? 'hi' : undefined} />
+      {(inHi?.table ?? q.table) && <QuestionTable table={inHi?.table ?? q.table} />}
+      {(inHi?.img ?? q.img) && <img className="qcard__img" src={`/data/pyq/${inHi?.img ?? q.img}`} alt={`Figure for ${q.year} question ${q.num}`} loading="lazy"
+        onError={(e) => { const own = `/data/pyq/${q.img}`; if (q.img && e.currentTarget.getAttribute('src') !== own) e.currentTarget.src = own }} />}
+      <ol className="qcard__opts" lang={inHi ? 'hi' : undefined}>
         {q.options.map((o, i) => {
           const L = LETTERS[i]
           const isAns = show && q.answer === L
@@ -871,7 +942,7 @@ export function QuestionCard({ q, paper, passages, chosen, onAnswer, big, testMo
             <li key={L}>
               <button className={`opt ${chosen === L ? 'is-chosen' : ''} ${isAns ? 'is-correct' : ''} ${isWrong ? 'is-wrong' : ''}`}
                 disabled={testMode === 'review' || q.unscored} aria-pressed={chosen === L} onClick={() => onAnswer(q.id, L)}>
-                <span className="opt__l">{L}</span><span className="opt__text">{o}</span>
+                <span className="opt__l">{L}</span><span className="opt__text">{inHi?.options[i] ?? o}</span>
                 {testMode === 'active' && <span className="opt__indicator" aria-hidden="true" />}
               </button>
             </li>
@@ -880,14 +951,14 @@ export function QuestionCard({ q, paper, passages, chosen, onAnswer, big, testMo
       </ol>
       {testMode !== 'active' && <footer className="qcard__foot">
         {q.answer ? (
-          show ? <span className="ans">Answer: <strong>({q.answer})</strong></span>
-            : <button className="link" onClick={() => setReveal(true)}>Show answer</button>
+          show ? <span className="ans">{say('Answer:', 'उत्तर:')} <strong>({q.answer})</strong></span>
+            : <button className="link" onClick={() => setReveal(true)}>{say('Show answer', 'उत्तर देखें')}</button>
         ) : <span className="ans ans--none">{q.answer_note || 'Official answer key not available yet'}</span>}
         {show && q.answer_src === 'provisional' && <span className="qcard__src">Provisional</span>}
         {show && q.answer_src === 'editorial' && <span className="qcard__src">Editorial</span>}
         {show && q.answer_src === 'archive' && <span className="qcard__src">Unofficial</span>}
       </footer>}
-      {sheet ? <Suspense fallback={null}><CsatSolution q={q} otherwise={written} /></Suspense> : written}
+      {sheet ? <Suspense fallback={null}><CsatSolution q={q} hi={hi} otherwise={written} /></Suspense> : written}
     </article>
   )
 }
@@ -919,7 +990,7 @@ function pyqBookmark(q, paper, examLabel) {
 const STATEMENT_LABEL = /^(\d+\.|\([ivx]+\)|[IVX]+\.)\s+(.+)$/
 const ROMAN_NUMERALS = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X']
 
-function QuestionStem({ text }) {
+function QuestionStem({ text, lang }) {
   const blocks = []
   for (const line of text.split(/\r?\n/).map((line) => line.trim()).filter(Boolean)) {
     const statement = STATEMENT_LABEL.exec(line)
@@ -942,7 +1013,7 @@ function QuestionStem({ text }) {
   }
 
   return (
-    <div className="qcard__stem">
+    <div className="qcard__stem" lang={lang}>
       {blocks.map(({ line, style, items }, index) => (
         items?.length > 1
           ? <ol key={index} className={`qcard__statements qcard__statements--${style}`}>

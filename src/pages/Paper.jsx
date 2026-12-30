@@ -1,4 +1,4 @@
-import { Fragment } from 'react'
+import { createContext, Fragment, useContext } from 'react'
 import { DIR, ladder, longDivision, walk, markUp, statementsIn } from './paperMath.js'
 import './paper.css'
 
@@ -29,11 +29,15 @@ if (typeof document !== 'undefined' && !document.getElementById('paper-font')) {
   document.head.appendChild(l)
 }
 
+// On a Hindi sheet (<Paper hi>) the reasons are handwritten too, all in blue ink, and the fixed words in the figures are Hindi.
+const Hindi = createContext(false)
+
 const SUP = '⁰¹²³⁴⁵⁶⁷⁸⁹ⁿᵐ⁺⁻'
 const PLAIN = '0123456789nm+−'
 const TOKEN = /(~~.+?~~|\(\(.+?\)\)|__.+?__|\{[^{}/]+\/[^{}/]+\}|[⁰¹²³⁴⁵⁶⁷⁸⁹ⁿᵐ⁺⁻]+|[✓✗])/
 export function Ink({ t }) {
-  return String(t).split(TOKEN).map((s, i) => {
+  // a danda straight after a number or a Latin letter looks like a 1 or an I in this hand, so keep them apart
+  return String(t).replace(/([\dA-Za-z][)%]?)।/g, '$1\u00a0।').split(TOKEN).map((s, i) => {
     if (!s) return null
     if (i % 2 === 0) return <Fragment key={i}>{s}</Fragment>
     if (s.startsWith('~~')) return <s key={i}>{s.slice(2, -2)}</s>
@@ -49,8 +53,9 @@ export function Ink({ t }) {
 }
 
 function Ladder({ kind, nums }) {
+  const hi = useContext(Hindi)
   const l = ladder(kind, nums)
-  const cap = kind === 'factor' ? null : `${kind.toUpperCase()} = ${l.primes.join(' × ')}${l.primes.length > 1 ? ` = ${l.value}` : ''}`
+  const cap = kind === 'factor' ? null : `${hi ? { lcm: 'ल.स.प.', hcf: 'म.स.प.' }[kind] : kind.toUpperCase()} = ${l.primes.join(' × ')}${l.primes.length > 1 ? ` = ${l.value}` : ''}`
   return (
     <div className="pp__fig">
       <table className="pp__ladder">
@@ -65,12 +70,13 @@ function Ladder({ kind, nums }) {
 }
 
 function LongDivision({ n, d }) {
+  const hi = useContext(Hindi)
   const { q, r, rows } = longDivision(n, d)
   const D = String(d), N = String(n)
   const at = (end, len) => ({ gridColumn: `${D.length + 2 + end - len + 1} / span ${len}` })
   const digits = (s) => [...s].map((c, i) => <i key={i}>{c}</i>)
   return (
-    <div className="pp__fig pp__div" role="img" aria-label={`${n} divided by ${d} is ${q}, remainder ${r}`}
+    <div className="pp__fig pp__div" role="img" aria-label={hi ? `${n} ÷ ${d}: भागफल ${q}, शेषफल ${r}` : `${n} divided by ${d} is ${q}, remainder ${r}`}
       style={{ gridTemplateColumns: `repeat(${D.length + 1 + N.length}, 13px) auto` }}>
       <span style={{ gridColumn: `1 / span ${D.length}` }}>{digits(D)}</span>
       <span className="pp__bar">)</span>
@@ -81,7 +87,7 @@ function LongDivision({ n, d }) {
           <span className={`pp__step${x.line ? ' pp__step--line' : ''}`} style={{ ...at(x.end, x.text.length), gridRow: i + 2 }}>
             {x.line && <em>−</em>}{digits(x.text)}
           </span>
-          {i === rows.length - 1 && <span className="pp__rem" style={{ gridRow: i + 2 }}>← remainder</span>}
+          {i === rows.length - 1 && <span className="pp__rem" style={{ gridRow: i + 2 }}>← {hi ? 'शेषफल' : 'remainder'}</span>}
         </Fragment>
       ))}
     </div>
@@ -94,7 +100,10 @@ const stroke = ([x1, y1], [x2, y2], k = 1) => {
   return `M${x1.toFixed(1)} ${y1.toFixed(1)} Q${((x1 + x2) / 2 - (dy / len) * 1.8 * k).toFixed(1)} ${((y1 + y2) / 2 + (dx / len) * 1.8 * k).toFixed(1)} ${x2.toFixed(1)} ${y2.toFixed(1)}`
 }
 
-function PathSketch({ path, join, start = 'Start', end = 'End', via = [], joinOff = [0, 0] }) {
+function PathSketch({ path, join, start, end, via = [], joinOff = [0, 0] }) {
+  const hi = useContext(Hindi)
+  start ??= hi ? 'आरंभ' : 'Start'
+  end ??= hi ? 'अंत' : 'End'
   const { pts } = walk(path)
   const xs = pts.map((p) => p[0]), ys = pts.map((p) => p[1])
   const w = Math.max(...xs) - Math.min(...xs), h = Math.max(...ys) - Math.min(...ys)
@@ -302,11 +311,18 @@ function Why({ of }) {
   ))
 }
 
-// work: the lines. why: one reason per line, shown beside it (else the line’s own note, or `why` on a figure)
-export default function Paper({ work, small, q, why }) {
-  if (!why) return <div className={`pp${small ? ' pp--sm' : ''}`}>{work.map((b, i) => <Block key={i} b={b} q={q} />)}</div>
+// work: the lines. hi: a Hindi sheet. why: one reason per line, shown beside it (else the line’s own note, or `why` on a figure)
+// see, tip (Hindi sheets): the first thought above the lines, and the rule worth remembering below them
+export default function Paper({ hi, ...sheet }) {
+  return <Hindi.Provider value={Boolean(hi)}><Sheet hi={hi} {...sheet} /></Hindi.Provider>
+}
+
+function Sheet({ hi, work, small, q, why, see, tip }) {
+  const kind = `${small ? ' pp--sm' : ''}${hi ? ' pp--hi' : ''}`
+  if (!why) return <div className={`pp${kind}`} lang={hi ? 'hi' : undefined}>{work.map((b, i) => <Block key={i} b={b} q={q} />)}</div>
   return (
-    <ol className={`pp pp--why${small ? ' pp--sm' : ''}`}>
+    <ol className={`pp pp--why${kind}`} lang={hi ? 'hi' : undefined}>
+      {see && <li className="pp__wide pp__first"><div><p><u>पहले सोचें</u>: <Ink t={see} /></p></div></li>}
       {work.map((b, i) => {
         const note = why[i] || b.why || (Array.isArray(b) && b[1])
         return (
@@ -316,6 +332,7 @@ export default function Paper({ work, small, q, why }) {
           </li>
         )
       })}
+      {tip && <li className="pp__wide pp__first"><div><p><u>याद रखें</u>: <Ink t={tip} /></p></div></li>}
     </ol>
   )
 }

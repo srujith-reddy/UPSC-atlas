@@ -569,8 +569,11 @@
 .tkl__sbs-tabs button > span:last-child:not(:first-child) { margin-left: 2px; }
 .tkl__marks-group { padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg-2); }
 .tkl__marks-sum { margin: 0 0 10px; font-size: 14px; line-height: 1.55; color: var(--text-2); }
+.tkl__marks-rowhead { display: flex; justify-content: space-between; gap: 12px; margin: 0; padding: 6px 0; border-bottom: 1px solid var(--line); font-size: 12px; color: var(--text-3); }
 .tkl__marks-rows { margin: 0; padding: 0; list-style: none; }
 .tkl__marks-rows li { display: grid; grid-template-columns: minmax(0, 1fr) 120px 52px; gap: 12px; align-items: center; padding: 7px 0; border-bottom: 1px solid var(--line); font-size: 13.5px; color: var(--text); }
+.tkl__marks-rows li.is-few { opacity: .6; }
+.tkl__score.is-few > b { opacity: .6; }
 .tkl__marks-rows li small { display: block; color: var(--text-3); font-size: 12px; }
 .tkl__marks-rows b { text-align: right; font-variant-numeric: tabular-nums; }
 .tkl__marks-bar { height: 6px; border-radius: 3px; background: var(--surface-2); overflow: hidden; display: block; }
@@ -727,3 +730,26 @@
 .tkl__tone-row p { margin: 6px 0; font-size: 13.5px; line-height: 1.5; }
 .tkl__tone-row small.is-t { color: var(--tk-good); font-weight: 600; }
 .tkl__tone-row small.is-f { color: var(--tk-bad); font-weight: 600; }
+
+/* Hindi page: the idea of a trick, and how it looks in the Hindi paper */
+.tkl__lang { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.tkl__idea { margin: 0; font-size: 13.5px; line-height: 1.5; color: var(--text-2); }
+.tkl__idea b { color: var(--text); }
+.tkl__look { padding: 12px 14px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); }
+.tkl__look h4 { margin: 0 0 6px; font-size: 13px; color: var(--text); }
+.tkl__look p { margin: 0; font-size: 13.5px; color: var(--text-2); }
+.tkl__look ul { margin: 10px 0 0; padding: 0; list-style: none; }
+.tkl__look li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 12px; padding: 5px 0; border-top: 1px solid var(--line); font-size: 13px; }
+.tkl__look li b { font-weight: 600; color: var(--text); }
+.tkl__look li span { color: var(--text-2); font-variant-numeric: tabular-nums; }
+.tkl__look li.is-few { opacity: .6; }
+.tkl__look li.is-ref { color: var(--text-3); }
+.tkl__look li.is-ref b, .tkl__look li.is-ref span { font-weight: 400; color: var(--text-3); }
+.tk.page {
+  --hindi: 'Inter', 'Mukta', 'Nirmala UI', 'Kohinoor Devanagari', sans-serif;
+  --hindi-head: 'Inter', 'Martel', 'Mukta', 'Nirmala UI', sans-serif; /* headings: a sturdy book face, low in contrast, so it stays clear on dark */
+}
+.tk.page[lang="hi"] { --sans: var(--hindi); --display: var(--hindi-head); --label: var(--hindi); font-family: var(--hindi); }
+.tk.page[lang="hi"] .display { line-height: 1.4; }
+.tk[lang="hi"] :is(p, li, td, figcaption, summary, .tkw__t, .tkw__opts span) { line-height: 1.75; }
+.tk[lang="hi"] :is(.tkl__claim, .tkl__idea, .tkl__look p, .tkl__how li, .tk__sub, .tkl__marks-say p, .tkl__change p, .tkl__change li, .tkl__rules li) { font-size: 16px; }
