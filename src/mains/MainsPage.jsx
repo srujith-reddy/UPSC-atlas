@@ -3,6 +3,7 @@ import { FRESH, getData } from '../getData.js'
 import { Link, useSearchParams } from 'react-router-dom'
 import { search, wordSet } from './search.js'
 import { hindiName, hindiText, nameOf, say, setLang, useHindi } from './lang.js'
+import DIAGRAMS from './diagrams2026.json'
 import './mains.css'
 
 // Mains: every GS question from 2011 to 2026, by syllabus tree (paper → syllabus pointer → micro-theme), by year
@@ -391,10 +392,32 @@ function QuestionList({ qs, data, numbered, hideMicro }) {
               {q.t && data.theme[q.t] && <span className="mq__chip">{nameOf(data.theme[q.t].name)}</span>}
               {(q.mt || []).filter((id) => id !== hideMicro).map((id) => <span key={id} className="mq__chip mq__chip--micro">{nameOf(data.microById[id]?.name)}</span>)}
             </p>
+            {DIAGRAMS[q.id] && <Diagrams list={DIAGRAMS[q.id]} />}
           </div>
         </li>
       ))}
     </ol>
+  )
+}
+
+// Hand-drawn answer diagrams, one per question (one per part in GS IV). Each is [file, title, height], 520 wide.
+function Diagrams({ list }) {
+  const [open, setOpen] = useState(false)
+  const what = list.length > 1 ? say('diagrams', 'चित्र') : say('diagram', 'चित्र')
+  return (
+    <>
+      <button type="button" className="mq__draw" aria-expanded={open} onClick={() => setOpen(!open)}>{open ? say(`Hide ${what}`, `${what} छिपाएं`) : say(`Show ${what}`, `${what} देखें`)}</button>
+      {open && (
+        <div className="mq__figs">
+          {list.map(([file, title, height]) => (
+            <figure key={file} className="mq__fig">
+              {/[abc]$/.test(file) && <figcaption>({file.slice(-1)})</figcaption>}
+              <img src={`/data/mains/diagrams/2026/${file}.svg`} width="520" height={height} alt={`${say('Hand-drawn diagram', 'हाथ से बना चित्र')}: ${title}`} />
+            </figure>
+          ))}
+        </div>
+      )}
+    </>
   )
 }
 

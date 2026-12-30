@@ -88,6 +88,15 @@
 .mq__chip { padding: 1px 8px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line-2); color: var(--text-2); }
 .mq__chip--micro { background: color-mix(in srgb, var(--accent) 12%, var(--surface)); border-color: color-mix(in srgb, var(--accent) 35%, var(--line-2)); color: var(--text); }
 
+/* answer diagrams, drawn like pen on paper */
+.mq__draw { justify-self: start; padding: 5px 12px; border-radius: 8px; border: 1px solid var(--line-2); background: var(--surface); color: var(--accent-2); font: 500 13px var(--sans); cursor: pointer; }
+.mains[lang="hi"] .mq__draw { font-family: var(--hindi); }
+.mq__draw:hover { background: var(--surface-2); }
+.mq__figs { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 12px; }
+.mq__fig { margin: 0; flex: 0 1 460px; min-width: 0; }
+.mq__fig figcaption { margin-bottom: 4px; color: var(--text-2); font-size: 13px; font-weight: 600; }
+.mq__fig img { display: block; width: 100%; height: auto; border-radius: 6px; }
+
 @media (max-width: 640px) {
   .mains__bar { top: 52px; }
   .mains__bar .lb__tabs, .mains__papers { max-width: 100%; overflow-x: auto; }
