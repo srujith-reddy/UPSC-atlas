@@ -881,5 +881,103 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2023-gs2-07": [
+  {
+   "k": "case",
+   "h": "Google and Android, 2022",
+   "t": "The Commission fined Google Rs 936.44 crore over its Play Store payment rules, after a separate penalty that month over Android phones.",
+   "s": [
+    [
+     "Drishti IAS: CCI penalty on Google",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/cci-penalty-on-google"
+    ],
+    [
+     "Drishti IAS: Policing digital giants",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/challenges-in-policing-digital-giants"
+    ]
+   ]
+  },
+  {
+   "k": "case",
+   "h": "WhatsApp and Meta, 2024",
+   "t": "It fined Meta Rs 213.14 crore because the 2021 privacy policy forced users to accept data sharing with no way to opt out.",
+   "s": [
+    [
+     "MediaNama: WhatsApp case in the Supreme Court, 2026",
+     "https://www.medianama.com/2026/02/223-whatsapp-privacy-policy-cci-penalty-meta-appeal-supreme-court/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "judgement",
+   "h": "What the appeals did",
+   "t": "In November 2025 the appellate tribunal kept the penalty but lifted the five-year ban on data sharing, subject to real user choice. The matter reached the Supreme Court in 2026.",
+   "s": [
+    [
+     "MediaNama: WhatsApp case in the Supreme Court, 2026",
+     "https://www.medianama.com/2026/02/223-whatsapp-privacy-policy-cci-penalty-meta-appeal-supreme-court/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "committee",
+   "h": "Committee on Digital Competition Law",
+   "t": "It proposed a separate law with rules set in advance for very large digital firms, instead of acting only after harm is done.",
+   "s": [
+    [
+     "Drishti IAS: Policing digital giants",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/challenges-in-policing-digital-giants"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "committee",
+   "h": "Standing Committee on Finance, 2022-23",
+   "t": "It asked for a shift from checking conduct after markets are captured to checking it before that happens.",
+   "s": [
+    [
+     "Drishti IAS: Policing digital giants",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/challenges-in-policing-digital-giants"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Origin of the Commission",
+   "t": "The Raghavan Committee’s advice led to the Competition Act, 2002, which replaced the older monopolies law of 1969. The body has worked fully since 2009.",
+   "s": [
+    [
+     "Drishti IAS: CCI penalty on Google",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/cci-penalty-on-google"
+    ]
+   ]
+  },
+  {
+   "k": "practice",
+   "h": "Action abroad",
+   "t": "A US court found in 2024 that Google broke the Sherman Act by keeping a monopoly in search.",
+   "s": [
+    [
+     "Drishti IAS: Policing digital giants",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/challenges-in-policing-digital-giants"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Faster final word",
+   "t": "Set up a dedicated competition bench in the appellate tribunal, so that a penalty is settled within a year.",
+   "s": [
+    [
+     "MediaNama: WhatsApp case in the Supreme Court, 2026",
+     "https://www.medianama.com/2026/02/223-whatsapp-privacy-policy-cci-penalty-meta-appeal-supreme-court/"
+    ]
+   ]
+  }
  ]
 }
