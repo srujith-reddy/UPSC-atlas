@@ -4279,5 +4279,144 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2014-gs3-11": [
+  {
+   "k": "data",
+   "h": "Yes: free sale and misuse",
+   "t": "People buy without a prescription, treat themselves and stop midway.",
+   "s": [
+    [
+     "Drishti IAS: WHO report on antibiotic resistance, 2025",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/who-s-glass-2025-report-on-amr"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "How bad",
+   "t": "One in three bacterial infections in India resists common antibiotics.",
+   "s": [
+    [
+     "Drishti IAS: WHO report on antibiotic resistance, 2025",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/who-s-glass-2025-report-on-amr"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Yes: strong drugs overused",
+   "t": "59% of antibiotic use in 2022 was from WHO’s “Watch” group.",
+   "s": [
+    [
+     "Drishti IAS: WHO report on antibiotic resistance, 2025",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/who-s-glass-2025-report-on-amr"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Not the only cause: animals",
+   "t": "India is fourth in use of antibiotics in animals.",
+   "s": [
+    [
+     "Drishti IAS: Battle against AMR",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-battle-against-antimicrobial-resistance"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Not the only cause: factories",
+   "t": "Antibiotics in Hyderabad’s Musi River were 1,000 times the safe limit.",
+   "s": [
+    [
+     "Drishti IAS: Battle against AMR",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-battle-against-antimicrobial-resistance"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "scheme",
+   "h": "Control: Schedule H1",
+   "t": "These medicines need a prescription.",
+   "s": [
+    [
+     "Drishti IAS: WHO report on antibiotic resistance, 2025",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/who-s-glass-2025-report-on-amr"
+    ]
+   ]
+  },
+  {
+   "k": "scheme",
+   "h": "Control: watching",
+   "t": "ICMR tracks resistant infections in 30 big hospitals.",
+   "s": [
+    [
+     "Drishti IAS: WHO report on antibiotic resistance, 2025",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/who-s-glass-2025-report-on-amr"
+    ]
+   ]
+  },
+  {
+   "k": "scheme",
+   "h": "Control: second national plan, 2025-29",
+   "t": "Covers people, animals and the environment together.",
+   "s": [
+    [
+     "Drishti IAS: Battle against AMR",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-battle-against-antimicrobial-resistance"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Kerala leads",
+   "t": "First State with its own plan (2018), and committees in all 191 blocks.",
+   "s": [
+    [
+     "Drishti IAS: Operation AMRITH, Kerala",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/operation-amrith"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Critical gap: poor access",
+   "t": "Strict rules can hurt villages where no doctor is near, so sale rules need more doctors too (our reading).",
+   "s": [
+    [
+     "Drishti IAS: Battle against AMR",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-battle-against-antimicrobial-resistance"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Blue cover for antibiotics",
+   "t": "Sell them in a marked pack, so buyers know they need a prescription (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: Operation AMRITH, Kerala",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/operation-amrith"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Test before a strong drug",
+   "t": "Give each district hospital a lab to find the right antibiotic (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: WHO report on antibiotic resistance, 2025",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/who-s-glass-2025-report-on-amr"
+    ]
+   ]
+  }
  ]
 }

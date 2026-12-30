@@ -4869,5 +4869,141 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2015-gs3-12": [
+  {
+   "k": "data",
+   "h": "Area: sewers",
+   "t": "377 people died cleaning sewers and septic tanks in 2019-23. The Bandicoot robot can do this work.",
+   "s": [
+    [
+     "Drishti IAS: Ending manual scavenging",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/eradicating-manual-scavenging"
+    ],
+    [
+     "Drishti IAS: Manual scavenging and the Supreme Court",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/manual-scavenging-in-india-3"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "judgement",
+   "h": "Why it must stop: Balram Singh, 2023",
+   "t": "The Supreme Court ordered an end to manual scavenging and 30 lakh rupees for a death.",
+   "s": [
+    [
+     "Drishti IAS: Ending manual scavenging",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/eradicating-manual-scavenging"
+    ],
+    [
+     "Drishti IAS: Manual scavenging and the Supreme Court",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/manual-scavenging-in-india-3"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Area: mines, fire and nuclear plants",
+   "t": "Robots can go where heat, gas or radiation can kill (our example).",
+   "s": [
+    [
+     "Drishti IAS: Ending manual scavenging",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/eradicating-manual-scavenging"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Area: war and rescue",
+   "t": "They can search for bombs, or for people under fallen buildings (our example).",
+   "s": [
+    [
+     "Drishti IAS: Manual scavenging and the Supreme Court",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/manual-scavenging-in-india-3"
+    ]
+   ]
+  },
+  {
+   "k": "scheme",
+   "h": "Research: one funding body",
+   "t": "The Anusandhan National Research Foundation plans about 50,000 crore rupees for 2023-28.",
+   "s": [
+    [
+     "Drishti IAS: R&D ecosystem, Sept 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-r-d-ecosystem"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "scheme",
+   "h": "Research: hub and spoke",
+   "t": "Its PAIR programme joins strong institutes with newer universities.",
+   "s": [
+    [
+     "Drishti IAS: R&D ecosystem, Sept 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-r-d-ecosystem"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "scheme",
+   "h": "Research: private money",
+   "t": "A fund of 1 lakh crore rupees gives long-term loans for new technology.",
+   "s": [
+    [
+     "Drishti IAS: R&D ecosystem, Sept 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-r-d-ecosystem"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "scheme",
+   "h": "Research: free journals",
+   "t": "One Nation One Subscription opens over 13,000 journals to 1.8 crore students and teachers.",
+   "s": [
+    [
+     "Drishti IAS: R&D ecosystem, Sept 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-r-d-ecosystem"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Gap",
+   "t": "India spends 0.84% of GDP on research.",
+   "s": [
+    [
+     "Drishti IAS: Science departments review 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/department-of-science-and-technology-dst-and-the-dsir-year-end-review-2026"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Machine to the worker",
+   "t": "Give sewer robots on easy loans to the same workers, so they keep the job (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: Ending manual scavenging",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/eradicating-manual-scavenging"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Prize for a solved problem",
+   "t": "Pay institutes for a working robot, not only for a paper (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: R&D ecosystem, Sept 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-r-d-ecosystem"
+    ]
+   ]
+  }
  ]
 }

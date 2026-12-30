@@ -2765,5 +2765,327 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2012-gs2-01d": [
+  {
+   "k": "data",
+   "h": "The need",
+   "t": "More people must be fed from the same land and less water by 2050.",
+   "s": [
+    [
+     "Drishti IAS: GM crops, Oct 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/gm-crops-and-indias-agricultural-future"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Genomics: find useful genes",
+   "t": "Reading a plant’s genes shows which one gives more grain or fights drought.",
+   "s": [
+    [
+     "Drishti IAS: Genome-edited crops",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-policy-shift-toward-genome-edited-crops"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "More food",
+   "t": "Edited Samba Mahsuri rice gives about 19% more.",
+   "s": [
+    [
+     "Drishti IAS: Genome-edited crops",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-policy-shift-toward-genome-edited-crops"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Hard land",
+   "t": "Pusa DST Rice 1 gives 30.4% more in salty coastal soil.",
+   "s": [
+    [
+     "Drishti IAS: Genome-edited rice",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/genome-edited-rice-varieties"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Environment: less nitrogen and water",
+   "t": "Kamala rice uses nitrogen better and ripens 15 to 20 days early.",
+   "s": [
+    [
+     "Drishti IAS: Genome-edited rice",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/genome-edited-rice-varieties"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Environment: less poison",
+   "t": "GM crops cut pesticide use by about 37% in world studies.",
+   "s": [
+    [
+     "Drishti IAS: GM crops, Oct 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/gm-crops-and-indias-agricultural-future"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Faster work",
+   "t": "Gene editing can change a crop in one generation.",
+   "s": [
+    [
+     "Drishti IAS: Genome-edited crops",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-policy-shift-toward-genome-edited-crops"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Not enough alone",
+   "t": "Hunger is also about income and access. Seeds alone cannot end it (our reading).",
+   "s": [
+    [
+     "Drishti IAS: GM crops, Oct 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/gm-crops-and-indias-agricultural-future"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Risk: control of seeds",
+   "t": "Patents may put seeds in a few hands, so public research matters (our reading).",
+   "s": [
+    [
+     "Drishti IAS: National Biofoundry Network",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-biofoundry-network-and-bioeconomy"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Read our old seeds",
+   "t": "Map the genes of traditional rice, millets and pulses in the gene bank (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: WIPO treaty on traditional knowledge",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/wipo-treaty-protecting-genetic-resources-and-traditional-knowledge"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Share the gain",
+   "t": "Pay communities whose seeds are used, as the 2001 plant variety law says.",
+   "s": [
+    [
+     "Drishti IAS: WIPO treaty on traditional knowledge",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/wipo-treaty-protecting-genetic-resources-and-traditional-knowledge"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2012-gs2-03a": [
+  {
+   "k": "data",
+   "h": "Then and now",
+   "t": "Commercial surrogacy is now banned. It can bring 10 years in jail and a fine of 10 lakh rupees.",
+   "s": [
+    [
+     "Drishti IAS: Surrogacy law",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/surrogacy-law"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Biological: whose child",
+   "t": "The law wants a genetic link with the parents. Donor eggs or sperm need a medical board’s note.",
+   "s": [
+    [
+     "Drishti IAS: Surrogacy law, rights and limits",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/surrogacy-law-in-india-rights-limitations"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Biological: mother’s health",
+   "t": "She may be a surrogate only once, at 25 to 35 years, with a child of her own.",
+   "s": [
+    [
+     "Drishti IAS: Surrogacy law, rights and limits",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/surrogacy-law-in-india-rights-limitations"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Legal: who can ask",
+   "t": "A married couple, or a widow or divorced woman of 35 to 45.",
+   "s": [
+    [
+     "Drishti IAS: Surrogacy law",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/surrogacy-law"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Legal: second child",
+   "t": "The Supreme Court is looking at the ban on surrogacy for a second child.",
+   "s": [
+    [
+     "Drishti IAS: Surrogacy law, rights and limits",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/surrogacy-law-in-india-rights-limitations"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Ethical: use of poor women",
+   "t": "Payment can push them into it.",
+   "s": [
+    [
+     "Drishti IAS: Surrogacy law, rights and limits",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/surrogacy-law-in-india-rights-limitations"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Ethical: other side",
+   "t": "A full ban gives women’s labour no value and limits their choice.",
+   "s": [
+    [
+     "Drishti IAS: Surrogacy law",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/surrogacy-law"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Ethical: left out",
+   "t": "Single unmarried women, live-in and same-sex couples cannot use it (our reading of the law).",
+   "s": [
+    [
+     "Drishti IAS: Surrogacy law",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/surrogacy-law"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Lifelong care for the surrogate",
+   "t": "Extend insurance beyond the birth, and fund mental health care (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: Surrogacy law, rights and limits",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/surrogacy-law-in-india-rights-limitations"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Child first",
+   "t": "Give legal parents from birth, so no child is left without a country or family (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: Surrogacy law, rights and limits",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/surrogacy-law-in-india-rights-limitations"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2012-gs2-04c": [
+  {
+   "k": "data",
+   "h": "Ideal candidates",
+   "t": "Girls of 9 to 14, before any contact with the virus. India gives it at 14.",
+   "s": [
+    [
+     "Drishti IAS: One crore HPV vaccinations",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-achieves-1-crore-hpv-vaccination-milestone"
+    ],
+    [
+     "Drishti IAS: HPV vaccination drive, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-hpv-vaccination-drive"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Benefit: prevents cancer",
+   "t": "It is 93 to 100% effective against cervical cancer from the covered types.",
+   "s": [
+    [
+     "Drishti IAS: HPV vaccination drive, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-hpv-vaccination-drive"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Why it matters",
+   "t": "Nearly 80,000 new cases and over 42,000 deaths a year in India.",
+   "s": [
+    [
+     "Drishti IAS: HPV vaccination drive, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-hpv-vaccination-drive"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Limit",
+   "t": "It prevents, but does not cure, an existing infection. Screening is still needed.",
+   "s": [
+    [
+     "Drishti IAS: One crore HPV vaccinations",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-achieves-1-crore-hpv-vaccination-milestone"
+    ]
+   ]
+  },
+  {
+   "k": "scheme",
+   "h": "India’s drive",
+   "t": "Free since February 2026. Over one crore doses were given in under nine months.",
+   "s": [
+    [
+     "Drishti IAS: One crore HPV vaccinations",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-achieves-1-crore-hpv-vaccination-milestone"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "India’s own vaccine",
+   "t": "Cervavac by Serum Institute covers types 6, 11, 16 and 18.",
+   "s": [
+    [
+     "Drishti IAS: One crore HPV vaccinations",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-achieves-1-crore-hpv-vaccination-milestone"
+    ]
+   ]
+  }
  ]
 }

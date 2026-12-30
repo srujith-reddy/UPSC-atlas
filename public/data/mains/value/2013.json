@@ -5623,5 +5623,115 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2013-gs3-14": [
+  {
+   "k": "data",
+   "h": "Meaning",
+   "t": "Two or more medicines in one tablet in fixed amounts.",
+   "s": [
+    [
+     "Drishti IAS: Fixed-dose combinations",
+     "https://www.drishtiias.com/mains-practice-question/question-265"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Merit: easy to follow",
+   "t": "One pill in place of many, so patients of TB or HIV do not miss a dose (our example).",
+   "s": [
+    [
+     "Drishti IAS: Fixed-dose combinations",
+     "https://www.drishtiias.com/mains-practice-question/question-265"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Merit: medicines help each other",
+   "t": "Some pairs work better together and slow resistance (our point).",
+   "s": [
+    [
+     "Drishti IAS: Fixed-dose combinations",
+     "https://www.drishtiias.com/mains-practice-question/question-265"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Demerit: no reason to mix",
+   "t": "India had over 6,000 such products. Some have five or more ingredients.",
+   "s": [
+    [
+     "Drishti IAS: Fixed-dose combinations",
+     "https://www.drishtiias.com/mains-practice-question/question-265"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Demerit: dose cannot be changed",
+   "t": "The doctor cannot raise one medicine and lower the other (our point).",
+   "s": [
+    [
+     "Drishti IAS: Fixed-dose combinations",
+     "https://www.drishtiias.com/mains-practice-question/question-265"
+    ]
+   ]
+  },
+  {
+   "k": "committee",
+   "h": "Kokate Committee",
+   "t": "It checked unapproved combinations for safety and use.",
+   "s": [
+    [
+     "Drishti IAS: Fixed-dose combinations",
+     "https://www.drishtiias.com/mains-practice-question/question-265"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Action",
+   "t": "344 were banned in 2016, 328 in 2018 and 156 in August 2024.",
+   "s": [
+    [
+     "Drishti IAS: 328 fixed-dose drugs banned",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/328-fixed-dose-combinations-drugs-banned-by-government"
+    ],
+    [
+     "Drishti IAS: Battle against AMR",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-battle-against-antimicrobial-resistance"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "judgement",
+   "h": "Supreme Court, December 2017",
+   "t": "It sent the ban to the Drugs Technical Advisory Board, which found no medical reason for 328.",
+   "s": [
+    [
+     "Drishti IAS: 328 fixed-dose drugs banned",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/328-fixed-dose-combinations-drugs-banned-by-government"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "One national licence",
+   "t": "Let only the central regulator allow a new combination, not each State (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: Fixed-dose combinations",
+     "https://www.drishtiias.com/mains-practice-question/question-265"
+    ]
+   ]
+  }
  ]
 }

@@ -4263,5 +4263,126 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2021-gs3-15": [
+  {
+   "k": "data",
+   "h": "Achievement: vaccines",
+   "t": "ZyCoV-D, the first DNA vaccine for COVID-19, and Cervavac for cervical cancer.",
+   "s": [
+    [
+     "Drishti IAS: Global biotechnology hub",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-as-a-global-biotechnology-hub"
+    ],
+    [
+     "Drishti IAS: One crore HPV vaccinations",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-achieves-1-crore-hpv-vaccination-milestone"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Achievement: cancer care",
+   "t": "NexCAR19 (2023) is India’s first own CAR-T therapy.",
+   "s": [
+    [
+     "Drishti IAS: India’s first CAR-T therapy",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-s-first-car-t-cell-therapy-approved"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Achievement: crops",
+   "t": "Kamala and Pusa DST Rice 1 are the first genome-edited rice types.",
+   "s": [
+    [
+     "Drishti IAS: Genome-edited rice",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/genome-edited-rice-varieties"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Achievement: gene data",
+   "t": "GenomeIndia read the full genes of 10,000 people.",
+   "s": [
+    [
+     "Drishti IAS: Department of Biotechnology review 2025",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/year-end-review-2025-department-of-biotechnology"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "For the poor: health",
+   "t": "Free HPV vaccine reached over one crore girls in 2026.",
+   "s": [
+    [
+     "Drishti IAS: One crore HPV vaccinations",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-achieves-1-crore-hpv-vaccination-milestone"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "For the poor: farms",
+   "t": "Pusa DST Rice 1 gives up to 30.4% more in salty coastal land.",
+   "s": [
+    [
+     "Drishti IAS: Genome-edited rice",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/genome-edited-rice-varieties"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "For the poor: farm income",
+   "t": "Rice straw and maize now fetch money as ethanol raw material.",
+   "s": [
+    [
+     "Drishti IAS: Ethanol strategy, April 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-ethanol-strategy"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Limit",
+   "t": "Medicines from biotechnology still cost a lot, and field jobs need training (our reading).",
+   "s": [
+    [
+     "Drishti IAS: India’s bioeconomy",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/unlocking-indias-bioeconomy-potential"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Price tied to public money",
+   "t": "If public funds paid for a therapy, fix a low price for public hospitals (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: India’s first CAR-T therapy",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-s-first-car-t-cell-therapy-approved"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Village biotech units",
+   "t": "Train self-help groups in tissue-culture plants and bio-fertiliser (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: National Biofoundry Network",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-biofoundry-network-and-bioeconomy"
+    ]
+   ]
+  }
  ]
 }
