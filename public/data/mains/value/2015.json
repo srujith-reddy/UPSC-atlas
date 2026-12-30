@@ -3545,5 +3545,610 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2015-gs3-01": [
+  {
+   "k": "data",
+   "h": "Agree: weak link",
+   "t": "GDP grew 7.4% in 2025-26, while the job market moved unevenly.",
+   "s": [
+    [
+     "Drishti IAS: Growth and jobs, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/bridging-the-gap-between-growth-and-employment-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Agree: the wrong sectors",
+   "t": "43% of workers are still in farming, and factories employ only 12.1%.",
+   "s": [
+    [
+     "Drishti IAS: Labour Force Survey 2025",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/periodic-labour-force-survey-2025"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Agree: educated youth",
+   "t": "Graduates were 67% of unemployed youth in 2023, up from 32% in 2004.",
+   "s": [
+    [
+     "Drishti IAS: The middle-income trap",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-growth-challenge-the-middle-income-trap"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Agree: PLI",
+   "t": "It met 64% of its output goal but 28% of its jobs goal by March 2026.",
+   "s": [
+    [
+     "Drishti IAS: NITI Aayog on PLI, Nov 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/niti-aayog-report-on-impact-assessment-of-pli-schemes"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Disagree: more people work",
+   "t": "61.6 crore people work, and factory jobs rose from 1.96 to 2.10 crore in 2024-25.",
+   "s": [
+    [
+     "Drishti IAS: Labour Force Survey 2025",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/periodic-labour-force-survey-2025"
+    ],
+    [
+     "Drishti IAS: India’s manufacturing, Nov 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-manufacturing-sector"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "A better name",
+   "t": "“Poor-job growth”: 56.2% are self-employed, often as unpaid helpers.",
+   "s": [
+    [
+     "Drishti IAS: India’s jobs scene, July 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/evaluating-indias-employment-scenario"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Back labour-heavy goods",
+   "t": "Lower fibre prices and larger plants for clothes, shoes and food.",
+   "s": [
+    [
+     "Drishti IAS: India’s textile industry",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-s-textile-industry"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Make hiring cheaper",
+   "t": "Pay part of the first year’s provident fund for new workers in small firms.",
+   "s": [
+    [
+     "Drishti IAS: Growth and jobs, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/bridging-the-gap-between-growth-and-employment-in-india"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Jobs in towns",
+   "t": "Small-town works in water, waste and green cover (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: Growth and jobs, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/bridging-the-gap-between-growth-and-employment-in-india"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2015-gs3-08": [
+  {
+   "k": "data",
+   "h": "Make in India today",
+   "t": "Manufacturing is 16 to 17% of GDP. The goal was 25%.",
+   "s": [
+    [
+     "Drishti IAS: India’s manufacturing pivot, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-manufacturing-pivot"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Why skills decide",
+   "t": "Only 4.9% of youth have formal vocational training.",
+   "s": [
+    [
+     "Drishti IAS: India’s manufacturing, Nov 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-manufacturing-sector"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Skill India’s weak spot",
+   "t": "Only 48% of ITI seats are filled.",
+   "s": [
+    [
+     "Drishti IAS: The middle-income trap",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-growth-challenge-the-middle-income-trap"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Why labour reform matters",
+   "t": "The limit for free retrenchment moved from 100 to 300 workers, so that firms can grow.",
+   "s": [
+    [
+     "Drishti IAS: Labour codes in force, 2025",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/implementing-labour-reforms-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "But reform cuts both ways",
+   "t": "Ten trade unions said that it weakens protection.",
+   "s": [
+    [
+     "Drishti IAS: Labour codes in force, 2025",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/implementing-labour-reforms-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Not enough by themselves",
+   "t": "Credit, power and freight also matter. Small firms face a 30 lakh crore credit gap.",
+   "s": [
+    [
+     "Drishti IAS: India’s manufacturing, Nov 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-manufacturing-sector"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Where it worked",
+   "t": "Phone factories trained women on the job. They are 70% of the workers there.",
+   "s": [
+    [
+     "Drishti IAS: Semicon 2.0",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/cabinet-approves-semicon-20"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Training inside factories",
+   "t": "Pay firms per trained worker who stays a year.",
+   "s": [
+    [
+     "Drishti IAS: The middle-income trap",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-growth-challenge-the-middle-income-trap"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Security with flexibility",
+   "t": "Easier exit only with a working re-skilling fund and unemployment cover.",
+   "s": [
+    [
+     "Drishti IAS: Labour codes in force, 2025",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/implementing-labour-reforms-in-india"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2015-gs3-10": [
+  {
+   "k": "data",
+   "h": "Role",
+   "t": "Over 270 working zones, 28 lakh jobs, and over one-third of goods exports in recent years.",
+   "s": [
+    [
+     "Drishti IAS: Recalibrating SEZs, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/recalibrating-sezs-for-viksit-bharat-2047"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Tax issue: benefits ended",
+   "t": "The 15% tax for new factories anywhere (2019) took away the SEZ’s edge.",
+   "s": [
+    [
+     "Drishti IAS: Recalibrating SEZs, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/recalibrating-sezs-for-viksit-bharat-2047"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Tax issue: home market",
+   "t": "Sales inside India pay full customs duty, while ASEAN goods may enter free.",
+   "s": [
+    [
+     "Drishti IAS: Recalibrating SEZs, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/recalibrating-sezs-for-viksit-bharat-2047"
+    ],
+    [
+     "Drishti IAS: Reforming SEZs",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/reforming-special-economic-zones-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Law issue",
+   "t": "A new law (DESH Bill, 2022) to replace the 2005 Act is still pending.",
+   "s": [
+    [
+     "Drishti IAS: Reforming SEZs",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/reforming-special-economic-zones-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Administration issue: land misuse",
+   "t": "CAG found 5,402 hectares (14%) taken out and used for other business.",
+   "s": [
+    [
+     "Drishti IAS: Recalibrating SEZs, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/recalibrating-sezs-for-viksit-bharat-2047"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Idle zones",
+   "t": "Over 60% of notified zones were not working.",
+   "s": [
+    [
+     "Drishti IAS: Reforming SEZs",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/reforming-special-economic-zones-in-india"
+    ]
+   ]
+  },
+  {
+   "k": "committee",
+   "h": "Baba Kalyani Committee, 2018",
+   "t": "Rename them Employment and Economic Enclaves, with separate rules for factories and services.",
+   "s": [
+    [
+     "Drishti IAS: Reforming SEZs",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/reforming-special-economic-zones-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Recent repair",
+   "t": "Land need for chip units was cut from 50 to 10 hectares in 2025.",
+   "s": [
+    [
+     "Drishti IAS: Reforming SEZs",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/reforming-special-economic-zones-in-india"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Let them sell at home",
+   "t": "Charge duty only on imported inputs, and not on the whole product.",
+   "s": [
+    [
+     "Drishti IAS: Recalibrating SEZs, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/recalibrating-sezs-for-viksit-bharat-2047"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Easy exit",
+   "t": "Return idle land to the State in a fixed time for other factories.",
+   "s": [
+    [
+     "Drishti IAS: Reforming SEZs",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/reforming-special-economic-zones-in-india"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Judge by jobs and exports",
+   "t": "Give benefits for new jobs and technology, and not for location.",
+   "s": [
+    [
+     "Drishti IAS: Reforming SEZs",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/reforming-special-economic-zones-in-india"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2015-gs3-07": [
+  {
+   "k": "data",
+   "h": "The problem",
+   "t": "India is the second largest gold user. Imports were 45.54 billion dollars in 2023-24.",
+   "s": [
+    [
+     "Drishti IAS: Gold prices and imports",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/factors-shaping-global-gold-prices"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Merit: idle gold gets used",
+   "t": "Families earn interest, and jewellers borrow gold at home, so imports fall.",
+   "s": [
+    [
+     "Drishti IAS: Gold Monetisation Scheme, 2025",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/gold-monetisation-scheme-1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Merit: rupee",
+   "t": "Lower gold imports reduce the need for dollars. This was a main aim of the scheme.",
+   "s": [
+    [
+     "Drishti IAS: Gold Monetisation Scheme, 2025",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/gold-monetisation-scheme-1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Terms",
+   "t": "Interest of 2.25 to 2.5% on medium and long deposits.",
+   "s": [
+    [
+     "Drishti IAS: Gold Monetisation Scheme, 2025",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/gold-monetisation-scheme-1"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "What went wrong",
+   "t": "Only 16 tonnes came in about four years. Banks took little interest, and testing centres were hard to deal with.",
+   "s": [
+    [
+     "Drishti IAS: Gold scheme revived",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/gold-monetisation-scheme"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "The end of the main part",
+   "t": "The government stopped the medium and long-term deposits in March 2025.",
+   "s": [
+    [
+     "Drishti IAS: Gold Monetisation Scheme, 2025",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/gold-monetisation-scheme-1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Side scheme",
+   "t": "Sovereign Gold Bonds, also from 2015, gave the gold price plus 2.5% interest, without the metal. They too are stopped now.",
+   "s": [
+    [
+     "Drishti IAS: From physical to digital gold",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/shift-from-physical-to-digital-gold"
+    ],
+    [
+     "Drishti IAS: Gold Monetisation Scheme, 2025",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/gold-monetisation-scheme-1"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Start with temples and trusts",
+   "t": "They may hold about 4,000 tonnes.",
+   "s": [
+    [
+     "Drishti IAS: Gold scheme revived",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/gold-monetisation-scheme"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Trust in testing",
+   "t": "More testing centres in small towns, linked to banks.",
+   "s": [
+    [
+     "Drishti IAS: Gold scheme revived",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/gold-monetisation-scheme"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Better choices for savers",
+   "t": "Inflation-linked savings give the safety that people seek in gold (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: Gold prices and imports",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/factors-shaping-global-gold-prices"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2015-gs3-09": [
+  {
+   "k": "data",
+   "h": "The fall",
+   "t": "About 18 rupees a unit in 2010, 2.44 in 2017, and under 2 in December 2020.",
+   "s": [
+    [
+     "Drishti IAS: India’s solar growth, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-solar-growth-enters-a-new-era"
+    ],
+    [
+     "Drishti IAS: India’s solar sector",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-s-solar-sector"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Factor: cheaper panels and loans",
+   "t": "Panel prices and interest cost came down.",
+   "s": [
+    [
+     "Drishti IAS: India’s solar sector",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-s-solar-sector"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Factor: open bidding",
+   "t": "Solar Energy Corporation’s auctions brought sharp competition.",
+   "s": [
+    [
+     "Drishti IAS: India’s solar growth, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-solar-growth-enters-a-new-era"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Factor: ready parks",
+   "t": "Land and lines are given in solar parks.",
+   "s": [
+    [
+     "Drishti IAS: India’s solar growth, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-solar-growth-enters-a-new-era"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Effect on thermal: cost",
+   "t": "A new coal plant costs 8.34 crore rupees a MW, far more than solar.",
+   "s": [
+    [
+     "Drishti IAS: Coal and thermal plants",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/coal-and-thermal-power-plants-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Effect on thermal: less new building",
+   "t": "Coal capacity missed its targets by 54% a year on average, and private firms gave 7%.",
+   "s": [
+    [
+     "Drishti IAS: Coal and thermal plants",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/coal-and-thermal-power-plants-in-india"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "But coal did not collapse",
+   "t": "Plants ran at 68% in 2023-24, up from 53%, as demand grew.",
+   "s": [
+    [
+     "Drishti IAS: Coal and thermal plants",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/coal-and-thermal-power-plants-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Power firms change",
+   "t": "NTPC plans 60 GW of renewables by 2032.",
+   "s": [
+    [
+     "Drishti IAS: Coal transition",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/navigating-the-coal-transition-for-energy-security"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Related industry",
+   "t": "Coal gives 49% of rail freight income, so its fall will hurt the railways too.",
+   "s": [
+    [
+     "Drishti IAS: Coal transition",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/navigating-the-coal-transition-for-energy-security"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "New job for coal plants",
+   "t": "Pay them to start and stop fast in the evening, when the sun is down.",
+   "s": [
+    [
+     "Drishti IAS: Grid bottlenecks, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/grid-bottlenecks-in-indias-renewable-energy-expansion"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Reuse old sites",
+   "t": "Put solar and batteries on the land and lines of closed plants.",
+   "s": [
+    [
+     "Drishti IAS: Coal transition",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/navigating-the-coal-transition-for-energy-security"
+    ]
+   ]
+  }
  ]
 }
