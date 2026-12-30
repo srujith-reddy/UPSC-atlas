@@ -226,7 +226,7 @@ export default function CsatLesson() {
             // a Hindi passage is used on the sheet only when every phrase to underline is known in it
             const hiPassage = own && hindiPassage(q.passage)
             const sheet = hiPassage && lesson.dict ? onHindi(x.paper, lesson.dict, hiPassage) : x.paper
-            const ready = hiPassage && sheet.every((b) => !('mark' in b) || b.mark)
+            const ready = hiPassage && sheet.every((b) => typeof b === 'string' || !('mark' in b) || b.mark)
             const { stem, options, table } = own ? { table: q.table, ...own } : q
             return (
               <article key={x.id} id={`pyq-${k + 1}`} className="cs-l__q">
