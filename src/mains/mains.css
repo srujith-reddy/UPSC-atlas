@@ -103,10 +103,6 @@
 .va__key .va__top { margin-left: 0; }
 .va__src { color: var(--text-3); font-size: 12px; }
 .va__src a { color: var(--text-2); text-decoration: underline; text-underline-offset: 2px; }
-.va__way { margin: 2px 0; display: grid; gap: 2px; max-width: 78ch; }
-.va__way > div { display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 8px; }
-.va__way dt { color: var(--accent-2); font-size: 12.5px; line-height: 21.7px; }
-.va__way dd { margin: 0; }
 .va__kind--committee { padding: 12px; border-radius: 8px; background: color-mix(in srgb, var(--accent) 10%, var(--surface)); border: 1px solid color-mix(in srgb, var(--accent) 35%, var(--line-2)); }
 
 @media (max-width: 640px) {

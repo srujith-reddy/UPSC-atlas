@@ -153,11 +153,8 @@
   },
   {
    "k": "way",
-   "h": "Issue the binding accessibility rules, then refuse certificates",
-   "who": "Ministry of Social Justice (the rules); municipal bodies (building approvals)",
-   "how": "Notify non-negotiable standards under Section 40 of the RPwD Act. Under Section 44, refuse the completion certificate to any building that fails them.",
-   "by": "January 2027, the Supreme Court’s six-month deadline. After notification, old public buildings get five years (Section 45) and service providers two (Section 46).",
-   "model": "US Access Board: an independent body that writes accessibility standards. Most of its 13 public members must be persons with disabilities.",
+   "h": "Binding accessibility rules",
+   "t": "Notify them by the Supreme Court’s January 2027 deadline, and refuse completion certificates to buildings that fail (Section 44, RPwD Act).",
    "s": [
     [
      "RPwD Act, 2016",
@@ -176,10 +173,7 @@
   {
    "k": "way",
    "h": "Count all 21 disabilities",
-   "who": "Registrar General of India, with the disability department",
-   "how": "Census 2027 uses nine broad categories. Give enumerators a guide that places each of the 21 legal disabilities in them, then match the results with the disability ID (UDID) to find those left out.",
-   "by": "Before the main population count in February 2027",
-   "model": "Parliamentary Committee on Social Justice, 26th report (December 2026): use the Census, ASHA workers and UDID together.",
+   "t": "Map each one to the nine Census 2027 categories, and match the results with the disability ID (UDID).",
    "s": [
     [
      "Odisha Today, 20 Aug 2026",
@@ -193,11 +187,8 @@
   },
   {
    "k": "way",
-   "h": "Give the State Commissioner real use",
-   "who": "State governments and State Commissioners for Persons with Disabilities",
-   "how": "Appoint full-time Commissioners (Section 79). Publish each recommendation with the department’s reply, which Section 81 already requires. Do the social audit of schemes under Section 48.",
-   "by": "Reply within three months of each recommendation (Section 81)",
-   "model": "Rajive Raturi order, July 2026: no Commissioner may hold the post as an additional charge.",
+   "h": "Full-time State Commissioners",
+   "t": "Appoint them without additional charge, and publish each department’s reply to their advice within three months (Section 81).",
    "s": [
     [
      "RPwD Act, 2016",
@@ -353,11 +344,8 @@
   },
   {
    "k": "way",
-   "h": "Take defection cases away from the Speaker",
-   "who": "Parliament",
-   "how": "Amend paragraph 6 of the Tenth Schedule: the President (for MPs) or the Governor (for MLAs) decides, bound by the Election Commission’s opinion.",
-   "by": "Write a three-month limit into the Schedule, as Keisham (2020) held",
-   "model": "Law Commission 255th report (2015). Pakistan’s Article 63A goes further: its Election Commission must decide within 30 days.",
+   "h": "Shift defection cases",
+   "t": "Let the President or Governor decide on the Election Commission’s advice, within three months (Law Commission, 255th report).",
    "s": [
     [
      "Law Commission 255th report, recommendation",
@@ -375,11 +363,8 @@
   },
   {
    "k": "way",
-   "h": "Cut the number of cases",
-   "who": "Parliament",
-   "how": "Amend paragraph 2(1)(b) so that defying the whip costs the seat only in confidence and no-confidence motions, money bills and the motion of thanks.",
-   "by": "In the same amendment",
-   "model": "Dinesh Goswami Committee, 1990",
+   "h": "Limit the whip",
+   "t": "Disqualify only for votes on confidence motions, money bills and the motion of thanks (Dinesh Goswami Committee).",
    "s": [
     [
      "PRS note on the anti-defection law",
@@ -389,11 +374,8 @@
   },
   {
    "k": "way",
-   "h": "Free the Speaker from the party",
-   "who": "All parties, through a resolution of the All India Presiding Officers’ Conference",
-   "how": "The Speaker resigns from the party on election, which paragraph 5 of the Tenth Schedule already protects. In return, parties do not contest the Speaker’s seat.",
-   "by": "From the election of the next Speaker",
-   "model": "UK “Speaker seeking re-election”. In India, N. Sanjiva Reddy resigned from his party in 1967.",
+   "h": "Speaker leaves the party",
+   "t": "Resign on election, as paragraph 5 of the Tenth Schedule allows, and parties do not contest the seat (UK model).",
    "s": [
     [
      "The Federal, 2026",
@@ -407,11 +389,8 @@
   },
   {
    "k": "way",
-   "h": "Elect the Deputy Speaker on time",
-   "who": "Parliament and the Lok Sabha",
-   "how": "Replace “as soon as may be” in Article 93 with a fixed limit, and by convention offer the post to the Opposition.",
-   "by": "For example, within 60 days of electing the Speaker (our suggestion)",
-   "model": "UK House of Commons: two of the Deputy Speakers come from the side opposite to the Speaker’s.",
+   "h": "Deadline for the Deputy Speaker",
+   "t": "Replace “as soon as may be” in Article 93 with a fixed limit, such as 60 days (our suggestion).",
    "s": [
     [
      "PRS, functioning of the 17th Lok Sabha",
@@ -577,11 +556,8 @@
   },
   {
    "k": "way",
-   "h": "Refuse mixed waste, ward by ward",
-   "who": "Municipal Corporation of Delhi, with ward councillors as lead facilitators",
-   "how": "Collection vehicles take only separated waste, and repeat offenders are fined under the bye-laws. Start with bulk generators and then move ward by ward.",
-   "by": "January 2027, Delhi’s own target for full segregation (59% in the MCD area now)",
-   "model": "Indore: vehicles stopped accepting mixed waste, and segregation reached 100% of households.",
+   "h": "No pickup of mixed waste",
+   "t": "Delhi can start with bulk generators, then go ward by ward (Indore model).",
    "s": [
     [
      "Tribune on the Delhi Economic Survey, 23 Mar 2026",
@@ -599,11 +575,8 @@
   },
   {
    "k": "way",
-   "h": "Make households pay by quantity",
-   "who": "Urban local bodies, through bye-laws under Rule 5 of the 2026 Rules",
-   "how": "Replace the flat user fee with a fee on mixed waste only: priced bags for mixed waste, free collection of separated waste.",
-   "by": "One-year pilot in a few zones, then the whole city",
-   "model": "South Korea’s volume-based fee (1995): total waste fell 27% and recyclables rose 35% in the first year.",
+   "h": "Pay-by-quantity waste fee",
+   "t": "Priced bags for mixed waste, free pickup of separated waste (South Korea, 1995: waste fell 27% in a year).",
    "s": [
     [
      "SWM Rules 2026, gazette text",
@@ -617,11 +590,8 @@
   },
   {
    "k": "way",
-   "h": "Charge the landfill fee and ring-fence it",
-   "who": "State urban departments set the fee; local bodies collect it",
-   "how": "Rule 14: the fee on unsegregated waste sent to landfill must exceed the cost of collecting and processing it, and goes into a separate account. Spend it on processing plants.",
-   "by": "Notify the rate in the next municipal budget",
-   "model": "Polluter pays: the 2026 Rules already contain this, so it needs only a State notification.",
+   "h": "Costly landfill, cheaper sorting",
+   "t": "Notify the higher landfill fee for unsegregated waste under Rule 14, and spend it on processing plants.",
    "s": [
     [
      "SWM Rules 2026, gazette text",
@@ -631,11 +601,8 @@
   },
   {
    "k": "way",
-   "h": "Close Delhi’s landfills in step with new plants",
-   "who": "Municipal Corporation of Delhi; the District Collector reviews every quarter (Rule 37)",
-   "how": "Allow fresh dumping at a site only until its replacement plant opens, and publish the tonnes dumped and cleared each quarter (Rule 15).",
-   "by": "Narela-Bawana plant (3,000 tonnes a day) by December 2027; Ghazipur (2,000) by December 2028",
-   "model": "Ambikapur, Chhattisgarh: its old dumpsite was cleared and is now a recycling centre.",
+   "h": "Closing dates for landfills",
+   "t": "End fresh dumping when each replacement plant opens: Narela-Bawana by December 2027, Ghazipur by December 2028.",
    "s": [
     [
      "Tribune on the Delhi Economic Survey, 23 Mar 2026",
@@ -648,20 +615,6 @@
     [
      "NITI Aayog, Waste-Wise Cities",
      "https://niti.gov.in/sites/default/files/2023-02/Waste-Wise-Cities.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Pay for it from grants already given",
-   "who": "Urban local bodies and State Finance Departments",
-   "how": "Half of each basic grant of the 16th Finance Commission is tied to sanitation and solid waste, or water. Use it for wet waste plants and material recovery facilities.",
-   "by": "2026-31, the award period",
-   "model": "16th Finance Commission: ₹3.56 lakh crore for urban local bodies in all.",
-   "s": [
-    [
-     "PRS summary, 16th Finance Commission",
-     "https://prsindia.org/files/policy/policy_committee_reports/16th_FC_Report_Summary.pdf"
     ]
    ]
   }
@@ -786,11 +739,8 @@
   },
   {
    "k": "way",
-   "h": "Bring back self-declaration, with a check on misuse",
-   "who": "Parliament, or the Supreme Court if it reads the law down",
-   "how": "Restore Section 4(2). Let a sworn declaration be enough for identity, and punish proven false claims for benefits instead of testing everyone medically.",
-   "by": "Before the Act is brought into force",
-   "model": "Argentina’s 2012 law. The Bais Committee (2017) also delinked identity from surgery.",
+   "h": "Restore self-declaration",
+   "t": "Bring back Section 4(2), and punish proven false claims instead of testing everyone (Argentina, 2012).",
    "s": [
     [
      "Supreme Court Observer, case page",
@@ -808,11 +758,8 @@
   },
   {
    "k": "way",
-   "h": "Protect the medical data",
-   "who": "Ministry of Social Justice, with the Health Ministry",
-   "how": "Drop the duty on hospitals to report surgeries to the District Magistrate, or allow it only with the patient’s written consent and a time limit for deletion.",
-   "by": "In the rules under the 2026 Act",
-   "model": "The Puttaswamy (2017) privacy test: legality, necessity and proportionality.",
+   "h": "Protect medical privacy",
+   "t": "Hospitals report surgeries only with the patient’s written consent.",
    "s": [
     [
      "Supreme Court Observer, case page",
@@ -822,11 +769,8 @@
   },
   {
    "k": "way",
-   "h": "Set up the missing Protection Cells and complaint officers",
-   "who": "State governments, with the Director General of Police",
-   "how": "Rule 11(5) already requires a cell in each State. Add a complaint officer in every office and school.",
-   "by": "Within three months, reported to the Supreme Court’s Asha Menon Committee",
-   "model": "Jane Kaushik (2025), which paid compensation for the State’s failure to act.",
+   "h": "Protection Cells in every State",
+   "t": "Rule 11(5) already requires them, but only 20 States and UTs had one by late 2025.",
    "s": [
     [
      "PIB, Transgender welfare",
@@ -937,11 +881,8 @@
   },
   {
    "k": "way",
-   "h": "Fix a calendar for the quota",
-   "who": "Union Law Ministry and the Delimitation Commission",
-   "how": "Notify the 107th Amendment and set up the Commission at once, with public dates for draft maps, hearings and final orders.",
-   "by": "Final orders in time for the 2029 Lok Sabha election. The last Commission took from 2002 to 2008.",
-   "model": "The 2026 Delimitation Act requires draft boundaries and public hearings.",
+   "h": "Public calendar for delimitation",
+   "t": "Fix dates for draft maps, hearings and final orders, so that the quota applies in 2029.",
    "s": [
     [
      "PIB backgrounder, 12 Dec 2026",
@@ -955,11 +896,8 @@
   },
   {
    "k": "way",
-   "h": "Cover the Houses left out",
-   "who": "Parliament",
-   "how": "Take up what the 1996 committee left for later: OBC women, the Rajya Sabha and Legislative Councils. Begin with a caste-wise count of women elected to panchayats.",
-   "by": "After the Census 2027 caste data is published",
-   "model": "Geeta Mukherjee Committee, 1996",
+   "h": "Finish the 1996 agenda",
+   "t": "Consider OBC women, the Rajya Sabha and Legislative Councils (Geeta Mukherjee Committee).",
    "s": [
     [
      "Joint Committee report, December 1996",
@@ -969,11 +907,8 @@
   },
   {
    "k": "way",
-   "h": "End proxy rule by husbands",
-   "who": "State Panchayati Raj departments, by amending their Panchayat Acts",
-   "how": "Make acting for an elected woman a ground for penalty, give the oath in the Gram Sabha, and run a helpline with a women’s watchdog committee.",
-   "by": "Before each State’s next panchayat election",
-   "model": "Sushil Kumar panel, set up in 2023 after a Supreme Court order.",
+   "h": "End “pradhan pati”",
+   "t": "Penalties for proxies, a public oath in the Gram Sabha and a helpline (Sushil Kumar panel).",
    "s": [
     [
      "Scroll, on the panel’s report",
@@ -983,11 +918,8 @@
   },
   {
    "k": "way",
-   "h": "Use panchayats as the training ground",
-   "who": "Political parties, with the National Commission for Women",
-   "how": "Give a fixed share of Assembly tickets to women who have finished a panchayat or municipal term, and publish the figures.",
-   "by": "From the State elections before 2029",
-   "model": "IPU data: chambers with legal or voluntary quotas elect more women (30.9% against 23.3%).",
+   "h": "From panchayat to Assembly",
+   "t": "Parties give a share of tickets to women who have finished a panchayat term.",
    "s": [
     [
      "PIB, women in Panchayats",
@@ -1098,11 +1030,8 @@
   },
   {
    "k": "way",
-   "h": "No deletion without notice, reasons and a hearing",
-   "who": "Election Commission, by amending the Registration of Electors Rules, 1960, with the Law Ministry",
-   "how": "Publish every proposed deletion by booth with the reason, and send notice to the voter. Keep the name on the roll until the officer passes a written order.",
-   "by": "Before the next phase of revision",
-   "model": "Lal Babu Hussein (1995). In the Bihar case, the Supreme Court ordered the omitted names to be published with reasons.",
+   "h": "No deletion without a hearing",
+   "t": "Publish names with reasons, and keep them on the roll until a written order (Lal Babu Hussein, 1995).",
    "s": [
     [
      "Supreme Court judgment, 1995",
@@ -1116,11 +1045,8 @@
   },
   {
    "k": "way",
-   "h": "Decide appeals before polling",
-   "who": "High Courts and the Election Commission",
-   "how": "Set up enough tribunals to finish each appeal within a fixed number of days. If the appeal is still pending, let the person cast a provisional vote.",
-   "by": "All appeals decided before the last date for nominations",
-   "model": "West Bengal’s tribunals of former judges, but with a time limit and more benches.",
+   "h": "Appeals decided before polling",
+   "t": "More tribunals with a time limit. West Bengal had decided only about 2% of appeals by August 2026.",
    "s": [
     [
      "Internet Freedom Foundation, 1 Oct 2026",
@@ -1130,11 +1056,8 @@
   },
   {
    "k": "way",
-   "h": "Separate the voter list from the citizenship decision",
-   "who": "Union Home Ministry",
-   "how": "Refer doubtful cases to the authority under the Citizenship Act, with notice and a hearing. Restore the name automatically if citizenship is proved.",
-   "by": "Before the next election in that area, as the Supreme Court preferred",
-   "model": "ADR v. Election Commission (2026)",
+   "h": "Keep citizenship separate",
+   "t": "Send doubtful cases to the Citizenship Act authority, and restore the name if citizenship is proved.",
    "s": [
     [
      "LiveLaw, 27 May 2026",
@@ -1241,11 +1164,8 @@
   },
   {
    "k": "way",
-   "h": "Make departments act or explain",
-   "who": "Parliament, by amending Articles 338 and 338A",
-   "how": "After the 2026 judgment, only a change in the Constitution can give more power. Let recommendations in service matters bind the employer unless it gives written reasons or appeals to the High Court.",
-   "by": "Reply within three months",
-   "model": "Committee on the Welfare of SCs and STs (2019). Section 81 of the RPwD Act, 2016 already gives a three-month duty to reply.",
+   "h": "Act or explain",
+   "t": "Amend Articles 338 and 338A: departments follow the advice, or give written reasons within three months.",
    "s": [
     [
      "Supreme Court judgment, 28 Jul 2026",
@@ -1263,11 +1183,8 @@
   },
   {
    "k": "way",
-   "h": "Lay reports on time",
-   "who": "Ministries of Social Justice and Tribal Affairs, with both Houses",
-   "how": "Set a time limit for placing each report and its action-taken note in Parliament. If the limit passes, the Commission publishes the report itself.",
-   "by": "Within six months of giving it to the President (our suggestion)",
-   "model": "The Tribes Commission’s 2015-16 report took until 2019, so the fault is in the process, not the law.",
+   "h": "Time limit for reports",
+   "t": "Table them in Parliament within six months (our suggestion), or the Commission publishes them itself.",
    "s": [
     [
      "Summary of a Hindu report, April 2025",
@@ -1277,11 +1194,8 @@
   },
   {
    "k": "way",
-   "h": "Fill posts and free the budget",
-   "who": "Department of Personnel and the Finance Ministry",
-   "how": "Start selection six months before a member’s term ends. Give each Commission its own Demand for Grants and one-third of members with legal experience.",
-   "by": "Vacancies filled within three months, as the 2019 report asked",
-   "model": "Committee on the Welfare of SCs and STs, 30th report",
+   "h": "Fill posts, separate budget",
+   "t": "Fill vacancies within three months, and keep one-third of members with legal experience (Parliamentary Committee, 2019).",
    "s": [
     [
      "Committee report, 12 Feb 2019",
@@ -1295,11 +1209,8 @@
   },
   {
    "k": "way",
-   "h": "Publish results, not only disposals",
-   "who": "The two Commissions",
-   "how": "Show each complaint on the online portal as relief given, rejected or pending, by State and department. Use this to call the worst departments for a hearing.",
-   "by": "Every quarter",
-   "model": "The 2019 committee also asked for a national portal of Atrocities Act cases and their results.",
+   "h": "Publish results, not disposals",
+   "t": "Show on the portal how many complainants got relief, by department.",
    "s": [
     [
      "The Dalit Project, 29 Oct 2026",
