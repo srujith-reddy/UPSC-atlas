@@ -977,5 +977,400 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2015-gs1-10": [
+  {
+   "k": "data",
+   "h": "The figures",
+   "t": "Census 2011: 990 women per 1,000 men among Scheduled Tribes, 945 among Scheduled Castes and 943 for all India.",
+   "s": [
+    [
+     "Edukemy on the 2015 question",
+     "https://edukemy.com/blog/?p=25109"
+    ],
+    [
+     "Down To Earth on Census 2011",
+     "https://www.downtoearth.org.in/environment/child-sex-ratio-worsening-faster-among-sts-census-report-42629"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Among children too",
+   "t": "Tribal children: 957 girls per 1,000 boys. All India: 919.",
+   "s": [
+    [
+     "Down To Earth on Census 2011",
+     "https://www.downtoearth.org.in/environment/child-sex-ratio-worsening-faster-among-sts-census-report-42629"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Reason: women’s work counts",
+   "t": "Tribal women do much of the farming and forest collection, so a daughter is an earner and not a burden.",
+   "s": [
+    [
+     "Edukemy on the 2015 question",
+     "https://edukemy.com/blog/?p=25109"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Reason: bride price",
+   "t": "In many tribes the groom’s family pays the bride’s family. Among many other groups, the bride’s side pays dowry.",
+   "s": [
+    [
+     "Edukemy on the 2015 question",
+     "https://edukemy.com/blog/?p=25109"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Reason for lower Scheduled Caste ratio: copying",
+   "t": "Some Scheduled Castes copy higher-caste customs to raise their status, and take on son preference and early marriage too.",
+   "s": [
+    [
+     "Edukemy on the 2015 question",
+     "https://edukemy.com/blog/?p=25109"
+    ],
+    [
+     "Wikipedia: Sanskritisation",
+     "https://en.wikipedia.org/wiki/Sanskritisation"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Reason: less use of scans",
+   "t": "Only 57% of the poorest women had an ultrasound, against 92% of the richest. Remote tribes use sex tests less.",
+   "s": [
+    [
+     "Pew Research Center, 2022",
+     "https://www.pewresearch.org/religion/2022/08/23/changes-in-son-preference-ultrasound-use-and-fertility/"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Warning: the gap is closing",
+   "t": "The tribal child ratio fell from 973 (2001) to 957 (2011), faster than the fall for India (927 to 919).",
+   "s": [
+    [
+     "Down To Earth on Census 2011",
+     "https://www.downtoearth.org.in/environment/child-sex-ratio-worsening-faster-among-sts-census-report-42629"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Not a full picture of equality",
+   "t": "Tribal women are left out of the equal inheritance rule of the Hindu Succession Act.",
+   "s": [
+    [
+     "Drishti on the Hindu Succession Act and tribes",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/exclusion-of-st-women-from-hindu-succession-act"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Stop the fall early",
+   "t": "Watch births and scan centres in tribal districts where new clinics have come up.",
+   "s": [
+    [
+     "Down To Earth on Census 2011",
+     "https://www.downtoearth.org.in/environment/child-sex-ratio-worsening-faster-among-sts-census-report-42629"
+    ],
+    [
+     "Drishti on the PC&PNDT Act",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/pc-pndt-act-in-the-digital-age"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Equal property for tribal women",
+   "t": "Extend inheritance rights with the consent of the communities.",
+   "s": [
+    [
+     "Drishti on the Hindu Succession Act and tribes",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/exclusion-of-st-women-from-hindu-succession-act"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2015-gs1-08": [
+  {
+   "k": "data",
+   "h": "Language: first in importance",
+   "t": "121 languages are recorded and 22 are in the Constitution. Languages decided the map of States in 1956.",
+   "s": [
+    [
+     "BharatNotes on diversity",
+     "https://bharatnotes.com/subjects/society/indian-society/diversity-of-india/"
+    ],
+    [
+     "GKToday on linguistic States",
+     "https://www.gktoday.in/linguistic-reorganisation-of-states/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Language as unity",
+   "t": "India has no national language. This choice kept the south inside the Union without fear.",
+   "s": [
+    [
+     "Vajiram on linguistic secularism",
+     "https://vajiramandravi.com/current-affairs/indias-linguistic-secularism/"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Religion: the most sensitive",
+   "t": "95% of Muslims and 95% of Sikhs say that they are very proud to be Indian. Faith and nation go together for most.",
+   "s": [
+    [
+     "Pew full report, 2021",
+     "https://www.pewresearch.org/wp-content/uploads/sites/20/2021/06/PF_06.29.21_India.full_.report.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Art and craft: the least divisive",
+   "t": "Over 800 GI products and 35.22 lakh handloom workers show local pride with national reach.",
+   "s": [
+    [
+     "Drishti on GI tags, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/geographical-indications-in-india"
+    ],
+    [
+     "Drishti on Handloom Day 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-handloom-day-2026"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Festivals and pilgrimage",
+   "t": "Kashi Tamil Sangamam 4.0 (December 2025) brought over 1,400 people from Tamil Nadu to Varanasi.",
+   "s": [
+    [
+     "PIB on Kashi Tamil Sangamam 4.0",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2196772&reg=3&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Shared beliefs",
+   "t": "77% of both Hindus and Muslims believe in karma. Ideas travel across faiths.",
+   "s": [
+    [
+     "Pew: tolerance and segregation, 2021",
+     "https://www.pewresearch.org/religion/2021/06/29/religion-in-india-tolerance-and-segregation/"
+    ]
+   ]
+  },
+  {
+   "k": "judgement",
+   "h": "Language is not religion",
+   "t": "The Supreme Court said this in Varshatai Bagade (April 2025), while allowing Urdu on a signboard.",
+   "s": [
+    [
+     "LiveLaw, April 2025",
+     "https://www.livelaw.in/amp/top-stories/urdu-hindi-one-language-according-to-scholars-language-shouldnt-be-a-cause-for-division-supreme-court-289482"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "A fair ranking",
+   "t": "Language gives the strongest daily identity, religion the deepest feeling, and arts and festivals the easiest bridge.",
+   "s": [
+    [
+     "Pew Research Center, 2021",
+     "https://www.pewresearch.org/religion/2021/06/29/diversity-and-pluralism/"
+    ],
+    [
+     "GKToday on linguistic States",
+     "https://www.gktoday.in/linguistic-reorganisation-of-states/"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Student exchange between States",
+   "t": "Let students spend a term in another language region, with credit for learning the language.",
+   "s": [
+    [
+     "PIB on Kashi Tamil Sangamam 4.0",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2196772&reg=3&lang=2"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2015-gs1-12": [
+  {
+   "k": "data",
+   "h": "Positive: skilled jobs",
+   "t": "About five lakh women work in global capability centres, 28% of the staff.",
+   "s": [
+    [
+     "Drishti on women in capability centres",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/women-in-global-capability-centers"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Positive: moving for work",
+   "t": "Women who moved for work rose from 40 lakh to 90 lakh between 2001 and 2011.",
+   "s": [
+    [
+     "Economic Survey 2016-17, chapter 12",
+     "https://www.indiabudget.gov.in/budget2017-2018/es2016-17/echap12.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Positive: science education",
+   "t": "43% of India’s science and technology graduates are women, among the highest in large economies.",
+   "s": [
+    [
+     "Drishti on Women’s Day 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/international-womens-day-2026"
+    ]
+   ]
+  },
+  {
+   "k": "case",
+   "h": "Positive: new ideas of rights",
+   "t": "#MeToo made harassment at work a public issue. It gave force to the 2013 law.",
+   "s": [
+    [
+     "Drishti, solved GS 1 paper 2025",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-1-2025"
+    ],
+    [
+     "Drishti on women’s safety",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/addressing-women-s-safety-in-india"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Negative: jobs without security",
+   "t": "Women are 43% of informal factory workers but only 18.9% of formal ones (2022-23), down from 20.9% in 2015-16.",
+   "s": [
+    [
+     "Drishti on women in manufacturing",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rising-informality-of-women-in-manufacturing-workforce"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Negative: low rungs",
+   "t": "60% of women in formal factories are in textiles, garments and food, where pay is low.",
+   "s": [
+    [
+     "Drishti on women in manufacturing",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rising-informality-of-women-in-manufacturing-workforce"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Negative: double burden",
+   "t": "Women still spend 305 minutes a day on housework, even when they take paid work.",
+   "s": [
+    [
+     "Drishti on the Time Use Survey 2024",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/nso-time-use-survey-2024"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Negative: farm women left behind",
+   "t": "Over 41% of women in farming are unpaid family helpers.",
+   "s": [
+    [
+     "Drishti on women farmers, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/recognising-women-farmers-in-india"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Negative: the ceiling",
+   "t": "Women hold only 15.7% of senior posts in global centres.",
+   "s": [
+    [
+     "Drishti on women in capability centres",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/women-in-global-capability-centers"
+    ]
+   ]
+  },
+  {
+   "k": "practice",
+   "h": "Tamil Nadu’s factory hostels",
+   "t": "The State employs about 40% of India’s women factory workers, helped by housing near work.",
+   "s": [
+    [
+     "Drishti on women’s low work participation",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/decoding-womens-low-workforce-participation"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Labour rights in export factories",
+   "t": "Tie export benefits to written contracts, crèches and complaint committees.",
+   "s": [
+    [
+     "Drishti on women in manufacturing",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rising-informality-of-women-in-manufacturing-workforce"
+    ],
+    [
+     "Drishti on the Hema Committee",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/hema-committee-report-on-malayalam-film-industry"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Skills beyond sewing",
+   "t": "Train women for electronics, machines and logistics.",
+   "s": [
+    [
+     "Drishti on women in manufacturing",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rising-informality-of-women-in-manufacturing-workforce"
+    ]
+   ]
+  }
  ]
 }

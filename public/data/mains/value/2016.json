@@ -1004,5 +1004,271 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2016-gs1-12": [
+  {
+   "k": "data",
+   "h": "Basis: many roots",
+   "t": "Language, ethnic identity, geography, history and economic neglect all feed regionalism.",
+   "s": [
+    [
+     "GKToday on linguistic States",
+     "https://www.gktoday.in/linguistic-reorganisation-of-states/"
+    ],
+    [
+     "Drishti on Gorkhaland",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/gorkhaland-issue"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Yes: unequal gains",
+   "t": "In 2023-24, Bihar’s income per person was 32.8% of the national average and Delhi’s 250.8%.",
+   "s": [
+    [
+     "EAC-PM working paper, 2024",
+     "https://eacpm.gov.in/wp-content/uploads/2024/09/State-GDP-Working-Paper_Final.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Yes: Telangana",
+   "t": "The Srikrishna Committee (2010) found that grievances over jobs, water and education fed a sense of discrimination.",
+   "s": [
+    [
+     "Wikipedia: Srikrishna Committee",
+     "https://en.wikipedia.org/wiki/Srikrishna_Committee"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Yes: Jharkhand",
+   "t": "Rich in minerals but poor in income. The feeling that others gained from its wealth fed the demand for a State.",
+   "s": [
+    [
+     "EAC-PM working paper, 2024",
+     "https://eacpm.gov.in/wp-content/uploads/2024/09/State-GDP-Working-Paper_Final.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Yes: policy made it worse",
+   "t": "Freight equalisation took away the cost advantage of the mineral-rich east.",
+   "s": [
+    [
+     "Wikipedia: Freight equalisation policy",
+     "https://en.wikipedia.org/wiki/Freight_equalisation_policy"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "No: rich regions also protest",
+   "t": "Tamil Nadu’s language politics and Maharashtra’s “sons of the soil” came from better-off States.",
+   "s": [
+    [
+     "Drishti on the three-language row",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/maharashtras-rollback-of-hindi-as-third-language"
+    ],
+    [
+     "Vajiram on linguistic secularism",
+     "https://vajiramandravi.com/current-affairs/indias-linguistic-secularism/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "No: identity comes first in some places",
+   "t": "Gorkhaland is mainly about a Nepali-speaking identity within Bengal.",
+   "s": [
+    [
+     "Drishti on Gorkhaland",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/gorkhaland-issue"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "The missing link: politics",
+   "t": "Inequality alone is silent. It becomes regionalism when leaders and parties give it a voice.",
+   "s": [
+    [
+     "Drishti on Telangana",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/telangana-statehood-day"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Share the gains from minerals",
+   "t": "Spend mining funds first in the affected blocks, with public accounts.",
+   "s": [
+    [
+     "Wikipedia: Freight equalisation policy",
+     "https://en.wikipedia.org/wiki/Freight_equalisation_policy"
+    ],
+    [
+     "EAC-PM working paper, 2024",
+     "https://eacpm.gov.in/wp-content/uploads/2024/09/State-GDP-Working-Paper_Final.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Regional councils with real money",
+   "t": "Srikrishna preferred a statutory council. The Darjeeling council failed because it lacked funds and law-making power.",
+   "s": [
+    [
+     "Wikipedia: Srikrishna Committee",
+     "https://en.wikipedia.org/wiki/Srikrishna_Committee"
+    ],
+    [
+     "Drishti on Gorkhaland",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/gorkhaland-issue"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2016-gs1-08": [
+  {
+   "k": "data",
+   "h": "Outer layer: changed a lot",
+   "t": "Food, dress and shopping. 65% of new online shoppers in 2025 were from Tier 2 and smaller places.",
+   "s": [
+    [
+     "ClickPost on small-city e-commerce",
+     "https://www.clickpost.ai/blog/tier-2-and-3-ecommerce-statistics-india"
+    ],
+    [
+     "Drishti on ultra-processed food",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/surge-in-india-s-ultra-processed-food-market"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Core: marriage has changed little",
+   "t": "Only about 5% of marriages are inter-caste.",
+   "s": [
+    [
+     "NCAER on India Human Development Survey",
+     "https://ncaer.org/publication/just-5-of-indian-marriages-are-inter-caste-survey/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Core: faith remains",
+   "t": "92% of people in central India and 69% in the south say religion is very important in their lives.",
+   "s": [
+    [
+     "Pew: tolerance and segregation, 2021",
+     "https://www.pewresearch.org/religion/2021/06/29/religion-in-india-tolerance-and-segregation/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Core: family is changing",
+   "t": "Over half of households are nuclear. Jobs away from home are a main reason.",
+   "s": [
+    [
+     "Drishti model answer on the joint family",
+     "https://www.drishtiias.com/mains-practice-question/question-9147"
+    ],
+    [
+     "Economic Survey 2016-17, chapter 12",
+     "https://www.indiabudget.gov.in/budget2017-2018/es2016-17/echap12.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Core: women’s place is changing",
+   "t": "Women who want more sons than daughters fell from 33% to 15% in about 20 years.",
+   "s": [
+    [
+     "Pew Research Center, 2022",
+     "https://www.pewresearch.org/religion/2022/08/23/changes-in-son-preference-ultrasound-use-and-fertility/"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Core under threat: small languages",
+   "t": "About 220 languages were lost in 50 years.",
+   "s": [
+    [
+     "Drishti model answer on globalisation and culture",
+     "https://www.drishtiias.com/mains-practice-question/question-8903"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Core made stronger: crafts",
+   "t": "Over 800 GI products now have legal protection.",
+   "s": [
+    [
+     "Drishti on GI tags, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/geographical-indications-in-india"
+    ]
+   ]
+  },
+  {
+   "k": "case",
+   "h": "Rights from global ideas",
+   "t": "Section 377 was read down in 2018, partly under the influence of world human rights ideas.",
+   "s": [
+    [
+     "Drishti model answer on globalisation and culture",
+     "https://www.drishtiias.com/mains-practice-question/question-8903"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "The extent, in one line",
+   "t": "Globalisation changed how Indians live and buy more than what they believe and whom they marry.",
+   "s": [
+    [
+     "Pew: tolerance and segregation, 2021",
+     "https://www.pewresearch.org/religion/2021/06/29/religion-in-india-tolerance-and-segregation/"
+    ],
+    [
+     "NCAER on India Human Development Survey",
+     "https://ncaer.org/publication/just-5-of-indian-marriages-are-inter-caste-survey/"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Protect the weak parts first",
+   "t": "Focus on endangered languages and tribal arts, which the market will not save.",
+   "s": [
+    [
+     "Drishti model answer on globalisation and culture",
+     "https://www.drishtiias.com/mains-practice-question/question-8903"
+    ],
+    [
+     "Minority Rights Group on the Siddi",
+     "https://minorityrights.org/communities/siddi/"
+    ]
+   ]
+  }
  ]
 }

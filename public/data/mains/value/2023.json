@@ -764,5 +764,122 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2023-gs1-20": [
+  {
+   "k": "data",
+   "h": "More rivalry: a study of riots",
+   "t": "When Muslim incomes rose, Hindu-Muslim violence rose later. When Hindu incomes rose, it did not. Economic rivalry can feed communalism.",
+   "s": [
+    [
+     "Mitra and Ray, NBER paper 19090",
+     "https://www.nber.org/papers/w19090.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "More rivalry: traders as targets",
+   "t": "In Varanasi (1991), Muslim sari dealers were attacked as business rivals.",
+   "s": [
+    [
+     "Mitra and Ray, NBER paper 19090",
+     "https://www.nber.org/papers/w19090.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "More rivalry: jobs for locals",
+   "t": "Haryana reserved 75% of lower-paid private jobs for locals. The High Court struck the law down in 2023.",
+   "s": [
+    [
+     "Drishti on Haryana’s job quota",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/haryana-private-sector-quota-law"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Uneven growth gives new grievances",
+   "t": "Telangana’s income per person is 193.6% of the national average and Bihar’s 32.8%.",
+   "s": [
+    [
+     "EAC-PM working paper, 2024",
+     "https://eacpm.gov.in/wp-content/uploads/2024/09/State-GDP-Working-Paper_Final.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "New media spread hate faster",
+   "t": "59 communal riots were counted in 2024, against 32 in 2023.",
+   "s": [
+    [
+     "Scroll on the CSSS report",
+     "https://scroll.in/latest/1078383/india-saw-84-rise-in-communal-riots-in-2024-report"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Identity as a strength in the market",
+   "t": "India has over 800 GI products. Kashi alone has 32. Local identity now earns money.",
+   "s": [
+    [
+     "Drishti on GI tags, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/geographical-indications-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Mixing in new workplaces",
+   "t": "5.1 crore people had moved for work by 2011, and offices and cities bring groups together.",
+   "s": [
+    [
+     "Economic Survey 2016-17, chapter 12",
+     "https://www.indiabudget.gov.in/budget2017-2018/es2016-17/echap12.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Not only the economy",
+   "t": "Identity politics is older than 1991: separate electorates came in 1909.",
+   "s": [
+    [
+     "Drishti on secularism",
+     "https://www.drishtiias.com/to-the-points/paper1/secularism-1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Protect trade links between groups",
+   "t": "Support weavers’, traders’ and artisans’ bodies with members from all communities. They have a reason to keep peace.",
+   "s": [
+    [
+     "Mitra and Ray, NBER paper 19090",
+     "https://www.nber.org/papers/w19090.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Quick aid after a riot",
+   "t": "Restore burnt shops and loans within weeks, so that violence brings no business gain.",
+   "s": [
+    [
+     "Mitra and Ray, NBER paper 19090",
+     "https://www.nber.org/papers/w19090.pdf"
+    ]
+   ]
+  }
  ]
 }

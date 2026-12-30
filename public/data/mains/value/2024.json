@@ -780,5 +780,395 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2024-gs1-17": [
+  {
+   "k": "data",
+   "h": "Disparity is a gap, diversity is a difference",
+   "t": "Languages, food and faith differ without harm. Disparity is unequal income, health and jobs, and it is unfair.",
+   "s": [
+    [
+     "BharatNotes on diversity",
+     "https://bharatnotes.com/subjects/society/indian-society/diversity-of-india/"
+    ],
+    [
+     "EAC-PM working paper, 2024",
+     "https://eacpm.gov.in/wp-content/uploads/2024/09/State-GDP-Working-Paper_Final.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "How serious: income",
+   "t": "In 2023-24, Delhi’s income per person was 250.8% of the national average, and Bihar’s only 32.8%.",
+   "s": [
+    [
+     "EAC-PM working paper, 2024",
+     "https://eacpm.gov.in/wp-content/uploads/2024/09/State-GDP-Working-Paper_Final.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "How serious: health",
+   "t": "Infant mortality is 8 in Kerala but 36 in Chhattisgarh.",
+   "s": [
+    [
+     "SRS 2024, summary",
+     "https://www.insightsonindia.com/2026/05/28/the-sample-registration-system-srs-statistical-report-2024/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "How serious: south and west ahead",
+   "t": "Five southern States gave 30% of India’s GDP in 2023-24.",
+   "s": [
+    [
+     "EAC-PM working paper, 2024",
+     "https://eacpm.gov.in/wp-content/uploads/2024/09/State-GDP-Working-Paper_Final.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Old leaders can fall",
+   "t": "West Bengal’s share of GDP fell from 10.5% in 1960-61 to 5.6% in 2023-24.",
+   "s": [
+    [
+     "EAC-PM working paper, 2024",
+     "https://eacpm.gov.in/wp-content/uploads/2024/09/State-GDP-Working-Paper_Final.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "case",
+   "h": "Policy can widen the gap: freight equalisation",
+   "t": "Cheap transport of coal and steel to all of India took away the natural advantage of mineral-rich eastern States.",
+   "s": [
+    [
+     "Wikipedia: Freight equalisation policy",
+     "https://en.wikipedia.org/wiki/Freight_equalisation_policy"
+    ]
+   ]
+  },
+  {
+   "k": "case",
+   "h": "Gaps can close: Odisha",
+   "t": "Its income per person rose from 55.8% of the national average in 2000-01 to 88.5% in 2023-24.",
+   "s": [
+    [
+     "EAC-PM working paper, 2024",
+     "https://eacpm.gov.in/wp-content/uploads/2024/09/State-GDP-Working-Paper_Final.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Gaps inside States",
+   "t": "Vidarbha in Maharashtra and Saurashtra in Gujarat lagged behind the rest of rich States.",
+   "s": [
+    [
+     "Drishti on regional disparity",
+     "https://www.drishtiias.com/to-the-points/paper3/regional-development-disparity"
+    ]
+   ]
+  },
+  {
+   "k": "scheme",
+   "h": "Aspirational Districts Programme",
+   "t": "117 districts are ranked on health, education, farming, finance and basic services.",
+   "s": [
+    [
+     "Drishti, solved GS 1 paper 2018",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-1-2018"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Money where the gap is",
+   "t": "Give extra grants by block, not only by State, and judge them by results.",
+   "s": [
+    [
+     "EAC-PM working paper, 2024",
+     "https://eacpm.gov.in/wp-content/uploads/2024/09/State-GDP-Working-Paper_Final.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Education and jobs in the east",
+   "t": "Build industry near the minerals of Jharkhand and Odisha, with skill centres for local youth.",
+   "s": [
+    [
+     "Wikipedia: Freight equalisation policy",
+     "https://en.wikipedia.org/wiki/Freight_equalisation_policy"
+    ],
+    [
+     "EAC-PM working paper, 2024",
+     "https://eacpm.gov.in/wp-content/uploads/2024/09/State-GDP-Working-Paper_Final.pdf"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2024-gs1-20": [
+  {
+   "k": "data",
+   "h": "For: poverty follows caste and tribe",
+   "t": "Five of every six poor people in India (by UN’s wider index) are from lower castes or tribes.",
+   "s": [
+    [
+     "UNDP on the 2021 poverty index",
+     "https://www.undp.org/press-releases/poverty-index-reveals-stark-inequalities-among-ethnic-groups"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "committee",
+   "h": "For: Sachar Committee, 2006",
+   "t": "Muslims were 14% of the population but only about 2.5% of the bureaucracy.",
+   "s": [
+    [
+     "Wikipedia: Sachar Committee",
+     "https://en.wikipedia.org/wiki/Sachar_Committee"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "For: tribes",
+   "t": "Child stunting is 40.9% among Scheduled Tribes, against 35.5% for all children.",
+   "s": [
+    [
+     "PIB, 1 Apr 2026",
+     "https://pib.gov.in/PressReleasePage.aspx?PRID=2247612"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "For: small groups",
+   "t": "The Siddi, of African origin, have low literacy and face prejudice. Karnataka made them a Scheduled Tribe in 2003.",
+   "s": [
+    [
+     "Minority Rights Group on the Siddi",
+     "https://minorityrights.org/communities/siddi/"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Against: place also matters",
+   "t": "Bihar’s income per person is 32.8% of the national average and Telangana’s 193.6%. A person’s State can matter as much as culture.",
+   "s": [
+    [
+     "EAC-PM working paper, 2024",
+     "https://eacpm.gov.in/wp-content/uploads/2024/09/State-GDP-Working-Paper_Final.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Against: gender cuts across all",
+   "t": "42.2% of young women in all groups are out of work and study, against 8% of men.",
+   "s": [
+    [
+     "Vision IAS, 21 Dec 2026",
+     "https://visionias.in/current-affairs/news-today/2026-12-21/economy/youth-outside-employment-education-and-training-indias-gender-gap"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "The real link",
+   "t": "Marginality comes when difference is joined with lost land, bias and lack of schools. Tribes are about 8% of people but 40% of those displaced by dams.",
+   "s": [
+    [
+     "Drishti summary of the Xaxa report",
+     "https://www.drishtiias.com/summary-of-important-reports/xaxa-committee-on-tribal-communities-of-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Data by group and by place",
+   "t": "Publish poverty and job data by caste, tribe, religion and district, so that help goes to the right people.",
+   "s": [
+    [
+     "Understand UPSC on the caste count",
+     "https://www.understandupsc.com/census-2027-caste-enumeration/"
+    ],
+    [
+     "Wikipedia: Sachar Committee",
+     "https://en.wikipedia.org/wiki/Sachar_Committee"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Equal Opportunity Commission",
+   "t": "Set up the body that Sachar asked for, to hear complaints of bias in jobs and housing.",
+   "s": [
+    [
+     "Wikipedia: Sachar Committee",
+     "https://en.wikipedia.org/wiki/Sachar_Committee"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2024-gs1-19": [
+  {
+   "k": "data",
+   "h": "The trend",
+   "t": "Women who moved for work rose from 40 lakh in 2001 to 90 lakh in 2011, almost twice the growth rate of men.",
+   "s": [
+    [
+     "Economic Survey 2016-17, chapter 12",
+     "https://www.indiabudget.gov.in/budget2017-2018/es2016-17/echap12.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Where they work",
+   "t": "About five lakh women work in global capability centres, 28% of the staff.",
+   "s": [
+    [
+     "Drishti on women in capability centres",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/women-in-global-capability-centers"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Factory women",
+   "t": "Tamil Nadu employs about 41% of India’s women in formal factories. Many live in hostels near work.",
+   "s": [
+    [
+     "Drishti on women in manufacturing",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rising-informality-of-women-in-manufacturing-workforce"
+    ],
+    [
+     "Drishti on women’s low work participation",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/decoding-womens-low-workforce-participation"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Freedom: own money",
+   "t": "78.6% of women have their own bank account, up from about 53%.",
+   "s": [
+    [
+     "Drishti on NFHS-5 and women",
+     "https://www.drishtiias.com/daily-news-editorials/nfhs-5-a-women-centric-analysis"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Freedom: later marriage and choice",
+   "t": "Inter-caste marriages rose from 3.5% to 6.1% between 1981 and 2005, as more young people chose partners.",
+   "s": [
+    [
+     "IUSSP paper on mixed marriages",
+     "https://iussp.org/sites/default/files/event_call_for_papers/Final%20revised%20Edited%20Mixed%20Marriage%20Paper%5B1%5D.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "judgement",
+   "h": "Freedom in law",
+   "t": "Shafin Jahan (2018): an adult woman can choose her partner without her family’s consent.",
+   "s": [
+    [
+     "Drishti on the Special Marriage Act",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/special-marriage-act-1954-1"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Limits: safety",
+   "t": "4.41 lakh crimes against women were recorded in 2024. Fear leads to hostel curfews and calls from home.",
+   "s": [
+    [
+     "Drishti on NCRB 2024",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/ncrbs-crime-in-india-2024-report"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Limits: the ceiling",
+   "t": "At senior level in these centres, women are only 15.7%.",
+   "s": [
+    [
+     "Drishti on women in capability centres",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/women-in-global-capability-centers"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Family: from control to negotiation",
+   "t": "A daughter who sends money gets more say at home. But pressure to marry and return stays strong.",
+   "s": [
+    [
+     "Drishti on NFHS-5 and women",
+     "https://www.drishtiias.com/daily-news-editorials/nfhs-5-a-women-centric-analysis"
+    ]
+   ]
+  },
+  {
+   "k": "scheme",
+   "h": "Hostels in every district",
+   "t": "The Union Budget 2026-27 provides for a women’s hostel in every district.",
+   "s": [
+    [
+     "Drishti on Women’s Day 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/international-womens-day-2026"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Hostels without curfew",
+   "t": "Safe, low-rent hostels near work, run with residents’ committees and not moral rules.",
+   "s": [
+    [
+     "Drishti on women’s low work participation",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/decoding-womens-low-workforce-participation"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Safe last mile",
+   "t": "Women drivers, lit stops and late-night buses on work routes.",
+   "s": [
+    [
+     "Drishti on women’s safety",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/addressing-women-s-safety-in-india"
+    ]
+   ]
+  }
  ]
 }

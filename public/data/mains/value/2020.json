@@ -440,5 +440,381 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2020-gs1-10": [
+  {
+   "k": "case",
+   "h": "Yes: language",
+   "t": "Tamil Nadu has kept a two-language policy since 1968 and opposed compulsory Hindi in 2019.",
+   "s": [
+    [
+     "Drishti on the three-language row",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/maharashtras-rollback-of-hindi-as-third-language"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Yes: Maharashtra, 2025",
+   "t": "The State took back Hindi as a third language after protests over Marathi identity.",
+   "s": [
+    [
+     "Drishti on the three-language row",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/maharashtras-rollback-of-hindi-as-third-language"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Yes: Gorkhaland",
+   "t": "The demand rests on a separate Nepali-speaking identity and goes back to 1907.",
+   "s": [
+    [
+     "Drishti on Gorkhaland",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/gorkhaland-issue"
+    ]
+   ]
+  },
+  {
+   "k": "case",
+   "h": "No: neglect came first in Telangana",
+   "t": "People there spoke the same Telugu. The Srikrishna Committee found real grievances over jobs, water and education.",
+   "s": [
+    [
+     "Wikipedia: Srikrishna Committee",
+     "https://en.wikipedia.org/wiki/Srikrishna_Committee"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "No: income gaps",
+   "t": "Jharkhand’s income per person is 57.2% of the national average, despite its minerals.",
+   "s": [
+    [
+     "EAC-PM working paper, 2024",
+     "https://eacpm.gov.in/wp-content/uploads/2024/09/State-GDP-Working-Paper_Final.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "No: competition for jobs",
+   "t": "Haryana’s 75% local quota for private jobs was about unemployment, not culture.",
+   "s": [
+    [
+     "Drishti on Haryana’s job quota",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/haryana-private-sector-quota-law"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Culture gives the voice, economy the reason",
+   "t": "53% of Indians say diversity helps the country. Difference becomes a demand when people feel cheated.",
+   "s": [
+    [
+     "Pew Research Center, 2021",
+     "https://www.pewresearch.org/religion/2021/06/29/diversity-and-pluralism/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Not always harmful",
+   "t": "The States of 1956 gave languages a home inside the Union.",
+   "s": [
+    [
+     "GKToday on linguistic States",
+     "https://www.gktoday.in/linguistic-reorganisation-of-states/"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Act on neglect early",
+   "t": "Set up regional councils with funds before a demand turns into a movement, as Srikrishna advised.",
+   "s": [
+    [
+     "Wikipedia: Srikrishna Committee",
+     "https://en.wikipedia.org/wiki/Srikrishna_Committee"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "No language by force",
+   "t": "Let States choose the third language, as the 2020 education policy allows.",
+   "s": [
+    [
+     "Drishti on the three-language row",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/maharashtras-rollback-of-hindi-as-third-language"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2020-gs1-19": [
+  {
+   "k": "data",
+   "h": "Agree: superstition still kills",
+   "t": "Witchcraft was the motive in 68 murders in 2021, and six deaths were human sacrifice (NCRB).",
+   "s": [
+    [
+     "Drishti on anti-superstition laws",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/anti-superstition-laws-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "judgement",
+   "h": "Agree: harmful custom struck down",
+   "t": "In Shayara Bano (2017) the Supreme Court ended instant triple talaq.",
+   "s": [
+    [
+     "Drishti on courts and religious practices",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/judicial-oversight-of-religious-practices-in-india"
+    ],
+    [
+     "Drishti, solved GS 1 paper 2019",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Agree: early marriage",
+   "t": "23.3% of young women had married before 18, mostly because of custom.",
+   "s": [
+    [
+     "Drishti on NFHS-5 and women",
+     "https://www.drishtiias.com/daily-news-editorials/nfhs-5-a-women-centric-analysis"
+    ]
+   ]
+  },
+  {
+   "k": "case",
+   "h": "Disagree: custom can hold science",
+   "t": "The Kani tribe of Kerala knew the arogyapacha plant. It led to a medicine, and the tribe got a share of the benefit.",
+   "s": [
+    [
+     "WIPO on the Kani tribe",
+     "https://www.wipo.int/web/ip-advantage/w/stories/using-traditional-knowledge-to-revive-the-body-and-a-community"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Disagree: Apatani farming",
+   "t": "The Apatani of Arunachal grow rice and fish together in the same fields, a method passed down by tradition.",
+   "s": [
+    [
+     "India Water Portal on Ziro",
+     "https://www.indiawaterportal.org/amp/story/agriculture/fish-fields-and-feminism-how-apatani-women-sustain-ziros-aquaculture-in-arunachal-pradesh"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Reason can grow from within",
+   "t": "Basavanna and the Bhakti saints used religion itself to question caste and empty rituals.",
+   "s": [
+    [
+     "Drishti on Bhakti and Sufi movements",
+     "https://www.drishtiias.com/to-the-points/paper1/bhakti-and-sufi-movements"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "judgement",
+   "h": "A test: Durgah Committee, 1961",
+   "t": "Practices born of superstition are not protected as religion.",
+   "s": [
+    [
+     "Drishti on courts and religious practices",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/judicial-oversight-of-religious-practices-in-india"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "The constitutional duty",
+   "t": "Article 51A(h) asks every citizen to develop scientific temper and the spirit of reform.",
+   "s": [
+    [
+     "Drishti on anti-superstition laws",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/anti-superstition-laws-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "scheme",
+   "h": "State laws",
+   "t": "Maharashtra (2013) and Karnataka (2017) banned black magic and human sacrifice.",
+   "s": [
+    [
+     "Drishti on anti-superstition laws",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/anti-superstition-laws-in-india"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "A central law on witch-hunting",
+   "t": "The 2016 Bill was not passed. Bring it back with help for victims.",
+   "s": [
+    [
+     "Drishti on anti-superstition laws",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/anti-superstition-laws-in-india"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Test and record useful customs",
+   "t": "Study traditional methods scientifically and share profits with the community.",
+   "s": [
+    [
+     "WIPO on the Kani tribe",
+     "https://www.wipo.int/web/ip-advantage/w/stories/using-traditional-knowledge-to-revive-the-body-and-a-community"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2020-gs1-18": [
+  {
+   "k": "data",
+   "h": "Yes: languages are dying",
+   "t": "About 220 languages were lost in 50 years, and 197 are endangered (People’s Linguistic Survey, 2013).",
+   "s": [
+    [
+     "Drishti model answer on globalisation and culture",
+     "https://www.drishtiias.com/mains-practice-question/question-8903"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Yes: food is becoming the same",
+   "t": "Ultra-processed food sales grew about 40 times from 2006 to 2019.",
+   "s": [
+    [
+     "Drishti on ultra-processed food",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/surge-in-india-s-ultra-processed-food-market"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Yes: crafts under pressure",
+   "t": "Handloom has 35.22 lakh workers, nine in ten looms are in villages, and their market is open to machine-made cloth.",
+   "s": [
+    [
+     "Drishti on Handloom Day 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-handloom-day-2026"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "No: the market now rewards difference",
+   "t": "Over 800 GI products are protected, and authorised users grew from 365 to about 29,000.",
+   "s": [
+    [
+     "Drishti on GI tags, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/geographical-indications-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "No: Indian culture travels",
+   "t": "Yoga has a UN day, and Indian films and food have a world audience.",
+   "s": [
+    [
+     "Drishti model answer on globalisation and culture",
+     "https://www.drishtiias.com/mains-practice-question/question-8903"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "No: pluralism of faith is deep",
+   "t": "Most Indians say that respect for all religions is part of being Indian.",
+   "s": [
+    [
+     "Pew: tolerance and segregation, 2021",
+     "https://www.pewresearch.org/religion/2021/06/29/religion-in-india-tolerance-and-segregation/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "The bigger danger is at home",
+   "t": "59 communal riots in 2024 and attacks over language in 2025 did not come from globalisation alone.",
+   "s": [
+    [
+     "Scroll on the CSSS report",
+     "https://scroll.in/latest/1078383/india-saw-84-rise-in-communal-riots-in-2024-report"
+    ],
+    [
+     "Vajiram on linguistic secularism",
+     "https://vajiramandravi.com/current-affairs/indias-linguistic-secularism/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "The balanced view",
+   "t": "Globalisation changes dress and food fast, but marriage and faith slowly. Only about 5% marry outside caste.",
+   "s": [
+    [
+     "NCAER on India Human Development Survey",
+     "https://ncaer.org/publication/just-5-of-indian-marriages-are-inter-caste-survey/"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Save endangered languages",
+   "t": "Record speakers now, and open pre-school classes in the mother tongue.",
+   "s": [
+    [
+     "Drishti model answer on globalisation and culture",
+     "https://www.drishtiias.com/mains-practice-question/question-8903"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Fair price for craft",
+   "t": "Mark real handloom and GI goods online and act against fakes.",
+   "s": [
+    [
+     "Drishti on GI tags, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/geographical-indications-in-india"
+    ],
+    [
+     "Drishti on Handloom Day 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-handloom-day-2026"
+    ]
+   ]
+  }
  ]
 }

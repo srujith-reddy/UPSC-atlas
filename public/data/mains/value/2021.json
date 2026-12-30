@@ -1267,5 +1267,273 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2021-gs1-20": [
+  {
+   "k": "data",
+   "h": "Continuity: family",
+   "t": "Children are still expected to care for parents, and the Maintenance and Welfare of Parents Act, 2007, made this a duty in law.",
+   "s": [
+    [
+     "SCC Online on Urmila Dixit, 2025",
+     "https://www.scconline.com/blog/post/2025/01/07/supreme-court-quashes-gift-deed-senior-citizen-son-maintenance-obligations"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Continuity: marriage within caste",
+   "t": "Only about 5% of marriages are inter-caste.",
+   "s": [
+    [
+     "NCAER on India Human Development Survey",
+     "https://ncaer.org/publication/just-5-of-indian-marriages-are-inter-caste-survey/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Continuity: respect for all faiths",
+   "t": "Most Indians say it is very important to respect all religions (Pew, 2021).",
+   "s": [
+    [
+     "Pew: tolerance and segregation, 2021",
+     "https://www.pewresearch.org/religion/2021/06/29/religion-in-india-tolerance-and-segregation/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "How it continues: old belief, new form",
+   "t": "77% of both Hindus and Muslims believe in karma. Such ideas pass through families and festivals, not through law.",
+   "s": [
+    [
+     "Pew: tolerance and segregation, 2021",
+     "https://www.pewresearch.org/religion/2021/06/29/religion-in-india-tolerance-and-segregation/"
+    ]
+   ]
+  },
+  {
+   "k": "judgement",
+   "h": "How it continues: law gives support",
+   "t": "In 2024 the Supreme Court called Hindu marriage a sacrament that needs its ceremonies.",
+   "s": [
+    [
+     "LiveLaw on Dolly Rani, 2024",
+     "https://www.livelaw.in/amp/supreme-court/hindu-marriage-a-samskara-a-sacrament-not-an-event-for-song-dance-wining-dining-or-commercial-transaction-supreme-court-256598"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Change: smaller families",
+   "t": "Over half of households are nuclear, and about 16% are joint.",
+   "s": [
+    [
+     "Drishti model answer on the joint family",
+     "https://www.drishtiias.com/mains-practice-question/question-9147"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Change: women’s position",
+   "t": "Women with their own bank account rose to 78.6%, and with 10 years of schooling to 41%.",
+   "s": [
+    [
+     "Drishti on NFHS-5 and women",
+     "https://www.drishtiias.com/daily-news-editorials/nfhs-5-a-women-centric-analysis"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Change: fewer want sons",
+   "t": "Women who want more sons than daughters fell from 33% (1998-99) to 15% (2019-21).",
+   "s": [
+    [
+     "Pew Research Center, 2022",
+     "https://www.pewresearch.org/religion/2022/08/23/changes-in-son-preference-ultrasound-use-and-fertility/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Change: partner by choice",
+   "t": "Inter-caste marriages rose from 3.5% in 1981 to 6.1% in 2005.",
+   "s": [
+    [
+     "IUSSP paper on mixed marriages",
+     "https://iussp.org/sites/default/files/event_call_for_papers/Final%20revised%20Edited%20Mixed%20Marriage%20Paper%5B1%5D.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Change with a cost",
+   "t": "20% of urban elders now live alone.",
+   "s": [
+    [
+     "Unite4India on ageing",
+     "https://unite4india.com/poverty/ageing-india-elders-no-care-plan/"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Keep care, drop control",
+   "t": "Support elder care at home with day centres, and enforce laws against dowry and honour crimes.",
+   "s": [
+    [
+     "SPRF paper on elderly care, 2025",
+     "https://sprf.in/wp-content/uploads/2025/09/Elderly-Care-Paper.pdf"
+    ],
+    [
+     "Drishti on laws against honour killings",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/reforms-for-combating-honour-killings"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2021-gs1-19": [
+  {
+   "k": "data",
+   "h": "What it is",
+   "t": "Digital money kept safe by codes and recorded on a shared list (blockchain), with no central bank. Bitcoin is the best known.",
+   "s": [
+    [
+     "Drishti on crypto regulation",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/need-for-balanced-cryptocurrency-regulation"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "World: crime",
+   "t": "Illegal wallets received at least $154 billion in 2025, 162% more than in 2024 (Chainalysis).",
+   "s": [
+    [
+     "Chainalysis figures, 2026",
+     "https://coinlaw.io/chainalysis-statistics/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "World: fraud on common people",
+   "t": "Scams took at least $14 billion in 2025. Many used artificial intelligence and false identities.",
+   "s": [
+    [
+     "Chainalysis figures, 2026",
+     "https://coinlaw.io/chainalysis-statistics/"
+    ]
+   ]
+  },
+  {
+   "k": "case",
+   "h": "World: legal money in El Salvador",
+   "t": "It made Bitcoin legal tender in September 2021, the first country to do so.",
+   "s": [
+    [
+     "Drishti on crypto assets",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/future-of-crypto-assets-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "India: many small users",
+   "t": "About 3.9 crore traders held about $2.1 billion in May 2026. India ranked 6th in the 2026 adoption index, after being first in 2025.",
+   "s": [
+    [
+     "TaxGuru on crypto users in India, 2026",
+     "https://taxguru.in/finance/crypto/india-40-million-crypto-users-paying-taxes.html"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "India: tax",
+   "t": "30% tax on gains and 1% cut at source since 2022. Fewer than a quarter of those who traded in 2022-23 reported it.",
+   "s": [
+    [
+     "TaxGuru on crypto users in India, 2026",
+     "https://taxguru.in/finance/crypto/india-40-million-crypto-users-paying-taxes.html"
+    ],
+    [
+     "Drishti on virtual digital assets",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/regulating-virtual-digital-asset-1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "judgement",
+   "h": "Supreme Court, March 2020",
+   "t": "It set aside the RBI’s 2018 ban on banking services for crypto firms.",
+   "s": [
+    [
+     "Drishti on crypto assets",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/future-of-crypto-assets-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "India: money-laundering law",
+   "t": "Since 2023, exchanges must know their customers and report doubtful deals.",
+   "s": [
+    [
+     "Drishti on virtual digital assets",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/regulating-virtual-digital-asset-1"
+    ]
+   ]
+  },
+  {
+   "k": "scheme",
+   "h": "Digital rupee",
+   "t": "The RBI’s own digital money, with ₹1,016 crore in use in March 2025.",
+   "s": [
+    [
+     "Drishti on stablecoins",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/stablecoins-1"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "One law and one regulator",
+   "t": "Define types of crypto assets, and license exchanges with proof of customers’ funds.",
+   "s": [
+    [
+     "Drishti on virtual digital assets",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/regulating-virtual-digital-asset-1"
+    ],
+    [
+     "Drishti on crypto assets",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/future-of-crypto-assets-in-india"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Warn before the first purchase",
+   "t": "A short risk test and spending limit for new users under 25.",
+   "s": [
+    [
+     "Chainalysis figures, 2026",
+     "https://coinlaw.io/chainalysis-statistics/"
+    ]
+   ]
+  }
  ]
 }
