@@ -23,7 +23,7 @@ export function explanationFile(q) {
 }
 
 // Hindi solutions of the Civil Services GS paper, by year; a question without one shows its English solution
-const HINDI_YEARS = [2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]
+const HINDI_YEARS = [2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]
 export function hindiExplanationFile(q) {
   if (q.id.startsWith('csat-')) return `/data/pyq/explanations-csat-${q.year}-hindi.json` // reading and decision questions; the rest have rough sheets
   return (!q.exam || q.exam === 'cse') && HINDI_YEARS.includes(q.year) ? `/data/pyq/explanations-${q.year}-hindi.json` : null
