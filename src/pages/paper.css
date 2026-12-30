@@ -109,3 +109,18 @@
   .pp--why > li { grid-template-columns: minmax(0, 1fr); padding: 6px 12px 7px 26px; }
   .pp__why { padding: 0 0 2px; }
 }
+/* a Hindi sheet: the reasons are written by hand as well, and there is one pen, a blue one */
+.pp--hi { --red: var(--ink); --pencil: var(--ink); }
+.pp.pp--hi[lang="hi"] { font-family: 'Kalam', cursive; }
+.pp--hi .pp__yes, .pp--hi .pp__no { color: var(--ink); }
+.pp.pp--hi .pp__why p, .pp.pp--hi .pp__first p { font: 400 17px/1.62 'Kalam', cursive; color: var(--ink); }
+.pp--hi .pp__why { border-left: 1.6px solid rgb(31 58 147 / .4); padding: 2px 0 2px 16px; }
+.pp--hi .pp__ring { padding: 5px 16px 3px; }
+.pp--hi .pp__why b, .pp--hi .pp__first b { font-weight: 700; }
+.pp--hi > li > div { overflow: visible; }
+.pp--hi .pp__l { line-height: 1.7; }
+.pp--hi .pp__grid td { line-height: 1.6; }
+@media (max-width: 640px) {
+  .pp.pp--hi .pp__why p, .pp.pp--hi .pp__first p { font-size: 16px; }
+  .pp--hi .pp__why { border-left: 0; padding: 0 0 2px 14px; }
+}

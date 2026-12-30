@@ -1,0 +1,53 @@
+import { useEffect, useState } from 'react'
+import { FRESH, getData } from '../getData.js'
+import { loadHindiFont } from '../mains/lang.js'
+
+// The language of the Prelims questions: English or Hindi, from public/data/pyq/hindi-gs.json and hindi-csat.json:
+//   questions: { [question id]: { stem, options, table?, translated? } }   passages: { [passage id]: Hindi }
+//   names: { [English subject, topic or sub-topic]: Hindi }
+// Question ids, option order and answers are those of the English files. Without translated the wording is that of
+// UPSC's Hindi paper; translated: true marks our own translation, and the card says so.
+// A file loads only when Hindi is chosen. Where a question has no Hindi, its English is shown with a note.
+// Words of the page itself are written in both languages where they are used: say('Next', 'अगला').
+const KEY = 'upscatlas.pyqLang'
+const banks = {}
+let want = 'en', failed = false, restored = false
+const listeners = new Set()
+const tell = () => { for (const fn of listeners) fn({}) }
+
+function load(paper) {
+  if (want !== 'hi' || banks[paper]) return
+  loadHindiFont()
+  getData(`/data/pyq/hindi-${paper}.json`, FRESH).then((d) => { banks[paper] = d; tell() })
+    .catch(() => { want = 'en'; failed = true; tell() })
+}
+
+export function setPyqLang(lang, paper) {
+  want = lang
+  failed = false
+  try { localStorage.setItem(KEY, lang) } catch { /* private mode */ }
+  load(paper)
+  tell()
+}
+
+export function usePyqHindi(paper) {
+  const [, redraw] = useState({})
+  useEffect(() => {
+    listeners.add(redraw)
+    if (!restored) {
+      restored = true
+      try { if (localStorage.getItem(KEY) === 'hi') { want = 'hi'; tell() } } catch { /* private mode */ }
+    }
+    return () => { listeners.delete(redraw) }
+  }, [])
+  useEffect(() => { load(paper) }, [paper, want]) // eslint-disable-line react-hooks/exhaustive-deps
+  const bank = want === 'hi' ? banks[paper] : null
+  return {
+    hi: Boolean(bank),
+    failed,
+    say: (english, hindi) => (bank ? hindi : english),
+    hindiOf: (q) => bank?.questions[q.id],
+    passageOf: (id) => bank?.passages?.[id],
+    nameOf: (name) => bank?.names?.[name] ?? name,
+  }
+}

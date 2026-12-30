@@ -8,6 +8,8 @@ import { IN_LESSON } from './inLesson.js'
 
 export { SOLVED_YEARS } from './years.js'
 const years = import.meta.glob('./20*.js', { import: 'default' })
+// the Hindi sheets, written out more fully than the English: hi/<year>.js, { see, paper, tip? } by the same keys
+const hindiYears = import.meta.glob('./hi/20*.js', { import: 'default' })
 const lessonOf = new Map(Object.entries(IN_LESSON).flatMap(([lesson, ids]) => ids.map((id) => [id, lesson])))
 
 // -> { see, paper, why?, lesson? } or null when the question has no rough sheet
@@ -22,3 +24,5 @@ export async function loadSolution(q) {
   }
   return (await years[`./${q.year}.js`]?.())?.[key] || null
 }
+
+export const loadHindiSolution = async (q) => (await hindiYears[`./hi/${q.year}.js`]?.())?.[q.id.replace('csat-', '')] || null
