@@ -3818,5 +3818,123 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2020-gs3-03": [
+  {
+   "k": "data",
+   "h": "Transport: loss on the way",
+   "t": "30 to 40% of fruits and vegetables are lost.",
+   "s": [
+    [
+     "Drishti IAS: RBI on farmers’ share",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/middlemen-gain-as-farmers-earn-less-in-agri-produce-rbi"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Transport: cold chain",
+   "t": "India has 32 million tonnes of cold storage, against a need of 35 to 40.",
+   "s": [
+    [
+     "Drishti IAS: Agri-marketing, 2025",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reforming-agri-marketing-amid-trade-uncertainty"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Transport: few cold vehicles",
+   "t": "Government projects had added only 1,525 cold trucks and vans by December 2025.",
+   "s": [
+    [
+     "Drishti IAS: Food processing, Nov 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-food-processing-sector"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Marketing: distance",
+   "t": "A regulated market serves 406 sq km on average.",
+   "s": [
+    [
+     "PRS, Agriculture demand analysis 2025-26",
+     "https://prsindia.org/files/budget/budget_parliament/2025/DFG_Analysis_2025-26_Agriculture_&_Farmers_Welfare.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Marketing: small lots",
+   "t": "A small farmer cannot fill even one trolley, and sells to the village trader.",
+   "s": [
+    [
+     "Drishti IAS: Issues with agriculture",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/issues-with-agriculture-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Marketing: low share",
+   "t": "Farmers get 33% of the price for tomatoes, 36% for onions and 37% for potatoes.",
+   "s": [
+    [
+     "Drishti IAS: RBI on farmers’ share",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/middlemen-gain-as-farmers-earn-less-in-agri-produce-rbi"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "What works",
+   "t": "In milk, 70% reaches the farmer, through cooperatives.",
+   "s": [
+    [
+     "Drishti IAS: RBI on farmers’ share",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/middlemen-gain-as-farmers-earn-less-in-agri-produce-rbi"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Milk model for vegetables",
+   "t": "Village collection twice a day, with a cold van and quick payment.",
+   "s": [
+    [
+     "Drishti IAS: RBI on farmers’ share",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/middlemen-gain-as-farmers-earn-less-in-agri-produce-rbi"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Solar cold rooms",
+   "t": "Small ones of 5 to 10 tonnes in weekly markets.",
+   "s": [
+    [
+     "Drishti IAS: Food processing, Nov 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-food-processing-sector"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Book a truck by phone",
+   "t": "A shared truck service of farmer companies on e-NAM (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: e-NAM",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/expansion-of-national-agriculture-market-e-nam"
+    ]
+   ]
+  }
  ]
 }

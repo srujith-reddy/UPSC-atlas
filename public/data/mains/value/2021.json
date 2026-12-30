@@ -3791,5 +3791,233 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2021-gs3-03": [
+  {
+   "k": "case",
+   "h": "Security: Operation Barga",
+   "t": "Over 65% of 23 lakh share tenants were registered by 1993, so they could not be removed at will.",
+   "s": [
+    [
+     "Banerjee, Gertler and Ghatak: study of Operation Barga",
+     "https://econ.lse.ac.uk/staff/mghatak/My%20Papers/JPE.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Higher share of the crop",
+   "t": "Tenants who got more than half of the crop rose from 17% to 39% in a survey.",
+   "s": [
+    [
+     "Banerjee, Gertler and Ghatak: study of Operation Barga",
+     "https://econ.lse.ac.uk/staff/mghatak/My%20Papers/JPE.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Better yield",
+   "t": "Rice yield in West Bengal rose 69% between 1979 and 1993. The reform explains about 28% of productivity growth.",
+   "s": [
+    [
+     "Banerjee, Gertler and Ghatak: study of Operation Barga",
+     "https://econ.lse.ac.uk/staff/mghatak/My%20Papers/JPE.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Lower rent",
+   "t": "Fair rent came down to 20 to 25% of the crop in most States.",
+   "s": [
+    [
+     "Drishti IAS: Land reforms in India",
+     "https://www.drishtiias.com/to-the-points/paper3/land-reforms-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Social gain",
+   "t": "Tenants in Kerala and West Bengal got rights, which weakened the power of landlords.",
+   "s": [
+    [
+     "Drishti IAS: Land reforms in India",
+     "https://www.drishtiias.com/to-the-points/paper3/land-reforms-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "What was left",
+   "t": "Farm labourers and women gained little. Women hold only 14% of farm holdings.",
+   "s": [
+    [
+     "Drishti on women farmers, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/recognising-women-farmers-in-india"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Papers for tenants",
+   "t": "A crop certificate that opens loans and insurance.",
+   "s": [
+    [
+     "Drishti IAS: Unlocking land potential, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/unlocking-indias-land-potential"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Group farming",
+   "t": "Help women’s groups lease land together, as Kudumbashree does (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: Unlocking land potential, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/unlocking-indias-land-potential"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2021-gs3-13": [
+  {
+   "k": "data",
+   "h": "Feature: cover",
+   "t": "75% of villages and 50% of cities. About 81.35 crore people.",
+   "s": [
+    [
+     "Drishti IAS: SARTHAK-PDS scheme",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/sarthak-pds-scheme"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Feature: quantity",
+   "t": "5 kg a person each month, and 35 kg for the poorest families. Free since January 2023.",
+   "s": [
+    [
+     "Drishti IAS: SARTHAK-PDS scheme",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/sarthak-pds-scheme"
+    ],
+    [
+     "Drishti IAS: Modernising the PDS, June 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/modernizing-indias-public-distribution-system"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Feature: mothers and children",
+   "t": "Meals at Anganwadis and schools, and at least 6,000 rupees for mothers.",
+   "s": [
+    [
+     "Drishti IAS: Modernising the PDS, June 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/modernizing-indias-public-distribution-system"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Feature: women",
+   "t": "The eldest woman is the head of the household on the card.",
+   "s": [
+    [
+     "Drishti IAS: Modernising the PDS, June 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/modernizing-indias-public-distribution-system"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Feature: complaints",
+   "t": "State Food Commissions and district officers.",
+   "s": [
+    [
+     "Drishti IAS: Modernising the PDS, June 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/modernizing-indias-public-distribution-system"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "How far on hunger",
+   "t": "About 80.5 crore people get free grain each month, a floor against hunger.",
+   "s": [
+    [
+     "Drishti IAS: Modernising the PDS, June 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/modernizing-indias-public-distribution-system"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "How far on malnutrition",
+   "t": "Stunting fell from 38.4% (2015-16) to 29.3% (2023-24), but it is still high.",
+   "s": [
+    [
+     "Drishti IAS: SDG progress report, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/20th-statistics-day-and-sdgs-national-indicator-framework-progress-report-2026"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Gap",
+   "t": "28% leakage, and little protein or iron.",
+   "s": [
+    [
+     "Drishti IAS: Modernising the PDS, June 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/modernizing-indias-public-distribution-system"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Add pulses and oil",
+   "t": "Start with districts that have the highest stunting.",
+   "s": [
+    [
+     "Drishti IAS: Modernising the PDS, June 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/modernizing-indias-public-distribution-system"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Kitchen gardens",
+   "t": "Eggs, millets and greens from local women’s groups for Anganwadis.",
+   "s": [
+    [
+     "Drishti IAS: Food security, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reimagining-indias-food-security-paradigm"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Join food with water and health",
+   "t": "Track stunting, toilets and illness of each child on one card (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: SDG progress report, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/20th-statistics-day-and-sdgs-national-indicator-framework-progress-report-2026"
+    ]
+   ]
+  }
  ]
 }
