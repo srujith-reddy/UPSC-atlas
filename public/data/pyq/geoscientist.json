@@ -12511,7 +12511,8 @@
         "exam": "geoscientist",
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/05/QP_CGSPE26_GenStud_I_09022026.pdf",
         "microTopicId": "gs/governance/education-and-skill-schemes",
-        "answer": null,
+        "answer": "c",
+        "answer_src": "archive",
         "stem": "Which one of the following is the first State to universalize the pre-primary education formally?",
         "options": [
           "Kerala",
@@ -12818,7 +12819,7 @@
         "exam": "geoscientist",
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/05/QP_CGSPE26_GenStud_I_09022026.pdf",
         "microTopicId": "gs/geography/metamorphic-rocks",
-        "answer": "a",
+        "answer": "d",
         "answer_src": "archive",
         "stem": "Consider the following statements regarding metamorphic rocks :\n\nI. They undergo recrystallization and reorganization of the original minerals.\n\nII. Foliation and banding are associated with these rocks.\n\nIII. Gneissoid and syenite are examples of these rocks.\n\nWhich of the statements given above are correct?",
         "options": [
@@ -13041,7 +13042,8 @@
         "exam": "geoscientist",
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/05/QP_CGSPE26_GenStud_I_09022026.pdf",
         "microTopicId": "gs/economics/poverty-and-employment",
-        "answer": null,
+        "answer": "d",
+        "answer_src": "archive",
         "stem": "According to the World Bank Poverty and Equity Brief (October 2025), 46% of India’s poor lived in which of the following States?",
         "options": [
           "Bihar, Uttar Pradesh, Madhya Pradesh",
@@ -13178,7 +13180,7 @@
         "exam": "geoscientist",
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/05/QP_CGSPE26_GenStud_I_09022026.pdf",
         "microTopicId": "gs/ancient-history/harappan-town-planning",
-        "answer": "d",
+        "answer": "a",
         "stem": "Consider the following statements about town planning in the Lower Town of Mohenjo-daro :\n\nI. The length of the bricks was about twice the height.\n\nII. High platforms were built on which houses were constructed.\n\nIII. The houses were uniformly rectangular in plan.\n\nWhich of the statements given above are correct?",
         "options": [
           "I, II and III",
@@ -13186,7 +13188,7 @@
           "I and II only",
           "II and III only"
         ],
-        "answer_src": "editorial"
+        "answer_src": "archive"
       },
       {
         "id": "geoscientist-gs-2026-046",
@@ -13518,7 +13520,7 @@
         "exam": "geoscientist",
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/05/QP_CGSPE26_GenStud_I_09022026.pdf",
         "microTopicId": "gs/science-tech/chemical-reactions-and-solutions",
-        "answer": "c",
+        "answer": "d",
         "answer_src": "archive",
         "stem": "Consider the following statements : The polar nature of water makes it\n\nI. a very good solvent for ionic compounds\n\nII. to act as an amphoteric substance\n\nIII. to form hydrates of different types\n\nWhich of the statements given above are correct?",
         "options": [
@@ -13637,7 +13639,7 @@
         "exam": "geoscientist",
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/05/QP_CGSPE26_GenStud_I_09022026.pdf",
         "microTopicId": "gs/science-tech/atomic-structure-and-periodic-table",
-        "answer": "a",
+        "answer": "b",
         "stem": "Consider the following statements in respect of noble gases :\n\nI. They are p-block elements.\n\nII. They are highly active.\n\nIII. They have completely filled electronic configurations.\n\nWhich of the statements given above is/are correct?",
         "options": [
           "III only",
@@ -13952,7 +13954,7 @@
         "exam": "geoscientist",
         "paperUrl": "https://www.upsc.gov.in/uploads/2026/05/QP_CGSPE26_GenStud_I_09022026.pdf",
         "microTopicId": "gs/environment/ecological-concepts",
-        "answer": "d",
+        "answer": "c",
         "stem": "The conversion of nitrogen to ammonium by bacteria and cyanobacteria is called",
         "options": [
           "nitrification",
