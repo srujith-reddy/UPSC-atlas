@@ -4870,5 +4870,101 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2018-gs3-05": [
+  {
+   "k": "data",
+   "h": "The 1924 paper",
+   "t": "“Planck’s Law and the Hypothesis of Light Quanta” gave a new way to count light particles.",
+   "s": [
+    [
+     "Drishti IAS: Centenary of Bose-Einstein statistics",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/centenary-of-bose-einstein-statistics"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "The new idea",
+   "t": "Photons are identical, so swapping two of them does not make a new case.",
+   "s": [
+    [
+     "Drishti IAS: Centenary of Bose-Einstein statistics",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/centenary-of-bose-einstein-statistics"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Work with Einstein",
+   "t": "Einstein extended it to atoms. Particles that follow the rule are called bosons.",
+   "s": [
+    [
+     "Drishti IAS: Mains 2018 GS 3 answers",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-3-2018"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Change 1: two families",
+   "t": "Bosons can share one state. Fermions such as electrons cannot.",
+   "s": [
+    [
+     "Drishti IAS: Mains 2018 GS 3 answers",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-3-2018"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Change 2: new state of matter",
+   "t": "Atoms near absolute zero act as one. It was seen in 1995 and won the 2001 Nobel Prize.",
+   "s": [
+    [
+     "Drishti IAS: Centenary of Bose-Einstein statistics",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/centenary-of-bose-einstein-statistics"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Change 3: laser",
+   "t": "Many photons in one state make laser light possible.",
+   "s": [
+    [
+     "Drishti IAS: Mains 2018 GS 3 answers",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-3-2018"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Honours",
+   "t": "Padma Vibhushan in 1954 and National Professor in 1959.",
+   "s": [
+    [
+     "Drishti IAS: Centenary of Bose-Einstein statistics",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/centenary-of-bose-einstein-statistics"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Today",
+   "t": "Quantum computers and sensors build on this physics. India has a National Quantum Mission.",
+   "s": [
+    [
+     "Drishti IAS: R&D ecosystem, Sept 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-r-d-ecosystem"
+    ]
+   ]
+  }
  ]
 }
