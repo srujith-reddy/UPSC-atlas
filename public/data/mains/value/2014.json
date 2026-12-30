@@ -314,5 +314,138 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2014-gs3-08": [
+  {
+   "k": "scheme",
+   "h": "National Urban Transport Policy, 2006",
+   "t": "It asks cities to give road space to people, not vehicles, so buses, walking and cycling come first.",
+   "s": [
+    [
+     "ORF on two decades of the policy",
+     "https://www.orfonline.org/expert-speak/two-decades-on-the-nutp-remains-a-roadblock-to-people-centric-mobility"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Bus rapid transit: a few successes",
+   "t": "Only Ahmedabad, Surat and Pune went beyond the pilot stage, and none built its full network.",
+   "s": [
+    [
+     "ORF on bus rapid transit, 2020",
+     "https://www.orfonline.org/expert-speak/have-indian-cities-bid-farewell-bus-rapid-transit-system"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Bus rapid transit: many failures",
+   "t": "Delhi, Bhopal and Jodhpur dropped it, and Indore decided to remove its 11.5 km corridor in 2024. Weak planning and enforcement were the reasons.",
+   "s": [
+    [
+     "ORF on two decades of the policy",
+     "https://www.orfonline.org/expert-speak/two-decades-on-the-nutp-remains-a-roadblock-to-people-centric-mobility"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Metro: built, but underused",
+   "t": "1,159 km in 26 cities by 2026, but most lines carry only 25 to 30% of expected riders.",
+   "s": [
+    [
+     "Akhileshwar Sahay on India’s metros, 2026",
+     "https://akhileshwarsahay.substack.com/p/1159-kilometres-of-ambition-metro"
+    ],
+    [
+     "ThePrint on the IIT Delhi metro report",
+     "https://theprint.in/india/not-enough-commuters-metros-have-less-than-50-projected-ridership-says-iit-d-report/1907526/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Metro takes the money, buses do not",
+   "t": "Metro gets ₹30,996 crore in 2026-27 and PM-eBus Sewa only ₹500 crore.",
+   "s": [
+    [
+     "PRS on Housing and Urban Affairs, 2026-27",
+     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-housing-and-urban-affairs"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Still moving vehicles",
+   "t": "Bengaluru proposed a 37 km two-level elevated road for ₹9,800 crore. Such roads bring in more cars, so relief is short.",
+   "s": [
+    [
+     "ORF on two decades of the policy",
+     "https://www.orfonline.org/expert-speak/two-decades-on-the-nutp-remains-a-roadblock-to-people-centric-mobility"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "People leave public transport",
+   "t": "Riders are falling in most cities as people buy two-wheelers and cars.",
+   "s": [
+    [
+     "ThePrint on the IIT Delhi metro report",
+     "https://theprint.in/india/not-enough-commuters-metros-have-less-than-50-projected-ridership-says-iit-d-report/1907526/"
+    ]
+   ]
+  },
+  {
+   "k": "committee",
+   "h": "Parliament’s Standing Committee, 2024",
+   "t": "Metros do not pay in smaller cities. It suggested bus rapid transit, light rail and regional rail.",
+   "s": [
+    [
+     "PRS on Housing and Urban Affairs, 2026-27",
+     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-housing-and-urban-affairs"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Make the policy a law",
+   "t": "Bind cities to spend a fixed share on buses, footpaths and cycle tracks.",
+   "s": [
+    [
+     "ORF on two decades of the policy",
+     "https://www.orfonline.org/expert-speak/two-decades-on-the-nutp-remains-a-roadblock-to-people-centric-mobility"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Count people, not cars",
+   "t": "Judge each road project by the number of people it moves in an hour.",
+   "s": [
+    [
+     "ORF on two decades of the policy",
+     "https://www.orfonline.org/expert-speak/two-decades-on-the-nutp-remains-a-roadblock-to-people-centric-mobility"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Protected bus lanes",
+   "t": "Use cameras to fine cars in bus lanes, because weak enforcement ended earlier corridors.",
+   "s": [
+    [
+     "ORF on two decades of the policy",
+     "https://www.orfonline.org/expert-speak/two-decades-on-the-nutp-remains-a-roadblock-to-people-centric-mobility"
+    ]
+   ]
+  }
  ]
 }

@@ -732,5 +732,265 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2021-gs1-17": [
+  {
+   "k": "data",
+   "h": "Economic: jobs and exports",
+   "t": "Bengaluru has about 16 lakh IT workers and about 38 to 40% of India’s IT exports.",
+   "s": [
+    [
+     "Anantam IAS on Bengaluru",
+     "https://anantamias.com/silicon-valley-of-india/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Economic: a whole State changes",
+   "t": "Hyderabad’s IT exports were ₹2.68 lakh crore in 2023-24. IT makes up half of Telangana’s exports.",
+   "s": [
+    [
+     "Wikipedia on Telangana’s software industry",
+     "https://en.wikipedia.org/wiki/Software_industry_in_Telangana"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Economic: gains stay in few cities",
+   "t": "Six cities hold 88.4% of jobs in global capability centres.",
+   "s": [
+    [
+     "YourStory, Dec 2026",
+     "https://yourstory.com/enterprise-story/2026/12/india-2500-gcc-employing-3-million-professionals-quess-corp"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Social: high incomes",
+   "t": "Bengaluru has India’s highest average household income, ₹28.33 lakh a year.",
+   "s": [
+    [
+     "PRICE and Tata Sons report, July 2026",
+     "https://vaidsics.com/current-affairs/indias-top-100-cities-drive-consumption-growth"
+    ]
+   ]
+  },
+  {
+   "k": "case",
+   "h": "Social: a village becomes a suburb",
+   "t": "Bellandur in Bengaluru grew by 290% between 2001 and 2011. A builder estimated that 80% of flats there are bought by IT workers.",
+   "s": [
+    [
+     "Wikipedia on Bellandur",
+     "https://en.wikipedia.org/wiki/Bellandur"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Social: others are priced out",
+   "t": "Rents in Bengaluru’s main tech areas rise by 15 to 20% a year.",
+   "s": [
+    [
+     "Anantam IAS on Bengaluru",
+     "https://anantamias.com/silicon-valley-of-india/"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Cost: traffic",
+   "t": "Jams on the 17 km Outer Ring Road cost over $15 billion a year in lost revenue, by the companies’ own estimate.",
+   "s": [
+    [
+     "Deccan Herald on Outer Ring Road",
+     "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fbengaluru%2Fannual-cost-of-traffic-menace-on-outer-ring-road-over-15-billion-reveals-report-2705269"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Cost: lakes and land",
+   "t": "From 1973 to 2013, Bengaluru’s paved area rose 925% and its water bodies fell 79%.",
+   "s": [
+    [
+     "IISc report on Bengaluru",
+     "https://wgbis.ces.iisc.ac.in/energy/water/paper/ETR93/bangalore.html"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Take IT jobs to smaller cities",
+   "t": "Give office space and skilling support for new centres outside the six big cities.",
+   "s": [
+    [
+     "YourStory, Dec 2026",
+     "https://yourstory.com/enterprise-story/2026/12/india-2500-gcc-employing-3-million-professionals-quess-corp"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Transit before tech parks",
+   "t": "Approve new parks only along metro or bus lines, with shared company buses.",
+   "s": [
+    [
+     "Deccan Herald on Outer Ring Road",
+     "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fbengaluru%2Fannual-cost-of-traffic-menace-on-outer-ring-road-over-15-billion-reveals-report-2705269"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Rental homes for support staff",
+   "t": "Reserve part of tech-park land for affordable rentals for guards, cleaners and drivers.",
+   "s": [
+    [
+     "Anantam IAS on Bengaluru",
+     "https://anantamias.com/silicon-valley-of-india/"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2021-gs1-18": [
+  {
+   "k": "data",
+   "h": "Objective: understand population change",
+   "t": "Students learn how population affects family, society, economy and environment, so that they can make informed choices.",
+   "s": [
+    [
+     "Drishti on population education",
+     "https://www.drishtiias.com/mains-practice-question/question-1275"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Objective: responsible family life",
+   "t": "It builds responsibility about family size and awareness of population policy. It does not force a number.",
+   "s": [
+    [
+     "Drishti on population education",
+     "https://www.drishtiias.com/mains-practice-question/question-1275"
+    ]
+   ]
+  },
+  {
+   "k": "scheme",
+   "h": "Population Education Programme, 1980",
+   "t": "Brought the subject into schools as a central scheme, with UNFPA support.",
+   "s": [
+    [
+     "Drishti on population education",
+     "https://www.drishtiias.com/mains-practice-question/question-1275"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "scheme",
+   "h": "National Population Policy 2000",
+   "t": "Asked for population education from school level, free schooling to age 14, and dropout below 20%. Its long-term goal was a stable population by 2045.",
+   "s": [
+    [
+     "National Population Policy 2000",
+     "https://www.py.gov.in/sites/default/files/nationalpopulationpolicy.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Why it is still needed: early marriage",
+   "t": "23.3% of young women had married before 18, and 7.9% of girls aged 15 to 19 were mothers or pregnant (NFHS-5).",
+   "s": [
+    [
+     "Drishti on NFHS-5 and women",
+     "https://www.drishtiias.com/daily-news-editorials/nfhs-5-a-women-centric-analysis"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "The content must change now",
+   "t": "India’s fertility rate is 1.9, so lessons must also cover ageing, health and gender, not only small families.",
+   "s": [
+    [
+     "SRS 2024, summary",
+     "https://www.insightsonindia.com/2026/05/28/the-sample-registration-system-srs-statistical-report-2024/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Bihar differs from Delhi",
+   "t": "Fertility was 3.0 in Bihar but 1.4 in Delhi (SRS 2021), so one syllabus will not suit all.",
+   "s": [
+    [
+     "PMF IAS on fertility",
+     "https://www.pmfias.com/indias-total-fertility-rate/"
+    ]
+   ]
+  },
+  {
+   "k": "judgement",
+   "h": "Devika Biswas, 2016",
+   "t": "The Supreme Court made reproductive health part of Article 21 and barred sterilisation targets. Education and consent are the lawful route.",
+   "s": [
+    [
+     "Global Health & Human Rights Database",
+     "https://www.globalhealthrights.org/devika-biswas-v-union-of-india/"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Different lessons for different States",
+   "t": "Teach delay of marriage in Bihar, and ageing and care in Kerala.",
+   "s": [
+    [
+     "PMF IAS on fertility",
+     "https://www.pmfias.com/indias-total-fertility-rate/"
+    ],
+    [
+     "SRS 2024, summary",
+     "https://www.insightsonindia.com/2026/05/28/the-sample-registration-system-srs-statistical-report-2024/"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Reach girls who left school",
+   "t": "Only 41% of women have 10 or more years of schooling. Use self-help groups and anganwadis.",
+   "s": [
+    [
+     "Drishti on NFHS-5 and women",
+     "https://www.drishtiias.com/daily-news-editorials/nfhs-5-a-women-centric-analysis"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Bring boys and men in",
+   "t": "Teach shared responsibility for contraception and care, not only girls’ duties.",
+   "s": [
+    [
+     "Drishti on NFHS-5 and women",
+     "https://www.drishtiias.com/daily-news-editorials/nfhs-5-a-women-centric-analysis"
+    ]
+   ]
+  }
  ]
 }

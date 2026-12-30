@@ -625,5 +625,357 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2015-gs1-09": [
+  {
+   "k": "data",
+   "h": "Poverty leads to more children",
+   "t": "Fertility is 2.6 in the poorest fifth of homes and 1.6 in the richest (NFHS-5).",
+   "s": [
+    [
+     "PMF IAS on fertility",
+     "https://www.pmfias.com/indias-total-fertility-rate/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Why the poor have larger families",
+   "t": "Poor women use modern contraception less: 48.4%, against 64.7% among the richest. Low schooling and early marriage add to this.",
+   "s": [
+    [
+     "PMF IAS on fertility",
+     "https://www.pmfias.com/indias-total-fertility-rate/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Population growth can deepen poverty",
+   "t": "In eastern UP and Bihar the average farm is under 1 hectare. Each division makes it harder to live on.",
+   "s": [
+    [
+     "Civilsdaily on the Ganga basin",
+     "https://www.civilsdaily.com/mains/discuss-the-distribution-and-density-of-population-in-the-ganga-river-basin-with-special-reference-to-land-soil-and-water-resources/"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "But poverty fell while population grew",
+   "t": "Poverty by NITI Aayog’s index fell from 29.17% in 2013-14 to 11.28% in 2022-23. So numbers alone do not cause poverty.",
+   "s": [
+    [
+     "Insights IAS, 30 Dec 2026",
+     "https://insightsonindia.com/2026/12/30/poverty-reduction-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Kerala: development came first",
+   "t": "Fertility is 1.3 in Kerala and infant mortality is 8. When children survive and girls study, families become smaller.",
+   "s": [
+    [
+     "SRS 2024, summary",
+     "https://www.insightsonindia.com/2026/05/28/the-sample-registration-system-srs-statistical-report-2024/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "scheme",
+   "h": "National Population Policy 2000",
+   "t": "It treated both together: contraception and health now, schooling and incomes for the long term.",
+   "s": [
+    [
+     "National Population Policy 2000",
+     "https://www.py.gov.in/sites/default/files/nationalpopulationpolicy.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "judgement",
+   "h": "Devika Biswas, 2016",
+   "t": "The Supreme Court barred sterilisation targets and camps. Pressure on poor families is not a lawful answer.",
+   "s": [
+    [
+     "Global Health & Human Rights Database",
+     "https://www.globalhealthrights.org/devika-biswas-v-union-of-india/"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "A large population can be an asset",
+   "t": "66.4% of Indians are aged 15 to 59. They reduce poverty only if they get skills and jobs.",
+   "s": [
+    [
+     "SRS 2024, summary",
+     "https://www.insightsonindia.com/2026/05/28/the-sample-registration-system-srs-statistical-report-2024/"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Work on both causes together",
+   "t": "In high-fertility districts, join girls’ schooling, health and contraception with jobs.",
+   "s": [
+    [
+     "PMF IAS on fertility",
+     "https://www.pmfias.com/indias-total-fertility-rate/"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Meet the unmet need",
+   "t": "Stock a choice of contraceptives at every sub-centre in the poorest districts.",
+   "s": [
+    [
+     "PMF IAS on fertility",
+     "https://www.pmfias.com/indias-total-fertility-rate/"
+    ],
+    [
+     "Global Health & Human Rights Database",
+     "https://www.globalhealthrights.org/devika-biswas-v-union-of-india/"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2015-gs1-11": [
+  {
+   "k": "data",
+   "h": "Within India: faster in the 2000s",
+   "t": "People who moved for work rose from 2.6 crore (1991) to 3.3 crore (2001) and 5.1 crore (2011).",
+   "s": [
+    [
+     "Economic Survey 2016-17, chapter 12",
+     "https://www.indiabudget.gov.in/budget2017-2018/es2016-17/echap12.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Within India: more women",
+   "t": "Women moving for work rose from 40 lakh in 2001 to 90 lakh in 2011, almost twice the growth rate of men.",
+   "s": [
+    [
+     "Economic Survey 2016-17, chapter 12",
+     "https://www.indiabudget.gov.in/budget2017-2018/es2016-17/echap12.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Within India: new routes",
+   "t": "People no longer go only to Mumbai, Delhi and Kolkata. Surat now pulls workers from nearby Maharashtra districts.",
+   "s": [
+    [
+     "Economic Survey 2016-17, chapter 12",
+     "https://www.indiabudget.gov.in/budget2017-2018/es2016-17/echap12.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Within India: a later slowdown",
+   "t": "Migrants of all kinds fell from 45.58 crore in 2011 to an estimated 40.20 crore in 2023, by an estimate for the PM’s economic advisers.",
+   "s": [
+    [
+     "Drishti on the EAC-PM migration paper",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/eac-pm-report-on-domestic-migration"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Outside India: from the Gulf to the West",
+   "t": "Gulf countries’ share of remittances fell from about 47% (2016-17) to 38% (2023-24). The US is now first with 27.7%.",
+   "s": [
+    [
+     "Fizen, from RBI data, 2026",
+     "https://blog.fizen.io/india-remittances-record-144-billion-2026/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Outside India: higher earnings",
+   "t": "Net private transfers reached a record $144.8 billion in 2025-26, as skilled workers earn more.",
+   "s": [
+    [
+     "Fizen, from RBI data, 2026",
+     "https://blog.fizen.io/india-remittances-record-144-billion-2026/"
+    ]
+   ]
+  },
+  {
+   "k": "case",
+   "h": "The weak side: Covid-19, 2020",
+   "t": "Millions of workers went back home when cities shut, because they had no local ration, rent or job security.",
+   "s": [
+    [
+     "SuperKalam model answer",
+     "https://superkalam.com/blog/upsc-2015-mains-gs1-model-answer---discuss-the-changes-in-the-trends-of-labour-migration-within-and-outside-india-in-the-last-four-decades"
+    ]
+   ]
+  },
+  {
+   "k": "case",
+   "h": "New limits abroad: the US",
+   "t": "A 1% US tax on cash remittances began in January 2026.",
+   "s": [
+    [
+     "Fizen, from RBI data, 2026",
+     "https://blog.fizen.io/india-remittances-record-144-billion-2026/"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Benefits that move with workers",
+   "t": "Let ration, health cover and construction worker benefits work in every State.",
+   "s": [
+    [
+     "Economic Survey 2016-17, chapter 12",
+     "https://www.indiabudget.gov.in/budget2017-2018/es2016-17/echap12.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Count migrants more often",
+   "t": "Publish a yearly estimate between Censuses, as the PM’s economic advisers did in 2024.",
+   "s": [
+    [
+     "Drishti on the EAC-PM migration paper",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/eac-pm-report-on-domestic-migration"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2015-gs1-19": [
+  {
+   "k": "data",
+   "h": "Cities and villages already overlap",
+   "t": "Census towns rose from 1,362 to 3,894 between 2001 and 2011. These are villages that became urban in work and density.",
+   "s": [
+    [
+     "Census 2011 urban results",
+     "https://mohua.gov.in/upload/uploadfiles/files/CensusResult_2011%5b1%5d.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Cities depend on village workers",
+   "t": "People who moved for work rose to 5.1 crore in 2011, from 3.3 crore in 2001.",
+   "s": [
+    [
+     "Economic Survey 2016-17, chapter 12",
+     "https://www.indiabudget.gov.in/budget2017-2018/es2016-17/echap12.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Good villages reduce pressure",
+   "t": "Domestic migrants fell by about 12% between 2011 and 2023. The paper credits rural roads, health cover and loans near home.",
+   "s": [
+    [
+     "Drishti on the EAC-PM migration paper",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/eac-pm-report-on-domestic-migration"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "scheme",
+   "h": "Rurban Mission, 2016",
+   "t": "Built 300 clusters of villages with urban services. About 55% of the planned works were done or nearly done by December 2021.",
+   "s": [
+    [
+     "Raah UPSC on PURA and Rurban",
+     "https://m.raahupsc.com/articles/pura"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "PURA: a lesson",
+   "t": "The idea of urban services in villages was right, but it failed when left to private firms alone.",
+   "s": [
+    [
+     "Raah UPSC on PURA and Rurban",
+     "https://m.raahupsc.com/articles/pura"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Smart cities alone reach few",
+   "t": "Area projects served about 9% of an average city’s people.",
+   "s": [
+    [
+     "The Week, 12 Oct 2026",
+     "https://www.theweek.in/news/biz-tech/2026/10/12/indias-smart-cities-how-smart-are-they-really.html"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "The city edge is changing fast",
+   "t": "Non-farm land in Ghaziabad grew by 18.7% in ten years to 2022-23. City and village need one plan.",
+   "s": [
+    [
+     "EAC-PM paper on suburbs, Dec 2024",
+     "https://eacpm.gov.in/wp-content/uploads/2024/12/FINAL-Urbanization-Tales-of-a-few-cities-Publication-Version.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "One plan for city and villages",
+   "t": "Use the District and Metropolitan Planning Committees (Articles 243ZD and 243ZE) for shared water, roads and waste.",
+   "s": [
+    [
+     "BharatNotes on urbanisation",
+     "https://bharatnotes.com/subjects/society/indian-society/urbanisation-problems-remedies/"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Farm supply chains to the city",
+   "t": "Build village cold storage and collection centres that sell directly to nearby city markets.",
+   "s": [
+    [
+     "Raah UPSC on PURA and Rurban",
+     "https://m.raahupsc.com/articles/pura"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Return treated water",
+   "t": "Cities can supply treated sewage water to nearby farms and leave fresh water for drinking.",
+   "s": [
+    [
+     "PRS on Housing and Urban Affairs, 2026-27",
+     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-housing-and-urban-affairs"
+    ]
+   ]
+  }
  ]
 }

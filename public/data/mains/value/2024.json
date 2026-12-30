@@ -283,5 +283,247 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2024-gs1-05": [
+  {
+   "k": "data",
+   "h": "Pull of income",
+   "t": "The six biggest cities have an average household income of about ₹23 lakh a year, against ₹12 lakh in cities of 5 to 15 lakh people.",
+   "s": [
+    [
+     "PRICE and Tata Sons report, July 2026",
+     "https://vaidsics.com/current-affairs/indias-top-100-cities-drive-consumption-growth"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Pull of good jobs",
+   "t": "Six cities hold 88.4% of jobs in India’s global capability centres.",
+   "s": [
+    [
+     "YourStory, Dec 2026",
+     "https://yourstory.com/enterprise-story/2026/12/india-2500-gcc-employing-3-million-professionals-quess-corp"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Known routes",
+   "t": "Workers from Uttar Pradesh, Bihar and Madhya Pradesh go mostly to Delhi, Maharashtra, Tamil Nadu and Gujarat. Earlier migrants help new ones find work and a room.",
+   "s": [
+    [
+     "Economic Survey 2016-17, chapter 12",
+     "https://www.indiabudget.gov.in/budget2017-2018/es2016-17/echap12.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Better public transport",
+   "t": "61% of India’s 47,650 city buses run in just nine megacities.",
+   "s": [
+    [
+     "PRS on Housing and Urban Affairs, 2026-27",
+     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-housing-and-urban-affairs"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "The scale of concentration",
+   "t": "In 2011, 53 cities with over a million people held 42.6% of the urban population, up from 37.8% in 2001.",
+   "s": [
+    [
+     "Census 2011 urban results",
+     "https://mohua.gov.in/upload/uploadfiles/files/CensusResult_2011%5b1%5d.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Smaller cities can also pull",
+   "t": "Surat attracts workers from nearby districts of Maharashtra who might have gone to Mumbai. Jobs matter more than size.",
+   "s": [
+    [
+     "Economic Survey 2016-17, chapter 12",
+     "https://www.indiabudget.gov.in/budget2017-2018/es2016-17/echap12.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "The pull may be weakening",
+   "t": "Domestic migrants fell by about 12%, from 45.58 crore in 2011 to an estimated 40.20 crore in 2023. The paper credits better services and jobs near home.",
+   "s": [
+    [
+     "Drishti on the EAC-PM migration paper",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/eac-pm-report-on-domestic-migration"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Build more Surats",
+   "t": "Put industry clusters, rental housing and rail links in mid-size cities that already have an industry.",
+   "s": [
+    [
+     "Economic Survey 2016-17, chapter 12",
+     "https://www.indiabudget.gov.in/budget2017-2018/es2016-17/echap12.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Buses for smaller towns",
+   "t": "Give small cities first claim on the 10,000 PM-eBus Sewa buses.",
+   "s": [
+    [
+     "PRS on Housing and Urban Affairs, 2026-27",
+     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-housing-and-urban-affairs"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2024-gs1-07": [
+  {
+   "k": "data",
+   "h": "The threshold",
+   "t": "Fertility below about 2.1 births per woman, if it lasts, leads to an ageing and then a shrinking population. This is the core of the idea.",
+   "s": [
+    [
+     "UN World Population Prospects 2024",
+     "https://population.un.org/wpp/assets/Files/WPP2024_Key-Messages.pdf"
+    ],
+    [
+     "Wikipedia on sub-replacement fertility",
+     "https://en.wikipedia.org/wiki/Demographic_Winter"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Yes: births are falling",
+   "t": "The world average fell from 3.3 births per woman in 1990 to 2.3 in 2024. More than half of all countries are below 2.1.",
+   "s": [
+    [
+     "UN World Population Prospects 2024",
+     "https://population.un.org/wpp/assets/Files/WPP2024_Key-Messages.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Yes: some are already shrinking",
+   "t": "In 63 countries and areas, with 28% of the world’s people, population had peaked before 2024.",
+   "s": [
+    [
+     "UN World Population Prospects 2024",
+     "https://population.un.org/wpp/assets/Files/WPP2024_Key-Messages.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "The coldest cases",
+   "t": "South Korea’s fertility was 0.72 in 2024 and China’s 0.84 in 2025.",
+   "s": [
+    [
+     "Wikipedia on sub-replacement fertility",
+     "https://en.wikipedia.org/wiki/Demographic_Winter"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Not yet for the whole world",
+   "t": "World population will grow from 8.2 billion (2024) to about 10.3 billion in the mid-2080s, and then fall slowly.",
+   "s": [
+    [
+     "UN World Population Prospects 2024",
+     "https://population.un.org/wpp/assets/Files/WPP2024_Key-Messages.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "An uneven world",
+   "t": "126 countries and areas will keep growing up to 2054. Fertility is still about 6 in Chad and Somalia.",
+   "s": [
+    [
+     "UN World Population Prospects 2024",
+     "https://population.un.org/wpp/assets/Files/WPP2024_Key-Messages.pdf"
+    ],
+    [
+     "Wikipedia on sub-replacement fertility",
+     "https://en.wikipedia.org/wiki/Demographic_Winter"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "India: early signs",
+   "t": "India’s fertility rate is 1.9. It is 1.2 in Delhi and 1.3 in Kerala (SRS 2024).",
+   "s": [
+    [
+     "SRS 2024, summary",
+     "https://www.insightsonindia.com/2026/05/28/the-sample-registration-system-srs-statistical-report-2024/"
+    ]
+   ]
+  },
+  {
+   "k": "case",
+   "h": "Force does not work: Romania",
+   "t": "The Ceaușescu government pushed births by restricting abortion. Over 9,000 women died from illegal abortions.",
+   "s": [
+    [
+     "Wikipedia on sub-replacement fertility",
+     "https://en.wikipedia.org/wiki/Demographic_Winter"
+    ]
+   ]
+  },
+  {
+   "k": "case",
+   "h": "Reversing it is hard: China",
+   "t": "China moved from one child to two in 2016 and to three in 2021, but fertility kept falling.",
+   "s": [
+    [
+     "Wikipedia on sub-replacement fertility",
+     "https://en.wikipedia.org/wiki/Demographic_Winter"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Make children affordable",
+   "t": "Cut the cost of childcare and housing and protect jobs after childbirth. These costs are main reasons for small families.",
+   "s": [
+    [
+     "Wikipedia on sub-replacement fertility",
+     "https://en.wikipedia.org/wiki/Demographic_Winter"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Plan migration between regions",
+   "t": "Agree on legal, skill-based migration from young countries to ageing ones.",
+   "s": [
+    [
+     "UN World Population Prospects 2024",
+     "https://population.un.org/wpp/assets/Files/WPP2024_Key-Messages.pdf"
+    ]
+   ]
+  }
  ]
 }

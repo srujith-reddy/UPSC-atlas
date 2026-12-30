@@ -924,5 +924,266 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2013-gs1-15": [
+  {
+   "k": "data",
+   "h": "Slums",
+   "t": "6.55 crore people lived in slums in 2011, 25% more than in 2001.",
+   "s": [
+    [
+     "PRS on Housing and Urban Affairs, 2026-27",
+     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-housing-and-urban-affairs"
+    ],
+    [
+     "Unite4India on slums and Jaga Mission",
+     "https://unite4india.com/poverty/housing-shortage-india-slums-pmay-jaga-mission/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Housing shortage",
+   "t": "1.88 crore homes were short in 2012. In most cases the family had a house, but it was too crowded.",
+   "s": [
+    [
+     "Unite4India on slums and Jaga Mission",
+     "https://unite4india.com/poverty/housing-shortage-india-slums-pmay-jaga-mission/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Old divisions in new cities",
+   "t": "Caste groups live apart in the metros, and the divide is sharpest from street to street.",
+   "s": [
+    [
+     "Ideas for India on segregation",
+     "https://www.ideasforindia.in/topics/urbanisation/residential-segregation-in-urban-india-and-persistence-of-caste-i"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Lonely elders",
+   "t": "20% of urban elders live alone, against 10% in villages (NSO).",
+   "s": [
+    [
+     "Unite4India on ageing",
+     "https://unite4india.com/poverty/ageing-india-elders-no-care-plan/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Unhealthy surroundings",
+   "t": "About half of urban sewage is not treated. It flows into rivers and lakes near poor homes.",
+   "s": [
+    [
+     "PRS on Housing and Urban Affairs, 2026-27",
+     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-housing-and-urban-affairs"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Unplanned towns",
+   "t": "3,894 census towns in 2011 were urban in character but had no municipal body.",
+   "s": [
+    [
+     "Census 2011 urban results",
+     "https://mohua.gov.in/upload/uploadfiles/files/CensusResult_2011%5b1%5d.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "judgement",
+   "h": "Olga Tellis, 1985",
+   "t": "The Supreme Court said that the right to life includes livelihood. Pavement dwellers must be heard before eviction.",
+   "s": [
+    [
+     "Drishti on Olga Tellis",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/olga-tellis-case-1985"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "committee",
+   "h": "High Powered Expert Committee, 2011",
+   "t": "The Isher Ahluwalia committee said that stronger finances for city governments are the key reform.",
+   "s": [
+    [
+     "BharatNotes on urbanisation",
+     "https://bharatnotes.com/subjects/society/indian-society/urbanisation-problems-remedies/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Land rights for slum families",
+   "t": "Follow Odisha’s Jaga Mission: joint titles, then drains, water and toilets on the same site.",
+   "s": [
+    [
+     "Unite4India on slums and Jaga Mission",
+     "https://unite4india.com/poverty/housing-shortage-india-slums-pmay-jaga-mission/"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Municipal status for census towns",
+   "t": "Set a time limit for States to give them an urban body and a town plan.",
+   "s": [
+    [
+     "Census 2011 urban results",
+     "https://mohua.gov.in/upload/uploadfiles/files/CensusResult_2011%5b1%5d.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Neighbourhood care for elders",
+   "t": "Regular visits by trained local volunteers to elders who live alone.",
+   "s": [
+    [
+     "SPRF paper on elderly care, 2025",
+     "https://sprf.in/wp-content/uploads/2025/09/Elderly-Care-Paper.pdf"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2013-gs1-17": [
+  {
+   "k": "data",
+   "h": "Harm: living alone",
+   "t": "20% of urban and 10% of rural elders live alone (NSO). In about three of four cases, children had moved for work, marriage or study.",
+   "s": [
+    [
+     "Unite4India on ageing",
+     "https://unite4india.com/poverty/ageing-india-elders-no-care-plan/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "report",
+   "h": "Harm: health of parents left behind",
+   "t": "In a study in Dharwad, 22.9% of elders said that a child’s migration had made their health worse. It was 39% among women and 6% among men.",
+   "s": [
+    [
+     "UNFPA working paper, Dharwad study",
+     "https://india.unfpa.org/sites/default/files/pub-pdf/WP-IV.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Harm: no safety net",
+   "t": "78% of elders have no pension, and only 18% have health insurance (LASI 2021).",
+   "s": [
+    [
+     "SPRF paper on elderly care, 2025",
+     "https://sprf.in/wp-content/uploads/2025/09/Elderly-Care-Paper.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Harm: loss of respect",
+   "t": "In a 2024 HelpAge survey, 7% of elders reported abuse. Sons were the most common abusers (42%).",
+   "s": [
+    [
+     "Unite4India on ageing",
+     "https://unite4india.com/poverty/ageing-india-elders-no-care-plan/"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Gain: money from abroad",
+   "t": "Net private transfers reached $144.8 billion in 2025-26. Part of this pays for parents’ homes and treatment.",
+   "s": [
+    [
+     "Fizen, from RBI data, 2026",
+     "https://blog.fizen.io/india-remittances-record-144-billion-2026/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "report",
+   "h": "Gain or no change for many",
+   "t": "In the same Dharwad study, 72.1% saw no effect on health and 5% saw improvement. So the effect depends on income and education.",
+   "s": [
+    [
+     "UNFPA working paper, Dharwad study",
+     "https://india.unfpa.org/sites/default/files/pub-pdf/WP-IV.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "scheme",
+   "h": "Ayushman Bharat for all aged 70 and above, 2024",
+   "t": "Free treatment up to ₹5 lakh a year, whatever the income.",
+   "s": [
+    [
+     "SPRF paper on elderly care, 2025",
+     "https://sprf.in/wp-content/uploads/2025/09/Elderly-Care-Paper.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "scheme",
+   "h": "Old age pension (IGNOAPS)",
+   "t": "The Centre pays only ₹200 a month, and ₹500 from age 80. The amount has hardly changed in over a decade.",
+   "s": [
+    [
+     "Unite4India on ageing",
+     "https://unite4india.com/poverty/ageing-india-elders-no-care-plan/"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Raise and index the pension",
+   "t": "Link the central pension to prices, starting with widows and people above 80.",
+   "s": [
+    [
+     "Unite4India on ageing",
+     "https://unite4india.com/poverty/ageing-india-elders-no-care-plan/"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Care where children have left",
+   "t": "Set up day-care centres and home visits first in districts with high out-migration.",
+   "s": [
+    [
+     "SPRF paper on elderly care, 2025",
+     "https://sprf.in/wp-content/uploads/2025/09/Elderly-Care-Paper.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Trained home carers",
+   "t": "Create a certified care-worker course, which also gives jobs to local women.",
+   "s": [
+    [
+     "Unite4India on ageing",
+     "https://unite4india.com/poverty/ageing-india-elders-no-care-plan/"
+    ]
+   ]
+  }
  ]
 }

@@ -328,7 +328,7 @@
   {
    "k": "data",
    "h": "Donor priorities",
-   "t": "In 2014, 46% of aid contracts studied went to firms in the donor’s own country. Local people had little say.",
+   "t": "In 2014, 46% of aid contracts studied went to firms in the donor’s own country.",
    "s": [
     [
      "Eurodad on tied aid",
@@ -439,6 +439,111 @@
     [
      "World Bank, Localizing Development",
      "https://openknowledge.worldbank.org/entities/publication/7ec97d6d-602c-5525-858a-0bfc6cafff7f"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2022-gs1-09": [
+  {
+   "k": "data",
+   "h": "The new middle class",
+   "t": "Middle-income homes (₹6 to 36 lakh a year) rose from 29% to 53% in India’s top 100 cities over the last decade.",
+   "s": [
+    [
+     "PRICE and Tata Sons report, July 2026",
+     "https://vaidsics.com/current-affairs/indias-top-100-cities-drive-consumption-growth"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "High spending in smaller cities",
+   "t": "Tiruppur spends ₹17.1 lakh a year per household and Surat ₹15.5 lakh, more than Bengaluru’s ₹15.1 lakh.",
+   "s": [
+    [
+     "PRICE and Tata Sons report, July 2026",
+     "https://vaidsics.com/current-affairs/indias-top-100-cities-drive-consumption-growth"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Online shopping",
+   "t": "About 65% of new online shoppers in 2025 came from Tier 2 and smaller places (Bain and Flipkart).",
+   "s": [
+    [
+     "ClickPost on small-city e-commerce",
+     "https://www.clickpost.ai/blog/tier-2-and-3-ecommerce-statistics-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Aspiration for brands and services",
+   "t": "70% of new Prime members before Amazon’s 2025 sale came from Tier 2 and Tier 3 cities.",
+   "s": [
+    [
+     "ClickPost on small-city e-commerce",
+     "https://www.clickpost.ai/blog/tier-2-and-3-ecommerce-statistics-india"
+    ]
+   ]
+  },
+  {
+   "k": "case",
+   "h": "Rich homes in new places",
+   "t": "High-income households are growing fastest in Raipur, Thoothukudi and Kannur.",
+   "s": [
+    [
+     "PRICE and Tata Sons report, July 2026",
+     "https://vaidsics.com/current-affairs/indias-top-100-cities-drive-consumption-growth"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Industry comes first",
+   "t": "Tiruppur (knitwear) and Surat (textiles and diamonds) show that jobs and local business create the middle class, and shopping follows.",
+   "s": [
+    [
+     "PRICE and Tata Sons report, July 2026",
+     "https://vaidsics.com/current-affairs/indias-top-100-cities-drive-consumption-growth"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "A two-way link, still incomplete",
+   "t": "Only 25 to 30% of internet users in these places shop online, against 45 to 50% in metros.",
+   "s": [
+    [
+     "ClickPost on small-city e-commerce",
+     "https://www.clickpost.ai/blog/tier-2-and-3-ecommerce-statistics-india"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "The gap that remains",
+   "t": "The top 100 cities have under 20% of the people but 31% of household consumption.",
+   "s": [
+    [
+     "PRICE and Tata Sons report, July 2026",
+     "https://vaidsics.com/current-affairs/indias-top-100-cities-drive-consumption-growth"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Services to match spending",
+   "t": "Give Tier 2 cities buses, water and waste systems before growth makes land costly.",
+   "s": [
+    [
+     "PRS on Housing and Urban Affairs, 2026-27",
+     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-housing-and-urban-affairs"
     ]
    ]
   }

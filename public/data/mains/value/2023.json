@@ -263,5 +263,133 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2023-gs1-18": [
+  {
+   "k": "data",
+   "h": "Yes: divided streets",
+   "t": "A study of five metros found Kolkata the most segregated by caste and Bengaluru the least. The divide is sharper at street level than at ward level.",
+   "s": [
+    [
+     "Ideas for India on segregation",
+     "https://www.ideasforindia.in/topics/urbanisation/residential-segregation-in-urban-india-and-persistence-of-caste-i"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Yes: slums",
+   "t": "6.55 crore people lived in slums in 2011, about 17% of the urban population.",
+   "s": [
+    [
+     "PRS on Housing and Urban Affairs, 2026-27",
+     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-housing-and-urban-affairs"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Yes: public money by area",
+   "t": "Smart city area projects served about 9% of an average city’s people but took about 80% of the funds.",
+   "s": [
+    [
+     "The Week, 12 Oct 2026",
+     "https://www.theweek.in/news/biz-tech/2026/10/12/indias-smart-cities-how-smart-are-they-really.html"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Yes: priced out of transport",
+   "t": "An unskilled daily-wage worker would spend about 22% of earnings on Delhi Metro fares (CSE, 2018).",
+   "s": [
+    [
+     "Akhileshwar Sahay on India’s metros, 2026",
+     "https://akhileshwarsahay.substack.com/p/1159-kilometres-of-ambition-metro"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "No: size is not the cause",
+   "t": "Across 147 cities, bigger size had no link with less or more mixing. So the pattern comes from policy and prejudice, not from growth itself.",
+   "s": [
+    [
+     "Ideas for India on segregation",
+     "https://www.ideasforindia.in/topics/urbanisation/residential-segregation-in-urban-india-and-persistence-of-caste-i"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "No: mixing can reduce poverty",
+   "t": "In mixed areas of Hyderabad and Mumbai, disadvantaged families were less likely to be poor.",
+   "s": [
+    [
+     "PERI working paper 588",
+     "https://peri.umass.edu/wp-content/uploads/2025/01/WP588.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "judgement",
+   "h": "Olga Tellis, 1985",
+   "t": "Livelihood is part of the right to life under Article 21, and slum and pavement dwellers must be heard before eviction.",
+   "s": [
+    [
+     "Drishti on Olga Tellis",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/olga-tellis-case-1985"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "practice",
+   "h": "Odisha’s Jaga Mission",
+   "t": "Slums are upgraded where they stand, with land rights for families, instead of moving people to the edge of the city.",
+   "s": [
+    [
+     "Unite4India on slums and Jaga Mission",
+     "https://unite4india.com/poverty/housing-shortage-india-slums-pmay-jaga-mission/"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Improve slums on the same site",
+   "t": "Finish this part of PMAY first. Only 37% of its houses were complete by December 2024.",
+   "s": [
+    [
+     "PRS on Housing and Urban Affairs, 2026-27",
+     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-housing-and-urban-affairs"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Cheap rental housing near work",
+   "t": "Only 12,846 of 16.13 lakh PMAY-Urban 2.0 houses sanctioned are affordable rentals. Raise this share.",
+   "s": [
+    [
+     "Unite4India on slums and Jaga Mission",
+     "https://unite4india.com/poverty/housing-shortage-india-slums-pmay-jaga-mission/"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Mixed housing by lottery",
+   "t": "Allot public housing by open lottery, so that new colonies do not repeat old divisions.",
+   "s": [
+    [
+     "Ideas for India on segregation",
+     "https://www.ideasforindia.in/topics/urbanisation/residential-segregation-in-urban-india-and-persistence-of-caste-i"
+    ]
+   ]
+  }
  ]
 }

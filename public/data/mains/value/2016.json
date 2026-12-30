@@ -742,5 +742,267 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2016-gs1-11": [
+  {
+   "k": "data",
+   "h": "Quality of life: slums",
+   "t": "6.55 crore people lived in slums in 2011, about 17% of urban people.",
+   "s": [
+    [
+     "PRS on Housing and Urban Affairs, 2026-27",
+     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-housing-and-urban-affairs"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Quality of life: sewage and water",
+   "t": "Cities treat only about half of their sewage. 38% of piped water was lost or not billed in 2019.",
+   "s": [
+    [
+     "PRS on Housing and Urban Affairs, 2026-27",
+     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-housing-and-urban-affairs"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Quality of life: transport",
+   "t": "Only 47,650 buses serve all of urban India.",
+   "s": [
+    [
+     "PRS on Housing and Urban Affairs, 2026-27",
+     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-housing-and-urban-affairs"
+    ]
+   ]
+  },
+  {
+   "k": "scheme",
+   "h": "Smart Cities Mission, June 2015",
+   "t": "Aimed at basic services, a clean environment and smart solutions in 100 cities, through a special company (SPV) in each city.",
+   "s": [
+    [
+     "Smart Cities Mission status, 2026",
+     "https://smartcitiesmission.com/smart-cities-mission-2026/"
+    ],
+    [
+     "The Week, 12 Oct 2026",
+     "https://www.theweek.in/news/biz-tech/2026/10/12/indias-smart-cities-how-smart-are-they-really.html"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Strategy: two parts",
+   "t": "Area projects improve one chosen zone. Pan-city projects use technology for everyone. The area part took about 80% of funds but reached about 9% of people.",
+   "s": [
+    [
+     "The Week, 12 Oct 2026",
+     "https://www.theweek.in/news/biz-tech/2026/10/12/indias-smart-cities-how-smart-are-they-really.html"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Result so far",
+   "t": "7,790 of 8,064 projects were complete by 31 March 2026. All 100 cities have a command and control centre.",
+   "s": [
+    [
+     "Smart Cities Mission status, 2026",
+     "https://smartcitiesmission.com/smart-cities-mission-2026/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Uneven cities",
+   "t": "Indore finished all 231 projects. Kavaratti finished 8 of 12, and Aizawl 33 of 45.",
+   "s": [
+    [
+     "ETV Bharat, Aug 2026",
+     "https://www.etvbharat.com/en/bharat/smart-cities-mission-nears-completion-with-97-percent-projects-executed-but-performance-varies-across-cities-enn26080404183"
+    ]
+   ]
+  },
+  {
+   "k": "committee",
+   "h": "Parliament’s Standing Committee, 2024",
+   "t": "It noted dropped projects and slow work, and asked for a second phase for Tier 2 and tourist cities.",
+   "s": [
+    [
+     "PRS on Housing and Urban Affairs, 2026-27",
+     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-housing-and-urban-affairs"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "A question of democracy",
+   "t": "City companies work beside elected councils, which weakens the 74th Amendment.",
+   "s": [
+    [
+     "The Week, 12 Oct 2026",
+     "https://www.theweek.in/news/biz-tech/2026/10/12/indias-smart-cities-how-smart-are-they-really.html"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Hand over to elected councils",
+   "t": "Move each city company’s assets, staff and data to the municipality with a repair budget.",
+   "s": [
+    [
+     "The Week, 12 Oct 2026",
+     "https://www.theweek.in/news/biz-tech/2026/10/12/indias-smart-cities-how-smart-are-they-really.html"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Judge by daily life",
+   "t": "Report hours of water, travel time and flooding, not only finished projects.",
+   "s": [
+    [
+     "The Week, 12 Oct 2026",
+     "https://www.theweek.in/news/biz-tech/2026/10/12/indias-smart-cities-how-smart-are-they-really.html"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2016-gs3-04": [
+  {
+   "k": "scheme",
+   "h": "Smart Cities Mission, 2015",
+   "t": "100 cities chosen for core services and technology. 7,790 of 8,064 projects were complete by March 2026.",
+   "s": [
+    [
+     "Smart Cities Mission status, 2026",
+     "https://smartcitiesmission.com/smart-cities-mission-2026/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Relevance: cities are growing fast",
+   "t": "Urban people rose from 37.7 crore in 2011 to an estimated 52.2 crore in 2025.",
+   "s": [
+    [
+     "PRS on Housing and Urban Affairs, 2026-27",
+     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-housing-and-urban-affairs"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Will it widen the gap? Even inside cities it can",
+   "t": "Area projects took about 80% of funds but reached about 9% of the city’s people.",
+   "s": [
+    [
+     "The Week, 12 Oct 2026",
+     "https://www.theweek.in/news/biz-tech/2026/10/12/indias-smart-cities-how-smart-are-they-really.html"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "scheme",
+   "h": "PURA (Dr Kalam’s idea, 2003)",
+   "t": "Gives villages four links: roads, electronic, knowledge and economic, so that people need not leave.",
+   "s": [
+    [
+     "Raah UPSC on PURA and Rurban",
+     "https://m.raahupsc.com/articles/pura"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Why PURA failed",
+   "t": "It depended on private firms. Pilots needed about ₹425 crore in grants, but only ₹248 crore was available.",
+   "s": [
+    [
+     "Raah UPSC on PURA and Rurban",
+     "https://m.raahupsc.com/articles/pura"
+    ]
+   ]
+  },
+  {
+   "k": "scheme",
+   "h": "Shyama Prasad Mukherji Rurban Mission, 2016",
+   "t": "300 village clusters with ₹5,142 crore. The Centre fills up to 30% of the cost, and other schemes pay the rest.",
+   "s": [
+    [
+     "Raah UPSC on PURA and Rurban",
+     "https://m.raahupsc.com/articles/pura"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Rurban result",
+   "t": "About 55% of 76,973 planned works were complete or nearly complete by December 2021.",
+   "s": [
+    [
+     "Raah UPSC on PURA and Rurban",
+     "https://m.raahupsc.com/articles/pura"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Villages are turning urban unplanned",
+   "t": "Census towns, which are urban in fact but run by panchayats, rose from 1,362 to 3,894 between 2001 and 2011.",
+   "s": [
+    [
+     "Census 2011 urban results",
+     "https://mohua.gov.in/upload/uploadfiles/files/CensusResult_2011%5b1%5d.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Start with census towns",
+   "t": "Give them drainage, a building plan and an urban or joint local body first.",
+   "s": [
+    [
+     "Census 2011 urban results",
+     "https://mohua.gov.in/upload/uploadfiles/files/CensusResult_2011%5b1%5d.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Government-led PURA",
+   "t": "Keep the four links, but let schemes pay for basics and private firms run paid services.",
+   "s": [
+    [
+     "Raah UPSC on PURA and Rurban",
+     "https://m.raahupsc.com/articles/pura"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Pair each smart city with villages",
+   "t": "Share its skill centres, cold storage and bus routes with nearby Rurban clusters.",
+   "s": [
+    [
+     "Raah UPSC on PURA and Rurban",
+     "https://m.raahupsc.com/articles/pura"
+    ]
+   ]
+  }
  ]
 }
