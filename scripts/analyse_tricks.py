@@ -216,7 +216,7 @@ def custom(tid, title, claim, hits, predicts, base_pool=None, note='', extra=Non
 # ------------------------------------------------------------------------------------- tricks
 EXTREME = r'\b(only|all|always|never|none|every|entirely|completely|solely|exclusively|sole|invariably|must|whatsoever)\b'
 # for the extremes trick: "every year" is a frequency, "only some" a hedge, "one and all" / "shelter for all" set phrases
-EXTREME_T = (r'\b(only(?! (some|a few|after|when|if)\b)|(?<!one and )(?<!shelter for )(?<!next to )all(?! (legitimate|sentient|it contained|two|three|four|five|six)\b)|always|never|none'
+EXTREME_T = (r'\b(only(?! (some|a few)\b)|(?<!one and )(?<!shelter for )all(?! (legitimate|sentient|it contained|two|three|four|five|six)\b)|always|never|none'
              r'|every(?! (year|month|week|day|season|few)\b)|entirely|completely|solely|exclusively|sole|invariably|must|whatsoever'
              r'|permanently|forever|under any circumstances|at all times|without exception)\b')
 HEDGE = r'\b((?-i:may)|can|could|might|generally|usually|often|some|tends? to|likely|(?:is|are|it is|it was) possible|in some)\b'
@@ -228,18 +228,16 @@ _NAME_BEFORE = ''.join(f'(?<!{w})' for w in ('Act, ', 'Act ', 'Act of ', 'Rules,
                                               'Instruction, ', 'NH ', 'Web ', 'Majorana ', 'Voyager ', '-', '·', '× ', '×'))
 NUM_DATA = (r'(?<!Article )(?<!Articles )(?<!Section )(?<!Schedule )(?<!Part )(?<!Amendment )(?<!No\. )(?<!Rule )(?<!clause )' + _NAME_BEFORE +
             r'\b(?!24 ?× ?7)\d[\d,.]*(?![A-Za-z\d])(?!-Point)\s*(%|per ?cent|percent|crore|lakh|million|billion|km|kilomet|years?|days?|months?|members?|seats?|states?|countries|times|°|degrees?|metres?|meters?|tonnes?|hectares?)?')
-MONTHS = r'(?:January|February|March|April|May|June|July|August|September|October|November|December)'
-DAY = r'\b\d{1,2}(?:st|nd|rd|th) ' + MONTHS + r'\b'
 APPROX_NUM = r'\b(about|approximately|approx\.?|around|nearly|almost|roughly|close to|over|more than|less than|up ?to)\b[^.]{0,25}\d'
 HEDGED_NUM = r'\b(about|approximately|approx\.?|around|nearly|almost|up ?to|over|more than|less than|at least|at most|roughly|largely|close to|above|below|exceeds?|within)\b[^.]{0,25}\d'
 
 tricks = []
 tricks.append(statement_trick('extremes', 'Extreme words make a statement wrong',
     'Statements with only, all, always, never, none, every, entirely, solely, must are usually wrong.',
-    EXTREME_T, False, exclude=r'\bcontradicts statement\b|\bnot only\b|\ball over\b|\bnext only to\b|\bAll India\b|\bequity option contracts\b|\bof all men and women\b'))
+    EXTREME_T, False, exclude=r'\bcontradicts statement\b|\bnot only\b|\ball over\b|\bonly after\b|\bonly when\b|\bonly if\b|\bnext only to\b|\bamong all\b|\bof all\b|\bAll India\b'))
 tricks.append(statement_trick('soft-tone', 'Soft, general wording makes a statement correct',
     'Statements with may, can, could, generally, usually, often or some are usually correct.',
-    HEDGE, True, exclude=r'\b(only|alone|any)\b|\ball types\b|\b(and|but) not\b|\beven (though|if) \w+ may\b|\bas the \w+ may\b|\bif some\b|\b(no|none of the) (\w+ ){0,4}(can|may|could)\b|\bcan be defined\b|\bas the case may be\b|\btakes? some time\b|\bat some point of time\b'))
+    HEDGE, True, exclude=r'\b(only|alone|any)\b|\ball types\b|\b(and|but) not\b|\beven (though|if) \w+ may\b|\bas the \w+ may\b|\bif some\b|\b(no|none of the) (\w+ ){0,4}(can|may|could)\b|\bcan be defined\b|\bas the case may be\b|\btakes? some time\b'))
 # "largely", "mainly", "mostly": vague amounts that can't easily be proved wrong, or a claim about which thing is the main one?
 _soft = tricks[-1]
 _lg = [x for x in S if re.search(r'\blargely\b', x['text'], re.I)]
@@ -277,14 +275,14 @@ tricks.append(statement_trick('geo-directions', 'Geography: directions and swapp
     'In geography, the examiner swaps directions (east to west, clockwise) or swaps two concepts and their descriptions.',
     r'\b(east|west|north|south|eastward|westward|northward|southward|clockwise|anti-?clockwise|counter-?clockwise|windward|leeward|equatorward|poleward)\w*\b',
     False, subjects=['Geography', 'Environment'],
-    exclude=r'\b(South|North) (Sudan|Africa|Korea|America|Asia|Pole|Island)|\b(South|North)[- ]?east(ern)? (India|Asia)|\bNortheast\b|\bWest Bengal|(?<!part of )\b(Western|Eastern) Ghats|\bWest(ern)? (Asia|Africa|Europe)|\bEast(ern)? (Asia|Africa|Europe)|\bSouth[- ]?west monsoon|\bNorth[- ]?east monsoon|\bSouth China Sea|\bEast China Sea|\b(South|North) India\b|\bNorth Sea\b|\b(western|eastern|west|east) coast\b|landmasses of the Southern Hemisphere|over the landmasses in the Northern Hemisphere|North Atlantic Drift|North-Western region|south-western Indian Ocean'))
+    exclude=r'\b(South|North) (Sudan|Africa|Korea|America|Asia|Pole|Island)|\b(South|North)[- ]?east(ern)? (India|Asia)|\bNortheast\b|\bWest Bengal|\b(Western|Eastern) Ghats|\bWest(ern)? (Asia|Africa|Europe)|\bEast(ern)? (Asia|Africa|Europe)|\bSouth[- ]?west monsoon|\bNorth[- ]?east monsoon|\bNorth Atlantic Drift|\bSouth China Sea|\bEast China Sea|\b(South|North) India\b|\bNorth Sea\b|\b(western|eastern|west|east) coast\b|landmasses of the Southern Hemisphere|over the landmasses in the Northern Hemisphere|North-Western region|south-western Indian Ocean'))
 tricks.append(statement_trick('ministries', 'Ministries and organisations are often swapped',
     'Statements naming which ministry, department or body runs a scheme or organisation are often wrong.',
     r'\b(ministry|department of|under the aegis|launched by|set up by|established by|nodal (agency|ministry)|administered by|regulated by|implemented by|comes under|functions under|under the control|is an initiative of|chaired by|headed by)\b',
     False, exclude=r'\blaunched by (the )?(PSLV|GSLV|ISRO)|\bHead of the State|\bmarket-driven\b|\bfederal legislature\b|\bthe first [^,.]{0,30}set up by\b|\bestablished by an Act\b|\bby an executive order\b|^\W*(The )?(Union )?(Ministry|Department) of (?-i:[A-Z][\w,&-]*( ([A-Z][\w,&-]*|and|of|for|the))*)\W*$'))
 tricks.append(statement_trick('exact-data', 'Exact numbers are wrong',
     'Statements quoting an exact year, date or count lean slightly wrong.',
-    NUM_DATA + '|' + DAY, False, exclude=r'\b\d{1,3} ?[-–] ?\d{3,4} physical|\d{4} ?[–-] ?\d{2} prices|\bVoyager\b|(?-i:\bIS \d)|' + HEDGED_NUM + r'|\b(Article|Articles|Schedule|Section|Amendment|Part)\s+\d|%|per ?cent|\d+(st|nd|rd|th)\b(?! ' + MONTHS + r')|\bCorps\b|\bG\d+|\bG-\d+'))
+    NUM_DATA, False, exclude=r'\b\d{1,3} ?[-–] ?\d{3,4} physical|\d{4} ?[–-] ?\d{2} prices|\bVoyager\b|(?-i:\bIS \d)|' + HEDGED_NUM + r'|\b(Article|Articles|Schedule|Section|Amendment|Part)\s+\d|%|per ?cent|\d+(st|nd|rd|th)\b|\bCorps\b|\bG\d+|\bG-\d+'))
 tricks.append(statement_trick('range-data', 'Numbers given as a range (about, up to) are correct',
     'If the figure is hedged (about, approximately, up to, more than), the statement is usually correct.',
     APPROX_NUM, True, exclude=r'\bnot (more|less) than\b|\bnot exceeding\b|\bincome of less than\b|°C isotherm'))
@@ -482,14 +480,14 @@ tricks.append(statement_trick('polity-offices', 'Polity: PM, President, Governor
 tricks.append(statement_trick('constitution-defines', 'The Constitution does not define everything',
     'Statements that "the Constitution defines / provides for / mentions" something are often wrong.',
     r'\bconstitution(al)?\b[^.]{0,40}\b(defines?|defined|provides? for|mentions?|mentioned|lays? down|specif(y|ies)|prescribes?|explicitly|expressly)\b'
-    r'|\b(defined|laid down|prescribed|mentioned|specified|enumerated) (in|by|under) the Constitution\b|\bprovisions (in|of) the Constitution\b',
+    r'|\b(defined|laid down|prescribed|mentioned|specified|enumerated) (in|by|under) the Constitution\b',
     False))
 tricks.append(statement_trick('polity-negative', 'Polity: "not / does not" statements are wrong',
     'In polity, statements built on “not” or “does not” are usually wrong.',
     NEGATION_PLAIN, False, subjects=['Polity', 'Governance'], exclude=r'not[- ]for[- ]profit|\bnot (less|more) than\b|^(When|If) [^,]*\b(does|do|is|are) not\b[^,]*, (?![^.]*\b(not|cannot|never)\b)|^(?:(?!\bnot\b|cannot|n.t\b).)*\beven (if|though) [^,.]*?\bnot\b(?:(?!\bnot\b|cannot|n.t\b).)*$'))
 tricks.append(statement_trick('polity-organic', 'Polity: "no…" statements are lifted from the bare act',
     'In polity, a flat “no” (no criminal proceedings, no amount can be withdrawn, no provision for) often comes straight from the Constitution or an Act and is correct.',
-    r'\bno(?!-confidence)\b', True, subjects=['Polity'], exclude=NEGATION + '|' + EXTREME_T + r'|^\W*(\S+\s+){0,3}\S+\W*$'))
+    r'\bno(?!-confidence)\b', True, subjects=['Polity'], exclude=NEGATION + '|' + EXTREME_T + r'|\bmotion of no-confidence\b|\bno-confidence motion\b|^\W*(\S+\s+){0,3}\S+\W*$'))
 _techcan = statement_trick('tech-can', 'Future technology: "can" is correct',
     'In science and technology, statements about what a new technology can do are usually correct.',
     r'\b(can|could|(?-i:may)|might|has the potential|is capable)\b', True, subjects=['Science & Tech'])  # not shown: folded into tech-all
@@ -553,8 +551,8 @@ found = [
         r'(?-i:\bActs?\b)', True, exclude=r'(?-i:\bAct East\b)'),
     statement_trick('superlatives', 'Firsts and superlatives are risky',
         'Statements claiming the first, largest, highest, longest or "world\'s" are usually wrong.',
-        r"\b(first(?! Lok Sabha)|largest|highest|biggest|longest|oldest|smallest|lowest|most populous|tallest)\b|\bworld's (first|largest|highest|biggest|longest|oldest|smallest|deepest|tallest|youngest|fastest)\b", False,
-        exclude=r'first instance|first meeting|first time|at first|first stage|first and (second|third) stages|first phase|first year|first session|\b(was|were) first \w+ (at|in|by|on|during)\b|\bfirst attempt\b|\beven the (smallest|largest|tiniest)\b|highest probability|lowest common|first schedule|first reading'),
+        r"\b(first|largest|highest|biggest|longest|oldest|smallest|lowest|most populous|tallest)\b|\bworld's (first|largest|highest|biggest|longest|oldest|smallest|deepest|tallest|youngest|fastest)\b", False,
+        exclude=r'first instance|first meeting|first time|at first|first stage|first and (second|third) stages|first phase|first year|first session|first Lok Sabha|\b(was|were) first \w+ (at|in|by|on|during)\b|\bfirst attempt\b|\beven the (smallest|largest|tiniest)\b|highest probability|lowest common|first schedule|first reading'),
     statement_trick('examples', 'Statements giving examples ("such as", "including") are correct',
         'A statement that lists examples with such as, including or for example is usually correct.',
         r'\b(such as|including|e\.g\.|for example|for instance)\b', True,
@@ -621,7 +619,7 @@ more = [
     statement_trick('connectors', 'Half-true statements joined by while / but / therefore',
         'A statement that joins two facts with while, but, whereas, unlike or therefore often has a correct first half and a wrong second half.',
         # "recently" on its own dates one fact and joins nothing; "thus exhibiting" only describes the same fact
-        r'\b(while(?! \w+ing\b)|whilst|whereas|but|unlike|and therefore|therefore|hence|thus(?! \w+ing\b)|till recently|until recently)\b', False,
+        r'\b(while(?! \w+ing\b)|whereas|but|unlike|and therefore|therefore|hence|thus(?! \w+ing\b)|till recently|until recently)\b', False,
         exclude=r'\bnot (\w+ ){0,2}\w+,? but\b|\b\w+est but \w+est\b|\bnot\b[^,.]{0,40}, but only\b|\bnot\b[^,.]{0,40} but only\b'),
     statement_trick('contemporaries', 'History: "were contemporaries" is wrong',
         'Claims that two historical figures were contemporaries, that one was the teacher or student of the other, or that an event happened during the reign of a particular ruler, are usually wrong: UPSC shifts events to the wrong reign.',
@@ -633,7 +631,7 @@ more = [
         'A specific index, report, database or initiative credited to the UN or a UN agency is often wrong; many are run by other bodies.',
         r'\b(launched|initiated|published|released|hosted|run|set up|created|founded|established|declared|issued|initiative|bureau|agency|agencies|body|programme|project|organ|unit|arm|aegis)\b '
         r'(by|of|under|within) (the )?(UN|UNEP|UNDP|UNESCO|UNICEF|UNCDF|UNFCCC|UNCTAD|UN-Habitat|FAO|Food and Agriculture Organi[sz]ation|United Nations( \w+ Programme)?)\b(?! (Climate|General Assembly|Conference|members))'
-        r'|\b(the )?UN-Habitat monitors\b|\bdeclared to be [^.]{0,60}\bby (UN|UNESCO|UNICEF)\b', False),
+        r'|\b(the )?UN-Habitat monitors\b', False),
     statement_trick('rbi-sebi', 'RBI and SEBI roles are swapped',
         'A statement about what RBI or SEBI regulates, issues, runs or chairs is often wrong: UPSC swaps the bodies (credit rating agencies and BRSR reports come under SEBI, not RBI; CDSL was promoted by BSE and banks, not RBI).',
         r'\b(regulat\w*|supervis\w*|registered with|register with|mandates?|governed by|under the (control|purview)|oversees?)\b[^.]{0,60}\b(RBI|Reserve Bank|SEBI|Securities and Exchange Board)\b|\b(RBI|Reserve Bank|SEBI|Securities and Exchange Board)\b[^.]{0,40}\b(regulat\w*|supervis\w*|mandates?|registers?|oversees?)\b'
