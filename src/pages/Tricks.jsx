@@ -175,8 +175,8 @@ export default function Tricks() {
         <BySubject data={data} sorted={sorted} subject={subject} setSubject={setSubject} cardProps={cardProps} />
       )}
 
-      {data.combine && <Combine c={data.combine} />}
-      {data.combine?.marks && <Marks m={data.combine.marks} score={data.combine.score_wording} />}
+      {data.combine && <Combine c={data.combine} tricks={data.tricks} />}
+      {data.combine?.marks && <Marks m={data.combine.marks} sorted={sorted} />}
       {data.combine?.knowledge && <Knowledge k={data.combine.knowledge} use={data.combine.marks?.groups?.use?.cut?.per10} />}
       {data.combine?.knowledge?.feel && <Feel f={data.combine.knowledge.feel} />}
       {data.tone && <Tone t={data.tone} />}
@@ -216,14 +216,11 @@ export default function Tricks() {
 }
 
 function BySubject({ data, sorted, subject, setSubject, cardProps }) {
-  const marks = data.combine?.marks?.by_subject || []
   const count = {}
   for (const t of data.tricks) for (const [s, n] of t.by_subject || []) if (s !== 'Misc' && n >= 3) count[s] = (count[s] || 0) + 1
   for (const t of data.tricks) for (const s of t.subjects || []) if (!(t.by_subject || []).some(([x]) => x === s)) count[s] = (count[s] || 0) + 1
   const subjects = Object.keys(count).sort((a, b) => count[b] - count[a])
   const cur = subjects.includes(subject) ? subject : subjects[0]
-  const m = marks.find((r) => r.subject === cur)
-  const sign = (v) => (v > 0 ? `+${v.toFixed(1)}` : v.toFixed(1))
   const here = sorted.map((t) => {
     const rec = (t.by_subject || []).find(([s]) => s === cur)
     if (rec && rec[1] >= 3) return { t, sub: rec }
@@ -242,16 +239,6 @@ function BySubject({ data, sorted, subject, setSubject, cardProps }) {
 
       <div className="tkb__sum">
         <h3>{cur}<small>{here.length} tricks used here</small></h3>
-        <div className="tkb__stats">
-          {m?.use?.questions > 0 && (
-            <div className={m.use.per10 > 0 ? 'is-p' : 'is-m'}><b>{sign(m.use.per10)}</b>
-              <span>marks per 10 questions from the “Use these” tricks<small>{m.use.questions} questions</small></span></div>
-          )}
-          {m?.skip?.questions > 0 && (
-            <div className={m.skip.per10 > 0.5 ? 'is-p' : m.skip.per10 < 0 ? 'is-m' : ''}><b>{sign(m.skip.per10)}</b>
-              <span>from the last resorts<small>{m.skip.questions} questions</small></span></div>
-          )}
-        </div>
         {best && <p className="tk__note">Strongest here: <b>{best.t.title}</b>, right {Math.round(best.sub[2])}% of {best.sub[1]} times in {cur}.</p>}
       </div>
 
@@ -342,7 +329,11 @@ function Example({ t }) {
 }
 
 // using several tricks on one question
-function Combine({ c }) {
+// the one score of a trick: every section that names a trick shows this, word for word as on its card
+const scoreText = (t) => `worked ${t.held} of ${t.n} ${times(t.n)}`
+
+function Combine({ c, tricks }) {
+  const onCard = (title) => { const t = tricks.find((x) => x.title === title); return t && <small>{Math.round(t.rate)}% on its card</small> }
   return (
     <section className="tkl__combine" id="combine">
       <h2 className="tk__h2">Using more than one trick on a question</h2>
@@ -375,17 +366,17 @@ function Combine({ c }) {
         <div className="tkl__fights" id="disagree">
           <h3>When two tricks disagree</h3>
           <p className="tk__sub">The usual clash is a word trick calling a statement wrong while three of the four options include it.
-            Such statements were true {c.word_vs_count.true} of {c.word_vs_count.n} times, close to a coin flip, so neither side wins by default. The pairs that met at least 8 times:</p>
+            Such statements were true {c.word_vs_count.true} of {c.word_vs_count.n} times, close to a coin flip, so neither side wins by default, however good its own score is. The pairs that met at least 8 times:</p>
           <div className="tkl__fight-list">
             {c.fights.map((f, k) => (
               <div key={k} className="tkl__fight">
                 <p className="tkl__fight-who">
-                  <span className={f.winner === 'true' ? 'is-win' : ''}>{f.true_trick}</span>
+                  <span className={f.winner === 'true' ? 'is-win' : ''}>{f.true_trick}{onCard(f.true_trick)}</span>
                   <em>vs</em>
-                  <span className={f.winner === 'false' ? 'is-win' : ''}>{f.false_trick}</span>
+                  <span className={f.winner === 'false' ? 'is-win' : ''}>{f.false_trick}{onCard(f.false_trick)}</span>
                 </p>
                 <p className="tkl__fight-res">
-                  <b>{f.winner === 'true' ? f.true_trick : f.false_trick}</b> was right {f.won} of {f.n} times ({Math.round(f.rate)}%).
+                  <b>{f.winner === 'true' ? f.true_trick : f.false_trick}</b> won {f.won} of the {f.n} times they met.
                 </p>
                 {f.example && <p className="tkl__fight-ex"><QLink id={f.example.q} year={f.example.year} /> “{f.example.text.length > 140 ? `${f.example.text.slice(0, 138)}…` : f.example.text}” <small>{f.example.true ? 'true' : 'false'}</small></p>}
               </div>
@@ -576,36 +567,20 @@ const WALK_LESSON = {
 
 const GROUP_TABS = [['use', 'Use these'], ['careful', 'Be careful'], ['skip', 'Last resort'], ['unclear', 'High risk']]
 const GROUP_SAY = {
-  use: 'Every one of these is in profit on its own. Where few questions were flagged, the lean itself is clear but the exact marks are a rough figure. The big ones, “only / all / never” and “statement in 3 of the 4 options”, are the ones to learn first because they come up most.',
-  careful: 'Still in profit, but by less, and each fails at least half the time. Use them to choose between two options you can’t separate, never to cut on their own.',
-  skip: 'Most sit near zero and several are below it. The few that look better were carried by older papers or by luck. Using them is close to guessing blind: you add risk, not marks.',
-  unclear: 'Some numbers look big, but nearly all rest on fewer than 20 questions, and one or two lucky questions can make them. “All of them” for uses of a new technology has more behind it, but it has got weaker since 2019. Wait until UPSC has used them more.',
-}
-
-// a few plain-words lines about the subject table: where the working tricks pay most and least
-function SubjectSay({ rows, sign }) {
-  const ok = rows.filter((r) => r.subject !== 'Misc' && r.use?.questions >= 20)
-  if (ok.length < 3) return null
-  const best = [...ok].sort((a, b) => b.use.per10 - a.use.per10)
-  const lr = rows.filter((r) => r.skip?.questions >= 20)
-  const lrNeg = lr.filter((r) => r.skip.per10 < 0)
-  return (
-    <div className="tkl__marks-say">
-      <p><b>“Use these” pay off in {ok.every((r) => r.use.per10 > 0) ? 'every subject' : 'most subjects'}</b> with enough questions to judge. They pay most in {best.slice(0, 2).map((r) => `${r.subject} (${sign(r.use.per10)})`).join(' and ')},
-        and least in {best.slice(-2).map((r) => `${r.subject} (${sign(r.use.per10)})`).join(' and ')}, where UPSC writes statements in ways the tricks read less well. In those subjects, lean on facts.</p>
-      {lr.length > 0 && <p><b>Last resorts stay near zero everywhere.</b>{lrNeg.length > 0 && <> In {lrNeg.length > 1 ? `${lrNeg.slice(0, -1).map((r) => r.subject).join(', ')} and ${lrNeg[lrNeg.length - 1].subject}` : lrNeg[0].subject} they lose marks.</>} No subject turns them into a good bet.</p>}
-    </div>
-  )
+  use: 'These clearly beat not using a trick. Learn “only / all / never” and “statement in 3 of the 4 options” first, because they come up most.',
+  careful: 'Better than not using a trick, but each fails at least half the time. Use them to choose between two options you can’t separate, never to cut on their own.',
+  skip: 'No real gain over not using them, and the ones marked “Backfires” do worse.',
+  unclear: 'Some scores look big, but they rest on very few questions, on one recent habit, or have got weaker lately. Wait until UPSC has used them more.',
 }
 
 // can tricks alone still earn marks? +2 right, -2/3 wrong
-function Marks({ m, score }) {
+function Marks({ m, sorted }) {
   const g = m.groups
   const rows = [
-    ['use', 'Use these'], ['careful', 'Be careful'], ['skip', 'Last resort'], ['unclear', 'High risk'],
+    ['use', 'Use these'], ['careful', 'Be careful'], ['skip', 'Last resort'],
   ].filter(([k]) => g[k]?.cut?.questions)
   const [grp, setGrp] = useState('use')
-  const [subjView, setSubjView] = useState('trick')
+  const inGroup = (k) => sorted.filter((t) => VERDICT[t.verdict].group === k && t.n > 0)
   const sign = (v) => (v > 0 ? `+${v.toFixed(1)}` : v.toFixed(1))
   return (
     <section className="tkl__marks" id="marks">
@@ -623,135 +598,94 @@ function Marks({ m, score }) {
 
       <div className="tkl__overlap-table">
         <table>
-          <thead><tr><th scope="col">Tricks used</th><th scope="col">Questions</th><th scope="col">Right</th><th scope="col">Marks per 10 questions</th></tr></thead>
+          <thead><tr><th scope="col">Tricks used</th><th scope="col">Questions</th><th scope="col">Marks per 10 questions</th></tr></thead>
           <tbody>
             {rows.map(([k, label]) => (
               <tr key={k}>
                 <td>{label}</td>
                 <td>{g[k].cut.questions}</td>
-                <td>{Math.round(g[k].cut.rate)}%</td>
                 <td className={g[k].cut.per10 >= 1 ? 'is-p' : g[k].cut.per10 < 0 ? 'is-m' : ''}><b>{sign(g[k].cut.per10)}</b></td>
               </tr>
             ))}
-            <tr className="is-ref"><td>Blind guess</td><td>–</td><td>25%</td><td><b>0.0</b></td></tr>
+            {g.unclear?.cut?.questions > 0 && <tr><td>High risk</td><td>{g.unclear.cut.questions}</td><td>too few to judge</td></tr>}
+            <tr className="is-ref"><td>Blind guess</td><td>–</td><td><b>0.0</b></td></tr>
           </tbody>
         </table>
       </div>
       <p className="tk__note">
-        This counts every question a group flags, even when its tricks leave two or three options and you have to guess among them. That is why “Use these” is
-        right {Math.round(g.use.cut.rate)}% of the time here, against {Math.round(score.rate)}% for scoring above, which counts only the questions where one option clearly scores highest.
+        <b>Why not more, when a card says 74% or even 100%?</b> A card scores one statement at a time. A question has several statements, so after the trick has done its job
+        you usually still have two or three options to choose from. Marks count the whole question; the score on the card stays the score of the trick.
       </p>
 
       <div className="tkl__marks-say">
         <p><b>Last resort tricks, on statement questions:</b> about {sign(g.skip.cut.per10)} marks per 10 questions. On average that is almost exactly what a blind guess earns.
-          You end up close to zero, not clearly in profit, and some of these tricks are below zero on their own (list below). So yes, you can end slightly positive, but only by luck;
-          they add risk, not marks.</p>
-        <p><b>High-risk tricks:</b> {sign(g.unclear.cut.per10)} per 10 looks good, but it comes from only {g.unclear.cut.questions} questions over 16 years. A handful of lucky
-          questions can make that number. Treat them like last resorts until UPSC has used them more.</p>
+          Using them adds risk, not marks.</p>
+        <p><b>High-risk tricks:</b> only {g.unclear.cut.questions} questions in 16 years, too few to say what they earn. Treat them like last resorts until UPSC has used them more.</p>
         <p><b>What beats both:</b> real knowledge that rules out even one option. With one option gone, a guess among three earns about +2.2 per 10 questions;
-          with two gone, a guess between two earns about +6.7. That is more than any group of tricks earns. A few single tricks show a bigger number, but on a handful of questions.</p>
+          with two gone, a guess between two earns about +6.7. Two options gone is more than any group of tricks earns.</p>
       </div>
 
       <h3 className="tkl__marks-h">Each group, trick by trick</h3>
-      <p className="tk__sub">The same sum for every trick on its own. Pick a group.</p>
+      <p className="tk__sub">The same scores as on the cards, in one list. Pick a group.</p>
       <div className="tkl__sbs-tabs" role="tablist" aria-label="Trick groups">
         {GROUP_TABS.map(([k, label]) => (
-          <button key={k} type="button" role="tab" aria-selected={grp === k} onClick={() => setGrp(k)}>{label}<span>{m.per_trick.filter((x) => x.group === k).length}</span></button>
+          <button key={k} type="button" role="tab" aria-selected={grp === k} onClick={() => setGrp(k)}>{label}<span>{inGroup(k).length}</span></button>
         ))}
       </div>
       <div className="tkl__marks-group">
-        <p className="tkl__marks-sum">
-          <b>{GROUP_TABS.find(([k]) => k === grp)[1]}, together:</b> {g[grp]?.cut?.questions ? <>{sign(g[grp].cut.per10)} marks per 10 questions on {g[grp].cut.questions} statement questions. </> : null}
-          {GROUP_SAY[grp]}
-        </p>
-        <ul className="tkl__marks-rows">{m.per_trick.filter((x) => x.group === grp).map((x) => (
-          <li key={x.trick} className={x.questions < 20 ? 'is-few' : ''}>
-            <span>{x.trick}<small>{x.questions} {qn(x.questions)}, right {Math.round(x.rate)}%{x.questions < 20 ? ' · rough figure' : ''}</small></span>
-            <i className="tkl__marks-bar" aria-hidden="true"><em className={x.per10 >= 0 ? 'is-p' : 'is-m'} style={{ width: `${Math.min(100, Math.abs(x.per10) * 5)}%` }} /></i>
-            <b className={x.per10 > 0 ? 'is-p' : x.per10 < 0 ? 'is-m' : ''}>{sign(x.per10)}</b>
+        <p className="tkl__marks-sum"><b>{GROUP_TABS.find(([k]) => k === grp)[1]}:</b> {GROUP_SAY[grp]}</p>
+        <ul className="tkl__marks-rows">{inGroup(grp).map((t) => (
+          <li key={t.id}>
+            <span>{t.title}<small>{scoreText(t)}{t.base != null && ` · without the trick: ${Math.round(t.base)}%`}</small></span>
+            <i className="tkl__marks-bar" aria-hidden="true"><em className={beats(t)} style={{ width: `${t.rate}%` }} /></i>
+            <b className={beats(t)}>{Math.round(t.rate)}%</b>
           </li>
         ))}</ul>
-        <p className="tk__note">Marks per 10 questions. Option-picking tricks count the option they pick; statement tricks cut and guess among the rest. Below 20 questions, take the marks as a rough figure.</p>
       </div>
 
-      {m.by_subject?.length > 0 && (
-        <>
-          <h3 className="tkl__marks-h">Subject by subject</h3>
-          <div className="tkl__view" role="tablist" aria-label="Rows">
-            <button type="button" role="tab" aria-selected={subjView === 'trick'} onClick={() => setSubjView('trick')}>Each trick</button>
-            <button type="button" role="tab" aria-selected={subjView === 'group'} onClick={() => setSubjView('group')}>Each group</button>
-          </div>
-          {subjView === 'trick' ? <TrickSubjects m={m} sign={sign} /> : <>
-          <p className="tk__sub">Marks per 10 statement questions for each group, in each subject. The small number is how many questions it is based on; pale cells rest on fewer than 15, so read them as noise.</p>
-          <div className="tkl__overlap-table tkl__marks-subj">
-            <table>
-              <thead><tr><th scope="col">Subject</th>{GROUP_TABS.map(([k, label]) => <th key={k} scope="col">{label}</th>)}</tr></thead>
-              <tbody>
-                {m.by_subject.filter((r) => r.subject !== 'Misc').map((r) => (
-                  <tr key={r.subject}>
-                    <td>{r.subject}</td>
-                    {GROUP_TABS.map(([k]) => {
-                      const c = r[k]
-                      if (!c?.questions) return <td key={k} className="is-none">–</td>
-                      return (
-                        <td key={k} className={`${c.questions < 15 ? 'is-few ' : ''}${c.per10 >= 1 ? 'is-p' : c.per10 < 0 ? 'is-m' : ''}`}>
-                          <b>{sign(c.per10)}</b> <small>{c.questions}</small>
-                        </td>
-                      )
-                    })}
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-          <SubjectSay rows={m.by_subject} sign={sign} />
-          </>}
-        </>
-      )}
+      <h3 className="tkl__marks-h">Subject by subject</h3>
+      <TrickSubjects tricks={inGroup(grp)} label={GROUP_TABS.find(([k]) => k === grp)[1]} />
     </section>
   )
 }
 
-// every trick in one group, subject by subject: marks per 10 questions, with how many questions each number rests on
-function TrickSubjects({ m, sign }) {
-  const [g, setG] = useState('use')
+// green only for tricks the cards tell you to use; red when it does worse than not using the trick
+const beats = (t, rate = t.rate) => (t.base != null && rate <= t.base ? 'is-m' : VERDICT[t.verdict].group === 'use' ? 'is-p' : '')
+
+// the picked group, subject by subject: the card's score, split by subject
+function TrickSubjects({ tricks, label }) {
   const [pick, setPick] = useState(null)
   const count = {}
-  for (const t of m.per_trick) for (const b of t.by_subject || []) count[b.subject] = (count[b.subject] || 0) + 1
+  for (const t of tricks) for (const [x] of t.by_subject || []) count[x] = (count[x] || 0) + 1
   const subjects = Object.keys(count).filter((x) => x !== 'Misc').sort((a, b) => count[b] - count[a])
-  const rows = m.per_trick.filter((t) => t.group === g)
-  const noSub = rows.filter((t) => !t.by_subject?.length).length
+  const rows = tricks.filter((t) => subjects.some((x) => t.by_subject?.some(([y]) => y === x)))
+  if (!rows.length) return null
+  const cur = subjects.includes(pick) ? pick : subjects[0]
+  const tone = (t, rate, n) => `${n < 8 ? 'is-few ' : ''}${beats(t, rate)}`
+  const left = tricks.length - rows.length
   return (
     <>
       <p className="tk__sub">
-        Marks per 10 questions for each trick, in each subject (+2 right, −0.67 wrong). The small number is how many questions it rests on. Pale cells rest on fewer than 8,
-        so read them as noise; a dash means the trick never came up in that subject.
+        How often each “{label}” trick was right, first overall (the score on its card), then in each subject. The small number is how many times it came up.
+        Red is no better than not using the trick. Pale numbers rest on fewer than 8, so read them as luck. A dash means it came up fewer than 3 times.
       </p>
-      <div className="tkl__sbs-tabs" role="tablist" aria-label="Trick groups">
-        {GROUP_TABS.map(([k, label]) => (
-          <button key={k} type="button" role="tab" aria-selected={g === k} onClick={() => setG(k)}>{label}<span>{m.per_trick.filter((x) => x.group === k).length}</span></button>
-        ))}
-      </div>
       <div className="tkl__overlap-table tkl__marks-subj tkl__marks-tsubj">
         <table>
           <thead>
-            <tr><th scope="col">Trick</th><th scope="col">All subjects</th>{subjects.map((x) => <th key={x} scope="col">{x}</th>)}</tr>
+            <tr><th scope="col">Trick</th><th scope="col">Overall</th>{subjects.map((x) => <th key={x} scope="col">{x}</th>)}</tr>
           </thead>
           <tbody>
-            {rows.map((t) => {
-              const by = Object.fromEntries((t.by_subject || []).map((b) => [b.subject, b]))
-              return (
-                <tr key={t.id || t.trick}>
-                  <th scope="row">{t.trick}</th>
-                  <td className={`is-all ${t.questions < 8 ? 'is-few ' : ''}${t.per10 >= 1 ? 'is-p' : t.per10 < 0 ? 'is-m' : ''}`}><b>{sign(t.per10)}</b> <small>{t.questions}</small></td>
-                  {subjects.map((x) => {
-                    const c = by[x]
-                    if (!c) return <td key={x} className="is-none">–</td>
-                    return <td key={x} className={`${c.questions < 8 ? 'is-few ' : ''}${c.per10 >= 1 ? 'is-p' : c.per10 < 0 ? 'is-m' : ''}`}><b>{sign(c.per10)}</b> <small>{c.questions}</small></td>
-                  })}
-                </tr>
-              )
-            })}
+            {rows.map((t) => (
+              <tr key={t.id}>
+                <th scope="row">{t.title}</th>
+                <td className={`is-all ${tone(t, t.rate, t.n)}`}><b>{Math.round(t.rate)}%</b> <small>{t.n}</small></td>
+                {subjects.map((x) => {
+                  const c = t.by_subject?.find(([y]) => y === x)
+                  if (!c) return <td key={x} className="is-none">–</td>
+                  return <td key={x} className={tone(t, c[2], c[1])}><b>{Math.round(c[2])}%</b> <small>{c[1]}</small></td>
+                })}
+              </tr>
+            ))}
           </tbody>
         </table>
       </div>
@@ -759,31 +693,29 @@ function TrickSubjects({ m, sign }) {
       <div className="tkl__tsubj-m">
         <div className="tkb__chips tkl__tsubj-chips" role="tablist" aria-label="Subject">
           {subjects.map((x) => (
-            <button key={x} type="button" role="tab" aria-selected={(pick || subjects[0]) === x}
+            <button key={x} type="button" role="tab" aria-selected={cur === x}
               onClick={(e) => { setPick(x); e.currentTarget.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' }) }}>{x}</button>
           ))}
         </div>
-        <p className="tkl__tsubj-head"><span>Trick</span><span>In {pick || subjects[0]}</span></p>
+        <p className="tkl__tsubj-head"><span>Trick</span><span>In {cur}</span></p>
         <ul className="tkl__tsubj-list">
           {rows.map((t) => {
-            const cur = pick || subjects[0]
-            const c = (t.by_subject || []).find((b) => b.subject === cur)
-            const tone = (v, n) => `${n < 8 ? 'is-few ' : ''}${v >= 1 ? 'is-p' : v < 0 ? 'is-m' : ''}`
+            const c = t.by_subject?.find(([y]) => y === cur)
             return (
-              <li key={t.id || t.trick}>
-                <span className="tkl__tsubj-name">{t.trick}
-                  <small>All subjects: <b className={tone(t.per10, t.questions)}>{sign(t.per10)}</b> on {t.questions} {qn(t.questions)}</small></span>
+              <li key={t.id}>
+                <span className="tkl__tsubj-name">{t.title}
+                  <small>Overall: <b className={beats(t)}>{Math.round(t.rate)}%</b>, {scoreText(t)}</small></span>
                 {c ? (
-                  <span className={`tkl__tsubj-val ${tone(c.per10, c.questions)}`}><b>{sign(c.per10)}</b><small>{c.questions} {qn(c.questions)}</small></span>
-                ) : <span className="tkl__tsubj-val is-none"><b>–</b><small>not used</small></span>}
+                  <span className={`tkl__tsubj-val ${tone(t, c[2], c[1])}`}><b>{Math.round(c[2])}%</b><small>of {c[1]}</small></span>
+                ) : <span className="tkl__tsubj-val is-none"><b>–</b><small>under 3 times</small></span>}
               </li>
             )
           })}
         </ul>
       </div>
       <p className="tk__note">
-        <span className="tkl__tsubj-wide">Scroll sideways for more subjects. </span>Statement tricks: cross out what the trick rules out, then guess among what is left. Option-picking tricks: mark the option the trick picks.
-        {noSub > 0 && ` ${noSub} ${noSub === 1 ? 'trick in this group has' : 'tricks in this group have'} no subject split yet, so only the all-subjects number is shown.`}
+        <span className="tkl__tsubj-wide">Scroll sideways for more subjects. </span>
+        {left > 0 && `${left} ${left === 1 ? 'trick in this group has' : 'tricks in this group have'} no subject split, so ${left === 1 ? 'it is' : 'they are'} left out here.`}
       </p>
     </>
   )
@@ -887,7 +819,6 @@ function Knowledge({ k, use }) {
 function IfUpscChanges({ ext, scoreByYear, base }) {
   const late = scoreByYear?.[scoreByYear.length - 1]
   const mid = scoreByYear?.[scoreByYear.length - 2]
-  const extLate = ext?.by_year?.[ext.by_year.length - 1]
   return (
     <section className="tkl__change" id="if-upsc-changes">
       <h2 className="tk__h2">What if UPSC reads pages like this and changes the pattern?</h2>
@@ -913,7 +844,7 @@ function IfUpscChanges({ ext, scoreByYear, base }) {
           <h4>1. Put absolute words in correct statements</h4>
           <p>Write true statements like “A Money Bill can be introduced <i>only</i> in the Lok Sabha”, and false ones without “only” or “all”.</p>
           <p className="tkl__change-so"><b>The catch:</b> this needs facts that really are absolute, and there aren’t many. It already happens sometimes, which is why
-            the “only / all / never” trick is right about {extLate ? Math.round(extLate.rate) : 60}% of the time in recent papers, not 100%.</p>
+            the “only / all / never” trick is right {Math.round(ext.rate)}% of the time, not 100%.</p>
         </div>
         <div>
           <h4>2. Hide the error in soft wording</h4>
@@ -1074,7 +1005,7 @@ function TrickCard({ t, sub, onPractise, walk, setWalk }) {
 
           {t.elim && t.elim.questions > 0 && (
             <div className="tk__elim">
-              <h4>Using only this trick, in {t.elim.questions} {qn(t.elim.questions)}</h4>
+              <h4>What that did to the options, in {t.elim.questions} {qn(t.elim.questions)}</h4>
               <ul>
                 <li className="is-good"><b>{t.elim.decisive}</b> {times(t.elim.decisive)} it led straight to the answer<ElimQs list={t.elim.qs?.decisive} /></li>
                 <li className="is-ok"><b>{t.elim.narrowed}</b> {times(t.elim.narrowed)} it cut some wrong options<ElimQs list={t.elim.qs?.narrowed} /></li>
