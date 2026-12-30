@@ -1894,5 +1894,134 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2014-gs2-14": [
+  {
+   "k": "data",
+   "h": "Yes: cadre brings frequent moves",
+   "t": "Officers belong to a State cadre and move within it about every 16 months. The chance of a transfer in a year is 53%.",
+   "s": [
+    [
+     "Carnegie, The IAS Meets Big Data, 2016",
+     "https://carnegieendowment.org/research/2016/09/the-indian-administrative-service-meets-big-data"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "committee",
+   "h": "Yes: generalists at the top",
+   "t": "The First ARC (1969) saw “too great a reliance on the generalist”.",
+   "s": [
+    [
+     "CPR, Expertise in the civil services, 2022",
+     "https://cprindia.org/wp-content/uploads/2022/03/Expertise_5-March-22.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Yes: closed door",
+   "t": "Only 63 lateral entrants have been appointed since 2018, while about 1,027 officers work under the central staffing scheme.",
+   "s": [
+    [
+     "INVC, 30 Dec 2026",
+     "https://www.internationalnewsandviews.com/minister-63-lateral-entry-appointments-made-since-2018-39-officers-serving/"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Yes: skill is not matched to post",
+   "t": "Junior officers who specialised got central posts more often. But, except in finance, they did not get posts in that field.",
+   "s": [
+    [
+     "Carnegie, The IAS Meets Big Data, 2016",
+     "https://carnegieendowment.org/research/2016/09/the-indian-administrative-service-meets-big-data"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "No: unity and reach",
+   "t": "Article 312 services give every State officers with a national view. The Second ARC valued field experience.",
+   "s": [
+    [
+     "CPR, Expertise in the civil services, 2022",
+     "https://cprindia.org/wp-content/uploads/2022/03/Expertise_5-March-22.pdf"
+    ],
+    [
+     "Drishti IAS: UPSC at 100",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/upsc-100-navigating-civil-services-reforms"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "report",
+   "h": "No: the same cadre can deliver",
+   "t": "A UNDP study found that Aspirational Districts, led by cadre officers, did better than similar districts.",
+   "s": [
+    [
+     "UNDP appraisal of Aspirational Districts",
+     "https://niti.gov.in/sites/default/files/2023-03/Aspirational-Districts-Programme-An-Appraisal.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Other causes of slow change",
+   "t": "Political transfers, short tenures, low budgets and weak local bodies are not caused by the cadre itself.",
+   "s": [
+    [
+     "Drishti IAS: Neutrality of civil services",
+     "https://www.drishtiias.com/mains-marathon-daily-answer-writing-practice/papers/mains-marathon-2026/political-interference-neutrality-civil-institutional-ethical"
+    ],
+    [
+     "Drishti IAS: Status of devolution, 2024",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/status-of-devolution-to-panchayats-in-states-2024-report"
+    ]
+   ]
+  },
+  {
+   "k": "committee",
+   "h": "Second ARC, 10th report, 2008",
+   "t": "Keep the services, but assign domains after 13 years and open senior posts to competition.",
+   "s": [
+    [
+     "CPR, Expertise in the civil services, 2022",
+     "https://cprindia.org/wp-content/uploads/2022/03/Expertise_5-March-22.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Outsiders have helped",
+   "t": "R.V. Shahi came from industry to be Power Secretary in 2002, in the years of the Electricity Act.",
+   "s": [
+    [
+     "Drishti IAS: Lateral entry and reforms",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/lateral-entry-in-bureaucracy-and-the-reforms-needed"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Open a share of senior posts",
+   "t": "Fill some Joint Secretary posts by open selection for cadre officers and outsiders alike.",
+   "s": [
+    [
+     "CPR, Expertise in the civil services, 2022",
+     "https://cprindia.org/wp-content/uploads/2022/03/Expertise_5-March-22.pdf"
+    ],
+    [
+     "INVC, 30 Dec 2026",
+     "https://www.internationalnewsandviews.com/minister-63-lateral-entry-appointments-made-since-2018-39-officers-serving/"
+    ]
+   ]
+  }
  ]
 }
