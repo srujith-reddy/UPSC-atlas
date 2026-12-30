@@ -9114,7 +9114,7 @@
   {
    "k": "data",
    "h": "Impact: “snow-eaters”",
-   "t": "A strong Chinook can remove a foot of snow in a day. This exposes winter grass for cattle.",
+   "t": "A strong Chinook can remove a foot of snow in a day, by melting it and turning it straight into vapour.",
    "s": [
     [
      "Wikipedia: Chinook",
@@ -9467,7 +9467,7 @@
   {
    "k": "data",
    "h": "Driver: cities",
-   "t": "India’s built-up area grew by 30.77% between 2005-06 and 2022-23. Much of it came from farmland and wasteland.",
+   "t": "India’s built-up area grew by 30.77% between 2005-06 and 2022-23. About 35% of the new area came from wasteland and farmland.",
    "s": [
     [
      "Vajiram on land-use change",
@@ -9566,6 +9566,17 @@
     ]
    ],
    "top": 1
+  },
+  {
+   "k": "committee",
+   "h": "Gadgil and Kasturirangan",
+   "t": "Both studied land use in the Western Ghats. Gadgil wanted wide protection decided with local people. Kasturirangan limited it to about 59,940 sq km.",
+   "s": [
+    [
+     "Down To Earth, 2026",
+     "https://www.downtoearth.org.in/environment/western-ghats-esa-seventh-draft-faces-six-state-resistance-as-conservation-hangs-in-balance"
+    ]
+   ]
   },
   {
    "k": "scheme",
