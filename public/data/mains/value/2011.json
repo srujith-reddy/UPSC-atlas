@@ -4663,5 +4663,218 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2011-gs2-07g": [
+  {
+   "k": "data",
+   "h": "What",
+   "t": "The Earth Day campaign of 2011. It asked the world for a billion green acts.",
+   "s": [
+    [
+     "East County Magazine: Earth Day 2011",
+     "https://www.eastcountymagazine.org/earth-day-2011-billion-acts-green"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "How",
+   "t": "People pledged an act online, such as saving power or planting a tree (examples are ours).",
+   "s": [
+    [
+     "East County Magazine: Earth Day 2011",
+     "https://www.eastcountymagazine.org/earth-day-2011-billion-acts-green"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Aim",
+   "t": "To show leaders that many small acts add up (our reading).",
+   "s": [
+    [
+     "East County Magazine: Earth Day 2011",
+     "https://www.eastcountymagazine.org/earth-day-2011-billion-acts-green"
+    ]
+   ],
+   "top": 1
+  }
+ ],
+ "cse-mains-2011-gs1-07c": [
+  {
+   "k": "data",
+   "h": "Head",
+   "t": "The Union Home Secretary.",
+   "s": [
+    [
+     "Drishti IAS: Making India disaster resilient",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/making-india-disaster-resilient"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Members",
+   "t": "Secretaries of key ministries and the Chief of Integrated Defence Staff (second part is standard text).",
+   "s": [
+    [
+     "Drishti IAS: Making India disaster resilient",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/making-india-disaster-resilient"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Work",
+   "t": "It helps NDMA, coordinates the response and checks that plans are followed.",
+   "s": [
+    [
+     "Drishti IAS: Making India disaster resilient",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/making-india-disaster-resilient"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Change in 2025",
+   "t": "NDMA now makes the national plan itself. Earlier this committee did.",
+   "s": [
+    [
+     "Drishti IAS: Disaster law change, 2025",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-crisis-management-committee"
+    ]
+   ],
+   "top": 1
+  }
+ ],
+ "cse-mains-2011-gs2-05f": [
+  {
+   "k": "data",
+   "h": "What",
+   "t": "Good fats that the body cannot make enough of. The kinds are EPA, DHA and ALA.",
+   "s": [
+    [
+     "Harvard: Omega-3 fats",
+     "https://nutritionsource.hsph.harvard.edu/what-should-you-eat/fats-and-cholesterol/types-of-fat/omega-3-fats/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Food",
+   "t": "EPA and DHA from salmon, mackerel and sardines. ALA from walnut, flax seed and soybean oil.",
+   "s": [
+    [
+     "Harvard: Omega-3 fats",
+     "https://nutritionsource.hsph.harvard.edu/what-should-you-eat/fats-and-cholesterol/types-of-fat/omega-3-fats/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Gain",
+   "t": "Steady heartbeat, lower blood pressure, and brain growth in babies.",
+   "s": [
+    [
+     "Harvard: Omega-3 fats",
+     "https://nutritionsource.hsph.harvard.edu/what-should-you-eat/fats-and-cholesterol/types-of-fat/omega-3-fats/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Caution",
+   "t": "Eating fish has better proof than taking pills.",
+   "s": [
+    [
+     "Harvard: Omega-3 fats",
+     "https://nutritionsource.hsph.harvard.edu/what-should-you-eat/fats-and-cholesterol/types-of-fat/omega-3-fats/"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2011-gs2-05g": [
+  {
+   "k": "data",
+   "h": "Spin-drying",
+   "t": "The drum spins fast and throws the water out. No heat. Clothes stay slightly damp.",
+   "s": [
+    [
+     "Vijay Sales: Tumble and spin drying",
+     "https://www.vijaysales.com/blog-listing/tumble-drying-vs-spin-drying"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Tumble-drying",
+   "t": "Hot air passes through clothes in a turning drum. They come out fully dry.",
+   "s": [
+    [
+     "Vijay Sales: Tumble and spin drying",
+     "https://www.vijaysales.com/blog-listing/tumble-drying-vs-spin-drying"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Power and care",
+   "t": "Spin-drying uses far less power. Heat can harm delicate cloth.",
+   "s": [
+    [
+     "Vijay Sales: Tumble and spin drying",
+     "https://www.vijaysales.com/blog-listing/tumble-drying-vs-spin-drying"
+    ]
+   ],
+   "top": 1
+  }
+ ],
+ "cse-mains-2011-gs2-07i": [
+  {
+   "k": "data",
+   "h": "What",
+   "t": "A neutrino detector in an underground laboratory in Italy.",
+   "s": [
+    [
+     "Wikipedia: OPERA experiment",
+     "https://en.wikipedia.org/wiki/OPERA_experiment"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Job",
+   "t": "It caught neutrinos sent from CERN, Geneva, to see them change type on the way.",
+   "s": [
+    [
+     "Wikipedia: OPERA experiment",
+     "https://en.wikipedia.org/wiki/OPERA_experiment"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "2011 news",
+   "t": "It seemed to find neutrinos faster than light. In 2012 a loose cable was found to be the cause.",
+   "s": [
+    [
+     "Wikipedia: OPERA experiment",
+     "https://en.wikipedia.org/wiki/OPERA_experiment"
+    ]
+   ],
+   "top": 1
+  }
  ]
 }

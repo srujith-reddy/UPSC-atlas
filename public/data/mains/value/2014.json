@@ -4883,5 +4883,245 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2014-gs3-15": [
+  {
+   "k": "data",
+   "h": "Air",
+   "t": "Coal plants give over half of sulphur dioxide and 30% of nitrogen oxides from big sources.",
+   "s": [
+    [
+     "Drishti IAS: Pollution from coal burning",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/pollution-from-coal-burning-ieaccc"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Fine dust far away",
+   "t": "Sulphur turns into tiny particles that travel up to 200 km.",
+   "s": [
+    [
+     "Drishti IAS: Sulphur rules for power plants",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/fgd-exemption-for-thermal-plants"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Ash",
+   "t": "Plants make over 100 million tonnes of ash a year.",
+   "s": [
+    [
+     "Drishti IAS: Pollution from coal burning",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/pollution-from-coal-burning-ieaccc"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Double load at pitheads",
+   "t": "Mine dust, coal fires and plant smoke fall on the same villages (our point).",
+   "s": [
+    [
+     "Drishti IAS: Pollution from coal burning",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/pollution-from-coal-burning-ieaccc"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Water",
+   "t": "Plants need much cooling water and release it warm.",
+   "s": [
+    [
+     "Drishti IAS: River pollution in India",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/river-pollution-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Good side of pitheads",
+   "t": "No long coal trains, so less transport cost and coal dust (our point).",
+   "s": [
+    [
+     "Drishti IAS: Pollution from coal burning",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/pollution-from-coal-burning-ieaccc"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Rule eased",
+   "t": "In 2025, 78% of plants were freed from sulphur-cleaning units.",
+   "s": [
+    [
+     "Drishti IAS: Sulphur rules for power plants",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/fgd-exemption-for-thermal-plants"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Good practice: Singareni",
+   "t": "The Telangana plant uses all its fly ash.",
+   "s": [
+    [
+     "Drishti IAS: Singareni power plant",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/singareni-thermal-power-plant"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Study the whole cluster",
+   "t": "Do one EIA for all mines and plants in an area, not one by one (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: Fragile Himalaya and EIA",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/fragility-of-indian-himalayan-region"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Ash back to the mine",
+   "t": "Fill empty mine pits with ash, after lining them to protect ground water (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: Pollution from coal burning",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/pollution-from-coal-burning-ieaccc"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2014-gs3-14": [
+  {
+   "k": "data",
+   "h": "Why drought is special",
+   "t": "Nearly two-thirds of India is drought-prone.",
+   "s": [
+    [
+     "Drishti IAS: Drought management",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/drought-management-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "scheme",
+   "h": "2010 guidelines: state cells",
+   "t": "A Drought Monitoring Cell in each state, which first makes a map of weak areas.",
+   "s": [
+    [
+     "GKToday: Drought guidelines of 2010",
+     "https://www.gktoday.in/drought-has-been-recognised-as-a-disaster-in-view/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "scheme",
+   "h": "2010 guidelines: watch closely",
+   "t": "Automatic weather stations, soil moisture data and satellite crop checks.",
+   "s": [
+    [
+     "GKToday: Drought guidelines of 2010",
+     "https://www.gktoday.in/drought-has-been-recognised-as-a-disaster-in-view/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "scheme",
+   "h": "2010 guidelines: save water",
+   "t": "Watershed work as the long-term answer.",
+   "s": [
+    [
+     "GKToday: Drought guidelines of 2010",
+     "https://www.gktoday.in/drought-has-been-recognised-as-a-disaster-in-view/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "El Niño",
+   "t": "Most Indian droughts come in El Niño years.",
+   "s": [
+    [
+     "GKToday: Drought guidelines of 2010",
+     "https://www.gktoday.in/drought-has-been-recognised-as-a-disaster-in-view/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "La Niña",
+   "t": "It often brings extra rain, so the same cell must also plan for floods (our reading).",
+   "s": [
+    [
+     "Drishti IAS: El Niño threat, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/managing-the-el-nino-threat"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "2026 test",
+   "t": "Rain was about 42% short in late June. 315 districts in 12 states were listed as weak.",
+   "s": [
+    [
+     "Drishti IAS: El Niño threat, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/managing-the-el-nino-threat"
+    ],
+    [
+     "Drishti IAS: Kharif plan amid El Niño",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-kharif-preparedness-amid-el-nino"
+    ]
+   ]
+  },
+  {
+   "k": "practice",
+   "h": "2026 plan",
+   "t": "An El Niño cell met weekly. Districts with under 25% irrigation came first.",
+   "s": [
+    [
+     "Drishti IAS: Kharif plan amid El Niño",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-kharif-preparedness-amid-el-nino"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Trigger list",
+   "t": "Fix the rain level at which seed, fodder and wages are released on their own (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: Drought management",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/drought-management-in-india"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Two-way tanks",
+   "t": "Repair village tanks that hold flood water in La Niña years for El Niño years (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: Drought management",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/drought-management-in-india"
+    ]
+   ]
+  }
  ]
 }

@@ -5043,5 +5043,101 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2022-gs1-05": [
+  {
+   "k": "data",
+   "h": "Green",
+   "t": "All is well. No advice is issued.",
+   "s": [
+    [
+     "Drishti IAS: Colour-coded warnings",
+     "https://www.drishtiias.com/daily-news-analysis/colour-coded-warnings-by-the-imd"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Yellow: be aware",
+   "t": "Bad weather for some days. It may get worse.",
+   "s": [
+    [
+     "Drishti IAS: Colour-coded warnings",
+     "https://www.drishtiias.com/daily-news-analysis/colour-coded-warnings-by-the-imd"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Orange: be prepared",
+   "t": "Very bad weather. Roads, rail and power may be hit.",
+   "s": [
+    [
+     "Drishti IAS: Colour-coded warnings",
+     "https://www.drishtiias.com/daily-news-analysis/colour-coded-warnings-by-the-imd"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Red: take action",
+   "t": "Extreme weather with a real danger to life.",
+   "s": [
+    [
+     "Drishti, solved GS 1 paper 2022",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Cyclone steps",
+   "t": "Watch 72 hours before, alert 48 hours before, warning 24 hours before, and landfall outlook 12 hours before.",
+   "s": [
+    [
+     "Drishti, solved GS 1 paper 2022",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Why it works",
+   "t": "In 2023, over one lakh people were moved before Cyclone Biparjoy. Nobody died.",
+   "s": [
+    [
+     "Drishti IAS: Advancing disaster resilience",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/advancing-disaster-resilience-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Gap",
+   "t": "People may read colours in different ways (our point).",
+   "s": [
+    [
+     "Drishti IAS: Colour-coded warnings",
+     "https://www.drishtiias.com/daily-news-analysis/colour-coded-warnings-by-the-imd"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Say what to do",
+   "t": "Send the colour with one clear action, by voice call in the local language (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: Colour-coded warnings",
+     "https://www.drishtiias.com/daily-news-analysis/colour-coded-warnings-by-the-imd"
+    ]
+   ]
+  }
  ]
 }
