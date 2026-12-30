@@ -205,7 +205,7 @@ export const METHODS = {
       'A year repeats the calendar of another year only if it starts on the same weekday and both are leap or both are not.',
       'Century years are leap years only if divisible by 400 (2000 yes, 2100 no).',
     ],
-    trap: 'Forgetting that the hour hand moves too. At 4:25 the hour hand is not on 4; it is a quarter of the way past it.',
+    trap: 'Forgetting that the hour hand moves too. At 4:25 the hour hand is not on 4; it is almost halfway to 5.',
     worked: [
       'Hour hand: 30 × 4 + 0.5 × 25 = 120 + 12.5 = 132.5°. Minute hand: 6 × 25 = 150°.',
       'Or straight from the formula: |30 × 4 − 5.5 × 25| = |120 − 137.5| = 17.5°.',

@@ -13,6 +13,8 @@
 // Question text, options and keys come from public/data/pyq/csat.json; every ladder answer is checked against the key
 // by scripts/check_csat_lessons.mjs.
 
+import { inHindi } from '../csatHindi/text.js'
+
 // id -> number of solved PYQs (shown on the CSAT guide cards without loading the lesson)
 export const LESSONS = {
   divisibility: 10,
@@ -43,8 +45,23 @@ export const LESSONS = {
 
 const files = import.meta.glob('./*.js', { import: 'default' })
 const details = import.meta.glob('./detail/*.js', { import: 'default' })
-export async function loadLesson(id) {
+const hindi = import.meta.glob('../csatHindi/lessons/*.json', { import: 'default' })
+const hindiSolved = import.meta.glob('../csatSolved/hi/20*.js', { import: 'default' })
+// hi: the lesson in Hindi; what has no Hindi yet stays in English
+export async function loadLesson(id, hi = false) {
   if (!LESSONS[id] || !files[`./${id}.js`]) return null
-  const [lesson, detail] = await Promise.all([files[`./${id}.js`](), details[`./detail/${id}.js`]?.()])
-  return { ...lesson, detail }
+  const [lesson, detail, dict] = await Promise.all([files[`./${id}.js`](), details[`./detail/${id}.js`]?.(), hi ? hindi[`../csatHindi/lessons/${id}.json`]?.() : null])
+  if (!dict) return { ...lesson, detail }
+  const l = inHindi({ ...lesson, detail }, dict)
+  // maths and reasoning PYQs have their own Hindi sheets: { see, paper, tip?, check } with the reasons in the lines
+  const years = [...new Set(l.ladder.map((x) => x.id.slice(5, 9)))]
+  const sheets = Object.assign({}, ...await Promise.all(years.map((y) => hindiSolved[`../csatSolved/hi/${y}.js`]?.())))
+  const why = { ...l.detail?.why }
+  const ladder = l.ladder.map((x) => {
+    const own = sheets[x.id.slice(5)]
+    if (!own) return x
+    why[x.id] = []
+    return { ...x, notice: own.see, paper: own.paper, tip: own.tip, check: own.check || x.check }
+  })
+  return { ...l, ladder, detail: l.detail && { ...l.detail, why }, dict }
 }

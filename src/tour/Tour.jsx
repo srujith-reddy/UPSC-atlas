@@ -6,6 +6,10 @@ import './tour.css'
 // and again whenever startTour() is called (the "Take the tour" links on the home page and in the footer).
 // Each step lights up the part of the page it talks about (on phones, the menu button stands in for the top links).
 
+// Paused on 30 Dec 2026: the tour no longer opens by itself. Set to true to switch that back on.
+// The "Take the tour" links work either way.
+const AUTO_OPEN = false
+
 const SEEN = 'upscatlas.tour.v1'
 const EVENT = 'upscatlas:tour'
 export const startTour = () => window.dispatchEvent(new Event(EVENT))
@@ -72,6 +76,7 @@ export default function Tour() {
 
   // first visit: open once on the home page (returning visitors, who already have saved progress, are skipped)
   useEffect(() => {
+    if (!AUTO_OPEN) return
     let seen = true
     try {
       seen = Boolean(localStorage.getItem(SEEN) || localStorage.getItem('pyq-progress-v1') || localStorage.getItem('upscatlas.activity.v1') || Number(localStorage.getItem('upscatlas.support.time')) > 60000)
