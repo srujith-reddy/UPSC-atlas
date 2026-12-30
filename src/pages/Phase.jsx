@@ -19,8 +19,8 @@ const CONTENT = {
       { title: 'Learn the method', lead: 'How to solve, guess and study smart', items: [
         { label: 'CSAT guide', to: '/prelims/csat', note: 'New', icon: 'questions',
         text: 'How the CSAT paper has changed since 2011, what to practise first, reading tricks tested on every passage, and a step-by-step lesson for each of 24 question types.' },
-        { label: 'Elimination tricks', to: '/prelims/tricks', note: '49 tested', icon: 'target',
-        text: '49 Prelims tricks tested on every PYQ since 2011, which option was right most often, and PYQs to practise on.' },
+        { label: 'Elimination tricks', to: '/prelims/tricks', note: '48 tested', icon: 'target',
+        text: '48 Prelims tricks tested on every PYQ since 2011, which option was right most often, and PYQs to practise on.' },
         { label: 'PYQ trend analysis', to: '/prelims/analysis', note: '2011–2026', icon: 'questions',
         text: 'All 1,600 GS questions of 2011–2026 analysed: subject weightage, static vs current, micro-topics, how questions are framed and where the paper is heading.' },
       ] },
