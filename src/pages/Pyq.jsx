@@ -1,4 +1,4 @@
-import { explanationFile } from '../pyqExplanations.js'
+import { explanationFile, hindiExplanationFile } from '../pyqExplanations.js'
 import { Suspense, lazy, useEffect, useMemo, useState } from 'react'
 import Spinner from '../Spinner.jsx'
 import { getData } from '../getData.js'
@@ -822,9 +822,9 @@ function loadExplanations(file) {
   return explainCache[file]
 }
 
-function useExplanation(q, wanted) {
+function useExplanation(q, wanted, fileOf = explanationFile) {
   const [bank, setBank] = useState(null)
-  const file = wanted && explanationFile(q)
+  const file = wanted && fileOf(q)
   useEffect(() => {
     if (!file) return
     let live = true
@@ -846,14 +846,18 @@ export function QuestionCard({ q, paper, passages, chosen, onAnswer, big, testMo
   const inHi = hi ? hindi.hindiOf(q) : null
   const say = (english, hindiWords) => (hi ? hindiWords : english)
   const passageText = (inHi && hindi.passageOf(q.passage)) || passages?.[q.passage]
-  const explanation = useExplanation(q, (show || !q.answer) && testMode !== 'active')
+  const wantsWhy = (show || !q.answer) && testMode !== 'active'
+  const english = useExplanation(q, wantsWhy)
+  const hindiWhy = useExplanation(q, wantsWhy && hi, hindiExplanationFile)
+  const explanation = hindiWhy ?? english
+  const why = (englishWords, hindiWords) => (hindiWhy ? hindiWords : englishWords)
   // CSAT maths and reasoning questions are worked out on a rough sheet; the written explanation stays for the rest
   const sheet = paper === 'csat' && (show || !q.answer) && testMode !== 'active' && !passageText && (!q.exam || q.exam === 'cse') && SOLVED_YEARS.includes(q.year)
   const written = explanation && testMode !== 'active' && (
-    <section className="qcard__explain" aria-label="Explanation">
-      <h4>{q.answer ? `Why (${q.answer})` : 'Why there is no answer'}</h4>
+    <section className="qcard__explain" aria-label={why('Explanation', 'व्याख्या')} lang={hindiWhy ? 'hi' : undefined}>
+      <h4>{q.answer ? why(`Why (${q.answer})`, `(${q.answer}) क्यों सही है`) : why('Why there is no answer', 'कोई उत्तर क्यों नहीं है')}</h4>
       {explanation.map((para, i) => <p key={i}>{para}</p>)}
-      {q.answer_src === 'provisional' && <p className="qcard__explain-note">Based on the provisional answer key. The final key may change an answer.</p>}
+      {q.answer_src === 'provisional' && <p className="qcard__explain-note">{why('Based on the provisional answer key. The final key may change an answer.', 'यह अनंतिम उत्तर कुंजी पर आधारित है। अंतिम कुंजी में कोई उत्तर बदल सकता है।')}</p>}
     </section>
   )
   return (
