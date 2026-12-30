@@ -13,7 +13,7 @@ function placeList(trigger) {
 
 // A dropdown for picking a topic or sub-topic: grouped, searchable, with question counts.
 // groups: [{ id, label, items: [{ id, label, count }] }]; label may be empty for a single group.
-export default function TopicPicker({ label, value, onChange, groups, allLabel, placeholder, disabled }) {
+export default function TopicPicker({ label, value, onChange, groups, allLabel, placeholder, disabled, searchLabel = `Search ${label.toLowerCase()}s` }) {
   const [open, setOpen] = useState(false)
   const [search, setSearch] = useState('')
   const [place, setPlace] = useState({ up: false, room: 400 })
@@ -87,8 +87,8 @@ export default function TopicPicker({ label, value, onChange, groups, allLabel, 
           {searchable && (
             <div className="tpick__search">
               <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5" /><path d="M10.5 10.5L14 14" /></svg>
-              <input autoFocus type="search" value={search} placeholder={`Search ${label.toLowerCase()}s`}
-                aria-label={`Search ${label.toLowerCase()}s`} onChange={(event) => setSearch(event.target.value)} />
+              <input autoFocus type="search" value={search} placeholder={searchLabel}
+                aria-label={searchLabel} onChange={(event) => setSearch(event.target.value)} />
             </div>
           )}
           <div className="tpick__list" role="listbox" id={listId} aria-label={label} ref={list}>

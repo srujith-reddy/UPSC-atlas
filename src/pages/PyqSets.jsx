@@ -4,7 +4,7 @@ import Spinner from '../Spinner.jsx'
 
 // Sub-topic sets: every sub-topic as one or more short timed tests, with questions from all exams mixed.
 // sets: { [microTopicId]: { exams: [...], sets: [[questionId, ...], ...] } } from /data/pyq/sets.json
-export default function SubtopicSets({ paper, catalog, sets, failed, groups, subjectLabels, exams, setUrl, fromFilters }) {
+export default function SubtopicSets({ paper, catalog, sets, failed, groups, subjectLabels, exams, setUrl, fromFilters, cseOnly = false }) {
   const [picked, setPicked] = useState('')
   const [query, setQuery] = useState('')
 
@@ -35,8 +35,8 @@ export default function SubtopicSets({ paper, catalog, sets, failed, groups, sub
       <div className="psets__head">
         <div>
           <h2 id={`psets-${paper}`} className="pyqx__h">Sub-topic sets</h2>
-          <p className="psets__sub">Every sub-topic as short timed tests of up to 25 questions, with questions from all exams
-            mixed ({paper === 'csat' ? 'UPSC CSE, CAPF and CISF' : 'UPSC CSE, CDS, CAPF, NDA, UPPCS and more'}). Tap a set to start.</p>
+          <p className="psets__sub">{cseOnly ? 'यूपीएससी सिविल सेवा के 2011–2026 के प्रश्न, उप-विषय के अनुसार छोटे टेस्ट में। शुरू करने के लिए कोई सेट चुनें।' : <>Every sub-topic as short timed tests of up to 25 questions, with questions from all exams
+            mixed ({paper === 'csat' ? 'UPSC CSE, CAPF and CISF' : 'UPSC CSE, CDS, CAPF, NDA, UPPCS and more'}). Tap a set to start.</>}</p>
         </div>
         {tree.length > 0 && (
           <input className="psets__search" type="search" value={query} onChange={(e) => setQuery(e.target.value)}

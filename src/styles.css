@@ -940,6 +940,14 @@ button { font: inherit; color: inherit; cursor: pointer; }
   .pyqx__label { padding-top: 0; }
   .pyqx__decade { grid-template-columns: 1fr; gap: 4px; }
   .pyqx__years { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  /* big enough to tap with a thumb */
+  .pyqx__chips, .pyqx__years { gap: 8px; }
+  .pchip { height: 38px; padding: 0 14px; font-size: 13.5px; }
+  .ychip { height: 42px; gap: 2px; }
+  .ychip__y { font-size: 14px; }
+  .ychip__n { font-size: 11px; }
+  .psets__tab { padding: 9px 14px; }
+  .psets__set { padding: 9px 13px; }
   /* the side panel unwraps into the card, so the result bar can stay on screen while you pick filters */
   .pyqx__side { display: contents; }
   .pyqx__selects { padding: 0 14px 14px; }

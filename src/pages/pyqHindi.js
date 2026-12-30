@@ -9,6 +9,8 @@ import { loadHindiFont } from '../mains/lang.js'
 // UPSC's Hindi paper; translated: true marks our own translation, and the card says so.
 // A file loads only when Hindi is chosen. Where a question has no Hindi, its English is shown with a note.
 // Words of the page itself are written in both languages where they are used: say('Next', 'अगला').
+// Both papers have Hindi for these years; in Hindi the page offers only them. Add a year here with its questions.
+export const HINDI_YEARS = Array.from({ length: 16 }, (_, i) => 2011 + i)
 const KEY = 'upscatlas.pyqLang'
 const banks = {}
 let want = 'en', failed = false, restored = false
