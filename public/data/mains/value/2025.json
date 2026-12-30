@@ -6237,5 +6237,505 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2025-gs3-08": [
+  {
+   "k": "case",
+   "h": "Minjur, near Chennai",
+   "t": "The line between salt and fresh water stood 3.5 km inland in 1972. It is now about 15 km inland.",
+   "s": [
+    [
+     "Lok Sabha reply on seawater ingress, March 2022",
+     "https://eparlib.sansad.in/bitstream/123456789/982022/1/AU2540.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Cause: over-pumping",
+   "t": "Pumping faster than rain can refill lowers the fresh water. The sea then moves in.",
+   "s": [
+    [
+     "Drishti IAS: Mains 2025 GS 3 answers",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-3-2025"
+    ],
+    [
+     "India Water Portal: Saltwater on the Gujarat coast",
+     "https://www.indiawaterportal.org/amp/story/water-quality-and-pollution/pollution/how-technology-is-helping-india-track-saltwater-intrusion-in-coastal-aquifers"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Cause: tides and low land",
+   "t": "In Saurashtra, from Mongrol to Chorwad, low land floods at high tide. Before the monsoon, water flows from sea to land.",
+   "s": [
+    [
+     "Lok Sabha reply on seawater ingress, March 2022",
+     "https://eparlib.sansad.in/bitstream/123456789/982022/1/AU2540.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Cause: rising sea and paved land",
+   "t": "A higher sea pushes salt inland. Concrete stops rain from soaking in.",
+   "s": [
+    [
+     "Drishti IAS: Mains 2025 GS 3 answers",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-3-2025"
+    ]
+   ]
+  },
+  {
+   "k": "case",
+   "h": "How bad it gets: Somnath coast",
+   "t": "Salt in wells at Dabhor and Dari was above 12 parts per thousand.",
+   "s": [
+    [
+     "India Water Portal: Saltwater on the Gujarat coast",
+     "https://www.indiawaterportal.org/amp/story/water-quality-and-pollution/pollution/how-technology-is-helping-india-track-saltwater-intrusion-in-coastal-aquifers"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "practice",
+   "h": "Kerala and Karnataka: keep the tide out",
+   "t": "Tidal regulators at major inlets in Kerala. Vented dams and salt water exclusion dams in Karnataka.",
+   "s": [
+    [
+     "Lok Sabha reply on seawater ingress, March 2022",
+     "https://eparlib.sansad.in/bitstream/123456789/982022/1/AU2540.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "practice",
+   "h": "Gujarat",
+   "t": "Declared dark zones, and used recharge works and micro-irrigation on the coast.",
+   "s": [
+    [
+     "Lok Sabha reply on seawater ingress, March 2022",
+     "https://eparlib.sansad.in/bitstream/123456789/982022/1/AU2540.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Remedy: push the salt back",
+   "t": "Send fresh water into the ground, or build an underground wall.",
+   "s": [
+    [
+     "Drishti IAS: Mains 2025 GS 3 answers",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-3-2025"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Live salt meters in coastal wells",
+   "t": "Link sensors to the Central Ground Water Board, with an alert when salt crosses the limit.",
+   "s": [
+    [
+     "India Water Portal: Saltwater on the Gujarat coast",
+     "https://www.indiawaterportal.org/amp/story/water-quality-and-pollution/pollution/how-technology-is-helping-india-track-saltwater-intrusion-in-coastal-aquifers"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "No new deep wells near the shore",
+   "t": "Give coastal industry treated waste water in their place (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: Mains 2025 GS 3 answers",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-3-2025"
+    ],
+    [
+     "Lok Sabha reply on seawater ingress, March 2022",
+     "https://eparlib.sansad.in/bitstream/123456789/982022/1/AU2540.pdf"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2025-gs3-13": [
+  {
+   "k": "data",
+   "h": "Size of the problem",
+   "t": "India takes out 245.64 billion cubic metres a year, about 60% of what can be used. Farms take 87%.",
+   "s": [
+    [
+     "Drishti IAS: Groundwater crisis, Nov 2025",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/india-s-deepening-groundwater-crisis"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "The average hides the danger",
+   "t": "736 units (11.23%) take more than what is refilled, mostly in the north-west.",
+   "s": [
+    [
+     "Drishti IAS: India’s groundwater, Jan 2025",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/india-s-groundwater-crisis"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Factor: free power and paddy",
+   "t": "A 10% rise in power cost would cut pumping by only about 1.8%. A kilo of rice in Punjab and Haryana needs 4,000 to 5,000 litres.",
+   "s": [
+    [
+     "Drishti IAS: Groundwater crisis, Nov 2025",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/india-s-deepening-groundwater-crisis"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Factor: old law",
+   "t": "The Easements Act, 1882 ties groundwater to ownership of land.",
+   "s": [
+    [
+     "Drishti IAS: Groundwater crisis, Nov 2025",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/india-s-deepening-groundwater-crisis"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Factor: cities",
+   "t": "Nearly 40% of piped water is lost in leaks, so cities pump more.",
+   "s": [
+    [
+     "Drishti IAS: India’s water scarcity, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-water-scarcity"
+    ]
+   ]
+  },
+  {
+   "k": "scheme",
+   "h": "Step: Atal Bhujal Yojana",
+   "t": "Over 8,200 villages budget their own groundwater. Water rose in 344 of 549 gram panchayats checked in Uttar Pradesh.",
+   "s": [
+    [
+     "Drishti IAS: Water governance, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-shift-towards-sustainable-water-governance"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "scheme",
+   "h": "Step: recharge works",
+   "t": "More than 1.58 crore structures by September 2026 under Jal Sanchay Jan Bhagidari.",
+   "s": [
+    [
+     "Drishti IAS: Jal Sanchay Jan Bhagidari, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/jal-sanchay-jan-bhagidari-3"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "scheme",
+   "h": "Step: aquifer maps",
+   "t": "NAQUIM has mapped over 25 lakh sq km.",
+   "s": [
+    [
+     "Drishti IAS: Mains 2025 GS 3 answers",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-3-2025"
+    ]
+   ]
+  },
+  {
+   "k": "committee",
+   "h": "Mihir Shah Committee",
+   "t": "Merge the surface and groundwater bodies into one National Water Commission.",
+   "s": [
+    [
+     "Drishti IAS: Federal water governance",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/federal-water-governance"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Pay for power saved",
+   "t": "Give farmers cash for units not used, in place of free power (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: Groundwater crisis, Nov 2025",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/india-s-deepening-groundwater-crisis"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Notify the worst blocks",
+   "t": "Only about 14% of over-used blocks are notified. Cover all of them within two years.",
+   "s": [
+    [
+     "Drishti IAS: Groundwater crisis, Nov 2025",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/india-s-deepening-groundwater-crisis"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2025-gs1-06": [
+  {
+   "k": "data",
+   "h": "Size",
+   "t": "162 GW by June 2026, up from about 3 GW in 2014. It is India’s largest renewable source.",
+   "s": [
+    [
+     "Drishti IAS: India’s solar growth, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-solar-growth-enters-a-new-era"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Ecological: clean air",
+   "t": "About 20 times less carbon dioxide than coal power for each unit.",
+   "s": [
+    [
+     "Drishti, solved GS 1 paper 2025",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-1-2025"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Ecological: saves water",
+   "t": "Panels need very little water, unlike thermal plants.",
+   "s": [
+    [
+     "Drishti, solved GS 1 paper 2025",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-1-2025"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "scheme",
+   "h": "Ecological: saves land",
+   "t": "PM Surya Sarovar Yojana will put 5,000 MW of panels on reservoirs.",
+   "s": [
+    [
+     "Drishti IAS: Powering India’s solar future, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/powering-indias-solar-future"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Ecological: forest villages",
+   "t": "Small solar grids serve the Sundarbans.",
+   "s": [
+    [
+     "Drishti, solved GS 1 paper 2025",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-1-2025"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Economic: jobs",
+   "t": "About 3.18 lakh people work in the sector (IRENA, 2024).",
+   "s": [
+    [
+     "Drishti, solved GS 1 paper 2025",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-1-2025"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Economic: factories",
+   "t": "Module making grew from 2.3 GW in 2014 to nearly 172 GW by March 2026.",
+   "s": [
+    [
+     "Drishti IAS: India’s solar growth, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-solar-growth-enters-a-new-era"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "scheme",
+   "h": "Economic: homes",
+   "t": "PM Surya Ghar had reached over 43 lakh homes by June 2026.",
+   "s": [
+    [
+     "Drishti IAS: Powering India’s solar future, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/powering-indias-solar-future"
+    ]
+   ]
+  },
+  {
+   "k": "case",
+   "h": "Examples to name",
+   "t": "Bhadla (Rajasthan), Pavagada (Karnataka) and Rewa (Madhya Pradesh).",
+   "s": [
+    [
+     "Drishti IAS: India’s solar growth, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-solar-growth-enters-a-new-era"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Collect old panels",
+   "t": "Ask makers to take back and recycle them from now (our suggestion).",
+   "s": [
+    [
+     "Drishti, solved GS 1 paper 2025",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-1-2025"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Crops under panels",
+   "t": "Spread farms that grow crops and sell power, as in Delhi’s scheme.",
+   "s": [
+    [
+     "Drishti, solved GS 1 paper 2025",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-1-2025"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2025-gs1-14": [
+  {
+   "k": "data",
+   "h": "Geography in one line",
+   "t": "Oil forms where sea life was buried in calm water with little oxygen, then heated under thick mud.",
+   "s": [
+    [
+     "Drishti, solved GS 1 paper 2025",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-1-2025"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Persian Gulf",
+   "t": "Remains of the warm Tethys Sea. Safaniya in Saudi Arabia is a giant offshore field.",
+   "s": [
+    [
+     "Drishti, solved GS 1 paper 2025",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-1-2025"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Both sides of the Atlantic",
+   "t": "When Gondwana broke, deep rifts formed. So Brazil (Santos, Campos) and West Africa (Angola) both have oil.",
+   "s": [
+    [
+     "Drishti, solved GS 1 paper 2025",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-1-2025"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Salt traps",
+   "t": "Salt domes hold oil in the Gulf of Mexico and Brazil’s pre-salt fields.",
+   "s": [
+    [
+     "Drishti, solved GS 1 paper 2025",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-1-2025"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "River deltas",
+   "t": "The Niger piled up mud and sand, which hold oil.",
+   "s": [
+    [
+     "Drishti, solved GS 1 paper 2025",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-1-2025"
+    ]
+   ]
+  },
+  {
+   "k": "case",
+   "h": "North Sea, Caspian and India",
+   "t": "Brent (UK), Kashagan (Caspian), Mumbai High and KG-D6.",
+   "s": [
+    [
+     "Drishti, solved GS 1 paper 2025",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-1-2025"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Difference: place",
+   "t": "Offshore: shelves and sea bed of quiet margins. Onshore: basins on land.",
+   "s": [
+    [
+     "Drishti, solved GS 1 paper 2025",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-1-2025"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Difference: work",
+   "t": "Offshore needs rigs, floating platforms and sea pipes. It costs more, and spills spread faster. (last line is our point)",
+   "s": [
+    [
+     "Drishti, solved GS 1 paper 2025",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-1-2025"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Next frontier",
+   "t": "The Arctic may hold 13% of undiscovered oil.",
+   "s": [
+    [
+     "Drishti IAS: India and the Arctic opportunity",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/india-and-the-arctic-opportunity"
+    ]
+   ]
+  },
+  {
+   "k": "case",
+   "h": "Risk to remember: Deepwater Horizon, 2010",
+   "t": "A deep-sea blowout in the Gulf of Mexico (standard text).",
+   "s": [
+    [
+     "Drishti, solved GS 1 paper 2025",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-1-2025"
+    ]
+   ]
+  }
  ]
 }

@@ -4573,5 +4573,138 @@
    ],
    "top": 1
   }
+ ],
+ "cse-mains-2012-gs2-02b": [
+  {
+   "k": "data",
+   "h": "The puzzle has a name",
+   "t": "The “resource curse”. Many resource-rich countries grow slower, though experts do not all agree.",
+   "s": [
+    [
+     "Wikipedia: Resource curse",
+     "https://en.wikipedia.org/wiki/Resource_curse"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Colonial start",
+   "t": "Mines and railways were built to export raw goods, not to build industry at home (standard text).",
+   "s": [
+    [
+     "Wikipedia: Resource curse",
+     "https://en.wikipedia.org/wiki/Resource_curse"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Dutch disease",
+   "t": "Resource exports push up the currency, and local factories and farms lose. Named after Dutch gas, found in 1959.",
+   "s": [
+    [
+     "Wikipedia: Resource curse",
+     "https://en.wikipedia.org/wiki/Resource_curse"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "One-product economy: Angola",
+   "t": "Oil and diamonds made 99.3% of exports in 2005.",
+   "s": [
+    [
+     "Wikipedia: Resource curse",
+     "https://en.wikipedia.org/wiki/Resource_curse"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Conflict: Congo",
+   "t": "Rich in diamonds and cobalt, but wars over mines keep people poor.",
+   "s": [
+    [
+     "Wikipedia: Resource curse",
+     "https://en.wikipedia.org/wiki/Resource_curse"
+    ],
+    [
+     "Drishti IAS: India and Ghana, 2025",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-and-ghana-relations"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Corruption",
+   "t": "In Africa, people within 50 km of a newly opened mine were 33% more likely to have paid a bribe.",
+   "s": [
+    [
+     "Wikipedia: Resource curse",
+     "https://en.wikipedia.org/wiki/Resource_curse"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "South Asia",
+   "t": "In eastern India, mineral belts are home to poor tribal people who lose land and gain little.",
+   "s": [
+    [
+     "Drishti IAS: Minerals and the resource curse",
+     "https://www.drishtiias.com/mains-practice-question/question-9000"
+    ]
+   ]
+  },
+  {
+   "k": "case",
+   "h": "It can be avoided: Botswana",
+   "t": "It used diamond money for schools and roads, with cleaner government (standard text).",
+   "s": [
+    [
+     "Wikipedia: Resource curse",
+     "https://en.wikipedia.org/wiki/Resource_curse"
+    ]
+   ]
+  },
+  {
+   "k": "case",
+   "h": "People matter more than mines",
+   "t": "Resource-poor Singapore, Taiwan and South Korea spent on education and grew rich.",
+   "s": [
+    [
+     "Wikipedia: Resource curse",
+     "https://en.wikipedia.org/wiki/Resource_curse"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Save part of the money",
+   "t": "Put a fixed share in a public fund for schools and health, as Norway does (our suggestion).",
+   "s": [
+    [
+     "Wikipedia: Resource curse",
+     "https://en.wikipedia.org/wiki/Resource_curse"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Process at home",
+   "t": "Trade deals should help Africa refine its own cobalt and copper (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: India and Ghana, 2025",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-and-ghana-relations"
+    ]
+   ]
+  }
  ]
 }
