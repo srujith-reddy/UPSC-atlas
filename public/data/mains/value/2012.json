@@ -59,5 +59,107 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2012-gs1-04c": [
+  {
+   "k": "data",
+   "h": "Vote of an MLA",
+   "t": "State population (1971 Census) divided by the number of elected MLAs, then divided by 1,000.",
+   "s": [
+    [
+     "Drishti IAS: Indian presidential election",
+     "https://www.drishtiias.com/daily-news-analysis/indian-presidential-election"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Vote of an MP",
+   "t": "Total value of all MLAs’ votes divided by the number of elected MPs. It was 700 in 2022 and 708 before that.",
+   "s": [
+    [
+     "Drishti IAS: Indian presidential election",
+     "https://www.drishtiias.com/daily-news-analysis/indian-presidential-election"
+    ],
+    [
+     "Drishti IAS: Indian and US Presidents compared",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/comparative-analysis-of-indian-and-us-presidents"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Range across States",
+   "t": "An MLA’s vote is worth 208 in Uttar Pradesh, 175 in Maharashtra and 8 in Arunachal Pradesh.",
+   "s": [
+    [
+     "Drishti IAS: Indian presidential election",
+     "https://www.drishtiias.com/daily-news-analysis/indian-presidential-election"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Reason for the formula",
+   "t": "Article 55 seeks equal weight among States, and balance between all States together and the Union.",
+   "s": [
+    [
+     "Drishti IAS: Indian presidential election",
+     "https://www.drishtiias.com/daily-news-analysis/indian-presidential-election"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2012-gs1-03a": [
+  {
+   "k": "data",
+   "h": "What it is",
+   "t": "A family Lok Adalat for women, developed by the National Commission for Women under the Legal Services Authorities Act, 1987. It draws on the old Nyaya Panchayat.",
+   "s": [
+    [
+     "National Commission for Women: Parivarik Mahila Lok Adalat",
+     "https://www.ncw.gov.in/ncw-cells/ncw-cells-all/ppmrc-cell/parivarik-mahila-lok-adalat-pmla/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "How it works",
+   "t": "NGOs hold it with the district legal aid body, and the Commission gives money. Cases end by mutual agreement and not by a trial.",
+   "s": [
+    [
+     "National Commission for Women: Parivarik Mahila Lok Adalat",
+     "https://www.ncw.gov.in/ncw-cells/ncw-cells-all/ppmrc-cell/parivarik-mahila-lok-adalat-pmla/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Reach",
+   "t": "133 had been held, covering about 7,500 cases, by early 2025.",
+   "s": [
+    [
+     "National Commission for Women: Parivarik Mahila Lok Adalat",
+     "https://www.ncw.gov.in/ncw-cells/ncw-cells-all/ppmrc-cell/parivarik-mahila-lok-adalat-pmla/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "scheme",
+   "h": "Later cousin: Nari Adalat",
+   "t": "Mission Shakti now supports Nari Adalats, where women in the village settle small family disputes.",
+   "s": [
+    [
+     "Drishti IAS: Legal aid in India",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/legal-aid-in-india"
+    ]
+   ]
+  }
  ]
 }

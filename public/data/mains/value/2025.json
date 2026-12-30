@@ -1359,5 +1359,201 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2025-gs2-03": [
+  {
+   "k": "data",
+   "h": "Who really decides",
+   "t": "In India the President acts on the advice of the Council of Ministers under Article 72 and can send it back once. In the USA the choice is the President’s own.",
+   "s": [
+    [
+     "Drishti IAS: Pardoning power of the President",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/pardoning-power-of-the-president"
+    ],
+    [
+     "Drishti IAS: Mains 2025 GS 2 answers",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-2-2025"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "What each can cover",
+   "t": "Article 72 covers offences under Union law, court martial and all death sentences. The US power covers only federal crimes, and not cases of impeachment.",
+   "s": [
+    [
+     "Drishti IAS: Commutation of death sentence",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/commutation-of-death-sentence"
+    ],
+    [
+     "Cornell Law School: Overview of the US pardon power",
+     "https://law.cornell.edu/constitution-conan/article-2/section-2/clause-1/overview-of-the-pardon-power"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "judgement",
+   "h": "Limits in India",
+   "t": "Epuru Sudhakar (2006): a pardon can be challenged if it was given without application of mind, in bad faith, or on irrelevant grounds.",
+   "s": [
+    [
+     "Drishti IAS: Commutation of death sentence",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/commutation-of-death-sentence"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "judgement",
+   "h": "Limits in the USA",
+   "t": "Ex parte Garland (1866) called the power unlimited except for impeachment. Congress cannot restrict it by law.",
+   "s": [
+    [
+     "Cornell Law School: Overview of the US pardon power",
+     "https://law.cornell.edu/constitution-conan/article-2/section-2/clause-1/overview-of-the-pardon-power"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Pre-emptive pardon",
+   "t": "A pardon given before a charge or conviction, but only for acts already done. President Ford gave one to Richard Nixon in 1974.",
+   "s": [
+    [
+     "Drishti IAS: Mains 2025 GS 2 answers",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-2-2025"
+    ],
+    [
+     "Cornell Law School: Overview of the US pardon power",
+     "https://law.cornell.edu/constitution-conan/article-2/section-2/clause-1/overview-of-the-pardon-power"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Not possible in India",
+   "t": "In India the power is used after conviction, for “any person convicted of any offence”, so a pardon in advance has no place.",
+   "s": [
+    [
+     "Drishti IAS: Commutation of death sentence",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/commutation-of-death-sentence"
+    ],
+    [
+     "Drishti IAS: Mains 2025 GS 2 answers",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-2-2025"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Reasons and a time limit",
+   "t": "Give short written reasons for each decision and a fixed time to decide, which would also cut delay in death cases.",
+   "s": [
+    [
+     "Drishti IAS: Mercy petition",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/mercy-petition-3"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2025-gs2-13": [
+  {
+   "k": "judgement",
+   "h": "Three Judges Cases",
+   "t": "In 1981 the executive had the last word. In 1993 “consultation” came to mean concurrence. In 1998 the collegium became the Chief Justice and four senior-most judges.",
+   "s": [
+    [
+     "Drishti IAS: Collegium system",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/collegium-system-of-judicial-appointments-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "judgement",
+   "h": "NJAC case, 2015",
+   "t": "By 4 to 1 the Court struck down the 99th Amendment, since a say for the executive would harm judicial independence.",
+   "s": [
+    [
+     "Drishti IAS: Reforming the collegium, December 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reforming-indias-collegium-system"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Weak point: diversity",
+   "t": "Upper castes made up 79% of High Court judges appointed from 2018 to 2022.",
+   "s": [
+    [
+     "Drishti IAS: Collegium system",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/collegium-system-of-judicial-appointments-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Weak point: openness",
+   "t": "In December 2026 two judges were raised to the Supreme Court without detailed reasons in the published resolution, which restarted the debate.",
+   "s": [
+    [
+     "Drishti IAS: Reforming the collegium, December 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reforming-indias-collegium-system"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "US system",
+   "t": "The President names a judge and the Senate confirms after public hearings. The process is open and has a popular base, but it is highly political, and judges serve for life.",
+   "s": [
+    [
+     "Drishti IAS: Mains 2025 GS 2 answers",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-2-2025"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Why independence matters",
+   "t": "In 1973 and 1977 the government passed over senior judges for Chief Justice, one of them after a dissent in the Emergency case.",
+   "s": [
+    [
+     "Drishti IAS: Reforming the collegium, December 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reforming-indias-collegium-system"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Publish criteria and reasons",
+   "t": "State the qualities looked for and give short reasons for each choice and each rejection.",
+   "s": [
+    [
+     "Drishti IAS: Reforming the collegium, December 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reforming-indias-collegium-system"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Deadline for government",
+   "t": "Notify names within 90 days, as a private member’s bill has proposed.",
+   "s": [
+    [
+     "Drishti IAS: Private member’s bill on judicial diversity",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/private-members-bill-on-judicial-diversity"
+    ]
+   ]
+  }
  ]
 }
