@@ -6507,5 +6507,437 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2021-gs1-04": [
+  {
+   "k": "data",
+   "h": "Share of landslides",
+   "t": "North-west Himalaya 66.5%, north-east Himalaya 18.8%, Western Ghats 14.7%.",
+   "s": [
+    [
+     "Drishti IAS: Landslide Atlas",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/landslide-atlas-of-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Himalaya: young and moving",
+   "t": "Soft, broken rocks on an active plate edge, with frequent quakes.",
+   "s": [
+    [
+     "Drishti IAS: Mains 2016 GS 1 answers",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2016/gs-paper-1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Himalaya: rivers and ice",
+   "t": "Fast rivers cut the foot of slopes. Thawing ground loosens rock.",
+   "s": [
+    [
+     "Drishti IAS: Himalayan ice risks, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/cryospheric-risks-and-transboundary-resilience"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Himalaya: roads",
+   "t": "81% of slides on Char Dham work stretches were within 100 metres of the road.",
+   "s": [
+    [
+     "Newslaundry, 12 Oct 2026",
+     "https://www.newslaundry.com/2026/10/12/the-climate-trouble-on-indias-roads"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Ghats: old and stable, but steep",
+   "t": "The rock is hard. A thick soil cover slides when soaked. (standard text)",
+   "s": [
+    [
+     "Drishti IAS: Wayanad landslides",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/landslides-in-wayanad"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Ghats: heavy rain",
+   "t": "Long, heavy monsoon rain is the main trigger.",
+   "s": [
+    [
+     "Drishti IAS: Wayanad landslides",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/landslides-in-wayanad"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Ghats: Wayanad, 2024",
+   "t": "Plantations, quarries and building on slopes add to the danger (our wording).",
+   "s": [
+    [
+     "Drishti IAS: Wayanad landslides",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/landslides-in-wayanad"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Same in both",
+   "t": "Loss of forest and unplanned building.",
+   "s": [
+    [
+     "Drishti IAS: Wayanad landslides",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/landslides-in-wayanad"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Two different cures",
+   "t": "Himalaya: stable road cuts and quake-safe design. Ghats: rain alarms and no quarry on slopes (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: Wayanad landslides",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/landslides-in-wayanad"
+    ],
+    [
+     "Newslaundry, 12 Oct 2026",
+     "https://www.newslaundry.com/2026/10/12/the-climate-trouble-on-indias-roads"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2021-gs1-07": [
+  {
+   "k": "case",
+   "h": "La Palma, Spain (Sept to Dec)",
+   "t": "85 days. Lava destroyed thousands of homes.",
+   "s": [
+    [
+     "Discover: Volcanoes of 2021",
+     "https://www.discovermagazine.com/looking-back-at-an-eventful-2021-in-volcanic-eruptions-43173"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Semeru, Indonesia (Dec)",
+   "t": "At least 43 dead. Villages were buried in ash.",
+   "s": [
+    [
+     "Discover: Volcanoes of 2021",
+     "https://www.discovermagazine.com/looking-back-at-an-eventful-2021-in-volcanic-eruptions-43173"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Nyiragongo, DR Congo (May)",
+   "t": "Lava reached the edge of Goma. About 4 lakh people were told to leave.",
+   "s": [
+    [
+     "Discover: Volcanoes of 2021",
+     "https://www.discovermagazine.com/looking-back-at-an-eventful-2021-in-volcanic-eruptions-43173"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Soufriere, St Vincent (April)",
+   "t": "Ash rose over 40,000 feet. Almost 23,000 people were moved in time.",
+   "s": [
+    [
+     "Discover: Volcanoes of 2021",
+     "https://www.discovermagazine.com/looking-back-at-an-eventful-2021-in-volcanic-eruptions-43173"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Fukutoku-Oka-no-Ba, Japan (Aug)",
+   "t": "Floating stone drifted over 600 miles, a danger to ships and sea life (last part is our point).",
+   "s": [
+    [
+     "Discover: Volcanoes of 2021",
+     "https://www.discovermagazine.com/looking-back-at-an-eventful-2021-in-volcanic-eruptions-43173"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Others",
+   "t": "Etna (Italy), Kilauea (Hawaii), Taal (Philippines) and Iceland.",
+   "s": [
+    [
+     "Discover: Volcanoes of 2021",
+     "https://www.discovermagazine.com/looking-back-at-an-eventful-2021-in-volcanic-eruptions-43173"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Effect on air",
+   "t": "Taal gave out much sulphur dioxide. Ash stopped flights near Etna.",
+   "s": [
+    [
+     "Discover: Volcanoes of 2021",
+     "https://www.discovermagazine.com/looking-back-at-an-eventful-2021-in-volcanic-eruptions-43173"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Effect on land",
+   "t": "New rock and later rich soil, but crops and water suffer first (our point).",
+   "s": [
+    [
+     "Discover: Volcanoes of 2021",
+     "https://www.discovermagazine.com/looking-back-at-an-eventful-2021-in-volcanic-eruptions-43173"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "India",
+   "t": "Barren Island in the Andamans is India’s only active volcano (standard text).",
+   "s": [
+    [
+     "Drishti IAS: Semeru volcano",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/semeru-volcano-of-indonesia-1"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Copy St Vincent",
+   "t": "Clear people out on early signs, before the big blast (our suggestion).",
+   "s": [
+    [
+     "Discover: Volcanoes of 2021",
+     "https://www.discovermagazine.com/looking-back-at-an-eventful-2021-in-volcanic-eruptions-43173"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2021-gs1-08": [
+  {
+   "k": "data",
+   "h": "A separate block of land",
+   "t": "Himalaya in the north, hills in the west and north-east, and ocean in the south.",
+   "s": [
+    [
+     "NCERT Class 11, India: Physical Environment",
+     "https://www.drishtiias.com/images/pdf/India%20Physical%20Environment%20(Class%20XI)%202.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Its own plate",
+   "t": "It broke from Gondwana and joined Asia later (standard text).",
+   "s": [
+    [
+     "NCERT Class 11, Physical Geography",
+     "https://www.drishtiias.com/images/pdf/Fundamental%20of%20Physical%20Geography%20(Class%20XI)%202.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Its own climate",
+   "t": "The Himalaya stops cold winds and holds the monsoon (standard text).",
+   "s": [
+    [
+     "Drishti IAS: Monsoon",
+     "https://www.drishtiias.com/to-the-points/paper1/monsoon-2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Every landform",
+   "t": "High mountains, plains, plateau, desert, coast and islands.",
+   "s": [
+    [
+     "NCERT Class 11, India: Physical Environment",
+     "https://www.drishtiias.com/images/pdf/India%20Physical%20Environment%20(Class%20XI)%202.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Few ways in",
+   "t": "Passes such as Khyber, Bolan and Nathu La. So a special identity grew.",
+   "s": [
+    [
+     "NCERT Class 11, India: Physical Environment",
+     "https://www.drishtiias.com/images/pdf/India%20Physical%20Environment%20(Class%20XI)%202.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "People and culture",
+   "t": "Many faiths and languages with shared history (our wording).",
+   "s": [
+    [
+     "NCERT Class 11, India: Physical Environment",
+     "https://www.drishtiias.com/images/pdf/India%20Physical%20Environment%20(Class%20XI)%202.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "It includes neighbours",
+   "t": "Pakistan, Nepal, Bhutan and Bangladesh, not India alone.",
+   "s": [
+    [
+     "NCERT Class 11, India: Physical Environment",
+     "https://www.drishtiias.com/images/pdf/India%20Physical%20Environment%20(Class%20XI)%202.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Not cut off",
+   "t": "The sea and the passes also brought trade and ideas.",
+   "s": [
+    [
+     "NCERT Class 11, India: Physical Environment",
+     "https://www.drishtiias.com/images/pdf/India%20Physical%20Environment%20(Class%20XI)%202.pdf"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2021-gs1-14": [
+  {
+   "k": "data",
+   "h": "Two main lines",
+   "t": "North to south along the Pacific in the Americas (Rockies, Andes). West to east from the Alps to the Himalaya. (standard text)",
+   "s": [
+    [
+     "NCERT Class 11, Physical Geography",
+     "https://www.drishtiias.com/images/pdf/Fundamental%20of%20Physical%20Geography%20(Class%20XI)%202.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Himalaya",
+   "t": "Stops cold air from Central Asia and makes monsoon winds rain. (standard text)",
+   "s": [
+    [
+     "Drishti IAS: Monsoon",
+     "https://www.drishtiias.com/to-the-points/paper1/monsoon-2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Western Ghats",
+   "t": "Heavy rain on the west side. Tamil Nadu lies in the rain shadow.",
+   "s": [
+    [
+     "Drishti IAS: Super El Niño, 2026-27",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/super-el-nino-2026-27-and-the-tamil-nadu-anomaly"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Andes",
+   "t": "One side is wet Amazon, the other the dry Atacama (standard text).",
+   "s": [
+    [
+     "NCERT Class 11, Physical Geography",
+     "https://www.drishtiias.com/images/pdf/Fundamental%20of%20Physical%20Geography%20(Class%20XI)%202.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Rockies: warm wind",
+   "t": "The Chinook melts snow on the eastern side.",
+   "s": [
+    [
+     "Wikipedia: Chinook",
+     "https://en.wikipedia.org/wiki/Chinook_wind"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Rockies: open door",
+   "t": "Being north to south, they let Arctic air run down the plains, which helps tornadoes.",
+   "s": [
+    [
+     "Drishti IAS: Mains 2024 GS 1 answers",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/gs-paper-1-2024"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Alps",
+   "t": "The warm Foehn wind blows down the lee side.",
+   "s": [
+    [
+     "Wikipedia: Foehn wind",
+     "https://en.wikipedia.org/wiki/Foehn_wind"
+    ]
+   ]
+  },
+  {
+   "k": "case",
+   "h": "Aravallis",
+   "t": "They lie along the monsoon wind, so Rajasthan stays dry (standard text).",
+   "s": [
+    [
+     "NCERT Class 11, India: Physical Environment",
+     "https://www.drishtiias.com/images/pdf/India%20Physical%20Environment%20(Class%20XI)%202.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Height",
+   "t": "Cool hill weather in warm lands, as in Ooty (our example).",
+   "s": [
+    [
+     "NCERT Class 11, India: Physical Environment",
+     "https://www.drishtiias.com/images/pdf/India%20Physical%20Environment%20(Class%20XI)%202.pdf"
+    ]
+   ]
+  }
  ]
 }

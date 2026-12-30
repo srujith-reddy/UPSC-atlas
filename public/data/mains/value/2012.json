@@ -4706,5 +4706,145 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2012-gs1-01c": [
+  {
+   "k": "data",
+   "h": "Extent",
+   "t": "83.69 million hectares were under desertification in 2018-19, up from 81.48 in 2003-05.",
+   "s": [
+    [
+     "Drishti IAS: Land degradation in India",
+     "https://www.drishtiias.com/daily-news-analysis/land-degradation-and-desertification-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "All land loss",
+   "t": "97.85 million hectares, or 29.7% of India.",
+   "s": [
+    [
+     "Drishti IAS: Land degradation in India",
+     "https://www.drishtiias.com/daily-news-analysis/land-degradation-and-desertification-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Where",
+   "t": "Rajasthan, Maharashtra, Gujarat, Karnataka, Ladakh, Jharkhand, Odisha, Madhya Pradesh and Telangana.",
+   "s": [
+    [
+     "Drishti IAS: Land degradation in India",
+     "https://www.drishtiias.com/daily-news-analysis/land-degradation-and-desertification-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Cause: water",
+   "t": "Rain and runoff wash away soil. This is the largest cause, on 11.01% of the land.",
+   "s": [
+    [
+     "Drishti IAS: Land degradation in India",
+     "https://www.drishtiias.com/daily-news-analysis/land-degradation-and-desertification-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Cause: loss of plants",
+   "t": "9.15%, from tree cutting and overgrazing (last part is our point).",
+   "s": [
+    [
+     "Drishti IAS: Land degradation in India",
+     "https://www.drishtiias.com/daily-news-analysis/land-degradation-and-desertification-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Cause: wind",
+   "t": "5.46%, mostly in the west.",
+   "s": [
+    [
+     "Drishti IAS: Land degradation in India",
+     "https://www.drishtiias.com/daily-news-analysis/land-degradation-and-desertification-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Cause: too many animals",
+   "t": "535 million livestock, more than the pastures can feed.",
+   "s": [
+    [
+     "Drishti IAS: Causes of land degradation",
+     "https://www.drishtiias.com/mains-practice-question/question-8705"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Cause: bad water use",
+   "t": "Salt from over-irrigation, and falling water tables in Punjab and Haryana (first part is standard text).",
+   "s": [
+    [
+     "Drishti IAS: Combating desertification",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/combating-the-desertification-demon"
+    ]
+   ]
+  },
+  {
+   "k": "scheme",
+   "h": "Remedy: watershed work",
+   "t": "WDC-PMKSY 2.0 covers 49.5 lakh hectares.",
+   "s": [
+    [
+     "Drishti IAS: Watershed programme, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/world-day-to-combat-desertification-and-drought-2026"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Pledge",
+   "t": "India promised to restore 26 million hectares by 2030 (standard text).",
+   "s": [
+    [
+     "Drishti IAS: Combating desertification",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/combating-the-desertification-demon"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Shelter belts with local plants",
+   "t": "Plant khejri and sewan grass, not thirsty foreign trees (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: Land degradation in India",
+     "https://www.drishtiias.com/daily-news-analysis/land-degradation-and-desertification-in-india"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Rest for pastures",
+   "t": "Let gram panchayats close one-third of grazing land each year in turn (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: Causes of land degradation",
+     "https://www.drishtiias.com/mains-practice-question/question-8705"
+    ]
+   ]
+  }
  ]
 }

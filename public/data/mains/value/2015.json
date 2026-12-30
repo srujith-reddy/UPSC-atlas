@@ -7039,5 +7039,238 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2015-gs1-18": [
+  {
+   "k": "data",
+   "h": "Agree: forests turned to fields",
+   "t": "A study found less rain where forests became cropland between the 1980s and the 2000s, mostly in the north, north-east and Ganga basin.",
+   "s": [
+    [
+     "Mongabay: Land use and the monsoon, 2016",
+     "https://news.mongabay.com/2016/09/deforestation-reducing-monsoon-rainfall-in-india-new-study/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "How",
+   "t": "Crops have shallow roots and give back less water to the air. This recycled rain is about 25% in August and September in those areas.",
+   "s": [
+    [
+     "Mongabay: Land use and the monsoon, 2016",
+     "https://news.mongabay.com/2016/09/deforestation-reducing-monsoon-rainfall-in-india-new-study/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Agree: cities",
+   "t": "Concrete makes heat islands, which can cause sudden heavy showers (last part is standard text).",
+   "s": [
+    [
+     "Anantam IAS: Heat islands and inversion",
+     "https://anantamias.com/?p=37966"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Agree: smoke and dust",
+   "t": "Haze cools the land and weakens the pull on sea wind (standard text).",
+   "s": [
+    [
+     "Drishti IAS: Climate and weather trends",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-s-climate-and-weather-trends"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "But seas matter more",
+   "t": "El Niño, the Indian Ocean Dipole and a sea warmer by almost 1°C also change the rain.",
+   "s": [
+    [
+     "Drishti IAS: Super El Niño, 2026-27",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/super-el-nino-2026-27-and-the-tamil-nadu-anomaly"
+    ],
+    [
+     "Drishti IAS: Climate and weather trends",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-s-climate-and-weather-trends"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "El Niño is no fixed rule",
+   "t": "1997-98 had a strong El Niño, but India got normal rain.",
+   "s": [
+    [
+     "Drishti IAS: Super El Niño, 2026-27",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/super-el-nino-2026-27-and-the-tamil-nadu-anomaly"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Western Ghats differ",
+   "t": "Rain there comes from the Arabian Sea, so land use matters less.",
+   "s": [
+    [
+     "Mongabay: Land use and the monsoon, 2016",
+     "https://news.mongabay.com/2016/09/deforestation-reducing-monsoon-rainfall-in-india-new-study/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Verdict",
+   "t": "Largely agree. Land change acts along with global warming, not alone (our reading).",
+   "s": [
+    [
+     "Mongabay: Land use and the monsoon, 2016",
+     "https://news.mongabay.com/2016/09/deforestation-reducing-monsoon-rainfall-in-india-new-study/"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Bring back trees in the Ganga plain",
+   "t": "Plant along canals, fields and roads to return moisture to the air (our suggestion).",
+   "s": [
+    [
+     "Mongabay: Land use and the monsoon, 2016",
+     "https://news.mongabay.com/2016/09/deforestation-reducing-monsoon-rainfall-in-india-new-study/"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Rain test for big land change",
+   "t": "Study the effect on local rain before clearing large forests (our suggestion).",
+   "s": [
+    [
+     "Mongabay: Land use and the monsoon, 2016",
+     "https://news.mongabay.com/2016/09/deforestation-reducing-monsoon-rainfall-in-india-new-study/"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2015-gs1-14": [
+  {
+   "k": "data",
+   "h": "Origin: first push",
+   "t": "Sun’s heat, wind, gravity and the Coriolis force.",
+   "s": [
+    [
+     "Drishti, solved GS 1 paper 2022",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Origin: later changes",
+   "t": "Salt, density and the shape of land.",
+   "s": [
+    [
+     "Drishti, solved GS 1 paper 2022",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Climate: warmth",
+   "t": "The North Atlantic Drift keeps west Europe mild and its ports free of ice (last part is standard text).",
+   "s": [
+    [
+     "Drishti IAS: Mains 2019 GS 1 answers",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Climate: deserts and fog",
+   "t": "Cold currents dry the Namib coast. Mixing gives fog off Newfoundland.",
+   "s": [
+    [
+     "Drishti IAS: Mains 2019 GS 1 answers",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Fishing",
+   "t": "Best grounds are where warm and cold mix, such as Newfoundland and Japan.",
+   "s": [
+    [
+     "NCERT Class 11, Physical Geography",
+     "https://www.drishtiias.com/images/pdf/Fundamental%20of%20Physical%20Geography%20(Class%20XI)%202.pdf"
+    ],
+    [
+     "Drishti, solved GS 1 paper 2022",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Navigation: speed",
+   "t": "Ships save fuel by moving with the current (standard text).",
+   "s": [
+    [
+     "NCERT Class 11, Physical Geography",
+     "https://www.drishtiias.com/images/pdf/Fundamental%20of%20Physical%20Geography%20(Class%20XI)%202.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Navigation: danger",
+   "t": "The Labrador current brings icebergs and fog. (standard text)",
+   "s": [
+    [
+     "Drishti IAS: Mains 2019 GS 1 answers",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-1"
+    ]
+   ]
+  },
+  {
+   "k": "case",
+   "h": "Indian Ocean",
+   "t": "Currents turn round with the monsoon, unlike in other oceans (standard text).",
+   "s": [
+    [
+     "NCERT Class 11, Physical Geography",
+     "https://www.drishtiias.com/images/pdf/Fundamental%20of%20Physical%20Geography%20(Class%20XI)%202.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "A present risk",
+   "t": "Melting ice may slow deep flow from Antarctica by 40% by 2050.",
+   "s": [
+    [
+     "Drishti IAS: Antarctic ice",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rapidly-melting-antarctic-ice"
+    ]
+   ]
+  }
  ]
 }

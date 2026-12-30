@@ -5722,5 +5722,43 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2011-gs2-07h": [
+  {
+   "k": "data",
+   "h": "What",
+   "t": "A 6.3 magnitude quake in central Italy on 6 April 2009. More than 300 died and about 40,000 lost homes.",
+   "s": [
+    [
+     "Physics World: L’Aquila verdict quashed",
+     "https://physicsworld.com/a/laquila-verdict-quashed/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Why it is known",
+   "t": "Seven members of a risk committee were convicted for calming people before the quake. Six were cleared in 2014.",
+   "s": [
+    [
+     "Physics World: L’Aquila verdict quashed",
+     "https://physicsworld.com/a/laquila-verdict-quashed/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Lesson",
+   "t": "Experts must tell risk plainly, since quakes cannot be predicted (our reading).",
+   "s": [
+    [
+     "Physics World: L’Aquila verdict quashed",
+     "https://physicsworld.com/a/laquila-verdict-quashed/"
+    ]
+   ],
+   "top": 1
+  }
  ]
 }
