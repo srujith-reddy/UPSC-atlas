@@ -5946,5 +5946,127 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2013-gs3-20": [
+  {
+   "k": "data",
+   "h": "Water policy, 2012",
+   "t": "Treat water as a shared public good. Safe drinking water comes first (standard text).",
+   "s": [
+    [
+     "Drishti IAS: Dam safety and water",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/dam-safety-and-water-resource-management-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Ganga: why",
+   "t": "The basin supports 47% of India’s people in 11 states.",
+   "s": [
+    [
+     "Drishti IAS: Namami Gange",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/namami-gange-programme-2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Ganga: sewage",
+   "t": "STPs and sewer lines take about 80% of the mission’s money.",
+   "s": [
+    [
+     "Drishti IAS: National Mission for Clean Ganga",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-mission-for-clean-ganga-2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Ganga: industry",
+   "t": "Tanneries at Kanpur release toxic metals.",
+   "s": [
+    [
+     "Drishti IAS: River pollution in India",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/river-pollution-in-india"
+    ]
+   ]
+  },
+  {
+   "k": "practice",
+   "h": "Ganga: pay for running",
+   "t": "60% of the cost is paid over the years of running, so that plants keep working.",
+   "s": [
+    [
+     "Drishti IAS: Namami Gange",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/namami-gange-programme-2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "scheme",
+   "h": "Hazardous waste rules",
+   "t": "First made in 1989 under the 1986 Act. The 2016 rules cover storage, transport and imports.",
+   "s": [
+    [
+     "Drishti IAS: Managing hazardous waste",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/managing-hazardous-waste"
+    ],
+    [
+     "Drishti IAS: Approach to waste",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/rethinking-indias-approach-to-waste-management"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "scheme",
+   "h": "Related rules",
+   "t": "E-waste rules of 2022 and battery rules of 2022 make the producer responsible.",
+   "s": [
+    [
+     "Drishti IAS: Approach to waste",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/rethinking-indias-approach-to-waste-management"
+    ]
+   ]
+  },
+  {
+   "k": "case",
+   "h": "Lesson: Bhopal",
+   "t": "Toxic waste stayed at the site for 40 years.",
+   "s": [
+    [
+     "Drishti IAS: Bhopal toxic waste",
+     "https://www.drishtiias.com/state-pcs-current-affairs/mp-to-dispose-toxic-waste"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "River basin body",
+   "t": "One body for the whole Ganga basin, with power over dams, drains and factories (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: National Mission for Clean Ganga",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-mission-for-clean-ganga-2"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Track each drum",
+   "t": "Put a QR code on every drum of hazardous waste till it is destroyed (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: Managing hazardous waste",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/managing-hazardous-waste"
+    ]
+   ]
+  }
  ]
 }

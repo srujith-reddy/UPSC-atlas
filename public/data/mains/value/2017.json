@@ -4757,5 +4757,134 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2017-gs3-17": [
+  {
+   "k": "data",
+   "h": "India: heat",
+   "t": "Average temperature rose by about 0.7°C between 1901 and 2018.",
+   "s": [
+    [
+     "Drishti IAS: Climate physical risks",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/climate-physical-risks-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "India: rain",
+   "t": "Dry spells rose 27%, and very heavy rain days in central India rose 75%.",
+   "s": [
+    [
+     "Drishti IAS: Climate physical risks",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/climate-physical-risks-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "India: food",
+   "t": "Wheat yield may fall 19.3% by 2050.",
+   "s": [
+    [
+     "Drishti IAS: Climate physical risks",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/climate-physical-risks-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Himalaya: glaciers",
+   "t": "Arunachal Pradesh has lost 110 glaciers in 32 years.",
+   "s": [
+    [
+     "Drishti IAS: Resilient Himalayan region",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/towards-resilient-indian-himalayan-region"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Himalaya: springs",
+   "t": "Nearly half of the springs are drying.",
+   "s": [
+    [
+     "Drishti IAS: Resilient Himalayan region",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/towards-resilient-indian-himalayan-region"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Himalaya: lake burst",
+   "t": "In Sikkim, the 2023 South Lhonak lake burst destroyed the Teesta III dam.",
+   "s": [
+    [
+     "Drishti IAS: Glacial lake floods",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-preparedness-against-glofs"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Coast: erosion",
+   "t": "34% of the coast is eroding.",
+   "s": [
+    [
+     "Drishti IAS: Coastal erosion",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/coastal-erosion-2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Coast: sea level",
+   "t": "A rise of 0.5 to 1 metre by 2100 is possible.",
+   "s": [
+    [
+     "Drishti IAS: UN Declaration on Sea-Level Rise",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/un-declaration-on-sea-level-rise"
+    ]
+   ]
+  },
+  {
+   "k": "scheme",
+   "h": "Adaptation: farms",
+   "t": "NICRA has climate-ready methods in over 448 villages.",
+   "s": [
+    [
+     "Drishti IAS: Climate-resilient farming",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/climate-resilient-agriculture-in-india"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Spring revival",
+   "t": "Dig small recharge pits on the slopes that feed each dying spring (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: Resilient Himalayan region",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/towards-resilient-indian-himalayan-region"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Lake alarms",
+   "t": "Put sensors and sirens on the most dangerous glacial lakes (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: Resilient Himalayan region",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/towards-resilient-indian-himalayan-region"
+    ]
+   ]
+  }
  ]
 }
