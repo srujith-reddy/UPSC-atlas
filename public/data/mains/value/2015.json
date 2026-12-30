@@ -4759,5 +4759,115 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2015-gs3-11": [
+  {
+   "k": "data",
+   "h": "Standard Positioning Service",
+   "t": "Free for everyone. It uses the open C/A code.",
+   "s": [
+    [
+     "ESA Navipedia: GPS services",
+     "https://gssc.esa.int/navipedia/index.php/GPS_Services"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Precision Positioning Service",
+   "t": "For the military and allowed users. It uses a coded signal on two frequencies.",
+   "s": [
+    [
+     "ESA Navipedia: GPS services",
+     "https://gssc.esa.int/navipedia/index.php/GPS_Services"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Why the gap matters",
+   "t": "Till May 2000 the USA made the open signal less exact on purpose, to about 100 metres.",
+   "s": [
+    [
+     "ESA Navipedia: GPS services",
+     "https://gssc.esa.int/navipedia/index.php/GPS_Services"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "India’s reason",
+   "t": "GPS data was refused in the 1999 Kargil war.",
+   "s": [
+    [
+     "Drishti IAS: NVS-03 and NavIC",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/nvs-03-and-navic-navigation-system"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Why seven are enough",
+   "t": "NavIC serves only India and 1,500 km around it, not the whole world.",
+   "s": [
+    [
+     "Drishti IAS: NVS-03 and NavIC",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/nvs-03-and-navic-navigation-system"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Gain: two services",
+   "t": "An open service for people, and a coded one for the forces.",
+   "s": [
+    [
+     "Drishti IAS: IRNSS-NavIC",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/irnss-navic-isro"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Gain: accuracy",
+   "t": "Better than 20 metres, and about 5 to 10 metres within India.",
+   "s": [
+    [
+     "Drishti IAS: NavIC system",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/navic-navigation-system"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "A lesson from 2026",
+   "t": "With few spares, only three satellites were working till NVS-03 joined in October.",
+   "s": [
+    [
+     "Drishti IAS: NVS-03 and NavIC",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/nvs-03-and-navic-navigation-system"
+    ],
+    [
+     "Drishti IAS: Department of Space review 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/department-of-space-year-end-review-2026"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Go beyond the region",
+   "t": "The 2021 draft policy wants to grow NavIC into a world-wide system.",
+   "s": [
+    [
+     "Drishti IAS: NVS-03 and NavIC",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/nvs-03-and-navic-navigation-system"
+    ]
+   ]
+  }
  ]
 }

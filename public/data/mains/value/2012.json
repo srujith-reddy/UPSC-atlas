@@ -2622,5 +2622,148 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2012-gs1-04d": [
+  {
+   "k": "data",
+   "h": "The launch",
+   "t": "PSLV-C21 put France’s SPOT-6 in orbit on 9 September 2012.",
+   "s": [
+    [
+     "ISRO: PSLV-C21",
+     "https://www.isro.gov.in/mission_PSLV_C21.html"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Heaviest till then",
+   "t": "At about 712 kg, it was the heaviest foreign satellite PSLV had carried.",
+   "s": [
+    [
+     "ISRO: PSLV-C21",
+     "https://www.isro.gov.in/mission_PSLV_C21.html"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "ISRO’s 100th mission",
+   "t": "It counted Indian rockets and Indian-built satellites.",
+   "s": [
+    [
+     "Spaceflight Now: SPOT 6 launch",
+     "https://spaceflightnow.com/news/n1209/09pslv/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Business value",
+   "t": "It was PSLV’s third fully commercial flight, sold by Antrix.",
+   "s": [
+    [
+     "Spaceflight Now: SPOT 6 launch",
+     "https://spaceflightnow.com/news/n1209/09pslv/"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2012-gs2-03e": [
+  {
+   "k": "data",
+   "h": "The landing",
+   "t": "On 6 August 2012, a “sky crane” lowered it by cable into Gale crater.",
+   "s": [
+    [
+     "Wikipedia: Curiosity rover",
+     "https://en.wikipedia.org/wiki/Curiosity_(rover)"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Possibility: past life",
+   "t": "It found that ancient Mars had conditions fit for microbes.",
+   "s": [
+    [
+     "Wikipedia: Curiosity rover",
+     "https://en.wikipedia.org/wiki/Curiosity_(rover)"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Possibility: building blocks",
+   "t": "Over 20 organic molecules were found in rock about 3.5 billion years old.",
+   "s": [
+    [
+     "Wikipedia: Curiosity rover",
+     "https://en.wikipedia.org/wiki/Curiosity_(rover)"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Honest limit",
+   "t": "These molecules may have come from meteorites. Life itself is not proved.",
+   "s": [
+    [
+     "Wikipedia: Curiosity rover",
+     "https://en.wikipedia.org/wiki/Curiosity_(rover)"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Benefit: human trips",
+   "t": "Its radiation readings help plan shields for future crews.",
+   "s": [
+    [
+     "Wikipedia: Curiosity rover",
+     "https://en.wikipedia.org/wiki/Curiosity_(rover)"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Benefit: heavy landing",
+   "t": "The sky crane showed how to land heavy loads gently.",
+   "s": [
+    [
+     "Wikipedia: Curiosity rover",
+     "https://en.wikipedia.org/wiki/Curiosity_(rover)"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Benefit: long-life power",
+   "t": "Its plutonium battery still gives about 100 watts after 14 years.",
+   "s": [
+    [
+     "Wikipedia: Curiosity rover",
+     "https://en.wikipedia.org/wiki/Curiosity_(rover)"
+    ]
+   ]
+  },
+  {
+   "k": "case",
+   "h": "India’s place",
+   "t": "India’s Mars Orbiter Mission reached Mars in 2014, at its first try.",
+   "s": [
+    [
+     "Drishti IAS: India’s space sector, the next leap",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-space-sector-the-next-leap"
+    ]
+   ]
+  }
  ]
 }

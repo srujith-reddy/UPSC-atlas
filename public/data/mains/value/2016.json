@@ -4849,5 +4849,123 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2016-gs3-12": [
+  {
+   "k": "data",
+   "h": "Achievement: own rockets",
+   "t": "SLV-3 in 1980 made India the sixth country able to launch its own satellite.",
+   "s": [
+    [
+     "Drishti IAS: India’s space sector, the next leap",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-space-sector-the-next-leap"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Achievement: Moon and Mars",
+   "t": "Chandrayaan-1 helped find water. India reached Mars on its first try in 2014.",
+   "s": [
+    [
+     "Drishti IAS: India’s space sector, the next leap",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-space-sector-the-next-leap"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Achievement: south pole",
+   "t": "Chandrayaan-3 landed near it in 2023.",
+   "s": [
+    [
+     "Drishti IAS: India’s space programme",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/evolution-of-india-s-space-program"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Achievement: launches for others",
+   "t": "399 foreign satellites from 2014 to January 2026.",
+   "s": [
+    [
+     "Drishti IAS: India’s space economy, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-expanding-space-economy"
+    ]
+   ]
+  },
+  {
+   "k": "case",
+   "h": "Benefit: village education",
+   "t": "SITE (1975-76) sent TV lessons to over 2,000 villages in six States.",
+   "s": [
+    [
+     "Drishti IAS: India’s space sector, the next leap",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-space-sector-the-next-leap"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Benefit: weather and warning",
+   "t": "INSAT gives phone, TV, weather and cyclone warning services.",
+   "s": [
+    [
+     "Drishti IAS: India’s space sector, the next leap",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-space-sector-the-next-leap"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Benefit: money",
+   "t": "The sector gave about 60 billion dollars and 47 lakh jobs in 2014-24.",
+   "s": [
+    [
+     "Drishti IAS: Space missions and the economy",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/impact-of-space-missions-on-indian-economy"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Benefit: farms and water",
+   "t": "Remote-sensing satellites help in crops, water and floods.",
+   "s": [
+    [
+     "Drishti IAS: India’s space programme",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/evolution-of-india-s-space-program"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Space data for the panchayat",
+   "t": "Send simple crop, water and flood maps to each gram panchayat (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: Department of Space review 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/department-of-space-year-end-review-2026"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "A space law",
+   "t": "Parliament’s committee (March 2026) asked for clear rules on licence and liability for private firms.",
+   "s": [
+    [
+     "Drishti IAS: India’s space economy, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-expanding-space-economy"
+    ]
+   ]
+  }
  ]
 }

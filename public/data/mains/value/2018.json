@@ -4507,5 +4507,115 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2018-gs1-04": [
+  {
+   "k": "data",
+   "h": "Need: Kargil lesson",
+   "t": "In 1999 the USA refused GPS data to India.",
+   "s": [
+    [
+     "Drishti IAS: NVS-03 and NavIC",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/nvs-03-and-navic-navigation-system"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Need: own time and place",
+   "t": "Power grids, trading and railways also depend on satellite timing.",
+   "s": [
+    [
+     "Drishti IAS: NVS-03 and NavIC",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/nvs-03-and-navic-navigation-system"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Coverage",
+   "t": "India and 1,500 km around it.",
+   "s": [
+    [
+     "Drishti IAS: NVS-03 and NavIC",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/nvs-03-and-navic-navigation-system"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Accuracy",
+   "t": "Better than 20 metres in the main area, and about 5 to 10 metres within India.",
+   "s": [
+    [
+     "Drishti IAS: NavIC system",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/navic-navigation-system"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Use: vehicles",
+   "t": "Trackers with NavIC are a must in commercial vehicles registered from April 2019.",
+   "s": [
+    [
+     "Drishti IAS: NVS-03 and NavIC",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/nvs-03-and-navic-navigation-system"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Use: phones",
+   "t": "New satellites send the L1 signal, which phones and watches can read.",
+   "s": [
+    [
+     "Drishti IAS: NVS-03 and NavIC",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/nvs-03-and-navic-navigation-system"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Recent trouble and repair",
+   "t": "Only three satellites worked in 2026. NVS-03 brought it back to four, the minimum needed.",
+   "s": [
+    [
+     "Drishti IAS: NVS-03 and NavIC",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/nvs-03-and-navic-navigation-system"
+    ],
+    [
+     "Drishti IAS: Department of Space review 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/department-of-space-year-end-review-2026"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Keep spares in orbit",
+   "t": "Launch NVS-04 and NVS-05 early, so one failure does not stop the service.",
+   "s": [
+    [
+     "Drishti IAS: NVS-03 and NavIC",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/nvs-03-and-navic-navigation-system"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Chips in every phone",
+   "t": "Reward makers who put NavIC chips in low-cost phones (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: NVS-03 and NavIC",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/nvs-03-and-navic-navigation-system"
+    ]
+   ]
+  }
  ]
 }

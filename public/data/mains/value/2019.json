@@ -4138,5 +4138,111 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2019-gs3-06": [
+  {
+   "k": "data",
+   "h": "Plan: five modules",
+   "t": "Bharatiya Antariksh Station will have five modules. The first is planned for 2028, and all by 2035.",
+   "s": [
+    [
+     "Drishti IAS: Bharatiya Antariksh Station",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/bharatiya-antariksh-station"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Plan: orbit",
+   "t": "400 to 450 km above Earth.",
+   "s": [
+    [
+     "Drishti IAS: Bharatiya Antariksh Station",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/bharatiya-antariksh-station"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Plan: first steps",
+   "t": "Gaganyaan’s first uncrewed flight is now expected in 2027 and the crewed flight in 2028.",
+   "s": [
+    [
+     "Swarajya: Gaganyaan dates, 24 Dec 2026",
+     "https://swarajyamag.com/tech/gaganyaan-indias-first-uncrewed-mission-targeted-for-early-2027-crewed-spaceflight-in-2028"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Step done: docking",
+   "t": "SpaDeX in January 2025 made India the fourth country to join two craft in space by itself.",
+   "s": [
+    [
+     "Drishti IAS: India’s space economy, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-expanding-space-economy"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Benefit: long stays",
+   "t": "It lets astronauts live in space longer, which a Moon trip by 2040 needs.",
+   "s": [
+    [
+     "Drishti IAS: Space station, Moon and Venus missions",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/bhartiya-antriksh-station-moon-venus-mission-and-nglv"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Benefit: research",
+   "t": "Low gravity helps work on medicine, new materials and water cleaning.",
+   "s": [
+    [
+     "Drishti IAS: Mains 2019 GS 3 answers",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-3"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Benefit: timing",
+   "t": "The International Space Station is to close around 2030, so other countries may need a new one.",
+   "s": [
+    [
+     "Drishti IAS: India’s space endeavours",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-s-space-endeavors"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Challenge: cost",
+   "t": "A small national station could cost 10 to 30 billion dollars. ISRO’s yearly budget is about 1.95.",
+   "s": [
+    [
+     "Drishti IAS: Space station, Moon and Venus missions",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/bhartiya-antriksh-station-moon-venus-mission-and-nglv"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Rent space to others",
+   "t": "Offer lab racks to friendly countries and firms to share the cost (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: India’s space economy, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-expanding-space-economy"
+    ]
+   ]
+  }
  ]
 }

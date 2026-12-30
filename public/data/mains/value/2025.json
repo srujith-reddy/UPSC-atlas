@@ -4134,5 +4134,111 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2025-gs1-15": [
+  {
+   "k": "scheme",
+   "h": "Where to build: PM Gati Shakti",
+   "t": "A GIS map with over 200 layers helps 16 ministries choose routes and sites together.",
+   "s": [
+    [
+     "Drishti IAS: Three years of PM Gati Shakti",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/3-years-of-pm-gatishakti-national-master-plan"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "scheme",
+   "h": "Village maps: SVAMITVA",
+   "t": "Drones map homes in over 6 lakh villages, so owners get property papers.",
+   "s": [
+    [
+     "Drishti IAS: Geospatial technology",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/geospatial-technology"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "City zoning: Delhi Master Plan 2041",
+   "t": "GIS data is used for land-use zones and growth.",
+   "s": [
+    [
+     "Drishti, solved GS 1 paper 2025",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-1-2025"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Disaster: Kerala floods, 2018",
+   "t": "Drones mapped flooded areas and guided rescue teams.",
+   "s": [
+    [
+     "Drishti, solved GS 1 paper 2025",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-1-2025"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "scheme",
+   "h": "Farm planning: Digital Agriculture Mission",
+   "t": "AI and drones watch crops, soil and irrigation.",
+   "s": [
+    [
+     "Drishti, solved GS 1 paper 2025",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-1-2025"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "All-weather eyes: NISAR",
+   "t": "Its radar data, released from July 2026, shows soil moisture at 100 metre detail.",
+   "s": [
+    [
+     "Drishti IAS: Department of Space review 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/department-of-space-year-end-review-2026"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Limit: old land records",
+   "t": "By 2024 only 13 States had digitised them, which slows projects.",
+   "s": [
+    [
+     "Drishti IAS: Three years of PM Gati Shakti",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/3-years-of-pm-gatishakti-national-master-plan"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "One map for the district",
+   "t": "Give each District Planning Committee a login to the Gati Shakti map (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: Three years of PM Gati Shakti",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/3-years-of-pm-gatishakti-national-master-plan"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Check AI on the ground",
+   "t": "Walk a sample of sites before final decisions, as AI can misread huts or wetlands (our suggestion).",
+   "s": [
+    [
+     "Drishti, solved GS 1 paper 2025",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-1-2025"
+    ]
+   ]
+  }
  ]
 }
