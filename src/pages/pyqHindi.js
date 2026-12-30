@@ -13,7 +13,8 @@ import { loadHindiFont } from '../mains/lang.js'
 export const HINDI_YEARS = Array.from({ length: 16 }, (_, i) => 2011 + i)
 const KEY = 'upscatlas.pyqLang'
 const banks = {}
-let want = 'en', failed = false, restored = false
+let want = 'en', failed = false
+try { if (localStorage.getItem(KEY) === 'hi') want = 'hi' } catch { /* private mode */ }
 const listeners = new Set()
 const tell = () => { for (const fn of listeners) fn({}) }
 
@@ -36,16 +37,14 @@ export function usePyqHindi(paper) {
   const [, redraw] = useState({})
   useEffect(() => {
     listeners.add(redraw)
-    if (!restored) {
-      restored = true
-      try { if (localStorage.getItem(KEY) === 'hi') { want = 'hi'; tell() } } catch { /* private mode */ }
-    }
     return () => { listeners.delete(redraw) }
   }, [])
   useEffect(() => { load(paper) }, [paper, want]) // eslint-disable-line react-hooks/exhaustive-deps
   const bank = want === 'hi' ? banks[paper] : null
   return {
     hi: Boolean(bank),
+    // Hindi is chosen and its file is on the way: questions wait for it, so nobody who chose Hindi meets English first
+    waiting: want === 'hi' && !bank,
     failed,
     say: (english, hindi) => (bank ? hindi : english),
     hindiOf: (q) => bank?.questions[q.id],

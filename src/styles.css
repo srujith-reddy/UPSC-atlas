@@ -2552,8 +2552,6 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
 .qcard [lang="hi"], .qcard__nohi { font-family: var(--hindi); letter-spacing: 0; }
 .qcard__stem[lang="hi"], .qcard__opts[lang="hi"], .passage[lang="hi"] { line-height: 1.75; }
 .qcard__nohi { margin: 0 0 8px; color: var(--text-3); font-size: 13px; }
-.qcard__lang { width: 30px; height: 30px; margin-left: auto; margin-block: -4px; }
-.qcard__lang + .qcard__bmk { margin-left: 0; }
 .pyq__title-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .pyqx__tools { display: flex; align-items: center; gap: 10px; }
 .syllabus__papers { display: grid; gap: 10px; }

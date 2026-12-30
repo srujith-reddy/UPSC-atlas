@@ -194,11 +194,14 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
   const paper = fixed ? fixedPaper : params.get('paper') === 'csat' ? 'csat' : 'gs'
   const fp = useMemo(() => (fixed ? new URLSearchParams() : params), [fixed, params])  // a fixed page ignores any ?filters
   const hindi = usePyqHindi(paper)
-  const { hi, say, nameOf } = hindi
+  const { hi, waiting, say, nameOf } = hindi
   // Hindi offers only UPSC CSE and the years that have Hindi questions. The address keeps what was chosen in English
   // until a filter changes. A test keeps the questions it started with, so there the address says it (?hindi=1), and
   // switching language in the middle does not change them. A page of one question or one year stays as it is.
-  const limited = takeTest ? params.get('hindi') === '1' : hi && !fixed && !params.get('id')
+  const limited = takeTest ? params.get('hindi') === '1' : (hi || waiting) && !fixed && !params.get('id')
+  // The language is chosen on the filter page and holds for every question, solution and test opened from it, so those
+  // pages have no button of their own. Only a question or year page opened straight from a link or a search has one.
+  const langHere = fixed && !(window.history.state?.idx > 0)
   const chosenFilters = useMemo(() => ({
     source: limited ? 'cse' : parseSource(fp.get('source'), paper),
     years: yearPage ? [yearPage] : fp.getAll('year').filter((year) => /^\d{4}$/.test(year)).map(Number)
@@ -537,7 +540,7 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
               navigate(-1)
             }}>Previous year questions</Link>
           </p>
-          <div className="pyq__title-row"><h1 className="display">{setId ? 'Sub-topic set' : randomSeed ? `Random ${randomSize}` : takeTest ? 'Timed test' : 'Questions'}</h1><LangButton hi={hi} paper={paper} /></div>
+          <div className="pyq__title-row"><h1 className="display">{setId ? 'Sub-topic set' : randomSeed ? `Random ${randomSize}` : takeTest ? 'Timed test' : 'Questions'}</h1>{langHere && <LangButton hi={hi} paper={paper} />}</div>
           {setId ? (
             <p className="lede">{[
               PAPERS.find((item) => item.id === paper).label,
@@ -743,7 +746,8 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
         )}
       </>)}
 
-      {!dataReady && <p className="empty">Loading questions…</p>}
+      {(!dataReady || (waiting && !showBrowse)) && <p className="empty">{waiting ? 'प्रश्न लोड हो रहे हैं…' : 'Loading questions…'}</p>}
+      {hindi.failed && <p className="empty" role="alert">हिंदी प्रश्न लोड नहीं हो सके, इसलिए अंग्रेज़ी में दिख रहे हैं। <button type="button" className="link" onClick={() => setPyqLang('hi', paper)}>फिर कोशिश करें</button></p>}
       {dataReady && !all.length && <p className="empty">{source === 'none'
         ? 'Select an exam to see questions.'
         : 'No questions are available for this paper.'}</p>}
@@ -758,7 +762,7 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
       {takeTest && testReady && !testQuestions.length && !setId && (
         <p className="empty"><Link to={pyqUrl(paper, filters)}>Choose filters that match questions to take a test.</Link></p>
       )}
-      {takeTest && testReady && !accountLoading && testQuestions.length > 0 && (
+      {takeTest && testReady && !waiting && !accountLoading && testQuestions.length > 0 && (
         <PyqTest key={`${user?.id ?? 'guest'}:${testKey}`} onMistakes={(answers, attemptId) => {
           for (const q of testQuestions) if (answers[q.id]) noteMistake(q, answers[q.id], paper, `t:${attemptId}`)
         }} paper={paper} questions={testQuestions} selectionKey={testKey} browseUrl={setId ? pyqUrl(paper, {}) : pyqUrl(paper, filters)}
@@ -769,7 +773,7 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
               onAnswer={choose} big testMode={finished ? 'review' : 'active'} />
           )} />
       )}
-      {showQuestions && data[paper] && (
+      {showQuestions && data[paper] && !waiting && (
         <section className="pyq__question-section" aria-label="Questions">
           <QuestionSearch hi={hi} value={query} onChange={(value) => updateFilters({ query: value })} />
           {progressError && <p role="alert">{progressError}</p>}
@@ -888,7 +892,8 @@ export function QuestionCard({ q, paper, passages, chosen, onAnswer, big, testMo
   const wantsWhy = (show || !q.answer) && testMode !== 'active'
   const english = useExplanation(q, wantsWhy)
   const hindiWhy = useExplanation(q, wantsWhy && hi, hindiExplanationFile)
-  const explanation = hindiWhy ?? english
+  // null: the Hindi file is still loading (undefined: it has none for this question), so English does not show first
+  const explanation = hi && hindiWhy === null && hindiExplanationFile(q) ? null : hindiWhy ?? english
   const why = (englishWords, hindiWords) => (hindiWhy ? hindiWords : englishWords)
   // CSAT maths and reasoning questions are worked out on a rough sheet; the written explanation stays for the rest
   const sheet = paper === 'csat' && (show || !q.answer) && testMode !== 'active' && !passageText && (!q.exam || q.exam === 'cse') && SOLVED_YEARS.includes(q.year)
@@ -914,10 +919,6 @@ export function QuestionCard({ q, paper, passages, chosen, onAnswer, big, testMo
         {testMode !== 'active' && q.subject && <span className="tag tag--subject">{name(q.subject)}</span>}
         {testMode !== 'active' && q.parentTopic && <span className="tag tag--muted">{name(q.parentTopic)}</span>}
         {testMode !== 'active' && q.topic && <span className="tag tag--muted">{name(q.topic)}</span>}
-        {testMode && hindi && (
-          <button type="button" className="lang-icon qcard__lang" lang={hi ? 'en' : 'hi'} onClick={() => setPyqLang(hi ? 'en' : 'hi', paper)}
-            aria-label={hi ? 'Show the questions in English' : 'प्रश्न हिंदी में देखें'} title={hi ? 'Show the questions in English' : 'प्रश्न हिंदी में देखें'}>{hi ? 'A' : 'अ'}</button>
-        )}
         {paper && <BookmarkButton className="qcard__bmk" bookmarkKey={pyqBookmarkKey(q.id)} item={() => pyqBookmark(q, paper, examLabel)} />}
       </header>
       {passageText && (
