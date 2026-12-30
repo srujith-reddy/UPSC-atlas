@@ -547,5 +547,133 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2022-gs1-08": [
+  {
+   "k": "data",
+   "h": "Women: more housework",
+   "t": "In a Delhi-NCR study during the pandemic, 89% of working women reported more household work.",
+   "s": [
+    [
+     "Delhi-NCR study of working women",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC10214028"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Women: more conflict at home",
+   "t": "89% of women who worked from home reported frequent family quarrels, against 25% of those who travelled to work.",
+   "s": [
+    [
+     "Delhi-NCR study of working women",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC10214028"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Work and home mix",
+   "t": "54% of women working from home found it hard to separate the two, mainly those with small children or in joint families.",
+   "s": [
+    [
+     "Delhi-NCR study of working women",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC10214028"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Husbands’ help",
+   "t": "Only 45% had their husband’s cooperation.",
+   "s": [
+    [
+     "Delhi-NCR study of working women",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC10214028"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Violence",
+   "t": "The National Commission for Women got at least 2.5 times more complaints of domestic violence during the national lockdown.",
+   "s": [
+    [
+     "Drishti, solved GS 1 paper 2022",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "The good side",
+   "t": "Parents of newborns get time with the child, and men at home may share more work.",
+   "s": [
+    [
+     "Vision IAS on work from home",
+     "https://visionias.in/current-affairs/monthly-magazine/2024-12-17/social-issues/work-from-home"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Less stress at work too",
+   "t": "Resignations fell by 33% when workers moved to a mix of home and office (Stanford study).",
+   "s": [
+    [
+     "Vision IAS on work from home",
+     "https://visionias.in/current-affairs/monthly-magazine/2024-12-17/social-issues/work-from-home"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Read the figures with care",
+   "t": "The study covers a small group in one region and the lockdown, when schools and domestic help were also closed.",
+   "s": [
+    [
+     "Delhi-NCR study of working women",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC10214028"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Mixed work as the norm",
+   "t": "Two or three office days give both family time and a clear work space.",
+   "s": [
+    [
+     "Vision IAS on work from home",
+     "https://visionias.in/current-affairs/monthly-magazine/2024-12-17/social-issues/work-from-home"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Right to disconnect",
+   "t": "Fix hours after which staff need not answer calls or mail.",
+   "s": [
+    [
+     "Vision IAS on work from home",
+     "https://visionias.in/current-affairs/monthly-magazine/2024-12-17/social-issues/work-from-home"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Crèches for home workers too",
+   "t": "Open workplace and local crèches to staff who work from home.",
+   "s": [
+    [
+     "Vision IAS, 21 Dec 2026",
+     "https://visionias.in/current-affairs/news-today/2026-12-21/economy/youth-outside-employment-education-and-training-indias-gender-gap"
+    ]
+   ]
+  }
  ]
 }

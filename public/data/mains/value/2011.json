@@ -119,5 +119,131 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2011-gs1-02b": [
+  {
+   "k": "data",
+   "h": "Women’s Indian Association, 1917",
+   "t": "Founded at Adyar, Madras, by Margaret Cousins with Annie Besant and others. It worked for votes, education and social reform.",
+   "s": [
+    [
+     "Wikipedia on women’s suffrage in India",
+     "https://en.wikipedia.org/wiki/Women%27s_suffrage_in_India"
+    ],
+    [
+     "INFLIBNET on the women’s movement",
+     "https://ebooks.inflibnet.ac.in/soc14/chapter/womens-movement-in-india/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "National Council of Women in India, 1925",
+   "t": "Led by Lady Meherbai Tata. Its members were mostly elite, it stayed close to the British and worked by petitions.",
+   "s": [
+    [
+     "Wikipedia on women’s suffrage in India",
+     "https://en.wikipedia.org/wiki/Women%27s_suffrage_in_India"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "All India Women’s Conference, 1927",
+   "t": "Began in Poona with girls’ education and then took up laws on marriage and inheritance.",
+   "s": [
+    [
+     "Wikipedia on women’s suffrage in India",
+     "https://en.wikipedia.org/wiki/Women%27s_suffrage_in_India"
+    ],
+    [
+     "INFLIBNET on the women’s movement",
+     "https://ebooks.inflibnet.ac.in/soc14/chapter/womens-movement-in-india/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Influence on politics: votes",
+   "t": "In December 1917 Sarojini Naidu led 14 women to Montagu to ask for the vote.",
+   "s": [
+    [
+     "Wikipedia on women’s suffrage in India",
+     "https://en.wikipedia.org/wiki/Women%27s_suffrage_in_India"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Influence on society: Sarda Act, 1929",
+   "t": "AIWC’s campaign helped to raise the legal age of marriage. It also asked for reform of Hindu personal law.",
+   "s": [
+    [
+     "INFLIBNET on the women’s movement",
+     "https://ebooks.inflibnet.ac.in/soc14/chapter/womens-movement-in-india/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Result by 1935",
+   "t": "About 60 lakh women could vote, only about 2.5% of Indian women. Property, literacy or a husband’s status decided it.",
+   "s": [
+    [
+     "Wikipedia on women’s suffrage in India",
+     "https://en.wikipedia.org/wiki/Women%27s_suffrage_in_India"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Result in 1937",
+   "t": "10 women won general seats and 41 won reserved seats.",
+   "s": [
+    [
+     "Wikipedia on women’s suffrage in India",
+     "https://en.wikipedia.org/wiki/Women%27s_suffrage_in_India"
+    ]
+   ]
+  },
+  {
+   "k": "case",
+   "h": "Politics came first: seats",
+   "t": "Women’s groups had first seen reserved seats as useful. Under nationalist pressure they gave up any special treatment.",
+   "s": [
+    [
+     "Wikipedia on women’s suffrage in India",
+     "https://en.wikipedia.org/wiki/Women%27s_suffrage_in_India"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Politics came first: boycott",
+   "t": "WIA and AIWC refused to meet the Simon Commission, in line with the national movement.",
+   "s": [
+    [
+     "Wikipedia on women’s suffrage in India",
+     "https://en.wikipedia.org/wiki/Women%27s_suffrage_in_India"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Other limits",
+   "t": "Leaders were mostly upper caste and middle class. So the work of poor, Dalit and village women got little attention.",
+   "s": [
+    [
+     "INFLIBNET on the women’s movement",
+     "https://ebooks.inflibnet.ac.in/soc14/chapter/womens-movement-in-india/"
+    ]
+   ]
+  }
  ]
 }

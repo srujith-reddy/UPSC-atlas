@@ -290,5 +290,115 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2018-gs1-18": [
+  {
+   "k": "data",
+   "h": "For: led by upper groups",
+   "t": "Early bodies such as the Women’s Indian Association (1917) and AIWC (1927) were led by educated, upper-caste women.",
+   "s": [
+    [
+     "INFLIBNET on the women’s movement",
+     "https://ebooks.inflibnet.ac.in/soc14/chapter/womens-movement-in-india/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "For: Dalit women had to organise on their own",
+   "t": "The National Federation of Dalit Women (1995) said that the movement’s agenda was set by upper-caste women.",
+   "s": [
+    [
+     "INFLIBNET on the women’s movement",
+     "https://ebooks.inflibnet.ac.in/soc14/chapter/womens-movement-in-india/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "For: three burdens",
+   "t": "Dalit women face caste, class and gender together. The movement of the 1970s and 1980s focused more on dowry and rape laws in cities.",
+   "s": [
+    [
+     "INFLIBNET on the women’s movement",
+     "https://ebooks.inflibnet.ac.in/soc14/chapter/womens-movement-in-india/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "For: land was left out",
+   "t": "Women hold only 14% of farm holdings, though 77% of rural working women are in farming.",
+   "s": [
+    [
+     "Drishti on women farmers, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/recognising-women-farmers-in-india"
+    ]
+   ]
+  },
+  {
+   "k": "case",
+   "h": "Against: SEWA",
+   "t": "Works with poor, self-employed women. Its vendor campaign led to the Street Vendors Act, 2014.",
+   "s": [
+    [
+     "SEWA and WIEGO report",
+     "https://wiego.org/wp-content/uploads/2019/09/Report-SEWA-Law-Informality-Project.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Against: Vishaka, 1997",
+   "t": "The case grew from the rape of Bhanwari Devi, a village worker from a lower caste. It led to the workplace harassment law of 2013.",
+   "s": [
+    [
+     "Drishti on the Supreme Court’s 2026 handbook",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/supreme-court-s-new-handbook-on-gender-sensitivity"
+    ],
+    [
+     "Wikipedia on Bhanwari Devi",
+     "https://en.wikipedia.org/wiki/Bhanwari_Devi"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Against: Chipko, 1973",
+   "t": "Poor hill women in Chamoli led the protest to save forests they depended on.",
+   "s": [
+    [
+     "Drishti on women’s movements",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/evolution-of-women-s-movements-in-india"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Seats for Dalit and tribal women",
+   "t": "Reserve leadership posts for them in women’s commissions and federations.",
+   "s": [
+    [
+     "INFLIBNET on the women’s movement",
+     "https://ebooks.inflibnet.ac.in/soc14/chapter/womens-movement-in-india/"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Put land and wages on the agenda",
+   "t": "Follow Maharashtra’s 2026 bill, which recognises women as farmers without land papers.",
+   "s": [
+    [
+     "Drishti on women farmers, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/recognising-women-farmers-in-india"
+    ]
+   ]
+  }
  ]
 }

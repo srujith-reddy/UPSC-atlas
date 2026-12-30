@@ -1185,5 +1185,115 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2013-gs1-16": [
+  {
+   "k": "data",
+   "h": "For: the problem lies with both",
+   "t": "Women spend 140 minutes a day on care, and men 74. This cannot change if only women meet to discuss it.",
+   "s": [
+    [
+     "Drishti on the Time Use Survey 2024",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/nso-time-use-survey-2024"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "For: men in earlier reform",
+   "t": "The law of 1929 on the age of marriage was moved by Har Bilas Sarda. Women’s groups such as AIWC built the support for it.",
+   "s": [
+    [
+     "INFLIBNET on the women’s movement",
+     "https://ebooks.inflibnet.ac.in/soc14/chapter/womens-movement-in-india/"
+    ],
+    [
+     "Wikipedia on child marriage law",
+     "https://en.wikipedia.org/wiki/Child_marriage_in_India"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "For: violence is a men’s issue",
+   "t": "Cruelty by husband or relatives is the largest crime against women. Men must take part to prevent it.",
+   "s": [
+    [
+     "Drishti on NCRB 2024",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/ncrbs-crime-in-india-2024-report"
+    ]
+   ]
+  },
+  {
+   "k": "case",
+   "h": "Against: control may pass to men",
+   "t": "“Sarpanch pati” rule shows how men can take over a space created for women.",
+   "s": [
+    [
+     "Drishti on the Global Gender Gap Index 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/global-gender-gap-index-2026"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Against: women need a safe space",
+   "t": "31% of married women face violence at home. Many cannot speak before men.",
+   "s": [
+    [
+     "Drishti on suicide prevention",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/strengthening-suicide-prevention-efforts-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Success of women-only groups",
+   "t": "Over 10.05 crore women are in self-help groups, and 3.46 crore have crossed ₹1 lakh a year. Women-only membership was a strength.",
+   "s": [
+    [
+     "NABARD data, 2025-26, as reported",
+     "https://battleias.com/self-help-groups-upsc/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "A lesson from Dalit women",
+   "t": "They formed their own federation in 1995 because others had set the agenda. Those who suffer should lead.",
+   "s": [
+    [
+     "INFLIBNET on the women’s movement",
+     "https://ebooks.inflibnet.ac.in/soc14/chapter/womens-movement-in-india/"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Men as partners, women as leaders",
+   "t": "Let men join as associate members without votes on leadership.",
+   "s": [
+    [
+     "INFLIBNET on the women’s movement",
+     "https://ebooks.inflibnet.ac.in/soc14/chapter/womens-movement-in-india/"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Men’s groups on housework and violence",
+   "t": "Run them next to self-help groups, with joint meetings every few months.",
+   "s": [
+    [
+     "Drishti on the Time Use Survey 2024",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/nso-time-use-survey-2024"
+    ]
+   ]
+  }
  ]
 }
