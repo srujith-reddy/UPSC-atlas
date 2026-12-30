@@ -325,7 +325,7 @@
   {
    "k": "data",
    "h": "Deprivation of nutrition",
-   "t": "Stunting is 40.9% among Scheduled Tribe children, against 35.5% for all. A child who starts behind stays behind.",
+   "t": "Stunting is 40.9% among Scheduled Tribe children, against 35.5% for all (NFHS-5). A child who starts behind stays behind.",
    "s": [
     [
      "PIB, 1 Apr 2026",
@@ -2268,11 +2268,11 @@
   {
    "k": "data",
    "h": "Status: nutrition",
-   "t": "Stunting is still 35.5% and wasting 19.3% (NFHS-5).",
+   "t": "Stunting fell from 35.5% to 29.3% by 2023-24, but underweight hardly moved, from 32.1% to 31.8%.",
    "s": [
     [
-     "Drishti IAS: India’s welfare architecture",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-welfare-architecture-equity-efficiency-and-empowerment"
+     "PIB, NFHS-6, 29 May 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2266600&reg=3&lang=1"
     ]
    ],
    "top": 1
@@ -2329,6 +2329,428 @@
     [
      "Drishti IAS: From devolution to self-governance",
      "https://www.drishtiias.com/daily-updates/daily-news-editorials/democratic-decentralisation-in-india-from-devolution-to-self-governance"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2016-gs2-16": [
+  {
+   "k": "data",
+   "h": "The window",
+   "t": "Over 62% of Indians are of working age (15 to 59). The advantage lasts till about 2040.",
+   "s": [
+    [
+     "Drishti IAS: India’s skill ecosystem, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/empowering-indias-skill-ecosystem"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "scheme",
+   "h": "Educated",
+   "t": "Right to Education Act, Samagra Shiksha, NIPUN Bharat and the National Education Policy, 2020.",
+   "s": [
+    [
+     "Drishti IAS: India’s education and job crisis",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/addressing-indias-education-and-job-crisis"
+    ],
+    [
+     "Drishti IAS: RTE Act and social inclusion",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rte-act-2009-and-social-inclusion"
+    ]
+   ]
+  },
+  {
+   "k": "scheme",
+   "h": "Skilled",
+   "t": "Skill India Mission (2015). PMKVY 4.0 has trained 28.17 lakh people. PM Vishwakarma supports artisans.",
+   "s": [
+    [
+     "Drishti IAS: India’s skill ecosystem, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/empowering-indias-skill-ecosystem"
+    ],
+    [
+     "Drishti IAS: Bridging India’s skill gap",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/bridging-india-s-skill-gap"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "scheme",
+   "h": "Creative",
+   "t": "Over 10,000 Atal Tinkering Labs in 722 districts, with 1.1 crore students.",
+   "s": [
+    [
+     "Drishti IAS: India’s skill ecosystem, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/empowering-indias-skill-ecosystem"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "scheme",
+   "h": "Aware",
+   "t": "PMGDISHA made 6.39 crore rural people digitally literate. YUVA AI for All had 85 lakh learners by July 2026.",
+   "s": [
+    [
+     "Drishti IAS: India’s digital transformation",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-digital-transformation-and-growth-story"
+    ],
+    [
+     "Drishti IAS: India’s skill ecosystem, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/empowering-indias-skill-ecosystem"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Result: employability",
+   "t": "Up from 46% in 2020 to 56.4% in 2026.",
+   "s": [
+    [
+     "Drishti IAS: India’s skill ecosystem, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/empowering-indias-skill-ecosystem"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Gap: jobs",
+   "t": "Nearly 40% of graduates aged 15 to 25 have no job.",
+   "s": [
+    [
+     "Drishti IAS: India’s education and job crisis",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/addressing-indias-education-and-job-crisis"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Gap: women",
+   "t": "Women are about 43% of STEM graduates but hold only 14% of STEM jobs.",
+   "s": [
+    [
+     "Drishti IAS: Bridging India’s skill gap",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/bridging-india-s-skill-gap"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Gap: formal training",
+   "t": "Only 4.4% of young workers have it.",
+   "s": [
+    [
+     "Drishti IAS: Skills for the future",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/skill-development-for-future-ready-competencies"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Ageing States and young States",
+   "t": "Train workers in Bihar and Uttar Pradesh for jobs in the south and abroad, with portable benefits.",
+   "s": [
+    [
+     "Drishti IAS: India’s skill ecosystem, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/empowering-indias-skill-ecosystem"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Care work as a skill",
+   "t": "Certify caregivers: it gives women jobs and serves the elderly.",
+   "s": [
+    [
+     "Drishti IAS: Keralam Senior Citizens Bill, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/keralam-senior-citizens-bill-2026-and-the-need-for-elderly-care"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2016-gs2-09": [
+  {
+   "k": "report",
+   "h": "Sen’s argument",
+   "t": "Health care and education are “social opportunities” that free people to do more. “An Uncertain Glory” (with Jean Drèze) shows Bangladesh ahead of India on many social measures, and Kerala and Tamil Nadu ahead within India.",
+   "s": [
+    [
+     "Wikipedia: Amartya Sen",
+     "https://en.wikipedia.org/wiki/Amartya_Sen"
+    ],
+    [
+     "Inside Story: review of An Uncertain Glory",
+     "https://insidestory.org.au/?p=33032"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Primary education now",
+   "t": "Only about 27% of rural Class 3 children could read a Class 2 text in 2024.",
+   "s": [
+    [
+     "Drishti IAS: India’s education and job crisis",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/addressing-indias-education-and-job-crisis"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Primary health now",
+   "t": "Public spending is 1.43% of GDP, against a target of 2.5%.",
+   "s": [
+    [
+     "Drishti IAS: India’s healthcare system, Nov 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-healthcare-system"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "practice",
+   "h": "Proof in schools: midday meals",
+   "t": "Full exposure through primary school raised reading scores by 18%.",
+   "s": [
+    [
+     "VoxDev: midday meals and learning",
+     "https://voxdev.org/topic/education/midday-meals-india-improve-childrens-learning-outcomes"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "practice",
+   "h": "Proof in health: local centres",
+   "t": "Out-of-pocket share fell from 64.2% to 42.7% as public care and insurance grew.",
+   "s": [
+    [
+     "Drishti IAS: India’s healthcare system, Nov 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-healthcare-system"
+    ]
+   ]
+  },
+  {
+   "k": "scheme",
+   "h": "Schemes to name",
+   "t": "NIPUN Bharat (reading and maths by Class 3), PM POSHAN, and Ayushman Arogya Mandirs.",
+   "s": [
+    [
+     "Drishti IAS: India’s education and job crisis",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/addressing-indias-education-and-job-crisis"
+    ],
+    [
+     "Drishti IAS: India’s healthcare system, Nov 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-healthcare-system"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Teach at the child’s level",
+   "t": "Group children by what they know for two hours a day, as Pratham does.",
+   "s": [
+    [
+     "Drishti IAS: ASER 2024",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/aser-2024-and-elementary-education"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Teachers only teach",
+   "t": "End non-teaching duties, and fill posts in single-teacher schools.",
+   "s": [
+    [
+     "Drishti IAS: Right to Education at the crossroads",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/right-to-education-at-the-crossroads-of-equity-and-excellence"
+    ],
+    [
+     "Drishti IAS: India’s education and job crisis",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/addressing-indias-education-and-job-crisis"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Two-thirds to primary care",
+   "t": "Give most new health money to sub-centres and Arogya Mandirs.",
+   "s": [
+    [
+     "Down To Earth: Universal health scare, 2012",
+     "https://www.downtoearth.org.in/coverage/health/universal-health-scare-39099"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Parents and patients on the board",
+   "t": "School Management and hospital committees see accounts and attendance each month.",
+   "s": [
+    [
+     "Drishti IAS: Right to Education at the crossroads",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/right-to-education-at-the-crossroads-of-equity-and-excellence"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "School health day",
+   "t": "A monthly check of eyes, teeth, weight and blood by the local health team.",
+   "s": [
+    [
+     "Drishti IAS: India’s healthcare system, Nov 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-healthcare-system"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2016-gs2-12": [
+  {
+   "k": "data",
+   "h": "Where India stands",
+   "t": "39 out of 100 and rank 91 in the Corruption Perceptions Index 2025. It measures perception, not each act.",
+   "s": [
+    [
+     "Drishti IAS: Corruption Perceptions Index 2025",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/corruption-perception-index-2025"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Legal factor",
+   "t": "Slow courts and weak watchdogs. The Lokpal got 8,703 complaints and had no one prosecuted by April 2023.",
+   "s": [
+    [
+     "Drishti IAS: Corruption in India",
+     "https://www.drishtiias.com/to-the-points/paper4/corruption-in-india"
+    ],
+    [
+     "Drishti IAS: Jurisdiction of Lokpal",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/jurisdiction-of-lokpal"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Political factor",
+   "t": "Costly elections. Electoral trusts gave Rs 3,826 crore in 2024-25, and ten donors gave about half.",
+   "s": [
+    [
+     "Observer Post on the ADR report",
+     "https://theobserverpost.com/electoral-trusts-routed-%E2%82%B93826-crore-to-parties-in-fy25-82-went-to-bharatiya-janata-party-association-for-democratic-reforms/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Economic factor",
+   "t": "Many licences and approvals give officials power to delay. Bribes become “speed money”.",
+   "s": [
+    [
+     "Drishti IAS: Corruption in India",
+     "https://www.drishtiias.com/to-the-points/paper4/corruption-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Social factor",
+   "t": "Unequal power: the poor pay for what is their right, and the rich buy favours.",
+   "s": [
+    [
+     "Drishti IAS: Corruption in India",
+     "https://www.drishtiias.com/to-the-points/paper4/corruption-in-india"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Cultural factor",
+   "t": "“Everyone does it.” Gifts, family loyalty and respect for wealth make people accept it.",
+   "s": [
+    [
+     "Drishti IAS: Corruption in India",
+     "https://www.drishtiias.com/to-the-points/paper4/corruption-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "committee",
+   "h": "Santhanam Committee, 1964",
+   "t": "The Central Vigilance Commission was set up in February 1964 on its advice.",
+   "s": [
+    [
+     "Drishti IAS: Central Vigilance Commission",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/central-vigilance-commission-2"
+    ]
+   ]
+  },
+  {
+   "k": "committee",
+   "h": "Second ARC, Ethics in Governance",
+   "t": "Codes of ethics for ministers, legislators, judges and officers, and partial State funding of elections.",
+   "s": [
+    [
+     "Drishti summary: Second ARC on ethics in governance",
+     "https://www.drishtiias.com/summary-of-important-reports/ethics-in-governance-2nd-arc"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Signs of change",
+   "t": "Direct transfers and online tenders have cut contact between citizen and official.",
+   "s": [
+    [
+     "Drishti IAS: Ten years of Digital India",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/10-years-of-digital-india"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Fewer permissions",
+   "t": "Remove licences that serve no purpose, with automatic approval after a fixed time.",
+   "s": [
+    [
+     "Drishti IAS: Corruption in India",
+     "https://www.drishtiias.com/to-the-points/paper4/corruption-in-india"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Protect those who speak",
+   "t": "Bring the whistle-blower law into force, with safety for the person and the job.",
+   "s": [
+    [
+     "Drishti IAS: Whistleblowers Protection Act",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/whistleblowers-protection-act"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Practice honesty in schools",
+   "t": "Shops without a shopkeeper and student-run accounts teach more than a lesson (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: Corruption in India",
+     "https://www.drishtiias.com/to-the-points/paper4/corruption-in-india"
     ]
    ]
   }

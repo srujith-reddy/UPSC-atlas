@@ -2240,7 +2240,7 @@
   {
    "k": "data",
    "h": "Why selection is fair",
-   "t": "Child stunting is 40.9% among Scheduled Tribes, against 35.5% for all children.",
+   "t": "Child stunting is 40.9% among Scheduled Tribes, against 35.5% for all children (NFHS-5).",
    "s": [
     [
      "PIB, 1 Apr 2026",
@@ -2318,6 +2318,410 @@
     [
      "Drishti IAS: India’s welfare architecture",
      "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-welfare-architecture-equity-efficiency-and-empowerment"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2023-gs2-06": [
+  {
+   "k": "data",
+   "h": "Inadequate: health money",
+   "t": "Public health spending was 1.43% of GDP in 2023-24. The National Health Policy, 2017 had set 2.5%.",
+   "s": [
+    [
+     "Drishti IAS: India’s healthcare system, Nov 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-healthcare-system"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Inadequate: education money",
+   "t": "The Centre’s education spending fell from 0.47% of GDP in 2016-17 to 0.33% in 2024-25. The goal for all governments is 6%.",
+   "s": [
+    [
+     "Drishti IAS: India’s education and job crisis",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/addressing-indias-education-and-job-crisis"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Inadequate: learning",
+   "t": "Only about 27% of rural Class 3 children could read a Class 2 text.",
+   "s": [
+    [
+     "Drishti IAS: India’s education and job crisis",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/addressing-indias-education-and-job-crisis"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Inadequate: formal skill",
+   "t": "Only 4.4% of young workers have formal training (Economic Survey 2023-24).",
+   "s": [
+    [
+     "Drishti IAS: Skills for the future",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/skill-development-for-future-ready-competencies"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Inadequate: early years",
+   "t": "29.3% of children under five are stunted (NFHS-6, 2023-24).",
+   "s": [
+    [
+     "Drishti IAS: NFHS-6 and nutrition",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/building-a-nutritionally-secure-india"
+    ]
+   ]
+  },
+  {
+   "k": "scheme",
+   "h": "What exists",
+   "t": "NIPUN Bharat for basic reading and maths, Ayushman Arogya Mandirs, POSHAN Abhiyaan, and PMKVY 4.0.",
+   "s": [
+    [
+     "Drishti IAS: India’s education and job crisis",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/addressing-indias-education-and-job-crisis"
+    ],
+    [
+     "Drishti IAS: India’s healthcare system, Nov 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-healthcare-system"
+    ],
+    [
+     "Drishti IAS: India’s skill ecosystem, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/empowering-indias-skill-ecosystem"
+    ]
+   ]
+  },
+  {
+   "k": "practice",
+   "h": "What works: midday meals",
+   "t": "Children who got meals through primary school scored 18% higher in reading.",
+   "s": [
+    [
+     "VoxDev: midday meals and learning",
+     "https://voxdev.org/topic/education/midday-meals-india-improve-childrens-learning-outcomes"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "First 1,000 days",
+   "t": "Join food, health visits and crèches for each mother and child under two.",
+   "s": [
+    [
+     "Drishti IAS: NFHS-6 and nutrition",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/building-a-nutritionally-secure-india"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Reading by Class 3",
+   "t": "Put the best teachers in Classes 1 to 3, with a yearly public report for each block.",
+   "s": [
+    [
+     "Drishti IAS: India’s education and job crisis",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/addressing-indias-education-and-job-crisis"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "A spending path in law",
+   "t": "Fix yearly steps towards 2.5% of GDP for health and 6% for education.",
+   "s": [
+    [
+     "Drishti IAS: India’s healthcare system, Nov 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-healthcare-system"
+    ],
+    [
+     "Drishti IAS: India’s education and job crisis",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/addressing-indias-education-and-job-crisis"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Skills inside school",
+   "t": "One trade for every child from Class 9, with a paid summer in a local firm (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: India’s skill ecosystem, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/empowering-indias-skill-ecosystem"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2023-gs2-18": [
+  {
+   "k": "data",
+   "h": "Supply has grown",
+   "t": "28.17 lakh people were trained under PMKVY 4.0 by June 2026.",
+   "s": [
+    [
+     "Drishti IAS: India’s skill ecosystem, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/empowering-indias-skill-ecosystem"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Employability is rising",
+   "t": "It rose from 46% in 2020 to 56.4% in 2026 (India Skills Report).",
+   "s": [
+    [
+     "Drishti IAS: India’s skill ecosystem, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/empowering-indias-skill-ecosystem"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "But the link to jobs is weak",
+   "t": "Over half of graduates work in jobs that need low skills (Economic Survey 2024-25).",
+   "s": [
+    [
+     "Drishti IAS: Skills for the future",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/skill-development-for-future-ready-competencies"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Education without work",
+   "t": "Nearly 40% of graduates aged 15 to 25 are unemployed (State of Working India 2026).",
+   "s": [
+    [
+     "Drishti IAS: India’s education and job crisis",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/addressing-indias-education-and-job-crisis"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Weak base",
+   "t": "Skill training is hard to give when only about 27% of rural Class 3 children can read a Class 2 text.",
+   "s": [
+    [
+     "Drishti IAS: India’s education and job crisis",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/addressing-indias-education-and-job-crisis"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Industry stays away",
+   "t": "Only 27.73 lakh apprentices were taken in five years under the apprenticeship scheme.",
+   "s": [
+    [
+     "Drishti IAS: Bridging India’s skill gap",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/bridging-india-s-skill-gap"
+    ]
+   ]
+  },
+  {
+   "k": "practice",
+   "h": "Paying for jobs, not seats: Skill Impact Bond",
+   "t": "75% of trainees got jobs and 60% stayed for over three months. 72% of trainees were women.",
+   "s": [
+    [
+     "Drishti IAS: Skill Impact Bond",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/skill-impact-bonds"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "The chain",
+   "t": "School gives basic learning, training gives a trade, and the firm gives practice. A break at any point wastes the rest.",
+   "s": [
+    [
+     "Drishti IAS: India’s education and job crisis",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/addressing-indias-education-and-job-crisis"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Pay trainers on retention",
+   "t": "Release the last part of fees only when a trainee has kept a job for six months.",
+   "s": [
+    [
+     "Drishti IAS: Skill Impact Bond",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/skill-impact-bonds"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Courses made with local firms",
+   "t": "Each district skill plan should follow real vacancies, reviewed every year.",
+   "s": [
+    [
+     "Drishti IAS: Bridging India’s skill gap",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/bridging-india-s-skill-gap"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Credits that move",
+   "t": "Let a trade certificate count towards a degree under the National Credit Framework.",
+   "s": [
+    [
+     "Drishti IAS: India’s education and job crisis",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/addressing-indias-education-and-job-crisis"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2023-gs2-10": [
+  {
+   "k": "data",
+   "h": "Economic: remittances",
+   "t": "A record 150.7 billion dollars in 2025, 16.3% of the world total. It pays for nearly half of the trade gap in goods.",
+   "s": [
+    [
+     "Drishti IAS: Diaspora beyond remittances",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/harnessing-indias-diaspora-beyond-remittances"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Economic: the source has moved west",
+   "t": "Rich countries now send over half. The US alone gives 27.7%.",
+   "s": [
+    [
+     "Drishti IAS: Diaspora beyond remittances",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/harnessing-indias-diaspora-beyond-remittances"
+    ],
+    [
+     "Fizen, from RBI data, 2026",
+     "https://blog.fizen.io/india-remittances-record-144-billion-2026/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Economic: technology and firms",
+   "t": "Over 1,700 global capability centres in India were helped by leaders of Indian origin.",
+   "s": [
+    [
+     "Drishti IAS: Diaspora beyond remittances",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/harnessing-indias-diaspora-beyond-remittances"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Economic: chips",
+   "t": "Advisers from the diaspora helped to bring Micron’s 2.75 billion dollar plant to Gujarat.",
+   "s": [
+    [
+     "Drishti IAS: Diaspora as a national asset",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/transforming-indias-diaspora-into-a-strategic-national-asset"
+    ]
+   ]
+  },
+  {
+   "k": "case",
+   "h": "Political: nuclear deal, 2008",
+   "t": "Indian-Americans lobbied the US Congress for the civil nuclear agreement.",
+   "s": [
+    [
+     "Drishti IAS: Strategic power of the diaspora",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/unleash-the-strategic-power-of-indian-diaspora"
+    ],
+    [
+     "Drishti IAS: Diaspora beyond remittances",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/harnessing-indias-diaspora-beyond-remittances"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Political: world bodies",
+   "t": "Groups abroad supported Justice Dalveer Bhandari’s re-election to the World Court in 2017.",
+   "s": [
+    [
+     "Drishti IAS: Strategic power of the diaspora",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/unleash-the-strategic-power-of-indian-diaspora"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Political: leaders",
+   "t": "Rishi Sunak as UK Prime Minister and Kamala Harris as US Vice President raised the community’s profile. They still served their own countries.",
+   "s": [
+    [
+     "Drishti IAS: Mains 2023 GS 2 answers",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2023/gs-paper-2"
+    ]
+   ]
+  },
+  {
+   "k": "case",
+   "h": "Limit: 2025-26",
+   "t": "High US tariffs, H-1B limits and a 1% tax on cash remittances came despite this success.",
+   "s": [
+    [
+     "Fizen, from RBI data, 2026",
+     "https://blog.fizen.io/india-remittances-record-144-billion-2026/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Limit: brain drain",
+   "t": "Fewer than 7% of Indian students in the US take a PhD, against nearly 25% of Chinese students.",
+   "s": [
+    [
+     "Drishti IAS: Diaspora beyond remittances",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/harnessing-indias-diaspora-beyond-remittances"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "A skills register",
+   "t": "Match experts abroad with labs, ministries and start-ups in India.",
+   "s": [
+    [
+     "Drishti IAS: Diaspora as a national asset",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/transforming-indias-diaspora-into-a-strategic-national-asset"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Easy short returns",
+   "t": "Joint faculty posts and quick approvals for overseas citizens to teach and invest.",
+   "s": [
+    [
+     "Drishti IAS: Diaspora beyond remittances",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/harnessing-indias-diaspora-beyond-remittances"
     ]
    ]
   }

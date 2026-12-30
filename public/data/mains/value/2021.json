@@ -2547,5 +2547,276 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2021-gs2-07": [
+  {
+   "k": "data",
+   "h": "Need: training without practice",
+   "t": "Only 4.4% of young workers are formally trained, and 65% of firms report skill gaps.",
+   "s": [
+    [
+     "Drishti IAS: Skills for the future",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/skill-development-for-future-ready-competencies"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Need: degrees without skill",
+   "t": "75% of colleges and universities are not industry-ready (TeamLease, January 2026).",
+   "s": [
+    [
+     "Drishti IAS: Reimagining higher education",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reimagining-higher-education-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "scheme",
+   "h": "Earn while learning today",
+   "t": "The National Apprenticeship Promotion Scheme shares the stipend. Apprenticeship-embedded degrees are allowed.",
+   "s": [
+    [
+     "Drishti IAS: Bridging India’s skill gap",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/bridging-india-s-skill-gap"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Limit: too few places",
+   "t": "Only 27.73 lakh apprentices joined in five years.",
+   "s": [
+    [
+     "Drishti IAS: Bridging India’s skill gap",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/bridging-india-s-skill-gap"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Limit: small firms",
+   "t": "Small firms see paperwork and cost, and fear that the trainee will leave.",
+   "s": [
+    [
+     "Drishti IAS: Skills for the future",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/skill-development-for-future-ready-competencies"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Limit: exploitation",
+   "t": "Some trainees are used as cheap labour, with little teaching.",
+   "s": [
+    [
+     "Drishti IAS: Bridging India’s skill gap",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/bridging-india-s-skill-gap"
+    ]
+   ]
+  },
+  {
+   "k": "practice",
+   "h": "Skill Impact Bond",
+   "t": "Money follows results: 75% of trainees got jobs.",
+   "s": [
+    [
+     "Drishti IAS: Skill Impact Bond",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/skill-impact-bonds"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "practice",
+   "h": "School workshops",
+   "t": "Under Samagra Shiksha, over 25,000 schools teach job skills to 35.5 lakh students. Nearby schools share one lab.",
+   "s": [
+    [
+     "Drishti IAS: India’s skill ecosystem, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/empowering-indias-skill-ecosystem"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Shared apprentices",
+   "t": "Let a group of small firms train and pay one batch together.",
+   "s": [
+    [
+     "Drishti IAS: Bridging India’s skill gap",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/bridging-india-s-skill-gap"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "A log book for learning",
+   "t": "Pay the State’s part of the stipend only if skills taught are recorded each month.",
+   "s": [
+    [
+     "Drishti IAS: Skill Impact Bond",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/skill-impact-bonds"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Credits for work",
+   "t": "Count work hours towards the diploma or degree.",
+   "s": [
+    [
+     "Drishti IAS: India’s education and job crisis",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/addressing-indias-education-and-job-crisis"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2021-gs2-06": [
+  {
+   "k": "data",
+   "h": "Moral duty",
+   "t": "Article 47 asks the State to raise nutrition and public health. Article 21 includes health.",
+   "s": [
+    [
+     "Drishti IAS: Mains 2024 GS 2 answers",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/general-studies-paper-2-2024"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Precondition: poverty (SDG 1)",
+   "t": "Families still pay 42.7% of health costs from their pockets. Illness pushes many into debt.",
+   "s": [
+    [
+     "Drishti IAS: India’s healthcare system, Nov 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-healthcare-system"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Precondition: health (SDG 3)",
+   "t": "Deaths of mothers fell from 130 to 87 per lakh births between 2014-16 and 2022-24, mainly through basic care.",
+   "s": [
+    [
+     "Drishti IAS: India’s healthcare system, Nov 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-healthcare-system"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Precondition: education (SDG 4)",
+   "t": "A child who is ill or underfed learns less. 29.3% of children under five are stunted.",
+   "s": [
+    [
+     "Drishti IAS: NFHS-6 and nutrition",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/building-a-nutritionally-secure-india"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Precondition: gender (SDG 5)",
+   "t": "Antenatal care has reached 95.9% of mothers through local centres and ASHAs.",
+   "s": [
+    [
+     "Drishti IAS: NFHS-6 and nutrition",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/building-a-nutritionally-secure-india"
+    ]
+   ]
+  },
+  {
+   "k": "case",
+   "h": "A primary care success",
+   "t": "One area led by Community Health Officers has had no preventable death of a mother or child since 2024.",
+   "s": [
+    [
+     "Drishti IAS: Journey to universal health coverage",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-journey-towards-universal-health-coverage"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "scheme",
+   "h": "The structure",
+   "t": "1.87 lakh Ayushman Arogya Mandirs, 30,817 of them in tribal districts.",
+   "s": [
+    [
+     "Drishti IAS: India’s healthcare system, Nov 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-healthcare-system"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Weak point",
+   "t": "70% to 80% shortage of specialists at Community Health Centres makes referral fail.",
+   "s": [
+    [
+     "Drishti IAS: India’s healthcare system, Nov 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-healthcare-system"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Primary care is not enough alone",
+   "t": "Clean air, water and food matter too. Air pollution caused 1.67 million deaths in India in 2019.",
+   "s": [
+    [
+     "Drishti IAS: Towards universal health coverage",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/towards-universal-health-coverage"
+    ]
+   ]
+  },
+  {
+   "k": "committee",
+   "h": "High Level Expert Group, 2011",
+   "t": "Asked that about 70% of health spending go to primary care.",
+   "s": [
+    [
+     "Down To Earth: Universal health scare, 2012",
+     "https://www.downtoearth.org.in/coverage/health/universal-health-scare-39099"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Two-thirds for primary care",
+   "t": "Move towards this share, as the National Health Policy, 2017 also says.",
+   "s": [
+    [
+     "Down To Earth: Universal health scare, 2012",
+     "https://www.downtoearth.org.in/coverage/health/universal-health-scare-39099"
+    ],
+    [
+     "Drishti IAS: India’s healthcare system, Nov 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-healthcare-system"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Close the loop",
+   "t": "The hospital sends the patient’s record back to the village team for follow-up.",
+   "s": [
+    [
+     "Drishti IAS: India’s healthcare system, Nov 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-healthcare-system"
+    ]
+   ]
+  }
  ]
 }

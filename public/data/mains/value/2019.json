@@ -2339,5 +2339,137 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2019-gs2-07": [
+  {
+   "k": "data",
+   "h": "The divergence",
+   "t": "Extreme poverty fell to 2.6% by 2023 (World Bank). Yet India ranks 100th of 122 in the Global Hunger Index 2026.",
+   "s": [
+    [
+     "Drishti IAS: World Bank poverty brief, Oct 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/world-banks-india-poverty-and-equity-brief"
+    ],
+    [
+     "National Herald, 2026",
+     "https://www.nationalheraldindia.com/national/india-global-hunger-index-2026-rank-child-wasting-malnutrition"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "The food budget shrank for long",
+   "t": "Food was 47% of rural spending in 2023-24. The larger part (53%) goes to non-food items.",
+   "s": [
+    [
+     "Drishti IAS: Household consumption survey 2023-24",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/household-consumption-expenditure-survey-2023-24"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "What squeezes it: travel and health",
+   "t": "Rural homes spend 7.6% on transport and 6.8% on medical care.",
+   "s": [
+    [
+     "Drishti IAS: Household consumption survey 2023-24",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/household-consumption-expenditure-survey-2023-24"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Shrinking support: health",
+   "t": "Government spends only 1.43% of GDP. Families still pay 42.7% of health costs.",
+   "s": [
+    [
+     "Drishti IAS: India’s healthcare system, Nov 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-healthcare-system"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Shrinking support: education",
+   "t": "The Centre’s share fell from 0.47% of GDP (2016-17) to 0.33% (2024-25), and 38.8% of children are in private schools.",
+   "s": [
+    [
+     "Drishti IAS: India’s education and job crisis",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/addressing-indias-education-and-job-crisis"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Poor quality of food",
+   "t": "About 55% of Indians cannot afford a healthy diet.",
+   "s": [
+    [
+     "Drishti on obesity",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rising-obesity-burden-in-india"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "A different reason",
+   "t": "Less physical work, better roads and new tastes also lower calorie intake. So not all the fall means hunger.",
+   "s": [
+    [
+     "Drishti IAS: Household consumption survey 2023-24",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/household-consumption-expenditure-survey-2023-24"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "A recent turn",
+   "t": "The share of food rose slightly in 2023-24, after years of decline.",
+   "s": [
+    [
+     "Drishti IAS: Household consumption survey 2023-24",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/household-consumption-expenditure-survey-2023-24"
+    ]
+   ]
+  },
+  {
+   "k": "scheme",
+   "h": "The ration as a cushion",
+   "t": "About 80 crore people get free grain, which frees some money for other needs.",
+   "s": [
+    [
+     "Drishti IAS: India’s welfare architecture",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-welfare-architecture-equity-efficiency-and-empowerment"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Cut the non-food bills",
+   "t": "Free medicines, tests and school transport leave more money for food.",
+   "s": [
+    [
+     "Drishti IAS: India’s healthcare system, Nov 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-healthcare-system"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "A wider ration",
+   "t": "Add pulses, oil and millets to grain.",
+   "s": [
+    [
+     "NITI Aayog, Fighting Hunger and Malnutrition, Dec 2026",
+     "https://www.niti.gov.in/sites/default/files/2026-12/Fighting-Hunger-and-Malnutrition-The-India-Story.pdf"
+    ]
+   ]
+  }
  ]
 }

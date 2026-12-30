@@ -2874,5 +2874,285 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2013-gs2-15": [
+  {
+   "k": "data",
+   "h": "The health goals",
+   "t": "Goal 4: child mortality. Goal 5: maternal health. Goal 6: HIV/AIDS, malaria, TB and other diseases.",
+   "s": [
+    [
+     "MoSPI: Millennium Development Goals, 2015",
+     "https://www.mospi.gov.in/sites/default/files/statistical_year_book_india_2015/ch45.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Goal 4: narrow miss",
+   "t": "Under-five deaths fell from 125 per 1,000 births (1990) to 49 (2013). The target was 42.",
+   "s": [
+    [
+     "MoSPI: Millennium Development Goals, 2015",
+     "https://www.mospi.gov.in/sites/default/files/statistical_year_book_india_2015/ch45.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Goal 5: progress, but short",
+   "t": "Maternal deaths fell to 167 per lakh births (2011-13). The target was 109.",
+   "s": [
+    [
+     "MoSPI: Millennium Development Goals, 2015",
+     "https://www.mospi.gov.in/sites/default/files/statistical_year_book_india_2015/ch45.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Goal 6: HIV reversed",
+   "t": "New infections fell 57%, from 2.74 lakh (2000) to 1.16 lakh (2011).",
+   "s": [
+    [
+     "MoSPI: Millennium Development Goals, 2015",
+     "https://www.mospi.gov.in/sites/default/files/statistical_year_book_india_2015/ch45.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Goal 6: malaria and TB",
+   "t": "Malaria cases fell from 2.12 per 1,000 (2001) to 0.72 (2013). TB deaths halved, from 38 to 19 per lakh.",
+   "s": [
+    [
+     "MoSPI: Millennium Development Goals, 2015",
+     "https://www.mospi.gov.in/sites/default/files/statistical_year_book_india_2015/ch45.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "scheme",
+   "h": "Government action",
+   "t": "National Rural Health Mission (2005) with ASHAs, Janani Suraksha Yojana, free care for mothers and babies (2011), and DOTS for TB.",
+   "s": [
+    [
+     "Drishti IAS: Institutional deliveries",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/institutional-deliveries-in-india"
+    ],
+    [
+     "Drishti IAS: India’s battle against TB",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-s-battle-against-tuberculosis"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Uneven success",
+   "t": "A few northern and central States carried most of the deaths of mothers and infants.",
+   "s": [
+    [
+     "Drishti IAS: Institutional deliveries",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/institutional-deliveries-in-india"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "What came next",
+   "t": "The Sustainable Development Goals (2015 to 2030). Maternal deaths are down to 87 per lakh births (2022-24), and the goal is 70.",
+   "s": [
+    [
+     "Drishti IAS: India’s healthcare system, Nov 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-healthcare-system"
+    ],
+    [
+     "Drishti IAS: Trends in maternal mortality",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/trends-in-maternal-mortality-1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Target the worst districts",
+   "t": "Send staff and funds first to districts with the highest deaths, with monthly review.",
+   "s": [
+    [
+     "Drishti IAS: Institutional deliveries",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/institutional-deliveries-in-india"
+    ],
+    [
+     "Drishti IAS: Aspirational model and UNDP",
+     "https://www.drishtiias.com/loksabha-rajyasabha-discussions/the-big-picture-aspirational-model-inspiration-for-the-world"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Review every death",
+   "t": "Ask why each mother or baby died, and fix the cause locally.",
+   "s": [
+    [
+     "Drishti IAS: Maternal healthcare in India",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/maternal-healthcare-in-india"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2013-gs2-09": [
+  {
+   "k": "data",
+   "h": "A century of history",
+   "t": "It began in Madras city schools in the 1920s. Kamaraj (1960s) and M.G. Ramachandran (1982) spread it in Tamil Nadu. The national scheme came in 1995.",
+   "s": [
+    [
+     "Wikipedia: Midday Meal Scheme",
+     "https://en.wikipedia.org/wiki/Midday_Meal_Scheme"
+    ],
+    [
+     "Drishti IAS: History of the midday meal",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/midday-meal-scheme-2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Twin objectives",
+   "t": "To raise enrolment and attendance, and to improve children’s nutrition.",
+   "s": [
+    [
+     "Drishti IAS: PM POSHAN",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/midday-meal-scheme-pm-poshan-scheme"
+    ]
+   ]
+  },
+  {
+   "k": "judgement",
+   "h": "The mandate: PUCL v. Union of India, 2001",
+   "t": "The Supreme Court ordered cooked meals in all government and aided primary schools.",
+   "s": [
+    [
+     "Drishti IAS: History of the midday meal",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/midday-meal-scheme-2"
+    ],
+    [
+     "HRLN, PUCL order of 2006",
+     "https://hrln.org/litigation/2006-pucl-vs-union-of-india-and-others-civil-writ-petition-196-of-2001"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Latest norms",
+   "t": "450 calories and 12 g protein for Classes 1 to 5, and 700 calories and 20 g for Classes 6 to 8. If no meal is given, an allowance must be paid.",
+   "s": [
+    [
+     "Drishti IAS: PM POSHAN",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/midday-meal-scheme-pm-poshan-scheme"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Now PM POSHAN, 2021",
+   "t": "It adds pre-primary children, social audit, kitchen gardens and special food in districts with high anaemia.",
+   "s": [
+    [
+     "Drishti IAS: PM POSHAN",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/midday-meal-scheme-pm-poshan-scheme"
+    ]
+   ]
+  },
+  {
+   "k": "report",
+   "h": "Success: learning",
+   "t": "Full exposure through primary school raised reading scores by 18% and maths by 9%.",
+   "s": [
+    [
+     "VoxDev: midday meals and learning",
+     "https://voxdev.org/topic/education/midday-meals-india-improve-childrens-learning-outcomes"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "report",
+   "h": "Success: the next generation",
+   "t": "Children of women who ate school meals were taller for their age (Nature Communications, 2021).",
+   "s": [
+    [
+     "Nature Communications: meals and the next generation",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC8275765"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Social gain",
+   "t": "Children of all castes eat together, and cooks are often poor women.",
+   "s": [
+    [
+     "Drishti IAS: PM POSHAN",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/midday-meal-scheme-pm-poshan-scheme"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Problems",
+   "t": "Food safety, low cooking cost, late funds and caste bias in some places. Teachers lose class time.",
+   "s": [
+    [
+     "Drishti IAS: PM POSHAN",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/midday-meal-scheme-pm-poshan-scheme"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "A new worry",
+   "t": "Enrolment in government schools fell in 23 States in 2024-25, so fewer children are reached.",
+   "s": [
+    [
+     "Drishti IAS: Enrolment drop and PM POSHAN",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/enrolment-drop-in-government-schools-and-pm-poshan"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Protein every day",
+   "t": "An egg or an equal local food, with cost linked to food prices.",
+   "s": [
+    [
+     "Drishti IAS: PM POSHAN",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/midday-meal-scheme-pm-poshan-scheme"
+    ],
+    [
+     "NITI Aayog, Fighting Hunger and Malnutrition, Dec 2026",
+     "https://www.niti.gov.in/sites/default/files/2026-12/Fighting-Hunger-and-Malnutrition-The-India-Story.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Mothers as tasters",
+   "t": "A rota of mothers tastes the food daily and signs the register.",
+   "s": [
+    [
+     "Drishti IAS: PM POSHAN",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/midday-meal-scheme-pm-poshan-scheme"
+    ]
+   ]
+  }
  ]
 }
