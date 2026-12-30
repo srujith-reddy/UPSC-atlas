@@ -5628,5 +5628,592 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2015-gs3-13": [
+  {
+   "k": "data",
+   "h": "Gain: cost",
+   "t": "No need to buy and run costly servers.",
+   "s": [
+    [
+     "Drishti IAS: Cloud in India, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/cloud-ecosystem-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Gain: scale",
+   "t": "Space can grow on exam result day and shrink later.",
+   "s": [
+    [
+     "Drishti IAS: Cloud in India, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/cloud-ecosystem-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Gain: backup",
+   "t": "Data can be restored after a fire or crash.",
+   "s": [
+    [
+     "Drishti IAS: Cloud in India, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/cloud-ecosystem-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "scheme",
+   "h": "India’s model: MeghRaj",
+   "t": "The government cloud of 2014. About 2,330 departments use it.",
+   "s": [
+    [
+     "Drishti IAS: Cloud in India, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/cloud-ecosystem-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Risk: foreign law",
+   "t": "Data with a US company can fall under the US CLOUD Act.",
+   "s": [
+    [
+     "Drishti IAS: Cybersecurity, April 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-cybersecurity-imperative"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Risk: leak",
+   "t": "An open cloud database exposed over 28 crore provident fund records.",
+   "s": [
+    [
+     "Drishti IAS: Cybersecurity, October 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reforming-indias-cybersecurity-architecture"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "In-house servers",
+   "t": "Full control, but costly, slow to grow and hard to keep safe in small offices (our point).",
+   "s": [
+    [
+     "Drishti IAS: Cloud in India, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/cloud-ecosystem-in-india"
+    ]
+   ]
+  },
+  {
+   "k": "scheme",
+   "h": "Safety step",
+   "t": "MeitY had approved 30 cloud companies by September 2026.",
+   "s": [
+    [
+     "Drishti IAS: Cloud in India, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/cloud-ecosystem-in-india"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Sort data first",
+   "t": "Keep defence data in-house, citizen data in the government cloud and open data anywhere (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: Cloud in India, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/cloud-ecosystem-in-india"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "India-held keys",
+   "t": "Lock all government data with keys kept only by India (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: Cybersecurity, April 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-cybersecurity-imperative"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2015-gs3-20": [
+  {
+   "k": "data",
+   "h": "2013 policy: aim",
+   "t": "A safe cyber space, with a 24×7 system and protection for key systems.",
+   "s": [
+    [
+     "Drishti IAS: Mains 2016 GS 3 answers",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2016/general-studies-paper-3-2016"
+    ],
+    [
+     "Drishti IAS: Rising cyber frauds",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rising-cyber-frauds-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Good points",
+   "t": "It led to a national centre for vital systems and stronger CERT-In work (our reading).",
+   "s": [
+    [
+     "Drishti IAS: Cybersecurity, October 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reforming-indias-cybersecurity-architecture"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Weak point: no teeth",
+   "t": "It had no budget, deadline or penalty (our reading).",
+   "s": [
+    [
+     "Drishti IAS: Mains 2022 GS 3 answers",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-3"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Challenge: people",
+   "t": "India needs over 12 lakh experts and has about 3.8 lakh.",
+   "s": [
+    [
+     "Drishti IAS: Cybersecurity, April 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-cybersecurity-imperative"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Challenge: many agencies",
+   "t": "CERT-In, NCIIPC and I4C work apart.",
+   "s": [
+    [
+     "Drishti IAS: Cybersecurity, April 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-cybersecurity-imperative"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Challenge: old text",
+   "t": "It came before UPI, cloud and AI attacks (our point).",
+   "s": [
+    [
+     "Drishti IAS: Cybersecurity, April 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-cybersecurity-imperative"
+    ]
+   ]
+  },
+  {
+   "k": "practice",
+   "h": "A “Digital Armed Force”",
+   "t": "281 Cyber Commandos were trained by August 2026. The services also have a Defence Cyber Agency (standard text).",
+   "s": [
+    [
+     "Drishti IAS: Cybersecurity, October 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reforming-indias-cybersecurity-architecture"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Cyber reserve",
+   "t": "Let private experts serve some weeks a year, like the Territorial Army (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: Cybersecurity, October 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reforming-indias-cybersecurity-architecture"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Update every three years",
+   "t": "Review the policy on a fixed date with public targets (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: Cybersecurity, April 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-cybersecurity-imperative"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2015-gs3-17": [
+  {
+   "k": "data",
+   "h": "Section 3",
+   "t": "The Centre or the Governor can call an area “disturbed”.",
+   "s": [
+    [
+     "Drishti IAS: AFSPA, latest extension",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/armed-forces-special-powers-act-1958-1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Section 4",
+   "t": "Even junior officers may shoot to kill, and arrest or search without a warrant (section number is standard text).",
+   "s": [
+    [
+     "Drishti IAS: AFSPA in Nagaland",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/afspa-extended-in-nagaland-1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Section 6",
+   "t": "No case against soldiers without the Centre’s permission (section number is standard text).",
+   "s": [
+    [
+     "Drishti IAS: AFSPA in Nagaland",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/afspa-extended-in-nagaland-1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "judgement",
+   "h": "Naga People’s Movement case, 1997",
+   "t": "The Court upheld the law, but wanted a review every six months.",
+   "s": [
+    [
+     "Drishti IAS: AFSPA, latest extension",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/armed-forces-special-powers-act-1958-1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "committee",
+   "h": "Jeevan Reddy Committee, 2005",
+   "t": "Repeal it and put the needed parts in the UAPA.",
+   "s": [
+    [
+     "Drishti IAS: AFSPA, latest extension",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/armed-forces-special-powers-act-1958-1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "committee",
+   "h": "Santosh Hegde Commission, 2013",
+   "t": "Raised serious concern about fake encounters in Manipur.",
+   "s": [
+    [
+     "Drishti IAS: AFSPA, latest extension",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/armed-forces-special-powers-act-1958-1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Need: forces’ view",
+   "t": "Soldiers need legal cover where police cannot cope (our reading).",
+   "s": [
+    [
+     "Drishti IAS: AFSPA, latest extension",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/armed-forces-special-powers-act-1958-1"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Now",
+   "t": "Gone from Tripura (2015) and Meghalaya (2018), and cut in other States since 2022.",
+   "s": [
+    [
+     "Drishti IAS: AFSPA in Nagaland",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/afspa-extended-in-nagaland-1"
+    ],
+    [
+     "Drishti IAS: AFSPA, latest extension",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/armed-forces-special-powers-act-1958-1"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Time limit on permission",
+   "t": "If the Centre does not answer in 90 days, let the case go on (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: AFSPA, latest extension",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/armed-forces-special-powers-act-1958-1"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Complaint cell",
+   "t": "Open one in each district with a civilian judge (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: AFSPA in Nagaland",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/afspa-extended-in-nagaland-1"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2015-gs3-18": [
+  {
+   "k": "data",
+   "h": "ISIS",
+   "t": "A terror group from Iraq and Syria. It wanted one “caliphate” ruled by its harsh view of Islam (standard text).",
+   "s": [
+    [
+     "Drishti IAS: Policy on radicalisation",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/policy-solution-for-radicalisation"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "How it reaches India",
+   "t": "Online videos, chat groups and handlers abroad.",
+   "s": [
+    [
+     "Drishti IAS: Terror threats from social media",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/emerging-terror-threats-from-social-media"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "report",
+   "h": "UN report",
+   "t": "Named “significant numbers” of ISIS and al-Qaeda members in Kerala and Karnataka.",
+   "s": [
+    [
+     "Drishti IAS: Radicalisation in India",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/status-of-radicalisation-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Danger: lone attackers",
+   "t": "They have no group link, so they are hard to find.",
+   "s": [
+    [
+     "Drishti IAS: Terror threats from social media",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/emerging-terror-threats-from-social-media"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Danger: money",
+   "t": "The Gorakhnath attacker sent 6.69 lakh rupees to ISIS.",
+   "s": [
+    [
+     "Manorama Yearbook on the FATF report",
+     "https://www.manoramayearbook.in/current-affairs/world/2025/07/09/fatf-report-evolving-terrorist-financing-risks.html"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Danger: harmony",
+   "t": "One attack can set communities against each other (our point).",
+   "s": [
+    [
+     "Drishti IAS: Policy on radicalisation",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/policy-solution-for-radicalisation"
+    ]
+   ]
+  },
+  {
+   "k": "scheme",
+   "h": "Response",
+   "t": "A counter-radicalisation division in the Home Ministry since 2017.",
+   "s": [
+    [
+     "Drishti IAS: Policy on radicalisation",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/policy-solution-for-radicalisation"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "practice",
+   "h": "Maharashtra",
+   "t": "A plan with 50 social and economic steps for youth.",
+   "s": [
+    [
+     "Drishti IAS: Radicalisation in India",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/status-of-radicalisation-in-india"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Work with religious leaders",
+   "t": "Let respected clerics answer ISIS claims in local languages online (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: Policy on radicalisation",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/policy-solution-for-radicalisation"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Return and reform",
+   "t": "Counsel misled youth and follow them for two years (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: Radicalisation in India",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/status-of-radicalisation-in-india"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2015-gs3-19": [
+  {
+   "k": "data",
+   "h": "Malkangiri",
+   "t": "The Balimela reservoir cut off villages on three sides. Maoists used the area as a base.",
+   "s": [
+    [
+     "OneIndia: The cut-off area of Malkangiri",
+     "https://www.oneindia.com/india/how-maoist-hotbed-called-cut-off-area-in-odisha-got-back-on-the-map-3188789.html"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "What changed it",
+   "t": "A bridge around 2018 gave the first road. The area was renamed Swabhiman Anchal.",
+   "s": [
+    [
+     "OneIndia: The cut-off area of Malkangiri",
+     "https://www.oneindia.com/india/how-maoist-hotbed-called-cut-off-area-in-odisha-got-back-on-the-map-3188789.html"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Numbers",
+   "t": "332 Maoist incidents in the district from 2008 to 2020.",
+   "s": [
+    [
+     "OneIndia: The cut-off area of Malkangiri",
+     "https://www.oneindia.com/india/how-maoist-hotbed-called-cut-off-area-in-odisha-got-back-on-the-map-3188789.html"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Naxalbari",
+   "t": "The 1967 revolt was about land and sharecroppers (second part is standard text).",
+   "s": [
+    [
+     "Second ARC: Conflict resolution",
+     "https://www.drishtiias.com/summary-of-important-reports/capacity-building-for-conflict-resolution-2nd-arc"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "scheme",
+   "h": "Lesson from Bengal",
+   "t": "Later land reform and local councils cut support for the movement there (standard text).",
+   "s": [
+    [
+     "Second ARC: Conflict resolution",
+     "https://www.drishtiias.com/summary-of-important-reports/capacity-building-for-conflict-resolution-2nd-arc"
+    ]
+   ]
+  },
+  {
+   "k": "scheme",
+   "h": "Fair land law",
+   "t": "The 2013 law needs 70 to 80% consent for private and shared projects.",
+   "s": [
+    [
+     "Drishti IAS: Displacement and the 2013 law",
+     "https://www.drishtiias.com/mains-practice-question/question-8464"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "scheme",
+   "h": "Village consent",
+   "t": "PESA gives the village assembly a voice. Jharkhand made its rules only in January 2026.",
+   "s": [
+    [
+     "Drishti IAS: After Naxalism",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reimagining-indias-post-naxal-future"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "committee",
+   "h": "Xaxa Committee, 2014",
+   "t": "Give tribal people ownership of small forest produce.",
+   "s": [
+    [
+     "Drishti IAS: Change after Naxalism",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-post-lwe-transformation"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Move people once",
+   "t": "Ban a second displacement of the same family (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: Displacement and the 2013 law",
+     "https://www.drishtiias.com/mains-practice-question/question-8464"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Job before mine",
+   "t": "Train local youth two years before a plant opens (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: After Naxalism",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reimagining-indias-post-naxal-future"
+    ]
+   ]
+  }
  ]
 }
