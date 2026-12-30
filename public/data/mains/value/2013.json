@@ -5506,5 +5506,122 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2013-gs3-06": [
+  {
+   "k": "data",
+   "h": "Meaning",
+   "t": "Modern meat and poultry production, with clean plants and cold storage.",
+   "s": [
+    [
+     "Wikipedia: Pink Revolution in India",
+     "https://en.wikipedia.org/wiki/Pink_Revolution_in_India"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "For: protein",
+   "t": "Meat, eggs and milk give protein that cereal diets lack (our reading).",
+   "s": [
+    [
+     "Drishti IAS: India’s livestock sector",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-s-livestock-sector-1"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "For: earnings",
+   "t": "Buffalo meat exports were about 5.1 billion dollars in 2025-26. India is the third-largest exporter.",
+   "s": [
+    [
+     "Wikipedia: Pink Revolution in India",
+     "https://en.wikipedia.org/wiki/Pink_Revolution_in_India"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "For: rural work",
+   "t": "About 10% of rural workers are in livestock and linked work.",
+   "s": [
+    [
+     "Vajiram: Pink Revolution",
+     "https://vajiramandravi.com/current-affairs/pink-revolution/"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Critical: hygiene",
+   "t": "Clean slaughterhouses, cold storage and meat testing labs are too few.",
+   "s": [
+    [
+     "Vajiram: Pink Revolution",
+     "https://vajiramandravi.com/current-affairs/pink-revolution/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Critical: animal feed",
+   "t": "Fodder is short, so more animals mean more pressure on land.",
+   "s": [
+    [
+     "Drishti IAS: Livestock and feed, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-livestock-feed-crisis"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Critical: law and belief",
+   "t": "Export of cow beef is not allowed, and States have their own rules on slaughter.",
+   "s": [
+    [
+     "Wikipedia: Pink Revolution in India",
+     "https://en.wikipedia.org/wiki/Pink_Revolution_in_India"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "scheme",
+   "h": "Support",
+   "t": "100% foreign investment, and a plan to modernise slaughterhouses.",
+   "s": [
+    [
+     "Vajiram: Pink Revolution",
+     "https://vajiramandravi.com/current-affairs/pink-revolution/"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Poultry and eggs first",
+   "t": "They cost less, reach poor homes and use less feed than large animals (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: Livestock and feed, 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-livestock-feed-crisis"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Licensed city slaughterhouses",
+   "t": "Close open slaughter by giving small butchers paid slots in clean plants (our suggestion).",
+   "s": [
+    [
+     "Vajiram: Pink Revolution",
+     "https://vajiramandravi.com/current-affairs/pink-revolution/"
+    ]
+   ]
+  }
  ]
 }

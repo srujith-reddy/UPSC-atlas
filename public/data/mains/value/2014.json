@@ -4159,5 +4159,125 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2014-gs1-22": [
+  {
+   "k": "data",
+   "h": "Reason: old land system",
+   "t": "The zamindari past left weak rights for tillers, so few invested in land.",
+   "s": [
+    [
+     "GKToday: Green Revolution and the east",
+     "https://gktoday.in/green-revolution-bypassed-eastern-region-despite-fertile-soil-and-good-availability-of-water"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Reason: tiny plots",
+   "t": "Over 80% of holdings in the east are small or marginal. New inputs cost too much.",
+   "s": [
+    [
+     "GKToday: Green Revolution and the east",
+     "https://gktoday.in/green-revolution-bypassed-eastern-region-despite-fertile-soil-and-good-availability-of-water"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Reason: rice, not wheat",
+   "t": "The early success was in wheat. Rice responded late.",
+   "s": [
+    [
+     "GKToday: Green Revolution and the east",
+     "https://gktoday.in/green-revolution-bypassed-eastern-region-despite-fertile-soil-and-good-availability-of-water"
+    ],
+    [
+     "Drishti IAS: Green Revolution",
+     "https://www.drishtiias.com/to-the-points/paper3/green-revolution-1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Reason: poverty",
+   "t": "Many farmers in Bihar and Odisha grew food only for the home.",
+   "s": [
+    [
+     "GKToday: Green Revolution and the east",
+     "https://gktoday.in/green-revolution-bypassed-eastern-region-despite-fertile-soil-and-good-availability-of-water"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Reason: who gains",
+   "t": "The package suited farmers with over 10 hectares and money for inputs.",
+   "s": [
+    [
+     "Drishti IAS: Green Revolution",
+     "https://www.drishtiias.com/to-the-points/paper3/green-revolution-1"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Reach",
+   "t": "It covered only about 40% of the cropped area.",
+   "s": [
+    [
+     "Drishti IAS: Green Revolution",
+     "https://www.drishtiias.com/to-the-points/paper3/green-revolution-1"
+    ]
+   ]
+  },
+  {
+   "k": "scheme",
+   "h": "Correction: BGREI, 2010-11",
+   "t": "Bringing Green Revolution to Eastern India covers seven States and works on rice farming.",
+   "s": [
+    [
+     "Drishti IAS: Sustainable food security, Oct 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/ensuring-sustainable-food-security"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "What helps: land rights",
+   "t": "Operation Barga in West Bengal raised tenant registration from about 15% to over 65%.",
+   "s": [
+    [
+     "Banerjee, Gertler and Ghatak: study of Operation Barga",
+     "https://econ.lse.ac.uk/staff/mghatak/My%20Papers/JPE.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Buy grain in the east",
+   "t": "Open more MSP centres in Bihar and Odisha before harvest (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: Sustainable food security, Oct 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/ensuring-sustainable-food-security"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Solar pumps for shallow water",
+   "t": "Groundwater is close to the surface, so small shared pumps are enough (our suggestion).",
+   "s": [
+    [
+     "GKToday: Green Revolution and the east",
+     "https://gktoday.in/green-revolution-bypassed-eastern-region-despite-fertile-soil-and-good-availability-of-water"
+    ]
+   ]
+  }
  ]
 }

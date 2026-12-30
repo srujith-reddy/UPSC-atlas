@@ -2549,5 +2549,78 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2012-gs2-03g": [
+  {
+   "k": "data",
+   "h": "Meaning",
+   "t": "“Permanent agriculture”: a farm planned like a forest, where plants, animals, water and people support each other.",
+   "s": [
+    [
+     "Down To Earth: permaculture",
+     "https://www.downtoearth.org.in/environment/new-civilisation-primitive-wisdom-59125"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Origin",
+   "t": "Bill Mollison gave the idea in Australia in the 1970s. It has spread to about 140 countries.",
+   "s": [
+    [
+     "Down To Earth: permaculture",
+     "https://www.downtoearth.org.in/environment/new-civilisation-primitive-wisdom-59125"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Example: food forest",
+   "t": "Aranya farm in Telangana grows over 100 kinds of plants on 10 acres.",
+   "s": [
+    [
+     "Down To Earth: permaculture",
+     "https://www.downtoearth.org.in/environment/new-civilisation-primitive-wisdom-59125"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Example: rain harvesting",
+   "t": "Gaddam farm in Telangana saved rain and recharged four borewells.",
+   "s": [
+    [
+     "Down To Earth: permaculture",
+     "https://www.downtoearth.org.in/environment/new-civilisation-primitive-wisdom-59125"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Example: many crops together",
+   "t": "A farmer who mixed crops and used farm waste cut input cost by 20 to 25%.",
+   "s": [
+    [
+     "Down To Earth: permaculture",
+     "https://www.downtoearth.org.in/environment/new-civilisation-primitive-wisdom-59125"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Small land is enough",
+   "t": "Half a hectare can feed a family of four.",
+   "s": [
+    [
+     "Down To Earth: permaculture",
+     "https://www.downtoearth.org.in/environment/new-civilisation-primitive-wisdom-59125"
+    ]
+   ]
+  }
  ]
 }
