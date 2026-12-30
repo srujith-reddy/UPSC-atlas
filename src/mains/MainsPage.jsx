@@ -3,6 +3,7 @@ import { FRESH, getData } from '../getData.js'
 import { Link, useSearchParams } from 'react-router-dom'
 import { search, wordSet } from './search.js'
 import { hindiName, hindiText, nameOf, say, setLang, useHindi } from './lang.js'
+import VALUE_IDS from './valueIds.json'
 import './mains.css'
 
 // Mains: every GS question from 2011 to 2026, by syllabus tree (paper → syllabus pointer → micro-theme), by year
@@ -391,10 +392,64 @@ function QuestionList({ qs, data, numbered, hideMicro }) {
               {q.t && data.theme[q.t] && <span className="mq__chip">{nameOf(data.theme[q.t].name)}</span>}
               {(q.mt || []).filter((id) => id !== hideMicro).map((id) => <span key={id} className="mq__chip mq__chip--micro">{nameOf(data.microById[id]?.name)}</span>)}
             </p>
+            {HAS_VALUE.has(q.id) && <ValueAddition q={q} />}
           </div>
         </li>
       ))}
     </ol>
+  )
+}
+
+// Value addition: sourced points a student can add to an answer, by kind. Loaded a year at a time, when first opened.
+const HAS_VALUE = new Set(VALUE_IDS)
+const KINDS = [
+  ['committee', 'Committee recommendations', 'समितियों की सिफारिशें'],
+  ['data', 'Data', 'आंकड़े'],
+  ['judgement', 'Judgements', 'न्यायालय के निर्णय'],
+  ['case', 'Case studies and examples', 'केस स्टडी और उदाहरण'],
+  ['report', 'Reports and quotes', 'रिपोर्ट और उद्धरण'],
+  ['practice', 'Better practices', 'बेहतर कार्यप्रणालियां'],
+  ['scheme', 'Schemes, laws and rules', 'योजनाएं, कानून और नियम'],
+  ['way', 'Way forward', 'आगे की राह'],
+]
+
+function ValueAddition({ q }) {
+  const [open, setOpen] = useState(false)
+  const [points, setPoints] = useState(null)
+  const [error, setError] = useState(false)
+  const toggle = () => {
+    setOpen(!open)
+    if (open || points) return
+    setError(false)
+    getData(`/data/mains/value/${q.y}.json`, FRESH).then((d) => setPoints(d[q.id])).catch(() => setError(true))
+  }
+  return (
+    <>
+      <button type="button" className="va__btn" aria-expanded={open} onClick={toggle}>{open ? say('Hide value addition', 'वैल्यू एडिशन छिपाएं') : say('Value addition', 'वैल्यू एडिशन')}</button>
+      {open && error && <p className="auth__msg auth__msg--error" role="alert">{say('The points could not be loaded. Check your connection, then close and open this again.', 'बिंदु लोड नहीं हो सके। अपना इंटरनेट कनेक्शन जांचें, फिर इसे बंद करके दोबारा खोलें।')}</p>}
+      {open && points && (
+        <div className="va">
+          <p className="va__key"><b className="va__top">{say('Use first', 'पहले लिखें')}</b> {say('marks the strongest points, for when you have space for only a few.', 'सबसे मज़बूत बिंदु, जब जगह कम हो। बिंदु अभी अंग्रेज़ी में हैं।')}</p>
+          {KINDS.map(([k, english, hindi]) => {
+            const list = points.filter((p) => p.k === k)
+            return list.length > 0 && (
+              <section key={k} className={`va__kind va__kind--${k}`}>
+                <h4>{say(english, hindi)}</h4>
+                <ul lang="en">
+                  {list.map((p) => (
+                    <li key={p.h}>
+                      <b>{p.h}</b>{p.top && <span className="va__top">{say('Use first', 'पहले लिखें')}</span>}
+                      <p>{p.t}</p>
+                      <p className="va__src">{say('Source', 'स्रोत')}: {p.s.map(([name, url], i) => <span key={url + name}>{i > 0 && ' · '}<a href={url} target="_blank" rel="noopener noreferrer">{name}</a></span>)}</p>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )
+          })}
+        </div>
+      )}
+    </>
   )
 }
 
