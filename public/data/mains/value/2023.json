@@ -125,5 +125,143 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2023-gs2-14": [
+  {
+   "k": "data",
+   "h": "The gap",
+   "t": "Only 390 of 4,123 MLAs are women, or 9% (ADR, March 2026).",
+   "s": [
+    [
+     "ADR report, 8 March 2026",
+     "https://adrindia.org/sites/default/files/Womens_Political_Participation_and_Representation_in_India_2026_Eng.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "By State",
+   "t": "Chhattisgarh has the highest share, 21%. Himachal Pradesh has only 1%.",
+   "s": [
+    [
+     "ADR report, 8 March 2026",
+     "https://adrindia.org/sites/default/files/Womens_Political_Participation_and_Representation_in_India_2026_Eng.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "committee",
+   "h": "“Towards Equality”, 1974",
+   "t": "The Committee on the Status of Women did not back seats in legislatures. Vina Mazumdar and others wrote a dissent asking for them.",
+   "s": [
+    [
+     "CWDS paper by Vina Mazumdar",
+     "https://www.cwds.ac.in/wp-content/uploads/2024/11/PoliticalIdeology.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Local bodies first",
+   "t": "Women’s groups rejected nomination in the 1988 draft plan and asked for election. One-third reservation in local bodies followed in 1992-93.",
+   "s": [
+    [
+     "CWDS paper by Vina Mazumdar",
+     "https://www.cwds.ac.in/wp-content/uploads/2024/11/PoliticalIdeology.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "The demand of 1996",
+   "t": "AIDWA, AIWC, CWDS, NFIW, YWCA and others jointly asked for one-third of seats in Parliament and Assemblies. The 81st Amendment Bill followed.",
+   "s": [
+    [
+     "CWDS paper by Vina Mazumdar",
+     "https://www.cwds.ac.in/wp-content/uploads/2024/11/PoliticalIdeology.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "committee",
+   "h": "Geeta Mukherjee Committee, 1996",
+   "t": "Reserve “as nearly as may be, one-third” of seats, for 15 years.",
+   "s": [
+    [
+     "Joint Committee report, December 1996",
+     "https://PRSINDIA.org/files/bills_acts/bills_parliament/1996/Joint_Committee_Report_Constitution_(81st_Amendment)_Bill_1996.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "case",
+   "h": "Evidence as a tool: ADR",
+   "t": "Its reports on candidates show how few women get tickets. In the 2024 Lok Sabha election, women were only 9.6% of candidates.",
+   "s": [
+    [
+     "ADR report, 8 March 2026",
+     "https://adrindia.org/sites/default/files/Womens_Political_Participation_and_Representation_in_India_2026_Eng.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Why it is meaningful",
+   "t": "In West Bengal villages with reserved women heads, 24 drinking water works were built or repaired on average, against 15 elsewhere.",
+   "s": [
+    [
+     "Chattopadhyay and Duflo, Econometrica 2004",
+     "https://users.nber.org/~rdehejia/!@$devo/Lecture%2009%20Gender/supplemental/Chattopadhyay%20Duflo_Women.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "scheme",
+   "h": "Where the law stands",
+   "t": "Women’s reservation is now law, but it needs a fresh delimitation before any election can use it.",
+   "s": [
+    [
+     "PIB backgrounder, 12 Dec 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2348833&reg=48&lang=2"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Tickets by law",
+   "t": "Require parties to give one-third of tickets to women, as ADR suggests.",
+   "s": [
+    [
+     "ADR report, 8 March 2026",
+     "https://adrindia.org/sites/default/files/Womens_Political_Participation_and_Representation_in_India_2026_Eng.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Train and fund women candidates",
+   "t": "Civil society can run training and mentoring, with public funds for first-time women candidates.",
+   "s": [
+    [
+     "ADR report, 8 March 2026",
+     "https://adrindia.org/sites/default/files/Womens_Political_Participation_and_Representation_in_India_2026_Eng.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "A ladder from the panchayat",
+   "t": "Use the 14.5 lakh women in panchayats as the first pool of candidates for Assemblies.",
+   "s": [
+    [
+     "PIB, women in Panchayats",
+     "https://pib.gov.in/PressReleasePage.aspx?PRID=2112762"
+    ]
+   ]
+  }
  ]
 }

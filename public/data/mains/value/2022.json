@@ -300,5 +300,147 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2022-gs2-17": [
+  {
+   "k": "report",
+   "h": "World Bank, “Localizing Development”, 2013",
+   "t": "A review of its own projects found that participation helps access to basic services. There is far less proof that it builds lasting local institutions.",
+   "s": [
+    [
+     "World Bank, Localizing Development",
+     "https://openknowledge.worldbank.org/entities/publication/7ec97d6d-602c-5525-858a-0bfc6cafff7f"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "How donors weaken it",
+   "t": "In a Jamaican case in that review, decisions were taken by the better educated and better connected, not by the whole community.",
+   "s": [
+    [
+     "World Bank, Localizing Development",
+     "https://openknowledge.worldbank.org/entities/publication/7ec97d6d-602c-5525-858a-0bfc6cafff7f"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Donor priorities",
+   "t": "In 2014, 46% of aid contracts studied went to firms in the donor’s own country. Local people had little say.",
+   "s": [
+    [
+     "Eurodad on tied aid",
+     "https://assets.nationbuilder.com/eurodad/pages/241/attachments/original/1762159808/01_Unravelling_Tied_Aid.pdf?1762159808="
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Donors do not always weaken it: polio",
+   "t": "USAID funded the CORE group from 1999, but local women and community workers did the work.",
+   "s": [
+    [
+     "CORE Group Polio Project study",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC6776101"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Home-grown participation: Kerala",
+   "t": "Under the People’s Plan, local bodies get a large share of the State’s plan funds, and Gram Sabhas help decide its use.",
+   "s": [
+    [
+     "SDG16 Plus on Kerala",
+     "https://www.sdg16.plus/policies/participatory-development-plan-kerala-india/"
+    ],
+    [
+     "European Democracy Hub on Gram Sabhas",
+     "https://europeandemocracyhub.epd.eu/case-study-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Home-grown participation: Kudumbashree",
+   "t": "Its members helped to find 64,006 extremely poor families in Kerala. Local bodies then made a plan for each family.",
+   "s": [
+    [
+     "ThePrint on Kerala’s poverty drive",
+     "https://theprint.in/politics/set-to-declare-itself-extreme-poverty-free-by-1-nov-how-kerala-ensured-no-family-is-left-behind/2769481/"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Limits of participation itself",
+   "t": "A survey of 537 villages in four southern States found that Gram Sabhas met regularly only in Kerala.",
+   "s": [
+    [
+     "European Democracy Hub on Gram Sabhas",
+     "https://europeandemocracyhub.epd.eu/case-study-india"
+    ]
+   ]
+  },
+  {
+   "k": "judgement",
+   "h": "Noel Harper, 2022",
+   "t": "The Supreme Court said foreign contribution should be kept “at the minimum level” and asked NGOs to look to Indian donors.",
+   "s": [
+    [
+     "Supreme Court Observer on the FCRA case",
+     "https://www.scobserver.in/journal/fcra-judgment-assessing-the-impact-on-ngos-noel-harper/"
+    ]
+   ]
+  },
+  {
+   "k": "committee",
+   "h": "Second ARC, 9th report",
+   "t": "Government should act as a facilitator of self-help groups, not as their owner.",
+   "s": [
+    [
+     "Decisions on the Second ARC’s 9th report",
+     "https://darpg.gov.in/sites/default/files/decision9.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Gram Sabha approval first",
+   "t": "Put every donor project in a village before the Gram Sabha, with its budget.",
+   "s": [
+    [
+     "European Democracy Hub on Gram Sabhas",
+     "https://europeandemocracyhub.epd.eu/case-study-india"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Social audit of donor projects",
+   "t": "Extend Meghalaya-type social audits to schemes run with foreign funds.",
+   "s": [
+    [
+     "Ideas for India on Meghalaya",
+     "https://www.ideasforindia.in/topics/governance/institutionalising-social-audits-lessons-from-meghalaya"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Local staff, longer time",
+   "t": "Give longer grants with local staff, because groups take years to become independent.",
+   "s": [
+    [
+     "World Bank, Localizing Development",
+     "https://openknowledge.worldbank.org/entities/publication/7ec97d6d-602c-5525-858a-0bfc6cafff7f"
+    ]
+   ]
+  }
  ]
 }

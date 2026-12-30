@@ -271,5 +271,174 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2020-gs2-17": [
+  {
+   "k": "data",
+   "h": "Income security",
+   "t": "Income rose by 19% and savings by 28% in SHG areas, in a 3ie study of 27,000 people in nine States.",
+   "s": [
+    [
+     "PIB on the 3ie study",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2146872&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Freedom from moneylenders",
+   "t": "The share of informal loans fell by 20% in the same study.",
+   "s": [
+    [
+     "PIB on the 3ie study",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2146872&reg=48&lang=2"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Asset creation: savings",
+   "t": "Groups hold ₹79,669 crore in banks, and 16.95 crore households are covered (March 2026).",
+   "s": [
+    [
+     "Sa-Dhan Bharat Microfinance Report 2026",
+     "https://www.sa-dhan.net/BMR/2026/5.php"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Asset creation: enterprise",
+   "t": "3.74 lakh village enterprises have been supported under SVEP.",
+   "s": [
+    [
+     "PIB on the 3ie study",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2146872&reg=48&lang=2"
+    ]
+   ]
+  },
+  {
+   "k": "scheme",
+   "h": "Lakhpati Didi",
+   "t": "3.46 crore women have crossed ₹1 lakh a year in income, says the government (August 2026).",
+   "s": [
+    [
+     "NABARD data, 2025-26, as reported",
+     "https://battleias.com/self-help-groups-upsc/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Empowerment",
+   "t": "A review of studies found gains in economic power, mobility and political voice, but no clear gain in self-confidence scores.",
+   "s": [
+    [
+     "3ie review of SHG programmes",
+     "https://www.3ieimpact.org/sites/default/files/2019-09/SRS11-SHGs-report.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Weak dose: many without credit",
+   "t": "About 42.8% of groups with savings had no bank loan outstanding.",
+   "s": [
+    [
+     "Sa-Dhan Bharat Microfinance Report 2026",
+     "https://www.sa-dhan.net/BMR/2026/5.php"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Weak dose: use of loans",
+   "t": "Many loans still go to consumption, and links with markets are weak.",
+   "s": [
+    [
+     "NABARD data, 2025-26, as reported",
+     "https://battleias.com/self-help-groups-upsc/"
+    ]
+   ]
+  },
+  {
+   "k": "case",
+   "h": "Side effects: Andhra Pradesh, 2010",
+   "t": "Families had nine loans each on average at the peak. The vaccine turned into over-debt when private lenders rushed in.",
+   "s": [
+    [
+     "BharatNotes on microfinance",
+     "https://bharatnotes.com/subjects/economy/indian-economy/micro-finance-shgs-financial-inclusion/"
+    ]
+   ]
+  },
+  {
+   "k": "committee",
+   "h": "Radhakrishna Committee, 2009",
+   "t": "It found the older scheme, SGSY, weak and helped to design the National Rural Livelihoods Mission.",
+   "s": [
+    [
+     "NABARD data, 2025-26, as reported",
+     "https://battleias.com/self-help-groups-upsc/"
+    ]
+   ]
+  },
+  {
+   "k": "committee",
+   "h": "Malegam Committee, 2011",
+   "t": "Income limits for borrowers, a cap on interest and no more than two lenders for one person.",
+   "s": [
+    [
+     "BharatNotes on microfinance",
+     "https://bharatnotes.com/subjects/economy/indian-economy/micro-finance-shgs-financial-inclusion/"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Loans linked to livelihoods",
+   "t": "Give larger second and third loans only with a business plan, training and a buyer.",
+   "s": [
+    [
+     "NABARD data, 2025-26, as reported",
+     "https://battleias.com/self-help-groups-upsc/"
+    ],
+    [
+     "3ie review of SHG programmes",
+     "https://www.3ieimpact.org/sites/default/files/2019-09/SRS11-SHGs-report.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Reach the unlinked groups",
+   "t": "Give bank sakhis a target for the 42.8% of groups without a loan, starting in eastern States.",
+   "s": [
+    [
+     "Sa-Dhan Bharat Microfinance Report 2026",
+     "https://www.sa-dhan.net/BMR/2026/5.php"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "One view of debt",
+   "t": "Report SHG and microfinance loans of each member to credit bureaus, to stop over-lending.",
+   "s": [
+    [
+     "BharatNotes on microfinance",
+     "https://bharatnotes.com/subjects/economy/indian-economy/micro-finance-shgs-financial-inclusion/"
+    ],
+    [
+     "Sa-Dhan Bharat Microfinance Report 2026",
+     "https://www.sa-dhan.net/BMR/2026/5.php"
+    ]
+   ]
+  }
  ]
 }
