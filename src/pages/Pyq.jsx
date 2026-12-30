@@ -887,7 +887,7 @@ export function QuestionCard({ q, paper, passages, chosen, onAnswer, big, testMo
       {inHi?.translated && <p className="qcard__nohi qcard__trans" lang="hi">अनुवाद: यह हिंदी पाठ हमारा अनुवाद है, UPSC के मूल हिंदी प्रश्न-पत्र का नहीं।</p>}
       <QuestionStem text={inHi?.stem ?? q.stem} lang={inHi ? 'hi' : undefined} />
       {(inHi?.table ?? q.table) && <QuestionTable table={inHi?.table ?? q.table} />}
-      {q.img && <img className="qcard__img" src={`/data/pyq/${q.img}`} alt={`Figure for ${q.year} question ${q.num}`} loading="lazy" />}
+      {(inHi?.img ?? q.img) && <img className="qcard__img" src={`/data/pyq/${inHi?.img ?? q.img}`} alt={`Figure for ${q.year} question ${q.num}`} loading="lazy" />}
       <ol className="qcard__opts" lang={inHi ? 'hi' : undefined}>
         {q.options.map((o, i) => {
           const L = LETTERS[i]
