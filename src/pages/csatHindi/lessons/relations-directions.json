@@ -230,5 +230,8 @@
  "Add the turn. 225 is half way between South (180) and West (270).": "मोड़ जोड़ें। 225, दक्षिण (180) और पश्चिम (270) के ठीक बीच में है।",
  "C is the father of both, so he is on the line above them. A and B are on one line.": "C दोनों का पिता है, इसलिए वह उनसे ऊपर वाली पंक्ति में है। A और B एक ही पंक्ति में हैं।",
  "A square is a man and a circle is a woman. We don’t know about B, so B is dotted.": "वर्ग यानी पुरुष और गोला यानी स्त्री। B के बारे में पता नहीं, इसलिए B बिंदुओं से बना है।",
- "P is Q’s mother, so she is above Q. R is her husband, so he is next to her. That makes him Q’s father.": "P, Q की माता है, इसलिए वह Q से ऊपर है। R उसका पति है, इसलिए वह उसके बगल में है। इससे वह Q का पिता हुआ।"
+ "P is Q’s mother, so she is above Q. R is her husband, so he is next to her. That makes him Q’s father.": "P, Q की माता है, इसलिए वह Q से ऊपर है। R उसका पति है, इसलिए वह उसके बगल में है। इससे वह Q का पिता हुआ।",
+ "Q is male (husband). So “father”, not “mother”.": "Q पुरुष है (पति)। इसलिए “पिता”, “माता” नहीं।",
+ "Adding all distances (61) is a trap option.": "सभी दूरियाँ जोड़ देना (61) जाल वाला विकल्प है।",
+ "You don’t need coordinates: just the right angle.": "निर्देशांकों की ज़रूरत नहीं: बस समकोण देखें।"
 }

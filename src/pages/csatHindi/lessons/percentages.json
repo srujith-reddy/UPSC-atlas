@@ -225,5 +225,7 @@
  "Take B as 100, because the “25% more” is measured on B.": "B को 100 मानें, क्योंकि “25% ज़्यादा” B के आधार पर नापा गया है।",
  "Now the question measures on A, so divide the difference of 25 by A.": "अब प्रश्न A के आधार पर नापता है, इसलिए 25 के अंतर को A से भाग दें।",
  "A loss of 10% means that he got back only 90% of the cost.": "10% हानि का मतलब है कि उसे लागत का केवल 90% वापस मिला।",
- "Divide by 0.9 to go from 90% to the whole.": "90% से पूरे पर जाने के लिए 0.9 से भाग दें।"
+ "Divide by 0.9 to go from 90% to the whole.": "90% से पूरे पर जाने के लिए 0.9 से भाग दें।",
+ "It is never “no profit, no loss”: the loss is on a bigger cost than the profit.": "ऐसे में “न लाभ, न हानि” कभी नहीं होता: हानि जिस क्रय मूल्य पर होती है वह लाभ वाले से बड़ा होता है।",
+ "Averaging 40% and 30% to get 35% is the trap: there are more women than men.": "40% और 30% का औसत लेकर 35% कहना जाल है: महिलाएँ पुरुषों से ज़्यादा हैं।"
 }

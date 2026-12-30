@@ -1,6 +1,6 @@
 // Checks the Hindi of the CSAT guide against its English: node scripts/check_csat_guide_hindi.mjs
 // Errors: English text without Hindi, Hindi whose English no longer exists, numbers or marks that are lost.
-import { readFileSync, readdirSync } from 'fs'
+import { existsSync, readFileSync, readdirSync } from 'fs'
 import { SECTIONS, METHODS } from '../src/pages/csatMethods.js'
 import { FACTS } from '../src/pages/csatFacts.js'
 import { mapText } from '../src/pages/csatHindi/text.js'
@@ -13,6 +13,8 @@ const count = (s, part) => s.split(part).length
 // the number is a word in the Hindi
 const WORDED = new Set(['All 4 results of two coins.', 'In 3D (a corner of a room): distance² = x² + y² + z².'])
 const errors = []
+const SOLVED = new URL('../src/pages/csatSolved/hi/', import.meta.url), solved = {}
+if (existsSync(SOLVED)) for (const f of readdirSync(SOLVED).filter((n) => /^20\d\d\.js$/.test(n))) Object.assign(solved, (await import(new URL(f, SOLVED))).default)
 let total = 0
 
 function check(name, dict, parts, { extra = false } = {}) {
@@ -42,8 +44,13 @@ check('facts', read('facts.json'), [FACTS])
 for (const id of readdirSync(new URL(LESSONS + 'detail/', import.meta.url)).map((f) => f.replace('.js', ''))) {
   const lesson = structuredClone((await import(`${LESSONS}${id}.js`)).default), detail = structuredClone((await import(`${LESSONS}detail/${id}.js`)).default)
   for (const q of lesson.ladder) delete q.steps
-  if (!READING.includes(id)) { delete lesson.ladder; delete detail.why }
-  check(id, read(`lessons/${id}.json`), [lesson, detail])
+  const dict = read(`lessons/${id}.json`)
+  if (!READING.includes(id)) {
+    // a Hindi sheet may leave out the check line; the page then shows the lesson's own
+    lesson.ladder = lesson.ladder.filter((q) => Object.hasOwn(dict, q.check) || (solved[q.id.slice(5)] && !solved[q.id.slice(5)].check)).map((q) => q.check)
+    delete detail.why
+  }
+  check(id, dict, [lesson, detail])
 }
 
 for (const e of errors) console.log(e)

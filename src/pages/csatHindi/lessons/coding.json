@@ -168,5 +168,8 @@
  "Write the code under the word. Every letter has moved one step forward.": "कोड को शब्द के नीचे लिखें। हर अक्षर एक कदम आगे बढ़ा है।",
  "So move each letter of CAT one step forward.": "इसलिए CAT के हर अक्षर को एक कदम आगे बढ़ाएँ।",
  "Mark what this sentence shares with the other: the digit 3 and the word “boy”.": "इस वाक्य में दूसरे से जो साझा है उस पर निशान लगाएँ: अंक 3 और शब्द “लड़का”।",
- "The same two are shared here. So they belong together.": "यहाँ भी वही दो साझा हैं। इसलिए वे एक-दूसरे के हैं।"
+ "The same two are shared here. So they belong together.": "यहाँ भी वही दो साझा हैं। इसलिए वे एक-दूसरे के हैं।",
+ "Only H, A, M are needed. Don’t decode letters you don’t use.": "केवल H, A, M चाहिए। जो अक्षर काम नहीं आते उनके कूट न निकालें।",
+ "The third sentence (“589”) isn’t needed.": "तीसरे वाक्य (“589”) की ज़रूरत नहीं है।",
+ "Backwards past A wraps to Z: B − 4 → X.": "A से पीछे जाने पर फिर Z से गिनते हैं: B − 4 → X."
 }

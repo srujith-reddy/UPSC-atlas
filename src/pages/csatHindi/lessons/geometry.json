@@ -203,5 +203,10 @@
  "5-12-13: 13 m.": "5-12-13: 13 मी।",
  "13 m": "13 मी",
  "1 m³ = 1000 L": "1 m³ = 1000 लीटर",
- "12 m": "12 मी"
+ "12 m": "12 मी",
+ "17 (adding) and 7 (subtracting) are traps. A straight line between B and C is the hypotenuse.": "17 (जोड़ने पर) और 7 (घटाने पर) जाल हैं। B और C के बीच की सीधी रेखा कर्ण है।",
+ "The answer is the whole tree, not the broken piece.": "उत्तर पूरे पेड़ की ऊँचाई है, केवल टूटे हुए हिस्से की लंबाई नहीं।",
+ "“Will not exceed” asks for the maximum.": "“से अधिक नहीं होगा” का मतलब है कि सबसे बड़ा मान पूछा गया है।",
+ "0.4 is the trap: it compares radii, not areas.": "0.4 जाल है: वह त्रिज्याओं की तुलना है, क्षेत्रफलों की नहीं।",
+ "With π = 22/7, the 7 cancels neatly. Use 22/7 whenever a 7 appears.": "π = 22/7 लेने पर 7 आसानी से कट जाता है। जहाँ भी 7 दिखे, 22/7 लें।"
 }

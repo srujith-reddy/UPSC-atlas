@@ -283,5 +283,7 @@
  "Count the letters, and see which of them come twice.": "अक्षर गिनें, और देखें कि कौन-से दो बार आते हैं।",
  "4 letters can stand in 4! ways. But changing the two O’s gives the same word, so divide by 2!.": "4 अक्षर 4! तरीकों से लग सकते हैं। पर दोनों O आपस में बदलने पर शब्द वही रहता है, इसलिए 2! से भाग दें।",
  "Count all the balls that could come out.": "जो भी गेंदें निकल सकती हैं, सबको गिनें।",
- "Count the ones that we want. Chance is wanted ÷ all.": "जो चाहिए उन्हें गिनें। प्रायिकता = मनचाही ÷ कुल।"
+ "Count the ones that we want. Chance is wanted ÷ all.": "जो चाहिए उन्हें गिनें। प्रायिकता = मनचाही ÷ कुल।",
+ "Turn percentages into counts first; it is easier than multiplying percentages.": "पहले प्रतिशत को संख्या में बदलें; यह प्रतिशतों को आपस में गुणा करने से आसान है।",
+ "Filling Task-1 first is messier (it depends on whether you used R or S). Always fill the most limited slot first.": "पहले काम-1 भरने पर उलझन बढ़ती है (बात इस पर टिकती है कि R लिया या S)। जिस जगह के लिए सबसे कम विकल्प हों, उसे हमेशा पहले भरें।"
 }

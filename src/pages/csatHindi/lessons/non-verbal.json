@@ -177,5 +177,7 @@
  "Write 8 as three equal factors.": "8 को तीन बराबर गुणनखंडों में लिखें।",
  "One cut makes two parts.": "एक कटाई से दो हिस्से बनते हैं।",
  "Write all six faces. Cross out A and the four that it touches.": "छहों फलक लिखें। A को और जिन चार को वह छूता है उन्हें काट दें।",
- "Faces that touch share an edge, so they can’t be on opposite sides. Only F is left.": "जो फलक छूते हैं उनका एक किनारा साझा होता है, इसलिए वे सामने-सामने नहीं हो सकते। केवल F बचता है।"
+ "Faces that touch share an edge, so they can’t be on opposite sides. Only F is left.": "जो फलक छूते हैं उनका एक किनारा साझा होता है, इसलिए वे सामने-सामने नहीं हो सकते। केवल F बचता है।",
+ "Find which edge two colours share by the dimension they have in common.": "दो रंग किस किनारे पर मिलते हैं, यह उस माप से पता चलता है जो उनके दोनों फलकों में साझा है।",
+ "Three pairs: Y–V, B–I, O–G.": "तीन जोड़े: Y–V, B–I, O–G."
 }
