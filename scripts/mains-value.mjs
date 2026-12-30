@@ -1,5 +1,6 @@
 // Checks the value addition points in public/data/mains/value/<year>.json and lists the questions that have them
 // in src/mains/valueIds.json. Run after editing the points: node scripts/mains-value.mjs
+// GS 4 has none, by choice.
 // A point is { k: kind, h: heading, t: text, s: [[source name, https link], …], top?: 1 (use this one first) }.
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs'
 
@@ -11,6 +12,7 @@ const wrong = []
 for (const file of readdirSync(DIR).sort()) {
   for (const [id, points] of Object.entries(JSON.parse(readFileSync(`${DIR}/${file}`, 'utf8')))) {
     if (`${known.get(id)}.json` !== file) wrong.push(`${file}: ${id} is not a question of this year`)
+    if (/-gs4-/.test(id) && +file.slice(0, 4) > 2012) wrong.push(`${id}: GS 4 has no value addition`)
     if (!points.length) wrong.push(`${id}: no points`)
     for (const p of points) {
       if (!KINDS.includes(p.k)) wrong.push(`${id}: unknown kind ${p.k}`)
