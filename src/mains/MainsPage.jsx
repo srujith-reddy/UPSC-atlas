@@ -412,6 +412,8 @@ const KINDS = [
   ['scheme', 'Schemes, laws and rules', 'योजनाएं, कानून और नियम'],
   ['way', 'Way forward', 'आगे की राह'],
 ]
+// what each way forward must say
+const WAY = [['who', 'Who', 'कौन'], ['how', 'How', 'कैसे'], ['by', 'By when', 'कब तक'], ['model', 'Based on', 'आधार']]
 
 function ValueAddition({ q }) {
   const [open, setOpen] = useState(false)
@@ -439,7 +441,8 @@ function ValueAddition({ q }) {
                   {list.map((p) => (
                     <li key={p.h}>
                       <b>{p.h}</b>{p.top && <span className="va__top">{say('Use first', 'पहले लिखें')}</span>}
-                      <p>{p.t}</p>
+                      {p.t && <p>{p.t}</p>}
+                      {p.k === 'way' && <dl className="va__way">{WAY.map(([f, en, hiText]) => <div key={f}><dt>{say(en, hiText)}</dt><dd>{p[f]}</dd></div>)}</dl>}
                       <p className="va__src">{say('Source', 'स्रोत')}: {p.s.map(([name, url], i) => <span key={url + name}>{i > 0 && ' · '}<a href={url} target="_blank" rel="noopener noreferrer">{name}</a></span>)}</p>
                     </li>
                   ))}

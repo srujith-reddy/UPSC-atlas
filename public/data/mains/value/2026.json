@@ -153,24 +153,56 @@
   },
   {
    "k": "way",
-   "h": "Make access a condition, not a request",
-   "t": "Issue the binding accessibility norms within the Supreme Court’s deadline. Then refuse a completion certificate to any new public building that fails them, as Section 44 of the RPwD Act allows.",
+   "h": "Issue the binding accessibility rules, then refuse certificates",
+   "who": "Ministry of Social Justice (the rules); municipal bodies (building approvals)",
+   "how": "Notify non-negotiable standards under Section 40 of the RPwD Act. Under Section 44, refuse the completion certificate to any building that fails them.",
+   "by": "January 2027, the Supreme Court’s six-month deadline. After notification, old public buildings get five years (Section 45) and service providers two (Section 46).",
+   "model": "US Access Board: an independent body that writes accessibility standards. Most of its 13 public members must be persons with disabilities.",
    "s": [
     [
-     "Supreme Court judgment, 8 Nov 2024",
-     "https://api.sci.gov.in/supremecourt/2005/9321/9321_2005_1_1503_56986_Judgement_08-Nov-2024.pdf"
+     "RPwD Act, 2016",
+     "https://mphc.gov.in/PDF/web_pdf/JJC/LAW%20&%20POLICY/ACT%20&%20RULES/Other%20Child%20related%20Legislations/The%20Rights%20of%20Persons%20with%20Disabilities%20Act,%202016.pdf"
     ],
     [
      "Disability Rights Through Courts, 2026",
      "https://www.disabilityrightsindia.com/2026/08/supreme-court-directs-independent-state-commissioners-for-persons-with-disabilities.html"
+    ],
+    [
+     "US Access Board",
+     "https://www.access-board.gov/about/"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Appoint full-time Disability Commissioners",
-   "t": "In July 2026 the Supreme Court told ten States and UTs to fill the post and barred giving it as an additional charge. This is the office people complain to under the Act.",
+   "h": "Count all 21 disabilities",
+   "who": "Registrar General of India, with the disability department",
+   "how": "Census 2027 uses nine broad categories. Give enumerators a guide that places each of the 21 legal disabilities in them, then match the results with the disability ID (UDID) to find those left out.",
+   "by": "Before the main population count in February 2027",
+   "model": "Parliamentary Committee on Social Justice, 26th report (December 2026): use the Census, ASHA workers and UDID together.",
    "s": [
+    [
+     "Odisha Today, 20 Aug 2026",
+     "https://odishatoday.com/2026/08/20/disability-rights-groups-raise-concern-over-census-enumeration-framework-india-news/"
+    ],
+    [
+     "Kashmir Vision, 29 Dec 2026",
+     "https://kashmirvision.in/2026/12/29/parl-panel-seeks-fresh-national-disability-database/"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Give the State Commissioner real use",
+   "who": "State governments and State Commissioners for Persons with Disabilities",
+   "how": "Appoint full-time Commissioners (Section 79). Publish each recommendation with the department’s reply, which Section 81 already requires. Do the social audit of schemes under Section 48.",
+   "by": "Reply within three months of each recommendation (Section 81)",
+   "model": "Rajive Raturi order, July 2026: no Commissioner may hold the post as an additional charge.",
+   "s": [
+    [
+     "RPwD Act, 2016",
+     "https://mphc.gov.in/PDF/web_pdf/JJC/LAW%20&%20POLICY/ACT%20&%20RULES/Other%20Child%20related%20Legislations/The%20Rights%20of%20Persons%20with%20Disabilities%20Act,%202016.pdf"
+    ],
     [
      "Disability Rights Through Courts, 2026",
      "https://www.disabilityrightsindia.com/2026/08/supreme-court-directs-independent-state-commissioners-for-persons-with-disabilities.html"
@@ -321,23 +353,47 @@
   },
   {
    "k": "way",
-   "h": "Amend paragraph 6 of the Tenth Schedule",
-   "t": "Move defection cases to a permanent tribunal, or to the President or Governor on the Election Commission’s advice. Write the three-month limit into the law.",
+   "h": "Take defection cases away from the Speaker",
+   "who": "Parliament",
+   "how": "Amend paragraph 6 of the Tenth Schedule: the President (for MPs) or the Governor (for MLAs) decides, bound by the Election Commission’s opinion.",
+   "by": "Write a three-month limit into the Schedule, as Keisham (2020) held",
+   "model": "Law Commission 255th report (2015). Pakistan’s Article 63A goes further: its Election Commission must decide within 30 days.",
    "s": [
+    [
+     "Law Commission 255th report, recommendation",
+     "https://www.advocatekhoj.com/library/lawreports/electoralreforms/61.php"
+    ],
     [
      "Supreme Court judgment, 21 Jan 2020",
      "https://api.sci.gov.in/supremecourt/2019/27562/27562_2019_4_1501_19772_Judgement_21-Jan-2020.pdf"
     ],
     [
-     "Law Commission 255th report, history of proposals",
-     "https://www.advocatekhoj.com/library/lawreports/electoralreforms/60.php"
+     "The News, on Article 63A",
+     "https://thenews.com.pk/print/937426-invocation-of-floor-crossing-clause-ecp-real-decider-if-an-mp-defects-in-no-trust-resolution-vote"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Make the Speaker’s exit from the party normal",
-   "t": "Paragraph 5 of the Tenth Schedule already lets a Speaker leave the party without being disqualified. Pair it with an all-party convention not to contest the Speaker’s seat, as in the UK.",
+   "h": "Cut the number of cases",
+   "who": "Parliament",
+   "how": "Amend paragraph 2(1)(b) so that defying the whip costs the seat only in confidence and no-confidence motions, money bills and the motion of thanks.",
+   "by": "In the same amendment",
+   "model": "Dinesh Goswami Committee, 1990",
+   "s": [
+    [
+     "PRS note on the anti-defection law",
+     "https://PRSINDIA.org/files/parliament/discussion_papers/The_Anti-Defection_Law.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Free the Speaker from the party",
+   "who": "All parties, through a resolution of the All India Presiding Officers’ Conference",
+   "how": "The Speaker resigns from the party on election, which paragraph 5 of the Tenth Schedule already protects. In return, parties do not contest the Speaker’s seat.",
+   "by": "From the election of the next Speaker",
+   "model": "UK “Speaker seeking re-election”. In India, N. Sanjiva Reddy resigned from his party in 1967.",
    "s": [
     [
      "The Federal, 2026",
@@ -351,16 +407,19 @@
   },
   {
    "k": "way",
-   "h": "Set a deadline for electing the Deputy Speaker",
-   "t": "Replace “as soon as may be” in Article 93 with a fixed number of days, so a neutral chair is available when the Speaker’s own conduct is debated.",
+   "h": "Elect the Deputy Speaker on time",
+   "who": "Parliament and the Lok Sabha",
+   "how": "Replace “as soon as may be” in Article 93 with a fixed limit, and by convention offer the post to the Opposition.",
+   "by": "For example, within 60 days of electing the Speaker (our suggestion)",
+   "model": "UK House of Commons: two of the Deputy Speakers come from the side opposite to the Speaker’s.",
    "s": [
     [
      "PRS, functioning of the 17th Lok Sabha",
      "https://prsindia.org/parliamenttrack/vital-stats/functioning-of-the-17th-lok-sabha"
     ],
     [
-     "The Wire, March 2026",
-     "https://m.thewire.in/article/politics/lok-sabha-uproar-vacant-deputy-speaker-panel-presiding-speaker-removal"
+     "Hansard Society guide",
+     "https://www.hansardsociety.org.uk/publications/guides/the-role-and-powers-of-the-speaker-of-the-house-of-commons"
     ]
    ]
   }
@@ -518,42 +577,737 @@
   },
   {
    "k": "way",
-   "h": "Copy Indore’s rule before its machines",
-   "t": "In Delhi, first make collection vehicles refuse mixed waste, ward by ward. Biogas and compost plants work only on clean wet waste.",
+   "h": "Refuse mixed waste, ward by ward",
+   "who": "Municipal Corporation of Delhi, with ward councillors as lead facilitators",
+   "how": "Collection vehicles take only separated waste, and repeat offenders are fined under the bye-laws. Start with bulk generators and then move ward by ward.",
+   "by": "January 2027, Delhi’s own target for full segregation (59% in the MCD area now)",
+   "model": "Indore: vehicles stopped accepting mixed waste, and segregation reached 100% of households.",
    "s": [
+    [
+     "Tribune on the Delhi Economic Survey, 23 Mar 2026",
+     "https://www.tribuneindia.com/news/delhi/national-capital-processes-only-about-63-of-its-daily-waste-says-delhi-eco-survey/"
+    ],
     [
      "NITI Aayog, Waste-Wise Cities",
      "https://niti.gov.in/sites/default/files/2023-02/Waste-Wise-Cities.pdf"
     ],
     [
-     "Tribune on the Delhi Economic Survey, 23 Mar 2026",
-     "https://www.tribuneindia.com/news/delhi/national-capital-processes-only-about-63-of-its-daily-waste-says-delhi-eco-survey/"
+     "Supreme Court order, 19 Feb 2026",
+     "https://indiankanoon.org/doc/49213555/"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Make dumping cost more than sorting",
-   "t": "The 2026 Rules set a higher landfill fee for unsegregated waste than the cost of segregating and processing it. Cities should charge this fee, and publish the quantity dumped by each zone.",
+   "h": "Make households pay by quantity",
+   "who": "Urban local bodies, through bye-laws under Rule 5 of the 2026 Rules",
+   "how": "Replace the flat user fee with a fee on mixed waste only: priced bags for mixed waste, free collection of separated waste.",
+   "by": "One-year pilot in a few zones, then the whole city",
+   "model": "South Korea’s volume-based fee (1995): total waste fell 27% and recyclables rose 35% in the first year.",
    "s": [
     [
-     "PIB, 28 Jan 2026",
-     "https://pib.gov.in/PressReleasePage.aspx?PRID=2219676"
+     "SWM Rules 2026, gazette text",
+     "https://goaprintingpress.gov.in/downloads/2627/2627-11-SI-SUG-1.pdf"
+    ],
+    [
+     "Case study, volume-based waste fee, Korea",
+     "https://www.effectivecooperation.org/system/files/2021-08/How%20the%20Volume-based%20Waste%20Fee%20Policy%20Increased%20Household%20Recycling%20Rates%20in%20the%20Republic%20of%20Korea%20%281995-2009%29.pdf"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Stop fresh dumping by a fixed date",
-   "t": "Clearing old waste while adding new waste keeps the hills alive. Tie each landfill’s closing date to the start of its replacement plant: Narela-Bawana (3,000 tonnes a day) by December 2027 and Ghazipur (2,000) by December 2028.",
+   "h": "Charge the landfill fee and ring-fence it",
+   "who": "State urban departments set the fee; local bodies collect it",
+   "how": "Rule 14: the fee on unsegregated waste sent to landfill must exceed the cost of collecting and processing it, and goes into a separate account. Spend it on processing plants.",
+   "by": "Notify the rate in the next municipal budget",
+   "model": "Polluter pays: the 2026 Rules already contain this, so it needs only a State notification.",
+   "s": [
+    [
+     "SWM Rules 2026, gazette text",
+     "https://goaprintingpress.gov.in/downloads/2627/2627-11-SI-SUG-1.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Close Delhi’s landfills in step with new plants",
+   "who": "Municipal Corporation of Delhi; the District Collector reviews every quarter (Rule 37)",
+   "how": "Allow fresh dumping at a site only until its replacement plant opens, and publish the tonnes dumped and cleared each quarter (Rule 15).",
+   "by": "Narela-Bawana plant (3,000 tonnes a day) by December 2027; Ghazipur (2,000) by December 2028",
+   "model": "Ambikapur, Chhattisgarh: its old dumpsite was cleared and is now a recycling centre.",
    "s": [
     [
      "Tribune on the Delhi Economic Survey, 23 Mar 2026",
      "https://www.tribuneindia.com/news/delhi/national-capital-processes-only-about-63-of-its-daily-waste-says-delhi-eco-survey/"
     ],
     [
-     "Daily Guardian, 21 May 2026",
-     "https://thedailyguardian.com/delhi/delhi-biomining-hits-four-year-peak-waste-challenge-remains-697315/"
+     "SWM Rules 2026, gazette text",
+     "https://goaprintingpress.gov.in/downloads/2627/2627-11-SI-SUG-1.pdf"
+    ],
+    [
+     "NITI Aayog, Waste-Wise Cities",
+     "https://niti.gov.in/sites/default/files/2023-02/Waste-Wise-Cities.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Pay for it from grants already given",
+   "who": "Urban local bodies and State Finance Departments",
+   "how": "Half of each basic grant of the 16th Finance Commission is tied to sanitation and solid waste, or water. Use it for wet waste plants and material recovery facilities.",
+   "by": "2026-31, the award period",
+   "model": "16th Finance Commission: ₹3.56 lakh crore for urban local bodies in all.",
+   "s": [
+    [
+     "PRS summary, 16th Finance Commission",
+     "https://prsindia.org/files/policy/policy_committee_reports/16th_FC_Report_Summary.pdf"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2026-gs2-01": [
+  {
+   "k": "committee",
+   "h": "Standing Committee on Social Justice (Ramesh Bais), 2017",
+   "t": "Wanted a person to be able to identify as man, woman or transgender whether or not they had surgery or hormone therapy, and a right of appeal against the screening committee. The 2026 law moves the other way.",
+   "s": [
+    [
+     "PRS summary, Standing Committee report, 2017",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2016/SCR%20Summary-%20Transgender%20Rights%20Bill,%202016.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "committee",
+   "h": "Expert Committee of the Social Justice Ministry, January 2014",
+   "t": "Worked with this definition: a person who “chooses to identify” with a gender different from the one assigned at birth, with or without surgery.",
+   "s": [
+    [
+     "Expert Committee report, January 2014",
+     "https://PRSINDIA.org/files/bills_acts/bills_parliament/2016/Expert_Committee_Report_(2014)_1.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "What the 2026 Amendment changes",
+   "t": "It deletes Section 4(2) of the 2019 Act, the right to “self-perceived gender identity”. A medical authority headed by a Chief Medical Officer or deputy is set up, and hospitals must report surgeries to the District Magistrate. President’s assent: 30 March 2026.",
+   "s": [
+    [
+     "Supreme Court Observer, case page",
+     "https://www.scobserver.in/cases/challenge-to-the-transgender-persons-amendment-act-2026/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Weak enforcement of the 2019 Act",
+   "t": "Every State had to set up a Transgender Protection Cell, but only 20 States and UTs had one by late 2025. There are 21 Garima Greh shelters, in 17 States and UTs.",
+   "s": [
+    [
+     "PIB, Transgender welfare",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2191532&reg=48&lang=2"
+    ]
+   ]
+  },
+  {
+   "k": "judgement",
+   "h": "NALSA v. Union of India, 2014",
+   "t": "Self-defined gender identity is “integral to their personality”, and “no one shall be forced to undergo medical procedures… as a requirement for legal recognition”. Based on Articles 14, 19 and 21.",
+   "s": [
+    [
+     "Columbia Global Freedom of Expression, NALSA",
+     "https://globalfreedomofexpression.columbia.edu/cases/national-legal-services-authority-v-union-of-india/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "judgement",
+   "h": "Jane Kaushik v. Union of India, October 2025",
+   "t": "The State and private employers have enforceable duties under the 2019 Act, and failure to act can be reviewed by courts. A committee under Justice Asha Menon is to draft an equal opportunity policy.",
+   "s": [
+    [
+     "Supreme Court Observer, Jane Kaushik",
+     "https://www.scobserver.in/journal/beyond-the-binary-supreme-court-reclaims-the-promise-of-transgender-equality/"
+    ]
+   ]
+  },
+  {
+   "k": "case",
+   "h": "The challenge now in court",
+   "t": "The Supreme Court issued notice on 4 May 2026, refused an interim stay and sent the case to a three-judge bench. In December 2026 it barred coercive action against doctors giving consensual gender-affirming care. The case is still open, so do not write that the Act is struck down or upheld.",
+   "s": [
+    [
+     "Supreme Court Observer, case page",
+     "https://www.scobserver.in/cases/challenge-to-the-transgender-persons-amendment-act-2026/"
+    ],
+    [
+     "Bar and Bench, December 2026",
+     "https://www.barandbench.com/news/litigation/transgender-amendment-act-challenge-supreme-court-protects-doctors-offering-consensual-gender-affirming-care"
+    ]
+   ]
+  },
+  {
+   "k": "case",
+   "h": "The government’s side, for balance",
+   "t": "The Centre says a “precise” and “verifiable” definition stops misuse of welfare benefits and exploitation.",
+   "s": [
+    [
+     "Supreme Court Observer, case page",
+     "https://www.scobserver.in/cases/challenge-to-the-transgender-persons-amendment-act-2026/"
+    ]
+   ]
+  },
+  {
+   "k": "practice",
+   "h": "Argentina, Gender Identity Law, 2012",
+   "t": "Adults can change sex and name in official records without proof of surgery or hormone treatment.",
+   "s": [
+    [
+     "US Library of Congress, 2012",
+     "https://www.loc.gov/item/global-legal-monitor/2012-05-16/argentina-new-law-on-transgender-rights-approved/"
+    ]
+   ]
+  },
+  {
+   "k": "scheme",
+   "h": "SMILE (2022) and the National Portal (2020)",
+   "t": "SMILE is the central welfare scheme for transgender persons. The portal gives identity certificates online.",
+   "s": [
+    [
+     "PIB, Transgender welfare",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2191532&reg=48&lang=2"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Bring back self-declaration, with a check on misuse",
+   "who": "Parliament, or the Supreme Court if it reads the law down",
+   "how": "Restore Section 4(2). Let a sworn declaration be enough for identity, and punish proven false claims for benefits instead of testing everyone medically.",
+   "by": "Before the Act is brought into force",
+   "model": "Argentina’s 2012 law. The Bais Committee (2017) also delinked identity from surgery.",
+   "s": [
+    [
+     "Supreme Court Observer, case page",
+     "https://www.scobserver.in/cases/challenge-to-the-transgender-persons-amendment-act-2026/"
+    ],
+    [
+     "PRS summary, Standing Committee report, 2017",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2016/SCR%20Summary-%20Transgender%20Rights%20Bill,%202016.pdf"
+    ],
+    [
+     "US Library of Congress, 2012",
+     "https://www.loc.gov/item/global-legal-monitor/2012-05-16/argentina-new-law-on-transgender-rights-approved/"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Protect the medical data",
+   "who": "Ministry of Social Justice, with the Health Ministry",
+   "how": "Drop the duty on hospitals to report surgeries to the District Magistrate, or allow it only with the patient’s written consent and a time limit for deletion.",
+   "by": "In the rules under the 2026 Act",
+   "model": "The Puttaswamy (2017) privacy test: legality, necessity and proportionality.",
+   "s": [
+    [
+     "Supreme Court Observer, case page",
+     "https://www.scobserver.in/cases/challenge-to-the-transgender-persons-amendment-act-2026/"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Set up the missing Protection Cells and complaint officers",
+   "who": "State governments, with the Director General of Police",
+   "how": "Rule 11(5) already requires a cell in each State. Add a complaint officer in every office and school.",
+   "by": "Within three months, reported to the Supreme Court’s Asha Menon Committee",
+   "model": "Jane Kaushik (2025), which paid compensation for the State’s failure to act.",
+   "s": [
+    [
+     "PIB, Transgender welfare",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2191532&reg=48&lang=2"
+    ],
+    [
+     "Supreme Court Observer, Jane Kaushik",
+     "https://www.scobserver.in/journal/beyond-the-binary-supreme-court-reclaims-the-promise-of-transgender-equality/"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2026-gs2-02": [
+  {
+   "k": "committee",
+   "h": "Geeta Mukherjee Joint Committee, 1996",
+   "t": "On the first women’s reservation Bill: reserve “as nearly as may be, one-third” of seats, for 15 years. It asked the government to consider OBC women “at the appropriate time”, and the Rajya Sabha and Legislative Councils.",
+   "s": [
+    [
+     "Joint Committee report, December 1996",
+     "https://PRSINDIA.org/files/bills_acts/bills_parliament/1996/Joint_Committee_Report_Constitution_(81st_Amendment)_Bill_1996.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "committee",
+   "h": "Sushil Kumar panel of the Panchayati Raj Ministry",
+   "t": "On husbands who act for elected women (“pradhan pati”): strong penalties, public oath in the Gram Sabha, a helpline, and a federation of women panchayat heads.",
+   "s": [
+    [
+     "Scroll, on the panel’s report",
+     "https://scroll.in/latest/1079673/government-panel-seeks-exemplary-penalties-for-husbands-of-women-village-chiefs-acting-as-proxies"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Local bodies",
+   "t": "About 14.5 lakh of 31 lakh elected panchayat members are women (46%). 21 States and 2 UTs reserve 50%, more than the one-third in the Constitution.",
+   "s": [
+    [
+     "PIB, women in Panchayats",
+     "https://pib.gov.in/PressReleasePage.aspx?PRID=2112762"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "World",
+   "t": "Women hold 27.5% of seats in national parliaments (1 January 2026). In 2025, chambers with quotas elected 30.9% women on average, and those without 23.3%.",
+   "s": [
+    [
+     "Inter-Parliamentary Union, March 2026",
+     "https://www.ipu.org/news/press-releases/2026-03/womens-representation-in-parliament-sees-sluggish-gains"
+    ]
+   ]
+  },
+  {
+   "k": "scheme",
+   "h": "From 1992 to December 2026",
+   "t": "73rd and 74th Amendments (1992): one-third in local bodies. 106th Amendment (2023): one-third in the Lok Sabha and Assemblies, tied to Census and delimitation. 107th Amendment (assent 12 December 2026): seats rise by 50%, and the quota starts after the first delimitation under it.",
+   "s": [
+    [
+     "PIB backgrounder, 12 Dec 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2348833&reg=48&lang=2"
+    ],
+    [
+     "Organiser, 3 Dec 2026",
+     "https://organiser.org/2026/12/03/430492/bharat/delimitation-bills-clear-parliament-how-constituencies-will-be-redrawn-quota-for-women-could-take-effect-before-2029/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "scheme",
+   "h": "What is still not done",
+   "t": "The 2026 Acts start on dates the Centre will notify. The Delimitation Commission must then redraw seats. So women’s reservation in Parliament is law, but no election has used it yet.",
+   "s": [
+    [
+     "PIB backgrounder, 12 Dec 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2348833&reg=48&lang=2"
+    ]
+   ]
+  },
+  {
+   "k": "report",
+   "h": "Evidence that reservation changes policy",
+   "t": "In a study of 265 village councils, those reserved for women in West Bengal built or repaired 24 drinking water facilities on average, against 15 in others.",
+   "s": [
+    [
+     "Chattopadhyay and Duflo, Econometrica 2004",
+     "https://users.nber.org/~rdehejia/!@$devo/Lecture%2009%20Gender/supplemental/Chattopadhyay%20Duflo_Women.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "practice",
+   "h": "Panchayat committees in Kerala",
+   "t": "Kerala reserves places for women in some panchayat subject committees. The Sushil Kumar panel wants other States to copy this, so that women get power and not only seats.",
+   "s": [
+    [
+     "Scroll, on the panel’s report",
+     "https://scroll.in/latest/1079673/government-panel-seeks-exemplary-penalties-for-husbands-of-women-village-chiefs-acting-as-proxies"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Fix a calendar for the quota",
+   "who": "Union Law Ministry and the Delimitation Commission",
+   "how": "Notify the 107th Amendment and set up the Commission at once, with public dates for draft maps, hearings and final orders.",
+   "by": "Final orders in time for the 2029 Lok Sabha election. The last Commission took from 2002 to 2008.",
+   "model": "The 2026 Delimitation Act requires draft boundaries and public hearings.",
+   "s": [
+    [
+     "PIB backgrounder, 12 Dec 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2348833&reg=48&lang=2"
+    ],
+    [
+     "Organiser, 3 Dec 2026",
+     "https://organiser.org/2026/12/03/430492/bharat/delimitation-bills-clear-parliament-how-constituencies-will-be-redrawn-quota-for-women-could-take-effect-before-2029/"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Cover the Houses left out",
+   "who": "Parliament",
+   "how": "Take up what the 1996 committee left for later: OBC women, the Rajya Sabha and Legislative Councils. Begin with a caste-wise count of women elected to panchayats.",
+   "by": "After the Census 2027 caste data is published",
+   "model": "Geeta Mukherjee Committee, 1996",
+   "s": [
+    [
+     "Joint Committee report, December 1996",
+     "https://PRSINDIA.org/files/bills_acts/bills_parliament/1996/Joint_Committee_Report_Constitution_(81st_Amendment)_Bill_1996.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "End proxy rule by husbands",
+   "who": "State Panchayati Raj departments, by amending their Panchayat Acts",
+   "how": "Make acting for an elected woman a ground for penalty, give the oath in the Gram Sabha, and run a helpline with a women’s watchdog committee.",
+   "by": "Before each State’s next panchayat election",
+   "model": "Sushil Kumar panel, set up in 2023 after a Supreme Court order.",
+   "s": [
+    [
+     "Scroll, on the panel’s report",
+     "https://scroll.in/latest/1079673/government-panel-seeks-exemplary-penalties-for-husbands-of-women-village-chiefs-acting-as-proxies"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Use panchayats as the training ground",
+   "who": "Political parties, with the National Commission for Women",
+   "how": "Give a fixed share of Assembly tickets to women who have finished a panchayat or municipal term, and publish the figures.",
+   "by": "From the State elections before 2029",
+   "model": "IPU data: chambers with legal or voluntary quotas elect more women (30.9% against 23.3%).",
+   "s": [
+    [
+     "PIB, women in Panchayats",
+     "https://pib.gov.in/PressReleasePage.aspx?PRID=2112762"
+    ],
+    [
+     "Inter-Parliamentary Union, March 2026",
+     "https://www.ipu.org/news/press-releases/2026-03/womens-representation-in-parliament-sees-sluggish-gains"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2026-gs2-04": [
+  {
+   "k": "committee",
+   "h": "Standing Committee on Law and Justice (Sushil Kumar Modi), 2023",
+   "t": "On one common electoral roll: move carefully, because States control local elections and Article 325 may not allow it. Tell citizens clearly that linking Aadhaar is voluntary and they can vote without it.",
+   "s": [
+    [
+     "PRS summary, August 2023",
+     "https://prsindia.org/policy/report-summaries/specific-aspects-of-election-process-and-their-reform"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "judgement",
+   "h": "Is voting a fundamental right? The line of cases",
+   "t": "N.P. Ponnuswami (1952), Jyoti Basu (1982) and Kuldip Nayar (2006): a statutory right. Raj Bala (2015): a constitutional right. Anoop Baranwal (2023): the majority said statutory, while one judge linked it to Article 19(1)(a) and Article 326.",
+   "s": [
+    [
+     "Vajiram and Ravi, list of cases",
+     "https://vajiramandravi.com/current-affairs/right-to-vote-understanding-its-legal-status-and-constitutional-evolution-in-india/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "judgement",
+   "h": "ADR v. Election Commission, 27 May 2026",
+   "t": "Upheld the Special Intensive Revision (SIR) under Article 324 and the 1950 Act. The Commission may make a “limited enquiry into citizenship” for the roll, but this has no finality. Doubtful cases must go to the Central authority under the Citizenship Act, 1955.",
+   "s": [
+    [
+     "LiveLaw, 27 May 2026",
+     "https://www.livelaw.in/amp/top-stories/eci-can-examine-citizenship-for-limited-purpose-of-electoral-roll-inclusion-but-its-determination-not-final-supreme-court-535917"
+    ],
+    [
+     "Sabrang India, on the judgment",
+     "https://sabrangindia.in/sc-greenlights-sir-upholds-ecis-power-to-revise-electoral-rolls/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "judgement",
+   "h": "Lal Babu Hussein v. Electoral Registration Officer, 1995",
+   "t": "A name already on the roll carries weight. The person must be told why there is doubt and given a “reasonable opportunity of being heard”.",
+   "s": [
+    [
+     "Supreme Court judgment, 1995",
+     "https://api.sci.gov.in/jonew/judis/10904.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Bihar, 2025",
+   "t": "65 lakh names were left out of the draft roll. The final roll had 7.42 crore voters, down from 7.89 crore, a net fall of about 47 lakh (6%).",
+   "s": [
+    [
+     "Sabrang India, 1 Oct 2025",
+     "https://sabrangindia.in/bihar-sir-final-voter-list-sees-47-lakh-names-removed-total-electorate-drops-to-7-42-crore/"
+    ]
+   ]
+  },
+  {
+   "k": "case",
+   "h": "West Bengal: why appeals matter",
+   "t": "By 7 August 2026, tribunals had decided only about 2% of 38 lakh appeals. Of those decided, 91% put the voter back on the roll. (Figures from RTI replies, compiled by a rights group.)",
+   "s": [
+    [
+     "Internet Freedom Foundation, 1 Oct 2026",
+     "https://internetfreedom.in/analysis-and-explainer-on-how-the-sir-excluded-voters-at-scale/"
+    ]
+   ]
+  },
+  {
+   "k": "case",
+   "h": "Software errors",
+   "t": "Names spelt in two ways, such as “Xalxo” and “Khalkho”, were flagged as different people. This is a reported example of a clean-up hurting genuine voters.",
+   "s": [
+    [
+     "Internet Freedom Foundation, 1 Oct 2026",
+     "https://internetfreedom.in/analysis-and-explainer-on-how-the-sir-excluded-voters-at-scale/"
+    ]
+   ]
+  },
+  {
+   "k": "scheme",
+   "h": "Laws to quote",
+   "t": "Article 324: the Commission’s control over elections. Article 326: adult suffrage for citizens. Section 16 of the Representation of the People Act, 1950: a non-citizen cannot be on the roll. Section 21(3): special revision.",
+   "s": [
+    [
+     "Sabrang India, on the judgment",
+     "https://sabrangindia.in/sc-greenlights-sir-upholds-ecis-power-to-revise-electoral-rolls/"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "No deletion without notice, reasons and a hearing",
+   "who": "Election Commission, by amending the Registration of Electors Rules, 1960, with the Law Ministry",
+   "how": "Publish every proposed deletion by booth with the reason, and send notice to the voter. Keep the name on the roll until the officer passes a written order.",
+   "by": "Before the next phase of revision",
+   "model": "Lal Babu Hussein (1995). In the Bihar case, the Supreme Court ordered the omitted names to be published with reasons.",
+   "s": [
+    [
+     "Supreme Court judgment, 1995",
+     "https://api.sci.gov.in/jonew/judis/10904.pdf"
+    ],
+    [
+     "Sabrang India, on the judgment",
+     "https://sabrangindia.in/sc-greenlights-sir-upholds-ecis-power-to-revise-electoral-rolls/"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Decide appeals before polling",
+   "who": "High Courts and the Election Commission",
+   "how": "Set up enough tribunals to finish each appeal within a fixed number of days. If the appeal is still pending, let the person cast a provisional vote.",
+   "by": "All appeals decided before the last date for nominations",
+   "model": "West Bengal’s tribunals of former judges, but with a time limit and more benches.",
+   "s": [
+    [
+     "Internet Freedom Foundation, 1 Oct 2026",
+     "https://internetfreedom.in/analysis-and-explainer-on-how-the-sir-excluded-voters-at-scale/"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Separate the voter list from the citizenship decision",
+   "who": "Union Home Ministry",
+   "how": "Refer doubtful cases to the authority under the Citizenship Act, with notice and a hearing. Restore the name automatically if citizenship is proved.",
+   "by": "Before the next election in that area, as the Supreme Court preferred",
+   "model": "ADR v. Election Commission (2026)",
+   "s": [
+    [
+     "LiveLaw, 27 May 2026",
+     "https://www.livelaw.in/amp/top-stories/eci-can-examine-citizenship-for-limited-purpose-of-electoral-roll-inclusion-but-its-determination-not-final-supreme-court-535917"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2026-gs2-05": [
+  {
+   "k": "committee",
+   "h": "Parliamentary Committee on the Welfare of SCs and STs, 30th report, February 2019",
+   "t": "Called the National Commission for Scheduled Castes a “titular body”. Asked for its orders to be binding at least in service matters, one-third of members with legal experience, one member for each State, and its own budget.",
+   "s": [
+    [
+     "Committee report, 12 Feb 2019",
+     "https://eparlib.sansad.in/bitstream/123456789/783957/1/16_Welfare_of_Scheduled_Castes_and_Scheduled_Tribes_30.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "judgement",
+   "h": "Mumbai Port Authority v. NCSC, 28 July 2026",
+   "t": "The Commission’s role is “recommendatory and advisory, but certainly not adjudicatory”. It cannot order an employer to pay arrears. This is the latest answer to the question.",
+   "s": [
+    [
+     "Supreme Court judgment, 28 Jul 2026",
+     "https://www.livelaw.in/pdf_upload/2026/08/07/2026-livelaw-sc-729-mumbai-port-authority-v-national-commission-for-scheduled-caste-28-jul-2026-692282.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "judgement",
+   "h": "All India Indian Overseas Bank SC and ST Employees’ Association v. Union of India, 1996",
+   "t": "The powers of a civil court in Article 338(8) are only for inquiry, such as calling witnesses and documents. The Commission cannot grant injunctions.",
+   "s": [
+    [
+     "Supreme Court judgment, 1996",
+     "https://jkhighcourt.nic.in/doc/upload/judgments/2023/sci/S_1996_8_295_303.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Empty posts",
+   "t": "On 31 January 2023, the Commission for Scheduled Tribes had 70 of its 124 posts vacant, and only a chairperson and one member. It met four times in 2021-22.",
+   "s": [
+    [
+     "Next IAS, 8 Feb 2023",
+     "https://www.nextias.com/ca/current-affairs/08-02-2023/national-commission-of-schedule-tribes-ncst"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Late reports",
+   "t": "The Tribes Commission’s 2015-16 report reached Parliament only in 2019. In April 2025, over a dozen reports of the SC, ST and OBC commissions were still not public.",
+   "s": [
+    [
+     "Summary of a Hindu report, April 2025",
+     "https://visionias.in/current-affairs/upsc-daily-news-summary/article/2025-04-26/the-hindu/polity-and-governance/over-a-dozen-annual-reports-of-sc-st-and-obc-panels-yet-to-be-made-public"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "The need is large",
+   "t": "SC/ST Atrocities Act: 48,669 cases registered in 2024. Cases waiting for trial rose from 1.77 lakh in 2020 to 2.88 lakh in 2024.",
+   "s": [
+    [
+     "Current Affairs Pulse, from NCRB data given to Parliament",
+     "https://currentaffairspulse.com/article/2026-07-30-ncrb-sc-st-atrocities-act-data-2020-2024"
+    ]
+   ]
+  },
+  {
+   "k": "case",
+   "h": "Disposal is not justice",
+   "t": "The SC Commission said it disposed of 74,000 cases between January and October 2026, but did not publish how many complainants got relief.",
+   "s": [
+    [
+     "The Dalit Project, 29 Oct 2026",
+     "https://dalitproject.org/ncsc-disposed-74000-cases-outcomes-unpublished/"
+    ]
+   ]
+  },
+  {
+   "k": "scheme",
+   "h": "Provisions to quote",
+   "t": "Article 338 (SCs) and Article 338A (STs, by the 89th Amendment, 2003). Clause (5): investigate and advise. Clause (8): civil court powers for inquiry only. Clause (6): reports laid in Parliament with an action-taken note.",
+   "s": [
+    [
+     "Next IAS, 8 Feb 2023",
+     "https://www.nextias.com/ca/current-affairs/08-02-2023/national-commission-of-schedule-tribes-ncst"
+    ],
+    [
+     "Supreme Court judgment, 28 Jul 2026",
+     "https://www.livelaw.in/pdf_upload/2026/08/07/2026-livelaw-sc-729-mumbai-port-authority-v-national-commission-for-scheduled-caste-28-jul-2026-692282.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Make departments act or explain",
+   "who": "Parliament, by amending Articles 338 and 338A",
+   "how": "After the 2026 judgment, only a change in the Constitution can give more power. Let recommendations in service matters bind the employer unless it gives written reasons or appeals to the High Court.",
+   "by": "Reply within three months",
+   "model": "Committee on the Welfare of SCs and STs (2019). Section 81 of the RPwD Act, 2016 already gives a three-month duty to reply.",
+   "s": [
+    [
+     "Supreme Court judgment, 28 Jul 2026",
+     "https://www.livelaw.in/pdf_upload/2026/08/07/2026-livelaw-sc-729-mumbai-port-authority-v-national-commission-for-scheduled-caste-28-jul-2026-692282.pdf"
+    ],
+    [
+     "Committee report, 12 Feb 2019",
+     "https://eparlib.sansad.in/bitstream/123456789/783957/1/16_Welfare_of_Scheduled_Castes_and_Scheduled_Tribes_30.pdf"
+    ],
+    [
+     "RPwD Act, 2016",
+     "https://mphc.gov.in/PDF/web_pdf/JJC/LAW%20&%20POLICY/ACT%20&%20RULES/Other%20Child%20related%20Legislations/The%20Rights%20of%20Persons%20with%20Disabilities%20Act,%202016.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Lay reports on time",
+   "who": "Ministries of Social Justice and Tribal Affairs, with both Houses",
+   "how": "Set a time limit for placing each report and its action-taken note in Parliament. If the limit passes, the Commission publishes the report itself.",
+   "by": "Within six months of giving it to the President (our suggestion)",
+   "model": "The Tribes Commission’s 2015-16 report took until 2019, so the fault is in the process, not the law.",
+   "s": [
+    [
+     "Summary of a Hindu report, April 2025",
+     "https://visionias.in/current-affairs/upsc-daily-news-summary/article/2025-04-26/the-hindu/polity-and-governance/over-a-dozen-annual-reports-of-sc-st-and-obc-panels-yet-to-be-made-public"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Fill posts and free the budget",
+   "who": "Department of Personnel and the Finance Ministry",
+   "how": "Start selection six months before a member’s term ends. Give each Commission its own Demand for Grants and one-third of members with legal experience.",
+   "by": "Vacancies filled within three months, as the 2019 report asked",
+   "model": "Committee on the Welfare of SCs and STs, 30th report",
+   "s": [
+    [
+     "Committee report, 12 Feb 2019",
+     "https://eparlib.sansad.in/bitstream/123456789/783957/1/16_Welfare_of_Scheduled_Castes_and_Scheduled_Tribes_30.pdf"
+    ],
+    [
+     "Next IAS, 8 Feb 2023",
+     "https://www.nextias.com/ca/current-affairs/08-02-2023/national-commission-of-schedule-tribes-ncst"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Publish results, not only disposals",
+   "who": "The two Commissions",
+   "how": "Show each complaint on the online portal as relief given, rejected or pending, by State and department. Use this to call the worst departments for a hearing.",
+   "by": "Every quarter",
+   "model": "The 2019 committee also asked for a national portal of Atrocities Act cases and their results.",
+   "s": [
+    [
+     "The Dalit Project, 29 Oct 2026",
+     "https://dalitproject.org/ncsc-disposed-74000-cases-outcomes-unpublished/"
+    ],
+    [
+     "Committee report, 12 Feb 2019",
+     "https://eparlib.sansad.in/bitstream/123456789/783957/1/16_Welfare_of_Scheduled_Castes_and_Scheduled_Tribes_30.pdf"
     ]
    ]
   }
