@@ -4968,5 +4968,176 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2012-gs1-05a": [
+  {
+   "k": "data",
+   "h": "Who",
+   "t": "Badminton player from Hyderabad.",
+   "s": [
+    [
+     "Wikipedia: P. V. Sindhu",
+     "https://en.wikipedia.org/wiki/P._V._Sindhu"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Why in news, 2012",
+   "t": "In July 2012 she became India’s first Asian Junior champion. In September she entered the world top 20 at the age of 17.",
+   "s": [
+    [
+     "Wikipedia: P. V. Sindhu",
+     "https://en.wikipedia.org/wiki/P._V._Sindhu"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Later",
+   "t": "Olympic silver at Rio 2016, bronze at Tokyo, and in 2019 India’s first World Championship gold.",
+   "s": [
+    [
+     "Wikipedia: P. V. Sindhu",
+     "https://en.wikipedia.org/wiki/P._V._Sindhu"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2012-gs1-03k": [
+  {
+   "k": "data",
+   "h": "Name the problem",
+   "t": "This is heat stroke. A body temperature of 40°C with confusion is a warning sign, and it is an emergency.",
+   "s": [
+    [
+     "Mayo Clinic: Heatstroke first aid",
+     "https://www.mayoclinic.org/health/firstaidheatstroke/fa00019"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "practice",
+   "h": "Step 1: call and move",
+   "t": "Call an ambulance (108 or 112, standard text) at once. Take the person out of the heat.",
+   "s": [
+    [
+     "Mayo Clinic: Heatstroke first aid",
+     "https://www.mayoclinic.org/health/firstaidheatstroke/fa00019"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "practice",
+   "h": "Step 2: cool fast",
+   "t": "Sponge or spray with cool water and fan the person. Put cold, wet cloths or ice packs on the neck, armpits and groin.",
+   "s": [
+    [
+     "Mayo Clinic: Heatstroke first aid",
+     "https://www.mayoclinic.org/health/firstaidheatstroke/fa00019"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "practice",
+   "h": "Step 3: watch the breathing",
+   "t": "If there is no breathing or movement, start CPR.",
+   "s": [
+    [
+     "Mayo Clinic: Heatstroke first aid",
+     "https://www.mayoclinic.org/health/firstaidheatstroke/fa00019"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "practice",
+   "h": "What not to do",
+   "t": "Do not pour water into the mouth of an unconscious person, as it can choke them (standard text). Cool drinks are only for someone awake.",
+   "s": [
+    [
+     "Mayo Clinic: Heatstroke first aid",
+     "https://www.mayoclinic.org/health/firstaidheatstroke/fa00019"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2012-gs2-05b": [
+  {
+   "k": "data",
+   "h": "Total growth",
+   "t": "From 164.26 lakh in 1921 to 263.07 lakh in 1951, a rise of about 60% (worked out from the table).",
+   "s": [
+    [
+     "Wikipedia: East Bengali refugees",
+     "https://en.wikipedia.org/wiki/East_Bengali_refugees"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Towns grew much faster",
+   "t": "Urban people rose by about 158%, rural people by about 43% (worked out from the table).",
+   "s": [
+    [
+     "Wikipedia: East Bengali refugees",
+     "https://en.wikipedia.org/wiki/East_Bengali_refugees"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Urban share",
+   "t": "14.8% in 1921, 16.4% in 1931, 21.4% in 1941 and 23.9% in 1951 (worked out from the table).",
+   "s": [
+    [
+     "Wikipedia: East Bengali refugees",
+     "https://en.wikipedia.org/wiki/East_Bengali_refugees"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Fastest decade",
+   "t": "Towns grew by about 62% in 1931 to 1941, against 34% in 1941 to 1951 (worked out from the table).",
+   "s": [
+    [
+     "Wikipedia: East Bengali refugees",
+     "https://en.wikipedia.org/wiki/East_Bengali_refugees"
+    ]
+   ]
+  },
+  {
+   "k": "case",
+   "h": "Reason: the 1943 famine",
+   "t": "About 21 lakh people died in Bengal by the common estimate. The rural poor suffered most, and many walked to Calcutta.",
+   "s": [
+    [
+     "Wikipedia: Bengal famine of 1943",
+     "https://en.wikipedia.org/wiki/Bengal_famine_of_1943"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Reason: Partition",
+   "t": "Refugees from East Bengal came after 1947. They were 27% of Calcutta’s people in the 1951 Census.",
+   "s": [
+    [
+     "Wikipedia: East Bengali refugees",
+     "https://en.wikipedia.org/wiki/East_Bengali_refugees"
+    ]
+   ],
+   "top": 1
+  }
  ]
 }

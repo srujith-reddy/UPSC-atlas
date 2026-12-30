@@ -5979,5 +5979,509 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2011-gs1-09b": [
+  {
+   "k": "practice",
+   "h": "Step 1: lay flat",
+   "t": "Lay the person on the back. If there is no injury, raise the legs about 30 cm.",
+   "s": [
+    [
+     "Mayo Clinic: Fainting first aid",
+     "https://www.mayoclinic.org/first-aid/fainting/basics/art-20056606"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "practice",
+   "h": "Step 2: loosen",
+   "t": "Open tight collars and belts. Keep the crowd back so that air can reach (second part is standard text).",
+   "s": [
+    [
+     "Mayo Clinic: Fainting first aid",
+     "https://www.mayoclinic.org/first-aid/fainting/basics/art-20056606"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "practice",
+   "h": "Step 3: check breathing",
+   "t": "If the person is not breathing, start CPR and call for an ambulance.",
+   "s": [
+    [
+     "Mayo Clinic: Fainting first aid",
+     "https://www.mayoclinic.org/first-aid/fainting/basics/art-20056606"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "One-minute rule",
+   "t": "If the person does not wake up within one minute, call the emergency number (108 or 112 in India, standard text).",
+   "s": [
+    [
+     "Mayo Clinic: Fainting first aid",
+     "https://www.mayoclinic.org/first-aid/fainting/basics/art-20056606"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "practice",
+   "h": "After waking",
+   "t": "Do not make the person stand up quickly. Press on any bleeding wound from the fall.",
+   "s": [
+    [
+     "Mayo Clinic: Fainting first aid",
+     "https://www.mayoclinic.org/first-aid/fainting/basics/art-20056606"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2011-gs1-10a": [
+  {
+   "k": "data",
+   "h": "Who",
+   "t": "Officer serving with 15 Maratha Light Infantry.",
+   "s": [
+    [
+     "Wikipedia: Navdeep Singh",
+     "https://en.wikipedia.org/wiki/Navdeep_Singh_(Ashoka_Chakra)"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "What he did",
+   "t": "On 20 August 2011 he led an ambush on 17 armed infiltrators in Gurez, Kashmir. He killed four and pulled a wounded soldier to safety.",
+   "s": [
+    [
+     "Wikipedia: Navdeep Singh",
+     "https://en.wikipedia.org/wiki/Navdeep_Singh_(Ashoka_Chakra)"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Honour",
+   "t": "He died in the fight. He was given the Ashoka Chakra, the highest peacetime bravery award, in 2012.",
+   "s": [
+    [
+     "Wikipedia: Navdeep Singh",
+     "https://en.wikipedia.org/wiki/Navdeep_Singh_(Ashoka_Chakra)"
+    ]
+   ],
+   "top": 1
+  }
+ ],
+ "cse-mains-2011-gs1-10f": [
+  {
+   "k": "data",
+   "h": "Who",
+   "t": "Indian women’s kabaddi player.",
+   "s": [
+    [
+     "Wikipedia: V. Tejeswini Bai",
+     "https://en.wikipedia.org/wiki/V._Tejeswini_Bai"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Why in news, 2011",
+   "t": "She received the Arjuna Award for 2011.",
+   "s": [
+    [
+     "GKToday: Arjuna Awards 2011",
+     "https://www.gktoday.in/arjuna-awards-2011/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Main win",
+   "t": "She was in the team that won gold at the 2010 Asian Games in Guangzhou.",
+   "s": [
+    [
+     "Wikipedia: V. Tejeswini Bai",
+     "https://en.wikipedia.org/wiki/V._Tejeswini_Bai"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2011-gs2-04e": [
+  {
+   "k": "data",
+   "h": "White flag",
+   "t": "A much slower vehicle is on the track ahead.",
+   "s": [
+    [
+     "Formula 1: Guide to flags",
+     "https://www.formula1.com/en/latest/article/the-beginners-guide-to-f1-flags.T5DqOqbWI6S4Va8Y5yMld"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Black flag",
+   "t": "The driver is disqualified and must return to the garage at once.",
+   "s": [
+    [
+     "Formula 1: Guide to flags",
+     "https://www.formula1.com/en/latest/article/the-beginners-guide-to-f1-flags.T5DqOqbWI6S4Va8Y5yMld"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Yellow flag",
+   "t": "Danger ahead: slow down, no overtaking. Two yellow flags mean be ready to stop.",
+   "s": [
+    [
+     "Formula 1: Guide to flags",
+     "https://www.formula1.com/en/latest/article/the-beginners-guide-to-f1-flags.T5DqOqbWI6S4Va8Y5yMld"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Blue flag",
+   "t": "A faster car is behind. In a race, the driver about to be lapped must let it pass.",
+   "s": [
+    [
+     "Formula 1: Guide to flags",
+     "https://www.formula1.com/en/latest/article/the-beginners-guide-to-f1-flags.T5DqOqbWI6S4Va8Y5yMld"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Black and white, divided diagonally",
+   "t": "A warning for unsporting behaviour. The next offence will be punished.",
+   "s": [
+    [
+     "Formula 1: Guide to flags",
+     "https://www.formula1.com/en/latest/article/the-beginners-guide-to-f1-flags.T5DqOqbWI6S4Va8Y5yMld"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Chequered flag",
+   "t": "The race or session is over.",
+   "s": [
+    [
+     "Formula 1: Guide to flags",
+     "https://www.formula1.com/en/latest/article/the-beginners-guide-to-f1-flags.T5DqOqbWI6S4Va8Y5yMld"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Yellow and red stripes",
+   "t": "The track ahead is slippery, often because of oil or water.",
+   "s": [
+    [
+     "Formula 1: Guide to flags",
+     "https://www.formula1.com/en/latest/article/the-beginners-guide-to-f1-flags.T5DqOqbWI6S4Va8Y5yMld"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Extra fact",
+   "t": "Ignoring three blue flag warnings brings a penalty.",
+   "s": [
+    [
+     "Formula 1: Guide to flags",
+     "https://www.formula1.com/en/latest/article/the-beginners-guide-to-f1-flags.T5DqOqbWI6S4Va8Y5yMld"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2011-gs2-05l": [
+  {
+   "k": "data",
+   "h": "Analog",
+   "t": "Cameras send a plain signal over coaxial cable to a recorder (DVR), which turns it into digital video. Cheaper, but less clear.",
+   "s": [
+    [
+     "Avigilon: NVR and DVR compared",
+     "https://www.avigilon.com/blog/nvr-vs-dvr"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "IP",
+   "t": "The camera itself makes digital video and sends it over a network cable or Wi-Fi to a recorder (NVR). Clearer, but costs more.",
+   "s": [
+    [
+     "Avigilon: NVR and DVR compared",
+     "https://www.avigilon.com/blog/nvr-vs-dvr"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Hybrid",
+   "t": "One recorder takes both kinds, so old analog cameras can stay while new IP cameras are added (second part is our reading).",
+   "s": [
+    [
+     "Avigilon: NVR and DVR compared",
+     "https://www.avigilon.com/blog/nvr-vs-dvr"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Cable length",
+   "t": "Coaxial cable runs up to about 500 m. Network cable runs up to about 100 m, but can also carry power.",
+   "s": [
+    [
+     "Avigilon: NVR and DVR compared",
+     "https://www.avigilon.com/blog/nvr-vs-dvr"
+    ]
+   ]
+  },
+  {
+   "k": "scheme",
+   "h": "Safety rule in India",
+   "t": "From April 2026, internet-linked CCTV cameras must pass government security tests before sale.",
+   "s": [
+    [
+     "The News Minute: CCTV rules",
+     "https://www.thenewsminute.com/news/explained-why-india-is-restricting-chinese-cctv-cameras-from-april-1"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2011-gs2-06e": [
+  {
+   "k": "data",
+   "h": "What",
+   "t": "A giant wooden chair with one broken leg, at Place des Nations in Geneva (broken leg is standard text).",
+   "s": [
+    [
+     "Wikipedia: Broken Chair",
+     "https://en.wikipedia.org/wiki/Broken_Chair"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Who made it",
+   "t": "Designed by the Swiss artist Daniel Berset for Handicap International. First put up in August 1997.",
+   "s": [
+    [
+     "Wikipedia: Broken Chair",
+     "https://en.wikipedia.org/wiki/Broken_Chair"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Meaning",
+   "t": "It speaks against landmines and cluster bombs, which take away people’s limbs (last part is standard text).",
+   "s": [
+    [
+     "Wikipedia: Broken Chair",
+     "https://en.wikipedia.org/wiki/Broken_Chair"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Treaties it supports",
+   "t": "The Ottawa Treaty on landmines, signed in December 1997, and the treaty on cluster bombs, signed in 2008.",
+   "s": [
+    [
+     "Wikipedia: Broken Chair",
+     "https://en.wikipedia.org/wiki/Broken_Chair"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2011-gs2-08b": [
+  {
+   "k": "data",
+   "h": "Who",
+   "t": "Chairman of Libya’s National Transitional Council, the body that led the country during the 2011 revolt.",
+   "s": [
+    [
+     "Wikipedia: Mustafa Abdul Jalil",
+     "https://en.wikipedia.org/wiki/Mustafa_Abdul_Jalil"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Before that",
+   "t": "He was Gaddafi’s justice minister. He resigned on 21 February 2011.",
+   "s": [
+    [
+     "Wikipedia: Mustafa Abdul Jalil",
+     "https://en.wikipedia.org/wiki/Mustafa_Abdul_Jalil"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Later",
+   "t": "In August 2012 he handed power to the General National Congress.",
+   "s": [
+    [
+     "Wikipedia: Mustafa Abdul Jalil",
+     "https://en.wikipedia.org/wiki/Mustafa_Abdul_Jalil"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2011-gs2-08c": [
+  {
+   "k": "data",
+   "h": "Who",
+   "t": "Marathon runner from Kenya.",
+   "s": [
+    [
+     "Wikipedia: Abel Kirui",
+     "https://en.wikipedia.org/wiki/Abel_Kirui"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Why in news, 2011",
+   "t": "He won the World Championship marathon at Daegu for the second time in a row.",
+   "s": [
+    [
+     "Wikipedia: Abel Kirui",
+     "https://en.wikipedia.org/wiki/Abel_Kirui"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Record",
+   "t": "He won by 2 minutes 28 seconds, the largest gap ever in that race.",
+   "s": [
+    [
+     "Wikipedia: Abel Kirui",
+     "https://en.wikipedia.org/wiki/Abel_Kirui"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Later",
+   "t": "He won silver at the London Olympics in 2012.",
+   "s": [
+    [
+     "Wikipedia: Abel Kirui",
+     "https://en.wikipedia.org/wiki/Abel_Kirui"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2011-gs2-08d": [
+  {
+   "k": "data",
+   "h": "Who",
+   "t": "Actress with Israeli and American citizenship, born in Jerusalem.",
+   "s": [
+    [
+     "Wikipedia: Natalie Portman",
+     "https://en.wikipedia.org/wiki/Natalie_Portman"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Why in news, 2011",
+   "t": "She won the Oscar for Best Actress in February 2011 for Black Swan, in which she plays a ballet dancer.",
+   "s": [
+    [
+     "Wikipedia: Natalie Portman",
+     "https://en.wikipedia.org/wiki/Natalie_Portman"
+    ],
+    [
+     "Wikipedia: Natalie Portman, awards",
+     "https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Natalie_Portman"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Other films",
+   "t": "Léon, Closer, Thor and the Star Wars films.",
+   "s": [
+    [
+     "Wikipedia: Natalie Portman",
+     "https://en.wikipedia.org/wiki/Natalie_Portman"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2011-gs2-08e": [
+  {
+   "k": "data",
+   "h": "Who",
+   "t": "Lebanon’s ambassador to the United Nations from 2007 to 2017.",
+   "s": [
+    [
+     "Wikipedia: Nawaf Salam",
+     "https://en.wikipedia.org/wiki/Nawaf_Salam"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Why in news, 2011",
+   "t": "He was President of the UN Security Council in September 2011.",
+   "s": [
+    [
+     "Wikipedia: Nawaf Salam",
+     "https://en.wikipedia.org/wiki/Nawaf_Salam"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Later",
+   "t": "Judge and then President of the International Court of Justice. He became Prime Minister of Lebanon in February 2025.",
+   "s": [
+    [
+     "Wikipedia: Nawaf Salam",
+     "https://en.wikipedia.org/wiki/Nawaf_Salam"
+    ]
+   ]
+  }
  ]
 }
