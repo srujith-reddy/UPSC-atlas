@@ -302,6 +302,11 @@ span.cs-m__step { opacity: .35; }
 .cs__top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .cs__top .eyebrow { margin: 0; }
 .cs__nohi { font-size: 13px; color: var(--text-3); margin: 0 0 8px; }
+.page.cs[lang="hi"] {
+  --hindi: 'Inter', 'Mukta', 'Nirmala UI', 'Kohinoor Devanagari', sans-serif;
+  --display: 'Inter', 'Martel', 'Mukta', 'Nirmala UI', sans-serif; /* headings: a sturdy book face that stays clear on dark */
+}
+.page.cs[lang="hi"] .display { line-height: 1.4; }
 .cs[lang="hi"] :is(.cs__h2, .cs-l__h3, .cs-m h3, .cs__card h3, .cs__trk-group h3, .cs-l__block h3, .cs-l__tool h3, .cs-f__list h3) { line-height: 1.45; }
 .cs[lang="hi"] :is(.cs__sub, .cs__take, .cs__looks, .cs__steps, .cs__trap, .cs__ex summary, .cs__stem, .cs__opts, .cs__passage, .cs__trk-claim, .cs__foot ul, .cs-l__block p, .cs-l__tool p, .cs-l__think p, .cs-l__more, .cs-l__check summary) { font-size: 15.5px; line-height: 1.75; }
 .cs[lang="hi"] :is(.cs__take > span, .cs__card h4, .cs-l__tool h4, .cs__tabhint, .cs__note, .cs__trk-num, .cs__trk-recent, .cs__trk-ex, .cs__chip, .cs__trk-form) { font-size: 13.5px; line-height: 1.65; }

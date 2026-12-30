@@ -1,6 +1,5 @@
 import { useEffect, useState } from 'react'
 import { getData, FRESH } from '../../getData.js'
-import { loadHindiFont } from '../../mains/lang.js'
 import { inHindi } from './text.js'
 
 // The language of the CSAT guide, its lessons and the facts page: English, or Hindi from the files here:
@@ -11,6 +10,10 @@ import { inHindi } from './text.js'
 // Words of the pages themselves are written in both languages where they are used: say('Reading', 'परिच्छेद').
 // scripts/check_csat_guide_hindi.mjs lists English text that has no Hindi yet.
 const KEY = 'upscatlas.csatLang'
+const FONTS = 'https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;600;700&family=Martel:wght@600;700;800&display=swap'
+function loadFonts() {
+  if (!document.getElementById('csat-hindi-fonts')) document.head.append(Object.assign(document.createElement('link'), { id: 'csat-hindi-fonts', rel: 'stylesheet', href: FONTS }))
+}
 let want = 'en', dict = null, bank = null, failed = false, restored = false
 const listeners = new Set()
 const tell = () => { for (const fn of listeners) fn({}) }
@@ -27,7 +30,7 @@ export function setCsatLang(lang) {
   failed = false
   try { localStorage.setItem(KEY, lang) } catch { /* private mode */ }
   if (lang === 'hi') {
-    loadHindiFont()
+    loadFonts()
     if (!bank) getData('/data/pyq/hindi-csat.json', { ...FRESH, tries: 1 }).then((d) => { bank = d; tell() }).catch(() => { /* questions stay in English */ })
     if (!dict) {
       Promise.all([import('./guide.json'), import('./facts.json')])
