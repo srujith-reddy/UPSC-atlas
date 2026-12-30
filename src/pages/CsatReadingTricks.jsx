@@ -21,6 +21,32 @@ const GROUPS = [
 const ORDER = ['works', 'tiebreak', 'hint', 'too-few', 'fails']
 const FORM = { statements: 'Statement questions', options: 'One-sentence options', two: 'Two-statement codes' }
 
+// Hindi only. A trick is about what a statement claims, and UPSC's Hindi says the same thing in many ways (“only” is केवल, ही or तभी;
+// “must” is mostly चाहिए), so a list of translated words would miss it: the question to ask, then how it looks in the Hindi paper.
+const EXTREME = {
+  ask: 'क्या इसका कोई अपवाद, या कोई दूसरा कारण या रास्ता हो सकता है? यदि हाँ, और परिच्छेद ने उसे खारिज नहीं किया है, तो यह दावा परिच्छेद से आगे निकल गया है।',
+  look: '“केवल”, “ही”, “तभी”, “एकमात्र”, “सभी”, “किसी भी”, “सदैव”, “कभी नहीं”, “अनिवार्य”, “नहीं हो सकता”। शब्द न भी हो, तो भाव देखें।',
+}
+const HEDGE = {
+  ask: 'क्या परिच्छेद से इतना-सा दावा निकल आता है? इसे गलत ठहराने के लिए दिखाना पड़ेगा कि ऐसा हो ही नहीं सकता।',
+  look: '“हो सकता है”, “कुछ”, “कभी-कभी”, “प्रायः”, “संभवतः”। सावधान: “नहीं हो सकता” और “ऐसा करके ही हो सकता है” नरम नहीं, कड़े दावे हैं।',
+}
+const NEGATION = {
+  ask: 'क्या परिच्छेद ने इस बात को सचमुच नकारा है, या केवल इसका ज़िक्र नहीं किया? ज़िक्र न होना नकारना नहीं है।',
+  look: '“नहीं”, “न तो … न ही”, “कोई … नहीं”, “के बिना … नहीं”।',
+}
+const IDEA = {
+  'extreme-statements': EXTREME, 'extreme-options': EXTREME, 'hedge-statements': HEDGE, 'hedge-options': HEDGE,
+  'negation-statements': NEGATION, 'negation-options': NEGATION,
+  'cause-options': {
+    ask: 'क्या परिच्छेद ने सचमुच कहा है कि एक बात दूसरी का कारण है, या दोनों बातें केवल साथ-साथ आई हैं?',
+    look: '“के कारण”, “क्योंकि”, “के परिणामस्वरूप”, “इससे … होता है”।',
+  },
+  neither: { ask: 'हर कथन को अकेले परखें। यह मानकर न चलें कि कम से कम एक तो मान्य होगा ही।' },
+}
+// where the English example says something else in the Hindi paper (“by incentivising them” is “प्रोत्साहन देकर ही”, only by)
+const HINDI_EXAMPLE = { 'hedge-options': { id: 'csat-2025-A-043', year: 2025, num: 43, letter: 'c', answer: 'c' } }
+
 function numbers(t) {
   if (t.form === 'statements') {
     const what = t.predicts === 'valid' ? 'valid' : 'not valid'
@@ -30,10 +56,10 @@ function numbers(t) {
       <>ऐसे <b>{t.n} में से {t.held}</b> कथन {hiWhat} थे ({Math.round(t.rate)}%)। कुल मिलाकर {Math.round(t.base)}% कथन {hiWhat} होते हैं।</>,
     )
   }
-  if (t.form === 'two') return say(<>The answer in <b>{t.held} of {t.n}</b> questions ({Math.round(t.rate)}%). Each code by chance: 25%.</>, <><b>{t.n} में से {t.held}</b> प्रश्नों में यही उत्तर था ({Math.round(t.rate)}%)। बिना सोचे चुनने पर हर कूट: 25%।</>)
+  if (t.form === 'two') return say(<>The answer in <b>{t.held} of {t.n}</b> questions ({Math.round(t.rate)}%). Each code by chance: 25%.</>, <><b>{t.n} में से {t.held}</b> प्रश्नों में यही उत्तर था ({Math.round(t.rate)}%)। तुक्का लगाने पर हर कूट: 25%।</>)
   if (t.predicts === 'wrong') return say(<>Wrong in <b>{t.held} of {t.n}</b> options ({Math.round(t.rate)}%). Any option: 75% wrong.</>, <>ऐसे <b>{t.n} में से {t.held}</b> विकल्प गलत थे ({Math.round(t.rate)}%)। वैसे भी 75% विकल्प गलत होते हैं।</>)
-  if (t.id === 'longest-option' || t.id === 'copies-passage') return say(<>Right in <b>{t.held} of {t.n}</b> questions ({Math.round(t.rate)}%). A blind pick: 25%.</>, <><b>{t.n} में से {t.held}</b> प्रश्नों में सही निकला ({Math.round(t.rate)}%)। बिना सोचे चुनने पर: 25%।</>)
-  return say(<>Right in <b>{t.held} of {t.n}</b> such options ({Math.round(t.rate)}%). A blind pick: 25%.</>, <>ऐसे <b>{t.n} में से {t.held}</b> विकल्प सही थे ({Math.round(t.rate)}%)। बिना सोचे चुनने पर: 25%।</>)
+  if (t.id === 'longest-option' || t.id === 'copies-passage') return say(<>Right in <b>{t.held} of {t.n}</b> questions ({Math.round(t.rate)}%). A blind pick: 25%.</>, <><b>{t.n} में से {t.held}</b> प्रश्नों में सही निकला ({Math.round(t.rate)}%)। तुक्का लगाने पर: 25%।</>)
+  return say(<>Right in <b>{t.held} of {t.n}</b> such options ({Math.round(t.rate)}%). A blind pick: 25%.</>, <>ऐसे <b>{t.n} में से {t.held}</b> विकल्प सही थे ({Math.round(t.rate)}%)। तुक्का लगाने पर: 25%।</>)
 }
 
 // the example in UPSC's Hindi: an option by its letter, a statement from guide.json
@@ -43,7 +69,8 @@ function hindiExample(ex) {
 }
 
 function Example({ t }) {
-  const ex = t.example
+  const own = say(null, HINDI_EXAMPLE[t.id])
+  const ex = own && hindiQuestion(own.id) ? own : t.example
   if (!ex) return null
   const path = questionPath(ex.id)
   const name = say(`${ex.year} Q${ex.num}`, `${ex.year} प्रश्न ${ex.num}`)
@@ -86,8 +113,8 @@ export default function CsatReadingTricks() {
             About half of those statements ({Math.round(meta.valid_rate)}%) were valid, so a statement trick has to beat a coin toss; an option trick has to beat a blind pick (25%).</>,
           <>हमने परिच्छेद की {d.tricks.length} प्रचलित ट्रिक को {meta.years[0]} से {meta.years[1]} तक के {meta.questions} प्रश्नों की उत्तर कुंजी से मिलाकर जाँचा।
             {' '}इनमें {meta.sentence_questions} प्रश्नों में एक वाक्य चुनना था और {meta.code_questions} में क्रमांकित कथनों को परखना था (कुल {meta.statements} कथन)।
-            इनमें से लगभग आधे कथन ({Math.round(meta.valid_rate)}%) मान्य थे। इसलिए कथन वाली ट्रिक तभी काम की है जब वह सिक्का उछालने से बेहतर निकले, और विकल्प वाली ट्रिक तब, जब वह बिना सोचे चुनने (25%) से बेहतर निकले।
-            ये आँकड़े अंग्रेज़ी पेपर के शब्दों पर आधारित हैं।</>,
+            इनमें से लगभग आधे कथन ({Math.round(meta.valid_rate)}%) मान्य थे। इसलिए कथन वाली ट्रिक तभी काम की है जब वह सिक्का उछालने से बेहतर निकले, और विकल्प वाली ट्रिक तब, जब वह तुक्का लगाने (25%) से बेहतर निकले।
+            ये आँकड़े अंग्रेज़ी पेपर के शब्दों से निकाले गए हैं। हिंदी पेपर में वही बात अक्सर दूसरे शब्दों में आती है, इसलिए शब्द नहीं, दावे का भाव पहचानें।</>,
         )}
       </p>
 
@@ -109,6 +136,12 @@ export default function CsatReadingTricks() {
                       <span className="cs__trk-form">{tr(FORM[t.form])}</span>
                     </header>
                     <p className="cs__trk-claim">{tr(t.claim)}</p>
+                    {say(null, IDEA[t.id] && (
+                      <>
+                        <p className="cs__trk-num"><b>खुद से पूछें:</b> {IDEA[t.id].ask}</p>
+                        {IDEA[t.id].look && <p className="cs__trk-num"><b>पेपर में ऐसे दिखता है:</b> {IDEA[t.id].look}</p>}
+                      </>
+                    ))}
                     <p className="cs__trk-num">{numbers(t)}</p>
                     {t.recent?.rate != null && (
                       <p className="cs__trk-recent">
@@ -142,9 +175,10 @@ export default function CsatReadingTricks() {
             <>The strongest signal is the wording of a statement: extreme words (“only”, “all”, “must”, “cannot”) usually mean it goes beyond the passage, and careful words
               (“may”, “some”, “often”) usually mean it stays inside it. In sentence questions, cutting every option with an extreme or negative word and picking from
               the rest would be right {Math.round(combined.random_after)}% of the time instead of 25%, but it also cut the right answer in {combined.cut_answer} of {combined.questions} questions. Read the option before you cut it.</>,
-            <>सबसे मज़बूत संकेत कथन की भाषा है। अतिवादी शब्द (“केवल”, “सभी”, “अवश्य”, “नहीं हो सकता”) हों तो कथन अक्सर परिच्छेद से आगे निकल जाता है। सँभले हुए शब्द
-              (“सकता है”, “कुछ”, “प्रायः”) हों तो वह अक्सर परिच्छेद की सीमा में रहता है। एक वाक्य चुनने वाले प्रश्नों में अतिवादी या नकारात्मक शब्द वाले सभी विकल्प काटकर बाकी में से
-              चुनें, तो 25% की जगह {Math.round(combined.random_after)}% बार सही होंगे। लेकिन इससे {combined.questions} में से {combined.cut_answer} प्रश्नों में सही उत्तर भी कट गया। इसलिए काटने से पहले विकल्प को पढ़ें।</>,
+            <>सबसे मज़बूत संकेत यह है कि कथन कितना बड़ा दावा करता है। जो कथन कोई अपवाद या दूसरा रास्ता न छोड़े, वह अक्सर परिच्छेद से आगे निकल जाता है।
+              जो कथन केवल संभावना बताए या कुछ मामलों की बात करे, वह अक्सर परिच्छेद की सीमा में रहता है। “केवल”, “सभी” या “सकता है” जैसे शब्द इसी की पहचान हैं, अपने आप में प्रमाण नहीं।
+              एक वाक्य चुनने वाले प्रश्नों में, अपवाद न छोड़ने वाले और नकारने वाले सभी विकल्प काटकर बाकी में से चुनें, तो 25% की जगह {Math.round(combined.random_after)}% बार सही होंगे।
+              लेकिन इससे {combined.questions} में से {combined.cut_answer} प्रश्नों में सही उत्तर भी कट गया। इसलिए काटने से पहले विकल्प को पढ़ें।</>,
           )}
         </p>
         {kinds?.Assumption && kinds?.Inference && (
@@ -154,12 +188,12 @@ export default function CsatReadingTricks() {
                 inferences{kinds.Implication ? ` and ${Math.round(kinds.Implication.valid)}% of implications` : ''}. That fits “Neither” being the most common answer
                 {neither ? ` (${Math.round(neither.rate)}% of two-statement questions)` : ''}: don’t feel you must accept one.</>,
               <>पूर्वधारणा वाले कथन, अनुमान वाले कथनों से ज़्यादा बार अमान्य होते हैं: पूर्वधारणा के {Math.round(kinds.Assumption.valid)}% कथन मान्य थे, जबकि अनुमान के {Math.round(kinds.Inference.valid)}%
-                {kinds.Implication ? ` और निहितार्थ के ${Math.round(kinds.Implication.valid)}%` : ''}। इसीलिए सबसे आम उत्तर “न तो 1, न ही 2” है
-                {neither ? ` (दो कथन वाले ${Math.round(neither.rate)}% प्रश्नों में)` : ''}। यह न मानें कि कम से कम एक कथन को सही मानना ही है।</>,
+                {kinds.Implication ? ` और निहितार्थ के ${Math.round(kinds.Implication.valid)}%` : ''}। यह इस बात से मेल खाता है कि सबसे आम उत्तर “न तो 1, न ही 2” है
+                {neither ? ` (दो कथन वाले ${Math.round(neither.rate)}% प्रश्नों में)` : ''}। इसलिए यह न सोचें कि कम से कम एक कथन को मान्य मानना ही पड़ेगा।</>,
             )}
           </p>
         )}
-        <p>{say('Whether an option copies the passage, how long it is, or whether it says “should” tells you nothing. Judge what it claims, not how it looks.', 'विकल्प परिच्छेद के शब्द दोहराता है या नहीं, कितना लंबा है, या उसमें “चाहिए” है या नहीं, इससे कुछ पता नहीं चलता। यह परखें कि वह कहता क्या है, न कि दिखता कैसा है।')}</p>
+        <p>{say('Whether an option copies the passage, how long it is, or whether it says “should” tells you nothing. Judge what it claims, not how it looks.', 'विकल्प परिच्छेद के शब्द दोहराता है या नहीं, कितना लंबा है, या वह सलाह देता है (“चाहिए”) या नहीं, इससे कुछ पता नहीं चलता। हिंदी पेपर में should और must, दोनों के लिए अक्सर “चाहिए” ही आता है, इसलिए अकेले इस शब्द से दावे की कड़ाई का पता भी नहीं चलता। यह परखें कि वह कहता क्या है, न कि दिखता कैसा है।')}</p>
       </div>
       <p className="cs__note">
         {say(
