@@ -2076,5 +2076,268 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2019-gs2-08": [
+  {
+   "k": "report",
+   "h": "The main factor",
+   "t": "Heeks found that most e-government projects in developing countries fail, fully or partly, because design is far from ground reality.",
+   "s": [
+    [
+     "University of Manchester: why e-government projects fail",
+     "https://www.gdi.manchester.ac.uk/research/publications/working-paper-archive/igov/igov-wp14/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Factor: connectivity and skill",
+   "t": "25% of rural homes are digitally literate, against 61% of urban homes.",
+   "s": [
+    [
+     "Drishti IAS: Kerala, digitally literate State",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/kerala-first-digitally-literate-state-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Factor: no fallback",
+   "t": "In Jharkhand, biometric checks at ration shops doubled failed trips. There was no easy way out when the machine failed.",
+   "s": [
+    [
+     "NBER: Aadhaar checks in Jharkhand ration shops",
+     "https://www.nber.org/papers/w26744.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Factor: old office habits",
+   "t": "Software is added to the same old forms and steps, and staff see it as extra work.",
+   "s": [
+    [
+     "University of Manchester: why e-government projects fail",
+     "https://www.gdi.manchester.ac.uk/research/publications/working-paper-archive/igov/igov-wp14/"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Factor: staff and training",
+   "t": "1.21 crore officials are on iGOT, but local staff who run the systems need hands-on training.",
+   "s": [
+    [
+     "Drishti IAS: Ten years of Digital India",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/10-years-of-digital-india"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Factor: access",
+   "t": "About 98% of websites do not meet accessibility standards.",
+   "s": [
+    [
+     "Drishti IAS: Accessibility and empowerment",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/accessibility-and-empowerment-of-pwds"
+    ]
+   ]
+  },
+  {
+   "k": "practice",
+   "h": "A project that lasted: Bhoomi",
+   "t": "20 million records and 6.7 million farmers. It charges a small fee and pays for itself.",
+   "s": [
+    [
+     "Drishti IAS: E-governance",
+     "https://www.drishtiias.com/to-the-points/Paper2/e-governance-1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "practice",
+   "h": "A project that lasted: Akshaya",
+   "t": "Kerala began with training one person in each home, before adding services (2002).",
+   "s": [
+    [
+     "Drishti IAS: Kerala, digitally literate State",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/kerala-first-digitally-literate-state-in-india"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Pilot, measure, then scale",
+   "t": "One district for a full year, with an outside check, before going State-wide.",
+   "s": [
+    [
+     "University of Manchester: why e-government projects fail",
+     "https://www.gdi.manchester.ac.uk/research/publications/working-paper-archive/igov/igov-wp14/"
+    ],
+    [
+     "NBER: Aadhaar checks in Jharkhand ration shops",
+     "https://www.nber.org/papers/w26744.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Change the process first",
+   "t": "Remove steps and papers, then write the software.",
+   "s": [
+    [
+     "University of Manchester: why e-government projects fail",
+     "https://www.gdi.manchester.ac.uk/research/publications/working-paper-archive/igov/igov-wp14/"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Local help for ten years",
+   "t": "Contracts should pay for upkeep and training, not only for building (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: E-governance",
+     "https://www.drishtiias.com/to-the-points/Paper2/e-governance-1"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2019-gs2-18": [
+  {
+   "k": "data",
+   "h": "Agree: people do not know",
+   "t": "In a study of citizens’ charters, only about a quarter of users knew that they existed.",
+   "s": [
+    [
+     "Samuel Paul: India’s Citizen’s Charters (PAC study, 2007)",
+     "https://resources.pacindia.org//publications/research_papers/rp-Indias-Citizens-Charters-In-Search-of-a-Champion-SPaul.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Agree: not asked at design",
+   "t": "Jharkhand’s biometric ration system was planned without users. Families without a linked Aadhaar were 10 points more likely to get nothing.",
+   "s": [
+    [
+     "NBER: Aadhaar checks in Jharkhand ration shops",
+     "https://www.nber.org/papers/w26744.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Agree: weak village meetings",
+   "t": "A 2026 national study found low participation in Gram Sabhas.",
+   "s": [
+    [
+     "Drishti IAS: From devolution to self-governance",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/democratic-decentralisation-in-india-from-devolution-to-self-governance"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Agree: left off the list",
+   "t": "269 denotified communities are in no category, so they cannot even apply.",
+   "s": [
+    [
+     "Drishti IAS: Problems of denotified tribes",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/challenges-and-developments-related-with-denotified-tribes"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "practice",
+   "h": "When people take part: Meghalaya",
+   "t": "Its 2017 social audit law sends teams door to door, then holds public hearings.",
+   "s": [
+    [
+     "Ideas for India on Meghalaya",
+     "https://www.ideasforindia.in/topics/governance/institutionalising-social-audits-lessons-from-meghalaya"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "practice",
+   "h": "When people take part: Kerala",
+   "t": "Ward meetings choose beneficiaries and projects in the People’s Plan.",
+   "s": [
+    [
+     "SDG16 Plus on Kerala",
+     "https://www.sdg16.plus/policies/participatory-development-plan-kerala-india/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "scheme",
+   "h": "When people take part: self-help groups",
+   "t": "Over 10 crore rural women are in about 91 lakh groups. They carry news of schemes to each home.",
+   "s": [
+    [
+     "Drishti IAS: India’s welfare architecture",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-welfare-architecture-equity-efficiency-and-empowerment"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Other causes too",
+   "t": "Vacant posts and thin budgets matter as well: 2.13 lakh anganwadi posts were empty in 2026.",
+   "s": [
+    [
+     "ThePrint, 22 June 2026",
+     "https://theprint.in/india/governance/over-2-13-lakh-anganwadi-posts-vacant-5000-centres-did-not-open-for-a-day-in-6-months-house-panel/2966967/"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "A say at four stages",
+   "t": "Consult at design, choose beneficiaries in the Gram Sabha, monitor by user groups, and audit in public.",
+   "s": [
+    [
+     "Ideas for India on Meghalaya",
+     "https://www.ideasforindia.in/topics/governance/institutionalising-social-audits-lessons-from-meghalaya"
+    ],
+    [
+     "SDG16 Plus on Kerala",
+     "https://www.sdg16.plus/policies/participatory-development-plan-kerala-india/"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Find the person",
+   "t": "Send village volunteers to homes of those who qualify but have not applied.",
+   "s": [
+    [
+     "Drishti IAS: Empowered panchayats",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/building-viksit-bharat-through-empowered-panchayats"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Plain wall notices",
+   "t": "Paint names, amounts and dates of each scheme on the panchayat wall.",
+   "s": [
+    [
+     "Drishti IAS: 21 years of the RTI Act",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/21-years-of-the-right-to-information-act-2005"
+    ]
+   ]
+  }
  ]
 }

@@ -2247,5 +2247,277 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2025-gs2-07": [
+  {
+   "k": "report",
+   "h": "Why projects fail: design and reality",
+   "t": "Richard Heeks (University of Manchester) found that most e-government projects in developing countries fail, fully or partly, because of the gap between design and life on the ground.",
+   "s": [
+    [
+     "University of Manchester: why e-government projects fail",
+     "https://www.gdi.manchester.ac.uk/research/publications/working-paper-archive/igov/igov-wp14/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Agree: Aadhaar checks in Jharkhand ration shops",
+   "t": "A field study found that they did not cut leakage. The chance of a family getting nothing rose by 2.4 points, and failed trips doubled.",
+   "s": [
+    [
+     "NBER: Aadhaar checks in Jharkhand ration shops",
+     "https://www.nber.org/papers/w26744.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "judgement",
+   "h": "Agree: Pragya Prasun v. Union of India, 2025",
+   "t": "Online KYC asked users to blink or turn the head. Blind persons and acid attack survivors could not do it. The Court gave 20 directions.",
+   "s": [
+    [
+     "LiveLaw on Pragya Prasun",
+     "https://www.livelaw.in/supreme-court/right-to-digital-access-part-of-article-21-supreme-court-directs-to-make-ekyc-process-accessible-to-persons-with-disabilities-290778"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Agree: websites",
+   "t": "About 98% of websites do not meet accessibility standards.",
+   "s": [
+    [
+     "Drishti IAS: Accessibility and empowerment",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/accessibility-and-empowerment-of-pwds"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Agree: users are not ready",
+   "t": "Only 25% of rural homes are digitally literate, against 61% of urban homes.",
+   "s": [
+    [
+     "Drishti IAS: Kerala, digitally literate State",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/kerala-first-digitally-literate-state-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Other side: back-end work is needed",
+   "t": "Joining databases helped remove 5.87 crore fake ration cards and 4.23 crore duplicate gas connections.",
+   "s": [
+    [
+     "Drishti IAS: Ten years of Digital India",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/10-years-of-digital-india"
+    ]
+   ]
+  },
+  {
+   "k": "practice",
+   "h": "Other side: user-first examples",
+   "t": "UMANG gives over 2,300 services in 23 languages. Over 6.5 lakh village entrepreneurs run Common Service Centres for people who need help.",
+   "s": [
+    [
+     "Drishti IAS: Ten years of Digital India",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/10-years-of-digital-india"
+    ],
+    [
+     "Drishti IAS: India’s digital transformation",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-digital-transformation-and-growth-story"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "practice",
+   "h": "Bhoomi, Karnataka",
+   "t": "It began from the farmer’s need for a land record at a kiosk, and served 6.7 million farmers.",
+   "s": [
+    [
+     "Drishti IAS: E-governance",
+     "https://www.drishtiias.com/to-the-points/Paper2/e-governance-1"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Test with weak users first",
+   "t": "No service goes live until older, disabled and first-time users can finish it alone (our suggestion).",
+   "s": [
+    [
+     "LiveLaw on Pragya Prasun",
+     "https://www.livelaw.in/supreme-court/right-to-digital-access-part-of-article-21-supreme-court-directs-to-make-ekyc-process-accessible-to-persons-with-disabilities-290778"
+    ],
+    [
+     "University of Manchester: why e-government projects fail",
+     "https://www.gdi.manchester.ac.uk/research/publications/working-paper-archive/igov/igov-wp14/"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Always keep an offline door",
+   "t": "A manual override at the ration shop or office when the machine fails.",
+   "s": [
+    [
+     "NBER: Aadhaar checks in Jharkhand ration shops",
+     "https://www.nber.org/papers/w26744.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Voice and local language",
+   "t": "Build services on Bhashini, so that people can speak in place of typing.",
+   "s": [
+    [
+     "Drishti IAS: From devolution to self-governance",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/democratic-decentralisation-in-india-from-devolution-to-self-governance"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2025-gs2-17": [
+  {
+   "k": "data",
+   "h": "Agree: panchayats decide little",
+   "t": "The national devolution score is 43.9%. Most panchayat money comes tied to purposes fixed above.",
+   "s": [
+    [
+     "Drishti IAS: Status of devolution, 2024",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/status-of-devolution-to-panchayats-in-states-2024-report"
+    ],
+    [
+     "Drishti IAS: Empowered panchayats",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/building-viksit-bharat-through-empowered-panchayats"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Agree: money flows down with orders",
+   "t": "About 80% of panchayat revenue is from the Centre and 15% from States (RBI, 2022-23).",
+   "s": [
+    [
+     "Drishti IAS: RBI on panchayat finances",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/finances-of-panchayati-raj-institutions"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Agree: one design for all",
+   "t": "Biometric checks in Jharkhand were ordered from above. They shut out some of the poor, and the village had no power to fix it.",
+   "s": [
+    [
+     "NBER: Aadhaar checks in Jharkhand ration shops",
+     "https://www.nber.org/papers/w26744.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "practice",
+   "h": "Against: Kerala’s People’s Plan",
+   "t": "Local bodies got funds and planned through ward meetings, so the problem and the decision sat in the same place.",
+   "s": [
+    [
+     "SDG16 Plus on Kerala",
+     "https://www.sdg16.plus/policies/participatory-development-plan-kerala-india/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "practice",
+   "h": "Against: Aspirational Districts",
+   "t": "The Collector sets priorities from local data. A UNDP study found gains over similar districts.",
+   "s": [
+    [
+     "UNDP appraisal of Aspirational Districts",
+     "https://niti.gov.in/sites/default/files/2023-03/Aspirational-Districts-Programme-An-Appraisal.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "practice",
+   "h": "Against: community-led sanitation",
+   "t": "In Mosmoil village, Bangladesh (2000), people mapped their own problem and built their own toilets.",
+   "s": [
+    [
+     "ADB: Kamal Kar and CLTS",
+     "https://www.adb.org/features/kamal-kar-community-led-total-sanitation"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Why some decisions stay at the top",
+   "t": "Disease control, big dams, tax and equity between regions need a wider view. Local elites can also capture funds.",
+   "s": [
+    [
+     "Drishti IAS: From devolution to self-governance",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/democratic-decentralisation-in-india-from-devolution-to-self-governance"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Local does not mean ready",
+   "t": "61.2% of panchayats are only “aspirants” in the Advancement Index, and Gram Sabha attendance is low.",
+   "s": [
+    [
+     "Drishti IAS: Panchayat Advancement Index",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/panchayat-advancement-index"
+    ],
+    [
+     "Drishti IAS: From devolution to self-governance",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/democratic-decentralisation-in-india-from-devolution-to-self-governance"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Decide at the lowest able level",
+   "t": "Follow subsidiarity: the Centre sets goals, the State funds, the panchayat chooses the method.",
+   "s": [
+    [
+     "Drishti IAS: From devolution to self-governance",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/democratic-decentralisation-in-india-from-devolution-to-self-governance"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Untied money",
+   "t": "Give a share of every scheme as free funds for local needs.",
+   "s": [
+    [
+     "Drishti IAS: Empowered panchayats",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/building-viksit-bharat-through-empowered-panchayats"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Two-way data",
+   "t": "Let village data reach the State and come back as a village report card.",
+   "s": [
+    [
+     "Drishti IAS: Panchayat Advancement Index",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/panchayat-advancement-index"
+    ]
+   ]
+  }
  ]
 }

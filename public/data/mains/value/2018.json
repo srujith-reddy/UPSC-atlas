@@ -1889,5 +1889,394 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2018-gs2-08": [
+  {
+   "k": "data",
+   "h": "Meaning of “use value”",
+   "t": "Information has value only when a person can find it, understand it and act on it.",
+   "s": [
+    [
+     "Drishti IAS: Mains 2024 GS 2 answers",
+     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/general-studies-paper-2-2024"
+    ]
+   ]
+  },
+  {
+   "k": "practice",
+   "h": "High use value: Bhoomi",
+   "t": "A farmer gets a land record at a kiosk and can use it for a bank loan. 6.7 million farmers were covered.",
+   "s": [
+    [
+     "Drishti IAS: E-governance",
+     "https://www.drishtiias.com/to-the-points/Paper2/e-governance-1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "practice",
+   "h": "High use value: Jan Soochna Portal",
+   "t": "Rajasthan puts lists of beneficiaries online, so a village can spot a false name.",
+   "s": [
+    [
+     "Drishti IAS: 21 years of the RTI Act",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/21-years-of-the-right-to-information-act-2005"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "practice",
+   "h": "High use value: SVAMITVA",
+   "t": "Drone maps become property cards that a family can show for a loan or a tax record.",
+   "s": [
+    [
+     "Drishti IAS: From devolution to self-governance",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/democratic-decentralisation-in-india-from-devolution-to-self-governance"
+    ]
+   ]
+  },
+  {
+   "k": "practice",
+   "h": "High use value: Aspirational Districts",
+   "t": "Monthly data on 49 indicators tells a Collector where to act. Gadchiroli came first in the April to June 2026 ranking.",
+   "s": [
+    [
+     "Drishti IAS: Gadchiroli tops the ranking",
+     "https://www.drishtiias.com/state-pcs-current-affairs/gadchiroli-tops-niti-aayogs-aspirational-districts-programme-ranking"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Low use value: data nobody can read",
+   "t": "Section 4 of RTI needs 16 kinds of information online. Much of it is in old or scanned files.",
+   "s": [
+    [
+     "Drishti IAS: 21 years of the RTI Act",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/21-years-of-the-right-to-information-act-2005"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Low use value: language and skill",
+   "t": "Only 25% of rural homes are digitally literate.",
+   "s": [
+    [
+     "Drishti IAS: Kerala, digitally literate State",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/kerala-first-digitally-literate-state-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Technology without value",
+   "t": "In Jharkhand, new ration shop machines did not cut leakage but shut out some of the poor.",
+   "s": [
+    [
+     "NBER: Aadhaar checks in Jharkhand ration shops",
+     "https://www.nber.org/papers/w26744.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Publish for use",
+   "t": "Short, local language, village-wise lists on a phone and on the panchayat wall.",
+   "s": [
+    [
+     "Drishti IAS: 21 years of the RTI Act",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/21-years-of-the-right-to-information-act-2005"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Measure use, not uploads",
+   "t": "Judge a portal by problems solved, not by pages or downloads (our suggestion).",
+   "s": [
+    [
+     "University of Manchester: why e-government projects fail",
+     "https://www.gdi.manchester.ac.uk/research/publications/working-paper-archive/igov/igov-wp14/"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2018-gs2-18": [
+  {
+   "k": "data",
+   "h": "Why it is an ideal tool",
+   "t": "It tells the citizen the service, the time, the fee, the officer in charge and where to complain.",
+   "s": [
+    [
+     "Drishti IAS: Model Panchayat Citizens Charter",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/model-panchayat-citizens-charter"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "It does raise satisfaction",
+   "t": "29% of users were satisfied where charters were on display, against 15% where they were not.",
+   "s": [
+    [
+     "Samuel Paul: India’s Citizen’s Charters (PAC study, 2007)",
+     "https://resources.pacindia.org//publications/research_papers/rp-Indias-Citizens-Charters-In-Search-of-a-Champion-SPaul.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Limit: weak content",
+   "t": "None of 200 charters studied had all ten essential parts. About half had no clear service standard or complaint details.",
+   "s": [
+    [
+     "Samuel Paul: India’s Citizen’s Charters (PAC study, 2007)",
+     "https://resources.pacindia.org//publications/research_papers/rp-Indias-Citizens-Charters-In-Search-of-a-Champion-SPaul.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Limit: hidden from view",
+   "t": "Only 14% of offices displayed service standards.",
+   "s": [
+    [
+     "Samuel Paul: India’s Citizen’s Charters (PAC study, 2007)",
+     "https://resources.pacindia.org//publications/research_papers/rp-Indias-Citizens-Charters-In-Search-of-a-Champion-SPaul.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Limit: made without people",
+   "t": "Only a third of officials had a role in writing the charter. Many were copied from a template.",
+   "s": [
+    [
+     "Samuel Paul: India’s Citizen’s Charters (PAC study, 2007)",
+     "https://resources.pacindia.org//publications/research_papers/rp-Indias-Citizens-Charters-In-Search-of-a-Champion-SPaul.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Limit: no right behind it",
+   "t": "Fewer than 1 in 20 promised compensation, and the 2011 Bill on time-bound services lapsed in 2014.",
+   "s": [
+    [
+     "Samuel Paul: India’s Citizen’s Charters (PAC study, 2007)",
+     "https://resources.pacindia.org//publications/research_papers/rp-Indias-Citizens-Charters-In-Search-of-a-Champion-SPaul.pdf"
+    ],
+    [
+     "Drishti IAS: Model Panchayat Citizens Charter",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/model-panchayat-citizens-charter"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "committee",
+   "h": "Second ARC: Sevottam",
+   "t": "Joins three things: charter, complaint redress and capacity to deliver.",
+   "s": [
+    [
+     "Drishti IAS: CPGRAMS and Sevottam",
+     "https://www.drishtiias.com/state-pcs-current-affairs/35th-report-on-cpgrams"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "scheme",
+   "h": "New step",
+   "t": "The Model Panchayat Citizens Charter covers 29 sectors.",
+   "s": [
+    [
+     "Drishti IAS: Model Panchayat Citizens Charter",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/model-panchayat-citizens-charter"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "One size does not fit all",
+   "t": "Write each charter at the local office with its users and front-line staff.",
+   "s": [
+    [
+     "Samuel Paul: India’s Citizen’s Charters (PAC study, 2007)",
+     "https://resources.pacindia.org//publications/research_papers/rp-Indias-Citizens-Charters-In-Search-of-a-Champion-SPaul.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Compensation in law",
+   "t": "A small fixed payment for each day of delay.",
+   "s": [
+    [
+     "Samuel Paul: India’s Citizen’s Charters (PAC study, 2007)",
+     "https://resources.pacindia.org//publications/research_papers/rp-Indias-Citizens-Charters-In-Search-of-a-Champion-SPaul.pdf"
+    ],
+    [
+     "Drishti IAS: Model Panchayat Citizens Charter",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/model-panchayat-citizens-charter"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Review every year",
+   "t": "Print the date of the next review on the charter itself.",
+   "s": [
+    [
+     "Samuel Paul: India’s Citizen’s Charters (PAC study, 2007)",
+     "https://resources.pacindia.org//publications/research_papers/rp-Indias-Citizens-Charters-In-Search-of-a-Champion-SPaul.pdf"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2018-gs1-17": [
+  {
+   "k": "data",
+   "h": "Core strategies",
+   "t": "Build on each district’s strength, find quick gains, measure every month, and rank by progress (delta ranking). States are the main drivers.",
+   "s": [
+    [
+     "Drishti IAS: Aspirational Districts Programme",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/aspirational-districts-programme"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "What is measured",
+   "t": "49 indicators in five themes: health and nutrition, education, farming and water, financial inclusion and skills, and basic infrastructure.",
+   "s": [
+    [
+     "Drishti IAS: Gadchiroli tops the ranking",
+     "https://www.drishtiias.com/state-pcs-current-affairs/gadchiroli-tops-niti-aayogs-aspirational-districts-programme-ranking"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Convergence",
+   "t": "Central and State schemes are joined at the district, so that one goal uses many funds.",
+   "s": [
+    [
+     "Drishti IAS: Aspirational Districts Programme",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/aspirational-districts-programme"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Collaboration",
+   "t": "Central and State “Prabhari” officers work with the Collector, and with companies and NGOs.",
+   "s": [
+    [
+     "Drishti IAS: Aspirational Districts Programme",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/aspirational-districts-programme"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Competition",
+   "t": "Monthly ranks are public on the Champions of Change dashboard, and good districts get extra funds.",
+   "s": [
+    [
+     "Drishti IAS: Aspirational Districts Programme",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/aspirational-districts-programme"
+    ],
+    [
+     "Drishti IAS: Aspirational model and UNDP",
+     "https://www.drishtiias.com/loksabha-rajyasabha-discussions/the-big-picture-aspirational-model-inspiration-for-the-world"
+    ]
+   ]
+  },
+  {
+   "k": "report",
+   "h": "UNDP study",
+   "t": "Births attended by skilled staff at home rose by 9.6%, and 5.8% more pregnant women with severe anaemia were treated.",
+   "s": [
+    [
+     "Drishti IAS: Aspirational model and UNDP",
+     "https://www.drishtiias.com/loksabha-rajyasabha-discussions/the-big-picture-aspirational-model-inspiration-for-the-world"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Malaria in Chhattisgarh",
+   "t": "Cases fell by 71% and 54% in two districts.",
+   "s": [
+    [
+     "Drishti IAS: Aspirational model and UNDP",
+     "https://www.drishtiias.com/loksabha-rajyasabha-discussions/the-big-picture-aspirational-model-inspiration-for-the-world"
+    ]
+   ]
+  },
+  {
+   "k": "case",
+   "h": "Gadchiroli, 2026",
+   "t": "A district once known for Maoist violence came first in the April to June 2026 ranking.",
+   "s": [
+    [
+     "Drishti IAS: Gadchiroli tops the ranking",
+     "https://www.drishtiias.com/state-pcs-current-affairs/gadchiroli-tops-niti-aayogs-aspirational-districts-programme-ranking"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Limits",
+   "t": "The rank rewards coverage more than quality. Officers may chase easy numbers.",
+   "s": [
+    [
+     "Drishti IAS: Aspirational Districts Programme",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/aspirational-districts-programme"
+    ],
+    [
+     "Drishti IAS: Aspirational model and UNDP",
+     "https://www.drishtiias.com/loksabha-rajyasabha-discussions/the-big-picture-aspirational-model-inspiration-for-the-world"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Fewer and better indicators",
+   "t": "Track learning and health results, not only textbooks sent.",
+   "s": [
+    [
+     "Drishti IAS: Aspirational Districts Programme",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/aspirational-districts-programme"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Outside checking",
+   "t": "Verify district data by a yearly sample survey.",
+   "s": [
+    [
+     "Drishti IAS: Aspirational model and UNDP",
+     "https://www.drishtiias.com/loksabha-rajyasabha-discussions/the-big-picture-aspirational-model-inspiration-for-the-world"
+    ]
+   ]
+  }
  ]
 }

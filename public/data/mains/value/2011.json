@@ -768,5 +768,681 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2011-gs1-09e": [
+  {
+   "k": "practice",
+   "h": "Applying online",
+   "t": "Candidates apply, pay the fee and download the admit card on the UPSC portal.",
+   "s": [
+    [
+     "Drishti IAS: Centenary of the UPSC",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/centenary-of-the-union-public-service-commission"
+    ]
+   ]
+  },
+  {
+   "k": "practice",
+   "h": "One registration",
+   "t": "One Time Registration was followed in 2025 by the Universal Registration Number, so a candidate does not fill the same details again.",
+   "s": [
+    [
+     "Drishti IAS: Centenary of the UPSC",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/centenary-of-the-union-public-service-commission"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "practice",
+   "h": "Safer examinations",
+   "t": "Face matching by AI was used for about 5.5 lakh candidates in the 2026 Preliminary Examination.",
+   "s": [
+    [
+     "Drishti IAS: Centenary of the UPSC",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/centenary-of-the-union-public-service-commission"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "practice",
+   "h": "PRATIBHA Setu, 2025",
+   "t": "Shares details of willing candidates who reached the interview but were not selected, so that other employers can hire them.",
+   "s": [
+    [
+     "Drishti IAS: UPSC at 100",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/upsc-100-navigating-civil-services-reforms"
+    ],
+    [
+     "Drishti IAS: Centenary of the UPSC",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/centenary-of-the-union-public-service-commission"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "practice",
+   "h": "Fair interviews",
+   "t": "Boards are assigned at random by computer.",
+   "s": [
+    [
+     "Drishti IAS: Centenary of the UPSC",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/centenary-of-the-union-public-service-commission"
+    ]
+   ]
+  },
+  {
+   "k": "practice",
+   "h": "Reaching aspirants",
+   "t": "Live online town halls by the Chairman and the “My UPSC Interview” portal.",
+   "s": [
+    [
+     "Drishti IAS: UPSC at 100",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/upsc-100-navigating-civil-services-reforms"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Help for rural candidates",
+   "t": "Free form filling at Common Service Centres, and support for candidates with disabilities on the portal (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: India’s digital transformation",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-digital-transformation-and-growth-story"
+    ],
+    [
+     "LiveLaw on Pragya Prasun",
+     "https://www.livelaw.in/supreme-court/right-to-digital-access-part-of-article-21-supreme-court-directs-to-make-ekyc-process-accessible-to-persons-with-disabilities-290778"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2011-gs1-04e": [
+  {
+   "k": "case",
+   "h": "Benefit: Madhya Pradesh pilots, 2011-12",
+   "t": "SEWA and UNICEF gave small monthly cash to over 6,000 people. Food, school attendance and savings improved, and alcohol use did not rise.",
+   "s": [
+    [
+     "Wikipedia: Basic income pilots in India",
+     "https://en.wikipedia.org/wiki/Universal_basic_income_in_India"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Benefit: more work, not less",
+   "t": "Families with cash were about three times as likely to start a new business.",
+   "s": [
+    [
+     "Wikipedia: Basic income pilots in India",
+     "https://en.wikipedia.org/wiki/Universal_basic_income_in_India"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Benefit: less leakage",
+   "t": "The government says that direct transfers had saved Rs 3.35 lakh crore by 2024.",
+   "s": [
+    [
+     "Drishti IAS: How well DBT works",
+     "https://www.drishtiias.com/sambhav-daily-answer-writing-practice/papers/sambhav-2025/effective-are-direct-benefit-transfer-dbt-scheme-in-improving-the-outcomes-of-welfare-programs/print"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Benefit: women",
+   "t": "Money in her own account gives a woman more say. In the pilots, the child’s share went to the mother.",
+   "s": [
+    [
+     "Wikipedia: Basic income pilots in India",
+     "https://en.wikipedia.org/wiki/Universal_basic_income_in_India"
+    ]
+   ]
+  },
+  {
+   "k": "case",
+   "h": "Drawback: money may not arrive",
+   "t": "In a food cash trial in three Union Territories, 16% to 24% said they got nothing in one round.",
+   "s": [
+    [
+     "Study of food cash transfers in three Union Territories, 2017",
+     "https://econweb.ucsd.edu/~kamurali/papers/Other%20Writing/20170905_UT_DBT_Report.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Drawback: prices",
+   "t": "In Chandigarh and Puducherry, the cash could fall short by up to 20% of the value of the grain, as market prices differ.",
+   "s": [
+    [
+     "Study of food cash transfers in three Union Territories, 2017",
+     "https://econweb.ucsd.edu/~kamurali/papers/Other%20Writing/20170905_UT_DBT_Report.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Drawback: cost of travel",
+   "t": "Going to the bank and the market took more time and money than the ration shop. 63% had no ATM card.",
+   "s": [
+    [
+     "Study of food cash transfers in three Union Territories, 2017",
+     "https://econweb.ucsd.edu/~kamurali/papers/Other%20Writing/20170905_UT_DBT_Report.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Drawback: wrong lists",
+   "t": "Cash sent to a wrong BPL list only moves the error faster.",
+   "s": [
+    [
+     "Study of food cash transfers in three Union Territories, 2017",
+     "https://econweb.ucsd.edu/~kamurali/papers/Other%20Writing/20170905_UT_DBT_Report.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Drawback: supply side",
+   "t": "Cash cannot buy a service that does not exist in the village, such as a clinic.",
+   "s": [
+    [
+     "Drishti IAS: How well DBT works",
+     "https://www.drishtiias.com/sambhav-daily-answer-writing-practice/papers/sambhav-2025/effective-are-direct-benefit-transfer-dbt-scheme-in-improving-the-outcomes-of-welfare-programs/print"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Link cash to prices",
+   "t": "Raise the amount every six months with local food prices.",
+   "s": [
+    [
+     "Study of food cash transfers in three Union Territories, 2017",
+     "https://econweb.ucsd.edu/~kamurali/papers/Other%20Writing/20170905_UT_DBT_Report.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Cash plus services",
+   "t": "Keep ration shops and clinics running in remote blocks, and add cash on top.",
+   "s": [
+    [
+     "Study of food cash transfers in three Union Territories, 2017",
+     "https://econweb.ucsd.edu/~kamurali/papers/Other%20Writing/20170905_UT_DBT_Report.pdf"
+    ],
+    [
+     "Wikipedia: Basic income pilots in India",
+     "https://en.wikipedia.org/wiki/Universal_basic_income_in_India"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2011-gs1-07f": [
+  {
+   "k": "data",
+   "h": "Origin",
+   "t": "Began in Mosmoil village, Rajshahi, Bangladesh, in 2000 with Kamal Kar.",
+   "s": [
+    [
+     "ADB: Kamal Kar and CLTS",
+     "https://www.adb.org/features/kamal-kar-community-led-total-sanitation"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Method",
+   "t": "The village maps where people defecate and walks through it. Disgust and pride “trigger” people to stop. No toilet subsidy is given.",
+   "s": [
+    [
+     "ADB: Kamal Kar and CLTS",
+     "https://www.adb.org/features/kamal-kar-community-led-total-sanitation"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Spread",
+   "t": "Within about nine years it had reached 43 countries.",
+   "s": [
+    [
+     "ADB: Kamal Kar and CLTS",
+     "https://www.adb.org/features/kamal-kar-community-led-total-sanitation"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Evidence is mixed",
+   "t": "A 2018 review of 200 documents found less open defecation, but weak proof of better health and of villages staying free of it.",
+   "s": [
+    [
+     "Review of CLTS evidence, 2018",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC6066338"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Criticism",
+   "t": "Shaming can turn into pressure on the poor, and cheap toilets may fall out of use.",
+   "s": [
+    [
+     "Review of CLTS evidence, 2018",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC6066338"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "In India",
+   "t": "The Total Sanitation Campaign (1999) and Swachh Bharat took up behaviour change, but also gave money for toilets.",
+   "s": [
+    [
+     "Drishti IAS: Making SBM-Grameen work",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/making-sbm-grameen-more-transformative"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Follow-up visits",
+   "t": "Go back for at least a year after a village is declared free of open defecation.",
+   "s": [
+    [
+     "Review of CLTS evidence, 2018",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC6066338"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2011-gs1-01d": [
+  {
+   "k": "data",
+   "h": "Purpose",
+   "t": "Passed in 1994 to stop female foeticide, as the child sex ratio was falling and tests were being misused.",
+   "s": [
+    [
+     "Drishti on the PC&PNDT Act",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/pc-pndt-act-in-the-digital-age"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Feature: registration",
+   "t": "Every genetic centre, laboratory and clinic must register.",
+   "s": [
+    [
+     "Drishti on the PC&PNDT Act",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/pc-pndt-act-in-the-digital-age"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Feature: what is banned",
+   "t": "No test to find or tell the sex of the foetus, and no advertisement for it.",
+   "s": [
+    [
+     "Drishti on the PC&PNDT Act",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/pc-pndt-act-in-the-digital-age"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Feature: bodies and penalties",
+   "t": "Supervisory boards and Appropriate Authorities. Offences are cognisable, non-bailable and cannot be settled privately, with jail of up to three to five years.",
+   "s": [
+    [
+     "Drishti on the PC&PNDT Act",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/pc-pndt-act-in-the-digital-age"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "2003 change: before conception",
+   "t": "The law now covers sex selection before conception too, and so the name was changed.",
+   "s": [
+    [
+     "Drishti on the PC&PNDT Act",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/pc-pndt-act-in-the-digital-age"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "2003 change: ultrasound",
+   "t": "Ultrasound and imaging machines were clearly brought in, and authorities got powers of search and seizure.",
+   "s": [
+    [
+     "Drishti on the PC&PNDT Act",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/pc-pndt-act-in-the-digital-age"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Implication: some gain",
+   "t": "Sex ratio at birth rose from 904 girls per 1,000 boys in 2019 to 917 in 2023 (SRS).",
+   "s": [
+    [
+     "Drishti on the PC&PNDT Act",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/pc-pndt-act-in-the-digital-age"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Implication: uneven",
+   "t": "Among registered births in 2023, Jharkhand had 899 and Bihar 900, against 967 in Kerala.",
+   "s": [
+    [
+     "Drishti IAS: Vital statistics 2023",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-vital-statistics-report-2023"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Implication: few convictions",
+   "t": "The family and the clinic both want silence, so no one complains.",
+   "s": [
+    [
+     "Drishti on the PC&PNDT Act",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/pc-pndt-act-in-the-digital-age"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Track each machine",
+   "t": "Match scan records with births, clinic by clinic, in low-ratio districts.",
+   "s": [
+    [
+     "Drishti on the PC&PNDT Act",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/pc-pndt-act-in-the-digital-age"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Police and doctors together",
+   "t": "Give the Appropriate Authority a small trained police team, as raids need powers of arrest.",
+   "s": [
+    [
+     "Drishti IAS: High Court on the PC&PNDT Act",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/pre-conception-and-pre-natal-diagnostic-techniques-pcpndt-act-1994"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2011-gs1-04b": [
+  {
+   "k": "data",
+   "h": "What it is",
+   "t": "A central scheme that gives grants to NGOs working for persons with disabilities. It is now called the Deendayal Divyangjan Rehabilitation Scheme.",
+   "s": [
+    [
+     "myScheme: Deendayal Divyangjan Rehabilitation Scheme",
+     "https://www.myscheme.gov.in/schemes/dddrs"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Aim",
+   "t": "Equal opportunity, equity and social justice, and to encourage voluntary action for the disability law.",
+   "s": [
+    [
+     "myScheme: Deendayal Divyangjan Rehabilitation Scheme",
+     "https://www.myscheme.gov.in/schemes/dddrs"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "What it funds",
+   "t": "Early intervention, special schools, home-based and community-based rehabilitation, half-way homes, low vision centres, and work for leprosy-cured persons.",
+   "s": [
+    [
+     "myScheme: Deendayal Divyangjan Rehabilitation Scheme",
+     "https://www.myscheme.gov.in/schemes/dddrs"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Who can apply",
+   "t": "A registered society, trust or non-profit company that is at least two years old. It must register on NGO Darpan and apply on e-Anudaan.",
+   "s": [
+    [
+     "myScheme: Deendayal Divyangjan Rehabilitation Scheme",
+     "https://www.myscheme.gov.in/schemes/dddrs"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "What the grant covers",
+   "t": "Regular costs, and one-time items such as furniture, equipment and books.",
+   "s": [
+    [
+     "myScheme: Deendayal Divyangjan Rehabilitation Scheme",
+     "https://www.myscheme.gov.in/schemes/dddrs"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Strength",
+   "t": "NGOs reach homes that government centres do not, and care is given near the family.",
+   "s": [
+    [
+     "myScheme: Deendayal Divyangjan Rehabilitation Scheme",
+     "https://www.myscheme.gov.in/schemes/dddrs"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Limit",
+   "t": "Spread is uneven, as grants go where good NGOs already exist. Children in remote districts may be left out.",
+   "s": [
+    [
+     "myScheme: Deendayal Divyangjan Rehabilitation Scheme",
+     "https://www.myscheme.gov.in/schemes/dddrs"
+    ],
+    [
+     "Drishti IAS: Empowering persons with disabilities",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/empowering-persons-with-disabilities-in-india"
+    ]
+   ]
+  },
+  {
+   "k": "committee",
+   "h": "Parliamentary committee, 2025",
+   "t": "Only 74 of 325 planned district rehabilitation centres were working, so NGOs carry much of the load.",
+   "s": [
+    [
+     "OrissaPost, 21 Aug 2025",
+     "https://www.orissapost.com/parliament-panel-flags-poor-fund-use-reduced-targets-in-disability-schemes/"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Fund the empty districts first",
+   "t": "Invite and train NGOs in districts that have no project.",
+   "s": [
+    [
+     "myScheme: Deendayal Divyangjan Rehabilitation Scheme",
+     "https://www.myscheme.gov.in/schemes/dddrs"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2011-gs1-05d": [
+  {
+   "k": "data",
+   "h": "Problem: stigma",
+   "t": "The Criminal Tribes Act, 1871 called whole communities “born criminals”. It ended in 1952, but police suspicion stayed.",
+   "s": [
+    [
+     "Drishti IAS: Idate Commission",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/idate-commission-report"
+    ],
+    [
+     "Drishti IAS: SEED scheme",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/seed-scheme-for-dnt-communities"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Problem: another law in its place",
+   "t": "Habitual offender laws came next. The NHRC has asked for their repeal.",
+   "s": [
+    [
+     "Drishti IAS: Idate Commission",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/idate-commission-report"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Problem: not counted",
+   "t": "The Renke Commission (2008) put them at 10 to 12 crore people. Census 2027 will list them for the first time in about a century.",
+   "s": [
+    [
+     "Drishti IAS: Denotified tribes in Census 2027",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/denotified-tribes-to-be-enumerated-in-census-2027"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Problem: not on any list",
+   "t": "269 of 1,526 communities are not classed as SC, ST or OBC.",
+   "s": [
+    [
+     "Drishti IAS: Problems of denotified tribes",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/challenges-and-developments-related-with-denotified-tribes"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Problem: no papers",
+   "t": "Many cannot get caste certificates, as they have no fixed address or land.",
+   "s": [
+    [
+     "Drishti IAS: Problems of denotified tribes",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/challenges-and-developments-related-with-denotified-tribes"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Problem: lost livelihoods",
+   "t": "Forest, animal and entertainment laws ended old trades such as snake charming and street shows.",
+   "s": [
+    [
+     "Drishti IAS: Problems of denotified tribes",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/challenges-and-developments-related-with-denotified-tribes"
+    ]
+   ]
+  },
+  {
+   "k": "committee",
+   "h": "Idate Commission",
+   "t": "Wanted a third schedule in the SC/ST Prevention of Atrocities Act to protect these communities.",
+   "s": [
+    [
+     "Drishti IAS: Idate Commission",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/idate-commission-report"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "scheme",
+   "h": "SEED, 2022",
+   "t": "Rs 200 crore over five years for coaching, health insurance, livelihood and housing.",
+   "s": [
+    [
+     "Drishti IAS: SEED scheme",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/seed-scheme-for-dnt-communities"
+    ],
+    [
+     "Drishti IAS: Problems of denotified tribes",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/challenges-and-developments-related-with-denotified-tribes"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Certificate by self-declaration",
+   "t": "Accept the Gram Sabha’s word where no paper exists, with a check later.",
+   "s": [
+    [
+     "Drishti IAS: Problems of denotified tribes",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/challenges-and-developments-related-with-denotified-tribes"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Repeal habitual offender laws",
+   "t": "And train police not to treat birth as a sign of crime.",
+   "s": [
+    [
+     "Drishti IAS: Idate Commission",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/idate-commission-report"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Schools that travel",
+   "t": "Seasonal hostels and transfer cards for children of moving families.",
+   "s": [
+    [
+     "Drishti IAS: Problems of denotified tribes",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/challenges-and-developments-related-with-denotified-tribes"
+    ]
+   ]
+  }
  ]
 }

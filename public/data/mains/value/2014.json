@@ -2023,5 +2023,413 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2014-gs2-15": [
+  {
+   "k": "data",
+   "h": "Different aims",
+   "t": "Aadhaar is an identity number for residents. The National Population Register (NPR) lists usual residents under the Citizenship Rules, 2003, as a first step to a register of citizens.",
+   "s": [
+    [
+     "Drishti IAS: National Population Register",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-population-register-3"
+    ],
+    [
+     "Drishti IAS: Aadhaar is not proof of citizenship",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/aadhaar-is-not-a-proof-of-citizenship"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "For one scheme: overlap",
+   "t": "Both took biometrics from the same people, so the public paid twice for the same work.",
+   "s": [
+    [
+     "Drishti IAS: National Population Register",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-population-register-3"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "For keeping both: different law",
+   "t": "NPR rests on the Citizenship Act and is compulsory. Aadhaar, by Section 9 of its Act, proves neither citizenship nor domicile.",
+   "s": [
+    [
+     "Drishti IAS: National Population Register",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-population-register-3"
+    ],
+    [
+     "Drishti IAS: Aadhaar is not proof of citizenship",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/aadhaar-is-not-a-proof-of-citizenship"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "judgement",
+   "h": "Aadhaar judgment, 2018",
+   "t": "Upheld Aadhaar for subsidies and benefits. Stopped private firms from demanding it, and ended compulsory linking with SIM cards.",
+   "s": [
+    [
+     "Supreme Court Observer: Aadhaar judgment",
+     "https://www.scobserver.in/reports/constitutionality-of-aadhaar-justice-k-s-puttaswamy-union-of-india-judgment-in-plain-english/"
+    ],
+    [
+     "Drishti IAS: Aadhaar amendment, 2018",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/lok-sabha-passes-the-aadhaar-and-other-laws-amendment-bill-2018"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "judgement",
+   "h": "The warning in the dissent",
+   "t": "Justice Chandrachud said that denying benefits because of authentication failure harms dignity.",
+   "s": [
+    [
+     "Supreme Court Observer: Aadhaar judgment",
+     "https://www.scobserver.in/reports/constitutionality-of-aadhaar-justice-k-s-puttaswamy-union-of-india-judgment-in-plain-english/"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Development gain",
+   "t": "Direct transfers of Rs 44 lakh crore by April 2025, and 4.23 crore duplicate gas connections removed.",
+   "s": [
+    [
+     "Drishti IAS: Ten years of Digital India",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/10-years-of-digital-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Limit to equitable growth",
+   "t": "In Jharkhand ration shops, Aadhaar checks did not cut leakage and shut out some of the poor.",
+   "s": [
+    [
+     "NBER: Aadhaar checks in Jharkhand ration shops",
+     "https://www.nber.org/papers/w26744.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "NPR today",
+   "t": "It covers 119 crore residents after the 2015 update. Fears over its link with a citizens’ register remain.",
+   "s": [
+    [
+     "Drishti IAS: National Population Register",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-population-register-3"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "One collection, two uses",
+   "t": "Collect biometrics once, and keep benefit data and citizenship data apart by law.",
+   "s": [
+    [
+     "Drishti IAS: National Population Register",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-population-register-3"
+    ],
+    [
+     "Supreme Court Observer: Aadhaar judgment",
+     "https://www.scobserver.in/reports/constitutionality-of-aadhaar-justice-k-s-puttaswamy-union-of-india-judgment-in-plain-english/"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "No denial for a failed match",
+   "t": "Accept another identity paper on the same day.",
+   "s": [
+    [
+     "NBER: Aadhaar checks in Jharkhand ration shops",
+     "https://www.nber.org/papers/w26744.pdf"
+    ],
+    [
+     "Supreme Court Observer: Aadhaar judgment",
+     "https://www.scobserver.in/reports/constitutionality-of-aadhaar-justice-k-s-puttaswamy-union-of-india-judgment-in-plain-english/"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2014-gs2-11": [
+  {
+   "k": "data",
+   "h": "The gap in business",
+   "t": "Scheduled Castes own 6.8% and Scheduled Tribes 2.1% of registered small firms. The general category owns 61.8%.",
+   "s": [
+    [
+     "Scroll: caste and small firms",
+     "https://scroll.in/latest/1021823/scroll_in"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "report",
+   "h": "Not explained by schooling or size alone",
+   "t": "A study by Natarajan and Sen found a large unexplained gap for SC firms. It points to bias and being left out of business networks.",
+   "s": [
+    [
+     "Open Magazine: caste and small firms",
+     "https://openthemagazine.com/india/how-caste-still-hinders-indias-small-entrepreneurs"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "How protection can hold back",
+   "t": "Schemes that stress land, forest, wages and reserved jobs may keep people in villages and in old trades.",
+   "s": [
+    [
+     "Open Magazine: caste and small firms",
+     "https://openthemagazine.com/india/how-caste-still-hinders-indias-small-entrepreneurs"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Where the statement goes too far",
+   "t": "Protection of land and forest gives safety. Exclusion in cities comes more from lack of credit, contacts and rented space.",
+   "s": [
+    [
+     "Open Magazine: caste and small firms",
+     "https://openthemagazine.com/india/how-caste-still-hinders-indias-small-entrepreneurs"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "scheme",
+   "h": "Stand-Up India, 2016",
+   "t": "Loans of Rs 10 lakh to Rs 1 crore. Over 80% of the loans went to women, so SC and ST borrowers got a small part.",
+   "s": [
+    [
+     "Drishti IAS: Stand-Up India",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/stand-up-india-scheme-1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "scheme",
+   "h": "First-time entrepreneurs, 2025-26",
+   "t": "A new scheme for 5 lakh women, SC and ST first-time entrepreneurs.",
+   "s": [
+    [
+     "Drishti IAS: Budget 2025-26 and MSMEs",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/union-budget-2025-26-measures-to-boost-msmes"
+    ]
+   ]
+  },
+  {
+   "k": "scheme",
+   "h": "Government as buyer",
+   "t": "Ministries must buy 25% from small firms, with a part kept for SC and ST owners.",
+   "s": [
+    [
+     "Drishti IAS: Budget 2025-26 and MSMEs",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/union-budget-2025-26-measures-to-boost-msmes"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Productivity",
+   "t": "Firms owned by Scheduled Tribes have about half the productivity of others.",
+   "s": [
+    [
+     "Open Magazine: caste and small firms",
+     "https://openthemagazine.com/india/how-caste-still-hinders-indias-small-entrepreneurs"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Working capital, not only term loans",
+   "t": "Give SC and ST firms quick credit against government orders.",
+   "s": [
+    [
+     "Open Magazine: caste and small firms",
+     "https://openthemagazine.com/india/how-caste-still-hinders-indias-small-entrepreneurs"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Shop space in cities",
+   "t": "Keep a share of municipal shops and industrial plots for first-time SC and ST owners (our suggestion).",
+   "s": [
+    [
+     "Scroll: caste and small firms",
+     "https://scroll.in/latest/1021823/scroll_in"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Mentors and buyers",
+   "t": "Link each new firm with a large buyer for two years.",
+   "s": [
+    [
+     "Open Magazine: caste and small firms",
+     "https://openthemagazine.com/india/how-caste-still-hinders-indias-small-entrepreneurs"
+    ]
+   ]
+  }
+ ],
+ "cse-mains-2014-gs2-12": [
+  {
+   "k": "case",
+   "h": "For talent hunt: Khelo India to the podium",
+   "t": "Arundhati Choudhary won three Khelo India golds in a row, and then the Commonwealth title in the 70 kg class in 2026.",
+   "s": [
+    [
+     "Drishti IAS: Commonwealth Games 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/commonwealth-games-2026-and-future-of-sports-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "For talent hunt: a wide base",
+   "t": "Over 63,000 athletes have played in Khelo India Games since 2018.",
+   "s": [
+    [
+     "Drishti IAS: Commonwealth Games 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/commonwealth-games-2026-and-future-of-sports-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "scheme",
+   "h": "New push",
+   "t": "Rs 36,441 crore for 2026-27 to 2030-31, for feeder schools, centres of excellence and support to federations.",
+   "s": [
+    [
+     "Drishti IAS: New Khelo India scheme",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/revamped-khelo-india-scheme"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "practice",
+   "h": "Odisha model",
+   "t": "Spent on hostels, centres and hockey: 16 sports hostels in 15 districts, and Rs 100 crore promised to hockey (2021).",
+   "s": [
+    [
+     "Outlook on Haryana and Odisha",
+     "https://www.outlookindia.com/opinion/sports-news-indian-sports-looks-for-glory-beyond-cricket-news-305108"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "practice",
+   "h": "Haryana model",
+   "t": "Cash awards of about Rs 150 crore a year (2021), and Rs 5 lakh to each athlete before the Tokyo Games. It rewards and also prepares.",
+   "s": [
+    [
+     "Outlook on Haryana and Odisha",
+     "https://www.outlookindia.com/opinion/sports-news-indian-sports-looks-for-glory-beyond-cricket-news-305108"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Merit of rewards",
+   "t": "They give a poor athlete’s family security, and they make sport a respectable career.",
+   "s": [
+    [
+     "Outlook on Haryana and Odisha",
+     "https://www.outlookindia.com/opinion/sports-news-indian-sports-looks-for-glory-beyond-cricket-news-305108"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Weakness of rewards",
+   "t": "They come after success and reach a few. They do not help the many who drop out for want of food, coaching or gear.",
+   "s": [
+    [
+     "Drishti IAS: Commonwealth Games 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/commonwealth-games-2026-and-future-of-sports-in-india"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Weakness of elite schemes",
+   "t": "The Target Olympic Podium Scheme spends mostly on proven champions, so there is a gap below.",
+   "s": [
+    [
+     "Drishti IAS: Commonwealth Games 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/commonwealth-games-2026-and-future-of-sports-in-india"
+    ]
+   ]
+  },
+  {
+   "k": "report",
+   "h": "National Sports Policy, 2025",
+   "t": "Links sport with the National Education Policy and aims at the 2036 Olympics.",
+   "s": [
+    [
+     "Drishti IAS: National Sports Policy 2025",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-sports-policy-2025"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Pay early",
+   "t": "Shift part of prize money to monthly support for athletes aged 12 to 18.",
+   "s": [
+    [
+     "Drishti IAS: Commonwealth Games 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/commonwealth-games-2026-and-future-of-sports-in-india"
+    ],
+    [
+     "Drishti IAS: New Khelo India scheme",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/revamped-khelo-india-scheme"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Reward the first coach",
+   "t": "Share every medal prize with the school and village coach.",
+   "s": [
+    [
+     "Drishti IAS: Commonwealth Games 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/commonwealth-games-2026-and-future-of-sports-in-india"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "District sports plans",
+   "t": "Map fields, schools and local games, and link each to a State centre.",
+   "s": [
+    [
+     "Drishti IAS: Commonwealth Games 2026",
+     "https://www.drishtiias.com/daily-updates/daily-news-editorials/commonwealth-games-2026-and-future-of-sports-in-india"
+    ]
+   ]
+  }
  ]
 }

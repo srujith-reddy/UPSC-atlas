@@ -2404,5 +2404,148 @@
     ]
    ]
   }
+ ],
+ "cse-mains-2021-gs2-16": [
+  {
+   "k": "data",
+   "h": "The gap",
+   "t": "25% of rural homes are digitally literate, against 61% of urban homes.",
+   "s": [
+    [
+     "Drishti IAS: Kerala, digitally literate State",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/kerala-first-digitally-literate-state-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Hinders money and jobs",
+   "t": "In Bihar 42% of men but only 7% of women use digital payments. Such people miss credit, wages and markets online.",
+   "s": [
+    [
+     "Women’s digital connectivity report, June 2026",
+     "https://gxdhub.org/wp-content/uploads/2026/07/Accelerating-Meaningful-Digital-Connectivity-for-Women-in-India_June-2026.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "case",
+   "h": "Hinders food security",
+   "t": "When ration shops in Jharkhand moved to biometric checks, families without a linked Aadhaar had a 10-point higher chance of getting nothing.",
+   "s": [
+    [
+     "NBER: Aadhaar checks in Jharkhand ration shops",
+     "https://www.nber.org/papers/w26744.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "data",
+   "h": "Hinders learning",
+   "t": "School lessons moved online in the pandemic. Children without a device or network lost touch with study.",
+   "s": [
+    [
+     "Drishti IAS: Kerala, digitally literate State",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/kerala-first-digitally-literate-state-in-india"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Not the only cause",
+   "t": "Low schooling, poverty, caste and gender norms also hold back development. Digital gaps add to them.",
+   "s": [
+    [
+     "Women’s digital connectivity report, June 2026",
+     "https://gxdhub.org/wp-content/uploads/2026/07/Accelerating-Meaningful-Digital-Connectivity-for-Women-in-India_June-2026.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "data",
+   "h": "Other side: fast change",
+   "t": "Data cost fell from Rs 308 per GB in 2014 to about Rs 9 in 2022. BharatNet has reached over 2.15 lakh panchayats.",
+   "s": [
+    [
+     "Drishti IAS: Ten years of Digital India",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/10-years-of-digital-india"
+    ],
+    [
+     "Drishti IAS: India’s digital transformation",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-digital-transformation-and-growth-story"
+    ]
+   ]
+  },
+  {
+   "k": "scheme",
+   "h": "PMGDISHA",
+   "t": "6.39 crore rural people were trained by March 2024, above the target of 6 crore.",
+   "s": [
+    [
+     "Drishti IAS: India’s digital transformation",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-digital-transformation-and-growth-story"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "practice",
+   "h": "Kerala’s Akshaya centres",
+   "t": "Started in 2002, they trained people near home. Kerala became the first fully digitally literate State.",
+   "s": [
+    [
+     "Drishti IAS: Kerala, digitally literate State",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/kerala-first-digitally-literate-state-in-india"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "scheme",
+   "h": "Common Service Centres",
+   "t": "Over 6.5 lakh village entrepreneurs help people who have no device or skill.",
+   "s": [
+    [
+     "Drishti IAS: India’s digital transformation",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-digital-transformation-and-growth-story"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Women trainers",
+   "t": "Pay self-help group women to teach UPI and online safety at the doorstep.",
+   "s": [
+    [
+     "Women’s digital connectivity report, June 2026",
+     "https://gxdhub.org/wp-content/uploads/2026/07/Accelerating-Meaningful-Digital-Connectivity-for-Women-in-India_June-2026.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Test skill, not attendance",
+   "t": "Give certificates only to those who can make a payment and file a form alone (our suggestion).",
+   "s": [
+    [
+     "Drishti IAS: Kerala, digitally literate State",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/kerala-first-digitally-literate-state-in-india"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Reach the last homes",
+   "t": "Public Wi-Fi at every panchayat office and school on BharatNet.",
+   "s": [
+    [
+     "Drishti IAS: India’s digital transformation",
+     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-digital-transformation-and-growth-story"
+    ]
+   ]
+  }
  ]
 }
