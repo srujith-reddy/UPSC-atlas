@@ -2276,144 +2276,112 @@
  ],
  "cse-mains-2023-gs2-08": [
   {
-   "k": "data",
-   "h": "What it has achieved",
-   "t": "Rs 44 lakh crore was sent straight to people by April 2025, and 5.87 crore fake ration cards were removed.",
+   "k": "Inadequacies that hurt effect",
+   "h": "Projects that never finish",
+   "t": "Kerala’s finance system: 100 of 251 required functions not built after eight years.",
    "s": [
     [
-     "Drishti IAS: Ten years of Digital India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/10-years-of-digital-india"
+     "CAG audit of Kerala’s finance system, 2025",
+     "https://cag.gov.in/webroot/uploads/download_audit_report/2025/IFMS-English-068e77bc8d9b403.06993790.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Inadequacy: skills",
-   "t": "Only 38% of homes are digitally literate: 61% urban and 25% rural.",
+   "k": "Inadequacies that hurt effect",
+   "h": "No agreement, no penalty",
+   "t": "No service agreement was signed there, so no date could be enforced.",
    "s": [
     [
-     "Drishti IAS: Kerala, digitally literate State",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/kerala-first-digitally-literate-state-in-india"
+     "CAG audit of Kerala’s finance system, 2025",
+     "https://cag.gov.in/webroot/uploads/download_audit_report/2025/IFMS-English-068e77bc8d9b403.06993790.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Inadequacy: women left behind",
-   "t": "Only 36% of women have a smartphone, against 58% of men.",
+   "k": "Inadequacies that hurt effect",
+   "h": "Weak safety",
+   "t": "The same audit found shared logins and no plan if the system fails.",
    "s": [
     [
-     "Women’s digital connectivity report, June 2026",
-     "https://gxdhub.org/wp-content/uploads/2026/07/Accelerating-Meaningful-Digital-Connectivity-for-Women-in-India_June-2026.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Inadequacy: exclusion by machine",
-   "t": "In Jharkhand, biometric checks at ration shops raised the chance of getting nothing by 2.4 points, and by 10 points for those without a linked Aadhaar.",
-   "s": [
-    [
-     "NBER: Aadhaar checks in Jharkhand ration shops",
-     "https://www.nber.org/papers/w26744.pdf"
+     "CAG audit of Kerala’s finance system, 2025",
+     "https://cag.gov.in/webroot/uploads/download_audit_report/2025/IFMS-English-068e77bc8d9b403.06993790.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Inadequacy: privacy",
-   "t": "61% of companies were reported to break consent rules. Trust in digital services suffers.",
+   "k": "Inadequacies that hurt transparency and accountability",
+   "h": "Online, yet unanswered",
+   "t": "29 Information Commissions had 4.13 lakh pending appeals in June 2025.",
    "s": [
     [
-     "Drishti IAS: Ten years of Digital India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/10-years-of-digital-india"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Inadequacy: openness on paper only",
-   "t": "Section 4 of RTI asks for 16 types of information on websites. Many are old or missing.",
-   "s": [
-    [
-     "Drishti IAS: 21 years of the RTI Act",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/21-years-of-the-right-to-information-act-2005"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Inadequacy: access for disabled persons",
-   "t": "About 98% of websites do not meet accessibility standards.",
-   "s": [
-    [
-     "Drishti IAS: Accessibility and empowerment",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/accessibility-and-empowerment-of-pwds"
+     "Satark Nagrik Sangathan report card, 2025",
+     "https://www.snsindia.org/wp-content/uploads/2025/10/Report-Card-Key-findings-2025.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "report",
-   "h": "Inadequacy: design",
-   "t": "Most e-government projects in developing countries fail because design does not match reality (Heeks).",
+   "k": "Inadequacies that hurt transparency and accountability",
+   "h": "Closing is not solving",
+   "t": "76% of citizens were satisfied in early 2026, so about one in four was not.",
    "s": [
     [
-     "University of Manchester: why e-government projects fail",
-     "https://www.gdi.manchester.ac.uk/research/publications/working-paper-archive/igov/igov-wp14/"
+     "PIB on CPGRAMS, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296724&reg=48&lang=1"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "practice",
-   "h": "What works",
-   "t": "Bhoomi put 20 million land records within reach of farmers at kiosks.",
+   "k": "Inadequacies that hurt transparency and accountability",
+   "h": "Machine decides, nobody answers",
+   "t": "A name removed by software leaves no officer to question (our reading).",
    "s": [
     [
-     "Drishti IAS: E-governance",
-     "https://www.drishtiias.com/to-the-points/Paper2/e-governance-1"
+     "Aadhaar judgment, 26 September 2018",
+     "https://api.sci.gov.in/supremecourt/2012/35071/35071_2012_Judgement_26-Sep-2018.pdf"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "People left out",
+   "h": "No net at home",
+   "t": "About 14% of households in early 2025.",
+   "s": [
+    [
+     "National Sample Survey on telecom, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2132330&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Yearly transparency audit",
-   "t": "Independent audit of every department’s Section 4 page, with scores made public.",
+   "h": "Audit the software",
+   "t": "Let CAG test the logic of welfare systems and publish the result (our suggestion).",
    "s": [
     [
-     "Drishti IAS: 21 years of the RTI Act",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/21-years-of-the-right-to-information-act-2005"
+     "CAG audit of Kerala’s finance system, 2025",
+     "https://cag.gov.in/webroot/uploads/download_audit_report/2025/IFMS-English-068e77bc8d9b403.06993790.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Accessible by rule",
-   "t": "Tie website payments to an accessibility certificate.",
+   "h": "Citizen closes the case",
+   "t": "A grievance ends only when the citizen agrees or an appeal officer writes reasons (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Accessibility and empowerment",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/accessibility-and-empowerment-of-pwds"
-    ],
-    [
-     "LiveLaw on Pragya Prasun",
-     "https://www.livelaw.in/supreme-court/right-to-digital-access-part-of-article-21-supreme-court-directs-to-make-ekyc-process-accessible-to-persons-with-disabilities-290778"
+     "PIB on CPGRAMS, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296724&reg=48&lang=1"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Office process first, software next",
-   "t": "Cut needless steps and forms before putting a service online.",
-   "s": [
-    [
-     "University of Manchester: why e-government projects fail",
-     "https://www.gdi.manchester.ac.uk/research/publications/working-paper-archive/igov/igov-wp14/"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2023-gs2-17": [

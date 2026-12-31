@@ -2265,131 +2265,109 @@
  ],
  "cse-mains-2019-gs2-08": [
   {
-   "k": "report",
-   "h": "The main factor",
-   "t": "Heeks found that most e-government projects in developing countries fail, fully or partly, because design is far from ground reality.",
+   "k": "Factors that decide success",
+   "h": "A contract with dates",
+   "t": "Kerala’s finance system had no service agreement with its developer. Planned for 14 months, it was unfinished after eight years.",
    "s": [
     [
-     "University of Manchester: why e-government projects fail",
-     "https://www.gdi.manchester.ac.uk/research/publications/working-paper-archive/igov/igov-wp14/"
+     "CAG audit of Kerala’s finance system, 2025",
+     "https://cag.gov.in/webroot/uploads/download_audit_report/2025/IFMS-English-068e77bc8d9b403.06993790.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Factor: connectivity and skill",
-   "t": "25% of rural homes are digitally literate, against 61% of urban homes.",
-   "s": [
-    [
-     "Drishti IAS: Kerala, digitally literate State",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/kerala-first-digitally-literate-state-in-india"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Factor: no fallback",
-   "t": "In Jharkhand, biometric checks at ration shops doubled failed trips. There was no easy way out when the machine failed.",
-   "s": [
-    [
-     "NBER: Aadhaar checks in Jharkhand ration shops",
-     "https://www.nber.org/papers/w26744.pdf"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Factor: old office habits",
-   "t": "Software is added to the same old forms and steps, and staff see it as extra work.",
-   "s": [
-    [
-     "University of Manchester: why e-government projects fail",
-     "https://www.gdi.manchester.ac.uk/research/publications/working-paper-archive/igov/igov-wp14/"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Factor: staff and training",
-   "t": "1.21 crore officials are on iGOT, but local staff who run the systems need hands-on training.",
-   "s": [
-    [
-     "Drishti IAS: Ten years of Digital India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/10-years-of-digital-india"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Factor: access",
-   "t": "About 98% of websites do not meet accessibility standards.",
-   "s": [
-    [
-     "Drishti IAS: Accessibility and empowerment",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/accessibility-and-empowerment-of-pwds"
-    ]
-   ]
-  },
-  {
-   "k": "practice",
-   "h": "A project that lasted: Bhoomi",
-   "t": "20 million records and 6.7 million farmers. It charges a small fee and pays for itself.",
-   "s": [
-    [
-     "Drishti IAS: E-governance",
-     "https://www.drishtiias.com/to-the-points/Paper2/e-governance-1"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "practice",
-   "h": "A project that lasted: Akshaya",
-   "t": "Kerala began with training one person in each home, before adding services (2002).",
-   "s": [
-    [
-     "Drishti IAS: Kerala, digitally literate State",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/kerala-first-digitally-literate-state-in-india"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Pilot, measure, then scale",
-   "t": "One district for a full year, with an outside check, before going State-wide.",
-   "s": [
-    [
-     "University of Manchester: why e-government projects fail",
-     "https://www.gdi.manchester.ac.uk/research/publications/working-paper-archive/igov/igov-wp14/"
-    ],
-    [
-     "NBER: Aadhaar checks in Jharkhand ration shops",
-     "https://www.nber.org/papers/w26744.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "way",
+   "k": "Factors that decide success",
    "h": "Change the process first",
-   "t": "Remove steps and papers, then write the software.",
+   "t": "The auditor found no re-design of work and no change in the codes before coding began.",
    "s": [
     [
-     "University of Manchester: why e-government projects fail",
-     "https://www.gdi.manchester.ac.uk/research/publications/working-paper-archive/igov/igov-wp14/"
+     "CAG audit of Kerala’s finance system, 2025",
+     "https://cag.gov.in/webroot/uploads/download_audit_report/2025/IFMS-English-068e77bc8d9b403.06993790.pdf"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Factors that decide success",
+   "h": "Review at the top",
+   "t": "Only 30 of 156 review meetings were held in Kerala’s case between 2020 and 2023.",
+   "s": [
+    [
+     "CAG audit of Kerala’s finance system, 2025",
+     "https://cag.gov.in/webroot/uploads/download_audit_report/2025/IFMS-English-068e77bc8d9b403.06993790.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Factors that decide success",
+   "h": "Testing and safety",
+   "t": "No outside testing and no plan for disaster recovery.",
+   "s": [
+    [
+     "CAG audit of Kerala’s finance system, 2025",
+     "https://cag.gov.in/webroot/uploads/download_audit_report/2025/IFMS-English-068e77bc8d9b403.06993790.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Success to set beside it",
+   "h": "UPI",
+   "t": "55.49 crore users and 731 banks on one open system. Many private apps compete on public rails.",
+   "s": [
+    [
+     "PIB on digital public infrastructure, July 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2291148&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Success to set beside it",
+   "h": "Help at hand",
+   "t": "5.01 lakh Common Service Centres, 3.91 lakh of them at panchayat level, serve those who cannot go online alone.",
+   "s": [
+    [
+     "PIB on digital public infrastructure, July 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2291148&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Local help for ten years",
-   "t": "Contracts should pay for upkeep and training, not only for building (our suggestion).",
+   "h": "Pilot, then pay",
+   "t": "Release funds in stages, only after a district pilot passes an outside test (our suggestion).",
    "s": [
     [
-     "Drishti IAS: E-governance",
-     "https://www.drishtiias.com/to-the-points/Paper2/e-governance-1"
+     "CAG audit of Kerala’s finance system, 2025",
+     "https://cag.gov.in/webroot/uploads/download_audit_report/2025/IFMS-English-068e77bc8d9b403.06993790.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "In-house owner",
+   "t": "One trained officer stays with the project till it is complete (our suggestion).",
+   "s": [
+    [
+     "CAG audit of Kerala’s finance system, 2025",
+     "https://cag.gov.in/webroot/uploads/download_audit_report/2025/IFMS-English-068e77bc8d9b403.06993790.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Open source and shared parts",
+   "t": "Use common blocks such as DigiLocker instead of building again (our suggestion).",
+   "s": [
+    [
+     "PIB on digital public infrastructure, July 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2291148&reg=48&lang=2"
     ]
    ]
   }
