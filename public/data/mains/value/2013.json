@@ -2041,9 +2041,9 @@
  ],
  "cse-mains-2013-gs2-07": [
   {
-   "k": "committee",
+   "k": "What was new",
    "h": "A share, not a fixed sum",
-   "t": "Earlier Commissions gave fixed amounts: Rs 5,381 crore (10th), Rs 10,000 crore (11th), Rs 25,000 crore (12th). The 13th linked grants to a percentage of the divisible pool.",
+   "t": "Earlier Commissions gave ad hoc amounts. The 13th tied grants to 1.5% of the previous year’s divisible pool, so that they grow with taxes.",
    "s": [
     [
      "13th Finance Commission, chapter 10",
@@ -2053,9 +2053,9 @@
    "top": 1
   },
   {
-   "k": "data",
-   "h": "The new size",
-   "t": "About Rs 87,519 crore in all: 2.28% of the 2009-14 pool, or about 1.93% of the 2010-15 pool. The 12th had given about 1.24%.",
+   "k": "What was new",
+   "h": "Performance grant",
+   "t": "A second part from 2011-12: 0.5% in the first year, then 1% a year.",
    "s": [
     [
      "13th Finance Commission, chapter 10",
@@ -2065,9 +2065,20 @@
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "Two parts",
-   "t": "A basic grant of 1.5% of the previous year’s pool, and a performance grant of 0.5% in 2011-12 and 1% after that.",
+   "k": "What was new",
+   "h": "Total",
+   "t": "Together 2.28% of the pool.",
+   "s": [
+    [
+     "13th Finance Commission, chapter 10",
+     "https://fincomindia.nic.in/asset/doc/commission-reports/13th-FC/english/Chapter10.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "What was new",
+   "h": "Nine conditions",
+   "t": "Among them: proper accounts, audit with the CAG’s guidance, and an independent ombudsman for corruption.",
    "s": [
     [
      "13th Finance Commission, chapter 10",
@@ -2077,9 +2088,9 @@
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "Conditions for the performance grant",
-   "t": "A State had to meet nine conditions by 31 March. They include separate budget supplements for local bodies, audit with CAG support, and an independent ombudsman.",
+   "k": "What was new",
+   "h": "Tribal areas",
+   "t": "A separate special area grant of ₹1,357 crore.",
    "s": [
     [
      "13th Finance Commission, chapter 10",
@@ -2089,63 +2100,52 @@
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "Special areas",
-   "t": "A separate grant of Rs 1,357 crore for Schedule V and VI areas and other areas left out of Parts IX and IXA. It began at Rs 20 per person per year.",
+   "k": "Why it mattered",
+   "h": "Legal reasoning",
+   "t": "States had asked for a direct share. A legal opinion found that against the Constitution, so a grant worked out as a share was the way.",
    "s": [
     [
      "13th Finance Commission, chapter 10",
      "https://fincomindia.nic.in/asset/doc/commission-reports/13th-FC/english/Chapter10.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "committee",
-   "h": "On-time release",
-   "t": "Money was to come on 1 July and 1 January, against proof that the last instalment was used.",
+   "k": "Limits seen later",
+   "h": "Hard to earn",
+   "t": "Many States did not meet all nine conditions, and local bodies lost money for a State’s failure (our reading).",
    "s": [
     [
      "13th Finance Commission, chapter 10",
      "https://fincomindia.nic.in/asset/doc/commission-reports/13th-FC/english/Chapter10.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Limit",
-   "t": "Local bodies had asked for 3% to 5% of the pool. They could also lose money when the State government failed to meet a condition.",
+   "k": "Limits seen later",
+   "h": "Dependence stayed",
+   "t": "Panchayats still raised only about 10% of receipts on their own in 2022-25.",
    "s": [
     [
-     "13th Finance Commission, chapter 10",
-     "https://fincomindia.nic.in/asset/doc/commission-reports/13th-FC/english/Chapter10.pdf"
+     "RBI report on panchayat finances, November 2026",
+     "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/0FPMRE19112026D9CAB329A48F434B8CC8711F716B89E1.PDF"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "What later Commissions did",
-   "t": "The 15th Commission’s rural grants were 94.98% released (Rs 2.82 lakh crore). The 16th has set Rs 7.91 lakh crore for local bodies.",
+   "k": "Where the idea went",
+   "h": "16th Commission",
+   "t": "₹7.91 lakh crore for local bodies in 2026-31. 80% basic and 20% on performance.",
    "s": [
     [
-     "Drishti IAS: Empowered panchayats",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/building-viksit-bharat-through-empowered-panchayats"
-    ],
-    [
-     "Drishti IAS: From devolution to self-governance",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/democratic-decentralisation-in-india-from-devolution-to-self-governance"
+     "PRS summary, 16th Finance Commission",
+     "https://prsindia.org/files/policy/policy_committee_reports/16th_FC_Report_Summary.pdf"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Conditions for the right level",
-   "t": "Judge the panchayat on what it controls, and the State on what it controls (our suggestion).",
-   "s": [
-    [
-     "13th Finance Commission, chapter 10",
-     "https://fincomindia.nic.in/asset/doc/commission-reports/13th-FC/english/Chapter10.pdf"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2013-gs2-17": [

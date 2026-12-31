@@ -2056,271 +2056,298 @@
  ],
  "cse-mains-2024-gs2-01": [
   {
-   "k": "committee",
+   "k": "Need, shown by data",
+   "h": "Crime",
+   "t": "251 of 543 members elected in 2024 had criminal cases, 170 of them serious.",
+   "s": [
+    [
+     "ADR on the 2024 Lok Sabha winners",
+     "https://adrindia.org/content/46-percent-mps-have-criminal-cases-93-percent-are-crorepatis-only-14-percent-women-adr-report"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Need, shown by data",
+   "h": "Money",
+   "t": "Winners with assets above ₹1 crore rose from 88% in 2019 to 93%.",
+   "s": [
+    [
+     "ADR on the 2024 Lok Sabha winners",
+     "https://adrindia.org/content/46-percent-mps-have-criminal-cases-93-percent-are-crorepatis-only-14-percent-women-adr-report"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "What committees asked",
+   "h": "Dinesh Goswami, 1990",
+   "t": "Limit the whip to key votes, and give State help in kind to candidates (standard text for the second).",
+   "s": [
+    [
+     "PRS paper on the anti-defection law",
+     "https://prsindia.org/files/parliament/discussion_papers/The_Anti-Defection_Law.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "What committees asked",
+   "h": "Indrajit Gupta, 1998",
+   "t": "State funding in kind for recognised parties (standard text).",
+   "s": [
+    [
+     "Election Commission, Proposed Electoral Reforms, 2016",
+     "https://adrindia.org/sites/default/files/PROPOSED_ELECTORAL_REFORMS_ECI_Dec_2016.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "What committees asked",
+   "h": "Law Commission, 255th Report, 2015",
+   "t": "Regulate party money and make inner democracy a duty (standard text).",
+   "s": [
+    [
+     "Election Commission, Proposed Electoral Reforms, 2016",
+     "https://adrindia.org/sites/default/files/PROPOSED_ELECTORAL_REFORMS_ECI_Dec_2016.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "One nation, one election",
    "h": "Kovind Committee, March 2024",
-   "t": "Two steps: first Lok Sabha and Assembly polls together, then local body polls within 100 days. One voter roll for all three.",
+   "t": "Two steps: Lok Sabha and Assemblies together, then local polls within 100 days.",
    "s": [
     [
-     "Drishti IAS: Kovind Committee report",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/high-level-committee-report-on-simultaneous-elections"
+     "PRS brief on the 129th Amendment Bill",
+     "https://prsindia.org/billtrack/the-constitution-one-hundred-and-twenty-ninth-amendment-bill-2024"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "A long line of reports",
-   "t": "The Election Commission raised it in 1983, the Law Commission in 1999 (170th report), and a Parliamentary Standing Committee in 2015 (79th report).",
+   "k": "One nation, one election",
+   "h": "What the Bill says",
+   "t": "After an “appointed date”, all Assemblies end with that Lok Sabha. A mid-term House serves only the balance period.",
    "s": [
     [
-     "Drishti IAS: One nation, one election, the road ahead",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/one-nation-one-election-the-road-ahead"
-    ],
-    [
-     "Drishti IAS: The 129th Amendment Bill",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/one-nation-one-election-the-constitution-129th-amendment-bill-2024"
+     "PRS brief on the 129th Amendment Bill",
+     "https://prsindia.org/billtrack/the-constitution-one-hundred-and-twenty-ninth-amendment-bill-2024"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "How it stands",
-   "t": "The 129th Amendment Bill adds Article 82A. A House elected midway serves only the rest of the term. The Joint Committee was still examining it in November 2026.",
+   "k": "One nation, one election",
+   "h": "Case for",
+   "t": "Stable policy, less disruption by the Model Code, and possibly more turnout.",
    "s": [
     [
-     "Drishti IAS: One nation, one election, the road ahead",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/one-nation-one-election-the-road-ahead"
-    ],
-    [
-     "Drishti IAS: The 129th Amendment Bill",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/one-nation-one-election-the-constitution-129th-amendment-bill-2024"
+     "PRS brief on the 129th Amendment Bill",
+     "https://prsindia.org/billtrack/the-constitution-one-hundred-and-twenty-ninth-amendment-bill-2024"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Why: scale of one election",
-   "t": "The 2024 general election needed about 10.5 lakh polling stations and about 1.5 crore staff.",
+   "k": "One nation, one election",
+   "h": "Case against",
+   "t": "Cost is only about 0.03% of GDP, and some States lose part of a five-year mandate.",
    "s": [
     [
-     "Drishti IAS: One nation, one election, the road ahead",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/one-nation-one-election-the-road-ahead"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "It has happened before",
-   "t": "Lok Sabha and Assembly polls were held together from 1951 to 1967, until early dissolutions broke the cycle.",
-   "s": [
-    [
-     "Drishti IAS: The 129th Amendment Bill",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/one-nation-one-election-the-constitution-129th-amendment-bill-2024"
-    ]
-   ]
-  },
-  {
-   "k": "committee",
-   "h": "Other reforms needed: money",
-   "t": "The Indrajit Gupta Committee (1998) backed partial State funding of elections.",
-   "s": [
-    [
-     "Drishti IAS: Regional parties",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/relevance-of-regional-parties-in-india"
-    ]
-   ]
-  },
-  {
-   "k": "committee",
-   "h": "Other reforms needed: defection",
-   "t": "The Dinesh Goswami Committee (1990) wanted disqualification decided by the President or Governor on the Election Commission’s advice, not by the Speaker.",
-   "s": [
-    [
-     "Drishti IAS: Regional parties",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/relevance-of-regional-parties-in-india"
+     "PRS brief on the 129th Amendment Bill",
+     "https://prsindia.org/billtrack/the-constitution-one-hundred-and-twenty-ninth-amendment-bill-2024"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "Other reforms needed: crime",
-   "t": "The Election Commission wants a bar on candidates once charges are framed for offences carrying five years or more, if the case was filed six months before the poll.",
+   "k": "Link the two",
+   "h": "It does not touch the real ills",
+   "t": "A common date does not remove crime, money or hidden donors (our reading).",
    "s": [
     [
-     "Election Commission: Proposed Electoral Reforms, Dec 2016",
-     "https://adrindia.org/sites/default/files/PROPOSED_ELECTORAL_REFORMS_ECI_Dec_2016.pdf"
+     "ADR on the 2024 Lok Sabha winners",
+     "https://adrindia.org/content/46-percent-mps-have-criminal-cases-93-percent-are-crorepatis-only-14-percent-women-adr-report"
     ]
    ],
    "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Limit of the idea",
-   "t": "Elections held together save time and staff, but do not by themselves touch criminal cases, hidden donations or defections.",
-   "s": [
-    [
-     "Election Commission: Proposed Electoral Reforms, Dec 2016",
-     "https://adrindia.org/sites/default/files/PROPOSED_ELECTORAL_REFORMS_ECI_Dec_2016.pdf"
-    ],
-    [
-     "Drishti IAS: Kovind Committee report",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/high-level-committee-report-on-simultaneous-elections"
-    ]
-   ]
   },
   {
    "k": "way",
-   "h": "Common voter roll first",
-   "t": "Use one roll for Lok Sabha, Assembly and local polls. The Election Commission asked for it in 2016.",
+   "h": "Order of reform",
+   "t": "Take up money and crime by simple law now, and poll dates after wide consent of States (our suggestion).",
    "s": [
     [
-     "Election Commission: Proposed Electoral Reforms, Dec 2016",
+     "Election Commission, Proposed Electoral Reforms, 2016",
      "https://adrindia.org/sites/default/files/PROPOSED_ELECTORAL_REFORMS_ECI_Dec_2016.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Test in clusters",
-   "t": "Group State polls into two rounds before a full merger, and publish the savings (our suggestion).",
+   "h": "Common voter list",
+   "t": "Start with one roll for all three levels, which every side accepts.",
    "s": [
     [
-     "Drishti IAS: One nation, one election, the road ahead",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/one-nation-one-election-the-road-ahead"
+     "Election Commission, Proposed Electoral Reforms, 2016",
+     "https://adrindia.org/sites/default/files/PROPOSED_ELECTORAL_REFORMS_ECI_Dec_2016.pdf"
+    ],
+    [
+     "PRS brief on the 129th Amendment Bill",
+     "https://prsindia.org/billtrack/the-constitution-one-hundred-and-twenty-ninth-amendment-bill-2024"
     ]
    ]
   }
  ],
  "cse-mains-2024-gs2-05": [
   {
-   "k": "data",
-   "h": "Role: closest government",
-   "t": "About 2.5 lakh panchayats with about 24 lakh elected members. Women are 49.75% of them.",
+   "k": "Role in good governance",
+   "h": "Answerable",
+   "t": "Gram Sabha and social audit let people question works face to face (Article 243A).",
    "s": [
     [
-     "Drishti IAS: Panchayati Raj Day 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-panchayati-raj-day-2026-1"
-    ],
-    [
-     "Drishti IAS: From devolution to self-governance",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/democratic-decentralisation-in-india-from-devolution-to-self-governance"
+     "Text of Article 243A",
+     "https://www.constitutionofindia.net/articles/article-243a-gram-sabha/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "practice",
-   "h": "Role: Kerala People’s Plan",
-   "t": "Local bodies got real funds and planned through ward meetings. It is the best known Indian example of planning from below.",
+   "k": "Role in good governance",
+   "h": "Inclusive",
+   "t": "Women are near half of all members, with SC and ST seats by population (Article 243D).",
    "s": [
     [
-     "SDG16 Plus on Kerala",
-     "https://www.sdg16.plus/policies/participatory-development-plan-kerala-india/"
+     "PIB on Panchayati Raj Day, April 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc2026423855501.pdf"
     ],
     [
-     "Drishti IAS: From devolution to self-governance",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/democratic-decentralisation-in-india-from-devolution-to-self-governance"
+     "Text of Article 243D",
+     "https://www.constitutionofindia.net/articles/article-243d-reservation-of-seats/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Role: tools of good governance",
-   "t": "SabhaSaar uses AI to write minutes of Gram Sabha meetings. The Panchayat Advancement Index scores villages on service goals.",
+   "k": "Role in good governance",
+   "h": "Responsive",
+   "t": "2.15 lakh panchayats have Citizen’s Charters.",
    "s": [
     [
-     "Drishti IAS: Empowered panchayats",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/building-viksit-bharat-through-empowered-panchayats"
-    ],
-    [
-     "Drishti IAS: Panchayat Advancement Index",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/panchayat-advancement-index"
+     "PIB on Panchayati Raj Day, April 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc2026423855501.pdf"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "For merger: villages that are already towns",
-   "t": "The Rurban Mission planned about 300 clusters because many villages grow like towns without town services. A merger can bring water, drains and planning rules.",
+   "k": "Merging rural with urban: gains",
+   "h": "Fits the ground",
+   "t": "City edges have become urban in work and houses, but have no drains or building rules (our reading).",
    "s": [
     [
-     "Drishti IAS: Rurban Mission",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/shyama-prasad-mukherji-rurban-mission-1"
+     "PRS summary, 16th Finance Commission",
+     "https://prsindia.org/files/policy/policy_committee_reports/16th_FC_Report_Summary.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "For merger: a larger tax base",
-   "t": "Panchayats raise only about Rs 21,000 each in own taxes on average. A town can levy property tax and user charges.",
+   "k": "Merging rural with urban: gains",
+   "h": "One plan",
+   "t": "Transport, water and waste do not stop at the city line. The 74th Amendment foresaw this with Metropolitan Committees (Article 243ZE).",
    "s": [
     [
-     "Drishti IAS: RBI on panchayat finances",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/finances-of-panchayati-raj-institutions"
+     "Text of Article 243ZE",
+     "https://www.constitutionofindia.net/articles/article-243ze-committee-for-metropolitan-planning/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Against: Gram Sabha is lost",
-   "t": "A municipality has no body like the Gram Sabha, where every voter can question the head. Ward committees are weak.",
+   "k": "Merging rural with urban: gains",
+   "h": "Money for it",
+   "t": "The 16th Finance Commission gives a one-time grant of ₹10,000 crore for merging edge villages into cities, with a transition policy.",
    "s": [
     [
-     "Drishti IAS: From devolution to self-governance",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/democratic-decentralisation-in-india-from-devolution-to-self-governance"
+     "PRS summary, 16th Finance Commission",
+     "https://prsindia.org/files/policy/policy_committee_reports/16th_FC_Report_Summary.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Against: jobs and grants",
-   "t": "Merged villages can lose the rural jobs guarantee and rural grants, while taxes rise.",
+   "k": "Losses",
+   "h": "Voice shrinks",
+   "t": "One ward member may replace a full panchayat, and the Gram Sabha ends (our reading).",
    "s": [
     [
-     "Drishti IAS: From devolution to self-governance",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/democratic-decentralisation-in-india-from-devolution-to-self-governance"
+     "Text of Article 243A",
+     "https://www.constitutionofindia.net/articles/article-243a-gram-sabha/"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Against: cities are also short of money",
-   "t": "Cities make about two-thirds of GDP but collect under 1% of all tax revenue. They may not serve the added villages.",
+   "k": "Losses",
+   "h": "Costs and benefits",
+   "t": "Higher property tax and building rules come, and MGNREGA-type rural work is lost (our reading).",
    "s": [
     [
-     "Drishti IAS: Finances of municipal bodies",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/towards-fiscal-empowerment-of-municipal-bodies"
+     "Text of Article 243G",
+     "https://www.constitutionofindia.net/articles/article-243g-powers-authority-and-responsibilities-of-panchayats/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Losses",
+   "h": "Weak receiver",
+   "t": "City bodies already have 37% posts vacant.",
+   "s": [
+    [
+     "ThePrint on the CAG audit of cities, 2024",
+     "https://theprint.in/india/governance/over-30-yrs-after-74th-amendment-cag-flags-weak-compliance-with-law-empowering-urban-local-bodies/2357067"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Losses",
+   "h": "Tribal areas",
+   "t": "PESA protection could be lost. Article 243M needs a separate law for this (our reading).",
+   "s": [
+    [
+     "Text of Article 243M",
+     "https://www.constitutionofindia.net/articles/article-243m-part-not-to-apply-to-certain-areas/"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Consent before merger",
-   "t": "Take a Gram Sabha resolution and give a tax holiday for a few years (our suggestion).",
+   "h": "Merge with consent",
+   "t": "Take a Gram Sabha resolution, and phase in taxes over five years (our suggestion).",
    "s": [
     [
-     "Drishti IAS: From devolution to self-governance",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/democratic-decentralisation-in-india-from-devolution-to-self-governance"
+     "PRS summary, 16th Finance Commission",
+     "https://prsindia.org/files/policy/policy_committee_reports/16th_FC_Report_Summary.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Use District Planning Committees",
-   "t": "Plan village and town together under Article 243ZD, without ending the panchayat.",
+   "h": "Keep area sabhas",
+   "t": "Turn each merged village into a ward with its own sabha and budget (our suggestion).",
    "s": [
     [
-     "Drishti IAS: From devolution to self-governance",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/democratic-decentralisation-in-india-from-devolution-to-self-governance"
+     "Text of Article 243S",
+     "https://www.constitutionofindia.net/articles/243s-constitution-and-composition-of-wards-committees-etc/"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2024-gs2-08": [

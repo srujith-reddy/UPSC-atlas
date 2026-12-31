@@ -1984,257 +1984,281 @@
  ],
  "cse-mains-2019-gs2-11": [
   {
-   "k": "data",
-   "h": "Conviction: Section 8",
-   "t": "Listed offences disqualify even with a fine. For other offences, a sentence of two years or more disqualifies for the jail term and six years after release.",
+   "k": "Grounds in the 1951 Act",
+   "h": "Section 8: conviction",
+   "t": "Listed offences such as bribery, rape or hate speech, or any crime with a jail term of two years or more. Bar runs for six years after release (standard text).",
    "s": [
     [
-     "Drishti IAS: Representation of the People Act, part II",
-     "https://www.drishtiias.com/to-the-points/Paper2/the-representation-of-the-people-act-part-ii"
-    ],
-    [
-     "Drishti IAS: Disqualification of an MLA",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/disqualification-of-member-of-the-legislative-assembly"
+     "Lok Prahari judgment, February 2018",
+     "https://api.sci.gov.in/supremecourt/2015/32225/32225_2015_Judgement_16-Feb-2018.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Other grounds",
-   "t": "Corrupt practice (8A), dismissal from government service for corruption or disloyalty (9), government contracts (9A), office under a government company (10), and not filing election expenses (10A).",
+   "k": "Grounds in the 1951 Act",
+   "h": "Section 8A: corrupt practice",
+   "t": "Up to six years, decided by the President on the Commission’s opinion (standard text).",
    "s": [
     [
-     "Drishti IAS: Disqualification of an MLA",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/disqualification-of-member-of-the-legislative-assembly"
-    ],
-    [
-     "Drishti IAS: Representation of the People Act, part II",
-     "https://www.drishtiias.com/to-the-points/Paper2/the-representation-of-the-people-act-part-ii"
+     "Lok Prahari judgment, February 2018",
+     "https://api.sci.gov.in/supremecourt/2015/32225/32225_2015_Judgement_16-Feb-2018.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Government company",
-   "t": "The bar covers a managing agent, manager or secretary of a company in which the government holds at least 25%.",
+   "k": "Grounds in the 1951 Act",
+   "h": "Sections 9 and 9A",
+   "t": "Dismissal for corruption, or a live contract with the government (standard text).",
    "s": [
     [
-     "Drishti IAS: Election of an MP set aside",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/annulment-of-member-of-parliament"
-    ],
+     "Lok Prahari judgment, February 2018",
+     "https://api.sci.gov.in/supremecourt/2015/32225/32225_2015_Judgement_16-Feb-2018.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Grounds in the 1951 Act",
+   "h": "Sections 10 and 10A",
+   "t": "Manager of a government company, and failure to file election expenses, for three years (standard text).",
+   "s": [
     [
-     "Drishti IAS: Disqualification of an MLA",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/disqualification-of-member-of-the-legislative-assembly"
+     "Lok Prahari judgment, February 2018",
+     "https://api.sci.gov.in/supremecourt/2015/32225/32225_2015_Judgement_16-Feb-2018.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Case laws",
+   "h": "Lily Thomas, 2013",
+   "t": "Struck down Section 8(4), which gave three months to appeal. The seat now falls at once (standard text).",
+   "s": [
+    [
+     "Lok Prahari judgment, February 2018",
+     "https://api.sci.gov.in/supremecourt/2015/32225/32225_2015_Judgement_16-Feb-2018.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Case laws",
+   "h": "Lok Prahari, 2018",
+   "t": "Hiding the source of income of self or family is “undue influence”.",
+   "s": [
+    [
+     "Lok Prahari judgment, February 2018",
+     "https://api.sci.gov.in/supremecourt/2015/32225/32225_2015_Judgement_16-Feb-2018.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Case laws",
+   "h": "November 2025",
+   "t": "A municipal member lost the post for hiding a conviction, though it was later set aside.",
+   "s": [
+    [
+     "Poonam v. Dule Singh judgment, November 2025",
+     "https://api.sci.gov.in/supremecourt/2025/21395/21395_2025_7_1502_65409_Judgement_06-Nov-2025.pdf"
     ]
    ]
   },
   {
-   "k": "judgement",
-   "h": "Lily Thomas v. Union of India, 2013",
-   "t": "Struck down Section 8(4), which gave sitting members three months to appeal. The seat is now lost from the date of conviction.",
+   "k": "Remedies",
+   "h": "Stay of conviction",
+   "t": "If a higher court stays the conviction itself, and not just the sentence, the bar lifts. Rahul Gandhi’s seat came back in August 2023 this way (standard text).",
    "s": [
     [
-     "Drishti IAS: Criminalisation of politics",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/criminalisation-of-politics-4"
+     "LiveLaw on the 2025 ruling on convictions",
+     "https://www.livelaw.in/amp/supreme-court/suppression-of-candidates-conviction-renders-election-void-irrelevant-whether-non-disclosure-affected-results-supreme-court-309102"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Remedies",
+   "h": "Commission",
+   "t": "It can remove or shorten some bars and must record reasons (Section 11) (standard text).",
+   "s": [
+    [
+     "Lok Prahari judgment, February 2018",
+     "https://api.sci.gov.in/supremecourt/2015/32225/32225_2015_Judgement_16-Feb-2018.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Remedies",
+   "h": "Courts",
+   "t": "Appeal, or a writ under Articles 226 and 32.",
+   "s": [
+    [
+     "Text of Article 226",
+     "https://www.constitutionofindia.net/articles/article-226-power-of-high-courts-to-issue-certain-writs/"
     ],
     [
-     "Drishti IAS: Representation of the People Act, part II",
-     "https://www.drishtiias.com/to-the-points/Paper2/the-representation-of-the-people-act-part-ii"
+     "Text of Article 32",
+     "https://www.constitutionofindia.net/articles/article-32-remedies-for-enforcement-of-rights-conferred-by-this-part/"
     ]
    ],
    "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Remedy: stay of conviction",
-   "t": "A higher court can stay the conviction itself, not just the sentence. The Supreme Court says this should be rare and for special reasons.",
-   "s": [
-    [
-     "Drishti IAS: Criminalisation of politics",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/criminalisation-of-politics-4"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Remedy: Section 11",
-   "t": "The Election Commission can remove or shorten most disqualifications, with reasons in writing.",
-   "s": [
-    [
-     "Drishti IAS: Criminalisation of politics",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/criminalisation-of-politics-4"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Remedy: appeal in election cases",
-   "t": "If an election is set aside for a corrupt practice, the member can appeal to the Supreme Court within 30 days.",
-   "s": [
-    [
-     "Drishti IAS: Election petition",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/election-petition"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Tamil Nadu minister, 2023",
-   "t": "A minister was convicted by the Madras High Court in an assets case, 12 years after the FIR. It shows how delay weakens the rule.",
-   "s": [
-    [
-     "Drishti IAS: Disqualification of an MLA",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/disqualification-of-member-of-the-legislative-assembly"
-    ]
-   ]
-  },
-  {
-   "k": "committee",
-   "h": "Election Commission proposals, 2016",
-   "t": "Make conviction for a false affidavit a ground for disqualification.",
-   "s": [
-    [
-     "Election Commission: Proposed Electoral Reforms, Dec 2016",
-     "https://adrindia.org/sites/default/files/PROPOSED_ELECTORAL_REFORMS_ECI_Dec_2016.pdf"
-    ]
-   ]
   },
   {
    "k": "way",
-   "h": "Quick appeals",
-   "t": "High Courts should decide pleas against conviction within a fixed time, so that neither the member nor the voters are left waiting.",
+   "h": "Date for the appeal",
+   "t": "Let the higher court decide a legislator’s plea for stay within 60 days (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Criminalisation of politics",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/criminalisation-of-politics-4"
+     "Lok Prahari judgment, February 2018",
+     "https://api.sci.gov.in/supremecourt/2015/32225/32225_2015_Judgement_16-Feb-2018.pdf"
     ]
    ]
   }
  ],
  "cse-mains-2019-gs2-13": [
   {
-   "k": "data",
-   "h": "Agree: seats have not moved up",
-   "t": "Women are nearly half of panchayat members, but only 13.6% of MPs.",
+   "k": "Proof of limited impact",
+   "h": "Proxy rule",
+   "t": "The Ministry had to set up a committee on “Pradhan Pati”. It asked for fines on those who act in a woman’s place.",
    "s": [
     [
-     "Drishti IAS: Panchayati Raj Day 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-panchayati-raj-day-2026-1"
+     "Panchayati Raj Ministry report on proxy participation, 2025",
+     "https://cdnbbsr.s3waas.gov.in/s316026d60ff9b54410b3435b403afd226/uploads/2025/09/202509241727574699.pdf"
     ],
     [
-     "Drishti IAS: Supreme Court on women leaders",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/sc-calls-for-reform-to-empower-women-leaders"
+     "PIB on proxy representation, February 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2226324"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Agree: proxy rule",
-   "t": "The “sarpanch pati”, a husband who acts for the elected woman, is common enough for the ministry to set up a panel.",
+   "k": "Proof of limited impact",
+   "h": "Lost with the seat",
+   "t": "39% of women members did not want to stand again once the seat was no longer reserved.",
    "s": [
     [
-     "Scroll, on the panel’s report",
-     "https://scroll.in/latest/1079673/government-panel-seeks-exemplary-penalties-for-husbands-of-women-village-chiefs-acting-as-proxies"
+     "Panchayati Raj Ministry report on proxy participation, 2025",
+     "https://cdnbbsr.s3waas.gov.in/s316026d60ff9b54410b3435b403afd226/uploads/2025/09/202509241727574699.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "Sushil Kumar panel",
-   "t": "Strong penalties for proxies, a public oath in the Gram Sabha, a helpline and a federation of women heads.",
+   "k": "Proof of limited impact",
+   "h": "It did not travel up",
+   "t": "Women are near half in panchayats, but 14% of Lok Sabha winners in 2024.",
    "s": [
     [
-     "Scroll, on the panel’s report",
-     "https://scroll.in/latest/1079673/government-panel-seeks-exemplary-penalties-for-husbands-of-women-village-chiefs-acting-as-proxies"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Agree: removal by pressure",
-   "t": "The Supreme Court has criticised how elected women heads are removed on weak grounds. It called for reform to support them.",
-   "s": [
-    [
-     "Drishti IAS: Supreme Court on women leaders",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/sc-calls-for-reform-to-empower-women-leaders"
-    ]
-   ]
-  },
-  {
-   "k": "report",
-   "h": "Disagree: spending changed",
-   "t": "In 265 village councils studied, those reserved for women in West Bengal built or repaired 24 water works on average, against 15 elsewhere.",
-   "s": [
-    [
-     "Chattopadhyay and Duflo, Econometrica 2004",
-     "https://users.nber.org/~rdehejia/!@$devo/Lecture%2009%20Gender/supplemental/Chattopadhyay%20Duflo_Women.pdf"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Disagree: law went ahead",
-   "t": "21 States and 2 Union Territories reserve 50%, more than the one-third in the Constitution.",
-   "s": [
-    [
-     "PIB, women in Panchayats",
-     "https://pib.gov.in/PressReleasePage.aspx?PRID=2112762"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Disagree: skills are growing",
-   "t": "33.55 lakh elected women have been trained.",
-   "s": [
-    [
-     "Drishti IAS: Empowered panchayats",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/building-viksit-bharat-through-empowered-panchayats"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Next step in law",
-   "t": "The 106th Amendment (2023) reserves one-third of Lok Sabha and Assembly seats for women. Panchayat women are the natural pool of candidates.",
-   "s": [
-    [
-     "PIB, women in Panchayats",
-     "https://pib.gov.in/PressReleasePage.aspx?PRID=2112762"
+     "PIB on Panchayati Raj Day, April 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc2026423855501.pdf"
     ],
     [
-     "Drishti IAS: Supreme Court on women leaders",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/sc-calls-for-reform-to-empower-women-leaders"
+     "ADR on the 2024 Lok Sabha winners",
+     "https://adrindia.org/content/46-percent-mps-have-criminal-cases-93-percent-are-crorepatis-only-14-percent-women-adr-report"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Proof of real change",
+   "h": "A door opened",
+   "t": "43% of women said that reservation led them to contest for the first time.",
+   "s": [
+    [
+     "Panchayati Raj Ministry report on proxy participation, 2025",
+     "https://cdnbbsr.s3waas.gov.in/s316026d60ff9b54410b3435b403afd226/uploads/2025/09/202509241727574699.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Proof of real change",
+   "h": "Different choices",
+   "t": "A study in Bengal and Rajasthan found that women heads spent more on needs women raised, like drinking water (standard text).",
+   "s": [
+    [
+     "Panchayati Raj Ministry report on proxy participation, 2025",
+     "https://cdnbbsr.s3waas.gov.in/s316026d60ff9b54410b3435b403afd226/uploads/2025/09/202509241727574699.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Proof of real change",
+   "h": "More than the law asks",
+   "t": "21 States and two Union Territories have raised the quota to 50%.",
+   "s": [
+    [
+     "Panchayati Raj Ministry report on proxy participation, 2025",
+     "https://cdnbbsr.s3waas.gov.in/s316026d60ff9b54410b3435b403afd226/uploads/2025/09/202509241727574699.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why patriarchy survives",
+   "h": "Power at home comes first",
+   "t": "No land in her name, late-night meetings, veil and housework keep her away from office (our reading).",
+   "s": [
+    [
+     "Panchayati Raj Ministry report on proxy participation, 2025",
+     "https://cdnbbsr.s3waas.gov.in/s316026d60ff9b54410b3435b403afd226/uploads/2025/09/202509241727574699.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why patriarchy survives",
+   "h": "Rotation",
+   "t": "One term is too short to learn. The committee asked to rethink the rotation of seats.",
+   "s": [
+    [
+     "Panchayati Raj Ministry report on proxy participation, 2025",
+     "https://cdnbbsr.s3waas.gov.in/s316026d60ff9b54410b3435b403afd226/uploads/2025/09/202509241727574699.pdf"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Longer reservation cycle",
-   "t": "Keep a seat reserved for two terms, so that a woman can build a record and stand again.",
+   "h": "Two terms per seat",
+   "t": "Keep a reserved seat for ten years, as many experts and the committee suggest.",
    "s": [
     [
-     "Chattopadhyay and Duflo, Econometrica 2004",
-     "https://users.nber.org/~rdehejia/!@$devo/Lecture%2009%20Gender/supplemental/Chattopadhyay%20Duflo_Women.pdf"
+     "Panchayati Raj Ministry report on proxy participation, 2025",
+     "https://cdnbbsr.s3waas.gov.in/s316026d60ff9b54410b3435b403afd226/uploads/2025/09/202509241727574699.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Party tickets",
-   "t": "Parties give a share of Assembly tickets to women who have finished a panchayat term.",
+   "h": "Oath and record in person",
+   "t": "Public oath by the woman herself, and her presence logged in Panchayat NIRNAY.",
    "s": [
     [
-     "PIB, women in Panchayats",
-     "https://pib.gov.in/PressReleasePage.aspx?PRID=2112762"
+     "PIB on proxy representation, February 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2226324"
+    ],
+    [
+     "Panchayati Raj Ministry report on proxy participation, 2025",
+     "https://cdnbbsr.s3waas.gov.in/s316026d60ff9b54410b3435b403afd226/uploads/2025/09/202509241727574699.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Ladder upward",
+   "t": "Parties to give a share of Assembly tickets to former women heads (our suggestion).",
+   "s": [
+    [
+     "ADR on the 2024 Lok Sabha winners",
+     "https://adrindia.org/content/46-percent-mps-have-criminal-cases-93-percent-are-crorepatis-only-14-percent-women-adr-report"
     ]
    ]
   }

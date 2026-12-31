@@ -1645,258 +1645,232 @@
  ],
  "cse-mains-2020-gs2-01": [
   {
-   "k": "data",
-   "h": "Why it is slow today",
-   "t": "A corrupt practice must first be proved in an election petition in the High Court. The case then goes to the President, who acts on the Election Commission’s opinion (Section 8A).",
+   "k": "Present procedure",
+   "h": "Long chain",
+   "t": "High Court finds the corrupt practice in an election petition. The file goes to the President, who must ask the Election Commission (Section 8A) (standard text).",
    "s": [
     [
-     "Drishti IAS: Election petition",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/election-petition"
-    ],
-    [
-     "Drishti IAS: Corrupt practices under the RPA",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/corrupt-practices-under-rpa-act-1951"
+     "Lok Prahari judgment, February 2018",
+     "https://api.sci.gov.in/supremecourt/2015/32225/32225_2015_Judgement_16-Feb-2018.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "Election Commission’s old complaint",
-   "t": "A person found guilty stays free to contest while the file moves between the High Court, the government and the Commission. This is why it has asked for quicker steps.",
+   "k": "Present procedure",
+   "h": "Then more time",
+   "t": "The Secretary of the House has up to three months to send the case, and appeal lies to the Supreme Court (standard text).",
    "s": [
     [
-     "Election Commission: Proposed Electoral Reforms, Dec 2016",
+     "Lok Prahari judgment, February 2018",
+     "https://api.sci.gov.in/supremecourt/2015/32225/32225_2015_Judgement_16-Feb-2018.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why simplify",
+   "h": "Term ends before the case",
+   "t": "The law asks for six months, but petitions often outlive the five-year term (our reading).",
+   "s": [
+    [
+     "Election Commission, Proposed Electoral Reforms, 2016",
      "https://adrindia.org/sites/default/files/PROPOSED_ELECTORAL_REFORMS_ECI_Dec_2016.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "committee",
-   "h": "Second ARC, Ethics in Governance",
-   "t": "Special election tribunals under Article 323B should decide petitions within six months.",
+   "k": "Why simplify",
+   "h": "Proof is as in a crime",
+   "t": "Corrupt practice must be shown beyond doubt, so few are found guilty (standard text).",
    "s": [
     [
-     "Drishti summary: Second ARC on ethics in governance",
-     "https://www.drishtiias.com/summary-of-important-reports/ethics-in-governance-2nd-arc"
+     "Kova Laxmi judgment, August 2025",
+     "https://api.sci.gov.in/supremecourt/2024/54085/54085_2024_6_1501_63309_Judgement_14-Aug-2025.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Compare: conviction is quicker",
-   "t": "A legislator sentenced to two years or more loses the seat from the date of conviction. No reference to the President is needed for that.",
+   "k": "Why simplify",
+   "h": "The Court’s comment",
+   "t": "In 2018 it spoke of how “unsuccessful the State has been” in acting against lawmakers.",
    "s": [
     [
-     "Drishti IAS: Representation of the People Act, part II",
-     "https://www.drishtiias.com/to-the-points/Paper2/the-representation-of-the-people-act-part-ii"
+     "Lok Prahari judgment, February 2018",
+     "https://api.sci.gov.in/supremecourt/2015/32225/32225_2015_Judgement_16-Feb-2018.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Lily Thomas v. Union of India, 2013",
-   "t": "The Supreme Court struck down the three-month protection in Section 8(4). It shows that a simple, automatic rule works.",
+   "k": "Why care is needed",
+   "h": "People’s mandate",
+   "t": "August 2025: the Court refused to cancel an election over a gap in tax details that was “not of substantial character”.",
    "s": [
     [
-     "Drishti IAS: Representation of the People Act, part II",
-     "https://www.drishtiias.com/to-the-points/Paper2/the-representation-of-the-people-act-part-ii"
-    ],
-    [
-     "Drishti IAS: Criminalisation of politics",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/criminalisation-of-politics-4"
-    ]
-   ]
-  },
-  {
-   "k": "judgement",
-   "h": "Reason for caution",
-   "t": "In 2024 the Supreme Court held that not every missing asset is a serious defect. Fast steps must not remove a winner for a small lapse.",
-   "s": [
-    [
-     "Drishti IAS: Privacy of election candidates",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/right-to-privacy-for-election-candidate"
+     "Kova Laxmi judgment, August 2025",
+     "https://api.sci.gov.in/supremecourt/2024/54085/54085_2024_6_1501_63309_Judgement_14-Aug-2025.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Caution: clear facts are needed",
-   "t": "In Azhar Hussain v. Rajiv Gandhi, a petition without material facts was rejected. The charge is serious, so the proof must be strong.",
+   "k": "Commission’s own demand",
+   "h": "2016 proposals",
+   "t": "More High Court judges for election petitions, and false affidavit to be a corrupt practice.",
    "s": [
     [
-     "Supreme Court Reports: Azhar Hussain v. Rajiv Gandhi, 1986",
-     "https://digiscr.sci.gov.in/admin/judgement_file/judgement_pdf/1986/volume%202/Part%20I/Azhar%20Hussain%20%20vs%20%20Rajiv%20Gandhi1701949893.pdf"
+     "Election Commission, Proposed Electoral Reforms, 2016",
+     "https://adrindia.org/sites/default/files/PROPOSED_ELECTORAL_REFORMS_ECI_Dec_2016.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "One order, not two",
-   "t": "Let the High Court’s finding also fix the period of disqualification, up to six years, subject to appeal.",
+   "h": "Cut one stage",
+   "t": "Let the High Court fix the period of bar in the same verdict (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Corrupt practices under the RPA",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/corrupt-practices-under-rpa-act-1951"
-    ],
-    [
-     "Drishti IAS: Election petition",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/election-petition"
+     "Lok Prahari judgment, February 2018",
+     "https://api.sci.gov.in/supremecourt/2015/32225/32225_2015_Judgement_16-Feb-2018.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Time limit at each step",
-   "t": "Six months for the trial and a fixed limit for the Election Commission’s opinion.",
+   "h": "Special bench",
+   "t": "A bench in each High Court for petitions, with daily hearing for six months (our suggestion).",
    "s": [
     [
-     "Drishti summary: Second ARC on ethics in governance",
-     "https://www.drishtiias.com/summary-of-important-reports/ethics-in-governance-2nd-arc"
+     "Election Commission, Proposed Electoral Reforms, 2016",
+     "https://adrindia.org/sites/default/files/PROPOSED_ELECTORAL_REFORMS_ECI_Dec_2016.pdf"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2020-gs2-13": [
   {
-   "k": "data",
-   "h": "The three Fs are still not complete",
-   "t": "The devolution index is only 43.9%. The score for functionaries rose from 39.6% to 50.9%.",
+   "k": "From three Fs to functionality",
+   "h": "What has been built",
+   "t": "The three Fs were about giving. The index for staff rose from 39.6% to 50.9%, and for training from 44% to 54.6%.",
    "s": [
     [
-     "Drishti IAS: Status of devolution, 2024",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/status-of-devolution-to-panchayats-in-states-2024-report"
-    ],
-    [
-     "Drishti IAS: From devolution to self-governance",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/democratic-decentralisation-in-india-from-devolution-to-self-governance"
+     "PIB on the panchayat devolution report, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2102965"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Challenge: own income",
-   "t": "On average a panchayat collects about Rs 21,000 in own taxes. In Kerala, average total revenue is over Rs 60 lakh per panchayat.",
+   "k": "From three Fs to functionality",
+   "h": "What functionality asks",
+   "t": "Can the body plan, collect, deliver and answer for it every day (our reading).",
    "s": [
     [
-     "Drishti IAS: RBI on panchayat finances",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/finances-of-panchayati-raj-institutions"
+     "PIB on the panchayat devolution report, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2102965"
+    ]
+   ]
+  },
+  {
+   "k": "Challenges in functioning",
+   "h": "Tied funds",
+   "t": "Half of the basic grant is tied to sanitation and water, so the village plan has little free money.",
+   "s": [
+    [
+     "PRS summary, 16th Finance Commission",
+     "https://prsindia.org/files/policy/policy_committee_reports/16th_FC_Report_Summary.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Challenge: spending is tied",
-   "t": "Finance Commission money is mostly tied to water and sanitation, so little is left for local choice.",
+   "k": "Challenges in functioning",
+   "h": "Parallel bodies",
+   "t": "Missions, user groups and MLAs’ committees do the same work outside the panchayat (our reading).",
    "s": [
     [
-     "Drishti IAS: Empowered panchayats",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/building-viksit-bharat-through-empowered-panchayats"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Challenge: low performance",
-   "t": "In the Panchayat Advancement Index, 35.8% are “performers”, 61.2% “aspirants” and none an “achiever”.",
-   "s": [
-    [
-     "Drishti IAS: Panchayat Advancement Index",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/panchayat-advancement-index"
+     "Text of Article 243G",
+     "https://www.constitutionofindia.net/articles/article-243g-powers-authority-and-responsibilities-of-panchayats/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Challenge: empty meetings",
-   "t": "A 2026 national study found low attendance in Gram Sabhas.",
+   "k": "Challenges in functioning",
+   "h": "Cities without hands",
+   "t": "37% of posts vacant in 393 city bodies, and a 42% gap between income and spending.",
    "s": [
     [
-     "Drishti IAS: From devolution to self-governance",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/democratic-decentralisation-in-india-from-devolution-to-self-governance"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Challenge: real control",
-   "t": "Husbands act for elected women, and officials decide for elected heads.",
-   "s": [
-    [
-     "Scroll, on the panel’s report",
-     "https://scroll.in/latest/1079673/government-panel-seeks-exemplary-penalties-for-husbands-of-women-village-chiefs-acting-as-proxies"
-    ],
-    [
-     "Drishti IAS: From devolution to self-governance",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/democratic-decentralisation-in-india-from-devolution-to-self-governance"
+     "ThePrint on the CAG audit of cities, 2024",
+     "https://theprint.in/india/governance/over-30-yrs-after-74th-amendment-cag-flags-weak-compliance-with-law-empowering-urban-local-bodies/2357067"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Challenge: cities",
-   "t": "GST took away about 19% of city revenue, and Commissioners are stronger than Mayors.",
+   "k": "Challenges in functioning",
+   "h": "Polls delayed",
+   "t": "Several States have kept local bodies under officers for years after the term ended, against Article 243E (our reading).",
    "s": [
     [
-     "Drishti IAS: Finances of municipal bodies",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/towards-fiscal-empowerment-of-municipal-bodies"
-    ],
+     "Text of Article 243E",
+     "https://www.constitutionofindia.net/articles/article-243e-duration-of-panchayats-etc/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Challenges in functioning",
+   "h": "New load",
+   "t": "Heat, floods, waste and digital records came without matching skills (our reading).",
+   "s": [
     [
-     "Drishti IAS: From devolution to self-governance",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/democratic-decentralisation-in-india-from-devolution-to-self-governance"
+     "PIB on the panchayat devolution report, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2102965"
     ]
    ]
   },
   {
-   "k": "practice",
-   "h": "Functionality that works: Kerala",
-   "t": "The People’s Plan joined money, staff and ward meetings together.",
+   "k": "Example of functionality",
+   "h": "Karnataka",
+   "t": "Panchatantra 2.0 listed 1.38 crore properties and lifted tax demand by 64% in a year.",
    "s": [
     [
-     "SDG16 Plus on Kerala",
-     "https://www.sdg16.plus/policies/participatory-development-plan-kerala-india/"
+     "RBI report on panchayat finances, November 2026",
+     "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/0FPMRE19112026D9CAB329A48F434B8CC8711F716B89E1.PDF"
     ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "New tools",
-   "t": "33.55 lakh elected women were trained, and SabhaSaar writes meeting minutes with AI.",
-   "s": [
-    [
-     "Drishti IAS: Empowered panchayats",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/building-viksit-bharat-through-empowered-panchayats"
-    ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Rate and reward",
-   "t": "Give extra untied grants to panchayats that move up in the Advancement Index.",
+   "h": "Bring missions inside",
+   "t": "Route water, health and livelihood mission funds through the panchayat plan (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Panchayat Advancement Index",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/panchayat-advancement-index"
+     "Text of Article 243G",
+     "https://www.constitutionofindia.net/articles/article-243g-powers-authority-and-responsibilities-of-panchayats/"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Shared staff for small panchayats",
-   "t": "One engineer and one accountant for a cluster of villages (our suggestion).",
+   "h": "Shared experts",
+   "t": "One engineer, planner and accountant for every ten panchayats (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Status of devolution, 2024",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/status-of-devolution-to-panchayats-in-states-2024-report"
+     "PIB on the panchayat devolution report, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2102965"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2020-gs2-07": [
