@@ -5312,229 +5312,241 @@
  ],
  "cse-mains-2013-gs3-20": [
   {
-   "k": "data",
-   "h": "Water policy, 2012",
-   "t": "Treat water as a shared public good. Safe drinking water comes first (standard text).",
+   "k": "National Water Policy, 2012",
+   "h": "Common pool resource",
+   "t": "Water is held by the State in public trust. Basic needs and the river’s own flow come first.",
    "s": [
     [
-     "Drishti IAS: Dam safety and water",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/dam-safety-and-water-resource-management-in-india"
+     "PRS on the National Water Policy, 2012",
+     "https://prsindia.org/files/policy/policy_committee_reports/1345794528_Draft%20National%20Water%20Policy%202012-Summary.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Ganga: why",
-   "t": "The basin supports 47% of India’s people in 11 states.",
+   "k": "National Water Policy, 2012",
+   "h": "River basin",
+   "t": "The basin is the unit of planning, not the State or district.",
    "s": [
     [
-     "Drishti IAS: Namami Gange",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/namami-gange-programme-2"
+     "PRS on the National Water Policy, 2012",
+     "https://prsindia.org/files/policy/policy_committee_reports/1345794528_Draft%20National%20Water%20Policy%202012-Summary.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Ganga: sewage",
-   "t": "STPs and sewer lines take about 80% of the mission’s money.",
+   "k": "National Water Policy, 2012",
+   "h": "Economic good",
+   "t": "After basic needs, water may be priced so that it is saved.",
    "s": [
     [
-     "Drishti IAS: National Mission for Clean Ganga",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-mission-for-clean-ganga-2"
+     "PRS on the National Water Policy, 2012",
+     "https://prsindia.org/files/policy/policy_committee_reports/1345794528_Draft%20National%20Water%20Policy%202012-Summary.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Ganga: industry",
-   "t": "Tanneries at Kanpur release toxic metals.",
+   "k": "National Water Policy, 2012",
+   "h": "Now under revision",
+   "t": "A committee was set up to rewrite it. The 2012 policy still stands.",
    "s": [
     [
-     "Drishti IAS: River pollution in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/river-pollution-in-india"
+     "PIB on the new water policy, 2021",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1782283"
     ]
    ]
   },
   {
-   "k": "practice",
-   "h": "Ganga: pay for running",
-   "t": "60% of the cost is paid over the years of running, so that plants keep working.",
+   "k": "Cleaning the Ganga",
+   "h": "Treat sewage",
+   "t": "146 of 219 sewage projects are ready. They can treat 4,263 million litres a day.",
    "s": [
     [
-     "Drishti IAS: Namami Gange",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/namami-gange-programme-2"
+     "PIB on Namami Gange, August 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295528&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Hazardous waste rules",
-   "t": "First made in 1989 under the 1986 Act. The 2016 rules cover storage, transport and imports.",
+   "k": "Cleaning the Ganga",
+   "h": "Check factories",
+   "t": "Of 3,633 running polluting units on rivers, 572 got show-cause notices and 29 were told to close.",
    "s": [
     [
-     "Drishti IAS: Managing hazardous waste",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/managing-hazardous-waste"
-    ],
-    [
-     "Drishti IAS: Approach to waste",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/rethinking-indias-approach-to-waste-management"
+     "PIB on river pollution by industry, December 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2198935&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Related rules",
-   "t": "E-waste rules of 2022 and battery rules of 2022 make the producer responsible.",
+   "k": "Cleaning the Ganga",
+   "h": "Let the river flow",
+   "t": "Keep a minimum flow. The 2012 policy asks that releases follow the natural pattern.",
    "s": [
     [
-     "Drishti IAS: Approach to waste",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/rethinking-indias-approach-to-waste-management"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Lesson: Bhopal",
-   "t": "Toxic waste stayed at the site for 40 years.",
-   "s": [
-    [
-     "Drishti IAS: Bhopal toxic waste",
-     "https://www.drishtiias.com/state-pcs-current-affairs/mp-to-dispose-toxic-waste"
+     "PIB on the National Water Policy, 2012",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=107734"
     ]
    ],
    "top": 1
   },
   {
-   "k": "way",
-   "h": "River basin body",
-   "t": "One body for the whole Ganga basin, with power over dams, drains and factories (our suggestion).",
+   "k": "Law on hazardous waste",
+   "h": "Hazardous waste rules, 2016",
+   "t": "They come under the Environment (Protection) Act, 1986. Order: prevent, reduce, reuse, recycle, recover, then dispose.",
    "s": [
     [
-     "Drishti IAS: National Mission for Clean Ganga",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-mission-for-clean-ganga-2"
+     "PIB on the hazardous waste rules, 2016",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=138521"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "way",
-   "h": "Track each drum",
-   "t": "Put a QR code on every drum of hazardous waste till it is destroyed (our suggestion).",
+   "k": "Law on hazardous waste",
+   "h": "Contaminated sites rules, 2025",
+   "t": "The State board must find who is liable within 90 days, and that person pays for the clean-up.",
    "s": [
     [
-     "Drishti IAS: Managing hazardous waste",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/managing-hazardous-waste"
+     "ThePrint on the contaminated sites rules, 2025",
+     "https://theprint.in/india/centre-notifies-rules-to-identify-clean-up-contaminated-sites/2702636"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Law on hazardous waste",
+   "h": "Import control",
+   "t": "India is a party to the Basel Convention. Import for dumping is not allowed (standard text).",
+   "s": [
+    [
+     "PIB on the hazardous waste rules, 2016",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=138521"
     ]
    ]
   }
  ],
  "cse-mains-2013-gs3-19": [
   {
-   "k": "data",
-   "h": "Harm: nature",
-   "t": "Illegal iron ore mining in Bellary led to large loss of forest.",
+   "k": "Consequences of illegal mining",
+   "h": "Revenue and law",
+   "t": "The State loses royalty, and mafias grow. No one pays for damage.",
    "s": [
     [
-     "Drishti IAS: Mains 2025 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-3-2025"
+     "PIB on rules against illegal mining, 2022",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1807684"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Harm: rivers",
-   "t": "Unchecked sand mining changes river beds and speeds up erosion.",
+   "k": "Consequences of illegal mining",
+   "h": "Rivers and hills",
+   "t": "Sand beds sink, bridges weaken, and Aravalli gaps let desert dust through (standard text).",
    "s": [
     [
-     "Drishti IAS: Illegal sand mining",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/illegal-sand-mining-1"
+     "Supreme Court order on the Aravallis, 29 December 2025",
+     "https://api.sci.gov.in/supremecourt/2025/75317/75317_2025_1_5_67202_Order_29-Dec-2025.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Harm: money and law",
-   "t": "The state loses royalty, and mafias grow strong (our point).",
+   "k": "Consequences of illegal mining",
+   "h": "Deaths",
+   "t": "Rat-hole coal pits flood without warning (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2025 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-3-2025"
+     "PIB on illegal coal mining, 2023",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1942818"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "“Go” and “No-Go”: idea",
-   "t": "From 2009, dense forest areas were marked “No-Go”. Mining there needed very strict approval.",
+   "k": "Go and No-Go zones",
+   "h": "Origin",
+   "t": "In 2010 the environment and coal ministries laid forest maps over nine coalfields.",
    "s": [
     [
-     "Business Standard, July 2011",
-     "https://www.business-standard.com/article/economy-policy/jairam-s-sudden-clearance-rush-on-coal-111070400025_1.html"
+     "PIB on No-Go coal blocks",
+     "https://www.pib.gov.in/newsite/erelcontent.aspx?relid=75274&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "“No-Go”: size",
-   "t": "203 coal blocks in nine coalfields.",
+   "k": "Go and No-Go zones",
+   "h": "No-Go (category A)",
+   "t": "Unbroken forest with gross cover over 30% or weighted cover over 10%.",
    "s": [
     [
-     "Business Standard, July 2011",
-     "https://www.business-standard.com/article/economy-policy/jairam-s-sudden-clearance-rush-on-coal-111070400025_1.html"
+     "PIB on No-Go coal blocks",
+     "https://www.pib.gov.in/newsite/erelcontent.aspx?relid=75274&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Fight over it",
-   "t": "The power ministry opposed it. A group of ministers was set up in February 2011.",
+   "k": "Go and No-Go zones",
+   "h": "Go (category B)",
+   "t": "Broken forest below these limits.",
    "s": [
     [
-     "Business Standard, July 2011",
-     "https://www.business-standard.com/article/economy-policy/jairam-s-sudden-clearance-rush-on-coal-111070400025_1.html"
+     "PIB on No-Go coal blocks",
+     "https://www.pib.gov.in/newsite/erelcontent.aspx?relid=75274&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "case",
-   "h": "How it weakened",
-   "t": "In June 2011, blocks in Hasdeo-Arand forest were cleared against expert advice.",
+   "k": "Go and No-Go zones",
+   "h": "Dispute",
+   "t": "The Coal Ministry wanted all blocks open. The Environment Ministry called the list only indicative.",
    "s": [
     [
-     "Business Standard, July 2011",
-     "https://www.business-standard.com/article/economy-policy/jairam-s-sudden-clearance-rush-on-coal-111070400025_1.html"
+     "PIB on Go and No-Go areas, 2011",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=78622"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Controls today",
+   "h": "Tougher penalty",
+   "t": "Since 2015: up to five years in jail and ₹5 lakh per hectare.",
+   "s": [
+    [
+     "PIB on rules against illegal mining, 2022",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1807684"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Controls today",
+   "h": "Satellite alerts",
+   "t": "793 alerts had led to 80 proved cases by July 2023.",
+   "s": [
+    [
+     "PIB on the Mining Surveillance System",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1942813"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Fix no-mining forests by law",
-   "t": "Notify a short, final list of forests that can never be mined (our suggestion).",
+   "h": "Act on alerts",
+   "t": "Set a time limit for States to visit each satellite alert, and publish the result.",
    "s": [
     [
-     "Business Standard, July 2011",
-     "https://www.business-standard.com/article/economy-policy/jairam-s-sudden-clearance-rush-on-coal-111070400025_1.html"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Drones and e-permits",
-   "t": "Match every truck’s permit with drone pictures of the pit (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Illegal sand mining",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/illegal-sand-mining-1"
+     "PIB on the Mining Surveillance System",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1942813"
     ]
    ]
   }

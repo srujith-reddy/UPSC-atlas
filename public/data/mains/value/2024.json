@@ -4988,224 +4988,256 @@
  ],
  "cse-mains-2024-gs3-07": [
   {
-   "k": "data",
-   "h": "Problem",
-   "t": "Tanneries, textile and chemical units release lead, mercury and arsenic.",
+   "k": "The problem",
+   "h": "Polluting units",
+   "t": "4,493 grossly polluting industries are listed. 3,633 were running and 3,031 met the norms.",
    "s": [
     [
-     "Drishti IAS: River pollution in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/river-pollution-in-india"
+     "PIB on river pollution by industry, December 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2198935&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Places",
-   "t": "The Ganga at Kanpur, the Yamuna at Delhi and the Damodar in Jharkhand.",
+   "k": "The problem",
+   "h": "River stretches",
+   "t": "Polluted stretches fell from 351 in 2018 to 296 in 2025.",
    "s": [
     [
-     "Drishti IAS: River pollution in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/river-pollution-in-india"
+     "PIB on river pollution by industry, December 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2198935&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Trend",
-   "t": "Polluted river stretches fell from 311 to 296. Maharashtra has the most, 54.",
+   "k": "The problem",
+   "h": "Usual sources",
+   "t": "Tanneries at Kanpur, dyeing units at Pali and Tiruppur, and sugar, paper and distilleries (standard text).",
    "s": [
     [
-     "Drishti IAS: Polluted river stretches",
-     "https://www.drishtiias.com/state-pcs-current-affairs/maharashtra-leads-in-river-pollution"
+     "PIB on river pollution by industry, December 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2198935&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
+   "k": "Mitigation measures",
+   "h": "Common treatment plants",
+   "t": "Small units share one plant. Three were built under Namami Gange.",
+   "s": [
+    [
+     "PIB on Namami Gange, August 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295528&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Mitigation measures",
+   "h": "Zero liquid discharge",
+   "t": "Water is reused inside the factory. Tiruppur’s dyers did this after a High Court order (standard text).",
+   "s": [
+    [
+     "PIB on river pollution by industry, December 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2198935&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Mitigation measures",
+   "h": "Live meters",
+   "t": "Online monitors send readings to the pollution board all day.",
+   "s": [
+    [
+     "PIB on river pollution by industry, December 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2198935&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Mitigation measures",
+   "h": "Cleaner process",
+   "t": "Chrome recovery in tanneries and less water per tonne of paper (our examples).",
+   "s": [
+    [
+     "PIB on river pollution by industry, December 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2198935&reg=48&lang=2"
+    ]
+   ]
+  },
+  {
+   "k": "Government initiatives",
    "h": "Law",
-   "t": "The Water Act of 1974 and industry-wise discharge limits under the 1986 rules.",
+   "t": "Water Act, 1974, consent to operate, and pollution fines.",
    "s": [
     [
-     "Drishti IAS: Mains 2024 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/gs-paper-3"
+     "PIB on river pollution by industry, December 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2198935&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Shared treatment plants",
-   "t": "Small units in an industrial area send waste water to one common plant.",
+   "k": "Government initiatives",
+   "h": "Action in 2025",
+   "t": "572 show-cause notices and 29 closures.",
    "s": [
     [
-     "Drishti IAS: Mains 2024 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/gs-paper-3"
+     "PIB on river pollution by industry, December 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2198935&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Namami Gange",
-   "t": "Total money of 42,500 crore rupees. It also covers industrial waste.",
+   "k": "Weak link",
+   "h": "Few inspectors",
+   "t": "33% of posts in the Central board are vacant.",
    "s": [
     [
-     "Drishti IAS: Namami Gange",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/namami-gange-programme-2"
+     "PRS on the environment budget, 2026-27",
+     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-environment-forests-and-climate-change"
     ]
    ],
    "top": 1
-  },
-  {
-   "k": "judgement",
-   "h": "Green Tribunal, 2018",
-   "t": "It took up the matter on its own and made states prepare river plans.",
-   "s": [
-    [
-     "Drishti IAS: Polluted river stretches",
-     "https://www.drishtiias.com/state-pcs-current-affairs/maharashtra-leads-in-river-pollution"
-    ]
-   ]
   },
   {
    "k": "way",
-   "h": "Meters that talk to the public",
-   "t": "Show live discharge data of each big factory on a website (our suggestion).",
+   "h": "Check the meters",
+   "t": "Random checks by an outside lab, with results open to people downstream.",
    "s": [
     [
-     "Drishti IAS: Mains 2024 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/gs-paper-3"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Zero discharge for the worst",
-   "t": "Make tanneries and dye units reuse all their water, with a soft loan (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: River pollution in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/river-pollution-in-india"
+     "PIB on river pollution by industry, December 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2198935&reg=48&lang=2"
     ]
    ]
   }
  ],
  "cse-mains-2024-gs3-08": [
   {
-   "k": "data",
-   "h": "Role: find facts",
-   "t": "They use research and RTI to check the data in EIA reports.",
+   "k": "How they influence outcomes",
+   "h": "Public hearing",
+   "t": "They explain the report in the local language and bring out missing facts.",
    "s": [
     [
-     "Drishti IAS: Mains 2024 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/gs-paper-3"
+     "Draft EIA Notification, 2020 (full text)",
+     "https://static.pib.gov.in/WriteReadData/userfiles/Draft_EIA_2020.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Role: go to court",
-   "t": "They file cases in the Green Tribunal and higher courts.",
+   "k": "How they influence outcomes",
+   "h": "Courts and the Green Tribunal",
+   "t": "They challenge clearances given on false or poor data.",
    "s": [
     [
-     "Drishti IAS: Mains 2024 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/gs-paper-3"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "1. Silent Valley, Kerala",
-   "t": "Kerala Sasthra Sahithya Parishad fought a dam. The rain forest was saved and later became a park.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2024 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/gs-paper-3"
+     "Supreme Court on Mopa airport, 2019",
+     "https://api.sci.gov.in/supremecourt/2018/43379/43379_2018_Judgement_29-Mar-2019.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "2. Narmada",
-   "t": "Narmada Bachao Andolan opposed Sardar Sarovar. Project studies and resettlement improved.",
+   "k": "How they influence outcomes",
+   "h": "Gram sabha",
+   "t": "They help villages use the Forest Rights Act.",
    "s": [
     [
-     "Drishti IAS: Mains 2024 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/gs-paper-3"
+     "Down To Earth on Niyamgiri, ten years on",
+     "https://www.downtoearth.org.in/governance/niyamgiri-10-years-since-india-s-first-environmental-referendum-88850"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "3. POSCO, Odisha",
-   "t": "Local groups and Greenpeace opposed the steel plant. The company left in 2017.",
+   "k": "Four examples",
+   "h": "Niyamgiri, Odisha, 2013",
+   "t": "Dongria Kondh villages, backed by activists, voted against Vedanta’s bauxite mine. The 12 gram sabhas all said no.",
    "s": [
     [
-     "Drishti IAS: Mains 2024 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/gs-paper-3"
+     "Down To Earth on Niyamgiri, ten years on",
+     "https://www.downtoearth.org.in/governance/niyamgiri-10-years-since-india-s-first-environmental-referendum-88850"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "4. Sterlite, Thoothukudi",
-   "t": "Protests against copper plant pollution led to its closure.",
+   "k": "Four examples",
+   "h": "Mopa airport, Goa, 2019",
+   "t": "A local petitioner showed that the report hid nearby forests. The Supreme Court stayed the clearance, then let it go on in 2020 with conditions.",
    "s": [
     [
-     "Drishti IAS: Mains 2024 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/gs-paper-3"
+     "Supreme Court on Mopa airport, 2019",
+     "https://api.sci.gov.in/supremecourt/2018/43379/43379_2018_Judgement_29-Mar-2019.pdf"
+    ],
+    [
+     "Supreme Court on Mopa airport, January 2020",
+     "https://api.sci.gov.in/supremecourt/2019/17588/17588_2019_8_1501_19510_Judgement_16-Jan-2020.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Vanashakti, 2025",
-   "t": "An NGO won a ban on clearances after work starts. The Court recalled it 2:1 in November 2025.",
+   "k": "Four examples",
+   "h": "Hasdeo, Chhattisgarh, 2022",
+   "t": "Alok Shukla’s campaign helped to cancel 21 coal blocks over 4,45,000 acres.",
    "s": [
     [
-     "Drishti IAS: Supreme Court recalls the Vanashakti ruling",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/sc-recalls-verdict-blocking-retrospective-environmental-clearances"
+     "Goldman Prize on Alok Shukla",
+     "https://www.goldmanprize.org/recipient/alok-shukla/"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Limit",
-   "t": "Public hearings often give little time, and NGOs face funding rules and court costs (our point).",
+   "k": "Four examples",
+   "h": "Vanashakti case, 2025-26",
+   "t": "A Mumbai NGO challenged clearances given after work had begun. The Court ended the practice for the future.",
    "s": [
     [
-     "Drishti IAS: Draft EIA rules, 2020",
-     "https://www.drishtiias.com/to-the-points/paper3/environmental-impact-assessment-eia-draft-2020"
+     "Vanashakti judgment, 29 July 2026",
+     "https://api.sci.gov.in/supremecourt/2023/50009/50009_2023_1_1501_72722_Judgement_29-Jul-2026.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Limits",
+   "h": "Weak rights",
+   "t": "The draft of 2020 did not list the public among those who can report a violation.",
+   "s": [
+    [
+     "Draft EIA Notification, 2020 (full text)",
+     "https://static.pib.gov.in/WriteReadData/userfiles/Draft_EIA_2020.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Limits",
+   "h": "Critics",
+   "t": "Governments say that long cases delay projects and raise cost (our reading).",
+   "s": [
+    [
+     "PRS on the environment budget, 2026-27",
+     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-environment-forests-and-climate-change"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Local language summary",
-   "t": "Give a short EIA summary in the village language a month before the hearing (our suggestion).",
+   "h": "Independent reports",
+   "t": "The project owner should pay into a fund, and the regulator should choose the consultant.",
    "s": [
     [
-     "Drishti IAS: Draft EIA rules, 2020",
-     "https://www.drishtiias.com/to-the-points/paper3/environmental-impact-assessment-eia-draft-2020"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Independent study",
-   "t": "Let the government, not the company, pick and pay the EIA consultant (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Fragile Himalaya and EIA",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/fragility-of-indian-himalayan-region"
+     "PRS on the environment budget, 2026-27",
+     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-environment-forests-and-climate-change"
     ]
    ]
   }

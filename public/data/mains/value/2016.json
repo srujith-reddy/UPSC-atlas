@@ -622,129 +622,120 @@
  ],
  "cse-mains-2016-gs3-04": [
   {
-   "k": "scheme",
-   "h": "Smart Cities Mission, 2015",
-   "t": "100 cities chosen for core services and technology. 7,790 of 8,064 projects were complete by March 2026.",
+   "k": "Smart cities",
+   "h": "Aim",
+   "t": "Core services and good living in 100 cities, with technology as a tool.",
    "s": [
     [
-     "Smart Cities Mission status, 2026",
-     "https://smartcitiesmission.com/smart-cities-mission-2026/"
+     "PIB on the Smart Cities Mission, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246967&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Relevance: cities are growing fast",
-   "t": "Urban people rose from 37.7 crore in 2011 to an estimated 52.2 crore in 2025.",
+   "k": "Smart cities",
+   "h": "Result",
+   "t": "93% of 8,063 projects are complete. All 100 cities have a control centre.",
    "s": [
     [
-     "PRS on Housing and Urban Affairs, 2026-27",
-     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-housing-and-urban-affairs"
+     "PIB on the Smart Cities Mission, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246967&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Will it widen the gap? Even inside cities it can",
-   "t": "Area projects took about 80% of funds but reached about 9% of the city’s people.",
+   "k": "Why they need smart villages",
+   "h": "Slow distress migration",
+   "t": "If work and services are near the village, cities do not fill with slums (our point).",
    "s": [
     [
-     "The Week, 12 Oct 2026",
-     "https://www.theweek.in/news/biz-tech/2026/10/12/indias-smart-cities-how-smart-are-they-really.html"
+     "PIB on the Rurban Mission, 2022",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/jul/doc20227269201.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "PURA (Dr Kalam’s idea, 2003)",
-   "t": "Gives villages four links: roads, electronic, knowledge and economic, so that people need not leave.",
+   "k": "Why they need smart villages",
+   "h": "Two-way link",
+   "t": "Villages send food, milk and labour. Cities give a market.",
    "s": [
     [
-     "Raah UPSC on PURA and Rurban",
-     "https://m.raahupsc.com/articles/pura"
+     "PIB on the first completed Rurban cluster",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1873772"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Why PURA failed",
-   "t": "It depended on private firms. Pilots needed about ₹425 crore in grants, but only ₹248 crore was available.",
+   "k": "Why they need smart villages",
+   "h": "Fairness",
+   "t": "A city enclave amid poor villages is not development (our point).",
    "s": [
     [
-     "Raah UPSC on PURA and Rurban",
-     "https://m.raahupsc.com/articles/pura"
+     "PIB on the Rurban Mission, 2022",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/jul/doc20227269201.pdf"
     ]
    ]
   },
   {
-   "k": "scheme",
-   "h": "Shyama Prasad Mukherji Rurban Mission, 2016",
-   "t": "300 village clusters with ₹5,142 crore. The Centre fills up to 30% of the cost, and other schemes pay the rest.",
+   "k": "Rural-urban integration",
+   "h": "PURA",
+   "t": "Dr Kalam’s idea: roads, internet and knowledge links that create jobs in village clusters (standard text).",
    "s": [
     [
-     "Raah UPSC on PURA and Rurban",
-     "https://m.raahupsc.com/articles/pura"
+     "PIB on the Rurban Mission, 2022",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/jul/doc20227269201.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Rurban result",
-   "t": "About 55% of 76,973 planned works were complete or nearly complete by December 2021.",
+   "k": "Rural-urban integration",
+   "h": "Rurban Mission",
+   "t": "298 clusters with ₹27,709 crore. Slogan: soul of the village, services of the city.",
    "s": [
     [
-     "Raah UPSC on PURA and Rurban",
-     "https://m.raahupsc.com/articles/pura"
+     "PIB on the Rurban Mission, 2022",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/jul/doc20227269201.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Villages are turning urban unplanned",
-   "t": "Census towns, which are urban in fact but run by panchayats, rose from 1,362 to 3,894 between 2001 and 2011.",
+   "k": "Rural-urban integration",
+   "h": "Aibawk, Mizoram",
+   "t": "The first completed cluster. 48 works, and a wholesale market for farmers of 11 villages.",
    "s": [
     [
-     "Census 2011 urban results",
-     "https://mohua.gov.in/upload/uploadfiles/files/CensusResult_2011%5b1%5d.pdf"
+     "PIB on the first completed Rurban cluster",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1873772"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Weak point",
+   "h": "Area-based spending",
+   "t": "Many smart city works covered a small part of the city (standard text).",
+   "s": [
+    [
+     "PIB on the Smart Cities Mission, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246967&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Start with census towns",
-   "t": "Give them drainage, a building plan and an urban or joint local body first.",
+   "h": "Plan the region",
+   "t": "Draw one plan for the city and the villages within 30 km, for water, waste, buses and land.",
    "s": [
     [
-     "Census 2011 urban results",
-     "https://mohua.gov.in/upload/uploadfiles/files/CensusResult_2011%5b1%5d.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Government-led PURA",
-   "t": "Keep the four links, but let schemes pay for basics and private firms run paid services.",
-   "s": [
-    [
-     "Raah UPSC on PURA and Rurban",
-     "https://m.raahupsc.com/articles/pura"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Pair each smart city with villages",
-   "t": "Share its skill centres, cold storage and bus routes with nearby Rurban clusters.",
-   "s": [
-    [
-     "Raah UPSC on PURA and Rurban",
-     "https://m.raahupsc.com/articles/pura"
+     "PIB on the Rurban Mission, 2022",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/jul/doc20227269201.pdf"
     ]
    ]
   }
@@ -4614,106 +4605,108 @@
  ],
  "cse-mains-2016-gs3-14": [
   {
-   "k": "case",
-   "h": "The controversy",
-   "t": "Sardar Sarovar showed how weak early resettlement was.",
+   "k": "Scale and controversy",
+   "h": "Polavaram",
+   "t": "1,06,006 families in Andhra Pradesh are to be moved.",
    "s": [
     [
-     "Drishti IAS: Displacement and the 2013 law",
-     "https://www.drishtiias.com/mains-practice-question/question-8464"
+     "PIB on Polavaram families, 2022",
+     "https://www.pib.gov.in/PressReleaseshare.aspx?PRID=1844681"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Law of 2013",
-   "t": "Fair pay, social impact study and resettlement for land taken.",
+   "k": "Scale and controversy",
+   "h": "Tribal share",
+   "t": "An early estimate for Polavaram counted 73,000 Scheduled Tribe people in 299 villages.",
    "s": [
     [
-     "Drishti IAS: Displacement and the 2013 law",
-     "https://www.drishtiias.com/mains-practice-question/question-8464"
+     "PIB on tribal families of Polavaram, 2011",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=78016"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Consent",
-   "t": "70 to 80% of affected families must agree for private or shared projects.",
+   "k": "Scale and controversy",
+   "h": "Why it is resisted",
+   "t": "Land records leave out tenants, forest dwellers and those using common land.",
    "s": [
     [
-     "Drishti IAS: Displacement and the 2013 law",
-     "https://www.drishtiias.com/mains-practice-question/question-8464"
+     "PIB on tribal families of Polavaram, 2011",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=78016"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "Xaxa Committee, 2014",
-   "t": "Listed forced displacement as one of five key tribal problems.",
+   "k": "Measures before the project",
+   "h": "Least displacement",
+   "t": "The study should compare sites and dam heights, and pick the one that moves fewest people.",
    "s": [
     [
-     "Drishti IAS: Xaxa Committee",
-     "https://www.drishtiias.com/summary-of-important-reports/xaxa-committee-on-tribal-communities-of-india"
+     "Draft EIA Notification, 2020 (full text)",
+     "https://static.pib.gov.in/WriteReadData/userfiles/Draft_EIA_2020.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Still weak: Polavaram",
-   "t": "The dam in Andhra Pradesh was criticised for poor care of tribal families.",
+   "k": "Measures before the project",
+   "h": "Social impact study",
+   "t": "The 2013 land law makes it compulsory, with consent of 70% or 80% of families for some projects (standard text).",
    "s": [
     [
-     "Drishti IAS: Displacement and the 2013 law",
-     "https://www.drishtiias.com/mains-practice-question/question-8464"
+     "PIB questions and answers on Ken-Betwa",
+     "https://www.pib.gov.in/FaqDetails.aspx?NoteId=159679&ModuleId=4&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Hidden losers",
-   "t": "Landless workers and fishers lose income but often get nothing (our point).",
+   "k": "Measures during and after",
+   "h": "Land for land",
+   "t": "Tribal families should get land in the command area, near their own region.",
    "s": [
     [
-     "Drishti IAS: Displacement and the 2013 law",
-     "https://www.drishtiias.com/mains-practice-question/question-8464"
+     "PIB on tribal families of Polavaram, 2011",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=78016"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Measures during and after",
+   "h": "Move whole villages",
+   "t": "Keep neighbours, school and shrine together.",
+   "s": [
+    [
+     "PIB on tribal families of Polavaram, 2011",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=78016"
     ]
    ]
   },
   {
-   "k": "way",
-   "h": "House before dam",
-   "t": "No filling of water till every family has a home, a school and work nearby (our suggestion).",
+   "k": "Measures during and after",
+   "h": "Share of benefit",
+   "t": "Ken-Betwa pays at least ₹12.50 lakh a hectare and gives plot grants.",
    "s": [
     [
-     "Drishti IAS: Displacement and the 2013 law",
-     "https://www.drishtiias.com/mains-practice-question/question-8464"
+     "PIB questions and answers on Ken-Betwa",
+     "https://www.pib.gov.in/FaqDetails.aspx?NoteId=159679&ModuleId=4&reg=3&lang=1"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Share in the project",
-   "t": "Give displaced families a yearly share of power or toll income (our suggestion).",
+   "h": "Resettle, then fill",
+   "t": "Do not close the dam gates until an outside audit certifies that each family has moved in.",
    "s": [
     [
-     "Drishti IAS: Displacement and the 2013 law",
-     "https://www.drishtiias.com/mains-practice-question/question-8464"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Move villages together",
-   "t": "Resettle neighbours and kin in one place to save social ties (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Displacement and the 2013 law",
-     "https://www.drishtiias.com/mains-practice-question/question-8464"
+     "PIB on Polavaram families, 2022",
+     "https://www.pib.gov.in/PressReleaseshare.aspx?PRID=1844681"
     ]
    ]
   }

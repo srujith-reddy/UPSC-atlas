@@ -4515,129 +4515,108 @@
  ],
  "cse-mains-2019-gs3-07": [
   {
-   "k": "data",
-   "h": "Why it hurts",
-   "t": "Beaches lose the sand that protects them, so the sea moves inland.",
+   "k": "Impact of coastal sand mining",
+   "h": "Coast loses its shield",
+   "t": "Dunes and beaches break waves. Without them storms and salt water move inland.",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-3"
+     "Down To Earth on beach mining",
+     "https://www.downtoearth.org.in/environment/beachside-troubles-43526"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Scale of erosion",
-   "t": "34% of the coast is eroding.",
+   "k": "Impact of coastal sand mining",
+   "h": "Turtles and fish",
+   "t": "Olive ridley turtles lose nesting beaches (standard text).",
    "s": [
     [
-     "Drishti IAS: Coastal erosion",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/coastal-erosion-2"
+     "Down To Earth on beach mining",
+     "https://www.downtoearth.org.in/environment/beachside-troubles-43526"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Kerala",
-   "t": "45% of the coast erodes. Mineral sand mining at Alappad in Kollam led to long local protests (our example).",
+   "k": "Impact of coastal sand mining",
+   "h": "Rivers send less sand",
+   "t": "Mining and dams upstream starve beaches. A third of the coast is already eroding.",
    "s": [
     [
-     "Drishti IAS: Coastal erosion",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/coastal-erosion-2"
+     "PIB on India’s changing coast",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1982315"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Tamil Nadu",
-   "t": "41% erodes. Beach minerals such as garnet were mined on the southern coast (our example).",
+   "k": "Specific examples",
+   "h": "Tamil Nadu and Kerala",
+   "t": "Beach sand has garnet, ilmenite and monazite. The Green Tribunal banned mining without clearance there.",
    "s": [
     [
-     "Drishti IAS: Coastal erosion",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/coastal-erosion-2"
+     "Down To Earth on the beach sand ban",
+     "https://www.downtoearth.org.in/environment/green-tribunal-bans-sand-mining-in-kerala-tamil-nadu-sea-coast-41938"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Wildlife",
-   "t": "Turtles lose nesting beaches, and nearby wetlands are damaged (turtles are our point).",
+   "k": "Specific examples",
+   "h": "Tuticorin and Tirunelveli",
+   "t": "Garnet mining led to protests by fishers in 2013 and a State ban (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-3"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Salt in wells",
-   "t": "When dunes go, sea water enters village wells (our point).",
-   "s": [
-    [
-     "Drishti IAS: Rising coastal erosion",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/increase-in-coastal-erosion"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Law gap",
-   "t": "Sand is a minor mineral, so each state makes its own rules.",
-   "s": [
-    [
-     "Drishti IAS: Illegal sand mining",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/illegal-sand-mining-1"
+     "Down To Earth on beach mining",
+     "https://www.downtoearth.org.in/environment/beachside-troubles-43526"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Small mines too",
-   "t": "The Supreme Court made clearance compulsory even for sand mines below 5 hectares.",
+   "k": "Specific examples",
+   "h": "Alappad, Kerala",
+   "t": "Decades of mineral sand mining have eaten land between the sea and the backwater (standard text).",
    "s": [
     [
-     "Drishti IAS: Illegal sand mining",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/illegal-sand-mining-1"
+     "PIB on erosion by State",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1885364&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Guidelines",
-   "t": "Sand mining rules of 2016 and 2020 ask for monitoring and enforcement.",
+   "k": "Law",
+   "h": "No report, no permit",
+   "t": "In August 2025 the Supreme Court said that no sand clearance is valid without a study of natural refill.",
    "s": [
     [
-     "Drishti IAS: Illegal sand mining",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/illegal-sand-mining-1"
+     "Supreme Court on sand mining reports, August 2025",
+     "https://api.sci.gov.in/supremecourt/2022/34305/34305_2022_7_1501_63536_Judgement_22-Aug-2025.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Law",
+   "h": "Coastal zone rules",
+   "t": "Sand mining is barred in the zone, with exceptions for rare minerals (standard text).",
+   "s": [
+    [
+     "PIB on work against sea erosion, 2023",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1911131"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Use other sand",
-   "t": "Push bottom ash and crushed stone sand in public works through tender rules (our suggestion).",
+   "h": "Use made sand",
+   "t": "Government works should specify manufactured sand near fragile coasts.",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-3"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Satellite alarms",
-   "t": "Compare beach pictures each month and send alerts to the district collector (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Illegal sand mining",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/illegal-sand-mining-1"
+     "Supreme Court on sand mining reports, August 2025",
+     "https://api.sci.gov.in/supremecourt/2022/34305/34305_2022_7_1501_63536_Judgement_22-Aug-2025.pdf"
     ]
    ]
   }
@@ -4753,106 +4732,119 @@
  ],
  "cse-mains-2019-gs3-17": [
   {
-   "k": "data",
-   "h": "Meaning",
-   "t": "The number of people and the use that a place can support without lasting damage (our wording).",
+   "k": "Concept",
+   "h": "Definition",
+   "t": "The largest population an area can support for long without harm to its resources.",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-3"
+     "ThePrint on carrying capacity of hill stations, 2023",
+     "https://theprint.in/judiciary/in-sc-affidavit-govt-calls-for-tailor-made-assessments-of-carrying-capacity-of-hill-stations/1745889"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Simple picture",
-   "t": "A lifeboat holds only so many people for so many days.",
+   "k": "Concept",
+   "h": "It can change",
+   "t": "Technology can raise it. Pollution and overuse lower it.",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-3"
+     "ThePrint on carrying capacity of hill stations, 2023",
+     "https://theprint.in/judiciary/in-sc-affidavit-govt-calls-for-tailor-made-assessments-of-carrying-capacity-of-hill-stations/1745889"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Concept",
+   "h": "Close idea",
+   "t": "Ecological footprint measures demand. Carrying capacity measures supply (standard text).",
+   "s": [
+    [
+     "ThePrint on carrying capacity of hill stations, 2023",
+     "https://theprint.in/judiciary/in-sc-affidavit-govt-calls-for-tailor-made-assessments-of-carrying-capacity-of-hill-stations/1745889"
     ]
    ]
   },
   {
-   "k": "case",
-   "h": "Water: Plachimada, Kerala",
-   "t": "A cola plant opened in 2000 and drained the ground water. It shut in 2004.",
+   "k": "Why it matters for planning",
+   "h": "Hill towns",
+   "t": "In 2023 the Centre asked the Supreme Court to have 13 Himalayan States study their capacity.",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-3"
+     "LiveLaw on 13 Himalayan States, 2023",
+     "https://www.livelaw.in/amp/top-stories/carrying-capacity-of-13-himalayan-states-need-to-be-assessed-centre-tells-supreme-court-237142"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Farming: Maharashtra",
-   "t": "Thirsty crops in dry areas led to drought-like conditions.",
+   "k": "Why it matters for planning",
+   "h": "Joshimath",
+   "t": "Houses cracked in 2023 in a town built on old landslide debris (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-3"
+     "ThePrint on carrying capacity of hill stations, 2023",
+     "https://theprint.in/judiciary/in-sc-affidavit-govt-calls-for-tailor-made-assessments-of-carrying-capacity-of-hill-stations/1745889"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Tourism: Kedarnath",
-   "t": "Space for 24,500 visitors a day, but real capacity is 9,833.",
+   "k": "Why it matters for planning",
+   "h": "Groundwater",
+   "t": "Where yearly use is more than yearly recharge, the area is already past its limit.",
    "s": [
     [
-     "Drishti IAS: Himalaya, January 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/towards-a-resilient-indian-himalayan-region"
+     "PIB on groundwater assessment 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2206073"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Court view",
-   "t": "The Supreme Court wants Himalayan plans based on carrying capacity.",
+   "k": "Why it matters for planning",
+   "h": "Tourism",
+   "t": "A daily cap on visitors protects small islands and shrines (our example).",
    "s": [
     [
-     "Drishti IAS: Himalaya, January 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/towards-a-resilient-indian-himalayan-region"
+     "ThePrint on carrying capacity of hill stations, 2023",
+     "https://theprint.in/judiciary/in-sc-affidavit-govt-calls-for-tailor-made-assessments-of-carrying-capacity-of-hill-stations/1745889"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Limit of the idea",
-   "t": "Capacity changes with technology and habits, so it needs regular review (our point).",
+   "k": "Why it matters for planning",
+   "h": "Grazing",
+   "t": "Too many animals turn grassland to desert (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-3"
+     "ThePrint on carrying capacity of hill stations, 2023",
+     "https://theprint.in/judiciary/in-sc-affidavit-govt-calls-for-tailor-made-assessments-of-carrying-capacity-of-hill-stations/1745889"
     ]
    ]
+  },
+  {
+   "k": "Limits of the idea",
+   "h": "Hard to fix one number",
+   "t": "Lifestyle matters. Ten rich users may take more than a hundred poor ones (our point).",
+   "s": [
+    [
+     "ThePrint on carrying capacity of hill stations, 2023",
+     "https://theprint.in/judiciary/in-sc-affidavit-govt-calls-for-tailor-made-assessments-of-carrying-capacity-of-hill-stations/1745889"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Water budget first",
-   "t": "Approve a factory or crop only after counting the area’s yearly water (our suggestion).",
+   "h": "Cap before permit",
+   "t": "A master plan should state the limit on water, slope and traffic, and stop permits at that point.",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-3"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Repeat every five years",
-   "t": "Publish a carrying capacity report with each master plan (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Himalaya, January 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/towards-a-resilient-indian-himalayan-region"
+     "LiveLaw on 13 Himalayan States, 2023",
+     "https://www.livelaw.in/amp/top-stories/carrying-capacity-of-13-himalayan-states-need-to-be-assessed-centre-tells-supreme-court-237142"
     ]
    ]
   }

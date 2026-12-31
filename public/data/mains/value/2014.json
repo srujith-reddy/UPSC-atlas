@@ -241,133 +241,119 @@
  ],
  "cse-mains-2014-gs3-08": [
   {
-   "k": "scheme",
-   "h": "National Urban Transport Policy, 2006",
-   "t": "It asks cities to give road space to people, not vehicles, so buses, walking and cycling come first.",
+   "k": "What the policy means",
+   "h": "People, not vehicles",
+   "t": "The 2006 policy gives road space and money to buses, metro, walkers and cyclists before cars.",
    "s": [
     [
-     "ORF on two decades of the policy",
-     "https://www.orfonline.org/expert-speak/two-decades-on-the-nutp-remains-a-roadblock-to-people-centric-mobility"
+     "PIB on urban transport policies, 2024",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2042500"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Bus rapid transit: a few successes",
-   "t": "Only Ahmedabad, Surat and Pune went beyond the pilot stage, and none built its full network.",
+   "k": "What the policy means",
+   "h": "A bus in place of cars",
+   "t": "One full bus carries as many people as about 40 cars, in a small part of the space (our example).",
    "s": [
     [
-     "ORF on bus rapid transit, 2020",
-     "https://www.orfonline.org/expert-speak/have-indian-cities-bid-farewell-bus-rapid-transit-system"
+     "PIB on urban transport policies, 2024",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2042500"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Bus rapid transit: many failures",
-   "t": "Delhi, Bhopal and Jodhpur dropped it, and Indore decided to remove its 11.5 km corridor in 2024. Weak planning and enforcement were the reasons.",
+   "k": "Success",
+   "h": "Metro",
+   "t": "From 248 km in 5 cities in 2014 to 1,095 km in 26 cities in 2025.",
    "s": [
     [
-     "ORF on two decades of the policy",
-     "https://www.orfonline.org/expert-speak/two-decades-on-the-nutp-remains-a-roadblock-to-people-centric-mobility"
+     "PIB on metro rail, March 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc2026315824501.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Metro: built, but underused",
-   "t": "1,159 km in 26 cities by 2026, but most lines carry only 25 to 30% of expected riders.",
+   "k": "Success",
+   "h": "Buses",
+   "t": "PM e-Bus Sewa: ₹20,000 crore for 10,000 electric buses, from August 2023.",
    "s": [
     [
-     "Akhileshwar Sahay on India’s metros, 2026",
-     "https://akhileshwarsahay.substack.com/p/1159-kilometres-of-ambition-metro"
-    ],
-    [
-     "ThePrint on the IIT Delhi metro report",
-     "https://theprint.in/india/not-enough-commuters-metros-have-less-than-50-projected-ridership-says-iit-d-report/1907526/"
+     "PIB on urban transport policies, 2024",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2042500"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Metro takes the money, buses do not",
-   "t": "Metro gets ₹30,996 crore in 2026-27 and PM-eBus Sewa only ₹500 crore.",
+   "k": "Success",
+   "h": "Good city examples",
+   "t": "Ahmedabad’s bus lanes and Kochi’s metro joined with water boats (standard text).",
    "s": [
     [
-     "PRS on Housing and Urban Affairs, 2026-27",
-     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-housing-and-urban-affairs"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Still moving vehicles",
-   "t": "Bengaluru proposed a 37 km two-level elevated road for ₹9,800 crore. Such roads bring in more cars, so relief is short.",
-   "s": [
-    [
-     "ORF on two decades of the policy",
-     "https://www.orfonline.org/expert-speak/two-decades-on-the-nutp-remains-a-roadblock-to-people-centric-mobility"
+     "PIB on metro rail, March 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc2026315824501.pdf"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "People leave public transport",
-   "t": "Riders are falling in most cities as people buy two-wheelers and cars.",
+   "k": "Failure",
+   "h": "Policy without power",
+   "t": "It is advice. Roads, buses and land are under different bodies in a city (standard text).",
    "s": [
     [
-     "ThePrint on the IIT Delhi metro report",
-     "https://theprint.in/india/not-enough-commuters-metros-have-less-than-50-projected-ridership-says-iit-d-report/1907526/"
+     "PIB on urban transport policies, 2024",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2042500"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "committee",
-   "h": "Parliament’s Standing Committee, 2024",
-   "t": "Metros do not pay in smaller cities. It suggested bus rapid transit, light rail and regional rail.",
+   "k": "Failure",
+   "h": "Metro takes the money",
+   "t": "Buses carry more people, but get far less capital (our reading).",
    "s": [
     [
-     "PRS on Housing and Urban Affairs, 2026-27",
-     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-housing-and-urban-affairs"
+     "PIB on metro rail, March 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc2026315824501.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Failure",
+   "h": "Last mile",
+   "t": "Footpaths are broken or missing, so people buy two-wheelers (our point).",
+   "s": [
+    [
+     "PIB on urban transport policies, 2024",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2042500"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Make the policy a law",
-   "t": "Bind cities to spend a fixed share on buses, footpaths and cycle tracks.",
+   "h": "One authority, one ticket",
+   "t": "Give each large city a transport authority that controls fares, routes and parking.",
    "s": [
     [
-     "ORF on two decades of the policy",
-     "https://www.orfonline.org/expert-speak/two-decades-on-the-nutp-remains-a-roadblock-to-people-centric-mobility"
+     "PIB on urban transport policies, 2024",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2042500"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Count people, not cars",
-   "t": "Judge each road project by the number of people it moves in an hour.",
+   "h": "Charge for parking",
+   "t": "Use the money only for footpaths and buses.",
    "s": [
     [
-     "ORF on two decades of the policy",
-     "https://www.orfonline.org/expert-speak/two-decades-on-the-nutp-remains-a-roadblock-to-people-centric-mobility"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Protected bus lanes",
-   "t": "Use cameras to fine cars in bus lanes, because weak enforcement ended earlier corridors.",
-   "s": [
-    [
-     "ORF on two decades of the policy",
-     "https://www.orfonline.org/expert-speak/two-decades-on-the-nutp-remains-a-roadblock-to-people-centric-mobility"
+     "PIB on urban transport policies, 2024",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2042500"
     ]
    ]
   }
@@ -4352,225 +4338,220 @@
  ],
  "cse-mains-2014-gs3-13": [
   {
-   "k": "data",
-   "h": "What the credit is",
-   "t": "One credit stands for one tonne of carbon dioxide avoided.",
+   "k": "What it was",
+   "h": "Clean Development Mechanism",
+   "t": "Under Kyoto, rich countries could pay for green projects in poorer ones and count the cut as theirs.",
    "s": [
     [
-     "Drishti IAS: Carbon credits in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/carbon-credits-in-india-hopes-and-challenges"
+     "UNFCCC on the Kyoto Protocol",
+     "https://unfccc.int/process-and-meetings/the-kyoto-protocol"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Why the price fell",
-   "t": "Too many credits and too few buyers after the European slowdown (our reading).",
+   "k": "What it was",
+   "h": "Price slide",
+   "t": "Credits fell from about 20 euros in 2008 to under 1 euro by 2013, as Europe’s demand fell (standard text).",
    "s": [
     [
-     "Drishti IAS: Carbon credits in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/carbon-credits-in-india-hopes-and-challenges"
+     "UNFCCC on the Kyoto Protocol",
+     "https://unfccc.int/process-and-meetings/the-kyoto-protocol"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Keep: energy need",
-   "t": "India must grow and still cut emissions. Credits bring money for wind and solar (our point).",
+   "k": "Case for keeping a market",
+   "h": "Money for clean energy",
+   "t": "India was the second largest host. Wind, waste heat and small hydro gained (standard text).",
    "s": [
     [
-     "Drishti IAS: Carbon market in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/building-a-credible-carbon-market-in-india"
+     "PIB on carbon trading, 2025",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2099131"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Keep: technology",
-   "t": "Rich states fund projects and share know-how.",
+   "k": "Case for keeping a market",
+   "h": "Growth with lower carbon",
+   "t": "India’s power need is rising. A carbon price makes the clean choice cheaper.",
    "s": [
     [
-     "Drishti IAS: Mains 2022 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-3"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Doubt: quality",
-   "t": "Weak checking lets some projects claim cuts that would have come anyway (our point).",
-   "s": [
-    [
-     "Drishti IAS: Carbon market in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/building-a-credible-carbon-market-in-india"
+     "PIB on carbon trading, 2025",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2099131"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "What happened later",
-   "t": "India passed a law in 2022 and launched its own carbon credit trading scheme in 2023.",
+   "k": "Case against the old form",
+   "h": "Doubtful cuts",
+   "t": "Some projects would have come up anyway. Large gains went to industrial gas plants (standard text).",
    "s": [
     [
-     "Drishti IAS: Carbon market in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/building-a-credible-carbon-market-in-india"
+     "UNFCCC on the Kyoto Protocol",
+     "https://unfccc.int/process-and-meetings/the-kyoto-protocol"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Weak point now",
-   "t": "Steel and power are outside, though they are big emitters.",
+   "k": "What India did",
+   "h": "Own market",
+   "t": "A carbon credit trading scheme was notified in 2023. Targets are on emission per unit of output.",
    "s": [
     [
-     "Drishti IAS: Carbon market in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/building-a-credible-carbon-market-in-india"
+     "PIB on carbon trading, 2025",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2099131"
+    ],
+    [
+     "UNFCCC paper on India’s carbon scheme",
+     "https://unfccc.int/sites/default/files/resource/Session_02_02_India_CCTS.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "What India did",
+   "h": "After Kyoto",
+   "t": "Article 6 of the Paris Agreement takes the place of the old mechanism (standard text).",
+   "s": [
+    [
+     "UNFCCC on the Kyoto Protocol",
+     "https://unfccc.int/process-and-meetings/the-kyoto-protocol"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "A floor price",
-   "t": "Let the government buy credits when the price falls too low (our suggestion).",
+   "h": "Keep a floor price",
+   "t": "Set a lowest price in the Indian market, so that a crash does not kill projects again.",
    "s": [
     [
-     "Drishti IAS: Carbon market in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/building-a-credible-carbon-market-in-india"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Group small projects",
-   "t": "Let village biogas and solar pumps sell credits as one bundle (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Carbon market in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/building-a-credible-carbon-market-in-india"
+     "UNFCCC paper on India’s carbon scheme",
+     "https://unfccc.int/sites/default/files/resource/Session_02_02_India_CCTS.pdf"
     ]
    ]
   }
  ],
  "cse-mains-2014-gs3-15": [
   {
-   "k": "data",
+   "k": "Why plants stand at pitheads",
+   "h": "Less coal hauling",
+   "t": "Coal loses weight when burnt. Being near the mine saves rail cost and dust on the way.",
+   "s": [
+    [
+     "PIB on sulphur rules for power plants, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2152127&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why plants stand at pitheads",
+   "h": "Places",
+   "t": "Singrauli, Korba and Talcher. Mines, plants and ash ponds sit together, so harm adds up.",
+   "s": [
+    [
+     "PIB on sulphur rules for power plants, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2152127&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Impacts",
    "h": "Air",
-   "t": "Coal plants give over half of sulphur dioxide and 30% of nitrogen oxides from big sources.",
+   "t": "Dust, sulphur and nitrogen gases, and mercury from the stacks.",
    "s": [
     [
-     "Drishti IAS: Pollution from coal burning",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/pollution-from-coal-burning-ieaccc"
+     "PIB on sulphur rules for power plants, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2152127&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Fine dust far away",
-   "t": "Sulphur turns into tiny particles that travel up to 200 km.",
-   "s": [
-    [
-     "Drishti IAS: Sulphur rules for power plants",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/fgd-exemption-for-thermal-plants"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
+   "k": "Impacts",
    "h": "Ash",
-   "t": "Plants make over 100 million tonnes of ash a year.",
+   "t": "India made 340 million tonnes of fly ash in 2024-25, and used over 332 million.",
    "s": [
     [
-     "Drishti IAS: Pollution from coal burning",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/pollution-from-coal-burning-ieaccc"
+     "PIB on fly ash use, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2160714"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Double load at pitheads",
-   "t": "Mine dust, coal fires and plant smoke fall on the same villages (our point).",
+   "k": "Impacts",
+   "h": "Old ash ponds",
+   "t": "Breaches spoil rivers and fields, as at Rihand near Singrauli in 2020 (standard text).",
    "s": [
     [
-     "Drishti IAS: Pollution from coal burning",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/pollution-from-coal-burning-ieaccc"
+     "PIB on fly ash use, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2160714"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Impacts",
    "h": "Water",
-   "t": "Plants need much cooling water and release it warm.",
+   "t": "Cooling takes a large share of local water, and warm water harms fish (standard text).",
    "s": [
     [
-     "Drishti IAS: River pollution in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/river-pollution-in-india"
+     "PIB on sulphur rules for power plants, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2152127&reg=48&lang=2"
+    ]
+   ]
+  },
+  {
+   "k": "Impacts",
+   "h": "People",
+   "t": "The same villages can be displaced twice, by the dam and then by the mine (standard text).",
+   "s": [
+    [
+     "PIB on fly ash use, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2160714"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Good side of pitheads",
-   "t": "No long coal trains, so less transport cost and coal dust (our point).",
+   "k": "Role of EIA",
+   "h": "Study the cluster",
+   "t": "One plant may pass alone while the cluster fails. Total load should be assessed.",
    "s": [
     [
-     "Drishti IAS: Pollution from coal burning",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/pollution-from-coal-burning-ieaccc"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Rule eased",
-   "t": "In 2025, 78% of plants were freed from sulphur-cleaning units.",
-   "s": [
-    [
-     "Drishti IAS: Sulphur rules for power plants",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/fgd-exemption-for-thermal-plants"
+     "PRS on the environment budget, 2026-27",
+     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-environment-forests-and-climate-change"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Good practice: Singareni",
-   "t": "The Telangana plant uses all its fly ash.",
+   "k": "Role of EIA",
+   "h": "Weak follow-up",
+   "t": "CAG in 2016 found weak checks after clearance.",
    "s": [
     [
-     "Drishti IAS: Singareni power plant",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/singareni-thermal-power-plant"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Study the whole cluster",
-   "t": "Do one EIA for all mines and plants in an area, not one by one (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Fragile Himalaya and EIA",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/fragility-of-indian-himalayan-region"
+     "PRS on the environment budget, 2026-27",
+     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-environment-forests-and-climate-change"
     ]
    ]
   },
   {
    "k": "way",
    "h": "Ash back to the mine",
-   "t": "Fill empty mine pits with ash, after lining them to protect ground water (our suggestion).",
+   "t": "Fill empty pits with ash before a new ash pond is allowed. Only 10% of ash went there in 2024-25.",
    "s": [
     [
-     "Drishti IAS: Pollution from coal burning",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/pollution-from-coal-burning-ieaccc"
+     "PIB on fly ash use, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2160714"
     ]
    ]
   }

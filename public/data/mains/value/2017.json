@@ -4533,129 +4533,132 @@
  ],
  "cse-mains-2017-gs3-17": [
   {
-   "k": "data",
-   "h": "India: heat",
+   "k": "Impact on India",
+   "h": "Heat",
    "t": "Average temperature rose by about 0.7°C between 1901 and 2018.",
    "s": [
     [
-     "Drishti IAS: Climate physical risks",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/climate-physical-risks-in-india"
+     "PIB on climate and seas, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2242357&lang=2&reg=3"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "India: rain",
-   "t": "Dry spells rose 27%, and very heavy rain days in central India rose 75%.",
+   "k": "Impact on India",
+   "h": "Rain",
+   "t": "Days with over 150 mm rose by about 75% in central India from 1950 to 2015.",
    "s": [
     [
-     "Drishti IAS: Climate physical risks",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/climate-physical-risks-in-india"
+     "PIB on heavy rain trends, 2023",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1945036&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "India: food",
-   "t": "Wheat yield may fall 19.3% by 2050.",
+   "k": "Impact on India",
+   "h": "Economy",
+   "t": "It may cost 2.8% of GDP by 2050 through lost work and crops.",
    "s": [
     [
-     "Drishti IAS: Climate physical risks",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/climate-physical-risks-in-india"
+     "PRS on the environment budget, 2026-27",
+     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-environment-forests-and-climate-change"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Himalaya: glaciers",
-   "t": "Arunachal Pradesh has lost 110 glaciers in 32 years.",
+   "k": "Himalayan States",
+   "h": "Glaciers",
+   "t": "Average retreat is 14.9 metres a year. It is 20.2 in the Brahmaputra basin.",
    "s": [
     [
-     "Drishti IAS: Resilient Himalayan region",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/towards-resilient-indian-himalayan-region"
+     "PIB on Himalayan glaciers, 2023",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1941013"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Himalaya: springs",
-   "t": "Nearly half of the springs are drying.",
+   "k": "Himalayan States",
+   "h": "Not everywhere",
+   "t": "The Karakoram glaciers are nearly stable.",
    "s": [
     [
-     "Drishti IAS: Resilient Himalayan region",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/towards-resilient-indian-himalayan-region"
+     "PIB on Himalayan glaciers, 2023",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1941013"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Himalaya: lake burst",
-   "t": "In Sikkim, the 2023 South Lhonak lake burst destroyed the Teesta III dam.",
+   "k": "Himalayan States",
+   "h": "Glacial lake floods",
+   "t": "Sikkim’s South Lhonak lake burst in October 2023 (standard text).",
    "s": [
     [
-     "Drishti IAS: Glacial lake floods",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-preparedness-against-glofs"
+     "PIB on Himalayan glaciers, 2023",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1941013"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Himalayan States",
+   "h": "Farming",
+   "t": "Apple belts move uphill in Himachal, and springs dry (standard text).",
+   "s": [
+    [
+     "PIB on Himalayan glaciers, 2023",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1941013"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Coast: erosion",
-   "t": "34% of the coast is eroding.",
+   "k": "Coastal States",
+   "h": "Rising sea",
+   "t": "3.3 mm a year in the north Indian Ocean since 1993, against 1.7 mm in the last century.",
    "s": [
     [
-     "Drishti IAS: Coastal erosion",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/coastal-erosion-2"
+     "PIB on climate and seas, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2242357&lang=2&reg=3"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Coast: sea level",
-   "t": "A rise of 0.5 to 1 metre by 2100 is possible.",
+   "k": "Coastal States",
+   "h": "Stronger storms",
+   "t": "A warmer Arabian Sea feeds cyclones such as Tauktae, 2021 (standard text).",
    "s": [
     [
-     "Drishti IAS: UN Declaration on Sea-Level Rise",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/un-declaration-on-sea-level-rise"
+     "PIB on climate and seas, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2242357&lang=2&reg=3"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Adaptation: farms",
-   "t": "NICRA has climate-ready methods in over 448 villages.",
+   "k": "Coastal States",
+   "h": "Salt and erosion",
+   "t": "Sundarbans islands shrink and wells turn salty.",
    "s": [
     [
-     "Drishti IAS: Climate-resilient farming",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/climate-resilient-agriculture-in-india"
+     "PIB on erosion by State",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1885364&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Spring revival",
-   "t": "Dig small recharge pits on the slopes that feed each dying spring (our suggestion).",
+   "h": "State plans with money",
+   "t": "Each State’s climate plan should have its own line in the budget and a yearly report.",
    "s": [
     [
-     "Drishti IAS: Resilient Himalayan region",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/towards-resilient-indian-himalayan-region"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Lake alarms",
-   "t": "Put sensors and sirens on the most dangerous glacial lakes (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Resilient Himalayan region",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/towards-resilient-indian-himalayan-region"
+     "PRS on the environment budget, 2026-27",
+     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-environment-forests-and-climate-change"
     ]
    ]
   }
@@ -6096,129 +6099,120 @@
  ],
  "cse-mains-2017-gs3-08": [
   {
-   "k": "data",
-   "h": "From idea to work",
-   "t": "Arthur Cotton first proposed links in the 19th century. The national plan came in 1980, and its water agency in 1982.",
+   "k": "Status",
+   "h": "Plan",
+   "t": "30 links: 16 in the peninsula and 14 in the Himalaya.",
    "s": [
     [
-     "Drishti IAS: Ken-Betwa link",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/ken-betwa-link-project-3"
+     "PIB on river links, August 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297168&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "The first project",
-   "t": "Ken-Betwa: 45,000 crore rupees, for Bundelkhand.",
+   "k": "Status",
+   "h": "Only one under way",
+   "t": "Ken-Betwa, at ₹44,605 crore.",
    "s": [
     [
-     "Drishti IAS: Ken-Betwa link",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/ken-betwa-link-project-3"
+     "PIB on river links, August 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297168&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Gain: farms",
-   "t": "About 35 million hectares of extra irrigation.",
+   "k": "Advantages",
+   "h": "Farms and homes",
+   "t": "Ken-Betwa is to water 10.62 lakh hectares and serve 62 lakh people in dry Bundelkhand.",
    "s": [
     [
-     "Drishti IAS: Mains 2017 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2017/general-studies-paper-3-2017"
+     "PIB questions and answers on Ken-Betwa",
+     "https://www.pib.gov.in/FaqDetails.aspx?NoteId=159679&ModuleId=4&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Gain: power and transport",
-   "t": "About 34,000 MW of hydropower, and new inland waterways.",
+   "k": "Advantages",
+   "h": "Power",
+   "t": "103 MW of hydro and 27 MW of solar.",
    "s": [
     [
-     "Drishti IAS: Mains 2017 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2017/general-studies-paper-3-2017"
+     "PIB questions and answers on Ken-Betwa",
+     "https://www.pib.gov.in/FaqDetails.aspx?NoteId=159679&ModuleId=4&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Gain: drinking water",
-   "t": "The Parbati-Kalisindh-Chambal link will serve 13 dry districts of eastern Rajasthan.",
+   "k": "Advantages",
+   "h": "Flood and drought",
+   "t": "Move water from places with plenty to places with little.",
    "s": [
     [
-     "Drishti IAS: Parbati-Kalisindh-Chambal link",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/mp-rajasthan-mou-on-pkc-ercp-link-project"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Harm: wildlife",
-   "t": "Over 10% of Panna’s core may be flooded, and 23 lakh trees cut.",
-   "s": [
-    [
-     "Drishti IAS: Ken-Betwa link",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/ken-betwa-link-project-3"
+     "PIB on river links, August 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297168&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Harm: the delta",
-   "t": "Less fresh water can hurt Bengal’s mangroves and fisheries.",
+   "k": "Impact on environment",
+   "h": "Forest and tigers",
+   "t": "The Daudhan dam will drown a part of Panna Tiger Reserve (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2017 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2017/general-studies-paper-3-2017"
+     "PIB questions and answers on Ken-Betwa",
+     "https://www.pib.gov.in/FaqDetails.aspx?NoteId=159679&ModuleId=4&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Harm: land",
-   "t": "Dams and canals drown farm land and forest.",
+   "k": "Impact on environment",
+   "h": "River life",
+   "t": "Less flow means less silt for deltas, and mixing of fish species (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2017 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2017/general-studies-paper-3-2017"
+     "PIB on river links, August 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297168&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "case",
-   "h": "An old success",
-   "t": "The Periyar project of 1895 took water from Kerala’s side to the Vaigai in Tamil Nadu.",
+   "k": "Impact on environment",
+   "h": "Is there a surplus",
+   "t": "Rain is changing, so a river rich in water today may not be so later (our point).",
    "s": [
     [
-     "Drishti IAS: Ken-Betwa link",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/ken-betwa-link-project-3"
+     "PIB on heavy rain trends, 2023",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1945036&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "way",
-   "h": "Keep a minimum flow",
-   "t": "Fix by law the water that must stay in the giving river (our suggestion).",
+   "k": "Impact on environment",
+   "h": "Old experience",
+   "t": "Large canals without drainage cause waterlogging and salt (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2017 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2017/general-studies-paper-3-2017"
+     "PRS on the water budget, 2026-27",
+     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-jal-shakti"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Green plan before the dam",
-   "t": "Buy and plant land next to Panna before the forest is cleared (our suggestion).",
+   "h": "Save first",
+   "t": "Before a new link, finish canals already begun and move to drip and sprinkler in the receiving basin.",
    "s": [
     [
-     "Drishti IAS: Ken-Betwa link",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/ken-betwa-link-project-3"
+     "PRS on the water budget, 2026-27",
+     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-jal-shakti"
     ]
    ]
   }
