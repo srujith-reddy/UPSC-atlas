@@ -1,318 +1,242 @@
 {
  "cse-mains-2014-gs2-10": [
   {
-   "k": "data",
-   "h": "Hurdle: caste and class",
-   "t": "The poorest women join less, often because groups leave them out by caste or class.",
+   "k": "How far groups have spread",
+   "h": "Reach",
+   "t": "10.08 crore women in 92.30 lakh groups under the livelihoods mission.",
    "s": [
     [
-     "3ie review of SHG programmes",
-     "https://www.3ieimpact.org/sites/default/files/2019-09/SRS11-SHGs-report.pdf"
+     "PIB on the livelihoods mission, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297764&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Hurdle: men control the money",
-   "t": "Loans are often taken by women but used by men in the family.",
+   "k": "Socio-cultural hurdles",
+   "h": "Say at home did not rise",
+   "t": "A nine-State study found income up, but no overall gain in women’s decisions inside the home.",
    "s": [
     [
-     "Paper on SHGs and panchayats",
-     "https://archive.nyu.edu/bitstream/2451/34250/2/WomenSelHelpGroups.pdf"
+     "3ie evaluation of the livelihoods mission",
+     "https://www.3ieimpact.org/sites/default/files/2020-10/NRLP-NRLM-IE-Brief.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Hurdle: time",
-   "t": "Housework leaves little time for meetings. Women give 140 minutes a day to unpaid care, and men 74.",
+   "k": "Socio-cultural hurdles",
+   "h": "Education decides who gains",
+   "t": "Confidence outside rose mostly among more educated women.",
    "s": [
     [
-     "Vision IAS, 21 Dec 2026",
-     "https://visionias.in/current-affairs/news-today/2026-12-21/economy/youth-outside-employment-education-and-training-indias-gender-gap"
-    ],
-    [
-     "3ie review of SHG programmes",
-     "https://www.3ieimpact.org/sites/default/files/2019-09/SRS11-SHGs-report.pdf"
+     "3ie evaluation of the livelihoods mission",
+     "https://www.3ieimpact.org/sites/default/files/2020-10/NRLP-NRLM-IE-Brief.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Hurdle: backlash at home",
-   "t": "A review found some tension at first, but no lasting rise in domestic violence.",
+   "k": "Socio-cultural hurdles",
+   "h": "Caste lines",
+   "t": "Groups form by hamlet, so the poorest castes often stay apart and get smaller loans (our reading).",
    "s": [
     [
-     "3ie review of SHG programmes",
-     "https://www.3ieimpact.org/sites/default/files/2019-09/SRS11-SHGs-report.pdf"
+     "3ie evaluation of the livelihoods mission",
+     "https://www.3ieimpact.org/sites/default/files/2020-10/NRLP-NRLM-IE-Brief.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Socio-cultural hurdles",
+   "h": "Double work",
+   "t": "Meetings come on top of housework and field work (our reading).",
+   "s": [
+    [
+     "3ie evaluation of the livelihoods mission",
+     "https://www.3ieimpact.org/sites/default/files/2020-10/NRLP-NRLM-IE-Brief.pdf"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Hurdle: public life",
-   "t": "Husbands often act for elected women. The Panchayati Raj Ministry’s panel asked for strong penalties.",
+   "k": "Socio-cultural hurdles",
+   "h": "Region",
+   "t": "Average savings per group: ₹75,978 in the South, but ₹18,656 in the North.",
    "s": [
     [
-     "Scroll, on the panel’s report",
-     "https://scroll.in/latest/1079673/government-panel-seeks-exemplary-penalties-for-husbands-of-women-village-chiefs-acting-as-proxies"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Hurdle: a digital gap",
-   "t": "In Bihar, 42% of men but only 7% of women use digital payments.",
-   "s": [
-    [
-     "Women’s digital connectivity report, June 2026",
-     "https://gxdhub.org/wp-content/uploads/2026/07/Accelerating-Meaningful-Digital-Connectivity-for-Women-in-India_June-2026.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Hurdle: dependence",
-   "t": "Some groups remain dependent on the NGO that formed them.",
-   "s": [
-    [
-     "Paper on SHGs and panchayats",
-     "https://archive.nyu.edu/bitstream/2451/34250/2/WomenSelHelpGroups.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "It can be overcome: Kerala",
-   "t": "Kudumbashree, begun in 1998, now works with local bodies. Its members helped find 64,006 extremely poor families.",
-   "s": [
-    [
-     "NABARD data, 2025-26, as reported",
-     "https://battleias.com/self-help-groups-upsc/"
-    ],
-    [
-     "ThePrint on Kerala’s poverty drive",
-     "https://theprint.in/politics/set-to-declare-itself-extreme-poverty-free-by-1-nov-how-kerala-ensured-no-family-is-left-behind/2769481/"
+     "Sa-Dhan, Bharat Microfinance Report 2025, chapter 5",
+     "https://www.sa-dhan.net/BMR/2025/5.php"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Progress",
-   "t": "10.08 crore women are in groups. Bihar, once far behind, now has the most, 13.53 lakh groups.",
+   "k": "Hurdles crossed",
+   "h": "Kerala’s Kudumbashree",
+   "t": "Women’s groups linked to panchayats, and many leaders later won local seats (standard text).",
    "s": [
     [
-     "NABARD data, 2025-26, as reported",
-     "https://battleias.com/self-help-groups-upsc/"
+     "PIB on the livelihoods mission, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297764&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "Second ARC, 9th report",
-   "t": "Train officials to work with SHGs, and let government be a facilitator.",
+   "k": "Hurdles crossed",
+   "h": "Services at the door",
+   "t": "Bank Sakhis and Pashu Sakhis are village women whom others can trust.",
    "s": [
     [
-     "Decisions on the Second ARC’s 9th report",
-     "https://darpg.gov.in/sites/default/files/decision9.pdf"
+     "PIB on women’s economic progress, March 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc202636813101.pdf"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Bring in the left-out",
-   "t": "Map households without a member in any group, and start new groups in those hamlets.",
+   "h": "Bring husbands in",
+   "t": "Hold joint family meetings on credit and asset ownership (our suggestion).",
    "s": [
     [
-     "3ie review of SHG programmes",
-     "https://www.3ieimpact.org/sites/default/files/2019-09/SRS11-SHGs-report.pdf"
+     "3ie evaluation of the livelihoods mission",
+     "https://www.3ieimpact.org/sites/default/files/2020-10/NRLP-NRLM-IE-Brief.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Talk to men too",
-   "t": "Hold family meetings on loans and housework, so that husbands support and do not control.",
+   "h": "Seat for the poorest",
+   "t": "Rotate office so that Dalit and tribal members lead by turn (our suggestion).",
    "s": [
     [
-     "Paper on SHGs and panchayats",
-     "https://archive.nyu.edu/bitstream/2451/34250/2/WomenSelHelpGroups.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Crèches at meeting time",
-   "t": "Use anganwadis or Palna crèches for childcare during meetings and training.",
-   "s": [
-    [
-     "Vision IAS, 21 Dec 2026",
-     "https://visionias.in/current-affairs/news-today/2026-12-21/economy/youth-outside-employment-education-and-training-indias-gender-gap"
+     "PIB on the livelihoods mission, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297764&reg=48&lang=2"
     ]
    ]
   }
  ],
  "cse-mains-2014-gs2-18": [
   {
-   "k": "data",
-   "h": "What it is",
-   "t": "“Tied aid” must be spent on goods and services from the donor country.",
+   "k": "What such terms mean",
+   "h": "Tied aid",
+   "t": "Money that must be spent on goods or services of the giver’s country (standard text).",
    "s": [
     [
-     "Wikipedia: Tied aid",
-     "https://en.wikipedia.org/wiki/Tied_aid"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "The cost",
-   "t": "Tied goods and services cost 15% to 30% more than others (OECD estimates).",
-   "s": [
-    [
-     "Wikipedia: Tied aid",
-     "https://en.wikipedia.org/wiki/Tied_aid"
-    ],
-    [
-     "Eurodad on tied aid",
-     "https://assets.nationbuilder.com/eurodad/pages/241/attachments/original/1762159808/01_Unravelling_Tied_Aid.pdf?1762159808="
+     "Eurodad on tied aid, 2024",
+     "https://www.eurodad.org/exposing_tied_aid_2024"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Hidden tying",
-   "t": "46% of the aid contracts studied for 2014 went to firms of the donor country, even when aid was called untied.",
+   "k": "What such terms mean",
+   "h": "Scale",
+   "t": "About 16% of rich donors’ aid has been tied since 2012, near US$175 billion.",
    "s": [
     [
-     "Eurodad on tied aid",
-     "https://assets.nationbuilder.com/eurodad/pages/241/attachments/original/1762159808/01_Unravelling_Tied_Aid.pdf?1762159808="
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Merit: for the borrower",
-   "t": "It can bring very cheap loans and new technology that private lenders would not fund.",
-   "s": [
-    [
-     "Superkalam on the bullet train",
-     "https://superkalam.com/current-affairs/articles/why-mumbai-ahmedabad-bullet-train-cost-doubled-to-2-lakh-crore"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Mumbai-Ahmedabad high-speed rail: the gain",
-   "t": "Japan agreed to fund 81% at 0.1% interest for 50 years, with 15 years before repayment starts.",
-   "s": [
-    [
-     "Superkalam on the bullet train",
-     "https://superkalam.com/current-affairs/articles/why-mumbai-ahmedabad-bullet-train-cost-doubled-to-2-lakh-crore"
+     "Eurodad on tied aid, 2024",
+     "https://www.eurodad.org/exposing_tied_aid_2024"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Mumbai-Ahmedabad high-speed rail: the price",
-   "t": "Trains and signals had to come from Japanese firms. Bids came near double the estimate, and the cost has risen to about ₹2 lakh crore.",
+   "k": "Merits",
+   "h": "Cheap and long",
+   "t": "Japan’s 2022 loan for the Mumbai-Ahmedabad train: 0.1% interest, 50 years, with procurement tied.",
    "s": [
     [
-     "Superkalam on the bullet train",
-     "https://superkalam.com/current-affairs/articles/why-mumbai-ahmedabad-bullet-train-cost-doubled-to-2-lakh-crore"
+     "JICA on the high-speed rail loan, 2022",
+     "https://www.jica.go.jp/english/information/press/2022/20220726_30.html"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "India’s answer: local trains",
-   "t": "The Railways asked BEML to build Indian trains of 280 km an hour.",
+   "k": "Merits",
+   "h": "Technology",
+   "t": "The project was cleared on the premise of technology transfer and Make in India.",
    "s": [
     [
-     "Superkalam on the bullet train",
-     "https://superkalam.com/current-affairs/articles/why-mumbai-ahmedabad-bullet-train-cost-doubled-to-2-lakh-crore"
+     "PIB on the high-speed rail project",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1512777&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Currency risk",
-   "t": "The loan is repaid in yen. If the rupee falls, the cheap interest matters less.",
+   "k": "Demerits",
+   "h": "Hidden price",
+   "t": "With few bidders, the lower interest can be lost in a higher price (our reading).",
    "s": [
     [
-     "Superkalam on the bullet train",
-     "https://superkalam.com/current-affairs/articles/why-mumbai-ahmedabad-bullet-train-cost-doubled-to-2-lakh-crore"
+     "Eurodad on tied aid, 2024",
+     "https://www.eurodad.org/exposing_tied_aid_2024"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Demerits",
+   "h": "Local firms lose",
+   "t": "In some extreme cases, 95% of contracts went to the donor’s own firms.",
+   "s": [
+    [
+     "Eurodad on tied aid, 2024",
+     "https://www.eurodad.org/exposing_tied_aid_2024"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Demerits",
+   "h": "Repair lock-in",
+   "t": "Spares and training stay with one supplier for decades (our reading).",
+   "s": [
+    [
+     "PIB on the high-speed rail project",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1512777&reg=48&lang=2"
     ]
    ]
   },
   {
-   "k": "practice",
-   "h": "OECD rule, 2001",
-   "t": "Donors agreed to untie most aid to the least developed countries. India is not in this group, so it must bargain for itself.",
+   "k": "Is there a strong case to refuse?",
+   "h": "Refuse by habit, accept by exception",
+   "t": "India can borrow in open markets now, so tied money makes sense only for skills it lacks (our reading).",
    "s": [
     [
-     "Wikipedia: Tied aid",
-     "https://en.wikipedia.org/wiki/Tied_aid"
+     "PIB on the high-speed rail project",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1512777&reg=48&lang=2"
     ]
    ],
    "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Does India have a strong case to refuse?",
-   "t": "India can now borrow from many sources, so it can say no when price and technology terms are poor.",
-   "s": [
-    [
-     "Superkalam on the bullet train",
-     "https://superkalam.com/current-affairs/articles/why-mumbai-ahmedabad-bullet-train-cost-doubled-to-2-lakh-crore"
-    ]
-   ]
   },
   {
    "k": "way",
-   "h": "Compare the full cost",
-   "t": "Accept tied loans only if they beat open bidding after adding price, yen risk and upkeep.",
+   "h": "Compare full life cost",
+   "t": "Weigh the tied offer against an open tender, including spares and yen risk (our suggestion).",
    "s": [
     [
-     "Superkalam on the bullet train",
-     "https://superkalam.com/current-affairs/articles/why-mumbai-ahmedabad-bullet-train-cost-doubled-to-2-lakh-crore"
-    ],
-    [
-     "Eurodad on tied aid",
-     "https://assets.nationbuilder.com/eurodad/pages/241/attachments/original/1762159808/01_Unravelling_Tied_Aid.pdf?1762159808="
+     "JICA on the high-speed rail loan, 2022",
+     "https://www.jica.go.jp/english/information/press/2022/20220726_30.html"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Technology in the contract",
-   "t": "Write local manufacture and training into the loan deal, with dates.",
+   "h": "Local share that rises each year",
+   "t": "Fix a minimum Indian content for each phase (our suggestion).",
    "s": [
     [
-     "Superkalam on the bullet train",
-     "https://superkalam.com/current-affairs/articles/why-mumbai-ahmedabad-bullet-train-cost-doubled-to-2-lakh-crore"
+     "PIB on the high-speed rail project",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1512777&reg=48&lang=2"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "A cap on price",
-   "t": "Allow open bidding if the donor’s firms quote far above the estimate.",
-   "s": [
-    [
-     "Superkalam on the bullet train",
-     "https://superkalam.com/current-affairs/articles/why-mumbai-ahmedabad-bullet-train-cost-doubled-to-2-lakh-crore"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2014-gs3-08": [

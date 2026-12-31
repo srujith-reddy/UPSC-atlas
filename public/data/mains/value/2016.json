@@ -438,307 +438,218 @@
  ],
  "cse-mains-2016-gs2-10": [
   {
-   "k": "data",
-   "h": "The case for “marginal”",
-   "t": "Government does about 95% of social spending.",
+   "k": "Who they are",
+   "h": "Non-state actors",
+   "t": "NGOs, firms, unions, media, faith bodies and also harmful groups such as extremists (standard text).",
    "s": [
     [
-     "Bridgespan on government and philanthropy",
-     "https://www.bridgespan.org/getmedia/ce6669e8-9ebb-44d0-a009-f7025458d63e/understanding-government-philanthropy-collaborations-for-social-impact-perspectives-from-india.pdf"
+     "Text of Article 19",
+     "https://www.constitutionofindia.net/articles/article-19-protection-of-certain-rights-regarding-freedom-of-speech-etc/"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "The case for “marginal”: laws",
-   "t": "85 of 115 Bills tracked since June 2019 came to Parliament with no public consultation.",
+   "k": "Not marginal: proof",
+   "h": "Making law",
+   "t": "The RTI Act grew out of the campaign of a Rajasthan workers’ group, MKSS, for wage records.",
    "s": [
     [
-     "OurGov, consultation tracker",
-     "https://ourgov.live/plcp/"
+     "Second ARC, Ethics in Governance",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2010/ARC_report_on_ethics_in_gov.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "The case for “marginal”: control",
-   "t": "About 22,500 FCRA registrations have been cancelled since 2015.",
+   "k": "Not marginal: proof",
+   "h": "Stopping law",
+   "t": "Farmers’ unions got three central laws repealed in 2021.",
    "s": [
     [
-     "StriveEdge on the FCRA Bill, 2026",
-     "https://striveedgeias.in/fcra-amendment-bill-2026-indias-ngos-at-a-new-funding-crossroads/"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Not marginal: law-making",
-   "t": "Civil society gave inputs on the RTI and Forest Rights Acts through the National Advisory Council.",
-   "s": [
-    [
-     "ADB Civil Society Brief: India",
-     "https://www.adb.org/sites/default/files/publication/879896/civil-society-brief-india.pdf"
+     "PRS on the Farm Laws Repeal Bill, 2021",
+     "https://prsindia.org/billtrack/the-farm-laws-repeal-bill-2021"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Not marginal: delivery",
-   "t": "Akshaya Patra serves over 23 lakh children under PM POSHAN.",
+   "k": "Not marginal: proof",
+   "h": "Delivery",
+   "t": "5.01 lakh Common Service Centres run by village entrepreneurs deliver over 800 services.",
    "s": [
     [
-     "Wikipedia: Akshaya Patra",
-     "https://en.wikipedia.org/wiki/Akshaya_Patra_Foundation"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Not marginal: money and credit",
-   "t": "10.08 crore women are in self-help groups, and banks lent them ₹2.22 lakh crore in 2025-26.",
-   "s": [
-    [
-     "NABARD data, 2025-26, as reported",
-     "https://battleias.com/self-help-groups-upsc/"
+     "PIB on digital public infrastructure, July 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2291148&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Not marginal: accountability",
-   "t": "The petition by ADR ended the electoral bonds scheme in 2024.",
+   "k": "Not marginal: proof",
+   "h": "Money",
+   "t": "Companies spent ₹34,908 crore on social work in 2023-24.",
    "s": [
     [
-     "Supreme Court Observer, electoral bonds",
-     "https://www.scobserver.in/reports/electoral-bonds-constitution-bench-judgement-summary/"
+     "PIB on CSR spending, February 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2226018&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Not marginal: private sector",
-   "t": "27,188 companies spent about ₹34,908 crore on CSR in 2023-24.",
+   "k": "Marginal: proof",
+   "h": "Asked, but not bound to listen",
+   "t": "No law makes the government reply to public comments on a draft Bill (standard text).",
    "s": [
     [
-     "RaahUPSC on pressure groups",
-     "https://m.raahupsc.com/articles/governance-23-pressure-groups"
+     "PIB on pre-budget consultations, November 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2342200&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "case",
-   "h": "Unequal influence",
-   "t": "Business bodies have regular access, while informal workers and consumers are weakly organised.",
+   "k": "Marginal: proof",
+   "h": "Permission can end",
+   "t": "22,498 foreign-funding certificates had been cancelled by July 2026.",
    "s": [
     [
-     "LotusArise on pressure groups",
-     "https://lotusarise.com/pressure-groups-in-india-psir-optional/"
+     "PRS brief on the FCRA Bill, 2026",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2026/Brief_FCRA_Bill_2026.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "scheme",
-   "h": "National Policy on the Voluntary Sector, 2007",
-   "t": "It promised a partnership based on trust. A 2020 review found most aims unmet.",
+   "k": "A balanced view",
+   "h": "Strong at the edges, weak at the centre",
+   "t": "They set the agenda and help deliver, but seldom sit where decisions are made (our reading).",
    "s": [
     [
-     "ADB Civil Society Brief: India",
-     "https://www.adb.org/sites/default/files/publication/879896/civil-society-brief-india.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "committee",
-   "h": "Vijay Kumar Committee, 2017",
-   "t": "A nodal body for dealings between NGOs and government, and simple registration.",
-   "s": [
-    [
-     "CAP on the Vijay Kumar Committee",
-     "https://capindia.in/light-regulation-for-ngos-lets-keep-our/"
+     "PIB on pre-budget consultations, November 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2342200&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Make the 2007 policy work",
-   "t": "Give it targets, a nodal body and a yearly report to Parliament.",
+   "h": "Reply to comments",
+   "t": "Publish a table of suggestions received and reasons with each Bill (our suggestion).",
    "s": [
     [
-     "ADB Civil Society Brief: India",
-     "https://www.adb.org/sites/default/files/publication/879896/civil-society-brief-india.pdf"
-    ],
-    [
-     "CAP on the Vijay Kumar Committee",
-     "https://capindia.in/light-regulation-for-ngos-lets-keep-our/"
+     "PIB on pre-budget consultations, November 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2342200&reg=48&lang=2"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Consultation as a duty",
-   "t": "Turn the 2014 pre-legislative policy into law.",
-   "s": [
-    [
-     "SCC Online, 9 Oct 2026",
-     "https://www.scconline.com/blog/post/2026/10/09/pre-legislative-consultation-deliberative-democracy-india/"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2016-gs2-11": [
   {
-   "k": "case",
-   "h": "Participation improves government: Kerala",
-   "t": "Local bodies get a large share of the plan budget. A study of 72 Gram Sabhas found better inclusion of women and weaker groups.",
+   "k": "How each feeds the other",
+   "h": "Participation makes government effective",
+   "t": "People spot false names and missing works. Rajasthan’s hearings led to social audit by ward sabhas.",
    "s": [
     [
-     "European Democracy Hub on Gram Sabhas",
-     "https://europeandemocracyhub.epd.eu/case-study-india"
+     "Second ARC, Ethics in Governance",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2010/ARC_report_on_ethics_in_gov.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Participation improves government: women heads",
-   "t": "In West Bengal, reserved villages built or repaired 24 water works on average, against 15 in others.",
+   "k": "How each feeds the other",
+   "h": "Effective government brings people",
+   "t": "No one attends a gram sabha that has no money or power (our reading).",
    "s": [
     [
-     "Chattopadhyay and Duflo, Econometrica 2004",
-     "https://users.nber.org/~rdehejia/!@$devo/Lecture%2009%20Gender/supplemental/Chattopadhyay%20Duflo_Women.pdf"
+     "Text of Article 243G",
+     "https://www.constitutionofindia.net/articles/article-243g-powers-authority-and-responsibilities-of-panchayats/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Participation improves government: audits",
-   "t": "Meghalaya’s 2017 law makes social audit a duty for over 20 schemes, with public hearings.",
+   "k": "Proof from levels of government",
+   "h": "Village",
+   "t": "In Niyamgiri the Court left the question of sacred rights to the Gram Sabha, and people came in strength.",
    "s": [
     [
-     "Ideas for India on Meghalaya",
-     "https://www.ideasforindia.in/topics/governance/institutionalising-social-audits-lessons-from-meghalaya"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Good government brings people in",
-   "t": "In a survey of 537 villages in four southern States, Gram Sabhas met regularly only in Kerala, where they had real funds.",
-   "s": [
-    [
-     "European Democracy Hub on Gram Sabhas",
-     "https://europeandemocracyhub.epd.eu/case-study-india"
+     "Niyamgiri judgment, 18 April 2013",
+     "https://api.sci.gov.in/jonew/judis/40303.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Bad government drives people away",
-   "t": "Over 3.85 lakh RTI appeals were pending on 30 June 2026. People stop asking when no one answers.",
+   "k": "Proof from levels of government",
+   "h": "State",
+   "t": "Kerala’s People’s Plan of 1996 gave a large share of plan funds to local bodies and drew people in (standard text).",
    "s": [
     [
-     "Report card on information commissions, Oct 2026",
-     "https://currentaffairs.decodecivils.com/current-affairs/2026-10-13/rti-report-card-3-85-lakh-cases-pending-in-28-information-commissions-6YArpNVOAKljrrDhP9KTvIUZ/"
+     "PIB on Panchayati Raj Day, April 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc2026423855501.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Participation without power",
-   "t": "In Meghalaya, the audit body lacks staff and money, and there are no penalties. Trust has fallen.",
+   "k": "Proof from levels of government",
+   "h": "Centre",
+   "t": "Grievances on the central portal rose to 27 lakh in 2024 as disposal became faster.",
    "s": [
     [
-     "Ideas for India on Meghalaya",
-     "https://www.ideasforindia.in/topics/governance/institutionalising-social-audits-lessons-from-meghalaya"
+     "PIB on CPGRAMS, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296724&reg=48&lang=1"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Capture",
-   "t": "Village meetings are often dominated by powerful groups, so participation must be protected.",
+   "k": "Where the circle breaks",
+   "h": "Money",
+   "t": "Panchayats earn little of their own, so meetings only pick names for schemes (our reading).",
    "s": [
     [
-     "European Democracy Hub on Gram Sabhas",
-     "https://europeandemocracyhub.epd.eu/case-study-india"
+     "RBI report on panchayat finances, November 2026",
+     "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/0FPMRE19112026D9CAB329A48F434B8CC8711F716B89E1.PDF"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "committee",
-   "h": "Second ARC, 1st report, 2006",
-   "t": "Called the right to information the “master key to good governance”.",
+   "k": "Where the circle breaks",
+   "h": "Who is in the room",
+   "t": "Women, Dalits and migrants may be absent or silent (our reading).",
    "s": [
     [
-     "Business Standard, 10 June 2006",
-     "https://business-standard.com/article/economy-policy/moily-panel-for-repealing-official-secrets-act-106061001049_1.html"
+     "Text of Article 243",
+     "https://www.constitutionofindia.net/articles/article-243-definitions/"
     ]
-   ]
-  },
-  {
-   "k": "committee",
-   "h": "Sushil Kumar panel, Panchayati Raj Ministry",
-   "t": "Strong penalties for husbands who act in place of elected women.",
-   "s": [
-    [
-     "Scroll, on the panel’s report",
-     "https://scroll.in/latest/1079673/government-panel-seeks-exemplary-penalties-for-husbands-of-women-village-chiefs-acting-as-proxies"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Central level",
-   "t": "Since 2014 a policy asks for 30 days of public comments on Bills. 227 of 301 Bills up to 2022 had none.",
-   "s": [
-    [
-     "SCC Online, 9 Oct 2026",
-     "https://www.scconline.com/blog/post/2026/10/09/pre-legislative-consultation-deliberative-democracy-india/"
-    ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Untied funds for Gram Sabhas",
-   "t": "Give each Gram Sabha money that it can decide on, as Kerala does.",
+   "h": "Power before publicity",
+   "t": "Give each gram sabha a sum it alone can allot (our suggestion).",
    "s": [
     [
-     "European Democracy Hub on Gram Sabhas",
-     "https://europeandemocracyhub.epd.eu/case-study-india"
-    ],
-    [
-     "SDG16 Plus on Kerala",
-     "https://www.sdg16.plus/policies/participatory-development-plan-kerala-india/"
+     "RBI report on panchayat finances, November 2026",
+     "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/0FPMRE19112026D9CAB329A48F434B8CC8711F716B89E1.PDF"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "A reply to every resolution",
-   "t": "Officials should answer each Gram Sabha resolution in writing within 30 days.",
+   "h": "Report back first",
+   "t": "Open each meeting with what was done on the last one’s decisions (our suggestion).",
    "s": [
     [
-     "European Democracy Hub on Gram Sabhas",
-     "https://europeandemocracyhub.epd.eu/case-study-india"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Independent audit units",
-   "t": "Give social audit bodies their own staff, funds and power to penalise.",
-   "s": [
-    [
-     "Ideas for India on Meghalaya",
-     "https://www.ideasforindia.in/topics/governance/institutionalising-social-audits-lessons-from-meghalaya"
+     "PIB on Panchayati Raj Day, April 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc2026423855501.pdf"
     ]
    ]
   }

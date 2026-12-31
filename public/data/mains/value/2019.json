@@ -1,288 +1,248 @@
 {
  "cse-mains-2019-gs2-03": [
   {
-   "k": "case",
-   "h": "Method: mass sit-in, 2020-21",
-   "t": "Over 40 unions camped at Delhi’s borders for about a year. All three farm laws were repealed in November 2021.",
+   "k": "Methods",
+   "h": "Sit-ins and marches",
+   "t": "Camps at Delhi’s borders in 2020-21, and at Shambhu from 13 February 2024.",
    "s": [
     [
-     "Anantam IAS on the farm protest",
-     "https://anantamias.com/farmers-protest/"
+     "PRS on the Farm Laws Repeal Bill, 2021",
+     "https://prsindia.org/billtrack/the-farm-laws-repeal-bill-2021"
+    ],
+    [
+     "ThePrint on the Supreme Court’s farm panel, 2026",
+     "https://theprint.in/india/farmers-agitation-sc-asks-high-powered-committee-to-submit-recommendations/2865924"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Method: Boat Club rally, 1988",
-   "t": "The Bharatiya Kisan Union filled the heart of Delhi, and the government agreed to key demands on prices and power bills.",
+   "k": "Methods",
+   "h": "Fasts",
+   "t": "Jagjit Singh Dallewal’s long hunger strike in 2024-25 (standard text).",
    "s": [
     [
-     "InclusiveIAS on farmer groups",
-     "https://inclusiveias.com/farmer-associations-as-a-pressure-group-upsc/"
+     "ThePrint on the Supreme Court’s farm panel, 2026",
+     "https://theprint.in/india/farmers-agitation-sc-asks-high-powered-committee-to-submit-recommendations/2865924"
+    ]
+   ]
+  },
+  {
+   "k": "Methods",
+   "h": "Talks and panels",
+   "t": "Meetings with Ministers, the Budget consultation and a Supreme Court committee.",
+   "s": [
+    [
+     "PIB on pre-budget consultations, November 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2342200&reg=48&lang=2"
+    ],
+    [
+     "ThePrint on the Supreme Court’s farm panel, 2026",
+     "https://theprint.in/india/farmers-agitation-sc-asks-high-powered-committee-to-submit-recommendations/2865924"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Method: votes",
-   "t": "Farmer groups press parties before elections. Loan waivers followed in Uttar Pradesh, Maharashtra and Punjab.",
+   "k": "Methods",
+   "h": "Votes",
+   "t": "Sugarcane and loan-waiver demands before State polls (standard text).",
    "s": [
     [
-     "InclusiveIAS on farmer groups",
-     "https://inclusiveias.com/farmer-associations-as-a-pressure-group-upsc/"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Method: talks and consultation",
-   "t": "They give views to the CACP on support prices and hold talks with ministers.",
-   "s": [
-    [
-     "InclusiveIAS on farmer groups",
-     "https://inclusiveias.com/farmer-associations-as-a-pressure-group-upsc/"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Method: courts and media",
-   "t": "They file petitions in the Supreme Court and run campaigns online.",
-   "s": [
-    [
-     "InclusiveIAS on farmer groups",
-     "https://inclusiveias.com/farmer-associations-as-a-pressure-group-upsc/"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Effective: land law",
-   "t": "Protests at Singur, Nandigram and Bhatta-Parsaul shaped the Land Acquisition Act, 2013.",
-   "s": [
-    [
-     "InclusiveIAS on farmer groups",
-     "https://inclusiveias.com/farmer-associations-as-a-pressure-group-upsc/"
+     "PRS on the Farm Laws Repeal Bill, 2021",
+     "https://prsindia.org/billtrack/the-farm-laws-repeal-bill-2021"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Not fully effective: MSP",
-   "t": "The demand for a legal guarantee of MSP has not been met (2026).",
+   "k": "How effective?",
+   "h": "High for stopping",
+   "t": "The 2015 land Bill, which cut consent and social impact study, was allowed to lapse (standard text).",
    "s": [
     [
-     "Anantam IAS on the farm protest",
-     "https://anantamias.com/farmers-protest/"
+     "PRS on the land acquisition Bill, 2015",
+     "https://prsindia.org/billtrack/the-right-to-fair-compensation-and-transparency-in-land-acquisition-rehabilitation-and-resettlement-amendment-bill-2015"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Limit: who speaks",
-   "t": "Large farmers lead most groups. Tenants, women and farm workers are often not heard.",
+   "k": "How effective?",
+   "h": "High for stopping, again",
+   "t": "Three farm laws were repealed in both Houses on one day, 29 November 2021.",
    "s": [
     [
-     "InclusiveIAS on farmer groups",
-     "https://inclusiveias.com/farmer-associations-as-a-pressure-group-upsc/"
+     "PRS on the Farm Laws Repeal Bill, 2021",
+     "https://prsindia.org/billtrack/the-farm-laws-repeal-bill-2021"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "How effective?",
+   "h": "Low for building",
+   "t": "The 26-member panel on support price has met 48 times in four years without a public report.",
+   "s": [
+    [
+     "The Wire on the MSP panel, November 2026",
+     "https://thewire.in/politics/four-years-on-panel-set-up-after-farm-laws-protest-yet-to-submit-findings-report"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why not more",
+   "h": "Divided by region and size",
+   "t": "Wheat growers of Punjab and dryland tenants do not want the same thing (our reading).",
+   "s": [
+    [
+     "The Wire on the MSP panel, November 2026",
+     "https://thewire.in/politics/four-years-on-panel-set-up-after-farm-laws-protest-yet-to-submit-findings-report"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why not more",
+   "h": "Cost to others",
+   "t": "Blocked highways weaken public support. The Court had to step in at Shambhu.",
+   "s": [
+    [
+     "ThePrint on the Supreme Court’s farm panel, 2026",
+     "https://theprint.in/india/farmers-agitation-sc-asks-high-powered-committee-to-submit-recommendations/2865924"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Limit: division",
-   "t": "Unions are split by region, crop, caste and party.",
+   "k": "way",
+   "h": "A standing farm council",
+   "t": "Unions, States and Centre meet twice a year, on the pattern of the GST Council (our suggestion).",
    "s": [
     [
-     "InclusiveIAS on farmer groups",
-     "https://inclusiveias.com/farmer-associations-as-a-pressure-group-upsc/"
-    ]
-   ]
-  },
-  {
-   "k": "committee",
-   "h": "Swaminathan Commission, 2004-06",
-   "t": "Its formula of MSP at 50% above cost gave farmer groups their main common demand.",
-   "s": [
-    [
-     "National Commission on Farmers (PRS summary)",
-     "https://prsindia.org/policy/report-summaries/swaminathan-report-national-commission-farmers"
+     "Text of Article 279A",
+     "https://www.constitutionofindia.net/articles/article-279a-goods-and-services-tax-council/"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "A permanent forum",
-   "t": "Hold talks with farmer groups before each sowing season, not only after protests.",
+   "h": "Consult before law",
+   "t": "No farm law without a committee stage and hearings in three regions (our suggestion).",
    "s": [
     [
-     "InclusiveIAS on farmer groups",
-     "https://inclusiveias.com/farmer-associations-as-a-pressure-group-upsc/"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Consult before farm Bills",
-   "t": "Give 30 days for comments on every farm Bill, as the 2014 policy says.",
-   "s": [
-    [
-     "SCC Online, 9 Oct 2026",
-     "https://www.scconline.com/blog/post/2026/10/09/pre-legislative-consultation-deliberative-democracy-india/"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Seats for small farmers",
-   "t": "Reserve places for tenants, women and farm workers in all official talks.",
-   "s": [
-    [
-     "InclusiveIAS on farmer groups",
-     "https://inclusiveias.com/farmer-associations-as-a-pressure-group-upsc/"
+     "PRS on the Farm Laws Repeal Bill, 2021",
+     "https://prsindia.org/billtrack/the-farm-laws-repeal-bill-2021"
     ]
    ]
   }
  ],
  "cse-mains-2019-gs2-17": [
   {
-   "k": "case",
-   "h": "State with people: Kerala’s People’s Plan, 1996",
-   "t": "Local bodies got a large share of the development budget and planned with Gram Sabhas.",
+   "k": "Partnership in the design of development",
+   "h": "Centre and States",
+   "t": "GST Council: both share tax power and decide with a three-fourths vote (Article 279A).",
    "s": [
     [
-     "SDG16 Plus on Kerala",
-     "https://www.sdg16.plus/policies/participatory-development-plan-kerala-india/"
+     "Text of Article 279A",
+     "https://www.constitutionofindia.net/articles/article-279a-goods-and-services-tax-council/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "State with NGOs: polio",
-   "t": "The network formed in 2003 joined government, UNICEF, WHO, Rotary and NGOs. India’s last wild case was in 2011.",
+   "k": "Partnership in the design of development",
+   "h": "State and people",
+   "t": "10.08 crore women in groups that work with banks and panchayats.",
    "s": [
     [
-     "CORE Group Polio Project study",
-     "https://pmc.ncbi.nlm.nih.gov/articles/PMC6776101"
+     "PIB on the livelihoods mission, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297764&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Centre, States and partners: Aspirational Districts",
-   "t": "112 districts are tracked on 49 indicators. Partners work inside the district office and check the data.",
+   "k": "Partnership in the design of development",
+   "h": "State and firms",
+   "t": "Private operators, public rules: 5.01 lakh service centres.",
    "s": [
     [
-     "NITI Aayog assessment of the ADP",
-     "https://www.niti.gov.in/sites/default/files/2023-03/An-Assessment-Of-Aspirational-Districts-Programme.pdf"
+     "PIB on digital public infrastructure, July 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2291148&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Result",
-   "t": "About 58% of these districts had reduced severe acute malnutrition by 2019.",
+   "k": "Partnership in the design of development",
+   "h": "State and trusts",
+   "t": "Tata Memorial began under the Tata trusts in 1941, and is now run by the Atomic Energy Department (standard text).",
    "s": [
     [
-     "NITI Aayog assessment of the ADP",
-     "https://www.niti.gov.in/sites/default/files/2023-03/An-Assessment-Of-Aspirational-Districts-Programme.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "State with women’s groups and banks",
-   "t": "Banks gave ₹2.22 lakh crore to 53.48 lakh self-help groups in 2025-26, with bad loans near 2%.",
-   "s": [
-    [
-     "NABARD data, 2025-26, as reported",
-     "https://battleias.com/self-help-groups-upsc/"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "State with companies",
-   "t": "In 2023-24, 27,188 companies spent about ₹34,908 crore on CSR.",
-   "s": [
-    [
-     "RaahUPSC on pressure groups",
-     "https://m.raahupsc.com/articles/governance-23-pressure-groups"
-    ]
-   ]
-  },
-  {
-   "k": "committee",
-   "h": "Kelkar Committee, 2015",
-   "t": "PPPs need fair sharing of risk, room to renegotiate and independent regulators.",
-   "s": [
-    [
-     "Wikipedia: Kelkar committee on PPP",
-     "https://en.wikipedia.org/wiki/Kelkar_committee_on_PPP_in_India"
+     "PIB on Tata Memorial Centre",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2238314&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "Why PPPs failed before",
-   "t": "The Committee asked for the anti-corruption law to separate honest mistakes from corruption, as officers feared to decide.",
+   "k": "What “team spirit” has achieved",
+   "h": "Bank, group and mission together",
+   "t": "Only 1.74% bad loans among linked groups.",
    "s": [
     [
-     "Wikipedia: Kelkar committee on PPP",
-     "https://en.wikipedia.org/wiki/Kelkar_committee_on_PPP_in_India"
+     "Sa-Dhan, Bharat Microfinance Report 2025, chapter 5",
+     "https://www.sa-dhan.net/BMR/2025/5.php"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Partnership can be uneven",
-   "t": "In financial inclusion, only one partner was working when the Aspirational Districts were assessed.",
+   "k": "Where gaps remain",
+   "h": "Uneven partners",
+   "t": "CSR money of ₹34,908 crore follows companies, not the poorest districts (our reading).",
    "s": [
     [
-     "NITI Aayog assessment of the ADP",
-     "https://www.niti.gov.in/sites/default/files/2023-03/An-Assessment-Of-Aspirational-Districts-Programme.pdf"
+     "PIB on CSR spending, February 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2226018&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Where gaps remain",
+   "h": "Blame moves around",
+   "t": "When many run a scheme, no one owns the failure (our reading).",
+   "s": [
+    [
+     "Second ARC, Ethics in Governance",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2010/ARC_report_on_ethics_in_gov.pdf"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Set up the “3P India” body",
-   "t": "Build one centre of skill for PPPs, as the Kelkar Committee advised.",
+   "h": "One plan per district",
+   "t": "Place CSR, NGO and department plans on one public list before the year begins (our suggestion).",
    "s": [
     [
-     "Wikipedia: Kelkar committee on PPP",
-     "https://en.wikipedia.org/wiki/Kelkar_committee_on_PPP_in_India"
+     "PIB on CSR spending, February 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2226018&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Shared targets",
-   "t": "Give health, nutrition and water departments one common target in each district.",
+   "h": "Written roles",
+   "t": "A short agreement on who does what, by when and who pays for delay (our suggestion).",
    "s": [
     [
-     "NITI Aayog assessment of the ADP",
-     "https://www.niti.gov.in/sites/default/files/2023-03/An-Assessment-Of-Aspirational-Districts-Programme.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Joint credit for results",
-   "t": "Rank teams of departments and partners together, not each office alone.",
-   "s": [
-    [
-     "NITI Aayog assessment of the ADP",
-     "https://www.niti.gov.in/sites/default/files/2023-03/An-Assessment-Of-Aspirational-Districts-Programme.pdf"
+     "Second ARC, Ethics in Governance",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2010/ARC_report_on_ethics_in_gov.pdf"
     ]
    ]
   }
