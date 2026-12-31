@@ -6364,256 +6364,207 @@
  ],
  "cse-mains-2018-gs1-14": [
   {
-   "k": "data",
-   "h": "Why cities need it",
-   "t": "Groundwater gives about 45% of city water, and paved land blocks recharge.",
-   "s": [
-    [
-     "Drishti IAS: India’s groundwater, Jan 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/india-s-groundwater-crisis"
-    ],
-    [
-     "Drishti IAS: Mains 2018 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-1-2018"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Starved of storage, not of rain",
-   "t": "Most metro cities lack water but not rain.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2018 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-1-2018"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Chennai: make it law",
-   "t": "Tamil Nadu made rainwater structures compulsory in houses. No building plan passes without one.",
+   "k": "Is it ideal?",
+   "h": "Yes",
+   "t": "It uses free rain at the place of need, and refills wells.",
    "s": [
     [
      "NCERT Class 12, India: People and Economy",
-     "https://www.drishtiias.com/images/pdf/India%20People%20and%20Economy%20(Class%20XII).pdf"
+     "https://ncert.nic.in/textbook.php?legy2=0-8"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Chennai: tanks and wetlands",
-   "t": "Joining temple tanks and wetlands raised flood storage by 20%.",
+   "k": "Is it ideal?",
+   "h": "But",
+   "t": "Hard ground, polluted roof water and little space limit it in cities (our reading).",
    "s": [
     [
-     "Drishti IAS: Water governance, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-shift-towards-sustainable-water-governance"
+     "NCERT Class 12, India: People and Economy",
+     "https://ncert.nic.in/textbook.php?legy2=0-8"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "A lesson from Dholavira",
-   "t": "The Harappan city stored rain in large tanks in a dry land.",
+   "k": "Is it ideal?",
+   "h": "State of groundwater",
+   "t": "India takes out 60.63% of what can be used. 10.8% of blocks are overdrawn.",
    "s": [
     [
-     "Drishti IAS: Indus ideas for cities today",
-     "https://www.drishtiias.com/sambhav-daily-answer-writing-practice/papers/sambhav-2025/the-relevance-of-the-indus-valley-civilization-s-architectural-innovations-and-cultural-practices-in-addressing-contemporary-urban-challenges"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Two ways",
-   "t": "Roof water to a tank or well, and street runoff to recharge pits and trenches.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2018 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-1-2018"
+     "PIB on groundwater assessment 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2206073"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "AMRUT 2.0",
-   "t": "Uses storm drains for harvesting, with aquifer plans for cities.",
+   "k": "What has worked",
+   "h": "Tamil Nadu",
+   "t": "No building can be built without a rainwater structure.",
    "s": [
     [
-     "Drishti IAS: Mains 2025 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-3-2025"
+     "NCERT Class 12, India: People and Economy",
+     "https://ncert.nic.in/textbook.php?legy2=0-8"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Is it the “ideal” answer?",
-   "t": "Only in part. Leaks take nearly 40% of piped water, so cities must also save and reuse.",
+   "k": "What has worked",
+   "h": "Community rules",
+   "t": "Atal Bhujal: wells rose in 180 of 229 blocks after people shared data and made plans.",
    "s": [
     [
-     "Drishti IAS: India’s water scarcity, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-water-scarcity"
+     "PIB on Atal Bhujal Yojana, July 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2291800"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Check before the rains",
-   "t": "Inspect roof systems each May and give a tax rebate only to those that work (our suggestion).",
+   "h": "Check after building",
+   "t": "Renew the occupancy paper only if the pit works, checked every three years (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Mains 2018 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-1-2018"
+     "NCERT Class 12, India: People and Economy",
+     "https://ncert.nic.in/textbook.php?legy2=0-8"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Use public places",
+   "t": "Recharge wells in parks, stadiums, metro stations and below flyovers (our suggestion).",
+   "s": [
+    [
+     "NCERT Class 12, India: People and Economy",
+     "https://ncert.nic.in/textbook.php?legy2=0-8"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Revive lakes",
+   "t": "Clear inlets of city lakes so that rain can reach them (our suggestion).",
+   "s": [
+    [
+     "PIB on urban flood programme, August 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297625"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "First flush and filter",
-   "t": "Let the first dirty rain go, so that wells are not polluted (our suggestion).",
+   "h": "Rebate",
+   "t": "Lower property tax for homes that refill more than they pump (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Mains 2018 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-1-2018"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Protect every lake by map",
-   "t": "Mark tanks in the master plan, with no building allowed on them.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2018 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-1-2018"
+     "NCERT Class 12, India: People and Economy",
+     "https://ncert.nic.in/textbook.php?legy2=0-8"
     ]
    ]
   }
  ],
  "cse-mains-2018-gs1-05": [
   {
-   "k": "data",
-   "h": "Energy",
-   "t": "13% of undiscovered oil and 30% of undiscovered gas.",
+   "k": "Resources",
+   "h": "Oil and gas",
+   "t": "About 90 billion barrels of oil still to be found, 84% offshore.",
    "s": [
     [
-     "Drishti IAS: India and the Arctic opportunity",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/india-and-the-arctic-opportunity"
+     "US Geological Survey, Arctic oil and gas",
+     "https://pubs.usgs.gov/fs/2008/3049"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Minerals",
-   "t": "Rare earths in Greenland matter for the critical minerals mission.",
+   "k": "Resources",
+   "h": "Minerals and fish",
+   "t": "Rare earths in Greenland, nickel in Russia, and cod (standard text).",
    "s": [
     [
-     "Drishti IAS: India and the Arctic opportunity",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/india-and-the-arctic-opportunity"
+     "PRS on the polar regions report, July 2026",
+     "https://prsindia.org/policy/report-summaries/india-s-role-and-presence-in-the-arctic-and-antarctic-regions"
+    ]
+   ]
+  },
+  {
+   "k": "Other reasons",
+   "h": "Monsoon and food",
+   "t": "Melting there can affect India’s weather and water, and over 1,300 islands.",
+   "s": [
+    [
+     "PIB on India and the Nordic countries, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2265299"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Routes",
-   "t": "Cargo on the Northern Sea Route rose to 37.9 million tonnes in 2024.",
+   "k": "Other reasons",
+   "h": "Research",
+   "t": "Himadri station in Svalbard since 2008 (standard text).",
    "s": [
     [
-     "Drishti IAS: India and the Arctic opportunity",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/india-and-the-arctic-opportunity"
+     "PRS on the polar regions report, July 2026",
+     "https://prsindia.org/policy/report-summaries/india-s-role-and-presence-in-the-arctic-and-antarctic-regions"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Climate and monsoon",
-   "t": "Fast Arctic warming may change the monsoon. This is as important as oil for India.",
+   "k": "Other reasons",
+   "h": "Shorter route",
+   "t": "Chennai to Vladivostok and the Northern Sea Route (standard text).",
    "s": [
     [
-     "Drishti IAS: India and the Arctic opportunity",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/india-and-the-arctic-opportunity"
+     "PIB on India and the Nordic countries, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2265299"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Presence",
-   "t": "Himadri station (2008), IndARC observatory (2014) and observer seat in the Arctic Council (2013).",
-   "s": [
-    [
-     "Drishti IAS: India and the Arctic region",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-and-the-dynamism-of-arctic-region"
-    ],
-    [
-     "Drishti IAS: Arctic sea ice",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/arctic-sea-ice-melting"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "scheme",
+   "k": "Policy and limits",
    "h": "Arctic Policy, 2022",
-   "t": "Covers science, climate, economy, transport and governance.",
+   "t": "Six pillars, starting with science and climate.",
    "s": [
     [
-     "Drishti IAS: India and the Arctic region",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-and-the-dynamism-of-arctic-region"
+     "PIB on India and the Nordic countries, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2265299"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Rivalry",
-   "t": "China is also investing there.",
+   "k": "Policy and limits",
+   "h": "Only an observer",
+   "t": "A parliamentary committee said in July 2026 that this limits India’s say.",
    "s": [
     [
-     "Drishti IAS: Mains 2018 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-1-2018"
+     "PRS on the polar regions report, July 2026",
+     "https://prsindia.org/policy/report-summaries/india-s-role-and-presence-in-the-arctic-and-antarctic-regions"
     ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Limits",
-   "t": "India is far away, has no ice-breaker of its own and is only an observer (standard text).",
-   "s": [
-    [
-     "Drishti IAS: India and the Arctic region",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-and-the-dynamism-of-arctic-region"
-    ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Science first",
-   "t": "Join drilling and shipping only with a strict spill rule (our suggestion).",
+   "h": "Polar Ambassador",
+   "t": "The committee asks for one, as China, Japan and Korea have.",
    "s": [
     [
-     "Drishti IAS: India and the Arctic opportunity",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/india-and-the-arctic-opportunity"
+     "PRS on the polar regions report, July 2026",
+     "https://prsindia.org/policy/report-summaries/india-s-role-and-presence-in-the-arctic-and-antarctic-regions"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Partner with Norway and Russia both",
-   "t": "Norway for research, Russia for gas and shipping (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Mains 2018 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-1-2018"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2018-gs1-07": [

@@ -5052,117 +5052,108 @@
  ],
  "cse-mains-2016-gs1-17": [
   {
-   "k": "data",
-   "h": "Low ground",
-   "t": "Mumbai and Kolkata stand on low coast or delta land, where water drains slowly.",
+   "k": "Why more floods",
+   "h": "Rain",
+   "t": "Days of very heavy rain are about 75% more frequent than in 1950.",
    "s": [
     [
-     "Drishti IAS: Urban flooding in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/urban-flooding-in-india"
+     "PIB on climate change over India, 2023",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1945036"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Lost lakes",
-   "t": "About 80% of Bengaluru’s lakes are gone or damaged.",
+   "k": "Why more floods",
+   "h": "Lost lakes and drains",
+   "t": "Homes and offices stand on wetlands, as at Pallikaranai in Chennai (standard text).",
    "s": [
     [
-     "Drishti IAS: Urban flooding in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/urban-flooding-in-india"
+     "PIB on urban flood programme, August 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297625"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Why more floods",
    "h": "Old drains",
-   "t": "Mumbai’s were built for 25 mm of rain an hour.",
+   "t": "Made for lighter rain and blocked by waste (standard text).",
    "s": [
     [
-     "Drishti IAS: Urban flooding in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/urban-flooding-in-india"
+     "PIB on urban flood programme, August 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297625"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Waste in drains",
-   "t": "Silt and waste at the river mouths made Chennai’s 2015 flood worse.",
+   "k": "Why more floods",
+   "h": "Heat",
+   "t": "Warm cities can draw stronger storms (standard text).",
    "s": [
     [
-     "Drishti IAS: Urban flooding in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/urban-flooding-in-india"
+     "PIB on urban heat, July 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2286772&reg=48&lang=2"
+    ]
+   ]
+  },
+  {
+   "k": "Cases",
+   "h": "Mumbai 2005, Chennai 2015",
+   "t": "944 mm in one day in Mumbai. Chennai: lake water released into Adyar (standard text).",
+   "s": [
+    [
+     "PIB on urban flood programme, August 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297625"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "River cities",
-   "t": "The Yamuna spread into Delhi in 2023 after record rain.",
+   "k": "What is being done",
+   "h": "Seven cities",
+   "t": "Phase I covers Ahmedabad, Bengaluru, Chennai and four others.",
    "s": [
     [
-     "Drishti IAS: Urban flooding in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/urban-flooding-in-india"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "New city, same fate",
-   "t": "Gurugram stopped in August 2026.",
-   "s": [
-    [
-     "Drishti IAS: Flood-resilient cities",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/making-indian-cities-resilient-to-floods"
+     "PIB on urban flood programme, August 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297625"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Who suffers",
-   "t": "Slum families on low land lose the most (our point).",
+   "k": "What is being done",
+   "h": "Weak spot",
+   "t": "Only Karnataka was listed as having set up urban disaster authorities by early 2026.",
    "s": [
     [
-     "Drishti IAS: Flood-resilient cities",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/making-indian-cities-resilient-to-floods"
+     "PIB on urban disaster authorities, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2226438"
     ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "Response",
-   "t": "3,075 crore rupees for flood projects in seven cities.",
-   "s": [
-    [
-     "Drishti IAS: Flood-resilient cities",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/making-indian-cities-resilient-to-floods"
-    ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Save the flood plain",
-   "t": "Turn river edges into parks and farms, not towers (our suggestion).",
+   "h": "Map low areas",
+   "t": "No permit for basements in mapped flood spots (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Flood-resilient cities",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/making-indian-cities-resilient-to-floods"
+     "PIB on urban disaster authorities, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2226438"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Ward flood maps",
-   "t": "Print them on property tax bills (our suggestion).",
+   "h": "Drains before rains",
+   "t": "Publish a ward list of cleaned drains by 31 May (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Flood-resilient cities",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/making-indian-cities-resilient-to-floods"
+     "PIB on urban flood programme, August 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297625"
     ]
    ]
   }
@@ -6395,363 +6386,293 @@
  ],
  "cse-mains-2016-gs1-15": [
   {
-   "k": "data",
-   "h": "Misery from land",
-   "t": "97.85 million hectares, nearly 30% of India, is degraded.",
+   "k": "Miseries from poor use",
+   "h": "Land",
+   "t": "97.84 million hectares are degraded.",
    "s": [
     [
-     "Drishti IAS: Land degradation in India",
-     "https://www.drishtiias.com/daily-news-analysis/land-degradation-and-desertification-in-india"
+     "PIB on degraded land, 2023",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1946401"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Misery from water",
-   "t": "About 60 crore people face high to extreme water stress.",
+   "k": "Miseries from poor use",
+   "h": "Drought",
+   "t": "The 2016 drought hit nearly 33 crore people.",
    "s": [
     [
-     "Drishti IAS: India’s water scarcity, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-water-scarcity"
+     "PIB on watershed results, November 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2188357"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "What good management does: Ralegan Siddhi",
-   "t": "A poor village in 1975. It repaired a tank, stopped open grazing and banned sugarcane. Seven wells filled up in summer.",
+   "k": "Miseries from poor use",
+   "h": "Flood and landslide",
+   "t": "Building on slopes and river beds turns rain into disaster (our reading).",
+   "s": [
+    [
+     "NCERT Class 11, India: Physical Environment",
+     "https://ncert.nic.in/textbook.php?kegy1=0-6"
+    ]
+   ]
+  },
+  {
+   "k": "What good management gave",
+   "h": "Watershed projects",
+   "t": "Farm income rose 70%, milk 40%, and groundwater 3 metres.",
+   "s": [
+    [
+     "PIB on watershed results, November 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2188357"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "What good management gave",
+   "h": "Ralegan Siddhi",
+   "t": "A poor, dry village built tanks by its own labour, and banned cane and open grazing.",
    "s": [
     [
      "NCERT Class 12, India: People and Economy",
-     "https://www.drishtiias.com/images/pdf/India%20People%20and%20Economy%20(Class%20XII).pdf"
+     "https://ncert.nic.in/textbook.php?legy2=0-8"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Hiware Bazar",
-   "t": "Won the first national award for community-led water conservation in 2007.",
+   "k": "What good management gave",
+   "h": "Atal Bhujal",
+   "t": "Groundwater rose in 180 of 229 blocks between 2023 and 2025.",
    "s": [
     [
-     "Drishti IAS: Popatrao Pawar of Hiware Bazar",
-     "https://www.drishtiias.com/inspirational-icons/pawar-popatrao-bhaguji"
+     "PIB on Atal Bhujal Yojana, July 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2291800"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "The link",
-   "t": "Drought pushes farmers to debt and migration. Land taken without care pushes people out of their homes.",
+   "k": "Limit",
+   "h": "Not enough alone",
+   "t": "Jobs, schools and fair land rights are needed too (our reading).",
    "s": [
     [
-     "Drishti IAS: Mains 2016 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2016/gs-paper-1"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "scheme",
-   "h": "Watershed programme",
-   "t": "WDC-PMKSY 2.0 treats land and water together over 49.5 lakh hectares.",
-   "s": [
-    [
-     "Drishti IAS: Watershed programme, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/world-day-to-combat-desertification-and-drought-2026"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Limit",
-   "t": "Floods, quakes, poor health and caste bias need other cures too (our point).",
-   "s": [
-    [
-     "Drishti IAS: Mains 2016 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2016/gs-paper-1"
+     "NCERT Class 12, India: People and Economy",
+     "https://ncert.nic.in/textbook.php?legy2=0-8"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "One village, one plan",
-   "t": "Map soil, water and crops together in the gram panchayat plan (our suggestion).",
+   "h": "Village water budget",
+   "t": "Decide the crop after measuring the wells each year, as Atal Bhujal villages do.",
    "s": [
     [
-     "Drishti IAS: Mains 2016 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2016/gs-paper-1"
-    ],
-    [
-     "NCERT Class 12, India: People and Economy",
-     "https://www.drishtiias.com/images/pdf/India%20People%20and%20Economy%20(Class%20XII).pdf"
+     "PIB on Atal Bhujal Yojana, July 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2291800"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Industry on degraded land",
-   "t": "Keep farm land for farming, and send factories to waste land.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2016 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2016/gs-paper-1"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2016-gs1-20": [
   {
-   "k": "data",
-   "h": "What it is",
-   "t": "A small area that drains to one point, planned as one unit at village level.",
+   "k": "How it works",
+   "h": "Ridge to valley",
+   "t": "Trees and trenches on top, check dams in streams, ponds below (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2016 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2016/gs-paper-1"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Slows the water",
-   "t": "Contour bunds and trees hold rain where it falls.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2016 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2016/gs-paper-1"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Stores the water",
-   "t": "Farm ponds, check dams and cleaned tanks.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2016 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2016/gs-paper-1"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Refills the ground",
-   "t": "Percolation tanks raise the wells below them.",
-   "s": [
-    [
-     "NCERT Class 12, India: People and Economy",
-     "https://www.drishtiias.com/images/pdf/India%20People%20and%20Economy%20(Class%20XII).pdf"
+     "PIB on watershed results, November 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2188357"
     ],
     [
-     "Drishti IAS: Mains 2016 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2016/gs-paper-1"
+     "NCERT Class 12, India: People and Economy",
+     "https://ncert.nic.in/textbook.php?legy2=0-8"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Cuts the need",
-   "t": "Crops that use less water, such as pulses and oilseeds.",
+   "k": "How it works",
+   "h": "Unit",
+   "t": "A small area of 500 to 1,000 hectares that drains to one point (standard text).",
    "s": [
     [
      "NCERT Class 12, India: People and Economy",
-     "https://www.drishtiias.com/images/pdf/India%20People%20and%20Economy%20(Class%20XII).pdf"
-    ],
-    [
-     "Drishti IAS: Mains 2016 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2016/gs-paper-1"
+     "https://ncert.nic.in/textbook.php?legy2=0-8"
     ]
    ]
   },
   {
-   "k": "case",
-   "h": "Ralegan Siddhi",
-   "t": "Seven wells below the repaired tank held water in summer for the first time in memory. Sugarcane was banned.",
+   "k": "How it works",
+   "h": "Effect",
+   "t": "Water walks instead of runs. It fills wells and keeps soil moist (our reading).",
    "s": [
     [
      "NCERT Class 12, India: People and Economy",
-     "https://www.drishtiias.com/images/pdf/India%20People%20and%20Economy%20(Class%20XII).pdf"
+     "https://ncert.nic.in/textbook.php?legy2=0-8"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Alwar, Rajasthan",
-   "t": "The Arvari Pani Sansad built johads and check dams with people’s work.",
+   "k": "Proof",
+   "h": "National",
+   "t": "Groundwater rose 3 metres on average, and farm income rose by ₹19,454 crore a year.",
    "s": [
     [
-     "NCERT Class 12, India: People and Economy",
-     "https://www.drishtiias.com/images/pdf/India%20People%20and%20Economy%20(Class%20XII).pdf"
+     "PIB on watershed results, November 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2188357"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "WDC-PMKSY 2.0, 2021-26",
-   "t": "Target of 49.5 lakh hectares.",
-   "s": [
-    [
-     "Drishti IAS: Watershed programme, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/world-day-to-combat-desertification-and-drought-2026"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Limit",
-   "t": "Works fail when people do not repair them after the project ends (our point).",
+   "k": "Proof",
+   "h": "Ralegan Siddhi, Maharashtra",
+   "t": "Percolation tank by villagers’ labour, and thirsty crops banned.",
    "s": [
     [
      "NCERT Class 12, India: People and Economy",
-     "https://www.drishtiias.com/images/pdf/India%20People%20and%20Economy%20(Class%20XII).pdf"
+     "https://ncert.nic.in/textbook.php?legy2=0-8"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Proof",
+   "h": "Arvari Pani Sansad, Alwar",
+   "t": "People built johads and check dams, and made water rules.",
+   "s": [
+    [
+     "NCERT Class 12, India: People and Economy",
+     "https://ncert.nic.in/textbook.php?legy2=0-8"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Weak points",
+   "h": "After the project ends",
+   "t": "Structures fill with silt if no group looks after them (our reading).",
+   "s": [
+    [
+     "NCERT Class 12, India: People and Economy",
+     "https://ncert.nic.in/textbook.php?legy2=0-8"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Ban thirsty crops by village vote",
-   "t": "Follow Ralegan: the village decides, so all obey (our suggestion).",
+   "h": "Fund for repairs",
+   "t": "A small village fund from water users for yearly desilting (our suggestion).",
    "s": [
     [
-     "NCERT Class 12, India: People and Economy",
-     "https://www.drishtiias.com/images/pdf/India%20People%20and%20Economy%20(Class%20XII).pdf"
+     "PIB on watershed results, November 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2188357"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Landless share in the gain",
-   "t": "Give them fishing and grass rights in new ponds (our suggestion).",
-   "s": [
-    [
-     "NCERT Class 12, India: People and Economy",
-     "https://www.drishtiias.com/images/pdf/India%20People%20and%20Economy%20(Class%20XII).pdf"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2016-gs1-13": [
   {
-   "k": "data",
-   "h": "Meaning",
-   "t": "A huge body of air with almost the same heat and moisture throughout.",
+   "k": "Concept",
+   "h": "Definition",
+   "t": "A large body of air with nearly the same heat and moisture all across.",
    "s": [
-    [
-     "Drishti IAS: Mains 2016 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2016/gs-paper-1"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Birthplace",
-   "t": "It rests over one kind of surface, such as a desert, a warm sea or an ice sheet.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2016 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2016/gs-paper-1"
-    ],
     [
      "NCERT Class 11, Physical Geography",
-     "https://www.drishtiias.com/images/pdf/Fundamental%20of%20Physical%20Geography%20(Class%20XI)%202.pdf"
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Concept",
+   "h": "Source regions",
+   "t": "Warm seas, hot deserts, cold seas, cold land in high latitudes, and polar ice.",
+   "s": [
+    [
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Concept",
    "h": "Five types",
-   "t": "Maritime tropical, continental tropical, maritime polar, continental polar and continental arctic.",
+   "t": "mT, cT, mP, cP and cA.",
    "s": [
     [
      "NCERT Class 11, Physical Geography",
-     "https://www.drishtiias.com/images/pdf/Fundamental%20of%20Physical%20Geography%20(Class%20XI)%202.pdf"
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Role: moves heat",
-   "t": "Carries heat from the tropics to the poles, and cold the other way.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2016 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2016/gs-paper-1"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Role: brings rain",
-   "t": "Takes sea moisture to the land.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2016 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2016/gs-paper-1"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Role: makes storms",
-   "t": "Where two air masses meet, a front forms, with cyclones of the middle latitudes.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2016 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2016/gs-paper-1"
-    ],
-    [
-     "NCERT Class 11, Physical Geography",
-     "https://www.drishtiias.com/images/pdf/Fundamental%20of%20Physical%20Geography%20(Class%20XI)%202.pdf"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "India",
-   "t": "The monsoon is a warm wet sea air mass. The loo comes from hot dry land air (our example).",
+   "k": "Role in climate",
+   "h": "Carries heat",
+   "t": "It moves heat from the tropics to the poles.",
    "s": [
     [
      "NCERT Class 11, Physical Geography",
-     "https://www.drishtiias.com/images/pdf/Fundamental%20of%20Physical%20Geography%20(Class%20XI)%202.pdf"
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Role in climate",
+   "h": "Makes fronts",
+   "t": "Where warm and cold masses meet, storms and rain form in middle latitudes.",
+   "s": [
+    [
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Role in climate",
+   "h": "Asia",
+   "t": "The monsoon is moist sea air in summer and dry land air in winter (standard text).",
+   "s": [
+    [
+     "NCERT Class 11, India: Physical Environment",
+     "https://ncert.nic.in/textbook.php?kegy1=0-6"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Role in climate",
+   "h": "Cold waves",
+   "t": "cP air from Canada brings blizzards to the USA (standard text).",
+   "s": [
+    [
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ]
   },
   {
-   "k": "case",
-   "h": "USA",
-   "t": "Gulf air and Canadian air clash and give tornadoes.",
+   "k": "Diagram and map",
+   "h": "Draw",
+   "t": "World map with the five sources and the polar front (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Mains 2024 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/gs-paper-1-2024"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "With climate change",
-   "t": "As source areas warm, the air masses get warmer and wetter, so rain turns heavier (our point).",
-   "s": [
-    [
-     "Drishti, solved GS 1 paper 2022",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-1"
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ]
   }

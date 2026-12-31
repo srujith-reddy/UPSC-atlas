@@ -4029,122 +4029,111 @@
  ],
  "cse-mains-2014-gs1-22": [
   {
-   "k": "data",
-   "h": "Reason: old land system",
-   "t": "The zamindari past left weak rights for tillers, so few invested in land.",
+   "k": "Land and water, but no control",
+   "h": "Floods",
+   "t": "Good rain, but water comes all at once and stands in fields (standard text).",
    "s": [
     [
-     "GKToday: Green Revolution and the east",
-     "https://gktoday.in/green-revolution-bypassed-eastern-region-despite-fertile-soil-and-good-availability-of-water"
+     "NCERT Class 12, India: People and Economy",
+     "https://ncert.nic.in/textbook.php?legy2=0-8"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Reason: tiny plots",
-   "t": "Over 80% of holdings in the east are small or marginal. New inputs cost too much.",
+   "k": "Land and water, but no control",
+   "h": "Irrigation",
+   "t": "The new seeds needed assured water, and the first phase stayed in irrigated areas.",
    "s": [
     [
-     "GKToday: Green Revolution and the east",
-     "https://gktoday.in/green-revolution-bypassed-eastern-region-despite-fertile-soil-and-good-availability-of-water"
+     "NCERT Class 12, India: People and Economy",
+     "https://ncert.nic.in/textbook.php?legy2=0-8"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Reason: rice, not wheat",
-   "t": "The early success was in wheat. Rice responded late.",
+   "k": "Land and water, but no control",
+   "h": "Power",
+   "t": "Few tubewells ran, as electricity was poor (standard text).",
    "s": [
     [
-     "GKToday: Green Revolution and the east",
-     "https://gktoday.in/green-revolution-bypassed-eastern-region-despite-fertile-soil-and-good-availability-of-water"
-    ],
-    [
-     "Drishti IAS: Green Revolution",
-     "https://www.drishtiias.com/to-the-points/paper3/green-revolution-1"
+     "NCERT Class 12, India: People and Economy",
+     "https://ncert.nic.in/textbook.php?legy2=0-8"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Reason: poverty",
-   "t": "Many farmers in Bihar and Odisha grew food only for the home.",
+   "k": "Society and policy",
+   "h": "Land",
+   "t": "Zamindari, sharecropping and small plots gave little reason to invest (standard text).",
    "s": [
     [
-     "GKToday: Green Revolution and the east",
-     "https://gktoday.in/green-revolution-bypassed-eastern-region-despite-fertile-soil-and-good-availability-of-water"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Reason: who gains",
-   "t": "The package suited farmers with over 10 hectares and money for inputs.",
-   "s": [
-    [
-     "Drishti IAS: Green Revolution",
-     "https://www.drishtiias.com/to-the-points/paper3/green-revolution-1"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Reach",
-   "t": "It covered only about 40% of the cropped area.",
-   "s": [
-    [
-     "Drishti IAS: Green Revolution",
-     "https://www.drishtiias.com/to-the-points/paper3/green-revolution-1"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "Correction: BGREI, 2010-11",
-   "t": "Bringing Green Revolution to Eastern India covers seven States and works on rice farming.",
-   "s": [
-    [
-     "Drishti IAS: Sustainable food security, Oct 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/ensuring-sustainable-food-security"
+     "NCERT Class 12, India: People and Economy",
+     "https://ncert.nic.in/textbook.php?legy2=0-8"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "What helps: land rights",
-   "t": "Operation Barga in West Bengal raised tenant registration from about 15% to over 65%.",
+   "k": "Society and policy",
+   "h": "Wrong crop",
+   "t": "Early success was in wheat, while the east grows rice (standard text).",
    "s": [
     [
-     "Banerjee, Gertler and Ghatak: study of Operation Barga",
-     "https://econ.lse.ac.uk/staff/mghatak/My%20Papers/JPE.pdf"
+     "NCERT Class 12, India: People and Economy",
+     "https://ncert.nic.in/textbook.php?legy2=0-8"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Society and policy",
+   "h": "No sure price",
+   "t": "Procurement centres came late (standard text).",
+   "s": [
+    [
+     "PIB on farming in eastern India, March 2021",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1707025"
     ]
    ]
+  },
+  {
+   "k": "Change since then",
+   "h": "Eastern programme, 2010-11",
+   "t": "Seven States get seeds, pumps and field shows for rice systems.",
+   "s": [
+    [
+     "PIB on farming in eastern India, March 2021",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1707025"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Change since then",
+   "h": "West Bengal",
+   "t": "Rice rose in the 1980s with tubewells and tenant rights (standard text).",
+   "s": [
+    [
+     "PIB on farming in eastern India, March 2021",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1707025"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Buy grain in the east",
-   "t": "Open more MSP centres in Bihar and Odisha before harvest (our suggestion).",
+   "h": "Solar pumps on shallow water",
+   "t": "Use the high water table in Bihar and Assam, with purchase at the village (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Sustainable food security, Oct 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/ensuring-sustainable-food-security"
+     "PIB on farming in eastern India, March 2021",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1707025"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Solar pumps for shallow water",
-   "t": "Groundwater is close to the surface, so small shared pumps are enough (our suggestion).",
-   "s": [
-    [
-     "GKToday: Green Revolution and the east",
-     "https://gktoday.in/green-revolution-bypassed-eastern-region-despite-fertile-soil-and-good-availability-of-water"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2014-gs3-11": [
@@ -6423,680 +6412,544 @@
  ],
  "cse-mains-2014-gs1-20": [
   {
-   "k": "data",
-   "h": "Glaciers as a thermometer",
-   "t": "They shrink as air warms and snowfall drops. So they are a clear sign of climate change (our wording).",
+   "k": "Shrinking glaciers: data",
+   "h": "Rate",
+   "t": "Himalayan glaciers retreat 14.9 metres a year on average.",
    "s": [
     [
-     "Drishti IAS: Deglaciation",
-     "https://www.drishtiias.com/to-the-points/paper1/deglaciation-and-threats"
-    ],
-    [
-     "Drishti IAS: Gangotri glacier",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/gangotri-glacier-retreat-signals-climate-peril"
+     "PIB on Himalayan glaciers, July 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2150828"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Gangotri",
-   "t": "The snout keeps moving back. Snowmelt flow fell 10% between 1980 and 2020.",
+   "k": "Shrinking glaciers: data",
+   "h": "Chandra basin",
+   "t": "It lost about 6% of its glacier area in 20 years.",
    "s": [
     [
-     "Drishti IAS: Gangotri glacier",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/gangotri-glacier-retreat-signals-climate-peril"
+     "PIB on Himalayan glaciers, July 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2150828"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Himalaya",
-   "t": "Ice is thinning by about 46 cm a year.",
+   "k": "Shrinking glaciers: data",
+   "h": "Not the same everywhere",
+   "t": "Karakoram glaciers have hardly changed.",
    "s": [
     [
-     "Drishti IAS: Gangotri glacier",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/gangotri-glacier-retreat-signals-climate-peril"
+     "PIB on Himalayan glaciers, July 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2150828"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Symptom: rain in place of snow",
-   "t": "More of the river’s flow now comes from rain.",
+   "k": "Climate signs in the plains",
+   "h": "Heat",
+   "t": "India warmed about 0.7°C from 1901 to 2018.",
    "s": [
     [
-     "Drishti IAS: Gangotri glacier",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/gangotri-glacier-retreat-signals-climate-peril"
+     "PIB on climate change over India, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2242357"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Symptom: less snow on the ground",
-   "t": "In 2024 the Ganga basin had its lowest snow cover time in 22 years.",
+   "k": "Climate signs in the plains",
+   "h": "Rain and seas",
+   "t": "More very heavy rain, more drought, and a sea rising 3.3 mm a year.",
    "s": [
     [
-     "Drishti IAS: Low snow in the Himalaya",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/low-snow-persistence-in-hindu-kush-himalayas"
+     "PIB on climate change over India, 2023",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1945036"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Symptom: bigger glacial lakes",
-   "t": "Water bodies grew 10.81% in area from 2011 to 2024, so sudden floods are more likely.",
+   "k": "How the two are linked",
+   "h": "Both ways",
+   "t": "Warming melts ice. Less snow makes the land hotter and can change the monsoon (standard text).",
    "s": [
     [
-     "Drishti IAS: Gangotri glacier",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/gangotri-glacier-retreat-signals-climate-peril"
+     "IPCC report on ocean and ice, 2019",
+     "https://www.ipcc.ch/srocc/chapter/summary-for-policymakers/"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "It works both ways",
-   "t": "Less ice means darker ground, which takes in more heat (standard text).",
+   "k": "How the two are linked",
+   "h": "Lake floods",
+   "t": "A programme against glacial lake bursts covers four States and two Union Territories.",
    "s": [
     [
-     "Drishti IAS: Arctic sea ice",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/arctic-sea-ice-melting"
+     "PIB on glacial lake flood programme, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2198357"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "A caution",
-   "t": "Not every glacier behaves alike. Snow gives far more water to the Ganga (10.3%) than glaciers (3.1%).",
+   "k": "How the two are linked",
+   "h": "Caution",
+   "t": "Dust and local warming also melt ice, so not all of it is global (our reading).",
    "s": [
     [
-     "Drishti IAS: Low snow in the Himalaya",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/low-snow-persistence-in-hindu-kush-himalayas"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Watch more glaciers",
-   "t": "Keep yearly records for at least one glacier in each river basin (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Gangotri glacier",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/gangotri-glacier-retreat-signals-climate-peril"
+     "PIB on Himalayan glaciers, July 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2150828"
     ]
    ]
   }
  ],
  "cse-mains-2014-gs1-24": [
   {
-   "k": "data",
-   "h": "Minerals",
-   "t": "Metal nodules lie at 4,000 to 5,500 metres in the Clarion-Clipperton Zone of the Pacific.",
+   "k": "Food",
+   "h": "Fish",
+   "t": "India’s sea zone can give 7.16 million tonnes a year. Deep waters are little used.",
    "s": [
     [
-     "Drishti IAS: Deep sea mining",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/deep-sea-mining-and-its-threats"
+     "PIB on NITI Aayog’s blue economy report, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2178659"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "India’s share",
-   "t": "Sole right to explore over 75,000 sq km in the Central Indian Ocean.",
+   "k": "Minerals",
+   "h": "Nodules",
+   "t": "380 million tonnes in India’s 75,000 sq km area of the Central Indian Ocean: copper, nickel, cobalt, manganese.",
    "s": [
     [
-     "Drishti IAS: Mining sector in India",
-     "https://www.drishtiias.com/to-the-points/paper1/mining-sector-in-india"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Energy: oil, wind, heat",
-   "t": "Offshore oil from the North Sea to Mumbai High. Ocean heat (OTEC) and sea wind are cleaner.",
-   "s": [
-    [
-     "Drishti, solved GS 1 paper 2025",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-1-2025"
+     "PIB on deep sea mining, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2308036"
     ],
     [
-     "Drishti IAS: Deep Ocean Mission",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/deep-ocean-mission"
+     "PIB on the Deep Ocean Mission, 2021",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1744421"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Food",
-   "t": "Fish and seaweed feed coastal people. Over-fishing is the limit (our point).",
+   "k": "Minerals",
+   "h": "Oil and gas",
+   "t": "Offshore wells gave nearly 30% of the world’s crude in 2015.",
    "s": [
     [
-     "Drishti IAS: Mains 2023 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2023/gs-paper-1"
+     "US Energy Information Administration, offshore oil",
+     "https://www.eia.gov/todayinenergy/detail.php?id=28492"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Water",
-   "t": "Sea water can be made fresh with ocean heat, as in Lakshadweep.",
+   "k": "Energy and water",
+   "h": "Wind",
+   "t": "Support is approved for 1,000 MW off Gujarat and Tamil Nadu.",
    "s": [
     [
-     "Drishti IAS: Desalination plant in Lakshadweep",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/green-and-self-powered-desalination-plant-in-lakshadweep"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "Deep Ocean Mission",
-   "t": "4,077 crore rupees. Matsya-6000 will take three people to 6,000 metres.",
-   "s": [
-    [
-     "Drishti IAS: Deep Ocean Mission",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/deep-ocean-mission"
-    ],
-    [
-     "Drishti IAS: Samudrayaan",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/samudrayaan-project"
+     "PIB on wind power, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026614892601.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Critical side: harm",
-   "t": "Mining runs 24 hours, with noise and mud clouds. Deep-sea life is slow to recover. (last line is standard text)",
+   "k": "Energy and water",
+   "h": "Tides, waves and drinking water",
+   "t": "Tidal power in the Gulf of Khambhat, and desalination in Chennai (standard text).",
    "s": [
     [
-     "Drishti IAS: Deep sea mining",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/deep-sea-mining-and-its-threats"
+     "PIB on the Deep Ocean Mission, 2021",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1744421"
+    ]
+   ]
+  },
+  {
+   "k": "Critical side",
+   "h": "No rules yet",
+   "t": "Seabed mining on the high seas must wait for a code from the Seabed Authority.",
+   "s": [
+    [
+     "PIB on deep sea mining, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2308036"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Critical side: who owns it",
-   "t": "The International Seabed Authority had issued exploration contracts for over 1.5 million sq km.",
+   "k": "Critical side",
+   "h": "Harm",
+   "t": "Dust from mining can bury deep life that grows very slowly (standard text).",
    "s": [
     [
-     "Drishti IAS: Deep sea mining",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/deep-sea-mining-and-its-threats"
+     "PIB on deep sea mining, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2308036"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Study first, mine later",
-   "t": "Hold commercial mining until safe rules are agreed (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Deep sea mining",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/deep-sea-mining-and-its-threats"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Start with clean ocean power",
-   "t": "Try OTEC and sea wind on islands that burn diesel (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Deep Ocean Mission",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/deep-ocean-mission"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2014-gs1-16": [
   {
-   "k": "data",
-   "h": "What it is",
-   "t": "Warming of the central and east Pacific. It weakens trade winds and moves the rain. (standard text)",
+   "k": "Yes: how it works",
+   "h": "Process",
+   "t": "Warm water comes to the coast of Peru, trade winds weaken, and pressure over the Pacific changes. This is ENSO.",
    "s": [
     [
-     "Drishti IAS: Super El Niño, 2026-27",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/super-el-nino-2026-27-and-the-tamil-nadu-anomaly"
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Agree: Indian drought",
-   "t": "Strong events such as 2015-16 and 2023-24 brought dry years.",
+   "k": "Yes: how it works",
+   "h": "Wide effects",
+   "t": "Rain on dry west coast of South America, drought in Australia and at times in India, floods in China.",
    "s": [
     [
-     "Drishti IAS: El Niño threat, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/managing-the-el-nino-threat"
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Agree: 1876-78",
-   "t": "The strongest recorded El Niño came with the Great Madras Famine.",
+   "k": "Yes: how it works",
+   "h": "2026 monsoon",
+   "t": "El Niño formed in June, and rain was 12% below normal by 2 August.",
    "s": [
     [
-     "Drishti IAS: Super El Niño, 2026-27",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/super-el-nino-2026-27-and-the-tamil-nadu-anomaly"
+     "PIB on the 2026 monsoon, August 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298071"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Agree: fish loss in Peru",
-   "t": "Plankton dies when warm water comes, and so do fish.",
+   "k": "No: other causes too",
+   "h": "Not every time",
+   "t": "Of 16 El Niño years since 1950, only 7 had below-normal monsoon rain in India.",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-1"
+     "PIB on El Niño, 5 August 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294735"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Not always: 1997-98",
-   "t": "India got normal rain, as the Indian Ocean Dipole balanced it.",
+   "k": "No: other causes too",
+   "h": "Indian Ocean Dipole",
+   "t": "A warm western Indian Ocean saved the 1997 monsoon in a strong El Niño year (standard text).",
    "s": [
     [
-     "Drishti IAS: Super El Niño, 2026-27",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/super-el-nino-2026-27-and-the-tamil-nadu-anomaly"
+     "PIB on El Niño, 5 August 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294735"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Two faces: 2015",
-   "t": "Drought inside India, and floods in Chennai.",
+   "k": "No: other causes too",
+   "h": "Global warming",
+   "t": "Days with over 150 mm rain rose by about 75% from 1950 to 2015.",
    "s": [
     [
-     "Drishti IAS: Super El Niño, 2026-27",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/super-el-nino-2026-27-and-the-tamil-nadu-anomaly"
+     "PIB on climate change over India, 2023",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1945036"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Other causes",
-   "t": "Global warming, the Indian Ocean Dipole, the Madden-Julian wave, the jet stream and volcanoes.",
+   "k": "My stand",
+   "h": "Balanced",
+   "t": "El Niño raises the chance of odd weather. It is not the only cause (our reading).",
    "s": [
     [
-     "Drishti IAS: Super El Niño, 2026-27",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/super-el-nino-2026-27-and-the-tamil-nadu-anomaly"
-    ],
-    [
-     "Drishti IAS: Jet streams",
-     "https://www.drishtiias.com/to-the-points/paper1/jet-streams"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Verdict",
-   "t": "It explains many events, but not most of them. (our reading)",
-   "s": [
-    [
-     "Drishti IAS: Super El Niño, 2026-27",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/super-el-nino-2026-27-and-the-tamil-nadu-anomaly"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Forecast with all signals",
-   "t": "Tell farmers the joint effect of El Niño and the Indian Ocean Dipole by district (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Super El Niño, 2026-27",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/super-el-nino-2026-27-and-the-tamil-nadu-anomaly"
+     "PIB on El Niño, 5 August 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294735"
     ]
    ]
   }
  ],
  "cse-mains-2014-gs1-19": [
   {
-   "k": "data",
-   "h": "Warm deep water",
-   "t": "These seas stay above 27°C for months and give plenty of vapour.",
+   "k": "Conditions needed",
+   "h": "Warm sea",
+   "t": "Above 27°C over a large area.",
    "s": [
     [
      "NCERT Class 11, Physical Geography",
-     "https://www.drishtiias.com/images/pdf/Fundamental%20of%20Physical%20Geography%20(Class%20XI)%202.pdf"
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Right latitude",
-   "t": "Between about 5° and 20°, the earth’s spin turns the wind. At the equator it cannot. (standard text)",
+   "k": "Conditions needed",
+   "h": "Spin",
+   "t": "Coriolis force must be strong enough, so none form right at the equator.",
    "s": [
     [
      "NCERT Class 11, Physical Geography",
-     "https://www.drishtiias.com/images/pdf/Fundamental%20of%20Physical%20Geography%20(Class%20XI)%202.pdf"
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Calm upper air",
-   "t": "Little change of wind with height, so the storm can stand upright.",
+   "k": "Conditions needed",
+   "h": "Winds",
+   "t": "Little change of wind with height, a weak low already present, and outflow above.",
    "s": [
     [
      "NCERT Class 11, Physical Geography",
-     "https://www.drishtiias.com/images/pdf/Fundamental%20of%20Physical%20Geography%20(Class%20XI)%202.pdf"
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "A seed to grow from",
-   "t": "Weak lows arrive here with the trade winds, and storms from the Pacific cross into the Bay of Bengal (last part is standard text).",
+   "k": "Why these seas",
+   "h": "South China Sea",
+   "t": "Storms grow over the long warm stretch of the western Pacific.",
    "s": [
     [
      "NCERT Class 11, Physical Geography",
-     "https://www.drishtiias.com/images/pdf/Fundamental%20of%20Physical%20Geography%20(Class%20XI)%202.pdf"
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Shape",
-   "t": "Half-closed warm basins on the western side of oceans, where warm currents gather (standard text).",
+   "k": "Why these seas",
+   "h": "Bay of Bengal",
+   "t": "Closed and warm, with a fresh top layer from rivers that stays warm (standard text).",
    "s": [
     [
      "NCERT Class 11, Physical Geography",
-     "https://www.drishtiias.com/images/pdf/Fundamental%20of%20Physical%20Geography%20(Class%20XI)%202.pdf"
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Bay of Bengal, more than the Arabian Sea",
-   "t": "River water makes a light warm top layer, and the sea is warmer. (standard text)",
+   "k": "Why these seas",
+   "h": "Gulf of Mexico",
+   "t": "Shallow and warm, fed by Caribbean water (standard text).",
    "s": [
     [
-     "Drishti IAS: Twenty years after the tsunami",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/20-years-of-indian-ocean-tsunami-2004"
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Different names",
-   "t": "Typhoon in the China Sea, hurricane in the Atlantic, willy-willy in Western Australia.",
+   "k": "Limits of the statement",
+   "h": "Also elsewhere",
+   "t": "They hit Madagascar, Australia and the Arabian Sea too.",
    "s": [
     [
      "NCERT Class 11, Physical Geography",
-     "https://www.drishtiias.com/images/pdf/Fundamental%20of%20Physical%20Geography%20(Class%20XI)%202.pdf"
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "“Largely”, not only",
-   "t": "Cyclones also come to the Arabian Sea, Australia and Madagascar.",
+   "k": "Limits of the statement",
+   "h": "Change",
+   "t": "Severe storms after the monsoon in the Arabian Sea rose from 1998 to 2018.",
    "s": [
     [
-     "Drishti IAS: Advancing disaster resilience",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/advancing-disaster-resilience-in-india"
+     "PIB on climate change over India, 2023",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1945036"
     ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Changing now",
-   "t": "As seas warm, storms may form in new areas.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2024 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/gs-paper-1-2024"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2014-gs1-21": [
   {
-   "k": "data",
-   "h": "What tea needs",
-   "t": "150 to 250 cm of rain, mild heat and slopes that drain well.",
+   "k": "What tea needs",
+   "h": "Climate",
+   "t": "Heavy, well-spread rain, no long frost, warm and moist air (standard text).",
    "s": [
     [
-     "GKToday: Tea gardens in the Himalaya",
-     "https://www.gktoday.in/upsc-questions/whereas-the-british-planters-had-developed-tea-gar"
+     "NCERT Class 12, India: People and Economy",
+     "https://ncert.nic.in/textbook.php?legy2=0-8"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Why the east worked",
-   "t": "Assam and Darjeeling have the right mix of rain, heat and slope.",
+   "k": "What tea needs",
+   "h": "Land",
+   "t": "Slopes that drain well, with deep acidic soil.",
    "s": [
     [
-     "GKToday: Tea gardens in the Himalaya",
-     "https://www.gktoday.in/upsc-questions/whereas-the-british-planters-had-developed-tea-gar"
+     "NCERT Class 12, India: People and Economy",
+     "https://ncert.nic.in/textbook.php?legy2=0-8"
+    ],
+    [
+     "NCERT Class 12, Human Geography",
+     "https://ncert.nic.in/textbook.php?legy1=0-8"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Why the west did not: less rain",
-   "t": "Rain falls as one goes west. Kangra was also too cold, and Dehradun too dry.",
+   "k": "Why it failed further west",
+   "h": "Less rain, colder winters",
+   "t": "West of Darjeeling, dry months are long and frost is common (standard text).",
    "s": [
     [
-     "GKToday: Tea gardens in the Himalaya",
-     "https://www.gktoday.in/upsc-questions/whereas-the-british-planters-had-developed-tea-gar"
+     "NCERT Class 11, India: Physical Environment",
+     "https://ncert.nic.in/textbook.php?kegy1=0-6"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "A promising start: Kangra",
-   "t": "The first estate opened in 1852, and its tea won praise in Europe.",
+   "k": "Why it failed further west",
+   "h": "Kangra and the 1905 earthquake",
+   "t": "Its tea won a gold medal in London in 1886. The earthquake killed planters, and most Europeans left.",
    "s": [
     [
-     "GKToday: Tea gardens in the Himalaya",
-     "https://www.gktoday.in/upsc-questions/whereas-the-british-planters-had-developed-tea-gar"
+     "The Tribune on Kangra tea",
+     "https://www.tribuneindia.com/news/himachal/brewing-woes-kangra-tea-industry-faces-uncertainty"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Then the 1905 earthquake",
-   "t": "It ruined the gardens. British planters sold them and left.",
+   "k": "Why it failed further west",
+   "h": "Workers and transport",
+   "t": "Assam and Darjeeling had workers from Chotanagpur, and rail to Calcutta port (standard text).",
    "s": [
     [
-     "GKToday: Tea gardens in the Himalaya",
-     "https://www.gktoday.in/upsc-questions/whereas-the-british-planters-had-developed-tea-gar"
+     "NCERT Class 12, India: People and Economy",
+     "https://ncert.nic.in/textbook.php?legy2=0-8"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "After that",
-   "t": "Local buyers lacked the training to run them.",
+   "k": "Why it failed further west",
+   "h": "Market",
+   "t": "Kangra lost its Afghan buyers after the wars of 1965 and 1971.",
    "s": [
     [
-     "GKToday: Tea gardens in the Himalaya",
-     "https://www.gktoday.in/upsc-questions/whereas-the-british-planters-had-developed-tea-gar"
+     "The Tribune on Kangra tea",
+     "https://www.tribuneindia.com/news/himachal/brewing-woes-kangra-tea-industry-faces-uncertainty"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Labour and transport",
-   "t": "Calcutta port and migrant workers served the eastern gardens (standard text).",
+   "k": "Now",
+   "h": "Still small",
+   "t": "Kangra makes about 9 to 10 lakh kg a year, down from 17 to 18 lakh.",
    "s": [
     [
-     "GKToday: Tea gardens in the Himalaya",
-     "https://www.gktoday.in/upsc-questions/whereas-the-british-planters-had-developed-tea-gar"
+     "The Tribune on Kangra tea",
+     "https://www.tribuneindia.com/news/himachal/brewing-woes-kangra-tea-industry-faces-uncertainty"
     ]
    ],
    "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Not a full failure",
-   "t": "Kangra tea is still grown and has a GI tag (standard text).",
-   "s": [
-    [
-     "GKToday: Tea gardens in the Himalaya",
-     "https://www.gktoday.in/upsc-questions/whereas-the-british-planters-had-developed-tea-gar"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Small, special tea",
-   "t": "Help Kangra’s small growers sell organic tea with tea tourism (our suggestion).",
-   "s": [
-    [
-     "GKToday: Tea gardens in the Himalaya",
-     "https://www.gktoday.in/upsc-questions/whereas-the-british-planters-had-developed-tea-gar"
-    ]
-   ]
   }
  ],
  "cse-mains-2014-gs1-23": [
   {
-   "k": "data",
-   "h": "Then",
-   "t": "World output was 189 million tonnes in 1950, mostly from the USA, Europe and the Soviet Union (last part is standard text).",
+   "k": "First pattern",
+   "h": "Near coal and ore",
+   "t": "Ruhr, Pittsburgh and the Midlands, because these materials are heavy and lose weight.",
    "s": [
     [
-     "World Steel in Figures, 2026",
+     "NCERT Class 12, Human Geography",
+     "https://ncert.nic.in/textbook.php?legy1=0-8"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Change",
+   "h": "To Asia",
+   "t": "China made 960.8 million tonnes in 2025, over half of the world. India is second with 164.9.",
+   "s": [
+    [
+     "World Steel in Figures 2026",
      "https://worldsteel.org/data/world-steel-in-figures/world-steel-in-figures-2026/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Now",
-   "t": "1,849 million tonnes in 2025. China made 961, or about 52%.",
+   "k": "Change",
+   "h": "To the coast",
+   "t": "Japan and Korea had no ore. They built plants at ports for imported ore and coal (standard text).",
    "s": [
     [
-     "World Steel in Figures, 2026",
+     "World Steel in Figures 2026",
      "https://worldsteel.org/data/world-steel-in-figures/world-steel-in-figures-2026/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "India rose",
-   "t": "Second, with 165 million tonnes. The USA made 82 and Japan 81.",
+   "k": "Change",
+   "h": "To scrap",
+   "t": "Electric furnaces near cities use scrap and need no coal (standard text).",
    "s": [
     [
-     "World Steel in Figures, 2026",
+     "Ministry of Steel, Annual Report 2023-24",
+     "https://steel.gov.in/sites/default/files/2025-04/Annual%20Report%202023-24%20Final_0.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why",
+   "h": "Cost and demand",
+   "t": "Old mines ran out, wages rose in the West, and Asia built cities (standard text).",
+   "s": [
+    [
+     "World Steel in Figures 2026",
      "https://worldsteel.org/data/world-steel-in-figures/world-steel-in-figures-2026/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Cause: new markets",
-   "t": "Cities, railways and factories grew in Asia (our point).",
+   "k": "Why",
+   "h": "Rules",
+   "t": "Clean air laws raised the cost of old plants (standard text).",
    "s": [
     [
-     "World Steel in Figures, 2026",
+     "World Steel in Figures 2026",
      "https://worldsteel.org/data/world-steel-in-figures/world-steel-in-figures-2026/"
     ]
-   ],
-   "top": 1
+   ]
   },
   {
-   "k": "data",
-   "h": "Cause: from coalfield to coast",
-   "t": "Large ships bring ore and coal, so plants moved to ports.",
+   "k": "India",
+   "h": "From Chotanagpur to ports",
+   "t": "Bhilai, Bokaro and Rourkela first. Later Visakhapatnam and Vijayanagar.",
    "s": [
     [
-     "Drishti IAS: Location of steel plants",
-     "https://www.drishtiias.com/be-mains-ready-daily-answer-writing-practice-question/papers/2019/be-mains-ready-factors-affect-the-location-of-iron-and-steel-industries-in-india-change-in-the-location-since-early-19th-century/print"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Cause: scrap and electricity",
-   "t": "Small plants near cities use scrap.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2020 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2020/gs-paper-1"
+     "Ministry of Steel, Annual Report 2023-24",
+     "https://steel.gov.in/sites/default/files/2025-04/Annual%20Report%202023-24%20Final_0.pdf"
     ]
    ],
    "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Decline: Pittsburgh",
-   "t": "The old US centre lost ground to the south, where labour was cheap.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2020 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2020/gs-paper-1"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Cause: clean air rules and old plants",
-   "t": "These raised costs in the West (our point).",
-   "s": [
-    [
-     "Drishti IAS: Mains 2020 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2020/gs-paper-1"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Next change",
-   "t": "A carbon tax in the EU may push steel to places with clean power.",
-   "s": [
-    [
-     "Drishti IAS: Trade barriers and FTAs",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/navigating-global-trade-barriers-through-ftas"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Use India’s chance",
-   "t": "Build new plants ready for hydrogen, so that exports survive carbon taxes (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Trade barriers and FTAs",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/navigating-global-trade-barriers-through-ftas"
-    ]
-   ]
   }
  ],
  "cse-mains-2014-gs1-17": [

@@ -4483,52 +4483,79 @@
  ],
  "cse-mains-2011-gs1-07c": [
   {
-   "k": "data",
+   "k": "Composition",
    "h": "Head",
-   "t": "The Union Home Secretary.",
+   "t": "The Union Home Secretary is the chairperson (Section 8).",
    "s": [
     [
-     "Drishti IAS: Making India disaster resilient",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/making-india-disaster-resilient"
+     "Disaster Management Act, 2005",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2024/Disaster_Management_Act_2005.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Composition",
    "h": "Members",
-   "t": "Secretaries of key ministries and the Chief of Integrated Defence Staff (second part is standard text).",
+   "t": "Secretaries of listed ministries, such as agriculture, defence, health, power and water, and the Chief of Integrated Defence Staff.",
    "s": [
     [
-     "Drishti IAS: Making India disaster resilient",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/making-india-disaster-resilient"
+     "Disaster Management Act, 2005",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2024/Disaster_Management_Act_2005.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Work",
-   "t": "It helps NDMA, coordinates the response and checks that plans are followed.",
+   "k": "Functions",
+   "h": "Helps the NDMA",
+   "t": "It carries out the Authority’s policies and plans (Section 10).",
    "s": [
     [
-     "Drishti IAS: Making India disaster resilient",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/making-india-disaster-resilient"
+     "Disaster Management Act, 2005",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2024/Disaster_Management_Act_2005.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Change in 2025",
-   "t": "NDMA now makes the national plan itself. Earlier this committee did.",
+   "k": "Functions",
+   "h": "National Plan",
+   "t": "It prepared the plan under the 2005 law. The amendment of 2025 gives this work to the NDMA itself.",
    "s": [
     [
-     "Drishti IAS: Disaster law change, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-crisis-management-committee"
+     "Disaster Management Act, 2005",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2024/Disaster_Management_Act_2005.pdf"
+    ],
+    [
+     "PRS on the 2024 amendment Bill",
+     "https://prsindia.org/billtrack/the-disaster-management-amendment-bill-2024"
     ]
    ],
    "top": 1
+  },
+  {
+   "k": "Functions",
+   "h": "In a disaster",
+   "t": "It coordinates the response and can direct ministries and States.",
+   "s": [
+    [
+     "Disaster Management Act, 2005",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2024/Disaster_Management_Act_2005.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Note",
+   "h": "Common mistake",
+   "t": "The Prime Minister heads the NDMA, not this Committee.",
+   "s": [
+    [
+     "Disaster Management Act, 2005",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2024/Disaster_Management_Act_2005.pdf"
+    ]
+   ]
   }
  ],
  "cse-mains-2011-gs2-05f": [
@@ -5406,98 +5433,97 @@
  ],
  "cse-mains-2011-gs1-05a": [
   {
-   "k": "data",
-   "h": "Rain: uneven",
-   "t": "More floods and more droughts, with late and patchy monsoon rain.",
+   "k": "Rain",
+   "h": "More at once",
+   "t": "Days above 150 mm rose by about 75% from 1950 to 2015, so water runs off.",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-1"
+     "PIB on climate change over India, 2023",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1945036"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Snow and ice",
-   "t": "Himalayan glaciers thin by 46 cm a year. Gangotri’s snowmelt flow fell 10% in 40 years.",
+   "k": "Rain",
+   "h": "More drought",
+   "t": "Droughts came more often and covered more area from 1951 to 2015.",
    "s": [
     [
-     "Drishti IAS: Gangotri glacier",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/gangotri-glacier-retreat-signals-climate-peril"
+     "PIB on climate change over India, 2023",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1945036"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Groundwater",
-   "t": "Short, heavy rain runs off and refills less. Heat raises pumping (our point).",
+   "k": "Ice and rivers",
+   "h": "Glaciers",
+   "t": "They retreat 12.7 m a year in the Indus basin, 15.5 in the Ganga and 20.2 in the Brahmaputra.",
    "s": [
     [
-     "Drishti IAS: Mains 2025 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-3-2025"
+     "PIB on Himalayan glaciers, July 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2150828"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Coast",
-   "t": "A rising sea pushes salt into wells. At Minjur the salt line is about 15 km inland, mainly from pumping.",
+   "k": "Ice and rivers",
+   "h": "Later less water",
+   "t": "Flow rises first and then falls as ice is used up (standard text).",
    "s": [
     [
-     "Lok Sabha reply on seawater ingress, March 2022",
-     "https://eparlib.sansad.in/bitstream/123456789/982022/1/AU2540.pdf"
-    ],
-    [
-     "Drishti IAS: Mains 2025 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-3-2025"
+     "IPCC report on ocean and ice, 2019",
+     "https://www.ipcc.ch/srocc/chapter/summary-for-policymakers/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Glacial lakes",
-   "t": "Their area grew 10.81% from 2011 to 2024.",
+   "k": "Groundwater and coast",
+   "h": "Less recharge",
+   "t": "Water per person may fall from 1,486 cubic metres in 2021 to 1,367 in 2031.",
    "s": [
     [
-     "Drishti IAS: Gangotri glacier",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/gangotri-glacier-retreat-signals-climate-peril"
+     "PIB on water per person, February 2024",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2002726"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "case",
-   "h": "Two extremes",
-   "t": "The 2018 Kerala floods were followed by dry spells.",
+   "k": "Groundwater and coast",
+   "h": "Salt in wells",
+   "t": "The north Indian Ocean rose 3.3 mm a year from 1993 to 2017.",
    "s": [
     [
-     "Drishti IAS: Mains 2025 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-3-2025"
+     "PIB on climate change over India, 2023",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1945036"
     ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "National Water Mission",
-   "t": "Runs the “Catch the Rain” campaign.",
-   "s": [
-    [
-     "Drishti IAS: Water conservation drive, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-water-conservation-drive"
-    ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Plan dams for new rain",
-   "t": "Change dam rules every ten years using the latest rain data (our suggestion).",
+   "h": "Store the big showers",
+   "t": "Farm ponds and recharge wells sized for heavy rain days (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Water governance, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-shift-towards-sustainable-water-governance"
+     "PIB on watershed results, November 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2188357"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Watershed work",
+   "t": "It raised groundwater by 3 metres on average.",
+   "s": [
+    [
+     "PIB on watershed results, November 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2188357"
     ]
    ]
   }

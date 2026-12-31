@@ -7488,617 +7488,480 @@
  ],
  "cse-mains-2013-gs1-24": [
   {
-   "k": "data",
-   "h": "Why it is growing",
-   "t": "24 reactors gave 8,780 MW in 2026. The aim is 100 GW by 2047.",
+   "k": "India: uranium",
+   "h": "Amount",
+   "t": "4,33,800 tonnes of uranium oxide in 47 deposits.",
    "s": [
     [
-     "Drishti IAS: Nuclear energy, Oct 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reshaping-indias-nuclear-energy-sector"
+     "PIB on uranium, August 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2153552"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "India: uranium is low",
-   "t": "About 70,000 tonnes by an older official estimate.",
+   "k": "India: uranium",
+   "h": "Where",
+   "t": "Andhra Pradesh, Telangana, Jharkhand, Meghalaya, Rajasthan and Karnataka. Jaduguda was mined from 1967.",
    "s": [
     [
-     "Drishti IAS: India’s nuclear power programme",
-     "https://www.drishtiias.com/to-the-points/paper3/india-s-prospects-as-a-nuclear-power"
+     "PIB on uranium, August 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2153552"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "India: where",
-   "t": "Singhbhum belt in Jharkhand. Also Udaipur, Alwar and Jhunjhunu in Rajasthan, and Durg in Chhattisgarh.",
+   "k": "India: thorium",
+   "h": "Amount",
+   "t": "13.15 million tonnes of monazite, with about 10% thorium oxide.",
+   "s": [
+    [
+     "PIB on rare earths and monazite, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2147282"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "India: thorium",
+   "h": "Where",
+   "t": "Beach sands of Kerala, Tamil Nadu, Odisha and Andhra Pradesh.",
    "s": [
     [
      "NCERT Class 12, India: People and Economy",
-     "https://www.drishtiias.com/images/pdf/India%20People%20and%20Economy%20(Class%20XII).pdf"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "India: thorium is high",
-   "t": "About 3.6 lakh tonnes, in monazite sands of Kerala, Tamil Nadu and Odisha.",
-   "s": [
-    [
-     "Drishti IAS: India’s nuclear power programme",
-     "https://www.drishtiias.com/to-the-points/paper3/india-s-prospects-as-a-nuclear-power"
+     "https://ncert.nic.in/textbook.php?legy2=0-8"
     ],
     [
-     "NCERT Class 12, India: People and Economy",
-     "https://www.drishtiias.com/images/pdf/India%20People%20and%20Economy%20(Class%20XII).pdf"
-    ],
-    [
-     "Drishti IAS: Atomic minerals at sea, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/offshore-areas-atomic-minerals-operating-right-rules-2025"
+     "PIB on rare earths and monazite, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2147282"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "World: uranium",
-   "t": "Kazakhstan mines about 39% of the world’s uranium. Canada and Australia are also large suppliers. (last line is standard text)",
+   "k": "World",
+   "h": "Uranium",
+   "t": "Australia has the most. Kazakhstan mines the most, then Canada and Namibia (standard text).",
    "s": [
     [
-     "Drishti IAS: India’s Central Asia strategy",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/recalibrating-indias-central-asia-strategy"
+     "PIB on uranium, August 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2153552"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Three-stage plan",
-   "t": "Uranium first, plutonium in breeders next, and thorium last. This suits what India has.",
+   "k": "World",
+   "h": "Thorium",
+   "t": "India, Brazil, Australia and the USA (standard text).",
    "s": [
     [
-     "Drishti IAS: India’s nuclear power programme",
-     "https://www.drishtiias.com/to-the-points/paper3/india-s-prospects-as-a-nuclear-power"
-    ],
+     "PIB on the fast breeder reactor, April 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc202647842201.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "Using it",
+   "h": "Three stages",
+   "t": "The fast breeder at Kalpakkam started its chain reaction in April 2026. It opens the way to thorium.",
+   "s": [
     [
-     "Drishti IAS: Prototype Fast Breeder Reactor",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/prototype-fast-breeder-reactor-1"
+     "PIB on the fast breeder reactor, April 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc202647842201.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Offshore rules, 2025",
-   "t": "Allow search for uranium and thorium in the sea bed, only by government bodies and their nominees.",
+   "k": "Using it",
+   "h": "Target",
+   "t": "From 8.78 GW to 100 GW by 2047.",
    "s": [
     [
-     "Drishti IAS: Atomic minerals at sea, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/offshore-areas-atomic-minerals-operating-right-rules-2025"
+     "PIB on the Nuclear Energy Mission, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2198953"
     ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Local protest",
-   "t": "A survey for uranium in the Nallamala forest met strong opposition in 2019.",
-   "s": [
-    [
-     "Drishti IAS: Uranium in Nallamala",
-     "https://www.drishtiias.com/daily-news-analysis/uranium-mining-in-nallamala-forest"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Long contracts and a fuel store",
-   "t": "Buy from three or more countries and hold five years of fuel (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: India’s Central Asia strategy",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/recalibrating-indias-central-asia-strategy"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Speed up breeders",
-   "t": "Finish the Kalpakkam lessons before ordering more, since thorium waits on them (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Prototype Fast Breeder Reactor",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/prototype-fast-breeder-reactor-1"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2013-gs1-25": [
   {
-   "k": "report",
-   "h": "US Energy Information Administration, 2013",
-   "t": "India may recover 96 trillion cubic feet of shale gas and 3.8 billion barrels of shale oil.",
-   "s": [
-    [
-     "US EIA report on India’s shale, 2013",
-     "https://EIA.gov/analysis/studies/worldshalegas/pdf/India_Pakistan_2013.pdf"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
+   "k": "Availability",
    "h": "Where",
-   "t": "Krishna-Godavari (57), Cambay (30), Cauvery (5) and Damodar (5) trillion cubic feet.",
+   "t": "Cambay, Krishna-Godavari, Cauvery, Damodar, Ganga and Assam-Arakan basins (standard text).",
    "s": [
     [
-     "US EIA report on India’s shale, 2013",
-     "https://EIA.gov/analysis/studies/worldshalegas/pdf/India_Pakistan_2013.pdf"
+     "PIB on shale gas, December 2018",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1556200"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "A caution",
-   "t": "These are technical estimates. They do not say it will pay, and the data is thin.",
+   "k": "Availability",
+   "h": "Doubt",
+   "t": "Estimates come from few wells and differ widely (standard text).",
    "s": [
     [
-     "US EIA report on India’s shale, 2013",
-     "https://EIA.gov/analysis/studies/worldshalegas/pdf/India_Pakistan_2013.pdf"
+     "PIB on shale gas, December 2018",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1556200"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Issue: water",
-   "t": "One well needs millions of litres. Cambay and Cauvery are already short of water.",
+   "k": "What was done",
+   "h": "Policy",
+   "t": "State companies were allowed in October 2013, and all blocks from 2018.",
    "s": [
     [
-     "Anantam IAS: Shale oil and gas",
-     "https://anantamias.com/mains-qa/it-is-said-that-india-has-37971/"
+     "PIB on shale gas, December 2018",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1556200"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Issue: land",
-   "t": "Dense population and small plots make large drilling pads hard.",
+   "k": "What was done",
+   "h": "Result",
+   "t": "ONGC drilled 23 wells and Oil India 4. There was no commercial output by the end of 2018.",
    "s": [
     [
-     "Anantam IAS: Shale oil and gas",
-     "https://anantamias.com/mains-qa/it-is-said-that-india-has-37971/"
+     "PIB on shale gas, December 2018",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1556200"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Issue: rock and tools",
-   "t": "Broken-up basins, and few drilling firms and pipelines.",
+   "k": "Issues",
+   "h": "Water",
+   "t": "Breaking rock needs large amounts of water in dry, farmed basins (standard text).",
    "s": [
     [
-     "US EIA report on India’s shale, 2013",
-     "https://EIA.gov/analysis/studies/worldshalegas/pdf/India_Pakistan_2013.pdf"
-    ],
-    [
-     "Anantam IAS: Shale oil and gas",
-     "https://anantamias.com/mains-qa/it-is-said-that-india-has-37971/"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Issue: environment",
-   "t": "Chemicals can reach groundwater, and methane can leak.",
-   "s": [
-    [
-     "Anantam IAS: Shale oil and gas",
-     "https://anantamias.com/mains-qa/it-is-said-that-india-has-37971/"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "Policy moves",
-   "t": "The 2013 policy gave shale to public oil firms. HELP (2016) allows one licence for all oil and gas.",
-   "s": [
-    [
-     "Anantam IAS: Shale oil and gas",
-     "https://anantamias.com/mains-qa/it-is-said-that-india-has-37971/"
+     "PIB on shale gas, December 2018",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1556200"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Why the US differs",
-   "t": "There, landowners own what lies below, and pipelines and water are at hand.",
+   "k": "Issues",
+   "h": "Groundwater",
+   "t": "Chemicals can leak into wells (standard text).",
    "s": [
     [
-     "US EIA report on India’s shale, 2013",
-     "https://EIA.gov/analysis/studies/worldshalegas/pdf/India_Pakistan_2013.pdf"
+     "PIB on shale gas, December 2018",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1556200"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Issues",
+   "h": "Land and rocks",
+   "t": "Many wells on small farms, and clay-rich rock that breaks poorly (standard text).",
+   "s": [
+    [
+     "PIB on shale gas, December 2018",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1556200"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Few careful pilots",
-   "t": "Test ten wells in Cambay with recycled water and public results (our suggestion).",
+   "h": "Test first",
+   "t": "One full pilot in Cambay with public water testing before any larger plan (our suggestion).",
    "s": [
     [
-     "Anantam IAS: Shale oil and gas",
-     "https://anantamias.com/mains-qa/it-is-said-that-india-has-37971/"
+     "PIB on shale gas, December 2018",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1556200"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Groundwater rule first",
-   "t": "Fix a safe distance from aquifers and check wells before and after drilling (our suggestion).",
-   "s": [
-    [
-     "Anantam IAS: Shale oil and gas",
-     "https://anantamias.com/mains-qa/it-is-said-that-india-has-37971/"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2013-gs1-20": [
   {
-   "k": "data",
-   "h": "(a) Dark hard surfaces",
-   "t": "Concrete, tar and dark roofs store the sun’s heat and release it at night.",
+   "k": "Heat islands: causes",
+   "h": "Hard surfaces",
+   "t": "Concrete and tar store heat in the day and give it out at night (standard text).",
    "s": [
     [
-     "Anantam IAS: Heat islands and inversion",
-     "https://anantamias.com/?p=37966"
+     "PIB on urban heat, July 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2286772&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "(a) Few trees and ponds",
-   "t": "No cooling from water in leaves and wetlands.",
+   "k": "Heat islands: causes",
+   "h": "Fewer trees and ponds",
+   "t": "Less cooling by evaporation. Tall buildings also block wind (standard text).",
    "s": [
     [
-     "Anantam IAS: Heat islands and inversion",
-     "https://anantamias.com/?p=37966"
+     "PIB on urban heat, July 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2286772&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "(a) Waste heat and tall blocks",
-   "t": "Cars, factories and air conditioners give heat. Narrow streets between tall buildings trap it.",
+   "k": "Heat islands: causes",
+   "h": "Waste heat",
+   "t": "From vehicles, factories and air conditioners (standard text).",
    "s": [
     [
-     "Anantam IAS: Heat islands and inversion",
-     "https://anantamias.com/?p=37966"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "practice",
-   "h": "(a) Cooling from one plant: Dubai",
-   "t": "Chilled water sent through pipes saves 30 to 50% energy over separate air conditioners.",
-   "s": [
-    [
-     "Drishti IAS: Urban heat island",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/urban-heat-island-effect"
+     "PIB on urban heat, July 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2286772&reg=48&lang=2"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "(b) Meaning",
-   "t": "Air gets warmer with height, in place of cooler. Common on long, clear and calm winter nights.",
+   "k": "Heat islands: causes",
+   "h": "Delhi",
+   "t": "Its climate study projects summer highs up by 1.5 to 2.1°C by mid-century.",
+   "s": [
+    [
+     "PIB on urban heat, July 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2286772&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Inversion: how it forms",
+   "h": "Best conditions",
+   "t": "Long winter night, clear sky and still air. The ground cools faster than the air above.",
    "s": [
     [
      "NCERT Class 11, Physical Geography",
-     "https://www.drishtiias.com/images/pdf/Fundamental%20of%20Physical%20Geography%20(Class%20XI)%202.pdf"
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "(b) In hills",
-   "t": "Cold heavy air slides down to the valley floor.",
+   "k": "Inversion: how it forms",
+   "h": "In valleys",
+   "t": "Cold heavy air flows down the slope and collects at the bottom. This is air drainage.",
    "s": [
     [
      "NCERT Class 11, Physical Geography",
-     "https://www.drishtiias.com/images/pdf/Fundamental%20of%20Physical%20Geography%20(Class%20XI)%202.pdf"
-    ],
-    [
-     "Anantam IAS: Heat islands and inversion",
-     "https://anantamias.com/?p=37966"
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "(b) Weather",
-   "t": "No rising air, so fog, frost and little rain.",
+   "k": "Effects of inversion",
+   "h": "Fog and smoke",
+   "t": "Smoke stays below the warm layer, as in Delhi winters.",
    "s": [
     [
-     "Anantam IAS: Heat islands and inversion",
-     "https://anantamias.com/?p=37966"
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "(b) People: smog",
-   "t": "The London smog of 1952. Delhi’s air quality index reached 409 in winter 2024.",
+   "k": "Effects of inversion",
+   "h": "Farming",
+   "t": "Frost harms crops on the valley floor, so apple orchards and homes are placed on slopes (standard text).",
    "s": [
     [
-     "Drishti IAS: Inversion and air pollution",
-     "https://www.drishtiias.com/sambhav-daily-answer-writing-practice/papers/sambhav-2025/does-temperature-inversion-affect-air-pollution-levels/print"
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "(b) People: homes and orchards on slopes",
-   "t": "Himachal’s orchards avoid the cold valley floor.",
-   "s": [
-    [
-     "Anantam IAS: Heat islands and inversion",
-     "https://anantamias.com/?p=37966"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "(a) Cool roofs in poor areas first",
-   "t": "Paint tin and concrete roofs white before each summer (our suggestion).",
-   "s": [
-    [
-     "Anantam IAS: Heat islands and inversion",
-     "https://anantamias.com/?p=37966"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2013-gs1-21": [
   {
-   "k": "data",
+   "k": "Why this belt",
    "h": "Sinking air",
-   "t": "At 20° to 30° air sinks, warms and dries. This is the belt of high pressure.",
+   "t": "Air that rose at the equator sinks near 30°, so clouds do not form.",
    "s": [
     [
-     "Drishti IAS: Deserts on western coasts",
-     "https://www.drishtiias.com/sambhav-daily-answer-writing-practice/papers/sambhav-2025/deserts-are-often-located-on-the-western-coasts-of-continents-due-to-the-combined-effects-of-ocean-currents"
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Dry winds",
-   "t": "Trade winds blow from the east. By the time they reach the west side, their rain is gone.",
+   "k": "Why this belt",
+   "h": "Why the west",
+   "t": "Trade winds blow from the east and have lost their rain by the time they reach the west.",
    "s": [
     [
-     "Drishti IAS: Deserts on western coasts",
-     "https://www.drishtiias.com/sambhav-daily-answer-writing-practice/papers/sambhav-2025/deserts-are-often-located-on-the-western-coasts-of-continents-due-to-the-combined-effects-of-ocean-currents"
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Why this belt",
    "h": "Cold currents",
-   "t": "The Canary and California currents cool the coast air. It gives fog, not rain. (standard text)",
+   "t": "Canary and California currents cool the air, so it holds little moisture (standard text).",
    "s": [
     [
-     "Drishti IAS: Deserts on western coasts",
-     "https://www.drishtiias.com/sambhav-daily-answer-writing-practice/papers/sambhav-2025/deserts-are-often-located-on-the-western-coasts-of-continents-due-to-the-combined-effects-of-ocean-currents"
-    ],
-    [
-     "Drishti IAS: Mains 2019 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-1"
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Clear skies",
-   "t": "No clouds, so great heat and fast loss of water.",
+   "k": "Why this belt",
+   "h": "Mountains",
+   "t": "Atlas and Sierra Nevada keep out sea air in places (standard text).",
    "s": [
     [
-     "Drishti IAS: Deserts on western coasts",
-     "https://www.drishtiias.com/sambhav-daily-answer-writing-practice/papers/sambhav-2025/deserts-are-often-located-on-the-western-coasts-of-continents-due-to-the-combined-effects-of-ocean-currents"
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
+    ]
+   ]
+  },
+  {
+   "k": "Mark on a map",
+   "h": "Cases",
+   "t": "Sahara, Arabian, Sonoran and Mojave, with the current beside each (our suggestion).",
+   "s": [
+    [
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Examples",
-   "t": "Sahara, Arabian, Sonoran (USA and Mexico) and Thar (standard text).",
+   "k": "Exceptions",
+   "h": "Gobi",
+   "t": "It is outside the belt. It is dry because it is far from the sea and behind Tibet (standard text).",
    "s": [
     [
-     "Drishti IAS: Deserts on western coasts",
-     "https://www.drishtiias.com/sambhav-daily-answer-writing-practice/papers/sambhav-2025/deserts-are-often-located-on-the-western-coasts-of-continents-due-to-the-combined-effects-of-ocean-currents"
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Thar is different",
-   "t": "The Aravallis lie along the wind, so they do not stop it to give rain. (standard text)",
+   "k": "Exceptions",
+   "h": "Thar",
+   "t": "The Aravalis lie along the wind, so there is no lift and little rain.",
    "s": [
     [
      "NCERT Class 11, India: Physical Environment",
-     "https://www.drishtiias.com/images/pdf/India%20Physical%20Environment%20(Class%20XI)%202.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Same rule in the south",
-   "t": "Atacama, Namib and the Australian desert (last two are standard text).",
-   "s": [
-    [
-     "Drishti IAS: Mains 2019 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-1"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Exception",
-   "t": "South Asia and south China lie in the same belt but get the monsoon (our point).",
-   "s": [
-    [
-     "Drishti IAS: Monsoon",
-     "https://www.drishtiias.com/to-the-points/paper1/monsoon-2"
+     "https://ncert.nic.in/textbook.php?kegy1=0-6"
     ]
    ]
   }
  ],
  "cse-mains-2013-gs1-23": [
   {
-   "k": "data",
-   "h": "(a) Yes: better cane",
-   "t": "Cooler, frost-free weather gives more sugar in the cane.",
-   "s": [
-    [
-     "Anantam IAS: Sugar mills and cotton textiles",
-     "https://anantamias.com/mains-qa/a-do-you-agree-that-there-37969/"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "(a) Yes: longer season",
-   "t": "Mills run about 8 months, against 4 in the north.",
-   "s": [
-    [
-     "Anantam IAS: Sugar mills and cotton textiles",
-     "https://anantamias.com/mains-qa/a-do-you-agree-that-there-37969/"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "(a) Yes: cooperatives",
-   "t": "Maharashtra’s farmers own mills, and the model moved south.",
-   "s": [
-    [
-     "Anantam IAS: Sugar mills and cotton textiles",
-     "https://anantamias.com/mains-qa/a-do-you-agree-that-there-37969/"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "(a) But the north still matters",
-   "t": "Uttar Pradesh grows about two-fifths of India’s cane.",
+   "k": "Sugar mills moving south",
+   "h": "Better crop",
+   "t": "Yield is high in Tamil Nadu, Karnataka and Andhra Pradesh, and low in the north.",
    "s": [
     [
      "NCERT Class 12, India: People and Economy",
-     "https://www.drishtiias.com/images/pdf/India%20People%20and%20Economy%20(Class%20XII).pdf"
+     "https://ncert.nic.in/textbook.php?legy2=0-8"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "(a) Limit: water",
-   "t": "Cane in dry areas drains rivers and wells.",
+   "k": "Sugar mills moving south",
+   "h": "Climate",
+   "t": "No frost, and moist sea air. The crushing season is longer (standard text).",
    "s": [
     [
-     "Anantam IAS: Sugar mills and cotton textiles",
-     "https://anantamias.com/mains-qa/a-do-you-agree-that-there-37969/"
+     "NCERT Class 12, India: People and Economy",
+     "https://ncert.nic.in/textbook.php?legy2=0-8"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Sugar mills moving south",
+   "h": "Mills",
+   "t": "Newer and larger, many run by cooperatives in the west and south (standard text).",
+   "s": [
+    [
+     "PIB on the sugar industry, August 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc_9703_20260826_14031101.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Sugar mills moving south",
+   "h": "But UP still leads",
+   "t": "Uttar Pradesh is the largest cane grower, and Tamil Nadu’s crop fell from 177 to 134 lakh tonnes in recent years.",
+   "s": [
+    [
+     "NCERT Class 12, India: People and Economy",
+     "https://ncert.nic.in/textbook.php?legy2=0-8"
     ],
     [
-     "Drishti IAS: Mains 2019 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-1"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "(b) Cotton is light and pure",
-   "t": "It loses little weight, so mills need not be near farms.",
-   "s": [
-    [
-     "Anantam IAS: Sugar mills and cotton textiles",
-     "https://anantamias.com/mains-qa/a-do-you-agree-that-there-37969/"
+     "PIB, sugarcane area and output by State, 2025",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc20251212729601.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "(b) Power and buyers everywhere",
-   "t": "The electric grid and demand for cloth in every town.",
+   "k": "Why cotton cloth is made everywhere",
+   "h": "Pure raw material",
+   "t": "Cotton does not lose weight, so mills need not be near the fields.",
    "s": [
     [
-     "Anantam IAS: Sugar mills and cotton textiles",
-     "https://anantamias.com/mains-qa/a-do-you-agree-that-there-37969/"
+     "NCERT Class 12, Human Geography",
+     "https://ncert.nic.in/textbook.php?legy1=0-8"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "(b) Clusters",
-   "t": "Bhiwandi, Malegaon, Surat, Tiruppur and Ludhiana.",
+   "k": "Why cotton cloth is made everywhere",
+   "h": "Market and labour",
+   "t": "Cloth is needed everywhere, and looms run at home with little money (standard text).",
    "s": [
     [
-     "Anantam IAS: Sugar mills and cotton textiles",
-     "https://anantamias.com/mains-qa/a-do-you-agree-that-there-37969/"
+     "NCERT Class 12, Human Geography",
+     "https://ncert.nic.in/textbook.php?legy1=0-8"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "(b) Policy",
-   "t": "Tax and other gains for small power looms over large mills.",
+   "k": "Why cotton cloth is made everywhere",
+   "h": "Powerlooms",
+   "t": "They make about 58.4% of cloth, in towns such as Bhiwandi, Malegaon and Surat.",
    "s": [
     [
-     "Anantam IAS: Sugar mills and cotton textiles",
-     "https://anantamias.com/mains-qa/a-do-you-agree-that-there-37969/"
+     "PIB on powerlooms, April 2022",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1814211"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "way",
-   "h": "(a) Drip for every new mill area",
-   "t": "Tie a new licence to drip in its cane fields (our suggestion).",
+   "k": "Why cotton cloth is made everywhere",
+   "h": "History",
+   "t": "From Mumbai and Ahmedabad to Kanpur, Coimbatore and Kolkata (standard text).",
    "s": [
     [
-     "Anantam IAS: Sugar mills and cotton textiles",
-     "https://anantamias.com/mains-qa/a-do-you-agree-that-there-37969/"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "(b) Shared dye water plants",
-   "t": "One treatment plant for each cluster, as small units cannot pay alone (our suggestion).",
-   "s": [
-    [
-     "Anantam IAS: Sugar mills and cotton textiles",
-     "https://anantamias.com/mains-qa/a-do-you-agree-that-there-37969/"
+     "PIB on textiles in Budget 2026-27",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc202624778601.pdf"
     ]
    ]
   }
