@@ -1,61 +1,77 @@
 {
  "cse-mains-2012-gs1-02e": [
   {
-   "k": "data",
-   "h": "Unfair contracts",
-   "t": "The bill covered contracts with very high deposits, heavy penalties, refusal of early loan repayment, or ending a contract without good reason.",
+   "k": "Features",
+   "h": "Unfair contract",
+   "t": "A new ground of complaint: excess deposit, unequal penalty, refusal of early loan repayment, or ending a contract without reasonable cause.",
    "s": [
     [
-     "PRS: Consumer Protection (Amendment) Bill, 2011",
-     "https://prsindia.org/files/bills_acts/bills_parliament/2011/Bill_Summary-_Consumer_Protection_Act.pdf"
+     "PRS on the 2011 Bill",
+     "https://prsindia.org/billtrack/the-consumer-protection-amendment-bill-2011"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Unfair trade practice widened",
-   "t": "Refusing to take back goods or withdraw a service within 30 days would count as an unfair trade practice.",
+   "k": "Features",
+   "h": "Unfair trade practice",
+   "t": "It added refusal to take back goods within 30 days, and disclosure of a consumer’s personal information.",
    "s": [
     [
-     "PRS: Consumer Protection (Amendment) Bill, 2011",
-     "https://prsindia.org/files/bills_acts/bills_parliament/2011/Bill_Summary-_Consumer_Protection_Act.pdf"
+     "PRS on the 2011 Bill",
+     "https://prsindia.org/billtrack/the-consumer-protection-amendment-bill-2011"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Stronger enforcement",
-   "t": "Orders could be enforced like a court decree. The penalty for not obeying was Rs 500 or half the value of the order, whichever was higher.",
+   "k": "Features",
+   "h": "Easier complaints",
+   "t": "Complaints could be filed online, and forums could enforce orders like a civil court (standard text).",
    "s": [
     [
-     "PRS: Consumer Protection (Amendment) Bill, 2011",
-     "https://prsindia.org/files/bills_acts/bills_parliament/2011/Bill_Summary-_Consumer_Protection_Act.pdf"
+     "PRS on the 2011 Bill",
+     "https://prsindia.org/billtrack/the-consumer-protection-amendment-bill-2011"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Who sits on the bodies",
-   "t": "Minimum age and experience went up: 45 years and 20 years’ experience for State Commissions, 55 and 30 for the National Commission.",
+   "k": "What happened to it",
+   "h": "Lapsed, then reborn",
+   "t": "The Standing Committee reported in December 2012 and the Bill lapsed. The 2019 Act took up unfair contracts and e-filing.",
    "s": [
     [
-     "PRS: Consumer Protection (Amendment) Bill, 2011",
-     "https://prsindia.org/files/bills_acts/bills_parliament/2011/Bill_Summary-_Consumer_Protection_Act.pdf"
+     "PRS on the 2011 Bill",
+     "https://prsindia.org/billtrack/the-consumer-protection-amendment-bill-2011"
+    ],
+    [
+     "PRS on the Consumer Protection Bill, 2019",
+     "https://prsindia.org/billtrack/the-consumer-protection-bill-2019"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Time to admit a complaint",
-   "t": "The limit went up from 21 to 28 days.",
+   "k": "What happened to it",
+   "h": "What the 2019 law added",
+   "t": "A Central Authority that can order a recall, stop false advertisements and penalise endorsers.",
    "s": [
     [
-     "PRS: Consumer Protection (Amendment) Bill, 2011",
-     "https://prsindia.org/files/bills_acts/bills_parliament/2011/Bill_Summary-_Consumer_Protection_Act.pdf"
+     "PRS on the Consumer Protection Bill, 2019",
+     "https://prsindia.org/billtrack/the-consumer-protection-bill-2019"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Gap in the 2011 Bill",
+   "h": "No regulator",
+   "t": "It improved courts for consumers, but left no body to act on its own for a whole class of buyers (our reading).",
+   "s": [
+    [
+     "PRS on the Consumer Protection Bill, 2019",
+     "https://prsindia.org/billtrack/the-consumer-protection-bill-2019"
     ]
    ]
   }

@@ -1051,190 +1051,274 @@
  ],
  "cse-mains-2014-gs2-08": [
   {
-   "k": "data",
-   "h": "What was proposed",
-   "t": "In January 2014 the Cabinet cleared a five-member Rail Tariff Authority to advise on passenger and freight rates. Its orders would bind only after the Railways Act was amended.",
+   "k": "The money problem",
+   "h": "Passenger loss",
+   "t": "In 2014-15 passenger services lost about ₹33,000 crore, and freight earned about ₹44,500 crore.",
    "s": [
     [
-     "Business Standard: Rail Tariff Authority approved, 2014",
-     "https://www.business-standard.com/article/economy-policy/rail-tariff-authority-gets-nod-114012100051_1.html"
+     "PRS, State of Indian Railways, 2018",
+     "https://prsindia.org/files/policy/policy_analytical_reports/State%20of%20Indian%20Railways.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "What followed",
-   "t": "In April 2017 the government approved a Rail Development Authority, again to give expert advice on fares, competition and standards.",
+   "k": "The money problem",
+   "h": "Still large",
+   "t": "For every ₹100 of cost, the passenger pays ₹54. The subsidy was ₹56,993 crore in 2022-23.",
    "s": [
     [
-     "Drishti IAS: Rail Development Authority",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/railway-development-authority"
+     "PIB on railway finances, 2025",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2118003"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Size of the hidden subsidy",
-   "t": "Railways lost Rs 35,000 to 38,000 crore a year on passengers, paid for by freight. In 2019-20 it spent Rs 98.36 to earn Rs 100.",
+   "k": "The money problem",
+   "h": "Thin surplus",
+   "t": "The operating ratio is estimated at 98.4% in 2026-27.",
    "s": [
     [
-     "Drishti IAS: Rationalising railway fares",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rationalisation-of-railway-fares"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Lesson from power",
-   "t": "Regulators exist, yet distribution companies lost Rs 3.4 lakh crore between 2018-19 and 2023-24 because tariffs stayed below cost.",
-   "s": [
-    [
-     "PRS: Draft Electricity (Amendment) Bill, 2025",
-     "https://prsindia.org/billtrack/the-draft-electricity-amendment-bill-2025"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Who pays the cross-subsidy",
-   "t": "In many States industry pays more than the allowed 20% above average cost of power. The draft bill of 2025 ends this for industry and railways within five years.",
-   "s": [
-    [
-     "PRS: Draft Electricity (Amendment) Bill, 2025",
-     "https://prsindia.org/billtrack/the-draft-electricity-amendment-bill-2025"
+     "PRS, Railways demand for grants 2026-27",
+     "https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-Railways.pdf"
     ]
    ]
   },
   {
-   "k": "committee",
-   "h": "Standing Committee on Railways",
-   "t": "It asked for both freight and passenger fares to be made rational.",
+   "k": "Experience of the power sector",
+   "h": "What worked",
+   "t": "Regulators brought public hearings and tariff orders with reasons (standard text).",
    "s": [
     [
-     "Drishti IAS: Rationalising railway fares",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rationalisation-of-railway-fares"
+     "PRS brief on the Railways Bill, 2024",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2024/Legislative_Brief-Railways_(Amendment)_Bill_2024.pdf"
     ]
    ]
+  },
+  {
+   "k": "Experience of the power sector",
+   "h": "What did not",
+   "t": "Many States delayed tariff revision, and promised subsidies were paid late. Losses piled up with distribution companies (standard text).",
+   "s": [
+    [
+     "PRS brief on the Railways Bill, 2024",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2024/Legislative_Brief-Railways_(Amendment)_Bill_2024.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Experience of the power sector",
+   "h": "The rule on cross-subsidy",
+   "t": "The Electricity Act, 2003 asks regulators to reduce it slowly. The same rule in rail would raise fares and lower freight.",
+   "s": [
+    [
+     "PRS brief on the Railways Bill, 2024",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2024/Legislative_Brief-Railways_(Amendment)_Bill_2024.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Who would gain",
+   "h": "Consumers",
+   "t": "Clear standards and hearings, but higher fares on long routes. Industry gains from cheaper freight, as our freight rate is among the highest in the world.",
+   "s": [
+    [
+     "PRS, State of Indian Railways, 2018",
+     "https://prsindia.org/files/policy/policy_analytical_reports/State%20of%20Indian%20Railways.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Who would gain",
+   "h": "Indian Railways",
+   "t": "It gains only if the government pays for loss-making routes on time, as an open obligation.",
+   "s": [
+    [
+     "PRS, State of Indian Railways, 2018",
+     "https://prsindia.org/files/policy/policy_analytical_reports/State%20of%20Indian%20Railways.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Who would gain",
+   "h": "Private container operators",
+   "t": "They gain the most from a neutral referee, since the Railways is both their rival and the owner of the track (our reading).",
+   "s": [
+    [
+     "PRS brief on the Railways Bill, 2024",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2024/Legislative_Brief-Railways_(Amendment)_Bill_2024.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "What happened later",
+   "h": "Advisory only",
+   "t": "The Cabinet approved a Rail Development Authority in 2017, to give expert advice on tariff. It was not given power to fix fares.",
+   "s": [
+    [
+     "PRS brief on the Railways Bill, 2024",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2024/Legislative_Brief-Railways_(Amendment)_Bill_2024.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Committee recommendation",
+   "h": "Bibek Debroy Committee, 2015",
+   "t": "An independent regulator for tariffs, safety, track access and technical standards.",
+   "s": [
+    [
+     "PRS brief on the Railways Bill, 2024",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2024/Legislative_Brief-Railways_(Amendment)_Bill_2024.pdf"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
    "h": "Pay for social routes openly",
-   "t": "Give a yearly budget payment for each loss-making route the government wants, and not a hidden charge on freight.",
+   "t": "Show the cost of each loss-making service in the Union Budget (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Rationalising railway fares",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rationalisation-of-railway-fares"
+     "PRS, State of Indian Railways, 2018",
+     "https://prsindia.org/files/policy/policy_analytical_reports/State%20of%20Indian%20Railways.pdf"
     ]
-   ],
-   "top": 1
+   ]
   },
   {
    "k": "way",
-   "h": "Fair track charges",
-   "t": "Let the regulator fix access charges, so that private container operators and Railways pay on equal terms.",
+   "h": "Begin with freight and access",
+   "t": "Let the regulator first fix track access charges, and take up fares later (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Rail Development Authority",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/railway-development-authority"
+     "PRS brief on the Railways Bill, 2024",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2024/Legislative_Brief-Railways_(Amendment)_Bill_2024.pdf"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2014-gs2-09": [
   {
-   "k": "data",
-   "h": "Built to work with courts",
-   "t": "The NHRC can step into court cases on rights violations with the court’s permission. It can also approach the Supreme Court or High Courts for orders.",
+   "k": "What it has done",
+   "h": "Scale of work",
+   "t": "Over 32 years it handled more than 23 lakh cases, and recommended over ₹263 crore as relief in more than 8,000 cases.",
    "s": [
     [
-     "Drishti IAS: NHRC and its challenges",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/nhrc-and-associated-challenges"
+     "PIB, NHRC foundation day 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2179915&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "What it adds",
-   "t": "It flagged over 2,000 custodial deaths in 2022-23, pressed States on manual scavenging, and sent teams after the 2013 Muzaffarnagar riots.",
+   "k": "What it has done",
+   "h": "Acting on its own",
+   "t": "About 2,900 cases were taken up suo motu.",
    "s": [
     [
-     "Drishti IAS: NHRC, purpose and teeth",
-     "https://www.drishtiias.com/mains-marathon-daily-answer-writing-practice/papers/mains-marathon-2025/national-human-rights-commission-lack-purpose-teeth"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Needs others to act",
-   "t": "Its advice does not bind. It depends on courts, police, audit and legislatures to turn a finding into action.",
-   "s": [
-    [
-     "Drishti IAS: NHRC and its challenges",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/nhrc-and-associated-challenges"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Blocked where it matters",
-   "t": "In armed forces cases it can only ask the Centre for a report under Section 19.",
-   "s": [
-    [
-     "Drishti IAS: National Human Rights Commission, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-human-rights-commission-5"
+     "PIB, NHRC foundation day 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2179915&reg=48&lang=2"
     ]
    ]
   },
   {
-   "k": "report",
-   "h": "Independence questioned",
-   "t": "A global body of such institutions advised lowering its grade from A to B in 2025, over appointments and openness.",
+   "k": "How it complements the courts",
+   "h": "Before and beside",
+   "t": "It can visit jails, inquire without a petition, and join a case in court with permission (Section 12 of the 1993 Act).",
    "s": [
     [
-     "Drishti IAS: National Human Rights Commission, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-human-rights-commission-5"
+     "PIB, NHRC foundation day 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2179915&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Partner bodies",
-   "t": "Since 2019 the heads of the backward classes and child rights commissions and the disability commissioner sit as its deemed members.",
+   "k": "How it complements the courts",
+   "h": "Example",
+   "t": "In 2003 it moved the Supreme Court for a fresh trial in the Best Bakery case of Gujarat (standard text).",
    "s": [
     [
-     "PRS: Protection of Human Rights (Amendment) Bill, 2018",
-     "https://prsindia.org/files/bills_acts/bills_parliament/2018/Protection%20of%20human%20rights%20bill,%202018.pdf"
+     "PIB, NHRC foundation day 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2179915&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why it needs others",
+   "h": "Advice only",
+   "t": "It cannot punish or enforce. It depends on the government to act, or on a court to order (standard text).",
+   "s": [
+    [
+     "PIB, NHRC foundation day 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2179915&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why it needs others",
+   "h": "Armed forces",
+   "t": "It can only ask the Centre for a report (Section 19), so military courts and the Supreme Court must fill the gap (standard text).",
+   "s": [
+    [
+     "PIB, NHRC foundation day 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2179915&reg=48&lang=2"
     ]
    ]
   },
   {
-   "k": "way",
-   "h": "Table reports with replies",
-   "t": "Discuss its yearly report in Parliament together with the action-taken note, and send it to a Standing Committee.",
+   "k": "Why it needs others",
+   "h": "Borrowed investigators",
+   "t": "A world body said its police officers on deputation raise a “perceived or real conflict of interest”.",
    "s": [
     [
-     "Drishti IAS: National Human Rights Commission, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-human-rights-commission-5"
+     "Outlook on the NHRC and GANHRI, 2026",
+     "https://www.outlookindia.com/national/india-nhrc-withdraws-from-ganhri-2026-human-rights-commission-accreditation-a-status-b-status-downgrade-paris-principles"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Latest",
+   "h": "Out of the global alliance",
+   "t": "That body advised a fall from “A” to “B” status in March 2025. The NHRC left the alliance in November 2026.",
+   "s": [
+    [
+     "Outlook on the NHRC and GANHRI, 2026",
+     "https://www.outlookindia.com/national/india-nhrc-withdraws-from-ganhri-2026-human-rights-commission-accreditation-a-status-b-status-downgrade-paris-principles"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "District human rights courts",
-   "t": "Name and staff the special courts that the 1993 Act provides for, so that its findings reach trial.",
+   "h": "Reply to Parliament",
+   "t": "Table each recommendation that is refused, with reasons, within three months (our suggestion).",
    "s": [
     [
-     "Drishti IAS: National Human Rights Commission, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-human-rights-commission-5"
+     "PIB, NHRC foundation day 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2179915&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Own investigators",
+   "t": "Recruit a permanent team, in place of police on deputation.",
+   "s": [
+    [
+     "Outlook on the NHRC and GANHRI, 2026",
+     "https://www.outlookindia.com/national/india-nhrc-withdraws-from-ganhri-2026-human-rights-commission-accreditation-a-status-b-status-downgrade-paris-principles"
     ]
    ]
   }

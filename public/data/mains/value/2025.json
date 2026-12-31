@@ -1085,277 +1085,415 @@
  ],
  "cse-mains-2025-gs2-02": [
   {
-   "k": "judgement",
-   "h": "Madras Bar Association case, November 2025",
-   "t": "The Supreme Court struck down key parts of the 2021 Act: the minimum age of 50, the four-year tenure and the panel of two names per post. It said these gave the Union too much control over tribunals.",
+   "k": "Need",
+   "h": "Load on courts",
+   "t": "The CAT alone has settled 9.03 lakh service cases since 1985, which would have gone to High Courts.",
    "s": [
     [
-     "Drishti IAS: Supreme Court on the 2021 tribunal law",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/sc-struck-down-key-provisions-of-the-tribunal-reforms-act-2021"
+     "PIB on the CAT conference, September 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2168512&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Law now replaced",
-   "t": "The Tribunals Reforms Act, 2026 repealed the 2021 Act. It sets up a National Tribunals Commission for 16 tribunals, with a five-year term and one name per vacancy.",
+   "k": "Need",
+   "h": "Cheap and simple",
+   "t": "A fee of ₹50, no strict code of procedure, and members who know service rules.",
    "s": [
     [
-     "Drishti IAS: India’s new tribunal framework",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-new-tribunal-framework"
-    ],
-    [
-     "Drishti IAS: Tribunals Reforms Act, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/tribunals-reforms-act-2026"
+     "PIB on the CAT conference, September 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2168512&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "Swaran Singh Committee, 1976",
-   "t": "It recommended special tribunals to cut the backlog of service cases in High Courts. This led to Articles 323A and 323B through the 42nd Amendment.",
+   "k": "Compared with courts",
+   "h": "Weaker shield",
+   "t": "Judges are protected by the Constitution. Tribunal members depend on a Ministry for posts, pay and staff.",
    "s": [
     [
-     "Drishti IAS: Tribunals Reforms Act, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/tribunals-reforms-act-2026"
+     "Tribunal Reforms judgment, November 2025",
+     "https://api.sci.gov.in/supremecourt/2021/20410/20410_2021_1_1502_66136_Judgement_19-Nov-2025.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "L. Chandra Kumar, 1997",
-   "t": "Tribunals add to the High Courts and cannot replace them. Every tribunal order stays open to review by High Courts under Articles 226 and 227.",
+   "k": "Compared with courts",
+   "h": "Not the last word",
+   "t": "Orders go to the High Court (Chandra Kumar, 1997), so one more layer is added.",
    "s": [
     [
-     "Drishti IAS: India’s new tribunal framework",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-new-tribunal-framework"
+     "Tribunal Reforms judgment, November 2025",
+     "https://api.sci.gov.in/supremecourt/2021/20410/20410_2021_1_1502_66136_Judgement_19-Nov-2025.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Backlog moved into tribunals too",
-   "t": "Disputes worth Rs 6.7 lakh crore were stuck in the Income Tax Appellate Tribunal alone in 2024. A special forum is quick only when its posts are filled.",
+   "k": "Impact of the 2021 Act",
+   "h": "Bodies closed",
+   "t": "Appellate bodies on films, trade marks, copyright, patents, customs rulings and airports were ended. Work went to High Courts and civil courts.",
    "s": [
     [
-     "Drishti IAS: Supreme Court on the 2021 tribunal law",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/sc-struck-down-key-provisions-of-the-tribunal-reforms-act-2021"
+     "PRS on the Tribunals Reforms Bill, 2021",
+     "https://prsindia.org/billtrack/the-tribunals-reforms-bill-2021"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "committee",
-   "h": "Law Commission, 272nd Report",
-   "t": "It asked for one nodal agency under the Law Ministry to watch all tribunals, uniform service conditions, and benches in every place that has a High Court.",
+   "k": "Impact of the 2021 Act",
+   "h": "Gain and loss",
+   "t": "Fewer empty tribunals. But High Courts got technical cases without extra judges. Delhi made its own IP Division (standard text).",
    "s": [
     [
-     "PRS: Law Commission’s 272nd Report on tribunals",
-     "https://PRSINDIA.org/files/policy/policy_committee_reports/Law%20Commission%20Report%20Summary-%20Assessment%20of%20Statutory%20Frameworks%20of%20Tribunals%20in%20India.pdf"
+     "PRS on the Tribunals Reforms Bill, 2021",
+     "https://prsindia.org/billtrack/the-tribunals-reforms-bill-2021"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Impact of the 2021 Act",
+   "h": "Struck down",
+   "t": "On 19 November 2025 the Court held that it had brought back the four-year term and age 50 bar which had been set aside before.",
+   "s": [
+    [
+     "Tribunal Reforms judgment, November 2025",
+     "https://api.sci.gov.in/supremecourt/2021/20410/20410_2021_1_1502_66136_Judgement_19-Nov-2025.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "What came next",
+   "h": "Tribunals Reforms Act, 2026",
+   "t": "Repeals the 2021 law. A National Tribunals Commission selects members, for five-year terms, and the government must appoint within three months.",
+   "s": [
+    [
+     "PRS on the Tribunals Reforms Bill, 2026",
+     "https://prsindia.org/billtrack/the-tribunals-reforms-bill-2026"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Fill posts on time",
-   "t": "Keep to the three-month limit that the 2026 Act sets for appointing a selected member.",
+   "h": "Data before closure",
+   "t": "Use the new National Tribunals Data Grid to decide which bodies to merge (our suggestion).",
    "s": [
     [
-     "Drishti IAS: India’s new tribunal framework",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-new-tribunal-framework"
+     "PRS on the Tribunals Reforms Bill, 2026",
+     "https://prsindia.org/billtrack/the-tribunals-reforms-bill-2026"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Panel balance",
+   "t": "Give no vote to the parent Ministry’s secretary in selection (our suggestion).",
+   "s": [
+    [
+     "PRS on the Tribunals Reforms Bill, 2026",
+     "https://prsindia.org/billtrack/the-tribunals-reforms-bill-2026"
     ]
    ]
   }
  ],
  "cse-mains-2025-gs2-05": [
   {
-   "k": "data",
-   "h": "Constitutional footing",
-   "t": "Article 76 creates the post. The person must be qualified to be a Supreme Court judge, and holds office during the pleasure of the President, so there is no fixed term.",
+   "k": "Responsibilities",
+   "h": "Three duties in Article 76(2)",
+   "t": "Advise on legal matters, perform duties assigned by the President, and discharge functions under the Constitution.",
    "s": [
     [
-     "Drishti IAS: Attorney General of India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/attorney-general-of-india"
+     "Text of Article 76",
+     "https://www.constitutionofindia.net/articles/article-76-attorney-general-for-india/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Responsibilities",
+   "h": "Presidential references",
+   "t": "Represents the government under Article 143, as in the 2025 reference on Governors and Bills.",
+   "s": [
+    [
+     "Practice and Procedure of Parliament, Lok Sabha Secretariat",
+     "https://sansad.in/uploads/Practice_and_Procedure_of_Parliament_7th_ed_2016_English_a1df958066.pdf?updated_at=2022-09-13T06%3A19%3A46.562Z"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Rights",
+   "h": "In court",
+   "t": "Audience in all courts of India.",
+   "s": [
+    [
+     "Text of Article 76",
+     "https://www.constitutionofindia.net/articles/article-76-attorney-general-for-india/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Rights",
+   "h": "In Parliament",
+   "t": "Speaks in either House, a joint sitting or a committee, with the privileges of members but no vote.",
+   "s": [
+    [
+     "Text of Article 88",
+     "https://www.constitutionofindia.net/articles/article-88-rights-of-ministers-and-attorney-general-as-respects-houses/"
     ],
     [
-     "Drishti IAS: Mains 2018 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-2"
+     "Text of Article 105",
+     "https://www.constitutionofindia.net/articles/article-105-powers-privileges-etc-of-the-houses-of-parliament-and-of-the-members-and-committees-thereof/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Responsibilities",
-   "t": "The Attorney General advises the Union on legal matters, appears for it in the Supreme Court and High Courts, and represents it in references under Article 143.",
+   "k": "Limitations",
+   "h": "No fixed term",
+   "t": "Holds office during the President’s pleasure, and so the government’s. The present holder was given two more years in 2025.",
    "s": [
     [
-     "Drishti IAS: Attorney General of India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/attorney-general-of-india"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Rights",
-   "t": "Under Article 88 the Attorney General can speak in either House, in a joint sitting and in a committee as a named member, but cannot vote.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2025 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-2-2025"
+     "Text of Article 76",
+     "https://www.constitutionofindia.net/articles/article-76-attorney-general-for-india/"
     ],
     [
-     "Drishti IAS: Is the Attorney General independent?",
-     "https://www.drishtiias.com/mains-practice-question/question-8943"
+     "Tribune on the Attorney-General’s re-appointment",
+     "https://www.tribuneindia.com/news/india/senior-advocate-r-venkataramani-re-appointed-attorney-general-for-india-for-2-more-years/amp"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Stepping aside in the Sabarimala matter",
-   "t": "In 2018 the Attorney General withdrew from deciding pleas for contempt action over the Sabarimala verdict. It shows how the role of government lawyer and that of neutral officer of the court can pull apart.",
+   "k": "Limitations",
+   "h": "Must not",
+   "t": "Advise against the government, defend an accused in criminal cases without leave, or join a company board without leave (standard text).",
    "s": [
     [
-     "LiveLaw: Attorney General steps aside in Sabarimala contempt pleas",
-     "https://livelaw.in/sabarimala-attorney-general-withdraws-from-hearing-sanction-petitions-for-contempt-action"
+     "Text of Article 76",
+     "https://www.constitutionofindia.net/articles/article-76-attorney-general-for-india/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "practice",
-   "h": "A different model abroad",
-   "t": "In the USA and the UK the Attorney General is a member of the government. In India the office is outside the Cabinet, which leaves more room for neutral advice.",
+   "k": "Limitations",
+   "h": "Advice is not public",
+   "t": "Parliament and people seldom know if the government went against it (our reading).",
    "s": [
     [
-     "Drishti IAS: Is the Attorney General independent?",
-     "https://www.drishtiias.com/mains-practice-question/question-8943"
+     "Practice and Procedure of Parliament, Lok Sabha Secretariat",
+     "https://sansad.in/uploads/Practice_and_Procedure_of_Parliament_7th_ed_2016_English_a1df958066.pdf?updated_at=2022-09-13T06%3A19%3A46.562Z"
     ]
    ]
   },
   {
-   "k": "way",
-   "h": "Security of tenure",
-   "t": "Give a fixed term with stated grounds of removal, so that frank advice carries no risk.",
+   "k": "Role in good governance",
+   "h": "A check before the mistake",
+   "t": "Honest advice can stop a weak law. In the 2025 tribunal case the government defended a law that repeated clauses struck down twice (our reading).",
    "s": [
     [
-     "Drishti IAS: Attorney General and Advocate General",
-     "https://www.drishtiias.com/sambhav-daily-answer-writing-practice/papers/sambhav-2025/attorney-general-of-india-and-the-advocate-general-of-a-state-serve-as-the-chief-legal-advisors-to-the-government/print"
+     "Tribunal Reforms judgment, November 2025",
+     "https://api.sci.gov.in/supremecourt/2021/20410/20410_2021_1_1502_66136_Judgement_19-Nov-2025.pdf"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Role in good governance",
+   "h": "Guard at the contempt door",
+   "t": "Consent is needed for private contempt pleas, which stops misuse (standard text).",
+   "s": [
+    [
+     "Text of Article 129",
+     "https://www.constitutionofindia.net/articles/article-129-supreme-court-to-be-a-court-of-record/"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Clear conflict rules",
-   "t": "Publish when the Attorney General must step aside, such as contempt consent in politically sensitive cases.",
+   "h": "Opinion with the Bill",
+   "t": "For Bills likely to be challenged, share a summary of the legal opinion with the House (our suggestion).",
    "s": [
     [
-     "LiveLaw: Attorney General steps aside in Sabarimala contempt pleas",
-     "https://livelaw.in/sabarimala-attorney-general-withdraws-from-hearing-sanction-petitions-for-contempt-action"
+     "Text of Article 88",
+     "https://www.constitutionofindia.net/articles/article-88-rights-of-ministers-and-attorney-general-as-respects-houses/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Cut needless appeals",
+   "t": "Give the office power to clear or drop government appeals (our suggestion).",
+   "s": [
+    [
+     "Text of Article 76",
+     "https://www.constitutionofindia.net/articles/article-76-attorney-general-for-india/"
     ]
    ]
   }
  ],
  "cse-mains-2025-gs2-18": [
   {
-   "k": "data",
-   "h": "Rise in cybercrime",
-   "t": "Crime in India 2023 shows cybercrime up 31.2% and crimes against children up 9.2% in one year.",
+   "k": "Challenges",
+   "h": "What children face",
+   "t": "Grooming, cyberbullying, harmful content, misuse of data, and overspending on games. Features like autoplay add to it.",
    "s": [
     [
-     "Drishti IAS: Crime in India 2023",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/crime-in-india-2023-report"
+     "PIB on the draft child-safety guidelines, December 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351929&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "NCPCR summons Meta",
-   "t": "The Commission called senior Meta executives over advertisements linked to child sexual abuse material on its platforms. It used its civil court powers of inquiry.",
+   "k": "Challenges",
+   "h": "Law is ahead of proof of age",
+   "t": "A child can still open an account by typing a false birth year (our reading).",
    "s": [
     [
-     "Drishti IAS: NCPCR and Meta",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/ncpcr-probes-meta-over-cseam-ads-on-social-media"
+     "PIB on children and digital safety, August 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298276&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Laws already in place",
-   "t": "POCSO Section 19 makes reporting compulsory. IT Act Section 67B punishes child abuse material. The data protection law of 2023 needs a parent’s consent and allows fines up to Rs 250 crore.",
+   "k": "Existing policies",
+   "h": "Data law",
+   "t": "Digital Personal Data Protection Act, 2023: parent’s verifiable consent, and no tracking or targeted advertisement to children.",
    "s": [
     [
-     "Drishti IAS: NCPCR and Meta",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/ncpcr-probes-meta-over-cseam-ads-on-social-media"
-    ],
-    [
-     "Drishti IAS: Digital rules to protect young users",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-digital-regulatory-landscape-to-safeguard-young-users"
+     "PIB on children and digital safety, August 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298276&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Where the law falls short",
-   "t": "Age checks are weak, cyber investigators lack training and tools, and NCPCR’s online safety guidelines are only advisory.",
+   "k": "Existing policies",
+   "h": "IT Rules, 2021",
+   "t": "Platforms must not host content that is obscene or harmful to children.",
    "s": [
     [
-     "Drishti IAS: Mains 2025 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-2-2025"
+     "PIB on children and digital safety, August 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298276&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "practice",
-   "h": "Limits on use by age",
-   "t": "Australia restricts social media for children under 16. Karnataka has announced a similar ban and Andhra Pradesh has proposed one for children under 13.",
+   "k": "Existing policies",
+   "h": "POCSO and the IT Act",
+   "t": "Punish child sexual abuse material and grooming (standard text).",
    "s": [
     [
-     "Drishti IAS: Digital rules to protect young users",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-digital-regulatory-landscape-to-safeguard-young-users"
+     "PIB on children and digital safety, August 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298276&reg=3&lang=1"
     ]
    ]
   },
   {
-   "k": "report",
-   "h": "UN General Comment No. 25, 2021",
-   "t": "The UN Committee on the Rights of the Child says children’s rights apply fully online, so safety has to be part of the design.",
+   "k": "Existing policies",
+   "h": "Reporting",
+   "t": "The cybercrime.gov.in portal has a separate path for crimes against children.",
    "s": [
     [
-     "Drishti IAS: Child Online Safety Toolkit",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/child-online-safety-toolkit"
+     "PIB on children and digital safety, August 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298276&reg=3&lang=1"
+    ]
+   ]
+  },
+  {
+   "k": "What the Commission has begun",
+   "h": "Draft guidelines, 18 December 2026",
+   "t": "Safety as the default for all below 18. Separate settings for ages 13 to 15 and 16 to 17, and a parent-run account below 13.",
+   "s": [
+    [
+     "PIB on the draft child-safety guidelines, December 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351929&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "What the Commission has begun",
+   "h": "Reach",
+   "t": "Social media, games, messaging, video, AI and education services, wherever the company is based. It is framed under Section 13 of the 2005 Act.",
+   "s": [
+    [
+     "PIB on the draft child-safety guidelines, December 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351929&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "What the Commission has begun",
+   "h": "Weak point",
+   "t": "They are guidelines. The Commission “expects full cooperation” from companies and has no power to fine (our reading of the last part).",
+   "s": [
+    [
+     "PIB on the draft child-safety guidelines, December 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351929&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Example abroad",
+   "h": "Australia",
+   "t": "From December 2025 platforms must keep children below 16 from holding accounts, or face large fines (standard text).",
+   "s": [
+    [
+     "PIB on children and digital safety, August 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298276&reg=3&lang=1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Give the rules force",
+   "t": "Ask the IT Ministry to notify the final guidelines under the IT Act (our suggestion).",
+   "s": [
+    [
+     "PIB on the draft child-safety guidelines, December 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351929&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Yearly audit of platforms",
+   "t": "Publish a child safety score for each large platform (our suggestion).",
+   "s": [
+    [
+     "PIB on the draft child-safety guidelines, December 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351929&reg=48&lang=2"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "One reporting line",
-   "t": "Link Childline 1098 with the national cybercrime portal, so that one call starts both rescue and content removal.",
+   "h": "Trained adult in every school",
+   "t": "One teacher per school trained to take complaints and link to 1098 (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Mains 2025 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-2-2025"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "way",
-   "h": "Yearly platform audit",
-   "t": "NCPCR can ask large platforms for a yearly child safety report and publish the results.",
-   "s": [
-    [
-     "Drishti IAS: NCPCR and Meta",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/ncpcr-probes-meta-over-cseam-ads-on-social-media"
+     "PIB on children and digital safety, August 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298276&reg=3&lang=1"
     ]
    ]
   }

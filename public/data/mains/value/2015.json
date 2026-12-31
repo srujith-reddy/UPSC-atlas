@@ -1375,95 +1375,119 @@
  ],
  "cse-mains-2015-gs2-16": [
   {
-   "k": "committee",
-   "h": "Second ARC, 13th Report",
-   "t": "It asked for uniform rules on appointment, tenure and removal of regulators, and a “management statement” that spells out what each ministry expects.",
+   "k": "Why independence matters",
+   "h": "Referee and player",
+   "t": "The State owns banks, telecom, power and rail firms. It cannot also be the judge of their rivals (our reading).",
    "s": [
     [
-     "Drishti IAS: Strengthening regulatory bodies",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/strengthening-regulatory-bodies"
+     "PRS brief on the Railways Bill, 2024",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2024/Legislative_Brief-Railways_(Amendment)_Bill_2024.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Independence with accountability",
-   "t": "India has more than 30 regulators. SEBI, for example, is not directly answerable to Parliament’s finance committee.",
+   "k": "Recent experience",
+   "h": "Tribunals",
+   "t": "Three times the Court struck down rules that gave Ministries control over members. In November 2025 it did so again for the 2021 Act.",
    "s": [
     [
-     "Drishti IAS: Strengthening regulatory bodies",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/strengthening-regulatory-bodies"
+     "Tribunal Reforms judgment, November 2025",
+     "https://api.sci.gov.in/supremecourt/2021/20410/20410_2021_1_1502_66136_Judgement_19-Nov-2025.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Power sector",
-   "t": "State regulators kept tariffs low and distribution companies lost Rs 3.4 lakh crore between 2018-19 and 2023-24. Weak autonomy ends as a bill for the taxpayer.",
+   "k": "Recent experience",
+   "h": "Election Commissioners",
+   "t": "The Court in 2023 asked for a panel with the Chief Justice until a law was made. The 2023 Act put a Minister in that place (standard text).",
    "s": [
     [
-     "PRS: Draft Electricity (Amendment) Bill, 2025",
-     "https://prsindia.org/billtrack/the-draft-electricity-amendment-bill-2025"
+     "Constituent Assembly, 15 June 1949",
+     "https://www.constitutionofindia.net/debates/15-jun-1949/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Threat to federal autonomy",
-   "t": "The draft Electricity Bill of 2025 lets the Centre start removal of State regulators. PRS says this may amount to interference.",
+   "k": "Recent experience",
+   "h": "RBI",
+   "t": "In 2018 the government discussed using Section 7 to give it directions, and the Governor resigned (standard text).",
    "s": [
     [
-     "PRS: Draft Electricity (Amendment) Bill, 2025",
-     "https://prsindia.org/billtrack/the-draft-electricity-amendment-bill-2025"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "judgement",
-   "h": "Tribunals, 2025",
-   "t": "The Supreme Court struck down short tenures and executive control over tribunal appointments. The same logic fits regulators.",
-   "s": [
-    [
-     "Drishti IAS: Supreme Court on the 2021 tribunal law",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/sc-struck-down-key-provisions-of-the-tribunal-reforms-act-2021"
+     "PRS summary, Financial Sector Legislative Reforms Commission",
+     "https://prsindia.org/policy/report-summaries/financial-sector-legislative-reforms-commission"
     ]
    ]
   },
   {
-   "k": "practice",
-   "h": "Outside review",
-   "t": "The UK’s Regulatory Policy Committee checks new rules for cost and quality before they apply.",
+   "k": "Recent experience",
+   "h": "Rail",
+   "t": "The Rail Development Authority of 2017 was made by a notification and only gives advice.",
    "s": [
     [
-     "Drishti IAS: Strengthening regulatory bodies",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/strengthening-regulatory-bodies"
+     "PRS brief on the Railways Bill, 2024",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2024/Legislative_Brief-Railways_(Amendment)_Bill_2024.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Independence needs answerability",
+   "h": "What it should not mean",
+   "t": "A regulator writes rules, checks and punishes. Without review by Parliament and courts this is too much power (our reading).",
+   "s": [
+    [
+     "PRS summary, Financial Sector Legislative Reforms Commission",
+     "https://prsindia.org/policy/report-summaries/financial-sector-legislative-reforms-commission"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Independence needs answerability",
+   "h": "Commission’s advice",
+   "t": "The Financial Sector Reforms Commission wanted boards with a majority of outside members, published reasons and performance reports (standard text).",
+   "s": [
+    [
+     "Financial Sector Legislative Reforms Commission report",
+     "https://dea.gov.in/files/other_reports_documents/FSLRCReportVol1.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "National Tribunals Commission",
+   "t": "The 2026 Act sets it up to select members and review work. The same model can serve regulators (our suggestion for regulators).",
+   "s": [
+    [
+     "PRS on the Tribunals Reforms Bill, 2026",
+     "https://prsindia.org/billtrack/the-tribunals-reforms-bill-2026"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Own money",
+   "t": "Charge regulators’ salaries to the Consolidated Fund, as for the CAG (our suggestion).",
+   "s": [
+    [
+     "Text of Article 148",
+     "https://www.constitutionofindia.net/articles/article-148-comptroller-and-auditor-general-of-india/"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Yearly hearing in Parliament",
-   "t": "Every regulator should appear once a year before its Standing Committee with a performance report.",
+   "h": "A cooling period",
+   "t": "Bar members from jobs in the same industry for two years (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Strengthening regulatory bodies",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/strengthening-regulatory-bodies"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "way",
-   "h": "Cooling-off period",
-   "t": "Bar members from jobs in the ministry or in firms they regulated for a fixed time after they leave.",
-   "s": [
-    [
-     "Drishti IAS: Strengthening regulatory bodies",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/strengthening-regulatory-bodies"
+     "Financial Sector Legislative Reforms Commission report",
+     "https://dea.gov.in/files/other_reports_documents/FSLRCReportVol1.pdf"
     ]
    ]
   }

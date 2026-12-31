@@ -779,555 +779,701 @@
  ],
  "cse-mains-2018-gs2-01": [
   {
-   "k": "judgement",
-   "h": "ADR case, April 2024",
-   "t": "The Supreme Court refused a return to paper ballots and a count of all paper slips, but ordered extra safeguards, including a check of machines when a losing candidate asks.",
+   "k": "Challenge 1: trust in the machine",
+   "h": "Record so far",
+   "t": "Over 4 crore VVPAT slips were matched with machine counts. One mismatch was found, in 2019 at Mydukur, due to a mock poll not cleared.",
    "s": [
     [
-     "Drishti IAS: Supreme Court on EVM and VVPAT, 2024",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/sc-upholds-evm-and-vvpat-system"
+     "EVM-VVPAT judgment, April 2024",
+     "https://api.sci.gov.in/supremecourt/2023/10857/10857_2023_2_1501_52646_Judgement_26-Apr-2024.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Follow-up order, May 2025",
-   "t": "The Court accepted a new procedure: data in the machine is not erased for the check, and engineers of the two makers certify its memory. A candidate can ask for a mock poll.",
+   "k": "Challenge 1: trust in the machine",
+   "h": "What the Court ruled, April 2024",
+   "t": "It refused a return to paper ballots or a 100% count of slips.",
    "s": [
     [
-     "Supreme Court order on EVM checking, 7 May 2025",
-     "https://api.sci.gov.in/supremecourt/2024/60574/60574_2024_1_301_61614_Order_07-May-2025.pdf"
+     "EVM-VVPAT judgment, April 2024",
+     "https://api.sci.gov.in/supremecourt/2023/10857/10857_2023_2_1501_52646_Judgement_26-Apr-2024.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Subramanian Swamy, 2013",
-   "t": "The Court held that a paper trail is essential for fair elections. In 2019 it raised slip checks from one to five polling stations in each Assembly seat.",
+   "k": "Challenge 1: trust in the machine",
+   "h": "New safeguard",
+   "t": "Losing candidates in second and third place can ask engineers to check the memory in 5% of machines. Symbol loading units are sealed for 45 days.",
    "s": [
     [
-     "Drishti IAS: Supreme Court on EVM and VVPAT, 2024",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/sc-upholds-evm-and-vvpat-system"
+     "EVM-VVPAT judgment, April 2024",
+     "https://api.sci.gov.in/supremecourt/2023/10857/10857_2023_2_1501_52646_Judgement_26-Apr-2024.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Built-in safeguards",
-   "t": "Newer machines shut down if opened and accept only matched units. Machines are allotted at random and set in front of candidates.",
+   "k": "Challenge 2: trust in the referee",
+   "h": "Constituent Assembly",
+   "t": "Shibban Lal Saksena, 15 June 1949, feared that a party in power “may appoint a staunch party-man”.",
    "s": [
     [
-     "Drishti IAS: EVM safeguards",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/sc-upholds-evm-and-vvpat-system-1"
+     "Constituent Assembly, 15 June 1949",
+     "https://www.constitutionofindia.net/debates/15-jun-1949/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Trust goes beyond the machine",
-   "t": "Doubts in 2025 and 2026 moved to voter rolls and to the order to destroy polling video after 45 days if no case is filed.",
+   "k": "Challenge 2: trust in the referee",
+   "h": "The law now",
+   "t": "The 2023 Act gives selection to the Prime Minister, a Minister and the Leader of Opposition (standard text).",
    "s": [
     [
-     "Drishti IAS: Independence of the Election Commission",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/independence-of-the-election-commission-of-india"
+     "Constituent Assembly, 15 June 1949",
+     "https://www.constitutionofindia.net/debates/15-jun-1949/"
     ]
    ]
   },
   {
-   "k": "committee",
-   "h": "Dinesh Goswami Committee, 1990",
-   "t": "It got the machines examined, and the technical expert group called them sound, secure and transparent.",
+   "k": "Challenge 3: information",
+   "h": "Rumour and AI video",
+   "t": "A false clip travels faster than a correction. Machine experts’ words are hard for a voter to follow (our reading).",
    "s": [
     [
-     "Drishti IAS: Supreme Court on EVM and VVPAT, 2024",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/sc-upholds-evm-and-vvpat-system"
+     "EVM-VVPAT judgment, April 2024",
+     "https://api.sci.gov.in/supremecourt/2023/10857/10857_2023_2_1501_52646_Judgement_26-Apr-2024.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "way",
-   "h": "Statistical slip check",
-   "t": "Fix the number of slips to be counted by a published sampling formula for each seat, and not a flat five booths.",
+   "k": "Compare",
+   "h": "Germany",
+   "t": "Its Constitutional Court in 2009 barred machines that a citizen cannot check without special knowledge. India answered this with the paper slip (standard text).",
    "s": [
     [
-     "Drishti IAS: Supreme Court on EVM and VVPAT, 2024",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/sc-upholds-evm-and-vvpat-system"
+     "EVM-VVPAT judgment, April 2024",
+     "https://api.sci.gov.in/supremecourt/2023/10857/10857_2023_2_1501_52646_Judgement_26-Apr-2024.pdf"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Keep video longer",
-   "t": "Keep polling station video for at least 180 days, so that a check after the election is possible.",
+   "h": "Publish the audit",
+   "t": "Release booth-wise VVPAT match results on the same day (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Independence of the Election Commission",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/independence-of-the-election-commission-of-india"
+     "EVM-VVPAT judgment, April 2024",
+     "https://api.sci.gov.in/supremecourt/2023/10857/10857_2023_2_1501_52646_Judgement_26-Apr-2024.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Open testing",
+   "t": "Let recognised institutes test sample machines each year before the public (our suggestion).",
+   "s": [
+    [
+     "EVM-VVPAT judgment, April 2024",
+     "https://api.sci.gov.in/supremecourt/2023/10857/10857_2023_2_1501_52646_Judgement_26-Apr-2024.pdf"
     ]
    ]
   }
  ],
  "cse-mains-2018-gs2-02": [
   {
-   "k": "data",
-   "h": "What the Constitution says",
-   "t": "Article 15(5) allows reservation in private colleges but leaves out minority institutions. So the Commission has no reservation to enforce there.",
+   "k": "Articles to cite",
+   "h": "The duty to reserve",
+   "t": "Article 15(5) allows quotas in private colleges, “other than the minority educational institutions referred to in clause (1) of article 30”.",
    "s": [
     [
-     "Drishti IAS: Minority schools and Article 15(5)",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/minority-institutions-and-rte-ncpcr-survey"
+     "Text of Article 15",
+     "https://www.constitutionofindia.net/articles/article-15-prohibition-of-discrimination-on-grounds-of-religion-race-caste-sex-or-place-of-birth/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "What the Commission can do",
-   "t": "Under Article 338 it investigates and monitors safeguards for Scheduled Castes and inquires into complaints. It advises and does not issue binding orders.",
+   "k": "Articles to cite",
+   "h": "The right that blocks it",
+   "t": "Article 30(1): religious and linguistic minorities may establish and administer institutions of their choice.",
    "s": [
     [
-     "Drishti IAS: National Commission for Scheduled Castes",
-     "https://www.drishtiias.com/daily-news-analysis/national-commission-for-scheduled-castes-1"
+     "Text of Article 30",
+     "https://www.constitutionofindia.net/articles/article-30-right-of-minorities-to-establish-and-administer-educational-institutions/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
+   "k": "Articles to cite",
+   "h": "What the NCSC can do",
+   "t": "Article 338: investigate safeguards, with powers of a civil court to call persons and papers. Its reports are advice.",
+   "s": [
+    [
+     "Text of Article 338",
+     "https://www.constitutionofindia.net/articles/article-338-national-commission-for-scheduled-castes/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Case",
    "h": "Aligarh Muslim University, 2018",
-   "t": "The Commission asked the university to give the quota or prove its minority status. The dispute showed that status has to be settled first, by a court.",
+   "t": "The Commission asked it for proof of minority status, and warned that its grants could be stopped if there was no quota.",
    "s": [
     [
-     "Drishti IAS: Mains 2018 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-2"
+     "PTI report on AMU, July 2018",
+     "https://www.business-standard.com/article/pti-stories/why-no-quota-for-dalits-admission-in-amu-sc-st-panel-118070400684_1.html"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "AMU case, November 2024",
-   "t": "Seven judges, by 4 to 3, overruled the 1967 Azeez Basha ruling. A body set up by a law can still be a minority institution. A regular bench will decide AMU’s own status.",
+   "k": "Case",
+   "h": "What the Court said, November 2024",
+   "t": "By 4 to 3 it overruled the 1967 Azeez Basha view, and laid down tests for minority status. AMU’s own status was left to a smaller bench (standard text).",
    "s": [
     [
-     "Drishti IAS: Supreme Court on AMU’s minority status",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/sc-orders-re-evaluation-of-amu-minority-status"
+     "Text of Article 30",
+     "https://www.constitutionofindia.net/articles/article-30-right-of-minorities-to-establish-and-administer-educational-institutions/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Pramati, 2014",
-   "t": "The Supreme Court held that the Right to Education Act does not apply to minority schools, which confirms how wide the exemption is.",
+   "k": "Answer",
+   "h": "Not if it is a true minority body",
+   "t": "Neither law nor the Commission can force the quota (our reading).",
    "s": [
     [
-     "Drishti IAS: Minority schools and Article 15(5)",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/minority-institutions-and-rte-ncpcr-survey"
+     "Text of Article 15",
+     "https://www.constitutionofindia.net/articles/article-15-prohibition-of-discrimination-on-grounds-of-religion-race-caste-sex-or-place-of-birth/"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "judgement",
-   "h": "T.M.A. Pai, 2002",
-   "t": "Article 30(1) is not absolute. The State can still regulate standards, though it cannot take over admissions.",
+   "k": "Answer",
+   "h": "Where it still has a role",
+   "t": "It can ask if the status is genuine, and act on caste bias or non-payment of scholarship in any institution (our reading).",
    "s": [
     [
-     "Drishti IAS: Minority schools and Article 15(5)",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/minority-institutions-and-rte-ncpcr-survey"
+     "Text of Article 338",
+     "https://www.constitutionofindia.net/articles/article-338-national-commission-for-scheduled-castes/"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "report",
-   "h": "Who studies there",
-   "t": "A survey by the child rights commission found that only 8.76% of students in minority schools came from disadvantaged backgrounds.",
+   "k": "way",
+   "h": "Settle status first",
+   "t": "Refer doubtful cases to the National Commission for Minority Educational Institutions (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Minority schools and Article 15(5)",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/minority-institutions-and-rte-ncpcr-survey"
+     "Text of Article 30",
+     "https://www.constitutionofindia.net/articles/article-30-right-of-minorities-to-establish-and-administer-educational-institutions/"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Voluntary seats and aid",
-   "t": "Link extra grants and scholarships to minority institutions that admit more Scheduled Caste students by choice.",
+   "h": "Voluntary seats",
+   "t": "Offer extra grants to minority colleges that admit Scheduled Caste students (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Minority schools and Article 15(5)",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/minority-institutions-and-rte-ncpcr-survey"
+     "Text of Article 46",
+     "https://www.constitutionofindia.net/articles/article-46-promotion-of-educational-and-economic-interests-of-scheduled-castes-scheduled-tribes-and-other-weaker-sections/"
     ]
    ]
   }
  ],
  "cse-mains-2018-gs2-05": [
   {
-   "k": "data",
-   "h": "Protected appointment",
-   "t": "The President appoints the CAG for six years or up to age 65. Removal needs the same process as for a Supreme Court judge, and the salary equals a judge’s.",
+   "k": "Constituent Assembly",
+   "h": "Ambedkar, 30 May 1949",
+   "t": "“Probably the most important officer in the Constitution of India”, with duties “far more important than the duties even of the Judiciary”.",
    "s": [
     [
-     "Drishti IAS: Comptroller and Auditor General",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/comptroller-and-auditor-general-of-india-1"
+     "Constituent Assembly, 30 May 1949",
+     "https://www.constitutionofindia.net/debates/30-may-1949/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Range of powers",
-   "t": "The 1971 Act covers accounts of the Union, States and bodies they fund. The CAG also certifies net proceeds of taxes under Article 279, and that certificate is final.",
+   "k": "Constituent Assembly",
+   "h": "His regret",
+   "t": "He said the draft had not given the CAG the same independence as the judges, since the office could not appoint its own staff.",
    "s": [
     [
-     "Drishti IAS: Comptroller and Auditor General",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/comptroller-and-auditor-general-of-india-1"
-    ],
-    [
-     "Drishti IAS: Ambedkar on the CAG",
-     "https://www.drishtiias.com/mains-practice-question/question-8315"
+     "Constituent Assembly, 30 May 1949",
+     "https://www.constitutionofindia.net/debates/30-may-1949/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Link with Parliament",
-   "t": "Reports go to the President, then to Parliament, and are examined by the Public Accounts Committee. The CAG is called its friend, philosopher and guide.",
+   "k": "Appointment and terms",
+   "h": "Article 148",
+   "t": "Appointed by the President by warrant under hand and seal. Removed only like a Supreme Court judge.",
    "s": [
     [
-     "Drishti IAS: Public Accounts Committee",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/public-accounts-committee-1"
+     "Text of Article 148",
+     "https://www.constitutionofindia.net/articles/article-148-comptroller-and-auditor-general-of-india/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Reports that changed policy",
-   "t": "The CAG put the loss from 2G spectrum at Rs 1.76 lakh crore and the gain to private firms from coal blocks at Rs 1.85 lakh crore. It had also traced fraud of Rs 940 crore in the fodder scam.",
+   "k": "Appointment and terms",
+   "h": "Security",
+   "t": "Six years or age 65. Pay cannot be cut, costs are charged to the Consolidated Fund, and no office under government is allowed after (standard text for the term).",
    "s": [
     [
-     "Drishti IAS: Comptroller and Auditor General",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/comptroller-and-auditor-general-of-india-1"
+     "Text of Article 148",
+     "https://www.constitutionofindia.net/articles/article-148-comptroller-and-auditor-general-of-india/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Supreme Court, 2012",
-   "t": "The Court said the CAG is not a mere accountant and can look into how efficiently government uses resources.",
+   "k": "Range of powers",
+   "h": "Reach",
+   "t": "Can inspect any office under audit, call for any record, and decide the extent and manner of audit.",
    "s": [
     [
-     "DNA: Supreme Court on CAG’s power to examine policy",
-     "https://www.dnaindia.com/india/report-cag-isn-t-a-munim-can-examine-govt-policy-sc-1747764"
+     "CAG of India, FAQs",
+     "https://cag.gov.in/en/faqs"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Global standing",
-   "t": "The CAG has been external auditor of the UN’s atomic energy agency (2022 to 2027) and food agency (2020 to 2025).",
+   "k": "Range of powers",
+   "h": "Kinds of audit",
+   "t": "Regularity, propriety and performance. The Supreme Court upheld performance audit in 2012.",
    "s": [
     [
-     "Drishti IAS: Comptroller and Auditor General",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/comptroller-and-auditor-general-of-india-1"
+     "CAG, important judgments",
+     "https://www.cag.gov.in/uploads/media/Important-Judgements-20200729003112.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Range of powers",
+   "h": "Route of the report",
+   "t": "Article 151: to the President or Governor, who must lay it before the House. The PAC then takes it up.",
+   "s": [
+    [
+     "Text of Article 151",
+     "https://www.constitutionofindia.net/articles/article-151-audit-reports/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Limits",
+   "h": "A gap in selection",
+   "t": "The government alone chooses. There is no committee or listed criteria, unlike for the CVC (our reading).",
+   "s": [
+    [
+     "Text of Article 148",
+     "https://www.constitutionofindia.net/articles/article-148-comptroller-and-auditor-general-of-india/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Limits",
+   "h": "Not a true Comptroller",
+   "t": "The office does not control the issue of money, as in the UK. It audits after spending (standard text).",
+   "s": [
+    [
+     "Constituent Assembly, 30 May 1949",
+     "https://www.constitutionofindia.net/debates/30-may-1949/"
     ]
    ]
   },
   {
    "k": "way",
    "h": "Selection panel",
-   "t": "Choose the CAG through a panel with the Prime Minister, the Leader of the Opposition and the Speaker, not the executive alone.",
+   "t": "Choose through a panel with the Speaker and the PAC chairperson (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Ambedkar on the CAG",
-     "https://www.drishtiias.com/mains-practice-question/question-8315"
+     "Text of Article 148",
+     "https://www.constitutionofindia.net/articles/article-148-comptroller-and-auditor-general-of-india/"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Set dates for tabling",
-   "t": "Table audit reports within a fixed time, since those on the Union fell to 18 in 2023.",
+   "h": "Date for tabling",
+   "t": "Fix by law a time limit for placing reports in the House (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Fall in CAG reports",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/2023-records-lowest-number-of-cag-audits"
+     "Text of Article 151",
+     "https://www.constitutionofindia.net/articles/article-151-audit-reports/"
     ]
    ]
   }
  ],
  "cse-mains-2018-gs2-12": [
   {
-   "k": "judgement",
-   "h": "L. Chandra Kumar, 1997",
-   "t": "High Court review under Articles 226 and 227 is part of the basic structure. A tribunal is only the first forum, so ordinary courts keep the last word.",
+   "k": "Do they curtail the courts",
+   "h": "First view, 1987",
+   "t": "Sampath Kumar allowed a tribunal to replace the High Court if it was equal in quality and independence.",
    "s": [
     [
-     "Drishti IAS: India’s new tribunal framework",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-new-tribunal-framework"
+     "Tribunal Reforms judgment, November 2025",
+     "https://api.sci.gov.in/supremecourt/2021/20410/20410_2021_1_1502_66136_Judgement_19-Nov-2025.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "S.P. Sampath Kumar, 1987",
-   "t": "The Court first accepted tribunals as a substitute for High Courts, if they were equally effective and independent. The 1997 ruling changed this.",
+   "k": "Do they curtail the courts",
+   "h": "Corrected in 1997",
+   "t": "L. Chandra Kumar: tribunals can only supplement. The High Court’s power over them is part of the basic structure.",
    "s": [
     [
-     "Drishti IAS: India’s new tribunal framework",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-new-tribunal-framework"
+     "Tribunal Reforms judgment, November 2025",
+     "https://api.sci.gov.in/supremecourt/2021/20410/20410_2021_1_1502_66136_Judgement_19-Nov-2025.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Madras Bar Association, 2010",
-   "t": "A tribunal that takes over work of the courts must have members of the same standing and independence. Legislatures can create tribunals on any subject in their lists, and not only those named in Article 323B.",
+   "k": "Do they curtail the courts",
+   "h": "So the answer",
+   "t": "They take the first hearing from courts, but not the final word (our reading).",
    "s": [
     [
-     "Drishti IAS: India’s new tribunal framework",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-new-tribunal-framework"
+     "Tribunal Reforms judgment, November 2025",
+     "https://api.sci.gov.in/supremecourt/2021/20410/20410_2021_1_1502_66136_Judgement_19-Nov-2025.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Constitutional validity",
+   "h": "Articles",
+   "t": "323A for service matters by Parliament. 323B for tax, land, labour, elections and others by Parliament or States.",
+   "s": [
+    [
+     "Text of Article 323A",
+     "https://www.constitutionofindia.net/articles/article-323a-administrative-tribunals/"
     ],
     [
-     "Drishti IAS: Tribunals Reforms Act, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/tribunals-reforms-act-2026"
+     "Text of Article 323B",
+     "https://www.constitutionofindia.net/articles/article-323b-tribunals-for-other-matters/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Madras Bar Association, 2025",
-   "t": "The Court struck down parts of the 2021 Act and said Parliament cannot pass again what a court has struck down without curing the defect.",
+   "k": "Constitutional validity",
+   "h": "Limit on Parliament",
+   "t": "The National Tax Tribunal was struck down in 2014. It was to decide major questions of law without equal independence.",
    "s": [
     [
-     "Drishti IAS: Supreme Court on the 2021 tribunal law",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/sc-struck-down-key-provisions-of-the-tribunal-reforms-act-2021"
+     "Tribunal Reforms judgment, November 2025",
+     "https://api.sci.gov.in/supremecourt/2021/20410/20410_2021_1_1502_66136_Judgement_19-Nov-2025.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "Law Commission, 272nd Report",
-   "t": "It wanted appeals from appellate tribunals to go to a two-judge bench of the High Court, and to the Supreme Court only in matters of national importance.",
+   "k": "Competency",
+   "h": "Who may sit",
+   "t": "Technical members only where special knowledge is needed. The test is a “judicial approach”.",
    "s": [
     [
-     "PRS: Law Commission’s 272nd Report on tribunals",
-     "https://PRSINDIA.org/files/policy/policy_committee_reports/Law%20Commission%20Report%20Summary-%20Assessment%20of%20Statutory%20Frameworks%20of%20Tribunals%20in%20India.pdf"
+     "Tribunal Reforms judgment, November 2025",
+     "https://api.sci.gov.in/supremecourt/2021/20410/20410_2021_1_1502_66136_Judgement_19-Nov-2025.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Load they carry",
-   "t": "In 2016-17 the income tax tribunal had 91,538 cases pending and the customs tribunal 90,592.",
+   "k": "Competency",
+   "h": "Record",
+   "t": "The CAT has disposed of 92.89% of cases filed since 1985.",
    "s": [
     [
-     "PRS: Law Commission’s 272nd Report on tribunals",
-     "https://PRSINDIA.org/files/policy/policy_committee_reports/Law%20Commission%20Report%20Summary-%20Assessment%20of%20Statutory%20Frameworks%20of%20Tribunals%20in%20India.pdf"
+     "PIB on the CAT conference, September 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2168512&reg=3&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Latest",
+   "h": "2025 and 2026",
+   "t": "The Court struck down parts of the 2021 Act in November 2025. A new Act of August 2026 sets up a National Tribunals Commission.",
+   "s": [
+    [
+     "Tribunal Reforms judgment, November 2025",
+     "https://api.sci.gov.in/supremecourt/2021/20410/20410_2021_1_1502_66136_Judgement_19-Nov-2025.pdf"
+    ],
+    [
+     "PRS on the Tribunals Reforms Bill, 2026",
+     "https://prsindia.org/billtrack/the-tribunals-reforms-bill-2026"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Free from the parent Ministry",
+   "t": "Let the Commission also hold the budget and staff of tribunals (our suggestion).",
+   "s": [
+    [
+     "Tribunal Reforms judgment, November 2025",
+     "https://api.sci.gov.in/supremecourt/2021/20410/20410_2021_1_1502_66136_Judgement_19-Nov-2025.pdf"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Judge-led administration",
-   "t": "Let the new National Tribunals Commission control staff and funds, and not the ministry that is a party to the cases.",
+   "h": "Bench in each State",
+   "t": "Hold circuit sittings so that people need not go to Delhi (our suggestion).",
    "s": [
     [
-     "Drishti IAS: India’s new tribunal framework",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-new-tribunal-framework"
+     "PIB on the CAT conference, September 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2168512&reg=3&lang=2"
     ]
    ]
   }
  ],
  "cse-mains-2018-gs2-14": [
   {
-   "k": "data",
-   "h": "Composition",
-   "t": "Article 280 asks the President to set up the Commission every five years or earlier, with a chairperson and four members.",
+   "k": "How it is formed",
+   "h": "Article 280",
+   "t": "Set up by the President every fifth year or earlier, with a chairman and four members.",
    "s": [
     [
-     "Drishti IAS: Mains 2018 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-2"
+     "Text of Article 280",
+     "https://www.constitutionofindia.net/articles/article-280-finance-commission/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "15th Commission",
-   "t": "Headed by N.K. Singh. The dispute was over using the 2011 Census in place of 1971, which southern States feared would punish them for controlling population.",
+   "k": "How it is formed",
+   "h": "Who can sit",
+   "t": "The 1951 Act asks for a chairman with public affairs experience, a High Court judge or equal, and experts in finance, administration and economics (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2018 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-2"
+     "Text of Article 280",
+     "https://www.constitutionofindia.net/articles/article-280-finance-commission/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Most recent: the 16th",
-   "t": "Headed by Arvind Panagariya for 2026 to 2031. It kept the States’ share at 41% and gave a new 10% weight to a State’s contribution to GDP.",
+   "k": "How it is formed",
+   "h": "Work laid down",
+   "t": "Sharing of taxes, grants under Article 275, and support for panchayats and cities.",
    "s": [
     [
-     "Drishti IAS: 16th Finance Commission report",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/16th-finance-commission-report"
+     "Text of Article 280",
+     "https://www.constitutionofindia.net/articles/article-280-finance-commission/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "What changed in the 16th",
-   "t": "Income distance has 42.5% weight, tax effort is dropped, and revenue deficit grants have ended. Total grants are Rs 9.47 lakh crore.",
+   "k": "Terms of the 15th Commission (asked in 2018)",
+   "h": "Use of the 2011 Census",
+   "t": "Southern States feared a loss for controlling population. The Commission added a 12.5% weight for demographic performance.",
    "s": [
     [
-     "Drishti IAS: 16th Finance Commission report",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/16th-finance-commission-report"
+     "PRS summary, 16th Finance Commission",
+     "https://prsindia.org/files/policy/policy_committee_reports/16th_FC_Report_Summary.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Local body conditions",
-   "t": "Money for local bodies now needs elected bodies, audited accounts in public and a State Finance Commission set up on time.",
+   "k": "Terms of the 15th Commission (asked in 2018)",
+   "h": "Other disputed points",
+   "t": "Whether to give revenue deficit grants at all, rewards for central schemes, and later a separate defence fund (standard text).",
    "s": [
     [
-     "Drishti IAS: 16th Finance Commission report",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/16th-finance-commission-report"
+     "PRS summary, 16th Finance Commission",
+     "https://prsindia.org/files/policy/policy_committee_reports/16th_FC_Report_Summary.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Update: the 16th Commission, 2026-31",
+   "h": "A short mandate",
+   "t": "Its terms simply repeated the constitutional tasks and disaster funds (standard text).",
+   "s": [
+    [
+     "PRS summary, 16th Finance Commission",
+     "https://prsindia.org/files/policy/policy_committee_reports/16th_FC_Report_Summary.pdf"
     ]
    ]
   },
   {
-   "k": "committee",
-   "h": "16th Commission on cesses",
-   "t": "It offered a bargain: the Centre merges most cesses into shared taxes, and States accept a smaller share of the larger pool.",
+   "k": "Update: the 16th Commission, 2026-31",
+   "h": "What it gave",
+   "t": "States’ share kept at 41%. A new 10% weight for contribution to GDP. Revenue deficit grants stopped.",
    "s": [
     [
-     "Drishti IAS: 16th Finance Commission on Centre and States",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/16th-finance-commission-on-centre-state-fiscal-relations"
+     "PRS summary, 16th Finance Commission",
+     "https://prsindia.org/files/policy/policy_committee_reports/16th_FC_Report_Summary.pdf"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Consult States on the terms",
-   "t": "Discuss the terms of reference with all States first, so that fights like the one over the 2011 Census do not recur.",
+   "h": "Ask the States first",
+   "t": "Discuss the terms in the Inter-State Council before they are issued (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Mains 2018 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-2"
+     "Text of Article 263",
+     "https://www.constitutionofindia.net/articles/article-263-provisions-with-respect-to-an-inter-state-council/"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Yearly data on the pool",
-   "t": "Publish CAG-certified figures of net tax proceeds each year, as the 16th Commission has asked.",
+   "h": "A permanent office",
+   "t": "Keep a small secretariat between two Commissions, to track use of grants (our suggestion).",
    "s": [
     [
-     "Drishti IAS: 16th Finance Commission on Centre and States",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/16th-finance-commission-on-centre-state-fiscal-relations"
+     "Text of Article 280",
+     "https://www.constitutionofindia.net/articles/article-280-finance-commission/"
     ]
    ]
   }
  ],
  "cse-mains-2018-gs2-16": [
   {
-   "k": "data",
-   "h": "How many there are",
-   "t": "Separate national bodies exist for human rights, Scheduled Castes, Scheduled Tribes, backward classes, women, children, minorities and persons with disabilities.",
+   "k": "Overlap that exists",
+   "h": "Many doors",
+   "t": "NHRC, NCW, NCSC, NCST, NCBC, minorities, child rights and disability bodies. A Dalit girl’s complaint may go to four of them (our example).",
    "s": [
     [
-     "Drishti IAS: NHRC and its challenges",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/nhrc-and-associated-challenges"
+     "PIB, NHRC foundation day 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2179915&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Links that already exist",
-   "t": "A 2018 bill, passed in 2019, made the heads of the backward classes and child rights commissions and the disability commissioner deemed members of the NHRC.",
+   "k": "Overlap that exists",
+   "h": "Already linked",
+   "t": "Heads of seven other bodies sit as deemed members of the NHRC after the 2019 amendment (standard text).",
    "s": [
     [
-     "PRS: Protection of Human Rights (Amendment) Bill, 2018",
-     "https://prsindia.org/files/bills_acts/bills_parliament/2018/Protection%20of%20human%20rights%20bill,%202018.pdf"
+     "PIB, NHRC foundation day 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2179915&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Why a full merger is hard",
-   "t": "Three of them rest on Articles 338, 338A and 338B. Merging them needs a constitutional amendment, and could weaken the special focus on caste and tribe.",
+   "k": "For one body",
+   "h": "Less waste",
+   "t": "NCW alone had vacant posts of law and research officers. One pool of staff and one portal would help (our reading).",
    "s": [
     [
-     "Drishti IAS: NHRC and its challenges",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/nhrc-and-associated-challenges"
+     "PRS on the Committee report on the NCW, 2023",
+     "https://prsindia.org/policy/report-summaries/working-of-national-commission-for-women-and-state-commission-for-women"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Same weakness in all",
-   "t": "Each has civil court powers for inquiry but none can enforce its advice. A merger alone would not cure this.",
+   "k": "For one body",
+   "h": "Model abroad",
+   "t": "The UK merged three commissions into one Equality and Human Rights Commission in 2007 (standard text).",
    "s": [
     [
-     "Drishti IAS: NHRC and its challenges",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/nhrc-and-associated-challenges"
+     "PIB, NHRC foundation day 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2179915&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Overlap in practice",
-   "t": "In October 2026 the NHRC took up the use of children in a Mumbai protest, a subject that the child rights commission also covers.",
+   "k": "Against",
+   "h": "Constitutional bodies",
+   "t": "NCSC, NCST and NCBC rest on Articles 338, 338A and 338B. Merger needs a Constitution Amendment.",
    "s": [
     [
-     "Drishti IAS: National Human Rights Commission, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-human-rights-commission-5"
+     "Text of Article 338",
+     "https://www.constitutionofindia.net/articles/article-338-national-commission-for-scheduled-castes/"
+    ],
+    [
+     "Text of Article 338A",
+     "https://www.constitutionofindia.net/articles/article-338a-national-commission-for-scheduled-tribes/"
+    ],
+    [
+     "Text of Article 338B",
+     "https://www.constitutionofindia.net/articles/article-338b-national-commission-for-backward-classes/"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Against",
+   "h": "Opposite trend",
+   "t": "Parliament split the SC and ST Commission in 2004 and raised the OBC body in 2018, as focus was being lost.",
+   "s": [
+    [
+     "PRS on the 123rd Amendment Bill",
+     "https://prsindia.org/billtrack/the-constitution-one-hundred-and-twenty-third-amendment-bill-2017"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Against",
+   "h": "One weak body for all",
+   "t": "The NHRC itself disposed of 46,977 cases in 2025-26 against 77,168 registered. More load may slow all (our reading).",
+   "s": [
+    [
+     "Outlook on the NHRC and GANHRI, 2026",
+     "https://www.outlookindia.com/national/india-nhrc-withdraws-from-ganhri-2026-human-rights-commission-accreditation-a-status-b-status-downgrade-paris-principles"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "One complaint window",
-   "t": "Start a common portal with one case number, so that a complaint goes to the right body and is not heard twice.",
+   "h": "One window, separate bodies",
+   "t": "A common complaint portal with a single number, and a rule on who leads the case (our suggestion).",
    "s": [
     [
-     "Drishti IAS: National Human Rights Commission, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-human-rights-commission-5"
+     "PIB, NHRC foundation day 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2179915&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Share staff and offices",
-   "t": "Pool investigators, research staff and State offices, while each commission keeps its own members and mandate.",
+   "h": "Joint inquiry",
+   "t": "Let two Commissions hold one inquiry where grounds overlap (our suggestion).",
    "s": [
     [
-     "Drishti IAS: NHRC and its challenges",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/nhrc-and-associated-challenges"
+     "PRS on the Committee report on the NCW, 2023",
+     "https://prsindia.org/policy/report-summaries/working-of-national-commission-for-women-and-state-commission-for-women"
     ]
    ]
   }

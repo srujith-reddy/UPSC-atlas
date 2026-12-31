@@ -788,139 +788,109 @@
  ],
  "cse-mains-2013-gs2-08": [
   {
-   "k": "case",
-   "h": "The dispute that raised the question",
-   "t": "In April 2010, SEBI told insurers to register before selling ULIPs, which mix insurance with investment. IRDA disagreed.",
+   "k": "Case that raised the issue",
+   "h": "ULIPs, 2010",
+   "t": "SEBI barred 14 insurers from selling market-linked policies without its approval. IRDA told them to go on. An Ordinance in June 2010 settled it for IRDA (standard text for the number).",
    "s": [
     [
-     "Law.asia on the ULIP dispute",
-     "https://law.asia/the-final-verdict-on-ulips-has-sebi-lost/"
-    ],
-    [
-     "Nishith Desai on the ULIP row",
-     "https://nishithdesai.com/fileadmin/user_upload/pdfs/SEBI-IRDA_ULIP_row-_What_do_legal_experts_think-.pdf"
+     "PRS on the 2010 Ordinance on ULIPs",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2010/ulip_ordinance-2.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "How it ended",
-   "t": "An Ordinance of 18 June 2010 said ULIPs are insurance products, so IRDA kept control.",
+   "k": "For a merger",
+   "h": "Commission’s view, 2013",
+   "t": "The Financial Sector Legislative Reforms Commission proposed one agency in place of SEBI, IRDA, the pension and the commodity regulators.",
    "s": [
     [
-     "Law.asia on the ULIP dispute",
-     "https://law.asia/the-final-verdict-on-ulips-has-sebi-lost/"
+     "Financial Sector Legislative Reforms Commission report",
+     "https://dea.gov.in/files/other_reports_documents/FSLRCReportVol1.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "Srikrishna Commission (FSLRC), March 2013",
-   "t": "Merge SEBI, IRDA, the pension regulator and the commodity regulator into one Unified Financial Agency.",
+   "k": "For a merger",
+   "h": "One buyer, one complaint desk",
+   "t": "It also asked for one redress agency and the same basic rights for all financial consumers.",
    "s": [
     [
-     "Arthapedia on the FSLRC",
-     "https://ies.gov.in/arthapedia/concept/financial-sector-legislative-reforms-commission-fslrc"
-    ],
-    [
-     "News report on the unified agency",
-     "https://jpmc.iiit.ac.in/static/news_pages/2736.html"
+     "PRS summary, Financial Sector Legislative Reforms Commission",
+     "https://prsindia.org/policy/report-summaries/financial-sector-legislative-reforms-commission"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "Its reasons",
-   "t": "The same protection for every consumer, savings of scale, and no gaps between regulators.",
+   "k": "For a merger",
+   "h": "Precedent",
+   "t": "The Forward Markets Commission was merged with SEBI on 28 September 2015.",
    "s": [
     [
-     "News report on the unified agency",
-     "https://jpmc.iiit.ac.in/static/news_pages/2736.html"
+     "PIB on the merger of FMC with SEBI",
+     "https://www.pib.gov.in/newsite/printrelease.aspx?relid=128260"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "What it kept apart",
-   "t": "RBI would keep banking and payments. A separate redress agency and an appellate tribunal were also proposed.",
+   "k": "Against a merger",
+   "h": "Different promises",
+   "t": "Insurance is a promise for 20 to 30 years and needs capital checks. Shares need disclosure. One body may do neither well (our reading).",
    "s": [
     [
-     "Arthapedia on the FSLRC",
-     "https://ies.gov.in/arthapedia/concept/financial-sector-legislative-reforms-commission-fslrc"
-    ],
-    [
-     "News report on the unified agency",
-     "https://jpmc.iiit.ac.in/static/news_pages/2736.html"
+     "Financial Sector Legislative Reforms Commission report",
+     "https://dea.gov.in/files/other_reports_documents/FSLRCReportVol1.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "The case for merger today",
-   "t": "One company group now sells funds, insurance and pensions. One regulator can see the whole risk.",
+   "k": "Against a merger",
+   "h": "Lesson from abroad",
+   "t": "The UK broke up its single regulator, the FSA, in 2013 after the global crisis (standard text).",
    "s": [
     [
-     "News report on the unified agency",
-     "https://jpmc.iiit.ac.in/static/news_pages/2736.html"
+     "PRS summary, Financial Sector Legislative Reforms Commission",
+     "https://prsindia.org/policy/report-summaries/financial-sector-legislative-reforms-commission"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "The case against",
-   "t": "Insurance is a promise for decades and needs checks on solvency. Share markets need quick action on fraud. One body may do both badly.",
+   "k": "Middle path in use",
+   "h": "Coordination",
+   "t": "The Financial Stability and Development Council, set up in 2010, brings regulators together. The Commission wanted it to be made statutory.",
    "s": [
     [
-     "Nishith Desai on the ULIP row",
-     "https://nishithdesai.com/fileadmin/user_upload/pdfs/SEBI-IRDA_ULIP_row-_What_do_legal_experts_think-.pdf"
+     "PRS summary, Financial Sector Legislative Reforms Commission",
+     "https://prsindia.org/policy/report-summaries/financial-sector-legislative-reforms-commission"
     ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "A middle path",
-   "t": "A Financial Stability and Development Council can settle disputes without a full merger.",
-   "s": [
-    [
-     "Arthapedia on the FSLRC",
-     "https://ies.gov.in/arthapedia/concept/financial-sector-legislative-reforms-commission-fslrc"
-    ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Same product, same rule",
-   "t": "Make common rules on fees, disclosure and mis-selling for all investment-type products.",
+   "h": "Regulate the product",
+   "t": "Let the nature of the product decide the regulator, whoever sells it (our suggestion).",
    "s": [
     [
-     "News report on the unified agency",
-     "https://jpmc.iiit.ac.in/static/news_pages/2736.html"
+     "PRS on the 2010 Ordinance on ULIPs",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2010/ulip_ordinance-2.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
    "h": "One complaint window",
-   "t": "Set up the single Financial Redress Agency that the Commission proposed.",
+   "t": "Start with a common redress body, which is easier than merging regulators.",
    "s": [
     [
-     "Arthapedia on the FSLRC",
-     "https://ies.gov.in/arthapedia/concept/financial-sector-legislative-reforms-commission-fslrc"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Independence by law",
-   "t": "Give regulators fixed terms and separate their judging work from rule-making.",
-   "s": [
-    [
-     "News report on the unified agency",
-     "https://jpmc.iiit.ac.in/static/news_pages/2736.html"
+     "PRS summary, Financial Sector Legislative Reforms Commission",
+     "https://prsindia.org/policy/report-summaries/financial-sector-legislative-reforms-commission"
     ]
    ]
   }

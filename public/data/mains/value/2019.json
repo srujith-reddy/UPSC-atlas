@@ -1185,159 +1185,222 @@
  ],
  "cse-mains-2019-gs2-02": [
   {
-   "k": "data",
+   "k": "Legal basis",
    "h": "Origin",
-   "t": "Article 323A came with the 42nd Amendment. The Tribunal was set up by an Act of 1985 to take service cases out of the High Courts.",
+   "t": "Article 323A, and the Administrative Tribunals Act, 1985. It began work in November 1985.",
    "s": [
     [
-     "Drishti IAS: Tribunals Reforms Act, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/tribunals-reforms-act-2026"
+     "Text of Article 323A",
+     "https://www.constitutionofindia.net/articles/article-323a-administrative-tribunals/"
+    ],
+    [
+     "PIB on the CAT conference, September 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2168512&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Cases decided",
-   "t": "From 1985 to July 2025 it received about 9.73 lakh cases and decided 9.04 lakh, a disposal rate of 92.89%.",
+   "k": "Legal basis",
+   "h": "Who sits",
+   "t": "A chairman and members, both judicial and administrative. A judicial member is on each two-member bench (standard text).",
    "s": [
     [
-     "PIB: Central Administrative Tribunal case numbers, 2025",
-     "https://pib.gov.in/PressReleasePage.aspx?PRID=2168512"
+     "PIB on the CAT conference, September 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2168512&reg=3&lang=2"
+    ]
+   ]
+  },
+  {
+   "k": "Signs of an independent judicial authority",
+   "h": "Own procedure",
+   "t": "It follows natural justice and is not tied to the Civil Procedure Code.",
+   "s": [
+    [
+     "PIB on the CAT conference, September 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2168512&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "L. Chandra Kumar, 1997",
-   "t": "The Court called tribunals the first court in their field, but kept their orders under review by a two-judge bench of the High Court. Independence is real but not final.",
+   "k": "Signs of an independent judicial authority",
+   "h": "Contempt",
+   "t": "It has the same power as a High Court to punish contempt (Section 17). The Supreme Court upheld this in 2000.",
    "s": [
     [
-     "Drishti IAS: India’s new tribunal framework",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-new-tribunal-framework"
+     "T. Sudhakar Prasad judgment, 2000",
+     "https://indiankanoon.org/doc/727569/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "How it works like a court",
-   "t": "It is guided by natural justice and is not tied to the Code of Civil Procedure. The Delhi High Court has accepted its power to punish for contempt.",
+   "k": "Signs of an independent judicial authority",
+   "h": "Can test laws",
+   "t": "It can decide if a service rule breaks the Constitution, except its own parent Act (Chandra Kumar, 1997).",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-2"
+     "Tribunal Reforms judgment, November 2025",
+     "https://api.sci.gov.in/supremecourt/2021/20410/20410_2021_1_1502_66136_Judgement_19-Nov-2025.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "What still limits it",
-   "t": "The government is the main party before it and also controlled its appointments. The 2026 Act now gives selection to a judge-led committee and a National Tribunals Commission.",
+   "k": "Signs of an independent judicial authority",
+   "h": "Cases",
+   "t": "9,72,720 filed and 9,03,617 disposed of up to July 2025.",
    "s": [
     [
-     "Drishti IAS: India’s new tribunal framework",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-new-tribunal-framework"
+     "PIB on the CAT conference, September 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2168512&reg=3&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Limits on independence",
+   "h": "High Court above it",
+   "t": "Since 1997 its orders go first to a Division Bench of the High Court.",
+   "s": [
+    [
+     "Tribunal Reforms judgment, November 2025",
+     "https://api.sci.gov.in/supremecourt/2021/20410/20410_2021_1_1502_66136_Judgement_19-Nov-2025.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Limits on independence",
+   "h": "Ministry behind it",
+   "t": "Funds and posts come from the Personnel Ministry, whose officers are often the other party (our reading).",
+   "s": [
+    [
+     "Tribunal Reforms judgment, November 2025",
+     "https://api.sci.gov.in/supremecourt/2021/20410/20410_2021_1_1502_66136_Judgement_19-Nov-2025.pdf"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Benches close to people",
-   "t": "Hold regular circuit sittings in every State, since the Law Commission wanted benches wherever a High Court sits.",
+   "h": "Shift selection",
+   "t": "Let the new National Tribunals Commission fill posts within three months, as the 2026 Act says.",
    "s": [
     [
-     "PRS: Law Commission’s 272nd Report on tribunals",
-     "https://PRSINDIA.org/files/policy/policy_committee_reports/Law%20Commission%20Report%20Summary-%20Assessment%20of%20Statutory%20Frameworks%20of%20Tribunals%20in%20India.pdf"
+     "PRS on the Tribunals Reforms Bill, 2026",
+     "https://prsindia.org/billtrack/the-tribunals-reforms-bill-2026"
     ]
    ]
   }
  ],
  "cse-mains-2019-gs2-14": [
   {
-   "k": "data",
-   "h": "Adviser",
-   "t": "Article 76 asks the Attorney General to advise the Union on legal matters that the President refers.",
+   "k": "Articles to cite",
+   "h": "Article 76",
+   "t": "Qualified to be a Supreme Court judge, appointed by the President, and holds office at the President’s pleasure.",
    "s": [
     [
-     "Drishti IAS: Attorney General of India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/attorney-general-of-india"
+     "Text of Article 76",
+     "https://www.constitutionofindia.net/articles/article-76-attorney-general-for-india/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Lawyer",
-   "t": "The Attorney General appears for the Union in the Supreme Court and in High Court cases that concern it, and in references under Article 143.",
+   "k": "Articles to cite",
+   "h": "Right of audience",
+   "t": "In all courts in India.",
    "s": [
     [
-     "Drishti IAS: Attorney General of India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/attorney-general-of-india"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Voice in Parliament",
-   "t": "Article 88 gives a right to speak in both Houses and their committees without a vote. No other government lawyer has this.",
-   "s": [
-    [
-     "Drishti IAS: Is the Attorney General independent?",
-     "https://www.drishtiias.com/mains-practice-question/question-8943"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "More than a government servant",
-   "t": "The Solicitor General and other law officers are not named in the Constitution. The Attorney General is, and is not a member of the Cabinet.",
-   "s": [
-    [
-     "Drishti IAS: Is the Attorney General independent?",
-     "https://www.drishtiias.com/mains-practice-question/question-8943"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Role beyond the government",
-   "t": "Private pleas for contempt of the Supreme Court need the consent of a law officer. In 2018 the Attorney General stepped aside from such pleas in the Sabarimala matter.",
-   "s": [
-    [
-     "LiveLaw: Attorney General steps aside in Sabarimala contempt pleas",
-     "https://livelaw.in/sabarimala-attorney-general-withdraws-from-hearing-sanction-petitions-for-contempt-action"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Limit",
-   "t": "The office is held during the pleasure of the President, unlike the CAG, who can be removed only like a Supreme Court judge.",
-   "s": [
-    [
-     "Drishti IAS: Attorney General and Advocate General",
-     "https://www.drishtiias.com/sambhav-daily-answer-writing-practice/papers/sambhav-2025/attorney-general-of-india-and-the-advocate-general-of-a-state-serve-as-the-chief-legal-advisors-to-the-government/print"
+     "Text of Article 76",
+     "https://www.constitutionofindia.net/articles/article-76-attorney-general-for-india/"
     ]
    ]
   },
   {
-   "k": "way",
-   "h": "Fixed term",
-   "t": "A term of three to five years would let the office give unwelcome advice without fear.",
+   "k": "Articles to cite",
+   "h": "Article 88",
+   "t": "May speak in either House and in committees, but cannot vote.",
    "s": [
     [
-     "Drishti IAS: Attorney General and Advocate General",
-     "https://www.drishtiias.com/sambhav-daily-answer-writing-practice/papers/sambhav-2025/attorney-general-of-india-and-the-advocate-general-of-a-state-serve-as-the-chief-legal-advisors-to-the-government/print"
+     "Text of Article 88",
+     "https://www.constitutionofindia.net/articles/article-88-rights-of-ministers-and-attorney-general-as-respects-houses/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "As legal adviser",
+   "h": "To government",
+   "t": "Advice on law referred by the President. It also argues in references under Article 143.",
+   "s": [
+    [
+     "Practice and Procedure of Parliament, Lok Sabha Secretariat",
+     "https://sansad.in/uploads/Practice_and_Procedure_of_Parliament_7th_ed_2016_English_a1df958066.pdf?updated_at=2022-09-13T06%3A19%3A46.562Z"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "As legal adviser",
+   "h": "To Parliament also",
+   "t": "The House has taken the office’s opinion, for example on the Bill on lapse under Article 107 in 1957.",
+   "s": [
+    [
+     "Practice and Procedure of Parliament, Lok Sabha Secretariat",
+     "https://sansad.in/uploads/Practice_and_Procedure_of_Parliament_7th_ed_2016_English_a1df958066.pdf?updated_at=2022-09-13T06%3A19%3A46.562Z"
     ]
    ]
+  },
+  {
+   "k": "More than the government’s lawyer",
+   "h": "Contempt gate",
+   "t": "A private person needs the Attorney-General’s consent to start criminal contempt in the Supreme Court (standard text).",
+   "s": [
+    [
+     "Text of Article 129",
+     "https://www.constitutionofindia.net/articles/article-129-supreme-court-to-be-a-court-of-record/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "More than the government’s lawyer",
+   "h": "Duty to the court",
+   "t": "Helps the Court when a law’s validity is in question, and is the leader of the Bar (standard text).",
+   "s": [
+    [
+     "Text of Article 76",
+     "https://www.constitutionofindia.net/articles/article-76-attorney-general-for-india/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Limits",
+   "h": "Not in the Cabinet",
+   "t": "Unlike in the UK, the post is not a Minister’s. Not a full-time servant either, and may take private cases with limits (standard text).",
+   "s": [
+    [
+     "Constituent Assembly, 7 January 1949",
+     "https://www.constitutionofindia.net/debates/07-jan-1949/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Limits",
+   "h": "No duty to resign",
+   "t": "In January 1949 an amendment wanted the post to end with the Prime Minister’s resignation. It was not adopted, and is now only a custom.",
+   "s": [
+    [
+     "Constituent Assembly, 7 January 1949",
+     "https://www.constitutionofindia.net/debates/07-jan-1949/"
+    ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2019-gs2-15": [

@@ -884,98 +884,121 @@
  ],
  "cse-mains-2023-gs2-07": [
   {
-   "k": "case",
-   "h": "Google and Android, 2022",
-   "t": "The Commission fined Google Rs 936.44 crore over its Play Store payment rules, after a separate penalty that month over Android phones.",
+   "k": "Law to cite",
+   "h": "Section 4, Competition Act 2002",
+   "t": "Being dominant is not an offence. Abuse is: unfair terms, blocking rivals, or using one market to enter another (standard text).",
    "s": [
     [
-     "Drishti IAS: CCI penalty on Google",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/cci-penalty-on-google"
-    ],
-    [
-     "Drishti IAS: Policing digital giants",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/challenges-in-policing-digital-giants"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "WhatsApp and Meta, 2024",
-   "t": "It fined Meta Rs 213.14 crore because the 2021 privacy policy forced users to accept data sharing with no way to opt out.",
-   "s": [
-    [
-     "MediaNama: WhatsApp case in the Supreme Court, 2026",
-     "https://www.medianama.com/2026/02/223-whatsapp-privacy-policy-cci-penalty-meta-appeal-supreme-court/"
+     "NCLAT, Google v. CCI, March 2023",
+     "https://indiankanoon.org/doc/54000789/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "What the appeals did",
-   "t": "In November 2025 the appellate tribunal kept the penalty but lifted the five-year ban on data sharing, subject to real user choice. The matter reached the Supreme Court in 2026.",
+   "k": "Recent decisions",
+   "h": "Google Android, 2022",
+   "t": "Fine of ₹1,337.76 crore for forcing its apps on phone makers. The appeal tribunal upheld the fine in March 2023 but dropped some directions.",
    "s": [
     [
-     "MediaNama: WhatsApp case in the Supreme Court, 2026",
-     "https://www.medianama.com/2026/02/223-whatsapp-privacy-policy-cci-penalty-meta-appeal-supreme-court/"
+     "NCLAT, Google v. CCI, March 2023",
+     "https://indiankanoon.org/doc/54000789/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "Committee on Digital Competition Law",
-   "t": "It proposed a separate law with rules set in advance for very large digital firms, instead of acting only after harm is done.",
+   "k": "Recent decisions",
+   "h": "Google Android TV, April 2025",
+   "t": "First big settlement: Google paid ₹20.24 crore and agreed to change its terms.",
    "s": [
     [
-     "Drishti IAS: Policing digital giants",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/challenges-in-policing-digital-giants"
+     "Economic Laws Practice, competition review 2025",
+     "https://elplaw.in/wp-content/uploads/2026/01/Competition-YIR-Newsletter.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "Standing Committee on Finance, 2022-23",
-   "t": "It asked for a shift from checking conduct after markets are captured to checking it before that happens.",
+   "k": "Recent decisions",
+   "h": "Meta and WhatsApp",
+   "t": "Fined ₹213.14 crore in November 2024 for a “take it or leave it” privacy policy. The tribunal kept the fine in 2025. Meta went to the Supreme Court.",
    "s": [
     [
-     "Drishti IAS: Policing digital giants",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/challenges-in-policing-digital-giants"
+     "Medianama on the Meta-WhatsApp case, 2026",
+     "https://www.medianama.com/2026/01/223-competition-penalty-abuse-finding-meta-whatsapp-supreme-court/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Origin of the Commission",
-   "t": "The Raghavan Committee’s advice led to the Competition Act, 2002, which replaced the older monopolies law of 1969. The body has worked fully since 2009.",
+   "k": "Recent decisions",
+   "h": "Schott Glass, May 2025",
+   "t": "The Supreme Court ruled for a German firm: the Commission must prove actual or likely harm to competition.",
    "s": [
     [
-     "Drishti IAS: CCI penalty on Google",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/cci-penalty-on-google"
+     "Economic Laws Practice, competition review 2025",
+     "https://elplaw.in/wp-content/uploads/2026/01/Competition-YIR-Newsletter.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "practice",
-   "h": "Action abroad",
-   "t": "A US court found in 2024 that Google broke the Sherman Act by keeping a monopoly in search.",
+   "k": "New powers",
+   "h": "2023 amendment",
+   "t": "Settlements and commitments, and a fine based on global turnover. Apple has challenged the global turnover rule (standard text for the amendment).",
    "s": [
     [
-     "Drishti IAS: Policing digital giants",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/challenges-in-policing-digital-giants"
+     "Economic Laws Practice, competition review 2025",
+     "https://elplaw.in/wp-content/uploads/2026/01/Competition-YIR-Newsletter.pdf"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Limits",
+   "h": "Slow for fast markets",
+   "t": "Google’s case began in 2019 and the final word is still in appeal. A rival may close by then (our reading).",
+   "s": [
+    [
+     "NCLAT, Google v. CCI, March 2023",
+     "https://indiankanoon.org/doc/54000789/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Committee recommendation",
+   "h": "Committee on Digital Competition Law, 2024",
+   "t": "Set rules in advance for a few very large digital firms, instead of acting after harm (standard text).",
+   "s": [
+    [
+     "Economic Laws Practice, competition review 2025",
+     "https://elplaw.in/wp-content/uploads/2026/01/Competition-YIR-Newsletter.pdf"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Faster final word",
-   "t": "Set up a dedicated competition bench in the appellate tribunal, so that a penalty is settled within a year.",
+   "h": "Digital team",
+   "t": "Use the Commission’s own data scientists, and give interim orders within 90 days (our suggestion).",
    "s": [
     [
-     "MediaNama: WhatsApp case in the Supreme Court, 2026",
-     "https://www.medianama.com/2026/02/223-whatsapp-privacy-policy-cci-penalty-meta-appeal-supreme-court/"
+     "Economic Laws Practice, competition review 2025",
+     "https://elplaw.in/wp-content/uploads/2026/01/Competition-YIR-Newsletter.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Protect start-ups in the test",
+   "t": "Keep the size limit high, so that Indian start-ups are not caught (our suggestion).",
+   "s": [
+    [
+     "Economic Laws Practice, competition review 2025",
+     "https://elplaw.in/wp-content/uploads/2026/01/Competition-YIR-Newsletter.pdf"
     ]
    ]
   }

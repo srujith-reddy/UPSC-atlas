@@ -1173,83 +1173,109 @@
  ],
  "cse-mains-2024-gs2-04": [
   {
-   "k": "judgement",
-   "h": "Supreme Court, 2012",
-   "t": "While rejecting a plea against the CAG’s coal and spectrum reports, the Court said the CAG is not a mere “munim” or accountant and can examine how government uses resources.",
+   "k": "Difference in one line",
+   "h": "Legality and propriety",
+   "t": "Legality asks if the rule allowed it. Propriety asks if a careful person would spend own money this way (standard text).",
    "s": [
     [
-     "DNA: Supreme Court on CAG’s power to examine policy",
-     "https://www.dnaindia.com/india/report-cag-isn-t-a-munim-can-examine-govt-policy-sc-1747764"
+     "CAG of India, FAQs",
+     "https://cag.gov.in/en/faqs"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "What propriety audit asks",
-   "t": "The Public Accounts Committee works with four kinds of CAG audit: accounting, regularity, propriety and performance. Propriety looks at waste and poor judgement even when the rules were followed.",
+   "k": "Basis",
+   "h": "The CAG’s own words",
+   "t": "Reports comment on the “regularity, propriety and effectiveness of expenditure”.",
    "s": [
     [
-     "Drishti IAS: Public Accounts Committee",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/public-accounts-committee-1"
+     "CAG of India, FAQs",
+     "https://cag.gov.in/en/faqs"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "2G spectrum",
-   "t": "The CAG put the presumed loss from the way spectrum was given out at Rs 1.76 lakh crore. The point was fairness of the decision, and not only its paperwork.",
+   "k": "Basis",
+   "h": "Supreme Court, 2013",
+   "t": "“CAG examines the propriety, legality and validity of all expenses incurred by the Government.”",
    "s": [
     [
-     "Drishti IAS: Comptroller and Auditor General",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/comptroller-and-auditor-general-of-india-1"
+     "CAG, important judgments",
+     "https://www.cag.gov.in/uploads/media/Important-Judgements-20200729003112.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Ayushman Bharat audit",
-   "t": "The CAG found about 7.5 lakh beneficiaries linked to a single mobile number. This kind of check protects value for money.",
+   "k": "Basis",
+   "h": "Constituent Assembly",
+   "t": "30 May 1949: a member called the office “the watch-dog of our finance”.",
    "s": [
     [
-     "Drishti IAS: Ambedkar on the CAG",
-     "https://www.drishtiias.com/mains-practice-question/question-8315"
+     "Constituent Assembly, 30 May 1949",
+     "https://www.constitutionofindia.net/debates/30-may-1949/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Fewer reports",
-   "t": "Reports tabled on the Union government fell from 53 in 2015 to 18 in 2023, and audit staff fell from 48,253 to 41,675 between 2013-14 and 2021-22.",
+   "k": "Example",
+   "h": "Lawful but not proper",
+   "t": "A department buys costly equipment in March to finish its budget and never opens it. Each voucher is legal (our example).",
    "s": [
     [
-     "Drishti IAS: Comptroller and Auditor General",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/comptroller-and-auditor-general-of-india-1"
+     "CAG of India, FAQs",
+     "https://cag.gov.in/en/faqs"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Example",
+   "h": "Third step",
+   "t": "Performance audit looks at results. The Court allowed it in 2012.",
+   "s": [
+    [
+     "CAG, important judgments",
+     "https://www.cag.gov.in/uploads/media/Important-Judgements-20200729003112.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Limits",
+   "h": "Not a policy judge",
+   "t": "It may show the cost of a choice, but not choose for the elected government (our reading).",
+   "s": [
+    [
+     "CAG, important judgments",
+     "https://www.cag.gov.in/uploads/media/Important-Judgements-20200729003112.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Limits",
+   "h": "After the event",
+   "t": "The Court noted that the duty arises “only after the expenditure has incurred”.",
+   "s": [
+    [
+     "CAG, important judgments",
+     "https://www.cag.gov.in/uploads/media/Important-Judgements-20200729003112.pdf"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Time limit for tabling",
-   "t": "Fix a date by which every CAG report must be placed before the House after it is submitted.",
+   "h": "Audit while spending",
+   "t": "Use live data from the public finance system, to warn before money is lost (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Comptroller and Auditor General",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/comptroller-and-auditor-general-of-india-1"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Update the 1971 Act",
-   "t": "Amend the CAG Act to cover new forms of spending and give set dates for departments to hand over records.",
-   "s": [
-    [
-     "Drishti IAS: Comptroller and Auditor General",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/comptroller-and-auditor-general-of-india-1"
+     "CAG of India, FAQs",
+     "https://cag.gov.in/en/faqs"
     ]
    ]
   }
