@@ -1031,104 +1031,97 @@
  ],
  "cse-mains-2012-gs2-02e": [
   {
-   "k": "data",
-   "h": "The targets",
-   "t": "Eight goals for 2015, set at the UN in 2000: poverty, schooling, women, child and mother health, disease, environment and partnership.",
+   "k": "Goals",
+   "h": "Eight goals by 2015",
+   "t": "Set at the UN in 2000: poverty, schooling, women, child and mother health, disease, environment, partnership.",
    "s": [
     [
-     "MoSPI: Millennium Development Goals, 2015",
-     "https://www.mospi.gov.in/sites/default/files/statistical_year_book_india_2015/ch45.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Success: poverty and disease",
-   "t": "The poverty goal was met early. In India, new HIV infections fell 57% from 2000 to 2011.",
-   "s": [
-    [
-     "MoSPI: Millennium Development Goals, 2015",
+     "Statistics Ministry on the MDGs",
      "https://www.mospi.gov.in/sites/default/files/statistical_year_book_india_2015/ch45.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Concern: mothers and children",
-   "t": "India had 49 child deaths per 1,000 births in 2013, against a target of 42. Maternal deaths were 167, against 109.",
+   "k": "Success",
+   "h": "India",
+   "t": "New HIV infections fell by 57% from 2000 to 2011.",
    "s": [
     [
-     "MoSPI: Millennium Development Goals, 2015",
+     "Statistics Ministry on the MDGs",
      "https://www.mospi.gov.in/sites/default/files/statistical_year_book_india_2015/ch45.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Concern: uneven results",
-   "t": "World gains came largely from China and India. Much of Africa was left behind.",
+   "k": "Success",
+   "h": "World",
+   "t": "The poverty goal was met before 2015, mainly through China and India (standard text).",
    "s": [
     [
-     "Drishti IAS: Pandemic Agreement adopted, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/who-endorses-global-pandemic-agreement"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Concern: weak design",
-   "t": "The goals were made by experts, looked at averages and said little on inequality or human rights.",
-   "s": [
-    [
-     "MoSPI: Millennium Development Goals, 2015",
+     "Statistics Ministry on the MDGs",
      "https://www.mospi.gov.in/sites/default/files/statistical_year_book_india_2015/ch45.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "What followed",
-   "t": "17 Sustainable Development Goals (2015), made with wide talks and meant for rich countries as well.",
-   "s": [
-    [
-     "MoSPI: Millennium Development Goals, 2015",
-     "https://www.mospi.gov.in/sites/default/files/statistical_year_book_india_2015/ch45.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "The problem repeats",
-   "t": "Climate finance and aid still fall short, and the US left many UN bodies in 2026.",
-   "s": [
-    [
-     "Drishti IAS: US retreat from multilateralism",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/us-retreat-from-multilateralism"
     ]
    ],
    "top": 1
   },
   {
-   "k": "way",
-   "h": "Count the poorest first",
-   "t": "Report results for the bottom fifth of each country, not only the average.",
+   "k": "Concern",
+   "h": "Child deaths",
+   "t": "India was at 49 per 1,000 births in 2013. The target was 42.",
    "s": [
     [
-     "MoSPI: Millennium Development Goals, 2015",
+     "Statistics Ministry on the MDGs",
      "https://www.mospi.gov.in/sites/default/files/statistical_year_book_india_2015/ch45.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "way",
-   "h": "Money by formula",
-   "t": "Fix aid by need, with a public list of who has paid.",
+   "k": "Concern",
+   "h": "Mothers",
+   "t": "167 deaths per lakh births, against a target of 109.",
    "s": [
     [
-     "Drishti IAS: Voice of the Global South",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-s-role-in-amplifying-the-voice-of-the-global-south"
+     "Statistics Ministry on the MDGs",
+     "https://www.mospi.gov.in/sites/default/files/statistical_year_book_india_2015/ch45.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Concern",
+   "h": "Averages hide",
+   "t": "A country can reach the goal while its poorest do not (our reading).",
+   "s": [
+    [
+     "Statistics Ministry on the MDGs",
+     "https://www.mospi.gov.in/sites/default/files/statistical_year_book_india_2015/ch45.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Concern",
+   "h": "Money",
+   "t": "Most rich countries did not give the promised 0.7% of income as aid (standard text).",
+   "s": [
+    [
+     "Statistics Ministry on the MDGs",
+     "https://www.mospi.gov.in/sites/default/files/statistical_year_book_india_2015/ch45.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "What followed",
+   "h": "SDGs, 2015",
+   "t": "17 goals, for rich countries too.",
+   "s": [
+    [
+     "Statistics Ministry on the MDGs",
+     "https://www.mospi.gov.in/sites/default/files/statistical_year_book_india_2015/ch45.pdf"
     ]
    ]
   }
@@ -2322,75 +2315,64 @@
  ],
  "cse-mains-2012-gs2-03g": [
   {
-   "k": "data",
-   "h": "Meaning",
-   "t": "“Permanent agriculture”: a farm planned like a forest, where plants, animals, water and people support each other.",
+   "k": "Meaning",
+   "h": "Permanent agriculture",
+   "t": "A farm planned like a forest, where plants, animals and water help each other.",
    "s": [
     [
-     "Down To Earth: permaculture",
+     "Down To Earth on permaculture",
      "https://www.downtoearth.org.in/environment/new-civilisation-primitive-wisdom-59125"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Meaning",
    "h": "Origin",
-   "t": "Bill Mollison gave the idea in Australia in the 1970s. It has spread to about 140 countries.",
+   "t": "Bill Mollison, Australia, 1970s.",
    "s": [
     [
-     "Down To Earth: permaculture",
+     "Down To Earth on permaculture",
      "https://www.downtoearth.org.in/environment/new-civilisation-primitive-wisdom-59125"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Example: food forest",
-   "t": "Aranya farm in Telangana grows over 100 kinds of plants on 10 acres.",
+   "k": "Three examples",
+   "h": "Food forest",
+   "t": "Aranya farm in Telangana: over 100 kinds of plants on 10 acres.",
    "s": [
     [
-     "Down To Earth: permaculture",
+     "Down To Earth on permaculture",
      "https://www.downtoearth.org.in/environment/new-civilisation-primitive-wisdom-59125"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Example: rain harvesting",
-   "t": "Gaddam farm in Telangana saved rain and recharged four borewells.",
+   "k": "Three examples",
+   "h": "Rain harvesting",
+   "t": "Gaddam farm in Telangana recharged four borewells.",
    "s": [
     [
-     "Down To Earth: permaculture",
+     "Down To Earth on permaculture",
      "https://www.downtoearth.org.in/environment/new-civilisation-primitive-wisdom-59125"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Example: many crops together",
-   "t": "A farmer who mixed crops and used farm waste cut input cost by 20 to 25%.",
+   "k": "Three examples",
+   "h": "Mixed crops",
+   "t": "A farmer cut input cost by 20 to 25% with farm waste and many crops.",
    "s": [
     [
-     "Down To Earth: permaculture",
+     "Down To Earth on permaculture",
      "https://www.downtoearth.org.in/environment/new-civilisation-primitive-wisdom-59125"
     ]
    ],
    "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Small land is enough",
-   "t": "Half a hectare can feed a family of four.",
-   "s": [
-    [
-     "Down To Earth: permaculture",
-     "https://www.downtoearth.org.in/environment/new-civilisation-primitive-wisdom-59125"
-    ]
-   ]
   }
  ],
  "cse-mains-2012-gs1-04d": [
@@ -2433,418 +2415,367 @@
  ],
  "cse-mains-2012-gs2-03e": [
   {
-   "k": "data",
-   "h": "The landing",
-   "t": "On 6 August 2012, a “sky crane” lowered it by cable into Gale crater.",
+   "k": "Possibilities",
+   "h": "Past life",
+   "t": "Curiosity found that Gale Crater once had water and conditions fit for microbes.",
    "s": [
     [
-     "Wikipedia: Curiosity rover",
-     "https://en.wikipedia.org/wiki/Curiosity_(rover)"
+     "NASA on Curiosity’s science",
+     "https://science.nasa.gov/mission/msl-curiosity/science-highlights/?linkId=555031375"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Possibility: past life",
-   "t": "It found that ancient Mars had conditions fit for microbes.",
+   "k": "Possibilities",
+   "h": "Building blocks",
+   "t": "Organic molecules in old mud rock.",
    "s": [
     [
-     "Wikipedia: Curiosity rover",
-     "https://en.wikipedia.org/wiki/Curiosity_(rover)"
+     "NASA on Curiosity’s science",
+     "https://science.nasa.gov/mission/msl-curiosity/science-highlights/?linkId=555031375"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Possibility: building blocks",
-   "t": "Over 20 organic molecules were found in rock about 3.5 billion years old.",
+   "k": "Possibilities",
+   "h": "Limit",
+   "t": "This is not proof of life (our reading).",
    "s": [
     [
-     "Wikipedia: Curiosity rover",
-     "https://en.wikipedia.org/wiki/Curiosity_(rover)"
+     "NASA on Curiosity’s science",
+     "https://science.nasa.gov/mission/msl-curiosity/science-highlights/?linkId=555031375"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Honest limit",
-   "t": "These molecules may have come from meteorites. Life itself is not proved.",
+   "k": "Benefits",
+   "h": "Human trips",
+   "t": "Its radiation readings help plan shields for crews.",
    "s": [
     [
-     "Wikipedia: Curiosity rover",
-     "https://en.wikipedia.org/wiki/Curiosity_(rover)"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Benefit: human trips",
-   "t": "Its radiation readings help plan shields for future crews.",
-   "s": [
-    [
-     "Wikipedia: Curiosity rover",
-     "https://en.wikipedia.org/wiki/Curiosity_(rover)"
+     "NASA on Curiosity’s science",
+     "https://science.nasa.gov/mission/msl-curiosity/science-highlights/?linkId=555031375"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Benefit: heavy landing",
-   "t": "The sky crane showed how to land heavy loads gently.",
+   "k": "Benefits",
+   "h": "Heavy landing",
+   "t": "The “sky crane” showed how to set down a one-tonne load (standard text).",
    "s": [
     [
-     "Wikipedia: Curiosity rover",
-     "https://en.wikipedia.org/wiki/Curiosity_(rover)"
+     "NASA on Curiosity’s science",
+     "https://science.nasa.gov/mission/msl-curiosity/science-highlights/?linkId=555031375"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Benefit: long-life power",
-   "t": "Its plutonium battery still gives about 100 watts after 14 years.",
+   "k": "Benefits",
+   "h": "Earth’s future",
+   "t": "How Mars lost its water and air helps us study climate (our reading).",
    "s": [
     [
-     "Wikipedia: Curiosity rover",
-     "https://en.wikipedia.org/wiki/Curiosity_(rover)"
+     "NASA on Curiosity’s science",
+     "https://science.nasa.gov/mission/msl-curiosity/science-highlights/?linkId=555031375"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "case",
-   "h": "India’s place",
-   "t": "India’s Mars Orbiter Mission reached Mars in 2014, at its first try.",
+   "k": "Benefits",
+   "h": "India",
+   "t": "Mangalyaan reached Mars in 2014 at the first try (standard text).",
    "s": [
     [
-     "Drishti IAS: India’s space sector, the next leap",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-space-sector-the-next-leap"
+     "NASA on Curiosity’s science",
+     "https://science.nasa.gov/mission/msl-curiosity/science-highlights/?linkId=555031375"
     ]
    ]
   }
  ],
  "cse-mains-2012-gs2-01d": [
   {
-   "k": "data",
-   "h": "The need",
-   "t": "More people must be fed from the same land and less water by 2050.",
+   "k": "Against hunger",
+   "h": "More grain",
+   "t": "India’s genome-edited rice, 2025: 19% more yield.",
    "s": [
     [
-     "Drishti IAS: GM crops, Oct 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/gm-crops-and-indias-agricultural-future"
+     "PIB on genome-edited rice, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2126802&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Genomics: find useful genes",
-   "t": "Reading a plant’s genes shows which one gives more grain or fights drought.",
+   "k": "Against hunger",
+   "h": "Bad land",
+   "t": "Pusa DST Rice 1 gives 9.66% to 30.4% more in salty and alkaline soil.",
    "s": [
     [
-     "Drishti IAS: Genome-edited crops",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-policy-shift-toward-genome-edited-crops"
+     "PIB on genome-edited rice, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2126802&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "More food",
-   "t": "Edited Samba Mahsuri rice gives about 19% more.",
+   "k": "Against hunger",
+   "h": "Speed",
+   "t": "Markers and gene maps cut years from breeding (standard text).",
    "s": [
     [
-     "Drishti IAS: Genome-edited crops",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-policy-shift-toward-genome-edited-crops"
+     "PIB on genome-edited rice, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2126802&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Hard land",
-   "t": "Pusa DST Rice 1 gives 30.4% more in salty coastal soil.",
+   "k": "Against hunger",
+   "h": "Nutrition",
+   "t": "Iron and zinc-rich grain, called biofortified (standard text).",
    "s": [
     [
-     "Drishti IAS: Genome-edited rice",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/genome-edited-rice-varieties"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Environment: less nitrogen and water",
-   "t": "Kamala rice uses nitrogen better and ripens 15 to 20 days early.",
-   "s": [
-    [
-     "Drishti IAS: Genome-edited rice",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/genome-edited-rice-varieties"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Environment: less poison",
-   "t": "GM crops cut pesticide use by about 37% in world studies.",
-   "s": [
-    [
-     "Drishti IAS: GM crops, Oct 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/gm-crops-and-indias-agricultural-future"
+     "PIB on genome-edited rice, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2126802&reg=48&lang=2"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Faster work",
-   "t": "Gene editing can change a crop in one generation.",
+   "k": "For the environment",
+   "h": "Gas and water",
+   "t": "20% less greenhouse gas, and 7,500 million cubic metres of water saved.",
    "s": [
     [
-     "Drishti IAS: Genome-edited crops",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-policy-shift-toward-genome-edited-crops"
+     "PIB on genome-edited rice, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2126802&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Not enough alone",
-   "t": "Hunger is also about income and access. Seeds alone cannot end it (our reading).",
+   "k": "For the environment",
+   "h": "Less poison",
+   "t": "Pest-resistant plants need fewer sprays (standard text).",
    "s": [
     [
-     "Drishti IAS: GM crops, Oct 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/gm-crops-and-indias-agricultural-future"
+     "PIB on genome-edited rice, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2126802&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Risk: control of seeds",
-   "t": "Patents may put seeds in a few hands, so public research matters (our reading).",
+   "k": "Caution",
+   "h": "Hunger is also about income",
+   "t": "Sen: famine can come with food in the shops (standard text).",
    "s": [
     [
-     "Drishti IAS: National Biofoundry Network",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-biofoundry-network-and-bioeconomy"
+     "Banglapedia on the famine of 1943",
+     "https://en.banglapedia.org/index.php?title=Famine%2C_1943"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Caution",
+   "h": "Who owns the seed",
+   "t": "Patents may put seeds in a few hands (our reading).",
+   "s": [
+    [
+     "FAO Plant Treaty, overview",
+     "https://www.fao.org/plant-treaty/overview/en"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Read our old seeds",
-   "t": "Map the genes of traditional rice, millets and pulses in the gene bank (our suggestion).",
+   "h": "Map our old seeds",
+   "t": "Read the genes of traditional rice and millets in the national gene bank, and share the gain (our suggestion).",
    "s": [
     [
-     "Drishti IAS: WIPO treaty on traditional knowledge",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/wipo-treaty-protecting-genetic-resources-and-traditional-knowledge"
+     "FAO Plant Treaty, overview",
+     "https://www.fao.org/plant-treaty/overview/en"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Share the gain",
-   "t": "Pay communities whose seeds are used, as the 2001 plant variety law says.",
-   "s": [
-    [
-     "Drishti IAS: WIPO treaty on traditional knowledge",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/wipo-treaty-protecting-genetic-resources-and-traditional-knowledge"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2012-gs2-03a": [
   {
-   "k": "data",
-   "h": "Then and now",
-   "t": "Commercial surrogacy is now banned. It can bring 10 years in jail and a fine of 10 lakh rupees.",
+   "k": "Biological",
+   "h": "Whose child",
+   "t": "The 2024 rule lets a couple use a donor egg or sperm on medical need. One partner’s must be used.",
    "s": [
     [
-     "Drishti IAS: Surrogacy law",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/surrogacy-law"
+     "ThePrint on the surrogacy rule change, 2024",
+     "https://theprint.in/health/after-scs-nudge-centre-modifies-surrogacy-laws-allows-donor-gamete-in-case-of-medical-conditions/1975422"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Biological: whose child",
-   "t": "The law wants a genetic link with the parents. Donor eggs or sperm need a medical board’s note.",
+   "k": "Biological",
+   "h": "Mother’s health",
+   "t": "Hormones and repeat pregnancies are risky, so a woman may do it only once (standard text).",
    "s": [
     [
-     "Drishti IAS: Surrogacy law, rights and limits",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/surrogacy-law-in-india-rights-limitations"
+     "Supreme Court on surrogacy, 9 October 2025",
+     "https://api.sci.gov.in/supremecourt/2022/26590/26590_2022_5_1501_65011_Judgement_09-Oct-2025.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Biological: mother’s health",
-   "t": "She may be a surrogate only once, at 25 to 35 years, with a child of her own.",
+   "k": "Legal",
+   "h": "Ban on trade",
+   "t": "The 2021 Act bars commercial surrogacy and allows it only without pay.",
    "s": [
     [
-     "Drishti IAS: Surrogacy law, rights and limits",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/surrogacy-law-in-india-rights-limitations"
+     "Supreme Court on surrogacy, 9 October 2025",
+     "https://api.sci.gov.in/supremecourt/2022/26590/26590_2022_5_1501_65011_Judgement_09-Oct-2025.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Legal: who can ask",
-   "t": "A married couple, or a widow or divorced woman of 35 to 45.",
+   "k": "Legal",
+   "h": "Who",
+   "t": "Married couples: wife 23 to 50 years, husband 26 to 55, with no living child.",
    "s": [
     [
-     "Drishti IAS: Surrogacy law",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/surrogacy-law"
+     "Supreme Court on surrogacy, 9 October 2025",
+     "https://api.sci.gov.in/supremecourt/2022/26590/26590_2022_5_1501_65011_Judgement_09-Oct-2025.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Legal: second child",
-   "t": "The Supreme Court is looking at the ban on surrogacy for a second child.",
+   "k": "Legal",
+   "h": "Supreme Court, 2025",
+   "t": "The age limit does not hit couples who had frozen embryos before the law.",
    "s": [
     [
-     "Drishti IAS: Surrogacy law, rights and limits",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/surrogacy-law-in-india-rights-limitations"
+     "Supreme Court on surrogacy, 9 October 2025",
+     "https://api.sci.gov.in/supremecourt/2022/26590/26590_2022_5_1501_65011_Judgement_09-Oct-2025.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Ethical: use of poor women",
-   "t": "Payment can push them into it.",
+   "k": "Legal",
+   "h": "Baby Manji, 2008",
+   "t": "A Japanese couple’s divorce left a baby without papers (standard text).",
    "s": [
     [
-     "Drishti IAS: Surrogacy law, rights and limits",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/surrogacy-law-in-india-rights-limitations"
+     "Supreme Court on surrogacy, 9 October 2025",
+     "https://api.sci.gov.in/supremecourt/2022/26590/26590_2022_5_1501_65011_Judgement_09-Oct-2025.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Ethical: other side",
-   "t": "A full ban gives women’s labour no value and limits their choice.",
+   "k": "Ethical",
+   "h": "Poor women’s bodies",
+   "t": "Is it free choice, or need? (our reading)",
    "s": [
     [
-     "Drishti IAS: Surrogacy law",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/surrogacy-law"
+     "Supreme Court on surrogacy, 9 October 2025",
+     "https://api.sci.gov.in/supremecourt/2022/26590/26590_2022_5_1501_65011_Judgement_09-Oct-2025.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Ethical: left out",
-   "t": "Single unmarried women, live-in and same-sex couples cannot use it (our reading of the law).",
+   "k": "Ethical",
+   "h": "Those left out",
+   "t": "Single unmarried women and same-sex couples cannot use it (our reading).",
    "s": [
     [
-     "Drishti IAS: Surrogacy law",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/surrogacy-law"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Lifelong care for the surrogate",
-   "t": "Extend insurance beyond the birth, and fund mental health care (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Surrogacy law, rights and limits",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/surrogacy-law-in-india-rights-limitations"
+     "Supreme Court on surrogacy, 9 October 2025",
+     "https://api.sci.gov.in/supremecourt/2022/26590/26590_2022_5_1501_65011_Judgement_09-Oct-2025.pdf"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Child first",
-   "t": "Give legal parents from birth, so no child is left without a country or family (our suggestion).",
+   "h": "Care after birth",
+   "t": "Extend the surrogate’s insurance to mental health, for life (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Surrogacy law, rights and limits",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/surrogacy-law-in-india-rights-limitations"
+     "Supreme Court on surrogacy, 9 October 2025",
+     "https://api.sci.gov.in/supremecourt/2022/26590/26590_2022_5_1501_65011_Judgement_09-Oct-2025.pdf"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2012-gs2-04c": [
   {
-   "k": "data",
-   "h": "Ideal candidates",
-   "t": "Girls of 9 to 14, before any contact with the virus. India gives it at 14.",
+   "k": "Who",
+   "h": "Best age",
+   "t": "Girls of 9 to 14, before any contact with the virus (standard text). India’s drive is for 14.",
    "s": [
     [
-     "Drishti IAS: One crore HPV vaccinations",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-achieves-1-crore-hpv-vaccination-milestone"
-    ],
-    [
-     "Drishti IAS: HPV vaccination drive, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-hpv-vaccination-drive"
+     "PIB on the HPV drive, February 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2234009&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Benefit: prevents cancer",
-   "t": "It is 93 to 100% effective against cervical cancer from the covered types.",
+   "k": "Benefits",
+   "h": "Protection",
+   "t": "One dose is 93 to 100% effective against the cancer-causing types it covers.",
    "s": [
     [
-     "Drishti IAS: HPV vaccination drive, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-hpv-vaccination-drive"
+     "PIB on the HPV drive, February 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2234009&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Why it matters",
-   "t": "Nearly 80,000 new cases and over 42,000 deaths a year in India.",
+   "k": "Benefits",
+   "h": "Need",
+   "t": "About 80,000 deaths a year in India. That is a quarter of the world’s.",
    "s": [
     [
-     "Drishti IAS: HPV vaccination drive, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-hpv-vaccination-drive"
+     "PIB on the HPV drive, February 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2234009&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Limit",
-   "t": "It prevents, but does not cure, an existing infection. Screening is still needed.",
+   "k": "Benefits",
+   "h": "Reach",
+   "t": "One crore doses in under nine months of 2026.",
    "s": [
     [
-     "Drishti IAS: One crore HPV vaccinations",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-achieves-1-crore-hpv-vaccination-milestone"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "India’s drive",
-   "t": "Free since February 2026. Over one crore doses were given in under nine months.",
-   "s": [
-    [
-     "Drishti IAS: One crore HPV vaccinations",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-achieves-1-crore-hpv-vaccination-milestone"
+     "PIB on one crore doses, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2339423&reg=20&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "India’s own vaccine",
-   "t": "Cervavac by Serum Institute covers types 6, 11, 16 and 18.",
+   "k": "Limit",
+   "h": "Not a cure",
+   "t": "It prevents, so screening after 30 is still needed (standard text).",
    "s": [
     [
-     "Drishti IAS: One crore HPV vaccinations",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-achieves-1-crore-hpv-vaccination-milestone"
+     "PIB on the HPV drive, February 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2234009&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2012-gs1-01a": [
@@ -3098,192 +3029,138 @@
  ],
  "cse-mains-2012-gs2-01b": [
   {
-   "k": "data",
-   "h": "Meaning",
-   "t": "Companies place research work in many countries to find talent and cut cost (our wording).",
+   "k": "Meaning",
+   "h": "Global R&D",
+   "t": "Firms place research in many countries for talent, cost and markets (standard text).",
    "s": [
     [
-     "Drishti IAS: Global capability centres",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/global-capability-centres-gccs"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Scale in India",
-   "t": "Over 1,700 global centres work here and employ 19 lakh people.",
-   "s": [
-    [
-     "Drishti IAS: Global capability centres",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/global-capability-centres-gccs"
+     "PIB on Digital India, June 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278422&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Why India",
-   "t": "28% of the world’s science and technology workforce is Indian.",
+   "k": "Gain: IT illustration",
+   "h": "Centres",
+   "t": "Over 2,100 global centres employ about 26 lakh people.",
    "s": [
     [
-     "Drishti IAS: Global capability centres",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/global-capability-centres-gccs"
+     "PIB on Digital India, June 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278422&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "IT illustration",
-   "t": "Global centres now do engineering design, chips and aerospace work, not only support.",
+   "k": "Gain: IT illustration",
+   "h": "Work",
+   "t": "Chip design, engines and AI are now done in Bengaluru and Hyderabad (standard text).",
    "s": [
     [
-     "Drishti IAS: Global capability centres",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/global-capability-centres-gccs"
+     "PIB on Digital India, June 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278422&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Gain: income",
-   "t": "Centre revenue may reach 105 billion dollars by 2030.",
+   "k": "Gain: IT illustration",
+   "h": "Spill-over",
+   "t": "Staff leave to start their own firms (our reading).",
    "s": [
     [
-     "Drishti IAS: Global capability centres",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/global-capability-centres-gccs"
+     "PIB on Digital India, June 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278422&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Loss: ownership",
-   "t": "The patent often belongs to the parent company abroad (our point).",
+   "k": "Gain: health illustration",
+   "h": "Trials and vaccines",
+   "t": "Covishield joined an Oxford design with Pune’s factory (standard text).",
    "s": [
     [
-     "Drishti IAS: Global capability centres",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/global-capability-centres-gccs"
+     "PIB on the HPV drive, February 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2234009&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Loss: talent drain",
-   "t": "Pay abroad is far higher, so many skilled Indians leave.",
+   "k": "Limits",
+   "h": "Who owns it",
+   "t": "The patent often stays with the parent company (our reading).",
    "s": [
     [
-     "Drishti IAS: Resilient R&D ecosystem",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/building-a-resilient-r-d-ecosystem-in-india"
+     "PIB on R&D spending, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2291139&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Loss: few cities",
-   "t": "Work gathers in big cities. Smaller towns gain less (our point).",
+   "k": "Limits",
+   "h": "Own spending",
+   "t": "India’s R&D is only 0.84% of GDP.",
    "s": [
     [
-     "Drishti IAS: Global capability centres",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/global-capability-centres-gccs"
+     "PIB on R&D spending, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2291139&reg=48&lang=2"
     ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "GENESIS",
-   "t": "490 crore rupees to support start-ups in smaller cities.",
-   "s": [
-    [
-     "Drishti IAS: Global capability centres",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/global-capability-centres-gccs"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "Bring back scientists",
-   "t": "A planned scheme offers lab grants to Indian-origin faculty abroad.",
-   "s": [
-    [
-     "Drishti IAS: Resilient R&D ecosystem",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/building-a-resilient-r-d-ecosystem-in-india"
-    ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Share the knowledge",
-   "t": "Give tax gains to centres that run joint labs with Indian colleges (our suggestion).",
+   "h": "Share the lab",
+   "t": "Give tax gains to centres that co-own patents with Indian colleges (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Global capability centres",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/global-capability-centres-gccs"
+     "PIB on R&D spending, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2291139&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2012-gs2-04a": [
   {
-   "k": "data",
-   "h": "What it was",
-   "t": "An IBM machine at Lawrence Livermore laboratory, USA. World No. 1 in June 2012.",
+   "k": "Points",
+   "h": "What",
+   "t": "An IBM machine at Lawrence Livermore laboratory, USA.",
    "s": [
     [
-     "Wikipedia: IBM Sequoia",
-     "https://en.wikipedia.org/wiki/IBM_Sequoia"
+     "Lawrence Livermore on Sequoia",
+     "https://www.llnl.gov/article/38116/sequoia-ranked-worlds-fastest-supercomputer"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Points",
    "h": "Speed",
-   "t": "About 16 petaflops at launch. Its peak was 20 petaflops.",
+   "t": "About 16 petaflops. World No. 1 in June 2012.",
    "s": [
     [
-     "Wikipedia: IBM Sequoia",
-     "https://en.wikipedia.org/wiki/IBM_Sequoia"
+     "Lawrence Livermore on Sequoia",
+     "https://www.llnl.gov/article/38116/sequoia-ranked-worlds-fastest-supercomputer"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Size",
-   "t": "Nearly 16 lakh processor cores, using about 7.9 megawatts of power.",
-   "s": [
-    [
-     "Wikipedia: IBM Sequoia",
-     "https://en.wikipedia.org/wiki/IBM_Sequoia"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
+   "k": "Points",
    "h": "Purpose",
-   "t": "To test nuclear weapons by computer, without real blasts.",
+   "t": "To check the safety of US nuclear weapons without real tests.",
    "s": [
     [
-     "Wikipedia: IBM Sequoia",
-     "https://en.wikipedia.org/wiki/IBM_Sequoia"
+     "Lawrence Livermore on Sequoia",
+     "https://www.llnl.gov/article/38116/sequoia-ranked-worlds-fastest-supercomputer"
     ]
    ],
    "top": 1
-  },
-  {
-   "k": "data",
-   "h": "End",
-   "t": "It was taken apart in 2020.",
-   "s": [
-    [
-     "Wikipedia: IBM Sequoia",
-     "https://en.wikipedia.org/wiki/IBM_Sequoia"
-    ]
-   ]
   }
  ],
  "cse-mains-2012-gs1-01f": [
@@ -3374,165 +3251,162 @@
  ],
  "cse-mains-2012-gs2-02d": [
   {
-   "k": "data",
-   "h": "CBD: scope",
-   "t": "Covers all living resources. Each country has the right over its own.",
+   "k": "Common ground",
+   "h": "Three aims",
+   "t": "Conserve, use wisely, and share the gains fairly.",
    "s": [
     [
-     "Drishti IAS: Biological Diversity Act",
-     "https://www.drishtiias.com/to-the-points/paper3/biological-diversity-act-2002"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "FAO treaty: scope",
-   "t": "Only plants for food and farming. It pools 64 crops for all members.",
-   "s": [
-    [
-     "FAO: Plant treaty",
+     "FAO Plant Treaty, overview",
      "https://www.fao.org/plant-treaty/overview/en"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Common aims",
-   "t": "Both want conservation, sustainable use and fair sharing of benefits.",
+   "k": "Common ground",
+   "h": "In harmony",
+   "t": "The FAO Treaty of 2001 is written to work in harmony with the CBD of 1992 (standard text).",
    "s": [
     [
-     "Drishti IAS: Biodiversity governance",
-     "https://www.drishtiias.com/daily-news-editorials/biodiversity-governance"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Key difference",
-   "t": "CBD works by deals between two sides. The FAO treaty uses one common pool.",
-   "s": [
-    [
-     "FAO: Plant treaty",
-     "https://www.fao.org/plant-treaty/overview/en"
-    ],
-    [
-     "Drishti IAS: Biodiversity governance",
-     "https://www.drishtiias.com/daily-news-editorials/biodiversity-governance"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Link",
-   "t": "The FAO treaty is meant to work in harmony with the CBD. Crops under it stay outside the Nagoya rules.",
-   "s": [
-    [
-     "Drishti IAS: Biodiversity governance",
-     "https://www.drishtiias.com/daily-news-editorials/biodiversity-governance"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Farmers",
-   "t": "The FAO treaty protects farmers’ knowledge and their share in decisions.",
-   "s": [
-    [
-     "FAO: Plant treaty",
+     "FAO Plant Treaty, overview",
      "https://www.fao.org/plant-treaty/overview/en"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Gap",
-   "t": "No similar treaty exists for farm animals.",
+   "k": "Differences",
+   "h": "Scope",
+   "t": "The CBD covers all life. The Treaty covers plants for food, with a common pool of 64 crops.",
    "s": [
     [
-     "Drishti IAS: Biodiversity governance",
-     "https://www.drishtiias.com/daily-news-editorials/biodiversity-governance"
+     "FAO Plant Treaty, overview",
+     "https://www.fao.org/plant-treaty/overview/en"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "scheme",
-   "h": "India’s two laws",
-   "t": "The Biological Diversity Act serves the CBD. The Farmers’ Rights Act serves the FAO treaty side (our reading).",
+   "k": "Differences",
+   "h": "Method",
+   "t": "CBD: a deal between two sides. Treaty: one standard contract for all.",
    "s": [
     [
-     "Drishti IAS: Biological Diversity Act",
-     "https://www.drishtiias.com/to-the-points/paper3/biological-diversity-act-2002"
+     "FAO Plant Treaty, overview",
+     "https://www.fao.org/plant-treaty/overview/en"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Differences",
+   "h": "Farmers’ Rights",
+   "t": "The Treaty protects farmers’ knowledge and their voice.",
+   "s": [
+    [
+     "FAO Plant Treaty, overview",
+     "https://www.fao.org/plant-treaty/overview/en"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Weak points",
+   "h": "No agreement in 2025",
+   "t": "The November meeting did not agree to widen the crop list or on gene data.",
+   "s": [
+    [
+     "IISD on the Plant Treaty meeting, November 2025",
+     "https://enb.iisd.org/plant-genetic-resources-food-agriculture-itpgrfa-gb11-summary"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Weak points",
+   "h": "Little money",
+   "t": "Users pay seldom, so the fund lives on gifts (standard text).",
+   "s": [
+    [
+     "IISD on the Plant Treaty meeting, November 2025",
+     "https://enb.iisd.org/plant-genetic-resources-food-agriculture-itpgrfa-gb11-summary"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "India",
+   "h": "Two laws",
+   "t": "The Biological Diversity Act, 2002 and the Plant Variety and Farmers’ Rights Act, 2001 (standard text).",
+   "s": [
+    [
+     "FAO Plant Treaty, overview",
+     "https://www.fao.org/plant-treaty/overview/en"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "One window",
-   "t": "Let one desk tell a researcher which law applies to a seed sample (our suggestion).",
+   "h": "Close the gene-data gap",
+   "t": "Ask firms that use online gene data to pay into the common fund (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Biodiversity governance",
-     "https://www.drishtiias.com/daily-news-editorials/biodiversity-governance"
+     "IISD on the Plant Treaty meeting, November 2025",
+     "https://enb.iisd.org/plant-genetic-resources-food-agriculture-itpgrfa-gb11-summary"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2012-gs2-04f": [
   {
-   "k": "data",
+   "k": "Points",
    "h": "What",
-   "t": "Part of the Kyoto Protocol. A rich country pays for a clean project in a developing country.",
+   "t": "Article 12 of the Kyoto Protocol. A rich country pays for a clean project in a poor one (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2022 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-3"
+     "UNFCCC paper on India’s carbon scheme",
+     "https://unfccc.int/sites/default/files/resource/Session_02_02_India_CCTS.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Gain for the rich country",
-   "t": "It gets credits to meet its own target.",
+   "k": "Points",
+   "h": "Credits",
+   "t": "It gets Certified Emission Reductions to meet its own target (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2022 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-3"
+     "UNFCCC paper on India’s carbon scheme",
+     "https://unfccc.int/sites/default/files/resource/Session_02_02_India_CCTS.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Gain for the poor country",
-   "t": "Money, technology and cleaner growth (our point).",
+   "k": "Points",
+   "h": "Example",
+   "t": "The Delhi Metro earned such credits (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2022 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-3"
+     "UNFCCC paper on India’s carbon scheme",
+     "https://unfccc.int/sites/default/files/resource/Session_02_02_India_CCTS.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Later",
-   "t": "The Paris Agreement brought new carbon market rules. India set up its own trading scheme in 2023.",
+   "k": "Points",
+   "h": "Now",
+   "t": "India notified its own Carbon Credit Trading Scheme in June 2023.",
    "s": [
     [
-     "Drishti IAS: Carbon market in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/building-a-credible-carbon-market-in-india"
-    ],
-    [
-     "Drishti IAS: Ten years of the Paris Agreement",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/10-years-of-paris-agreement"
+     "PIB on carbon trading, 2025",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2099131"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2012-gs1-01d": [
@@ -3635,135 +3509,126 @@
  ],
  "cse-mains-2012-gs2-04e": [
   {
-   "k": "data",
+   "k": "Points",
    "h": "Environmental sustainability",
-   "t": "Use nature no faster than it can renew itself, and leave it healthy for the future (our wording).",
+   "t": "Use nature no faster than it renews itself (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-3"
+     "Vellore Citizens judgment, 1996",
+     "https://api.sci.gov.in/jonew/judis/15202.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Points",
    "h": "Sustainable development of people",
-   "t": "Better health, schooling, work and voice that last across generations (our wording).",
+   "t": "Health, schooling, work and voice that last across generations (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2025 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-1-2025"
+     "Statistics Ministry on the MDGs",
+     "https://www.mospi.gov.in/sites/default/files/statistical_year_book_india_2015/ch45.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Link",
-   "t": "A cola plant drained wells at Plachimada, Kerala. Nature’s loss became people’s loss.",
+   "k": "Points",
+   "h": "Line to quote",
+   "t": "Brundtland, 1987: meet today’s needs without harming those of the future (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-3"
+     "Vellore Citizens judgment, 1996",
+     "https://api.sci.gov.in/jonew/judis/15202.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Example that joins both",
-   "t": "The Forest Rights Act gives people rights and also the duty to protect the forest (our reading).",
+   "k": "Points",
+   "h": "Both together",
+   "t": "The Forest Rights Act, 2006 gives rights and also the duty to protect (our example).",
    "s": [
     [
-     "Drishti IAS: Mains 2025 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-1-2025"
+     "Text of Article 48A",
+     "https://www.constitutionofindia.net/articles/article-48a-protection-and-improvement-of-environment-and-safeguarding-of-forests-and-wild-life/"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2012-gs2-03c": [
   {
-   "k": "data",
-   "h": "1. Anabolic steroids",
-   "t": "Build muscle. They harm the liver and heart and cause anger.",
+   "k": "Five drugs and their risks",
+   "h": "Anabolic steroids",
+   "t": "Build muscle. Harm liver and heart, and cause anger.",
    "s": [
     [
-     "Mayo Clinic: Performance-enhancing drugs",
+     "Mayo Clinic on performance drugs",
      "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/performance-enhancing-drugs/art-20046134"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "2. EPO",
-   "t": "Raises red blood cells. It can cause stroke and heart attack.",
+   "k": "Five drugs and their risks",
+   "h": "EPO",
+   "t": "Raises red blood cells. Can cause stroke.",
    "s": [
     [
-     "Mayo Clinic: Performance-enhancing drugs",
+     "Mayo Clinic on performance drugs",
      "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/performance-enhancing-drugs/art-20046134"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "3. Growth hormone",
-   "t": "Can cause diabetes, joint pain and an enlarged heart.",
+   "k": "Five drugs and their risks",
+   "h": "Growth hormone",
+   "t": "Can cause diabetes and joint pain.",
    "s": [
     [
-     "Mayo Clinic: Performance-enhancing drugs",
+     "Mayo Clinic on performance drugs",
      "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/performance-enhancing-drugs/art-20046134"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "4. Stimulants",
-   "t": "Amphetamines keep one alert. They can cause addiction and heart trouble.",
+   "k": "Five drugs and their risks",
+   "h": "Stimulants",
+   "t": "Keep one alert. Can cause addiction and heart trouble.",
    "s": [
     [
-     "Mayo Clinic: Performance-enhancing drugs",
+     "Mayo Clinic on performance drugs",
      "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/performance-enhancing-drugs/art-20046134"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "5. Diuretics",
-   "t": "Cut weight and hide other drugs. Loss of body salts can kill (hiding is standard text).",
+   "k": "Five drugs and their risks",
+   "h": "Diuretics",
+   "t": "Cut weight and hide other drugs. Loss of salts can kill.",
    "s": [
     [
-     "Mayo Clinic: Performance-enhancing drugs",
+     "Mayo Clinic on performance drugs",
      "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/performance-enhancing-drugs/art-20046134"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "India now",
-   "t": "India topped the 2024 world list, with 3.6% of tests positive.",
+   "k": "India",
+   "h": "2024",
+   "t": "The highest share of failed tests among major countries.",
    "s": [
     [
-     "Drishti IAS: Anti-doping law, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-anti-doping-amendment-act-2025"
+     "Outlook on the 2024 doping report",
+     "https://www.outlookindia.com/sports/others/india-highest-doping-positivity-rate-wada-2024-testing-report"
     ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Cost to the team",
-   "t": "India’s weightlifting places at the 2026 Commonwealth Games fell from 16 to 11.",
-   "s": [
-    [
-     "Drishti IAS: Anti-doping law, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-anti-doping-amendment-act-2025"
-    ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
@@ -3771,10 +3636,11 @@
    "t": "Act against coaches and shops, not only the young athlete (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Anti-doping law, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-anti-doping-amendment-act-2025"
+     "Outlook on the 2024 doping report",
+     "https://www.outlookindia.com/sports/others/india-highest-doping-positivity-rate-wada-2024-testing-report"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2012-gs1-02d": [
@@ -4176,135 +4042,100 @@
  ],
  "cse-mains-2012-gs2-02b": [
   {
-   "k": "data",
-   "h": "The puzzle has a name",
-   "t": "The “resource curse”. Many resource-rich countries grow slower, though experts do not all agree.",
+   "k": "Economic reasons",
+   "h": "Raw goods only",
+   "t": "95 of 143 developing countries live mainly on raw exports. Among the poorest, over 80% do.",
    "s": [
     [
-     "Wikipedia: Resource curse",
-     "https://en.wikipedia.org/wiki/Resource_curse"
+     "UNCTAD on commodity dependence, 2025",
+     "https://unctad.org/news/commodity-dependence-runs-deep-developing-countries-must-add-value-turn-tide"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Colonial start",
-   "t": "Mines and railways were built to export raw goods, not to build industry at home (standard text).",
-   "s": [
-    [
-     "Wikipedia: Resource curse",
-     "https://en.wikipedia.org/wiki/Resource_curse"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
+   "k": "Economic reasons",
    "h": "Dutch disease",
-   "t": "Resource exports push up the currency, and local factories and farms lose. Named after Dutch gas, found in 1959.",
+   "t": "Mineral exports push up the currency, and other industry dies (standard text).",
    "s": [
     [
-     "Wikipedia: Resource curse",
-     "https://en.wikipedia.org/wiki/Resource_curse"
+     "UNCTAD on commodity dependence, 2025",
+     "https://unctad.org/news/commodity-dependence-runs-deep-developing-countries-must-add-value-turn-tide"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "One-product economy: Angola",
-   "t": "Oil and diamonds made 99.3% of exports in 2005.",
+   "k": "Economic reasons",
+   "h": "Prices swing",
+   "t": "Africa’s commodity income fell by over $25 billion from a decade earlier.",
    "s": [
     [
-     "Wikipedia: Resource curse",
-     "https://en.wikipedia.org/wiki/Resource_curse"
+     "UNCTAD on commodity dependence, 2025",
+     "https://unctad.org/news/commodity-dependence-runs-deep-developing-countries-must-add-value-turn-tide"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Conflict: Congo",
-   "t": "Rich in diamonds and cobalt, but wars over mines keep people poor.",
+   "k": "Political reasons",
+   "h": "Colonial start",
+   "t": "Railways ran from mine to port, not from town to town (standard text).",
    "s": [
     [
-     "Wikipedia: Resource curse",
-     "https://en.wikipedia.org/wiki/Resource_curse"
-    ],
-    [
-     "Drishti IAS: India and Ghana, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-and-ghana-relations"
+     "UNCTAD on commodity dependence, 2025",
+     "https://unctad.org/news/commodity-dependence-runs-deep-developing-countries-must-add-value-turn-tide"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Corruption",
-   "t": "In Africa, people within 50 km of a newly opened mine were 33% more likely to have paid a bribe.",
+   "k": "Political reasons",
+   "h": "War and corruption",
+   "t": "Congo has cobalt and coltan, and decades of war (standard text).",
    "s": [
     [
-     "Wikipedia: Resource curse",
-     "https://en.wikipedia.org/wiki/Resource_curse"
+     "UNCTAD on commodity dependence, 2025",
+     "https://unctad.org/news/commodity-dependence-runs-deep-developing-countries-must-add-value-turn-tide"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "South Asia",
-   "t": "In eastern India, mineral belts are home to poor tribal people who lose land and gain little.",
+   "k": "Political reasons",
+   "h": "Eastern India",
+   "t": "Jharkhand and Odisha: rich mines beside poor tribal villages (our example).",
    "s": [
     [
-     "Drishti IAS: Minerals and the resource curse",
-     "https://www.drishtiias.com/mains-practice-question/question-9000"
+     "UNCTAD on commodity dependence, 2025",
+     "https://unctad.org/news/commodity-dependence-runs-deep-developing-countries-must-add-value-turn-tide"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "case",
-   "h": "It can be avoided: Botswana",
-   "t": "It used diamond money for schools and roads, with cleaner government (standard text).",
+   "k": "It can be avoided",
+   "h": "Botswana",
+   "t": "Diamond money went to schools and roads (standard text).",
    "s": [
     [
-     "Wikipedia: Resource curse",
-     "https://en.wikipedia.org/wiki/Resource_curse"
+     "UNCTAD on commodity dependence, 2025",
+     "https://unctad.org/news/commodity-dependence-runs-deep-developing-countries-must-add-value-turn-tide"
     ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "People matter more than mines",
-   "t": "Resource-poor Singapore, Taiwan and South Korea spent on education and grew rich.",
-   "s": [
-    [
-     "Wikipedia: Resource curse",
-     "https://en.wikipedia.org/wiki/Resource_curse"
-    ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Save part of the money",
-   "t": "Put a fixed share in a public fund for schools and health, as Norway does (our suggestion).",
+   "h": "Refine at home",
+   "t": "Tie mining rights to local processing and a public savings fund, as Norway has (our suggestion).",
    "s": [
     [
-     "Wikipedia: Resource curse",
-     "https://en.wikipedia.org/wiki/Resource_curse"
+     "UNCTAD on commodity dependence, 2025",
+     "https://unctad.org/news/commodity-dependence-runs-deep-developing-countries-must-add-value-turn-tide"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Process at home",
-   "t": "Trade deals should help Africa refine its own cobalt and copper (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: India and Ghana, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-and-ghana-relations"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2012-gs1-01c": [
@@ -4623,72 +4454,85 @@
  ],
  "cse-mains-2012-gs2-05b": [
   {
-   "k": "data",
-   "h": "Total growth",
-   "t": "From 164.26 lakh in 1921 to 263.07 lakh in 1951, a rise of about 60% (worked out from the table).",
+   "k": "The diagram",
+   "h": "Use",
+   "t": "A stacked bar for each census, rural below and urban above (our suggestion).",
    "s": [
     [
-     "Question paper, 2012 (IAS Exam Portal)",
-     "https://iasexamportal.com/ias-mains/papers/2012-general-studies-paper-2"
+     "UPSC, old question papers",
+     "https://www.upsc.gov.in/examinations/previous-question-papers/archives?field_exam_name_value=Civil+services+%28Main%29"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Towns grew much faster",
-   "t": "Urban people rose by about 158%, rural people by about 43% (worked out from the table).",
+   "k": "The change",
+   "h": "Total",
+   "t": "164.26 lakh in 1921 and 263.07 lakh in 1951, a rise of about 60% (worked out).",
    "s": [
     [
-     "Question paper, 2012 (IAS Exam Portal)",
-     "https://iasexamportal.com/ias-mains/papers/2012-general-studies-paper-2"
+     "UPSC, old question papers",
+     "https://www.upsc.gov.in/examinations/previous-question-papers/archives?field_exam_name_value=Civil+services+%28Main%29"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "The change",
+   "h": "Towns grew faster",
+   "t": "Urban up by about 158%, rural by about 43% (worked out).",
+   "s": [
+    [
+     "UPSC, old question papers",
+     "https://www.upsc.gov.in/examinations/previous-question-papers/archives?field_exam_name_value=Civil+services+%28Main%29"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "The change",
    "h": "Urban share",
-   "t": "14.8% in 1921, 16.4% in 1931, 21.4% in 1941 and 23.9% in 1951 (worked out from the table).",
+   "t": "14.8% in 1921 and 23.9% in 1951 (worked out).",
    "s": [
     [
-     "Question paper, 2012 (IAS Exam Portal)",
-     "https://iasexamportal.com/ias-mains/papers/2012-general-studies-paper-2"
+     "UPSC, old question papers",
+     "https://www.upsc.gov.in/examinations/previous-question-papers/archives?field_exam_name_value=Civil+services+%28Main%29"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Fastest decade",
-   "t": "Towns grew by about 62% in 1931 to 1941, against 34% in 1941 to 1951 (worked out from the table).",
+   "k": "Reasons",
+   "h": "Famine of 1943",
+   "t": "Lakhs died, and many of the rural poor walked to Calcutta.",
    "s": [
     [
-     "Question paper, 2012 (IAS Exam Portal)",
-     "https://iasexamportal.com/ias-mains/papers/2012-general-studies-paper-2"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Reason: the 1943 famine",
-   "t": "About 21 lakh people died in Bengal by the common estimate. The rural poor suffered most, and many walked to Calcutta.",
-   "s": [
-    [
-     "Wikipedia: Bengal famine of 1943",
-     "https://en.wikipedia.org/wiki/Bengal_famine_of_1943"
+     "Banglapedia on the famine of 1943",
+     "https://en.banglapedia.org/index.php?title=Famine%2C_1943"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Reason: Partition",
-   "t": "Refugees from East Bengal came after 1947. They were 27% of Calcutta’s people in the 1951 Census.",
+   "k": "Reasons",
+   "h": "Partition",
+   "t": "Refugees from East Bengal settled in and around Calcutta (standard text).",
    "s": [
     [
-     "Wikipedia: East Bengali refugees",
-     "https://en.wikipedia.org/wiki/East_Bengali_refugees"
+     "Banglapedia on the famine of 1943",
+     "https://en.banglapedia.org/index.php?title=Famine%2C_1943"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Reasons",
+   "h": "War industry",
+   "t": "Jute, ports and war work drew people in the 1940s (standard text).",
+   "s": [
+    [
+     "Banglapedia on the famine of 1943",
+     "https://en.banglapedia.org/index.php?title=Famine%2C_1943"
     ]
    ],
    "top": 1
