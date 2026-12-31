@@ -207,503 +207,413 @@
  ],
  "cse-mains-2023-gs1-18": [
   {
-   "k": "data",
-   "h": "Yes: divided streets",
-   "t": "A study of five metros found Kolkata the most segregated by caste and Bengaluru the least. The divide is sharper at street level than at ward level.",
+   "k": "Yes, it does",
+   "h": "Proof",
+   "t": "Study of 15 lakh neighbourhoods: Muslims and Dalits live apart, only a little less than Blacks and Whites in the US.",
    "s": [
     [
-     "Ideas for India on segregation",
-     "https://www.ideasforindia.in/topics/urbanisation/residential-segregation-in-urban-india-and-persistence-of-caste-i"
+     "NBER study of 15 lakh Indian neighbourhoods, 2026",
+     "https://www.nber.org/papers/w34818"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Yes: slums",
-   "t": "6.55 crore people lived in slums in 2011, about 17% of the urban population.",
+   "k": "Yes, it does",
+   "h": "Less service",
+   "t": "Their areas have fewer public schools, clinics, water and drains.",
    "s": [
     [
-     "PRS on Housing and Urban Affairs, 2026-27",
-     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-housing-and-urban-affairs"
+     "NBER study of 15 lakh Indian neighbourhoods, 2026",
+     "https://www.nber.org/papers/w34818"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Yes: public money by area",
-   "t": "Smart city area projects served about 9% of an average city’s people but took about 80% of the funds.",
+   "k": "Yes, it does",
+   "h": "Pushed to the edge",
+   "t": "Slum clearance sends people far from work, as at Bawana in Delhi (our example).",
    "s": [
     [
-     "The Week, 12 Oct 2026",
-     "https://www.theweek.in/news/biz-tech/2026/10/12/indias-smart-cities-how-smart-are-they-really.html"
+     "Text of Article 21",
+     "https://www.constitutionofindia.net/articles/article-21-protection-of-life-and-personal-liberty/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Yes: priced out of transport",
-   "t": "An unskilled daily-wage worker would spend about 22% of earnings on Delhi Metro fares (CSE, 2018).",
+   "k": "Yes, it does",
+   "h": "Gated colonies",
+   "t": "Private guards, water and parks split the city by income (our reading).",
    "s": [
     [
-     "Akhileshwar Sahay on India’s metros, 2026",
-     "https://akhileshwarsahay.substack.com/p/1159-kilometres-of-ambition-metro"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "No: size is not the cause",
-   "t": "Across 147 cities, bigger size had no link with less or more mixing. So the pattern comes from policy and prejudice, not from growth itself.",
-   "s": [
-    [
-     "Ideas for India on segregation",
-     "https://www.ideasforindia.in/topics/urbanisation/residential-segregation-in-urban-india-and-persistence-of-caste-i"
+     "NCERT Class 12, Social Change and Development in India",
+     "https://ncert.nic.in/textbook.php?lesy2=0-8"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "No: mixing can reduce poverty",
-   "t": "In mixed areas of Hyderabad and Mumbai, disadvantaged families were less likely to be poor.",
+   "k": "But it also frees",
+   "h": "Caste is weaker",
+   "t": "In a bus or factory no one asks caste. Ambedkar told Dalits to leave the village (standard text).",
    "s": [
     [
-     "PERI working paper 588",
-     "https://peri.umass.edu/wp-content/uploads/2025/01/WP588.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "judgement",
-   "h": "Olga Tellis, 1985",
-   "t": "Livelihood is part of the right to life under Article 21, and slum and pavement dwellers must be heard before eviction.",
-   "s": [
-    [
-     "Drishti on Olga Tellis",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/olga-tellis-case-1985"
+     "NCERT Class 12, Indian Society",
+     "https://ncert.nic.in/textbook.php?lesy1=0-7"
     ]
    ],
    "top": 1
   },
   {
-   "k": "practice",
-   "h": "Odisha’s Jaga Mission",
-   "t": "Slums are upgraded where they stand, with land rights for families, instead of moving people to the edge of the city.",
+   "k": "But it also frees",
+   "h": "Income",
+   "t": "Street vendors have had over 1.15 crore loans under PM SVANidhi.",
    "s": [
     [
-     "Unite4India on slums and Jaga Mission",
-     "https://unite4india.com/poverty/housing-shortage-india-slums-pmay-jaga-mission/"
+     "PIB on PM SVANidhi, July 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2297255&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Improve slums on the same site",
-   "t": "Finish this part of PMAY first. Only 37% of its houses were complete by December 2024.",
+   "h": "Mix homes",
+   "t": "Keep a fixed share of small flats in every large housing plan near jobs (our suggestion).",
    "s": [
     [
-     "PRS on Housing and Urban Affairs, 2026-27",
-     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-housing-and-urban-affairs"
+     "PIB note on PMAY-Urban 2.0, 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/sep/doc_9883_20260916_13045001.pdf"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Cheap rental housing near work",
-   "t": "Only 12,846 of 16.13 lakh PMAY-Urban 2.0 houses sanctioned are affordable rentals. Raise this share.",
-   "s": [
-    [
-     "Unite4India on slums and Jaga Mission",
-     "https://unite4india.com/poverty/housing-shortage-india-slums-pmay-jaga-mission/"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Mixed housing by lottery",
-   "t": "Allot public housing by open lottery, so that new colonies do not repeat old divisions.",
-   "s": [
-    [
-     "Ideas for India on segregation",
-     "https://www.ideasforindia.in/topics/urbanisation/residential-segregation-in-urban-india-and-persistence-of-caste-i"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2023-gs1-08": [
   {
-   "k": "judgement",
-   "h": "Still a sacrament in law: Dolly Rani, 2024",
-   "t": "The Supreme Court called Hindu marriage a sacrament and not an event for “song and dance”. Without the required ceremonies it is not valid.",
+   "k": "Signs of change",
+   "h": "Later",
+   "t": "Women now marry at 23.1 years on average. It was 19.3 in 1990.",
    "s": [
     [
-     "LiveLaw on Dolly Rani, 2024",
+     "The Wire on the SRS 2024 report",
+     "https://thewire.in/health/all-the-states-except-six-in-north-india-are-below-replacement-fertility-levels-govt-report-suggests"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Signs of change",
+   "h": "Not at all",
+   "t": "Unmarried people aged 15 to 29 rose from 17.2% in 2011 to 23% in 2019.",
+   "s": [
+    [
+     "ThePrint on late marriage in India, 2026",
+     "https://theprint.in/economy/indians-are-marrying-later-having-fewer-kids-its-signalling-the-end-of-the-demographic-dividend/3030939/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Signs of change",
+   "h": "Law sees a contract too",
+   "t": "The 1955 Act allowed divorce, and the 1976 change allowed it by consent (standard text).",
+   "s": [
+    [
+     "Dolly Rani judgment, 2024 (LiveLaw)",
      "https://www.livelaw.in/amp/supreme-court/hindu-marriage-a-samskara-a-sacrament-not-an-event-for-song-dance-wining-dining-or-commercial-transaction-supreme-court-256598"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "But it can end: Shilpa Sailesh, 2023",
-   "t": "The Supreme Court can dissolve a marriage that has broken down beyond repair under Article 142. A tie for seven births becomes a tie that law can end.",
+   "k": "Signs of change",
+   "h": "Live-in homes",
+   "t": "The Domestic Violence Act, 2005 covers a “relationship in the nature of marriage” (standard text).",
    "s": [
     [
-     "Drishti on irretrievable breakdown",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/sc-allows-divorce-on-irretrievable-breakdown"
+     "Dolly Rani judgment, 2024 (LiveLaw)",
+     "https://www.livelaw.in/amp/supreme-court/hindu-marriage-a-samskara-a-sacrament-not-an-event-for-song-dance-wining-dining-or-commercial-transaction-supreme-court-256598"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "More young people unmarried",
-   "t": "26.1% of youth had never married in 2019, a rising share.",
+   "k": "Signs that it holds",
+   "h": "Supreme Court, 2024",
+   "t": "Hindu marriage is a “samskara and a sacrament”, not an event for “song and dance”.",
    "s": [
     [
-     "Drishti model answer on marriage",
-     "https://www.drishtiias.com/mains-practice-question/question-8049"
+     "Dolly Rani judgment, 2024 (LiveLaw)",
+     "https://www.livelaw.in/amp/supreme-court/hindu-marriage-a-samskara-a-sacrament-not-an-event-for-song-dance-wining-dining-or-commercial-transaction-supreme-court-256598"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Other forms are recognised",
-   "t": "Uttarakhand’s civil code asks live-in couples to register. The law now accepts, and also controls, such ties.",
+   "k": "Signs that it holds",
+   "h": "Within caste",
+   "t": "Only about 5% of marriages are inter-caste.",
    "s": [
     [
-     "Drishti on live-in rules in Uttarakhand",
-     "https://www.drishtiias.com/state-pcs-current-affairs/ucc-implementation-in-uttarakhand"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "judgement",
-   "h": "Choice over family",
-   "t": "Shafin Jahan (2018) placed the choice of a partner under Article 21. Marriage is becoming a personal decision.",
-   "s": [
-    [
-     "Drishti on the Special Marriage Act",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/special-marriage-act-1954-1"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Yet tradition stays strong",
-   "t": "Only about 5% of marriages are inter-caste. Most families still follow caste rules.",
-   "s": [
-    [
-     "NCAER on India Human Development Survey",
+     "NCAER on inter-caste marriage",
      "https://ncaer.org/publication/just-5-of-indian-marriages-are-inter-caste-survey/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Marriage and safety",
-   "t": "Cruelty by husband or relatives is the largest crime against women (NCRB 2024). Leaving such a marriage is not a loss of values.",
+   "k": "Signs that it holds",
+   "h": "Seven steps",
+   "t": "Under Section 7, the saptapadi completes the marriage where it is the custom (standard text).",
    "s": [
     [
-     "Drishti on NCRB 2024",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/ncrbs-crime-in-india-2024-report"
+     "Dolly Rani judgment, 2024 (LiveLaw)",
+     "https://www.livelaw.in/amp/supreme-court/hindu-marriage-a-samskara-a-sacrament-not-an-event-for-song-dance-wining-dining-or-commercial-transaction-supreme-court-256598"
     ]
    ]
   },
   {
-   "k": "committee",
-   "h": "Law Commission, 1978 and 2009",
-   "t": "Both times it asked for “irretrievable breakdown” as a ground for divorce.",
+   "k": "Balanced line",
+   "h": "The rite stays, the meaning shifts",
+   "t": "From duty to companionship. The change is in expectation, not in faith (our reading).",
    "s": [
     [
-     "Drishti on irretrievable breakdown",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/sc-allows-divorce-on-irretrievable-breakdown"
+     "ThePrint on late marriage in India, 2026",
+     "https://theprint.in/economy/indians-are-marrying-later-having-fewer-kids-its-signalling-the-end-of-the-demographic-dividend/3030939/"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Counselling before court",
-   "t": "Offer free family counselling, but never force a victim of violence to settle.",
-   "s": [
-    [
-     "Drishti on NCRB 2024",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/ncrbs-crime-in-india-2024-report"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Put the breakdown ground in law",
-   "t": "Amend the Hindu Marriage Act with fair maintenance, so that people need not go to the Supreme Court.",
-   "s": [
-    [
-     "Drishti on irretrievable breakdown",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/sc-allows-divorce-on-irretrievable-breakdown"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2023-gs1-09": [
   {
-   "k": "data",
-   "h": "Who is most at risk",
-   "t": "Women aged 18 to 29 have the highest suicide rate among women: about 13 per lakh in 2021.",
+   "k": "Size",
+   "h": "2023",
+   "t": "18,128 women aged 18 to 30 died by suicide.",
    "s": [
     [
-     "Suicide trends 2014-2021, medical journal",
-     "https://pmc.ncbi.nlm.nih.gov/articles/PMC10462819/"
+     "Centre for Mental Health Law on women’s suicides",
+     "https://cmhlp.org/imho/blog/what-the-national-crime-records-bureau-data-reveals-about-womens-suicides/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Is it rising? Numbers yes, rate no",
-   "t": "Women’s suicide deaths rose by 5.9% from 2014 to 2021. The rate for the young stayed about the same (13.5 to 13.3). Say this to show balance.",
+   "k": "Size",
+   "h": "Girls",
+   "t": "More girls than boys under 18: 5,823 against 4,961 in 2023.",
    "s": [
     [
-     "Suicide trends 2014-2021, medical journal",
-     "https://pmc.ncbi.nlm.nih.gov/articles/PMC10462819/"
+     "Centre for Mental Health Law on women’s suicides",
+     "https://cmhlp.org/imho/blog/what-the-national-crime-records-bureau-data-reveals-about-womens-suicides/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Homemakers",
-   "t": "About 48,000 women died by suicide in 2022, and over 52% of them were homemakers.",
+   "k": "Size",
+   "h": "World share",
+   "t": "India had about 36% of women’s suicides in the world in 2016.",
    "s": [
     [
-     "Drishti on suicide prevention",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/strengthening-suicide-prevention-efforts-in-india"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Cause: marriage and dowry",
-   "t": "For women aged 18 to 30, dowry disputes and broken marriages are main reasons recorded.",
-   "s": [
-    [
-     "Think Global Health on housewives",
-     "https://www.thinkglobalhealth.org/article/suicide-and-indian-housewives"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Cause: violence at home",
-   "t": "31% of married women face domestic violence.",
-   "s": [
-    [
-     "Drishti on suicide prevention",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/strengthening-suicide-prevention-efforts-in-india"
+     "Centre for Mental Health Law on women’s suicides",
+     "https://cmhlp.org/imho/blog/what-the-national-crime-records-bureau-data-reveals-about-womens-suicides/"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Cause: love and family conflict",
-   "t": "Deaths linked to love affairs rose by 67.6% and to family problems by 58.1% among women (2014 to 2021). Free choice grows faster than family acceptance.",
+   "k": "Reasons",
+   "h": "Family",
+   "t": "Family problems cause 33.5% of all suicides, and illness 17.9%.",
    "s": [
     [
-     "Suicide trends 2014-2021, medical journal",
-     "https://pmc.ncbi.nlm.nih.gov/articles/PMC10462819/"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "National Suicide Prevention Strategy, 2022",
-   "t": "Aims to cut suicide deaths by 10% by 2030.",
-   "s": [
-    [
-     "Drishti on suicide prevention",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/strengthening-suicide-prevention-efforts-in-india"
+     "ThePrint on NCRB suicide data, 2024",
+     "https://theprint.in/india/family-problems-leading-cause-of-suicide-in-india-highest-in-18-30-age-bracket-ncrb/2925220/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Tele MANAS",
-   "t": "A free mental health helpline. 46 centres had handled over 5 lakh calls by December 2023.",
+   "k": "Reasons",
+   "h": "Marriage",
+   "t": "Early marriage, dowry and violence. Housewives are 21,000 to 24,000 of the deaths each year.",
    "s": [
     [
-     "Drishti on suicide prevention",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/strengthening-suicide-prevention-efforts-in-india"
+     "Centre for Mental Health Law on women’s suicides",
+     "https://cmhlp.org/imho/blog/what-the-national-crime-records-bureau-data-reveals-about-womens-suicides/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Reasons",
+   "h": "Hopes and limits",
+   "t": "Education raises her hopes, but the home and job market do not let her act on them (our reading).",
+   "s": [
+    [
+     "PIB on the labour survey (PLFS), 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246009&lang=1&reg=3"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Reasons",
+   "h": "Screens",
+   "t": "Social comparison and compulsive scrolling lead to depression, says the Economic Survey.",
+   "s": [
+    [
+     "PIB on health in the Economic Survey, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219931&reg=3&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Help today",
+   "h": "Tele-MANAS 14416",
+   "t": "A free helpline open day and night since October 2022.",
+   "s": [
+    [
+     "PIB on health in the Economic Survey, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219931&reg=3&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Help today",
+   "h": "Law",
+   "t": "Section 115 of the Mental Healthcare Act, 2017 presumes severe stress and bars punishment (standard text).",
+   "s": [
+    [
+     "Centre for Mental Health Law on women’s suicides",
+     "https://cmhlp.org/imho/blog/what-the-national-crime-records-bureau-data-reveals-about-womens-suicides/"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Name homemakers in the strategy",
-   "t": "Make young married women a special group, with visits by ASHA workers.",
+   "h": "Ask at the health visit",
+   "t": "Let ASHA and ANM workers screen new brides and mothers for distress (our suggestion).",
    "s": [
     [
-     "Think Global Health on housewives",
-     "https://www.thinkglobalhealth.org/article/suicide-and-indian-housewives"
+     "PIB on health in the Economic Survey, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219931&reg=3&lang=2"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Join mental health and violence services",
-   "t": "A woman who reports violence should also be offered counselling at the same place.",
-   "s": [
-    [
-     "Drishti on suicide prevention",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/strengthening-suicide-prevention-efforts-in-india"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Safe space in colleges",
-   "t": "Counsellors and peer groups to help with exam, relationship and family stress.",
-   "s": [
-    [
-     "Drishti on suicide prevention",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/strengthening-suicide-prevention-efforts-in-india"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2023-gs1-10": [
   {
-   "k": "data",
-   "h": "How much screen time",
-   "t": "Children under five in India spend about 2.2 hours a day on screens (10 studies). Paediatricians advise under one hour from age 2 to 5.",
+   "k": "How far phones have come in",
+   "h": "Homes",
+   "t": "85.5% of households have at least one smartphone.",
    "s": [
     [
-     "Review of 10 studies, 2025",
-     "https://pmc.ncbi.nlm.nih.gov/articles/PMC12229826/"
+     "PIB on the telecom survey, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2132330&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Even babies",
-   "t": "Children below two spend 1.2 hours a day, though the advice is no screen at all.",
+   "k": "What the child loses",
+   "h": "First school of feeling",
+   "t": "G.H. Mead: a child learns the self by play and by taking others’ roles. A screen gives no reply (standard text).",
    "s": [
     [
-     "Review of 10 studies, 2025",
-     "https://pmc.ncbi.nlm.nih.gov/articles/PMC12229826/"
+     "NCERT Class 12, Indian Society",
+     "https://ncert.nic.in/textbook.php?lesy1=0-7"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Effect on learning to live with others",
-   "t": "Studies link too much screen time to slow speech, weaker social skills and poor sleep.",
+   "k": "What the child loses",
+   "h": "Speech and bonding",
+   "t": "Touch, lullaby and talk with elders build language and trust (standard text).",
    "s": [
     [
-     "Review of 10 studies, 2025",
-     "https://pmc.ncbi.nlm.nih.gov/articles/PMC12229826/"
+     "PIB on health in the Economic Survey, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219931&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Children copy parents",
-   "t": "A child’s screen time rises with the parents’ own screen time. The family, the first school of social life, teaches this habit.",
+   "k": "What the child loses",
+   "h": "Sleep and temper",
+   "t": "The Economic Survey lists sleep loss, aggression and withdrawal.",
    "s": [
     [
-     "Review of 10 studies, 2025",
-     "https://pmc.ncbi.nlm.nih.gov/articles/PMC12229826/"
+     "PIB on health in the Economic Survey, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219931&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "report",
-   "h": "Effect later: anger and distress",
-   "t": "A Sapien Labs study found that early phone use goes with poor mental health at 13 to 17. 65% of girls reported distress.",
+   "k": "What the child loses",
+   "h": "Wrong teachers",
+   "t": "Reels and games teach values before the family does (our reading).",
    "s": [
     [
-     "Drishti on the Sapien Labs study",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/impact-of-early-smartphone-use-on-adolescents"
+     "PIB on digital addiction, July 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287579&reg=17&lang=1"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Balance: phones also connect",
-   "t": "Children learn from video lessons and keep contact with grandparents who live far away. A total ban would cut this benefit too.",
+   "k": "What the child may gain",
+   "h": "Learning and distant kin",
+   "t": "Video calls to grandparents, and rhymes in the mother tongue (our example).",
    "s": [
     [
-     "Drishti on children and social media, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/regulation-of-social-media-addiction-among-children"
-    ]
-   ]
-  },
-  {
-   "k": "report",
-   "h": "Economic Survey 2025-26",
-   "t": "It named digital addiction a growing public health concern.",
-   "s": [
-    [
-     "Drishti on children and social media, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/regulation-of-social-media-addiction-among-children"
+     "PIB on the telecom survey, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2132330&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "practice",
-   "h": "Limits abroad",
-   "t": "Australia bars social media for children under 16. France asks for parental consent under 15.",
+   "k": "Steps so far",
+   "h": "School and State",
+   "t": "CBSE safe-internet rules, the Pragyata screen-time guide and NIMHANS’s SHUT clinic.",
    "s": [
     [
-     "Drishti on children and social media, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/regulation-of-social-media-addiction-among-children"
+     "PIB on health in the Economic Survey, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219931&reg=3&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Steps so far",
+   "h": "Online Gaming Act, 2025",
+   "t": "A law to limit harmful money games.",
+   "s": [
+    [
+     "PIB on health in the Economic Survey, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219931&reg=3&lang=2"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Advice from the first vaccine",
-   "t": "Let ASHA and anganwadi workers teach parents “no screen before two” at vaccine visits.",
+   "h": "Begin with parents",
+   "t": "Add a “no phone before two” message to anganwadi and vaccine visits (our suggestion).",
    "s": [
     [
-     "Review of 10 studies, 2025",
-     "https://pmc.ncbi.nlm.nih.gov/articles/PMC12229826/"
+     "PIB on health in the Economic Survey, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219931&reg=3&lang=2"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Limits that grow with age",
-   "t": "Set different protection for ages 8 to 12, 12 to 16 and 16 to 18.",
-   "s": [
-    [
-     "Drishti on children and social media, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/regulation-of-social-media-addiction-among-children"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Phone-free family time",
-   "t": "Parents keep phones away at meals and bedtime, because children copy them.",
-   "s": [
-    [
-     "Review of 10 studies, 2025",
-     "https://pmc.ncbi.nlm.nih.gov/articles/PMC12229826/"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2023-gs1-20": [

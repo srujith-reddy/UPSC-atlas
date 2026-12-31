@@ -596,390 +596,329 @@
  ],
  "cse-mains-2021-gs1-17": [
   {
-   "k": "data",
-   "h": "Economic: jobs and exports",
-   "t": "Bengaluru has about 16 lakh IT workers and about 38 to 40% of India’s IT exports.",
+   "k": "Economic",
+   "h": "Jobs",
+   "t": "About 26 lakh people work in 2,100 global centres.",
    "s": [
     [
-     "Anantam IAS on Bengaluru",
-     "https://anantamias.com/silicon-valley-of-india/"
+     "PIB on Digital India, June 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278422&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Economic: a whole State changes",
-   "t": "Hyderabad’s IT exports were ₹2.68 lakh crore in 2023-24. IT makes up half of Telangana’s exports.",
+   "k": "Economic",
+   "h": "Earnings",
+   "t": "$283 billion of revenue in 2024-25.",
    "s": [
     [
-     "Wikipedia on Telangana’s software industry",
-     "https://en.wikipedia.org/wiki/Software_industry_in_Telangana"
+     "PIB on Digital India, June 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278422&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Economic: gains stay in few cities",
-   "t": "Six cities hold 88.4% of jobs in global capability centres.",
+   "k": "Economic",
+   "h": "Price of success",
+   "t": "Land and rent rise. Late arrivals cost Bengaluru about ₹11.7 billion in 2018.",
    "s": [
     [
-     "YourStory, Dec 2026",
-     "https://yourstory.com/enterprise-story/2026/12/india-2500-gcc-employing-3-million-professionals-quess-corp"
+     "Economic Survey 2025-26, chapter on cities",
+     "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap15.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Social: high incomes",
-   "t": "Bengaluru has India’s highest average household income, ₹28.33 lakh a year.",
+   "k": "Economic",
+   "h": "Informal shadow",
+   "t": "Guards, drivers and cleaners serve the parks without secure jobs (our reading).",
    "s": [
     [
-     "PRICE and Tata Sons report, July 2026",
-     "https://vaidsics.com/current-affairs/indias-top-100-cities-drive-consumption-growth"
+     "PIB on jobs in the Economic Survey, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219940&amp=&reg=3&amp=&lang=2"
     ]
    ]
   },
   {
-   "k": "case",
-   "h": "Social: a village becomes a suburb",
-   "t": "Bellandur in Bengaluru grew by 290% between 2001 and 2011. A builder estimated that 80% of flats there are bought by IT workers.",
+   "k": "Social",
+   "h": "Women",
+   "t": "Office jobs gave many young women their own income and home (our reading).",
    "s": [
     [
-     "Wikipedia on Bellandur",
-     "https://en.wikipedia.org/wiki/Bellandur"
+     "The India Forum on women and migration",
+     "https://www.theindiaforum.in/economy/women-work-not-move-what-do-data-say"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Social: others are priced out",
-   "t": "Rents in Bengaluru’s main tech areas rise by 15 to 20% a year.",
+   "k": "Social",
+   "h": "New family life",
+   "t": "Later marriage, night shifts and parents left in home towns (our reading).",
    "s": [
     [
-     "Anantam IAS on Bengaluru",
-     "https://anantamias.com/silicon-valley-of-india/"
+     "ThePrint on late marriage in India, 2026",
+     "https://theprint.in/economy/indians-are-marrying-later-having-fewer-kids-its-signalling-the-end-of-the-demographic-dividend/3030939/"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Cost: traffic",
-   "t": "Jams on the 17 km Outer Ring Road cost over $15 billion a year in lost revenue, by the companies’ own estimate.",
+   "k": "Social",
+   "h": "Old divides stay",
+   "t": "Muslims and Dalits still live apart in cities.",
    "s": [
     [
-     "Deccan Herald on Outer Ring Road",
-     "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fbengaluru%2Fannual-cost-of-traffic-menace-on-outer-ring-road-over-15-billion-reveals-report-2705269"
+     "NBER study of 15 lakh Indian neighbourhoods, 2026",
+     "https://www.nber.org/papers/w34818"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Cost: lakes and land",
-   "t": "From 1973 to 2013, Bengaluru’s paved area rose 925% and its water bodies fell 79%.",
+   "k": "Social",
+   "h": "Local anger",
+   "t": "A Karnataka Bill for local quotas in private jobs was put on hold in 2024 (standard text).",
    "s": [
     [
-     "IISc report on Bengaluru",
-     "https://wgbis.ces.iisc.ac.in/energy/water/paper/ETR93/bangalore.html"
+     "Text of Article 16",
+     "https://www.constitutionofindia.net/articles/article-16-equality-of-opportunity-in-matters-of-public-employment/"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Take IT jobs to smaller cities",
-   "t": "Give office space and skilling support for new centres outside the six big cities.",
+   "h": "Tax gains into the city",
+   "t": "Use part of the property tax from tech parks for buses and worker homes nearby (our suggestion).",
    "s": [
     [
-     "YourStory, Dec 2026",
-     "https://yourstory.com/enterprise-story/2026/12/india-2500-gcc-employing-3-million-professionals-quess-corp"
+     "Economic Survey 2025-26, chapter on cities",
+     "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap15.pdf"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Transit before tech parks",
-   "t": "Approve new parks only along metro or bus lines, with shared company buses.",
-   "s": [
-    [
-     "Deccan Herald on Outer Ring Road",
-     "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fbengaluru%2Fannual-cost-of-traffic-menace-on-outer-ring-road-over-15-billion-reveals-report-2705269"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Rental homes for support staff",
-   "t": "Reserve part of tech-park land for affordable rentals for guards, cleaners and drivers.",
-   "s": [
-    [
-     "Anantam IAS on Bengaluru",
-     "https://anantamias.com/silicon-valley-of-india/"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2021-gs1-18": [
   {
-   "k": "data",
-   "h": "Objective: understand population change",
-   "t": "Students learn how population affects family, society, economy and environment, so that they can make informed choices.",
+   "k": "Objectives",
+   "h": "Meaning",
+   "t": "To help learners see how population links with life, resources and choice (standard text).",
    "s": [
     [
-     "Drishti on population education",
-     "https://www.drishtiias.com/mains-practice-question/question-1275"
+     "CBSE, Adolescence Education Programme",
+     "https://www.cbse.gov.in/prunit/aep.htm"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Objective: responsible family life",
-   "t": "It builds responsibility about family size and awareness of population policy. It does not force a number.",
+   "k": "Objectives",
+   "h": "Know the facts",
+   "t": "Fertility is 2.0. The task is now ageing and skills, not only numbers.",
    "s": [
     [
-     "Drishti on population education",
-     "https://www.drishtiias.com/mains-practice-question/question-1275"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "Population Education Programme, 1980",
-   "t": "Brought the subject into schools as a central scheme, with UNFPA support.",
-   "s": [
-    [
-     "Drishti on population education",
-     "https://www.drishtiias.com/mains-practice-question/question-1275"
+     "PIB on NFHS-6, 2023-24",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2266600&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "National Population Policy 2000",
-   "t": "Asked for population education from school level, free schooling to age 14, and dropout below 20%. Its long-term goal was a stable population by 2045.",
+   "k": "Objectives",
+   "h": "Healthy adulthood",
+   "t": "Right facts on growing up, and on HIV and drugs.",
    "s": [
     [
-     "National Population Policy 2000",
-     "https://www.py.gov.in/sites/default/files/nationalpopulationpolicy.pdf"
+     "CBSE, Adolescence Education Programme",
+     "https://www.cbse.gov.in/prunit/aep.htm"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Why it is still needed: early marriage",
-   "t": "23.3% of young women had married before 18, and 7.9% of girls aged 15 to 19 were mothers or pregnant (NFHS-5).",
+   "k": "Objectives",
+   "h": "Fair to girls",
+   "t": "To question gender stereotypes.",
    "s": [
     [
-     "Drishti on NFHS-5 and women",
-     "https://www.drishtiias.com/daily-news-editorials/nfhs-5-a-women-centric-analysis"
+     "CBSE, Adolescence Education Programme",
+     "https://www.cbse.gov.in/prunit/aep.htm"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "The content must change now",
-   "t": "India’s fertility rate is 1.9, so lessons must also cover ageing, health and gender, not only small families.",
+   "k": "Measures in India",
+   "h": "School project",
+   "t": "The National Population Education Project began in 1980 through NCERT (standard text).",
    "s": [
     [
-     "SRS 2024, summary",
-     "https://www.insightsonindia.com/2026/05/28/the-sample-registration-system-srs-statistical-report-2024/"
+     "CBSE, Adolescence Education Programme",
+     "https://www.cbse.gov.in/prunit/aep.htm"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Bihar differs from Delhi",
-   "t": "Fertility was 3.0 in Bihar but 1.4 in Delhi (SRS 2021), so one syllabus will not suit all.",
+   "k": "Measures in India",
+   "h": "Adolescence programme",
+   "t": "CBSE runs it since 2005, with training for principals, teachers and master trainers.",
    "s": [
     [
-     "PMF IAS on fertility",
-     "https://www.pmfias.com/indias-total-fertility-rate/"
+     "CBSE, Adolescence Education Programme",
+     "https://www.cbse.gov.in/prunit/aep.htm"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Devika Biswas, 2016",
-   "t": "The Supreme Court made reproductive health part of Article 21 and barred sterilisation targets. Education and consent are the lawful route.",
+   "k": "Gaps",
+   "h": "Shy classrooms",
+   "t": "Teachers skip the chapter on reproduction (our reading).",
    "s": [
     [
-     "Global Health & Human Rights Database",
-     "https://www.globalhealthrights.org/devika-biswas-v-union-of-india/"
+     "CBSE, Adolescence Education Programme",
+     "https://www.cbse.gov.in/prunit/aep.htm"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Gaps",
+   "h": "Out-of-school youth",
+   "t": "Those who marry early are often out of school already.",
+   "s": [
+    [
+     "ThePrint on late marriage in India, 2026",
+     "https://theprint.in/economy/indians-are-marrying-later-having-fewer-kids-its-signalling-the-end-of-the-demographic-dividend/3030939/"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Different lessons for different States",
-   "t": "Teach delay of marriage in Bihar, and ageing and care in Kerala.",
+   "h": "Go where school does not",
+   "t": "Use youth clubs and self-help groups in high-fertility districts of Bihar and UP (our suggestion).",
    "s": [
     [
-     "PMF IAS on fertility",
-     "https://www.pmfias.com/indias-total-fertility-rate/"
-    ],
-    [
-     "SRS 2024, summary",
-     "https://www.insightsonindia.com/2026/05/28/the-sample-registration-system-srs-statistical-report-2024/"
+     "ThePrint on late marriage in India, 2026",
+     "https://theprint.in/economy/indians-are-marrying-later-having-fewer-kids-its-signalling-the-end-of-the-demographic-dividend/3030939/"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Reach girls who left school",
-   "t": "Only 41% of women have 10 or more years of schooling. Use self-help groups and anganwadis.",
-   "s": [
-    [
-     "Drishti on NFHS-5 and women",
-     "https://www.drishtiias.com/daily-news-editorials/nfhs-5-a-women-centric-analysis"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Bring boys and men in",
-   "t": "Teach shared responsibility for contraception and care, not only girls’ duties.",
-   "s": [
-    [
-     "Drishti on NFHS-5 and women",
-     "https://www.drishtiias.com/daily-news-editorials/nfhs-5-a-women-centric-analysis"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2021-gs1-10": [
   {
-   "k": "data",
-   "h": "Size",
-   "t": "Gig workers may grow from 1 crore in 2024-25 to 2.35 crore by 2029-30.",
+   "k": "How it helps",
+   "h": "Hours she can choose",
+   "t": "44.4% of women out of work cite home duties. Flexible work fits around them (our reading).",
    "s": [
     [
-     "Drishti on gig workers",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/gig-workers-the-invisible-workforce"
+     "PIB on the labour survey (PLFS), 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246009&lang=1&reg=3"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Women’s share",
-   "t": "Women are reported to be nearly 28% of gig workers, many in home and beauty services.",
+   "k": "How it helps",
+   "h": "Growing fast",
+   "t": "Gig workers rose by 55% between 2020-21 and 2024-25.",
    "s": [
     [
-     "Drishti on the gig economy, May 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/transforming-india-s-gig-economy"
+     "PIB on jobs in the Economic Survey, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219940&amp=&reg=3&amp=&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Why it suits women",
-   "t": "44.4% of women not looking for work in 2025 gave childcare or housework as the reason. Flexible hours can bring some of them in.",
+   "k": "How it helps",
+   "h": "Own income",
+   "t": "Payment goes to her own bank account (our reading).",
    "s": [
     [
-     "Drishti on women’s low work participation",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/decoding-womens-low-workforce-participation"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Limit: low and unsure pay",
-   "t": "Over 70% of gig workers find it hard to run the home because income is irregular. 90% have no savings (NITI Aayog).",
-   "s": [
-    [
-     "Drishti on the gig economy, May 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/transforming-india-s-gig-economy"
+     "PIB on NITI Aayog’s gig report, 2022",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1837277"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Limit: long hours",
-   "t": "78% of gig workers in one survey worked over 10 hours a day. This cancels the promise of flexibility.",
+   "k": "How it fails her",
+   "h": "Phone gap",
+   "t": "56.2% of women own a mobile, and 37% can bank online.",
    "s": [
     [
-     "Drishti on the gig economy, May 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/transforming-india-s-gig-economy"
+     "The Star on the ILO-NCAER gig study, 2026",
+     "https://www.thestar.com.my/tech/tech-news/2026/08/25/study-indias-gig-economy-is-leaving-its-women-behind"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Limit: phones and internet",
-   "t": "Only about 54% of women had their own mobile phone, and one in three had used the internet (NFHS-5).",
+   "k": "How it fails her",
+   "h": "Pushed into “pink” jobs",
+   "t": "Women are in beauty and home care. Men drive and deliver (our reading).",
    "s": [
     [
-     "Drishti on NFHS-5 and women",
-     "https://www.drishtiias.com/daily-news-editorials/nfhs-5-a-women-centric-analysis"
+     "The Star on the ILO-NCAER gig study, 2026",
+     "https://www.thestar.com.my/tech/tech-news/2026/08/25/study-indias-gig-economy-is-leaving-its-women-behind"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "scheme",
+   "k": "How it fails her",
+   "h": "Safety and travel",
+   "t": "The ILO-NCAER study lists skills, mobility, safety and social norms as the barriers.",
+   "s": [
+    [
+     "The Star on the ILO-NCAER gig study, 2026",
+     "https://www.thestar.com.my/tech/tech-news/2026/08/25/study-indias-gig-economy-is-leaving-its-women-behind"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "How it fails her",
+   "h": "No cover",
+   "t": "A “partner” gets no maternity leave as an employee would (our reading).",
+   "s": [
+    [
+     "PIB on NITI Aayog’s gig report, 2022",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1837277"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Law",
    "h": "Code on Social Security, 2020",
-   "t": "It defines gig and platform workers for the first time and allows welfare funds, but gives no minimum wage.",
+   "t": "It names gig and platform workers and asks aggregators to pay into a fund (standard text).",
    "s": [
     [
-     "Drishti on gig workers",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/gig-workers-the-invisible-workforce"
+     "PIB on NITI Aayog’s gig report, 2022",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1837277"
     ]
    ],
    "top": 1
   },
   {
-   "k": "practice",
-   "h": "Rajasthan’s 2023 law",
-   "t": "The first State law for platform workers. It collects a welfare cess from companies.",
-   "s": [
-    [
-     "Drishti on gig workers",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/gig-workers-the-invisible-workforce"
-    ]
-   ]
-  },
-  {
    "k": "way",
-   "h": "Maternity benefit for gig workers",
-   "t": "Pay it from the social security fund, not from a single platform.",
+   "h": "Women-first terms",
+   "t": "Aggregators should fund maternity pay and a panic button from the social security fund (our suggestion).",
    "s": [
     [
-     "Drishti on gig workers",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/gig-workers-the-invisible-workforce"
+     "PIB on NITI Aayog’s gig report, 2022",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1837277"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Safety on the job",
-   "t": "Panic button, right to refuse an unsafe address, and no penalty for it.",
-   "s": [
-    [
-     "Drishti on the gig economy, May 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/transforming-india-s-gig-economy"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Better jobs within platforms",
-   "t": "Train women for driving, repair and technical work, not only beauty and cleaning.",
-   "s": [
-    [
-     "Drishti on the gig economy, May 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/transforming-india-s-gig-economy"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2021-gs2-17": [
@@ -1228,138 +1167,122 @@
  ],
  "cse-mains-2021-gs1-19": [
   {
-   "k": "data",
-   "h": "What it is",
-   "t": "Digital money kept safe by codes and recorded on a shared list (blockchain), with no central bank. Bitcoin is the best known.",
+   "k": "What it is",
+   "h": "Meaning",
+   "t": "Digital money on a shared ledger (blockchain), with no central bank. Bitcoin began in 2009 (standard text).",
    "s": [
     [
-     "Drishti on crypto regulation",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/need-for-balanced-cryptocurrency-regulation"
+     "Finance Ministry reply on crypto, February 2026",
+     "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU309_hUU4jL.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "World society",
+   "h": "Stablecoins",
+   "t": "RBI, citing the IMF, notes fast cross-border flows into emerging markets.",
+   "s": [
+    [
+     "RBI Financial Stability Report, June 2026",
+     "https://www.rbi.org.in/Scripts/PublicationReportDetails.aspx?UrlPage=&ID=1326"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "World society",
+   "h": "Weak States use it more",
+   "t": "Demand is stronger where institutions are weak and dollars are scarce.",
+   "s": [
+    [
+     "RBI Financial Stability Report, June 2026",
+     "https://www.rbi.org.in/Scripts/PublicationReportDetails.aspx?UrlPage=&ID=1326"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "World society",
+   "h": "El Salvador",
+   "t": "It made bitcoin legal tender in 2021 and later cut back that role (standard text).",
+   "s": [
+    [
+     "RBI Financial Stability Report, June 2026",
+     "https://www.rbi.org.in/Scripts/PublicationReportDetails.aspx?UrlPage=&ID=1326"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "World: crime",
-   "t": "Illegal wallets received at least $154 billion in 2025, 162% more than in 2024 (Chainalysis).",
+   "k": "World society",
+   "h": "Crime and power use",
+   "t": "Ransom payments, and high energy for mining (standard text).",
    "s": [
     [
-     "Chainalysis figures, 2026",
-     "https://coinlaw.io/chainalysis-statistics/"
+     "Finance Ministry reply on crypto, February 2026",
+     "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU309_hUU4jL.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "World: fraud on common people",
-   "t": "Scams took at least $14 billion in 2025. Many used artificial intelligence and false identities.",
+   "k": "India",
+   "h": "Status",
+   "t": "Crypto-assets are unregulated, and the government has no data on them (February 2026).",
    "s": [
     [
-     "Chainalysis figures, 2026",
-     "https://coinlaw.io/chainalysis-statistics/"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "World: legal money in El Salvador",
-   "t": "It made Bitcoin legal tender in September 2021, the first country to do so.",
-   "s": [
-    [
-     "Drishti on crypto assets",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/future-of-crypto-assets-in-india"
+     "Finance Ministry reply on crypto, February 2026",
+     "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU309_hUU4jL.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "India: many small users",
-   "t": "About 3.9 crore traders held about $2.1 billion in May 2026. India ranked 6th in the 2026 adoption index, after being first in 2025.",
+   "k": "India",
+   "h": "Tax",
+   "t": "30% on gains and 1% cut at source, since 2022 (standard text).",
    "s": [
     [
-     "TaxGuru on crypto users in India, 2026",
-     "https://taxguru.in/finance/crypto/india-40-million-crypto-users-paying-taxes.html"
+     "Finance Ministry reply on crypto, February 2026",
+     "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU309_hUU4jL.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "India: tax",
-   "t": "30% tax on gains and 1% cut at source since 2022. Fewer than a quarter of those who traded in 2022-23 reported it.",
+   "k": "India",
+   "h": "Crime",
+   "t": "The ED has frozen ₹4,209.74 crore and arrested 29 people in crypto cases.",
    "s": [
     [
-     "TaxGuru on crypto users in India, 2026",
-     "https://taxguru.in/finance/crypto/india-40-million-crypto-users-paying-taxes.html"
-    ],
-    [
-     "Drishti on virtual digital assets",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/regulating-virtual-digital-asset-1"
+     "Finance Ministry reply on crypto, February 2026",
+     "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU309_hUU4jL.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Supreme Court, March 2020",
-   "t": "It set aside the RBI’s 2018 ban on banking services for crypto firms.",
+   "k": "India",
+   "h": "Youth",
+   "t": "Quick-gain hopes bring losses and stress to small savers (our reading).",
    "s": [
     [
-     "Drishti on crypto assets",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/future-of-crypto-assets-in-india"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "India: money-laundering law",
-   "t": "Since 2023, exchanges must know their customers and report doubtful deals.",
-   "s": [
-    [
-     "Drishti on virtual digital assets",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/regulating-virtual-digital-asset-1"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "Digital rupee",
-   "t": "The RBI’s own digital money, with ₹1,016 crore in use in March 2025.",
-   "s": [
-    [
-     "Drishti on stablecoins",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/stablecoins-1"
+     "Finance Ministry reply on crypto, February 2026",
+     "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU309_hUU4jL.pdf"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "One law and one regulator",
-   "t": "Define types of crypto assets, and license exchanges with proof of customers’ funds.",
+   "h": "One rulebook",
+   "t": "Name one regulator and make exchanges show risk, loss and reserve data (our suggestion).",
    "s": [
     [
-     "Drishti on virtual digital assets",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/regulating-virtual-digital-asset-1"
-    ],
-    [
-     "Drishti on crypto assets",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/future-of-crypto-assets-in-india"
+     "RBI Financial Stability Report, June 2026",
+     "https://www.rbi.org.in/Scripts/PublicationReportDetails.aspx?UrlPage=&ID=1326"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Warn before the first purchase",
-   "t": "A short risk test and spending limit for new users under 25.",
-   "s": [
-    [
-     "Chainalysis figures, 2026",
-     "https://coinlaw.io/chainalysis-statistics/"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2021-gs2-03": [

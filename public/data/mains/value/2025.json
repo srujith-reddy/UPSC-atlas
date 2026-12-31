@@ -344,244 +344,221 @@
  ],
  "cse-mains-2025-gs1-08": [
   {
-   "k": "data",
-   "h": "The justice gap: money went to small areas",
-   "t": "Area-based projects covered about 7% of an average city and 9% of its people, but got about 80% of the funds (Centre for Policy Research).",
+   "k": "For the urban poor",
+   "h": "Vendors",
+   "t": "PM SVANidhi: 76.95 lakh street vendors have got ₹18,475 crore of loans.",
    "s": [
     [
-     "The Week, 12 Oct 2026",
-     "https://www.theweek.in/news/biz-tech/2026/10/12/indias-smart-cities-how-smart-are-they-really.html"
+     "PIB on PM SVANidhi, July 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2297255&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "What was built",
-   "t": "7,790 of 8,064 projects worth ₹1.56 lakh crore were complete by 31 March 2026, in 100 cities.",
+   "k": "For the urban poor",
+   "h": "Homes",
+   "t": "PMAY-Urban 2.0 gives up to ₹2.5 lakh a unit, and has a rental part.",
    "s": [
     [
-     "Smart Cities Mission status, 2026",
-     "https://smartcitiesmission.com/smart-cities-mission-2026/"
+     "PIB note on PMAY-Urban 2.0, 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/sep/doc_9883_20260916_13045001.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "report",
-   "h": "Where the poor gained: smart classrooms",
-   "t": "An IIM Bangalore study linked them to a 22% rise in enrolment in 19 cities. The ministry paid for the study, so quote it with care.",
+   "k": "For the urban poor",
+   "h": "Transport",
+   "t": "Buses, footpaths and street lights help those without cars (our reading).",
    "s": [
     [
-     "The Week, 12 Oct 2026",
-     "https://www.theweek.in/news/biz-tech/2026/10/12/indias-smart-cities-how-smart-are-they-really.html"
+     "PIB on the Smart Cities Mission, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2293938&reg=1&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "Parliament’s Standing Committee, 2024",
-   "t": "It criticised work concentrated in select areas, dropped projects and slow completion.",
+   "k": "Against fair sharing",
+   "h": "Part of the city only",
+   "t": "Most of the money went to one chosen area (our reading).",
    "s": [
     [
-     "PRS on Housing and Urban Affairs, 2026-27",
-     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-housing-and-urban-affairs"
+     "PRS on the Committee report on Smart Cities, 2024",
+     "https://prsindia.org/policy/report-summaries/smart-cities-mission-an-evaluation"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Housing the poor",
-   "t": "PMAY-Urban, a separate scheme, has completed 96.65 lakh houses. But only 37% of houses sanctioned for slum rebuilding on the same site were complete by December 2024.",
+   "k": "Against fair sharing",
+   "h": "Rich cities did better",
+   "t": "Small cities lacked staff. 8 of the 15 slowest are in the North-East.",
    "s": [
     [
-     "PRS on Housing and Urban Affairs, 2026-27",
-     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-housing-and-urban-affairs"
+     "PRS on the Committee report on Smart Cities, 2024",
+     "https://prsindia.org/policy/report-summaries/smart-cities-mission-an-evaluation"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Olga Tellis, 1985",
-   "t": "The right to livelihood is part of the right to life. Pavement dwellers cannot be removed without a hearing. City renewal must respect this.",
+   "k": "Against fair sharing",
+   "h": "Company over council",
+   "t": "A Special Purpose Vehicle works apart from elected councillors (our reading).",
    "s": [
     [
-     "Drishti on Olga Tellis",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/olga-tellis-case-1985"
+     "PRS on the Committee report on Smart Cities, 2024",
+     "https://prsindia.org/policy/report-summaries/smart-cities-mission-an-evaluation"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "practice",
-   "h": "Odisha’s Jaga Mission",
-   "t": "Slum families got land rights of up to 30 square metres, in the names of both husband and wife. The State reports 1.73 lakh families covered by 2022-23.",
+   "k": "Constitution",
+   "h": "Article 39(b)",
+   "t": "Material resources should be shared to serve the common good.",
    "s": [
     [
-     "Unite4India on slums and Jaga Mission",
-     "https://unite4india.com/poverty/housing-shortage-india-slums-pmay-jaga-mission/"
+     "Text of Article 39",
+     "https://www.constitutionofindia.net/articles/article-39-certain-principles-of-policy-to-be-followed-by-the-state/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Constitution",
+   "h": "Twelfth Schedule",
+   "t": "Slum improvement and poverty alleviation are city duties.",
+   "s": [
+    [
+     "Text of Article 243W",
+     "https://www.constitutionofindia.net/articles/article-243w-powers-authority-and-responsibilities-of-municipalities-etc/"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Slums first in area plans",
-   "t": "Choose the next project areas by lack of water, toilets and housing, not by land value.",
+   "h": "Reuse the control rooms",
+   "t": "Turn the city command centres to track water, toilets and buses in slums (our suggestion).",
    "s": [
     [
-     "The Week, 12 Oct 2026",
-     "https://www.theweek.in/news/biz-tech/2026/10/12/indias-smart-cities-how-smart-are-they-really.html"
+     "PIB on the Smart Cities Mission, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2293938&reg=1&lang=1"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Land rights with upgrading",
-   "t": "Give slum families titles before works begin, as Odisha did.",
-   "s": [
-    [
-     "Unite4India on slums and Jaga Mission",
-     "https://unite4india.com/poverty/housing-shortage-india-slums-pmay-jaga-mission/"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Measure who benefits",
-   "t": "Publish results by ward and income group, not only the number of projects finished.",
-   "s": [
-    [
-     "Smart Cities Mission status, 2026",
-     "https://smartcitiesmission.com/smart-cities-mission-2026/"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2025-gs1-17": [
   {
-   "k": "data",
-   "h": "The basin in two numbers",
-   "t": "It has about 26% of India’s area but about 43% of its people, with more than 520 persons per sq km.",
+   "k": "Size",
+   "h": "Share",
+   "t": "27% of India’s land and about 47% of its people, in 11 States.",
    "s": [
     [
-     "Civilsdaily on the Ganga basin",
-     "https://www.civilsdaily.com/mains/discuss-the-distribution-and-density-of-population-in-the-ganga-river-basin-with-special-reference-to-land-soil-and-water-resources/"
-    ],
-    [
-     "IIT consortium, Ganga basin plan 2015",
-     "https://gyanganga.ai/admin/fileupload/GRBMP%20(2015)%20-%20Main%20Plan%20Document.pdf"
+     "PIB on the Ganga basin, 2025",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2109078&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Density rises downstream",
-   "t": "Upper basin: about 150 to 300 persons per sq km. Middle plain: 800 to 1,100 or more. Lower plain: 1,000 to 1,300 or more.",
+   "k": "Size",
+   "h": "Density",
+   "t": "Bihar had 1,106 people per sq km in 2011, and West Bengal 1,028. India had 382 (standard text).",
    "s": [
     [
-     "Civilsdaily on the Ganga basin",
-     "https://www.civilsdaily.com/mains/discuss-the-distribution-and-density-of-population-in-the-ganga-river-basin-with-special-reference-to-land-soil-and-water-resources/"
+     "PIB on the Ganga basin, 2025",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2109078&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Land: gentle slope",
-   "t": "The plains fall by only about 20 cm per km, which makes farming, canals and roads easy. In Uttarakhand, people crowd into valleys such as Dehradun.",
+   "k": "Land",
+   "h": "Flat plain",
+   "t": "Easy to plough and to lay roads and rail. 65.57% of the basin is farmed.",
    "s": [
     [
-     "Civilsdaily on the Ganga basin",
-     "https://www.civilsdaily.com/mains/discuss-the-distribution-and-density-of-population-in-the-ganga-river-basin-with-special-reference-to-land-soil-and-water-resources/"
+     "PIB on the Ganga basin, 2025",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2109078&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Soil: alluvium feeds the crowd",
-   "t": "Alluvium covers over 70% of the basin and supports about 80% of its people. North Bihar’s new alluvium (khadar) has over 1,100 persons per sq km.",
+   "k": "Land",
+   "h": "Hills and plateau",
+   "t": "Few people in Uttarakhand’s hills and the Chambal ravines (standard text).",
    "s": [
     [
-     "Civilsdaily on the Ganga basin",
-     "https://www.civilsdaily.com/mains/discuss-the-distribution-and-density-of-population-in-the-ganga-river-basin-with-special-reference-to-land-soil-and-water-resources/"
+     "PIB on the Ganga basin, 2025",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2109078&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Water: rivers and a deep aquifer",
-   "t": "About 525 cubic km of water is available each year. The alluvium is over 1 km thick in places and holds large aquifers.",
+   "k": "Soil",
+   "h": "Khadar and bhangar",
+   "t": "New silt each year feeds two or three crops (standard text).",
    "s": [
     [
-     "IIT consortium, Ganga basin plan 2015",
-     "https://gyanganga.ai/admin/fileupload/GRBMP%20(2015)%20-%20Main%20Plan%20Document.pdf"
+     "PIB on the Ganga basin, 2025",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2109078&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Three crops of rice in Bengal",
-   "t": "Fertile delta soil and plenty of water allow three rice crops a year, so the land can support very high density.",
+   "k": "Soil",
+   "h": "Delta clay",
+   "t": "Rice and jute in Bengal, with very dense villages (standard text).",
    "s": [
     [
-     "Civilsdaily on the Ganga basin",
-     "https://www.civilsdaily.com/mains/discuss-the-distribution-and-density-of-population-in-the-ganga-river-basin-with-special-reference-to-land-soil-and-water-resources/"
+     "PIB on the Ganga basin, 2025",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2109078&reg=3&lang=2"
     ]
    ]
   },
   {
-   "k": "case",
-   "h": "Irrigation spreads people",
-   "t": "The Upper Ganga Canal in western UP and tubewells in Bihar support villages far from the river.",
+   "k": "Water",
+   "h": "Rain and rivers",
+   "t": "The basin gets 35.5% of India’s rain water.",
    "s": [
     [
-     "Civilsdaily on the Ganga basin",
-     "https://www.civilsdaily.com/mains/discuss-the-distribution-and-density-of-population-in-the-ganga-river-basin-with-special-reference-to-land-soil-and-water-resources/"
+     "PIB on the Ganga basin, 2025",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2109078&reg=3&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Pressure on land",
-   "t": "Land per person is only about 60% of the national average. The average holding in eastern UP and Bihar is under 1 hectare.",
+   "k": "Water",
+   "h": "But short per head",
+   "t": "It is the second most water-stressed basin, after the Sabarmati.",
    "s": [
     [
-     "IIT consortium, Ganga basin plan 2015",
-     "https://gyanganga.ai/admin/fileupload/GRBMP%20(2015)%20-%20Main%20Plan%20Document.pdf"
-    ],
-    [
-     "Civilsdaily on the Ganga basin",
-     "https://www.civilsdaily.com/mains/discuss-the-distribution-and-density-of-population-in-the-ganga-river-basin-with-special-reference-to-land-soil-and-water-resources/"
+     "PIB on the Ganga basin, 2025",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2109078&reg=3&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Pressure on water",
-   "t": "Groundwater is falling in western and central UP, while north Bihar floods every year.",
+   "k": "Pattern to draw",
+   "h": "Rising eastwards",
+   "t": "Rain and density both rise from Haryana to Bengal (standard text).",
    "s": [
     [
-     "Civilsdaily on the Ganga basin",
-     "https://www.civilsdaily.com/mains/discuss-the-distribution-and-density-of-population-in-the-ganga-river-basin-with-special-reference-to-land-soil-and-water-resources/"
+     "PIB on the Ganga basin, 2025",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2109078&reg=3&lang=2"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Plan by sub-region",
-   "t": "Recharge groundwater in western UP, and build flood-safe homes and farming in north Bihar.",
-   "s": [
-    [
-     "Civilsdaily on the Ganga basin",
-     "https://www.civilsdaily.com/mains/discuss-the-distribution-and-density-of-population-in-the-ganga-river-basin-with-special-reference-to-land-soil-and-water-resources/"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2025-gs2-06": [
@@ -691,271 +668,222 @@
  ],
  "cse-mains-2025-gs1-10": [
   {
-   "k": "data",
-   "h": "Yes: spending has grown",
-   "t": "About 65% of new online shoppers in 2025 came from Tier 2 and smaller places.",
+   "k": "Yes, it feeds buying",
+   "h": "Spending",
+   "t": "Processed food and drinks take 9.84% of rural spending, more than any other food.",
    "s": [
     [
-     "ClickPost on small-city e-commerce",
-     "https://www.clickpost.ai/blog/tier-2-and-3-ecommerce-statistics-india"
+     "PIB on household spending, 2023-24",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2097601"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Yes: food habits",
-   "t": "India’s ultra-processed food sales grew from $0.9 billion in 2006 to nearly $38 billion in 2019.",
+   "k": "Yes, it feeds buying",
+   "h": "Beyond metros",
+   "t": "Smaller cities now drive 60% of online shopping.",
    "s": [
     [
-     "Drishti on ultra-processed food",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/surge-in-india-s-ultra-processed-food-market"
+     "Outlook Business on non-metro shoppers",
+     "https://www.outlookbusiness.com/corporate/non-metro-cities-drive-60-of-online-shopping-gen-z-leads-the-charge"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "No: jobs and skills",
-   "t": "India has about 2,500 global capability centres with about 3 million professionals.",
+   "k": "Yes, it feeds buying",
+   "h": "Thinker",
+   "t": "Bauman: we are now judged as consumers, not as producers (standard text).",
    "s": [
     [
-     "YourStory, Dec 2026",
-     "https://yourstory.com/enterprise-story/2026/12/india-2500-gcc-employing-3-million-professionals-quess-corp"
+     "NCERT Class 12, Social Change and Development in India",
+     "https://ncert.nic.in/textbook.php?lesy2=0-8"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "No: local culture goes global",
-   "t": "Over 800 GI products now have legal protection, and 30 tonnes of Muzaffarnagar jaggery went to Bangladesh in 2025.",
+   "k": "But not only that",
+   "h": "Jobs",
+   "t": "26 lakh people work in global centres.",
    "s": [
     [
-     "Drishti on GI tags, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/geographical-indications-in-india"
+     "PIB on Digital India, June 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278422&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "No: India’s ideas travel",
-   "t": "Yoga has its own UN day on 21 June. Namibia is using India’s UPI model for payments.",
+   "k": "But not only that",
+   "h": "Rights",
+   "t": "Vishaka used CEDAW. The RTI Act drew on Sweden’s idea (standard text).",
    "s": [
     [
-     "Drishti model answer on globalisation and culture",
-     "https://www.drishtiias.com/mains-practice-question/question-8903"
-    ],
-    [
-     "Drishti, solved GS 1 paper 2025",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-1-2025"
+     "INFLIBNET on the women’s movement",
+     "https://ebooks.inflibnet.ac.in/soc14/chapter/womens-movement-in-india/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "No: ideas of rights",
-   "t": "Global movements such as #MeToo and Black Lives Matter spread ideas, not goods.",
+   "k": "But not only that",
+   "h": "Culture goes out",
+   "t": "16 living heritage items are on UNESCO’s list.",
    "s": [
     [
-     "Drishti, solved GS 1 paper 2025",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-1-2025"
+     "PIB on living heritage, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295431&reg=48&lang=1"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "No: money for families",
-   "t": "Net private transfers from abroad reached $144.8 billion in 2025-26.",
+   "k": "But not only that",
+   "h": "Shared causes",
+   "t": "Climate strikes and #MeToo crossed borders (our example).",
    "s": [
     [
-     "Fizen, from RBI data, 2026",
-     "https://blog.fizen.io/india-remittances-record-144-billion-2026/"
+     "INFLIBNET on the women’s movement",
+     "https://ebooks.inflibnet.ac.in/soc14/chapter/womens-movement-in-india/"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "judgement",
-   "h": "People can push back",
-   "t": "In 2026 the Supreme Court ordered red warning labels on packets high in fat, sugar or salt.",
+   "k": "Pushback",
+   "h": "Older ideal",
+   "t": "Gandhi’s trusteeship, and India’s call for LiFE, ask for less (standard text).",
    "s": [
     [
-     "Drishti on front-of-pack labels, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/sc-mandates-front-of-pack-warning-labels-for-packaged-foods"
+     "Text of Article 51A",
+     "https://www.constitutionofindia.net/articles/article-51a-fundamental-duties/"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Sell local on global platforms",
-   "t": "Give artisans help with packing, GI tags and online export.",
+   "h": "Right to repair",
+   "t": "Make spares and manuals a legal duty for phone and appliance makers (our suggestion).",
    "s": [
     [
-     "Drishti on GI tags, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/geographical-indications-in-india"
+     "PIB on household spending, 2023-24",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2097601"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Rules for aggressive selling",
-   "t": "Limit junk food advertising to children, and ban tricks that push people to buy online.",
-   "s": [
-    [
-     "Drishti on ultra-processed food",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/surge-in-india-s-ultra-processed-food-market"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2025-gs1-18": [
   {
-   "k": "data",
-   "h": "The growth",
-   "t": "Sales of ultra-processed food in India grew about 40 times, from $0.9 billion (2006) to nearly $38 billion (2019).",
+   "k": "Why it grows",
+   "h": "Sales",
+   "t": "Ultra-processed food sales in India rose by over 150% from 2009 to 2023.",
    "s": [
     [
-     "Drishti on ultra-processed food",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/surge-in-india-s-ultra-processed-food-market"
+     "PIB on health in the Economic Survey, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219931&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Why: less time at home",
-   "t": "More nuclear homes and working couples. Women already spend about 305 minutes a day on housework.",
+   "k": "Why it grows",
+   "h": "Household budget",
+   "t": "Drinks, snacks and processed food form 9.84% of rural spending, above milk.",
    "s": [
     [
-     "Drishti model answer on the joint family",
-     "https://www.drishtiias.com/mains-practice-question/question-9147"
-    ],
-    [
-     "Drishti on the Time Use Survey 2024",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/nso-time-use-survey-2024"
+     "PIB on household spending, 2023-24",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2097601"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Why: delivery reaches small towns",
-   "t": "Half of the extra online orders in 2025 came from Tier 2 and smaller cities.",
+   "k": "Why it grows",
+   "h": "Time",
+   "t": "More nuclear homes and long commutes leave less time to cook (our reading).",
    "s": [
     [
-     "ClickPost on small-city e-commerce",
-     "https://www.clickpost.ai/blog/tier-2-and-3-ecommerce-statistics-india"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Why: young and earning people",
-   "t": "66.4% of Indians are aged 15 to 59, and incomes in cities are rising.",
-   "s": [
-    [
-     "SRS 2024, summary",
-     "https://www.insightsonindia.com/2026/05/28/the-sample-registration-system-srs-statistical-report-2024/"
-    ],
-    [
-     "PRICE and Tata Sons report, July 2026",
-     "https://vaidsics.com/current-affairs/indias-top-100-cities-drive-consumption-growth"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Why: hidden risk",
-   "t": "Packets have carried health facts only in small print at the back. So concern does not change buying.",
-   "s": [
-    [
-     "Drishti on front-of-pack labels, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/sc-mandates-front-of-pack-warning-labels-for-packaged-foods"
+     "Economic Survey 2025-26, chapter on cities",
+     "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap15.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Health cost",
-   "t": "24% of women and 22.9% of men are overweight or obese. Obesity cost India about 1.02% of GDP in 2019.",
+   "k": "Why it grows",
+   "h": "Apps and offers",
+   "t": "Gig riders bring food in minutes. Gig work rose by 55% in four years.",
    "s": [
     [
-     "Drishti on obesity",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rising-obesity-burden-in-india"
+     "PIB on jobs in the Economic Survey, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219940&amp=&reg=3&amp=&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Why it grows",
+   "h": "Status",
+   "t": "Eating out is a treat and a sign of class (our reading).",
+   "s": [
+    [
+     "NCERT Class 12, Social Change and Development in India",
+     "https://ncert.nic.in/textbook.php?lesy2=0-8"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Health cost",
+   "h": "Overweight",
+   "t": "24% of women and 23% of men were overweight or obese in 2019-21.",
+   "s": [
+    [
+     "PIB on health in the Economic Survey, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219931&reg=3&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Health cost",
    "h": "Children",
-   "t": "Overweight among children under five rose from 2.1% to 3.4% between the last two surveys.",
+   "t": "Excess weight under five rose from 2.1% to 3.4% in about five years.",
    "s": [
     [
-     "Drishti on ultra-processed food",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/surge-in-india-s-ultra-processed-food-market"
-    ]
-   ]
-  },
-  {
-   "k": "judgement",
-   "h": "3S and Our Health Society, 2026",
-   "t": "The Supreme Court ordered red warning labels on the front of packs, under the right to health (Article 21).",
-   "s": [
-    [
-     "Drishti on front-of-pack labels, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/sc-mandates-front-of-pack-warning-labels-for-packaged-foods"
+     "PIB on health in the Economic Survey, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219931&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "practice",
-   "h": "Chile",
-   "t": "Warning labels were followed by a 24% fall in drinking of sugary drinks.",
+   "k": "Why worry does not stop it",
+   "h": "Knowing is not choosing",
+   "t": "Labels are hard to read, and healthy food can cost more (our reading).",
    "s": [
     [
-     "Drishti on front-of-pack labels, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/sc-mandates-front-of-pack-warning-labels-for-packaged-foods"
+     "PIB on health in the Economic Survey, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219931&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "Economic Survey 2024-25",
-   "t": "Asked for higher taxes on ultra-processed food.",
-   "s": [
-    [
-     "Drishti on obesity",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rising-obesity-burden-in-india"
-    ]
-   ]
-  },
-  {
    "k": "way",
-   "h": "No junk food near schools",
-   "t": "Ban its sale and advertising in and around schools, and serve millets in canteens.",
+   "h": "Clear front label",
+   "t": "Bring a front-of-pack warning for high fat, sugar and salt, and end such adverts to children (our suggestion).",
    "s": [
     [
-     "Drishti on ultra-processed food",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/surge-in-india-s-ultra-processed-food-market"
+     "PIB on health in the Economic Survey, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219931&reg=3&lang=2"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Labels for restaurants too",
-   "t": "Make fast food chains and delivery apps show sugar, salt and fat on the menu.",
-   "s": [
-    [
-     "Drishti on front-of-pack labels, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/sc-mandates-front-of-pack-warning-labels-for-packaged-foods"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2025-gs2-02": [

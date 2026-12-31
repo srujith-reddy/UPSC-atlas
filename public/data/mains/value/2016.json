@@ -524,135 +524,100 @@
  ],
  "cse-mains-2016-gs1-11": [
   {
-   "k": "data",
-   "h": "Quality of life: slums",
-   "t": "6.55 crore people lived in slums in 2011, about 17% of urban people.",
+   "k": "Urban life before the mission",
+   "h": "Growth",
+   "t": "31% of people were in cities in 2011. It may be 40% by 2036.",
    "s": [
     [
-     "PRS on Housing and Urban Affairs, 2026-27",
-     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-housing-and-urban-affairs"
+     "Economic Survey 2025-26, chapter on cities",
+     "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap15.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Quality of life: sewage and water",
-   "t": "Cities treat only about half of their sewage. 38% of piped water was lost or not billed in 2019.",
+   "k": "Urban life before the mission",
+   "h": "Strain",
+   "t": "City bodies raise under 0.6% of GDP on their own, so water, waste and roads lag.",
    "s": [
     [
-     "PRS on Housing and Urban Affairs, 2026-27",
-     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-housing-and-urban-affairs"
+     "Economic Survey 2025-26, chapter on cities",
+     "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap15.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Quality of life: transport",
-   "t": "Only 47,650 buses serve all of urban India.",
+   "k": "Objectives",
+   "h": "June 2015",
+   "t": "Core services, a clean and lasting environment, and “smart” solutions in 100 cities (standard text).",
    "s": [
     [
-     "PRS on Housing and Urban Affairs, 2026-27",
-     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-housing-and-urban-affairs"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "Smart Cities Mission, June 2015",
-   "t": "Aimed at basic services, a clean environment and smart solutions in 100 cities, through a special company (SPV) in each city.",
-   "s": [
-    [
-     "Smart Cities Mission status, 2026",
-     "https://smartcitiesmission.com/smart-cities-mission-2026/"
-    ],
-    [
-     "The Week, 12 Oct 2026",
-     "https://www.theweek.in/news/biz-tech/2026/10/12/indias-smart-cities-how-smart-are-they-really.html"
+     "PIB on the Smart Cities Mission, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2293938&reg=1&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Strategy: two parts",
-   "t": "Area projects improve one chosen zone. Pan-city projects use technology for everyone. The area part took about 80% of funds but reached about 9% of people.",
+   "k": "Strategy",
+   "h": "Area-based",
+   "t": "Retrofit, redevelop or build green-field (standard text).",
    "s": [
     [
-     "The Week, 12 Oct 2026",
-     "https://www.theweek.in/news/biz-tech/2026/10/12/indias-smart-cities-how-smart-are-they-really.html"
+     "PRS on the Committee report on Smart Cities, 2024",
+     "https://prsindia.org/policy/report-summaries/smart-cities-mission-an-evaluation"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Result so far",
-   "t": "7,790 of 8,064 projects were complete by 31 March 2026. All 100 cities have a command and control centre.",
+   "k": "Strategy",
+   "h": "Pan-city",
+   "t": "One technology for the whole city, such as smart traffic (standard text).",
    "s": [
     [
-     "Smart Cities Mission status, 2026",
-     "https://smartcitiesmission.com/smart-cities-mission-2026/"
+     "PRS on the Committee report on Smart Cities, 2024",
+     "https://prsindia.org/policy/report-summaries/smart-cities-mission-an-evaluation"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Uneven cities",
-   "t": "Indore finished all 231 projects. Kavaratti finished 8 of 12, and Aizawl 33 of 45.",
+   "k": "Strategy",
+   "h": "Special company",
+   "t": "Each city runs it through a Special Purpose Vehicle.",
    "s": [
     [
-     "ETV Bharat, Aug 2026",
-     "https://www.etvbharat.com/en/bharat/smart-cities-mission-nears-completion-with-97-percent-projects-executed-but-performance-varies-across-cities-enn26080404183"
-    ]
-   ]
-  },
-  {
-   "k": "committee",
-   "h": "Parliament’s Standing Committee, 2024",
-   "t": "It noted dropped projects and slow work, and asked for a second phase for Tier 2 and tourist cities.",
-   "s": [
-    [
-     "PRS on Housing and Urban Affairs, 2026-27",
-     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-housing-and-urban-affairs"
+     "PRS on the Committee report on Smart Cities, 2024",
+     "https://prsindia.org/policy/report-summaries/smart-cities-mission-an-evaluation"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "A question of democracy",
-   "t": "City companies work beside elected councils, which weakens the 74th Amendment.",
+   "k": "Result to add",
+   "h": "Projects",
+   "t": "7,790 projects worth ₹1,56,257 crore were done by 31 March 2026.",
    "s": [
     [
-     "The Week, 12 Oct 2026",
-     "https://www.theweek.in/news/biz-tech/2026/10/12/indias-smart-cities-how-smart-are-they-really.html"
+     "PIB on the Smart Cities Mission, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2293938&reg=1&lang=1"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "way",
-   "h": "Hand over to elected councils",
-   "t": "Move each city company’s assets, staff and data to the municipality with a repair budget.",
+   "k": "Result to add",
+   "h": "Gaps",
+   "t": "The House Committee noted transfers of CEOs, and 8 of the 15 slowest cities in the North-East.",
    "s": [
     [
-     "The Week, 12 Oct 2026",
-     "https://www.theweek.in/news/biz-tech/2026/10/12/indias-smart-cities-how-smart-are-they-really.html"
+     "PRS on the Committee report on Smart Cities, 2024",
+     "https://prsindia.org/policy/report-summaries/smart-cities-mission-an-evaluation"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Judge by daily life",
-   "t": "Report hours of water, travel time and flooding, not only finished projects.",
-   "s": [
-    [
-     "The Week, 12 Oct 2026",
-     "https://www.theweek.in/news/biz-tech/2026/10/12/indias-smart-cities-how-smart-are-they-really.html"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2016-gs3-04": [
@@ -884,135 +849,111 @@
  ],
  "cse-mains-2016-gs1-08": [
   {
-   "k": "data",
-   "h": "Outer layer: changed a lot",
-   "t": "Food, dress and shopping. 65% of new online shoppers in 2025 were from Tier 2 and smaller places.",
+   "k": "Outer layer has changed",
+   "h": "Food and dress",
+   "t": "Jeans, pizza and malls. Processed food is the top food item in the household budget.",
    "s": [
     [
-     "ClickPost on small-city e-commerce",
-     "https://www.clickpost.ai/blog/tier-2-and-3-ecommerce-statistics-india"
-    ],
-    [
-     "Drishti on ultra-processed food",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/surge-in-india-s-ultra-processed-food-market"
+     "PIB on household spending, 2023-24",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2097601"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Core: marriage has changed little",
-   "t": "Only about 5% of marriages are inter-caste.",
+   "k": "Outer layer has changed",
+   "h": "Language",
+   "t": "English is the route to jobs. Some 121 languages have over 10,000 speakers.",
    "s": [
     [
-     "NCAER on India Human Development Survey",
+     "Census 2011 language report",
+     "https://cdn.downtoearth.org.in/library/0.58521300_1530794876_census-of-india-2011.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Core holds",
+   "h": "Marriage",
+   "t": "Only about 5% marry outside caste.",
+   "s": [
+    [
+     "NCAER on inter-caste marriage",
      "https://ncaer.org/publication/just-5-of-indian-marriages-are-inter-caste-survey/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Core: faith remains",
-   "t": "92% of people in central India and 69% in the south say religion is very important in their lives.",
+   "k": "Core holds",
+   "h": "Faith",
+   "t": "67% of Hindus and 80% of Muslims would stop women marrying outside the faith.",
    "s": [
     [
-     "Pew: tolerance and segregation, 2021",
+     "Pew Research Center survey, 2021",
      "https://www.pewresearch.org/religion/2021/06/29/religion-in-india-tolerance-and-segregation/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Core: family is changing",
-   "t": "Over half of households are nuclear. Jobs away from home are a main reason.",
+   "k": "Core holds",
+   "h": "Family",
+   "t": "Elders are still cared for at home (our reading).",
    "s": [
     [
-     "Drishti model answer on the joint family",
-     "https://www.drishtiias.com/mains-practice-question/question-9147"
-    ],
+     "PIB on senior citizens, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2244485&reg=3&lang=1"
+    ]
+   ]
+  },
+  {
+   "k": "Global stage makes it stronger",
+   "h": "UNESCO list",
+   "t": "16 Indian elements, such as Yoga, Durga Puja and Garba.",
+   "s": [
     [
-     "Economic Survey 2016-17, chapter 12",
-     "https://www.indiabudget.gov.in/budget2017-2018/es2016-17/echap12.pdf"
+     "PIB on living heritage, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295431&reg=48&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Core: women’s place is changing",
-   "t": "Women who want more sons than daughters fell from 33% to 15% in about 20 years.",
+   "k": "Global stage makes it stronger",
+   "h": "Mixing",
+   "t": "McDonald’s sells the aloo tikki burger. This is “glocalisation” (standard text).",
    "s": [
     [
-     "Pew Research Center, 2022",
-     "https://www.pewresearch.org/religion/2022/08/23/changes-in-son-preference-ultrasound-use-and-fertility/"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Core under threat: small languages",
-   "t": "About 220 languages were lost in 50 years.",
-   "s": [
-    [
-     "Drishti model answer on globalisation and culture",
-     "https://www.drishtiias.com/mains-practice-question/question-8903"
+     "NCERT Class 12, Social Change and Development in India",
+     "https://ncert.nic.in/textbook.php?lesy2=0-8"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Core made stronger: crafts",
-   "t": "Over 800 GI products now have legal protection.",
+   "k": "Who is at risk",
+   "h": "Small groups",
+   "t": "Tribal tongues and crafts without a market fade first (our reading).",
    "s": [
     [
-     "Drishti on GI tags, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/geographical-indications-in-india"
+     "Census 2011 language report",
+     "https://cdn.downtoearth.org.in/library/0.58521300_1530794876_census-of-india-2011.pdf"
     ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Rights from global ideas",
-   "t": "Section 377 was read down in 2018, partly under the influence of world human rights ideas.",
-   "s": [
-    [
-     "Drishti model answer on globalisation and culture",
-     "https://www.drishtiias.com/mains-practice-question/question-8903"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "The extent, in one line",
-   "t": "Globalisation changed how Indians live and buy more than what they believe and whom they marry.",
-   "s": [
-    [
-     "Pew: tolerance and segregation, 2021",
-     "https://www.pewresearch.org/religion/2021/06/29/religion-in-india-tolerance-and-segregation/"
-    ],
-    [
-     "NCAER on India Human Development Survey",
-     "https://ncaer.org/publication/just-5-of-indian-marriages-are-inter-caste-survey/"
-    ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Protect the weak parts first",
-   "t": "Focus on endangered languages and tribal arts, which the market will not save.",
+   "h": "Pay the maker",
+   "t": "Give artisans the GI tag income directly, through their own producer firms (our suggestion).",
    "s": [
     [
-     "Drishti model answer on globalisation and culture",
-     "https://www.drishtiias.com/mains-practice-question/question-8903"
-    ],
-    [
-     "Minority Rights Group on the Siddi",
-     "https://minorityrights.org/communities/siddi/"
+     "PIB on living heritage, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295431&reg=48&lang=1"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2016-gs2-04": [

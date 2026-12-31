@@ -321,235 +321,208 @@
  ],
  "cse-mains-2022-gs1-09": [
   {
-   "k": "data",
-   "h": "The new middle class",
-   "t": "Middle-income homes (₹6 to 36 lakh a year) rose from 29% to 53% in India’s top 100 cities over the last decade.",
+   "k": "How the towns grow",
+   "h": "Offices move",
+   "t": "Global centres have begun to open in smaller cities.",
    "s": [
     [
-     "PRICE and Tata Sons report, July 2026",
-     "https://vaidsics.com/current-affairs/indias-top-100-cities-drive-consumption-growth"
+     "PIB on Global Capability Centres, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2202046&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "High spending in smaller cities",
-   "t": "Tiruppur spends ₹17.1 lakh a year per household and Surat ₹15.5 lakh, more than Bengaluru’s ₹15.1 lakh.",
+   "k": "How the towns grow",
+   "h": "Transport",
+   "t": "Metro rail now runs in 26 cities. It was in 5 in 2014.",
    "s": [
     [
-     "PRICE and Tata Sons report, July 2026",
-     "https://vaidsics.com/current-affairs/indias-top-100-cities-drive-consumption-growth"
+     "PIB on metro and city transport, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2240324&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Online shopping",
-   "t": "About 65% of new online shoppers in 2025 came from Tier 2 and smaller places (Bain and Flipkart).",
+   "k": "The new middle class",
+   "h": "Who",
+   "t": "Salaried youth, traders and landowners who sold land by the highway (our reading).",
    "s": [
     [
-     "ClickPost on small-city e-commerce",
-     "https://www.clickpost.ai/blog/tier-2-and-3-ecommerce-statistics-india"
+     "NCERT Class 12, Social Change and Development in India",
+     "https://ncert.nic.in/textbook.php?lesy2=0-8"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Aspiration for brands and services",
-   "t": "70% of new Prime members before Amazon’s 2025 sale came from Tier 2 and Tier 3 cities.",
+   "k": "The new middle class",
+   "h": "What they buy",
+   "t": "60% of online shopping comes from non-metro cities.",
    "s": [
     [
-     "ClickPost on small-city e-commerce",
-     "https://www.clickpost.ai/blog/tier-2-and-3-ecommerce-statistics-india"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Rich homes in new places",
-   "t": "High-income households are growing fastest in Raipur, Thoothukudi and Kannur.",
-   "s": [
-    [
-     "PRICE and Tata Sons report, July 2026",
-     "https://vaidsics.com/current-affairs/indias-top-100-cities-drive-consumption-growth"
+     "Outlook Business on non-metro shoppers",
+     "https://www.outlookbusiness.com/corporate/non-metro-cities-drive-60-of-online-shopping-gen-z-leads-the-charge"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Industry comes first",
-   "t": "Tiruppur (knitwear) and Surat (textiles and diamonds) show that jobs and local business create the middle class, and shopping follows.",
+   "k": "The new middle class",
+   "h": "Food basket",
+   "t": "Drinks, snacks and processed food are the largest food item in the household budget.",
    "s": [
     [
-     "PRICE and Tata Sons report, July 2026",
-     "https://vaidsics.com/current-affairs/indias-top-100-cities-drive-consumption-growth"
+     "PIB on household spending, 2023-24",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2097601"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "A two-way link, still incomplete",
-   "t": "Only 25 to 30% of internet users in these places shop online, against 45 to 50% in metros.",
+   "k": "The new middle class",
+   "h": "Shown wealth",
+   "t": "Veblen’s “conspicuous consumption”: big weddings, malls and coaching fees (standard text).",
    "s": [
     [
-     "ClickPost on small-city e-commerce",
-     "https://www.clickpost.ai/blog/tier-2-and-3-ecommerce-statistics-india"
+     "NCERT Class 12, Social Change and Development in India",
+     "https://ncert.nic.in/textbook.php?lesy2=0-8"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "The gap that remains",
-   "t": "The top 100 cities have under 20% of the people but 31% of household consumption.",
+   "k": "Other side",
+   "h": "Loans and waste",
+   "t": "Easy credit and packaging waste grow with it (our reading).",
    "s": [
     [
-     "PRICE and Tata Sons report, July 2026",
-     "https://vaidsics.com/current-affairs/indias-top-100-cities-drive-consumption-growth"
+     "PIB on household spending, 2023-24",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2097601"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "way",
-   "h": "Services to match spending",
-   "t": "Give Tier 2 cities buses, water and waste systems before growth makes land costly.",
+   "k": "Other side",
+   "h": "Weak city bodies",
+   "t": "Private malls come before public parks and drains (our reading).",
    "s": [
     [
-     "PRS on Housing and Urban Affairs, 2026-27",
-     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-housing-and-urban-affairs"
+     "Economic Survey 2025-26, chapter on cities",
+     "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap15.pdf"
     ]
    ]
   }
  ],
  "cse-mains-2022-gs1-08": [
   {
-   "k": "data",
-   "h": "Women: more housework",
-   "t": "In a Delhi-NCR study during the pandemic, 89% of working women reported more household work.",
+   "k": "Closer family",
+   "h": "Time saved",
+   "t": "No commute. In Delhi, traffic costs even an unskilled worker ₹7,200 to ₹19,600 a year.",
    "s": [
     [
-     "Delhi-NCR study of working women",
-     "https://pmc.ncbi.nlm.nih.gov/articles/PMC10214028"
+     "Economic Survey 2025-26, chapter on cities",
+     "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap15.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Women: more conflict at home",
-   "t": "89% of women who worked from home reported frequent family quarrels, against 25% of those who travelled to work.",
+   "k": "Closer family",
+   "h": "Fathers seen at home",
+   "t": "Some men took up housework, though only 27.1% do so on a given day.",
    "s": [
     [
-     "Delhi-NCR study of working women",
-     "https://pmc.ncbi.nlm.nih.gov/articles/PMC10214028"
+     "PIB on the Time Use Survey, 2024",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2106113&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Work and home mix",
-   "t": "54% of women working from home found it hard to separate the two, mainly those with small children or in joint families.",
+   "k": "Closer family",
+   "h": "Back to parents",
+   "t": "Many moved to their home towns and lived with the old again (our reading).",
    "s": [
     [
-     "Delhi-NCR study of working women",
-     "https://pmc.ncbi.nlm.nih.gov/articles/PMC10214028"
+     "PIB on senior citizens, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2244485&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Husbands’ help",
-   "t": "Only 45% had their husband’s cooperation.",
+   "k": "Strain",
+   "h": "Her two jobs in one room",
+   "t": "81.5% of women do housework on a given day, so office and kitchen overlap.",
    "s": [
     [
-     "Delhi-NCR study of working women",
-     "https://pmc.ncbi.nlm.nih.gov/articles/PMC10214028"
+     "PIB on the Time Use Survey, 2024",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2106113&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Strain",
+   "h": "No off switch",
+   "t": "Calls at dinner blur work and rest (our reading).",
+   "s": [
+    [
+     "PIB on health in the Economic Survey, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219931&reg=3&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Strain",
+   "h": "Small homes",
+   "t": "One room and one phone lead to quarrels (our reading).",
+   "s": [
+    [
+     "PIB note on PMAY-Urban 2.0, 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/sep/doc_9883_20260916_13045001.pdf"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Violence",
-   "t": "The National Commission for Women got at least 2.5 times more complaints of domestic violence during the national lockdown.",
+   "k": "Strain",
+   "h": "Abuse unseen",
+   "t": "The National Commission for Women saw complaints of domestic violence rise in the 2020 lockdown (standard text).",
    "s": [
     [
-     "Drishti, solved GS 1 paper 2022",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-1"
+     "ThePrint on NCRB suicide data, 2024",
+     "https://theprint.in/india/family-problems-leading-cause-of-suicide-in-india-highest-in-18-30-age-bracket-ncrb/2925220/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "The good side",
-   "t": "Parents of newborns get time with the child, and men at home may share more work.",
+   "k": "Who had it at all",
+   "h": "A few only",
+   "t": "Only 23.6% of workers have a regular wage job. Most cannot work from home.",
    "s": [
     [
-     "Vision IAS on work from home",
-     "https://visionias.in/current-affairs/monthly-magazine/2024-12-17/social-issues/work-from-home"
+     "PIB on the labour survey (PLFS), 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246009&lang=1&reg=3"
     ]
    ],
    "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Less stress at work too",
-   "t": "Resignations fell by 33% when workers moved to a mix of home and office (Stanford study).",
-   "s": [
-    [
-     "Vision IAS on work from home",
-     "https://visionias.in/current-affairs/monthly-magazine/2024-12-17/social-issues/work-from-home"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Read the figures with care",
-   "t": "The study covers a small group in one region and the lockdown, when schools and domestic help were also closed.",
-   "s": [
-    [
-     "Delhi-NCR study of working women",
-     "https://pmc.ncbi.nlm.nih.gov/articles/PMC10214028"
-    ]
-   ]
   },
   {
    "k": "way",
-   "h": "Mixed work as the norm",
-   "t": "Two or three office days give both family time and a clear work space.",
+   "h": "Right to switch off",
+   "t": "Fix no-call hours in the rules for service firms, as France did (our suggestion).",
    "s": [
     [
-     "Vision IAS on work from home",
-     "https://visionias.in/current-affairs/monthly-magazine/2024-12-17/social-issues/work-from-home"
+     "PIB on health in the Economic Survey, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219931&reg=3&lang=2"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Right to disconnect",
-   "t": "Fix hours after which staff need not answer calls or mail.",
-   "s": [
-    [
-     "Vision IAS on work from home",
-     "https://visionias.in/current-affairs/monthly-magazine/2024-12-17/social-issues/work-from-home"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Crèches for home workers too",
-   "t": "Open workplace and local crèches to staff who work from home.",
-   "s": [
-    [
-     "Vision IAS, 21 Dec 2026",
-     "https://visionias.in/current-affairs/news-today/2026-12-21/economy/youth-outside-employment-education-and-training-indias-gender-gap"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2022-gs1-18": [
@@ -749,130 +722,100 @@
  ],
  "cse-mains-2022-gs1-20": [
   {
-   "k": "data",
-   "h": "Scarcity: minerals for new technology",
-   "t": "India has listed 30 critical minerals. China’s export limits on rare earths in 2025 showed the risk of depending on one supplier.",
+   "k": "Each feeds the other",
+   "h": "Tech speeds globalisation",
+   "t": "India’s tech industry earned $283 billion in 2024-25 from work done for the world.",
    "s": [
     [
-     "Drishti on critical minerals, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/critical-minerals-the-foundation-for-strategic-resource-security"
+     "PIB on Digital India, June 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278422&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Rising need",
-   "t": "Clean energy will need about 169 million tonnes of such minerals in India up to 2070 (NITI Aayog’s net zero path).",
+   "k": "Each feeds the other",
+   "h": "Globalisation spreads tech",
+   "t": "2,100 global centres bring design and AI work to India.",
    "s": [
     [
-     "Drishti on critical minerals, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/critical-minerals-the-foundation-for-strategic-resource-security"
+     "PIB on Digital India, June 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278422&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "National Critical Mineral Mission",
-   "t": "Covers search at home, mines abroad, processing and recycling.",
+   "k": "Scarce resources make it a contest",
+   "h": "Rare minerals",
+   "t": "China leads in refining rare earths, and limited exports in 2025 (standard text).",
    "s": [
     [
-     "Drishti on critical minerals, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/critical-minerals-the-foundation-for-strategic-resource-security"
+     "PIB on the critical minerals mission",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2120525"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Technology spreads jobs",
-   "t": "India has about 2,500 global capability centres with 3 million professionals.",
+   "k": "Scarce resources make it a contest",
+   "h": "Water and power",
+   "t": "Data centres and chip plants need much of both (our reading).",
    "s": [
     [
-     "YourStory, Dec 2026",
-     "https://yourstory.com/enterprise-story/2026/12/india-2500-gcc-employing-3-million-professionals-quess-corp"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Technology shared by India",
-   "t": "UPI is used as a model abroad, for example in Namibia.",
-   "s": [
-    [
-     "Drishti, solved GS 1 paper 2025",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-1-2025"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Technology also uses resources",
-   "t": "In summer 2024, Bengaluru’s tech parks depended on water tankers.",
-   "s": [
-    [
-     "Anantam IAS on Bengaluru",
-     "https://anantamias.com/silicon-valley-of-india/"
+     "Economic Survey 2025-26, chapter on cities",
+     "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap15.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Joint work on costly science",
-   "t": "The NISAR satellite with the US shares cost and data for farming and disasters.",
+   "k": "Tech can also save resources",
+   "h": "Drip, LED and solar",
+   "t": "Fewer drops and units for the same output (our example).",
    "s": [
     [
-     "Drishti, solved GS 1 paper 2022",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-1"
+     "PIB on the Ganga basin, 2025",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2109078&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Unequal gains",
-   "t": "Six cities hold 88.4% of global centre jobs. Many others see only the consumer side of technology.",
+   "k": "Tech can also save resources",
+   "h": "Vaccines",
+   "t": "India made Covishield with a UK design in 2021 (standard text).",
    "s": [
     [
-     "YourStory, Dec 2026",
-     "https://yourstory.com/enterprise-story/2026/12/india-2500-gcc-employing-3-million-professionals-quess-corp"
+     "PIB on health in the Economic Survey, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219931&reg=3&lang=2"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Who is left out",
+   "h": "Digital gap",
+   "t": "Only 37% of women can bank online, so new tech reaches men first.",
+   "s": [
+    [
+     "The Star on the ILO-NCAER gig study, 2026",
+     "https://www.thestar.com.my/tech/tech-news/2026/08/25/study-indias-gig-economy-is-leaving-its-women-behind"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Mine the waste",
-   "t": "Collect old phones and batteries through sellers, and recover lithium and rare earths.",
+   "h": "Mine the city",
+   "t": "Recover lithium, copper and gold from e-waste, with a buy-back target for makers (our suggestion).",
    "s": [
     [
-     "Drishti on critical minerals, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/critical-minerals-the-foundation-for-strategic-resource-security"
+     "PIB on the critical minerals mission",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2120525"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Many suppliers, not one",
-   "t": "Sign long-term mineral deals with several countries and keep a reserve.",
-   "s": [
-    [
-     "Drishti on critical minerals, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/critical-minerals-the-foundation-for-strategic-resource-security"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Water rule for data and chip units",
-   "t": "Allow new units only with full reuse of water.",
-   "s": [
-    [
-     "Anantam IAS on Bengaluru",
-     "https://anantamias.com/silicon-valley-of-india/"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2022-gs2-05": [

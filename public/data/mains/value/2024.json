@@ -220,499 +220,417 @@
  ],
  "cse-mains-2024-gs1-05": [
   {
-   "k": "data",
-   "h": "Pull of income",
-   "t": "The six biggest cities have an average household income of about ₹23 lakh a year, against ₹12 lakh in cities of 5 to 15 lakh people.",
+   "k": "Pull of the large city",
+   "h": "Output",
+   "t": "Ten Indian cities make 28% of GDP with 9% of people.",
    "s": [
     [
-     "PRICE and Tata Sons report, July 2026",
-     "https://vaidsics.com/current-affairs/indias-top-100-cities-drive-consumption-growth"
+     "Economic Survey 2025-26, chapter on cities",
+     "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap15.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Pull of good jobs",
-   "t": "Six cities hold 88.4% of jobs in India’s global capability centres.",
+   "k": "Pull of the large city",
+   "h": "Where migrants go",
+   "t": "Mumbai, Bengaluru Urban, Howrah, Central Delhi and Hyderabad are the top districts.",
    "s": [
     [
-     "YourStory, Dec 2026",
-     "https://yourstory.com/enterprise-story/2026/12/india-2500-gcc-employing-3-million-professionals-quess-corp"
+     "EAC-PM paper on internal migration, 2024",
+     "https://eacpm.gov.in/wp-content/uploads/2024/12/FINAL-Internal-Migration-Project.docx-Publication-Version.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Known routes",
-   "t": "Workers from Uttar Pradesh, Bihar and Madhya Pradesh go mostly to Delhi, Maharashtra, Tamil Nadu and Gujarat. Earlier migrants help new ones find work and a room.",
+   "k": "Pull of the large city",
+   "h": "Informal jobs",
+   "t": "A newcomer can start work the same day as a loader, cook or vendor (our reading).",
    "s": [
     [
-     "Economic Survey 2016-17, chapter 12",
-     "https://www.indiabudget.gov.in/budget2017-2018/es2016-17/echap12.pdf"
+     "PIB on PM SVANidhi, July 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2297255&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Better public transport",
-   "t": "61% of India’s 47,650 city buses run in just nine megacities.",
+   "k": "Pull of the large city",
+   "h": "Known people",
+   "t": "Kin and village links give the first bed and job (standard text).",
    "s": [
     [
-     "PRS on Housing and Urban Affairs, 2026-27",
-     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-housing-and-urban-affairs"
+     "NCERT Class 12, Social Change and Development in India",
+     "https://ncert.nic.in/textbook.php?lesy2=0-8"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Pull of the large city",
+   "h": "Better services",
+   "t": "Hospitals and colleges bunch in the capital (standard text).",
+   "s": [
+    [
+     "Economic Survey 2025-26, chapter on cities",
+     "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap15.pdf"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "The scale of concentration",
-   "t": "In 2011, 53 cities with over a million people held 42.6% of the urban population, up from 37.8% in 2001.",
+   "k": "Why small towns lose",
+   "h": "Little industry",
+   "t": "Many live on trade and offices, with few new jobs (our reading).",
    "s": [
     [
-     "Census 2011 urban results",
-     "https://mohua.gov.in/upload/uploadfiles/files/CensusResult_2011%5b1%5d.pdf"
+     "Economic Survey 2025-26, chapter on cities",
+     "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap15.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Smaller cities can also pull",
-   "t": "Surat attracts workers from nearby districts of Maharashtra who might have gone to Mumbai. Jobs matter more than size.",
+   "k": "Other developing countries",
+   "h": "Primate city",
+   "t": "Lagos, Dhaka and Bangkok are many times larger than the next city (standard text).",
    "s": [
     [
-     "Economic Survey 2016-17, chapter 12",
-     "https://www.indiabudget.gov.in/budget2017-2018/es2016-17/echap12.pdf"
+     "UN World Population Prospects 2024, key messages",
+     "https://population.un.org/wpp/assets/Files/WPP2024_Key-Messages.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "The pull may be weakening",
-   "t": "Domestic migrants fell by about 12%, from 45.58 crore in 2011 to an estimated 40.20 crore in 2023. The paper credits better services and jobs near home.",
+   "k": "Model",
+   "h": "Lee and Todaro",
+   "t": "Push and pull (Lee), and the hope of a higher wage even with a risk of no job (Todaro) (standard text).",
    "s": [
     [
-     "Drishti on the EAC-PM migration paper",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/eac-pm-report-on-domestic-migration"
+     "EAC-PM paper on internal migration, 2024",
+     "https://eacpm.gov.in/wp-content/uploads/2024/12/FINAL-Internal-Migration-Project.docx-Publication-Version.pdf"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Build more Surats",
-   "t": "Put industry clusters, rental housing and rail links in mid-size cities that already have an industry.",
-   "s": [
-    [
-     "Economic Survey 2016-17, chapter 12",
-     "https://www.indiabudget.gov.in/budget2017-2018/es2016-17/echap12.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Buses for smaller towns",
-   "t": "Give small cities first claim on the 10,000 PM-eBus Sewa buses.",
-   "s": [
-    [
-     "PRS on Housing and Urban Affairs, 2026-27",
-     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-housing-and-urban-affairs"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2024-gs1-07": [
   {
-   "k": "data",
-   "h": "The threshold",
-   "t": "Fertility below about 2.1 births per woman, if it lasts, leads to an ageing and then a shrinking population. This is the core of the idea.",
+   "k": "Concept",
+   "h": "Meaning",
+   "t": "Births stay so low that people grow old and the total shrinks for long (standard text).",
    "s": [
     [
-     "UN World Population Prospects 2024",
+     "UN World Population Prospects 2024, key messages",
      "https://population.un.org/wpp/assets/Files/WPP2024_Key-Messages.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Concept",
+   "h": "Mark to watch",
+   "t": "Fertility below 2.1 children per woman.",
+   "s": [
+    [
+     "UN World Population Prospects 2024, key messages",
+     "https://population.un.org/wpp/assets/Files/WPP2024_Key-Messages.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Yes, for many",
+   "h": "Peak passed",
+   "t": "The population of 63 countries has already peaked.",
+   "s": [
+    [
+     "UN World Population Prospects 2024, key messages",
+     "https://population.un.org/wpp/assets/Files/WPP2024_Key-Messages.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Yes, for many",
+   "h": "Low births",
+   "t": "More than half of all countries are below 2.1. South Korea is below 1 (standard text).",
+   "s": [
+    [
+     "UN World Population Prospects 2024, key messages",
+     "https://population.un.org/wpp/assets/Files/WPP2024_Key-Messages.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Yes, for many",
+   "h": "Old beat the young",
+   "t": "By the late 2070s, people above 65 will outnumber those under 18.",
+   "s": [
+    [
+     "UN World Population Prospects 2024, key messages",
+     "https://population.un.org/wpp/assets/Files/WPP2024_Key-Messages.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Not yet for the world",
+   "h": "Growth goes on",
+   "t": "A peak of about 10.3 billion is expected in the mid-2080s.",
+   "s": [
+    [
+     "UN World Population Prospects 2024, key messages",
+     "https://population.un.org/wpp/assets/Files/WPP2024_Key-Messages.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Not yet for the world",
+   "h": "Migration",
+   "t": "It will soften the fall in 50 countries.",
+   "s": [
+    [
+     "UN World Population Prospects 2024, key messages",
+     "https://population.un.org/wpp/assets/Files/WPP2024_Key-Messages.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "India",
+   "h": "Two seasons",
+   "t": "Kerala, Tamil Nadu and West Bengal are at 1.3. Bihar is at 2.9.",
+   "s": [
+    [
+     "The Wire on the SRS 2024 report",
+     "https://thewire.in/health/all-the-states-except-six-in-north-india-are-below-replacement-fertility-levels-govt-report-suggests"
     ],
     [
-     "Wikipedia on sub-replacement fertility",
-     "https://en.wikipedia.org/wiki/Demographic_Winter"
+     "ThePrint on late marriage in India, 2026",
+     "https://theprint.in/economy/indians-are-marrying-later-having-fewer-kids-its-signalling-the-end-of-the-demographic-dividend/3030939/"
     ]
    ],
    "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Yes: births are falling",
-   "t": "The world average fell from 3.3 births per woman in 1990 to 2.3 in 2024. More than half of all countries are below 2.1.",
-   "s": [
-    [
-     "UN World Population Prospects 2024",
-     "https://population.un.org/wpp/assets/Files/WPP2024_Key-Messages.pdf"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Yes: some are already shrinking",
-   "t": "In 63 countries and areas, with 28% of the world’s people, population had peaked before 2024.",
-   "s": [
-    [
-     "UN World Population Prospects 2024",
-     "https://population.un.org/wpp/assets/Files/WPP2024_Key-Messages.pdf"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "The coldest cases",
-   "t": "South Korea’s fertility was 0.72 in 2024 and China’s 0.84 in 2025.",
-   "s": [
-    [
-     "Wikipedia on sub-replacement fertility",
-     "https://en.wikipedia.org/wiki/Demographic_Winter"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Not yet for the whole world",
-   "t": "World population will grow from 8.2 billion (2024) to about 10.3 billion in the mid-2080s, and then fall slowly.",
-   "s": [
-    [
-     "UN World Population Prospects 2024",
-     "https://population.un.org/wpp/assets/Files/WPP2024_Key-Messages.pdf"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "An uneven world",
-   "t": "126 countries and areas will keep growing up to 2054. Fertility is still about 6 in Chad and Somalia.",
-   "s": [
-    [
-     "UN World Population Prospects 2024",
-     "https://population.un.org/wpp/assets/Files/WPP2024_Key-Messages.pdf"
-    ],
-    [
-     "Wikipedia on sub-replacement fertility",
-     "https://en.wikipedia.org/wiki/Demographic_Winter"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "India: early signs",
-   "t": "India’s fertility rate is 1.9. It is 1.2 in Delhi and 1.3 in Kerala (SRS 2024).",
-   "s": [
-    [
-     "SRS 2024, summary",
-     "https://www.insightsonindia.com/2026/05/28/the-sample-registration-system-srs-statistical-report-2024/"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Force does not work: Romania",
-   "t": "The Ceaușescu government pushed births by restricting abortion. Over 9,000 women died from illegal abortions.",
-   "s": [
-    [
-     "Wikipedia on sub-replacement fertility",
-     "https://en.wikipedia.org/wiki/Demographic_Winter"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Reversing it is hard: China",
-   "t": "China moved from one child to two in 2016 and to three in 2021, but fertility kept falling.",
-   "s": [
-    [
-     "Wikipedia on sub-replacement fertility",
-     "https://en.wikipedia.org/wiki/Demographic_Winter"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Make children affordable",
-   "t": "Cut the cost of childcare and housing and protect jobs after childbirth. These costs are main reasons for small families.",
-   "s": [
-    [
-     "Wikipedia on sub-replacement fertility",
-     "https://en.wikipedia.org/wiki/Demographic_Winter"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Plan migration between regions",
-   "t": "Agree on legal, skill-based migration from young countries to ageing ones.",
-   "s": [
-    [
-     "UN World Population Prospects 2024",
-     "https://population.un.org/wpp/assets/Files/WPP2024_Key-Messages.pdf"
-    ]
-   ]
   }
  ],
  "cse-mains-2024-gs1-08": [
   {
-   "k": "case",
-   "h": "Equality: the same rule for all",
-   "t": "Babita Puniya (2020): the Supreme Court gave women army officers permanent commission on equal terms.",
+   "k": "Three terms",
+   "h": "Equality",
+   "t": "The goal. The same rights, chances and worth. Articles 14, 15 and 16.",
    "s": [
     [
-     "Drishti on Women’s Day 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/international-womens-day-2026"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Equity: extra help for an unequal start",
-   "t": "One-third reservation in panchayats, allowed by Article 15(3). The Supreme Court accepted special protection for women in Yusuf Abdul Aziz (1954).",
-   "s": [
-    [
-     "Drishti on the Supreme Court’s 2026 handbook",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/supreme-court-s-new-handbook-on-gender-sensitivity"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Empowerment: power to decide",
-   "t": "78.6% of women have their own bank account, up by 25.6 points in one survey round. Control over money is the real test.",
-   "s": [
-    [
-     "Drishti on NFHS-5 and women",
-     "https://www.drishtiias.com/daily-news-editorials/nfhs-5-a-women-centric-analysis"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Why it matters: neutral rules shut women out",
-   "t": "PM-KISAN uses land records, so only 23% of beneficiaries are women, though they do much of the farm work.",
-   "s": [
-    [
-     "Drishti on women farmers, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/recognising-women-farmers-in-india"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "practice",
-   "h": "Good design: Maharashtra, 2026",
-   "t": "The Women Farmers Empowerment Bill gives a “Woman Farmer Certificate” even without land in her name.",
-   "s": [
-    [
-     "Drishti on women farmers, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/recognising-women-farmers-in-india"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Why it matters: time",
-   "t": "Women spend 140 minutes a day on care, men 74. Training at the wrong hour will miss them.",
-   "s": [
-    [
-     "Drishti on the Time Use Survey 2024",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/nso-time-use-survey-2024"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "Gender Budget",
-   "t": "₹4.49 lakh crore in 2025-26, or 8.86% of the Union Budget. But about 90% sits in a few ministries.",
-   "s": [
-    [
-     "Drishti on the Gender Budget 2025-26",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/gender-budget-2025-26"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Implementation gap",
-   "t": "PMAY-Gramin is shown as 100% for women, but only 23% of houses were allotted to women.",
-   "s": [
-    [
-     "Drishti on the Gender Budget 2025-26",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/gender-budget-2025-26"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Gender check before approval",
-   "t": "Ask of each scheme: who can apply, at what time, and with which documents?",
-   "s": [
-    [
-     "Drishti on women farmers, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/recognising-women-farmers-in-india"
+     "Text of Article 15",
+     "https://www.constitutionofindia.net/articles/article-15-prohibition-of-discrimination-on-grounds-of-religion-race-caste-sex-or-place-of-birth/"
     ],
     [
-     "Drishti on the Gender Budget 2025-26",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/gender-budget-2025-26"
+     "UNFPA, questions about gender equality",
+     "https://www.unfpa.org/resources/frequently-asked-questions-about-gender-equality"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Three terms",
+   "h": "Equity",
+   "t": "The way. Fairness by need, such as the special provisions of Article 15(3).",
+   "s": [
+    [
+     "Text of Article 15",
+     "https://www.constitutionofindia.net/articles/article-15-prohibition-of-discrimination-on-grounds-of-religion-race-caste-sex-or-place-of-birth/"
+    ],
+    [
+     "UNFPA, questions about gender equality",
+     "https://www.unfpa.org/resources/frequently-asked-questions-about-gender-equality"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Three terms",
+   "h": "Empowerment",
+   "t": "Her own power: self-worth, choice, access to resources, control of her life, and voice in change.",
+   "s": [
+    [
+     "UNFPA, questions about gender equality",
+     "https://www.unfpa.org/resources/frequently-asked-questions-about-gender-equality"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Three terms",
+   "h": "One example",
+   "t": "Same school: equality. A cycle for girls: equity. She picks her own course: empowerment (our example).",
+   "s": [
+    [
+     "UNFPA, questions about gender equality",
+     "https://www.unfpa.org/resources/frequently-asked-questions-about-gender-equality"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why programmes need it",
+   "h": "A neutral plan is not neutral",
+   "t": "A skill class at 6 p.m. shuts out women, who do 305 minutes of housework a day (our example).",
+   "s": [
+    [
+     "PIB on the Time Use Survey, 2024",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2106113&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why programmes need it",
+   "h": "Money follows",
+   "t": "The Gender Budget 2026-27 is ₹5.01 lakh crore, or 9.37% of the Union Budget.",
+   "s": [
+    [
+     "PIB on the Gender Budget 2026-27",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2229460&reg=1&lang=1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why programmes need it",
+   "h": "Quality of the money",
+   "t": "Only 21.5% of it is for schemes meant wholly for women.",
+   "s": [
+    [
+     "PIB on the Gender Budget 2026-27",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2229460&reg=1&lang=1"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Count women, not only money",
-   "t": "Publish beneficiaries by sex for every scheme in the Gender Budget.",
+   "h": "Test before approval",
+   "t": "Ask every new scheme for a one-page gender note with separate data for women (our suggestion).",
    "s": [
     [
-     "Drishti on the Gender Budget 2025-26",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/gender-budget-2025-26"
+     "PIB on the Gender Budget 2026-27",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2229460&reg=1&lang=1"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2024-gs1-09": [
   {
-   "k": "data",
-   "h": "Inter-caste marriage: slow rise",
-   "t": "It grew from 3.5% of marriages in 1981 to 6.1% in 2005.",
+   "k": "Inter-caste: slow rise",
+   "h": "Level",
+   "t": "About 5% of marriages, in the India Human Development Survey.",
    "s": [
     [
-     "IUSSP paper on mixed marriages",
-     "https://iussp.org/sites/default/files/event_call_for_papers/Final%20revised%20Edited%20Mixed%20Marriage%20Paper%5B1%5D.pdf"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Inter-religious marriage: still rare",
-   "t": "It grew only from 1.6% to 2.7% in the same years.",
-   "s": [
-    [
-     "IUSSP paper on mixed marriages",
-     "https://iussp.org/sites/default/files/event_call_for_papers/Final%20revised%20Edited%20Mixed%20Marriage%20Paper%5B1%5D.pdf"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Similar status helps",
-   "t": "Inter-caste marriage is 6.4% among the rich and 3.9% among the poor. For inter-religious marriage the gap is small: 2.4% and 1.8%.",
-   "s": [
-    [
-     "IUSSP paper on mixed marriages",
-     "https://iussp.org/sites/default/files/event_call_for_papers/Final%20revised%20Edited%20Mixed%20Marriage%20Paper%5B1%5D.pdf"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Even now, most marry within caste",
-   "t": "The India Human Development Survey found only about 5% of marriages to be inter-caste.",
-   "s": [
-    [
-     "NCAER on India Human Development Survey",
+     "NCAER on inter-caste marriage",
      "https://ncaer.org/publication/just-5-of-indian-marriages-are-inter-caste-survey/"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "case",
-   "h": "The law makes it harder for faith",
-   "t": "Under the Special Marriage Act, 1954, notice is public and anyone can object for 30 days. This exposes couples to pressure.",
+   "k": "Inter-caste: slow rise",
+   "h": "Why parity helps",
+   "t": "Same college, job and income make caste matter less (our reading).",
    "s": [
     [
-     "Drishti on the Special Marriage Act",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/special-marriage-act-1954-1"
+     "NCAER on inter-caste marriage",
+     "https://ncaer.org/publication/just-5-of-indian-marriages-are-inter-caste-survey/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Anti-conversion laws",
-   "t": "States such as Uttar Pradesh and Haryana have laws that place marriage with conversion under official check.",
+   "k": "Inter-caste: slow rise",
+   "h": "Push from the State",
+   "t": "Aid of ₹2.5 lakh where one partner is Dalit. Only 457 people got it in 2023 to 2026 (sum per couple: standard text).",
    "s": [
     [
-     "Drishti, solved GS 1 paper 2024",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/gs-paper-1-2024"
-    ]
-   ]
-  },
-  {
-   "k": "judgement",
-   "h": "Shafin Jahan (Hadiya case), 2018",
-   "t": "The right to marry a person of one’s choice is part of Article 21, whatever the religion.",
-   "s": [
-    [
-     "Drishti on the Special Marriage Act",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/special-marriage-act-1954-1"
-    ],
-    [
-     "Drishti on honour killings",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/honour-killings-in-india"
+     "PIB on inter-caste marriage aid, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298179&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Shakti Vahini, 2018",
-   "t": "The Supreme Court said that honour crimes violate dignity and choice, and khap panchayats cannot stop a marriage.",
+   "k": "Inter-religious: still rare",
+   "h": "Attitude",
+   "t": "67% of Hindus and 80% of Muslims call it very important to stop women marrying outside the faith.",
    "s": [
     [
-     "Drishti on honour killings",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/honour-killings-in-india"
+     "Pew Research Center survey, 2021",
+     "https://www.pewresearch.org/religion/2021/06/29/religion-in-india-tolerance-and-segregation/"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "committee",
-   "h": "Law Commission, 242nd report, 2012",
-   "t": "Asked for a special law on honour killing with clear rules for investigation and punishment.",
+   "k": "Inter-religious: still rare",
+   "h": "Different personal laws",
+   "t": "Marriage, divorce and property rules change with faith (our reading).",
    "s": [
     [
-     "Drishti on laws against honour killings",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/reforms-for-combating-honour-killings"
+     "Text of Article 44",
+     "https://www.constitutionofindia.net/articles/article-44-uniform-civil-code-for-the-citizens/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Inter-religious: still rare",
+   "h": "Notice of 30 days",
+   "t": "The Special Marriage Act, 1954 puts names on a public board (standard text).",
+   "s": [
+    [
+     "Text of Article 21",
+     "https://www.constitutionofindia.net/articles/article-21-protection-of-life-and-personal-liberty/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Inter-religious: still rare",
+   "h": "State laws",
+   "t": "Several States now ask for notice before conversion for marriage (standard text).",
+   "s": [
+    [
+     "Text of Article 25",
+     "https://www.constitutionofindia.net/articles/article-25-freedom-of-conscience-and-free-profession-practice-and-propagation-of-religion/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Courts",
+   "h": "Shafin Jahan, 2018",
+   "t": "The Hadiya case: choice of partner is part of Article 21 (standard text).",
+   "s": [
+    [
+     "Text of Article 21",
+     "https://www.constitutionofindia.net/articles/article-21-protection-of-life-and-personal-liberty/"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "End the public notice",
-   "t": "Make the 30-day notice private or optional under the Special Marriage Act.",
+   "h": "Safe houses",
+   "t": "Run one per district for couples, as the Shakti Vahini ruling of 2018 asked (our suggestion).",
    "s": [
     [
-     "Drishti on the Special Marriage Act",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/special-marriage-act-1954-1"
+     "Text of Article 21",
+     "https://www.constitutionofindia.net/articles/article-21-protection-of-life-and-personal-liberty/"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Safe houses for couples",
-   "t": "Set up a protection cell and shelter in every district, as part of preventing honour crimes.",
-   "s": [
-    [
-     "Drishti on laws against honour killings",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/reforms-for-combating-honour-killings"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2024-gs1-17": [
@@ -925,146 +843,104 @@
  ],
  "cse-mains-2024-gs1-19": [
   {
-   "k": "data",
-   "h": "The trend",
-   "t": "Women who moved for work rose from 40 lakh in 2001 to 90 lakh in 2011, almost twice the growth rate of men.",
+   "k": "The trend",
+   "h": "Still small",
+   "t": "Marriage is the reason for 86.8% of women’s moves. Work is under 2%.",
    "s": [
     [
-     "Economic Survey 2016-17, chapter 12",
-     "https://www.indiabudget.gov.in/budget2017-2018/es2016-17/echap12.pdf"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Where they work",
-   "t": "About five lakh women work in global capability centres, 28% of the staff.",
-   "s": [
-    [
-     "Drishti on women in capability centres",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/women-in-global-capability-centers"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Factory women",
-   "t": "Tamil Nadu employs about 41% of India’s women in formal factories. Many live in hostels near work.",
-   "s": [
-    [
-     "Drishti on women in manufacturing",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rising-informality-of-women-in-manufacturing-workforce"
+     "PIB on migration in India, 2020-21",
+     "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1833854&reg=3&lang=2"
     ],
     [
-     "Drishti on women’s low work participation",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/decoding-womens-low-workforce-participation"
+     "The India Forum on women and migration",
+     "https://www.theindiaforum.in/economy/women-work-not-move-what-do-data-say"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Freedom: own money",
-   "t": "78.6% of women have their own bank account, up from about 53%.",
+   "k": "The trend",
+   "h": "Where it is high",
+   "t": "Work is the reason for 33.1% of women migrants in Manipur, and 8% in Delhi.",
    "s": [
     [
-     "Drishti on NFHS-5 and women",
-     "https://www.drishtiias.com/daily-news-editorials/nfhs-5-a-women-centric-analysis"
+     "The India Forum on women and migration",
+     "https://www.theindiaforum.in/economy/women-work-not-move-what-do-data-say"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Freedom: later marriage and choice",
-   "t": "Inter-caste marriages rose from 3.5% to 6.1% between 1981 and 2005, as more young people chose partners.",
+   "k": "The trend",
+   "h": "Class",
+   "t": "A nurse, a coder and a garment worker all move, but with very different rooms and pay (our example).",
    "s": [
     [
-     "IUSSP paper on mixed marriages",
-     "https://iussp.org/sites/default/files/event_call_for_papers/Final%20revised%20Edited%20Mixed%20Marriage%20Paper%5B1%5D.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "judgement",
-   "h": "Freedom in law",
-   "t": "Shafin Jahan (2018): an adult woman can choose her partner without her family’s consent.",
-   "s": [
-    [
-     "Drishti on the Special Marriage Act",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/special-marriage-act-1954-1"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Limits: safety",
-   "t": "4.41 lakh crimes against women were recorded in 2024. Fear leads to hostel curfews and calls from home.",
-   "s": [
-    [
-     "Drishti on NCRB 2024",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/ncrbs-crime-in-india-2024-report"
+     "The India Forum on women and migration",
+     "https://www.theindiaforum.in/economy/women-work-not-move-what-do-data-say"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Limits: the ceiling",
-   "t": "At senior level in these centres, women are only 15.7%.",
+   "k": "Freedom",
+   "h": "More choice",
+   "t": "Own money, dress, friends and time. Marriage comes later, at 23.1 years.",
    "s": [
     [
-     "Drishti on women in capability centres",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/women-in-global-capability-centers"
+     "The Wire on the SRS 2024 report",
+     "https://thewire.in/health/all-the-states-except-six-in-north-india-are-below-replacement-fertility-levels-govt-report-suggests"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Family: from control to negotiation",
-   "t": "A daughter who sends money gets more say at home. But pressure to marry and return stays strong.",
+   "k": "Freedom",
+   "h": "New limits",
+   "t": "Hostel curfews, landlords’ questions and unsafe streets (our reading).",
    "s": [
     [
-     "Drishti on NFHS-5 and women",
-     "https://www.drishtiias.com/daily-news-editorials/nfhs-5-a-women-centric-analysis"
+     "World Bank on working women’s hostels, 2026",
+     "https://www.worldbank.org/en/news/feature/2026/08/17/more-than-a-roof-how-safe-housing-is-unlocking-women-s-path-to-education-and-jobs"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Hostels in every district",
-   "t": "The Union Budget 2026-27 provides for a women’s hostel in every district.",
+   "k": "Family ties",
+   "h": "Not broken, reshaped",
+   "t": "Daily calls and money sent home raise a daughter’s say (our reading).",
    "s": [
     [
-     "Drishti on Women’s Day 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/international-womens-day-2026"
+     "PIB on the telecom survey, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2132330&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Family ties",
+   "h": "Friction",
+   "t": "Pressure to marry, and fear of a partner of her own choice (our reading).",
+   "s": [
+    [
+     "NCAER on inter-caste marriage",
+     "https://ncaer.org/publication/just-5-of-indian-marriages-are-inter-caste-survey/"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Hostels without curfew",
-   "t": "Safe, low-rent hostels near work, run with residents’ committees and not moral rules.",
+   "h": "Copy Tamil Nadu’s Thozhi",
+   "t": "25 hostels house about 5,300 working women. Rents average ₹3,850 a month outside Chennai.",
    "s": [
     [
-     "Drishti on women’s low work participation",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/decoding-womens-low-workforce-participation"
+     "World Bank on working women’s hostels, 2026",
+     "https://www.worldbank.org/en/news/feature/2026/08/17/more-than-a-roof-how-safe-housing-is-unlocking-women-s-path-to-education-and-jobs"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Safe last mile",
-   "t": "Women drivers, lit stops and late-night buses on work routes.",
-   "s": [
-    [
-     "Drishti on women’s safety",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/addressing-women-s-safety-in-india"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2024-gs2-04": [

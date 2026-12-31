@@ -220,9 +220,21 @@
  ],
  "cse-mains-2018-gs1-18": [
   {
-   "k": "data",
-   "h": "For: led by upper groups",
-   "t": "Early bodies such as the Women’s Indian Association (1917) and AIWC (1927) were led by educated, upper-caste women.",
+   "k": "For the statement",
+   "h": "Upper-caste start",
+   "t": "Sati, widow remarriage and the age of consent were mostly upper-caste concerns (standard text).",
+   "s": [
+    [
+     "NCERT Class 12, Social Change and Development in India",
+     "https://ncert.nic.in/textbook.php?lesy2=0-8"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "For the statement",
+   "h": "Three burdens",
+   "t": "Dalit women face caste, class and gender together.",
    "s": [
     [
      "INFLIBNET on the women’s movement",
@@ -232,9 +244,9 @@
    "top": 1
   },
   {
-   "k": "case",
-   "h": "For: Dalit women had to organise on their own",
-   "t": "The National Federation of Dalit Women (1995) said that the movement’s agenda was set by upper-caste women.",
+   "k": "For the statement",
+   "h": "They had to organise apart",
+   "t": "The National Federation of Dalit Women came up in 1995.",
    "s": [
     [
      "INFLIBNET on the women’s movement",
@@ -244,9 +256,9 @@
    "top": 1
   },
   {
-   "k": "data",
-   "h": "For: three burdens",
-   "t": "Dalit women face caste, class and gender together. The movement of the 1970s and 1980s focused more on dowry and rape laws in cities.",
+   "k": "Against the statement",
+   "h": "Mathura",
+   "t": "The case of a young tribal woman led to the rape law change of 1983.",
    "s": [
     [
      "INFLIBNET on the women’s movement",
@@ -256,76 +268,52 @@
    "top": 1
   },
   {
-   "k": "data",
-   "h": "For: land was left out",
-   "t": "Women hold only 14% of farm holdings, though 77% of rural working women are in farming.",
+   "k": "Against the statement",
+   "h": "Vishaka",
+   "t": "Bhanwari Devi, a village worker of a lower caste, stands behind the 1997 ruling.",
    "s": [
     [
-     "Drishti on women farmers, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/recognising-women-farmers-in-india"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Against: SEWA",
-   "t": "Works with poor, self-employed women. Its vendor campaign led to the Street Vendors Act, 2014.",
-   "s": [
-    [
-     "SEWA and WIEGO report",
-     "https://wiego.org/wp-content/uploads/2019/09/Report-SEWA-Law-Informality-Project.pdf"
+     "INFLIBNET on the women’s movement",
+     "https://ebooks.inflibnet.ac.in/soc14/chapter/womens-movement-in-india/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Against: Vishaka, 1997",
-   "t": "The case grew from the rape of Bhanwari Devi, a village worker from a lower caste. It led to the workplace harassment law of 2013.",
+   "k": "Against the statement",
+   "h": "Work and livelihood",
+   "t": "SEWA since 1972, Chipko, and the anti-arrack stir of Nellore were led by poor women (standard text).",
    "s": [
     [
-     "Drishti on the Supreme Court’s 2026 handbook",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/supreme-court-s-new-handbook-on-gender-sensitivity"
-    ],
-    [
-     "Wikipedia on Bhanwari Devi",
-     "https://en.wikipedia.org/wiki/Bhanwari_Devi"
+     "NCERT Class 12, Social Change and Development in India",
+     "https://ncert.nic.in/textbook.php?lesy2=0-8"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Against: Chipko, 1973",
-   "t": "Poor hill women in Chamoli led the protest to save forests they depended on.",
+   "k": "Still missing",
+   "h": "Paid home workers",
+   "t": "No central law covers domestic workers (our reading).",
    "s": [
     [
-     "Drishti on women’s movements",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/evolution-of-women-s-movements-in-india"
+     "PIB on the labour survey (PLFS), 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246009&lang=1&reg=3"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Seats for Dalit and tribal women",
-   "t": "Reserve leadership posts for them in women’s commissions and federations.",
+   "h": "Quota inside the quota",
+   "t": "Article 330A keeps a third of the SC and ST seats for women. Parties need to train them now (our suggestion).",
    "s": [
     [
-     "INFLIBNET on the women’s movement",
-     "https://ebooks.inflibnet.ac.in/soc14/chapter/womens-movement-in-india/"
+     "PRS on the women’s reservation law",
+     "https://prsindia.org/billtrack/the-constitution-one-hundred-twenty-eighth-amendment-bill-2023"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Put land and wages on the agenda",
-   "t": "Follow Maharashtra’s 2026 bill, which recognises women as farmers without land papers.",
-   "s": [
-    [
-     "Drishti on women farmers, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/recognising-women-farmers-in-india"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2018-gs1-10": [
@@ -526,124 +514,100 @@
  ],
  "cse-mains-2018-gs1-19": [
   {
-   "k": "data",
-   "h": "Homogenisation is real",
-   "t": "Ultra-processed food sales grew from $0.9 billion to nearly $38 billion between 2006 and 2019.",
+   "k": "Sameness",
+   "h": "Shops, films and phones",
+   "t": "Same brands in Delhi and Dibrugarh. 85.5% of homes have a smartphone.",
    "s": [
     [
-     "Drishti on ultra-processed food",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/surge-in-india-s-ultra-processed-food-market"
+     "PIB on the telecom survey, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2132330&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "But local names became valuable",
-   "t": "India has over 800 GI products, and 607 of them were registered after 2014.",
+   "k": "But the local grows stronger",
+   "h": "Glocal goods",
+   "t": "Foreign firms sell Navratri thalis and dub films in many Indian languages (standard text).",
    "s": [
     [
-     "Drishti on GI tags, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/geographical-indications-in-india"
+     "NCERT Class 12, Social Change and Development in India",
+     "https://ncert.nic.in/textbook.php?lesy2=0-8"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Kashi",
-   "t": "32 GI products come from this one region, among the highest anywhere.",
+   "k": "But the local grows stronger",
+   "h": "World notice",
+   "t": "16 elements on UNESCO’s living heritage list.",
    "s": [
     [
-     "Drishti on GI tags in Uttar Pradesh",
-     "https://www.drishtiias.com/state-pcs-current-affairs/uttar-pradesh-first-in-gi-tagging"
+     "PIB on living heritage, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295431&reg=48&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Income from identity",
-   "t": "A GI tag can raise artisans’ income by 20 to 30%.",
+   "k": "But the local grows stronger",
+   "h": "Regional cinema",
+   "t": "Tamil, Telugu and Malayalam films now reach the whole country and abroad (our example).",
    "s": [
     [
-     "Drishti on GI tags, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/geographical-indications-in-india"
+     "Census 2011 language report",
+     "https://cdn.downtoearth.org.in/library/0.58521300_1530794876_census-of-india-2011.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Global forms turn local",
-   "t": "Global and local culture mix, as in Indian flavours in fast food. This is called “glocalisation”.",
+   "k": "But the local grows stronger",
+   "h": "Diaspora",
+   "t": "3.43 crore people abroad keep Diwali, Onam and Baisakhi alive.",
    "s": [
     [
-     "Drishti, solved GS 1 paper 2018",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-1-2018"
+     "MEA data on Indians abroad, 2025",
+     "https://www.mea.gov.in/images/CPV/1508-12-02-2026-en.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Indian languages online",
-   "t": "98% of internet users in India use content in Indian languages.",
+   "k": "But the local grows stronger",
+   "h": "Reaction",
+   "t": "Fear of loss also feeds language and faith politics (our reading).",
    "s": [
     [
-     "ClickPost on small-city e-commerce",
-     "https://www.clickpost.ai/blog/tier-2-and-3-ecommerce-statistics-india"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Identity as a reaction",
-   "t": "Language protests in Maharashtra in 2025 show that people hold their culture tighter when they feel it is in danger.",
-   "s": [
-    [
-     "Drishti on the three-language row",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/maharashtras-rollback-of-hindi-as-third-language"
+     "Pew Research Center survey, 2021",
+     "https://www.pewresearch.org/religion/2021/06/29/religion-in-india-tolerance-and-segregation/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Revival",
-   "t": "Yoga and Ayurveda gained new respect at home after they became popular abroad.",
+   "k": "Thinkers",
+   "h": "Robertson and Appadurai",
+   "t": "“Glocalisation”, and “scapes” that flow and mix (standard text).",
    "s": [
     [
-     "Drishti model answer on globalisation and culture",
-     "https://www.drishtiias.com/mains-practice-question/question-8903"
-    ],
-    [
-     "Drishti, solved GS 1 paper 2018",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-1-2018"
+     "NCERT Class 12, Social Change and Development in India",
+     "https://ncert.nic.in/textbook.php?lesy2=0-8"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "A darker side",
-   "t": "Stronger identity can also turn against others: 59 communal riots were counted in 2024.",
+   "k": "Limit",
+   "h": "Not all gain",
+   "t": "Small dialects have no market to protect them (our reading).",
    "s": [
     [
-     "Scroll on the CSSS report",
-     "https://scroll.in/latest/1078383/india-saw-84-rise-in-communal-riots-in-2024-report"
+     "Census 2011 language report",
+     "https://cdn.downtoearth.org.in/library/0.58521300_1530794876_census-of-india-2011.pdf"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Take small crafts to the world",
-   "t": "Use PM Ekta Malls and online export for GI goods from tribal areas.",
-   "s": [
-    [
-     "Drishti on GI tags, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/geographical-indications-in-india"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2018-gs2-01": [

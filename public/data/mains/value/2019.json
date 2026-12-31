@@ -249,425 +249,329 @@
  ],
  "cse-mains-2019-gs1-09": [
   {
-   "k": "data",
-   "h": "The link with schooling",
-   "t": "Women with no schooling have about one child more than women with 12 or more years of it (NFHS-5).",
+   "k": "Proof from India",
+   "h": "Schooling",
+   "t": "Women with no schooling marry at 17.1 years. With 12 years or more, at 22.8.",
    "s": [
     [
-     "PMF IAS on fertility",
-     "https://www.pmfias.com/indias-total-fertility-rate/"
+     "ThePrint on late marriage in India, 2026",
+     "https://theprint.in/economy/indians-are-marrying-later-having-fewer-kids-its-signalling-the-end-of-the-demographic-dividend/3030939/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Both moved together",
-   "t": "Women with 10 years of schooling rose from 36% to 41% between the last two surveys. Fertility fell from 2.2 to 2.0.",
+   "k": "Proof from India",
+   "h": "States",
+   "t": "Kerala and Tamil Nadu are at 1.3 children. Bihar is at 2.9.",
    "s": [
     [
-     "Drishti on NFHS-5 and women",
-     "https://www.drishtiias.com/daily-news-editorials/nfhs-5-a-women-centric-analysis"
+     "ThePrint on late marriage in India, 2026",
+     "https://theprint.in/economy/indians-are-marrying-later-having-fewer-kids-its-signalling-the-end-of-the-demographic-dividend/3030939/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Control over contraception",
-   "t": "Use of modern methods rose from 47.8% to 56.5%, while 78.6% of women now have their own bank account.",
+   "k": "Proof from India",
+   "h": "Whole country",
+   "t": "Fertility is 2.0, and 69.1% of couples use family planning.",
    "s": [
     [
-     "Drishti on NFHS-5 and women",
-     "https://www.drishtiias.com/daily-news-editorials/nfhs-5-a-women-centric-analysis"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Kerala and Bihar",
-   "t": "Kerala, known for women’s literacy, has a fertility rate of 1.3. Bihar’s was 3.0 in 2021.",
-   "s": [
-    [
-     "SRS 2024, summary",
-     "https://www.insightsonindia.com/2026/05/28/the-sample-registration-system-srs-statistical-report-2024/"
-    ],
-    [
-     "PMF IAS on fertility",
-     "https://www.pmfias.com/indias-total-fertility-rate/"
+     "PIB on NFHS-6, 2023-24",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2266600&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Devika Biswas, 2016",
-   "t": "Reproductive choice is part of Article 21. The Court barred targets and sterilisation camps. Choice, not force, is the legal path.",
+   "k": "How it works",
+   "h": "Say over her body",
+   "t": "She can space births and refuse an early marriage (standard text).",
    "s": [
     [
-     "Global Health & Human Rights Database",
-     "https://www.globalhealthrights.org/devika-biswas-v-union-of-india/"
+     "UNFPA, questions about gender equality",
+     "https://www.unfpa.org/resources/frequently-asked-questions-about-gender-equality"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "National Population Policy 2000",
-   "t": "It linked small families to girls’ schooling, later marriage, crèches and self-help groups.",
+   "k": "How it works",
+   "h": "Own income",
+   "t": "Work raises the cost of an early birth (standard text).",
    "s": [
     [
-     "National Population Policy 2000",
-     "https://www.py.gov.in/sites/default/files/nationalpopulationpolicy.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "But income also matters",
-   "t": "Fertility is 2.6 in the poorest fifth of homes and 1.6 in the richest.",
-   "s": [
-    [
-     "PMF IAS on fertility",
-     "https://www.pmfias.com/indias-total-fertility-rate/"
+     "PIB on the labour survey (PLFS), 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246009&lang=1&reg=3"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Unfinished work",
-   "t": "23.3% of young women had married before 18, and only 25.6% of women were in paid work (NFHS-5).",
+   "k": "How it works",
+   "h": "Healthy babies",
+   "t": "90.6% of births are now in a hospital, so fewer births are “just in case”.",
    "s": [
     [
-     "Drishti on NFHS-5 and women",
-     "https://www.drishtiias.com/daily-news-editorials/nfhs-5-a-women-centric-analysis"
+     "PIB on NFHS-6, 2023-24",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2266600&reg=3&lang=1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Other keys",
+   "h": "Men",
+   "t": "Female sterilisation still carries most of the load, and few men come forward (standard text).",
+   "s": [
+    [
+     "PIB on NFHS-6, 2023-24",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2266600&reg=3&lang=1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Other keys",
+   "h": "Coercion fails",
+   "t": "The Emergency camps of 1976 set back family planning (standard text).",
+   "s": [
+    [
+     "NCERT Class 12, Indian Society",
+     "https://ncert.nic.in/textbook.php?lesy1=0-7"
     ]
    ]
   },
   {
-   "k": "case",
-   "h": "Force gives other problems: China",
-   "t": "The one-child rule ended in 2015. Fertility was only 0.84 in 2025, even after three children were allowed.",
+   "k": "World view",
+   "h": "Cairo, 1994",
+   "t": "The UN conference moved from targets to women’s rights and choice (standard text).",
    "s": [
     [
-     "Wikipedia on sub-replacement fertility",
-     "https://en.wikipedia.org/wiki/Demographic_Winter"
+     "UNFPA, questions about gender equality",
+     "https://www.unfpa.org/resources/frequently-asked-questions-about-gender-equality"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Keep girls in school to Class 12",
-   "t": "Focus transport, hostels and scholarships on districts with high child marriage.",
-   "s": [
-    [
-     "Drishti on NFHS-5 and women",
-     "https://www.drishtiias.com/daily-news-editorials/nfhs-5-a-women-centric-analysis"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Crèches near work",
-   "t": "Scale up the 4,172 Palna crèches so that motherhood does not end a job.",
-   "s": [
-    [
-     "Vision IAS, 21 Dec 2026",
-     "https://visionias.in/current-affairs/news-today/2026-12-21/economy/youth-outside-employment-education-and-training-indias-gender-gap"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2019-gs1-16": [
   {
-   "k": "data",
-   "h": "The cost of poor transport",
-   "t": "Jams on Bengaluru’s 17 km Outer Ring Road cost over $15 billion a year in lost revenue, by the companies’ own estimate.",
+   "k": "Why it drives growth",
+   "h": "Cities earn it",
+   "t": "The ten largest cities hold 9% of people and make 28% of GDP.",
    "s": [
     [
-     "Deccan Herald on Outer Ring Road",
-     "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fbengaluru%2Fannual-cost-of-traffic-menace-on-outer-ring-road-over-15-billion-reveals-report-2705269"
+     "Economic Survey 2025-26, chapter on cities",
+     "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap15.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Metro growth",
-   "t": "India’s metro network grew from 248 km in five cities (2014) to about 1,159 km in 26 cities (2026), including regional rapid rail.",
+   "k": "Why it drives growth",
+   "h": "Cost of delay",
+   "t": "In Delhi, jams cost an unskilled worker ₹7,200 to ₹19,600 a year.",
    "s": [
     [
-     "Akhileshwar Sahay on India’s metros, 2026",
-     "https://akhileshwarsahay.substack.com/p/1159-kilometres-of-ambition-metro"
+     "Economic Survey 2025-26, chapter on cities",
+     "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap15.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Affordable? Not for all",
-   "t": "At ₹40 a trip, only 10 to 18% of people in some urban districts can use public transport (IIT Delhi).",
+   "k": "Why it drives growth",
+   "h": "Reach to jobs",
+   "t": "Cheap travel lets the poor and women take work farther away (our reading).",
    "s": [
     [
-     "ThePrint on the IIT Delhi metro report",
-     "https://theprint.in/india/not-enough-commuters-metros-have-less-than-50-projected-ridership-says-iit-d-report/1907526/"
+     "Economic Survey 2025-26, chapter on cities",
+     "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap15.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Efficient? Not yet",
-   "t": "Most metros carry only 25 to 30% of the riders they planned for. Delhi reached about 47%.",
+   "k": "What India has",
+   "h": "Metro",
+   "t": "248 km in 5 cities in 2014. 1,095 km in 26 cities in 2025.",
    "s": [
     [
-     "ThePrint on the IIT Delhi metro report",
-     "https://theprint.in/india/not-enough-commuters-metros-have-less-than-50-projected-ridership-says-iit-d-report/1907526/"
+     "PIB on metro and city transport, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2240324&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Too few buses",
-   "t": "India has only 47,650 city buses, and 61% are in nine megacities.",
+   "k": "What India has",
+   "h": "Buses",
+   "t": "PM e-Bus Sewa: 10,000 buses with ₹20,000 crore of central aid.",
    "s": [
     [
-     "PRS on Housing and Urban Affairs, 2026-27",
-     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-housing-and-urban-affairs"
+     "PIB on metro and city transport, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2240324&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "Parliament’s Standing Committee, 2024",
-   "t": "Metros are costly and unprofitable in smaller cities. It asked for bus rapid transit, light rail and regional rail there.",
+   "k": "What India has",
+   "h": "Mumbai locals",
+   "t": "The suburban rail carries lakhs each day at low fares (standard text).",
    "s": [
     [
-     "PRS on Housing and Urban Affairs, 2026-27",
-     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-housing-and-urban-affairs"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Short trips need simple answers",
-   "t": "Nearly 35% of people in Delhi and Mumbai travel less than 5 km to work. Good footpaths and buses serve them better.",
-   "s": [
-    [
-     "ThePrint on the IIT Delhi metro report",
-     "https://theprint.in/india/not-enough-commuters-metros-have-less-than-50-projected-ridership-says-iit-d-report/1907526/"
+     "EAC-PM paper on cities, 2024",
+     "https://eacpm.gov.in/wp-content/uploads/2024/12/FINAL-Urbanization-Tales-of-a-few-cities-Publication-Version.pdf"
     ]
    ]
   },
   {
-   "k": "scheme",
-   "h": "PM-eBus Sewa",
-   "t": "Aims at 10,000 electric buses. 9,360 were sanctioned by January 2026.",
+   "k": "Gaps",
+   "h": "Last mile",
+   "t": "A metro without footpaths and feeder buses loses riders (our reading).",
    "s": [
     [
-     "PRS on Housing and Urban Affairs, 2026-27",
-     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-housing-and-urban-affairs"
+     "Economic Survey 2025-26, chapter on cities",
+     "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap15.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "practice",
-   "h": "Feeder buses in Bengaluru",
-   "t": "212 feeder buses on 60 routes link 46 metro stations, with about 2,712 trips a day.",
+   "k": "Gaps",
+   "h": "Money",
+   "t": "Property tax brings only 0.15% of GDP.",
    "s": [
     [
-     "IMPRI on last-mile links",
-     "https://www.impriindia.com/insights/policy-update/last-mile-connectivity-in-urban-india/"
+     "Economic Survey 2025-26, chapter on cities",
+     "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap15.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Buses first in smaller cities",
-   "t": "Approve a metro only after a city has a full bus network and proven demand.",
+   "h": "One body, one ticket",
+   "t": "Set up a Unified Metropolitan Transport Authority in each large city, as the 2017 Metro Policy asks (standard text).",
    "s": [
     [
-     "PRS on Housing and Urban Affairs, 2026-27",
-     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-housing-and-urban-affairs"
-    ],
-    [
-     "ThePrint on the IIT Delhi metro report",
-     "https://theprint.in/india/not-enough-commuters-metros-have-less-than-50-projected-ridership-says-iit-d-report/1907526/"
+     "PIB on metro and city transport, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2240324&reg=3&lang=2"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "One ticket for bus and metro",
-   "t": "Offer a joint low fare, with concessions for daily-wage workers.",
-   "s": [
-    [
-     "ThePrint on the IIT Delhi metro report",
-     "https://theprint.in/india/not-enough-commuters-metros-have-less-than-50-projected-ridership-says-iit-d-report/1907526/"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Fund running costs",
-   "t": "Pay cities for each km of bus service run, not only for buying buses.",
-   "s": [
-    [
-     "PRS on Housing and Urban Affairs, 2026-27",
-     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-housing-and-urban-affairs"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2019-gs1-19": [
   {
-   "k": "data",
-   "h": "Before birth",
-   "t": "The sex ratio at birth is still 918 girls for 1,000 boys.",
+   "k": "Time",
+   "h": "Her day",
+   "t": "305 minutes of unpaid housework a day at 15 to 59 years. It was 315 in 2019.",
    "s": [
     [
-     "SRS 2024, summary",
-     "https://www.insightsonindia.com/2026/05/28/the-sample-registration-system-srs-statistical-report-2024/"
+     "PIB on the Time Use Survey, 2024",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2106113&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "In girlhood",
-   "t": "23.3% of young women had married before 18 (NFHS-5).",
+   "k": "Time",
+   "h": "Care",
+   "t": "140 minutes a day on care for women who give it, and 74 for men.",
    "s": [
     [
-     "Drishti on NFHS-5 and women",
-     "https://www.drishtiias.com/daily-news-editorials/nfhs-5-a-women-centric-analysis"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "In youth",
-   "t": "42.2% of women aged 15 to 29 are not in work, study or training, against 8% of men.",
-   "s": [
-    [
-     "Vision IAS, 21 Dec 2026",
-     "https://visionias.in/current-affairs/news-today/2026-12-21/economy/youth-outside-employment-education-and-training-indias-gender-gap"
+     "PIB on the Time Use Survey, 2024",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2106113&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "In adult life: time",
-   "t": "Only 25% of women do paid work on a given day, against 75% of men. Housework and care take the rest.",
+   "k": "Time",
+   "h": "Across the years",
+   "t": "Sati has gone, but dowry stays: 5,737 deaths in 2024.",
    "s": [
     [
-     "Drishti on the Time Use Survey 2024",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/nso-time-use-survey-2024"
+     "The Wire on NCRB dowry deaths, 2024",
+     "https://thewire.in/women/16-dowry-deaths-every-day-in-2024-ncrb-data-shows"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "In old age",
-   "t": "Among people above 80, most are widowed women who depend on others.",
+   "k": "Space",
+   "h": "Home",
+   "t": "Family problems are the largest cause of suicide in India.",
    "s": [
     [
-     "India Ageing Report 2023, summary",
-     "https://affairscloud.com/unfpa-india-and-iips-releases-india-ageing-report-2023/"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "At home",
-   "t": "Cruelty by husband or relatives is the largest crime against women. In all, 4.41 lakh cases were recorded in 2024.",
-   "s": [
-    [
-     "Drishti on NCRB 2024",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/ncrbs-crime-in-india-2024-report"
+     "ThePrint on NCRB suicide data, 2024",
+     "https://theprint.in/india/family-problems-leading-cause-of-suicide-in-india-highest-in-18-30-age-bracket-ncrb/2925220/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "At work",
-   "t": "An average of over 400 cases of sexual harassment at work are reported each year. Many more stay silent.",
+   "k": "Space",
+   "h": "Street and bus",
+   "t": "Fear after dark cuts her choice of job and college (our reading).",
    "s": [
     [
-     "Drishti on women’s safety",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/addressing-women-s-safety-in-india"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "In villages and cities",
-   "t": "Women’s work rate is 39.4% in villages but only 25.4% in cities (August 2026).",
-   "s": [
-    [
-     "Drishti on the Global Gender Gap Index 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/global-gender-gap-index-2026"
+     "World Bank on working women’s hostels, 2026",
+     "https://www.worldbank.org/en/news/feature/2026/08/17/more-than-a-roof-how-safe-housing-is-unlocking-women-s-path-to-education-and-jobs"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "In power",
-   "t": "Women hold only 5.9% of posts at ministerial level.",
+   "k": "Space",
+   "h": "Parliament",
+   "t": "Women won 74 of 543 Lok Sabha seats in 2024 (standard text).",
    "s": [
     [
-     "Drishti on the Global Gender Gap Index 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/global-gender-gap-index-2026"
+     "PRS on the women’s reservation law",
+     "https://prsindia.org/billtrack/the-constitution-one-hundred-twenty-eighth-amendment-bill-2023"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
+   "k": "Space",
    "h": "Online",
-   "t": "Only one in three women had used the internet (NFHS-5).",
+   "t": "Trolling and fake images are the new street harassment (our reading).",
    "s": [
     [
-     "Drishti on NFHS-5 and women",
-     "https://www.drishtiias.com/daily-news-editorials/nfhs-5-a-women-centric-analysis"
+     "PIB on digital addiction, July 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287579&reg=17&lang=1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Place matters",
+   "h": "Uneven India",
+   "t": "Fertility is 1.3 in Kerala and Tamil Nadu, but well above 2 in the north.",
+   "s": [
+    [
+     "The Wire on the SRS 2024 report",
+     "https://thewire.in/health/all-the-states-except-six-in-north-india-are-below-replacement-fertility-levels-govt-report-suggests"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Support for each stage of life",
-   "t": "Girls’ hostels, crèches for mothers, skills after a career break and pensions for widows.",
+   "h": "Care near the job",
+   "t": "Open shared crèches at industrial areas and bus depots (our suggestion).",
    "s": [
     [
-     "Vision IAS, 21 Dec 2026",
-     "https://visionias.in/current-affairs/news-today/2026-12-21/economy/youth-outside-employment-education-and-training-indias-gender-gap"
-    ],
-    [
-     "India Ageing Report 2023, summary",
-     "https://affairscloud.com/unfpa-india-and-iips-releases-india-ageing-report-2023/"
+     "PIB on the labour survey (PLFS), 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246009&lang=1&reg=3"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Safe travel",
-   "t": "Lit streets, more buses and hostels near work, as Tamil Nadu’s factory hostels do.",
-   "s": [
-    [
-     "Drishti on women’s low work participation",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/decoding-womens-low-workforce-participation"
-    ],
-    [
-     "Drishti on women’s safety",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/addressing-women-s-safety-in-india"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2019-gs1-08": [
@@ -942,120 +846,100 @@
  ],
  "cse-mains-2019-gs1-20": [
   {
-   "k": "data",
-   "h": "Losing: language",
-   "t": "About 220 languages were lost in 50 years (People’s Linguistic Survey, 2013).",
+   "k": "Yes, in part",
+   "h": "Language",
+   "t": "Small tongues lose speakers as schools move to English and big languages (our reading).",
    "s": [
     [
-     "Drishti model answer on globalisation and culture",
-     "https://www.drishtiias.com/mains-practice-question/question-8903"
+     "Census 2011 language report",
+     "https://cdn.downtoearth.org.in/library/0.58521300_1530794876_census-of-india-2011.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Losing: food",
-   "t": "India had the world’s fastest growth in sales of ultra-processed food.",
+   "k": "Yes, in part",
+   "h": "Food",
+   "t": "Sales of ultra-processed food rose by over 150% from 2009 to 2023.",
    "s": [
     [
-     "Drishti on ultra-processed food",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/surge-in-india-s-ultra-processed-food-market"
+     "PIB on health in the Economic Survey, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219931&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Losing: family forms",
-   "t": "Only about 16% of households are joint.",
+   "k": "Yes, in part",
+   "h": "Craft",
+   "t": "Machine copies undercut handloom (our reading).",
    "s": [
     [
-     "Drishti model answer on the joint family",
-     "https://www.drishtiias.com/mains-practice-question/question-9147"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Not losing: local products",
-   "t": "Uttar Pradesh has 81 GI products, Tamil Nadu 76 and Maharashtra 55.",
-   "s": [
-    [
-     "Drishti on GI tags, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/geographical-indications-in-india"
+     "PIB on living heritage, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295431&reg=48&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Not losing: language politics",
-   "t": "In 2025 Maharashtra took back Hindi as a third language, to protect Marathi.",
+   "k": "No, it is adapting",
+   "h": "Caste and marriage",
+   "t": "About 95% still marry within caste.",
    "s": [
     [
-     "Drishti on the three-language row",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/maharashtras-rollback-of-hindi-as-third-language"
+     "NCAER on inter-caste marriage",
+     "https://ncaer.org/publication/just-5-of-indian-marriages-are-inter-caste-survey/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Not losing: local goes global",
-   "t": "Chhath is celebrated in Silicon Valley, and yoga has a UN day.",
+   "k": "No, it is adapting",
+   "h": "Abroad",
+   "t": "Yoga Day on 21 June was backed by 177 countries at the UN (standard text).",
    "s": [
     [
-     "Drishti, solved GS 1 paper 2019",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-1"
+     "PIB on living heritage, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295431&reg=48&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Both at once",
-   "t": "People use global phones to watch films in their own language. 98% of internet users use Indian-language content.",
+   "k": "No, it is adapting",
+   "h": "Pride of place",
+   "t": "Jallikattu protest of 2017: youth used global social media for a local custom (standard text).",
    "s": [
     [
-     "ClickPost on small-city e-commerce",
-     "https://www.clickpost.ai/blog/tier-2-and-3-ecommerce-statistics-india"
+     "Text of Article 29",
+     "https://www.constitutionofindia.net/articles/article-29-protection-of-interests-of-minorities/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Who loses most",
-   "t": "Small groups such as the Siddi, with low literacy, have less power to protect their culture.",
+   "k": "Both at once",
+   "h": "Layered identity",
+   "t": "A person can be Khasi, Indian and a world gamer (our example).",
    "s": [
     [
-     "Minority Rights Group on the Siddi",
-     "https://minorityrights.org/communities/siddi/"
+     "Pew Research Center survey, 2021",
+     "https://www.pewresearch.org/religion/2021/06/29/religion-in-india-tolerance-and-segregation/"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "way",
-   "h": "Local language in new technology",
-   "t": "Fund voice and text tools for small languages, not only the 22 in the Constitution.",
+   "k": "Constitution",
+   "h": "Article 29",
+   "t": "Any group with its own language, script or culture has the right to keep it.",
    "s": [
     [
-     "Drishti model answer on globalisation and culture",
-     "https://www.drishtiias.com/mains-practice-question/question-8903"
+     "Text of Article 29",
+     "https://www.constitutionofindia.net/articles/article-29-protection-of-interests-of-minorities/"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Teach crafts in school",
-   "t": "Give local artisans paid teaching hours.",
-   "s": [
-    [
-     "Drishti on Handloom Day 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-handloom-day-2026"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2019-gs2-02": [

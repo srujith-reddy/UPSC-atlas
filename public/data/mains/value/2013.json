@@ -717,373 +717,293 @@
  ],
  "cse-mains-2013-gs1-15": [
   {
-   "k": "data",
+   "k": "Problems",
    "h": "Slums",
-   "t": "6.55 crore people lived in slums in 2011, 25% more than in 2001.",
+   "t": "The 2011 estimate was 9.3 crore people.",
    "s": [
     [
-     "PRS on Housing and Urban Affairs, 2026-27",
-     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-housing-and-urban-affairs"
-    ],
-    [
-     "Unite4India on slums and Jaga Mission",
-     "https://unite4india.com/poverty/housing-shortage-india-slums-pmay-jaga-mission/"
+     "PIB on the urban poor, 2012",
+     "https://www.pib.gov.in/newsite/erelcontent.aspx?relid=79845&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Housing shortage",
-   "t": "1.88 crore homes were short in 2012. In most cases the family had a house, but it was too crowded.",
+   "k": "Problems",
+   "h": "Living apart",
+   "t": "A study of 15 lakh neighbourhoods finds Muslims and Dalits live apart, with fewer public services.",
    "s": [
     [
-     "Unite4India on slums and Jaga Mission",
-     "https://unite4india.com/poverty/housing-shortage-india-slums-pmay-jaga-mission/"
+     "NBER study of 15 lakh Indian neighbourhoods, 2026",
+     "https://www.nber.org/papers/w34818"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Old divisions in new cities",
-   "t": "Caste groups live apart in the metros, and the divide is sharpest from street to street.",
+   "k": "Problems",
+   "h": "Old people left alone",
+   "t": "40% of the elderly are in the poorest group, says a UNFPA study.",
    "s": [
     [
-     "Ideas for India on segregation",
-     "https://www.ideasforindia.in/topics/urbanisation/residential-segregation-in-urban-india-and-persistence-of-caste-i"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Lonely elders",
-   "t": "20% of urban elders live alone, against 10% in villages (NSO).",
-   "s": [
-    [
-     "Unite4India on ageing",
-     "https://unite4india.com/poverty/ageing-india-elders-no-care-plan/"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Unhealthy surroundings",
-   "t": "About half of urban sewage is not treated. It flows into rivers and lakes near poor homes.",
-   "s": [
-    [
-     "PRS on Housing and Urban Affairs, 2026-27",
-     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-housing-and-urban-affairs"
+     "Outlook on the UN ageing report, 2023",
+     "https://www.outlookindia.com/national/un-report-reveals-high-poverty-rates-among-india-s-elderly-population-news-321039"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Unplanned towns",
-   "t": "3,894 census towns in 2011 were urban in character but had no municipal body.",
+   "k": "Problems",
+   "h": "Joblessness",
+   "t": "Urban youth unemployment is 13.6%, against 9.9% for all youth.",
    "s": [
     [
-     "Census 2011 urban results",
-     "https://mohua.gov.in/upload/uploadfiles/files/CensusResult_2011%5b1%5d.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "judgement",
-   "h": "Olga Tellis, 1985",
-   "t": "The Supreme Court said that the right to life includes livelihood. Pavement dwellers must be heard before eviction.",
-   "s": [
-    [
-     "Drishti on Olga Tellis",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/olga-tellis-case-1985"
+     "PIB on the labour survey (PLFS), 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246009&lang=1&reg=3"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "High Powered Expert Committee, 2011",
-   "t": "The Isher Ahluwalia committee said that stronger finances for city governments are the key reform.",
+   "k": "Problems",
+   "h": "Distress",
+   "t": "Family problems are behind 33.5% of suicides.",
    "s": [
     [
-     "BharatNotes on urbanisation",
-     "https://bharatnotes.com/subjects/society/indian-society/urbanisation-problems-remedies/"
+     "ThePrint on NCRB suicide data, 2024",
+     "https://theprint.in/india/family-problems-leading-cause-of-suicide-in-india-highest-in-18-30-age-bracket-ncrb/2925220/"
+    ]
+   ]
+  },
+  {
+   "k": "Problems",
+   "h": "Loose ties",
+   "t": "G. Simmel: city people grow a cool, “blasé” manner (standard text).",
+   "s": [
+    [
+     "NCERT Class 12, Social Change and Development in India",
+     "https://ncert.nic.in/textbook.php?lesy2=0-8"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why speed hurts",
+   "h": "Poor city bodies",
+   "t": "Their own revenue is under 0.6% of GDP, so services lag behind people.",
+   "s": [
+    [
+     "Economic Survey 2025-26, chapter on cities",
+     "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap15.pdf"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Land rights for slum families",
-   "t": "Follow Odisha’s Jaga Mission: joint titles, then drains, water and toilets on the same site.",
+   "h": "Rent, not only ownership",
+   "t": "Use the rental housing part of PMAY-Urban 2.0 near work sites.",
    "s": [
     [
-     "Unite4India on slums and Jaga Mission",
-     "https://unite4india.com/poverty/housing-shortage-india-slums-pmay-jaga-mission/"
+     "PIB note on PMAY-Urban 2.0, 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/sep/doc_9883_20260916_13045001.pdf"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Municipal status for census towns",
-   "t": "Set a time limit for States to give them an urban body and a town plan.",
-   "s": [
-    [
-     "Census 2011 urban results",
-     "https://mohua.gov.in/upload/uploadfiles/files/CensusResult_2011%5b1%5d.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Neighbourhood care for elders",
-   "t": "Regular visits by trained local volunteers to elders who live alone.",
-   "s": [
-    [
-     "SPRF paper on elderly care, 2025",
-     "https://sprf.in/wp-content/uploads/2025/09/Elderly-Care-Paper.pdf"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2013-gs1-17": [
   {
-   "k": "data",
-   "h": "Harm: living alone",
-   "t": "20% of urban and 10% of rural elders live alone (NSO). In about three of four cases, children had moved for work, marriage or study.",
+   "k": "How many",
+   "h": "Numbers",
+   "t": "10 crore people above 60 in 2011, and 23 crore by 2036 (14.9%).",
    "s": [
     [
-     "Unite4India on ageing",
-     "https://unite4india.com/poverty/ageing-india-elders-no-care-plan/"
+     "PIB on senior citizens, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2244485&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "report",
-   "h": "Harm: health of parents left behind",
-   "t": "In a study in Dharwad, 22.9% of elders said that a child’s migration had made their health worse. It was 39% among women and 6% among men.",
+   "k": "Harm",
+   "h": "Children abroad",
+   "t": "3.43 crore people of Indian origin live overseas. Many parents are left behind (our reading).",
    "s": [
     [
-     "UNFPA working paper, Dharwad study",
-     "https://india.unfpa.org/sites/default/files/pub-pdf/WP-IV.pdf"
+     "MEA data on Indians abroad, 2025",
+     "https://www.mea.gov.in/images/CPV/1508-12-02-2026-en.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Harm: no safety net",
-   "t": "78% of elders have no pension, and only 18% have health insurance (LASI 2021).",
+   "k": "Harm",
+   "h": "Loss of respect",
+   "t": "Skill and knowledge change fast, so an elder’s advice counts for less (our reading).",
    "s": [
     [
-     "SPRF paper on elderly care, 2025",
-     "https://sprf.in/wp-content/uploads/2025/09/Elderly-Care-Paper.pdf"
+     "NCERT Class 12, Indian Society",
+     "https://ncert.nic.in/textbook.php?lesy1=0-7"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Harm: loss of respect",
-   "t": "In a 2024 HelpAge survey, 7% of elders reported abuse. Sons were the most common abusers (42%).",
+   "k": "Harm",
+   "h": "Income",
+   "t": "18.7% of the elderly have no income (UNFPA study).",
    "s": [
     [
-     "Unite4India on ageing",
-     "https://unite4india.com/poverty/ageing-india-elders-no-care-plan/"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Gain: money from abroad",
-   "t": "Net private transfers reached $144.8 billion in 2025-26. Part of this pays for parents’ homes and treatment.",
-   "s": [
-    [
-     "Fizen, from RBI data, 2026",
-     "https://blog.fizen.io/india-remittances-record-144-billion-2026/"
+     "Outlook on the UN ageing report, 2023",
+     "https://www.outlookindia.com/national/un-report-reveals-high-poverty-rates-among-india-s-elderly-population-news-321039"
     ]
    ],
    "top": 1
   },
   {
-   "k": "report",
-   "h": "Gain or no change for many",
-   "t": "In the same Dharwad study, 72.1% saw no effect on health and 5% saw improvement. So the effect depends on income and education.",
+   "k": "Harm",
+   "h": "Women",
+   "t": "Of women above 60, over half are widows (UNFPA study).",
    "s": [
     [
-     "UNFPA working paper, Dharwad study",
-     "https://india.unfpa.org/sites/default/files/pub-pdf/WP-IV.pdf"
+     "Outlook on the UN ageing report, 2023",
+     "https://www.outlookindia.com/national/un-report-reveals-high-poverty-rates-among-india-s-elderly-population-news-321039"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Ayushman Bharat for all aged 70 and above, 2024",
-   "t": "Free treatment up to ₹5 lakh a year, whatever the income.",
+   "k": "Good",
+   "h": "Money from abroad",
+   "t": "Remittances pay for homes and hospitals in Kerala and Punjab (our reading).",
    "s": [
     [
-     "SPRF paper on elderly care, 2025",
-     "https://sprf.in/wp-content/uploads/2025/09/Elderly-Care-Paper.pdf"
+     "RBI on remittances, 2025-26",
+     "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62890"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Old age pension (IGNOAPS)",
-   "t": "The Centre pays only ₹200 a month, and ₹500 from age 80. The amount has hardly changed in over a decade.",
+   "k": "Good",
+   "h": "Better medicine and calls",
+   "t": "New drugs, video calls and online services (our reading).",
    "s": [
     [
-     "Unite4India on ageing",
-     "https://unite4india.com/poverty/ageing-india-elders-no-care-plan/"
+     "PIB on the telecom survey, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2132330&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Good",
+   "h": "“Silver economy”",
+   "t": "New firms for home care and senior homes (our reading).",
+   "s": [
+    [
+     "PIB on senior citizens, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2244485&reg=3&lang=1"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Raise and index the pension",
-   "t": "Link the central pension to prices, starting with widows and people above 80.",
+   "h": "Care at the doorstep",
+   "t": "Train local youth as paid elder-care workers in each ward (our suggestion).",
    "s": [
     [
-     "Unite4India on ageing",
-     "https://unite4india.com/poverty/ageing-india-elders-no-care-plan/"
+     "PIB on senior citizens, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2244485&reg=3&lang=1"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Care where children have left",
-   "t": "Set up day-care centres and home visits first in districts with high out-migration.",
-   "s": [
-    [
-     "SPRF paper on elderly care, 2025",
-     "https://sprf.in/wp-content/uploads/2025/09/Elderly-Care-Paper.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Trained home carers",
-   "t": "Create a certified care-worker course, which also gives jobs to local women.",
-   "s": [
-    [
-     "Unite4India on ageing",
-     "https://unite4india.com/poverty/ageing-india-elders-no-care-plan/"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2013-gs1-16": [
   {
-   "k": "data",
-   "h": "For: the problem lies with both",
-   "t": "Women spend 140 minutes a day on care, and men 74. This cannot change if only women meet to discuss it.",
+   "k": "Why men are needed",
+   "h": "Shared power at home",
+   "t": "Women give 289 minutes a day to housework and men 88. This cannot change without men.",
    "s": [
     [
-     "Drishti on the Time Use Survey 2024",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/nso-time-use-survey-2024"
+     "PIB on the Time Use Survey, 2024",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2106113&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "For: men in earlier reform",
-   "t": "The law of 1929 on the age of marriage was moved by Har Bilas Sarda. Women’s groups such as AIWC built the support for it.",
+   "k": "Why men are needed",
+   "h": "Early allies",
+   "t": "Rammohun Roy, Vidyasagar and Karve began the reform of women’s lives (standard text).",
    "s": [
     [
-     "INFLIBNET on the women’s movement",
-     "https://ebooks.inflibnet.ac.in/soc14/chapter/womens-movement-in-india/"
-    ],
-    [
-     "Wikipedia on child marriage law",
-     "https://en.wikipedia.org/wiki/Child_marriage_in_India"
+     "NCERT Class 12, Social Change and Development in India",
+     "https://ncert.nic.in/textbook.php?lesy2=0-8"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "For: violence is a men’s issue",
-   "t": "Cruelty by husband or relatives is the largest crime against women. Men must take part to prevent it.",
-   "s": [
-    [
-     "Drishti on NCRB 2024",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/ncrbs-crime-in-india-2024-report"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Against: control may pass to men",
-   "t": "“Sarpanch pati” rule shows how men can take over a space created for women.",
-   "s": [
-    [
-     "Drishti on the Global Gender Gap Index 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/global-gender-gap-index-2026"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Against: women need a safe space",
-   "t": "31% of married women face violence at home. Many cannot speak before men.",
-   "s": [
-    [
-     "Drishti on suicide prevention",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/strengthening-suicide-prevention-efforts-in-india"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Success of women-only groups",
-   "t": "Over 10.05 crore women are in self-help groups, and 3.46 crore have crossed ₹1 lakh a year. Women-only membership was a strength.",
-   "s": [
-    [
-     "NABARD data, 2025-26, as reported",
-     "https://battleias.com/self-help-groups-upsc/"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "A lesson from Dalit women",
-   "t": "They formed their own federation in 1995 because others had set the agenda. Those who suffer should lead.",
+   "k": "Why men are needed",
+   "h": "Not a war of the sexes",
+   "t": "A women-only body can be read as “against men”. Male members remove that charge (our reading).",
    "s": [
     [
      "INFLIBNET on the women’s movement",
      "https://ebooks.inflibnet.ac.in/soc14/chapter/womens-movement-in-india/"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why the statement is only half right",
+   "h": "Safe space",
+   "t": "On rape or dowry, women may speak freely only among women (our reading).",
+   "s": [
+    [
+     "INFLIBNET on the women’s movement",
+     "https://ebooks.inflibnet.ac.in/soc14/chapter/womens-movement-in-india/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why the statement is only half right",
+   "h": "Risk of takeover",
+   "t": "“Sarpanch pati” shows how men can run a woman’s post (standard text).",
+   "s": [
+    [
+     "NCERT Class 12, Social Change and Development in India",
+     "https://ncert.nic.in/textbook.php?lesy2=0-8"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why the statement is only half right",
+   "h": "Bias is not about numbers",
+   "t": "A women-only group can still be biased by caste. Dalit women formed NFDW in 1995.",
+   "s": [
+    [
+     "INFLIBNET on the women’s movement",
+     "https://ebooks.inflibnet.ac.in/soc14/chapter/womens-movement-in-india/"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Men as partners, women as leaders",
-   "t": "Let men join as associate members without votes on leadership.",
+   "h": "Men as members, women as heads",
+   "t": "Reserve the top posts and the vote for women, and open campaigns to men (our suggestion).",
    "s": [
     [
      "INFLIBNET on the women’s movement",
      "https://ebooks.inflibnet.ac.in/soc14/chapter/womens-movement-in-india/"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Men’s groups on housework and violence",
-   "t": "Run them next to self-help groups, with joint meetings every few months.",
-   "s": [
-    [
-     "Drishti on the Time Use Survey 2024",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/nso-time-use-survey-2024"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2013-gs1-18": [

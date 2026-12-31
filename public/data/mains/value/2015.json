@@ -453,484 +453,408 @@
  ],
  "cse-mains-2015-gs1-09": [
   {
-   "k": "data",
-   "h": "Poverty leads to more children",
-   "t": "Fertility is 2.6 in the poorest fifth of homes and 1.6 in the richest (NFHS-5).",
+   "k": "Population causes poverty",
+   "h": "Thin sharing",
+   "t": "Land, schools and jobs are split among more people. Malthus argued this in 1798 (standard text).",
    "s": [
     [
-     "PMF IAS on fertility",
-     "https://www.pmfias.com/indias-total-fertility-rate/"
+     "NCERT Class 12, Indian Society",
+     "https://ncert.nic.in/textbook.php?lesy1=0-7"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Why the poor have larger families",
-   "t": "Poor women use modern contraception less: 48.4%, against 64.7% among the richest. Low schooling and early marriage add to this.",
+   "k": "Population causes poverty",
+   "h": "North and south",
+   "t": "States with high fertility, such as Bihar at 2.9, are also poor.",
    "s": [
     [
-     "PMF IAS on fertility",
-     "https://www.pmfias.com/indias-total-fertility-rate/"
+     "ThePrint on late marriage in India, 2026",
+     "https://theprint.in/economy/indians-are-marrying-later-having-fewer-kids-its-signalling-the-end-of-the-demographic-dividend/3030939/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Population growth can deepen poverty",
-   "t": "In eastern UP and Bihar the average farm is under 1 hectare. Each division makes it harder to live on.",
+   "k": "Poverty causes population",
+   "h": "Children as income and old-age cover",
+   "t": "18.7% of the elderly have no income, so sons are the pension.",
    "s": [
     [
-     "Civilsdaily on the Ganga basin",
-     "https://www.civilsdaily.com/mains/discuss-the-distribution-and-density-of-population-in-the-ganga-river-basin-with-special-reference-to-land-soil-and-water-resources/"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "But poverty fell while population grew",
-   "t": "Poverty by NITI Aayog’s index fell from 29.17% in 2013-14 to 11.28% in 2022-23. So numbers alone do not cause poverty.",
-   "s": [
-    [
-     "Insights IAS, 30 Dec 2026",
-     "https://insightsonindia.com/2026/12/30/poverty-reduction-in-india"
+     "Outlook on the UN ageing report, 2023",
+     "https://www.outlookindia.com/national/un-report-reveals-high-poverty-rates-among-india-s-elderly-population-news-321039"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Kerala: development came first",
-   "t": "Fertility is 1.3 in Kerala and infant mortality is 8. When children survive and girls study, families become smaller.",
+   "k": "Poverty causes population",
+   "h": "Child deaths",
+   "t": "Where babies die, parents have more births (standard text).",
    "s": [
     [
-     "SRS 2024, summary",
-     "https://www.insightsonindia.com/2026/05/28/the-sample-registration-system-srs-statistical-report-2024/"
+     "PIB on health in the Economic Survey, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219931&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "National Population Policy 2000",
-   "t": "It treated both together: contraception and health now, schooling and incomes for the long term.",
+   "k": "Poverty causes population",
+   "h": "Schooling",
+   "t": "Women with no schooling marry at about 17, and those with 12 years at about 23.",
    "s": [
     [
-     "National Population Policy 2000",
-     "https://www.py.gov.in/sites/default/files/nationalpopulationpolicy.pdf"
+     "ThePrint on late marriage in India, 2026",
+     "https://theprint.in/economy/indians-are-marrying-later-having-fewer-kids-its-signalling-the-end-of-the-demographic-dividend/3030939/"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Devika Biswas, 2016",
-   "t": "The Supreme Court barred sterilisation targets and camps. Pressure on poor families is not a lawful answer.",
+   "k": "What India shows",
+   "h": "Both fell together",
+   "t": "24.82 crore people left multidimensional poverty in nine years. Fertility is now 2.0.",
    "s": [
     [
-     "Global Health & Human Rights Database",
-     "https://www.globalhealthrights.org/devika-biswas-v-union-of-india/"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "A large population can be an asset",
-   "t": "66.4% of Indians are aged 15 to 59. They reduce poverty only if they get skills and jobs.",
-   "s": [
-    [
-     "SRS 2024, summary",
-     "https://www.insightsonindia.com/2026/05/28/the-sample-registration-system-srs-statistical-report-2024/"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Work on both causes together",
-   "t": "In high-fertility districts, join girls’ schooling, health and contraception with jobs.",
-   "s": [
-    [
-     "PMF IAS on fertility",
-     "https://www.pmfias.com/indias-total-fertility-rate/"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Meet the unmet need",
-   "t": "Stock a choice of contraceptives at every sub-centre in the poorest districts.",
-   "s": [
-    [
-     "PMF IAS on fertility",
-     "https://www.pmfias.com/indias-total-fertility-rate/"
+     "PIB on multidimensional poverty, 2024",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1996271"
     ],
     [
-     "Global Health & Human Rights Database",
-     "https://www.globalhealthrights.org/devika-biswas-v-union-of-india/"
+     "PIB on NFHS-6, 2023-24",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2266600&reg=3&lang=1"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "What India shows",
+   "h": "Kerala",
+   "t": "Low fertility came through schooling and health, before high income (standard text).",
+   "s": [
+    [
+     "The Wire on the SRS 2024 report",
+     "https://thewire.in/health/all-the-states-except-six-in-north-india-are-below-replacement-fertility-levels-govt-report-suggests"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Line to quote",
+   "h": "Bucharest, 1974",
+   "t": "India’s Karan Singh: “Development is the best contraceptive” (standard text).",
+   "s": [
+    [
+     "NCERT Class 12, Indian Society",
+     "https://ncert.nic.in/textbook.php?lesy1=0-7"
+    ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2015-gs1-11": [
   {
-   "k": "data",
-   "h": "Within India: faster in the 2000s",
-   "t": "People who moved for work rose from 2.6 crore (1991) to 3.3 crore (2001) and 5.1 crore (2011).",
+   "k": "Within India",
+   "h": "Level",
+   "t": "28.9% of Indians were migrants in 2020-21, and 34.9% in cities.",
    "s": [
     [
-     "Economic Survey 2016-17, chapter 12",
-     "https://www.indiabudget.gov.in/budget2017-2018/es2016-17/echap12.pdf"
+     "PIB on migration in India, 2020-21",
+     "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1833854&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Within India: more women",
-   "t": "Women moving for work rose from 40 lakh in 2001 to 90 lakh in 2011, almost twice the growth rate of men.",
+   "k": "Within India",
+   "h": "Now falling",
+   "t": "40.2 crore migrants in 2023, which is 11.78% fewer than in 2011.",
    "s": [
     [
-     "Economic Survey 2016-17, chapter 12",
-     "https://www.indiabudget.gov.in/budget2017-2018/es2016-17/echap12.pdf"
+     "EAC-PM paper on internal migration, 2024",
+     "https://eacpm.gov.in/wp-content/uploads/2024/12/FINAL-Internal-Migration-Project.docx-Publication-Version.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Within India: new routes",
-   "t": "People no longer go only to Mumbai, Delhi and Kolkata. Surat now pulls workers from nearby Maharashtra districts.",
+   "k": "Within India",
+   "h": "New direction",
+   "t": "From UP and Bihar to the south and west. Earlier it was Kolkata and Assam (standard text).",
    "s": [
     [
-     "Economic Survey 2016-17, chapter 12",
-     "https://www.indiabudget.gov.in/budget2017-2018/es2016-17/echap12.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Within India: a later slowdown",
-   "t": "Migrants of all kinds fell from 45.58 crore in 2011 to an estimated 40.20 crore in 2023, by an estimate for the PM’s economic advisers.",
-   "s": [
-    [
-     "Drishti on the EAC-PM migration paper",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/eac-pm-report-on-domestic-migration"
+     "EAC-PM paper on internal migration, 2024",
+     "https://eacpm.gov.in/wp-content/uploads/2024/12/FINAL-Internal-Migration-Project.docx-Publication-Version.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Outside India: from the Gulf to the West",
-   "t": "Gulf countries’ share of remittances fell from about 47% (2016-17) to 38% (2023-24). The US is now first with 27.7%.",
+   "k": "Within India",
+   "h": "Short moves",
+   "t": "Over 75% of flows are within 500 km.",
    "s": [
     [
-     "Fizen, from RBI data, 2026",
-     "https://blog.fizen.io/india-remittances-record-144-billion-2026/"
+     "EAC-PM paper on internal migration, 2024",
+     "https://eacpm.gov.in/wp-content/uploads/2024/12/FINAL-Internal-Migration-Project.docx-Publication-Version.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "Within India",
+   "h": "Women",
+   "t": "47.9% of women have moved, but 86.8% of them for marriage.",
+   "s": [
+    [
+     "PIB on migration in India, 2020-21",
+     "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1833854&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Outside India: higher earnings",
-   "t": "Net private transfers reached a record $144.8 billion in 2025-26, as skilled workers earn more.",
+   "k": "Outside India",
+   "h": "1980s",
+   "t": "Low-skilled men to the Gulf after the oil boom (standard text).",
    "s": [
     [
-     "Fizen, from RBI data, 2026",
-     "https://blog.fizen.io/india-remittances-record-144-billion-2026/"
+     "NITI Aayog framework on overseas workers, 2026",
+     "https://niti.gov.in/sites/default/files/2026-05/States-Framework-on-International-Mobility.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "case",
-   "h": "The weak side: Covid-19, 2020",
-   "t": "Millions of workers went back home when cities shut, because they had no local ration, rent or job security.",
+   "k": "Outside India",
+   "h": "1990s onward",
+   "t": "IT workers to the United States on H-1B visas (standard text).",
    "s": [
     [
-     "SuperKalam model answer",
-     "https://superkalam.com/blog/upsc-2015-mains-gs1-model-answer---discuss-the-changes-in-the-trends-of-labour-migration-within-and-outside-india-in-the-last-four-decades"
+     "NITI Aayog framework on overseas workers, 2026",
+     "https://niti.gov.in/sites/default/files/2026-05/States-Framework-on-International-Mobility.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "case",
-   "h": "New limits abroad: the US",
-   "t": "A 1% US tax on cash remittances began in January 2026.",
+   "k": "Outside India",
+   "h": "Now",
+   "t": "Nurses and care workers to Germany and Japan. Japan alone lacks over 9 lakh workers.",
    "s": [
     [
-     "Fizen, from RBI data, 2026",
-     "https://blog.fizen.io/india-remittances-record-144-billion-2026/"
+     "NITI Aayog framework on overseas workers, 2026",
+     "https://niti.gov.in/sites/default/files/2026-05/States-Framework-on-International-Mobility.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Benefits that move with workers",
-   "t": "Let ration, health cover and construction worker benefits work in every State.",
+   "h": "Count and carry",
+   "t": "Link e-Shram with ration and voter records, so benefits move with the worker (our suggestion).",
    "s": [
     [
-     "Economic Survey 2016-17, chapter 12",
-     "https://www.indiabudget.gov.in/budget2017-2018/es2016-17/echap12.pdf"
+     "PIB on free foodgrain",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1980689"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Count migrants more often",
-   "t": "Publish a yearly estimate between Censuses, as the PM’s economic advisers did in 2024.",
-   "s": [
-    [
-     "Drishti on the EAC-PM migration paper",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/eac-pm-report-on-domestic-migration"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2015-gs1-19": [
   {
-   "k": "data",
-   "h": "Cities and villages already overlap",
-   "t": "Census towns rose from 1,362 to 3,894 between 2001 and 2011. These are villages that became urban in work and density.",
+   "k": "Why cities need villages",
+   "h": "Daily needs",
+   "t": "Food, water and labour come from outside the city limits (our reading).",
    "s": [
     [
-     "Census 2011 urban results",
-     "https://mohua.gov.in/upload/uploadfiles/files/CensusResult_2011%5b1%5d.pdf"
+     "EAC-PM paper on internal migration, 2024",
+     "https://eacpm.gov.in/wp-content/uploads/2024/12/FINAL-Internal-Migration-Project.docx-Publication-Version.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Cities depend on village workers",
-   "t": "People who moved for work rose to 5.1 crore in 2011, from 3.3 crore in 2001.",
+   "k": "Why cities need villages",
+   "h": "Less crowding",
+   "t": "If a village has jobs, fewer people must leave it (our reading).",
    "s": [
     [
-     "Economic Survey 2016-17, chapter 12",
-     "https://www.indiabudget.gov.in/budget2017-2018/es2016-17/echap12.pdf"
+     "EAC-PM paper on internal migration, 2024",
+     "https://eacpm.gov.in/wp-content/uploads/2024/12/FINAL-Internal-Migration-Project.docx-Publication-Version.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Good villages reduce pressure",
-   "t": "Domestic migrants fell by about 12% between 2011 and 2023. The paper credits rural roads, health cover and loans near home.",
+   "k": "Why cities need villages",
+   "h": "No clear line",
+   "t": "By satellite data India was 63% urban in 2015. The 2011 Census says 31%.",
    "s": [
     [
-     "Drishti on the EAC-PM migration paper",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/eac-pm-report-on-domestic-migration"
+     "PIB on cities in the Economic Survey, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219926&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
+   "k": "What has been tried",
    "h": "Rurban Mission, 2016",
-   "t": "Built 300 clusters of villages with urban services. About 55% of the planned works were done or nearly done by December 2021.",
+   "t": "298 clusters and ₹27,716 crore approved: “the soul of a village, the facilities of a city”.",
    "s": [
     [
-     "Raah UPSC on PURA and Rurban",
-     "https://m.raahupsc.com/articles/pura"
+     "PIB explainer on the Rurban Mission, 2023",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2023/feb/doc2023221161301.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "PURA: a lesson",
-   "t": "The idea of urban services in villages was right, but it failed when left to private firms alone.",
+   "k": "What has been tried",
+   "h": "PURA",
+   "t": "Dr A.P.J. Abdul Kalam’s idea of city services in rural areas (standard text).",
    "s": [
     [
-     "Raah UPSC on PURA and Rurban",
-     "https://m.raahupsc.com/articles/pura"
+     "PIB explainer on the Rurban Mission, 2023",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2023/feb/doc2023221161301.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Smart cities alone reach few",
-   "t": "Area projects served about 9% of an average city’s people.",
+   "k": "What has been tried",
+   "h": "Smart cities",
+   "t": "97% of 8,064 projects were done by March 2026.",
    "s": [
     [
-     "The Week, 12 Oct 2026",
-     "https://www.theweek.in/news/biz-tech/2026/10/12/indias-smart-cities-how-smart-are-they-really.html"
+     "PIB on the Smart Cities Mission, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2293938&reg=1&lang=1"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "The city edge is changing fast",
-   "t": "Non-farm land in Ghaziabad grew by 18.7% in ten years to 2022-23. City and village need one plan.",
+   "k": "Weak spot",
+   "h": "Two planners",
+   "t": "City and district plans are made apart. Article 243ZD’s joint committee is weak (our reading).",
    "s": [
     [
-     "EAC-PM paper on suburbs, Dec 2024",
-     "https://eacpm.gov.in/wp-content/uploads/2024/12/FINAL-Urbanization-Tales-of-a-few-cities-Publication-Version.pdf"
+     "Text of Article 243ZD",
+     "https://www.constitutionofindia.net/articles/article-243zd-committee-for-district-planning/"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "One plan for city and villages",
-   "t": "Use the District and Metropolitan Planning Committees (Articles 243ZD and 243ZE) for shared water, roads and waste.",
-   "s": [
-    [
-     "BharatNotes on urbanisation",
-     "https://bharatnotes.com/subjects/society/indian-society/urbanisation-problems-remedies/"
-    ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Farm supply chains to the city",
-   "t": "Build village cold storage and collection centres that sell directly to nearby city markets.",
+   "h": "One plan for the region",
+   "t": "Let the District Planning Committee clear roads, waste and water for city and village together (our suggestion).",
    "s": [
     [
-     "Raah UPSC on PURA and Rurban",
-     "https://m.raahupsc.com/articles/pura"
+     "Text of Article 243ZD",
+     "https://www.constitutionofindia.net/articles/article-243zd-committee-for-district-planning/"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Return treated water",
-   "t": "Cities can supply treated sewage water to nearby farms and leave fresh water for drinking.",
-   "s": [
-    [
-     "PRS on Housing and Urban Affairs, 2026-27",
-     "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-housing-and-urban-affairs"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2015-gs1-10": [
   {
-   "k": "data",
-   "h": "The figures",
-   "t": "Census 2011: 990 women per 1,000 men among Scheduled Tribes, 945 among Scheduled Castes and 943 for all India.",
+   "k": "The figures",
+   "h": "Census 2011",
+   "t": "990 women per 1,000 men among tribes. All India was 943, and Scheduled Castes 945 (standard text for SC).",
    "s": [
     [
-     "Edukemy on the 2015 question",
-     "https://edukemy.com/blog/?p=25109"
-    ],
-    [
-     "Down To Earth on Census 2011",
+     "Down To Earth on Census 2011 sex ratios",
      "https://www.downtoearth.org.in/environment/child-sex-ratio-worsening-faster-among-sts-census-report-42629"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Among children too",
-   "t": "Tribal children: 957 girls per 1,000 boys. All India: 919.",
+   "k": "The figures",
+   "h": "Above 1,000",
+   "t": "Goa’s tribes had 1,046, and Kerala’s 1,035.",
    "s": [
     [
-     "Down To Earth on Census 2011",
+     "Down To Earth on Census 2011 sex ratios",
      "https://www.downtoearth.org.in/environment/child-sex-ratio-worsening-faster-among-sts-census-report-42629"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Reason: women’s work counts",
-   "t": "Tribal women do much of the farming and forest collection, so a daughter is an earner and not a burden.",
+   "k": "Why tribes do better",
+   "h": "Her work is valued",
+   "t": "Women gather forest produce, farm and sell at the haat (standard text).",
    "s": [
     [
-     "Edukemy on the 2015 question",
-     "https://edukemy.com/blog/?p=25109"
+     "NCERT Class 12, Indian Society",
+     "https://ncert.nic.in/textbook.php?lesy1=0-7"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Reason: bride price",
-   "t": "In many tribes the groom’s family pays the bride’s family. Among many other groups, the bride’s side pays dowry.",
+   "k": "Why tribes do better",
+   "h": "Bride price",
+   "t": "The groom’s side pays in many tribes, so a daughter is not a cost (standard text).",
    "s": [
     [
-     "Edukemy on the 2015 question",
-     "https://edukemy.com/blog/?p=25109"
+     "NCERT Class 12, Indian Society",
+     "https://ncert.nic.in/textbook.php?lesy1=0-7"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Reason for lower Scheduled Caste ratio: copying",
-   "t": "Some Scheduled Castes copy higher-caste customs to raise their status, and take on son preference and early marriage too.",
+   "k": "Why tribes do better",
+   "h": "Freer customs",
+   "t": "Choice of partner and remarriage are more accepted (standard text).",
    "s": [
     [
-     "Edukemy on the 2015 question",
-     "https://edukemy.com/blog/?p=25109"
-    ],
-    [
-     "Wikipedia: Sanskritisation",
-     "https://en.wikipedia.org/wiki/Sanskritisation"
+     "NCERT Class 12, Indian Society",
+     "https://ncert.nic.in/textbook.php?lesy1=0-7"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Reason: less use of scans",
-   "t": "Only 57% of the poorest women had an ultrasound, against 92% of the richest. Remote tribes use sex tests less.",
+   "k": "Why tribes do better",
+   "h": "Matriliny",
+   "t": "Khasi and Garo pass property through the mother (standard text).",
    "s": [
     [
-     "Pew Research Center, 2022",
-     "https://www.pewresearch.org/religion/2022/08/23/changes-in-son-preference-ultrasound-use-and-fertility/"
+     "NCERT Class 12, Indian Society",
+     "https://ncert.nic.in/textbook.php?lesy1=0-7"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Warning: the gap is closing",
-   "t": "The tribal child ratio fell from 973 (2001) to 957 (2011), faster than the fall for India (927 to 919).",
+   "k": "Why Scheduled Castes lag",
+   "h": "Copying upper castes",
+   "t": "M.N. Srinivas’s Sanskritisation can bring dowry and seclusion too (standard text).",
    "s": [
     [
-     "Down To Earth on Census 2011",
+     "NCERT Class 12, Social Change and Development in India",
+     "https://ncert.nic.in/textbook.php?lesy2=0-8"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "A warning",
+   "h": "Falling among tribes also",
+   "t": "The tribal child sex ratio dropped from 973 in 2001 to 957 in 2011.",
+   "s": [
+    [
+     "Down To Earth on Census 2011 sex ratios",
      "https://www.downtoearth.org.in/environment/child-sex-ratio-worsening-faster-among-sts-census-report-42629"
     ]
    ],
    "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Not a full picture of equality",
-   "t": "Tribal women are left out of the equal inheritance rule of the Hindu Succession Act.",
-   "s": [
-    [
-     "Drishti on the Hindu Succession Act and tribes",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/exclusion-of-st-women-from-hindu-succession-act"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Stop the fall early",
-   "t": "Watch births and scan centres in tribal districts where new clinics have come up.",
-   "s": [
-    [
-     "Down To Earth on Census 2011",
-     "https://www.downtoearth.org.in/environment/child-sex-ratio-worsening-faster-among-sts-census-report-42629"
-    ],
-    [
-     "Drishti on the PC&PNDT Act",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/pc-pndt-act-in-the-digital-age"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Equal property for tribal women",
-   "t": "Extend inheritance rights with the consent of the communities.",
-   "s": [
-    [
-     "Drishti on the Hindu Succession Act and tribes",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/exclusion-of-st-women-from-hindu-succession-act"
-    ]
-   ]
   }
  ],
  "cse-mains-2015-gs1-08": [
@@ -1021,150 +945,112 @@
  ],
  "cse-mains-2015-gs1-12": [
   {
-   "k": "data",
-   "h": "Positive: skilled jobs",
-   "t": "About five lakh women work in global capability centres, 28% of the staff.",
+   "k": "Good effects",
+   "h": "Work",
+   "t": "2,100 global centres and export units have hired many women (our reading).",
    "s": [
     [
-     "Drishti on women in capability centres",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/women-in-global-capability-centers"
+     "PIB on Digital India, June 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278422&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Positive: moving for work",
-   "t": "Women who moved for work rose from 40 lakh to 90 lakh between 2001 and 2011.",
+   "k": "Good effects",
+   "h": "Ideas and law",
+   "t": "CEDAW, which India ratified in 1993, was used in the Vishaka case (standard text).",
    "s": [
     [
-     "Economic Survey 2016-17, chapter 12",
-     "https://www.indiabudget.gov.in/budget2017-2018/es2016-17/echap12.pdf"
+     "INFLIBNET on the women’s movement",
+     "https://ebooks.inflibnet.ac.in/soc14/chapter/womens-movement-in-india/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Positive: science education",
-   "t": "43% of India’s science and technology graduates are women, among the highest in large economies.",
+   "k": "Good effects",
+   "h": "Later marriage",
+   "t": "23.1 years now, and 19.3 in 1990.",
    "s": [
     [
-     "Drishti on Women’s Day 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/international-womens-day-2026"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Positive: new ideas of rights",
-   "t": "#MeToo made harassment at work a public issue. It gave force to the 2013 law.",
-   "s": [
-    [
-     "Drishti, solved GS 1 paper 2025",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-1-2025"
-    ],
-    [
-     "Drishti on women’s safety",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/addressing-women-s-safety-in-india"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Negative: jobs without security",
-   "t": "Women are 43% of informal factory workers but only 18.9% of formal ones (2022-23), down from 20.9% in 2015-16.",
-   "s": [
-    [
-     "Drishti on women in manufacturing",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rising-informality-of-women-in-manufacturing-workforce"
+     "The Wire on the SRS 2024 report",
+     "https://thewire.in/health/all-the-states-except-six-in-north-india-are-below-replacement-fertility-levels-govt-report-suggests"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Negative: low rungs",
-   "t": "60% of women in formal factories are in textiles, garments and food, where pay is low.",
+   "k": "Bad effects",
+   "h": "Poor jobs",
+   "t": "Garment and home-based work is low-paid and without contract (standard text).",
    "s": [
     [
-     "Drishti on women in manufacturing",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rising-informality-of-women-in-manufacturing-workforce"
+     "The India Forum on women and migration",
+     "https://www.theindiaforum.in/economy/women-work-not-move-what-do-data-say"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Negative: double burden",
-   "t": "Women still spend 305 minutes a day on housework, even when they take paid work.",
+   "k": "Bad effects",
+   "h": "Farm left to her",
+   "t": "48% of rural women in farming are self-employed, often as men migrate.",
    "s": [
     [
-     "Drishti on the Time Use Survey 2024",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/nso-time-use-survey-2024"
+     "PIB on women farmers, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2243823&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Negative: farm women left behind",
-   "t": "Over 41% of women in farming are unpaid family helpers.",
+   "k": "Bad effects",
+   "h": "Same housework",
+   "t": "Women give 289 minutes a day and men 88.",
    "s": [
     [
-     "Drishti on women farmers, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/recognising-women-farmers-in-india"
+     "PIB on the Time Use Survey, 2024",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2106113&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Negative: the ceiling",
-   "t": "Women hold only 15.7% of senior posts in global centres.",
+   "k": "Bad effects",
+   "h": "Body as an advert",
+   "t": "Beauty and fairness sold as success (our reading).",
    "s": [
     [
-     "Drishti on women in capability centres",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/women-in-global-capability-centers"
+     "NCERT Class 12, Social Change and Development in India",
+     "https://ncert.nic.in/textbook.php?lesy2=0-8"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "practice",
-   "h": "Tamil Nadu’s factory hostels",
-   "t": "The State employs about 40% of India’s women factory workers, helped by housing near work.",
+   "k": "Unequal reach",
+   "h": "Digital gap",
+   "t": "Only 56.2% of women own a mobile.",
    "s": [
     [
-     "Drishti on women’s low work participation",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/decoding-womens-low-workforce-participation"
+     "The Star on the ILO-NCAER gig study, 2026",
+     "https://www.thestar.com.my/tech/tech-news/2026/08/25/study-indias-gig-economy-is-leaving-its-women-behind"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Labour rights in export factories",
-   "t": "Tie export benefits to written contracts, crèches and complaint committees.",
+   "h": "Care in trade zones",
+   "t": "Make crèches and safe buses a condition for export zone benefits (our suggestion).",
    "s": [
     [
-     "Drishti on women in manufacturing",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rising-informality-of-women-in-manufacturing-workforce"
-    ],
-    [
-     "Drishti on the Hema Committee",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/hema-committee-report-on-malayalam-film-industry"
+     "PIB on the labour survey (PLFS), 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246009&lang=1&reg=3"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Skills beyond sewing",
-   "t": "Train women for electronics, machines and logistics.",
-   "s": [
-    [
-     "Drishti on women in manufacturing",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rising-informality-of-women-in-manufacturing-workforce"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2015-gs2-16": [

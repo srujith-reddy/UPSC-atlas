@@ -241,134 +241,99 @@
  ],
  "cse-mains-2017-gs1-20": [
   {
-   "k": "case",
-   "h": "Jobs: Bengaluru",
-   "t": "About 16 lakh IT workers and over 400 global capability centres.",
+   "k": "New work",
+   "h": "Global centres",
+   "t": "Over 2,100 centres employ about 26 lakh people.",
    "s": [
     [
-     "Anantam IAS on Bengaluru",
-     "https://anantamias.com/silicon-valley-of-india/"
+     "PIB on Digital India, June 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278422&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Jobs: Hyderabad",
-   "t": "9.06 lakh IT workers in more than 1,500 companies in 2023.",
+   "k": "New work",
+   "h": "Service exports",
+   "t": "The tech industry earned $283 billion in 2024-25.",
    "s": [
     [
-     "Wikipedia on Telangana’s software industry",
-     "https://en.wikipedia.org/wiki/Software_industry_in_Telangana"
+     "PIB on Digital India, June 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278422&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Jobs are now more skilled",
-   "t": "India has about 2,500 global capability centres with about 3 million professionals (December 2026).",
+   "k": "New work",
+   "h": "Jobs around it",
+   "t": "Cabs, food, guards and rentals grow with each tech park (our reading).",
    "s": [
     [
-     "YourStory, Dec 2026",
-     "https://yourstory.com/enterprise-story/2026/12/india-2500-gcc-employing-3-million-professionals-quess-corp"
+     "PIB on jobs in the Economic Survey, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219940&amp=&reg=3&amp=&lang=2"
     ]
    ]
   },
   {
-   "k": "case",
-   "h": "Problem: traffic",
-   "t": "Peak speed on Bengaluru’s Outer Ring Road falls below 18 km an hour. Firms there put the loss at over $15 billion a year.",
+   "k": "New problems",
+   "h": "Bengaluru roads",
+   "t": "Late arrivals cost about ₹11.7 billion in 2018.",
    "s": [
     [
-     "Anantam IAS on Bengaluru",
-     "https://anantamias.com/silicon-valley-of-india/"
-    ],
-    [
-     "Deccan Herald on Outer Ring Road",
-     "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fbengaluru%2Fannual-cost-of-traffic-menace-on-outer-ring-road-over-15-billion-reveals-report-2705269"
+     "Economic Survey 2025-26, chapter on cities",
+     "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap15.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Problem: water",
-   "t": "In summer 2024 Bengaluru ran short of water, and many tech parks depended on tankers.",
+   "k": "New problems",
+   "h": "Water",
+   "t": "Bellandur lake foamed and caught fire, and wells dried up in 2024 (standard text).",
    "s": [
     [
-     "Anantam IAS on Bengaluru",
-     "https://anantamias.com/silicon-valley-of-india/"
+     "Economic Survey 2025-26, chapter on cities",
+     "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap15.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Problem: dying lakes",
-   "t": "Poor drainage badly polluted Bellandur, Bengaluru’s largest lake, as the IT suburb around it grew by 290% in ten years.",
+   "k": "New problems",
+   "h": "Rents and tension",
+   "t": "Costly homes, and calls for jobs for locals in Karnataka in 2024 (standard text).",
    "s": [
     [
-     "Wikipedia on Bellandur",
-     "https://en.wikipedia.org/wiki/Bellandur"
+     "Text of Article 16",
+     "https://www.constitutionofindia.net/articles/article-16-equality-of-opportunity-in-matters-of-public-employment/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Problem: hotter, harder city",
-   "t": "Bengaluru’s paved area rose 925% from 1973 to 2013, and vegetation fell 78%.",
+   "k": "New problems",
+   "h": "Unequal city",
+   "t": "Glass towers beside worker camps in Gurugram (our example).",
    "s": [
     [
-     "IISc report on Bengaluru",
-     "https://wgbis.ces.iisc.ac.in/energy/water/paper/ETR93/bangalore.html"
+     "NBER study of 15 lakh Indian neighbourhoods, 2026",
+     "https://www.nber.org/papers/w34818"
     ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Problem: costly homes",
-   "t": "Rents in main tech areas rise by 15 to 20% a year.",
-   "s": [
-    [
-     "Anantam IAS on Bengaluru",
-     "https://anantamias.com/silicon-valley-of-india/"
-    ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
    "h": "Spread the hubs",
-   "t": "Support capability centres in cities beyond the big six, which hold 88.4% of these jobs.",
+   "t": "Give new centres land and fibre in cities such as Mysuru, Indore and Coimbatore (our suggestion).",
    "s": [
     [
-     "YourStory, Dec 2026",
-     "https://yourstory.com/enterprise-story/2026/12/india-2500-gcc-employing-3-million-professionals-quess-corp"
+     "PIB on Digital India, June 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278422&reg=3&lang=1"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Water audit for tech parks",
-   "t": "Make recycling of used water and rain harvesting a condition for occupancy.",
-   "s": [
-    [
-     "Anantam IAS on Bengaluru",
-     "https://anantamias.com/silicon-valley-of-india/"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "No-build zones around lakes",
-   "t": "Mark lakes and drains in the master plan before approving new campuses.",
-   "s": [
-    [
-     "IISc report on Bengaluru",
-     "https://wgbis.ces.iisc.ac.in/energy/water/paper/ETR93/bangalore.html"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2017-gs1-09": [
