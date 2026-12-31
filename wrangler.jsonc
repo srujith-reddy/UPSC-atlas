@@ -1,12 +1,13 @@
 {
-  // The site on Cloudflare. deploy-cloudflare.ps1 builds dist/ and sends it.
+  // The site on Cloudflare. deploy.ps1 builds dist/ and sends it.
   "name": "upsc-atlas",
   "main": "cloudflare/worker.js",
   "compatibility_date": "2026-12-01",
   "workers_dev": true,
+  // The orange cloud on the DNS records brings visitors here; a grey cloud sends them to the old host again.
   "routes": [
-    { "pattern": "upscatlas.in", "custom_domain": true },
-    { "pattern": "www.upscatlas.in", "custom_domain": true }
+    { "pattern": "upscatlas.in/*", "zone_name": "upscatlas.in" },
+    { "pattern": "www.upscatlas.in/*", "zone_name": "upscatlas.in" }
   ],
   "assets": {
     "directory": "./dist/",
