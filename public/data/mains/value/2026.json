@@ -150,202 +150,153 @@
  ],
  "cse-mains-2026-gs2-03": [
   {
-   "k": "committee",
-   "h": "Who should decide defection cases? Not the Speaker",
-   "t": "Dinesh Goswami Committee (1990), Law Commission 170th report (1999) and 255th report (2015): the President or Governor, on the Election Commission’s advice. NCRWC, the Constitution review commission (2002): the Election Commission itself.",
+   "k": "Why the office looks vulnerable",
+   "h": "Judge from one side",
+   "t": "The Speaker decides defection cases while still belonging to a party, in law or in fact (Keisham, 2020).",
    "s": [
     [
-     "Law Commission 255th report, history of proposals",
-     "https://www.advocatekhoj.com/library/lawreports/electoralreforms/60.php"
-    ],
-    [
-     "Law Commission 255th report, recommendation",
-     "https://www.advocatekhoj.com/library/lawreports/electoralreforms/61.php"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "committee",
-   "h": "Limit the whip: Dinesh Goswami Committee, 1990",
-   "t": "Disqualify a member for voting against the whip only on confidence or no-confidence motions, money bills and the motion of thanks. This leaves fewer disputes for the Speaker to judge.",
-   "s": [
-    [
-     "PRS note on the anti-defection law",
-     "https://PRSINDIA.org/files/parliament/discussion_papers/The_Anti-Defection_Law.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "judgement",
-   "h": "Kihoto Hollohan v. Zachillhu, 1992",
-   "t": "The majority upheld the Speaker’s role but allowed judicial review after the decision. The minority warned that the Speaker’s tenure is “dependent on the will of the majority”, so bias cannot be ruled out.",
-   "s": [
-    [
-     "PRS note on the anti-defection law",
-     "https://PRSINDIA.org/files/parliament/discussion_papers/The_Anti-Defection_Law.pdf"
-    ],
-    [
-     "Deccan Herald on the minority view",
-     "https://www.deccanherald.com/india/speakers-office-fear-of-bias-expressed-by-minority-view-in-1992-judgement-comes-home-to-roost-796866.html"
-    ]
-   ]
-  },
-  {
-   "k": "judgement",
-   "h": "Keisham Meghachandra Singh v. Speaker, Manipur, 2020",
-   "t": "Three months is the “outer limit” to decide a defection petition, except in exceptional circumstances. The Court asked Parliament to rethink the Speaker’s role and suggested a permanent tribunal headed by a retired judge.",
-   "s": [
-    [
-     "Supreme Court judgment, 21 Jan 2020",
+     "Keisham Meghachandra judgment, 2020",
      "https://api.sci.gov.in/supremecourt/2019/27562/27562_2019_4_1501_19772_Judgement_21-Jan-2020.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Padi Kaushik Reddy v. State of Telangana, 2025",
-   "t": "Gave the Telangana Speaker three months to decide petitions against 10 MLAs, and again asked Parliament to consider whether Speakers should decide such cases at all.",
+   "k": "Why the office looks vulnerable",
+   "h": "Tenure depends on the majority",
+   "t": "The minority in Kihoto Hollohan (1992) said this makes bias likely.",
    "s": [
     [
-     "LiveLaw, 31 July 2025",
-     "https://www.livelaw.in/amp/supreme-court/supreme-court-urges-parliament-to-revisit-provisions-allowing-speakers-to-decide-disqualification-under-anti-defection-law-299422"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Removal motion, March 2026",
-   "t": "The House rejected a motion to remove Speaker Om Birla by voice vote on 11 March 2026. It was the first such motion in nearly four decades, after those of 1954, 1966 and 1987.",
-   "s": [
-    [
-     "Manorama Yearbook, 12 Mar 2026",
-     "https://www.manoramayearbook.in/current-affairs/india/2026/03/12/lok-sabha-no-confidence-motion-against-speaker-om-birla.html"
+     "PRS paper on the anti-defection law",
+     "https://PRSINDIA.org/files/parliament/discussion_papers/The_Anti-Defection_Law.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Why the office looks vulnerable",
+   "h": "Delay: Manipur",
+   "t": "Petitions of April 2017 were still undecided in January 2020.",
+   "s": [
+    [
+     "Keisham Meghachandra judgment, 2020",
+     "https://api.sci.gov.in/supremecourt/2019/27562/27562_2019_4_1501_19772_Judgement_21-Jan-2020.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Signs of a divided House",
+   "h": "Motion to remove the Speaker, March 2026",
+   "t": "The first in nearly four decades. The earlier ones were in 1954, 1966 and 1987.",
+   "s": [
+    [
+     "Home Minister’s reply in the Lok Sabha, March 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2238660&reg=3&lang=1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Signs of a divided House",
    "h": "No Deputy Speaker",
-   "t": "The 17th Lok Sabha (2019-24) was the first to finish its term without one, though Article 93 says “as soon as may be”. The post was still empty in March 2026, so a member from the Speaker’s own panel chaired the debate on removing the Speaker.",
+   "t": "The 17th Lok Sabha was the first to finish its term without one, though Article 93 says “as soon as may be”.",
    "s": [
     [
-     "PRS, functioning of the 17th Lok Sabha",
+     "PRS, 17th Lok Sabha",
      "https://prsindia.org/parliamenttrack/vital-stats/functioning-of-the-17th-lok-sabha"
-    ],
-    [
-     "The Wire, March 2026",
-     "https://m.thewire.in/article/politics/lok-sabha-uproar-vacant-deputy-speaker-panel-presiding-speaker-removal"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Signs of a polarised House",
-   "t": "17th Lok Sabha period: MPs were suspended 206 times across both Houses, and 146 MPs in Winter Session 2023 alone. Only 16% of Bills went to committees.",
+   "k": "Signs of a divided House",
+   "h": "Suspensions",
+   "t": "MPs were suspended 206 times in the 17th Lok Sabha period.",
    "s": [
     [
-     "PRS, functioning of the 17th Lok Sabha",
+     "PRS, 17th Lok Sabha",
      "https://prsindia.org/parliamenttrack/vital-stats/functioning-of-the-17th-lok-sabha"
     ]
    ]
   },
   {
-   "k": "case",
-   "h": "Delay as a tool: Manipur and Telangana",
-   "t": "Manipur: petitions filed from April 2017 were still undecided when the Supreme Court ruled in January 2020. Telangana: the Speaker rejected seven of the ten petitions in December 2025, only after the Court’s deadline.",
+   "k": "The other side",
+   "h": "The Government’s view",
+   "t": "The Speaker belongs to the whole House, and the rules already keep the office above party lines.",
    "s": [
     [
-     "Supreme Court judgment, 21 Jan 2020",
-     "https://api.sci.gov.in/supremecourt/2019/27562/27562_2019_4_1501_19772_Judgement_21-Jan-2020.pdf"
-    ],
-    [
-     "The News Minute, March 2026",
-     "https://www.thenewsminute.com/telangana/sc-disposes-contempt-pleas-against-telangana-speaker-orders-sharing-of-disqualification-decisions"
+     "Home Minister’s reply in the Lok Sabha, March 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2238660&reg=3&lang=1"
     ]
    ]
   },
   {
-   "k": "case",
-   "h": "Speakers who stood above party",
-   "t": "N. Sanjiva Reddy resigned from the Congress after becoming Speaker in 1967. Somnath Chatterjee refused to follow the CPI(M) whip in 2008, and the party expelled him.",
+   "k": "The other side",
+   "h": "Courts can review",
+   "t": "Kihoto allowed judicial review after the Speaker’s decision.",
    "s": [
     [
-     "The Federal, 2026",
-     "https://thefederal.com/the-federal-special/om-birla-no-confidence-motion-lok-sabha-speaker-neutrality-opposition-constitution-rahul-gandhi-229618"
-    ]
-   ]
-  },
-  {
-   "k": "practice",
-   "h": "UK House of Commons",
-   "t": "The Speaker gives up party membership, votes only to break a tie, and stands for re-election as “Speaker seeking re-election”. The major parties by tradition do not oppose them. A contested election for Speaker is by secret ballot.",
-   "s": [
-    [
-     "Hansard Society guide",
-     "https://www.hansardsociety.org.uk/publications/guides/the-role-and-powers-of-the-speaker-of-the-house-of-commons"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Shift defection cases",
-   "t": "Let the President or Governor decide on the Election Commission’s advice, within three months (Law Commission, 255th report).",
-   "s": [
-    [
-     "Law Commission 255th report, recommendation",
-     "https://www.advocatekhoj.com/library/lawreports/electoralreforms/61.php"
-    ],
-    [
-     "Supreme Court judgment, 21 Jan 2020",
-     "https://api.sci.gov.in/supremecourt/2019/27562/27562_2019_4_1501_19772_Judgement_21-Jan-2020.pdf"
-    ],
-    [
-     "The News, on Article 63A",
-     "https://thenews.com.pk/print/937426-invocation-of-floor-crossing-clause-ecp-real-decider-if-an-mp-defects-in-no-trust-resolution-vote"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Limit the whip",
-   "t": "Disqualify only for votes on confidence motions, money bills and the motion of thanks (Dinesh Goswami Committee).",
-   "s": [
-    [
-     "PRS note on the anti-defection law",
+     "PRS paper on the anti-defection law",
      "https://PRSINDIA.org/files/parliament/discussion_papers/The_Anti-Defection_Law.pdf"
     ]
    ]
   },
   {
-   "k": "way",
-   "h": "Speaker leaves the party",
-   "t": "Resign on election, as paragraph 5 of the Tenth Schedule allows, and parties do not contest the seat (UK model).",
+   "k": "Changes that have been proposed",
+   "h": "An independent tribunal",
+   "t": "The Supreme Court asked Parliament to consider a permanent tribunal under a retired judge.",
    "s": [
     [
-     "The Federal, 2026",
-     "https://thefederal.com/the-federal-special/om-birla-no-confidence-motion-lok-sabha-speaker-neutrality-opposition-constitution-rahul-gandhi-229618"
-    ],
+     "Keisham Meghachandra judgment, 2020",
+     "https://api.sci.gov.in/supremecourt/2019/27562/27562_2019_4_1501_19772_Judgement_21-Jan-2020.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Changes that have been proposed",
+   "h": "Fewer whips: Dinesh Goswami Committee, 1990",
+   "t": "Apply disqualification only to votes on confidence, money bills and the motion of thanks.",
+   "s": [
     [
-     "Hansard Society guide",
+     "PRS paper on the anti-defection law",
+     "https://PRSINDIA.org/files/parliament/discussion_papers/The_Anti-Defection_Law.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Changes that have been proposed",
+   "h": "UK practice",
+   "t": "The Speaker leaves the party on election and stands again as “Speaker seeking re-election”.",
+   "s": [
+    [
+     "Hansard Society on the UK Speaker",
      "https://www.hansardsociety.org.uk/publications/guides/the-role-and-powers-of-the-speaker-of-the-house-of-commons"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Three-month limit in the Tenth Schedule",
+   "t": "Write the Court’s “outer limit” into the law.",
+   "s": [
+    [
+     "Keisham Meghachandra judgment, 2020",
+     "https://api.sci.gov.in/supremecourt/2019/27562/27562_2019_4_1501_19772_Judgement_21-Jan-2020.pdf"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Deadline for the Deputy Speaker",
-   "t": "Replace “as soon as may be” in Article 93 with a fixed limit, such as 60 days (our suggestion).",
+   "h": "A date for the Deputy Speaker",
+   "t": "Replace “as soon as may be” with 60 days, and give the post to the Opposition (our suggestion).",
    "s": [
     [
-     "PRS, functioning of the 17th Lok Sabha",
+     "PRS, 17th Lok Sabha",
      "https://prsindia.org/parliamenttrack/vital-stats/functioning-of-the-17th-lok-sabha"
-    ],
-    [
-     "Hansard Society guide",
-     "https://www.hansardsociety.org.uk/publications/guides/the-role-and-powers-of-the-speaker-of-the-house-of-commons"
     ]
    ]
   }
@@ -568,447 +519,424 @@
  ],
  "cse-mains-2026-gs2-01": [
   {
-   "k": "committee",
-   "h": "Standing Committee on Social Justice (Ramesh Bais), 2017",
-   "t": "Wanted a person to be able to identify as man, woman or transgender whether or not they had surgery or hormone therapy, and a right of appeal against the screening committee. The 2026 law moves the other way.",
+   "k": "What the 2026 change does",
+   "h": "Self-perceived identity goes",
+   "t": "The new definition lists categories of people. It says that self-perceived identities are not, and never were, included.",
    "s": [
     [
-     "PRS summary, Standing Committee report, 2017",
-     "https://prsindia.org/files/bills_acts/bills_parliament/2016/SCR%20Summary-%20Transgender%20Rights%20Bill,%202016.pdf"
+     "PRS on the 2026 Transgender Amendment Bill",
+     "https://prsindia.org/billtrack/the-transgender-persons-protection-of-rights-amendment-bill-2026"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "Expert Committee of the Social Justice Ministry, January 2014",
-   "t": "Worked with this definition: a person who “chooses to identify” with a gender different from the one assigned at birth, with or without surgery.",
+   "k": "What the 2026 change does",
+   "h": "A medical board comes in",
+   "t": "The District Magistrate now issues a certificate after a board under the Chief Medical Officer recommends it.",
    "s": [
     [
-     "Expert Committee report, January 2014",
-     "https://PRSINDIA.org/files/bills_acts/bills_parliament/2016/Expert_Committee_Report_(2014)_1.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "What the 2026 Amendment changes",
-   "t": "It deletes Section 4(2) of the 2019 Act, the right to “self-perceived gender identity”. A medical authority headed by a Chief Medical Officer or deputy is set up, and hospitals must report surgeries to the District Magistrate. President’s assent: 30 March 2026.",
-   "s": [
-    [
-     "Supreme Court Observer, case page",
-     "https://www.scobserver.in/cases/challenge-to-the-transgender-persons-amendment-act-2026/"
+     "PRS on the 2026 Transgender Amendment Bill",
+     "https://prsindia.org/billtrack/the-transgender-persons-protection-of-rights-amendment-bill-2026"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Weak enforcement of the 2019 Act",
-   "t": "Every State had to set up a Transgender Protection Cell, but only 20 States and UTs had one by late 2025. There are 21 Garima Greh shelters, in 17 States and UTs.",
+   "k": "What the 2026 change does",
+   "h": "Hospitals must report",
+   "t": "The hospital that performs gender change surgery must send details to the District Magistrate.",
    "s": [
     [
-     "PIB, Transgender welfare",
-     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2191532&reg=48&lang=2"
+     "PRS on the 2026 Transgender Amendment Bill",
+     "https://prsindia.org/billtrack/the-transgender-persons-protection-of-rights-amendment-bill-2026"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "judgement",
-   "h": "NALSA v. Union of India, 2014",
-   "t": "Self-defined gender identity is “integral to their personality”, and “no one shall be forced to undergo medical procedures… as a requirement for legal recognition”. Based on Articles 14, 19 and 21.",
+   "k": "What Article 21 already says",
+   "h": "NALSA, 2014",
+   "t": "Self-defined gender identity is “integral to their personality”, and no one can be forced to undergo medical procedures for recognition.",
    "s": [
     [
-     "Columbia Global Freedom of Expression, NALSA",
+     "NALSA case, summary by Columbia University",
      "https://globalfreedomofexpression.columbia.edu/cases/national-legal-services-authority-v-union-of-india/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Jane Kaushik v. Union of India, October 2025",
-   "t": "The State and private employers have enforceable duties under the 2019 Act, and failure to act can be reviewed by courts. A committee under Justice Asha Menon is to draft an equal opportunity policy.",
+   "k": "What Article 21 already says",
+   "h": "PRS on the clash",
+   "t": "The Court placed self-determination of gender in personal liberty under Article 21. A medical board sits uneasily with it.",
    "s": [
     [
-     "Supreme Court Observer, Jane Kaushik",
-     "https://www.scobserver.in/journal/beyond-the-binary-supreme-court-reclaims-the-promise-of-transgender-equality/"
+     "PRS, Issues for Consideration, 2026",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2026/Issues_for_Consideration_Transgender_Bill_2026.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "case",
-   "h": "The challenge now in court",
-   "t": "The Supreme Court issued notice on 4 May 2026, refused an interim stay and sent the case to a three-judge bench. In December 2026 it barred coercive action against doctors giving consensual gender-affirming care. The case is still open, so do not write that the Act is struck down or upheld.",
+   "k": "How Parliament’s own view changed",
+   "h": "Standing Committee, 43rd report, 2017",
+   "t": "A person should be able to choose “man”, “woman” or “transgender” without surgery or hormones.",
    "s": [
     [
-     "Supreme Court Observer, case page",
-     "https://www.scobserver.in/cases/challenge-to-the-transgender-persons-amendment-act-2026/"
-    ],
-    [
-     "Bar and Bench, December 2026",
-     "https://www.barandbench.com/news/litigation/transgender-amendment-act-challenge-supreme-court-protects-doctors-offering-consensual-gender-affirming-care"
+     "PRS, Issues for Consideration, 2026",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2026/Issues_for_Consideration_Transgender_Bill_2026.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "case",
-   "h": "The government’s side, for balance",
-   "t": "The Centre says a “precise” and “verifiable” definition stops misuse of welfare benefits and exploitation.",
+   "k": "How Parliament’s own view changed",
+   "h": "2019 Act",
+   "t": "Its Section 4(2) gave a right to “self-perceived gender identity”. The 2026 law removes it.",
    "s": [
     [
-     "Supreme Court Observer, case page",
+     "Supreme Court Observer, challenge to the 2026 Act",
      "https://www.scobserver.in/cases/challenge-to-the-transgender-persons-amendment-act-2026/"
     ]
    ]
   },
   {
-   "k": "practice",
-   "h": "Argentina, Gender Identity Law, 2012",
-   "t": "Adults can change sex and name in official records without proof of surgery or hormone treatment.",
+   "k": "The other side",
+   "h": "The Centre’s case",
+   "t": "It wants a precise and verifiable definition, so that benefits reach the right people.",
    "s": [
     [
-     "US Library of Congress, 2012",
-     "https://www.loc.gov/item/global-legal-monitor/2012-05-16/argentina-new-law-on-transgender-rights-approved/"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "SMILE (2022) and the National Portal (2020)",
-   "t": "SMILE is the central welfare scheme for transgender persons. The portal gives identity certificates online.",
-   "s": [
-    [
-     "PIB, Transgender welfare",
-     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2191532&reg=48&lang=2"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Restore self-declaration",
-   "t": "Bring back Section 4(2), and punish proven false claims instead of testing everyone (Argentina, 2012).",
-   "s": [
-    [
-     "Supreme Court Observer, case page",
+     "Supreme Court Observer, challenge to the 2026 Act",
      "https://www.scobserver.in/cases/challenge-to-the-transgender-persons-amendment-act-2026/"
-    ],
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "The other side",
+   "h": "Now before the Court",
+   "t": "Notice was issued on 4 May 2026. The case is with a three-judge bench, with no interim stay.",
+   "s": [
     [
-     "PRS summary, Standing Committee report, 2017",
-     "https://prsindia.org/files/bills_acts/bills_parliament/2016/SCR%20Summary-%20Transgender%20Rights%20Bill,%202016.pdf"
-    ],
+     "Supreme Court Observer, challenge to the 2026 Act",
+     "https://www.scobserver.in/cases/challenge-to-the-transgender-persons-amendment-act-2026/"
+    ]
+   ]
+  },
+  {
+   "k": "A country to compare",
+   "h": "Argentina, 2012",
+   "t": "Adults can change sex and name in records without proof of surgery or hormones.",
+   "s": [
     [
-     "US Library of Congress, 2012",
+     "US Library of Congress on Argentina’s law",
      "https://www.loc.gov/item/global-legal-monitor/2012-05-16/argentina-new-law-on-transgender-rights-approved/"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Protect medical privacy",
-   "t": "Hospitals report surgeries only with the patient’s written consent.",
+   "h": "Declare first, verify misuse later",
+   "t": "Restore self-declaration for identity. Check papers only when a benefit is claimed.",
    "s": [
     [
-     "Supreme Court Observer, case page",
-     "https://www.scobserver.in/cases/challenge-to-the-transgender-persons-amendment-act-2026/"
+     "PRS, Issues for Consideration, 2026",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2026/Issues_for_Consideration_Transgender_Bill_2026.pdf"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Protection Cells in every State",
-   "t": "Rule 11(5) already requires them, but only 20 States and UTs had one by late 2025.",
+   "h": "Consent before sharing records",
+   "t": "Hospitals should share surgery details only with written consent.",
    "s": [
     [
-     "PIB, Transgender welfare",
-     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2191532&reg=48&lang=2"
-    ],
-    [
-     "Supreme Court Observer, Jane Kaushik",
-     "https://www.scobserver.in/journal/beyond-the-binary-supreme-court-reclaims-the-promise-of-transgender-equality/"
+     "PRS on the 2026 Transgender Amendment Bill",
+     "https://prsindia.org/billtrack/the-transgender-persons-protection-of-rights-amendment-bill-2026"
     ]
    ]
   }
  ],
  "cse-mains-2026-gs2-02": [
   {
-   "k": "committee",
-   "h": "Geeta Mukherjee Joint Committee, 1996",
-   "t": "On the first women’s reservation Bill: reserve “as nearly as may be, one-third” of seats, for 15 years. It asked the government to consider OBC women “at the appropriate time”, and the Rajya Sabha and Legislative Councils.",
+   "k": "What women leaders first said",
+   "h": "Hansa Mehta, 19 December 1946",
+   "t": "Her organisation “has never asked for reserved seats, for quotas, or for separate electorates”. It asked for justice.",
    "s": [
     [
-     "Joint Committee report, December 1996",
-     "https://PRSINDIA.org/files/bills_acts/bills_parliament/1996/Joint_Committee_Report_Constitution_(81st_Amendment)_Bill_1996.pdf"
+     "Constituent Assembly, 19 December 1946",
+     "https://www.constitutionofindia.net/debates/19-dec-1946/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "Sushil Kumar panel of the Panchayati Raj Ministry",
-   "t": "On husbands who act for elected women (“pradhan pati”): strong penalties, public oath in the Gram Sabha, a helpline, and a federation of women panchayat heads.",
+   "k": "What women leaders first said",
+   "h": "Renuka Ray, 18 July 1947",
+   "t": "“We are particularly opposed to the reservation of seats for women.”",
    "s": [
     [
-     "Scroll, on the panel’s report",
-     "https://scroll.in/latest/1079673/government-panel-seeks-exemplary-penalties-for-husbands-of-women-village-chiefs-acting-as-proxies"
+     "Constituent Assembly, 18 July 1947",
+     "https://www.constitutionofindia.net/debates/18-jul-1947/"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Local bodies",
-   "t": "About 14.5 lakh of 31 lakh elected panchayat members are women (46%). 21 States and 2 UTs reserve 50%, more than the one-third in the Constitution.",
+   "k": "How the view changed",
+   "h": "Committee on the Status of Women, 1974",
+   "t": "It said no to reservation in Parliament, but yes to women’s seats at the local level as a “transitional measure”.",
    "s": [
     [
-     "PIB, women in Panchayats",
+     "Cambridge study, “Competing Inequalities”",
+     "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/87E90771F765FB11907346DEA8196524/S0020859000115196a.pdf/competing_inequalities_the_struggle_over_reserved_legislative_seats_for_women_in_india.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "How the view changed",
+   "h": "The two who disagreed",
+   "t": "Vina Mazumdar and Lotika Sarkar argued that women are “a category”, not a community, so quotas would not divide the nation.",
+   "s": [
+    [
+     "Cambridge study, “Competing Inequalities”",
+     "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/87E90771F765FB11907346DEA8196524/S0020859000115196a.pdf/competing_inequalities_the_struggle_over_reserved_legislative_seats_for_women_in_india.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Step by step in the Constitution",
+   "h": "1992: local bodies",
+   "t": "The 73rd and 74th Amendments reserved one-third of seats and of chairperson posts.",
+   "s": [
+    [
+     "Panchayati Raj Ministry",
      "https://pib.gov.in/PressReleasePage.aspx?PRID=2112762"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "World",
-   "t": "Women hold 27.5% of seats in national parliaments (1 January 2026). In 2025, chambers with quotas elected 30.9% women on average, and those without 23.3%.",
+   "k": "Step by step in the Constitution",
+   "h": "1996: first Bill for Parliament",
+   "t": "The Geeta Mukherjee committee backed one-third and raised the question of OBC women.",
    "s": [
     [
-     "Inter-Parliamentary Union, March 2026",
-     "https://www.ipu.org/news/press-releases/2026-03/womens-representation-in-parliament-sees-sluggish-gains"
+     "Joint Committee report, 1996",
+     "https://PRSINDIA.org/files/bills_acts/bills_parliament/1996/Joint_Committee_Report_Constitution_(81st_Amendment)_Bill_1996.pdf"
     ]
    ]
   },
   {
-   "k": "scheme",
-   "h": "From 1992 to December 2026",
-   "t": "73rd and 74th Amendments (1992): one-third in local bodies. 106th Amendment (2023): one-third in the Lok Sabha and Assemblies, tied to Census and delimitation. 107th Amendment (assent 12 December 2026): seats rise by 50%, and the quota starts after the first delimitation under it.",
+   "k": "Step by step in the Constitution",
+   "h": "2023: 106th Amendment",
+   "t": "One-third in the Lok Sabha and Assemblies, but only after a census and delimitation.",
    "s": [
     [
-     "PIB backgrounder, 12 Dec 2026",
-     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2348833&reg=48&lang=2"
-    ],
-    [
-     "Organiser, 3 Dec 2026",
-     "https://organiser.org/2026/12/03/430492/bharat/delimitation-bills-clear-parliament-how-constituencies-will-be-redrawn-quota-for-women-could-take-effect-before-2029/"
+     "PIB on the 107th Amendment, 12 December 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348833&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "What is still not done",
-   "t": "The 2026 Acts start on dates the Centre will notify. The Delimitation Commission must then redraw seats. So women’s reservation in Parliament is law, but no election has used it yet.",
+   "k": "Step by step in the Constitution",
+   "h": "2026: 107th Amendment",
+   "t": "Seats go up by 50%, and women get one-third for at least 15 years once delimitation is done.",
    "s": [
     [
-     "PIB backgrounder, 12 Dec 2026",
-     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2348833&reg=48&lang=2"
+     "PIB on the 107th Amendment, 12 December 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348833&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "report",
-   "h": "Evidence that reservation changes policy",
-   "t": "In a study of 265 village councils, those reserved for women in West Bengal built or repaired 24 drinking water facilities on average, against 15 in others.",
+   "k": "Has it worked?",
+   "h": "Numbers",
+   "t": "About 14.5 lakh of 31 lakh elected panchayat members are women (46%).",
    "s": [
     [
-     "Chattopadhyay and Duflo, Econometrica 2004",
+     "Panchayati Raj Ministry",
+     "https://pib.gov.in/PressReleasePage.aspx?PRID=2112762"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Has it worked?",
+   "h": "Better services",
+   "t": "West Bengal councils reserved for women built or repaired 24 water facilities, against 15 in others.",
+   "s": [
+    [
+     "Chattopadhyay and Duflo study",
      "https://users.nber.org/~rdehejia/!@$devo/Lecture%2009%20Gender/supplemental/Chattopadhyay%20Duflo_Women.pdf"
     ]
    ]
   },
   {
-   "k": "practice",
-   "h": "Panchayat committees in Kerala",
-   "t": "Kerala reserves places for women in some panchayat subject committees. The Sushil Kumar panel wants other States to copy this, so that women get power and not only seats.",
+   "k": "Has it worked?",
+   "h": "Quotas and the world",
+   "t": "Chambers with quotas elected 30.9% women in 2025, and those without 23.3%.",
    "s": [
     [
-     "Scroll, on the panel’s report",
-     "https://scroll.in/latest/1079673/government-panel-seeks-exemplary-penalties-for-husbands-of-women-village-chiefs-acting-as-proxies"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Public calendar for delimitation",
-   "t": "Fix dates for draft maps, hearings and final orders, so that the quota applies in 2029.",
-   "s": [
-    [
-     "PIB backgrounder, 12 Dec 2026",
-     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2348833&reg=48&lang=2"
-    ],
-    [
-     "Organiser, 3 Dec 2026",
-     "https://organiser.org/2026/12/03/430492/bharat/delimitation-bills-clear-parliament-how-constituencies-will-be-redrawn-quota-for-women-could-take-effect-before-2029/"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Finish the 1996 agenda",
-   "t": "Consider OBC women, the Rajya Sabha and Legislative Councils (Geeta Mukherjee Committee).",
-   "s": [
-    [
-     "Joint Committee report, December 1996",
-     "https://PRSINDIA.org/files/bills_acts/bills_parliament/1996/Joint_Committee_Report_Constitution_(81st_Amendment)_Bill_1996.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "End “pradhan pati”",
-   "t": "Penalties for proxies, a public oath in the Gram Sabha and a helpline (Sushil Kumar panel).",
-   "s": [
-    [
-     "Scroll, on the panel’s report",
-     "https://scroll.in/latest/1079673/government-panel-seeks-exemplary-penalties-for-husbands-of-women-village-chiefs-acting-as-proxies"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "From panchayat to Assembly",
-   "t": "Parties give a share of tickets to women who have finished a panchayat term.",
-   "s": [
-    [
-     "PIB, women in Panchayats",
-     "https://pib.gov.in/PressReleasePage.aspx?PRID=2112762"
-    ],
-    [
-     "Inter-Parliamentary Union, March 2026",
+     "Inter-Parliamentary Union, 2026",
      "https://www.ipu.org/news/press-releases/2026-03/womens-representation-in-parliament-sees-sluggish-gains"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Fix the delimitation calendar",
+   "t": "Publish dates for draft maps and final orders, so that the law reaches an election.",
+   "s": [
+    [
+     "PIB on the 107th Amendment, 12 December 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348833&reg=48&lang=2"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "A ladder from panchayat to Assembly",
+   "t": "Parties can keep a share of tickets for women who have completed a panchayat term.",
+   "s": [
+    [
+     "Panchayati Raj Ministry",
+     "https://pib.gov.in/PressReleasePage.aspx?PRID=2112762"
     ]
    ]
   }
  ],
  "cse-mains-2026-gs2-04": [
   {
-   "k": "committee",
-   "h": "Standing Committee on Law and Justice (Sushil Kumar Modi), 2023",
-   "t": "On one common electoral roll: move carefully, because States control local elections and Article 325 may not allow it. Tell citizens clearly that linking Aadhaar is voluntary and they can vote without it.",
+   "k": "Is the vote a fundamental right?",
+   "h": "The Court’s words in 2026",
+   "t": "The right to vote is “a valuable constitutional right”. It is “fundamental to a democratic polity” but “not absolute”.",
    "s": [
     [
-     "PRS summary, August 2023",
-     "https://prsindia.org/policy/report-summaries/specific-aspects-of-election-process-and-their-reform"
+     "ADR v. Election Commission, 27 May 2026",
+     "https://api.sci.gov.in/supremecourt/2025/35785/35785_2025_1_1501_71617_Judgement_27-May-2026.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Is voting a fundamental right? The line of cases",
-   "t": "N.P. Ponnuswami (1952), Jyoti Basu (1982) and Kuldip Nayar (2006): a statutory right. Raj Bala (2015): a constitutional right. Anoop Baranwal (2023): the majority said statutory, while one judge linked it to Article 19(1)(a) and Article 326.",
+   "k": "Is the vote a fundamental right?",
+   "h": "How it grew",
+   "t": "It was “upgraded from being a mere statutory right to a constitutional right” under Article 326.",
    "s": [
     [
-     "Vajiram and Ravi, list of cases",
-     "https://vajiramandravi.com/current-affairs/right-to-vote-understanding-its-legal-status-and-constitutional-evolution-in-india/"
+     "ADR v. Election Commission, 27 May 2026",
+     "https://api.sci.gov.in/supremecourt/2025/35785/35785_2025_1_1501_71617_Judgement_27-May-2026.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "ADR v. Election Commission, 27 May 2026",
-   "t": "Upheld the Special Intensive Revision (SIR) under Article 324 and the 1950 Act. The Commission may make a “limited enquiry into citizenship” for the roll, but this has no finality. Doubtful cases must go to the Central authority under the Citizenship Act, 1955.",
+   "k": "Is the vote a fundamental right?",
+   "h": "Ambedkar, 15 June 1949",
+   "t": "“Franchise is a most fundamental thing in a democracy.” No one should be left out by “the whim of an officer”.",
    "s": [
     [
-     "LiveLaw, 27 May 2026",
-     "https://www.livelaw.in/amp/top-stories/eci-can-examine-citizenship-for-limited-purpose-of-electoral-roll-inclusion-but-its-determination-not-final-supreme-court-535917"
-    ],
-    [
-     "Sabrang India, on the judgment",
-     "https://sabrangindia.in/sc-greenlights-sir-upholds-ecis-power-to-revise-electoral-rolls/"
+     "Constituent Assembly, 15 June 1949",
+     "https://www.constitutionofindia.net/debates/15-jun-1949/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Lal Babu Hussein v. Electoral Registration Officer, 1995",
-   "t": "A name already on the roll carries weight. The person must be told why there is doubt and given a “reasonable opportunity of being heard”.",
+   "k": "Role of the Election Commission",
+   "h": "Why the rolls were given to it",
+   "t": "Some provinces were leaving out people of other languages and cultures. So one central body got the job (Article 289, now 324).",
    "s": [
     [
-     "Supreme Court judgment, 1995",
+     "Constituent Assembly, 15 June 1949",
+     "https://www.constitutionofindia.net/debates/15-jun-1949/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Role of the Election Commission",
+   "h": "Special revision upheld",
+   "t": "The Court tested the Bihar revision for proportionality and upheld it under Article 324 and the 1950 Act.",
+   "s": [
+    [
+     "ADR v. Election Commission, 27 May 2026",
+     "https://api.sci.gov.in/supremecourt/2025/35785/35785_2025_1_1501_71617_Judgement_27-May-2026.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Can it examine citizenship?",
+   "h": "Yes, but only for the roll",
+   "t": "It is “a limited enquiry undertaken for the purposes of electoral representation”, not a final decision on citizenship.",
+   "s": [
+    [
+     "ADR v. Election Commission, 27 May 2026",
+     "https://api.sci.gov.in/supremecourt/2025/35785/35785_2025_1_1501_71617_Judgement_27-May-2026.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Can it examine citizenship?",
+   "h": "Who finally decides",
+   "t": "The status itself is decided under the Citizenship Act, by the Central Government (Section 9(2)).",
+   "s": [
+    [
+     "ADR v. Election Commission, 27 May 2026",
+     "https://api.sci.gov.in/supremecourt/2025/35785/35785_2025_1_1501_71617_Judgement_27-May-2026.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Can it examine citizenship?",
+   "h": "A name on the roll carries weight",
+   "t": "The enquiry must respect the presumption in favour of a person already on the roll.",
+   "s": [
+    [
+     "ADR v. Election Commission, 27 May 2026",
+     "https://api.sci.gov.in/supremecourt/2025/35785/35785_2025_1_1501_71617_Judgement_27-May-2026.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "Can it examine citizenship?",
+   "h": "Lal Babu Hussein, 1995",
+   "t": "The voter must know why there is doubt and get a “reasonable opportunity of being heard”.",
+   "s": [
+    [
+     "Lal Babu Hussein judgment, 1995",
      "https://api.sci.gov.in/jonew/judis/10904.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Bihar, 2025",
-   "t": "65 lakh names were left out of the draft roll. The final roll had 7.42 crore voters, down from 7.89 crore, a net fall of about 47 lakh (6%).",
-   "s": [
-    [
-     "Sabrang India, 1 Oct 2025",
-     "https://sabrangindia.in/bihar-sir-final-voter-list-sees-47-lakh-names-removed-total-electorate-drops-to-7-42-crore/"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "West Bengal: why appeals matter",
-   "t": "By 7 August 2026, tribunals had decided only about 2% of 38 lakh appeals. Of those decided, 91% put the voter back on the roll. (Figures from RTI replies, compiled by a rights group.)",
-   "s": [
-    [
-     "Internet Freedom Foundation, 1 Oct 2026",
-     "https://internetfreedom.in/analysis-and-explainer-on-how-the-sir-excluded-voters-at-scale/"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Software errors",
-   "t": "Names spelt in two ways, such as “Xalxo” and “Khalkho”, were flagged as different people. This is a reported example of a clean-up hurting genuine voters.",
-   "s": [
-    [
-     "Internet Freedom Foundation, 1 Oct 2026",
-     "https://internetfreedom.in/analysis-and-explainer-on-how-the-sir-excluded-voters-at-scale/"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "Laws to quote",
-   "t": "Article 324: the Commission’s control over elections. Article 326: adult suffrage for citizens. Section 16 of the Representation of the People Act, 1950: a non-citizen cannot be on the roll. Section 21(3): special revision.",
-   "s": [
-    [
-     "Sabrang India, on the judgment",
-     "https://sabrangindia.in/sc-greenlights-sir-upholds-ecis-power-to-revise-electoral-rolls/"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "No deletion without a hearing",
-   "t": "Publish names with reasons, and keep them on the roll until a written order (Lal Babu Hussein, 1995).",
+   "h": "Reasons before removal",
+   "t": "Give a written reason and a hearing before a name goes, as in Lal Babu Hussein.",
    "s": [
     [
-     "Supreme Court judgment, 1995",
+     "Lal Babu Hussein judgment, 1995",
      "https://api.sci.gov.in/jonew/judis/10904.pdf"
-    ],
-    [
-     "Sabrang India, on the judgment",
-     "https://sabrangindia.in/sc-greenlights-sir-upholds-ecis-power-to-revise-electoral-rolls/"
     ]
    ]
   },
   {
    "k": "way",
    "h": "Appeals decided before polling",
-   "t": "More tribunals with a time limit. West Bengal had decided only about 2% of appeals by August 2026.",
+   "t": "Set a last date for deciding appeals, ahead of the notification of the election.",
    "s": [
     [
-     "Internet Freedom Foundation, 1 Oct 2026",
-     "https://internetfreedom.in/analysis-and-explainer-on-how-the-sir-excluded-voters-at-scale/"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Keep citizenship separate",
-   "t": "Send doubtful cases to the Citizenship Act authority, and restore the name if citizenship is proved.",
-   "s": [
-    [
-     "LiveLaw, 27 May 2026",
-     "https://www.livelaw.in/amp/top-stories/eci-can-examine-citizenship-for-limited-purpose-of-electoral-roll-inclusion-but-its-determination-not-final-supreme-court-535917"
+     "ADR v. Election Commission, 27 May 2026",
+     "https://api.sci.gov.in/supremecourt/2025/35785/35785_2025_1_1501_71617_Judgement_27-May-2026.pdf"
     ]
    ]
   }
@@ -2045,576 +1973,506 @@
  ],
  "cse-mains-2026-gs2-11": [
   {
-   "k": "committee",
-   "h": "Sarkaria Commission, 1988",
-   "t": "The Governor should be an eminent person from outside the State, detached from local politics, and appointed after consulting the Chief Minister. Removal before five years should be rare and for compelling reasons.",
+   "k": "Position in the federal system",
+   "h": "Constituent Assembly",
+   "t": "Members chose a nominated Governor so that he would “remain a constitutional head” (K.M. Munshi, 31 May 1949).",
    "s": [
     [
-     "NCRWC paper on the Governor",
-     "https://legalaffairs.gov.in/sites/default/files/The%20Institution%20of%20Governor%20under%20the%20Constitution.pdf"
+     "Constituent Assembly, 31 May 1949",
+     "https://www.constitutionofindia.net/debates/31-may-1949/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "Punchhi Commission, 2010",
-   "t": "A committee of the Prime Minister, Home Minister, Speaker and Chief Minister should choose the Governor. End the “pleasure” rule, and let the State legislature impeach. If a Bill is passed again, the Governor “is obliged to give his assent”.",
+   "k": "Position in the federal system",
+   "h": "Symbolic head",
+   "t": "Real power in the State lies with elected representatives (State of Punjab, 2023).",
    "s": [
     [
-     "Punchhi Commission, summary",
-     "https://blog.ipleaders.in/m-m-punchhi-commission-report-recommendations/"
-    ],
-    [
-     "Punchhi on assent",
-     "https://www.inkl.com/news/punchhi-commission-held-governor-was-obliged-to-give-assent-to-returned-bill"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "committee",
-   "h": "NCRWC (Constitution review commission), 2002",
-   "t": "Four months for the Governor to act on a Bill, and three months for the President.",
-   "s": [
-    [
-     "NCRWC paper on the Governor",
-     "https://legalaffairs.gov.in/sites/default/files/The%20Institution%20of%20Governor%20under%20the%20Constitution.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "judgement",
-   "h": "Presidential Reference opinion, 20 November 2025",
-   "t": "The Governor has three options: assent, reserve for the President, or withhold and return the Bill. In this he is not bound by ministers’ advice. Courts cannot fix timelines or treat a Bill as passed, but can order him to act after long, unexplained delay.",
-   "s": [
-    [
-     "Supreme Court Observer summary",
-     "https://www.scobserver.in/reports/governor-and-presidents-powers-judgement-summary-special-reference-2025-advisory-opinion/"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "judgement",
-   "h": "State of Tamil Nadu v. Governor of Tamil Nadu, April 2025",
-   "t": "The Court treated 10 delayed Bills as having assent and set time limits. The 2025 opinion later called this reasoning erroneous. Mention both.",
-   "s": [
-    [
-     "Supreme Court Observer, Tamil Nadu case",
-     "https://www.scobserver.in/reports/pendency-of-bills-before-tamil-nadu-governor-judgement-summary/"
-    ],
-    [
-     "Supreme Court Observer summary",
-     "https://www.scobserver.in/reports/governor-and-presidents-powers-judgement-summary-special-reference-2025-advisory-opinion/"
-    ]
-   ]
-  },
-  {
-   "k": "judgement",
-   "h": "State of Punjab v. Principal Secretary to the Governor, 2023",
-   "t": "The Governor cannot “keep the Bill pending indefinitely without any action whatsoever”. If he withholds assent, he must return the Bill.",
-   "s": [
-    [
-     "Supreme Court judgment, 10 Nov 2023",
+     "State of Punjab judgment, 2023",
      "https://api.sci.gov.in/supremecourt/2023/44896/44896_2023_1_19_48220_Judgement_10-Nov-2023.pdf"
     ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Position in the federal system",
+   "h": "Articles",
+   "t": "155 and 156 (appointment and pleasure of the President), 163 (advice), 200 and 201 (Bills).",
+   "s": [
+    [
+     "Law Ministry paper on the Governor",
+     "https://legalaffairs.gov.in/sites/default/files/The%20Institution%20of%20Governor%20under%20the%20Constitution.pdf"
+    ]
    ]
   },
   {
-   "k": "judgement",
-   "h": "Shamsher Singh v. State of Punjab, 1974 (seven judges)",
-   "t": "The Governor acts on the advice of the Council of Ministers. Narrow exceptions: choosing a Chief Minister, dismissing one who has lost the majority but will not quit, and dissolving the House.",
+   "k": "Power over Bills",
+   "h": "What the Governor can do",
+   "t": "Assent, reserve for the President, or return with comments. He cannot simply sit on a Bill or withhold it silently.",
    "s": [
     [
-     "Shamsher Singh judgment",
-     "https://future.indiankanoon.org/doc/1382698"
+     "Special Reference opinion, 20 November 2025",
+     "https://api.sci.gov.in/supremecourt/2025/39157/39157_2025_1_1501_66169_Judgement_20-Nov-2025.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "After the 2025 opinion: Punjab, September 2026",
-   "t": "Two Bills of 2023 were reserved for the President. One was refused and one came back with queries. The Court closed the State’s case but left the main question open.",
+   "k": "Power over Bills",
+   "h": "Why talking comes first",
+   "t": "The Court preferred the reading that “favors a dialogic process” between Governor and House.",
    "s": [
     [
-     "Supreme Today, 26 Sept 2026",
-     "https://supremetoday.ai/supreme-court-disposes-punjabs-plea-against-governor-reserving-bills-for-presidents-assent-20260926081"
+     "Special Reference opinion, 20 November 2025",
+     "https://api.sci.gov.in/supremecourt/2025/39157/39157_2025_1_1501_66169_Judgement_20-Nov-2025.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Tamil Nadu in numbers",
-   "t": "The disputed Bills reached the Governor between January 2020 and April 2023. He withheld assent from 10 of them only in November 2023, after the State had gone to court.",
+   "k": "Power over Bills",
+   "h": "No deemed assent, no court timetable",
+   "t": "The 2025 opinion ruled out both.",
    "s": [
     [
-     "Supreme Court Observer, Tamil Nadu case",
-     "https://www.scobserver.in/reports/pendency-of-bills-before-tamil-nadu-governor-judgement-summary/"
+     "Special Reference opinion, 20 November 2025",
+     "https://api.sci.gov.in/supremecourt/2025/39157/39157_2025_1_1501_66169_Judgement_20-Nov-2025.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Articles to quote",
-   "t": "153 to 155 (office and appointment), 156 (pleasure of the President), 163 (aid and advice, and discretion), 200 and 201 (Bills), 356 (report on the State).",
+   "k": "Power over Bills",
+   "h": "But delay can be reviewed",
+   "t": "For “prolonged, unexplained, and indefinite” inaction, a court can order the Governor to decide, though not how.",
    "s": [
     [
-     "NCRWC paper on the Governor",
+     "Special Reference opinion, 20 November 2025",
+     "https://api.sci.gov.in/supremecourt/2025/39157/39157_2025_1_1501_66169_Judgement_20-Nov-2025.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Is he bound by advice?",
+   "h": "The rule",
+   "t": "Ordinarily yes. Samsher Singh (1974) covers all executive matters.",
+   "s": [
+    [
+     "Special Reference opinion, 20 November 2025",
+     "https://api.sci.gov.in/supremecourt/2025/39157/39157_2025_1_1501_66169_Judgement_20-Nov-2025.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Is he bound by advice?",
+   "h": "The exceptions",
+   "t": "The Constitution itself leaves some functions to his discretion. The 2025 opinion places Article 200 choices here.",
+   "s": [
+    [
+     "Special Reference opinion, 20 November 2025",
+     "https://api.sci.gov.in/supremecourt/2025/39157/39157_2025_1_1501_66169_Judgement_20-Nov-2025.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "What reviews of the Constitution asked for",
+   "h": "Sarkaria Commission",
+   "t": "A person from outside the State and detached from its politics.",
+   "s": [
+    [
+     "Law Ministry paper on the Governor",
      "https://legalaffairs.gov.in/sites/default/files/The%20Institution%20of%20Governor%20under%20the%20Constitution.pdf"
-    ],
-    [
-     "Supreme Court Observer summary",
-     "https://www.scobserver.in/reports/governor-and-presidents-powers-judgement-summary-special-reference-2025-advisory-opinion/"
     ]
    ]
   },
   {
-   "k": "way",
-   "h": "Time limit by amendment",
-   "t": "Courts cannot set one, so Parliament should add four months to Article 200 (NCRWC).",
+   "k": "What reviews of the Constitution asked for",
+   "h": "NCRWC, 2002",
+   "t": "Four months for the Governor to act on a Bill, and three for the President.",
    "s": [
     [
-     "NCRWC paper on the Governor",
-     "https://legalaffairs.gov.in/sites/default/files/The%20Institution%20of%20Governor%20under%20the%20Constitution.pdf"
-    ],
-    [
-     "Supreme Court Observer summary",
-     "https://www.scobserver.in/reports/governor-and-presidents-powers-judgement-summary-special-reference-2025-advisory-opinion/"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Selection by committee",
-   "t": "Prime Minister, Home Minister, Speaker and the State’s Chief Minister together (Punchhi, NCRWC).",
-   "s": [
-    [
-     "Punchhi Commission, summary",
-     "https://blog.ipleaders.in/m-m-punchhi-commission-report-recommendations/"
-    ],
-    [
-     "NCRWC paper on the Governor",
+     "Law Ministry paper on the Governor",
      "https://legalaffairs.gov.in/sites/default/files/The%20Institution%20of%20Governor%20under%20the%20Constitution.pdf"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Fixed five-year term",
-   "t": "Remove the “pleasure” rule, so that the Governor does not depend on the Centre (Punchhi).",
+   "h": "Put a time limit in Article 200",
+   "t": "Courts cannot add one, so Parliament should (NCRWC’s four months).",
    "s": [
     [
-     "Punchhi Commission, summary",
-     "https://blog.ipleaders.in/m-m-punchhi-commission-report-recommendations/"
+     "Law Ministry paper on the Governor",
+     "https://legalaffairs.gov.in/sites/default/files/The%20Institution%20of%20Governor%20under%20the%20Constitution.pdf"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Reasons in writing",
-   "t": "Return a Bill with a message that lists the exact clauses objected to.",
+   "h": "Objections clause by clause",
+   "t": "Return a Bill with exact reasons, so that the House can answer them.",
    "s": [
     [
-     "Supreme Court judgment, 10 Nov 2023",
+     "State of Punjab judgment, 2023",
      "https://api.sci.gov.in/supremecourt/2023/44896/44896_2023_1_19_48220_Judgement_10-Nov-2023.pdf"
-    ],
-    [
-     "Supreme Court Observer summary",
-     "https://www.scobserver.in/reports/governor-and-presidents-powers-judgement-summary-special-reference-2025-advisory-opinion/"
     ]
    ]
   }
  ],
  "cse-mains-2026-gs2-12": [
   {
-   "k": "report",
-   "h": "Meaning, in one line",
-   "t": "Judicial legislation is when a court lays down binding rules to fill a gap in the law, and not only interprets it. Example: the Vishaka guidelines (1997) governed sexual harassment at work until Parliament passed a law in 2013.",
+   "k": "Judicial legislation: meaning",
+   "h": "In one line",
+   "t": "Courts lay down binding rules where no law exists, until Parliament makes one (our definition, from these cases).",
    "s": [
     [
-     "LiveLaw on judicial legislation",
-     "https://www.livelaw.in/amp/judicial-legislation-whats-lakshman-rekha"
-    ]
-   ]
-  },
-  {
-   "k": "judgement",
-   "h": "Aruna Ramachandra Shanbaug v. Union of India, 2011",
-   "t": "First allowed passive euthanasia, which means withdrawing life support from a patient in a permanent vegetative state.",
-   "s": [
-    [
-     "Outlook on living wills",
-     "https://www.outlookindia.com/national/the-fight-for-the-right-to-die"
-    ]
-   ]
-  },
-  {
-   "k": "judgement",
-   "h": "Common Cause v. Union of India, 2018",
-   "t": "The right to die with dignity is part of Article 21. The Court made living wills (advance medical directives) valid and laid down the full procedure itself.",
-   "s": [
-    [
-     "Outlook on living wills",
-     "https://www.outlookindia.com/national/the-fight-for-the-right-to-die"
-    ],
-    [
-     "Verfassungsblog, 28 Mar 2026",
-     "https://verfassungsblog.de/harish-rana-v-union-of-india/"
+     "Common Cause judgment, 2018",
+     "https://api.sci.gov.in/supremecourt/2005/9123/9123_2005_Judgement_09-Mar-2018.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "2023 change to the procedure",
-   "t": "A notary or gazetted officer is enough for a living will, in place of a magistrate. Hospitals only inform the magistrate. The Court amended its own rules, much as a legislature would.",
+   "k": "Judicial legislation: meaning",
+   "h": "The model: Vishaka, 1997",
+   "t": "Guidelines on sexual harassment filled a gap in the law. Common Cause used the same method with Article 142.",
    "s": [
     [
-     "Outlook on living wills",
-     "https://www.outlookindia.com/national/the-fight-for-the-right-to-die"
+     "Common Cause judgment, 2018",
+     "https://api.sci.gov.in/supremecourt/2005/9123/9123_2005_Judgement_09-Mar-2018.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Harish Rana v. Union of India, 11 March 2026",
-   "t": "First order allowing it for a named patient, after 13 years in a vegetative state. Tube feeding is “medical treatment”, so it can be withdrawn. The Court again asked Parliament for a law.",
+   "k": "The verdicts in order",
+   "h": "Aruna Shanbaug, 2011",
+   "t": "Passive euthanasia allowed with High Court approval: “we are laying down the law … until Parliament makes a law”.",
    "s": [
     [
-     "Verfassungsblog, 28 Mar 2026",
-     "https://verfassungsblog.de/harish-rana-v-union-of-india/"
-    ],
-    [
-     "Harish Rana v. Union of India",
-     "https://en.wikipedia.org/wiki/Harish_Rana_v._Union_of_India"
+     "Common Cause judgment, 2018",
+     "https://api.sci.gov.in/supremecourt/2005/9123/9123_2005_Judgement_09-Mar-2018.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "The warning: Aravali Golf Club v. Chander Hass, 2007",
-   "t": "Judges can enforce the law but cannot make a law and then enforce it. Activism is only for exceptional situations.",
+   "k": "The verdicts in order",
+   "h": "Common Cause, 2018",
+   "t": "Dying with dignity is part of Article 21. Living wills became valid, with rules for hospitals.",
+   "s": [
+    [
+     "Common Cause judgment, 2018",
+     "https://api.sci.gov.in/supremecourt/2005/9123/9123_2005_Judgement_09-Mar-2018.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "The verdicts in order",
+   "h": "Harish Rana, 2026",
+   "t": "After 13 years in a vegetative state, tube feeding was held to be medical treatment that can be withdrawn.",
+   "s": [
+    [
+     "Harish Rana judgment, 11 March 2026",
+     "https://api.sci.gov.in/supremecourt/2025/60980/60980_2025_7_1501_69246_Judgement_11-Mar-2026.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "The verdicts in order",
+   "h": "What stays illegal",
+   "t": "Active euthanasia. Only Parliament can allow it.",
+   "s": [
+    [
+     "Harish Rana judgment, 11 March 2026",
+     "https://api.sci.gov.in/supremecourt/2025/60980/60980_2025_7_1501_69246_Judgement_11-Mar-2026.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Did the Court cross the line?",
+   "h": "The Court on itself, 2026",
+   "t": "Its guidelines only “bridge a temporary legislative vacuum” and are not “a permanent substitute” for a law.",
+   "s": [
+    [
+     "Harish Rana judgment, 11 March 2026",
+     "https://api.sci.gov.in/supremecourt/2025/60980/60980_2025_7_1501_69246_Judgement_11-Mar-2026.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Did the Court cross the line?",
+   "h": "A warning: Aravali Golf Club, 2007",
+   "t": "Judges must not take over the work of the legislature or the executive.",
    "s": [
     [
      "Aravali Golf Club judgment, 2007",
      "https://hcraj.nic.in/sci/2007/3-5732-2007_2007-12-06.pdf"
     ]
-   ]
-  },
-  {
-   "k": "committee",
-   "h": "Law Commission, 241st report, 2012",
-   "t": "Supported passive euthanasia with safeguards, but wanted High Court approval for patients who cannot decide. It said living wills should not be valid. The Court in 2018 went further than this.",
-   "s": [
-    [
-     "Law Commission 241st report",
-     "https://www.advocatekhoj.com/library/lawreports/passiveeuthanasia/16.php"
-    ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Law still missing",
-   "t": "The Law Commission sent a draft Bill in 2006 and a revised one in 2012. The rules in force in 2026 are still the Court’s own.",
+   "k": "Did the Court cross the line?",
+   "h": "Parliament’s silence",
+   "t": "The Law Commission proposed a law in its 196th and 241st reports. None has been made.",
    "s": [
     [
-     "Law Commission 241st report",
-     "https://www.advocatekhoj.com/library/lawreports/passiveeuthanasia/16.php"
-    ],
-    [
-     "Verfassungsblog, 28 Mar 2026",
-     "https://verfassungsblog.de/harish-rana-v-union-of-india/"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Slow use on the ground",
-   "t": "The first living will under the new rules was registered in Goa in June 2024, by a High Court judge, M.S. Sonak. Karnataka set up its process for medical boards after that, in early 2025.",
-   "s": [
-    [
-     "Outlook on living wills",
-     "https://www.outlookindia.com/national/the-fight-for-the-right-to-die"
-    ]
-   ]
-  },
-  {
-   "k": "report",
-   "h": "Criticism",
-   "t": "One scholar says the Court’s guidelines “function as de facto legislation” and calls for more openness about it.",
-   "s": [
-    [
-     "Verfassungsblog, 28 Mar 2026",
-     "https://verfassungsblog.de/harish-rana-v-union-of-india/"
+     "Harish Rana judgment, 11 March 2026",
+     "https://api.sci.gov.in/supremecourt/2025/60980/60980_2025_7_1501_69246_Judgement_11-Mar-2026.pdf"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "A law on end-of-life care",
-   "t": "Parliament turns the 2018, 2023 and 2026 rules into an Act, starting from the 241st report’s draft Bill.",
+   "h": "An end-of-life care law",
+   "t": "The Court has urged the Centre to pass one. Start from the 241st report.",
    "s": [
     [
-     "Law Commission 241st report",
-     "https://www.advocatekhoj.com/library/lawreports/passiveeuthanasia/16.php"
-    ],
-    [
-     "The Week, 11 Mar 2026",
-     "https://www.theweek.in/news/india/2026/03/11/euthanasia-laws-sc-implements-guidelines-calls-for-legislation.html"
+     "Harish Rana judgment, 11 March 2026",
+     "https://api.sci.gov.in/supremecourt/2025/60980/60980_2025_7_1501_69246_Judgement_11-Mar-2026.pdf"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Ready panels of doctors",
-   "t": "Every district medical officer keeps a list for the second medical board, as ordered in 2026.",
+   "h": "Guard against pressure of money",
+   "t": "Cover palliative care, since the Court fears that “financial distress” may drive such choices.",
    "s": [
     [
-     "The Week, 11 Mar 2026",
-     "https://www.theweek.in/news/india/2026/03/11/euthanasia-laws-sc-implements-guidelines-calls-for-legislation.html"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Digital living wills",
-   "t": "Store them with the health ID (ABHA), so that any hospital can find them (our suggestion).",
-   "s": [
-    [
-     "Outlook on living wills",
-     "https://www.outlookindia.com/national/the-fight-for-the-right-to-die"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Palliative care with it",
-   "t": "Fund affordable palliative care, so that no family chooses this because of cost (Law Commission).",
-   "s": [
-    [
-     "Law Commission 241st report",
-     "https://www.advocatekhoj.com/library/lawreports/passiveeuthanasia/16.php"
+     "Harish Rana judgment, 11 March 2026",
+     "https://api.sci.gov.in/supremecourt/2025/60980/60980_2025_7_1501_69246_Judgement_11-Mar-2026.pdf"
     ]
    ]
   }
  ],
  "cse-mains-2026-gs2-13": [
   {
-   "k": "committee",
-   "h": "Sarkaria Commission, 1988",
-   "t": "Asked for a permanent Inter-State Council under Article 263. It was set up in 1990, but the full Council last met in July 2016, after a gap of nearly ten years.",
+   "k": "How diversity was given a place",
+   "h": "Special provisions",
+   "t": "Articles 371A to 371J make different arrangements for different States, such as Nagaland and Mizoram.",
    "s": [
     [
-     "Vision IAS, 30 Oct 2026",
-     "https://visionias.in/current-affairs/monthly-magazine/2026-10-30/polity-and-governance/inter-state-council-amendment-order-2026"
+     "Article 370 judgment, 2023",
+     "https://api.sci.gov.in/supremecourt/2019/29796/29796_2019_1_1501_49019_Judgement_11-Dec-2023.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Article 370 judgment, December 2023",
-   "t": "“In asymmetric federalism, one state may enjoy a greater degree of autonomy than another.” The difference is in degree and not in kind, so special status does not mean separate sovereignty.",
+   "k": "How diversity was given a place",
+   "h": "Asymmetric federalism in the Court’s words",
+   "t": "“Differential rights to certain federal sub-units” is a part of the Indian federal scheme, as argued and accepted in the 2023 case.",
    "s": [
     [
-     "Supreme Court Observer, Article 370",
-     "https://www.scobserver.in/reports/abrogation-of-article-370-judgement-summary/"
+     "Article 370 judgment, 2023",
+     "https://api.sci.gov.in/supremecourt/2019/29796/29796_2019_1_1501_49019_Judgement_11-Dec-2023.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Asymmetric provisions to quote",
-   "t": "Article 371A (Nagaland) and 371G (Mizoram): Parliament’s laws on custom and land need the Assembly’s consent. 371D and 371E (Andhra Pradesh and Telangana): fair access to jobs. 371J (Kalyana-Karnataka). Sixth Schedule: tribal councils.",
+   "k": "How diversity was given a place",
+   "h": "Flexible by design",
+   "t": "Ambedkar said the Constitution can be “both unitary as well as federal according to the requirements of time and circumstances”.",
    "s": [
     [
-     "Insights IAS, 17 Sept 2026",
-     "https://www.insightsonindia.com/2026/09/17/article-371-asymmetric-federalism/"
+     "Constituent Assembly, 4 November 1948",
+     "https://www.constitutionofindia.net/debates/04-nov-1948/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Newest example: Ladakh, 2026",
-   "t": "The Centre and Ladakh’s groups agreed in principle on a new Article 371K, with an elected council holding powers over land, culture and resources. It is still a proposal.",
+   "k": "Where it fell short",
+   "h": "Jammu and Kashmir",
+   "t": "The Court held that Article 370 was a feature of asymmetric federalism, not of sovereignty, and upheld its removal.",
    "s": [
     [
-     "Insights IAS, 17 Sept 2026",
-     "https://www.insightsonindia.com/2026/09/17/article-371-asymmetric-federalism/"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Success: linguistic States",
-   "t": "Potti Sriramulu’s fast in 1952 led to Andhra State in 1953 and the States Reorganisation Act in 1956. Language was given space inside the Union.",
-   "s": [
-    [
-     "The Better India, movements that won rights",
-     "https://thebetterindia.com/information/peaceful-protests-that-won-india-landmark-rights-sonam-wangchuk-12181058"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Success and strain: Mizoram and Manipur",
-   "t": "The 53rd Amendment (1986) settled Mizoram through Article 371G. But Manipur’s Hill Areas Committee under Article 371C is often cited as autonomy that became weak in practice.",
-   "s": [
-    [
-     "Insights IAS, 17 Sept 2026",
-     "https://www.insightsonindia.com/2026/09/17/article-371-asymmetric-federalism/"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "River disputes take decades",
-   "t": "The Ravi-Beas tribunal of 1986 gave its report in 1987, and it is still not notified. The second Krishna tribunal (2004) reported in 2010 and is held up by a court stay.",
-   "s": [
-    [
-     "Bharat Notes, tribunal status",
-     "https://bharatnotes.com/subjects/polity/constitutional-polity/inter-state-water-disputes/"
+     "Article 370 judgment, 2023",
+     "https://api.sci.gov.in/supremecourt/2019/29796/29796_2019_1_1501_49019_Judgement_11-Dec-2023.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Court cases between governments",
-   "t": "About 26 suits under Article 131 were pending in 2023, against about 15 heard since 1950. The Assam-Nagaland-Arunachal boundary suits have been pending since 1998.",
+   "k": "How disputes are settled today",
+   "h": "Zonal Councils",
+   "t": "63 meetings in 2014 to 2025 against 25 in 2004 to 2014. Of 1,580 issues discussed, 1,287 were settled.",
    "s": [
     [
-     "CPR paper on Article 131",
+     "Home Minister at the Eastern Zonal Council, July 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2143826&reg=3&lang=1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "How disputes are settled today",
+   "h": "River tribunals are slow",
+   "t": "The second Krishna tribunal had still not decided the Telangana and Andhra Pradesh issue in December 2025.",
+   "s": [
+    [
+     "Jal Shakti Ministry, 1 December 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2197169&reg=6&lang=1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "How disputes are settled today",
+   "h": "Court suits are slower",
+   "t": "Assam’s boundary suits with Nagaland and Arunachal Pradesh have been pending since 1998.",
+   "s": [
+    [
+     "Study of Article 131 suits, CPR",
      "https://cprindia.org/adjudication-of-federal-disputes_raeesa-vakil_cf-sci-wp-2023-6"
     ]
-   ]
-  },
-  {
-   "k": "report",
-   "h": "What the 2019 water disputes Bill offered",
-   "t": "One permanent tribunal, a committee to settle disputes first, and a decision within three years. It lapsed in 2024 and has not been brought back.",
-   "s": [
-    [
-     "Bharat Notes, tribunal status",
-     "https://bharatnotes.com/subjects/polity/constitutional-polity/inter-state-water-disputes/"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Fixed meetings of the Council",
-   "t": "Amend the 1990 Order so that the Inter-State Council meets every year, with a published action report (our suggestion).",
-   "s": [
-    [
-     "Vision IAS, 30 Oct 2026",
-     "https://visionias.in/current-affairs/monthly-magazine/2026-10-30/polity-and-governance/inter-state-council-amendment-order-2026"
-    ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
    "h": "One permanent water tribunal",
-   "t": "Bring back the 2019 Bill: settlement first, a decision in three years, and automatic notification.",
+   "t": "Bring back the single tribunal Bill, with fixed time limits.",
    "s": [
     [
-     "Bharat Notes, tribunal status",
-     "https://bharatnotes.com/subjects/polity/constitutional-polity/inter-state-water-disputes/"
+     "Single tribunal Bill, Jal Shakti Ministry",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1542169&reg=48&lang=2"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "A separate track for Article 131",
-   "t": "A dedicated bench for Centre-State suits, to decide on legal rights and not supervise talks for years.",
+   "h": "A bench for Article 131",
+   "t": "A dedicated Supreme Court bench for suits between governments.",
    "s": [
     [
-     "CPR paper on Article 131",
+     "Study of Article 131 suits, CPR",
      "https://cprindia.org/adjudication-of-federal-disputes_raeesa-vakil_cf-sci-wp-2023-6"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Real powers for autonomous councils",
-   "t": "Consent of the council before laws on land and custom apply, as planned for Ladakh.",
+   "h": "Give the Inter-State Council a calendar",
+   "t": "Meet once a year and publish what was agreed, as Zonal Councils now do.",
    "s": [
     [
-     "Insights IAS, 17 Sept 2026",
-     "https://www.insightsonindia.com/2026/09/17/article-371-asymmetric-federalism/"
+     "Home Minister at the Eastern Zonal Council, July 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2143826&reg=3&lang=1"
     ]
    ]
   }
  ],
  "cse-mains-2026-gs2-14": [
   {
-   "k": "judgement",
-   "h": "Ram Jawaya Kapur v. State of Punjab, 1955",
-   "t": "India separates functions, not powers in a strict sense. The Cabinet is “a hyphen which joins, a buckle which fastens” the legislature to the executive.",
+   "k": "The choice made in 1948",
+   "h": "K.T. Shah’s amendment, 10 December 1948",
+   "t": "He wanted “complete separation of powers” written into the Constitution. The Assembly did not accept it.",
    "s": [
     [
-     "Law and Other Things on Ram Jawaya Kapur",
-     "https://lawandotherthings.com/?p=4255"
+     "Constituent Assembly, 10 December 1948",
+     "https://www.constitutionofindia.net/debates/10-dec-1948/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Minerva Mills v. Union of India, 1980",
-   "t": "“Under our Constitution there is no rigid separation of powers but there is a broad demarcation.”",
+   "k": "The choice made in 1948",
+   "h": "Ambedkar’s reason, 4 November 1948",
+   "t": "The American system gives “more stability but less responsibility”. India chose more responsibility.",
+   "s": [
+    [
+     "Constituent Assembly, 4 November 1948",
+     "https://www.constitutionofindia.net/debates/04-nov-1948/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "The choice made in 1948",
+   "h": "The basic difference",
+   "t": "US Secretaries cannot sit in Congress. In India only members of Parliament can be Ministers.",
+   "s": [
+    [
+     "Constituent Assembly, 4 November 1948",
+     "https://www.constitutionofindia.net/debates/04-nov-1948/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "The choice made in 1948",
+   "h": "Minerva Mills, 1980",
+   "t": "“There is no rigid separation of powers but there is a broad demarcation.”",
    "s": [
     [
      "Minerva Mills judgment, 1980",
      "https://api.sci.gov.in/jonew/judis/4488.pdf"
     ]
-   ],
-   "top": 1
+   ]
   },
   {
-   "k": "judgement",
-   "h": "US limit: Learning Resources v. Trump, 20 February 2026",
-   "t": "The US Supreme Court held 6 to 3 that an emergency law does not let the President impose tariffs. Even a strong President needs power given by Congress.",
+   "k": "Prime Minister and President",
+   "h": "Making laws",
+   "t": "A Prime Minister with a majority usually gets Bills passed. A President cannot make Congress pass one (our comparison).",
    "s": [
     [
-     "Learning Resources v. Trump",
-     "https://en.wikipedia.org/wiki/Learning_Resources,_Inc._v._Trump"
+     "Constituent Assembly, 4 November 1948",
+     "https://www.constitutionofindia.net/debates/04-nov-1948/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "US limit: a veto overridden, December 2026",
-   "t": "President Trump vetoed the second Epstein files Bill on 16 December. Congress overrode it the next day, by 415 to 5 and 98 to 1. An Indian Prime Minister with a majority rarely faces this.",
+   "k": "Prime Minister and President",
+   "h": "Staying in office",
+   "t": "The Prime Minister answers daily through questions and motions, and falls with one lost vote. The President has a fixed term.",
+   "s": [
+    [
+     "Constituent Assembly, 4 November 1948",
+     "https://www.constitutionofindia.net/debates/04-nov-1948/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Prime Minister and President",
+   "h": "Veto",
+   "t": "The US President can veto, but Congress overrode one by 415 to 5 and 98 to 1 in December 2026.",
    "s": [
     [
      "US Senate, list of vetoes",
      "https://www.senate.gov/legislative/vetoes/TrumpDJ2.htm"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "US President: ruling by order",
-   "t": "293 executive orders in the second term by 20 November 2026. This shows strong power over the executive, but such orders can be struck down by courts or reversed by the next President.",
+   "k": "Prime Minister and President",
+   "h": "Dismissing Ministers",
+   "t": "Both can drop their Ministers, but a Prime Minister must keep the party or coalition with him (our point).",
    "s": [
     [
-     "Kadoa, executive order count",
-     "https://www.kadoa.com/potus/insights/executive-orders"
+     "Constituent Assembly, 4 November 1948",
+     "https://www.constitutionofindia.net/debates/04-nov-1948/"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "India: Parliament’s check is weak in practice",
-   "t": "Monsoon Session 2026: the Lok Sabha worked for 15% of its scheduled time, and Question Hour for 1%. Nine of eleven Bills passed with no MP speaking except the Minister.",
+   "k": "Is the Indian check strong in practice?",
+   "h": "Monsoon Session, 2026",
+   "t": "The Lok Sabha worked 15% of its scheduled time, and Question Hour only 1%.",
    "s": [
     [
      "PRS, Monsoon Session 2026",
@@ -2624,50 +2482,13 @@
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Laws made quickly",
-   "t": "74% of the Bills passed by the 18th Lok Sabha were introduced and passed in the same session, against 35% in the 15th. About 23% of Bills went to committees.",
-   "s": [
-    [
-     "Business Today, 30 Dec 2026",
-     "https://www.businesstoday.in/india/story/seven-days-13-bills-124-productivity-what-one-of-parliaments-shortest-sessions-reveals-576499-2026-12-30"
-    ]
-   ]
-  },
-  {
-   "k": "report",
-   "h": "Prime Minister and President compared",
-   "t": "The PM leads the House majority, so laws and budget usually pass, but the House can remove the PM at any time. The US President has a fixed term, but cannot make Congress pass a law or a budget, and needs the Senate for key appointments.",
-   "s": [
-    [
-     "Minerva Mills judgment, 1980",
-     "https://api.sci.gov.in/jonew/judis/4488.pdf"
-    ],
-    [
-     "Learning Resources v. Trump",
-     "https://en.wikipedia.org/wiki/Learning_Resources,_Inc._v._Trump"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "Articles to quote",
-   "t": "Article 50 (judiciary separate from executive), 74 and 75 (Cabinet, responsible to the Lok Sabha), 123 (ordinances), 122 and 212 (courts do not inquire into House proceedings).",
-   "s": [
-    [
-     "Minerva Mills judgment, 1980",
-     "https://api.sci.gov.in/jonew/judis/4488.pdf"
-    ]
-   ]
-  },
-  {
    "k": "way",
-   "h": "Send Bills to committees",
-   "t": "A rule that every Bill goes to a committee unless the House votes to skip it, with reasons.",
+   "h": "Save Question Hour",
+   "t": "Make up lost time the same day. It is the “daily assessment” that Ambedkar relied on.",
    "s": [
     [
-     "Business Today, 30 Dec 2026",
-     "https://www.businesstoday.in/india/story/seven-days-13-bills-124-productivity-what-one-of-parliaments-shortest-sessions-reveals-576499-2026-12-30"
+     "Constituent Assembly, 4 November 1948",
+     "https://www.constitutionofindia.net/debates/04-nov-1948/"
     ],
     [
      "PRS, Monsoon Session 2026",
@@ -2677,23 +2498,12 @@
   },
   {
    "k": "way",
-   "h": "Protect Question Hour",
-   "t": "Make up lost Question Hour the same day, and give the Opposition fixed days to set the agenda.",
+   "h": "Bills through committees",
+   "t": "Send every major Bill to a committee unless the House records why not.",
    "s": [
     [
      "PRS, Monsoon Session 2026",
      "https://prsindia.org/parliamenttrack/vital-stats/functioning-of-parliament-during-monsoon-session-2026"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Borrow confirmation hearings",
-   "t": "Let Parliamentary committees question nominees to key posts before appointment, as the US Senate does (our suggestion).",
-   "s": [
-    [
-     "Learning Resources v. Trump",
-     "https://en.wikipedia.org/wiki/Learning_Resources,_Inc._v._Trump"
     ]
    ]
   }
