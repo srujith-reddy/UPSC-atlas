@@ -122,126 +122,109 @@
  ],
  "cse-mains-2011-gs1-02b": [
   {
-   "k": "data",
+   "k": "Three organisations",
    "h": "Women’s Indian Association, 1917",
-   "t": "Founded at Adyar, Madras, by Margaret Cousins with Annie Besant and others. It worked for votes, education and social reform.",
+   "t": "Annie Besant, Margaret Cousins and Dorothy Jinarajadasa. It led the demand for the vote.",
    "s": [
     [
-     "Wikipedia on women’s suffrage in India",
-     "https://en.wikipedia.org/wiki/Women%27s_suffrage_in_India"
-    ],
-    [
-     "INFLIBNET on the women’s movement",
+     "INFLIBNET chapter on the women’s movement",
      "https://ebooks.inflibnet.ac.in/soc14/chapter/womens-movement-in-india/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Three organisations",
    "h": "National Council of Women in India, 1925",
-   "t": "Led by Lady Meherbai Tata. Its members were mostly elite, it stayed close to the British and worked by petitions.",
+   "t": "Mehribai Tata and others. A body of rich women in social work (standard text).",
    "s": [
     [
-     "Wikipedia on women’s suffrage in India",
-     "https://en.wikipedia.org/wiki/Women%27s_suffrage_in_India"
+     "INFLIBNET chapter on the women’s movement",
+     "https://ebooks.inflibnet.ac.in/soc14/chapter/womens-movement-in-india/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Three organisations",
    "h": "All India Women’s Conference, 1927",
-   "t": "Began in Poona with girls’ education and then took up laws on marriage and inheritance.",
+   "t": "Began with girls’ education, then took up law reform.",
    "s": [
     [
-     "Wikipedia on women’s suffrage in India",
-     "https://en.wikipedia.org/wiki/Women%27s_suffrage_in_India"
-    ],
-    [
-     "INFLIBNET on the women’s movement",
+     "INFLIBNET chapter on the women’s movement",
      "https://ebooks.inflibnet.ac.in/soc14/chapter/womens-movement-in-india/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Influence on politics: votes",
-   "t": "In December 1917 Sarojini Naidu led 14 women to Montagu to ask for the vote.",
+   "k": "Influence",
+   "h": "Vote",
+   "t": "Travancore in 1920, Madras and Bombay in 1921, and Bengal in 1926 for women with property.",
    "s": [
     [
-     "Wikipedia on women’s suffrage in India",
-     "https://en.wikipedia.org/wiki/Women%27s_suffrage_in_India"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Influence on society: Sarda Act, 1929",
-   "t": "AIWC’s campaign helped to raise the legal age of marriage. It also asked for reform of Hindu personal law.",
-   "s": [
-    [
-     "INFLIBNET on the women’s movement",
+     "INFLIBNET chapter on the women’s movement",
      "https://ebooks.inflibnet.ac.in/soc14/chapter/womens-movement-in-india/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Result by 1935",
-   "t": "About 60 lakh women could vote, only about 2.5% of Indian women. Property, literacy or a husband’s status decided it.",
+   "k": "Influence",
+   "h": "Child marriage",
+   "t": "AIWC’s campaign helped to pass the Sarda Act of 1929.",
    "s": [
     [
-     "Wikipedia on women’s suffrage in India",
-     "https://en.wikipedia.org/wiki/Women%27s_suffrage_in_India"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Result in 1937",
-   "t": "10 women won general seats and 41 won reserved seats.",
-   "s": [
-    [
-     "Wikipedia on women’s suffrage in India",
-     "https://en.wikipedia.org/wiki/Women%27s_suffrage_in_India"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Politics came first: seats",
-   "t": "Women’s groups had first seen reserved seats as useful. Under nationalist pressure they gave up any special treatment.",
-   "s": [
-    [
-     "Wikipedia on women’s suffrage in India",
-     "https://en.wikipedia.org/wiki/Women%27s_suffrage_in_India"
+     "INFLIBNET chapter on the women’s movement",
+     "https://ebooks.inflibnet.ac.in/soc14/chapter/womens-movement-in-india/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Politics came first: boycott",
-   "t": "WIA and AIWC refused to meet the Simon Commission, in line with the national movement.",
+   "k": "Influence",
+   "h": "Later law",
+   "t": "Its work on divorce and inheritance led towards the Hindu Code Bills of the 1950s.",
    "s": [
     [
-     "Wikipedia on women’s suffrage in India",
-     "https://en.wikipedia.org/wiki/Women%27s_suffrage_in_India"
+     "INFLIBNET chapter on the women’s movement",
+     "https://ebooks.inflibnet.ac.in/soc14/chapter/womens-movement-in-india/"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Other limits",
-   "t": "Leaders were mostly upper caste and middle class. So the work of poor, Dalit and village women got little attention.",
+   "k": "Limits from politics",
+   "h": "Nation first",
+   "t": "The first phase stayed mostly under the national movement.",
    "s": [
     [
-     "INFLIBNET on the women’s movement",
+     "INFLIBNET chapter on the women’s movement",
      "https://ebooks.inflibnet.ac.in/soc14/chapter/womens-movement-in-india/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Limits from politics",
+   "h": "Few voices",
+   "t": "Upper-caste, upper-class women led. They spoke for all Indian women.",
+   "s": [
+    [
+     "INFLIBNET chapter on the women’s movement",
+     "https://ebooks.inflibnet.ac.in/soc14/chapter/womens-movement-in-india/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Limits from politics",
+   "h": "But politics also helped",
+   "t": "Mass movements brought women out of home, which reform clubs could not do (our reading).",
+   "s": [
+    [
+     "NCERT Class 10, India and the Contemporary World II",
+     "https://ncert.nic.in/textbook.php?jess3=0-5"
     ]
    ]
   }
@@ -5129,296 +5112,252 @@
  ],
  "cse-mains-2011-gs1-02a": [
   {
-   "k": "case",
-   "h": "18 February: strike begins",
-   "t": "Sailors of HMIS Talwar in Bombay stopped work over racist abuse by Commander King, bad food and poor conditions.",
+   "k": "Events in order",
+   "h": "18 February 1946",
+   "t": "Ratings of HMIS Talwar in Bombay struck work over bad food and racist insults.",
    "s": [
     [
-     "Drishti IAS: Naval mutiny of 1946",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/royal-indian-navy-mutiny-of-1946"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Spread",
-   "t": "It reached Karachi, Calcutta, Visakhapatnam and Jamnagar, with about 78 ships and nearly 20,000 sailors.",
-   "s": [
-    [
-     "Drishti IAS: Naval mutiny of 1946",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/royal-indian-navy-mutiny-of-1946"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Flags and a committee",
-   "t": "A Naval Strike Committee was formed, British flags came down, and Congress and League flags went up.",
-   "s": [
-    [
-     "Drishti IAS: Naval mutiny of 1946",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/royal-indian-navy-mutiny-of-1946"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "22 February: the city joins",
-   "t": "Bombay’s workers went on strike, and barricades came up.",
-   "s": [
-    [
-     "Drishti IAS: Story of the naval mutiny",
-     "https://www.drishtiias.com/blog/the-story-of-the-1946-indian-naval-mutiny"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Surrender",
-   "t": "The sailors gave up after Sardar Patel and Jinnah advised it. (standard text)",
-   "s": [
-    [
-     "Drishti IAS: Naval mutiny of 1946",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/royal-indian-navy-mutiny-of-1946"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "The price they paid",
-   "t": "Over 200 people were killed by one account and at least 400 by another. 476 sailors were dismissed.",
-   "s": [
-    [
-     "Drishti IAS: Story of the naval mutiny",
-     "https://www.drishtiias.com/blog/the-story-of-the-1946-indian-naval-mutiny"
+     "PIB on the Naval Uprising, 2022",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1808301"
     ],
     [
-     "Drishti IAS: Naval mutiny of 1946",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/royal-indian-navy-mutiny-of-1946"
+     "Azadi Ka Amrit Mahotsav on the naval mutiny",
+     "https://cmsadmin.amritmahotsav.nic.in/freedom-movement-detail.htm?16/royal-indian-navy-mutiny-1946"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Unsung heroes, yes",
-   "t": "After independence, neither the Indian nor the Pakistani navy took them back.",
+   "k": "Events in order",
+   "h": "Spread",
+   "t": "Over 20,000 sailors on 78 ships and shore bases, from Karachi to Calcutta.",
    "s": [
     [
-     "Drishti IAS: Story of the naval mutiny",
-     "https://www.drishtiias.com/blog/the-story-of-the-1946-indian-naval-mutiny"
+     "PIB on the Naval Uprising, 2022",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1808301"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Significance",
-   "t": "It showed that the armed forces could no longer hold India for Britain.",
+   "k": "Events in order",
+   "h": "Three flags",
+   "t": "Congress, League and Red flags were raised together (standard text).",
    "s": [
     [
-     "Drishti IAS: Naval mutiny of 1946",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/royal-indian-navy-mutiny-of-1946"
+     "Azadi Ka Amrit Mahotsav on the naval mutiny",
+     "https://cmsadmin.amritmahotsav.nic.in/freedom-movement-detail.htm?16/royal-indian-navy-mutiny-1946"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Events in order",
+   "h": "City joins",
+   "t": "Workers struck in Bombay, and many civilians were killed (standard text).",
+   "s": [
+    [
+     "Azadi Ka Amrit Mahotsav on the naval mutiny",
+     "https://cmsadmin.amritmahotsav.nic.in/freedom-movement-detail.htm?16/royal-indian-navy-mutiny-1946"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Events in order",
+   "h": "23 February",
+   "t": "They surrendered on the advice of Patel and Jinnah (standard text).",
+   "s": [
+    [
+     "Azadi Ka Amrit Mahotsav on the naval mutiny",
+     "https://cmsadmin.amritmahotsav.nic.in/freedom-movement-detail.htm?16/royal-indian-navy-mutiny-1946"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Significance",
+   "h": "Force no longer safe",
+   "t": "The British could not count on Indian soldiers any more (our reading).",
+   "s": [
+    [
+     "Azadi Ka Amrit Mahotsav on the naval mutiny",
+     "https://cmsadmin.amritmahotsav.nic.in/freedom-movement-detail.htm?16/royal-indian-navy-mutiny-1946"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Significance",
+   "h": "Not the only cause",
+   "t": "The Cabinet Mission was announced on 19 February, a day after it began (standard text).",
+   "s": [
+    [
+     "NCERT Class 12, Themes in Indian History, Part III",
+     "https://ncert.nic.in/textbook.php?lehs3=0-4"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Were they unsung heroes?",
+   "h": "Yes",
+   "t": "They lost jobs and pension. Many got no place in the new navies (standard text).",
+   "s": [
+    [
+     "Azadi Ka Amrit Mahotsav on the naval mutiny",
+     "https://cmsadmin.amritmahotsav.nic.in/freedom-movement-detail.htm?16/royal-indian-navy-mutiny-1946"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Were they unsung heroes?",
+   "h": "Now honoured",
+   "t": "The Navy has a memorial at Cooperage, Mumbai, and marks the event.",
+   "s": [
+    [
+     "PIB on the Naval Uprising, 2022",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1808301"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Were they unsung heroes?",
+   "h": "Words to quote",
+   "t": "“Our strike has been a historic event in the life of our nation”: strike committee’s last message (standard text).",
+   "s": [
+    [
+     "Azadi Ka Amrit Mahotsav on the naval mutiny",
+     "https://cmsadmin.amritmahotsav.nic.in/freedom-movement-detail.htm?16/royal-indian-navy-mutiny-1946"
     ]
    ]
   }
  ],
  "cse-mains-2011-gs1-06a": [
   {
-   "k": "case",
-   "h": "The act",
-   "t": "On 8 December 1930, Benoy Basu, Badal Gupta and Dinesh Gupta entered Writers’ Building in Calcutta and shot N.S. Simpson, head of prisons.",
+   "k": "Facts",
+   "h": "Who",
+   "t": "Benoy Basu, Badal Gupta and Dinesh Gupta of the Bengal Volunteers.",
    "s": [
     [
-     "Wikipedia: Badal Gupta",
-     "https://en.wikipedia.org/wiki/Badal_Gupta"
+     "Azadi Ka Amrit Mahotsav on Benoy, Badal and Dinesh",
+     "https://amritmahotsav.nic.in/unsung-heroes-detail.htm?11063"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Why Simpson",
-   "t": "Simpson was hated for cruelty to political prisoners.",
+   "k": "Facts",
+   "h": "Deed",
+   "t": "On 8 December 1930 they entered Writers’ Building, Calcutta, and shot N.S. Simpson, head of prisons (standard text).",
    "s": [
     [
-     "Wikipedia: Badal Gupta",
-     "https://en.wikipedia.org/wiki/Badal_Gupta"
+     "Azadi Ka Amrit Mahotsav on Benoy, Badal and Dinesh",
+     "https://amritmahotsav.nic.in/unsung-heroes-detail.htm?11063"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "What became of them",
-   "t": "Badal took poison and died at once. Benoy died of gunshot wounds, and Dinesh was hanged in 1931. (last part is standard text)",
+   "k": "Facts",
+   "h": "End",
+   "t": "Badal took poison, Benoy died of wounds, and Dinesh was hanged in 1931 (standard text).",
    "s": [
     [
-     "Wikipedia: Badal Gupta",
-     "https://en.wikipedia.org/wiki/Badal_Gupta"
+     "Azadi Ka Amrit Mahotsav on Benoy, Badal and Dinesh",
+     "https://amritmahotsav.nic.in/unsung-heroes-detail.htm?11063"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Bengal Volunteers",
-   "t": "They belonged to this group, first set up by Subhas Bose for the Congress session of 1928. (second half is standard text)",
+   "k": "Facts",
+   "h": "Memory",
+   "t": "Dalhousie Square is now B.B.D. Bagh (standard text).",
    "s": [
     [
-     "Wikipedia: Badal Gupta",
-     "https://en.wikipedia.org/wiki/Badal_Gupta"
+     "Azadi Ka Amrit Mahotsav on Benoy, Badal and Dinesh",
+     "https://amritmahotsav.nic.in/unsung-heroes-detail.htm?11063"
     ]
    ]
-  },
-  {
-   "k": "case",
-   "h": "Memory",
-   "t": "Dalhousie Square in Kolkata is now B.B.D. Bagh.",
-   "s": [
-    [
-     "Wikipedia: Badal Gupta",
-     "https://en.wikipedia.org/wiki/Badal_Gupta"
-    ]
-   ],
-   "top": 1
   }
  ],
  "cse-mains-2011-gs1-06b": [
   {
-   "k": "case",
-   "h": "Founded in March 1926",
-   "t": "Bhagat Singh started it in Lahore, as the open face of the revolutionaries.",
+   "k": "Facts",
+   "h": "Start",
+   "t": "Founded in 1926 at Lahore by Bhagat Singh and friends (standard text).",
    "s": [
     [
-     "Wikipedia: Naujawan Bharat Sabha",
-     "https://en.wikipedia.org/wiki/Naujawan_Bharat_Sabha"
+     "The Wire on 100 years of the Naujawan Bharat Sabha",
+     "https://m.thewire.in/article/politics/100-years-after-naujawan-bharat-sabha-bhagat-singhs-words-meet-a-new-youth-movement"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
+   "k": "Facts",
    "h": "Aim",
-   "t": "To bring young workers and peasants together and spread socialist ideas.",
+   "t": "To wake up young people, peasants and workers for freedom and socialism (standard text).",
    "s": [
     [
-     "Wikipedia: Naujawan Bharat Sabha",
-     "https://en.wikipedia.org/wiki/Naujawan_Bharat_Sabha"
+     "The Wire on 100 years of the Naujawan Bharat Sabha",
+     "https://m.thewire.in/article/politics/100-years-after-naujawan-bharat-sabha-bhagat-singhs-words-meet-a-new-youth-movement"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Across religions",
-   "t": "Hindus, Muslims and Sikhs were members.",
+   "k": "Facts",
+   "h": "Stand on religion",
+   "t": "Members had to put the nation above their own community (standard text).",
    "s": [
     [
-     "Wikipedia: Naujawan Bharat Sabha",
-     "https://en.wikipedia.org/wiki/Naujawan_Bharat_Sabha"
+     "The Wire on 100 years of the Naujawan Bharat Sabha",
+     "https://m.thewire.in/article/politics/100-years-after-naujawan-bharat-sabha-bhagat-singhs-words-meet-a-new-youth-movement"
     ]
    ],
    "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Work",
-   "t": "Lectures and meetings, and the protest against the Simon Commission in Lahore.",
-   "s": [
-    [
-     "Wikipedia: Naujawan Bharat Sabha",
-     "https://en.wikipedia.org/wiki/Naujawan_Bharat_Sabha"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "A woman member",
-   "t": "Durga Bhabhi helped Bhagat Singh escape from Lahore in 1928.",
-   "s": [
-    [
-     "Drishti IAS: Women heroes of the freedom struggle",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/women-heroes-of-india-s-freedom-struggle"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "End",
-   "t": "The government banned it in 1929, and again with other left groups in 1934.",
-   "s": [
-    [
-     "Wikipedia: Naujawan Bharat Sabha",
-     "https://en.wikipedia.org/wiki/Naujawan_Bharat_Sabha"
-    ]
-   ]
   }
  ],
  "cse-mains-2011-gs1-06c": [
   {
-   "k": "case",
-   "h": "Origin, 1921–22",
-   "t": "Some Sikhs left the non-violent Akali movement after the killings at Nankana Sahib and Tarn Taran.",
+   "k": "Facts",
+   "h": "Who",
+   "t": "A militant group that left the peaceful Akali movement in the early 1920s, led by Kishan Singh Gargaj.",
    "s": [
     [
-     "Wikipedia: Babbar Akali movement",
-     "https://en.wikipedia.org/wiki/Babbar_Akali_movement"
+     "Punjabi University, entry on Kishan Singh Gargajj",
+     "https://eos.learnpunjabi.org/KISHAN%20SINGH%20GARGAJJ%20(1886-1926).html"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Leader and area",
-   "t": "Kishan Singh Gargaj led it in the Doaba area, in Jalandhar and Hoshiarpur.",
+   "k": "Facts",
+   "h": "Where and how",
+   "t": "Active in the Doaba of Punjab. It attacked police informers and ran the paper Babbar Akali Doaba (standard text).",
    "s": [
     [
-     "Wikipedia: Babbar Akali movement",
-     "https://en.wikipedia.org/wiki/Babbar_Akali_movement"
+     "Punjabi University, entry on Kishan Singh Gargajj",
+     "https://eos.learnpunjabi.org/KISHAN%20SINGH%20GARGAJJ%20(1886-1926).html"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Method",
-   "t": "They attacked informers and officials, and printed a paper called Babbar Akali Doaba.",
-   "s": [
-    [
-     "Wikipedia: Babbar Akali movement",
-     "https://en.wikipedia.org/wiki/Babbar_Akali_movement"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
+   "k": "Facts",
    "h": "End",
-   "t": "It was crushed by 1924, and six leaders were hanged on 27 February 1926.",
+   "t": "Banned in 1923. Six leaders were hanged in February 1926 (standard text).",
    "s": [
     [
-     "Wikipedia: Babbar Akali movement",
-     "https://en.wikipedia.org/wiki/Babbar_Akali_movement"
+     "Punjabi University, entry on Kishan Singh Gargajj",
+     "https://eos.learnpunjabi.org/KISHAN%20SINGH%20GARGAJJ%20(1886-1926).html"
     ]
    ],
    "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Place in history",
-   "t": "It linked Sikh reform with armed nationalism and inspired younger Punjab revolutionaries. (last part is standard text)",
-   "s": [
-    [
-     "Wikipedia: Babbar Akali movement",
-     "https://en.wikipedia.org/wiki/Babbar_Akali_movement"
-    ]
-   ]
   }
  ],
  "cse-mains-2011-gs1-05a": [
