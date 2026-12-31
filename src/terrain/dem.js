@@ -54,7 +54,10 @@ export async function loadDem(urls, z, y, signal) {
 
 // The same file on our own site three times over: a browser keeps requests without cookies on a connection of their own,
 // so when the first connection has died the second request does not wait on it.
-export const own = (url) => [url, [`${url}?again`, { credentials: 'omit' }], [`${url}?more`, { credentials: 'omit' }]]
+// While upscatlas.in is still served by Vercel, the pictures come from the copy of the site on Cloudflare, where requests are
+// free; the site's own file is asked for only when that one is slow or missing.
+const FAR = import.meta.env.PROD && import.meta.env.VITE_HOST !== 'cloudflare' ? 'https://upsc-atlas.upsc-atlas.workers.dev' : ''
+export const own = (url) => [...(FAR ? [[FAR + url, { credentials: 'omit' }]] : []), url, [`${url}?again`, { credentials: 'omit' }], [`${url}?more`, { credentials: 'omit' }]]
 
 export function build(px, z, y) {
   const P = S + 2, h = new Float32Array(P * P), half = new Int16Array(S * S)
