@@ -1,202 +1,149 @@
 {
  "cse-mains-2026-gs1-09": [
   {
-   "k": "committee",
-   "h": "Sudha Kaul Committee, 2011",
-   "t": "Asked for disability to be added as a prohibited ground of discrimination in Articles 15 and 16. Its draft Bill came before the Rights of Persons with Disabilities (RPwD) Act, 2016. The Articles still do not name disability.",
+   "k": "What disability means",
+   "h": "Medical model",
+   "t": "It treats disability as a person’s own problem, to be “treated or fixed”. The 1995 Act leaned this way.",
    "s": [
     [
-     "Committee report, 30 June 2011",
-     "https://disabilitystudiesnalsar-org.pages.dev/finalnewlawreport.php"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "committee",
-   "h": "Parliamentary Committee on Social Justice, 26th report, Dec 2026",
-   "t": "Wants a fresh nationwide count of persons with disabilities, and the disability ID (UDID) turned into a live national database. It also wants a review of the ₹15,000 limit on aids under ADIP.",
-   "s": [
-    [
-     "Deccan Herald, 28 Dec 2026",
-     "https://www.deccanherald.com/india/parliamentary-panel-flags-heavy-import-dependence-on-technological-aids-cites-gaps-in-disability-data-4270526"
-    ],
-    [
-     "Kashmir Vision, 29 Dec 2026",
-     "https://kashmirvision.in/2026/12/29/parl-panel-seeks-fresh-national-disability-database/"
-    ]
-   ]
-  },
-  {
-   "k": "committee",
-   "h": "Same committee, 13th report, Aug 2025",
-   "t": "Less than 40% of the 2024-25 revised allocation for SIPDA, the scheme that implements the Act, was spent. Only 74 of 325 planned district rehabilitation centres were working.",
-   "s": [
-    [
-     "OrissaPost, 21 Aug 2025",
-     "https://www.orissapost.com/parliament-panel-flags-poor-fund-use-reduced-targets-in-disability-schemes/"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "The count itself is disputed",
-   "t": "Census 2011: 2.68 crore persons with disabilities (2.21% of the population). NFHS-5 estimate: about 6.3 crore. People who are not counted are left out of budgets.",
-   "s": [
-    [
-     "PIB backgrounder",
-     "https://pib.gov.in/PressReleasePage.aspx?PRID=2197426"
-    ],
-    [
-     "Deccan Herald, 28 Dec 2026",
-     "https://www.deccanherald.com/india/parliamentary-panel-flags-heavy-import-dependence-on-technological-aids-cites-gaps-in-disability-data-4270526"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Exclusion in numbers (NSS 76th round, 2018)",
-   "t": "Literacy 52.2%. Secondary education or above 19.3% (age 15+). In the labour force 23.8% (age 15+). Only 28.8% had a disability certificate.",
-   "s": [
-    [
-     "PIB, NSS 76th round",
-     "https://pib.gov.in/PressReleasePage.aspx?PRID=1593253"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "World",
-   "t": "About 1.3 billion people, or 16% of the world, live with a significant disability.",
-   "s": [
-    [
-     "WHO fact sheet",
-     "https://www.who.int/News-Room/Fact-Sheets/Detail/Disability-and-Health"
-    ]
-   ]
-  },
-  {
-   "k": "judgement",
-   "h": "Rajive Raturi v. Union of India, 2024",
-   "t": "Struck down Rule 15(1) of the RPwD Rules because it made accessibility only a recommendation. The law needs a “minimum floor of accessibility” that cannot wait for “progressive realization”. In July 2026 the Court gave the Centre six more months to issue the binding norms.",
-   "s": [
-    [
-     "Supreme Court judgment, 8 Nov 2024",
+     "Rajive Raturi judgment, 2024",
      "https://api.sci.gov.in/supremecourt/2005/9321/9321_2005_1_1503_56986_Judgement_08-Nov-2024.pdf"
     ],
     [
-     "Disability Rights Through Courts, 2026",
-     "https://www.disabilityrightsindia.com/2026/08/supreme-court-directs-independent-state-commissioners-for-persons-with-disabilities.html"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "judgement",
-   "h": "Vikash Kumar v. UPSC, 2021",
-   "t": "“Failure to provide reasonable accommodation constitutes discrimination.” A candidate can get a scribe even with less than 40% (benchmark) disability.",
-   "s": [
-    [
-     "Supreme Court judgment, 11 Feb 2021",
+     "Vikash Kumar judgment, 2021",
      "https://api.sci.gov.in/supremecourt/2019/19177/19177_2019_36_1503_26115_Judgement_11-Feb-2021.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Pragya Prasun v. Union of India, 2025",
-   "t": "Digital access is part of Article 21. Acid attack survivors and blind persons could not finish online KYC because it asked them to blink or move the head. The Court gave 20 directions to fix this.",
+   "k": "What disability means",
+   "h": "Social model",
+   "t": "Barriers in buildings, systems and attitudes disable people. The 2016 Act moved towards this view.",
    "s": [
     [
-     "LiveLaw, 30 Apr 2025",
-     "https://www.livelaw.in/amp/supreme-court/right-to-digital-access-part-of-article-21-supreme-court-directs-to-make-ekyc-process-accessible-to-persons-with-disabilities-290778"
-    ]
-   ]
-  },
-  {
-   "k": "report",
-   "h": "UN disability convention (UNCRPD), Article 1: use it to define disability",
-   "t": "Disability is a long-term physical, mental, intellectual or sensory impairment which, “in interaction with various barriers”, hinders full participation. So the barrier is the problem, not only the body (the social model).",
-   "s": [
-    [
-     "Definition in Article 1",
-     "https://e-inclusion.unescwa.org/node/1348"
+     "Rajive Raturi judgment, 2024",
+     "https://api.sci.gov.in/supremecourt/2005/9321/9321_2005_1_1503_56986_Judgement_08-Nov-2024.pdf"
     ],
     [
-     "Social model in Rajive Raturi, para 28",
+     "Vikash Kumar judgment, 2021",
+     "https://api.sci.gov.in/supremecourt/2019/19177/19177_2019_36_1503_26115_Judgement_11-Feb-2021.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "What disability means",
+   "h": "Example to write",
+   "t": "A wheelchair user is not disabled by the wheelchair but by the stairs (our example of the social model).",
+   "s": [
+    [
+     "Rajive Raturi judgment, 2024",
      "https://api.sci.gov.in/supremecourt/2005/9321/9321_2005_1_1503_56986_Judgement_08-Nov-2024.pdf"
     ]
    ]
   },
   {
-   "k": "practice",
-   "h": "Sign language channel",
-   "t": "PM e-Vidya Channel 31 on DTH teaches in Indian Sign Language (from December 2024). NCERT textbooks are also being translated into it.",
+   "k": "Why inclusion is needed: the facts",
+   "h": "Number",
+   "t": "2.68 crore people, or 2.21% of the population (Census 2011).",
    "s": [
     [
-     "PIB backgrounder",
-     "https://pib.gov.in/PressReleasePage.aspx?PRID=2197426"
+     "Government note on disability, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2197426"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why inclusion is needed: the facts",
+   "h": "Education",
+   "t": "52.2% of disabled persons (age 7+) are literate, and only 19.3% (age 15+) have finished secondary school.",
+   "s": [
+    [
+     "NSS 76th round, disability survey",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1593253"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why inclusion is needed: the facts",
+   "h": "Work",
+   "t": "Only 23.8% of those aged 15 and above are in the labour force.",
+   "s": [
+    [
+     "NSS 76th round, disability survey",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1593253"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why inclusion is needed: the facts",
+   "h": "Papers",
+   "t": "Only 28.8% have a disability certificate, which most benefits require.",
+   "s": [
+    [
+     "NSS 76th round, disability survey",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1593253"
     ]
    ]
   },
   {
-   "k": "scheme",
-   "h": "Schemes to name",
-   "t": "Accessible India Campaign (2015): buildings, transport and websites. ADIP (1981): aids and appliances. UDID: one disability ID card. PRASHAST app: over 92 lakh school students screened for disabilities.",
+   "k": "What the Supreme Court requires",
+   "h": "Vikash Kumar v. UPSC, 2021",
+   "t": "“A failure to provide reasonable accommodation constitutes discrimination.”",
    "s": [
     [
-     "PIB backgrounder",
-     "https://pib.gov.in/PressReleasePage.aspx?PRID=2197426"
+     "Vikash Kumar judgment, 2021",
+     "https://api.sci.gov.in/supremecourt/2019/19177/19177_2019_36_1503_26115_Judgement_11-Feb-2021.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "What the Supreme Court requires",
+   "h": "Rajive Raturi, 2024",
+   "t": "Rule 15(1) was struck down because it made accessibility a suggestion. The law needs a “minimum floor of accessibility”.",
+   "s": [
+    [
+     "Rajive Raturi judgment, 2024",
+     "https://api.sci.gov.in/supremecourt/2005/9321/9321_2005_1_1503_56986_Judgement_08-Nov-2024.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "What exists",
+   "h": "Schemes",
+   "t": "Aids under ADIP (1981), a single disability card (UDID), the Sugamya Bharat App, and Channel 31 for Indian Sign Language.",
+   "s": [
+    [
+     "Government note on disability, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2197426"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Binding accessibility rules",
-   "t": "Notify them by the Supreme Court’s January 2027 deadline, and refuse completion certificates to buildings that fail (Section 44, RPwD Act).",
+   "h": "Binding minimum rules",
+   "t": "Fix must-do standards first, with fines and refusal of completion certificates (Raturi).",
    "s": [
     [
-     "RPwD Act, 2016",
-     "https://mphc.gov.in/PDF/web_pdf/JJC/LAW%20&%20POLICY/ACT%20&%20RULES/Other%20Child%20related%20Legislations/The%20Rights%20of%20Persons%20with%20Disabilities%20Act,%202016.pdf"
-    ],
-    [
-     "Disability Rights Through Courts, 2026",
-     "https://www.disabilityrightsindia.com/2026/08/supreme-court-directs-independent-state-commissioners-for-persons-with-disabilities.html"
-    ],
-    [
-     "US Access Board",
-     "https://www.access-board.gov/about/"
+     "Rajive Raturi judgment, 2024",
+     "https://api.sci.gov.in/supremecourt/2005/9321/9321_2005_1_1503_56986_Judgement_08-Nov-2024.pdf"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Count all 21 disabilities",
-   "t": "Map each one to the nine Census 2027 categories, and match the results with the disability ID (UDID).",
+   "h": "Certificates at the doorstep",
+   "t": "Hold camps at block level, since seven in ten have no certificate.",
    "s": [
     [
-     "Odisha Today, 20 Aug 2026",
-     "https://odishatoday.com/2026/08/20/disability-rights-groups-raise-concern-over-census-enumeration-framework-india-news/"
-    ],
-    [
-     "Kashmir Vision, 29 Dec 2026",
-     "https://kashmirvision.in/2026/12/29/parl-panel-seeks-fresh-national-disability-database/"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Full-time State Commissioners",
-   "t": "Appoint them without additional charge, and publish each department’s reply to their advice within three months (Section 81).",
-   "s": [
-    [
-     "RPwD Act, 2016",
-     "https://mphc.gov.in/PDF/web_pdf/JJC/LAW%20&%20POLICY/ACT%20&%20RULES/Other%20Child%20related%20Legislations/The%20Rights%20of%20Persons%20with%20Disabilities%20Act,%202016.pdf"
-    ],
-    [
-     "Disability Rights Through Courts, 2026",
-     "https://www.disabilityrightsindia.com/2026/08/supreme-court-directs-independent-state-commissioners-for-persons-with-disabilities.html"
+     "NSS 76th round, disability survey",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1593253"
     ]
    ]
   }
@@ -1193,8 +1140,7 @@
      "Parliamentary Committee, 30th report, 2019",
      "https://eparlib.sansad.in/bitstream/123456789/783957/1/16_Welfare_of_Scheduled_Castes_and_Scheduled_Tribes_30.pdf"
     ]
-   ],
-   "top": 1
+   ]
   },
   {
    "k": "way",
@@ -8002,433 +7948,365 @@
  ],
  "cse-mains-2026-gs1-07": [
   {
-   "k": "data",
-   "h": "Asset: food and power in Pakistan",
-   "t": "The Indus system supports over 80% of Pakistan’s agriculture and a third of its hydropower.",
+   "k": "Water as an asset",
+   "h": "Bhutan: shared gain",
+   "t": "India and Bhutan built five hydropower projects of 3,156 MW, about 90% of Bhutan’s installed capacity.",
    "s": [
     [
-     "Eurasia Review, 3 Nov 2026",
-     "https://www.eurasiareview.com/03112026-transboundary-water-resources-in-south-asia-analysis/"
+     "MEA brief on India-Bhutan relations, July 2026",
+     "https://www.mea.gov.in/Portal/ForeignRelation/India-Bhutan-0726.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Asset: Bhutan’s hydropower",
-   "t": "Hydropower gives about 14% of Bhutan’s GDP, and about 80% of its surplus power is sold to India. Both sides gain.",
+   "k": "Water as an asset",
+   "h": "Nepal: power still to come",
+   "t": "Arun-3 (900 MW) and Lower Arun (669 MW) are being built with Indian public companies.",
    "s": [
     [
-     "Eurasia Review, 3 Nov 2026",
-     "https://www.eurasiareview.com/03112026-transboundary-water-resources-in-south-asia-analysis/"
+     "Power Ministry, 2 April 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2248339&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Asset not yet used: Nepal",
-   "t": "Nepal could produce about 42,000 MW but has installed about 4,500 MW.",
+   "k": "Water as an asset",
+   "h": "Punjab and Rajasthan",
+   "t": "Dams and links such as the Indira Gandhi Nahar help India use about 95% of its share of the eastern Indus rivers.",
    "s": [
     [
-     "Eurasia Review, 3 Nov 2026",
-     "https://www.eurasiareview.com/03112026-transboundary-water-resources-in-south-asia-analysis/"
+     "Jal Shakti Ministry on the Indus Waters Treaty",
+     "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1565906&reg=3&lang=2"
     ]
    ]
   },
   {
-   "k": "case",
-   "h": "Conflict: Indus Waters Treaty",
-   "t": "India has kept the 1960 treaty in abeyance since April 2025, after the Pahalgam attack.",
+   "k": "Water as a conflict",
+   "h": "Indus: how it is divided",
+   "t": "Ravi, Beas and Sutlej (about 33 MAF) went to India. Indus, Jhelum and Chenab (about 135 MAF) went to Pakistan, with limited Indian use.",
    "s": [
     [
-     "Eurasia Review, 3 Nov 2026",
-     "https://www.eurasiareview.com/03112026-transboundary-water-resources-in-south-asia-analysis/"
+     "Jal Shakti Ministry on the Indus Waters Treaty",
+     "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1565906&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Court of Arbitration, 31 August 2026",
-   "t": "It held that the treaty cannot be suspended by one side. India rejected the ruling.",
+   "k": "Water as a conflict",
+   "h": "Indus: where it stands",
+   "t": "India put the 1960 treaty “in abeyance” on 23 April 2025. A Court of Arbitration said on 31 August 2026 that this is not permitted. India did not take part.",
    "s": [
     [
-     "Eurasia Review, 3 Nov 2026",
-     "https://www.eurasiareview.com/03112026-transboundary-water-resources-in-south-asia-analysis/"
+     "Court of Arbitration press release, 31 August 2026",
+     "https://docs.pca-cpa.org/2026/08/3c1dbc21-2023-01-20260831-pca-press-release.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "case",
-   "h": "Conflict: Ganga Treaty, 1996",
-   "t": "The 30-year treaty on sharing water at Farakka reached its end in December 2026 with no replacement agreed.",
+   "k": "Water as a conflict",
+   "h": "Ganga: the sharing rule",
+   "t": "At 70,000 cusecs or less at Farakka, each side gets half. It applies from 1 January to 31 May.",
    "s": [
     [
-     "Outlook on the Ganga Treaty, Dec 2026",
-     "https://www.outlookindia.com/international/india-bangladesh-ganga-water-treaty-expiry-2026-farakka-barrage-water-sharing-dispute-december-12"
+     "Text of the Ganga Treaty, 1996",
+     "https://lpr.adb.org/sites/default/files/resource/1610/ganges-water-sharing-treaty-1996.pdf"
     ],
     [
-     "Newzino on the Ganga Treaty",
-     "https://newzino.com/story/india-bangladesh-ganga-treaty-expires-deadlock-continues-5781b9"
+     "Jal Shakti Ministry in Parliament, water treaties",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1807862&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "What Bangladesh wants",
-   "t": "A guarantee clause, as in the 1977 agreement, so that a minimum flow is assured in dry months.",
+   "k": "Water as a conflict",
+   "h": "Ganga: an old base, now expired",
+   "t": "The 30-year treaty ended in December 2026. Its formula used flows of 1949 to 1988.",
    "s": [
     [
-     "Newzino on the Ganga Treaty",
-     "https://newzino.com/story/india-bangladesh-ganga-treaty-expires-deadlock-continues-5781b9"
+     "Text of the Ganga Treaty, 1996",
+     "https://lpr.adb.org/sites/default/files/resource/1610/ganges-water-sharing-treaty-1996.pdf"
+    ],
+    [
+     "Outlook, August 2026",
+     "https://www.outlookindia.com/international/ganga-water-treaty-explained-why-india-and-bangladesh-are-discussing-its-renewal"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Water as a conflict",
+   "h": "Mahakali: agreed but not built",
+   "t": "The 1996 treaty with Nepal covers the Pancheshwar project, which is still not built (standard text).",
+   "s": [
+    [
+     "Jal Shakti Ministry in Parliament, water treaties",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1807862&reg=3&lang=1"
     ]
    ]
   },
   {
-   "k": "case",
-   "h": "Conflict: Teesta",
-   "t": "An interim deal was made in 1983. The 2011 draft was blocked by West Bengal, which shows that States also matter.",
+   "k": "Map to draw",
+   "h": "Four rivers, four borders",
+   "t": "Mark the Indus, Mahakali, Ganga at Farakka and Teesta, with one word on each: suspended, delayed, expired, unsigned (our suggestion).",
    "s": [
     [
-     "Eurasia Review, 3 Nov 2026",
-     "https://www.eurasiareview.com/03112026-transboundary-water-resources-in-south-asia-analysis/"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Old data, new rivers",
-   "t": "The Ganga formula rests on flow records of 1949 to 1988, before today’s climate stress.",
-   "s": [
-    [
-     "Newzino on the Ganga Treaty",
-     "https://newzino.com/story/india-bangladesh-ganga-treaty-expires-deadlock-continues-5781b9"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Share live river data",
-   "t": "Start with real-time flow and flood data at Farakka and on the Teesta, before settling shares.",
-   "s": [
-    [
-     "Newzino on the Ganga Treaty",
-     "https://newzino.com/story/india-bangladesh-ganga-treaty-expires-deadlock-continues-5781b9"
+     "Jal Shakti Ministry in Parliament, water treaties",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1807862&reg=3&lang=1"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Update the Ganga formula",
-   "t": "Use recent flow data and add a minimum dry-season share in the new treaty.",
+   "h": "Renew by “mutual consent”",
+   "t": "Article XII allows it. Add recent flow data to the old formula.",
    "s": [
     [
-     "Newzino on the Ganga Treaty",
-     "https://newzino.com/story/india-bangladesh-ganga-treaty-expires-deadlock-continues-5781b9"
+     "Text of the Ganga Treaty, 1996",
+     "https://lpr.adb.org/sites/default/files/resource/1610/ganges-water-sharing-treaty-1996.pdf"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Trade power, not only water",
-   "t": "Extend the Bhutan model of joint hydropower to Nepal and Bangladesh.",
+   "h": "Extend the treaty habit",
+   "t": "Article IX already promises sharing deals on other common rivers, on “equity, fairness and no harm”. Begin with the Teesta.",
    "s": [
     [
-     "Eurasia Review, 3 Nov 2026",
-     "https://www.eurasiareview.com/03112026-transboundary-water-resources-in-south-asia-analysis/"
+     "Text of the Ganga Treaty, 1996",
+     "https://lpr.adb.org/sites/default/files/resource/1610/ganges-water-sharing-treaty-1996.pdf"
     ]
    ]
   }
  ],
  "cse-mains-2026-gs1-08": [
   {
-   "k": "data",
-   "h": "Size of the diversity",
-   "t": "Census 2011 recorded 121 languages. The Constitution lists 22, and 705 groups are notified as Scheduled Tribes.",
+   "k": "Diversity in figures",
+   "h": "Languages",
+   "t": "The 2011 Census counted 121 languages. 96.71% of people speak one of the 22 Scheduled languages as mother tongue.",
    "s": [
     [
-     "BharatNotes on diversity",
-     "https://bharatnotes.com/subjects/society/indian-society/diversity-of-india/"
+     "Census 2011 language report",
+     "https://cdn.downtoearth.org.in/library/0.58521300_1530794876_census-of-india-2011.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "report",
-   "h": "What Indians say (Pew, 2021)",
-   "t": "53% say diversity benefits the country and 24% say it harms it. The survey covered 29,999 adults.",
+   "k": "Diversity in figures",
+   "h": "What people feel",
+   "t": "53% of Indians say religious diversity benefits the country and 24% say it harms it.",
    "s": [
     [
-     "Pew Research Center, 2021",
+     "Pew Research Center survey, 2021",
      "https://www.pewresearch.org/religion/2021/06/29/diversity-and-pluralism/"
-    ],
-    [
-     "Pew full report, 2021",
-     "https://www.pewresearch.org/wp-content/uploads/sites/20/2021/06/PF_06.29.21_India.full_.report.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Pride shared across faiths",
-   "t": "95% of Muslims and 95% of Sikhs said they are very proud to be Indian.",
+   "k": "How unity is kept",
+   "h": "A shared language of courts",
+   "t": "Upholding an Urdu signboard in Maharashtra, the Supreme Court said, “Language is not religion”, and asked us to “rejoice in our diversity”.",
    "s": [
     [
-     "Pew full report, 2021",
-     "https://www.pewresearch.org/wp-content/uploads/sites/20/2021/06/PF_06.29.21_India.full_.report.pdf"
+     "Supreme Court judgment, 15 April 2025",
+     "https://api.sci.gov.in/supremecourt/2024/24812/24812_2024_12_1501_60900_Judgement_15-Apr-2025.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Living together, but separately",
-   "t": "36% of Hindus would not accept a Muslim neighbour. Tolerance is wide, but closeness is limited.",
+   "k": "How unity is kept",
+   "h": "Compromise on Hindi",
+   "t": "The Assembly almost broke on this question. It chose Hindi as official language with English, and named no national language.",
    "s": [
     [
-     "Pew full report, 2021",
-     "https://www.pewresearch.org/wp-content/uploads/sites/20/2021/06/PF_06.29.21_India.full_.report.pdf"
+     "Supreme Court judgment, 15 April 2025",
+     "https://api.sci.gov.in/supremecourt/2024/24812/24812_2024_12_1501_60900_Judgement_15-Apr-2025.pdf"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Challenge: communalism",
-   "t": "The CSSS counted 59 communal riots in 2024 against 32 in 2023. Twenty-six were linked to festivals.",
+   "k": "How unity is kept",
+   "h": "Exchange between regions",
+   "t": "Kashi Tamil Sangamam 4.0 (December 2025) had the theme “Let Us Learn Tamil”, with 1,400 delegates from Tamil Nadu.",
    "s": [
     [
-     "Scroll on the CSSS report",
+     "Kashi Tamil Sangamam 4.0",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2196772&reg=3&lang=2"
+    ]
+   ]
+  },
+  {
+   "k": "What strains it",
+   "h": "Communalism",
+   "t": "A civil society count found 59 communal riots in 2024 against 32 in 2023.",
+   "s": [
+    [
+     "Report of the CSSS count, Scroll",
      "https://scroll.in/latest/1078383/india-saw-84-rise-in-communal-riots-in-2024-report"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Challenge: regionalism",
-   "t": "People who did not speak Marathi were attacked in Maharashtra in 2025, in the row over language.",
+   "k": "What strains it",
+   "h": "Distance in daily life",
+   "t": "36% of Hindus would not accept a Muslim as a neighbour. People respect other faiths, but often live apart.",
    "s": [
     [
-     "Vajiram on linguistic secularism",
-     "https://vajiramandravi.com/current-affairs/indias-linguistic-secularism/"
-    ]
-   ]
-  },
-  {
-   "k": "judgement",
-   "h": "S.R. Bommai, 1994",
-   "t": "The Supreme Court held that secularism is a basic feature of the Constitution.",
-   "s": [
-    [
-     "Wikipedia: S.R. Bommai case",
-     "https://en.wikipedia.org/wiki/S._R._Bommai_v._Union_of_India"
-    ]
-   ]
-  },
-  {
-   "k": "judgement",
-   "h": "Varshatai Bagade, April 2025",
-   "t": "While allowing Urdu on a municipal signboard in Maharashtra, the Court said, “Language is not religion.”",
-   "s": [
-    [
-     "LiveLaw, April 2025",
-     "https://www.livelaw.in/amp/top-stories/urdu-hindi-one-language-according-to-scholars-language-shouldnt-be-a-cause-for-division-supreme-court-289482"
+     "Pew full report, 2021",
+     "https://www.pewresearch.org/wp-content/uploads/sites/20/2021/06/PF_06.29.21_India.full_.report.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Unity without sameness",
-   "t": "India has no national language. Article 29 protects the language, script and culture of every group.",
+   "k": "What strains it",
+   "h": "Regionalism",
+   "t": "Quarrels over language can turn against migrants. Yet demands for States were settled inside the Constitution (standard text).",
    "s": [
     [
-     "Vajiram on linguistic secularism",
-     "https://vajiramandravi.com/current-affairs/indias-linguistic-secularism/"
+     "Supreme Court judgment, 15 April 2025",
+     "https://api.sci.gov.in/supremecourt/2024/24812/24812_2024_12_1501_60900_Judgement_15-Apr-2025.pdf"
     ]
    ]
   },
   {
-   "k": "case",
-   "h": "Linguistic States did not break India",
-   "t": "The States formed in 1956 gave regional identity a place inside the Union.",
+   "k": "A line to quote",
+   "h": "Ambedkar, 25 November 1949",
+   "t": "“Without fraternity equality and liberty will be no deeper than coats of paint.”",
    "s": [
     [
-     "GKToday on linguistic States",
-     "https://www.gktoday.in/linguistic-reorganisation-of-states/"
+     "Constituent Assembly, 25 November 1949",
+     "https://www.constitutionofindia.net/debates/25-nov-1949/"
     ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "Kashi Tamil Sangamam 4.0, December 2025",
-   "t": "With the theme “Let us learn Tamil”, over 1,400 delegates travelled from Tamil Nadu and 1,500 students in Varanasi were to learn Tamil.",
-   "s": [
-    [
-     "PIB on Kashi Tamil Sangamam 4.0",
-     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2196772&reg=3&lang=2"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Peace committees before festivals",
-   "t": "Agree on routes and timings early, since 26 of the 59 riots in 2024 were linked to festivals.",
-   "s": [
-    [
-     "Scroll on the CSSS report",
-     "https://scroll.in/latest/1078383/india-saw-84-rise-in-communal-riots-in-2024-report"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Learn each other’s languages",
-   "t": "Repeat the Varanasi Tamil classes in other pairs of States, in both directions.",
-   "s": [
-    [
-     "PIB on Kashi Tamil Sangamam 4.0",
-     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2196772&reg=3&lang=2"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2026-gs1-10": [
   {
-   "k": "data",
-   "h": "Women online",
-   "t": "Women who have used the internet rose from 33.3% to 64.3% between NFHS-5 and NFHS-6.",
+   "k": "Where it empowers",
+   "h": "Women",
+   "t": "Women who have ever used the internet rose from 33.3% to 64.3% between NFHS-5 and NFHS-6.",
    "s": [
     [
-     "The News Minute on NFHS-6",
-     "https://www.thenewsminute.com/news/womens-internet-use-nearly-doubles-but-access-gaps-remain"
+     "NFHS-6 key findings",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2266600"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Andhra Pradesh",
-   "t": "Women’s internet use there went up from 21% to 63.6%.",
+   "k": "Where it empowers",
+   "h": "Money in her own hands",
+   "t": "Women with a bank account that they themselves use rose from 78.6% to 89.0%.",
    "s": [
     [
-     "The News Minute on NFHS-6",
-     "https://www.thenewsminute.com/news/womens-internet-use-nearly-doubles-but-access-gaps-remain"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "A phone of one’s own",
-   "t": "63.6% of women now have a mobile phone that they themselves use.",
-   "s": [
-    [
-     "The News Minute on NFHS-6",
-     "https://www.thenewsminute.com/news/womens-internet-use-nearly-doubles-but-access-gaps-remain"
-    ]
-   ]
-  },
-  {
-   "k": "judgement",
-   "h": "Pragya Prasun v. Union of India, 2025",
-   "t": "The Supreme Court read digital access into Article 21 and gave 20 directions to make eKYC usable for persons with disabilities.",
-   "s": [
-    [
-     "LiveLaw on Pragya Prasun",
-     "https://www.livelaw.in/supreme-court/right-to-digital-access-part-of-article-21-supreme-court-directs-to-make-ekyc-process-accessible-to-persons-with-disabilities-290778"
+     "NFHS-6 key findings",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2266600"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Farmers",
-   "t": "Bharat-VISTAAR, an AI advisory service, has reached 5.9 lakh farmers and answered 93 lakh queries.",
+   "k": "Where it empowers",
+   "h": "Rural youth",
+   "t": "92.7% of rural people aged 15 to 29 used the internet in the last three months, close to 95.7% in cities.",
    "s": [
     [
-     "PIB, 11 Aug 2026",
-     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297646&reg=48&lang=2"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Limit: the gender gap",
-   "t": "Only 36% of women have a smartphone, against 58% of men (GSMA, 2025).",
-   "s": [
-    [
-     "Women’s digital connectivity report, June 2026",
-     "https://gxdhub.org/wp-content/uploads/2026/07/Accelerating-Meaningful-Digital-Connectivity-for-Women-in-India_June-2026.pdf"
+     "Telecom survey (NSS), 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2132330&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Limit: access is not control",
-   "t": "In Bihar, 42% of men but only 7% of women use digital payments.",
+   "k": "Where it empowers",
+   "h": "Learning",
+   "t": "SWAYAM offers over 4,400 free courses, and 48 DTH channels reach homes with weak internet.",
    "s": [
     [
-     "Women’s digital connectivity report, June 2026",
-     "https://gxdhub.org/wp-content/uploads/2026/07/Accelerating-Meaningful-Digital-Connectivity-for-Women-in-India_June-2026.pdf"
+     "Digital India, 11 years, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026627904001.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "Where it empowers",
+   "h": "Digital literacy",
+   "t": "PMGDISHA trained 6.39 crore rural citizens by March 2024.",
+   "s": [
+    [
+     "Digital India, 11 years, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026627904001.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "Where it falls short",
+   "h": "No phone of her own",
+   "t": "More than a third of women still do not have a mobile phone that they themselves use (63.6% do).",
+   "s": [
+    [
+     "NFHS-6 key findings",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2266600"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Limit: help still needed",
-   "t": "Only 27.4% of urban women in informal work can send money by UPI on their own.",
+   "k": "Where it falls short",
+   "h": "Some must still ask others",
+   "t": "14.5% of households had no smartphone and 13.7% had no internet at home in 2025.",
    "s": [
     [
-     "Women’s digital connectivity report, June 2026",
-     "https://gxdhub.org/wp-content/uploads/2026/07/Accelerating-Meaningful-Digital-Connectivity-for-Women-in-India_June-2026.pdf"
+     "Telecom survey (NSS), 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2132330&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Limit: region",
-   "t": "Women’s internet use is 94% in Goa but 48.8% in Tripura. It is 77.3% in cities and 58.6% in villages.",
+   "k": "My judgement",
+   "h": "It multiplies, it does not create",
+   "t": "Technology empowers those who already have a device, literacy and freedom to use it. It can widen the gap for others (our reading).",
    "s": [
     [
-     "The News Minute on NFHS-6",
-     "https://www.thenewsminute.com/news/womens-internet-use-nearly-doubles-but-access-gaps-remain"
+     "NFHS-6 key findings",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2266600"
+    ],
+    [
+     "Telecom survey (NSS), 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2132330&reg=48&lang=2"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "SHG members as digital guides",
-   "t": "Pay trained self-help group women to teach UPI and online safety at the doorstep.",
+   "h": "Count use, not access",
+   "t": "Report how many women use a phone, account and payment by themselves, as NFHS does.",
    "s": [
     [
-     "Women’s digital connectivity report, June 2026",
-     "https://gxdhub.org/wp-content/uploads/2026/07/Accelerating-Meaningful-Digital-Connectivity-for-Women-in-India_June-2026.pdf"
+     "NFHS-6 key findings",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2266600"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Voice first, in local languages",
-   "t": "Design public apps for voice use, so that low literacy is not a barrier.",
+   "h": "Keep a human counter",
+   "t": "Every digital service should keep an assisted or offline option for those without a phone.",
    "s": [
     [
-     "Women’s digital connectivity report, June 2026",
-     "https://gxdhub.org/wp-content/uploads/2026/07/Accelerating-Meaningful-Digital-Connectivity-for-Women-in-India_June-2026.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Check access before launch",
-   "t": "Test every public app with persons with disabilities, as the 2025 judgment requires for eKYC.",
-   "s": [
-    [
-     "LiveLaw on Pragya Prasun",
-     "https://www.livelaw.in/supreme-court/right-to-digital-access-part-of-article-21-supreme-court-directs-to-make-ekyc-process-accessible-to-persons-with-disabilities-290778"
+     "Telecom survey (NSS), 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2132330&reg=48&lang=2"
     ]
    ]
   }
@@ -8950,589 +8828,553 @@
  ],
  "cse-mains-2026-gs1-15": [
   {
-   "k": "data",
-   "h": "Why it is needed",
-   "t": "About 60% of India’s farmland depends on rain, and 310 districts are rated vulnerable to climate change.",
+   "k": "Climate-smart farming: what satellites do",
+   "h": "Soil moisture: NISAR",
+   "t": "Maps at 100 m, with two observations in every 12-day cycle. They guide irrigation and drought planning.",
    "s": [
     [
-     "Vajiram on satellites in farming",
-     "https://vajiramandravi.com/upsc-exam/analyze-the-role-of-satellite-based-technologies-in-achieving-climate-smart-agriculture-and-food-security-in-india/"
+     "ISRO on NISAR soil moisture, February 2026",
+     "https://www.isro.gov.in/NisarData_soil_moisture_products.html"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "FASAL: crop forecasts",
-   "t": "Satellite data now helps forecast 11 crops in 20 States, so imports and stocks can be planned early.",
+   "k": "Climate-smart farming: what satellites do",
+   "h": "Drought: NADAMS",
+   "t": "ISRO’s drought monitoring system is now run by the Agriculture Ministry’s crop forecast centre.",
    "s": [
     [
-     "PIB, 11 Aug 2026",
-     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297646&reg=48&lang=2"
+     "Space Department in the Lok Sabha, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2241765&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "YES-TECH: fair crop insurance",
-   "t": "Yields of paddy, wheat and soybean are estimated by satellite in 12 States, which cuts claim delays.",
+   "k": "Climate-smart farming: what satellites do",
+   "h": "Right crop, right land: Krishi-DSS",
+   "t": "It joins satellite, weather, soil, reservoir and groundwater data, and maps crops plot by plot.",
    "s": [
     [
-     "PIB, 11 Aug 2026",
-     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297646&reg=48&lang=2"
+     "Agriculture Ministry on crop monitoring, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297646&reg=3&lang=1"
     ],
     [
-     "AgriTimes on YES-TECH",
-     "https://agritimes.co.in/agri-technology/space-tech-boosts-crop-forecasts-insurance-under-pmfby-initiatives/"
+     "Launch of Krishi-DSS, August 2024",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2045987&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Krishi-DSS",
-   "t": "One platform brings together satellite, weather, soil and reservoir data, with a drought portal.",
+   "k": "Climate-smart farming: what satellites do",
+   "h": "Floods and hail",
+   "t": "The same centre maps flooded fields and hail damage from space.",
    "s": [
     [
-     "Vajiram on satellites in farming",
-     "https://vajiramandravi.com/upsc-exam/analyze-the-role-of-satellite-based-technologies-in-achieving-climate-smart-agriculture-and-food-security-in-india/"
+     "Agriculture Ministry on crop monitoring, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297646&reg=3&lang=1"
     ]
    ]
   },
   {
-   "k": "case",
-   "h": "NISAR: soil moisture maps",
-   "t": "The ISRO-NASA radar satellite gives soil moisture at 100 metres every 12 days, even through cloud.",
+   "k": "Food security: what satellites do",
+   "h": "Crop forecasts: FASAL",
+   "t": "Forecasts before harvest for 11 crops in 20 States. Radar satellites work even under monsoon cloud.",
    "s": [
     [
-     "NISAR soil moisture maps",
-     "https://www.sriasedu.in/news/nisar-100m-soil-moisture-mapping-precision-agriculture-india-2026"
+     "Agriculture Ministry on crop monitoring, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297646&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Pest warning",
-   "t": "The National Pest Surveillance System covers 73 crops and 436 pests.",
+   "k": "Food security: what satellites do",
+   "h": "Idle land: rice fallows",
+   "t": "ISRO mapped land left empty after paddy in six eastern States, where pulses can be grown.",
    "s": [
     [
-     "PIB, 11 Aug 2026",
-     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297646&reg=48&lang=2"
+     "Space Department in the Lok Sabha, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2241765&reg=3&lang=1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Food security: what satellites do",
+   "h": "Insurance: YES-TECH",
+   "t": "Satellite-based yield for paddy, wheat and soybean in 12 States. The premium rate fell from 17% to 12%.",
+   "s": [
+    [
+     "Agriculture Ministry on crop monitoring, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297646&reg=3&lang=1"
+    ],
+    [
+     "Space Department in the Lok Sabha, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2241765&reg=3&lang=1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Limits",
+   "h": "Few crops",
+   "t": "YES-TECH covers three crops. Pulses and millets of dry areas are left out.",
+   "s": [
+    [
+     "Agriculture Ministry on crop monitoring, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297646&reg=3&lang=1"
     ]
    ]
   },
   {
-   "k": "scheme",
-   "h": "Rice-fallow mapping",
-   "t": "Satellites find land left empty after paddy, where pulses and oilseeds can be grown.",
+   "k": "Limits",
+   "h": "Weak ground data",
+   "t": "The WINDS network of local weather stations works in only 7 States.",
    "s": [
     [
-     "Vajiram on satellites in farming",
-     "https://vajiramandravi.com/upsc-exam/analyze-the-role-of-satellite-based-technologies-in-achieving-climate-smart-agriculture-and-food-security-in-india/"
+     "Agriculture Ministry on crop monitoring, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297646&reg=3&lang=1"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Digital Crop Survey",
-   "t": "36.93 crore plots have been surveyed, which gives ground data to check satellite images.",
+   "k": "Diagram to draw",
+   "h": "From satellite to farm",
+   "t": "Satellite, then Krishi-DSS, then State and insurer, then advice to the farmer (our suggestion).",
    "s": [
     [
-     "Agriculture in 2026, round-up",
-     "https://organiser.org/2026/12/30/435208/bharat/from-record-harvests-to-ai-powered-farming-how-india-transformed-its-agricultural-sector-in-2026/"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Gap: weather stations",
-   "t": "The WINDS network of local weather stations covers only 7 States so far.",
-   "s": [
-    [
-     "PIB, 11 Aug 2026",
-     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297646&reg=48&lang=2"
+     "Launch of Krishi-DSS, August 2024",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2045987&reg=48&lang=2"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Expand WINDS stations",
-   "t": "Take local weather stations beyond the 7 States, since satellite estimates need ground checks.",
+   "h": "WINDS in every State",
+   "t": "Block weather stations and panchayat rain gauges, so that satellite estimates can be checked.",
    "s": [
     [
-     "PIB, 11 Aug 2026",
-     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297646&reg=48&lang=2"
+     "Agriculture Ministry on crop monitoring, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297646&reg=3&lang=1"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Use maps for sowing advice",
-   "t": "Turn NISAR soil moisture maps into local-language sowing and irrigation messages.",
+   "h": "Add pulses and millets",
+   "t": "Take YES-TECH to rainfed crops, where the climate risk is highest.",
    "s": [
     [
-     "NISAR soil moisture maps",
-     "https://www.sriasedu.in/news/nisar-100m-soil-moisture-mapping-precision-agriculture-india-2026"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Cover more crops",
-   "t": "Extend YES-TECH from three crops to pulses and millets, which are mostly rainfed.",
-   "s": [
-    [
-     "AgriTimes on YES-TECH",
-     "https://agritimes.co.in/agri-technology/space-tech-boosts-crop-forecasts-insurance-under-pmfby-initiatives/"
+     "Agriculture Ministry on crop monitoring, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297646&reg=3&lang=1"
     ]
    ]
   }
  ],
  "cse-mains-2026-gs1-16": [
   {
-   "k": "data",
-   "h": "Asia drives growth",
-   "t": "The WTO expects trade to grow 3.9% in 2026. Asia adds 4.0 points, while Europe adds only 0.1.",
+   "k": "Signs of the shift",
+   "h": "Growth",
+   "t": "Asia gave 71% of the growth in world goods trade in 2025. Europe’s export volume fell by 0.5%.",
    "s": [
     [
-     "WTO Outlook, October 2026",
-     "https://www.wto.org/english/res_e/booksp_e/gtos1026_e.pdf"
+     "WTO Global Trade Outlook, March 2026",
+     "https://www.wto.org/english/res_e/booksp_e/gtos0326_e.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Share of world trade",
-   "t": "Asia and the Pacific had 39.1% of world goods exports in 2025.",
+   "k": "Signs of the shift",
+   "h": "Share",
+   "t": "Asia-Pacific sent out 39.1% of world goods exports in 2025.",
    "s": [
     [
-     "UNESCAP Trade Trends 2025/26",
+     "UN ESCAP trade report 2025/26",
      "https://repository.unescap.org/server/api/core/bitstreams/4a4eb3a5-99be-4933-84e1-d207503d498a/content"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Asia trades with Asia",
-   "t": "Intraregional trade was 56.1% of Asia’s total in 2023 (ADB).",
+   "k": "Signs of the shift",
+   "h": "Ports",
+   "t": "Developing Asia handled 61% of world container traffic in 2023.",
    "s": [
     [
-     "ADB Integration Report 2025",
-     "https://www.adb.org/sites/default/files/publication/1042516/asian-economic-integration-report-2025.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Sea lanes",
-   "t": "The Strait of Malacca carries about 23.7% of seaborne trade, against about 10% for the Suez Canal.",
-   "s": [
-    [
-     "Portolan on world trade 2026",
-     "https://portolan.cc/blog/world-trade-2026"
+     "UNCTAD Handbook of Statistics 2025",
+     "https://unctad.org/system/files/official-document/tdstat50_en.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "South China Sea",
-   "t": "Trade worth $3.4 trillion passed through in 2016, about 21% of the world total.",
+   "k": "Signs of the shift",
+   "h": "Sea cargo",
+   "t": "Developing Asia unloaded 47% and loaded 32% of world sea cargo in 2023.",
    "s": [
     [
-     "CSIS ChinaPower",
-     "https://chinapower.csis.org/much-trade-transits-south-china-sea/"
+     "UNCTAD Handbook of Statistics 2025",
+     "https://unctad.org/system/files/official-document/tdstat50_en.pdf"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "New technology goods",
-   "t": "East Asia, with China, supplies over half of AI-related exports.",
+   "k": "Signs of the shift",
+   "h": "Asia trades with itself",
+   "t": "About 53% of the region’s exports stay inside the region.",
    "s": [
     [
-     "WTO Outlook, October 2026",
-     "https://www.wto.org/english/res_e/booksp_e/gtos1026_e.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "RCEP",
-   "t": "Its 15 economies make up about 30% of world GDP.",
-   "s": [
-    [
-     "Legacy IAS on the trade shift",
-     "https://www.legacyias.com/the-centre-of-global-trade-is-gradually-shifting-from-the-atlantic-region-to-the-indo-pacific-region-examine-this-statement/"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Limit: the Atlantic is still strong",
-   "t": "The US is still the EU’s top partner, with 17.3% of its trade against 14.6% for China.",
-   "s": [
-    [
-     "Al Jazeera, 27 Jan 2026",
-     "https://www.aljazeera.com/economy/2026/1/27/mother-of-all-deals-how-india-eu-trade-deal-creates-27-trillion-market"
+     "UN ESCAP trade report 2025/26",
+     "https://repository.unescap.org/server/api/core/bitstreams/4a4eb3a5-99be-4933-84e1-d207503d498a/content"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Limit: the shift is not steady",
-   "t": "The Asia-Pacific share of exports slipped from 39.7% in 2024 to 39.1% in 2025.",
+   "k": "Why the Atlantic still matters",
+   "h": "Europe is more closely knit",
+   "t": "67% of European exports go to Europe, against 59% for Asia.",
    "s": [
     [
-     "UNESCAP Trade Trends 2025/26",
+     "UNCTAD Handbook of Statistics 2025",
+     "https://unctad.org/system/files/official-document/tdstat50_en.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why the Atlantic still matters",
+   "h": "Services",
+   "t": "The EU has 22.7% and the USA 12.7% of world services exports.",
+   "s": [
+    [
+     "WTO Global Trade Outlook, March 2026",
+     "https://www.wto.org/english/res_e/booksp_e/gtos0326_e.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why the Atlantic still matters",
+   "h": "Buyers",
+   "t": "The USA still takes 13.6% of Asia-Pacific exports.",
+   "s": [
+    [
+     "UN ESCAP trade report 2025/26",
      "https://repository.unescap.org/server/api/core/bitstreams/4a4eb3a5-99be-4933-84e1-d207503d498a/content"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Limit: finance",
-   "t": "The dollar and SWIFT keep Western control over payments.",
+   "k": "Why the Atlantic still matters",
+   "h": "The rise has paused",
+   "t": "Asia-Pacific’s share of exports has drifted down since 2021.",
    "s": [
     [
-     "Legacy IAS on the trade shift",
-     "https://www.legacyias.com/the-centre-of-global-trade-is-gradually-shifting-from-the-atlantic-region-to-the-indo-pacific-region-examine-this-statement/"
+     "UN ESCAP trade report 2025/26",
+     "https://repository.unescap.org/server/api/core/bitstreams/4a4eb3a5-99be-4933-84e1-d207503d498a/content"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "India’s place",
+   "h": "Sea trade",
+   "t": "About 95% of India’s trade by volume and 70% by value moves by sea.",
+   "s": [
+    [
+     "Shipping Ministry note, December 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/dec/doc_10721_20261210_16522101.pdf"
     ]
    ]
   },
   {
-   "k": "case",
-   "h": "India links both regions",
-   "t": "The trade deal concluded with the EU in January 2026 covers a market of about 2 billion people. India-EU goods trade was $136 billion in 2024-25.",
+   "k": "India’s place",
+   "h": "Vizhinjam",
+   "t": "75% of India’s transshipment was earlier done at foreign ports. This Kerala port lies close to a main sea route.",
    "s": [
     [
-     "Al Jazeera, 27 Jan 2026",
-     "https://www.aljazeera.com/economy/2026/1/27/mother-of-all-deals-how-india-eu-trade-deal-creates-27-trillion-market"
+     "PM at Vizhinjam port, May 2025",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2126080&reg=3&lang=2"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "India’s stake",
-   "t": "About 30.6% of India’s trade by value passed through the South China Sea in 2016.",
+   "k": "Map to draw",
+   "h": "Routes and choke points",
+   "t": "Mark Malacca, Hormuz, Bab-el-Mandeb and Suez, with Shanghai, Singapore, Vizhinjam and Rotterdam (our suggestion).",
    "s": [
     [
-     "CSIS ChinaPower",
-     "https://chinapower.csis.org/much-trade-transits-south-china-sea/"
+     "PM at Vizhinjam port, May 2025",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2126080&reg=3&lang=2"
     ]
    ]
   }
  ],
  "cse-mains-2026-gs1-17": [
   {
-   "k": "data",
-   "h": "Driver: cities",
-   "t": "India’s built-up area grew by 30.77% between 2005-06 and 2022-23. About 35% of the new area came from wasteland and farmland.",
+   "k": "Land use then and now",
+   "h": "Non-farm uses",
+   "t": "Land under homes, roads and industry grew from 9.4 to 28.5 million hectares between 1950-51 and 2023-24.",
    "s": [
     [
-     "Vajiram on land-use change",
-     "https://vajiramandravi.com/upsc-exam/analyze-the-major-drivers-of-human-induced-land-use-changes-in-india-and-their-geographical-consequences/"
+     "Land Use Statistics 2023-24",
+     "https://desagri.gov.in/wp-content/uploads/2025/10/Revised-Final-LUS-publication-2023-24-to-be-uploaded-printed_compressed.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Driver: projects in forests",
-   "t": "2,15,943 hectares of forest were approved for other uses in 12 years. About 62% was for mining, hydropower, irrigation and roads.",
+   "k": "Land use then and now",
+   "h": "Net sown area",
+   "t": "It rose from 118.7 to 139.0 million hectares, while cropping intensity rose from 111.1% to 156.8%.",
    "s": [
     [
-     "Down To Earth on forest diversion",
-     "https://www.downtoearth.org.in/forests/india-approved-diversion-of-215943-hectares-of-forestland-in-12-years"
+     "Land Use Statistics 2023-24",
+     "https://desagri.gov.in/wp-content/uploads/2025/10/Revised-Final-LUS-publication-2023-24-to-be-uploaded-printed_compressed.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "The pace is rising",
-   "t": "26,858 hectares were approved in 2025-26 alone, the highest in 12 years.",
+   "k": "Drivers",
+   "h": "Cities",
+   "t": "Built-up area grew by 30.77% between 2005-06 and 2022-23.",
    "s": [
     [
-     "Down To Earth on forest diversion",
-     "https://www.downtoearth.org.in/forests/india-approved-diversion-of-215943-hectares-of-forestland-in-12-years"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Driver: intensive farming",
-   "t": "Gross cropped area rose from 201.3 to 217.8 million hectares, and cropping intensity is 156.8%.",
-   "s": [
-    [
-     "Vajiram on land-use change",
-     "https://vajiramandravi.com/upsc-exam/analyze-the-major-drivers-of-human-induced-land-use-changes-in-india-and-their-geographical-consequences/"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Driver: mining",
-   "t": "Studies of coalfields show forest losses of 7.3% to 17.6%.",
-   "s": [
-    [
-     "Vajiram on land-use change",
-     "https://vajiramandravi.com/upsc-exam/analyze-the-major-drivers-of-human-induced-land-use-changes-in-india-and-their-geographical-consequences/"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Consequence: Bengaluru",
-   "t": "From 1973 to 2013, paved area rose 925%, while vegetation fell 78% and water bodies 79%.",
-   "s": [
-    [
-     "IISc report on Bengaluru",
-     "https://wgbis.ces.iisc.ac.in/energy/water/paper/ETR93/bangalore.html"
+     "NRSC/ISRO land use atlas",
+     "https://www.nrsc.gov.in/nrscnew/resources_atlas_LULC.php"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Consequence: hotter cities",
-   "t": "Parts of Bengaluru with trees and lakes were at least 2 to 2.5°C cooler than built-up parts.",
+   "k": "Drivers",
+   "h": "Projects in forests",
+   "t": "1,88,488 hectares of forest land were diverted from April 2016 to March 2026.",
    "s": [
     [
-     "IISc report on Bengaluru",
-     "https://wgbis.ces.iisc.ac.in/energy/water/paper/ETR93/bangalore.html"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Consequence: Western Ghats",
-   "t": "58.22 sq km of forest cover was lost in ten years. The Nilgiris alone lost 123.44 sq km.",
-   "s": [
-    [
-     "Down To Earth on Western Ghats",
-     "https://www.downtoearth.org.in/forests/western-ghats-lost-58-sq-km-of-forest-cover-since-2013-sofr-2023"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Consequence: degraded land",
-   "t": "97.85 million hectares, or 29.7% of India, is degraded (ISRO atlas, 2018-19).",
-   "s": [
-    [
-     "Legacy IAS on land degradation",
-     "https://www.legacyias.com/land-degradation-desertification-unccd-cop16-aravalli-green-wall-upsc-notes/"
+     "Environment Ministry in the Lok Sabha, 20 July 2026",
+     "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU126_qKCvLh.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "Gadgil and Kasturirangan",
-   "t": "Both studied land use in the Western Ghats. Gadgil wanted wide protection decided with local people. Kasturirangan limited it to about 59,940 sq km.",
+   "k": "Drivers",
+   "h": "Two crops a year",
+   "t": "Kharif area grew by 46% and rabi area by 35% in the ISRO atlas (2005-06 to 2022-23), and fallow land shrank.",
    "s": [
     [
-     "Down To Earth, 2026",
-     "https://www.downtoearth.org.in/environment/western-ghats-esa-seventh-draft-faces-six-state-resistance-as-conservation-hangs-in-balance"
+     "NRSC/ISRO land use atlas",
+     "https://www.nrsc.gov.in/nrscnew/resources_atlas_LULC.php"
     ]
    ]
   },
   {
-   "k": "scheme",
-   "h": "Aravalli Green Wall, 2023",
-   "t": "A green belt 1,400 km long and 5 km wide, to restore degraded land in four States.",
+   "k": "Consequences",
+   "h": "Lost lakes and green cover: Bengaluru",
+   "t": "Built-up area rose from 8% (1973) to 76.9% (2016). Vegetation fell from 68.3% to 7.5%.",
    "s": [
     [
-     "Legacy IAS on land degradation",
-     "https://www.legacyias.com/land-degradation-desertification-unccd-cop16-aravalli-green-wall-upsc-notes/"
+     "IISc study of Bengaluru",
+     "https://wgbis.ces.iisc.ac.in/energy/water/paper/ETR114/section5.html"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "way",
-   "h": "Protect lakes in city plans",
-   "t": "Mark lakes, drains and wetlands as no-build zones. Bengaluru lost 79% of its water area.",
+   "k": "Consequences",
+   "h": "Hotter cities",
+   "t": "Parts of Bengaluru with trees and lakes were at least 2°C cooler than built-up parts.",
    "s": [
     [
-     "IISc report on Bengaluru",
+     "IISc study, heat and land cover",
      "https://wgbis.ces.iisc.ac.in/energy/water/paper/ETR93/bangalore.html"
     ]
    ]
   },
   {
-   "k": "way",
-   "h": "Build on degraded land first",
-   "t": "Use the ISRO atlas to steer industry and solar parks away from farms and forests.",
+   "k": "Consequences",
+   "h": "Falling groundwater",
+   "t": "730 of 6,762 assessment units (10.8%) use more water than is refilled each year.",
    "s": [
     [
-     "Legacy IAS on land degradation",
-     "https://www.legacyias.com/land-degradation-desertification-unccd-cop16-aravalli-green-wall-upsc-notes/"
+     "Groundwater assessment 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2206073&reg=3&lang=1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "The other side",
+   "h": "Forest and tree cover",
+   "t": "It is 25.17% of India and rose by 37,378 sq km between the 2013 and 2023 reports. Plantations are counted too (standard text).",
+   "s": [
+    [
+     "Environment Ministry in the Lok Sabha, 3 August 2026",
+     "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2313_DyyYv5.pdf"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Judge projects together",
-   "t": "In hill States, assess all projects in a river basin together, not one by one.",
+   "h": "No-build lake and drain zones",
+   "t": "Mark them in every master plan before new layouts are approved.",
    "s": [
     [
-     "Down To Earth on forest diversion",
-     "https://www.downtoearth.org.in/forests/india-approved-diversion-of-215943-hectares-of-forestland-in-12-years"
+     "IISc study of Bengaluru",
+     "https://wgbis.ces.iisc.ac.in/energy/water/paper/ETR114/section5.html"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Restore like for like",
+   "t": "Judge compensatory planting by survival and native species, not by hectares planted.",
+   "s": [
+    [
+     "Environment Ministry in the Lok Sabha, 3 August 2026",
+     "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2313_DyyYv5.pdf"
     ]
    ]
   }
  ],
  "cse-mains-2026-gs1-18": [
   {
-   "k": "data",
-   "h": "Marriage: little change in cities",
-   "t": "Only 4.9% of urban marriages were between castes, slightly below the rural 5.2% (ISI study, 2017).",
+   "k": "Where caste stays in cities",
+   "h": "Marriage",
+   "t": "Only 5.4% of married women said their marriage was inter-caste. The urban figure is only slightly higher.",
    "s": [
     [
-     "Wikipedia: Inter-caste marriage in India",
-     "https://en.wikipedia.org/wiki/Inter-caste_marriage_in_India"
+     "NCAER, India Human Development Survey",
+     "https://ncaer.org/publication/just-5-of-indian-marriages-are-inter-caste-survey/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Marriage: attitudes",
-   "t": "In a study of matrimonial responses, upper-caste women answered a backward-caste groom 52.1% of the time, but a similar Dalit groom only 28.7%.",
+   "k": "Where caste stays in cities",
+   "h": "Matrimonial choice: Kolkata",
+   "t": "A bride’s parents would give up the gap between no education and a master’s degree to avoid a groom of another caste.",
    "s": [
     [
-     "CASI, Univ. of Pennsylvania",
-     "https://casi.sas.upenn.edu/iit/amitahuja"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Marriage: signs of change",
-   "t": "Matrimonial advertisements asking for the same caste fell from 30% in the 1970s to 19% in 2000-10.",
-   "s": [
-    [
-     "CASI, Univ. of Pennsylvania",
-     "https://casi.sas.upenn.edu/iit/amitahuja"
+     "Marry for What? Kolkata study",
+     "https://www.nber.org/papers/w14958.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Where people live",
-   "t": "A study of five metros found Kolkata the most segregated by caste and Bengaluru the least. The divide is sharper at street level than at ward level.",
+   "k": "Where caste stays in cities",
+   "h": "Untouchability",
+   "t": "20% of urban homes said that they practise it, against 30% in villages.",
    "s": [
     [
-     "Ideas for India on segregation",
-     "https://www.ideasforindia.in/topics/urbanisation/residential-segregation-in-urban-india-and-persistence-of-caste-i"
+     "NCAER, India Human Development Survey",
+     "https://ncaer.org/publication/just-5-of-indian-marriages-are-inter-caste-survey/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Bigger cities are not better",
-   "t": "Across 147 cities, size had no link with less segregation.",
+   "k": "Where caste stays in cities",
+   "h": "Jobs",
+   "t": "With equal degrees, a Dalit name had about two-thirds the odds of an interview call from urban private firms.",
    "s": [
     [
-     "Ideas for India on segregation",
-     "https://www.ideasforindia.in/topics/urbanisation/residential-segregation-in-urban-india-and-persistence-of-caste-i"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "A fair comparison",
-   "t": "Hyderabad (0.533) and Mumbai (0.495) are less divided by caste than Chicago (0.726) is by race.",
-   "s": [
-    [
-     "PERI working paper 588",
-     "https://peri.umass.edu/wp-content/uploads/2025/01/WP588.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "report",
-   "h": "Renting a house: mixed evidence",
-   "t": "A 2015 audit by Thorat and others found bias against Dalits and Muslims in Delhi. A study of online listings that year found it for Muslims, but no clear gap for Dalits.",
-   "s": [
-    [
-     "UNU-WIDER paper, 2016",
-     "https://www3.wider.unu.edu/sites/default/files/wp2016-55.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Work: the harshest proof",
-   "t": "1,313 people died cleaning sewers from 1993 to June 2025. This work still falls mostly on Dalits.",
-   "s": [
-    [
-     "MRG-IDSN report, 2026",
-     "https://idsn.org/wp-content/uploads/2026/09/MRG-IDSN-CERD-2026-India-Alternative-Report-Caste-Based-Discrimination-1.pdf"
+     "Study of urban job applications",
+     "https://gsdrc.org/document-library/urban-labour-market-discrimination/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Top jobs",
-   "t": "Scheduled Castes hold 7.2% of professor posts in central universities, against a 15% quota.",
+   "k": "Where caste stays in cities",
+   "h": "Housing",
+   "t": "16% of Scheduled Castes live in areas that are more than 80% Scheduled Caste. Older and larger cities are more divided.",
    "s": [
     [
-     "MRG-IDSN report, 2026",
-     "https://idsn.org/wp-content/uploads/2026/09/MRG-IDSN-CERD-2026-India-Alternative-Report-Caste-Based-Discrimination-1.pdf"
+     "Study of 1.5 million neighbourhoods, 2026",
+     "https://bfi.uchicago.edu/wp-content/uploads/2026/04/Residential-Segregation-and-Unequal-Access-to-Local-Public-Services-in-India.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Where caste stays in cities",
+   "h": "Dirty work",
+   "t": "67.9% of 54,574 sewer and septic tank workers in the government’s list are Scheduled Castes.",
+   "s": [
+    [
+     "Social Justice Ministry, sewer worker profile",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2085141&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Where it weakens",
+   "h": "Attitudes of the young",
+   "t": "Support for inter-caste marriage rose from 31% (2007) to 55% (2016). But only 4% of married youth had done it.",
+   "s": [
+    [
+     "CSDS-Lokniti youth study, 2016",
+     "https://www.lokniti.org/media/upload_files/KeyfindingsfromtheYouthStudy.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Where it weakens",
+   "h": "Slow mixing",
+   "t": "Separation of Scheduled Castes in cities “has marginally declined”.",
+   "s": [
+    [
+     "Study of 1.5 million neighbourhoods, 2026",
+     "https://bfi.uchicago.edu/wp-content/uploads/2026/04/Residential-Segregation-and-Unequal-Access-to-Local-Public-Services-in-India.pdf"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Why mixing matters",
-   "t": "In mixed areas of Hyderabad and Mumbai, disadvantaged families were less likely to be poor.",
+   "k": "My judgement",
+   "h": "It changes form",
+   "t": "Caste has moved from open rules to hidden networks: surnames, housing, marriage sites and job contacts (our reading).",
    "s": [
     [
-     "PERI working paper 588",
-     "https://peri.umass.edu/wp-content/uploads/2025/01/WP588.pdf"
+     "NCAER, India Human Development Survey",
+     "https://ncaer.org/publication/just-5-of-indian-marriages-are-inter-caste-survey/"
+    ],
+    [
+     "Study of urban job applications",
+     "https://gsdrc.org/document-library/urban-labour-market-discrimination/"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Finish the shift to machines",
-   "t": "Put sewer-cleaning machines in every city and hold contractors liable for each death.",
+   "h": "Nameless first screening",
+   "t": "Private and public recruiters can hide names and surnames in the first round.",
    "s": [
     [
-     "MRG-IDSN report, 2026",
-     "https://idsn.org/wp-content/uploads/2026/09/MRG-IDSN-CERD-2026-India-Alternative-Report-Caste-Based-Discrimination-1.pdf"
+     "Study of urban job applications",
+     "https://gsdrc.org/document-library/urban-labour-market-discrimination/"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Mixed public housing",
-   "t": "Allot public housing by open lottery, so that new colonies do not repeat old divisions.",
+   "h": "Machines, not men",
+   "t": "317 workers died cleaning sewers in 2021 to 2025. Make NAMASTE machines compulsory in every town.",
    "s": [
     [
-     "Ideas for India on segregation",
-     "https://www.ideasforindia.in/topics/urbanisation/residential-segregation-in-urban-india-and-persistence-of-caste-i"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Fill reserved faculty posts",
-   "t": "Publish vacancies by category every year and run time-bound recruitment drives.",
-   "s": [
-    [
-     "MRG-IDSN report, 2026",
-     "https://idsn.org/wp-content/uploads/2026/09/MRG-IDSN-CERD-2026-India-Alternative-Report-Caste-Based-Discrimination-1.pdf"
+     "Social Justice Ministry, March 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2247765&reg=3&lang=2"
     ]
    ]
   }
@@ -9695,150 +9537,141 @@
  ],
  "cse-mains-2026-gs1-20": [
   {
-   "k": "data",
-   "h": "Economic: global jobs at home",
-   "t": "India has about 2,500 global capability centres with about 3 million professionals (December 2026).",
+   "k": "Economic",
+   "h": "Gain: global jobs at home",
+   "t": "India had over 1,700 global capability centres with 19 lakh professionals in 2023-24.",
    "s": [
     [
-     "YourStory, Dec 2026",
-     "https://yourstory.com/enterprise-story/2026/12/india-2500-gcc-employing-3-million-professionals-quess-corp"
+     "Economic Survey 2025-26, chapter 7",
+     "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap07.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Economic: but only in some cities",
-   "t": "Six cities hold 88.4% of these jobs, so small-town youth gain less.",
+   "k": "Economic",
+   "h": "Cost: jobs without security",
+   "t": "Gig workers may grow from 77 lakh (2020-21) to 2.35 crore by 2029-30.",
    "s": [
     [
-     "YourStory, Dec 2026",
-     "https://yourstory.com/enterprise-story/2026/12/india-2500-gcc-employing-3-million-professionals-quess-corp"
+     "NITI Aayog gig economy report",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1837277"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Economic",
+   "h": "Cost: educated but waiting",
+   "t": "Youth unemployment is 9.9%, and 13.6% in cities (2025).",
+   "s": [
+    [
+     "PLFS Annual Report 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246009&lang=1&reg=3"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Social",
+   "h": "Study abroad",
+   "t": "12.54 lakh Indians were in foreign universities and colleges in January 2025.",
+   "s": [
+    [
+     "MEA data in Parliament, 5 February 2026",
+     "https://www.mea.gov.in/images/CPV/RS-75-02-05-02-2026-en.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Social",
+   "h": "Screens and stress",
+   "t": "The Economic Survey warns of digital addiction. The Tele-MANAS helpline has taken over 32 lakh calls.",
+   "s": [
+    [
+     "Economic Survey 2025-26, chapter 11",
+     "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap11.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Political",
+   "h": "More voice, little interest",
+   "t": "46% of youth had no interest in politics, but 15% had joined a protest in two years (2016).",
+   "s": [
+    [
+     "CSDS-Lokniti youth study, 2016",
+     "https://www.lokniti.org/media/upload_files/KeyfindingsfromtheYouthStudy.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Political",
+   "h": "Global causes, local streets",
+   "t": "Climate and gender campaigns now spread to Indian students through social media (standard text).",
+   "s": [
+    [
+     "CSDS-Lokniti youth study, 2016",
+     "https://www.lokniti.org/media/upload_files/KeyfindingsfromtheYouthStudy.pdf"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Economic: degrees without jobs",
-   "t": "29.1% of graduates were unemployed in 2022 (ILO).",
+   "k": "Cultural",
+   "h": "New style, old values",
+   "t": "61% like stylish clothes, yet 78% pray often and 84% of the married had arranged marriages.",
    "s": [
     [
-     "ILO India Employment Report 2024",
-     "https://www.ilo.org/sites/default/files/2024-08/India%20Employment%20-%20web_8%20April.pdf"
+     "CSDS-Lokniti youth study, 2016",
+     "https://www.lokniti.org/media/upload_files/KeyfindingsfromtheYouthStudy.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Economic: gig work",
-   "t": "Gig workers are expected to reach 2.35 crore by 2029-30. Many are young and lack job security.",
+   "k": "Cultural",
+   "h": "It also flows outward",
+   "t": "India’s Yoga Day proposal had 173 co-sponsors at the UN.",
    "s": [
     [
-     "Vajiram on globalisation and youth",
-     "https://vajiramandravi.com/upsc-exam/evaluate-the-impact-of-globalization-on-indian-youths-with-reference-to-social-political-economic-and-cultural-spheres/"
+     "Yoga Day note",
+     "https://www.pib.gov.in/FeaturesDeatils.aspx?NoteId=154713&ModuleId=2"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Social: study abroad",
-   "t": "Students going abroad fell from 9.08 lakh in 2023 to 6.26 lakh in 2025, which shows how global shifts affect young people’s plans.",
+   "k": "Cultural",
+   "h": "Young creators",
+   "t": "WAVES 2025 drew people from over 100 countries, with the line “Create in India, Create for the World”.",
    "s": [
     [
-     "Deccan Herald on students abroad",
-     "https://www.deccanherald.com/india/steady-decline-in-indian-students-going-abroad-for-higher-education-education-ministry-tells-rajya-sabha-3894938"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "report",
-   "h": "Social: Economic Survey 2025-26",
-   "t": "It warns of digital addiction among the young. The Tele-MANAS helpline has received over 32 lakh calls.",
-   "s": [
-    [
-     "ThePrint on Economic Survey 2025-26",
-     "https://theprint.in/health/economic-survey-flags-digital-addiction-risk-for-indias-youth-advocates-for-balance-over-bans/2839896/"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Political: online to the street",
-   "t": "In 2026, protests over the NEET paper leak were built through memes and shared online before reaching many cities.",
-   "s": [
-    [
-     "TBS on Gen Z politics",
-     "https://tbsnews.net/features/gen-z-social-media-and-south-asias-new-protest-politics-1505211?amp="
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Political: global causes",
-   "t": "Indian youth joined Fridays for Future, a climate movement that began in Sweden.",
-   "s": [
-    [
-     "Vajiram on globalisation and youth",
-     "https://vajiramandravi.com/upsc-exam/evaluate-the-impact-of-globalization-on-indian-youths-with-reference-to-social-political-economic-and-cultural-spheres/"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Cultural: craft skills at risk",
-   "t": "The share of weavers aged 18 to 35 fell from 50% to 43%.",
-   "s": [
-    [
-     "BharatNotes on globalisation",
-     "https://bharatnotes.com/subjects/society/indian-society/globalisation-social-impacts/"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Cultural: mixing, not only loss",
-   "t": "Young people adapt global forms to local taste. This is called glocalisation.",
-   "s": [
-    [
-     "Vajiram on globalisation and youth",
-     "https://vajiramandravi.com/upsc-exam/evaluate-the-impact-of-globalization-on-indian-youths-with-reference-to-social-political-economic-and-cultural-spheres/"
+     "Government on creators, February 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2224507&reg=6&lang=1"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Digital wellness in schools",
-   "t": "Bring in the Digital Wellness Curriculum proposed by the Economic Survey.",
+   "h": "Security that moves with the worker",
+   "t": "Give gig workers insurance and pension that stay when they change platforms.",
    "s": [
     [
-     "ThePrint on Economic Survey 2025-26",
-     "https://theprint.in/health/economic-survey-flags-digital-addiction-risk-for-indias-youth-advocates-for-balance-over-bans/2839896/"
+     "NITI Aayog gig economy report",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1837277"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Take global jobs to smaller cities",
-   "t": "Give office space and skilling support for capability centres beyond the six big cities.",
+   "h": "Healthy screen habits",
+   "t": "Take the SHUT Clinic model of NIMHANS to colleges, with free sessions for parents.",
    "s": [
     [
-     "YourStory, Dec 2026",
-     "https://yourstory.com/enterprise-story/2026/12/india-2500-gcc-employing-3-million-professionals-quess-corp"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Make craft pay",
-   "t": "Link young weavers to design training and online export markets.",
-   "s": [
-    [
-     "BharatNotes on globalisation",
-     "https://bharatnotes.com/subjects/society/indian-society/globalisation-social-impacts/"
+     "Economic Survey 2025-26, chapter 11",
+     "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap11.pdf"
     ]
    ]
   }
