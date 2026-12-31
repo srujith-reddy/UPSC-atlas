@@ -3826,246 +3826,282 @@
  ],
  "cse-mains-2024-gs3-06": [
   {
-   "k": "data",
-   "h": "Technology now",
-   "t": "FASTag: a radio tag on the windscreen, linked to a bank account or wallet.",
+   "k": "Technology in use",
+   "h": "FASTag",
+   "t": "A radio tag (RFID) on the windscreen. The toll is cut from a linked account (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2024 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/gs-paper-3"
+     "PIB on FASTag, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287760&amp=&lang=2&amp=&reg=48"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Advantage",
-   "t": "A full shift to FASTag can save about 12,000 crore rupees a year in fuel and time.",
+   "k": "Technology in use",
+   "h": "Reach",
+   "t": "More than 98% of toll is paid this way.",
    "s": [
     [
-     "Drishti IAS: Mains 2024 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/gs-paper-3"
+     "PIB on FASTag, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287760&amp=&lang=2&amp=&reg=48"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Limitation",
-   "t": "Cars still slow down at barriers, and tag faults cause lines.",
+   "k": "Gains and limits",
+   "h": "Gains",
+   "t": "Less waiting, less fuel burnt and a record of every payment (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2024 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/gs-paper-3"
+     "PIB on FASTag, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287760&amp=&lang=2&amp=&reg=48"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Gains and limits",
+   "h": "Limits",
+   "t": "Cars must still slow at a gate. Bad tags and low balance cause queues.",
+   "s": [
+    [
+     "PIB on barrier-free tolling, December 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357236&reg=3&lang=1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Proposed change",
+   "h": "No barrier",
+   "t": "Cameras read the number plate and a reader scans the tag at full speed.",
+   "s": [
+    [
+     "PIB on barrier-free tolling, December 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357236&reg=3&lang=1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Proposed change",
+   "h": "Now running",
+   "t": "Choryasi in Gujarat was first. Badarpur on the Delhi-Agra road joined in December 2026.",
+   "s": [
+    [
+     "PIB on the first barrier-free toll, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2257491&reg=3&lang=1"
+    ],
+    [
+     "PIB on barrier-free tolling, December 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357236&reg=3&lang=1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Proposed change",
+   "h": "Satellite tolling",
+   "t": "GNSS charges only for the distance driven (standard text).",
+   "s": [
+    [
+     "PIB, Road Ministry year review, 2025",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2209837&reg=1&lang=1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Proposed change",
+   "h": "Defaulters",
+   "t": "They get an electronic notice.",
+   "s": [
+    [
+     "PIB on barrier-free tolling, December 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357236&reg=3&lang=1"
     ]
    ]
   },
   {
-   "k": "case",
-   "h": "Change: no barriers",
-   "t": "The Surat-Bharuch stretch of NH-48 has India’s first barrier-less toll. Cameras read number plates and FASTag pays.",
+   "k": "Hazards",
+   "h": "Privacy",
+   "t": "Satellite tolling can record where every car goes (our reading).",
    "s": [
     [
-     "Drishti IAS: First barrier-less toll",
-     "https://www.drishtiias.com/state-pcs-current-affairs/indias-first-barrier-less-toll-system-launched-in-gujarat"
+     "PIB on barrier-free tolling, December 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357236&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Change: annual pass",
-   "t": "3,000 rupees a year for private cars, from August 2025.",
+   "k": "Hazards",
+   "h": "Wrong bills",
+   "t": "Dirty, fake or fancy plates can charge the wrong person (our reading).",
    "s": [
     [
-     "Drishti IAS: FASTag annual pass",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/compensation-portal-for-fastag-annual-pass-scheme"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Satellite tolling is on hold",
-   "t": "It charges by distance, but was deferred over security and privacy.",
-   "s": [
-    [
-     "Drishti IAS: Satellite tolling deferred",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-defers-gnss-based-toll-collection"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Hazards",
-   "t": "Location data can be misused, and foreign satellites bring dependence.",
-   "s": [
-    [
-     "Drishti IAS: Satellite tolling deferred",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-defers-gnss-based-toll-collection"
+     "PIB on barrier-free tolling, December 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357236&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Use NavIC",
-   "t": "Base satellite tolling on India’s own system.",
+   "h": "Delete trip data",
+   "t": "Erase travel records once the bill is settled (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Satellite tolling deferred",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-defers-gnss-based-toll-collection"
+     "PIB on barrier-free tolling, December 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357236&reg=3&lang=1"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Delete travel data",
-   "t": "Keep only the bill, and erase location after payment.",
+   "h": "Easy appeal",
+   "t": "Let drivers contest a notice online with the photo shown (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Satellite tolling deferred",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-defers-gnss-based-toll-collection"
+     "PIB on barrier-free tolling, December 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357236&reg=3&lang=1"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Easy correction",
-   "t": "Refund wrong charges in seven days, with photo proof (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: First barrier-less toll",
-     "https://www.drishtiias.com/state-pcs-current-affairs/indias-first-barrier-less-toll-system-launched-in-gujarat"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2024-gs3-12": [
   {
-   "k": "data",
-   "h": "Need",
-   "t": "Flights reach hill, island and border areas, and bring tourists, patients and trade.",
+   "k": "Need",
+   "h": "Hills and islands",
+   "t": "Where roads take a day, a flight takes an hour (our example).",
    "s": [
     [
-     "Drishti IAS: Mains 2024 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/gs-paper-3"
+     "PIB on Modified UDAN, July 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026717924201.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "UDAN, 2016",
-   "t": "Fares are capped. The government pays airlines the gap in early years.",
+   "k": "Need",
+   "h": "Small-town trade",
+   "t": "Fresh produce, tourists and patients move faster (our reading).",
    "s": [
     [
-     "Drishti IAS: 10 years of UDAN",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/10-years-of-udan-scheme"
+     "PIB on Modified UDAN, July 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026717924201.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Achievement: reach",
-   "t": "687 routes, 95 aerodromes and 1.72 crore passengers by October 2026.",
+   "k": "How UDAN works",
+   "h": "Gap money",
+   "t": "The state pays airlines the loss on a route for three years.",
    "s": [
     [
-     "Drishti IAS: 10 years of UDAN",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/10-years-of-udan-scheme"
+     "Deccan Herald on UDAN airports, December 2026",
+     "https://www.deccanherald.com/india/govt-says-18-airports-under-udan-do-not-have-scheduled-flights-now-4269961"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Achievement: airports",
-   "t": "74 in 2014, and 166 in 2026.",
+   "k": "How UDAN works",
+   "h": "Fare cap",
+   "t": "Some seats are sold at a fixed low fare (standard text).",
    "s": [
     [
-     "Drishti IAS: 10 years of UDAN",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/10-years-of-udan-scheme"
+     "PIB on Modified UDAN, July 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026717924201.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "North-East",
-   "t": "90 routes are working.",
+   "k": "Achievements",
+   "h": "Reach",
+   "t": "679 routes, 95 airports and heliports, and 1.68 crore flyers.",
    "s": [
     [
-     "Drishti IAS: 10 years of UDAN",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/10-years-of-udan-scheme"
-    ]
-   ]
-  },
-  {
-   "k": "report",
-   "h": "CAG’s warning",
-   "t": "Only 7 to 10% of routes survived after the support ended.",
-   "s": [
-    [
-     "Drishti IAS: Modified UDAN",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/modified-udan-scheme-1"
+     "PIB on Modified UDAN, July 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026717924201.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Closed routes",
-   "t": "327 of 663 routes were not in use by February 2026.",
+   "k": "Achievements",
+   "h": "Airports",
+   "t": "From 74 in 2014 to 165 in July 2026.",
    "s": [
     [
-     "Drishti IAS: Modified UDAN",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/modified-udan-scheme-1"
+     "PIB on Modified UDAN, July 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026717924201.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Modified UDAN, 2026",
-   "t": "28,840 crore rupees for ten years: 100 airports, 200 helipads and support for up to five years.",
+   "k": "Achievements",
+   "h": "Next phase",
+   "t": "Modified UDAN: ₹28,840 crore till 2035-36, for 100 airports and 200 helipads.",
    "s": [
     [
-     "Drishti IAS: 10 years of UDAN",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/10-years-of-udan-scheme"
+     "PIB on Modified UDAN, July 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026717924201.pdf"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Limits",
+   "h": "CAG, 2023",
+   "t": "403 of 774 routes never began. Only 54 lasted beyond three years.",
+   "s": [
+    [
+     "Moneylife on the CAG audit of UDAN, 2023",
+     "https://moneylife.in/article/only-52-percentage-of-awarded-routes-under-udan-scheme-commenced-operations-cag/71678.html"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Limits",
+   "h": "Now",
+   "t": "18 airports have no scheduled flight. 191 routes have stopped.",
+   "s": [
+    [
+     "Deccan Herald on UDAN airports, December 2026",
+     "https://www.deccanherald.com/india/govt-says-18-airports-under-udan-do-not-have-scheduled-flights-now-4269961"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Choose routes by demand",
-   "t": "Start where a road or rail trip takes over six hours (our suggestion).",
+   "h": "Taper, don’t cut",
+   "t": "Reduce the subsidy step by step over five years, if seats are filling up (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Modified UDAN",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/modified-udan-scheme-1"
+     "Deccan Herald on UDAN airports, December 2026",
+     "https://www.deccanherald.com/india/govt-says-18-airports-under-udan-do-not-have-scheduled-flights-now-4269961"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Cut fuel tax",
-   "t": "States should lower VAT on jet fuel, as fuel is about 40% of cost.",
+   "h": "Right plane",
+   "t": "Use 9 to 19 seat planes on thin routes (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Regional air connectivity",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/boosting-regional-air-connectivity"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Small aircraft",
-   "t": "Lease 19 to 40-seat planes for short runways.",
-   "s": [
-    [
-     "Drishti IAS: 10 years of UDAN",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/10-years-of-udan-scheme"
+     "PIB on Modified UDAN, July 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026717924201.pdf"
     ]
    ]
   }

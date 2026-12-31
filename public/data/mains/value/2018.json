@@ -3395,216 +3395,260 @@
  ],
  "cse-mains-2018-gs3-12": [
   {
-   "k": "case",
-   "h": "Protectionism in 2018",
-   "t": "The US put 25% duty on steel, and 10% on aluminium. Taxes on billions of dollars of other goods followed.",
+   "k": "The events",
+   "h": "Protectionism",
+   "t": "The US put extra duties on steel and on Chinese goods in 2018 (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2018 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-3-2018"
+     "Al Jazeera on the India-US deal, December 2026",
+     "https://aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Currency manipulation",
-   "t": "A country keeps its money cheap to sell more, as China was said to do.",
+   "k": "The events",
+   "h": "Currency list",
+   "t": "In April 2018 the US put India on its watch list with China.",
    "s": [
     [
-     "Drishti IAS: Mains 2018 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-3-2018"
+     "Jamaica Observer on the US currency list, 2018",
+     "https://www.jamaicaobserver.com/2018/04/17/us-adds-india-to-currency-watch-list-with-china/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Effect: exports and jobs",
-   "t": "When buyers put up walls, Indian exports fall. When China’s money is cheap, its goods flood India.",
+   "k": "The events",
+   "h": "Now",
+   "t": "India is not on the US list of July 2026.",
    "s": [
     [
-     "Drishti IAS: Mains 2018 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-3-2018"
+     "US Treasury currency report, July 2026",
+     "https://home.treasury.gov/news/press-releases/sb0574"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Effect: rupee and prices",
-   "t": "Investors move money to the US, the rupee falls, and oil costs more.",
+   "k": "Effect on stability",
+   "h": "Exports and jobs",
+   "t": "US duty on many Indian goods reached 50% in 2025.",
    "s": [
     [
-     "Drishti IAS: Mains 2018 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-3-2018"
+     "Al Jazeera on the India-US deal, December 2026",
+     "https://aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "It came back",
-   "t": "US duty on Indian goods reached 50% in 2025.",
+   "k": "Effect on stability",
+   "h": "Rupee",
+   "t": "It touched a low of 96.96 a dollar in May 2026, then recovered to 92.93.",
    "s": [
     [
-     "Drishti IAS: India-US trade deal, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-us-trade-deal-2026"
+     "Business Standard on the rupee, December 2026",
+     "https://www.business-standard.com/finance/news/rupee-recoups-over-half-of-2026-losses-on-rbi-intervention-foreign-flows-126123000887_1.html"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Cushion",
-   "t": "Services exports and strong bank accounts helped. The current account gap was only 0.8% of GDP in early 2025-26.",
+   "k": "Effect on stability",
+   "h": "Prices",
+   "t": "A weak rupee makes oil dear. The RBI sees 5.3% inflation in 2026-27.",
    "s": [
     [
-     "Drishti IAS: India’s fiscal sustainability, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/rethinking-indias-fiscal-sustainability"
+     "RBI policy statement, December 2026",
+     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Effect on stability",
+   "h": "Limits on the RBI",
+   "t": "Buying dollars to hold the rupee can be called manipulation (our reading).",
+   "s": [
+    [
+     "Jamaica Observer on the US currency list, 2018",
+     "https://www.jamaicaobserver.com/2018/04/17/us-adds-india-to-currency-watch-list-with-china/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "India’s cushions",
+   "h": "Reserves",
+   "t": "A record $785.7 billion in September 2026.",
+   "s": [
+    [
+     "Business Standard on the rupee, December 2026",
+     "https://www.business-standard.com/finance/news/rupee-recoups-over-half-of-2026-losses-on-rbi-intervention-foreign-flows-126123000887_1.html"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "India’s cushions",
+   "h": "Current account gap",
+   "t": "Only around 1% of GDP.",
+   "s": [
+    [
+     "RBI policy statement, December 2026",
+     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "India’s cushions",
+   "h": "Service exports",
+   "t": "They rose to 10% of GDP in early 2025-26.",
+   "s": [
+    [
+     "Economic Survey 2025-26 on services",
+     "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap07.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Spread the buyers",
+   "t": "Use the new UK and EU deals to cut reliance on one market.",
+   "s": [
+    [
+     "PIB, Commerce year review, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353688&amp=&lang=2&amp=&reg=48"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "More buyers",
-   "t": "Do not depend on one market. Use the EU, UK and Gulf pacts.",
+   "h": "Trade in rupees",
+   "t": "Settle oil bills in rupees or dirhams where the seller agrees (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Export competitiveness, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/the-blueprint-for-indian-export-competitiveness"
+     "Business Standard on the rupee, December 2026",
+     "https://www.business-standard.com/finance/news/rupee-recoups-over-half-of-2026-losses-on-rbi-intervention-foreign-flows-126123000887_1.html"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Quick action on dumping",
-   "t": "Decide anti-dumping cases in months, with help for small producers.",
-   "s": [
-    [
-     "Drishti IAS: India’s manufacturing, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-manufacturing-sector"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Keep reserves and trade in rupees",
-   "t": "Reserves smooth sudden outflows, and rupee trade lowers dollar need.",
-   "s": [
-    [
-     "Drishti IAS: RBI Annual Report 2025-26",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rbi-annual-report-2025-26"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2018-gs3-01": [
   {
-   "k": "data",
-   "h": "Why it comes first",
-   "t": "Light, clean kitchens and cold storage of vaccines help health, schooling and work.",
+   "k": "Why energy is the base of the SDGs",
+   "h": "Goal 7",
+   "t": "Clean and cheap energy for all by 2030.",
    "s": [
     [
-     "Drishti IAS: SDG progress report, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/20th-statistics-day-and-sdgs-national-indicator-framework-progress-report-2026"
+     "PIB on household electricity, December 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353602&reg=48&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Why energy is the base of the SDGs",
+   "h": "Links",
+   "t": "Light helps study, a fridge keeps vaccines, clean fuel saves lungs (our example).",
+   "s": [
+    [
+     "PIB on household electricity, December 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353602&reg=48&lang=1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Progress by each word",
    "h": "Access",
-   "t": "100% of homes have electricity.",
+   "t": "2.86 crore homes were joined to the grid under Saubhagya.",
    "s": [
     [
-     "Drishti IAS: SDG progress report, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/20th-statistics-day-and-sdgs-national-indicator-framework-progress-report-2026"
+     "PIB on household electricity, December 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353602&reg=48&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Modern cooking",
-   "t": "Over 12 crore Ujjwala refills in March-June 2026.",
+   "k": "Progress by each word",
+   "h": "Reliable",
+   "t": "Village supply rose from about 12.5 hours a day in 2013-14 to 22.6 hours in 2025-26.",
    "s": [
     [
-     "Drishti IAS: India’s energy security, Dec 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-energy-security-1"
+     "PIB on household electricity, December 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353602&reg=48&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Progress by each word",
+   "h": "Affordable",
+   "t": "LED bulbs at ₹70 and rooftop solar for 75 lakh homes.",
+   "s": [
+    [
+     "PIB on ten years of UJALA, 2025",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/jan/doc202516481801.pdf"
+    ],
+    [
+     "PIB, Renewable Energy year review, 2026",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2355165&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Progress by each word",
    "h": "Sustainable",
-   "t": "Clean power per person rose from 64 to 193 watts in 2014-26.",
+   "t": "55.9% of power capacity is non-fossil.",
    "s": [
     [
-     "Drishti IAS: SDG progress report, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/20th-statistics-day-and-sdgs-national-indicator-framework-progress-report-2026"
+     "PIB, Renewable Energy year review, 2026",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2355165&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Efficient",
-   "t": "Energy used for each rupee of GDP fell by almost half since 2015-16.",
+   "k": "Gaps",
+   "h": "Capacity is not output",
+   "t": "Solar works only by day, so coal still makes most of the power (standard text).",
    "s": [
     [
-     "Drishti IAS: SDG progress report, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/20th-statistics-day-and-sdgs-national-indicator-framework-progress-report-2026"
+     "PIB, Renewable Energy year review, 2026",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2355165&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Gap: reliable",
-   "t": "Power is not steady everywhere, and State power companies owed over 9 billion dollars in 2025.",
+   "k": "Gaps",
+   "h": "Cooking",
+   "t": "Many poor homes with a gas link still burn wood when refills cost more (standard text).",
    "s": [
     [
-     "Drishti IAS: Renewable transition, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/india-s-renewable-energy-transition-1"
+     "PIB on household electricity, December 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353602&reg=48&lang=1"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Measure hours, not poles",
+   "t": "Publish daily supply hours for every village feeder (our suggestion).",
+   "s": [
+    [
+     "PIB on household electricity, December 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353602&reg=48&lang=1"
     ]
    ],
    "top": 1
-  },
-  {
-   "k": "way",
-   "h": "Count hours, not only wires",
-   "t": "Publish hours of supply for each village.",
-   "s": [
-    [
-     "Drishti IAS: SDG progress report, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/20th-statistics-day-and-sdgs-national-indicator-framework-progress-report-2026"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Prepaid smart meters",
-   "t": "They cut theft and losses of State companies.",
-   "s": [
-    [
-     "Drishti IAS: Coal and thermal plants",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/coal-and-thermal-power-plants-in-india"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Cheaper second cylinder",
-   "t": "Give Ujjwala homes more help on refills, and not only the first link (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: India’s energy security, Dec 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-energy-security-1"
-    ]
-   ]
   }
  ],
  "cse-mains-2018-gs3-03": [

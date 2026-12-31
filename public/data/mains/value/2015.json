@@ -3242,242 +3242,256 @@
  ],
  "cse-mains-2015-gs3-08": [
   {
-   "k": "data",
-   "h": "Make in India today",
-   "t": "Manufacturing is 16 to 17% of GDP. The goal was 25%.",
+   "k": "Why skills matter",
+   "h": "Gap",
+   "t": "CAG: only 41% of 56 lakh certified trainees got placed under PMKVY.",
    "s": [
     [
-     "Drishti IAS: India’s manufacturing pivot, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-manufacturing-pivot"
+     "PRS on the CAG audit of PMKVY",
+     "https://prsindia.org/policy/report-summaries/skill-development-under-pm-kaushal-vikas-yojana"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Why skills decide",
-   "t": "Only 4.9% of youth have formal vocational training.",
+   "k": "Why skills matter",
+   "h": "Reason",
+   "t": "Courses were chosen without checking which jobs were open.",
    "s": [
     [
-     "Drishti IAS: India’s manufacturing, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-manufacturing-sector"
+     "PRS on the CAG audit of PMKVY",
+     "https://prsindia.org/policy/report-summaries/skill-development-under-pm-kaushal-vikas-yojana"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Skill India’s weak spot",
-   "t": "Only 48% of ITI seats are filled.",
+   "k": "Why skills matter",
+   "h": "Need",
+   "t": "Modern machines need trained hands (our reading).",
    "s": [
     [
-     "Drishti IAS: The middle-income trap",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-growth-challenge-the-middle-income-trap"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Why labour reform matters",
-   "t": "The limit for free retrenchment moved from 100 to 300 workers, so that firms can grow.",
-   "s": [
-    [
-     "Drishti IAS: Labour codes in force, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/implementing-labour-reforms-in-india"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "But reform cuts both ways",
-   "t": "Ten trade unions said that it weakens protection.",
-   "s": [
-    [
-     "Drishti IAS: Labour codes in force, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/implementing-labour-reforms-in-india"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Not enough by themselves",
-   "t": "Credit, power and freight also matter. Small firms face a 30 lakh crore credit gap.",
-   "s": [
-    [
-     "Drishti IAS: India’s manufacturing, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-manufacturing-sector"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Where it worked",
-   "t": "Phone factories trained women on the job. They are 70% of the workers there.",
-   "s": [
-    [
-     "Drishti IAS: Semicon 2.0",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/cabinet-approves-semicon-20"
+     "NITI Aayog on manufacturing sectors, August 2026",
+     "https://www.niti.gov.in/sites/default/files/2026-08/Key-Sectors-to-Position-India-as-a-Global-Manufacturing-Hub.pdf"
     ]
    ]
+  },
+  {
+   "k": "Why labour reform matters",
+   "h": "Before",
+   "t": "29 laws. Firms stayed small to escape them (standard text).",
+   "s": [
+    [
+     "PIB on the Labour Codes, November 2025",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251121701501.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why labour reform matters",
+   "h": "Now",
+   "t": "Four Labour Codes, in force from 21 November 2025.",
+   "s": [
+    [
+     "PIB on the Labour Codes, November 2025",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251121701501.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why labour reform matters",
+   "h": "Balance",
+   "t": "A floor wage for all, and fixed-term workers with equal benefits.",
+   "s": [
+    [
+     "PIB on the Labour Codes, November 2025",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251121701501.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "These two are not enough",
+   "h": "Other needs",
+   "t": "Land, power, ports, credit and steady taxes (our reading).",
+   "s": [
+    [
+     "NITI Aayog on manufacturing sectors, August 2026",
+     "https://www.niti.gov.in/sites/default/files/2026-08/Key-Sectors-to-Position-India-as-a-Global-Manufacturing-Hub.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "These two are not enough",
+   "h": "Import of parts",
+   "t": "PLI gains are still mostly in final assembly in some sectors.",
+   "s": [
+    [
+     "NITI Aayog study of PLI, November 2026",
+     "https://www.niti.gov.in/sites/default/files/2026-11/Impact-Assessment-of-PLI-Schemes.pdf"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Training inside factories",
-   "t": "Pay firms per trained worker who stays a year.",
+   "h": "Train inside factories",
+   "t": "Pay for a course only after six months in a job (our suggestion).",
    "s": [
     [
-     "Drishti IAS: The middle-income trap",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-growth-challenge-the-middle-income-trap"
+     "PRS on the CAG audit of PMKVY",
+     "https://prsindia.org/policy/report-summaries/skill-development-under-pm-kaushal-vikas-yojana"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Security with flexibility",
-   "t": "Easier exit only with a working re-skilling fund and unemployment cover.",
+   "h": "State rules",
+   "t": "Help States frame matching rules under the Codes (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Labour codes in force, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/implementing-labour-reforms-in-india"
+     "PIB on the Labour Codes, November 2025",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251121701501.pdf"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2015-gs3-10": [
   {
-   "k": "data",
-   "h": "Role",
-   "t": "Over 270 working zones, 28 lakh jobs, and over one-third of goods exports in recent years.",
+   "k": "Why SEZs matter",
+   "h": "Law",
+   "t": "SEZ Act, 2005. 368 zones are notified.",
    "s": [
     [
-     "Drishti IAS: Recalibrating SEZs, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/recalibrating-sezs-for-viksit-bharat-2047"
+     "PIB on SEZs, March 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246386&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Tax issue: benefits ended",
-   "t": "The 15% tax for new factories anywhere (2019) took away the SEZ’s edge.",
+   "k": "Why SEZs matter",
+   "h": "Exports",
+   "t": "₹11.70 lakh crore in nine months of 2025-26, up 32.02%.",
    "s": [
     [
-     "Drishti IAS: Recalibrating SEZs, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/recalibrating-sezs-for-viksit-bharat-2047"
+     "PIB on SEZs, March 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246386&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Tax issue: home market",
-   "t": "Sales inside India pay full customs duty, while ASEAN goods may enter free.",
+   "k": "Taxation",
+   "h": "Promise broken",
+   "t": "The tax holiday was cut in 2011-12, when MAT and dividend tax were applied.",
    "s": [
     [
-     "Drishti IAS: Recalibrating SEZs, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/recalibrating-sezs-for-viksit-bharat-2047"
-    ],
-    [
-     "Drishti IAS: Reforming SEZs",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/reforming-special-economic-zones-in-india"
+     "PIB on SEZ taxes, 2014",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=108615"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Law issue",
-   "t": "A new law (DESH Bill, 2022) to replace the 2005 Act is still pending.",
+   "k": "Taxation",
+   "h": "Home sales",
+   "t": "Goods sold inside India pay full customs duty, so spare capacity lies idle.",
    "s": [
     [
-     "Drishti IAS: Reforming SEZs",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/reforming-special-economic-zones-in-india"
+     "PIB on SEZs, March 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246386&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Administration issue: land misuse",
-   "t": "CAG found 5,402 hectares (14%) taken out and used for other business.",
+   "k": "Law and administration",
+   "h": "Land",
+   "t": "CAG in 2014 asked for a review of land policy, as much SEZ land was unused or diverted.",
    "s": [
     [
-     "Drishti IAS: Recalibrating SEZs, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/recalibrating-sezs-for-viksit-bharat-2047"
+     "Business Standard on the CAG audit of SEZ land, 2014",
+     "https://www.business-standard.com/article/economy-policy/cag-for-review-of-sez-policy-on-land-114112801078_1.html"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Idle zones",
-   "t": "Over 60% of notified zones were not working.",
+   "k": "Law and administration",
+   "h": "Many offices",
+   "t": "State clearances are still needed for land, water and power (standard text).",
    "s": [
     [
-     "Drishti IAS: Reforming SEZs",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/reforming-special-economic-zones-in-india"
+     "PIB on the SEZ policy report, 2018",
+     "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1553186"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Law and administration",
+   "h": "Trade rules",
+   "t": "Export-linked tax breaks can break WTO rules (standard text).",
+   "s": [
+    [
+     "PIB on the SEZ policy report, 2018",
+     "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1553186"
     ]
    ]
   },
   {
-   "k": "committee",
-   "h": "Baba Kalyani Committee, 2018",
-   "t": "Rename them Employment and Economic Enclaves, with separate rules for factories and services.",
+   "k": "Reform so far",
+   "h": "Baba Kalyani report, 2018",
+   "t": "Shift the focus from exports alone to jobs and industry (standard text).",
    "s": [
     [
-     "Drishti IAS: Reforming SEZs",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/reforming-special-economic-zones-in-india"
+     "PIB on the SEZ policy report, 2018",
+     "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1553186"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Recent repair",
-   "t": "Land need for chip units was cut from 50 to 10 hectares in 2025.",
+   "k": "Reform so far",
+   "h": "Budget 2026-27",
+   "t": "One-time sale in India at lower duty, up to a share of exports.",
    "s": [
     [
-     "Drishti IAS: Reforming SEZs",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/reforming-special-economic-zones-in-india"
+     "PIB on SEZs, March 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246386&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Let them sell at home",
-   "t": "Charge duty only on imported inputs, and not on the whole product.",
+   "h": "Duty on parts only",
+   "t": "For home sales, tax the imported parts and not the full product (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Recalibrating SEZs, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/recalibrating-sezs-for-viksit-bharat-2047"
+     "PIB on SEZs, March 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246386&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Easy exit",
-   "t": "Return idle land to the State in a fixed time for other factories.",
+   "h": "Free idle land",
+   "t": "Let part of a zone be used by normal factories (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Reforming SEZs",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/reforming-special-economic-zones-in-india"
+     "Business Standard on the CAG audit of SEZ land, 2014",
+     "https://www.business-standard.com/article/economy-policy/cag-for-review-of-sez-policy-on-land-114112801078_1.html"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Judge by jobs and exports",
-   "t": "Give benefits for new jobs and technology, and not for location.",
-   "s": [
-    [
-     "Drishti IAS: Reforming SEZs",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/reforming-special-economic-zones-in-india"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2015-gs3-07": [
@@ -3603,135 +3617,122 @@
  ],
  "cse-mains-2015-gs3-09": [
   {
-   "k": "data",
-   "h": "The fall",
-   "t": "About 18 rupees a unit in 2010, 2.44 in 2017, and under 2 in December 2020.",
+   "k": "Why costs fell",
+   "h": "Reverse auctions",
+   "t": "Firms compete to sell at the lowest price. SECI runs the bids.",
    "s": [
     [
-     "Drishti IAS: India’s solar growth, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-solar-growth-enters-a-new-era"
-    ],
-    [
-     "Drishti IAS: India’s solar sector",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-s-solar-sector"
+     "PIB on solar power, November 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10505_20261117_09330401.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Factor: cheaper panels and loans",
-   "t": "Panel prices and interest cost came down.",
+   "k": "Why costs fell",
+   "h": "Scale",
+   "t": "Large plants in China brought panel prices down (standard text).",
    "s": [
     [
-     "Drishti IAS: India’s solar sector",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-s-solar-sector"
+     "SaurEnergy on the IRENA cost report, 2025",
+     "https://www.saurenergy.com/solar-energy-news/india-sees-91-drop-in-utility-scale-solar-lcoe-since-2010-irena-9529963"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Factor: open bidding",
-   "t": "Solar Energy Corporation’s auctions brought sharp competition.",
+   "k": "Why costs fell",
+   "h": "Solar parks",
+   "t": "Land and lines come ready, so the risk and the loan cost fall.",
    "s": [
     [
-     "Drishti IAS: India’s solar growth, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-solar-growth-enters-a-new-era"
+     "PIB on solar power, November 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10505_20261117_09330401.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Factor: ready parks",
-   "t": "Land and lines are given in solar parks.",
+   "k": "Why costs fell",
+   "h": "Result",
+   "t": "From ₹18 a unit in 2010 to a low of ₹1.99 in 2020.",
    "s": [
     [
-     "Drishti IAS: India’s solar growth, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-solar-growth-enters-a-new-era"
+     "PIB on solar power, November 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10505_20261117_09330401.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Effect on thermal: cost",
-   "t": "A new coal plant costs 8.34 crore rupees a MW, far more than solar.",
+   "k": "Effect on coal power",
+   "h": "Fewer hours",
+   "t": "Coal plants must slow down at noon and rush up at dusk. This wears them out (standard text).",
    "s": [
     [
-     "Drishti IAS: Coal and thermal plants",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/coal-and-thermal-power-plants-in-india"
+     "PIB on solar power, November 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10505_20261117_09330401.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Effect on thermal: less new building",
-   "t": "Coal capacity missed its targets by 54% a year on average, and private firms gave 7%.",
+   "k": "Effect on coal power",
+   "h": "Still needed",
+   "t": "India plans for 3,07,000 MW of coal and lignite power by 2034-35.",
    "s": [
     [
-     "Drishti IAS: Coal and thermal plants",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/coal-and-thermal-power-plants-in-india"
+     "PIB on coal power needed by 2035",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2225430&reg=3&lang=1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Effect on coal power",
+   "h": "New role",
+   "t": "From running all day to backing up the evening (our reading).",
+   "s": [
+    [
+     "PIB on coal power needed by 2035",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2225430&reg=3&lang=1"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "But coal did not collapse",
-   "t": "Plants ran at 68% in 2023-24, up from 53%, as demand grew.",
+   "k": "Effect on related trades",
+   "h": "Panel makers",
+   "t": "Capacity rose from 2.3 GW in 2014 to about 172 GW in March 2026.",
    "s": [
     [
-     "Drishti IAS: Coal and thermal plants",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/coal-and-thermal-power-plants-in-india"
+     "PIB on solar growth, July 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026731939601.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Power firms change",
-   "t": "NTPC plans 60 GW of renewables by 2032.",
+   "k": "Effect on related trades",
+   "h": "Coal towns",
+   "t": "Railways and coal States lose income over time (our reading).",
    "s": [
     [
-     "Drishti IAS: Coal transition",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/navigating-the-coal-transition-for-energy-security"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Related industry",
-   "t": "Coal gives 49% of rail freight income, so its fall will hurt the railways too.",
-   "s": [
-    [
-     "Drishti IAS: Coal transition",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/navigating-the-coal-transition-for-energy-security"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "New job for coal plants",
-   "t": "Pay them to start and stop fast in the evening, when the sun is down.",
-   "s": [
-    [
-     "Drishti IAS: Grid bottlenecks, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/grid-bottlenecks-in-indias-renewable-energy-expansion"
+     "PIB on coal power needed by 2035",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2225430&reg=3&lang=1"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Reuse old sites",
-   "t": "Put solar and batteries on the land and lines of closed plants.",
+   "h": "Pay for being ready",
+   "t": "Pay coal plants for quick starts in the evening, not for units alone (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Coal transition",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/navigating-the-coal-transition-for-energy-security"
+     "PIB on coal power needed by 2035",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2225430&reg=3&lang=1"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2015-gs3-03": [

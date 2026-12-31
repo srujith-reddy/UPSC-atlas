@@ -3191,123 +3191,135 @@
  ],
  "cse-mains-2016-gs3-05": [
   {
-   "k": "data",
-   "h": "Need: capital",
-   "t": "Investment is about 30% of GDP, and the private share is falling.",
+   "k": "Why India needs FDI",
+   "h": "Fills the gap",
+   "t": "It brings money that need not be paid back like a loan (standard text).",
    "s": [
     [
-     "Drishti IAS: India’s fiscal sustainability, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/rethinking-indias-fiscal-sustainability"
+     "PIB on foreign investment, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2328842&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Need: technology and exports",
-   "t": "FDI-led phone making turned India into the second largest maker.",
+   "k": "Why India needs FDI",
+   "h": "Technology",
+   "t": "Phone making grew after foreign firms came in (our reading).",
    "s": [
     [
-     "Drishti IAS: 12 years of Make in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/12-years-of-make-in-india"
+     "PIB on PLI results, November 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10475_20261113_17460301.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Inflow",
-   "t": "Over 1.12 trillion dollars from April 2000 to September 2025. H1 of 2025-26 rose 18%.",
+   "k": "Why India needs FDI",
+   "h": "Flow",
+   "t": "A record $94.53 billion in 2025-26. The 12-year total is $843 billion.",
    "s": [
     [
-     "Drishti IAS: FDI trends in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/fdi-trends-in-india"
+     "PIB on foreign investment, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2328842&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Gap between MoU and money: POSCO",
-   "t": "The Korean firm left its Odisha steel plan, after delays in land and mining rights.",
+   "k": "Why MoUs do not turn into money",
+   "h": "Not binding",
+   "t": "An MoU is only a statement of intent (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2016 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2016/general-studies-paper-3-2016"
+     "Business Standard on Vibrant Gujarat, 2017",
+     "https://www.business-standard.com/article/economy-policy/gujarat-summit-numbers-do-not-add-up-117010700433_1.html"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Other reasons",
-   "t": "Titles that are not clear, sudden rule changes and old tax claims.",
+   "k": "Why MoUs do not turn into money",
+   "h": "Case",
+   "t": "Gujarat claimed 66% of 51,738 MoUs over seven summits. The press questioned the count.",
    "s": [
     [
-     "Drishti IAS: India’s appeal for FDI, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-fdi-attractiveness"
+     "Business Standard on Vibrant Gujarat, 2017",
+     "https://www.business-standard.com/article/economy-policy/gujarat-summit-numbers-do-not-add-up-117010700433_1.html"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Uneven spread",
-   "t": "Maharashtra gets about 30%.",
+   "k": "Why MoUs do not turn into money",
+   "h": "Land and clearances",
+   "t": "Delays kill projects. Stalled ones reached 7% of GDP in 2014.",
    "s": [
     [
-     "Drishti IAS: FDI trends in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/fdi-trends-in-india"
+     "Economic Survey 2014-15 on stalled projects",
+     "https://www.indiabudget.gov.in/budget2015-2016/es2014-15/echapvol1-04.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Steps",
-   "t": "National Single Window, land bank of over 4,500 parks, and Jan Vishwas law.",
+   "k": "Why MoUs do not turn into money",
+   "h": "Tax shocks",
+   "t": "The backdated tax on Vodafone scared investors (standard text).",
    "s": [
     [
-     "Drishti IAS: India’s appeal for FDI, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-fdi-attractiveness"
-    ],
+     "PIB on foreign investment, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2328842&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Steps already taken",
+   "h": "One window",
+   "t": "8.5 lakh approvals given through the National Single Window.",
+   "s": [
     [
-     "Drishti IAS: India’s manufacturing pivot, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-manufacturing-pivot"
+     "PIB on foreign investment, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2328842&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Steps already taken",
+   "h": "Open sectors",
+   "t": "17 sectors moved to the automatic route. Insurance is open up to 100%.",
+   "s": [
+    [
+     "PIB on foreign investment, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2328842&reg=48&lang=2"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Sign only when land is ready",
-   "t": "States should publish each MoU with its land, water and power status.",
+   "h": "Publish each MoU",
+   "t": "A public list with land, clearance and money spent, updated every quarter (our suggestion).",
    "s": [
     [
-     "Drishti IAS: India’s appeal for FDI, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-fdi-attractiveness"
+     "Business Standard on Vibrant Gujarat, 2017",
+     "https://www.business-standard.com/article/economy-policy/gujarat-summit-numbers-do-not-add-up-117010700433_1.html"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "No tax on past years",
-   "t": "Give advance rulings that bind the tax office.",
+   "h": "Ready plots",
+   "t": "Sell plots with power, water and green clearance in place (our suggestion).",
    "s": [
     [
-     "Drishti IAS: India’s appeal for FDI, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-fdi-attractiveness"
+     "PIB on foreign investment, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2328842&reg=48&lang=2"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "A named officer",
-   "t": "One relationship manager for each project, with a time limit (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: India’s appeal for FDI, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-fdi-attractiveness"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2016-gs3-01": [
@@ -3763,109 +3775,134 @@
  ],
  "cse-mains-2016-gs3-11": [
   {
-   "k": "data",
-   "h": "Then",
-   "t": "48.85 GW in 2016, against a target of 175 GW by 2022.",
+   "k": "Status of renewable energy",
+   "h": "Share now",
+   "t": "Non-fossil sources are 55.9% of 569.35 GW, in November 2026.",
    "s": [
     [
-     "Drishti IAS: Mains 2016 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2016/general-studies-paper-3-2016"
+     "PIB, Renewable Energy year review, 2026",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2355165&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Now",
-   "t": "About 299 GW with large dams in September 2026: 171 GW sun and 59 GW wind.",
+   "k": "Status of renewable energy",
+   "h": "Solar and wind",
+   "t": "175 GW and 56.09 GW.",
    "s": [
     [
-     "Drishti IAS: Renewable transition, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/india-s-renewable-energy-transition-1"
+     "PIB, Renewable Energy year review, 2026",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2355165&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Target",
-   "t": "500 GW of non-fossil power by 2030, and net zero by 2070.",
+   "k": "Status of renewable energy",
+   "h": "Best year",
+   "t": "51.69 GW was added in 2026.",
    "s": [
     [
-     "Drishti IAS: India’s solar growth, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-solar-growth-enters-a-new-era"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "scheme",
-   "h": "LED programme: UJALA, 2015",
-   "t": "Over 36.87 crore bulbs were given.",
-   "s": [
-    [
-     "Drishti IAS: 10 years of UJALA",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/10-years-of-ujala-and-slnp"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "LED: price",
-   "t": "Fell from 450 to 70 rupees through bulk buying.",
-   "s": [
-    [
-     "Drishti IAS: 10 years of UJALA",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/10-years-of-ujala-and-slnp"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "LED: gain",
-   "t": "47,883 million units and 19,153 crore rupees saved a year.",
-   "s": [
-    [
-     "Drishti IAS: 10 years of UJALA",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/10-years-of-ujala-and-slnp"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "LED: less need for plants",
-   "t": "Peak demand is down by 9,586 MW.",
-   "s": [
-    [
-     "Drishti IAS: 10 years of UJALA",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/10-years-of-ujala-and-slnp"
+     "PIB, Renewable Energy year review, 2026",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2355165&reg=48&lang=2"
     ]
    ]
+  },
+  {
+   "k": "Targets",
+   "h": "2022 target",
+   "t": "175 GW. It was missed on time (standard text).",
+   "s": [
+    [
+     "PIB on solar growth, July 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026731939601.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Targets",
+   "h": "2030 target",
+   "t": "500 GW of non-fossil capacity.",
+   "s": [
+    [
+     "PIB on solar growth, July 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026731939601.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Targets",
+   "h": "2070",
+   "t": "Net zero emissions.",
+   "s": [
+    [
+     "PIB on solar growth, July 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026731939601.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "Why the LED programme matters",
+   "h": "Reach",
+   "t": "36.87 crore bulbs given out. Homes save ₹19,153 crore a year.",
+   "s": [
+    [
+     "PIB on ten years of UJALA, 2025",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/jan/doc202516481801.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why the LED programme matters",
+   "h": "Price",
+   "t": "About ₹450 to 500 in 2014. UJALA sold them at ₹70.",
+   "s": [
+    [
+     "PIB on ten years of UJALA, 2025",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/jan/doc202516481801.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why the LED programme matters",
+   "h": "Method",
+   "t": "Bulk buying through open bids, with no direct subsidy (standard text).",
+   "s": [
+    [
+     "PIB on ten years of UJALA, 2025",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/jan/doc202516481801.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why the LED programme matters",
+   "h": "Market changed",
+   "t": "407.92 crore LED bulbs were sold in the open market.",
+   "s": [
+    [
+     "PIB on ten years of UJALA, 2025",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/jan/doc202516481801.pdf"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Repeat with fans and coolers",
-   "t": "Bulk buying of five-star fans, pumps and ACs.",
+   "h": "Same trick for fans",
+   "t": "Bulk-buy low-power fans, as every home runs one for months (our suggestion).",
    "s": [
     [
-     "Drishti IAS: 10 years of UJALA",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/10-years-of-ujala-and-slnp"
+     "PIB on ten years of UJALA, 2025",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/jan/doc202516481801.pdf"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Collect old bulbs",
-   "t": "Exchange points, as LEDs and CFLs become e-waste (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: 10 years of UJALA",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/10-years-of-ujala-and-slnp"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2016-gs3-09": [

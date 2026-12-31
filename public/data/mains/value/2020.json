@@ -3292,131 +3292,127 @@
  ],
  "cse-mains-2020-gs3-16": [
   {
-   "k": "data",
-   "h": "Benefit: price",
-   "t": "About 35 dollars for a unit of 1,000 kWh in India, against 44 in the world.",
+   "k": "Benefits over coal, gas and big dams",
+   "h": "Cheaper",
+   "t": "Bids fell to ₹1.99 a unit in 2020.",
    "s": [
     [
-     "Drishti IAS: India’s solar growth, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-solar-growth-enters-a-new-era"
+     "PIB on solar power, November 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10505_20261117_09330401.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Benefit: clean air",
-   "t": "Coal plants give 60% of industrial dust and 45% of sulphur dioxide.",
+   "k": "Benefits over coal, gas and big dams",
+   "h": "No fuel, no smoke",
+   "t": "It needs no coal, no ash pond and very little water (standard text).",
    "s": [
     [
-     "Drishti IAS: Coal transition",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/navigating-the-coal-transition-for-energy-security"
+     "PIB on solar power, November 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10505_20261117_09330401.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Benefit: near the user",
-   "t": "Roof panels and pumps need no long lines, and coal needs mines and trains.",
+   "k": "Benefits over coal, gas and big dams",
+   "h": "Can be small",
+   "t": "A roof or a farm pump can make its own power. A coal plant can’t (our reading).",
    "s": [
     [
-     "Drishti IAS: India’s solar growth, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-solar-growth-enters-a-new-era"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "India’s strength",
-   "t": "About 300 sunny days a year.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2020 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2020/gs-paper-3"
+     "PIB, Renewable Energy year review, 2026",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2355165&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
+   "k": "Benefits over coal, gas and big dams",
+   "h": "Quick",
+   "t": "India added 44.61 GW of solar in one year, 2025-26.",
+   "s": [
+    [
+     "PIB on solar growth, July 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026731939601.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Limits",
+   "h": "Night",
+   "t": "It needs storage or another source after sunset (standard text).",
+   "s": [
+    [
+     "PIB, Renewable Energy year review, 2026",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2355165&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Steps by the government",
    "h": "PM Surya Ghar",
-   "t": "About 53 lakh roof systems for 63 lakh homes by October 2026.",
+   "t": "₹75,021 crore for rooftop solar. About 75 lakh homes covered.",
    "s": [
     [
-     "Drishti IAS: Renewable transition, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/india-s-renewable-energy-transition-1"
+     "PIB on solar power, November 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10505_20261117_09330401.pdf"
+    ],
+    [
+     "PIB, Renewable Energy year review, 2026",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2355165&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
+   "k": "Steps by the government",
    "h": "PM-KUSUM",
-   "t": "Nearly 12 lakh solar pumps for farmers.",
+   "t": "Over 12.05 lakh solar farm pumps set up.",
    "s": [
     [
-     "Drishti IAS: Renewable transition, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/india-s-renewable-energy-transition-1"
+     "PIB, Renewable Energy year review, 2026",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2355165&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Solar parks and PLI",
-   "t": "54 parks of 39 GW approved. 24,000 crore rupees to make panels.",
+   "k": "Steps by the government",
+   "h": "Making panels at home",
+   "t": "₹24,000 crore in all under the PLI for solar modules.",
    "s": [
     [
-     "Drishti IAS: India’s solar growth, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-solar-growth-enters-a-new-era"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Result",
-   "t": "3 GW in 2014, and 162 GW in June 2026.",
-   "s": [
-    [
-     "Drishti IAS: India’s solar growth, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-solar-growth-enters-a-new-era"
+     "PIB on solar power, November 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10505_20261117_09330401.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "way",
-   "h": "Batteries with roofs",
-   "t": "Small support for home batteries, to use sun power at night.",
+   "k": "Steps by the government",
+   "h": "Floating solar",
+   "t": "5,000 MW with storage, for ₹5,070 crore, cleared in July 2026.",
    "s": [
     [
-     "Drishti IAS: Renewable transition, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/india-s-renewable-energy-transition-1"
+     "PIB, Renewable Energy year review, 2026",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2355165&reg=48&lang=2"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Panels over water and crops",
-   "t": "Save land with floating plants and raised panels.",
+   "h": "Tie solar to batteries",
+   "t": "Ask every new solar bid for two hours of storage, as the floating solar scheme does.",
    "s": [
     [
-     "Drishti IAS: India’s solar growth, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-solar-growth-enters-a-new-era"
+     "PIB, Renewable Energy year review, 2026",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2355165&reg=48&lang=2"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Plan for old panels",
-   "t": "Make makers take back panels after 25 years.",
-   "s": [
-    [
-     "Drishti IAS: Green Grids Initiative",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/green-grids-initiative"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2020-gs3-03": [

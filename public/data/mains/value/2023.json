@@ -3341,124 +3341,135 @@
  ],
  "cse-mains-2023-gs3-01": [
   {
-   "k": "data",
-   "h": "The gap",
-   "t": "Manufacturing is 16 to 17% of GDP, against a goal of 25%.",
+   "k": "Why manufacturing and MSMEs",
+   "h": "Share",
+   "t": "Manufacturing is 17.5% of output.",
    "s": [
     [
-     "Drishti IAS: India’s manufacturing pivot, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-manufacturing-pivot"
+     "NITI Aayog on manufacturing sectors, August 2026",
+     "https://www.niti.gov.in/sites/default/files/2026-08/Key-Sectors-to-Position-India-as-a-Global-Manufacturing-Hub.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Why MSMEs",
-   "t": "They give 30% of GDP and over 45% of exports, and employ the most people after farming.",
+   "k": "Why manufacturing and MSMEs",
+   "h": "MSMEs",
+   "t": "31.1% of GDP, 35.4% of factory output and 48.58% of exports.",
    "s": [
     [
-     "Drishti IAS: Growth and jobs, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/bridging-the-gap-between-growth-and-employment-in-india"
+     "PIB on manufacturing in the Budget, 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026212786601.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Problem: credit",
-   "t": "A gap of about 30 lakh crore rupees.",
+   "k": "Why manufacturing and MSMEs",
+   "h": "Jobs",
+   "t": "32.82 crore people. Only farming employs more.",
    "s": [
     [
-     "Drishti IAS: India’s manufacturing, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-manufacturing-sector"
+     "PIB on manufacturing in the Budget, 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026212786601.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Problem: transport cost",
-   "t": "Small firms pay 16.9% of output on logistics, and large firms 7.6%.",
+   "k": "Policies",
+   "h": "PLI",
+   "t": "14.57 lakh direct and indirect jobs by June 2026.",
    "s": [
     [
-     "Drishti IAS: India’s manufacturing, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-manufacturing-sector"
+     "PIB on PLI results, November 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10475_20261113_17460301.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Policy: growth fund",
-   "t": "A 10,000 crore SME Growth Fund and “Corporate Mitras” in the 2026-27 Budget.",
+   "k": "Policies",
+   "h": "SME Growth Fund",
+   "t": "₹10,000 crore of equity for firms that can become champions.",
    "s": [
     [
-     "Drishti IAS: Union Budget 2026-27",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/union-budget-2026-27"
+     "PIB on the SME Growth Fund, October 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/oct/doc_10115_20261006_19035001.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Policy: parks",
-   "t": "BHAVYA gives 33,660 crore rupees for 100 industrial parks up to 2031-32.",
+   "k": "Policies",
+   "h": "Old clusters",
+   "t": "200 legacy industrial clusters to be revived.",
    "s": [
     [
-     "Drishti IAS: India’s manufacturing, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-manufacturing-sector"
+     "PIB on manufacturing in the Budget, 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026212786601.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Comment: schemes favour the large",
-   "t": "PLI has high investment limits, and some quality orders helped big suppliers and hurt small users.",
+   "k": "Policies",
+   "h": "Higher limits",
+   "t": "A small firm can now have ₹100 crore of sales.",
    "s": [
     [
-     "Drishti IAS: India’s manufacturing, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-manufacturing-sector"
-    ],
-    [
-     "Drishti IAS: NITI Aayog on PLI, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/niti-aayog-report-on-impact-assessment-of-pli-schemes"
+     "PIB on the SME Growth Fund, October 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/oct/doc_10115_20261006_19035001.pdf"
     ]
    ]
+  },
+  {
+   "k": "Comment",
+   "h": "Slow on the ground",
+   "t": "Six of eight MSME promises in the 2025-26 Budget were not carried out by March 2026, said a House panel.",
+   "s": [
+    [
+     "PIB on the MSME committee report, March 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2238242&reg=3&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Comment",
+   "h": "Uneven gains",
+   "t": "Large firms gain more from PLI than MSMEs do.",
+   "s": [
+    [
+     "NITI Aayog study of PLI, November 2026",
+     "https://www.niti.gov.in/sites/default/files/2026-11/Impact-Assessment-of-PLI-Schemes.pdf"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Lend on cash flow",
-   "t": "Use GST and UPI records in place of land as security.",
+   "h": "Quarterly check",
+   "t": "The panel wants Budget promises to start within six months.",
    "s": [
     [
-     "Drishti IAS: India’s manufacturing, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-manufacturing-sector"
+     "PIB on the MSME committee report, March 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2238242&reg=3&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Pay small firms on time",
-   "t": "Make TReDS compulsory for large buyers, with automatic interest on delay.",
+   "h": "Pay on time",
+   "t": "Stop big buyers from claiming GST credit on unpaid small bills (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Budget 2025-26 and MSMEs",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/union-budget-2025-26-measures-to-boost-msmes"
+     "PIB on the MSME committee report, March 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2238242&reg=3&lang=2"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Shared machines",
-   "t": "Tool rooms and testing labs in 200 old clusters.",
-   "s": [
-    [
-     "Drishti IAS: Union Budget 2026-27",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/union-budget-2026-27"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2023-gs3-12": [

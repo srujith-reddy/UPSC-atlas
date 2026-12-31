@@ -3059,88 +3059,113 @@
  ],
  "cse-mains-2014-gs3-01": [
   {
-   "k": "data",
-   "h": "Reason: English and engineers",
-   "t": "India sold software and services to the world, with 70% of IT exports going to the US.",
+   "k": "Figures",
+   "h": "Services",
+   "t": "About 55% of output in 2024-25, but only 30% of jobs.",
    "s": [
     [
-     "Drishti IAS: Future of the service economy",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/future-of-india-s-service-economy"
+     "Economic Survey 2024-25 on services",
+     "https://indiabudget.gov.in/budget2025-26/economicsurvey/doc/eschapter/echap08.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Reason: services needed less",
-   "t": "They need few permits, little land and less power than factories.",
+   "k": "Figures",
+   "h": "Manufacturing",
+   "t": "17.5% of output and about 11 to 12% of jobs.",
    "s": [
     [
-     "Drishti IAS: Growth and jobs, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/bridging-the-gap-between-growth-and-employment-in-india"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Reason: factories held back",
-   "t": "Labour limits, costly freight and small size kept manufacturing at 14 to 17% of value added.",
-   "s": [
-    [
-     "Drishti IAS: The middle-income trap",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-growth-challenge-the-middle-income-trap"
+     "NITI Aayog on manufacturing sectors, August 2026",
+     "https://www.niti.gov.in/sites/default/files/2026-08/Key-Sectors-to-Position-India-as-a-Global-Manufacturing-Hub.pdf"
     ],
     [
-     "Drishti IAS: Labour codes in force, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/implementing-labour-reforms-in-india"
+     "Economic Survey 2025-26 on services",
+     "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap07.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Newest wave",
-   "t": "1,700 global capability centres employ 19 lakh people.",
+   "k": "Why services grew more",
+   "h": "No need for ports and land",
+   "t": "Software moves by cable. Goods need roads, power and land (our reading).",
    "s": [
     [
-     "Drishti IAS: Future of the service economy",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/future-of-india-s-service-economy"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Can services do it alone? No",
-   "t": "Farms still hold 43% of workers, who cannot move into IT.",
-   "s": [
-    [
-     "Drishti IAS: Labour Force Survey 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/periodic-labour-force-survey-2025"
+     "Economic Survey 2025-26 on services",
+     "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap07.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Warning: Argentina",
-   "t": "It grew fast on farming till the 1930s, and then got stuck without wide industry.",
+   "k": "Why services grew more",
+   "h": "English and engineers",
+   "t": "The state built colleges like the IITs before mass schooling (standard text).",
    "s": [
     [
-     "Drishti IAS: The middle-income trap",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-growth-challenge-the-middle-income-trap"
+     "Economic Survey 2025-26 on services",
+     "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap07.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Lesson: South Korea and Taiwan",
-   "t": "Few countries escaped the middle-income trap. These did, through industry and schooling.",
+   "k": "Why services grew more",
+   "h": "Industry held back",
+   "t": "Licences till 1991, strict labour laws and costly power (standard text).",
    "s": [
     [
-     "Drishti IAS: The middle-income trap",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-growth-challenge-the-middle-income-trap"
+     "Economic Survey 2016-17 on clothes and shoes",
+     "https://www.indiabudget.gov.in/budget2017-2018/es2016-17/echap07.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why services grew more",
+   "h": "World demand",
+   "t": "India’s share in service exports rose from about 1.9% in 2005 to 4.3% in 2023.",
+   "s": [
+    [
+     "Economic Survey 2024-25 on services",
+     "https://indiabudget.gov.in/budget2025-26/economicsurvey/doc/eschapter/echap08.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Can India develop without industry?",
+   "h": "Hard",
+   "t": "A farm worker can move to a factory, not to an IT firm (our reading).",
+   "s": [
+    [
+     "NITI Aayog on manufacturing sectors, August 2026",
+     "https://www.niti.gov.in/sites/default/files/2026-08/Key-Sectors-to-Position-India-as-a-Global-Manufacturing-Hub.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Can India develop without industry?",
+   "h": "China’s path",
+   "t": "Exports grew from 20% to 35% of GDP on the back of factories.",
+   "s": [
+    [
+     "NITI Aayog on manufacturing sectors, August 2026",
+     "https://www.niti.gov.in/sites/default/files/2026-08/Key-Sectors-to-Position-India-as-a-Global-Manufacturing-Hub.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Can India develop without industry?",
+   "h": "Security",
+   "t": "A country that can’t make chips and medicines can be squeezed (our reading).",
+   "s": [
+    [
+     "NITI Aayog on chips, May 2026",
+     "https://niti.gov.in/sites/default/files/2026-05/Future-of-India-Semiconductor-Industry.pdf"
     ]
    ],
    "top": 1
@@ -3148,22 +3173,23 @@
   {
    "k": "way",
    "h": "Join the two",
-   "t": "Sell machines with software and repair services, as in medical devices and drones.",
+   "t": "Push services sold with goods, such as repair and design (our suggestion).",
    "s": [
     [
-     "Drishti IAS: India’s manufacturing pivot, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-manufacturing-pivot"
+     "Economic Survey 2024-25 on services",
+     "https://indiabudget.gov.in/budget2025-26/economicsurvey/doc/eschapter/echap08.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Bring labour-heavy industry to poor States",
-   "t": "Clothes, food and toys in the East and North.",
+   "h": "Start with clothes",
+   "t": "₹1 lakh of investment in apparel gives 23.9 jobs. In autos it gives 0.3.",
    "s": [
     [
-     "Drishti IAS: India’s manufacturing, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-manufacturing-sector"
+     "Economic Survey 2016-17 on clothes and shoes",
+     "https://www.indiabudget.gov.in/budget2017-2018/es2016-17/echap07.pdf"
     ]
    ]
   }
@@ -3407,116 +3433,112 @@
  ],
  "cse-mains-2014-gs3-07": [
   {
-   "k": "data",
-   "h": "How the burden moves",
-   "t": "Annuity and guarantees do not show as debt today, but must be paid for 15 to 30 years.",
+   "k": "How the burden moves to the future",
+   "h": "Off the books",
+   "t": "Yearly payments promised for 15 to 30 years do not show up as debt today (standard text).",
    "s": [
     [
-     "Drishti IAS: Revisit PPPs",
-     "https://www.drishtiias.com/daily-news-editorials/revisit-ppps-to-revive-investments"
-    ],
-    [
-     "Drishti IAS: BOT model",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/build-operate-transfer-model-1"
+     "PRS summary of the Kelkar Committee on PPP",
+     "https://prsindia.org/files/policy/policy_committee_reports/1451885505_Report%20Summary%20-%20Kelkar%20Committee%20PPP.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Hybrid model",
-   "t": "The State pays 40% while building, and the rest over later years.",
+   "k": "How the burden moves to the future",
+   "h": "Rosy traffic guesses",
+   "t": "If users are fewer, the state or the bank pays later (standard text).",
    "s": [
     [
-     "Drishti IAS: Revisit PPPs",
-     "https://www.drishtiias.com/daily-news-editorials/revisit-ppps-to-revive-investments"
+     "Economic Survey 2014-15 on stalled projects",
+     "https://www.indiabudget.gov.in/budget2015-2016/es2014-15/echapvol1-04.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Repeated renegotiation",
-   "t": "Firms cite low revenue and ask for more, which drains public money.",
+   "k": "How the burden moves to the future",
+   "h": "Bad loans",
+   "t": "Stalled projects reached 7% of GDP in 2014. Public banks carried the pain.",
    "s": [
     [
-     "Drishti IAS: PPP model and Kelkar Committee",
-     "https://www.drishtiias.com/to-the-points/paper3/ppp-investment-model"
+     "Economic Survey 2014-15 on stalled projects",
+     "https://www.indiabudget.gov.in/budget2015-2016/es2014-15/echapvol1-04.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "IL&FS, 2018",
-   "t": "Its fall showed how wrong risk plans in PPP hit banks and savers.",
+   "k": "How the burden moves to the future",
+   "h": "Cheap land",
+   "t": "Delhi airport’s builder got 239.95 acres for shops and hotels at ₹31 lakh once and ₹100 a year, said CAG.",
    "s": [
     [
-     "Drishti IAS: Revisit PPPs",
-     "https://www.drishtiias.com/daily-news-editorials/revisit-ppps-to-revive-investments"
+     "PRS on the CAG audit of Delhi airport",
+     "https://prsindia.org/files/policy/policy_committee_reports/1345638508--CAG%20Report%20on%20the%20Indira%20Gandhi%20International%20Airport.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "Kelkar Committee, 2015",
-   "t": "Fair risk sharing, careful use of gap funding, and clear rules to renegotiate.",
+   "k": "Safeguards",
+   "h": "Risk to the right party",
+   "t": "Give each risk to the side that can best manage it.",
    "s": [
     [
-     "Drishti IAS: PPP model and Kelkar Committee",
-     "https://www.drishtiias.com/to-the-points/paper3/ppp-investment-model"
-    ],
-    [
-     "Wikipedia: Kelkar committee on PPP",
-     "https://en.wikipedia.org/wiki/Kelkar_committee_on_PPP_in_India"
+     "PRS summary of the Kelkar Committee on PPP",
+     "https://prsindia.org/files/policy/policy_committee_reports/1451885505_Report%20Summary%20-%20Kelkar%20Committee%20PPP.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Long contracts",
-   "t": "Delhi airport’s contract is for 30 years, and the firm alone can extend it by 30 more (CAG, 2012).",
+   "k": "Safeguards",
+   "h": "Independent regulators",
+   "t": "Kelkar wanted one in every sector that uses PPP.",
    "s": [
     [
-     "CAG Report 5 of 2012: Delhi airport",
-     "https://cag.gov.in/uploads/download_audit_report/2012/Union_Performance_Commercial_Implementation_Public_Private_Partnership_Ministry_Civil_Aviation_5_2012_Exe_Summ.pdf"
+     "PRS summary of the Kelkar Committee on PPP",
+     "https://prsindia.org/files/policy/policy_committee_reports/1451885505_Report%20Summary%20-%20Kelkar%20Committee%20PPP.pdf"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Safeguards",
+   "h": "Open renegotiation",
+   "t": "Compare the new deal with the state’s finances at that time.",
+   "s": [
+    [
+     "PRS summary of the Kelkar Committee on PPP",
+     "https://prsindia.org/files/policy/policy_committee_reports/1451885505_Report%20Summary%20-%20Kelkar%20Committee%20PPP.pdf"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Show the hidden debt",
-   "t": "Print all future PPP payments in each budget.",
+   "h": "Show the promise",
+   "t": "Print all future PPP payments in the Budget as a separate table (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Revisit PPPs",
-     "https://www.drishtiias.com/daily-news-editorials/revisit-ppps-to-revive-investments"
+     "PRS summary of the Kelkar Committee on PPP",
+     "https://prsindia.org/files/policy/policy_committee_reports/1451885505_Report%20Summary%20-%20Kelkar%20Committee%20PPP.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "A yearly cap",
-   "t": "Limit PPP payments to a fixed share of each department’s budget (our suggestion).",
+   "h": "Cap them",
+   "t": "Limit such yearly payments to a fixed share of State revenue (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Revisit PPPs",
-     "https://www.drishtiias.com/daily-news-editorials/revisit-ppps-to-revive-investments"
+     "PRS summary of the Kelkar Committee on PPP",
+     "https://prsindia.org/files/policy/policy_committee_reports/1451885505_Report%20Summary%20-%20Kelkar%20Committee%20PPP.pdf"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Share windfalls too",
-   "t": "If traffic is above the forecast, the contract should end early or tolls should fall.",
-   "s": [
-    [
-     "Drishti IAS: Revisit PPPs",
-     "https://www.drishtiias.com/daily-news-editorials/revisit-ppps-to-revive-investments"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2014-gs3-05": [
