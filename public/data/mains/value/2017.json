@@ -4784,466 +4784,526 @@
  ],
  "cse-mains-2017-gs3-09": [
   {
-   "k": "data",
-   "h": "Threat: vital systems",
-   "t": "Air traffic control and power need clean data. False data can cause disaster.",
+   "k": "Threats",
+   "h": "Ransomware",
+   "t": "WannaCry, 2017, and AIIMS Delhi, 2022, locked data for money (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2017 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2017/general-studies-paper-3-2017"
+     "PIB on CERT-In, January 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2217537&lang=1&reg=3"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Threat: health",
-   "t": "AIIMS Delhi’s systems were down for nearly two weeks in 2022.",
+   "k": "Threats",
+   "h": "Denial of service",
+   "t": "Floods a site until it stops.",
    "s": [
     [
-     "Drishti IAS: Cybersecurity, January 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-cyber-security-architecture"
+     "PIB on CERT-In, January 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2217537&lang=1&reg=3"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Threat: banks",
-   "t": "An attack on the vendor C-Edge cut off nearly 300 small banks from payments.",
+   "k": "Threats",
+   "h": "Phishing and mule accounts",
+   "t": "32.08 lakh mule accounts had been listed by June 2026.",
    "s": [
     [
-     "Drishti IAS: Cybersecurity, October 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reforming-indias-cybersecurity-architecture"
+     "PIB on cyber crime, July 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287674&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Threat: AI",
-   "t": "AI can find and attack weak points within minutes.",
+   "k": "Threats",
+   "h": "Attack on critical systems",
+   "t": "Power grids, ports and hospitals.",
    "s": [
     [
-     "Drishti IAS: Cybersecurity, April 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-cybersecurity-imperative"
+     "PIB on CERT-In, January 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2217537&lang=1&reg=3"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Threats",
+   "h": "AI tools",
+   "t": "They write better fake messages and copy voices.",
+   "s": [
+    [
+     "PRS on the committee report on cyber crime, 2025",
+     "https://prsindia.org/policy/report-summaries/cyber-crime-ramifications-protection-and-prevention"
     ]
    ]
   },
   {
-   "k": "scheme",
-   "h": "Framework: law",
-   "t": "The IT Act, 2000, with CERT-In (Section 70B) and NCIIPC (Section 70A).",
+   "k": "Security framework",
+   "h": "Law",
+   "t": "IT Act, 2000. Section 70B makes CERT-In the national agency, and 66F deals with cyber terror (second part is standard text).",
    "s": [
     [
-     "Drishti IAS: Cybersecurity, October 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reforming-indias-cybersecurity-architecture"
+     "PIB on CERT-In, January 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2217537&lang=1&reg=3"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Framework: rules",
-   "t": "Report in six hours and keep records for 180 days.",
+   "k": "Security framework",
+   "h": "Warning and cleaning",
+   "t": "1,530 alerts in 2025, and free tools from Cyber Swachhta Kendra.",
    "s": [
     [
-     "Drishti IAS: Cybersecurity, October 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reforming-indias-cybersecurity-architecture"
+     "PIB on CERT-In, January 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2217537&lang=1&reg=3"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Framework: police",
-   "t": "I4C, the 1930 helpline and cyber labs in 33 States and UTs.",
+   "k": "Security framework",
+   "h": "Audit",
+   "t": "231 approved audit bodies.",
    "s": [
     [
-     "Drishti IAS: Cybersecurity, October 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reforming-indias-cybersecurity-architecture"
+     "PIB on CERT-In, January 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2217537&lang=1&reg=3"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Security framework",
+   "h": "Finance team",
+   "t": "A special response team works for banks.",
+   "s": [
+    [
+     "PIB on CERT-In, January 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2217537&lang=1&reg=3"
+    ]
+   ]
+  },
+  {
+   "k": "Gap",
+   "h": "Small firms",
+   "t": "They hold customer data but have no security staff (our point).",
+   "s": [
+    [
+     "PRS on the committee report on cyber crime, 2025",
+     "https://prsindia.org/policy/report-summaries/cyber-crime-ramifications-protection-and-prevention"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Test the vendors",
-   "t": "Audit small software suppliers of banks and hospitals each year (our suggestion).",
+   "h": "Simple standard for small units",
+   "t": "Five basic steps, such as backup and two-step login, before a firm can get a government order.",
    "s": [
     [
-     "Drishti IAS: Cybersecurity, October 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reforming-indias-cybersecurity-architecture"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Offline copy",
-   "t": "Make daily offline backup a must for hospitals and power firms (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Cybersecurity, January 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-cyber-security-architecture"
+     "PIB on CERT-In, January 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2217537&lang=1&reg=3"
     ]
    ]
   }
  ],
  "cse-mains-2017-gs3-10": [
   {
-   "k": "data",
-   "h": "Place",
-   "t": "98% of the region’s border is with other countries. Only a 21 km neck joins it to India.",
+   "k": "Reasons for survival",
+   "h": "Identity",
+   "t": "Many small ethnic groups want their own homeland, and claims overlap, as with Naga, Kuki and Meitei.",
    "s": [
     [
-     "Drishti IAS: Peace pact in Tripura",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/peace-pact-in-tripura"
-    ],
-    [
-     "Drishti IAS: North East insurgency",
-     "https://www.drishtiias.com/to-the-points/paper3/north-east-insurgency"
+     "PIB on peace accords in the North-East, 2025",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/jun/doc202566565101.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Many identities",
-   "t": "Over 200 ethnic groups, each with its own demand.",
+   "k": "Reasons for survival",
+   "h": "Safe places abroad",
+   "t": "Camps in Myanmar across a 1,600 km hill border that was long unfenced.",
    "s": [
     [
-     "Drishti IAS: Insurgency and peace accords",
-     "https://www.drishtiias.com/mains-practice-question/question-8986"
+     "PIB on the Myanmar border fence, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2283097&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Fear of losing land",
-   "t": "In Tripura, migration made tribal people a minority.",
+   "k": "Reasons for survival",
+   "h": "Extortion economy",
+   "t": "“Tax” on trade and contracts, and drugs from the Golden Triangle.",
    "s": [
     [
-     "Drishti IAS: Peace pact in Tripura",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/peace-pact-in-tripura"
+     "PIB on the drug control vision, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278233&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Safe houses abroad",
-   "t": "Camps in Myanmar and past help from China.",
+   "k": "Reasons for survival",
+   "h": "Distance",
+   "t": "Weak roads and few jobs, linked to the mainland by the narrow Siliguri corridor.",
    "s": [
     [
-     "Drishti IAS: North East insurgency",
-     "https://www.drishtiias.com/to-the-points/paper3/north-east-insurgency"
-    ],
-    [
-     "Drishti IAS: Mains 2017 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2017/general-studies-paper-3-2017"
+     "PIB on peace accords in the North-East, 2025",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/jun/doc202566565101.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Easy money",
-   "t": "Extortion and drugs from the Golden Triangle turned some groups into a business.",
+   "k": "Reasons for survival",
+   "h": "Splits",
+   "t": "When one faction signs a deal, another picks up arms (standard text).",
    "s": [
     [
-     "Drishti IAS: North East insurgency",
-     "https://www.drishtiias.com/to-the-points/paper3/north-east-insurgency"
-    ],
-    [
-     "Drishti IAS: Drugs and the Myanmar border, Dec 2026",
-     "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/24-12-2026"
+     "PIB on peace accords in the North-East, 2025",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/jun/doc202566565101.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Trust gap",
-   "t": "AFSPA and claims of abuse.",
+   "k": "Reasons for survival",
+   "h": "AFSPA",
+   "t": "Long use of special powers left anger.",
    "s": [
     [
-     "Drishti IAS: Insurgency and peace accords",
-     "https://www.drishtiias.com/mains-practice-question/question-8986"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "What worked: Mizoram, 1986",
-   "t": "Talks, statehood and jobs for former rebels ended the revolt (last part is standard text).",
-   "s": [
-    [
-     "Drishti IAS: North East insurgency",
-     "https://www.drishtiias.com/to-the-points/paper3/north-east-insurgency"
+     "LiveLaw on the Supreme Court and AFSPA, 2016",
+     "https://www.livelaw.in/treading-tramlines-judicial-review-supreme-court-afspa-extra-judicial-killings-manipur"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Better now",
-   "t": "12 peace agreements from 2014 to 2024.",
+   "k": "Change",
+   "h": "Peace accords",
+   "t": "Bodo 2020, Karbi 2021, Adivasi 2022, ULFA 2023, and NLFT-ATTF 2024.",
    "s": [
     [
-     "Drishti IAS: Peace pact in Tripura",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/peace-pact-in-tripura"
+     "PIB on peace accords in the North-East, 2025",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/jun/doc202566565101.pdf"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Change",
+   "h": "AFSPA cut",
+   "t": "Taken off many districts from April 2022.",
+   "s": [
+    [
+     "ThePrint on AFSPA withdrawal, 2022",
+     "https://theprint.in/india/afspa-withdrawn-from-large-parts-of-nagaland-assam-manipur-after-decades/896479"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Unfinished",
+   "h": "Manipur and the Naga talks",
+   "t": "Violence since May 2023, and no final Naga agreement after the 2015 framework (standard text).",
+   "s": [
+    [
+     "PIB on peace accords in the North-East, 2025",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/jun/doc202566565101.pdf"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Finish the Naga talks",
-   "t": "Settle the open points on flag and constitution with all groups and set a date (our suggestion).",
+   "h": "Accord scorecard",
+   "t": "Report to Parliament each year on every promise made in each accord.",
    "s": [
     [
-     "Drishti IAS: Insurgency and peace accords",
-     "https://www.drishtiias.com/mains-practice-question/question-8986"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Trade, not only troops",
-   "t": "Open border markets and food parks to create work (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Insurgency and peace accords",
-     "https://www.drishtiias.com/mains-practice-question/question-8986"
+     "PIB on peace accords in the North-East, 2025",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/jun/doc202566565101.pdf"
     ]
    ]
   }
  ],
  "cse-mains-2017-gs3-19": [
   {
-   "k": "case",
-   "h": "Example: rumours",
-   "t": "In 2018, WhatsApp messages about child kidnappers led to killings.",
+   "k": "Examples",
+   "h": "Rumour",
+   "t": "Child-lifting messages led to killings at Dhule, Maharashtra, in 2018 (standard text).",
    "s": [
     [
-     "Legacy IAS, media and security",
-     "https://www.legacyias.com/role-of-media-social-networking-sites/"
+     "Tehseen Poonawalla judgment, 17 July 2018",
+     "https://api.sci.gov.in/supremecourt/2016/27263/27263_2016_Judgement_17-Jul-2018.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Example: riots",
-   "t": "Muzaffarnagar, 2013: over 60 dead and over 40,000 displaced.",
+   "k": "Examples",
+   "h": "Cow protection",
+   "t": "Dadri 2015 and Alwar 2017 (standard text).",
    "s": [
     [
-     "Legacy IAS, media and security",
-     "https://www.legacyias.com/role-of-media-social-networking-sites/"
+     "Tehseen Poonawalla judgment, 17 July 2018",
+     "https://api.sci.gov.in/supremecourt/2016/27263/27263_2016_Judgement_17-Jul-2018.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Causes",
-   "t": "Hate speech, slow courts, a feeling that a crowd cannot be punished (last part is our reading).",
+   "k": "Examples",
+   "h": "Ethnic clash",
+   "t": "Manipur since May 2023 (standard text).",
    "s": [
     [
-     "Drishti IAS: Mob lynching",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/mob-lynching-9"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Results",
-   "t": "Harm to the right to life (Article 21), fear among groups and loss of trust in police.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2017 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2017/general-studies-paper-3-2017"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "judgement",
-   "h": "Tehseen Poonawalla, 2018",
-   "t": "A nodal officer in each district, action on hate messages, and fast courts. It still binds all States.",
-   "s": [
-    [
-     "Drishti IAS: Mob lynching",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/mob-lynching-9"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "scheme",
-   "h": "New law",
-   "t": "The Bharatiya Nyaya Sanhita treats lynching as murder under Section 103(2).",
-   "s": [
-    [
-     "Drishti IAS: Mob lynching",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/mob-lynching-9"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Gap",
-   "t": "NCRB stopped separate data on lynching after 2017.",
-   "s": [
-    [
-     "Drishti IAS: Mob lynching",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/mob-lynching-9"
+     "PIB on peace accords in the North-East, 2025",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/jun/doc202566565101.pdf"
     ]
    ]
   },
   {
-   "k": "way",
-   "h": "Bring back the count",
-   "t": "Publish yearly lynching data by district (our suggestion).",
+   "k": "Causes",
+   "h": "Fast rumour",
+   "t": "Forwarded video without source or date.",
    "s": [
     [
-     "Drishti IAS: Mob lynching",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/mob-lynching-9"
+     "IT Rules, 2021 (full text)",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2021/feb/doc202122521.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Causes",
+   "h": "Slow justice",
+   "t": "People lose faith in police and courts and act on their own (our point).",
+   "s": [
+    [
+     "Tehseen Poonawalla judgment, 17 July 2018",
+     "https://api.sci.gov.in/supremecourt/2016/27263/27263_2016_Judgement_17-Jul-2018.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Causes",
+   "h": "Feeling of no punishment",
+   "t": "A crowd hides the person.",
+   "s": [
+    [
+     "Tehseen Poonawalla judgment, 17 July 2018",
+     "https://api.sci.gov.in/supremecourt/2016/27263/27263_2016_Judgement_17-Jul-2018.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Causes",
+   "h": "Prejudice",
+   "t": "Hate speech makes a group look less than human.",
+   "s": [
+    [
+     "Tehseen Poonawalla judgment, 17 July 2018",
+     "https://api.sci.gov.in/supremecourt/2016/27263/27263_2016_Judgement_17-Jul-2018.pdf"
     ]
    ]
   },
   {
-   "k": "way",
-   "h": "Answer for delay",
-   "t": "Take action against officers who come late despite a warning (our suggestion).",
+   "k": "Consequences",
+   "h": "For law",
+   "t": "The Supreme Court in 2018 said that no citizen can take the law in his own hands.",
    "s": [
     [
-     "Drishti IAS: Mob lynching",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/mob-lynching-9"
+     "Tehseen Poonawalla judgment, 17 July 2018",
+     "https://api.sci.gov.in/supremecourt/2016/27263/27263_2016_Judgement_17-Jul-2018.pdf"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Consequences",
+   "h": "For society",
+   "t": "Fear, ghettos, loss of cattle trade and harm to tourism (our examples).",
+   "s": [
+    [
+     "Tehseen Poonawalla judgment, 17 July 2018",
+     "https://api.sci.gov.in/supremecourt/2016/27263/27263_2016_Judgement_17-Jul-2018.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Response",
+   "h": "2018 directions",
+   "t": "A senior officer as nodal officer in each district, fast trial and a compensation scheme.",
+   "s": [
+    [
+     "Tehseen Poonawalla judgment, 17 July 2018",
+     "https://api.sci.gov.in/supremecourt/2016/27263/27263_2016_Judgement_17-Jul-2018.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Response",
+   "h": "New criminal law",
+   "t": "Killing by a group of five or more on grounds such as caste or faith can bring death or life term (standard text).",
+   "s": [
+    [
+     "Tehseen Poonawalla judgment, 17 July 2018",
+     "https://api.sci.gov.in/supremecourt/2016/27263/27263_2016_Judgement_17-Jul-2018.pdf"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Village alert groups",
-   "t": "Use teachers and health workers to stop rumours early (our suggestion).",
+   "h": "First-hour rule",
+   "t": "Police should post a verified denial in the local language within one hour of a rumour.",
    "s": [
     [
-     "Legacy IAS, media and security",
-     "https://www.legacyias.com/role-of-media-social-networking-sites/"
+     "PIB on online harms and Sahyog, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2154268&reg=48&lang=2"
     ]
    ]
   }
  ],
  "cse-mains-2017-gs3-20": [
   {
-   "k": "scheme",
-   "h": "Solution: one policy",
-   "t": "PRAHAAR covers prevention, response, rights and deradicalisation.",
+   "k": "Scale",
+   "h": "Fall in numbers",
+   "t": "Terror incidents fell from 7,217 in 2004-14 to 2,242 in 2014-24.",
    "s": [
     [
-     "Drishti IAS: PRAHAAR, the counter-terror policy",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-counterterrorism-policy-and-strategy-prahaar"
+     "PIB, Securing the Nation, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026619896701.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Solution: share news",
-   "t": "Multi-Agency Centre and NATGRID, which joins 21 databases.",
+   "k": "Scale",
+   "h": "Still deadly",
+   "t": "26 civilians were killed at Pahalgam in April 2025 (standard text).",
    "s": [
     [
-     "Drishti IAS: Countering terrorism in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/countering-terrorism-in-india"
+     "PIB, Securing the Nation, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026619896701.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Solution: win youth",
-   "t": "Maharashtra’s 50-point deradicalisation plan.",
+   "k": "Major sources of funds",
+   "h": "State support",
+   "t": "Pakistan’s agencies give arms and money.",
    "s": [
     [
-     "Drishti IAS: Radicalisation in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/status-of-radicalisation-in-india"
+     "PIB, Securing the Nation, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026619896701.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Major sources of funds",
+   "h": "Hawala and fake charities",
+   "t": "Money moves on trust, with no bank record.",
+   "s": [
+    [
+     "PIB on the closing of the conference, 2022",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1877292"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Major sources of funds",
+   "h": "Crime",
+   "t": "Drugs, extortion, fake notes and kidnapping.",
+   "s": [
+    [
+     "PIB on the drug control vision, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278233&reg=3&lang=1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Major sources of funds",
+   "h": "Crypto and crowd-funding",
+   "t": "Khalistani networks have used cryptocurrency.",
+   "s": [
+    [
+     "PIB, Securing the Nation, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026619896701.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Solutions",
+   "h": "One picture of threats",
+   "t": "Multi-Agency Centre and NATGRID join data from many agencies.",
+   "s": [
+    [
+     "PIB, Securing the Nation, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026619896701.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Solutions",
+   "h": "Strong cases",
+   "t": "NIA reports a conviction rate of 92.70%.",
+   "s": [
+    [
+     "PIB, Securing the Nation, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026619896701.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Solutions",
+   "h": "One world law",
+   "t": "India’s draft convention on terrorism has waited at the UN since 1996.",
+   "s": [
+    [
+     "PIB, Securing the Nation, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026619896701.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Solutions",
+   "h": "Prevent",
+   "t": "Counselling, jobs and fair policing.",
+   "s": [
+    [
+     "Home Ministry on PRAHAAR, August 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298334"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Source: State support",
-   "t": "Some states fund terror as a policy. FATF says this breaks its rules.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2023 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2023/gs-paper-3"
-    ],
-    [
-     "FATF report on terror financing risks, July 2025",
-     "https://fiaumalta.org/app/uploads/2025/07/Jul-2025-Comprehensive-Update-on-Terrorist-Financing-Risks.pdf"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Source: fake notes and drugs",
-   "t": "About 15% of Kashmir’s drug money went to terror, by one estimate.",
-   "s": [
-    [
-     "Drishti IAS: Golden Crescent and Triangle",
-     "https://www.drishtiias.com/mains-marathon-daily-answer-writing-practice/papers/mains-marathon-2026/golden-crescent-golden-triangle-vulnerable-drug-trafficking"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Source: hawala and charities",
-   "t": "Cash moves without records, and donations are misused.",
-   "s": [
-    [
-     "Terror financing notes, 2026",
-     "https://digitallylearn.com/internal-security/terror-financing-fatf-hawala-counterfeit-currency/"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Source: online",
-   "t": "The Gorakhnath attacker sent 6.69 lakh rupees to ISIS through PayPal in 44 transfers.",
-   "s": [
-    [
-     "Manorama Yearbook on the FATF report",
-     "https://www.manoramayearbook.in/current-affairs/world/2025/07/09/fatf-report-evolving-terrorist-financing-risks.html"
-    ]
-   ],
-   "top": 1
-  },
-  {
    "k": "way",
-   "h": "Teach banks the signs",
-   "t": "Share real cases with banks and wallets every three months (our suggestion).",
+   "h": "State anti-terror squads",
+   "t": "Each State should have a full-time squad with its own finance and cyber cell, on one common pattern.",
    "s": [
     [
-     "Manorama Yearbook on the FATF report",
-     "https://www.manoramayearbook.in/current-affairs/world/2025/07/09/fatf-report-evolving-terrorist-financing-risks.html"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Help victims",
-   "t": "Set up a national fund and a fast claim desk for terror victims (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: PRAHAAR, the counter-terror policy",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-counterterrorism-policy-and-strategy-prahaar"
+     "Home Ministry on PRAHAAR, August 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298334"
     ]
    ]
   }

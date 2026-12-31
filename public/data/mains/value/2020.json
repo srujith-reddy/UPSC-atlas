@@ -4884,483 +4884,526 @@
  ],
  "cse-mains-2020-gs3-09": [
   {
-   "k": "data",
-   "h": "Against people",
-   "t": "Phishing, fake loans, stalking, image abuse and “digital arrest” calls (types are standard text).",
+   "k": "Types",
+   "h": "Against persons",
+   "t": "Stalking, sextortion and child abuse content.",
    "s": [
     [
-     "Drishti IAS: Rising cyber frauds",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rising-cyber-frauds-in-india"
+     "PRS on the committee report on cyber crime, 2025",
+     "https://prsindia.org/policy/report-summaries/cyber-crime-ramifications-protection-and-prevention"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Against money",
-   "t": "Indians reported a loss of over 22,845 crore rupees in 2024, up 206% in a year.",
+   "k": "Types",
+   "h": "Against property",
+   "t": "UPI fraud, “digital arrest”, identity theft and ransomware.",
    "s": [
     [
-     "Drishti IAS: Cybersecurity, January 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-cyber-security-architecture"
+     "PIB on cyber crime, July 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287674&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Against companies",
-   "t": "Ransomware locks files and asks for money, as WannaCry did.",
+   "k": "Types",
+   "h": "Against the State",
+   "t": "Cyber terrorism and hacking of critical systems.",
    "s": [
     [
-     "Drishti IAS: Rising cyber frauds",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rising-cyber-frauds-in-india"
+     "PRS on the NIA amendment, 2019",
+     "https://prsindia.org/billtrack/the-national-investigation-agency-amendment-bill-2019"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Against the nation",
-   "t": "Spying, attacks on power systems and cyber terrorism.",
+   "k": "Scale",
+   "h": "Complaints",
+   "t": "₹11,158 crore was saved in 32.8 lakh complaints up to June 2026.",
    "s": [
     [
-     "Drishti IAS: Cybersecurity, January 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-cyber-security-architecture"
+     "PIB on cyber crime, July 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287674&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Scale",
+   "h": "Little comes back",
+   "t": "Only a small part of blocked money has been returned to victims so far.",
+   "s": [
+    [
+     "PIB on cyber crime, July 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287674&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Measures taken",
+   "h": "1930 helpline",
+   "t": "A quick call can freeze money before it moves on.",
+   "s": [
+    [
+     "PIB on cyber crime, July 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287674&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Measures taken",
+   "h": "Suspect registry",
+   "t": "Banks refused transactions worth ₹25,698 crore with its help.",
+   "s": [
+    [
+     "PIB on cyber crime, July 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287674&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Measures taken",
+   "h": "Law",
+   "t": "IT Act, with a new criminal code for organised cyber crime (second part is standard text).",
+   "s": [
+    [
+     "PRS on the committee report on cyber crime, 2025",
+     "https://prsindia.org/policy/report-summaries/cyber-crime-ramifications-protection-and-prevention"
     ]
    ]
   },
   {
-   "k": "scheme",
-   "h": "Measure: 1930 helpline",
-   "t": "It had saved over 11,158 crore rupees by June 2026.",
+   "k": "Measures needed",
+   "h": "One cyber crime law",
+   "t": "A House committee asked for clear offences and stronger penalties.",
    "s": [
     [
-     "Drishti IAS: Cybersecurity, October 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reforming-indias-cybersecurity-architecture"
+     "PRS on the committee report on cyber crime, 2025",
+     "https://prsindia.org/policy/report-summaries/cyber-crime-ramifications-protection-and-prevention"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Measure: I4C",
-   "t": "A national centre since 2020, with an online complaint portal.",
+   "k": "Measures needed",
+   "h": "Better sign of fraud",
+   "t": "Study typing and mouse pattern to spot a mule account.",
    "s": [
     [
-     "Drishti IAS: Rising cyber frauds",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rising-cyber-frauds-in-india"
+     "PRS on the committee report on cyber crime, 2025",
+     "https://prsindia.org/policy/report-summaries/cyber-crime-ramifications-protection-and-prevention"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Measure: Pratibimb",
-   "t": "A crime map that helped to arrest over 6,000 people.",
+   "k": "way",
+   "h": "Golden hour payment hold",
+   "t": "Delay a first large transfer to a new account by a few hours for old people.",
    "s": [
     [
-     "Drishti IAS: Cybersecurity, January 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-cyber-security-architecture"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "World treaty",
-   "t": "The Budapest Convention of 2004 is the first cyber crime treaty.",
-   "s": [
-    [
-     "Drishti IAS: Rising cyber frauds",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rising-cyber-frauds-in-india"
+     "PIB on cyber crime, July 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287674&reg=48&lang=2"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Slow the first payment",
-   "t": "Hold a large first payment to a new account for some hours (our suggestion).",
+   "h": "Fast refund",
+   "t": "Lok Adalats should return frozen money in 60 days.",
    "s": [
     [
-     "Drishti IAS: Cybersecurity, October 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reforming-indias-cybersecurity-architecture"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Cyber cell in each police station",
-   "t": "Post two trained officers with basic forensic tools (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Cybersecurity, October 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reforming-indias-cybersecurity-architecture"
+     "PIB on cyber crime, July 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287674&reg=48&lang=2"
     ]
    ]
   }
  ],
  "cse-mains-2020-gs3-19": [
   {
-   "k": "data",
-   "h": "Cause: forest and land",
-   "t": "Displacement, and weak use of laws made for tribal areas.",
+   "k": "Determinants in the East",
+   "h": "Land and forest",
+   "t": "Rich minerals and poor tribal people in Jharkhand, Odisha and Bihar.",
    "s": [
     [
-     "Drishti IAS: Mains 2020 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2020/gs-paper-3"
-    ],
-    [
-     "Drishti IAS: Roots of Left Wing Extremism",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/unraveling-the-roots-of-lwe-in-india"
+     "Planning Commission expert group on extremist areas, 2008",
+     "https://ruralindiaonline.org/en/library/resource/development-challenges-in-extremist-affected-areas-report-of-an-expert-group-to-planning-commission/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Cause: no State",
-   "t": "Poor schools, health and jobs.",
+   "k": "Determinants in the East",
+   "h": "Caste and land in Bihar",
+   "t": "Landless Dalits against private landlord armies in the 1980s and 1990s (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2020 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2020/gs-paper-3"
+     "Planning Commission expert group on extremist areas, 2008",
+     "https://ruralindiaonline.org/en/library/resource/development-challenges-in-extremist-affected-areas-report-of-an-expert-group-to-planning-commission/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Cause: place",
-   "t": "Thick forest and State borders give a safe hiding place (our point).",
+   "k": "Determinants in the East",
+   "h": "Terrain",
+   "t": "Saranda forest and State borders give escape.",
    "s": [
     [
-     "Drishti IAS: Change after Naxalism",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-post-lwe-transformation"
+     "PIB, Naxal-Free India, August 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc202681940501.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Determinants in the East",
+   "h": "Extortion",
+   "t": "“Levy” from coal, contractors and tendu leaf.",
+   "s": [
+    [
+     "PIB, Naxal-Free India, August 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc202681940501.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Strategy: Government of India",
+   "h": "Money and forces",
+   "t": "₹3,805 crore released since 2014-15 for security costs of States.",
+   "s": [
+    [
+     "PIB, Naxal-Free India, August 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc202681940501.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Strategy: Government of India",
+   "h": "Law on finance",
+   "t": "NIA and ED attached Maoist assets.",
+   "s": [
+    [
+     "PIB, Naxal-Free India, August 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc202681940501.pdf"
     ]
    ]
   },
   {
-   "k": "committee",
-   "h": "Second ARC",
-   "t": "Apply the Forest Rights Act and PESA well, with 5-year and 10-year plans.",
+   "k": "Strategy: civil administration",
+   "h": "Last-mile services",
+   "t": "74,720 banking agents and 15,189 km of road.",
    "s": [
     [
-     "Second ARC: Conflict resolution",
-     "https://www.drishtiias.com/summary-of-important-reports/capacity-building-for-conflict-resolution-2nd-arc"
+     "PIB, Naxal-Free India, August 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc202681940501.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Government of India",
-   "t": "One policy of 2015, with 4,318 crore rupees of special funds since 2017.",
+   "k": "Strategy: civil administration",
+   "h": "Justice",
+   "t": "Quick settlement of forest, wage and land claims.",
    "s": [
     [
-     "Drishti IAS: Naxal-free India, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/naxal-free-india-1"
+     "Planning Commission expert group on extremist areas, 2008",
+     "https://ruralindiaonline.org/en/library/resource/development-challenges-in-extremist-affected-areas-report-of-an-expert-group-to-planning-commission/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Civil administration",
-   "t": "Roads, 9,561 towers, schools, banks and ration at the door.",
+   "k": "Strategy: security forces",
+   "h": "Hold the area",
+   "t": "Clear, stay and then build. Camps stay until police stations work.",
    "s": [
     [
-     "Drishti IAS: Naxal-free India, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/naxal-free-india-1"
+     "PIB, Naxal-Free India, August 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc202681940501.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Security forces",
-   "t": "Camps close to villages and civic work. 290 Maoists were neutralised in 2024.",
+   "k": "Strategy: security forces",
+   "h": "Local knowledge",
+   "t": "Units such as Jharkhand Jaguar. In 2025 and 2026 more leaders gave up in Jharkhand.",
    "s": [
     [
-     "Drishti IAS: Roots of Left Wing Extremism",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/unraveling-the-roots-of-lwe-in-india"
+     "PIB, Naxal-Free India, August 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc202681940501.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Where it led",
-   "t": "India was declared Naxal-free on 31 March 2026.",
+   "k": "Strategy: security forces",
+   "h": "Respect rights",
+   "t": "One wrong killing undoes months of work. PRAHAAR lists human rights as a pillar.",
    "s": [
     [
-     "Drishti IAS: Naxal-free India, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/naxal-free-india-1"
+     "Home Ministry on PRAHAAR, August 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298334"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Officer who stays",
-   "t": "Keep a good Collector and SP in such districts for three years (our suggestion).",
+   "h": "Hand over in steps",
+   "t": "Move each block from forces to police to civil officers on a public timetable.",
    "s": [
     [
-     "Second ARC: Conflict resolution",
-     "https://www.drishtiias.com/summary-of-important-reports/capacity-building-for-conflict-resolution-2nd-arc"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Speak the language",
-   "t": "Recruit teachers and police who know Gondi, Halbi and other local languages (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: After Naxalism",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reimagining-indias-post-naxal-future"
+     "PIB, Naxal-Free India, August 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc202681940501.pdf"
     ]
    ]
   }
  ],
  "cse-mains-2020-gs3-10": [
   {
-   "k": "data",
-   "h": "Why local support matters",
-   "t": "Militants need food, shelter and guides. Without them they cannot stay (our point).",
+   "k": "Denying local support",
+   "h": "Know the helpers",
+   "t": "Map over-ground workers, and separate those who help by fear from those who do it for money.",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-3"
+     "PIB, Securing the Nation, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026619896701.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Deny support: law",
-   "t": "Act against helpers and their funds under UAPA.",
+   "k": "Denying local support",
+   "h": "Cut the money",
+   "t": "Watch hawala and sudden wealth near the border.",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-3"
+     "Home Ministry year review, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2356366&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Deny support: technology",
-   "t": "Sensors, cameras and smart fences.",
+   "k": "Denying local support",
+   "h": "Protect informers",
+   "t": "Hide their names and move them to safety if needed (our example).",
    "s": [
     [
-     "Drishti IAS: Tech for border security",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-push-for-tech-driven-border-security"
+     "PIB, Securing the Nation, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026619896701.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Win trust: villages",
-   "t": "Vibrant Villages brings roads, homes and phone network.",
+   "k": "Denying local support",
+   "h": "Village defence",
+   "t": "Village Defence Guards in Jammu were given better rifles (standard text).",
    "s": [
     [
-     "BADP and Vibrant Villages compared",
-     "https://superkalam.com/current-affairs/articles/vibrant-villages-programme-vs-badp-india-s-border-strategy-shift"
+     "PIB, Securing the Nation, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026619896701.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Win trust: Army",
-   "t": "Sadbhavana schools and health camps.",
+   "k": "Winning favourable views",
+   "h": "Services first",
+   "t": "Vibrant Villages brings roads, power, phones and jobs to over 2,600 border villages.",
    "s": [
     [
-     "Vajiram and Ravi, model answer",
-     "https://vajiramandravi.com/upsc-exam/ladakh-is-strategically-located-between-china-and-pakistan-as-a-measure-to-win-the-hearts-and-minds-of-locals-discuss-the-border-area-development-programme-badp/"
+     "PIB on Vibrant Villages, September 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2307094&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Proof",
-   "t": "Local recruits in Kashmir fell from 196 in 2018 to one in 2025.",
+   "k": "Winning favourable views",
+   "h": "Respect in search",
+   "t": "Women staff, local words, and quick payment for damage (our examples).",
    "s": [
     [
-     "IBTimes India, 30 Dec 2026",
-     "https://ibtimes.co.in/kashmir-ends-2026-without-single-active-local-terrorist-25-gunned-down-909620"
+     "LiveLaw on the Supreme Court and AFSPA, 2016",
+     "https://www.livelaw.in/treading-tramlines-judicial-review-supreme-court-afspa-extra-judicial-killings-manipur"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "What breaks trust",
-   "t": "Wrong arrests, lost grazing land and long checks (our point).",
+   "k": "Winning favourable views",
+   "h": "Bunkers and care",
+   "t": "Shelters near the Line of Control, and medical help by forces.",
    "s": [
     [
-     "ORF, June 2026",
-     "https://www.orfonline.org/research/the-impact-of-india-china-border-conflicts-on-the-changpa-community-of-ladakh"
+     "PIB on 60 years of the BSF, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2197524&reg=48&lang=2"
     ]
    ]
   },
   {
-   "k": "way",
-   "h": "Farmer passes",
-   "t": "Give quick gate passes and crop pay to farmers beyond the fence (our suggestion).",
+   "k": "Winning favourable views",
+   "h": "Work in the forces",
+   "t": "Local youth recruited in border battalions.",
    "s": [
     [
-     "BADP and Vibrant Villages compared",
-     "https://superkalam.com/current-affairs/articles/vibrant-villages-programme-vs-badp-india-s-border-strategy-shift"
+     "Home Ministry year review, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2356366&reg=48&lang=2"
     ]
    ]
   },
   {
-   "k": "way",
-   "h": "Hire locally",
-   "t": "Recruit border youth in police and border forces (our suggestion).",
+   "k": "Local case",
+   "h": "Ladakh herders",
+   "t": "Changpa graziers first noticed movement in 1999 and 2020. Lost pasture hurts trust (standard text).",
    "s": [
     [
-     "BADP and Vibrant Villages compared",
-     "https://superkalam.com/current-affairs/articles/vibrant-villages-programme-vs-badp-india-s-border-strategy-shift"
+     "PIB on Vibrant Villages, September 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2307094&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Monthly meeting",
-   "t": "Let the village head meet the post commander every month and record replies (our suggestion).",
+   "h": "Monthly border sabha",
+   "t": "The commander and district officer meet villagers together, and report on last month’s complaints.",
    "s": [
     [
-     "BADP and Vibrant Villages compared",
-     "https://superkalam.com/current-affairs/articles/vibrant-villages-programme-vs-badp-india-s-border-strategy-shift"
+     "Home Ministry year review, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2356366&reg=48&lang=2"
     ]
    ]
   }
  ],
  "cse-mains-2020-gs3-20": [
   {
-   "k": "data",
-   "h": "Myanmar",
-   "t": "1,643 km. Rebel camps, arms and heroin.",
+   "k": "Myanmar border",
+   "h": "Threat",
+   "t": "Rebel camps, meth and heroin, and arms.",
    "s": [
     [
-     "Drishti IAS: Mains 2020 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2020/gs-paper-3"
-    ],
-    [
-     "Drishti IAS: Drugs and the Myanmar border, Dec 2026",
-     "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/24-12-2026"
+     "PIB on the Myanmar border fence, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2283097&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Bangladesh",
-   "t": "4,096 km. Illegal entry, cattle and fake notes (last two are standard text).",
+   "k": "Myanmar border",
+   "h": "Force",
+   "t": "Assam Rifles, with the Army.",
    "s": [
     [
-     "Drishti IAS: Mains 2020 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2020/gs-paper-3"
+     "Home Ministry year review, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2356366&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Pakistan",
-   "t": "3,323 km. Terror, drones and heroin.",
+   "k": "Bangladesh border",
+   "h": "Threat",
+   "t": "Illegal entry, cattle, fake notes and trafficked women and children.",
    "s": [
     [
-     "Drishti IAS: Mains 2020 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2020/gs-paper-3"
-    ],
-    [
-     "News on AIR: Drones seized in 2025",
-     "https://www.newsonair.gov.in/bsf-seizes-272-drones-over-367-kg-heroin-along-punjab-border-in-2025"
+     "PIB on the Bangladesh border fence, February 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2099538&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Line of Control",
-   "t": "About 740 km. Infiltration and firing.",
+   "k": "Bangladesh border",
+   "h": "Force",
+   "t": "BSF, with water wing boats. 3,232 km had been fenced by February 2025.",
    "s": [
     [
-     "Drishti IAS: Mains 2024 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/gs-paper-3"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "BSF",
-   "t": "Guards the Pakistan and Bangladesh borders. It seized 272 drones in Punjab in 2025.",
-   "s": [
-    [
-     "News on AIR: Drones seized in 2025",
-     "https://www.newsonair.gov.in/bsf-seizes-272-drones-over-367-kg-heroin-along-punjab-border-in-2025"
+     "PIB on the Bangladesh border fence, February 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2099538&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Assam Rifles",
-   "t": "Guards the Myanmar border and also fights rebels, so it is stretched.",
+   "k": "Pakistan border and LoC",
+   "h": "Threat",
+   "t": "Infiltration, tunnels, and drones with heroin and guns.",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-3"
+     "PIB on 60 years of the BSF, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2197524&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Army",
-   "t": "Holds the Line of Control (standard text).",
+   "k": "Pakistan border and LoC",
+   "h": "Force",
+   "t": "The Army holds the Line of Control. The BSF guards the international border, 2,290 km under its Western Command.",
    "s": [
     [
-     "Drishti IAS: Mains 2024 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/gs-paper-3"
+     "PIB on 60 years of the BSF, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2197524&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Fence",
-   "t": "74% of West Bengal’s Bangladesh border was fenced by August 2025.",
+   "k": "Pakistan border and LoC",
+   "h": "Seizure",
+   "t": "Over 380 kg of heroin and 200 weapons in 2025 on the western border.",
    "s": [
     [
-     "Drishti IAS: Border security grid",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-border-security-grid"
+     "PIB on 60 years of the BSF, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2197524&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Who joins the parts",
+   "h": "Agencies",
+   "t": "Intelligence Bureau, NIA, Narcotics Control Bureau, Customs and State police.",
+   "s": [
+    [
+     "PIB, Securing the Nation, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026619896701.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Who joins the parts",
+   "h": "Gap",
+   "t": "Forces, police and customs keep separate records (our point).",
+   "s": [
+    [
+     "Home Ministry year review, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2356366&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "One force, one border",
-   "t": "Free Assam Rifles from other duties, or bring in another force.",
+   "h": "One case file",
+   "t": "A drug seizure at the border should open one joint case, up to the buyer in the city.",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-3"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "River border boats",
-   "t": "Use sensors and floating posts where a fence is not possible (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Tech for border security",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-push-for-tech-driven-border-security"
+     "PIB on the drug control vision, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278233&reg=3&lang=1"
     ]
    ]
   }

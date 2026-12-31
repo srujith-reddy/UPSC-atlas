@@ -5506,495 +5506,518 @@
  ],
  "cse-mains-2024-gs3-10": [
   {
-   "k": "judgement",
-   "h": "Context: privacy is a right",
-   "t": "The Supreme Court said so in the Puttaswamy case, 2017.",
+   "k": "Context",
+   "h": "Puttaswamy, 2017",
+   "t": "Nine judges held that privacy is a fundamental right (standard text).",
    "s": [
     [
-     "Drishti IAS: DPDP Act and rules",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/dpdp-act-2023-and-dpdp-rules-2025"
+     "PRS on the data protection law",
+     "https://prsindia.org/billtrack/digital-personal-data-protection-bill-2023"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "Context: Srikrishna Committee",
-   "t": "It asked for consent, a data authority and the right to be forgotten.",
+   "k": "Context",
+   "h": "Srikrishna Committee, 2018",
+   "t": "It gave the first draft law.",
    "s": [
     [
-     "Drishti IAS: DPDP Act and rules",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/dpdp-act-2023-and-dpdp-rules-2025"
+     "PRS on the Srikrishna Committee report, 2018",
+     "https://prsindia.org/policy/report-summaries/free-and-fair-digital-economy"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Context: leaks",
-   "t": "Air India’s 2021 breach exposed 45 lakh passengers.",
+   "k": "Context",
+   "h": "Bills withdrawn",
+   "t": "The 2019 Bill was taken back in 2022. The Act came in August 2023.",
    "s": [
     [
-     "Drishti IAS: Mains 2024 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/gs-paper-3"
-    ],
-    [
-     "Drishti IAS: India’s cyber defence",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-india-s-cyber-defence"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Feature: children",
-   "t": "A parent must agree before data of anyone under 18 is used.",
-   "s": [
-    [
-     "Drishti IAS: DPDP Act and rules",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/dpdp-act-2023-and-dpdp-rules-2025"
+     "PRS on the data protection law",
+     "https://prsindia.org/billtrack/digital-personal-data-protection-bill-2023"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Feature: big fines",
-   "t": "Up to 250 crore rupees for weak data safety.",
+   "k": "Salient features",
+   "h": "Consent",
+   "t": "Free, specific and informed, with a notice in simple words.",
    "s": [
     [
-     "Drishti IAS: Cybersecurity, January 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-cyber-security-architecture"
+     "PRS on the data protection law",
+     "https://prsindia.org/billtrack/digital-personal-data-protection-bill-2023"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Feature: duties for citizens too",
-   "t": "A false complaint can cost up to 10,000 rupees.",
+   "k": "Salient features",
+   "h": "Duties of data holders",
+   "t": "Keep data safe, report a breach and erase it when the purpose is over.",
    "s": [
     [
-     "Drishti IAS: DPDP Act and rules",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/dpdp-act-2023-and-dpdp-rules-2025"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "Rules of November 2025",
-   "t": "Companies must report a leak to the Data Protection Board within 72 hours.",
-   "s": [
-    [
-     "Drishti IAS: Data protection rules, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/towards-a-robust-digital-data-protection-regime-in-india"
+     "PRS on the data protection law",
+     "https://prsindia.org/billtrack/digital-personal-data-protection-bill-2023"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Concern: State exemption",
-   "t": "Security and crime prevention work is kept out.",
+   "k": "Salient features",
+   "h": "Rights",
+   "t": "To know, correct, erase and complain.",
    "s": [
     [
-     "Drishti IAS: Mains 2024 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/gs-paper-3"
+     "PRS on the data protection law",
+     "https://prsindia.org/billtrack/digital-personal-data-protection-bill-2023"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Concern: RTI",
-   "t": "Section 44(3) lets offices refuse personal information without a public interest test.",
+   "k": "Salient features",
+   "h": "Children",
+   "t": "A parent’s consent is needed below 18, and no targeted ads.",
    "s": [
     [
-     "Drishti IAS: DPDP Act and rules",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/dpdp-act-2023-and-dpdp-rules-2025"
+     "PRS on the data protection law",
+     "https://prsindia.org/billtrack/digital-personal-data-protection-bill-2023"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Salient features",
+   "h": "Penalty",
+   "t": "Up to ₹250 crore, decided by the Data Protection Board.",
+   "s": [
+    [
+     "PRS on the data protection law",
+     "https://prsindia.org/billtrack/digital-personal-data-protection-bill-2023"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Concerns",
+   "h": "State exemption",
+   "t": "The Centre can exempt its agencies on grounds such as security.",
+   "s": [
+    [
+     "PRS on the data protection law",
+     "https://prsindia.org/billtrack/digital-personal-data-protection-bill-2023"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Concerns",
+   "h": "Right to Information",
+   "t": "Section 8(1)(j) was changed, so personal details of officials are harder to get (standard text).",
+   "s": [
+    [
+     "PRS on the data protection law",
+     "https://prsindia.org/billtrack/digital-personal-data-protection-bill-2023"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Independent Board",
-   "t": "Let a panel with a judge pick Data Protection Board members (our suggestion).",
+   "h": "Make the Board free",
+   "t": "A judge-led panel should choose its members, with a fixed term longer than two years.",
    "s": [
     [
-     "Drishti IAS: Data protection rules, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/towards-a-robust-digital-data-protection-regime-in-india"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Consent in one page",
-   "t": "Show each notice in the user’s language with icons (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Data protection rules, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/towards-a-robust-digital-data-protection-regime-in-india"
+     "PRS on the data protection law",
+     "https://prsindia.org/billtrack/digital-personal-data-protection-bill-2023"
     ]
    ]
   }
  ],
  "cse-mains-2024-gs3-20": [
   {
-   "k": "case",
-   "h": "The threat today",
-   "t": "A Pakistan-based network used social media to recruit. Over 200 people were arrested in 14 States.",
+   "k": "The challenge",
+   "h": "Closed messages",
+   "t": "End-to-end encryption hides the plan as well as private talk. Police see only who and when.",
    "s": [
     [
-     "Drishti IAS: Terror threats from social media",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/emerging-terror-threats-from-social-media"
+     "PIB on online radicalisation, 2024",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2083249"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Encryption problem",
-   "t": "Police cannot read chats, so planning stays hidden (our point).",
+   "k": "The challenge",
+   "h": "Speed",
+   "t": "A false video reaches lakhs before it is checked (our point).",
    "s": [
     [
-     "Drishti IAS: Terror threats from social media",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/emerging-terror-threats-from-social-media"
+     "PIB on online harms and Sahyog, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2154268&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Measures: law",
+   "h": "IT Rules, 2021",
+   "t": "Large messaging apps must trace the first sender on a court or government order for serious crimes.",
+   "s": [
+    [
+     "IT Rules, 2021 (full text)",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2021/feb/doc202122521.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Measures: law",
+   "h": "Removal time",
+   "t": "36 hours at first. Rules on deepfakes in 2026 asked for labels and faster action.",
+   "s": [
+    [
+     "IT Rules, 2021 (full text)",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2021/feb/doc202122521.pdf"
+    ],
+    [
+     "MeitY on deepfake rules, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295500&reg=1&lang=1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Measures: law",
+   "h": "Blocking",
+   "t": "Section 69A orders, with a review committee (standard text).",
+   "s": [
+    [
+     "PIB on online harms and Sahyog, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2154268&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Measures: institutions",
+   "h": "Sahyog",
+   "t": "One portal for removal notices, run by I4C.",
+   "s": [
+    [
+     "PIB on online harms and Sahyog, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2154268&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Measures: institutions",
+   "h": "World",
+   "t": "India raised online radicalisation at Interpol.",
+   "s": [
+    [
+     "PIB on online radicalisation, 2024",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2083249"
     ]
    ]
   },
   {
-   "k": "scheme",
-   "h": "Law: block",
-   "t": "Section 69A of the IT Act allows blocking. 59 Chinese apps were banned in 2020.",
+   "k": "Legal doubt",
+   "h": "Tracing and privacy",
+   "t": "WhatsApp told the Delhi High Court that tracing would break encryption (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2024 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/gs-paper-3"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "scheme",
-   "h": "Law: trace",
-   "t": "The IT Rules, 2021 ask big platforms to find the first sender in serious cases.",
-   "s": [
-    [
-     "Drishti IAS: Terror threats from social media",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/emerging-terror-threats-from-social-media"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "scheme",
-   "h": "Law: quick removal",
-   "t": "Since 2026, unlawful AI content must go within 3 hours.",
-   "s": [
-    [
-     "Drishti IAS: Cybersecurity, April 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-cybersecurity-imperative"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "practice",
-   "h": "Company level",
-   "t": "Platforms have complaint officers in India.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2024 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/gs-paper-3"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "practice",
-   "h": "Global level",
-   "t": "The Christchurch Call aims to remove terror content online.",
-   "s": [
-    [
-     "Drishti IAS: Cybersecurity, January 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-cyber-security-architecture"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Balance",
-   "t": "Tracing must not break the right to privacy.",
-   "s": [
-    [
-     "Drishti IAS: Terror threats from social media",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/emerging-terror-threats-from-social-media"
+     "IT Rules, 2021 (full text)",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2021/feb/doc202122521.pdf"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Judge’s order for tracing",
-   "t": "Allow tracing only for listed grave crimes and with a judge’s nod (our suggestion).",
+   "h": "Use the edges",
+   "t": "Seize the phone with a warrant and study metadata, and do not weaken encryption for all.",
    "s": [
     [
-     "Drishti IAS: Terror threats from social media",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/emerging-terror-threats-from-social-media"
+     "IT Rules, 2021 (full text)",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2021/feb/doc202122521.pdf"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Teach users",
-   "t": "Add a class on checking news and spotting recruiters in every school (our suggestion).",
+   "h": "Slow the spread",
+   "t": "Limit forwards during riots and show a “forwarded many times” label.",
    "s": [
     [
-     "Drishti IAS: Terror threats from social media",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/emerging-terror-threats-from-social-media"
+     "PIB on online harms and Sahyog, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2154268&reg=48&lang=2"
     ]
    ]
   }
  ],
  "cse-mains-2024-gs3-19": [
   {
-   "k": "data",
-   "h": "China: no agreed line",
-   "t": "The line of about 3,488 km is not marked. Doklam 2017 and Galwan 2020 followed.",
+   "k": "Conflicts with China",
+   "h": "No agreed line",
+   "t": "3,488 km. Claims differ in Aksai Chin and Arunachal (second part is standard text).",
    "s": [
     [
-     "Drishti IAS: India-China ties, October 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/recalibrating-india-china-ties"
-    ],
-    [
-     "Drishti IAS: Mains 2024 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/gs-paper-3"
+     "PIB on Vibrant Villages, September 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2307094&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "China: signs of calm",
-   "t": "More hotlines and meeting points were agreed in August 2026.",
+   "k": "Conflicts with China",
+   "h": "Galwan to 2024",
+   "t": "20 Indian soldiers died in 2020. Patrols in Depsang and Demchok were agreed in October 2024 (standard text).",
    "s": [
     [
-     "Drishti IAS: India-China ties, October 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/recalibrating-india-china-ties"
+     "PIB on Vibrant Villages, September 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2307094&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Conflicts with China",
+   "h": "Villages near the line",
+   "t": "China has built hundreds of border villages (standard text).",
+   "s": [
+    [
+     "PIB on Vibrant Villages, September 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2307094&reg=48&lang=2"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Pakistan: disputes",
-   "t": "Kashmir and Sir Creek.",
+   "k": "Conflicts with Pakistan",
+   "h": "Kashmir, Siachen and Sir Creek",
+   "t": "3,323 km of border including the Line of Control (disputes are standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2024 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/gs-paper-3"
+     "PIB on Vibrant Villages, September 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2307094&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Pakistan: terror and drones",
-   "t": "272 drones were seized on the Punjab border in 2025, with 367 kg of heroin.",
+   "k": "Conflicts with Pakistan",
+   "h": "Security",
+   "t": "Infiltration, drones, and tunnels.",
    "s": [
     [
-     "News on AIR: Drones seized in 2025",
-     "https://www.newsonair.gov.in/bsf-seizes-272-drones-over-367-kg-heroin-along-punjab-border-in-2025"
+     "PIB on 60 years of the BSF, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2197524&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
+   "k": "Development schemes",
    "h": "BADP",
-   "t": "Roads, schools and health for villages within 10 km of the border.",
+   "t": "Villages within 0 to 10 km of the border in 16 States and 2 UTs. 39,248 works since 2004-05. It is now closing.",
    "s": [
     [
-     "BADP and Vibrant Villages compared",
-     "https://superkalam.com/current-affairs/articles/vibrant-villages-programme-vs-badp-india-s-border-strategy-shift"
+     "PIB on the Border Area Development Programme, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2245022&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "BADP example",
-   "t": "A 40 km road from Karcham to Chitkul in Himachal.",
+   "k": "Development schemes",
+   "h": "BIM",
+   "t": "Fence, floodlights, roads, outposts and sensors. ₹13,020 crore for 2021-26 (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2024 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/gs-paper-3"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "BIM scheme",
-   "t": "Fences, floodlights, roads and border posts.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2024 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/gs-paper-3"
+     "Home Ministry year review, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2356366&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Now: Vibrant Villages",
-   "t": "4,800 crore rupees for 662 northern villages, as BADP closes.",
+   "k": "Development schemes",
+   "h": "What comes next",
+   "t": "Vibrant Villages I on the northern border (₹4,800 crore) and II on the others (₹6,839 crore).",
    "s": [
     [
-     "ORF, June 2026",
-     "https://www.orfonline.org/research/the-impact-of-india-china-border-conflicts-on-the-changpa-community-of-ladakh"
-    ],
+     "PIB on Vibrant Villages, September 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2307094&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Weak point",
+   "h": "People still leave",
+   "t": "Roads help people to go as well as to stay, if there is no work (our point).",
+   "s": [
     [
-     "BADP and Vibrant Villages compared",
-     "https://superkalam.com/current-affairs/articles/vibrant-villages-programme-vs-badp-india-s-border-strategy-shift"
+     "PIB on Vibrant Villages, September 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2307094&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Keep people there",
-   "t": "Give border families a yearly payment, phone network and a school (our suggestion).",
+   "h": "Pay to stay",
+   "t": "Give border families work in tourism, wool and portering for the Army all year.",
    "s": [
     [
-     "BADP and Vibrant Villages compared",
-     "https://superkalam.com/current-affairs/articles/vibrant-villages-programme-vs-badp-india-s-border-strategy-shift"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "All-weather roads",
-   "t": "Finish tunnels to forward posts first (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Mains 2024 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/gs-paper-3"
+     "PIB on Vibrant Villages, September 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2307094&reg=48&lang=2"
     ]
    ]
   }
  ],
  "cse-mains-2024-gs3-09": [
   {
-   "k": "data",
-   "h": "Meaning",
-   "t": "Drug trade and terror feed each other: drugs bring money, and terror groups guard the route (our wording).",
+   "k": "Meaning",
+   "h": "Narco-terrorism",
+   "t": "Terror groups earn from drugs, or drug gangs use terror to protect their trade.",
    "s": [
     [
-     "Drishti IAS: Mains 2018 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-3-2018"
+     "PIB on the drug control vision, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278233&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Kashmir",
-   "t": "About 15% of drug money went to terror, by one estimate.",
+   "k": "Why it is now countrywide",
+   "h": "North",
+   "t": "Heroin by drone into Punjab. Over 380 kg was seized by the BSF in 2025.",
    "s": [
     [
-     "Drishti IAS: Golden Crescent and Triangle",
-     "https://www.drishtiias.com/mains-marathon-daily-answer-writing-practice/papers/mains-marathon-2026/golden-crescent-golden-triangle-vulnerable-drug-trafficking"
+     "PIB on 60 years of the BSF, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2197524&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Punjab",
-   "t": "367 kg of heroin and 200 arms were seized with 272 drones in 2025.",
+   "k": "Why it is now countrywide",
+   "h": "East",
+   "t": "Meth and heroin from Myanmar through Manipur and Mizoram.",
    "s": [
     [
-     "News on AIR: Drones seized in 2025",
-     "https://www.newsonair.gov.in/bsf-seizes-272-drones-over-367-kg-heroin-along-punjab-border-in-2025"
+     "Home Ministry year review, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2356366&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "North East",
-   "t": "Myanmar’s poppy area grew by 17% in 2025.",
+   "k": "Why it is now countrywide",
+   "h": "West and south",
+   "t": "Sea containers and dhows to Gujarat, Mumbai and Kerala.",
    "s": [
     [
-     "Drishti IAS: Drugs and the Myanmar border, Dec 2026",
-     "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/24-12-2026"
+     "PIB on the drug control vision, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278233&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Sea",
-   "t": "About 70% of smuggled drugs come this way.",
+   "k": "Why it is now countrywide",
+   "h": "Inside",
+   "t": "Secret labs make synthetic drugs near cities.",
    "s": [
     [
-     "Drishti IAS: Drug trafficking and security",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/drug-trafficking-and-treat-to-security"
+     "Home Ministry year review, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2356366&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Dark net",
-   "t": "62% of it is used for drugs, in one study.",
+   "k": "Why it is now countrywide",
+   "h": "New trade",
+   "t": "Dark web orders, crypto payment and home delivery.",
    "s": [
     [
-     "Drishti IAS: Drug trafficking and security",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/drug-trafficking-and-treat-to-security"
+     "PIB on the drug control vision, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278233&reg=3&lang=1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Double harm",
+   "h": "Youth and money",
+   "t": "It ruins health and pays for guns at the same time.",
+   "s": [
+    [
+     "PIB on the drug control vision, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278233&reg=3&lang=1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Measures",
+   "h": "Drug control vision 2026-29",
+   "t": "Four pillars, from intelligence to cutting demand.",
+   "s": [
+    [
+     "Home Ministry year review, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2356366&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Measures",
+   "h": "Destroy stock",
+   "t": "2,09,500 kg worth ₹6,000 crore was burnt in the 2026 fortnight.",
+   "s": [
+    [
+     "PIB on the drug control vision, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278233&reg=3&lang=1"
     ]
    ]
   },
   {
-   "k": "scheme",
-   "h": "Measure: NCORD",
-   "t": "A four-level system joins the Centre, States and districts.",
+   "k": "Measures",
+   "h": "Terror law",
+   "t": "Some drug cases are tried by the NIA under UAPA (standard text).",
    "s": [
     [
-     "Drishti IAS: Drugs and the Myanmar border, Dec 2026",
-     "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/24-12-2026"
+     "PRS on the NIA amendment, 2019",
+     "https://prsindia.org/billtrack/the-national-investigation-agency-amendment-bill-2019"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Measure: data and law",
-   "t": "NIDAAN lists offenders, and PMLA takes their wealth.",
+   "k": "way",
+   "h": "Scan more containers",
+   "t": "Scan by risk at every major port, and share alerts with Sri Lanka and the Gulf.",
    "s": [
     [
-     "Drishti IAS: Drugs and the Myanmar border, Dec 2026",
-     "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/24-12-2026"
+     "PIB on the drug control vision, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278233&reg=3&lang=1"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Care for users",
-   "t": "Open a free de-addiction centre in each border block (our suggestion).",
+   "h": "School to clinic link",
+   "t": "Each district needs one free treatment centre tied to schools and colleges.",
    "s": [
     [
-     "Drishti IAS: Drug trafficking and security",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/drug-trafficking-and-treat-to-security"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Catch the financier",
-   "t": "Judge police by assets seized, not by small users jailed (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Drugs and the Myanmar border, Dec 2026",
-     "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/24-12-2026"
+     "PIB on the drug control vision, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278233&reg=3&lang=1"
     ]
    ]
   }

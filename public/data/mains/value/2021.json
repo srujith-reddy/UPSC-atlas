@@ -5119,488 +5119,556 @@
  ],
  "cse-mains-2021-gs3-10": [
   {
-   "k": "case",
-   "h": "After Pahalgam, 2025",
-   "t": "Seven hacker groups made over 15 lakh attacks on Indian websites, said Maharashtra Cyber.",
+   "k": "Impact on internal security",
+   "h": "Services stop",
+   "t": "An attack on power, trains or hospitals creates panic.",
    "s": [
     [
-     "Drishti IAS: Cybersecurity, January 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-cyber-security-architecture"
+     "PIB on CERT-In, January 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2217537&lang=1&reg=3"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Power",
-   "t": "A malware attack in October 2020 was linked to Mumbai’s power cut.",
+   "k": "Impact on internal security",
+   "h": "Secrets",
+   "t": "Spyware takes defence plans and personal data of officials (our example).",
    "s": [
     [
-     "Drishti IAS: Cybersecurity, January 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-cyber-security-architecture"
+     "ThePrint on the military cyber doctrine, 2024",
+     "https://theprint.in/india/cds-gen-chauhan-releases-joint-doctrine-for-cyberspace-operations/2136777"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Spying on soldiers",
-   "t": "The Pakistan-based group APT36 targets defence staff and diplomats.",
+   "k": "Impact on internal security",
+   "h": "Economy",
+   "t": "Fraud call centres in Cambodia and Myanmar target Indians (standard text).",
    "s": [
     [
-     "Drishti IAS: Cybersecurity, April 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-cybersecurity-imperative"
+     "PIB on cyber crime, July 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287674&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Money",
-   "t": "Over half of cyber frauds on Indians came from South-East Asia.",
+   "k": "Impact on internal security",
+   "h": "Social peace",
+   "t": "False videos from abroad after an attack can start riots.",
    "s": [
     [
-     "Drishti IAS: Rising cyber frauds",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rising-cyber-frauds-in-india"
+     "PIB on online harms and Sahyog, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2154268&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Defence: quick reporting",
-   "t": "Attacks must be reported to CERT-In within six hours.",
+   "k": "Impact on internal security",
+   "h": "No clear culprit",
+   "t": "The attacker hides behind servers in many countries.",
    "s": [
     [
-     "Drishti IAS: Cybersecurity, January 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-cyber-security-architecture"
+     "ThePrint on the military cyber doctrine, 2024",
+     "https://theprint.in/india/cds-gen-chauhan-releases-joint-doctrine-for-cyberspace-operations/2136777"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Defence: key systems",
-   "t": "NCIIPC guards power, banks and other vital systems.",
+   "k": "Scale",
+   "h": "Growth",
+   "t": "From 14.03 lakh incidents in 2021 to 29.44 lakh in 2025.",
    "s": [
     [
-     "Drishti IAS: Cybersecurity, October 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reforming-indias-cybersecurity-architecture"
+     "PIB on cyber incidents, March 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2244504"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Defence: trained police",
-   "t": "281 Cyber Commandos had completed training by August 2026.",
+   "k": "Defensive measures",
+   "h": "Watch",
+   "t": "The National Cyber Coordination Centre scans traffic and warns States.",
    "s": [
     [
-     "Drishti IAS: Cybersecurity, October 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reforming-indias-cybersecurity-architecture"
+     "PIB on cyber incidents, March 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2244504"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Defence: drills",
-   "t": "CERT-In held 122 drills in 2025 with 1,570 organisations.",
+   "k": "Defensive measures",
+   "h": "Shared intelligence",
+   "t": "The Cyber Multi-Agency Centre has worked since January 2025.",
    "s": [
     [
-     "Drishti IAS: Cybersecurity, April 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-cybersecurity-imperative"
+     "PIB, Securing the Nation, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026619896701.pdf"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Defensive measures",
+   "h": "Trusted equipment",
+   "t": "Telecom firms may buy only from trusted sources (standard text).",
+   "s": [
+    [
+     "PIB on CERT-In, January 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2217537&lang=1&reg=3"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Defensive measures",
+   "h": "Treaties",
+   "t": "India has not joined the Budapest Convention, so evidence from abroad is slow (standard text).",
+   "s": [
+    [
+     "PRS on the committee report on cyber crime, 2025",
+     "https://prsindia.org/policy/report-summaries/cyber-crime-ramifications-protection-and-prevention"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Cut the link",
-   "t": "Keep power and railway control systems off the open internet (our suggestion).",
+   "h": "Assume a breach",
+   "t": "Government networks should check every user each time, and keep offline copies.",
    "s": [
     [
-     "Drishti IAS: Cybersecurity, October 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reforming-indias-cybersecurity-architecture"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Name the attacker",
-   "t": "Publish proof with friendly countries and add sanctions on hacker groups (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Cybersecurity, January 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-cyber-security-architecture"
+     "PIB on CERT-In, January 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2217537&lang=1&reg=3"
     ]
    ]
   }
  ],
  "cse-mains-2021-gs3-20": [
   {
-   "k": "data",
-   "h": "Complex",
-   "t": "Terror is now more online, more scattered and run by small cells.",
+   "k": "Complexity and intensity",
+   "h": "Four decades",
+   "t": "Nearly 92,000 Indians lost their lives to terror, insurgency and extremism.",
    "s": [
     [
-     "Drishti IAS: Global Terrorism Index 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/global-terrorism-index-2026"
+     "PIB, Securing the Nation, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026619896701.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Intensity",
-   "t": "99% of terror deaths are in countries with conflict.",
+   "k": "Complexity and intensity",
+   "h": "New faces",
+   "t": "Doctors were among those charged for the Red Fort car bomb of November 2025.",
    "s": [
     [
-     "Drishti IAS: Global Terrorism Index 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/global-terrorism-index-2026"
+     "Gulf News on the Red Fort car bomb charges, 2026",
+     "https://gulfnews.com/world/asia/india/india-charges-10-for-deadly-2025-delhi-car-bomb-2-1.500541538"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Causes",
-   "t": "Hate teaching, poor governance, a feeling of injustice and foreign support (standard text).",
+   "k": "Complexity and intensity",
+   "h": "New tools",
+   "t": "Drones, encrypted apps and crypto.",
    "s": [
     [
-     "Drishti IAS: Mains 2021 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2021/gs%20paper%203"
+     "PIB on the drug control vision, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278233&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Link: borders",
-   "t": "Over 60% of attacks take place within 100 km of a border.",
+   "k": "Causes",
+   "h": "Outside",
+   "t": "State support from Pakistan.",
    "s": [
     [
-     "Drishti IAS: Global Terrorism Index 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/global-terrorism-index-2026"
+     "PIB, Securing the Nation, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026619896701.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Causes",
+   "h": "Inside",
+   "t": "Radical ideas, a sense of injustice and lack of work.",
+   "s": [
+    [
+     "PIB on online radicalisation, 2024",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2083249"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Obnoxious nexus",
+   "h": "With drugs",
+   "t": "The Home Minister calls it an “evolving narco-terrorism ecosystem”.",
+   "s": [
+    [
+     "PIB on the drug control vision, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278233&reg=3&lang=1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Obnoxious nexus",
+   "h": "With gangs",
+   "t": "Khalistani groups use local gangsters for extortion.",
+   "s": [
+    [
+     "PIB, Securing the Nation, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026619896701.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Obnoxious nexus",
+   "h": "With front bodies",
+   "t": "Some charities become a channel for funds.",
+   "s": [
+    [
+     "PIB on the closing of the conference, 2022",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1877292"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Measures",
+   "h": "Policy",
+   "t": "PRAHAAR, February 2026: seven pillars from prevention to recovery.",
+   "s": [
+    [
+     "Home Ministry on PRAHAAR, August 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298334"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Measures",
+   "h": "Gaps in it",
+   "t": "An IDSA study says cyber, drones, AI and terror finance get thin treatment.",
+   "s": [
+    [
+     "MP-IDSA on PRAHAAR, 2026",
+     "https://idsa.in/publisher/issuebrief/assessing-prahaar-indias-first-counter-terror-policy"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Measures",
+   "h": "World",
+   "t": "One UN convention, and no safe place for wanted men. Tahawwur Rana was brought from the US in April 2025.",
+   "s": [
+    [
+     "PIB, Securing the Nation, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026619896701.pdf"
     ]
    ]
-  },
-  {
-   "k": "case",
-   "h": "Nexus: drugs",
-   "t": "About 15% of drug money in Kashmir went to terror, by one estimate.",
-   "s": [
-    [
-     "Drishti IAS: Golden Crescent and Triangle",
-     "https://www.drishtiias.com/mains-marathon-daily-answer-writing-practice/papers/mains-marathon-2026/golden-crescent-golden-triangle-vulnerable-drug-trafficking"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Nexus: crime",
-   "t": "The 1993 Mumbai blasts used a smuggling network.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2022 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-3"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Nexus: State",
-   "t": "Pakistan-backed groups LeT and JeM.",
-   "s": [
-    [
-     "Drishti IAS: Global Terrorism Index 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/global-terrorism-index-2026"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "Measure",
-   "t": "PRAHAAR joins prevention, response, deradicalisation and world cooperation.",
-   "s": [
-    [
-     "Drishti IAS: PRAHAAR, the counter-terror policy",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-counterterrorism-policy-and-strategy-prahaar"
-    ]
-   ],
-   "top": 1
   },
   {
    "k": "way",
-   "h": "Freeze within a day",
-   "t": "Link banks and NIA so that a suspect’s account can be stopped in 24 hours (our suggestion).",
+   "h": "Victim fund",
+   "t": "Pay medical and school costs of victims’ families automatically within 30 days.",
    "s": [
     [
-     "Terror financing notes, 2026",
-     "https://digitallylearn.com/internal-security/terror-financing-fatf-hawala-counterfeit-currency/"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Agree on a definition",
-   "t": "Push the long-pending UN convention on terrorism (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: India’s resolution on terrorism",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-s-annual-resolution-on-counter-terror"
+     "Home Ministry on PRAHAAR, August 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298334"
     ]
    ]
   }
  ],
  "cse-mains-2021-gs3-19": [
   {
-   "k": "data",
-   "h": "State actor: Pakistan",
-   "t": "Proxy groups, drones, fake notes and drugs.",
+   "k": "State actors",
+   "h": "Pakistan",
+   "t": "Proxy war through trained groups, drones and fake notes.",
    "s": [
     [
-     "Drishti IAS: Global Terrorism Index 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/global-terrorism-index-2026"
-    ],
-    [
-     "News on AIR: Drones seized in 2025",
-     "https://www.newsonair.gov.in/bsf-seizes-272-drones-over-367-kg-heroin-along-punjab-border-in-2025"
+     "PIB, Securing the Nation, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026619896701.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "State actor: China",
-   "t": "Border pressure, cyber probing and ports around India (second part is our reading).",
+   "k": "State actors",
+   "h": "China",
+   "t": "Pressure on the border, hacking, and control over key supplies (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2024 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/gs-paper-3"
-    ],
-    [
-     "Drishti IAS: Indian Ocean Region",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/building-a-secure-and-prosperous-indian-ocean-region"
+     "PIB on cyber incidents, March 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2244504"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Non-state: terror groups",
-   "t": "LeT and JeM.",
+   "k": "State actors",
+   "h": "Both",
+   "t": "Information war through false videos during Operation Sindoor (standard text).",
    "s": [
     [
-     "Drishti IAS: Global Terrorism Index 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/global-terrorism-index-2026"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Non-state: drug gangs",
-   "t": "Myanmar’s poppy area grew by 17% in 2025.",
-   "s": [
-    [
-     "Drishti IAS: Drugs and the Myanmar border, Dec 2026",
-     "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/24-12-2026"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Non-state: hackers",
-   "t": "Seven groups made 15 lakh attacks after Pahalgam.",
-   "s": [
-    [
-     "Drishti IAS: Cybersecurity, January 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-cyber-security-architecture"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Money",
-   "t": "Hawala, crypto and charities.",
-   "s": [
-    [
-     "Terror financing notes, 2026",
-     "https://digitallylearn.com/internal-security/terror-financing-fatf-hawala-counterfeit-currency/"
+     "PIB on online harms and Sahyog, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2154268&reg=48&lang=2"
     ]
    ]
   },
   {
-   "k": "scheme",
-   "h": "Measure: borders",
-   "t": "Fence planned on the entire Myanmar border and smart sensors elsewhere.",
+   "k": "Non-state actors",
+   "h": "Terror groups",
+   "t": "Lashkar, Jaish and al-Qaeda offshoots.",
    "s": [
     [
-     "Drishti IAS: Drugs and the Myanmar border, Dec 2026",
-     "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/24-12-2026"
+     "PIB, Securing the Nation, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026619896701.pdf"
     ],
     [
-     "Drishti IAS: Tech for border security",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-push-for-tech-driven-border-security"
+     "Gulf News on the Red Fort car bomb charges, 2026",
+     "https://gulfnews.com/world/asia/india/india-charges-10-for-deadly-2025-delhi-car-bomb-2-1.500541538"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Measure: strike and policy",
-   "t": "Operation Sindoor and PRAHAAR.",
+   "k": "Non-state actors",
+   "h": "Drug cartels",
+   "t": "They now use sea containers, the dark web and crypto.",
    "s": [
     [
-     "Drishti IAS: India’s new security doctrine",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-security-doctrine-shift-towards-deterrence-by-punishment"
-    ],
-    [
-     "Drishti IAS: PRAHAAR, the counter-terror policy",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-counterterrorism-policy-and-strategy-prahaar"
+     "PIB on the drug control vision, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278233&reg=3&lang=1"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Non-state actors",
+   "h": "Hackers",
+   "t": "29.44 lakh cyber incidents were handled in 2025, twice the number of 2021.",
+   "s": [
+    [
+     "PIB on cyber incidents, March 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2244504"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Non-state actors",
+   "h": "Foreign-based separatists",
+   "t": "Khalistani networks paying gangs in Punjab.",
+   "s": [
+    [
+     "PIB, Securing the Nation, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026619896701.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why it is hard",
+   "h": "They mix",
+   "t": "A State can hide behind a gang or a hacker, so the reply is unclear (our point).",
+   "s": [
+    [
+     "PIB, Securing the Nation, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026619896701.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Measures",
+   "h": "Join the agencies",
+   "t": "The Cyber Multi-Agency Centre began in January 2025.",
+   "s": [
+    [
+     "PIB, Securing the Nation, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026619896701.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Measures",
+   "h": "Act at the source",
+   "t": "Operation Sindoor, and extradition through Interpol’s network.",
+   "s": [
+    [
+     "PIB, Securing the Nation, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026619896701.pdf"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "National Security Strategy",
-   "t": "Publish one paper with clear roles for each ministry (our suggestion).",
+   "h": "Written security strategy",
+   "t": "India has no public national security strategy. A short one would tell each ministry its part.",
    "s": [
     [
-     "Drishti IAS: India’s new security doctrine",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-security-doctrine-shift-towards-deterrence-by-punishment"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Joint State teams",
-   "t": "Build shared units of State police, NIA and ED for border districts (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Countering terrorism in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/countering-terrorism-in-india"
+     "MP-IDSA on PRAHAAR, 2026",
+     "https://idsa.in/publisher/issuebrief/assessing-prahaar-indias-first-counter-terror-policy"
     ]
    ]
   }
  ],
  "cse-mains-2021-gs3-09": [
   {
-   "k": "data",
-   "h": "Three steps",
-   "t": "Placement, layering and integration: put in, move around, bring back clean (standard text).",
+   "k": "How technology helps launderers",
+   "h": "Stablecoins",
+   "t": "FATF in 2026 said that most known crime on blockchains now uses them.",
    "s": [
     [
-     "Drishti IAS: Money laundering",
-     "https://www.drishtiias.com/to-the-points/paper3/money-laundering-1"
+     "FATF on crypto assets, 2026",
+     "https://www.fatf-gafi.org/content/fatf-gafi/en/news/targeted-updated-va-vasps-2026.html"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Technology",
-   "t": "Crypto, online games and fake accounts move money in seconds and hide the owner (our reading).",
+   "k": "How technology helps launderers",
+   "h": "Mule accounts",
+   "t": "32.08 lakh first-layer mule accounts were listed in India by June 2026.",
    "s": [
     [
-     "Terror financing notes, 2026",
-     "https://digitallylearn.com/internal-security/terror-financing-fatf-hawala-counterfeit-currency/"
+     "PIB on cyber crime, July 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287674&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Globalisation",
-   "t": "Shell companies, tax havens and false trade bills (standard text).",
+   "k": "How technology helps launderers",
+   "h": "Deepfake identity",
+   "t": "False faces pass video checks.",
    "s": [
     [
-     "Drishti IAS: Money laundering",
-     "https://www.drishtiias.com/to-the-points/paper3/money-laundering-1"
+     "FATF on crypto assets, 2026",
+     "https://www.fatf-gafi.org/content/fatf-gafi/en/news/targeted-updated-va-vasps-2026.html"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "India: scale",
-   "t": "ED attached assets of 30,036 crore rupees in 2024-25.",
+   "k": "How technology helps launderers",
+   "h": "Mixers and online games",
+   "t": "They hide the trail of coins and chips (standard text).",
    "s": [
     [
-     "Drishti IAS: PMLA and the ED",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/pmla-2002-and-enforcement-directorate"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "scheme",
-   "h": "National: PMLA",
-   "t": "Attach property, and banks must report doubtful payments to FIU-IND.",
-   "s": [
-    [
-     "Drishti IAS: PMLA and the ED",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/pmla-2002-and-enforcement-directorate"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "judgement",
-   "h": "Vijay Madanlal, 2022",
-   "t": "The Court upheld ED’s powers.",
-   "s": [
-    [
-     "Drishti IAS: PMLA and the ED",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/pmla-2002-and-enforcement-directorate"
+     "FATF on crypto assets, 2026",
+     "https://www.fatf-gafi.org/content/fatf-gafi/en/news/targeted-updated-va-vasps-2026.html"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "National: weak point",
-   "t": "43 convictions in five years against 4,622 cases.",
+   "k": "How globalisation helps",
+   "h": "False trade bills",
+   "t": "Over- or under-pricing moves money across borders (standard text).",
    "s": [
     [
-     "Parliament reply on ED cases (The Wire)",
-     "https://m.thewire.in/article/law/cases-under-pmla-by-enforcement-directorate-rose-to-four-year-high-in-2025-26-parliament-told/amp"
+     "PIB on the FATF review of India, 2024",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2056773"
     ]
    ],
    "top": 1
   },
   {
-   "k": "practice",
-   "h": "World",
-   "t": "FATF rules, the Egmont Group and the UN conventions.",
+   "k": "How globalisation helps",
+   "h": "Tax havens and shell firms",
+   "t": "Real owners stay hidden, as the Panama Papers showed (standard text).",
    "s": [
     [
-     "Terror financing notes, 2026",
-     "https://digitallylearn.com/internal-security/terror-financing-fatf-hawala-counterfeit-currency/"
+     "PIB on the FATF review of India, 2024",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2056773"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "How globalisation helps",
+   "h": "Scale",
+   "t": "One group based in Cambodia washed at least $4 billion in 2021-25.",
+   "s": [
+    [
+     "FATF on crypto assets, 2026",
+     "https://www.fatf-gafi.org/content/fatf-gafi/en/news/targeted-updated-va-vasps-2026.html"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "National measures",
+   "h": "PMLA and crypto",
+   "t": "Crypto exchanges have come under the law since March 2023 (standard text).",
+   "s": [
+    [
+     "PIB on the Enforcement Directorate, 2025",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2125863&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "National measures",
+   "h": "ED action",
+   "t": "775 new probes in 2024-25.",
+   "s": [
+    [
+     "PIB on the Enforcement Directorate, 2025",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2125863&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "International measures",
+   "h": "Travel rule",
+   "t": "83% of countries surveyed by FATF now have a law on sender details for crypto.",
+   "s": [
+    [
+     "FATF on crypto assets, 2026",
+     "https://www.fatf-gafi.org/content/fatf-gafi/en/news/targeted-updated-va-vasps-2026.html"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "International measures",
+   "h": "Treaties",
+   "t": "Vienna 1988, Palermo 2000 and UNCAC 2003 (standard text).",
+   "s": [
+    [
+     "PIB on the FATF review of India, 2024",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2056773"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Name the real owner",
-   "t": "Keep a public list of the true owners of companies (our suggestion).",
+   "h": "Freeze across borders",
+   "t": "Sign deals to hold suspect crypto for 72 hours on a police request.",
    "s": [
     [
-     "Terror financing notes, 2026",
-     "https://digitallylearn.com/internal-security/terror-financing-fatf-hawala-counterfeit-currency/"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Crypto travel rule",
-   "t": "Send the sender’s and receiver’s name with each crypto transfer (a FATF standard, standard text).",
-   "s": [
-    [
-     "FATF report on terror financing risks, July 2025",
-     "https://fiaumalta.org/app/uploads/2025/07/Jul-2025-Comprehensive-Update-on-Terrorist-Financing-Risks.pdf"
+     "FATF on crypto assets, 2026",
+     "https://www.fatf-gafi.org/content/fatf-gafi/en/news/targeted-updated-va-vasps-2026.html"
     ]
    ]
   }

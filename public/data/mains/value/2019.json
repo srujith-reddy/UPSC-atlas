@@ -5084,469 +5084,505 @@
  ],
  "cse-mains-2019-gs3-10": [
   {
-   "k": "data",
-   "h": "What",
-   "t": "Kerala Police’s cyber centre in the Technopark, Thiruvananthapuram.",
+   "k": "What it is",
+   "h": "Kerala Police project",
+   "t": "A public-private centre for cyber security, started in 2016 at Thiruvananthapuram (year and place are standard text).",
    "s": [
     [
-     "KSG: Cyberdome project",
-     "https://ksgindia.com/blog/cyberdome-project.html"
-    ],
-    [
-     "Kerala Police: Cyberdome",
-     "https://kannurcity.keralapolice.gov.in/page/cyber-dome"
+     "Kerala Police on Cyberdome",
+     "https://wayanad.keralapolice.gov.in/home/page/initiative/19"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Special idea",
-   "t": "Police, companies and ethical hackers work together as partners.",
+   "k": "What it is",
+   "h": "Volunteers",
+   "t": "Ethical hackers and experts help the police for free.",
    "s": [
     [
-     "Kerala Police: Cyberdome",
-     "https://kannurcity.keralapolice.gov.in/page/cyber-dome"
+     "Kerala Police on Cyberdome",
+     "https://wayanad.keralapolice.gov.in/home/page/initiative/19"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Use: watch",
-   "t": "Online patrol of social media and terror content.",
+   "k": "What it is",
+   "h": "Aim",
+   "t": "Close the gap between new technology and police skill.",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-3"
+     "Kerala Police on Cyberdome",
+     "https://wayanad.keralapolice.gov.in/home/page/initiative/19"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Use: children",
-   "t": "Over 250 child abuse pages and sites were removed or blocked.",
+   "k": "How it helps",
+   "h": "Child safety",
+   "t": "Operation P-Hunt tracks child abuse content. Kid Glove, 2019, taught children to stay safe.",
    "s": [
     [
-     "KSG: Cyberdome project",
-     "https://ksgindia.com/blog/cyberdome-project.html"
+     "Kerala Police on Cyberdome",
+     "https://wayanad.keralapolice.gov.in/home/page/initiative/19"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Use: test sites",
-   "t": "Safety tests were done on over 100 websites.",
+   "k": "How it helps",
+   "h": "Dark web and fraud",
+   "t": "Watch on hidden markets, fake bank calls and drones (standard text).",
    "s": [
     [
-     "KSG: Cyberdome project",
-     "https://ksgindia.com/blog/cyberdome-project.html"
+     "Kerala Police on Cyberdome",
+     "https://wayanad.keralapolice.gov.in/home/page/initiative/19"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "How it helps",
+   "h": "Learning",
+   "t": "The yearly c0c0n meeting brings police and experts together.",
+   "s": [
+    [
+     "Kerala Police on Cyberdome",
+     "https://wayanad.keralapolice.gov.in/home/page/initiative/19"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Use: money",
-   "t": "It works with banks and payment companies against fraud.",
+   "k": "Limits",
+   "h": "One State",
+   "t": "Crime comes from Jamtara or abroad, beyond Kerala’s reach (our example).",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-3"
+     "PIB on cyber crime, July 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287674&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Use: awareness",
-   "t": "It ran a campaign against the Blue Whale game.",
+   "k": "Limits",
+   "h": "Trust",
+   "t": "Volunteers see private data, so checks on them are needed (our point).",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-3"
+     "Kerala Police on Cyberdome",
+     "https://wayanad.keralapolice.gov.in/home/page/initiative/19"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Limit",
-   "t": "Crime crosses State borders, but the project is only for one State (our point).",
+   "k": "National link",
+   "h": "I4C",
+   "t": "Seven joint teams cover Mewat, Jamtara, Hyderabad and other hot spots.",
    "s": [
     [
-     "Kerala Police: Cyberdome",
-     "https://kannurcity.keralapolice.gov.in/page/cyber-dome"
+     "PIB on cyber crime, July 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287674&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "A Cyberdome in each State",
-   "t": "Link them through the national centre I4C (our suggestion).",
+   "h": "Copy with care",
+   "t": "Each State should set up such a centre with a signed secrecy code and yearly audit.",
    "s": [
     [
-     "Drishti IAS: Rising cyber frauds",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rising-cyber-frauds-in-india"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Rules for volunteers",
-   "t": "Give ethical hackers a contract, a code and data limits (our suggestion).",
-   "s": [
-    [
-     "Kerala Police: Cyberdome",
-     "https://kannurcity.keralapolice.gov.in/page/cyber-dome"
+     "Kerala Police on Cyberdome",
+     "https://wayanad.keralapolice.gov.in/home/page/initiative/19"
     ]
    ]
   }
  ],
  "cse-mains-2019-gs3-09": [
   {
-   "k": "data",
-   "h": "Who",
-   "t": "People who help militants with shelter, food, news and money, but do not carry arms (our wording).",
+   "k": "Who OGWs are",
+   "h": "Meaning",
+   "t": "People who carry no arms but keep the group alive: guides, couriers, hosts and money carriers.",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-3"
+     "PIB, Securing the Nation, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026619896701.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Role: money",
-   "t": "Hawala, fake notes and illegal trade also paid for stone-pelting.",
+   "k": "Role they play",
+   "h": "Shelter and movement",
+   "t": "Safe houses, food, vehicles and news of patrols.",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-3"
+     "PIB, Securing the Nation, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026619896701.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Role: recruiting",
-   "t": "They pick young people and spread propaganda (our point).",
+   "k": "Role they play",
+   "h": "Recruitment",
+   "t": "They pick angry youth and send online material.",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-3"
+     "PIB, Securing the Nation, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026619896701.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Role: eyes and ears",
-   "t": "They pass on the movement of forces (our point).",
+   "k": "Role they play",
+   "h": "Money",
+   "t": "Donations meant for charity or schools can be passed on to armed groups.",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-3"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "Measure: ban",
-   "t": "14 Hurriyat-linked groups were banned from 2019 to 2024.",
-   "s": [
-    [
-     "Organiser, March 2025",
-     "https://organiser.org/2025/03/28/284687/bharat/two-more-hurriyat-groups-discard-separatism-amit-shah-says-triumph-of-unity-echoing-across-kashmir/"
+     "PIB on the Jamaat-e-Islami ban, 2024",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2009511&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Measure: law",
-   "t": "UAPA, the Public Safety Act and quick courts.",
+   "k": "Role they play",
+   "h": "Crowds",
+   "t": "They called strikes and stone pelting. There were 2,654 such events a year in 2010-14.",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-3"
+     "PIB, Securing the Nation, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026619896701.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Jamaat-e-Islami ban",
+   "h": "2019 and 2024",
+   "t": "Banned for five years in February 2019, and again for five years in 2024.",
+   "s": [
+    [
+     "PIB on the Jamaat-e-Islami ban, 2024",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2009511&reg=3&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Measures",
+   "h": "Take the property",
+   "t": "The 2019 change in law lets NIA attach terror property faster.",
+   "s": [
+    [
+     "PRS on the NIA amendment, 2019",
+     "https://prsindia.org/billtrack/the-national-investigation-agency-amendment-bill-2019"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Measures",
    "h": "Result",
-   "t": "Terror incidents fell from 151 in 2022 to 35 in 2025.",
+   "t": "Stone pelting has been near zero since 2022.",
    "s": [
     [
-     "Greater Kashmir, Aug 2026",
-     "https://www.greaterkashmir.com/jammu-kashmir/7-years-after-article-370-repeal-violence-in-jk-83-down-12229816"
+     "PIB, Securing the Nation, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026619896701.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Measures",
+   "h": "Care with law",
+   "t": "Wide arrest on weak proof makes new sympathisers. Detention needs review (our point).",
+   "s": [
+    [
+     "PRS on the UAPA amendment, 2019",
+     "https://prsindia.org/billtrack/the-unlawful-activities-prevention-amendment-bill-2019"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Two paths",
-   "t": "Try the main helpers in court, but counsel and train those who were forced (our suggestion).",
+   "h": "Sort by role",
+   "t": "Prosecute financiers and recruiters. Give forced helpers and minors a bond and counselling.",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-3"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Follow the money",
-   "t": "Check shell traders and cash couriers in border districts (our suggestion).",
-   "s": [
-    [
-     "Terror financing notes, 2026",
-     "https://digitallylearn.com/internal-security/terror-financing-fatf-hawala-counterfeit-currency/"
+     "PIB on IS supporters, 2019",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1575752"
     ]
    ]
   }
  ],
  "cse-mains-2019-gs3-19": [
   {
-   "k": "data",
-   "h": "UAPA change",
-   "t": "Even one person can now be named a terrorist. Earlier only groups could.",
+   "k": "Changes in 2019",
+   "h": "UAPA: individuals",
+   "t": "The Centre can name a person as a terrorist, not only a group.",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-3"
+     "PRS on the UAPA amendment, 2019",
+     "https://prsindia.org/billtrack/the-unlawful-activities-prevention-amendment-bill-2019"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "NIA change",
-   "t": "It can also probe human trafficking, fake notes, banned arms and cyber terror.",
+   "k": "Changes in 2019",
+   "h": "UAPA: property",
+   "t": "The NIA chief can approve seizure. Earlier the State police chief had to agree.",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-3"
+     "PRS on the UAPA amendment, 2019",
+     "https://prsindia.org/billtrack/the-unlawful-activities-prevention-amendment-bill-2019"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Why needed",
-   "t": "Lone attackers and small cells are growing. Leaders shift to a new group after a ban (second part is our point).",
+   "k": "Changes in 2019",
+   "h": "UAPA: rank",
+   "t": "An Inspector of the NIA can investigate.",
    "s": [
     [
-     "Drishti IAS: Global Terrorism Index 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/global-terrorism-index-2026"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Use",
-   "t": "Masood Azhar, Hafiz Saeed, Lakhvi and Dawood Ibrahim were named.",
-   "s": [
-    [
-     "Drishti IAS: Assessing the UAPA",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/assessing-the-unlawful-activities-prevention-act"
+     "PIB, Securing the Nation, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026619896701.pdf"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Objection: label without trial",
-   "t": "The government decides, and no court checks first.",
+   "k": "Changes in 2019",
+   "h": "NIA: new offences",
+   "t": "Human trafficking, fake currency, banned arms, cyber-terrorism and explosives.",
    "s": [
     [
-     "Drishti IAS: Bail under UAPA",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/bail-under-uapa"
+     "PRS on the NIA amendment, 2019",
+     "https://prsindia.org/billtrack/the-national-investigation-agency-amendment-bill-2019"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Objection: few convictions",
-   "t": "Only 2.2% of cases from 2016 to 2019 ended in conviction.",
+   "k": "Changes in 2019",
+   "h": "NIA: beyond India",
+   "t": "It can probe offences abroad, subject to treaties.",
    "s": [
     [
-     "Drishti IAS: Low convictions under UAPA",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/low-convictions-rate-under-uapa-act"
+     "PRS on the NIA amendment, 2019",
+     "https://prsindia.org/billtrack/the-national-investigation-agency-amendment-bill-2019"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Objection: long jail",
-   "t": "180 days without a charge sheet, and bail is very hard.",
+   "k": "Security context",
+   "h": "Lone actors",
+   "t": "People act without joining a listed group, or change its name after a ban.",
    "s": [
     [
-     "Drishti IAS: Assessing the UAPA",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/assessing-the-unlawful-activities-prevention-act"
+     "PIB, Securing the Nation, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026619896701.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "judgement",
-   "h": "K.A. Najeeb, 2021",
-   "t": "Courts can give bail if a long wait harms basic rights.",
+   "k": "Security context",
+   "h": "Pulwama, 2019",
+   "t": "40 soldiers were killed months before the change (standard text).",
    "s": [
     [
-     "Drishti IAS: Assessing the UAPA",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/assessing-the-unlawful-activities-prevention-act"
+     "PIB, Securing the Nation, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026619896701.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why rights groups object",
+   "h": "Label before trial",
+   "t": "A person is named without conviction. Review lies first with the government itself.",
+   "s": [
+    [
+     "PRS on the UAPA amendment, 2019",
+     "https://prsindia.org/billtrack/the-unlawful-activities-prevention-amendment-bill-2019"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why rights groups object",
+   "h": "Bail is hard",
+   "t": "Section 43D(5) bars bail if the case looks true on its face (standard text).",
+   "s": [
+    [
+     "PRS on the UAPA amendment, 2019",
+     "https://prsindia.org/billtrack/the-unlawful-activities-prevention-amendment-bill-2019"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why rights groups object",
+   "h": "Long jail, few convictions",
+   "t": "In K. A. Najeeb, 2021, the Supreme Court allowed bail when trial takes too long (standard text).",
+   "s": [
+    [
+     "PRS on the UAPA amendment, 2019",
+     "https://prsindia.org/billtrack/the-unlawful-activities-prevention-amendment-bill-2019"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Judge-led review",
-   "t": "Let a retired High Court judge check each naming within 60 days (our suggestion).",
+   "h": "Outside check",
+   "t": "A sitting judge should review each naming within six months, and trials should be held day to day.",
    "s": [
     [
-     "Drishti IAS: Bail under UAPA",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/bail-under-uapa"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Time limit for trial",
-   "t": "Finish UAPA trials in two years in special courts (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Assessing the UAPA",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/assessing-the-unlawful-activities-prevention-act"
+     "PRS on the UAPA amendment, 2019",
+     "https://prsindia.org/billtrack/the-unlawful-activities-prevention-amendment-bill-2019"
     ]
    ]
   }
  ],
  "cse-mains-2019-gs3-20": [
   {
-   "k": "data",
-   "h": "Challenge: drugs",
-   "t": "Myanmar’s poppy area reached 53,100 hectares in 2025, up 17% in a year.",
+   "k": "The border",
+   "h": "Setting",
+   "t": "About 1,600 km through forest hills in Arunachal, Nagaland, Manipur and Mizoram.",
    "s": [
     [
-     "Drishti IAS: Drugs and the Myanmar border, Dec 2026",
-     "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/24-12-2026"
+     "PIB on the Myanmar border fence, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2283097&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Challenge: refugees",
-   "t": "The 2021 coup sent people into Mizoram and Manipur.",
+   "k": "The border",
+   "h": "One people, two countries",
+   "t": "Naga, Kuki and Mizo families live on both sides. The line even cuts through Longwa village (standard text).",
    "s": [
     [
-     "Drishti IAS: Drugs and the Myanmar border, Dec 2026",
-     "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/24-12-2026"
-    ],
-    [
-     "Drishti IAS: Committee on demographic change",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/high-level-committee-on-demographic-change"
+     "PIB on ending free movement, 2024",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2003884"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Challenge: free movement was misused",
-   "t": "People could go 16 km without a visa. Rebels used it for arms and drugs.",
+   "k": "Challenges beyond insurgents",
+   "h": "Drugs",
+   "t": "Myanmar is the main source of opium after the Afghan ban, and of meth tablets.",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-3"
+     "UN on opium in Myanmar, December 2025",
+     "https://news.un.org/en/story/2025/12/1166501"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Challenge: same tribe, two countries",
-   "t": "Nagas, Kukis and Mizos live on both sides (names are standard text).",
+   "k": "Challenges beyond insurgents",
+   "h": "Refugees",
+   "t": "People came after the 2021 coup, above all to Mizoram (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-3"
+     "PIB on the Myanmar border fence, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2283097&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Challenge: one force, two jobs",
-   "t": "Assam Rifles guards the border and fights rebels.",
+   "k": "Challenges beyond insurgents",
+   "h": "Arms, gold and areca nut",
+   "t": "Smuggled through Moreh and Champhai (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-3"
+     "PIB on the drug control vision, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278233&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Step: pass system",
-   "t": "Free movement ended in February 2024. A biometric pass allows 10 km.",
+   "k": "Challenges beyond insurgents",
+   "h": "Effect on Manipur",
+   "t": "The Centre links the open border with new settlement and tension.",
    "s": [
     [
-     "Drishti IAS: Drugs and the Myanmar border, Dec 2026",
-     "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/24-12-2026"
+     "PIB on ending free movement, 2024",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2003884"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Step: fence",
-   "t": "Approved for all 1,643 km at 31,000 crore rupees.",
+   "k": "Steps",
+   "h": "Fence",
+   "t": "1,610 km at a cost of ₹31,000 crore.",
    "s": [
     [
-     "Drishti IAS: Drugs and the Myanmar border, Dec 2026",
-     "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/24-12-2026"
+     "PIB on the Myanmar border fence, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2283097&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Steps",
+   "h": "End of free movement",
+   "t": "Decided in February 2024. Earlier people could go 16 km without a visa.",
+   "s": [
+    [
+     "PIB on ending free movement, 2024",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2003884"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Steps",
+   "h": "Raids",
+   "t": "Operation Trident, 2026: 38 places in Assam, Mizoram and Manipur in one go.",
+   "s": [
+    [
+     "Home Ministry year review, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2356366&reg=48&lang=2"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Doubt",
-   "t": "Mizoram and Nagaland oppose the fence, as families live on both sides (standard text).",
+   "k": "Caution",
+   "h": "Local anger",
+   "t": "Mizoram and Nagaland oppose the fence, as it divides kin (standard text).",
    "s": [
     [
-     "Drishti IAS: Drugs and the Myanmar border, Dec 2026",
-     "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/24-12-2026"
+     "PIB on ending free movement, 2024",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2003884"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Talk before the fence",
-   "t": "Agree with tribal councils on gates for family and farm visits (our suggestion).",
+   "h": "Gates, not only walls",
+   "t": "Give biometric day passes at marked gates for farming, school and family visits.",
    "s": [
     [
-     "Drishti IAS: Drugs and the Myanmar border, Dec 2026",
-     "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/24-12-2026"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Other crops",
-   "t": "Give hill farmers coffee, spices and assured buying in place of poppy (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Drugs and the Myanmar border, Dec 2026",
-     "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/24-12-2026"
+     "PIB on ending free movement, 2024",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2003884"
     ]
    ]
   }
