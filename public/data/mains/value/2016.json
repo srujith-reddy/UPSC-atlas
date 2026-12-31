@@ -4828,236 +4828,228 @@
  ],
  "cse-mains-2016-gs3-15": [
   {
-   "k": "data",
-   "h": "Reason: rain beats design",
-   "t": "Old drains were made for 12 to 20 mm of rain an hour.",
+   "k": "Reasons",
+   "h": "More intense rain",
+   "t": "Very heavy rain days have risen with warming. Jaipur got 170 mm in two hours in 2012.",
    "s": [
     [
-     "Drishti IAS: Mains 2016 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2016/general-studies-paper-3-2016"
+     "PIB interview on urban floods, 2016",
+     "https://www.pib.gov.in/newsite/printrelease.aspx?relid=153050&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Reason: heavier rain",
-   "t": "Very heavy rain days in central India rose 75% from 1950 to 2015.",
+   "k": "Reasons",
+   "h": "Sealed ground",
+   "t": "Concrete stops water from soaking in, so run-off is faster and larger.",
    "s": [
     [
-     "Drishti IAS: Climate physical risks",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/climate-physical-risks-in-india"
+     "PIB interview on urban floods, 2016",
+     "https://www.pib.gov.in/newsite/printrelease.aspx?relid=153050&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Reason: no soil left",
-   "t": "Concrete sends the rain straight to the drain (our wording).",
+   "k": "Reasons",
+   "h": "Blocked drains",
+   "t": "Solid waste and buildings choke channels.",
    "s": [
     [
-     "Drishti IAS: Urban flooding in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/urban-flooding-in-india"
+     "PIB interview on urban floods, 2016",
+     "https://www.pib.gov.in/newsite/printrelease.aspx?relid=153050&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Reason: many owners",
-   "t": "Drains, roads and lakes belong to different offices (our point).",
+   "k": "Reasons",
+   "h": "Lost lakes and flood plains",
+   "t": "CAG found that tanks and river banks in Chennai were built over.",
    "s": [
     [
-     "Drishti IAS: Flood-resilient cities",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/making-indian-cities-resilient-to-floods"
+     "CAG on the Chennai floods of 2015",
+     "https://cag.gov.in/uploads/download_audit_report/2016/Executive_summary_of_Report_No_4_of_2017_-_Performance_Audit_of_Flood_Management_and_Response_in_Chennai_.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Reasons",
+   "h": "High tide",
+   "t": "In coastal cities the sea blocks the drains.",
+   "s": [
+    [
+     "PIB interview on urban floods, 2016",
+     "https://www.pib.gov.in/newsite/printrelease.aspx?relid=153050&reg=48&lang=2"
     ]
    ]
   },
   {
-   "k": "scheme",
-   "h": "Before: flood cell",
-   "t": "NDMA asks for an Urban Flood Cell in each city and drain cleaning before the rains.",
+   "k": "Mechanism for preparedness",
+   "h": "Local rain gauges",
+   "t": "NDMA’s 2010 guidelines ask for one automatic gauge for every 4 sq km (standard text).",
    "s": [
     [
-     "Drishti IAS: Flood-resilient cities",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/making-indian-cities-resilient-to-floods"
+     "NDMA on urban floods",
+     "https://ndma.gov.in/Natural-Hazards/Urban-Floods"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Before: flood plan",
-   "t": "Each city should join drainage, land use and rescue in one plan.",
+   "k": "Mechanism for preparedness",
+   "h": "Drains planned by basin",
+   "t": "Plan by the natural slope of water, not by ward limits. Clean drains before 31 March (standard text).",
    "s": [
     [
-     "Drishti IAS: Urban floods, causes and solutions",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/urban-flooding-in-india-causes-consequences-and-solutions"
+     "NDMA on urban floods",
+     "https://ndma.gov.in/Natural-Hazards/Urban-Floods"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "During: lake release",
-   "t": "In Chennai in 2015, heavy rain and a big lake release came together. Warnings must be shared early.",
+   "k": "Mechanism for preparedness",
+   "h": "Money",
+   "t": "₹3,075 crore is planned for flood work in seven big cities.",
    "s": [
     [
-     "Drishti IAS: Flood-resilient cities",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/making-indian-cities-resilient-to-floods"
+     "PIB on disaster mitigation projects, 2025",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2146783&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "After: disease",
-   "t": "Dengue, malaria and leptospirosis often follow.",
+   "k": "Mechanism for preparedness",
+   "h": "City authority",
+   "t": "The 2025 law lets States set up an Urban Disaster Management Authority.",
    "s": [
     [
-     "Drishti IAS: Urban floods, causes and solutions",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/urban-flooding-in-india-causes-consequences-and-solutions"
+     "PRS on the Disaster Management (Amendment) Bill, 2024",
+     "https://prsindia.org/billtrack/prs-products/prs-bill-summary-1722945701"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Sensors in 50 worst spots",
-   "t": "Put water-level sensors in underpasses that close the road on their own (our suggestion).",
+   "h": "Give water a place",
+   "t": "Turn parks and playgrounds into short-term storage, as sponge cities do.",
    "s": [
     [
-     "Drishti IAS: Flood-resilient cities",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/making-indian-cities-resilient-to-floods"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Pump and boat map",
-   "t": "List pumps, boats and shelters ward-wise before June (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Flood-resilient cities",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/making-indian-cities-resilient-to-floods"
+     "NDMA on urban floods",
+     "https://ndma.gov.in/Natural-Hazards/Urban-Floods"
     ]
    ]
   }
  ],
  "cse-mains-2016-gs3-16": [
   {
-   "k": "data",
-   "h": "Meaning",
-   "t": "100 mm or more of rain in one hour over 20 to 30 sq km.",
+   "k": "The hazard",
+   "h": "Definition",
+   "t": "IMD: 100 mm or more of rain in an hour over 20 to 30 sq km.",
    "s": [
     [
-     "Drishti IAS: Cloudbursts in India, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/cloudbursts-in-india"
+     "PreventionWeb on cloudbursts, 2025",
+     "https://www.preventionweb.net/news/are-cloudbursts-scapegoat-indias-floods"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "The hazard",
    "h": "Why Uttarakhand",
-   "t": "Steep slopes push wet winds up quickly.",
+   "t": "Moist winds rise fast on steep slopes. Loose soil and narrow valleys turn rain into debris floods.",
    "s": [
     [
-     "Drishti IAS: Cloudbursts in India, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/cloudbursts-in-india"
+     "PreventionWeb on cloudbursts, 2025",
+     "https://www.preventionweb.net/news/are-cloudbursts-scapegoat-indias-floods"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Real killer",
-   "t": "Landslides and flash floods after the rain.",
+   "k": "Measures from NDMA guidance",
+   "h": "Warning",
+   "t": "Doppler radars and dense rain gauges in valleys. One gauge every 2 to 3 km is suggested by a former ministry secretary.",
    "s": [
     [
-     "Drishti IAS: Mains 2016 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2016/general-studies-paper-3-2016"
+     "PreventionWeb on cloudbursts, 2025",
+     "https://www.preventionweb.net/news/are-cloudbursts-scapegoat-indias-floods"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Hard to forecast",
-   "t": "The area is smaller than most weather models can see.",
+   "k": "Measures from NDMA guidance",
+   "h": "Land use",
+   "t": "Keep houses, hotels and camps off river beds and old debris fans.",
    "s": [
     [
-     "Drishti IAS: Cloudbursts in India, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/cloudbursts-in-india"
+     "National Landslide Risk Management Strategy",
+     "https://nidm.gov.in/PDF/pubs/NDMA/26.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Measures from NDMA guidance",
+   "h": "Slope care",
+   "t": "Drainage, retaining walls and local plants on road cuts.",
+   "s": [
+    [
+     "National Landslide Risk Management Strategy",
+     "https://nidm.gov.in/PDF/pubs/NDMA/26.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Measures from NDMA guidance",
+   "h": "Community",
+   "t": "Village teams, marked escape paths to high ground, and mock drills.",
+   "s": [
+    [
+     "PIB on disaster management, August 2025",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2158183&reg=3&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Measures from NDMA guidance",
+   "h": "Pilgrims",
+   "t": "Limit and track yatra numbers by weather (our example).",
+   "s": [
+    [
+     "PIB on disaster management, August 2025",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2158183&reg=3&lang=2"
     ]
    ]
   },
   {
-   "k": "scheme",
-   "h": "More radars",
-   "t": "They rose from 14 in 2014 to 50, and 50 more are planned.",
+   "k": "Caution",
+   "h": "Not every flash flood is one",
+   "t": "IMD data for Dharali, August 2025, did not show a cloudburst. The label can hide bad construction.",
    "s": [
     [
-     "Drishti IAS: Cloudbursts in India, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/cloudbursts-in-india"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "scheme",
-   "h": "NDMA: map the slopes",
-   "t": "Make landslide maps at 1:10,000 for risky places.",
-   "s": [
-    [
-     "Drishti IAS: Flood and landslide risks",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/mitigating-flood-and-landslide-risks"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Dharali, 2025",
-   "t": "Rain was below the cloudburst limit. Building on the river bed made the loss worse.",
-   "s": [
-    [
-     "Drishti IAS: Cloudbursts in India, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/cloudbursts-in-india"
+     "PreventionWeb on cloudbursts, 2025",
+     "https://www.preventionweb.net/news/are-cloudbursts-scapegoat-indias-floods"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Keep river beds empty",
-   "t": "Shift markets and hotels from stream mouths before the next monsoon (our suggestion).",
+   "h": "No-build line",
+   "t": "Mark flood and debris zones on each village map and refuse new permits there.",
    "s": [
     [
-     "Drishti IAS: Cloudbursts in India, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/cloudbursts-in-india"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Siren chain",
-   "t": "Let the upper village warn the lower one by siren and phone (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Cloudbursts in India, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/cloudbursts-in-india"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Safe rooms on ridges",
-   "t": "Build one strong shelter with food above each risky village (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Flood and landslide risks",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/mitigating-flood-and-landslide-risks"
+     "National Landslide Risk Management Strategy",
+     "https://nidm.gov.in/PDF/pubs/NDMA/26.pdf"
     ]
    ]
   }

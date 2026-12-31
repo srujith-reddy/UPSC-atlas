@@ -4577,122 +4577,120 @@
  ],
  "cse-mains-2014-gs3-14": [
   {
-   "k": "data",
-   "h": "Why drought is special",
-   "t": "Nearly two-thirds of India is drought-prone.",
-   "s": [
-    [
-     "Drishti IAS: Drought management",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/drought-management-in-india"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "scheme",
-   "h": "2010 guidelines: state cells",
-   "t": "A Drought Monitoring Cell in each state, which first makes a map of weak areas.",
-   "s": [
-    [
-     "GKToday: Drought guidelines of 2010",
-     "https://www.gktoday.in/drought-has-been-recognised-as-a-disaster-in-view/"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "scheme",
-   "h": "2010 guidelines: watch closely",
-   "t": "Automatic weather stations, soil moisture data and satellite crop checks.",
-   "s": [
-    [
-     "GKToday: Drought guidelines of 2010",
-     "https://www.gktoday.in/drought-has-been-recognised-as-a-disaster-in-view/"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "scheme",
-   "h": "2010 guidelines: save water",
-   "t": "Watershed work as the long-term answer.",
-   "s": [
-    [
-     "GKToday: Drought guidelines of 2010",
-     "https://www.gktoday.in/drought-has-been-recognised-as-a-disaster-in-view/"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
+   "k": "El Niño, La Niña and India",
    "h": "El Niño",
-   "t": "Most Indian droughts come in El Niño years.",
+   "t": "Warm Pacific water often weakens the monsoon. In 2026 June rain was 35% below normal.",
    "s": [
     [
-     "GKToday: Drought guidelines of 2010",
-     "https://www.gktoday.in/drought-has-been-recognised-as-a-disaster-in-view/"
+     "PIB on the 2026 monsoon and El Niño",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298071&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "El Niño, La Niña and India",
    "h": "La Niña",
-   "t": "It often brings extra rain, so the same cell must also plan for floods (our reading).",
+   "t": "It often brings more rain, so floods and cyclones need equal readiness (standard text).",
    "s": [
     [
-     "Drishti IAS: El Niño threat, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/managing-the-el-nino-threat"
+     "PIB on the 2026 monsoon and El Niño",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298071&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "2026 test",
-   "t": "Rain was about 42% short in late June. 315 districts in 12 states were listed as weak.",
+   "k": "Mechanism in the 2010 guidelines",
+   "h": "Drought monitoring cells",
+   "t": "A unit in each State to track rain, soil, water and crops.",
    "s": [
     [
-     "Drishti IAS: El Niño threat, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/managing-the-el-nino-threat"
-    ],
+     "NDMA guidelines on drought, 2010",
+     "https://nidm.gov.in/PDF/pubs/NDMA/13.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Mechanism in the 2010 guidelines",
+   "h": "Vulnerability maps",
+   "t": "Maps at block or village level, so that help reaches the weakest first.",
+   "s": [
     [
-     "Drishti IAS: Kharif plan amid El Niño",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-kharif-preparedness-amid-el-nino"
+     "NDMA guidelines on drought, 2010",
+     "https://nidm.gov.in/PDF/pubs/NDMA/13.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Mechanism in the 2010 guidelines",
+   "h": "Several signs, not one",
+   "t": "Rain, crop sown, satellite images and water level are read together before declaring drought.",
+   "s": [
+    [
+     "Manual for Drought Management",
+     "https://nidm.gov.in/pdf/manuals/drought_manual.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Mechanism in the 2010 guidelines",
+   "h": "Mitigation",
+   "t": "Water harvesting, contingency crops, fodder banks, insurance and work under the rural job scheme.",
+   "s": [
+    [
+     "NDMA guidelines on drought, 2010",
+     "https://nidm.gov.in/PDF/pubs/NDMA/13.pdf"
     ]
    ]
   },
   {
-   "k": "practice",
-   "h": "2026 plan",
-   "t": "An El Niño cell met weekly. Districts with under 25% irrigation came first.",
+   "k": "Working today",
+   "h": "Early forecast",
+   "t": "IMD warned in April 2026 of a season at 92% of normal, two months ahead.",
    "s": [
     [
-     "Drishti IAS: Kharif plan amid El Niño",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-kharif-preparedness-amid-el-nino"
+     "PIB on the 2026 monsoon and El Niño",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298071&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Working today",
+   "h": "Mitigation money",
+   "t": "₹2,022 crore is planned for 12 drought-prone States.",
+   "s": [
+    [
+     "PIB on disaster mitigation projects, 2025",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2146783&reg=3&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Gap",
+   "h": "Late declaration",
+   "t": "States often declare drought after the crop has failed, so relief comes late (our reading).",
+   "s": [
+    [
+     "Manual for Drought Management",
+     "https://nidm.gov.in/pdf/manuals/drought_manual.pdf"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Trigger list",
-   "t": "Fix the rain level at which seed, fodder and wages are released on their own (our suggestion).",
+   "h": "Act on the forecast",
+   "t": "Release seed, fodder and credit when the forecast is poor, before the crop fails.",
    "s": [
     [
-     "Drishti IAS: Drought management",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/drought-management-in-india"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Two-way tanks",
-   "t": "Repair village tanks that hold flood water in La Niña years for El Niño years (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Drought management",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/drought-management-in-india"
+     "Manual for Drought Management",
+     "https://nidm.gov.in/pdf/manuals/drought_manual.pdf"
     ]
    ]
   }

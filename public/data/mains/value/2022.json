@@ -6205,122 +6205,119 @@
  ],
  "cse-mains-2022-gs3-08": [
   {
-   "k": "data",
-   "h": "Meaning (IMD)",
-   "t": "100 mm or more rain in an hour over 20 to 30 sq km.",
+   "k": "Mechanism",
+   "h": "Definition",
+   "t": "100 mm or more in an hour over 20 to 30 sq km.",
    "s": [
     [
-     "Drishti IAS: Cloudbursts in India, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/cloudbursts-in-india"
+     "PreventionWeb on cloudbursts, 2025",
+     "https://www.preventionweb.net/news/are-cloudbursts-scapegoat-indias-floods"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Mechanism",
-   "t": "Moist monsoon air is pushed up by steep hills. Tall clouds form and burst over one valley.",
+   "k": "Mechanism",
+   "h": "Process",
+   "t": "Moist air is forced up a slope and cools fast. Strong upward winds hold the drops until they fall together (standard text).",
    "s": [
     [
-     "Drishti, solved GS 1 paper 2022",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-1"
-    ],
-    [
-     "Drishti IAS: Cloudbursts in India, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/cloudbursts-in-india"
+     "Al Jazeera on Dharali, August 2025",
+     "https://www.aljazeera.com/news/2025/8/6/indian-village-swallowed-by-mudslide-what-happened-and-why"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Occurrence",
-   "t": "About 30 recorded between 1970 and 2016, mostly in the Himalaya.",
+   "k": "Mechanism",
+   "h": "Trigger",
+   "t": "Monsoon winds meeting a western disturbance make it worse, as in August 2025.",
    "s": [
     [
-     "Drishti IAS: Cloudbursts in India, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/cloudbursts-in-india"
+     "PreventionWeb on cloudbursts, 2025",
+     "https://www.preventionweb.net/news/are-cloudbursts-scapegoat-indias-floods"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Example 1: Amarnath, July 2022",
-   "t": "A flash flood hit the pilgrims’ camp and killed several people. IMD later doubted that it met the limit. (last line is standard text)",
+   "k": "Where and when",
+   "h": "Place",
+   "t": "Mostly the Himalaya, from Ladakh to Arunachal, and at times the Western Ghats (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2022 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-3"
+     "PreventionWeb on cloudbursts, 2025",
+     "https://www.preventionweb.net/news/are-cloudbursts-scapegoat-indias-floods"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Example 2: Himachal and Uttarakhand, August 2022",
-   "t": "Cloudbursts and flash floods killed many.",
+   "k": "Where and when",
+   "h": "Time",
+   "t": "June to September, often in the late afternoon or at night (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2022 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-3"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "A newer case: Dharali, 2025",
-   "t": "First called a cloudburst, but rain was below the limit. Building on the river bed was a cause.",
-   "s": [
-    [
-     "Drishti IAS: Cloudbursts in India, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/cloudbursts-in-india"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Gap in warning",
-   "t": "Most stations measure rain over 3 or 24 hours, so one-hour bursts are missed.",
-   "s": [
-    [
-     "Drishti IAS: Cloudbursts in India, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/cloudbursts-in-india"
+     "PreventionWeb on cloudbursts, 2025",
+     "https://www.preventionweb.net/news/are-cloudbursts-scapegoat-indias-floods"
     ]
    ]
   },
   {
-   "k": "scheme",
-   "h": "Mission Mausam",
-   "t": "Radars rose from 14 in 2014 to 50, with 50 more planned.",
+   "k": "Where and when",
+   "h": "Map",
+   "t": "Mark Leh, Kishtwar, Mandi, Kedarnath and Uttarkashi.",
    "s": [
     [
-     "Drishti IAS: Cloudbursts in India, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/cloudbursts-in-india"
+     "Al Jazeera on Dharali, August 2025",
+     "https://www.aljazeera.com/news/2025/8/6/indian-village-swallowed-by-mudslide-what-happened-and-why"
     ]
    ]
+  },
+  {
+   "k": "Recent examples",
+   "h": "Amarnath, 8 July 2022",
+   "t": "A sudden flood near the cave shrine killed at least 15 pilgrims. IMD called it very local rain (standard text).",
+   "s": [
+    [
+     "PreventionWeb on cloudbursts, 2025",
+     "https://www.preventionweb.net/news/are-cloudbursts-scapegoat-indias-floods"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Recent examples",
+   "h": "Leh, 6 August 2010",
+   "t": "A cold desert town was hit at night, and over 200 people died (standard text).",
+   "s": [
+    [
+     "PreventionWeb on cloudbursts, 2025",
+     "https://www.preventionweb.net/news/are-cloudbursts-scapegoat-indias-floods"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Recent examples",
+   "h": "Dharali, 5 August 2025",
+   "t": "First called a cloudburst. But Uttarkashi had only about 27 mm, so IMD data did not support it.",
+   "s": [
+    [
+     "PreventionWeb on cloudbursts, 2025",
+     "https://www.preventionweb.net/news/are-cloudbursts-scapegoat-indias-floods"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Keep camps off stream beds",
-   "t": "Mark flood paths on every yatra route and move tents away (our suggestion).",
+   "h": "Valley radars",
+   "t": "Put small radars and gauges in each pilgrim valley, linked to sirens.",
    "s": [
     [
-     "Drishti IAS: Cloudbursts in India, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/cloudbursts-in-india"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "One-hour rain gauges",
-   "t": "Put them in each Himalayan block, with data open to all (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Cloudbursts in India, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/cloudbursts-in-india"
+     "PreventionWeb on cloudbursts, 2025",
+     "https://www.preventionweb.net/news/are-cloudbursts-scapegoat-indias-floods"
     ]
    ]
   }

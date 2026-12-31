@@ -4836,252 +4836,255 @@
  ],
  "cse-mains-2021-gs3-08": [
   {
-   "k": "data",
-   "h": "How much is at risk",
-   "t": "About 59% of India’s land. Zone V is the highest.",
+   "k": "Vulnerability",
+   "h": "Area at risk",
+   "t": "About 59% of India’s land can face moderate to very strong shaking (standard text).",
    "s": [
     [
-     "Drishti IAS: Earthquake code withdrawn, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rollback-of-seismic-code-of-2025"
+     "NDMA guidelines on seismic retrofitting",
+     "https://nidm.gov.in/PDF/pubs/NDMA/16.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Why",
-   "t": "The Indian plate pushes into the Eurasian plate.",
+   "k": "Vulnerability",
+   "h": "Most exposed",
+   "t": "The Himalaya, the North-East, Kutch and the Andamans lie in Zone V (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2021 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2021/gs%20paper%203"
+     "Business Today on the seismic map, 2025",
+     "https://www.businesstoday.in/india/story/with-61-of-india-now-high-risk-new-quake-map-pushes-himalayan-belt-into-highest-danger-category-504182-2025-11-28"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
+   "k": "Vulnerability",
+   "h": "Linked hazards",
+   "t": "Landslides, fires, soil that turns liquid, and tsunamis.",
+   "s": [
+    [
+     "NDMA guidelines on seismic retrofitting",
+     "https://nidm.gov.in/PDF/pubs/NDMA/16.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "Major events",
    "h": "Latur, 1993",
-   "t": "Magnitude 6.2, about 9,700 dead. It was shallow and came in a place thought safe.",
+   "t": "Magnitude 6.4 and 7,928 deaths. It struck a plateau thought safe, at night, where walls were heavy stone.",
    "s": [
     [
-     "Wikipedia: Earthquakes in India",
-     "https://en.wikipedia.org/wiki/List_of_earthquakes_in_India"
-    ],
-    [
-     "Drishti IAS: Mains 2021 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2021/gs%20paper%203"
+     "Deccan Herald list of earthquakes in India",
+     "https://www.deccanherald.com/india/quakes-india-chronology-2443285"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Chamoli, 1999",
-   "t": "Magnitude 6.8, about 100 dead. It set off landslides and changed water flow.",
+   "k": "Major events",
+   "h": "Jabalpur, 1997",
+   "t": "A 5.8 quake in the Narmada fault zone showed that cities in central India are also at risk (standard text).",
    "s": [
     [
-     "Wikipedia: Earthquakes in India",
-     "https://en.wikipedia.org/wiki/List_of_earthquakes_in_India"
-    ],
-    [
-     "Drishti IAS: Mains 2021 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2021/gs%20paper%203"
+     "NDMA guidelines on seismic retrofitting",
+     "https://nidm.gov.in/PDF/pubs/NDMA/16.pdf"
     ]
    ]
   },
   {
-   "k": "case",
+   "k": "Major events",
    "h": "Bhuj, 2001",
-   "t": "Magnitude 7.7, over 13,800 dead. An unknown fault woke up.",
+   "t": "Magnitude 7.7. Over 20,000 died. Tall flats fell even in Ahmedabad, far away.",
    "s": [
     [
-     "Wikipedia: Earthquakes in India",
-     "https://en.wikipedia.org/wiki/List_of_earthquakes_in_India"
-    ],
-    [
-     "Drishti IAS: Mains 2021 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2021/gs%20paper%203"
+     "Deccan Herald list of earthquakes in India",
+     "https://www.deccanherald.com/india/quakes-india-chronology-2443285"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
+   "k": "Major events",
    "h": "Kashmir, 2005",
-   "t": "Magnitude 7.6, over 86,000 dead on both sides of the border.",
+   "t": "Magnitude 7.6. Over 80,000 died, mostly across the Line of Control. Schools fell on children.",
    "s": [
     [
-     "Wikipedia: Earthquakes in India",
-     "https://en.wikipedia.org/wiki/List_of_earthquakes_in_India"
+     "Deccan Herald list of earthquakes in India",
+     "https://www.deccanherald.com/india/quakes-india-chronology-2443285"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
+   "k": "Major events",
    "h": "Sikkim, 2011",
-   "t": "Magnitude 6.9, over 110 dead.",
+   "t": "Magnitude 6.9. Hundreds of landslides cut off roads and slowed the rescue.",
    "s": [
     [
-     "Wikipedia: Earthquakes in India",
-     "https://en.wikipedia.org/wiki/List_of_earthquakes_in_India"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "New code taken back",
-   "t": "A 2025 code with a new zone VI was withdrawn by March 2026 over cost. The 2016 code applies.",
-   "s": [
-    [
-     "Drishti IAS: Earthquake code withdrawn, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rollback-of-seismic-code-of-2025"
+     "NIDM on the Sikkim earthquake, 2011",
+     "https://nidm.gov.in/PDF/pubs/SikkimEQ_ReconstuctionStrategy2011.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Better watching",
-   "t": "Quake stations rose from 80 in 2014 to 168 in 2025.",
+   "k": "Lesson",
+   "h": "Bhuj rebuilt well",
+   "t": "Owners rebuilt their own houses with trained masons and money paid in stages (standard text).",
    "s": [
     [
-     "Drishti IAS: Advancing disaster resilience",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/advancing-disaster-resilience-in-india"
+     "NDMA guidelines on seismic retrofitting",
+     "https://nidm.gov.in/PDF/pubs/NDMA/16.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Fix schools and hospitals first",
-   "t": "Strengthen these in zones IV and V within ten years (our suggestion).",
+   "h": "Code before occupancy",
+   "t": "No water or power connection without a structural safety certificate in the top two zones.",
    "s": [
     [
-     "Drishti IAS: Earthquake code withdrawn, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rollback-of-seismic-code-of-2025"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Certified masons",
-   "t": "Train village masons in simple quake bands and corner ties (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Mains 2021 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2021/gs%20paper%203"
+     "NDMA guidelines on seismic retrofitting",
+     "https://nidm.gov.in/PDF/pubs/NDMA/16.pdf"
     ]
    ]
   }
  ],
  "cse-mains-2021-gs3-18": [
   {
-   "k": "data",
-   "h": "Where",
-   "t": "12.6% of India’s land is prone. 66.5% of reported slides are in the north-west Himalaya.",
+   "k": "Causes",
+   "h": "Natural",
+   "t": "Steep young slopes, heavy rain, earthquakes and rivers cutting the base.",
    "s": [
     [
-     "Drishti IAS: Wayanad landslides",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/landslides-in-wayanad"
+     "PIB on landslide mapping, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2158420&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Cause: nature",
-   "t": "Weak rock, steep slopes, heavy rain, snow melt and earthquakes.",
+   "k": "Causes",
+   "h": "Human",
+   "t": "Road cutting, blasting, mines, deforestation and buildings that block drains.",
    "s": [
     [
-     "Drishti IAS: Mains 2021 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2021/gs%20paper%203"
+     "National Landslide Risk Management Strategy",
+     "https://nidm.gov.in/PDF/pubs/NDMA/26.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Cause: people",
-   "t": "A July 2025 paper found 81% of slides on new Char Dham stretches were within 100 metres of the road.",
+   "k": "Effects",
+   "h": "Life",
+   "t": "Wayanad, 30 July 2024: whole villages were buried in the night. The Army had found 86 bodies by the next day.",
    "s": [
     [
-     "Newslaundry, 12 Oct 2026",
-     "https://www.newslaundry.com/2026/10/12/the-climate-trouble-on-indias-roads"
+     "PIB on the Wayanad rescue, 2024",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2039871&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Wayanad, July 2024",
-   "t": "Extreme rain on a soil layer over hard rock. Slides had come there in 1984 and 2019 too.",
+   "k": "Effects",
+   "h": "Economy",
+   "t": "Highways, tea gardens, pilgrim routes and power plants stop.",
    "s": [
     [
-     "Drishti IAS: Landslides and prevention",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/landslide-and-preventive-measures"
+     "PIB on the World Landslide Forum, November 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2340360&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Effects",
-   "t": "Deaths, cut roads and rail, blocked rivers and dead fish.",
+   "k": "Effects",
+   "h": "Chain of disasters",
+   "t": "Debris can block a river and later cause a sudden flood, as at Rishiganga in 2021 (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2021 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2021/gs%20paper%203"
+     "National Landslide Risk Management Strategy",
+     "https://nidm.gov.in/PDF/pubs/NDMA/26.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "Parts of the national strategy, 2019",
+   "h": "Maps and warning",
+   "t": "Hazard zones at useful scales, and a monitoring and warning system (standard text).",
+   "s": [
+    [
+     "National Landslide Risk Management Strategy",
+     "https://nidm.gov.in/PDF/pubs/NDMA/26.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "National strategy, 2019",
-   "t": "Hazard maps, early warning, awareness, training, mountain rules, slope repair and a special body.",
+   "k": "Parts of the national strategy, 2019",
+   "h": "People",
+   "t": "Awareness programmes, and training for engineers, officials and communities (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2021 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2021/gs%20paper%203"
+     "National Landslide Risk Management Strategy",
+     "https://nidm.gov.in/PDF/pubs/NDMA/26.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Parts of the national strategy, 2019",
+   "h": "Rules",
+   "t": "Mountain zone regulations and land-use policy (standard text).",
+   "s": [
+    [
+     "National Landslide Risk Management Strategy",
+     "https://nidm.gov.in/PDF/pubs/NDMA/26.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Parts of the national strategy, 2019",
+   "h": "Works",
+   "t": "Stabilising slopes, with a special agency to manage the task (standard text).",
+   "s": [
+    [
+     "National Landslide Risk Management Strategy",
+     "https://nidm.gov.in/PDF/pubs/NDMA/26.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Progress",
+   "h": "Forecasting centre",
+   "t": "Opened in Kolkata in July 2024, with the Bhooskhalan app. It now covers 20 districts.",
+   "s": [
+    [
+     "PIB on the landslide app, 2024",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2034442"
     ],
     [
-     "Drishti IAS: Landslides and prevention",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/landslide-and-preventive-measures"
+     "PIB on the World Landslide Forum, November 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2340360&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "Kasturirangan Committee, 2013",
-   "t": "No mining or quarrying in the 37% sensitive part of the Western Ghats.",
-   "s": [
-    [
-     "Drishti IAS: Landslides and prevention",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/landslide-and-preventive-measures"
-    ]
-   ]
-  },
-  {
    "k": "way",
-   "h": "Rain-limit alarms",
-   "t": "Fix a rain level for each slope and empty homes when it is crossed (our suggestion).",
+   "h": "Cut slopes safely",
+   "t": "No hill road tender without paid slope protection and a plan for the debris.",
    "s": [
     [
-     "Drishti IAS: Landslides and prevention",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/landslide-and-preventive-measures"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Check drains on hill roads",
-   "t": "Clean and test side drains before each monsoon with public photos (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Flood and landslide risks",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/mitigating-flood-and-landslide-risks"
+     "National Landslide Risk Management Strategy",
+     "https://nidm.gov.in/PDF/pubs/NDMA/26.pdf"
     ]
    ]
   }

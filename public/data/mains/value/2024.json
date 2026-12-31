@@ -4945,8 +4945,8 @@
    "t": "A machine cools humid air and collects the drops. It needs no pipe (standard text).",
    "s": [
     [
-     "UN-Water facts, 2026",
-     "https://www.unwater.org/sites/default/files/2026-05/UN-Water_Water_Facts_one_pager_May2026.pdf"
+     "PIB on BEL’s machine for water from air, 2019",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1565816"
     ]
    ],
    "top": 1
@@ -4957,8 +4957,8 @@
    "t": "Costly power for each litre, and poor output in dry air (standard text).",
    "s": [
     [
-     "UN-Water facts, 2026",
-     "https://www.unwater.org/sites/default/files/2026-05/UN-Water_Water_Facts_one_pager_May2026.pdf"
+     "PIB on BEL’s machine for water from air, 2019",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1565816"
     ]
    ],
    "top": 1
@@ -5212,248 +5212,262 @@
  ],
  "cse-mains-2024-gs3-17": [
   {
-   "k": "data",
+   "k": "Resilience and how it is found",
    "h": "Meaning",
-   "t": "The power to face a hazard, recover from it and come back stronger.",
+   "t": "The ability to absorb a shock, recover in time and come back stronger.",
    "s": [
     [
-     "Drishti IAS: Mains 2024 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/gs-paper-3"
+     "UNDRR on the Sendai Framework",
+     "https://www.undrr.org/implementing-sendai-framework/what-sendai-framework"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "How it is judged",
-   "t": "By what hazard comes, who is exposed, how weak they are and how ready they are (our wording).",
+   "k": "Resilience and how it is found",
+   "h": "How determined",
+   "t": "Study hazard, exposure, weakness and capacity. Then measure loss and time taken to recover.",
    "s": [
     [
-     "Drishti IAS: Mains 2024 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/gs-paper-3"
+     "UNDRR on the Sendai Framework",
+     "https://www.undrr.org/implementing-sendai-framework/what-sendai-framework"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Framework: four steps",
-   "t": "Know the risk, govern it well, invest in reducing it, and prepare to build back better.",
+   "k": "Resilience and how it is found",
+   "h": "Example",
+   "t": "Odisha went from about 10,000 deaths in 1999 to none in Cyclone Dana, 2024.",
    "s": [
     [
-     "Drishti IAS: Mains 2024 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/gs-paper-3"
+     "PIB on disaster management, August 2025",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2158183&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Sendai: bring down four",
-   "t": "Deaths, people affected, economic loss and damage to key services (standard text).",
+   "k": "Elements of a framework",
+   "h": "Four Sendai priorities",
+   "t": "Know the risk, govern it, invest to reduce it, and prepare to build back better.",
    "s": [
     [
-     "Drishti IAS: Mains 2024 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/gs-paper-3"
+     "UNDRR on the Sendai Framework",
+     "https://www.undrr.org/implementing-sendai-framework/what-sendai-framework"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Sendai: raise three",
-   "t": "National and local plans, help to poor countries, and early warning (standard text).",
+   "k": "Elements of a framework",
+   "h": "Strong infrastructure",
+   "t": "India leads the Coalition for Disaster Resilient Infrastructure.",
    "s": [
     [
-     "Drishti IAS: Mains 2024 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/gs-paper-3"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Resilience at work",
-   "t": "Cyclone Biparjoy, 2023: over one lakh people moved in Gujarat, and nobody died.",
-   "s": [
-    [
-     "Drishti IAS: Advancing disaster resilience",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/advancing-disaster-resilience-in-india"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "practice",
-   "h": "CDRI",
-   "t": "India leads this group of over 40 countries for strong infrastructure.",
-   "s": [
-    [
-     "Drishti IAS: Advancing disaster resilience",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/advancing-disaster-resilience-in-india"
+     "CDRI, about the coalition",
+     "https://cdri.world/about/"
     ]
    ]
   },
   {
-   "k": "scheme",
-   "h": "Money",
-   "t": "The 15th Finance Commission set aside 2.28 lakh crore rupees for disaster risk.",
+   "k": "Elements of a framework",
+   "h": "Money and insurance",
+   "t": "Separate funds for mitigation, not only for relief.",
    "s": [
     [
-     "Drishti IAS: Advancing disaster resilience",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/advancing-disaster-resilience-in-india"
+     "PIB on disaster management, August 2025",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2158183&reg=3&lang=2"
     ]
    ]
+  },
+  {
+   "k": "Seven global targets by 2030",
+   "h": "Reduce four",
+   "t": "Deaths, people affected, economic loss, and damage to key services such as schools and hospitals.",
+   "s": [
+    [
+     "UN on the Sendai Framework at a glance",
+     "https://www.preventionweb.net/sendai-framework/sendai-framework-at-a-glance"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Seven global targets by 2030",
+   "h": "Increase three",
+   "t": "National and local plans (due by 2020), help to poorer countries, and access to early warning.",
+   "s": [
+    [
+     "UN on the Sendai Framework at a glance",
+     "https://www.preventionweb.net/sendai-framework/sendai-framework-at-a-glance"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Gap in India",
+   "h": "Local data",
+   "t": "Loss by age, sex and disability is rarely recorded. The 2025 law’s database can fix this.",
+   "s": [
+    [
+     "PRS on the Disaster Management (Amendment) Bill, 2024",
+     "https://prsindia.org/billtrack/prs-products/prs-bill-summary-1722945701"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
    "h": "Resilience score",
-   "t": "Rate each district every year on shelters, warnings and safe hospitals (our suggestion).",
+   "t": "Rank districts each year on plans, drills and safe public buildings, and link funds to progress.",
    "s": [
     [
-     "Drishti IAS: Sendai Framework report",
-     "https://www.drishtiias.com/summary-of-important-reports/sendai-framework-report"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Insure the poor",
-   "t": "Pay out by rainfall or wind speed, without a damage survey (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Advancing disaster resilience",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/advancing-disaster-resilience-in-india"
+     "PRS on the Disaster Management (Amendment) Bill, 2024",
+     "https://prsindia.org/billtrack/prs-products/prs-bill-summary-1722945701"
     ]
    ]
   }
  ],
  "cse-mains-2024-gs3-18": [
   {
-   "k": "data",
-   "h": "Cause: lost lakes",
-   "t": "Bengaluru had over 1,000 lakes. About 80% are gone or damaged.",
+   "k": "Causes",
+   "h": "Climate",
+   "t": "A warmer sky holds more water, so rain falls in short, violent bursts.",
    "s": [
     [
-     "Drishti IAS: Urban flooding in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/urban-flooding-in-india"
+     "PIB interview on urban floods, 2016",
+     "https://www.pib.gov.in/newsite/printrelease.aspx?relid=153050&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Cause: old drains",
-   "t": "Mumbai’s drains were made for 25 mm of rain an hour.",
+   "k": "Causes",
+   "h": "City growth",
+   "t": "Run-off rises when soil is covered. Homes stand on flood plains.",
    "s": [
     [
-     "Drishti IAS: Mains 2024 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/gs-paper-3"
-    ],
-    [
-     "Drishti IAS: Urban flooding in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/urban-flooding-in-india"
+     "PIB interview on urban floods, 2016",
+     "https://www.pib.gov.in/newsite/printrelease.aspx?relid=153050&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Cause: cloud of heavy rain",
-   "t": "Very heavy rain days in central India rose by 75% from 1950 to 2015.",
+   "k": "Causes",
+   "h": "Poor upkeep",
+   "t": "Chennai’s drains were designed for the wrong rain and were not cleaned in 2014 and 2015.",
    "s": [
     [
-     "Drishti IAS: Climate physical risks",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/climate-physical-risks-in-india"
+     "CAG on the Chennai floods of 2015",
+     "https://cag.gov.in/uploads/download_audit_report/2016/Executive_summary_of_Report_No_4_of_2017_-_Performance_Audit_of_Flood_Management_and_Response_in_Chennai_.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "case",
+   "k": "Two major floods",
    "h": "Mumbai, July 2005",
-   "t": "944 mm of rain in 24 hours. Mangroves had fallen by 40%.",
+   "t": "944 mm fell in a day, along with high tide. The Mithi river was choked. Over 400 died in the city (standard text).",
    "s": [
     [
-     "Drishti IAS: Flood-resilient cities",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/making-indian-cities-resilient-to-floods"
-    ],
-    [
-     "Drishti IAS: Mains 2024 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/gs-paper-3"
+     "PIB interview on urban floods, 2016",
+     "https://www.pib.gov.in/newsite/printrelease.aspx?relid=153050&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Chennai, 2015",
-   "t": "Record rain came with a large release from the Chembarambakkam lake. 300 water bodies had been lost.",
+   "k": "Two major floods",
+   "h": "Chennai, December 2015",
+   "t": "289 died and 23.25 lakh houses were flooded.",
    "s": [
     [
-     "Drishti IAS: Flood-resilient cities",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/making-indian-cities-resilient-to-floods"
-    ],
-    [
-     "Drishti IAS: Mains 2024 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/gs-paper-3"
+     "CAG on the Chennai floods of 2015",
+     "https://cag.gov.in/uploads/download_audit_report/2016/Executive_summary_of_Report_No_4_of_2017_-_Performance_Audit_of_Flood_Management_and_Response_in_Chennai_.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
+   "k": "Two major floods",
+   "h": "What CAG said",
+   "t": "Chembarambakkam lake released up to 29,000 cusecs for 21 hours. CAG called the disaster man-made.",
+   "s": [
+    [
+     "CAG on the Chennai floods of 2015",
+     "https://cag.gov.in/uploads/download_audit_report/2016/Executive_summary_of_Report_No_4_of_2017_-_Performance_Audit_of_Flood_Management_and_Response_in_Chennai_.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Policies and frameworks",
    "h": "NDMA guidelines, 2010",
-   "t": "They treat urban flood as a separate disaster and ask for a flood cell in each city.",
+   "t": "They treat city floods as separate from river floods, with local warning and drain plans.",
    "s": [
     [
-     "Drishti IAS: Flood-resilient cities",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/making-indian-cities-resilient-to-floods"
+     "NDMA on urban floods",
+     "https://ndma.gov.in/Natural-Hazards/Urban-Floods"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "City flood projects",
-   "t": "3,075 crore rupees for seven cities, from Ahmedabad to Pune.",
+   "k": "Policies and frameworks",
+   "h": "Seven-city plan",
+   "t": "₹3,075 crore from the mitigation fund. ₹709 crore had been released by July 2025.",
    "s": [
     [
-     "Drishti IAS: Flood-resilient cities",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/making-indian-cities-resilient-to-floods"
+     "PIB on disaster mitigation projects, 2025",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2146783&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Drain manual, 2019",
-   "t": "Gives design rules for storm drains.",
+   "k": "Policies and frameworks",
+   "h": "AMRUT and city plans",
+   "t": "Money for storm drains and lakes (standard text).",
    "s": [
     [
-     "Drishti IAS: Flood-resilient cities",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/making-indian-cities-resilient-to-floods"
+     "NDMA on urban floods",
+     "https://ndma.gov.in/Natural-Hazards/Urban-Floods"
+    ]
+   ]
+  },
+  {
+   "k": "Policies and frameworks",
+   "h": "2025 amendment",
+   "t": "A disaster authority for capitals and large cities.",
+   "s": [
+    [
+     "PRS on the Disaster Management (Amendment) Bill, 2024",
+     "https://prsindia.org/billtrack/prs-products/prs-bill-summary-1722945701"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Protect lakes by law",
+   "t": "Mark every tank and drain on the master plan and clear new encroachments within a fixed time.",
+   "s": [
+    [
+     "CAG on the Chennai floods of 2015",
+     "https://cag.gov.in/uploads/download_audit_report/2016/Executive_summary_of_Report_No_4_of_2017_-_Performance_Audit_of_Flood_Management_and_Response_in_Chennai_.pdf"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Sponge streets",
-   "t": "Replace some concrete with rain gardens and porous paving in every ward (our suggestion).",
+   "h": "Reservoir rules",
+   "t": "Lower city lakes before heavy rain, using live inflow forecasts.",
    "s": [
     [
-     "Drishti IAS: Flood-resilient cities",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/making-indian-cities-resilient-to-floods"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "One flood officer",
-   "t": "Put drains, lakes and roads under a single officer in the rainy months (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Flood-resilient cities",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/making-indian-cities-resilient-to-floods"
+     "CAG on the Chennai floods of 2015",
+     "https://cag.gov.in/uploads/download_audit_report/2016/Executive_summary_of_Report_No_4_of_2017_-_Performance_Audit_of_Flood_Management_and_Response_in_Chennai_.pdf"
     ]
    ]
   }

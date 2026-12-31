@@ -4662,122 +4662,119 @@
  ],
  "cse-mains-2017-gs3-18": [
   {
-   "k": "data",
-   "h": "Cause in 2004",
-   "t": "A magnitude 9.1 undersea quake off Sumatra lifted the sea floor.",
+   "k": "Causes of a tsunami",
+   "h": "Undersea earthquake",
+   "t": "The sea floor jumps and pushes up the water. In 2004 it was a 9.3 quake off Sumatra.",
    "s": [
     [
-     "Drishti IAS: Twenty years after the tsunami",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/20-years-of-indian-ocean-tsunami-2004"
-    ],
-    [
-     "Drishti IAS: Mains 2017 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2017/general-studies-paper-3-2017"
+     "Deccan Herald list of earthquakes in India",
+     "https://www.deccanherald.com/india/quakes-india-chronology-2443285"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "How it moves",
-   "t": "Up to 720 km an hour in deep sea. It slows and rises near the coast.",
+   "k": "Causes of a tsunami",
+   "h": "Other causes",
+   "t": "Undersea landslides, volcanoes and, rarely, asteroids (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2017 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2017/general-studies-paper-3-2017"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Loss",
-   "t": "Over 2,27,000 deaths in all. The air base at Car Nicobar was destroyed.",
-   "s": [
-    [
-     "Drishti IAS: Twenty years after the tsunami",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/20-years-of-indian-ocean-tsunami-2004"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "scheme",
-   "h": "Warning centre, 2007",
-   "t": "INCOIS, Hyderabad, can warn within 10 to 20 minutes of a quake.",
-   "s": [
-    [
-     "Drishti IAS: Tsunami warning system",
-     "https://www.drishtiias.com/daily-news-analysis/tsunami-early-warning-system-in-india"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "scheme",
-   "h": "NDMA guidelines, 2010",
-   "t": "They cover risk study, warning, shelter, drills and strong building (our summary).",
-   "s": [
-    [
-     "Drishti IAS: Mains 2017 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2017/general-studies-paper-3-2017"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Risk area",
-   "t": "About 5,700 km of the coast is open to cyclones and tsunamis.",
-   "s": [
-    [
-     "Drishti IAS: Twenty years after the tsunami",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/20-years-of-indian-ocean-tsunami-2004"
+     "INCOIS on Tsunami Ready villages",
+     "https://tsunami.incois.gov.in/TEWS/abouttsunamiready.jsp"
     ]
    ]
   },
   {
-   "k": "practice",
+   "k": "Causes of a tsunami",
+   "h": "Near the coast",
+   "t": "The wave is low and fast in deep water. It slows and rises as the sea gets shallow (standard text).",
+   "s": [
+    [
+     "INCOIS on Tsunami Ready villages",
+     "https://tsunami.incois.gov.in/TEWS/abouttsunamiready.jsp"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Effects",
+   "h": "Life",
+   "t": "Over 2,00,000 died around the ocean. India lost over 10,000, most in Tamil Nadu and the Andamans (standard text).",
+   "s": [
+    [
+     "Deccan Herald list of earthquakes in India",
+     "https://www.deccanherald.com/india/quakes-india-chronology-2443285"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Effects",
+   "h": "Economy",
+   "t": "Boats, nets, salt pans and tourism were lost. Salt water spoilt fields and wells.",
+   "s": [
+    [
+     "INCOIS on Tsunami Ready villages",
+     "https://tsunami.incois.gov.in/TEWS/abouttsunamiready.jsp"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Preparedness after the 2010 guidelines",
+   "h": "Warning centre",
+   "t": "INCOIS in Hyderabad detects such earthquakes within 10 minutes and serves other countries too.",
+   "s": [
+    [
+     "PIB on tsunami warnings, February 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2226879&reg=6&lang=1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Preparedness after the 2010 guidelines",
+   "h": "Tested",
+   "t": "It watched 145 large undersea quakes in five years, eight of them in the Indian Ocean.",
+   "s": [
+    [
+     "PIB on tsunami warnings, February 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2226879&reg=6&lang=1"
+    ]
+   ]
+  },
+  {
+   "k": "Preparedness after the 2010 guidelines",
+   "h": "Ready villages",
+   "t": "Two villages of Odisha were the first in India to get UNESCO’s Tsunami Ready tag in 2020.",
+   "s": [
+    [
+     "PIB on tsunami-ready Odisha, 2020",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1643749&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Preparedness after the 2010 guidelines",
    "h": "Natural shield",
-   "t": "Mangroves cut wave energy by 5 to 35%.",
+   "t": "Mangroves and casuarina belts, with coastal zone rules on building.",
    "s": [
     [
-     "Drishti IAS: Mangroves in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/mangroves-in-india-2"
+     "INCOIS on Tsunami Ready villages",
+     "https://tsunami.incois.gov.in/TEWS/abouttsunamiready.jsp"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Next step",
-   "t": "270 km of sea-bed cables near the Andamans, in a 300 crore rupee centre.",
-   "s": [
-    [
-     "Drishti IAS: Next tsunami warning system",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-next-generation-tsunami-warning-system"
-    ]
-   ]
-  },
-  {
    "k": "way",
-   "h": "Walk-to-safety signs",
-   "t": "Paint arrows and height marks to high ground in every coastal village (our suggestion).",
+   "h": "Teach the natural signs",
+   "t": "Schools should teach: if the ground shakes long or the sea draws back, run to high ground.",
    "s": [
     [
-     "Drishti IAS: Tsunami warning system",
-     "https://www.drishtiias.com/daily-news-analysis/tsunami-early-warning-system-in-india"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "School drill on 26 December",
-   "t": "Hold one drill each year on the tsunami date (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Twenty years after the tsunami",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/20-years-of-indian-ocean-tsunami-2004"
+     "INCOIS on Tsunami Ready villages",
+     "https://tsunami.incois.gov.in/TEWS/abouttsunamiready.jsp"
     ]
    ]
   }

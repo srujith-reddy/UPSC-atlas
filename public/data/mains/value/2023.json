@@ -5185,133 +5185,124 @@
  ],
  "cse-mains-2023-gs3-07": [
   {
-   "k": "data",
-   "h": "Record",
-   "t": "About 40 large dams have failed in India since 1917.",
+   "k": "Causes",
+   "h": "Water over the top",
+   "t": "A flood larger than the spillway can pass. Low spillway capacity was the main fault in 81% of unsafe US dams reviewed.",
    "s": [
     [
-     "Drishti IAS: Dam safety law",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/dam-safety-bill-2019-1"
+     "Central Water Commission on dam safety",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2019/Report%20on%20Dam%20Safety%20Procedure.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Cause: age",
-   "t": "Over 1,100 large dams have crossed 50 years. 293 are over 100 years old.",
+   "k": "Causes",
+   "h": "Leaks from inside",
+   "t": "Water seeps through an earthen dam and carries soil away, called piping (standard text).",
    "s": [
     [
-     "Drishti IAS: State of India’s dams",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/state-of-india-s-dams"
+     "CWC lessons from dam failures",
+     "https://damsafety.cwc.gov.in/ecm-content/drpj/T3B/Lessons%20learned%20from%20Dam%20Failure-%20Gaurav%20Tiwari%20CWC.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Causes",
+   "h": "Weak foundation",
+   "t": "Poor study of rock and soil before building.",
+   "s": [
+    [
+     "Central Water Commission on dam safety",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2019/Report%20on%20Dam%20Safety%20Procedure.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Causes",
+   "h": "Gates and human error",
+   "t": "Stuck gates, late release and no emergency plan.",
+   "s": [
+    [
+     "CWC lessons from dam failures",
+     "https://damsafety.cwc.gov.in/ecm-content/drpj/T3B/Lessons%20learned%20from%20Dam%20Failure-%20Gaurav%20Tiwari%20CWC.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Causes",
+   "h": "Age and climate",
+   "t": "1,681 Indian dams are over 50 years old. Glacial lake floods are a new threat.",
+   "s": [
+    [
+     "PIB on dam safety, May 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/may/doc2026515870801.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Two examples",
+   "h": "Machhu II, Morbi, 1979",
+   "t": "The flood was about three times what the dam was designed for. Thousands died (the toll is standard text).",
+   "s": [
+    [
+     "CWC lessons from dam failures",
+     "https://damsafety.cwc.gov.in/ecm-content/drpj/T3B/Lessons%20learned%20from%20Dam%20Failure-%20Gaurav%20Tiwari%20CWC.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Two examples",
+   "h": "Teesta III, Sikkim, 2023",
+   "t": "A glacial lake burst and washed away the Chungthang dam within minutes.",
+   "s": [
+    [
+     "Down To Earth on the Chungthang dam, 2023",
+     "https://www.downtoearth.org.in/amp/story/climate-change/sikkim-chungthang-dam-breach-another-reminder-of-climate-risks-associated-with-hydropower-92118"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Two examples",
+   "h": "Also: Annamayya, 2021",
+   "t": "The flood was more than the spillway could pass, and the dam broke at dawn. At least 33 died.",
+   "s": [
+    [
+     "CWC lessons from dam failures",
+     "https://damsafety.cwc.gov.in/ecm-content/drpj/T3B/Lessons%20learned%20from%20Dam%20Failure-%20Gaurav%20Tiwari%20CWC.pdf"
     ],
     [
-     "Drishti IAS: Dam safety law",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/dam-safety-bill-2019-1"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Cause: too much water",
-   "t": "Extreme rain can go beyond the spillway’s design (our wording).",
-   "s": [
-    [
-     "Drishti IAS: Mains 2023 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2023/gs-paper-3"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Cause: ground",
-   "t": "Earthquakes and landslides can crack or overtop a dam.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2023 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2023/gs-paper-3"
+     "The News Minute on the Annamayya dam breach",
+     "https://www.thenewsminute.com/amp/story/andhra-pradesh/midnight-tragedy-33-killed-ap-dam-breach-they-thought-flood-won-t-reach-them-158024"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Cause: glacial lakes",
-   "t": "676 Himalayan lakes have grown. A burst can wash away a dam.",
-   "s": [
-    [
-     "Drishti IAS: Glacial lake floods",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-preparedness-against-glofs"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "1. Machchhu II, Gujarat, 1979",
-   "t": "Heavy rain and weak design. Over 2,000 people died.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2023 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2023/gs-paper-3"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "2. Teesta III, Sikkim, 2023",
-   "t": "The South Lhonak lake burst destroyed it.",
-   "s": [
-    [
-     "Drishti IAS: Glacial lake floods",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-preparedness-against-glofs"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Also: Annamayya, 2021",
-   "t": "20 people died in Andhra Pradesh.",
-   "s": [
-    [
-     "Drishti IAS: Dam safety law",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/dam-safety-bill-2019-1"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
+   "k": "Response",
    "h": "Dam Safety Act, 2021",
-   "t": "A national committee and authority, with a body in each state.",
+   "t": "It makes inspection and emergency plans a duty of owners. States own 98.5% of large dams.",
    "s": [
     [
-     "Drishti IAS: Dam safety law",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/dam-safety-bill-2019-1"
+     "PIB on dam safety, May 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/may/doc2026515870801.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Flood maps for people below",
-   "t": "Paint the expected water level on village walls and hold a yearly drill (our suggestion).",
+   "h": "Publish flood maps",
+   "t": "Each owner should share a dam-break map and test sirens downstream every year.",
    "s": [
     [
-     "Drishti IAS: Dam safety law",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/dam-safety-bill-2019-1"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Retire the weak",
-   "t": "Lower the level or close dams that fail two safety checks (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: State of India’s dams",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/state-of-india-s-dams"
+     "PIB on dam safety, May 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/may/doc2026515870801.pdf"
     ]
    ]
   }

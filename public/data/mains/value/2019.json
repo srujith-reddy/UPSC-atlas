@@ -4859,214 +4859,233 @@
  ],
  "cse-mains-2019-gs3-08": [
   {
-   "k": "data",
-   "h": "Simple idea",
-   "t": "Risk = hazard × exposure × vulnerability. The same storm kills more where people are weak (standard text).",
+   "k": "Meaning",
+   "h": "Vulnerability",
+   "t": "Conditions that make a person, place or asset more likely to suffer harm.",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-3"
+     "UNDRR on the Sendai Framework",
+     "https://www.undrr.org/implementing-sendai-framework/what-sendai-framework"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Meaning",
+   "h": "Same hazard, different loss",
+   "t": "Bhuj 2001 (7.7) killed over 20,000. Quakes of like size in Japan often kill far fewer (our example).",
+   "s": [
+    [
+     "Deccan Herald list of earthquakes in India",
+     "https://www.deccanherald.com/india/quakes-india-chronology-2443285"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Types, with examples",
    "h": "Physical",
-   "t": "Weak houses and homes on river beds.",
+   "t": "Weak houses and bad sites, such as stone homes in Latur, 1993.",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-3"
+     "Deccan Herald list of earthquakes in India",
+     "https://www.deccanherald.com/india/quakes-india-chronology-2443285"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Economic",
-   "t": "Low-income families live on risky land because safe land costs more.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2019 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-3"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
+   "k": "Types, with examples",
    "h": "Social",
-   "t": "Women, children, old and disabled people suffer more.",
+   "t": "Women, children, the old, persons with disability, and Dalit hamlets on low land.",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-3"
+     "PIB on disaster management, August 2025",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2158183&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Environmental and place",
-   "t": "Bare slopes and tropical coasts face more hazards.",
+   "k": "Types, with examples",
+   "h": "Economic",
+   "t": "No savings or insurance. A lost cow or boat can mean debt for years.",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-3"
+     "NDMA guidelines on drought, 2010",
+     "https://nidm.gov.in/PDF/pubs/NDMA/13.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Example: Kedarnath and Wayanad",
-   "t": "Homes and hotels on old debris paths made the loss much bigger (our reading).",
+   "k": "Types, with examples",
+   "h": "Environmental",
+   "t": "Cut forests, filled wetlands and lost mangroves.",
    "s": [
     [
-     "Drishti IAS: Landslides and prevention",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/landslide-and-preventive-measures"
+     "CAG on the Chennai floods of 2015",
+     "https://cag.gov.in/uploads/download_audit_report/2016/Executive_summary_of_Report_No_4_of_2017_-_Performance_Audit_of_Flood_Management_and_Response_in_Chennai_.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "practice",
-   "h": "How to measure",
-   "t": "Maps, house surveys and indexes such as the quake risk index for 50 cities.",
+   "k": "Types, with examples",
+   "h": "Institutional",
+   "t": "Plans on paper. Tamil Nadu’s State authority had never met before the 2015 floods, CAG said.",
    "s": [
     [
-     "Drishti IAS: Mains 2020 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2020/gs-paper-3"
+     "CAG on the Chennai floods of 2015",
+     "https://cag.gov.in/uploads/download_audit_report/2016/Executive_summary_of_Report_No_4_of_2017_-_Performance_Audit_of_Flood_Management_and_Response_in_Chennai_.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "How to measure it",
+   "h": "Index and map",
+   "t": "Census data, building surveys and satellite images combined into a village score.",
+   "s": [
+    [
+     "PIB on early warning methods, 2025",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2110352"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "List the weak by name",
-   "t": "Keep a ward list of people who need help to leave, with a neighbour assigned to each (our suggestion).",
+   "h": "Reach the weak first",
+   "t": "Give each panchayat a list of homes that need help to evacuate.",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-3"
+     "PIB on disaster work in panchayats, December 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2204819&amp=&amp=&reg=3&lang=1"
     ]
    ]
   }
  ],
  "cse-mains-2019-gs3-18": [
   {
-   "k": "data",
-   "h": "What it is",
-   "t": "A map that divides hills into zones by the chance of a landslide (our wording).",
+   "k": "What zonation is",
+   "h": "Meaning",
+   "t": "The land is divided into zones of high, medium and low chance of sliding.",
    "s": [
     [
-     "Drishti IAS: Flood and landslide risks",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/mitigating-flood-and-landslide-risks"
+     "PIB on landslide mapping, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2158420&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Need",
-   "t": "12.6% of India’s land is prone to landslides.",
+   "k": "What zonation is",
+   "h": "What goes in",
+   "t": "Slope, rock type, rain, land use and past landslides.",
    "s": [
     [
-     "Drishti IAS: Wayanad landslides",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/landslides-in-wayanad"
+     "PIB on landslide mapping, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2158420&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "What zonation is",
+   "h": "Coverage",
+   "t": "GSI has mapped 4.3 lakh sq km in 19 States and Union Territories, and listed nearly 91,000 past slides.",
+   "s": [
+    [
+     "PIB on landslide mapping, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2158420&reg=48&lang=2"
+    ],
+    [
+     "PIB on the World Landslide Forum, November 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2340360&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "How it helps mitigation",
+   "h": "Safe siting",
+   "t": "Roads, schools and hotels can avoid red zones.",
+   "s": [
+    [
+     "National Landslide Risk Management Strategy",
+     "https://nidm.gov.in/PDF/pubs/NDMA/26.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "How it helps mitigation",
+   "h": "Sharper warning",
+   "t": "Forecast bulletins combine the map with rain data in 20 districts.",
+   "s": [
+    [
+     "PIB on the World Landslide Forum, November 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2340360&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "How it helps mitigation",
+   "h": "Choice of works",
+   "t": "Nets, drains and walls go to the slopes with most risk.",
+   "s": [
+    [
+     "National Landslide Risk Management Strategy",
+     "https://nidm.gov.in/PDF/pubs/NDMA/26.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "How it helps mitigation",
+   "h": "Escape planning",
+   "t": "Shelters and routes are fixed outside the danger area.",
+   "s": [
+    [
+     "National Landslide Risk Management Strategy",
+     "https://nidm.gov.in/PDF/pubs/NDMA/26.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "Limits",
    "h": "Scale",
-   "t": "NDMA wants maps at 1:50,000 for planning and 1:10,000 for sites.",
+   "t": "A 1:50,000 map helps a district, but not one building plot (standard text).",
    "s": [
     [
-     "Drishti IAS: Flood and landslide risks",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/mitigating-flood-and-landslide-risks"
+     "PIB on landslide mapping, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2158420&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Use: where to build",
-   "t": "Schools, roads and hotels can avoid the red zones (our point).",
+   "k": "Limits",
+   "h": "Advice, not law",
+   "t": "Wayanad in July 2024 showed that known danger alone does not move people.",
    "s": [
     [
-     "Drishti IAS: Flood and landslide risks",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/mitigating-flood-and-landslide-risks"
+     "PIB on the Wayanad rescue, 2024",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2039871&reg=3&lang=2"
     ]
    ],
    "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Use: whom to move",
-   "t": "It tells which villages to empty first in heavy rain (our point).",
-   "s": [
-    [
-     "Drishti IAS: Landslides and prevention",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/landslide-and-preventive-measures"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Wayanad",
-   "t": "Slides in 1984, 2019 and 2024 took the same path. A map in use could have warned people (second part is our reading).",
-   "s": [
-    [
-     "Drishti IAS: Landslides and prevention",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/landslide-and-preventive-measures"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Joshimath",
-   "t": "A 1976 committee had warned against heavy building. Little was done.",
-   "s": [
-    [
-     "Citizen Matters on Joshimath",
-     "https://citizenmatters.in/joshimath-himalayas-land-subsidence-committee-reports-scientist-warnings-32709"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Gap",
-   "t": "A map without a building law changes nothing (our point).",
-   "s": [
-    [
-     "Drishti IAS: Flood and landslide risks",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/mitigating-flood-and-landslide-risks"
-    ]
-   ]
   },
   {
    "k": "way",
-   "h": "Map in the panchayat office",
-   "t": "Show it on a wall in the local language and link it to building permits (our suggestion).",
+   "h": "Make it binding",
+   "t": "Hill towns should refuse permits in high zones, on maps of 1:10,000 or finer.",
    "s": [
     [
-     "Drishti IAS: Flood and landslide risks",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/mitigating-flood-and-landslide-risks"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Add live rain",
-   "t": "Join the map with rain gauges so that the risk colour changes daily (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Landslides and prevention",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/landslide-and-preventive-measures"
+     "National Landslide Risk Management Strategy",
+     "https://nidm.gov.in/PDF/pubs/NDMA/26.pdf"
     ]
    ]
   }

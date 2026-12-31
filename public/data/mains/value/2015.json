@@ -4947,126 +4947,112 @@
  ],
  "cse-mains-2015-gs3-16": [
   {
-   "k": "data",
-   "h": "More quakes or more reports?",
-   "t": "India now has 168 quake stations against 80 in 2014, so more small ones are noticed (second part is our reading).",
+   "k": "Is frequency rising",
+   "h": "Check the claim",
+   "t": "Better instruments now record more small tremors. There is no clear proof of more big ones (standard text).",
    "s": [
     [
-     "Drishti IAS: Advancing disaster resilience",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/advancing-disaster-resilience-in-india"
+     "NDMA guidelines on seismic retrofitting",
+     "https://nidm.gov.in/PDF/pubs/NDMA/16.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Risk",
-   "t": "About 59% of India’s land can have quakes.",
+   "k": "Is frequency rising",
+   "h": "Why the region shakes",
+   "t": "The Indian plate pushes under Eurasia by about 5 cm a year (standard text).",
    "s": [
     [
-     "Drishti IAS: Earthquake code withdrawn, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rollback-of-seismic-code-of-2025"
+     "NDMA guidelines on seismic retrofitting",
+     "https://nidm.gov.in/PDF/pubs/NDMA/16.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Gap: code not final",
-   "t": "A stricter 2025 code was taken back by March 2026. It would have raised building cost by 10 to 15% in the top zones.",
+   "k": "Gaps in preparedness",
+   "h": "Unsafe buildings",
+   "t": "Buildings kill, not the tremor. Most Indian homes are built without an engineer.",
    "s": [
     [
-     "Drishti IAS: Earthquake code withdrawn, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rollback-of-seismic-code-of-2025"
+     "NDMA guidelines on seismic retrofitting",
+     "https://nidm.gov.in/PDF/pubs/NDMA/16.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Gap: weak checks",
-   "t": "Many homes are built without an engineer (our point).",
+   "k": "Gaps in preparedness",
+   "h": "Weak enforcement",
+   "t": "Codes exist, but city bodies rarely check them on site.",
    "s": [
     [
-     "Drishti IAS: Mains 2021 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2021/gs%20paper%203"
+     "NDMA guidelines on seismic retrofitting",
+     "https://nidm.gov.in/PDF/pubs/NDMA/16.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Lesson: Bhuj, 2001",
-   "t": "Over 13,800 people died. An unknown fault was the cause.",
+   "k": "Gaps in preparedness",
+   "h": "Map in doubt",
+   "t": "A new seismic map of November 2025 put the whole Himalaya in the top danger zone. It was withdrawn in March 2026.",
    "s": [
     [
-     "Wikipedia: Earthquakes in India",
-     "https://en.wikipedia.org/wiki/List_of_earthquakes_in_India"
+     "Business Today on the seismic map, 2025",
+     "https://www.businesstoday.in/india/story/with-61-of-india-now-high-risk-new-quake-map-pushes-himalayan-belt-into-highest-danger-category-504182-2025-11-28"
     ],
     [
-     "Drishti IAS: Mains 2021 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2021/gs%20paper%203"
+     "Amar Ujala on the map’s withdrawal, March 2026",
+     "https://www.amarujala.com/india-news/new-map-of-earthquake-zone-6-cancelled-government-re-implements-old-seismic-standards-know-issue-2026-03-09"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Lesson: Kashmir, 2005",
-   "t": "Over 86,000 died. Roads and phones failed.",
+   "k": "Gaps in preparedness",
+   "h": "Old public buildings",
+   "t": "Schools and hospitals built before the codes need strengthening.",
    "s": [
     [
-     "Wikipedia: Earthquakes in India",
-     "https://en.wikipedia.org/wiki/List_of_earthquakes_in_India"
-    ],
-    [
-     "Drishti IAS: Mains 2021 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2021/gs%20paper%203"
+     "NDMA guidelines on seismic retrofitting",
+     "https://nidm.gov.in/PDF/pubs/NDMA/16.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Study of cities",
-   "t": "A risk index covers 50 cities and one district.",
+   "k": "What works",
+   "h": "Contrast",
+   "t": "Latur’s 6.4 quake in 1993 killed 7,928 people, as stone houses fell at night.",
    "s": [
     [
-     "Drishti IAS: Mains 2020 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2020/gs-paper-3"
+     "Deccan Herald list of earthquakes in India",
+     "https://www.deccanherald.com/india/quakes-india-chronology-2443285"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Phase the new code",
-   "t": "Apply it first to hospitals, schools and towers, then to homes (our suggestion).",
+   "h": "Lifeline buildings first",
+   "t": "Strengthen hospitals, schools and fire stations in the highest zones before other buildings.",
    "s": [
     [
-     "Drishti IAS: Earthquake code withdrawn, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rollback-of-seismic-code-of-2025"
+     "NDMA guidelines on seismic retrofitting",
+     "https://nidm.gov.in/PDF/pubs/NDMA/16.pdf"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Loan for strong homes",
-   "t": "Give cheap loans and tax cuts for strengthening old houses (our suggestion).",
+   "h": "Train masons",
+   "t": "Give a certificate in safe building to local masons, linked to PM Awas houses.",
    "s": [
     [
-     "Drishti IAS: Earthquake code withdrawn, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rollback-of-seismic-code-of-2025"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Drop, cover, hold",
-   "t": "Practise it twice a year in schools of zones IV and V (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Mains 2021 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2021/gs%20paper%203"
+     "NDMA guidelines on seismic retrofitting",
+     "https://nidm.gov.in/PDF/pubs/NDMA/16.pdf"
     ]
    ]
   }
