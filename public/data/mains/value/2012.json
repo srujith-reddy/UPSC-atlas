@@ -1569,177 +1569,153 @@
  ],
  "cse-mains-2012-gs2-03d": [
   {
-   "k": "data",
-   "h": "IBSA: what it is",
-   "t": "Three democracies on three continents, from the Brasilia Declaration of 6 June 2003.",
+   "k": "IBSA (2003)",
+   "h": "Nature",
+   "t": "Three democracies on three continents. No China or Russia.",
    "s": [
     [
-     "Drishti IAS: IBSA Forum, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-brazil-and-south-africa-ibsa-forum"
+     "PIB on the IBSA meeting, November 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2193135"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "BRICS: what it is",
-   "t": "A larger group with China and Russia, which has its own bank.",
+   "k": "IBSA (2003)",
+   "h": "Use",
+   "t": "A clear voice on UN Security Council reform, which all three want.",
    "s": [
     [
-     "Drishti IAS: New Development Bank",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/new-development-bank"
+     "PIB on the IBSA meeting, November 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2193135"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "IBSA (2003)",
+   "h": "Work on the ground",
+   "t": "The IBSA Fund has backed projects in about 40 countries.",
+   "s": [
+    [
+     "PIB on the IBSA meeting, November 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2193135"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "BRICS (2009)",
+   "h": "Nature",
+   "t": "Bigger and richer, with its own bank. It has grown since 2024 (standard text).",
+   "s": [
+    [
+     "BRICS New Delhi Declaration, September 2026",
+     "https://www.pmindia.gov.in/en/news_updates/brics-new-delhi-declaration-building-for-resilience-innovation-cooperation-and-sustainability-september-12-2026/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "BRICS (2009)",
+   "h": "Use",
+   "t": "India led it in 2026. The New Delhi Declaration spoke against one-sided tariffs and for WTO dispute settlement.",
+   "s": [
+    [
+     "BRICS New Delhi Declaration, September 2026",
+     "https://www.pmindia.gov.in/en/news_updates/brics-new-delhi-declaration-building-for-resilience-innovation-cooperation-and-sustainability-september-12-2026/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "BRICS (2009)",
+   "h": "Limit",
+   "t": "On UN reform it speaks in general terms, as China does not back India’s seat (our reading).",
+   "s": [
+    [
+     "BRICS New Delhi Declaration, September 2026",
+     "https://www.pmindia.gov.in/en/news_updates/brics-new-delhi-declaration-building-for-resilience-innovation-cooperation-and-sustainability-september-12-2026/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Compare in one line",
+   "h": "For the answer",
+   "t": "IBSA gives India values, BRICS gives it weight (our reading).",
+   "s": [
+    [
+     "PIB on the IBSA meeting, November 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2193135"
     ],
     [
-     "Drishti IAS: BRICS in a time of change",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/brics-in-the-era-of-geopolitical-shifts"
+     "BRICS New Delhi Declaration, September 2026",
+     "https://www.pmindia.gov.in/en/news_updates/brics-new-delhi-declaration-building-for-resilience-innovation-cooperation-and-sustainability-september-12-2026/"
     ]
    ],
    "top": 1
-  },
-  {
-   "k": "data",
-   "h": "IBSA’s value: UN reform",
-   "t": "All three want permanent seats in the Security Council. In BRICS, two members already have them.",
-   "s": [
-    [
-     "Drishti IAS: IBSA Forum, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-brazil-and-south-africa-ibsa-forum"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "IBSA’s value: work on the ground",
-   "t": "Its Fund (2004) gave 53.27 million dollars to 46 projects in 34 countries.",
-   "s": [
-    [
-     "Drishti IAS: IBSA Forum, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-brazil-and-south-africa-ibsa-forum"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "BRICS’ value: money and weight",
-   "t": "The New Development Bank gives an option besides the World Bank and the IMF.",
-   "s": [
-    [
-     "Drishti IAS: New Development Bank",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/new-development-bank"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "BRICS’ difficulty",
-   "t": "China is much larger than the rest, and new members bring new quarrels.",
-   "s": [
-    [
-     "Drishti IAS: BRICS in a time of change",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/brics-in-the-era-of-geopolitical-shifts"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Security in IBSA",
-   "t": "The IBSAMAR naval exercise had its 8th edition in 2024. India proposed talks of security advisers in 2025.",
-   "s": [
-    [
-     "Drishti IAS: IBSA Forum, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-brazil-and-south-africa-ibsa-forum"
-    ]
-   ]
   },
   {
    "k": "way",
-   "h": "Use both",
-   "t": "BRICS for finance, and IBSA for UN reform and democratic rules on technology.",
+   "h": "Use IBSA as a caucus",
+   "t": "Let the three agree on a common line before each BRICS summit (our suggestion).",
    "s": [
     [
-     "Drishti IAS: IBSA Forum, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-brazil-and-south-africa-ibsa-forum"
-    ],
-    [
-     "Drishti IAS: IBSA and digital rules",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/ibsa-and-digital-governance-reform"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "A digital alliance",
-   "t": "Share payment and health platforms among the three, and offer them to others.",
-   "s": [
-    [
-     "Drishti IAS: IBSA and digital rules",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/ibsa-and-digital-governance-reform"
+     "PIB on the IBSA meeting, November 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2193135"
     ]
    ]
   }
  ],
  "cse-mains-2012-gs2-04b": [
   {
-   "k": "data",
-   "h": "Members",
-   "t": "The G8 (US, UK, France, Germany, Italy, Japan, Canada, Russia) and five emerging economies: Brazil, China, India, Mexico and South Africa.",
+   "k": "Meaning",
+   "h": "G8",
+   "t": "US, UK, France, Germany, Italy, Japan, Canada and Russia (standard text).",
    "s": [
     [
-     "Wikipedia: G8+5",
-     "https://en.wikipedia.org/wiki/G8%2B5"
+     "BRICS New Delhi Declaration, September 2026",
+     "https://www.pmindia.gov.in/en/news_updates/brics-new-delhi-declaration-building-for-resilience-innovation-cooperation-and-sustainability-september-12-2026/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Origin",
-   "t": "Tony Blair invited the five to the Gleneagles summit in 2005.",
+   "k": "Meaning",
+   "h": "Plus five",
+   "t": "Brazil, China, India, Mexico and South Africa, called to talks since Gleneagles in 2005 (standard text).",
    "s": [
     [
-     "Wikipedia: G8+5",
-     "https://en.wikipedia.org/wiki/G8%2B5"
+     "BRICS New Delhi Declaration, September 2026",
+     "https://www.pmindia.gov.in/en/news_updates/brics-new-delhi-declaration-building-for-resilience-innovation-cooperation-and-sustainability-september-12-2026/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Aims",
-   "t": "To move the Doha trade talks, and to work together on climate change.",
+   "k": "Why it mattered",
+   "h": "Climate and trade",
+   "t": "Rich countries could not settle these alone (our reading).",
    "s": [
     [
-     "Wikipedia: G8+5",
-     "https://en.wikipedia.org/wiki/G8%2B5"
+     "BRICS New Delhi Declaration, September 2026",
+     "https://www.pmindia.gov.in/en/news_updates/brics-new-delhi-declaration-building-for-resilience-innovation-cooperation-and-sustainability-september-12-2026/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Heiligendamm Process",
-   "t": "After the 2007 summit, Germany began a permanent dialogue between the two sides.",
+   "k": "Why it mattered",
+   "h": "What replaced it",
+   "t": "G20 leaders’ meetings from 2008. Russia was dropped in 2014, so it is G7 again (standard text).",
    "s": [
     [
-     "Wikipedia: G8+5",
-     "https://en.wikipedia.org/wiki/G8%2B5"
+     "BRICS New Delhi Declaration, September 2026",
+     "https://www.pmindia.gov.in/en/news_updates/brics-new-delhi-declaration-building-for-resilience-innovation-cooperation-and-sustainability-september-12-2026/"
     ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "What happened later",
-   "t": "Russia was removed from the G8 in March 2014 after Crimea, so the format ended.",
-   "s": [
-    [
-     "Wikipedia: G8+5",
-     "https://en.wikipedia.org/wiki/G8%2B5"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2012-gs2-02f": [
