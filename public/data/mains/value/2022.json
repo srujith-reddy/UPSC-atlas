@@ -1632,91 +1632,122 @@
  ],
  "cse-mains-2022-gs2-02": [
   {
-   "k": "data",
-   "h": "The text",
-   "t": "Article 19(1)(d) gives free movement and 19(1)(e) gives the right to live anywhere. Both belong to citizens only.",
+   "k": "Articles to cite",
+   "h": "The right and the limit",
+   "t": "Articles 19(1)(d) and (e) give movement and residence. Article 19(5) allows reasonable limits for the general public or “the interests of any Scheduled Tribe”.",
    "s": [
     [
-     "Drishti IAS: Right to move and reside",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/fundamental-rights-to-reside-and-to-move-about-freely"
+     "Text of Article 19",
+     "https://www.constitutionofindia.net/articles/article-19-protection-of-certain-rights-regarding-freedom-of-speech-etc/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Only two grounds to limit them",
-   "t": "Article 19(5) allows limits for the interests of the general public and to protect Scheduled Tribes.",
+   "k": "Articles to cite",
+   "h": "Only for citizens",
+   "t": "Foreigners do not have this right. They have Article 21 alone (standard text).",
    "s": [
     [
-     "Drishti IAS: Right to move and reside",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/fundamental-rights-to-reside-and-to-move-about-freely"
+     "Text of Article 19",
+     "https://www.constitutionofindia.net/articles/article-19-protection-of-certain-rights-regarding-freedom-of-speech-etc/"
+    ]
+   ]
+  },
+  {
+   "k": "What the Supreme Court said",
+   "h": "One domicile",
+   "t": "Tanvi Behl, 29 January 2025: every citizen has “one single domicile”, that of India. Provincial domicile is “alien to the Indian legal system”.",
+   "s": [
+    [
+     "Tanvi Behl judgment, 2025",
+     "https://api.sci.gov.in/supremecourt/2019/15961/15961_2019_4_1502_59041_Judgement_29-Jan-2025.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Order against a journalist set aside, 2021",
-   "t": "The Supreme Court said that free movement cannot be refused on “flimsy grounds”.",
+   "k": "What the Supreme Court said",
+   "h": "What followed from it",
+   "t": "So it struck down residence-based reservation in postgraduate medical seats.",
    "s": [
     [
-     "Drishti IAS: Right to move and reside",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/fundamental-rights-to-reside-and-to-move-about-freely"
+     "Tanvi Behl judgment, 2025",
+     "https://api.sci.gov.in/supremecourt/2019/15961/15961_2019_4_1502_59041_Judgement_29-Jan-2025.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Protection of tribes",
-   "t": "The Inner Line Permit controls entry into parts of the North-East. It is the clearest example of the second ground.",
+   "k": "What the Supreme Court said",
+   "h": "Bail conditions",
+   "t": "Frank Vitus, 2024: a person on bail cannot be made to share a live location for constant police watch.",
    "s": [
     [
-     "Drishti IAS: Right to move and reside",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/fundamental-rights-to-reside-and-to-move-about-freely"
-    ],
-    [
-     "Insights IAS, 17 Sept 2026",
-     "https://www.insightsonindia.com/2026/09/17/article-371-asymmetric-federalism/"
+     "Frank Vitus judgment, 2024",
+     "https://api.sci.gov.in/supremecourt/2023/6687/6687_2023_6_1509_53522_Judgement_08-Jul-2024.pdf"
     ]
-   ],
-   "top": 1
+   ]
   },
   {
-   "k": "data",
+   "k": "What the Supreme Court said",
    "h": "Going abroad is separate",
-   "t": "Article 19 covers movement inside India. Travel abroad comes under Article 21.",
+   "t": "It comes from Article 21, not Article 19 (Maneka Gandhi, 1978).",
    "s": [
     [
-     "Drishti IAS: Right to move and reside",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/fundamental-rights-to-reside-and-to-move-about-freely"
+     "Maneka Gandhi judgment, 1978",
+     "https://api.sci.gov.in/pdf/aorexam/leading_cases/2.pdf"
     ]
    ]
   },
   {
-   "k": "case",
-   "h": "Newest use: Uttarakhand and J&K",
-   "t": "Local job and land rules show the pull between free residence and local protection. In J&K, 15 years of residence now gives domicile.",
+   "k": "Limits in force",
+   "h": "Inner Line Permit",
+   "t": "Outsiders need a permit in notified areas under the Bengal Eastern Frontier Regulation, 1873. Manipur was added in December 2019.",
    "s": [
     [
-     "Supreme Court Observer, judgment summary",
-     "https://www.scobserver.in/reports/abrogation-of-article-370-judgement-summary/"
+     "PIB on the Inner Line, December 2019",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1596059&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Limits in force",
+   "h": "Externment",
+   "t": "Police Acts let officers send a habitual offender out of a district for a fixed time. Courts call for reasons and a hearing (standard text).",
+   "s": [
+    [
+     "Text of Article 19",
+     "https://www.constitutionofindia.net/articles/article-19-protection-of-certain-rights-regarding-freedom-of-speech-etc/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Constituent Assembly",
+   "h": "Tribal protection was debated",
+   "t": "1 and 2 December 1948: members discussed limits on outsiders in tribal areas, and why land there needs protection from buyers.",
+   "s": [
+    [
+     "Constituent Assembly, 1 December 1948",
+     "https://www.constitutionofindia.net/debates/01-dec-1948/"
     ],
     [
-     "Article 35A explained",
-     "https://anantamias.com/article-35a/"
+     "Constituent Assembly, 2 December 1948",
+     "https://www.constitutionofindia.net/debates/02-dec-1948/"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Written reasons for every externment",
-   "t": "Police orders that push a person out of a district should state facts and an end date (our suggestion).",
+   "h": "Written, timed and open to appeal",
+   "t": "Every order that limits movement should give reasons, an end date and a quick appeal (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Right to move and reside",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/fundamental-rights-to-reside-and-to-move-about-freely"
+     "Text of Article 19",
+     "https://www.constitutionofindia.net/articles/article-19-protection-of-certain-rights-regarding-freedom-of-speech-etc/"
     ]
    ]
   }

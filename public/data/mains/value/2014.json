@@ -1631,141 +1631,122 @@
  ],
  "cse-mains-2014-gs2-04": [
   {
-   "k": "data",
-   "h": "What the freedom includes",
-   "t": "Article 19(1)(a) covers the press, the right to information, silence and speech across borders. Courts added these case by case.",
+   "k": "Articles to cite",
+   "h": "The right and its limits",
+   "t": "Article 19(1)(a) gives the right to citizens. Article 19(2) allows only reasonable restrictions made by law, on listed grounds.",
    "s": [
     [
-     "Drishti IAS: Right to move and reside",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/fundamental-rights-to-reside-and-to-move-about-freely"
+     "Text of Article 19",
+     "https://www.constitutionofindia.net/articles/article-19-protection-of-certain-rights-regarding-freedom-of-speech-etc/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Shreya Singhal, 2015",
-   "t": "Discussion and even offensive advocacy are protected. Only incitement can be punished.",
+   "k": "Constituent Assembly",
+   "h": "Press freedom was asked for",
+   "t": "Damodar Swarup Seth, 1 December 1948, wanted freedom of the press named in the text. The NCRWC later asked for the same change.",
    "s": [
     [
-     "Drishti IAS: Curbing hate speech, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/curbing-hate-speech-in-india"
+     "Constituent Assembly, 1 December 1948",
+     "https://www.constitutionofindia.net/debates/01-dec-1948/"
     ],
     [
-     "Drishti IAS: Section 66A",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/section-66a-of-the-it-act-2000"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "committee",
-   "h": "Law Commission, 267th report, 2017",
-   "t": "It defined hate speech as incitement to hatred against a group, and proposed new Sections 153C and 505A.",
-   "s": [
-    [
-     "Drishti IAS: Curbing hate speech, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/curbing-hate-speech-in-india"
-    ],
-    [
-     "Drishti IAS: Hate speech",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/hate-speech-5"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "judgement",
-   "h": "Pravasi Bhalai Sangathan, 2014",
-   "t": "The Court did not frame its own rules on hate speech, and asked the Law Commission to study a definition.",
-   "s": [
-    [
-     "Drishti IAS: Hate speech",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/hate-speech-5"
-    ],
-    [
-     "Drishti IAS: Curbing hate speech, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/curbing-hate-speech-in-india"
+     "NCRWC report, chapter 3",
+     "https://www.legalaffairs.gov.in/static/uploads/2025/11/52989db0ca9fc2ba84ca6a9f59afee09.pdf"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Why films are different",
-   "t": "The Cinematograph Act, 1952 allows checks before release. The reason is the strong effect of sound and picture on a captive audience.",
+   "k": "Hate speech: what the bodies said",
+   "h": "Not protected when it incites",
+   "t": "The Court separates discussion, advocacy and incitement. Protection ends at incitement.",
    "s": [
     [
-     "Drishti IAS: Censorship and free speech, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/balancing-censorship-and-freedom-of-speech"
-    ],
-    [
-     "Drishti IAS: Cinematograph Amendment, 2023",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/cinematograph-amendment-bill-2023"
+     "Shreya Singhal case, summary by Columbia University",
+     "https://globalfreedomofexpression.columbia.edu/cases/shreya-singhal-v-union-of-india/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "K.M. Shankarappa, 2000",
-   "t": "Once the Board certifies a film, the government cannot revise that decision.",
+   "k": "Hate speech: what the bodies said",
+   "h": "Law Commission, 267th Report, 2017",
+   "t": "Prepared after the Court’s Pravasi Bhalai reference of 2014, it proposed separate offences for inciting hatred and for causing fear or alarm.",
    "s": [
     [
-     "Drishti IAS: Cinematograph Amendment, 2023",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/cinematograph-amendment-bill-2023"
-    ],
+     "Law Ministry on the 267th Report",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=159914"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Hate speech: what the bodies said",
+   "h": "Supreme Court, 29 April 2026",
+   "t": "The Court said it cannot order Parliament to make a hate speech law. Where a law already exists, judges cannot write a new offence.",
+   "s": [
     [
-     "Drishti IAS: Censorship of films",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/censorship-of-films-in-india"
+     "Supreme Court on hate speech, 29 April 2026",
+     "https://api.sci.gov.in/supremecourt/2021/19991/19991_2021_2_1502_70707_Judgement_29-Apr-2026.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Hate speech: what the bodies said",
+   "h": "Enforcement is the gap",
+   "t": "Pravasi Bhalai had already said that the root problem is not the absence of laws but the lack of effective execution.",
+   "s": [
+    [
+     "Supreme Court on hate speech, 29 April 2026",
+     "https://api.sci.gov.in/supremecourt/2021/19991/19991_2021_2_1502_70707_Judgement_29-Apr-2026.pdf"
     ]
    ]
   },
   {
-   "k": "committee",
-   "h": "Mudgal (2013) and Benegal (2016) Committees",
-   "t": "Both reviewed the law. Benegal wanted the Board to certify by age, not to cut films. The 2023 Act brought in U/A 7+, 13+ and 16+.",
+   "k": "Why films are different",
+   "h": "Checked before release",
+   "t": "Films need a certificate from the CBFC before showing. Newspapers and books need none. K.A. Abbas, 1970, upheld this because of the strong effect of moving pictures (standard text).",
    "s": [
     [
-     "Drishti IAS: Censorship of films",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/censorship-of-films-in-india"
-    ],
-    [
-     "Drishti IAS: Cinematograph Amendment, 2023",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/cinematograph-amendment-bill-2023"
+     "Bhobishyoter Bhoot judgment, 2019",
+     "https://api.sci.gov.in/supremecourt/2019/8409/8409_2019_Judgement_11-Apr-2019.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Karnataka, 2025",
-   "t": "It became the first State to pass a separate Bill against hate speech and hate crimes.",
+   "k": "Why films are different",
+   "h": "But protected after it",
+   "t": "Bhobishyoter Bhoot, 2019: once the CBFC certifies a film, no State authority can stop it by formal or informal directions. Fear of trouble is no excuse.",
    "s": [
     [
-     "Drishti IAS: Curbing hate speech, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/curbing-hate-speech-in-india"
+     "Bhobishyoter Bhoot judgment, 2019",
+     "https://api.sci.gov.in/supremecourt/2019/8409/8409_2019_Judgement_11-Apr-2019.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Define, then enforce",
+   "t": "Parliament should write one narrow offence built on incitement, as the 267th Report suggests.",
+   "s": [
+    [
+     "Law Ministry on the 267th Report",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=159914"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Define hate speech narrowly",
-   "t": "Punish only incitement to hatred or violence, as the 267th report proposed, so that dissent stays free.",
+   "h": "Police the hall, not the film",
+   "t": "Give theatres police protection when threats come, as the Court directed West Bengal in 2019.",
    "s": [
     [
-     "Drishti IAS: Curbing hate speech, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/curbing-hate-speech-in-india"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Certify, do not cut",
-   "t": "Let the Board rate films by age and leave the rest to viewers (Benegal Committee).",
-   "s": [
-    [
-     "Drishti IAS: Cinematograph Amendment, 2023",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/cinematograph-amendment-bill-2023"
+     "Bhobishyoter Bhoot judgment, 2019",
+     "https://api.sci.gov.in/supremecourt/2019/8409/8409_2019_Judgement_11-Apr-2019.pdf"
     ]
    ]
   }

@@ -1528,201 +1528,202 @@
  ],
  "cse-mains-2013-gs2-02": [
   {
-   "k": "data",
-   "h": "What Section 66A said",
-   "t": "Up to three years in jail for a message that was “grossly offensive” or caused “annoyance”.",
+   "k": "Articles to cite",
+   "h": "Eight grounds only",
+   "t": "Article 19(2) allows limits for sovereignty, security, foreign relations, public order, decency or morality, contempt, defamation and incitement. “Annoyance” is not there.",
    "s": [
     [
-     "Drishti IAS: Section 66A",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/section-66a-of-the-it-act-2000"
+     "Text of Article 19",
+     "https://www.constitutionofindia.net/articles/article-19-protection-of-certain-rights-regarding-freedom-of-speech-etc/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Struck down: Shreya Singhal, March 2015",
-   "t": "The words were too vague and went beyond the limits allowed by Article 19(2).",
+   "k": "Articles to cite",
+   "h": "What 66A punished",
+   "t": "It punished messages that were “grossly offensive” or caused “annoyance” or “inconvenience”, with up to three years in jail (standard text).",
    "s": [
     [
-     "Drishti IAS: Section 66A",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/section-66a-of-the-it-act-2000"
-    ],
-    [
-     "Drishti IAS: Curbing hate speech, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/curbing-hate-speech-in-india"
+     "Shreya Singhal case, summary by Columbia University",
+     "https://globalfreedomofexpression.columbia.edu/cases/shreya-singhal-v-union-of-india/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Why it failed the test",
-   "t": "Annoyance, inconvenience and insult are not among the grounds in Article 19(2).",
+   "k": "What the Supreme Court said",
+   "h": "Struck down in full",
+   "t": "Shreya Singhal, 24 March 2015: “Mere discussion or even advocacy of a particular cause howsoever unpopular is at the heart” of free speech. Only incitement can be curbed.",
    "s": [
     [
-     "Drishti IAS: Section 66A",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/section-66a-of-the-it-act-2000"
+     "Shreya Singhal case, summary by Columbia University",
+     "https://globalfreedomofexpression.columbia.edu/cases/shreya-singhal-v-union-of-india/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Few safeguards",
-   "t": "Unlike similar sections, it did not need approval from the Centre before action.",
+   "k": "What the Supreme Court said",
+   "h": "Why it failed",
+   "t": "The words were so vague that neither the citizen nor the police could know what was an offence. The Court called the limit arbitrary and unreasonable.",
    "s": [
     [
-     "Drishti IAS: Section 66A",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/section-66a-of-the-it-act-2000"
+     "Shreya Singhal case, summary by Columbia University",
+     "https://globalfreedomofexpression.columbia.edu/cases/shreya-singhal-v-union-of-india/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "What the Supreme Court said",
+   "h": "The standard to apply",
+   "t": "Imran Pratapgarhi, 2025: words are judged by “reasonable, strong-minded, firm and courageous individuals”, not by people who always feel insecure.",
+   "s": [
+    [
+     "Imran Pratapgarhi judgment, 2025",
+     "https://api.sci.gov.in/supremecourt/2025/3511/3511_2025_4_1501_60508_Judgement_28-Mar-2025.pdf"
     ]
    ]
   },
   {
-   "k": "case",
-   "h": "A dead law that lived on",
-   "t": "Years later the Court had to order States and police to stop filing cases under 66A.",
+   "k": "Case example",
+   "h": "How it was misused",
+   "t": "Two young women were arrested over a Facebook post questioning the Mumbai shutdown after a leader’s death. Their case led to the challenge.",
    "s": [
     [
-     "Drishti IAS: Section 66A",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/section-66a-of-the-it-act-2000"
+     "Shreya Singhal case, summary by Columbia University",
+     "https://globalfreedomofexpression.columbia.edu/cases/shreya-singhal-v-union-of-india/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "What governs online speech now",
-   "t": "Section 69A (blocking orders) and the IT Rules. The 2026 change gives platforms three hours to remove flagged content.",
+   "k": "Constituent Assembly",
+   "h": "An early warning",
+   "t": "Bhopinder Singh, 2 December 1948: “suppression of lawful and peaceful opposition means heading towards fascism”.",
    "s": [
     [
-     "Drishti IAS: Censorship and free speech, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/balancing-censorship-and-freedom-of-speech"
+     "Constituent Assembly, 2 December 1948",
+     "https://www.constitutionofindia.net/debates/02-dec-1948/"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Check before the FIR",
+   "t": "For speech offences of three to seven years, use the preliminary inquiry the Court advised in 2025 before filing an FIR.",
+   "s": [
+    [
+     "Imran Pratapgarhi judgment, 2025",
+     "https://api.sci.gov.in/supremecourt/2025/3511/3511_2025_4_1501_60508_Judgement_28-Mar-2025.pdf"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Update police software and manuals",
-   "t": "Remove 66A from FIR forms and training, so that a struck-down law is not used again (our suggestion).",
+   "h": "Remove the dead section",
+   "t": "Have every police software and manual delete Section 66A, so that no new case can be entered (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Section 66A",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/section-66a-of-the-it-act-2000"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Reasons and a hearing",
-   "t": "Give the writer notice and a reason when content is taken down (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Censorship and free speech, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/balancing-censorship-and-freedom-of-speech"
+     "Shreya Singhal case, summary by Columbia University",
+     "https://globalfreedomofexpression.columbia.edu/cases/shreya-singhal-v-union-of-india/"
     ]
    ]
   }
  ],
  "cse-mains-2013-gs2-04": [
   {
-   "k": "judgement",
-   "h": "Golaknath to Kesavananda",
-   "t": "In 1967 the Court barred any cut in Fundamental Rights. In 1973 it allowed amendments that leave the basic structure whole.",
+   "k": "What the Supreme Court said",
+   "h": "The rule",
+   "t": "Kesavananda, 24 April 1973: the power to amend does not include the power to alter the basic structure so as to change the Constitution’s identity.",
    "s": [
     [
-     "Drishti IAS: Important judgments",
-     "https://www.drishtiias.com/to-the-points/Paper2/important-judgements-of-independent-india"
+     "Kesavananda Bharati judgment, 1973",
+     "https://api.sci.gov.in/pdf/aorexam/leading_cases/1.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Raj Narain, 1975",
-   "t": "The Court struck down a clause of the 39th Amendment that placed the Prime Minister’s election beyond the courts.",
+   "k": "What the Supreme Court said",
+   "h": "How narrow it was",
+   "t": "Seven of thirteen judges formed the majority. Six, led by Ray J., disagreed and saw no such limit.",
    "s": [
     [
-     "Drishti IAS: Judicial doctrines",
-     "https://www.drishtiias.com/to-the-points/Paper2/judicial-doctrines"
+     "Kesavananda Bharati judgment, 1973",
+     "https://api.sci.gov.in/pdf/aorexam/leading_cases/1.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Minerva Mills, 1980",
-   "t": "It removed the 42nd Amendment’s attempt to give Parliament unlimited power.",
+   "k": "What the Supreme Court said",
+   "h": "The check used",
+   "t": "Minerva Mills, 1980: the Court struck down two clauses of the 42nd Amendment that closed judicial review and put Directive Principles above Fundamental Rights.",
    "s": [
     [
      "Minerva Mills judgment, 1980",
-     "https://api.sci.gov.in/jonew/judis/4488.pdf"
-    ],
-    [
-     "Drishti IAS: Judicial doctrines",
-     "https://www.drishtiias.com/to-the-points/Paper2/judicial-doctrines"
+     "https://api.sci.gov.in/pdf/aorexam/leading_cases/3.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "After 2013: NJAC, 2015",
-   "t": "The 99th Amendment on judicial appointments was struck down for harming judicial independence.",
+   "k": "The critical side",
+   "h": "Words not in the text",
+   "t": "Article 368(3) and Article 13(4) put amendments outside Article 13. The phrase “basic structure” appears nowhere in the Constitution.",
    "s": [
     [
-     "Drishti IAS: Mains 2025 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-2-2025"
+     "Text of Article 368",
+     "https://www.constitutionofindia.net/articles/article-368-power-of-parliament-to-amend-the-constitution-and-procedure-therefor/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "The Court also holds back",
-   "t": "It upheld the EWS quota amendment in 2022, and the words “socialist” and “secular” in 2024.",
+   "k": "The critical side",
+   "h": "No closed list",
+   "t": "Different judges in 1973 gave different lists of basic features. So Parliament learns the limit only after the Court rules (our reading).",
    "s": [
     [
-     "Drishti IAS: EWS quota judgment",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/supreme-court-upholds-ews-quota"
-    ],
-    [
-     "Drishti IAS: Supreme Court on socialist and secular",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/sc-upheld-socialist-and-secular-values-in-preamble"
+     "Kesavananda Bharati judgment, 1973",
+     "https://api.sci.gov.in/pdf/aorexam/leading_cases/1.pdf"
     ]
    ]
   },
   {
-   "k": "report",
-   "h": "The criticism",
-   "t": "The basic structure is not defined in the Constitution. This gives judges wide room.",
+   "k": "The critical side",
+   "h": "The check is not a veto",
+   "t": "In 2024 the Court upheld “socialist” and “secular” in the Preamble and confirmed that Article 368 extends to the Preamble too.",
    "s": [
     [
-     "Drishti IAS: Judicial doctrines",
-     "https://www.drishtiias.com/to-the-points/Paper2/judicial-doctrines"
+     "Balram Singh judgment, 2024",
+     "https://api.sci.gov.in/supremecourt/2020/13773/13773_2020_1_39_57487_Judgement_25-Nov-2024.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Checks within Parliament",
-   "t": "A two-thirds vote and approval by half the States for federal matters are also limits on arbitrary change.",
+   "k": "Constituent Assembly",
+   "h": "Nehru wanted room to change",
+   "t": "8 November 1948: “there is no permanence in Constitutions. There should be a certain flexibility. If you make anything rigid and permanent, you stop a Nation’s growth”.",
    "s": [
     [
-     "Drishti IAS: Indian Constitution compared",
-     "https://www.drishtiias.com/to-the-points/Paper2/comparison-of-the-indian-constitution-with-other-countries"
+     "Constituent Assembly, 8 November 1948",
+     "https://www.constitutionofindia.net/debates/08-nov-1948/"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Better debate at the start",
-   "t": "Send every amendment Bill to a joint committee, so that fewer end in court (our suggestion).",
+   "h": "Settle it before the vote",
+   "t": "Send every Amendment Bill to a Joint Committee with a published note on basic structure (our suggestion).",
    "s": [
     [
-     "LiveLaw: Kurian Joseph Committee, Feb 2026",
-     "https://www.livelaw.in/top-stories/fix-timelines-for-governors-abandon-one-nation-one-language-kurian-joseph-committee-suggests-federal-reforms-523809"
+     "Text of Article 368",
+     "https://www.constitutionofindia.net/articles/article-368-power-of-parliament-to-amend-the-constitution-and-procedure-therefor/"
     ]
    ]
   }

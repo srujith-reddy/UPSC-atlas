@@ -1563,228 +1563,267 @@
  ],
  "cse-mains-2024-gs2-12": [
   {
-   "k": "judgement",
-   "h": "K.S. Puttaswamy, 2017",
-   "t": "Privacy is part of life and liberty under Article 21. Any intrusion must be lawful, needed and proportionate.",
+   "k": "Privacy under Article 21",
+   "h": "The holding",
+   "t": "Puttaswamy, 2017: privacy is part of life and liberty. It covers the body, personal choice and personal information.",
    "s": [
     [
-     "Drishti IAS: Growing demand for DNA tests",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/growing-demand-of-dna-tests"
-    ],
-    [
-     "Drishti IAS: Mains 2024 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/general-studies-paper-2-2024"
+     "Puttaswamy judgment, 2017",
+     "https://api.sci.gov.in/supremecourt/2012/35071/35071_2012_Judgement_24-Aug-2017.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Bhabani Prasad Jena, 2010",
-   "t": "DNA tests cannot be ordered as a “roving enquiry”. There must be a strong reason in the case itself.",
+   "k": "Privacy under Article 21",
+   "h": "When it can be limited",
+   "t": "There must be a law, a real State aim and a measure in proportion to it. A DNA order has to pass all three.",
    "s": [
     [
-     "Drishti IAS: Growing demand for DNA tests",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/growing-demand-of-dna-tests"
+     "Puttaswamy judgment, 2017",
+     "https://api.sci.gov.in/supremecourt/2012/35071/35071_2012_Judgement_24-Aug-2017.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Ashok Kumar, 2021",
-   "t": "The Court must weigh the “proportionality of the legitimate aims” before ordering a test. Forcing an unwilling person breaches privacy and liberty.",
+   "k": "Testing a child in the womb",
+   "h": "What the law allows",
+   "t": "Section 4 of the PCPNDT Act, 1994 permits prenatal techniques only to detect listed disorders, such as chromosomal or genetic disease. Paternity is not on the list.",
    "s": [
     [
-     "Drishti IAS: Growing demand for DNA tests",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/growing-demand-of-dna-tests"
+     "PCPNDT Act, 1994",
+     "https://bombayhighcourt.gov.in/bhc/libweb/legislation/actc/1994.57.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Testing a child in the womb",
+   "h": "Punishment",
+   "t": "A doctor who breaks the Act faces up to three years in jail and a fine, and five years for a repeat offence.",
+   "s": [
+    [
+     "PCPNDT Act, 1994",
+     "https://bombayhighcourt.gov.in/bhc/libweb/legislation/actc/1994.57.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Testing a child in the womb",
+   "h": "The mother’s body",
+   "t": "A sample in pregnancy is taken from her, so her consent and bodily privacy come first (our reading).",
+   "s": [
+    [
+     "Puttaswamy judgment, 2017",
+     "https://api.sci.gov.in/supremecourt/2012/35071/35071_2012_Judgement_24-Aug-2017.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "Paternity after birth",
    "h": "The legal presumption",
-   "t": "Section 116 of the Bharatiya Sakshya Adhiniyam (earlier Section 112 of the Evidence Act) presumes that a child born in a valid marriage is legitimate.",
+   "t": "Section 112 of the Evidence Act, now Section 116 of the Sakshya Adhiniyam, treats a child born in marriage as legitimate unless the couple had no access to each other.",
    "s": [
     [
-     "Drishti IAS: Mains 2024 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/general-studies-paper-2-2024"
+     "Aparna Firodia judgment, 2023",
+     "https://api.sci.gov.in/supremecourt/2022/9691/9691_2022_15_1501_42221_Judgement_20-Feb-2023.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Nandlal Wasudeo Badwaik, 2014",
-   "t": "Where a proper DNA report clearly shows the truth, science can prevail over the presumption.",
+   "k": "Paternity after birth",
+   "h": "Not as routine",
+   "t": "Aparna Firodia, 2023: a husband who alleges adultery must prove it by other evidence. The child cannot be made the proof.",
    "s": [
     [
-     "Drishti IAS: Mains 2024 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/general-studies-paper-2-2024"
-    ]
-   ]
-  },
-  {
-   "k": "judgement",
-   "h": "The child also has this right",
-   "t": "The Supreme Court has said children can protect their genetic information from being revealed without consent.",
-   "s": [
-    [
-     "Drishti IAS: Genetic information and privacy",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/genetic-information-and-privacy"
+     "Aparna Firodia judgment, 2023",
+     "https://api.sci.gov.in/supremecourt/2022/9691/9691_2022_15_1501_42221_Judgement_20-Feb-2023.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Demand is rising",
-   "t": "A government laboratory says requests for DNA tests grow by about 20% each year.",
+   "k": "Paternity after birth",
+   "h": "Balance of interests",
+   "t": "Ivan Rathinam, 2025: courts must weigh the need for truth against the privacy and dignity of all, and order a test only sparingly.",
    "s": [
     [
-     "Drishti IAS: Growing demand for DNA tests",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/growing-demand-of-dna-tests"
+     "Ivan Rathinam judgment, 2025",
+     "https://api.sci.gov.in/supremecourt/2018/20907/20907_2018_3_1501_58757_Judgement_28-Jan-2025.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "practice",
-   "h": "United States",
-   "t": "The Genetic Information Nondiscrimination Act of 2008 bars misuse of genetic data in health insurance and jobs.",
+   "k": "Paternity after birth",
+   "h": "“Eminent need”",
+   "t": "This is the old test from Goutam Kundu, 1993, which both newer rulings follow.",
    "s": [
     [
-     "Drishti IAS: Genetic information and privacy",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/genetic-information-and-privacy"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "DNA test as the last step",
-   "t": "Look at all other evidence first, and record why a test is unavoidable (Banarsi Dass, 2005).",
-   "s": [
-    [
-     "Drishti IAS: Growing demand for DNA tests",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/growing-demand-of-dna-tests"
+     "Aparna Firodia judgment, 2023",
+     "https://api.sci.gov.in/supremecourt/2022/9691/9691_2022_15_1501_42221_Judgement_20-Feb-2023.pdf"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "A law on genetic data",
-   "t": "Bar the use of test results beyond the case for which they were ordered (our suggestion).",
+   "h": "Hear the child",
+   "t": "Appoint a separate lawyer for the child before any DNA order is passed (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Genetic information and privacy",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/genetic-information-and-privacy"
+     "Ivan Rathinam judgment, 2025",
+     "https://api.sci.gov.in/supremecourt/2018/20907/20907_2018_3_1501_58757_Judgement_28-Jan-2025.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Say it in the Act",
+   "t": "State plainly in the PCPNDT rules that prenatal paternity tests are barred without a court order (our suggestion).",
+   "s": [
+    [
+     "PCPNDT Act, 1994",
+     "https://bombayhighcourt.gov.in/bhc/libweb/legislation/actc/1994.57.pdf"
     ]
    ]
   }
  ],
  "cse-mains-2024-gs2-15": [
   {
-   "k": "data",
-   "h": "India: distance with principle",
-   "t": "Scholar Rajeev Bhargava calls it “principled distance”. The State may step in to reform or help any religion, if it is fair to all.",
+   "k": "Constituent Assembly",
+   "h": "K.T. Shah’s strict version",
+   "t": "3 December 1948: he wanted a State with “no concern with any religion” and “absolute neutrality”. It was not accepted. India chose a softer model.",
    "s": [
     [
-     "Drishti IAS: Principled distance",
-     "https://www.drishtiias.com/mains-practice-question/question-9075"
+     "Constituent Assembly, 3 December 1948",
+     "https://www.constitutionofindia.net/debates/03-dec-1948/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "US: a wall of separation",
-   "t": "The US model keeps Church and State apart. India’s Constitution allows active engagement.",
+   "k": "Constituent Assembly",
+   "h": "The word was disputed",
+   "t": "6 December 1948: Lokanath Misra called “Secular State” “a slippery phrase” and opposed the right to propagate.",
    "s": [
     [
-     "Drishti IAS: Principled distance",
-     "https://www.drishtiias.com/mains-practice-question/question-9075"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "judgement",
-   "h": "S.R. Bommai, 1994",
-   "t": "Secularism is part of the basic structure. The State must treat all religions equally.",
-   "s": [
-    [
-     "Drishti IAS: Supreme Court on socialist and secular",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/sc-upheld-socialist-and-secular-values-in-preamble"
-    ],
-    [
-     "Wikipedia: S.R. Bommai case",
-     "https://en.wikipedia.org/wiki/S._R._Bommai_v._Union_of_India"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "judgement",
-   "h": "Supreme Court, November 2024",
-   "t": "It upheld “secular” in the Preamble and said the Indian idea is its own: equal respect for all faiths.",
-   "s": [
-    [
-     "Drishti IAS: Supreme Court on socialist and secular",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/sc-upheld-socialist-and-secular-values-in-preamble"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "India reforms from within religion",
-   "t": "The State abolished untouchability (Article 17) and opened temples to Dalits. Instant triple talaq was struck down in 2017.",
-   "s": [
-    [
-     "Drishti IAS: Principled distance",
-     "https://www.drishtiias.com/mains-practice-question/question-9075"
-    ],
-    [
-     "Drishti IAS: Principled distance and laicite",
-     "https://www.drishtiias.com/mains-marathon-daily-answer-writing-practice/papers/mains-marathon-2025/principled-indian-secularism-doctrine-france-spaces-religious-freedom-state-neutrality/print"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Money and institutions",
-   "t": "Many Indian States manage the finances of Hindu temples, and Article 30 protects minority schools. A US government would not do this.",
-   "s": [
-    [
-     "Drishti IAS: Principled distance",
-     "https://www.drishtiias.com/mains-practice-question/question-9075"
+     "Constituent Assembly, 6 December 1948",
+     "https://www.constitutionofindia.net/debates/06-dec-1948/"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Common ground",
-   "t": "Both protect freedom of faith and bar a State religion. India writes the limits into Article 25 itself: public order, morality and health.",
+   "k": "India",
+   "h": "Equal treatment",
+   "t": "Bommai, 1994: religious tolerance and equal treatment of all groups are “an essential part of secularism”, which is a basic feature.",
    "s": [
     [
-     "Drishti IAS: Supreme Court on socialist and secular",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/sc-upheld-socialist-and-secular-values-in-preamble"
-    ],
-    [
-     "Drishti IAS: Principled distance",
-     "https://www.drishtiias.com/mains-practice-question/question-9075"
+     "S.R. Bommai judgment, 1994",
+     "https://api.sci.gov.in/pdf/aorexam/leading_cases/8.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "way",
-   "h": "One yardstick for all faiths",
-   "t": "Apply the same test for State control of temples, waqf and other endowments (our suggestion).",
+   "k": "India",
+   "h": "Its own version",
+   "t": "Balram Singh, 2024: India has its own secularism, in which the State neither supports a religion nor punishes the practice of one.",
    "s": [
     [
-     "Drishti IAS: Principled distance",
-     "https://www.drishtiias.com/mains-practice-question/question-9075"
+     "Balram Singh judgment, 2024",
+     "https://api.sci.gov.in/supremecourt/2020/13773/13773_2020_1_39_57487_Judgement_25-Nov-2024.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "India",
+   "h": "The State may step in",
+   "t": "Article 25(2) allows social reform. Article 27 bars a tax for one religion. Article 28 bars religious teaching in fully State-funded schools.",
+   "s": [
+    [
+     "Text of Article 25",
+     "https://www.constitutionofindia.net/articles/article-25-freedom-of-conscience-and-free-profession-practice-and-propagation-of-religion/"
+    ],
+    [
+     "Text of Article 27",
+     "https://www.constitutionofindia.net/articles/article-27-freedom-as-to-payment-of-taxes-for-promotion-of-any-particular-religion/"
+    ],
+    [
+     "Text of Article 28",
+     "https://www.constitutionofindia.net/articles/article-28-freedom-as-to-attendance-at-religious-instruction-or-religious-worship-in-certain-educational-institutions/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "United States",
+   "h": "The text",
+   "t": "“Congress shall make no law respecting an establishment of religion, or prohibiting the free exercise thereof.”",
+   "s": [
+    [
+     "Cornell Law School, US Constitution Annotated",
+     "https://www.law.cornell.edu/constitution-conan/amendment-1/accommodationist-and-separationist-theories-of-the-establishment-clause"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "United States",
+   "h": "The wall",
+   "t": "Jefferson, 1 January 1802, called it “a wall of separation between Church & State”. In Everson, 1947, the Court said it must be “high and impregnable”.",
+   "s": [
+    [
+     "US Library of Congress, Jefferson’s letter",
+     "https://www.loc.gov/loc/lcib/9806/danpre.html"
+    ],
+    [
+     "Cornell Law School, US Constitution Annotated",
+     "https://www.law.cornell.edu/constitution-conan/amendment-1/accommodationist-and-separationist-theories-of-the-establishment-clause"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "United States",
+   "h": "The wall has gaps",
+   "t": "Lemon, 1971, called the line “blurred, indistinct, and variable”. Zorach, 1952, said government need not be hostile to religion.",
+   "s": [
+    [
+     "Cornell Law School, US Constitution Annotated",
+     "https://www.law.cornell.edu/constitution-conan/amendment-1/accommodationist-and-separationist-theories-of-the-establishment-clause"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Compare in one line",
+   "h": "Distance or balance",
+   "t": "The US keeps the State out. India lets it enter to reform and to protect minorities, but asks it to treat all alike (our reading).",
+   "s": [
+    [
+     "S.R. Bommai judgment, 1994",
+     "https://api.sci.gov.in/pdf/aorexam/leading_cases/8.pdf"
+    ],
+    [
+     "Cornell Law School, US Constitution Annotated",
+     "https://www.law.cornell.edu/constitution-conan/amendment-1/accommodationist-and-separationist-theories-of-the-establishment-clause"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Compare in one line",
+   "h": "Aid to schools",
+   "t": "Article 30(2) forbids refusing State aid to a school because a minority runs it. In the US, aid to faith schools is contested under the First Amendment (our reading).",
+   "s": [
+    [
+     "Text of Article 30",
+     "https://www.constitutionofindia.net/articles/article-30-right-of-minorities-to-establish-and-administer-educational-institutions/"
     ]
    ]
   }
