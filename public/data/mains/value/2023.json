@@ -982,279 +982,361 @@
  ],
  "cse-mains-2023-gs2-04": [
   {
-   "k": "data",
-   "h": "British approach",
-   "t": "Parliament is supreme. Courts cannot strike down an Act, though they can declare executive action illegal.",
+   "k": "The two ideas",
+   "h": "Britain",
+   "t": "UK Parliament’s own words: it is “the supreme legal authority”, which can create or end any law. Courts cannot overrule it.",
    "s": [
     [
-     "Drishti IAS: Mains 2020 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2020/gs-paper-2"
+     "UK Parliament on sovereignty",
+     "https://www.parliament.uk/site-information/glossary/parliamentary-sovereignty/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Indian approach",
-   "t": "The Constitution is supreme. Courts can strike down a law or even an amendment that harms the basic structure (Kesavananda Bharati, 1973).",
+   "k": "The two ideas",
+   "h": "India",
+   "t": "The Constitution is supreme. Parliament “must enact laws within the contours of its legislative competence” and of rights.",
    "s": [
     [
-     "Drishti IAS: Mains 2020 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2020/gs-paper-2"
+     "Tribunal Reforms judgment, 2025",
+     "https://api.sci.gov.in/supremecourt/2021/20410/20410_2021_1_1502_66136_Judgement_19-Nov-2025.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Contrast",
+   "h": "Amending power",
+   "t": "A UK Parliament cannot bind a later one, and can change anything by simple majority. In India basic structure stands beyond even a two-thirds vote.",
+   "s": [
+    [
+     "UK Parliament on sovereignty",
+     "https://www.parliament.uk/site-information/glossary/parliamentary-sovereignty/"
     ],
     [
-     "Drishti IAS: Judicial activism, restraint and overreach",
-     "https://www.drishtiias.com/to-the-points/Paper2/judicial-activism-restraint-overreach"
+     "Kesavananda Bharati judgment, 1973",
+     "https://api.sci.gov.in/pdf/aorexam/leading_cases/1.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Miller, 2019",
-   "t": "The UK Supreme Court, with all 11 judges agreeing, cancelled the Prime Minister’s suspension of Parliament. It protected Parliament’s sovereignty from the executive.",
+   "k": "Contrast",
+   "h": "Courts",
+   "t": "India’s courts strike down laws (Article 13). A UK court can only declare a law incompatible with human rights, and Parliament decides (standard text).",
    "s": [
     [
-     "UK Supreme Court: Miller and Cherry, 2019",
-     "https://mta-sts.supremecourt.uk/cases/docs/uksc-2019-0192-summary.pdf"
+     "Text of Article 13",
+     "https://www.constitutionofindia.net/articles/article-13-laws-inconsistent-with-or-in-derogation-of-the-fundamental-rights/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "I.R. Coelho, 2007",
-   "t": "Nine judges held that even laws placed in the Ninth Schedule after 24 April 1973 can be reviewed.",
+   "k": "Contrast",
+   "h": "States",
+   "t": "India’s Parliament shares power by the Seventh Schedule. The UK devolves power by ordinary law, which it can take back (our reading).",
    "s": [
     [
-     "Drishti IAS: Ninth Schedule",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/ninth-schedule-of-constitution"
+     "Text of Article 246",
+     "https://www.constitutionofindia.net/articles/article-246-subject-matter-of-laws-made-by-parliament-and-by-the-legislatures-of-states/"
+    ]
+   ]
+  },
+  {
+   "k": "Compare",
+   "h": "Shared roots",
+   "t": "Both have a Cabinet answerable to the lower House, privileges and the same rule that courts do not look into House procedure (Article 122).",
+   "s": [
+    [
+     "Text of Article 122",
+     "https://www.constitutionofindia.net/articles/article-122-courts-not-to-inquire-into-proceedings-of-parliament/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "What they share",
-   "t": "In both, the Cabinet comes from Parliament and must keep the confidence of the lower House. Article 122 also stops Indian courts from questioning procedure in the House.",
+   "k": "Compare",
+   "h": "Moving closer",
+   "t": "In 2019 the UK Supreme Court ended a five-week suspension of Parliament, to protect Parliament’s own sovereignty (standard text).",
    "s": [
     [
-     "Drishti IAS: Disruption and accountability, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/parliamentary-disruptions-and-democratic-accountability"
-    ],
-    [
-     "Drishti IAS: Parliamentary privileges",
-     "https://www.drishtiias.com/to-the-points/Paper2/parliamentary-privileges-and-immunities"
+     "UK Parliament on sovereignty",
+     "https://www.parliament.uk/site-information/glossary/parliamentary-sovereignty/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Limits in India",
-   "t": "A written Constitution, division of powers with States, fundamental rights and judicial review all limit Parliament.",
+   "k": "Constituent Assembly",
+   "h": "Privileges borrowed",
+   "t": "Article 105 first tied our privileges to those of the House of Commons. One member said most here were “blissfully ignorant” of them.",
    "s": [
     [
-     "Drishti IAS: Mains 2020 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2020/gs-paper-2"
+     "Constituent Assembly, 3 June 1949",
+     "https://www.constitutionofindia.net/debates/03-jun-1949/"
     ]
    ]
   }
  ],
  "cse-mains-2023-gs2-05": [
   {
-   "k": "data",
-   "h": "Constitutional base",
-   "t": "Articles 178 and 182 create the offices of Speaker of the Assembly and Chairman of the Council. They run the House under its own rules.",
+   "k": "Order and fairness",
+   "h": "Rules in hand",
+   "t": "Articles 178 and 212: the Speaker keeps order, and courts cannot question House procedure. The casting vote is only for a tie.",
    "s": [
     [
-     "Drishti IAS: Mains 2023 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2023/gs-paper-2"
+     "Text of Article 178",
+     "https://www.constitutionofindia.net/articles/article-178-the-speaker-and-deputy-speaker-of-the-legislative-assembly/"
+    ],
+    [
+     "Text of Article 212",
+     "https://www.constitutionofindia.net/articles/article-212-courts-not-to-inquire-into-proceedings-of-the-legislature/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Keisham Meghachandra, 2020",
-   "t": "The Supreme Court set an outer limit of three months to decide defection cases, and suggested an independent tribunal to do it.",
+   "k": "Order and fairness",
+   "h": "Defection cases",
+   "t": "The Court on 31 July 2025, in a case on the Telangana Speaker: three months is the outer limit, unless there are exceptional reasons.",
    "s": [
     [
-     "Drishti IAS: Reform of the anti-defection law",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/the-need-for-reform-in-the-anti-defection-law"
+     "Padi Kaushik Reddy judgment, July 2025",
+     "https://api.sci.gov.in/supremecourt/2025/2745/2745_2025_1_1501_62743_Judgement_31-Jul-2025.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Telangana, 2025",
-   "t": "The Court gave the Speaker a final three weeks to decide pending petitions and warned of contempt. It asked Parliament to think again about the Speaker’s role.",
+   "k": "Order and fairness",
+   "h": "Page Committee",
+   "t": "Presiding Officers agreed in 1968 that the Speaker should cut party ties. This is still not followed.",
    "s": [
     [
-     "Drishti IAS: Anti-defection law, Telangana case",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/anti-defection-law-16"
+     "Practice and Procedure of Parliament, Lok Sabha Secretariat",
+     "https://sansad.in/uploads/Practice_and_Procedure_of_Parliament_7th_ed_2016_English_a1df958066.pdf?updated_at=2022-09-13T06%3A19%3A46.562Z"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Kihoto Hollohan, 1992",
-   "t": "A Speaker’s decision on defection can be reviewed by courts for bad faith or breach of procedure.",
+   "k": "How Assemblies work now",
+   "h": "Sittings",
+   "t": "24 days on average in 2025, the highest in five years. Nagaland met for eight days and Tripura for nine.",
    "s": [
     [
-     "Drishti IAS: Anti-defection law, Telangana case",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/anti-defection-law-16"
+     "PRS, Annual Review of State Laws 2025",
+     "https://prsindia.org/files/legislature/annual-review-of-state-laws/ARSL_2025.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "practice",
-   "h": "British Speaker",
-   "t": "The Speaker leaves the party and usually faces no rival party candidate at the next election, so there is little pressure to please anyone.",
+   "k": "How Assemblies work now",
+   "h": "Speed",
+   "t": "30% of Bills passed on the day they were introduced. Karnataka passed 17 in one sitting.",
    "s": [
     [
-     "PRS: Speakers must rise above party loyalties",
-     "https://prsindia.org/articles-by-prs-team/speakers-must-rise-above-party-loyalties-with-constitution-as-their-guiding-light"
+     "PRS, Annual Review of State Laws 2025",
+     "https://prsindia.org/files/legislature/annual-review-of-state-laws/ARSL_2025.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "Second ARC",
-   "t": "It asked that defection cases be decided by the Governor on the Election Commission’s advice.",
+   "k": "How Assemblies work now",
+   "h": "Scrutiny",
+   "t": "In six States with data only 5% of Bills went to a committee. Kerala alone sent 25 Bills.",
    "s": [
     [
-     "Drishti IAS: Anti-defection law, Telangana case",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/anti-defection-law-16"
+     "PRS, Annual Review of State Laws 2025",
+     "https://prsindia.org/files/legislature/annual-review-of-state-laws/ARSL_2025.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Best practice",
+   "h": "Kerala",
+   "t": "Bills go to subject committees, 25 in 2025. But 13 of the reports came back within a day, so time also matters.",
+   "s": [
+    [
+     "PRS, Annual Review of State Laws 2025",
+     "https://prsindia.org/files/legislature/annual-review-of-state-laws/ARSL_2025.pdf"
     ]
    ]
   },
   {
-   "k": "way",
-   "h": "Resign from the party",
-   "t": "Make it a rule that the Speaker leaves the party on election and is not opposed in the next poll.",
+   "k": "Best practice",
+   "h": "Conference of January 2026",
+   "t": "Presiding Officers called for at least 30 sittings a year, and a National Legislative Index to compare Houses.",
    "s": [
     [
-     "PRS: Speakers must rise above party loyalties",
-     "https://prsindia.org/articles-by-prs-team/speakers-must-rise-above-party-loyalties-with-constitution-as-their-guiding-light"
+     "PIB on the Presiding Officers’ Conference, January 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2217013&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Publish House performance",
-   "t": "Each Assembly should publish sitting days, time lost and time given to the Opposition for every session.",
+   "h": "Put 30 days in the rules",
+   "t": "Write the 30-day minimum into each House’s rules, with a yearly calendar.",
    "s": [
     [
-     "Drishti IAS: Disruption and accountability, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/parliamentary-disruptions-and-democratic-accountability"
+     "PIB on the Presiding Officers’ Conference, January 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2217013&reg=3&lang=1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Deputy from the Opposition",
+   "t": "Elect the Deputy Speaker within 60 days, from the other side of the House (our suggestion).",
+   "s": [
+    [
+     "PRS, Monsoon Session 2026",
+     "https://prsindia.org/parliamenttrack/vital-stats/functioning-of-parliament-during-monsoon-session-2026"
     ]
    ]
   }
  ],
  "cse-mains-2023-gs2-16": [
   {
-   "k": "data",
-   "h": "Structure",
-   "t": "Standing committees are formed each year and ad hoc ones for a task. The three financial ones are Public Accounts, Estimates and Public Undertakings. There are also 24 department-related committees.",
+   "k": "Structure",
+   "h": "Standing",
+   "t": "24 departmental committees (31 members each), three financial committees, and House committees on privileges, petitions, assurances and rules.",
    "s": [
     [
-     "Drishti IAS: Parliamentary committee system",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/parliamentary-committee-system"
+     "PRS paper on Parliamentary Committees",
+     "https://prsindia.org/files/parliament/discussion_papers/Parliamentary%20Committees%20Increasing%20their%20effectiveness.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Structure",
+   "h": "Ad hoc",
+   "t": "Select and Joint Committees on a Bill, or a joint committee of inquiry. They end when they report.",
+   "s": [
+    [
+     "PRS paper on Parliamentary Committees",
+     "https://prsindia.org/files/parliament/discussion_papers/Parliamentary%20Committees%20Increasing%20their%20effectiveness.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Structure",
+   "h": "Source of power",
+   "t": "Article 118 lets each House make rules, and Article 105 protects what is said in a committee.",
+   "s": [
+    [
+     "Text of Article 118",
+     "https://www.constitutionofindia.net/articles/article-118-rules-of-procedure/"
     ],
     [
-     "Drishti IAS: Department-related Standing Committees, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/reconstitution-of-department-related-parliamentary-standing-committees"
+     "Text of Article 105",
+     "https://www.constitutionofindia.net/articles/article-105-powers-privileges-etc-of-the-houses-of-parliament-and-of-the-members-and-committees-thereof/"
+    ]
+   ]
+  },
+  {
+   "k": "Financial committees and institution building",
+   "h": "Public Accounts",
+   "t": "Dates from 1921. It made about 180 recommendations a year up to 2018-19, and 80% were accepted.",
+   "s": [
+    [
+     "PRS paper on Parliamentary Committees",
+     "https://prsindia.org/files/parliament/discussion_papers/Parliamentary%20Committees%20Increasing%20their%20effectiveness.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Public Accounts Committee",
-   "t": "It has 22 members, 15 from the Lok Sabha and 7 from the Rajya Sabha. By convention since 1967 the Opposition holds the chair.",
+   "k": "Financial committees and institution building",
+   "h": "Estimates",
+   "t": "Completed 75 years in 2025. The Speaker said its advice helped reorganise the Secretariat and that 90 to 95% of it was accepted.",
    "s": [
     [
-     "Drishti IAS: Public Accounts Committee",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/public-accounts-committee-1"
+     "PIB on 75 years of the Estimates Committee",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2138925&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "How they built the institution",
-   "t": "Government must send action-taken notes on Public Accounts findings, generally in six months, and an online system tracks the pending ones.",
+   "k": "Financial committees and institution building",
+   "h": "Public Undertakings",
+   "t": "Set up in 1964 as State companies grew. 67% of its recommendations were accepted over eight years.",
    "s": [
     [
-     "Drishti IAS: Public Accounts Committee",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/public-accounts-committee-1"
+     "PRS paper on Parliamentary Committees",
+     "https://prsindia.org/files/parliament/discussion_papers/Parliamentary%20Committees%20Increasing%20their%20effectiveness.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Estimates Committee",
-   "t": "Its 30 members all come from the Lok Sabha. It suggests economy and other policies in spending.",
+   "k": "Financial committees and institution building",
+   "h": "What this built",
+   "t": "Officers know that a file may be opened before MPs. A habit of written replies and action taken reports has grown (our reading).",
    "s": [
     [
-     "Drishti IAS: Mains 2018 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-2"
+     "Practice and Procedure of Parliament, Lok Sabha Secretariat",
+     "https://sansad.in/uploads/Practice_and_Procedure_of_Parliament_7th_ed_2016_English_a1df958066.pdf?updated_at=2022-09-13T06%3A19%3A46.562Z"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Limits",
-   "t": "They look at spending after it is done, and their advice does not bind. About 80% of the Budget was passed without discussion in the 17th Lok Sabha.",
+   "k": "What is still weak",
+   "h": "Late and advisory",
+   "t": "They cannot disallow spending, and are thinly staffed without full-time experts.",
    "s": [
     [
-     "Drishti IAS: Disruption and accountability, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/parliamentary-disruptions-and-democratic-accountability"
+     "PRS paper on Parliamentary Committees",
+     "https://prsindia.org/files/parliament/discussion_papers/Parliamentary%20Committees%20Increasing%20their%20effectiveness.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "Constitution review commission",
-   "t": "It wanted committees reviewed from time to time and new ones on the economy, on constitutional changes and on law-making.",
+   "k": "What is still weak",
+   "h": "State level",
+   "t": "State PACs often report years late or do not meet (our reading).",
    "s": [
     [
-     "Drishti IAS: Parliamentary committee system",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/parliamentary-committee-system"
+     "PRS, Annual Review of State Laws 2025",
+     "https://prsindia.org/files/legislature/annual-review-of-state-laws/ARSL_2025.pdf"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Discuss key reports",
-   "t": "Debate at least a few major Public Accounts reports in the House every session.",
+   "h": "Real-time audit",
+   "t": "Link the committees to the CAG’s digital data, so that they see spending within the year (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Parliamentary committee system",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/parliamentary-committee-system"
+     "PIB on 75 years of the Estimates Committee",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2138925&reg=3&lang=2"
     ]
-   ],
-   "top": 1
+   ]
   },
   {
    "k": "way",
-   "h": "Expert staff",
-   "t": "Give each financial committee its own analysts in accounts, technology and economics.",
+   "h": "Publish the score",
+   "t": "List every recommendation, reply and pending action on one website (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Parliamentary committee system",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/parliamentary-committee-system"
+     "PRS paper on Parliamentary Committees",
+     "https://prsindia.org/files/parliament/discussion_papers/Parliamentary%20Committees%20Increasing%20their%20effectiveness.pdf"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2023-gs2-01": [

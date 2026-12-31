@@ -873,177 +873,212 @@
  ],
  "cse-mains-2017-gs2-05": [
   {
-   "k": "data",
-   "h": "Make-up",
-   "t": "It dates from 1921. It has 22 members, 15 from the Lok Sabha and 7 from the Rajya Sabha, and since 1967 the chair is from the Opposition.",
+   "k": "What it is",
+   "h": "Composition",
+   "t": "22 members: 15 from Lok Sabha and seven from Rajya Sabha. No Minister can be a member. By custom the chair has been from the Opposition since 1967 (standard text for the custom).",
    "s": [
     [
-     "Drishti IAS: Public Accounts Committee",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/public-accounts-committee-1"
+     "PRS paper on Parliamentary Committees",
+     "https://prsindia.org/files/parliament/discussion_papers/Parliamentary%20Committees%20Increasing%20their%20effectiveness.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "What it is",
    "h": "What it checks",
-   "t": "It studies the appropriation and finance accounts and CAG reports, to see if money was spent legally, for the right purpose and with care.",
+   "t": "It works on CAG reports. Its inquiry goes “beyond the formality of expenditure to its wisdom, faithfulness and economy”.",
    "s": [
     [
-     "Drishti IAS: Public Accounts Committee",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/public-accounts-committee-1"
-    ],
-    [
-     "Drishti IAS: Mains 2017 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2017/gs-paper-2"
+     "Practice and Procedure of Parliament, Lok Sabha Secretariat",
+     "https://sansad.in/uploads/Practice_and_Procedure_of_Parliament_7th_ed_2016_English_a1df958066.pdf?updated_at=2022-09-13T06%3A19%3A46.562Z"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Makes government reply",
-   "t": "Ministries must send action-taken notes, generally in six months. An online system tracks delays.",
+   "k": "Proof of effect",
+   "h": "Advice accepted",
+   "t": "Over eight years to 2018-19 it made about 180 recommendations a year, and the government accepted 80%.",
    "s": [
     [
-     "Drishti IAS: Public Accounts Committee",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/public-accounts-committee-1"
+     "PRS paper on Parliamentary Committees",
+     "https://prsindia.org/files/parliament/discussion_papers/Parliamentary%20Committees%20Increasing%20their%20effectiveness.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Big cases",
-   "t": "It relies on audits such as the 2G report, which put the presumed loss at Rs 1.76 lakh crore.",
+   "k": "Proof of effect",
+   "h": "It can name negligence",
+   "t": "Where loss is due to proven negligence, the Ministry must explain what disciplinary action it took.",
    "s": [
     [
-     "Drishti IAS: Comptroller and Auditor General",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/comptroller-and-auditor-general-of-india-1"
-    ],
-    [
-     "Drishti IAS: Public Accounts Committee",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/public-accounts-committee-1"
+     "Practice and Procedure of Parliament, Lok Sabha Secretariat",
+     "https://sansad.in/uploads/Practice_and_Procedure_of_Parliament_7th_ed_2016_English_a1df958066.pdf?updated_at=2022-09-13T06%3A19%3A46.562Z"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Limits",
-   "t": "It works after the money is spent, cannot question policy, and its findings do not bind. Union audit reports tabled fell from 53 in 2015 to 18 in 2023.",
+   "k": "Limits",
+   "h": "After the money is spent",
+   "t": "It looks back, often after years. It cannot stop a payment or punish an officer (our reading).",
    "s": [
     [
-     "Drishti IAS: Comptroller and Auditor General",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/comptroller-and-auditor-general-of-india-1"
+     "Practice and Procedure of Parliament, Lok Sabha Secretariat",
+     "https://sansad.in/uploads/Practice_and_Procedure_of_Parliament_7th_ed_2016_English_a1df958066.pdf?updated_at=2022-09-13T06%3A19%3A46.562Z"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Limits",
+   "h": "No view on policy",
+   "t": "“As a rule, it expresses no opinion on points of general policy”, though it can point out waste.",
+   "s": [
+    [
+     "Practice and Procedure of Parliament, Lok Sabha Secretariat",
+     "https://sansad.in/uploads/Practice_and_Procedure_of_Parliament_7th_ed_2016_English_a1df958066.pdf?updated_at=2022-09-13T06%3A19%3A46.562Z"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Limits",
+   "h": "Its reports are rarely debated",
+   "t": "They are laid in the House, but seldom discussed on the floor (our reading).",
+   "s": [
+    [
+     "PRS paper on Parliamentary Committees",
+     "https://prsindia.org/files/parliament/discussion_papers/Parliamentary%20Committees%20Increasing%20their%20effectiveness.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "One day a session",
+   "t": "Fix a day in each session to debate a PAC report with the Minister replying (our suggestion).",
+   "s": [
+    [
+     "PRS paper on Parliamentary Committees",
+     "https://prsindia.org/files/parliament/discussion_papers/Parliamentary%20Committees%20Increasing%20their%20effectiveness.pdf"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Check large schemes early",
-   "t": "Take up big schemes while they are running, and not years after the accounts close.",
+   "h": "Own experts",
+   "t": "Give the Committee its own accountants and data staff, as PRS finds committees are thinly staffed.",
    "s": [
     [
-     "Drishti IAS: Public Accounts Committee",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/public-accounts-committee-1"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "way",
-   "h": "Open hearings",
-   "t": "Webcast hearings that do not touch security, as the UK’s Public Accounts Committee does.",
-   "s": [
-    [
-     "Drishti IAS: Public Accounts Committee",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/public-accounts-committee-1"
+     "PRS paper on Parliamentary Committees",
+     "https://prsindia.org/files/parliament/discussion_papers/Parliamentary%20Committees%20Increasing%20their%20effectiveness.pdf"
     ]
    ]
   }
  ],
  "cse-mains-2017-gs2-13": [
   {
-   "k": "data",
-   "h": "When it is held",
-   "t": "Under Article 108: one House rejects the other’s bill, the two finally disagree on changes, or more than six months pass without the bill being passed.",
+   "k": "When it happens",
+   "h": "Three triggers in Article 108",
+   "t": "The other House rejects the Bill, or the two finally disagree on amendments, or more than six months pass without action.",
    "s": [
     [
-     "Drishti IAS: Joint sitting of Parliament",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/joint-sitting-of-parliament-and-leader-of-house"
+     "Text of Article 108",
+     "https://www.constitutionofindia.net/articles/article-108-joint-sitting-of-both-houses-in-certain-cases/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "When it happens",
+   "h": "Only three so far",
+   "t": "Dowry Prohibition Bill (6 and 9 May 1961), Banking Service Commission (Repeal) Bill (16 May 1978) and the Prevention of Terrorism Bill (26 March 2002).",
+   "s": [
+    [
+     "PIB on 67 years of the Rajya Sabha",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=194525&reg=48&lang=2"
     ],
     [
-     "Drishti IAS: Mains 2017 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2017/gs-paper-2"
+     "Practice and Procedure of Parliament, Lok Sabha Secretariat",
+     "https://sansad.in/uploads/Practice_and_Procedure_of_Parliament_7th_ed_2016_English_a1df958066.pdf?updated_at=2022-09-13T06%3A19%3A46.562Z"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "When it cannot be held",
-   "t": "Not for a Money Bill, where the Rajya Sabha can only advise within 14 days. Not for a constitutional amendment, where each House must pass it separately.",
+   "k": "When it happens",
+   "h": "Who presides",
+   "t": "The Speaker. In 2002 the Deputy Speaker presided, since the Speaker’s post was vacant.",
    "s": [
     [
-     "Drishti IAS: Joint sitting of Parliament",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/joint-sitting-of-parliament-and-leader-of-house"
-    ],
-    [
-     "Drishti IAS: Mains 2017 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2017/gs-paper-2"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Used only three times",
-   "t": "Dowry Prohibition Bill (1961), Banking Service Commission (Repeal) Bill (1978) and the anti-terror bill, POTA (2002).",
-   "s": [
-    [
-     "Drishti IAS: Rajya Sabha and delimitation, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/delimitation-and-rajya-sabhas-federal-relevance"
-    ],
-    [
-     "Drishti IAS: Joint sitting of Parliament",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/joint-sitting-of-parliament-and-leader-of-house"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Why the Lok Sabha wins",
-   "t": "The vote is by simple majority of those present. Its larger number gives the Rajya Sabha only about 31% of the votes.",
-   "s": [
-    [
-     "Drishti IAS: Rajya Sabha and delimitation, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/delimitation-and-rajya-sabhas-federal-relevance"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Change on the way",
-   "t": "If the Lok Sabha goes up to 850 seats as proposed in 2026, that share would drop to about 23%.",
-   "s": [
-    [
-     "Drishti IAS: Rajya Sabha and delimitation, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/delimitation-and-rajya-sabhas-federal-relevance"
+     "Practice and Procedure of Parliament, Lok Sabha Secretariat",
+     "https://sansad.in/uploads/Practice_and_Procedure_of_Parliament_7th_ed_2016_English_a1df958066.pdf?updated_at=2022-09-13T06%3A19%3A46.562Z"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "The other joint meeting",
-   "t": "The President’s address under Article 87 is also to both Houses together, but it is not for passing any bill.",
+   "k": "When it cannot, and why",
+   "h": "Money Bill",
+   "t": "Rajya Sabha can only suggest changes within 14 days. There can be no deadlock to resolve.",
    "s": [
     [
-     "Drishti IAS: Joint sitting of Parliament",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/joint-sitting-of-parliament-and-leader-of-house"
+     "Text of Article 109",
+     "https://www.constitutionofindia.net/articles/article-109-special-procedure-in-respect-of-money-bills/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "When it cannot, and why",
+   "h": "Constitution Amendment Bill",
+   "t": "Article 368 needs each House to pass it by a special majority on its own. If they differ, the Bill falls.",
+   "s": [
+    [
+     "Text of Article 368",
+     "https://www.constitutionofindia.net/articles/article-368-power-of-parliament-to-amend-the-constitution-and-procedure-therefor/"
+    ],
+    [
+     "Rajya Sabha Secretariat, Evolution, Powers and Position",
+     "https://sansad.in/uploads/rsaw_arch_1_d05daf7556.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "When it cannot, and why",
+   "h": "Lapsed Bill",
+   "t": "If Lok Sabha is dissolved the Bill lapses, and no joint sitting can be called. If the President had already notified it, it can still be held.",
+   "s": [
+    [
+     "Text of Article 108",
+     "https://www.constitutionofindia.net/articles/article-108-joint-sitting-of-both-houses-in-certain-cases/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why it matters now",
+   "h": "A larger Lok Sabha",
+   "t": "PRS notes that with 824 Lok Sabha seats, a government with 55% there could override a two-thirds majority in Rajya Sabha.",
+   "s": [
+    [
+     "PRS on the November 2026 delimitation Bills",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2026/Issues_for_Consideration_Delimitation_Bills_Nov_2026.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why it matters now",
+   "h": "Case of failure",
+   "t": "In 1970 the Bill to end privy purses fell short in Rajya Sabha, and no joint sitting was open to the government.",
+   "s": [
+    [
+     "Rajya Sabha Secretariat, Evolution, Powers and Position",
+     "https://sansad.in/uploads/rsaw_arch_1_d05daf7556.pdf"
     ]
    ]
   }

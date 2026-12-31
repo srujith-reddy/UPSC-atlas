@@ -381,161 +381,200 @@
  ],
  "cse-mains-2011-gs1-01b": [
   {
-   "k": "judgement",
-   "h": "Epuru Sudhakar, 2006",
-   "t": "The Court held that clemency can be reviewed if given without application of mind, in bad faith, or on irrelevant grounds such as caste or politics.",
+   "k": "Articles to cite",
+   "h": "Five kinds of relief",
+   "t": "Article 72: pardon, reprieve, respite, remission and commutation. It covers Union laws, court-martial and every death sentence.",
    "s": [
     [
-     "Drishti IAS: Commutation of death sentence",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/commutation-of-death-sentence"
+     "Text of Article 72",
+     "https://www.constitutionofindia.net/articles/article-72-power-of-president-to-grant-pardons-etc-and-to-suspend-remit-or-commute-sentences-in-certain-cases/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Kehar Singh, 1989",
-   "t": "The President can look again at the evidence and come to a different view on mercy, without changing the court’s verdict.",
+   "k": "Articles to cite",
+   "h": "Not a judge’s act",
+   "t": "The President does not sit in appeal over the court. The conviction stays on record unless a full pardon is given (standard text).",
    "s": [
     [
-     "Drishti IAS: Mercy petition",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/mercy-petition-3"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "judgement",
-   "h": "Maru Ram, 1980",
-   "t": "The power is used on the advice of ministers and is not a private favour of the President.",
-   "s": [
-    [
-     "Drishti IAS: Commutation of death sentence",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/commutation-of-death-sentence"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "judgement",
-   "h": "Shatrughan Chauhan, 2014",
-   "t": "Seeking mercy is a constitutional right of the convict. Long delay can turn a death sentence into life imprisonment.",
-   "s": [
-    [
-     "Drishti IAS: Mercy petition",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/mercy-petition-3"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Bilkis Bano, 2024",
-   "t": "The Supreme Court cancelled the release of 11 convicts, since Gujarat had no authority to grant it and facts were hidden. The remission was under the criminal code, but the test of public interest is the same.",
-   "s": [
-    [
-     "Drishti IAS: Bilkis Bano case and remission",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/bilkis-bano-case-and-remission"
+     "Text of Article 72",
+     "https://www.constitutionofindia.net/articles/article-72-power-of-president-to-grant-pardons-etc-and-to-suspend-remit-or-commute-sentences-in-certain-cases/"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Scope",
-   "t": "Article 72 covers court martial, offences under Union law and all death sentences. This is wider than the Governor’s power under Article 161.",
+   "k": "What the Supreme Court said",
+   "h": "Your best line",
+   "t": "B.P. Singhal, 2010: “It is not a matter of privilege but a matter of performance of official duty.” It is a “constitutional responsibility” and not an act of grace as in England.",
    "s": [
     [
-     "Drishti IAS: Commutation of death sentence",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/commutation-of-death-sentence"
+     "B.P. Singhal judgment, 2010",
+     "https://api.sci.gov.in/jonew/judis/36321.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "way",
-   "h": "Written grounds",
-   "t": "Record short reasons for every decision, so that equal cases are treated alike.",
+   "k": "What the Supreme Court said",
+   "h": "Principle: ministers advise",
+   "t": "Maru Ram, 1980: the President acts on the advice of the Council of Ministers and not by personal choice.",
    "s": [
     [
-     "Drishti IAS: Commutation of death sentence",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/commutation-of-death-sentence"
+     "B.P. Singhal judgment, 2010",
+     "https://api.sci.gov.in/jonew/judis/36321.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "What the Supreme Court said",
+   "h": "Principle: no bias",
+   "t": "The court can step in if the decision is “arbitrary, discriminatory or mala fide”.",
+   "s": [
+    [
+     "B.P. Singhal judgment, 2010",
+     "https://api.sci.gov.in/jonew/judis/36321.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "What the Supreme Court said",
+   "h": "Principle: relevant facts",
+   "t": "Epuru Sudhakar, 2006, set aside a remission given in Andhra Pradesh on political grounds (standard text).",
+   "s": [
+    [
+     "B.P. Singhal judgment, 2010",
+     "https://api.sci.gov.in/jonew/judis/36321.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "What the Supreme Court said",
+   "h": "Principle: reasonable time",
+   "t": "Delay breaks Article 21. Death sentences were commuted in February 2014 after a wait of over 11 years.",
+   "s": [
+    [
+     "Sriharan judgment, February 2014",
+     "https://api.sci.gov.in/jonew/judis/41228.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Public considerations",
+   "h": "What is weighed",
+   "t": "The Home Ministry looks at age, mental condition, doubt in evidence, family burden and delay (standard text).",
+   "s": [
+    [
+     "Supreme Court directions on mercy petitions, December 2024",
+     "https://api.sci.gov.in/supremecourt/2020/8705/8705_2020_5_1501_57850_Order_09-Dec-2024.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Reasons on file",
+   "t": "Record short reasons for each decision, so that a court can check fairness without judging mercy itself (our suggestion).",
+   "s": [
+    [
+     "Supreme Court directions on mercy petitions, December 2024",
+     "https://api.sci.gov.in/supremecourt/2020/8705/8705_2020_5_1501_57850_Order_09-Dec-2024.pdf"
     ]
    ]
   }
  ],
  "cse-mains-2011-gs1-04d": [
   {
-   "k": "data",
-   "h": "Purpose",
-   "t": "The standing committees check ministries: budgets, bills and annual reports. The forums only let members discuss an issue with ministers and experts.",
+   "k": "The two bodies",
+   "h": "Where the power comes from",
+   "t": "Committees rest on the Constitution, House rules or a motion. Forums have no “statutory sanction” and are an “informal mechanism”.",
    "s": [
     [
-     "Drishti IAS: Department-related Standing Committees, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/reconstitution-of-department-related-parliamentary-standing-committees"
-    ],
-    [
-     "BYJU’S: Parliamentary forums",
-     "https://byjus.com/free-ias-prep/parliamentary-forums"
+     "Practice and Procedure of Parliament, Lok Sabha Secretariat",
+     "https://sansad.in/uploads/Practice_and_Procedure_of_Parliament_7th_ed_2016_English_a1df958066.pdf?updated_at=2022-09-13T06%3A19%3A46.562Z"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Start and number",
-   "t": "The committees began in 1993 and are now 24. The forums began in 2005 with water, and rose to eight by 2013.",
+   "k": "The two bodies",
+   "h": "Who sits",
+   "t": "A standing committee has 31 members, 21 from Lok Sabha and 10 from Rajya Sabha, with no Minister. Ministers take part in Forums.",
    "s": [
     [
-     "Drishti IAS: Department-related Standing Committees, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/reconstitution-of-department-related-parliamentary-standing-committees"
+     "PRS paper on Parliamentary Committees",
+     "https://prsindia.org/files/parliament/discussion_papers/Parliamentary%20Committees%20Increasing%20their%20effectiveness.pdf"
     ],
     [
-     "BYJU’S: Parliamentary forums",
-     "https://byjus.com/free-ias-prep/parliamentary-forums"
+     "Practice and Procedure of Parliament, Lok Sabha Secretariat",
+     "https://sansad.in/uploads/Practice_and_Procedure_of_Parliament_7th_ed_2016_English_a1df958066.pdf?updated_at=2022-09-13T06%3A19%3A46.562Z"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Members and heads",
-   "t": "A committee has 31 members and its own chairperson, and no minister. A forum has up to 31 members, with the Speaker as president and ministers as vice-presidents.",
+   "k": "The two bodies",
+   "h": "What they do",
+   "t": "Committees examine demands for grants, Bills and policy, and give reports. Forums only brief members so that debates improve.",
    "s": [
     [
-     "Drishti IAS: Department-related Standing Committees, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/reconstitution-of-department-related-parliamentary-standing-committees"
+     "PRS paper on Parliamentary Committees",
+     "https://prsindia.org/files/parliament/discussion_papers/Parliamentary%20Committees%20Increasing%20their%20effectiveness.pdf"
     ],
     [
-     "BYJU’S: Parliamentary forums",
-     "https://byjus.com/free-ias-prep/parliamentary-forums"
+     "Practice and Procedure of Parliament, Lok Sabha Secretariat",
+     "https://sansad.in/uploads/Practice_and_Procedure_of_Parliament_7th_ed_2016_English_a1df958066.pdf?updated_at=2022-09-13T06%3A19%3A46.562Z"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Result of the work",
-   "t": "Committees give reports to Parliament. Forums give no report and must not step into the committees’ area.",
+   "k": "The two bodies",
+   "h": "Teeth",
+   "t": "Committees can call for persons and papers, and they follow up with action taken reports. Forums cannot.",
    "s": [
     [
-     "Drishti IAS: Department-related Standing Committees, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/reconstitution-of-department-related-parliamentary-standing-committees"
-    ],
-    [
-     "BYJU’S: Parliamentary forums",
-     "https://byjus.com/free-ias-prep/parliamentary-forums"
+     "Practice and Procedure of Parliament, Lok Sabha Secretariat",
+     "https://sansad.in/uploads/Practice_and_Procedure_of_Parliament_7th_ed_2016_English_a1df958066.pdf?updated_at=2022-09-13T06%3A19%3A46.562Z"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Examples of forums",
-   "t": "Water, youth, children, population and public health, climate change, and disaster management.",
+   "k": "Facts to use",
+   "h": "Committees",
+   "t": "Set up in 1993, and now 24 in number.",
    "s": [
     [
-     "BYJU’S: Parliamentary forums",
-     "https://byjus.com/free-ias-prep/parliamentary-forums"
+     "PRS paper on Parliamentary Committees",
+     "https://prsindia.org/files/parliament/discussion_papers/Parliamentary%20Committees%20Increasing%20their%20effectiveness.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Facts to use",
+   "h": "Forums",
+   "t": "The first, on Water Conservation, was set up on 12 August 2005. Eight existed by 2013, on children, youth, climate, disasters and others.",
+   "s": [
+    [
+     "Practice and Procedure of Parliament, Lok Sabha Secretariat",
+     "https://sansad.in/uploads/Practice_and_Procedure_of_Parliament_7th_ed_2016_English_a1df958066.pdf?updated_at=2022-09-13T06%3A19%3A46.562Z"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Facts to use",
+   "h": "How they relate",
+   "t": "A Forum was not to interfere with the standing committee of that Ministry (standard text).",
+   "s": [
+    [
+     "Practice and Procedure of Parliament, Lok Sabha Secretariat",
+     "https://sansad.in/uploads/Practice_and_Procedure_of_Parliament_7th_ed_2016_English_a1df958066.pdf?updated_at=2022-09-13T06%3A19%3A46.562Z"
     ]
    ]
   }

@@ -1728,279 +1728,370 @@
  ],
  "cse-mains-2021-gs2-04": [
   {
-   "k": "data",
-   "h": "Question Hour",
-   "t": "It worked for 60% of its time in the 17th Lok Sabha. In the Monsoon Session of 2026 it ran for only nine minutes in all, with two oral answers.",
-   "s": [
-    [
-     "Drishti IAS: Disruption and accountability, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/parliamentary-disruptions-and-democratic-accountability"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Budget control",
-   "t": "On average about 80% of the Budget was passed without discussion between 2019 and 2023.",
-   "s": [
-    [
-     "Drishti IAS: Disruption and accountability, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/parliamentary-disruptions-and-democratic-accountability"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
+   "k": "Tools that work",
    "h": "Committees",
-   "t": "Only about a quarter of bills went to committees in the 16th Lok Sabha, against 71% in the 15th.",
+   "t": "80% of the PAC’s recommendations were accepted in the eight years to 2018-19.",
    "s": [
     [
-     "Drishti IAS: Parliamentary committee system",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/parliamentary-committee-system"
+     "PRS paper on Parliamentary Committees",
+     "https://prsindia.org/files/parliament/discussion_papers/Parliamentary%20Committees%20Increasing%20their%20effectiveness.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Where it works",
-   "t": "The Public Accounts Committee, led by the Opposition since 1967, follows up CAG reports through action-taken notes.",
+   "k": "Tools that work",
+   "h": "The final power",
+   "t": "Article 75(3): the Council of Ministers is collectively responsible to the Lok Sabha. Governments lost confidence votes in 1990, 1997 and 1999 (standard text for the years).",
    "s": [
     [
-     "Drishti IAS: Public Accounts Committee",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/public-accounts-committee-1"
+     "Text of Article 75",
+     "https://www.constitutionofindia.net/articles/article-75-other-provisions-as-to-ministers/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Members kept out",
-   "t": "146 members were suspended in the Winter Session of 2023, when the three criminal law bills were passed.",
+   "k": "Where it falls short",
+   "h": "Question Hour",
+   "t": "In the 2026 Monsoon Session it ran for nine minutes in Lok Sabha over the July-August part, and two questions got oral answers.",
    "s": [
     [
-     "Drishti IAS: Disruption and accountability, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/parliamentary-disruptions-and-democratic-accountability"
+     "PRS, Monsoon Session 2026",
+     "https://prsindia.org/parliamenttrack/vital-stats/functioning-of-parliament-during-monsoon-session-2026"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Where it falls short",
+   "h": "Promises not kept",
+   "t": "By August 2016 only 40% of the assurances given by Ministers in the 16th Lok Sabha had been carried out.",
+   "s": [
+    [
+     "PRS paper, Parliament and the Executive",
+     "https://prsindia.org/files/parliament/discussion_papers/Parliament%20and%20the%20Executive_0.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Where it falls short",
+   "h": "Money without debate",
+   "t": "In most years less than 10% of the total budget is discussed in the House.",
+   "s": [
+    [
+     "PRS paper, Parliament and the Executive",
+     "https://prsindia.org/files/parliament/discussion_papers/Parliament%20and%20the%20Executive_0.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Where it falls short",
+   "h": "Bills",
+   "t": "Only 22% of Bills have gone to a committee in this Lok Sabha so far.",
+   "s": [
+    [
+     "PRS, Monsoon Session 2026",
+     "https://prsindia.org/parliamenttrack/vital-stats/functioning-of-parliament-during-monsoon-session-2026"
+    ]
+   ]
+  },
+  {
+   "k": "Why",
+   "h": "Majority plus whip",
+   "t": "Ministers control the House that should check them, since members cannot vote against the party.",
+   "s": [
+    [
+     "PRS paper on the anti-defection law",
+     "https://prsindia.org/files/parliament/discussion_papers/The_Anti-Defection_Law.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "A day for the Opposition",
+   "t": "Let the Opposition set the agenda on fixed days, as in the UK (our suggestion).",
+   "s": [
+    [
+     "PRS paper, Parliament and the Executive",
+     "https://prsindia.org/files/parliament/discussion_papers/Parliament%20and%20the%20Executive_0.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Question Hour protected",
+   "t": "Hold it even on days of disruption by moving it to the evening (our suggestion).",
+   "s": [
+    [
+     "PRS, Monsoon Session 2026",
+     "https://prsindia.org/parliamenttrack/vital-stats/functioning-of-parliament-during-monsoon-session-2026"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Minimum sittings",
-   "t": "Fix a yearly calendar of about 120 days for the Lok Sabha and 100 for the Rajya Sabha.",
+   "h": "Prime Minister’s Questions",
+   "t": "Fix a weekly half hour for questions to the Prime Minister (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Disruption and accountability, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/parliamentary-disruptions-and-democratic-accountability"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "way",
-   "h": "Bills to committees by default",
-   "t": "Send every bill to a committee unless the House votes otherwise and records the reason.",
-   "s": [
-    [
-     "Drishti IAS: Parliamentary committee system",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/parliamentary-committee-system"
+     "PRS paper, Parliament and the Executive",
+     "https://prsindia.org/files/parliament/discussion_papers/Parliament%20and%20the%20Executive_0.pdf"
     ]
    ]
   }
  ],
  "cse-mains-2021-gs2-14": [
   {
-   "k": "data",
-   "h": "Provisions",
-   "t": "Under Article 169 the Assembly passes a resolution by special majority and Parliament makes the law by simple majority. Article 171 limits the size to one-third of the Assembly, with at least 40 members.",
+   "k": "Articles to cite",
+   "h": "How one is made or ended",
+   "t": "Article 169: the Assembly passes a resolution by a special majority, and Parliament then makes a law by simple majority. Article 368 does not apply.",
    "s": [
     [
-     "Drishti IAS: Legislative Councils",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/legislative-council-vidhan-parishad-role-and-relevance"
+     "Text of Article 169",
+     "https://www.constitutionofindia.net/articles/article-169-abolition-or-creation-of-legislative-councils-in-states/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Where they exist",
-   "t": "Six States have one: Andhra Pradesh, Telangana, Uttar Pradesh, Bihar, Maharashtra and Karnataka. The one in Jammu and Kashmir ended in 2019.",
+   "k": "Articles to cite",
+   "h": "Who sits",
+   "t": "Article 171: at most one-third of the Assembly and at least 40. One-third come from MLAs, one-third from local bodies, and one-twelfth each from teachers and graduates.",
    "s": [
     [
-     "Drishti IAS: Legislative Councils",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/legislative-council-vidhan-parishad-role-and-relevance"
+     "Text of Article 171",
+     "https://www.constitutionofindia.net/articles/article-171-composition-of-the-legislative-councils/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Limited power",
-   "t": "A Council can hold up an ordinary bill for four months at most and a Money Bill for 14 days. There is no joint sitting.",
+   "k": "Constituent Assembly",
+   "h": "A sharp critic",
+   "t": "6 January 1949: K.T. Shah said second chambers cost the public money and “only aid party bosses to distribute more patronage”.",
    "s": [
     [
-     "Drishti IAS: Legislative Councils",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/legislative-council-vidhan-parishad-role-and-relevance"
+     "Constituent Assembly, 6 January 1949",
+     "https://www.constitutionofindia.net/debates/06-jan-1949/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Andhra Pradesh, 2020",
-   "t": "The Assembly voted to end the Council after it sent the three capitals bill to a select committee. Parliament never passed the law, and the Council goes on.",
+   "k": "Working",
+   "h": "Sittings",
+   "t": "In 2025 Councils met for 26 days on average, the same as or less than the Assemblies: 38 in Maharashtra and only 11 in Telangana.",
    "s": [
     [
-     "Drishti IAS: West Bengal and the Council question",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/legislative-council-3"
+     "PRS, Annual Review of State Laws 2025",
+     "https://prsindia.org/files/legislature/annual-review-of-state-laws/ARSL_2025.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Working",
+   "h": "A weak power",
+   "t": "A Council can delay an ordinary Bill by about four months in all, and a Money Bill by 14 days (standard text).",
+   "s": [
+    [
+     "Text of Article 197",
+     "https://www.constitutionofindia.net/articles/article-197-restriction-on-powers-of-legislative-council-as-to-bills-other-than-money-bills/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Current status",
+   "h": "Six States",
+   "t": "Bihar, Uttar Pradesh, Maharashtra, Karnataka, Andhra Pradesh and Telangana. Jammu and Kashmir lost its Council in 2019.",
+   "s": [
+    [
+     "PRS, Annual Review of State Laws 2025",
+     "https://prsindia.org/files/legislature/annual-review-of-state-laws/ARSL_2025.pdf"
     ],
     [
-     "Drishti IAS: Andhra Pradesh to scrap its Council",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/andhra-pradesh-to-scrap-legislative-council"
+     "PRS article on State second chambers",
+     "https://prsindia.org/articles-by-prs-team/a-rajya-sabha-for-every-state"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
+   "k": "Current status",
+   "h": "Moves with the party",
+   "t": "Andhra Pradesh ended its Council in 1985, brought it back in 2007, and voted to end it in 2020 before withdrawing that (standard text).",
+   "s": [
+    [
+     "PRS article on Legislative Councils, 2021",
+     "https://prsindia.org/articles-by-prs-team/bengal-wants-upper-house-back-how-states-have-councils"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Current status",
    "h": "West Bengal",
-   "t": "Its Council ended in 1969. The Assembly resolved in 2021 to bring it back, but this too needs Parliament.",
+   "t": "The House abolished in 1969 had sided against the elected government. The State approved a new Council in May 2021, but Parliament has not acted.",
    "s": [
     [
-     "Drishti IAS: West Bengal and the Council question",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/legislative-council-3"
+     "PRS article on Legislative Councils, 2021",
+     "https://prsindia.org/articles-by-prs-team/bengal-wants-upper-house-back-how-states-have-councils"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Who sits there",
-   "t": "One-twelfth of the seats are elected by graduates and one-twelfth by teachers, a design from a time when few people were educated.",
+   "k": "Committee recommendation",
+   "h": "Standing Committee, 2013",
+   "t": "While clearing the Rajasthan Bill it asked for a national policy, so that a new government cannot abolish a Council at will.",
    "s": [
     [
-     "Drishti IAS: Legislative Councils",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/legislative-council-vidhan-parishad-role-and-relevance"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "A national policy",
-   "t": "Set one policy on Councils, as a parliamentary committee advised, so that they do not come and go with each government.",
-   "s": [
-    [
-     "Drishti IAS: Andhra Pradesh to scrap its Council",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/andhra-pradesh-to-scrap-legislative-council"
+     "Standing Committee report on the Rajasthan Council Bill, 2013",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2013/SCR-_Rajasthan_Legislative_Council_bill.pdf"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Seats for local bodies",
-   "t": "Replace the graduates’ seats with more members from panchayats and municipalities.",
+   "h": "Make seats serve local bodies",
+   "t": "Raise the share of panchayat and city members, so that the Council speaks for the third tier (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Legislative Councils",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/legislative-council-vidhan-parishad-role-and-relevance"
+     "Standing Committee report on the Rajasthan Council Bill, 2013",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2013/SCR-_Rajasthan_Legislative_Council_bill.pdf"
     ]
    ]
   }
  ],
  "cse-mains-2021-gs2-15": [
   {
-   "k": "data",
-   "h": "Reach",
-   "t": "There are 24 committees of 31 members each, 21 from the Lok Sabha and 10 from the Rajya Sabha. They study budgets, bills, annual reports and long-term policy papers.",
+   "k": "Where they do keep it alert",
+   "h": "Every Ministry is covered",
+   "t": "24 committees of 31 members each read the demands for grants, Bills and policies of all Ministries.",
    "s": [
     [
-     "Drishti IAS: Department-related Standing Committees, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/reconstitution-of-department-related-parliamentary-standing-committees"
+     "PRS paper on Parliamentary Committees",
+     "https://prsindia.org/files/parliament/discussion_papers/Parliamentary%20Committees%20Increasing%20their%20effectiveness.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Bills that skip them",
-   "t": "The share of bills sent to them fell from 60% in the 14th and 71% in the 15th Lok Sabha to about 27% in the 16th.",
+   "k": "Where they do keep it alert",
+   "h": "Example: COVID-19",
+   "t": "The Health Committee found the Epidemic Diseases Act, 1897 and the Disaster Management Act, 2005 not fully fit for a pandemic, and asked for a review.",
    "s": [
     [
-     "Drishti IAS: Parliamentary committee system",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/parliamentary-committee-system"
+     "PRS on the Committee’s COVID report",
+     "https://prsindia.org/policy/report-summaries/management-of-covid-19-pandemic-and-related-issues"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Big laws not examined",
-   "t": "The Jammu and Kashmir reorganisation of 2019 and the farm laws of 2020 did not go to any committee.",
+   "k": "Where they do keep it alert",
+   "h": "Example: Motor Vehicles Bill, 2016",
+   "t": "It went to the standing committee and then to a Rajya Sabha select committee before it became law.",
    "s": [
     [
-     "Drishti IAS: Parliamentary committee system",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/parliamentary-committee-system"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Built-in limits",
-   "t": "They sit for one year, cannot look at day-to-day administration, and their advice does not bind the government.",
-   "s": [
-    [
-     "Drishti IAS: Department-related Standing Committees, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/reconstitution-of-department-related-parliamentary-standing-committees"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Proof of value",
-   "t": "The finance committee’s 2022-23 report on big digital firms led to a government committee and a draft Digital Competition Bill.",
-   "s": [
-    [
-     "Drishti IAS: Policing digital giants",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/challenges-in-policing-digital-giants"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "committee",
-   "h": "Constitution review commission",
-   "t": "It asked that committees be reviewed from time to time, and that new ones on law-making and on constitutional changes be set up.",
-   "s": [
-    [
-     "Drishti IAS: Parliamentary committee system",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/parliamentary-committee-system"
+     "PRS paper on Parliamentary Committees",
+     "https://prsindia.org/files/parliament/discussion_papers/Parliamentary%20Committees%20Increasing%20their%20effectiveness.pdf"
     ]
    ]
   },
   {
-   "k": "way",
-   "h": "Longer term",
-   "t": "Give members a term of two years or more, so that they gain knowledge of the ministry.",
+   "k": "Where they do not",
+   "h": "Fewer Bills",
+   "t": "Bills sent to committees: 71% in the 15th Lok Sabha, 27% in the 16th, 16% in the 17th and 22% so far in the 18th.",
    "s": [
     [
-     "Drishti IAS: Parliamentary reforms in India",
-     "https://www.drishtiias.com/to-the-points/Paper2/parliamentary-reforms-in-india"
+     "PRS paper on Parliamentary Committees",
+     "https://prsindia.org/files/parliament/discussion_papers/Parliamentary%20Committees%20Increasing%20their%20effectiveness.pdf"
+    ],
+    [
+     "PRS, Monsoon Session 2026",
+     "https://prsindia.org/parliamenttrack/vital-stats/functioning-of-parliament-during-monsoon-session-2026"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Where they do not",
+   "h": "Half the members absent",
+   "t": "Attendance is about 50%, and members change every year.",
+   "s": [
+    [
+     "PRS paper on Parliamentary Committees",
+     "https://prsindia.org/files/parliament/discussion_papers/Parliamentary%20Committees%20Increasing%20their%20effectiveness.pdf"
+    ],
+    [
+     "PIB on the 15-point reform charter, 2019",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=194065&reg=3&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Where they do not",
+   "h": "Advice only",
+   "t": "Reports do not bind, and are rarely debated in the House. The Minister need not appear in person (standard text).",
+   "s": [
+    [
+     "PRS paper on Parliamentary Committees",
+     "https://prsindia.org/files/parliament/discussion_papers/Parliamentary%20Committees%20Increasing%20their%20effectiveness.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Where they do not",
+   "h": "Party lines are entering",
+   "t": "Dissent notes and walkouts have grown on sensitive subjects (our reading).",
+   "s": [
+    [
+     "PRS paper on Parliamentary Committees",
+     "https://prsindia.org/files/parliament/discussion_papers/Parliamentary%20Committees%20Increasing%20their%20effectiveness.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "Commission record",
+   "h": "NCRWC",
+   "t": "It wanted all Bills to be referred to committees. In the UK this is already compulsory.",
+   "s": [
+    [
+     "PRS paper, Parliament and the Executive",
+     "https://prsindia.org/files/parliament/discussion_papers/Parliament%20and%20the%20Executive_0.pdf"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Minister to answer in person",
-   "t": "Let the minister explain in the House why a main recommendation was not accepted.",
+   "h": "Explain or accept",
+   "t": "Make the Minister tell the House, clause by clause, why advice was refused (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Parliamentary committee system",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/parliamentary-committee-system"
+     "PRS paper on Parliamentary Committees",
+     "https://prsindia.org/files/parliament/discussion_papers/Parliamentary%20Committees%20Increasing%20their%20effectiveness.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Longer tenure",
+   "t": "Extend the one-year term, as the Rajya Sabha Chairman proposed in 2019.",
+   "s": [
+    [
+     "PIB on the 15-point reform charter, 2019",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=194065&reg=3&lang=2"
     ]
    ]
   }

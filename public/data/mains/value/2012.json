@@ -62,55 +62,40 @@
  ],
  "cse-mains-2012-gs1-04c": [
   {
-   "k": "data",
-   "h": "Vote of an MLA",
-   "t": "State population (1971 Census) divided by the number of elected MLAs, then divided by 1,000.",
+   "k": "Formula",
+   "h": "MLA",
+   "t": "State population (1971 Census) ÷ elected MLAs ÷ 1,000. In 2022 a UP MLA’s vote was worth 208.",
    "s": [
     [
-     "Drishti IAS: Indian presidential election",
-     "https://www.drishtiias.com/daily-news-analysis/indian-presidential-election"
+     "Lok Sabha Secretariat, Electing the President, 2022",
+     "https://eparlib.sansad.in/bitstream/123456789/994884/1/Electing_President_VicePresident_07Ed_2022.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Vote of an MP",
-   "t": "Total value of all MLAs’ votes divided by the number of elected MPs. It was 700 in 2022 and 708 before that.",
+   "k": "Formula",
+   "h": "MP",
+   "t": "Total value of all MLAs’ votes ÷ elected MPs. In 2022: 5,43,231 ÷ 776 = 700.",
    "s": [
     [
-     "Drishti IAS: Indian presidential election",
-     "https://www.drishtiias.com/daily-news-analysis/indian-presidential-election"
-    ],
-    [
-     "Drishti IAS: Indian and US Presidents compared",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/comparative-analysis-of-indian-and-us-presidents"
+     "Lok Sabha Secretariat, Electing the President, 2022",
+     "https://eparlib.sansad.in/bitstream/123456789/994884/1/Electing_President_VicePresident_07Ed_2022.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Range across States",
-   "t": "An MLA’s vote is worth 208 in Uttar Pradesh, 175 in Maharashtra and 8 in Arunachal Pradesh.",
+   "k": "Formula",
+   "h": "Why",
+   "t": "Article 55 wants States to be uniform by population, and the Union to equal all States together.",
    "s": [
     [
-     "Drishti IAS: Indian presidential election",
-     "https://www.drishtiias.com/daily-news-analysis/indian-presidential-election"
+     "Text of Article 55",
+     "https://www.constitutionofindia.net/articles/article-55-manner-of-election-of-president/"
     ]
    ],
    "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Reason for the formula",
-   "t": "Article 55 seeks equal weight among States, and balance between all States together and the Union.",
-   "s": [
-    [
-     "Drishti IAS: Indian presidential election",
-     "https://www.drishtiias.com/daily-news-analysis/indian-presidential-election"
-    ]
-   ]
   }
  ],
  "cse-mains-2012-gs1-03a": [

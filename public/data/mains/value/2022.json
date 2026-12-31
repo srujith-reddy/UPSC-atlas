@@ -1246,287 +1246,382 @@
  ],
  "cse-mains-2022-gs2-04": [
   {
-   "k": "data",
-   "h": "Constitutional position",
-   "t": "Article 64 makes the Vice-President the Chairman. Under Article 100 the Chairman votes only when there is a tie.",
+   "k": "Articles to cite",
+   "h": "Office",
+   "t": "Article 64: ex officio Chairman. Article 100: votes only in a tie. Article 67: removed by a majority of all then members of Rajya Sabha, agreed to by Lok Sabha.",
    "s": [
     [
-     "Drishti IAS: Vice-President as Chairman",
-     "https://www.drishtiias.com/mains-practice-question/question-8894"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Order in the House",
-   "t": "The Chairman decides points of order, admits motions and heads the Business Advisory, Rules and General Purposes Committees.",
-   "s": [
-    [
-     "Drishti IAS: Removal of the Vice-President",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/removal-of-vice-president"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Judge in defection cases",
-   "t": "Under the Tenth Schedule the Chairman decides if a member of the Rajya Sabha has defected.",
-   "s": [
-    [
-     "Drishti IAS: Removal of the Vice-President",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/removal-of-vice-president"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Neutrality questioned",
-   "t": "In December 2024 the Opposition gave notice to remove the Vice-President under Article 67(b), alleging bias. It needs a majority of all members of the Rajya Sabha at the time and the consent of the Lok Sabha.",
-   "s": [
-    [
-     "Drishti IAS: Removal of the Vice-President",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/removal-of-vice-president"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Safeguard",
-   "t": "Under Article 92 the Chairman cannot preside while a motion for removal is being discussed.",
-   "s": [
-    [
-     "Drishti IAS: Removal of the Vice-President",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/removal-of-vice-president"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Limits",
-   "t": "The Chairman has no part in Money Bills, and stops working as Chairman while acting as President.",
-   "s": [
-    [
-     "Drishti IAS: Vice-President as Chairman",
-     "https://www.drishtiias.com/mains-practice-question/question-8894"
+     "Text of Article 64",
+     "https://www.constitutionofindia.net/articles/article-64-the-vice-president-to-be-ex-officio-chairman-of-the-council-of-states/"
     ],
     [
-     "Drishti IAS: Removal of the Vice-President",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/removal-of-vice-president"
+     "Text of Article 100",
+     "https://www.constitutionofindia.net/articles/article-100-voting-in-houses-power-of-houses-to-act-notwithstanding-vacancies-and-quorum/"
+    ],
+    [
+     "Text of Article 67",
+     "https://www.constitutionofindia.net/articles/article-67-term-of-office-of-vice-president/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Articles to cite",
+   "h": "Not while acting as President",
+   "t": "Under Article 65 the Vice-President does not chair the House, or draw the Chairman’s salary, during that time.",
+   "s": [
+    [
+     "Text of Article 65",
+     "https://www.constitutionofindia.net/articles/article-65-the-vice-president-to-act-as-president-or-to-discharge-his-functions-during-casual-vacancies-in-the-office-or-during-the-absence-of-president/"
     ]
    ]
+  },
+  {
+   "k": "Role in the House",
+   "h": "Order and rulings",
+   "t": "Decides points of order, admits questions and motions, and can direct a member to withdraw (standard text).",
+   "s": [
+    [
+     "Rajya Sabha Secretariat on office-bearers",
+     "https://sansad.in/uploads/mfm_G10_5cd61c47d2.pdf?updated_at=2022-11-29T06%3A58%3A05.224Z"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Role in the House",
+   "h": "Defection cases",
+   "t": "Decides disqualification of Rajya Sabha members under the Tenth Schedule. The Court wants this done in about three months.",
+   "s": [
+    [
+     "Padi Kaushik Reddy judgment, July 2025",
+     "https://api.sci.gov.in/supremecourt/2025/2745/2745_2025_1_1501_62743_Judgement_31-Jul-2025.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Role in the House",
+   "h": "Committees",
+   "t": "Eight standing committees work under the Chairman’s direction and control.",
+   "s": [
+    [
+     "Rajya Sabha Secretariat on office-bearers",
+     "https://sansad.in/uploads/mfm_G10_5cd61c47d2.pdf?updated_at=2022-11-29T06%3A58%3A05.224Z"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Difference from the Speaker",
+   "h": "Not a member",
+   "t": "The Chairman is not a member of the House. The Speaker is, and also certifies Money Bills and presides over a joint sitting.",
+   "s": [
+    [
+     "Practice and Procedure of Parliament, Lok Sabha Secretariat",
+     "https://sansad.in/uploads/Practice_and_Procedure_of_Parliament_7th_ed_2016_English_a1df958066.pdf?updated_at=2022-09-13T06%3A19%3A46.562Z"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "In practice",
+   "h": "Reform by a Chairman",
+   "t": "In 2019 M. Venkaiah Naidu gave a 15-point charter: 50% attendance by party roster, longer committee terms and a review of the whip.",
+   "s": [
+    [
+     "PIB on the 15-point reform charter, 2019",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=194065&reg=3&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "In practice",
+   "h": "Strain",
+   "t": "A notice to remove Chairman Jagdeep Dhankhar was rejected before it could be discussed. The Deputy Chairman had faced one earlier.",
+   "s": [
+    [
+     "PRS article, February 2026",
+     "https://prsindia.org/articles-by-prs-team/the-empty-chair-crisis-why-no-confidence-motion-against-om-birla-exposes-deeper-constitutional-and-political-issues"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Reasons for refusing debate",
-   "t": "Record brief reasons whenever a notice for urgent discussion under Rule 267 is refused.",
+   "h": "Shared list of rules",
+   "t": "Publish past rulings on suspension and notices, so that all sides know what to expect (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Disruption and accountability, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/parliamentary-disruptions-and-democratic-accountability"
+     "PIB on the 15-point reform charter, 2019",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=194065&reg=3&lang=2"
     ]
-   ],
-   "top": 1
+   ]
   }
  ],
  "cse-mains-2022-gs2-12": [
   {
-   "k": "data",
-   "h": "Conditions under Article 213",
-   "t": "The legislature must not be in session, the Governor must be satisfied that action is needed at once, and the subject must be one on which the State can make law.",
+   "k": "Conditions in Article 213",
+   "h": "When",
+   "t": "The Assembly (or either House, where there are two) is not in session, and the Governor is satisfied that immediate action is needed.",
    "s": [
     [
-     "Drishti IAS: Repromulgation of ordinances",
-     "https://www.drishtiias.com/daily-news-editorials/repromulgation-of-ordinances"
-    ],
-    [
-     "Drishti IAS: Mains 2022 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-2"
+     "Text of Article 213",
+     "https://www.constitutionofindia.net/articles/article-213-power-of-governor-to-promulgate-ordinances-during-recess-of-legislature/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Life of an ordinance",
-   "t": "It must be placed before the legislature and ends six weeks after the House meets again, or earlier if rejected.",
+   "k": "Conditions in Article 213",
+   "h": "How long",
+   "t": "It must be laid before the House, and ends six weeks after the House meets again, or earlier if rejected.",
    "s": [
     [
-     "Drishti IAS: Repromulgation of ordinances",
-     "https://www.drishtiias.com/daily-news-editorials/repromulgation-of-ordinances"
+     "Text of Article 213",
+     "https://www.constitutionofindia.net/articles/article-213-power-of-governor-to-promulgate-ordinances-during-recess-of-legislature/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
+   "k": "Conditions in Article 213",
+   "h": "When the President must agree first",
+   "t": "If a Bill on the same subject would have needed the President’s sanction or assent.",
+   "s": [
+    [
+     "Text of Article 213",
+     "https://www.constitutionofindia.net/articles/article-213-power-of-governor-to-promulgate-ordinances-during-recess-of-legislature/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Conditions in Article 213",
+   "h": "Not a private power",
+   "t": "The Governor acts on the ministers’ advice (standard text).",
+   "s": [
+    [
+     "Text of Article 163",
+     "https://www.constitutionofindia.net/articles/article-163-council-of-ministers-to-aid-and-advise-governor/"
+    ]
+   ]
+  },
+  {
+   "k": "Is re-promulgation legal",
    "h": "D.C. Wadhwa, 1987",
-   "t": "Bihar issued 256 ordinances between 1967 and 1981, and kept 11 of them alive for more than 10 years. The Court called repeated re-issue a fraud on the Constitution.",
+   "t": "Bihar had kept 256 ordinances alive for between one and 14 years. The Court called this a fraud on the Constitution (standard text for the numbers).",
    "s": [
     [
-     "Drishti IAS: Repromulgation of ordinances",
-     "https://www.drishtiias.com/daily-news-editorials/repromulgation-of-ordinances"
-    ],
-    [
-     "Drishti IAS: Ordinance-created judges’ posts, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/ordinance-created-supreme-court-posts-and-judicial-independence"
+     "Krishna Kumar Singh judgment, 2017",
+     "https://api.sci.gov.in/jonew/judis/44452.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Krishna Kumar Singh, 2017",
-   "t": "Seven judges held that placing an ordinance before the House is compulsory. Repeated re-issue without this is a fraud, and rights under a lapsed ordinance do not last on their own.",
+   "k": "Is re-promulgation legal",
+   "h": "Krishna Kumar Singh, 2 January 2017",
+   "t": "Seven judges on seven back-to-back Bihar ordinances never tabled before the Assembly: again a “fraud on the Constitution”.",
    "s": [
     [
-     "Drishti IAS: Repromulgation of ordinances",
-     "https://www.drishtiias.com/daily-news-editorials/repromulgation-of-ordinances"
-    ],
-    [
-     "Drishti IAS: Ordinance-created judges’ posts, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/ordinance-created-supreme-court-posts-and-judicial-independence"
+     "Krishna Kumar Singh judgment, 2017",
+     "https://api.sci.gov.in/jonew/judis/44452.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "R.C. Cooper, 1970",
-   "t": "The satisfaction that action is urgent can be questioned in court.",
+   "k": "Is re-promulgation legal",
+   "h": "Laying is a must",
+   "t": "The majority held that placing an ordinance before the House is mandatory, and that rights under it do not last on their own.",
    "s": [
     [
-     "Drishti IAS: Repromulgation of ordinances",
-     "https://www.drishtiias.com/daily-news-editorials/repromulgation-of-ordinances"
+     "Krishna Kumar Singh judgment, 2017",
+     "https://api.sci.gov.in/jonew/judis/44452.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Still happening",
-   "t": "The Centre itself re-issued the Delhi air quality ordinance in 2021.",
+   "k": "Is re-promulgation legal",
+   "h": "A narrow exception",
+   "t": "One judge noted that re-issue is not always a fraud. Some emergency may need it, but it cannot be “a mechanical exercise”.",
    "s": [
     [
-     "Drishti IAS: Repromulgation of ordinances",
-     "https://www.drishtiias.com/daily-news-editorials/repromulgation-of-ordinances"
+     "Krishna Kumar Singh judgment, 2017",
+     "https://api.sci.gov.in/jonew/judis/44452.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Current practice",
+   "h": "Use is rising",
+   "t": "States issued 127 ordinances in 2025, against 100 in 2024.",
+   "s": [
+    [
+     "PRS, Annual Review of State Laws 2025",
+     "https://prsindia.org/files/legislature/annual-review-of-state-laws/ARSL_2025.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Table on day one",
+   "t": "House rules should list every live ordinance on the first day, with its expiry date (our suggestion).",
+   "s": [
+    [
+     "Krishna Kumar Singh judgment, 2017",
+     "https://api.sci.gov.in/jonew/judis/44452.pdf"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Place it on day one",
-   "t": "Require every ordinance to be placed on the first day of the session, with a note on why it could not wait.",
+   "h": "Reasons in the text",
+   "t": "State in the ordinance itself why the House could not be called (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Repromulgation of ordinances",
-     "https://www.drishtiias.com/daily-news-editorials/repromulgation-of-ordinances"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "One re-issue at most",
-   "t": "Set by law that an ordinance can be re-issued once at most, and only if the House had no time to take it up.",
-   "s": [
-    [
-     "Drishti IAS: Repromulgation of ordinances",
-     "https://www.drishtiias.com/daily-news-editorials/repromulgation-of-ordinances"
+     "Krishna Kumar Singh judgment, 2017",
+     "https://api.sci.gov.in/jonew/judis/44452.pdf"
     ]
    ]
   }
  ],
  "cse-mains-2022-gs2-14": [
   {
-   "k": "data",
-   "h": "India: indirect",
-   "t": "Elected MPs and MLAs vote, with a single transferable vote and secret ballot. The winner needs more than half of the valid votes by value.",
+   "k": "India",
+   "h": "Who votes",
+   "t": "Elected MPs, MLAs, and MLAs of Delhi and Puducherry (Article 54). In 2022 there were 4,809 electors: 776 MPs and 4,033 MLAs.",
    "s": [
     [
-     "Drishti IAS: Indian presidential election",
-     "https://www.drishtiias.com/daily-news-analysis/indian-presidential-election"
+     "Text of Article 54",
+     "https://www.constitutionofindia.net/articles/article-54-election-of-president/"
     ],
     [
-     "Drishti IAS: Indian and US Presidents compared",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/comparative-analysis-of-indian-and-us-presidents"
+     "Lok Sabha Secretariat, Electing the President, 2022",
+     "https://eparlib.sansad.in/bitstream/123456789/994884/1/Electing_President_VicePresident_07Ed_2022.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "France: direct",
-   "t": "All citizens vote. If no one crosses half in the first round, the top two face a second round two weeks later. The term is five years.",
+   "k": "India",
+   "h": "How",
+   "t": "Single transferable vote by secret ballot. A UP MLA’s vote was worth 208 and an MP’s 700, out of a total of 10,86,431.",
    "s": [
     [
-     "Wikipedia: French presidential election, 2022",
-     "https://en.wikipedia.org/wiki/2022_French_presidential_election"
+     "Lok Sabha Secretariat, Electing the President, 2022",
+     "https://eparlib.sansad.in/bitstream/123456789/994884/1/Electing_President_VicePresident_07Ed_2022.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "France in 2022",
-   "t": "Emmanuel Macron got 27.85% in the first round and 58.55% in the second, with turnout near 72%.",
+   "k": "India",
+   "h": "Winning mark",
+   "t": "Half of the valid votes plus one. If no one has it, the lowest is dropped and second choices are counted. This was needed only in 1969 (standard text).",
    "s": [
     [
-     "Wikipedia: French presidential election, 2022",
-     "https://en.wikipedia.org/wiki/2022_French_presidential_election"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Who can stand",
-   "t": "India asks for 50 proposers and 50 seconders. France asks for 500 signatures of elected officials from at least 30 areas.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2022 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-2"
-    ],
-    [
-     "Wikipedia: French presidential election, 2022",
-     "https://en.wikipedia.org/wiki/2022_French_presidential_election"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Why they differ",
-   "t": "India’s President acts on ministers’ advice, so an indirect vote avoids a rival centre of power. France’s President holds real power and needs a direct mandate.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2022 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-2"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Weak point in India",
-   "t": "Vote values still rest on the 1971 Census. An MLA’s vote is worth 208 in Uttar Pradesh and 8 in Arunachal Pradesh.",
-   "s": [
-    [
-     "Drishti IAS: Indian presidential election",
-     "https://www.drishtiias.com/daily-news-analysis/indian-presidential-election"
+     "Lok Sabha Secretariat, Electing the President, 2022",
+     "https://eparlib.sansad.in/bitstream/123456789/994884/1/Electing_President_VicePresident_07Ed_2022.pdf"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Weak point in France",
-   "t": "In the first round 7 out of 10 voters chose someone other than the final winner, so many second-round votes go against a rival and not for the winner.",
+   "k": "France",
+   "h": "Who votes",
+   "t": "All citizens, by “direct universal suffrage”, after a referendum in 1962 that over 62% supported.",
    "s": [
     [
-     "Wikipedia: French presidential election, 2022",
-     "https://en.wikipedia.org/wiki/2022_French_presidential_election"
+     "Constitution of France, English text",
+     "https://www.conseil-constitutionnel.fr/sites/default/files/as/root/bank_mm/anglais/constiution_anglais_oct2009.pdf"
+    ],
+    [
+     "Élysée, electing the President",
+     "https://www.elysee.fr/en/french-presidency/electing-presidents-of-the-french-republic"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "France",
+   "h": "How",
+   "t": "An absolute majority is needed. If no one gets it, the top two face a second ballot on the fourteenth day after.",
+   "s": [
+    [
+     "Constitution of France, English text",
+     "https://www.conseil-constitutionnel.fr/sites/default/files/as/root/bank_mm/anglais/constiution_anglais_oct2009.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "France",
+   "h": "Term",
+   "t": "Five years, and not more than two in a row. India has no such limit.",
+   "s": [
+    [
+     "Constitution of France, English text",
+     "https://www.conseil-constitutionnel.fr/sites/default/files/as/root/bank_mm/anglais/constiution_anglais_oct2009.pdf"
+    ],
+    [
+     "Text of Article 57",
+     "https://www.constitutionofindia.net/articles/article-57-eligibility-for-re-election/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why they differ",
+   "h": "Power decides method",
+   "t": "The French President governs and so needs a direct mandate. India’s acts on advice, and a direct vote would create a rival to the Prime Minister (our reading).",
+   "s": [
+    [
+     "Constituent Assembly, 4 November 1948",
+     "https://www.constitutionofindia.net/debates/04-nov-1948/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Critical look",
+   "h": "India’s weak point",
+   "t": "Vote values still use the 1971 Census. Now that Lok Sabha is to grow and Rajya Sabha is not, the latter’s share will fall.",
+   "s": [
+    [
+     "Lok Sabha Secretariat, Electing the President, 2022",
+     "https://eparlib.sansad.in/bitstream/123456789/994884/1/Electing_President_VicePresident_07Ed_2022.pdf"
+    ],
+    [
+     "PRS on the November 2026 delimitation Bills",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2026/Issues_for_Consideration_Delimitation_Bills_Nov_2026.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Critical look",
+   "h": "France’s weak point",
+   "t": "A voter may back the second-round winner only to stop the rival. In India the choice is made by parties, not the people (our reading).",
+   "s": [
+    [
+     "Constitution of France, English text",
+     "https://www.conseil-constitutionnel.fr/sites/default/files/as/root/bank_mm/anglais/constiution_anglais_oct2009.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Update the base",
+   "t": "Use the latest Census for the value of votes once delimitation is done (our suggestion).",
+   "s": [
+    [
+     "Lok Sabha Secretariat, Electing the President, 2022",
+     "https://eparlib.sansad.in/bitstream/123456789/994884/1/Electing_President_VicePresident_07Ed_2022.pdf"
     ]
    ]
   }

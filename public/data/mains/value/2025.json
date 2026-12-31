@@ -1362,102 +1362,143 @@
  ],
  "cse-mains-2025-gs2-03": [
   {
-   "k": "data",
-   "h": "Who really decides",
-   "t": "In India the President acts on the advice of the Council of Ministers under Article 72 and can send it back once. In the USA the choice is the President’s own.",
+   "k": "Compare",
+   "h": "Common",
+   "t": "Both powers sit with the head of State, cover federal offences and military cases, and can be used for mercy or public good.",
    "s": [
     [
-     "Drishti IAS: Pardoning power of the President",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/pardoning-power-of-the-president"
+     "Text of Article 72",
+     "https://www.constitutionofindia.net/articles/article-72-power-of-president-to-grant-pardons-etc-and-to-suspend-remit-or-commute-sentences-in-certain-cases/"
     ],
     [
-     "Drishti IAS: Mains 2025 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-2-2025"
+     "US Constitution Annotated, scope of the pardon power",
+     "https://www.law.cornell.edu/constitution-conan/article-2/section-2/clause-1/scope-of-the-pardon-power"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "What each can cover",
-   "t": "Article 72 covers offences under Union law, court martial and all death sentences. The US power covers only federal crimes, and not cases of impeachment.",
+   "k": "Compare",
+   "h": "Whose decision",
+   "t": "India: on the advice of ministers. USA: the President’s own choice, with no need to consult anyone.",
    "s": [
     [
-     "Drishti IAS: Commutation of death sentence",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/commutation-of-death-sentence"
+     "B.P. Singhal judgment, 2010",
+     "https://api.sci.gov.in/jonew/judis/36321.pdf"
     ],
     [
-     "Cornell Law School: Overview of the US pardon power",
-     "https://law.cornell.edu/constitution-conan/article-2/section-2/clause-1/overview-of-the-pardon-power"
+     "US Constitution Annotated, scope of the pardon power",
+     "https://www.law.cornell.edu/constitution-conan/article-2/section-2/clause-1/scope-of-the-pardon-power"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Limits in India",
-   "t": "Epuru Sudhakar (2006): a pardon can be challenged if it was given without application of mind, in bad faith, or on irrelevant grounds.",
+   "k": "Compare",
+   "h": "When",
+   "t": "India: after conviction, in practice. USA: “at any time after its commission”, even before a charge (Ex parte Garland, 1866).",
    "s": [
     [
-     "Drishti IAS: Commutation of death sentence",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/commutation-of-death-sentence"
+     "US Constitution Annotated, scope of the pardon power",
+     "https://www.law.cornell.edu/constitution-conan/article-2/section-2/clause-1/scope-of-the-pardon-power"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Limits in the USA",
-   "t": "Ex parte Garland (1866) called the power unlimited except for impeachment. Congress cannot restrict it by law.",
+   "k": "Compare",
+   "h": "State crimes",
+   "t": "The US President cannot touch them. India’s President can, in every death sentence.",
    "s": [
     [
-     "Cornell Law School: Overview of the US pardon power",
-     "https://law.cornell.edu/constitution-conan/article-2/section-2/clause-1/overview-of-the-pardon-power"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Pre-emptive pardon",
-   "t": "A pardon given before a charge or conviction, but only for acts already done. President Ford gave one to Richard Nixon in 1974.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2025 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-2-2025"
+     "US Constitution Annotated, scope of the pardon power",
+     "https://www.law.cornell.edu/constitution-conan/article-2/section-2/clause-1/scope-of-the-pardon-power"
     ],
     [
-     "Cornell Law School: Overview of the US pardon power",
-     "https://law.cornell.edu/constitution-conan/article-2/section-2/clause-1/overview-of-the-pardon-power"
+     "Text of Article 72",
+     "https://www.constitutionofindia.net/articles/article-72-power-of-president-to-grant-pardons-etc-and-to-suspend-remit-or-commute-sentences-in-certain-cases/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Not possible in India",
-   "t": "In India the power is used after conviction, for “any person convicted of any offence”, so a pardon in advance has no place.",
+   "k": "Limits",
+   "h": "India",
+   "t": "A court can set it aside if it is arbitrary, discriminatory or mala fide, or if delay breaks Article 21.",
    "s": [
     [
-     "Drishti IAS: Commutation of death sentence",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/commutation-of-death-sentence"
+     "B.P. Singhal judgment, 2010",
+     "https://api.sci.gov.in/jonew/judis/36321.pdf"
     ],
     [
-     "Drishti IAS: Mains 2025 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-2-2025"
+     "Sriharan judgment, February 2014",
+     "https://api.sci.gov.in/jonew/judis/41228.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Limits",
+   "h": "USA",
+   "t": "It does not cover impeachment, State offences or crimes not yet committed.",
+   "s": [
+    [
+     "US Constitution Annotated, scope of the pardon power",
+     "https://www.law.cornell.edu/constitution-conan/article-2/section-2/clause-1/scope-of-the-pardon-power"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Limits",
+   "h": "Weak review there",
+   "t": "American courts almost never review a pardon. The check is mostly political (our reading).",
+   "s": [
+    [
+     "US Constitution Annotated, scope of the pardon power",
+     "https://www.law.cornell.edu/constitution-conan/article-2/section-2/clause-1/scope-of-the-pardon-power"
     ]
    ]
   },
   {
-   "k": "way",
-   "h": "Reasons and a time limit",
-   "t": "Give short written reasons for each decision and a fixed time to decide, which would also cut delay in death cases.",
+   "k": "Preemptive pardons",
+   "h": "Meaning",
+   "t": "A pardon given after an act but before any charge or conviction. It cannot be for the future.",
    "s": [
     [
-     "Drishti IAS: Mercy petition",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/mercy-petition-3"
+     "US Constitution Annotated, scope of the pardon power",
+     "https://www.law.cornell.edu/constitution-conan/article-2/section-2/clause-1/scope-of-the-pardon-power"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Preemptive pardons",
+   "h": "Examples",
+   "t": "Ford pardoned Nixon in 1974. On 20 January 2025 Biden pardoned Anthony Fauci, General Mark Milley and the January 6 committee, saying it was no sign of guilt.",
+   "s": [
+    [
+     "Proclamation 4311, 1974",
+     "https://www.presidency.ucsb.edu/documents/proclamation-4311-granting-pardon-richard-nixon"
+    ],
+    [
+     "President Biden’s statement, 20 January 2025",
+     "https://www.presidency.ucsb.edu/documents/statement-pardons-and-commutations-2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Preemptive pardons",
+   "h": "Why India has none",
+   "t": "Article 72 speaks of a person “convicted of any offence”.",
+   "s": [
+    [
+     "Text of Article 72",
+     "https://www.constitutionofindia.net/articles/article-72-power-of-president-to-grant-pardons-etc-and-to-suspend-remit-or-commute-sentences-in-certain-cases/"
+    ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2025-gs2-13": [
