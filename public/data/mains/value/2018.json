@@ -5911,276 +5911,336 @@
  ],
  "cse-mains-2018-gs1-01": [
   {
-   "k": "data",
-   "h": "Size of the task",
-   "t": "The ASI protects 3,686 monuments. The national mission has recorded 1.84 lakh monuments and 17.20 lakh antiquities.",
+   "k": "What is at risk",
+   "h": "Antiquities not recorded",
+   "t": "Only 16.8 lakh of about 58 lakh were documented, a Parliamentary Committee found in 2023.",
    "s": [
     [
-     "Drishti IAS: Heritage conservation, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-cultural-heritage-conservation"
+     "PRS on the Committee report on ASI",
+     "https://prsindia.org/policy/report-summaries/functioning-of-archaeological-survey-of-india"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Stolen art coming home",
-   "t": "653 antiquities have come back since 2014.",
+   "k": "What is at risk",
+   "h": "Staff",
+   "t": "About 31% of ASI posts were vacant.",
    "s": [
     [
-     "Drishti IAS: Heritage conservation, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-cultural-heritage-conservation"
+     "PRS on the Committee report on ASI",
+     "https://prsindia.org/policy/report-summaries/functioning-of-archaeological-survey-of-india"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Piprahwa relics, 2025",
-   "t": "These Buddhist relics returned to India after 127 years.",
+   "k": "What is at risk",
+   "h": "Lost monuments",
+   "t": "CAG found 92 missing in 2013. ASI later traced 74.",
    "s": [
     [
-     "Drishti IAS: Heritage conservation, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-cultural-heritage-conservation"
+     "PIB on protected monuments",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1986224"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Law and duty",
+   "h": "Article 49 and 51A(f)",
+   "t": "The State must protect monuments, and citizens must value our culture.",
+   "s": [
+    [
+     "Text of Article 49",
+     "https://www.constitutionofindia.net/articles/article-49-protection-of-monuments-and-places-and-objects-of-national-importance/"
     ],
     [
-     "Drishti IAS: Culture ministry in 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/year-end-review-2025-ministry-of-culture"
+     "Text of Article 51A",
+     "https://www.constitutionofindia.net/articles/article-51a-fundamental-duties/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Dying art forms",
-   "t": "Manjusha painting of Bihar, puppetry, Parsi embroidery and Dhokra craft are at risk.",
+   "k": "Law and duty",
+   "h": "Two laws",
+   "t": "Monuments Act, 1958, and Antiquities and Art Treasures Act, 1972.",
    "s": [
     [
-     "Drishti IAS: Mains 2018 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-1-2018"
+     "PIB on heritage work, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2303427&reg=48&lang=1"
+    ]
+   ]
+  },
+  {
+   "k": "What is being done",
+   "h": "Brought home",
+   "t": "669 antiquities have returned, 656 of them since 2014.",
+   "s": [
+    [
+     "PIB on heritage work, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2303427&reg=48&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Adopt a Heritage 2.0, 2023",
-   "t": "Companies and others can look after visitor facilities at monuments.",
+   "k": "What is being done",
+   "h": "Manuscripts",
+   "t": "The 2026 survey reported over 1.19 crore. About 8 lakh are digitised.",
    "s": [
     [
-     "Drishti IAS: Heritage conservation, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-cultural-heritage-conservation"
+     "PIB on heritage work, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2303427&reg=48&lang=1"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Law: Antiquities and Art Treasures Act, 1972",
-   "t": "It controls the export of antiquities and requires them to be registered.",
+   "k": "What is being done",
+   "h": "Living art",
+   "t": "16 Indian elements are on the UNESCO list. The latest is Deepavali, in December 2025.",
    "s": [
     [
-     "Drishti IAS: Stolen antiquities",
-     "https://www.drishtiias.com/daily-news-analysis/gallery-of-confiscated-and-retrieved-antiquities"
+     "PIB on living heritage, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295431&reg=48&lang=1"
     ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Sanchi and Amaravati",
-   "t": "Sanchi was kept where it stood and survives. Amaravati’s sculptures were carried away, and the great stupa was lost.",
-   "s": [
-    [
-     "NCERT Class 12 History, Part 1",
-     "https://www.drishtiias.com/images/pdf/NCERT-Class-12-History-Part-1%20(1).pdf"
-    ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Photo record for every idol",
-   "t": "Photograph every temple idol. The Chola bronzes were traced only because a 1956 record existed.",
+   "h": "Record first",
+   "t": "Photograph and number every antiquity, so that a stolen piece can be claimed (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Chola dynasty",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/chola-dynasty-1"
+     "PRS on the Committee report on ASI",
+     "https://prsindia.org/policy/report-summaries/functioning-of-archaeological-survey-of-india"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "GI tags with buyers",
-   "t": "Pair a GI tag for crafts like Dhokra with e-haat sales, so that artists can earn. (our wording)",
+   "h": "Split ASI’s work",
+   "t": "One wing for digs and repair, and another for tickets and visitors, as the Committee advised.",
    "s": [
     [
-     "Drishti IAS: Mains 2018 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-1-2018"
+     "PRS on the Committee report on ASI",
+     "https://prsindia.org/policy/report-summaries/functioning-of-archaeological-survey-of-india"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2018-gs1-02": [
   {
-   "k": "case",
-   "h": "Fa-Hien",
-   "t": "Notes that Chandalas lived outside the village. This is evidence of untouchability in the 5th century.",
+   "k": "Chinese travellers",
+   "h": "Fa Xian, 5th century",
+   "t": "He wrote that “untouchables” had to sound a clapper in the streets.",
    "s": [
     [
-     "Drishti IAS: Mains 2018 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-1-2018"
+     "NCERT Class 12, Themes in Indian History, Part I",
+     "https://ncert.nic.in/textbook.php?lehs1=0-4"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Hsuan Tsang",
-   "t": "Shows Pataliputra declining and Kannauj rising in Harsha’s time, and describes Nalanda.",
+   "k": "Chinese travellers",
+   "h": "Xuan Zang, 7th century",
+   "t": "He saw executioners and sweepers living outside the city. He also wrote on Harsha and Nalanda.",
    "s": [
     [
-     "Drishti IAS: Mains 2018 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-1-2018"
+     "NCERT Class 12, Themes in Indian History, Part I",
+     "https://ncert.nic.in/textbook.php?lehs1=0-4"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Al-Biruni",
-   "t": "Knew Sanskrit, came to Ghazni after 1017 and wrote the Kitab-ul-Hind on Indian learning and society.",
+   "k": "Chinese travellers",
+   "h": "Yijing",
+   "t": "He described Nalanda’s rules and sea routes to South-East Asia (standard text).",
    "s": [
     [
-     "NCERT Class 12 History, Part 2",
-     "https://www.drishtiias.com/images/pdf/NCERT-Class-12-History-Part-2.pdf"
+     "NCERT Class 12, Themes in Indian History, Part I",
+     "https://ncert.nic.in/textbook.php?lehs1=0-4"
+    ]
+   ]
+  },
+  {
+   "k": "Arab travellers",
+   "h": "Sulaiman and Al-Masudi",
+   "t": "They wrote on the Pala, Pratihara and Rashtrakuta kings (standard text).",
+   "s": [
+    [
+     "NCERT Class 12, Themes in Indian History, Part II",
+     "https://ncert.nic.in/textbook.php?lehs2=0-5"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Arab travellers",
+   "h": "Al-Biruni, 11th century",
+   "t": "Kitab-ul-Hind, in Arabic, covers religion, science and customs. He knew Sanskrit.",
+   "s": [
+    [
+     "NCERT Class 12, Themes in Indian History, Part II",
+     "https://ncert.nic.in/textbook.php?lehs2=0-5"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Arab travellers",
+   "h": "Ibn Battuta, 14th century",
+   "t": "His Rihla is rich on cities, post and Muhammad bin Tughlaq’s court.",
+   "s": [
+    [
+     "NCERT Class 12, Themes in Indian History, Part II",
+     "https://ncert.nic.in/textbook.php?lehs2=0-5"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Limits to state",
+   "h": "Al-Biruni’s own warning",
+   "t": "He named language, belief and closed society as barriers to understanding.",
+   "s": [
+    [
+     "NCERT Class 12, Themes in Indian History, Part II",
+     "https://ncert.nic.in/textbook.php?lehs2=0-5"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Limits to state",
+   "h": "Few books only",
+   "t": "Al-Biruni leaned on Brahmana texts. Chinese pilgrims looked for Buddhism first (our reading).",
+   "s": [
+    [
+     "NCERT Class 12, Themes in Indian History, Part I",
+     "https://ncert.nic.in/textbook.php?lehs1=0-4"
     ],
     [
-     "Drishti IAS: Mains 2018 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-1-2018"
+     "NCERT Class 12, Themes in Indian History, Part II",
+     "https://ncert.nic.in/textbook.php?lehs2=0-5"
     ]
    ],
    "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Ibn Battuta",
-   "t": "Says the Sultan’s spies’ news from Sind reached Delhi in five days, while the journey took fifty.",
-   "s": [
-    [
-     "NCERT Class 12 History, Part 2",
-     "https://www.drishtiias.com/images/pdf/NCERT-Class-12-History-Part-2.pdf"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Abu Zaid",
-   "t": "Notes that women of most princely courts were seen without a veil.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2018 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-1-2018"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Test against other sources",
-   "t": "Travellers had bias and depended on what they were told. Match them with inscriptions, coins and Indian texts.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2018 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-1-2018"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "What each group adds",
-   "t": "The Chinese came for Buddhism, so monasteries are clear. The Arabs came for trade and learning, so ports and customs are clear. (our reading)",
-   "s": [
-    [
-     "Drishti IAS: Mains 2018 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-1-2018"
-    ]
-   ]
   }
  ],
  "cse-mains-2018-gs1-11": [
   {
-   "k": "case",
-   "h": "Chanting for everyone",
-   "t": "Disciples were told to go to each house and ask people to say “Hari Bol”. Worship left the temple and reached the street.",
+   "k": "Before him",
+   "h": "Two streams",
+   "t": "Saguna and nirguna bhakti, from the Alvars to Kabir.",
    "s": [
     [
-     "Drishti IAS: Mains 2018 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-1-2018"
+     "NCERT Class 12, Themes in Indian History, Part II",
+     "https://ncert.nic.in/textbook.php?lehs2=0-5"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Love over ritual",
-   "t": "A Brahmin by birth, Chaitanya spoke against caste and taught that love was the true worship.",
+   "k": "What he changed",
+   "h": "Singing in the street",
+   "t": "Sankirtan took prayer out of the temple into processions (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2018 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-1-2018"
+     "NCERT Class 12, Themes in Indian History, Part II",
+     "https://ncert.nic.in/textbook.php?lehs2=0-5"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Contact with Sufi practice",
-   "t": "The kirtan was much like the Sufi sama, a gathering for devotional music.",
+   "k": "What he changed",
+   "h": "Love of Radha and Krishna",
+   "t": "Deep feeling became the path, above ritual and study (standard text).",
    "s": [
     [
-     "Drishti IAS: Bhakti and Sufi movements",
-     "https://www.drishtiias.com/to-the-points/paper1/bhakti-and-sufi-movements"
+     "NCERT Class 12, Themes in Indian History, Part II",
+     "https://ncert.nic.in/textbook.php?lehs2=0-5"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Bengali literature",
-   "t": "Chaitanya’s use of Bengali, and the songs of Chandidas on Radha and Krishna, raised the language.",
+   "k": "What he changed",
+   "h": "Open to all",
+   "t": "Haridas, born in a Muslim family, was a close follower (standard text).",
    "s": [
     [
-     "Drishti IAS: Art and culture answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/subject/ancient%20history%20and%20art%20&%20culture"
+     "NCERT Class 12, Themes in Indian History, Part II",
+     "https://ncert.nic.in/textbook.php?lehs2=0-5"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "World reach",
-   "t": "The Gaudiya tradition is now carried by ISKCON to many countries.",
+   "k": "What he changed",
+   "h": "New centres",
+   "t": "He and the six Goswamis revived Vrindavan (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2018 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-1-2018"
+     "NCERT Class 12, Themes in Indian History, Part II",
+     "https://ncert.nic.in/textbook.php?lehs2=0-5"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Lasting effect",
+   "h": "Bengali writing and music",
+   "t": "Chaitanya Charitamrita and padavali kirtan (standard text).",
+   "s": [
+    [
+     "NCERT Class 12, Themes in Indian History, Part II",
+     "https://ncert.nic.in/textbook.php?lehs2=0-5"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Lasting effect",
+   "h": "Region",
+   "t": "Bengal, Odisha, Manipur and Assam. Manipuri Raas grew from this faith (standard text).",
+   "s": [
+    [
+     "NCERT Class 12, Themes in Indian History, Part II",
+     "https://ncert.nic.in/textbook.php?lehs2=0-5"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Lasting effect",
+   "h": "World",
+   "t": "ISKCON follows this line today (standard text).",
+   "s": [
+    [
+     "NCERT Class 12, Themes in Indian History, Part II",
+     "https://ncert.nic.in/textbook.php?lehs2=0-5"
     ]
    ]
   },
   {
-   "k": "case",
-   "h": "What came before",
-   "t": "Alvars and Nayanars, Ramanuja and Kabir had already opened worship to all. Chaitanya added mass emotion and song. (second line is our reading)",
+   "k": "Limit",
+   "h": "Caste remained",
+   "t": "Later leaders brought back rank in the sect (standard text).",
    "s": [
     [
-     "Drishti IAS: Bhakti and Sufi movements",
-     "https://www.drishtiias.com/to-the-points/paper1/bhakti-and-sufi-movements"
-    ],
-    [
-     "Drishti IAS: Bhakti movement",
-     "https://www.drishtiias.com/mains-practice-question/question-8617"
+     "NCERT Class 12, Themes in Indian History, Part II",
+     "https://ncert.nic.in/textbook.php?lehs2=0-5"
     ]
-   ],
-   "top": 1
+   ]
   }
  ],
  "cse-mains-2018-gs1-13": [

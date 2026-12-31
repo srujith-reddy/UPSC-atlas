@@ -4880,60 +4880,49 @@
  ],
  "cse-mains-2011-gs1-08a": [
   {
-   "k": "case",
-   "h": "Moatsu: people and time",
+   "k": "Moatsu",
+   "h": "Who and when",
    "t": "Ao Nagas, first week of May, after sowing is over.",
    "s": [
     [
-     "Nagaland Tourism: Tribes and festivals",
-     "https://tourism.nagaland.gov.in/tribes/"
+     "Utsav portal on Moatsu",
+     "https://utsav.gov.in/view-event/moatsu-festival"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Moatsu: customs",
-   "t": "Houses are repaired and wells are cleaned. Then come feasts, songs and a big bonfire.",
+   "k": "Moatsu",
+   "h": "Main scene",
+   "t": "Sangpangtu, a big fire. Men and women sit around it in their best dress, with wine and meat.",
    "s": [
     [
-     "Nagaland Tourism: Tribes and festivals",
-     "https://tourism.nagaland.gov.in/tribes/"
+     "Utsav portal on Moatsu",
+     "https://utsav.gov.in/view-event/moatsu-festival"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Yemshe: people and time",
-   "t": "Pochury Nagas, around 5 October, to welcome the new harvest.",
+   "k": "Yemshe",
+   "h": "Who and when",
+   "t": "Pochury Nagas, before the harvest. No one may start to cut the crop until the festival ends.",
    "s": [
     [
-     "Nagaland Tourism: Tribes and festivals",
-     "https://tourism.nagaland.gov.in/tribes/"
+     "Utsav portal on Yemshe",
+     "https://utsav.gov.in/view-event/yemshe-festival"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Yemshe: customs",
-   "t": "The village is cleaned, and the community feasts together.",
+   "k": "Yemshe",
+   "h": "Main scene",
+   "t": "A feast of saved meat, folk songs and village games.",
    "s": [
     [
-     "Nagaland Tourism: Tribes and festivals",
-     "https://tourism.nagaland.gov.in/tribes/"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "The key difference",
-   "t": "Moatsu marks the end of sowing, while Yemshe marks the harvest. (our wording)",
-   "s": [
-    [
-     "Nagaland Tourism: Tribes and festivals",
-     "https://tourism.nagaland.gov.in/tribes/"
+     "Utsav portal on Yemshe",
+     "https://utsav.gov.in/view-event/yemshe-festival"
     ]
    ],
    "top": 1
@@ -4941,197 +4930,198 @@
  ],
  "cse-mains-2011-gs1-08b": [
   {
-   "k": "case",
+   "k": "One line for each",
    "h": "Bhand Pather",
-   "t": "Kashmir’s folk theatre, which mixes dance, music and acting, and is known for satire.",
+   "t": "Kashmir. Satire by a farming community, with surnai, nagaara and dhol.",
    "s": [
     [
-     "CCRT: Theatre forms",
-     "https://ccrtindia.gov.in/theatre-forms"
+     "CCRT on theatre forms",
+     "https://ccrtindia.gov.in/theatre-forms/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
+   "k": "One line for each",
    "h": "Swang",
-   "t": "Theatre of Haryana and Uttar Pradesh, first mainly musical, with prose dialogue added later.",
+   "t": "Haryana and western Uttar Pradesh. Music and dialogue, in Rohtak and Haathras styles.",
    "s": [
     [
-     "CCRT: Theatre forms",
-     "https://ccrtindia.gov.in/theatre-forms"
+     "CCRT on theatre forms",
+     "https://ccrtindia.gov.in/theatre-forms/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
+   "k": "One line for each",
    "h": "Maach",
-   "t": "Madhya Pradesh theatre in which songs come between the dialogues.",
+   "t": "Madhya Pradesh. The word also means the stage. Songs come between dialogues.",
    "s": [
     [
-     "CCRT: Theatre forms",
-     "https://ccrtindia.gov.in/theatre-forms"
+     "CCRT on theatre forms",
+     "https://ccrtindia.gov.in/theatre-forms/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
+   "k": "One line for each",
    "h": "Bhaona",
-   "t": "Assam’s Vaishnava theatre, in which the Sutradhar tells the story, first in Sanskrit and then in Brajboli or Assamese.",
+   "t": "Assam. It is the staging of Ankia Naat, led by a Sutradhaar.",
    "s": [
     [
-     "CCRT: Theatre forms",
-     "https://ccrtindia.gov.in/theatre-forms"
+     "CCRT on theatre forms",
+     "https://ccrtindia.gov.in/theatre-forms/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
+   "k": "One line for each",
    "h": "Mudiyettu",
-   "t": "Kerala ritual theatre in Kali temples, showing Bhadrakali’s victory over the demon Darika.",
+   "t": "Kerala. Performed in Kali temples, on the victory of Bhadrakali over Darika.",
    "s": [
     [
-     "CCRT: Theatre forms",
-     "https://ccrtindia.gov.in/theatre-forms"
+     "CCRT on theatre forms",
+     "https://ccrtindia.gov.in/theatre-forms/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
+   "k": "One line for each",
    "h": "Dashavatar",
-   "t": "Konkan and Goa theatre on the ten avatars of Vishnu, with masks of wood and papier mache.",
+   "t": "Konkan and Goa. The ten avatars of Vishnu, with masks of wood and papier-mâché.",
    "s": [
     [
-     "CCRT: Theatre forms",
-     "https://ccrtindia.gov.in/theatre-forms"
+     "CCRT on theatre forms",
+     "https://ccrtindia.gov.in/theatre-forms/"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2011-gs1-08c": [
   {
-   "k": "case",
+   "k": "Main styles",
    "h": "Paper-thin pottery",
-   "t": "Very thin, biscuit-coloured ware with cut (incised) patterns.",
+   "t": "Very thin, light ware with cut patterns, as at Alwar (standard text).",
    "s": [
     [
-     "Indianetzone: Pottery",
-     "https://www.indianetzone.com/pottery_indian_villages"
+     "Development Commissioner, Handicrafts",
+     "https://handicrafts.nic.in/crafts/All_Crafts/Craft_Categories/Mud/Terracotta&Pottery/Terracotta&Pottery_works.html"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Scrafito",
-   "t": "The pot is covered with red and white slips, and the design is cut through the upper layer.",
+   "k": "Main styles",
+   "h": "Scratched pottery",
+   "t": "The pot is painted and designs are then scratched on it (standard text).",
    "s": [
     [
-     "Indianetzone: Pottery",
-     "https://www.indianetzone.com/pottery_indian_villages"
+     "Development Commissioner, Handicrafts",
+     "https://handicrafts.nic.in/crafts/All_Crafts/Craft_Categories/Mud/Terracotta&Pottery/Terracotta&Pottery_works.html"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
+   "k": "Main styles",
    "h": "Polished pottery",
-   "t": "Strong ware rubbed to a high shine.",
+   "t": "A strong, smooth surface with deep-cut patterns (standard text).",
    "s": [
     [
-     "Indianetzone: Pottery",
-     "https://www.indianetzone.com/pottery_indian_villages"
+     "Development Commissioner, Handicrafts",
+     "https://handicrafts.nic.in/crafts/All_Crafts/Craft_Categories/Mud/Terracotta&Pottery/Terracotta&Pottery_works.html"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "What unglazed means",
-   "t": "The pot is fired without a glass-like coat, so it stays porous and keeps water cool. (standard text)",
+   "k": "Do not mix up",
+   "h": "Glazed ware",
+   "t": "Khurja and Jaipur blue pottery are glazed, so leave them out (standard text).",
    "s": [
     [
-     "Indianetzone: Pottery",
-     "https://www.indianetzone.com/pottery_indian_villages"
+     "Development Commissioner, Handicrafts, on Khurja",
+     "https://handicrafts.nic.in/crafts/All_Crafts/Craft_Categories/Mud/Terracotta&Pottery/Khurja_Pottery/Khurja_Potterywebpage.html"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2011-gs1-08d": [
   {
-   "k": "case",
+   "k": "The eight forms",
    "h": "South",
-   "t": "Bharatanatyam (Tamil Nadu), Kuchipudi (Andhra Pradesh), Kathakali and Mohiniyattam (Kerala).",
+   "t": "Bharatanatyam (Tamil Nadu), Kathakali and Mohiniattam (Kerala), Kuchipudi (Andhra Pradesh).",
    "s": [
     [
-     "Drishti IAS: Indian classical dances",
-     "https://www.drishtiias.com/to-the-points/paper1/indian-classical-dances"
+     "CCRT on classical dances",
+     "https://ccrtindia.gov.in/classical-dances/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "North, east and north-east",
-   "t": "Kathak (Uttar Pradesh), Odissi (Odisha), Manipuri (Manipur) and Sattriya (Assam).",
+   "k": "The eight forms",
+   "h": "North and east",
+   "t": "Kathak (north India), Odissi (Odisha), Manipuri (Manipur), Sattriya (Assam).",
    "s": [
     [
-     "Drishti IAS: Indian classical dances",
-     "https://www.drishtiias.com/to-the-points/paper1/indian-classical-dances"
+     "CCRT on classical dances",
+     "https://ccrtindia.gov.in/classical-dances/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Eight in number",
-   "t": "Sattriya, started by Sankaradeva in the 15th century, is the latest addition to the Akademi’s list. (last part is standard text)",
+   "k": "Extra marks",
+   "h": "Newest on the list",
+   "t": "Sattriya was added in 2000. It began in the monasteries of Sankardev (standard text).",
    "s": [
     [
-     "Drishti IAS: Indian classical dances",
-     "https://www.drishtiias.com/to-the-points/paper1/indian-classical-dances"
+     "CCRT on classical dances",
+     "https://ccrtindia.gov.in/classical-dances/"
     ]
    ],
    "top": 1
+  },
+  {
+   "k": "Extra marks",
+   "h": "A different list",
+   "t": "The Culture Ministry also counts Chhau, which makes nine there (standard text).",
+   "s": [
+    [
+     "CCRT on classical dances",
+     "https://ccrtindia.gov.in/classical-dances/"
+    ]
+   ]
   }
  ],
  "cse-mains-2011-gs1-10b": [
   {
-   "k": "case",
+   "k": "Who",
    "h": "Dhrupad singer",
-   "t": "A master of the Dagar vani school of dhrupad, from the 19th generation of the Dagar family.",
+   "t": "A master of the Dagar family, which kept this oldest form of Hindustani vocal music alive.",
    "s": [
     [
-     "Wikipedia: Rahim Fahimuddin Dagar",
-     "https://en.wikipedia.org/wiki/Rahim_Fahimuddin_Dagar"
+     "The Tribune, 2011",
+     "https://www.tribuneindia.com/2011/20110807/spectrum/book5.htm"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Honours",
-   "t": "Padma Bhushan in 2008 and the Sangeet Natak Akademi Fellowship in 2010.",
+   "k": "Who",
+   "h": "Awards",
+   "t": "Padma Bhushan in 2008 (standard text). He died in July 2011.",
    "s": [
     [
-     "Wikipedia: Rahim Fahimuddin Dagar",
-     "https://en.wikipedia.org/wiki/Rahim_Fahimuddin_Dagar"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Life",
-   "t": "Born in Alwar in 1927 and died in July 2011, which is why the name was in the news.",
-   "s": [
-    [
-     "Wikipedia: Rahim Fahimuddin Dagar",
-     "https://en.wikipedia.org/wiki/Rahim_Fahimuddin_Dagar"
+     "Obituary note, July 2011",
+     "https://rudraveena.org/theBlog/oriental-traditional-music.blogspot.com/2011/07/ustad-rahim-fahimuddin-dagar-1927-2011.html"
     ]
    ],
    "top": 1
