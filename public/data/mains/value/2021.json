@@ -2667,94 +2667,108 @@
  ],
  "cse-mains-2021-gs2-07": [
   {
-   "k": "data",
-   "h": "Need: training without practice",
-   "t": "Only 4.4% of young workers are formally trained, and 65% of firms report skill gaps.",
+   "k": "Why the idea is sound",
+   "h": "Reason for dropping out",
+   "t": "44% of out-of-school teenagers left to add to family income. Pay while learning meets this directly.",
    "s": [
     [
-     "Drishti IAS: Skills for the future",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/skill-development-for-future-ready-competencies"
+     "PRS on the education budget, 2026-27",
+     "https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-Education.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Need: degrees without skill",
-   "t": "75% of colleges and universities are not industry-ready (TeamLease, January 2026).",
+   "k": "Why the idea is sound",
+   "h": "Skill from real work",
+   "t": "Factories teach what a classroom cannot (our reading).",
    "s": [
     [
-     "Drishti IAS: Reimagining higher education",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reimagining-higher-education-in-india"
+     "PIB on apprenticeship, March 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2243987&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Earn while learning today",
-   "t": "The National Apprenticeship Promotion Scheme shares the stipend. Apprenticeship-embedded degrees are allowed.",
+   "k": "Why the idea is sound",
+   "h": "Gandhi’s Nai Talim",
+   "t": "Learning through craft, with the craft meeting part of the cost (standard text).",
    "s": [
     [
-     "Drishti IAS: Bridging India’s skill gap",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/bridging-india-s-skill-gap"
+     "Economic Survey 2025-26, chapter 11",
+     "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap11.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Where it stands",
+   "h": "Apprentices",
+   "t": "17 lakh in 2025 under two schemes, small beside a workforce of over 50 crore (our reading).",
+   "s": [
+    [
+     "PIB on apprenticeship, March 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2243987&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Where it stands",
+   "h": "Small firms",
+   "t": "NAPS-2 had 25,423 establishments and NATS 16,400.",
+   "s": [
+    [
+     "PIB on apprenticeship, March 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2243987&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Where it stands",
+   "h": "Training without work",
+   "t": "Only 41% of short-term PMKVY trainees were placed.",
+   "s": [
+    [
+     "PRS on the CAG report on PMKVY, 2025",
+     "https://prsindia.org/files/policy/policy_committee_reports/CAG_Summary-PMKVY.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "What weakens it",
+   "h": "Low pay",
+   "t": "₹5,000 to ₹9,000 a month. A council in 2025 asked for ₹6,800 to ₹12,300, linked to prices.",
+   "s": [
+    [
+     "PIB on apprentices’ stipend, May 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2131391&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "What weakens it",
+   "h": "Cheap labour",
+   "t": "Some firms use trainees as helpers (our reading).",
+   "s": [
+    [
+     "PIB on apprentices’ stipend, May 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2131391&reg=48&lang=2"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Limit: too few places",
-   "t": "Only 27.73 lakh apprentices joined in five years.",
+   "k": "way",
+   "h": "Credit for work",
+   "t": "Count tested work hours toward a degree in every State university (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Bridging India’s skill gap",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/bridging-india-s-skill-gap"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Limit: small firms",
-   "t": "Small firms see paperwork and cost, and fear that the trainee will leave.",
-   "s": [
-    [
-     "Drishti IAS: Skills for the future",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/skill-development-for-future-ready-competencies"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Limit: exploitation",
-   "t": "Some trainees are used as cheap labour, with little teaching.",
-   "s": [
-    [
-     "Drishti IAS: Bridging India’s skill gap",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/bridging-india-s-skill-gap"
-    ]
-   ]
-  },
-  {
-   "k": "practice",
-   "h": "Skill Impact Bond",
-   "t": "Money follows results: 75% of trainees got jobs.",
-   "s": [
-    [
-     "Drishti IAS: Skill Impact Bond",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/skill-impact-bonds"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "practice",
-   "h": "School workshops",
-   "t": "Under Samagra Shiksha, over 25,000 schools teach job skills to 35.5 lakh students. Nearby schools share one lab.",
-   "s": [
-    [
-     "Drishti IAS: India’s skill ecosystem, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/empowering-indias-skill-ecosystem"
+     "PIB on apprenticeship, March 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2243987&reg=48&lang=2"
     ]
    ],
    "top": 1
@@ -2762,178 +2776,128 @@
   {
    "k": "way",
    "h": "Shared apprentices",
-   "t": "Let a group of small firms train and pay one batch together.",
+   "t": "Let a cluster of small firms hire one trainee together (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Bridging India’s skill gap",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/bridging-india-s-skill-gap"
+     "PIB on apprenticeship, March 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2243987&reg=48&lang=2"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "A log book for learning",
-   "t": "Pay the State’s part of the stipend only if skills taught are recorded each month.",
-   "s": [
-    [
-     "Drishti IAS: Skill Impact Bond",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/skill-impact-bonds"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Credits for work",
-   "t": "Count work hours towards the diploma or degree.",
-   "s": [
-    [
-     "Drishti IAS: India’s education and job crisis",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/addressing-indias-education-and-job-crisis"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2021-gs2-06": [
   {
-   "k": "data",
-   "h": "Moral duty",
-   "t": "Article 47 asks the State to raise nutrition and public health. Article 21 includes health.",
+   "k": "Moral duty of a welfare State",
+   "h": "Constitution",
+   "t": "Article 47: raising nutrition and public health is among the primary duties of the State.",
    "s": [
     [
-     "Drishti IAS: Mains 2024 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/general-studies-paper-2-2024"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Precondition: poverty (SDG 1)",
-   "t": "Families still pay 42.7% of health costs from their pockets. Illness pushes many into debt.",
-   "s": [
-    [
-     "Drishti IAS: India’s healthcare system, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-healthcare-system"
+     "Text of Article 47",
+     "https://www.constitutionofindia.net/articles/article-47-duty-of-the-state-to-raise-the-level-of-nutrition-and-the-standard-of-living-and-to-improve-public-health/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Precondition: health (SDG 3)",
-   "t": "Deaths of mothers fell from 130 to 87 per lakh births between 2014-16 and 2022-24, mainly through basic care.",
+   "k": "Moral duty of a welfare State",
+   "h": "Right to life",
+   "t": "Paschim Banga Khet Mazdoor Samity, 1996: failure to give emergency care breaks Article 21 (standard text).",
    "s": [
     [
-     "Drishti IAS: India’s healthcare system, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-healthcare-system"
+     "Text of Article 21",
+     "https://www.constitutionofindia.net/articles/article-21-protection-of-life-and-personal-liberty/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Precondition: education (SDG 4)",
-   "t": "A child who is ill or underfed learns less. 29.3% of children under five are stunted.",
+   "k": "Base for sustainable development",
+   "h": "Goal 3 and others",
+   "t": "Healthy people learn, work and escape debt, so health carries Goals 1, 4 and 8 (our reading).",
    "s": [
     [
-     "Drishti IAS: NFHS-6 and nutrition",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/building-a-nutritionally-secure-india"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Precondition: gender (SDG 5)",
-   "t": "Antenatal care has reached 95.9% of mothers through local centres and ASHAs.",
-   "s": [
-    [
-     "Drishti IAS: NFHS-6 and nutrition",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/building-a-nutritionally-secure-india"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "A primary care success",
-   "t": "One area led by Community Health Officers has had no preventable death of a mother or child since 2024.",
-   "s": [
-    [
-     "Drishti IAS: Journey to universal health coverage",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-journey-towards-universal-health-coverage"
+     "Lancet Commission on India’s health system, 2026",
+     "https://cppg.gim.ac.in/wp-content/uploads/2026/01/Lancet-India-Commission_full-report_compressed.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "The structure",
-   "t": "1.87 lakh Ayushman Arogya Mandirs, 30,817 of them in tribal districts.",
+   "k": "Base for sustainable development",
+   "h": "Protects income",
+   "t": "Families still pay 42.7% of all health spending.",
    "s": [
     [
-     "Drishti IAS: India’s healthcare system, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-healthcare-system"
+     "National Health Accounts 2023-24, PIB",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2348661&reg=1&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Weak point",
-   "t": "70% to 80% shortage of specialists at Community Health Centres makes referral fail.",
+   "k": "Base for sustainable development",
+   "h": "Early alarm",
+   "t": "A nearby clinic spots an outbreak first. Covid-19 showed this (our reading).",
    "s": [
     [
-     "Drishti IAS: India’s healthcare system, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-healthcare-system"
+     "Lancet Commission on India’s health system, 2026",
+     "https://cppg.gim.ac.in/wp-content/uploads/2026/01/Lancet-India-Commission_full-report_compressed.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Primary care is not enough alone",
-   "t": "Clean air, water and food matter too. Air pollution caused 1.67 million deaths in India in 2019.",
+   "k": "Where it stands",
+   "h": "Growing",
+   "t": "1.87 lakh Arogya Mandirs, with 14 free tests at sub-centres and 63 at primary health centres.",
    "s": [
     [
-     "Drishti IAS: Towards universal health coverage",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/towards-universal-health-coverage"
+     "National Health Accounts 2023-24, PIB",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2348661&reg=1&lang=1"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "committee",
-   "h": "High Level Expert Group, 2011",
-   "t": "Asked that about 70% of health spending go to primary care.",
+   "k": "Where it stands",
+   "h": "Weak spots",
+   "t": "Absence of 25% to 40% of doctors, by one estimate.",
    "s": [
     [
-     "Down To Earth: Universal health scare, 2012",
-     "https://www.downtoearth.org.in/coverage/health/universal-health-scare-39099"
+     "Lancet Commission on India’s health system, 2026",
+     "https://cppg.gim.ac.in/wp-content/uploads/2026/01/Lancet-India-Commission_full-report_compressed.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Two-thirds for primary care",
-   "t": "Move towards this share, as the National Health Policy, 2017 also says.",
+   "h": "Two-thirds rule",
+   "t": "Health Policy 2017 asked for two-thirds of money for primary care. It is 51% now, so set a date.",
    "s": [
     [
-     "Down To Earth: Universal health scare, 2012",
-     "https://www.downtoearth.org.in/coverage/health/universal-health-scare-39099"
+     "PRS on the health budget, 2026-27",
+     "https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-Health.pdf"
     ],
     [
-     "Drishti IAS: India’s healthcare system, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-healthcare-system"
+     "National Health Accounts 2023-24, PIB",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2348661&reg=1&lang=1"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Close the loop",
-   "t": "The hospital sends the patient’s record back to the village team for follow-up.",
+   "h": "Urban clinics",
+   "t": "One clinic for each 15,000 slum residents, open in the evening (our suggestion).",
    "s": [
     [
-     "Drishti IAS: India’s healthcare system, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-healthcare-system"
+     "Lancet Commission on India’s health system, 2026",
+     "https://cppg.gim.ac.in/wp-content/uploads/2026/01/Lancet-India-Commission_full-report_compressed.pdf"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2021-gs2-10": [

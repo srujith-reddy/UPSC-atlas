@@ -2380,134 +2380,116 @@
  ],
  "cse-mains-2018-gs2-07": [
   {
-   "k": "data",
-   "h": "Why community level",
-   "t": "71% of old people and most poor families live in villages. Only 39% of rural people have a test centre within reach.",
+   "k": "Why local care comes first",
+   "h": "Prevention is cheap",
+   "t": "Sugar, pressure and TB can be found at the door before they need a hospital (our reading).",
    "s": [
     [
-     "Drishti IAS: NITI Aayog on senior care",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/senior-care-reforms-in-india-niti-aayog"
+     "Health Ministry on 12 years of care, August 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc2026812952101.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Proof from India",
+   "h": "Gadchiroli",
+   "t": "Village women with simple training brought infant deaths down by 74% in 15 years.",
+   "s": [
+    [
+     "Study of home-based newborn care, Gadchiroli",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC5491946"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Proof from India",
+   "h": "TB in the village",
+   "t": "25 crore people were covered by a community drive, which found 48.64 lakh cases.",
+   "s": [
+    [
+     "PIB on the WHO TB report, November 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335615&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Proof from India",
+   "h": "Kerala",
+   "t": "Palliative care run by neighbours and panchayats (standard text).",
+   "s": [
+    [
+     "Lancet Commission on India’s health system, 2026",
+     "https://cppg.gim.ac.in/wp-content/uploads/2026/01/Lancet-India-Commission_full-report_compressed.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "What exists",
+   "h": "Arogya Mandirs",
+   "t": "1.87 lakh centres in November 2026, with over 540 crore visits by August.",
+   "s": [
+    [
+     "National Health Accounts 2023-24, PIB",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2348661&reg=1&lang=1"
     ],
     [
-     "Drishti IAS: Healthcare in rural India, 2024",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/state-of-healthcare-in-rural-india-2024"
+     "Health Ministry on 12 years of care, August 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc2026812952101.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Most care is basic",
-   "t": "High Level Expert Group (2011) wanted about 70% of spending on primary care.",
+   "k": "Limits",
+   "h": "ASHA’s pay",
+   "t": "She is still called a volunteer and paid by task (standard text).",
    "s": [
     [
-     "Down To Earth: Universal health scare, 2012",
-     "https://www.downtoearth.org.in/coverage/health/universal-health-scare-39099"
-    ]
-   ]
-  },
-  {
-   "k": "practice",
-   "h": "ASHAs and mothers",
-   "t": "Local workers helped take antenatal care to 95.9% and full immunisation to 82.6%.",
-   "s": [
-    [
-     "Drishti IAS: NFHS-6 and nutrition",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/building-a-nutritionally-secure-india"
+     "Health Ministry on 12 years of care, August 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc2026812952101.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "practice",
-   "h": "Ni-kshay Mitras",
-   "t": "3.78 lakh volunteers gave food baskets to 20 lakh TB patients.",
+   "k": "Limits",
+   "h": "Referral",
+   "t": "Local care fails if the next hospital has no specialist: 80% are missing in rural centres.",
    "s": [
     [
-     "Drishti IAS: Journey to universal health coverage",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-journey-towards-universal-health-coverage"
+     "Standing Committee on health care, August 2026",
+     "https://prsindia.org/files/policy/policy_committee_reports/SCR_Summary_Healthcare_Facilities.pdf"
     ]
    ],
    "top": 1
-  },
-  {
-   "k": "practice",
-   "h": "Kerala",
-   "t": "Panchayats run local health centres and home care under the People’s Plan.",
-   "s": [
-    [
-     "SDG16 Plus on Kerala",
-     "https://www.sdg16.plus/policies/participatory-development-plan-kerala-india/"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "Ayushman Arogya Mandirs",
-   "t": "1.87 lakh centres with 172 medicines and 63 tests at the primary level.",
-   "s": [
-    [
-     "Drishti IAS: India’s healthcare system, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-healthcare-system"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Local health needs differ",
-   "t": "Sickle cell in tribal areas, fluoride in some villages and heat in cities need local plans.",
-   "s": [
-    [
-     "Drishti IAS: India’s healthcare system, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-healthcare-system"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Limits",
-   "t": "20% of rural homes report no drains, and 43% have no proper waste disposal. Health cannot come from clinics alone.",
-   "s": [
-    [
-     "Drishti IAS: Healthcare in rural India, 2024",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/state-of-healthcare-in-rural-india-2024"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Community care needs back-up",
-   "t": "70% to 80% of specialists are missing at Community Health Centres.",
-   "s": [
-    [
-     "Drishti IAS: India’s healthcare system, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-healthcare-system"
-    ]
-   ]
   },
   {
    "k": "way",
-   "h": "Village health plan",
-   "t": "The Gram Sabha sets three health goals a year, with free funds from the health mission.",
+   "h": "Untied village fund",
+   "t": "Let the health committee spend on what the village lacks, with public accounts (our suggestion).",
    "s": [
     [
-     "SDG16 Plus on Kerala",
-     "https://www.sdg16.plus/policies/participatory-development-plan-kerala-india/"
+     "Lancet Commission on India’s health system, 2026",
+     "https://cppg.gim.ac.in/wp-content/uploads/2026/01/Lancet-India-Commission_full-report_compressed.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Fair pay for ASHAs",
-   "t": "A fixed wage and social security, with a path to become a nurse.",
+   "h": "Career for ASHA",
+   "t": "Bridge course from ASHA to nurse (our suggestion).",
    "s": [
     [
-     "Drishti IAS: India’s healthcare system, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-healthcare-system"
+     "Lancet Commission on India’s health system, 2026",
+     "https://cppg.gim.ac.in/wp-content/uploads/2026/01/Lancet-India-Commission_full-report_compressed.pdf"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2018-gs1-09": [

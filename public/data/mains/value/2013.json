@@ -2586,131 +2586,132 @@
  ],
  "cse-mains-2013-gs2-15": [
   {
-   "k": "data",
-   "h": "The health goals",
-   "t": "Goal 4: child mortality. Goal 5: maternal health. Goal 6: HIV/AIDS, malaria, TB and other diseases.",
+   "k": "The health goals",
+   "h": "Goal 4",
+   "t": "Cut child deaths by two-thirds (standard text).",
    "s": [
     [
-     "MoSPI: Millennium Development Goals, 2015",
-     "https://www.mospi.gov.in/sites/default/files/statistical_year_book_india_2015/ch45.pdf"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Goal 4: narrow miss",
-   "t": "Under-five deaths fell from 125 per 1,000 births (1990) to 49 (2013). The target was 42.",
-   "s": [
-    [
-     "MoSPI: Millennium Development Goals, 2015",
-     "https://www.mospi.gov.in/sites/default/files/statistical_year_book_india_2015/ch45.pdf"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Goal 5: progress, but short",
-   "t": "Maternal deaths fell to 167 per lakh births (2011-13). The target was 109.",
-   "s": [
-    [
-     "MoSPI: Millennium Development Goals, 2015",
-     "https://www.mospi.gov.in/sites/default/files/statistical_year_book_india_2015/ch45.pdf"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Goal 6: HIV reversed",
-   "t": "New infections fell 57%, from 2.74 lakh (2000) to 1.16 lakh (2011).",
-   "s": [
-    [
-     "MoSPI: Millennium Development Goals, 2015",
-     "https://www.mospi.gov.in/sites/default/files/statistical_year_book_india_2015/ch45.pdf"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Goal 6: malaria and TB",
-   "t": "Malaria cases fell from 2.12 per 1,000 (2001) to 0.72 (2013). TB deaths halved, from 38 to 19 per lakh.",
-   "s": [
-    [
-     "MoSPI: Millennium Development Goals, 2015",
-     "https://www.mospi.gov.in/sites/default/files/statistical_year_book_india_2015/ch45.pdf"
+     "Statistics Ministry, MDG target year factsheet",
+     "https://www.mospi.gov.in/sites/default/files/publication_reports/MDG_Target_year_factsheet-India_3aug17.pdf"
     ]
    ]
   },
   {
-   "k": "scheme",
-   "h": "Government action",
-   "t": "National Rural Health Mission (2005) with ASHAs, Janani Suraksha Yojana, free care for mothers and babies (2011), and DOTS for TB.",
+   "k": "The health goals",
+   "h": "Goal 5",
+   "t": "Cut deaths of mothers by three-fourths (standard text).",
    "s": [
     [
-     "Drishti IAS: Institutional deliveries",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/institutional-deliveries-in-india"
-    ],
-    [
-     "Drishti IAS: India’s battle against TB",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-s-battle-against-tuberculosis"
+     "Statistics Ministry, MDG target year factsheet",
+     "https://www.mospi.gov.in/sites/default/files/publication_reports/MDG_Target_year_factsheet-India_3aug17.pdf"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Uneven success",
-   "t": "A few northern and central States carried most of the deaths of mothers and infants.",
+   "k": "The health goals",
+   "h": "Goal 6",
+   "t": "Halt HIV, malaria and other diseases (standard text).",
    "s": [
     [
-     "Drishti IAS: Institutional deliveries",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/institutional-deliveries-in-india"
+     "Statistics Ministry, MDG target year factsheet",
+     "https://www.mospi.gov.in/sites/default/files/publication_reports/MDG_Target_year_factsheet-India_3aug17.pdf"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "What came next",
-   "t": "The Sustainable Development Goals (2015 to 2030). Maternal deaths are down to 87 per lakh births (2022-24), and the goal is 70.",
+   "k": "Final score",
+   "h": "Children: nearly",
+   "t": "Under-five deaths 43 in 2015 against a target of 42. Infants 37 against 27.",
    "s": [
     [
-     "Drishti IAS: India’s healthcare system, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-healthcare-system"
-    ],
-    [
-     "Drishti IAS: Trends in maternal mortality",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/trends-in-maternal-mortality-1"
+     "Statistics Ministry, MDG target year factsheet",
+     "https://www.mospi.gov.in/sites/default/files/publication_reports/MDG_Target_year_factsheet-India_3aug17.pdf"
     ]
    ],
    "top": 1
+  },
+  {
+   "k": "Final score",
+   "h": "Mothers: not met",
+   "t": "167 per lakh births in 2011-13, against a target of 109.",
+   "s": [
+    [
+     "Statistics Ministry, MDG target year factsheet",
+     "https://www.mospi.gov.in/sites/default/files/publication_reports/MDG_Target_year_factsheet-India_3aug17.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Final score",
+   "h": "Disease: met",
+   "t": "Trend of HIV, malaria and TB was reversed.",
+   "s": [
+    [
+     "Statistics Ministry, MDG target year factsheet",
+     "https://www.mospi.gov.in/sites/default/files/publication_reports/MDG_Target_year_factsheet-India_3aug17.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Actions that worked",
+   "h": "ASHA and hospital birth",
+   "t": "Cash for hospital delivery under JSY, and a health worker in each village (standard text).",
+   "s": [
+    [
+     "PIB on safe motherhood, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2292344&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Actions that worked",
+   "h": "Gadchiroli",
+   "t": "Trained village women cut infant deaths from 120 to 31 per 1,000 between 1988 and 2003. ASHAs later learnt this.",
+   "s": [
+    [
+     "Study of home-based newborn care, Gadchiroli",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC5491946"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Since then",
+   "h": "Mothers",
+   "t": "Deaths are down to 87 per lakh births in 2022-24.",
+   "s": [
+    [
+     "PIB on safe motherhood, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2292344&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Since then",
+   "h": "Under-five",
+   "t": "28 per 1,000 in 2023.",
+   "s": [
+    [
+     "Health Ministry on 12 years of care, August 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc2026812952101.pdf"
+    ]
+   ]
   },
   {
    "k": "way",
-   "h": "Target the worst districts",
-   "t": "Send staff and funds first to districts with the highest deaths, with monthly review.",
+   "h": "First month of life",
+   "t": "Newborns are 17 of those 28 deaths, so put warm care units in each block (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Institutional deliveries",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/institutional-deliveries-in-india"
-    ],
-    [
-     "Drishti IAS: Aspirational model and UNDP",
-     "https://www.drishtiias.com/loksabha-rajyasabha-discussions/the-big-picture-aspirational-model-inspiration-for-the-world"
+     "Health Ministry on 12 years of care, August 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc2026812952101.pdf"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Review every death",
-   "t": "Ask why each mother or baby died, and fix the cause locally.",
-   "s": [
-    [
-     "Drishti IAS: Maternal healthcare in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/maternal-healthcare-in-india"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2013-gs2-09": [

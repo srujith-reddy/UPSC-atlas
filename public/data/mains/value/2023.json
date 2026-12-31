@@ -2469,268 +2469,222 @@
  ],
  "cse-mains-2023-gs2-06": [
   {
-   "k": "data",
-   "h": "Inadequate: health money",
-   "t": "Public health spending was 1.43% of GDP in 2023-24. The National Health Policy, 2017 had set 2.5%.",
+   "k": "How the neglect shows",
+   "h": "Education",
+   "t": "4.1% of GDP, against 5.2% in Germany and 6% in South Africa.",
    "s": [
     [
-     "Drishti IAS: India’s healthcare system, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-healthcare-system"
+     "PRS on the education budget, 2026-27",
+     "https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-Education.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Inadequate: education money",
-   "t": "The Centre’s education spending fell from 0.47% of GDP in 2016-17 to 0.33% in 2024-25. The goal for all governments is 6%.",
+   "k": "How the neglect shows",
+   "h": "Health",
+   "t": "1.8% of GDP, against India’s own target of 2.5%.",
    "s": [
     [
-     "Drishti IAS: India’s education and job crisis",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/addressing-indias-education-and-job-crisis"
+     "PRS on the health budget, 2026-27",
+     "https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-Health.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Inadequate: learning",
-   "t": "Only about 27% of rural Class 3 children could read a Class 2 text.",
+   "k": "How the neglect shows",
+   "h": "Skill money unused",
+   "t": "About 20% of PMKVY funds given to States in 2016-24 lay unspent.",
    "s": [
     [
-     "Drishti IAS: India’s education and job crisis",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/addressing-indias-education-and-job-crisis"
+     "PRS on the CAG report on PMKVY, 2025",
+     "https://prsindia.org/files/policy/policy_committee_reports/CAG_Summary-PMKVY.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Inadequate: formal skill",
-   "t": "Only 4.4% of young workers have formal training (Economic Survey 2023-24).",
+   "k": "What it costs",
+   "h": "Learning",
+   "t": "37% in maths at Class 9.",
    "s": [
     [
-     "Drishti IAS: Skills for the future",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/skill-development-for-future-ready-competencies"
+     "The Federal on the PARAKH survey, 2024",
+     "https://thefederal.com/category/education/parakh-2024-survey-learning-gaps-indian-school-students-196870"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Inadequate: early years",
-   "t": "29.3% of children under five are stunted (NFHS-6, 2023-24).",
+   "k": "What it costs",
+   "h": "Work",
+   "t": "Youth unemployment of 15.9% beside firms that cannot find skilled hands.",
    "s": [
     [
-     "Drishti IAS: NFHS-6 and nutrition",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/building-a-nutritionally-secure-india"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "What exists",
-   "t": "NIPUN Bharat for basic reading and maths, Ayushman Arogya Mandirs, POSHAN Abhiyaan, and PMKVY 4.0.",
-   "s": [
-    [
-     "Drishti IAS: India’s education and job crisis",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/addressing-indias-education-and-job-crisis"
-    ],
-    [
-     "Drishti IAS: India’s healthcare system, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-healthcare-system"
-    ],
-    [
-     "Drishti IAS: India’s skill ecosystem, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/empowering-indias-skill-ecosystem"
-    ]
-   ]
-  },
-  {
-   "k": "practice",
-   "h": "What works: midday meals",
-   "t": "Children who got meals through primary school scored 18% higher in reading.",
-   "s": [
-    [
-     "VoxDev: midday meals and learning",
-     "https://voxdev.org/topic/education/midday-meals-india-improve-childrens-learning-outcomes"
+     "World Bank, India poverty brief, October 2026",
+     "https://documents1.worldbank.org/curated/en/099722104222534584/pdf/IDU-25f34333-d3a3-44ae-8268-86830e3bc5a5.pdf"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "First 1,000 days",
-   "t": "Join food, health visits and crèches for each mother and child under two.",
+   "h": "Early years first",
+   "t": "A trained teacher in each Anganwadi, as brain growth is fastest before six (our suggestion).",
    "s": [
     [
-     "Drishti IAS: NFHS-6 and nutrition",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/building-a-nutritionally-secure-india"
+     "Economic Survey 2025-26, chapter 11",
+     "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap11.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Reading by Class 3",
-   "t": "Put the best teachers in Classes 1 to 3, with a yearly public report for each block.",
+   "h": "Fixed calendar for hiring",
+   "t": "Fill teacher and nurse posts each June (our suggestion).",
    "s": [
     [
-     "Drishti IAS: India’s education and job crisis",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/addressing-indias-education-and-job-crisis"
+     "PRS on the education budget, 2026-27",
+     "https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-Education.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "A spending path in law",
-   "t": "Fix yearly steps towards 2.5% of GDP for health and 6% for education.",
+   "h": "Skill maps",
+   "t": "District list of jobs in demand each year, to decide courses (our suggestion).",
    "s": [
     [
-     "Drishti IAS: India’s healthcare system, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-healthcare-system"
-    ],
-    [
-     "Drishti IAS: India’s education and job crisis",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/addressing-indias-education-and-job-crisis"
+     "PRS on the CAG report on PMKVY, 2025",
+     "https://prsindia.org/files/policy/policy_committee_reports/CAG_Summary-PMKVY.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Skills inside school",
-   "t": "One trade for every child from Class 9, with a paid summer in a local firm (our suggestion).",
+   "h": "Learn at any age",
+   "t": "A training voucher for each worker every five years (our suggestion).",
    "s": [
     [
-     "Drishti IAS: India’s skill ecosystem, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/empowering-indias-skill-ecosystem"
+     "PIB on apprenticeship, March 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2243987&reg=48&lang=2"
     ]
    ]
   }
  ],
  "cse-mains-2023-gs2-18": [
   {
-   "k": "data",
-   "h": "Supply has grown",
-   "t": "28.17 lakh people were trained under PMKVY 4.0 by June 2026.",
+   "k": "Has supply gone up?",
+   "h": "Yes",
+   "t": "About 1.1 crore people went through PMKVY from 2015 to 2022 (standard text). Apprentices reached 17 lakh in 2025.",
    "s": [
     [
-     "Drishti IAS: India’s skill ecosystem, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/empowering-indias-skill-ecosystem"
+     "PRS on the CAG report on PMKVY, 2025",
+     "https://prsindia.org/files/policy/policy_committee_reports/CAG_Summary-PMKVY.pdf"
+    ],
+    [
+     "PIB on apprenticeship, March 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2243987&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Employability is rising",
-   "t": "It rose from 46% in 2020 to 56.4% in 2026 (India Skills Report).",
+   "k": "Has supply gone up?",
+   "h": "Quality in doubt",
+   "t": "Only 13% of batches since 2018 met the rule on Aadhaar attendance.",
    "s": [
     [
-     "Drishti IAS: India’s skill ecosystem, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/empowering-indias-skill-ecosystem"
+     "PRS on the CAG report on PMKVY, 2025",
+     "https://prsindia.org/files/policy/policy_committee_reports/CAG_Summary-PMKVY.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "But the link to jobs is weak",
-   "t": "Over half of graduates work in jobs that need low skills (Economic Survey 2024-25).",
+   "k": "The chain and its broken links",
+   "h": "Education to skill",
+   "t": "Few teenagers learn a trade in school, and maths is weak, so later training is shallow (our reading).",
    "s": [
     [
-     "Drishti IAS: Skills for the future",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/skill-development-for-future-ready-competencies"
+     "The Federal on the PARAKH survey, 2024",
+     "https://thefederal.com/category/education/parakh-2024-survey-learning-gaps-indian-school-students-196870"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Education without work",
-   "t": "Nearly 40% of graduates aged 15 to 25 are unemployed (State of Working India 2026).",
+   "k": "The chain and its broken links",
+   "h": "Skill to job",
+   "t": "Courses were chosen without a study of local demand, said CAG. Placement was 41%.",
    "s": [
     [
-     "Drishti IAS: India’s education and job crisis",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/addressing-indias-education-and-job-crisis"
+     "PRS on the CAG report on PMKVY, 2025",
+     "https://prsindia.org/files/policy/policy_committee_reports/CAG_Summary-PMKVY.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Weak base",
-   "t": "Skill training is hard to give when only about 27% of rural Class 3 children can read a Class 2 text.",
+   "k": "The chain and its broken links",
+   "h": "Job to skill",
+   "t": "Small, informal firms pay no more for a certificate (our reading).",
    "s": [
     [
-     "Drishti IAS: India’s education and job crisis",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/addressing-indias-education-and-job-crisis"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Industry stays away",
-   "t": "Only 27.73 lakh apprentices were taken in five years under the apprenticeship scheme.",
-   "s": [
-    [
-     "Drishti IAS: Bridging India’s skill gap",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/bridging-india-s-skill-gap"
-    ]
-   ]
-  },
-  {
-   "k": "practice",
-   "h": "Paying for jobs, not seats: Skill Impact Bond",
-   "t": "75% of trainees got jobs and 60% stayed for over three months. 72% of trainees were women.",
-   "s": [
-    [
-     "Drishti IAS: Skill Impact Bond",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/skill-impact-bonds"
+     "PRS on the CAG report on PMKVY, 2025",
+     "https://prsindia.org/files/policy/policy_committee_reports/CAG_Summary-PMKVY.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "The chain",
-   "t": "School gives basic learning, training gives a trade, and the firm gives practice. A break at any point wastes the rest.",
+   "k": "Where the chain holds",
+   "h": "Banking, autos, electronics",
+   "t": "Apprenticeship is strongest here, as industry itself trains.",
    "s": [
     [
-     "Drishti IAS: India’s education and job crisis",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/addressing-indias-education-and-job-crisis"
+     "PIB on apprenticeship, March 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2243987&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Pay trainers on retention",
-   "t": "Release the last part of fees only when a trainee has kept a job for six months.",
+   "h": "Industry writes the course",
+   "t": "Firms that design a course must interview its graduates (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Skill Impact Bond",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/skill-impact-bonds"
+     "PRS on the CAG report on PMKVY, 2025",
+     "https://prsindia.org/files/policy/policy_committee_reports/CAG_Summary-PMKVY.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Courses made with local firms",
-   "t": "Each district skill plan should follow real vacancies, reviewed every year.",
+   "h": "Track for one year",
+   "t": "Use provident fund records to see who is still at work (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Bridging India’s skill gap",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/bridging-india-s-skill-gap"
+     "PRS on the CAG report on PMKVY, 2025",
+     "https://prsindia.org/files/policy/policy_committee_reports/CAG_Summary-PMKVY.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Credits that move",
-   "t": "Let a trade certificate count towards a degree under the National Credit Framework.",
+   "h": "Bridge course in maths and language",
+   "t": "Before any trade course (our suggestion).",
    "s": [
     [
-     "Drishti IAS: India’s education and job crisis",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/addressing-indias-education-and-job-crisis"
+     "The Federal on the PARAKH survey, 2024",
+     "https://thefederal.com/category/education/parakh-2024-survey-learning-gaps-indian-school-students-196870"
     ]
    ]
   }

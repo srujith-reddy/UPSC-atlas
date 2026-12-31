@@ -2143,413 +2143,366 @@
  ],
  "cse-mains-2020-gs1-20": [
   {
-   "k": "scheme",
+   "k": "What digital tools added",
    "h": "DIKSHA",
-   "t": "18.23 crore course enrolments. It also trains teachers and links textbooks by QR codes.",
+   "t": "2.25 crore users, 575 crore learning sessions and QR codes in 7,687 textbooks.",
    "s": [
     [
-     "Drishti IAS: India’s digital transformation",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-digital-transformation-and-growth-story"
+     "PIB on DIKSHA, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026628904201.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
+   "k": "What digital tools added",
    "h": "SWAYAM",
-   "t": "Over 18,500 courses from leading institutions, with 53.7 lakh certificates.",
+   "t": "5.80 crore enrolments in free online courses by January 2026.",
    "s": [
     [
-     "Drishti IAS: India’s digital transformation",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-digital-transformation-and-growth-story"
+     "PIB on PM e-Vidya, March 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2237471&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "PM e-VIDYA",
-   "t": "Lessons on DTH television channels for children without the internet.",
+   "k": "What digital tools added",
+   "h": "For homes without internet",
+   "t": "48 SWAYAM Prabha TV channels run day and night.",
    "s": [
     [
-     "Drishti IAS: Right to Education at the crossroads",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/right-to-education-at-the-crossroads-of-equity-and-excellence"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "For teachers and governance",
-   "t": "UDISE+ gives data on every school. AI helpers such as Teacher Tara support classes.",
-   "s": [
-    [
-     "Drishti IAS: UDISE+ 2025-26",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/udise-and-performance-grading-index-20-2025-26"
-    ],
-    [
-     "Drishti IAS: Five years of NEP 2020",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/5-years-of-nep-2020"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Reach is growing",
-   "t": "69.9% of schools have computers and 67.4% have the internet (2025-26).",
-   "s": [
-    [
-     "Drishti IAS: UDISE+ 2025-26",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/udise-and-performance-grading-index-20-2025-26"
+     "PIB on PM e-Vidya, March 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2237471&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Phones are common",
-   "t": "Nearly 90% of rural children aged 14 to 16 have a smartphone at home. More boys (85.5%) than girls (79.4%) use it.",
+   "k": "What digital tools added",
+   "h": "Teachers",
+   "t": "DIKSHA gave 12.79 crore certificates, many for teacher training.",
    "s": [
     [
-     "Drishti IAS: ASER 2024",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/aser-2024-and-elementary-education"
+     "PIB on DIKSHA, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026628904201.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Limit: homes",
-   "t": "Only 25% of rural homes are digitally literate.",
+   "k": "Change in running schools",
+   "h": "Data",
+   "t": "UDISE+ gives a number to each child, so a dropout can be traced (standard text).",
    "s": [
     [
-     "Drishti IAS: Kerala, digitally literate State",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/kerala-first-digitally-literate-state-in-india"
+     "UDISE+ 2025-26, PIB",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2282141&reg=48&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Limit: learning",
-   "t": "Screens did not repair basics: only 45.8% of Class 8 children could solve basic arithmetic.",
+   "k": "What remains",
+   "h": "Devices",
+   "t": "30% of schools still had no computer in 2025-26.",
    "s": [
     [
-     "Drishti IAS: ASER 2024",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/aser-2024-and-elementary-education"
+     "UDISE+ 2025-26, PIB",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2282141&reg=48&lang=1"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Limit: health",
-   "t": "The Economic Survey 2025-26 warned about digital addiction among the young.",
+   "k": "What remains",
+   "h": "Homes",
+   "t": "About one in seven homes has no internet.",
    "s": [
     [
-     "ThePrint on Economic Survey 2025-26",
-     "https://theprint.in/health/economic-survey-flags-digital-addiction-risk-for-indias-youth-advocates-for-balance-over-bans/2839896/"
+     "National Sample Survey on telecom, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2132330&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "What remains",
+   "h": "Learning",
+   "t": "Tools did not by themselves lift maths: 37% in Class 9.",
+   "s": [
+    [
+     "The Federal on the PARAKH survey, 2024",
+     "https://thefederal.com/category/education/parakh-2024-survey-learning-gaps-indian-school-students-196870"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "What remains",
+   "h": "Too much screen",
+   "t": "The Economic Survey warns of digital addiction in the young.",
+   "s": [
+    [
+     "Economic Survey 2025-26, chapter 11",
+     "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap11.pdf"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Teacher first, screen second",
-   "t": "Use digital lessons in class with a teacher, not as homework alone.",
+   "h": "Teacher plus tablet",
+   "t": "Shared tablets used in class with a teacher, not alone at home (our suggestion).",
    "s": [
     [
-     "Drishti IAS: ASER 2024",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/aser-2024-and-elementary-education"
+     "PIB on DIKSHA, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026628904201.pdf"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Offline packs",
-   "t": "Load lessons on school tablets and local servers for places with weak networks.",
-   "s": [
-    [
-     "Drishti IAS: UDISE+ 2025-26",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/udise-and-performance-grading-index-20-2025-26"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2020-gs2-18": [
   {
-   "k": "data",
-   "h": "In line: all children (SDG 4.1)",
-   "t": "The policy aims at 100% enrolment from pre-school to secondary by 2030.",
+   "k": "Where NEP matches SDG 4",
+   "h": "4.1 School for all",
+   "t": "NEP wants 100% enrolment up to Class 12 by 2030.",
    "s": [
     [
-     "Drishti IAS: Mains 2020 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2020/gs-paper-2"
+     "PRS on the education budget, 2026-27",
+     "https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-Education.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "In line: early years (4.2)",
-   "t": "Three years of pre-school. Enrolment of three-year-olds rose from 68.1% (2018) to 77.4% (2024).",
+   "k": "Where NEP matches SDG 4",
+   "h": "4.2 Early years",
+   "t": "Classes for ages 3 to 6 join formal schooling in the 5+3+3+4 design.",
    "s": [
     [
-     "Drishti IAS: Mains 2020 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2020/gs-paper-2"
-    ],
-    [
-     "Drishti IAS: ASER 2024",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/aser-2024-and-elementary-education"
+     "Economic Survey 2025-26, chapter 11",
+     "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap11.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "In line: equity (4.5)",
-   "t": "A Gender Inclusion Fund, special zones, and residential schools, which now have 7.58 lakh girls.",
+   "k": "Where NEP matches SDG 4",
+   "h": "4.4 Skills",
+   "t": "Vocational work from Class 6 (standard text).",
    "s": [
     [
-     "Drishti IAS: Five years of NEP 2020",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/5-years-of-nep-2020"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "In line: skills (4.4)",
-   "t": "35.5 lakh students learn job skills in over 25,000 schools.",
-   "s": [
-    [
-     "Drishti IAS: India’s skill ecosystem, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/empowering-indias-skill-ecosystem"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "New structure",
-   "t": "5+3+3+4 stages, multiple entry and exit, a Credit Bank, and 50% college enrolment by 2035.",
-   "s": [
-    [
-     "Drishti IAS: Five years of NEP 2020",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/5-years-of-nep-2020"
-    ],
-    [
-     "Drishti IAS: India’s education and job crisis",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/addressing-indias-education-and-job-crisis"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Critical: money",
-   "t": "The policy asks for 6% of GDP. The Centre’s own share fell to 0.33% of GDP in 2024-25.",
-   "s": [
-    [
-     "Drishti IAS: India’s education and job crisis",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/addressing-indias-education-and-job-crisis"
+     "Economic Survey 2025-26, chapter 11",
+     "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap11.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Critical: far from target",
-   "t": "College enrolment is 30%, and secondary enrolment is 71.7%.",
+   "k": "Where NEP matches SDG 4",
+   "h": "4.5 Equity",
+   "t": "Gender Inclusion Fund and special zones for weak areas (standard text).",
    "s": [
     [
-     "Drishti IAS: India’s education and job crisis",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/addressing-indias-education-and-job-crisis"
-    ],
+     "Economic Survey 2025-26, chapter 11",
+     "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap11.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "Critical look",
+   "h": "Money",
+   "t": "4.1% of GDP is spent, while NEP asks for 6%.",
+   "s": [
     [
-     "Drishti IAS: UDISE+ 2025-26",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/udise-and-performance-grading-index-20-2025-26"
+     "PRS on the education budget, 2026-27",
+     "https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-Education.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Critical: federal worry",
-   "t": "States see a push to the centre in common tests such as CUET and in the language formula.",
+   "k": "Critical look",
+   "h": "Enrolment",
+   "t": "Secondary 71.7% in 2025-26. Full enrolment by 2030 looks hard.",
    "s": [
     [
-     "Drishti IAS: Five years of NEP 2020",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/5-years-of-nep-2020"
+     "UDISE+ 2025-26, PIB",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2282141&reg=48&lang=1"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Critical: slow reform",
-   "t": "The new regulator and the teacher education framework were delayed.",
+   "k": "Critical look",
+   "h": "Free education",
+   "t": "SDG 4 asks for 12 years free. The RTE Act still covers only ages 6 to 14 (standard text).",
    "s": [
     [
-     "Drishti IAS: Five years of NEP 2020",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/5-years-of-nep-2020"
+     "Text of Article 21A",
+     "https://www.constitutionofindia.net/articles/article-21a-right-to-education/"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Critical look",
+   "h": "Federal strain",
+   "t": "Dispute over three languages and PM SHRI funds with Tamil Nadu (standard text).",
+   "s": [
+    [
+     "PRS on the education budget, 2026-27",
+     "https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-Education.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Restructuring",
+   "h": "One regulator",
+   "t": "The 2025 Bill has three councils. NEP’s fourth, for funding, is left out.",
+   "s": [
+    [
+     "PRS on the Viksit Bharat Shiksha Adhishthan Bill, 2025",
+     "https://prsindia.org/billtrack/the-viksit-bharat-shiksha-adhishthan-bill-2025"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "State-level plans",
-   "t": "Let each State fix its own yearly targets under a common goal, with matching funds.",
+   "h": "Extend the right",
+   "t": "Amend the RTE Act to cover ages 3 to 18 in steps (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Five years of NEP 2020",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/5-years-of-nep-2020"
+     "Text of Article 21A",
+     "https://www.constitutionofindia.net/articles/article-21a-right-to-education/"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Protect the weakest schools",
-   "t": "Fill teacher posts in single-teacher schools before opening new model schools.",
-   "s": [
-    [
-     "Drishti IAS: India’s education and job crisis",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/addressing-indias-education-and-job-crisis"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2020-gs2-06": [
   {
-   "k": "data",
-   "h": "Maternal: gains",
-   "t": "Deaths of mothers fell to 87 per lakh births in 2022-24. Births in hospitals reached 90.6%.",
+   "k": "Maternal care: what policy did",
+   "h": "Fewer deaths",
+   "t": "From 130 per lakh births in 2014-16 to 87 in 2022-24.",
    "s": [
     [
-     "Drishti IAS: India’s healthcare system, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-healthcare-system"
-    ],
-    [
-     "Drishti IAS: NFHS-6 and nutrition",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/building-a-nutritionally-secure-india"
+     "PIB on safe motherhood, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2292344&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Maternal: gaps between States",
-   "t": "Kerala is below 70. Assam (195), Madhya Pradesh (173) and Uttar Pradesh (167) were far higher in the older count.",
+   "k": "Maternal care: what policy did",
+   "h": "Monthly doctor’s check",
+   "t": "7.91 crore women examined on the ninth of the month, and 1.24 crore high-risk cases found.",
    "s": [
     [
-     "Drishti IAS: Trends in maternal mortality",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/trends-in-maternal-mortality-1"
+     "PIB on safe motherhood, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2292344&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Maternal: quality",
-   "t": "Bleeding, infection and high blood pressure still kill, though all can be prevented.",
+   "k": "Maternal care: what policy did",
+   "h": "Gap",
+   "t": "Only 65.2% had four check-ups, and 37.8% took iron tablets for 180 days.",
    "s": [
     [
-     "Drishti IAS: Maternal healthcare in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/maternal-healthcare-in-india"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Geriatric: scale",
-   "t": "India will have about 347 million people above 60 by 2050.",
-   "s": [
-    [
-     "Drishti IAS: Keralam Senior Citizens Bill, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/keralam-senior-citizens-bill-2026-and-the-need-for-elderly-care"
+     "NFHS-6 key findings, May 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2266600&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Geriatric: need",
-   "t": "75% have a chronic disease, 71% live in villages, and only 18% had insurance.",
+   "k": "Geriatric care: the coming need",
+   "h": "Numbers",
+   "t": "10 crore elderly in 2011 to 23 crore in 2036.",
    "s": [
     [
-     "Drishti IAS: NITI Aayog on senior care",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/senior-care-reforms-in-india-niti-aayog"
-    ],
-    [
-     "Drishti IAS: Keralam Senior Citizens Bill, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/keralam-senior-citizens-bill-2026-and-the-need-for-elderly-care"
+     "PIB on the elderly population, March 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2244485&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Maternal schemes",
-   "t": "Janani Suraksha Yojana (2005), free delivery care (JSSK, 2011), and check-ups on the 9th of each month (PMSMA, 2016).",
+   "k": "Geriatric care: the coming need",
+   "h": "Health",
+   "t": "One in five has trouble with a daily task. Nearly a quarter have two or more illnesses.",
    "s": [
     [
-     "Drishti IAS: Institutional deliveries",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/institutional-deliveries-in-india"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "Geriatric schemes",
-   "t": "Vay Vandana cover for all above 70, Rashtriya Vayoshri Yojana for aids, and an old age pension.",
-   "s": [
-    [
-     "Drishti IAS: Journey to universal health coverage",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-journey-towards-universal-health-coverage"
-    ],
-    [
-     "PIB: National Council of Senior Citizens",
-     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1744553"
+     "India Ageing Report 2023, UNFPA",
+     "https://india.unfpa.org/sites/default/files/pub-pdf/20230926_india_ageing_report_2023_web_version_.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Link to social development",
-   "t": "Care of the old and of babies falls on women: 41% of women give care, against 21.4% of men. Better public care frees them to work.",
+   "k": "Geriatric care: the coming need",
+   "h": "Women alone",
+   "t": "54% of older women are widows, against 16% of men.",
    "s": [
     [
-     "Drishti IAS: Keralam Senior Citizens Bill, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/keralam-senior-citizens-bill-2026-and-the-need-for-elderly-care"
+     "India Ageing Report 2023, UNFPA",
+     "https://india.unfpa.org/sites/default/files/pub-pdf/20230926_india_ageing_report_2023_web_version_.pdf"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Geriatric care: the coming need",
+   "h": "Cover",
+   "t": "1.41 crore Vay Vandana cards for those above 70.",
+   "s": [
+    [
+     "PIB on Vay Vandana cards, December 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2353018&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Link with social development",
+   "h": "Care work",
+   "t": "When a mother or an elder is ill, a daughter leaves school or work (our reading).",
+   "s": [
+    [
+     "India Ageing Report 2023, UNFPA",
+     "https://india.unfpa.org/sites/default/files/pub-pdf/20230926_india_ageing_report_2023_web_version_.pdf"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Midwives",
-   "t": "Train nurse-midwives to run normal births, so that doctors can handle emergencies.",
+   "h": "Home visits for the old",
+   "t": "Add a monthly visit to frail elders to the health worker’s paid tasks (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Maternal healthcare in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/maternal-healthcare-in-india"
+     "India Ageing Report 2023, UNFPA",
+     "https://india.unfpa.org/sites/default/files/pub-pdf/20230926_india_ageing_report_2023_web_version_.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Working referral units",
-   "t": "Blood, a surgeon and an anaesthetist at every First Referral Unit, day and night.",
+   "h": "Birth waiting homes",
+   "t": "A place near the hospital for the last week in tribal and hill blocks (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Maternal healthcare in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/maternal-healthcare-in-india"
+     "PIB on safe motherhood, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2292344&reg=48&lang=2"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Raise the old age pension",
-   "t": "The Centre pays only Rs 200 a month up to age 79. Link it to prices.",
-   "s": [
-    [
-     "PIB: National Council of Senior Citizens",
-     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1744553"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2020-gs2-16": [
