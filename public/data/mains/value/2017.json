@@ -4193,353 +4193,340 @@
  ],
  "cse-mains-2017-gs3-07": [
   {
-   "k": "data",
-   "h": "Technology: heavy rocket",
-   "t": "In 2017 India lacked a proven heavy rocket. LVM3 has since lifted about 6,100 kg.",
+   "k": "Technology obstacles",
+   "h": "Safer rocket",
+   "t": "A crew rocket needs far lower risk of failure. LVM3 had to be made “human-rated”.",
    "s": [
     [
-     "Drishti IAS: Mains 2017 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2017/general-studies-paper-3-2017"
+     "PIB on Gaganyaan systems, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295557&reg=48&lang=1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Technology obstacles",
+   "h": "Life support",
+   "t": "Air, heat, water and waste must be controlled in a closed cabin.",
+   "s": [
+    [
+     "PIB on Gaganyaan systems, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295557&reg=48&lang=1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Technology obstacles",
+   "h": "Escape and return",
+   "t": "A crew escape system, heat shield and parachutes must all work without fail.",
+   "s": [
+    [
+     "PIB on Gaganyaan systems, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295557&reg=48&lang=1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Logistics obstacles",
+   "h": "Training and recovery",
+   "t": "Astronaut training, sea recovery teams and a new control centre.",
+   "s": [
+    [
+     "PIB on Gaganyaan systems, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295557&reg=48&lang=1"
     ],
     [
-     "Drishti IAS: Department of Space review 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/department-of-space-year-end-review-2026"
+     "PIB on Gaganyaan, 23 December 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353829&amp=&reg=3&amp=&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Technology: safe return",
-   "t": "The craft must survive great heat on re-entry. Re-entry skill was still limited then.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2017 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2017/general-studies-paper-3-2017"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Technology: life support",
-   "t": "Air, water, heat control and radiation cover are needed for the crew.",
-   "s": [
-    [
-     "Drishti IAS: Gaganyaan mission",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/gaganyaan-mission-6"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Logistics: training and medicine",
-   "t": "ISRO joined with AIIMS in March 2026 for space medicine.",
-   "s": [
-    [
-     "Drishti IAS: Department of Space review 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/department-of-space-year-end-review-2026"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Logistics: recovery",
-   "t": "The crew lands in the sea. The main parachute was tested in July 2026.",
-   "s": [
-    [
-     "Drishti IAS: Gaganyaan mission",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/gaganyaan-mission-6"
-    ],
-    [
-     "Drishti IAS: Department of Space review 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/department-of-space-year-end-review-2026"
-    ]
-   ]
-  },
-  {
-   "k": "data",
+   "k": "Logistics obstacles",
    "h": "Money",
-   "t": "India spends about 0.04% of GDP on space, against 0.28% in the USA.",
+   "t": "₹9,023 crore was approved in 2019, for a flight then planned for May 2022.",
    "s": [
     [
-     "Drishti IAS: India’s space programme",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/evolution-of-india-s-space-program"
+     "PIB on Gaganyaan’s budget, 2025",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2205291&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Where we stand",
-   "t": "The first uncrewed Gaganyaan flight moved to 2027, for more safety checks. The crewed flight is due in 2028.",
+   "k": "Where India stands",
+   "h": "Progress",
+   "t": "Over 8,000 tests are complete, and the first rocket is being stacked.",
    "s": [
     [
-     "NewsBytes: Gaganyaan delay, 23 Dec 2026",
-     "https://www.newsbytesapp.com/news/science/isro-s-gaganyaan-launch-pushed-to-at-least-april-2027/story"
-    ],
-    [
-     "Swarajya: Gaganyaan dates, 24 Dec 2026",
-     "https://swarajyamag.com/tech/gaganyaan-indias-first-uncrewed-mission-targeted-for-early-2027-crewed-spaceflight-in-2028"
+     "PIB on Gaganyaan, 23 December 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353829&amp=&reg=3&amp=&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "A first step",
-   "t": "Group Captain Shubhanshu Shukla went to the International Space Station on Axiom-4.",
+   "k": "Where India stands",
+   "h": "New dates",
+   "t": "The first flight without crew is due in early 2027, and the first crewed flight in 2028.",
    "s": [
     [
-     "Drishti IAS: India’s space economy, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-expanding-space-economy"
+     "PIB on Gaganyaan, 23 December 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353829&amp=&reg=3&amp=&lang=1"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Critical view",
+   "h": "Is it worth it",
+   "t": "Robots do science at less cost. But crewed flight builds skills for a station and new industry (our reading).",
+   "s": [
+    [
+     "PIB on the space station, March 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2244978&reg=3&lang=1"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
    "h": "Safety before dates",
-   "t": "Fly all the uncrewed tests and publish the results before sending people (our suggestion).",
+   "t": "Publish an independent safety review after each uncrewed flight.",
    "s": [
     [
-     "NewsBytes: Gaganyaan delay, 23 Dec 2026",
-     "https://www.newsbytesapp.com/news/science/isro-s-gaganyaan-launch-pushed-to-at-least-april-2027/story"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Fill the posts",
-   "t": "Nearly 30% of ISRO’s sanctioned posts are empty. Fill the crew-safety posts first (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: India’s space economy, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-expanding-space-economy"
+     "PIB on Gaganyaan, 23 December 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353829&amp=&reg=3&amp=&lang=1"
     ]
    ]
   }
  ],
  "cse-mains-2017-gs3-06": [
   {
-   "k": "data",
-   "h": "What it is",
-   "t": "Stem cells can become many kinds of cells. They are put in the body to repair damaged parts.",
+   "k": "What it is",
+   "h": "Meaning",
+   "t": "Stem cells can copy themselves and grow into other cell types. Doctors use them to replace damaged cells.",
    "s": [
     [
-     "Drishti IAS: Mains 2017 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2017/general-studies-paper-3-2017"
+     "US National Library of Medicine on stem cell transplant",
+     "https://www.ncbi.nlm.nih.gov/books/NBK536951/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Advantage: repair, not only control",
-   "t": "It can rebuild tissue, while most medicines only control the disease.",
+   "k": "What it is",
+   "h": "Sources",
+   "t": "Bone marrow, blood, cord blood, and adult cells changed in a laboratory (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2017 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2017/general-studies-paper-3-2017"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Advantage: after chemotherapy",
-   "t": "It replaces bone marrow destroyed by cancer treatment.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2017 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2017/general-studies-paper-3-2017"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Advantage: own cells",
-   "t": "With the patient’s own cells, the body is less likely to reject them (our point).",
-   "s": [
-    [
-     "Drishti IAS: Mains 2017 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2017/general-studies-paper-3-2017"
+     "US National Library of Medicine on stem cell transplant",
+     "https://www.ncbi.nlm.nih.gov/books/NBK536951/"
     ]
    ]
   },
   {
-   "k": "case",
-   "h": "A step ahead: NexCAR19",
-   "t": "India’s first CAR-T therapy trains the patient’s own cells to kill blood cancer.",
+   "k": "Advantages",
+   "h": "Leukaemia and thalassaemia",
+   "t": "A marrow transplant can cure by giving a new blood system. Transfusion only manages thalassaemia.",
    "s": [
     [
-     "Drishti IAS: India’s first CAR-T therapy",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-s-first-car-t-cell-therapy-approved"
+     "US National Library of Medicine on stem cell transplant",
+     "https://www.ncbi.nlm.nih.gov/books/NBK536951/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Result",
-   "t": "In some blood cancers it works in up to 90% of cases.",
+   "k": "Advantages",
+   "h": "Cornea",
+   "t": "Cells from the patient’s healthy eye can restore the surface, with little risk of rejection (standard text).",
    "s": [
     [
-     "Drishti IAS: India’s first CAR-T therapy",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-s-first-car-t-cell-therapy-approved"
+     "US National Library of Medicine on stem cell transplant",
+     "https://www.ncbi.nlm.nih.gov/books/NBK536951/"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Caution",
-   "t": "Many uses are still being studied. Clinics must not sell unproved cures (our point).",
+   "k": "Advantages",
+   "h": "Burns",
+   "t": "Skin grown from the patient’s own cells covers large wounds (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2017 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2017/general-studies-paper-3-2017"
+     "US National Library of Medicine on stem cell transplant",
+     "https://www.ncbi.nlm.nih.gov/books/NBK536951/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Limits",
+   "h": "Only approved uses",
+   "t": "The Health Ministry allows it as regular treatment only for diseases on its approved list.",
+   "s": [
+    [
+     "Health Ministry advisory on stem cells, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2311179&reg=48&lang=1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Limits",
+   "h": "Supreme Court, January 2026",
+   "t": "Selling it as a treatment for autism is malpractice. It may be given only in an approved trial.",
+   "s": [
+    [
+     "LiveLaw on the stem cell judgment, January 2026",
+     "https://www.livelaw.in/amp/top-stories/stem-cell-therapy-cant-be-used-as-treatment-for-autism-can-be-used-only-for-clinical-trial-supreme-court-521255"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Limits",
+   "h": "Risk",
+   "t": "Rejection, infection, high cost and a shortage of matched donors (standard text).",
+   "s": [
+    [
+     "US National Library of Medicine on stem cell transplant",
+     "https://www.ncbi.nlm.nih.gov/books/NBK536951/"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "A list of approved uses",
-   "t": "Put it in every clinic, so patients know which therapy is proved (our suggestion).",
+   "h": "Public list and donors",
+   "t": "Show approved centres online and widen the marrow donor registry.",
    "s": [
     [
-     "Drishti IAS: Mains 2017 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2017/general-studies-paper-3-2017"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Donor list for all communities",
-   "t": "Grow the bone marrow donor list, as a match is often in one’s own community (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Mains 2017 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2017/general-studies-paper-3-2017"
+     "Health Ministry advisory on stem cells, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2311179&reg=48&lang=1"
     ]
    ]
   }
  ],
  "cse-mains-2017-gs3-16": [
   {
-   "k": "data",
+   "k": "Growth",
    "h": "Start",
-   "t": "Department of Atomic Energy, 1954. Homi Bhabha drew up the three-stage plan.",
+   "t": "Homi Bhabha’s plan, the Atomic Energy Commission in 1948, and the Apsara reactor in 1956 (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2017 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2017/general-studies-paper-3-2017"
+     "PIB on the fast breeder reactor, April 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc202647842201.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Stage one",
-   "t": "Heavy-water reactors on natural uranium. 24 reactors give 8.78 GW.",
+   "k": "Growth",
+   "h": "Capacity",
+   "t": "24 reactors of 8,780 MW gave 3.1% of electricity in 2025-26.",
    "s": [
     [
-     "Drishti IAS: India-Australia nuclear cooperation, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-australia-civil-nuclear-cooperation"
+     "PIB on nuclear capacity, July 2026",
+     "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2291078&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Stage two, 2026",
-   "t": "The 500 MW fast breeder at Kalpakkam reached first criticality in April 2026.",
-   "s": [
-    [
-     "Drishti IAS: Atomic Energy review 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/department-of-atomic-energy-year-end-review-2026"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "After 2008",
-   "t": "The NSG waiver opened trade. India now has pacts with 18 countries.",
-   "s": [
-    [
-     "Drishti IAS: India-Australia nuclear cooperation, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-australia-civil-nuclear-cooperation"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Breeder gain: more fuel",
-   "t": "It makes more fuel than it burns.",
-   "s": [
-    [
-     "Drishti IAS: Prototype Fast Breeder Reactor",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/prototype-fast-breeder-reactor-1"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Breeder gain: up to 60 times",
-   "t": "It takes far more energy from the same uranium.",
-   "s": [
-    [
-     "Drishti IAS: Prototype Fast Breeder Reactor",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/prototype-fast-breeder-reactor-1"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Breeder gain: road to thorium",
-   "t": "It turns thorium into uranium-233 for stage three.",
-   "s": [
-    [
-     "Drishti IAS: Prototype Fast Breeder Reactor",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/prototype-fast-breeder-reactor-1"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
+   "k": "Growth",
    "h": "Beyond power",
-   "t": "The Tata Memorial Centre runs eight hospitals. The cancer grid has over 370.",
+   "t": "Cancer treatment, better crop seeds and food preservation use radiation (standard text).",
    "s": [
     [
-     "Drishti IAS: Atomic Energy review 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/department-of-atomic-energy-year-end-review-2026"
+     "PIB on nuclear technology, August 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc_9724_20260828_10354401.pdf"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Challenge",
-   "t": "Breeders use liquid sodium, which burns in air and water, so safety is hard (our point).",
+   "k": "Growth",
+   "h": "Own skills",
+   "t": "India makes its own 700 MW reactors and can turn high-level waste into glass.",
    "s": [
     [
-     "Drishti IAS: Prototype Fast Breeder Reactor",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/prototype-fast-breeder-reactor-1"
+     "PIB on nuclear technology, August 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc_9724_20260828_10354401.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "way",
-   "h": "Next breeders in series",
-   "t": "Use lessons from Kalpakkam to build a fixed design, as with the 700 MW reactors (our suggestion).",
+   "k": "Three stages",
+   "h": "The plan",
+   "t": "Natural uranium first, then plutonium in fast breeders, then thorium.",
    "s": [
     [
-     "Drishti IAS: Revamping nuclear energy, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/revamping-indias-nuclear-energy-sector"
+     "PIB on the fast breeder reactor, April 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc202647842201.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Advantage of fast breeders",
+   "h": "More fuel than used",
+   "t": "A uranium blanket around the core turns into new plutonium.",
+   "s": [
+    [
+     "PIB on the fast breeder reactor, April 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc202647842201.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Advantage of fast breeders",
+   "h": "Uses waste",
+   "t": "It burns plutonium taken from the spent fuel of older reactors.",
+   "s": [
+    [
+     "PIB on the fast breeder reactor, April 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc202647842201.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Advantage of fast breeders",
+   "h": "Opens the thorium door",
+   "t": "India has little uranium but one of the largest thorium reserves.",
+   "s": [
+    [
+     "PIB on the fast breeder reactor, April 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc202647842201.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Advantage of fast breeders",
+   "h": "Milestone",
+   "t": "The 500 MW reactor at Kalpakkam reached criticality on 6 April 2026, after long delays.",
+   "s": [
+    [
+     "PIB on the fast breeder reactor, April 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc202647842201.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Caution",
+   "h": "Sodium cooling",
+   "t": "Liquid sodium burns in air and reacts with water, so leaks are dangerous (standard text).",
+   "s": [
+    [
+     "PIB on the fast breeder reactor, April 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc202647842201.pdf"
     ]
    ]
   }

@@ -4196,485 +4196,504 @@
  ],
  "cse-mains-2023-gs3-16": [
   {
-   "k": "data",
-   "h": "The main task",
-   "t": "A soft landing near the Moon’s south pole, which Chandrayaan-2 could not complete.",
+   "k": "Main task",
+   "h": "Soft landing",
+   "t": "A safe, slow landing and a moving rover. Chandrayaan-2’s lander crashed in 2019.",
    "s": [
     [
-     "Drishti IAS: Mains 2023 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2023/gs-paper-3"
+     "PIB on Chandrayaan-3, August 2023",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2023/aug/doc2023825244401.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Countries that have landed softly",
-   "t": "USA, Russia (Soviet Union), China and India. Japan joined them in January 2024.",
+   "k": "Main task",
+   "h": "Countries before India",
+   "t": "The Soviet Union, the US and China. Japan landed later, in January 2024 (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2023 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2023/gs-paper-3"
-    ],
-    [
-     "Wikipedia: Smart Lander for Investigating Moon",
-     "https://en.wikipedia.org/wiki/Smart_Lander_for_Investigating_Moon"
+     "PIB on Chandrayaan-3, August 2023",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2023/aug/doc2023825244401.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Subsystem: propulsion module",
-   "t": "Carried the lander to the Moon. Its SHAPE payload studied Earth as a living planet.",
+   "k": "Main task",
+   "h": "India’s first",
+   "t": "The first landing near the lunar south pole, on 23 August 2023.",
    "s": [
     [
-     "Drishti IAS: Mains 2023 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2023/gs-paper-3"
+     "PIB on Chandrayaan-3, August 2023",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2023/aug/doc2023825244401.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Subsystem: Vikram lander",
-   "t": "It carried ILSA, which measured moonquakes.",
+   "k": "Subsystems",
+   "h": "Propulsion module",
+   "t": "Carried the lander to a 100 km orbit of the Moon. Its SHAPE instrument studied Earth.",
    "s": [
     [
-     "Drishti IAS: Mains 2023 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2023/gs-paper-3"
+     "PIB on Chandrayaan-3, August 2023",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2023/aug/doc2023825244401.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Subsystem: Pragyan rover",
-   "t": "It tested lunar soil. The data matched a lunar meteorite found in Antarctica.",
+   "k": "Subsystems",
+   "h": "Vikram lander",
+   "t": "ChaSTE for heat, ILSA for moonquakes, RAMBHA for plasma, and a laser reflector.",
    "s": [
     [
-     "Drishti IAS: Department of Space review 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/department-of-space-year-end-review-2026"
+     "PIB on Chandrayaan-3 instruments, 2023",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1952703&reg=3&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Virtual Launch Control Centre",
-   "t": "A copy of the Sriharikota control room at Thumba. It ran checks till 14 minutes 30 seconds before lift-off.",
+   "k": "Subsystems",
+   "h": "Pragyan rover",
+   "t": "APXS and LIBS to find which elements are in the soil.",
    "s": [
     [
-     "Inkl: Virtual control centre at VSSC",
+     "PIB on Chandrayaan-3 instruments, 2023",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1952703&reg=3&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Virtual Launch Control Centre",
+   "h": "What it is",
+   "t": "A copy, at Thumba, of the Sriharikota launch control room.",
+   "s": [
+    [
+     "News report on the Virtual Launch Control Centre, 2023",
      "https://inkl.com/news/vikram-sarabhai-space-centre-to-carry-out-system-checkouts-ahead-of-chandraayan-3-launch"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Why it was set up",
-   "t": "During COVID-19, staff could not travel, so checks were done from far.",
+   "k": "Virtual Launch Control Centre",
+   "h": "Role",
+   "t": "Engineers checked rocket electronics, actuators and commands from there, until 14.5 minutes before lift-off.",
    "s": [
     [
-     "Inkl: Virtual control centre at VSSC",
+     "News report on the Virtual Launch Control Centre, 2023",
      "https://inkl.com/news/vikram-sarabhai-space-centre-to-carry-out-system-checkouts-ahead-of-chandraayan-3-launch"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "report",
-   "h": "Recognition",
-   "t": "The mission won the 2026 Goddard Astronautics Award.",
+   "k": "Virtual Launch Control Centre",
+   "h": "Gain",
+   "t": "It began during Covid-19. Fewer experts now need to travel to the launch site.",
    "s": [
     [
-     "Drishti IAS: Department of Space review 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/department-of-space-year-end-review-2026"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Next",
-   "t": "Chandrayaan-4 will bring back lunar samples.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2023 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2023/gs-paper-3"
-    ],
-    [
-     "Drishti IAS: Space station, Moon and Venus missions",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/bhartiya-antriksh-station-moon-venus-mission-and-nglv"
+     "News report on the Virtual Launch Control Centre, 2023",
+     "https://inkl.com/news/vikram-sarabhai-space-centre-to-carry-out-system-checkouts-ahead-of-chandraayan-3-launch"
     ]
    ]
   }
  ],
  "cse-mains-2023-gs3-05": [
   {
-   "k": "data",
-   "h": "AI in one line",
-   "t": "Machines that learn from large data and do tasks that need human thinking.",
+   "k": "Meaning",
+   "h": "AI",
+   "t": "Computer systems that learn from data and do tasks that need human judgement.",
    "s": [
     [
-     "Drishti IAS: Mains 2023 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2023/gs-paper-3"
+     "PIB on AI in healthcare, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2227410&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Diagnosis: fewer mistakes",
-   "t": "A 2020 study found AI cut false alarms in breast cancer by 1.2% and missed cases by 2.7%.",
+   "k": "Help in diagnosis",
+   "h": "TB from a cough",
+   "t": "The “Cough against TB” tool found 12 to 16% more cases than usual screening.",
    "s": [
     [
-     "Drishti IAS: AI in India’s health system",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/ai-s-role-in-india-s-health-ecosystem"
+     "PIB on AI tools in diagnosis, 2025",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2199422&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Diagnosis: TB from X-rays",
-   "t": "Qure.ai reads chest X-rays and marks likely TB.",
+   "k": "Help in diagnosis",
+   "h": "Eyes",
+   "t": "MadhuNetrAI reads retina photos taken by non-specialists and sends urgent cases to doctors.",
    "s": [
     [
-     "Drishti IAS: AI in healthcare",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/ai-in-healthcare-1"
+     "PIB on AI in healthcare, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2227410&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Diagnosis: early warning",
-   "t": "AI finds heart risk from family history. Smart watches track blood pressure.",
+   "k": "Help in diagnosis",
+   "h": "X-rays",
+   "t": "DeepCXR reads chest X-rays in 8 States and Union Territories.",
    "s": [
     [
-     "Drishti IAS: Mains 2023 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2023/gs-paper-3"
+     "PIB on AI in healthcare, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2227410&reg=3&lang=1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Help in diagnosis",
+   "h": "Outbreaks",
+   "t": "AI scanning of news gave over 4,500 alerts since April 2022.",
+   "s": [
+    [
+     "PIB on AI in healthcare, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2227410&reg=3&lang=1"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Threat: weak law",
-   "t": "The health data law (DISHA) proposed in 2017 was never passed.",
+   "k": "Threat to privacy",
+   "h": "Sensitive data",
+   "t": "Health records can reveal HIV, mental illness or pregnancy. A leak cannot be undone.",
    "s": [
     [
-     "Drishti IAS: AI in India’s health system",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/ai-s-role-in-india-s-health-ecosystem"
+     "PRS on the data protection law",
+     "https://prsindia.org/billtrack/digital-personal-data-protection-bill-2023"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Protection: data law",
-   "t": "The Digital Personal Data Protection Act, 2023, covers health data, but enforcement is weak.",
+   "k": "Threat to privacy",
+   "h": "Reuse without consent",
+   "t": "Data given for treatment may be used to train or sell a product.",
    "s": [
     [
-     "Drishti IAS: AI in healthcare",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/ai-in-healthcare-1"
+     "PRS on the data protection law",
+     "https://prsindia.org/billtrack/digital-personal-data-protection-bill-2023"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "Protection: ICMR, 2023",
-   "t": "Ten ethical rules for AI in health, with the patient at the centre.",
+   "k": "Threat to privacy",
+   "h": "Law",
+   "t": "The data protection Act of 2023 needs consent, but gives wide exemptions to the State.",
    "s": [
     [
-     "Drishti IAS: AI in healthcare",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/ai-in-healthcare-1"
+     "PRS on the data protection law",
+     "https://prsindia.org/billtrack/digital-personal-data-protection-bill-2023"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Threat: bias",
-   "t": "AI trained on city patients may fail for villagers, women or small communities.",
+   "k": "Other risks",
+   "h": "Bias",
+   "t": "A tool trained on other populations may fail for Indian patients (our reading).",
    "s": [
     [
-     "Drishti IAS: AI in healthcare",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/ai-in-healthcare-1"
+     "PIB on AI in healthcare, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2227410&reg=3&lang=1"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Yearly bias test",
-   "t": "Check each health AI tool for gender and caste bias before hospitals renew it.",
+   "h": "Doctor decides",
+   "t": "Keep the final call with a doctor, and tell the patient when AI is used.",
    "s": [
     [
-     "Drishti IAS: AI in healthcare",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/ai-in-healthcare-1"
+     "PIB on AI in healthcare, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2227410&reg=3&lang=1"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Doctor signs last",
-   "t": "Let AI suggest and the doctor decide, with the patient’s consent on record (our suggestion).",
+   "h": "Learn without moving data",
+   "t": "Train models inside hospitals, so that records do not leave the premises.",
    "s": [
     [
-     "Drishti IAS: AI in healthcare",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/ai-in-healthcare-1"
+     "PRS on the data protection law",
+     "https://prsindia.org/billtrack/digital-personal-data-protection-bill-2023"
     ]
    ]
   }
  ],
  "cse-mains-2023-gs3-06": [
   {
-   "k": "data",
+   "k": "Ways",
    "h": "Ethanol",
-   "t": "Yeast turns cane juice, grain and straw sugar into ethanol.",
+   "t": "Yeast ferments sugar and grain starch. India’s blend was about 20% in 2025-26.",
    "s": [
     [
-     "Drishti IAS: Mains 2023 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2023/gs-paper-3"
+     "PIB on ethanol blending, July 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2283118&reg=3&lang=1"
     ],
     [
-     "Drishti IAS: Biofuels",
-     "https://www.drishtiias.com/to-the-points/paper3/biofuels-1"
+     "PIB on the bioeconomy, September 2025",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/sep/doc202595628601.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Result",
-   "t": "Blending rose from 1.5% in 2013 to 20% in 2025.",
+   "k": "Ways",
+   "h": "Second-generation ethanol",
+   "t": "Enzymes from fungi break down straw into sugar, so food crops are not used.",
    "s": [
     [
-     "Drishti IAS: Ethanol strategy, April 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-ethanol-strategy"
-    ],
-    [
-     "Drishti IAS: India’s bioeconomy",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/unlocking-indias-bioeconomy-potential"
+     "PIB on advanced biofuels, 2024",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/aug/doc2024810372301.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Straw to fuel",
-   "t": "The Bargarh plant, Odisha, makes 100 kilolitres a day from rice straw.",
-   "s": [
-    [
-     "Drishti IAS: Ethanol strategy, April 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-ethanol-strategy"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Biodiesel from algae",
-   "t": "Algae store oil using sunlight and carbon dioxide, and need no farm land.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2023 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2023/gs-paper-3"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
+   "k": "Ways",
    "h": "Biogas",
-   "t": "Bacteria break dung, sewage and crop waste into methane.",
+   "t": "Bacteria digest dung and waste without air and give methane. Blending in city gas began in 2025-26.",
    "s": [
     [
-     "Drishti IAS: Mains 2023 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2023/gs-paper-3"
+     "PIB on compressed biogas blending, 2023",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1979705"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Hydrogen and butanol",
-   "t": "Some microbes can make these from waste.",
+   "k": "Ways",
+   "h": "Biodiesel from algae",
+   "t": "Algae store oil and can grow in salty or waste water.",
    "s": [
     [
-     "Drishti IAS: Mains 2023 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2023/gs-paper-3"
+     "US Energy Department on biofuels",
+     "https://www.energy.gov/eere/bioenergy/biofuel-basics"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Ways",
+   "h": "Hydrogen",
+   "t": "Some bacteria and algae release hydrogen from waste or sunlight. This is still in the laboratory (standard text).",
+   "s": [
+    [
+     "US Energy Department on biofuels",
+     "https://www.energy.gov/eere/bioenergy/biofuel-basics"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Carbon back to fuel",
-   "t": "Some bacteria turn factory carbon dioxide into fuel.",
+   "k": "Ways",
+   "h": "Electricity",
+   "t": "In a microbial fuel cell, bacteria pass electrons to a wire while cleaning sewage.",
    "s": [
     [
-     "Drishti IAS: Mains 2023 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2023/gs-paper-3"
+     "US study of microbial fuel cells",
+     "https://www.energy.gov/sites/default/files/2022-10/13-Microbial_Fuel_Cells.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Ways",
+   "h": "More oil from old wells",
+   "t": "Microbes loosen trapped oil (standard text).",
+   "s": [
+    [
+     "US Energy Department on biofuels",
+     "https://www.energy.gov/eere/bioenergy/biofuel-basics"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Limit",
-   "t": "Algae fuel still costs more than petrol, and grain ethanol competes with food (our reading).",
+   "k": "Gain so far",
+   "h": "Ethanol blending",
+   "t": "Saved over ₹1.97 lakh crore of foreign exchange and replaced 316 lakh tonnes of crude since 2014-15.",
    "s": [
     [
-     "Drishti IAS: Ethanol strategy, April 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-ethanol-strategy"
+     "PIB on ethanol blending, July 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2283118&reg=3&lang=1"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Limits",
+   "h": "Food, water and cost",
+   "t": "Cane needs much water, maize is also feed, and algae fuel is still costly (our reading).",
+   "s": [
+    [
+     "PIB on ethanol blending, July 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2283118&reg=3&lang=1"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Biogas at each dairy and mandi",
-   "t": "Run it as a shared unit and sell the manure too (our suggestion).",
+   "h": "Waste first",
+   "t": "Pay more for fuel made from straw and city waste than from cane and grain.",
    "s": [
     [
-     "Drishti IAS: Mains 2023 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2023/gs-paper-3"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Better enzymes at home",
-   "t": "Fund Indian enzymes for straw ethanol under BioE3, as imported ones cost more (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: National Biofoundry Network",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-biofoundry-network-and-bioeconomy"
+     "PIB on advanced biofuels, 2024",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/aug/doc2024810372301.pdf"
     ]
    ]
   }
  ],
  "cse-mains-2023-gs3-15": [
   {
-   "k": "data",
-   "h": "Cuts carbon: no exhaust",
-   "t": "No smoke from the vehicle. Total emission falls more if the power is from sun or wind.",
+   "k": "Growth",
+   "h": "India",
+   "t": "Electric vehicles were 0.08% of sales in 2015-16 and 8.26% in 2025-26.",
    "s": [
     [
-     "Drishti IAS: Mains 2023 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2023/gs-paper-3"
+     "PIB on electric vehicles, August 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc202685944701.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Cuts carbon: less waste",
-   "t": "EVs use up to 60% of energy to move. Petrol cars use 17 to 21%.",
+   "k": "Growth",
+   "h": "World",
+   "t": "Public support and new models are pushing sales up in all big markets.",
    "s": [
     [
-     "Drishti IAS: Scaling electric vehicles",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/scaling-electric-vehicles-in-india"
+     "PIB on electric vehicles, August 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc202685944701.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "How they cut carbon",
+   "h": "No exhaust",
+   "t": "No smoke or CO2 at the tailpipe. Road and other transport gives about 9% of India’s emissions.",
+   "s": [
+    [
+     "PIB on electric vehicles, August 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc202685944701.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Growth in the world",
-   "t": "From about 9 lakh in 2016 to 1.88 crore in 2025.",
+   "k": "How they cut carbon",
+   "h": "Efficient motor",
+   "t": "It turns most of its energy into motion. A petrol engine loses most as heat (standard text).",
    "s": [
     [
-     "Drishti IAS: Rise of electric vehicles, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rise-of-indias-electric-vehicles-ecosystem"
+     "IEA on electric car emissions, 2026",
+     "https://www.iea.org/files/26adc87c-daee-4de2-954e-f3f0fa9adfee/Doelectriccarsreduceemissionsoverall.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Growth in India",
-   "t": "Share rose from 0.08% in 2015-16 to 8.26% in 2025-26.",
+   "k": "How they cut carbon",
+   "h": "Cleaner with the grid",
+   "t": "Even on India’s coal-heavy grid, life-cycle emissions are below a petrol car. They fall as solar and wind grow.",
    "s": [
     [
-     "Drishti IAS: Rise of electric vehicles, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rise-of-indias-electric-vehicles-ecosystem"
+     "IEA on electric car emissions, 2026",
+     "https://www.iea.org/files/26adc87c-daee-4de2-954e-f3f0fa9adfee/Doelectriccarsreduceemissionsoverall.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Benefit: city air and noise",
+   "k": "Other benefits",
+   "h": "Running cost",
+   "t": "Fewer moving parts and cheap charging. Autos and scooters gain the most (our reading).",
+   "s": [
+    [
+     "PIB on electric vehicles, August 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc202685944701.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Other benefits",
+   "h": "City air and noise",
    "t": "Cleaner and quieter streets.",
    "s": [
     [
-     "Drishti IAS: Mains 2023 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2023/gs-paper-3"
+     "PIB on electric vehicles, August 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc202685944701.pdf"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Benefit: less oil import",
-   "t": "India imports about 85% of its crude oil.",
+   "k": "Other benefits",
+   "h": "Energy security",
+   "t": "Less imported oil.",
    "s": [
     [
-     "Drishti IAS: Ethanol strategy, April 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-ethanol-strategy"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "PM E-DRIVE",
-   "t": "4,391 crore rupees for 14,028 electric buses in nine cities.",
-   "s": [
-    [
-     "Drishti IAS: Scaling electric vehicles",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/scaling-electric-vehicles-in-india"
+     "PIB on PM E-DRIVE, October 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/oct/doc_10062_20261001_19244601.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Limit: charging",
-   "t": "52,718 public stations by July 2026.",
+   "k": "Limits",
+   "h": "Coal power and batteries",
+   "t": "Making a battery adds emissions, usually recovered in about two years of use. Lithium is imported.",
    "s": [
     [
-     "Drishti IAS: Rise of electric vehicles, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rise-of-indias-electric-vehicles-ecosystem"
+     "IEA on electric car emissions, 2026",
+     "https://www.iea.org/files/26adc87c-daee-4de2-954e-f3f0fa9adfee/Doelectriccarsreduceemissionsoverall.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Limit: coal and batteries",
-   "t": "If coal makes the power, the gain is smaller. Lithium is mostly imported (our reading).",
+   "k": "Limits",
+   "h": "Chargers",
+   "t": "India had 52,718 public charging stations in July 2026, unevenly spread.",
    "s": [
     [
-     "Drishti IAS: Mains 2023 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2023/gs-paper-3"
+     "PIB on electric vehicles, August 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc202685944701.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Buses and freight first",
+   "t": "Use PM E-DRIVE money for buses and trucks, which run the most kilometres.",
+   "s": [
+    [
+     "PIB on PM E-DRIVE, October 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/oct/doc_10062_20261001_19244601.pdf"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Include private buses",
-   "t": "They are 93% of buses but get no major help. Offer them cheap loans.",
+   "h": "Charge in daylight",
+   "t": "Lower day tariffs so that vehicles charge on solar power.",
    "s": [
     [
-     "Drishti IAS: Scaling electric vehicles",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/scaling-electric-vehicles-in-india"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Take back old batteries",
-   "t": "Make sellers collect them and recover lithium in India (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Rise of electric vehicles, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rise-of-indias-electric-vehicles-ecosystem"
+     "PIB, Renewable Energy year review, 2026",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2355165&reg=48&lang=2"
     ]
    ]
   }

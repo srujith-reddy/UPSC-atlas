@@ -4364,240 +4364,250 @@
  ],
  "cse-mains-2016-gs3-12": [
   {
-   "k": "data",
-   "h": "Achievement: own rockets",
-   "t": "SLV-3 in 1980 made India the sixth country able to launch its own satellite.",
+   "k": "Achievements",
+   "h": "Moon and Mars",
+   "t": "Chandrayaan-1 helped find water on the Moon. Mangalyaan reached Mars in its first try, 2014 (standard text).",
    "s": [
     [
-     "Drishti IAS: India’s space sector, the next leap",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-space-sector-the-next-leap"
+     "PIB on India’s space work, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026621898801.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Achievement: Moon and Mars",
-   "t": "Chandrayaan-1 helped find water. India reached Mars on its first try in 2014.",
+   "k": "Achievements",
+   "h": "Later landmarks",
+   "t": "Soft landing near the Moon’s south pole in 2023, and docking of two satellites in 2025.",
    "s": [
     [
-     "Drishti IAS: India’s space sector, the next leap",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-space-sector-the-next-leap"
+     "PIB on India’s space work, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026621898801.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Achievement: south pole",
-   "t": "Chandrayaan-3 landed near it in 2023.",
+   "k": "Achievements",
+   "h": "Own rockets",
+   "t": "India can now place up to 10 tonnes in low orbit.",
    "s": [
     [
-     "Drishti IAS: India’s space programme",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/evolution-of-india-s-space-program"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Achievement: launches for others",
-   "t": "399 foreign satellites from 2014 to January 2026.",
-   "s": [
-    [
-     "Drishti IAS: India’s space economy, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-expanding-space-economy"
+     "PIB on India’s space work, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026621898801.pdf"
     ]
    ]
   },
   {
-   "k": "case",
-   "h": "Benefit: village education",
-   "t": "SITE (1975-76) sent TV lessons to over 2,000 villages in six States.",
+   "k": "Achievements",
+   "h": "Private launch",
+   "t": "Skyroot’s Vikram-I made the first private orbital launch from India on 18 July 2026.",
    "s": [
     [
-     "Drishti IAS: India’s space sector, the next leap",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-space-sector-the-next-leap"
+     "PIB, Space Department year review, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350944&lang=1&reg=3"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Benefit: weather and warning",
-   "t": "INSAT gives phone, TV, weather and cyclone warning services.",
+   "k": "Social and economic use",
+   "h": "Weather",
+   "t": "NCAER, 2020: about ₹1,000 crore spent on better forecasts could bring ₹50,000 crore to poor farmers and fishers.",
    "s": [
     [
-     "Drishti IAS: India’s space sector, the next leap",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-space-sector-the-next-leap"
+     "PIB on the NCAER forecast study, 2020",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1669815&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Benefit: money",
-   "t": "The sector gave about 60 billion dollars and 47 lakh jobs in 2014-24.",
+   "k": "Social and economic use",
+   "h": "Fishing",
+   "t": "Satellite maps of sea temperature guide boats to likely fishing zones, saving fuel.",
    "s": [
     [
-     "Drishti IAS: Space missions and the economy",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/impact-of-space-missions-on-indian-economy"
+     "ISRO on uses of space technology",
+     "https://www.isro.gov.in/media_isro/pdf/Publications/Diverse_Space_Applications.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Benefit: farms and water",
-   "t": "Remote-sensing satellites help in crops, water and floods.",
+   "k": "Social and economic use",
+   "h": "Farming",
+   "t": "NISAR gives soil moisture at 100-metre detail for crops and water planning.",
    "s": [
     [
-     "Drishti IAS: India’s space programme",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/evolution-of-india-s-space-program"
+     "PIB, Space Department year review, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350944&lang=1&reg=3"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Social and economic use",
+   "h": "Disasters",
+   "t": "Images and cyclone tracks support early evacuation.",
+   "s": [
+    [
+     "ISRO on uses of space technology",
+     "https://www.isro.gov.in/media_isro/pdf/Publications/Diverse_Space_Applications.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Social and economic use",
+   "h": "Business",
+   "t": "Over 400 start-ups by February 2026. NSIL earned ₹3,246 crore in 2024-25.",
+   "s": [
+    [
+     "PIB on India’s space work, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026621898801.pdf"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Space data for the panchayat",
-   "t": "Send simple crop, water and flood maps to each gram panchayat (our suggestion).",
+   "h": "Data to the panchayat",
+   "t": "Turn satellite data into simple local-language alerts on crops, water and fire.",
    "s": [
     [
-     "Drishti IAS: Department of Space review 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/department-of-space-year-end-review-2026"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "A space law",
-   "t": "Parliament’s committee (March 2026) asked for clear rules on licence and liability for private firms.",
-   "s": [
-    [
-     "Drishti IAS: India’s space economy, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-expanding-space-economy"
+     "ISRO on uses of space technology",
+     "https://www.isro.gov.in/media_isro/pdf/Publications/Diverse_Space_Applications.pdf"
     ]
    ]
   }
  ],
  "cse-mains-2016-gs3-13": [
   {
-   "k": "data",
-   "h": "Why key: works in every field",
-   "t": "Farming, health, energy, electronics and space all use it.",
+   "k": "Why it is a key technology",
+   "h": "Meaning",
+   "t": "Work with matter of 1 to 100 nanometres. At this size colour, strength and reactivity change.",
    "s": [
     [
-     "Drishti IAS: Mains 2016 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2016/general-studies-paper-3-2016"
+     "US NIH on nanotechnology",
+     "https://www.nih.gov/genetics-glossary/Nanotechnology"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Why key: medicine",
-   "t": "Smart drugs with fewer side effects, and better cancer tests.",
+   "k": "Why it is a key technology",
+   "h": "Useful everywhere",
+   "t": "One method can serve medicine, energy, electronics, textiles and water.",
    "s": [
     [
-     "Drishti IAS: Mains 2016 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2016/general-studies-paper-3-2016"
+     "PIB on the Nano Mission, 2014",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=103969"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Mission: launch",
-   "t": "Nano Science and Technology Mission, 2007, under the Department of Science and Technology.",
+   "k": "Nano Mission",
+   "h": "Start",
+   "t": "Set up by the Science Department in 2007. Phase II got ₹650 crore in 2014.",
    "s": [
     [
-     "Drishti IAS: Nanotechnology",
-     "https://www.drishtiias.com/to-the-points/paper3/nanotechnology-2"
+     "PIB on the Nano Mission, 2014",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=103969"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Mission: aims",
-   "t": "Basic research, labs, trained people, products and world links.",
+   "k": "Nano Mission",
+   "h": "Features",
+   "t": "Basic research, trained people, shared equipment centres, and products for use.",
    "s": [
     [
-     "Drishti IAS: Nanotechnology and health",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/nanotechnology-and-health"
+     "PIB on the Nano Mission, 2014",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=103969"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Mission: second phase",
-   "t": "From 2012 it moved from papers to useful products.",
+   "k": "Nano Mission",
+   "h": "Result",
+   "t": "India rose to third in the world in nano science papers.",
    "s": [
     [
-     "Drishti IAS: Nanotechnology",
-     "https://www.drishtiias.com/to-the-points/paper3/nanotechnology-2"
+     "PIB on nano science rank, 2015",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=123025"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Scope: farming",
-   "t": "Nano urea, seed coating and disease sensors.",
+   "k": "Use in development",
+   "h": "Water",
+   "t": "Filters that remove arsenic, fluoride and pesticides.",
    "s": [
     [
-     "Drishti IAS: Nano fertilisers",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/nano-fertilisers"
-    ],
+     "PIB on the Nano Mission, 2014",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=103969"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Use in development",
+   "h": "Health",
+   "t": "Gel eye drops and antibacterial cloth came from this work.",
+   "s": [
     [
-     "Drishti IAS: Mains 2025 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-3-2025"
+     "PIB on the Nano Mission, 2014",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=103969"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Scope: water",
-   "t": "IIT Madras filters remove arsenic and lead.",
+   "k": "Use in development",
+   "h": "Energy",
+   "t": "Institutes are testing nano-sheets for cheaper hydrogen and new battery materials.",
    "s": [
     [
-     "Drishti IAS: Mains 2025 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-3-2025"
+     "PIB, Science Department year review, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2350311&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Limit",
-   "t": "Safety rules for nano products are still weak (our reading).",
+   "k": "Gaps",
+   "h": "Papers, few products",
+   "t": "PIB itself noted in 2015 that faster commercial use was needed.",
    "s": [
     [
-     "Drishti IAS: Nanotechnology and health",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/nanotechnology-and-health"
+     "PIB on nano science rank, 2015",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=123025"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Gaps",
+   "h": "Safety",
+   "t": "Long-term effects on lungs, soil and water are not well known (standard text).",
+   "s": [
+    [
+     "US NIH on nanotechnology",
+     "https://www.nih.gov/genetics-glossary/Nanotechnology"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Lab to market",
-   "t": "Fund small plants that make the first 1,000 units of a tested product (our suggestion).",
+   "h": "From paper to product",
+   "t": "Fund pilot plants with industry, and set safety tests before sale.",
    "s": [
     [
-     "Drishti IAS: Nanotechnology",
-     "https://www.drishtiias.com/to-the-points/paper3/nanotechnology-2"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Safety cell in the mission",
-   "t": "Test each product’s effect on soil and lungs before sale (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Nanotechnology and health",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/nanotechnology-and-health"
+     "PIB on nano science rank, 2015",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=123025"
     ]
    ]
   }

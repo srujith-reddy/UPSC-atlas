@@ -4988,325 +4988,326 @@
  ],
  "cse-mains-2013-gs3-14": [
   {
-   "k": "data",
-   "h": "Meaning",
-   "t": "Two or more medicines in one tablet in fixed amounts.",
+   "k": "Meaning",
+   "h": "Definition",
+   "t": "Two or more medicines in a fixed ratio in one tablet or injection.",
    "s": [
     [
-     "Drishti IAS: Fixed-dose combinations",
-     "https://www.drishtiias.com/mains-practice-question/question-265"
+     "Journal paper on the FDC ban, 2025",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC11970505/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Merit: easy to follow",
-   "t": "One pill in place of many, so patients of TB or HIV do not miss a dose (our example).",
+   "k": "Merits",
+   "h": "Fewer pills",
+   "t": "Patients miss fewer doses. TB and HIV treatment uses such tablets (standard text).",
    "s": [
     [
-     "Drishti IAS: Fixed-dose combinations",
-     "https://www.drishtiias.com/mains-practice-question/question-265"
+     "Journal paper on the FDC ban, 2025",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC11970505/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Merit: medicines help each other",
-   "t": "Some pairs work better together and slow resistance (our point).",
+   "k": "Merits",
+   "h": "Slower resistance",
+   "t": "Hitting a germ in two ways makes resistance less likely, if the mix is rational (standard text).",
    "s": [
     [
-     "Drishti IAS: Fixed-dose combinations",
-     "https://www.drishtiias.com/mains-practice-question/question-265"
+     "Journal paper on the FDC ban, 2025",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC11970505/"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Demerit: no reason to mix",
-   "t": "India had over 6,000 such products. Some have five or more ingredients.",
+   "k": "Demerits",
+   "h": "No added benefit",
+   "t": "Many mixes sold in India had no proof that they work better together.",
    "s": [
     [
-     "Drishti IAS: Fixed-dose combinations",
-     "https://www.drishtiias.com/mains-practice-question/question-265"
+     "Journal paper on the FDC ban, 2025",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC11970505/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Demerit: dose cannot be changed",
-   "t": "The doctor cannot raise one medicine and lower the other (our point).",
+   "k": "Demerits",
+   "h": "Side effects",
+   "t": "The patient takes medicines not needed, and the doctor cannot change one dose alone.",
    "s": [
     [
-     "Drishti IAS: Fixed-dose combinations",
-     "https://www.drishtiias.com/mains-practice-question/question-265"
-    ]
-   ]
-  },
-  {
-   "k": "committee",
-   "h": "Kokate Committee",
-   "t": "It checked unapproved combinations for safety and use.",
-   "s": [
-    [
-     "Drishti IAS: Fixed-dose combinations",
-     "https://www.drishtiias.com/mains-practice-question/question-265"
+     "Journal paper on the FDC ban, 2025",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC11970505/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Action",
-   "t": "344 were banned in 2016, 328 in 2018 and 156 in August 2024.",
+   "k": "Demerits",
+   "h": "Antibiotic misuse",
+   "t": "Irrational antibiotic mixes add to drug resistance.",
    "s": [
     [
-     "Drishti IAS: 328 fixed-dose drugs banned",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/328-fixed-dose-combinations-drugs-banned-by-government"
+     "Journal paper on the FDC ban, 2025",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC11970505/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Action in India",
+   "h": "2016 to 2018",
+   "t": "344 mixes were banned on the Kokate Committee’s advice. In 2017 the Supreme Court sent them to a technical board for review.",
+   "s": [
+    [
+     "Journal paper on the FDC ban, 2025",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC11970505/"
     ],
     [
-     "Drishti IAS: Battle against AMR",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-battle-against-antimicrobial-resistance"
+     "Supreme Court, Union of India v Pfizer, 2017",
+     "https://indiankanoon.org/doc/179615704/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Supreme Court, December 2017",
-   "t": "It sent the ban to the Drugs Technical Advisory Board, which found no medical reason for 328.",
+   "k": "Action in India",
+   "h": "2024",
+   "t": "156 more were banned on 2 August, among them some pain and fever mixes.",
    "s": [
     [
-     "Drishti IAS: 328 fixed-dose drugs banned",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/328-fixed-dose-combinations-drugs-banned-by-government"
+     "CDSCO list of 156 banned FDCs, 2024",
+     "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    ],
+    [
+     "Journal paper on the FDC ban, 2025",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC11970505/"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "One national licence",
-   "t": "Let only the central regulator allow a new combination, not each State (our suggestion).",
+   "h": "Close the State route",
+   "t": "No State licence for a new mix unless the national regulator has approved it.",
    "s": [
     [
-     "Drishti IAS: Fixed-dose combinations",
-     "https://www.drishtiias.com/mains-practice-question/question-265"
+     "Supreme Court, Union of India v Pfizer, 2017",
+     "https://indiankanoon.org/doc/179615704/"
     ]
    ]
   }
  ],
  "cse-mains-2013-gs3-13": [
   {
-   "k": "data",
-   "h": "Why 2005",
-   "t": "WTO rules under TRIPS made India give product patents for medicines.",
+   "k": "Circumstances of 2005",
+   "h": "WTO deadline",
+   "t": "India had to allow product patents on medicines from 1 January 2005 under the TRIPS agreement.",
    "s": [
     [
-     "Drishti IAS: Indian patent law and the USA",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indian-patent-regime-clash-with-the-us-norms"
+     "Journal paper on the Glivec case, 2013",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC3884017/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "The fear",
-   "t": "Companies could renew a patent by small changes. This is called evergreening.",
+   "k": "Circumstances of 2005",
+   "h": "Fear in Parliament",
+   "t": "Members feared that firms would extend old patents with small changes and raise prices. So Section 3(d) was tightened.",
    "s": [
     [
-     "Drishti IAS: Patent opposition rules",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/draft-patent-amendment-rules-undermine-pre-grant-opposition"
+     "Supreme Court, Novartis v Union of India, 2013",
+     "https://api.sci.gov.in/jonew/bosir/orderpdf/1700345.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "What 3(d) says",
-   "t": "A new form of a known substance gets no patent unless it works much better.",
+   "k": "Circumstances of 2005",
+   "h": "The rule",
+   "t": "A new form of a known substance is not an invention unless it improves the known efficacy.",
    "s": [
     [
-     "Drishti IAS: Intellectual property rights",
-     "https://www.drishtiias.com/to-the-points/paper3/intellectual-property-rights"
+     "Supreme Court, Novartis v Union of India, 2013",
+     "https://api.sci.gov.in/jonew/bosir/orderpdf/1700345.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "Older base",
-   "t": "The 1959 Ayyangar report had warned about medicine patents. It led to the 1970 law.",
+   "k": "How the Court used it, 1 April 2013",
+   "h": "Meaning of efficacy",
+   "t": "For a medicine it means “therapeutic efficacy”, that is, power to cure.",
    "s": [
     [
-     "Drishti IAS: Indian patent law and the USA",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indian-patent-regime-clash-with-the-us-norms"
+     "Supreme Court, Novartis v Union of India, 2013",
+     "https://api.sci.gov.in/jonew/bosir/orderpdf/1700345.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "How the Court used it, 1 April 2013",
+   "h": "Applied to Glivec",
+   "t": "The beta crystal form was absorbed about 30% better. The Court said this alone did not prove better healing.",
+   "s": [
+    [
+     "Journal paper on the Glivec case, 2013",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC3884017/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Pros and cons",
+   "h": "Pro: price",
+   "t": "A month of Glivec cost up to $5,000 in the US. The Indian generic cost about $200.",
+   "s": [
+    [
+     "Journal paper on the Glivec case, 2013",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC3884017/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Pros and cons",
+   "h": "Pro: real invention rewarded",
+   "t": "It stops “evergreening”, but a true new molecule can still get a patent.",
+   "s": [
+    [
+     "Supreme Court, Novartis v Union of India, 2013",
+     "https://api.sci.gov.in/jonew/bosir/orderpdf/1700345.pdf"
     ]
    ]
   },
   {
-   "k": "judgement",
-   "h": "Novartis, 2013",
-   "t": "Glivec was a beta crystal form of imatinib. The Court saw no better healing effect.",
+   "k": "Pros and cons",
+   "h": "Con: research",
+   "t": "Novartis said the ruling discourages work on better forms of old drugs, such as safer or heat-stable ones.",
    "s": [
     [
-     "Drishti IAS: Indian patent law and the USA",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indian-patent-regime-clash-with-the-us-norms"
+     "Journal paper on the Glivec case, 2013",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC3884017/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Pro: cheap medicine",
-   "t": "Indian firms could keep making low-cost versions.",
+   "k": "Pros and cons",
+   "h": "Con: unclear test",
+   "t": "The Act does not define “efficacy” or say how much improvement is enough.",
    "s": [
     [
-     "Drishti IAS: Indian patent law and the USA",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indian-patent-regime-clash-with-the-us-norms"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Pro: used again",
-   "t": "In 2008, a patent on the children’s HIV drug Nevirapine was refused for the same reason.",
-   "s": [
-    [
-     "Drishti IAS: Patent opposition rules",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/draft-patent-amendment-rules-undermine-pre-grant-opposition"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Con: trade pressure",
-   "t": "The US trade office keeps naming India in its yearly Special 301 report.",
-   "s": [
-    [
-     "Drishti IAS: Indian patent law and the USA",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indian-patent-regime-clash-with-the-us-norms"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Con: small steps matter",
-   "t": "Easier storage or fewer doses may also help patients, but win no patent (our point).",
-   "s": [
-    [
-     "Drishti IAS: Indian patent law and the USA",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indian-patent-regime-clash-with-the-us-norms"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Write what “better” means",
-   "t": "Give examiners a clear guide on the proof of better effect needed (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Indian patent law and the USA",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indian-patent-regime-clash-with-the-us-norms"
+     "Journal paper on the Glivec case, 2013",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC3884017/"
     ]
    ]
   }
  ],
  "cse-mains-2013-gs3-15": [
   {
-   "k": "data",
+   "k": "Meaning",
    "h": "What it is",
-   "t": "Teams can ask the third umpire to check a decision using technology.",
+   "t": "Players can ask the third umpire to check a decision with technology. They must signal within 15 seconds.",
    "s": [
     [
-     "Wikipedia: Decision Review System",
-     "https://en.wikipedia.org/wiki/Decision_Review_System"
+     "The National on how DRS works, 2024",
+     "https://thenationalnews.com/sport/cricket/2024/01/31/drs-cricket-decision-review-system-work"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Start",
-   "t": "Tried in the 2008 India-Sri Lanka series. Launched in November 2009.",
+   "k": "Components",
+   "h": "Ball tracking",
+   "t": "Several cameras plot the ball’s path and predict if it would hit the stumps. It is used for lbw.",
    "s": [
     [
-     "Wikipedia: Decision Review System",
-     "https://en.wikipedia.org/wiki/Decision_Review_System"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Part 1: ball tracking",
-   "t": "Hawk-Eye shows the likely path of the ball in leg-before decisions.",
-   "s": [
-    [
-     "Wikipedia: Decision Review System",
-     "https://en.wikipedia.org/wiki/Decision_Review_System"
+     "The National on how DRS works, 2024",
+     "https://thenationalnews.com/sport/cricket/2024/01/31/drs-cricket-decision-review-system-work"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Part 2: sound",
-   "t": "UltraEdge matches sound with the picture to find a thin edge.",
+   "k": "Components",
+   "h": "Hot Spot",
+   "t": "Heat cameras show a bright mark where the ball rubbed the bat or pad.",
    "s": [
     [
-     "Wikipedia: Decision Review System",
-     "https://en.wikipedia.org/wiki/Decision_Review_System"
+     "The National on how DRS works, 2024",
+     "https://thenationalnews.com/sport/cricket/2024/01/31/drs-cricket-decision-review-system-work"
+    ],
+    [
+     "Sportskeeda on Hot Spot and silicone tape",
+     "https://www.sportskeeda.com/cricket/hot-spot-can-be-fooled-silicone-bat-tapes-claims-mit-scientists"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Part 3: heat",
-   "t": "Hot Spot uses infrared cameras to show where the ball touched.",
+   "k": "Components",
+   "h": "Snicko or UltraEdge",
+   "t": "A stump microphone picks up the sound of an edge and matches it with the video.",
    "s": [
     [
-     "Wikipedia: Decision Review System",
-     "https://en.wikipedia.org/wiki/Decision_Review_System"
+     "The National on how DRS works, 2024",
+     "https://thenationalnews.com/sport/cricket/2024/01/31/drs-cricket-decision-review-system-work"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Components",
    "h": "Umpire’s call",
-   "t": "If the result is too close, the field decision stays.",
+   "t": "Prediction is the least certain step. If the ball only clips the stumps, the field decision stays.",
    "s": [
     [
-     "Wikipedia: Decision Review System",
-     "https://en.wikipedia.org/wiki/Decision_Review_System"
+     "The National on how DRS works, 2024",
+     "https://thenationalnews.com/sport/cricket/2024/01/31/drs-cricket-decision-review-system-work"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Silicone tape",
-   "t": "It lowers rubbing and heat at the edge, so Hot Spot may show no mark (our explanation).",
+   "k": "How silicone tape fools it",
+   "h": "The science",
+   "t": "Hot Spot needs friction heat. Silicone conducts heat poorly and is smooth, so a faint edge leaves no clear mark.",
    "s": [
     [
-     "Wikipedia: Decision Review System",
-     "https://en.wikipedia.org/wiki/Decision_Review_System"
+     "Sportskeeda on Hot Spot and silicone tape",
+     "https://www.sportskeeda.com/cricket/hot-spot-can-be-fooled-silicone-bat-tapes-claims-mit-scientists"
     ]
    ],
    "top": 1
   },
   {
-   "k": "way",
-   "h": "Use two tests together",
-   "t": "Check sound and heat before calling “no edge” (our suggestion).",
+   "k": "How silicone tape fools it",
+   "h": "Who tested it",
+   "t": "MIT researchers studied it for six months and reported to the ICC cricket committee.",
    "s": [
     [
-     "Wikipedia: Decision Review System",
-     "https://en.wikipedia.org/wiki/Decision_Review_System"
+     "Sportskeeda on Hot Spot and silicone tape",
+     "https://www.sportskeeda.com/cricket/hot-spot-can-be-fooled-silicone-bat-tapes-claims-mit-scientists"
     ]
    ]
+  },
+  {
+   "k": "How silicone tape fools it",
+   "h": "The answer",
+   "t": "Use sound along with heat. Tape can hide heat, but the microphone still hears the edge (our reading).",
+   "s": [
+    [
+     "The National on how DRS works, 2024",
+     "https://thenationalnews.com/sport/cricket/2024/01/31/drs-cricket-decision-review-system-work"
+    ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2013-gs3-20": [
@@ -5636,95 +5637,112 @@
  ],
  "cse-mains-2013-gs3-16": [
   {
-   "k": "data",
-   "h": "Digital signature",
-   "t": "A code made with a secret private key. Anyone can check it with the public key.",
+   "k": "Part (a): digital signature",
+   "h": "Meaning",
+   "t": "An electronic seal made with a pair of keys. The signer locks with a private key. Others check with the public key.",
    "s": [
     [
-     "Controller of Certifying Authorities: PKI brochure",
-     "https://cca.gov.in/sites/files/pdf/pki/pkibrochure.pdf"
+     "Information Technology Act, 2000",
+     "https://www.meity.gov.in/static/uploads/2024/03/IT-Act-Rules_2000_0.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Part (a): digital signature",
+   "h": "How it is made",
+   "t": "Software turns the document into a short code called a hash. The private key encrypts that hash.",
+   "s": [
+    [
+     "Information Technology Act, 2000",
+     "https://www.meity.gov.in/static/uploads/2024/03/IT-Act-Rules_2000_0.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Part (a): digital signature",
    "h": "Authentication",
-   "t": "A licensed authority links the public key to a real person through a certificate.",
+   "t": "It proves who signed and that nothing changed later. The IT Act, 2000 gives it legal force.",
    "s": [
     [
-     "Controller of Certifying Authorities: PKI brochure",
-     "https://cca.gov.in/sites/files/pdf/pki/pkibrochure.pdf"
+     "Information Technology Act, 2000",
+     "https://www.meity.gov.in/static/uploads/2024/03/IT-Act-Rules_2000_0.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Part (a): digital signature",
    "h": "Built-in features",
-   "t": "It proves who signed, shows any change made later, and the signer cannot deny it.",
+   "t": "Identity, integrity, no later denial, a time limit, and a certificate from a licensed authority.",
    "s": [
     [
-     "Controller of Certifying Authorities: PKI brochure",
-     "https://cca.gov.in/sites/files/pdf/pki/pkibrochure.pdf"
+     "Information Technology Act, 2000",
+     "https://www.meity.gov.in/static/uploads/2024/03/IT-Act-Rules_2000_0.pdf"
+    ],
+    [
+     "Controller of Certifying Authorities on eSign",
+     "https://cca.gov.in/sites/files/pdf/guidelines/ESF.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Indian law",
-   "t": "The IT Act, 2000. The Controller of Certifying Authorities licenses the issuers.",
+   "k": "Part (a): digital signature",
+   "h": "Example",
+   "t": "Aadhaar eSign lets a person sign online without a USB token.",
    "s": [
     [
-     "Controller of Certifying Authorities: PKI brochure",
-     "https://cca.gov.in/sites/files/pdf/pki/pkibrochure.pdf"
+     "Controller of Certifying Authorities on eSign",
+     "https://cca.gov.in/sites/files/pdf/guidelines/ESF.pdf"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "3D printing: how",
-   "t": "Software slices a digital design. The machine lays material layer by layer.",
+   "k": "Part (b): 3D printing",
+   "h": "How it works",
+   "t": "A digital model is cut into hundreds or thousands of thin layers. The machine lays them one over another.",
    "s": [
     [
-     "Drishti IAS: 3D printing in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/additive-manufacturing-in-india"
+     "PIB on 3D printing in India, October 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/oct/doc_10124_20261007_12040401.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "3D printing: gains",
-   "t": "Agnikul printed a rocket engine in one piece. The Army built a printed house in 12 weeks.",
+   "k": "Part (b): 3D printing",
+   "h": "Advantages",
+   "t": "Less waste, complex shapes, quick samples and custom parts, such as bone grafts made for one patient.",
    "s": [
     [
-     "Drishti IAS: 3D printing in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/additive-manufacturing-in-india"
+     "PIB on 3D printing in India, October 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/oct/doc_10124_20261007_12040401.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "3D printing: saving",
-   "t": "Early building trials show about 30% less material and transport cost.",
+   "k": "Part (b): 3D printing",
+   "h": "Indian example",
+   "t": "Agnikul flew the first rocket with a single-piece 3D printed engine on 30 May 2024.",
    "s": [
     [
-     "Drishti IAS: 3D printing in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/additive-manufacturing-in-india"
+     "PIB on the Agnikul launch, 2024",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2022161&amp=&lang=2&amp=&reg=3"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "3D printing: limits",
-   "t": "Costly machines, slow for bulk work and misuse such as printed guns (our point).",
+   "k": "Part (b): 3D printing",
+   "h": "Disadvantages",
+   "t": "Slow for mass production, costly machines and powders, weaker joints between layers, and copied or unsafe goods (standard text).",
    "s": [
     [
-     "Drishti IAS: 3D printing in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/additive-manufacturing-in-india"
+     "PIB on 3D printing in India, October 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/oct/doc_10124_20261007_12040401.pdf"
     ]
    ],
    "top": 1
@@ -5732,96 +5750,107 @@
  ],
  "cse-mains-2013-gs3-17": [
   {
-   "k": "data",
-   "h": "FRP",
-   "t": "Strong fibres such as glass or carbon set in plastic. Light, but strong.",
+   "k": "Part (a): FRP composite",
+   "h": "Meaning",
+   "t": "Fibre reinforced polymer: strong fibres of carbon, glass or aramid set in a plastic resin.",
    "s": [
     [
-     "Wikipedia: Fibre-reinforced plastic",
-     "https://en.wikipedia.org/wiki/Fibre-reinforced_plastic"
+     "IEEE Spectrum on the Boeing 787",
+     "https://spectrum.ieee.org/winner-carbon-takeoff"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Part (a): FRP composite",
    "h": "How it is made",
-   "t": "Hand lay-up, spray-up, filament winding, pultrusion and moulding.",
+   "t": "Machines lay sheets on a mould. A pressure oven called an autoclave then bakes them into one piece.",
    "s": [
     [
-     "Wikipedia: Fibre-reinforced plastic",
-     "https://en.wikipedia.org/wiki/Fibre-reinforced_plastic"
+     "IEEE Spectrum on the Boeing 787",
+     "https://spectrum.ieee.org/winner-carbon-takeoff"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
+   "k": "Part (a): FRP composite",
    "h": "Aviation",
-   "t": "An Airbus A310 rudder of carbon fibre was about 25% lighter than aluminium.",
+   "t": "About half of the Boeing 787 by weight is composite. Older jets used 10 to 25%. Boeing expected 20% fuel saving.",
    "s": [
     [
-     "Wikipedia: Fibre-reinforced plastic",
-     "https://en.wikipedia.org/wiki/Fibre-reinforced_plastic"
+     "IEEE Spectrum on the Boeing 787",
+     "https://spectrum.ieee.org/winner-carbon-takeoff"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Part (a): FRP composite",
    "h": "Automobiles",
-   "t": "Glass-fibre engine manifolds can be up to 60% lighter than aluminium.",
+   "t": "Bumpers, body panels, leaf springs and gas cylinders. Lower weight saves fuel (standard text).",
    "s": [
     [
-     "Wikipedia: Fibre-reinforced plastic",
-     "https://en.wikipedia.org/wiki/Fibre-reinforced_plastic"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Limit",
-   "t": "Layers can come apart, and recycling is hard.",
-   "s": [
-    [
-     "Wikipedia: Fibre-reinforced plastic",
-     "https://en.wikipedia.org/wiki/Fibre-reinforced_plastic"
+     "IEEE Spectrum on the Boeing 787",
+     "https://spectrum.ieee.org/winner-carbon-takeoff"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Run-of-river project",
-   "t": "It uses the river’s natural flow, with little or no storage.",
+   "k": "Part (a): FRP composite",
+   "h": "Limits",
+   "t": "It cost $100 to $200 a kg in that study, conducts lightning poorly and is hard to recycle.",
    "s": [
     [
-     "Wikipedia: Run-of-the-river hydroelectricity",
-     "https://en.wikipedia.org/wiki/Run-of-the-river_hydroelectricity"
+     "IEEE Spectrum on the Boeing 787",
+     "https://spectrum.ieee.org/winner-carbon-takeoff"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Part (b): run-of-river",
+   "h": "Meaning",
+   "t": "It uses the natural flow and fall of a river, with little or no storage.",
+   "s": [
+    [
+     "PIB on small hydro power, April 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc2026426857001.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Part (b): run-of-river",
    "h": "Difference",
-   "t": "A big dam stores water and floods land. Run-of-river floods less, but power falls in the dry season.",
+   "t": "A storage dam holds water for months and can control floods. Run-of-river cannot, and output falls in dry months (standard text).",
    "s": [
     [
-     "Wikipedia: Run-of-the-river hydroelectricity",
-     "https://en.wikipedia.org/wiki/Run-of-the-river_hydroelectricity"
+     "PIB on small hydro power, April 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc2026426857001.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
+   "k": "Part (b): run-of-river",
    "h": "Example",
-   "t": "Nathpa Jhakri on the Sutlej, 1,500 MW.",
+   "t": "The 330 MW Kishanganga plant in Jammu and Kashmir takes water through a tunnel to its powerhouse.",
    "s": [
     [
-     "Wikipedia: Run-of-the-river hydroelectricity",
-     "https://en.wikipedia.org/wiki/Run-of-the-river_hydroelectricity"
+     "PIB on the Kishanganga project, 2018",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=179411&reg=48&lang=2"
+    ]
+   ]
+  },
+  {
+   "k": "Part (b): run-of-river",
+   "h": "Cost to the river",
+   "t": "The stretch between the weir and the powerhouse can run nearly dry (standard text).",
+   "s": [
+    [
+     "PIB on the Kishanganga project, 2018",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=179411&reg=48&lang=2"
     ]
    ]
   }

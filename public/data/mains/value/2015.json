@@ -4267,368 +4267,367 @@
  ],
  "cse-mains-2015-gs3-11": [
   {
-   "k": "data",
-   "h": "Standard Positioning Service",
-   "t": "Free for everyone. It uses the open C/A code.",
+   "k": "Two GPS services",
+   "h": "Standard service (SPS)",
+   "t": "Open and free for all users on a civil signal.",
    "s": [
     [
-     "ESA Navipedia: GPS services",
-     "https://gssc.esa.int/navipedia/index.php/GPS_Services"
+     "US GPS office on accuracy",
+     "https://archive.gps.gov/systems/gps/performance/accuracy/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Precision Positioning Service",
-   "t": "For the military and allowed users. It uses a coded signal on two frequencies.",
+   "k": "Two GPS services",
+   "h": "Precise service (PPS)",
+   "t": "Encrypted. Only the US military and approved users can use it. It resists jamming better (standard text).",
    "s": [
     [
-     "ESA Navipedia: GPS services",
-     "https://gssc.esa.int/navipedia/index.php/GPS_Services"
+     "US GPS office on accuracy",
+     "https://archive.gps.gov/systems/gps/performance/accuracy/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Why the gap matters",
-   "t": "Till May 2000 the USA made the open signal less exact on purpose, to about 100 metres.",
+   "k": "Two GPS services",
+   "h": "Accuracy",
+   "t": "Civil users can now match it by using two frequencies or local correction.",
    "s": [
     [
-     "ESA Navipedia: GPS services",
-     "https://gssc.esa.int/navipedia/index.php/GPS_Services"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "India’s reason",
-   "t": "GPS data was refused in the 1999 Kargil war.",
-   "s": [
-    [
-     "Drishti IAS: NVS-03 and NavIC",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/nvs-03-and-navic-navigation-system"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Why seven are enough",
-   "t": "NavIC serves only India and 1,500 km around it, not the whole world.",
-   "s": [
-    [
-     "Drishti IAS: NVS-03 and NavIC",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/nvs-03-and-navic-navigation-system"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Gain: two services",
-   "t": "An open service for people, and a coded one for the forces.",
-   "s": [
-    [
-     "Drishti IAS: IRNSS-NavIC",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/irnss-navic-isro"
+     "US GPS office on accuracy",
+     "https://archive.gps.gov/systems/gps/performance/accuracy/"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Gain: accuracy",
-   "t": "Better than 20 metres, and about 5 to 10 metres within India.",
+   "k": "Two GPS services",
+   "h": "India’s version",
+   "t": "NavIC has the same split: an open service and an encrypted Restricted Service.",
    "s": [
     [
-     "Drishti IAS: NavIC system",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/navic-navigation-system"
+     "PIB on NavIC, November 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10335_20261101_11232101.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Advantages of IRNSS (NavIC)",
+   "h": "Few satellites, enough cover",
+   "t": "Three in fixed orbit and four in inclined orbit always face India and 1,500 km around it.",
+   "s": [
+    [
+     "PIB on NavIC, November 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10335_20261101_11232101.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Advantages of IRNSS (NavIC)",
+   "h": "Own control",
+   "t": "In war a foreign system may be denied. India felt this in Kargil in 1999 (standard text).",
+   "s": [
+    [
+     "PIB on NavIC, November 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10335_20261101_11232101.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Advantages of IRNSS (NavIC)",
+   "h": "Daily use",
+   "t": "Tracking of about 12,000 trains was planned with NavIC and other systems. Fishermen get alerts too.",
+   "s": [
+    [
+     "PIB on NavIC in trains, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2147284&reg=3&lang=2"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "A lesson from 2026",
-   "t": "With few spares, only three satellites were working till NVS-03 joined in October.",
+   "k": "Later experience",
+   "h": "Clock failures",
+   "t": "By July 2026 only three satellites gave position data. Four are the minimum.",
    "s": [
     [
-     "Drishti IAS: NVS-03 and NavIC",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/nvs-03-and-navic-navigation-system"
-    ],
-    [
-     "Drishti IAS: Department of Space review 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/department-of-space-year-end-review-2026"
+     "PIB on NavIC status, July 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2291079&reg=48&lang=1"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Later experience",
+   "h": "Recovery",
+   "t": "NVS-03 began work on 3 December 2026 and restored the service.",
+   "s": [
+    [
+     "PIB, Space Department year review, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350944&lang=1&reg=3"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Go beyond the region",
-   "t": "The 2021 draft policy wants to grow NavIC into a world-wide system.",
+   "h": "Spares in orbit",
+   "t": "Launch NVS-04 and NVS-05 on time and keep one extra satellite ready.",
    "s": [
     [
-     "Drishti IAS: NVS-03 and NavIC",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/nvs-03-and-navic-navigation-system"
+     "PIB on NavIC status, July 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2291079&reg=48&lang=1"
     ]
    ]
   }
  ],
  "cse-mains-2015-gs3-12": [
   {
-   "k": "data",
-   "h": "Area: sewers",
-   "t": "377 people died cleaning sewers and septic tanks in 2019-23. The Bandicoot robot can do this work.",
+   "k": "Work robots can take over",
+   "h": "Sewers and septic tanks",
+   "t": "The Bandicoot robot cleans manholes. Sanitation workers are being trained to run it.",
    "s": [
     [
-     "Drishti IAS: Ending manual scavenging",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/eradicating-manual-scavenging"
-    ],
-    [
-     "Drishti IAS: Manual scavenging and the Supreme Court",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/manual-scavenging-in-india-3"
+     "PIB on robotic sewer cleaning, November 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2340462&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Why it must stop: Balram Singh, 2023",
-   "t": "The Supreme Court ordered an end to manual scavenging and 30 lakh rupees for a death.",
+   "k": "Work robots can take over",
+   "h": "Bombs",
+   "t": "DRDO’s Daksh handles suspicious objects from a distance.",
    "s": [
     [
-     "Drishti IAS: Ending manual scavenging",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/eradicating-manual-scavenging"
-    ],
-    [
-     "Drishti IAS: Manual scavenging and the Supreme Court",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/manual-scavenging-in-india-3"
+     "PIB on DRDO’s robot Daksh, 2014",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=108488&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Area: mines, fire and nuclear plants",
-   "t": "Robots can go where heat, gas or radiation can kill (our example).",
+   "k": "Work robots can take over",
+   "h": "Mines, furnaces and nuclear sites",
+   "t": "Heat, gas and radiation make these unsafe for people (our example).",
    "s": [
     [
-     "Drishti IAS: Ending manual scavenging",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/eradicating-manual-scavenging"
+     "PIB on DRDO’s robot Daksh, 2014",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=108488&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Work robots can take over",
+   "h": "Deep sea and space",
+   "t": "Repair and survey where people cannot go (our example).",
+   "s": [
+    [
+     "PIB on DRDO’s robot Daksh, 2014",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=108488&reg=48&lang=2"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Area: war and rescue",
-   "t": "They can search for bombs, or for people under fallen buildings (our example).",
+   "k": "Making it sustainable",
+   "h": "Jobs",
+   "t": "NAMASTE offers workers training, health cover and loans for machines. So the robot helps the worker.",
    "s": [
     [
-     "Drishti IAS: Manual scavenging and the Supreme Court",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/manual-scavenging-in-india-3"
+     "PIB on the NAMASTE scheme, 2025",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/sep/doc2025910632601.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Making it sustainable",
+   "h": "Cost",
+   "t": "Small towns need shared machines, since one unit is costly (our reading).",
+   "s": [
+    [
+     "PIB on the NAMASTE scheme, 2025",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/sep/doc2025910632601.pdf"
     ]
    ]
   },
   {
-   "k": "scheme",
-   "h": "Research: one funding body",
-   "t": "The Anusandhan National Research Foundation plans about 50,000 crore rupees for 2023-28.",
+   "k": "Steps to drive research",
+   "h": "Technology hubs",
+   "t": "The cyber-physical systems mission runs 25 hubs. The one at IISc Bengaluru works on robotics and AI.",
    "s": [
     [
-     "Drishti IAS: R&D ecosystem, Sept 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-r-d-ecosystem"
+     "PIB, Science Department year review, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2350311&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Research: hub and spoke",
-   "t": "Its PAIR programme joins strong institutes with newer universities.",
+   "k": "Steps to drive research",
+   "h": "Big fund",
+   "t": "The ₹1 lakh crore research fund now backs private projects as well.",
    "s": [
     [
-     "Drishti IAS: R&D ecosystem, Sept 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-r-d-ecosystem"
+     "PIB, Science Department year review, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2350311&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Research: private money",
-   "t": "A fund of 1 lakh crore rupees gives long-term loans for new technology.",
+   "k": "Steps to drive research",
+   "h": "Measure use",
+   "t": "A NITI study found that leading institutes file many patents but license few.",
    "s": [
     [
-     "Drishti IAS: R&D ecosystem, Sept 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-r-d-ecosystem"
+     "NITI Aayog on research translation, December 2026",
+     "https://www.niti.gov.in/sites/default/files/2026-12/Institutional-Research-Translation-Score-IRTS.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Research: free journals",
-   "t": "One Nation One Subscription opens over 13,000 journals to 1.8 crore students and teachers.",
+   "k": "way",
+   "h": "Buy what we invent",
+   "t": "City bodies can give trial orders for Indian robots, which start-ups need most.",
    "s": [
     [
-     "Drishti IAS: R&D ecosystem, Sept 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-r-d-ecosystem"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Gap",
-   "t": "India spends 0.84% of GDP on research.",
-   "s": [
-    [
-     "Drishti IAS: Science departments review 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/department-of-science-and-technology-dst-and-the-dsir-year-end-review-2026"
+     "PIB on the NAMASTE scheme, 2025",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/sep/doc2025910632601.pdf"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Machine to the worker",
-   "t": "Give sewer robots on easy loans to the same workers, so they keep the job (our suggestion).",
+   "h": "Challenge prizes",
+   "t": "Offer prizes for a low-cost septic tank robot that fits narrow lanes.",
    "s": [
     [
-     "Drishti IAS: Ending manual scavenging",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/eradicating-manual-scavenging"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Prize for a solved problem",
-   "t": "Pay institutes for a working robot, not only for a paper (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: R&D ecosystem, Sept 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-r-d-ecosystem"
+     "PIB on robotic sewer cleaning, November 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2340462&reg=48&lang=2"
     ]
    ]
   }
  ],
  "cse-mains-2015-gs3-14": [
   {
-   "k": "data",
-   "h": "What it does now",
-   "t": "Patent offices abroad search it and refuse wrong claims.",
+   "k": "What the TKDL does",
+   "h": "Now",
+   "t": "It holds over 5.2 lakh formulations in five languages. Eighteen patent offices can search it.",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-3"
-    ],
-    [
-     "Drishti IAS: WIPO treaty on traditional knowledge",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/wipo-treaty-protecting-genetic-resources-and-traditional-knowledge"
+     "PIB on the TKDL pact with Australia, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2283119&reg=48&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Why it was needed",
-   "t": "Wrong patents on turmeric and neem had to be fought one by one.",
+   "k": "What the TKDL does",
+   "h": "Result",
+   "t": "375 patent applications were refused, withdrawn or changed since 2009 on its evidence.",
    "s": [
     [
-     "Drishti IAS: WIPO treaty on traditional knowledge",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/wipo-treaty-protecting-genetic-resources-and-traditional-knowledge"
+     "PIB on the TKDL, March 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2241127&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "For opening: easy proof",
-   "t": "Anyone could show that a remedy is old and oppose a bad patent.",
+   "k": "What the TKDL does",
+   "h": "Access today",
+   "t": "Examiners sign a secrecy agreement. They may use it only for search and examination.",
    "s": [
     [
-     "Drishti IAS: Patent opposition rules",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/draft-patent-amendment-rules-undermine-pre-grant-opposition"
+     "WIPO Magazine on the TKDL",
+     "https://www.wipo.int/en/web/wipo-magazine/articles/protecting-indias-traditional-knowledge-37721"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "For opening: research",
-   "t": "Students, start-ups and Ayush makers could find new uses (our point).",
+   "k": "Pros of opening it",
+   "h": "More eyes",
+   "t": "Any court, NGO or small patent office could spot a wrong patent.",
    "s": [
     [
-     "Drishti IAS: WIPO treaty on traditional knowledge",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/wipo-treaty-protecting-genetic-resources-and-traditional-knowledge"
+     "WIPO Magazine on the TKDL",
+     "https://www.wipo.int/en/web/wipo-magazine/articles/protecting-indias-traditional-knowledge-37721"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Against: free ride",
-   "t": "Firms could take the ideas, change a molecule and patent it (our point).",
+   "k": "Pros of opening it",
+   "h": "Research",
+   "t": "Students and start-ups could test old formulas and make new medicines (our reading).",
    "s": [
     [
-     "Drishti IAS: WIPO treaty on traditional knowledge",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/wipo-treaty-protecting-genetic-resources-and-traditional-knowledge"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Against: owners forgotten",
-   "t": "Communities could lose benefit sharing under the Biodiversity Act (our point).",
-   "s": [
-    [
-     "Drishti IAS: WIPO treaty on traditional knowledge",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/wipo-treaty-protecting-genetic-resources-and-traditional-knowledge"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Against: safety",
-   "t": "Untrained people may try strong remedies on themselves (our point).",
-   "s": [
-    [
-     "Drishti IAS: WIPO treaty on traditional knowledge",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/wipo-treaty-protecting-genetic-resources-and-traditional-knowledge"
+     "WIPO Magazine on the TKDL",
+     "https://www.wipo.int/en/web/wipo-magazine/articles/protecting-indias-traditional-knowledge-37721"
     ]
    ]
   },
   {
-   "k": "scheme",
-   "h": "Safety net now",
-   "t": "The 2024 WIPO treaty asks patent seekers to disclose the source of such knowledge.",
+   "k": "Cons of opening it",
+   "h": "A free recipe book",
+   "t": "Firms could make small changes to a known formula and patent the changed product.",
    "s": [
     [
-     "Drishti IAS: WIPO treaty on traditional knowledge",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/wipo-treaty-protecting-genetic-resources-and-traditional-knowledge"
+     "WIPO Magazine on the TKDL",
+     "https://www.wipo.int/en/web/wipo-magazine/articles/protecting-indias-traditional-knowledge-37721"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Cons of opening it",
+   "h": "No share for communities",
+   "t": "An open licence does not ensure payment or credit to the holders of the knowledge.",
+   "s": [
+    [
+     "WIPO treaty on genetic resources, 2024",
+     "https://www.wipo.int/pressroom/en/articles/2024/article_0007.html"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Cons of opening it",
+   "h": "Loss of bargaining power",
+   "t": "India uses access agreements as a tool in talks with patent offices (our reading).",
+   "s": [
+    [
+     "PIB on the TKDL pact with Australia, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2283119&reg=48&lang=1"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Open in steps",
-   "t": "Keep it free for patent offices and researchers. Charge firms and share the fee (our suggestion).",
+   "h": "Layered access",
+   "t": "Open the names and texts to all. Keep full formulas for registered users who accept benefit sharing.",
    "s": [
     [
-     "Drishti IAS: WIPO treaty on traditional knowledge",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/wipo-treaty-protecting-genetic-resources-and-traditional-knowledge"
+     "WIPO Magazine on the TKDL",
+     "https://www.wipo.int/en/web/wipo-magazine/articles/protecting-indias-traditional-knowledge-37721"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Contract with each user",
-   "t": "Ask users to sign that they will share benefits and not patent the same remedy (our suggestion).",
+   "h": "Use the 2024 treaty",
+   "t": "WIPO’s new treaty asks patent applicants to disclose the source of genetic resources. Bring it into force.",
    "s": [
     [
-     "Drishti IAS: WIPO treaty on traditional knowledge",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/wipo-treaty-protecting-genetic-resources-and-traditional-knowledge"
+     "WIPO treaty on genetic resources, 2024",
+     "https://www.wipo.int/pressroom/en/articles/2024/article_0007.html"
     ]
    ]
   }

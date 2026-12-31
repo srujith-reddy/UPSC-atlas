@@ -4164,333 +4164,338 @@
  ],
  "cse-mains-2021-gs3-15": [
   {
-   "k": "data",
-   "h": "Achievement: vaccines",
-   "t": "ZyCoV-D, the first DNA vaccine for COVID-19, and Cervavac for cervical cancer.",
+   "k": "Achievements: health",
+   "h": "First DNA vaccine",
+   "t": "ZyCoV-D, for Covid-19, was the world’s first for humans.",
    "s": [
     [
-     "Drishti IAS: Global biotechnology hub",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-as-a-global-biotechnology-hub"
-    ],
-    [
-     "Drishti IAS: One crore HPV vaccinations",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-achieves-1-crore-hpv-vaccination-milestone"
+     "PIB on Covid vaccines, January 2022",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/jan/doc20221165001.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Achievement: cancer care",
-   "t": "NexCAR19 (2023) is India’s first own CAR-T therapy.",
+   "k": "Achievements: health",
+   "h": "mRNA without deep freeze",
+   "t": "GEMCOVAC-OM stays stable without ultra-cold storage and needs no needle.",
    "s": [
     [
-     "Drishti IAS: India’s first CAR-T therapy",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-s-first-car-t-cell-therapy-approved"
+     "PIB on the mRNA vaccine, 2023",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1933586"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Achievement: crops",
-   "t": "Kamala and Pusa DST Rice 1 are the first genome-edited rice types.",
+   "k": "Achievements: health",
+   "h": "Cell therapy",
+   "t": "NexCAR19, India’s first CAR-T cancer therapy, was approved in 2023 at a fraction of the US price (standard text).",
    "s": [
     [
-     "Drishti IAS: Genome-edited rice",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/genome-edited-rice-varieties"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Achievement: gene data",
-   "t": "GenomeIndia read the full genes of 10,000 people.",
-   "s": [
-    [
-     "Drishti IAS: Department of Biotechnology review 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/year-end-review-2025-department-of-biotechnology"
+     "PIB on Biopharma SHAKTI, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2222079&reg=3&lang=2"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "For the poor: health",
-   "t": "Free HPV vaccine reached over one crore girls in 2026.",
+   "k": "Achievements: farm and industry",
+   "h": "New seeds",
+   "t": "Two chickpeas with over 15% more yield, and rice for direct sowing.",
    "s": [
     [
-     "Drishti IAS: One crore HPV vaccinations",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-achieves-1-crore-hpv-vaccination-milestone"
+     "PIB, Biotechnology year review, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351048&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "For the poor: farms",
-   "t": "Pusa DST Rice 1 gives up to 30.4% more in salty coastal land.",
+   "k": "Achievements: farm and industry",
+   "h": "Bio-based goods",
+   "t": "A 100-tonne plant for plastic from sugar is coming up at Balrampur Chini Mills.",
    "s": [
     [
-     "Drishti IAS: Genome-edited rice",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/genome-edited-rice-varieties"
+     "PIB, Biotechnology year review, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351048&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "For the poor: farm income",
-   "t": "Rice straw and maize now fetch money as ethanol raw material.",
+   "k": "How the poor gain",
+   "h": "Cheaper care",
+   "t": "Local vaccines and biosimilars cut the cost of immunisation and of cancer care.",
    "s": [
     [
-     "Drishti IAS: Ethanol strategy, April 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-ethanol-strategy"
+     "PIB on Biopharma SHAKTI, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2222079&reg=3&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Limit",
-   "t": "Medicines from biotechnology still cost a lot, and field jobs need training (our reading).",
+   "k": "How the poor gain",
+   "h": "Better food",
+   "t": "Biofortified crops add iron and zinc to ordinary meals (standard text).",
    "s": [
     [
-     "Drishti IAS: India’s bioeconomy",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/unlocking-indias-bioeconomy-potential"
+     "PIB, Biotechnology year review, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351048&reg=3&lang=1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "How the poor gain",
+   "h": "Rural jobs",
+   "t": "Farm waste becomes raw material for ethanol and bio-products.",
+   "s": [
+    [
+     "PIB, Biotechnology year review, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351048&reg=3&lang=1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Price for access",
+   "t": "Tie public research grants to a fair price for government hospitals.",
+   "s": [
+    [
+     "PIB on Biopharma SHAKTI, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2222079&reg=3&lang=2"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Price tied to public money",
-   "t": "If public funds paid for a therapy, fix a low price for public hospitals (our suggestion).",
+   "h": "Rural bio-hubs",
+   "t": "Place some of the 23 bio-manufacturing hubs near farm clusters in poor districts.",
    "s": [
     [
-     "Drishti IAS: India’s first CAR-T therapy",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-s-first-car-t-cell-therapy-approved"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Village biotech units",
-   "t": "Train self-help groups in tissue-culture plants and bio-fertiliser (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: National Biofoundry Network",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-biofoundry-network-and-bioeconomy"
+     "PIB, Biotechnology year review, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351048&reg=3&lang=1"
     ]
    ]
   }
  ],
  "cse-mains-2021-gs3-05": [
   {
-   "k": "data",
-   "h": "Long reach",
-   "t": "It hits targets up to 400 km away and 30 km high.",
+   "k": "Technical strengths",
+   "h": "Range",
+   "t": "It can detect targets up to 600 km away and hit them up to 400 km away.",
    "s": [
     [
-     "Drishti IAS: S-400 and Project Kusha",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/s-400-missile-and-project-kusha"
+     "The Week on the S-400, 2025",
+     "https://www.theweek.in/news/defence/2025/06/02/s-400-missile-system-proved-its-might-during-operation-sindoor-when-will-india-get-remaining-squadrons.html"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Many targets at once",
-   "t": "It can engage up to 36 targets together.",
+   "k": "Technical strengths",
+   "h": "Layers in one system",
+   "t": "It fires several missile types, of about 40, 120, 250 and 400 km range, from the same launchers (standard text).",
    "s": [
     [
-     "Drishti IAS: S-400 and Project Kusha",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/s-400-missile-and-project-kusha"
+     "CSIS on the S-400",
+     "https://missilethreat.csis.org/defsys/s-400-triumf/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Four missile types",
-   "t": "One system covers short, medium and long range in layers.",
-   "s": [
-    [
-     "Drishti IAS: S-400 and Project Kusha",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/s-400-missile-and-project-kusha"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Wide target list",
+   "k": "Technical strengths",
+   "h": "Many kinds of target",
    "t": "Aircraft, drones, cruise missiles and ballistic missiles.",
    "s": [
     [
-     "Drishti IAS: S-400 and Project Kusha",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/s-400-missile-and-project-kusha"
+     "The Week on the S-400, 2025",
+     "https://www.theweek.in/news/defence/2025/06/02/s-400-missile-system-proved-its-might-during-operation-sindoor-when-will-india-get-remaining-squadrons.html"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Technical strengths",
    "h": "Mobile",
-   "t": "It moves by road, so it is harder to find and strike.",
+   "t": "Launchers and radars move by road, so they are hard to find and strike.",
    "s": [
     [
-     "Drishti IAS: S-400 and Project Kusha",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/s-400-missile-and-project-kusha"
+     "The Week on the S-400, 2025",
+     "https://www.theweek.in/news/defence/2025/06/02/s-400-missile-system-proved-its-might-during-operation-sindoor-when-will-india-get-remaining-squadrons.html"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Compare: Iron Dome",
-   "t": "Israel’s Iron Dome reaches close to 70 km. It is made for short range.",
+   "k": "Compared with others",
+   "h": "US Patriot",
+   "t": "Its older radars watch only one sector. The S-400’s covers all sides (standard text).",
    "s": [
     [
-     "Drishti IAS: S-400 and Project Kusha",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/s-400-missile-and-project-kusha"
+     "CSIS on the Patriot system",
+     "https://missilethreat.csis.org/system/patriot/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Limit",
-   "t": "It depends on Russian supply. The war in Ukraine delayed the last squadrons.",
+   "k": "Compared with others",
+   "h": "US THAAD",
+   "t": "It stops only ballistic missiles. It is not made for aircraft or drones.",
    "s": [
     [
-     "Drishti IAS: S-400 and Project Kusha",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/s-400-missile-and-project-kusha"
+     "US Congress note on THAAD",
+     "https://www.congress.gov/crs-product/IF12645"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Critical view",
+   "h": "Not best at everything",
+   "t": "CSIS says it is unclear if its radar lets the longest missile use its full 400 km range.",
+   "s": [
+    [
+     "CSIS on the S-400",
+     "https://missilethreat.csis.org/defsys/s-400-triumf/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Critical view",
+   "h": "Combat claims",
+   "t": "Praise after Operation Sindoor came mainly from Indian and Russian officials, not independent tests.",
+   "s": [
+    [
+     "The Week on the S-400, 2025",
+     "https://www.theweek.in/news/defence/2025/06/02/s-400-missile-system-proved-its-might-during-operation-sindoor-when-will-india-get-remaining-squadrons.html"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "India’s status",
-   "t": "The fourth of five squadrons has arrived.",
+   "k": "India",
+   "h": "Status",
+   "t": "Five squadrons were ordered on 5 October 2018. The fourth arrived in June 2026.",
    "s": [
     [
-     "Drishti IAS: Fourth S-400 squadron",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-receives-fourth-s-400-squadron"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "Indian answer: Project Kusha",
-   "t": "DRDO is building interceptors of 150, 250 and 350 km by 2028-29.",
-   "s": [
+     "Defence Ministry on the S-400, 2021",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1777612&reg=3&lang=2"
+    ],
     [
-     "Drishti IAS: S-400 and Project Kusha",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/s-400-missile-and-project-kusha"
+     "India TV on the fourth S-400 squadron, June 2026",
+     "https://www.indiatvnews.com/news/india/india-receives-fourth-s-400-sudarshan-squadron-from-russia-boosting-long-range-air-defence-capabilities-latest-updates-2026-06-03-1043531"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Join it with Indian systems",
-   "t": "Link S-400 with Akash and Kusha on one Indian command network (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: S-400 and Project Kusha",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/s-400-missile-and-project-kusha"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2021-gs3-16": [
   {
-   "k": "data",
-   "h": "Why blue was the key",
-   "t": "Red and green existed. Adding blue made white light possible.",
+   "k": "Why it mattered",
+   "h": "The missing colour",
+   "t": "Red and green LEDs existed. Blue took three more decades, as good gallium nitride crystals were hard to grow.",
    "s": [
     [
-     "Drishti IAS: Mains 2021 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2021/gs%20paper%203"
+     "Nobel Prize site on blue LEDs",
+     "https://www.nobelprize.org/prizes/physics/2014/popular-information/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Home: power saved",
-   "t": "A white LED turns over 50% of electricity into light. An old bulb turns only 4%.",
+   "k": "Why it mattered",
+   "h": "White light",
+   "t": "Blue light with a phosphor coating, or with red and green, makes white.",
    "s": [
     [
-     "Drishti IAS: Mains 2021 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2021/gs%20paper%203"
+     "Nobel Prize site on blue LEDs",
+     "https://www.nobelprize.org/prizes/physics/2014/popular-information/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Villages: light without a grid",
-   "t": "A small solar panel can run an LED lamp for long hours.",
+   "k": "Effect on daily life",
+   "h": "Saves power",
+   "t": "About 300 lumens per watt, against 16 for a bulb and 70 for a tube light.",
    "s": [
     [
-     "Drishti IAS: Mains 2021 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2021/gs%20paper%203"
+     "Nobel Prize site on blue LEDs",
+     "https://www.nobelprize.org/prizes/physics/2014/popular-information/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Effect on daily life",
+   "h": "Saves money",
+   "t": "An LED can last up to 1,00,000 hours. A bulb lasts about 1,000.",
+   "s": [
+    [
+     "Nobel Prize site on blue LEDs",
+     "https://www.nobelprize.org/prizes/physics/2014/popular-information/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Effect on daily life",
    "h": "Screens",
-   "t": "LED backlights made phones and televisions very thin.",
+   "t": "Phones, laptops and televisions use blue or white LEDs behind the display.",
    "s": [
     [
-     "Drishti IAS: Mains 2021 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2021/gs%20paper%203"
+     "Nobel Prize site on blue LEDs",
+     "https://www.nobelprize.org/prizes/physics/2014/popular-information/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Storage",
-   "t": "Blue lasers in Blu-ray read five to ten times more data than DVDs.",
+   "k": "Effect on daily life",
+   "h": "Off-grid homes",
+   "t": "Low power use lets a small solar panel light a village home.",
    "s": [
     [
-     "Drishti IAS: Mains 2021 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2021/gs%20paper%203"
+     "Nobel Prize site on blue LEDs",
+     "https://www.nobelprize.org/prizes/physics/2014/popular-information/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Smart homes",
-   "t": "LEDs with sensors switch off when a room is empty.",
+   "k": "Effect on daily life",
+   "h": "Health and storage",
+   "t": "Ultraviolet LEDs clean water. Blue lasers made Blu-ray discs possible.",
    "s": [
     [
-     "Drishti IAS: Mains 2021 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2021/gs%20paper%203"
+     "Nobel Prize site on blue LEDs",
+     "https://www.nobelprize.org/prizes/physics/2014/popular-information/"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Harm: light at night",
-   "t": "Bright, cheap light also adds to light pollution and poor sleep (our point).",
+   "k": "India and limits",
+   "h": "UJALA",
+   "t": "The scheme has given out about 37 crore LED bulbs since 2015 (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2021 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2021/gs%20paper%203"
+     "Nobel Prize site on blue LEDs",
+     "https://www.nobelprize.org/prizes/physics/2014/popular-information/"
     ]
    ]
   },
   {
-   "k": "way",
-   "h": "Warm light on streets",
-   "t": "Choose warm, downward street lamps to protect sleep and wildlife (our suggestion).",
+   "k": "India and limits",
+   "h": "Harm",
+   "t": "Too much blue light at night disturbs sleep. Old LEDs add to electronic waste (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2021 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2021/gs%20paper%203"
+     "Nobel Prize site on blue LEDs",
+     "https://www.nobelprize.org/prizes/physics/2014/popular-information/"
     ]
    ]
   }

@@ -4055,239 +4055,231 @@
  ],
  "cse-mains-2020-gs3-15": [
   {
-   "k": "scheme",
-   "h": "Tracing: Aarogya Setu",
-   "t": "The app used Bluetooth to warn people who were near a patient.",
+   "k": "Finding the virus",
+   "h": "Testing",
+   "t": "RT-PCR, rapid antigen kits and gene sequencing by the INSACOG laboratories (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2020 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2020/gs-paper-3"
+     "PIB on Covid vaccines, January 2022",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/jan/doc20221165001.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Vaccination: CoWIN",
-   "t": "One website booked and recorded more than 200 crore doses.",
+   "k": "Finding the virus",
+   "h": "Tracing",
+   "t": "Aarogya Setu gave contact alerts and health advice. It later became a national health app.",
    "s": [
     [
-     "Drishti IAS: Mains 2022 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-3"
+     "PIB on Digital India, June 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278422&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Vaccines at record speed",
-   "t": "ZyCoV-D was the first DNA vaccine against COVID-19.",
+   "k": "Treating and preventing",
+   "h": "Vaccines",
+   "t": "India used both old and new methods, from killed virus to DNA.",
    "s": [
     [
-     "Drishti IAS: Global biotechnology hub",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-as-a-global-biotechnology-hub"
+     "PIB on Covid vaccines, January 2022",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/jan/doc20221165001.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Learning",
-   "t": "Classes moved to websites, YouTube and phone apps.",
+   "k": "Treating and preventing",
+   "h": "Remote care",
+   "t": "eSanjeevani let patients consult doctors without travel.",
    "s": [
     [
-     "Drishti IAS: Mains 2020 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2020/gs-paper-3"
+     "PIB on Digital India, June 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278422&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Work and shopping",
-   "t": "Video meetings kept offices open. Online orders cut contact.",
+   "k": "Treating and preventing",
+   "h": "Oxygen and ventilators",
+   "t": "DRDO’s Tejas-based oxygen plants and low-cost ventilators filled gaps (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2020 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2020/gs-paper-3"
+     "PIB on Covid vaccines, January 2022",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/jan/doc20221165001.pdf"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "World effort",
-   "t": "The ACT Accelerator shared tests, medicines and vaccines among countries.",
+   "k": "Delivering",
+   "h": "CoWIN",
+   "t": "It handled booking and certificates for over 220 crore doses by January 2023.",
    "s": [
     [
-     "Drishti IAS: Mains 2020 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2020/gs-paper-3"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "The gap",
-   "t": "45% of Indians did not use the internet even in 2023.",
-   "s": [
-    [
-     "Drishti IAS: AI in India’s health system",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/ai-s-role-in-india-s-health-ecosystem"
+     "PIB on the vaccination drive, 2023",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1894907&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "Lesson: NITI Aayog expert group",
-   "t": "Be ready to respond within the first 100 days of an outbreak.",
+   "k": "Delivering",
+   "h": "Cold chain",
+   "t": "Doses went out through 29,000 cold chain points.",
    "s": [
     [
-     "Drishti IAS: NITI Aayog report on pandemic preparedness",
-     "https://www.drishtiias.com/summary-of-important-reports/future-pandemic-preparedness-and-emergency-response"
+     "PIB on the vaccination drive, 2023",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1894907&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Next danger",
-   "t": "75% of future health threats may come from animals.",
+   "k": "Life in lockdown",
+   "h": "Online work and study",
+   "t": "UPI, video classes on DIKSHA and work from home kept services going.",
    "s": [
     [
-     "Drishti IAS: NITI Aayog report on pandemic preparedness",
-     "https://www.drishtiias.com/summary-of-important-reports/future-pandemic-preparedness-and-emergency-response"
+     "PIB on Digital India, June 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278422&reg=3&lang=1"
     ]
    ]
+  },
+  {
+   "k": "Limits",
+   "h": "Digital divide and privacy",
+   "t": "People without smartphones struggled to book. Location data raised privacy worries (our reading).",
+   "s": [
+    [
+     "PIB on the vaccination drive, 2023",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1894907&reg=3&lang=2"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Test city sewage",
-   "t": "Watch waste water each week in large cities to catch a new virus early (our suggestion).",
+   "h": "Keep it ready",
+   "t": "Keep sequencing laboratories and CoWIN in use for routine vaccines and disease alerts.",
    "s": [
     [
-     "Drishti IAS: NITI Aayog report on pandemic preparedness",
-     "https://www.drishtiias.com/summary-of-important-reports/future-pandemic-preparedness-and-emergency-response"
+     "PIB on Digital India, June 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278422&reg=3&lang=1"
     ]
    ]
   }
  ],
  "cse-mains-2020-gs3-05": [
   {
-   "k": "data",
-   "h": "Meaning",
-   "t": "Work with matter of 1 to 100 nanometres. One nanometre is a billionth of a metre.",
+   "k": "Meaning",
+   "h": "Definition",
+   "t": "Making and using materials 1 to 100 nanometres in size. A hair is about 80,000 nanometres thick (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2020 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2020/gs-paper-3"
+     "US NIH on nanotechnology",
+     "https://www.nih.gov/genetics-glossary/Nanotechnology"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Help in health",
+   "h": "Drugs that find the target",
+   "t": "Nano carriers take cancer medicine to the tumour and spare healthy cells.",
+   "s": [
+    [
+     "PIB on nano-medicine guidelines, 2019",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1589101"
     ],
     [
-     "Drishti IAS: Nanotechnology and health",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/nanotechnology-and-health"
+     "US National Cancer Institute on nano-therapies",
+     "https://dctd.cancer.gov/research/research-areas/nanotech/cancer-nano/current-therapies"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Health: drug to the right cell",
-   "t": "Nanoparticles carry medicine to cancer cells and spare healthy ones.",
+   "k": "Help in health",
+   "h": "Vaccines",
+   "t": "Tiny fat particles carried the mRNA in Covid-19 vaccines (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2020 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2020/gs-paper-3"
+     "US NIH on nanotechnology",
+     "https://www.nih.gov/genetics-glossary/Nanotechnology"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Health: early detection",
-   "t": "They help find a disease sooner.",
+   "k": "Help in health",
+   "h": "Diagnosis",
+   "t": "Gold particles give the coloured line in rapid test kits (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2020 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2020/gs-paper-3"
+     "US NIH on nanotechnology",
+     "https://www.nih.gov/genetics-glossary/Nanotechnology"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Health: germ killers",
-   "t": "Nano-silver is used in wound dressings.",
+   "k": "Help in health",
+   "h": "Infection control",
+   "t": "Nano silver on cloth and dressings kills germs.",
    "s": [
     [
-     "Drishti IAS: Mains 2016 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2016/general-studies-paper-3-2016"
+     "PIB on the Nano Mission, 2014",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=103969"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Health: clean water",
-   "t": "IIT Madras made filters that remove arsenic and lead.",
+   "k": "Help in health",
+   "h": "Indian product",
+   "t": "A nano hydrogel eye drop was developed under the Nano Mission.",
    "s": [
     [
-     "Drishti IAS: Mains 2025 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-3-2025"
+     "PIB on the Nano Mission, 2014",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=103969"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Health: hard-to-dissolve drugs",
-   "t": "Nanomicelles of 5 to 100 nm carry them in the body.",
+   "k": "Risks and rules",
+   "h": "Unknown toxicity",
+   "t": "Very small particles may cross into organs and stay there (standard text).",
    "s": [
     [
-     "Drishti IAS: Nanotechnology and health",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/nanotechnology-and-health"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Risk",
-   "t": "Regulators in the USA and Europe have begun to check the danger of nanoparticles.",
-   "s": [
-    [
-     "Drishti IAS: Nanotechnology and health",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/nanotechnology-and-health"
+     "US NIH on nanotechnology",
+     "https://www.nih.gov/genetics-glossary/Nanotechnology"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Nano Mission, 2007",
-   "t": "Funds research, labs and training.",
+   "k": "Risks and rules",
+   "h": "Guidelines",
+   "t": "India issued rules in 2019 to test the quality, safety and effect of nano medicines.",
    "s": [
     [
-     "Drishti IAS: Nanotechnology and health",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/nanotechnology-and-health"
+     "PIB on nano-medicine guidelines, 2019",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1589101"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Label and test",
-   "t": "Ask makers to declare nano materials in drugs and creams (our suggestion).",
+   "h": "Track after sale",
+   "t": "Keep a register of side effects for all nano medicines.",
    "s": [
     [
-     "Drishti IAS: Nanotechnology and health",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/nanotechnology-and-health"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Low-cost uses first",
-   "t": "Aim funds at TB, anaemia and water filters for villages (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Nanotechnology and health",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/nanotechnology-and-health"
+     "PIB on nano-medicine guidelines, 2019",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1589101"
     ]
    ]
   }

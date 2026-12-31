@@ -3902,497 +3902,450 @@
  ],
  "cse-mains-2014-gs3-11": [
   {
-   "k": "data",
-   "h": "Yes: free sale and misuse",
-   "t": "People buy without a prescription, treat themselves and stop midway.",
+   "k": "Does overuse cause resistance",
+   "h": "The link",
+   "t": "Germs that survive a half course or a wrong dose multiply and spread.",
    "s": [
     [
-     "Drishti IAS: WHO report on antibiotic resistance, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/who-s-glass-2025-report-on-amr"
+     "PIB on AMR awareness week, November 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2338081&reg=48&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "How bad",
-   "t": "One in three bacterial infections in India resists common antibiotics.",
+   "k": "Does overuse cause resistance",
+   "h": "India’s habit",
+   "t": "More than half of antimicrobial sales are without a prescription. Nearly half of clinic prescriptions for them are not proper.",
    "s": [
     [
-     "Drishti IAS: WHO report on antibiotic resistance, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/who-s-glass-2025-report-on-amr"
+     "PIB on AMR awareness week, November 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2338081&reg=48&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Yes: strong drugs overused",
-   "t": "59% of antibiotic use in 2022 was from WHO’s “Watch” group.",
+   "k": "Does overuse cause resistance",
+   "h": "Result in hospitals",
+   "t": "Only 35 to 40% of Klebsiella samples still responded to carbapenems, the strong last-line drugs, in 2025.",
    "s": [
     [
-     "Drishti IAS: WHO report on antibiotic resistance, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/who-s-glass-2025-report-on-amr"
+     "ICMR report on drug resistance, 2025",
+     "https://www.icmr.gov.in/icmrobject/uploads/Report/1795081223_amrsnannualreport2025_c.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Not the only cause: animals",
-   "t": "India is fourth in use of antibiotics in animals.",
+   "k": "Does overuse cause resistance",
+   "h": "MRSA",
+   "t": "56.8% of Staphylococcus aureus samples resisted methicillin.",
    "s": [
     [
-     "Drishti IAS: Battle against AMR",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-battle-against-antimicrobial-resistance"
+     "ICMR report on drug resistance, 2025",
+     "https://www.icmr.gov.in/icmrobject/uploads/Report/1795081223_amrsnannualreport2025_c.pdf"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Not the only cause: factories",
-   "t": "Antibiotics in Hyderabad’s Musi River were 1,000 times the safe limit.",
+   "k": "Monitoring and control",
+   "h": "Watch",
+   "t": "Laboratory networks of ICMR and NCDC. India also sends data to WHO’s global system.",
    "s": [
     [
-     "Drishti IAS: Battle against AMR",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-battle-against-antimicrobial-resistance"
+     "PIB on steps against AMR, 2024",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2042060"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Control: Schedule H1",
-   "t": "These medicines need a prescription.",
+   "k": "Monitoring and control",
+   "h": "Law",
+   "t": "Schedule H1 (2014) needs a prescription record for strong antibiotics. Colistin was banned in food animals in 2019 (standard text).",
    "s": [
     [
-     "Drishti IAS: WHO report on antibiotic resistance, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/who-s-glass-2025-report-on-amr"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "Control: watching",
-   "t": "ICMR tracks resistant infections in 30 big hospitals.",
-   "s": [
-    [
-     "Drishti IAS: WHO report on antibiotic resistance, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/who-s-glass-2025-report-on-amr"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "Control: second national plan, 2025-29",
-   "t": "Covers people, animals and the environment together.",
-   "s": [
-    [
-     "Drishti IAS: Battle against AMR",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-battle-against-antimicrobial-resistance"
+     "PIB on steps against AMR, 2024",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2042060"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Kerala leads",
-   "t": "First State with its own plan (2018), and committees in all 191 blocks.",
+   "k": "Monitoring and control",
+   "h": "Plan",
+   "t": "The second national action plan runs from 2025 to 2029 and brings in the private sector.",
    "s": [
     [
-     "Drishti IAS: Operation AMRITH, Kerala",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/operation-amrith"
+     "PIB on the second AMR action plan, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2191165&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Critical gap: poor access",
-   "t": "Strict rules can hurt villages where no doctor is near, so sale rules need more doctors too (our reading).",
+   "k": "Issues",
+   "h": "Farms and drains",
+   "t": "Animals, crops and factory waste also spread resistance. So a One Health approach is needed.",
    "s": [
     [
-     "Drishti IAS: Battle against AMR",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-battle-against-antimicrobial-resistance"
+     "PIB on the second AMR action plan, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2191165&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Issues",
+   "h": "Access gap",
+   "t": "A strict ban may hurt villages without a doctor (our reading).",
+   "s": [
+    [
+     "PIB on AMR awareness week, November 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2338081&reg=48&lang=1"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Blue cover for antibiotics",
-   "t": "Sell them in a marked pack, so buyers know they need a prescription (our suggestion).",
+   "h": "Test before treating",
+   "t": "Give each district hospital a culture laboratory and a local list of drugs that still work.",
    "s": [
     [
-     "Drishti IAS: Operation AMRITH, Kerala",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/operation-amrith"
+     "PIB on the second AMR action plan, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2191165&reg=48&lang=2"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Test before a strong drug",
-   "t": "Give each district hospital a lab to find the right antibiotic (our suggestion).",
+   "h": "Track sales",
+   "t": "Link chemist bills for Schedule H1 drugs to a State portal.",
    "s": [
     [
-     "Drishti IAS: WHO report on antibiotic resistance, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/who-s-glass-2025-report-on-amr"
+     "PIB on AMR awareness week, November 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2338081&reg=48&lang=1"
     ]
    ]
   }
  ],
  "cse-mains-2014-gs3-09": [
   {
-   "k": "data",
-   "h": "Limit today",
-   "t": "74% foreign investment is automatic, and up to 100% needs government approval.",
+   "k": "The policy",
+   "h": "Limits",
+   "t": "Raised to 49% in 2014. Since 2020 it is 74% without prior approval, and more with government approval.",
    "s": [
     [
-     "Drishti IAS: Kargil Vijay Diwas 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/kargil-vijay-diwas-2026-from-battlefield-victory-to-defence-transformation"
+     "PIB on defence FDI, June 2025",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/jun/doc2025610567901.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Short run: little change",
-   "t": "Defence plants take years, and the only buyer is the government (our point).",
+   "k": "Short run",
+   "h": "Slow money",
+   "t": "Total FDI in defence had reached only ₹5,516 crore by 2025. Firms wait for orders, not just for a higher limit.",
    "s": [
     [
-     "Drishti IAS: Defence self-reliance",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/defence-technological-sovereignty-advancing-atmanirbhar-bharat"
+     "PIB on defence FDI, June 2025",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/jun/doc2025610567901.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Short run: import bill stays",
-   "t": "India still takes 8.3% of world arms imports.",
+   "k": "Short run",
+   "h": "Imports go on",
+   "t": "Assembly under licence comes first, so parts still come from abroad (our reading).",
    "s": [
     [
-     "Drishti IAS: Defence self-reliance",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/defence-technological-sovereignty-advancing-atmanirbhar-bharat"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Long run: production",
-   "t": "Defence output reached 1.78 lakh crore rupees, with 24% from private firms.",
-   "s": [
-    [
-     "Drishti IAS: Defence self-reliance",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/defence-technological-sovereignty-advancing-atmanirbhar-bharat"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Long run: exports",
-   "t": "Exports rose from 686 crore to 38,424 crore rupees.",
-   "s": [
-    [
-     "Drishti IAS: Defence self-reliance",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/defence-technological-sovereignty-advancing-atmanirbhar-bharat"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Long run: jobs and skills",
-   "t": "Small suppliers learn precision work that civil aircraft also need (our point).",
-   "s": [
-    [
-     "Drishti IAS: Defence self-reliance",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/defence-technological-sovereignty-advancing-atmanirbhar-bharat"
+     "PIB on defence FDI, June 2025",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/jun/doc2025610567901.pdf"
     ]
    ]
   },
   {
-   "k": "data",
+   "k": "Long run: defence",
+   "h": "Real capacity",
+   "t": "The Tata-Airbus plant in Vadodara is to make 40 of 56 C-295 aircraft in India.",
+   "s": [
+    [
+     "PIB on defence FDI, June 2025",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/jun/doc2025610567901.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Long run: defence",
+   "h": "Output",
+   "t": "Defence production rose from ₹46,429 crore in 2014-15 to ₹1.78 lakh crore in 2025-26.",
+   "s": [
+    [
+     "PIB on defence, June 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2273854&reg=3&lang=1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Long run: economy",
+   "h": "Exports",
+   "t": "From ₹686 crore in 2013-14 to ₹38,424 crore in 2025-26. Private firms made 45% of this.",
+   "s": [
+    [
+     "PIB on defence strength, August 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc2026814957201.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Long run: economy",
    "h": "Risk",
-   "t": "Firms may only assemble here and keep the key design abroad (our point).",
+   "t": "Foreign owners may keep core designs, or stop supply in a war because of their own government.",
    "s": [
     [
-     "Drishti IAS: Defence self-reliance",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/defence-technological-sovereignty-advancing-atmanirbhar-bharat"
+     "PIB on defence strength, August 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc2026814957201.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Home innovation",
-   "t": "iDEX pays start-ups to solve problems set by the forces.",
+   "k": "way",
+   "h": "Link FDI to design",
+   "t": "Give more weight in tenders to firms that own the design in India.",
    "s": [
     [
-     "Drishti IAS: Defence self-reliance",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/defence-technological-sovereignty-advancing-atmanirbhar-bharat"
+     "PIB on defence strength, August 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc2026814957201.pdf"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Trade share for technology",
-   "t": "Allow above 74% only when the design work is also done in India (our suggestion).",
+   "h": "Steady orders",
+   "t": "Publish five-year purchase plans so that investors can plan factories.",
    "s": [
     [
-     "Drishti IAS: Kargil Vijay Diwas 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/kargil-vijay-diwas-2026-from-battlefield-victory-to-defence-transformation"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Firm order book",
-   "t": "Publish five-year purchase plans so that investors can plan (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Defence self-reliance",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/defence-technological-sovereignty-advancing-atmanirbhar-bharat"
+     "PIB on defence FDI, June 2025",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/jun/doc2025610567901.pdf"
     ]
    ]
   }
  ],
  "cse-mains-2014-gs3-10": [
   {
-   "k": "data",
-   "h": "For: low spending",
-   "t": "R&D gets 0.84% of GDP in the 2026 review, so research jobs are few.",
+   "k": "Evidence for the statement",
+   "h": "Low spending",
+   "t": "India spends 0.84% of GDP on research. Most of it goes to government laboratories, not universities.",
    "s": [
     [
-     "Drishti IAS: Science departments review 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/department-of-science-and-technology-dst-and-the-dsir-year-end-review-2026"
+     "PIB, Science Department year review, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2350311&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "For: better pay elsewhere",
-   "t": "Global company centres in India employ 19 lakh people and draw science graduates.",
+   "k": "Evidence for the statement",
+   "h": "Weak link to use",
+   "t": "14 leading institutions filed 4,509 patents in two years and put only 169 to commercial use.",
    "s": [
     [
-     "Drishti IAS: Global capability centres",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/global-capability-centres-gccs"
+     "NITI Aayog on research translation, December 2026",
+     "https://www.niti.gov.in/sites/default/files/2026-12/Institutional-Research-Translation-Score-IRTS.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "For: empty posts",
-   "t": "IITs have 40% of teaching posts vacant.",
+   "k": "Evidence for the statement",
+   "h": "Career worry",
+   "t": "Late or small fellowships and few permanent posts push students to business and engineering (our reading).",
    "s": [
     [
-     "Drishti IAS: Higher education model",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/rethinking-india-s-higher-education-model"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "For: market pull",
-   "t": "Private university enrolment grew 497% in ten years, mostly led by job courses (our reading).",
-   "s": [
-    [
-     "Drishti IAS: Higher education model",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/rethinking-india-s-higher-education-model"
+     "PIB on the PAIR programme, 2024",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2073282"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Against: output is rising",
-   "t": "India’s share of world research went from 3.5% in 2017 to 5.2% in 2024.",
+   "k": "Evidence against it",
+   "h": "More filings",
+   "t": "Patent filings by Indians rose 37.5% in 2025 to 1,05,163.",
    "s": [
     [
-     "Drishti IAS: Higher education model",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/rethinking-india-s-higher-education-model"
+     "WIPO patent figures, 2026",
+     "https://www.wipo.int/web-publications/world-intellectual-property-indicators-2026/en/patents-highlights.html"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "The real gap: a few do most",
-   "t": "IITs alone give over 24% of research papers. State universities lag.",
+   "k": "Evidence against it",
+   "h": "Young talent",
+   "t": "INSPIRE supported 49,805 school students. Vigyan Jyoti reached 29,842 girls in 300 districts.",
    "s": [
     [
-     "Drishti IAS: Higher education model",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/rethinking-india-s-higher-education-model"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "scheme",
-   "h": "INSPIRE",
-   "t": "Funds science students from age 10 to 32.",
-   "s": [
-    [
-     "Drishti IAS: INSPIRE awards",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/inspire-awards-1"
+     "PIB, Science Department year review, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2350311&reg=48&lang=2"
     ]
    ]
   },
   {
-   "k": "scheme",
-   "h": "National Research Foundation",
-   "t": "50,000 crore rupees for 2023 to 2028. Its PAIR scheme links strong and new universities.",
+   "k": "Real causes",
+   "h": "Teaching only",
+   "t": "Many State universities teach and hold exams but have little equipment. PAIR was made for this gap.",
    "s": [
     [
-     "Drishti IAS: R&D ecosystem, Sept 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-r-d-ecosystem"
+     "PIB on the PAIR programme, 2024",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2073282"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Free journals",
-   "t": "One Nation One Subscription opens 13,000 journals to 1.8 crore users.",
+   "k": "Real causes",
+   "h": "Consumer outlook",
+   "t": "Self-financed courses follow job demand, so pure science loses seats (our reading).",
    "s": [
     [
-     "Drishti IAS: R&D ecosystem, Sept 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-r-d-ecosystem"
+     "PIB on the PAIR programme, 2024",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2073282"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Pay fellows on time",
-   "t": "Send PhD fellowships by direct transfer on a fixed date each month (our suggestion).",
+   "h": "Pair weak with strong",
+   "t": "PAIR has 18 hubs guiding 106 universities and colleges. Extend it to every State university.",
    "s": [
     [
-     "Drishti IAS: R&D ecosystem, Sept 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-r-d-ecosystem"
+     "PIB, Science Department year review, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2350311&reg=48&lang=2"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Joint posts with industry",
-   "t": "Let a scientist work part-time in a firm and part-time in a university (our suggestion).",
+   "h": "Pay on time",
+   "t": "Pay fellowships monthly by direct transfer, with a fixed number of research posts each year.",
    "s": [
     [
-     "Drishti IAS: R&D ecosystem, Sept 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-r-d-ecosystem"
+     "PIB, Science Department year review, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2350311&reg=48&lang=2"
     ]
    ]
   }
  ],
  "cse-mains-2014-gs3-12": [
   {
-   "k": "data",
-   "h": "Copyright: what",
-   "t": "Protects how an idea is expressed: books, music, films and software.",
+   "k": "Copyright",
+   "h": "What it protects",
+   "t": "The expression of an idea: books, films, music, software. The idea itself stays free.",
    "s": [
     [
-     "Drishti IAS: IPR policy framework",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/intellectual-property-rights-policy-management-framework"
-    ],
-    [
-     "Drishti IAS: Intellectual property rights",
-     "https://www.drishtiias.com/to-the-points/paper3/intellectual-property-rights"
+     "WIPO questions on trade secrets",
+     "https://www.wipo.int/en/web/trade-secrets/tradesecrets_faqs"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Copyright: how long",
-   "t": "In India, the author’s life plus 60 years.",
+   "k": "Copyright",
+   "h": "How and how long",
+   "t": "It arises on creation, without registration. In India it lasts for life plus 60 years (standard text).",
    "s": [
     [
-     "Drishti IAS: IPR policy framework",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/intellectual-property-rights-policy-management-framework"
+     "WIPO questions on trade secrets",
+     "https://www.wipo.int/en/web/trade-secrets/tradesecrets_faqs"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Patent: what",
-   "t": "Protects an invention that is new, inventive and useful in industry.",
+   "k": "Patent",
+   "h": "What it protects",
+   "t": "A new, non-obvious and useful invention, such as a medicine or a machine.",
    "s": [
     [
-     "Drishti IAS: IPR policy framework",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/intellectual-property-rights-policy-management-framework"
+     "Supreme Court, Novartis v Union of India, 2013",
+     "https://api.sci.gov.in/jonew/bosir/orderpdf/1700345.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Patent: how long",
-   "t": "20 years.",
+   "k": "Patent",
+   "h": "How and how long",
+   "t": "It must be granted and the invention made public. It lasts 20 years from filing (standard text).",
    "s": [
     [
-     "Drishti IAS: IPR policy framework",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/intellectual-property-rights-policy-management-framework"
+     "Supreme Court, Novartis v Union of India, 2013",
+     "https://api.sci.gov.in/jonew/bosir/orderpdf/1700345.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Trade secret: what",
-   "t": "Secret business information that has value, such as a recipe or a formula.",
+   "k": "Trade secret",
+   "h": "What it protects",
+   "t": "Secret business information with value, such as a formula or a client method.",
    "s": [
     [
-     "Drishti IAS: IPR policy framework",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/intellectual-property-rights-policy-management-framework"
+     "WIPO questions on trade secrets",
+     "https://www.wipo.int/en/web/trade-secrets/tradesecrets_faqs"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Trade secret: how long",
-   "t": "As long as it stays secret. India has no separate law and uses contract and other laws.",
+   "k": "Trade secret",
+   "h": "How and how long",
+   "t": "No registration. It lasts as long as it stays secret, but gives no shield if others find it on their own.",
    "s": [
     [
-     "Drishti IAS: IPR policy framework",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/intellectual-property-rights-policy-management-framework"
+     "WIPO questions on trade secrets",
+     "https://www.wipo.int/en/web/trade-secrets/tradesecrets_faqs"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Main trade-off",
-   "t": "A patent must be made public. A trade secret is never told (our reading).",
+   "k": "Trade secret",
+   "h": "Law in India",
+   "t": "India has no separate Act. Courts use contracts and breach of confidence.",
    "s": [
     [
-     "Drishti IAS: IPR policy framework",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/intellectual-property-rights-policy-management-framework"
+     "WIPO on trade secrets in India",
+     "https://www.wipo.int/documents/d/trade-secrets/docs-overview-country-sheets-india-final.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Examples of disputes",
+   "h": "Patent",
+   "t": "Novartis lost its Glivec case in India in 2013.",
+   "s": [
+    [
+     "Supreme Court, Novartis v Union of India, 2013",
+     "https://api.sci.gov.in/jonew/bosir/orderpdf/1700345.pdf"
     ]
    ]
   },
   {
-   "k": "judgement",
-   "h": "Patent fight: Novartis, 2013",
-   "t": "The Supreme Court refused a patent for a new form of a known cancer drug.",
+   "k": "Examples of disputes",
+   "h": "Copyright",
+   "t": "In the Delhi University photocopy case, 2016, the High Court allowed course packs for teaching (standard text).",
    "s": [
     [
-     "Drishti IAS: Indian patent law and the USA",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indian-patent-regime-clash-with-the-us-norms"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "A trade secrets law",
-   "t": "Define a secret, give quick court orders and protect whistle-blowers (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: IPR policy framework",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/intellectual-property-rights-policy-management-framework"
+     "WIPO on trade secrets in India",
+     "https://www.wipo.int/documents/d/trade-secrets/docs-overview-country-sheets-india-final.pdf"
     ]
    ]
   }
