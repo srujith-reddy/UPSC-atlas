@@ -42,7 +42,7 @@ const STEPS = [
   { target: nav('/groups'), title: 'Study groups', icon: '👥', to: '/groups',
     text: 'Make a private group and invite friends with a link. See each other’s PYQs, tests, consistency and study time, and share progress updates, notes and resources. Other students can’t see it.' },
   { target: ['.topnav__account'], title: 'Your free account', icon: '📈', to: '/account',
-    text: 'Sign in to keep your progress on every device. My progress shows your tests and accuracy, a consistency heatmap with streaks, time spent studying, and the leaderboards. Everything works as a guest too; an account only saves it.' },
+    text: 'Sign in to keep your progress on every device. My progress shows your tests and accuracy, a consistency heatmap with streaks, time spent studying, and the leaderboards. You can look around as a guest first.' },
   { target: ['.search-switch', '.cmd-cube'], title: 'Search and commands', icon: '🔎',
     text: 'Tap here (or press Ctrl + Space) to jump anywhere: type tricks, percentages, Gujarat or any word from a question. On a map, /show Kaziranga finds a place and /np turns on national parks; /timer 25 starts a study timer.' },
   { target: ['.theme-switch:not(.search-switch)'], title: 'Light or dark', icon: '🌗',

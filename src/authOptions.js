@@ -5,21 +5,23 @@ import { authUrl, authKey } from './supabase.js'
 // it works: Google when its provider is switched on, "Forgot password?" when "Confirm email" is on (that needs a
 // working email sender, and so do reset emails). Until then, or if the settings cannot be read, neither is shown.
 const NONE = { google: false, reset: false }
-let asked
+let asked, known = NONE
 
-function load() {
+/** Reads the settings once; never fails. */
+export function loadAuthOptions() {
+  if (!authUrl || !authKey) return Promise.resolve(NONE)
   return (asked ??= fetch(`${authUrl}/auth/v1/settings`, { headers: { apikey: authKey }, signal: AbortSignal.timeout(8000) })
     .then((r) => { if (!r.ok) throw new Error('settings'); return r.json() })
-    .then((s) => ({ google: s.external?.google === true, reset: s.external?.email === true && s.mailer_autoconfirm === false }))
+    .then((s) => (known = { google: s.external?.google === true, reset: s.external?.email === true && s.mailer_autoconfirm === false }))
     .catch(() => { asked = undefined; return NONE }))
 }
 
 export function useAuthOptions() {
-  const [options, setOptions] = useState(NONE)
+  const [options, setOptions] = useState(known)
   useEffect(() => {
     if (!authUrl || !authKey) return
     let active = true
-    load().then((o) => { if (active) setOptions(o) })
+    loadAuthOptions().then((o) => { if (active) setOptions(o) })
     return () => { active = false }
   }, [])
   return options

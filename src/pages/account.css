@@ -6,6 +6,10 @@
 .auth__google:hover { background: #f1f3f4; }
 .auth__google:disabled { opacity: 0.6; cursor: default; }
 .auth__google + .auth__divider { margin: 16px 0 0; }
+/* in the sign-up pop-ups */
+.auth__google.nudge__google { margin: 0 0 10px; }
+.nudge__google ~ .nudge__actions .btn { flex: 1; justify-content: center; }
+.nudge__error { margin: 0 0 10px; }
 .auth__forgot { justify-self: end; margin: -6px 0 0; padding: 4px 0; border: 0; background: none; color: var(--accent-2); font: inherit; font-size: 13px; cursor: pointer; }
 .auth__forgot:hover { text-decoration: underline; }
 .auth__fine a { color: inherit; text-decoration: underline; }

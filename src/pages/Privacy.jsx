@@ -8,7 +8,7 @@ export default function Privacy() {
   return (
     <div className="page privacy">
       <h1>Privacy</h1>
-      <p>UPSCAtlas is a free study site made by Srujith. This page says what it keeps about you, and why. Last updated on 31 December 2026.</p>
+      <p>UPSCAtlas is a free study site made by Srujith. This page says what it keeps about you, and why. Last updated on 1 January 2027.</p>
 
       <h2>In short</h2>
       <ul>
@@ -32,7 +32,7 @@ export default function Privacy() {
         <li><b>Visit counts:</b> pages opened, time spent, type of device and your state or country, with a random number for your browser. If you are signed in, they are linked to your account. Page-by-page records are deleted after about 100 days.</li>
         <li><b>Google Analytics:</b> it uses cookies to show how the site is used.</li>
         <li><b>Your browser:</b> guest answers and settings stay on your own device.</li>
-        <li><b>What you send:</b> messages, reviews and open mock details are kept so I can read and act on them.</li>
+        <li><b>What you send:</b> messages, reviews and open mock details are kept so I can read and act on them. An email added to a review is used only to reply to it.</li>
       </ul>
 
       <h2>Who helps run the site</h2>

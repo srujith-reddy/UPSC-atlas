@@ -57,9 +57,10 @@ export default function SupportPopup() {
           <h2 id="support-title" className="support__title">{good ? `Well done, you scored ${due.score}%!` : 'Love UPSCAtlas?'}</h2>
           <p id="support-text" className="support__text">
             {good
-              ? 'If UPSCAtlas helped you get here, buy me a coffee and help keep it free for every aspirant. No sign-up needed.'
-              : 'Support me on Buy Me a Coffee so I can keep UPSCAtlas free for every aspirant. No sign-up needed.'}
+              ? 'If UPSCAtlas helped you get here, a coffee helps keep it free for every aspirant.'
+              : 'I build it alone and keep it free for every aspirant. A coffee helps me keep it going.'}
           </p>
+          <p className="support__by">Srujith, creator of UPSCAtlas</p>
         </div>
       </div>
       <div className="support__actions">
@@ -68,6 +69,7 @@ export default function SupportPopup() {
         </a>
         <button type="button" className="support__later" onClick={close}>Maybe later</button>
       </div>
+      <p className="support__note">Opens Buy Me a Coffee. No sign-up needed.</p>
     </aside>
   )
 }

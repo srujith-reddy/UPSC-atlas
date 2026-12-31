@@ -1,12 +1,17 @@
-import { useEffect, useState } from 'react'
-import { Link, useLocation } from 'react-router-dom'
+import { useEffect, useRef, useState } from 'react'
+import { useLocation } from 'react-router-dom'
 import { useAccount } from './AccountContext.jsx'
 import { localActivity } from './progress.js'
 import { supabase } from './supabase.js'
+import SignupCard from './SignupCard.jsx'
+import { loadAuthOptions } from './authOptions.js'
+import { askedGuest, spendGuest } from './guestTime.js'
+import { isQuiet, setTimeLeft, timeLeft, useQuiet, useSupport } from './support.js'
 
 // Guests keep everything in this browser only. Once a guest has done 10 of anything (PYQs answered, Active Recall
 // questions seen, Practice / game questions answered), ask them to create a free account so it is not lost.
 // "Later" waits until they have done 25 more, and never sooner than 2 days.
+// They are also asked once after 5 minutes on the site (guestTime.js), which counts their time here.
 const AFTER = 10
 const AGAIN = 25
 const HIDE_KEY = 'upscatlas.signupNudge'
@@ -18,6 +23,7 @@ function counts() {
   const a = localActivity()
   return { pyq, recall: a.recallSeen, practice: a.answered }
 }
+const PERKS = [['chart', 'Your progress on every device'], ['book', 'Notes, planner and mistakes kept safe'], ['target', 'Unlimited timed tests'], ['users', 'Study groups and leaderboards']]
 const total = (c) => c.pyq + c.recall + c.practice
 function readHide() {
   try { return JSON.parse(localStorage.getItem(HIDE_KEY)) || null } catch { return null }
@@ -28,7 +34,36 @@ const quietPath = (path) => path.startsWith('/prelims/pyq/test') || path.startsW
 export default function SignupNudge() {
   const { user, loading } = useAccount()
   const { pathname } = useLocation()
+  const { quiet } = useSupport() // something timed, or focus mode, is running
   const [due, setDue] = useState(null) // the counts when it became due
+  const [late, setLate] = useState(false) // 5 minutes are over
+  const [ready, setReady] = useState(false) // the Google button is known, so nothing moves once the card is up
+  const closed = useRef(0) // when it was last closed: the two reasons never follow each other at once
+  const guest = !!supabase && !user && !loading
+  const calm = !quietPath(pathname)
+  const wanted = guest && calm && !!(due || late)
+  const open = wanted && ready
+  useQuiet(open) // the coffee and review cards wait
+
+  useEffect(() => {
+    if (!wanted || ready) return
+    let active = true
+    loadAuthOptions().then(() => { if (active) setReady(true) })
+    return () => { active = false }
+  }, [wanted, ready])
+
+  useEffect(() => {
+    if (!guest) return
+    let last = Date.now()
+    const id = setInterval(() => {
+      const now = Date.now(), spent = Math.min(now - last, 5000) // a sleeping laptop does not count
+      last = now
+      if (document.visibilityState !== 'visible' || !spendGuest(spent, pathname)) return
+      if (due || late || !calm || now - closed.current < 2 * 60_000 || isQuiet() || document.querySelector('[role="dialog"], dialog[open]')) return
+      setLate(true)
+    }, 1000)
+    return () => clearInterval(id)
+  }, [guest, calm, due, late, pathname])
 
   useEffect(() => {
     if (!supabase || user || loading || due) return
@@ -47,46 +82,19 @@ export default function SignupNudge() {
   // days: how long before it may show again (it also waits for AGAIN more answers)
   const later = (days = 2) => {
     try { localStorage.setItem(HIDE_KEY, JSON.stringify({ until: Date.now() + days * DAY, total: total(counts()) })) } catch { /* private mode */ }
-    setDue(null)
+    if (late) askedGuest()
+    closed.current = Date.now()
+    setTimeLeft(Math.max(timeLeft(), 5 * 60_000)) // no coffee card right behind this one
+    setDue(null); setLate(false)
   }
+
+  if (!open || quiet > 1) return null
   const toAccount = () => later(1)
-
-  useEffect(() => {
-    if (!due) return
-    const onKey = (e) => { if (e.key === 'Escape') later() }
-    window.addEventListener('keydown', onKey)
-    return () => window.removeEventListener('keydown', onKey)
-  }, [due])
-
-  if (!due || user || quietPath(pathname)) return null
-  const done = [
-    due.pyq && `${due.pyq} PYQ${due.pyq === 1 ? '' : 's'} answered`,
-    due.recall && `${due.recall} Active Recall question${due.recall === 1 ? '' : 's'}`,
-    due.practice && `${due.practice} practice question${due.practice === 1 ? '' : 's'}`,
-  ].filter(Boolean)
-
-  return (
-    <div className="nudge" role="presentation" onClick={(e) => { if (e.target === e.currentTarget) later() }}>
-      <section className="nudge__card" role="dialog" aria-modal="true" aria-labelledby="nudge-title" aria-describedby="nudge-text">
-        <button type="button" className="nudge__x" aria-label="Close" onClick={() => later()}>×</button>
-        <p className="nudge__eyebrow">Nice going</p>
-        <h2 id="nudge-title" className="nudge__title">Don’t lose your progress</h2>
-        <ul className="nudge__done">{done.map((d) => <li key={d}>{d}</li>)}</ul>
-        <p id="nudge-text" className="nudge__text">
-          Right now this lives only in this browser. Clearing your history, switching phones or using another browser wipes it.
-          A free account keeps it safe and on every device, and your PYQ answers so far come with you.
-        </p>
-        <ul className="nudge__perks">
-          <li>PYQ accuracy and progress on every device</li>
-          <li>Your notes, planner and mistakes notebook synced</li>
-          <li>A place on the leaderboards</li>
-        </ul>
-        <div className="nudge__actions">
-          <Link className="btn btn--primary" to="/account?signup=1" onClick={toAccount}>Create a free account</Link>
-          <button type="button" className="btn" onClick={() => later()}>Later</button>
-        </div>
-        <p className="nudge__small">Takes under a minute. Already have one? <Link to="/account" onClick={toAccount}>Sign in</Link></p>
-      </section>
-    </div>
-  )
+  if (late) {
+    return <SignupCard eyebrow="Glad you are here" title="Make UPSCAtlas yours" perks={PERKS} onLeave={toAccount} onClose={() => later()}
+      text="A free account keeps your work on every device. As a guest you can look around for 30 minutes in all; after that, opening a new section needs an account." />
+  }
+  const stats = [[due.pyq, 'PYQs answered'], [due.recall, 'Active Recall questions'], [due.practice, 'practice questions']].filter(([n]) => n)
+  return <SignupCard eyebrow="Nice going" title="Don’t lose your progress" stats={stats} perks={PERKS} onLeave={toAccount} onClose={() => later()}
+    text="Right now this lives only in this browser. A free account keeps it safe, and your PYQ answers so far come with you." />
 }

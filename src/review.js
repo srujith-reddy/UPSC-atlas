@@ -30,10 +30,16 @@ export const PARTS = [
   ['Mains and Essentials', [['mains', 'Mains questions'], ['maps', 'India and World maps'], ['timelines', 'History timelines'], ['museum', 'Art & Culture museum'], ['economy', 'Economy'], ['essentials', 'Polity, Environment, Defence'], ['notes', 'Notes'], ['groups', 'Study groups']]],
 ]
 
-export async function sendReview({ ratings, favourite, weak, suggestion }) {
+export const OVERALL = 'overall' // the stars for the whole site
+
+// the email column comes from supabase/review-email.sql; without it the review still goes, only without the email
+export async function sendReview({ ratings, favourite, weak, suggestion, email = '' }) {
   if (!supabase) return false
+  const row = { ratings, favourite: favourite || null, weak: weak.trim() || null, suggestion: suggestion.trim() || null }
+  const add = (r) => supabase.from('reviews').insert(r)
   try {
-    const { error } = await supabase.from('reviews').insert({ ratings, favourite: favourite || null, weak: weak.trim() || null, suggestion: suggestion.trim() || null })
+    let { error } = await add(email.trim() ? { ...row, email: email.trim().toLowerCase() } : row)
+    if (error?.code === 'PGRST204') ({ error } = await add(row))
     return !error
   } catch { return false }
 }

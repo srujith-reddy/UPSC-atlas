@@ -1,22 +1,19 @@
 import { Fragment, useCallback, useEffect, useState } from 'react'
 import { useAccount } from '../AccountContext.jsx'
 import { supabase } from '../supabase.js'
-import { PARTS } from '../review.js'
+import { OVERALL, PARTS } from '../review.js'
+import { Spark, num, percent } from './charts.jsx'
+import { Audience, Card, Features, Habits, Mistakes, NewAccounts, Places, SECTION, StarSpread, Together, comparable, Trend, day as date, minutes, sectionDays } from './Deep.jsx'
 import { SECTIONS, markOwner } from '../visitor.js'
 import { joinLiveVisitors, useLiveVisitors } from '../liveVisitors.js'
 import { MODES, datesOf, hours, priceOf } from '../openMocks/api.js'
 import './admin.css'
 
-// The owner's numbers. Everything comes from admin_report (supabase/admin.sql), admin_visits and admin_insights (admin-filters.sql),
+// The owner's numbers. Everything comes from admin_report (supabase/admin.sql), admin_visits and admin_insights (admin-filters.sql), and admin_deep (admin-deeper.sql),
 // which answer only accounts in the admins table.
-const num = (n) => Number(n || 0).toLocaleString('en-IN')
-const minutes = (s) => (Number(s) > 0 && s < 60 ? '<1' : num(Math.round(Number(s || 0) / 60)))
 const span = (days) => (days === 1 ? 'Today' : `The last ${days} days`)
 const each = (x, k) => (Number(x.people) ? (x[k] / (k === 'seconds' ? 60 : 1) / x.people).toFixed(1) : '–')
-const percent = (a, b) => (Number(b) ? `${Math.round(a / b * 100)}%` : '–')
-const date = (d, more) => new Date(String(d).length === 10 ? `${d}T00:00:00+05:30` : d).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', timeZone: 'Asia/Kolkata', ...more })
-const SECTION = Object.fromEntries(SECTIONS.map(([, id, name]) => [id, name]))
-const RATED = Object.fromEntries(PARTS.flatMap(([, list]) => list))
+const RATED = { [OVERALL]: 'UPSCAtlas overall', ...Object.fromEntries(PARTS.flatMap(([, list]) => list)) }
 const DEVICES = { mobile: 'Mobile', tablet: 'Tablet', laptop: 'Laptop or computer', unknown: 'Not known' }
 const EXAMS = { cse: 'UPSC CSE (GS)', csat: 'UPSC CSE (CSAT)', cds: 'CDS', capf: 'CAPF', nda: 'NDA', cisf: 'CISF', geoscientist: 'Geo-Scientist', cso: 'CSO', cbi: 'CBI (DSP)', uppsc: 'UPPCS', 'up-ro': 'UP RO/ARO', 'up-lower': 'UP Lower Subordinate' }
 const examName = (id) => EXAMS[Object.keys(EXAMS).find((k) => (id || '').startsWith(k))] || id || 'Other'
@@ -41,30 +38,15 @@ const gameName = (id) => { const [kind, name] = id.split(':'); return kind === '
 
 const MAIN = [['visitors', 'Visitors', num, 'visitors', 'Everyone who opened the site, signed in or not. One browser is one visitor.'], ['accounts', 'New accounts', num, 'new accounts', 'People who signed up.'], ['learners', 'Learners', num, 'learners', 'Signed-in people who answered a question or spent time studying. Guests are not in this number.'], ['seconds', 'Minutes studied', minutes, 'minutes studied', 'Study time of signed-in people. Time of guests is under People, Guests.']]
 const ASKED = [['pyq', 'PYQs in practice', num, 'PYQs answered'], ['test', 'In timed tests', num, 'test questions answered'], ['daily', 'Daily 10', num, 'Daily 10 questions'], ['game', 'Practice games', num, 'game questions'], ['recall', 'Active Recall', num, 'recall cards opened']]
-const TABS = [['overview', 'Overview'], ['live', 'Live now'], ['sections', 'Sections'], ['signups', 'Sign-ups'], ['retention', 'Coming back'], ['questions', 'Questions'], ['people', 'People'], ['mocks', 'Open mocks'], ['reviews', 'Reviews'], ['messages', 'Messages'], ['news', 'Announcements']]
-const FILTERED = ['overview', 'live', 'sections', 'signups'] // the other parts come from accounts, not from visits
+const TABS = [['overview', 'Overview'], ['live', 'Live now'], ['sections', 'Sections'], ['places', 'Places'], ['signups', 'Sign-ups'], ['retention', 'Coming back'], ['questions', 'Questions'], ['people', 'People'], ['mocks', 'Open mocks'], ['reviews', 'Reviews'], ['messages', 'Messages'], ['news', 'Announcements']]
+const INBOX = 'mocks' // from here on, what people sent and what you send
+const FILTERED = ['overview', 'live', 'sections', 'places', 'signups'] // the other parts come from accounts, not from visits
 const NONE = { who: '', device: '', region: '' }
 
-function Change({ now, before, days }) {
-  if (!Number(before)) return <small>&nbsp;</small>
+function Change({ now, before, days, brief }) {
+  if (!Number(before)) return <small>{brief ? '–' : <>&nbsp;</>}</small>
   const p = Math.round((now - before) / before * 100)
-  return <small className={p > 0 ? 'is-up' : p < 0 ? 'is-down' : ''}>{p > 0 ? `▲ ${num(p)}%` : p < 0 ? `▼ ${num(-p)}%` : 'Same'} <span>vs {days === 1 ? 'yesterday' : `${days} days before`}</span></small>
-}
-
-function Days({ rows, measures, id }) {
-  const [on, setOn] = useState(null)
-  const [, , show, unit] = measures.find(([m]) => m === id)
-  const top = Math.max(...rows.map((r) => Number(r[id])), 1), at = on === null ? null : rows[on]
-  return (
-    <figure className="ad-chart">
-      <figcaption>{at ? <><b>{show(at[id])}</b> {unit}, {date(at.day, { weekday: 'short' })}</> : <>Each day. The highest is <b>{show(Math.max(...rows.map((r) => Number(r[id]))))}</b></>}</figcaption>
-      <div className="ad-bars" onPointerLeave={() => setOn(null)}>
-        {rows.map((r, i) => <button key={r.day} type="button" tabIndex={-1} className={on === i ? 'is-on' : ''} onPointerEnter={() => setOn(i)} onClick={() => setOn(i)} aria-label={`${date(r.day)}: ${show(r[id])}`}><i style={{ height: `${Number(r[id]) / top * 100}%` }} /></button>)}
-      </div>
-      <p className="ad-ends"><span>{date(rows[0].day)}</span><span>{date(rows.at(-1).day)}</span></p>
-      <details><summary>Show as a table</summary><div className="ad-scroll"><table><thead><tr><th>Day</th>{measures.map(([k, t]) => <th key={k}>{t}</th>)}</tr></thead><tbody>{[...rows].reverse().map((r) => <tr key={r.day}><th>{date(r.day)}</th>{measures.map(([k, , f]) => <td key={k}>{f(r[k])}</td>)}</tr>)}</tbody></table></div></details>
-    </figure>
-  )
+  return <small className={p > 0 ? 'is-up' : p < 0 ? 'is-down' : ''}>{p > 0 ? `▲ ${num(p)}%` : p < 0 ? `▼ ${num(-p)}%` : 'Same'}{!brief && <span> vs {days === 1 ? 'yesterday' : `${days} days before`}</span>}</small>
 }
 
 /** Names with a bar and a number, the largest first. */
@@ -80,23 +62,17 @@ function Table({ head, rows, empty }) {
 }
 const Person = ({ p }) => <>{p.name || (p.email ? 'No name' : `Guest ${String(p.id).slice(0, 4)}`)}{p.email && <small>{p.email}</small>}</>
 
-/** The shape of the days, without numbers: the chart below has them. */
-function Spark({ values }) {
-  if (values.length < 3 || !Math.max(...values)) return <svg className="ad-spark" aria-hidden />
-  const top = Math.max(...values), at = values.map((v, i) => `${(i / (values.length - 1) * 100).toFixed(1)},${(25 - v / top * 22).toFixed(1)}`)
-  return <svg className="ad-spark" viewBox="0 0 100 27" preserveAspectRatio="none" aria-hidden><polygon points={`0,27 ${at.join(' ')} 100,27`} /><polyline points={at.join(' ')} /></svg>
-}
-
 /** Tiles that choose what the chart below them shows. */
-function Measures({ measures, r, days }) {
+function Measures({ measures, r, days, d }) {
   const [pick, setPick] = useState(measures[0][0])
   const chosen = measures.find(([k]) => k === pick)
-  return <>
-    <div className="ad-tiles" style={{ '--n': measures.length }}>{measures.map(([k, t, f]) => <button key={k} type="button" aria-pressed={pick === k} onClick={() => setPick(k)}><span>{t}</span><strong>{f(r.totals[k])}</strong><Spark values={r.days.map((d) => Number(d[k]))} /><Change now={Number(r.totals[k])} before={Number(r.prior[k])} days={days} /></button>)}</div>
-    <section className="ad-card"><h2>{chosen[1]}</h2><p>{chosen[4] || 'Signed-in people only. Answers of guests are under People, Guests.'}</p><Days rows={r.days} measures={measures} id={pick} /></section>
-  </>
+  const before = d && (pick === 'visitors' ? d.days.map((x) => Number(x.before)) : d.before[0]?.[pick] !== undefined ? d.before.map((x) => Number(x[pick])) : null)
+  return <section className="ad-card ad-main">
+    <div className="ad-tiles" style={{ '--n': measures.length }}>{measures.map(([k, t, f]) => <button key={k} type="button" aria-pressed={pick === k} onClick={() => setPick(k)}><span>{t}</span><strong>{f(r.totals[k])}</strong><Change now={Number(r.totals[k])} before={k === 'visitors' && !comparable(r.days, days, r.counting_since) ? 0 : Number(r.prior[k])} days={days} /><Spark values={r.days.map((x) => Number(x[k]))} /></button>)}</div>
+    <div className="ad-main__chart"><h2>{chosen[1]}, day by day</h2><p className="ad-note">{chosen[4] || 'Signed-in people only. Answers of guests are under People, Guests.'}</p>
+      <Trend key={pick} rows={r.days} id={pick} name={chosen[1]} days={days} before={before} since={r.counting_since} /></div>
+  </section>
 }
-const Card = ({ title, note, children }) => <section className="ad-card"><h2>{title}</h2>{note && <p className="ad-note">{note}</p>}{children}</section>
 
 // people on the site at this moment; asked again every 30 seconds while the tab is in view
 function Live({ list, f }) {
@@ -114,26 +90,32 @@ function Live({ list, f }) {
   </>
 }
 
-function Sections({ r, days }) {
+function Sections({ r, d, days, filtered }) {
   const [pick, setPick] = useState(null)
-  const id = pick || r.sections[0]?.id, pages = r.pages.filter((p) => p.section === id), s = r.sections.find((x) => x.id === id)
+  const id = r.sections.some((x) => x.id === pick) ? pick : r.sections[0]?.id, pages = r.pages.filter((p) => p.section === id), s = r.sections.find((x) => x.id === id)
   const top = Math.max(...r.sections.map((x) => x.people), 1)
   if (!r.sections.length) return <Card title="Sections"><p className="ad-none">No visits counted yet.</p></Card>
-  return <div className="ad-two ad-micro">
+  return <>
     <Card title="Sections" note={`${span(days)}, by visitors. Choose one to look inside.`}>
-      <div className="ad-picks">{r.sections.map((x) => <button key={x.id} type="button" aria-pressed={x.id === id} onClick={() => setPick(x.id)}><span>{SECTION[x.id] || x.id}</span><i><b style={{ width: `${x.people / top * 100}%` }} /></i><em>{num(x.people)}</em></button>)}</div>
+      <div className="ad-picks"><p aria-hidden><span>Section</span><span>Visitors</span><span /><span>Change</span><span>Minutes each</span><span>Day by day</span></p>{r.sections.map((x) => <button key={x.id} type="button" aria-pressed={x.id === id} onClick={() => setPick(x.id)}>
+        <span>{SECTION[x.id] || x.id}</span><em>{num(x.people)}</em><i><b style={{ width: `${x.people / top * 100}%` }} /></i>
+        <Change now={Number(x.people)} before={comparable(r.days, days, r.counting_since) ? Number(d?.section_before[x.id] || 0) : 0} days={days} brief /><em>{(x.seconds / 60 / x.people).toFixed(1)}</em>{d ? <Spark tall={26} values={sectionDays(d, x.id)} /> : <span />}</button>)}</div>
     </Card>
-    <Card title={SECTION[id] || id}>
+    <Card title={SECTION[id] || id} className="ad-inside">
       <dl className="ad-facts">{[['Visitors', num(s.people)], ['Minutes', minutes(s.seconds)], ['Minutes each', (s.seconds / 60 / s.people).toFixed(1)], ['Clicks', num(s.clicks)]].map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
-      <Table head={['Page', 'Visitors', 'Minutes', 'Clicks']} rows={pages.map((p) => [p.page, pageName(p.page), num(p.people), minutes(p.seconds), num(p.clicks)])} empty="Pages, minutes and clicks are counted from now on." />
+      {d && days > 1 && <Trend rows={d.days.map((x, i) => ({ day: x.day, visitors: sectionDays(d, id)[i] }))} id="visitors" name="Visitors" days={days} since={r.counting_since} />}
+      <Table head={['Page', 'Visitors', 'Minutes', 'Minutes each', 'Clicks']} rows={pages.map((p) => [p.page, pageName(p.page), num(p.people), minutes(p.seconds), (p.seconds / 60 / p.people).toFixed(1), num(p.clicks)])} empty="No pages counted in these days." />
     </Card>
-  </div>
+    {d && <Together d={d} />}
+    {d && !filtered && <Features d={d} accounts={r.all_accounts} />}
+  </>
 }
 
-function Questions({ r, days }) {
+function Questions({ r, d, days }) {
   const exams = Object.values(r.exams.reduce((a, x) => { const k = examName(x.exam); a[k] ??= { name: k, value: 0 }; a[k].value += Number(x.n); return a }, {})).sort((a, b) => b.value - a.value)
   return <>
     <Measures measures={ASKED} r={r} days={days} />
+    {d && <Mistakes d={d} />}
     <div className="ad-two">
       <Card title="PYQs in practice, by exam"><Ranked rows={exams.map((x) => ({ ...x, text: num(x.value) }))} empty="None in these days." /></Card>
       <Card title="PYQs in practice, by paper"><Table head={['Paper', 'People', 'Answers']} rows={r.exams.map((x) => [`${x.exam}${x.year}`, `${examName(x.exam)} ${x.year || ''}`, num(x.people), num(x.n)])} empty="None in these days." /></Card>
@@ -199,7 +181,7 @@ function Steps({ rows }) {
   return <ol className="ad-steps">{rows.map(([name, n, of = all]) => <li key={name}><p><span>{name}</span><em><b>{num(n)}</b> {percent(n, of)}</em></p><i><b style={{ width: `${of ? n / of * 100 : 0}%` }} /></i></li>)}</ol>
 }
 
-function Signups({ s, days, filtered }) {
+function Signups({ s, r, d, days, filtered }) {
   const rate = (name) => (x) => [x.id, name(x.id), num(x.came), num(x.signed), percent(x.signed, x.came)]
   const head = (first) => [first, 'Came as guests', 'Signed up', 'Rate'], g = s.stages
   const WAIT = ['The same day', '1 to 3 days later', '4 to 7 days later', 'More than a week later']
@@ -208,6 +190,7 @@ function Signups({ s, days, filtered }) {
       <dl className="ad-facts">{[['Came without an account', num(s.came)], ['Signed up', num(s.signed)], ['Sign-up rate', percent(s.signed, s.came)], ['New accounts in all', num(s.accounts)]].map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
       {filtered ? <p className="ad-note">New accounts in all are not filtered.</p> : s.accounts > s.signed && <p className="ad-note">{num(s.accounts - s.signed)} of the new accounts could not be matched to a guest visit. {s.since && `Accounts and browsers are linked only since ${date(s.since, { year: 'numeric' })}.`}</p>}
     </Card>
+    {d && <NewAccounts d={d} r={r} all={r.all_accounts} days={days} />}
     <div className="ad-two ad-micro">
       <div>
         <Card title="How far they get before signing up" note="Everyone who came without an account. The groups overlap.">{Number(g.counted) ? <Steps rows={[['Opened the site', g.counted], ['Saw a second page', g.pages2], ['Stayed a minute', g.min1], ['Stayed 5 minutes', g.min5], ['Stayed 15 minutes', g.min15], ['Came back another day', g.again], ['Signed up', s.signed]]} /> : <p className="ad-none">Nothing counted yet.</p>}</Card>
@@ -241,12 +224,12 @@ function Hours({ list }) {
   </figure>
 }
 
-function Retention({ x, days }) {
+function Retention({ x, d, days }) {
   const { active: a, steps: s } = x, most = Math.max(...x.cohorts.map((c) => c.kept.length), 1)
   return <>
-    <Card title="Active learners" note="Signed-in people who answered something or studied. These do not change with the period.">
+    {d ? <Habits d={d} x={x} days={days} Change={Change} /> : <Card title="Active learners" note="Signed-in people who answered something or studied. These do not change with the period.">
       <dl className="ad-facts ad-facts--3">{[['Today', a.day, a.yesterday, 1], ['Last 7 days', a.week, a.week_before, 7], ['Last 30 days', a.month, a.month_before, 30]].map(([k, now, before, d]) => <div key={k}><dt>{k}</dt><dd>{num(now)}</dd><Change now={Number(now)} before={Number(before)} days={d} /></div>)}</dl>
-    </Card>
+    </Card>}
     <Card title="Do they come back?" note="Each row is the people who joined in one week. The numbers are how many of them were active in each week after that. The latest week is not over yet.">
       {x.cohorts.length ? <div className="ad-scroll"><table className="ad-heat"><thead><tr><th>Joined in the week of</th><th>People</th>{Array.from({ length: most }, (_, i) => <th key={i}>{i ? `Week ${i}` : 'First week'}</th>)}</tr></thead><tbody>{x.cohorts.map((c) => <tr key={c.week}><th>{date(c.week)}</th><td>{num(c.size)}</td>{Array.from({ length: most }, (_, i) => { const k = c.kept[i]; return k === undefined ? <td key={i} /> : <td key={i} title={`${num(k)} of ${num(c.size)}`}><span style={shade(k / c.size)} className={k / c.size > .45 ? 'is-deep' : ''}>{percent(k, c.size)}</span></td> })}</tr>)}</tbody></table></div> : <p className="ad-none">No accounts in the last 8 weeks.</p>}
     </Card>
@@ -277,24 +260,24 @@ function findings(r, v, x) {
   return out.slice(0, 5)
 }
 
-function Overview({ r, v, x, days, filtered }) {
+function Overview({ r, v, x, d, days, filtered }) {
   const share = (list, name) => list.map((d) => ({ name: name(d.id), value: d.people, text: `${num(d.people)} · ${percent(d.people, r.totals.visitors)}` }))
   const said = filtered ? [] : findings(r, v, x), q = v?.quality
   return <>
-    <Measures key={filtered} measures={filtered ? MAIN.slice(0, 1) : MAIN} r={r} days={days} />
+    <Measures key={filtered} measures={filtered ? MAIN.slice(0, 1) : MAIN} r={r} days={days} d={d} />
     {said.length > 0 && <Card title="What stands out"><ul className="ad-said">{said.map((s) => <li key={s}>{s}</li>)}</ul></Card>}
     {q && Number(q.counted) > 0 && <Card title="How deep visits go" note={span(days)}>
       <dl className="ad-facts">{[['Minutes each', (q.seconds / 60 / q.counted).toFixed(1)], ['Pages each', (q.pages / q.counted).toFixed(1)], ['Saw only one page', percent(q.one, q.counted)], ['Came on more than one day', percent(q.again, q.counted)]].map(([k, val]) => <div key={k}><dt>{k}</dt><dd>{val}</dd></div>)}</dl>
     </Card>}
-    <div className="ad-two">
+    {d ? <Audience d={d} r={r} days={days} since={r.counting_since} /> : <div className="ad-two">
       <Card title="Devices" note={`${span(days)}, visitors.`}><Ranked rows={share(r.devices, (id) => DEVICES[id])} empty="No visits counted yet." /></Card>
       <Card title="Regions" note="Read from the internet connection, so a phone can show a neighbouring state."><Ranked rows={share(r.regions.slice(0, 10), regionName)} empty="No visits counted yet." /></Card>
-    </div>
+    </div>}
     {!filtered && <Card title="Buy me a coffee" note="All time. A click is not a payment.">
       <p className="ad-big"><strong>{num(r.coffee.people)}</strong> people opened the link, <strong>{num(r.coffee.clicks)}</strong> clicks</p>
       {r.coffee.places.length > 0 && <Ranked rows={r.coffee.places.map((p) => ({ name: words(p.id), value: p.people, text: num(p.people) }))} />}
     </Card>}
-    <p className="ad-note">{r.counting_since ? `Visitors are counted since ${date(r.counting_since, { year: 'numeric' })}. ` : 'No visitor has been counted yet. '}The links that brought people are in <a href="https://vercel.com/dashboard" target="_blank" rel="noreferrer">Vercel Analytics</a>.</p>
+    <p className="ad-note">{r.counting_since ? `Visitors are counted since ${date(r.counting_since, { year: 'numeric' })}. ` : 'No visitor has been counted yet. '}</p>
   </>
 }
 
@@ -370,13 +353,15 @@ function News() {
 
 function Report({ r: all, days, live }) {
   const [tab, setTab] = useState('overview'), [f, setF] = useState(NONE)
-  const [visits, setVisits] = useState(null), [insights, setInsights] = useState(null), [problem, setProblem] = useState(''), [busy, setBusy] = useState(false)
+  const [visits, setVisits] = useState(null), [deep, setDeep] = useState(null), [deepProblem, setDeepProblem] = useState(''), [insights, setInsights] = useState(null), [problem, setProblem] = useState(''), [busy, setBusy] = useState(false)
   const failed = (error) => setProblem(error.code === 'PGRST202' ? 'Run supabase/admin-filters.sql in the Supabase SQL Editor to see this.' : `The database answered: ${error.message}`)
   useEffect(() => {
     let on = true
     setBusy(true)
     supabase.rpc('admin_visits', { p_days: days, p_who: f.who || null, p_device: f.device || null, p_region: f.region || null })
       .then(({ data, error }) => { if (!on) return; setBusy(false); if (error) failed(error); else { setProblem(''); setVisits({ ...data, f }) } })
+    supabase.rpc('admin_deep', { p_days: days, p_who: f.who || null, p_device: f.device || null, p_region: f.region || null })
+      .then(({ data, error }) => { if (!on) return; setDeepProblem(!error ? '' : error.code === 'PGRST202' ? 'Run supabase/admin-deeper.sql in the Supabase SQL Editor to see the deeper charts.' : `The deeper charts did not load. The database answered: ${error.message}`); setDeep(data || null) })
     return () => { on = false }
   }, [all, days, f])
   useEffect(() => {
@@ -390,6 +375,9 @@ function Report({ r: all, days, live }) {
     else { setMocksProblem(''); setMocks(data) }
   }), [])
   useEffect(() => { loadMocks() }, [all, loadMocks])
+  const [said, setSaid] = useState(null) // the reviews with emails (supabase/admin-deeper.sql); before that is run, the words alone
+  useEffect(() => { let on = true; supabase.rpc('admin_reviews').then(({ data }) => { if (on && data) setSaid(data) }, () => {}); return () => { on = false } }, [all])
+  const d = deep && deep.days.length === all.days.length ? deep : null // not while another period is loading
   const filtered = !!(visits && (visits.f.who || visits.f.device || visits.f.region))
   const byDay = filtered && Object.fromEntries(visits.days.map((d) => [d.day, d.visitors]))
   const r = filtered ? { ...all, days: all.days.map((d) => ({ ...d, visitors: byDay[d.day] || 0 })), totals: { ...all.totals, visitors: visits.visitors }, prior: {}, sections: visits.sections, pages: visits.pages, devices: visits.devices, regions: visits.regions } : all
@@ -397,25 +385,28 @@ function Report({ r: all, days, live }) {
   const need = problem ? <Card title={problem.startsWith('Run') ? 'One step left' : 'Something went wrong'}><p className="ad-note">{problem}</p></Card> : <p className="ad-none">Loading…</p>
   const regions = [...new Set([...(visits?.all_regions || []), ...(live || []).map((p) => p.region || 'unknown')])]
   return <div className="ad-body">
-    <nav className="ad-tabs" role="tablist" aria-label="Parts of the page">{TABS.map(([k, t]) => <button key={k} type="button" role="tab" aria-selected={tab === k} onClick={(e) => { setTab(k); window.scrollTo(0, 0); e.currentTarget.scrollIntoView({ block: 'nearest', inline: 'center' }) }}>{t}{count[k] > 0 && <small>{num(count[k])}</small>}</button>)}</nav>
+    <nav className="ad-tabs" role="tablist" aria-label="Parts of the page">{TABS.map(([k, t]) => <button key={k} type="button" role="tab" className={k === INBOX ? 'is-first' : ''} aria-selected={tab === k} onClick={(e) => { setTab(k); window.scrollTo(0, 0); e.currentTarget.scrollIntoView({ block: 'nearest', inline: 'center' }) }}>{t}{count[k] > 0 && <small>{num(count[k])}</small>}</button>)}</nav>
     <div className={busy ? 'ad-view is-busy' : 'ad-view'}>
     <h2 className="ad-title">{TABS.find(([k]) => k === tab)[1]}</h2>
     {visits && FILTERED.includes(tab) && <Filters f={f} set={setF} regions={regions} who={tab !== 'signups'} />}
-    {tab === 'overview' && <Overview r={r} v={visits} x={insights} days={days} filtered={filtered} />}
+    {deepProblem && ['overview', 'sections', 'places', 'signups', 'retention', 'questions'].includes(tab) && <Card title="One step left"><p className="ad-note">{deepProblem}</p></Card>}
+    {tab === 'places' && (d ? <Places d={d} signups={visits?.signups} regionName={regionName} days={days} /> : !deepProblem && need)}
+    {tab === 'overview' && <Overview d={d} r={r} v={visits} x={insights} days={days} filtered={filtered} />}
     {tab === 'live' && <Live list={live} f={f} />}
-    {tab === 'signups' && (visits ? <Signups s={visits.signups} days={days} filtered={!!(visits.f.device || visits.f.region)} /> : need)}
-    {tab === 'retention' && (insights ? <Retention x={insights} days={days} /> : need)}
-    {tab === 'sections' && <Sections r={r} days={days} />}
-    {tab === 'questions' && <Questions r={all} days={days} />}
+    {tab === 'signups' && (visits ? <Signups d={d} r={all} s={visits.signups} days={days} filtered={!!(visits.f.device || visits.f.region)} /> : need)}
+    {tab === 'retention' && (insights ? <Retention d={d} x={insights} days={days} /> : need)}
+    {tab === 'sections' && <Sections d={d} r={r} days={days} filtered={filtered} />}
+    {tab === 'questions' && <Questions d={d} r={all} days={days} />}
     {tab === 'people' && <People r={{ ...all, clickers: visits && !filtered ? visits.clickers : all.clickers }} days={days} />}
     {tab === 'mocks' && <Mocks list={mocks} problem={mocksProblem} reload={loadMocks} />}
     {tab === 'news' && <News />}
     {tab === 'reviews' && <>
+      {d && <StarSpread d={d} stars={Number(r.stars.find((s) => s.id === OVERALL)?.stars || 0)} />}
       <div className="ad-two">
-        <Card title="Stars for each section" note={`${num(r.reviews)} reviews, all time.`}><Ranked max={5} rows={r.stars.map((s) => ({ name: RATED[s.id] || s.id, value: Number(s.stars), text: `${Number(s.stars).toFixed(1)} ★ · ${num(s.votes)}` }))} empty="No ratings yet." /></Card>
+        <Card title="Stars for each section" note={`${num(r.reviews)} reviews, all time.`}><Ranked max={5} rows={r.stars.filter((s) => s.id !== OVERALL).map((s) => ({ name: RATED[s.id] || s.id, value: Number(s.stars), text: `${Number(s.stars).toFixed(1)} ★ · ${num(s.votes)}` }))} empty="No ratings yet." /></Card>
         <Card title="Liked the most" note="Votes, all time."><Ranked rows={r.liked.map((s) => ({ name: RATED[s.id] || s.id, value: s.votes, text: num(s.votes) }))} empty="No votes yet." /></Card>
       </div>
-      <Card title="In their words"><ul className="ad-words">{r.words.map((w) => <li key={w.at}><small>{date(w.at)}</small>{w.weak && <p><b>Feels bad:</b> {w.weak}</p>}{w.suggestion && <p><b>Suggests:</b> {w.suggestion}</p>}</li>)}</ul>{!r.words.length && <p className="ad-none">Nobody has written anything yet.</p>}</Card>
+      <Card title="In their words"><ul className="ad-words">{(said || r.words).map((w, i) => <li key={`${w.at}${i}`}><small>{date(w.at)}{w.overall && ` · ${w.overall} ★ overall`}{w.email && <> · <a href={`mailto:${w.email}?subject=Your%20UPSCAtlas%20review`}>{w.email}</a></>}</small>{w.weak && <p><b>Feels bad:</b> {w.weak}</p>}{w.suggestion && <p><b>Suggests:</b> {w.suggestion}</p>}</li>)}</ul>{!(said || r.words).length && <p className="ad-none">Nobody has written anything yet.</p>}</Card>
     </>}
     {tab === 'messages' && <Card title="Messages" note="The latest 100, newest first."><ul className="ad-words">{r.messages.map((w) => <li key={w.at + w.message}><small>{date(w.at)} · {w.name || 'No name'}{w.email && ` · ${w.email}`}{w.page && ` · ${w.page}`}</small><p>{w.message}</p></li>)}</ul>{!r.messages.length && <p className="ad-none">No messages yet.</p>}</Card>}
     </div>

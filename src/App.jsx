@@ -17,6 +17,7 @@ import logo from './logo.svg'
 import { COFFEE_URL, coffeeClicked, useQuiet } from './support.js'
 import Icon from './icons.jsx'
 import SignupNudge from './SignupNudge.jsx'
+import GuestWall from './GuestWall.jsx'
 import SiteFooter from './SiteFooter.jsx'
 import { useTheme } from './theme.js'
 import { usePlannerSync } from './planner/sync.js'
@@ -207,6 +208,7 @@ const Pages = memo(function Pages({ shown, plain }) {
         {/* Back sits at the top of the page, not in the navbar; full-screen tools keep their own controls */}
         {pathname !== '/' && !plain && <div className="backrow"><BackButton pathname={pathname} /></div>}
         <Suspense fallback={<PageLoader label="Loading…" />}>
+        <GuestWall pathname={pathname}>
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/prelims" element={<Phase phase="prelims" />} />
@@ -265,6 +267,7 @@ const Pages = memo(function Pages({ shown, plain }) {
           <Route path="/essentials/look-alikes" element={<LookalikesPage />} />
           <Route path="*" element={<Home />} />
         </Routes>
+        </GuestWall>
         </Suspense>
       </main>
       <PageScroll />

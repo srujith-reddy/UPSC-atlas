@@ -18,7 +18,7 @@ const OG_IMAGE = `${SITE}/og.png`
 // Keep descriptions under about 160 characters.
 const PAGES = [
   ['/', 'Free UPSC Prelims preparation: every PYQ since 1990 with explanations and timed tests, tested guessing tricks, India and World maps, timelines and recall.', 1.0],
-  ['/prelims', 'Everything for UPSC Prelims in one place: PYQs, elimination tricks, active recall, the syllabus and a syllabus tracker. Free, no sign-up needed.', 0.8],
+  ['/prelims', 'Everything for UPSC Prelims in one place: PYQs, elimination tricks, active recall, the syllabus and a syllabus tracker. Free, no sign-up to start.', 0.8],
   ['/prelims/pyq', 'UPSC Prelims previous year questions from 1990 to 2026 with answers and explanations. Filter by subject, topic and year, or take a timed test. Free.', 0.9],
   ['/prelims/pyq/questions', 'Browse UPSC Prelims PYQs from 1990 to 2026 by subject, topic and year, with the official answer and an explanation for each question.', 0.7],
   ['/prelims/pyq/test', 'Take a timed UPSC Prelims mock test built from real previous year questions, then review every answer with explanations and a topic-wise report card.', 0.7],

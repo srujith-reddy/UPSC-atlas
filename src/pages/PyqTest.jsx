@@ -1,3 +1,5 @@
+import GoogleButton from '../GoogleButton.jsx'
+import SignupCard from '../SignupCard.jsx'
 import { useEffect, useRef, useState } from 'react'
 import { Link, useBlocker } from 'react-router-dom'
 import PyqTestResults from './PyqTestResults.jsx'
@@ -485,31 +487,10 @@ const signInPerks = (
 
 // Shown over the results of the test that used up a guest's free questions for this paper.
 function LimitPopup({ paper, onClose }) {
-  useEffect(() => {
-    const onKey = (e) => { if (e.key === 'Escape') onClose() }
-    window.addEventListener('keydown', onKey)
-    return () => window.removeEventListener('keydown', onKey)
-  }, [onClose])
-  return (
-    <div className="nudge" role="presentation" onClick={(e) => { if (e.target === e.currentTarget) onClose() }}>
-      <section className="nudge__card" role="dialog" aria-modal="true" aria-labelledby="limit-title">
-        <button type="button" className="nudge__x" aria-label="Close" onClick={onClose}>×</button>
-        <p className="nudge__eyebrow">Nice work 🎉</p>
-        <h2 id="limit-title" className="nudge__title">You’re doing well! Want to keep practising?</h2>
-        <p className="nudge__text">
-          You’ve finished {GUEST_TEST_LIMIT}+ {PAPER_NAMES[paper]} questions already. Sign up and take as many timed tests as you like,
-          completely <strong>FREE</strong>. It takes a few seconds.
-        </p>
-        {signInPerks}
-        <div className="nudge__actions">
-          <Link className="btn btn--primary" to="/account?signup=1">Sign up free</Link>
-          <button type="button" className="btn" onClick={onClose}>See my results</button>
-        </div>
-        <p className="nudge__small">Already have one? <Link to="/account">Sign in</Link></p>
-      </section>
-    </div>
-  )
+  return <SignupCard eyebrow="Nice work" title="Want to keep practising?" later="See my results" onClose={onClose} perks={LIMIT_PERKS}
+    text={<>You have finished {GUEST_TEST_LIMIT}+ {PAPER_NAMES[paper]} questions already. Sign up and take as many timed tests as you like, completely free.</>} />
 }
+const LIMIT_PERKS = [['shuffle', 'Unlimited tests in GS Paper I and CSAT'], ['chart', 'Test history and accuracy on every device'], ['target', 'Your weak sub-topics'], ['book', 'Notes, planner and mistakes kept safe']]
 
 // In place of a new test, once a guest has used up the free questions for this paper.
 function TestSignInGate({ paper, browseUrl }) {
@@ -522,6 +503,7 @@ function TestSignInGate({ paper, browseUrl }) {
         completely free, and your scores are saved for you.
       </p>
       {signInPerks}
+      <GoogleButton />
       <div className="nudge__actions">
         <Link className="btn btn--primary" to="/account?signup=1">Sign up free</Link>
         <Link className="btn" to="/account">Sign in</Link>
