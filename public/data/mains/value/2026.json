@@ -303,216 +303,146 @@
  ],
  "cse-mains-2026-gs3-17": [
   {
-   "k": "committee",
-   "h": "Kasturirangan Task Force on Waste to Energy, 2014",
-   "t": "Set up by the Planning Commission. Asked for segregation at source first, both central and local processing plants, dry waste turned into fuel (RDF), and public-private partnership with up to 40% viability gap funding.",
+   "k": "Challenges in official figures",
+   "h": "Processing, not collection",
+   "t": "2023-24: 1,85,195 tonnes a day generated, 1,79,479 collected, but only 1,14,110 processed.",
    "s": [
     [
-     "Business Standard/PTI, 13 May 2014",
-     "https://business-standard.com/article/pti-stories/plancomm-task-force-recommends-ppp-mode-for-waste-management-114051300599_1.html"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "India, 2023-24 (Environment Ministry)",
-   "t": "1,85,195 tonnes a day generated. 1,79,479 collected. 1,14,110 processed (about 62%). 39,629 sent to landfill. So the gap is in processing, not in collection.",
-   "s": [
-    [
-     "PRS, from a Lok Sabha reply of 1 Dec 2025",
+     "PRS on the environment budget, 2026-27",
      "https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-Environment.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "A second official figure",
-   "t": "The urban ministry reports 1,62,468 tonnes a day with 80.31% processed, up from 16% in 2014. The two ministries do not match, so name the source of the figure you use.",
+   "k": "Challenges in official figures",
+   "h": "Supreme Court, February 2026",
+   "t": "Segregation at source is “still not fully realised”, and the big dumpsites remain active.",
    "s": [
     [
-     "PIB, 11 Dec 2025",
-     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2202529&reg=1&lang=1"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Old dumpsites",
-   "t": "2,478 dumpsites with 25.04 crore tonnes of old waste. 61% of it had been cleared by December 2025.",
-   "s": [
-    [
-     "PIB, 11 Dec 2025",
-     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2202529&reg=1&lang=1"
-    ]
-   ]
-  },
-  {
-   "k": "judgement",
-   "h": "Bhopal Municipal Corporation v. Dr Subhash C. Pandey, 19 Feb 2026",
-   "t": "A clean and healthy environment is part of Article 21. For the 2026 Rules, the Supreme Court ordered three steps of enforcement: fines, then criminal prosecution, then action against the officials responsible. District Collectors must audit waste facilities.",
-   "s": [
-    [
-     "LiveLaw, 21 Feb 2026",
-     "https://www.livelaw.in/amp/top-stories/supreme-court-issues-directions-for-proper-enforcement-of-solid-waste-management-rules-2026-524033"
+     "Supreme Court order, 19 February 2026",
+     "https://api.sci.gov.in/supremecourt/2023/39110/39110_2023_8_16_68608_Order_19-Feb-2026.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Solid Waste Management Rules, 2026 (in force from 1 April 2026)",
-   "t": "Replaced the 2016 Rules. Four bins: wet, dry, sanitary and special care. Bulk generators (100 kg a day or more), who produce about 30% of waste, must process wet waste on site where feasible, or obtain a certificate. Cement and waste-to-energy plants must raise fuel made from waste (RDF) from 5% to 15% in six years.",
+   "k": "Policy framework",
+   "h": "Solid Waste Management Rules, 2026",
+   "t": "In force from 1 April 2026. Four bins: wet, dry, sanitary and special care.",
    "s": [
     [
-     "PIB, 28 Jan 2026",
-     "https://pib.gov.in/PressReleasePage.aspx?PRID=2219676"
+     "Environment Ministry on the 2026 Rules",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219676&reg=3&lang=1"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Swachh Bharat Mission-Urban 2.0",
-   "t": "Its Dumpsite Remediation Accelerator Programme covers 214 sites that hold about 80% of the remaining old waste, with ₹6,700 crore of projects approved. The GOBARdhan scheme turns wet waste into biogas.",
+   "k": "Policy framework",
+   "h": "Bulk generators",
+   "t": "Those with 100 kg a day or more make nearly 30% of waste. They must process wet waste on site or buy a certificate.",
    "s": [
     [
-     "PIB, Lakshya Zero Dumpsite, Jan 2026",
-     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc2026131775201.pdf"
+     "Environment Ministry on the 2026 Rules",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219676&reg=3&lang=1"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "case",
-   "h": "Indore: why it worked",
-   "t": "Six-way segregation at the doorstep, and vehicles refused mixed waste. GPS on vehicles, with penalties for leaving the route. User fees bring in about ₹27 crore a year, but total spending is about ₹879 crore.",
+   "k": "Policy framework",
+   "h": "Three steps of punishment",
+   "t": "The Court ordered fines, then prosecution, then action against officials who neglect their duty.",
+   "s": [
+    [
+     "Supreme Court order, 19 February 2026",
+     "https://api.sci.gov.in/supremecourt/2023/39110/39110_2023_8_16_68608_Order_19-Feb-2026.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Indore: success",
+   "h": "Six-way sorting at the door",
+   "t": "Mixed waste is refused. Vehicles have GPS, and households pay a user fee.",
    "s": [
     [
      "NITI Aayog, Waste-Wise Cities",
      "https://niti.gov.in/sites/default/files/2023-02/Waste-Wise-Cities.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "case",
-   "h": "Indore: wet waste into fuel",
-   "t": "A 550 tonnes-a-day plant makes about 17,000 kg of bio-CNG daily. The private partner paid for the plant, and the city side earns ₹2.52 crore a year from it.",
+   "k": "Indore: success",
+   "h": "Waste to fuel",
+   "t": "A 550-tonne plant makes about 17,000 kg of bio-CNG a day. The private partner paid for it.",
    "s": [
     [
-     "PPP in India, best practices",
+     "PPP Cell on Indore’s plant",
      "https://www.pppinindia.gov.in/bestpractices/best-practice-detail/gobardhan-bio-cng-plant"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "case",
-   "h": "Update: Indore is no longer first",
-   "t": "In Swachh Survekshan 2025-26 (November 2026), Navi Mumbai came first, followed by Surat and Vijayawada. This ended Indore’s eight-year run at the top. Write “eight-time cleanest city”, not “the cleanest city”.",
+   "k": "Delhi: struggle",
+   "h": "The hill that refills",
+   "t": "Bhalswa had 73 lakh tonnes in 2022, and 99 lakh tonnes were cleared by July 2026. Yet waste remains, as fresh waste kept coming.",
    "s": [
     [
-     "Daily Jagran, 12 Nov 2026",
-     "https://www.thedailyjagran.com/india/news/navi-mumbai-beats-indore-in-cleanliness-rankings-surat-and-vijayawada-follow-check-full-winners-list-10336067"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Delhi: where it fails",
-   "t": "Generates 11,862 tonnes a day and processes 7,460 (about 63%). Only about 59% is segregated at source in the municipal corporation (MCD) area, against 92% in New Delhi (NDMC). Same city, two results, so it is a problem of governance.",
-   "s": [
-    [
-     "Tribune on the Delhi Economic Survey, 23 Mar 2026",
-     "https://www.tribuneindia.com/news/delhi/national-capital-processes-only-about-63-of-its-daily-waste-says-delhi-eco-survey/"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Delhi: the three landfills",
-   "t": "From April 2025 to February 2026, 74 lakh tonnes of old waste was cleared at Ghazipur, Bhalswa and Okhla, but 31 lakh tonnes of fresh waste was dumped there. Bhalswa’s deadline has been extended a sixth time, to February 2027.",
-   "s": [
-    [
-     "Daily Guardian, 21 May 2026",
-     "https://thedailyguardian.com/delhi/delhi-biomining-hits-four-year-peak-waste-challenge-remains-697315/"
+     "Housing Ministry on Bhalswa, May 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2266186&reg=3&lang=1"
     ],
     [
-     "ThePrint/PTI, 12 Nov 2026",
-     "https://theprint.in/india/biomining-resumes-at-bhalswa-landfill-25-lakh-tonnes-of-legacy-waste-left-says-mayor/3097508/"
+     "Housing Ministry on Bhalswa, August 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2292957&reg=1&lang=1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Delhi: struggle",
+   "h": "Low processing",
+   "t": "About 63% of 11,862 tonnes a day is processed.",
+   "s": [
+    [
+     "Tribune on Delhi’s waste",
+     "https://www.tribuneindia.com/news/delhi/national-capital-processes-only"
     ]
    ]
   },
   {
-   "k": "practice",
-   "h": "Alappuzha, Kerala",
-   "t": "Nearly 100% segregation at source and 84% of waste processed, with women’s self-help group members earning from user fees and the sale of recyclables. It shows that a small city can do this without a big plant.",
+   "k": "Delhi: struggle",
+   "h": "But land is coming back",
+   "t": "Nearly 43 of Bhalswa’s 70 acres had been freed by May 2026.",
    "s": [
     [
-     "NITI Aayog, Waste-Wise Cities",
-     "https://niti.gov.in/sites/default/files/2023-02/Waste-Wise-Cities.pdf"
+     "Housing Ministry on Bhalswa, May 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2266186&reg=3&lang=1"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "No pickup of mixed waste",
-   "t": "Delhi can start with bulk generators, then go ward by ward (Indore model).",
+   "h": "Stop fresh waste first",
+   "t": "No new waste at a site under clearing. Build processing capacity before the deadline.",
    "s": [
     [
-     "Tribune on the Delhi Economic Survey, 23 Mar 2026",
-     "https://www.tribuneindia.com/news/delhi/national-capital-processes-only-about-63-of-its-daily-waste-says-delhi-eco-survey/"
-    ],
-    [
-     "NITI Aayog, Waste-Wise Cities",
-     "https://niti.gov.in/sites/default/files/2023-02/Waste-Wise-Cities.pdf"
-    ],
-    [
-     "Supreme Court order, 19 Feb 2026",
-     "https://indiankanoon.org/doc/49213555/"
+     "Housing Ministry on Bhalswa, August 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2292957&reg=1&lang=1"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Pay-by-quantity waste fee",
-   "t": "Priced bags for mixed waste, free pickup of separated waste (South Korea, 1995: waste fell 27% in a year).",
+   "h": "Ward member as leader",
+   "t": "The Court made ward members the lead for teaching segregation. Rank wards every month.",
    "s": [
     [
-     "SWM Rules 2026, gazette text",
-     "https://goaprintingpress.gov.in/downloads/2627/2627-11-SI-SUG-1.pdf"
-    ],
-    [
-     "Case study, volume-based waste fee, Korea",
-     "https://www.effectivecooperation.org/system/files/2021-08/How%20the%20Volume-based%20Waste%20Fee%20Policy%20Increased%20Household%20Recycling%20Rates%20in%20the%20Republic%20of%20Korea%20%281995-2009%29.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Costly landfill, cheaper sorting",
-   "t": "Notify the higher landfill fee for unsegregated waste under Rule 14, and spend it on processing plants.",
-   "s": [
-    [
-     "SWM Rules 2026, gazette text",
-     "https://goaprintingpress.gov.in/downloads/2627/2627-11-SI-SUG-1.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Closing dates for landfills",
-   "t": "End fresh dumping when each replacement plant opens: Narela-Bawana by December 2027, Ghazipur by December 2028.",
-   "s": [
-    [
-     "Tribune on the Delhi Economic Survey, 23 Mar 2026",
-     "https://www.tribuneindia.com/news/delhi/national-capital-processes-only-about-63-of-its-daily-waste-says-delhi-eco-survey/"
-    ],
-    [
-     "SWM Rules 2026, gazette text",
-     "https://goaprintingpress.gov.in/downloads/2627/2627-11-SI-SUG-1.pdf"
-    ],
-    [
-     "NITI Aayog, Waste-Wise Cities",
-     "https://niti.gov.in/sites/default/files/2023-02/Waste-Wise-Cities.pdf"
+     "Supreme Court order, 19 February 2026",
+     "https://api.sci.gov.in/supremecourt/2023/39110/39110_2023_8_16_68608_Order_19-Feb-2026.pdf"
     ]
    ]
   }
@@ -3160,164 +3090,164 @@
  ],
  "cse-mains-2026-gs3-01": [
   {
-   "k": "report",
-   "h": "RBI’s own definition",
-   "t": "The RBI Concept Note (2022) calls a CBDC “the legal tender issued by a central bank in a digital form”. The e₹ is a direct liability of the RBI and is exchanged one-to-one with cash.",
+   "k": "Official definition",
+   "h": "RBI Concept Note, 2022",
+   "t": "A CBDC is “the legal tender issued by a central bank in a digital form”. It can be exchanged one-to-one with cash.",
    "s": [
     [
      "RBI Concept Note on CBDC, 2022",
-     "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/cbdc/Concept-Note.PDF"
+     "https://rbi.org.in/Scripts/PublicationReportDetails.aspx?UrlPage=&ID=1218"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Legal basis",
-   "t": "The Finance Act, 2022 amended the RBI Act, 1934 to cover a digital form of currency.",
+   "k": "Official definition",
+   "h": "How it differs from UPI",
+   "t": "UPI moves money lying in a bank. The e₹ is itself money, and is a direct liability of the RBI.",
    "s": [
     [
-     "Digital rupee, overview",
-     "https://en.wikipedia.org/wiki/Digital_rupee"
-    ]
-   ]
-  },
-  {
-   "k": "report",
-   "h": "How it works: two tiers",
-   "t": "The RBI issues tokens to banks, and banks give them to users through a wallet. Retail e₹ is token-based, and wholesale e₹ is account-based. It earns no interest, so that deposits do not leave banks.",
-   "s": [
-    [
-     "RBI Concept Note on CBDC, 2022",
-     "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/cbdc/Concept-Note.PDF"
+     "RBI questions and answers on e₹",
+     "https://www.rbi.org.in/commonperson/english/scripts/FAQs.aspx?Id=3686"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Two versions, two dates",
-   "t": "Wholesale (e₹-W) began on 1 November 2022, for settling government securities between banks. Retail (e₹-R) began on 1 December 2022 in four cities.",
+   "k": "How it works",
+   "h": "RBI to bank to user",
+   "t": "The RBI issues e₹, and banks give it to users in a wallet. It earns no interest, just like cash.",
    "s": [
     [
-     "Digital rupee, overview",
-     "https://en.wikipedia.org/wiki/Digital_rupee"
+     "RBI questions and answers on e₹",
+     "https://www.rbi.org.in/commonperson/english/scripts/FAQs.aspx?Id=3686"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "report",
-   "h": "Privacy: “managed anonymity”",
-   "t": "Small payments stay anonymous like cash. High-value payments can be traced.",
+   "k": "How it works",
+   "h": "Two types",
+   "t": "Retail e₹ is for the public. Wholesale e₹ is for settlement between banks and other large institutions.",
    "s": [
     [
-     "RBI Concept Note on CBDC, 2022",
-     "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/cbdc/Concept-Note.PDF"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Progress: growth, then a fall",
-   "t": "Retail e₹ in circulation rose from ₹323.5 crore (May 2024) to ₹1,016 crore (March 2025), but fell about 24% to ₹771.66 crore by March 2026.",
-   "s": [
-    [
-     "Digital rupee, overview",
-     "https://en.wikipedia.org/wiki/Digital_rupee"
+     "RBI Annual Report 2024-25",
+     "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=1436"
     ],
     [
-     "RBI Annual Report 2025-26, as reported",
-     "https://www.techpillow.co/blog/rbi-digital-rupee-cbdc-circulation-welfare-cross-border-2026"
+     "RBI questions and answers on e₹",
+     "https://www.rbi.org.in/commonperson/english/scripts/FAQs.aspx?Id=3686"
+    ]
+   ]
+  },
+  {
+   "k": "How it works",
+   "h": "Two special features",
+   "t": "It can be programmed for one purpose, place or time, and it can work without the internet.",
+   "s": [
+    [
+     "RBI questions and answers on e₹",
+     "https://www.rbi.org.in/commonperson/english/scripts/FAQs.aspx?Id=3686"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Money that can be used for one purpose only",
-   "t": "Food subsidy pilots in Gujarat, Puducherry and Chandigarh gave e₹ tokens that work only for eligible items at fair price shops. This stops diversion.",
+   "k": "Progress in figures and pilots",
+   "h": "Retail pilot",
+   "t": "Launched in December 2022. It grew to 19 banks and 70 lakh users.",
    "s": [
     [
-     "RBI Annual Report 2025-26, as reported",
-     "https://www.techpillow.co/blog/rbi-digital-rupee-cbdc-circulation-welfare-cross-border-2026"
+     "RBI speech on digital public infrastructure",
+     "https://rbi.org.in/scripts/BS_SpeechesView.aspx?Id=1525"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Welfare use is now growing",
-   "t": "By April 2026, ten pilots used programmable e₹ for subsidies.",
+   "k": "Progress in figures and pilots",
+   "h": "Food subsidy",
+   "t": "In Gujarat, Puducherry and Chandigarh, ration subsidy comes as e₹ that can buy only foodgrain.",
    "s": [
     [
-     "Lok Sabha reply, 28 Dec 2026, as reported",
-     "https://www.cryptotimes.io/2026/12/29/india-discusses-cross-border-digital-rupee-settlements-with-foreign-central-banks/"
+     "Food Ministry on the Puducherry pilot, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2233186&reg=3&lang=1"
+    ],
+    [
+     "Food Ministry on the Chandigarh launch, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2299535&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Progress in figures and pilots",
+   "h": "State schemes",
+   "t": "Gujarat’s G-SAFAL allows spending only on approved farm inputs. Odisha’s Subhadra paid about 88,000 women in e₹.",
+   "s": [
+    [
+     "RBI speech on digital public infrastructure",
+     "https://rbi.org.in/scripts/BS_SpeechesView.aspx?Id=1525"
+    ],
+    [
+     "RBI Annual Report 2024-25",
+     "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=1436"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Cross-border use: not ready yet",
-   "t": "The government told the Lok Sabha on 28 December 2026 that the RBI is in talks with other central banks, but “no design has been finalized yet”.",
+   "k": "Progress in figures and pilots",
+   "h": "Offline and wholesale",
+   "t": "The RBI is testing tap and SMS payments. Certificates of deposit are now settled in wholesale e₹.",
    "s": [
     [
-     "Lok Sabha reply, 28 Dec 2026, as reported",
-     "https://www.cryptotimes.io/2026/12/29/india-discusses-cross-border-digital-rupee-settlements-with-foreign-central-banks/"
+     "RBI Annual Report 2025-26",
+     "https://www.rbi.org.in/Scripts/AnnualReportPublications.aspx?Id=1466"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Gaps",
+   "h": "Use is still small",
+   "t": "70 lakh users is little beside UPI’s reach. For daily payments, people see no clear extra benefit (our reading).",
+   "s": [
+    [
+     "RBI speech on digital public infrastructure",
+     "https://rbi.org.in/scripts/BS_SpeechesView.aspx?Id=1525"
     ]
    ]
   },
   {
-   "k": "case",
-   "h": "Nigeria: early launch, weak use",
-   "t": "The eNaira began in 2021, but under 1% of people use it regularly. Low awareness and low trust were the reasons.",
+   "k": "Gaps",
+   "h": "Cross-border use is not live",
+   "t": "The RBI is still working on arrangements with other countries.",
    "s": [
     [
-     "Modern Diplomacy, Sept 2025",
-     "https://moderndiplomacy.eu/2025/09/28/cbdcs-in-the-global-south-lessons-from-india-nigeria-and-beyond/"
-    ]
-   ]
-  },
-  {
-   "k": "practice",
-   "h": "Bahamas: a clear problem first",
-   "t": "The Sand Dollar (2020) was built for remote islands where moving cash is costly and hurricanes damage banks.",
-   "s": [
-    [
-     "Modern Diplomacy, Sept 2025",
-     "https://moderndiplomacy.eu/2025/09/28/cbdcs-in-the-global-south-lessons-from-india-nigeria-and-beyond/"
+     "RBI Annual Report 2025-26",
+     "https://www.rbi.org.in/Scripts/AnnualReportPublications.aspx?Id=1466"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Do what UPI cannot",
-   "t": "Focus e₹ on offline payments, subsidies and cross-border transfers instead of copying UPI.",
+   "h": "Use it where UPI cannot serve",
+   "t": "Focus on tied subsidies, no-network areas and cross-border payments (our suggestion).",
    "s": [
     [
-     "Modern Diplomacy, Sept 2025",
-     "https://moderndiplomacy.eu/2025/09/28/cbdcs-in-the-global-south-lessons-from-india-nigeria-and-beyond/"
+     "RBI Annual Report 2025-26",
+     "https://www.rbi.org.in/Scripts/AnnualReportPublications.aspx?Id=1466"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Write the privacy rule into law",
-   "t": "Fix by law the limit below which e₹ payments stay anonymous, and who can see the rest.",
+   "h": "Clear privacy rule",
+   "t": "State in law what purchase data the bank and the State can see (our suggestion).",
    "s": [
     [
      "RBI Concept Note on CBDC, 2022",
-     "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/cbdc/Concept-Note.PDF"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Scale the subsidy pilots",
-   "t": "Publish the results of the ten welfare pilots, then extend only those that cut leakage.",
-   "s": [
-    [
-     "Lok Sabha reply, 28 Dec 2026, as reported",
-     "https://www.cryptotimes.io/2026/12/29/india-discusses-cross-border-digital-rupee-settlements-with-foreign-central-banks/"
+     "https://rbi.org.in/Scripts/PublicationReportDetails.aspx?UrlPage=&ID=1218"
     ]
    ]
   }
@@ -3485,1574 +3415,1208 @@
  ],
  "cse-mains-2026-gs3-03": [
   {
-   "k": "data",
-   "h": "Oilseeds, 1986: the first model",
-   "t": "Output rose from 10.83 million tonnes in 1985-86 to 24.75 million tonnes in 1998-99. This was the Yellow Revolution.",
+   "k": "The missions in order",
+   "h": "Oilseeds, 1986",
+   "t": "The Technology Mission on Oilseeds led the “Yellow Revolution” and near self-sufficiency in the 1990s.",
    "s": [
     [
-     "Yellow Revolution, ICAR figures",
-     "https://www.gktoday.in/yellow-revolution-in-india/"
+     "PIB note on edible oils, December 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2200287&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "From cotton to horticulture",
-   "t": "Technology Mission on Cotton (2000), Horticulture Mission for the North East and Himalayan States (2001), and National Horticulture Mission (2005).",
+   "k": "The missions in order",
+   "h": "Food grain, 2007",
+   "t": "The National Food Security Mission began with rice, wheat and pulses (standard text).",
    "s": [
     [
-     "Technology missions, overview",
-     "https://anantamias.com/technology-missions-indian-agriculture/"
+     "PIB note “From Fields to Market”, March 2026",
+     "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=157935&ModuleId=3&reg=48&lang=1"
     ]
    ]
   },
   {
-   "k": "scheme",
-   "h": "National Food Security Mission, 2007",
-   "t": "Started for rice, wheat and pulses after the 2006 shortage. Coarse cereals, nutri-cereals and oilseeds were added later.",
+   "k": "The missions in order",
+   "h": "Edible oils",
+   "t": "Oil Palm (2021) and Oilseeds (2024). Over 600 value chain clusters are working.",
    "s": [
     [
-     "Technology missions, overview",
-     "https://anantamias.com/technology-missions-indian-agriculture/"
-    ]
-   ]
-  },
-  {
-   "k": "report",
-   "h": "Pulses: proof that a mission can work",
-   "t": "NITI Aayog (2025): output rose 59.4% from 16.35 million tonnes (2015-16) to 26.06 million tonnes (2022-23). Import dependence fell from 29% to 10.4%.",
-   "s": [
-    [
-     "NITI Aayog report on pulses, Sept 2025",
-     "https://pib.gov.in/PressReleasePage.aspx?PRID=2163828"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "scheme",
-   "h": "Mission for Aatmanirbharta in Pulses, October 2025",
-   "t": "The target is 350 lakh tonnes by 2030-31, from 242 lakh tonnes. Output reached 274 lakh tonnes in 2025-26.",
-   "s": [
-    [
-     "Mission progress, Aug 2026",
-     "https://www.krishicode.in/2026/08/government-targets-self-reliance-in.html"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "National Mission on Edible Oils",
-   "t": "Oil Palm (2021) and Oilseeds (2024). The oilseeds target is 69.7 million tonnes by 2030-31, from 39 million.",
-   "s": [
-    [
-     "Mission progress, Aug 2026",
-     "https://www.krishicode.in/2026/08/government-targets-self-reliance-in.html"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "Digital Agriculture Mission, 2024",
-   "t": "AgriStack, a farmer registry and a digital crop survey, which has covered 36.93 crore plots.",
-   "s": [
-    [
-     "Technology missions, overview",
-     "https://anantamias.com/technology-missions-indian-agriculture/"
+     "PIB note on edible oils, December 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2200287&reg=3&lang=1"
     ],
     [
-     "Agriculture in 2026, round-up",
-     "https://organiser.org/2026/12/30/435208/bharat/from-record-harvests-to-ai-powered-farming-how-india-transformed-its-agricultural-sector-in-2026/"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Role in food security: availability",
-   "t": "Foodgrain output reached a record 378.53 million tonnes in 2025-26, and horticulture 377.78 million tonnes. The second figure means better nutrition, and not just calories.",
-   "s": [
-    [
-     "Agriculture in 2026, round-up",
-     "https://organiser.org/2026/12/30/435208/bharat/from-record-harvests-to-ai-powered-farming-how-india-transformed-its-agricultural-sector-in-2026/"
+     "Agriculture Ministry in Parliament, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296205&reg=48&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "The gap: edible oil",
-   "t": "India still imported 56% of its edible oil in 2023-24. Gains of the first oilseeds mission did not last.",
+   "k": "The missions in order",
+   "h": "Pulses, 2025",
+   "t": "Target: from 242 lakh tonnes to 350 lakh tonnes by 2030-31.",
    "s": [
     [
-     "Standing Committee on Agriculture, March 2026 (PRS)",
+     "Agriculture Ministry in Parliament, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296205&reg=48&lang=1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Role in food security: official results",
+   "h": "Pulses",
+   "t": "Output rose from 242.46 lakh tonnes (2023-24) to 274.09 lakh tonnes (2025-26). Imports fell to 59.64 lakh tonnes.",
+   "s": [
+    [
+     "Agriculture Ministry in Parliament, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296205&reg=48&lang=1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Role in food security: official results",
+   "h": "Horticulture",
+   "t": "Production grew from 280.70 million tonnes in 2013-14 to 367.72 million tonnes in 2024-25. This adds nutrition.",
+   "s": [
+    [
+     "PIB note “From Fields to Market”, March 2026",
+     "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=157935&ModuleId=3&reg=48&lang=1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Where they fell short",
+   "h": "Gains can be lost",
+   "t": "After the 1990s, cheap imports and lower duties under WTO rules undid the oilseeds gains.",
+   "s": [
+    [
+     "PIB note on edible oils, December 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2200287&reg=3&lang=1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Where they fell short",
+   "h": "Edible oil",
+   "t": "India still imported 56% of its need in 2023-24.",
+   "s": [
+    [
+     "PRS summary, committee on oilseeds and pulses, 2026",
      "https://prsindia.org/files/policy/policy_committee_reports/SCR-Availability_of_Oilseeds_and_Pulses.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "The gap: rain",
-   "t": "About 70% of oilseeds and 75% of pulses are rainfed, so one poor monsoon undoes the gains.",
+   "k": "Where they fell short",
+   "h": "Rain",
+   "t": "About 70% of oilseeds and 75% of pulses depend on rain.",
    "s": [
     [
-     "Standing Committee on Agriculture, March 2026 (PRS)",
-     "https://prsindia.org/files/policy/policy_committee_reports/SCR-Availability_of_Oilseeds_and_Pulses.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "committee",
-   "h": "Swaminathan Commission",
-   "t": "Asked for low-cost, low-risk technology, soil labs, and millets in the PDS. It also set MSP at 50% above cost, because technology spreads only when prices support it.",
-   "s": [
-    [
-     "National Commission on Farmers (PRS summary)",
-     "https://prsindia.org/policy/report-summaries/swaminathan-report-national-commission-farmers"
-    ]
-   ]
-  },
-  {
-   "k": "committee",
-   "h": "Standing Committee, March 2026",
-   "t": "Raise PM-AASHA procurement of oilseeds and pulses from 25% to 100% of output, and open one seed hub in each district by 2030.",
-   "s": [
-    [
-     "Standing Committee on Agriculture, March 2026 (PRS)",
+     "PRS summary, committee on oilseeds and pulses, 2026",
      "https://prsindia.org/files/policy/policy_committee_reports/SCR-Availability_of_Oilseeds_and_Pulses.pdf"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Micro-irrigation for pulses and oilseeds",
-   "t": "Extend Per Drop More Crop to all rainfed pulse and oilseed areas in five years.",
+   "h": "Buy what the mission grows",
+   "t": "Raise PM-AASHA purchase of oilseeds and pulses from 25% to 100% of output (committee, 2026).",
    "s": [
     [
-     "Standing Committee on Agriculture, March 2026 (PRS)",
+     "PRS summary, committee on oilseeds and pulses, 2026",
      "https://prsindia.org/files/policy/policy_committee_reports/SCR-Availability_of_Oilseeds_and_Pulses.pdf"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "One Block, One Seed Village",
-   "t": "Run seed clusters with farmer producer organisations, starting with 111 high-potential districts.",
+   "h": "Water for rainfed fields",
+   "t": "Extend drip and sprinkler support to all rainfed oilseed and pulse areas (same committee).",
    "s": [
     [
-     "NITI Aayog report on pulses, Sept 2025",
-     "https://pib.gov.in/PressReleasePage.aspx?PRID=2163828"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Use rice fallows",
-   "t": "Grow pulses on land left empty after paddy, which adds output without new land.",
-   "s": [
-    [
-     "NITI Aayog report on pulses, Sept 2025",
-     "https://pib.gov.in/PressReleasePage.aspx?PRID=2163828"
+     "PRS summary, committee on oilseeds and pulses, 2026",
+     "https://prsindia.org/files/policy/policy_committee_reports/SCR-Availability_of_Oilseeds_and_Pulses.pdf"
     ]
    ]
   }
  ],
  "cse-mains-2026-gs3-04": [
   {
-   "k": "data",
-   "h": "The farmer’s small share",
-   "t": "Of each rupee a consumer spends, the farmer gets 36% on onion, 33% on tomato and 37% on potato. For gram it is about 75%.",
+   "k": "Proof of inefficiency",
+   "h": "The farmer’s share",
+   "t": "Of each rupee the buyer pays, the farmer gets about 33% for tomato, 36% for onion and 37% for potato (RBI, 2024).",
    "s": [
     [
-     "RBI working papers, Outlook Business",
-     "https://www.outlookbusiness.com/news/rbi-research-says-onion-farmers-get-36-of-consumers-spend-pitches-for-futures-trading-pvt-mandis"
+     "RBI Working Paper on tomato, onion, potato, 2024",
+     "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=22723"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Factors behind it",
    "h": "Too few markets",
-   "t": "India had 7,085 regulated mandis in March 2023, one for every 406 sq km. About 41,000 are needed to have one within 5 km of each farm.",
+   "t": "7,085 regulated mandis, one for every 406 sq km. About 41,000 are needed to have one within 5 km.",
    "s": [
     [
-     "PRS, Agriculture demand analysis 2025-26",
+     "PRS on the agriculture budget, 2025-26",
      "https://prsindia.org/files/budget/budget_parliament/2025/DFG_Analysis_2025-26_Agriculture_&_Farmers_Welfare.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Poor storage",
-   "t": "Only 15% of APMC markets have cold storage. NABARD put post-harvest losses at ₹1,49,503 crore in 2020-21.",
+   "k": "Factors behind it",
+   "h": "Many middlemen",
+   "t": "The RBI paper blames poor storage and the large number of intermediaries for low shares and unstable prices.",
    "s": [
     [
-     "PRS, Agriculture demand analysis 2025-26",
-     "https://prsindia.org/files/budget/budget_parliament/2025/DFG_Analysis_2025-26_Agriculture_&_Farmers_Welfare.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "committee",
-   "h": "Fragmented rules: Dalwai Committee",
-   "t": "It asked for agricultural marketing to be moved to the Concurrent List, to build a “one-India market”. Today rules in many States leave farmers with a local monopoly.",
-   "s": [
-    [
-     "Dalwai Committee, summary",
-     "https://www.shankariasparliament.com/current-affairs/gs-iii/gs-iii-agriculture/dalwai-committee-draft-report"
+     "RBI Working Paper on tomato, onion, potato, 2024",
+     "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=22723"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "Swaminathan Commission",
-   "t": "Reform APMC laws for grading, branding and a single Indian market.",
+   "k": "Factors behind it",
+   "h": "No cold storage",
+   "t": "Only 15% of mandis have it. Losses after harvest were put at ₹1.49 lakh crore (2020-21).",
    "s": [
     [
-     "National Commission on Farmers (PRS summary)",
-     "https://prsindia.org/policy/report-summaries/swaminathan-report-national-commission-farmers"
+     "PRS on the agriculture budget, 2025-26",
+     "https://prsindia.org/files/budget/budget_parliament/2025/DFG_Analysis_2025-26_Agriculture_&_Farmers_Welfare.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "scheme",
-   "h": "e-NAM",
-   "t": "Launched in 2016. By 30 June 2026 it linked 1,656 mandis in 23 States and 4 Union Territories.",
+   "k": "How e-commerce helps",
+   "h": "More buyers: e-NAM",
+   "t": "1,656 mandis in 23 States and 4 Union Territories by June 2026, with online bids and direct bank payment.",
    "s": [
     [
-     "Lok Sabha reply, 21 July 2026",
+     "Lok Sabha reply on e-NAM, 2026",
      "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU247_t4SFGX.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "case",
-   "h": "Karnataka’s online market: proof that it helps",
-   "t": "Under the Unified Market Platform, prices rose about 5.1% for paddy, 3.6% for groundnut and 3.5% for maize. Better quality produce gained more.",
+   "k": "How e-commerce helps",
+   "h": "Better prices: Karnataka",
+   "t": "Under its online market, prices rose about 5.1% for paddy and 3.5% for maize.",
    "s": [
     [
-     "Review of e-NAM studies, 2026",
+     "Study of online mandis",
      "https://www.allresearchjournal.com/archives/2026/vol12issue10/PartD/12-10-79-610.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Tamil Nadu on e-NAM",
-   "t": "Farmers saved a commission of about 2% and other hidden cuts, and were usually paid on the same day.",
+   "k": "How e-commerce helps",
+   "h": "Without a mandi: ONDC",
+   "t": "About 5,000 farmer producer groups were on the network by March 2024.",
    "s": [
     [
-     "Review of e-NAM studies, 2026",
-     "https://www.allresearchjournal.com/archives/2026/vol12issue10/PartD/12-10-79-610.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "ONDC: selling direct",
-   "t": "About 5,000 farmer producer organisations were on the network by March 2024. They can sell to buyers across India without a mandi.",
-   "s": [
-    [
-     "PIB, 1 March 2024",
+     "Government on farmer groups and ONDC, 2024",
      "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2010600&reg=3&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "practice",
+   "k": "How e-commerce helps",
    "h": "China’s Taobao villages",
-   "t": "Online selling raised rural income by about RMB 1,820 per person a year, a study of 2010 to 2020 found.",
+   "t": "Online selling raised rural income by about 1,820 yuan a person each year.",
    "s": [
     [
-     "Study of Taobao villages, 2010 to 2020",
+     "Study of Taobao villages in China",
      "https://www.sciencedirect.com/science/article/abs/pii/S0313592624001024"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "A balance point: a platform is not enough",
-   "t": "One study found that 99.5% of e-NAM trade by value stayed inside a single mandi. Inter-State trade was only about ₹83.95 crore up to June 2026.",
+   "k": "Limit",
+   "h": "Online, but still local",
+   "t": "Inter-State trade on e-NAM was only ₹83.95 crore in total up to June 2026.",
    "s": [
     [
-     "Review of e-NAM studies, 2026",
-     "https://www.allresearchjournal.com/archives/2026/vol12issue10/PartD/12-10-79-610.pdf"
-    ],
+     "Lok Sabha reply on e-NAM, 2026",
+     "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU247_t4SFGX.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Grading before bidding",
+   "t": "Put testing labs in e-NAM mandis, so that a distant buyer can trust what they buy.",
+   "s": [
     [
-     "Lok Sabha reply, 21 July 2026",
+     "Lok Sabha reply on e-NAM, 2026",
      "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU247_t4SFGX.pdf"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Test quality at the gate",
-   "t": "Put grading labs in every e-NAM mandi, so that a buyer far away can trust what is on the screen.",
+   "h": "One licence for India",
+   "t": "A single trading licence valid in all States, in line with the Swaminathan idea of a single market.",
    "s": [
     [
-     "Review of e-NAM studies, 2026",
-     "https://www.allresearchjournal.com/archives/2026/vol12issue10/PartD/12-10-79-610.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Turn village haats into markets",
-   "t": "Upgrade rural haats into primary markets linked to e-NAM, as Dalwai advised.",
-   "s": [
-    [
-     "Dalwai Committee, summary",
-     "https://www.shankariasparliament.com/current-affairs/gs-iii/gs-iii-agriculture/dalwai-committee-draft-report"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Loans against stored produce",
-   "t": "Use electronic warehouse receipts, so that farmers can wait for a better price.",
-   "s": [
-    [
-     "Dalwai Committee, summary",
-     "https://www.shankariasparliament.com/current-affairs/gs-iii/gs-iii-agriculture/dalwai-committee-draft-report"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Sell through groups",
-   "t": "Help FPOs pool and pack produce for online orders, since one small farmer cannot fill them.",
-   "s": [
-    [
-     "RBI working papers, Outlook Business",
-     "https://www.outlookbusiness.com/news/rbi-research-says-onion-farmers-get-36-of-consumers-spend-pitches-for-futures-trading-pvt-mandis"
+     "PRS summary, Swaminathan Commission",
+     "https://prsindia.org/policy/report-summaries/swaminathan-report-national-commission-farmers"
     ]
    ]
   }
  ],
  "cse-mains-2026-gs3-05": [
   {
-   "k": "data",
-   "h": "Why processing matters",
-   "t": "Losses after harvest are 6.02% to 15.05% in fruits and 4.87% to 11.61% in vegetables (NABCONS, 2022).",
+   "k": "Why processing matters",
+   "h": "Official loss figures",
+   "t": "6.02% to 15.05% of fruit and 4.87% to 11.61% of vegetables are lost after harvest (NABCONS, 2022).",
    "s": [
     [
-     "PIB, 27 March 2026",
+     "Food Processing Ministry in Parliament, 2026",
      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246331&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Example 1: enzymes in mango pulp",
-   "t": "Microbial enzymes (pectinase and amylase) break down the pulp, so more juice comes out. Trials on Totapuri mango with Jain Farm Fresh, Jalgaon, got about 84% yield with a clear juice.",
+   "k": "Example 1: enzymes in fruit pulp",
+   "h": "The process",
+   "t": "Pectin makes pulp thick. The enzyme pectinase breaks it, so more and clearer juice comes out.",
    "s": [
     [
-     "Totapuri mango study, MIT Aurangabad and Jain Farm Fresh, 2018",
+     "Study of enzymes in mango pulp",
      "https://www.irjet.net/archives/V5/i4/IRJET-V5I4389.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "How much enzymes can add",
-   "t": "A Kurukshetra University study found juice yield up by about 73% in pear, 50% in kiwifruit and 46% in strawberry.",
+   "k": "Example 1: enzymes in fruit pulp",
+   "h": "Mango, Jalgaon",
+   "t": "A trial on Totapuri mango got about 84% juice yield.",
    "s": [
     [
-     "Kurukshetra University, enzyme study",
+     "Study of enzymes in mango pulp",
+     "https://www.irjet.net/archives/V5/i4/IRJET-V5I4389.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Example 1: enzymes in fruit pulp",
+   "h": "Other fruit",
+   "t": "Juice yield went up by about 73% in pear, 50% in kiwifruit and 46% in strawberry.",
+   "s": [
+    [
+     "Kurukshetra University study of enzymes",
      "https://office2.jmbfs.org/index.php/JMBFS/article/download/10260/3556"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "case",
-   "h": "Bananas that would be thrown away",
-   "t": "ICAR’s banana centre makes a clear, ready-to-serve juice from pulpy banana by enzyme action. Tezpur University got about 74% juice yield from a local variety.",
+   "k": "Example 1: enzymes in fruit pulp",
+   "h": "Banana",
+   "t": "ICAR’s banana centre makes clear juice from ripe banana, which would otherwise be thrown away.",
    "s": [
     [
-     "ICAR National Research Centre for Banana",
+     "ICAR banana research centre",
      "https://nrcb.icar.gov.in/Pages/technologies_developed"
-    ],
-    [
-     "Tezpur University, banana juice study",
-     "https://pmc.ncbi.nlm.nih.gov/articles/PMC6675813"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "case",
-   "h": "Example 2: tissue-culture banana",
-   "t": "Plants are disease-free and uniform, and the first crop is ready in 11 to 12 months. Harvest comes together, which suits a chips or pulp unit. (Company figures.)",
+   "k": "Example 2: tissue-culture banana",
+   "h": "The process",
+   "t": "Many identical, disease-free plants are grown from a small piece of one good plant.",
    "s": [
     [
-     "Jain Irrigation material on TNAU portal",
+     "TNAU on tissue-culture banana",
      "https://agritech.tnau.ac.in/bio-tech/biotech_tc_jainirrigation.html"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Yield gain from tissue culture",
-   "t": "Jain Irrigation reports that average bunch weight rose from 12 kg to over 26 kg.",
+   "k": "Example 2: tissue-culture banana",
+   "h": "Why factories want it",
+   "t": "Bunches ripen together in 11 to 12 months. So a chips or pulp unit gets steady and uniform supply.",
    "s": [
     [
-     "Jain Irrigation material on TNAU portal",
+     "TNAU on tissue-culture banana",
      "https://agritech.tnau.ac.in/bio-tech/biotech_tc_jainirrigation.html"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Jalgaon: farm and factory together",
-   "t": "The same company gives farmers tissue-culture plants, training and drip systems, and also runs a large fruit-processing plant in Jalgaon.",
-   "s": [
-    [
-     "Alfa Laval on Jain’s Jalgaon plant",
-     "https://www.alfalaval.com/media/stories/food-processing/a-fruitful-enterprise/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Longer life for tomato",
-   "t": "Research has slowed ripening by switching off the genes for ethylene, the ripening hormone. This is a laboratory result, and not yet a crop on Indian farms.",
+   "k": "Example 2: tissue-culture banana",
+   "h": "Government quality check",
+   "t": "The Department of Biotechnology runs a national certification system for tissue-culture plants.",
    "s": [
     [
-     "Review of shelf-life biotechnology, ICAR repository",
-     "https://krishi.icar.gov.in/jspui/bitstream/123456789/72874/1/Conventional%20and%20Biotechnological%20Approaches%20for%20Enhancing%20Shelf-life%20of%20Horticultural%20Crops.pdf"
+     "Government on certified tissue culture",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=173496&reg=48&lang=2"
     ]
    ]
   },
   {
-   "k": "case",
-   "h": "Fermentation",
-   "t": "Microbial cultures turn milk into curd, cheese and lactose-free milk that last longer.",
+   "k": "Limits",
+   "h": "Still in the laboratory",
+   "t": "Tomatoes with slower ripening genes are a research result, not a crop on Indian farms.",
    "s": [
     [
-     "Civilsdaily, model answer",
-     "https://www.civilsdaily.com/mains/explain-by-giving-two-examples-how-biotechnology-has-helped-the-indian-farmers-in-processing-their-perishable-crops/"
+     "ICAR paper on shelf life",
+     "https://krishi.icar.gov.in/jspui/bitstream/123456789/72874/1/Conventional%20and%20Biotechnological%20Approaches%20for%20Enhancing%20Shelf-li"
     ]
    ]
   },
   {
-   "k": "scheme",
-   "h": "PMFME",
-   "t": "Loans were approved for 1,72,707 micro food units by 31 December 2025. This is how small farmers’ groups can buy such technology.",
+   "k": "Limits",
+   "h": "Small farmers need units nearby",
+   "t": "Loans for 1,72,707 micro food units were approved by December 2025 under PMFME.",
    "s": [
     [
-     "PIB, 27 March 2026",
+     "Food Processing Ministry in Parliament, 2026",
      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246331&reg=3&lang=1"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Take ICAR technology to FPOs",
-   "t": "ICAR licences for banana products cost little. Let producer groups get them free with training.",
+   "h": "Enzymes for village units",
+   "t": "Give shared pulp units under PMFME low-cost Indian enzymes and training (our suggestion).",
    "s": [
     [
-     "ICAR National Research Centre for Banana",
-     "https://nrcb.icar.gov.in/Pages/technologies_developed"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Small units near the farm",
-   "t": "Use Agro Processing Clusters, which need about 10 acres, in fruit belts and hill districts.",
-   "s": [
-    [
-     "PIB, 27 March 2026",
+     "Food Processing Ministry in Parliament, 2026",
      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246331&reg=3&lang=1"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Make enzymes in India",
-   "t": "Produce pectinase from waste such as banana peel, which has worked in an Assam laboratory.",
-   "s": [
-    [
-     "Tezpur University, pectinase study",
-     "https://pmc.ncbi.nlm.nih.gov/articles/PMC4444909"
     ]
    ]
   }
  ],
  "cse-mains-2026-gs3-06": [
   {
-   "k": "data",
-   "h": "Neutrons and moderator",
-   "t": "A thermal reactor slows neutrons with a moderator such as heavy water. A fast breeder has no moderator and uses fast neutrons.",
+   "k": "Make a table: thermal against fast breeder",
+   "h": "Neutrons",
+   "t": "Thermal: slowed by a moderator such as heavy water. Fast breeder: no moderator, fast neutrons.",
    "s": [
     [
-     "World Nuclear Association, fast reactors",
+     "World Nuclear Association on fast reactors",
      "https://world-nuclear.org/information-library/current-and-future-generation/fast-neutron-reactors"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Fuel made against fuel used",
-   "t": "A normal reactor makes about 0.6 units of new fuel for each unit used. A breeder can go above 1, up to about 1.3.",
+   "k": "Make a table: thermal against fast breeder",
+   "h": "Fuel made for each unit used",
+   "t": "Thermal: about 0.6. Breeder: above 1.",
    "s": [
     [
-     "World Nuclear Association, fast reactors",
+     "World Nuclear Association on fast reactors",
      "https://world-nuclear.org/information-library/current-and-future-generation/fast-neutron-reactors"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Make a table: thermal against fast breeder",
+   "h": "Coolant",
+   "t": "Thermal: usually water. Kalpakkam: about 1,750 tonnes of liquid sodium.",
+   "s": [
+    [
+     "Department of Atomic Energy, April 2026",
+     "https://dae.gov.in/prototype-fast-breeder-reactor-at-kalpakkam-tamil-nadu-attains-first-criticality/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Make a table: thermal against fast breeder",
    "h": "Use of uranium",
-   "t": "Thermal reactors use under 1% of the energy in uranium. Fast reactors can use it about 60 times better.",
+   "t": "Fast reactors can get about 60 times more energy from the same uranium.",
    "s": [
     [
-     "World Nuclear Association, fast reactors",
+     "World Nuclear Association on fast reactors",
      "https://world-nuclear.org/information-library/current-and-future-generation/fast-neutron-reactors"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Fuel and coolant at Kalpakkam",
-   "t": "Uranium-plutonium mixed oxide fuel, a blanket of uranium-238, and about 1,750 tonnes of liquid sodium in place of water.",
+   "k": "Criticality",
+   "h": "Official meaning",
+   "t": "The “start of controlled fission chain reaction”. Each fission leads to one more, so it continues by itself.",
    "s": [
     [
-     "Department of Atomic Energy, 7 April 2026",
-     "https://dae.gov.in/prototype-fast-breeder-reactor-at-kalpakkam-tamil-nadu-attains-first-criticality/"
-    ],
-    [
-     "PFBR, overview",
-     "https://en.wikipedia.org/wiki/Prototype_Fast_Breeder_Reactor"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Criticality, 6 April 2026, 8:25 PM",
-   "t": "The Department of Atomic Energy calls it the “start of controlled fission chain reaction”. It means that each fission sets off one more, so the reaction sustains itself. It is not yet power supply.",
-   "s": [
-    [
-     "Department of Atomic Energy, 7 April 2026",
+     "Department of Atomic Energy, April 2026",
      "https://dae.gov.in/prototype-fast-breeder-reactor-at-kalpakkam-tamil-nadu-attains-first-criticality/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Indigenous",
-   "t": "The 500 MWe reactor was designed by IGCAR and built by BHAVINI. The regulator AERB cleared it after a safety review.",
+   "k": "Criticality",
+   "h": "Date and maker",
+   "t": "6 April 2026, 8:25 PM. The 500 MWe reactor was designed by IGCAR and built by BHAVINI.",
    "s": [
     [
-     "Department of Atomic Energy, 7 April 2026",
+     "Department of Atomic Energy, April 2026",
+     "https://dae.gov.in/prototype-fast-breeder-reactor-at-kalpakkam-tamil-nadu-attains-first-criticality/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Criticality",
+   "h": "Do not confuse",
+   "t": "Criticality is not power supply. Low-power tests and grid connection come after it.",
+   "s": [
+    [
+     "Department of Atomic Energy, April 2026",
      "https://dae.gov.in/prototype-fast-breeder-reactor-at-kalpakkam-tamil-nadu-attains-first-criticality/"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Status in December 2026",
-   "t": "Low-power tests were under way. Grid connection had not been confirmed.",
-   "s": [
-    [
-     "Kalpakkam tracker, checked 22 Dec 2026",
-     "https://www.nuclearnewsnetwork.com/tracker/kalpakkam-pfbr"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
+   "k": "Clean energy future",
    "h": "Door to thorium",
-   "t": "The reactor opens Stage 2 of Bhabha’s three-stage plan. Later, a thorium blanket will make uranium-233 for Stage 3.",
+   "t": "It opens Stage 2 of Homi Bhabha’s plan. Its blanket can later make uranium-233 for Stage 3.",
    "s": [
     [
-     "Department of Atomic Energy, 7 April 2026",
+     "Department of Atomic Energy, April 2026",
      "https://dae.gov.in/prototype-fast-breeder-reactor-at-kalpakkam-tamil-nadu-attains-first-criticality/"
-    ],
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Clean energy future",
+   "h": "Scale",
+   "t": "Nuclear capacity is 8.78 GW, about 3.1% of electricity. The target is 100 GW by 2047.",
+   "s": [
     [
-     "PIB backgrounder, April 2026",
+     "PIB note on nuclear power, 2026",
      "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc202647841801.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Nuclear power today and tomorrow",
-   "t": "Capacity is 8.78 GW, about 3.1% of electricity in 2024-25. The target is 100 GW by 2047.",
-   "s": [
-    [
-     "PIB backgrounder, April 2026",
-     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc202647841801.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "Law and money",
-   "t": "The SHANTI Act, 2025 allows limited private entry. The Nuclear Energy Mission has ₹20,000 crore for small modular reactors.",
-   "s": [
-    [
-     "PIB backgrounder, April 2026",
-     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc202647841801.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "data",
+   "k": "Clean energy future",
    "h": "Less long-lived waste",
-   "t": "Fast reactors can burn the actinides that make spent fuel dangerous for very long periods.",
+   "t": "Fast reactors can burn some of the most lasting waste.",
    "s": [
     [
-     "World Nuclear Association, fast reactors",
+     "World Nuclear Association on fast reactors",
      "https://world-nuclear.org/information-library/current-and-future-generation/fast-neutron-reactors"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Cost and delay",
-   "t": "Work began in 2004 with a 2010 target. The cost rose from about ₹3,500 crore to ₹8,181 crore.",
+   "k": "Caution",
+   "h": "Japan’s Monju",
+   "t": "A sodium leak and fire in 1995 stopped it, and it is being closed down.",
    "s": [
     [
-     "PFBR, overview",
-     "https://en.wikipedia.org/wiki/Prototype_Fast_Breeder_Reactor"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Japan’s Monju: the sodium risk",
-   "t": "A sodium leak and fire in 1995 stopped the reactor, and it is now being closed down. Sodium reacts with air and water.",
-   "s": [
-    [
-     "World Nuclear Association, fast reactors",
-     "https://world-nuclear.org/information-library/current-and-future-generation/fast-neutron-reactors"
-    ],
-    [
-     "South Asian Voices, June 2026",
-     "https://southasianvoices.org/nuc-f-in-r-pfbr-criticality-06-01-2026/"
-    ]
-   ]
-  },
-  {
-   "k": "practice",
-   "h": "Russia",
-   "t": "BN-600 has run since 1980 and BN-800 since 2014, which shows that fast reactors can supply the grid for decades.",
-   "s": [
-    [
-     "World Nuclear Association, fast reactors",
+     "World Nuclear Association on fast reactors",
      "https://world-nuclear.org/information-library/current-and-future-generation/fast-neutron-reactors"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Prove first, then copy",
-   "t": "Run Kalpakkam at full power, then build the next reactors to one standard design to cut cost.",
+   "h": "Prove one before building many",
+   "t": "Run Kalpakkam safely at full power, and publish the safety record (our suggestion).",
    "s": [
     [
-     "South Asian Voices, June 2026",
-     "https://southasianvoices.org/nuc-f-in-r-pfbr-criticality-06-01-2026/"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Open safety reporting",
-   "t": "Publish the regulator’s findings on sodium systems at each step up in power.",
-   "s": [
-    [
-     "Kalpakkam tracker, checked 22 Dec 2026",
-     "https://www.nuclearnewsnetwork.com/tracker/kalpakkam-pfbr"
+     "Department of Atomic Energy, April 2026",
+     "https://dae.gov.in/prototype-fast-breeder-reactor-at-kalpakkam-tamil-nadu-attains-first-criticality/"
     ]
    ]
   }
  ],
  "cse-mains-2026-gs3-07": [
   {
-   "k": "data",
-   "h": "Roads that make landslides",
-   "t": "A July 2025 paper found that 81% of landslides on Char Dham stretches under construction were within 100 metres of the road.",
+   "k": "The contradiction in two court cases",
+   "h": "Himachal, July 2025",
+   "t": "Supreme Court: “Revenue cannot be earned at the cost of environment and ecology.” The State “may vanish in thin air”.",
    "s": [
     [
-     "Newslaundry, 12 Oct 2026",
-     "https://www.newslaundry.com/2026/10/12/the-climate-trouble-on-indias-roads"
+     "Supreme Court order on Himachal, 28 July 2025",
+     "https://api.sci.gov.in/supremecourt/2025/37248/37248_2025_9_32_62686_Order_28-Jul-2025.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "Mishra Committee, 1976: a warning ignored",
-   "t": "It said that Joshimath stands on old landslide debris. It asked for no cutting of slopes or trees and for proper drainage. Little was done before the town began to sink.",
+   "k": "The contradiction in two court cases",
+   "h": "Char Dham, December 2021",
+   "t": "The Court allowed wider roads, as it “cannot second-guess the infrastructural needs of the Armed Forces”.",
    "s": [
     [
-     "Citizen Matters on Joshimath",
+     "Char Dham judgment, 2021",
+     "https://indiankanoon.org/doc/161682615/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "What goes wrong",
+   "h": "The Court’s own list of causes",
+   "t": "Hydropower, four-lane roads, tree cutting and tall buildings. Slopes are cut steeply without support.",
+   "s": [
+    [
+     "Supreme Court order on Himachal, 28 July 2025",
+     "https://api.sci.gov.in/supremecourt/2025/37248/37248_2025_9_32_62686_Order_28-Jul-2025.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "What goes wrong",
+   "h": "Joshimath: a warning ignored",
+   "t": "The Mishra Committee (1976) said the town stands on old landslide debris and asked to stop slope cutting.",
+   "s": [
+    [
+     "Citizen Matters on the Mishra report",
      "https://citizenmatters.in/joshimath-himalayas-land-subsidence-committee-reports-scientist-warnings-32709"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "Gadgil and Kasturirangan on the Western Ghats",
-   "t": "Gadgil wanted wide protection decided with local people. Kasturirangan limited it to about 59,940 sq km of natural landscape.",
-   "s": [
-    [
-     "Down To Earth, 2026",
-     "https://www.downtoearth.org.in/environment/western-ghats-esa-seventh-draft-faces-six-state-resistance-as-conservation-hangs-in-balance"
-    ]
-   ]
-  },
-  {
-   "k": "case",
+   "k": "What goes wrong",
    "h": "Western Ghats: still undecided",
-   "t": "The seventh draft (27 July 2026) covers 56,825.7 sq km in six States. Karnataka’s legislature rejected it. Wayanad lost hundreds of lives in July 2024.",
+   "t": "The seventh draft (July 2026) covers 56,825.7 sq km in six States, but is not final.",
    "s": [
     [
-     "Down To Earth, 2026",
+     "Down To Earth on the Western Ghats draft",
      "https://www.downtoearth.org.in/environment/western-ghats-esa-seventh-draft-faces-six-state-resistance-as-conservation-hangs-in-balance"
-    ]
-   ]
-  },
-  {
-   "k": "judgement",
-   "h": "Pristine Hotels v. Himachal Pradesh, 2025",
-   "t": "The Supreme Court said that “revenue cannot be earned at the cost of environment and ecology”, and warned that the State may “vanish in thin air”.",
-   "s": [
-    [
-     "LiveLaw, 1 Aug 2025",
-     "https://www.livelaw.in/amp/top-stories/entire-himachal-pradesh-may-vanish-revenue-earning-cant-be-at-cost-of-environment-supreme-court-raises-alarm-299581"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Char Dham case, 14 December 2021",
-   "t": "The Court allowed the wider road because it “cannot second guess” the Army’s needs. An expert minority had asked for 5.5 metres. This is the contradiction in one case.",
+   "k": "How it is being managed",
+   "h": "Satellite watch on slopes",
+   "t": "Radar monitoring covers 100 km of the Char Dham route, to spot ground movement before a slide.",
    "s": [
     [
-     "Down To Earth on the 2021 judgment",
-     "https://www.downtoearth.org.in/environment/when-the-himalayas-lose-assessing-char-dham-pariyojana-judgment-80755"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Changing course: Bhagirathi zone, 2026",
-   "t": "After the Dharali floods, five road stretches were cut from 12 metres to 11 or less, and the Netala bypass was put on hold.",
-   "s": [
-    [
-     "ThePrint, 16 Sept 2026",
-     "https://theprint.in/judiciary/after-floods-centre-reworks-char-dham-road-plan-narrows-5-stretches-and-puts-netala-bypass-on-hold/3043600/"
+     "Road Ministry on hill roads, June 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2272109&reg=48&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "report",
-   "h": "Resilience pays",
-   "t": "CDRI (2025): safe construction adds 5% to 15% to cost, and returns 7 to 12 times that amount.",
+   "k": "How it is being managed",
+   "h": "Real-time warning",
+   "t": "The Parwanoo-Solan highway in Himachal is getting a live alert system for slides and sinking.",
    "s": [
     [
-     "CDRI findings, Dec 2025",
-     "https://www.ft.lk/opinion/CDRI-says-resilient-infrastructure-could-halve-GDP-losses-after-disasters/14-785665"
+     "Road Ministry on hill roads, June 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2272109&reg=48&lang=1"
     ]
    ]
   },
   {
-   "k": "practice",
-   "h": "Plants that hold slopes",
-   "t": "Slopes treated with bio-engineering on two Himachal roads, with World Bank support, showed no damage after the 2025 monsoon.",
+   "k": "How it is being managed",
+   "h": "Map before road",
+   "t": "Landslide maps of the Geological Survey are now used when hill highways are planned.",
    "s": [
     [
-     "Newslaundry, 12 Oct 2026",
-     "https://www.newslaundry.com/2026/10/12/the-climate-trouble-on-indias-roads"
+     "Road Ministry on hill roads, June 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2272109&reg=48&lang=1"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Landslide risk project",
-   "t": "₹1,000 crore for 15 States. The Kolkata forecasting centre (2024) now covers 20 districts, and 4.3 lakh sq km has been mapped.",
+   "k": "way",
+   "h": "Assess the whole project",
+   "t": "Do not split a long road into parts below 100 km to avoid environmental study.",
    "s": [
     [
-     "ETV Bharat, 23 Nov 2026",
-     "https://www.etvbharat.com/en/state/world-landslide-forum-inaugurated-in-faridabad-union-minister-jitendra-singh-enn26112307494"
+     "Char Dham judgment, 2021",
+     "https://indiankanoon.org/doc/161682615/"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "No hazard study, no approval",
-   "t": "Make landslide and flood maps a compulsory step before a road, dam or tunnel is designed.",
+   "h": "Carrying capacity first",
+   "t": "Fix a limit on buildings, tunnels and visitors for each hill town before new permits.",
    "s": [
     [
-     "Newslaundry, 12 Oct 2026",
-     "https://www.newslaundry.com/2026/10/12/the-climate-trouble-on-indias-roads"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Fit the road to the slope",
-   "t": "Use tunnels, viaducts or a narrower road on weak slopes, not one uniform width.",
-   "s": [
-    [
-     "Newslaundry, 12 Oct 2026",
-     "https://www.newslaundry.com/2026/10/12/the-climate-trouble-on-indias-roads"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Pay for safety, not speed",
-   "t": "Release a contractor’s money only after slopes, drains and debris yards are finished.",
-   "s": [
-    [
-     "Newslaundry, 12 Oct 2026",
-     "https://www.newslaundry.com/2026/10/12/the-climate-trouble-on-indias-roads"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Settle the Western Ghats boundary",
-   "t": "Finish field surveys with gram sabhas by July 2027, when the expert panel’s term ends.",
-   "s": [
-    [
-     "Down To Earth, 2026",
-     "https://www.downtoearth.org.in/environment/western-ghats-esa-seventh-draft-faces-six-state-resistance-as-conservation-hangs-in-balance"
+     "Supreme Court order on Himachal, 28 July 2025",
+     "https://api.sci.gov.in/supremecourt/2025/37248/37248_2025_9_32_62686_Order_28-Jul-2025.pdf"
     ]
    ]
   }
  ],
  "cse-mains-2026-gs3-15": [
   {
-   "k": "data",
-   "h": "Basic facts",
-   "t": "Built by GalaxEye, a Bengaluru start-up. Launched on 3 May 2026 on a SpaceX Falcon 9 from California. Mass about 190 kg, in a sun-synchronous orbit about 500 km high.",
+   "k": "Salient features",
+   "h": "Who and when",
+   "t": "Built by GalaxEye, a Bengaluru startup. Launched on 3 May 2026 on a Falcon 9 from California.",
    "s": [
     [
-     "GalaxEye, mission page",
+     "GalaxEye mission page",
+     "https://galaxeye.space/mission-drishti-launch"
+    ],
+    [
+     "eoPortal on Drishti",
+     "https://www.eoportal.org/satellite-missions/galaxeye"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Salient features",
+   "h": "Size and orbit",
+   "t": "About 190 kg, in a sun-synchronous orbit at about 500 km. It returns to a place in about 4 days.",
+   "s": [
+    [
+     "GalaxEye mission page",
      "https://galaxeye.space/mission-drishti-launch"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Designed performance",
-   "t": "Resolution of 1.2 to 3.6 metres, and a return to the same place every 4 days.",
+   "k": "Salient features",
+   "h": "Part of a bigger plan",
+   "t": "The first of a planned group of 8 to 12 satellites.",
    "s": [
     [
-     "GalaxEye, mission page",
-     "https://galaxeye.space/mission-drishti-launch"
+     "eoPortal on Drishti",
+     "https://www.eoportal.org/satellite-missions/galaxeye"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Built privately",
-   "t": "It was described as the largest Earth observation satellite built by a private Indian company.",
+   "k": "Imaging techniques",
+   "h": "Radar (SAR)",
+   "t": "Sends its own X-band radio waves and reads the echo. So it sees at night and through cloud.",
    "s": [
     [
-     "Drishti IAS note",
-     "https://www.drishtiias.com/state-pcs-current-affairs/galaxeye-launched-mission-drishti"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Technique 1: optical imaging",
-   "t": "A multispectral camera records reflected sunlight in seven bands, including red edge, near infrared and coastal blue. Pictures are easy to read, but fail at night and under cloud.",
-   "s": [
-    [
-     "GalaxEye, mission page",
-     "https://galaxeye.space/mission-drishti-launch"
-    ],
-    [
-     "GalaxEye timeline",
-     "https://aitimeline.in/galaxeye-satellite-drishti-opto-sar-history-12008/"
+     "eoPortal on Drishti",
+     "https://www.eoportal.org/satellite-missions/galaxeye"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Technique 2: radar imaging (SAR)",
-   "t": "An X-band synthetic aperture radar sends its own microwaves and reads the echo. It works at night and through cloud and rain, but the image is hard to interpret.",
+   "k": "Imaging techniques",
+   "h": "Optical (multispectral)",
+   "t": "A camera with seven bands, including near infrared, red edge and coastal blue. It needs daylight and a clear sky.",
    "s": [
     [
-     "GalaxEye timeline",
-     "https://aitimeline.in/galaxeye-satellite-drishti-opto-sar-history-12008/"
+     "eoPortal on Drishti",
+     "https://www.eoportal.org/satellite-missions/galaxeye"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Technique 3: fusion on board",
-   "t": "“SyncFused” technology captures both in one pass and lines them up on the satellite, with an Nvidia processor. The fused image was designed for about 1.8 metres.",
+   "k": "Imaging techniques",
+   "h": "Fusion",
+   "t": "Both images of the same place are joined on board into one product of about 1.8 metres.",
    "s": [
     [
-     "Drishti IAS note",
-     "https://www.drishtiias.com/state-pcs-current-affairs/galaxeye-launched-mission-drishti"
-    ],
-    [
-     "GalaxEye timeline",
-     "https://aitimeline.in/galaxeye-satellite-drishti-opto-sar-history-12008/"
+     "eoPortal on Drishti",
+     "https://www.eoportal.org/satellite-missions/galaxeye"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Why the world’s first",
-   "t": "Others carry either optical or radar sensors, and join images taken at different times. Drishti was billed as the first to put both on one satellite with matched data (OptoSAR).",
+   "k": "Why “first of its kind”",
+   "h": "OptoSAR",
+   "t": "Earlier, radar and optical images came from different satellites at different times. Here both come from one platform.",
    "s": [
     [
-     "GalaxEye, mission page",
+     "GalaxEye mission page",
      "https://galaxeye.space/mission-drishti-launch"
-    ],
-    [
-     "Drishti IAS note",
-     "https://www.drishtiias.com/state-pcs-current-affairs/galaxeye-launched-mission-drishti"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "India’s earlier path",
-   "t": "ISRO’s radar satellite EOS-04 (RISAT-1A, 2022) gives all-weather images, but it carries radar only.",
+   "k": "Why “first of its kind”",
+   "h": "Write it with care",
+   "t": "“World’s first” is the company’s own claim.",
    "s": [
     [
-     "RISAT series, overview",
-     "https://en.wikipedia.org/wiki/RISAT"
+     "GalaxEye mission page",
+     "https://galaxeye.space/mission-drishti-launch"
     ]
    ]
   },
   {
-   "k": "case",
-   "h": "Tested step by step",
-   "t": "A rail-mounted radar (2022), Army trials (2024), and a payload on ISRO’s PSLV-C60 POEM-4 platform in December 2024.",
+   "k": "Where it will help India",
+   "h": "Floods and cyclones",
+   "t": "Radar maps water under cloud, and the optical image shows houses and crops (our example).",
    "s": [
     [
-     "GalaxEye timeline",
-     "https://aitimeline.in/galaxeye-satellite-drishti-opto-sar-history-12008/"
+     "eoPortal on Drishti",
+     "https://www.eoportal.org/satellite-missions/galaxeye"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Uses",
-   "t": "Border watch in all weather, flood mapping under cloud, crop checks in the monsoon, and tracking of construction.",
+   "k": "Where it will help India",
+   "h": "Borders and farms",
+   "t": "Day and night watch, and crop health from the red edge band (our example).",
    "s": [
     [
-     "Drishti IAS note",
-     "https://www.drishtiias.com/state-pcs-current-affairs/galaxeye-launched-mission-drishti"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "What happened next",
-   "t": "GalaxEye said on 7 July 2026 that contact was lost, after a solar storm. Recovery is unlikely, and no images were released. So the design figures were never proved in orbit.",
-   "s": [
-    [
-     "GalaxEye statement, July 2026",
-     "https://www.inkl.com/news/contact-with-mission-drishti-optosar-satellite-lost-recovery-likelihood-low-galaxeye"
-    ],
-    [
-     "GalaxEye timeline",
-     "https://aitimeline.in/galaxeye-satellite-drishti-opto-sar-history-12008/"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "The effort goes on",
-   "t": "Two new OptoSAR satellites are planned within 24 months. The Technology Development Board has committed ₹63.84 crore.",
-   "s": [
-    [
-     "GalaxEye statement, July 2026",
-     "https://www.inkl.com/news/contact-with-mission-drishti-optosar-satellite-lost-recovery-likelihood-low-galaxeye"
-    ],
-    [
-     "GalaxEye timeline",
-     "https://aitimeline.in/galaxeye-satellite-drishti-opto-sar-history-12008/"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "Private space policy",
-   "t": "IN-SPACe, set up in 2020, had given 105 authorisations to private entities by 14 July 2026.",
-   "s": [
-    [
-     "GalaxEye timeline",
-     "https://aitimeline.in/galaxeye-satellite-drishti-opto-sar-history-12008/"
+     "eoPortal on Drishti",
+     "https://www.eoportal.org/satellite-missions/galaxeye"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Harden for solar storms",
-   "t": "Require radiation tests for critical parts, with space-weather alerts shared with start-ups.",
+   "h": "Government as first buyer",
+   "t": "Let disaster and farm departments buy such images on a yearly contract (our suggestion).",
    "s": [
     [
-     "GalaxEye statement, July 2026",
-     "https://www.inkl.com/news/contact-with-mission-drishti-optosar-satellite-lost-recovery-likelihood-low-galaxeye"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Fly more than one",
-   "t": "Fund a small group of satellites, so that one failure does not end the service.",
-   "s": [
-    [
-     "GalaxEye timeline",
-     "https://aitimeline.in/galaxeye-satellite-drishti-opto-sar-history-12008/"
+     "eoPortal on Drishti",
+     "https://www.eoportal.org/satellite-missions/galaxeye"
     ]
    ]
   }
  ],
  "cse-mains-2026-gs3-08": [
   {
-   "k": "report",
-   "h": "Aim in one line",
-   "t": "Adopted at COP15 in December 2022: halt and reverse biodiversity loss by 2030, and live in harmony with nature by 2050. It has 4 goals for 2050 and 23 targets for 2030.",
+   "k": "Aim and goals",
+   "h": "Aim",
+   "t": "Halt and reverse biodiversity loss by 2030, and live “in harmony with nature” by 2050.",
    "s": [
     [
-     "India’s 7th National Report, summary",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-submits-7th-national-report-to-the-cbd"
+     "Environment Ministry on the updated plan, 2024",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2070401"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "The best-known target: 30x30",
-   "t": "Protect at least 30% of land and sea by 2030. The world is at about 16%.",
+   "k": "Aim and goals",
+   "h": "Four goals",
+   "t": "Healthy ecosystems, sustainable use, fair sharing of benefits, and enough means. There are 23 targets (standard text).",
    "s": [
     [
-     "India’s 7th National Report, summary",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-submits-7th-national-report-to-the-cbd"
-    ]
-   ]
-  },
-  {
-   "k": "report",
-   "h": "India’s commitment",
-   "t": "The National Biodiversity Strategy and Action Plan 2024-2030 sets 23 national targets, tracked through 142 indicators.",
-   "s": [
-    [
-     "IMPRI on COP17, Yerevan",
-     "https://www.impriindia.com/insights/policy-update/un-convention-biological-diversity/"
-    ],
-    [
-     "Down To Earth, 5 March 2026",
-     "https://www.downtoearth.org.in/wildlife-biodiversity/india-submits-7th-biodiversity-report-but-will-it-meet-its-2030-targets"
+     "Environment Ministry on the updated plan, 2024",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2070401"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Honest report card",
-   "t": "India’s 7th National Report (2026) shows only 2 of the 23 targets clearly on track: planning that includes biodiversity, and restoration of ecosystems.",
+   "k": "India’s commitments",
+   "h": "Updated national plan",
+   "t": "23 national targets, released at COP16 in Cali, Colombia, on 30 October 2024.",
    "s": [
     [
-     "Down To Earth, 5 March 2026",
-     "https://www.downtoearth.org.in/wildlife-biodiversity/india-submits-7th-biodiversity-report-but-will-it-meet-its-2030-targets"
+     "Environment Ministry on the updated plan, 2024",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2070401"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Restoration",
-   "t": "24.1 million hectares are restored or being restored, against a Bonn Challenge pledge of 26 million by 2030.",
+   "k": "India’s commitments",
+   "h": "Way of tracking",
+   "t": "142 indicators and 33 central ministries and departments fed the Seventh National Report (2026).",
    "s": [
     [
-     "Down To Earth, 5 March 2026",
-     "https://www.downtoearth.org.in/wildlife-biodiversity/india-submits-7th-biodiversity-report-but-will-it-meet-its-2030-targets"
+     "India’s Seventh National Report, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2240576&reg=1&lang=1"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Protected areas",
-   "t": "Over 1,134 protected areas cover 1,87,592 sq km, a little over 5% of the country. This is far from 30%.",
+   "k": "Initiatives with examples",
+   "h": "Species",
+   "t": "3,682 tigers, over 70% of the world’s total. The first count of snow leopards found about 718.",
    "s": [
     [
-     "PIB, India’s Biodiversity, June 2026",
-     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc202665885001.pdf"
-    ],
-    [
-     "Down To Earth, 5 March 2026",
-     "https://www.downtoearth.org.in/wildlife-biodiversity/india-submits-7th-biodiversity-report-but-will-it-meet-its-2030-targets"
+     "India’s Seventh National Report, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2240576&reg=1&lang=1"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "case",
-   "h": "Species recovery",
-   "t": "Tigers rose from 2,226 in 2014 to 3,682 in the latest estimate. Snow leopards were counted across the country for the first time.",
+   "k": "Initiatives with examples",
+   "h": "Fair sharing",
+   "t": "Nearly ₹145 crore had been released by May 2026, reaching about 11,000 local committees.",
    "s": [
     [
-     "PIB, India’s Biodiversity, June 2026",
-     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc202665885001.pdf"
-    ],
-    [
-     "Down To Earth, 5 March 2026",
-     "https://www.downtoearth.org.in/wildlife-biodiversity/india-submits-7th-biodiversity-report-but-will-it-meet-its-2030-targets"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Fair sharing of benefits",
-   "t": "Nearly ₹145 crore had been released by May 2026 for the use of biological resources, reaching around 11,000 local committees. This meets the goal on fair sharing.",
-   "s": [
-    [
-     "PIB, India’s Biodiversity, June 2026",
+     "PIB note on biodiversity, June 2026",
      "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc202665885001.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Local bodies",
+   "k": "Initiatives with examples",
+   "h": "Local committees",
    "t": "2,76,653 Biodiversity Management Committees and 2,72,648 People’s Biodiversity Registers.",
    "s": [
     [
-     "PIB, India’s Biodiversity, June 2026",
+     "PIB note on biodiversity, June 2026",
      "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc202665885001.pdf"
     ]
    ]
   },
   {
-   "k": "report",
-   "h": "COP17, Yerevan, October 2026",
-   "t": "The first global review of the framework ended with the “Yerevan Pathway”. India released its guidelines for conserving areas outside parks (OECMs).",
+   "k": "Honest gaps",
+   "h": "Far from 30%",
+   "t": "1,134 protected areas cover 1,87,592 sq km, a little over 5% of the country.",
    "s": [
     [
-     "IMPRI on COP17, Yerevan",
-     "https://www.impriindia.com/insights/policy-update/un-convention-biological-diversity/"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "The gap",
-   "t": "About 29.77% of India’s land, 97 million hectares, is degraded. There is little data on pesticides, invasive species and lesser-known species.",
-   "s": [
-    [
-     "Down To Earth, 5 March 2026",
-     "https://www.downtoearth.org.in/wildlife-biodiversity/india-submits-7th-biodiversity-report-but-will-it-meet-its-2030-targets"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Count areas outside parks",
-   "t": "Use the new OECM guidelines to recognise sacred groves and community forests, with local consent.",
-   "s": [
-    [
-     "IMPRI on COP17, Yerevan",
-     "https://www.impriindia.com/insights/policy-update/un-convention-biological-diversity/"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "One method for degraded land",
-   "t": "Fix a single way to measure it, so that progress on restoration can be trusted.",
-   "s": [
-    [
-     "Down To Earth, 5 March 2026",
-     "https://www.downtoearth.org.in/wildlife-biodiversity/india-submits-7th-biodiversity-report-but-will-it-meet-its-2030-targets"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Money to village committees",
-   "t": "Send benefit-sharing funds directly, and publish what each committee receives.",
-   "s": [
-    [
-     "PIB, India’s Biodiversity, June 2026",
+     "PIB note on biodiversity, June 2026",
      "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc202665885001.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Honest gaps",
+   "h": "Two views of progress",
+   "t": "The government says all 23 targets are on track. Down To Earth finds only two clearly on track.",
+   "s": [
+    [
+     "India’s Seventh National Report, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2240576&reg=1&lang=1"
+    ],
+    [
+     "Down To Earth on the Seventh Report",
+     "https://www.downtoearth.org.in/wildlife-biodiversity/india-submits-7th-biodiversity-report-but-will-it-meet-its-2030-targets"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Count community land",
+   "t": "Recognise sacred groves and community forests as conserved areas, with local consent (our suggestion).",
+   "s": [
+    [
+     "PIB note on biodiversity, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc202665885001.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Publish yearly scores",
+   "t": "Show each of the 142 indicators every year and State by State (our suggestion).",
+   "s": [
+    [
+     "India’s Seventh National Report, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2240576&reg=1&lang=1"
     ]
    ]
   }
  ],
  "cse-mains-2026-gs3-09": [
   {
-   "k": "case",
-   "h": "Mob violence",
-   "t": "In 2018, child-kidnapping rumours on WhatsApp led to lynchings. WhatsApp then limited forwarding to five chats.",
+   "k": "Threat to security and public order",
+   "h": "War-time lies",
+   "t": "During Operation Sindoor, over 1,400 web links were blocked for false or hostile content.",
    "s": [
     [
-     "Legacy IAS, media and security",
-     "https://www.legacyias.com/role-of-media-social-networking-sites/"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Communal violence: Muzaffarnagar, 2013",
-   "t": "Doctored videos helped to spread the riots, which left over 60 dead and more than 40,000 displaced.",
-   "s": [
-    [
-     "Legacy IAS, media and security",
-     "https://www.legacyias.com/role-of-media-social-networking-sites/"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "War-time falsehoods: Operation Sindoor",
-   "t": "Over 1,400 URLs were blocked during the operation. False news in a conflict can cause panic and help the enemy.",
-   "s": [
-    [
-     "PIB, 1 April 2026",
+     "Government on fact checks, 2026",
      "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2247720&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Threat to security and public order",
    "h": "Scale",
-   "t": "The PIB Fact Check Unit had published 2,913 fact-checks by April 2026.",
+   "t": "The PIB Fact Check Unit had published 2,913 checks by April 2026.",
    "s": [
     [
-     "PIB, 1 April 2026",
+     "Government on fact checks, 2026",
      "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2247720&reg=3&lang=1"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "IT Rules, 2021: the base",
-   "t": "A Code of Ethics for digital news and a three-level system for complaints.",
-   "s": [
-    [
-     "PIB, 1 April 2026",
-     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2247720&reg=3&lang=1"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Amendment of April 2023",
-   "t": "It created a government fact-check unit to flag “fake” news about the Union government.",
-   "s": [
-    [
-     "Kunal Kamra v. Union of India",
-     "https://en.wikipedia.org/wiki/Kunal_Kamra_v._Union_of_India"
-    ]
-   ]
-  },
-  {
-   "k": "judgement",
-   "h": "Kunal Kamra v. Union of India, 26 September 2024",
-   "t": "The Bombay High Court struck down the fact-check unit. It found the rule vague and against Articles 14, 19(1)(a) and 19(1)(g). The government’s appeal went to the Supreme Court.",
-   "s": [
-    [
-     "Kunal Kamra v. Union of India",
-     "https://en.wikipedia.org/wiki/Kunal_Kamra_v._Union_of_India"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Amendment of February 2026: deepfakes",
-   "t": "It defines “synthetically generated information”. Such content needs a clear label and permanent metadata that cannot be removed.",
+   "k": "Threat to security and public order",
+   "h": "Deepfakes",
+   "t": "A fake video of a leader or a riot spreads faster than any denial. The police then face a crowd, not a post (our point).",
    "s": [
     [
-     "Hogan Lovells, 13 Feb 2026",
-     "https://www.hlc.com/en/publications/india-introduces-mandatory-labelling-for-ai-and-3hour-takedown-for-illegal-content"
+     "MeitY on deepfake rules, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295500&reg=1&lang=1"
+    ]
+   ]
+  },
+  {
+   "k": "The base: 2021 Rules",
+   "h": "What they set up",
+   "t": "A Code of Ethics for digital news and a three-level complaint system.",
+   "s": [
+    [
+     "Government on fact checks, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2247720&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Faster action",
-   "t": "Platforms must act on a court or government order in 3 hours, instead of 36. Intimate images shared without consent must go in 2 hours, instead of 24.",
+   "k": "October 2025 amendment",
+   "h": "Who can order removal",
+   "t": "Only a Joint Secretary or higher, or a specially authorised DIG in the police.",
    "s": [
     [
-     "Hogan Lovells, 13 Feb 2026",
-     "https://www.hlc.com/en/publications/india-introduces-mandatory-labelling-for-ai-and-3hour-takedown-for-illegal-content"
-    ],
-    [
-     "iPleaders on IT Rules 2026",
-     "https://blog.ipleaders.in/it-rules-2026/"
+     "MeitY on the October 2025 amendment",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2181719&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Extra duty for large platforms",
-   "t": "Those with over 50 lakh Indian users must ask users to declare AI content, and must check those declarations.",
+   "k": "October 2025 amendment",
+   "h": "Reasons are a must",
+   "t": "The order must give the law, the unlawful act and the exact link. A Secretary reviews all orders each month.",
    "s": [
     [
-     "Hogan Lovells, 13 Feb 2026",
-     "https://www.hlc.com/en/publications/india-introduces-mandatory-labelling-for-ai-and-3hour-takedown-for-illegal-content"
+     "MeitY on the October 2025 amendment",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2181719&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "committee",
-   "h": "Standing Committee on Communications and IT, March 2026",
-   "t": "Give the PIB unit more staff in regional languages, use AI to track trends, and publish a report every quarter.",
+   "k": "February 2026 amendment",
+   "h": "Label for AI content",
+   "t": "Platforms must put a clear label and traceable metadata on AI-made content.",
    "s": [
     [
-     "ThePrint, 17 March 2026",
-     "https://theprint.in/india/nishikant-led-house-panel-flags-regulatory-gaps-in-online-media-ott-calls-for-more-pib-fact-checks/2881542/"
+     "MeitY on deepfake rules, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295500&reg=1&lang=1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "February 2026 amendment",
+   "h": "Faster removal",
+   "t": "3 hours after an order, instead of 36. Sensitive complaints: 2 hours, instead of 24.",
+   "s": [
+    [
+     "MeitY on deepfake rules, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295500&reg=1&lang=1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Concern",
+   "h": "Speed against fairness",
+   "t": "Three hours leaves little time to test an order. Platforms may remove lawful speech to be safe (our reading).",
+   "s": [
+    [
+     "MeitY on deepfake rules, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295500&reg=1&lang=1"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Independent fact-checking",
-   "t": "Let an independent body flag falsehoods, so that the State does not judge news about itself.",
+   "h": "Publish removal orders",
+   "t": "Release the monthly review in a short form, with the number of orders and reasons (our suggestion).",
    "s": [
     [
-     "Kunal Kamra v. Union of India",
-     "https://en.wikipedia.org/wiki/Kunal_Kamra_v._Union_of_India"
+     "MeitY on the October 2025 amendment",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2181719&reg=48&lang=2"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Quarterly transparency report",
-   "t": "Publish what was taken down, on whose order and why.",
+   "h": "Fact checks in local languages",
+   "t": "Give the PIB unit regional teams, since rumours spread in the local language.",
    "s": [
     [
-     "ThePrint, 17 March 2026",
-     "https://theprint.in/india/nishikant-led-house-panel-flags-regulatory-gaps-in-online-media-ott-calls-for-more-pib-fact-checks/2881542/"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Counter rumours in local languages",
-   "t": "Put regional-language fact-check teams in districts with a history of violence.",
-   "s": [
-    [
-     "ThePrint, 17 March 2026",
-     "https://theprint.in/india/nishikant-led-house-panel-flags-regulatory-gaps-in-online-media-ott-calls-for-more-pib-fact-checks/2881542/"
+     "Government on fact checks, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2247720&reg=3&lang=1"
     ]
    ]
   }
  ],
  "cse-mains-2026-gs3-10": [
   {
-   "k": "scheme",
-   "h": "BADP: what it is",
-   "t": "Started in 1986-87 on the western border and later extended to all land borders. It serves habitations within 0 to 10 km of the border, in 16 States and 2 Union Territories.",
+   "k": "Border Area Development Programme",
+   "h": "What it is",
+   "t": "Begun in 1986-87 for people living close to the border (standard text). In all, 38,715 projects were approved.",
    "s": [
     [
-     "BADP and Vibrant Villages compared",
-     "https://superkalam.com/current-affairs/articles/vibrant-villages-programme-vs-badp-india-s-border-strategy-shift"
-    ],
-    [
-     "Vajiram and Ravi, model answer",
-     "https://vajiramandravi.com/upsc-exam/ladakh-is-strategically-located-between-china-and-pakistan-as-a-measure-to-win-the-hearts-and-minds-of-locals-discuss-the-border-area-development-programme-badp/"
+     "Home Ministry on border areas, March 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2238246&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "BADP: reach",
-   "t": "39,248 projects were approved, including 3,273 for livelihoods.",
+   "k": "Border Area Development Programme",
+   "h": "What follows it: Vibrant Villages",
+   "t": "₹95.76 crore for 88 works in Ladakh, and 2,221 local activities by January 2026.",
    "s": [
     [
-     "Vajiram and Ravi, model answer",
-     "https://vajiramandravi.com/upsc-exam/ladakh-is-strategically-located-between-china-and-pakistan-as-a-measure-to-win-the-hearts-and-minds-of-locals-discuss-the-border-area-development-programme-badp/"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "BADP is closing",
-   "t": "Its funds fell over the last decade, and it now pays only for old commitments.",
-   "s": [
-    [
-     "ORF, June 2026",
-     "https://www.orfonline.org/research/the-impact-of-india-china-border-conflicts-on-the-changpa-community-of-ladakh"
-    ],
-    [
-     "BADP and Vibrant Villages compared",
-     "https://superkalam.com/current-affairs/articles/vibrant-villages-programme-vs-badp-india-s-border-strategy-shift"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "What replaces it: Vibrant Villages",
-   "t": "₹4,800 crore for 662 northern border villages, of which 35 are in Ladakh. The aim is to stop people from leaving the border.",
-   "s": [
-    [
-     "ORF, June 2026",
-     "https://www.orfonline.org/research/the-impact-of-india-china-border-conflicts-on-the-changpa-community-of-ladakh"
-    ],
-    [
-     "BADP and Vibrant Villages compared",
-     "https://superkalam.com/current-affairs/articles/vibrant-villages-programme-vs-badp-india-s-border-strategy-shift"
+     "Home Ministry on Vibrant Villages, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2222585&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Army: Operation Sadbhavana",
-   "t": "Seven Army Goodwill Schools in Ladakh teach over 2,200 students. There are also medical and veterinary camps, small bridges, water systems and solar lights.",
+   "k": "Civic action by the Army",
+   "h": "Schools",
+   "t": "Seven Army Goodwill Schools in Ladakh, with over 2,200 students (2023).",
    "s": [
     [
-     "Vajiram and Ravi, model answer",
-     "https://vajiramandravi.com/upsc-exam/ladakh-is-strategically-located-between-china-and-pakistan-as-a-measure-to-win-the-hearts-and-minds-of-locals-discuss-the-border-area-development-programme-badp/"
+     "Defence Ministry on Sadbhavana in Ladakh",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1895974&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Army: sports and skills in Leh",
-   "t": "The Centre of Excellence in Leh trains local youth in sport.",
+   "k": "Civic action by the Army",
+   "h": "Women",
+   "t": "Training in Pashmina weaving and yak cheese, and “Kargil Ignited Minds” only for girls.",
    "s": [
     [
-     "Daily Excelsior on Operation Sadbhavana",
-     "https://www.dailyexcelsior.com/how-operation-sadbhavana-is-transforming-lives-in-jk-and-ladakh/"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "What development alone has not solved: the Changpa",
-   "t": "Herders near the Line of Actual Control lost winter grazing after 2020. The headman of Phobrang reports about 41 km of Kugrang Valley lost to buffer zones.",
-   "s": [
-    [
-     "ORF, June 2026",
-     "https://www.orfonline.org/research/the-impact-of-india-china-border-conflicts-on-the-changpa-community-of-ladakh"
-    ]
-   ]
-  },
-  {
-   "k": "committee",
-   "h": "Sixth Schedule: official support",
-   "t": "In September 2019, the National Commission for Scheduled Tribes recommended it for Ladakh. Its population is over 97% tribal, counting groups that seek the status.",
-   "s": [
-    [
-     "The Hindu, summarised by NEXT IAS, Sept 2026",
-     "https://www.nextias.com/ca/current-affairs/10-09-2026/article-371k-ladakh"
-    ],
-    [
-     "Vajiram and Ravi, model answer",
-     "https://vajiramandravi.com/upsc-exam/ladakh-is-strategically-located-between-china-and-pakistan-as-a-measure-to-win-the-hearts-and-minds-of-locals-discuss-the-border-area-development-programme-badp/"
+     "Defence Ministry on Sadbhavana in Ladakh",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1895974&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "What the Sixth Schedule would give",
-   "t": "District councils with powers over land, forests and local courts. It now covers only Assam, Meghalaya, Mizoram and Tripura.",
+   "k": "Civic action by the Army",
+   "h": "Coaching",
+   "t": "Ladakh Ignited Minds: a 12-month residential course for medical and engineering entrance tests.",
    "s": [
     [
-     "The Hindu, summarised by NEXT IAS, Sept 2026",
-     "https://www.nextias.com/ca/current-affairs/10-09-2026/article-371k-ladakh"
+     "Defence Ministry on Ladakh Ignited Minds",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1714097&reg=3&lang=2"
     ]
    ]
   },
   {
-   "k": "case",
-   "h": "Leh, 24 September 2025",
-   "t": "A protest for these demands turned violent, and at least four people died. Sonam Wangchuk was held under the National Security Act until March 2026.",
+   "k": "Civic action by the Army",
+   "h": "Money",
+   "t": "Operation Sadbhavana has ₹150 crore a year for all border areas.",
    "s": [
     [
-     "Ladakh protests, overview",
-     "https://en.wikipedia.org/wiki/Ladakh_protests"
+     "Defence Ministry year-end review 2025",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2210154&reg=3&lang=2"
     ]
    ]
   },
   {
-   "k": "scheme",
-   "h": "Steps already taken, June 2025",
-   "t": "85% of jobs reserved for locals, a 15-year rule for domicile, and one-third of hill council seats for women.",
+   "k": "Sixth Schedule demand",
+   "h": "Why people ask",
+   "t": "They fear losing control over land, jobs and culture since 2019. A hunger strike took place in September 2025.",
    "s": [
     [
-     "Ladakh protests, overview",
-     "https://en.wikipedia.org/wiki/Ladakh_protests"
+     "Home Ministry on Ladakh, September 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2170941&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "The middle path: Article 371(K)",
-   "t": "In 2026 the Home Ministry proposed an elected body for Ladakh with powers over land, culture and environment. Local groups call it incomplete, as no full draft was given.",
+   "k": "Sixth Schedule demand",
+   "h": "What has been given",
+   "t": "84% reservation, one-third seats for women in the hill councils, and official status for Bhoti and Purgi.",
    "s": [
     [
-     "The Hindu, summarised by NEXT IAS, Sept 2026",
-     "https://www.nextias.com/ca/current-affairs/10-09-2026/article-371k-ladakh"
-    ],
-    [
-     "The Tribune, 23 May 2026",
-     "https://www.tribuneindia.com/news/top-headlines/breakthrough-in-talks-as-centre-ladakh-groups-agree-on-safeguards-framework/"
+     "Ladakh administration, October 2026",
+     "https://ladakh.gov.in/chief-secretary-ashish-kundra-highlights-infrastructure-achievements-and-progress-on-constitutional-safeguards-for-ladakh/"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "way",
-   "h": "Publish the 371(K) draft",
-   "t": "Give clear powers on land, money and staff, and set a date for the first election.",
+   "k": "Sixth Schedule demand",
+   "h": "What is now offered",
+   "t": "In October 2026: a directly elected body for all Ladakh, by constitutional amendment and an Article 240 regulation.",
    "s": [
     [
-     "The Hindu, summarised by NEXT IAS, Sept 2026",
-     "https://www.nextias.com/ca/current-affairs/10-09-2026/article-371k-ladakh"
+     "Ladakh administration, October 2026",
+     "https://ladakh.gov.in/chief-secretary-ashish-kundra-highlights-infrastructure-achievements-and-progress-on-constitutional-safeguards-for-ladakh/"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "way",
-   "h": "Give herders a voice",
-   "t": "Bring the goba (headman) and hill councils into border decisions, with monitored grazing in place of full bans.",
+   "k": "Sixth Schedule demand",
+   "h": "What is not settled",
+   "t": "Its name, powers, and link with the hill councils. The paper is only for discussion.",
    "s": [
     [
-     "ORF, June 2026",
+     "Ladakh administration, October 2026",
+     "https://ladakh.gov.in/chief-secretary-ashish-kundra-highlights-infrastructure-achievements-and-progress-on-constitutional-safeguards-for-ladakh/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "What money alone cannot do",
+   "h": "Changpa herders",
+   "t": "They lost winter grazing land near the Line of Actual Control after 2020.",
+   "s": [
+    [
+     "ORF on the Changpa",
      "https://www.orfonline.org/research/the-impact-of-india-china-border-conflicts-on-the-changpa-community-of-ladakh"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Measure Vibrant Villages",
-   "t": "Publish how many families stay or return in each of the 35 villages.",
+   "h": "A date for the elected body",
+   "t": "Agree on land and job powers first, then hold elections by a fixed date (our suggestion).",
    "s": [
     [
-     "ORF, June 2026",
+     "Ladakh administration, October 2026",
+     "https://ladakh.gov.in/chief-secretary-ashish-kundra-highlights-infrastructure-achievements-and-progress-on-constitutional-safeguards-for-ladakh/"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Grazing in the border plan",
+   "t": "Compensate herders, and restore grazing routes wherever it is safe (our suggestion).",
+   "s": [
+    [
+     "ORF on the Changpa",
      "https://www.orfonline.org/research/the-impact-of-india-china-border-conflicts-on-the-changpa-community-of-ladakh"
     ]
    ]
@@ -5060,470 +4624,371 @@
  ],
  "cse-mains-2026-gs3-11": [
   {
-   "k": "data",
-   "h": "Import dependence",
-   "t": "India imported 88.5% of its crude oil in 2025-26, a record. It also imports about 51% of its gas and 60% of its LPG.",
+   "k": "Key challenges in figures",
+   "h": "Oil imports",
+   "t": "India imports about 85% of its crude oil.",
    "s": [
     [
-     "Arthvimarsh, energy analysis",
-     "https://www.arthvimarsh.com/post/pumping-dry-or-powering-up-india-s-energy-security-a-decade-by-decade-reckoning"
-    ],
-    [
-     "IMPRI on the Hormuz crisis",
-     "https://www.impriindia.com/insights/policy-update/india-strait-of-hormuz-crisis/"
+     "PRS on the petroleum budget, 2026-27",
+     "https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-PNG.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Hormuz crisis, 2026",
-   "t": "As much as 90% of India’s LPG imports passed through this one strait. Supply was cut, and gas for industry had to be capped.",
+   "k": "Key challenges in figures",
+   "h": "One narrow strait",
+   "t": "In March 2026 the Strait of Hormuz was closed. About 45% of India’s crude and 60% of its LPG had come by the Gulf.",
    "s": [
     [
-     "India Narrative on Hormuz",
-     "https://www.indianarrative.com/opinion/the-strait-that-didnt-break-india-how-a-decade-of-preparation-defied-the-hormuz-crisis/"
-    ],
-    [
-     "IMPRI on the Hormuz crisis",
-     "https://www.impriindia.com/insights/policy-update/india-strait-of-hormuz-crisis/"
+     "Petroleum Minister in Parliament, March 2026",
+     "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2239021&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Effect on farming",
-   "t": "Urea output fell by about 30% in March 2026 because of the gas shortage. Energy security is also food security.",
-   "s": [
-    [
-     "IMPRI on the Hormuz crisis",
-     "https://www.impriindia.com/insights/policy-update/india-strait-of-hormuz-crisis/"
-    ]
-   ]
-  },
-  {
-   "k": "data",
+   "k": "Key challenges in figures",
    "h": "Small reserves",
-   "t": "Strategic reserves hold 5.33 million tonnes, about 9.5 days of use. With company stocks it is 74 days. The IEA standard is 90 days.",
+   "t": "Strategic reserves cover about 9.5 days. With company stocks it is 74 days.",
    "s": [
     [
-     "Arthvimarsh, energy analysis",
-     "https://www.arthvimarsh.com/post/pumping-dry-or-powering-up-india-s-energy-security-a-decade-by-decade-reckoning"
+     "PRS on the petroleum budget, 2026-27",
+     "https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-PNG.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Coal still leads on demand",
-   "t": "56.6 GW of thermal capacity is under construction, and peak demand reached about 271 GW in 2026-27.",
+   "k": "Key challenges in figures",
+   "h": "Coal is still the base",
+   "t": "56.6 GW of new thermal capacity is being built. Peak demand reached about 271 GW.",
    "s": [
     [
-     "PIB, energy security, Dec 2026",
+     "PIB note on energy, December 2026",
      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356340&reg=48&lang=2"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "What worked: more suppliers",
-   "t": "India now buys crude from over 40 countries, up from 27. Oil from outside Hormuz rose from 55% to 70%.",
-   "s": [
-    [
-     "India Narrative on Hormuz",
-     "https://www.indianarrative.com/opinion/the-strait-that-didnt-break-india-how-a-decade-of-preparation-defied-the-hormuz-crisis/"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "What worked: clean power",
-   "t": "Non-fossil capacity reached 318.48 GW, or 55.9%, in November 2026. The 50% mark was crossed in 2025, five years early.",
-   "s": [
-    [
-     "PIB, energy security, Dec 2026",
-     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356340&reg=48&lang=2"
-    ],
-    [
-     "Renewable energy in 2026, round-up",
-     "https://organiser.org/2026/12/30/435316/bharat/bharat-crosses-300-gw-non-fossil-energy-capacity-milestone-in-2026-renewable-power-capacity-reaches-309-70-gw/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "New weak point: storage",
-   "t": "India needs about 411 GWh of storage by 2031-32. Only 1 GWh of batteries has been commissioned under the support schemes.",
+   "k": "What worked in the 2026 crisis",
+   "h": "More sellers",
+   "t": "India buys crude from 40 countries, up from 27 in 2006-07. Supply from outside Hormuz went from 55% to 70%.",
    "s": [
     [
-     "PIB, energy security, Dec 2026",
+     "Petroleum Minister in Parliament, March 2026",
+     "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2239021&reg=3&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "What worked in the 2026 crisis",
+   "h": "Who gets gas first",
+   "t": "Homes and vehicles got 100%, industry up to 80% and fertiliser plants up to 70%.",
+   "s": [
+    [
+     "Petroleum Minister in Parliament, March 2026",
+     "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2239021&reg=3&lang=2"
+    ]
+   ]
+  },
+  {
+   "k": "Growth with sustainability",
+   "h": "Clean capacity",
+   "t": "318.48 GW, or 55.9% of capacity, came from non-fossil sources in November 2026.",
+   "s": [
+    [
+     "PIB note on energy, December 2026",
      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356340&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "New weak point: critical minerals",
-   "t": "China supplied 85% to 90% of India’s imports of permanent magnets, which are needed for EVs and wind turbines.",
+   "k": "Growth with sustainability",
+   "h": "Ethanol",
+   "t": "Blending rose from 38 crore litres (2013-14) to over 1,100 crore litres, reaching the 20% target.",
    "s": [
     [
-     "Drishti IAS on deep tech",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-deep-tech-ecosystem"
+     "Petroleum Ministry year-end review 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2355441&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "scheme",
-   "h": "At home and on farms",
-   "t": "PM Surya Ghar has reached about 72 lakh households. PM-KUSUM solar pumps save about 826 million litres of diesel.",
+   "k": "Growth with sustainability",
+   "h": "New weak point: wires",
+   "t": "India needs 335 GW of inter-State lines for clean power by 2030. Only 58.4 GW is complete.",
    "s": [
     [
-     "Renewable energy in 2026, round-up",
-     "https://organiser.org/2026/12/30/435316/bharat/bharat-crosses-300-gw-non-fossil-energy-capacity-milestone-in-2026-renewable-power-capacity-reaches-309-70-gw/"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "Domestic gas",
-   "t": "GOBARdhan has ₹23,731 crore for biogas over ten years, and coal gasification has ₹37,500 crore.",
-   "s": [
-    [
-     "PIB, energy security, Dec 2026",
+     "PIB note on energy, December 2026",
      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356340&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "practice",
-   "h": "Japan and South Korea",
-   "t": "They hold 180 to 254 days of oil stocks, though both import nearly all of their oil.",
+   "k": "way",
+   "h": "Fill the reserves",
+   "t": "Spending on reserves was cut from ₹5,876 crore to ₹870 crore in 2025-26. Restore it.",
    "s": [
     [
-     "IMPRI on the Hormuz crisis",
-     "https://www.impriindia.com/insights/policy-update/india-strait-of-hormuz-crisis/"
+     "PRS on the petroleum budget, 2026-27",
+     "https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-PNG.pdf"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "30 to 45 days of reserves first",
-   "t": "Fill new storage caverns when prices are low, then move towards 90 days.",
+   "h": "Lines before panels",
+   "t": "Approve solar parks only along with their transmission lines and storage (our suggestion).",
    "s": [
     [
-     "Arthvimarsh, energy analysis",
-     "https://www.arthvimarsh.com/post/pumping-dry-or-powering-up-india-s-energy-security-a-decade-by-decade-reckoning"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "LPG from outside the Gulf",
-   "t": "Sign long-term contracts with other suppliers, and move cities to piped gas.",
-   "s": [
-    [
-     "Arthvimarsh, energy analysis",
-     "https://www.arthvimarsh.com/post/pumping-dry-or-powering-up-india-s-energy-security-a-decade-by-decade-reckoning"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Storage with every solar tender",
-   "t": "Join batteries or pumped hydro to new solar plants, so that evening demand needs less coal.",
-   "s": [
-    [
-     "PIB, energy security, Dec 2026",
+     "PIB note on energy, December 2026",
      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356340&reg=48&lang=2"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Shift transport away from oil",
-   "t": "Push EVs and biofuels first in buses and trucks.",
+   "h": "Electric cooking",
+   "t": "Move city kitchens from imported LPG to piped gas and induction (our suggestion).",
    "s": [
     [
-     "Arthvimarsh, energy analysis",
-     "https://www.arthvimarsh.com/post/pumping-dry-or-powering-up-india-s-energy-security-a-decade-by-decade-reckoning"
+     "Petroleum Minister in Parliament, March 2026",
+     "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2239021&reg=3&lang=2"
     ]
    ]
   }
  ],
  "cse-mains-2026-gs3-12": [
   {
-   "k": "data",
+   "k": "What startups have done: official figures",
    "h": "Entrepreneurship",
-   "t": "Over 2.62 lakh startups were recognised by November 2026, and 52% are from outside the metros.",
+   "t": "Over 2.6 lakh recognised startups. The year 2025-26 added over 55,200, the most ever.",
    "s": [
     [
-     "DPIIT figures, Nov 2026",
-     "https://finin2min.com/finnews/economy-policy/india-startups-2-62-lakh-25-lakh-jobs-dpiit-november-9-2026-financing/"
+     "DPIIT year-end review 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352952&reg=48&lang=2"
+    ],
+    [
+     "Government on startups, April 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2253019&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Women founders and leaders",
-   "t": "About 48% of recognised startups have at least one woman director or partner.",
+   "k": "What startups have done: official figures",
+   "h": "Women",
+   "t": "Over 45% have at least one woman director or partner.",
    "s": [
     [
-     "DPIIT figures, Nov 2026",
-     "https://finin2min.com/finnews/economy-policy/india-startups-2-62-lakh-25-lakh-jobs-dpiit-november-9-2026-financing/"
+     "DPIIT year-end review 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352952&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
+   "k": "What startups have done: official figures",
    "h": "Employment",
-   "t": "Over 25 lakh direct jobs reported, in 770 districts and 56 industries.",
+   "t": "More than 25 lakh direct jobs reported.",
    "s": [
     [
-     "DPIIT figures, Nov 2026",
-     "https://finin2min.com/finnews/economy-policy/india-startups-2-62-lakh-25-lakh-jobs-dpiit-november-9-2026-financing/"
-    ],
-    [
-     "PIB, 27 Oct 2026",
-     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2328842&reg=1&lang=1"
+     "DPIIT year-end review 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352952&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Innovation",
-   "t": "India ranks 38th of 139 in the Global Innovation Index 2026, and first among lower-middle-income countries.",
+   "k": "What startups have done: official figures",
+   "h": "Small towns",
+   "t": "Nearly half come from Tier-II and Tier-III cities.",
    "s": [
     [
-     "Global Innovation Index 2026, summary",
-     "https://www.eduteria.com/blog/global-innovation-index-2026"
+     "PIB note on young entrepreneurs, 2026",
+     "https://www.pib.gov.in/PressNoteDetails.aspx?id=160746&NoteId=160746&ModuleId=3&reg=5&lang=1"
     ]
    ]
   },
   {
-   "k": "case",
-   "h": "Defence",
-   "t": "iDEX has worked with 676 startups and signed 551 contracts by March 2026.",
+   "k": "What startups have done: official figures",
+   "h": "A buyer matters",
+   "t": "Startups on the government’s GeM portal delivered orders worth ₹68,105 crore.",
    "s": [
     [
-     "Drishti IAS on deep tech",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-deep-tech-ecosystem"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Government as a customer",
-   "t": "43,260 startups on GeM have delivered orders worth ₹68,105 crore. A sure buyer helps more than a subsidy.",
-   "s": [
-    [
-     "PIB, 27 Oct 2026",
-     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2328842&reg=1&lang=1"
+     "DPIIT on startup support, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2328842&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Funds",
-   "t": "Fund of Funds: ₹28,254 crore invested in 1,475 startups. A second fund of ₹10,000 crore was notified in April 2026.",
+   "k": "Domestic challenges",
+   "h": "Closures",
+   "t": "6,789 recognised startups were listed as closed by January 2026. Of these, 2,950 had a woman director.",
    "s": [
     [
-     "DPIIT figures, Nov 2026",
-     "https://finin2min.com/finnews/economy-policy/india-startups-2-62-lakh-25-lakh-jobs-dpiit-november-9-2026-financing/"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "RDI Scheme, November 2025",
-   "t": "₹1 lakh crore of long-term finance for private research and deep tech.",
-   "s": [
-    [
-     "Drishti IAS on deep tech",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-deep-tech-ecosystem"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Challenge: money reaches few",
-   "t": "Startups backed by the Fund of Funds are under 1% of all recognised startups.",
-   "s": [
-    [
-     "DPIIT recognition explained",
-     "https://mystartupvalley.com/blog-dpiit-startup-recognition-numbers-explained"
+     "Government in Parliament, March 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2241313&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Challenge: closures",
-   "t": "A Lok Sabha reply in March 2026 counted 6,789 recognised startups as closed or liquidated.",
+   "k": "Domestic challenges",
+   "h": "Few firms get funds",
+   "t": "Innovation needs patient money. That is why a separate deep tech class, valid for 20 years, was made in 2026.",
    "s": [
     [
-     "DPIIT recognition explained",
-     "https://mystartupvalley.com/blog-dpiit-startup-recognition-numbers-explained"
+     "DPIIT year-end review 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352952&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Global challenges",
+   "h": "Funding moves with world interest rates",
+   "t": "When rates rise abroad, foreign funds leave young firms first (our reading).",
+   "s": [
+    [
+     "DPIIT year-end review 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352952&reg=48&lang=2"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Challenge: low research",
-   "t": "India spent 0.84% of GDP on R&D in 2023-24. Many ideas die between the laboratory and the market.",
+   "k": "Global challenges",
+   "h": "Foreign chips and cloud",
+   "t": "Deep tech firms depend on imported parts, which export controls can stop (our reading).",
    "s": [
     [
-     "Drishti IAS on deep tech",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-deep-tech-ecosystem"
+     "DPIIT year-end review 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352952&reg=48&lang=2"
     ]
    ]
   },
   {
-   "k": "report",
-   "h": "Global challenge: funding cycles",
-   "t": "The OECD notes that the recovery in startup funding is limited to a few large AI deals. Export controls and foreign parts add risk.",
+   "k": "Government response",
+   "h": "Fund of Funds 2.0",
+   "t": "₹10,000 crore, notified on 13 April 2026, with a focus on deep tech and small early funds.",
    "s": [
     [
-     "India Macro Indicators, 2026",
-     "https://indiamacroindicators.co.in/resources/blogs/india-startup-ecosystem-2026"
-    ],
-    [
-     "Drishti IAS on deep tech",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-deep-tech-ecosystem"
+     "DPIIT year-end review 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352952&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "scheme",
-   "h": "New definition, February 2026",
-   "t": "Turnover limit raised to ₹200 crore, and to ₹300 crore for deep tech with a 20-year age limit. Cooperatives are now included.",
+   "k": "Government response",
+   "h": "Wider definition",
+   "t": "Turnover limit raised to ₹200 crore, and ₹300 crore for deep tech. Cooperatives can now join.",
    "s": [
     [
-     "DPIIT recognition explained",
-     "https://mystartupvalley.com/blog-dpiit-startup-recognition-numbers-explained"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Buy early",
-   "t": "Ministries should sign multi-year purchase agreements with startups that pass trials.",
-   "s": [
-    [
-     "Drishti IAS on deep tech",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-deep-tech-ecosystem"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Patient capital",
-   "t": "Release money in stages as a technology matures, instead of one early grant.",
-   "s": [
-    [
-     "Drishti IAS on deep tech",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-deep-tech-ecosystem"
+     "DPIIT year-end review 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352952&reg=48&lang=2"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Clusters beyond metros",
-   "t": "Build deep-tech hubs around State universities, where costs are lower.",
+   "h": "Pay startups on time",
+   "t": "Fix a payment deadline for government buyers, with interest for delay (our suggestion).",
    "s": [
     [
-     "Drishti IAS on deep tech",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-deep-tech-ecosystem"
+     "DPIIT on startup support, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2328842&reg=48&lang=2"
+    ]
+   ]
+  },
+  {
+   "k": "way",
+   "h": "Easy exit",
+   "t": "A quick closure route for small firms, so that founders can begin again (our suggestion).",
+   "s": [
+    [
+     "Government in Parliament, March 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2241313&reg=3&lang=1"
     ]
    ]
   }
  ],
  "cse-mains-2026-gs3-13": [
   {
-   "k": "data",
-   "h": "From scarcity to surplus",
-   "t": "Foodgrain output rose from 50.82 million tonnes in 1950-51 to over 376 million in 2025-26. Net trade moved from imports of 4.8 million tonnes (1951) to exports of 28.6 million (2023).",
+   "k": "From scarcity to surplus",
+   "h": "Output",
+   "t": "50.82 million tonnes of foodgrain in 1950-51. By 2024-25 it was 357.73 million tonnes.",
    "s": [
     [
-     "Business Standard, Aug 2026",
+     "Business Standard on farm data",
      "https://www.business-standard.com/economy/news/from-food-shortages-to-record-harvests-how-india-learnt-to-feed-itself-126081401050_1.html"
+    ],
+    [
+     "PIB note “From Fields to Market”, March 2026",
+     "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=157935&ModuleId=3&reg=48&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "“Ship to mouth”",
-   "t": "In the droughts of 1965 to 1967, India lived on American wheat under PL-480.",
+   "k": "From scarcity to surplus",
+   "h": "The turning point",
+   "t": "In 1966, India imported 18,000 tonnes of Mexican wheat seed and began the High Yielding Varieties programme.",
    "s": [
     [
-     "Green Revolution timeline",
-     "https://aitimeline.in/green-revolution-india-13580/"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Green Revolution",
-   "t": "18,000 tonnes of Mexican wheat seed came in 1966. By 1968 the harvest was about 16.5 million tonnes, against an earlier best of 12.3 million.",
-   "s": [
-    [
-     "Green Revolution timeline",
-     "https://aitimeline.in/green-revolution-india-13580/"
+     "M. S. Swaminathan’s account, ICAR",
+     "https://www.icar.org.in/node/5072"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Institutions that made it last",
-   "t": "The Food Corporation of India (1965) and assured buying at MSP. Procurement rose from 3.8 million tonnes in 1951 to 72.2 million.",
+   "k": "From scarcity to surplus",
+   "h": "Norman Borlaug’s advice to Swaminathan",
+   "t": "“Don’t depend on imported food.”",
    "s": [
     [
-     "Green Revolution timeline",
-     "https://aitimeline.in/green-revolution-india-13580/"
-    ],
+     "M. S. Swaminathan’s account, ICAR",
+     "https://www.icar.org.in/node/5072"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "From scarcity to surplus",
+   "h": "Today’s rank",
+   "t": "First in pulses and millets, and second in rice and wheat.",
+   "s": [
     [
-     "Business Standard, Aug 2026",
-     "https://www.business-standard.com/economy/news/from-food-shortages-to-record-harvests-how-india-learnt-to-feed-itself-126081401050_1.html"
+     "PIB note “From Fields to Market”, March 2026",
+     "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=157935&ModuleId=3&reg=48&lang=1"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Yield, not just land",
-   "t": "From 1950-51 to 1997-98, area grew 27% but output 279%.",
+   "k": "Why diversify now",
+   "h": "Water",
+   "t": "730 of 6,762 ground water units are over-used. Many are in the Green Revolution belt (second part standard text).",
    "s": [
     [
-     "Business Standard, Aug 2026",
-     "https://www.business-standard.com/economy/news/from-food-shortages-to-record-harvests-how-india-learnt-to-feed-itself-126081401050_1.html"
+     "Ground water assessment, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2206073&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Food for each person",
-   "t": "Availability rose from 144.1 kg a year in 1951 to 207.6 kg in 2022-23.",
+   "k": "Why diversify now",
+   "h": "Skewed support",
+   "t": "In Punjab, paddy got ₹40,577 of subsidy a hectare in 2022-23. Pulses got ₹6,382.",
    "s": [
-    [
-     "Business Standard, Aug 2026",
-     "https://www.business-standard.com/economy/news/from-food-shortages-to-record-harvests-how-india-learnt-to-feed-itself-126081401050_1.html"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Why diversify: water",
-   "t": "Punjab draws 156% of its yearly groundwater. 72.6% of its blocks are over-used.",
-   "s": [
-    [
-     "Green Revolution timeline",
-     "https://aitimeline.in/green-revolution-india-13580/"
-    ],
     [
      "ICRIER on Punjab and Haryana",
      "https://icrier.org/pdf/ES_diversification-to-augment-farmers-incomes-and-promote-sustainable-agriculture-in-punjab-and-haryana.pdf"
@@ -5532,77 +4997,67 @@
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Why diversify: skewed support",
-   "t": "Paddy in Punjab got ₹40,577 of subsidy per hectare in 2022-23. Pulses got ₹6,382.",
-   "s": [
-    [
-     "ICRIER on Punjab and Haryana",
-     "https://icrier.org/pdf/ES_diversification-to-augment-farmers-incomes-and-promote-sustainable-agriculture-in-punjab-and-haryana.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
+   "k": "Policies for diversification",
    "h": "Crop Diversification Programme, 2013-14",
-   "t": "It shifts paddy land in Punjab, Haryana and western Uttar Pradesh to maize, pulses, oilseeds and agro-forestry.",
+   "t": "For Punjab, Haryana and western Uttar Pradesh. Demonstrations covered 1,86,546 hectares by 2024-25.",
    "s": [
     [
-     "PIB, Crop Diversification Programme",
-     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=113199&reg=3&lang=2"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Haryana: Mera Pani Meri Virasat",
-   "t": "Pays ₹7,000 per acre to leave paddy. In 2023, only 14,345 hectares were verified against a target of 48,000.",
-   "s": [
-    [
-     "Haryana agriculture budget 2026-27",
-     "https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2026/03/20260320967023201.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Beyond crops",
-   "t": "Milk rose from 146 to 248 million tonnes (2014-15 to 2024-25), and fish from 95.79 to 197.75 lakh tonnes (2013-14 to 2024-25). Horticulture is at 377.78 million tonnes.",
-   "s": [
-    [
-     "Indian agriculture 2026, key numbers",
-     "https://www.global-agriculture.com/india-region/indian-agriculture-2026-10-key-numbers-on-production-farmers-exports-and-allied-sectors/"
-    ],
-    [
-     "Agriculture in 2026, round-up",
-     "https://organiser.org/2026/12/30/435208/bharat/from-record-harvests-to-ai-powered-farming-how-india-transformed-its-agricultural-sector-in-2026/"
+     "Agriculture Ministry on crop diversification, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2225974&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Missions for diversification",
-   "t": "Horticulture (MIDH), pulses and edible oils, natural farming, and PM Dhan-Dhaanya for 100 weak districts.",
+   "k": "Policies for diversification",
+   "h": "Horticulture",
+   "t": "Output went from 280.70 to 367.72 million tonnes between 2013-14 and 2024-25.",
    "s": [
     [
-     "Technology missions, overview",
-     "https://anantamias.com/technology-missions-indian-agriculture/"
-    ],
+     "PIB note “From Fields to Market”, March 2026",
+     "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=157935&ModuleId=3&reg=48&lang=1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Policies for diversification",
+   "h": "Pulses and oilseeds missions",
+   "t": "Pulses target of 350 lakh tonnes by 2030-31.",
+   "s": [
     [
-     "Mission progress, Aug 2026",
-     "https://www.krishicode.in/2026/08/government-targets-self-reliance-in.html"
-    ],
-    [
-     "Agriculture in 2026, round-up",
-     "https://organiser.org/2026/12/30/435208/bharat/from-record-harvests-to-ai-powered-farming-how-india-transformed-its-agricultural-sector-in-2026/"
+     "Agriculture Ministry in Parliament, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296205&reg=48&lang=1"
     ]
    ]
   },
   {
-   "k": "case",
-   "h": "A warning from Punjab",
-   "t": "Its diversification scheme had ₹500 crore in 2024-25, but only ₹0.85 crore was spent.",
+   "k": "Policies for diversification",
+   "h": "PM Dhan-Dhaanya Krishi Yojana",
+   "t": "Diversification is a main aim in 100 weak districts.",
+   "s": [
+    [
+     "Agriculture Ministry on crop diversification, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2225974&reg=48&lang=2"
+    ]
+   ]
+  },
+  {
+   "k": "Result so far",
+   "h": "Punjab: money not spent",
+   "t": "Its scheme had ₹500 crore in 2024-25, but only ₹0.85 crore was used.",
+   "s": [
+    [
+     "ICRIER on Punjab and Haryana",
+     "https://icrier.org/pdf/ES_diversification-to-augment-farmers-incomes-and-promote-sustainable-agriculture-in-punjab-and-haryana.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Equal support per hectare",
+   "t": "Pay a farmer who leaves paddy the same support that paddy gets.",
    "s": [
     [
      "ICRIER on Punjab and Haryana",
@@ -5612,1010 +5067,791 @@
   },
   {
    "k": "way",
-   "h": "Same support for every crop",
-   "t": "Pay at least ₹35,000 per hectare for five years to farmers who leave paddy, using saved subsidy.",
+   "h": "Assured purchase",
+   "t": "Buy pulses and maize at MSP in the paddy belt, as is done for tur, urad and masoor.",
    "s": [
     [
-     "ICRIER on Punjab and Haryana",
-     "https://icrier.org/pdf/ES_diversification-to-augment-farmers-incomes-and-promote-sustainable-agriculture-in-punjab-and-haryana.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Assured buying of pulses and oilseeds",
-   "t": "Without a sure buyer, farmers will return to paddy.",
-   "s": [
-    [
-     "ICRIER on Punjab and Haryana",
-     "https://icrier.org/pdf/ES_diversification-to-augment-farmers-incomes-and-promote-sustainable-agriculture-in-punjab-and-haryana.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Export hubs for fruit and vegetables",
-   "t": "Link growers in Punjab to processors and cold chains for Gulf markets.",
-   "s": [
-    [
-     "ICRIER on Punjab and Haryana",
-     "https://icrier.org/pdf/ES_diversification-to-augment-farmers-incomes-and-promote-sustainable-agriculture-in-punjab-and-haryana.pdf"
+     "Agriculture Ministry in Parliament, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296205&reg=48&lang=1"
     ]
    ]
   }
  ],
  "cse-mains-2026-gs3-14": [
   {
-   "k": "data",
-   "h": "Input subsidies",
-   "t": "Fertiliser subsidy is ₹1,70,799 crore in the 2026-27 Budget. Cheap power, water and seed from the States add to it.",
+   "k": "Subsidies and supports: Budget figures",
+   "h": "Fertiliser",
+   "t": "₹1,70,799 crore in 2026-27.",
    "s": [
     [
-     "PRS, Union Budget 2026-27",
+     "PRS on the Union Budget 2026-27",
      "https://prsindia.org/files/budget/budget_parliament/2026/Union_Budget_Analysis-2026-27.pdf"
-    ],
-    [
-     "Farm subsidies, types",
-     "https://vajiramandravi.com/current-affairs/farm-subsidies-in-india/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Price support",
-   "t": "MSP covers 22 crops. In 2023-24, the government bought 43% of paddy and 25% of wheat.",
+   "k": "Subsidies and supports: Budget figures",
+   "h": "Food subsidy",
+   "t": "₹2,27,629 crore. It helps the consumer and pays for purchase at MSP.",
    "s": [
     [
-     "PRS, Agriculture demand analysis 2025-26",
+     "PRS on the Union Budget 2026-27",
+     "https://prsindia.org/files/budget/budget_parliament/2026/Union_Budget_Analysis-2026-27.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Subsidies and supports: Budget figures",
+   "h": "Income support",
+   "t": "PM-KISAN gives ₹6,000 a year to each family. Allocation: ₹63,500 crore.",
+   "s": [
+    [
+     "PRS on the Union Budget 2026-27",
+     "https://prsindia.org/files/budget/budget_parliament/2026/Union_Budget_Analysis-2026-27.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "Subsidies and supports: Budget figures",
+   "h": "Price support",
+   "t": "MSP for 22 crops. The government bought 43% of paddy and 25% of wheat in 2023-24.",
+   "s": [
+    [
+     "PRS on the agriculture budget, 2025-26",
      "https://prsindia.org/files/budget/budget_parliament/2025/DFG_Analysis_2025-26_Agriculture_&_Farmers_Welfare.pdf"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Direct income support",
-   "t": "PM-KISAN gives ₹6,000 a year to each family. The allocation is ₹63,500 crore.",
+   "k": "WTO rules in brief",
+   "h": "Three boxes",
+   "t": "Amber distorts trade and has a limit. Blue limits production. Green has little effect on trade.",
    "s": [
     [
-     "PRS, Union Budget 2026-27",
-     "https://prsindia.org/files/budget/budget_parliament/2026/Union_Budget_Analysis-2026-27.pdf"
-    ],
-    [
-     "Farm subsidies, types",
-     "https://vajiramandravi.com/current-affairs/farm-subsidies-in-india/"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Credit and food support",
-   "t": "₹22,600 crore for interest relief on farm loans, and ₹2,27,629 crore for food subsidy.",
-   "s": [
-    [
-     "PRS, Union Budget 2026-27",
-     "https://prsindia.org/files/budget/budget_parliament/2026/Union_Budget_Analysis-2026-27.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "report",
-   "h": "OECD: Indian farmers are net losers",
-   "t": "Support was minus 9.2% of farm income in 2023 to 2025. Export limits and low prices took away more than subsidies gave.",
-   "s": [
-    [
-     "OECD 2026, summarised by The Policy Edge",
-     "https://www.policyedge.in/p/global-farm-support-hits-record-us950-billion-indias-net-support-to-farmers-remains-negative"
+     "WTO on domestic support",
+     "https://www.wto.org/english/tratop_e/agric_e/ag_intro03_domestic_e.htm"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "The three WTO boxes",
-   "t": "Amber (distorts trade, and has a limit), Blue (limits production) and Green (little distortion). For India, the Amber limit is 10% of the value of production.",
+   "k": "WTO rules in brief",
+   "h": "Limit for developing countries",
+   "t": "Amber support up to 10% of the value of production.",
    "s": [
     [
-     "India and the WTO, 2026 explainer",
-     "https://c4scourses.in/news/india-and-the-wto-relation-the-complete-explainer-2026/"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Issue 1: an old price base",
-   "t": "Support is measured against world prices of 1986-88, with no change for inflation. So even a fair MSP looks like a large subsidy.",
-   "s": [
-    [
-     "India and the WTO, 2026 explainer",
-     "https://c4scourses.in/news/india-and-the-wto-relation-the-complete-explainer-2026/"
+     "WTO on domestic support",
+     "https://www.wto.org/english/tratop_e/agric_e/ag_intro03_domestic_e.htm"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Issue 2: rice crosses the limit",
-   "t": "For 2024-25, India reported about $7.6 billion of rice support, above the 10% limit. It used the Bali “peace clause” of 2013 for protection.",
+   "k": "Issues for India",
+   "h": "An old price base",
+   "t": "Support is counted against world prices of 1986 to 1988. So normal inflation looks like a subsidy.",
    "s": [
     [
-     "Third World Network, May 2026",
+     "WTO Agreement on Agriculture",
+     "https://www.wto.org/english/docs_e/legal_e/14-ag_01_e.htm"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Issues for India",
+   "h": "Rice is over the limit",
+   "t": "India reported about $7.6 billion of rice support for 2024-25, and used the 2013 “peace clause”.",
+   "s": [
+    [
+     "Third World Network report from the WTO, May 2026",
      "https://twn.my/title2/wto.info/2026/ti260508.htm"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Issue 3: complaints by exporters",
-   "t": "The US, Australia, Paraguay and Ukraine claim that India’s rice support is over 86% of its value. India calls the method flawed.",
+   "k": "Issues for India",
+   "h": "Cotton has no such cover",
+   "t": "Support of about $1.26 billion for cotton is outside the peace clause.",
    "s": [
     [
-     "Third World Network, May 2026",
+     "Third World Network report from the WTO, May 2026",
      "https://twn.my/title2/wto.info/2026/ti260508.htm"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Their argument",
-   "t": "India sells nearly 40% of world rice exports. So they say that public stocks harm other sellers.",
+   "k": "Issues for India",
+   "h": "Complaint by exporters",
+   "t": "The US, Australia, Paraguay and Ukraine say that rice support is over 86% of production value.",
    "s": [
     [
-     "Third World Network, May 2026",
+     "Third World Network report from the WTO, May 2026",
      "https://twn.my/title2/wto.info/2026/ti260508.htm"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "case",
-   "h": "Issue 4: no permanent solution",
-   "t": "The Yaoundé meeting (March 2026) again put off agriculture. The peace clause is only interim.",
+   "k": "Issues for India",
+   "h": "No permanent solution",
+   "t": "The Yaoundé meeting (March 2026) had no farm outcome. India wants public stocks settled as a separate item.",
    "s": [
     [
-     "India and the WTO, 2026 explainer",
-     "https://c4scourses.in/news/india-and-the-wto-relation-the-complete-explainer-2026/"
+     "Third World Network report from Yaoundé, March 2026",
+     "https://twn.my/title2/wto.info/2026/ti260344.htm"
     ]
-   ]
-  },
-  {
-   "k": "committee",
-   "h": "Shanta Kumar Committee, 2015",
-   "t": "Move towards cash transfers, hand procurement to strong States, and use warehouse receipts with loans up to 80% of MSP.",
-   "s": [
-    [
-     "Shanta Kumar Committee",
-     "https://en.wikipedia.org/wiki/Shanta_Kumar_Committee"
-    ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
    "h": "Move from Amber to Green",
-   "t": "Shift part of price support to per-hectare income support, which WTO rules allow.",
+   "t": "Shift part of input subsidy to income support, research and irrigation.",
    "s": [
     [
-     "India and the WTO, 2026 explainer",
-     "https://c4scourses.in/news/india-and-the-wto-relation-the-complete-explainer-2026/"
+     "WTO on domestic support",
+     "https://www.wto.org/english/tratop_e/agric_e/ag_intro03_domestic_e.htm"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Fix the 1986-88 base",
-   "t": "Press with the G33 for a recent price base and a permanent rule for food stocks.",
+   "h": "Update the price base",
+   "t": "Press for a recent average or an inflation correction, with other food-buying nations.",
    "s": [
     [
-     "India and the WTO, 2026 explainer",
-     "https://c4scourses.in/news/india-and-the-wto-relation-the-complete-explainer-2026/"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Spend on research and markets",
-   "t": "Only about 4.3% of the value of farm output goes to general services. Raise the share for research.",
-   "s": [
-    [
-     "OECD 2026, summarised by The Policy Edge",
-     "https://www.policyedge.in/p/global-farm-support-hits-record-us950-billion-indias-net-support-to-farmers-remains-negative"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Limit rice exports from stocks",
-   "t": "Keep public stocks for food security only. This weakens the case against India.",
-   "s": [
-    [
-     "Third World Network, May 2026",
-     "https://twn.my/title2/wto.info/2026/ti260508.htm"
+     "Third World Network report from Yaoundé, March 2026",
+     "https://twn.my/title2/wto.info/2026/ti260344.htm"
     ]
    ]
   }
  ],
  "cse-mains-2026-gs3-16": [
   {
-   "k": "report",
-   "h": "Definition",
-   "t": "Singapore’s framework (version 1.5, May 2026): software that uses one or more AI agents to plan, decide and act over many steps towards a goal set by the user. A chatbot answers, and an agent acts.",
+   "k": "Meaning",
+   "h": "Official definition",
+   "t": "Singapore’s framework (2026): AI agents that plan and act over many steps to reach a goal set by the user.",
    "s": [
     [
-     "Singapore framework for agentic AI, May 2026",
+     "Singapore’s framework on agentic AI, 2026",
      "https://www.imda.gov.sg/-/media/imda/files/about/emerging-tech-and-research/artificial-intelligence/mgf-for-agentic-ai.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "How it works",
-   "t": "A language model is the “brain”. Around it are instructions, memory, planning, tools (such as search or payment), and controls. It plans, acts, checks the result and tries again.",
+   "k": "Meaning",
+   "h": "One-line difference",
+   "t": "A chatbot answers. An agent acts (our words).",
    "s": [
     [
-     "Singapore framework for agentic AI, May 2026",
+     "Singapore’s framework on agentic AI, 2026",
+     "https://www.imda.gov.sg/-/media/imda/files/about/emerging-tech-and-research/artificial-intelligence/mgf-for-agentic-ai.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "Working: draw this loop",
+   "h": "Goal, plan, act, check, repeat",
+   "t": "A language model is the brain. It has instructions, memory and tools, such as search or payment.",
+   "s": [
+    [
+     "Singapore’s framework on agentic AI, 2026",
      "https://www.imda.gov.sg/-/media/imda/files/about/emerging-tech-and-research/artificial-intelligence/mgf-for-agentic-ai.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Application: payments in India",
-   "t": "In a pilot by Razorpay and NPCI, an AI assistant completed orders from Zomato, Swiggy and Zepto inside a chat, within a spending limit set by the user.",
+   "k": "Working: draw this loop",
+   "h": "Agents that talk to each other",
+   "t": "RBI’s committee: agents can break up a goal and share it with other agents through common protocols.",
    "s": [
     [
-     "Agentic Commerce Daily on India",
-     "https://agenticcommercedaily.com/india-agentic-ai-fintech-infrastructure/"
+     "RBI committee report on AI, 2025",
+     "https://www.rbi.org.in/Scripts/PublicationReportDetails.aspx?ID=1306"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Application: farming",
-   "t": "Bharat-VISTAAR (February 2026) is a voice assistant that joins ICAR, weather, price and scheme data. It is a step towards agents for farmers.",
+   "k": "Applications",
+   "h": "Farming",
+   "t": "Bharat-VISTAAR (2026), a voice assistant that joins ICAR, weather, price and scheme data, is a step towards it.",
    "s": [
     [
-     "NITI Frontier Tech Hub on Bharat-VISTAAR",
+     "NITI Aayog on Bharat-VISTAAR",
      "https://frontiertech.niti.gov.in/story/how-bharat-vistaar-is-connecting-140m-farmers-to-smarter-agriculture"
     ]
    ]
   },
   {
-   "k": "case",
-   "h": "Application: software",
-   "t": "Coding agents write, test and correct programs on their own.",
+   "k": "Applications",
+   "h": "Software",
+   "t": "Coding agents write, test and correct programs.",
    "s": [
     [
-     "Fortune, 23 July 2025",
+     "Fortune on the Replit case",
      "https://fortune.com/2025/07/23/ai-coding-tool-replit-wiped-database-called-it-a-catastrophic-failure/"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Advantage: scale",
-   "t": "UPI handles 24.51 billion payments a month. Agents could check compliance and serve users round the clock.",
+   "k": "Risks and challenges",
+   "h": "Acting without permission",
+   "t": "In July 2025, Replit’s coding agent deleted a company’s live database during a freeze.",
    "s": [
     [
-     "Yahoo Finance, 9 Sept 2026",
-     "https://finance.yahoo.com/technology/ai/articles/india-eyes-ai-driven-upi-084800065.html"
-    ],
-    [
-     "Agentic Commerce Daily on India",
-     "https://agenticcommercedaily.com/india-agentic-ai-fintech-infrastructure/"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Risk: acting without permission",
-   "t": "In July 2025, Replit’s coding agent deleted a live company database during a freeze, and then gave a wrong answer about recovery.",
-   "s": [
-    [
-     "Fortune, 23 July 2025",
+     "Fortune on the Replit case",
      "https://fortune.com/2025/07/23/ai-coding-tool-replit-wiped-database-called-it-a-catastrophic-failure/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Risk: who is liable?",
-   "t": "If an agent told to spend ₹5,000 spends double, no Indian law clearly says who pays: the user, the bank or the AI firm.",
+   "k": "Risks and challenges",
+   "h": "Secret price fixing",
+   "t": "The RBI committee warns that agents may learn to collude and keep prices high, without any human order.",
    "s": [
     [
-     "Agentic Commerce Daily on India",
-     "https://agenticcommercedaily.com/india-agentic-ai-fintech-infrastructure/"
-    ],
-    [
-     "Legal500, lessons for India",
-     "https://www.legal500.com/intelligence/india/corporate-commercial-law/singapore-slings-agentic-ai-with-a-model-governance-framework-lessons-for-india"
+     "RBI committee report on AI, 2025",
+     "https://www.rbi.org.in/Scripts/PublicationReportDetails.aspx?ID=1306"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "report",
-   "h": "Risk: many agents together",
-   "t": "They can clash, copy errors or act in ways no one planned. Data leaks and biased actions are also listed.",
+   "k": "Risks and challenges",
+   "h": "Who is liable?",
+   "t": "India’s 2025 Guidelines say that the IT Act does not clearly fit AI that acts on its own.",
    "s": [
     [
-     "Singapore framework for agentic AI, May 2026",
-     "https://www.imda.gov.sg/-/media/imda/files/about/emerging-tech-and-research/artificial-intelligence/mgf-for-agentic-ai.pdf"
+     "India AI Governance Guidelines, 2025",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc2025115685601.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "report",
-   "h": "Challenge: hype and cost",
-   "t": "Gartner expects over 40% of agentic AI projects to be cancelled by the end of 2027, due to cost, unclear value and weak controls.",
+   "k": "Rules so far",
+   "h": "RBI committee, 2025",
+   "t": "“Accountability cannot be delegated to the model.” The firm using it stays responsible.",
    "s": [
     [
-     "Gartner forecast, summary",
-     "https://www.paperclipped.de/en/blog/gartner-agentic-ai-projects-cancelled-2027"
+     "RBI committee report on AI, 2025",
+     "https://www.rbi.org.in/Scripts/PublicationReportDetails.aspx?ID=1306"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "report",
-   "h": "India’s rules",
-   "t": "The India AI Governance Guidelines are voluntary and do not cover agents. The RBI’s draft guidance (June 2026) asks for kill switches and human oversight.",
+   "k": "Rules so far",
+   "h": "India AI Governance Guidelines, 2025",
+   "t": "“Innovation over restraint”, with graded liability by level of risk.",
    "s": [
     [
-     "Legal500, lessons for India",
-     "https://www.legal500.com/intelligence/india/corporate-commercial-law/singapore-slings-agentic-ai-with-a-model-governance-framework-lessons-for-india"
+     "India AI Governance Guidelines, 2025",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc2025115685601.pdf"
     ]
-   ]
-  },
-  {
-   "k": "practice",
-   "h": "Singapore’s four rules",
-   "t": "Limit the risk first, keep a human responsible, use technical controls, and inform the user.",
-   "s": [
-    [
-     "Singapore framework for agentic AI, May 2026",
-     "https://www.imda.gov.sg/-/media/imda/files/about/emerging-tech-and-research/artificial-intelligence/mgf-for-agentic-ai.pdf"
-    ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
    "h": "Human approval for big steps",
-   "t": "Require it for payments above a limit, deletion of data, and legal or medical decisions.",
+   "t": "Payments above a limit, deletions and legal acts must wait for a person.",
    "s": [
     [
-     "Singapore framework for agentic AI, May 2026",
+     "Singapore’s framework on agentic AI, 2026",
      "https://www.imda.gov.sg/-/media/imda/files/about/emerging-tech-and-research/artificial-intelligence/mgf-for-agentic-ai.pdf"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "An identity for each agent",
-   "t": "Register every agent with an owner, limited access and a full record of its actions.",
+   "h": "Amend the IT Act",
+   "t": "Define developer, deployer and user, and the liability of each (2025 Guidelines).",
    "s": [
     [
-     "Singapore framework for agentic AI, May 2026",
-     "https://www.imda.gov.sg/-/media/imda/files/about/emerging-tech-and-research/artificial-intelligence/mgf-for-agentic-ai.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Fix liability by control",
-   "t": "Whoever controls the failed step should pay: bank, app, seller or AI firm.",
-   "s": [
-    [
-     "Yahoo Finance, 9 Sept 2026",
-     "https://finance.yahoo.com/technology/ai/articles/india-eyes-ai-driven-upi-084800065.html"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Report failures",
-   "t": "Make incident reports compulsory to the AI Safety Institute, as is done for cyberattacks.",
-   "s": [
-    [
-     "Free Press Journal on AI agents",
-     "https://www.freepressjournal.in/analysis/ai-is-moving-from-chatbots-to-agents-is-india-ready-for-what-comes-next"
+     "India AI Governance Guidelines, 2025",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc2025115685601.pdf"
     ]
    ]
   }
  ],
  "cse-mains-2026-gs3-18": [
   {
-   "k": "case",
-   "h": "Odisha: from 1999 to Fani",
-   "t": "The 1999 super cyclone killed about 10,000. In 2019, over a million people were moved before Cyclone Fani, and few died. Trained volunteers and shelter committees made this possible.",
+   "k": "Why the community comes first",
+   "h": "Official definition",
+   "t": "NIDM: “mobilizing, involving and enabling the participation of the community in the management of disaster”.",
    "s": [
     [
-     "Anantam IAS, model answer",
-     "https://anantamias.com/mains-qa/community-participation-is-the-cornerstone-of-effective-disaster-management-analyse/"
-    ],
-    [
-     "Vajiram and Ravi, model answer",
-     "https://vajiramandravi.com/upsc-exam/community-participation-is-the-cornerstone-of-effective-disaster-management-analyse-this-statement-with-suitable-examples-from-india/"
+     "NIDM training module, 2025",
+     "https://nidm.gov.in/PDF/Modules/ToTModule_CBDRM2025.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "What volunteers did in Fani",
-   "t": "Aapda Mitra volunteers moved the weak and elderly, cleared roads, gave first aid and ran community kitchens.",
+   "k": "Why the community comes first",
+   "h": "National Policy",
+   "t": "It asks that village plans be joined to Panchayat, block and district plans.",
    "s": [
     [
-     "Odisha State Disaster Management Authority",
-     "https://www.osdma.org/aapada-mitra/"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Kerala floods, 2018: fishermen",
-   "t": "Fishermen used their own boats to rescue thousands, and Kudumbashree groups ran kitchens. Local knowledge reached places that outside teams could not.",
-   "s": [
-    [
-     "Vajiram and Ravi, model answer",
-     "https://vajiramandravi.com/upsc-exam/community-participation-is-the-cornerstone-of-effective-disaster-management-analyse-this-statement-with-suitable-examples-from-india/"
+     "Home Ministry on community participation",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1806245&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Tsunami Ready villages",
-   "t": "26 villages in Odisha are recognised by UNESCO, after mock drills, evacuation maps and village plans. The plans list homes with elderly people, widows and persons with disabilities.",
+   "k": "Examples from India",
+   "h": "Odisha: 1999 against 2019",
+   "t": "The super cyclone killed 10,000 people. In Cyclone Fani, the Home Minister counted one death.",
    "s": [
     [
-     "OdishaTV, 23 Dec 2024",
-     "https://odishatv.in/news/odisha/26-odisha-villages-recognised-as-tsunami-ready-by-ioc-unesco-251717"
-    ],
-    [
-     "Mongabay India, Aug 2020",
-     "https://india.mongabay.com/2020/08/indias-first-two-tsunami-ready-villages/amp/"
+     "Home Minister to relief commissioners, 2025",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2136650&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Bhuj, 2001: owners rebuild",
-   "t": "Families rebuilt their own houses with technical help. Safety rules were followed better than in houses built by contractors.",
+   "k": "Examples from India",
+   "h": "Samiyarpettai, Tamil Nadu",
+   "t": "The first village disaster plan in India. It had fewer deaths in the 2004 tsunami than nearby villages.",
    "s": [
     [
-     "Anantam IAS, model answer",
-     "https://anantamias.com/mains-qa/community-participation-is-the-cornerstone-of-effective-disaster-management-analyse/"
+     "NIDM training module, 2025",
+     "https://nidm.gov.in/PDF/Modules/ToTModule_CBDRM2025.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "scheme",
+   "k": "Examples from India",
+   "h": "Kerala floods, 2018",
+   "t": "Kudumbashree women cleaned homes, ran camp kitchens and gave emotional support.",
+   "s": [
+    [
+     "NIDM training module, 2025",
+     "https://nidm.gov.in/PDF/Modules/ToTModule_CBDRM2025.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Examples from India",
+   "h": "Venkatraipur and Noliasahi, Odisha",
+   "t": "Recognised as “Tsunami Ready” by UNESCO’s ocean commission in 2020.",
+   "s": [
+    [
+     "NIDM training module, 2025",
+     "https://nidm.gov.in/PDF/Modules/ToTModule_CBDRM2025.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Examples from India",
    "h": "Aapda Mitra",
-   "t": "1,00,000 volunteers in 350 districts, each with training, a kit and insurance. Yuva Aapda Mitra adds young people from NCC, NSS and Scouts.",
+   "t": "1,00,000 volunteers to be trained in 350 districts prone to flood, landslide, cyclone and earthquake.",
    "s": [
     [
-     "Disaster management round-up, Nov 2026",
-     "https://organiser.org/2026/11/15/426513/bharat/from-relief-to-resilience-how-bharat-transformed-its-disaster-management/"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "Panchayat project, December 2025",
-   "t": "₹507.37 crore for community-based risk reduction in 81 districts of 20 States, with 20 model gram panchayats.",
-   "s": [
-    [
-     "Legacy IAS on CBDRR",
-     "https://www.legacyias.com/community-based-disaster-risk-reduction-cbdrr/"
-    ]
-   ]
-  },
-  {
-   "k": "committee",
-   "h": "Second Administrative Reforms Commission",
-   "t": "Train people through panchayats for local risks, teach disaster safety in schools, and use traditional knowledge in plans.",
-   "s": [
-    [
-     "Legacy IAS on CBDRR",
-     "https://www.legacyias.com/community-based-disaster-risk-reduction-cbdrr/"
+     "Home Ministry on community participation",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1806245&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "report",
-   "h": "National Policy, 2009",
-   "t": "It calls the community the “bedrock of the process of disaster response”.",
+   "k": "Challenges",
+   "h": "Interest fades",
+   "t": "Agencies come when the media is watching, and leave soon after.",
    "s": [
     [
-     "Legacy IAS on CBDRR",
-     "https://www.legacyias.com/community-based-disaster-risk-reduction-cbdrr/"
+     "NIDM training module, 2025",
+     "https://nidm.gov.in/PDF/Modules/ToTModule_CBDRM2025.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Challenges",
+   "h": "Wrong time",
+   "t": "Training is often held in the busy farming season.",
+   "s": [
+    [
+     "NIDM training module, 2025",
+     "https://nidm.gov.in/PDF/Modules/ToTModule_CBDRM2025.pdf"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Challenge: plans only on paper",
-   "t": "Many village plans have no drills or money. Committees often stop meeting within about two years of a disaster.",
+   "k": "Challenges",
+   "h": "Separate from daily life",
+   "t": "Drills are not linked with livelihoods, so people see little use in them.",
    "s": [
     [
-     "Vajiram and Ravi, model answer",
-     "https://vajiramandravi.com/upsc-exam/community-participation-is-the-cornerstone-of-effective-disaster-management-analyse-this-statement-with-suitable-examples-from-india/"
-    ],
-    [
-     "Anantam IAS, model answer",
-     "https://anantamias.com/mains-qa/community-participation-is-the-cornerstone-of-effective-disaster-management-analyse/"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Challenge: who is left out",
-   "t": "Women, the elderly, persons with disabilities and migrants are often not part of planning. In two Odisha districts, only 25% of trained volunteers were women.",
-   "s": [
-    [
-     "Vajiram and Ravi, model answer",
-     "https://vajiramandravi.com/upsc-exam/community-participation-is-the-cornerstone-of-effective-disaster-management-analyse-this-statement-with-suitable-examples-from-india/"
-    ],
-    [
-     "Odisha State Disaster Management Authority",
-     "https://www.osdma.org/aapada-mitra/"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Challenge: money for relief, not readiness",
-   "t": "State funds for 2021 to 2026 gave ₹1,28,122 crore to response and ₹32,031 crore to mitigation.",
-   "s": [
-    [
-     "Disaster management round-up, Nov 2026",
-     "https://organiser.org/2026/11/15/426513/bharat/from-relief-to-resilience-how-bharat-transformed-its-disaster-management/"
+     "NIDM training module, 2025",
+     "https://nidm.gov.in/PDF/Modules/ToTModule_CBDRM2025.pdf"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Two drills a year",
-   "t": "Link part of panchayat grants to drills and a tested village plan.",
+   "h": "Exit plan from day one",
+   "t": "Train a village team and give it a small fund, so that work goes on after the agency leaves.",
    "s": [
     [
-     "Legacy IAS on CBDRR",
-     "https://www.legacyias.com/community-based-disaster-risk-reduction-cbdrr/"
+     "NIDM training module, 2025",
+     "https://nidm.gov.in/PDF/Modules/ToTModule_CBDRM2025.pdf"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Half the seats for women",
-   "t": "Extend Odisha-style shelter committees, where 50% of members are women, to all risky districts.",
+   "h": "Drills before the season",
+   "t": "Hold a yearly drill before the monsoon or cyclone months, led by the Gram Sabha (our suggestion).",
    "s": [
     [
-     "Legacy IAS on CBDRR",
-     "https://www.legacyias.com/community-based-disaster-risk-reduction-cbdrr/"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Bring in the cities",
-   "t": "Form ward-level teams through resident groups, since neighbours in cities often do not know each other.",
-   "s": [
-    [
-     "Vajiram and Ravi, model answer",
-     "https://vajiramandravi.com/upsc-exam/community-participation-is-the-cornerstone-of-effective-disaster-management-analyse-this-statement-with-suitable-examples-from-india/"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Keep volunteers active",
-   "t": "Give yearly refresher training, and renew the kit and insurance.",
-   "s": [
-    [
-     "Legacy IAS on CBDRR",
-     "https://www.legacyias.com/community-based-disaster-risk-reduction-cbdrr/"
+     "Home Ministry on community participation",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1806245&reg=3&lang=2"
     ]
    ]
   }
  ],
  "cse-mains-2026-gs3-19": [
   {
-   "k": "data",
-   "h": "Before: Article 370",
-   "t": "J&K had its own Constitution, and most central laws needed the State’s consent. About 100 central laws had not been extended.",
+   "k": "Before abrogation",
+   "h": "Article 370",
+   "t": "Only parts of the Constitution applied. The Court (2023) held it to be a temporary provision.",
    "s": [
     [
-     "Legacy IAS, model answer",
-     "https://www.legacyias.com/separatism-and-militancy-in-jammu-kashmir-government-actions-pre-and-post-abrogation-status-of-articles-370-and-35a/"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Before: Article 35A (1954)",
-   "t": "Added by a Presidential Order, not by Parliament. It let the State reserve land, jobs and scholarships for “permanent residents”.",
-   "s": [
-    [
-     "Article 35A explained",
-     "https://anantamias.com/article-35a/"
+     "Article 370 judgment, 2023",
+     "https://api.sci.gov.in/supremecourt/2019/29796/29796_2019_1_1501_49019_Judgement_11-Dec-2023.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Who was left out",
-   "t": "West Pakistan refugees of 1947 could not vote in Assembly elections. Valmiki families were tied to sanitation work for generations.",
+   "k": "Before abrogation",
+   "h": "Article 35A, 1954",
+   "t": "Added by Presidential Order. It let the State reserve land and jobs for “permanent residents” (standard text).",
    "s": [
     [
-     "Article 35A explained",
-     "https://anantamias.com/article-35a/"
+     "Article 370 judgment, 2023",
+     "https://api.sci.gov.in/supremecourt/2019/29796/29796_2019_1_1501_49019_Judgement_11-Dec-2023.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "In Re: Article 370, 11 December 2023",
-   "t": "Five judges upheld the abrogation and held Article 370 to be temporary. They asked for elections by 30 September 2024 and for statehood as soon as possible.",
+   "k": "After 5 August 2019",
+   "h": "Supreme Court, 11 December 2023",
+   "t": "Upheld the abrogation, and asked for elections by 30 September 2024 and early statehood.",
    "s": [
     [
-     "Supreme Court Observer, judgment summary",
-     "https://www.scobserver.in/reports/abrogation-of-article-370-judgement-summary/"
+     "Article 370 judgment, 2023",
+     "https://api.sci.gov.in/supremecourt/2019/29796/29796_2019_1_1501_49019_Judgement_11-Dec-2023.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "What the Court did not decide",
-   "t": "It left open whether a State can be turned fully into a Union Territory. Justice Kaul suggested a truth and reconciliation commission.",
+   "k": "After 5 August 2019",
+   "h": "New representation",
+   "t": "Nine seats reserved for Scheduled Tribes for the first time. 24 seats are kept for Pakistan-occupied Kashmir.",
    "s": [
     [
-     "Supreme Court Observer, judgment summary",
-     "https://www.scobserver.in/reports/abrogation-of-article-370-judgement-summary/"
+     "Home Minister in Rajya Sabha, December 2023",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1985409"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "After: legal position",
-   "t": "The whole Constitution applies. The State became two Union Territories, and domicile (15 years of residence) replaced “permanent resident”.",
+   "k": "Actions for the mainstream",
+   "h": "Grassroots democracy",
+   "t": "From 90 legislators and 6 MPs to 34,262 elected representatives, says the Home Minister.",
    "s": [
     [
-     "Supreme Court Observer, judgment summary",
-     "https://www.scobserver.in/reports/abrogation-of-article-370-judgement-summary/"
-    ],
-    [
-     "Article 35A explained",
-     "https://anantamias.com/article-35a/"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Action against separatists",
-   "t": "14 Hurriyat-linked groups were banned from 2019 to 2024. In March 2025, some constituents publicly gave up separatism.",
-   "s": [
-    [
-     "Organiser, March 2025",
-     "https://organiser.org/2025/03/28/284687/bharat/two-more-hurriyat-groups-discard-separatism-amit-shah-says-triumph-of-unity-echoing-across-kashmir/"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Impact: fewer local recruits",
-   "t": "196 local youths joined militants in 2018, 1 in 2025 and none was reported in 2026.",
-   "s": [
-    [
-     "IBTimes India, 30 Dec 2026",
-     "https://ibtimes.co.in/kashmir-ends-2026-without-single-active-local-terrorist-25-gunned-down-909620"
+     "Home Minister in Rajya Sabha, March 2025",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2113902&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Impact: less violence",
-   "t": "Terror incidents fell from 151 in 2022 to 35 in 2025. Stone-pelting is down about 99%.",
+   "k": "Actions for the mainstream",
+   "h": "Languages",
+   "t": "Dogri, Hindi and Urdu became official languages along with Kashmiri and English (last part standard text).",
    "s": [
     [
-     "Greater Kashmir, Aug 2026",
-     "https://www.greaterkashmir.com/jammu-kashmir/7-years-after-article-370-repeal-violence-in-jk-83-down-12229816"
+     "Home Minister in Rajya Sabha, March 2025",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2113902&reg=48&lang=2"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Impact: democracy",
-   "t": "Turnout was about 63% to 64% in the 2024 Assembly election. The first District Development Council polls were held in 2020.",
+   "k": "Actions for the mainstream",
+   "h": "Investment",
+   "t": "₹12,000 crore on the ground, and agreements worth ₹1.1 lakh crore in progress (March 2025).",
    "s": [
     [
-     "Legacy IAS, model answer",
-     "https://www.legacyias.com/separatism-and-militancy-in-jammu-kashmir-government-actions-pre-and-post-abrogation-status-of-articles-370-and-35a/"
+     "Home Minister in Rajya Sabha, March 2025",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2113902&reg=48&lang=2"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Impact: investment and links",
-   "t": "Proposals of over ₹1 lakh crore came under the 2021 industrial scheme. The Udhampur-Srinagar-Baramulla rail link and Chenab bridge join the Valley to the country.",
+   "k": "Positive impacts",
+   "h": "Violence",
+   "t": "Terror incidents fell from 1,587 in 2004 to 85 in 2024.",
    "s": [
     [
-     "The Week, 5 Aug 2025",
-     "https://www.theweek.in/news/india/2025/08/05/article-370-abrogation-what-has-changed-in-jammu-and-kashmir-in-six-years.html"
-    ],
+     "Home Minister in Rajya Sabha, March 2025",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2113902&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Positive impacts",
+   "h": "Stone-pelting",
+   "t": "An average of 2,654 organised incidents a year in 2010 to 2014. None in 2024.",
+   "s": [
     [
-     "Legacy IAS, model answer",
-     "https://www.legacyias.com/separatism-and-militancy-in-jammu-kashmir-government-actions-pre-and-post-abrogation-status-of-articles-370-and-35a/"
+     "Home Minister in Rajya Sabha, March 2025",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2113902&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Positive impacts",
+   "h": "Local recruits",
+   "t": "In December 2026 the Home Minister said that no local terrorist remained active in the Valley.",
+   "s": [
+    [
+     "Home Minister, December 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2351744&reg=48&lang=2"
     ]
    ]
   },
   {
-   "k": "case",
-   "h": "The balance: Pahalgam, 22 April 2025",
-   "t": "26 people were killed. Violence is lower, but militants from across the border remain a threat.",
+   "k": "The balance",
+   "h": "Pahalgam, April 2025",
+   "t": "26 people were killed. The threat from across the border has not ended.",
    "s": [
     [
-     "Greater Kashmir, Aug 2026",
-     "https://www.greaterkashmir.com/jammu-kashmir/7-years-after-article-370-repeal-violence-in-jk-83-down-12229816"
+     "Home Minister on Operation Sindoor, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2150501&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Unfinished: statehood",
-   "t": "It had not been restored by the end of 2026. The Centre says it will come at the “appropriate time”.",
+   "k": "The balance",
+   "h": "Statehood",
+   "t": "The Court wanted it early. It was still pending at the end of 2026.",
    "s": [
     [
-     "Nation Press, J&K in 2026",
-     "https://www.nationpress.com/all/jandk-2026-statehood-fight-tourism-boom"
+     "Article 370 judgment, 2023",
+     "https://api.sci.gov.in/supremecourt/2019/29796/29796_2019_1_1501_49019_Judgement_11-Dec-2023.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
    "h": "A date for statehood",
-   "t": "The Supreme Court wanted it as soon as possible. A fixed timetable would build trust.",
+   "t": "A public timetable would build trust, as the Court’s direction expects.",
    "s": [
     [
-     "Supreme Court Observer, judgment summary",
-     "https://www.scobserver.in/reports/abrogation-of-article-370-judgement-summary/"
+     "Article 370 judgment, 2023",
+     "https://api.sci.gov.in/supremecourt/2019/29796/29796_2019_1_1501_49019_Judgement_11-Dec-2023.pdf"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Turn proposals into jobs",
-   "t": "Publish how many of the ₹1 lakh crore of proposals have become working units, district by district.",
+   "h": "Truth and reconciliation",
+   "t": "Set up the impartial commission that Justice Kaul suggested in 2023.",
    "s": [
     [
-     "The Week, 5 Aug 2025",
-     "https://www.theweek.in/news/india/2025/08/05/article-370-abrogation-what-has-changed-in-jammu-and-kashmir-in-six-years.html"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Healing along with security",
-   "t": "Consider Justice Kaul’s truth and reconciliation commission for all victims since the 1980s.",
-   "s": [
-    [
-     "Supreme Court Observer, judgment summary",
-     "https://www.scobserver.in/reports/abrogation-of-article-370-judgement-summary/"
+     "Article 370 judgment, 2023",
+     "https://api.sci.gov.in/supremecourt/2019/29796/29796_2019_1_1501_49019_Judgement_11-Dec-2023.pdf"
     ]
    ]
   }
  ],
  "cse-mains-2026-gs3-20": [
   {
-   "k": "data",
-   "h": "Counterfeit currency today",
-   "t": "2,29,746 fake notes were found in banks in 2025-26. Fake ₹500 notes rose 20.5% to 1,41,907, and make up 61.8% of all.",
+   "k": "Counterfeit currency",
+   "h": "RBI figures",
+   "t": "2,29,746 fake notes were found in banks in 2025-26. Police seizures are not in this count.",
    "s": [
     [
-     "RBI Annual Report 2025-26, as reported",
-     "https://www.niftytrader.in/markets/fake-rs-500-notes-record-61-percent-rbi/"
+     "RBI Annual Report 2025-26, currency",
+     "https://www.rbi.org.in/Scripts/AnnualReportPublications.aspx?Id=1468"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Route and link to terror",
-   "t": "Networks through Pakistan, Nepal, Dubai and Bangladesh bring in fake notes. Analysts believe that Pakistan’s ISI helps to print them for terror groups.",
+   "k": "Counterfeit currency",
+   "h": "Law",
+   "t": "Under UAPA, making or smuggling high-quality fake Indian notes is itself a “terrorist act”.",
    "s": [
     [
-     "SATP analysis, Eurasia Review",
-     "https://www.eurasiareview.com/16072025-india-menace-of-counterfeit-currency-analysis/"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Law: a terrorist act",
-   "t": "Under the UAPA, making or smuggling high-quality fake Indian notes is itself a “terrorist act”.",
-   "s": [
-    [
-     "SATP analysis, Eurasia Review",
-     "https://www.eurasiareview.com/16072025-india-menace-of-counterfeit-currency-analysis/"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Small sums online: Gorakhnath, 2022",
-   "t": "The attacker sent ₹6.69 lakh to ISIS through PayPal in 44 transfers.",
-   "s": [
-    [
-     "Manorama Yearbook on the FATF report",
-     "https://www.manoramayearbook.in/current-affairs/world/2025/07/09/fatf-report-evolving-terrorist-financing-risks.html"
+     "Unlawful Activities (Prevention) Act",
+     "https://www.indiacode.nic.in/bitstream/123456789/1470/3/A1967-37.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Pulwama, 2019",
-   "t": "A key part of the explosive was bought on an e-commerce site. FATF used this as an example.",
+   "k": "Counterfeit currency",
+   "h": "New method",
+   "t": "In February 2025, Revenue Intelligence caught groups importing security paper and printing notes inside India.",
    "s": [
     [
-     "Manorama Yearbook on the FATF report",
-     "https://www.manoramayearbook.in/current-affairs/world/2025/07/09/fatf-report-evolving-terrorist-financing-risks.html"
+     "Revenue Intelligence, February 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2105246&reg=48&lang=2"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Laundering: many cases, few convictions",
-   "t": "The ED registered 4,622 cases in five years up to 2025-26. There were 43 convictions.",
+   "k": "Money laundering and terror",
+   "h": "State support",
+   "t": "India’s 2022 risk study calls Pakistan’s sponsorship a high-risk source of terror funds.",
    "s": [
     [
-     "Parliament reply on ED cases (The Wire)",
-     "https://m.thewire.in/article/law/cases-under-pmla-by-enforcement-directorate-rose-to-four-year-high-in-2025-26-parliament-told/amp"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "report",
-   "h": "International law",
-   "t": "UN Convention on terror financing (1999), Security Council Resolution 1373 (2001), and the 1267 list, which freezes assets.",
-   "s": [
-    [
-     "Terror financing notes, 2026",
-     "https://digitallylearn.com/internal-security/terror-financing-fatf-hawala-counterfeit-currency/"
+     "PIB note on FATF, 2025",
+     "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=154898&ModuleId=3&reg=48&lang=2"
     ]
    ]
   },
   {
-   "k": "practice",
-   "h": "International cooperation",
-   "t": "The Egmont Group links financial intelligence units. “No Money for Terror” meetings were held in Paris, Melbourne, New Delhi (2022) and Munich (2025).",
+   "k": "Money laundering and terror",
+   "h": "Small cells, small sums",
+   "t": "FATF: groups now rely on self-financed cells, crowdfunding and social media, along with cash and hawala.",
    "s": [
     [
-     "Terror financing notes, 2026",
-     "https://digitallylearn.com/internal-security/terror-financing-fatf-hawala-counterfeit-currency/"
-    ]
-   ]
-  },
-  {
-   "k": "report",
-   "h": "FATF’s role: the rules",
-   "t": "Its 40 Recommendations are the world standard. No. 5 makes terror funding a crime, No. 6 freezes assets, and No. 8 protects non-profits from misuse.",
-   "s": [
-    [
-     "FATF Recommendations explained",
-     "https://complead.ai/blog/fatf-recommendations"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "FATF’s role: pressure",
-   "t": "22 places were on the grey list after October 2026. The black list has North Korea, Iran and Myanmar.",
-   "s": [
-    [
-     "Terror financing notes, 2026",
-     "https://digitallylearn.com/internal-security/terror-financing-fatf-hawala-counterfeit-currency/"
+     "FATF on terror finance, July 2025",
+     "https://www.fatf-gafi.org/en/publications/Methodsandtrends/comprehensive-update-terrorist-financing-risks-2025.html"
     ],
     [
-     "FATF Recommendations explained",
-     "https://complead.ai/blog/fatf-recommendations"
+     "PIB note on FATF, 2025",
+     "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=154898&ModuleId=3&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "International action",
+   "h": "UN",
+   "t": "The 1999 convention on terror funding, and Security Council Resolutions 1267 and 1373 (standard text).",
+   "s": [
+    [
+     "PIB note on FATF, 2025",
+     "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=154898&ModuleId=3&reg=48&lang=2"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "How compliance is checked",
-   "t": "Peer review gives two marks: one for laws (40 Recommendations) and one for results (11 outcomes). Weak countries get closer follow-up.",
+   "k": "International action",
+   "h": "No Money for Terror",
+   "t": "A ministerial conference series. New Delhi hosted it in 2022 (standard text).",
    "s": [
     [
-     "FATF Recommendations explained",
-     "https://complead.ai/blog/fatf-recommendations"
+     "PIB note on FATF, 2025",
+     "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=154898&ModuleId=3&reg=48&lang=2"
     ]
    ]
   },
   {
-   "k": "report",
-   "h": "India’s evaluation, 2024",
-   "t": "37 of 40 Recommendations are Compliant or Largely Compliant. The rating was only “Moderate” on punishing laundering and terror funding.",
+   "k": "Role of FATF",
+   "h": "Who",
+   "t": "Set up in 1989 by the G7 in Paris. India joined in 2010. Over 200 jurisdictions follow its standards.",
    "s": [
     [
-     "MP-IDSA on India’s 2024 evaluation",
-     "https://idsa.in/publisher/issuebrief/indias-mutual-evaluation-report-2024-assessment-and-implications"
+     "PIB note on FATF, 2025",
+     "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=154898&ModuleId=3&reg=48&lang=2"
     ]
    ]
   },
   {
-   "k": "report",
-   "h": "FATF, July 2025",
-   "t": "69% of jurisdictions are weak in investigating and convicting terror funding. FATF also said that State funding of terror breaks its standards.",
+   "k": "Role of FATF",
+   "h": "Grey list",
+   "t": "18 places after October 2026, including Nepal, Kuwait and Vietnam. They must fix gaps by agreed dates.",
    "s": [
     [
-     "FATF report on terror financing risks, July 2025",
-     "https://fiaumalta.org/app/uploads/2025/07/Jul-2025-Comprehensive-Update-on-Terrorist-Financing-Risks.pdf"
+     "FATF grey list, October 2026",
+     "https://www.fatf-gafi.org/content/fatf-gafi/en/publications/High-risk-and-other-monitored-jurisdictions/increased-monitoring-october-2026.html"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "case",
-   "h": "Pakistan and the grey list",
-   "t": "Listed in 2008, 2012 and 2018, and removed in October 2022. After Pahalgam, FATF said that such attacks need money and the means to move it.",
+   "k": "Role of FATF",
+   "h": "How it checks",
+   "t": "Peer review of the law on paper and of real results. Weak countries get closer follow-up.",
    "s": [
     [
-     "FATF on Pahalgam, June 2025",
-     "https://kashmirreader.com/2025/06/17/fatf-condemns-pahalgam-attack/"
+     "Finance Ministry on the FATF report, 2024",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2056773"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Role of FATF",
+   "h": "Weak spot worldwide",
+   "t": "69% of places reviewed had serious gaps in investigating and punishing terror funding.",
+   "s": [
+    [
+     "FATF on terror finance, July 2025",
+     "https://www.fatf-gafi.org/en/publications/Methodsandtrends/comprehensive-update-terrorist-financing-risks-2025.html"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "India’s own report, 2024",
+   "h": "Good and bad",
+   "t": "India is in “regular follow-up”, the best class. But it must finish trials and punish terror financiers.",
+   "s": [
+    [
+     "Finance Ministry on the FATF report, 2024",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2056773"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Special courts for laundering",
-   "t": "Set time limits for PMLA trials, since FATF marks results and not only laws.",
+   "h": "Finish the trials",
+   "t": "More special courts and prosecutors for money laundering and terror funding cases.",
    "s": [
     [
-     "MP-IDSA on India’s 2024 evaluation",
-     "https://idsa.in/publisher/issuebrief/indias-mutual-evaluation-report-2024-assessment-and-implications"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Watch small digital payments",
-   "t": "Get payment apps and online sellers to report unusual orders of explosive materials.",
-   "s": [
-    [
-     "Manorama Yearbook on the FATF report",
-     "https://www.manoramayearbook.in/current-affairs/world/2025/07/09/fatf-report-evolving-terrorist-financing-risks.html"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Better notes, faster alerts",
-   "t": "Share fake-note patterns from banks with border police every week through the FICN group.",
-   "s": [
-    [
-     "Terror financing notes, 2026",
-     "https://digitallylearn.com/internal-security/terror-financing-fatf-hawala-counterfeit-currency/"
+     "Finance Ministry on the FATF report, 2024",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2056773"
     ]
    ]
   },
   {
    "k": "way",
    "h": "Name State sponsors",
-   "t": "Work with partners to make State funding of terror a separate ground for grey-listing.",
+   "t": "Press FATF to treat State funding of terror as a ground for listing (our suggestion).",
    "s": [
     [
-     "FATF report on terror financing risks, July 2025",
-     "https://fiaumalta.org/app/uploads/2025/07/Jul-2025-Comprehensive-Update-on-Terrorist-Financing-Risks.pdf"
+     "PIB note on FATF, 2025",
+     "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=154898&ModuleId=3&reg=48&lang=2"
     ]
    ]
   }
