@@ -1,7 +1,8 @@
 import { Analytics } from '@vercel/analytics/react'
 
 // Vercel Web Analytics: counts visitors and page views. Runs only on upscatlas.in, like the Google tag in index.html.
-const LIVE = /(^|\.)upscatlas\.in$/.test(window.location.hostname)
+// The counter lives on Vercel's servers, so the copy built for Cloudflare leaves it out.
+const LIVE = import.meta.env.VITE_HOST !== 'cloudflare' && /(^|\.)upscatlas\.in$/.test(window.location.hostname)
 
 // Never send query strings, hashes, or the ids in private links (group invites, groups, notes).
 export function cleanUrl(href) {

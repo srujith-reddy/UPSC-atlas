@@ -1,0 +1,13 @@
+# How long a browser keeps each kind of file. The most exact rule wins: "!" first takes away what a wider rule set.
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+/data/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+/data/terrain/*
+  ! Cache-Control
+  Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
+  Access-Control-Allow-Origin: *
+/fonts/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+https://:project.:account.workers.dev/*
+  X-Robots-Tag: noindex

@@ -1,0 +1,13 @@
+{
+  // The site on Cloudflare. deploy-cloudflare.ps1 builds dist/ and sends it.
+  "name": "upsc-atlas",
+  "main": "cloudflare/worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./dist/",
+    "binding": "ASSETS",
+    "html_handling": "drop-trailing-slash", // /mains opens dist/mains/index.html, and /mains/ goes to /mains
+    "not_found_handling": "none"
+  }
+}
