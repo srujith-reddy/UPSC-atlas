@@ -30,7 +30,7 @@ export const SECTIONS = [
   [/^\/essentials\/economy/, 'economy', 'Economy'], [/^\/essentials\/museum/, 'museum', 'Art & Culture museum'],
   [/^\/essentials\/polity/, 'polity', 'Polity: how it works'], [/^\/essentials\/look-alikes/, 'look-alikes', 'Look-alikes'],
   [/^\/geography/, 'geography', 'Geography in 3D'], [/^\/notes/, 'notes', 'Notes'], [/^\/groups/, 'groups', 'Study groups'],
-  [/^\/account/, 'account', 'My progress and sign-in'], [/^\/about/, 'about', 'About'],
+  [/^\/account/, 'account', 'My progress and sign-in'], [/^\/about/, 'about', 'About'], [/^\/privacy/, 'privacy', 'Privacy'],
 ]
 
 // iPads call themselves Macs, but no Mac has a touch screen; Android tablets leave out the word "Mobile"

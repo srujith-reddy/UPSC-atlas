@@ -1,15 +1,24 @@
 import logo from '../logo.svg'
 import { useEffect, useMemo, useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Link, useLocation, useNavigate } from 'react-router-dom'
 import { useAccount } from '../AccountContext.jsx'
 import { loadLeaderboard, loadMyActivity, loadMyCalendar, localActivity } from '../progress.js'
 import { ActivityPanel, toDays } from '../activity/ActivityCalendar.jsx'
 import { unsavedToday } from '../studyTime.js'
 import { groupProgress, myGroups } from '../groups/api.js'
 import { OPTIONAL_LITERATURES, OPTIONAL_SUBJECTS } from '../optionals.js'
+import { clearProblem, signInProblem, takePage, useAuthOptions } from '../authOptions.js'
+import './account.css'
 
 export default function Account() {
   const { user, loading, configured, recovering } = useAccount()
+  const navigate = useNavigate()
+  // back from Google: on to the page they were on
+  useEffect(() => {
+    if (!user || recovering) return
+    const page = takePage()
+    if (page) navigate(page, { replace: true })
+  }, [user, recovering, navigate])
   const body = !configured ? <AuthShell><Unavailable /></AuthShell>
     : loading ? <p className="acct-loading" role="status"><span className="acct-spinner" aria-hidden /> Loading your account…</p>
     : recovering ? <AuthShell><NewPassword /></AuthShell>
@@ -61,27 +70,49 @@ const ACTIONS = { signin: 'Sign in', signup: 'Create account' }
 
 export function AccountForm() {
   const { authenticate } = useAccount()
-  // /account?signup=1 (from the save-your-progress prompt) opens on Create account
-  const [action, setAction] = useState(() => (new URLSearchParams(window.location.search).has('signup') ? 'signup' : 'signin')) // signin | signup | forgot
+  const options = useAuthOptions()
+  const navigate = useNavigate()
+  const { pathname } = useLocation()
+  // /account?signup=1 (from the save-your-progress prompt) opens on Create account, ?forgot=1 on Reset your password
+  const [action, setAction] = useState(() => (new URLSearchParams(window.location.search).has('signup') ? 'signup'
+    : new URLSearchParams(window.location.search).has('forgot') ? 'forgot' : 'signin')) // signin | signup | forgot
   const [verification, setVerification] = useState(null)
+  const [resetFor, setResetFor] = useState(null) // the email a reset code was sent to
   const [busy, setBusy] = useState(false)
-  const [error, setError] = useState('')
-  const [message, setMessage] = useState('')
+  const [error, setError] = useState(signInProblem)
   const signingUp = action === 'signup'
   const forgot = action === 'forgot'
 
-  const switchTo = (next) => { setAction(next); setError(''); setMessage('') }
+  useEffect(clearProblem, []) // shown once
+  // coming back with the browser's Back button from Google must not leave the buttons switched off
+  useEffect(() => {
+    const wake = (event) => { if (event.persisted) setBusy(false) }
+    window.addEventListener('pageshow', wake)
+    return () => window.removeEventListener('pageshow', wake)
+  }, [])
+
+  const switchTo = (next) => { setAction(next); setError('') }
+
+  async function google() {
+    setBusy(true)
+    setError('')
+    try {
+      await authenticate('google')
+    } catch (failure) {
+      setError(failure.message)
+      setBusy(false)
+    }
+  }
 
   async function submit(event) {
     event.preventDefault()
     const form = new FormData(event.currentTarget)
     setBusy(true)
     setError('')
-    setMessage('')
     try {
       const result = await authenticate(action, Object.fromEntries(form))
       if (result.verification) setVerification(result.verification)
-      if (forgot) setMessage('If an account exists for this email, a link to set a new password is on its way. Open it on this device.')
+      if (forgot) setResetFor(String(form.get('email')).trim().toLowerCase())
     } catch (failure) {
       setError(failure.message)
     } finally {
@@ -93,10 +124,12 @@ export function AccountForm() {
     return <VerifyEmail verification={verification} onBack={() => { setError(''); setVerification(null) }} />
   }
 
+  if (resetFor) return <ResetCode email={resetFor} onBack={() => { setError(''); setResetFor(null) }} />
+
   return (
     <section className="auth__card">
       <h1 className="auth__title">{forgot ? 'Reset your password' : signingUp ? 'Create your account' : 'Welcome back'}</h1>
-      <p className="auth__sub">{forgot ? 'Enter your account email and we will send you a link to set a new password.'
+      <p className="auth__sub">{forgot ? 'Enter the email of your account and we will send you a code.'
         : signingUp ? 'Takes a few seconds. Your progress starts saving right away.'
         : 'Sign in to pick up your practice and test history where you left off.'}</p>
       {!forgot && (
@@ -109,6 +142,10 @@ export function AccountForm() {
           ))}
         </div>
       )}
+      {!forgot && options.google && <>
+        <button type="button" className="auth__google" disabled={busy} onClick={google}><GoogleMark /> Continue with Google</button>
+        <div className="auth__divider"><span>or with email</span></div>
+      </>}
       <form className="account__form" key={action} onSubmit={submit}>
         {signingUp && <ProfileFields />}
         <Field label="Email"><input name="email" autoComplete="email" type="email" required maxLength={254} placeholder="you@example.com" /></Field>
@@ -118,17 +155,22 @@ export function AccountForm() {
               minLength={signingUp ? 8 : undefined} />
           </Field>
         )}
+        {action === 'signin' && options.reset && (
+          <button type="button" className="auth__forgot" disabled={busy}
+            onClick={() => (pathname === '/account' ? switchTo('forgot') : navigate('/account?forgot=1'))}>Forgot password?</button>
+        )}
         {error && <p className="auth__msg auth__msg--error" role="alert">{error}</p>}
-        {message && <p className="auth__msg" role="status">{message}</p>}
         <button className="btn btn--primary auth__submit" disabled={busy}>
-          {busy ? <><span className="acct-spinner" aria-hidden /> Please wait…</> : forgot ? 'Send reset link' : ACTIONS[action]}
+          {busy ? <><span className="acct-spinner" aria-hidden /> Please wait…</> : forgot ? 'Send code' : ACTIONS[action]}
         </button>
       </form>
-      {/* "Forgot password?" is hidden: without an email sender, reset emails don't reach users.
-          To bring it back once SMTP is set up in Supabase, show a button that calls switchTo('forgot'). */}
-      <div className="auth__divider"><span>or</span></div>
-      <Link className="auth__guest" to="/">Continue as guest <span aria-hidden>→</span></Link>
-      <p className="auth__fine">Guest practice stays in this browser only.</p>
+      {forgot && <div className="account__verify-actions"><button className="btn" type="button" disabled={busy} onClick={() => switchTo('signin')}>Back to sign in</button></div>}
+      {signingUp && <p className="auth__fine"><Link to="/privacy">What we keep, and why</Link></p>}
+      {!forgot && <>
+        <div className="auth__divider"><span>or</span></div>
+        <Link className="auth__guest" to="/">Continue as guest <span aria-hidden>→</span></Link>
+        <p className="auth__fine">Guest practice stays in this browser only.</p>
+      </>}
     </section>
   )
 }
@@ -171,6 +213,61 @@ function ProfileFields() {
         </Field>
       </div>
     </>
+  )
+}
+
+function GoogleMark() {
+  return (
+    <svg viewBox="0 0 48 48" width="18" height="18" aria-hidden>
+      <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z" />
+      <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z" />
+      <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z" />
+      <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z" />
+    </svg>
+  )
+}
+
+// after "Forgot password?": the code from the email signs them in and opens "Set a new password"
+function ResetCode({ email, onBack }) {
+  const { authenticate } = useAccount()
+  const [busy, setBusy] = useState(false)
+  const [error, setError] = useState('')
+  const [message, setMessage] = useState('')
+
+  async function request(action, body) {
+    setBusy(true)
+    setError('')
+    setMessage('')
+    try {
+      await authenticate(action, { ...body, email })
+      if (action === 'forgot') setMessage('A new code was sent. Use the newest one.')
+    } catch (failure) {
+      setError(failure.message)
+    } finally {
+      setBusy(false)
+    }
+  }
+
+  return (
+    <section className="auth__card">
+      <h1 className="auth__title">Check your email</h1>
+      <p className="auth__sub">If <strong>{email}</strong> has an account, a code is on its way. It can take a minute; look in your spam folder too.</p>
+      <form className="account__form" onSubmit={(event) => {
+        event.preventDefault()
+        request('resetCode', Object.fromEntries(new FormData(event.currentTarget)))
+      }}>
+        <Field label="Code from the email">
+          <input name="code" inputMode="numeric" autoComplete="one-time-code" pattern="[0-9]{6,10}" maxLength={10} required autoFocus />
+        </Field>
+        {error && <p className="auth__msg auth__msg--error" role="alert">{error}</p>}
+        {message && <p className="auth__msg" role="status">{message}</p>}
+        <button className="btn btn--primary auth__submit" disabled={busy}>{busy ? 'Please wait…' : 'Continue'}</button>
+      </form>
+      <div className="account__verify-actions">
+        <button className="btn" type="button" disabled={busy} onClick={() => request('forgot')}>Send a new code</button>
+        <button className="btn" type="button" disabled={busy} onClick={onBack}>Back</button>
+      </div>
+    </section>
   )
 }
 

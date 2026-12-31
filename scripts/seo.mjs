@@ -68,6 +68,7 @@ const PAGES = [
   ['/prelims/practice/which-box', 'Which box? An economy card game for UPSC Prelims: revenue or capital, current or capital account, counted in GDP or not, asset or liability, direct or indirect tax, with a full explanation for every card.', 0.7],
   ['/mains', 'UPSC Mains GS PYQs 2011–2026: every question by syllabus pointer, micro-theme, year, theme and subject.', 0.8],
   ['/about', 'About UPSCAtlas, a free and focused workspace for UPSC Civil Services aspirants.', 0.4],
+  ['/privacy', 'What UPSCAtlas keeps about you, why, and how to have it deleted.', 0.2],
 ]
 
 // Personal pages: kept out of search results with a noindex tag (not robots.txt,

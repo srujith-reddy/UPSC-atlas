@@ -2,6 +2,7 @@ import { createContext, useContext, useEffect, useRef, useState } from 'react'
 import { supabase } from './supabase.js'
 import { syncLocalRecall } from './progress.js'
 import { isOptionalSubject } from './optionals.js'
+import { rememberPage } from './authOptions.js'
 
 // Accounts run on Supabase: Supabase Auth handles sign-up, passwords and email verification, and the
 // practice / tests tables (supabase/schema.sql) keep each user's progress behind row level security.
@@ -164,9 +165,21 @@ export function AccountProvider({ children }) {
       check(await supabase.auth.resetPasswordForEmail(email, { redirectTo: redirectTo() }))
       return {}
     }
+    if (action === 'google') {
+      rememberPage()
+      check(await supabase.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: redirectTo() } })) // leaves the site
+      return {}
+    }
+    if (action === 'resetCode') {
+      const code = typeof credentials.code === 'string' ? credentials.code.trim() : ''
+      if (!/^\d{6,10}$/.test(code)) throw new Error('Enter the code from your email.')
+      check(await supabase.auth.verifyOtp({ email, token: code, type: 'recovery' })) // opens "Set a new password"
+      return {}
+    }
     if (action === 'newPassword') {
       if (typeof password !== 'string' || password.length < 8 || password.length > 128) throw new Error('Use at least 8 characters.')
       check(await supabase.auth.updateUser({ password }))
+      await supabase.auth.signOut({ scope: 'others' }).catch(() => {}) // whoever knew the old password is signed out
       setRecovering(false)
       return {}
     }

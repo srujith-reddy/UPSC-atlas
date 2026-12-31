@@ -23,6 +23,7 @@
     '/account': 'Account & Progress',
     '/groups': 'Study Groups',
     '/about': 'About',
+    '/privacy': 'Privacy',
     '/mains': 'Mains PYQs 2011–2026',
     '/essentials': 'Essentials',
     '/prelims/daily': 'Daily 10: Ten UPSC Prelims Questions a Day',
