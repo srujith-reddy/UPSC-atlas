@@ -2839,124 +2839,124 @@
  ],
  "cse-mains-2014-gs3-02": [
   {
-   "k": "data",
-   "h": "What we miss: skills",
-   "t": "Only 4.2% of workers have formal training, and just 48% of ITI seats are filled.",
+   "k": "What we are missing",
+   "h": "Employability",
+   "t": "Only 56.35% of young people tested were job-ready in 2026. It was 46.2% in 2022.",
    "s": [
     [
-     "Drishti IAS: Labour Force Survey 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/periodic-labour-force-survey-2025"
-    ],
-    [
-     "Drishti IAS: The middle-income trap",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-growth-challenge-the-middle-income-trap"
+     "Careers360 on the India Skills Report 2026",
+     "https://news.careers360.com/india-skills-report-2026-employability-56-35-pc-ai-tools-digital-gig-economy-workforce-global-talent-hub"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "What we miss: jobs for graduates",
-   "t": "Nearly 40% of graduates aged 15 to 25 are without work.",
+   "k": "What we are missing",
+   "h": "Formal training",
+   "t": "Just 4.2% of people aged 15 to 59 have it.",
    "s": [
     [
-     "Drishti IAS: India’s jobs scene, July 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/evaluating-indias-employment-scenario"
+     "PIB on the labour survey (PLFS), 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246009&lang=1&reg=3"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "What we miss: women",
-   "t": "44.4% of women outside the labour force say that child care and housework hold them back.",
+   "k": "What we are missing",
+   "h": "Weak schemes",
+   "t": "41% of certified PMKVY trainees were placed, says CAG.",
    "s": [
     [
-     "Drishti IAS: Labour Force Survey 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/periodic-labour-force-survey-2025"
+     "PRS on the CAG audit of PMKVY",
+     "https://prsindia.org/policy/report-summaries/skill-development-under-pm-kaushal-vikas-yojana"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Time is short",
-   "t": "The bulge of young people will pass, and today 25% of youth are not in work, study or training.",
+   "k": "What we are missing",
+   "h": "Women",
+   "t": "Only 40% are in the workforce or looking for work.",
    "s": [
     [
-     "Drishti IAS: Labour Force Survey 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/periodic-labour-force-survey-2025"
+     "PIB on the labour survey (PLFS), 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246009&lang=1&reg=3"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Where jobs can come from: electronics",
-   "t": "About 25 lakh jobs in ten years.",
+   "k": "Where jobs will come from",
+   "h": "Need",
+   "t": "78.5 lakh non-farm jobs a year till 2030.",
    "s": [
     [
-     "Drishti IAS: Semicon 2.0",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/cabinet-approves-semicon-20"
+     "Economic Survey 2023-24 on jobs",
+     "https://www.indiabudget.gov.in/budget2024-25/economicsurvey/doc/eschapter/echap08.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Where jobs can come from: textiles",
-   "t": "The sector employs 4.5 crore people, but clothing exports fell from 15.5 to 14.5 billion dollars in 2019-24.",
+   "k": "Where jobs will come from",
+   "h": "Clothes and shoes",
+   "t": "23.9 jobs for each ₹1 lakh invested in apparel.",
    "s": [
     [
-     "Drishti IAS: India’s textile industry",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-s-textile-industry"
+     "Economic Survey 2016-17 on clothes and shoes",
+     "https://www.indiabudget.gov.in/budget2017-2018/es2016-17/echap07.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Other sources",
-   "t": "Construction, tourism, care work and green energy.",
+   "k": "Where jobs will come from",
+   "h": "Care work",
+   "t": "Public spending of 2% of GDP can create 1.1 crore jobs, 70% for women.",
    "s": [
     [
-     "Drishti IAS: Growth and jobs, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/bridging-the-gap-between-growth-and-employment-in-india"
+     "Policy brief on the care economy, 2024",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/mar/doc202435319501.pdf"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Where jobs will come from",
+   "h": "Food processing",
+   "t": "The Economic Survey names it with care work as the two best bets.",
+   "s": [
+    [
+     "Economic Survey 2023-24 on jobs",
+     "https://www.indiabudget.gov.in/budget2024-25/economicsurvey/doc/eschapter/echap08.pdf"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
    "h": "Learn on the job",
-   "t": "Paid apprenticeships in small firms, with the stipend shared by the State.",
+   "t": "Add a paid apprenticeship to every degree (our suggestion).",
    "s": [
     [
-     "Drishti IAS: India’s education and job crisis",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/addressing-indias-education-and-job-crisis"
+     "PRS on the CAG audit of PMKVY",
+     "https://prsindia.org/policy/report-summaries/skill-development-under-pm-kaushal-vikas-yojana"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Courses by local demand",
-   "t": "Change ITI trades each year by what nearby firms need.",
+   "h": "Ask local firms",
+   "t": "Let district industry choose the courses taught (our suggestion).",
    "s": [
     [
-     "Drishti IAS: The middle-income trap",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-growth-challenge-the-middle-income-trap"
+     "PRS on the CAG audit of PMKVY",
+     "https://prsindia.org/policy/report-summaries/skill-development-under-pm-kaushal-vikas-yojana"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Hostels and safe transport",
-   "t": "Build worker hostels for women near industrial parks.",
-   "s": [
-    [
-     "Drishti IAS: Labour Force Survey 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/periodic-labour-force-survey-2025"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2014-gs2-07": [
@@ -3196,239 +3196,269 @@
  ],
  "cse-mains-2014-gs3-04": [
   {
-   "k": "committee",
-   "h": "The survey",
-   "t": "The All India Rural Credit Survey (Gorwala Committee, 1954) said that cooperation had failed, but must succeed. It led to the State Bank in 1955.",
+   "k": "The survey and its lesson",
+   "h": "1951 finding",
+   "t": "Cooperatives gave only 3.1% of village credit. Non-institutional lenders gave 92.8%.",
    "s": [
     [
-     "Law Institute: Rural Credit Survey, 1954",
-     "https://thelaw.institute/co-operation-genesis-principles-values-growth-and-development/revolutionizing-rural-credit-1954-india-survey/"
-    ],
-    [
-     "Drishti IAS: Rural credit, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/strengthening-rural-credit-for-inclusive-growth-in-india"
+     "RBI speech on rural cooperatives, 2016",
+     "https://www.rbi.org.in/scripts/BS_ViewBulletin.aspx?Id=16109"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Cooperatives today",
-   "t": "They give nearly 20% of farm credit, though PACS cover about 90% of villages.",
+   "k": "The survey and its lesson",
+   "h": "Famous line",
+   "t": "“Cooperation has failed. But, cooperation must succeed.”",
    "s": [
     [
-     "Drishti IAS: India’s cooperatives, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reimagining-indias-cooperative-sector-for-the-21st-century"
-    ],
-    [
-     "Drishti IAS: Primary credit societies",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/primary-agricultural-credit-societies-2"
+     "RBI speech on rural cooperatives, 2016",
+     "https://www.rbi.org.in/scripts/BS_ViewBulletin.aspx?Id=16109"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Constraint: weak societies",
-   "t": "Only 47,297 of 1.02 lakh PACS made a profit in March 2021.",
+   "k": "The survey and its lesson",
+   "h": "Peak",
+   "t": "Their share grew to 28.6% in 1981 and was 27.3% in 2002.",
    "s": [
     [
-     "Drishti IAS: Primary credit societies",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/primary-agricultural-credit-societies-2"
+     "RBI speech on rural cooperatives, 2016",
+     "https://www.rbi.org.in/scripts/BS_ViewBulletin.aspx?Id=16109"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Constraint: money-lenders remain",
-   "t": "Only 51% of rural homes depend fully on formal credit.",
+   "k": "Why cooperatives suit villages",
+   "h": "Near and known",
+   "t": "Members know who can repay (our reading).",
    "s": [
     [
-     "Drishti IAS: Rural credit, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/strengthening-rural-credit-for-inclusive-growth-in-india"
+     "RBI speech on rural cooperatives, 2016",
+     "https://www.rbi.org.in/scripts/BS_ViewBulletin.aspx?Id=16109"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Constraint: who is left out",
-   "t": "Tenants without papers, and members, who are only half of rural homes.",
+   "k": "Problems of farm lenders",
+   "h": "Politics",
+   "t": "Loan waivers and nominated boards hurt repayment (standard text).",
    "s": [
     [
-     "Drishti IAS: Primary credit societies",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/primary-agricultural-credit-societies-2"
+     "RBI speech on rural cooperatives, 2016",
+     "https://www.rbi.org.in/scripts/BS_ViewBulletin.aspx?Id=16109"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Problems of farm lenders",
+   "h": "Tenants",
+   "t": "No land paper means no loan (standard text).",
+   "s": [
+    [
+     "PIB on rural credit, July 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026716922701.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Problems of farm lenders",
+   "h": "Small loans cost more",
+   "t": "Many tiny accounts, far from the branch (standard text).",
+   "s": [
+    [
+     "PIB on rural credit, July 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026716922701.pdf"
     ]
    ]
   },
   {
-   "k": "case",
-   "h": "Technology: e-KCC",
-   "t": "Jan Samarth and e-KCC give loans with digital land records.",
+   "k": "Technology",
+   "h": "PACS online",
+   "t": "65,125 societies are on common software, out of 79,630 cleared.",
    "s": [
     [
-     "Drishti IAS: Rural credit, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/strengthening-rural-credit-for-inclusive-growth-in-india"
+     "PIB, Cooperation year review, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2352557&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "What success looks like: Amul",
-   "t": "36 lakh milk producers own it, and about 80% of the price reaches them.",
+   "k": "Technology",
+   "h": "Satellite and land data",
+   "t": "They help judge a crop without a visit (our reading).",
    "s": [
     [
-     "Drishti IAS: India’s cooperatives, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reimagining-indias-cooperative-sector-for-the-21st-century"
+     "PIB on rural credit, July 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026716922701.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Technology",
+   "h": "Result",
+   "t": "51% of rural homes in a 2026 survey borrow only from formal sources.",
+   "s": [
+    [
+     "PIB on rural credit, July 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026716922701.pdf"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Computer accounts for each PACS",
-   "t": "Link them to NABARD, with a yearly public audit.",
+   "h": "Loan on the crop, not the land",
+   "t": "Lend to tenants against a warehouse receipt (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Primary credit societies",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/primary-agricultural-credit-societies-2"
+     "PIB on rural credit, July 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026716922701.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Lend against stored crop",
-   "t": "Use e-warehouse receipts, so that farmers need not sell at harvest.",
+   "h": "Elections on time",
+   "t": "Hold back aid to societies that delay polls (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Rural credit, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/strengthening-rural-credit-for-inclusive-growth-in-india"
+     "PIB, Cooperation year review, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2352557&reg=48&lang=2"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Cover tenants",
-   "t": "Loan on a crop certificate by the panchayat, and not on land title (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Rural credit, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/strengthening-rural-credit-for-inclusive-growth-in-india"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2014-gs3-06": [
   {
-   "k": "data",
-   "h": "For capitalism: growth",
-   "t": "After 1991, FDI crossed one trillion dollars and poverty fell.",
+   "k": "What capitalism gave",
+   "h": "Growth and choice",
+   "t": "After 1991, phones, cars and flights reached the middle class (standard text).",
    "s": [
     [
-     "Drishti IAS: One trillion dollars of FDI",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-surpasses-usd-1-trillion-in-fdi"
-    ],
-    [
-     "Drishti IAS: World Bank poverty brief, Oct 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/world-banks-india-poverty-and-equity-brief"
+     "Economic Survey 2025-26 on growth",
+     "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap01.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Against: gaps",
-   "t": "The world’s bottom half owns 2% of its wealth.",
+   "k": "What capitalism gave",
+   "h": "Less poverty",
+   "t": "24.82 crore Indians left multidimensional poverty in nine years.",
    "s": [
     [
-     "Drishti IAS: Human Development Report 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/undp-human-development-report-2026"
+     "PIB on multidimensional poverty, 2024",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1996271"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Against: short-term view",
-   "t": "Firms gain today, while nature and future users pay.",
+   "k": "Where it fails",
+   "h": "Gap",
+   "t": "The top 10% get about 58% of income. The bottom half gets 15%.",
    "s": [
     [
-     "Drishti IAS: Human Development Report 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/undp-human-development-report-2026"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "India’s chosen path",
-   "t": "A mixed economy. Articles 38 and 39 ask the State to reduce inequality and stop concentration of wealth.",
-   "s": [
-    [
-     "Drishti IAS: Directive Principles",
-     "https://www.drishtiias.com/to-the-points/Paper2/directive-principles-of-state-policy-dpsp"
+     "Scroll on the World Inequality Report 2026",
+     "https://scroll.in/latest/1089182/scroll_in"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "A third way: Amul",
-   "t": "36 lakh producers own it. It competes in the market and shares the gain.",
+   "k": "Where it fails",
+   "h": "Short sight",
+   "t": "The 2008 crash came from chasing quick profit (standard text).",
    "s": [
     [
-     "Drishti IAS: India’s cooperatives, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reimagining-indias-cooperative-sector-for-the-21st-century"
+     "Scroll on the World Inequality Report 2026",
+     "https://scroll.in/latest/1089182/scroll_in"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Correction by law",
-   "t": "Large companies must spend 2% of profit on CSR.",
+   "k": "Where it fails",
+   "h": "What it does not price",
+   "t": "Clean air, care work and rare diseases (our example).",
    "s": [
     [
-     "Drishti IAS: CSR, from compliance to impact",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/csr-from-mere-compliance-to-impact"
+     "Policy brief on the care economy, 2024",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/mar/doc202435319501.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "practice",
-   "h": "Nordic mix",
-   "t": "Open markets with high taxes and strong welfare. Iceland and Norway lead the HDI.",
+   "k": "So should India adopt it?",
+   "h": "With a guide",
+   "t": "Market for goods, state for schools, health and safety nets (our reading).",
    "s": [
     [
-     "Drishti IAS: Human Development Report 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/undp-human-development-report-2026"
+     "PIB on social spending, 2024-25",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2097869&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "So should India adopt it?",
+   "h": "Indian mix",
+   "t": "UPI is a public rail on which private apps compete.",
+   "s": [
+    [
+     "PIB on 11 years of Digital India, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026627904001.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "So should India adopt it?",
+   "h": "Constitution",
+   "t": "Article 39 asks that wealth should not gather in a few hands (standard text).",
+   "s": [
+    [
+     "PIB on social spending, 2024-25",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2097869&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Tax wealth gains fairly",
-   "t": "Tax income from assets at rates close to income from work (our suggestion).",
+   "h": "Share in growth",
+   "t": "Give workers shares in the firms that get state aid (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Human Development Report 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/undp-human-development-report-2026"
+     "Scroll on the World Inequality Report 2026",
+     "https://scroll.in/latest/1089182/scroll_in"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Workers as owners",
-   "t": "Support cooperatives and producer companies with credit and markets.",
+   "h": "Firm watchdog",
+   "t": "Act early against monopolies in digital markets (our suggestion).",
    "s": [
     [
-     "Drishti IAS: India’s cooperatives, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reimagining-indias-cooperative-sector-for-the-21st-century"
+     "PIB on 11 years of Digital India, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026627904001.pdf"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2014-gs3-07": [

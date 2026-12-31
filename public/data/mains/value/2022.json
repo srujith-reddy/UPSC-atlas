@@ -2982,231 +2982,233 @@
  ],
  "cse-mains-2022-gs3-11": [
   {
-   "k": "data",
-   "h": "The statement in figures",
-   "t": "GDP grew about 7.4% in 2025-26, but the job market response was uneven.",
+   "k": "The statement",
+   "h": "Meaning",
+   "t": "Output rose more because each worker made more than because more people worked (standard text).",
    "s": [
     [
-     "Drishti IAS: Growth and jobs, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/bridging-the-gap-between-growth-and-employment-in-india"
+     "Economic Survey 2025-26 on growth",
+     "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap01.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Why output per worker rises",
-   "t": "Growth is led by finance, IT and automated factories, which need few hands. Finance and property services grew 9.9%.",
+   "k": "The statement",
+   "h": "Proof",
+   "t": "In 2012-13 to 2019-20, labour input grew 2.3% a year and capital 7.6%.",
    "s": [
     [
-     "Drishti IAS: Growth and jobs, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/bridging-the-gap-between-growth-and-employment-in-india"
+     "Economic Survey 2025-26 on growth",
+     "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap01.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Limits: too few factory jobs",
-   "t": "Manufacturing has stayed at 14 to 17% of GVA for over twenty years.",
+   "k": "The statement",
+   "h": "Why",
+   "t": "Machines, better roads and digital tools (our reading).",
    "s": [
     [
-     "Drishti IAS: The middle-income trap",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-growth-challenge-the-middle-income-trap"
+     "Economic Survey 2025-26 on growth",
+     "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap01.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Limits: small firms stay small",
-   "t": "A US firm grows sevenfold in 40 years. An Indian firm only doubles.",
+   "k": "The problem",
+   "h": "Few good jobs",
+   "t": "43% of workers are on farms.",
    "s": [
     [
-     "Drishti IAS: The middle-income trap",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-growth-challenge-the-middle-income-trap"
+     "PIB on the labour survey (PLFS), 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246009&lang=1&reg=3"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "A model that does both",
-   "t": "Phone making: output is up nearly sevenfold in electronics, and 70% of mobile factory workers are women.",
+   "k": "The problem",
+   "h": "Contract hands",
+   "t": "Two in five factory workers are on contract.",
    "s": [
     [
-     "Drishti IAS: 12 years of Make in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/12-years-of-make-in-india"
-    ],
-    [
-     "Drishti IAS: Semicon 2.0",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/cabinet-approves-semicon-20"
+     "Business Standard on contract workers, 2024",
+     "https://business-standard.com/economy/news/40-workers-in-formal-manufacturing-sector-on-contract-in-fy23-asi-data-124110300392_1.html"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Where jobs lag behind money",
-   "t": "PLI schemes met 76% of the investment target, but 28% of the jobs target.",
+   "k": "Growth pattern that gives both",
+   "h": "Jobs per rupee",
+   "t": "Apparel gives 23.9 jobs per ₹1 lakh. Shoes give 7.7 and autos 0.3.",
    "s": [
     [
-     "Drishti IAS: NITI Aayog on PLI, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/niti-aayog-report-on-impact-assessment-of-pli-schemes"
+     "Economic Survey 2016-17 on clothes and shoes",
+     "https://www.indiabudget.gov.in/budget2017-2018/es2016-17/echap07.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Growth pattern that gives both",
+   "h": "Shift, not squeeze",
+   "t": "A farmhand who moves to a garment unit raises both jobs and productivity (our reading).",
+   "s": [
+    [
+     "Economic Survey 2016-17 on clothes and shoes",
+     "https://www.indiabudget.gov.in/budget2017-2018/es2016-17/echap07.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Growth pattern that gives both",
+   "h": "Services with hands",
+   "t": "Care, tourism and repair (our reading).",
+   "s": [
+    [
+     "Economic Survey 2023-24 on jobs",
+     "https://www.indiabudget.gov.in/budget2024-25/economicsurvey/doc/eschapter/echap08.pdf"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Reward jobs, not only output",
-   "t": "Add a jobs bonus to PLI, higher for textiles, food and leather.",
+   "h": "Bigger units",
+   "t": "Help garment firms to grow from 50 to 500 workers with cheap credit (our suggestion).",
    "s": [
     [
-     "Drishti IAS: NITI Aayog on PLI, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/niti-aayog-report-on-impact-assessment-of-pli-schemes"
+     "Economic Survey 2016-17 on clothes and shoes",
+     "https://www.indiabudget.gov.in/budget2017-2018/es2016-17/echap07.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Grow small firms",
-   "t": "Help units grow past 100 workers with simple rules and credit against bills.",
+   "h": "Skill vouchers",
+   "t": "Let workers choose the course and carry the money (our suggestion).",
    "s": [
     [
-     "Drishti IAS: The middle-income trap",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-growth-challenge-the-middle-income-trap"
+     "PRS on the CAG audit of PMKVY",
+     "https://prsindia.org/policy/report-summaries/skill-development-under-pm-kaushal-vikas-yojana"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Care, tourism and building",
-   "t": "These absorb many people while training raises their output.",
-   "s": [
-    [
-     "Drishti IAS: Growth and jobs, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/bridging-the-gap-between-growth-and-employment-in-india"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2022-gs3-02": [
   {
-   "k": "data",
-   "h": "Possible: growth cut poverty",
-   "t": "Extreme poverty fell sharply after markets opened.",
+   "k": "Is it possible under a market economy?",
+   "h": "Yes, with rules",
+   "t": "Markets create wealth. The state must spread the chance to earn it (our reading).",
    "s": [
     [
-     "Drishti IAS: World Bank poverty brief, Oct 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/world-banks-india-poverty-and-equity-brief"
+     "Economic Survey 2025-26 on growth",
+     "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap01.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Is it possible under a market economy?",
+   "h": "Proof",
+   "t": "Since 1991, growth cut poverty. 24.82 crore left it in nine years to 2022-23.",
+   "s": [
+    [
+     "PIB on multidimensional poverty, 2024",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1996271"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Is it possible under a market economy?",
    "h": "But not by itself",
-   "t": "Poorest 20% lost 53% of income in the pandemic, while the richest 20% gained 39%.",
+   "t": "Left alone, wealth gathers. The richest 1% own about 40% of it.",
    "s": [
     [
-     "Drishti IAS: K-shaped recovery",
-     "https://www.drishtiias.com/daily-news-analysis/k-shaped-economic-recovery-1"
+     "Scroll on the World Inequality Report 2026",
+     "https://scroll.in/latest/1089182/scroll_in"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "So the State must correct",
-   "t": "81 crore people get subsidised grain.",
+   "k": "Why financial inclusion helps growth",
+   "h": "Savings to work",
+   "t": "Jan Dhan accounts hold ₹3.17 lakh crore, which banks can lend.",
    "s": [
     [
-     "Drishti IAS: States and welfare spending, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/states-bear-disproportionate-share-of-indias-welfare-spending"
+     "PIB on Jan Dhan, August 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2303643&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Financial inclusion: reach",
-   "t": "59.09 crore Jan Dhan accounts by August 2026.",
+   "k": "Why financial inclusion helps growth",
+   "h": "Credit for women",
+   "t": "10.05 crore women borrow and save through self-help groups.",
    "s": [
     [
-     "Drishti IAS: 12 years of Jan Dhan",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/12-years-of-pradhan-mantri-jan-dhan-yojana"
+     "PIB on self-help groups, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2288996&reg=1&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Financial inclusion: index",
-   "t": "The RBI-type index rose from 53.9 (2018) to 67 (2026).",
+   "k": "Why financial inclusion helps growth",
+   "h": "Less waste",
+   "t": "Direct transfer saved ₹3.48 lakh crore.",
    "s": [
     [
-     "Drishti IAS: 12 years of Jan Dhan",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/12-years-of-pradhan-mantri-jan-dhan-yojana"
+     "PIB on benefit transfer, April 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2123192&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Financial inclusion: growth effect",
-   "t": "Direct transfer saved about 3.48 lakh crore rupees by 2023, and small loans start small firms.",
+   "k": "Why financial inclusion helps growth",
+   "h": "Safety",
+   "t": "₹2 lakh accident cover comes with a new RuPay card.",
    "s": [
     [
-     "Drishti IAS: 12 years of Jan Dhan",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/12-years-of-pradhan-mantri-jan-dhan-yojana"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Gap",
-   "t": "A bank account is not enough: only half of rural homes depend on formal credit alone.",
-   "s": [
-    [
-     "Drishti IAS: Rural credit, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/strengthening-rural-credit-for-inclusive-growth-in-india"
+     "PIB on 12 years of Jan Dhan, August 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc_9716_20260827_14055201.pdf"
     ]
    ]
+  },
+  {
+   "k": "Progress",
+   "h": "Index",
+   "t": "70 out of 100 in March 2026, up from 67.",
+   "s": [
+    [
+     "RBI Financial Inclusion Index, July 2026",
+     "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63164"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "From account to use",
-   "t": "A small overdraft and insurance that start by themselves with regular use.",
+   "h": "From accounts to credit",
+   "t": "Judge banks by small loans given and not by accounts opened (our suggestion).",
    "s": [
     [
-     "Drishti IAS: 12 years of Jan Dhan",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/12-years-of-pradhan-mantri-jan-dhan-yojana"
+     "RBI Financial Inclusion Index, July 2026",
+     "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63164"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Lend on digital records",
-   "t": "Use UPI and bill payments to judge women and small sellers.",
-   "s": [
-    [
-     "Drishti IAS: Rural credit, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/strengthening-rural-credit-for-inclusive-growth-in-india"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Compete, but with a floor",
-   "t": "Open markets with free schooling, health and food for all.",
-   "s": [
-    [
-     "Drishti IAS: States and welfare spending, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/states-bear-disproportionate-share-of-indias-welfare-spending"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2022-gs2-06": [

@@ -3118,170 +3118,237 @@
  ],
  "cse-mains-2018-gs3-02": [
   {
-   "k": "data",
-   "h": "LTCG tax returned",
-   "t": "A 10% tax on long-term gains from listed shares, which had been free of tax since 2005.",
+   "k": "Long-term capital gains tax",
+   "h": "Change",
+   "t": "10% on gains above ₹1 lakh from listed shares, without indexation (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2018 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-3-2018"
+     "PIB on Budget 2018-19",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=176062"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Tax on mutual fund income",
-   "t": "A 10% tax on income paid out by equity mutual funds.",
+   "k": "Long-term capital gains tax",
+   "h": "Before",
+   "t": "Such gains were tax free. They were about ₹3,67,000 crore.",
    "s": [
     [
-     "Drishti IAS: Mains 2018 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-3-2018"
+     "PIB on Budget 2018-19",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=176062"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Reason",
-   "t": "Firms put profits in shares and not in factories, because shares were tax free.",
+   "k": "Long-term capital gains tax",
+   "h": "Old gains spared",
+   "t": "Profits up to 31 January 2018 were not taxed (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2018 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-3-2018"
+     "PIB on Budget 2018-19",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=176062"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Fear",
-   "t": "Investors may leave the market, or pay twice, as they also pay the securities transaction tax.",
+   "k": "Long-term capital gains tax",
+   "h": "Revenue",
+   "t": "About ₹20,000 crore in the first year.",
    "s": [
     [
-     "Drishti IAS: Mains 2018 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-3-2018"
+     "PIB on Budget 2018-19",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=176062"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Dividend distribution tax",
+   "h": "Change",
+   "t": "10% on income paid out by equity mutual funds.",
+   "s": [
+    [
+     "PIB on Budget 2018-19",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=176062"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Dividend distribution tax",
+   "h": "Why",
+   "t": "To treat growth funds and dividend funds alike.",
+   "s": [
+    [
+     "PIB on Budget 2018-19",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=176062"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Comment",
+   "h": "Fairer",
+   "t": "Salary was taxed while share profit was not (our reading).",
+   "s": [
+    [
+     "PIB on Budget 2018-19",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=176062"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Comment",
+   "h": "Worry",
+   "t": "Investors already paid a tax on each trade (standard text).",
+   "s": [
+    [
+     "PIB on Budget 2018-19",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=176062"
     ]
    ]
   },
   {
-   "k": "case",
-   "h": "What came later: DDT went",
-   "t": "The 2020-21 Budget ended the Dividend Distribution Tax. The person who gets the dividend now pays.",
+   "k": "Comment",
+   "h": "Later",
+   "t": "DDT ended in 2020. LTCG went up to 12.5% in July 2024 (standard text).",
    "s": [
     [
-     "Drishti IAS: Union Budget 2020-21",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/union-budget-2020-21-economy"
+     "Receipt Budget 2026-27, tax incentives",
+     "https://www.indiabudget.gov.in/doc/rec/annex7.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "What came later: trading tax",
-   "t": "The 2026-27 Budget raised the transaction tax from 0.1% to 0.15% in some segments.",
+   "k": "way",
+   "h": "Keep rules steady",
+   "t": "Fix one rate and holding period for all assets for five years (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Union Budget 2026-27",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/union-budget-2026-27"
+     "PIB on Budget 2018-19",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=176062"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2018-gs3-11": [
   {
-   "k": "data",
-   "h": "Birth",
-   "t": "The Commission began in 1950. NITI Aayog came by a Cabinet resolution on 1 January 2015.",
+   "k": "Planning Commission, 1950 to 2014",
+   "h": "Top-down",
+   "t": "It made Five Year Plans for the whole country (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2018 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-3-2018"
+     "NITI Aayog annual report, 2025-26",
+     "https://www.niti.gov.in/sites/default/files/2026-05/Annual%20Report%20of%20NITI%20Aayog%202025-26%20(English).pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Direction of planning",
-   "t": "The Commission worked top down. NITI works bottom up, with the States.",
+   "k": "Planning Commission, 1950 to 2014",
+   "h": "Power of money",
+   "t": "It gave plan grants to States (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2018 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-3-2018"
+     "NITI Aayog annual report, 2025-26",
+     "https://www.niti.gov.in/sites/default/files/2026-05/Annual%20Report%20of%20NITI%20Aayog%202025-26%20(English).pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Role in money",
-   "t": "The Commission gave funds to States. NITI only advises, and the Finance Ministry gives the money.",
+   "k": "Planning Commission, 1950 to 2014",
+   "h": "States’ role",
+   "t": "They came in only at the National Development Council (standard text).",
    "s": [
     [
-     "Drishti IAS: Is NITI Aayog relevant?",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/is-the-niti-aayog-relevant-today"
+     "NITI Aayog annual report, 2025-26",
+     "https://www.niti.gov.in/sites/default/files/2026-05/Annual%20Report%20of%20NITI%20Aayog%202025-26%20(English).pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Role of States",
-   "t": "Chief Ministers sit in its Governing Council.",
+   "k": "NITI Aayog, since 2015",
+   "h": "Bottom-up",
+   "t": "It builds plans from the village and the State upward.",
    "s": [
     [
-     "Drishti IAS: Is NITI Aayog relevant?",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/is-the-niti-aayog-relevant-today"
+     "NITI Aayog annual report, 2025-26",
+     "https://www.niti.gov.in/sites/default/files/2026-05/Annual%20Report%20of%20NITI%20Aayog%202025-26%20(English).pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "practice",
-   "h": "Competition by ranking",
-   "t": "Indices such as the Fiscal Health Index compare States in public.",
+   "k": "NITI Aayog, since 2015",
+   "h": "Cooperative federalism",
+   "t": "“Strong States make a strong nation.” Chief Ministers sit on its Governing Council.",
    "s": [
     [
-     "Drishti IAS: Fiscal Health Index 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/fiscal-health-index-2026"
+     "NITI Aayog annual report, 2025-26",
+     "https://www.niti.gov.in/sites/default/files/2026-05/Annual%20Report%20of%20NITI%20Aayog%202025-26%20(English).pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Criticism",
-   "t": "Without funds, it cannot correct gaps between rich and poor States.",
+   "k": "NITI Aayog, since 2015",
+   "h": "Think tank",
+   "t": "It advises and ranks. It gives no money (standard text).",
    "s": [
     [
-     "Drishti IAS: Is NITI Aayog relevant?",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/is-the-niti-aayog-relevant-today"
+     "NITI Aayog annual report, 2025-26",
+     "https://www.niti.gov.in/sites/default/files/2026-05/Annual%20Report%20of%20NITI%20Aayog%202025-26%20(English).pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "NITI Aayog, since 2015",
+   "h": "Healthy rivalry",
+   "t": "Fiscal Health Index, SDG India Index and Aspirational Districts.",
+   "s": [
+    [
+     "NITI Aayog, Fiscal Health Index 2026",
+     "https://www.niti.gov.in/sites/default/files/2026-03/Fiscal-Health-Index-2026.pdf"
+    ],
+    [
+     "NITI Aayog annual report, 2025-26",
+     "https://www.niti.gov.in/sites/default/files/2026-05/Annual%20Report%20of%20NITI%20Aayog%202025-26%20(English).pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Criticism",
+   "h": "No funds, less weight",
+   "t": "States now bargain with the Finance Ministry (our reading).",
+   "s": [
+    [
+     "NITI Aayog annual report, 2025-26",
+     "https://www.niti.gov.in/sites/default/files/2026-05/Annual%20Report%20of%20NITI%20Aayog%202025-26%20(English).pdf"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "A small equalising fund",
-   "t": "Give NITI a fund that can be used only for the poorest districts (our suggestion).",
+   "h": "Regular meetings",
+   "t": "Fix two Governing Council meetings a year, with public minutes (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Is NITI Aayog relevant?",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/is-the-niti-aayog-relevant-today"
+     "NITI Aayog annual report, 2025-26",
+     "https://www.niti.gov.in/sites/default/files/2026-05/Annual%20Report%20of%20NITI%20Aayog%202025-26%20(English).pdf"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Regular council meetings",
-   "t": "Fix two meetings a year, with a public list of action taken.",
-   "s": [
-    [
-     "Drishti IAS: Is NITI Aayog relevant?",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/is-the-niti-aayog-relevant-today"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2018-gs1-16": [

@@ -3131,113 +3131,116 @@
  ],
  "cse-mains-2015-gs3-01": [
   {
-   "k": "data",
-   "h": "Agree: weak link",
-   "t": "GDP grew 7.4% in 2025-26, while the job market moved unevenly.",
+   "k": "Reasons to agree",
+   "h": "Growth in the wrong places",
+   "t": "Services are about half of output but give 30% of jobs (standard text).",
    "s": [
     [
-     "Drishti IAS: Growth and jobs, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/bridging-the-gap-between-growth-and-employment-in-india"
+     "Economic Survey 2025-26 on jobs",
+     "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap12.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Agree: the wrong sectors",
-   "t": "43% of workers are still in farming, and factories employ only 12.1%.",
+   "k": "Reasons to agree",
+   "h": "Farms still full",
+   "t": "43% of workers are in farming.",
    "s": [
     [
-     "Drishti IAS: Labour Force Survey 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/periodic-labour-force-survey-2025"
+     "PIB on the labour survey (PLFS), 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246009&lang=1&reg=3"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Agree: educated youth",
-   "t": "Graduates were 67% of unemployed youth in 2023, up from 32% in 2004.",
+   "k": "Reasons to agree",
+   "h": "Contract work",
+   "t": "Two in five workers in formal factories are on contract.",
    "s": [
     [
-     "Drishti IAS: The middle-income trap",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-growth-challenge-the-middle-income-trap"
+     "Business Standard on contract workers, 2024",
+     "https://business-standard.com/economy/news/40-workers-in-formal-manufacturing-sector-on-contract-in-fy23-asi-data-124110300392_1.html"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Agree: PLI",
-   "t": "It met 64% of its output goal but 28% of its jobs goal by March 2026.",
+   "k": "Reasons to agree",
+   "h": "Youth",
+   "t": "9.9% of those aged 15 to 29 have no work. In all ages it is 3.1%.",
    "s": [
     [
-     "Drishti IAS: NITI Aayog on PLI, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/niti-aayog-report-on-impact-assessment-of-pli-schemes"
+     "PIB on the labour survey (PLFS), 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246009&lang=1&reg=3"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Disagree: more people work",
-   "t": "61.6 crore people work, and factory jobs rose from 1.96 to 2.10 crore in 2024-25.",
+   "k": "Reasons to disagree",
+   "h": "Jobs grew",
+   "t": "Government data counts 16.83 crore new jobs in six years.",
    "s": [
     [
-     "Drishti IAS: Labour Force Survey 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/periodic-labour-force-survey-2025"
+     "PIB on the Labour Codes, November 2025",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251121701501.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Reasons to disagree",
+   "h": "Unemployment fell",
+   "t": "From 6% in 2017-18 to 3.1% in 2025.",
+   "s": [
+    [
+     "PIB on the Labour Codes, November 2025",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251121701501.pdf"
     ],
     [
-     "Drishti IAS: India’s manufacturing, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-manufacturing-sector"
+     "PIB on the labour survey (PLFS), 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246009&lang=1&reg=3"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "A better name",
-   "t": "“Poor-job growth”: 56.2% are self-employed, often as unpaid helpers.",
+   "k": "Our view",
+   "h": "Poor jobs, not no jobs",
+   "t": "56.2% of workers are self-employed. Many are in family work with low pay (our reading).",
    "s": [
     [
-     "Drishti IAS: India’s jobs scene, July 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/evaluating-indias-employment-scenario"
+     "PIB on the labour survey (PLFS), 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246009&lang=1&reg=3"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Back labour-heavy goods",
-   "t": "Lower fibre prices and larger plants for clothes, shoes and food.",
+   "h": "Reward hiring",
+   "t": "Link industrial aid to the number of workers and not to machines (our suggestion).",
    "s": [
     [
-     "Drishti IAS: India’s textile industry",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-s-textile-industry"
+     "Economic Survey 2016-17 on clothes and shoes",
+     "https://www.indiabudget.gov.in/budget2017-2018/es2016-17/echap07.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Make hiring cheaper",
-   "t": "Pay part of the first year’s provident fund for new workers in small firms.",
+   "h": "Factories in small towns",
+   "t": "Set up garment and shoe parks near farm districts (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Growth and jobs, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/bridging-the-gap-between-growth-and-employment-in-india"
+     "Economic Survey 2016-17 on clothes and shoes",
+     "https://www.indiabudget.gov.in/budget2017-2018/es2016-17/echap07.pdf"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Jobs in towns",
-   "t": "Small-town works in water, waste and green cover (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Growth and jobs, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/bridging-the-gap-between-growth-and-employment-in-india"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2015-gs3-08": [
@@ -3496,123 +3499,136 @@
  ],
  "cse-mains-2015-gs3-07": [
   {
-   "k": "data",
-   "h": "The problem",
-   "t": "India is the second largest gold user. Imports were 45.54 billion dollars in 2023-24.",
+   "k": "The problem",
+   "h": "Bill",
+   "t": "A record $71.98 billion for 721 tonnes in 2025-26. That is over 9% of all imports.",
    "s": [
     [
-     "Drishti IAS: Gold prices and imports",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/factors-shaping-global-gold-prices"
+     "Deccan Herald on gold imports, 2026",
+     "https://www.deccanherald.com/business/explained-indias-rising-gold-imports-behind-pm-modis-appeal-for-austerity-3999561"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Merit: idle gold gets used",
-   "t": "Families earn interest, and jewellers borrow gold at home, so imports fall.",
+   "k": "The problem",
+   "h": "Effect",
+   "t": "More dollars go out, so the gap widens and the rupee weakens (standard text).",
    "s": [
     [
-     "Drishti IAS: Gold Monetisation Scheme, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/gold-monetisation-scheme-1"
+     "Deccan Herald on gold imports, 2026",
+     "https://www.deccanherald.com/business/explained-indias-rising-gold-imports-behind-pm-modis-appeal-for-austerity-3999561"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Merit: rupee",
-   "t": "Lower gold imports reduce the need for dollars. This was a main aim of the scheme.",
+   "k": "Merits of the scheme",
+   "h": "Idle gold at work",
+   "t": "Homes and temples deposit gold and earn interest.",
    "s": [
     [
-     "Drishti IAS: Gold Monetisation Scheme, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/gold-monetisation-scheme-1"
+     "RBI questions and answers on gold deposits",
+     "https://www.rbi.org.in/scripts/FAQView.aspx?Id=110"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Terms",
-   "t": "Interest of 2.25 to 2.5% on medium and long deposits.",
+   "k": "Merits of the scheme",
+   "h": "Interest",
+   "t": "2.25% for medium and 2.5% for long deposits.",
    "s": [
     [
-     "Drishti IAS: Gold Monetisation Scheme, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/gold-monetisation-scheme-1"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "What went wrong",
-   "t": "Only 16 tonnes came in about four years. Banks took little interest, and testing centres were hard to deal with.",
-   "s": [
-    [
-     "Drishti IAS: Gold scheme revived",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/gold-monetisation-scheme"
+     "RBI questions and answers on gold deposits",
+     "https://www.rbi.org.in/scripts/FAQView.aspx?Id=110"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "The end of the main part",
-   "t": "The government stopped the medium and long-term deposits in March 2025.",
+   "k": "Merits of the scheme",
+   "h": "Less import",
+   "t": "Jewellers can use this gold (standard text).",
    "s": [
     [
-     "Drishti IAS: Gold Monetisation Scheme, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/gold-monetisation-scheme-1"
+     "PIB on the end of gold deposits, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2115009&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Side scheme",
-   "t": "Sovereign Gold Bonds, also from 2015, gave the gold price plus 2.5% interest, without the metal. They too are stopped now.",
+   "k": "Why it fell short",
+   "h": "Love of jewellery",
+   "t": "People do not want family gold melted (standard text).",
    "s": [
     [
-     "Drishti IAS: From physical to digital gold",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/shift-from-physical-to-digital-gold"
-    ],
-    [
-     "Drishti IAS: Gold Monetisation Scheme, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/gold-monetisation-scheme-1"
+     "RBI questions and answers on gold deposits",
+     "https://www.rbi.org.in/scripts/FAQView.aspx?Id=110"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why it fell short",
+   "h": "Few centres",
+   "t": "Testing centres and banks took little interest (standard text).",
+   "s": [
+    [
+     "RBI questions and answers on gold deposits",
+     "https://www.rbi.org.in/scripts/FAQView.aspx?Id=110"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why it fell short",
+   "h": "End",
+   "t": "Medium and long-term deposits stopped on 26 March 2025. Short-term ones are up to banks.",
+   "s": [
+    [
+     "PIB on the end of gold deposits, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2115009&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Now",
+   "h": "Duty",
+   "t": "Raised from 6% to 15% on 13 May 2026. Imports fell by about 70%.",
+   "s": [
+    [
+     "Deccan Herald on the gold duty, 2026",
+     "https://www.deccanherald.com/business/gold-imports-drop-70-per-cent-to-30-tonnes-after-duty-hike-official-4043462"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Start with temples and trusts",
-   "t": "They may hold about 4,000 tonnes.",
+   "h": "Paper gold",
+   "t": "Promote gold ETFs, which need no locker (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Gold scheme revived",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/gold-monetisation-scheme"
+     "PIB on the end of gold deposits, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2115009&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Trust in testing",
-   "t": "More testing centres in small towns, linked to banks.",
+   "h": "Temple trusts first",
+   "t": "Talk to large trusts, as their gold is not worn (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Gold scheme revived",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/gold-monetisation-scheme"
+     "RBI questions and answers on gold deposits",
+     "https://www.rbi.org.in/scripts/FAQView.aspx?Id=110"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Better choices for savers",
-   "t": "Inflation-linked savings give the safety that people seek in gold (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Gold prices and imports",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/factors-shaping-global-gold-prices"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2015-gs3-09": [

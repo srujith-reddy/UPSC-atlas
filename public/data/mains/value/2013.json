@@ -3486,296 +3486,405 @@
  ],
  "cse-mains-2013-gs3-02": [
   {
-   "k": "data",
-   "h": "Why it came",
-   "t": "Large deficits, high debt and interest payments that left little for development.",
+   "k": "Why it came",
+   "h": "Too much debt",
+   "t": "High deficits in the 1990s ate into savings and pushed up interest (standard text).",
    "s": [
     [
-     "Drishti IAS: Fiscal consolidation and FRBM",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-s-fiscal-consolidation"
+     "Fiscal policy statements, Budget 2025-26",
+     "https://www.indiabudget.gov.in/budget2025-26/doc/frbm1.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Main features",
-   "t": "Fiscal deficit of 3% of GDP, no revenue deficit by 2008, and reports to Parliament.",
+   "k": "Why it came",
+   "h": "Aim",
+   "t": "Fairness between generations and steady finances in the long run.",
    "s": [
     [
-     "Drishti IAS: Fiscal consolidation and FRBM",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-s-fiscal-consolidation"
+     "Fiscal policy statements, Budget 2025-26",
+     "https://www.indiabudget.gov.in/budget2025-26/doc/frbm1.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Escape clause",
-   "t": "The deficit can go up by 0.5% of GDP in war, calamity or a severe slowdown.",
+   "k": "Salient features",
+   "h": "Deficit cap",
+   "t": "Fiscal deficit at 3% of GDP.",
    "s": [
     [
-     "Drishti IAS: Fiscal consolidation and FRBM",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-s-fiscal-consolidation"
+     "Fiscal policy statements, Budget 2025-26",
+     "https://www.indiabudget.gov.in/budget2025-26/doc/frbm1.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Targets moved often",
-   "t": "In 2012 the goal changed to “effective” revenue deficit. The 3% goal, last set for March 2021, was also missed.",
+   "k": "Salient features",
+   "h": "Debt cap, added in 2018",
+   "t": "60% of GDP for all governments and 40% for the Centre.",
    "s": [
     [
-     "Drishti IAS: Fiscal consolidation and FRBM",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-s-fiscal-consolidation"
+     "Fiscal policy statements, Budget 2025-26",
+     "https://www.indiabudget.gov.in/budget2025-26/doc/frbm1.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Salient features",
+   "h": "Reports",
+   "t": "Three fiscal statements are laid before Parliament with the Budget.",
+   "s": [
+    [
+     "Fiscal policy statements, Budget 2025-26",
+     "https://www.indiabudget.gov.in/budget2025-26/doc/frbm1.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Salient features",
+   "h": "No printing of money",
+   "t": "The RBI may not buy new government bonds directly (standard text).",
+   "s": [
+    [
+     "Fiscal policy statements, Budget 2025-26",
+     "https://www.indiabudget.gov.in/budget2025-26/doc/frbm1.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Has it worked?",
+   "h": "Early gain",
+   "t": "The deficit fell to about 2.5% in 2007-08 (standard text).",
+   "s": [
+    [
+     "PRS primer on the Union Budget",
+     "https://prsindia.org/files/budget/budget_primer/Union%20Budget%20Primer_0.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Has it worked?",
+   "h": "Targets moved",
+   "t": "The 3% goal shifted many times. It is 4.3% in 2026-27.",
+   "s": [
+    [
+     "PRS on the Union Budget 2026-27",
+     "https://prsindia.org/files/budget/budget_parliament/2026/Union_Budget_Analysis-2026-27.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Has it worked?",
+   "h": "Debt",
+   "t": "55.6% of GDP in 2026-27, against a cap of 40%.",
+   "s": [
+    [
+     "PRS on the Union Budget 2026-27",
+     "https://prsindia.org/files/budget/budget_parliament/2026/Union_Budget_Analysis-2026-27.pdf"
     ],
     [
-     "Drishti IAS: India’s fiscal sustainability, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/rethinking-indias-fiscal-sustainability"
+     "Fiscal policy statements, Budget 2025-26",
+     "https://www.indiabudget.gov.in/budget2025-26/doc/frbm1.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Effect: some gain",
-   "t": "The deficit fell from 9.2% of GDP in 2020-21 to 4.4% in 2025-26.",
+   "k": "Has it worked?",
+   "h": "Weak spot",
+   "t": "No penalty for a miss. Loans were also kept off the Budget (standard text).",
    "s": [
     [
-     "Drishti IAS: RBI Annual Report 2025-26",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rbi-annual-report-2025-26"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "committee",
-   "h": "N.K. Singh Committee",
-   "t": "Use debt as the main target: 60% of GDP, with a fiscal council to watch it.",
-   "s": [
-    [
-     "Drishti IAS: India’s fiscal sustainability, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/rethinking-indias-fiscal-sustainability"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Now",
-   "t": "The Centre aims for debt of about 50% of GDP by 2030-31.",
-   "s": [
-    [
-     "Drishti IAS: India’s fiscal sustainability, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/rethinking-indias-fiscal-sustainability"
+     "PRS on the FRBM review committee, 2017",
+     "https://prsindia.org/files/policy/policy_annual_policy_review/MPR%20April%202017.pdf"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "A fiscal council",
-   "t": "An independent body to check forecasts and the use of the escape clause.",
+   "h": "Fiscal Council",
+   "t": "N.K. Singh’s committee wanted an independent body to watch the numbers.",
    "s": [
     [
-     "Drishti IAS: India’s fiscal sustainability, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/rethinking-indias-fiscal-sustainability"
+     "PRS on the FRBM review committee, 2017",
+     "https://prsindia.org/files/policy/policy_annual_policy_review/MPR%20April%202017.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "All loans in the open",
-   "t": "Show off-budget loans in the same table as the deficit (our suggestion).",
+   "h": "Go by debt",
+   "t": "The Centre now aims for debt of about 50% of GDP by March 2031.",
    "s": [
     [
-     "Drishti IAS: India’s fiscal sustainability, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/rethinking-indias-fiscal-sustainability"
+     "PRS on the Union Budget 2026-27",
+     "https://prsindia.org/files/budget/budget_parliament/2026/Union_Budget_Analysis-2026-27.pdf"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2013-gs3-03": [
   {
-   "k": "data",
-   "h": "Meaning",
-   "t": "Tax the government gives up through deductions, exemptions and lower rates. It is like spending, but does not appear as spending.",
+   "k": "Meaning",
+   "h": "Tax expenditure",
+   "t": "Tax the state gives up through a deduction, rebate or lower rate. It is spending by another road (standard text).",
    "s": [
     [
-     "Budget paper: Revenue impact of tax incentives",
+     "Receipt Budget 2026-27, tax incentives",
      "https://www.indiabudget.gov.in/doc/rec/annex7.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Meaning",
+   "h": "Where it is shown",
+   "t": "In Annex 7 of the Receipt Budget, as “revenue impact of tax incentives”.",
+   "s": [
+    [
+     "Receipt Budget 2026-27, tax incentives",
+     "https://www.indiabudget.gov.in/doc/rec/annex7.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Meaning",
    "h": "Size",
-   "t": "About 1.72 lakh crore rupees for individuals and 0.98 lakh crore for companies in 2024-25 (projected).",
+   "t": "₹98,095 crore for companies in 2024-25.",
    "s": [
     [
-     "Budget paper: Revenue impact of tax incentives",
+     "Receipt Budget 2026-27, tax incentives",
      "https://www.indiabudget.gov.in/doc/rec/annex7.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Housing example: buyers",
-   "t": "Section 80C covers housing loan repayment, along with savings and school fees. It cost 55,729 crore in 2024-25.",
+   "k": "Housing as an example",
+   "h": "Buyers",
+   "t": "Extra interest on a cheap home (section 80EEA) cost ₹1,785 crore in 2024-25.",
    "s": [
     [
-     "Budget paper: Revenue impact of tax incentives",
+     "Receipt Budget 2026-27, tax incentives",
      "https://www.indiabudget.gov.in/doc/rec/annex7.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Housing example: builders",
-   "t": "Section 80-IBA lets affordable housing profits go free of tax.",
+   "k": "Housing as an example",
+   "h": "Builders",
+   "t": "Profit from affordable projects (80-IBA) was tax free. Non-corporate firms saved ₹1,267 crore.",
    "s": [
     [
-     "Budget paper: Revenue impact of tax incentives",
+     "Receipt Budget 2026-27, tax incentives",
      "https://www.indiabudget.gov.in/doc/rec/annex7.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Effect on policy",
-   "t": "It helps those who pay income tax, so the poorest, who need homes most, gain little.",
+   "k": "Housing as an example",
+   "h": "Tenants",
+   "t": "Rent deduction (80GG) cost ₹871 crore.",
    "s": [
     [
-     "Budget paper: Revenue impact of tax incentives",
+     "Receipt Budget 2026-27, tax incentives",
      "https://www.indiabudget.gov.in/doc/rec/annex7.pdf"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Newer trend",
-   "t": "The new tax regime from 2020 removed about 70 exemptions, in return for lower rates.",
-   "s": [
-    [
-     "Drishti IAS: Union Budget 2020-21",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/union-budget-2020-21-economy"
     ]
    ]
+  },
+  {
+   "k": "Effect on budget policy",
+   "h": "Less room",
+   "t": "Money given up is not there for direct schemes such as PMAY (our reading).",
+   "s": [
+    [
+     "Receipt Budget 2026-27, tax incentives",
+     "https://www.indiabudget.gov.in/doc/rec/annex7.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Effect on budget policy",
+   "h": "Helps the better-off",
+   "t": "Only those who pay tax gain. The poorest homeless do not (our reading).",
+   "s": [
+    [
+     "Receipt Budget 2026-27, tax incentives",
+     "https://www.indiabudget.gov.in/doc/rec/annex7.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Effect on budget policy",
+   "h": "Hard to end",
+   "t": "Parliament votes on spending each year, but not on old tax breaks (our reading).",
+   "s": [
+    [
+     "Receipt Budget 2026-27, tax incentives",
+     "https://www.indiabudget.gov.in/doc/rec/annex7.pdf"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Set an end date",
-   "t": "Each concession should lapse unless a study shows that it added homes.",
+   "h": "End date",
+   "t": "Give every tax break a last date and a review (our suggestion).",
    "s": [
     [
-     "Budget paper: Revenue impact of tax incentives",
+     "Receipt Budget 2026-27, tax incentives",
      "https://www.indiabudget.gov.in/doc/rec/annex7.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Shift to direct help",
-   "t": "Give the same money as a grant for first homes of low-income families (our suggestion).",
+   "h": "Shift to grants",
+   "t": "Move the money to a direct subsidy for first homes of the poor (our suggestion).",
    "s": [
     [
-     "Budget paper: Revenue impact of tax incentives",
+     "Receipt Budget 2026-27, tax incentives",
      "https://www.indiabudget.gov.in/doc/rec/annex7.pdf"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2013-gs3-10": [
   {
-   "k": "data",
-   "h": "Rationale",
-   "t": "Many taxes on top of each other raised prices. GST merged 17 taxes and 13 cesses.",
+   "k": "Rationale",
+   "h": "Tax on tax",
+   "t": "Excise and VAT were charged one over the other. GST gives credit for tax already paid (standard text).",
    "s": [
     [
-     "Drishti IAS: Nine years of GST",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/9-years-of-goods-and-services-tax-gst"
+     "Select Committee on the GST Bill, 2015",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2014/Select_comm_report_-GST.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Reason for delay: money",
-   "t": "States feared a loss, and wanted sure compensation.",
+   "k": "Rationale",
+   "h": "One market",
+   "t": "State borders and entry taxes slowed trucks (standard text).",
    "s": [
     [
-     "Drishti IAS: After GST compensation",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/challenges-post-gst-compensation-regime"
+     "Select Committee on the GST Bill, 2015",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2014/Select_comm_report_-GST.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Reason for delay: power",
-   "t": "It needed a change in the Constitution and support from States, as they lost a taxing power.",
+   "k": "Rationale",
+   "h": "Wider base",
+   "t": "Taxpayers rose from 66.5 lakh to 1.65 crore.",
    "s": [
     [
-     "Drishti IAS: After GST compensation",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/challenges-post-gst-compensation-regime"
+     "PIB on nine years of GST, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc202671908001.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Reason for delay: scope",
-   "t": "Disputes over fuel, alcohol and the right rate.",
+   "k": "Why it took so long",
+   "h": "Long road",
+   "t": "Idea by the Kelkar task force in 2003, a Bill in 2011, and the start in July 2017 (standard text).",
    "s": [
     [
-     "Drishti IAS: After GST compensation",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/challenges-post-gst-compensation-regime"
-    ],
+     "Select Committee on the GST Bill, 2015",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2014/Select_comm_report_-GST.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why it took so long",
+   "h": "Constitution",
+   "t": "Goods could be taxed by States and services by the Centre. It needed an amendment.",
+   "s": [
     [
-     "Drishti IAS: Mains 2017 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2017/gs-paper-2"
+     "PRS, 101st Amendment Act",
+     "https://prsindia.org/files/bills_acts/acts_parliament/2016/the-constitution-(101-amendment)-act,-2016.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why it took so long",
+   "h": "Fear of loss",
+   "t": "States like Tamil Nadu and Gujarat, which make goods, feared losing tax (standard text).",
+   "s": [
+    [
+     "PRS on the GST compensation law, 2017",
+     "https://prsindia.org/billtrack/the-goods-and-services-tax-compensation-to-states-bill-2017"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why it took so long",
+   "h": "No trust",
+   "t": "Dues for the cut in central sales tax were not paid in full (standard text).",
+   "s": [
+    [
+     "PRS on the GST compensation law, 2017",
+     "https://prsindia.org/billtrack/the-goods-and-services-tax-compensation-to-states-bill-2017"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why it took so long",
+   "h": "Voting power",
+   "t": "States objected to the Centre’s one-third vote in the Council.",
+   "s": [
+    [
+     "Select Committee on the GST Bill, 2015",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2014/Select_comm_report_-GST.pdf"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "How it was solved",
-   "t": "A promise to cover growth below 14% for five years.",
+   "k": "What broke the deadlock",
+   "h": "Promise",
+   "t": "Five years of compensation at 14% growth a year.",
    "s": [
     [
-     "Drishti IAS: After GST compensation",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/challenges-post-gst-compensation-regime"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Result",
-   "t": "Launched on 1 July 2017. Collections were 22.27 lakh crore rupees in 2025-26.",
-   "s": [
-    [
-     "Drishti IAS: Nine years of GST",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/9-years-of-goods-and-services-tax-gst"
+     "PRS on the GST compensation law, 2017",
+     "https://prsindia.org/billtrack/the-goods-and-services-tax-compensation-to-states-bill-2017"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Finish the design",
-   "t": "Add fuel in stages, and end disputes over product types.",
+   "h": "Finish the job",
+   "t": "Bring natural gas and jet fuel under GST first (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Nine years of GST",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/9-years-of-goods-and-services-tax-gst"
+     "PRS on State finances, 2021-22",
+     "https://prsindia.org/policy/analytical-reports/state-of-state-finances-2021-22"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2013-gs3-07": [
@@ -3998,124 +4107,147 @@
  ],
  "cse-mains-2013-gs3-01": [
   {
-   "k": "data",
-   "h": "The rule",
-   "t": "Section 135: firms with 500 crore net worth, 1,000 crore turnover or 5 crore profit spend 2% of profit.",
+   "k": "The rule",
+   "h": "Who",
+   "t": "Net worth of ₹500 crore, sales of ₹1,000 crore or profit of ₹5 crore.",
    "s": [
     [
-     "Drishti IAS: Injeti Srinivas Committee on CSR",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/injeti-srinivas-committee-report-on-csr"
-    ],
-    [
-     "Drishti IAS: CSR, from compliance to impact",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/csr-from-mere-compliance-to-impact"
+     "PIB on the CSR clause",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=94905&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Challenge: place",
-   "t": "Most money goes to richer States such as Maharashtra, Gujarat and Karnataka.",
+   "k": "The rule",
+   "h": "How much",
+   "t": "2% of average profit of the last three years.",
    "s": [
     [
-     "Drishti IAS: CSR, from compliance to impact",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/csr-from-mere-compliance-to-impact"
+     "PIB on the CSR clause",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=94905&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Challenge: tick-box work",
-   "t": "Short projects, run through many middlemen, bring little lasting change.",
+   "k": "Challenges in CSR",
+   "h": "Rich States get more",
+   "t": "Firms spend near their plants, so poor districts lose out (standard text).",
    "s": [
     [
-     "Drishti IAS: CSR, from compliance to impact",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/csr-from-mere-compliance-to-impact"
+     "PIB on CSR spending, February 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2226018&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "What happened",
-   "t": "CSR grew to about 30,000 crore rupees a year.",
+   "k": "Challenges in CSR",
+   "h": "Safe causes",
+   "t": "Schools and health get most. Few fund slums or rights (standard text).",
    "s": [
     [
-     "Drishti IAS: CSR, from compliance to impact",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/csr-from-mere-compliance-to-impact"
+     "PIB on CSR spending, February 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2226018&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "Injeti Srinivas Committee, 2019",
-   "t": "Make the penalty civil and not criminal, and check the impact of large projects.",
+   "k": "Challenges in CSR",
+   "h": "Brand work",
+   "t": "Some treat it as publicity (our reading).",
    "s": [
     [
-     "Drishti IAS: Injeti Srinivas Committee on CSR",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/injeti-srinivas-committee-report-on-csr"
+     "PIB on CSR spending, February 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2226018&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Unspent money",
-   "t": "From 2019, money unspent for three years goes to a public fund.",
+   "k": "Challenges in CSR",
+   "h": "Checks",
+   "t": "An outside impact study is needed only if the firm’s CSR duty is ₹10 crore or more.",
    "s": [
     [
-     "Drishti IAS: Injeti Srinivas Committee on CSR",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/injeti-srinivas-committee-report-on-csr"
+     "PIB on CSR spending, February 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2226018&reg=48&lang=2"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Other provisions of the 2013 Act",
-   "t": "One-third independent directors in listed firms, and at least one woman director.",
+   "k": "Results so far",
+   "h": "Money",
+   "t": "₹34,908.75 crore in 2023-24, up from ₹24,965.82 crore in 2019-20.",
    "s": [
     [
-     "Drishti IAS: Corporate governance",
-     "https://www.drishtiias.com/to-the-points/paper4/corporate-governance-1"
+     "PIB on CSR spending, February 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2226018&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Other provisions of the law",
+   "h": "One Person Company",
+   "t": "A single owner gets limited liability (standard text).",
+   "s": [
+    [
+     "Text of the Companies Act, 2013",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2016/Companies%20Act%202013.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Other provisions of the law",
+   "h": "Class action",
+   "t": "Small shareholders can sue together (standard text).",
+   "s": [
+    [
+     "Text of the Companies Act, 2013",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2016/Companies%20Act%202013.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Other provisions of the law",
+   "h": "Auditors change",
+   "t": "Firms must rotate auditors (standard text).",
+   "s": [
+    [
+     "Text of the Companies Act, 2013",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2016/Companies%20Act%202013.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Other provisions of the law",
+   "h": "Women on boards",
+   "t": "At least one woman director in listed firms (standard text).",
+   "s": [
+    [
+     "Text of the Companies Act, 2013",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2016/Companies%20Act%202013.pdf"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Pool the money",
-   "t": "Firms of one district should fund one larger plan with the Collector.",
+   "h": "Pool for poor districts",
+   "t": "Let firms put money in a common fund for aspirational districts (our suggestion).",
    "s": [
     [
-     "Drishti IAS: CSR, from compliance to impact",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/csr-from-mere-compliance-to-impact"
+     "PIB on CSR spending, February 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2226018&reg=48&lang=2"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "A list of needy districts",
-   "t": "Give extra credit for spending in Aspirational Districts (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: CSR, from compliance to impact",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/csr-from-mere-compliance-to-impact"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Check results",
-   "t": "Outside review after three years, open to the public.",
-   "s": [
-    [
-     "Drishti IAS: Injeti Srinivas Committee on CSR",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/injeti-srinivas-committee-report-on-csr"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2013-gs3-11": [

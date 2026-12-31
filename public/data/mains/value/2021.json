@@ -3136,256 +3136,343 @@
  ],
  "cse-mains-2021-gs3-02": [
   {
-   "k": "data",
+   "k": "Difference",
    "h": "Revenue Budget",
-   "t": "Day-to-day income and spending: taxes, fees and dividends on one side; salaries, interest and subsidies on the other.",
+   "t": "Daily income and spending. It builds no asset and cuts no debt.",
    "s": [
     [
-     "Drishti IAS: Fiscal consolidation and FRBM",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-s-fiscal-consolidation"
+     "PRS primer on the Union Budget",
+     "https://prsindia.org/files/budget/budget_primer/Union%20Budget%20Primer_0.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Difference",
    "h": "Capital Budget",
-   "t": "Loans, money from selling shares and loan recoveries on one side; roads, machines and loans to States on the other.",
+   "t": "Creates or sells an asset, or raises or cuts a debt.",
    "s": [
     [
-     "Drishti IAS: Fiscal consolidation and FRBM",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-s-fiscal-consolidation"
+     "PRS primer on the Union Budget",
+     "https://prsindia.org/files/budget/budget_primer/Union%20Budget%20Primer_0.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Capital side in 2026-27",
-   "t": "Capital spending is about 3.1% of GDP, and is planned to grow by 11.5%.",
+   "k": "Components, with 2026-27 figures",
+   "h": "Revenue receipts",
+   "t": "Tax, and non-tax money such as dividends and fees.",
    "s": [
     [
-     "Drishti IAS: RBI Annual Report 2025-26",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rbi-annual-report-2025-26"
+     "PRS primer on the Union Budget",
+     "https://prsindia.org/files/budget/budget_primer/Union%20Budget%20Primer_0.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Revenue side: the interest load",
-   "t": "Interest takes nearly 37% of revenue receipts and 25% of all spending (2024-25).",
+   "k": "Components, with 2026-27 figures",
+   "h": "Revenue spending",
+   "t": "Salaries, pensions, interest and subsidies: ₹41.25 lakh crore.",
    "s": [
     [
-     "Drishti IAS: India’s fiscal sustainability, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/rethinking-indias-fiscal-sustainability"
+     "PRS on the Union Budget 2026-27",
+     "https://prsindia.org/files/budget/budget_parliament/2026/Union_Budget_Analysis-2026-27.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Why the split matters",
-   "t": "Revenue deficit means borrowing to eat. It fell from 1.9% to 1.5% of GDP between 2024-25 and 2025-26.",
+   "k": "Components, with 2026-27 figures",
+   "h": "Capital receipts",
+   "t": "Borrowing, loans recovered and sale of shares.",
    "s": [
     [
-     "Drishti IAS: India’s fiscal sustainability, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/rethinking-indias-fiscal-sustainability"
+     "PRS primer on the Union Budget",
+     "https://prsindia.org/files/budget/budget_primer/Union%20Budget%20Primer_0.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "The “golden rule” broken",
-   "t": "9 of 18 large States borrow even for daily costs.",
+   "k": "Components, with 2026-27 figures",
+   "h": "Capital spending",
+   "t": "Roads, rail, arms and loans to States: ₹12.22 lakh crore.",
    "s": [
     [
-     "Drishti IAS: Revenue deficit States, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/revenue-deficit-states-and-cchallenge-of-fiscal-stability"
+     "PRS on the Union Budget 2026-27",
+     "https://prsindia.org/files/budget/budget_parliament/2026/Union_Budget_Analysis-2026-27.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why the split matters",
+   "h": "Quality",
+   "t": "The revenue deficit is 1.5% of GDP. That is borrowing for daily costs.",
+   "s": [
+    [
+     "PRS on the Union Budget 2026-27",
+     "https://prsindia.org/files/budget/budget_parliament/2026/Union_Budget_Analysis-2026-27.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why the split matters",
+   "h": "Constitution",
+   "t": "Article 112 asks for revenue spending to be shown apart (standard text).",
+   "s": [
+    [
+     "PRS primer on the Union Budget",
+     "https://prsindia.org/files/budget/budget_primer/Union%20Budget%20Primer_0.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Grey area",
+   "h": "Grants to States",
+   "t": "They build assets but are counted as revenue spending (standard text).",
+   "s": [
+    [
+     "PRS on the Union Budget 2026-27",
+     "https://prsindia.org/files/budget/budget_parliament/2026/Union_Budget_Analysis-2026-27.pdf"
     ]
    ]
+  },
+  {
+   "k": "way",
+   "h": "Golden rule",
+   "t": "Borrow only to build. Bring the revenue deficit to zero (our suggestion).",
+   "s": [
+    [
+     "PRS on the Union Budget 2026-27",
+     "https://prsindia.org/files/budget/budget_parliament/2026/Union_Budget_Analysis-2026-27.pdf"
+    ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2021-gs3-01": [
   {
-   "k": "data",
+   "k": "Before 2015 and after",
    "h": "Base year",
-   "t": "Changed from 2004-05 to 2011-12.",
+   "t": "2004-05 before. 2011-12 after.",
    "s": [
     [
-     "Drishti IAS: GDP base year revision",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/gdp-base-year-revision"
+     "PIB on the 2011-12 GDP series, January 2015",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=115084"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Price used",
-   "t": "From factor cost to market prices for GDP, and to basic prices for value added.",
+   "k": "Before 2015 and after",
+   "h": "Headline number",
+   "t": "GDP at factor cost before. GDP at market prices after.",
    "s": [
     [
-     "Drishti IAS: GDP base year revision",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/gdp-base-year-revision"
+     "PIB on the 2011-12 GDP series, January 2015",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=115084"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Before 2015 and after",
+   "h": "By sector",
+   "t": "Now shown as gross value added at basic prices.",
+   "s": [
+    [
+     "PIB on the 2011-12 GDP series, January 2015",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=115084"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Before 2015 and after",
    "h": "Company data",
-   "t": "After 2015, company accounts from the MCA-21 database replaced much of the factory survey and industrial index.",
+   "t": "A sample of RBI companies before. The MCA21 filings of lakhs of firms after (standard text).",
    "s": [
     [
-     "Drishti IAS: GDP base year revision",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/gdp-base-year-revision"
-    ],
-    [
-     "Drishti IAS: National Accounts 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-accounts-statistics-2026"
+     "PIB on the 2011-12 GDP series, January 2015",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=115084"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Criticism",
-   "t": "Balance sheets do not show small unregistered units well, and wrongly classed companies can raise the figure.",
+   "k": "In simple terms",
+   "h": "Formula",
+   "t": "GVA at basic prices + product taxes − product subsidies = GDP (standard text).",
    "s": [
     [
-     "Drishti IAS: GDP base year revision",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/gdp-base-year-revision"
-    ],
-    [
-     "Drishti IAS: National Accounts 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-accounts-statistics-2026"
+     "PIB on the 2011-12 GDP series, January 2015",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=115084"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Newest change: February 2026",
-   "t": "The base year is now 2022-23, with double deflation and supply-use tables.",
+   "k": "Criticism of the 2015 method",
+   "h": "Single deflation",
+   "t": "One price index was used for both inputs and output. It can overstate growth (standard text).",
    "s": [
     [
-     "Drishti IAS: New GDP series, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-new-gdp-series-with-base-year-2022-23"
+     "PIB questions and answers on GDP, 2026",
+     "https://www.pib.gov.in/FaqDetails.aspx?NoteId=157582&ModuleId=4&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Effect of the newest change",
-   "t": "GDP in current prices came out about 3 to 4% lower.",
+   "k": "Latest change, February 2026",
+   "h": "New base",
+   "t": "2022-23, with GST, e-Vahan and yearly surveys of small units.",
    "s": [
     [
-     "Drishti IAS: New GDP series, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-new-gdp-series-with-base-year-2022-23"
+     "PIB questions and answers on GDP, 2026",
+     "https://www.pib.gov.in/FaqDetails.aspx?NoteId=157582&ModuleId=4&reg=3&lang=1"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Latest change, February 2026",
+   "h": "Double deflation",
+   "t": "Used in farming and factories. Single deflation has ended.",
+   "s": [
+    [
+     "PIB questions and answers on GDP, 2026",
+     "https://www.pib.gov.in/FaqDetails.aspx?NoteId=157582&ModuleId=4&reg=3&lang=1"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Revise every five years",
-   "t": "Fix the revision date by rule, and release old data in the new series at the same time.",
+   "h": "Producer price index",
+   "t": "Replace the old wholesale index for services too (our suggestion).",
    "s": [
     [
-     "Drishti IAS: GDP base year revision",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/gdp-base-year-revision"
+     "PIB questions and answers on GDP, 2026",
+     "https://www.pib.gov.in/FaqDetails.aspx?NoteId=157582&ModuleId=4&reg=3&lang=1"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2021-gs3-11": [
   {
-   "k": "data",
-   "h": "For: the numbers",
-   "t": "The economy shrank 24.4% in April-June 2020, and grew 20.1% in the same months of 2021. The Economic Survey called it a V.",
+   "k": "Meaning",
+   "h": "V-shape",
+   "t": "A sharp fall and an equally sharp rise (standard text).",
    "s": [
     [
-     "Drishti IAS: Sharp economic recovery, 2021",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/sharp-economic-recovery"
-    ],
-    [
-     "Drishti IAS: Economic Survey 2021",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/highlights-of-economic-survey-2021"
+     "PIB on the V-shaped recovery, 2021",
+     "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1693183&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "For: tax and factories",
-   "t": "GST rose to 13.76 lakh crore rupees in 2021-22.",
+   "k": "Reasons to agree",
+   "h": "Fall and rise",
+   "t": "GDP fell 24.4% in April to June 2020 and grew 20.1% a year later (standard text).",
    "s": [
     [
-     "Drishti IAS: Nine years of GST",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/9-years-of-goods-and-services-tax-gst"
+     "PIB on the V-shaped recovery, 2021",
+     "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1693183&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Against: low base",
-   "t": "Even after that rise, GDP was still 9.2% below the same quarter of 2019.",
+   "k": "Reasons to agree",
+   "h": "Official view",
+   "t": "The Economic Survey 2020-21 used this very term.",
    "s": [
     [
-     "Drishti IAS: Sharp economic recovery, 2021",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/sharp-economic-recovery"
+     "PIB on the V-shaped recovery, 2021",
+     "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1693183&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Against: “K-shaped”",
-   "t": "Income of the poorest 20% fell 53% between 2015-16 and 2020-21, while the richest 20% gained 39%.",
+   "k": "Reasons to disagree",
+   "h": "Low base",
+   "t": "A big rise after a big fall only takes us back to the start (our reading).",
    "s": [
     [
-     "Drishti IAS: K-shaped recovery",
-     "https://www.drishtiias.com/daily-news-analysis/k-shaped-economic-recovery-1"
+     "PIB on the V-shaped recovery, 2021",
+     "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1693183&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Against: jobs",
-   "t": "Workers returned to farms, which still held 43% of jobs in 2025.",
+   "k": "Reasons to disagree",
+   "h": "K-shape",
+   "t": "Big firms and salaried staff recovered. Small shops and migrants did not (standard text).",
    "s": [
     [
-     "Drishti IAS: Labour Force Survey 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/periodic-labour-force-survey-2025"
+     "Scroll on the World Inequality Report 2026",
+     "https://scroll.in/latest/1089182/scroll_in"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Looking back",
-   "t": "Growth held at 7.2% and 7.1% in the later years 2023-24 and 2024-25.",
+   "k": "Reasons to disagree",
+   "h": "Back to farms",
+   "t": "Workers went back to agriculture in 2020-21 (standard text).",
    "s": [
     [
-     "Drishti IAS: New GDP series, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-new-gdp-series-with-base-year-2022-23"
+     "PIB on the labour survey (PLFS), 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246009&lang=1&reg=3"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Looking back",
+   "h": "Long run",
+   "t": "Growth held: 7.1% in 2024-25 and 7.6% in 2025-26.",
+   "s": [
+    [
+     "PIB on the new GDP series, February 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2233518&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Looking back",
+   "h": "Debt left behind",
+   "t": "The Centre’s debt touched 61% of GDP in 2020-21.",
+   "s": [
+    [
+     "PRS on the Union Budget 2026-27",
+     "https://prsindia.org/files/budget/budget_parliament/2026/Union_Budget_Analysis-2026-27.pdf"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "A shock plan for small units",
-   "t": "Automatic wage and loan support for registered small units when GDP falls (our suggestion).",
+   "h": "Ready plan for shocks",
+   "t": "Keep an urban job scheme that starts by itself when jobs crash (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Growth and jobs, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/bridging-the-gap-between-growth-and-employment-in-india"
+     "PIB on the V-shaped recovery, 2021",
+     "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1693183&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2021-gs3-06": [

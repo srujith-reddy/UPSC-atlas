@@ -3125,218 +3125,257 @@
  ],
  "cse-mains-2023-gs3-02": [
   {
-   "k": "data",
+   "k": "Status",
    "h": "Size",
-   "t": "The digital economy grows twice as fast as the rest, and may be 20% of GDP by 2029.",
+   "t": "The digital economy is about 12 to 14% of GDP.",
    "s": [
     [
-     "Drishti IAS: State of the digital economy, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/state-of-india-s-digital-economy-report-2025"
+     "PIB on 11 years of Digital India, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026627904001.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Depth",
-   "t": "55.02 crore Jan Dhan accounts give a base for digital money.",
+   "k": "Status",
+   "h": "Payments",
+   "t": "UPI carries nearly 49% of the world’s real-time payments.",
    "s": [
     [
-     "Drishti IAS: Economic Survey 2025-26",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/economic-survey-2025-26"
+     "PIB on 11 years of Digital India, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026627904001.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Status",
+   "h": "Reach",
+   "t": "85.5% of homes have a smartphone. Over 109 crore people have internet.",
+   "s": [
+    [
+     "PIB on 11 years of Digital India, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026627904001.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Status",
+   "h": "Villages",
+   "t": "About 2.15 lakh gram panchayats are linked by fibre.",
+   "s": [
+    [
+     "PIB on 11 years of Digital India, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026627904001.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Problems",
+   "h": "Use, not just access",
+   "t": "Many women share a phone with the family (standard text).",
+   "s": [
+    [
+     "PIB on the digital divide, March 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc202638814801.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Problems",
+   "h": "Fraud",
+   "t": "Fake calls and “digital arrest” scams scare new users (standard text).",
+   "s": [
+    [
+     "PIB on the digital divide, March 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc202638814801.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Problems",
+   "h": "Language and skill",
+   "t": "Most content and forms are in English (our reading).",
+   "s": [
+    [
+     "PIB on the digital divide, March 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc202638814801.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Problems",
+   "h": "Weak last mile",
+   "t": "Fibre reaches the panchayat office but not each home (our reading).",
+   "s": [
+    [
+     "PIB on 11 years of Digital India, June 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026627904001.pdf"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Problem: wide but shallow",
-   "t": "India ranks third in digital economy size, but 28th in spending by each user.",
+   "k": "way",
+   "h": "Voice first",
+   "t": "Offer all state apps by voice in local languages (our suggestion).",
    "s": [
     [
-     "Drishti IAS: State of the digital economy, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/state-of-india-s-digital-economy-report-2025"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Problem: fraud",
-   "t": "About 1,000 crore rupees a month was lost in the first half of 2025.",
-   "s": [
-    [
-     "Drishti IAS: Rising cyber frauds",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rising-cyber-frauds-in-india"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Where fraud comes from",
-   "t": "Over half came from scam centres in countries such as Cambodia, Myanmar and Laos.",
-   "s": [
-    [
-     "Drishti IAS: Rising cyber frauds",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rising-cyber-frauds-in-india"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Problem: skills",
-   "t": "Only 4.2% of workers aged 15 to 59 have formal vocational training.",
-   "s": [
-    [
-     "Drishti IAS: Labour Force Survey 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/periodic-labour-force-survey-2025"
+     "PIB on the digital divide, March 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc202638814801.pdf"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "A hold on risky payments",
-   "t": "A short delay for a first large transfer to a new account (our suggestion).",
+   "h": "Quick refund",
+   "t": "Return money lost to fraud within ten days if it is reported on 1930 (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Rising cyber frauds",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rising-cyber-frauds-in-india"
+     "PIB on the digital divide, March 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc202638814801.pdf"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Train shops, not only users",
-   "t": "Teach small shops to use digital records to get loans.",
-   "s": [
-    [
-     "Drishti IAS: State of the digital economy, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/state-of-india-s-digital-economy-report-2025"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Local language, voice first",
-   "t": "Build services that work by voice in Indian languages.",
-   "s": [
-    [
-     "Drishti IAS: State of the digital economy, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/state-of-india-s-digital-economy-report-2025"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2023-gs3-11": [
   {
-   "k": "data",
-   "h": "Why it is structural",
-   "t": "Nearly 40% of graduates aged 15 to 25 have no job, and only 4.2% of workers have formal training.",
+   "k": "Why it is structural",
+   "h": "Mismatch",
+   "t": "Skills taught do not match the jobs open. CAG found this in PMKVY.",
    "s": [
     [
-     "Drishti IAS: India’s jobs scene, July 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/evaluating-indias-employment-scenario"
+     "PRS on the CAG audit of PMKVY",
+     "https://prsindia.org/policy/report-summaries/skill-development-under-pm-kaushal-vikas-yojana"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "The headline looks fine",
-   "t": "The PLFS shows only 3.1% unemployment for 2025. The youth rate is 9.9%, and 13.6% in cities.",
+   "k": "Why it is structural",
+   "h": "Educated without jobs",
+   "t": "Unemployment is 6.5% among those with secondary schooling or more, against 3.1% for all.",
    "s": [
     [
-     "Drishti IAS: Labour Force Survey 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/periodic-labour-force-survey-2025"
+     "PIB on the labour survey (PLFS), 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246009&lang=1&reg=3"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Method 1: usual status",
-   "t": "Looks at the last 365 days. It counts even small side work, so it gives a low rate.",
+   "k": "Why it is structural",
+   "h": "Stuck on farms",
+   "t": "43% of workers share a small part of output (our reading).",
    "s": [
     [
-     "Drishti IAS: Labour Force Survey 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/periodic-labour-force-survey-2025"
+     "PIB on the labour survey (PLFS), 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246009&lang=1&reg=3"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Method 2: weekly status",
-   "t": "One hour of work in the last seven days is enough to be “employed”.",
+   "k": "How it is measured",
+   "h": "Survey",
+   "t": "PLFS by the National Statistics Office, since 2017.",
    "s": [
     [
-     "Drishti IAS: Mains 2023 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2023/gs-paper-3"
+     "PIB on changes in the labour survey, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2128662&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "What has improved",
-   "t": "Since January 2025 there are monthly results for villages and cities.",
+   "k": "How it is measured",
+   "h": "Usual status",
+   "t": "Work over the last year. It gives 3.1% for 2025.",
    "s": [
     [
-     "Drishti IAS: Labour Force Survey 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/periodic-labour-force-survey-2025"
+     "PIB on the labour survey (PLFS), 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246009&lang=1&reg=3"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "What is missed",
-   "t": "Unpaid family helpers count as workers, and the quality of jobs is not seen. 56.2% are self-employed.",
+   "k": "How it is measured",
+   "h": "Weekly status",
+   "t": "Work for even one hour in the last seven days. It gives 4.7% for November 2026.",
    "s": [
     [
-     "Drishti IAS: Labour Force Survey 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/periodic-labour-force-survey-2025"
-    ],
-    [
-     "Drishti IAS: India’s jobs scene, July 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/evaluating-indias-employment-scenario"
+     "PIB on jobs in November 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349810&amp=&reg=48&amp=&lang=2"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "How it is measured",
+   "h": "New from 2025",
+   "t": "Monthly results and rural data every quarter.",
+   "s": [
+    [
+     "PIB on changes in the labour survey, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2128662&reg=3&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Weak points",
+   "h": "One hour is work",
+   "t": "Those who want more hours are hidden (standard text).",
+   "s": [
+    [
+     "PIB on jobs in November 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349810&amp=&reg=48&amp=&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Weak points",
+   "h": "Unpaid helpers",
+   "t": "Family workers without pay count as employed (standard text).",
+   "s": [
+    [
+     "PIB on the labour survey (PLFS), 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246009&lang=1&reg=3"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Publish an underuse rate",
-   "t": "Show people who want more hours or work below their skill, next to unemployment.",
+   "h": "Show underemployment",
+   "t": "Publish it each month, next to the main rate (our suggestion).",
    "s": [
     [
-     "Drishti IAS: India’s jobs scene, July 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/evaluating-indias-employment-scenario"
+     "PIB on jobs in November 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349810&amp=&reg=48&amp=&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Link surveys with EPFO and e-Shram",
-   "t": "Check survey results against real records, without names (our suggestion).",
+   "h": "Use other data",
+   "t": "Match with EPFO, e-Shram and GST records (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Labour Force Survey 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/periodic-labour-force-survey-2025"
+     "PIB on e-Shram, July 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2286757&reg=48&lang=2"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "District job maps",
-   "t": "Match training seats with local vacancies each year.",
-   "s": [
-    [
-     "Drishti IAS: India’s jobs scene, July 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/evaluating-indias-employment-scenario"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2023-gs3-01": [
@@ -3474,119 +3513,124 @@
  ],
  "cse-mains-2023-gs3-12": [
   {
-   "k": "data",
+   "k": "Difference",
    "h": "Care economy",
-   "t": "Child care, elder care, cooking and nursing, paid or unpaid. It is measured in hours.",
+   "t": "Looking after children, the old and the sick, and housework. Mostly unpaid.",
    "s": [
     [
-     "Drishti IAS: Care economy, Aug 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/building-a-resilient-care-economy-in-india"
+     "Policy brief on the care economy, 2024",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/mar/doc202435319501.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Difference",
    "h": "Monetised economy",
-   "t": "Work sold for money, which counts in GDP.",
+   "t": "Work that is paid for and counted in GDP (standard text).",
    "s": [
     [
-     "Drishti IAS: Care economy, Aug 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/building-a-resilient-care-economy-in-india"
+     "Policy brief on the care economy, 2024",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/mar/doc202435319501.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Who carries it",
-   "t": "Women spend 289 minutes a day on unpaid housework, and men 88 (Time Use Survey 2024).",
+   "k": "Difference",
+   "h": "Same work, two labels",
+   "t": "A nurse adds to GDP. A daughter who does the same does not (our example).",
    "s": [
     [
-     "Drishti IAS: Care economy, Aug 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/building-a-resilient-care-economy-in-india"
+     "Policy brief on the care economy, 2024",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/mar/doc202435319501.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "The cost",
-   "t": "44.4% of women outside the labour force cite child care and housework.",
+   "k": "Size",
+   "h": "Value",
+   "t": "Women’s unpaid work is worth 15 to 17% of GDP.",
    "s": [
     [
-     "Drishti IAS: Labour Force Survey 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/periodic-labour-force-survey-2025"
+     "Policy brief on the care economy, 2024",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/mar/doc202435319501.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Value of a homemaker",
-   "t": "In Shishu Pal (2026) the Supreme Court fixed 30,000 rupees a month as the least notional income, for accident claims.",
+   "k": "Size",
+   "h": "Time",
+   "t": "Women do over three times as much of it as men: 289 minutes a day against 88.",
    "s": [
     [
-     "Drishti IAS: Care economy, Aug 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/building-a-resilient-care-economy-in-india"
+     "PIB on the Time Use Survey, 2024",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2106113&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Palna",
-   "t": "Crèches, some of them inside Anganwadis.",
+   "k": "How to bring it in",
+   "h": "Invest",
+   "t": "2% of GDP can make 1.1 crore jobs, nearly 70% for women.",
    "s": [
     [
-     "Drishti IAS: Care economy, Aug 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/building-a-resilient-care-economy-in-india"
+     "Policy brief on the care economy, 2024",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/mar/doc202435319501.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Paid care is underpaid",
-   "t": "ASHA workers are called volunteers, though they run village health.",
+   "k": "How to bring it in",
+   "h": "Train",
+   "t": "The 2026-27 Budget plans 1.5 lakh caregivers in a year.",
    "s": [
     [
-     "Drishti IAS: Rethinking care, Jan 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/rethinking-care-in-indias-economy"
+     "PIB on the care economy, December 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348968&reg=3&lang=1"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "How to bring it in",
+   "h": "Free her time",
+   "t": "Crèches, tap water and cooking gas (our example).",
+   "s": [
+    [
+     "Policy brief on the care economy, 2024",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/mar/doc202435319501.pdf"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Make care a trade",
-   "t": "Certified courses for child and elder care, with minimum wages.",
+   "h": "Paid leave for fathers",
+   "t": "A legal right to two weeks in all sectors (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Care economy, Aug 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/building-a-resilient-care-economy-in-india"
+     "Policy brief on the care economy, 2024",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/mar/doc202435319501.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Crèches as public works",
-   "t": "Women’s groups can run them with State funds, which gives jobs and frees time.",
+   "h": "Care cooperatives",
+   "t": "Let self-help groups run paid day-care centres, on the lines of SEWA (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Care economy, Aug 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/building-a-resilient-care-economy-in-india"
+     "PIB on self-help groups, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2288996&reg=1&lang=1"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Share it with men",
-   "t": "Paid leave for fathers, also in small private firms.",
-   "s": [
-    [
-     "Drishti IAS: Rethinking care, Jan 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/rethinking-care-in-indias-economy"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2023-gs3-04": [
