@@ -412,6 +412,12 @@ const KINDS = [
   ['scheme', 'Schemes, laws and rules', 'योजनाएं, कानून और नियम'],
   ['way', 'Way forward', 'आगे की राह'],
 ]
+// A point's kind is either one of KINDS or a heading written for that question, such as "Travellers' accounts".
+// Written headings show in the order they were written, with the way forward last.
+const headings = (points) => {
+  const own = [...new Set(points.map((p) => p.k))].filter((k) => !KINDS.some(([kind]) => kind === k))
+  return [...own.map((k) => [k, k, k]), ...KINDS]
+}
 function ValueAddition({ q }) {
   const [open, setOpen] = useState(false)
   const [points, setPoints] = useState(null)
@@ -429,10 +435,10 @@ function ValueAddition({ q }) {
       {open && points && (
         <div className="va">
           <p className="va__key"><b className="va__top">{say('Use first', 'पहले लिखें')}</b> {say('marks the strongest points, for when you have space for only a few.', 'सबसे मज़बूत बिंदु, जब जगह कम हो। बिंदु अभी अंग्रेज़ी में हैं।')}</p>
-          {KINDS.map(([k, english, hindi]) => {
+          {headings(points).map(([k, english, hindi]) => {
             const list = points.filter((p) => p.k === k)
             return list.length > 0 && (
-              <section key={k} className={`va__kind va__kind--${k}`}>
+              <section key={k} className="va__kind">
                 <h4>{say(english, hindi)}</h4>
                 <ul lang="en">
                   {list.map((p) => (

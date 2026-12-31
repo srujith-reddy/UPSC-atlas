@@ -1068,33 +1068,68 @@
  ],
  "cse-mains-2026-gs2-05": [
   {
-   "k": "committee",
-   "h": "Parliamentary Committee on the Welfare of SCs and STs, 30th report, February 2019",
-   "t": "Called the National Commission for Scheduled Castes a “titular body”. Asked for its orders to be binding at least in service matters, one-third of members with legal experience, one member for each State, and its own budget.",
+   "k": "Articles and clauses",
+   "h": "Article 338(8)",
+   "t": "The power of a civil court, but only while it investigates: call witnesses, ask for documents, take evidence on oath.",
    "s": [
     [
-     "Committee report, 12 Feb 2019",
-     "https://eparlib.sansad.in/bitstream/123456789/783957/1/16_Welfare_of_Scheduled_Castes_and_Scheduled_Tribes_30.pdf"
+     "Article 338",
+     "https://www.constitutionofindia.net/articles/article-338-national-commission-for-scheduled-castes/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Mumbai Port Authority v. NCSC, 28 July 2026",
-   "t": "The Commission’s role is “recommendatory and advisory, but certainly not adjudicatory”. It cannot order an employer to pay arrears. This is the latest answer to the question.",
+   "k": "Articles and clauses",
+   "h": "Article 338(6)",
+   "t": "Reports go to Parliament with a note on action taken and the reasons for any advice not accepted.",
    "s": [
     [
-     "Supreme Court judgment, 28 Jul 2026",
+     "Article 338",
+     "https://www.constitutionofindia.net/articles/article-338-national-commission-for-scheduled-castes/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Articles and clauses",
+   "h": "Article 338(9)",
+   "t": "The Union and the States “shall consult” the Commission on major policy matters for Scheduled Castes.",
+   "s": [
+    [
+     "Article 338",
+     "https://www.constitutionofindia.net/articles/article-338-national-commission-for-scheduled-castes/"
+    ]
+   ]
+  },
+  {
+   "k": "Constituent Assembly",
+   "h": "A warning from 1949",
+   "t": "Kuladhar Chaliha said of such reports that “very few people take care either to look into it or give effect to it”.",
+   "s": [
+    [
+     "Constituent Assembly Debates, 14 October 1949",
+     "https://www.constitutionofindia.net/debates/14-oct-1949/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Supreme Court",
+   "h": "Mumbai Port Authority v. NCSC, 28 July 2026",
+   "t": "The role is “recommendatory and advisory, but certainly not adjudicatory”. An order to pay arrears was struck down.",
+   "s": [
+    [
+     "Supreme Court judgment, 28 July 2026",
      "https://www.livelaw.in/pdf_upload/2026/08/07/2026-livelaw-sc-729-mumbai-port-authority-v-national-commission-for-scheduled-caste-28-jul-2026-692282.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "All India Indian Overseas Bank SC and ST Employees’ Association v. Union of India, 1996",
-   "t": "The powers of a civil court in Article 338(8) are only for inquiry, such as calling witnesses and documents. The Commission cannot grant injunctions.",
+   "k": "Supreme Court",
+   "h": "Indian Overseas Bank Employees’ case, 1996",
+   "t": "Civil court powers are for inquiry only. The Commission cannot give injunctions.",
    "s": [
     [
      "Supreme Court judgment, 1996",
@@ -1103,122 +1138,88 @@
    ]
   },
   {
-   "k": "data",
-   "h": "Empty posts",
-   "t": "On 31 January 2023, the Commission for Scheduled Tribes had 70 of its 124 posts vacant, and only a chairperson and one member. It met four times in 2021-22.",
+   "k": "The Commissions’ own records",
+   "h": "Reports that Parliament has not seen",
+   "t": "Four annual reports of the Tribes Commission, 2021-22 to 2024-25, are still to be laid. The 2019-20 report took over three years.",
    "s": [
     [
-     "Next IAS, 8 Feb 2023",
-     "https://www.nextias.com/ca/current-affairs/08-02-2023/national-commission-of-schedule-tribes-ncst"
+     "NCST, list of annual reports",
+     "https://ncst.gov.in/annual-reports"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Late reports",
-   "t": "The Tribes Commission’s 2015-16 report reached Parliament only in 2019. In April 2025, over a dozen reports of the SC, ST and OBC commissions were still not public.",
+   "k": "The Commissions’ own records",
+   "h": "It asked for teeth itself",
+   "t": "Its Sixth Report wanted its advice to be compulsory, and power to fine officers for wilful delay.",
    "s": [
     [
-     "Summary of a Hindu report, April 2025",
-     "https://visionias.in/current-affairs/upsc-daily-news-summary/article/2025-04-26/the-hindu/polity-and-governance/over-a-dozen-annual-reports-of-sc-st-and-obc-panels-yet-to-be-made-public"
+     "NCST, Sixth Report",
+     "https://ncst.gov.in/uploads-dev/annual_report/6.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "The Commissions’ own records",
+   "h": "Old staff problem",
+   "t": "About half of its 124 posts were vacant in March 2011.",
+   "s": [
+    [
+     "NCST, Sixth Report",
+     "https://ncst.gov.in/uploads-dev/annual_report/6.pdf"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "The need is large",
-   "t": "SC/ST Atrocities Act: 48,669 cases registered in 2024. Cases waiting for trial rose from 1.77 lakh in 2020 to 2.88 lakh in 2024.",
+   "k": "Parliamentary Committee, 30th report, 2019",
+   "h": "“Titular body”",
+   "t": "The Committee used these words for the Scheduled Castes Commission as long as it has no real judicial powers.",
    "s": [
     [
-     "Current Affairs Pulse, from NCRB data given to Parliament",
-     "https://currentaffairspulse.com/article/2026-07-30-ncrb-sc-st-atrocities-act-data-2020-2024"
+     "Parliamentary Committee, 30th report, 2019",
+     "https://eparlib.sansad.in/bitstream/123456789/783957/1/16_Welfare_of_Scheduled_Castes_and_Scheduled_Tribes_30.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "case",
-   "h": "Disposal is not justice",
-   "t": "The SC Commission said it disposed of 74,000 cases between January and October 2026, but did not publish how many complainants got relief.",
+   "k": "Parliamentary Committee, 30th report, 2019",
+   "h": "What it asked for",
+   "t": "Binding orders at least in service matters, one-third of members with legal experience, and financial independence.",
    "s": [
     [
-     "The Dalit Project, 29 Oct 2026",
-     "https://dalitproject.org/ncsc-disposed-74000-cases-outcomes-unpublished/"
+     "Parliamentary Committee, 30th report, 2019",
+     "https://eparlib.sansad.in/bitstream/123456789/783957/1/16_Welfare_of_Scheduled_Castes_and_Scheduled_Tribes_30.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Provisions to quote",
-   "t": "Article 338 (SCs) and Article 338A (STs, by the 89th Amendment, 2003). Clause (5): investigate and advise. Clause (8): civil court powers for inquiry only. Clause (6): reports laid in Parliament with an action-taken note.",
+   "k": "way",
+   "h": "A deadline for reports",
+   "t": "Lay each report within three months and the action-taken note within six, as the Tribes Commission itself asked.",
    "s": [
     [
-     "Next IAS, 8 Feb 2023",
-     "https://www.nextias.com/ca/current-affairs/08-02-2023/national-commission-of-schedule-tribes-ncst"
+     "NCST, Sixth Report",
+     "https://ncst.gov.in/uploads-dev/annual_report/6.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Binding in service matters",
+   "t": "Begin with jobs and promotions, as the 2019 Committee advised. It needs a change in the Constitution (last part is our reading).",
+   "s": [
+    [
+     "Parliamentary Committee, 30th report, 2019",
+     "https://eparlib.sansad.in/bitstream/123456789/783957/1/16_Welfare_of_Scheduled_Castes_and_Scheduled_Tribes_30.pdf"
     ],
     [
-     "Supreme Court judgment, 28 Jul 2026",
+     "Supreme Court judgment, 28 July 2026",
      "https://www.livelaw.in/pdf_upload/2026/08/07/2026-livelaw-sc-729-mumbai-port-authority-v-national-commission-for-scheduled-caste-28-jul-2026-692282.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Act or explain",
-   "t": "Amend Articles 338 and 338A: departments follow the advice, or give written reasons within three months.",
-   "s": [
-    [
-     "Supreme Court judgment, 28 Jul 2026",
-     "https://www.livelaw.in/pdf_upload/2026/08/07/2026-livelaw-sc-729-mumbai-port-authority-v-national-commission-for-scheduled-caste-28-jul-2026-692282.pdf"
-    ],
-    [
-     "Committee report, 12 Feb 2019",
-     "https://eparlib.sansad.in/bitstream/123456789/783957/1/16_Welfare_of_Scheduled_Castes_and_Scheduled_Tribes_30.pdf"
-    ],
-    [
-     "RPwD Act, 2016",
-     "https://mphc.gov.in/PDF/web_pdf/JJC/LAW%20&%20POLICY/ACT%20&%20RULES/Other%20Child%20related%20Legislations/The%20Rights%20of%20Persons%20with%20Disabilities%20Act,%202016.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Time limit for reports",
-   "t": "Table them in Parliament within six months (our suggestion), or the Commission publishes them itself.",
-   "s": [
-    [
-     "Summary of a Hindu report, April 2025",
-     "https://visionias.in/current-affairs/upsc-daily-news-summary/article/2025-04-26/the-hindu/polity-and-governance/over-a-dozen-annual-reports-of-sc-st-and-obc-panels-yet-to-be-made-public"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Fill posts, separate budget",
-   "t": "Fill vacancies within three months, and keep one-third of members with legal experience (Parliamentary Committee, 2019).",
-   "s": [
-    [
-     "Committee report, 12 Feb 2019",
-     "https://eparlib.sansad.in/bitstream/123456789/783957/1/16_Welfare_of_Scheduled_Castes_and_Scheduled_Tribes_30.pdf"
-    ],
-    [
-     "Next IAS, 8 Feb 2023",
-     "https://www.nextias.com/ca/current-affairs/08-02-2023/national-commission-of-schedule-tribes-ncst"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Publish results, not disposals",
-   "t": "Show on the portal how many complainants got relief, by department.",
-   "s": [
-    [
-     "The Dalit Project, 29 Oct 2026",
-     "https://dalitproject.org/ncsc-disposed-74000-cases-outcomes-unpublished/"
-    ],
-    [
-     "Committee report, 12 Feb 2019",
-     "https://eparlib.sansad.in/bitstream/123456789/783957/1/16_Welfare_of_Scheduled_Castes_and_Scheduled_Tribes_30.pdf"
     ]
    ]
   }
@@ -1942,172 +1943,156 @@
  ],
  "cse-mains-2026-gs2-10": [
   {
-   "k": "data",
-   "h": "Weight of the group (2026)",
-   "t": "11 members with about half of the world’s people, about 40% of world GDP (by purchasing power) and about 26% of trade. But China alone is about 70% of the group’s GDP.",
+   "k": "Declarations: words to quote",
+   "h": "On the Global South",
+   "t": "The New Delhi Declaration calls it “a driver for positive change” (paragraph 10).",
    "s": [
     [
-     "Africa Biz Monitor, 18 Oct 2026",
-     "https://africabizmonitor.com/2026/10/18/brics-bloc-weighs-40-of-global-gdp-at-delhi-summit/"
-    ],
-    [
-     "Russia’s Pivot to Asia, Sept 2026",
-     "https://russiaspivottoasia.com/the-2026-brics-summit-the-new-delhi-declaration-50-plus-outcomes-results-deep-dive-analysis/"
+     "New Delhi Declaration, 12 September 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2309505&amp=&reg=48&amp=&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "report",
-   "h": "New Delhi Declaration, 18th summit, September 2026",
-   "t": "Adopted by all members, with 140 points. It calls the Global South “a driver for positive change” and asks for more seats for developing countries in the UN Security Council.",
+   "k": "Declarations: words to quote",
+   "h": "On the IMF",
+   "t": "It wants the agreed quota increases to take effect “with no further delay” (paragraph 18).",
    "s": [
     [
-     "New Delhi Declaration, Sept 2026",
-     "https://www.defencestar.in/wp-content/uploads/2026/09/BRICS-2026-New-Delhi-Declaration-Full-Text-PDF.pdf"
-    ],
-    [
-     "Russia’s Pivot to Asia, Sept 2026",
-     "https://russiaspivottoasia.com/the-2026-brics-summit-the-new-delhi-declaration-50-plus-outcomes-results-deep-dive-analysis/"
+     "New Delhi Declaration, 12 September 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2309505&amp=&reg=48&amp=&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "report",
-   "h": "On money and trade",
-   "t": "The Declaration wants IMF quota increases to take effect, voices “serious concerns” over unilateral tariffs, and supports trade in local currencies. It does not create a common currency.",
+   "k": "Declarations: words to quote",
+   "h": "On trade",
+   "t": "It voices “serious concerns” about one-sided tariffs that distort trade (paragraph 21).",
    "s": [
     [
-     "New Delhi Declaration, Sept 2026",
-     "https://www.defencestar.in/wp-content/uploads/2026/09/BRICS-2026-New-Delhi-Declaration-Full-Text-PDF.pdf"
-    ],
-    [
-     "Russia’s Pivot to Asia, Sept 2026",
-     "https://russiaspivottoasia.com/the-2026-brics-summit-the-new-delhi-declaration-50-plus-outcomes-results-deep-dive-analysis/"
+     "New Delhi Declaration, 12 September 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2309505&amp=&reg=48&amp=&lang=2"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "New Development Bank: the working alternative",
-   "t": "The five founders hold equal votes (18.72% each) and none has a veto. It has approved about $42.9 billion for 140 projects. Uzbekistan became the tenth member in June 2026.",
+   "k": "India’s position",
+   "h": "Prime Minister, September 2026",
+   "t": "The Global South should move from rule-taker to rule-shaper, and a “pyramid of privilege” should become a “platform of partnership”.",
    "s": [
     [
-     "IndraStra on the NDB, Sept 2026",
-     "https://www.indrastra.com/2026/09/the-brics-financial-paradox-building.html"
+     "PM’s Office, 12 September 2026",
+     "https://www.pmindia.gov.in/en/news_updates/pm-chaired-the-brics-session-on-inclusive-global-governance-and-strengthening-multilateralism-september-12-2026/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "But still small",
-   "t": "The Bank’s approvals since it began are about one-sixth of what the World Bank and other big lenders committed in 2025 alone. 30% of its lending is in local currencies.",
+   "k": "Strength in numbers",
+   "h": "Weight of the group",
+   "t": "11 members with about 49.5% of the world’s people, 40% of its GDP and 26% of its trade.",
    "s": [
     [
-     "IndraStra on the NDB, Sept 2026",
-     "https://www.indrastra.com/2026/09/the-brics-financial-paradox-building.html"
+     "Government note on BRICS, 10 September 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/sep/doc_9840_20260910_12351901.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Strength in numbers",
+   "h": "Partners",
+   "t": "Ten partner countries joined the wider circle in 2025, among them Nigeria, Vietnam and Malaysia.",
+   "s": [
+    [
+     "Government note on BRICS, 10 September 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/sep/doc_9840_20260910_12351901.pdf"
     ]
    ]
   },
   {
-   "k": "case",
-   "h": "Differences inside",
-   "t": "Members were divided over West Asia, with Iran and the UAE on different sides. The Declaration only recalls “our respective national positions”.",
+   "k": "The alternative it has built",
+   "h": "New Development Bank",
+   "t": "Over 44 billion dollars approved for more than 140 projects by June 2026. No country has a veto.",
    "s": [
     [
-     "Russia’s Pivot to Asia, Sept 2026",
-     "https://russiaspivottoasia.com/the-2026-brics-summit-the-new-delhi-declaration-50-plus-outcomes-results-deep-dive-analysis/"
+     "New Development Bank, Strategy 2027 to 2031",
+     "https://www.ndb.int/wp-content/uploads/2026/12/NDB_General-Strategy_2027-2031.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "The alternative it has built",
+   "h": "Contingent Reserve Arrangement",
+   "t": "Emergency money for members in a crisis. The Declaration wants it to respond faster (paragraph 97).",
+   "s": [
+    [
+     "New Delhi Declaration, 12 September 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2309505&amp=&reg=48&amp=&lang=2"
     ],
     [
-     "New Delhi Declaration, Sept 2026",
-     "https://www.defencestar.in/wp-content/uploads/2026/09/BRICS-2026-New-Delhi-Declaration-Full-Text-PDF.pdf"
+     "Government note on BRICS, 10 September 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/sep/doc_9840_20260910_12351901.pdf"
     ]
    ]
   },
   {
-   "k": "case",
-   "h": "UN reform shows the limit",
-   "t": "China and Russia only “reiterate their support to the aspirations” of Brazil and India. This stops short of backing permanent seats.",
+   "k": "Limits",
+   "h": "No full support on the Security Council",
+   "t": "China and Russia only support the “aspirations” of Brazil and India for a greater role in the UN (paragraph 13).",
    "s": [
     [
-     "New Delhi Declaration, Sept 2026",
-     "https://www.defencestar.in/wp-content/uploads/2026/09/BRICS-2026-New-Delhi-Declaration-Full-Text-PDF.pdf"
+     "New Delhi Declaration, 12 September 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2309505&amp=&reg=48&amp=&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Limits",
+   "h": "West Asia",
+   "t": "Members could only recall “our respective national positions” (paragraph 28).",
+   "s": [
+    [
+     "New Delhi Declaration, 12 September 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2309505&amp=&reg=48&amp=&lang=2"
     ]
    ]
   },
   {
-   "k": "report",
-   "h": "India’s line",
-   "t": "BRICS is “not anti-Western but simply non-Western”. India works with the Quad and BRICS together, so it is a balancer and not a rival bloc.",
+   "k": "Limits",
+   "h": "Still lends mostly in foreign money",
+   "t": "Only about a quarter of the Bank’s financing is in members’ own currencies.",
    "s": [
     [
-     "Africa Biz Monitor, 18 Oct 2026",
-     "https://africabizmonitor.com/2026/10/18/brics-bloc-weighs-40-of-global-gdp-at-delhi-summit/"
-    ]
-   ]
-  },
-  {
-   "k": "practice",
-   "h": "Compare with other groups",
-   "t": "In the IMF, votes follow quotas, which BRICS wants changed. In the New Development Bank, the founders have equal votes. This is the clearest way to show how BRICS is an “alternative”.",
-   "s": [
-    [
-     "IndraStra on the NDB, Sept 2026",
-     "https://www.indrastra.com/2026/09/the-brics-financial-paradox-building.html"
-    ],
-    [
-     "New Delhi Declaration, Sept 2026",
-     "https://www.defencestar.in/wp-content/uploads/2026/09/BRICS-2026-New-Delhi-Declaration-Full-Text-PDF.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "More local-currency lending",
-   "t": "Move the Bank from 30% to its projected 45% by 2031, starting with rupee and rand loans.",
-   "s": [
-    [
-     "IndraStra on the NDB, Sept 2026",
-     "https://www.indrastra.com/2026/09/the-brics-financial-paradox-building.html"
+     "New Development Bank, Strategy 2027 to 2031",
+     "https://www.ndb.int/wp-content/uploads/2026/12/NDB_General-Strategy_2027-2031.pdf"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Link payment systems",
-   "t": "Use the BRICS Payment Task Force to connect members’ own payment systems, without a common currency.",
+   "h": "Own-currency loans",
+   "t": "Meet the Bank’s own target of 40% to 50% in members’ currencies by 2031.",
    "s": [
     [
-     "New Delhi Declaration, Sept 2026",
-     "https://www.defencestar.in/wp-content/uploads/2026/09/BRICS-2026-New-Delhi-Declaration-Full-Text-PDF.pdf"
-    ],
-    [
-     "Russia’s Pivot to Asia, Sept 2026",
-     "https://russiaspivottoasia.com/the-2026-brics-summit-the-new-delhi-declaration-50-plus-outcomes-results-deep-dive-analysis/"
+     "New Development Bank, Strategy 2027 to 2031",
+     "https://www.ndb.int/wp-content/uploads/2026/12/NDB_General-Strategy_2027-2031.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Clear rules for new members",
-   "t": "Publish criteria and a role for partner countries, so that growth does not weaken consensus.",
+   "h": "Train negotiators",
+   "t": "Start the training for young diplomats of the Global South that India proposed in 2026.",
    "s": [
     [
-     "New Delhi Declaration, Sept 2026",
-     "https://www.defencestar.in/wp-content/uploads/2026/09/BRICS-2026-New-Delhi-Declaration-Full-Text-PDF.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "One common text on UN reform",
-   "t": "Turn “support to the aspirations” into an agreed list of seats for Asia, Africa and Latin America.",
-   "s": [
-    [
-     "New Delhi Declaration, Sept 2026",
-     "https://www.defencestar.in/wp-content/uploads/2026/09/BRICS-2026-New-Delhi-Declaration-Full-Text-PDF.pdf"
+     "PM’s Office, 12 September 2026",
+     "https://www.pmindia.gov.in/en/news_updates/pm-chaired-the-brics-session-on-inclusive-global-governance-and-strengthening-multilateralism-september-12-2026/"
     ]
    ]
   }
@@ -3924,9 +3909,9 @@
  ],
  "cse-mains-2026-gs3-02": [
   {
-   "k": "committee",
-   "h": "What inclusion means: RBI committee, 2015",
-   "t": "The Committee on Medium-term Path on Financial Inclusion defined it as convenient access to savings, remittance, credit, insurance and pensions at reasonable cost, along with social cash transfers. It is more than a bank account.",
+   "k": "What the RBI means by it",
+   "h": "RBI Committee, 2015",
+   "t": "Easy access to savings, payments, credit, insurance and pensions at a fair cost. It is more than a bank account.",
    "s": [
     [
      "RBI Committee on Medium-term Path on Financial Inclusion, 2015",
@@ -3936,148 +3921,149 @@
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Economic inclusion: Jan Dhan",
-   "t": "59.04 crore accounts held ₹3.15 lakh crore on 12 August 2026.",
+   "k": "Official figures: inclusion",
+   "h": "Jan Dhan",
+   "t": "59.09 crore accounts with ₹3.17 lakh crore on 19 August 2026. Women hold 55.7%, and 77.8% are in villages and small towns.",
    "s": [
     [
-     "Free Press Journal, Sept 2026",
-     "https://www.freepressjournal.in/business/jan-dhans-inactivity-puzzle-one-in-four-accounts-inoperative-572-crore-sit-at-zero-balance"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Social inclusion: women",
-   "t": "32.89 crore Jan Dhan accounts, over 55%, belong to women. An account in her own name gives her control over wages and benefits.",
-   "s": [
-    [
-     "Free Press Journal, Sept 2026",
-     "https://www.freepressjournal.in/business/jan-dhans-inactivity-puzzle-one-in-four-accounts-inoperative-572-crore-sit-at-zero-balance"
+     "Finance Ministry, 27 August 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2303643&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Self-help groups: credit with dignity",
-   "t": "In 2025-26, banks lent about ₹2.22 lakh crore to 53.48 lakh groups, with bad loans near 2%. Poor women without collateral proved to be good borrowers.",
+   "k": "Official figures: inclusion",
+   "h": "Women’s own accounts",
+   "t": "89% of women now have a bank account that they use themselves, up from 78.6% (NFHS-6; “use themselves” is standard text).",
    "s": [
     [
-     "NABARD data, 2025-26, as reported",
-     "https://battleias.com/self-help-groups-upsc/"
+     "Health Ministry on NFHS-6, 29 May 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2266600&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "The other side: an account alone is not inclusion",
-   "t": "15.37 crore Jan Dhan accounts, about 26%, are inoperative, and 5.72 crore have zero balance.",
+   "k": "Official figures: inclusion",
+   "h": "Credit for small business",
+   "t": "57.79 crore Mudra loans worth ₹40.07 lakh crore were approved by March 2026.",
    "s": [
     [
-     "Free Press Journal, Sept 2026",
-     "https://www.freepressjournal.in/business/jan-dhans-inactivity-puzzle-one-in-four-accounts-inoperative-572-crore-sit-at-zero-balance"
+     "Government note on financial inclusion, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298306&reg=48&lang=2"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Gender gap in use",
-   "t": "In 2021, 42% of women account holders in India were inactive, against 30% of men.",
+   "k": "Official figures: inclusion",
+   "h": "Safety for the poor",
+   "t": "The ₹2 lakh accident cover scheme has 58.66 crore enrolments.",
    "s": [
     [
-     "Global Findex 2025, summary",
-     "https://www.thegk247.com/world-banks-global-findex-report-2025/"
+     "Government note on financial inclusion, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298306&reg=48&lang=2"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "New risk: predatory loan apps",
-   "t": "Complaints about fraudulent lending apps rose from 29,142 in 2023 to 66,772 by October 2026. New users are easy targets.",
+   "k": "Official figures: the gap",
+   "h": "Accounts that sleep",
+   "t": "15.32 crore Jan Dhan accounts are inoperative, about one in four (share worked out by us).",
    "s": [
     [
-     "The Open Press, 29 Dec 2026",
-     "https://theopenpress.in/article/bank-cyber-fraud-55000-crore-account-safety"
-    ]
-   ]
-  },
-  {
-   "k": "report",
-   "h": "RBI’s FI-Index: 70.0 in March 2026",
-   "t": "It was 67.0 a year earlier. The scale runs from 0 (full exclusion) to 100 (full inclusion). Higher usage drove the rise.",
-   "s": [
+     "Lok Sabha answer 2304, 3 August 2026",
+     "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2304_cHAJW8.pdf"
+    ],
     [
-     "Millennium Post, 16 July 2026",
-     "https://www.millenniumpost.in/business/rbis-financial-inclusion-index-rises-448-in-fy26-668463"
+     "Finance Ministry, 27 August 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2303643&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "What makes the index useful",
-   "t": "It joins 97 indicators into three parts: Access 35%, Usage 45% and Quality 20%. So it rewards use, and not just the opening of accounts.",
+   "k": "Official figures: the gap",
+   "h": "Credit is the most unequal",
+   "t": "The Gini score for credit was 0.72 in the RBI’s 2021 study. The closer to 1, the more unequal.",
    "s": [
     [
-     "RBI FI-Index explainer",
-     "https://www.rayacademyias.in/post/rbi-financial-inclusion-index-upsc"
+     "RBI Bulletin, September 2021",
+     "https://rbi.org.in/scripts/BS_ViewBulletin.aspx?Id=20502"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "What the index does not show",
-   "t": "It has no State, gender or rural-urban break-up and uses mostly data from providers. A rising score can hide a weak district.",
+   "k": "RBI Financial Inclusion Index",
+   "h": "Latest value",
+   "t": "70.0 in March 2026, up from 67.0 a year before and 43.4 in 2017. More use of services drove the rise.",
    "s": [
     [
-     "RBI FI-Index explainer",
-     "https://www.rayacademyias.in/post/rbi-financial-inclusion-index-upsc"
+     "RBI, 16 July 2026",
+     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63164"
+    ],
+    [
+     "RBI Bulletin, September 2021",
+     "https://rbi.org.in/scripts/BS_ViewBulletin.aspx?Id=20502"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "committee",
-   "h": "Protect the small farmer",
-   "t": "The 2015 committee asked for a universal crop insurance scheme starting with small and marginal farmers, and one biometric ID for each credit account to stop over-lending.",
+   "k": "RBI Financial Inclusion Index",
+   "h": "How it is built",
+   "t": "97 indicators in three parts: access 35%, usage 45%, quality 20%.",
    "s": [
     [
-     "RBI Committee on Medium-term Path on Financial Inclusion, 2015",
-     "https://rbi.org.in/scripts/PublicationReportDetails.aspx?ID=836"
+     "RBI Bulletin, September 2021",
+     "https://rbi.org.in/scripts/BS_ViewBulletin.aspx?Id=20502"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "way",
-   "h": "Publish the index by State and gender",
-   "t": "A yearly break-up would show where inclusion is failing.",
+   "k": "RBI Financial Inclusion Index",
+   "h": "Why it is useful",
+   "t": "In 2021 access was 73.3 but usage only 43.0. So it told policy makers that use, not opening accounts, was the problem.",
    "s": [
     [
-     "RBI FI-Index explainer",
-     "https://www.rayacademyias.in/post/rbi-financial-inclusion-index-upsc"
+     "RBI Bulletin, September 2021",
+     "https://rbi.org.in/scripts/BS_ViewBulletin.aspx?Id=20502"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "RBI Financial Inclusion Index",
+   "h": "A limit",
+   "t": "The RBI itself says that fixing the ideal target for each indicator is “a challenging task”.",
+   "s": [
+    [
+     "RBI Bulletin, September 2021",
+     "https://rbi.org.in/scripts/BS_ViewBulletin.aspx?Id=20502"
     ]
    ]
   },
   {
    "k": "way",
    "h": "Wake up idle accounts",
-   "t": "Target the States with most inoperative accounts, Uttar Pradesh (3.23 crore) and Bihar (1.59 crore), first.",
+   "t": "Begin with the 15.32 crore inoperative accounts, using village banking agents (second part is our suggestion).",
    "s": [
     [
-     "Free Press Journal, Sept 2026",
-     "https://www.freepressjournal.in/business/jan-dhans-inactivity-puzzle-one-in-four-accounts-inoperative-572-crore-sit-at-zero-balance"
+     "Lok Sabha answer 2304, 3 August 2026",
+     "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2304_cHAJW8.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Give fraud and grievances more weight",
-   "t": "Raise the 20% weight of Quality, so that mis-selling and digital fraud pull the score down.",
+   "h": "Show the index by State",
+   "t": "One national number hides weak districts, so publish it by State and by gender (our suggestion).",
    "s": [
     [
-     "RBI FI-Index explainer",
-     "https://www.rayacademyias.in/post/rbi-financial-inclusion-index-upsc"
+     "RBI Bulletin, September 2021",
+     "https://rbi.org.in/scripts/BS_ViewBulletin.aspx?Id=20502"
     ]
    ]
   }
@@ -7669,146 +7655,119 @@
  ],
  "cse-mains-2026-gs1-04": [
   {
-   "k": "data",
+   "k": "Meaning and process",
+   "h": "Definition to write",
+   "t": "Two tropical cyclones close to each other begin to rotate about a common midpoint.",
+   "s": [
+    [
+     "US National Weather Service glossary",
+     "https://www.weather.gov/ggw/GlossaryF"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Meaning and process",
+   "h": "Distance",
+   "t": "It starts when they are about 300 to 750 nautical miles apart (about 550 to 1,400 km), depending on their size.",
+   "s": [
+    [
+     "US National Weather Service glossary",
+     "https://www.weather.gov/ggw/GlossaryF"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Meaning and process",
    "h": "Origin of the name",
-   "t": "Japanese meteorologist Sakuhei Fujiwhara described it in 1921, after experiments in water tanks.",
+   "t": "It comes from laboratory experiments of 1921. The storms circle in the same sense as their own winds.",
    "s": [
     [
-     "Fujiwhara effect, HandWiki",
-     "https://handwiki.org/wiki/Physics:Fujiwhara_effect"
+     "World Meteorological Organization glossary",
+     "https://cyclone.wmo.int/pdf/Glossary.pdf"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Distances to remember",
-   "t": "Tropical cyclones begin to interact within about 1,400 km, circle faster within 650 km, and can merge within 300 km.",
+   "k": "Diagram to draw",
+   "h": "Two storms, one midpoint",
+   "t": "Draw two spirals with a dot between them, and curved arrows showing both moving anticlockwise around the dot in the Northern Hemisphere (our suggestion).",
    "s": [
     [
-     "Fujiwhara effect, HandWiki",
-     "https://handwiki.org/wiki/Physics:Fujiwhara_effect"
+     "World Meteorological Organization glossary",
+     "https://cyclone.wmo.int/pdf/Glossary.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Four possible results",
-   "t": "They circle each other and part, they merge, the stronger absorbs the weaker, or the weaker is torn apart.",
+   "k": "Real cases: movement",
+   "h": "Humberto and Imelda, Atlantic, 2025",
+   "t": "They came within 405 nautical miles on 30 September, the closest for two Atlantic hurricanes since satellites began in the 1960s.",
    "s": [
     [
-     "Fujiwhara effect, types and examples",
-     "https://anantamias.com/fujiwhara-effect/"
+     "US National Hurricane Center, report on Humberto",
+     "https://www.nhc.noaa.gov/data/tcr/AL082025_Humberto.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Movement: a storm that stalled",
-   "t": "In October 2009, Typhoon Parma stalled near the Philippines because of Typhoon Melor. A stalled storm means longer rain and floods.",
+   "k": "Real cases: movement",
+   "h": "What it did",
+   "t": "NASA said Humberto could draw Imelda away from the US shore, so conditions there might be milder than expected.",
    "s": [
     [
-     "Fujiwhara effect, HandWiki",
-     "https://handwiki.org/wiki/Physics:Fujiwhara_effect"
+     "NASA Earth Observatory, 30 September 2025",
+     "https://science.nasa.gov/earth/earth-observatory/imelda-and-humberto-crowd-the-atlantic-154845/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Movement: the first well-known case",
-   "t": "Typhoons Marie and Kathy in the western Pacific circled each other and merged in 1964.",
+   "k": "Real cases: movement",
+   "h": "Irwin and Hilary, Pacific, 2017",
+   "t": "Forecasters said the interaction would make Irwin stall for a time, and then speed up around Hilary.",
    "s": [
     [
-     "Fujiwhara effect, HandWiki",
-     "https://handwiki.org/wiki/Physics:Fujiwhara_effect"
-    ],
-    [
-     "Fujiwhara effect, types and examples",
-     "https://anantamias.com/fujiwhara-effect/"
+     "US National Hurricane Center, Irwin, 25 July 2017",
+     "https://www.nhc.noaa.gov/archive/2017/ep10/ep102017.discus.014.shtml"
     ]
    ]
   },
   {
-   "k": "case",
-   "h": "Intensity: one gains, one loses",
-   "t": "In July 2017, Hurricane Hilary grew stronger while Irwin weakened, turned north-west and died out.",
+   "k": "Real cases: intensity",
+   "h": "The smaller storm loses",
+   "t": "Irwin had the smaller circulation, so it was expected to weaken. Some models showed Hilary absorbing it.",
    "s": [
     [
-     "Fujiwhara effect, HandWiki",
-     "https://handwiki.org/wiki/Physics:Fujiwhara_effect"
+     "US National Hurricane Center, Irwin, 25 July 2017",
+     "https://www.nhc.noaa.gov/archive/2017/ep10/ep102017.discus.014.shtml"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Intensity: absorbed",
-   "t": "Hurricane Iris absorbed Humberto in 1995. Typhoon Hinnamnor absorbed the weaker Gardo in 2022.",
+   "k": "Real cases: intensity",
+   "h": "A merger can also strengthen",
+   "t": "Typhoon Megi reached its first peak just after it merged with another system on 17 October 2010.",
    "s": [
     [
-     "Fujiwhara effect, HandWiki",
-     "https://handwiki.org/wiki/Physics:Fujiwhara_effect"
-    ],
-    [
-     "Fujiwhara effect, types and examples",
-     "https://anantamias.com/fujiwhara-effect/"
+     "Study in the NOAA library: Typhoon Megi",
+     "https://repository.library.noaa.gov/view/noaa/69625/noaa_69625_DS1.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "case",
-   "h": "Near India",
-   "t": "Cyclones Seroja and Odette interacted in the eastern Indian Ocean in April 2021.",
+   "k": "Why it matters",
+   "h": "Hard to forecast",
+   "t": "NASA wrote that such a “tug-of-war presents forecasting challenges”.",
    "s": [
     [
-     "Fujiwhara effect, HandWiki",
-     "https://handwiki.org/wiki/Physics:Fujiwhara_effect"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Bay of Bengal, November 2025",
-   "t": "Forecast models warned of a possible interaction between two systems. It is not confirmed that one took place, so use it only as a forecasting example.",
-   "s": [
-    [
-     "Legacy IAS on the Fujiwhara effect",
-     "https://www.legacyias.com/what-is-the-fujiwhara-effect-explain-its-impact-on-the-movement-and-intensity-of-tropical-cyclones/"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Why it weakens some storms",
-   "t": "Two storms compete for the same warm, moist air. The outflow of one can disturb the other.",
-   "s": [
-    [
-     "Legacy IAS on the Fujiwhara effect",
-     "https://www.legacyias.com/what-is-the-fujiwhara-effect-explain-its-impact-on-the-movement-and-intensity-of-tropical-cyclones/"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Why it matters for disaster management",
-   "t": "Sudden turns and loops make landfall forecasts less certain, so evacuation plans must cover a wider coast.",
-   "s": [
-    [
-     "Legacy IAS on the Fujiwhara effect",
-     "https://www.legacyias.com/what-is-the-fujiwhara-effect-explain-its-impact-on-the-movement-and-intensity-of-tropical-cyclones/"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Warn for a wider area",
-   "t": "When two storms are within 1,400 km, issue alerts for all likely tracks, not just one.",
-   "s": [
-    [
-     "Legacy IAS on the Fujiwhara effect",
-     "https://www.legacyias.com/what-is-the-fujiwhara-effect-explain-its-impact-on-the-movement-and-intensity-of-tropical-cyclones/"
+     "NASA Earth Observatory, 30 September 2025",
+     "https://science.nasa.gov/earth/earth-observatory/imelda-and-humberto-crowd-the-atlantic-154845/"
     ]
    ]
   }
@@ -8592,163 +8551,155 @@
  ],
  "cse-mains-2026-gs1-11": [
   {
-   "k": "data",
-   "h": "Past traditions it drew on",
-   "t": "The style blends Chalukya, Hoysala, Pandya and Chola features.",
+   "k": "Monuments to name",
+   "h": "Vitthala temple",
+   "t": "UNESCO calls it “the most exquisitely ornate structure on the site”. Its Garuda shrine is a granite chariot, and it opens on a grand bazaar street.",
    "s": [
     [
-     "Wikipedia: Vijayanagara architecture",
-     "https://en.wikipedia.org/wiki/Vijayanagara_architecture"
+     "UNESCO World Heritage Centre: Hampi",
+     "https://whc.unesco.org/en/list/241"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Hoysala link",
-   "t": "The Hazara Rama temple has four finely carved pillars in the Hoysala manner.",
+   "k": "Monuments to name",
+   "h": "Past: older stones used again",
+   "t": "A stepped tank and twelve columns of the Virupaksha hall were brought from older Chalukya sites.",
    "s": [
     [
-     "Civilsdaily on Vijayanagara",
-     "https://www.civilsdaily.com/mains/vijayanagara-architecture-exemplifies-the-amalgamation-of-past-traditions-with-contemporary-practices-elucidate-with-examples/"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Chalukya link",
-   "t": "The stepped tank near the royal area at Hampi follows the Chalukyan style.",
-   "s": [
-    [
-     "Civilsdaily on Vijayanagara",
-     "https://www.civilsdaily.com/mains/vijayanagara-architecture-exemplifies-the-amalgamation-of-past-traditions-with-contemporary-practices-elucidate-with-examples/"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Chola and Pandya link, made taller",
-   "t": "The towering gateway, or rayagopuram, grew from Tamil models. The Ekambaranatha gopuram at Kanchipuram rises to 188 feet.",
-   "s": [
-    [
-     "Civilsdaily on Vijayanagara",
-     "https://www.civilsdaily.com/mains/vijayanagara-architecture-exemplifies-the-amalgamation-of-past-traditions-with-contemporary-practices-elucidate-with-examples/"
-    ],
-    [
-     "Wikipedia: Vijayanagara architecture",
-     "https://en.wikipedia.org/wiki/Vijayanagara_architecture"
+     "The India Forum, history essay, 2021",
+     "https://www.theindiaforum.in/sites/default/files/article_pdf/2021/03/19/824-1616136876.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "New material",
-   "t": "Builders moved from soapstone to hard local granite, and used plaster for fine detail.",
+   "k": "Monuments to name",
+   "h": "Past made bigger: raya gopurams",
+   "t": "These royal gateways often dwarfed the towers over the main shrines, and so showed the power of the king.",
    "s": [
     [
-     "Wikipedia: Vijayanagara architecture",
-     "https://en.wikipedia.org/wiki/Vijayanagara_architecture"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Contemporary practice: Islamic forms",
-   "t": "The Lotus Mahal and Elephant Stables use arches and domes, in secular buildings of a Hindu kingdom.",
-   "s": [
-    [
-     "Wikipedia: Vijayanagara architecture",
-     "https://en.wikipedia.org/wiki/Vijayanagara_architecture"
+     "NCERT Class 12 History, chapter 7",
+     "https://sathee.iitk.ac.in/ncert-books/class-12/themes-in-indian-history/chapter-07-an-imperial-capital-vijayanagara"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Contemporary practice: Queen’s Bath",
-   "t": "A plain outside hides an ornate inside with arched corridors, in the Indo-Islamic manner.",
+   "k": "Monuments to name",
+   "h": "Contemporary: Queen’s Bath and Elephant Stables",
+   "t": "UNESCO names both as secular buildings that took in Indo-Islamic elements.",
    "s": [
     [
-     "ClearIAS on Vijayanagara",
-     "https://www.clearias.com/vijayanagara-art-and-architecture/"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Innovation: musical pillars",
-   "t": "The Vitthala temple has 56 pillars that sound when struck, along with the famous stone chariot.",
-   "s": [
-    [
-     "Civilsdaily on Vijayanagara",
-     "https://www.civilsdaily.com/mains/vijayanagara-architecture-exemplifies-the-amalgamation-of-past-traditions-with-contemporary-practices-elucidate-with-examples/"
-    ],
-    [
-     "ClearIAS on Vijayanagara",
-     "https://www.clearias.com/vijayanagara-art-and-architecture/"
+     "UNESCO World Heritage Centre: Hampi",
+     "https://whc.unesco.org/en/list/241"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Innovation: yali pillars",
-   "t": "Pillars were carved with rearing horses and yalis, the mythical lion-like beasts.",
+   "k": "Monuments to name",
+   "h": "Contemporary: Lotus Mahal",
+   "t": "NCERT says that its arches were probably inspired by Indo-Islamic techniques.",
    "s": [
     [
-     "Wikipedia: Vijayanagara architecture",
-     "https://en.wikipedia.org/wiki/Vijayanagara_architecture"
+     "NCERT Class 12 History, chapter 7",
+     "https://sathee.iitk.ac.in/ncert-books/class-12/themes-in-indian-history/chapter-07-an-imperial-capital-vijayanagara"
     ]
    ]
   },
   {
-   "k": "case",
-   "h": "Royal patronage",
-   "t": "Krishnadevaraya added the eastern gopuram at Virupaksha in 1510. The Narasimha monolith dates from 1528.",
+   "k": "Monuments to name",
+   "h": "Two zones, two styles",
+   "t": "Temples in the sacred centre follow the southern tradition. The royal centre has domes, arches and vaulted halls.",
    "s": [
     [
-     "Civilsdaily on Vijayanagara",
-     "https://www.civilsdaily.com/mains/vijayanagara-architecture-exemplifies-the-amalgamation-of-past-traditions-with-contemporary-practices-elucidate-with-examples/"
+     "The India Forum, history essay, 2021",
+     "https://www.theindiaforum.in/sites/default/files/article_pdf/2021/03/19/824-1616136876.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Monuments to name",
+   "h": "How they built",
+   "t": "Local granite, burnt brick and lime mortar, with posts and beams. Fort walls used cut stone with no binding material.",
+   "s": [
+    [
+     "UNESCO: Hampi conservation document",
+     "https://whc.unesco.org/document/217892"
     ]
    ]
   },
   {
-   "k": "case",
-   "h": "Painting and engineering",
-   "t": "Lepakshi has fine ceiling murals. At Hampi, aqueducts fed the tanks.",
+   "k": "Inscriptions and royal titles",
+   "h": "“Sultan among Indian kings”",
+   "t": "Marappa, one of the founders, took this title in 1347. Bukka and Harihara used similar titles in 1352 and 1354.",
    "s": [
     [
-     "Civilsdaily on Vijayanagara",
-     "https://www.civilsdaily.com/mains/vijayanagara-architecture-exemplifies-the-amalgamation-of-past-traditions-with-contemporary-practices-elucidate-with-examples/"
-    ],
+     "The India Forum, history essay, 2021",
+     "https://www.theindiaforum.in/sites/default/files/article_pdf/2021/03/19/824-1616136876.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Inscriptions and royal titles",
+   "h": "Accession of Krishnadevaraya",
+   "t": "He built the hall in front of the main shrine of the Virupaksha temple to mark his accession.",
+   "s": [
     [
-     "ClearIAS on Vijayanagara",
-     "https://www.clearias.com/vijayanagara-art-and-architecture/"
+     "NCERT Class 12 History, chapter 7",
+     "https://sathee.iitk.ac.in/ncert-books/class-12/themes-in-indian-history/chapter-07-an-imperial-capital-vijayanagara"
     ]
    ]
   },
   {
-   "k": "report",
+   "k": "Travellers’ accounts",
+   "h": "Domingo Paes, about 1520",
+   "t": "From a hill the city “seemed to me as large as Rome, and very beautiful to the sight”.",
+   "s": [
+    [
+     "Narrative of Domingo Paes, in Sewell’s A Forgotten Empire",
+     "https://hampi.in/chronicles-of-paes"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Travellers’ accounts",
    "h": "Abdur Razzaq, 1443",
-   "t": "The Persian envoy described a city with seven rings of walls.",
+   "t": "“The pupil of the eye has never seen a place like it.” He counted seven citadels with seven walls, one inside the other.",
    "s": [
     [
-     "Civilsdaily on Vijayanagara",
-     "https://www.civilsdaily.com/mains/vijayanagara-architecture-exemplifies-the-amalgamation-of-past-traditions-with-contemporary-practices-elucidate-with-examples/"
+     "Abdur Razzaq, in Sewell’s A Forgotten Empire",
+     "https://hampi.in/?p=281"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Legacy",
-   "t": "The Nayakas carried the style further. The Group of Monuments at Hampi became a UNESCO World Heritage Site in 1986.",
+   "k": "Historians’ views",
+   "h": "Older view: Robert Sewell, 1900",
+   "t": "He saw the empire as “a Hindu bulwark against Muhammadan conquests”.",
    "s": [
     [
-     "Civilsdaily on Vijayanagara",
-     "https://www.civilsdaily.com/mains/vijayanagara-architecture-exemplifies-the-amalgamation-of-past-traditions-with-contemporary-practices-elucidate-with-examples/"
+     "P. B. Wagoner, Journal of Asian Studies, 1996",
+     "https://core-prod.cambridgecore.org/core/journals/journal-of-asian-studies/article/sultan-among-hindu-kings-dress-titles-and-the-islamicization-of-hindu-culture-at-vijayanagara/A8E10BC312D6EEA409F8F26CE93C6BA3"
     ]
    ]
+  },
+  {
+   "k": "Historians’ views",
+   "h": "Newer view: Phillip Wagoner, 1996",
+   "t": "In “Sultan among Hindu Kings” he shows how the court took up Islamic dress and titles. Buildings tell the same story (last part is our reading).",
+   "s": [
+    [
+     "P. B. Wagoner, Journal of Asian Studies, 1996",
+     "https://core-prod.cambridgecore.org/core/journals/journal-of-asian-studies/article/sultan-among-hindu-kings-dress-titles-and-the-islamicization-of-hindu-culture-at-vijayanagara/A8E10BC312D6EEA409F8F26CE93C6BA3"
+    ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2026-gs1-12": [
@@ -9774,175 +9725,156 @@
  ],
  "cse-mains-2026-gs1-19": [
   {
-   "k": "data",
+   "k": "Census and survey facts",
    "h": "Fertility below replacement",
-   "t": "India’s total fertility rate is 1.9. It is 1.2 in Delhi and 1.3 in Kerala (SRS 2024).",
+   "t": "1.9 children per woman in 2024: 2.1 in villages and 1.5 in cities. The health survey (NFHS-6, 2023-24) puts it at 2.0.",
    "s": [
     [
-     "SRS 2024, summary",
-     "https://www.insightsonindia.com/2026/05/28/the-sample-registration-system-srs-statistical-report-2024/"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "A young country, for now",
-   "t": "66.4% of people are aged 15 to 59, and the median age is 29.2 years.",
-   "s": [
-    [
-     "SRS 2024, summary",
-     "https://www.insightsonindia.com/2026/05/28/the-sample-registration-system-srs-statistical-report-2024/"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Challenge: jobs",
-   "t": "In 2022, 29.1% of graduates were unemployed, against 3.4% of those who cannot read or write (ILO).",
-   "s": [
-    [
-     "ILO India Employment Report 2024",
-     "https://www.ilo.org/sites/default/files/2024-08/India%20Employment%20-%20web_8%20April.pdf"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Challenge: women left out",
-   "t": "42.2% of women aged 15 to 29 are not in work, study or training, against 8% of men (PLFS 2025).",
-   "s": [
-    [
-     "Vision IAS, 21 Dec 2026",
-     "https://visionias.in/current-affairs/news-today/2026-12-21/economy/youth-outside-employment-education-and-training-indias-gender-gap"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Challenge: ageing",
-   "t": "People above 60 are 9.7% now and will be over 20% by 2050 (UNFPA).",
-   "s": [
-    [
-     "SRS 2024, summary",
-     "https://www.insightsonindia.com/2026/05/28/the-sample-registration-system-srs-statistical-report-2024/"
+     "SRS Statistical Report 2024, Registrar General of India",
+     "https://nhm.tn.gov.in/wp-content/uploads/2026/Key_Statistics/SRS/SRS_STAT_2024.pdf"
     ],
     [
-     "Anantam IAS on ageing",
-     "https://anantamias.com/current-affairs/ageing-population-india-srs-2024/"
-    ]
-   ]
-  },
-  {
-   "k": "report",
-   "h": "India Ageing Report 2023",
-   "t": "Over 40% of the elderly are poor, and 18.7% have no income.",
-   "s": [
-    [
-     "India Ageing Report 2023, summary",
-     "https://affairscloud.com/unfpa-india-and-iips-releases-india-ageing-report-2023/"
+     "Health Ministry on NFHS-6, 29 May 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2266600&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Challenge: older women",
-   "t": "Among people above 80, most are widowed women who depend on others.",
+   "k": "Census and survey facts",
+   "h": "Two Indias",
+   "t": "Bihar is at 2.9 and Delhi at 1.2. People above 60 are 15.1% in Kerala and 7.6% in Assam.",
    "s": [
     [
-     "India Ageing Report 2023, summary",
-     "https://affairscloud.com/unfpa-india-and-iips-releases-india-ageing-report-2023/"
+     "SRS Statistical Report 2024, Registrar General of India",
+     "https://nhm.tn.gov.in/wp-content/uploads/2026/Key_Statistics/SRS/SRS_STAT_2024.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Census and survey facts",
+   "h": "The window is open now",
+   "t": "66.4% of people are aged 15 to 59.",
+   "s": [
+    [
+     "SRS Statistical Report 2024, Registrar General of India",
+     "https://nhm.tn.gov.in/wp-content/uploads/2026/Key_Statistics/SRS/SRS_STAT_2024.pdf"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Challenge: two Indias",
-   "t": "There are 20 elderly for every 100 working-age people in the south. Bihar and Uttar Pradesh will stay younger than the average till 2036.",
+   "k": "Census and survey facts",
+   "h": "Later marriage",
+   "t": "Women now marry at 23.1 years on average, against 19.3 in 1990.",
    "s": [
     [
-     "India Ageing Report 2023, summary",
-     "https://affairscloud.com/unfpa-india-and-iips-releases-india-ageing-report-2023/"
+     "SRS Statistical Report 2024, Registrar General of India",
+     "https://nhm.tn.gov.in/wp-content/uploads/2026/Key_Statistics/SRS/SRS_STAT_2024.pdf"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Challenge: uneven health",
-   "t": "Infant mortality is 8 in Kerala but 36 in Chhattisgarh.",
+   "k": "Challenges, with proof",
+   "h": "Jobs: the dividend is leaking",
+   "t": "25% of people aged 15 to 29 are not in work, study or training. Only 23.6% of workers have a regular salary.",
    "s": [
     [
-     "SRS 2024, summary",
-     "https://www.insightsonindia.com/2026/05/28/the-sample-registration-system-srs-statistical-report-2024/"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Challenge: missing girls",
-   "t": "The sex ratio at birth is still 918 girls for 1,000 boys.",
-   "s": [
-    [
-     "SRS 2024, summary",
-     "https://www.insightsonindia.com/2026/05/28/the-sample-registration-system-srs-statistical-report-2024/"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Andhra Pradesh’s draft policy, 2026",
-   "t": "With fertility at about 1.5, the State proposed ₹25,000 for a second or third child. It also aims to raise women’s work participation to about 59%.",
-   "s": [
-    [
-     "Andhra population policy 2026",
-     "https://kpiasacademy.com/andhra-pradeshs-new-population-management-policy-2026/"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "The positive side",
-   "t": "Youth unemployment eased from 10.3% in 2024 to 9.9% in 2025, and 40% of women are now in the labour force.",
-   "s": [
-    [
-     "PIB on PLFS 2025",
+     "PLFS 2025, Statistics Ministry",
      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246009&lang=1&reg=3"
     ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Challenges, with proof",
+   "h": "Women outside work",
+   "t": "40% of women are in the labour force, against 79.1% of men.",
+   "s": [
+    [
+     "PLFS 2025, Statistics Ministry",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246009&lang=1&reg=3"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Challenges, with proof",
+   "h": "Growing old before growing rich",
+   "t": "More than 40% of the elderly are in the poorest group, and 18.7% have no income.",
+   "s": [
+    [
+     "UNFPA India on the Ageing Report",
+     "https://india.unfpa.org/en/news/india-ageing-elderly-make-20-population-2050-unfpa-report"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Challenges, with proof",
+   "h": "Old age has a woman’s face",
+   "t": "54% of women above 60 are widows, against 16% of men. Above 80 it is 87%.",
+   "s": [
+    [
+     "India Ageing Report 2023, UNFPA and IIPS",
+     "https://india.unfpa.org/sites/default/files/pub-pdf/20230926_india_ageing_report_2023_web_version_.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Challenges, with proof",
+   "h": "Son preference stays",
+   "t": "918 girls are born for every 1,000 boys. Uttarakhand has only 872.",
+   "s": [
+    [
+     "SRS Statistical Report 2024, Registrar General of India",
+     "https://nhm.tn.gov.in/wp-content/uploads/2026/Key_Statistics/SRS/SRS_STAT_2024.pdf"
+    ]
    ]
   },
   {
-   "k": "way",
-   "h": "Crèches near work",
-   "t": "Scale up the 4,172 Palna crèches and enforce the crèche rule for firms with 50 or more workers.",
+   "k": "Looking ahead",
+   "h": "By 2036",
+   "t": "People above 60 will rise from 10 crore in 2011 to 23 crore, 15% of all. Kerala will reach 23%, but Uttar Pradesh only 12%.",
    "s": [
     [
-     "Vision IAS, 21 Dec 2026",
-     "https://visionias.in/current-affairs/news-today/2026-12-21/economy/youth-outside-employment-education-and-training-indias-gender-gap"
+     "Population Projections 2011 to 2036, Government of India",
+     "https://files.givewell.org/files/DWDA%202009/Interventions/KMC/India-gov_MoH-Population-Projections_2011-2036.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Looking ahead",
+   "h": "By 2050",
+   "t": "About 34.7 crore elderly, more than one in five Indians.",
+   "s": [
+    [
+     "India Ageing Report 2023, UNFPA and IIPS",
+     "https://india.unfpa.org/sites/default/files/pub-pdf/20230926_india_ageing_report_2023_web_version_.pdf"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Pensions that reach the poorest",
-   "t": "Start with elderly widows and the 18.7% who have no income.",
+   "h": "Plan by State",
+   "t": "Schools and skills first in Bihar, elderly care first in Kerala (our suggestion, from these figures).",
    "s": [
     [
-     "India Ageing Report 2023, summary",
-     "https://affairscloud.com/unfpa-india-and-iips-releases-india-ageing-report-2023/"
+     "SRS Statistical Report 2024, Registrar General of India",
+     "https://nhm.tn.gov.in/wp-content/uploads/2026/Key_Statistics/SRS/SRS_STAT_2024.pdf"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Different plans for different States",
-   "t": "Skills and jobs first in Bihar and Uttar Pradesh, elderly care first in Kerala and Tamil Nadu.",
+   "h": "Pension for old widows first",
+   "t": "Give priority to women above 80, as 87% of them are widows (our suggestion).",
    "s": [
     [
-     "India Ageing Report 2023, summary",
-     "https://affairscloud.com/unfpa-india-and-iips-releases-india-ageing-report-2023/"
+     "India Ageing Report 2023, UNFPA and IIPS",
+     "https://india.unfpa.org/sites/default/files/pub-pdf/20230926_india_ageing_report_2023_web_version_.pdf"
     ]
    ]
   }

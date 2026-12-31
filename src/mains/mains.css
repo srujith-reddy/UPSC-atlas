@@ -103,7 +103,6 @@
 .va__key .va__top { margin-left: 0; }
 .va__src { color: var(--text-3); font-size: 12px; }
 .va__src a { color: var(--text-2); text-decoration: underline; text-underline-offset: 2px; }
-.va__kind--committee { padding: 12px; border-radius: 8px; background: color-mix(in srgb, var(--accent) 10%, var(--surface)); border: 1px solid color-mix(in srgb, var(--accent) 35%, var(--line-2)); }
 
 @media (max-width: 640px) {
   .mains__bar { top: 52px; }
