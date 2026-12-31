@@ -1289,231 +1289,228 @@
  ],
  "cse-mains-2020-gs2-03": [
   {
-   "k": "case",
-   "h": "Cooperation: GST Council",
-   "t": "Decisions need 75% of weighted votes, so Centre and States must agree. It cut rates to two main slabs in 2025.",
+   "k": "Cooperation",
+   "h": "GST Council",
+   "t": "In September 2025 its 56th meeting cut the rates to a simpler two-slab structure, although States feared lower revenue.",
    "s": [
     [
-     "Drishti IAS: Cooperative federalism, July 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reimagining-cooperative-federalism-for-inclusive-national-development"
+     "PIB on the 56th GST Council meeting",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2163555&reg=48&lang=2"
     ],
     [
-     "Drishti IAS: Nine years of GST",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/9-years-of-goods-and-services-tax-gst"
+     "PRS, State of State Finances 2026-27",
+     "https://prsindia.org/files/budget/budget_state_finance_report/2026/SOSF_2026-27.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Cooperation: Covid-19",
-   "t": "The Centre arranged vaccines and oxygen, while States ran hospitals and containment.",
+   "k": "Cooperation",
+   "h": "Zonal Councils",
+   "t": "They and their committees met 70 times between June 2014 and September 2026 on inter-State issues.",
    "s": [
     [
-     "Drishti IAS: Cooperative federalism, July 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reimagining-cooperative-federalism-for-inclusive-national-development"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Competition: rankings",
-   "t": "States carried out about 7,500 reform steps under the business ranking.",
-   "s": [
-    [
-     "Drishti IAS: Cooperative federalism, July 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reimagining-cooperative-federalism-for-inclusive-national-development"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Both together: Aspirational Districts",
-   "t": "112 districts compete on monthly scores, with Centre and State officers working together.",
-   "s": [
-    [
-     "Drishti IAS: Cooperative federalism, July 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reimagining-cooperative-federalism-for-inclusive-national-development"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Confrontation: Governors and Bills",
-   "t": "Tamil Nadu went to court over 10 Bills. In November 2025 the Court refused to set fixed deadlines.",
-   "s": [
-    [
-     "Drishti IAS: Presidential Reference on Bills, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/judiciary-cannot-impose-timelines-on-president-and-governors-sc"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Confrontation: CBI",
-   "t": "Ten States had withdrawn general consent by 2023.",
-   "s": [
-    [
-     "Drishti IAS: Central Bureau of Investigation",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/central-bureau-of-investigation-3"
+     "PIB on Zonal Councils, September 2026",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2306926&reg=48&lang=2"
     ]
    ]
   },
   {
-   "k": "case",
-   "h": "Conflict turned to talks: Mahanadi",
-   "t": "Odisha and Chhattisgarh agreed to go by the Central Water Commission.",
+   "k": "Competition",
+   "h": "Money for reform",
+   "t": "Part of the 50-year interest-free capital loans to States is tied to reforms. These loans were about ₹1.45 lakh crore in 2026-27 budgets.",
    "s": [
     [
-     "Drishti IAS: Odisha and Chhattisgarh talks",
-     "https://www.drishtiias.com/state-pcs-current-affairs/chhattisgarh-odisha-agree-to-accept-cwc-decision-on-mahanadi-water-dispute"
+     "PRS, State of State Finances 2026-27",
+     "https://prsindia.org/files/budget/budget_state_finance_report/2026/SOSF_2026-27.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Competition",
+   "h": "A new reward in devolution",
+   "t": "The 16th Finance Commission gave 10% weight to a State’s contribution to GDP, which helps southern and western States.",
+   "s": [
+    [
+     "PRS summary of the 16th Finance Commission",
+     "https://prsindia.org/files/policy/policy_committee_reports/16th_FC_Report_Summary.pdf"
+    ],
+    [
+     "PRS, State of State Finances 2026-27",
+     "https://prsindia.org/files/budget/budget_state_finance_report/2026/SOSF_2026-27.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Confrontation",
+   "h": "CBI",
+   "t": "Eight States had withdrawn general consent by March 2021. West Bengal went to the Supreme Court and won the right to be heard in 2024.",
+   "s": [
+    [
+     "Personnel Ministry, 2021",
+     "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1707269&reg=48&lang=2"
+    ],
+    [
+     "West Bengal v. Union, July 2024",
+     "https://api.sci.gov.in/supremecourt/2021/19339/19339_2021_3_1501_53535_Judgement_10-Jul-2024.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Confrontation",
+   "h": "Minerals",
+   "t": "States won the power to tax mineral land in 2024. In August 2026 Parliament amended the law to stop their levies.",
+   "s": [
+    [
+     "Mineral royalty judgment, 2024",
+     "https://api.sci.gov.in/supremecourt/1999/9012/9012_1999_1_1501_54138_Judgement_25-Jul-2024.pdf"
+    ],
+    [
+     "PRS, State of State Finances 2026-27",
+     "https://prsindia.org/files/budget/budget_state_finance_report/2026/SOSF_2026-27.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Confrontation",
+   "h": "A State writes its own list",
+   "t": "Tamil Nadu’s Kurian Joseph committee, February 2026, asked for new rules on Governors, amendments and GST.",
+   "s": [
+    [
+     "Report on the Kurian Joseph committee, 2026",
+     "https://www.thenewsminute.com/tamil-nadu/tn-panel-recommends-sweeping-reforms-to-balance-state-union-relations"
     ]
    ]
   },
   {
-   "k": "way",
-   "h": "Make the Inter-State Council meet",
-   "t": "It last met in July 2016. A yearly meeting would take disputes out of courts.",
+   "k": "What the Supreme Court said",
+   "h": "All three are federalism",
+   "t": "Mohit Minerals, 2022: harmony “thrives not just on cooperation but also on contestation”. Indian federalism is “a dialogue”.",
    "s": [
     [
-     "Vision IAS, 30 Oct 2026",
-     "https://visionias.in/current-affairs/monthly-magazine/2026-10-30/polity-and-governance/inter-state-council-amendment-order-2026"
+     "Mohit Minerals judgment, 2022",
+     "https://api.sci.gov.in/supremecourt/2020/23083/23083_2020_4_1501_35969_Judgement_19-May-2022.pdf"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Fair competition",
-   "t": "Compare States with similar starting points, so that poor States are not always last (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Cooperative federalism, July 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reimagining-cooperative-federalism-for-inclusive-national-development"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2020-gs2-11": [
   {
-   "k": "data",
-   "h": "Epidemic Diseases Act, 1897",
-   "t": "A short colonial law from the Bombay plague. The Centre used it in 2020 and changed it by ordinance to protect health workers.",
+   "k": "Constituent Assembly",
+   "h": "Built to change shape",
+   "t": "Ambedkar, 4 November 1948: in normal times it works “as a federal system”, but in war it is made to work “as though it was a unitary system”.",
    "s": [
     [
-     "Drishti IAS: 2020 ordinance on epidemics",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/ordinance-to-protect-health-workers"
+     "Constituent Assembly, 4 November 1948",
+     "https://www.constitutionofindia.net/debates/04-nov-1948/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "Law Commission, 286th report, 2024",
-   "t": "Epidemics “cannot be restricted to a century old law”. It wants Centre, State and local powers marked out clearly.",
+   "k": "Epidemic Diseases Act, 1897",
+   "h": "States lead, Centre adds",
+   "t": "The Act gives States the wide power to make rules. In April 2020 an Ordinance widened the Centre’s power and protected health workers.",
    "s": [
     [
-     "SCC Online: Law Commission on epidemics, 2024",
-     "https://www.scconline.com/blog/post/2024/02/14/law-commission-recommends-revision-review-epidemic-diseases-act-1897/"
+     "PRS on the 2020 Ordinance",
+     "https://prsindia.org/billtrack/the-epidemic-diseases-amendment-ordinance-2020"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Disaster Management Act, 2005",
-   "t": "Binding central orders set the lockdown, though public health is a State subject. The Act itself asks for consultation with States.",
+   "k": "Disaster Management Act, 2005",
+   "h": "One order for the country",
+   "t": "On 24 March 2020 the Home Ministry used Section 10(2)(l) to direct all States to lock down for 21 days, though health and police are State subjects.",
    "s": [
     [
-     "Drishti IAS: New challenges to federalism",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/new-challenges-to-federalism"
+     "PIB on the lockdown order, 2020",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=200655"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Disaster Management Act, 2005",
+   "h": "Where the power comes from",
+   "t": "The Constitution has no entry named “disaster”. Parliament used the Concurrent List entry on social security, so consent was never sought (our reading).",
+   "s": [
+    [
+     "Text of Article 246",
+     "https://www.constitutionofindia.net/articles/article-246-subject-matter-of-laws-made-by-parliament-and-by-the-legislatures-of-states/"
+    ]
+   ]
+  },
+  {
+   "k": "Disaster Management Act, 2005",
+   "h": "The House Committee’s view",
+   "t": "It said neither Act was fully equipped for a pandemic. It asked for a national plan and a Centre-State mechanism.",
+   "s": [
+    [
+     "PRS on the Parliamentary Committee’s COVID report",
+     "https://prsindia.org/policy/report-summaries/management-of-covid-19-pandemic-and-related-issues"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Farm Acts, 2020",
+   "h": "What was centralised",
+   "t": "States were barred from charging market fees outside APMC yards. Agriculture and markets are State List subjects. The Centre relied on Entry 33 of the Concurrent List.",
+   "s": [
+    [
+     "PRS on the farm Bills, 2020",
+     "https://prsindia.org/billtrack/the-farmers-produce-trade-and-commerce-promotion-and-facilitation-bill-2020"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Farm Acts, 2020",
+   "h": "What happened",
+   "t": "The Supreme Court stayed them on 12 January 2021, and Parliament repealed them in November 2021.",
+   "s": [
+    [
+     "PRS monthly review, January 2021",
+     "https://prsindia.org/files/policy/policy_annual_policy_review/MPR_January-2021.pdf"
     ],
     [
-     "Drishti IAS: Mains 2020 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2020/gs-paper-2"
+     "PRS on the farm laws repeal",
+     "https://prsindia.org/billtrack/the-farm-laws-repeal-bill-2021"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Farm Acts, 2020",
-   "t": "The Centre relied on Entry 33 of the Concurrent List (trade in foodstuffs). States said agriculture and markets are theirs.",
+   "k": "How to judge",
+   "h": "Unity needs consent too",
+   "t": "Central orders were accepted in the epidemic, where speed mattered. The farm laws failed as States and farmers were not consulted (our reading).",
    "s": [
     [
-     "Drishti IAS: Federalism and its challenges",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/federalism-and-emerging-challenges"
+     "PRS on the Parliamentary Committee’s COVID report",
+     "https://prsindia.org/policy/report-summaries/management-of-covid-19-pandemic-and-related-issues"
+    ],
+    [
+     "PRS on the farm laws repeal",
+     "https://prsindia.org/billtrack/the-farm-laws-repeal-bill-2021"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "What happened next",
-   "t": "The Farm Acts were repealed in 2021 after a year of protest. A law passed without consent did not last.",
-   "s": [
-    [
-     "Anantam IAS on the farm protest",
-     "https://anantamias.com/farmers-protest/"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Unity needs both",
-   "t": "In the second Covid wave, managing the crisis depended on cooperation between Centre and States.",
-   "s": [
-    [
-     "Drishti IAS: New challenges to federalism",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/new-challenges-to-federalism"
-    ]
-   ]
-  },
-  {
-   "k": "committee",
-   "h": "Punchhi Commission",
-   "t": "States should be consulted before Bills on Concurrent List subjects.",
-   "s": [
-    [
-     "Drishti IAS: Punchhi Commission",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/punchhi-commission-s-report"
-    ]
-   ]
-  },
-  {
    "k": "way",
-   "h": "A modern epidemic law",
-   "t": "One Act with stages of alert and named powers for each level (286th report).",
+   "h": "Add “public health emergency”",
+   "t": "Put it in the Concurrent List with a duty to consult States within days (our suggestion).",
    "s": [
     [
-     "SCC Online: Law Commission on epidemics, 2024",
-     "https://www.scconline.com/blog/post/2024/02/14/law-commission-recommends-revision-review-epidemic-diseases-act-1897/"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "A plan made with States",
-   "t": "Prepare the national Epidemic Plan jointly, before the next outbreak.",
-   "s": [
-    [
-     "SCC Online: Law Commission on epidemics, 2024",
-     "https://www.scconline.com/blog/post/2024/02/14/law-commission-recommends-revision-review-epidemic-diseases-act-1897/"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Model laws, not binding ones",
-   "t": "For farm markets, offer States a model Act with incentives (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Federalism and its challenges",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/federalism-and-emerging-challenges"
+     "PRS on the Parliamentary Committee’s COVID report",
+     "https://prsindia.org/policy/report-summaries/management-of-covid-19-pandemic-and-related-issues"
     ]
    ]
   }

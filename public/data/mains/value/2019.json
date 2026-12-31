@@ -1748,102 +1748,116 @@
  ],
  "cse-mains-2019-gs2-04": [
   {
-   "k": "data",
-   "h": "Federal supremacy in the text",
-   "t": "Article 246 begins with “Notwithstanding”. In a real conflict, the Union List prevails over the other two.",
+   "k": "Articles to cite",
+   "h": "Where supremacy sits",
+   "t": "Article 246(1) begins “notwithstanding” and 246(3) is “subject to” the other clauses. These words carry the principle of federal supremacy.",
    "s": [
     [
-     "Drishti IAS: Federalism and its challenges",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/federalism-and-emerging-challenges"
+     "Text of Article 246",
+     "https://www.constitutionofindia.net/articles/article-246-subject-matter-of-laws-made-by-parliament-and-by-the-legislatures-of-states/"
     ],
     [
-     "Drishti IAS: Mains 2019 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-2"
+     "Mineral royalty judgment, 2024",
+     "https://api.sci.gov.in/supremecourt/1999/9012/9012_1999_1_1501_54138_Judgement_25-Jul-2024.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Harmonious construction",
-   "t": "Courts first read both entries so that each has effect. Supremacy is used only if this fails.",
+   "k": "Articles to cite",
+   "h": "Repugnancy",
+   "t": "In the Concurrent List, Article 254 lets the central law prevail, unless the State law has the President’s assent.",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-2"
+     "Text of Article 254",
+     "https://www.constitutionofindia.net/articles/article-254-inconsistency-between-laws-made-by-parliament-and-laws-made-by-the-legislatures-of-states/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Pith and substance: Prafulla Kumar, 1946",
-   "t": "A State law on money lending was valid though it touched promissory notes, a Union subject. The true nature of the law counts.",
+   "k": "What the Supreme Court said",
+   "h": "Supremacy is the last step",
+   "t": "It applies only when there is an “irreconcilable direct conflict” between entries. Courts first try to read both so that each has work to do.",
    "s": [
     [
-     "Drishti IAS: Judicial doctrines",
-     "https://www.drishtiias.com/to-the-points/Paper2/judicial-doctrines"
+     "Industrial alcohol judgment, 2024",
+     "https://api.sci.gov.in/supremecourt/2005/12996/12996_2005_1_1501_56796_Judgement_23-Oct-2024.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "State of Rajasthan v. G. Chawla, 1958",
-   "t": "Power over a subject includes connected matters. A State could control loudspeakers under public health.",
+   "k": "What the Supreme Court said",
+   "h": "Mines, 25 July 2024",
+   "t": "Royalty is not a tax, so States can tax mineral land under their own entry. Entry 54 of the Union List did not take that power away.",
    "s": [
     [
-     "Drishti IAS: Judicial doctrines",
-     "https://www.drishtiias.com/to-the-points/Paper2/judicial-doctrines"
+     "Mineral royalty judgment, 2024",
+     "https://api.sci.gov.in/supremecourt/1999/9012/9012_1999_1_1501_54138_Judgement_25-Jul-2024.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "What the Supreme Court said",
+   "h": "Industrial alcohol, 23 October 2024",
+   "t": "“Intoxicating liquor” in Entry 8 of the State List was read to cover industrial alcohol. A 1990 ruling was overruled.",
+   "s": [
+    [
+     "Industrial alcohol judgment, 2024",
+     "https://api.sci.gov.in/supremecourt/2005/12996/12996_2005_1_1501_56796_Judgement_23-Oct-2024.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "What the Supreme Court said",
+   "h": "Read widely",
+   "t": "Entries are fields and not powers in themselves. They must be read widely to keep the federal balance.",
+   "s": [
+    [
+     "Industrial alcohol judgment, 2024",
+     "https://api.sci.gov.in/supremecourt/2005/12996/12996_2005_1_1501_56796_Judgement_23-Oct-2024.pdf"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Repugnancy: Article 254",
-   "t": "On the Concurrent List, the central law prevails, unless the State law has the President’s assent.",
+   "k": "Tests to name",
+   "h": "Pith and substance",
+   "t": "Look at what the law is truly about. A small overlap with the other list does not make it void (standard text).",
    "s": [
     [
-     "Drishti IAS: Judicial doctrines",
-     "https://www.drishtiias.com/to-the-points/Paper2/judicial-doctrines"
+     "Industrial alcohol judgment, 2024",
+     "https://api.sci.gov.in/supremecourt/2005/12996/12996_2005_1_1501_56796_Judgement_23-Oct-2024.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Tests to name",
+   "h": "Trend",
+   "t": "Both 2024 rulings by nine judges favoured the States. Harmonious reading is now used to protect them (our reading).",
+   "s": [
+    [
+     "Industrial alcohol judgment, 2024",
+     "https://api.sci.gov.in/supremecourt/2005/12996/12996_2005_1_1501_56796_Judgement_23-Oct-2024.pdf"
     ],
     [
-     "Drishti IAS: Federalism and its challenges",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/federalism-and-emerging-challenges"
+     "Mineral royalty judgment, 2024",
+     "https://api.sci.gov.in/supremecourt/1999/9012/9012_1999_1_1501_54138_Judgement_25-Jul-2024.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Balance: Delhi services case, 2023",
-   "t": "The Court read the entries so that Delhi keeps power over services except those tied to police, public order and land.",
+   "k": "Tests to name",
+   "h": "Parliament can reply",
+   "t": "In August 2026 it amended the mining law to restrict State levies. Harmony by courts can be changed by statute.",
    "s": [
     [
-     "Drishti IAS: Delhi and Centre, 2023 judgment",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/power-distribution-between-delhi-government-and-centre"
-    ]
-   ]
-  },
-  {
-   "k": "judgement",
-   "h": "GST shifts the pattern: Mohit Minerals, 2022",
-   "t": "Under Article 246A both have equal power, so the Council’s advice only persuades.",
-   "s": [
-    [
-     "LiveLaw: Kurian Joseph Committee, Feb 2026",
-     "https://www.livelaw.in/top-stories/fix-timelines-for-governors-abandon-one-nation-one-language-kurian-joseph-committee-suggests-federal-reforms-523809"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Settle overlap before passing laws",
-   "t": "Send Concurrent List Bills to States for comment first (Punchhi).",
-   "s": [
-    [
-     "Drishti IAS: Punchhi Commission",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/punchhi-commission-s-report"
+     "PRS, State of State Finances 2026-27",
+     "https://prsindia.org/files/budget/budget_state_finance_report/2026/SOSF_2026-27.pdf"
     ]
    ]
   }

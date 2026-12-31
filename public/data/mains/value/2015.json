@@ -2132,129 +2132,116 @@
  ],
  "cse-mains-2015-gs2-02": [
   {
-   "k": "data",
-   "h": "Drawback: money",
-   "t": "The Union controls 63% of resources, while States and local bodies do most of the spending.",
+   "k": "Drawbacks in the structure",
+   "h": "Forums that rarely meet",
+   "t": "The Inter-State Council under Article 263 was reconstituted in 2016 and has hardly met since (our reading).",
    "s": [
     [
-     "Drishti IAS: Fiscal decentralisation",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/dynamics-of-india-s-fiscal-decentralization"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Drawback: cesses",
-   "t": "Cesses and surcharges are kept out of the pool shared with States.",
-   "s": [
-    [
-     "Drishti IAS: 16th Finance Commission and federalism",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/16th-finance-commission-and-the-future-of-indian-federalism"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Drawback: a sleeping forum",
-   "t": "The Inter-State Council was set up in 1990, but last met in full in July 2016.",
-   "s": [
-    [
-     "Vision IAS, 30 Oct 2026",
-     "https://visionias.in/current-affairs/monthly-magazine/2026-10-30/polity-and-governance/inter-state-council-amendment-order-2026"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "What cooperation has solved",
-   "t": "The GST Council decides by a 75% weighted vote. States and Centre cut rates together in 2025.",
-   "s": [
-    [
-     "Drishti IAS: Cooperative federalism, July 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reimagining-cooperative-federalism-for-inclusive-national-development"
+     "Text of Article 263",
+     "https://www.constitutionofindia.net/articles/article-263-provisions-with-respect-to-an-inter-state-council/"
     ],
     [
-     "Drishti IAS: Nine years of GST",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/9-years-of-goods-and-services-tax-gst"
+     "PIB on the Inter-State Council, 2016",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=153075&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Shared delivery works",
-   "t": "Rural homes with tap water rose from 16.8% in 2019 to about 82%, with joint funding.",
+   "k": "Drawbacks in the structure",
+   "h": "Money with conditions",
+   "t": "Under the new rural jobs law most States must pay 40% of the cost, and the Centre fixes each State’s allocation.",
    "s": [
     [
-     "Drishti IAS: Cooperative federalism, July 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reimagining-cooperative-federalism-for-inclusive-national-development"
+     "PRS on the VB-G RAM G Bill",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2025/Summary-Viksit_Bharat_GRamG_Bill_2025.pdf"
+    ],
+    [
+     "PIB on fund sharing, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2239719&reg=3&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Drawbacks in the structure",
+   "h": "Shrinking share",
+   "t": "Cesses and surcharges are not shared, so only 31% to 37% of gross tax revenue has entered the pool since 2015-16.",
+   "s": [
+    [
+     "PRS, State of State Finances 2026-27",
+     "https://prsindia.org/files/budget/budget_state_finance_report/2026/SOSF_2026-27.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Where cooperation worked",
+   "h": "GST Council",
+   "t": "The Centre has one-third of the vote and States two-thirds, with three-fourths needed. Neither side can decide alone.",
+   "s": [
+    [
+     "Mohit Minerals judgment, 2022",
+     "https://api.sci.gov.in/supremecourt/2020/23083/23083_2020_4_1501_35969_Judgement_19-May-2022.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Where cooperation worked",
+   "h": "Zonal Councils",
+   "t": "70 meetings of the councils and their committees have been held from June 2014 to 2026.",
+   "s": [
+    [
+     "PIB on Zonal Councils, September 2026",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2306926&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "What the Supreme Court said",
+   "h": "Cooperation is not obedience",
+   "t": "Mohit Minerals, 2022: the GST Council is also a place for “political contestation”. Its recommendations persuade but do not bind.",
+   "s": [
+    [
+     "Mohit Minerals judgment, 2022",
+     "https://api.sci.gov.in/supremecourt/2020/23083/23083_2020_4_1501_35969_Judgement_19-May-2022.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "What the Supreme Court said",
+   "h": "So the answer is partial",
+   "t": "Cooperation can smooth how powers are used. It cannot by itself correct Article 3, Article 356 or the cess problem. Those need rules (our reading).",
+   "s": [
+    [
+     "Mohit Minerals judgment, 2022",
+     "https://api.sci.gov.in/supremecourt/2020/23083/23083_2020_4_1501_35969_Judgement_19-May-2022.pdf"
     ]
    ]
   },
   {
-   "k": "case",
-   "h": "What it has not solved",
-   "t": "Quarrels over Governors, central agencies and river water still go to court.",
+   "k": "way",
+   "h": "Fixed calendar",
+   "t": "Make the Inter-State Council meet twice a year with a secretariat that publishes what was agreed (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Presidential Reference on Bills, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/judiciary-cannot-impose-timelines-on-president-and-governors-sc"
-    ],
-    [
-     "LiveLaw: West Bengal’s suit on the CBI, 2024",
-     "https://www.livelaw.in/top-stories/supreme-court-holds-west-bengal-suit-against-centre-cbi-probe-as-maintanable-not-maintainable-262839"
-    ],
-    [
-     "Bharat Notes, tribunal status",
-     "https://bharatnotes.com/subjects/polity/constitutional-polity/inter-state-water-disputes/"
-    ]
-   ]
-  },
-  {
-   "k": "committee",
-   "h": "Sarkaria and Punchhi Commissions",
-   "t": "Use the Inter-State Council, consult on Concurrent List Bills and treat Article 356 as a last resort.",
-   "s": [
-    [
-     "Drishti IAS: Tamil Nadu committee and earlier commissions",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/tamil-nadu-forms-committee-to-review-centre-state-relation"
+     "Text of Article 263",
+     "https://www.constitutionofindia.net/articles/article-263-provisions-with-respect-to-an-inter-state-council/"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "A permanent secretariat",
-   "t": "Give the Inter-State Council its own staff and a yearly date (our suggestion).",
+   "h": "Cap the cess",
+   "t": "Fix a ceiling on cesses and surcharges, beyond which the extra goes into the shared pool (our suggestion).",
    "s": [
     [
-     "Vision IAS, 30 Oct 2026",
-     "https://visionias.in/current-affairs/monthly-magazine/2026-10-30/polity-and-governance/inter-state-council-amendment-order-2026"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Zonal Councils for river and power issues",
-   "t": "Settle neighbour disputes there before they reach a tribunal.",
-   "s": [
-    [
-     "Drishti IAS: Cooperative federalism, July 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reimagining-cooperative-federalism-for-inclusive-national-development"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Untied money",
-   "t": "Cut the number of conditions in central schemes.",
-   "s": [
-    [
-     "Drishti IAS: Fiscal decentralisation",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/dynamics-of-india-s-fiscal-decentralization"
+     "PRS, State of State Finances 2026-27",
+     "https://prsindia.org/files/budget/budget_state_finance_report/2026/SOSF_2026-27.pdf"
     ]
    ]
   }

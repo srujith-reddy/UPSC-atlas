@@ -1755,240 +1755,186 @@
  ],
  "cse-mains-2016-gs2-01": [
   {
-   "k": "data",
-   "h": "What the 69th Amendment did, 1991",
-   "t": "It added Articles 239AA and 239AB. Delhi got an elected Assembly and ministers, but not police, public order or land.",
+   "k": "Articles to cite",
+   "h": "What the 69th Amendment gave",
+   "t": "Article 239AA, from 1992: an elected Assembly and a Council of Ministers for Delhi, with all State List subjects except public order, police and land.",
    "s": [
     [
-     "Drishti IAS: Delhi and Centre, 2023 judgment",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/power-distribution-between-delhi-government-and-centre"
-    ],
-    [
-     "Drishti IAS: Delhi’s dual governance",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/new-delhi-dual-governance-conundrum"
+     "Text of Article 239AA",
+     "https://www.constitutionofindia.net/articles/article-239aa-special-provisions-with-respect-to-delhi/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "S. Balakrishnan Committee",
-   "t": "The special status was based on its study of the demand for statehood.",
+   "k": "Articles to cite",
+   "h": "The anomaly in one clause",
+   "t": "Under the proviso to 239AA(4), the LG may refer a difference on “any matter” to the President, and act on his own meanwhile if it is urgent.",
    "s": [
     [
-     "Drishti IAS: Delhi and Centre, 2023 judgment",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/power-distribution-between-delhi-government-and-centre"
+     "Text of Article 239AA",
+     "https://www.constitutionofindia.net/articles/article-239aa-special-provisions-with-respect-to-delhi/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Anomaly 1: advice and exception",
-   "t": "The LG acts on advice, but may refer “any matter” to the President. The words were left unclear.",
+   "k": "What the Supreme Court said",
+   "h": "2018: any is not every",
+   "t": "“Any matter” does not mean every matter. The LG must act on ministers’ advice, and is not to be an “obstructionist”.",
    "s": [
     [
-     "Drishti IAS: Delhi and Centre, 2023 judgment",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/power-distribution-between-delhi-government-and-centre"
-    ],
-    [
-     "Drishti IAS: Union and Delhi Government",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/union-vs-delhi-government"
+     "NCT of Delhi judgment, 2018",
+     "https://api.sci.gov.in/supremecourt/2016/29357/29357_2016_Judgement_04-Jul-2018.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Anomaly 2: officers",
-   "t": "Ministers answer for departments, but control over officers was disputed. The Court later called this a break in the “triple chain” of accountability.",
+   "k": "What the Supreme Court said",
+   "h": "2023: services",
+   "t": "The elected government controls officers, except for public order, police and land. The Court called this an “asymmetric federal model”.",
    "s": [
     [
-     "Drishti IAS: Nominations to UT Assemblies",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/nominations-to-ut-assemblies"
-    ],
-    [
-     "Drishti IAS: Delhi services ordinance",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/tussle-over-delhi-services-ordinance"
+     "Supreme Court Observer on the 2023 judgment",
+     "https://www.scobserver.in/reports/judgement-summary-sc-upholds-nctds-power-over-services/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "How it moved on",
-   "t": "In 2018 the Court bound the LG to ministers’ advice. In 2023 it gave services to Delhi, and a new law then took them back.",
+   "k": "What Parliament did next",
+   "h": "The 2023 Act",
+   "t": "It created an Authority of the Chief Minister and two senior officers, deciding by majority. So two officials can outvote the Chief Minister.",
    "s": [
     [
-     "Drishti IAS: Delhi’s dual governance",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/new-delhi-dual-governance-conundrum"
-    ],
-    [
-     "Drishti IAS: Delhi services ordinance",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/tussle-over-delhi-services-ordinance"
+     "PRS brief on the 2023 Delhi Bill",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2023/Legislative_Brief_GNCTD_(Amednment)_Bill_2023.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Is it a new trend?",
-   "t": "Similar questions came up in Puducherry on nominated MLAs (2018) and now in J&K, which also has an LG and an Assembly.",
+   "k": "What Parliament did next",
+   "h": "PRS’s worry",
+   "t": "This may break the “triple chain of accountability” from officers to ministers to the Assembly and the voter.",
    "s": [
     [
-     "Drishti IAS: Nominations to UT Assemblies",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/nominations-to-ut-assemblies"
-    ],
-    [
-     "Drishti IAS: Nature of the J&K Assembly",
-     "https://www.drishtiias.com/state-pcs-current-affairs/nature-of-j-k-assembly"
+     "PRS brief on the 2023 Delhi Bill",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2023/Legislative_Brief_GNCTD_(Amednment)_Bill_2023.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "practice",
-   "h": "A capital is often special",
-   "t": "The Court said that Delhi is of its own kind, neither a State nor an ordinary UT.",
+   "k": "A new trend or not",
+   "h": "Partly",
+   "t": "Similar friction appears in Puducherry and Jammu and Kashmir, where an LG and an elected house share power. Full States have a different problem, the Governor (our reading).",
    "s": [
     [
-     "Drishti IAS: Delhi’s dual governance",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/new-delhi-dual-governance-conundrum"
+     "J&K Reorganisation Bill, 2019",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2019/Jammu%20and%20Kashmir%20Reorganisation%20Bill,%202019.pdf"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Define the reserved field",
-   "t": "Spell out the services linked to police, order and land. Leave the rest to ministers (our suggestion).",
+   "h": "List the referable matters",
+   "t": "Write into the Rules which subjects the LG may refer, with 30 days for a decision (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Delhi and Centre, 2023 judgment",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/power-distribution-between-delhi-government-and-centre"
+     "NCT of Delhi judgment, 2018",
+     "https://api.sci.gov.in/supremecourt/2016/29357/29357_2016_Judgement_04-Jul-2018.pdf"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "A joint council for the capital",
-   "t": "A standing forum of the Centre and Delhi on shared matters (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Delhi’s dual governance",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/new-delhi-dual-governance-conundrum"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2016-gs2-02": [
   {
-   "k": "data",
-   "h": "Why it was called temporary",
-   "t": "It sits in Part XXI on temporary provisions, and linked its own end to the State’s Constituent Assembly.",
+   "k": "What the text said",
+   "h": "Placed in Part XXI",
+   "t": "It was among “Temporary, Transitional and Special Provisions”. Clause (3) let the President end it, on a recommendation of the State’s Constituent Assembly.",
    "s": [
     [
-     "Drishti IAS: J&K and the statehood debate, Aug 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/j-k-integration-from-article-370-to-statehood-debate"
+     "Text of Article 370",
+     "https://www.constitutionofindia.net/articles/article-370-temporary-provisions-with-respect-to-the-state-of-jammu-and-kashmir/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Why some called it permanent",
-   "t": "The Assembly dissolved in 1957 without asking for its end. Article 370(3) needed its recommendation.",
+   "k": "What the Supreme Court said",
+   "h": "Settled on 11 December 2023",
+   "t": "Five judges held Article 370 was a temporary provision, made because of the conditions in the State at that time.",
    "s": [
     [
-     "Drishti IAS: J&K and the statehood debate, Aug 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/j-k-integration-from-article-370-to-statehood-debate"
+     "Article 370 judgment, 2023",
+     "https://api.sci.gov.in/supremecourt/2019/29796/29796_2019_1_1501_49019_Judgement_11-Dec-2023.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Now settled: In Re: Article 370, December 2023",
-   "t": "Five judges held that it was temporary, and that the President could end it even without that Assembly.",
+   "k": "What the Supreme Court said",
+   "h": "No separate sovereignty",
+   "t": "The State kept no “element of sovereignty” after accession. Its powers were a form of asymmetric federalism, like Articles 371A to 371J.",
    "s": [
     [
-     "Drishti IAS: J&K and the statehood debate, Aug 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/j-k-integration-from-article-370-to-statehood-debate"
+     "Article 370 judgment, 2023",
+     "https://api.sci.gov.in/supremecourt/2019/29796/29796_2019_1_1501_49019_Judgement_11-Dec-2023.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "What the Supreme Court said",
+   "h": "Power survived the Assembly",
+   "t": "The Court held that the President’s power did not end when the State’s Constituent Assembly was dissolved in 1957.",
+   "s": [
+    [
+     "Article 370 judgment, 2023",
+     "https://api.sci.gov.in/supremecourt/2019/29796/29796_2019_1_1501_49019_Judgement_11-Dec-2023.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "The older view",
+   "h": "Why many called it permanent",
+   "t": "Earlier rulings in Prem Nath Kaul and Sampat Prakash were read to mean it would continue. The petitioners relied on them and lost.",
+   "s": [
+    [
+     "Article 370 judgment, 2023",
+     "https://api.sci.gov.in/supremecourt/2019/29796/29796_2019_1_1501_49019_Judgement_11-Dec-2023.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Prospects now",
+   "h": "Question of statehood",
+   "t": "The Court told the Union to restore statehood “at the earliest and as soon as possible”. It left open whether a State can be turned wholly into Union Territories.",
+   "s": [
+    [
+     "Article 370 judgment, 2023",
+     "https://api.sci.gov.in/supremecourt/2019/29796/29796_2019_1_1501_49019_Judgement_11-Dec-2023.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Prospects now",
+   "h": "Other special provisions stay",
+   "t": "The ruling does not touch Articles 371 to 371J, which are not marked temporary in the same way (our reading).",
+   "s": [
+    [
+     "Article 370 judgment, 2023",
+     "https://api.sci.gov.in/supremecourt/2019/29796/29796_2019_1_1501_49019_Judgement_11-Dec-2023.pdf"
     ],
     [
-     "Supreme Court Observer, judgment summary",
-     "https://www.scobserver.in/reports/abrogation-of-article-370-judgement-summary/"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "What happened in August 2019",
-   "t": "A Presidential Order applied the whole Constitution. The State became two Union Territories from 31 October 2019.",
-   "s": [
-    [
-     "Drishti IAS: J&K and the statehood debate, Aug 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/j-k-integration-from-article-370-to-statehood-debate"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "What it had meant",
-   "t": "Parliament’s power was limited mainly to defence, external affairs and communications. J&K had its own Constitution and flag.",
-   "s": [
-    [
-     "Drishti IAS: J&K and the statehood debate, Aug 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/j-k-integration-from-article-370-to-statehood-debate"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Asymmetry is not unusual",
-   "t": "Articles 371A and 371G still give Nagaland and Mizoram special protection. The Court called 370 a form of asymmetric federalism.",
-   "s": [
-    [
-     "Drishti IAS: J&K and the statehood debate, Aug 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/j-k-integration-from-article-370-to-statehood-debate"
-    ],
-    [
-     "Insights IAS, 17 Sept 2026",
-     "https://www.insightsonindia.com/2026/09/17/article-371-asymmetric-federalism/"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Position in 2026",
-   "t": "An elected Assembly has worked since 2024, but statehood had not returned as of August 2026.",
-   "s": [
-    [
-     "Drishti IAS: J&K and the statehood debate, Aug 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/j-k-integration-from-article-370-to-statehood-debate"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "way",
-   "h": "Restore statehood",
-   "t": "Carry out the assurance given to the Court, with a date.",
-   "s": [
-    [
-     "Drishti IAS: J&K and the statehood debate, Aug 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/j-k-integration-from-article-370-to-statehood-debate"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Protect land and jobs by ordinary law",
-   "t": "Meet local worries through domicile and land rules passed by the Assembly (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: J&K and the statehood debate, Aug 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/j-k-integration-from-article-370-to-statehood-debate"
+     "Text of Article 371A",
+     "https://www.constitutionofindia.net/articles/article-371a-special-provision-with-respect-to-the-state-of-nagaland/"
     ]
    ]
   }

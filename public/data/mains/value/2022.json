@@ -1754,115 +1754,102 @@
  ],
  "cse-mains-2022-gs2-13": [
   {
-   "k": "case",
-   "h": "Regional demand, 1969: Rajamannar Committee",
-   "t": "Set up by the DMK government of Tamil Nadu. It wanted Article 356 removed.",
+   "k": "National parties and the Centre",
+   "h": "Used by more than one party",
+   "t": "Article 356 had been used over 90 times by 1994, by governments of different parties. The Court said almost all cases were against opposition governments.",
    "s": [
     [
-     "Drishti IAS: Tamil Nadu committee and earlier commissions",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/tamil-nadu-forms-committee-to-review-centre-state-relation"
+     "S.R. Bommai judgment, 1994",
+     "https://api.sci.gov.in/pdf/aorexam/leading_cases/8.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "The same line in 2026",
-   "t": "Tamil Nadu’s Kurian Joseph Committee asked for limits on Governors and for education to return to the State List.",
+   "k": "National parties and the Centre",
+   "h": "Recent laws",
+   "t": "The 2023 Delhi services law and the August 2026 limit on State mining levies both moved power to the Centre.",
    "s": [
     [
-     "LiveLaw: Kurian Joseph Committee, Feb 2026",
-     "https://www.livelaw.in/top-stories/fix-timelines-for-governors-abandon-one-nation-one-language-kurian-joseph-committee-suggests-federal-reforms-523809"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "National parties and the Centre",
-   "t": "The 42nd Amendment (1976) moved five subjects, including education and forests, to the Concurrent List.",
-   "s": [
-    [
-     "Drishti IAS: Tamil Nadu committee and earlier commissions",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/tamil-nadu-forms-committee-to-review-centre-state-relation"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "The other side: national parties also shared power",
-   "t": "Sarkaria (1983), the 73rd and 74th Amendments and the 42% tax share came under national parties.",
-   "s": [
-    [
-     "Drishti IAS: Tamil Nadu committee and earlier commissions",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/tamil-nadu-forms-committee-to-review-centre-state-relation"
+     "PRS brief on the 2023 Delhi Bill",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2023/Legislative_Brief_GNCTD_(Amednment)_Bill_2023.pdf"
     ],
     [
-     "PRS: 14th Finance Commission report summary",
-     "https://PRSINDIA.org/files/policy/policy_committee_reports/1449115333_14th%20Finance%20Commission%20-%20Report%20summary.pdf"
+     "PRS, State of State Finances 2026-27",
+     "https://prsindia.org/files/budget/budget_state_finance_report/2026/SOSF_2026-27.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "And regional parties centralise too",
-   "t": "Many States have delayed State Finance Commissions and local elections. Autonomy often stops at the State capital.",
+   "k": "Regional parties and autonomy",
+   "h": "From Rajamannar to Kurian Joseph",
+   "t": "Tamil Nadu set up such a panel in 1969, and again in 2025. The new one wants Governors chosen from a list approved by the Assembly.",
    "s": [
     [
-     "Drishti IAS: 16th Finance Commission and federalism",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/16th-finance-commission-and-the-future-of-indian-federalism"
-    ],
+     "Report on the Kurian Joseph committee, 2026",
+     "https://www.thenewsminute.com/tamil-nadu/tn-panel-recommends-sweeping-reforms-to-balance-state-union-relations"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Regional parties and autonomy",
+   "h": "More than one State",
+   "t": "Punjab’s Anandpur Sahib Resolution, 1973, and West Bengal’s 1977 memorandum also asked for a smaller Union List (standard text).",
+   "s": [
     [
-     "Drishti IAS: 16th Finance Commission report",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/16th-finance-commission-report"
+     "Report on the Kurian Joseph committee, 2026",
+     "https://www.thenewsminute.com/tamil-nadu/tn-panel-recommends-sweeping-reforms-to-balance-state-union-relations"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Position decides the stand",
-   "t": "Regional parties in Union coalitions have backed central laws. National parties in opposition defend States’ rights.",
+   "k": "Why the statement is only half true",
+   "h": "National parties have devolved too",
+   "t": "The share of States in taxes rose from 32% to 42% in 2015, and the 73rd and 74th Amendments came from a national party.",
    "s": [
     [
-     "Drishti IAS: Mains 2022 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-2"
+     "PIB on the 14th Finance Commission",
+     "https://www.pib.gov.in/newsite/printrelease.aspx?relid=115810&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why the statement is only half true",
+   "h": "Position follows power",
+   "t": "Parties ask for autonomy when they rule only in States, and drop it at the Centre. Regional parties in coalitions have backed central laws (our reading).",
+   "s": [
+    [
+     "Mohit Minerals judgment, 2022",
+     "https://api.sci.gov.in/supremecourt/2020/23083/23083_2020_4_1501_35969_Judgement_19-May-2022.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why the statement is only half true",
+   "h": "Autonomy stops at the State capital",
+   "t": "Many States run by regional parties do not pass funds and staff to their own panchayats (our reading).",
+   "s": [
+    [
+     "PRS summary of the 16th Finance Commission",
+     "https://prsindia.org/files/policy/policy_committee_reports/16th_FC_Report_Summary.pdf"
     ]
    ]
   },
   {
-   "k": "committee",
-   "h": "Punchhi Commission, 2010",
-   "t": "A middle path: a strong Centre that consults States before acting on shared subjects.",
+   "k": "What the Supreme Court said",
+   "h": "Party contest is part of federalism",
+   "t": "In 2022 the Court noted that the party ruling at the Centre may not rule in States, so the GST Council also carries “political contestation”.",
    "s": [
     [
-     "Drishti IAS: Punchhi Commission",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/punchhi-commission-s-report"
+     "Mohit Minerals judgment, 2022",
+     "https://api.sci.gov.in/supremecourt/2020/23083/23083_2020_4_1501_35969_Judgement_19-May-2022.pdf"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Autonomy at both steps",
-   "t": "States that seek power from Delhi should pass the 29 and 18 listed subjects to local bodies (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: 16th Finance Commission report",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/16th-finance-commission-report"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Return to a working Council",
-   "t": "Regular Inter-State Council meetings, so that disputes are not only election issues.",
-   "s": [
-    [
-     "Vision IAS, 30 Oct 2026",
-     "https://visionias.in/current-affairs/monthly-magazine/2026-10-30/polity-and-governance/inter-state-council-amendment-order-2026"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2022-gs2-11": [
